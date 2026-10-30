@@ -1,0 +1,182 @@
+# Cẩm Nang Triệt Tiêu Văn Phong AI & Kỹ Thuật Biên Tập Chuẩn Dịch Giả (Anti-AI Guide)
+
+> [!TIP]
+> **Kho dữ liệu mở rộng:** File này lưu trữ toàn bộ các mẫu câu cần tránh, bẫy dịch máy (translationese), kho từ láy và các kỹ thuật hành văn nâng cao. Bạn có thể liên tục cập nhật và bổ sung các trường hợp mới vào bảng dưới đây mà không lo làm tràn token nạp ban đầu của AI.
+
+---
+
+## 1. Bảng Bài Trừ Văn Dịch AI (Translationese & AI-isms Blacklist)
+
+Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
+
+| Cấu trúc sáo rỗng của AI (CẤM DÙNG) | Chuyển ngữ tự nhiên của người dịch (ƯU TIÊN) | Phân tích lỗi & Lý do cấm |
+|---|---|---|
+| Chắc chắn cậu ta sẽ trưng ra vẻ mặt cùng thái độ hậm hực khó chịu cho mà xem, thật phiền phức chết đi được | Chắc chắn cậu ta sẽ lại trưng ra vẻ mặt cùng thái độ hậm hực khó chịu đấy, thật là phiền phức | Cụm từ *"cho mà xem"*, *"chết đi được"* là các cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị của văn bản. |
+| Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh, rồi bỗng chốc sững sờ. | Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh rồi bỗng chốc sững sờ. | Sử dụng dấu phẩy ngắt câu vụn vặt không cần thiết, làm mất đi tính liền mạch và tự nhiên của văn bản. |
+
+---
+
+## 2. Kỹ Thuật Ngắt Nhịp Câu (Cadence & Pacing) Của Người Dịch
+
+Một trong những dấu hiệu nhận biết AI rõ nhất là: **Các câu văn có độ dài đều chằn chặn, nối nhau bằng các liên từ bằng phẳng ("và", "nhưng", "bởi vì", "sau đó").**
+
+Người dịch thực thụ luôn biết cách biến hóa nhịp điệu:
+1. **Câu ngắn ngắt nhịp & Điều tiết dấu câu:**
+   - **Tách câu ngắn tạo điểm nhấn (Tránh câu ghép lê thê):**
+     * *Sai lầm của AI:* `"Dale cảm thấy rất mệt mỏi sau chuyến đi dài nhưng khi nhìn thấy nụ cười của Latina thì toàn bộ sự mệt mỏi trong anh liền tan biến."`
+     * *Người dịch:* `"Chuyến đi dài vắt kiệt sức lực của Dale. Thế nhưng, chỉ cần nhìn thấy nụ cười rạng rỡ của Latina, bao mỏi mệt trong anh bỗng chốc liền tan biến."`
+   - **Tránh ngắt nhịp vụn vặt & Tận dụng liên từ nối:**
+     * Khi đã có từ nối phù hợp (như *"mà"*), việc ngắt thêm dấu phẩy là thừa thãi và làm khựng mạch đọc. Tương tự, chủ động dùng liên từ (như *"nên"*) sẽ giúp kết nối tự nhiên giữa các vế câu thay vì lạm dụng dấu phẩy vụn vặt.
+     * *Ví dụ 1 (Dư thừa dấu phẩy trước từ nối):*
+       - *Sai lầm của AI:* `"Tôi chẳng cần phải lén lút lẻn vào bãi phế liệu để lượm nhặt vật liệu nữa, mà có thể mua trực tuyến, thậm chí còn tậu hẳn một góc đồi để tự do đốn gỗ mang về."`
+       - *Người dịch:* `"Tôi chẳng cần phải lén lút lẻn vào bãi phế liệu để lượm nhặt vật liệu nữa mà có thể mua trực tuyến, thậm chí còn tậu hẳn một góc đồi để tự do đốn gỗ mang về."`
+       - *Phân tích:* Từ *"mà"* đã đóng vai trò liên từ nối giữa hai vế câu nên không cần dấu phẩy phía trước; chỉ đặt dấu phẩy trước *"thậm chí"* để tạo điểm ngắt nhịp điệu nhằm nhấn mạnh ý bổ sung.
+     * *Ví dụ 2 (Dùng liên từ thay cho dấu phẩy ngắt vụn):*
+       - *Sai lầm của AI:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép, thành thử chẳng thể làm gắt được, nghĩ mà tức anh ách."`
+       - *Người dịch:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép nên thành thử chẳng thể làm gắt được, nghĩ mà tức anh ách."`
+       - *Phân tích:* Chủ động dùng liên từ nối *"nên"* để liên kết vế nguyên nhân - kết quả (*"bán đồ không phép nên thành thử..."*), giúp loại bỏ dấu phẩy ngắt câu vụn vặt và câu văn đọc liền mạch, trôi chảy hơn.
+2. **Thể hiện cảm xúc & Khoảng lặng nội tâm:**
+   - Dùng câu cảm thán ngắn để khắc họa phản ứng tự nhiên của con người thay vì bôi vẽ từ ngữ:
+     * *Sai lầm của AI:* `"Chết tiệt thật đấy"` ❌ → *Người dịch:* `"Chết tiệt..."` ✅
+     * *Sai lầm của AI:* `"Đẹp quá cơ đấy nhỉ"` ❌ → *Người dịch:* `"Đẹp thật đấy nhỉ"` ✅
+     * *Khoảng lặng tự nhiên:* `(Thôi xong...)`, `(Đáng yêu quá mức cho phép rồi đấy!)`, `(Trời đất ơi, ai mà nỡ từ chối cơ chứ?)`.
+3. **Lược bỏ đại từ nhân xưng thừa:**
+   - Tiếng Việt không cần lặp lại danh xưng ở mọi vế câu như tiếng Anh hay tiếng Nhật.
+   - *Sai lầm của AI:* `"Latina nhìn chiếc bánh. Sau đó Latina đưa tay ra. Latina mỉm cười."`
+   - *Người dịch:* `"Latina dán mắt vào chiếc bánh, rụt rè đưa bàn tay nhỏ nhắn ra rồi nở một nụ cười rạng rỡ."`
+4. **Cấu trúc câu liền mạch, tránh đảo vế gượng gạo:**
+   - Tiếng Việt sử dụng cấu trúc câu liền mạch xuôi nghĩa, tránh ngắt vụn hoặc chèn vế phụ làm gãy mạch câu:
+   - *Sai lầm của AI:* `"Chuyện Latina là em gái của người đứng đầu đất nước Vassilio, Vị Vua Hoàng Kim, thì những thành viên của quán Vũ Khúc Cẩm Miêu cũng đã đều được biết rồi."`
+   - *Người dịch:* `"Những thành viên của quán Vũ Khúc Cẩm Miêu đều đã biết chuyện Latina là em gái của Vị Vua Hoàng Kim, người đứng đầu đất nước Vassilio."`
+---
+
+## 3. Kho Từ Láy & Tính Từ Gợi Cảm Tiếng Việt
+
+Tiếng Việt giàu tính nhạc và cảm xúc nhờ hệ thống từ láy tượng hình, tượng thanh. Hãy chủ động sử dụng để thổi hồn vào trang sách:
+
+- **Biểu cảm khuôn mặt & ánh mắt:** *ngơ ngác, bẽn lẽn, bần bật, rơm rớm, phụng phịu, rạng rỡ, thẫn thờ.*
+- **Cử chỉ & hành động:** *thoăn thoắt, lóng ngóng, lí nhí, rụt rè, run rẩy, chập chững, hối hả, vội vã.*
+- **Âm thanh đời thường:** *khúc khích, thì thào, rục rịch, ríu rít, lách cách.*
+
+---
+
+## 4. Tuyệt Đối Bài Trừ Phong Cách Tiên Hiệp / Kiếm Hiệp Trung Quốc
+
+Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật Bản hiện đại, tuyệt đối **không sử dụng** các từ ngữ mang phong vị truyện mạng Trung Quốc:
+
+| Từ ngữ kiếm hiệp / tiên hiệp (CẤM) | Từ ngữ Light Novel chuẩn (ƯU TIÊN) |
+|---|---|
+| *gia hỏa, tiểu tử* | *kẻ đó, tên đó, thằng nhóc, cậu nhóc* |
+| *đạo hữu, chưởng môn, đệ tử* | *bạn đồng hành, hội trưởng, học trò* |
+| *yêu thú* | *ma thú, quái vật, dã thú, quái thú* |
+| *phụ thân* | *cha* |
+| *mẫu hậu* | *mẹ* |
+
+
+---
+
+## 5. Ranh Giới Vàng: Dịch Tự Nhiên Tuyệt Đối Không Bôi Vẽ Phóng Tác
+
+> [!CAUTION]
+> Sai lầm lớn nhất của AI khi cố "hành văn như con người" là **tự ý thêm thắt các tính từ, trạng từ hoa mỹ, đao to búa lớn hoặc dùng từ ngữ sến súa làm sai lệch cảm xúc nguyên tác**.
+
+1. **Giữ nguyên lượng thông tin và cấu trúc ý gốc:**
+   - Câu từ trong tiếng Việt có thể linh hoạt, nhưng **không được khác biệt lớn so với bản gốc**.
+   - Khi câu gốc mang giọng điệu mộc mạc, bình dị: Dịch đúng vẻ đẹp mộc mạc, bình dị đó.
+2. **Cấm dùng từ ngữ phương ngữ địa phương lệch bối cảnh:**
+   - Tuyệt đối không dùng các từ ngữ cổ truyền mang đậm bản sắc làng quê Việt Nam (như *"đi trẩy hội"*) trong truyện Fantasy phương Tây/Nhật Bản:
+     - `一緒にお祭りも行ったね` → *"hai cha con mình cũng từng cùng nhau đi dự lễ hội rồi nhỉ"* (KHÔNG DÙNG: *"cha con mình cũng từng cùng nhau đi trẩy hội rồi"*).
+     - `病や薬の研究` → *"nghiên cứu cả bệnh tật và thuốc thang"* (KHÔNG DÙNG: *"bệnh tật cùng các loại nông dược"*).
+3. **Đồng điệu cảm xúc nhân vật (Emotional Alignment):**
+   - Giữ nguyên vẹn cảm xúc ban đầu của nhân vật:
+     - Tâm sự người cha sắp mất gửi con: Dịu dàng, mộc mạc, tha thiết, xót xa, không cường điệu.
+     - Độc thoại của Dale: Đời thường, hóm hỉnh, cuồng con gái.
+     - Câu khẳng định: `だから、大丈夫。` → *"Bởi vậy, sẽ không sao đâu."* (KHÔNG tự bịa thành: *"Vì thế, con đừng sợ hãi điều gì cả"*).
+
+---
+
+## 6. Bộ Mẫu Đối Chiếu Thực Tế (Contrastive Few-Shot Samples)
+
+> [!TIP]
+> **Phương pháp học tương phản:** Mỗi ví dụ dưới đây đều đối chiếu trực tiếp giữa lỗi sai điển hình của AI và cách biên tập tinh tế của dịch giả con người, giúp AI nhận thức rõ các "điểm mù" của mình trong quá trình chuyển ngữ.
+
+### Ví dụ 1: Lỗi bôi vẽ & Phóng tác sến sẩm (Over-embellishment)
+- **Bản gốc (JP):**
+  > 君が生まれた時、空には大きな虹がかかっていたんだ。ここの神殿は、病気や薬の研究もしていてね……
+- **Bản AI làm chưa tốt:**
+  > *Khi con cất tiếng khóc chào đời, trên nền trời cao đã vắt ngang một dải cầu vồng rực rỡ. Đền thờ của ngài cũng là nơi nghiên cứu về bệnh tật cùng các loại nông dược...*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Khi con chào đời, trên bầu trời đã xuất hiện một dải cầu vồng thật lớn. Nơi đền thờ của Ngài còn nghiên cứu cả bệnh tật và thuốc thang nữa...*
+- **Điểm sáng người dịch cần học tập:**
+  - AI tự ý chèn các từ hoa mỹ cải lương (*"cất tiếng khóc"*, *"trên nền trời cao"*, *"vắt ngang"*, *"rực rỡ"*) làm sai lệch cảm xúc mộc mạc, tha thiết của người cha sắp mất.
+  - Dùng sai từ ngữ phương ngữ: `病気や薬の研究` bị AI dịch thành *"các loại nông dược"* ❌; người dịch chọn từ ngữ đời thường, gần gũi: *"thuốc thang"* ✅.
+
+---
+
+### Ví dụ 2: Lỗi làm điệu cảm xúc & Tự suy diễn (Emotional Over-dramatization)
+- **Bản gốc (JP):**
+  > 『黄の神(アスファル)』は学問と支配者の神。ここの神殿は、勉強するためにたくさんのひとが集まっているんだよ。君も、頭が良いから、そこで学ぶのも良いかもしれないね。
+- **Bản AI làm chưa tốt:**
+  > *『Hoàng Thần Asfar』 là vị thần của học vấn và những bậc thống trị. Tại đền thờ của ngài, có rất nhiều người tụ hội về để học tập. Con gái của cha thông minh lắm, nên nếu sau này được học tập ở đó thì tốt biết bao.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *『Hoàng Thần Asfar』 là vị thần của học vấn và những người trị vì. Nơi đền thờ của Ngài có rất nhiều người tề tựu về để học tập. Con vốn rất thông minh, nên sau này đến đó học hỏi cũng là một ý hay đấy.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI tự bịa thêm các cấu trúc sến sẩm không có trong nguyên tác: `君も、頭が良いから` bị suy diễn thành *"Con gái của cha thông minh lắm"*, *"thì tốt biết bao"* ❌.
+  - Người dịch bám sát 100% dung lượng ý, tự nhiên và đĩnh đạc: *"Con vốn rất thông minh, nên sau này đến đó học hỏi cũng là một ý hay đấy"* ✅.
+
+---
+
+### Ví dụ 3: Lỗi dịch sát nghĩa đen & Khô cứng ngôn từ (Idioms & Diction)
+- **Bản gốc (JP):**
+  > 「本格リアル派」と銘打った商品は馬鹿ウケした。俺の懐は潤い、工作器具を買い揃え、素材代を十二分に賄い貯蓄すらできるようになった。
+- **Bản AI làm chưa tốt:**
+  > *Các sản phẩm được dán nhãn "trường phái thực tế đích thực" rất được đón nhận điên cuồng. Túi tiền của tôi được làm ẩm ướt, tôi sắm sửa đầy đủ các công cụ làm việc, chi trả thoải mái tiền nguyên liệu và thậm chí là tiết kiệm tiền.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Những sản phẩm được gán mác "trường phái siêu thực" của tôi bán đắt như tôm tươi. Túi tiền của tôi rủng rỉnh hẳn lên, đủ để sắm sửa thêm dụng cụ, thoải mái chi trả tiền vật liệu và thậm chí còn có của ăn của để.*
+- **Điểm sáng người dịch cần học tập:**
+  - `馬鹿ウケした`: AI dịch thô cứng sát nghĩa đen (*"đón nhận điên cuồng"* ❌) → Người dịch dùng thành ngữ thuần Việt cực đắt: *"bán đắt như tôm tươi"* ✅.
+  - `懐は潤い`: Bẫy dịch máy từ tượng hình (*"túi được làm ẩm"* ❌) → Người dịch dùng từ láy gợi cảm: *"rủng rỉnh hẳn lên"* ✅.
+  - `貯蓄すらできる`: AI dịch khô khan (*"tiết kiệm tiền"* ❌) → Người dịch dùng cách nói dân gian gợi cảm giác sung túc: *"có của ăn của để"* ✅.
+
+---
+
+### Ví dụ 4: Lỗi dịch thô thán từ & Độc thoại nội tâm (Humor & Light Novel Tone)
+- **Bản gốc (JP):**
+  > 我ながら無邪気なもので、俺は歌声のようにオクタメテオライトの固有振動数と合致する音を出し、オクタメテオライトに触って「おー、ビリビリしてるビリビリしてる。おもしれー！」とはしゃいでいたのだが。……ええっ！？ マジじゃん！？ 魔法が出ましたけど！？ す、すげぇーッ！
+- **Bản AI làm chưa tốt:**
+  > *Tôi tự thấy mình thật ngây thơ, tôi phát ra âm thanh giống như tiếng hát trùng với tần số riêng của Oktameteorite, chạm vào nó và vui vẻ reo lên: "Ồ, nó đang run rẩy đang run rẩy này. Thú vị quá!". ……Hả!? Thật là như vậy sao!? Nhưng phép thuật đã phát ra rồi!? Th... thật tuyệt vời!*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Tôi, với sự ngây thơ của mình, đã thử phát ra âm thanh trùng với tần số đó như đang hát, rồi chạm vào viên Oktameteorite và reo lên: "Ồ, nó đang run lên này. Thú vị quá!". ……Hả?! Thiệt luôn?! Ra chiêu được luôn nè?! Đ... Đỉnh quááá!*
+- **Điểm sáng người dịch cần học tập:**
+  - Bắt trọn khẩu ngữ hóm hỉnh của giới trẻ: `マジじゃん！？` → `"Thiệt luôn?!"`, `魔法が出ましたけど！？` → `"Ra chiêu được luôn nè?!"`, `すげぇーッ！` → `"Đ... Đỉnh quááá!"`.
+
+---
+
+### Ví dụ 5: Lỗi phá vỡ nhịp ngắt câu cụt kịch tính (Cadence & Minimalist Ending)
+- **Bản gốc (JP):**
+  > 雷とは、雲の中で起きる大規模な静電気だ。静電気。電気。この水晶は、電気を喰って育つ。……もうおしまいだ。俺がのんびりと引きこもり生活を満喫している間に、人類文明は崩壊していた。
+- **Bản AI làm chưa tốt:**
+  > *Sét là hiện tượng tĩnh điện quy mô lớn xảy ra trong mây, và tĩnh điện cũng chính là điện. Loại tinh thể này đã ăn điện để lớn lên. ……Mọi chuyện đã kết thúc mất rồi. Trong khi tôi đang ung dung tận hưởng cuộc sống khép kín của mình thì văn minh nhân loại đã bị sụp đổ.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Sét là hiện tượng tĩnh điện quy mô lớn xảy ra trong các đám mây.*  
+  > *Tĩnh điện.*  
+  > *Điện.*  
+  > *Loại tinh thể này ăn điện để phát triển.*  
+  > *……Thế là hết.*  
+  > *Trong lúc tôi còn đang ung dung ở ẩn, nền văn minh nhân loại đã sụp đổ tan tành.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI thường mắc tật "nối câu" bằng các liên từ bằng phẳng (*"và", "cũng chính là"*, *"trong khi... thì..."*), làm phá nát hoàn toàn nhịp thở ngột ngạt và sự sững sờ của nhân vật.
+  - Người dịch tôn trọng tuyệt đối kỹ thuật ngắt câu cụt: `Tĩnh điện.` / `Điện.` / `Thế là hết.`, tạo hiệu ứng thị giác và nhịp ngắt kịch tính trước khi buông câu kết đắt giá: `"nền văn minh nhân loại đã sụp đổ tan tành"`.
+
+---
+
+### Ví dụ 6: Lỗi dùng từ Hán-Việt kiếm hiệp & Nhấn mạnh quá đà (Over-dramatic Xianxia Diction)
+- **Bản gốc (JP):**
+  > そうして問題を抱えつつも充実した山奥生活を送っていた俺だが、ある日、裏庭で隕石を拾った。小さなクレーターの中に落ちていた隕石はまだ少し熱を帯びていて、それが昨晩の流星群のものだろうという事を推測させた。
+- **Bản AI làm chưa tốt:**
+  > *Cứ thế, dù ôm đồm không ít nỗi niềm nhưng cuộc sống ẩn cư nơi thâm sơn cùng cốc của tôi vẫn trôi qua vô cùng êm ấm. Thế rồi vào một ngày nọ, tôi nhặt được một khối thiên thạch ở sau vườn. Khối thiên thạch nằm trong một hố va chạm nhỏ, hơi nóng vẫn còn vương lại khiến tôi đoán rằng nó rơi xuống từ trận mưa sao băng đêm qua.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Cứ thế, dù ôm đồm không ít nỗi niềm nhưng cuộc sống ẩn cư giữa núi non hẻo lánh của tôi vẫn trôi qua vô cùng êm ấm. Thế rồi vào một ngày nọ, tôi nhặt được một mảnh thiên thạch ở sau vườn. Khối thiên thạch nằm gọn trong một hố va chạm nhỏ, hơi nóng vẫn còn vương lại, khiến tôi đoán rằng nó hẳn rơi xuống từ trận mưa sao băng đêm qua.*
+- **Điểm sáng người dịch cần học tập:**
+  - `山奥生活`: **Tuyệt đối cấm** dùng cụm từ *"nơi thâm sơn cùng cốc"* ❌. Đây là từ Hán-Việt cổ mang tính nhấn mạnh quá đà và sặc mùi truyện kiếm hiệp / tu tiên Trung Quốc. Bối cảnh truyện chỉ là chàng trai sống ẩn dật tại vùng núi Okutama (ngoại ô Tokyo) một cách bình dị, hiện đại. Dịch chuẩn xác: *"giữa núi non hẻo lánh"* (hoặc *"giữa núi rừng"*) vừa dung dị vừa đúng phong cách Light Novel ✅.
+

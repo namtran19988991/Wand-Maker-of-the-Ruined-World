@@ -1,0 +1,136 @@
+# Mẫu Chuẩn Văn Phong Người Dịch (Gold-Standard Human Samples)
+
+> [!IMPORTANT]
+> **Thước đo chuẩn mực (Few-Shot Benchmark):** Dưới đây là các đoạn đối chiếu thực tế giữa nguyên tác tiếng Nhật (JP) từ bộ *Thợ Rèn Trượng Phép Của Thế Giới Đổ Nát (崩壊世界の魔法杖職人 - Chương 01)* và bản dịch tiếng Việt chuẩn của dịch giả con người.
+> AI bắt buộc phải phân tích kỹ **cách ngắt nhịp câu, nghệ thuật dùng từ láy/thành ngữ thuần Việt và cách thoát nghĩa tự nhiên** từ các mẫu này để áp dụng vào bản dịch.
+
+---
+
+## 1. Dẫn Nhập & Khắc Họa Lối Sống Nhân Vật (Thoát Nghĩa Tự Nhiên)
+
+*Phân cảnh giới thiệu hoàn cảnh sống của nhân vật hikikomori yêu thích thủ công.*
+
+- **Bản gốc (JP):**
+  > ネットオークションの良いところは、誰とも顔を合わせず金を稼げる事だ。一人でいるのが好きな俺のような人間には重宝する。
+  > 社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。
+  > 小さな畑、井戸、配達サービス（置き配）、そしてネットオークションがあれば一年中誰とも顔を合わせず生きていける。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Cái hay của việc đấu giá trên mạng là có thể kiếm tiền mà không cần phải chạm mặt bất kỳ ai. Đối với một kẻ thích ở một mình như tôi, nó đúng là một công cụ quý giá.
+  > Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu nổi chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.
+  > Chỉ cần một mảnh vườn nhỏ, một cái giếng, dịch vụ giao hàng (chỉ cần để đồ trước cửa) và các trang đấu giá trực tuyến, tôi có thể sống cả năm trời mà chẳng cần gặp một bóng người.
+
+- **Điểm sáng người dịch cần học tập:**
+  - `色々な職を転々とした` → Không dịch máy thô cứng (*"chuyển hết nghề này sang nghề khác"*), mà dùng cụm từ rất đời thường: `"nhảy đủ thứ việc"`.
+  - `引きこもり` → Chuyển ngữ tinh tế thành `"lui về ở ẩn"`.
+  - `配達サービス（置き配）` → Giải nghĩa gọn gàng: `"dịch vụ giao hàng (chỉ cần để đồ trước cửa)"`.
+  - `誰とも顔を合わせず` → Biến hóa linh hoạt từ `"không cần chạm mặt bất kỳ ai"` sang `"chẳng cần gặp một bóng người"`, tránh lặp từ đơn điệu.
+
+---
+
+## 2. Nghệ Thuật Dùng Từ Láy & Thành Ngữ Thuần Việt (Diction & Idioms)
+
+*Phân cảnh miêu tả công việc sửa chữa đồ cũ và buôn bán vũ khí anime.*
+
+- **Bản gốc (JP):**
+  > 昔から手先の器用さにだけは自信があったから、壊れたアンティークの時計や古い絡繰り人形、鍵が無くなり錆びついた金庫などを安く買い、修理し塗装し直して再出品すると、ギリギリ生きていける程度の稼ぎになった。だが競合相手はどこにでもいるもので、同じような事をしている誰かに目星をつけていた商品を先に買われてしまう事は多かったし、そもそも手頃な商品がいつでも安定して出品されているわけではない。
+  > ...「本格リアル派」と銘打った商品は馬鹿ウケした。俺の懐は潤い、工作器具を買い揃え、素材代を十二分に賄い貯蓄すらできるようになった。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Từ xưa đến giờ, thứ duy nhất tôi tự tin chính là đôi tay khéo léo của mình, thế nên tôi thường mua rẻ mấy món đồ như đồng hồ cổ bị hỏng, mấy con rối karakuri cũ kỹ, hay mấy cái két sắt mất chìa khóa đã hoen gỉ. Sau khi sửa sang, sơn phết lại rồi đăng bán, tôi cũng kiếm được đủ tiền để sống lay lắt qua ngày. Nhưng đối thủ cạnh tranh thì ở đâu cũng có. Lắm lúc món hàng tôi vừa để mắt tới đã bị kẻ khác làm cùng nghề hớt tay trên. Mà vốn dĩ, những món hời như vậy cũng đâu có được rao bán đều đặn mỗi ngày.
+  > ...Những sản phẩm được gán mác "trường phái siêu thực" của tôi bán đắt như tôm tươi. Túi tiền của tôi rủng rỉnh hẳn lên, đủ để sắm sửa thêm dụng cụ, thoải mái chi trả tiền vật liệu và thậm chí còn có của ăn của để.
+
+- **Điểm sáng người dịch cần học tập:**
+  - Khai thác trọn vẹn sức mạnh của thành ngữ và từ láy tiếng Việt:
+    - `ギリギリ生きていける` → Dịch máy là *"kiếm được tiền vừa đủ để sống sót"* ❌; người dịch dùng: `"sống lay lắt qua ngày"` ✅.
+    - `先に買われてしまう` → `"bị kẻ khác... hớt tay trên"` ✅.
+    - `馬鹿ウケした` → Dịch máy là *"rất được đón nhận"* ❌; người dịch dùng: `"bán đắt như tôm tươi"` ✅.
+    - `俺の懐は潤い` → `"Túi tiền của tôi rủng rỉnh hẳn lên"` ✅.
+    - `貯蓄すらできる` → `"có của ăn của để"` ✅.
+
+---
+
+## 3. Thán Từ, Độc Thoại Nội Tâm & Tính Hóm Hỉnh (Humor & Nuance)
+
+*Phân cảnh nhân vật ngây thơ khám phá ra phép thuật từ viên thiên thạch.*
+
+- **Bản gốc (JP):**
+  > 我ながら無邪気なもので、俺は歌声のようにオクタメテオライトの固有振動数と合致する音を出し、オクタメテオライトに触って「おー、ビリビリしてるビリビリしてる。おもしれー！」とはしゃいでいたのだが。
+  > ...ええっ！？
+  > マジじゃん！？
+  > 魔法が出ましたけど！？
+  > す、すげぇーッ！
+  > 俺ははしゃぎまわり、夢中になって決めポーズをしながら魔法を撃ちまくった。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Tôi, với sự ngây thơ của mình, đã thử phát ra âm thanh trùng với tần số đó như đang hát, rồi chạm vào viên Oktameteorite và reo lên: "Ố là la, nó rung tê tê nè, tê tê nè. Vui ghê!".
+  > ...Hả?!
+  > Thiệt luôn?!
+  > Ra chiêu được luôn nè?!
+  > Đ... Đỉnh quááá!
+  > Tôi nhảy cẫng lên vì phấn khích, mải mê tạo dáng và bắn phép liên tục.
+
+- **Điểm sáng người dịch cần học tập:**
+  - Thoại nội tâm và cảm thán đúng chuẩn giới trẻ / độc giả Light Novel:
+    - `「おー、ビリビリしてる...おもしれー！」` → `"Ố là la, nó rung tê tê nè... Vui ghê!"` (tự nhiên, không dịch máy kiểu *"Ồ, nó đang run rẩy, thú vị thật đấy"*).
+    - `マジじゃん！？` → `"Thiệt luôn?!"` (ngắn gọn, đời thường).
+    - `魔法が出ましたけど！？` → `"Ra chiêu được luôn nè?!"` (cực kỳ dí dỏm).
+    - `す、すげぇーッ！` → `"Đ... Đỉnh quááá!"`.
+    - `はしゃぎまわり` → `"nhảy cẫng lên vì phấn khích"`.
+
+---
+
+## 4. Cao Trào Kịch Tính & Nhịp Câu Dồn Dập (Pacing & Tension)
+
+*Phân cảnh nhân vật phát hiện toàn bộ lưới điện bị tinh thể xâm thực và suy luận về thảm họa diệt vong.*
+
+- **Bản gốc (JP):**
+  > 街灯も、自動販売機も、乗り捨てられていた軽トラも、全て！　電気系統が水晶に浸食され壊れていた。今まで安穏と過ごしていた日常が急にホラーに侵されたように、背筋が寒くなる。
+  > ...電気機器を謎の水晶の侵食によって破壊された人類は弱い。インフラが止まり、通信も止まり、連携が絶たれ。
+  > 病院では診察機器やカルテ管理のためのパソコンが止まっただろう。薬や輸血用血液を保存する冷蔵庫が止まったなら、治療もままならない。信号が止まれば交通が麻痺する。そもそも車が動かない。
+  > 農業用のトラクターやスプリンクラーが止まれば食料生産も壊滅的被害を受け、船が止まれば漁業も止まる。飛行機は墜落しただろう。原発は爆発したかも知れない。電気が失われれば、何もかもが失われるのだ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Đèn đường, máy bán hàng tự động, chiếc xe tải nhỏ bị bỏ lại bên đường, tất cả! Hệ thống điện của chúng đều bị tinh thể xâm thực và phá hỏng. Cuộc sống thường nhật yên bình bỗng chốc bị một bộ phim kinh dị xâm chiếm, sống lưng tôi lạnh toát.
+  > ...Nhân loại, khi bị những tinh thể bí ẩn phá hủy các thiết bị điện, trở nên thật yếu ớt. Cơ sở hạ tầng ngừng hoạt động, thông tin liên lạc bị cắt đứt, sự phối hợp bị phá vỡ.
+  > Ở bệnh viện, các thiết bị chẩn đoán và máy tính quản lý hồ sơ bệnh án chắc cũng tê liệt. Nếu tủ lạnh bảo quản thuốc và máu truyền dịch ngừng hoạt động, việc chữa trị cũng không thể tiếp tục. Đèn tín hiệu tắt thì giao thông tắc nghẽn. Mà vốn dĩ xe cũng không chạy được.
+  > Máy cày và hệ thống tưới tiêu nông nghiệp ngừng hoạt động thì sản xuất lương thực cũng chịu thiệt hại nặng nề, tàu thuyền không ra khơi thì ngành thủy sản cũng điêu đứng. Máy bay chắc đã rơi. Nhà máy điện hạt nhân có lẽ đã phát nổ. Khi điện năng biến mất, mọi thứ cũng sẽ biến mất.
+
+- **Điểm sáng người dịch cần học tập:**
+  - Nhịp ngắt câu ngắn, tạo cảm giác dồn dập, căng thẳng, tăng tiến dần độ nghiêm trọng.
+  - Sử dụng các động từ / tính từ giàu hình tượng: `"xâm thực"`, `"lạnh toát"`, `"tê liệt"`, `"tắc nghẽn"`, `"điêu đứng"`.
+
+---
+
+## 5. Kỹ Thuật Ngắt Dòng Tối Giản & Sức Nặng Của Cái Kết (Dramatic Minimalist Ending)
+
+*Phân cảnh kết chương: Nhận thức về sự sụp đổ của nền văn minh.*
+
+- **Bản gốc (JP):**
+  > 雷とは、雲の中で起きる大規模な静電気だ。
+  > 静電気。
+  > 電気。
+  > この水晶は、電気を喰って育つ。
+  > この変わってしまった世界の雨雲は、もはや雷を落とさない。
+  > 代わりに水晶を落とすようになったのだ。
+  > 人類が謳歌する地上だけでなく、空にまで水晶が蔓延っているのならば、この現象は世界中に広がっているに違いない。
+  > もうおしまいだ。
+  > 俺がのんびりと引きこもり生活を満喫している間に、人類文明は崩壊していた。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Sét là hiện tượng tĩnh điện quy mô lớn xảy ra trong các đám mây.
+  > Tĩnh điện.
+  > Điện.
+  > Loại tinh thể này ăn điện để phát triển.
+  > Những đám mây mưa của thế giới đã thay đổi này không còn giáng sét nữa.
+  > Thay vào đó, chúng trút xuống những viên tinh thể.
+  > Nếu tinh thể không chỉ lan tràn trên mặt đất nơi loài người đang tận hưởng cuộc sống, mà còn cả trên bầu trời, thì hiện tượng này chắc chắn đã lan rộng ra toàn thế giới.
+  > Thế là hết.
+  > Trong lúc tôi còn đang ung dung ở ẩn, nền văn minh nhân loại đã sụp đổ tan tành.
+
+- **Điểm sáng người dịch cần học tập:**
+  - Giữ trọn vẹn kỹ thuật ngắt câu cụt định mệnh:
+    - `静電気。` → `Tĩnh điện.`
+    - `電気。` → `Điện.`
+    - `もうおしまいだ。` → Không dịch dông dài (*"Đã kết thúc mất rồi"*), mà dứt khoát: `"Thế là hết."`.
+  - Câu chốt kết chương có sức nặng ngôn từ lớn: `人類文明は崩壊していた` → `"nền văn minh nhân loại đã sụp đổ tan tành"`.

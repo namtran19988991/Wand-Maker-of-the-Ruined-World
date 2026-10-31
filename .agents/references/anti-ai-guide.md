@@ -13,6 +13,7 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 |---|---|---|
 | Chắc chắn cậu ta sẽ trưng ra vẻ mặt cùng thái độ hậm hực khó chịu cho mà xem, thật phiền phức chết đi được | Chắc chắn cậu ta sẽ lại trưng ra vẻ mặt cùng thái độ hậm hực khó chịu đấy, thật là phiền phức | Cụm từ *"cho mà xem"*, *"chết đi được"* là các cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị của văn bản. |
 | Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh, rồi bỗng chốc sững sờ. | Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh rồi bỗng chốc sững sờ. | Sử dụng dấu phẩy ngắt câu vụn vặt không cần thiết, làm mất đi tính liền mạch và tự nhiên của văn bản. |
+| Lạm dụng từ *"lũ"* khi chỉ nhóm (lũ đó, lũ người đó, lũ trẻ, lũ ma vật...) | Dùng từ ngữ tự nhiên: *bọn chúng, chúng, đám người đó, đám trẻ, bọn trẻ, đám ma vật...* | Dịch máy thường rập khuôn các từ chỉ số nhiều (`たち, ら`) thành *"lũ..."* tạo sắc thái hằn học gượng gạo. |
 
 ---
 
@@ -71,6 +72,9 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 | *yêu thú* | *ma thú, quái vật, dã thú, quái thú* |
 | *phụ thân* | *cha* |
 | *mẫu hậu* | *mẹ* |
+| *nói đoạn* | *vừa nói, ... vừa... / nói rồi / vừa dứt lời* |
+| *phò tá* | *hỗ trợ, trợ giúp, giúp đỡ* |
+| *thanh mai trúc mã* | *bạn thuở nhỏ, bạn từ bé* |
 
 
 ---
@@ -179,4 +183,34 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
   > *Cứ thế, dù ôm đồm không ít nỗi niềm nhưng cuộc sống ẩn cư giữa núi non hẻo lánh của tôi vẫn trôi qua vô cùng êm ấm. Thế rồi vào một ngày nọ, tôi nhặt được một mảnh thiên thạch ở sau vườn. Khối thiên thạch nằm gọn trong một hố va chạm nhỏ, hơi nóng vẫn còn vương lại, khiến tôi đoán rằng nó hẳn rơi xuống từ trận mưa sao băng đêm qua.*
 - **Điểm sáng người dịch cần học tập:**
   - `山奥生活`: **Tuyệt đối cấm** dùng cụm từ *"nơi thâm sơn cùng cốc"* ❌. Đây là từ Hán-Việt cổ mang tính nhấn mạnh quá đà và sặc mùi truyện kiếm hiệp / tu tiên Trung Quốc. Bối cảnh truyện chỉ là chàng trai sống ẩn dật tại vùng núi Okutama (ngoại ô Tokyo) một cách bình dị, hiện đại. Dịch chuẩn xác: *"giữa núi non hẻo lánh"* (hoặc *"giữa núi rừng"*) vừa dung dị vừa đúng phong cách Light Novel ✅.
+
+---
+
+### Ví dụ 7: Lỗi dùng liên từ cổ trang truyện Trung Quốc (Chinese-style Transition)
+- **Bản gốc (JP):**
+  > 「まあ、その様子ならそうなんだろうさ。しょうもない男だ」
+  > 言いながら、少女は俺が足元に捨てたヘンデンショーくんに目を留め、拾い上げて調べ出した。
+- **Bản AI làm chưa tốt:**
+  > *"Thôi, nhìn cái điệu bộ này thì đúng là vậy rồi. Đồ đàn ông vô tích sự."*
+  > *Nói đoạn, ánh mắt cô gái dừng lại ở cậu bạn Hendensho đang nằm chỏng chơ dưới chân tôi, bèn cúi xuống nhặt lên ngắm nghía.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *"Thôi, nhìn cái điệu bộ này thì đúng là vậy rồi. Đồ đàn ông vô tích sự."*
+  > *Vừa nói, ánh mắt cô gái vừa dừng lại ở cây trượng Hendensho đang nằm chỏng chơ dưới chân tôi, bèn cúi xuống nhặt lên ngắm nghía.*
+- **Điểm sáng người dịch cần học tập:**
+  - `言いながら`: AI tự tiện dùng liên từ *"Nói đoạn"* ❌. Đây là liên từ cổ trang, mang phong vị truyện chương hồi kiếm hiệp Trung Quốc, hoàn toàn không phù hợp và gây lạc quẻ trong văn phong Light Novel hiện đại.
+  - Người dịch sử dụng cấu trúc tự nhiên, thuần Việt diễn đạt đúng hành động song song: *"Vừa nói, ánh mắt cô gái vừa dừng lại..."* ✅.
+
+---
+
+### Ví dụ 8: Lỗi lặp từ sở hữu thừa & Dùng từ Hán-Việt nhấn mạnh quá đà (Repetitive Pronouns & Over-dramatized Diction)
+- **Bản gốc (JP):**
+  > 私もしばらくは青梅を治めて、この辺りの人を魔物から守っていた。父と母と、妹と、幼馴染が補佐してくれてな。悪くない生活だったよ。モデル雑誌に載ってクラスメイトに持てはやされるより、無辜の人々を襲う魔物をぶっ倒して持てはやされる方が性に合っていた
+- **Bản AI làm chưa tốt:**
+  > *Tôi cũng từng cai quản Ome một thời gian, bảo vệ người dân quanh đây khỏi móng vuốt của đám ma vật. Bố mẹ tôi, em gái tôi và cả người bạn thanh mai trúc mã đã luôn ở bên cạnh phò tá tôi. Cuộc sống khi ấy cũng chẳng đến nỗi tệ...*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Tôi cũng từng cai quản Ome một thời gian, bảo vệ người dân quanh đây khỏi móng vuốt của đám ma vật. Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi. Cuộc sống khi ấy cũng chẳng đến nỗi tệ...*
+- **Điểm sáng người dịch cần học tập:**
+  - **Lặp từ thừa thãi:** Cụm *"Bố mẹ tôi, em gái tôi..."* lặp lại từ *"tôi"* liên tục khiến câu văn lê thê, đậm mùi dịch máy. Người dịch tinh gọn gàng, tự nhiên: *"Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi"*.
+  - `幼馴染`: Không dùng từ sặc mùi kiếm hiệp/ngôn tình Trung Quốc là *"thanh mai trúc mã"* ❌; ưu tiên từ ngữ Light Novel đời thường: *"bạn thuở nhỏ"* ✅.
+  - `補佐`: Không dùng từ nhấn mạnh quá đà mang âm hưởng cung đình/vua tôi là *"phò tá"* ❌; trong bối cảnh đời thường gia đình và bạn bè san sẻ giúp đỡ nhau, bắt buộc dùng từ tự nhiên: *"hỗ trợ / trợ giúp / giúp đỡ"* ✅.
 

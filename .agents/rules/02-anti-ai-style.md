@@ -17,7 +17,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 2. **Cấm bôi vẽ & Phóng tác sến sẩm (No Over-Embellishment):**
    - Bám sát 100% dung lượng ý và sự mộc mạc nguyên tác. Tuyệt đối không tự ý chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật.
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp Trung Quốc:**
-   - Tuyệt đối cấm dùng từ ngữ truyện mạng Trung Quốc (*gia hỏa, tiểu tử, yêu thú, sát khí tràn ngập, sắc mặt khó coi...*) trong tiểu thuyết Light Novel Fantasy.
+   - Tuyệt đối cấm dùng từ ngữ truyện mạng Trung Quốc (*gia hỏa, tiểu tử, yêu thú, nói đoạn, sát khí tràn ngập, sắc mặt khó coi...*) trong tiểu thuyết Light Novel Fantasy.
 4. **Văn phong thuần Việt, biến hóa nhịp điệu & giàu từ láy:**
    - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng; chủ động sử dụng hệ thống từ láy gợi cảm và từ tượng thanh tiếng Việt.
 

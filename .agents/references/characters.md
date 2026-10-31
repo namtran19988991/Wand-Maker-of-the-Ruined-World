@@ -16,4 +16,5 @@
 
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
-| 俺 (Chưa rõ tên thật) | Tôi (Nhân vật chính) | Thợ chế tác thủ công khéo tay, sống ẩn dật (hikikomori) tại Okutama, rèn trượng phép từ thiên thạch. |
+| 大利 賢師 (Oori Kenji) / 俺 | Oori Kenji / Tôi (Nhân vật chính) | Thợ chế tác thủ công khéo tay, sống ẩn dật (hikikomori) tại Okutama, tự chế trượng phép từ thiên thạch và tinh thể. |
+| 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Thiếu nữ tóc đen dài buộc sau lưng, độ tuổi học sinh cấp ba, từng làm người mẫu tạp chí. Mang thể chất tích điện sống sót sau thảm họa, sở hữu viên ngọc lam thi triển ma pháp băng, người cai quản vùng Ome. |

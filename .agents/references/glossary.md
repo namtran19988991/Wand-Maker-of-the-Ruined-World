@@ -40,12 +40,18 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 ---
 
-## 2. Ma Pháp & Thuộc Tính
+## 2. Ma Pháp & Thuộc Tính & Danh Từ Đại Diện
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
 |---|---|---|---|
 | オクタメテオライト | Oktameteorite | Khoáng thạch ma pháp | Tinh thể vũ trụ rơi xuống Okutama, độ cứng Mohs 11, màu lam xám, cộng hưởng tần số phát ra tia ma pháp. |
 | 水晶 (電波/電気を喰う結晶) | Tinh thể ăn điện | Dị tượng / Tinh thể bí ẩn | Tinh thể màu trắng sữa ký sinh phá hủy mạch điện, rơi từ mây mưa thay cho sấm sét. |
+| ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà đa dụng do nhân vật chính chế tác từ tinh thể ở trạm biến áp Okutama theo cấu trúc cầu hai lớp. |
+| 魔法石 | Ma thạch | Khoáng vật ma pháp | Khoáng thạch có khả năng phóng chùm tia ma pháp khi được kích thích bằng rung chấn âm thanh đúng tần số riêng. |
+| グレムリン | Gremlin | Tinh thể / Bào tử ma thạch | Tinh thể ăn điện phá hủy máy móc, sinh sôi từ bào tử của ma thạch rơi từ mưa sao băng Shantak. |
+| 魔女 | Phù Thủy | Danh xưng / Thân phận | Phụ nữ sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
+| 魔法使い | Pháp sư | Danh xưng / Thân phận | Đàn ông sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
+| オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm khảo cổ / kỹ thuật | Chỉ những đồ vật mang kỹ thuật gia công và tính năng vượt xa hiểu biết của thời đại đó. |
 
 ---
 
@@ -54,6 +60,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
 |---|---|---|---|
 | モース硬度11 | Độ cứng Mohs 11 | Khái niệm vật lý | Độ cứng vượt trội hơn cả kim cương (độ cứng 10). |
+| 魔法生物 | Sinh vật ma pháp | Sinh vật huyền bí | Động vật hoang dã mang đá quý trên cơ thể sau thảm họa tinh thể, dùng tiếng kêu để kích hoạt ma pháp. |
+| 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang viên ngọc đỏ hai lớp trên trán, có khả năng phóng chùm tia sáng. |
+| 魔物 | Ma vật | Quái vật biến dị | Sinh vật biến dị do Gremlin hoặc động vật hấp thụ ma lực, sở hữu kích thước to lớn và ma pháp nguy hiểm. |
+| シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Trận mưa sao băng rơi xuống Trái Đất ngày 4 tháng 4 mang theo ma thạch gây ra thảm họa Gremlin. |
 
 ---
 
@@ -62,4 +72,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
 |---|---|---|---|
 | 奥多摩 (Okutama) | Okutama | Địa danh | Vùng đồi núi phía tây Tokyo, nơi nhân vật chính thuê nhà sống ẩn dật. |
+| 青梅 (Ome) | Ome | Địa danh | Thành phố tiếp giáp Okutama ở phía Tây Tokyo, nơi bị ma vật tàn phá và được cai quản bởi Lam Phù Thủy. |
+| 奥多摩変電所 (Okutama Hendensho) | Trạm biến áp Okutama | Địa danh | Trạm biến áp tại Okutama, nơi nhân vật chính đến thu thập tinh thể điện. |
 | 東京都 (Tokyo-to) | Tokyo | Địa danh | Thủ đô Nhật Bản. |

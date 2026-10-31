@@ -36,6 +36,24 @@ Trong nguyên tác tiếng Nhật, tác giả thường viết lời thoại c�
     - Ví dụ 2: khi nhắc đến tính xấu. Lựa chọn cho phù hợp với ngữ cảnh liên quan
         + Có thể dùng: "Vì tôi là một kẻ lười biếng"
         + Hoặc có thể dùng: "Vì tôi là một người lười biếng"
+ - **Đại từ chỉ người thứ ba khi nhân vật chính kể/dẫn chuyện:**
+    - Khi nhân vật chính (ngôi thứ nhất "tôi") dẫn truyện hoặc độc thoại nhắc đến người khác, bắt buộc dùng các đại từ đầy đủ: **`cô ấy`**, **`anh ấy`**, **`cô ta`**, **`anh ta`** (hoặc `cô gái`, `chàng trai`, tên nhân vật).
+    - **Hạn chế dùng trơ trọi `cô`, `anh`** trong câu văn dẫn chuyện/độc thoại (tránh gây cảm giác cụt ngủn hoặc nhầm lẫn sang lối gọi đối thoại trực tiếp).
+        - *Ví dụ 1:*
+            + Sai: *"Giọng điệu cô trầm xuống nhưng đầy vẻ quả quyết..."*
+            + Đúng: *"Giọng điệu cô ấy trầm xuống nhưng đầy vẻ quả quyết..."*
+        - *Ví dụ 2:*
+            + Sai: *"Tôi thèm khóc lóc trước mặt cô lắm đấy chắc!"*
+            + Đúng: *"Tôi thèm khóc lóc trước mặt cô ta lắm đấy chắc!"*
+        - *Ví dụ 3:*
+            + Sai: *"Nơi cô gái dẫn tôi đến xem chừng là căn cứ của cô."*
+            + Đúng: *"Nơi cô gái dẫn tôi đến xem chừng là căn cứ của cô ấy."*
+ - **Hạn chế dùng từ "lũ" khi chỉ một nhóm (người, sinh vật, đối tượng):**
+    - Tránh thói quen dịch máy hoặc lạm dụng từ "lũ" (dễ mang sắc thái hằn học quá mức hoặc gượng gạo). Ưu tiên sử dụng các từ chỉ tập hợp tự nhiên, chuẩn mực và đúng ngữ cảnh:
+        - *lũ đó* => **`bọn chúng`** / **`chúng`**
+        - *lũ người đó* => **`đám người đó`** / **`nhóm người đó`**
+        - *lũ trẻ* => **`đám trẻ`** / **`bọn trẻ`** / **`mấy đứa nhỏ`**
+        - *lũ quái vật / lũ thú rừng* => **`đám quái vật / đám thú rừng`** / **`bọn quái vật`**
 ---
 
 ## 4. Miêu Tả Cảm Xúc & Ngoại Truyện (Side Stories)
@@ -50,15 +68,14 @@ Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật nữ:
 
 Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyển sang tiếng Việt, AI bắt buộc phải phân loại chính xác:
 
-1. **Khi nào ĐƯỢC GIỮ dấu `『』`:**
-   - Chỉ giữ khi câu mang ý nghĩa **định danh / diễn giải chính thức danh hiệu, tên riêng đặc thù** của đối tượng đó:
-     - *Ví dụ:* `được gọi là 『Thất Sắc Thần』`
-     - *Ví dụ:* `quán mang tên là 『Quán Vũ Khúc Cẩm Miêu』`
-     - *Ví dụ:* `thanh kiếm mang danh 『Trảm Lôi Kiếm』`
+1. **Khi nào dấu `『』` cần được THAY THẾ:**
+   - Chỉ giữ khi câu mang ý nghĩa **định danh / diễn giải chính thức danh hiệu, tên riêng đặc thù** của đối tượng đó dấu `『』` sẽ được thay thế thành `""` hoặc `''` nếu trong đoạn hội thoại:
+     - *Ví dụ:* `cô gái ấy được gọi là "Phù Thủy Ome"`
+     - *Ví dụ:* `"có thể anh chưa biết, người ta gọi tôi là 'Phù Thủy Ome'"`
 2. **Khi nào BẮT BUỘC BỎ dấu `『』`:**
    - Nếu câu chỉ nhắc đến đối tượng như một **bổ ngữ thông thường** trong câu trần thuật:
-     - ❌ *Sai:* `Dale tiến đến đền thờ của 『Hoàng Thần Asfar』 để làm lễ.`
-     - ✅ *Đúng:* `Dale tiến đến đền thờ của Hoàng Thần Asfar để làm lễ.`
+     - ❌ *Sai:* `Tôi và 『Phù Thủy Ome』cùng bước vào trong nhà.`
+     - ✅ *Đúng:* `Tôi và Phù Thủy Ome cùng bước vào trong nhà.`
 
 ---
 

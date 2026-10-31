@@ -58,6 +58,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔法語 | Ma pháp ngữ | Khái niệm ma pháp / Ngôn ngữ | Ngôn ngữ ma pháp có ngữ pháp và ngữ cảnh riêng, do các nhà ngôn ngữ học nghiên cứu tổng hợp từ cách phát âm ma thuật của ma vật. Có ít nhất 7 âm tiết chỉ có vòm họng biến dị của phù thủy/pháp sư mới phát âm được. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp mặt định kỳ giữa các phù thủy tại khu vực Tokyo và phụ cận. |
 | 豊穣の魔法 | ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, có khả năng kích thích cây trồng phát triển thần tốc, tăng vọt sản lượng hoa màu nông nghiệp. |
+| ヴァアラー系統 | Hệ Vaalar | Hệ ma pháp | Hệ ma pháp chứa các âm phát âm bất khả mà Lam Phù Thủy sử dụng khi niệm chú. |
+| デーニッ系統 | Hệ Daenikh | Hệ ma pháp | Hệ ma pháp về máu do Hấp Huyết Pháp Sư sử dụng, trong đó có ma pháp tự cường hóa năng lực thể chất. |
+| 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật / Nghiên cứu ma pháp | Kỹ thuật phân tích ma pháp ngữ, né tránh các âm phát âm bất khả để tái cấu trúc câu thần chú bằng từ ngữ con người có thể phát âm được, giúp người bình thường thi triển được ma pháp tương đương. |
 
 ---
 
@@ -72,6 +75,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Trận mưa sao băng rơi xuống Trái Đất ngày 4 tháng 4 mang theo ma thạch gây ra thảm họa Gremlin. |
 | 怪獣 | Quái thú (Kaiju) | Sinh vật biến dị khổng lồ | Sinh vật đột biến to lớn vượt trội (dài hơn 100m), hình dạng như T-Rex đen đứng bằng hai chân, biết dùng công trình làm vũ khí và bắn tia năng lượng từ chóp đuôi. |
 | 生体電流 | Dòng điện sinh học | Khái niệm sinh học / Ma lực | Lượng điện cực nhỏ tự nhiên trong cơ thể con người, tác động sinh ra ma lực ở mức độ nhẹ tự đào thải mà không gây hại cho sức khỏe. |
+| オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Loài chồn nhỏ có bộ lông màu trắng muốt vào mùa đông. Dạng hình thể hiện tại của Ohinata Kei do tai nạn ma pháp phát nổ khi tự niệm thử thần chú biến thân thành rồng. |
+| フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn thuần hóa làm thú cảnh có lông trắng, thoạt đầu bị Kenji nhìn nhầm với Kei. |
 
 ---
 
@@ -92,3 +97,4 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 東京魔女集会 | Hội Nghị Phù Thủy Tokyo | Tổ chức / Chính trị | Tổ chức liên minh do Mục Ngọc Phù Thủy khởi xướng và Hấp Huyết Pháp Sư củng cố nhằm phân chia địa bàn, giữ gìn trị an, viện trợ vật tư và cứu trợ người tị nạn tại Tokyo sau thảm họa Gremlin. |
 | あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Thành phố ở phía tây Tokyo, nơi tổ chức buổi họp mặt bất thường của Hội Nghị Phù Thủy Tokyo ngay sau biến cố đại quái thú tấn công. |
 | 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận ở phía đông Tokyo, nơi có vùng đất khai hoang sản xuất nông nghiệp bị đám ma vật cày xới tàn phá nặng nề. |
+| 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Tỉnh thuộc vùng Chubu của Nhật Bản, quê hương của nhân vật chính Oori Kenji, nổi tiếng với món thịt cốt lết sốt miso (misokatsu). |

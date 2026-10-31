@@ -216,11 +216,11 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 - **Bản gốc (JP):**
   > 私もしばらくは青梅を治めて、この辺りの人を魔物から守っていた。父と母と、妹と、幼馴染が補佐してくれてな。悪くない生活だったよ。モデル雑誌に載ってクラスメイトに持てはやされるより、無辜の人々を襲う魔物をぶっ倒して持てはやされる方が性に合っていた
 - **Bản AI làm chưa tốt:**
-  > *Tôi cũng từng cai quản Ome một thời gian, bảo vệ người dân quanh đây khỏi móng vuốt của đám ma vật. Bố mẹ tôi, em gái tôi và cả người bạn thanh mai trúc mã đã luôn ở bên cạnh phò tá tôi. Cuộc sống khi ấy cũng chẳng đến nỗi tệ...*
+  > *Tôi cũng từng cai quản Ome một thời gian, bảo vệ người dân quanh đây khỏi móng vuốt của đám ma vật. Cha mẹ tôi, em gái tôi và cả người bạn thanh mai trúc mã đã luôn ở bên cạnh phò tá tôi. Cuộc sống khi ấy cũng chẳng đến nỗi tệ...*
 - **Bản dịch chuẩn người dịch (VI):**
   > *Tôi cũng từng cai quản Ome một thời gian, bảo vệ người dân quanh đây khỏi móng vuốt của đám ma vật. Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi. Cuộc sống khi ấy cũng chẳng đến nỗi tệ...*
 - **Điểm sáng người dịch cần học tập:**
-  - **Lặp từ thừa thãi:** Cụm *"Bố mẹ tôi, em gái tôi..."* lặp lại từ *"tôi"* liên tục khiến câu văn lê thê, đậm mùi dịch máy. Người dịch tinh gọn gàng, tự nhiên: *"Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi"*.
+  - **Lặp từ thừa thãi:** Cụm *"Cha mẹ tôi, em gái tôi..."* lặp lại từ *"tôi"* liên tục khiến câu văn lê thê, đậm mùi dịch máy. Người dịch tinh gọn gàng, tự nhiên: *"Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi"*.
   - `幼馴染`: Không dùng từ sặc mùi kiếm hiệp/ngôn tình Trung Quốc là *"thanh mai trúc mã"* ❌; ưu tiên từ ngữ Light Novel đời thường: *"bạn thuở nhỏ"* ✅.
   - `補佐`: Không dùng từ nhấn mạnh quá đà mang âm hưởng cung đình/vua tôi là *"phò tá"* ❌; trong bối cảnh đời thường gia đình và bạn bè san sẻ giúp đỡ nhau, bắt buộc dùng từ tự nhiên: *"hỗ trợ / trợ giúp / giúp đỡ"* ✅.
 

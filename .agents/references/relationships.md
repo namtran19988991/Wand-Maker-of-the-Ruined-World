@@ -26,5 +26,10 @@
 | Tiên Tri Pháp Sư | Lam Phù Thủy | tôi (俺) / bé (khi thoái lui) | cô (お前) / Lam Phù Thủy (青の魔女) / tiểu thư Lam Phù Thủy (青の魔女様) | Xưng hô tôi - cô. Tiên Tri Pháp Sư tính tình rệu rã, kiệt sức vì lo nạn đói cho 3 triệu dân, muốn mượn Kyanos để khuếch đại ma pháp phì nhiêu. Sau khi dùng ma pháp tiên tri thì bị ma lực chảy ngược xưng "bé", nói ngọng như trẻ con (Chương 7). |
 | Mục Ngọc Phù Thủy | Tiên Tri Pháp Sư | tôi | ông / Tiên Tri | Xưng hô tôi - ông. Mục Ngọc Phù Thủy là người điều phối, nói đỡ giúp Lam Phù Thủy khi mượn tài liệu ma pháp ngữ (Chương 7). |
 | Tiên Tri Pháp Sư | Mục Ngọc Phù Thủy | tôi | cô / Mục Ngọc Phù Thủy | Xưng hô tôi - cô (Chương 7). |
+| Oori Kenji (Tôi) | Ohinata Kei | tôi (俺) | Giáo sư Ohinata (大日向教授) / em (khi nói chuyện), con bé / Giáo sư Chồn Tuyết (trong độc thoại) | Kenji bất ngờ khi tài liệu ma pháp ngữ lại là một nhà nghiên cứu 12 tuổi bị biến thành chồn tuyết. Ban đầu gọi kính cẩn là "Giáo sư Ohinata", khi phát hiện là đứa trẻ 12 tuổi thì chuyển sang xưng "tôi - em" của người lớn với con nít, tính tình vụng giao tiếp nên từ chối kết bạn thô bạo, nhưng nể phục ý chí kiên định và tài năng thần đồng của Kei (Chương 8). |
+| Ohinata Kei | Oori Kenji (Tôi) | em (私) | anh / Oori-san (大利さん) | Kei 12 tuổi, học giả thần đồng nhưng tính tình hồn nhiên, lễ phép, xưng em gọi Oori-san. Tò mò và muốn kết bạn với Kenji vì cùng đam mê nghiên cứu ma pháp, kiên nhẫn giảng bài 90 phút về ngôn ngữ ma pháp học (Chương 8). |
+| Lam Phù Thủy | Ohinata Kei | tôi (私) | Kei-chan (慧ちゃん) | Lam Phù Thủy cực kỳ cưng chiều và tin tưởng Kei vô điều kiện vì Kei là người sinh ra và lớn lên ở Ome, dẫn thẳng Kei tới chỗ Kenji mà không hề giấu giếm (Chương 8). |
+| Ohinata Kei | Lam Phù Thủy | em (私) | Lam Phù Thủy-san (青の魔女さん) | Kei kính trọng và thân thiết với Lam Phù Thủy, gọi bằng danh xưng kèm hậu tố -san (Chương 8). |
+| Ohinata Kei | Hấp Huyết Pháp Sư | cháu / em (私) | bác Hấp Huyết (吸血さん) / Hấp Huyết Pháp Sư (吸血の魔法使い) | Bác Hấp Huyết là người quen của cha Kei, người khởi xướng và hỗ trợ thu thập 72 mẫu thần chú cho nhóm nghiên cứu ma pháp ngữ (Chương 8). |
 
 

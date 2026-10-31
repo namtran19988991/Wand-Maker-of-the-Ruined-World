@@ -37,9 +37,9 @@ Người dịch thực thụ luôn biết cách biến hóa nhịp điệu:
        - *Người dịch:* `"Tôi chẳng cần phải lén lút lẻn vào bãi phế liệu để lượm nhặt vật liệu nữa mà có thể mua trực tuyến, thậm chí còn tậu hẳn một góc đồi để tự do đốn gỗ mang về."`
        - *Phân tích:* Từ *"mà"* đã đóng vai trò liên từ nối giữa hai vế câu nên không cần dấu phẩy phía trước; chỉ đặt dấu phẩy trước *"thậm chí"* để tạo điểm ngắt nhịp điệu nhằm nhấn mạnh ý bổ sung.
      * *Ví dụ 2 (Dùng liên từ thay cho dấu phẩy ngắt vụn):*
-       - *Sai lầm của AI:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép, thành thử chẳng thể làm gắt được, nghĩ mà tức anh ách."`
-       - *Người dịch:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép nên thành thử chẳng thể làm gắt được, nghĩ mà tức anh ách."`
-       - *Phân tích:* Chủ động dùng liên từ nối *"nên"* để liên kết vế nguyên nhân - kết quả (*"bán đồ không phép nên thành thử..."*), giúp loại bỏ dấu phẩy ngắt câu vụn vặt và câu văn đọc liền mạch, trôi chảy hơn.
+       - *Sai lầm của AI:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép, thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
+       - *Người dịch:* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép nên thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
+       - *Phân tích:* Chủ động dùng liên từ nối *"nên"* để liên kết vế nguyên nhân - kết quả (*"bán đồ không phép nên thành ra..."*), giúp loại bỏ dấu phẩy ngắt câu vụn vặt và câu văn đọc liền mạch, trôi chảy hơn.
 2. **Thể hiện cảm xúc & Khoảng lặng nội tâm:**
    - Dùng câu cảm thán ngắn để khắc họa phản ứng tự nhiên của con người thay vì bôi vẽ từ ngữ:
      * *Sai lầm của AI:* `"Chết tiệt thật đấy"` ❌ → *Người dịch:* `"Chết tiệt..."` ✅

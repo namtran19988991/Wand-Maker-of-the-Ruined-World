@@ -58,9 +58,13 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔法語 | Ma pháp ngữ | Khái niệm ma pháp / Ngôn ngữ | Ngôn ngữ ma pháp có ngữ pháp và ngữ cảnh riêng, do các nhà ngôn ngữ học nghiên cứu tổng hợp từ cách phát âm ma thuật của ma vật. Có ít nhất 7 âm tiết chỉ có vòm họng biến dị của phù thủy/pháp sư mới phát âm được. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp mặt định kỳ giữa các phù thủy tại khu vực Tokyo và phụ cận. |
 | 豊穣の魔法 | ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, có khả năng kích thích cây trồng phát triển thần tốc, tăng vọt sản lượng hoa màu nông nghiệp. |
-| ヴァアラー系統 | Hệ Vaalar | Hệ ma pháp | Hệ ma pháp chứa các âm phát âm bất khả mà Lam Phù Thủy sử dụng khi niệm chú. |
+| ヴァアラー系統 | Hệ Vaara | Hệ ma pháp | Hệ ma pháp chứa các âm không thể phát âm mà Lam Phù Thủy sử dụng khi niệm chú. |
 | デーニッ系統 | Hệ Daenikh | Hệ ma pháp | Hệ ma pháp về máu do Hấp Huyết Pháp Sư sử dụng, trong đó có ma pháp tự cường hóa năng lực thể chất. |
-| 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật / Nghiên cứu ma pháp | Kỹ thuật phân tích ma pháp ngữ, né tránh các âm phát âm bất khả để tái cấu trúc câu thần chú bằng từ ngữ con người có thể phát âm được, giúp người bình thường thi triển được ma pháp tương đương. |
+| 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật / Nghiên cứu ma pháp | Kỹ thuật phân tích ma pháp ngữ, né tránh các âm không thể phát âm để tái cấu trúc câu thần chú bằng từ ngữ con người có thể phát âm được, giúp người bình thường thi triển được ma pháp tương đương. |
+| 安全音 | Âm an toàn | Ngữ âm học ma pháp / Kỹ thuật an toàn | Âm xát ngắn được các nhà ngôn ngữ ma pháp học chèn vào đầu câu khi nói ma pháp ngữ để làm sai phát âm, ngăn ngừa ma pháp phát nổ ngoài ý muốn khi đàm thoại thường ngày. |
+| 吉田予想 | Giả thuyết Yoshida | Học thuyết ngôn ngữ ma pháp | Giả thuyết do cố Trợ lý Giáo sư Yoshida khởi xướng, cho rằng ngoài 7 âm không thể phát âm đã biết còn có thêm 5 âm không thể phát âm khác, tổng cộng 12 âm. |
+| 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Dạng Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép đặc biệt do Kenji chế tác cho Giáo sư Ohinata từ viên Gremlin 28mm ở nhà máy nhiệt điện Yokohama, gia công theo cấu trúc fractal thập nhị diện đều đúc trong nhựa hình thoi. Cần niệm 2 lần mới kích hoạt (khóa an toàn tự nhiên) và triệt giảm uy lực cực đại (1/1000) nhằm triệt tiêu nguy cơ tử vong trong các thử nghiệm niệm chú. Cán trượng dài 120cm bằng gỗ hông khắc huy hiệu trường đại học của cha Kei. |
+| 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ mềm, siêu nhẹ sản xuất nội địa Nhật Bản, đánh bóng có ánh sáng đẹp, dùng làm cán cho cây trượng Aleister. |
 
 ---
 

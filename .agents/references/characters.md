@@ -18,3 +18,5 @@
 |---|---|---|
 | 大利 賢師 (Oori Kenji) / 俺 | Oori Kenji / Tôi (Nhân vật chính) | Thợ chế tác thủ công khéo tay, sống ẩn dật (hikikomori) tại Okutama, tự chế trượng phép từ thiên thạch và tinh thể. |
 | 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Thiếu nữ tóc đen dài buộc sau lưng, độ tuổi học sinh cấp ba, từng làm người mẫu tạp chí. Mang thể chất tích điện sống sót sau thảm họa, sở hữu viên ngọc lam thi triển ma pháp băng, người cai quản vùng Ome. |
+| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Một phù thủy tập hợp các kỹ sư còn sống sót để nghiên cứu đặc tính và cách gia công ma thạch Gremlin. |
+| 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư từng sở hữu ma thạch lam, đã bị Lam Phù Thủy tiêu diệt trong một cuộc giao tranh đẫm máu. |

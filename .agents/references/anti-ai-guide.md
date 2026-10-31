@@ -14,6 +14,10 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Chắc chắn cậu ta sẽ trưng ra vẻ mặt cùng thái độ hậm hực khó chịu cho mà xem, thật phiền phức chết đi được | Chắc chắn cậu ta sẽ lại trưng ra vẻ mặt cùng thái độ hậm hực khó chịu đấy, thật là phiền phức | Cụm từ *"cho mà xem"*, *"chết đi được"* là các cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị của văn bản. |
 | Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh, rồi bỗng chốc sững sờ. | Ngỡ rằng có con thú nhỏ nào bị mùi thơm dẫn dụ tới, Dale đưa mắt nhìn về hướng phát ra âm thanh rồi bỗng chốc sững sờ. | Sử dụng dấu phẩy ngắt câu vụn vặt không cần thiết, làm mất đi tính liền mạch và tự nhiên của văn bản. |
 | Lạm dụng từ *"lũ"* khi chỉ nhóm (lũ đó, lũ người đó, lũ trẻ, lũ ma vật...) | Dùng từ ngữ tự nhiên: *bọn chúng, chúng, đám người đó, đám trẻ, bọn trẻ, đám ma vật...* | Dịch máy thường rập khuôn các từ chỉ số nhiều (`たち, ら`) thành *"lũ..."* tạo sắc thái hằn học gượng gạo. |
+| Dịch `いざという時` thành từ Hán-Việt cổ / khô cứng: *phòng khi hữu sự, lúc hữu sự* | Dùng khẩu ngữ tự nhiên, hợp ngữ cảnh hiện đại: *khi có biến, phòng khi có biến, lỡ có biến* | Từ *"hữu sự"* quá cổ kính và trịnh trọng, gây lạc quẻ với giọng văn đời thường của giới trẻ / nhân vật Light Novel hiện đại. |
+| Lạm dụng từ văn học cũ/sách vở khi dịch cấu trúc `〜ようとする / 〜しようとする`: *toan làm... (toan vặn, toan nói, toan bước...)* | Dùng ngôn ngữ tự nhiên đời thường: *thử làm, định làm, tính làm, chuẩn bị làm...* | Từ *"toan"* là từ văn học cũ, tạo cảm giác sến súa và thiếu tự nhiên; cần ưu tiên khẩu ngữ linh hoạt, gần gũi đời sống. |
+| Thêm thắt các đuôi cảm thán tô vẽ quá đà: *...lắm chứ bộ, ...chứ bộ* | Giữ ngữ khí vừa đủ, tự nhiên: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu, bôi vẽ quá đà không cần thiết làm mất đi sự gãy gọn, tự nhiên của câu văn. |
+| Lạm dụng từ *"đúng chuẩn"* khi dịch miêu tả tính chất (`っぽい / らしい`): *đúng chuẩn thiếu nữ, đúng chuẩn quý tộc...* | Dùng cách diễn đạt tự nhiên, giàu sức gợi: *đậm nét thiếu nữ, đậm chất thiếu nữ, toát lên vẻ...* | Từ *"đúng chuẩn"* là sáo ngữ máy móc của AI, làm văn phong bị cứng nhắc như bảng tiêu chí kỹ thuật thay vì văn học nghệ thuật. |
 
 ---
 
@@ -96,6 +100,12 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
      - Tâm sự người cha sắp mất gửi con: Dịu dàng, mộc mạc, tha thiết, xót xa, không cường điệu.
      - Độc thoại của Dale: Đời thường, hóm hỉnh, cuồng con gái.
      - Câu khẳng định: `だから、大丈夫。` → *"Bởi vậy, sẽ không sao đâu."* (KHÔNG tự bịa thành: *"Vì thế, con đừng sợ hãi điều gì cả"*).
+4. **Vừa đủ ý, không tô vẽ rườm rà (Concise & Natural Diction):**
+   - Tuyệt đối tránh thói quen chèn các từ nhấn mạnh, lặp từ hoặc kéo dài câu gây rườm rà, nặng nề văn bản:
+     - `ここは俺が一肌脱ぎますか` → *"Thôi thì để tôi giúp một tay vậy."* (CẤM tô vẽ lòng vòng thành: *"Thôi thì phen này đành để tôi ra tay giúp một phen vậy"*).
+     - `山奥で一人暮らし` → *"sống một mình trên núi"* (CẤM bôi vẽ sến súa, bi lụy thành: *"sống thui thủi một mình giữa chốn núi rừng"*).
+   - Câu văn cần diễn đạt trọn vẹn, gãy gọn, đúng bản chất ý gốc mà không cần phải nhồi nhét thêm từ ngữ màu mè.
+
 
 ---
 
@@ -213,4 +223,18 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
   - **Lặp từ thừa thãi:** Cụm *"Bố mẹ tôi, em gái tôi..."* lặp lại từ *"tôi"* liên tục khiến câu văn lê thê, đậm mùi dịch máy. Người dịch tinh gọn gàng, tự nhiên: *"Cha mẹ, em gái và cả người bạn thuở nhỏ đã luôn ở bên cạnh hỗ trợ tôi"*.
   - `幼馴染`: Không dùng từ sặc mùi kiếm hiệp/ngôn tình Trung Quốc là *"thanh mai trúc mã"* ❌; ưu tiên từ ngữ Light Novel đời thường: *"bạn thuở nhỏ"* ✅.
   - `補佐`: Không dùng từ nhấn mạnh quá đà mang âm hưởng cung đình/vua tôi là *"phò tá"* ❌; trong bối cảnh đời thường gia đình và bạn bè san sẻ giúp đỡ nhau, bắt buộc dùng từ tự nhiên: *"hỗ trợ / trợ giúp / giúp đỡ"* ✅.
+
+---
+
+### Ví dụ 9: Lỗi dùng từ Hán-Việt cổ cứng nhắc thay vì khẩu ngữ tự nhiên (Idiomatic Diction vs Archaic Chinese-Vietnamese)
+- **Bản gốc (JP):**
+  > いざという時の逃走ルートを考えて目線で裏口を探していると、窓際の棚にオルゴールが置いてあるのを見つけた。
+- **Bản AI làm chưa tốt:**
+  > *Trong lúc đảo mắt tìm cửa sau để phòng sẵn đường thoát thân phòng khi hữu sự, tôi chợt thấy một chiếc hộp âm nhạc đặt trên kệ cạnh cửa sổ...*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Trong lúc đảo mắt tìm cửa sau để phòng sẵn đường thoát thân khi có biến, tôi chợt thấy một chiếc hộp âm nhạc đặt trên kệ cạnh cửa sổ...*
+- **Điểm sáng người dịch cần học tập:**
+  - `いざという時`: Dịch máy thường chuyển thành các từ ngữ cứng nhắc, mang màu sắc văn kiện hoặc Hán-Việt cổ như *"phòng khi hữu sự"*, *"lúc nguy cấp"* ❌.
+  - Người dịch nắm bắt tâm lý nhân vật trẻ tuổi (đặc biệt là otaku/thanh niên hiện đại), chọn cách diễn đạt thuần Việt đậm chất đời thường: **"khi có biến"** (hoặc *"lỡ có biến"*) ✅, vừa tự nhiên, giàu sức sống vừa đúng chất hóm hỉnh của Light Novel.
+
 

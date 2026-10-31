@@ -18,7 +18,7 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Mốc thời gian |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, độc thoại nội tâm. |
-| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo | Kenji nhát gan, khiếp sợ trước vũ lực và thái độ lạnh lùng của Lam Phù Thủy, xưng hô lễ phép, ngập ngừng (từ Chương 3). |
-| Lam Phù Thủy | Oori Kenji | tôi (私) | anh (お前) / Oori (大利) | Phong thái lạnh lùng, sắc bén của người cai quản Ome, gọi Kenji là "anh" / "Oori" (từ Chương 3). |
+| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo | Kenji nhát gan, vụng về giao tiếp, xưng hô lễ phép, ngập ngừng; sau khi sửa hộp nhạc Ai-chan thì trở thành đối tác: Kenji chế tạo trượng, Lam Phù Thủy làm đại lý/đầu mối phân phối và tiếp tế lương thực (từ Chương 3, Chương 4). |
+| Lam Phù Thủy | Oori Kenji | tôi (私) | anh (お前) / Oori (大利) | Phong thái lạnh lùng sắc bén nhưng trọng tình nghĩa; sau khi được Kenji sửa hộp nhạc kỷ vật của em gái thì trở nên hòa nhã, nhận lời làm đầu mối bán trượng cho Kenji để đổi lấy cây trượng Kyanos chế tác riêng (từ Chương 3, Chương 4). |
 
 

@@ -52,6 +52,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔女 | Phù Thủy | Danh xưng / Thân phận | Phụ nữ sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
 | 魔法使い | Pháp sư | Danh xưng / Thân phận | Đàn ông sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
 | オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm khảo cổ / kỹ thuật | Chỉ những đồ vật mang kỹ thuật gia công và tính năng vượt xa hiểu biết của thời đại đó. |
+| キュアノス | Kyanos | Trượng phép | Cây Lam Ma Trượng chuyên dụng do Kenji chế tác riêng cho Lam Phù Thủy từ viên ma thạch màu lam to cỡ lòng bàn tay, có kết cấu bảy tầng khắc Long Lô, lõi kim loại, cẩn bạc hoa văn Celt. |
+| 竜炉彫 | Khắc Long Lô / Long Lô Điêu | Kỹ thuật điêu khắc | Kỹ thuật điêu khắc đỉnh cao, chạm trổ tạo nên kết cấu nhiều tầng cầu lồng nhau bên trong khối ma thạch. |
+| 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenji và em gái đã khuất của Lam Phù Thủy yêu thích. |
 
 ---
 
@@ -75,3 +78,4 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 青梅 (Ome) | Ome | Địa danh | Thành phố tiếp giáp Okutama ở phía Tây Tokyo, nơi bị ma vật tàn phá và được cai quản bởi Lam Phù Thủy. |
 | 奥多摩変電所 (Okutama Hendensho) | Trạm biến áp Okutama | Địa danh | Trạm biến áp tại Okutama, nơi nhân vật chính đến thu thập tinh thể điện. |
 | 東京都 (Tokyo-to) | Tokyo | Địa danh | Thủ đô Nhật Bản. |
+| 入間 (Iruma) | Iruma | Địa danh | Thành phố thuộc tỉnh Saitama, giáp ranh phía đông bắc vùng Tokyo. |

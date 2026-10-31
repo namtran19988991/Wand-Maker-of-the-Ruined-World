@@ -57,6 +57,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật / năng lực | Chỉ công nghệ hoặc kỹ thuật siêu việt vượt xa tầm hiểu biết và trình độ khoa học thông thường của thời đại đó. |
 | 魔法語 | Ma pháp ngữ | Khái niệm ma pháp / Ngôn ngữ | Ngôn ngữ ma pháp có ngữ pháp và ngữ cảnh riêng, do các nhà ngôn ngữ học nghiên cứu tổng hợp từ cách phát âm ma thuật của ma vật. Có ít nhất 7 âm tiết chỉ có vòm họng biến dị của phù thủy/pháp sư mới phát âm được. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp mặt định kỳ giữa các phù thủy tại khu vực Tokyo và phụ cận. |
+| 豊穣の魔法 | Ma pháp phong nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Chi Phù Thủy, có khả năng kích thích cây trồng phát triển thần tốc, tăng vọt sản lượng hoa màu nông nghiệp. |
 
 ---
 
@@ -88,3 +89,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 世田谷 (Setagaya) | Setagaya | Địa danh | Quận thuộc phía tây nam Tokyo, địa bàn của Phù Thủy Xứ Setagaya. |
 | 東京スカイツリー (Tokyo Skytree) | Tháp Tokyo Skytree | Công trình kiến trúc | Tòa tháp truyền hình nổi tiếng của Tokyo, bị quái thú nhổ làm vũ khí càn quét. |
 | 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố thuộc phía tây Tokyo giáp ranh Ome và Fussa, bị đóng băng hoàn toàn bởi dư chấn đòn ma pháp Kyanos của Lam Phù Thủy khi tiêu diệt quái thú. |
+| 東京魔女集会 | Hội Nghị Phù Thủy Tokyo | Tổ chức / Chính trị | Tổ chức liên minh do Mục Ngọc Phù Thủy khởi xướng và Hấp Huyết Pháp Sư củng cố nhằm phân chia địa bàn, giữ gìn trị an, viện trợ vật tư và cứu trợ người tị nạn tại Tokyo sau thảm họa Gremlin. |
+| あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Thành phố ở phía tây Tokyo, nơi tổ chức buổi họp mặt bất thường của Hội Nghị Phù Thủy Tokyo ngay sau biến cố đại quái thú tấn công. |
+| 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận ở phía đông Tokyo, nơi có vùng đất khai hoang sản xuất nông nghiệp bị đám ma vật cày xới tàn phá nặng nề. |

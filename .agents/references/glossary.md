@@ -52,9 +52,11 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔女 | Phù Thủy | Danh xưng / Thân phận | Phụ nữ sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
 | 魔法使い | Pháp sư | Danh xưng / Thân phận | Đàn ông sống sót sau khi bị Gremlin xâm thực và thức tỉnh khả năng dùng ma pháp. |
 | オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm khảo cổ / kỹ thuật | Chỉ những đồ vật mang kỹ thuật gia công và tính năng vượt xa hiểu biết của thời đại đó. |
-| キュアノス | Kyanos | Trượng phép | Cây Lam Ma Trượng chuyên dụng do Kenji chế tác riêng cho Lam Phù Thủy từ viên ma thạch màu lam to cỡ lòng bàn tay, có kết cấu bảy tầng khắc Long Lô, lõi kim loại, cẩn bạc hoa văn Celt. |
-| 竜炉彫 | Khắc Long Lô / Long Lô Điêu | Kỹ thuật điêu khắc | Kỹ thuật điêu khắc đỉnh cao, chạm trổ tạo nên kết cấu nhiều tầng cầu lồng nhau bên trong khối ma thạch. |
+| キュアノス | Kyanos | Trượng phép | Cây Lam Ma Trượng chuyên dụng do Kenji chế tác riêng cho Lam Phù Thủy từ viên ma thạch màu lam to cỡ lòng bàn tay, có kết cấu bảy tầng khắc, lõi kim loại, cẩn bạc hoa văn Celt. |
 | 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenji và em gái đã khuất của Lam Phù Thủy yêu thích. |
+| オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật / năng lực | Chỉ công nghệ hoặc kỹ thuật siêu việt vượt xa tầm hiểu biết và trình độ khoa học thông thường của thời đại đó. |
+| 魔法語 | Ma pháp ngữ | Khái niệm ma pháp / Ngôn ngữ | Ngôn ngữ ma pháp có ngữ pháp và ngữ cảnh riêng, do các nhà ngôn ngữ học nghiên cứu tổng hợp từ cách phát âm ma thuật của ma vật. Có ít nhất 7 âm tiết chỉ có vòm họng biến dị của phù thủy/pháp sư mới phát âm được. |
+| 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp mặt định kỳ giữa các phù thủy tại khu vực Tokyo và phụ cận. |
 
 ---
 
@@ -67,6 +69,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang viên ngọc đỏ hai lớp trên trán, có khả năng phóng chùm tia sáng. |
 | 魔物 | Ma vật | Quái vật biến dị | Sinh vật biến dị do Gremlin hoặc động vật hấp thụ ma lực, sở hữu kích thước to lớn và ma pháp nguy hiểm. |
 | シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Trận mưa sao băng rơi xuống Trái Đất ngày 4 tháng 4 mang theo ma thạch gây ra thảm họa Gremlin. |
+| 怪獣 | Quái thú (Kaiju) | Sinh vật biến dị khổng lồ | Sinh vật đột biến to lớn vượt trội (dài hơn 100m), hình dạng như T-Rex đen đứng bằng hai chân, biết dùng công trình làm vũ khí và bắn tia năng lượng từ chóp đuôi. |
+| 生体電流 | Dòng điện sinh học | Khái niệm sinh học / Ma lực | Lượng điện cực nhỏ tự nhiên trong cơ thể con người, tác động sinh ra ma lực ở mức độ nhẹ tự đào thải mà không gây hại cho sức khỏe. |
 
 ---
 
@@ -79,3 +83,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 奥多摩変電所 (Okutama Hendensho) | Trạm biến áp Okutama | Địa danh | Trạm biến áp tại Okutama, nơi nhân vật chính đến thu thập tinh thể điện. |
 | 東京都 (Tokyo-to) | Tokyo | Địa danh | Thủ đô Nhật Bản. |
 | 入間 (Iruma) | Iruma | Địa danh | Thành phố thuộc tỉnh Saitama, giáp ranh phía đông bắc vùng Tokyo. |
+| 港区 (Minato-ku) | Quận Minato | Địa danh | Quận ven biển vịnh Tokyo, nơi quái thú khổng lồ đổ bộ. |
+| 八王子 (Hachioji) | Hachioji | Địa danh | Thành phố thuộc phía tây Tokyo, địa bàn của Phù Thủy Xứ Hachioji. |
+| 世田谷 (Setagaya) | Setagaya | Địa danh | Quận thuộc phía tây nam Tokyo, địa bàn của Phù Thủy Xứ Setagaya. |
+| 東京スカイツリー (Tokyo Skytree) | Tháp Tokyo Skytree | Công trình kiến trúc | Tòa tháp truyền hình nổi tiếng của Tokyo, bị quái thú nhổ làm vũ khí càn quét. |
+| 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố thuộc phía tây Tokyo giáp ranh Ome và Fussa, bị đóng băng hoàn toàn bởi dư chấn đòn ma pháp Kyanos của Lam Phù Thủy khi tiêu diệt quái thú. |

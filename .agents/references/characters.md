@@ -24,6 +24,6 @@
 | 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Phù Thủy tại Tokyo sở hữu ma pháp lửa hùng mạnh (hồng liên chi viêm) đủ sức thiêu rụi tòa nhà cao tầng, là fan hâm mộ của Hiyori từ thời làm người mẫu. |
 | 八王子の魔女 (Hachioji no Majo) | Phù Thủy Xứ Hachioji | Phù Thủy tại Hachioji, sở hữu xích phong ấn cực kỳ dẻo dai và trói buộc thượng thừa, là fan hâm mộ của Hiyori từ thời làm người mẫu. |
 | 世田谷の魔女 (Setagaya no Majo) | Phù Thủy Xứ Setagaya | Phù Thủy tại Setagaya, bỏ trốn khi quái thú khổng lồ đổ bộ vào Tokyo. |
-| 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Pháp Sư Tiên Tri / Tiên Tri | Pháp sư trung niên uể oải, sở hữu ma pháp nhìn trước tương lai, bạn thân của Hấp Huyết Pháp Sư, đang phụ trách đối phó với khủng hoảng lương thực tại Tokyo. Khi dùng ma pháp hay bị trào ngược ma lực thoái lui thành tính tình và giọng nói trẻ con. |
-| 花の魔女 (Hana no Majo) | Hoa Chi Phù Thủy | Phù Thủy sở hữu ma pháp phong nhiêu (thúc đẩy nông nghiệp, mùa màng bội thu), đã truyền dạy ma pháp này cho Pháp Sư Tiên Tri với cái giá đắt đỏ. |
+| 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư trung niên uể oải, sở hữu ma pháp nhìn trước tương lai, bạn thân của Hấp Huyết Pháp Sư, đang phụ trách đối phó với khủng hoảng lương thực tại Tokyo. Khi dùng ma pháp hay bị ma lực chảy ngược thoái lui thành tính tình và giọng nói trẻ con. |
+| 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù Thủy sở hữu ma pháp phì nhiêu (thúc đẩy nông nghiệp, mùa màng bội thu), đã truyền dạy ma pháp này cho Tiên Tri Pháp Sư với cái giá đắt đỏ. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù Thủy Xứ Edogawa | Phù Thủy từng cai quản khu vực Edogawa ở Tokyo, từng bị tên pháp sư vùng Iruma lừa mượn ma thạch rồi sát hại để cướp bảo vật. |

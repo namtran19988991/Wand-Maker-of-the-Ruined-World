@@ -57,7 +57,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật / năng lực | Chỉ công nghệ hoặc kỹ thuật siêu việt vượt xa tầm hiểu biết và trình độ khoa học thông thường của thời đại đó. |
 | 魔法語 | Ma pháp ngữ | Khái niệm ma pháp / Ngôn ngữ | Ngôn ngữ ma pháp có ngữ pháp và ngữ cảnh riêng, do các nhà ngôn ngữ học nghiên cứu tổng hợp từ cách phát âm ma thuật của ma vật. Có ít nhất 7 âm tiết chỉ có vòm họng biến dị của phù thủy/pháp sư mới phát âm được. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp mặt định kỳ giữa các phù thủy tại khu vực Tokyo và phụ cận. |
-| 豊穣の魔法 | Ma pháp phong nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Chi Phù Thủy, có khả năng kích thích cây trồng phát triển thần tốc, tăng vọt sản lượng hoa màu nông nghiệp. |
+| 豊穣の魔法 | ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, có khả năng kích thích cây trồng phát triển thần tốc, tăng vọt sản lượng hoa màu nông nghiệp. |
 
 ---
 

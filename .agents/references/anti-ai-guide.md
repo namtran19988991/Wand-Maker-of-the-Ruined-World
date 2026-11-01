@@ -115,7 +115,8 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 
 ## 6. Bộ Mẫu Đối Chiếu Thực Tế (Contrastive Few-Shot Samples)
 
-> [!TIP]
+> [!CAUTION]
+> **CHÚ Ý MỨC CAO NHẤT (TOP PRIORITY):**
 > **Phương pháp học tương phản:** Mỗi ví dụ dưới đây đều đối chiếu trực tiếp giữa lỗi sai điển hình của AI và cách biên tập tinh tế của dịch giả con người, giúp AI nhận thức rõ các "điểm mù" của mình trong quá trình chuyển ngữ.
 
 ### Ví dụ 1: Lỗi bôi vẽ & Phóng tác sến sẩm (Over-embellishment)

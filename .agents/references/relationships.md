@@ -35,3 +35,7 @@
 | Ohinata Kei | Tiên Tri Pháp Sư | cháu (私) | bác / chú / bác Tiên Tri (未来視さん) | Lễ phép, chững chạc, có tinh thần cống hiến; coi Tiên Tri như bậc cha chú đáng kính; khi viết thư gọi thân mật là bác Tiên Tri. |
 | Oori Kenji (Tôi) | Long Phù Thủy | tôi (俺) | cô / cô ta / rồng kia / mày | Ban đầu căm phẫn vì bị cướp báu vật và phá nhà; khi biết là phù thủy thì cố thương lượng bằng tư cách thợ thủ công nhưng bất lực trước tính khí ngang ngược. |
 | Long Phù Thủy | Oori Kenji (Tôi) | ta (私) | ngươi (お前) | Giọng thiếu nữ trong lốt rồng khổng lồ; tính tình tùy hứng, trẻ con nhưng ngang ngược, mê báu vật; đuôi câu hay có 'đấy / nè / đó' (なの); coi Kenji là thợ làm đồ chơi riêng. |
+| Zaizen Kintarou | Long Phù Thủy | tôi (私) | Phù Thủy-sama (魔女様) | Cung kính, phụng sự chu toàn trong việc điều hành quản lý địa bàn; ngầm thừa nhận tính cách Long Phù Thủy hơi 'khó đỡ'. |
+| Long Phù Thủy | Zaizen Kintarou | ta (私) | Zaizen (財前) | Tin cậy giao việc quản lý nội chính, xưng hô cấp trên với cấp dưới, đuôi câu có 'đấy / nè / đó' (なの). |
+| Oori Kenji (Tôi) | Zaizen Kintarou | tôi (俺) | ông / Zaizen-san (財前さん) | Lịch sự, nể người từng trải, cố nài nỉ xin giúp trốn nhưng bất thành; thấy nhẹ nhõm vì có người văn minh trò chuyện. |
+| Zaizen Kintarou | Oori Kenji (Tôi) | tôi (私) | cậu / Oori-san (大利さん) | Hòa nhã, lịch thiệp, thông cảm cho cảnh ngộ tù nhân mới nhưng không dám tiếp tay trái lệnh Long Phù Thủy. |

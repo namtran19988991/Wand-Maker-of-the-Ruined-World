@@ -72,6 +72,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 傀儡魔法 | Ma pháp khiển rối | Ma pháp | Ma pháp điều khiển con rối của pháp sư vùng Iruma, mất tác dụng khi tim ngừng đập. |
 | 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn không thể dùng phép. |
 | 凍る投げ槍ドゥ・ヴァアラー | Ngọn thương băng giá Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng mạnh nhất của Kenji, phóng ngọn thương băng đục thủng cửa ô tô. |
+| メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
+| ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
 
 ---
 
@@ -90,6 +92,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
 | ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng Otaku | Cách gọi đùa giữa Kenji và Lam Phù Thủy về việc cuồng động vật lông xù thay vì con người. |
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
+| 五右衛門風呂 (Goemonburo) | Bồn tắm Goemon | Đời sống / Vật dụng | Loại bồn tắm kim loại tròn đun củi truyền thống của Nhật Bản. |
+| 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Nghề nghiệp | Đội chuyên thu hồi kim loại quý, đá quý và vật tư y tế tại phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 
 ---
 
@@ -117,3 +121,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 東京湾 (Tokyo-wan) | Vịnh Tokyo | Địa danh | Vùng vịnh khôi phục ngành thủy sản nhờ Nhân Ngư Phù Thủy. |
 | 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục | Trường đại học ma pháp đầu tiên tại quận Bunkyo do Ohinata Kei làm hiệu trưởng. |
 | 旧東京メトロ丸の内線 | Tuyến Tokyo Metro Marunouchi cũ | Công trình giao thông | Tuyến đường ngầm cũ cải tạo để chạy mạng lưới xe tải than củi. |
+| 武蔵村山 (Musashimurayama) | Thành phố Musashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
+| 東大和 (Higashiyamato) | Thành phố Higashiyamato | Địa danh | Nơi có tổ của Long Phù Thủy tại con đập vỡ, giáp ranh Ome. |
+| 東村山 (Higashimurayama) | Thành phố Higashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |

@@ -34,3 +34,4 @@
 | 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Phù thủy Tokyo bị suy giảm trí tuệ do hợp nhất với lươn điện, phụ trách khôi phục thủy sản Vịnh Tokyo. |
 | 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenji về tổ. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển cơ thể người chết não). |
+| 財前 金太郎 (Zaizen Kintarou) | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |

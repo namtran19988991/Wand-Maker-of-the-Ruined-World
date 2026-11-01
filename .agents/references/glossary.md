@@ -75,6 +75,12 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
 | ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
 | その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
+| 使い魔召喚魔法 / 使い魔召喚 | Ma pháp triệu hồi sử ma / Triệu hồi sử ma | Ma pháp tiện ích | Ma pháp triệu hồi sử ma hình con mắt của Mục Ngọc Phù Thủy; duy trì liên tục, dùng liên lạc hình ảnh/âm thanh như video call và mang vác vật phẩm. |
+| 目玉の使い魔 | con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ; dùng làm thiết bị liên lạc từ xa. |
+| 目玉クンヌム | Mục ngọc Kunnum (Kunnum) | Khái niệm ma pháp ngữ | Từ then chốt trong hệ ma pháp triệu hồi sử ma của Mục Ngọc Phù Thủy. |
+| 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
+| 迷子の霧を出す魔法 / 迷子の霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích phòng thân | Ma pháp tạo màn sương mù khiến đối phương mất phương hướng để tẩu thoát. |
+| 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích phòng thân | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi thị giác và khứu giác của ma vật, phù thủy và pháp sư. |
 
 ---
 

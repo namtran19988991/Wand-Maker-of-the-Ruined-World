@@ -46,7 +46,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ## PHA 4: Kiểm Định Chất Lượng Bằng QA Checklist (Mandatory QA Pass)
 > [!IMPORTANT]
-> Agent **BẮT BUỘC** phải gọi lệnh `read_file` đọc nội dung `.agents/skills/novel-translator/checklist.md` để tự rà soát và đối chiếu toàn bộ 7 tiêu chí kiểm định trước khi tiến hành lưu file.
+> Agent **BẮT BUỘC** phải gọi lệnh `read_file` đọc nội dung `.agents/skills/novel-translator/checklist.md` để tự rà soát, đối chiếu và chỉnh sửa lại theo toàn bộ 7 tiêu chí kiểm định trước khi tiến hành lưu file.
 
 1. **Nạp Checklist:** Dùng công cụ `read_file` đọc `.agents/skills/novel-translator/checklist.md`.
 2. **Đối chiếu QA:** Nghiêm túc rà soát bản dịch qua đủ 7 tiêu chí trong checklist: (1) Độ trung thực 100%, (2) Triệt tiêu mùi AI, (3) Phong cách đặc thù theo `references/style-guide.md`, (4) Nhất quán danh xưng, (5) Dấu câu & định dạng, (6) Tự động cập nhật, (7) Định dạng file xuất bản. Chỉ chuyển sang Pha 5 khi 100% tiêu chí đạt chuẩn.

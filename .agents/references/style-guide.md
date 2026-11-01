@@ -83,7 +83,7 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
 
 Để bảo tồn không khí trẻ trung, sinh động của Light Novel:
 - Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
-  - `チッ` → `Tsk` (thay vì: *"chậc một tiếng"*).
+  - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
   - `おや / あら` → `Ara` (thay vì: *"kìa"*).
   - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
   - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).

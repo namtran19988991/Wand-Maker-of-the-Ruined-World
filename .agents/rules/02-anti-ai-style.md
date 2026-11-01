@@ -5,6 +5,10 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 # Định Hướng Văn Phong Dịch Giả & Triệt Tiêu Văn Phong AI (Anti-AI Principles)
 
+> [!CAUTION]
+> **CHÚ Ý MỨC CAO NHẤT (TOP PRIORITY):**
+> **Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn, đủ ý. Tuyệt đối không chứa các từ ngữ thể hiện cảm xúc thừa thãi như *"sướng rơn cả người"*, *"mũi phổng cả lên"*...**
+
 > [!IMPORTANT]
 > **Mục tiêu số 1:** Bản dịch phải đọc như thể do một **dịch giả con người giàu kinh nghiệm và cảm xúc** chấp bút, tuyệt đối không để lại "mùi dịch máy" hay dấu vết công thức văn phong sáo rỗng của AI.
 
@@ -16,6 +20,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*"cho mà xem"*, *"chết đi được"*, *"không thể không"*...).
 2. **Cấm bôi vẽ & Phóng tác sến sẩm (No Over-Embellishment):**
    - Bám sát 100% dung lượng ý và sự mộc mạc nguyên tác. Tuyệt đối không tự ý chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật.
+   - Không chứa các từ ngữ thể hiện cảm xúc thừa thãi, cường điệu (như *"sướng rơn cả người"*, *"mũi phổng cả lên"*...). Câu văn phải gãy gọn, đủ ý, vừa vặn với tinh thần tác giả.
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ truyện mạng Trung Quốc (*gia hỏa, tiểu tử, yêu thú, nói đoạn, sát khí tràn ngập, sắc mặt khó coi...*) trong tiểu thuyết Light Novel Fantasy.
 4. **Văn phong thuần Việt, biến hóa nhịp điệu & giàu từ láy:**

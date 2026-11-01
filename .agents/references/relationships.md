@@ -31,5 +31,9 @@
 | Lam Phù Thủy | Ohinata Kei | tôi (私) | Kei-chan (慧ちゃん) | Lam Phù Thủy cực kỳ cưng chiều và tin tưởng Kei vô điều kiện vì Kei là người sinh ra và lớn lên ở Ome, dẫn thẳng Kei tới chỗ Kenji mà không hề giấu giếm (Chương 8). |
 | Ohinata Kei | Lam Phù Thủy | em (私) | Lam Phù Thủy-san (青の魔女さん) | Kei kính trọng và thân thiết với Lam Phù Thủy, gọi bằng danh xưng kèm hậu tố -san (Chương 8). |
 | Ohinata Kei | Hấp Huyết Pháp Sư | cháu / em (私) | bác Hấp Huyết (吸血さん) / Hấp Huyết Pháp Sư (吸血の魔法使い) | Bác Hấp Huyết là người quen của cha Kei, người khởi xướng và hỗ trợ thu thập 72 mẫu thần chú cho nhóm nghiên cứu ma pháp ngữ (Chương 8). |
+| Tiên Tri Pháp Sư | Ohinata Kei | bác / chú / tôi (俺) | cháu / Giáo sư Ohinata (大日向教授) / Ohinata (大日向) | Tiên Tri Pháp Sư coi Ohinata là cứu tinh của cả Tokyo, vừa biết ơn nể phục tài năng thần đồng, vừa xót xa trước sự hiểu chuyện của đứa trẻ 12 tuổi; sẵn sàng dốc toàn lực lập trường Đại Học Ma Pháp Tokyo để biến ước mơ của cô bé thành hiện thực (Chương 11). |
+| Ohinata Kei | Tiên Tri Pháp Sư | cháu (私) | bác / chú / bác Tiên Tri (未来視さん) | Lễ phép, chững chạc trước người lớn, ban đầu từ chối nhận thù lao riêng để cống hiến cho quận Bunkyo; sau đó ngập ngừng xin được làm giáo sư đại học giống như người cha quá cố (Chương 11). Khi viết thư cho Kenji gọi thân mật là bác Tiên Tri (Chương 12). |
+| Oori Kenji (Tôi) | Long Phù Thủy | tôi (俺) | cô / cô ta / rồng kia / mày | Ban đầu tưởng quái vật nên đòi bắn hạ; khi biết là phù thủy thì xưng tôi - gọi cô, bức xúc đòi lại báu vật Oktameteorite và nhà cửa bị phá; cuối cùng bị quắp bắt cóc về tổ rồng (Chương 12). |
+| Long Phù Thủy | Oori Kenji (Tôi) | ta (私) | ngươi (お前) | Giọng thiếu nữ trẻ tuổi nhưng mang dạng rồng đỏ khổng lồ, tính tình tùy tiện mê báu vật, đuôi câu hay có 'đấy / nè / đó / cơ mà' (なの). Thấy Kenji biết làm trượng và đồ lấp lánh liền bắt cóc anh về tổ để làm thợ riêng (Chương 12). |
 
 

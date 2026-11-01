@@ -17,6 +17,7 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Dịch `いざという時` thành từ Hán-Việt cổ / khô cứng: *phòng khi hữu sự, lúc hữu sự* | Dùng khẩu ngữ tự nhiên, hợp ngữ cảnh hiện đại: *khi có biến, phòng khi có biến, lỡ có biến* | Từ *"hữu sự"* quá cổ kính và trịnh trọng, gây lạc quẻ với giọng văn đời thường của giới trẻ / nhân vật Light Novel hiện đại. |
 | Lạm dụng từ văn học cũ/sách vở khi dịch cấu trúc `〜ようとする / 〜しようとする`: *toan làm... (toan vặn, toan nói, toan bước...)* | Dùng ngôn ngữ tự nhiên đời thường: *thử làm, định làm, tính làm, chuẩn bị làm...* | Từ *"toan"* là từ văn học cũ, tạo cảm giác sến súa và thiếu tự nhiên; cần ưu tiên khẩu ngữ linh hoạt, gần gũi đời sống. |
 | Thêm thắt các đuôi cảm thán tô vẽ quá đà: *...lắm chứ bộ, ...chứ bộ* | Giữ ngữ khí vừa đủ, tự nhiên: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu, bôi vẽ quá đà không cần thiết làm mất đi sự gãy gọn, tự nhiên của câu văn. |
+| Thêm các từ ngữ thể hiện cảm xúc phóng đại thừa thãi, tô vẽ quá đà: *sướng rơn cả người, mũi phổng cả lên...* | Dùng từ ngữ đúng mực, gãy gọn, đủ ý: *vui sướng, hãnh diện...* | Câu văn bị tô vẽ quá đà, cường điệu hóa cảm xúc nhân vật không cần thiết, làm mất đi sự gãy gọn của văn phong tác giả. |
 | Lạm dụng từ *"đúng chuẩn"* khi dịch miêu tả tính chất (`っぽい / らしい`): *đúng chuẩn thiếu nữ, đúng chuẩn quý tộc...* | Dùng cách diễn đạt tự nhiên, giàu sức gợi: *đậm nét thiếu nữ, đậm chất thiếu nữ, toát lên vẻ...* | Từ *"đúng chuẩn"* là sáo ngữ máy móc của AI, làm văn phong bị cứng nhắc như bảng tiêu chí kỹ thuật thay vì văn học nghệ thuật. |
 
 ---
@@ -86,6 +87,8 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 ## 5. Ranh Giới Vàng: Dịch Tự Nhiên Tuyệt Đối Không Bôi Vẽ Phóng Tác
 
 > [!CAUTION]
+> **CHÚ Ý MỨC CAO NHẤT (TOP PRIORITY):**
+> **Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn đủ ý. Tuyệt đối không chứa các từ ngữ thể hiện cảm xúc thừa thãi như *"sướng rơn cả người"*, *"mũi phổng cả lên"*...**
 > Sai lầm lớn nhất của AI khi cố "hành văn như con người" là **tự ý thêm thắt các tính từ, trạng từ hoa mỹ, đao to búa lớn hoặc dùng từ ngữ sến súa làm sai lệch cảm xúc nguyên tác**.
 
 1. **Giữ nguyên lượng thông tin và cấu trúc ý gốc:**
@@ -104,6 +107,7 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
    - Tuyệt đối tránh thói quen chèn các từ nhấn mạnh, lặp từ hoặc kéo dài câu gây rườm rà, nặng nề văn bản:
      - `ここは俺が一肌脱ぎますか` → *"Thôi thì để tôi giúp một tay vậy."* (CẤM tô vẽ lòng vòng thành: *"Thôi thì phen này đành để tôi ra tay giúp một phen vậy"*).
      - `山奥で一人暮らし` → *"sống một mình trên núi"* (CẤM bôi vẽ sến súa, bi lụy thành: *"sống thui thủi một mình giữa chốn núi rừng"*).
+     - `ヒーロー扱いは気持ち良かったし、善行はスカッとしたし、チヤホヤされれば鼻が高くなる。` → *"Được coi như anh hùng thì vui sướng, làm việc thiện thì thấy lòng thanh thản, còn được người ta tung hô thì hãnh diện."* (CẤM tô vẽ cảm xúc thừa thãi: *"Được coi như anh hùng thì sướng rơn cả người... tung hô tâng bốc thì mũi phổng cả lên"*).
    - Câu văn cần diễn đạt trọn vẹn, gãy gọn, đúng bản chất ý gốc mà không cần phải nhồi nhét thêm từ ngữ màu mè.
 
 
@@ -236,5 +240,19 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 - **Điểm sáng người dịch cần học tập:**
   - `いざという時`: Dịch máy thường chuyển thành các từ ngữ cứng nhắc, mang màu sắc văn kiện hoặc Hán-Việt cổ như *"phòng khi hữu sự"*, *"lúc nguy cấp"* ❌.
   - Người dịch nắm bắt tâm lý nhân vật trẻ tuổi (đặc biệt là otaku/thanh niên hiện đại), chọn cách diễn đạt thuần Việt đậm chất đời thường: **"khi có biến"** (hoặc *"lỡ có biến"*) ✅, vừa tự nhiên, giàu sức sống vừa đúng chất hóm hỉnh của Light Novel.
+
+---
+
+### Ví dụ 10: Lỗi tô vẽ quá đà & Chèn từ ngữ cảm xúc thừa thãi (Over-embellished Emotional Phrases)
+- **Bản gốc (JP):**
+  > ヒーロー扱いは気持ち良かったし、善行はスカッとしたし、チヤホヤされれば鼻が高くなる。
+- **Bản AI làm chưa tốt:**
+  > *Được coi như anh hùng thì sướng rơn cả người, làm việc thiện thì thấy lòng thanh thản, còn được người ta tung hô tâng bốc thì mũi phổng cả lên.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Được coi như anh hùng thì vui sướng, làm việc thiện thì thấy lòng thanh thản, còn được người ta tung hô thì hãnh diện.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI mắc tật tô vẽ quá đà, tự ý chèn các từ ngữ cảm xúc phóng đại thừa thãi (*"sướng rơn cả người"*, *"mũi phổng cả lên"*, lặp từ thừa *"tung hô tâng bốc"*) làm câu văn bị sến sẩm, cường điệu hóa cảm xúc nhân vật không cần thiết.
+  - **Bài học cốt lõi:** Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn đủ ý. Người dịch giữ câu văn tự nhiên, đúng mực và gần gũi với phong cách tác giả: `気持ち良かった` → *"vui sướng"*, `鼻が高くなる` → *"hãnh diện"*.
+
 
 

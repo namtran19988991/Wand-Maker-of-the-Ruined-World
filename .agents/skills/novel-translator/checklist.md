@@ -4,7 +4,7 @@ Trước khi lưu file chương `.md`, AI bắt buộc tự đối chiếu và t
 
 - [ ] **1. Đầy đủ & Bám sát nội dung gốc 100%:**
   - [ ] Không có đoạn nào bị lược dịch, tóm tắt hoặc bỏ sót tình tiết.
-  - [ ] **Không tự ý bôi vẽ/phóng tác:** Câu từ tiếng Việt uyển chuyển nhưng tuyệt đối không khác biệt dung lượng ý gốc; không tự chèn trạng từ/tính từ hoa mỹ làm biến dạng ý tác giả.
+  - [ ] **Không tự ý bôi vẽ/phóng tác (MỨC CAO NHẤT):** Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn, đủ ý. Tuyệt đối không chứa các từ ngữ thể hiện cảm xúc thừa thãi như *"sướng rơn cả người"*, *"mũi phổng cả lên"*... Câu từ uyển chuyển nhưng tuyệt đối không khác biệt dung lượng ý gốc; không tự chèn trạng từ/tính từ hoa mỹ làm biến dạng ý tác giả.
   - [ ] **Đồng điệu cảm xúc nội tâm:** Giữ trọn vẹn sự mộc mạc, tha thiết, chân thực của nhân vật; cấm dùng từ ngữ sến súa cải lương hoặc phương ngữ lệch bối cảnh (như *"đi trẩy hội"*, dịch sai *"nông dược"*). Lấy chuẩn mực tại `rules/02-anti-ai-style.md`, `references/anti-ai-guide.md` và `references/human-samples.md` (khi có mẫu) làm thước đo.
 
 - [ ] **2. Quy chuẩn văn phong & Triệt tiêu mùi AI (Anti-AI & Diction):**

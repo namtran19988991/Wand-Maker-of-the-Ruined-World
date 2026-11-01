@@ -67,6 +67,13 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ mềm, siêu nhẹ sản xuất nội địa Nhật Bản, đánh bóng có ánh sáng đẹp, dùng làm cán cho cây trượng Aleister. |
 | 基幹単語 | Từ then chốt | Khái niệm ma pháp ngữ | Câu thần chú cơ bản bắt buộc phải xuất hiện trong mọi câu niệm chú của một hệ ma pháp nhất định, không thể thay đổi khi tái cấu trúc câu niệm chú (ví dụ: 'Đóng băng đi Vaara' của Lam Phù Thủy, 'Nguyện ban ân huệ Wewento' của Hoa Phù Thủy). |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ bí ẩn trong nguyên văn câu niệm chú ma pháp phì nhiêu của Hoa Phù Thủy, được nhóm nghiên cứu diễn giải thay thế bằng vòng niệm đường vòng con người có thể phát âm được. |
+| 豊穣魔法迂回詠唱 | Niệm chú đường vòng ma pháp phì nhiêu | Kỹ thuật / Ma pháp nông nghiệp | Bản cải tiến câu thần chú ma pháp phì nhiêu do Giáo sư Ohinata và Kenji hoàn thiện, cho phép người bình thường niệm được để kích thích mùa màng tăng trưởng vượt bậc mà không bị nổ vòm họng. |
+| 射撃魔法基幹呪文『撃てア゛―』 | Câu thần chú then chốt của ma pháp xạ kích "Bắn đi, A-a-a" | Thần chú / Ma pháp sơ cấp | Câu thần chú ma pháp xạ kích tiêu hao ít ma lực nhất trong số các ma pháp mà con người có thể phát âm được, nhưng vẫn khiến người bình thường cạn sạch ma lực và ngất xỉu ngay sau một lần niệm. |
+| 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Danh hiệu chỉ những người bình thường đã hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, lĩnh hội được kỹ thuật niệm chú đường vòng ma pháp phì nhiêu để đi khắp các địa phương trên toàn quốc phổ biến nông nghiệp. |
+| 死者従属魔法 | Ma pháp nô dịch tử giả | Ma pháp | Ma pháp của Zombie Phù Thủy, vẫn phát huy tác dụng lên đối tượng khi rơi vào trạng thái chết não dẫu tim vẫn còn đập. |
+| 傀儡魔法 | Khôi lỗi ma pháp | Ma pháp | Ma pháp điều khiển con rối của tên pháp sư vùng Iruma, sẽ mất tác dụng nếu tim đối tượng ngừng đập. |
+| 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' trong ngôn ngữ ma pháp, biểu thị trạng thái một cá nhân bị mất sạch ma lực và vĩnh viễn không thể sử dụng ma pháp được nữa. |
+| 凍る投げ槍ドゥ・ヴァアラー | Ngọn thương băng giá Dou Vaara | Thần chú / Ma pháp tấn công | Ma pháp tấn công hệ băng mạnh nhất mà Kenji có thể thi triển bằng trượng Hendensho, tạo ra ngọn thương băng có sức xuyên phá đục thủng cửa ô tô. |
 
 ---
 
@@ -84,6 +91,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Loài chồn nhỏ có bộ lông màu trắng muốt vào mùa đông. Dạng hình thể hiện tại của Ohinata Kei do tai nạn ma pháp phát nổ khi tự niệm thử thần chú biến thân thành rồng. |
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn thuần hóa làm thú cảnh có lông trắng, thoạt đầu bị Kenji nhìn nhầm với Kei. |
 | ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng / Văn hóa Otaku | Cách gọi đùa của Lam Phù Thủy về việc Kenji chỉ thích động vật lông xù và cách Kenji mỉa mai ngược lại những người thích con người bình thường. |
+| 石 (Goku) | Thạch (koku) | Đơn vị đo lường cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (1 thạch tương đương khoảng 180 lít gạo, đủ nuôi sống 1 người lớn trong 1 năm). |
 
 ---
 
@@ -107,3 +115,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Tỉnh thuộc vùng Chubu của Nhật Bản, quê hương của nhân vật chính Oori Kenji, nổi tiếng với món thịt cốt lết sốt miso (misokatsu). |
 | 荒川区 (Arakawa-ku) | Quận Arakawa | Địa danh | Quận ở phía đông bắc Tokyo, khu vực do Hoa Phù Thủy cai quản cùng quận Taito. |
 | 台東区 (Taito-ku) | Quận Taito | Địa danh | Quận ở Tokyo giáp ranh quận Arakawa, khu vực do Hoa Phù Thủy cai quản. |
+| 文京区 (Bunkyo-ku) | Quận Bunkyo | Địa danh | Quận ở trung tâm Tokyo do Tiên Tri Pháp Sư cai quản, nơi lưu giữ tình trạng đường phố và các trường đại học tốt nhất, trung tâm trị an hàng đầu của Tokyo sau thảm họa. |
+| 東京湾 (Tokyo-wan) | Vịnh Tokyo | Địa danh | Vịnh biển ven Tokyo, nơi Nhân Ngư Phù Thủy cai quản và từng bước khôi phục lại ngành thủy sản. |
+| 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục / Tổ chức ma pháp | Trường đại học ma pháp đầu tiên được thành lập tại quận Bunkyo, do Ohinata Kei làm hiệu trưởng kiêm giáo sư chủ nhiệm đầu tiên, nhằm đào tạo học viên tinh thông và truyền dạy niệm chú đường vòng ma pháp phì nhiêu. |
+| 旧東京メトロ丸の内線 | Tuyến Tokyo Metro Marunouchi cũ | Công trình giao thông | Tuyến tàu điện ngầm cũ tại Tokyo, được cải tạo lòng đường hầm để phục vụ mạng lưới vận tải bằng xe chạy than củi. |

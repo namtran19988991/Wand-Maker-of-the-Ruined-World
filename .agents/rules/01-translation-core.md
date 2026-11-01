@@ -28,7 +28,10 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
   - Ưu tiên sự mượt mà, tự nhiên trong diễn đạt, thể hiện được cảm xúc của nhân vật (cả nội tâm và lời thoại), đồng thời đảm bảo trung thành với nội dung nguyên tác muốn truyền tải.
 - **Bám sát dung lượng thông tin gốc (Fidelity - Không vẽ vời thêm)**:
   - Câu từ có thể diễn đạt uyển chuyển cho tự nhiên, nhưng **tuyệt đối không được khác biệt lớn so với bản gốc**.
-  - **Cấm bôi vẽ / phóng tác (No Over-Embellishment):** Bản gốc dùng từ ngữ mộc mạc, chân thành thì bản dịch BẮT BUỘC phải giữ sự mộc mạc, dung dị. Tuyệt đối không tự ý thêm các trạng từ, tính từ hoa mỹ, sến sẩm mà nguyên tác không có (Chi tiết các mẫu đối chiếu thực tế xem tại `references/anti-ai-guide.md`).
+  - **Cấm bôi vẽ / phóng tác (No Over-Embellishment):** 
+    - Câu văn phải ngắn gọn, đủ ý. Không thêm những từ nghữ phóng đại, cường điệu hóa cảm xúc hay hành động nhân vật, giữ cho câu văn gần gũi với giọng văn của tác giả.
+    - Sử dụng những từ ngữ thông dụng trong cuộc sống đời thường, Không dùng những từ ngữ phức tạp, quá trang trọng, khó hiểu hoặc không phù hợp với ngữ cảnh.
+    - Tuyệt đối không tự ý thêm các trạng từ, tính từ hoa mỹ, sến sẩm, hoặc những từ làm kéo dài nội dung không cần thiết mà nguyên tác không có (Chi tiết các mẫu đối chiếu thực tế xem tại `references/anti-ai-guide.md`).
 - **Bảo tồn trọn vẹn ngữ khí & cảm xúc nội tâm (Emotional Tone Matching)**:
   - Phải đặt mình vào đúng tâm trạng và quan hệ của nhân vật để chọn giọng điệu cho phù hợp.
 
@@ -40,7 +43,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Dấu ba chấm**: Chuyển đổi toàn bộ `……` kiểu Nhật thành `...` chuẩn tiếng Việt.
 - **Dấu gạch ngang**: **Tuyệt đối không** sử dụng dấu gạch ngang dài (“—”) bừa bãi trong kết quả đầu ra. Hãy ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng phù hợp ngữ pháp tiếng Việt.
 - **Suy nghĩ hoặc độc thoại nội tâm**: Đặt trong dấu ngoặc đơn `()` (Ví dụ: `(Không ổn rồi...)`), không lồng dấu ngoặc kép bên trong.
-- **Dấu `『』` định danh & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `references/style-guide.md` (chỉ giữ `『』` khi định danh chính thức danh hiệu/tên riêng; giữ dạng tượng thanh tự nhiên).
+- **Dấu `『』` định danh & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `references/style-guide.md`.
 
 ---
 

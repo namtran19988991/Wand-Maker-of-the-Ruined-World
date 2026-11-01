@@ -65,6 +65,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 吉田予想 | Giả thuyết Yoshida | Học thuyết ngôn ngữ ma pháp | Giả thuyết do cố Trợ lý Giáo sư Yoshida khởi xướng, cho rằng ngoài 7 âm không thể phát âm đã biết còn có thêm 5 âm không thể phát âm khác, tổng cộng 12 âm. |
 | 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Dạng Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép đặc biệt do Kenji chế tác cho Giáo sư Ohinata từ viên Gremlin 28mm ở nhà máy nhiệt điện Yokohama, gia công theo cấu trúc fractal thập nhị diện đều đúc trong nhựa hình thoi. Cần niệm 2 lần mới kích hoạt (khóa an toàn tự nhiên) và triệt giảm uy lực cực đại (1/1000) nhằm triệt tiêu nguy cơ tử vong trong các thử nghiệm niệm chú. Cán trượng dài 120cm bằng gỗ hông khắc huy hiệu trường đại học của cha Kei. |
 | 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ mềm, siêu nhẹ sản xuất nội địa Nhật Bản, đánh bóng có ánh sáng đẹp, dùng làm cán cho cây trượng Aleister. |
+| 基幹単語 | Từ then chốt | Khái niệm ma pháp ngữ | Câu thần chú cơ bản bắt buộc phải xuất hiện trong mọi câu niệm chú của một hệ ma pháp nhất định, không thể thay đổi khi tái cấu trúc câu niệm chú (ví dụ: 'Đóng băng đi Vaara' của Lam Phù Thủy, 'Nguyện ban ân huệ Wewento' của Hoa Phù Thủy). |
+| 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ bí ẩn trong nguyên văn câu niệm chú ma pháp phì nhiêu của Hoa Phù Thủy, được nhóm nghiên cứu diễn giải thay thế bằng vòng niệm đường vòng con người có thể phát âm được. |
 
 ---
 
@@ -81,6 +83,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 生体電流 | Dòng điện sinh học | Khái niệm sinh học / Ma lực | Lượng điện cực nhỏ tự nhiên trong cơ thể con người, tác động sinh ra ma lực ở mức độ nhẹ tự đào thải mà không gây hại cho sức khỏe. |
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Loài chồn nhỏ có bộ lông màu trắng muốt vào mùa đông. Dạng hình thể hiện tại của Ohinata Kei do tai nạn ma pháp phát nổ khi tự niệm thử thần chú biến thân thành rồng. |
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn thuần hóa làm thú cảnh có lông trắng, thoạt đầu bị Kenji nhìn nhầm với Kei. |
+| ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng / Văn hóa Otaku | Cách gọi đùa của Lam Phù Thủy về việc Kenji chỉ thích động vật lông xù và cách Kenji mỉa mai ngược lại những người thích con người bình thường. |
 
 ---
 
@@ -102,3 +105,5 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Thành phố ở phía tây Tokyo, nơi tổ chức buổi họp mặt bất thường của Hội Nghị Phù Thủy Tokyo ngay sau biến cố đại quái thú tấn công. |
 | 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận ở phía đông Tokyo, nơi có vùng đất khai hoang sản xuất nông nghiệp bị đám ma vật cày xới tàn phá nặng nề. |
 | 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Tỉnh thuộc vùng Chubu của Nhật Bản, quê hương của nhân vật chính Oori Kenji, nổi tiếng với món thịt cốt lết sốt miso (misokatsu). |
+| 荒川区 (Arakawa-ku) | Quận Arakawa | Địa danh | Quận ở phía đông bắc Tokyo, khu vực do Hoa Phù Thủy cai quản cùng quận Taito. |
+| 台東区 (Taito-ku) | Quận Taito | Địa danh | Quận ở Tokyo giáp ranh quận Arakawa, khu vực do Hoa Phù Thủy cai quản. |

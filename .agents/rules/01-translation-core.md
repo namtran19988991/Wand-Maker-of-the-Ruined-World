@@ -26,11 +26,11 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Diễn đạt cấu trúc câu tự nhiên, mượt mà và thuần phong cách Light Novel từ Nhật Bản**:
   - Câu văn phải diễn đạt trọn vẹn ý nghĩa, mạch lạc, uyển chuyển theo lối hành văn tiếng Việt hiện đại, phù hợp với bối cảnh Fantasy, không được quá tối giản hay cộc lốc.
   - Ưu tiên sự mượt mà, tự nhiên trong diễn đạt, thể hiện được cảm xúc của nhân vật (cả nội tâm và lời thoại), đồng thời đảm bảo trung thành với nội dung nguyên tác muốn truyền tải.
-- **Bám sát dung lượng thông tin gốc (Fidelity - Không vẽ vời thêm)**:
+- **Bám sát dung lượng thông tin gốc (Fidelity - Không thêm thắt)**:
   - Câu từ có thể diễn đạt uyển chuyển cho tự nhiên, nhưng **tuyệt đối không được khác biệt lớn so với bản gốc**.
   - **Cấm bôi vẽ / phóng tác (No Over-Embellishment - MỨC CAO NHẤT):** 
     - **Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn, đủ ý. Tuyệt đối không chứa các từ ngữ thể hiện cảm xúc thừa thãi như *"sướng rơn cả người"*, *"mũi phổng cả lên"*...**
-    - Câu văn phải ngắn gọn, đủ ý. Không thêm những từ ngữ phóng đại, cường điệu hóa cảm xúc hay hành động nhân vật, giữ cho câu văn gần gũi với giọng văn của tác giả.
+    - Câu văn phải ngắn gọn, đủ ý. Không thêm những từ ngữ phóng đại, kéo dài, cường điệu hóa cảm xúc hay hành động nhân vật, giữ cho câu văn gần gũi với giọng văn của tác giả.
     - Sử dụng những từ ngữ thông dụng trong cuộc sống đời thường, không dùng những từ ngữ phức tạp, quá trang trọng, khó hiểu hoặc không phù hợp với ngữ cảnh.
     - Tuyệt đối không tự ý thêm các trạng từ, tính từ hoa mỹ, sến sẩm, hoặc những từ làm kéo dài nội dung không cần thiết mà nguyên tác không có (Chi tiết các mẫu đối chiếu thực tế xem tại `references/anti-ai-guide.md`).
 - **Bảo tồn trọn vẹn ngữ khí & cảm xúc nội tâm (Emotional Tone Matching)**:

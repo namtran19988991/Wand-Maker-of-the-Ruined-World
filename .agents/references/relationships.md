@@ -18,8 +18,8 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ / Tính cách |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
-| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo | Kenji vụng giao tiếp, ban đầu e dè, sau thành đối tác thì nói chuyện ngang hàng, thoải mái; gọi đùa là cô giáo khi được dạy phép. |
-| Lam Phù Thủy | Oori Kenji | tôi (私) | anh (お前 / 君) / Oori (大利) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và đáng tin cậy; xưng hô bình đẳng, sẵn sàng chỉ dạy và bảo hộ Kenji. |
+| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo | Kenji vụng giao tiếp, ban đầu e dè, sau thành đối tác thì nói chuyện ngang hàng, thoải mái; gọi đùa là cô giáo khi được dạy phép; vô cùng bối rối khi được cô nhận làm "bạn". |
+| Lam Phù Thủy | Oori Kenji | tôi (私) | anh (お前 / 君) / Oori (大利) / cậu ta (こいつ) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và coi trọng Kenji; ôm chầm lấy Kenji khi giải cứu và công khai khẳng định Kenji là bạn bè. |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô / Ao-chan (青ちゃん) | Vô tư lự, hòa nhã, gọi thân mật Lam Phù Thủy là Ao-chan; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô / Mục Ngọc Phù Thủy | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |
 | Lam Phù Thủy | Tiên Tri Pháp Sư | tôi (私) | ông (お前) / Tiên Tri (未来視) | Cứng rắn, dứt khoát, không ưa trò hề chính trị nhưng tôn trọng đạo đức và mục đích cứu đói của đối phương. |
@@ -39,3 +39,7 @@
 | Long Phù Thủy | Zaizen Kintarou | ta (私) | Zaizen (財前) | Tin cậy giao việc quản lý nội chính, xưng hô cấp trên với cấp dưới, đuôi câu có 'đấy / nè / đó' (なの). |
 | Oori Kenji (Tôi) | Zaizen Kintarou | tôi (俺) | ông / Zaizen-san (財前さん) | Lịch sự, nể người từng trải, cố nài nỉ xin giúp trốn nhưng bất thành; thấy nhẹ nhõm vì có người văn minh trò chuyện. |
 | Zaizen Kintarou | Oori Kenji (Tôi) | tôi (私) | cậu / Oori-san (大利さん) | Hòa nhã, lịch thiệp, thông cảm cho cảnh ngộ tù nhân mới nhưng không dám tiếp tay trái lệnh Long Phù Thủy. |
+| Lam Phù Thủy | Long Phù Thủy | ta (私) | ngươi (お前) / Long Phù Thủy (竜の魔女) | Cực kỳ phẫn nộ trước tội bắt cóc người dân/bạn bè; ra tay trừng trị không chút nương tay. |
+| Long Phù Thủy | Lam Phù Thủy | ta (私) | ngươi (お前) / Lam Phù Thủy (青の魔女) | Khiếp sợ trước sát khí và sức mạnh áp đảo của Lam Phù Thủy, cuống cuồng xin tha và mặc cả báu vật; đuôi câu có 'đấy / nè / đó' (なの). |
+| Zaizen Kintarou | Lam Phù Thủy | tôi (私) | ngài / Lam Phù Thủy-sama (青の魔女様) | Kính cẩn, lịch sự, thay mặt dân chúng đứng ra liều mình cầu xin tha mạng cho Long Phù Thủy. |
+| Lam Phù Thủy | Zaizen Kintarou | tôi (私) | các người / ông | Giữ thái độ chừng mực, thấu hiểu tấm lòng của dân chúng đối với kẻ bảo hộ nên đồng ý tha mạng mà chỉ phạt bẻ gãy một chân. |

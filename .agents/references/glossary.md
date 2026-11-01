@@ -74,6 +74,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 凍る投げ槍ドゥ・ヴァアラー | Ngọn thương băng giá Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng mạnh nhất của Kenji, phóng ngọn thương băng đục thủng cửa ô tô. |
 | メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
 | ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
+| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
 
 ---
 
@@ -94,6 +95,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
 | 五右衛門風呂 (Goemonburo) | Bồn tắm Goemon | Đời sống / Vật dụng | Loại bồn tắm kim loại tròn đun củi truyền thống của Nhật Bản. |
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Nghề nghiệp | Đội chuyên thu hồi kim loại quý, đá quý và vật tư y tế tại phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
+| 吊り橋効果 (Suspension bridge effect) | Hiệu ứng cầu treo | Khái niệm tâm lý | Hiện tượng tâm lý khi ở trong tình cảnh nguy hiểm kích thích khiến nhịp tim tăng vọt dễ ngộ nhận là rung động tình cảm. |
 
 ---
 

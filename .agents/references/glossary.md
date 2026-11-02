@@ -81,6 +81,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
 | 迷子の霧を出す魔法 / 迷子の霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích phòng thân | Ma pháp tạo màn sương mù khiến đối phương mất phương hướng để tẩu thoát. |
 | 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích phòng thân | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi thị giác và khứu giác của ma vật, phù thủy và pháp sư. |
+| 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
+| 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
+| 焔よジン・ガ | "Ngọn lửa ơi, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực trào ngược. |
+| 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản phệ | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
 
 ---
 
@@ -102,6 +106,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 五右衛門風呂 (Goemonburo) | Bồn tắm Goemon | Đời sống / Vật dụng | Loại bồn tắm kim loại tròn đun củi truyền thống của Nhật Bản. |
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Nghề nghiệp | Đội chuyên thu hồi kim loại quý, đá quý và vật tư y tế tại phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 | 吊り橋効果 (Suspension bridge effect) | Hiệu ứng cầu treo | Khái niệm tâm lý | Hiện tượng tâm lý khi ở trong tình cảnh nguy hiểm kích thích khiến nhịp tim tăng vọt dễ ngộ nhận là rung động tình cảm. |
+| 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenji tự dựng trên đồi sau nhà. |
+| 登り窯 (Noborigama) | Lò dốc | Kỹ thuật / Lò nung | Loại lò nung gốm sứ đạt nhiệt độ 1200 độ C. |
+| 木炭自動車 | Xe chạy than củi | Phương tiện giao thông | Phương tiện chạy bằng khí than củi công suất thấp thời hậu tận thế, dùng nối thành đoàn tàu chở hàng trên tuyến Marunouchi cũ. |
 
 ---
 
@@ -132,3 +139,4 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 武蔵村山 (Musashimurayama) | Thành phố Musashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
 | 東大和 (Higashiyamato) | Thành phố Higashiyamato | Địa danh | Nơi có tổ của Long Phù Thủy tại con đập vỡ, giáp ranh Ome. |
 | 東村山 (Higashimurayama) | Thành phố Higashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
+| 多摩川 (Tamagawa) | Sông Tama | Địa danh / Thủy văn | Tuyến đường thủy huyết mạch chảy từ Okutama qua nội thành Tokyo rồi đổ ra Vịnh Tokyo. |

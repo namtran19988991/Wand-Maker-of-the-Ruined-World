@@ -43,3 +43,7 @@
 | Long Phù Thủy | Lam Phù Thủy | ta (私) | ngươi (お前) / Lam Phù Thủy (青の魔女) | Khiếp sợ trước sát khí và sức mạnh áp đảo của Lam Phù Thủy, cuống cuồng xin tha và mặc cả báu vật; đuôi câu có 'đấy / nè / đó' (なの). |
 | Zaizen Kintarou | Lam Phù Thủy | tôi (私) | ngài / Lam Phù Thủy-sama (青の魔女様) | Kính cẩn, lịch sự, thay mặt dân chúng đứng ra liều mình cầu xin tha mạng cho Long Phù Thủy. |
 | Lam Phù Thủy | Zaizen Kintarou | tôi (私) | các người / ông | Giữ thái độ chừng mực, thấu hiểu tấm lòng của dân chúng đối với kẻ bảo hộ nên đồng ý tha mạng mà chỉ phạt bẻ gãy một chân. |
+| Handa Sakunosuke | Ohinata Kei | tôi (私) | Giáo sư / Giáo sư Ohinata (大日向教授) | Ban đầu e dè, nhận lỗi vì làm vỡ trượng; sau cảm phục nhân cách nhà giáo dục và cảm động trước sự tin tưởng của Kei. |
+| Ohinata Kei | Handa Sakunosuke | cháu (私) | chú / Handa-san (半田さん) | Kei (13 tuổi) xưng cháu - gọi chú / Handa-san với học viên lớn tuổi; đánh giá rất cao ý tưởng van Tesla và nhiệt tình mời Handa làm giáo sư. |
+| Handa Sakunosuke | Hoa Phù Thủy | tôi (私) | người / Phù Thủy (貴女) | Cư dân với kẻ thống trị; lấy lòng bằng hoa giả/hoa ép và lời khen có cánh để xin đi du học. |
+| Hoa Phù Thủy | Handa Sakunosuke | ta (私) | ngươi (貴方) / Handa Sakunosuke (半田作之助) | Quyến rũ, bí ẩn, nhìn thấu tâm can đối phương nhưng phóng khoáng cho phép đi học và dặn nhớ viết thư gửi về. |

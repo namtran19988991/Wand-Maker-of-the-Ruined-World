@@ -27,10 +27,12 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 ## 2. 4 Trụ Cột Văn Phong Bất Biến
 
 1. **Tuyệt đối cấm Translationese & Cấu trúc sáo rỗng:**
-   - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*"cho mà xem"*, *"chết đi được"*, *"không thể không"*...).
+   - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh, thêm thắt các từ ngữ, thành ngữ sáo rỗng, làm sai lệch văn phong tự nhiên, mượt mà của bản dịch (Ví dụ: *"cho mà xem"*, *"chết đi được"*, *"không thể không"*...).
 2. **Cấm bôi vẽ & Phóng tác sến sẩm (No Over-Embellishment):**
-   - Bám sát 100% dung lượng ý và sự mộc mạc nguyên tác. Sử dụng những từ nghữ đời thường, Tuyệt đối không tự ý chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật.
-   - Giữ câu văn gãy gọn, tự nhiên, đúng mực và vừa vặn với tinh thần tác giả, không dùng từ làm kéo dài nội dung câu thừa thãi (Xem chi tiết hướng dẫn và mẫu đối chiếu tại Mục 5 & 6 của `references/anti-ai-guide.md`).
+   - Bám sát 100% dung lượng ý và sự mộc mạc nguyên tác. Sử dụng những từ ngữ đời thường, Tuyệt đối không tự ý chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật.
+   - **Bắt buộc** giữ câu văn gãy gọn, tự nhiên, đúng mực và vừa vặn với tinh thần tác giả, 
+   - **bắt buộc không** dùng từ cường điệu hóa làm kéo dài nội dung câu thừa thãi
+      - Ví dụ: Tác giả dùng từ "厳しい生活 (cuộc sống khó khăn)" thì không được phép dịch cường điệu hóa hoặc kéo dài nội dung thành "cuộc sống gian nan khốn khổ đến cùng cực" mà chỉ giữ đúng nội dung ban đầu. (Xem các chi tiết hướng dẫn và mẫu đối chiếu tại Mục 5 & 6 của `references/anti-ai-guide.md`).
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ truyện mạng Trung Quốc (*gia hỏa, tiểu tử, yêu thú, nói đoạn, sát khí tràn ngập, sắc mặt khó coi...*) trong tiểu thuyết Light Novel Fantasy.
 4. **Văn phong thuần Việt, biến hóa nhịp điệu & giàu từ láy:**

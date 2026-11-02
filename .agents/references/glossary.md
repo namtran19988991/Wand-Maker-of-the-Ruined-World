@@ -83,8 +83,11 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích phòng thân | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi thị giác và khứu giác của ma vật, phù thủy và pháp sư. |
 | 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
-| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực trào ngược. |
+| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
 | 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
+| グレムリン工学 / グレムリン工学科 | Công nghệ Gremlin / Khoa Công nghệ Gremlin | Học thuật / Đào tạo | Bộ môn nghiên cứu và ứng dụng Gremlin vào thực tiễn do Handa Sakunosuke làm giáo sư tại Đại Học Ma Pháp Tokyo. |
+| テスラバルブ (Tesla valve) | Van Tesla | Khái niệm kỹ thuật / Khí cụ | Thiết kế van một chiều thụ động không cánh van, ứng dụng vào ống Gremlin giúp tạo dòng rối triệt giảm ma lực chảy ngược. |
+| へき開面 (Cleavage plane) | Mặt cát khai | Khái niệm khoáng vật học | Mặt phẳng cấu trúc tinh thể dễ bị nứt vỡ khi chịu lực tác động. |
 
 ---
 
@@ -140,3 +143,4 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 東大和 (Higashiyamato) | Thành phố Higashiyamato | Địa danh | Nơi có tổ của Long Phù Thủy tại con đập vỡ, giáp ranh Ome. |
 | 東村山 (Higashimurayama) | Thành phố Higashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
 | 多摩川 (Tamagawa) | Sông Tama | Địa danh / Thủy văn | Tuyến đường thủy huyết mạch chảy từ Okutama qua nội thành Tokyo rồi đổ ra Vịnh Tokyo. |
+| 埼玉県さいたま市 (Saitama-ken Saitama-shi) | Thành phố Saitama, tỉnh Saitama | Địa danh | Thành phố phía bắc Tokyo nơi thảm họa Gremlin phá hủy hoàn toàn trật tự trị an; quê hương của Handa Sakunosuke. |

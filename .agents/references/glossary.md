@@ -83,8 +83,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích phòng thân | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi thị giác và khứu giác của ma vật, phù thủy và pháp sư. |
 | 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
-| 焔よジン・ガ | "Ngọn lửa ơi, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực trào ngược. |
-| 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản phệ | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
+| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực trào ngược. |
+| 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
 
 ---
 

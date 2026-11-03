@@ -47,3 +47,7 @@
 | Ohinata Kei | Handa Sakunosuke | cháu (私) | chú / Handa-san (半田さん) | Kei (13 tuổi) xưng cháu - gọi chú / Handa-san với học viên lớn tuổi; đánh giá rất cao ý tưởng van Tesla và nhiệt tình mời Handa làm giáo sư. |
 | Handa Sakunosuke | Hoa Phù Thủy | tôi (私) | người / Phù Thủy (貴女) | Cư dân với kẻ thống trị; lấy lòng bằng hoa giả/hoa ép và lời khen có cánh để xin đi du học. |
 | Hoa Phù Thủy | Handa Sakunosuke | ta (私) | ngươi (貴方) / Handa Sakunosuke (半田作之助) | Quyến rũ, bí ẩn, nhìn thấu tâm can đối phương nhưng phóng khoáng cho phép đi học và dặn nhớ viết thư gửi về. |
+| Oori Kenji (Tôi) | Địa Ngục Phù Thủy | tôi (俺) | cô / cô ta / nữ quỷ | Tự nhận là "đệ tử của thợ làm trượng" để che giấu thân phận do ngại giao tiếp; khai thác dữ liệu phản hồi sau khi dùng trượng; khuyên cô ta bỏ ăn thịt người và muốn tặng một cây trượng làm bạn đồng hành. |
+| Địa Ngục Phù Thủy | Oori Kenji (Tôi) | tôi (私) | cậu đệ tử (お弟子くん) / cậu (君) | Giọng nói oang oang to tướng, tính tình bộc trực; gọi Kenji là "cậu đệ tử", tặng ma thạch hổ phách cảm tạ sư phụ; nghi ngờ Kenji tự quyết định mọi việc như thợ chính nhưng bị Kenji đánh trống lảng. |
+| Địa Ngục Phù Thủy | Lam Phù Thủy | tôi (私) | Phù Thủy Ome (青梅の魔女) | Tha thiết dập đầu (dogeza) xin gặp thợ làm trượng, bất chấp bị Lam Phù Thủy bắn thương băng xua đuổi. |
+| Lam Phù Thủy | Địa Ngục Phù Thủy | tôi (私) | cô ta / Địa Ngục Phù Thủy (地獄の魔女) | Lạnh lùng, ghét bị bám đuôi, liên tục bắn thương băng hất văng nhưng nhượng bộ cho vào nhà theo ý Kenji. |

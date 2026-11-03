@@ -134,3 +134,30 @@
     - `電気。` → `Điện.`
     - `もうおしまいだ。` → Không dịch dông dài (*"Đã kết thúc mất rồi"*), mà dứt khoát: `"Thế là hết."`.
   - Câu chốt kết chương có sức nặng ngôn từ lớn: `人類文明は崩壊していた` → `"nền văn minh nhân loại đã sụp đổ tan tành"`.
+
+---
+
+## 6. Nghệ Thuật Tinh Giản, Chống Bôi Vẽ & Giữ Nhịp Đời Thường (Chương 19)
+
+*Phân cảnh Kenji đánh giá phương pháp gia công của Đại Học Ma Pháp và phân cảnh chạm trán Địa Ngục Phù Thủy.*
+
+- **Bản gốc (JP):**
+  > 大量の研磨剤を湯水のように使い、一切の切削を行わず、研磨だけで形を整える……！
+  > 研磨だけでグレムリンを加工するなんて非効率だ。ガタガタの形の木材を整える時、ノコギリもノミも使わずいきなりヤスリがけから始めるようなものだ。非効率の極みすぎて考える事すらしなかった。
+  > 最近じゃ毎晩一時間ぐらいしょーもない話を聞かされていたのだ。着拒もしたくなる。
+  > やはり都市部はマンパワーがある。何をやるにしても一人でやるのとは作業速度が違う。
+  > 魔法杖職人に会わせてもらえるまで、ここを動かない！！　恩人に直接お礼しないと仁義にもとる！！
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Dùng lượng bột mài khổng lồ, không cần cắt gọt mà chỉ dùng phương pháp mài liên tục để định hình...!
+  > Chỉ dùng mài giũa để gia công Gremlin đúng là quá kém hiệu quả. Chẳng khác nào khi muốn làm phẳng một khúc gỗ gồ ghề, người ta lại chẳng dùng cưa hay đục mà lại chỉ chà bằng giấy nhám. Nó kém hiệu quả đến nực cười nên tôi còn chẳng buồn nghĩ tới.
+  > Dạo gần đây, đêm nào tôi cũng bị cô ấy bắt nghe đủ thứ chuyện trên trời dưới biển suốt cả tiếng đồng hồ. Chặn là phải.
+  > Làm gì cũng nhanh hơn hẳn một mình làm.
+  > Chừng nào chưa được gặp Thợ Chế Tác Trượng Phép thì tôi nhất quyết không rời khỏi đây đâu!!... Không đích thân cảm tạ ân nhân thì còn gì là đạo nghĩa nữa!!
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khắc phục tật bôi vẽ của AI:** AI thường chèn các trạng từ, thành ngữ phóng đại (*"xả láng như nước chảy"*, *"thậm chí còn chưa từng mảy may nghĩ tới"*, *"bảo sao mà chẳng muốn chặn cuộc gọi"*). Người dịch dùng khẩu ngữ gãy gọn, sắc sảo: *"chỉ dùng phương pháp mài liên tục"*, *"tôi còn chẳng buồn nghĩ tới"*, *"Chặn là phải."*.
+  - **Câu chữ mộc mạc, gần gũi:** `木材を整える` dịch là *"làm phẳng một khúc gỗ gồ ghề"*, `いきなりヤスリがけ` là *"lại chỉ chà bằng giấy nhám"*; không dùng từ đao to búa lớn.
+  - **Dứt khoát trong suy nghĩ:** `何をやるにしても一人でやるのとは作業速度が違う` → Người dịch kết câu cực gọn: *"Làm gì cũng nhanh hơn hẳn một mình làm."*.
+  - **Thoát khỏi bẫy từ cổ trang/kiếm hiệp:** Không dùng *"diện kiến"* (chỉ dùng *"gặp"*), không dùng *"đạo nghĩa giang hồ"* (chỉ dùng *"đạo nghĩa"*).
+

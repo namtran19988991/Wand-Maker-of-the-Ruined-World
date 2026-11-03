@@ -46,6 +46,7 @@ Toàn bộ quy chuẩn về văn phong Light Novel mượt mà, cấu trúc câu
   ```markdown
   # Chương [số]: [Tên chương]
   ```
+- Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
 - Kết quả trả về trong khung chat chỉ cần tóm tắt kết quả dịch và xác nhận kiểm tra, **không cần paste lại toàn bộ nội dung chương dài vào khung chat** mà ghi trực tiếp vào file `.md`.
 
 ---

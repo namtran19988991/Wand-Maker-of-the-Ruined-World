@@ -19,6 +19,14 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Thêm thắt các đuôi cảm thán tô vẽ quá đà: *...lắm chứ bộ, ...chứ bộ* | Giữ ngữ khí vừa đủ, tự nhiên: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu, bôi vẽ quá đà không cần thiết làm mất đi sự gãy gọn, tự nhiên của câu văn. |
 | Thêm các từ ngữ thể hiện cảm xúc phóng đại thừa thãi, tô vẽ quá đà: *sướng rơn cả người, mũi phổng cả lên...* | Dùng từ ngữ đúng mực, gãy gọn, đủ ý: *vui sướng, hãnh diện...* | Câu văn bị tô vẽ quá đà, cường điệu hóa cảm xúc nhân vật không cần thiết, làm mất đi sự gãy gọn của văn phong tác giả. |
 | Lạm dụng từ *"đúng chuẩn"* khi dịch miêu tả tính chất (`っぽい / らしい`): *đúng chuẩn thiếu nữ, đúng chuẩn quý tộc...* | Dùng cách diễn đạt tự nhiên, giàu sức gợi: *đậm nét thiếu nữ, đậm chất thiếu nữ, toát lên vẻ...* | Từ *"đúng chuẩn"* là sáo ngữ máy móc của AI, làm văn phong bị cứng nhắc như bảng tiêu chí kỹ thuật thay vì văn học nghệ thuật. |
+| Lạm dụng cụm cảm thán lê thê: *chẳng thể nào, hoàn toàn chẳng thể nào...* | Dùng từ phủ định gãy gọn, dứt khoát: *không thể, hoàn toàn không thể...* | AI có thói quen lạm dụng "chẳng thể nào" làm câu văn bị sến, lê thê và ủy mị không cần thiết. |
+| Dùng từ cổ trang / phong kiến trong giao tiếp hiện đại: *diện kiến ai đó* | Dùng từ đời thường: *gặp ai đó* | Từ *"diện kiến"* chỉ dùng cho vua chúa thời xưa, gây lạc quẻ và kệch cỡm trong đối thoại Light Novel hiện đại. |
+| Dùng từ Hán-Việt nặng nề: *phủ phục xuống đất* | Dùng từ ngữ hình tượng thuần Việt: *bò rạp ra đất, quỳ rạp xuống đất* | Từ thuần Việt giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
+| Thêm thắt từ ngữ sến sẩm, cải lương: *trên cõi đời này* | Dùng từ chuẩn xác, mộc mạc: *trên thế giới* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời này" làm văn phong bị cải lương quá đà. |
+| Cường điệu hóa trạng thái: *sụt giảm thê thảm* | Dùng từ ngữ chừng mực, chính xác: *thấp hơn hẳn, giảm sút đáng kể* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực, khách quan của lời trần thuật. |
+| Kết thúc câu lải nhải, kéo dài dòng: *Bảo sao mà chẳng muốn...* | Dùng khẩu ngữ dứt khoát, đanh thép: *... là phải (Ví dụ: Chặn là phải.)* | Người thật ngắt câu dứt khoát, giàu sức nặng khẩu ngữ; AI thường bôi chữ thành câu trần thuật lê thê. |
+| Chèn từ lóng sáo rỗng: *chuẩn không cần chỉnh* | Dùng từ chuẩn mực: *mẫu mực, chuẩn xác* | Tránh dùng khẩu ngữ / tiếng lóng mạng sáo rỗng làm hỏng không khí văn học nghiêm túc của tác phẩm. |
+| Tự ý chèn từ ngữ kiếm hiệp Trung Quốc: *đạo nghĩa giang hồ* | Bám sát nguyên tác: *đạo nghĩa* | Bản gốc `仁義` nghĩa là đạo nghĩa / đạo làm người; không được tự tiện chèn từ "giang hồ" của truyện chưởng. |
 
 ---
 
@@ -89,17 +97,12 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 > [!CAUTION]
 > **CHÚ Ý MỨC CAO NHẤT (TOP PRIORITY):**
 > **Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn đủ ý. Tuyệt đối không chứa các từ ngữ thể hiện cảm xúc thừa thãi như *"sướng rơn cả người"*, *"mũi phổng cả lên"*...**
-> Sai lầm lớn nhất của AI khi cố "hành văn như con người" là **tự ý thêm thắt các tính từ, trạng từ hoa mỹ, đao to búa lớn hoặc dùng từ ngữ sến súa làm sai lệch cảm xúc nguyên tác**.
+
 
 1. **Giữ nguyên lượng thông tin và cấu trúc ý gốc:**
    - Câu từ trong tiếng Việt có thể linh hoạt, nhưng **không được khác biệt lớn so với bản gốc**.
-   - Khi câu gốc mang giọng điệu mộc mạc, bình dị: Dịch đúng vẻ đẹp mộc mạc, bình dị đó.
-2. **Cấm dùng từ ngữ phương ngữ địa phương lệch bối cảnh:**
-   - Tuyệt đối không dùng các từ ngữ cổ truyền mang đậm bản sắc làng quê Việt Nam (như *"đi trẩy hội"*) trong truyện Fantasy phương Tây/Nhật Bản:
-     - `一緒にお祭りも行ったね` → *"hai cha con mình cũng từng cùng nhau đi dự lễ hội rồi nhỉ"* (KHÔNG DÙNG: *"cha con mình cũng từng cùng nhau đi trẩy hội rồi"*).
-     - `病や薬の研究` → *"nghiên cứu cả bệnh tật và thuốc thang"* (KHÔNG DÙNG: *"bệnh tật cùng các loại nông dược"*).
-3. **Đồng điệu cảm xúc nhân vật (Emotional Alignment):**
-   - Giữ nguyên vẹn cảm xúc ban đầu của nhân vật:
+2. **Đồng điệu cảm xúc nhân vật (Emotional Alignment):**
+   - Giữ nguyên vẹn cảm xúc ban đầu của nhân vật **không cường điệu hóa**:
      - Tâm sự người cha sắp mất gửi con: Dịu dàng, mộc mạc, tha thiết, xót xa, không cường điệu.
      - Độc thoại của Dale: Đời thường, hóm hỉnh, cuồng con gái.
      - Câu khẳng định: `だから、大丈夫。` → *"Bởi vậy, sẽ không sao đâu."* (KHÔNG tự bịa thành: *"Vì thế, con đừng sợ hãi điều gì cả"*).
@@ -254,6 +257,116 @@ Vì đây là tiểu thuyết Light Novel phong cách Fantasy Châu Âu/Nhật B
 - **Điểm sáng người dịch cần học tập:**
   - AI mắc tật tô vẽ quá đà, tự ý chèn các từ ngữ cảm xúc phóng đại thừa thãi (*"sướng rơn cả người"*, *"mũi phổng cả lên"*, lặp từ thừa *"tung hô tâng bốc"*) làm câu văn bị sến sẩm, cường điệu hóa cảm xúc nhân vật không cần thiết.
   - **Bài học cốt lõi:** Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn đủ ý. Người dịch giữ câu văn tự nhiên, đúng mực và gần gũi với phong cách tác giả: `気持ち良かった` → *"vui sướng"*, `鼻が高くなる` → *"hãnh diện"*.
+
+---
+
+### Ví dụ 11: Lỗi bôi vẽ hành động & Nhồi nhét trạng từ làm rối rắm câu văn (Over-embellished Actions & Excessive Adverbs)
+- **Bản gốc (JP):**
+  > 大量の研磨剤を湯水のように使い、一切の切削を行わず、研磨だけで形を整える……！
+- **Bản AI làm chưa tốt:**
+  > *Dùng lượng bột mài khổng lồ xả láng như nước chảy, tuyệt đối không cắt gọt bất cứ nhát nào mà chỉ mài thuần túy để định hình...!*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Dùng lượng bột mài khổng lồ, không cần cắt gọt mà chỉ dùng phương pháp mài liên tục để định hình...!*
+- **Điểm sáng người dịch cần học tập:**
+  - AI thường có thói quen nhồi nhét quá nhiều tính từ/trạng từ hoa mỹ và ví von rườm rà (*"xả láng như nước chảy"*, *"tuyệt đối không cắt gọt bất cứ nhát nào"*, *"mài thuần túy"*), khiến câu văn trở nên nặng nề, màu mè không cần thiết.
+  - Người dịch tinh giản tối đa, giữ câu văn gãy gọn, trong sáng và đủ ý: *"không cần cắt gọt mà chỉ dùng phương pháp mài liên tục để định hình"*.
+
+---
+
+### Ví dụ 12: Lỗi cường điệu hóa & Tự suy diễn văn hoa thay vì khẩu ngữ đời thường (Cadence & Everyday Diction)
+- **Bản gốc (JP):**
+  > 研磨だけでグレムリンを加工するなんて非効率だ。ガタガタの形の木材を整える時、ノコギリもノミも使わずいきなりヤスリがけから始めるようなものだ。非効率の極みすぎて考える事すらしなかった。
+- **Bản AI làm chưa tốt:**
+  > *Chỉ dùng mài giũa để gia công Gremlin đúng là quá kém hiệu quả. Chẳng khác nào khi muốn tạo hình một khúc gỗ xù xì méo mó, người ta lại chẳng thèm dùng cưa hay đục mà nhảy bổ vào lấy giấy ráp chà xát ngay từ đầu. Nó kém hiệu quả đến cùng cực nên tôi thậm chí còn chưa từng mảy may nghĩ tới.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Chỉ dùng mài giũa để gia công Gremlin đúng là quá kém hiệu quả. Chẳng khác nào khi muốn làm phẳng một khúc gỗ gồ ghề, người ta lại chẳng dùng cưa hay đục mà lại chỉ chà bằng giấy nhám. Nó kém hiệu quả đến nực cười nên tôi còn chẳng buồn nghĩ tới.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI dùng từ ngữ văn hoa, dài dòng và đao to búa lớn: *"tạo hình một khúc gỗ xù xì méo mó"*, *"nhảy bổ vào lấy giấy ráp chà xát"*, *"kém hiệu quả đến cùng cực nên tôi thậm chí còn chưa từng mảy may nghĩ tới"*.
+  - Người dịch sử dụng khẩu ngữ đời thường vô cùng tự nhiên và gãy gọn:
+    - `木材を整える` → *"làm phẳng một khúc gỗ gồ ghề"*.
+    - `いきなりヤスリがけから始める` → *"lại chỉ chà bằng giấy nhám"*.
+    - `非効率の極みすぎて考える事すらしなかった` → *"Nó kém hiệu quả đến nực cười nên tôi còn chẳng buồn nghĩ tới"*.
+
+---
+
+### Ví dụ 13: Lỗi bôi vẽ tình tiết miêu tả & Rập khuôn thành ngữ hành động (Over-embellished Narrative & Clichés)
+- **Bản gốc (JP):**
+  > 俺は急いで玄関に仁王立ちしてキュアノスを構えている青の魔女の元にダッシュし、背中に隠れる。
+- **Bản AI làm chưa tốt:**
+  > *Tôi lập tức vắt chân lên cổ lao thẳng về phía Lam Phù Thủy đang đứng sừng sững nơi hiên cửa với cây Kyanos thủ thế, rồi nấp tịt sau lưng cô ấy.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Tôi lập tức lao thẳng về phía Lam Phù Thủy đang đứng sừng sững ở cửa với cây Kyanos thủ thế, rồi nấp sau lưng cô ấy.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI thường máy móc chèn các thành ngữ sáo rỗng (*"vắt chân lên cổ"*) và từ đệm thừa thãi (*"nơi hiên cửa"*, *"nấp tịt"*).
+  - Người dịch gọt sạch toàn bộ các từ thừa, giúp nhịp văn hành động nhanh, gọn gàng, thanh thoát và phản ánh chân thực nhịp kể tự nhiên của nguyên tác.
+
+---
+
+### Ví dụ 14: Lỗi lải nhải từ đệm & Kéo dài lời thoại/độc thoại (Wordy Dialogue & Verbose Monologue)
+- **Bản gốc (JP):**
+  > 最近じゃ毎晩一時間ぐらいしょーもない話を聞かされていたのだ。着拒もしたくなる。
+  > やはり都市部はマンパワーがある。何をやるにしても一人でやるのとは作業速度が違う。
+- **Bản AI làm chưa tốt:**
+  > *Dạo gần đây, đêm nào tôi cũng bị cô ấy bắt nghe đủ thứ chuyện trên trời dưới biển suốt cả tiếng đồng hồ. Bảo sao mà chẳng muốn chặn cuộc gọi.*
+  > *Làm bất cứ việc gì mà có nhiều người chung tay thì tốc độ cũng khác hẳn làm một mình.*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *Dạo gần đây, đêm nào tôi cũng bị cô ấy bắt nghe đủ thứ chuyện trên trời dưới biển suốt cả tiếng đồng hồ. Chặn là phải.*
+  > *Làm gì cũng nhanh hơn hẳn một mình làm.*
+- **Điểm sáng người dịch cần học tập:**
+  - AI hay kết thúc bằng các câu trần thuật kéo dài dòng, lải nhải (*"Bảo sao mà chẳng muốn chặn cuộc gọi"*, *"Làm bất cứ việc gì mà có nhiều người chung tay thì..."*).
+  - Người dịch hạ màn bằng những câu đanh thép, cực kỳ đời thường: *"Chặn là phải."*, *"Làm gì cũng nhanh hơn hẳn một mình làm."* Đọc vừa súc tích, hóm hỉnh lại vừa đúng chất độc thoại của nhân vật nam chính.
+
+---
+
+### Ví dụ 15: Lỗi lạm dụng từ Hán-Việt cổ trang / Kiếm hiệp trong bối cảnh Light Novel hiện đại (Archaic / Wuxia Diction Trap)
+- **Bản gốc (JP):**
+  > 魔法杖職人に会わせてもらえるまで、ここを動かない！！
+  > 恩人に直接お礼しないと仁義にもとる！！
+- **Bản AI làm chưa tốt:**
+  > *...chừng nào chưa được diện kiến Thợ Chế Tác Trượng Phép Wand Maker thì tôi nhất quyết không rời khỏi đây đâu!!... Không đích thân cảm tạ ân nhân thì còn đâu là đạo nghĩa giang hồ nữa!!*
+- **Bản dịch chuẩn người dịch (VI):**
+  > *...chừng nào chưa được gặp Thợ Chế Tác Trượng Phép thì tôi nhất quyết không rời khỏi đây đâu!!... Không đích thân cảm tạ ân nhân thì còn gì là đạo nghĩa nữa!!*
+- **Điểm sáng người dịch cần học tập:**
+  - *"Diện kiến"* là từ phong kiến cổ trang, chỉ dùng cho quan thần bái kiến thiên tử; trong đối thoại đời thường tuyệt đối không lạm dụng mà chỉ cần dùng từ *"gặp"*.
+  - *"Đạo nghĩa giang hồ"* là từ sặc mùi phim kiếm hiệp Trung Quốc; nguyên tác chỉ dùng `仁義` (đạo nghĩa), không tự ý chèn thêm chữ *"giang hồ"*.
+  - Lược bỏ từ đệm tiếng Anh/Katakana lặp đi lặp lại thừa thãi (*"Wand Maker"*) khi danh xưng tiếng Việt *"Thợ Chế Tác Trượng Phép"* đã đủ rõ ràng.
+
+---
+
+## 7. 5 Nguyên Tắc Tinh Giản Ngôn Từ & Giữ Trọn Nhịp Truyện Đời Thường (Minimalist & Natural Diction Principles)
+
+> [!CAUTION]
+> **CHÚ Ý MỨC CAO NHẤT (TOP PRIORITY):**
+> Tuyệt đối không nhầm lẫn giữa "văn phong mượt mà" và "văn phong tô vẽ màu mè". 
+> Một bản dịch Light Novel xuất sắc là bản dịch giữ được **sự gãy gọn, giản dị, gần gũi và đúng nhịp thở đời thường** của nhân vật, không nhồi nhét mỹ từ làm nặng nề mạch truyện.
+
+1. **Quy tắc "Cắt tỉa từ đệm & Phụ từ hoa mỹ":**
+   - Loại bỏ các từ nhấn mạnh rườm rà: *"chẳng thể nào"*, *"quá đỗi"*, *"vô cùng"*, *"chẳng có lấy một mẩu"*, *"mảy may"*, *"đến cùng cực"*, *"sụt giảm thê thảm"*.
+   - Thay bằng từ ngữ giản dị, dứt khoát: *"không thể"*, *"rất"*, *"quá"*, *"chẳng có một chút"*, *"thấp hơn hẳn"*.
+
+2. **Quy tắc "Gãy gọn hóa hành động miêu tả":**
+   - Không bôi vẽ chi tiết những hành động đơn giản:
+     - `握りしめて` → Dịch: *"cầm trong tay"* (CẤM: *"nắm chặt trong lòng bàn tay"*).
+     - `傷をつけられない` → Dịch: *"không thể làm xước"* (CẤM: *"chẳng thể để lại một vết xước"*).
+     - `道路に転がった` → Dịch: *"lăn ra giữa đường"* (CẤM: *"lăn lông lốc ra giữa đường"*).
+
+3. **Quy tắc "Khẩu ngữ dứt khoát & Tránh lải nhải":**
+   - Người thật khi suy nghĩ hoặc trò chuyện luôn có những câu ngắt dứt khoát, đanh thép:
+     - `Chặn là phải.` (thay vì: *"Bảo sao mà chẳng muốn chặn cuộc gọi"*).
+     - `Làm gì cũng nhanh hơn hẳn một mình làm.` (thay vì câu văn vẻ: *"Làm bất cứ việc gì mà có nhiều người chung tay thì tốc độ cũng khác hẳn..."*).
+     - `Nực cười nên tôi còn chẳng buồn nghĩ tới.` (thay vì: *"Đến cùng cực nên tôi thậm chí còn chưa từng mảy may nghĩ tới"*).
+
+4. **Quy tắc "Nói không với từ ngữ cổ trang / Cải lương":**
+   - Tuyệt đối không dùng:
+     - *"diện kiến"* → Dùng: *"gặp"*.
+     - *"phủ phục"* → Dùng: *"bò rạp"*, *"quỳ rạp"*.
+     - *"chốn địa ngục"* → Dùng: *"ở địa ngục"*.
+     - *"trên cõi đời này"* → Dùng: *"trên thế giới"*.
+
+5. **Quy tắc "Tinh gọn danh xưng & Thuật ngữ":**
+   - Khi danh xưng đã rõ nghĩa trong tiếng Việt (*"Thợ Chế Tác Trượng Phép"*), không lặp lại đuôi Katakana/English (*"Wand Maker"*) trong thoại hay câu kể thông thường.
+   - Tên chiêu thức, thuật ngữ cần dứt khoát, mang tính hành động: *"Thương băng Du Vaara"* thay vì dài dòng *"Ngọn thương băng giá Du Vaara"*; *"ma lực bạo phát"* thay vì *"ma pháp bạo tẩu"*.
+
 
 
 

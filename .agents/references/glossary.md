@@ -71,7 +71,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 死者従属魔法 | Ma pháp nô dịch tử giả | Ma pháp | Ma pháp của Cương Thi Phù Thủy, điều khiển đối tượng chết não dù tim còn đập. |
 | 傀儡魔法 | Ma pháp khiển rối | Ma pháp | Ma pháp điều khiển con rối của pháp sư vùng Iruma, mất tác dụng khi tim ngừng đập. |
 | 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn không thể dùng phép. |
-| 凍る投げ槍ドゥ・ヴァアラー | Ngọn thương băng giá Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng mạnh nhất của Kenji, phóng ngọn thương băng đục thủng cửa ô tô. |
+| 凍る投げ槍ドゥ・ヴァアラー | Thương băng Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
+| 暴走 (Bousou) | Ma lực bạo phát / Bạo phát | Hiện tượng ma pháp | Dòng ma lực vượt tầm kiểm soát bùng nổ dữ dội trong cơ thể phù thủy/pháp sư, gây tàn phá nghiêm trọng nếu không có trượng trấn áp. |
 | メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
 | ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
 | その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
@@ -88,6 +89,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | グレムリン工学 / グレムリン工学科 | Công nghệ Gremlin / Khoa Công nghệ Gremlin | Học thuật / Đào tạo | Bộ môn nghiên cứu và ứng dụng Gremlin vào thực tiễn do Handa Sakunosuke làm giáo sư tại Đại Học Ma Pháp Tokyo. |
 | テスラバルブ (Tesla valve) | Van Tesla | Khái niệm kỹ thuật / Khí cụ | Thiết kế van một chiều thụ động không cánh van, ứng dụng vào ống Gremlin giúp tạo dòng rối triệt giảm ma lực chảy ngược. |
 | へき開面 (Cleavage plane) | Mặt cát khai | Khái niệm khoáng vật học | Mặt phẳng cấu trúc tinh thể dễ bị nứt vỡ khi chịu lực tác động. |
+| 研削盤 (Grinder) | Máy mài cơ bản / Máy mài trục (Grinder) | Khí cụ / Cơ khí | Máy mài trục cơ bản chạy bằng năng lượng guồng nước thông qua hệ thống bánh răng, ròng rọc và thế năng do phòng nghiên cứu Handa cải tạo. |
+| 琥珀の魔石 | Ma thạch hổ phách | Ma thạch | Khối ma thạch dẹt nhỏ hơn bàn tay xòe, màu hổ phách đục không nhìn xuyên thấu, do Địa Ngục Phù Thủy trao tặng để chế trượng. |
+| マップ兵器 (Map weapon) | Vũ khí diện rộng (Map weapon) | Khái niệm kỹ thuật / Game | Thuật ngữ chỉ các đòn tấn công ma pháp có tầm hủy diệt bao trùm toàn bộ khu vực, không thể thu hẹp quy mô nhỏ. |
 
 ---
 
@@ -112,6 +116,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenji tự dựng trên đồi sau nhà. |
 | 登り窯 (Noborigama) | Lò dốc | Kỹ thuật / Lò nung | Loại lò nung gốm sứ đạt nhiệt độ 1200 độ C. |
 | 木炭自動車 | Xe chạy than củi | Phương tiện giao thông | Phương tiện chạy bằng khí than củi công suất thấp thời hậu tận thế, dùng nối thành đoàn tàu chở hàng trên tuyến Marunouchi cũ. |
+| 特攻服 (Tokkoufuku) | Trang phục Tokkoufuku | Đời sống / Trang phục | Loại áo khoác dài thụng thình thêu khẩu hiệu đặc trưng của giới quái xế (bousouzoku) Nhật Bản. |
+| 土下座 (Dogeza) | Dập đầu tạ tội (Dogeza) | Văn hóa Nhật Bản | Tư thế quỳ sụp dập đầu sát đất để tạ lỗi hoặc khẩn cầu tha thiết. |
+| 雨樋式地上水道網 | Mạng lưới máng dẫn nước trên mặt đất | Công trình / Đời sống | Hệ thống cấp nước lộ thiên bằng máng xối trên mặt đất thay thế mạng lưới cấp nước ngầm đã tê liệt tại Tokyo. |
+| 浦島太郎 (Urashima Taro) | Urashima Taro | Văn hóa / Tích truyện | Nhân vật cổ tích Nhật Bản xuống Long Cung ít ngày nhưng trở về trần gian thì đã qua hàng trăm năm; dùng ví von trạng thái lạc lõng sau thời gian dài cách ly thế giới. |
 
 ---
 
@@ -144,3 +152,5 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 東村山 (Higashimurayama) | Thành phố Higashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
 | 多摩川 (Tamagawa) | Sông Tama | Địa danh / Thủy văn | Tuyến đường thủy huyết mạch chảy từ Okutama qua nội thành Tokyo rồi đổ ra Vịnh Tokyo. |
 | 埼玉県さいたま市 (Saitama-ken Saitama-shi) | Thành phố Saitama, tỉnh Saitama | Địa danh | Thành phố phía bắc Tokyo nơi thảm họa Gremlin phá hủy hoàn toàn trật tự trị an; quê hương của Handa Sakunosuke. |
+| 足立区 (Adachi-ku) | Quận Adachi | Địa danh | Quận ở phía đông bắc Tokyo, nơi Địa Ngục Phù Thủy cai quản, từng chìm trong thảm họa vì ma lực bạo phát suốt hai năm rưỡi. |
+| 隅田川 (Sumidagawa) | Sông Sumida | Địa danh / Thủy văn | Con sông lớn chảy qua Tokyo, nơi lắp đặt các guồng nước phục vụ bơm nước và cơ khí. |

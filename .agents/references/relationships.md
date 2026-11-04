@@ -18,8 +18,8 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ / Tính cách |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
-| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo | Kenji vụng giao tiếp, ban đầu e dè, sau thành đối tác thì nói chuyện ngang hàng, thoải mái; gọi đùa là cô giáo khi được dạy phép; vô cùng bối rối khi được cô nhận làm "bạn". |
-| Lam Phù Thủy | Oori Kenji | tôi (私) | anh (お前 / 君) / Oori (大利) / cậu ta (こいつ) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và coi trọng Kenji; ôm chầm lấy Kenji khi giải cứu và công khai khẳng định Kenji là bạn bè. |
+| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo / cô ấy (độc thoại) | Kenji vụng giao tiếp, ban đầu e dè, sau thành đối tác thì nói chuyện ngang hàng, thoải mái; gọi đùa là cô giáo khi được dạy phép; trong độc thoại ưu tiên gọi 'cô ấy' (trân trọng bạn bè), tránh lạm dụng 'cô ta'. |
+| Lam Phù Thủy | Oori Kenji | tôi (私) | anh / cậu (お前 / 君) / Oori (大利) / cậu ta (こいつ) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và coi trọng Kenji; đối thoại gọi anh hoặc cậu/Oori; trong độc thoại dẫn chuyện gọi là cậu / cậu ta. |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô / Ao-chan (青ちゃん) | Vô tư lự, hòa nhã, gọi thân mật Lam Phù Thủy là Ao-chan; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô / Mục Ngọc Phù Thủy | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |
 | Lam Phù Thủy | Tiên Tri Pháp Sư | tôi (私) | ông (お前) / Tiên Tri (未来視) | Cứng rắn, dứt khoát, không ưa trò hề chính trị nhưng tôn trọng đạo đức và mục đích cứu đói của đối phương. |
@@ -28,12 +28,12 @@
 | Tiên Tri Pháp Sư | Mục Ngọc Phù Thủy | tôi | cô / Mục Ngọc Phù Thủy | Lịch sự, xã giao đúng mực giữa những người cùng duy trì trật tự Tokyo. |
 | Oori Kenji (Tôi) | Ohinata Kei | tôi (俺) | Giáo sư Ohinata (大日向教授) / em (khi nói chuyện), con bé / Giáo sư Chồn Tuyết (trong độc thoại) | Gọi kính trọng xen lẫn trêu chọc; xưng tôi - em như người lớn với con nít; nể tài năng nhưng ngại tiếp xúc trực tiếp vì sợ giao tiếp, thích trao đổi qua thư. |
 | Ohinata Kei | Oori Kenji (Tôi) | em (私) | anh / Oori-san (大利さん) | Lễ phép, hồn nhiên, đam mê học thuật; vô cùng biết ơn và ngưỡng mộ Kenji; luôn xưng em - gọi anh / Oori-san cả khi đối thoại lẫn viết thư. |
-| Lam Phù Thủy | Ohinata Kei | tôi (私) | Kei-chan (慧ちゃん) | Cưng chiều, tin tưởng và bảo bọc Kei tuyệt đối như em gái nhỏ đồng hương Ome; gọi thân mật là Kei-chan. |
+| Lam Phù Thủy | Ohinata Kei | tôi (私) / chị | Kei-chan (慧ちゃん) / cô bé (trong dẫn truyện) | Cưng chiều, tin tưởng và bảo bọc Kei tuyệt đối như em gái nhỏ đồng hương Ome; xưng chị - gọi Kei-chan khi chăm sóc; trong lời kể dùng 'cô bé' âu yếm thay vì 'con bé'. |
 | Ohinata Kei | Lam Phù Thủy | em (私) | Lam Phù Thủy-san (青の魔女さん) / chị Lam (青さん) | Kính trọng, gần gũi và tin cậy; đối thoại gọi Lam Phù Thủy-san, khi viết thư nhắc đến gọi thân mật là chị Lam. |
 | Ohinata Kei | Hấp Huyết Pháp Sư | cháu | bác Hấp Huyết (吸血さん) / Hấp Huyết Pháp Sư | Lễ phép, kính trọng người quen cũ của cha và là ân nhân bảo trợ dự án nghiên cứu. |
 | Tiên Tri Pháp Sư | Ohinata Kei | bác / chú / tôi (俺) | cháu / Giáo sư Ohinata (大日向教授) / Ohinata (大日向) | Biết ơn sâu sắc và khâm phục tài năng; thương cảm sự hiểu chuyện của đứa trẻ mồ côi; hết lòng chiều chuộng và bảo vệ cô bé. |
 | Ohinata Kei | Tiên Tri Pháp Sư | cháu (私) | bác / chú / bác Tiên Tri (未来視さん) | Lễ phép, chững chạc, có tinh thần cống hiến; coi Tiên Tri như bậc cha chú đáng kính; khi viết thư gọi thân mật là bác Tiên Tri. |
-| Oori Kenji (Tôi) | Long Phù Thủy | tôi (俺) | cô / cô ta / rồng kia / mày | Ban đầu căm phẫn vì bị cướp báu vật và phá nhà; khi biết là phù thủy thì cố thương lượng bằng tư cách thợ thủ công nhưng bất lực trước tính khí ngang ngược. |
+| Oori Kenji (Tôi) | Long Phù Thủy | tôi (俺) | cô / cô ta / rồng kia / mày / ả Long Phù Thủy | Ban đầu căm phẫn vì bị cướp báu vật và phá nhà; khi biết là phù thủy thì cố thương lượng bằng tư cách thợ thủ công nhưng bất lực trước tính khí ngang ngược; khi nhắc đến gọi là 'ả Long Phù Thủy'. |
 | Long Phù Thủy | Oori Kenji (Tôi) | ta (私) | ngươi (お前) | Giọng thiếu nữ trong lốt rồng khổng lồ; tính tình tùy hứng, trẻ con nhưng ngang ngược, mê báu vật; đuôi câu hay có 'đấy / nè / đó' (なの); coi Kenji là thợ làm đồ chơi riêng. |
 | Zaizen Kintarou | Long Phù Thủy | tôi (私) | Phù Thủy-sama (魔女様) | Cung kính, phụng sự chu toàn trong việc điều hành quản lý địa bàn; ngầm thừa nhận tính cách Long Phù Thủy hơi 'khó đỡ'. |
 | Long Phù Thủy | Zaizen Kintarou | ta (私) | Zaizen (財前) | Tin cậy giao việc quản lý nội chính, xưng hô cấp trên với cấp dưới, đuôi câu có 'đấy / nè / đó' (なの). |

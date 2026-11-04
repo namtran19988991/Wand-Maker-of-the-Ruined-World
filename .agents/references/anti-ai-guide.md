@@ -28,6 +28,14 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | Tinh gọn: *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
 | Dùng từ văn học cũ / sến súa: *thật... biết bao, dẫu, âu cũng là* | Ngôn ngữ đời thường, gãy gọn: *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |
 | Phóng đại kịch tính / bôi vẽ tình tiết: *trong cơn nguy cấp, nỗi khổ ải, công trạng lớn lao rằng* | Đúng mực, gãy gọn: *theo phản xạ, những khó khăn, việc...* | AI hay tự vẽ thêm các cụm từ tăng kịch tính sáo rỗng làm sai lệch sự mộc mạc của nguyên tác. |
+| Dùng thành ngữ đao to búa lớn cho `空前`: *vô tiền khoáng hậu* | Cụm từ thuần Việt chuẩn xác, tự nhiên: *chưa từng có* | Tránh dùng thành ngữ Hán-Việt khoa trương, làm mất không khí Light Novel hiện đại. |
+| Thán từ / phó từ làm điệu sến súa: *cớ sao, quá đỗi, mảy may* | Ngôn ngữ đời thường, gãy gọn: *tại sao, quá / vô cùng, chút* | Cắt bỏ các từ làm điệu sáo rỗng khiến câu văn bị lê thê, mất vẻ tự nhiên. |
+| Bôi vẽ động từ phức tạp cho `横取り`: *nẫng tay trên, hút trọn vào bên trong* | Động từ mộc mạc đúng dung lượng gốc: *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
+| Lạm dụng thành ngữ phóng đại: *khác nhau một trời một vực* | So sánh khách quan, gãy gọn: *khác nhau giữa một bên là... còn bên kia...* | AI hay dùng thành ngữ sáo rỗng; cần diễn đạt giản dị, trung thực với dung lượng câu chữ. |
+| Dùng từ Hán-Việt cổ cho `玄関先`: *huyền quan* | Từ thuần Việt đời thường: *ở cửa, trước cửa, lối ra vào* | Tránh dùng từ Hán-Việt cổ kính gây lạc quẻ với bối cảnh nhà ở hiện đại. |
+| Phóng đại thán từ cho `こわぁ`: *rợn cả tóc gáy...* | Khẩu ngữ ngắn gọn, tự nhiên: *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
+| Bôi vẽ từ tượng thanh: *bắn nước bọt phì phì hùng biện* | Diễn đạt chuẩn xác, đúng mực: *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
+| Lạm dụng từ láy kéo dài câu: *lột sạch sành sanh còn đâu* | Ngắn gọn, dứt khoát: *lột sạch rồi* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
 
 ---
 
@@ -48,6 +56,10 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *thâm sơn cùng cốc* | *giữa núi non hẻo lánh, giữa núi rừng* |
 | *tả hữu* | *trái phải, hai bên* |
 | *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* |
+| *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* |
+| *giảo hoạt, trăng tà* | *gian sảo, trăng lặn* |
+| *hễ (nảy ra ý tưởng)* | *cứ (nảy ra ý tưởng)* |
+| *khả nghi* | *đáng ngờ* |
 
 ---
 

@@ -203,5 +203,51 @@
   - **Không kịch tính hóa hay phóng đại tình tiết:** `咄嗟に` dịch đúng bản chất là *"theo phản xạ"*, không tự bôi vẽ thành *"trong cơn nguy cấp"*; `直撃する方向から冷凍光線が飛んできた` dịch là *"phóng thẳng về phía..."* thay vì *"phóng thẳng tắp"*.
   - **Dùng từ hiện đại, giữ nguyên từ mượn quen thuộc:** Giữ `board game` thay vì dịch thô là "cờ bàn"; dùng `sâu sắc` thay vì "thâm sâu", `kháng lạnh` thay vì "kháng hàn".
 
+---
+
+## 9. Nghệ Thuật Tiết Chế Từ Ngữ, Chống Bôi Vẽ & Khẩu Ngữ Thuần Việt (Chương 24)
+
+*Phân cảnh Lam Phù Thủy so sánh kích thước nấm ma thuật, tình cảnh ma lực bị chiếm đoạt và sự xuất hiện bất ngờ của Oori giữa đại dịch.*
+
+- **Bản gốc (JP):**
+  > 大きさこそ人間サイズと手のひらサイズで違うが、入間の魔法使いが傀儡魔法で操っていたキノコの魔物そっくりだった。
+  > ...呪文を唱えても、呪文によって形成されるはずの魔力がキノコに横取りされ吸われている感触だ。
+  > ...空前のバイオハザードの最中だというのに危機感をまるで感じられない大利の能天気な声が、なぜか今は無性に頼もしく感じられる。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Tuy kích thước khác nhau giữa một bên là cỡ người thật còn bên kia cỡ lòng bàn tay, nhưng nó giống hệt con ma vật nấm mà tên pháp sư vùng Iruma từng dùng ma pháp khiển rối điều khiển.
+  > ...Dù có niệm chú, lượng ma lực vốn dĩ định hình nên câu thần chú dường như đều bị cây nấm cướp đi.
+  > ...Giữa cơn đại thảm họa sinh học chưa từng có, giọng nói vô tư lự không chút cảm giác nguy hiểm của Oori, chẳng hiểu sao vào lúc này lại mang lại cảm giác đáng tin cậy đến lạ lùng.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Tránh lạm dụng thành ngữ sáo rỗng:** Không dùng *"một trời một vực"* để bôi vẽ kịch tính; người dịch dùng lối so sánh khách quan, gãy gọn: *"khác nhau giữa một bên là... còn bên kia..."*.
+  - **Bài trừ động từ phức tạp bôi vẽ:** `横取り` được dịch mộc mạc, đúng dung lượng gốc là *"cướp đi"*, thay vì bôi chữ thành *"nẫng tay trên, hút trọn vào bên trong"*.
+  - **Ưu tiên cụm từ thuần Việt hiện đại:** `空前のバイオハザード` được chuyển ngữ gãy gọn thành *"cơn đại thảm họa sinh học chưa từng có"* thay vì dùng từ Hán-Việt đao to búa lớn *"vô tiền khoáng hậu"*; `危機感` dịch mộc mạc thành *"cảm giác nguy hiểm"* thay vì từ ngữ sách vở *"cảm giác nguy cơ"*.
+
+---
+
+## 10. Nghệ Thuật Khẩu Ngữ Tinh Giản & Khắc Họa Nội Tâm Nhân Vật (Chương 25)
+
+*Phân cảnh Kenji hoảng hốt trước bức thư đề chính xác thời gian và suy nghĩ tếu táo về những người quen xung quanh.*
+
+- **Bản gốc (JP):**
+  > 「えっ……」
+  > なにこれ。こわぁ……
+  > 未来視の魔法使いは未来が視えるって聞いてたけど、こんな事できるんですか？
+  > 怖いよ、個人情報丸裸じゃん。
+  > ...竜の魔女も……竜の魔女はいいや。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > "Hả......"
+  > Cái quái gì thế này. Sợ thế...
+  > Dù nghe nói Tiên Tri Pháp Sư có thể nhìn thấy tương lai, nhưng làm được đến mức này cơ à?
+  > Đáng sợ thật, thông tin cá nhân bị lột sạch rồi.
+  > ...còn Long Phù Thủy thì... thôi, kệ ả Long Phù Thủy đó đi.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khẩu ngữ ngắn gọn, đắt giá:** `こわぁ` dịch thành *"Sợ thế..."* thay vì bôi chữ cường điệu *"Rợn cả tóc gáy..."*; `個人情報丸裸じゃん` dịch tự nhiên thành *"thông tin cá nhân bị lột sạch rồi"* thay vì lạm dụng từ láy *"lột sạch sành sanh còn đâu"*.
+  - **Khắc họa sinh động tính cách nhân vật:** `竜の魔女はいいや` được dịch thoát ý cực hóm hỉnh: *"thôi, kệ ả Long Phù Thủy đó đi"*, lột tả trọn vẹn sự ngán ngẩm đáng yêu của Kenji đối với con rồng tham lam.
+  - **Chuẩn hóa đại từ ngôi thứ ba tinh tế:** Chủ động dùng **`cô ấy`** thay vì lạm dụng `cô ta` khi Kenji nghĩ về Lam Phù Thủy, thể hiện sự trân trọng và gắn bó sâu sắc dành cho người bạn duy nhất.
+
 
 

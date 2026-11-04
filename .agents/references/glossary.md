@@ -57,7 +57,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
 | 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
-| 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền chết. |
+| 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
 
 ---
 
@@ -91,8 +91,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 儀式魔法 (Ritual magic) | Nghi thức ma pháp | Kỹ thuật ma pháp | Phương pháp hiệp lực niệm chú giữa nhiều người qua Gremlin song sinh để chia nhỏ lượng ma lực tiêu hao. |
 | 合唱 (Choir chanting) | Hợp xướng | Kỹ thuật ma pháp | Thuật ngữ chỉ việc đồng thanh niệm chú hiệp lực chia sẻ ma lực tiêu hao giữa những người có cùng chất giọng. |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
-| 呪殺魔法 | Ma pháp nguyền chết | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù Thủy Xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền chết kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
-| 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền chết thất bại. |
+| 呪殺魔法 | Ma pháp nguyền rủa | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù Thủy Xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền rủa kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
+| 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền rủa thất bại. |
+| キノコ病 | Bệnh nấm (Dịch bệnh nấm) | Dịch bệnh ma pháp / Ký sinh | Dịch bệnh truyền nhiễm do bào tử ma vật nấm của tên pháp sư vùng Iruma gieo rắc; nấm mọc trên đỉnh đầu rút cạn ma lực và thể lực, trở nặng dẫn tới tử vong 100% nếu người bệnh từng ngất do cạn kiệt ma lực. |
 
 ---
 
@@ -151,6 +152,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận. |
 | 港区自治警備隊 | Đội Tự vệ Quận Minato / Đội Cảnh bị Quận Minato | Lực lượng vũ trang / Cảnh bị | Lực lượng tuần tra tự quản của cư dân quận Minato bảo vệ địa bàn trước thảm họa ma vật. |
 | 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Nghị Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
+| 文京区医療班 | Ban Y tế Quận Bunkyo | Tổ chức / Y tế | Lực lượng y tế thuộc địa bàn quản lý của Tiên Tri Pháp Sư tại quận Bunkyo, chịu trách nhiệm phòng chống dịch bệnh và chăm sóc sức khỏe cộng đồng. |
+| 浄化班 | Đội Thanh lọc | Tổ chức / Tự phát | Nhóm tự xưng mặc đồ nilon chắp vá đi phóng hỏa thiêu rụi nhà cửa có thi thể người bị nấm ký sinh nhằm ngăn chặn dịch bệnh, gây xung đột với đội cảnh bị. |
 
 ---
 

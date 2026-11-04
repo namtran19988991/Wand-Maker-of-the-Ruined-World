@@ -51,3 +51,7 @@
 | Địa Ngục Phù Thủy | Oori Kenji (Tôi) | tôi (私) | cậu đệ tử (お弟子くん) / cậu (君) | Giọng nói oang oang to tướng, tính tình bộc trực; gọi Kenji là "cậu đệ tử", tặng ma thạch hổ phách cảm tạ sư phụ; nghi ngờ Kenji tự quyết định mọi việc như thợ chính nhưng bị Kenji đánh trống lảng. |
 | Địa Ngục Phù Thủy | Lam Phù Thủy | tôi (私) | Phù Thủy Ome (青梅の魔女) | Tha thiết dập đầu (dogeza) xin gặp thợ làm trượng, bất chấp bị Lam Phù Thủy bắn thương băng xua đuổi. |
 | Lam Phù Thủy | Địa Ngục Phù Thủy | tôi (私) | cô ta / Địa Ngục Phù Thủy (地獄の魔女) | Lạnh lùng, ghét bị bám đuôi, liên tục bắn thương băng hất văng nhưng nhượng bộ cho vào nhà theo ý Kenji. |
+| Ohinata Kei | Đội viên tái chiếm Minato (Kyogoku, Dareda...) | em (私) | mọi người (皆さん) / anh (Kyogoku Yamato-san, Kobayashi-san) | Lịch thiệp, hòa nhã với tư cách Hiệu trưởng/giáo sư hướng dẫn nghi thức ma pháp cho những người lớn tuổi được triệu tập. |
+| Dareda Kimi | Ohinata Kei | tôi / chúng tôi | Giáo sư / Giáo sư Ohinata (大日向教授) | Kính trọng người sáng lập và phát triển trường đại học ma pháp, ngưỡng mộ thiên tài học thuật. |
+| Kyogoku Yamato | Đội viên tái chiếm Minato | tôi (我々/俺) | các đồng chí (諸君) / mọi người | Dõng dạc, đĩnh đạc, mang phong thái người chỉ huy quân sự tiền tuyến. |
+| Đội viên tái chiếm Minato (Dareda...) | Kyogoku Yamato | tôi | Đội trưởng (隊長) | Tuyệt đối tuân lệnh và tin cậy người chỉ huy mũi nhọn. |

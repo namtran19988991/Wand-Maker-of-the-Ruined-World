@@ -41,3 +41,8 @@
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
 | 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Phù thủy cai quản thành phố Hamura, người từng đòi quyền sở hữu xác Đại Quái Thú ngã xuống trên địa bàn của mình. |
+| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo; phụ trách dọn dẹp ma vật định kỳ tại các vùng bỏ trống (Katsushika, Ota, phía tây Hachioji, Inagi...) và biên giới Chiba, Saitama. |
+| 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin; chủ nhân nguyên bản của ma pháp nguyền chết. |
+| 垂田 紀見 (Dareda Kimi) / 垂田 | Dareda Kimi / Dareda | Cựu vận động viên điền kinh cấp hai bị chấn thương chân do tai nạn giao thông; thành viên Đội Cảnh bị Quận Minato (xạ thủ dùng nỏ); người đam mê nghiên cứu ma vật, trượng phép; đóng vai trò bình chứa ma lực và cầm trượng tiêu điểm kích hoạt ma pháp nguyền chết tiêu diệt thủ lĩnh ma vật, góp công tái chiếm Tháp Tokyo. |
+| 京極 大和 (Kyogoku Yamato) | Kyogoku Yamato | Người đàn ông vạm vỡ, thủ khoa Khoa Chiến đấu Đại Học Ma Pháp Tokyo; chỉ huy hiện trường chiến dịch tái chiếm quận Minato; sử dụng Huyết Trượng Vampir. |
+| 小林 (Kobayashi) | Kobayashi | Thành viên Đội Nghi thức Ma pháp trong chiến dịch tái chiếm quận Minato, ban đầu được giao giữ trượng tiêu điểm. |

@@ -53,7 +53,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 ## 3. Chỉ Thị Tra Cứu Cẩm Nang Mở Rộng
 
 Trong quá trình thực hiện **Pha 3 (Biên tập gọt giũa)** của quy trình dịch, AI bắt buộc phải tra cứu và tuân thủ các tài liệu chuyên sâu được điều hướng từ Skill:
-- **Quét sạch lỗi dịch máy, tra cứu bảng từ cấm & kỹ thuật ngắt nhịp:** Bắt buộc đối chiếu cẩm nang chi tiết tại:
+- **Quét sạch lỗi dịch máy, tra cứu bảng từ cấm & kỹ thuật ngắt nhịp:** **Bắt buộc** thực hiện theo cẩm nang chi tiết tại:
   👉 `.agents/references/anti-ai-guide.md`
 - **Học tập nhịp điệu & nghệ thuật dùng từ của dịch giả:** Đối chiếu trực tiếp với các phân cảnh mẫu tại:
   👉 `.agents/references/human-samples.md`

@@ -56,6 +56,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
+| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
+| 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền chết. |
 
 ---
 
@@ -89,6 +91,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 儀式魔法 (Ritual magic) | Nghi thức ma pháp | Kỹ thuật ma pháp | Phương pháp hiệp lực niệm chú giữa nhiều người qua Gremlin song sinh để chia nhỏ lượng ma lực tiêu hao. |
 | 合唱 (Choir chanting) | Hợp xướng | Kỹ thuật ma pháp | Thuật ngữ chỉ việc đồng thanh niệm chú hiệp lực chia sẻ ma lực tiêu hao giữa những người có cùng chất giọng. |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
+| 呪殺魔法 | Ma pháp nguyền chết | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù Thủy Xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền chết kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
+| 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền chết thất bại. |
 
 ---
 
@@ -126,6 +130,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
 | 目玉の使い魔 | Con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. |
+| 獣カマキリ | Thú bọ ngựa | Quái vật biến dị / Chimera | Ma vật chimera kết hợp giữa dã thú và bọ ngựa làm tổ tại Tháp Tokyo, đuôi bắn gai nhọn như đạn ghém; có cá thể bảy màu khổng lồ làm thủ lĩnh. |
 
 ---
 
@@ -144,6 +149,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Dân sự | Lực lượng chuyên thu hồi kim loại quý, đá quý và vật tư y tế trong phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 | 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận. |
+| 港区自治警備隊 | Đội Tự vệ Quận Minato / Đội Cảnh bị Quận Minato | Lực lượng vũ trang / Cảnh bị | Lực lượng tuần tra tự quản của cư dân quận Minato bảo vệ địa bàn trước thảm họa ma vật. |
+| 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Nghị Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
 
 ---
 
@@ -176,6 +183,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 埼玉県さいたま市 (Saitama-ken Saitama-shi) | Thành phố Saitama, tỉnh Saitama | Địa danh | Thành phố phía bắc Tokyo nơi thảm họa Gremlin phá hủy hoàn toàn trật tự trị an; quê hương của Handa Sakunosuke. |
 | 足立区 (Adachi-ku) | Quận Adachi | Địa danh | Quận ở phía đông bắc Tokyo, nơi Địa Ngục Phù Thủy cai quản, từng chìm trong thảm họa vì ma lực bạo phát suốt hai năm rưỡi. |
 | 隅田川 (Sumidagawa) | Sông Sumida | Địa danh / Thủy văn | Con sông lớn chảy qua Tokyo, nơi lắp đặt các guồng nước phục vụ bơm nước và cơ khí. |
+| 渋谷区 (Shibuya-ku) | Quận Shibuya | Địa danh | Quận ở Tokyo do Mục Ngọc Phù Thủy cai quản, nơi cư dân quận Minato sơ tán tới nương náu. |
+| 東京タワー (Tokyo Tower) | Tháp Tokyo | Công trình kiến trúc | Tháp truyền hình nổi tiếng ở quận Minato, từng bị ma vật chiếm đóng làm tổ và được cải tạo làm chòi canh nghi thức ma pháp sau chiến dịch tái chiếm. |
+| 国道１号線 | Quốc lộ 1 | Công trình giao thông | Tuyến quốc lộ huyết mạch dẫn tới chân Tháp Tokyo trong chiến dịch tái chiếm quận Minato. |
 
 ---
 
@@ -196,6 +206,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
 | メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenji chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
 | 十三祭具 | Mười ba tế cụ | Bộ khí cụ ma pháp | Bộ 13 dải Mobius gồm 12 vòng nhỏ chia sẻ ma lực và 1 vòng lớn làm tiêu điểm phóng xuất ma pháp, chế tác từ Gremlin 80mm của Đại Quái Thú. |
+| 血杖ヴァンピール | Huyết Trượng Vampir | Trượng phép | Trượng ma thạch đầu tiên do Đại Học Ma Pháp Tokyo chế tạo từ ma thạch Blood Moon, Kyogoku Yamato sử dụng làm tiên phong trong chiến dịch tái chiếm quận Minato. |
+| 焦点杖 | Trượng tiêu điểm | Khí cụ ma pháp | Cây trượng chỉ huy trong bộ Mười ba tế cụ nghi thức ma pháp, dùng để định vị mục tiêu và phóng xuất ma pháp tập hợp. |
 | 双子グレムリン | Gremlin song sinh | Khái niệm gia công ma pháp | Các dải Mobius được gia công hoàn toàn giống hệt nhau từ cùng một khối Gremlin gốc nhằm tạo liên kết đồng nhất như anh em sinh đôi. |
 | 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ siêu nhẹ của Nhật Bản, dùng làm cán trượng Aleister. |
 | 錫杖 (Khakkhara) | Tích trượng | Khí cụ / Vũ khí | Gậy tu hành Phật giáo có gắn các vòng kim loại; nguồn cảm hứng hình thức cho trượng phép của Địa Ngục Phù Thủy. |

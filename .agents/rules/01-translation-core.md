@@ -1,6 +1,6 @@
 ---
 trigger: always_on
-description: "Quy tắc dịch thuật cốt lõi: 100% nội dung, ngôi kể, quy chuẩn dấu câu và định dạng file đầu ra."
+description: "Quy tắc dịch thuật cốt lõi: 100% nội dung, ngôi kể, quy chuẩn dấu câu, kiểm định QA, định dạng file đầu ra và báo cáo kết quả."
 ---
 
 # Quy Tắc Dịch Thuật Cốt Lõi (Core Translation Rules)
@@ -21,65 +21,31 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 ---
 
-## 2. Quy Chuẩn Văn Phong & Hành Văn (Style Policy)
-
-Toàn bộ quy chuẩn về văn phong Light Novel mượt mà, cấu trúc câu tự nhiên, biểu cảm nhân vật và 4 trụ cột bài trừ dịch máy được quy định tập trung tại:
-👉 `rules/02-anti-ai-style.md`
-
----
-
-## 3. Quy Chuẩn Dấu Câu & Ký Tự
+## 2. Quy Chuẩn Dấu Câu & Ký Tự
 
 - **Hội thoại trực tiếp**: Bắt buộc đặt trong dấu ngoặc kép chuẩn `""` (Ví dụ: `"Chào buổi sáng!"`). **Tuyệt đối không dùng** dấu ngoặc vuông/ngoặc kép kiểu Nhật (`「」`).
 - **Dấu ba chấm**: Chuyển đổi toàn bộ `……` kiểu Nhật thành `...` chuẩn tiếng Việt.
 - **Dấu gạch ngang**: **Tuyệt đối không** sử dụng dấu gạch ngang dài (“—”) bừa bãi trong kết quả đầu ra. Hãy ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng phù hợp ngữ pháp tiếng Việt.
 - **Suy nghĩ hoặc độc thoại nội tâm**: Đặt trong dấu ngoặc đơn `()` (Ví dụ: `(Không ổn rồi...)`), không lồng dấu ngoặc kép bên trong.
-- **Dấu `『』` định danh & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `references/style-guide.md`.
+- **Dấu `『』` định danh & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `.agents/references/style-guide.md`.
 
 ---
 
-## 4. Định Dạng File Đầu Ra (Output Format)
+## 3. Quy Chuẩn Kiểm Định (QA), Xuất File & Báo Cáo Kết Quả
 
-- Mỗi chương truyện được lưu thành một file `.md` riêng biệt theo số thứ tự chương:
-  - Ví dụ: Chương 1 → `1.md`, Chương 85 → `85.md`, Chương 120 → `120.md`.
-- Tiêu đề đầu chương bắt buộc theo định dạng:
-  ```markdown
-  # Chương [số]: [Tên chương]
-  ```
-- Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
-- Kết quả trả về trong khung chat chỉ cần tóm tắt kết quả dịch và xác nhận kiểm tra, **không cần paste lại toàn bộ nội dung chương dài vào khung chat** mà ghi trực tiếp vào file `.md`.
-
----
-
-## 5. Cơ Chế Tự Động Cập Nhật Xưng Hô & Thuật Ngữ (Dynamic Auto-Record)
-
-> [!IMPORTANT]
-> Đây là cơ chế cốt lõi giúp hệ thống có thể tái sử dụng trên bất kỳ dự án tiểu thuyết nào.
-
-Trong quá trình dịch mỗi chương:
-1. **Khi xuất hiện nhân vật mới**:
-   - Tự động bổ sung tên gốc (Katakana/Kanji/Romaji) và tên dịch chuẩn vào `references/characters.md`.
-2. **Khi xuất hiện mối quan hệ / cuộc đối thoại giữa 2 nhân vật mới**:
-   - Xác định quan hệ (tuổi tác, địa vị, thái độ, thân sơ) và tự động ghi nhận cặp xưng hô vào `references/relationships.md`.
-3. **Khi xuất hiện thuật ngữ / ma pháp / địa danh / chức vị mới**:
-   - Tự động bổ sung vào `references/glossary.md` theo nguyên tắc lựa chọn từ ngữ ở Mục 6.
-
----
-
-## 6. Chính Sách Thuật Ngữ & Diction (Terminology Policy)
-
-- **Định hướng lựa chọn từ ngữ:** Ưu tiên sử dụng các từ Hán-Việt thông dụng, giàu tính gợi hình cho ma pháp, kỹ năng, chủng tộc; tuyệt đối tránh các từ Hán-Việt cổ, tối nghĩa hoặc ít dùng.
-- **Quy tắc chuyển dịch tương đương & Tra cứu:** Toàn bộ nguyên tắc lựa chọn từ Hán-Việt/thuần Việt, phương pháp xử lý tương đương (ví dụ `鎧竜` → Thiết Long) và từ điển đối chiếu được quy định chi tiết tại:
-  👉 `references/glossary.md`
-
----
-
-## 7. Bắt Buộc Rà Soát QA Checklist Trước Khi Xuất File
-
-> [!IMPORTANT]
-> Trước khi ghi file `.md` chương truyện, AI bắt buộc phải đối chiếu bản dịch với bảng kiểm soát chất lượng tại:
-> `.agents/skills/novel-translator/checklist.md`
->
-> Chỉ xuất file khi toàn bộ 7 tiêu chí QA (độ trung thực, diệt mùi AI, phong cách đặc thù theo style-guide, danh xưng, dấu câu & định dạng, cập nhật từ điển và format file) đã được rà soát và đáp ứng đầy đủ.
-
-
+- **Rà soát bắt buộc qua QA Checklist trước khi xuất file:**
+  - Trước khi ghi file `.md`, AI bắt buộc đối chiếu bản dịch với bảng kiểm định tại:
+    👉 `.agents/skills/novel-translator/checklist.md`
+  - Chỉ được phép xuất file khi toàn bộ các đầu mục trong checklist đã được rà soát và đáp ứng đầy đủ.
+- **Quy chuẩn lưu file chương truyện:**
+  - Mỗi chương được lưu thành một file `.md` riêng biệt theo số thứ tự chương: `1.md`, `85.md`, `120.md`... tại thư mục gốc workspace.
+  - Tiêu đề đầu file bắt buộc theo định dạng:
+    ```markdown
+    # Chương [số]: [Tên chương]
+    ```
+  - Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
+- **Quy chuẩn phản hồi trong khung chat:**
+  - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
+  - Phản hồi ngắn gọn bằng đúng cú pháp:
+    > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
+  - Kèm tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist (kết quả rà soát chất lượng, file đã lưu, và các thực thể mới đã tự động ghi nhận vào từ điển nếu có).

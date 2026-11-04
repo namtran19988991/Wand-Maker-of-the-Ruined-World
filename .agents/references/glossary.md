@@ -31,10 +31,20 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 ---
 
-## 1. Ma Vương & Thế Lực
+## 1. Các Thế Lực & Tổ Chức
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
+| 東京魔女集会 | Hội Nghị Phù Thủy Tokyo | Tổ chức / Chính trị | Liên minh phù thủy/pháp sư Tokyo và vùng phụ cận phụ trách trị an, cứu trợ và phân định trật tự sau thảm họa. |
+| 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục / Học thuật | Trường đại học ma pháp đầu tiên tại quận Bunkyo do Ohinata Kei làm hiệu trưởng, đào tạo Ma Thuật Sư. |
+| 青梅 (青山ヒヨリの統治領域) | Địa bàn cai quản của Lam Phù Thủy | Địa bàn thế lực | Thành phố Ome phía tây Tokyo do Aoyama Hiyori (Lam Phù Thủy) bảo hộ và duy trì trật tự; giáp ranh Okutama của Kenji. |
+| 竜の魔女の縄張り | Địa bàn của Long Phù Thủy | Địa bàn thế lực | Khu vực Musashimurayama, Higashiyamato, Higashimurayama xung quanh con đập vỡ do Long Phù Thủy chiếm cứ. |
+| 文京区 (未来視の魔法使いの統治領域) | Khu vực quản lý của Tiên Tri Pháp Sư | Địa bàn thế lực | Quận Bunkyo, khu vực an toàn nhất Tokyo; phụ trách cứu tế chống nạn đói và bảo tồn an ninh. |
+| 荒川・台東区 (花の魔女の統治領域) | Địa bàn cai quản của Hoa Phù Thủy | Địa bàn thế lực | Quận Arakawa và Taito do Hoa Phù Thủy cai quản; trung tâm nông nghiệp ma pháp cung cấp lương thực. |
+| 足立区 (地獄の魔女の統治領域) | Địa bàn cai quản của Địa Ngục Phù Thủy | Địa bàn thế lực | Quận Adachi do Địa Ngục Phù Thủy cai quản; từng chìm trong thảm họa vì ma lực bạo phát suốt hai năm rưỡi. |
+| 八王子の統治領域 | Địa bàn cai quản của Phù Thủy Xứ Hachioji | Địa bàn thế lực | Thành phố Hachioji phía tây Tokyo, do Phù Thủy Xứ Hachioji quản lý bằng xích phong ấn. |
+| 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Dân sự | Lực lượng chuyên thu hồi kim loại quý, đá quý và vật tư y tế trong phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
+| 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
 
 ---
 
@@ -123,7 +133,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 ---
 
-## 4. Địa Danh & Tổ Chức
+## 4. Địa Danh
 
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
 |---|---|---|---|
@@ -137,7 +147,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 世田谷 (Setagaya) | Setagaya | Địa danh | Quận phía tây nam Tokyo, địa bàn Phù Thủy Xứ Setagaya. |
 | 東京スカイツリー (Tokyo Skytree) | Tháp Tokyo Skytree | Công trình kiến trúc | Tháp truyền hình nổi tiếng của Tokyo, bị quái thú nhổ làm vũ khí. |
 | 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố giáp Ome, bị đóng băng toàn bộ sau đòn Kyanos của Lam Phù Thủy. |
-| 東京魔女集会 | Hội Nghị Phù Thủy Tokyo | Tổ chức / Chính trị | Liên minh phù thủy/pháp sư Tokyo phụ trách trị an và cứu trợ sau thảm họa. |
 | あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Nơi tổ chức buổi họp mặt bất thường của Hội Nghị Phù Thủy Tokyo. |
 | 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận phía đông Tokyo nơi lập nông trường khai hoang nhưng bị ma vật cắn phá. |
 | 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Quê hương của Kenji, nổi tiếng với món thịt cốt lết sốt miso. |
@@ -145,7 +154,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 台東区 (Taito-ku) | Quận Taito | Địa danh | Quận ở Tokyo do Hoa Phù Thủy cai quản cùng quận Arakawa. |
 | 文京区 (Bunkyo-ku) | Quận Bunkyo | Địa danh | Quận do Tiên Tri Pháp Sư cai quản, nơi bảo tồn tốt nhất và là trung tâm an ninh Tokyo. |
 | 東京湾 (Tokyo-wan) | Vịnh Tokyo | Địa danh | Vùng vịnh khôi phục ngành thủy sản nhờ Nhân Ngư Phù Thủy. |
-| 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục | Trường đại học ma pháp đầu tiên tại quận Bunkyo do Ohinata Kei làm hiệu trưởng. |
 | 旧東京メトロ丸の内線 | Tuyến Tokyo Metro Marunouchi cũ | Công trình giao thông | Tuyến đường ngầm cũ cải tạo để chạy mạng lưới xe tải than củi. |
 | 武蔵村山 (Musashimurayama) | Thành phố Musashimurayama | Địa danh | Thành phố thuộc địa bàn cai quản của Long Phù Thủy. |
 | 東大和 (Higashiyamato) | Thành phố Higashiyamato | Địa danh | Nơi có tổ của Long Phù Thủy tại con đập vỡ, giáp ranh Ome. |

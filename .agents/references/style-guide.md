@@ -4,36 +4,34 @@ Tài liệu này tổng hợp các sắc thái biểu cảm tinh tế và quy ch
 
 ---
 
-## 1. Giọng Nói Ngọng & Bập Bẹ Của Trẻ Nhỏ (Baby Talk)
+## 1. Giọng Nói Ngọng & Biến Âm (Speech Nuances & Baby Talk)
 
 ### Phân biệt giữa viết Hiragana và nói ngọng thực sự
-Trong nguyên tác tiếng Nhật, tác giả thường viết lời thoại của trẻ con hoàn toàn bằng chữ Hiragana (`だいじょうぶ`, `おるすばん`, `できる`...) để thể hiện chất giọng ngây thơ thông thường chứ không phải trẻ phát âm sai.
-- **Nếu bản gốc chỉ viết Hiragana bình thường:** Bắt buộc dịch đúng từ chuẩn trong tiếng Việt với giọng điệu hồn nhiên (Ví dụ: "không sao ạ", "trông nhà ạ"), **tuyệt đối không tự ý biến âm thành ngọng**.
-- **Chỉ dịch sang nói ngọng khi bản gốc có biến âm ngọng/ngập ngừng rõ rệt** (như `おはぁよぉ`, `おやしゅみ`, `おきゃーりなちゃい`, `だい、じょーぶ`):
+Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại hoàn toàn bằng chữ Hiragana để thể hiện chất giọng ngây thơ/hồn nhiên (như trạng thái thoái lui nhận thức của Tiên Tri Pháp Sư khi bị ma lực chảy ngược, hoặc trẻ em tại các khu sơ tán) chứ không hẳn là phát âm sai.
+- **Nếu bản gốc chỉ viết Hiragana bình thường:** Bắt buộc dịch đúng từ chuẩn trong tiếng Việt với giọng điệu tự nhiên, hồn nhiên (Ví dụ: "không sao ạ", "cháu làm được"), **tuyệt đối không tự ý biến âm thành ngọng**.
+- **Chỉ dịch sang nói ngọng khi bản gốc có biến âm ngọng/ngập ngừng rõ rệt** (như khi nhân vật líu lưỡi, ngắc ngứ hoặc biến âm hài hước):
   - ❌ **TUYỆT ĐỐI CẤM:** Không dùng dấu gạch nối chia cắt từ (như `cẩ-n thậ-n`, `khô-ng sa-o`, `chà-o`, `mừ-ng`). Cách này làm câu thoại bị nấc cụt, khô cứng và tạo cảm giác nghẹn lời.
   - ✅ **HÃY DÙNG:** Biến âm phụ âm hoặc vần nhẹ nhàng, ngọt ngào và tự nhiên:
-    - `おはぁよぉ` → `"Chào bủi sán!"`
-    - `おやしゅみ` → `"Nủ ngon ạ!"`
-    - `おきゃーりなちゃい` → `"Mừn dề nà ạ!"`
-    - `だい、じょーぶ` (ngập ngừng bập bẹ) → `"H-hông... sao?"`
+    - Lời bập bẹ/ngập ngừng: `"H-hông... sao?"`, `"Chào bủi sán!"`
+    - Tiếng ríu rít: `"Mừn dề nà ạ!"`, `"Nủ ngon ạ!"`
 
 ---
 
 ## 2. Quy Tắc Viết Hoa Toàn Bộ (ALL CAPS)
 
-Áp dụng khi nhân vật hét toáng lên, gầm rú (`雄叫び`), hoặc phấn khích tột độ làm bùng nổ không gian (ví dụ: Dale gào thét vì sắp được về Kreuz, hoặc gào tên Latina):
-- Dùng chữ in hoa toàn bộ: `"CUỐI CÙNG CŨNG ĐƯỢC VỀ RỒIIII!"`, `"LATINAAA!!"`.
+Áp dụng khi nhân vật hét toáng lên, gầm rú (`雄叫び`), hoặc phấn khích tột độ làm bùng nổ âm lượng (ví dụ: tiếng thét niệm chú xạ kích, tiếng gầm của quái thú/phù thủy, hoặc tiếng reo bùng nổ khi thành công):
+- Dùng chữ in hoa toàn bộ: `"BẮN ĐI, A-A-A!!"`, `"TRÁNH XA RA MAU!"`, `"Đ... ĐỈNH QUÁÁÁ!"`.
 - Không lạm dụng cho câu nói lớn tiếng thông thường, chỉ dùng khi âm lượng thực sự bộc phát mãnh liệt.
 
 ---
 
 ## 3. Quy tắc khi nhắc đến nhân vật trong lời dẫn truyện
   Áp dụng khi nhắc đến nhân vật trong lời dẫn truyện hoặc trong lời thoại:
- - **Nhân vật chính diện / Người tốt:** Hạn chế dùng từ "kẻ", có thể dùng khi nhắc đến tính xấu của nhân vật 
-    - Ví dụ 1: khi nhắc đến nhân vật chính, người tốt
-        + Sai: "Date là **kẻ** mà ai cũng biết".
-        + Đúng: "Date là **người** mà ai cũng biết".
-    - Ví dụ 2: khi nhắc đến tính xấu. Lựa chọn cho phù hợp với ngữ cảnh liên quan
+ - **Nhân vật chính diện / Người tốt:** Hạn chế dùng từ "kẻ", có thể dùng khi nhắc đến tính xấu của nhân vật:
+    - Ví dụ 1: khi nhắc đến nhân vật chính, người tốt:
+        + Sai: "Kenji là **kẻ** mà ai cũng biết".
+        + Đúng: "Kenji là **người** mà ai cũng biết".
+    - Ví dụ 2: khi nhắc đến tính xấu hoặc tự trào, lựa chọn cho phù hợp với ngữ cảnh:
         + Có thể dùng: "Vì tôi là một kẻ lười biếng"
         + Hoặc có thể dùng: "Vì tôi là một người lười biếng"
  - **Đại từ chỉ người thứ ba khi nhân vật chính kể/dẫn chuyện:**

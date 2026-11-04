@@ -1,8 +1,8 @@
 # Mẫu Chuẩn Văn Phong Người Dịch (Gold-Standard Human Samples)
 
 > [!IMPORTANT]
-> **Thước đo chuẩn mực (Few-Shot Benchmark):** Dưới đây là các đoạn đối chiếu thực tế giữa nguyên tác tiếng Nhật (JP) từ bộ *Thợ Rèn Trượng Phép Của Thế Giới Đổ Nát (崩壊世界の魔法杖職人 - Chương 01)* và bản dịch tiếng Việt chuẩn của dịch giả con người.
-> AI bắt buộc phải phân tích kỹ **cách ngắt nhịp câu, nghệ thuật dùng từ láy/thành ngữ thuần Việt và cách thoát nghĩa tự nhiên** từ các mẫu này để áp dụng vào bản dịch.
+> **Thư viện văn bản mẫu (Few-Shot Benchmark):** Dưới đây là các đoạn văn bản đối chiếu thực tế giữa nguyên tác tiếng Nhật (JP) từ bộ *Thợ Rèn Trượng Phép Của Thế Giới Đổ Nát (崩壊世界の魔法杖職人 - Chương 01 & 19)* và bản dịch tiếng Việt chuẩn của dịch giả con người.
+> AI đọc file này tại **Pha 3 của quy trình** để cảm nhận nhịp thở, nhạc tính, ngữ khí đời thường và nghệ thuật ngắt câu của dịch giả con người trước khi tiến hành rà soát QA Checklist.
 
 ---
 

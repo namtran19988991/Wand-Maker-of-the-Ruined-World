@@ -161,3 +161,25 @@
   - **Dứt khoát trong suy nghĩ:** `何をやるにしても一人でやるのとは作業速度が違う` → Người dịch kết câu cực gọn: *"Làm gì cũng nhanh hơn hẳn một mình làm."*.
   - **Thoát khỏi bẫy từ cổ trang/kiếm hiệp:** Không dùng *"diện kiến"* (chỉ dùng *"gặp"*), không dùng *"đạo nghĩa giang hồ"* (chỉ dùng *"đạo nghĩa"*).
 
+---
+
+## 7. Khẩu Ngữ Tinh Giản, Thoát Bẫy Word-by-Word & Tránh Tô Vẽ Sáo Rỗng (Chương 21)
+
+*Phân cảnh Kenji nhận định về đặc điểm của Địa Ngục Phù Thủy, gửi mẫu thử nghiệm Gremlin và thiết kế đầu tích trượng.*
+
+- **Bản gốc (JP):**
+  > 口三つで魔法三つというのは単純に強いが、強いばかりではない。
+  > 赤血球型、中抜きひし形、蛇腹円など色々送ったが、そのうちの一つが完璧な数値を叩き出した。
+  > １つの大円環の左右に三つずつ小円環を下げた、合計七つの輪から成る頭部とした。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Ba cái miệng niệm ba ma pháp nghe có vẻ mạnh, nhưng không phải là không có nhược điểm.
+  > Nào là hình tế bào hồng cầu, hình thoi rỗng ruột, hình tròn xếp nếp lượn sóng... tôi gửi đi đủ thứ mẫu mã, và một trong số đó đã cho ra con số hoàn hảo.
+  > ...một vòng tròn lớn ở giữa và ba vòng tròn nhỏ rủ xuống ở mỗi phía trái phải.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Thoát bẫy dịch word-by-word máy móc:** `単純に強いが、強いばかりではない` không dịch thô thành *"đơn thuần là mạnh nhưng không phải chỉ toàn là điểm mạnh"*, mà thoát ý tự nhiên, đanh thép: *"nghe có vẻ mạnh, nhưng không phải là không có nhược điểm"*.
+  - **Tránh bôi vẽ tính từ / thành ngữ sáo rỗng:** `色々送った...完璧な数値` dịch gãy gọn là *"gửi đi đủ thứ mẫu mã... cho ra con số hoàn hảo"*, không tự ý chèn thêm từ hoa mỹ làm dài câu (*"cơ man nào là"*, *"hoàn hảo không tì vết"*).
+  - **Thuần Việt hiện đại, bài trừ từ Hán-Việt cổ / kiếm hiệp:** `左右` dịch thuần Việt là *"trái phải"* thay vì dùng từ Hán-Việt cổ *"tả hữu"*.
+
+

@@ -102,6 +102,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 研削盤 (Grinder) | Máy mài cơ bản / Máy mài trục (Grinder) | Khí cụ / Cơ khí | Máy mài trục cơ bản chạy bằng năng lượng guồng nước thông qua hệ thống bánh răng, ròng rọc và thế năng do phòng nghiên cứu Handa cải tạo. |
 | 琥珀の魔石 | Ma thạch hổ phách | Ma thạch | Khối ma thạch dẹt nhỏ hơn bàn tay xòe, màu hổ phách đục không nhìn xuyên thấu, do Địa Ngục Phù Thủy trao tặng để chế trượng. |
 | マップ兵器 (Map weapon) | Vũ khí diện rộng (Map weapon) | Khái niệm kỹ thuật / Game | Thuật ngữ chỉ các đòn tấn công ma pháp có tầm hủy diệt bao trùm toàn bộ khu vực, không thể thu hẹp quy mô nhỏ. |
+| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenji chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối triệt tiêu rung chấn đồng thời và cán gỗ bồ đề tích hợp cơ chế ngăn ma lực chảy ngược. |
+| メビウスの輪 (Mobius strip) | Dải Mobius | Khái niệm hình học / Ma pháp | Hình thái hình học ổn định cao giúp triệt tiêu hoàn toàn rung chấn bất thường khi niệm chú đồng thời mà không làm suy giảm hệ số khuếch đại (giữ nguyên 1.00). |
+| 錫杖 (Khakkhara) | Tích trượng | Khí cụ / Vũ khí | Gậy tu hành Phật giáo có gắn các vòng kim loại; nguồn cảm hứng hình thức cho trượng phép của Địa Ngục Phù Thủy. |
+| ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |
 
 ---
 

@@ -31,7 +31,105 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 ---
 
-## 1. Các Thế Lực & Tổ Chức
+## 1. Phù Thủy & Pháp Sư
+
+| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
+|---|---|---|---|
+| 魔女 | Phù Thủy | Danh xưng / Thân phận | Nữ giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
+| 魔法使い | Pháp sư | Danh xưng / Thân phận | Nam giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
+| 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
+| 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Danh xưng / Thân phận | Aoyama Hiyori, người cai quản Ome, dùng ma thạch lam thi triển ma pháp băng hệ Vaara. |
+| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Danh xưng / Thân phận | Phù thủy vô tư lự điều phối Hội Nghị Phù Thủy Tokyo, sử dụng các sử ma hình con mắt. |
+| 未来視の魔法使い / 未来視 | Tiên Tri Pháp Sư / Tiên Tri | Danh xưng / Thân phận | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói. |
+| 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Danh xưng / Thân phận | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo, tính tùy hứng, mê báu vật. |
+| 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Arakawa và Taito, sở hữu ma pháp phì nhiêu gốc. |
+| 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Adachi, hộ pháp cao trên 1m9 có hai sừng, từng bị ma lực bạo phát suốt hai năm rưỡi. |
+| 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Danh xưng / Thân phận | Cố pháp sư Tokyo giỏi chính trị, sử dụng ma pháp máu hệ Daenikh; đã hy sinh. |
+| 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Danh xưng / Thân phận | Phù thủy Tokyo sở hữu ma pháp lửa hùng mạnh (Jin Ga). |
+| 八王子の魔女 (Hachioji no Majo) | Phù Thủy Xứ Hachioji | Danh xưng / Thân phận | Phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc. |
+| 世田谷の魔女 (Setagaya no Majo) | Phù Thủy Xứ Setagaya | Danh xưng / Thân phận | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
+| 江戸川の魔女 (Edogawa no Majo) | Phù Thủy Xứ Edogawa | Danh xưng / Thân phận | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại đoạt ma thạch. |
+| 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Danh xưng / Thân phận | Phù thủy hợp nhất lươn điện khôi phục thủy sản Vịnh Tokyo. |
+| ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển người chết não). |
+| 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản Hamura, từng đòi quyền sở hữu xác Đại Quái Thú. |
+| 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
+| 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
+| 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
+| 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
+
+---
+
+## 2. Liên Quan Đến Ma Pháp & Câu Thần Chú
+
+| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
+|---|---|---|---|
+| 魔法語 | Ma pháp ngữ | Khái niệm ngôn ngữ ma pháp | Ngôn ngữ ma pháp có ngữ pháp riêng; chứa âm tiết chỉ vòm họng biến dị mới phát âm được. |
+| 基幹単語 | Từ then chốt | Khái niệm ma pháp ngữ | Thần chú gốc bắt buộc phải có trong mỗi hệ ma pháp khi niệm chú. |
+| 安全音 | Âm an toàn | Ngữ âm học ma pháp | Âm xát ngắn chèn đầu câu khi nói ma pháp ngữ để ngăn kích hoạt nổ ma pháp ngoài ý muốn. |
+| 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật ma pháp | Kỹ thuật tái cấu trúc câu chú ma pháp né âm không thể phát âm, giúp người thường dùng được phép. |
+| 豊穣魔法迂回詠唱 | Niệm chú đường vòng ma pháp phì nhiêu | Kỹ thuật / Nông nghiệp | Bản cải tiến câu chú phì nhiêu giúp người thường niệm được mà không bị nổ vòm họng. |
+| 射撃魔法基幹呪文『撃てア゛―』 | Thần chú then chốt của ma pháp xạ kích "Bắn đi, A-a-a" | Thần chú sơ cấp | Câu chú xạ kích tốn ít ma lực nhất, nhưng người thường niệm một lần là ngất xỉu vì cạn kiệt ma lực. |
+| 凍る投げ槍ドゥ・ヴァアラー | Thương băng Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
+| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
+| 目玉クンヌム | Mục ngọc Kunnum (Kunnum) | Khái niệm ma pháp ngữ | Từ then chốt trong hệ ma pháp triệu hồi sử ma của Mục Ngọc Phù Thủy. |
+| 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
+| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
+| ヴァアラー系統 | Hệ Vaara | Hệ ma pháp | Hệ ma pháp băng Lam Phù Thủy sử dụng. |
+| デーニッ系統 | Hệ Daenikh | Hệ ma pháp | Hệ ma pháp máu và cường hóa thể chất Hấp Huyết Pháp Sư sử dụng. |
+| 豊穣の魔法 | Ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, kích thích cây trồng phát triển thần tốc, tăng gấp đôi sản lượng. |
+| 死者従属魔法 | Ma pháp nô dịch tử giả | Ma pháp | Ma pháp của Cương Thi Phù Thủy, điều khiển đối tượng chết não dù tim còn đập. |
+| 傀儡魔法 | Ma pháp khiển rối | Ma pháp | Ma pháp điều khiển con rối của pháp sư vùng Iruma, mất tác dụng khi tim ngừng đập. |
+| 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
+| 使い魔召喚魔法 / 使い魔召喚 | Ma pháp triệu hồi sử ma / Triệu hồi sử ma | Ma pháp tiện ích | Ma pháp triệu hồi sử ma hình con mắt của Mục Ngọc Phù Thủy. |
+| 迷子の霧を出す魔法 / 迷子の霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích | Ma pháp tạo màn sương mù khiến đối phương mất phương hướng để tẩu thoát. |
+| 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi ma vật, phù thủy và pháp sư. |
+| 暴走 (Bousou) | Ma lực bạo phát / Bạo phát | Hiện tượng ma pháp | Dòng ma lực vượt tầm kiểm soát bùng nổ dữ dội trong cơ thể phù thủy/pháp sư, gây tàn phá nghiêm trọng. |
+| 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
+| 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn không thể dùng phép. |
+| 儀式魔法 (Ritual magic) | Nghi thức ma pháp | Kỹ thuật ma pháp | Phương pháp hiệp lực niệm chú giữa nhiều người qua Gremlin song sinh để chia nhỏ lượng ma lực tiêu hao. |
+| 合唱 (Choir chanting) | Hợp xướng | Kỹ thuật ma pháp | Thuật ngữ chỉ việc đồng thanh niệm chú hiệp lực chia sẻ ma lực tiêu hao giữa những người có cùng chất giọng. |
+| 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
+
+---
+
+## 3. Thuật Ngữ & Thuật Ngữ Khoa Học
+
+| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
+|---|---|---|---|
+| グレムリン工学 / グレムリン工学科 | Công nghệ Gremlin / Khoa Công nghệ Gremlin | Học thuật / Đào tạo | Bộ môn nghiên cứu và ứng dụng Gremlin vào thực tiễn do Handa Sakunosuke làm giáo sư tại Đại Học Ma Pháp Tokyo. |
+| 吉田予想 | Giả thuyết Yoshida | Học thuyết ngôn ngữ ma pháp | Giả thuyết cho rằng có tổng cộng 12 âm con người không thể phát âm. |
+| 生体電流 | Dòng điện sinh học | Khái niệm sinh học / Ma lực | Điện thế tự nhiên cực nhỏ trong cơ thể người, chuyển hóa sinh ra ma lực. |
+| テスラバルブ (Tesla valve) | Van Tesla | Khái niệm kỹ thuật / Khí cụ | Thiết kế van một chiều thụ động không cánh van, ứng dụng vào ống Gremlin giúp tạo dòng rối triệt giảm ma lực chảy ngược. |
+| メビウスの輪 (Mobius strip) | Dải Mobius | Khái niệm hình học / Ma pháp | Hình thái hình học ổn định cao giúp triệt tiêu hoàn toàn rung chấn bất thường khi niệm chú đồng thời mà không làm suy giảm hệ số khuếch đại. |
+| モース硬度11 | Độ cứng Mohs 11 | Khái niệm vật lý / Khoáng vật | Độ cứng siêu việt hơn cả kim cương (độ cứng 10). |
+| へき開面 (Cleavage plane) | Mặt cát khai | Khái niệm khoáng vật học | Mặt phẳng cấu trúc tinh thể dễ bị nứt vỡ khi chịu lực tác động. |
+| 吊り橋効果 (Suspension bridge effect) | Hiệu ứng cầu treo | Khái niệm tâm lý | Hiện tượng tâm lý khi ở trong tình cảnh nguy hiểm kích thích khiến nhịp tim tăng vọt dễ ngộ nhận là rung động tình cảm. |
+| 研削盤 (Grinder) | Máy mài cơ bản / Máy mài trục (Grinder) | Khí cụ / Cơ khí | Máy mài trục cơ bản chạy bằng năng lượng guồng nước thông qua hệ thống bánh răng, ròng rọc và thế năng do phòng nghiên cứu Handa cải tạo. |
+| 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenji tự dựng trên đồi sau nhà. |
+| 登り窯 (Noborigama) | Lò dốc | Kỹ thuật / Lò nung | Loại lò nung gốm sứ đạt nhiệt độ 1200 độ C. |
+| 木炭自動車 | Xe chạy than củi | Phương tiện cơ khí | Phương tiện chạy bằng khí than củi công suất thấp thời hậu tận thế, dùng nối thành đoàn tàu chở hàng trên tuyến Marunouchi cũ. |
+| 雨樋式地上水道網 | Mạng lưới máng dẫn nước trên mặt đất | Công trình / Kỹ thuật | Hệ thống cấp nước lộ thiên bằng máng xối trên mặt đất thay thế mạng lưới cấp nước ngầm đã tê liệt tại Tokyo. |
+| マップ兵器 (Map weapon) | Vũ khí diện rộng (Map weapon) | Khái niệm kỹ thuật / Game | Thuật ngữ chỉ các đòn tấn công ma pháp có tầm hủy diệt bao trùm toàn bộ khu vực, không thể thu hẹp quy mô nhỏ. |
+| オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật | Công nghệ siêu việt vượt xa hiểu biết khoa học thông thường. |
+| オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm kỹ thuật | Hiện vật mang kỹ thuật gia công vượt xa thời đại đó. |
+
+---
+
+## 4. Chủng Tộc & Loài Sinh Vật
+
+| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
+|---|---|---|---|
+| 魔物 | Ma vật | Quái vật biến dị | Sinh vật biến dị do hấp thụ Gremlin và ma lực, hung hãn và nguy hiểm. |
+| 怪獣 | Quái thú (Kaiju) | Quái vật khổng lồ | Siêu sinh vật đột biến cao hơn 100m, hình dạng như T-Rex hai chân tàn phá Tokyo. |
+| 魔法生物 | Sinh vật ma pháp | Sinh vật huyền bí | Động vật hoang dã mang đá quý trên cơ thể, dùng tiếng kêu kích hoạt phép. |
+| 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang ngọc đỏ trên trán, bắn được tia sáng. |
+| オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
+| フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
+| 目玉の使い魔 | Con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. |
+
+---
+
+## 5. Các Thế Lực & Tổ Chức
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
@@ -45,101 +143,13 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 八王子の統治領域 | Địa bàn cai quản của Phù Thủy Xứ Hachioji | Địa bàn thế lực | Thành phố Hachioji phía tây Tokyo, do Phù Thủy Xứ Hachioji quản lý bằng xích phong ấn. |
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Dân sự | Lực lượng chuyên thu hồi kim loại quý, đá quý và vật tư y tế trong phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 | 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
-
----
-
-## 2. Ma Pháp & Thuộc Tính & Danh Từ Đại Diện
-
-| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
-|---|---|---|---|
-| オクタメテオライト | Oktameteorite | Khoáng thạch ma pháp | Thiên thạch ma thạch màu lam xám rơi xuống Okutama, độ cứng Mohs 11; báu vật của Kenji. |
-| 水晶 (電波/電気を喰う結晶) | Tinh thể ăn điện | Dị tượng / Tinh thể bí ẩn | Dị tượng tinh thể trắng sữa ký sinh phá hủy đồ điện sau mưa sao băng. |
-| ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà hai lớp cầu do Kenji chế tác từ tinh thể trạm biến áp. |
-| 魔法石 | Ma thạch | Khoáng vật ma pháp | Khoáng thạch phát động ma pháp khi kích hoạt bằng âm thanh đúng tần số riêng. |
-| グレムリン | Gremlin | Tinh thể / Bào tử ma thạch | Bào tử ma thạch ký sinh ăn điện phá hủy máy móc sau thảm họa. |
-| 魔女 | Phù Thủy | Danh xưng / Thân phận | Nữ giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
-| 魔法使い | Pháp sư | Danh xưng / Thân phận | Nam giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
-| オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm kỹ thuật | Hiện vật mang kỹ thuật gia công vượt xa thời đại đó. |
-| キュアノス | Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenji chế tác riêng cho Lam Phù Thủy. |
-| 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenji và em gái Lam Phù Thủy yêu thích. |
-| オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật | Công nghệ siêu việt vượt xa hiểu biết khoa học thông thường. |
-| 魔法語 | Ma pháp ngữ | Khái niệm ngôn ngữ ma pháp | Ngôn ngữ ma pháp có ngữ pháp riêng; chứa âm tiết chỉ vòm họng biến dị mới phát âm được. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận. |
-| 豊穣の魔法 | ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, kích thích cây trồng phát triển thần tốc, tăng gấp đôi sản lượng. |
-| ヴァアラー系統 | Hệ Vaara | Hệ ma pháp | Hệ ma pháp băng Lam Phù Thủy sử dụng. |
-| デーニッ系統 | Hệ Daenikh | Hệ ma pháp | Hệ ma pháp máu và cường hóa thể chất Hấp Huyết Pháp Sư sử dụng. |
-| 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật ma pháp | Kỹ thuật tái cấu trúc câu chú ma pháp né âm không thể phát âm, giúp người thường dùng được phép. |
-| 安全音 | Âm an toàn | Ngữ âm học ma pháp | Âm xát ngắn chèn đầu câu khi nói ma pháp ngữ để ngăn kích hoạt nổ ma pháp ngoài ý muốn. |
-| 吉田予想 | Giả thuyết Yoshida | Học thuyết ngôn ngữ ma pháp | Giả thuyết cho rằng có tổng cộng 12 âm con người không thể phát âm. |
-| 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenji làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
-| 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ siêu nhẹ của Nhật Bản, dùng làm cán trượng Aleister. |
-| 基幹単語 | Từ then chốt | Khái niệm ma pháp ngữ | Thần chú gốc bắt buộc phải có trong mỗi hệ ma pháp khi niệm chú. |
-| 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
-| 豊穣魔法迂回詠唱 | Niệm chú đường vòng ma pháp phì nhiêu | Kỹ thuật / Nông nghiệp | Bản cải tiến câu chú phì nhiêu giúp người thường niệm được mà không bị nổ vòm họng. |
-| 射撃魔法基幹呪文『撃てア゛―』 | Thần chú then chốt của ma pháp xạ kích "Bắn đi, A-a-a" | Thần chú sơ cấp | Câu chú xạ kích tốn ít ma lực nhất, nhưng người thường niệm một lần là ngất xỉu vì cạn kiệt ma lực. |
-| 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
-| 死者従属魔法 | Ma pháp nô dịch tử giả | Ma pháp | Ma pháp của Cương Thi Phù Thủy, điều khiển đối tượng chết não dù tim còn đập. |
-| 傀儡魔法 | Ma pháp khiển rối | Ma pháp | Ma pháp điều khiển con rối của pháp sư vùng Iruma, mất tác dụng khi tim ngừng đập. |
-| 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn không thể dùng phép. |
-| 凍る投げ槍ドゥ・ヴァアラー | Thương băng Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
-| 暴走 (Bousou) | Ma lực bạo phát / Bạo phát | Hiện tượng ma pháp | Dòng ma lực vượt tầm kiểm soát bùng nổ dữ dội trong cơ thể phù thủy/pháp sư, gây tàn phá nghiêm trọng nếu không có trượng trấn áp. |
-| メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
-| ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
-| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
-| 使い魔召喚魔法 / 使い魔召喚 | Ma pháp triệu hồi sử ma / Triệu hồi sử ma | Ma pháp tiện ích | Ma pháp triệu hồi sử ma hình con mắt của Mục Ngọc Phù Thủy; duy trì liên tục, dùng liên lạc hình ảnh/âm thanh như video call và mang vác vật phẩm. |
-| 目玉の使い魔 | con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ; dùng làm thiết bị liên lạc từ xa. |
-| 目玉クンヌム | Mục ngọc Kunnum (Kunnum) | Khái niệm ma pháp ngữ | Từ then chốt trong hệ ma pháp triệu hồi sử ma của Mục Ngọc Phù Thủy. |
-| 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
-| 迷子の霧を出す魔法 / 迷子の霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích phòng thân | Ma pháp tạo màn sương mù khiến đối phương mất phương hướng để tẩu thoát. |
-| 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích phòng thân | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi thị giác và khứu giác của ma vật, phù thủy và pháp sư. |
-| 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
-| 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
-| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
-| 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
-| グレムリン工学 / グレムリン工学科 | Công nghệ Gremlin / Khoa Công nghệ Gremlin | Học thuật / Đào tạo | Bộ môn nghiên cứu và ứng dụng Gremlin vào thực tiễn do Handa Sakunosuke làm giáo sư tại Đại Học Ma Pháp Tokyo. |
-| テスラバルブ (Tesla valve) | Van Tesla | Khái niệm kỹ thuật / Khí cụ | Thiết kế van một chiều thụ động không cánh van, ứng dụng vào ống Gremlin giúp tạo dòng rối triệt giảm ma lực chảy ngược. |
-| へき開面 (Cleavage plane) | Mặt cát khai | Khái niệm khoáng vật học | Mặt phẳng cấu trúc tinh thể dễ bị nứt vỡ khi chịu lực tác động. |
-| 研削盤 (Grinder) | Máy mài cơ bản / Máy mài trục (Grinder) | Khí cụ / Cơ khí | Máy mài trục cơ bản chạy bằng năng lượng guồng nước thông qua hệ thống bánh răng, ròng rọc và thế năng do phòng nghiên cứu Handa cải tạo. |
-| 琥珀の魔石 | Ma thạch hổ phách | Ma thạch | Khối ma thạch dẹt nhỏ hơn bàn tay xòe, màu hổ phách đục không nhìn xuyên thấu, do Địa Ngục Phù Thủy trao tặng để chế trượng. |
-| マップ兵器 (Map weapon) | Vũ khí diện rộng (Map weapon) | Khái niệm kỹ thuật / Game | Thuật ngữ chỉ các đòn tấn công ma pháp có tầm hủy diệt bao trùm toàn bộ khu vực, không thể thu hẹp quy mô nhỏ. |
-| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenji chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối triệt tiêu rung chấn đồng thời và cán gỗ bồ đề tích hợp cơ chế ngăn ma lực chảy ngược. |
-| メビウスの輪 (Mobius strip) | Dải Mobius | Khái niệm hình học / Ma pháp | Hình thái hình học ổn định cao giúp triệt tiêu hoàn toàn rung chấn bất thường khi niệm chú đồng thời mà không làm suy giảm hệ số khuếch đại (giữ nguyên 1.00). |
-| 錫杖 (Khakkhara) | Tích trượng | Khí cụ / Vũ khí | Gậy tu hành Phật giáo có gắn các vòng kim loại; nguồn cảm hứng hình thức cho trượng phép của Địa Ngục Phù Thủy. |
-| ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |
 
 ---
 
-## 3. Chủng Tộc & Thế Giới
+## 6. Địa Danh
 
-| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
-|---|---|---|---|
-| モース硬度11 | Độ cứng Mohs 11 | Khái niệm vật lý | Độ cứng siêu việt hơn cả kim cương (độ cứng 10). |
-| 魔法生物 | Sinh vật ma pháp | Sinh vật huyền bí | Động vật hoang dã mang đá quý trên cơ thể, dùng tiếng kêu kích hoạt phép. |
-| 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang ngọc đỏ trên trán, bắn được tia sáng. |
-| 魔物 | Ma vật | Quái vật biến dị | Sinh vật biến dị do hấp thụ Gremlin và ma lực, hung hãn và nguy hiểm. |
-| シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Mưa sao băng ngày 4/4 mang theo ma thạch gây ra thảm họa Gremlin. |
-| 怪獣 | Quái thú (Kaiju) | Quái vật khổng lồ | Siêu sinh vật đột biến cao hơn 100m, hình dạng như T-Rex hai chân tàn phá Tokyo. |
-| 生体電流 | Dòng điện sinh học | Khái niệm sinh học / Ma lực | Điện thế tự nhiên cực nhỏ trong cơ thể người, chuyển hóa sinh ra ma lực. |
-| オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
-| フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
-| ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng Otaku | Cách gọi đùa giữa Kenji và Lam Phù Thủy về việc cuồng động vật lông xù thay vì con người. |
-| 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
-| 五右衛門風呂 (Goemonburo) | Bồn tắm Goemon | Đời sống / Vật dụng | Loại bồn tắm kim loại tròn đun củi truyền thống của Nhật Bản. |
-| 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Nghề nghiệp | Đội chuyên thu hồi kim loại quý, đá quý và vật tư y tế tại phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
-| 吊り橋効果 (Suspension bridge effect) | Hiệu ứng cầu treo | Khái niệm tâm lý | Hiện tượng tâm lý khi ở trong tình cảnh nguy hiểm kích thích khiến nhịp tim tăng vọt dễ ngộ nhận là rung động tình cảm. |
-| 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenji tự dựng trên đồi sau nhà. |
-| 登り窯 (Noborigama) | Lò dốc | Kỹ thuật / Lò nung | Loại lò nung gốm sứ đạt nhiệt độ 1200 độ C. |
-| 木炭自動車 | Xe chạy than củi | Phương tiện giao thông | Phương tiện chạy bằng khí than củi công suất thấp thời hậu tận thế, dùng nối thành đoàn tàu chở hàng trên tuyến Marunouchi cũ. |
-| 特攻服 (Tokkoufuku) | Trang phục Tokkoufuku | Đời sống / Trang phục | Loại áo khoác dài thụng thình thêu khẩu hiệu đặc trưng của giới quái xế (bousouzoku) Nhật Bản. |
-| 土下座 (Dogeza) | Dập đầu tạ tội (Dogeza) | Văn hóa Nhật Bản | Tư thế quỳ sụp dập đầu sát đất để tạ lỗi hoặc khẩn cầu tha thiết. |
-| 雨樋式地上水道網 | Mạng lưới máng dẫn nước trên mặt đất | Công trình / Đời sống | Hệ thống cấp nước lộ thiên bằng máng xối trên mặt đất thay thế mạng lưới cấp nước ngầm đã tê liệt tại Tokyo. |
-| 浦島太郎 (Urashima Taro) | Urashima Taro | Văn hóa / Tích truyện | Nhân vật cổ tích Nhật Bản xuống Long Cung ít ngày nhưng trở về trần gian thì đã qua hàng trăm năm; dùng ví von trạng thái lạc lõng sau thời gian dài cách ly thế giới. |
-
----
-
-## 4. Địa Danh
-
-| Tên gốc (JP / Romaji) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú |
+| Tên gốc (JP / Romaji) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
 | 奥多摩 (Okutama) | Okutama | Địa danh | Vùng đồi núi phía tây Tokyo, nơi Kenji ở ẩn. |
 | 青梅 (Ome) | Ome | Địa danh | Thành phố phía tây Tokyo do Lam Phù Thủy cai quản. |
@@ -166,3 +176,35 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 埼玉県さいたま市 (Saitama-ken Saitama-shi) | Thành phố Saitama, tỉnh Saitama | Địa danh | Thành phố phía bắc Tokyo nơi thảm họa Gremlin phá hủy hoàn toàn trật tự trị an; quê hương của Handa Sakunosuke. |
 | 足立区 (Adachi-ku) | Quận Adachi | Địa danh | Quận ở phía đông bắc Tokyo, nơi Địa Ngục Phù Thủy cai quản, từng chìm trong thảm họa vì ma lực bạo phát suốt hai năm rưỡi. |
 | 隅田川 (Sumidagawa) | Sông Sumida | Địa danh / Thủy văn | Con sông lớn chảy qua Tokyo, nơi lắp đặt các guồng nước phục vụ bơm nước và cơ khí. |
+
+---
+
+## 7. Danh Từ Đại Diện Khác
+
+| Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
+|---|---|---|---|
+| オクタメテオライト | Oktameteorite | Khoáng thạch ma pháp | Thiên thạch ma thạch màu lam xám rơi xuống Okutama, độ cứng Mohs 11; báu vật của Kenji. |
+| 水晶 (電波/電気を喰う結晶) | Tinh thể ăn điện | Dị tượng / Tinh thể bí ẩn | Dị tượng tinh thể trắng sữa ký sinh phá hủy đồ điện sau mưa sao băng. |
+| 魔法石 | Ma thạch | Khoáng vật ma pháp | Khoáng thạch phát động ma pháp khi kích hoạt bằng âm thanh đúng tần số riêng. |
+| グレムリン | Gremlin | Tinh thể / Bào tử ma thạch | Bào tử ma thạch ký sinh ăn điện phá hủy máy móc sau thảm họa. |
+| 琥珀の魔石 | Ma thạch hổ phách | Ma thạch | Khối ma thạch dẹt nhỏ hơn bàn tay xòe, màu hổ phách đục không nhìn xuyên thấu, do Địa Ngục Phù Thủy trao tặng để chế trượng. |
+| メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
+| ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
+| ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà hai lớp cầu do Kenji chế tác từ tinh thể trạm biến áp. |
+| キュアノス | Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenji chế tác riêng cho Lam Phù Thủy. |
+| 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenji làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
+| 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
+| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenji chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
+| 十三祭具 | Mười ba tế cụ | Bộ khí cụ ma pháp | Bộ 13 dải Mobius gồm 12 vòng nhỏ chia sẻ ma lực và 1 vòng lớn làm tiêu điểm phóng xuất ma pháp, chế tác từ Gremlin 80mm của Đại Quái Thú. |
+| 双子グレムリン | Gremlin song sinh | Khái niệm gia công ma pháp | Các dải Mobius được gia công hoàn toàn giống hệt nhau từ cùng một khối Gremlin gốc nhằm tạo liên kết đồng nhất như anh em sinh đôi. |
+| 桐材 | Gỗ hông (Paulownia) | Nguyên liệu chế tác | Loại gỗ siêu nhẹ của Nhật Bản, dùng làm cán trượng Aleister. |
+| 錫杖 (Khakkhara) | Tích trượng | Khí cụ / Vũ khí | Gậy tu hành Phật giáo có gắn các vòng kim loại; nguồn cảm hứng hình thức cho trượng phép của Địa Ngục Phù Thủy. |
+| シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Mưa sao băng ngày 4/4 mang theo ma thạch gây ra thảm họa Gremlin. |
+| 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenji và em gái Lam Phù Thủy yêu thích. |
+| ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng Otaku | Cách gọi đùa giữa Kenji và Lam Phù Thủy về việc cuồng động vật lông xù thay vì con người. |
+| 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
+| 五右衛門風呂 (Goemonburo) | Bồn tắm Goemon | Đời sống / Vật dụng | Loại bồn tắm kim loại tròn đun củi truyền thống của Nhật Bản. |
+| 特攻服 (Tokkoufuku) | Trang phục Tokkoufuku | Đời sống / Trang phục | Loại áo khoác dài thụng thình thêu khẩu hiệu đặc trưng của giới quái xế (bousouzoku) Nhật Bản. |
+| 土下座 (Dogeza) | Dập đầu tạ tội (Dogeza) | Văn hóa Nhật Bản | Tư thế quỳ sụp dập đầu sát đất để tạ lỗi hoặc khẩn cầu tha thiết. |
+| 浦島太郎 (Urashima Taro) | Urashima Taro | Văn hóa / Tích truyện | Nhân vật cổ tích Nhật Bản xuống Long Cung ít ngày nhưng trở về trần gian thì đã qua hàng trăm năm. |
+| ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |

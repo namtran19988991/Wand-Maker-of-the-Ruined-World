@@ -182,4 +182,26 @@
   - **Tránh bôi vẽ tính từ / thành ngữ sáo rỗng:** `色々送った...完璧な数値` dịch gãy gọn là *"gửi đi đủ thứ mẫu mã... cho ra con số hoàn hảo"*, không tự ý chèn thêm từ hoa mỹ làm dài câu (*"cơ man nào là"*, *"hoàn hảo không tì vết"*).
   - **Thuần Việt hiện đại, bài trừ từ Hán-Việt cổ / kiếm hiệp:** `左右` dịch thuần Việt là *"trái phải"* thay vì dùng từ Hán-Việt cổ *"tả hữu"*.
 
+---
+
+## 8. Khẩu Ngữ Đời Thường, Tránh Kịch Tính Hóa & Tinh Tế Trong Ngữ Khí (Chương 22)
+
+*Phân cảnh Kenji nhận xét về khối băng của Lam Phù Thủy, phản xạ lao mình đỡ đòn và sự tự tin của người thợ.*
+
+- **Bản gốc (JP):**
+  > けど、二年半かけて解凍しなきゃならん大氷河をたった一発の魔法で創り出した青の魔女はどうなってんだよ。世界のバグかお前は。
+  > よりにもよって青の魔女に直撃する方向から冷凍光線が飛んできたため、俺は咄嗟に青の魔女の前に飛び出し背中に庇った。...な、なんかめちゃ怒ってるぅ！
+  > そしてドヤるのだ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Cơ mà tạo ra được cả một khối băng khổng lồ bắt người ta phải rã đông ròng rã suốt hai năm rưỡi chỉ bằng một phát bắn ma pháp duy nhất, Lam Phù Thủy là cái quái gì thế. Bộ cô là bug của thế giới này à?
+  > Oái ăm thay, tia sáng băng giá lại phóng thẳng về phía Lam Phù Thủy, tôi theo phản xạ liền lao mình ra chắn trước người cô ấy, che chở cô ấy phía sau lưng mình... G-giận thật rồi!
+  > Rồi tha hồ ra oai.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khẩu ngữ sắc sảo, tự nhiên của Light Novel:** `どうなってんだよ` dịch là *"là cái quái gì thế"*, `ドヤる` dịch là *"ra oai"*, `な、なんかめちゃ怒ってるぅ！` dịch ngắn gọn, đắt giá: *"G-giận thật rồi!"* thay vì dịch lê thê kiểu văn học.
+  - **Không kịch tính hóa hay phóng đại tình tiết:** `咄嗟に` dịch đúng bản chất là *"theo phản xạ"*, không tự bôi vẽ thành *"trong cơn nguy cấp"*; `直撃する方向から冷凍光線が飛んできた` dịch là *"phóng thẳng về phía..."* thay vì *"phóng thẳng tắp"*.
+  - **Dùng từ hiện đại, giữ nguyên từ mượn quen thuộc:** Giữ `board game` thay vì dịch thô là "cờ bàn"; dùng `sâu sắc` thay vì "thâm sâu", `kháng lạnh` thay vì "kháng hàn".
+
+
 

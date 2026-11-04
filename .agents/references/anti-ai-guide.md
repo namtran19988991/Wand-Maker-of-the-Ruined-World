@@ -27,6 +27,7 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Kết thúc câu lải nhải: *Bảo sao mà chẳng muốn chặn cuộc gọi* | Khẩu ngữ đanh thép: *Chặn là phải.* | Người thật ngắt câu dứt khoát; AI thường bôi chữ thành câu trần thuật lê thê. |
 | Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | Tinh gọn: *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
 | Dùng từ văn học cũ / sến súa: *thật... biết bao, dẫu, âu cũng là* | Ngôn ngữ đời thường, gãy gọn: *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |
+| Phóng đại kịch tính / bôi vẽ tình tiết: *trong cơn nguy cấp, nỗi khổ ải, công trạng lớn lao rằng* | Đúng mực, gãy gọn: *theo phản xạ, những khó khăn, việc...* | AI hay tự vẽ thêm các cụm từ tăng kịch tính sáo rỗng làm sai lệch sự mộc mạc của nguyên tác. |
 
 ---
 
@@ -46,6 +47,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *đạo nghĩa giang hồ* | *đạo nghĩa* (nguyên tác `仁義`, không tự bịa thêm "giang hồ") |
 | *thâm sơn cùng cốc* | *giữa núi non hẻo lánh, giữa núi rừng* |
 | *tả hữu* | *trái phải, hai bên* |
+| *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* |
 
 ---
 

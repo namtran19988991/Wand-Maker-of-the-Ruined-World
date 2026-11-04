@@ -40,3 +40,4 @@
 | 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
+| 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Phù thủy cai quản thành phố Hamura, người từng đòi quyền sở hữu xác Đại Quái Thú ngã xuống trên địa bàn của mình. |

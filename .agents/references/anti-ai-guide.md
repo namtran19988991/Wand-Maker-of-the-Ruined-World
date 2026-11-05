@@ -36,6 +36,8 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Phóng đại thán từ cho `こわぁ`: *rợn cả tóc gáy...* | Khẩu ngữ ngắn gọn, tự nhiên: *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
 | Bôi vẽ từ tượng thanh: *bắn nước bọt phì phì hùng biện* | Diễn đạt chuẩn xác, đúng mực: *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
 | Lạm dụng từ láy kéo dài câu: *lột sạch sành sanh còn đâu* | Ngắn gọn, dứt khoát: *lột sạch rồi* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
+| Dùng từ văn học cũ / sến sẩm: *đến nhường này, khôn tả, cõi lòng* | Khẩu ngữ đời thường, gãy gọn: *đến thế, bất an, trái tim* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
+| Bôi vẽ chuỗi từ láy / tượng thanh: *thoăn thoắt... ra cái rụp, nuốt ực xuống, quỳ rạp bốn chân* | Tinh gọn, chuẩn xác: *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
 
 ---
 
@@ -60,6 +62,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *giảo hoạt, trăng tà* | *gian sảo, trăng lặn* |
 | *hễ (nảy ra ý tưởng)* | *cứ (nảy ra ý tưởng)* |
 | *khả nghi* | *đáng ngờ* |
+| *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
 
 ---
 
@@ -81,6 +84,8 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 ---
 
 ## 4. Kho Từ Láy & Thành Ngữ Thuần Việt Gợi Cảm (Tra Cứu Nhanh)
+
+Hệ thống từ láy cần sử dụng hợp lý, không lạm dụng.
 
 - **Biểu cảm & Ánh mắt:** *ngơ ngác, bẽn lẽn, bần bật, rơm rớm, phụng phịu, rạng rỡ, thẫn thờ.*
 - **Cử chỉ & Hành động:** *thoăn thoắt, lóng ngóng, lí nhí, rụt rè, run rẩy, chập chững, hối hả, vội vã.*

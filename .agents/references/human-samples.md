@@ -249,5 +249,42 @@
   - **Khắc họa sinh động tính cách nhân vật:** `竜の魔女はいいや` được dịch thoát ý cực hóm hỉnh: *"thôi, kệ ả Long Phù Thủy đó đi"*, lột tả trọn vẹn sự ngán ngẩm đáng yêu của Kenji đối với con rồng tham lam.
   - **Chuẩn hóa đại từ ngôi thứ ba tinh tế:** Chủ động dùng **`cô ấy`** thay vì lạm dụng `cô ta` khi Kenji nghĩ về Lam Phù Thủy, thể hiện sự trân trọng và gắn bó sâu sắc dành cho người bạn duy nhất.
 
+---
+
+## 11. Khẩu Ngữ Đời Thường Tinh Gọn, Tiết Chế Từ Láy & Sự Tinh Tế Của Thuật Ngữ Thực Vật (Chương 26)
+
+*Phân cảnh Kenji nhận lời gỡ rối rễ cây cho Hoa Phù Thủy và phản ứng tâm lý mộc mạc khi đối diện với đấng quyền năng.*
+
+- **Bản gốc (JP):**
+  > 「慎重にね？　失敗したら貴方も青の魔女も殺して吸い尽くすわ」
+  > 「はは、ご冗談を。それトランプタワー建てるの失敗したら殺すって言ってるようなもんですよ」
+  > 「……それなら難しいのではないの？」
+  > 「ちょっと何言ってるのか分かんないです」
+  > 失敗する方が難しいって言ってるんですよ。なんで伝わらないかな？
+  > 俺は花の魔女の花弁のスカートの下に潜り込み、ぺぺぺっと絡まりを解いた。
+  > 「はい終わりました。これ子株です。元気な女の子ですね！　じゃ、特効薬下さい」
+  > 「え」
+  > ...「この子の未来ばかり視させてきた。この子が無事に産まれてさえくれればと。でも、貴方は私が見ようとしなかった、あの子を見てくれたのね」
+  > 「は？　はぁ……？　そう、なんですかね？」
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > "Cẩn thận đấy nhé? Nếu thất bại, ta sẽ giết cả cậu lẫn Lam Phù Thủy rồi hút cạn đấy."
+  > "Haha, cô cứ đùa. Nói thế khác nào bảo nếu xếp tháp bài tây bị đổ thì sẽ bị giết chứ."
+  > "...Chẳng phải thế là rất khó sao?"
+  > "Tôi chẳng hiểu cô đang nói cái gì nữa."
+  > Ý tôi là làm đổ còn khó hơn làm thành công đấy. Sao cô ta không hiểu nhỉ?
+  > Tôi chui xuống dưới chiếc váy cánh hoa của Hoa Phù Thủy, nhanh chóng gỡ tung đám rối.
+  > "Xong xuôi rồi đây. Đây là đứa nhỏ của cô. Một bé gái khỏe mạnh nhé! Giờ thì, cô cho tôi thuốc đặc trị đi."
+  > "Hở."
+  > ..."Ta đã luôn chỉ nhìn thấy tương lai về đứa nhỏ này. Chỉ cần đứa nhỏ này có thể chào đời bình an vô sự. Vậy mà, cậu lại nhìn thấu đứa trẻ xấu số kia, đứa trẻ mà ta đã cố tình không dám nhìn tới."
+  > "Hả? Vâng...? Vậy sao ạ?"
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Triệt tiêu bôi vẽ từ láy và phóng đại động từ:** `ぺぺぺっと絡まりを解いた` được người dịch chuyển ngữ mộc mạc, gãy gọn thành *"nhanh chóng gỡ tung đám rối"*, loại bỏ hoàn toàn các từ láy bôi vẽ sáo rỗng của AI (*"thoăn thoắt... ra cái rụp"*).
+  - **Chọn lọc thuật ngữ tinh tế theo bản chất nhân vật:** `子株` (kokabu) trong bối cảnh thực vật hóa người được dịch thành *"mầm non"* thay vì dịch thô là "cây con" hay gượng ép thành "đứa con", vừa đúng bản chất sinh học vừa chan chứa tình mẫu tử.
+  - **Khẩu ngữ đanh thép, tinh giản nội tâm:** `失敗する方が難しい` dịch chuẩn sát ngữ cảnh trò chơi bài tây: *"Ý tôi là làm đổ còn khó hơn làm thành công đấy"*, tránh lối dịch máy lê thê.
+  - **Dịch thoại giàu chiều sâu cảm xúc:** `見ようとしなかった` dịch đắt giá thành *"cố tình không dám nhìn tới"* (thay vì "không muốn nhìn"), lột tả trọn vẹn tâm trạng trốn tránh đầy day dứt của người mẹ mất con.
+
+
 
 

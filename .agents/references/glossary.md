@@ -132,6 +132,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
 | 目玉の使い魔 | Con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. |
 | 獣カマキリ | Thú bọ ngựa | Quái vật biến dị / Chimera | Ma vật chimera kết hợp giữa dã thú và bọ ngựa làm tổ tại Tháp Tokyo, đuôi bắn gai nhọn như đạn ghém; có cá thể bảy màu khổng lồ làm thủ lĩnh. |
+| 子株 (Kokabu) | Mầm non | Sinh học / Thực vật ma pháp | Đứa con sinh ra từ cành rễ và hoa của Hoa Phù Thủy; nửa thân trên mang hình người, nửa thân dưới là rễ cuống hoa. |
+| ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenji nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
 
 ---
 
@@ -189,6 +191,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 渋谷区 (Shibuya-ku) | Quận Shibuya | Địa danh | Quận ở Tokyo do Mục Ngọc Phù Thủy cai quản, nơi cư dân quận Minato sơ tán tới nương náu. |
 | 東京タワー (Tokyo Tower) | Tháp Tokyo | Công trình kiến trúc | Tháp truyền hình nổi tiếng ở quận Minato, từng bị ma vật chiếm đóng làm tổ và được cải tạo làm chòi canh nghi thức ma pháp sau chiến dịch tái chiếm. |
 | 国道１号線 | Quốc lộ 1 | Công trình giao thông | Tuyến quốc lộ huyết mạch dẫn tới chân Tháp Tokyo trong chiến dịch tái chiếm quận Minato. |
+| 東京文化会館 (Tokyo Bunka Kaikan) | Trung tâm Văn hóa Tokyo / Tàn tích Trung tâm Văn hóa Tokyo | Công trình kiến trúc / Địa danh | Tòa nhà tại quận Taito bị đại thụ khổng lồ đâm xuyên mái vươn lên trời, trở thành thánh địa thực vật và căn cứ của Hoa Phù Thủy. |
+| 文京区役所 (Bunkyo Kuyakusho) | Tòa thị chính quận Bunkyo | Cơ quan hành chính / Địa danh | Trụ sở hành chính quận Bunkyo, nơi đặt căn cứ của Tiên Tri Pháp Sư và Ban Y tế. |
+| 品川区 (Shinagawa-ku) | Quận Shinagawa | Địa danh | Quận phía nam Tokyo, nơi bị ma vật tấn công ác liệt gây thương vong lớn trong đại dịch nấm. |
+| 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù Thủy Xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
 
 ---
 
@@ -223,3 +229,5 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 土下座 (Dogeza) | Dập đầu tạ tội (Dogeza) | Văn hóa Nhật Bản | Tư thế quỳ sụp dập đầu sát đất để tạ lỗi hoặc khẩn cầu tha thiết. |
 | 浦島太郎 (Urashima Taro) | Urashima Taro | Văn hóa / Tích truyện | Nhân vật cổ tích Nhật Bản xuống Long Cung ít ngày nhưng trở về trần gian thì đã qua hàng trăm năm. |
 | ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |
+| 精油 (エッセンシャルオイル) | Tinh dầu (Essential oil) | Dược liệu / Thực vật học | Chất dịch trong suốt do Hoa Phù Thủy tiết ra để diệt khuẩn và côn trùng; có tác dụng diệt sạch nấm ma pháp chỉ nhờ các hạt bay hơi. |
+| 花の魔女の秘蜜 | Mật ngọt bí mật của Hoa Phù Thủy | Dược chất / Bí mật | Chất dịch màu vàng kim tiết ra từ cánh hoa của Hoa Phù Thủy, có vị ngọt thanh ngào ngạt, đem lại sinh lực dồi dào; thứ khiến nhiều kẻ sẵn sàng giết người để biết được. |

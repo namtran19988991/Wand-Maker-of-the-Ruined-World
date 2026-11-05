@@ -45,7 +45,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / phim chưởng Trung Quốc hoặc các từ ngữ cổ trang phong kiến trong tiểu thuyết Light Novel Fantasy hiện đại.
 4. **Văn phong thuần Việt, biến hóa nhịp điệu & điều tiết nhạc tính:**
-   - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng; chủ động sử dụng hệ thống từ láy và thành ngữ thuần Việt đúng chỗ nhằm gợi tả âm thanh, cử chỉ đời thường.
+   - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng; sử dụng hệ thống từ láy và thành ngữ thuần Việt **đúng chỗ, không lạm dụng** nhằm gợi tả âm thanh, cử chỉ đời thường.
    - **Tuyệt đối không** lạm dụng từ láy để phóng đại cảm xúc hay bôi vẽ kéo dài dòng câu văn.
 
 ---

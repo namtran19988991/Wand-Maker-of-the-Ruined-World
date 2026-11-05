@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
 | Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô / Lam Phù Thủy-san / cô giáo / cô ấy (độc thoại) | Kenji vụng giao tiếp, ban đầu e dè, sau thành đối tác thì nói chuyện ngang hàng, thoải mái; gọi đùa là cô giáo khi được dạy phép; trong độc thoại ưu tiên gọi 'cô ấy' (trân trọng bạn bè), tránh lạm dụng 'cô ta'. |
-| Lam Phù Thủy | Oori Kenji | tôi (私) | anh / cậu (お前 / 君) / Oori (大利) / cậu ta (こいつ) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và coi trọng Kenji; đối thoại gọi anh hoặc cậu/Oori; trong độc thoại dẫn chuyện gọi là cậu / cậu ta. |
+| Lam Phù Thủy | Oori Kenji | tôi (私) | anh  (お前 ) / Oori (大利) / anh ta (こいつ) | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa và coi trọng Kenji; đối thoại gọi anh hoặc Oori hoặc anh ta; trong độc thoại dẫn chuyện gọi là cậu / cậu ta/ anh ta. |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô / Ao-chan (青ちゃん) | Vô tư lự, hòa nhã, gọi thân mật Lam Phù Thủy là Ao-chan; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô / Mục Ngọc Phù Thủy | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |
 | Lam Phù Thủy | Tiên Tri Pháp Sư | tôi (私) | ông (お前) / Tiên Tri (未来視) | Cứng rắn, dứt khoát, không ưa trò hề chính trị nhưng tôn trọng đạo đức và mục đích cứu đói của đối phương. |
@@ -55,3 +55,5 @@
 | Dareda Kimi | Ohinata Kei | tôi / chúng tôi | Giáo sư / Giáo sư Ohinata (大日向教授) | Kính trọng người sáng lập và phát triển trường đại học ma pháp, ngưỡng mộ thiên tài học thuật. |
 | Kyogoku Yamato | Đội viên tái chiếm Minato | tôi (我々/俺) | các đồng chí (諸君) / mọi người | Dõng dạc, đĩnh đạc, mang phong thái người chỉ huy quân sự tiền tuyến. |
 | Đội viên tái chiếm Minato (Dareda...) | Kyogoku Yamato | tôi | Đội trưởng (隊長) | Tuyệt đối tuân lệnh và tin cậy người chỉ huy mũi nhọn. |
+| Oori Kenji (Tôi) | Hoa Phù Thủy | tôi (俺) | cô (貴女) / Hoa Phù Thủy (花の魔女) / cô ta (trong độc thoại) | Vụng giao tiếp, sợ bị giết, đối thoại lễ phép xen lẫn thực tế; nhận đỡ đẻ gỡ rễ và đắp mộ cho đứa con chết yểu của cô ta. |
+| Hoa Phù Thủy | Oori Kenji (Tôi) | ta (私) | cậu (貴方) | Điềm đạm, tao nhã, bí ẩn; cảm động vì Kenji thấu hiểu và đắp mộ cho đứa con đầu lòng; ban thuốc đặc trị, ép Kenji uống mật ngọt bí mật và muốn duy trì quan hệ lâu dài. |

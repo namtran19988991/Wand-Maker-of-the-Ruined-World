@@ -22,7 +22,7 @@
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
 | 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Phù thủy Tokyo sở hữu ma pháp lửa hùng mạnh (hồng liên chi viêm). |
-| 八王子の魔女 (Hachioji no Majo) | Phù Thủy Xứ Hachioji | Phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc. |
+| 八王子の魔女 (Hachioji no Majo) | Phù Thủy Xứ Hachioji | Cố phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc; qua đời vì bệnh nấm trong đại dịch. |
 | 世田谷の魔女 (Setagaya no Majo) | Phù Thủy Xứ Setagaya | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
@@ -41,8 +41,12 @@
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
 | 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Phù thủy cai quản thành phố Hamura, người từng đòi quyền sở hữu xác Đại Quái Thú ngã xuống trên địa bàn của mình. |
-| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo; phụ trách dọn dẹp ma vật định kỳ tại các vùng bỏ trống (Katsushika, Ota, phía tây Hachioji, Inagi...) và biên giới Chiba, Saitama. |
+| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Cố phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo; qua đời vì bệnh nấm trong đại dịch. |
 | 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin; chủ nhân nguyên bản của ma pháp nguyền chết. |
 | 垂田 紀見 (Dareda Kimi) / 垂田 | Dareda Kimi / Dareda | Cựu vận động viên điền kinh cấp hai bị chấn thương chân do tai nạn giao thông; thành viên Đội Cảnh bị Quận Minato (xạ thủ dùng nỏ); người đam mê nghiên cứu ma vật, trượng phép; đóng vai trò bình chứa ma lực và cầm trượng tiêu điểm kích hoạt ma pháp nguyền chết tiêu diệt thủ lĩnh ma vật, góp công tái chiếm Tháp Tokyo. |
 | 京極 大和 (Kyogoku Yamato) | Kyogoku Yamato | Người đàn ông vạm vỡ, thủ khoa Khoa Chiến đấu Đại Học Ma Pháp Tokyo; chỉ huy hiện trường chiến dịch tái chiếm quận Minato; sử dụng Huyết Trượng Vampir. |
 | 小林 (Kobayashi) | Kobayashi | Thành viên Đội Nghi thức Ma pháp trong chiến dịch tái chiếm quận Minato, ban đầu được giao giữ trượng tiêu điểm. |
+| 墨田の魔女 (Sumida no Majo) | Phù Thủy Xứ Sumida | Cố phù thủy cai quản quận Sumida, qua đời vì bệnh nấm trong đại dịch. |
+| 佐々木三曹 (Sasaki Sansou) | Trung sĩ Sasaki | Quân nhân thuộc Đội Cảnh bị quận Bunkyo, tiếp nhận thuốc đặc trị đưa vào phòng hồi sức tích cực. |
+| 変異学科の教授 | Cố Giáo sư Khoa Biến dị | Giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |
+| 魔法言語学科の助教授 | Cố Phó giáo sư Khoa Ngôn ngữ Ma pháp | Phó giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |

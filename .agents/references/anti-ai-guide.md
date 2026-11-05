@@ -7,7 +7,7 @@
 
 ## 1. Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)
 
-Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
+**Tuyệt đối** cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
 
 | Cấu trúc sáo rỗng của AI (CẤM DÙNG) | Chuyển ngữ tự nhiên của người dịch (ƯU TIÊN) | Phân tích lỗi & Lý do cấm |
 |---|---|---|
@@ -39,6 +39,7 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Dùng từ văn học cũ / sến sẩm: *đến nhường này, khôn tả, cõi lòng* | Khẩu ngữ đời thường, gãy gọn: *đến thế, bất an, trái tim* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
 | Bôi vẽ chuỗi từ láy / tượng thanh: *thoăn thoắt... ra cái rụp, nuốt ực xuống, quỳ rạp bốn chân* | Tinh gọn, chuẩn xác: *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
 | Thêm thắt đuôi làm điệu / phỏng đoán lê thê: *...mà lị, ...chứ lị, khéo lại... cũng nên* | Khẩu ngữ đời thường, gãy gọn: *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
+| Dùng từ Hán-Việt sách vở / biểu diễn: *thị phạm, xiêm y* | Khẩu ngữ đời thường, tự nhiên: *xem thử, làm mẫu, quần áo* | Tránh dùng từ ngữ sách vở hay từ cổ phong kiến làm mất vẻ tự nhiên của Light Novel. |
 
 ---
 
@@ -64,6 +65,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *hễ (nảy ra ý tưởng)* | *cứ (nảy ra ý tưởng)* |
 | *khả nghi* | *đáng ngờ* |
 | *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
+| *thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* |
 
 ---
 

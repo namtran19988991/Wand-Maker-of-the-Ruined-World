@@ -3,7 +3,7 @@
 Trước khi lưu file chương `.md`, AI bắt buộc tự đối chiếu và báo cáo kết quả theo 7 tiêu chí sau:
 
 - [ ] **1. Độ trung thực 100%:** Dịch trọn vẹn toàn bộ nội dung, đúng ngôi kể, không tóm tắt, không tự ý bôi vẽ/phóng tác thêm thắt tình tiết.
-- [ ] **2. Triệt tiêu mùi AI:** Quét sạch từ cấm và bẫy dịch máy (Translationese), câu văn ngắt nhịp tự nhiên thuần Việt, không vướng văn phong kiếm hiệp Trung Quốc.
+- [ ] **2. Triệt tiêu mùi AI & Vượt qua Negative Linter:** Đã thực hiện Pre-flight Priming trong tư duy (nhận diện bẫy dịch máy & neo mẫu); đã đối chiếu và quét sạch 100% các từ cấm/cấu trúc sáo rỗng trong toàn bộ Bảng 1 & Bảng 2 của `anti-ai-guide.md`; câu văn gãy gọn đời thường, không bôi vẽ sến súa hay dính văn phong kiếm hiệp.
 - [ ] **3. Phong cách đặc thù:** Tuân thủ đúng quy chuẩn biến âm ngọng, ALL CAPS, đại từ chỉ người thứ ba trong dẫn truyện và xử lý ngoặc định danh theo `.agents/references/style-guide.md`.
 - [ ] **4. Nhất quán danh xưng:** Đúng xưng hô theo quan hệ nhân vật, giữ đúng hậu tố kính ngữ tiếng Nhật và đồng nhất tên nhân vật theo `.agents/references/relationships.md` & `characters.md`.
 - [ ] **5. Dấu câu & Định dạng:** Thoại trong `""`, nội tâm trong `()`, ba chấm `...`, không có gạch ngang dài `—` tùy tiện, tuyệt đối không còn sót ký tự `『』`, các đoạn văn cách nhau 1 dòng trống, chuyển cảnh dùng `* * *`.

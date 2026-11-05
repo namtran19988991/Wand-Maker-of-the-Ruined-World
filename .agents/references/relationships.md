@@ -57,3 +57,9 @@
 | Đội viên tái chiếm Minato (Dareda...) | Kyogoku Yamato | tôi | Đội trưởng (隊長) | Tuyệt đối tuân lệnh và tin cậy người chỉ huy mũi nhọn. |
 | Oori Kenji (Tôi) | Hoa Phù Thủy | tôi (俺) | cô (貴女) / Hoa Phù Thủy (花の魔女) / cô ta (trong độc thoại) | Vụng giao tiếp, sợ bị giết, đối thoại lễ phép xen lẫn thực tế; nhận đỡ đẻ gỡ rễ và đắp mộ cho đứa con chết yểu của cô ta. |
 | Hoa Phù Thủy | Oori Kenji (Tôi) | ta (私) | cậu (貴方) | Điềm đạm, tao nhã, bí ẩn; cảm động vì Kenji thấu hiểu và đắp mộ cho đứa con đầu lòng; ban thuốc đặc trị, ép Kenji uống mật ngọt bí mật và muốn duy trì quan hệ lâu dài. |
+| Okyaku (Đại Lang Okyaku) | Ohinata Kei | tôi (私) | cô (khi đối thoại lịch sự) / Giáo sư Ohinata (大日向教授), cô bé (trong suy nghĩ) | Tôn trọng vị thế học giả/Hiệu trưởng của Kei nên đối thoại xưng tôi - gọi cô / Giáo sư Ohinata; thấy cô bé cực kỳ đáng yêu. |
+| Ohinata Kei | Đại Lang Okyaku | em (私) | anh / Ookami-san (オオカミさん) | Lễ phép, hồn nhiên, gọi thân mật là Ookami-san vì cùng là 'hội động vật' tai thú. |
+| Đại Lang Okyaku | Lam Phù Thủy | tôi (私) | cô / Lam Phù Thủy / Lam Phù Thủy-san / cô ấy (trong suy nghĩ) | Thấy cô vệ sĩ đeo mặt nạ vô cùng nguy hiểm và lạnh lùng; e dè trước sát khí bảo bọc Kei. |
+| Lam Phù Thủy | Đại Lang Okyaku | tôi (私) | anh / đối phương | Lạnh lùng cảnh cáo không được chạm vào một đầu ngón tay của Kei. |
+| Đại Lang Okyaku | Mục Ngọc Phù Thủy | tôi (私) | cô / Mục Ngọc Phù Thủy | Lịch sự, hòa nhã trong cuộc họp trao đổi hỗ trợ phục hưng. |
+| Mục Ngọc Phù Thủy | Đại Lang Okyaku | tôi (私) | anh / Đại Lang Okyaku-san (大狼オキャクさん) | Trưởng ban điều phối thân thiện, chu đáo đón tiếp sứ giả viện trợ. |

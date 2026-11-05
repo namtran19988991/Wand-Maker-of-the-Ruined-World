@@ -39,7 +39,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔法使い | Pháp sư | Danh xưng / Thân phận | Nam giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
 | 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
 | 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Danh xưng / Thân phận | Aoyama Hiyori, người cai quản Ome, dùng ma thạch lam thi triển ma pháp băng hệ Vaara. |
-| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Danh xưng / Thân phận | Phù thủy vô tư lự điều phối Hội Nghị Phù Thủy Tokyo, sử dụng các sử ma hình con mắt. |
+| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Danh xưng / Thân phận | Phù thủy vô tư lự điều phối Hội Đồng Phù Thủy Tokyo, sử dụng các sử ma hình con mắt. |
 | 未来視の魔法使い / 未来視 | Tiên Tri Pháp Sư / Tiên Tri | Danh xưng / Thân phận | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói. |
 | 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Danh xưng / Thân phận | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo, tính tùy hứng, mê báu vật. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Arakawa và Taito, sở hữu ma pháp phì nhiêu gốc. |
@@ -56,7 +56,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
-| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
+| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
 | 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
 
 ---
@@ -144,7 +144,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
-| 東京魔女集会 | Hội Nghị Phù Thủy Tokyo | Tổ chức / Chính trị | Liên minh phù thủy/pháp sư Tokyo và vùng phụ cận phụ trách trị an, cứu trợ và phân định trật tự sau thảm họa. |
+| 東京魔女集会 | Hội Đồng Phù Thủy Tokyo | Tổ chức / Chính trị | Liên minh phù thủy/pháp sư Tokyo và vùng phụ cận phụ trách trị an, cứu trợ và phân định trật tự sau thảm họa. |
 | 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục / Học thuật | Trường đại học ma pháp đầu tiên tại quận Bunkyo do Ohinata Kei làm hiệu trưởng, đào tạo Ma Thuật Sư. |
 | 青梅 (青山ヒヨリの統治領域) | Địa bàn cai quản của Lam Phù Thủy | Địa bàn thế lực | Thành phố Ome phía tây Tokyo do Aoyama Hiyori (Lam Phù Thủy) bảo hộ và duy trì trật tự; giáp ranh Okutama của Kenji. |
 | 竜の魔女の縄張り | Địa bàn của Long Phù Thủy | Địa bàn thế lực | Khu vực Musashimurayama, Higashiyamato, Higashimurayama xung quanh con đập vỡ do Long Phù Thủy chiếm cứ. |
@@ -156,10 +156,13 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
 | 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận. |
 | 港区自治警備隊 | Đội Tự vệ Quận Minato / Đội Cảnh bị Quận Minato | Lực lượng vũ trang / Cảnh bị | Lực lượng tuần tra tự quản của cư dân quận Minato bảo vệ địa bàn trước thảm họa ma vật. |
-| 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Nghị Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
+| 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Đồng Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
 | 文京区医療班 | Ban Y tế Quận Bunkyo | Tổ chức / Y tế | Lực lượng y tế thuộc địa bàn quản lý của Tiên Tri Pháp Sư tại quận Bunkyo, chịu trách nhiệm phòng chống dịch bệnh và chăm sóc sức khỏe cộng đồng. |
 | 浄化班 | Đội Thanh lọc | Tổ chức / Tự phát | Nhóm tự xưng mặc đồ nilon chắp vá đi phóng hỏa thiêu rụi nhà cửa có thi thể người bị nấm ký sinh nhằm ngăn chặn dịch bệnh, gây xung đột với đội cảnh bị. |
-| 東北狩猟組合 (Touhoku Shuryou Kumiai) | Tổ Hợp Săn Bắn Đông Bắc | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn (trên 100.000 dân) tại Nhật Bản sau thảm họa Gremlin; cử nhân lực tới hỗ trợ Tokyo phục hưng sau đại dịch nấm. |
+| 東北狩猟組合 (Touhoku Shuryou Kumiai) | Hiệp hội Thợ săn Tohoku | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn (trên 100.000 dân) tại Nhật Bản sau thảm họa Gremlin; cử nhân lực tới hỗ trợ Tokyo phục hưng sau đại dịch nấm. |
+| 北海道魔獣農場 | Nông trang Ma thú Hokkaido | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
+| 琵琶湖協定 | Hiệp ước Hồ Biwa | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
+| 荒瀧組 | Băng Arataki | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 
 ---
 
@@ -177,7 +180,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 世田谷 (Setagaya) | Setagaya | Địa danh | Quận phía tây nam Tokyo, địa bàn Phù Thủy Xứ Setagaya. |
 | 東京スカイツリー (Tokyo Skytree) | Tháp Tokyo Skytree | Công trình kiến trúc | Tháp truyền hình nổi tiếng của Tokyo, bị quái thú nhổ làm vũ khí. |
 | 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố giáp Ome, bị đóng băng toàn bộ sau đòn Kyanos của Lam Phù Thủy. |
-| あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Nơi tổ chức buổi họp mặt bất thường của Hội Nghị Phù Thủy Tokyo. |
+| あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Nơi tổ chức buổi họp mặt bất thường của Hội Đồng Phù Thủy Tokyo. |
 | 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận phía đông Tokyo nơi lập nông trường khai hoang nhưng bị ma vật cắn phá. |
 | 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Quê hương của Kenji, nổi tiếng với món thịt cốt lết sốt miso. |
 | 荒川区 (Arakawa-ku) | Quận Arakawa | Địa danh | Quận ở Tokyo do Hoa Phù Thủy cai quản cùng quận Taito. |
@@ -238,3 +241,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 御守り (アミュレット) | Bùa hộ mệnh (Amulet) | Phụ kiện ma pháp / Khí cụ | Phụ kiện trang sức (mặt dây chuyền, nhẫn...) chế tác từ Gremlin cẩm thạch pha máu của người dùng theo tỷ lệ 2:8; giúp tăng tốc độ hồi phục ma lực tối đa 5% khi ở trong phạm vi 1-2m. |
 | マーブルグレムリン | Gremlin cẩm thạch | Chủng Gremlin biến dị | Hạt Gremlin mang hoa văn sọc hai màu loang lổ lấy từ nấm ký sinh hoặc tái đông đặc nhân tạo; gồm màu trắng sữa cố định từ nấm/điện và màu ngẫu nhiên bắt nguồn từ thành phần máu vật chủ. |
 | 七支刀型ゲテモノ魔法杖 | Trượng phép kì dị hình Thất Chi Đao | Trượng phép giải trí | Cây trượng phép quái chiêu lấy cảm hứng từ thanh bảo kiếm Thất Chi Đao do Kenji chế tác nghịch ngợm giải trí sau đợt nghiên cứu bùa hộ mệnh. |
+| 秘伝のタレ | Nước sốt bí truyền | Dược phẩm / Thực phẩm | Hỗn hợp dịch dạ dày của nhiều loài ma vật do Hiệp hội Thợ săn Tohoku sáng chế; có tác dụng giải độc thịt ma vật sau khi ngâm từ 3-5 ngày để người thường ăn được. |
+| マモノバサミ | Bẫy ma thú (Bẫy ma thú dạng kẹp) | Khí cụ săn bắn / Bẫy | Bẫy thú cải tiến cắm các mảnh ma thạch hai màu xen kẽ; khi nạp ma lực sẽ làm chậm dòng thời gian của đối tượng lọt vào bên trong, giúp bắt sống hoặc tiêu diệt ma vật dễ dàng. |
+| 山言葉 (Yamakotoba) | Mật ngữ núi rừng | Văn hóa / Ngôn ngữ học | Hệ thống ngôn ngữ kiêng kỵ của các thợ săn Matagi truyền thống, dùng thay thế tên gọi thông thường khi tiếp xúc với thần linh hoặc sinh vật cõi khác (như gọi chó sói là Okyaku, gấu là Itazu). |
+| ドラゴンポート (Dragonport) | Bãi đáp rồng | Công trình / Giao thông | Bãi cất hạ cánh chuyên dụng dành cho Long Phù Thủy, xây dựng tại trung tâm Tokyo dựa trên mô hình bãi đáp trực thăng. |

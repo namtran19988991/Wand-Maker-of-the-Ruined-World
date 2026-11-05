@@ -41,6 +41,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Bám sát 100% dung lượng ý và sự mộc mạc nguyên tác. Sử dụng những từ ngữ đời thường, gãy gọn; tuyệt đối không tự ý chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật.
    - **Bắt buộc** giữ câu văn gãy gọn, tự nhiên, đúng mực và vừa vặn với tinh thần tác giả.
    - **Bắt buộc không** dùng từ cường điệu hóa làm kéo dài nội dung câu thừa thãi.
+   - **Không được chèn** những từ vốn không có trong bản gốc để làm nội dung trở nên thừa thãi.
    - Tuyệt đối không nhầm lẫn giữa "văn phong mượt mà" và "văn phong tô vẽ màu mè".
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / phim chưởng Trung Quốc hoặc các từ ngữ cổ trang phong kiến trong tiểu thuyết Light Novel Fantasy hiện đại.
@@ -50,9 +51,27 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 ---
 
-## 3. Chỉ Thị Tra Cứu Cẩm Nang Mở Rộng
+## 3. Cơ Chế Kích Hoạt Tư Duy & Bộ Lọc Cưỡng Chế (Active Priming & Negative Linter)
 
-Trong quá trình thực hiện **Pha 3 (Biên tập gọt giũa)** của quy trình dịch, AI bắt buộc phải tra cứu và tuân thủ các tài liệu chuyên sâu được điều hướng từ Skill:
+Để giải quyết triệt để tình trạng AI đọc tài liệu nhưng không thực thi trong bản dịch, bắt buộc áp dụng 2 chốt chặn kỹ thuật sau:
+
+1. **Kích hoạt tư duy tiền dịch thuật (Pre-flight Priming):**
+   - Trước khi bắt đầu dịch, AI **bắt buộc** phải kích hoạt tư duy trong suy nghĩ (`<thought>`):
+     - Chỉ ra cụ thể 3-5 "điểm nóng" hoặc "bẫy dịch máy" dễ mắc phải trong chương hiện tại (đối chiếu Bảng 1 & Bảng 2 của `anti-ai-guide.md`).
+     - Chọn ít nhất 1-2 đoạn trích từ `human-samples.md` làm "mỏ neo nhịp điệu" (Anchor) để lấy cảm hứng về cách ngắt nhịp và chọn từ đời thường.
+2. **Bộ lọc quét âm tính cưỡng chế (Negative Linter Pass):**
+   - Sau khi hoàn thành bản dịch thô và trước khi xuất file, AI **bắt buộc** rà soát toàn văn để đối chiếu trực tiếp với **toàn bộ danh mục tại Bảng 1 & Bảng 2 trong `anti-ai-guide.md`**, tuyệt đối không giới hạn ở một vài từ riêng lẻ:
+     + Nhóm từ/cấu trúc dịch máy, công thức rập khuôn sáo rỗng (Translationese).
+     + Nhóm từ ngữ cổ trang, kiếm hiệp, phim chưởng Trung Quốc.
+     + Nhóm tính từ/trạng từ đao to búa lớn, cường điệu hóa hoặc sến súa.
+     + Nhóm khẩu ngữ giả tạo, cảm thán gượng ép của AI.
+   - Tuyệt đối không cho phép bất kỳ từ ngữ nào thuộc các danh mục cấm kỵ trên tồn tại trong bản dịch xuất bản.
+
+---
+
+## 4. Chỉ Thị Tra Cứu Cẩm Nang Mở Rộng
+
+Trong quá trình thực hiện dịch thuật và biên tập, AI bắt buộc phải tra cứu và tuân thủ các tài liệu chuyên sâu được điều hướng từ Skill:
 - **Quét sạch lỗi dịch máy, tra cứu bảng từ cấm & kỹ thuật ngắt nhịp:** **Bắt buộc** thực hiện theo cẩm nang chi tiết tại:
   👉 `.agents/references/anti-ai-guide.md`
 - **Học tập nhịp điệu & nghệ thuật dùng từ của dịch giả:** Đối chiếu trực tiếp với các phân cảnh mẫu tại:

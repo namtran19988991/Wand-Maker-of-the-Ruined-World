@@ -326,6 +326,58 @@
   - **Thoát bẫy cường điệu hóa & thành ngữ sáo rỗng:** Không dùng các thành ngữ đao to búa lớn như *"đứng như trời trồng"*, thay bằng miêu tả gãy gọn *"đứng im bất động"*; không bôi vẽ cảm xúc (*"kích thích tột độ mạch hứng khởi"* -> *"kích thích vô cùng"*); dùng *"như muối bỏ bể"* chuẩn thành ngữ thuần Việt.
   - **Chuẩn hóa thuật ngữ khoa học & y học:** Dịch `劇症` thành *"thể kịch phát"* (chuẩn thuật ngữ y khoa hơn "thể nặng"), `再凝固` thành *"tái đông đặc"* (chất lỏng nóng chảy hóa rắn), và `寄生先` thành *"vật chủ"*.
 
+---
+
+## 13. Khẩu Ngữ Đời Thường, Nhịp Câu Gãy Gọn & Tinh Tế Trong Danh Xưng Địa Danh (Chương 29)
+
+*Phân cảnh Kenji nhận xét về năng lực của Giáo sư Handa và bức tranh viện trợ từ bên ngoài Tokyo.*
+
+- **Bản gốc (JP):**
+  > 言わずもがなグレムリン工学科でも御守りアミュレットは持てはやされていて、半田教授は学生と共にアレコレ弄り回し、俺が青の魔女→大日向教授ルートで御守りアミュレットの現物と製造手引書を送ってからたった一週間で魔力回復促進効率を５％から６％へ引き上げてみせた。
+  > あの人、すごくね……？
+  > ...日本国内で人口10万人以上を抱える五つの大規模生存者コミュニティのうちの一つ、「東北狩猟組合」から人員が送られ、復興を助けてくれる事になったのだ。
+  > 俺も大日向教授にダメ元で参加を打診されたが、もちろんダメだ。断った。そんな恐ろしい会合に参加するぐらいなら、俺は熊の魔物との一対一の決闘を選ぶぞ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Khỏi phải nói, ở Khoa Công nghệ Gremlin, bùa hộ mệnh cũng được săn đón nhiệt tình. Giáo sư Handa cùng sinh viên đã mày mò nghiên cứu đủ kiểu, và chỉ một tuần sau khi tôi gửi mẫu vật bùa hộ mệnh cùng tài liệu hướng dẫn chế tạo qua đường Lam Phù Thủy tới Giáo sư Ohinata, ông ấy đã nâng hiệu suất hồi phục ma lực từ 5% lên 6%.
+  > Người đó đỉnh thế cơ à...?
+  > ...Một trong năm cộng đồng người sống sót quy mô lớn với hơn mười vạn dân trên khắp nước Nhật, "Hiệp hội Thợ săn Tohoku", đã cử người đến hỗ trợ công cuộc phục hưng.
+  > Giáo sư Ohinata cũng thử thăm dò xem tôi có muốn đi cùng không, dù biết trước là chẳng có hy vọng gì, và đương nhiên là không đời nào rồi. Tôi từ chối thẳng thừng. Đi tham dự cái cuộc họp đáng sợ đó thì thà tôi chọn quyết đấu một chọi một với một con ma vật gấu còn hơn.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Giữ nguyên địa danh gốc Nhật Bản:** `東北` (Tohoku) giữ nguyên âm đọc quen thuộc của vùng miền Nhật Bản, kết hợp với `狩猟組合` dịch thoát ý tự nhiên thành *"Hiệp hội Thợ săn Tohoku"* thay vì dịch âm Hán-Việt thô cứng *"Tổ Hợp Săn Bắn Đông Bắc"*.
+  - **Khẩu ngữ gãy gọn, dứt khoát:** Dùng *"dù"* thay cho *"dẫu"*, *"đến mức nào"* thay cho *"đến nhường nào"*, cắt bỏ các từ láy bôi vẽ dư thừa (*"mồn một"*, *"ấm êm"*).
+  - **Bài trừ từ ngữ kiếm hiệp cổ trang:** Thay cụm từ kiếm hiệp sến sẩm *"thuộc hàng nhất đẳng"* bằng cách diễn đạt tự nhiên, hiện đại *"sức mạnh thương hiệu... là rất lớn"*.
+
+---
+
+## 14. Tinh Giản Tên Riêng, Khẩu Ngữ Đời Thường & Xưng Hô Xã Giao Tinh Tế (Chương 30)
+
+*Phân cảnh Okyaku tiếp xúc với Giáo sư Ohinata và thị phạm bẫy ma thú.*
+
+- **Bản gốc (JP):**
+  > 「ご紹介に与りました、大日向慧です。東北狩猟組合の噂はかねがね聞かせて頂いています。魔法使いとしての腕前もさることながら、皆さん素晴らしい狩人ハンターなのだそうですね。若輩の身ではありますが、この機会にご指導ご鞭撻頂けると嬉しいです！」
+  > ...「大狼オキャクです。大日向教授の才名は博田先生から伺っています。大変すばらしい教師であり、研究者でもあるとか。私は復興支援者として来た身ではありますが、是非教授から新たな学びを得て帰りたいと思っています。よろしくお願いします」
+  > ...「魔石の効果を見せるだけなので、通過だけで」
+  > 目玉の魔女は頷き、呪文を唱えて目玉の使い魔を出した。
+  > フヨフヨ浮かぶ目玉が目玉の魔女に操られるがままマモノバサミの上を通過する。
+  > 途端に、目玉の使い魔はガクンと動きを鈍らせた。途轍もなく粘度の高い液体の中を進んでいるように、亀よりも遅い動きになる。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > "Hân hạnh được giới thiệu, em là Ohinata Kei. Em đã được nghe rất nhiều lời đồn về Hiệp hội Thợ săn Tohoku từ lâu. Không chỉ sở hữu tài nghệ ma pháp xuất chúng, nghe nói mọi người còn là những thợ săn cừ khôi. Dù còn non nớt nhưng em rất mong nhân cơ hội này được anh chỉ bảo và giúp đỡ thêm ạ!"
+  > ... "Tôi là Okyaku. Tài năng và danh tiếng của Giáo sư Ohinata tôi đã được nghe qua từ thầy Hakuta. Rằng cô là một người thầy tuyệt vời, đồng thời cũng là một nhà nghiên cứu xuất sắc. Tuy đến đây với tư cách người hỗ trợ phục hưng, nhưng tôi rất mong có thể học hỏi thêm nhiều điều mới mẻ từ giáo sư trước khi trở về. Nhờ cô giúp đỡ."
+  > ... "Chỉ để xem tác dụng của ma thạch thôi nên chỉ cần bay qua là được rồi."
+  > Mục Ngọc Phù Thủy gật đầu, niệm chú triệu hồi một con mắt sử ma.
+  > Con mắt lơ lửng bay trong không trung, dưới sự điều khiển của Mục Ngọc Phù Thủy liền bay lướt qua phía trên chiếc bẫy.
+  > Ngay lập tức, chuyển động của con mắt sử ma khựng lại rõ rệt. Nó di chuyển chậm hơn cả rùa bò, giống như đang lóp ngóp bơi trong một lớp chất lỏng đặc quánh.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Rút gọn tên gọi nhân vật linh hoạt:** Chỉ dùng tên gọi ngắn gọn (*"Okyaku"*, *"Itazu"*) trong lời dẫn chuyện thay vì kéo lê thê cả danh hiệu Matagi (*"Đại Lang Okyaku"*, *"Đại Hùng Itazu"*), giúp nhịp câu thanh thoát, tự nhiên.
+  - **Xưng hô xã giao chuẩn mực:** Okyaku xưng *"tôi"*, gọi *"cô"* với Giáo sư Ohinata (thể hiện sự tôn trọng chức vụ học thuật đối với người đại diện, dù biết đối phương còn nhỏ tuổi), trong khi Kei xưng *"em"*, gọi *"anh / Ookami-san"*.
+  - **Bỏ từ ngữ sách vở & chi tiết bôi vẽ:** Dùng *"xem tác dụng"* thay vì từ Hán-Việt sách vở *"thị phạm tác dụng"*; cắt bỏ tính từ miêu tả thừa thãi (*"lớp chất lỏng đặc quánh"* thay vì bôi chữ *"vô cùng nhớt nhát"*).
+
+
+
 
 
 

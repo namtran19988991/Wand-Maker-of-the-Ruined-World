@@ -18,7 +18,7 @@
 |---|---|---|
 | 大利 賢師 (Oori Kenji) / 俺 | Oori Kenji / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
 | 青梅の魔女 / 青の魔女 / 青山ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenji. |
-| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Nghị Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
+| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
 | 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Phù thủy Tokyo sở hữu ma pháp lửa hùng mạnh (hồng liên chi viêm). |
@@ -41,7 +41,7 @@
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
 | 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Phù thủy cai quản thành phố Hamura, người từng đòi quyền sở hữu xác Đại Quái Thú ngã xuống trên địa bàn của mình. |
-| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Cố phù thủy cơ động tác chiến của Hội Nghị Phù Thủy Tokyo; qua đời vì bệnh nấm trong đại dịch. |
+| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Cố phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo; qua đời vì bệnh nấm trong đại dịch. |
 | 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin; chủ nhân nguyên bản của ma pháp nguyền chết. |
 | 垂田 紀見 (Dareda Kimi) / 垂田 | Dareda Kimi / Dareda | Cựu vận động viên điền kinh cấp hai bị chấn thương chân do tai nạn giao thông; thành viên Đội Cảnh bị Quận Minato (xạ thủ dùng nỏ); người đam mê nghiên cứu ma vật, trượng phép; đóng vai trò bình chứa ma lực và cầm trượng tiêu điểm kích hoạt ma pháp nguyền chết tiêu diệt thủ lĩnh ma vật, góp công tái chiếm Tháp Tokyo. |
 | 京極 大和 (Kyogoku Yamato) | Kyogoku Yamato | Người đàn ông vạm vỡ, thủ khoa Khoa Chiến đấu Đại Học Ma Pháp Tokyo; chỉ huy hiện trường chiến dịch tái chiếm quận Minato; sử dụng Huyết Trượng Vampir. |
@@ -50,3 +50,6 @@
 | 佐々木三曹 (Sasaki Sansou) | Trung sĩ Sasaki | Quân nhân thuộc Đội Cảnh bị quận Bunkyo, tiếp nhận thuốc đặc trị đưa vào phòng hồi sức tích cực. |
 | 変異学科の教授 | Cố Giáo sư Khoa Biến dị | Giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |
 | 魔法言語学科の助教授 | Cố Phó giáo sư Khoa Ngôn ngữ Ma pháp | Phó giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |
+| 大狼オキャク (Oorou Okyaku) | Okyaku / Đại Lang Okyaku | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, thợ săn Matagi sử dụng mật ngữ núi rừng; sứ giả được phái tới Tokyo hỗ trợ phục hưng sau đại dịch nấm. |
+| 大熊イタズ (Ooguma Itazu) | Itazu / Đại Hùng Itazu | Người đứng đầu Hiệp hội Thợ săn Tohoku, ông nội của Okyaku; một thợ săn già cứng cỏi và bảo thủ. |
+| 博田先生 (Hakuta-sensei) | Thầy Hakuta | Giáo viên hướng dẫn ma pháp phì nhiêu do Hội Đồng Phù Thủy Tokyo cử đến hỗ trợ Tohoku, người có uy tín lớn giúp cứu cả cộng đồng Tohoku thoát nạn đói. |

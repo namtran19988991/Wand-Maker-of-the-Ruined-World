@@ -38,6 +38,7 @@ Tuyệt đối cấm sử dụng các cấu trúc rập khuôn bên cột trái,
 | Lạm dụng từ láy kéo dài câu: *lột sạch sành sanh còn đâu* | Ngắn gọn, dứt khoát: *lột sạch rồi* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
 | Dùng từ văn học cũ / sến sẩm: *đến nhường này, khôn tả, cõi lòng* | Khẩu ngữ đời thường, gãy gọn: *đến thế, bất an, trái tim* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
 | Bôi vẽ chuỗi từ láy / tượng thanh: *thoăn thoắt... ra cái rụp, nuốt ực xuống, quỳ rạp bốn chân* | Tinh gọn, chuẩn xác: *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
+| Thêm thắt đuôi làm điệu / phỏng đoán lê thê: *...mà lị, ...chứ lị, khéo lại... cũng nên* | Khẩu ngữ đời thường, gãy gọn: *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
 
 ---
 

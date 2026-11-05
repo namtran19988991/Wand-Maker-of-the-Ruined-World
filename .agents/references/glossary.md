@@ -117,6 +117,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | マップ兵器 (Map weapon) | Vũ khí diện rộng (Map weapon) | Khái niệm kỹ thuật / Game | Thuật ngữ chỉ các đòn tấn công ma pháp có tầm hủy diệt bao trùm toàn bộ khu vực, không thể thu hẹp quy mô nhỏ. |
 | オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật | Công nghệ siêu việt vượt xa hiểu biết khoa học thông thường. |
 | オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm kỹ thuật | Hiện vật mang kỹ thuật gia công vượt xa thời đại đó. |
+| 融解再凝固 | Nung chảy tái đông đặc | Kỹ thuật gia công Gremlin | Quá trình nung chảy Gremlin trong lò phản xạ rồi pha trộn thành phần (như máu) và để đông cứng lại thành thể rắn mới. |
+| 魔法医学科 | Khoa Y học Ma pháp | Học thuật / Đào tạo | Khoa mới thành lập tại Đại Học Ma Pháp Tokyo sau đại dịch nấm, nghiên cứu bệnh lý học ma pháp, tác động của kiệt quệ ma lực và phòng chống dịch bệnh tương lai. |
+| 動物の潜在的変異可能性検査法 | Phương pháp kiểm tra khả năng biến dị tiềm ẩn ở động vật | Kỹ thuật / Sinh học ma pháp | Phương pháp do Khoa Ma vật Đại Học Ma Pháp Tokyo phát hiện dựa trên phản ứng lên màu của Gremlin nung chảy tái đông đặc khi hòa trộn máu động vật hoang dã. |
 
 ---
 
@@ -156,6 +159,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Nghị Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
 | 文京区医療班 | Ban Y tế Quận Bunkyo | Tổ chức / Y tế | Lực lượng y tế thuộc địa bàn quản lý của Tiên Tri Pháp Sư tại quận Bunkyo, chịu trách nhiệm phòng chống dịch bệnh và chăm sóc sức khỏe cộng đồng. |
 | 浄化班 | Đội Thanh lọc | Tổ chức / Tự phát | Nhóm tự xưng mặc đồ nilon chắp vá đi phóng hỏa thiêu rụi nhà cửa có thi thể người bị nấm ký sinh nhằm ngăn chặn dịch bệnh, gây xung đột với đội cảnh bị. |
+| 東北狩猟組合 (Touhoku Shuryou Kumiai) | Tổ Hợp Săn Bắn Đông Bắc | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn (trên 100.000 dân) tại Nhật Bản sau thảm họa Gremlin; cử nhân lực tới hỗ trợ Tokyo phục hưng sau đại dịch nấm. |
 
 ---
 
@@ -231,3 +235,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |
 | 精油 (エッセンシャルオイル) | Tinh dầu (Essential oil) | Dược liệu / Thực vật học | Chất dịch trong suốt do Hoa Phù Thủy tiết ra để diệt khuẩn và côn trùng; có tác dụng diệt sạch nấm ma pháp chỉ nhờ các hạt bay hơi. |
 | 花の魔女の秘蜜 | Mật ngọt bí mật của Hoa Phù Thủy | Dược chất / Bí mật | Chất dịch màu vàng kim tiết ra từ cánh hoa của Hoa Phù Thủy, có vị ngọt thanh ngào ngạt, đem lại sinh lực dồi dào; thứ khiến nhiều kẻ sẵn sàng giết người để biết được. |
+| 御守り (アミュレット) | Bùa hộ mệnh (Amulet) | Phụ kiện ma pháp / Khí cụ | Phụ kiện trang sức (mặt dây chuyền, nhẫn...) chế tác từ Gremlin cẩm thạch pha máu của người dùng theo tỷ lệ 2:8; giúp tăng tốc độ hồi phục ma lực tối đa 5% khi ở trong phạm vi 1-2m. |
+| マーブルグレムリン | Gremlin cẩm thạch | Chủng Gremlin biến dị | Hạt Gremlin mang hoa văn sọc hai màu loang lổ lấy từ nấm ký sinh hoặc tái đông đặc nhân tạo; gồm màu trắng sữa cố định từ nấm/điện và màu ngẫu nhiên bắt nguồn từ thành phần máu vật chủ. |
+| 七支刀型ゲテモノ魔法杖 | Trượng phép kì dị hình Thất Chi Đao | Trượng phép giải trí | Cây trượng phép quái chiêu lấy cảm hứng từ thanh bảo kiếm Thất Chi Đao do Kenji chế tác nghịch ngợm giải trí sau đợt nghiên cứu bùa hộ mệnh. |

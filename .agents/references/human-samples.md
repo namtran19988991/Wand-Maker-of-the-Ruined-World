@@ -285,6 +285,48 @@
   - **Khẩu ngữ đanh thép, tinh giản nội tâm:** `失敗する方が難しい` dịch chuẩn sát ngữ cảnh trò chơi bài tây: *"Ý tôi là làm đổ còn khó hơn làm thành công đấy"*, tránh lối dịch máy lê thê.
   - **Dịch thoại giàu chiều sâu cảm xúc:** `見ようとしなかった` dịch đắt giá thành *"cố tình không dám nhìn tới"* (thay vì "không muốn nhìn"), lột tả trọn vẹn tâm trạng trốn tránh đầy day dứt của người mẹ mất con.
 
+---
+
+## 12. Tinh Giản Khẩu Ngữ, Chuẩn Hóa Y Khoa & Khắc Họa Tương Tác Tự Nhiên (Chương 28)
+
+*Phân cảnh Kenji lấy máu cho Lam Phù Thủy và cuộc đối thoại hóm hỉnh về món phụ kiện bùa hộ mệnh.*
+
+- **Bản gốc (JP):**
+  > 工房の作業台に敷いたタオルの上に腕を差し出した青の魔女は、俺が注射を持って近づくと身を固くした。
+  > 子供かお前は。
+  > 「大丈夫ですからね～、すぐ終わりますからね～。はいチクってしますよ～終わりました～。脱脂綿はしばらく押さえていて下さいね～」
+  > 「！？　お、終わったのか？　もう？　チクッとすらしなかったような」
+  > 「俺、器用だから」
+  > 「それは万能の言い訳じゃないからな。まあいいが」
+  > ...「私の御守りアミュレットは？」
+  > 「え？　作ってない」
+  > 「なぜだ」
+  > 「なぜって、お前アクセ嫌いだろ」
+  > ...「ああ、それで慧ちゃんにばっかりアクセサリの試作品をプレゼントしていたのか？　私がアクセサリ嫌いだと思って」
+  > 「違ったか。あれー？」
+  > 「そんな事を言った覚えは全然……あっ？　…………。いや、まあ、アクセサリが嫌いと言った事はないな。うん。大利が私に御守りアミュレットを作ってくれるなら、ありがたく受け取ろう」
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Đặt cánh tay lên chiếc khăn trải trên bàn làm việc trong xưởng, Lam Phù Thủy liền gồng cứng người khi thấy tôi cầm ống tiêm tiến lại gần.
+  > Cô là con nít chắc.
+  > "Không sao đâu nhé~, xong ngay bây giờ đây~. Nào, hơi nhói một tí thôi~, xong rồi đó~. Giữ chặt bông gòn một lúc nhé~."
+  > "!? X-Xong rồi à? Nhanh thế? Hình như còn chẳng thấy nhói chút nào."
+  > "Tôi khéo tay mà."
+  > "Đấy không phải là cái cớ vạn năng đâu nhé. Mà thôi, kệ đi."
+  > ..."Bùa hộ mệnh của tôi đâu?"
+  > "Hả? Tôi có làm đâu."
+  > "Tại sao?"
+  > "Sao trăng gì, cô ghét phụ kiện mà."
+  > ..."À, vậy đó là lý do anh chỉ tặng phụ kiện thử nghiệm cho Kei-chan à? Hóa ra là tưởng tôi ghét đồ phụ kiện à."
+  > "Không phải sao? Lạ nhỉ?"
+  > "Tôi hoàn toàn không nhớ mình từng nói thế...... A? ......... À thì, đúng là tôi chưa từng nói ghét phụ kiện bao giờ. Ừ. Nếu Oori làm bùa hộ mệnh cho tôi, tôi sẽ vui vẻ nhận lấy."
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Triệt tiêu thán từ / đuôi từ làm điệu sến súa:** Cắt bỏ hoàn toàn các đuôi từ làm điệu không cần thiết (*"đây mà"*, *"nha"*, *"mà lị"*, *"chứ lị"*); giúp lời thoại đanh gọn, tự nhiên như khẩu ngữ thực tế.
+  - **Thoát bẫy cường điệu hóa & thành ngữ sáo rỗng:** Không dùng các thành ngữ đao to búa lớn như *"đứng như trời trồng"*, thay bằng miêu tả gãy gọn *"đứng im bất động"*; không bôi vẽ cảm xúc (*"kích thích tột độ mạch hứng khởi"* -> *"kích thích vô cùng"*); dùng *"như muối bỏ bể"* chuẩn thành ngữ thuần Việt.
+  - **Chuẩn hóa thuật ngữ khoa học & y học:** Dịch `劇症` thành *"thể kịch phát"* (chuẩn thuật ngữ y khoa hơn "thể nặng"), `再凝固` thành *"tái đông đặc"* (chất lỏng nóng chảy hóa rắn), và `寄生先` thành *"vật chủ"*.
+
+
 
 
 

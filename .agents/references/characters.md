@@ -53,3 +53,4 @@
 | 大狼オキャク (Oorou Okyaku) | Okyaku / Đại Lang Okyaku | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, thợ săn Matagi sử dụng mật ngữ núi rừng; sứ giả được phái tới Tokyo hỗ trợ phục hưng sau đại dịch nấm. |
 | 大熊イタズ (Ooguma Itazu) | Itazu / Đại Hùng Itazu | Người đứng đầu Hiệp hội Thợ săn Tohoku, ông nội của Okyaku; một thợ săn già cứng cỏi và bảo thủ. |
 | 博田先生 (Hakuta-sensei) | Thầy Hakuta | Giáo viên hướng dẫn ma pháp phì nhiêu do Hội Đồng Phù Thủy Tokyo cử đến hỗ trợ Tohoku, người có uy tín lớn giúp cứu cả cộng đồng Tohoku thoát nạn đói. |
+| 火継の魔女 (Hitsugi no Majo) / 日森 | Hỏa Kế Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Chi Trượng để bảo hộ địa bàn. |

@@ -1,0 +1,135 @@
+[
+  {
+    "block_id": 1,
+    "vi_start_line": 3,
+    "vi_end_line": 11,
+    "jp_text": "32　火守乃杖 小一時間して変態放火活動を終え戻ってきた継火の魔女は、スッキリした穏やかな表情をしていた。\n\n青の魔女は台所にラップして置いておいたヨモギ団子をお土産に、自分が何をさせられたのか気付く事もなく帰ったらしい。かわいそう。伝えらんねぇよ真相なんて。\n\n継火の魔女に何をヤッたのか詳細を聞くのも憚られ、俺はこの件について触れない事にした。\n\nすごいね、生命の営み。\n\n「ふぅ……職人さん、封印装置はできそうですか？」",
+    "vi_text": "Khoảng gần một tiếng sau, Kế Hỏa Phù Thủy hoàn tất phi vụ phóng hỏa biến thái và quay trở lại với vẻ mặt khoan khoái, nhẹ nhõm.\n\nLam Phù Thủy thì cầm theo mớ bánh bao ngải cứu bọc màng thực phẩm tôi để sẵn dưới bếp làm quà mang về, xem chừng cô ấy rời đi mà chẳng hề hay biết mình vừa bị lôi vào trò gì. Tội nghiệp thật đấy. Nhưng ai mà dám hé răng nửa lời về sự thật cho cô ấy biết chứ.\n\nHỏi cặn kẽ xem rốt cuộc cô bé đã \"làm trò gì\" thì ngượng ngùng quá, nên tôi quyết định coi như chưa từng có chuyện gì xảy ra.\n\nĐúng là diệu kỳ, sự sinh sôi của giống loài.\n\n\"Phù... Anh thợ ơi, thiết bị phong ấn có làm được không ạ?\""
+  },
+  {
+    "block_id": 2,
+    "vi_start_line": 13,
+    "vi_end_line": 21,
+    "jp_text": "「あ、ああ。いくつかプロトタイプ作って実験してからになるから、そうだな。完成は三日後だと思ってくれ」\n\n「三日ですか。うーん、完成までこのお家に泊まらせてもらっていいですか？　まだ大丈夫だとは思いますけど、体調次第でまだ未完成でも封印を強行して欲しいです」\n\n「オッケー。ヤバくなったら言ってくれ」\n\n継火の魔女はペコリと頭を下げ、工房の炉の灰の中に潜り込み、焼け残った炭の欠片を食べ始めた。そういう生態なんだ？\n\n継火の魔女は変態な生態をしているが、無差別に放火をする奴では無いという事は分かるので、放置して作業を進める。",
+    "vi_text": "\"À, ừ. Tôi còn phải làm vài mẫu thử nghiệm rồi làm thí nghiệm đã. Chắc tầm... ba ngày nữa là xong đấy.\"\n\n\"Ba ngày ạ? Ừm, vậy cho em ở nhờ nhà anh cho đến khi làm xong được không? Em nghĩ hiện giờ mình vẫn ổn, nhưng tùy vào tình trạng cơ thể, nếu cần thì dù thiết bị chưa hoàn thiện em vẫn muốn anh tiến hành phong ấn luôn.\"\n\n\"Được rồi. Thấy bất ổn lúc nào thì cứ bảo tôi.\"\n\nKế Hỏa Phù Thủy khẽ cúi đầu, rồi chui tọt vào lớp tro trong lò nung của xưởng và bắt đầu nhai mấy mẩu than cháy dở. Hóa ra tập tính sinh hoạt của cô bé là như thế à?\n\nKế Hỏa Phù Thủy tuy có tập tính biến thái thật, nhưng tôi biết thừa cô bé không phải dạng người đi phóng hỏa bừa bãi, nên cứ kệ em ấy ở đó rồi tiếp tục công việc."
+  },
+  {
+    "block_id": 3,
+    "vi_start_line": 23,
+    "vi_end_line": 31,
+    "jp_text": "キュアノスの多層構造もそうだし、アレイスターの正十二面体フラクタルもそうだが、魔石加工では同じ構造の繰り返しが意味を持つ事が多い。俺は実験的に魔石を同じ形状に削り、複数タイプの連結構造を試作した。\n\n起動実験をするために継火を起こして魔力をチャージしてもらおうとすると、継火は炉の中で寝てしまっていた。\n\n人型を取っていた体の火の輪郭は崩れ、まるで静かに燃える熾火のようだ。スヤスヤ寝息が聞こえるから死んではいないのだろうが、一応声をかけて起こす。\n\n「継火、継火。大丈夫か？　生きてるよな？」\n\n「……ん……ううん……はっ！？　ご、ごめんなさい寝てました。何か御用ですか？」",
+    "vi_text": "Kết cấu đa tầng của Kyanos hay dạng fractal thập nhị diện đều của Aleister cũng vậy, trong quá trình gia công ma thạch, việc lặp đi lặp lại một cấu trúc tương đồng thường mang lại ý nghĩa rất lớn. Tôi thử nghiệm mài các mảnh ma thạch thành hình dạng giống hệt nhau rồi chế tạo thử vài kiểu kết cấu liên kết.\n\nĐể làm thí nghiệm kích hoạt, tôi định đánh thức Kế Hỏa dậy để nạp ma lực thì thấy cô bé đã ngủ thiếp đi trong lò từ lúc nào.\n\nĐường nét hình người bằng lửa của cơ thể em ấy đã tan biến, trông hệt như một hòn than hồng đang âm ỉ cháy. Nghe tiếng thở đều đều say giấc thì chắc là chưa chết đâu, nhưng tôi vẫn lên tiếng gọi dậy cho an tâm.\n\n\"Kế Hỏa, Kế Hỏa. Ổn không đấy? Vẫn còn sống chứ?\"\n\n\"...Ưm... ư... Hơ?! E-em xin lỗi, em ngủ quên mất. Anh cần em giúp gì ạ?\""
+  },
+  {
+    "block_id": 4,
+    "vi_start_line": 33,
+    "vi_end_line": 41,
+    "jp_text": "継火は目を覚ますと人型の輪郭を取り戻した。元気そうでホッとするが、俺が見た物について伝えておく。\n\n「いやなんか体の輪郭崩れてたから。大丈夫なのか？」\n\n「ああ。最近は寝るとこうなっちゃうんです。前はそんな事無かったんですけど、意識が遠のくほど体も崩れるみたいで」\n\n「やばくね……？」\n\n「そうなんです。やばいんです。だからもう気が気じゃなくて」",
+    "vi_text": "Vừa tỉnh dậy, Kế Hỏa đã lấy lại được đường nét hình người. Thấy cô bé có vẻ khỏe khoắn tôi cũng thở phào, nhưng vẫn kể lại những gì mình vừa nhìn thấy.\n\n\"Không, tại lúc nãy thấy cơ thể cô bị mất dạng nên tôi hỏi vậy thôi. Vẫn ổn chứ?\"\n\n\"Dạ. Dạo gần đây cứ hễ ngủ là em lại bị như thế đấy. Trước kia không bị đâu, nhưng giờ cứ mỗi lần ý thức mơ màng là cơ thể lại tan rã ra.\"\n\n\"Nghe có vẻ nguy hiểm đấy chứ...?\"\n\n\"Đúng vậy ạ. Nguy hiểm lắm luôn. Thế nên em mới lo ngay ngáy suốt mấy hôm nay.\""
+  },
+  {
+    "block_id": 5,
+    "vi_start_line": 43,
+    "vi_end_line": 51,
+    "jp_text": "こうして起きて話していると具合が悪そうには見えないが、本人の言う通りかなり寿命が差し迫っているようだ。\n\n早いとこ封印魔道具を作ってやった方が良さそうだな。\n\nそれから三日かけ、俺は継火に起動試験を手伝ってもらいながら封印魔道具の改良・試作を行った。\n\n結論としては、三色の同形魔石を連結させた二つの輪で封印対象をサンドイッチするのが一番高い効率と効果を得られた。輪の部品となるパーツは凸凹型または矢尻型が最良で、どちらも同程度の性能を発揮したが、デザインが好みなので矢尻型を採用。\n\nこの封印魔道具に囚われると、時間の流れが約1/40000になる。中での１日が外での110年だ。",
+    "vi_text": "Nhìn cô bé tỉnh táo nói chuyện thế này thì chẳng thấy có vẻ gì là bệnh tật ốm yếu, nhưng đúng như lời em ấy nói, tuổi thọ xem chừng đã chạm đến giới hạn rồi.\n\nTốt nhất là nên nhanh chóng hoàn thành đạo cụ ma pháp phong ấn cho cô bé thì hơn.\n\nRòng rã suốt ba ngày sau đó, tôi vừa nhờ Kế Hỏa hỗ trợ thử nghiệm kích hoạt, vừa tiến hành cải tiến và chế tác thử đạo cụ ma pháp phong ấn.\n\nKết quả cho thấy, việc dùng hai vòng ma thạch kết hợp từ ba màu ma thạch đồng dạng để kẹp lấy đối tượng phong ấn ở giữa mang lại hiệu suất và hiệu quả cao nhất. Các bộ phận cấu thành nên chiếc vòng thì dạng lồi lõm ăn khớp hoặc dạng đầu mũi tên là tối ưu nhất. Cả hai dạng đều cho hiệu năng tương đương, nhưng vì thích kiểu dáng đó nên tôi chọn dạng đầu mũi tên.\n\nMột khi bị nhốt vào bên trong đạo cụ ma pháp phong ấn này, dòng thời gian sẽ chậm đi khoảng 1/40.000 lần. Một ngày ở bên trong tương đương với 110 năm ở thế giới bên ngoài."
+  },
+  {
+    "block_id": 6,
+    "vi_start_line": 53,
+    "vi_end_line": 61,
+    "jp_text": "起動と封印維持には魔力が必要だが、３年おきに魔女クラスの量の魔力を注ぎ込めば問題なく稼働し続ける試算だ。\n\nプロトタイプの封印に継火の魔女が入った時に判明したのだが、どうやら封印中もものすごくゆ～っくりと考え事はできるし、外の景色も見えているらしい。\n\n長い年月を暗闇で過ごすのは嫌、せめて外の景色を見ていたい、との希望があった。もっともだ。\n\nいくら時間の流れが違うとはいえ、何十年も暗闇に閉じ込められて封印されるなんて頭おかしくなりそうだもんな。せめて景色ぐらいは楽しみながら封印されたってバチは当たらない。\n\n従って封印システムは長い年月に晒されても劣化しにくい水晶板で覆ったカンテラに組み込んだ。",
+    "vi_text": "Việc kích hoạt và duy trì phong ấn đòi hỏi ma lực, nhưng theo tính toán sơ bộ của tôi, cứ ba năm một lần nạp vào một lượng ma lực cỡ cấp bậc phù thủy là nó có thể tiếp tục vận hành trơn tru.\n\nKhi Kế Hỏa Phù Thủy chui vào bên trong mẫu thử nghiệm, chúng tôi mới phát hiện ra rằng trong lúc bị phong ấn, dường như người bên trong vẫn có thể suy nghĩ cực kỳ chậậm rãi, và vẫn nhìn thấy được khung cảnh bên ngoài.\n\nCô bé mong muốn không phải trải qua chuỗi năm tháng dài đằng đẵng trong bóng tối tăm, ít nhất cũng muốn được ngắm nhìn cảnh vật bên ngoài. Cũng đúng thôi.\n\nDù dòng thời gian có trôi chậm đến đâu đi nữa, việc bị nhốt kín trong bóng tối suốt mấy chục năm trời chắc cũng đủ khiến người ta phát điên mất. Ít nhất thì vừa thưởng ngoạn phong cảnh vừa trải qua phong ấn thì cũng đâu có tội tình gì.\n\nVì vậy, tôi đã tích hợp hệ thống phong ấn vào một chiếc đèn lồng bọc các phiến thạch anh khó bị hao mòn dù trải qua năm tháng đằng đẵng."
+  },
+  {
+    "block_id": 7,
+    "vi_start_line": 63,
+    "vi_end_line": 71,
+    "jp_text": "使用法は簡単で、カンテラの中に継火を入れ、封印を起動するだけでいい。\n\nあとはカンテラを杖にぶら下げ、誰かに持ち運んでもらえば、いつ終わるかも分からない長い封印生活の間、退屈せずに済む。\n\n封印カンテラと杖のデザインは継火の要望を取り入れて満足のいく物に仕上がった。\n\n挿絵(By みてみん)\n\n別にカンテラ単体でも用は足りる。杖にしたのは俺の趣味によるところが大きい。",
+    "vi_text": "Cách dùng rất đơn giản: chỉ cần cho Kế Hỏa vào trong chiếc đèn lồng rồi kích hoạt phong ấn là xong.\n\nSau đó, chỉ việc treo chiếc đèn lồng lên một cây trượng, nhờ ai đó mang theo bên mình, vậy là trong suốt chuỗi ngày phong ấn dài đằng đẵng chẳng biết bao giờ mới kết thúc, cô bé sẽ không phải chịu cảnh buồn chán.\n\nKiểu dáng của chiếc đèn lồng phong ấn và cây trượng được hoàn thiện rất ưng ý sau khi tiếp thu các nguyện vọng từ Kế Hỏa.\n\n[Hình minh họa]\n\nThực ra để nguyên chiếc đèn lồng độc lập cũng đã đủ dùng rồi. Việc biến nó thành một cây trượng phần lớn là do sở thích cá nhân của tôi."
+  },
+  {
+    "block_id": 8,
+    "vi_start_line": 73,
+    "vi_end_line": 81,
+    "jp_text": "俺、魔法杖職人ワンドメーカーだしな。アミュレット製作にも手を出してはいるが、やっぱ杖作ってる時が一番テンション上がる。これが俺の天職だ。\n\n大体完成し、あとは細かい装飾を入れるだけになる。\n\n俺はソワソワして出来上がりを待っている継火の魔女に聞いた。\n\n「杖の銘はどうする？　何かこういうのがいいってのあるか？」\n\n「なんでもいいですけど……他の杖の名前はどう決めたんですか？」",
+    "vi_text": "Dù sao tôi cũng là một thợ làm trượng phép cơ mà. Tuy dạo này cũng có lấn sân sang làm bùa hộ mệnh, nhưng quả nhiên chỉ khi chế tác trượng phép thì nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất. Đây chính là thiên chức của đời tôi.\n\nVề cơ bản mọi thứ đã hoàn tất, chỉ còn lại công đoạn khắc thêm vài họa tiết trang trí tỉ mỉ nữa thôi.\n\nTôi quay sang hỏi Kế Hỏa Phù Thủy, người đang bồn chồn đứng ngồi không yên chờ đợi thành phẩm:\n\n\"Tên khắc trên trượng thì tính sao đây? Cô có muốn đặt tên gì cụ thể không?\"\n\n\"Tên gì cũng được ạ... nhưng mà trước đây anh đặt tên cho mấy cây trượng khác thế nào vậy?\""
+  },
+  {
+    "block_id": 9,
+    "vi_start_line": 83,
+    "vi_end_line": 91,
+    "jp_text": "「俺のオクタメテオライトは魔石の名前そのまんま。青の魔女のキュアノスはギリシャ語で『青』って意味。大日向教授のアレイスターは二十世紀の魔術師の名前からとった。地獄の魔女のハリティは鬼子母神の事だな」\n\nネーミングに特に規則性は無い。\n\n新作特別性魔法杖に相応しいカッコイイ名前にしたいが、本人に何か希望があればそれでもいい。\n\n「なるほど。じゃあ、そうですね。銘は私の苗字でお願いできますか？　封印されてからはたぶん家族に持ち運んでもらう事になると思いますし」\n\n「オッケー。なんて苗字？」",
+    "vi_text": "\"Cây Oktameteorite của tôi thì lấy thẳng tên của viên ma thạch. Kyanos của Lam Phù Thủy trong tiếng Hy Lạp có nghĩa là 'màu lam'. Cây Aleister của Giáo sư Ohinata thì lấy theo tên một ma thuật sư thế kỷ hai mươi. Còn cây Hariti của Địa Ngục Phù Thủy là chỉ Quỷ Tử Mẫu Thần đấy.\"\n\nChuyện đặt tên vốn chẳng có quy tắc cố định nào cả.\n\nTuy tôi muốn đặt một cái tên thật ngầu cho xứng tầm với cây trượng phép đặc biệt mới ra lò này, nhưng nếu đương sự có nguyện vọng riêng thì chiều theo cũng chẳng sao.\n\n\"Ra là vậy. Thế thì... anh khắc họ của em lên được không ạ? Sau khi bị phong ấn, chắc em sẽ nhờ người nhà mang theo bên mình mà.\"\n\n\"Được thôi. Cô họ gì?\""
+  },
+  {
+    "block_id": 10,
+    "vi_start_line": 93,
+    "vi_end_line": 103,
+    "jp_text": "「日森ひもりです」\n\n「火守ひもりね。苗字ピッタリじゃん」\n\n「そうですか……？」\n\n俺は杖の柄に和風筆文字フォントで「火守乃杖」と刻んだ。カッケェ～！\n\n「灼熱縛鎖杖」とか「紅蓮封印杖」みたいな画数多い系もカッコイイけど、俺ぐらいの上級者になるとこのシンプルさに逆に「粋」を見出せる。「究極全能太陽神」より「天照」の方がカッコイイのと同じ原理だ。異論は認める。",
+    "vi_text": "\"Em họ Himori (Nhật Sâm) ạ.\"\n\n\"Himori (Hỏa Thủ) hả? Cái họ hợp với cô phết nhỉ.\"\n\n\"Thế ạ...?\"\n\nTôi dùng font chữ thư pháp phong cách Nhật khắc lên cán trượng bốn chữ \"Hỏa Thủ Chi Trượng\". Đỉnh chóp~!\n\nMấy cái tên nhiều nét chữ kiểu \"Xích Nhiệt Phược Tỏa Trượng\" hay \"Hồng Liên Phong Ấn Trượng\" nghe cũng ngầu đấy, nhưng với một dân chơi hệ thượng thừa cỡ tôi thì sự tối giản này lại toát lên vẻ \"tinh tế\" đích thực. Nó cũng giống như việc gọi \"Amaterasu\" nghe chất hơn hẳn cái danh xưng \"Thái Dương Thần Tối Cao Toàn Năng\" vậy. Ai muốn cãi thì cứ việc, tôi tiếp hết.\n\n\"Xong rồi đấy. Thấy thế nào?\""
+  },
+  {
+    "block_id": 11,
+    "vi_start_line": 105,
+    "vi_end_line": 113,
+    "jp_text": "「よしできた。これでどうだ」\n\n「え？　字が違っ……まあいいです。それで大丈夫です」\n\n何か言いかけた気もしたがOKが出たので良しとしよう。\n\nこれにてカンテラ型二重封印魔道具、火守乃杖の完成だ。\n\n散々機能試験は終えたので、作動に問題が無い事は分かっている。",
+    "vi_text": "\"Hả? Sai chữ rồ... mà thôi kệ. Thế cũng được ạ.\"\n\nHình như cô bé định nói gì đó nhưng thấy đã gật đầu đồng ý nên tôi cũng cho qua.\n\nVậy là đạo cụ ma pháp phong ấn kép dạng đèn lồng mang tên Hỏa Thủ Chi Trượng đã chính thức hoàn thành.\n\nĐã trải qua bao nhiêu lần thử nghiệm chức năng nên tôi biết thừa khả năng vận hành của nó không có vấn đề gì.\n\nKế Hỏa Phù Thủy nói rằng đã dặn dò hết những điều cần nói với những người thân thiết, cô bé không chút do dự nhảy tót vào chiếc đèn lồng đã được nạp đầy ma lực, rồi đứng bất động như thể bị khâu chặt vào không gian."
+  },
+  {
+    "block_id": 12,
+    "vi_start_line": 115,
+    "vi_end_line": 123,
+    "jp_text": "既に親しい人には言うべき事を言ってあるという継火の魔女は、魔力を注ぎ込んだカンテラに躊躇する事なくぴょいと飛び込み、空間に縫い留められたように静止した。\n\n「おーい、大丈夫か？」\n\nカンテラの前で手を振る。\n\nしかし反応はない。正常に時間流が遅れている証拠だ。\n\n俺は一つ頷き、カンテラの蓋を閉めた。",
+    "vi_text": "\"Này, ổn không đấy?\"\n\nTôi quơ quơ tay trước chiếc đèn lồng.\n\nNhưng chẳng có phản hồi nào. Đó là bằng chứng cho thấy dòng thời gian đã được làm chậm một cách bình thường.\n\nTôi khẽ gật đầu rồi đóng nắp đèn lồng lại.\n\nKhởi đầu của một cuộc phong ấn có thể kéo dài hơn một trăm năm sau này lại diễn ra chóng vánh đến ngỡ ngàng."
+  },
+  {
+    "block_id": 13,
+    "vi_start_line": 125,
+    "vi_end_line": 133,
+    "jp_text": "この先百年以上続くかも知れない封印の始まりとしてはなんとも呆気ないものだ。\n\nまあ憧れのお姉さんとえっちな事（本人の主観）できて思い残す事も無くなったみたいだし。俺目線では呆気ない封印に見えても、本人的には色々な思いや葛藤はあったのだろう。\n\n俺は目玉使い魔通信で青の魔女を呼びだし封印の完了を告げ、火守乃杖を引き渡して彼女の管理区にして家族の待つ地元である品川区へ持って行ってもらう。俺ができるのはここまでだ。\n\n俺が生きている内に老化対策技術が生まれるかどうかは甚だ疑わしい。つまり二度と会う事はないだろう。\n\nさらば、継火の魔女。",
+    "vi_text": "Mà thôi, cô bé đã được làm chuyện mờ ám (theo góc nhìn chủ quan của em ấy) với người chị gái mình thầm ngưỡng mộ nên chắc cũng chẳng còn gì hối tiếc nữa. Dưới góc nhìn của tôi thì màn phong ấn này diễn ra quá chóng vánh, nhưng với bản thân cô bé, có lẽ đã có biết bao suy tư và trăn trở giằng xé trong lòng.\n\nTôi dùng con mắt sử ma liên lạc để gọi Lam Phù Thủy tới, thông báo việc phong ấn đã hoàn tất, rồi giao lại Hỏa Thủ Chi Trượng để cô ấy mang về quận Shinagawa, nơi thuộc quyền quản lý của cô bé và cũng là quê nhà nơi gia đình đang ngóng đợi. Những gì tôi có thể làm chỉ đến đây mà thôi.\n\nLiệu công nghệ chống lão hóa có kịp ra đời khi tôi còn sống hay không là điều vô cùng khó nói. Nói cách khác, có lẽ chúng tôi sẽ chẳng bao giờ gặp lại nhau nữa.\n\nVĩnh biệt, Kế Hỏa Phù Thủy.\n\n* * *"
+  },
+  {
+    "block_id": 14,
+    "vi_start_line": 135,
+    "vi_end_line": 143,
+    "jp_text": "継火の魔女は、火守乃杖製作の謝礼として品川区に彼女がもつ私的工場の権利を全て譲ってくれた。金属資源で溢れ返る都市鉱山から集められた金属を溶解させ、今の時代に必要な形に成型する重要な工場のうちの一つだ。\n\n二基の溶解炉を中心に稼働中で、作業員や燃料確保を行う人員、運搬要員、事務員など全てを含めると４０人が働いている。\n\n俺は「0933」の名義でこの工場の全ての権利を手に入れた。\n\n俺の指示一つ、手紙一枚で、工場が丸々一つ俺のために動いてくれる。理由をいちいち聞かれる事もない。\n\n向こうから指示を仰がれる事もなく、普段は勝手に工場を動かしてくれる。ただ俺が何か頼めば黙ってそれを最優先でやってくれる。",
+    "vi_text": "Để trả ơn tôi đã chế tác Hỏa Thủ Chi Trượng, Kế Hỏa Phù Thủy đã nhượng lại toàn bộ quyền sở hữu một nhà máy tư nhân thuộc quyền quản lý của cô bé tại quận Shinagawa. Đó là một trong những nhà máy trọng yếu chuyên nấu chảy kim loại thu gom từ các mỏ khoáng đô thị ngập tràn phế liệu, rồi đúc thành những hình dạng cần thiết cho thời đại này.\n\nNhà máy đang vận hành với hai lò nấu kim loại làm trung tâm, nếu tính cả công nhân, nhân viên thu gom nhiên liệu, đội vận chuyển lẫn nhân viên văn phòng thì có tổng cộng 40 người đang làm việc tại đây.\n\nTôi đứng tên nhận toàn bộ quyền sở hữu nhà máy này dưới danh nghĩa \"0933\".\n\nChỉ cần một chỉ thị hay một bức thư của tôi, nguyên cả một nhà máy sẽ vận hành vì tôi. Họ cũng chẳng buồn gặng hỏi lý do làm gì.\n\nBên đó chẳng bao giờ xin chỉ thị từ tôi, ngày thường nhà máy cứ thế tự động vận hành. Nhưng hễ tôi có yêu cầu gì, họ sẽ âm thầm thực hiện điều đó với độ ưu tiên cao nhất."
+  },
+  {
+    "block_id": 15,
+    "vi_start_line": 145,
+    "vi_end_line": 153,
+    "jp_text": "実に都合の良い立場だ。都合の良い立場にしてくれるように継火と話したから当たり前だが。\n\n俺は自宅に炉を持っているし、高級オーダーメイド路線をとっているから、工場の生産力が必要になる状況はイメージできない。\n\nしかし人付き合いや人材管理の必要がない、一方的に使える工場はあって損するものでもない。継火の魔女が俺に報酬として渡せる物の中で一番使えそうなのが工場だったので、俺はありがたく受け取った。\n\n継火の魔女を送り出してから、俺に工場の権利証明書が届いたのは二週間が経ってからの事だった。\n\n弁護士の生き残りか何か、そういう権利関係に詳しい人が関わったと思われる本格的な権利書には、継火の魔女の妹からの手紙が同封されていた。",
+    "vi_text": "Quả thực là một vị thế tiện lợi vô cùng. Mà cũng phải thôi, bởi chính tôi đã thương lượng với Kế Hỏa để có được vị thế tiện lợi này mà.\n\nTôi vốn có sẵn lò nung ở nhà, lại đi theo con đường chế tác thủ công cao cấp theo đơn đặt hàng riêng, nên bản thân cũng chẳng hình dung nổi hoàn cảnh nào sẽ cần đến năng lực sản xuất của một nhà máy.\n\nTuy nhiên, một nhà máy có thể tùy ý sử dụng một chiều mà không cần bận tâm chuyện giao thiệp hay quản lý nhân sự thì có cũng chẳng thiệt đi đâu. Trong số những thứ Kế Hỏa Phù Thủy có thể trao cho tôi làm thù lao, nhà máy là thứ hữu dụng nhất, nên tôi đã vui vẻ nhận lấy.\n\nHai tuần sau ngày tiễn Kế Hỏa Phù Thủy lên đường, tôi mới nhận được giấy chứng nhận quyền sở hữu nhà máy.\n\nTrong bộ hồ sơ pháp lý chuẩn chỉnh dường như có sự tham gia của một luật sư sống sót sau thảm họa hay một người am hiểu sâu sắc về quyền sở hữu như vậy, có đính kèm một bức thư của em gái Kế Hỏa Phù Thủy."
+  },
+  {
+    "block_id": 16,
+    "vi_start_line": 155,
+    "vi_end_line": 163,
+    "jp_text": "継火の魔女の妹は「火継の魔女」として姉の仕事をそのまま受け継いだのだそうだ。\n\n魔女の役割を人間が代替できるのか？　と疑問に思ったが、手紙を読んでいる内に疑問は氷解した。\n\n手紙の内容は姉を助けてくれた事への厚い謝辞から始まり、後半の内容は火守乃杖が発揮した思わぬ効果についての貴重なユーザー使用データだった。\n\nまず、火守乃杖は封印装置としてだけでなく、普通の杖としても機能したそうだ。\n\n魔法増幅率は３倍程度。魔力逆流防止機構も仕込んであるから、高等魔法使用時のフィードバックダメージも軽減できる。",
+    "vi_text": "Nghe đâu em gái của Kế Hỏa Phù Thủy đã kế thừa trọn vẹn công việc của chị gái với danh xưng \"Hỏa Kế Phù Thủy\".\n\nCon người bình thường mà cũng thay thế được vai trò của một phù thủy sao? Dù thoáng chút băn khoăn, nhưng thắc mắc trong tôi nhanh chóng tan biến khi đọc tiếp bức thư.\n\nNội dung bức thư mở đầu bằng những lời cảm tạ sâu sắc vì tôi đã cứu giúp chị gái cô ấy, còn nửa sau lại là những dữ liệu sử dụng thực tế vô cùng quý giá về hiệu quả ngoài mong đợi mà Hỏa Thủ Chi Trượng mang lại.\n\nTrước hết, Hỏa Thủ Chi Trượng không chỉ đóng vai trò là một thiết bị phong ấn, mà nó còn vận hành như một cây trượng phép thông thường.\n\nHệ số khuếch đại ma pháp đạt khoảng ba lần. Nhờ được tích hợp cơ chế ngăn dòng ma lực chảy ngược, nó còn có thể giảm thiểu sát thương phản ngược khi thi triển ma pháp cao cấp."
+  },
+  {
+    "block_id": 17,
+    "vi_start_line": 165,
+    "vi_end_line": 173,
+    "jp_text": "まあそれは俺も試したから分かっている。\n\n予想外だったのは火魔法にバフがかかった事だ。\n\n火守乃杖を継火の魔女の妹が持つと、火をコントロールする事ができた。\n\n火魔法を広範囲化したり、追加魔力消費無しで火力を強化したり、特定の物だけ燃やしたり、継火の魔女が持っていた能力を妹は使う事ができたのだ。\n\nこれは血縁が関係しているらしく、継火の魔女の父と母と妹は火魔法バフの恩恵を受けられたが、血縁関係のない継火の魔女の友人や他の魔女が使っても特に恩恵は無かった。",
+    "vi_text": "Mà chuyện đó thì chính tôi cũng đã thử nghiệm qua nên biết rõ rồi.\n\nĐiều nằm ngoài dự tính chính là hỏa ma pháp lại nhận thêm hiệu ứng cường hóa.\n\nHễ em gái của Kế Hỏa Phù Thủy cầm lấy Hỏa Thủ Chi Trượng là cô ấy có thể điều khiển được ngọn lửa.\n\nTừ việc mở rộng phạm vi ảnh hưởng của hỏa ma pháp, gia tăng hỏa lực mà không tốn thêm ma lực, cho đến việc chỉ thiêu đốt những mục tiêu nhất định, cô em gái đều có thể thi triển trơn tru những năng lực mà Kế Hỏa Phù Thủy từng sở hữu.\n\nDường như điều này có liên quan đến quan hệ huyết thống. Cha, mẹ và em gái của Kế Hỏa Phù Thủy đều được hưởng lợi ích từ hiệu ứng cường hóa hỏa ma pháp này, trong khi bạn bè hay những phù thủy khác không có quan hệ ruột thịt thì chẳng nhận được chút tác dụng nào."
+  },
+  {
+    "block_id": 18,
+    "vi_start_line": 175,
+    "vi_end_line": 183,
+    "jp_text": "継火の魔女の妹は人類最高峰クラスの魔力を持っていた。大日向教授の二倍、俺の四倍ぐらいある。その魔力量ですら最も弱い魔女の1/20以下ではあるが、人間としては破格だ。\n\n継火の魔女の妹は、火守乃杖が発揮した想定外の恩恵と、人間にしては潤沢な魔力。そして姉が築いた周辺地域を治める魔女との人脈の助けを得て、姉を継ぐ「火継の魔女」として品川区の守護者になったそうだ。\n\n手紙の末尾には再度深い感謝の言葉が綴られていた。\n\n手紙を読み、俺も流石に感謝の言葉の一つも返したくなった（返さない）。\n\n非常に面白いデータだった。封印に不具合が出る事ばかり心配していたが、まさかプラス効果がつくとは。いったいどういう原理でそうなったのか大変興味が湧いた。",
+    "vi_text": "Em gái của Kế Hỏa Phù Thủy sở hữu lượng ma lực thuộc hàng đỉnh cao của nhân loại. Nó gấp đôi Giáo sư Ohinata và gấp khoảng bốn lần tôi. Dù lượng ma lực ấy chưa bằng một phần hai mươi của một phù thủy yếu nhất, nhưng đối với một con người bình thường thì chừng đó đã là một con số phi thường rồi.\n\nNhờ hiệu ứng ngoài dự tính của Hỏa Thủ Chi Trượng cùng lượng ma lực dồi dào so với người thường, cộng thêm sự hỗ trợ từ mạng lưới quan hệ với các phù thủy cai quản vùng lân cận do chị gái gầy dựng nên, em gái của cô bé đã kế vị chị mình với tư cách \"Hỏa Kế Phù Thủy\", trở thành người bảo hộ của quận Shinagawa.\n\nỞ cuối bức thư, cô ấy lại một lần nữa bày tỏ lòng biết ơn sâu sắc.\n\nĐọc xong bức thư, đến cả tôi cũng muốn gửi lại vài lời cảm ơn (nhưng tất nhiên là không gửi rồi).\n\nQuả là một tập dữ liệu thú vị. Trước giờ tôi chỉ nơm nớp lo chuyện phong ấn phát sinh trục trặc, không ngờ lại nảy sinh thêm cả hiệu ứng tích cực thế này. Rốt cuộc nguyên lý vận hành đằng sau là gì mà lại ra được kết quả như vậy khiến tôi vô cùng tò mò."
+  },
+  {
+    "block_id": 19,
+    "vi_start_line": 185,
+    "vi_end_line": 195,
+    "jp_text": "惜しむらくは再現性に欠ける事か。体が火になっている魔女は他にいないし、魔石クズの在庫が残り少ないからもう一個同じ杖を作るのも難しい。更に血縁まで関係してくる恩恵となればもうお手上げだ。\n\n面白いデータではある。原理を解明すれば魔法杖の新たな境地が開けそうだ。しかし掘り下げ難易度は高い。\n\n第二の火妖精が見つかるか、火継の魔女が火守乃杖を使い続け年月をかけたデータが溜まるかしないと、この火魔法バフ現象について深掘りするのは無理だろう。\n\n持ち運びできる封牢が特別な杖としての効果を発揮してくれたのは製作者として嬉しい。\n\n火継の魔女にはぜひこれから火守乃杖を使ってドンドコ活躍していってもらいたい。\n\n俺の杖を持つ魔女が活躍するほど、俺の杖の名声も上がる。最高だな！",
+    "vi_text": "Điểm đáng tiếc duy nhất là nó khó có khả năng tái lập. Đâu có phù thủy nào khác biến cơ thể thành ngọn lửa như cô bé nữa, mà số lượng vụn ma thạch trong kho của tôi cũng sắp cạn nên muốn làm thêm một cây trượng y hệt cũng khó. Đã vậy hiệu ứng mang lại còn dính dáng đến cả quan hệ huyết thống thì đúng là chịu chết.\n\nDữ liệu thì thú vị thật đấy. Nếu giải mã được nguyên lý này, rất có thể sẽ mở ra một chân trời mới cho nghề làm trượng phép. Nhưng độ khó để đào sâu nghiên cứu thì lại quá cao.\n\nTrừ khi tìm thấy một tiểu tiên lửa thứ hai, hoặc Hỏa Kế Phù Thủy tiếp tục sử dụng Hỏa Thủ Chi Trượng suốt nhiều năm để tích lũy dữ liệu, chứ không thì muốn tìm hiểu tường tận về hiện tượng cường hóa hỏa ma pháp này là chuyện bất khả thi.\n\nChiếc lồng giam phong ấn có thể mang theo bên người lại phát huy được công năng như một cây trượng đặc biệt là điều khiến một người thợ chế tác như tôi cảm thấy vô cùng mãn nguyện.\n\nRất mong Hỏa Kế Phù Thủy từ nay về sau sẽ dùng Hỏa Thủ Chi Trượng để thỏa sức tung hoành lập công.\n\nPhù thủy cầm trượng của tôi càng lập được nhiều chiến công, danh tiếng về những cây trượng của tôi sẽ càng vang xa. Tuyệt cú mèo luôn!"
+  }
+]

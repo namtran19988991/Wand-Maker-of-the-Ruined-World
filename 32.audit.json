@@ -1,0 +1,64 @@
+{
+  "agent": "novel-editor",
+  "chapter": 32,
+  "summary": "Bản dịch chương 32 nhìn chung bám sát cốt truyện và thuật ngữ kỹ thuật, song vẫn còn vướng một số hạt sạn văn phong AI như bôi vẽ cảm xúc sến sẩm, câu ghép lê thê và đối thoại thiếu chất khẩu ngữ tếu táo của Kenji. Các đề xuất dưới đây tập trung trả lại sự gãy gọn mộc mạc, làm sống động lời thoại đời thường và sửa lỗi gõ máy cơ học.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 39,
+      "current_text": "\"Nghe có vẻ nguy hiểm đấy chứ...?\"\n\n\"Đúng vậy ạ. Nguy hiểm lắm luôn. Thế nên em mới lo ngay ngáy suốt mấy hôm nay.\"",
+      "proposed_text": "\"Nghe căng vậy...?\"\n\n\"Đúng thế đấy ạ. Nguy hiểm lắm luôn ấy, nên em mới lo ngay ngáy suốt mấy hôm nay.\"",
+      "reason": "Kenji dùng khẩu ngữ đời thường ngắn gọn 'やばくね', dịch thành 'Nghe có vẻ nguy hiểm đấy chứ...?' nghe quá sách vở, trang trọng như văn bản y tế. Lời đối đáp của Kế Hỏa cũng cần tăng tính khẩu ngữ tự nhiên.",
+      "reference": "anti-ai-guide.md - Bảng chuyển đổi văn dịch máy"
+    },
+    {
+      "id": 2,
+      "line_approx": 55,
+      "current_text": "Khi Kế Hỏa Phù Thủy chui vào bên trong mẫu thử nghiệm, chúng tôi mới phát hiện ra rằng trong lúc bị phong ấn, dường như người bên trong vẫn có thể suy nghĩ cực kỳ chậậm rãi, và vẫn nhìn thấy được khung cảnh bên ngoài.",
+      "proposed_text": "Khi Kế Hỏa Phù Thủy chui thử vào mẫu thí nghiệm, chúng tôi mới vỡ lẽ ra rằng người bên trong dù bị phong ấn nhưng vẫn có thể suy nghĩ chầm chà chầm chậm, và vẫn nhìn thấy được cảnh vật bên ngoài.",
+      "reason": "Dính lỗi gõ đúp âm Telex thô thiển ('chậậm rãi') và cấu trúc câu dịch máy lê thê. Thay bằng từ láy thuần Việt gợi hình 'chầm chà chầm chậm' để lột tả đúng từ tượng thanh kéo dài 'ゆ～っくり' trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 73,
+      "current_text": "Dù sao tôi cũng là một thợ làm trượng phép cơ mà. Tuy dạo này cũng có lấn sân sang làm bùa hộ mệnh, nhưng quả nhiên chỉ khi chế tác trượng phép thì nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất. Đây chính là thiên chức của đời tôi.",
+      "proposed_text": "Dù sao tôi cũng là thợ làm trượng phép cơ mà. Tuy dạo này cũng có lấn sân sang làm bùa hộ mệnh, nhưng quả nhiên chỉ khi chế tác trượng phép thì tôi mới thấy hào hứng nhất. Đây chính là thiên chức của đời tôi.",
+      "reason": "AI tự ý bôi vẽ thêm cụm từ hoa mỹ sến sẩm 'nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất' cho một cụm khẩu ngữ đơn giản '一番テンション上がる', làm sai lệch chất giọng mộc mạc, tếu táo của Kenji.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
+    },
+    {
+      "id": 4,
+      "line_approx": 119,
+      "current_text": "Nhưng chẳng có phản hồi nào. Đó là bằng chứng cho thấy dòng thời gian đã được làm chậm một cách bình thường.",
+      "proposed_text": "Nhưng chẳng có chút phản hồi nào. Chứng tỏ dòng thời gian đã chậm lại đúng như mong đợi.",
+      "reason": "Cụm 'dòng thời gian đã được làm chậm một cách bình thường' là lối dịch word-by-word đơ cứng, thụ động ngoại lai của cấu trúc tiếng Nhật '正常に時間流が遅れている証拠だ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 125,
+      "current_text": "Mà thôi, cô bé đã được làm chuyện mờ ám (theo góc nhìn chủ quan của em ấy) với người chị gái mình thầm ngưỡng mộ nên chắc cũng chẳng còn gì hối tiếc nữa. Dưới góc nhìn của tôi thì màn phong ấn này diễn ra quá chóng vánh, nhưng với bản thân cô bé, có lẽ đã có biết bao suy tư và trăn trở giằng xé trong lòng.",
+      "proposed_text": "Mà thôi, cô bé đã được làm trò đen tối (theo góc nhìn chủ quan của em ấy) với người chị gái mình thầm ngưỡng mộ nên chắc cũng chẳng còn gì hối tiếc nữa. Dưới mắt tôi thì màn phong ấn này diễn ra quá chóng vánh, nhưng với bản thân cô bé, hẳn là cũng chất chứa biết bao trăn trở ngổn ngang.",
+      "reason": "Bôi vẽ cải lương với cụm từ phóng đại 'biết bao suy tư và trăn trở giằng xé trong lòng' ('色々な思いや葛藤'). Đồng thời lặp từ ngữ dịch máy ('theo góc nhìn...' rồi lại 'Dưới góc nhìn...').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
+    },
+    {
+      "id": 6,
+      "line_approx": 153,
+      "current_text": "Trong bộ hồ sơ pháp lý chuẩn chỉnh dường như có sự tham gia của một luật sư sống sót sau thảm họa hay một người am hiểu sâu sắc về quyền sở hữu như vậy, có đính kèm một bức thư của em gái Kế Hỏa Phù Thủy.",
+      "proposed_text": "Đi kèm bộ giấy tờ sở hữu được soạn thảo bài bản — chắc hẳn có sự nhúng tay của một luật sư còn sống sót hay ai đó cực kỳ sành sỏi luật pháp — là một bức thư từ em gái Kế Hỏa Phù Thủy.",
+      "reason": "Câu ghép lê thê bằng phẳng, nhồi nhét quá nhiều mệnh đề phụ chèn ngang khiến câu văn nặng nề, khó thở. Cần tách nhịp bằng dấu gạch ngang phụ chú thuần Việt.",
+      "reference": "Trụ cột 4: Văn phong thuần Việt & Điều tiết nhạc tính"
+    },
+    {
+      "id": 7,
+      "line_approx": 195,
+      "current_text": "Phù thủy cầm trượng của tôi càng lập được nhiều chiến công, danh tiếng về những cây trượng của tôi sẽ càng vang xa. Tuyệt cú mèo luôn!",
+      "proposed_text": "Phù thủy cầm trượng của tôi càng lập nhiều chiến công, danh tiếng về những cây trượng của tôi sẽ càng vang xa. Thế thì còn gì bằng!",
+      "reason": "Thán từ 'Tuyệt cú mèo luôn!' mang phong vị cũ kỹ, cải lương của những thập niên trước, hoàn toàn lệch tông với khẩu ngữ thanh niên hiện đại của Kenji khi thốt lên '最高だな！'.",
+      "reference": "anti-ai-guide.md - Thán từ khẩu ngữ đời thường"
+    }
+  ]
+}
+

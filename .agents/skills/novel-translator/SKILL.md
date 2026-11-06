@@ -56,20 +56,41 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ---
 
-## PHA 4: Xuất File Thô & Chạy Negative Linter Script Cơ Học (Deterministic Verification)
+## PHA 4: Kiểm Định 2 Tầng (Linter Cơ Học & Subagent Style Auditor)
 
 > [!IMPORTANT]
-> Agent **BẮT BUỘC** phải chạy script kiểm tra tự động trước khi xác nhận hoàn thành tác vụ.
+> Bản dịch bắt buộc phải vượt qua cả 2 tầng kiểm định: **Tầng 1 (Sạch từ cấm cơ học)** và **Tầng 2 (Nâng tầm văn phong bằng Subagent Editor)** trước khi hoàn tất.
 
-1. **Ghi file thô:** Dùng công cụ `write_file` lưu file `[số].md` tại thư mục gốc workspace.
-2. **Chạy Negative Linter Script cơ học:**
-   - Gọi công cụ `run_command` chạy lệnh:
+### Bước 4.1: Kiểm Định Tầng 1 - Negative Linter Script Cơ Học
+1. **Ghi file thô:** Dùng công cụ `write_file` lưu bản dịch vào file `[số].md`.
+2. **Chạy Linter Script:**
+   - Gọi công cụ `run_command` chạy:
      ```bash
      python .agents/skills/novel-translator/scripts/linter.py [số].md
      ```
-   - Script sẽ quét Regex toàn bộ file với Bảng 1 & 2 của `anti-ai-guide.md`, bắt các ký tự tiếng Nhật sót lại và lỗi định dạng.
-   - **Xử lý vi phạm:** Nếu script báo lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
-3. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí.
+   - Nếu phát hiện lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
+
+### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Style Auditor)
+1. **Phân đoạn song ngữ & Triệu hồi Subagent:**
+   - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ:
+     ```bash
+     python .agents/skills/novel-translator/scripts/aligner.py <file_jp.txt> <file_vi.md>
+     ```
+   - Script tạo ra file `<file_vi>.aligned.json` tuân theo chuẩn mẫu tại `.agents/skills/novel-translator/resources/aligned-blocks-template.json`.
+   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn file `.aligned.json`.
+   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) chỉ việc đọc file và đối chiếu với `anti-ai-guide.md`, `human-samples.md` để trích xuất **Top 3 - 7 phân đoạn đắt giá nhất cần nâng tầm văn phong** dưới dạng JSON.
+2. **Trình bày Báo Cáo Đề Xuất cho Người Dùng:**
+   - Main Agent hiển thị bảng đề xuất trực quan kèm các ô checkbox lựa chọn:
+     * Cột 1: STT & Vị trí dòng (`line_approx`).
+     * Cột 2: Văn bản hiện tại (`current_text`).
+     * Cột 3: Đề xuất nâng tầm (`proposed_text`).
+     * Cột 4: Lý do cải thiện cụ thể (`reason`).
+     * Cột 5: Tham chiếu (`reference`: tên mục trong `human-samples.md`/`anti-ai-guide.md`, hoặc chỉ mục cụ thể trong 4 Trụ Cột Văn Phong).
+   - Người dùng có thể đánh dấu duyệt theo từng mục (checkbox), chọn `[Áp dụng tất cả]`, hoặc `[Giữ nguyên]`.
+3. **Thực thi chỉnh sửa theo ý người dùng:**
+   - Sau khi người dùng xác nhận lựa chọn, Main Agent dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
+   - Chạy lại `python .agents/skills/novel-translator/scripts/linter.py [số].md` để bảo đảm sau khi biên tập văn bản vẫn đạt 0 lỗi.
+4. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí.
 
 ---
 

@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Bilingual Scene Aligner - Novel Translator
+Chia văn bản gốc tiếng Nhật và bản dịch tiếng Việt thành các Scene Blocks tương ứng,
+giúp Subagent Editor dễ dàng đối chiếu, phân tích ngữ cảnh và đề xuất sửa đổi chính xác theo số dòng.
+"""
+
+import sys
+import json
+import re
+from pathlib import Path
+
+
+def clean_paragraphs(text: str):
+    """Tách văn bản thành danh sách các đoạn không rỗng kèm số dòng ước tính."""
+    raw_lines = text.splitlines()
+    paragraphs = []
+    current_lines = []
+    start_line = 1
+
+    for idx, line in enumerate(raw_lines, start=1):
+        stripped = line.strip()
+        if stripped:
+            if not current_lines:
+                start_line = idx
+            current_lines.append(stripped)
+        else:
+            if current_lines:
+                paragraphs.append({
+                    "start_line": start_line,
+                    "end_line": idx - 1,
+                    "text": " ".join(current_lines)
+                })
+                current_lines = []
+
+    if current_lines:
+        paragraphs.append({
+            "start_line": start_line,
+            "end_line": len(raw_lines),
+            "text": " ".join(current_lines)
+        })
+
+    return paragraphs
+
+
+def align_blocks(jp_text: str, vi_text: str, max_blocks: int = 10):
+    """
+    Nhóm các đoạn văn thành các Scene Blocks tương ứng.
+    Tự động chia thành các block logic theo tỷ lệ số đoạn hoặc dấu ngắt cảnh * * *.
+    Tuân thủ đúng hợp đồng mẫu tại aligned-blocks-template.json.
+    """
+    jp_paras = clean_paragraphs(jp_text)
+    vi_paras = clean_paragraphs(vi_text)
+
+    # Loại bỏ dòng tiêu đề '# Chương ...' ở bản dịch tiếng Việt nếu có
+    if vi_paras and vi_paras[0]["text"].startswith("# Chương"):
+        vi_paras = vi_paras[1:]
+
+    n_jp = len(jp_paras)
+    n_vi = len(vi_paras)
+
+    if n_jp == 0 or n_vi == 0:
+        return []
+
+    num_blocks = min(max_blocks, max(3, n_vi // 4))
+
+    aligned_blocks = []
+    for i in range(num_blocks):
+        jp_start_idx = int(i * n_jp / num_blocks)
+        jp_end_idx = int((i + 1) * n_jp / num_blocks)
+
+        vi_start_idx = int(i * n_vi / num_blocks)
+        vi_end_idx = int((i + 1) * n_vi / num_blocks)
+
+        jp_chunk_paras = jp_paras[jp_start_idx:jp_end_idx]
+        vi_chunk_paras = vi_paras[vi_start_idx:vi_end_idx]
+
+        if not jp_chunk_paras or not vi_chunk_paras:
+            continue
+
+        jp_chunk_text = "\n\n".join([p["text"] for p in jp_chunk_paras])
+        vi_chunk_text = "\n\n".join([p["text"] for p in vi_chunk_paras])
+        vi_start_line = vi_chunk_paras[0]["start_line"]
+        vi_end_line = vi_chunk_paras[-1]["end_line"]
+
+        aligned_blocks.append({
+            "block_id": i + 1,
+            "vi_start_line": vi_start_line,
+            "vi_end_line": vi_end_line,
+            "jp_text": jp_chunk_text,
+            "vi_text": vi_chunk_text
+        })
+
+    return aligned_blocks
+
+
+def main():
+    if len(sys.argv) < 3:
+        print("Sử dụng: python aligner.py <file_jp.txt> <file_vi.md> [output.json]")
+        sys.exit(1)
+
+    jp_file = Path(sys.argv[1]).resolve()
+    vi_file = Path(sys.argv[2]).resolve()
+
+    if not jp_file.exists():
+        print(f"[ERROR] Không tìm thấy file tiếng Nhật: {jp_file}")
+        sys.exit(1)
+    if not vi_file.exists():
+        print(f"[ERROR] Không tìm thấy file tiếng Việt: {vi_file}")
+        sys.exit(1)
+
+    jp_content = jp_file.read_text(encoding="utf-8")
+    vi_content = vi_file.read_text(encoding="utf-8")
+
+    blocks = align_blocks(jp_content, vi_content)
+
+    output_path = Path(sys.argv[3]).resolve() if len(sys.argv) >= 4 else vi_file.with_suffix(".aligned.json")
+    output_path.write_text(json.dumps(blocks, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(f"✅ Đã phân chia thành công {len(blocks)} Scene Blocks song ngữ!")
+    print(f"👉 File kết quả: {output_path}")
+
+
+if __name__ == "__main__":
+    main()
+

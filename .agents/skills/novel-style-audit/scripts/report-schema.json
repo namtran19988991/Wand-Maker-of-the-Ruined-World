@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NovelEditorAuditReport",
+  "type": "object",
+  "required": ["agent", "chapter", "summary", "proposals"],
+  "properties": {
+    "agent": {
+      "type": "string",
+      "enum": ["novel-editor"]
+    },
+    "chapter": {
+      "type": "integer"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Nhận xét tổng quan ngắn gọn về văn phong chương"
+    },
+    "proposals": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["id", "line_approx", "current_text", "proposed_text", "reason", "reference"],
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "line_approx": {
+            "type": "integer",
+            "description": "Vị trí số dòng tương đối trong file .md"
+          },
+          "current_text": {
+            "type": "string",
+            "description": "Đoạn văn bản tiếng Việt hiện tại của Main Agent"
+          },
+          "proposed_text": {
+            "type": "string",
+            "description": "Đoạn văn bản sau khi được Biên tập viên nâng tầm"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Lý do cải thiện cụ thể"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Đầu mục tham chiếu trong mẫu human-samples hoặc anti-ai-guide. Nếu thuộc 4 Trụ Cột Văn Phong thì ghi chỉ mục cụ thể (Ví dụ: 'Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng', 'Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm', 'Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang', 'Trụ cột 4: Văn phong thuần Việt & Điều tiết nhạc tính')."
+          }
+        }
+      }
+    }
+  }
+}
+

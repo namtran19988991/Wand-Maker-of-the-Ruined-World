@@ -56,29 +56,32 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ---
 
-## PHA 4: Kiểm Định Chất Lượng Bằng QA Checklist & Bộ Lọc Cưỡng Chế (Mandatory QA & Negative Linter)
+## PHA 4: Xuất File Thô & Chạy Negative Linter Script Cơ Học (Deterministic Verification)
 
 > [!IMPORTANT]
-> Agent **BẮT BUỘC** phải gọi lệnh `read_file` đọc nội dung checklist kiểm định trước khi lưu file.
+> Agent **BẮT BUỘC** phải chạy script kiểm tra tự động trước khi xác nhận hoàn thành tác vụ.
 
-1. **Nạp Checklist:** Dùng công cụ `read_file` đọc:
-   👉 `.agents/skills/novel-translator/checklist.md`
-2. **Bộ lọc quét âm tính cưỡng chế (Negative Linter Pass):**
-   - Quét toàn bộ bản thảo đối chiếu trực tiếp với **toàn bộ danh mục tại Bảng 1 & Bảng 2 trong `anti-ai-guide.md`** (từ ngữ kiếm hiệp/cổ trang, công thức dịch máy sáo rỗng, tính từ/trạng từ cường điệu hóa hoặc sến súa, khẩu ngữ giả tạo của AI).
-   - Tuyệt đối không bỏ sót hay ỷ lại vào danh sách rút gọn; thay thế triệt để 100% bằng cách diễn đạt đời thường nếu phát hiện vi phạm.
-3. **Đối chiếu QA Checklist:** Nghiêm túc rà soát bản dịch qua 7 tiêu chí trong checklist. Chỉ chuyển sang Pha 5 khi toàn bộ các mục đạt chuẩn.
+1. **Ghi file thô:** Dùng công cụ `write_file` lưu file `[số].md` tại thư mục gốc workspace.
+2. **Chạy Negative Linter Script cơ học:**
+   - Gọi công cụ `run_command` chạy lệnh:
+     ```bash
+     python .agents/skills/novel-translator/scripts/linter.py [số].md
+     ```
+   - Script sẽ quét Regex toàn bộ file với Bảng 1 & 2 của `anti-ai-guide.md`, bắt các ký tự tiếng Nhật sót lại và lỗi định dạng.
+   - **Xử lý vi phạm:** Nếu script báo lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
+3. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí.
 
 ---
 
-## PHA 5: Xuất Bản & Tự Động Cập Nhật (Export & Dynamic Auto-Record)
+## PHA 5: Báo Cáo Hoàn Tất & Tự Động Cập Nhật (Export & Dynamic Auto-Record)
 
-1. **Xuất bản & Báo cáo kết quả:**
-   - Tiến hành ghi file `[số].md` và phản hồi khung chat (câu xác nhận hoàn tất + tóm tắt công việc theo các đầu mục checklist) đúng theo quy chuẩn tại:
-     👉 `.agents/rules/01-translation-core.md` (Mục 3)
+1. **Báo cáo kết quả:**
+   - Phản hồi khung chat gồm câu xác nhận chuẩn quy định tại `.agents/rules/01-translation-core.md` (Mục 3), đính kèm bằng chứng output từ Linter (0 lỗi) và tóm tắt công việc đã thực hiện.
 2. **Tự động cập nhật dữ liệu mới (Dynamic Auto-Record):**
    - Nếu chương có nhân vật mới phát sinh → Bổ sung vào:
      👉 `.agents/references/characters.md`
    - Nếu có xưng hô tương tác mới → Bổ sung vào:
      👉 `.agents/references/relationships.md`
+     *(LƯU Ý BẮT BUỘC: Tuyệt đối không dùng dấu gạch chéo `/` ở cột đại từ đối thoại. Chỉ chọn 1 cách xưng hô cố định duy nhất; các biến thể độc thoại/dẫn chuyện đưa vào cột Ghi chú).*
    - Nếu có thuật ngữ ma pháp/địa danh/tổ chức mới → Bổ sung vào:
      👉 `.agents/references/glossary.md`

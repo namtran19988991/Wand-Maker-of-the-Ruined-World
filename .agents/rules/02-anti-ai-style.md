@@ -60,12 +60,13 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
      - Chỉ ra cụ thể 3-5 "điểm nóng" hoặc "bẫy dịch máy" dễ mắc phải trong chương hiện tại (đối chiếu Bảng 1 & Bảng 2 của `anti-ai-guide.md`).
      - Chọn ít nhất 1-2 đoạn trích từ `human-samples.md` làm "mỏ neo nhịp điệu" (Anchor) để lấy cảm hứng về cách ngắt nhịp và chọn từ đời thường.
 2. **Bộ lọc quét âm tính cưỡng chế (Negative Linter Pass):**
-   - Sau khi hoàn thành bản dịch thô và trước khi xuất file, AI **bắt buộc** rà soát toàn văn để đối chiếu trực tiếp với **toàn bộ danh mục tại Bảng 1 & Bảng 2 trong `anti-ai-guide.md`**, tuyệt đối không giới hạn ở một vài từ riêng lẻ:
-     + Nhóm từ/cấu trúc dịch máy, công thức rập khuôn sáo rỗng (Translationese).
-     + Nhóm từ ngữ cổ trang, kiếm hiệp, phim chưởng Trung Quốc.
-     + Nhóm tính từ/trạng từ đao to búa lớn, cường điệu hóa hoặc sến súa.
-     + Nhóm khẩu ngữ giả tạo, cảm thán gượng ép của AI.
-   - Tuyệt đối không cho phép bất kỳ từ ngữ nào thuộc các danh mục cấm kỵ trên tồn tại trong bản dịch xuất bản.
+   - Sau khi ghi bản dịch thô và trước khi báo hoàn tất, AI **bắt buộc** chạy script kiểm tra cơ học:
+     `python .agents/skills/novel-translator/scripts/linter.py [số].md`
+   - Script sẽ quét đối chiếu trực tiếp với toàn bộ danh mục từ cấm tại **Bảng 1 & Bảng 2 trong `anti-ai-guide.md`**, ký tự tiếng Nhật sót lại và cấu trúc sáo rỗng.
+   - Nếu script phát hiện lỗi, AI bắt buộc phải sửa sạch cho đến khi đạt `0 errors`. Tuyệt đối không cho phép bất kỳ từ ngữ nào thuộc danh mục cấm kỵ tồn tại trong bản dịch xuất bản.
+3. **Quy tắc xưng hô đơn nghĩa tuyệt đối (Deterministic Pronouns):**
+   - Khi cập nhật xưng hô mới vào `relationships.md`, cấm tuyệt đối dấu gạch chéo `/` ở cột đại từ đối thoại.
+   - Đối thoại trực tiếp giữa các nhân vật chỉ sử dụng duy nhất một đại từ cố định, không tạo phương án kép gây nhầm lẫn.
 
 ---
 

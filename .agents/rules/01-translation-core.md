@@ -31,12 +31,18 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 ---
 
-## 3. Quy Chuẩn Kiểm Định (QA), Xuất File & Báo Cáo Kết Quả
+## 3. Quy Chuẩn Kiểm Định (QA), Chạy Linter Cơ Học & Báo Cáo Kết Quả
 
-- **Rà soát bắt buộc qua QA Checklist trước khi xuất file:**
-  - Trước khi ghi file `.md`, AI bắt buộc đối chiếu bản dịch với bảng kiểm định tại:
+- **Kiểm định cưỡng chế bằng Linter Script trước khi xuất xưởng:**
+  - Sau khi ghi file `.md`, AI bắt buộc dùng `run_command` chạy script kiểm định tự động:
+    ```bash
+    python .agents/skills/novel-translator/scripts/linter.py [số].md
+    ```
+  - Nếu script báo có vi phạm (> 0 errors), AI **tuyệt đối không được phép báo hoàn thành** mà phải dùng `edit_file` sửa hết toàn bộ các dòng vi phạm cho đến khi kết quả đạt `0 errors`.
+- **Rà soát bắt buộc qua QA Checklist:**
+  - Đối chiếu toàn diện bản dịch với bảng kiểm định tại:
     👉 `.agents/skills/novel-translator/checklist.md`
-  - Chỉ được phép xuất file khi toàn bộ các đầu mục trong checklist đã được rà soát và đáp ứng đầy đủ.
+  - Đảm bảo toàn bộ 7 tiêu chí trong checklist đã được đáp ứng trọn vẹn.
 - **Quy chuẩn lưu file chương truyện:**
   - Mỗi chương được lưu thành một file `.md` riêng biệt theo số thứ tự chương: `1.md`, `85.md`, `120.md`... tại thư mục gốc workspace.
   - Tiêu đề đầu file bắt buộc theo định dạng:
@@ -48,4 +54,4 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
   - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
   - Phản hồi ngắn gọn bằng đúng cú pháp:
     > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
-  - Kèm tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist (kết quả rà soát chất lượng, file đã lưu, và các thực thể mới đã tự động ghi nhận vào từ điển nếu có).
+  - Kèm báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.

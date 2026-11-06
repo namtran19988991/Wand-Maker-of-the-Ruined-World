@@ -11,8 +11,8 @@ Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bư�
 
 ## 1. Cấu Trúc Tài Nguyên Kỹ Năng
 
-- **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu báo cáo gửi qua `send_message`.
-- **`references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi văn phong, kỹ thuật nâng tầm kèm ví dụ đối chiếu và quy chuẩn điền trường tham chiếu.
+- **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu lưu tại file `[số].audit.json`.
+- **`references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi văn phong, tỷ lệ học tập `human-samples.md` bắt buộc và quy chuẩn điền trường tham chiếu.
 
 ---
 
@@ -20,8 +20,8 @@ Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bư�
 
 ```mermaid
 flowchart TD
-    S1["Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ (*.aligned.json)"] --> S2["Bước 2: Soi Chiếu Tiêu Chí & Chọn Lọc Top 3 - 7 Điểm Đắt Giá"]
-    S2 --> S3["Bước 3: Đóng Gói Payload JSON & Gửi Về Cho Main Agent"]
+    S1["Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ (*.aligned.json)"] --> S2["Bước 2: Soi Chiếu Tiêu Chí & Chọn Lọc 10 - 20 Đề Xuất (≥40% human-samples)"]
+    S2 --> S3["Bước 3: Lưu File *.audit.json & Gửi Tín Hiệu Ngắn Qua send_message"]
 ```
 
 ### Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ Phân Đoạn
@@ -29,23 +29,36 @@ flowchart TD
 2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `<file_vi>.aligned.json`. Nếu cần kiểm tra thêm ngữ cảnh rộng, có thể đọc thêm `<file_vi>_jp.txt` hoặc `<file_vi>.md`.
 3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
 
-### Bước 2: Soi Chiếu Nghiệp Vụ & Chọn Lọc Top 3 - 7 Đề Xuất Đắt Giá
+### Bước 2: Soi Chiếu Nghiệp Vụ & Chọn Lọc 10 - 20 Đề Xuất Đắt Giá
 1. Sử dụng công cụ `read_file` tra cứu sổ tay nghiệp vụ tại `references/style-audit-rubric.md`.
 2. Đối chiếu động với các tài liệu tham chiếu của dự án:
    - `.agents/references/human-samples.md` (tìm phân cảnh mẫu có cảm xúc hoặc bối cảnh tương đồng).
    - `.agents/references/anti-ai-guide.md` (áp dụng kỹ thuật ngắt nhịp định mệnh, kho từ láy thuần Việt).
    - `.agents/references/relationships.md` (kiểm tra sắc thái xưng hô và quan hệ nhân vật).
 3. Tự mình rà soát toàn bộ các Scene Blocks trong chương để tìm ra các điểm nghẽn văn phong theo 4 hướng nâng tầm:
-   - **Nhịp điệu câu văn:** Tách câu ghép lê thê bằng phẳng thành các câu ngắn, câu cụt dứt khoát tạo kịch tính.
-   - **Khẩu ngữ nhân vật chính (Kenji):** Đưa độc thoại nội tâm về đúng chất tếu táo, thực tế, hóm hỉnh.
+   - **Nhịp điệu câu văn:** Tách câu ghép lê thê bằng phẳng thành các câu ngắn, câu cụt dứt khoát tạo kịch tính (theo mỏ neo ngắt câu cụt của `human-samples.md`).
+   - **Khẩu ngữ nhân vật chính (Kenji):** Đưa độc thoại nội tâm về đúng chất tếu táo, thực tế, hóm hỉnh (theo mỏ neo độc thoại nội tâm tếu táo của `human-samples.md`).
    - **Đối thoại tự nhiên:** Bổ sung thán từ, trợ từ cảm thán của giao tiếp đời thường hiện đại.
    - **Từ tượng hình & Từ láy thuần Việt:** Thay thế các tính từ chung chung bằng từ láy gợi thanh/gợi hình đắt giá.
-4. **Nguyên tắc chọn lọc:** Chỉ chọn ra từ 3 đến tối đa 7 câu đinh có tác dụng nâng tầm rõ rệt nhất. Bỏ qua các câu đã đạt chất lượng khá.
+4. **Quy mô đề xuất:** Chọn lọc từ **10 đến tối đa 20 đề xuất** nâng tầm đắt giá nhất.
+5. **CHỈ THỊ CƯỠNG CHẾ TỶ LỆ HỌC TẬP:** **Bắt buộc có ít nhất 40% đến 50% số đề xuất** được lấy cảm hứng và tham chiếu trực tiếp từ các phân cảnh mẫu vàng trong `human-samples.md`.
 
-### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Về Main Agent
+### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.
 2. Thiết lập chính xác 2 trường quan trọng cho mỗi đề xuất:
    - `reason`: Nêu rõ khuyết điểm hoặc lý do cần sửa đổi.
-   - `reference`: Điền tên đầu mục tham chiếu từ `human-samples.md` / `anti-ai-guide.md`, hoặc chỉ mục Trụ cột tương ứng theo hướng dẫn tại `references/style-audit-rubric.md`.
-3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON này vào file `<file_vi>.audit.json` (ví dụ: `31.audit.json`) tại thư mục gốc workspace.
-4. **Gửi bàn giao:** Gọi công cụ `send_message` gửi duy nhất khối JSON nguyên khối về cho Main Agent (không gửi thêm bất kỳ văn bản chào hỏi hay Markdown phụ nào).
+   - `reference`: Điền tên đầu mục tham chiếu từ `human-samples.md` (ví dụ: `human-samples.md: Mẫu độc thoại nội tâm tếu táo`), `anti-ai-guide.md`, hoặc chỉ mục Trụ cột tương ứng theo hướng dẫn tại `references/style-audit-rubric.md`.
+3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `<file_vi>.audit.json` (ví dụ: `32.audit.json`) tại thư mục gốc workspace.
+4. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
+   - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.
+   - **CHỈ GỬI** một khối JSON tín hiệu trạng thái ngắn gọn:
+     ```json
+     {
+       "agent": "novel-editor",
+       "chapter": 32,
+       "status": "COMPLETED",
+       "audit_file": "32.audit.json",
+       "total_proposals": 16,
+       "summary": "Nhận xét tổng quan về văn phong chương (ngắn gọn 2 câu)"
+     }
+     ```

@@ -80,35 +80,42 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
    - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `[số].aligned.json`, `[số]_jp.txt`, và `[số].md`.
-   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `anti-ai-guide.md`, `human-samples.md`, trích xuất **Top 3 - 7 phân đoạn đắt giá nhất**, lưu file JSON thực thụ `[số].audit.json` và gửi thông báo kèm payload JSON qua `send_message`.
+   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `human-samples.md`, `anti-ai-guide.md`, trích xuất **từ 10 đến 20 phân đoạn đắt giá nhất** (đảm bảo ít nhất 40-50% học tập từ `human-samples.md`), lưu file JSON thực thụ `[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
 
-2. **CHỐT CHẶN CƯỠNG CHẾ (HARD STOP) - DỪNG LƯỢT TRÌNH BÁO CÁO CHO NGƯỜI DÙNG DUYỆT:**
-   > [!CAUTION]
-   > **TUYỆT ĐỐI CẤM TỰ Ý SỬA FILE TRƯỚC KHI CÓ SỰ PHÊ DUYỆT CỦA NGƯỜI DÙNG!**
-   > - Khi nhận được kết quả từ Subagent (qua `send_message` và file `[số].audit.json`), Main Agent **BẮT BUỘC DỪNG LƯỢT (KẾT THÚC TURN) NGAY LẬP TỨC**.
-   > - Tuyệt đối **KHÔNG ĐƯỢC PHÉP** tự ý gọi `edit_file` để áp dụng đề xuất vào `[số].md` tại thời điểm này!
-   > - Main Agent hiển thị bảng báo cáo đề xuất trực quan kèm các ô checkbox cho Người Dùng:
-     ```markdown
-     ### 📋 BÁO CÁO ĐỀ XUẤT NÂNG TẦM VĂN PHONG TỪ BIÊN TẬP VIÊN (CHƯƠNG [số])
-     *(Bản ghi dữ liệu JSON chính thức đã được lưu tại `[số].audit.json`)*
+2. **Xuất Native Artifact Báo Cáo Kèm Checkbox & Chốt Chặn Phê Duyệt:**
+   - Kích hoạt kỹ năng `artifact-reporting`:
+     * Main Agent dùng `read_file` đọc file dữ liệu `[số].audit.json`.
+     * Dùng công cụ `write_file` tạo file **Native Artifact** chính thức của Antigravity IDE tại đường dẫn:
+       `<artifactDir>/audit_report_chapter_[số].md`
+       với tham số bắt buộc:
+       ```json
+       "ArtifactMetadata": {
+         "UserFacing": true,
+         "RequestFeedback": true,
+         "Summary": "Báo cáo đề xuất nâng tầm văn phong Chương [số] từ Biên tập viên"
+       }
+       ```
+     * Trong Native Artifact, mỗi đề xuất được trình bày rõ ràng kèm ô checkbox `- [ ]` để người dùng dễ dàng theo dõi và đối chiếu trên Document Viewer của IDE.
+   - **Quy tắc No Double-Summary (Chống Tràn Khung Chat):**
+     * **TUYỆT ĐỐI KHÔNG** paste lại toàn bộ danh sách 10-20 đề xuất dài dòng vào khung Chat.
+     * Main Agent chỉ xuất thông báo súc tích ngắn gọn (tối đa 4-5 dòng) trong Chat:
+       ```markdown
+       Tôi đã tiếp nhận kết quả kiểm toán từ Biên tập viên (gồm [X] đề xuất nâng tầm văn phong).
+       👉 Báo cáo chi tiết kèm checkbox đã được tạo tại Native Artifact: [audit_report_chapter_[số].md](file:///<artifactDir>/audit_report_chapter_[số].md)
 
-     > **Nhận xét tổng quan của Biên tập viên:** <summary từ subagent>
+       > **Nhận xét tổng quan:** <summary ngắn từ subagent>
 
-     | STT & Dòng | Văn bản hiện tại | Đề xuất nâng tầm | Lý do cải thiện | Tham chiếu |
-     |---|---|---|---|---|
-     | **#1** (Dòng ~...) | `...` | `...` | ... | ... |
-     | **#2** (Dòng ~...) | `...` | `...` | ... | ... |
-
-     ---
-     👉 **Vui lòng phản hồi chỉ định để tôi tiến hành cập nhật vào file:**
-     - Phản hồi: `"Áp dụng tất cả"` (Duyệt toàn bộ đề xuất)
-     - Phản hồi: `"Áp dụng #1, #3"` (Chỉ duyệt các mục được chỉ định)
-     - Phản hồi: `"Giữ nguyên"` (Không áp dụng đề xuất nào)
-     ```
-   - Main Agent **dừng gọi tool và kết thúc lượt** để đợi người dùng phản hồi.
+       Bạn có thể mở Document Viewer xem chi tiết và phản hồi trực tiếp tại đây:
+       - `"Áp dụng tất cả"`
+       - `"Áp dụng #1, #3, #7"`
+       - `"Giữ nguyên"`
+       ```
+   - **CHỐT CHẶN CƯỠNG CHẾ (HARD STOP):**
+     > [!CAUTION]
+     > Main Agent **BẮT BUỘC DỪNG LƯỢT (KẾT THÚC TURN) NGAY LẬP TỨC**. Tuyệt đối **CẤM** tự ý gọi `edit_file` cập nhật `[số].md` khi chưa có phản hồi phê duyệt của Người Dùng!
 
 3. **Thực thi chỉnh sửa theo ý kiến người dùng (Ở Lượt Chat Tiếp Theo):**
-   - Chỉ khi người dùng phản hồi xác nhận lựa chọn ở lượt tiếp theo, Main Agent mới dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
+   - Chỉ khi người dùng phản hồi xác nhận lựa chọn ở lượt tiếp theo (hoặc xác nhận đã tích chọn trên file `[số].report.md`), Main Agent mới dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
    - Chạy lại `python .agents/skills/novel-translator/scripts/linter.py [số].md` để bảo đảm sau khi biên tập văn bản vẫn đạt 0 lỗi.
 4. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí trước khi hoàn tất Pha 5.
 

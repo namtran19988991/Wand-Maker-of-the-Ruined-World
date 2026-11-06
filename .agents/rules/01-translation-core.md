@@ -51,7 +51,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
     ```
   - Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
 - **Quy chuẩn phản hồi trong khung chat & Chốt chặn kiểm định 2 tầng:**
-  - **Ở giai đoạn kiểm toán văn phong (Tầng 2):** Khi Subagent hoàn tất kiểm toán, AI bắt buộc dừng lượt và hiển thị Bảng đề xuất kèm checkbox để người dùng duyệt. Tuyệt đối không tự ý áp dụng đề xuất khi người dùng chưa đồng ý.
+  - **Ở giai đoạn kiểm toán văn phong (Tầng 2):** Khi Subagent hoàn tất kiểm toán, AI **bắt buộc kích hoạt skill `artifact-reporting` để xuất Native Artifact Báo Cáo `<artifactDir>/audit_report_chapter_[số].md`** kèm hệ thống checkbox `- [ ]` và metadata `ArtifactMetadata`. Trong khung Chat, AI **tuyệt đối không in lại toàn bộ danh sách đề xuất (No Double-Summary)** mà chỉ gửi link mở Native Artifact kèm thông báo ngắn (3-4 dòng), đồng thời **dừng lượt ngay lập tức** để chờ người dùng duyệt. Tuyệt đối không tự ý áp dụng đề xuất khi người dùng chưa đồng ý.
   - **Sau khi người dùng đã duyệt và chương hoàn tất:**
     - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
     - Phản hồi ngắn gọn bằng đúng cú pháp:

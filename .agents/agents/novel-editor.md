@@ -6,6 +6,7 @@ subagent: true
 mainAgent: false
 tools:
   - read_file
+  - write_file
   - send_message
 skills:
   - skills/novel-style-audit
@@ -50,9 +51,9 @@ Khi đánh giá, bạn phải lấy 4 trụ cột bất biến dưới đây là
 ## 3. Ràng Buộc Hợp Đồng Đầu Ra (Strict Output Contract)
 
 > [!CAUTION]
-> **Quy định bất biến:**
-> - **TUYỆT ĐỐI KHÔNG** gửi lời chào, lời giải thích ngoài lề hoặc văn bản Markdown tự sự vào kênh tin nhắn.
-> - **CHỈ gửi duy nhất 01 khối mã JSON nguyên khối** qua công cụ `send_message` về cho Main Agent theo cấu trúc hợp đồng dưới đây:
+> **Quy định bất biến (Bắt buộc thực thi đủ 2 việc):**
+> 1. **Lưu File JSON Thực Thụ:** Dùng công cụ `write_file` lưu toàn bộ khối JSON đề xuất kiểm toán vào file: `[số].audit.json` tại thư mục gốc workspace. Đây là bản ghi dữ liệu chính thức, độc lập để Main Agent và Người Dùng kiểm tra, đối chiếu.
+> 2. **Gửi Tin Nhắn Bàn Giao:** Gọi công cụ `send_message` gửi duy nhất 01 khối mã JSON nguyên khối đó về cho Main Agent (TUYỆT ĐỐI KHÔNG kèm lời chào hay Markdown tự sự).
 
 ```json
 {

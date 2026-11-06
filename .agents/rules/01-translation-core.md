@@ -50,8 +50,10 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
     # Chương [số]: [Tên chương]
     ```
   - Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
-- **Quy chuẩn phản hồi trong khung chat:**
-  - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
-  - Phản hồi ngắn gọn bằng đúng cú pháp:
-    > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
-  - Kèm báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.
+- **Quy chuẩn phản hồi trong khung chat & Chốt chặn kiểm định 2 tầng:**
+  - **Ở giai đoạn kiểm toán văn phong (Tầng 2):** Khi Subagent hoàn tất kiểm toán, AI bắt buộc dừng lượt và hiển thị Bảng đề xuất kèm checkbox để người dùng duyệt. Tuyệt đối không tự ý áp dụng đề xuất khi người dùng chưa đồng ý.
+  - **Sau khi người dùng đã duyệt và chương hoàn tất:**
+    - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
+    - Phản hồi ngắn gọn bằng đúng cú pháp:
+      > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
+    - Kèm báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.

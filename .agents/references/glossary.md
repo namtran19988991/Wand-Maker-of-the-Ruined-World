@@ -120,6 +120,12 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 融解再凝固 | Nung chảy tái đông đặc | Kỹ thuật gia công Gremlin | Quá trình nung chảy Gremlin trong lò phản xạ rồi pha trộn thành phần (như máu) và để đông cứng lại thành thể rắn mới. |
 | 魔法医学科 | Khoa Y học Ma pháp | Học thuật / Đào tạo | Khoa mới thành lập tại Đại Học Ma Pháp Tokyo sau đại dịch nấm, nghiên cứu bệnh lý học ma pháp, tác động của kiệt quệ ma lực và phòng chống dịch bệnh tương lai. |
 | 動物の潜在的変異可能性検査法 | Phương pháp kiểm tra khả năng biến dị tiềm ẩn ở động vật | Kỹ thuật / Sinh học ma pháp | Phương pháp do Khoa Ma vật Đại Học Ma Pháp Tokyo phát hiện dựa trên phản ứng lên màu của Gremlin nung chảy tái đông đặc khi hòa trộn máu động vật hoang dã. |
+| 乾留液 (パイロリグニアス) | Dịch chưng khan (Pyroligneous) | Hóa học / Chế tác | Hỗn hợp ngưng tụ từ khói đốt gỗ than, chứa nhiều hóa chất hữu dụng như giấm gỗ, hắc ín. |
+| 木酢 | Giấm gỗ | Hóa học / Đời sống | Lớp chất lỏng ở tầng trên của dịch chưng khan; phân đoạn thu được axit axetic, axeton và metanol. |
+| 木ガス | Khí gỗ (Wood gas) | Nhiên liệu / Khí đốt | Khí dễ cháy không hóa lỏng khi làm lạnh dịch chưng khan, dùng làm chất đốt trực tiếp. |
+| コルダイト (Cordite) | Thuốc súng không khói Cordite | Vũ khí / Hóa học | Loại thuốc súng không khói sản xuất bằng cách sử dụng axeton. |
+| ピッチ (Pitch) | Hắc ín cứng (Pitch) | Vật liệu / Hóa học | Phần cặn đặc quánh thu được khi chưng cất hắc ín than gỗ, có khả năng chống thấm nước cực cao dùng đóng và sửa tàu thuyền gỗ. |
+| かんすい (Kansui) | Nước tro tàu (Kansui) | Thực phẩm / Đời sống | Dung dịch kiềm chứa kali cacbonat hòa tan từ tro củi, dùng để nhào bột làm sợi mì dai ngon. |
 
 ---
 

@@ -71,26 +71,46 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - Nếu phát hiện lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
 
 ### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Style Auditor)
-1. **Phân đoạn song ngữ & Triệu hồi Subagent:**
+
+1. **Chuẩn bị dữ liệu đầy đủ 100% & Triệu hồi Subagent:**
+   - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
    - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ:
      ```bash
-     python .agents/skills/novel-translator/scripts/aligner.py <file_jp.txt> <file_vi.md>
+     python .agents/skills/novel-translator/scripts/aligner.py [số]_jp.txt [số].md [số].aligned.json
      ```
-   - Script tạo ra file `<file_vi>.aligned.json` tuân theo chuẩn mẫu tại `.agents/skills/novel-translator/resources/aligned-blocks-template.json`.
-   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn file `.aligned.json`.
-   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) chỉ việc đọc file và đối chiếu với `anti-ai-guide.md`, `human-samples.md` để trích xuất **Top 3 - 7 phân đoạn đắt giá nhất cần nâng tầm văn phong** dưới dạng JSON.
-2. **Trình bày Báo Cáo Đề Xuất cho Người Dùng:**
-   - Main Agent hiển thị bảng đề xuất trực quan kèm các ô checkbox lựa chọn:
-     * Cột 1: STT & Vị trí dòng (`line_approx`).
-     * Cột 2: Văn bản hiện tại (`current_text`).
-     * Cột 3: Đề xuất nâng tầm (`proposed_text`).
-     * Cột 4: Lý do cải thiện cụ thể (`reason`).
-     * Cột 5: Tham chiếu (`reference`: tên mục trong `human-samples.md`/`anti-ai-guide.md`, hoặc chỉ mục cụ thể trong 4 Trụ Cột Văn Phong).
-   - Người dùng có thể đánh dấu duyệt theo từng mục (checkbox), chọn `[Áp dụng tất cả]`, hoặc `[Giữ nguyên]`.
-3. **Thực thi chỉnh sửa theo ý người dùng:**
-   - Sau khi người dùng xác nhận lựa chọn, Main Agent dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
+     Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
+   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `[số].aligned.json`, `[số]_jp.txt`, và `[số].md`.
+   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `anti-ai-guide.md`, `human-samples.md`, trích xuất **Top 3 - 7 phân đoạn đắt giá nhất**, lưu file JSON thực thụ `[số].audit.json` và gửi thông báo kèm payload JSON qua `send_message`.
+
+2. **CHỐT CHẶN CƯỠNG CHẾ (HARD STOP) - DỪNG LƯỢT TRÌNH BÁO CÁO CHO NGƯỜI DÙNG DUYỆT:**
+   > [!CAUTION]
+   > **TUYỆT ĐỐI CẤM TỰ Ý SỬA FILE TRƯỚC KHI CÓ SỰ PHÊ DUYỆT CỦA NGƯỜI DÙNG!**
+   > - Khi nhận được kết quả từ Subagent (qua `send_message` và file `[số].audit.json`), Main Agent **BẮT BUỘC DỪNG LƯỢT (KẾT THÚC TURN) NGAY LẬP TỨC**.
+   > - Tuyệt đối **KHÔNG ĐƯỢC PHÉP** tự ý gọi `edit_file` để áp dụng đề xuất vào `[số].md` tại thời điểm này!
+   > - Main Agent hiển thị bảng báo cáo đề xuất trực quan kèm các ô checkbox cho Người Dùng:
+     ```markdown
+     ### 📋 BÁO CÁO ĐỀ XUẤT NÂNG TẦM VĂN PHONG TỪ BIÊN TẬP VIÊN (CHƯƠNG [số])
+     *(Bản ghi dữ liệu JSON chính thức đã được lưu tại `[số].audit.json`)*
+
+     > **Nhận xét tổng quan của Biên tập viên:** <summary từ subagent>
+
+     | STT & Dòng | Văn bản hiện tại | Đề xuất nâng tầm | Lý do cải thiện | Tham chiếu |
+     |---|---|---|---|---|
+     | **#1** (Dòng ~...) | `...` | `...` | ... | ... |
+     | **#2** (Dòng ~...) | `...` | `...` | ... | ... |
+
+     ---
+     👉 **Vui lòng phản hồi chỉ định để tôi tiến hành cập nhật vào file:**
+     - Phản hồi: `"Áp dụng tất cả"` (Duyệt toàn bộ đề xuất)
+     - Phản hồi: `"Áp dụng #1, #3"` (Chỉ duyệt các mục được chỉ định)
+     - Phản hồi: `"Giữ nguyên"` (Không áp dụng đề xuất nào)
+     ```
+   - Main Agent **dừng gọi tool và kết thúc lượt** để đợi người dùng phản hồi.
+
+3. **Thực thi chỉnh sửa theo ý kiến người dùng (Ở Lượt Chat Tiếp Theo):**
+   - Chỉ khi người dùng phản hồi xác nhận lựa chọn ở lượt tiếp theo, Main Agent mới dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
    - Chạy lại `python .agents/skills/novel-translator/scripts/linter.py [số].md` để bảo đảm sau khi biên tập văn bản vẫn đạt 0 lỗi.
-4. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí.
+4. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí trước khi hoàn tất Pha 5.
 
 ---
 

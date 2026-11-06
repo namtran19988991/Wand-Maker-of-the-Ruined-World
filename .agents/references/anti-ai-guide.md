@@ -40,6 +40,9 @@
 | Bôi vẽ chuỗi từ láy / tượng thanh: *thoăn thoắt... ra cái rụp, nuốt ực xuống, quỳ rạp bốn chân* | Tinh gọn, chuẩn xác: *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
 | Thêm thắt đuôi làm điệu / phỏng đoán lê thê: *...mà lị, ...chứ lị, khéo lại... cũng nên* | Khẩu ngữ đời thường, gãy gọn: *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
 | Dùng từ Hán-Việt sách vở / biểu diễn: *thị phạm, xiêm y* | Khẩu ngữ đời thường, tự nhiên: *xem thử, làm mẫu, quần áo* | Tránh dùng từ ngữ sách vở hay từ cổ phong kiến làm mất vẻ tự nhiên của Light Novel. |
+| Dùng từ văn học cũ / sến sẩm cho tính chất: *truân chuyên* | Khẩu ngữ đời thường: *oái oăm, rắc rối, éo le* | "Truân chuyên" là từ văn học cũ chỉ số phận bi kịch, dùng cho tính chất/sở thích là sến súa và sai ngữ cảnh. |
+| Đại từ điệu đà / văn học cũ: *hai nàng, nàng ấy, nàng ta* | Khẩu ngữ đời thường: *hai cô, cô ấy, cô ta, người đó* | Tránh dùng đại từ mang phong vị cổ trang, tiểu thuyết cũ; ưu tiên dùng "hai cô", "cô ấy" cho tự nhiên, gần gũi. |
+| Tự chèn thành ngữ đao to búa lớn: *ngã rạp như ngả rạ, lực bất tòng tâm* | Diễn đạt mộc mạc đúng dung lượng gốc: *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
 
 ---
 
@@ -66,6 +69,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *khả nghi* | *đáng ngờ* |
 | *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
 | *thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* |
+| *thôn dã* | *thôn quê, đồng quê* |
 
 ---
 

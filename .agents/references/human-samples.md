@@ -376,6 +376,37 @@
   - **Xưng hô xã giao chuẩn mực:** Okyaku xưng *"tôi"*, gọi *"cô"* với Giáo sư Ohinata (thể hiện sự tôn trọng chức vụ học thuật đối với người đại diện, dù biết đối phương còn nhỏ tuổi), trong khi Kei xưng *"em"*, gọi *"anh / Ookami-san"*.
   - **Bỏ từ ngữ sách vở & chi tiết bôi vẽ:** Dùng *"xem tác dụng"* thay vì từ Hán-Việt sách vở *"thị phạm tác dụng"*; cắt bỏ tính từ miêu tả thừa thãi (*"lớp chất lỏng đặc quánh"* thay vì bôi chữ *"vô cùng nhớt nhát"*).
 
+---
+
+## 15. Tiết Chế Từ Ngữ, Khẩu Ngữ Đời Thường & Giữ Trọn Sự Hóm Hỉnh (Chương 31)
+
+*Phân cảnh Kenji nhận xét về lối sống thôn quê, cách chế tác bẫy ma thú ẩu tả và pha thổ lộ oái oăm của Kế Hỏa Phù Thủy.*
+
+- **Bản gốc (JP):**
+  > 年々価値が高騰している調味料問題も、今春ようやくモノになった自家製味噌と自家製醤油で華麗に解決だ。
+  > ...形状的に断片が一致する魔石がいくつか見て取れたので、魔石を雑にバコーン砕いて、二色の魔石片を交互にオラオラ置いて両端を繋げた感じだ。
+  > ...「ちょっと……ムラムラしてしまって」
+  > 「は？」
+  > ...難儀な性癖なんだな、と思いつつ設計に戻ろうとした俺の耳に、玄関の方から二人の魔女の話し声が聞こえてきた。
+  > ...「私と一緒に、廃屋を燃やしてくれませんか！？」
+  > ひと際大きく響いた継火の発情した声に、俺は耳を疑った。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Chuyện gia vị vốn ngày càng đắt đỏ theo từng năm cũng được giải quyết nhờ mẻ miso và nước tương tự làm mà tôi ủ thành công vào mùa xuân năm nay.
+  > ...Nhìn mấy vết nứt khớp nhau trên vài mẩu đá, tôi đoán người ta chỉ đập vỡ một cách thô bạo, rồi cứ thế tương bừa hai màu đá xen kẽ nhau rồi nối hai đầu lại là xong.
+  > ..."Chỉ là... có chút..."
+  > "Sao cơ?"
+  > "...Em bị hứng tình một chút ạ."
+  > "Hả?"
+  > ...Tôi vừa tặc lưỡi nghĩ bụng cái sở thích tình dục này cũng oái oăm thật, định quay lại bàn vẽ tiếp tục công việc thiết kế thì từ phía cửa ra vào bỗng văng vẳng tiếng trò chuyện của hai cô phù thủy.
+  > ..."Chị có thể... cùng em đốt nhà hoang được không ạ?!"
+  > Tiếng hét đượm mùi động dục vang lên to khác thường của Kế Hỏa khiến tôi không dám tin vào tai mình.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Triệt tiêu thói quen thêm thắt tính từ/trạng từ hoa mỹ:** AI dịch máy rất hay thêm các cụm từ sáo rỗng (*"giải quyết êm xuôi"*, *"đơn hàng lẻ loi"*, *"ngã rạp như ngả rạ"*, *"lực bất tòng tâm"*); người dịch con người cắt sạch các từ thừa thãi để giữ nguyên sự gãy gọn, chân thực của nguyên tác.
+  - **Dùng từ khẩu ngữ tự nhiên, bài trừ từ sến / văn học cũ:** Thay từ văn học sến sẩm *"truân chuyên"* bằng *"oái oăm"*; thay đại từ kiểu cách *"hai nàng phù thủy"* bằng *"hai cô phù thủy"*; thay vì dịch máy thô cứng *"độ tinh khiết cao nhất"* thì chuyển thành *"mang độ hoang mang tột đỉnh"*.
+  - **Chuyển ngữ dí dỏm, tinh tế:** Giữ lại thán từ Anime/Manga *"Uwa...!"* thay vì thuần Việt hóa cải lương (*"Ối dồi ôi"*); chuyển đổi lời thổ lộ ngượng ngùng của Kế Hỏa thành *"...Em bị hứng tình một chút ạ"* – vừa đúng chất lễ phép vừa gây cười sâu cay.
+
 
 
 

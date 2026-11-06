@@ -44,11 +44,11 @@ def clean_paragraphs(text: str):
     return paragraphs
 
 
-def align_blocks(jp_text: str, vi_text: str, max_blocks: int = 10):
+def align_blocks(jp_text: str, vi_text: str, max_paras_per_block: int = 5):
     """
-    Nhóm các đoạn văn thành các Scene Blocks tương ứng.
-    Tự động chia thành các block logic theo tỷ lệ số đoạn hoặc dấu ngắt cảnh * * *.
-    Tuân thủ đúng hợp đồng mẫu tại aligned-blocks-template.json.
+    Nhóm các đoạn văn thành các Scene Blocks song ngữ tương ứng đầy đủ 100% nội dung.
+    Không cắt xén, không bỏ sót dữ liệu. Mỗi block chứa từ 3 đến 6 đoạn văn bản để Subagent
+    dễ dàng đối chiếu song song từng chi tiết mà không bị lệch pha nội dung.
     """
     jp_paras = clean_paragraphs(jp_text)
     vi_paras = clean_paragraphs(vi_text)
@@ -63,15 +63,16 @@ def align_blocks(jp_text: str, vi_text: str, max_blocks: int = 10):
     if n_jp == 0 or n_vi == 0:
         return []
 
-    num_blocks = min(max_blocks, max(3, n_vi // 4))
+    # Tính toán số lượng block linh hoạt theo dung lượng thực tế để mỗi block vừa vặn (không bị nén cụm thô bạo)
+    num_blocks = max(1, round(n_vi / max_paras_per_block))
 
     aligned_blocks = []
     for i in range(num_blocks):
         jp_start_idx = int(i * n_jp / num_blocks)
-        jp_end_idx = int((i + 1) * n_jp / num_blocks)
+        jp_end_idx = int((i + 1) * n_jp / num_blocks) if i < num_blocks - 1 else n_jp
 
         vi_start_idx = int(i * n_vi / num_blocks)
-        vi_end_idx = int((i + 1) * n_vi / num_blocks)
+        vi_end_idx = int((i + 1) * n_vi / num_blocks) if i < num_blocks - 1 else n_vi
 
         jp_chunk_paras = jp_paras[jp_start_idx:jp_end_idx]
         vi_chunk_paras = vi_paras[vi_start_idx:vi_end_idx]

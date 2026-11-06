@@ -67,3 +67,7 @@
 | Lam Phù Thủy | Đại Lang Okyaku | tôi (私) | anh | Lạnh lùng cảnh cáo không được chạm vào một đầu ngón tay của Kei. |
 | Đại Lang Okyaku | Mục Ngọc Phù Thủy | tôi (私) | cô | Lịch sự, hòa nhã trong cuộc họp trao đổi hỗ trợ phục hưng. |
 | Mục Ngọc Phù Thủy | Đại Lang Okyaku | tôi (私) | anh | Trưởng ban điều phối thân thiện, chu đáo đón tiếp sứ giả viện trợ. |
+| Oori Kenji (Tôi) | Kế Hỏa Phù Thủy | tôi (俺) | cô | Ban đầu cảnh giác sợ bị lừa, sau nể sự hiểu biết hóa học và đồng cảm tính hướng nội; độc thoại gọi là "cô ấy", "cô bé", "Kế Hỏa". |
+| Kế Hỏa Phù Thủy | Oori Kenji (Tôi) | em (私) | anh thợ | Lễ phép, ngại ngùng; luôn xưng "em", gọi "anh thợ" (職人さん). |
+| Kế Hỏa Phù Thủy | Lam Phù Thủy | em (私) | chị Ao-chan-san | Fan cuồng từ thời Lam Phù Thủy làm người mẫu học sinh; cực kỳ sùng bái và gắn bó; gọi "chị Ao-chan-san" (青ちゃんさん). |
+| Lam Phù Thủy | Kế Hỏa Phù Thủy | tôi (私) | Kế Hỏa | Coi như em gái nhỏ ngoan ngoãn trong Hội Đồng Phù Thủy, quan tâm bảo bọc, gọi thẳng tên "Kế Hỏa". |

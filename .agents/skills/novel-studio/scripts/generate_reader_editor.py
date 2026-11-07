@@ -182,10 +182,11 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         <span class="text-slate-500">đoạn</span>
       </div>
       <div class="h-4 w-px bg-slate-700"></div>
-      <div class="flex items-center gap-2">
+      <div onclick="openDrawerWithTab('all')" class="flex items-center gap-2 cursor-pointer hover:opacity-80 transition" title="Nhấn để mở danh sách toàn bộ đề xuất">
         <span class="text-slate-400">Đề xuất BTV:</span>
         <span id="stat-proposals-applied" class="font-bold text-emerald-400 text-sm">0</span>
         <span class="text-slate-500">/ <span id="stat-proposals-total">{total_proposals}</span> đã duyệt</span>
+        <span class="text-indigo-400 underline text-[11px] ml-0.5">📋 Tất cả</span>
       </div>
     </div>
 
@@ -194,6 +195,11 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       <button onclick="saveAllToMarkdown()" id="btn-save-md" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs md:text-sm shadow-lg shadow-indigo-600/30 transition active:scale-95">
         <span id="save-icon">💾</span>
         <span id="save-text">Lưu Vào File {chapter}.md</span>
+      </button>
+
+      <button onclick="openDrawerWithTab('all')" class="px-3 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 text-xs font-semibold transition flex items-center gap-1.5" title="Mở danh sách toàn bộ đề xuất với tính năng chọn hàng loạt">
+        <span>📋 Danh Sách Đề Xuất</span>
+        <span id="footer-prop-count" class="px-1.5 py-0.2 rounded-full text-[10px] bg-indigo-500/30 text-indigo-200 font-bold">{total_proposals}</span>
       </button>
 
       <button onclick="applyAllProposals()" class="px-3 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-400 border border-emerald-500/30 text-xs font-semibold transition" title="Áp dụng toàn bộ đề xuất của BTV">
@@ -214,69 +220,104 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
     </div>
   </footer>
 
-  <!-- Fixed Side Panel: Critic Proposal Details (Persistent until closed via [✕] button) -->
+  <!-- Fixed Side Panel: Critic Proposals Dual-Tab (Tab 1: All & Batch, Tab 2: Single Inspector) -->
   <div id="drawer-backdrop" class="hidden"></div>
-  <aside id="critic-drawer" class="fixed top-0 right-0 z-40 h-full w-full sm:w-[480px] md:w-[500px] bg-slate-900/98 backdrop-blur-md border-l border-slate-800 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
-    <!-- Drawer Header -->
-    <div class="p-5 border-b border-slate-800 flex items-center justify-between bg-slate-900">
-      <div class="flex items-center gap-2.5">
-        <span class="text-xl">💡</span>
-        <div>
-          <h2 class="text-base font-bold text-white" id="drawer-title">Đề xuất của Biên tập viên</h2>
+  <aside id="critic-drawer" class="fixed top-0 right-0 z-40 h-full w-full sm:w-[520px] md:w-[560px] lg:w-[600px] bg-slate-900/98 backdrop-blur-md border-l border-slate-800 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header & Tabs -->
+    <div class="px-4 pt-3.5 pb-0 border-b border-slate-800 bg-slate-900">
+      <div class="flex items-center justify-between pb-3">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">💡</span>
+          <div>
+            <h2 class="text-sm md:text-base font-bold text-white">Gợi Ý Nâng Tầm (BTV)</h2>
+            <div class="text-[11px] text-slate-400" id="drawer-header-subtitle">Danh sách tổng hợp đề xuất cải thiện văn phong</div>
+          </div>
+        </div>
+        <button onclick="closeDrawer()" class="h-8 w-8 rounded-lg bg-slate-800 hover:bg-rose-900/50 text-slate-400 hover:text-rose-300 flex items-center justify-center transition border border-slate-700" title="Đóng bảng gợi ý (✕)">
+          ✕
+        </button>
+      </div>
+
+      <!-- Tab Buttons Navigation -->
+      <div class="flex items-center gap-2 border-t border-slate-800/80 pt-2">
+        <button id="tab-btn-all" onclick="switchDrawerTab('all')" class="flex-1 py-2 px-3 text-xs font-semibold rounded-t-xl transition border-b-2 border-indigo-500 text-indigo-400 bg-indigo-950/20 flex items-center justify-center gap-1.5">
+          <span>📋 Tất Cả Đề Xuất</span>
+          <span id="tab-all-count" class="px-1.5 py-0.2 rounded-full text-[10px] bg-indigo-500/20 text-indigo-300 font-bold">{total_proposals}</span>
+        </button>
+        <button id="tab-btn-single" onclick="switchDrawerTab('single')" class="flex-1 py-2 px-3 text-xs font-medium rounded-t-xl transition border-b-2 border-transparent text-slate-400 hover:text-slate-200 hover:bg-slate-800/40 flex items-center justify-center gap-1.5">
+          <span>🔍 Chi Tiết Đề Xuất</span>
+          <span id="tab-single-badge" class="px-1.5 py-0.2 rounded-full text-[10px] bg-slate-800 text-slate-400 font-mono">--</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab 1: All Proposals (List + Batch Actions) -->
+    <div id="drawer-view-all" class="flex-1 flex flex-col overflow-hidden">
+      <!-- Sticky Batch Action Bar -->
+      <div class="p-3 bg-slate-850 border-b border-slate-800 flex items-center justify-between gap-2 text-xs">
+        <label class="flex items-center gap-2 cursor-pointer select-none text-slate-300 hover:text-white font-medium">
+          <input type="checkbox" id="checkbox-select-all" onchange="toggleSelectAllProposals(this.checked)" class="w-4 h-4 rounded border-slate-700 bg-slate-900 text-indigo-600 focus:ring-0 focus:ring-offset-0 cursor-pointer">
+          <span>Chọn tất cả (<span id="batch-selected-count" class="font-bold text-indigo-400">0</span>/<span id="batch-total-count" class="font-bold text-slate-400">{total_proposals}</span>)</span>
+        </label>
+        <div class="flex items-center gap-1.5">
+          <button onclick="batchApplySelected()" id="btn-batch-apply" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1" title="Áp dụng các đề xuất đã chọn">
+            <span>⚡ Áp dụng</span>
+          </button>
+          <button onclick="batchRevertSelected()" id="btn-batch-revert" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-amber-950/60 text-slate-300 hover:text-amber-300 border border-slate-700 font-medium text-xs transition disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1" title="Bỏ áp dụng và khôi phục bản ban đầu">
+            <span>↺ Bỏ áp dụng</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable List of All Proposals -->
+      <div id="all-proposals-container" class="flex-1 overflow-y-auto p-4 space-y-3.5 custom-scroll">
+        <!-- Dynamically rendered via renderAllProposalsList() -->
+      </div>
+    </div>
+
+    <!-- Tab 2: Single Proposal Inspector -->
+    <div id="drawer-view-single" class="hidden flex-1 flex flex-col overflow-hidden">
+      <!-- Scrollable body -->
+      <div class="flex-1 overflow-y-auto p-5 space-y-5 custom-scroll">
+        <div class="flex items-center justify-between">
           <div class="text-xs text-slate-400" id="drawer-meta">Dòng tham chiếu ~0</div>
+          <div id="drawer-badge-container"></div>
         </div>
-      </div>
-      <button onclick="closeDrawer()" class="h-8 w-8 rounded-lg bg-slate-800 hover:bg-rose-900/50 text-slate-400 hover:text-rose-300 flex items-center justify-center transition border border-slate-700" title="Đóng bảng gợi ý (✕)">
-        ✕
-      </button>
-    </div>
 
-    <!-- Drawer Body -->
-    <div class="flex-1 overflow-y-auto p-5 space-y-5 custom-scroll">
-      <!-- Badge Category -->
-      <div id="drawer-badge-container"></div>
-
-      <!-- Before / After Diff Cards -->
-      <div class="space-y-3 text-sm">
-        <div class="p-4 rounded-xl bg-rose-950/20 border border-rose-900/40 space-y-1.5">
-          <div class="text-xs font-bold uppercase tracking-wider text-rose-400 flex items-center gap-1.5">
-            <span>❌ Bản dịch hiện tại</span>
+        <!-- Before / After Diff Cards -->
+        <div class="space-y-3 text-sm">
+          <div class="p-4 rounded-xl bg-rose-950/20 border border-rose-900/40 space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-rose-400 flex items-center gap-1.5">
+              <span>❌ Bản dịch hiện tại</span>
+            </div>
+            <div id="drawer-current-text" class="text-slate-300 leading-relaxed font-sans text-[14px] whitespace-pre-line"></div>
           </div>
-          <div id="drawer-current-text" class="text-slate-300 leading-relaxed font-sans text-[14px] whitespace-pre-line"></div>
-        </div>
 
-        <div class="p-4 rounded-xl bg-emerald-950/25 border border-emerald-900/40 space-y-1.5">
-          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
-            <span>✅ Đề xuất nâng tầm (Biên tập viên)</span>
+          <div class="p-4 rounded-xl bg-emerald-950/25 border border-emerald-900/40 space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+              <span>✅ Đề xuất nâng tầm (Biên tập viên)</span>
+            </div>
+            <div id="drawer-proposed-text" class="text-emerald-100 leading-relaxed font-sans text-[14px] font-medium whitespace-pre-line"></div>
           </div>
-          <div id="drawer-proposed-text" class="text-emerald-100 leading-relaxed font-sans text-[14px] font-medium whitespace-pre-line"></div>
+        </div>
+
+        <!-- Reason & Reference -->
+        <div class="p-4 rounded-xl bg-slate-800/40 border border-slate-800 space-y-2 text-xs">
+          <div>
+            <span class="font-bold text-slate-400 uppercase tracking-wider">Lý do cải thiện:</span>
+            <p id="drawer-reason" class="text-slate-300 mt-1 leading-relaxed"></p>
+          </div>
+          <div class="pt-2 border-t border-slate-800">
+            <span class="font-bold text-slate-400 uppercase tracking-wider">Tham chiếu:</span>
+            <p id="drawer-reference" class="text-indigo-400 font-mono mt-0.5"></p>
+          </div>
         </div>
       </div>
 
-      <!-- Reason & Reference -->
-      <div class="p-4 rounded-xl bg-slate-800/40 border border-slate-800 space-y-2 text-xs">
-        <div>
-          <span class="font-bold text-slate-400 uppercase tracking-wider">Lý do cải thiện:</span>
-          <p id="drawer-reason" class="text-slate-300 mt-1 leading-relaxed"></p>
-        </div>
-        <div class="pt-2 border-t border-slate-800">
-          <span class="font-bold text-slate-400 uppercase tracking-wider">Tham chiếu:</span>
-          <p id="drawer-reference" class="text-indigo-400 font-mono mt-0.5"></p>
-        </div>
+      <!-- Drawer Footer Actions for Tab 2 -->
+      <div id="drawer-footer-actions" class="p-4 border-t border-slate-800 bg-slate-900/90 flex items-center gap-2 justify-end">
+        <!-- Rendered dynamically -->
       </div>
-    </div>
-
-    <!-- Drawer Footer Actions -->
-    <div id="drawer-footer-actions" class="p-4 border-t border-slate-800 bg-slate-900/90 flex items-center gap-2 justify-end">
-      <button onclick="closeDrawer()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
-        ✕ Bỏ qua
-      </button>
-      <button onclick="applyProposalToEditMode()" class="px-4 py-2.5 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 text-sky-300 border border-sky-500/30 text-xs font-semibold transition">
-        ✍️ Áp Dụng & Sửa Thêm
-      </button>
-      <button onclick="applyCurrentDrawerProposal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-lg shadow-emerald-600/20 transition active:scale-95">
-        ⚡ Áp Dụng Ngay
-      </button>
     </div>
   </aside>
 
@@ -298,6 +339,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       preProposalTexts: {{}},
       editedIndices: new Set(),
       appliedProposals: new Set(),
+      drawerTab: 'all',
+      selectedProposalsForBatch: new Set(),
+      expandedAccordionIds: new Set(),
       activeDrawerProposalId: null,
       isDrawerOpen: false,
       fontSize: 16,
@@ -527,7 +571,293 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       updateFooterStats();
     }}
 
-    // Critic Drawer Controls
+    // Critic Drawer Controls & Dual-Tab System
+    function switchDrawerTab(tab) {{
+      state.drawerTab = tab;
+      const tabBtnAll = document.getElementById('tab-btn-all');
+      const tabBtnSingle = document.getElementById('tab-btn-single');
+      const viewAll = document.getElementById('drawer-view-all');
+      const viewSingle = document.getElementById('drawer-view-single');
+      const subTitle = document.getElementById('drawer-header-subtitle');
+
+      if (tab === 'all') {{
+        if (tabBtnAll) {{
+          tabBtnAll.className = "flex-1 py-2 px-3 text-xs font-semibold rounded-t-xl transition border-b-2 border-indigo-500 text-indigo-400 bg-indigo-950/20 flex items-center justify-center gap-1.5";
+        }}
+        if (tabBtnSingle) {{
+          tabBtnSingle.className = "flex-1 py-2 px-3 text-xs font-medium rounded-t-xl transition border-b-2 border-transparent text-slate-400 hover:text-slate-200 hover:bg-slate-800/40 flex items-center justify-center gap-1.5";
+        }}
+        if (viewAll) viewAll.classList.remove('hidden');
+        if (viewSingle) viewSingle.classList.add('hidden');
+        if (subTitle) subTitle.innerText = "Danh sách tổng hợp đề xuất cải thiện văn phong";
+        renderAllProposalsList();
+      }} else {{
+        if (tabBtnSingle) {{
+          tabBtnSingle.className = "flex-1 py-2 px-3 text-xs font-semibold rounded-t-xl transition border-b-2 border-indigo-500 text-indigo-400 bg-indigo-950/20 flex items-center justify-center gap-1.5";
+        }}
+        if (tabBtnAll) {{
+          tabBtnAll.className = "flex-1 py-2 px-3 text-xs font-medium rounded-t-xl transition border-b-2 border-transparent text-slate-400 hover:text-slate-200 hover:bg-slate-800/40 flex items-center justify-center gap-1.5";
+        }}
+        if (viewSingle) viewSingle.classList.remove('hidden');
+        if (viewAll) viewAll.classList.add('hidden');
+
+        if (state.activeDrawerProposalId !== null) {{
+          populateSingleProposalView(state.activeDrawerProposalId);
+        }} else if (PROPOSALS.length > 0) {{
+          populateSingleProposalView(PROPOSALS[0].id);
+        }}
+      }}
+    }}
+
+    function openDrawerWithTab(tab) {{
+      switchDrawerTab(tab);
+      const drawer = document.getElementById('critic-drawer');
+      if (drawer) {{
+        drawer.classList.remove('translate-x-full');
+        drawer.classList.add('translate-x-0');
+      }}
+      state.isDrawerOpen = true;
+      updateLayoutForDrawer(true);
+    }}
+
+    function renderAllProposalsList() {{
+      const container = document.getElementById('all-proposals-container');
+      if (!container) return;
+
+      if (!PROPOSALS || PROPOSALS.length === 0) {{
+        container.innerHTML = `
+          <div class="py-12 text-center text-slate-400 space-y-2">
+            <span class="text-3xl block">🎉</span>
+            <p class="text-sm font-semibold text-slate-300">Không có đề xuất nào cho chương này!</p>
+            <p class="text-xs text-slate-500">Chương hiện tại đã đạt chuẩn văn phong hoặc chưa có file audit.</p>
+          </div>
+        `;
+        updateBatchControlsState();
+        return;
+      }}
+
+      let html = '';
+      PROPOSALS.forEach(p => {{
+        const isApplied = state.appliedProposals.has(p.id);
+        const isSelected = state.selectedProposalsForBatch.has(p.id);
+        const isExpanded = state.expandedAccordionIds.has(p.id);
+        const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+        const refBadge = isHuman
+          ? '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Mẫu Vàng</span>'
+          : '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 Anti-AI</span>';
+
+        const cardBorderClass = isApplied
+          ? 'bg-emerald-950/15 border-emerald-500/40 shadow-sm'
+          : 'bg-slate-850/80 border-slate-800 hover:border-slate-700';
+
+        html += `
+          <div class="p-3.5 rounded-xl border transition ${{cardBorderClass}}" id="prop-card-${{p.id}}">
+            <!-- Card Header -->
+            <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/80">
+              <label class="flex items-center gap-2 cursor-pointer select-none">
+                <input type="checkbox"
+                  class="prop-batch-checkbox w-4 h-4 rounded border-slate-700 bg-slate-900 text-indigo-600 focus:ring-0 cursor-pointer"
+                  data-proposal-id="${{p.id}}"
+                  ${{isSelected ? 'checked' : ''}}
+                  onchange="toggleProposalSelection(${{p.id}}, this.checked)">
+                <span class="font-bold text-xs text-white">Đề xuất #${{p.id}}</span>
+                ${{refBadge}}
+              </label>
+              <div class="flex items-center gap-1.5">
+                ${{isApplied
+                  ? '<span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-semibold">✓ Đã áp dụng</span>'
+                  : '<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700">Chưa áp dụng</span>'
+                }}
+              </div>
+            </div>
+
+            <!-- Texts: Original & Proposed -->
+            <div class="space-y-2 text-xs">
+              <div class="p-2.5 rounded-lg bg-rose-950/20 border border-rose-900/30">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-rose-400 mb-1 flex items-center gap-1">
+                  <span>❌ Bản gốc:</span>
+                </div>
+                <div class="text-slate-300 leading-relaxed font-sans whitespace-pre-line">${{escapeHtml(p.current_text)}}</div>
+              </div>
+
+              <div class="p-2.5 rounded-lg bg-emerald-950/25 border border-emerald-900/30">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 mb-1 flex items-center gap-1">
+                  <span>✅ Bản gợi ý:</span>
+                </div>
+                <div class="text-emerald-100 font-medium leading-relaxed font-sans whitespace-pre-line">${{escapeHtml(p.proposed_text)}}</div>
+              </div>
+            </div>
+
+            <!-- Accordion Details (Lý do cải thiện & Căn cứ) -->
+            <div id="accordion-detail-${{p.id}}" class="${{isExpanded ? '' : 'hidden'}} mt-2.5 p-3 rounded-lg bg-slate-900/90 border border-slate-750 text-xs space-y-1.5">
+              <div>
+                <span class="font-bold text-slate-400 uppercase text-[10px] tracking-wider">Lý do cải thiện:</span>
+                <p class="text-slate-300 mt-0.5 leading-relaxed">${{escapeHtml(p.reason || 'Nâng tầm nhịp điệu & tự nhiên')}}</p>
+              </div>
+              <div class="pt-1.5 border-t border-slate-800">
+                <span class="font-bold text-slate-400 uppercase text-[10px] tracking-wider">Căn cứ:</span>
+                <p class="text-indigo-400 font-mono mt-0.5">${{escapeHtml(p.reference || 'anti-ai-guide')}}</p>
+              </div>
+            </div>
+
+            <!-- Action Bar at bottom of card -->
+            <div class="mt-3 pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2">
+              <button onclick="toggleProposalDetailAccordion(${{p.id}})" class="text-xs text-indigo-400 hover:text-indigo-300 font-medium flex items-center gap-1 transition">
+                <span>${{isExpanded ? '▴ Ẩn chi tiết' : '▾ Xem chi tiết'}}</span>
+              </button>
+              <div class="flex items-center gap-1.5">
+                <button onclick="inspectSingleProposal(${{p.id}})" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs transition" title="Mở sang tab xem chi tiết đơn lẻ">
+                  🔍 Soi riêng
+                </button>
+                ${{isApplied
+                  ? `<button onclick="revertProposalFromList(${{p.id}})" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 text-xs font-semibold transition">↺ Bỏ áp dụng</button>`
+                  : `<button onclick="applyProposalFromList(${{p.id}})" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition shadow-sm">⚡ Áp dụng</button>`
+                }}
+              </div>
+            </div>
+          </div>`;
+      }});
+
+      container.innerHTML = html;
+      updateBatchControlsState();
+    }}
+
+    function toggleProposalDetailAccordion(proposalId) {{
+      if (state.expandedAccordionIds.has(proposalId)) {{
+        state.expandedAccordionIds.delete(proposalId);
+      }} else {{
+        state.expandedAccordionIds.add(proposalId);
+      }}
+      const el = document.getElementById(`accordion-detail-${{proposalId}}`);
+      const card = document.getElementById(`prop-card-${{proposalId}}`);
+      if (el) {{
+        const isExpanded = state.expandedAccordionIds.has(proposalId);
+        if (isExpanded) {{
+          el.classList.remove('hidden');
+        }} else {{
+          el.classList.add('hidden');
+        }}
+        const toggleBtn = card ? card.querySelector('button[onclick*="toggleProposalDetailAccordion"]') : null;
+        if (toggleBtn) {{
+          toggleBtn.innerHTML = `<span>${{isExpanded ? '▴ Ẩn chi tiết' : '▾ Xem chi tiết'}}</span>`;
+        }}
+      }}
+    }}
+
+    function toggleSelectAllProposals(isChecked) {{
+      if (isChecked) {{
+        PROPOSALS.forEach(p => state.selectedProposalsForBatch.add(p.id));
+      }} else {{
+        state.selectedProposalsForBatch.clear();
+      }}
+      document.querySelectorAll('.prop-batch-checkbox').forEach(cb => {{
+        cb.checked = isChecked;
+      }});
+      updateBatchControlsState();
+    }}
+
+    function toggleProposalSelection(proposalId, isChecked) {{
+      if (isChecked) {{
+        state.selectedProposalsForBatch.add(proposalId);
+      }} else {{
+        state.selectedProposalsForBatch.delete(proposalId);
+      }}
+      updateBatchControlsState();
+    }}
+
+    function updateBatchControlsState() {{
+      const total = PROPOSALS.length;
+      const selected = state.selectedProposalsForBatch.size;
+
+      const selCountEl = document.getElementById('batch-selected-count');
+      if (selCountEl) selCountEl.innerText = selected;
+
+      const totCountEl = document.getElementById('batch-total-count');
+      if (totCountEl) totCountEl.innerText = total;
+
+      const chkAll = document.getElementById('checkbox-select-all');
+      if (chkAll) {{
+        chkAll.checked = (total > 0 && selected === total);
+        chkAll.indeterminate = (selected > 0 && selected < total);
+      }}
+
+      const btnApply = document.getElementById('btn-batch-apply');
+      if (btnApply) btnApply.disabled = (selected === 0);
+
+      const btnRevert = document.getElementById('btn-batch-revert');
+      if (btnRevert) btnRevert.disabled = (selected === 0);
+    }}
+
+    function batchApplySelected() {{
+      const selectedIds = Array.from(state.selectedProposalsForBatch);
+      if (selectedIds.length === 0) {{
+        showToast('⚠️ Vui lòng chọn ít nhất một đề xuất!', 'warning');
+        return;
+      }}
+      let count = 0;
+      selectedIds.forEach(pId => {{
+        if (!state.appliedProposals.has(pId)) {{
+          applyProposal(pId, true);
+          count++;
+        }}
+      }});
+      saveStateToLocal();
+      renderAllProposalsList();
+      showToast(`✓ Đã áp dụng ${{count}} đề xuất đã chọn!`, 'success');
+    }}
+
+    function batchRevertSelected() {{
+      const selectedIds = Array.from(state.selectedProposalsForBatch);
+      if (selectedIds.length === 0) {{
+        showToast('⚠️ Vui lòng chọn ít nhất một đề xuất!', 'warning');
+        return;
+      }}
+      let count = 0;
+      selectedIds.forEach(pId => {{
+        if (state.appliedProposals.has(pId)) {{
+          revertProposal(pId, true);
+          count++;
+        }}
+      }});
+      saveStateToLocal();
+      renderAllProposalsList();
+      showToast(`↺ Đã bỏ áp dụng ${{count}} đề xuất đã chọn!`, 'success');
+    }}
+
+    function applyProposalFromList(proposalId) {{
+      applyProposal(proposalId, false);
+      renderAllProposalsList();
+    }}
+
+    function revertProposalFromList(proposalId) {{
+      revertProposal(proposalId, false);
+      renderAllProposalsList();
+    }}
+
+    function inspectSingleProposal(proposalId) {{
+      openDrawer(proposalId);
+    }}
+
+    function updateDrawerTabsUI() {{
+      const countAll = document.getElementById('tab-all-count');
+      if (countAll) countAll.innerText = PROPOSALS.length;
+
+      const footerPropCount = document.getElementById('footer-prop-count');
+      if (footerPropCount) footerPropCount.innerText = PROPOSALS.length;
+
+      const singleBadge = document.getElementById('tab-single-badge');
+      if (singleBadge) {{
+        singleBadge.innerText = state.activeDrawerProposalId ? `#${{state.activeDrawerProposalId}}` : '--';
+      }}
+
+      if (state.isDrawerOpen && state.drawerTab === 'all') {{
+        renderAllProposalsList();
+      }} else if (state.isDrawerOpen && state.drawerTab === 'single' && state.activeDrawerProposalId) {{
+        populateSingleProposalView(state.activeDrawerProposalId);
+      }}
+      updateFooterStats();
+    }}
+
     function renderDrawerActions(proposalId) {{
       const container = document.getElementById('drawer-footer-actions');
       if (!container) return;
@@ -564,27 +894,40 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       const footer = document.querySelector('footer');
       if (!article) return;
       if (isOpen && window.innerWidth >= 1280) {{
-        article.style.marginRight = '510px';
-        if (footer) footer.style.marginRight = '510px';
+        article.style.marginRight = '610px';
+        if (footer) footer.style.marginRight = '610px';
       }} else {{
         article.style.marginRight = '';
         if (footer) footer.style.marginRight = '';
       }}
     }}
 
-    function openDrawer(proposalId) {{
+    function populateSingleProposalView(proposalId) {{
       const p = PROPOSALS.find(x => x.id === proposalId);
       if (!p) return;
 
       state.activeDrawerProposalId = proposalId;
-      state.isDrawerOpen = true;
 
-      document.getElementById('drawer-title').innerText = `Đề xuất nâng tầm #${{p.id}}`;
-      document.getElementById('drawer-meta').innerText = `Dòng tham chiếu: ~${{p.line_approx}} • Khối #${{p.block_idx}}`;
-      document.getElementById('drawer-current-text').innerText = p.current_text;
-      document.getElementById('drawer-proposed-text').innerText = p.proposed_text;
-      document.getElementById('drawer-reason').innerText = p.reason;
-      document.getElementById('drawer-reference').innerText = p.reference;
+      const singleBadge = document.getElementById('tab-single-badge');
+      if (singleBadge) singleBadge.innerText = `#${{p.id}}`;
+
+      const subTitle = document.getElementById('drawer-header-subtitle');
+      if (subTitle) subTitle.innerText = `Chi tiết soi chiếu đề xuất #${{p.id}} (Khối #${{p.block_idx}})`;
+
+      const metaEl = document.getElementById('drawer-meta');
+      if (metaEl) metaEl.innerText = `Dòng tham chiếu: ~${{p.line_approx}} • Khối #${{p.block_idx}}`;
+
+      const currTextEl = document.getElementById('drawer-current-text');
+      if (currTextEl) currTextEl.innerText = p.current_text;
+
+      const propTextEl = document.getElementById('drawer-proposed-text');
+      if (propTextEl) propTextEl.innerText = p.proposed_text;
+
+      const reasonEl = document.getElementById('drawer-reason');
+      if (reasonEl) reasonEl.innerText = p.reason;
+
+      const refEl = document.getElementById('drawer-reference');
+      if (refEl) refEl.innerText = p.reference;
 
       const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
       let badgeHtml = isHuman
@@ -594,30 +937,37 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       if (state.appliedProposals.has(proposalId)) {{
         badgeHtml += ' <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">✓ Đang áp dụng</span>';
       }}
-      document.getElementById('drawer-badge-container').innerHTML = badgeHtml;
+      const badgeCont = document.getElementById('drawer-badge-container');
+      if (badgeCont) badgeCont.innerHTML = badgeHtml;
 
       renderDrawerActions(proposalId);
+    }}
 
-      // Show fixed drawer without closing on outside interaction
+    function openDrawer(proposalId) {{
+      state.activeDrawerProposalId = proposalId;
+      switchDrawerTab('single');
       const drawer = document.getElementById('critic-drawer');
-      drawer.classList.remove('translate-x-full');
-      drawer.classList.add('translate-x-0');
+      if (drawer) {{
+        drawer.classList.remove('translate-x-full');
+        drawer.classList.add('translate-x-0');
+      }}
+      state.isDrawerOpen = true;
       updateLayoutForDrawer(true);
     }}
 
     function closeDrawer() {{
       const drawer = document.getElementById('critic-drawer');
-      drawer.classList.remove('translate-x-0');
-      drawer.classList.add('translate-x-full');
+      if (drawer) {{
+        drawer.classList.remove('translate-x-0');
+        drawer.classList.add('translate-x-full');
+      }}
       state.isDrawerOpen = false;
-      state.activeDrawerProposalId = null;
       updateLayoutForDrawer(false);
     }}
 
     function applyCurrentDrawerProposal() {{
       if (state.activeDrawerProposalId === null) return;
       applyProposal(state.activeDrawerProposalId);
-      // Keep drawer fixed and open so user can inspect or undo anytime!
     }}
 
     function applyProposalToEditMode() {{
@@ -635,7 +985,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       }}
     }}
 
-    function applyProposal(proposalId) {{
+    function applyProposal(proposalId, silent = false) {{
       const p = PROPOSALS.find(x => x.id === proposalId);
       if (!p) return;
 
@@ -702,11 +1052,14 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         }}
 
         saveStateToLocal();
-        showToast(`✓ Đã áp dụng đề xuất #${{proposalId}}!`);
+        if (!silent) {{
+          showToast(`✓ Đã áp dụng đề xuất #${{proposalId}}!`);
+        }}
+        updateDrawerTabsUI();
       }}
     }}
 
-    function revertProposal(proposalId) {{
+    function revertProposal(proposalId, silent = false) {{
       const p = PROPOSALS.find(x => x.id === proposalId);
       if (!p) return;
 
@@ -774,16 +1127,20 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
       updateFooterStats();
       saveStateToLocal();
-      showToast(`↺ Đã hoàn tác đề xuất #${{proposalId}}!`);
+      if (!silent) {{
+        showToast(`↺ Đã hoàn tác đề xuất #${{proposalId}}!`);
+      }}
+      updateDrawerTabsUI();
     }}
 
     function applyAllProposals() {{
       PROPOSALS.forEach(p => {{
-        applyProposal(p.id);
+        applyProposal(p.id, true);
       }});
+      saveStateToLocal();
+      renderAllProposalsList();
       showToast(`✓ Đã áp dụng toàn bộ ${{PROPOSALS.length}} đề xuất! (Có thể hoàn tác từng đoạn)`, 'success');
     }}
-
     function revertBlockToOriginal(blockIdx) {{
       const textarea = document.getElementById(`textarea-${{blockIdx}}`);
       if (!textarea) return;
@@ -1175,8 +1532,13 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         // Tái tạo lại toàn bộ blocks của chương mới trong DOM
         rebuildArticleContainer();
 
+        state.selectedProposalsForBatch.clear();
+        state.expandedAccordionIds.clear();
+        state.activeDrawerProposalId = null;
+
         // Đóng Drawer
         closeDrawer();
+        updateDrawerTabsUI();
 
         updateFooterStats();
         window.scrollTo({{ top: 0, behavior: 'smooth' }});
@@ -1614,6 +1976,8 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
     window.addEventListener('DOMContentLoaded', async () => {{
       updateFooterStats();
       syncInitialEditedUI();
+      renderAllProposalsList();
+      updateDrawerTabsUI();
       setTimeout(autoResizeAllTextareas, 50);
       setTimeout(autoResizeAllTextareas, 300);
       if (document.fonts && document.fonts.ready) {{

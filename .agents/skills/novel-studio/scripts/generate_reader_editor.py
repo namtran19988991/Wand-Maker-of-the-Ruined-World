@@ -1,0 +1,1888 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Generate Interactive Light Novel Reader & Studio HTML.
+Biến file chương truyện .md và audit.json thành một giao diện Đọc & Biên Tập Trực Quan:
+- Typography chuẩn Web Novel dễ đọc.
+- Bấm ✏️ sửa trực tiếp từng đoạn văn (Inline Editing).
+- Drawer trượt cạnh phải xem gợi ý nâng tầm của Subagent và áp dụng 1 chạm.
+- Nút [💾 Lưu vào file .md] kết nối trực tiếp với serve_editor.py.
+"""
+
+import sys
+import json
+import html
+import re
+from pathlib import Path
+
+HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' * data: blob: http://127.0.0.1:* http://localhost:*; connect-src * http://127.0.0.1:* http://localhost:* https://www.gstatic.com;">
+  <title>Chương {chapter} — Studio Đọc & Biên Tập Trực Quan</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {{
+      --bg-reader: #0b0f19;
+      --card-reader: #131b2e;
+      --border-reader: #1e293b;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+    }}
+    body {{
+      background-color: var(--bg-reader);
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }}
+    .font-novel-serif {{
+      font-family: 'Merriweather', 'Georgia', 'Cambria', serif;
+    }}
+    .font-novel-sans {{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }}
+    .custom-scroll::-webkit-scrollbar {{
+      width: 6px;
+    }}
+    .custom-scroll::-webkit-scrollbar-thumb {{
+      background-color: #334155;
+      border-radius: 9999px;
+    }}
+    @keyframes pulse-subtle {{
+      0%, 100% {{ opacity: 1; }}
+      50% {{ opacity: 0.6; }}
+    }}
+    .animate-pulse-subtle {{
+      animation: pulse-subtle 2.5s infinite;
+    }}
+    textarea.block-text-content {{
+      field-sizing: content;
+      resize: none;
+      overflow-y: hidden;
+      background: transparent;
+      border: none;
+      outline: none;
+      box-shadow: none;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      display: block;
+      line-height: 1.85;
+      font-family: inherit;
+      color: inherit;
+      cursor: text;
+    }}
+    textarea.block-text-content:focus {{
+      outline: none;
+      box-shadow: none;
+      border: none;
+    }}
+  </style>
+</head>
+<body class="min-h-screen antialiased flex flex-col selection:bg-indigo-500 selection:text-white">
+
+  <!-- Sticky Top Navigation & Settings Bar -->
+  <header class="sticky top-0 z-40 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-4 py-3 shadow-md">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Title & Chapter Info -->
+      <div class="flex items-center gap-3">
+        <a href="#top" class="flex items-center gap-2">
+          <span class="text-xl">📖</span>
+          <span class="text-base md:text-lg font-bold text-white tracking-wide">Studio Đọc & Biên Tập</span>
+        </a>
+        <!-- Chapter Selector Dropdown Container -->
+        <div class="relative inline-block text-left" id="chapter-selector-container">
+          <button id="btn-chapter-dropdown" onclick="toggleChapterMenu(event)" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs md:text-sm font-semibold bg-slate-800 hover:bg-slate-700/80 text-indigo-300 hover:text-white border border-indigo-500/40 shadow-sm transition active:scale-95" title="Chọn chương để xem và chỉnh sửa (Tự động nạp danh sách mới nhất)">
+            <span class="text-sm">📚</span>
+            <span id="current-chapter-display">Chương {chapter}</span>
+            <svg id="chapter-caret" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+
+          <!-- Dropdown Popover -->
+          <div id="chapter-menu-dropdown" class="hidden absolute left-0 mt-2 w-80 md:w-96 max-h-[490px] bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl z-50 flex flex-col overflow-hidden backdrop-blur-xl">
+            <!-- Header with Search & Live Refresh -->
+            <div class="p-3 border-b border-slate-800 bg-slate-950/80 flex items-center gap-2">
+              <div class="relative flex-1">
+                <span class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-slate-500 text-xs">🔍</span>
+                <input type="text" id="chapter-search-input" oninput="filterChapterList(this.value)" placeholder="Tìm số chương hoặc tiêu đề..." class="w-full pl-8 pr-2 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+              </div>
+              <button onclick="fetchChaptersList(true)" title="Quét nạp lại danh sách chương từ dự án" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center justify-center">
+                <span id="chapter-refresh-icon" class="text-xs">🔄</span>
+              </button>
+            </div>
+
+            <!-- Chapter Items List -->
+            <div id="chapter-items-list" class="flex-1 overflow-y-auto custom-scroll p-2 space-y-1 max-h-[350px]">
+              <div class="py-6 text-center text-xs text-slate-400">
+                <span class="animate-spin inline-block mr-1.5">⏳</span> Đang nạp danh sách chương...
+              </div>
+            </div>
+
+            <!-- Footer summary -->
+            <div class="px-3 py-2 border-t border-slate-800 bg-slate-950/90 text-[11px] text-slate-400 flex items-center justify-between">
+              <span id="chapter-count-text">0 chương</span>
+              <span class="text-slate-500 text-[10px]">Tự động cập nhật thời gian thực</span>
+            </div>
+          </div>
+        </div>
+        <div id="server-status-pill" class="flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-ping"></span>
+          <span id="server-status-text">Server: Sẵn sàng</span>
+        </div>
+      </div>
+
+      <!-- Quick Reader Settings (Font, Size, Width) -->
+      <div class="flex items-center gap-2 text-xs">
+        <!-- Font Family Toggle -->
+        <div class="bg-slate-800 p-0.5 rounded-lg border border-slate-700 flex items-center">
+          <button onclick="setFontFamily('serif')" id="btn-font-serif" class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition">
+            Serif
+          </button>
+          <button onclick="setFontFamily('sans')" id="btn-font-sans" class="px-2.5 py-1 rounded-md font-sans font-bold text-white bg-indigo-600 transition">
+            Sans
+          </button>
+        </div>
+
+        <!-- Font Size Adjust -->
+        <div class="bg-slate-800 p-0.5 rounded-lg border border-slate-700 flex items-center">
+          <button onclick="changeFontSize(-1)" class="px-2 py-1 text-slate-300 hover:text-white transition" title="Giảm cỡ chữ">A-</button>
+          <span id="font-size-label" class="px-1.5 text-slate-400 font-mono">16px</span>
+          <button onclick="changeFontSize(1)" class="px-2 py-1 text-slate-300 hover:text-white transition" title="Tăng cỡ chữ">A+</button>
+        </div>
+
+        <!-- Column Width Toggle -->
+        <button onclick="toggleReaderWidth()" id="btn-width-toggle" class="bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 px-2.5 py-1.5 rounded-lg transition" title="Đổi độ rộng khung đọc">
+          ↔ Khung vừa
+        </button>
+
+        <!-- Reload from .md file -->
+        <button onclick="syncFromDisk(false)" id="btn-sync-disk" class="bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 px-2.5 py-1.5 rounded-lg transition flex items-center gap-1 font-medium" title="Nạp lại nội dung mới nhất trực tiếp từ file Markdown trên ổ đĩa">
+          <span id="sync-icon">🔄</span>
+          <span>Nạp từ .md</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Novel Reader Container -->
+  <main class="flex-1 py-8 px-4" id="top">
+    <article id="reader-article" class="max-w-3xl mx-auto transition-all duration-300 space-y-4 font-novel-sans">
+      {blocks_html}
+    </article>
+  </main>
+
+  <!-- Sticky Bottom Save & Action Bar -->
+  <footer class="sticky bottom-4 z-30 max-w-4xl mx-auto w-[95%] bg-slate-900/95 backdrop-blur-md border border-slate-700/80 rounded-2xl p-4 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-4">
+    <!-- Live Stats -->
+    <div class="flex items-center gap-4 text-xs">
+      <div class="flex items-center gap-2">
+        <span class="text-slate-400">Đã chỉnh sửa:</span>
+        <span id="stat-edited-count" class="font-bold text-indigo-400 text-sm">0</span>
+        <span class="text-slate-500">đoạn</span>
+      </div>
+      <div class="h-4 w-px bg-slate-700"></div>
+      <div class="flex items-center gap-2">
+        <span class="text-slate-400">Đề xuất BTV:</span>
+        <span id="stat-proposals-applied" class="font-bold text-emerald-400 text-sm">0</span>
+        <span class="text-slate-500">/ <span id="stat-proposals-total">{total_proposals}</span> đã duyệt</span>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
+      <button onclick="saveAllToMarkdown()" id="btn-save-md" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs md:text-sm shadow-lg shadow-indigo-600/30 transition active:scale-95">
+        <span id="save-icon">💾</span>
+        <span id="save-text">Lưu Vào File {chapter}.md</span>
+      </button>
+
+      <button onclick="applyAllProposals()" class="px-3 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-400 border border-emerald-500/30 text-xs font-semibold transition" title="Áp dụng toàn bộ đề xuất của BTV">
+        ⚡ Áp Dụng Tất Cả
+      </button>
+
+      <button onclick="resetToOriginal()" class="px-2.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-slate-200 border border-slate-700 text-xs transition" title="Khôi phục nguyên bản">
+        ↺ Gốc
+      </button>
+
+      <button onclick="manualDownloadBackup()" class="px-2.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-slate-200 border border-slate-700 text-xs transition" title="Tải bản sao Markdown dự phòng về máy (không ghi đè dự án)">
+        📥 Bản sao
+      </button>
+
+      <button onclick="finishSession()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-emerald-600/30 text-slate-300 hover:text-emerald-400 border border-slate-700 text-xs font-semibold transition" title="Xác nhận hoàn tất phiên biên tập">
+        ✓ Hoàn Tất
+      </button>
+    </div>
+  </footer>
+
+  <!-- Fixed Side Panel: Critic Proposal Details (Persistent until closed via [✕] button) -->
+  <div id="drawer-backdrop" class="hidden"></div>
+  <aside id="critic-drawer" class="fixed top-0 right-0 z-40 h-full w-full sm:w-[480px] md:w-[500px] bg-slate-900/98 backdrop-blur-md border-l border-slate-800 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 border-b border-slate-800 flex items-center justify-between bg-slate-900">
+      <div class="flex items-center gap-2.5">
+        <span class="text-xl">💡</span>
+        <div>
+          <h2 class="text-base font-bold text-white" id="drawer-title">Đề xuất của Biên tập viên</h2>
+          <div class="text-xs text-slate-400" id="drawer-meta">Dòng tham chiếu ~0</div>
+        </div>
+      </div>
+      <button onclick="closeDrawer()" class="h-8 w-8 rounded-lg bg-slate-800 hover:bg-rose-900/50 text-slate-400 hover:text-rose-300 flex items-center justify-center transition border border-slate-700" title="Đóng bảng gợi ý (✕)">
+        ✕
+      </button>
+    </div>
+
+    <!-- Drawer Body -->
+    <div class="flex-1 overflow-y-auto p-5 space-y-5 custom-scroll">
+      <!-- Badge Category -->
+      <div id="drawer-badge-container"></div>
+
+      <!-- Before / After Diff Cards -->
+      <div class="space-y-3 text-sm">
+        <div class="p-4 rounded-xl bg-rose-950/20 border border-rose-900/40 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-rose-400 flex items-center gap-1.5">
+            <span>❌ Bản dịch hiện tại</span>
+          </div>
+          <div id="drawer-current-text" class="text-slate-300 leading-relaxed font-sans text-[14px] whitespace-pre-line"></div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-emerald-950/25 border border-emerald-900/40 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+            <span>✅ Đề xuất nâng tầm (Biên tập viên)</span>
+          </div>
+          <div id="drawer-proposed-text" class="text-emerald-100 leading-relaxed font-sans text-[14px] font-medium whitespace-pre-line"></div>
+        </div>
+      </div>
+
+      <!-- Reason & Reference -->
+      <div class="p-4 rounded-xl bg-slate-800/40 border border-slate-800 space-y-2 text-xs">
+        <div>
+          <span class="font-bold text-slate-400 uppercase tracking-wider">Lý do cải thiện:</span>
+          <p id="drawer-reason" class="text-slate-300 mt-1 leading-relaxed"></p>
+        </div>
+        <div class="pt-2 border-t border-slate-800">
+          <span class="font-bold text-slate-400 uppercase tracking-wider">Tham chiếu:</span>
+          <p id="drawer-reference" class="text-indigo-400 font-mono mt-0.5"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawer Footer Actions -->
+    <div id="drawer-footer-actions" class="p-4 border-t border-slate-800 bg-slate-900/90 flex items-center gap-2 justify-end">
+      <button onclick="closeDrawer()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+        ✕ Bỏ qua
+      </button>
+      <button onclick="applyProposalToEditMode()" class="px-4 py-2.5 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 text-sky-300 border border-sky-500/30 text-xs font-semibold transition">
+        ✍️ Áp Dụng & Sửa Thêm
+      </button>
+      <button onclick="applyCurrentDrawerProposal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-lg shadow-emerald-600/20 transition active:scale-95">
+        ⚡ Áp Dụng Ngay
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-6 right-6 z-50 transform transition-all duration-300 opacity-0 translate-y-[-10px] pointer-events-none bg-emerald-500 text-slate-950 font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm max-w-md border border-emerald-400">
+    <span id="toast-icon">✓</span>
+    <span id="toast-message">Đã lưu thành công!</span>
+  </div>
+
+  <script>
+    // State Management
+    let CHAPTER = String({chapter});
+    const INITIAL_BLOCKS = {blocks_json};
+    let PROPOSALS = {proposals_json};
+
+    let state = {{
+      blocks: [...INITIAL_BLOCKS],
+      originalTexts: INITIAL_BLOCKS.map(b => (b.type === 'heading' ? (b.text || '').replace(/^#+\s*/, '').trim() : (b.text || '').trim())),
+      preProposalTexts: {{}},
+      editedIndices: new Set(),
+      appliedProposals: new Set(),
+      activeDrawerProposalId: null,
+      isDrawerOpen: false,
+      fontSize: 16,
+      fontFamily: 'sans',
+      isWide: false,
+      serverPort: {server_port}
+    }};
+
+    function getCacheKey() {{
+      return `novel_studio_ch_${{CHAPTER}}`;
+    }}
+
+    // Check LocalStorage cache
+    const cached = localStorage.getItem(getCacheKey());
+    if (cached) {{
+      try {{
+        const parsed = JSON.parse(cached);
+        if (parsed.blocks && parsed.blocks.length === INITIAL_BLOCKS.length) {{
+          state.blocks = parsed.blocks;
+          state.editedIndices = new Set(parsed.editedIndices || []);
+          state.appliedProposals = new Set(parsed.appliedProposals || []);
+          state.preProposalTexts = parsed.preProposalTexts || {{}};
+        }}
+      }} catch (e) {{
+        console.warn('Lỗi đọc cache:', e);
+      }}
+    }}
+
+    function saveStateToLocal() {{
+      localStorage.setItem(getCacheKey(), JSON.stringify({{
+        blocks: state.blocks,
+        editedIndices: Array.from(state.editedIndices),
+        appliedProposals: Array.from(state.appliedProposals),
+        preProposalTexts: state.preProposalTexts
+      }}));
+      updateFooterStats();
+    }}
+
+    function updateFooterStats() {{
+      const editEl = document.getElementById('stat-edited-count');
+      if (editEl) editEl.innerText = state.editedIndices.size;
+      const propAppliedEl = document.getElementById('stat-proposals-applied');
+      if (propAppliedEl) propAppliedEl.innerText = state.appliedProposals.size;
+      const propTotalEl = document.getElementById('stat-proposals-total');
+      if (propTotalEl) propTotalEl.innerText = PROPOSALS.length;
+    }}
+
+    // Font & Display Controls
+    function setFontFamily(type) {{
+      state.fontFamily = type;
+      const article = document.getElementById('reader-article');
+      const btnSerif = document.getElementById('btn-font-serif');
+      const btnSans = document.getElementById('btn-font-sans');
+
+      if (type === 'serif') {{
+        article.classList.remove('font-novel-sans');
+        article.classList.add('font-novel-serif');
+        btnSerif.className = "px-2.5 py-1 rounded-md font-serif font-bold text-white bg-indigo-600 transition";
+        btnSans.className = "px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition";
+        document.querySelectorAll('textarea.block-text-content').forEach(el => {{
+          el.classList.remove('font-sans');
+          el.classList.add('font-serif');
+        }});
+      }} else {{
+        article.classList.remove('font-novel-serif');
+        article.classList.add('font-novel-sans');
+        btnSans.className = "px-2.5 py-1 rounded-md font-sans font-bold text-white bg-indigo-600 transition";
+        btnSerif.className = "px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition";
+        document.querySelectorAll('textarea.block-text-content').forEach(el => {{
+          el.classList.remove('font-serif');
+          el.classList.add('font-sans');
+        }});
+      }}
+    }}
+
+    function changeFontSize(delta) {{
+      state.fontSize = Math.max(14, Math.min(22, state.fontSize + delta));
+      document.getElementById('font-size-label').innerText = `${{state.fontSize}}px`;
+      document.querySelectorAll('textarea.block-text-content').forEach(el => {{
+        const blockEl = el.closest('[data-block-idx]');
+        if (blockEl && blockEl.getAttribute('data-block-idx') !== '0') {{
+          el.style.fontSize = `${{state.fontSize}}px`;
+          autoResizeTextarea(el);
+        }}
+      }});
+    }}
+
+    function toggleReaderWidth() {{
+      state.isWide = !state.isWide;
+      const article = document.getElementById('reader-article');
+      const btn = document.getElementById('btn-width-toggle');
+      if (state.isWide) {{
+        article.className = "max-w-5xl mx-auto transition-all duration-300 space-y-4";
+        btn.innerText = "↔ Khung rộng";
+      }} else {{
+        article.className = "max-w-3xl mx-auto transition-all duration-300 space-y-4";
+        btn.innerText = "↔ Khung vừa";
+      }}
+    }}
+
+    // Direct Textarea Auto-Resize & Input Controls
+    function autoResizeTextarea(el) {{
+      if (!el) return;
+      el.style.height = 'auto';
+      el.style.height = `${{el.scrollHeight}}px`;
+    }}
+
+    function autoResizeAllTextareas() {{
+      document.querySelectorAll('textarea.block-text-content').forEach(el => autoResizeTextarea(el));
+    }}
+
+    function focusBlockTextarea(idx, event) {{
+      if (event && (event.target.tagName === 'BUTTON' || event.target.closest('button'))) return;
+      const textarea = document.getElementById(`textarea-${{idx}}`);
+      if (textarea && (!event || event.target !== textarea)) {{
+        textarea.focus();
+      }}
+    }}
+
+    function handleBlockInput(idx) {{
+      const textarea = document.getElementById(`textarea-${{idx}}`);
+      if (!textarea) return;
+
+      autoResizeTextarea(textarea);
+
+      const blockEl = document.getElementById(`block-${{idx}}`);
+      const badgeEl = document.getElementById(`edited-badge-${{idx}}`);
+      const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
+      const orig = (state.originalTexts[idx] || '').trim();
+      const currentVal = (textarea.value || '').trim();
+
+      const isHeading = state.blocks[idx] && state.blocks[idx].type === 'heading';
+      const hasProps = state.blocks[idx] && state.blocks[idx].proposals && state.blocks[idx].proposals.length > 0;
+
+      const isModified = currentVal !== orig;
+
+      if (isModified) {{
+        state.editedIndices.add(idx);
+        if (blockEl) {{
+          blockEl.classList.remove('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40', 'border-indigo-500/30', 'bg-indigo-950/10');
+          blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+        }}
+        if (badgeEl) badgeEl.classList.remove('hidden');
+        if (revertBtn) revertBtn.classList.remove('hidden');
+      }} else {{
+        state.editedIndices.delete(idx);
+        if (blockEl) {{
+          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          if (hasProps && !state.appliedProposals.has(idx)) {{
+            blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+          }} else {{
+            blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+          }}
+        }}
+        if (badgeEl) badgeEl.classList.add('hidden');
+        if (revertBtn) revertBtn.classList.add('hidden');
+      }}
+
+      // Keep state.blocks[idx].text synchronized
+      if (state.blocks[idx]) {{
+        state.blocks[idx].text = isHeading ? ('# ' + currentVal) : textarea.value;
+      }}
+
+      saveStateToLocal();
+    }}
+
+    function handleBlockKeydown(event, idx) {{
+      if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') {{
+        event.preventDefault();
+        saveAllToMarkdown();
+      }}
+    }}
+
+    function syncInitialEditedUI() {{
+      state.blocks.forEach((b, idx) => {{
+        const textarea = document.getElementById(`textarea-${{idx}}`);
+        if (!textarea) return;
+
+        if (b.type === 'heading') {{
+          textarea.value = (b.text || '').replace(/^#+\s*/, '').trim();
+        }} else if (b.type !== 'separator') {{
+          textarea.value = b.text || '';
+        }}
+
+        autoResizeTextarea(textarea);
+
+        const orig = (state.originalTexts[idx] || '').trim();
+        const curr = (textarea.value || '').trim();
+        const hasAppliedProp = (b.proposals || []).some(pr => state.appliedProposals.has(pr.id));
+
+        if (state.editedIndices.has(idx) || (curr !== orig && curr.length > 0) || hasAppliedProp) {{
+          state.editedIndices.add(idx);
+          const blockEl = document.getElementById(`block-${{idx}}`);
+          const badgeEl = document.getElementById(`edited-badge-${{idx}}`);
+          const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
+          if (blockEl) {{
+            blockEl.classList.remove('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40', 'border-indigo-500/30', 'bg-indigo-950/10');
+            blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          }}
+          if (badgeEl) {{
+            const appliedP = (b.proposals || []).find(pr => state.appliedProposals.has(pr.id));
+            if (appliedP) {{
+              badgeEl.innerHTML = `✨ Đã áp dụng đề xuất #${{appliedP.id}}`;
+            }} else {{
+              badgeEl.innerHTML = `✏️ Đã sửa`;
+            }}
+            badgeEl.classList.remove('hidden');
+          }}
+          if (revertBtn) revertBtn.classList.remove('hidden');
+        }}
+      }});
+
+      // Restore proposal pill styling
+      state.appliedProposals.forEach(pId => {{
+        const btnProposal = document.getElementById(`btn-proposal-${{pId}}`);
+        if (btnProposal) {{
+          btnProposal.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/30 text-emerald-300 border border-emerald-500/60 font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm";
+          btnProposal.innerHTML = `<span>✓ Đã áp dụng #${{pId}}</span>`;
+        }}
+        const btnActionProp = document.getElementById(`btn-action-prop-${{pId}}`);
+        if (btnActionProp) {{
+          btnActionProp.className = "text-xs px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white font-medium transition shadow-sm";
+          btnActionProp.innerHTML = `✓ Gợi ý #${{pId}}`;
+        }}
+      }});
+
+      updateFooterStats();
+    }}
+
+    // Critic Drawer Controls
+    function renderDrawerActions(proposalId) {{
+      const container = document.getElementById('drawer-footer-actions');
+      if (!container) return;
+      const isApplied = state.appliedProposals.has(proposalId);
+      if (isApplied) {{
+        container.innerHTML = `
+          <button onclick="closeDrawer()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+            ✕ Đóng
+          </button>
+          <button onclick="applyProposalToEditMode()" class="px-4 py-2.5 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 text-sky-300 border border-sky-500/30 text-xs font-semibold transition">
+            ✍️ Chỉnh Sửa Tiếp
+          </button>
+          <button onclick="revertProposal(${{proposalId}})" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold shadow-lg shadow-amber-500/20 transition active:scale-95">
+            ↺ Hoàn Tác Đề Xuất
+          </button>
+        `;
+      }} else {{
+        container.innerHTML = `
+          <button onclick="closeDrawer()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+            ✕ Bỏ qua
+          </button>
+          <button onclick="applyProposalToEditMode()" class="px-4 py-2.5 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 text-sky-300 border border-sky-500/30 text-xs font-semibold transition">
+            ✍️ Áp Dụng & Sửa Thêm
+          </button>
+          <button onclick="applyCurrentDrawerProposal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-lg shadow-emerald-600/20 transition active:scale-95">
+            ⚡ Áp Dụng Ngay
+          </button>
+        `;
+      }}
+    }}
+
+    function updateLayoutForDrawer(isOpen) {{
+      const article = document.getElementById('reader-article');
+      const footer = document.querySelector('footer');
+      if (!article) return;
+      if (isOpen && window.innerWidth >= 1280) {{
+        article.style.marginRight = '510px';
+        if (footer) footer.style.marginRight = '510px';
+      }} else {{
+        article.style.marginRight = '';
+        if (footer) footer.style.marginRight = '';
+      }}
+    }}
+
+    function openDrawer(proposalId) {{
+      const p = PROPOSALS.find(x => x.id === proposalId);
+      if (!p) return;
+
+      state.activeDrawerProposalId = proposalId;
+      state.isDrawerOpen = true;
+
+      document.getElementById('drawer-title').innerText = `Đề xuất nâng tầm #${{p.id}}`;
+      document.getElementById('drawer-meta').innerText = `Dòng tham chiếu: ~${{p.line_approx}} • Khối #${{p.block_idx}}`;
+      document.getElementById('drawer-current-text').innerText = p.current_text;
+      document.getElementById('drawer-proposed-text').innerText = p.proposed_text;
+      document.getElementById('drawer-reason').innerText = p.reason;
+      document.getElementById('drawer-reference').innerText = p.reference;
+
+      const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+      let badgeHtml = isHuman
+        ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Mẫu Vàng human-samples</span>'
+        : '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 4 Trụ Cột / Anti-AI</span>';
+
+      if (state.appliedProposals.has(proposalId)) {{
+        badgeHtml += ' <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">✓ Đang áp dụng</span>';
+      }}
+      document.getElementById('drawer-badge-container').innerHTML = badgeHtml;
+
+      renderDrawerActions(proposalId);
+
+      // Show fixed drawer without closing on outside interaction
+      const drawer = document.getElementById('critic-drawer');
+      drawer.classList.remove('translate-x-full');
+      drawer.classList.add('translate-x-0');
+      updateLayoutForDrawer(true);
+    }}
+
+    function closeDrawer() {{
+      const drawer = document.getElementById('critic-drawer');
+      drawer.classList.remove('translate-x-0');
+      drawer.classList.add('translate-x-full');
+      state.isDrawerOpen = false;
+      state.activeDrawerProposalId = null;
+      updateLayoutForDrawer(false);
+    }}
+
+    function applyCurrentDrawerProposal() {{
+      if (state.activeDrawerProposalId === null) return;
+      applyProposal(state.activeDrawerProposalId);
+      // Keep drawer fixed and open so user can inspect or undo anytime!
+    }}
+
+    function applyProposalToEditMode() {{
+      if (state.activeDrawerProposalId === null) return;
+      const p = PROPOSALS.find(x => x.id === state.activeDrawerProposalId);
+      if (!p) return;
+
+      const blockIdx = p.block_idx;
+      applyProposal(p.id);
+
+      const textarea = document.getElementById(`textarea-${{blockIdx}}`);
+      if (textarea) {{
+        textarea.focus();
+        textarea.scrollIntoView({{ behavior: 'smooth', block: 'center' }});
+      }}
+    }}
+
+    function applyProposal(proposalId) {{
+      const p = PROPOSALS.find(x => x.id === proposalId);
+      if (!p) return;
+
+      const blockIdx = p.block_idx;
+      if (blockIdx !== undefined && state.blocks[blockIdx]) {{
+        const textarea = document.getElementById(`textarea-${{blockIdx}}`);
+        const currentBlockText = textarea ? textarea.value : state.blocks[blockIdx].text;
+
+        // 1. Save pre-proposal text for reliable undo
+        if (state.preProposalTexts[proposalId] === undefined) {{
+          state.preProposalTexts[proposalId] = currentBlockText;
+        }}
+
+        // 2. Compute new proposed text
+        let newText = currentBlockText;
+        if (p.current_text && currentBlockText.includes(p.current_text.trim())) {{
+          newText = currentBlockText.replace(p.current_text.trim(), p.proposed_text.trim());
+        }} else {{
+          newText = p.proposed_text.trim();
+        }}
+
+        if (textarea) {{
+          textarea.value = newText;
+          autoResizeTextarea(textarea);
+        }}
+        state.blocks[blockIdx].text = newText;
+
+        // 3. Register modified & applied state
+        state.appliedProposals.add(proposalId);
+        state.editedIndices.add(blockIdx);
+
+        // 4. Force GREEN BORDER on block
+        const blockEl = document.getElementById(`block-${{blockIdx}}`);
+        if (blockEl) {{
+          blockEl.classList.remove('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40', 'border-indigo-500/30', 'bg-indigo-950/10');
+          blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+        }}
+
+        // 5. Show Badge & Revert Button on Block
+        const badgeEl = document.getElementById(`edited-badge-${{blockIdx}}`);
+        if (badgeEl) {{
+          badgeEl.innerHTML = `✨ Đã áp dụng đề xuất #${{proposalId}}`;
+          badgeEl.classList.remove('hidden');
+        }}
+        const revertBtn = document.getElementById(`btn-revert-${{blockIdx}}`);
+        if (revertBtn) {{
+          revertBtn.classList.remove('hidden');
+        }}
+
+        // 6. Update Proposal Pill UI
+        const btnProposal = document.getElementById(`btn-proposal-${{proposalId}}`);
+        if (btnProposal) {{
+          btnProposal.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/30 text-emerald-300 border border-emerald-500/60 font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm";
+          btnProposal.innerHTML = `<span>✓ Đã áp dụng #${{proposalId}}</span>`;
+        }}
+        const btnActionProp = document.getElementById(`btn-action-prop-${{proposalId}}`);
+        if (btnActionProp) {{
+          btnActionProp.className = "text-xs px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white font-medium transition shadow-sm";
+          btnActionProp.innerHTML = `✓ Gợi ý #${{proposalId}}`;
+        }}
+
+        if (state.activeDrawerProposalId === proposalId) {{
+          renderDrawerActions(proposalId);
+        }}
+
+        saveStateToLocal();
+        showToast(`✓ Đã áp dụng đề xuất #${{proposalId}}!`);
+      }}
+    }}
+
+    function revertProposal(proposalId) {{
+      const p = PROPOSALS.find(x => x.id === proposalId);
+      if (!p) return;
+
+      const blockIdx = p.block_idx;
+      if (blockIdx === undefined || !state.blocks[blockIdx]) return;
+
+      const textarea = document.getElementById(`textarea-${{blockIdx}}`);
+      const prevText = state.preProposalTexts[proposalId] !== undefined
+        ? state.preProposalTexts[proposalId]
+        : (state.originalTexts[blockIdx] || p.current_text || '');
+
+      if (textarea) {{
+        textarea.value = prevText;
+        autoResizeTextarea(textarea);
+      }}
+      state.blocks[blockIdx].text = prevText;
+      delete state.preProposalTexts[proposalId];
+      state.appliedProposals.delete(proposalId);
+
+      // Check if block has any remaining edits
+      const orig = (state.originalTexts[blockIdx] || '').trim();
+      const curr = (prevText || '').trim();
+      const hasOtherApplied = (state.blocks[blockIdx].proposals || []).some(pr => state.appliedProposals.has(pr.id));
+      const isStillEdited = (curr !== orig) || hasOtherApplied;
+
+      const blockEl = document.getElementById(`block-${{blockIdx}}`);
+      const badgeEl = document.getElementById(`edited-badge-${{blockIdx}}`);
+      const revertBtn = document.getElementById(`btn-revert-${{blockIdx}}`);
+
+      if (isStillEdited) {{
+        state.editedIndices.add(blockIdx);
+        if (badgeEl) badgeEl.innerHTML = `✏️ Đã sửa`;
+      }} else {{
+        state.editedIndices.delete(blockIdx);
+        if (blockEl) {{
+          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          const hasProps = (state.blocks[blockIdx].proposals || []).some(pr => !state.appliedProposals.has(pr.id));
+          if (hasProps) {{
+            blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+          }} else {{
+            blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+          }}
+        }}
+        if (badgeEl) badgeEl.classList.add('hidden');
+        if (revertBtn) revertBtn.classList.add('hidden');
+      }}
+
+      // Restore proposal button styling
+      const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+      const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+      const btnProposal = document.getElementById(`btn-proposal-${{proposalId}}`);
+      if (btnProposal) {{
+        btnProposal.className = `text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm`;
+        btnProposal.innerHTML = `<span>💡 Đề xuất #${{proposalId}}</span>`;
+      }}
+      const btnActionProp = document.getElementById(`btn-action-prop-${{proposalId}}`);
+      if (btnActionProp) {{
+        btnActionProp.className = `text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm`;
+        btnActionProp.innerHTML = `💡 Gợi ý #${{proposalId}}`;
+      }}
+
+      if (state.activeDrawerProposalId === proposalId) {{
+        renderDrawerActions(proposalId);
+      }}
+
+      updateFooterStats();
+      saveStateToLocal();
+      showToast(`↺ Đã hoàn tác đề xuất #${{proposalId}}!`);
+    }}
+
+    function applyAllProposals() {{
+      PROPOSALS.forEach(p => {{
+        applyProposal(p.id);
+      }});
+      showToast(`✓ Đã áp dụng toàn bộ ${{PROPOSALS.length}} đề xuất! (Có thể hoàn tác từng đoạn)`, 'success');
+    }}
+
+    function revertBlockToOriginal(blockIdx) {{
+      const textarea = document.getElementById(`textarea-${{blockIdx}}`);
+      if (!textarea) return;
+
+      const origText = state.originalTexts[blockIdx] || '';
+      textarea.value = origText;
+      autoResizeTextarea(textarea);
+
+      if (state.blocks[blockIdx]) {{
+        state.blocks[blockIdx].text = state.blocks[blockIdx].type === 'heading' ? ('# ' + origText) : origText;
+      }}
+
+      // Unapply all proposals for this block
+      if (state.blocks[blockIdx] && state.blocks[blockIdx].proposals) {{
+        state.blocks[blockIdx].proposals.forEach(p => {{
+          state.appliedProposals.delete(p.id);
+          delete state.preProposalTexts[p.id];
+          const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+          const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+          const btnProposal = document.getElementById(`btn-proposal-${{p.id}}`);
+          if (btnProposal) {{
+            btnProposal.className = `text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm`;
+            btnProposal.innerHTML = `<span>💡 Đề xuất #${{p.id}}</span>`;
+          }}
+          const btnActionProp = document.getElementById(`btn-action-prop-${{p.id}}`);
+          if (btnActionProp) {{
+            btnActionProp.className = `text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm`;
+            btnActionProp.innerHTML = `💡 Gợi ý #${{p.id}}`;
+          }}
+        }});
+      }}
+
+      state.editedIndices.delete(blockIdx);
+
+      const blockEl = document.getElementById(`block-${{blockIdx}}`);
+      if (blockEl) {{
+        blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+        const hasProps = state.blocks[blockIdx].proposals && state.blocks[blockIdx].proposals.length > 0;
+        if (hasProps) {{
+          blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+        }} else {{
+          blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+        }}
+      }}
+
+      const badgeEl = document.getElementById(`edited-badge-${{blockIdx}}`);
+      if (badgeEl) badgeEl.classList.add('hidden');
+      const revertBtn = document.getElementById(`btn-revert-${{blockIdx}}`);
+      if (revertBtn) revertBtn.classList.add('hidden');
+
+      if (state.activeDrawerProposalId !== null) {{
+        renderDrawerActions(state.activeDrawerProposalId);
+      }}
+
+      updateFooterStats();
+      saveStateToLocal();
+      showToast('↺ Đã khôi phục đoạn ban đầu!', 'success');
+    }}
+
+    function resetToOriginal() {{
+      if (!confirm('Bạn có chắc muốn khôi phục toàn bộ về bản gốc ban đầu không?')) return;
+      state.blocks = JSON.parse(JSON.stringify(INITIAL_BLOCKS));
+      state.editedIndices.clear();
+      state.appliedProposals.clear();
+      state.preProposalTexts = {{}};
+      localStorage.removeItem(CACHE_KEY);
+
+      state.blocks.forEach((b, idx) => {{
+        const textarea = document.getElementById(`textarea-${{idx}}`);
+        if (textarea) {{
+          if (b.type === 'heading') {{
+            textarea.value = (b.text || '').replace(/^#+\s*/, '').trim();
+          }} else if (b.type !== 'separator') {{
+            textarea.value = b.text || '';
+          }}
+          autoResizeTextarea(textarea);
+        }}
+        const blockEl = document.getElementById(`block-${{idx}}`);
+        if (blockEl) {{
+          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          const hasProps = b.proposals && b.proposals.length > 0;
+          if (hasProps) {{
+            blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+          }} else {{
+            blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+          }}
+        }}
+        const badgeSpan = document.getElementById(`edited-badge-${{idx}}`);
+        if (badgeSpan) badgeSpan.classList.add('hidden');
+        const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
+        if (revertBtn) revertBtn.classList.add('hidden');
+      }});
+
+      PROPOSALS.forEach(p => {{
+        const btnProposal = document.getElementById(`btn-proposal-${{p.id}}`);
+        if (btnProposal) {{
+          const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+          const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+          btnProposal.className = `text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm`;
+          btnProposal.innerHTML = `<span>💡 Đề xuất #${{p.id}}</span>`;
+        }}
+        const btnActionProp = document.getElementById(`btn-action-prop-${{p.id}}`);
+        if (btnActionProp) {{
+          btnActionProp.className = `text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm`;
+          btnActionProp.innerHTML = `💡 Gợi ý #${{p.id}}`;
+        }}
+      }});
+
+      updateFooterStats();
+      showToast('↺ Đã khôi phục về bản dịch gốc!');
+    }}
+
+    // Reconstruct full Markdown
+    function getFullMarkdown() {{
+      const lines = [];
+      state.blocks.forEach((b, idx) => {{
+        if (b.type === 'separator') {{
+          lines.push('* * *');
+          return;
+        }}
+        const textarea = document.getElementById(`textarea-${{idx}}`);
+        let text = textarea ? textarea.value.trim() : (b.text || '').trim();
+        if (b.type === 'heading') {{
+          if (!text.startsWith('#')) {{
+            text = '# ' + text;
+          }}
+        }}
+        if (text) {{
+          lines.push(text);
+        }}
+      }});
+      return lines.join('\\n\\n') + '\\n';
+    }}
+
+    // Chapter Selection & Dynamic Real-Time Scanning
+    let isChapterMenuOpen = false;
+    let allProjectChapters = [];
+
+    async function toggleChapterMenu(e) {{
+      if (e) e.stopPropagation();
+      if (isChapterMenuOpen) {{
+        closeChapterMenu();
+      }} else {{
+        await openChapterMenu();
+      }}
+    }}
+
+    async function openChapterMenu() {{
+      const menu = document.getElementById('chapter-menu-dropdown');
+      const caret = document.getElementById('chapter-caret');
+      if (!menu) return;
+
+      isChapterMenuOpen = true;
+      menu.classList.remove('hidden');
+      if (caret) caret.classList.add('rotate-180');
+
+      // Luôn quét tải lại danh sách mới nhất từ ổ đĩa khi mở
+      await fetchChaptersList();
+
+      const searchInput = document.getElementById('chapter-search-input');
+      if (searchInput) {{
+        searchInput.value = '';
+        setTimeout(() => searchInput.focus(), 50);
+      }}
+    }}
+
+    function closeChapterMenu() {{
+      const menu = document.getElementById('chapter-menu-dropdown');
+      const caret = document.getElementById('chapter-caret');
+      if (menu) menu.classList.add('hidden');
+      if (caret) caret.classList.remove('rotate-180');
+      isChapterMenuOpen = false;
+    }}
+
+    document.addEventListener('click', (e) => {{
+      const container = document.getElementById('chapter-selector-container');
+      if (container && !container.contains(e.target)) {{
+        closeChapterMenu();
+      }}
+    }});
+
+    async function fetchChaptersList(showSpin = false) {{
+      const listEl = document.getElementById('chapter-items-list');
+      const refreshIcon = document.getElementById('chapter-refresh-icon');
+      if (refreshIcon && showSpin) refreshIcon.classList.add('animate-spin');
+
+      if (!showSpin && listEl && allProjectChapters.length === 0) {{
+        listEl.innerHTML = `
+          <div class="py-6 text-center text-xs text-slate-400">
+            <span class="animate-spin inline-block mr-1.5">⏳</span> Đang nạp danh sách chương từ dự án...
+          </div>`;
+      }}
+
+      let success = false;
+      const ports = [state.serverPort, 3006, 49200, 49201].filter(Boolean);
+      const uniquePorts = Array.from(new Set(ports));
+
+      try {{
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 1200);
+        const res = await fetch(`${{getApiBaseUrl()}}/api/chapters`, {{ signal: ctrl.signal }});
+        clearTimeout(tid);
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.success && data.chapters) {{
+            allProjectChapters = data.chapters;
+            renderChapterDropdownList(allProjectChapters);
+            success = true;
+          }}
+        }}
+      }} catch (e) {{}}
+
+      if (!success) {{
+        for (const p of uniquePorts) {{
+          try {{
+            const ctrl = new AbortController();
+            const tid = setTimeout(() => ctrl.abort(), 800);
+            const probeRes = await fetch(`http://127.0.0.1:${{p}}/api/chapters`, {{ signal: ctrl.signal }});
+            clearTimeout(tid);
+            if (probeRes.ok) {{
+              const data = await probeRes.json();
+              if (data.success && data.chapters) {{
+                allProjectChapters = data.chapters;
+                state.serverPort = p;
+                detectServerPort();
+                renderChapterDropdownList(allProjectChapters);
+                success = true;
+                break;
+              }}
+            }}
+          }} catch (err) {{}}
+        }}
+      }}
+
+      if (refreshIcon) refreshIcon.classList.remove('animate-spin');
+
+      const countEl = document.getElementById('chapter-count-text');
+      if (success) {{
+        if (countEl) countEl.innerText = `${{allProjectChapters.length}} chương`;
+      }} else {{
+        if (listEl) {{
+          listEl.innerHTML = `
+            <div class="py-6 text-center text-xs text-rose-400">
+              ❌ Không thể nạp danh sách chương.<br><span class="text-slate-400 text-[11px]">Server chưa chạy hoặc chưa kết nối.</span>
+            </div>`;
+        }}
+        if (countEl) countEl.innerText = `Lỗi kết nối`;
+      }}
+    }}
+
+    function renderChapterDropdownList(chapters) {{
+      const listEl = document.getElementById('chapter-items-list');
+      if (!listEl) return;
+
+      if (!chapters || chapters.length === 0) {{
+        listEl.innerHTML = `
+          <div class="py-8 text-center text-xs text-slate-400">
+            Không tìm thấy chương nào phù hợp trong dự án.
+          </div>`;
+        return;
+      }}
+
+      let html = '';
+      chapters.forEach(c => {{
+        const isCurrent = (String(c.chapter) === String(CHAPTER));
+        const activeClass = isCurrent
+          ? "bg-indigo-600/25 border-indigo-500/60 text-indigo-200"
+          : "bg-slate-850/60 hover:bg-slate-800 border-transparent hover:border-slate-700 text-slate-300";
+
+        const auditBadge = c.has_audit
+          ? `<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 flex items-center gap-0.5 font-medium">💡 Gợi ý BTV</span>`
+          : '';
+
+        const currentCheck = isCurrent
+          ? `<span class="text-indigo-400 font-bold text-xs flex items-center gap-1">✓ Đang mở</span>`
+          : '';
+
+        html += `
+          <div onclick="selectChapter('${{escapeHtml(String(c.chapter))}}')" class="group px-3 py-2.5 rounded-xl border ${{activeClass}} cursor-pointer transition flex items-center justify-between gap-2.5">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-xs ${{isCurrent ? 'text-indigo-300' : 'text-white'}}">Chương ${{escapeHtml(String(c.chapter))}}</span>
+                ${{auditBadge}}
+              </div>
+              <div class="text-[11px] text-slate-400 truncate mt-0.5" title="${{escapeHtml(c.title)}}">
+                ${{escapeHtml(c.title)}}
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              ${{currentCheck}}
+              <span class="text-xs text-slate-500 group-hover:text-slate-300 transition-transform group-hover:translate-x-0.5">›</span>
+            </div>
+          </div>`;
+      }});
+
+      listEl.innerHTML = html;
+    }}
+
+    function filterChapterList(query) {{
+      const q = (query || '').trim().toLowerCase();
+      if (!q) {{
+        renderChapterDropdownList(allProjectChapters);
+        return;
+      }}
+      const filtered = allProjectChapters.filter(c => {{
+        const chStr = String(c.chapter).toLowerCase();
+        const titleStr = (c.title || '').toLowerCase();
+        const fileStr = (c.filename || '').toLowerCase();
+        return chStr.includes(q) || titleStr.includes(q) || fileStr.includes(q);
+      }});
+      renderChapterDropdownList(filtered);
+    }}
+
+    async function selectChapter(targetChapter) {{
+      if (String(targetChapter) === String(CHAPTER)) {{
+        closeChapterMenu();
+        return;
+      }}
+
+      if (state.editedIndices.size > 0) {{
+        const ok = confirm(`⚠️ Bạn có ${{state.editedIndices.size}} đoạn văn chưa lưu ở Chương ${{CHAPTER}}.\\n\\nNếu chuyển chương ngay, các sửa đổi này sẽ bị hủy.\\nBạn có chắc muốn chuyển sang Chương ${{targetChapter}} không?`);
+        if (!ok) return;
+      }}
+
+      closeChapterMenu();
+      showToast(`⏳ Đang tải nội dung Chương ${{targetChapter}}...`, 'info');
+
+      let success = false;
+      let contentData = null;
+      const ports = [state.serverPort, 3006, 49200, 49201].filter(Boolean);
+      const uniquePorts = Array.from(new Set(ports));
+
+      try {{
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 1500);
+        const url = `${{getApiBaseUrl()}}/api/content?chapter=${{encodeURIComponent(targetChapter)}}`;
+        const res = await fetch(url, {{ signal: ctrl.signal }});
+        clearTimeout(tid);
+        if (res.ok) {{
+          const d = await res.json();
+          if (d.success && d.blocks) {{
+            contentData = d;
+            success = true;
+          }}
+        }}
+      }} catch (e) {{}}
+
+      if (!success) {{
+        for (const p of uniquePorts) {{
+          try {{
+            const ctrl = new AbortController();
+            const tid = setTimeout(() => ctrl.abort(), 1000);
+            const probeRes = await fetch(`http://127.0.0.1:${{p}}/api/content?chapter=${{encodeURIComponent(targetChapter)}}`, {{ signal: ctrl.signal }});
+            clearTimeout(tid);
+            if (probeRes.ok) {{
+              const d = await probeRes.json();
+              if (d.success && d.blocks) {{
+                contentData = d;
+                state.serverPort = p;
+                detectServerPort();
+                success = true;
+                break;
+              }}
+            }}
+          }} catch (err) {{}}
+        }}
+      }}
+
+      if (success && contentData) {{
+        CHAPTER = String(contentData.chapter || targetChapter);
+        localStorage.removeItem(getCacheKey());
+
+        state.blocks = contentData.blocks;
+        PROPOSALS = contentData.proposals || [];
+        state.proposals = PROPOSALS;
+        state.editedIndices.clear();
+        state.appliedProposals.clear();
+        state.preProposalTexts = {{}};
+        state.originalTexts = state.blocks.map(b => (b.type === 'heading' ? (b.text || '').replace(/^#+\s*/, '').trim() : (b.text || '').trim()));
+
+        // Cập nhật giao diện
+        const currentChapterDisplay = document.getElementById('current-chapter-display');
+        if (currentChapterDisplay) currentChapterDisplay.innerText = `Chương ${{CHAPTER}}`;
+        document.title = `Chương ${{CHAPTER}} — Studio Đọc & Biên Tập Trực Quan`;
+
+        const saveText = document.getElementById('save-text');
+        if (saveText) saveText.innerText = `Lưu Vào File ${{CHAPTER}}.md`;
+
+        // Tái tạo lại toàn bộ blocks của chương mới trong DOM
+        rebuildArticleContainer();
+
+        // Đóng Drawer
+        closeDrawer();
+
+        updateFooterStats();
+        window.scrollTo({{ top: 0, behavior: 'smooth' }});
+
+        try {{
+          if (window.history && window.history.pushState) {{
+            const u = new URL(window.location);
+            u.searchParams.set('chapter', CHAPTER);
+            window.history.pushState({{}}, '', u);
+          }}
+        }} catch (e) {{}}
+
+        showToast(`✓ Đã chuyển sang Chương ${{CHAPTER}} thành công!`, 'success');
+      }} else {{
+        showToast(`❌ Không thể tải Chương ${{targetChapter}}. Kiểm tra server đang chạy!`, 'error');
+      }}
+    }}
+
+    function getApiBaseUrl() {{
+      if (window.location.protocol.startsWith('http') && window.location.port) {{
+        return window.location.origin;
+      }}
+      return `http://127.0.0.1:${{state.serverPort}}`;
+    }}
+
+    async function detectServerPort() {{
+      const pill = document.getElementById('server-status-pill');
+      const txt = document.getElementById('server-status-text');
+
+      // 1. Try current base url first with short timeout
+      try {{
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 400);
+        const res = await fetch(`${{getApiBaseUrl()}}/api/status`, {{ signal: ctrl.signal }});
+        clearTimeout(tid);
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.status === 'online') {{
+            const p = state.serverPort || window.location.port || '3006';
+            txt.innerText = `Server: Đang kết nối (${{p}})`;
+            pill.className = "flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30";
+            return true;
+          }}
+        }}
+      }} catch (e) {{}}
+
+      // 2. Parallel probe candidate ports on 127.0.0.1
+      const ports = [state.serverPort, 3006, 49200, 49201].filter(Boolean);
+      const uniquePorts = Array.from(new Set(ports));
+
+      const probePromises = uniquePorts.map(async (port) => {{
+        try {{
+          const ctrl = new AbortController();
+          const tid = setTimeout(() => ctrl.abort(), 400);
+          const res = await fetch(`http://127.0.0.1:${{port}}/api/status`, {{ signal: ctrl.signal }});
+          clearTimeout(tid);
+          if (res.ok) {{
+            const data = await res.json();
+            if (data.status === 'online') {{
+              return port;
+            }}
+          }}
+        }} catch (e) {{}}
+        return null;
+      }});
+
+      const results = await Promise.all(probePromises);
+      const foundPort = results.find(p => p !== null);
+
+      if (foundPort) {{
+        state.serverPort = foundPort;
+        txt.innerText = `Server: Đang kết nối (Cổng ${{foundPort}})`;
+        pill.className = "flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30";
+        return true;
+      }}
+
+      txt.innerText = "Server: Chế độ ngoại tuyến";
+      pill.className = "flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700";
+      return false;
+    }}
+
+    // Save to Disk via Micro Server
+    async function saveAllToMarkdown() {{
+      const fullMd = getFullMarkdown();
+      const btn = document.getElementById('btn-save-md');
+      const saveText = document.getElementById('save-text');
+      const saveIcon = document.getElementById('save-icon');
+
+      saveIcon.innerText = "⏳";
+      saveText.innerText = "Đang lưu & chạy Linter...";
+      btn.disabled = true;
+
+      let saved = false;
+      let resultData = null;
+
+      // 1. Try current detected port
+      try {{
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 2000);
+        const apiUrl = `${{getApiBaseUrl()}}/api/save`;
+        const res = await fetch(apiUrl, {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{ chapter: CHAPTER, markdown: fullMd }}),
+          signal: ctrl.signal
+        }});
+        clearTimeout(tid);
+        if (res.ok) {{
+          resultData = await res.json();
+          if (resultData.success) saved = true;
+        }}
+      }} catch (e) {{}}
+
+      // 2. If primary failed, auto-probe candidate ports
+      if (!saved) {{
+        const ports = [state.serverPort, 3006, 49200, 49201].filter(Boolean);
+        const uniquePorts = Array.from(new Set(ports));
+        for (const p of uniquePorts) {{
+          try {{
+            const ctrl = new AbortController();
+            const tid = setTimeout(() => ctrl.abort(), 1000);
+            const probeRes = await fetch(`http://127.0.0.1:${{p}}/api/save`, {{
+              method: 'POST',
+              headers: {{ 'Content-Type': 'application/json' }},
+              body: JSON.stringify({{ chapter: CHAPTER, markdown: fullMd }}),
+              signal: ctrl.signal
+            }});
+            clearTimeout(tid);
+            if (probeRes.ok) {{
+              resultData = await probeRes.json();
+              if (resultData.success) {{
+                state.serverPort = p;
+                detectServerPort();
+                saved = true;
+                break;
+              }}
+            }}
+          }} catch (err) {{}}
+        }}
+      }}
+
+      btn.disabled = false;
+      saveIcon.innerText = "💾";
+      saveText.innerText = `Lưu Vào File ${{CHAPTER}}.md`;
+
+      if (saved) {{
+        state.originalTexts = state.blocks.map(b => (b.type === 'heading' ? (b.text || '').replace(/^#+\s*/, '').trim() : (b.text || '').trim()));
+        state.editedIndices.clear();
+        localStorage.removeItem(getCacheKey());
+        updateFooterStats();
+
+        // Reset green borders from blocks
+        state.blocks.forEach((b, idx) => {{
+          const blockEl = document.getElementById(`block-${{idx}}`);
+          if (blockEl) {{
+            blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+            const hasProps = b.proposals && b.proposals.length > 0;
+            if (hasProps && !state.appliedProposals.has(idx)) {{
+              blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+            }} else {{
+              blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+            }}
+          }}
+          const badgeSpan = document.getElementById(`edited-badge-${{idx}}`);
+          if (badgeSpan) badgeSpan.classList.add('hidden');
+          const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
+          if (revertBtn) revertBtn.classList.add('hidden');
+        }});
+
+        const linter = (resultData && resultData.linter) || {{ errors: 0 }};
+        if (linter.errors === 0) {{
+          showToast(`✓ Đã lưu trực tiếp vào ${{CHAPTER}}.md trong dự án (Linter: 0 lỗi)!`, 'success');
+        }} else {{
+          showToast(`⚠️ Đã lưu vào ${{CHAPTER}}.md nhưng Linter còn ${{linter.errors}} cảnh báo!`, 'warning');
+        }}
+      }} else {{
+        showToast(`❌ Không thể lưu vào file! Server chưa được khởi động.`, 'error');
+        alert(`⚠️ KHÔNG THỂ LƯU TRỰC TIẾP VÀO FILE ${{CHAPTER}}.md!\n\nLý do: Micro Local Server chưa chạy hoặc đã bị đóng.\n\nCách khắc phục:\n1. Mở lại server bằng lệnh:\n   python .agents/skills/novel-studio/scripts/serve_editor.py ${{CHAPTER}}\n2. Hoặc truy cập trực tiếp bằng trình duyệt qua địa chỉ:\n   http://localhost:3006`);
+      }}
+    }}
+
+    async function syncFromDisk(silent = false) {{
+      const icon = document.getElementById('sync-icon');
+      if (icon) icon.classList.add('animate-spin');
+
+      let success = false;
+      let contentData = null;
+
+      // 1. Try active base URL first
+      try {{
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 800);
+        const url = `${{getApiBaseUrl()}}/api/content?chapter=${{encodeURIComponent(CHAPTER)}}`;
+        const res = await fetch(url, {{ signal: ctrl.signal }});
+        clearTimeout(tid);
+        if (res.ok) {{
+          contentData = await res.json();
+          if (contentData.success && contentData.blocks) success = true;
+        }}
+      }} catch (e) {{}}
+
+      // 2. If primary failed, probe candidate ports on 127.0.0.1
+      if (!success) {{
+        const ports = [state.serverPort, 3006, 49200, 49201].filter(Boolean);
+        const uniquePorts = Array.from(new Set(ports));
+        for (const p of uniquePorts) {{
+          try {{
+            const ctrl = new AbortController();
+            const tid = setTimeout(() => ctrl.abort(), 500);
+            const probeRes = await fetch(`http://127.0.0.1:${{p}}/api/content?chapter=${{encodeURIComponent(CHAPTER)}}`, {{ signal: ctrl.signal }});
+            clearTimeout(tid);
+            if (probeRes.ok) {{
+              const d = await probeRes.json();
+              if (d.success && d.blocks) {{
+                contentData = d;
+                state.serverPort = p;
+                detectServerPort();
+                success = true;
+                break;
+              }}
+            }}
+          }} catch (err) {{}}
+        }}
+      }}
+
+      if (icon) icon.classList.remove('animate-spin');
+
+      if (success && contentData && contentData.blocks) {{
+        CHAPTER = String(contentData.chapter || CHAPTER);
+        PROPOSALS = contentData.proposals || [];
+        state.proposals = PROPOSALS;
+        state.blocks = contentData.blocks;
+        state.editedIndices.clear();
+        localStorage.removeItem(getCacheKey());
+
+        renderAllBlocksInDOM();
+        updateFooterStats();
+
+        if (!silent) {{
+          showToast(`✓ Đã nạp lại ${{state.blocks.length}} đoạn văn mới nhất từ ${{CHAPTER}}.md!`, 'success');
+        }}
+        return true;
+      }} else {{
+        // Fallback for Artifact IDE tab (file: or vscode-webview:):
+        // Reload page to re-read the auto-regenerated HTML artifact from disk!
+        if (!window.location.protocol.startsWith('http')) {{
+          if (!silent) {{
+            showToast('🔄 Đang nạp lại trang từ file trên đĩa...', 'warning');
+          }}
+          setTimeout(() => {{
+            window.location.reload();
+          }}, 300);
+          return false;
+        }}
+
+        if (!silent) {{
+          showToast('❌ Không thể nạp từ file .md! Server chưa chạy.', 'error');
+        }}
+        return false;
+      }}
+    }}
+
+    function escapeHtml(str) {{
+      const map = {{ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }};
+      return (str || '').replace(/[&<>"']/g, m => map[m]);
+    }}
+
+    function renderAllBlocksInDOM() {{
+      state.originalTexts = state.blocks.map(b => (b.type === 'heading' ? (b.text || '').replace(/^#+\s*/, '').trim() : (b.text || '').trim()));
+
+      state.blocks.forEach((b, idx) => {{
+        const isHeading = b.type === 'heading';
+        const isSeparator = b.type === 'separator';
+        if (isSeparator) return;
+
+        const cleanText = isHeading ? b.text.replace(/^#+\s*/, '') : b.text;
+
+        const textarea = document.getElementById(`textarea-${{idx}}`);
+        if (textarea) {{
+          textarea.value = cleanText;
+          autoResizeTextarea(textarea);
+        }}
+
+        const blockEl = document.getElementById(`block-${{idx}}`);
+        if (blockEl) {{
+          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          const hasProps = b.proposals && b.proposals.length > 0;
+          if (hasProps && !state.appliedProposals.has(idx)) {{
+            blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
+          }} else {{
+            blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+          }}
+        }}
+        const badgeSpan = document.getElementById(`edited-badge-${{idx}}`);
+        if (badgeSpan) badgeSpan.classList.add('hidden');
+        const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
+        if (revertBtn) revertBtn.classList.add('hidden');
+      }});
+
+      const currentCount = document.querySelectorAll('#reader-article > div').length;
+      if (currentCount !== state.blocks.length) {{
+        rebuildArticleContainer();
+      }}
+    }}
+
+    function rebuildArticleContainer() {{
+      const article = document.getElementById('reader-article');
+      if (!article) return;
+
+      let html = '';
+      state.blocks.forEach(b => {{
+        const idx = b.idx;
+        const text = b.text || '';
+        if (b.type === 'heading') {{
+          const cleanTitle = text.replace(/^#+\s*/, '').trim();
+          html += `
+            <div id="block-${{idx}}" data-block-idx="${{idx}}" onclick="focusBlockTextarea(${{idx}}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/30 cursor-text">
+              <div class="relative">
+                <textarea id="textarea-${{idx}}"
+                  class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-white font-sans text-2xl md:text-3xl font-bold tracking-tight resize-none overflow-hidden"
+                  rows="1"
+                  placeholder="Nhập tiêu đề chương..."
+                  oninput="handleBlockInput(${{idx}})"
+                  onkeydown="handleBlockKeydown(event, ${{idx}})">${{escapeHtml(cleanTitle)}}</textarea>
+                <div class="mt-2 flex items-center gap-2">
+                  <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+                    ✏️ Đã sửa tiêu đề
+                  </span>
+                </div>
+              </div>
+              <div id="action-pill-${{idx}}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
+                <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục tiêu đề gốc">
+                  ↺ Hoàn tác
+                </button>
+              </div>
+            </div>`;
+        }} else if (b.type === 'separator') {{
+          html += `
+            <div id="block-${{idx}}" data-block-idx="${{idx}}" class="my-8 flex items-center justify-center gap-4 text-slate-600 select-none">
+              <span class="h-px w-16 bg-slate-800"></span>
+              <span class="text-lg tracking-widest text-slate-500">✦ ✦ ✦</span>
+              <span class="h-px w-16 bg-slate-800"></span>
+            </div>`;
+        }} else {{
+          const props = b.proposals || [];
+          const hasProp = props.length > 0;
+          const highlight = hasProp ? "border-indigo-500/30 bg-indigo-950/10" : "";
+          let badgesHtml = '';
+          let actionsHtml = '';
+          props.forEach(p => {{
+            const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+            const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+            badgesHtml += `
+              <button id="btn-proposal-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
+                <span>💡 Đề xuất #${{p.id}}</span>
+              </button>`;
+            actionsHtml += `
+              <button id="btn-action-prop-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
+                💡 Gợi ý #${{p.id}}
+              </button>`;
+          }});
+
+          html += `
+            <div id="block-${{idx}}" data-block-idx="${{idx}}" onclick="focusBlockTextarea(${{idx}}, event)" class="group relative my-3 p-3.5 rounded-2xl transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/40 cursor-text ${{highlight}}">
+              <div class="relative">
+                <textarea id="textarea-${{idx}}"
+                  class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-slate-200 font-sans text-[16px] leading-relaxed resize-none overflow-hidden whitespace-pre-line"
+                  rows="1"
+                  placeholder="Nội dung đoạn văn..."
+                  oninput="handleBlockInput(${{idx}})"
+                  onkeydown="handleBlockKeydown(event, ${{idx}})">${{escapeHtml(text)}}</textarea>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+                    ✏️ Đã sửa
+                  </span>
+                  ${{badgesHtml}}
+                </div>
+              </div>
+              <div id="action-pill-${{idx}}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
+                <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục đoạn này về bản gốc">
+                  ↺ Hoàn tác
+                </button>
+                ${{actionsHtml}}
+              </div>
+            </div>`;
+        }}
+      }});
+      article.innerHTML = html;
+      setTimeout(autoResizeAllTextareas, 50);
+    }}
+
+    function manualDownloadBackup() {{
+      const fullMd = getFullMarkdown();
+      const blob = new Blob([fullMd], {{ type: 'text/markdown;charset=utf-8' }});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${{CHAPTER}}.backup.md`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('📥 Đã tải file bản sao dự phòng về máy!', 'success');
+    }}
+
+    async function finishSession() {{
+      await saveAllToMarkdown();
+      setTimeout(() => {{
+        alert(`✅ ĐÃ LƯU HOÀN TẤT CHƯƠNG ${{CHAPTER}}!\n\nNội dung đã được cập nhật trực tiếp vào file ${{CHAPTER}}.md trong thư mục dự án.\n\nBạn có thể quay lại khung Chat và tiếp tục làm việc!`);
+      }}, 400);
+    }}
+
+    function showToast(msg, type = "success") {{
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      const toastIcon = document.getElementById('toast-icon');
+      toastMsg.innerText = msg;
+
+      if (type === "warning") {{
+        toastIcon.innerText = "⚠️";
+        toast.className = "fixed top-6 right-6 z-50 transform transition-all duration-300 opacity-100 translate-y-0 pointer-events-none bg-amber-400 text-slate-950 font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm max-w-md border border-amber-300";
+      }} else if (type === "error") {{
+        toastIcon.innerText = "✕";
+        toast.className = "fixed top-6 right-6 z-50 transform transition-all duration-300 opacity-100 translate-y-0 pointer-events-none bg-rose-500 text-white font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm max-w-md border border-rose-400";
+      }} else {{
+        toastIcon.innerText = "✓";
+        toast.className = "fixed top-6 right-6 z-50 transform transition-all duration-300 opacity-100 translate-y-0 pointer-events-none bg-emerald-500 text-slate-950 font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm max-w-md border border-emerald-400";
+      }}
+
+      setTimeout(() => {{
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-[-10px]');
+      }}, 3500);
+    }}
+
+    // Check Micro server health on load
+    window.addEventListener('DOMContentLoaded', async () => {{
+      updateFooterStats();
+      syncInitialEditedUI();
+      setTimeout(autoResizeAllTextareas, 50);
+      setTimeout(autoResizeAllTextareas, 300);
+      if (document.fonts && document.fonts.ready) {{
+        document.fonts.ready.then(autoResizeAllTextareas);
+      }}
+      window.addEventListener('resize', () => {{
+        autoResizeAllTextareas();
+        updateLayoutForDrawer(state.isDrawerOpen);
+      }});
+
+      await detectServerPort();
+      await syncFromDisk(true);
+
+      // Tự động chuyển chương nếu trên URL có tham số ?chapter=X
+      try {{
+        const urlParams = new URLSearchParams(window.location.search);
+        const qChapter = urlParams.get('chapter');
+        if (qChapter && String(qChapter) !== String(CHAPTER)) {{
+          selectChapter(qChapter);
+        }}
+      }} catch (e) {{}}
+
+      // Close drawer with Escape key
+      window.addEventListener('keydown', (e) => {{
+        if (e.key === 'Escape') closeDrawer();
+      }});
+    }});
+  </script>
+
+</body>
+</html>
+"""
+
+BLOCK_HEADING_TEMPLATE = """
+  <div id="block-{idx}" data-block-idx="{idx}" onclick="focusBlockTextarea({idx}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/30 cursor-text">
+    <div class="relative">
+      <textarea id="textarea-{idx}"
+        class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-white font-sans text-2xl md:text-3xl font-bold tracking-tight resize-none overflow-hidden"
+        rows="1"
+        placeholder="Nhập tiêu đề chương..."
+        oninput="handleBlockInput({idx})"
+        onkeydown="handleBlockKeydown(event, {idx})">{clean_title}</textarea>
+      <div class="mt-2 flex items-center gap-2">
+        <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+          ✏️ Đã sửa tiêu đề
+        </span>
+      </div>
+    </div>
+    <div id="action-pill-{idx}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
+      <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục tiêu đề gốc">
+        ↺ Hoàn tác
+      </button>
+    </div>
+  </div>
+"""
+
+BLOCK_SEPARATOR_TEMPLATE = """
+  <div id="block-{idx}" data-block-idx="{idx}" class="my-8 flex items-center justify-center gap-4 text-slate-600 select-none">
+    <span class="h-px w-16 bg-slate-800"></span>
+    <span class="text-lg tracking-widest text-slate-500">✦ ✦ ✦</span>
+    <span class="h-px w-16 bg-slate-800"></span>
+  </div>
+"""
+
+BLOCK_PARAGRAPH_TEMPLATE = """
+  <div id="block-{idx}" data-block-idx="{idx}" onclick="focusBlockTextarea({idx}, event)" class="group relative my-3 p-3.5 rounded-2xl transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/40 cursor-text {highlight_classes}">
+    <div class="relative">
+      <textarea id="textarea-{idx}"
+        class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-slate-200 font-sans text-[16px] leading-relaxed resize-none overflow-hidden whitespace-pre-line"
+        rows="1"
+        placeholder="Nội dung đoạn văn..."
+        oninput="handleBlockInput({idx})"
+        onkeydown="handleBlockKeydown(event, {idx})">{escaped_text}</textarea>
+
+      <!-- Pill Badges if modified or proposed -->
+      <div class="mt-2 flex flex-wrap items-center gap-2">
+        <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+          ✏️ Đã sửa
+        </span>
+        {proposals_badges_html}
+      </div>
+    </div>
+
+    <!-- Floating Action Pill on Hover -->
+    <div id="action-pill-{idx}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
+      <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục đoạn này về bản gốc">
+        ↺ Hoàn tác
+      </button>
+      {proposals_actions_html}
+    </div>
+  </div>
+"""
+
+
+def parse_markdown_blocks(md_content):
+    md_clean = md_content.replace('\r\n', '\n').replace('\r', '\n')
+    raw_blocks = [b.strip() for b in re.split(r'\n\s*\n', md_clean) if b.strip()]
+    blocks = []
+    current_line = 1
+
+    for idx, raw in enumerate(raw_blocks):
+        lines_count = len(raw.splitlines())
+        start_line = current_line
+        end_line = current_line + lines_count - 1
+        current_line = end_line + 2  # account for blank line
+
+        if raw.startswith("# "):
+            b_type = "heading"
+        elif raw == "* * *":
+            b_type = "separator"
+        else:
+            b_type = "paragraph"
+
+        blocks.append({
+            "idx": idx,
+            "type": b_type,
+            "text": raw,
+            "start_line": start_line,
+            "end_line": end_line,
+            "proposals": []
+        })
+
+    return blocks
+
+
+def match_proposals_to_blocks(blocks, proposals):
+    mapped_proposals = []
+
+    for p in proposals:
+        p_id = p.get("id", 1)
+        curr = p.get("current_text", "").strip()
+        prop = p.get("proposed_text", "").strip()
+        line_approx = p.get("line_approx", 0)
+
+        matched_idx = None
+
+        # 1. Exact match / containment
+        for b in blocks:
+            if b["type"] != "paragraph":
+                continue
+            b_text = b["text"].strip()
+            if curr in b_text or b_text in curr:
+                matched_idx = b["idx"]
+                break
+            if prop in b_text or b_text in prop:
+                matched_idx = b["idx"]
+                break
+
+        # 2. Sentence snippet match (min 15 chars)
+        if matched_idx is None:
+            sentences = [s.strip() for s in curr.replace('\n', '. ').split('.') if len(s.strip()) > 15]
+            for b in blocks:
+                if b["type"] != "paragraph":
+                    continue
+                for s in sentences:
+                    if s in b["text"]:
+                        matched_idx = b["idx"]
+                        break
+                if matched_idx is not None:
+                    break
+
+        # 3. Line proximity fallback
+        if matched_idx is None:
+            best_dist = float('inf')
+            for b in blocks:
+                if b["type"] != "paragraph":
+                    continue
+                mid_line = (b["start_line"] + b["end_line"]) / 2
+                dist = abs(mid_line - line_approx)
+                if dist < best_dist:
+                    best_dist = dist
+                    matched_idx = b["idx"]
+
+        if matched_idx is not None:
+            blocks[matched_idx]["proposals"].append(p)
+            p_copy = dict(p)
+            p_copy["block_idx"] = matched_idx
+            mapped_proposals.append(p_copy)
+        else:
+            mapped_proposals.append(p)
+
+    return mapped_proposals
+
+
+def render_html_page(chapter_num, md_path: Path, audit_json_path: Path, output_html_path: Path, server_port: int = 3006):
+    md_content = md_path.read_text(encoding="utf-8")
+    audit_data = json.loads(audit_json_path.read_text(encoding="utf-8")) if audit_json_path.exists() else {}
+    proposals = audit_data.get("proposals", [])
+
+    blocks = parse_markdown_blocks(md_content)
+    mapped_proposals = match_proposals_to_blocks(blocks, proposals)
+
+    rendered_blocks_html = []
+    for b in blocks:
+        idx = b["idx"]
+        b_type = b["type"]
+        text = b["text"]
+
+        if b_type == "heading":
+            clean_title = text.replace("#", "").strip()
+            rendered_blocks_html.append(BLOCK_HEADING_TEMPLATE.format(idx=idx, clean_title=html.escape(clean_title)))
+        elif b_type == "separator":
+            rendered_blocks_html.append(BLOCK_SEPARATOR_TEMPLATE.format(idx=idx))
+        else:
+            has_prop = len(b["proposals"]) > 0
+            highlight = "border-indigo-500/30 bg-indigo-950/10" if has_prop else ""
+
+            # Proposals badge html
+            badges = []
+            actions = []
+            for p in b["proposals"]:
+                p_id = p.get("id", 1)
+                is_human = "human-samples" in p.get("reference", "").lower()
+                badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
+                
+                badges.append(f"""
+                  <button id="btn-proposal-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-full {badge_style} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
+                    <span>💡 Đề xuất #{p_id}</span>
+                  </button>
+                """)
+                actions.append(f"""
+                  <button id="btn-action-prop-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
+                    💡 Gợi ý #{p_id}
+                  </button>
+                """)
+
+            rendered_blocks_html.append(BLOCK_PARAGRAPH_TEMPLATE.format(
+                idx=idx,
+                escaped_text=html.escape(text),
+                highlight_classes=highlight,
+                proposals_badges_html="".join(badges),
+                proposals_actions_html="".join(actions)
+            ))
+
+    rendered_html = HTML_PAGE_TEMPLATE.format(
+        chapter=chapter_num,
+        total_proposals=len(proposals),
+        server_port=server_port,
+        blocks_html="\n".join(rendered_blocks_html),
+        blocks_json=json.dumps(blocks, ensure_ascii=False),
+        proposals_json=json.dumps(mapped_proposals, ensure_ascii=False)
+    )
+
+    output_html_path.write_text(rendered_html, encoding="utf-8")
+    print(f"✅ Đã tạo thành công Interactive Light Novel Studio tại: {output_html_path}")
+
+
+def main():
+    if len(sys.argv) < 5:
+        print("Sử dụng: python generate_reader_editor.py <chapter> <markdown_file> <audit_json> <output_html> [server_port]")
+        sys.exit(1)
+
+    chapter = sys.argv[1]
+    md_file = Path(sys.argv[2]).resolve()
+    audit_file = Path(sys.argv[3]).resolve()
+    out_html = Path(sys.argv[4]).resolve()
+    server_port = int(sys.argv[5]) if len(sys.argv) >= 6 else 3006
+
+    if not audit_file.exists():
+        fallback_audit = md_file.parent / ".agents" / "resources" / audit_file.name
+        if fallback_audit.exists():
+            audit_file = fallback_audit
+
+    if not md_file.exists():
+        print(f"[ERROR] Không tìm thấy file markdown: {md_file}")
+        sys.exit(1)
+
+    render_html_page(chapter, md_file, audit_file, out_html, server_port=server_port)
+
+
+if __name__ == '__main__':
+    main()

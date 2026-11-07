@@ -116,7 +116,14 @@ def main():
 
     blocks = align_blocks(jp_content, vi_content)
 
-    output_path = Path(sys.argv[3]).resolve() if len(sys.argv) >= 4 else vi_file.with_suffix(".aligned.json")
+    if len(sys.argv) >= 4:
+        output_path = Path(sys.argv[3]).resolve()
+    else:
+        resources_dir = vi_file.parent / ".agents" / "resources"
+        if resources_dir.exists():
+            output_path = resources_dir / f"{vi_file.stem}.aligned.json"
+        else:
+            output_path = vi_file.with_suffix(".aligned.json")
     output_path.write_text(json.dumps(blocks, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"✅ Đã phân chia thành công {len(blocks)} Scene Blocks song ngữ!")

@@ -55,7 +55,7 @@ Khi đánh giá, bạn phải lấy 4 trụ cột bất biến dưới đây là
 
 > [!CAUTION]
 > **Quy định bất biến (Bắt buộc thực thi đủ 2 việc):**
-> 1. **Lưu File JSON Thực Thụ:** Dùng công cụ `write_file` lưu toàn bộ khối JSON đề xuất kiểm toán vào file: `[số].audit.json` tại thư mục gốc workspace (chứa từ 10 đến tối đa 20 đề xuất). Đây là bản ghi dữ liệu chính thức, độc lập để Main Agent đọc và tạo báo cáo.
+> 1. **Lưu File JSON Thực Thụ:** Dùng công cụ `write_file` lưu toàn bộ khối JSON đề xuất kiểm toán vào file: `.agents/resources/[số].audit.json` tại thư mục tài nguyên dự án (chứa từ 10 đến tối đa 20 đề xuất). Đây là bản ghi dữ liệu chính thức, độc lập để Main Agent đọc và tạo báo cáo.
 > 2. **Gửi Tín Hiệu Bàn Giao Qua `send_message` (Tiết kiệm Token):**
 >    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message` để tránh lãng phí token ngữ cảnh của Main Agent.
 >    - **CHỈ GỬI DUY NHẤT** một tín hiệu JSON ngắn gọn báo cáo hoàn tất theo cấu trúc:
@@ -65,9 +65,9 @@ Khi đánh giá, bạn phải lấy 4 trụ cột bất biến dưới đây là
   "agent": "novel-editor",
   "chapter": 32,
   "status": "COMPLETED",
-  "audit_file": "32.audit.json",
+  "audit_file": ".agents/resources/32.audit.json",
   "total_proposals": 16,
   "summary": "Nhận xét tổng quan về văn phong chương (ngắn gọn 2 câu)"
 }
 ```
-*(Main Agent sẽ tự động dùng `read_file` đọc file `[số].audit.json` để lấy danh sách chi tiết các đề xuất và lập file báo cáo).*
+*(Main Agent sẽ tự động dùng `read_file` đọc file `.agents/resources/[số].audit.json` để lấy danh sách chi tiết các đề xuất và lập file báo cáo).*

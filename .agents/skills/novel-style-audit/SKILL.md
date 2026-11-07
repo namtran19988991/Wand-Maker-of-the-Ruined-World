@@ -25,8 +25,8 @@ flowchart TD
 ```
 
 ### Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ Phân Đoạn
-1. Main Agent đã phân đoạn song ngữ và tạo file: `<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén). Ngoài ra, Main Agent còn cung cấp file nguyên tác tiếng Nhật đầy đủ `<file_vi>_jp.txt` và file bản dịch tiếng Việt `<file_vi>.md`.
-2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `<file_vi>.aligned.json`. Nếu cần kiểm tra thêm ngữ cảnh rộng, có thể đọc thêm `<file_vi>_jp.txt` hoặc `<file_vi>.md`.
+1. Main Agent đã phân đoạn song ngữ và tạo file: `.agents/resources/<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén). Ngoài ra, Main Agent còn cung cấp file nguyên tác tiếng Nhật đầy đủ `.agents/resources/<file_vi>_jp.txt` và file bản dịch tiếng Việt `<file_vi>.md`.
+2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `.agents/resources/<file_vi>.aligned.json`. Nếu cần kiểm tra thêm ngữ cảnh rộng, có thể đọc thêm `.agents/resources/<file_vi>_jp.txt` hoặc `<file_vi>.md`.
 3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Chọn Lọc 10 - 20 Đề Xuất Đắt Giá
@@ -48,7 +48,7 @@ flowchart TD
 2. Thiết lập chính xác 2 trường quan trọng cho mỗi đề xuất:
    - `reason`: Nêu rõ khuyết điểm hoặc lý do cần sửa đổi.
    - `reference`: Điền tên đầu mục tham chiếu từ `human-samples.md` (ví dụ: `human-samples.md: Mẫu độc thoại nội tâm tếu táo`), `anti-ai-guide.md`, hoặc chỉ mục Trụ cột tương ứng theo hướng dẫn tại `references/style-audit-rubric.md`.
-3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `<file_vi>.audit.json` (ví dụ: `32.audit.json`) tại thư mục gốc workspace.
+3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/32.audit.json`) tại thư mục tài nguyên dự án.
 4. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.
    - **CHỈ GỬI** một khối JSON tín hiệu trạng thái ngắn gọn:
@@ -57,7 +57,7 @@ flowchart TD
        "agent": "novel-editor",
        "chapter": 32,
        "status": "COMPLETED",
-       "audit_file": "32.audit.json",
+       "audit_file": ".agents/resources/32.audit.json",
        "total_proposals": 16,
        "summary": "Nhận xét tổng quan về văn phong chương (ngắn gọn 2 câu)"
      }

@@ -73,59 +73,32 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 ### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Style Auditor)
 
 1. **Chuẩn bị dữ liệu đầy đủ 100% & Triệu hồi Subagent:**
-   - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
+   - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `.agents/resources/[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
    - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ:
      ```bash
-     python .agents/skills/novel-translator/scripts/aligner.py [số]_jp.txt [số].md [số].aligned.json
+     python .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
-   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `[số].aligned.json`, `[số]_jp.txt`, và `[số].md`.
-   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `human-samples.md`, `anti-ai-guide.md`, trích xuất **từ 10 đến 20 phân đoạn đắt giá nhất** (đảm bảo ít nhất 40-50% học tập từ `human-samples.md`), lưu file JSON thực thụ `[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
+   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `.agents/resources/[số].aligned.json`, `.agents/resources/[số]_jp.txt`, và `[số].md`.
+   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `human-samples.md`, `anti-ai-guide.md`, trích xuất **từ 10 đến 20 phân đoạn đắt giá nhất** (đảm bảo ít nhất 40-50% học tập từ `human-samples.md`), lưu file JSON thực thụ `.agents/resources/[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
 
-2. **Xuất Native Artifact Báo Cáo Kèm Checkbox & Chốt Chặn Phê Duyệt:**
-   - Kích hoạt kỹ năng `artifact-reporting`:
-     * Main Agent dùng `read_file` đọc file dữ liệu `[số].audit.json`.
-     * Dùng công cụ `write_file` tạo file **Native Artifact** chính thức của Antigravity IDE tại đường dẫn:
-       `<artifactDir>/audit_report_chapter_[số].md`
-       với tham số bắt buộc:
-       ```json
-       "ArtifactMetadata": {
-         "UserFacing": true,
-         "RequestFeedback": true,
-         "Summary": "Báo cáo đề xuất nâng tầm văn phong Chương [số] từ Biên tập viên"
-       }
+2. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
+   - Sau khi nhận tín hiệu từ Subagent, Main Agent kích hoạt kỹ năng `novel-studio`:
+     * Chạy script sinh giao diện:
+       ```bash
+       python .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
        ```
-     * Trong Native Artifact, mỗi đề xuất được trình bày rõ ràng kèm ô checkbox `- [ ]` để người dùng dễ dàng theo dõi và đối chiếu trên Document Viewer của IDE.
-   - **Quy tắc No Double-Summary (Chống Tràn Khung Chat):**
-     * **TUYỆT ĐỐI KHÔNG** paste lại toàn bộ danh sách 10-20 đề xuất dài dòng vào khung Chat.
-     * Main Agent chỉ xuất thông báo súc tích ngắn gọn (tối đa 4-5 dòng) trong Chat:
-       ```markdown
-       Tôi đã tiếp nhận kết quả kiểm toán từ Biên tập viên (gồm [X] đề xuất nâng tầm văn phong).
-       👉 Báo cáo chi tiết kèm checkbox đã được tạo tại Native Artifact: [audit_report_chapter_[số].md](file:///<artifactDir>/audit_report_chapter_[số].md)
-
-       > **Nhận xét tổng quan:** <summary ngắn từ subagent>
-
-       Bạn có thể mở Document Viewer xem chi tiết và phản hồi trực tiếp tại đây:
-       - `"Áp dụng tất cả"`
-       - `"Áp dụng #1, #3, #7"`
-       - `"Giữ nguyên"`
+     * Khởi chạy Micro Local Server xử lý lưu file trực tiếp và chạy Linter tự động (`IsDaemon: true`):
+       ```bash
+       python .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
        ```
-   - **CHỐT CHẶN CƯỠNG CHẾ (HARD STOP):**
-     > [!CAUTION]
-     > Main Agent **BẮT BUỘC DỪNG LƯỢT (KẾT THÚC TURN) NGAY LẬP TỨC**. Tuyệt đối **CẤM** tự ý gọi `edit_file` cập nhật `[số].md` khi chưa có phản hồi phê duyệt của Người Dùng!
-
-3. **Thực thi chỉnh sửa theo ý kiến người dùng (Ở Lượt Chat Tiếp Theo):**
-   - Chỉ khi người dùng phản hồi xác nhận lựa chọn ở lượt tiếp theo (hoặc xác nhận đã tích chọn trên file `[số].report.md`), Main Agent mới dùng `edit_file` cập nhật các câu đã duyệt vào file `[số].md`.
-   - Chạy lại `python .agents/skills/novel-translator/scripts/linter.py [số].md` để bảo đảm sau khi biên tập văn bản vẫn đạt 0 lỗi.
-4. **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí trước khi hoàn tất Pha 5.
+   - **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí trước khi hoàn tất Pha 5.
 
 ---
 
-## PHA 5: Báo Cáo Hoàn Tất & Tự Động Cập Nhật (Export & Dynamic Auto-Record)
+## PHA 5: Báo Cáo Hoàn Tất Trọn Gói & Tự Động Cập Nhật (Export & Dynamic Auto-Record)
 
-1. **Báo cáo kết quả:**
-   - Phản hồi khung chat gồm câu xác nhận chuẩn quy định tại `.agents/rules/01-translation-core.md` (Mục 3), đính kèm bằng chứng output từ Linter (0 lỗi) và tóm tắt công việc đã thực hiện.
-2. **Tự động cập nhật dữ liệu mới (Dynamic Auto-Record):**
+1. **Tự động cập nhật dữ liệu mới (Dynamic Auto-Record):**
    - Nếu chương có nhân vật mới phát sinh → Bổ sung vào:
      👉 `.agents/references/characters.md`
    - Nếu có xưng hô tương tác mới → Bổ sung vào:
@@ -133,3 +106,15 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      *(LƯU Ý BẮT BUỘC: Tuyệt đối không dùng dấu gạch chéo `/` ở cột đại từ đối thoại. Chỉ chọn 1 cách xưng hô cố định duy nhất; các biến thể độc thoại/dẫn chuyện đưa vào cột Ghi chú).*
    - Nếu có thuật ngữ ma pháp/địa danh/tổ chức mới → Bổ sung vào:
      👉 `.agents/references/glossary.md`
+
+2. **Báo cáo hoàn tất trọn gói trong cùng một lượt phản hồi:**
+   - **Quy tắc No Double-Summary:** Tuyệt đối không in lại toàn bộ danh sách chi tiết các đề xuất dài dòng vào Chat.
+   - Main Agent phản hồi trọn gói trong Chat theo cấu trúc chuẩn:
+     1. **Câu xác nhận chuẩn:**
+        > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
+     2. **Báo cáo kết quả Linter:** Đính kèm bằng chứng output `✅ [SUCCESS] 0 lỗi!` từ `linter.py` và tóm tắt công việc đã thực hiện theo 7 tiêu chí từ `checklist.md`.
+     3. **Báo cáo tóm tắt kiểm toán BTV:** Số lượng đề xuất (tổng số đề xuất, số đề xuất mẫu vàng `human-samples`, số đề xuất gọt giũa `anti-ai`) kèm nhận xét tổng quan ngắn từ BTV.
+     4. **Link mở Studio Đọc & Biên Tập:**
+        > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
+        > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*  
+        > 💡 *Bạn có thể click trực tiếp vào văn bản để chỉnh sửa tại chỗ, mở danh sách chương ở header để đổi chương, mở bảng gợi ý của BTV ở cạnh phải và bấm `💾 Lưu Vào File [số].md` bất kỳ lúc nào.*

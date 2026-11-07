@@ -43,17 +43,27 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
   - Đối chiếu toàn diện bản dịch với bảng kiểm định tại:
     👉 `.agents/skills/novel-translator/checklist.md`
   - Đảm bảo toàn bộ 7 tiêu chí trong checklist đã được đáp ứng trọn vẹn.
-- **Quy chuẩn lưu file chương truyện:**
-  - Mỗi chương được lưu thành một file `.md` riêng biệt theo số thứ tự chương: `1.md`, `85.md`, `120.md`... tại thư mục gốc workspace.
+- **Quy chuẩn lưu file chương truyện & tài nguyên phụ trợ:**
+  - **Thư mục gốc workspace:** Chỉ lưu các file chương truyện dịch chuẩn theo định dạng số thứ tự: `1.md`, `85.md`, `120.md`...
+  - **Thư mục tài nguyên phụ trợ (`.agents/resources/`):** Toàn bộ các file phụ trợ phục vụ quá trình dịch và kiểm toán bao gồm nguyên tác tiếng Nhật (`[số]_jp.txt`), phân đoạn song ngữ (`[số].aligned.json`) và file đề xuất kiểm toán (`[số].audit.json`) **bắt buộc** được lưu tập trung tại `.agents/resources/` nhằm giữ cho thư mục gốc luôn ngăn nắp, tinh gọn.
   - Tiêu đề đầu file bắt buộc theo định dạng:
     ```markdown
     # Chương [số]: [Tên chương]
     ```
   - Tên chương không viết hoa tất cả các từ mà chỉ viết hoa đầu câu, tên riêng, biệt danh hoặc danh từ riêng.
-- **Quy chuẩn phản hồi trong khung chat & Chốt chặn kiểm định 2 tầng:**
-  - **Ở giai đoạn kiểm toán văn phong (Tầng 2):** Khi Subagent hoàn tất kiểm toán, AI **bắt buộc kích hoạt skill `artifact-reporting` để xuất Native Artifact Báo Cáo `<artifactDir>/audit_report_chapter_[số].md`** kèm hệ thống checkbox `- [ ]` và metadata `ArtifactMetadata`. Trong khung Chat, AI **tuyệt đối không in lại toàn bộ danh sách đề xuất (No Double-Summary)** mà chỉ gửi link mở Native Artifact kèm thông báo ngắn (3-4 dòng), đồng thời **dừng lượt ngay lập tức** để chờ người dùng duyệt. Tuyệt đối không tự ý áp dụng đề xuất khi người dùng chưa đồng ý.
-  - **Sau khi người dùng đã duyệt và chương hoàn tất:**
-    - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `.md`.
-    - Phản hồi ngắn gọn bằng đúng cú pháp:
+- **Quy chuẩn phản hồi trong khung chat & Luồng bàn giao hoàn tất chương:**
+  - **Luồng vận hành chuẩn:**
+    1. Main Agent dịch hoàn tất nội dung, tự chạy Linter Script cơ học (`linter.py`) đạt `0 errors`.
+    2. Chuyển qua Subagent `novel-editor` kiểm toán văn phong độc lập, Subagent xuất file `.agents/resources/[số].audit.json`.
+    3. Main Agent đọc `.agents/resources/[số].audit.json`, kích hoạt skill `novel-studio` chạy ngầm Micro Server cố định trên cổng 3006 và sinh HTML Studio (`generate_reader_editor.py` & `serve_editor.py`).
+    4. Main Agent xuất báo cáo hoàn tất tổng hợp ngay trong cùng lượt phản hồi cho người dùng.
+  - **Nội dung phản hồi trong khung Chat:**
+    - **Tuyệt đối không** paste lại toàn bộ nội dung chương dài vào khung chat mà ghi trực tiếp vào file `[số].md`.
+    - **No Double-Summary:** Không in lại toàn bộ danh sách chi tiết các đề xuất dài dòng vào Chat.
+    - Mở đầu bằng đúng cú pháp xác nhận tuân thủ:
       > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
-    - Kèm báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.
+    - Báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.
+    - Báo cáo tóm tắt kết quả kiểm toán từ Subagent (Tổng số gợi ý nâng tầm, phân loại tỷ lệ mẫu vàng `human-samples`, nhận xét tổng quan của BTV).
+    - Cung cấp đường link mở Studio Đọc & Biên Tập:
+      > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
+      > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*

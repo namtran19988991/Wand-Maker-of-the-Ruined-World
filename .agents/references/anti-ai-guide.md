@@ -43,6 +43,8 @@
 | Dùng từ văn học cũ / sến sẩm cho tính chất: *truân chuyên* | Khẩu ngữ đời thường: *oái oăm, rắc rối, éo le* | "Truân chuyên" là từ văn học cũ chỉ số phận bi kịch, dùng cho tính chất/sở thích là sến súa và sai ngữ cảnh. |
 | Đại từ điệu đà / văn học cũ: *hai nàng, nàng ấy, nàng ta* | Khẩu ngữ đời thường: *hai cô, cô ấy, cô ta, người đó* | Tránh dùng đại từ mang phong vị cổ trang, tiểu thuyết cũ; ưu tiên dùng "hai cô", "cô ấy" cho tự nhiên, gần gũi. |
 | Tự chèn thành ngữ đao to búa lớn: *ngã rạp như ngả rạ, lực bất tòng tâm* | Diễn đạt mộc mạc đúng dung lượng gốc: *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
+| Chèn từ lóng sến súa / thành ngữ bôi vẽ: *lỗ sặc gạch, trầy vi tróc vẩy* | Khẩu ngữ đời thường, chuẩn mực: *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
+| Sáo ngữ cải lương / thành ngữ phóng đại: *đằng sau bức màn nhung, bôi tro trát trấu vào mặt, ngổn ngang trăm mối* | Khẩu ngữ gãy gọn, đúng dung lượng gốc: *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
 
 ---
 
@@ -70,6 +72,10 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
 | *thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* |
 | *thôn dã* | *thôn quê, đồng quê* |
+| *chạm vào vảy ngược, nghịch lân* | *chọc giận, đụng tới giới hạn* |
+| *nằm gai nếm mật* | *thắt lưng buộc bụng, chịu đựng* |
+| *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* |
+| *táng tận lương tâm* | *quá tàn nhẫn* |
 
 ---
 

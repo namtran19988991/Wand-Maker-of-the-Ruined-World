@@ -54,3 +54,8 @@
 | 大熊イタズ (Ooguma Itazu) | Itazu / Đại Hùng Itazu | Người đứng đầu Hiệp hội Thợ săn Tohoku, ông nội của Okyaku; một thợ săn già cứng cỏi và bảo thủ. |
 | 博田先生 (Hakuta-sensei) | Thầy Hakuta | Giáo viên hướng dẫn ma pháp phì nhiêu do Hội Đồng Phù Thủy Tokyo cử đến hỗ trợ Tohoku, người có uy tín lớn giúp cứu cả cộng đồng Tohoku thoát nạn đói. |
 | 火継の魔女 (Hitsugi no Majo) / 日森 | Truyền Hỏa Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Chi Trượng để bảo hộ địa bàn. |
+| 白鴉 (Shirokarasu) | Shirokarasu | Nữ thủ lĩnh của đường dây buôn bán chợ đen Watarikarasu tại quận Suginami; cựu tiếp viên phục vụ đêm tại Shinjuku; mưu mô, sắc sảo nhưng rất biết lượng sức mình trước các thực thể siêu việt; người bảo trợ trại trẻ mồ côi. |
+| さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Phù thủy cai quản quận Suginami; bản tính NEET chính hiệu từ trước thảm họa, suốt ngày cắm chốt trong quán net truyện tranh; dùng ma pháp tạo ra các Golem người đá để thay mình tiêu diệt ma vật; cực ghét bị ai lên lớp dạy đời. |
+| 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
+| 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
+| モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |

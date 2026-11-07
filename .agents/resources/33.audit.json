@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 33,
+  "summary": "Bản dịch của Main Agent nhìn chung đã truyền tải đầy đủ mạch cốt truyện và không dính từ cấm cơ học. Tuy nhiên, văn phong vẫn còn xuất hiện một số hạt sạn translationese, câu ghép lê thê chưa ngắt nhịp kịch tính, lạm dụng thành ngữ sáo rỗng cải lương và từ ngữ mang phong vị kiếm hiệp cổ trang.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Cảnh tượng kinh hoàng ấy đã phá nát một điều gì đó bên trong Shirokarasu. Cú sốc ấy thừa sức đánh sập mọi luân thường đạo lý và nhận thức thông thường của một con người.",
+      "proposed_text": "Cảnh tượng kinh hoàng ấy đã bẻ gãy một thứ gì đó bên trong Shirokarasu. Một cú sốc quá đủ để đánh sập cả chút lương tri lẫn nhận thức thông thường của người bình thường.",
+      "reason": "Cách diễn đạt hiện tại bị đao to búa lớn và sáo mòn ('phá nát một điều gì đó', 'đánh sập mọi luân thường đạo lý'). Đề xuất sửa lại gãy gọn, tự nhiên, lột tả chính xác sự tha hóa tâm lý của nhân vật.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Băng nhóm của Shirokarasu kiếm bộn tiền, sống một cuộc đời xa hoa trụy lạc ngay giữa thảm họa chưa từng có trong lịch sử.",
+      "proposed_text": "Băng nhóm của Shirokarasu kiếm bộn tiền, sống phè phỡn trong xa hoa ngay giữa thảm họa chưa từng có.",
+      "reason": "Nguyên tác chỉ viết '贅沢な暮らし' (cuộc sống xa hoa phè phỡn), bản dịch chèn thêm tính từ phán xét đạo đức 'trụy lạc' là bôi vẽ định kiến của AI. Đề xuất dùng từ thuần Việt gợi tả 'sống phè phỡn trong xa hoa' đúng dung lượng gốc.",
+      "reference": "human-samples.md: Nghệ thuật tinh giản, chống bôi vẽ & Giữ nhịp đời thường"
+    },
+    {
+      "id": 3,
+      "line_approx": 33,
+      "current_text": "Có một lần Mục Ngọc Phù Thủy đích thân tới tận nơi, Shirokarasu cứ ngỡ phen này khó thoát khỏi án phạt nên đã căng thẳng đề phòng. Ai ngờ cuộc gặp gỡ lại kết thúc trong bầu không khí hòa nhã tựa như bà cô hàng xóm sang hỏi han, lo lắng cho tương lai của mình, khiến cô chưng hửng đến mức ngỡ ngàng.",
+      "proposed_text": "Có một lần Mục Ngọc Phù Thủy đích thân tới tận nơi, Shirokarasu cứ ngỡ phen này khó thoát tội nên căng thẳng đề phòng. Ai ngờ cuộc gặp lại kết thúc trong bầu không khí hòa nhã tựa như bà cô hàng xóm sang hỏi han, lo lắng cho tương lai của mình, khiến cô cũng phải chưng hửng.",
+      "reason": "Cụm 'khiến cô chưng hửng đến mức ngỡ ngàng' bị lặp nghĩa và thừa thãi, làm loãng nhịp điệu nhẹ nhõm, bất ngờ của nguyên tác ('拍子抜けしたぐらいだ'). Đề xuất gọt giũa tinh giản, dứt khoát.",
+      "reference": "human-samples.md: Khẩu ngữ tinh giản, thoát bẫy word-by-word & Tránh tô vẽ sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 67,
+      "current_text": "Tuy nhiên, lần này để tránh chạm vào vảy ngược của Tiên Tri, cô đã dẹp bỏ những phi vụ làm ăn quá táng tận lương tâm. Dựa vào thứ tự và đặc điểm của những kẻ cùng nghề bị trừ khử trước đó, cô cũng lờ mờ đoán được ranh giới mà Tiên Tri có thể nhắm mắt làm ngơ.",
+      "proposed_text": "Tuy nhiên, lần này để tránh chọc giận Tiên Tri, cô đã dẹp bỏ những phi vụ làm ăn quá tàn nhẫn. Dựa vào thứ tự cùng đặc điểm của những kẻ cùng nghề bị thanh trừng trước đó, cô cũng lờ mờ đoán được giới hạn chịu đựng của gã.",
+      "reason": "Cụm từ 'chạm vào vảy ngược' (nghịch lân) mang đậm phong vị tiên hiệp/cổ trang Trung Quốc, không phù hợp với tiểu thuyết Light Novel Đô thị Fantasy hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 5,
+      "line_approx": 97,
+      "current_text": "Tại một quận Suginami với tình hình trị an lỏng lẻo vừa đủ và không bị các phù thủy can thiệp, những kẻ từng lăn lộn qua trăm cay nghìn đắng như Shirokarasu đã nhanh chóng bám rễ, gây dựng nên một thế giới ngầm vững chắc.",
+      "proposed_text": "Tại một quận Suginami với tình hình trị an lỏng lẻo vừa đủ lại không bị phù thủy nhúng tay, những kẻ từng kinh qua bao phen vào sinh ra tử như băng Shirokarasu đã nhanh chóng bén rễ, gầy dựng nên một thế giới ngầm vững chắc.",
+      "reason": "Nguyên tác '何度も修羅場を潜った' chỉ việc từng trải qua bao phen vào sinh ra tử trên chiến trường đẫm máu. Dịch 'lăn lộn qua trăm cay nghìn đắng' nghe như nỗi khổ nghèo khó của nông dân, lạc quẻ với khí chất giang hồ cộm cán.",
+      "reference": "human-samples.md: Nghệ thuật dùng từ láy & thành ngữ thuần Việt"
+    },
+    {
+      "id": 6,
+      "line_approx": 101,
+      "current_text": "Dù sao đi nữa, băng nhóm của Shirokarasu cứ thế cắm rễ tại quận Suginami dưới cái tên \"Watarikarasu\". Bề ngoài, bọn họ là một tập thể công dân lương thiện điều hành viện mồ côi và tiệm cầm đồ, nhưng đằng sau bức màn nhung, họ vẫn đang hoạt động sôi nổi từng ngày với tư cách là một trong những đầu mối buôn lậu khét tiếng nhất thế giới ngầm Tokyo.",
+      "proposed_text": "Dù sao đi nữa, băng nhóm của Shirokarasu cứ thế cắm rễ tại quận Suginami dưới cái tên \"Watarikarasu\". Bề ngoài, họ là tập thể công dân lương thiện điều hành trại mồ côi và tiệm cầm đồ, nhưng trong bóng tối, họ vẫn đang hoạt động sôi nổi từng ngày với tư cách là một trong những đầu mối buôn bán chợ đen khét tiếng nhất thế giới ngầm Tokyo.",
+      "reason": "Cụm từ 'đằng sau bức màn nhung' là sáo ngữ bôi vẽ sến sẩm của AI (nguyên tác chỉ là '裏では'). Cần trả về câu văn mộc mạc, gãy gọn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
+    },
+    {
+      "id": 7,
+      "line_approx": 111,
+      "current_text": "Trong căn hầm tối tăm bày biện những món đồ nội thất cao cấp vốn từng nằm trong các căn hộ chung cư tiền tỷ, còn trên kệ là những bao thuốc lá thuộc nhãn hiệu tiền thời đại mà Shirokarasu yêu thích được xếp ngay ngắn, gọn gàng. Cô tuồn loại thuốc lá do Yên Thảo Phù Thủy sản xuất ra ngoài thị trường, còn những nhãn hiệu quý hiếm thời trước thảm họa không bao giờ được sản xuất thêm nữa thì giữ lại cho riêng mình. Đúng là tiền xấu đuổi tiền tốt mà.",
+      "proposed_text": "Trong căn hầm tối tăm bày biện những món đồ nội thất cao cấp vốn từng nằm trong các căn hộ chung cư tiền tỷ, còn trên kệ là những bao thuốc lá mang nhãn hiệu thời trước thảm họa mà Shirokarasu yêu thích được xếp ngay ngắn, gọn gàng. Cô tuồn loại thuốc lá do Yên Thảo Phù Thủy sản xuất ra ngoài thị trường, còn những nhãn hiệu quý hiếm thời trước không bao giờ sản xuất thêm nữa thì giữ lại cho riêng mình. Đúng là tiền xấu đuổi tiền tốt mà.",
+      "reason": "Cụm 'nhãn hiệu tiền thời đại' là Translationese thô cứng dịch rập khuôn Hán-Việt từ '前時代の銘柄'. Đề xuất sửa thành 'nhãn hiệu thời trước thảm họa' tự nhiên, chuẩn thuần Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 8,
+      "line_approx": 135,
+      "current_text": "Dưới góc nhìn của Shirokarasu, chuyện đó là lẽ đương nhiên, ngu ngốc hết chỗ nói. Phù Thủy Ome là một ả điên khăng khăng bám trụ bảo vệ một thành phố không một bóng người. Không chỉ có vấn đề về đầu óc, cô ta còn là kẻ mạnh nhất vượt trội trong Hội Đồng Phù Thủy Tokyo, một tập thể của những kẻ siêu việt, chẳng khác nào một quả bom hạt nhân sống. Động vào thì chỉ có nước bốc hơi.",
+      "proposed_text": "Với Shirokarasu, chuyện đó là lẽ đương nhiên. Ngu hết phần thiên hạ. Phù Thủy Ome là một ả điên khăng khăng bám trụ bảo vệ một thành phố không một bóng người. Đâu chỉ có vấn đề về đầu óc, cô ta còn là kẻ mạnh nhất vượt trội trong Hội Đồng Phù Thủy Tokyo, một quả bom hạt nhân sống giữa tập thể những kẻ siêu việt. Chọc vào thì chỉ có nước bốc hơi.",
+      "reason": "Áp dụng kỹ thuật ngắt câu cụt kịch tính từ mẫu người dịch để lột tả giọng điệu châm biếm, gay gắt và thực dụng của bà trùm thế giới ngầm trước kẻ dại dột ('至極当然、アホの極みである').",
+      "reference": "human-samples.md: Kỹ thuật ngắt câu cụt kịch tính"
+    },
+    {
+      "id": 9,
+      "line_approx": 143,
+      "current_text": "Chỉ duy nhất một cây trượng mà được chừng đó.",
+      "proposed_text": "Đúng một cây trượng duy nhất. Thế thôi đấy.",
+      "reason": "Nguyên tác là một câu cụt nhấn mạnh đầy sức nặng ('たった一本の杖が、である。'). Bản dịch diễn giải dông dài làm mất đi độ giật mình trước giá trị trên trời của món hàng. Cần ngắt câu cụt dứt khoát.",
+      "reference": "human-samples.md: Kỹ thuật ngắt dòng tối giản & Sức nặng của cái kết"
+    },
+    {
+      "id": 10,
+      "line_approx": 147,
+      "current_text": "Nhờ vụ làm ăn đó mà Watarikarasu kiếm được một khoản kếch xù, củng cố vững chắc nền tảng của tổ chức, đồng thời tuyển thêm được hẳn năm cô bảo mẫu có bằng cấp chăm sóc trẻ cho trại mồ côi.",
+      "proposed_text": "Chỉ một phi vụ đó thôi đã khiến túi tiền của Watarikarasu rủng rỉnh hẳn lên, củng cố vững chắc nền móng tổ chức, lại còn tuyển thêm được hẳn năm cô bảo mẫu có chứng chỉ chăm sóc trẻ cho trại mồ côi.",
+      "reason": "Cụm '渡鴉は大いに潤い' được nâng tầm bằng thành ngữ thuần Việt 'túi tiền rủng rỉnh hẳn lên' học tập từ human-samples.md, giúp câu văn giàu hình ảnh và tự nhiên hơn lối dịch báo chí.",
+      "reference": "human-samples.md: Nghệ thuật dùng từ láy & thành ngữ thuần Việt"
+    },
+    {
+      "id": 11,
+      "line_approx": 177,
+      "current_text": "Năm 27 trở thành một năm chịu đựng nằm gai nếm mật của Watarikarasu vì thâm hụt tài chính, cải cách đáng kể nhất trong năm cũng chỉ dừng lại ở việc áp dụng chế độ tặng bánh sinh nhật cho đám trẻ ở trại mồ côi.",
+      "proposed_text": "Năm 27 trở thành một năm Watarikarasu phải thắt lưng buộc bụng vì thâm hụt tài chính, cải cách đáng kể nhất trong năm cũng chỉ dừng lại ở việc áp dụng chế độ tặng bánh sinh nhật cho đám trẻ ở trại mồ côi.",
+      "reason": "Thành ngữ điển cố Trung Quốc 'nằm gai nếm mật' mang sắc thái cổ trang kiếm hiệp khoa trương, không hợp với cảnh lỗ vốn của một tổ chức ngầm. Đề xuất đổi thành 'thắt lưng buộc bụng' thuần Việt, gần gũi.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 12,
+      "line_approx": 201,
+      "current_text": "Ngoài ra, cái thứ gọi là \"nước xốt bí truyền\" do Hiệp hội Săn bắn Tohoku mang tới nghe chừng cũng có mùi kiếm ra tiền. Liệu có nên cử thêm người đi không nhỉ? Lại còn có tin báo về kế hoạch phát hành tiền tệ nhằm chấm dứt chế độ tem phiếu đang được triển khai nên cũng cần phải xác minh thực hư, ôi sao mà lắm chuyện phải bận tâm thế này.",
+      "proposed_text": "Ngoài ra, cái thứ gọi là \"nước xốt bí truyền\" do Hiệp hội Thợ săn Tohoku mang tới nghe chừng cũng có mùi kiếm ra tiền. Liệu có nên cử thêm người đi không nhỉ? Lại còn có tin báo về kế hoạch phát hành tiền tệ nhằm chấm dứt chế độ tem phiếu đang được triển khai nên cũng cần phải xác minh thực hư, ôi sao mà lắm chuyện phải bận tâm thế này.",
+      "reason": "Sai lệch thuật ngữ tổ chức đã được thống nhất xuyên suốt các chương 29 và 30 ('Hiệp hội Thợ săn Tohoku' bị dịch thành 'Hiệp hội Săn bắn Tohoku'). Cần chuẩn hóa lại cho nhất quán.",
+      "reference": "human-samples.md: Khẩu ngữ đời thường, nhịp câu gãy gọn & Tinh tế trong danh xưng địa danh"
+    },
+    {
+      "id": 13,
+      "line_approx": 213,
+      "current_text": "Mảnh Gremlin dùng làm lõi dù dùng kim cương cạo cũng không xước, nhưng so với tay nghề của 0933 thì trông nó có vẻ méo mó, nên chắc chắn là hàng giả không sai vào đâu được.",
+      "proposed_text": "Mảnh Gremlin làm lõi dù cạo bằng kim cương cũng không trầy xước, nhưng so với tay nghề của 0933 thì méo mó thấy rõ. Đích thị là đồ giả.",
+      "reason": "Câu ghép dài lê thê với quá nhiều liên từ ('dù... nhưng... thì... nên...'). Đề xuất tách thành câu ngắn, ngắt câu cụt đanh thép theo chuẩn phong cách giám định thực tế của dân nhà nghề.",
+      "reference": "human-samples.md: Nghệ thuật tinh giản, chống bôi vẽ & Giữ nhịp đời thường"
+    },
+    {
+      "id": 14,
+      "line_approx": 231,
+      "current_text": "Mảnh Gremlin được ếm phép lập tức lơ lửng trên không theo ý niệm của Shirokarasu rồi bám chặt vào mép trên cánh cửa dẫn lên tầng trệt. Ma pháp này tiêu hao một lượng ma lực lớn đến vô lý so với hiệu quả mang lại, thời gian duy trì cũng chưa đầy mười phút. Uy lực của nó cùng lắm chỉ xuyên thủng được khúc xương, nhưng nhờ tính năng đánh lén tuyệt vời nên cô vẫn rất ưa chuộng.",
+      "proposed_text": "Mảnh Gremlin được ếm phép lập tức lơ lửng trên không theo ý niệm của Shirokarasu rồi bám chặt vào mép trên cánh cửa dẫn lên tầng trệt. Một câu ma pháp như hạch vừa ngốn ma lực vừa duy trì chẳng nổi mười phút, uy lực cùng lắm chỉ làm nứt nổi khúc xương, nhưng nhờ tính năng đánh lén tuyệt vời nên cô vẫn rất chuộng.",
+      "reason": "Sửa lỗi dịch sai thuật ngữ tổn thương y khoa ('骨にヒビを入れる' là làm nứt rạn xương chứ không phải xuyên thủng xương) và khôi phục ngữ khí tếu táo, chê bai thực dụng của từ 'クソ呪文'.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 15,
+      "line_approx": 289,
+      "current_text": "\"...Thế còn lưng?\"\n\n\"Tao có đeo ba lô túi xách gì đâu.\"",
+      "proposed_text": "\"...Thế còn kẻ chống sau lưng?\"\n\n\"Sau lưng tao có đeo ba lô túi xách gì đâu.\"",
+      "reason": "Lời thoại dịch word-by-word ngô nghê ('...Thế còn lưng?') làm mất đi sự hài hước tự nhiên của pha hiểu nhầm giữa 'chống lưng' (Backer) và 'ba lô đeo sau lưng' (Bag) của tên cướp ngốc nghếch. Cần bản địa hóa dí dỏm.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 16,
+      "line_approx": 383,
+      "current_text": "Rồi một tiếng thảng thốt cùng tiếng hét thất thanh của Mobu vang lên, trước khi mọi thứ nhanh chóng trở lại vẻ im ắng vốn có.",
+      "proposed_text": "Kế đó là tiếng ú ớ bàng hoàng cùng tiếng thét thất thanh của Mobu vang lên. Rồi tất cả lại nhanh chóng chìm vào tĩnh lặng.",
+      "reason": "Tách câu ghép dềnh dàng thành hai nhịp câu ngắn, dồn dập tạo sự giật mình kịch tính và cảm giác lạnh gáy trước pha hạ thủ chớp nhoáng của cô nàng sát thủ Moeka.",
+      "reference": "human-samples.md: Cao trào kịch tính & Nhịp câu dồn dập"
+    },
+    {
+      "id": 17,
+      "line_approx": 387,
+      "current_text": "Xuất thân từ thành phố Saitama, một vùng đất gió tanh mưa máu chốn trần gian, Moeka chính là tay đao búa thiện chiến hàng đầu của Watarikarasu.",
+      "proposed_text": "Xuất thân từ thành phố Saitama – một mảnh đất địa ngục trần gian khét tiếng hỗn loạn, Moeka chính là tay đao búa thiện chiến hàng đầu của Watarikarasu.",
+      "reason": "Lược bỏ cụm từ kiếm hiệp cổ phong 'gió tanh mưa máu chốn trần gian' ('修羅の世界'), thay bằng lối diễn đạt gai góc, hiện đại và chuẩn Light Novel.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 18,
+      "line_approx": 411,
+      "current_text": "Tất cả đều là tính toán trăm phần trăm. Đúng vậy, trại mồ côi vận hành hoàn toàn dựa trên sự toan tính vụ lợi, thế nhưng \"chị Shirokarasu\", người thường xuyên mang bánh kẹo và đồ chơi đến, lại là thần tượng được đám trẻ yêu mến nhất, khiến lòng dạ Shirokarasu ngổn ngang trăm mối.",
+      "proposed_text": "Tất cả đều là tính toán trăm phần trăm. Đúng vậy, trại mồ côi vận hành hoàn toàn dựa trên sự toan tính vụ lợi, thế nhưng \"chị Shirokarasu\", người thường xuyên mang bánh kẹo và đồ chơi đến, lại là người được đám trẻ mến nhất, khiến tâm trạng Shirokarasu cũng trở nên thật khó tả.",
+      "reason": "Xóa bỏ thành ngữ cải lương sến sẩm 'lòng dạ ngổn ngang trăm mối' của AI, đưa về cách diễn đạt gãy gọn, tinh tế lột tả nội tâm mâu thuẫn của nữ thủ lĩnh tổ chức ngầm.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
+    }
+  ]
+}

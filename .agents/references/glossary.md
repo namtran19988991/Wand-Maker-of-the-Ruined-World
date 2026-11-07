@@ -58,6 +58,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
 | 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
 | 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
+| さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Suginami; bản tính NEET ru rú trong phòng, tạo Golem người đá để thay mình diệt ma vật; thích đọc manga. |
+| 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 
 ---
 
@@ -169,6 +171,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 北海道魔獣農場 | Nông trang Ma thú Hokkaido | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 琵琶湖協定 | Hiệp ước Hồ Biwa | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 荒瀧組 | Băng Arataki | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
+| 渡鴉 (Watarikarasu) | Băng Watarikarasu | Tổ chức / Thế giới ngầm | Đường dây buôn bán chợ đen khét tiếng tại quận Suginami do Shirokarasu cầm đầu, đội lốt tiệm cầm đồ và trại trẻ mồ côi. |
 
 ---
 
@@ -252,3 +255,5 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 山言葉 (Yamakotoba) | Mật ngữ núi rừng | Văn hóa / Ngôn ngữ học | Hệ thống ngôn ngữ kiêng kỵ của các thợ săn Matagi truyền thống, dùng thay thế tên gọi thông thường khi tiếp xúc với thần linh hoặc sinh vật cõi khác (như gọi chó sói là Okyaku, gấu là Itazu). |
 | ドラゴンポート (Dragonport) | Bãi đáp rồng | Công trình / Giao thông | Bãi cất hạ cánh chuyên dụng dành cho Long Phù Thủy, xây dựng tại trung tâm Tokyo dựa trên mô hình bãi đáp trực thăng. |
 | 火守乃杖 (Himori no Tsue) | Hỏa Thủ Chi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenji làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
+| 漫画喫茶 (Manga Kissa) | Quán cà phê manga | Văn hóa Nhật Bản / Đời sống | Mô hình dịch vụ giải trí phòng riêng phổ biến tại Nhật Bản, cung cấp truyện tranh, internet và đồ uống; nơi Tế Thạch Phù Thủy cắm chốt suốt ngày đêm. |
+| 警備隊 (Keibitai) | Đội cảnh vệ | Lực lượng trật tự / Vũ trang | Lực lượng tuần tra, giữ gìn an ninh trật tự và hỗ trợ diệt trừ ma vật tại các quận nội đô Tokyo thời kỳ hậu thảm họa. |

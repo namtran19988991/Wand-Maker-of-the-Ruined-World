@@ -1,0 +1,167 @@
+{
+  "agent": "novel-editor",
+  "chapter": 35,
+  "summary": "Bản dịch chương 35 nhìn chung đã truyền tải khá tốt sự hài hước và tính logic của Kenji, tuy nhiên còn mắc một số lỗi diễn đạt lê thê so với câu gốc JP, dịch sai vị trí địa lý ('ngoài khơi' thay vì 'ven biển'), tự ý chèn thành ngữ bôi vẽ ('từng chân tơ kẽ tóc', 'ngàn cân treo sợi tóc', 'nói toạc móng heo', 'Chết là hết'), dùng từ ngữ kiếm hiệp/tu tiên ('bạo phát', 'thống khổ', Kenji xưng 'Ta' với thằn lằn con) và vi phạm từ cấm ('lũ kỳ giông lửa', 'cõi đời').",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Bốn tháng sau đại dịch nấm, gói viện trợ phục hồi sau thảm họa được gửi tới chậm hơn một tháng so với Hiệp hội Thợ săn Tohoku, và toàn bộ nội dung của nó đều được tóm lược chi tiết trên giấy tờ.",
+      "proposed_text": "Bốn tháng sau đại dịch nấm, gói viện trợ phục hồi sau thảm họa được gửi tới chậm hơn một tháng so với Hiệp hội Thợ săn Tohoku, và toàn bộ nội dung đều được tổng hợp chi tiết trên giấy tờ.",
+      "reason": "Bản dịch dùng từ mâu thuẫn ('tóm lược chi tiết'). Bản gốc '事細かくまとめられていた' có nghĩa là được tổng hợp cặn kẽ, chi tiết trên giấy tờ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Khoảng ba năm nay, Nông trại Ma thú Hokkaido luôn phải đau đầu vì một ma vật biển hoành hành ngang ngược ngoài khơi, thường gọi là Kraken.",
+      "proposed_text": "Khoảng ba năm nay, Nông trại Ma thú Hokkaido luôn phải đau đầu vì một ma vật biển ngang nhiên thống trị vùng ven biển, thường gọi là Kraken.",
+      "reason": "Bản gốc dùng '沿岸部' (vùng ven biển), dịch thành 'ngoài khơi' là sai lệch so với bối cảnh nguyên tác (Kraken phá bãi nuôi trồng và khiến người dân không thể dựng nhà ven bờ).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 35,
+      "current_text": "Nếu không có lợi ích lớn cỡ hạ gục Kraken, Nông trại Ma thú Hokkaido không thể chấp thuận viện trợ cho Hội Đồng Phù Thủy. Muốn người ta giúp thì trước tiên mình phải giúp người ta, chuyện nghe có vẻ kỳ cục nhưng quả thực cũng hết cách. Nơi nào cũng khó khăn cả.",
+      "proposed_text": "Nếu không có lợi ích lớn cỡ hạ gục Kraken, Nông trại Ma thú Hokkaido không thể chấp thuận viện trợ cho Hội Đồng Phù Thủy. Nhận viện trợ mà lại phải đi viện trợ ngược lại thì nghe có vẻ kỳ quặc, nhưng đành chịu thôi. Nơi nào cũng khó khăn cả.",
+      "reason": "Bản dịch diễn đạt lê thê so với câu gốc; gọt giũa ngắn gọn và giữ lại sự mỉa mai của tác giả khi lặp lại từ 'viện trợ' (支援).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 49,
+      "current_text": "Vài ngày sau khi cô ấy thản nhiên bơi trở về như chưa có chuyện gì xảy ra, sứ giả của Nông trại Ma thú Hokkaido đã vượt đường biển trên một chiếc thuyền buồm, mang theo thư cảm ơn vì đã tiêu diệt Kraken cùng số hàng viện trợ đúng như thỏa thuận trước đó.",
+      "proposed_text": "Rồi vài ngày sau khi cô ấy tỉnh bơ quay về, sứ giả của Nông trại Ma thú Hokkaido đã đi thuyền buồm cập bến, mang theo thư cảm ơn vì đã tiêu diệt Kraken cùng số hàng viện trợ đúng như thỏa thuận trước đó.",
+      "reason": "Cắt bỏ các cụm từ diễn đạt dài dòng ('thản nhiên bơi trở về như chưa có chuyện gì xảy ra'), trả lại nhịp kể tự nhiên, gãy gọn đúng nguyên tác (何食わぬ顔で戻ってきた数日後).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "Tôi cũng hứng thú với ma thú đấy, nhưng hiện tại tôi đã bận tối mắt tối mũi với mấy con kỳ giông lửa rồi, nên việc rơi vào tay mình chỉ là một xấp giấy tờ lại thành ra may.",
+      "proposed_text": "Tôi cũng hứng thú với ma thú đấy, nhưng hiện tại đang bù đầu với mấy con kỳ giông lửa rồi nên nhận về mỗi xấp giấy tờ lại thành ra may.",
+      "reason": "Tránh cường điệu hóa cảm xúc nhân vật ('bận tối mắt tối mũi' cho 手一杯), đồng thời xóa dấu phẩy thừa trước liên từ 'nên'; giữ giọng độc thoại mộc mạc, gãy gọn của Kenji.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 89,
+      "current_text": "Tính khí tuy không hiền lành gì cho cam, nhưng cũng chẳng hung hãn. Bị bắt nạt đồng loại thì nổi giận, thấy sinh vật to hơn mình thì cảnh giác. Đó là tính khí khá bình thường.",
+      "proposed_text": "Tính khí tuy không hiền lành gì cho cam, nhưng cũng chẳng hung hãn. Đồng loại bị bắt nạt thì nổi giận, thấy sinh vật to hơn mình thì cảnh giác. Đó là tính khí khá bình thường.",
+      "reason": "Sửa lỗi ngữ pháp dịch máy lủng củng ('Bị bắt nạt đồng loại') thành câu trần thuật thuần Việt tự nhiên (仲間を虐められれば怒り).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 117,
+      "current_text": "Chẳng hạn như ma lực không thể hồi phục, ma pháp chắc chắn sẽ bạo phát, hoặc dù có niệm chú thì ma pháp cũng không thể kích hoạt.",
+      "proposed_text": "Chẳng hạn như ma lực không thể hồi phục, ma pháp chắc chắn sẽ mất kiểm soát, hoặc dù có niệm chú thì ma pháp cũng không thể kích hoạt.",
+      "reason": "Loại bỏ từ ngữ kiếm hiệp/tu tiên ('bạo phát'), thay bằng cách diễn đạt Light Novel hiện đại chuẩn xác ('mất kiểm soát' cho 暴走).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 8,
+      "line_approx": 157,
+      "current_text": "Giáo sư Ohinata từng xem cái chết ma pháp là \"trạng thái mất sạch ma lực và không bao giờ dùng được ma pháp nữa\", cách hiểu đó không sai nhưng chưa hoàn toàn chính xác. Hẳn rồi, đã hóa thành tro bụi biến mất khỏi cõi đời thì dĩ nhiên chẳng bao giờ dùng phép được nữa.",
+      "proposed_text": "Giáo sư Ohinata từng xem cái chết ma pháp là \"trạng thái mất sạch ma lực và không bao giờ dùng được ma pháp nữa\", cách hiểu đó không sai nhưng chưa hoàn toàn chính xác. Dĩ nhiên rồi, đã hóa thành tro bụi biến mất khỏi thế gian thì làm sao mà dùng phép được nữa.",
+      "reason": "Thay từ ngữ sến sẩm mang phong vị cải lương ('cõi đời') bằng từ ngữ mộc mạc, chuẩn xác theo quy định của anti-ai-guide.md.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 9,
+      "line_approx": 159,
+      "current_text": "Chừng nào chưa tan thành tro bụi biến mất khỏi thế gian thì dường như vẫn còn cơ hội hồi sinh, điều đó hé lộ tiềm năng sâu xa của ma pháp. Thế nhưng trong tình hình hiện tại khi ma pháp hồi sinh chưa được xác nhận là có thật, thì chết não, tim ngừng đập hay chết ma pháp cũng đều như nhau cả. Chết là hết.",
+      "proposed_text": "Chừng nào chưa tan thành tro bụi biến mất khỏi thế gian thì dường như vẫn còn cơ hội hồi sinh, điều đó hé lộ tiềm năng sâu xa của ma pháp. Thế nhưng trong tình hình hiện tại khi ma pháp hồi sinh chưa được xác nhận là có thật, thì chết não, tim ngừng đập hay chết ma pháp cũng đều như nhau cả. Chết là chết.",
+      "reason": "Trả lại câu trần thuật đanh thép đúng nguyên tác '死は死である' ('Chết là chết'), bài trừ thói quen lạm dụng thành ngữ sáo rỗng ('Chết là hết').",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 10,
+      "line_approx": 177,
+      "current_text": "Trong tài liệu, bí quyết chăn nuôi ba loài ma thú mà Nông trại Ma thú Hokkaido gửi tặng, bao gồm cách thiết lập quan hệ trên dưới, cách dạy bảo, bố trí chuồng trại, thức ăn ưa thích, nhiệt độ, độ ẩm và độ thông gió, được ghi chép tỉ mỉ đến từng chân tơ kẽ tóc, chiếm hơn một nửa xấp giấy tờ.",
+      "proposed_text": "Trong tài liệu, bí quyết chăn nuôi ba loài ma thú do Nông trại Ma thú Hokkaido gửi tặng—từ cách thiết lập tôn ti trật tự, huấn luyện, bố trí chuồng trại cho đến thức ăn ưa thích, nhiệt độ, độ ẩm và độ thông gió—được ghi chép cặn kẽ đến từng chi tiết nhỏ nhất, chiếm hơn một nửa xấp giấy tờ.",
+      "reason": "Xóa bỏ thành ngữ bôi vẽ ('từng chân tơ kẽ tóc' cho 微に入り細を穿ち), diễn đạt gãy gọn và tự nhiên đúng dung lượng câu gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 11,
+      "line_approx": 179,
+      "current_text": "Để thu thập được ngần ấy thông tin, họ đã phải trải qua biết bao gian nan cực khổ.",
+      "proposed_text": "Không biết họ đã phải tốn bao nhiêu công sức mới thu thập được lượng thông tin đồ sộ đến thế.",
+      "reason": "Khắc phục lối dịch sến súa mang phong vị văn học cũ ('biết bao gian nan cực khổ' - vi phạm anti-ai-guide.md), chuyển sang khẩu ngữ đời thường gãy gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 181,
+      "current_text": "Dù còn mang món nợ từ ma pháp phì nhiêu và việc tiêu diệt Kraken, họ vẫn sẵn lòng chia sẻ kết tinh của bao mồ hôi nước mắt này, quả thực đáng nể.",
+      "proposed_text": "Dù còn mang món nợ từ ma pháp phì nhiêu và việc tiêu diệt Kraken, vậy mà họ vẫn sẵn lòng chia sẻ kết tinh từ bao nỗi gian nan này, quả thực đáng nể.",
+      "reason": "Lược bỏ cụm từ sáo rỗng cải lương ('bao mồ hôi nước mắt'), trả lại cách diễn đạt đúng mực của nguyên tác (苦労の結晶).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 187,
+      "current_text": "Bao nhiêu người đã phải chịu đựng thống khổ vì dị ứng.",
+      "proposed_text": "Bao nhiêu người đã phải khổ sở vì dị ứng.",
+      "reason": "Bài trừ từ ngữ Hán-Việt tu tiên/kiếm hiệp ('thống khổ'), dùng từ thuần Việt đời thường ('khổ sở') phù hợp với bối cảnh Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 14,
+      "line_approx": 247,
+      "current_text": "Viên Gremlin hình bầu dục cỡ móng tay cái khi hoàn thành có màu xanh lam rất giống màu sắc đặc trưng của Lam Phù Thủy, hệt như màu trên người lũ kỳ giông lửa.",
+      "proposed_text": "Viên Gremlin hình bầu dục cỡ móng tay cái khi hoàn thành có màu xanh lam rất giống màu sắc đặc trưng của Lam Phù Thủy, hệt như màu trên người đám kỳ giông lửa.",
+      "reason": "Vi phạm từ cấm ('lũ') trong anti-ai-guide.md; đổi thành 'đám kỳ giông lửa' cho tự nhiên, đúng sắc thái tình cảm của nhân vật.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 15,
+      "line_approx": 249,
+      "current_text": "Giờ chỉ cần cấy thứ này vào bất cứ đâu trên cơ thể rồi đợi một tuần cho nó thích ứng, lũ kỳ giông lửa sẽ coi tôi là đồng loại và tôi sẽ có quyền bước vào thử thách nuôi dưỡng chúng.",
+      "proposed_text": "Giờ chỉ cần cấy thứ này vào bất cứ đâu trên cơ thể rồi đợi một tuần cho nó thích ứng, đám kỳ giông lửa sẽ coi tôi là đồng loại và tôi sẽ có quyền bước vào thử thách nuôi dưỡng chúng.",
+      "reason": "Vi phạm từ cấm ('lũ') trong anti-ai-guide.md; chuyển sang 'đám kỳ giông lửa'.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 16,
+      "line_approx": 295,
+      "current_text": "Người nhà đang ngàn cân treo sợi tóc phải ngủ đông nhân tạo, mà người phát triển thiết bị ngủ đông lại bảo \"máy móc có thể bị lỗi\", thì người ta không lo sốt vó lên mới là lạ.",
+      "proposed_text": "Người nhà cận kề cái chết đang phải ngủ đông nhân tạo, mà người phát triển thiết bị lại bảo \"máy móc có khi bị lỗi\", thì người ta không lo sốt vó lên mới là lạ.",
+      "reason": "Xóa bỏ thành ngữ phóng đại đao to búa lớn ('ngàn cân treo sợi tóc'), giữ nguyên cách diễn đạt mộc mạc của tác giả (死にかけ).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 17,
+      "line_approx": 301,
+      "current_text": "Hay là nói toạc móng heo mọi chuyện cho Lam Phù Thủy và Truyền Hỏa, tạm thời giải trừ phong ấn cho Kế Hỏa rồi ném cục nợ kỳ giông lửa cho ba người trong cuộc xử lý cho xong.",
+      "proposed_text": "Hay là nói toẹt mọi chuyện cho Lam Phù Thủy và Truyền Hỏa, tạm thời giải trừ phong ấn cho Kế Hỏa rồi ném thẳng vấn đề kỳ giông lửa cho ba người trong cuộc xử lý cho xong.",
+      "reason": "Bài trừ việc tự bịa thêm thành ngữ thô ráp ('nói toạc móng heo'), dùng khẩu ngữ gãy gọn, tự nhiên và bám sát nguyên tác.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 18,
+      "line_approx": 305,
+      "current_text": "Dù có muốn đứng ngoài cuộc để xem tấn bi kịch đó, tôi và Lam Phù Thủy cũng đã quá thân thiết rồi. Không thể xem như chuyện của người ngoài được nữa.",
+      "proposed_text": "Dù có muốn đứng ngoài cuộc nhìn vào mớ bòng bong đó, tôi và Lam Phù Thủy cũng đã quá thân thiết rồi. Không thể xem như chuyện của người ngoài được nữa.",
+      "reason": "Loại bỏ từ ngữ cải lương, kịch tính hóa quá mức ('tấn bi kịch'), chuyển sang khẩu ngữ đời thường ('mớ bòng bong') sát nghĩa với '修羅場'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 19,
+      "line_approx": 317,
+      "current_text": "Sau một tuần, cơn sốt nhẹ đã tan biến đúng như những gì tài liệu ghi lại.",
+      "proposed_text": "Sau một tuần, tôi đã hạ sốt đúng như những gì tài liệu ghi lại.",
+      "reason": "Tránh dùng từ ngữ hoa mỹ sến sẩm ('tan biến') cho các trạng thái sức khỏe đời thường, bám sát động từ gốc '引いた' (hạ sốt).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 20,
+      "line_approx": 345,
+      "current_text": "Từ hôm nay các nhóc là thành viên của nhà Oori. Đừng xem Kế Hỏa là mẹ làm gì. Ta cũng không đời nào giao các nhóc cho Lam Phù Thủy đâu.",
+      "proposed_text": "Từ hôm nay các nhóc là thành viên của nhà Oori. Đừng nhận Kế Hỏa làm mẹ làm gì. Anh cũng không đời nào giao các nhóc cho Lam Phù Thủy đâu.",
+      "reason": "Xóa bỏ đại từ nhân xưng mang màu sắc cổ trang/kiếm hiệp ('Ta'), bảo đảm tính nhất quán trong khẩu ngữ thân mật đời thường của Kenji ('Anh').",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    }
+  ]
+}

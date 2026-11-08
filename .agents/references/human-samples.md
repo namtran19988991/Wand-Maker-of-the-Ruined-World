@@ -438,6 +438,34 @@
   - **Xưng hô sắc bén, chuẩn vị thế:** Thủ lĩnh ngầm xưng hô với cận vệ ruột bằng đại từ *"cô"* (*"Vất vả cho cô rồi"*, *"Nhờ cô nhé"*), thể hiện sự điềm tĩnh và quyền uy thay vì lối xưng hô "chị - em" thân mật ủy mị.
   - **Bài trừ triệt để thành ngữ kiếm hiệp / cổ trang:** Thay *"chạm vào vảy ngược"* bằng *"chọc giận"*; thay *"nằm gai nếm mật"* bằng *"thắt lưng buộc bụng"*; thay *"gió tanh mưa máu"* bằng *"địa ngục trần gian khét tiếng hỗn loạn"*.
 
+---
+
+## 17. Khẩu Ngữ Đời Thường, Thoại Với Pet & Ngắt Nhịp Mộc Mạc Hiện Đại (Chương 35)
+
+*Phân cảnh Kenji bận rộn với đám thú cưng, độc thoại phấn khích trước xưởng rèn ma pháp và pha dỗ dành bầy kỳ giông lửa cực kỳ gần gũi.*
+
+- **Bản gốc (JP):**
+  > 魔獣には興味があるが、今俺は火蜥蜴で手一杯だからむしろ手元に転がり込んできたのが紙束だけで良かった。
+  > ...上手く躾けて炉や釜に住まわせられれば、晴れて魔法生物の火で魔法のアイテムを鍛える伝説的魔法工房の出来上がりだ。めちゃカッコイイ！
+  > ...はー。仲間意識さえ持たれればめちゃくちゃ人懐っこいんだな。可愛い奴らめ。
+  > よしよし、お兄さんが新しいお家、新しいお部屋に連れて行ってやるからな。
+  > 君たちは今日から大利家の一員だ。継火なんて親と思うな。青の魔女にも渡さないぞ。
+  > 餌と住処の世話はしてやるから、我が家の炉と釜の主になり、俺の仕事を手伝ってくれたまえ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Tôi cũng hứng thú với ma thú đấy, nhưng hiện tại đang bận sấp mặt với mấy con kỳ giông lửa rồi nên nhận về mỗi xấp giấy tờ lại thành ra may.
+  > ...Nếu dạy dỗ chúng thành công và cho chúng sống trong lò luyện hay nồi nấu kim loại, tôi sẽ chính thức hoàn thành một xưởng rèn ma pháp huyền thoại chuyên dùng lửa của sinh vật ma pháp để rèn đạo cụ ma pháp. Ngầu vãi!
+  > ...Hà. Chỉ cần xem nhau là đồng loại thì chúng lại quấn người đến thế này cơ đấy. Mấy đứa đáng yêu ghê.
+  > Ngoan nào ngoan nào, Anh đây sẽ dẫn mấy đứa về ngôi nhà mới, căn phòng mới nhé.
+  > Từ hôm nay mấy đứa là thành viên của nhà Oori. Đừng nhận Kế Hỏa làm mẹ làm gì. Anh đây cũng không đời nào giao mấy đứa cho Lam Phù Thủy đâu.
+  > Anh sẽ lo chuyện cơm nước và chỗ ở đàng hoàng, nên mấy đứa hãy trở thành chủ nhân của lò lửa, rồi phụ giúp công việc cho anh nhé.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khẩu ngữ trẻ trung, hiện đại thay vì sáo ngữ hoa mỹ:** Dịch `手一杯` thành `bận sấp mặt` (thay vì dịch máy hoa mỹ `bận tối mắt tối mũi`); dịch `めちゃカッコイイ！` thành `Ngầu vãi!` (thay vì từ làm điệu sáo rỗng `Ngầu bá cháy`).
+  - **Xưng hô tự nhiên, giàu cảm xúc đời thường:** Khi Kenji trò chuyện với đám thú nuôi / kỳ giông con, sử dụng đại từ xưng hô đời thường ấm áp `Anh đây - mấy đứa` và `anh - mấy đứa` (bài trừ lối xưng hô cổ trang, trịch thượng như `Ta - các ngươi / các nhóc`).
+  - **Gọt giũa câu văn mộc mạc, xóa sạch tính từ bôi vẽ:** Triệt tiêu hoàn toàn thói quen thêm thắt từ ngữ tô vẽ (*"từng chân tơ kẽ tóc"*, *"ngàn cân treo sợi tóc"*, *"nói toạc móng heo"*, *"gì cho cam"*), giữ trọn vẹn câu từ giản dị, chân thực và đậm chất hài hước của nguyên tác.
+
+
 
 
 

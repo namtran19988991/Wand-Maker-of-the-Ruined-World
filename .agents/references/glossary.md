@@ -38,6 +38,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 魔女 | Phù Thủy | Danh xưng / Thân phận | Nữ giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
 | 魔法使い | Pháp sư | Danh xưng / Thân phận | Nam giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
 | 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
+| 魔獣使い | Ma Thú Sư | Danh xưng / Thân phận | Người cấy Gremlin của ma vật vào cơ thể để được bầy đàn công nhận là đồng loại và đứng ở vị trí đầu đàn thuần hóa ma thú. |
 | 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Danh xưng / Thân phận | Aoyama Hiyori, người cai quản Ome, dùng ma thạch lam thi triển ma pháp băng hệ Vaara. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Danh xưng / Thân phận | Phù thủy vô tư lự điều phối Hội Đồng Phù Thủy Tokyo, sử dụng các sử ma hình con mắt. |
 | 未来視の魔法使い / 未来視 | Tiên Tri Pháp Sư / Tiên Tri | Danh xưng / Thân phận | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói. |
@@ -89,7 +90,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi ma vật, phù thủy và pháp sư. |
 | 暴走 (Bousou) | Ma lực bạo phát / Bạo phát | Hiện tượng ma pháp | Dòng ma lực vượt tầm kiểm soát bùng nổ dữ dội trong cơ thể phù thủy/pháp sư, gây tàn phá nghiêm trọng. |
 | 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
-| 不可逆の死 / 大いなる死 | Cái chết bất khả nghịch / Đại tử | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn không thể dùng phép. |
+| 不可逆の死 / 大いなる死 | Cái chết không thể đảo ngược (Cái chết bất khả nghịch / Đại tử) | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn hóa thành tro bụi không thể cứu chữa. |
 | 儀式魔法 (Ritual magic) | Nghi thức ma pháp | Kỹ thuật ma pháp | Phương pháp hiệp lực niệm chú giữa nhiều người qua Gremlin song sinh để chia nhỏ lượng ma lực tiêu hao. |
 | 合唱 (Choir chanting) | Hợp xướng | Kỹ thuật ma pháp | Thuật ngữ chỉ việc đồng thanh niệm chú hiệp lực chia sẻ ma lực tiêu hao giữa những người có cùng chất giọng. |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
@@ -120,6 +121,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | オーバーテクノロジー | Công nghệ vượt thời đại (Overtechnology) | Khái niệm kỹ thuật | Công nghệ siêu việt vượt xa hiểu biết khoa học thông thường. |
 | オーパーツ | Hiện vật vượt thời đại (OOPArt) | Khái niệm kỹ thuật | Hiện vật mang kỹ thuật gia công vượt xa thời đại đó. |
 | 融解再凝固 | Nung chảy tái đông đặc | Kỹ thuật gia công Gremlin | Quá trình nung chảy Gremlin trong lò phản xạ rồi pha trộn thành phần (như máu) và để đông cứng lại thành thể rắn mới. |
+| 融解再凝固グレムリン着色技法 | Kỹ thuật nhuộm màu Gremlin nung chảy tái đông đặc | Kỹ thuật gia công / Ứng dụng Gremlin | Phương pháp nung chảy Gremlin hòa trộn máu của ma vật/người dùng để tạo Gremlin nhuộm màu mang đặc tính tương thích, dùng thay thế Gremlin cấy ghép trực tiếp từ ma vật. |
 | 魔法医学科 | Khoa Y học Ma pháp | Học thuật / Đào tạo | Khoa mới thành lập tại Đại Học Ma Pháp Tokyo sau đại dịch nấm, nghiên cứu bệnh lý học ma pháp, tác động của kiệt quệ ma lực và phòng chống dịch bệnh tương lai. |
 | 動物の潜在的変異可能性検査法 | Phương pháp kiểm tra khả năng biến dị tiềm ẩn ở động vật | Kỹ thuật / Sinh học ma pháp | Phương pháp do Khoa Ma vật Đại Học Ma Pháp Tokyo phát hiện dựa trên phản ứng lên màu của Gremlin nung chảy tái đông đặc khi hòa trộn máu động vật hoang dã. |
 | 乾留液 (パイロリグニアス) | Dịch chưng khan (Pyroligneous) | Hóa học / Chế tác | Hỗn hợp ngưng tụ từ khói đốt gỗ than, chứa nhiều hóa chất hữu dụng như giấm gỗ, hắc ín. |
@@ -147,6 +149,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 子株 (Kokabu) | Mầm non | Sinh học / Thực vật ma pháp | Đứa con sinh ra từ cành rễ và hoa của Hoa Phù Thủy; nửa thân trên mang hình người, nửa thân dưới là rễ cuống hoa. |
 | ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenji nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
 | 火蜥蜴 (Salamander) | Kỳ giông lửa (Salamander) | Sinh vật ma pháp / Ma vật biến dị | Con lai biến dị sinh ra từ màn mây mưa phóng hỏa giữa Kế Hỏa Phù Thủy và Lam Phù Thủy; kích thước cỡ ngón tay trỏ, toàn thân đỏ rực như lửa, đốm lửa ở đuôi, ngực đính Gremlin lam; ăn than củi và có thể phun lửa nung chảy cả sắt thép. |
+| 魔獣 | Ma thú | Sinh vật thuần hóa | Ma vật đáp ứng đủ 5 điều kiện chăn nuôi và chịu sự kiểm soát của con người sau khi cấy Gremlin. |
+| クラーケン (Kraken) | Kraken | Ma vật biển / Giáp loại 2 | Ma vật biển hùng mạnh cấp Giáp loại 2, từng hoành hành ven biển Hokkaido phá hủy tàu thuyền và bãi nuôi trồng, bị Nhân Ngư Phù Thủy tiêu diệt dưới đáy biển sâu. |
 
 ---
 
@@ -170,7 +174,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 文京区医療班 | Ban Y tế Quận Bunkyo | Tổ chức / Y tế | Lực lượng y tế thuộc địa bàn quản lý của Tiên Tri Pháp Sư tại quận Bunkyo, chịu trách nhiệm phòng chống dịch bệnh và chăm sóc sức khỏe cộng đồng. |
 | 浄化班 | Đội Thanh lọc | Tổ chức / Tự phát | Nhóm tự xưng mặc đồ nilon chắp vá đi phóng hỏa thiêu rụi nhà cửa có thi thể người bị nấm ký sinh nhằm ngăn chặn dịch bệnh, gây xung đột với đội cảnh bị. |
 | 東北狩猟組合 (Touhoku Shuryou Kumiai) | Hiệp hội Thợ săn Tohoku | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn (trên 100.000 dân) tại Nhật Bản sau thảm họa Gremlin; cử nhân lực tới hỗ trợ Tokyo phục hưng sau đại dịch nấm. |
-| 北海道魔獣農場 | Nông trang Ma thú Hokkaido | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
+| 北海道魔獣農場 | Nông trại Ma thú Hokkaido | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 琵琶湖協定 | Hiệp ước Hồ Biwa | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 荒瀧組 | Băng Arataki | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 渡鴉 (Watarikarasu) | Băng Watarikarasu | Tổ chức / Thế giới ngầm | Đường dây buôn bán chợ đen khét tiếng tại quận Suginami do Shirokarasu cầm đầu, đội lốt tiệm cầm đồ và trại trẻ mồ côi. |
@@ -256,6 +260,6 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | マモノバサミ | Bẫy ma thú (Bẫy ma thú dạng kẹp) | Khí cụ săn bắn / Bẫy | Bẫy thú cải tiến cắm các mảnh ma thạch hai màu xen kẽ; khi nạp ma lực sẽ làm chậm dòng thời gian của đối tượng lọt vào bên trong, giúp bắt sống hoặc tiêu diệt ma vật dễ dàng. |
 | 山言葉 (Yamakotoba) | Mật ngữ núi rừng | Văn hóa / Ngôn ngữ học | Hệ thống ngôn ngữ kiêng kỵ của các thợ săn Matagi truyền thống, dùng thay thế tên gọi thông thường khi tiếp xúc với thần linh hoặc sinh vật cõi khác (như gọi chó sói là Okyaku, gấu là Itazu). |
 | ドラゴンポート (Dragonport) | Bãi đáp rồng | Công trình / Giao thông | Bãi cất hạ cánh chuyên dụng dành cho Long Phù Thủy, xây dựng tại trung tâm Tokyo dựa trên mô hình bãi đáp trực thăng. |
-| 火守乃杖 (Himori no Tsue) | Hỏa Thủ Chi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenji làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
+| 火守乃杖 (Himori no Tsue) | Hỏa Thủ Nãi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenji làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
 | 漫画喫茶 (Manga Kissa) | Quán cà phê manga | Văn hóa Nhật Bản / Đời sống | Mô hình dịch vụ giải trí phòng riêng phổ biến tại Nhật Bản, cung cấp truyện tranh, internet và đồ uống; nơi Tế Thạch Phù Thủy cắm chốt suốt ngày đêm. |
 | 警備隊 (Keibitai) | Đội cảnh vệ | Lực lượng trật tự / Vũ trang | Lực lượng tuần tra, giữ gìn an ninh trật tự và hỗ trợ diệt trừ ma vật tại các quận nội đô Tokyo thời kỳ hậu thảm họa. |

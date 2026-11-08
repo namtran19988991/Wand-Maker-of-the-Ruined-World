@@ -45,6 +45,7 @@
 | Tự chèn thành ngữ đao to búa lớn: *ngã rạp như ngả rạ, lực bất tòng tâm* | Diễn đạt mộc mạc đúng dung lượng gốc: *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
 | Chèn từ lóng sến súa / thành ngữ bôi vẽ: *lỗ sặc gạch, trầy vi tróc vẩy* | Khẩu ngữ đời thường, chuẩn mực: *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
 | Sáo ngữ cải lương / thành ngữ phóng đại: *đằng sau bức màn nhung, bôi tro trát trấu vào mặt, ngổn ngang trăm mối* | Khẩu ngữ gãy gọn, đúng dung lượng gốc: *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
+| Cường điệu hóa sự bận rộn / phóng đại cảm xúc: *bận tối mắt tối mũi, ngầu bá cháy, ấm lòng ghê* | Khẩu ngữ đời thường, gãy gọn: *bận sấp mặt, ngầu vãi, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng khẩu ngữ thanh niên hiện đại mộc mạc, tự nhiên. |
 
 ---
 
@@ -76,6 +77,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *nằm gai nếm mật* | *thắt lưng buộc bụng, chịu đựng* |
 | *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* |
 | *táng tận lương tâm* | *quá tàn nhẫn* |
+| *xưng hô cổ trang với pet/con nhỏ: Ta - các ngươi, cõi đời/thế gian* | *Anh đây - mấy đứa/mấy nhóc, thế giới* |
 
 ---
 

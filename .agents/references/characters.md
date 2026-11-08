@@ -50,10 +50,10 @@
 | 佐々木三曹 (Sasaki Sansou) | Trung sĩ Sasaki | Quân nhân thuộc Đội Cảnh bị quận Bunkyo, tiếp nhận thuốc đặc trị đưa vào phòng hồi sức tích cực. |
 | 変異学科の教授 | Cố Giáo sư Khoa Biến dị | Giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |
 | 魔法言語学科の助教授 | Cố Phó giáo sư Khoa Ngôn ngữ Ma pháp | Phó giáo sư Đại Học Ma Pháp Tokyo, qua đời vì bệnh nấm trong đại dịch. |
-| 大狼オキャク (Oorou Okyaku) | Okyaku / Đại Lang Okyaku | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, thợ săn Matagi sử dụng mật ngữ núi rừng; sứ giả được phái tới Tokyo hỗ trợ phục hưng sau đại dịch nấm. |
+| 大狼オキャク (Oorou Okyaku) | Okyaku / Đại Lang Okyaku | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, thợ săn Matagi sử dụng mật ngữ núi rừng; đặc phái viên được phái tới Tokyo hỗ trợ phục hưng sau đại dịch nấm. |
 | 大熊イタズ (Ooguma Itazu) | Itazu / Đại Hùng Itazu | Người đứng đầu Hiệp hội Thợ săn Tohoku, ông nội của Okyaku; một thợ săn già cứng cỏi và bảo thủ. |
 | 博田先生 (Hakuta-sensei) | Thầy Hakuta | Giáo viên hướng dẫn ma pháp phì nhiêu do Hội Đồng Phù Thủy Tokyo cử đến hỗ trợ Tohoku, người có uy tín lớn giúp cứu cả cộng đồng Tohoku thoát nạn đói. |
-| 火継の魔女 (Hitsugi no Majo) / 日森 | Truyền Hỏa Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Chi Trượng để bảo hộ địa bàn. |
+| 火継の魔女 (Hitsugi no Majo) / 日森 | Truyền Hỏa Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Nãi Trượng để bảo hộ địa bàn. |
 | 白鴉 (Shirokarasu) | Shirokarasu | Nữ thủ lĩnh của đường dây buôn bán chợ đen Watarikarasu tại quận Suginami; cựu tiếp viên phục vụ đêm tại Shinjuku; mưu mô, sắc sảo nhưng rất biết lượng sức mình trước các thực thể siêu việt; người bảo trợ trại trẻ mồ côi. |
 | さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Phù thủy cai quản quận Suginami; bản tính NEET chính hiệu từ trước thảm họa, suốt ngày cắm chốt trong quán net truyện tranh; dùng ma pháp tạo ra các Golem người đá để thay mình tiêu diệt ma vật; cực ghét bị ai lên lớp dạy đời. |
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |

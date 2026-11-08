@@ -43,7 +43,7 @@ Khi đánh giá, bạn phải lấy 4 trụ cột bất biến dưới đây là
 - **Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng:**
   Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi, dịch từng chữ (word-by-word) làm câu văn đơ cứng.
 - **Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm:**
-  Giữ nguyên sự mộc mạc, gãy gọn của nguyên tác. Tuyệt đối không chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật. Không dùng từ cường điệu hóa làm kéo dài câu vô bổ.
+  Giữ nguyên sự mộc mạc, gãy gọn của nguyên tác. Tuyệt đối không chèn tính từ/trạng từ hoa mỹ đao to búa lớn làm sai lệch cảm xúc nhân vật. Không dùng từ cường điệu hóa làm kéo dài câu vô bổ hay biến tấu những từ nghữ nhằm kéo dài đoạn văn mà bản gốc không có.
 - **Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang:**
   Cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / tu tiên / phim chưởng Trung Quốc trong tiểu thuyết Light Novel Fantasy hiện đại.
 - **Trụ cột 4: Văn phong thuần Việt & Điều tiết nhạc tính:**

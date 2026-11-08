@@ -128,6 +128,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | コルダイト (Cordite) | Thuốc súng không khói Cordite | Vũ khí / Hóa học | Loại thuốc súng không khói sản xuất bằng cách sử dụng axeton. |
 | ピッチ (Pitch) | Hắc ín cứng (Pitch) | Vật liệu / Hóa học | Phần cặn đặc quánh thu được khi chưng cất hắc ín than gỗ, có khả năng chống thấm nước cực cao dùng đóng và sửa tàu thuyền gỗ. |
 | かんすい (Kansui) | Nước tro tàu (Kansui) | Thực phẩm / Đời sống | Dung dịch kiềm chứa kali cacbonat hòa tan từ tro củi, dùng để nhào bột làm sợi mì dai ngon. |
+| 魔物脅威度早見表 | Bảng tra cứu cấp độ đe dọa của ma vật | Tài liệu phân loại / Học thuật | Tài liệu phân loại mức độ nguy hiểm của ma vật (Ấn bản thứ 3) do Khoa Ma vật Đại Học Ma Pháp Tokyo phát hành; phân tầng theo Giáp (1-3), Ất (1-3) và Bính (1-4). |
 
 ---
 
@@ -145,6 +146,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 獣カマキリ | Thú bọ ngựa | Quái vật biến dị / Chimera | Ma vật chimera kết hợp giữa dã thú và bọ ngựa làm tổ tại Tháp Tokyo, đuôi bắn gai nhọn như đạn ghém; có cá thể bảy màu khổng lồ làm thủ lĩnh. |
 | 子株 (Kokabu) | Mầm non | Sinh học / Thực vật ma pháp | Đứa con sinh ra từ cành rễ và hoa của Hoa Phù Thủy; nửa thân trên mang hình người, nửa thân dưới là rễ cuống hoa. |
 | ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenji nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
+| 火蜥蜴 (Salamander) | Kỳ giông lửa (Salamander) | Sinh vật ma pháp / Ma vật biến dị | Con lai biến dị sinh ra từ màn mây mưa phóng hỏa giữa Kế Hỏa Phù Thủy và Lam Phù Thủy; kích thước cỡ ngón tay trỏ, toàn thân đỏ rực như lửa, đốm lửa ở đuôi, ngực đính Gremlin lam; ăn than củi và có thể phun lửa nung chảy cả sắt thép. |
 
 ---
 

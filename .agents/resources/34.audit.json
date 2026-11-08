@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 34,
+  "summary": "Bản dịch của Main Agent đã bám sát diễn biến và vượt qua linter tốt, nhưng ở các phân đoạn độc thoại nội tâm tếu táo của Kenji và phản ứng tình huống bất ngờ vẫn còn vương mùi dịch chữ (word-by-word) và một vài câu ghép dàn trải. 18 đề xuất biên tập tập trung giải phóng khẩu ngữ hài hước đặc trưng của Kenji, trau chuốt lại thuật ngữ nông nghiệp/cơ khí, và tinh chỉnh nhịp ngắt câu đậm chất Light Novel hiện đại theo các mẫu vàng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Ngày nào tôi cũng kiểm tra nhiệt kế để đoán mức tăng nhiệt độ, rồi phán đoán rằng chính hôm nay là thời điểm lý tưởng nhất để cấy lúa trong năm.",
+      "proposed_text": "Ngày nào tôi cũng ngó nhiệt kế theo dõi mức tăng nhiệt độ, rồi chốt ngay: chính hôm nay là thời điểm cấy lúa đẹp nhất trong năm.",
+      "reason": "Lặp từ vụng về ('đoán... phán đoán'), câu diễn đạt dài dòng như sách hướng dẫn. Chuyển sang khẩu ngữ nông vụ tự nhiên, dứt khoát của Kenji.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 7,
+      "current_text": "Nếu có dự báo thời tiết thì tôi đã có thể dựa vào đó mà lên lịch làm nông, ngặt nỗi Phù Thủy Xứ Hachioji, người chủ trì dự án khôi phục bản tin dự báo thời tiết, lại qua đời trong trận đại dịch, khiến kế hoạch bị đình trệ lưng chừng.",
+      "proposed_text": "Có dự báo thời tiết thì đỡ biết mấy, cứ vin vào đó mà lên lịch nông vụ. Ngặt nỗi Phù Thủy Xứ Hachioji—người đứng đầu dự án khôi phục dự báo thời tiết—lại mất vì đại dịch, khiến kế hoạch cứ thế lơ lửng giữa chừng.",
+      "reason": "Câu ghép lê thê nhiều vế phụ ('thì tôi đã có thể dựa vào đó mà...'), thiếu nhịp ngắt tự nhiên. Tách câu và dùng từ gãy gọn, thoát nghĩa.",
+      "reference": "human-samples.md: Kỹ thuật ngắt câu cụt kịch tính"
+    },
+    {
+      "id": 3,
+      "line_approx": 13,
+      "current_text": "Nếu chí ít không mở lại được bậc tiểu học thì chẳng bao lâu nữa, xã hội sẽ tràn ngập những người lớn thậm chí còn không biết đọc, biết viết hay tính toán cộng trừ.",
+      "proposed_text": "Nếu chí ít không mở lại được bậc tiểu học thì chẳng mấy chốc, xã hội sẽ đầy rẫy những người lớn mù chữ, đến phép cộng trừ cơ bản cũng chịu chết.",
+      "reason": "Câu dịch máy còn nặng nề ('tràn ngập những người lớn thậm chí còn không biết đọc, biết viết hay tính toán cộng trừ'). Dùng khẩu ngữ thuần Việt sắc sảo ('mù chữ', 'chịu chết').",
+      "reference": "anti-ai-guide.md: Bảng chuyển đổi văn dịch máy"
+    },
+    {
+      "id": 4,
+      "line_approx": 23,
+      "current_text": "Tôi chỉ việc làm những gì mình có thể, cụ thể là làm trượng phép và duy trì cuộc sống săn bắn, làm nông qua ngày.",
+      "proposed_text": "Tôi chỉ việc làm tốt phần việc của mình: chế tác trượng phép và sống lay lắt qua ngày bằng việc săn bắn, làm nông.",
+      "reason": "Cách diễn đạt hiện tại còn cứng nhắc mang mùi dịch máy ('cụ thể là làm... và duy trì cuộc sống...'). Áp dụng cụm từ thuần Việt đắt giá đã được chuẩn hóa trong mẫu vàng.",
+      "reference": "human-samples.md: Nghệ thuật dùng từ láy & Thành ngữ thuần Việt"
+    },
+    {
+      "id": 5,
+      "line_approx": 27,
+      "current_text": "Quả nhiên phù thủy có khác, thể lực cứ phải gọi là vượt trội. Dù đường cấy của cô ấy có hơi xiêu vẹo cẩu thả một chút, nhưng tôi cũng mắt nhắm mắt mở bỏ qua, coi như đó là sự khác biệt về độ khéo tay.",
+      "proposed_text": "Đúng là phù thủy, sức trâu có khác. Cơ mà đường cấy của cô ấy nhìn hơi lem nhem méo mó, nhưng thôi, tôi mắt nhắm mắt mở bỏ qua, coi như an ủi tay nghề khéo léo của mình vậy.",
+      "reason": "'馬力が違いますよ' bị dịch thành văn mẫu 'thể lực cứ phải gọi là vượt trội'. Cần chuyển sang giọng điệu tếu táo, tự trào đúng cá tính nhân vật Kenji khi so sánh tài khéo tay với sức mạnh thể chất của Lam Phù Thủy.",
+      "reference": "human-samples.md: Mẫu độc thoại nội tâm tếu táo của Kenji"
+    },
+    {
+      "id": 6,
+      "line_approx": 41,
+      "current_text": "...Không, tốt thật mà. Dù em ấy là một đứa dâm ngầm cấp cao.",
+      "proposed_text": "...Không, em ấy tốt thật mà. Cơ mà cái máu dâm ngầm thì đúng là đạt cảnh giới thượng thừa.",
+      "reason": "Cụm 'dâm ngầm cấp cao' dịch thô từ '高レベルのムッツリスケベ'. Đưa về khẩu ngữ tự nhiên, hài hước của giới trẻ khi bình phẩm về tính cách oái oăm của nhân vật.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 7,
+      "line_approx": 43,
+      "current_text": "Trong lúc hồi tưởng lại tập tính biến thái của Kế Hỏa Phù Thủy, tôi chợt nhớ ra căn nhà hoang từng là bãi chiến trường cho màn \"mây mưa phóng hỏa\" trước lúc em ấy bị phong ấn vẫn chưa được dọn dẹp.",
+      "proposed_text": "Nghĩ lại cái nết biến thái của Kế Hỏa Phù Thủy, tôi chợt nhớ ra căn nhà hoang—bãi chiến trường của pha \"mây mưa phóng hỏa\" trước khi ẻm bị phong ấn—vẫn chưa được dọn dẹp.",
+      "reason": "Câu ghép dài lê thê với cấu trúc 'Trong lúc hồi tưởng lại... tôi chợt nhớ ra...'. Tinh gọn nhịp câu bằng dấu gạch ngang giải thích và từ xưng hô đời thường ('cái nết', 'pha', 'ẻm').",
+      "reference": "Trụ cột 4: Văn phong thuần Việt & Điều tiết nhạc tính"
+    },
+    {
+      "id": 8,
+      "line_approx": 69,
+      "current_text": "Bốn năm kể từ thảm họa Gremlin, nói ngắn thì ngắn, mà bảo dài cũng thật dài.\n\nNhững thứ con người tạo ra đang dần tiêu biến trước sức ép của tự nhiên hoang dã, từng chút một trở về với cát bụi.",
+      "proposed_text": "Chỉ mới bốn năm kể từ thảm họa Gremlin, nhưng cũng đã ngót nghét bốn năm.\n\nNhững thứ do bàn tay con người tạo ra đang dần bị thiên nhiên hoang dã bóp nghẹt và xóa sổ, từng chút một trở về với cát bụi.",
+      "reason": "'たかが四年、されど四年' diễn đạt đối lập tinh tế về cảm nhận thời gian của kẻ sinh tồn. Câu văn miêu tả sự suy tàn cần động từ mạnh mẽ ('bóp nghẹt và xóa sổ') thay cho 'tiêu biến trước sức ép'.",
+      "reference": "human-samples.md: Cao trào kịch tính & Nhịp câu dồn dập"
+    },
+    {
+      "id": 9,
+      "line_approx": 95,
+      "current_text": "\"Ma vật? ...Khoan, đợi đã, từ từ đã! Khoan giết vội!\"\n\nTôi sực nhận ra điều gì đó, vội vứt phịch chiếc xẻng xuống rồi hớt hải chạy lại ngăn Lam Phù Thủy.",
+      "proposed_text": "\"Ma vật á? ...Á, khoan khoan khoan, từ từ đã! Dừng tay, đừng giết vội!\"\n\nTôi giật nảy mình sực nhớ ra, vứt phịch chiếc xẻng rồi ba chân bốn cẳng lao tới cản Lam Phù Thủy.",
+      "reason": "Lời thoại và hành động chưa lột tả được sự hoảng hốt tột độ của Kenji khi nhận ra đây có thể là con của Lam Phù Thủy. Dùng thán từ dồn dập và thành ngữ thuần Việt hành động sống động.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 10,
+      "line_approx": 107,
+      "current_text": "Nhưng nếu ở bãi tro tàn này xuất hiện ma vật, thì đó rất có thể là con ruột mà cô chưa hề thừa nhận đấy, Lam Phù Thủy ơi! Không được giết!",
+      "proposed_text": "Nhưng nếu giữa bãi tro tàn này lại xuất hiện ma vật, thì đó rất có thể là đứa con ruột mà cô còn chưa nhận mặt đấy, Lam Phù Thủy ơi! Tuyệt đối không được giết!",
+      "reason": "'認知してない実子' trong ngữ cảnh gia đình là 'con ruột chưa nhận mặt/chưa thừa nhận'. Tăng sức nặng cho lời độc thoại hoảng hốt bằng nhịp ngắt đanh thép.",
+      "reference": "human-samples.md: Mẫu độc thoại nội tâm tếu táo của Kenji"
+    },
+    {
+      "id": 11,
+      "line_approx": 129,
+      "current_text": "Á à, đích thị là kết tinh tình yêu của hai người rồi còn gì nữa. Dù chẳng rõ nguyên lý chi tiết ra sao, nhưng vì là con lai giữa hai chủng tộc nên mới hóa thành thằn lằn thế này ư?\n\nMàu sắc toàn thân thì giống mẹ, còn viên Gremlin thì lại giống mẹ nhỉ (?)",
+      "proposed_text": "Á à, đích thị là kết tinh tình yêu của hai người rồi chứ chạy đằng nào được nữa. Chẳng rõ nguyên lý cặn kẽ ra sao, nhưng vì là con lai giữa hai chủng tộc nên mới đẻ ra thằn lằn thế này ư?\n\nMàu da toàn thân thì giống mẹ, mà viên Gremlin trước ngực thì cũng lại giống mẹ à (?)",
+      "reason": "Độc thoại trào phúng đỉnh cao của Kenji khi cả hai 'phụ huynh' đều là nữ (cả hai đều là mẹ). Bản dịch cần giữ được nét tếu táo, ngơ ngác đầy hài hước trong suy nghĩ.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 12,
+      "line_approx": 141,
+      "current_text": "Thấy Lam Phù Thủy lại định hạ sát bầy kỳ giông lửa, tôi vội lao tới ôm lấy cô ấy từ phía sau, lấy tay bịt miệng để ngắt câu niệm chú.",
+      "proposed_text": "Thấy Lam Phù Thủy lại nhăm nhe tiêu diệt bầy kỳ giông, tôi vội nhào tới ghì chặt cô ấy từ phía sau, lấy tay bịt kín miệng để chặn họng câu niệm chú.",
+      "reason": "Hành động ngăn cản ma pháp cần dứt khoát, gấp gáp. Từ ngữ hiện tại hơi đều đều; thay bằng động từ mạnh mẽ, gợi hình ('nhăm nhe', 'ghì chặt', 'chặn họng').",
+      "reference": "anti-ai-guide.md: Kỹ thuật ngắt nhịp & Cấu trúc câu thuần Việt"
+    },
+    {
+      "id": 13,
+      "line_approx": 161,
+      "current_text": "Kế Hỏa ơi là Kế Hỏa, trước khi bị phong ấn sao em lại để lại quả bom nổ chậm to đùng thế này hả!\n\nĐồ ngốc! Đúng là đại ngốc! Đồ biến thái!\n\nMà thôi, chắc trước khi phong ấn, cô bé chỉ bùng nổ chút ham muốn đen tối muốn làm chuyện người lớn với bà chị mà mình ngưỡng mộ thôi, chứ bản thân chắc cũng chẳng ngờ lại thực sự sinh ra con non thế này đâu nhỉ?\n\nNhưng khốn nỗi người chịu trận bây giờ lại là tôi đây này!",
+      "proposed_text": "Kế Hỏa ơi là Kế Hỏa, trước khi bị phong ấn sao em nỡ để lại quả bom nổ chậm tai hại thế này hả!\n\nĐồ ngốc! Đại ngốc! Đồ biến thái!\n\nMà thôi, chắc trước giờ G phong ấn, ẻm chỉ muốn bung xõa cái tà niệm muốn làm chuyện người lớn với bà chị thần tượng một phen thôi, chứ bản thân chắc cũng đâu ngờ lại ra sản phẩm thật thế này.\n\nNhưng khốn nỗi người phải dọn bãi chiến trường bây giờ lại là tôi đây này!",
+      "reason": "Đoạn độc thoại nội tâm bộc lộ tâm trạng bất lực hài hước của Kenji. Sử dụng khẩu ngữ sắc sảo, tự nhiên của giới trẻ ('giờ G', 'bung xõa tà niệm', 'ra sản phẩm thật', 'dọn bãi chiến trường') thay cho lối diễn đạt văn xuôi bằng phẳng.",
+      "reference": "human-samples.md: Mẫu độc thoại nội tâm tếu táo của Kenji"
+    },
+    {
+      "id": 14,
+      "line_approx": 217,
+      "current_text": "\"Ấy ấy. Nhìn thanh kim loại này xem. Bị phun lửa thế thôi chứ chỉ muỗi đốt gỗ. Hơ qua bề mặt một tí chứ hỏa lực làm gì có... Ơ, hình như hơi nóng chảy một chút rồi.\"",
+      "proposed_text": "\"Ấy ấy. Nhìn thanh kim loại này xem. Bị phun lửa tí thế này thì ăn nhằm gì, hơ qua bề mặt thôi chứ hỏa lực làm gì có... Ơ, hình như nó hơi chảy ra rồi kìa.\"",
+      "reason": "Cụm từ 'muỗi đốt gỗ' là thành ngữ sai ngữ nghĩa tiếng Việt (chỉ có 'muỗi đốt inox' hoặc 'muỗi đốt cột đình', nhưng ở đây dịch cho 'カワイイもんだ' thì khẩu ngữ chuẩn là 'ăn nhằm gì' hoặc 'chẳng bõ bèn gì').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 15,
+      "line_approx": 221,
+      "current_text": "Ơ kìa, hỏa lực gì mà khủng bố dữ vậy trời? Bé tí tẹo thế kia mà.\n\nNgười ta đang dốc lòng bào chữa để cứu các bé khỏi án tử hình, sao các bé lại nhiệt tình nộp thêm bằng chứng có lợi cho đao phủ thế hả?!",
+      "proposed_text": "Ối giời ơi, hỏa lực kinh hoàng vậy trời? Bé tí mắt muỗi thế kia mà.\n\nNgười ta đang còng lưng làm luật sư bào chữa để cứu mấy nhóc khỏi án tử hình, cớ sao các con giời lại nhiệt tình nộp thêm chứng cứ buộc tội cho đao phủ thế hả?!",
+      "reason": "'せっかく死刑を阻止しようと弁護してるのに、処刑人の有利になる証拠を提出するのやめてくれます？' là lời càm ràm tự trào kinh điển của Kenji. Chuyển ngữ dí dỏm bằng các từ thuần Việt ('còng lưng', 'con giời', 'chứng cứ buộc tội') tạo hiệu ứng hài hước vượt bậc.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    },
+    {
+      "id": 16,
+      "line_approx": 255,
+      "current_text": "Nhưng mà lát nữa tôi phải gửi một bức thư cho Truyền Hỏa, dặn rằng: \"Đến ngày Kế Hỏa Phù Thủy được giải phong ấn, nhớ bắt cô ấy quỳ rạp xuống liếm chân Lam Phù Thủy mà tạ tội đấy nhé\". Chỉ vì cái thói biến thái của cô bé mà bên này tôi phải khốn đốn thế này đây.",
+      "proposed_text": "Nhưng mà lát nữa tôi phải gửi bức thư cho Truyền Hỏa, dặn rằng: \"Đến ngày Kế Hỏa Phù Thủy được giải phong ấn, nhớ bắt cô nàng dập đầu sát đất liếm chân Lam Phù Thủy mà tạ tội đấy nhé\". Đúng là khổ vì một con dâm tặc, hại tôi ở bên này phải gánh còng cả lưng.",
+      "reason": "'土下座して' là quỳ lạy dập đầu sát đất (dogeza). Khẩu ngữ kết câu '変態のせいで大変だよこっちは' dịch thành 'Đúng là khổ vì một con dâm tặc, hại tôi ở bên này phải gánh còng cả lưng' đậm chất tếu táo của Kenji.",
+      "reference": "human-samples.md: Mẫu độc thoại nội tâm tếu táo của Kenji"
+    },
+    {
+      "id": 17,
+      "line_approx": 297,
+      "current_text": "Cơ mà chỉ riêng chuyện cái đứa biến thái dám cả gan lừa Lam Phù Thủy ngây thơ vào tròng để làm chuyện mây mưa phóng hỏa lại có thể là một sinh vật \"biến thái hoàn toàn\", nghĩ thôi cũng thấy buồn cười rồi. Rốt cuộc thì vẫn cứ là đồ biến thái còn gì nữa.",
+      "proposed_text": "Cơ mà nghĩ đến cảnh kẻ biến thái dám cả gan bày trò \"dụ dỗ gái ngây thơ phóng hỏa mây mưa\" với Lam Phù Thủy lại chính là một sinh vật \"biến thái hoàn toàn\", tự dưng tôi thấy buồn cười chết đi được. Tóm lại thì vẫn cứ là đồ biến thái chứ trật đi đâu được!",
+      "reason": "'無知シチュ放火ックス' và cách chơi chữ hai nghĩa của '変態' (biến thái sinh học vs biến thái dâm đãng). Bản dịch cần giữ trọn nhịp cười khoái chí và cách diễn đạt bộc trực của Kenji.",
+      "reference": "human-samples.md: Mẫu độc thoại nội tâm tếu táo của Kenji"
+    },
+    {
+      "id": 18,
+      "line_approx": 313,
+      "current_text": "Và hơn hết, một chiếc lò nung trong xưởng rèn có ma vật hệ hỏa cư ngụ bên trong nghe nó ngầu bá cháy. Độ ngầu khiến cả tâm hồn tôi phải đứng dậy vỗ tay nhiệt liệt. Đậm chất xưởng rèn huyền thoại luôn ấy chứ.",
+      "proposed_text": "Và hơn hết, lò nung trong xưởng mà có ma vật hệ hỏa ngự bên trong thì nghe nó ngầu lòi ra ấy chứ. Ngầu đến mức cả con người tôi phải đứng dậy vỗ tay nhiệt liệt. Vibe xưởng rèn huyền thoại nồng nặc luôn.",
+      "reason": "'全俺がスタンディングオベーションのかっこよさだ。伝説の工房みが深いぞ。' là tiếng lóng Otaku/Internet hiện đại. Nâng tầm bằng khẩu ngữ giới trẻ ('ngầu lòi', 'vibe huyền thoại nồng nặc') tạo sự chân thực và thú vị cho tâm lý đam mê thủ công của nhân vật.",
+      "reference": "human-samples.md: Thán từ, độc thoại nội tâm & Tính hóm hỉnh"
+    }
+  ]
+}

@@ -302,11 +302,6 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
                 paragraphs = [p.strip() for p in re.split(r'\n\s*\n', clean_text) if p.strip()]
                 normalized_md = '\n\n'.join(paragraphs) + '\n'
 
-                # Tạo bản sao lưu an toàn
-                if target_md.exists():
-                    bak_path = target_md.with_suffix('.md.bak')
-                    bak_path.write_text(target_md.read_text(encoding='utf-8'), encoding='utf-8')
-
                 # Ghi nội dung mới đã chuẩn hóa vào file .md
                 target_md.write_text(normalized_md, encoding='utf-8')
 

@@ -1863,16 +1863,16 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
                   placeholder="Nhập tiêu đề chương..."
                   oninput="handleBlockInput(${{idx}})"
                   onkeydown="handleBlockKeydown(event, ${{idx}})">${{escapeHtml(cleanTitle)}}</textarea>
-                <div class="mt-2 flex items-center gap-2">
+                <div class="mt-2.5 flex items-center justify-between gap-2">
                   <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
                     ✏️ Đã sửa tiêu đề
                   </span>
+                  <div id="action-pill-${{idx}}" class="flex items-center gap-1.5 ml-auto">
+                    <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục tiêu đề gốc">
+                      ↺ Hoàn tác
+                    </button>
+                  </div>
                 </div>
-              </div>
-              <div id="action-pill-${{idx}}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
-                <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục tiêu đề gốc">
-                  ↺ Hoàn tác
-                </button>
               </div>
             </div>`;
         }} else if (b.type === 'separator') {{
@@ -1910,18 +1910,20 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
                   placeholder="Nội dung đoạn văn..."
                   oninput="handleBlockInput(${{idx}})"
                   onkeydown="handleBlockKeydown(event, ${{idx}})">${{escapeHtml(text)}}</textarea>
-                <div class="mt-2 flex flex-wrap items-center gap-2">
-                  <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
-                    ✏️ Đã sửa
-                  </span>
-                  ${{badgesHtml}}
+                <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+                      ✏️ Đã sửa
+                    </span>
+                    ${{badgesHtml}}
+                  </div>
+                  <div id="action-pill-${{idx}}" class="flex items-center gap-1.5 ml-auto">
+                    <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục đoạn này về bản gốc">
+                      ↺ Hoàn tác
+                    </button>
+                    ${{actionsHtml}}
+                  </div>
                 </div>
-              </div>
-              <div id="action-pill-${{idx}}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
-                <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục đoạn này về bản gốc">
-                  ↺ Hoàn tác
-                </button>
-                ${{actionsHtml}}
               </div>
             </div>`;
         }}
@@ -2020,16 +2022,16 @@ BLOCK_HEADING_TEMPLATE = """
         placeholder="Nhập tiêu đề chương..."
         oninput="handleBlockInput({idx})"
         onkeydown="handleBlockKeydown(event, {idx})">{clean_title}</textarea>
-      <div class="mt-2 flex items-center gap-2">
+      <div class="mt-2.5 flex items-center justify-between gap-2">
         <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
           ✏️ Đã sửa tiêu đề
         </span>
+        <div id="action-pill-{idx}" class="flex items-center gap-1.5 ml-auto">
+          <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục tiêu đề gốc">
+            ↺ Hoàn tác
+          </button>
+        </div>
       </div>
-    </div>
-    <div id="action-pill-{idx}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
-      <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục tiêu đề gốc">
-        ↺ Hoàn tác
-      </button>
     </div>
   </div>
 """
@@ -2052,21 +2054,21 @@ BLOCK_PARAGRAPH_TEMPLATE = """
         oninput="handleBlockInput({idx})"
         onkeydown="handleBlockKeydown(event, {idx})">{escaped_text}</textarea>
 
-      <!-- Pill Badges if modified or proposed -->
-      <div class="mt-2 flex flex-wrap items-center gap-2">
-        <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
-          ✏️ Đã sửa
-        </span>
-        {proposals_badges_html}
+      <!-- Pill Badges & Actions below textarea -->
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+            ✏️ Đã sửa
+          </span>
+          {proposals_badges_html}
+        </div>
+        <div id="action-pill-{idx}" class="flex items-center gap-1.5 ml-auto">
+          <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục đoạn này về bản gốc">
+            ↺ Hoàn tác
+          </button>
+          {proposals_actions_html}
+        </div>
       </div>
-    </div>
-
-    <!-- Floating Action Pill on Hover -->
-    <div id="action-pill-{idx}" class="absolute right-3 top-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 bg-slate-900/95 backdrop-blur border border-slate-700 px-2 py-1 rounded-xl shadow-xl z-20">
-      <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 font-medium transition" title="Khôi phục đoạn này về bản gốc">
-        ↺ Hoàn tác
-      </button>
-      {proposals_actions_html}
     </div>
   </div>
 """

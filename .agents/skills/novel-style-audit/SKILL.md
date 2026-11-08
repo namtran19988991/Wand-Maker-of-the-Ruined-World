@@ -30,15 +30,15 @@ flowchart TD
 3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc
-1. Sử dụng công cụ `read_file` tra cứu sổ tay nghiệp vụ tại `references/style-audit-rubric.md`.
-2. Rà soát từng cặp đoạn song ngữ trong `aligned.json`. **Đề xuất sửa đổi khi và chỉ khi phát hiện:**
-   - **Diễn đạt quá dài dòng, lê thê** so với câu gốc tiếng Nhật.
-   - **Sử dụng quá nhiều từ biến tấu, tô vẽ quá đà**, chèn thêm nội dung hoặc làm sai lệch cảm xúc so với bản gốc.
-   - **Sử dụng từ cấm** có trong `anti-ai-guide.md` hoặc cấu trúc Translationese đơ cứng.
-3. **Quy tắc bất biến:**
-   - **Tuyệt đối không cố gắng thay đổi cách diễn đạt của bản gốc:** Giữ nguyên văn phong mộc mạc của tác giả, không biến tấu nhân vật thành tếu táo/cà khịa quá đà khi bản gốc không có.
-   - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
-   - **Mục đích tham khảo tài liệu:** Không ép số lượng đề xuất ảo hay nhồi nhét thành ngữ. Việc tham khảo `human-samples.md` và `anti-ai-guide.md` chỉ nhằm mục đích tinh gọn câu chữ khi cần thiết, tuyệt đối không dùng để tô vẽ thêm.
+1. Tra cứu và áp dụng 4 tiêu chí bắt lỗi tại: 👉 `references/style-audit-rubric.md`.
+2. Rà soát lần lượt từng Scene Block trong `aligned.json`. Chỉ đưa ra đề xuất khi phát hiện:
+   - Bản tiếng Việt diễn đạt dài dòng, lê thê so với câu gốc tiếng Nhật.
+   - Chèn thêm từ biến tấu, tô vẽ quá đà, bịa thành ngữ/từ láy hoặc sai lệch cảm xúc gốc.
+   - Vi phạm từ cấm trong `anti-ai-guide.md` hoặc cấu trúc Translationese rập khuôn.
+3. **Tiêu chuẩn soạn thảo `proposed_text`:**
+   - **Tham khảo `human-samples.md`:** Học tập cách ngắt nhịp và chọn từ tự nhiên của người dịch để câu đề xuất gãy gọn, mộc mạc; bắt buộc ngắn gọn, khớp bản gốc và không được tô vẽ thêm.
+   - **Tự kiểm duyệt từ cấm tuyệt đối:** Bản thân câu `proposed_text` tuyệt đối không được chứa bất kỳ từ cấm nào trong `anti-ai-guide.md` (Bảng 1 & Bảng 2).
+4. Quy mô đề xuất: Tinh gọn, đúng mực (tối đa 15-20 đề xuất, không ép số lượng ảo). Nếu bản dịch đã tốt thì chỉ nêu các điểm then chốt.
 
 ### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.

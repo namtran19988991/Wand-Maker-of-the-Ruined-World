@@ -1,8 +1,8 @@
 # Mẫu Chuẩn Văn Phong Người Dịch (Gold-Standard Human Samples)
 
 > [!IMPORTANT]
-> **Thư viện văn bản mẫu (Few-Shot Benchmark):** Dưới đây là các đoạn văn bản đối chiếu thực tế giữa nguyên tác tiếng Nhật (JP) từ bộ *Thợ Rèn Trượng Phép Của Thế Giới Đổ Nát (崩壊世界の魔法杖職人 - Chương 01 & 19)* và bản dịch tiếng Việt chuẩn của dịch giả con người.
-> AI đọc file này tại **Pha 3 của quy trình** để cảm nhận nhịp thở, nhạc tính, ngữ khí đời thường và nghệ thuật ngắt câu của dịch giả con người trước khi tiến hành rà soát QA Checklist.
+> **Thư viện văn bản mẫu (Few-Shot Benchmark):** Dưới đây là các đoạn văn bản đối chiếu thực tế giữa nguyên tác tiếng Nhật (JP) từ bộ *Thợ Rèn Trượng Phép Của Thế Giới Đổ Nát (崩壊世界の魔法杖職人)* và bản dịch tiếng Việt chuẩn của dịch giả con người.
+> **Lưu ý mục đích tham chiếu:** Việc tham khảo tài liệu này mang mục đích **cố gắng tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc tiếng Việt có cách diễn đạt đơn giản, tối ưu hơn mà không thay đổi nội dung quá lớn so với bản gốc; **tuyệt đối không** sử dụng tài liệu này để tô vẽ, phóng tác làm cách diễn đạt nội dung trở nên quá khác so với bản gốc.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 2. Nghệ Thuật Dùng Từ Láy & Thành Ngữ Thuần Việt (Diction & Idioms)
+## 2. Chuyển Ngữ Tự Nhiên, Gãy Gọn & Đời Thường (Thay Vì Dịch Máy Khuôn Sáo)
 
 *Phân cảnh miêu tả công việc sửa chữa đồ cũ và buôn bán vũ khí anime.*
 
@@ -41,7 +41,7 @@
   > ...Những sản phẩm được gán mác "trường phái siêu thực" của tôi bán đắt như tôm tươi. Túi tiền của tôi rủng rỉnh hẳn lên, đủ để sắm sửa thêm dụng cụ, thoải mái chi trả tiền vật liệu và thậm chí còn có của ăn của để.
 
 - **Điểm sáng người dịch cần học tập:**
-  - Khai thác trọn vẹn sức mạnh của thành ngữ và từ láy tiếng Việt:
+  - Chuyển ngữ tự nhiên, chọn từ ngữ đời thường gãy gọn thay vì dịch máy thô cứng (Lưu ý: Chỉ học cách chọn từ tự nhiên, tuyệt đối không tự ý nhồi nhét thành ngữ/từ láy khi câu gốc là câu trần thuật mộc mạc):
     - `ギリギリ生きていける` → Dịch máy là *"kiếm được tiền vừa đủ để sống sót"* ❌; người dịch dùng: `"sống lay lắt qua ngày"` ✅.
     - `先に買われてしまう` → `"bị kẻ khác... hớt tay trên"` ✅.
     - `馬鹿ウケした` → Dịch máy là *"rất được đón nhận"* ❌; người dịch dùng: `"bán đắt như tôm tươi"` ✅.
@@ -228,7 +228,7 @@
 
 ## 10. Nghệ Thuật Khẩu Ngữ Tinh Giản & Khắc Họa Nội Tâm Nhân Vật (Chương 25)
 
-*Phân cảnh Kenji hoảng hốt trước bức thư đề chính xác thời gian và suy nghĩ tếu táo về những người quen xung quanh.*
+*Phân cảnh Kenji hoảng hốt trước bức thư đề chính xác thời gian và suy nghĩ hóm hỉnh đời thường về những người quen xung quanh.*
 
 - **Bản gốc (JP):**
   > 「えっ……」
@@ -434,7 +434,7 @@
 
 - **Điểm sáng người dịch cần học tập:**
   - **Kỹ thuật ngắt câu cụt đanh thép & Tạo điểm nhấn:** Dùng câu cụt cực kỳ dứt khoát: *"Ngu hết phần thiên hạ"*, *"Chọc vào thì chỉ có nước tan xác"*, *"Thế thôi đấy"*. Lối ngắt nhịp này tạo nên phong thái lạnh lùng, lão luyện của một nữ trùm ngầm.
-  - **Khẩu ngữ đời thường bộc trực, không văn vẻ sách vở:** Thay vì dịch máy khuôn sáo (*"hiệu quả so với tiêu hao ma lực là lớn vô lý"*), chuyển ngữ mộc mạc và tếu táo: *"Một câu ma pháp như hạch vừa ngốn nhiều ma lực vừa duy trì chẳng nổi mười phút..."*.
+  - **Khẩu ngữ đời thường bộc trực, không văn vẻ sách vở:** Thay vì dịch máy khuôn sáo (*"hiệu quả so với tiêu hao ma lực là lớn vô lý"*), chuyển ngữ mộc mạc và gãy gọn: *"Một câu ma pháp như hạch vừa ngốn nhiều ma lực vừa duy trì chẳng nổi mười phút..."*.
   - **Xưng hô sắc bén, chuẩn vị thế:** Thủ lĩnh ngầm xưng hô với cận vệ ruột bằng đại từ *"cô"* (*"Vất vả cho cô rồi"*, *"Nhờ cô nhé"*), thể hiện sự điềm tĩnh và quyền uy thay vì lối xưng hô "chị - em" thân mật ủy mị.
   - **Bài trừ triệt để thành ngữ kiếm hiệp / cổ trang:** Thay *"chạm vào vảy ngược"* bằng *"chọc giận"*; thay *"nằm gai nếm mật"* bằng *"thắt lưng buộc bụng"*; thay *"gió tanh mưa máu"* bằng *"địa ngục trần gian khét tiếng hỗn loạn"*.
 

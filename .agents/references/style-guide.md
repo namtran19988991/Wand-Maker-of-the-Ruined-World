@@ -37,28 +37,21 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
  - **Đại từ chỉ người thứ ba khi nhân vật chính kể/dẫn chuyện:**
     - Khi nhân vật chính (ngôi thứ nhất "tôi") dẫn truyện hoặc độc thoại nhắc đến người khác, bắt buộc dùng các đại từ đầy đủ: **`cô ấy`**, **`anh ấy`**, **`cô ta`**, **`anh ta`** (hoặc `cô gái`, `chàng trai`, tên nhân vật).
     - **Hạn chế dùng trơ trọi `cô`, `anh`** trong câu văn dẫn chuyện/độc thoại (tránh gây cảm giác cụt ngủn hoặc nhầm lẫn sang lối gọi đối thoại trực tiếp).
-        - *Ví dụ 1:*
-            + Sai: *"Giọng điệu cô trầm xuống nhưng đầy vẻ quả quyết..."*
-            + Đúng: *"Giọng điệu cô ấy trầm xuống nhưng đầy vẻ quả quyết..."*
-        - *Ví dụ 2:*
-            + Sai: *"Tôi thèm khóc lóc trước mặt cô lắm đấy chắc!"*
-            + Đúng: *"Tôi thèm khóc lóc trước mặt cô ta lắm đấy chắc!"*
-        - *Ví dụ 3:*
-            + Sai: *"Nơi cô gái dẫn tôi đến xem chừng là căn cứ của cô."*
-            + Đúng: *"Nơi cô gái dẫn tôi đến xem chừng là căn cứ của cô ấy."*
  - **Hạn chế dùng từ "lũ" khi chỉ một nhóm (người, sinh vật, đối tượng):**
     - Tránh thói quen dịch máy hoặc lạm dụng từ "lũ" (dễ mang sắc thái hằn học quá mức hoặc gượng gạo). Ưu tiên sử dụng các từ chỉ tập hợp tự nhiên, chuẩn mực và đúng ngữ cảnh:
         - *lũ đó* => **`bọn chúng`** / **`chúng`**
         - *lũ người đó* => **`đám người đó`** / **`nhóm người đó`**
         - *lũ trẻ* => **`đám trẻ`** / **`bọn trẻ`** / **`mấy đứa nhỏ`**
         - *lũ quái vật / lũ thú rừng* => **`đám quái vật / đám thú rừng`** / **`bọn quái vật`**
+
 ---
 
 ## 4. Miêu Tả Cảm Xúc & Ngoại Truyện (Side Stories)
 
 Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật nữ:
 - Hành văn mềm mại, lắng đọng, sâu sắc.
-- Khắc họa tinh tế từng chuyển biến tâm lý, nét bối rối ngượng ngùng, cảm giác nhói buốt thầm kín hay niềm vui nhỏ bé của nhân vật.
+- Khắc họa tinh tế từng chuyển biến tâm lý, nét bối rối ngượng ngùng hay niềm vui nhỏ bé của nhân vật.
+- **Ràng buộc bất biến:** Vẫn phải bám sát 100% dung lượng câu chữ và sự mộc mạc nguyên tác; tuyệt đối không tự ý thêm thắt tính từ hoa mỹ, đao to búa lớn hay tô vẽ sến súa làm sai lệch cảm xúc nhân vật.
 
 ---
 
@@ -79,11 +72,13 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
 
 ## 6. Từ Tượng Thanh & Phiên Âm Biểu Cảm (Onomatopoeia)
 
+> [!IMPORTANT]
+> **Quy tắc cốt lõi: Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
+
 Để bảo tồn không khí trẻ trung, sinh động của Light Novel:
 - Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
   - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
   - `おや / あら` → `Ara` (thay vì: *"kìa"*).
   - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
   - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
-- Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*).
-
+- Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*). Tuyệt đối không tự ý chèn từ láy vào các câu trần thuật thông thường của tác giả.

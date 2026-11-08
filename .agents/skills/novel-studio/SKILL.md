@@ -1,6 +1,6 @@
 ---
 name: novel-studio
-description: Khởi tạo Studio Đọc & Biên Tập Trực Quan (Interactive Light Novel Reader & Studio) và Micro Server cục bộ cố định ở cổng 3006, hỗ trợ đọc toàn bộ chương, chuyển đổi chương động, chỉnh sửa trực tiếp tại chỗ (inline editing), mở Drawer gợi ý nâng tầm từ BTV và tự động lưu 100% vào file [số].md.
+description: Khởi tạo Studio Đọc & Biên Tập Trực Quan (Interactive Light Novel Reader & Studio) và Micro Server cục bộ cố định ở cổng 3006, hỗ trợ đọc toàn bộ chương, chuyển đổi chương động, chỉnh sửa trực tiếp tại chỗ (inline editing), mở Drawer gợi ý biên tập tinh gọn sát gốc từ BTV và tự động lưu 100% vào file [số].md.
 ---
 
 # Kỹ Năng Studio Đọc & Biên Tập Trực Quan (Novel Studio Skill)

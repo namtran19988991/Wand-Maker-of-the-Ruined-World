@@ -1,6 +1,6 @@
 ---
 name: novel-translator
-description: Quy trình dịch thuật và biên tập tiểu thuyết chuyên nghiệp (5-Pass Pipeline), bảo đảm giọng văn tự nhiên như người dịch, triệt tiêu văn phong AI, nhất quán thuật ngữ và tự động cập nhật danh xưng mới.
+description: Quy trình dịch thuật và biên tập tiểu thuyết chuyên nghiệp (5-Pass Pipeline), bảo đảm giọng văn tự nhiên như người dịch, triệt tiêu văn phong AI, khớp bản gốc tối đa và tự động cập nhật danh xưng mới.
 ---
 
 # Quy Trình Dịch Thuật Tiểu Thuyết Chuyên Nghiệp (Novel Translator Workflow)
@@ -24,20 +24,19 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 3. **Định hình sắc thái & quy chuẩn phong cách đặc thù:**
    - Tra cứu các quy chuẩn biểu cảm, xử lý thoại ngọng/biến âm, ALL CAPS, đại từ dẫn chuyện và quy chuẩn định danh tại:
      👉 `.agents/references/style-guide.md`
-4. **Kích hoạt tư duy tiền dịch thuật (Pre-flight Priming):**
-   - Đọc và tra cứu cẩm nang chống dịch máy và văn mẫu người dịch:
-     👉 `.agents/references/anti-ai-guide.md`
-     👉 `.agents/references/human-samples.md`
-   - **BẮT BUỘC thực hiện trong phần tư duy (`<thought>`):**
+4. **Kích hoạt tư duy tiền dịch thuật & Khóa mục tiêu khớp gốc (Pre-flight Priming):**
+   - **Quy tắc bắt buộc cho Main Agent:** Cố gắng giữ nguyên nội dung, cấu trúc ý và ngữ khí của bản gốc nhất có thể.
+   - **Mục đích tham khảo `human-samples.md` và `anti-ai-guide.md`:** Mang mục đích cố gắng **tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc có cách diễn đạt đơn giản và tối ưu hơn trong tiếng Việt có thể tham khảo mà không thay đổi nội dung quá lớn so với bản gốc; **tuyệt đối không** sử dụng việc tham khảo 2 files này để tô vẽ làm cách diễn đạt nội dung trở nên quá khác so với bản gốc.
+   - **Thực hiện trong phần tư duy (`<thought>`):**
      - Liệt kê cụ thể 3-5 bẫy dịch máy / điểm nóng tiềm ẩn trong chương hiện tại (đối chiếu Bảng 1 & 2 của `anti-ai-guide.md`).
-     - Chọn ít nhất 1-2 đoạn mẫu tương đồng trong `human-samples.md` làm "mỏ neo nhịp điệu" (Anchor).
-     - Xác định trước chiến lược chuyển ngữ tự nhiên, đời thường và gãy gọn cho các điểm nóng này.
+     - Xác định trước chiến lược chuyển ngữ tinh gọn, mộc mạc và sát nghĩa gốc.
 
 ---
 
 ## PHA 2: Chuyển Ngữ Chính Xác & Đủ Ý (Accurate Translation)
 
 - Chuyển ngữ đầy đủ 100% nội dung, giữ nguyên cấu trúc đoạn văn (cách nhau 1 dòng trống), đúng ngôi kể và tình tiết.
+- Cố gắng giữ nguyên văn phong, ngữ khí và ý tứ của bản gốc, không tự ý chèn các từ ngữ biến tấu làm xa rời nguyên tác.
 - Tuân thủ nghiêm ngặt quy chuẩn dấu câu và ký tự quy định tại `.agents/rules/01-translation-core.md`:
   - Thoại trực tiếp trong ngoặc kép `""`.
   - Suy nghĩ / nội tâm trong ngoặc đơn `()`.
@@ -45,21 +44,22 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ---
 
-## PHA 3: Biên Tập Gọt Giũa Giọng Văn Người Dịch (Polishing Pass - Anti-AI)
+## PHA 3: Biên Tập Gọt Giũa Tinh Gọn Khớp Gốc (Polishing Pass - Anti-AI & Fidelity)
 
 > [!IMPORTANT]
-> Đây là bước then chốt để tạo nên sự khác biệt giữa AI dịch và Dịch giả con người.
+> Bước then chốt để loại bỏ mùi dịch máy, bảo đảm câu văn thuần Việt tự nhiên mà vẫn giữ trọn vẹn sự mộc mạc của nguyên tác.
 
 - **Tuân thủ nguyên tắc:** Nắm vững 4 trụ cột bài trừ dịch máy tại `.agents/rules/02-anti-ai-style.md`.
-- **Gọt giũa theo mỏ neo nhịp điệu:** Bám sát tinh thần của các đoạn mẫu đã neo ở Pha 1: câu văn đời thường, gãy gọn, giàu nhạc tính, triệt tiêu mọi từ ngữ đao to búa lớn hoặc cảm xúc bôi vẽ sến súa.
-- **Tối ưu hóa cấu trúc:** Ngắt các câu ghép lê thê, biến đổi các liên từ cứng nhắc thành nhịp thở tự nhiên của tiếng Việt.
+- **Giữ câu văn gãy gọn, tinh giản:** Triệt tiêu mọi từ ngữ đao to búa lớn hoặc cảm xúc bôi vẽ sến súa.
+- **Quy tắc dùng từ láy & khẩu ngữ:** Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.
+- **Tối ưu hóa cấu trúc:** Ngắt các câu ghép lê thê, biến đổi các liên từ cứng nhắc thành nhịp thở tự nhiên của tiếng Việt mà không làm đứt gãy ý nghĩa của câu gốc.
 
 ---
 
 ## PHA 4: Kiểm Định 2 Tầng (Linter Cơ Học & Subagent Style Auditor)
 
 > [!IMPORTANT]
-> Bản dịch bắt buộc phải vượt qua cả 2 tầng kiểm định: **Tầng 1 (Sạch từ cấm cơ học)** và **Tầng 2 (Nâng tầm văn phong bằng Subagent Editor)** trước khi hoàn tất.
+> Bản dịch bắt buộc phải vượt qua cả 2 tầng kiểm định: **Tầng 1 (Sạch từ cấm cơ học)** và **Tầng 2 (Đối chiếu song ngữ, bắt lỗi lê thê / tô vẽ bằng Subagent Editor)** trước khi hoàn tất.
 
 ### Bước 4.1: Kiểm Định Tầng 1 - Negative Linter Script Cơ Học
 1. **Ghi file thô:** Dùng công cụ `write_file` lưu bản dịch vào file `[số].md`.
@@ -70,7 +70,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```
    - Nếu phát hiện lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
 
-### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Style Auditor)
+### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Bilingual Fidelity & Style Auditor)
 
 1. **Chuẩn bị dữ liệu đầy đủ 100% & Triệu hồi Subagent:**
    - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `.agents/resources/[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
@@ -80,7 +80,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
    - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `.agents/resources/[số].aligned.json`, `.agents/resources/[số]_jp.txt`, và `[số].md`.
-   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ tự mình đối chiếu toàn bộ văn bản với `human-samples.md`, `anti-ai-guide.md`, trích xuất **từ 10 đến 20 phân đoạn đắt giá nhất** (đảm bảo ít nhất 40-50% học tập từ `human-samples.md`), lưu file JSON thực thụ `.agents/resources/[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
+   - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ đối chiếu từng cặp đoạn tiếng Nhật (`jp_text`) và tiếng Việt (`vi_text`) trong file `.agents/resources/[số].aligned.json`. Subagent sẽ **bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc dùng từ cấm trong `anti-ai-guide.md`**, từ đó đề xuất phương án sửa đổi tinh gọn, sát gốc nhất. Subagent lưu file JSON `.agents/resources/[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
 
 2. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
    - Sau khi nhận tín hiệu từ Subagent, Main Agent kích hoạt kỹ năng `novel-studio`:
@@ -113,7 +113,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      1. **Câu xác nhận chuẩn:**
         > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
      2. **Báo cáo kết quả Linter:** Đính kèm bằng chứng output `✅ [SUCCESS] 0 lỗi!` từ `linter.py` và tóm tắt công việc đã thực hiện theo 7 tiêu chí từ `checklist.md`.
-     3. **Báo cáo tóm tắt kiểm toán BTV:** Số lượng đề xuất (tổng số đề xuất, số đề xuất mẫu vàng `human-samples`, số đề xuất gọt giũa `anti-ai`) kèm nhận xét tổng quan ngắn từ BTV.
+     3. **Báo cáo tóm tắt kiểm toán BTV:** Số lượng đề xuất tinh gọn sát gốc kèm nhận xét tổng quan ngắn từ BTV.
      4. **Link mở Studio Đọc & Biên Tập:**
         > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
         > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*  

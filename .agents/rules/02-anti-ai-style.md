@@ -10,18 +10,20 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 > **Không cần tô vẽ thêm nội dung. Câu văn cần gãy gọn, đủ ý. Tuyệt đối không chèn các từ ngữ thể hiện cảm xúc thừa thãi, làm kéo dài nội dung hoặc sai lệch cảm xúc nhân vật.**
 
 > [!IMPORTANT]
-> **Mục tiêu số 1:** Bản dịch phải đọc như thể do một **dịch giả con người giàu kinh nghiệm và cảm xúc** chấp bút, tuyệt đối không để lại "mùi dịch máy" hay dấu vết công thức văn phong sáo rỗng của AI.
+> **Mục tiêu số 1:** Bản dịch phải đọc như thể do một **dịch giả con người giàu kinh nghiệm và cảm xúc** chấp bút, tuyệt đối không để lại "mùi dịch máy" hay dấu vết công thức văn phong sáo rỗng của AI, đồng thời **phải khớp với bản gốc nhất có thể**.
 
 ---
 
-## 1. Định Hướng Phong Cách Light Novel & Khẩu Ngữ Đời Thường (Tone & Emotion)
+## 1. Định Hướng Phong Cách & Giữ Nguyên Văn Phong Bản Gốc (Tone & Fidelity)
 
+- **Quy tắc giữ nguyên nội dung gốc nhất có thể (Fidelity First):**
+  - Khi dịch, bắt buộc phải cố gắng giữ nguyên nội dung, cấu trúc ý và ngữ khí của bản gốc nhất có thể.
+  - Tuyệt đối không tự ý phóng tác, không chèn các từ ngữ biến tấu làm cách diễn đạt trở nên quá khác biệt hoặc xa rời câu chữ của tác giả.
+- **Giữ nguyên văn phong của bản gốc:**
+  - Bảo tồn trọn vẹn văn phong mộc mạc, khách quan của nguyên tác. Tuyệt đối không cường điệu hóa nhân vật (như biến độc thoại nội tâm thành lối tếu táo, cà khịa quá đà hay chèn tiếng lóng mạng bừa bãi) khi bản gốc không có sắc thái đó.
 - **Ưu tiên ngôn ngữ đời thường, gần gũi với cuộc sống hiện đại:**
   - Vì đây là bộ truyện có nội dung mang đậm tính chất đời thường, hãy chủ động sử dụng những từ ngữ mang tính chất đời thường, tự nhiên, thường được sử dụng trong cuộc sống hiện tại.
   - Tuyệt đối tránh các từ ngữ sách vở khô cứng, từ văn học cũ hoặc các cách diễn đạt hoa mỹ xa rời thực tế giao tiếp hàng ngày.
-- **Mạch lạc, mượt mà và thuần phong cách Light Novel:**
-  - Câu văn diễn đạt trọn vẹn ý nghĩa, uyển chuyển theo lối hành văn tiếng Việt hiện đại, phù hợp bối cảnh Fantasy đô thị / hậu tận thế, không được quá tối giản hay cộc lốc.
-  - Ưu tiên sự tự nhiên, thể hiện rõ nét cảm xúc của nhân vật (cả nội tâm và lời thoại), đồng thời đảm bảo trung thực với nội dung nguyên tác muốn truyền tải.
 - **Bảo tồn trọn vẹn ngữ khí & cảm xúc nội tâm (Emotional Tone Matching):**
   - Đặt mình vào đúng tâm trạng, bối cảnh và quan hệ của nhân vật để chọn giọng điệu cho phù hợp, tránh diễn đạt khô khan hoặc lệch pha cảm xúc.
 
@@ -45,9 +47,10 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Tuyệt đối không nhầm lẫn giữa "văn phong mượt mà" và "văn phong tô vẽ màu mè".
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / phim chưởng Trung Quốc hoặc các từ ngữ cổ trang phong kiến trong tiểu thuyết Light Novel Fantasy hiện đại.
-4. **Văn phong thuần Việt, biến hóa nhịp điệu & điều tiết nhạc tính:**
-   - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng; sử dụng hệ thống từ láy và thành ngữ thuần Việt **đúng chỗ, không lạm dụng** nhằm gợi tả âm thanh, cử chỉ đời thường.
-   - **Tuyệt đối không** lạm dụng từ láy để phóng đại cảm xúc hay bôi vẽ kéo dài dòng câu văn.
+4. **Văn phong thuần Việt, điều tiết nhịp điệu & nguyên tắc dùng từ láy/thành ngữ:**
+   - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng.
+   - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
+   - **Tuyệt đối không** lạm dụng từ láy, thành ngữ để phóng đại cảm xúc hay bôi vẽ kéo dài dòng câu văn làm khác biệt ý đồ nguyên tác.
 
 ---
 
@@ -58,7 +61,8 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 1. **Kích hoạt tư duy tiền dịch thuật (Pre-flight Priming):**
    - Trước khi bắt đầu dịch, AI **bắt buộc** phải kích hoạt tư duy trong suy nghĩ (`<thought>`):
      - Chỉ ra cụ thể 3-5 "điểm nóng" hoặc "bẫy dịch máy" dễ mắc phải trong chương hiện tại (đối chiếu Bảng 1 & Bảng 2 của `anti-ai-guide.md`).
-     - Chọn ít nhất 1-2 đoạn trích từ `human-samples.md` làm "mỏ neo nhịp điệu" (Anchor) để lấy cảm hứng về cách ngắt nhịp và chọn từ đời thường.
+     - Chọn 1-2 đoạn trích từ `human-samples.md` làm "mỏ neo nhịp điệu" để học hỏi cách xử lý câu văn gãy gọn, tinh tế.
+     - **Lưu ý mục đích tham chiếu:** Việc tham khảo `human-samples.md` và `anti-ai-guide.md` nhằm mục đích **cố gắng tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc có cách diễn đạt đơn giản và tối ưu hơn trong tiếng Việt có thể tham khảo mà không thay đổi nội dung quá lớn so với bản gốc; **tuyệt đối không** sử dụng 2 tài liệu này để tô vẽ làm cách diễn đạt nội dung trở nên quá khác so với bản gốc.
 2. **Bộ lọc quét âm tính cưỡng chế (Negative Linter Pass):**
    - Sau khi ghi bản dịch thô và trước khi báo hoàn tất, AI **bắt buộc** chạy script kiểm tra cơ học:
      `python .agents/skills/novel-translator/scripts/linter.py [số].md`
@@ -77,5 +81,6 @@ Trong quá trình thực hiện dịch thuật và biên tập, AI bắt buộc 
   👉 `.agents/references/anti-ai-guide.md`
 - **Học tập nhịp điệu & nghệ thuật dùng từ của dịch giả:** Đối chiếu trực tiếp với các phân cảnh mẫu tại:
   👉 `.agents/references/human-samples.md`
+  *(Nhớ rõ: Tham khảo để tinh gọn câu văn cho khớp bản gốc, không dùng để tô vẽ phóng tác).*
 - **Học tập từ bản biên tập của người dùng:** Khi người dùng yêu cầu đối chiếu và đúc rút kinh nghiệm từ bản dịch họ đã hiệu đính, AI bắt buộc thực thi theo quy trình tại:
   👉 `.agents/skills/translation-learner/SKILL.md`

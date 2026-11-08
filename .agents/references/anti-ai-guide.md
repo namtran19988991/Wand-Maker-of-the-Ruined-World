@@ -1,7 +1,7 @@
 # Cẩm Nang Tra Cứu Quy Tắc Biên Tập Chuẩn Dịch Giả (Anti-AI Quick Guide)
 
 > [!TIP]
-> **Sổ tay tra cứu nhanh:** File này là công cụ tra cứu tức thì tại Pha 3 để quét sạch từ cấm, bẫy Translationese và điều tiết nhịp điệu câu văn. Muốn cảm nhận nhịp thở và văn phong thực tế của dịch giả con người, hãy đối chiếu tại `.agents/references/human-samples.md`.
+> **Sổ tay tra cứu nhanh:** File này là công cụ tra cứu tức thì tại Pha 3 để quét sạch từ cấm, bẫy Translationese và điều tiết nhịp điệu câu văn. Mục đích tham khảo là **cố gắng tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc tiếng Việt có cách diễn đạt đơn giản, tối ưu hơn; **tuyệt đối không** dùng để tô vẽ làm câu văn trở nên quá khác so với bản gốc. Đối chiếu mẫu tham khảo thêm tại `.agents/references/human-samples.md`.
 
 ---
 
@@ -96,14 +96,17 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 
 ---
 
-## 4. Kho Từ Láy & Thành Ngữ Thuần Việt Gợi Cảm (Tra Cứu Nhanh)
+## 4. Nguyên Tắc Sử Dụng Từ Láy & Thành Ngữ (Tra Cứu Nhanh)
 
-Hệ thống từ láy cần sử dụng hợp lý, không lạm dụng.
+> [!IMPORTANT]
+> **NGUYÊN TẮC BẤT BIẾN:**
+> **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
+> - Tuyệt đối không tự ý thay thế câu trần thuật mộc mạc, bình thường của tác giả bằng các thành ngữ tục ngữ làm phóng đại cảm xúc hay sai lệch mức độ câu gốc.
+> - Việc tham khảo kho từ dưới đây chỉ nhằm mục đích chuyển dịch khi bản gốc có từ láy / từ tượng thanh (`オノマトペ`) hoặc từ ngữ gợi hình tương ứng.
 
 - **Biểu cảm & Ánh mắt:** *ngơ ngác, bẽn lẽn, bần bật, rơm rớm, phụng phịu, rạng rỡ, thẫn thờ.*
 - **Cử chỉ & Hành động:** *thoăn thoắt, lóng ngóng, lí nhí, rụt rè, run rẩy, chập chững, hối hả, vội vã.*
 - **Âm thanh đời thường:** *khúc khích, thì thào, rục rịch, ríu rít, lách cách, rung tê tê.*
-- **Thành ngữ đời thường đắt giá:** *bán đắt như tôm tươi* (thay vì "được đón nhận điên cuồng"), *rủng rỉnh hẳn lên* (thay vì "túi được làm ẩm"), *có của ăn của để* (thay vì "tiết kiệm tiền"), *sống lay lắt qua ngày* (thay vì "kiếm tiền đủ sống sót").
 
 ---
 

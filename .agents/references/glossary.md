@@ -8,7 +8,7 @@
 Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai trò quyết định tạo nên bầu không khí truyện:
 
 ### 1. Khuyến khích Hán-Việt thông dụng, giàu tính gợi hình & âm hưởng hay
-- **Được phép và khuyến khích** sử dụng các từ Hán-Việt **thông dụng, quen thuộc** với độc giả Việt Nam khi dịch ma pháp, kỹ năng, chủng tộc, danh hiệu, sinh vật huyền bí... vì chúng mang lại âm hưởng uy nghiêm, đĩnh đạc và trau chuốt hơn từ thuần Việt nguyên sơ.
+- **Được phép và khuyến khích** sử dụng các từ Hán-Việt **thông dụng, quen thuộc** với độc giả Việt Nam khi dịch ma pháp, kỹ năng, chủng tộc, danh hiệu, sinh vật huyền bí... vì chúng mang lại âm hưởng tự nhiên, trang trọng và quen thuộc trong thể loại Light Novel Fantasy.
   - *Nên dùng:* **"Hỏa Long"** thay vì *"Rồng Lửa"*.
   - *Nên dùng:* **"Thủy Ma Pháp"** thay vì *"Phép thuật nước"*.
   - *Nên dùng:* **"Lôi Tinh Linh"** thay vì *"Tinh Linh sét"*.

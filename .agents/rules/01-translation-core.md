@@ -1,6 +1,6 @@
 ---
 trigger: always_on
-description: "Quy tắc dịch thuật cốt lõi: 100% nội dung, ngôi kể, quy chuẩn dấu câu, kiểm định QA, định dạng file đầu ra và báo cáo kết quả."
+description: "Quy tắc dịch thuật cốt lõi: 100% nội dung, khớp gốc tối đa, ngôi kể, quy chuẩn dấu câu, kiểm định QA, định dạng file đầu ra và báo cáo kết quả."
 ---
 
 # Quy Tắc Dịch Thuật Cốt Lõi (Core Translation Rules)
@@ -9,10 +9,10 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 ---
 
-## 1. Nguyên Tắc Trung Thành & Đầy Đủ
+## 1. Nguyên Tắc Trung Thành & Khớp Bản Gốc Nhất Có Thể
 
 - **Ngôn ngữ đích**: Tiếng Việt (`vi`).
-- **Dịch đủ 100%**: Dịch trọn vẹn toàn bộ nội dung, tuyệt đối **không tóm tắt, không lược bỏ, không tự ý phóng tác** thêm thắt tình tiết.
+- **Dịch đủ 100% & Khớp gốc tối đa**: Dịch trọn vẹn toàn bộ nội dung, cố gắng giữ nguyên ý tứ, ngữ khí và câu chữ của bản gốc nhất có thể. Tuyệt đối **không tóm tắt, không lược bỏ, không tự ý phóng tác** thêm thắt tình tiết hay dùng từ ngữ biến tấu làm cách diễn đạt trở nên quá khác so với bản gốc.
 - **Giữ nguyên ngôi kể**: Giữ chính xác ngôi kể (ngôi thứ nhất, ngôi thứ ba, điểm nhìn trần thuật) như bản gốc.
 - **Giữ nguyên cấu trúc văn bản**:
   - Giữ nguyên sự phân chia đoạn văn. Các đoạn văn bản cách nhau **một dòng trống**.
@@ -54,7 +54,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Quy chuẩn phản hồi trong khung chat & Luồng bàn giao hoàn tất chương:**
   - **Luồng vận hành chuẩn:**
     1. Main Agent dịch hoàn tất nội dung, tự chạy Linter Script cơ học (`linter.py`) đạt `0 errors`.
-    2. Chuyển qua Subagent `novel-editor` kiểm toán văn phong độc lập, Subagent xuất file `.agents/resources/[số].audit.json`.
+    2. Chuyển qua Subagent `novel-editor` đối chiếu song ngữ độc lập từ `aligned.json` (bắt lỗi diễn đạt lê thê so với bản gốc, tô vẽ quá đà, dùng từ biến tấu làm khác bản gốc hoặc vi phạm từ cấm trong `anti-ai-guide.md`, đề xuất sửa lại cho tinh gọn sát gốc); Subagent xuất file `.agents/resources/[số].audit.json`.
     3. Main Agent đọc `.agents/resources/[số].audit.json`, kích hoạt skill `novel-studio` chạy ngầm Micro Server cố định trên cổng 3006 và sinh HTML Studio (`generate_reader_editor.py` & `serve_editor.py`).
     4. Main Agent xuất báo cáo hoàn tất tổng hợp ngay trong cùng lượt phản hồi cho người dùng.
   - **Nội dung phản hồi trong khung Chat:**
@@ -63,7 +63,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
     - Mở đầu bằng đúng cú pháp xác nhận tuân thủ:
       > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
     - Báo cáo kết quả chạy Linter Script (0 lỗi) và tóm tắt các công việc đã thực hiện theo các đầu mục từ checklist.
-    - Báo cáo tóm tắt kết quả kiểm toán từ Subagent (Tổng số gợi ý nâng tầm, phân loại tỷ lệ mẫu vàng `human-samples`, nhận xét tổng quan của BTV).
+    - Báo cáo tóm tắt kết quả kiểm toán từ Subagent (Tổng số gợi ý tinh gọn sát gốc, nhận xét tổng quan của BTV).
     - Cung cấp đường link mở Studio Đọc & Biên Tập:
       > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
       > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*

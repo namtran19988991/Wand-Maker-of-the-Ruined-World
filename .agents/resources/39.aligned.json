@@ -1,0 +1,170 @@
+[
+  {
+    "block_id": 1,
+    "vi_start_line": 3,
+    "vi_end_line": 9,
+    "jp_text": "39　銃杖「巨神殺し」 新通貨金型作りから二週間が経った。\n\n街の方では、新年に合わせて行われる新通貨発行についての告知が行われたそうだ。\n\nまず、新通貨では貨幣価値が改定される。新通貨１円≒旧通貨１０円だ。\n\nつまり新５００円玉が5000円札の役割を果たす事になる。これは今後自然と起こっていくであろう貨幣価値インフレを見越して決められたそうだ。",
+    "vi_text": "Đã hai tuần trôi qua kể từ ngày làm khuôn đúc tiền mới.\n\nNghe nói ngoài phố đã bắt đầu thông báo về việc phát hành tiền mới nhân dịp năm mới.\n\nTrước hết, mệnh giá của đồng tiền mới sẽ được điều chỉnh lại. 1 yên mới tương đương khoảng 10 yên cũ.\n\nNghĩa là đồng 500 yên mới sẽ đóng vai trò như tờ 5.000 yên trước đây. Nghe đâu việc này được quyết định nhằm đón đầu tình trạng lạm phát giá trị tiền tệ chắc chắn sẽ diễn ra trong tương lai."
+  },
+  {
+    "block_id": 2,
+    "vi_start_line": 11,
+    "vi_end_line": 19,
+    "jp_text": "最初から１万円玉とかの額面で発行すると、インフレが進んだ時に１０万円玉とかが必要になってくる。桁が増えると計算が大変だ。額面を1/10にするのは正解だと思う。\n\n……たぶん。経済はよくわからんが。\n\n貨幣価値を保証する経済基盤としては食料が選ばれた。\n\n現状、東京都民を養う食料生産は９割以上が公営だ。魔女集会が「１００円でお握り一つと交換する」と保証すれば、新通貨には間違いなく価値が生じる。\n\n今までも食料配給券が通貨の代わりとして流通していたから、配給券が硬貨に変わるだけの話。実際、新年の前後には配給券と新通貨の両替も行われるらしい。",
+    "vi_text": "Nếu ngay từ đầu đã phát hành mệnh giá như đồng 10.000 yên thì khi lạm phát leo thang sẽ phải cần đến đồng 100.000 yên. Chữ số tăng lên thì tính toán sẽ rất mệt. Giảm mệnh giá xuống 1/10 theo tôi là quyết định chuẩn xác.\n\n...Chắc vậy. Chứ kinh tế thì tôi chịu, chẳng hiểu gì.\n\nLương thực được chọn làm nền tảng kinh tế để bảo chứng cho giá trị tiền tệ.\n\nHiện tại, hơn 90% sản lượng lương thực nuôi sống cư dân Tokyo đều do chính quyền quản lý. Chỉ cần Hội Đồng Phù Thủy đứng ra bảo đảm \"100 yên đổi được một nắm cơm\" thì đồng tiền mới chắc chắn sẽ có giá trị.\n\nTừ trước tới giờ phiếu phân phối lương thực vẫn lưu hành thay cho tiền tệ, nên việc này chẳng qua chỉ là đổi từ phiếu phân phối sang tiền xu. Nghe nói trong dịp quanh năm mới cũng sẽ diễn ra việc đổi phiếu phân phối lấy tiền mới."
+  },
+  {
+    "block_id": 3,
+    "vi_start_line": 21,
+    "vi_end_line": 29,
+    "jp_text": "これは江戸時代に米が社会の経済基盤だったのと同じようなものだから、多少の問題はあれど上手くいくと予想されている。\n\n既に家畜採血による潜在的魔物化危険性検査や、砲台鳳仙花の繁殖・運用によって、広大な更地になっている葛飾区の第二次開墾が着手されている。食料生産が安定化すれば、経済も安定していくだろう。\n\nいずれは食料生産を民営化し、現在多くの魔女管理地区で行われている労役割り当て制から自由職業・自由経済制に移行。それに伴って税制を導入し……という青写真が描かれているらしいが、それもこれもまずは新貨幣制度が上手く行くかにかかっている。\n\n俺としても他人事ではない。\n\n今まで、杖のお代としては食料や医療物資、衣類に燃料、工具や美術資料などの現物支給で貰ってきた。特に欲しい物が無い時は「食料〇〇日分相当の価値を保証する」などと書かれた魔女・魔法使い直筆の金券を受け取っていた。",
+    "vi_text": "Chuyện này tương tự như việc gạo từng là nền tảng kinh tế của xã hội thời Edo, nên dù có vài vấn đề phát sinh thì người ta dự đoán mọi chuyện vẫn sẽ ổn thỏa.\n\nHiện tại, nhờ phương pháp kiểm tra nguy cơ ma vật hóa tiềm ẩn bằng cách lấy máu gia súc cùng việc nhân giống và đưa vào sử dụng Pháo Đài Phượng Tiên Hoa, đợt khai hoang thứ hai tại khu đất hoang rộng lớn ở quận Katsushika đã được bắt đầu. Nếu việc sản xuất lương thực ổn định thì kinh tế cũng sẽ ổn định theo.\n\nNghe đâu người ta đã vẽ ra viễn cảnh: sau này sẽ tư nhân hóa sản xuất lương thực, chuyển đổi từ chế độ phân công lao động tại các khu vực do phù thủy quản lý hiện nay sang chế độ tự do nghề nghiệp và kinh tế tự do, kéo theo đó là áp dụng thuế khóa... Nhưng tất cả những điều đó trước hết phụ thuộc vào việc chế độ tiền tệ mới có vận hành suôn sẻ hay không.\n\nBản thân tôi cũng chẳng thể đứng ngoài cuộc.\n\nTừ trước tới nay, thù lao làm trượng của tôi đều được trả bằng hiện vật như lương thực, vật tư y tế, quần áo, nhiên liệu, dụng cụ hay tài liệu mỹ thuật. Những lúc không có món đồ nào đặc biệt muốn nhận, tôi sẽ lấy phiếu tiền mặt có chữ ký của phù thủy hoặc pháp sư, trên đó ghi rõ những cam kết như \"bảo chứng giá trị tương đương lương thực đủ dùng trong ... ngày\"."
+  },
+  {
+    "block_id": 4,
+    "vi_start_line": 31,
+    "vi_end_line": 39,
+    "jp_text": "しかしこれからは新通貨で支払われる事が増えるだろう。新通貨発行早々価値暴落or暴騰、流通失敗、なんて事になったら俺もちょっと困る。\n\n魔女集会と有識者会議にはそのへんの良い感じの調整を是非頑張ってもらいたい。\n\n新通貨発行は東北狩猟組合と北海道魔獣農場でも同時に行われる。\n\n北海道魔獣農場は、クラーケンが討伐された事により、水生の魔獣に船を牽引させる太平洋側沿岸航路が使えるようになっている。新通貨は交流と交易を活発化させるだろう。\n\n東北狩猟組合も波に乗って……と行きたいところだが、どうも一つ大きな壁があるらしい。",
+    "vi_text": "Thế nhưng từ nay về sau, số lần nhận thanh toán bằng tiền mới chắc chắn sẽ tăng lên. Nếu tiền mới vừa phát hành mà giá trị đã lao dốc hoặc tăng vọt, hay thất bại trong lưu thông thì tôi cũng mệt mỏi đấy.\n\nThực lòng mong Hội Đồng Phù Thủy và hội đồng chuyên gia sẽ cố gắng điều tiết cho thật êm đẹp.\n\nViệc phát hành tiền mới cũng sẽ được tiến hành đồng thời tại Hiệp hội Thợ săn Tohoku và Nông trại Ma thú Hokkaido.\n\nỞ Nông trại Ma thú Hokkaido, nhờ Kraken đã bị tiêu diệt nên tuyến đường biển ven bờ Thái Bình Dương dùng ma thú dưới nước kéo tàu đã có thể đi vào hoạt động. Tiền mới hẳn sẽ thúc đẩy giao lưu và buôn bán nhộn nhịp hơn.\n\nHiệp hội Thợ săn Tohoku cũng muốn nhân đà này mà tiến tới... nhưng xem chừng họ đang vấp phải một hòn đá tảng ngáng đường."
+  },
+  {
+    "block_id": 5,
+    "vi_start_line": 41,
+    "vi_end_line": 49,
+    "jp_text": "東京魔女集会は、大怪獣侵攻で危うく壊滅しかけた。\n\n北海道魔獣農場は、クラーケンが長年目の上のたんこぶだった。\n\n同じように東北狩猟組合も魔物問題を抱えていた。\n\n猪苗代湖を中心に、福島県から新潟県を横断し本州を横真っ二つにする広大な縄張りを持つ強大な魔物。\n\n通称「ダイダラボッチ」である。",
+    "vi_text": "Hội Đồng Phù Thủy Tokyo từng suýt bị xóa sổ bởi cuộc xâm lăng của Đại Quái Thú.\n\nCòn Nông trại Ma thú Hokkaido thì bao năm qua Kraken luôn là cái gai trong mắt họ.\n\nHiệp hội Thợ săn Tohoku cũng đau đầu vì vấn đề ma vật tương tự như vậy.\n\nĐó là một con ma vật hùng mạnh với địa bàn rộng lớn lấy hồ Inawashiro làm trung tâm, trải dài từ tỉnh Fukushima sang tỉnh Niigata, chia đôi đảo Honshu theo chiều ngang.\n\nNó thường được gọi là \"Daidarabotchi\"."
+  },
+  {
+    "block_id": 6,
+    "vi_start_line": 51,
+    "vi_end_line": 59,
+    "jp_text": "ダイダラボッチはバカでかい巨人だ。全長100ｍクラスの二足歩行の獣で、頑丈な岩石を鎧のように纏っている。\n\nデカいだけで脅威なのに鎧を自作し装備する知能がある事、鳴き声を使った複数の魔法を操る事などから、その脅威度は東京を滅ぼしかけた大怪獣と同じ、甲１類と推定されている。\n\nこの強大な魔物の縄張りの中に、生存者コミュニティは存在しない。\n\nダイダラボッチは山を削ったり、新しく湖を作ったり、大地を殴り続け地震を起こし火山活動を誘発したりする習性がある。どうやらそうして縄張りを自分にとって居心地のいい場所に改造しているらしい。\n\nまた、ダイダラボッチは縄張りへの侵入者を決して許さない。",
+    "vi_text": "Daidarabotchi là một người khổng lồ to xác đến kinh ngạc. Một con thú đi bằng hai chân thuộc phân lớp dài tới 100 mét, khoác trên mình lớp nham thạch cứng chắc như áo giáp.\n\nChỉ riêng kích thước khổng lồ đã đủ là một mối hiểm họa, đằng này nó còn có trí khôn để tự chế và trang bị áo giáp, lại còn sử dụng được nhiều loại ma pháp bằng tiếng gầm rú. Do đó, cấp độ đe dọa của nó được ước đoán thuộc Hạng Giáp 1, ngang hàng với con Đại Quái Thú từng suýt phá hủy Tokyo.\n\nBên trong địa bàn của con ma vật hùng mạnh này không hề tồn tại bất kỳ cộng đồng người sống sót nào.\n\nDaidarabotchi có tập tính gọt đẽo núi non, đào hồ nước mới, liên tục đấm xuống mặt đất để tạo ra động đất và kích hoạt hoạt động núi lửa. Dường như nó làm vậy để cải tạo địa bàn thành nơi thoải mái nhất cho bản thân.\n\nNgoài ra, Daidarabotchi tuyệt đối không dung thứ cho bất kỳ kẻ nào xâm nhập vào lãnh địa."
+  },
+  {
+    "block_id": 7,
+    "vi_start_line": 61,
+    "vi_end_line": 69,
+    "jp_text": "狼や羊サイズまでなら通すが、人間サイズや熊サイズあるいは高い魔力の持ち主になると敏感に侵入を察知し、大木や巨岩を投げたり魔法的な毒ガスのようなモノを放出したりして殺しにかかってくる。\n\nとんでもない魔物だが、縄張りを堅守する習性は福音でもあった。なにしろ、縄張りを侵さなければ害はない。\n\nだから縄張り外で活動している東北狩猟組合は長らくダイダラボッチに手を出さないでいた。\n\nが、新通貨発行に併せ、東北狩猟組合はダイダラボッチの狩猟を決めた。\n\n日本列島のド真ん中の陸路が全て完全に通行禁止になっているのは、これから交易・交流を始める上で著しい害になる。端的に言ってクソ邪魔。",
+    "vi_text": "Nếu cỡ sói hay cừu thì nó còn cho qua, nhưng cứ hễ có kích thước cỡ con người, cỡ gấu hoặc sở hữu lượng ma lực cao là nó sẽ lập tức nhạy bén phát hiện ra, rồi ném những thân cây lớn, những tảng đá khổng lồ hoặc phóng ra thứ gì đó như khí độc ma pháp để đoạt mạng.\n\nĐó là một con ma vật khủng khiếp, nhưng tập tính cố thủ địa bàn của nó cũng là một điều may mắn. Dù sao thì chỉ cần không xâm phạm lãnh địa thì sẽ chẳng có hại gì.\n\nChính vì vậy, Hiệp hội Thợ săn Tohoku vốn hoạt động bên ngoài vùng lãnh địa đó suốt một thời gian dài đã không hề đụng chạm tới Daidarabotchi.\n\nThế nhưng, nhân dịp phát hành tiền mới, Hiệp hội Thợ săn Tohoku đã quyết định săn lùng Daidarabotchi.\n\nViệc toàn bộ đường bộ ngay giữa lòng quần đảo Nhật Bản bị phong tỏa hoàn toàn sẽ gây cản trở nghiêm trọng cho việc bắt đầu giao thương và qua lại sau này. Nói trắng ra là vướng mắt vãi chưởng."
+  },
+  {
+    "block_id": 8,
+    "vi_start_line": 71,
+    "vi_end_line": 79,
+    "jp_text": "縄張り上空を超高高度で飛び越せばダイダラボッチに気付かれずに済むのだが、そんな事ができるのは竜の魔女しかいない。\n\n現状、ダイダラボッチは大人しく（？）縄張りの地形を変えているだけだ。\n\nだが、縄張り内の人類と魔女・魔法使いを殺し尽くした前科がある。\n\n仕留められる時に仕留めておくに越した事はない。\n\n東北狩猟組合の中で長らくダイダラボッチの狩猟はタブーだったが、完全にノータッチだったわけでもない。",
+    "vi_text": "Nếu bay qua bầu trời trên lãnh địa ở độ cao cực lớn thì có thể tránh bị Daidarabotchi phát hiện, nhưng người làm được điều đó thì chỉ có mỗi Long Phù Thủy.\n\nHiện tại, Daidarabotchi chỉ đang ngoan ngoãn (?) biến đổi địa hình trong lãnh địa của nó.\n\nThế nhưng, nó từng có tiền án quét sạch toàn bộ loài người, phù thủy và pháp sư trong địa bàn của mình.\n\nHạ gục được lúc nào thì tốt lúc ấy.\n\nTrong nội bộ Hiệp hội Thợ săn Tohoku, việc săn lùng Daidarabotchi từng là điều cấm kỵ suốt một thời gian dài, nhưng không có nghĩa là họ hoàn toàn bỏ mặc nó."
+  },
+  {
+    "block_id": 9,
+    "vi_start_line": 81,
+    "vi_end_line": 89,
+    "jp_text": "縄張りのギリギリ外の高地に監視塔が設けられ、望遠鏡を使って何年も生態観察が続けられていた。\n\nその観察に基づいた結論が「今ならば狩猟可能」。\n\nただし、適切な狩猟道具があるならば、だ。\n\nそこで話はようやく俺に関わってくる。\n\n以前、ヒヨリは東北狩猟組合の大狼オキャク氏に魔法杖の売り込みをかけた。",
+    "vi_text": "Một đài quan sát đã được dựng lên trên vùng đất cao sát rìa ngoài địa bàn, và họ đã liên tục dùng kính viễn vọng để theo dõi tập tính sinh thái của nó suốt nhiều năm qua.\n\nKết luận dựa trên những quan sát đó là \"bây giờ có thể săn được\".\n\nTuy nhiên, điều đó chỉ đúng với điều kiện: có công cụ săn bắn phù hợp.\n\nVà thế là câu chuyện cuối cùng cũng dính dáng tới tôi.\n\nTrước đây, Hiyori từng chào hàng trượng phép với ngài Đại Lang Okyaku của Hiệp hội Thợ săn Tohoku."
+  },
+  {
+    "block_id": 10,
+    "vi_start_line": 91,
+    "vi_end_line": 99,
+    "jp_text": "大狼オキャク氏は一度話を持ち帰り、サービスでつけた商品サンプルを元に検討した。\n\nそして先日、ようやく発注書が送られてきた。\n\n二つの魔石と共に。\n\n厳重に梱包され送られてきた魔石は、重厚感ある灰色の「殺生石」と、夜空のような黒色に星のような内包物を持つ「星天石」だ。\n\nただし、両方とも明らかに欠片になっている。断面から察するに、元の1/3ぐらいの大きさっぽい。残りの2/3は既にマモノバサミの材料に使われたのが窺い知れる。",
+    "vi_text": "Ngài Đại Lang Okyaku mang câu chuyện về xem xét lại dựa trên mẫu sản phẩm được tặng kèm miễn phí.\n\nVà mấy hôm trước, đơn đặt hàng cuối cùng cũng đã được gửi tới.\n\nCùng với hai khối ma thạch.\n\nHai khối ma thạch được đóng gói cẩn mật gửi tới gồm có \"Sát Sinh Thạch\" màu xám dày dặn nặng trịch, và \"Tinh Thiên Thạch\" mang sắc đen như bầu trời đêm điểm xuyết những tinh thể lấp lánh như tinh tú.\n\nTuy nhiên, cả hai rõ ràng chỉ là những mảnh vỡ. Nhìn mặt cắt thì có vẻ kích thước chỉ còn khoảng 1/3 ban đầu. 2/3 còn lại hẳn đã được đem đi làm vật liệu chế tạo bẫy ma thú."
+  },
+  {
+    "block_id": 11,
+    "vi_start_line": 101,
+    "vi_end_line": 109,
+    "jp_text": "東北狩猟組合はこの二つの魔石を使い、俺に五本の銃杖ガン・ワンドと五発以上の封印弾を作るよう求めてきた。\n\nどちらもダイダラボッチ討伐のためのものだ。\n\n討伐の暁にはダイダラボッチから採取できたグレムリンを丸ごと全部俺にくれるらしい。\n\nダイダラボッチは賢く、鋭敏な探知能力で魔力をかなり細かく感じ取れるため、マモノバサミを踏ませるのは難しい。\n\nマモノバサミは魔力を込めて使用するので、いくらうまくカモフラージュして設置したところでダイダラボッチには筒抜けだ。",
+    "vi_text": "Hiệp hội Thợ săn Tohoku yêu cầu tôi dùng hai khối ma thạch này để chế tạo năm cây súng trượng Gun-wand và từ năm viên đạn phong ấn trở lên.\n\nCả hai đều là trang bị phục vụ cho chiến dịch thảo phạt Daidarabotchi.\n\nNghe nói sau khi hạ gục thành công, toàn bộ Gremlin thu hoạch được từ Daidarabotchi sẽ được trao trọn vẹn cho tôi.\n\nDaidarabotchi rất khôn ngoan, lại có khả năng dò tìm nhạy bén giúp cảm nhận ma lực cực kỳ tinh vi, thế nên rất khó để dụ nó dẫm trúng bẫy ma thú.\n\nVì bẫy ma thú phải nạp ma lực vào mới sử dụng được, nên dù có ngụy trang khéo léo tới đâu khi đặt bẫy thì cũng bị Daidarabotchi nhìn thấu mồn một."
+  },
+  {
+    "block_id": 12,
+    "vi_start_line": 111,
+    "vi_end_line": 119,
+    "jp_text": "だからマモノバサミを小型化かつ効率化した機構を埋め込んだ封印弾を作り、その封印弾で縄張り外からダイダラボッチを狙撃。\n\n動きが鈍ったところを魔石杖のブースト魔法で集中砲火する。\n\n討伐作戦の骨子は大雑把にいえばそんな感じになる。\n\nダイダラボッチレベルの巨体に魔石封印が試みられた前例はない。\n\nだが、基本的に魔石封印は捕獲対象が巨体であればあるほど、魔力が高ければ高いほど、効果時間が短くなると分かっている。",
+    "vi_text": "Do đó, họ muốn chế tạo những viên đạn phong ấn được tích hợp cơ chế thu nhỏ và tối ưu hóa từ bẫy ma thú, rồi dùng loại đạn phong ấn đó để bắn tỉa Daidarabotchi từ bên ngoài địa bàn.\n\nĐợi lúc nó di chuyển chậm lại thì dùng ma pháp tăng cường từ trượng ma thạch để tập trung hỏa lực oanh tạc.\n\nĐại khái khung sườn của kế hoạch tác chiến là như vậy.\n\nChưa từng có tiền lệ thử nghiệm phong ấn ma thạch lên một cơ thể khổng lồ tầm cỡ Daidarabotchi.\n\nThế nhưng, về cơ bản người ta đều biết rằng đối tượng bắt giữ càng khổng lồ, lượng ma lực càng cao thì thời gian hiệu lực của phong ấn ma thạch sẽ càng ngắn lại."
+  },
+  {
+    "block_id": 13,
+    "vi_start_line": 121,
+    "vi_end_line": 127,
+    "jp_text": "東北狩猟組合の試算によれば、ダイダラボッチを殺しきるには封印弾が最低でも五発。できれば十発必要だという話だ。\n\n発注書に書かれていた「要望通りの加工が難しいなら……」という但し書きの後の文章を、俺は流し読みした。\n\n任せろ。心配御無用。\n\n甲１類魔物をぶっ殺すマジックアイテムなら、前に一度作った事あるんだぜ？",
+    "vi_text": "Theo tính toán của Hiệp hội Thợ săn Tohoku, để tiêu diệt hoàn toàn Daidarabotchi thì cần tối thiểu năm viên đạn phong ấn, nếu được thì mười viên là tốt nhất.\n\nTôi đọc lướt qua đoạn văn bản sau câu ghi chú \"Nếu việc gia công theo đúng yêu cầu quá khó khăn thì...\" trong đơn đặt hàng.\n\nCứ để tôi lo. Chẳng việc gì phải bận tâm.\n\nĐồ ma thuật để đập chết tươi ma vật Hạng Giáp 1 ấy à, trước đây tôi từng làm một lần rồi đấy nhé?"
+  },
+  {
+    "block_id": 14,
+    "vi_start_line": 129,
+    "vi_end_line": 137,
+    "jp_text": "俺は送られてきた発注書を熟読し、早速封印弾と銃杖ガン・ワンドの構想に入った。\n\n東北狩猟組合の四人の魔法使いと一人の魔女は全員銃使いだから、魔法杖は杖としても銃としても運用できた方が良いようだ。杖と銃を二つ持ち歩くより、一体化していた方が扱いやすい。銃剣みたいなものかな。\n\n五人が使っている猟銃の予備も資料兼素材として送られてきていたので、寸法を測り分解して構造を把握する。銃は割と精密な武器の印象があったが、思ったよりずっと単純な構造をしていた。これなら上手く杖に組み込めそうだ。\n\n何枚か図面を引いて、木造模型で試作してから、銃杖の形状を決める。\n\n色々やったがステッキに近い形状が良さそうだ。仕込み杖のようなギミックにして、ストックを杖の柄にした通常杖モードと、杖のギミックを展開して照準器やピストルグリップを広げて使う銃モードを使い分けられるようにする。",
+    "vi_text": "Tôi đọc kỹ đơn đặt hàng gửi tới rồi lập tức bắt tay vào lên ý tưởng cho đạn phong ấn và súng trượng Gun-wand.\n\nBốn pháp sư và một phù thủy của Hiệp hội Thợ săn Tohoku đều là những tay súng, vì vậy trượng phép tốt nhất nên vận hành được dưới cả hai dạng: vừa là trượng, vừa là súng. So với việc mang theo cả trượng lẫn súng lỉnh kỉnh thì tích hợp chúng làm một sẽ dễ xoay xở hơn nhiều. Chắc cũng na ná như lưỡi lê gắn súng thôi.\n\nSúng săn dự phòng mà năm người bọn họ đang sử dụng cũng được gửi tới làm tư liệu kiêm vật liệu, thế nên tôi tiến hành đo đạc kích thước rồi tháo rời ra để nắm rõ cấu tạo. Tôi vốn có ấn tượng rằng súng là loại vũ khí khá tinh vi, nhưng cấu trúc của nó lại đơn giản hơn tôi nghĩ nhiều. Thế này thì hoàn toàn có thể tích hợp mượt mà vào trượng.\n\nSau khi vẽ vài bản thiết kế và làm thử mô hình gỗ, tôi quyết định hình dáng cho súng trượng.\n\nThử nghiệm đủ kiểu thì thấy hình dáng tựa như một cây ba toong là ổn nhất. Thiết kế theo cơ chế kiếm giấu trong gậy, lấy báng súng làm cán trượng ở chế độ trượng thông thường, đồng thời có thể biến hình bung các chi tiết của trượng ra để mở kính ngắm và tay cầm súng lục khi chuyển sang chế độ súng."
+  },
+  {
+    "block_id": 15,
+    "vi_start_line": 139,
+    "vi_end_line": 147,
+    "jp_text": "こういう展開型の武器は接合部の強度が下がりがちだが、これは近接武器ではなく、杖と銃という遠距離武器二種を合体させたものだ。発砲の反動さえ上手く逃がせる構造にしていれば強度にさしたる問題は生じないだろう。\n\n銃杖本体の設計が決まったら、ダイダラボッチ討伐作戦の要となる封印弾の設計をする。\n\nとはいえ、銃の口径が決まっていて、弾丸の形も必然的にほぼ固定されるので、内部構造を若干弄るだけだ。\n\n東北狩猟組合には探知魔法や六感強化魔法を使えるサポートのスペシャリストがいて、発射する弾丸に予め探知魔法をかけておき、何度も回収再利用する予定らしい。\n\nだから弾頭には再利用可能な強度が求められる。",
+    "vi_text": "Những vũ khí dạng biến hình thế này thường hay bị yếu ở các khớp nối, nhưng đây không phải vũ khí cận chiến mà là sự kết hợp giữa hai loại vũ khí tầm xa là trượng và súng. Miễn là cấu trúc triệt tiêu tốt phản lực khi bắn thì độ bền chắc sẽ chẳng gặp vấn đề gì lớn.\n\nĐịnh hình xong thiết kế thân súng trượng, tôi chuyển sang thiết kế đạn phong ấn, mấu chốt của chiến dịch tiêu diệt Daidarabotchi.\n\nDù vậy, cỡ nòng súng đã cố định sẵn và hình dáng đầu đạn về cơ bản cũng chẳng thể thay đổi, nên tôi chỉ cần chỉnh sửa một chút cấu trúc bên trong là được.\n\nHiệp hội Thợ săn Tohoku có những chuyên gia hỗ trợ dùng được ma pháp dò tìm và ma pháp cường hóa giác quan. Họ dự định ếm sẵn ma pháp dò tìm lên các viên đạn bắn ra để thu hồi và tái sử dụng nhiều lần.\n\nChính vì vậy, đầu đạn đòi hỏi phải có độ bền đủ để tái sử dụng."
+  },
+  {
+    "block_id": 16,
+    "vi_start_line": 149,
+    "vi_end_line": 157,
+    "jp_text": "が、俺は強度よりもメンテナンス性を重視して、要望書とは若干仕様を変えさせてもらった。\n\nどれだけ強度を高く作っても、何度も何度も炸薬で撃ち出し獲物に叩き込み続けていれば１００％歪み、壊れる。\n\nだから壊れる時に曲がったり歪んだりするのではなく、バラバラになるような構造にした。\n\nこれなら壊れてもバラバラになった部品を組み立て外装を仕立て直すだけでいい。\n\n曲がったり歪んだりすると修理は非常に難しくなるから、これがベスト。",
+    "vi_text": "Thế nhưng, tôi coi trọng tính thuận tiện khi bảo trì hơn là độ cứng bền, nên đã mạn phép thay đổi đôi chút quy cách so với yêu cầu.\n\nDù có làm bền chắc đến đâu, một khi cứ liên tục bị thuốc súng tống ra ngoài rồi găm thẳng vào con mồi thì 100% sẽ bị méo mó và hư hỏng.\n\nThế nên tôi thiết kế cấu trúc sao cho khi hỏng thì nó không bị cong queo hay méo mó, mà sẽ rã rời thành từng mảnh.\n\nNhư vậy, dù có hỏng thì chỉ việc ráp lại các linh kiện bị bung ra rồi làm lại lớp vỏ ngoài là xong.\n\nBởi lẽ một khi đã bị cong vênh hay móp méo thì việc sửa chữa sẽ cực kỳ khó khăn, nên đây là phương án tối ưu nhất."
+  },
+  {
+    "block_id": 17,
+    "vi_start_line": 159,
+    "vi_end_line": 167,
+    "jp_text": "顧客は壊れない弾丸を要望したが、要望の裏にある真の目的は無限にリサイクルできる弾丸だ。\n\n従って、壊れにくいが、構造が単純で壊れてもすぐ直せる弾丸こそが実現可能な範疇で最も顧客の要望に適う。いくら俺でも変形不能、破壊不能の弾丸なんて作れない。\n\n余計な気を利かせたなんて事はないはず。顧客の意を汲めたと信じたい。\n\n全ての設計ができたら、いよいよ製作に入る。\n\n俺は必要な素材と工具を担いで裏山の反射炉へ向かった。",
+    "vi_text": "Khách hàng yêu cầu một viên đạn không thể vỡ, nhưng mục đích thực sự ẩn sau yêu cầu đó là một viên đạn có thể tái chế vô hạn.\n\nDo đó, một viên đạn khó vỡ nhưng có cấu trúc đơn giản, hỏng là sửa được ngay, mới chính là thứ đáp ứng tốt nhất nguyện vọng của khách hàng trong phạm vi khả thi. Chứ ngay cả tôi thì cũng đâu thể chế ra loại đạn không thể biến dạng hay không thể phá hủy.\n\nChắc không phải tôi lo bò trắng răng đâu nhỉ. Tôi muốn tin rằng mình đã thấu hiểu đúng tâm ý của khách hàng.\n\nThiết kế xong xuôi mọi thứ, cuối cùng cũng tới lúc bắt tay vào chế tạo.\n\nTôi vác vật liệu và dụng cụ cần thiết lên vai rồi hướng về phía lò phản xạ trên ngọn đồi sau nhà."
+  },
+  {
+    "block_id": 18,
+    "vi_start_line": 169,
+    "vi_end_line": 177,
+    "jp_text": "火蜥蜴部隊、初出動だ。\n\n今こそ訓練の成果を見せる時……！\n\n「モクタン、セキタン、ツバキ！　集合！」\n\n「ミー」\n\n「ミッ」",
+    "vi_text": "Đội kỳ giông lửa, xuất quân lần đầu.\n\nGiờ chính là lúc thể hiện thành quả huấn luyện bấy lâu...!\n\n\"Mokutan, Sekitan, Tsubaki! Tập hợp!\"\n\n\"Mee.\"\n\n\"Mík.\""
+  },
+  {
+    "block_id": 19,
+    "vi_start_line": 179,
+    "vi_end_line": 187,
+    "jp_text": "「ミミミ」\n\n声をかけると、反射炉の周りで松ぼっくりを転がして遊んでいた三匹がチョロチョロ足元に駆けてきて横一列に並んだ。\n\n「反射炉稼働。火炎放射用意」\n\n俺が厳かに言うと、火蜥蜴部隊はミーミー鳴きながら反射炉の中に入っていき、扇状に展開して炉口を見て「待て」の姿勢に入った。\n\nよーしよし。良い子たちだ。後で好物いっぱいやるからな。",
+    "vi_text": "\"Mimimi.\"\n\nNghe tôi gọi, ba nhóc tì đang mải lăn mấy quả thông chơi đùa quanh lò phản xạ liền lon ton chạy lại dưới chân tôi rồi xếp thành một hàng ngang.\n\n\"Vận hành lò phản xạ. Chuẩn bị phun lửa.\"\n\nTôi cất giọng dõng dạc ra lệnh, đội kỳ giông lửa vừa kêu \"mee mee\" vừa chui vào trong lò phản xạ, tản ra theo hình nan quạt rồi nhìn về phía cửa lò, vào tư thế \"chờ lệnh\".\n\nĐược lắm. Ngoan lắm. Lát nữa anh sẽ cho mấy đứa ăn no nê món khoái khẩu."
+  },
+  {
+    "block_id": 20,
+    "vi_start_line": 189,
+    "vi_end_line": 197,
+    "jp_text": "幾度もの訓練を経て、俺と火蜥蜴は息を合わせ火仕事ができるようになっている。\n\n火蜥蜴は火力をコントロールできるため、純物理的な溶鉱炉ではあり得ない速度で坩堝の中の金属は融けていった。\n\n部品に応じて金属の混合比を変えては溶かし、型に流し込み、冷やしていく。\n\n丸一日かかると思われた反射炉での作業は、ものの一時間で終わってしまった。\n\n火蜥蜴ってスゲー！",
+    "vi_text": "Trải qua nhiều lần huấn luyện, tôi và đám kỳ giông đã phối hợp ăn ý để cùng làm việc với lửa.\n\nNhờ kỳ giông có thể kiểm soát được hỏa lực, kim loại trong nồi nung tan chảy với tốc độ không tưởng so với một lò luyện kim vật lý thuần túy.\n\nTùy theo từng linh kiện, tôi thay đổi tỷ lệ pha trộn kim loại, nung chảy, rót vào khuôn rồi làm nguội.\n\nCông việc ở lò phản xạ vốn ngỡ phải mất trọn một ngày, rốt cuộc chỉ vỏn vẹn một tiếng là xong xuôi.\n\nĐám kỳ giông đỉnh vãi!"
+  },
+  {
+    "block_id": 21,
+    "vi_start_line": 199,
+    "vi_end_line": 207,
+    "jp_text": "でもコイツらを調教した俺もスゲー。\n\n全員優勝という事でよろしいかな？\n\n流石に一発大成功とはいかず、幾つかの部品の強度測定で失格水準を出してしまったので作り直したが、それでも諸々全部で四時間もかからなかった。\n\n火蜥蜴様々だ。やっぱり魔法生物工房は最高だな！\n\n金属部品さえできればしめたもの。これまで培ってきた技術をフル活用し、俺は丁寧に五本の銃杖ガン・ワンドを作り上げた。",
+    "vi_text": "Cơ mà kẻ huấn luyện được bọn chúng là tôi đây cũng đỉnh không kém.\n\nCoi như cả đội cùng ẵm cúp vô địch được chưa nhỉ?\n\nTất nhiên không thể một phát ăn ngay, vài linh kiện khi đo độ bền không đạt chuẩn nên tôi phải làm lại, nhưng tính hết thảy cũng chẳng mất tới bốn tiếng.\n\nĐúng là nhờ cả vào đám kỳ giông. Xưởng chế tác cùng sinh vật ma pháp quả nhiên là số một!\n\nChỉ cần có linh kiện kim loại là coi như xong chuyện. Vận dụng tối đa toàn bộ kỹ thuật tích lũy từ trước tới nay, tôi tỉ mỉ hoàn thiện năm cây súng trượng Gun-wand."
+  },
+  {
+    "block_id": 22,
+    "vi_start_line": 209,
+    "vi_end_line": 217,
+    "jp_text": "形状は変形機構付き仕込み杖。\n\nコアには三層構造魔石を使用。\n\n逆流防止機構は最新タイプ。\n\n封印弾は五つのコアを作った余りの欠片を上手く使い、１５発作る事ができた。狩人一人当たり三発行き渡る計算になる。\n\n銘は和風草書体で「巨神きょじん殺し」。",
+    "vi_text": "Hình dáng là gậy có cơ chế biến hình.\n\nLõi sử dụng ma thạch kết cấu ba tầng.\n\nCơ chế chống chảy ngược thuộc loại mới nhất.\n\nVề đạn phong ấn, nhờ tận dụng khéo léo những mảnh vụn dư ra sau khi làm năm chiếc lõi, tôi đã chế tạo được 15 viên. Tính ra mỗi thợ săn sẽ được chia ba viên.\n\nTên khắc trên trượng dùng lối chữ thảo kiểu Nhật: \"Kẻ Diệt Cự Thần\"."
+  },
+  {
+    "block_id": 23,
+    "vi_start_line": 219,
+    "vi_end_line": 227,
+    "jp_text": "五本それぞれに壱番～伍番の番号を振るのも忘れない。\n\nダイダラボッチは巨神ではなく巨人と呼ばれているが、神の方がカッコイイので神にした。こういうのは言ったモン勝ちだ。巨人殺しの杖より巨神殺しの杖の方が断然聞こえがよろしい。\n\nそれから、俺は助手を務めてくれた火力助手たちに敬意を示し、火蜥蜴のロゴマークを柄の内側にコッソリ小さく入れた。\n\nやっぱりこういうのが無いとね。\n\n作者名が刻まれず、そのクオリティによってのみ目の肥えた人にだけ製作者が分かる作品もシブくてシビレるが、ロゴを隠して入れるのも楽しくて良い。",
+    "vi_text": "Tôi cũng không quên đánh số từ Một đến Năm cho từng cây.\n\nDaidarabotchi vốn được gọi là người khổng lồ chứ không phải cự thần, nhưng gắn chữ \"Thần\" vào thì ngầu hơn nên tôi chọn \"Thần\". Mấy chuyện này cứ tự phong là được. Dù sao thì trượng \"Kẻ Diệt Cự Thần\" nghe cũng kêu hơn hẳn trượng \"Kẻ Diệt Người Khổng Lồ\".\n\nSau đó, để bày tỏ lòng kính trọng tới những trợ thủ hỏa lực đã giúp sức cho mình, tôi lén khắc thêm một logo hình kỳ giông lửa nho nhỏ vào bên trong báng trượng.\n\nLàm đồ thì sao mà thiếu mấy thứ này được chứ.\n\nMột tác phẩm không khắc tên tác giả, chỉ nhờ chất lượng đỉnh cao mà những người sành sỏi mới nhận ra bàn tay của người chế tác thì cũng ngầu đét và chất chơi đấy, nhưng giấu một chiếc logo nho nhỏ vào bên trong cũng thú vị không kém."
+  },
+  {
+    "block_id": 24,
+    "vi_start_line": 229,
+    "vi_end_line": 237,
+    "jp_text": "完成した五本の銃杖ガン・ワンド「巨神きょじん殺し」と封印弾を、俺はオマケで作ったガンケースに丁重に収めた。\n\n今まで、俺の天才的作品の数々は東京の中でだけ有名だった。\n\n今こそ日本全国に羽ばたく時。\n\nさあ行ってこい、我が杖たちよ。\n\nダイダラボッチを討伐し、名を轟かせるがいい！",
+    "vi_text": "Tôi cẩn thận xếp năm cây súng trượng Gun-wand \"Kẻ Diệt Cự Thần\" đã hoàn thiện cùng số đạn phong ấn vào chiếc hộp đựng súng được tôi làm khuyến mãi thêm.\n\nTừ trước tới nay, vô số tác phẩm thiên tài của tôi chỉ mới nổi tiếng trong phạm vi Tokyo.\n\nGiờ chính là lúc sải cánh bay ra toàn cõi Nhật Bản.\n\nNào, lên đường đi thôi, những cây trượng của ta!\n\nHãy tiêu diệt Daidarabotchi và vang danh thiên hạ đi!"
+  }
+]

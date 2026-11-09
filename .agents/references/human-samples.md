@@ -465,6 +465,28 @@
   - **Xưng hô tự nhiên, giàu cảm xúc đời thường:** Khi Kenji trò chuyện với đám thú nuôi / kỳ giông con, sử dụng đại từ xưng hô đời thường ấm áp `Anh đây - mấy đứa` và `anh - mấy đứa` (bài trừ lối xưng hô cổ trang, trịch thượng như `Ta - các ngươi / các nhóc`).
   - **Gọt giũa câu văn mộc mạc, xóa sạch tính từ bôi vẽ:** Triệt tiêu hoàn toàn thói quen thêm thắt từ ngữ tô vẽ (*"từng chân tơ kẽ tóc"*, *"ngàn cân treo sợi tóc"*, *"nói toạc móng heo"*, *"gì cho cam"*), giữ trọn vẹn câu từ giản dị, chân thực và đậm chất hài hước của nguyên tác.
 
+---
+
+## 18. Khẩu Ngữ Đời Thường Gãy Gọn, Tinh Giản Cấu Trúc Kỹ Thuật & Nghệ Thuật Đặt Tên (Chương 39)
+
+*Phân cảnh Kenji đánh giá tập tính ngáng đường của Daidarabotchi, sáng tạo cấu trúc đạn phong ấn tối ưu bảo trì và đặt tên cho bộ súng trượng "Diệt Cự Thần".*
+
+- **Bản gốc (JP):**
+  > 日本列島のド真ん中の陸路が全て完全に通行禁止になっているのは、これから交易・交流を始める上で著しい害になる。端的に言ってクソ邪魔。
+  > ...どれだけ強度を高く作っても、何度も何度も炸薬で撃ち出し獲物に叩き込み続けていれば１００％歪み、壊れる。だから壊れる時に曲がったり歪んだりするのではなく、バラバラになるような構造にした。
+  > ...ダイダラボッチは巨神ではなく巨人と呼ばれているが、神の方がカッコイイので神にした。こういうのは言ったモン勝ちだ。巨人殺しの杖より巨神殺しの杖の方が断然聞こえがよろしい。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Việc toàn bộ đường bộ ngay giữa lòng quần đảo Nhật Bản bị phong tỏa hoàn toàn sẽ gây cản trở nghiêm trọng cho việc bắt đầu giao thương và qua lại sau này. Nói trắng ra là cực kỳ vướng víu.
+  > ...Dù có làm bền đến đâu, một khi cứ liên tục bị thuốc súng bắn ra ngoài rồi găm vào con mồi thì 100% sẽ bị méo mó và hư hỏng. Vì vậy, tôi thiết kế cấu trúc sao cho khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh.
+  > ...Daidarabotchi vốn được gọi là người khổng lồ chứ không phải cự thần, nhưng gắn chữ "Thần" vào thì ngầu hơn nên tôi chọn "Thần". Mấy chuyện này cứ tự phong là được. Dù sao thì trượng "Diệt Cự Thần" nghe cũng kêu hơn hẳn trượng "Diệt Người Khổng Lồ".
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khẩu ngữ đanh gọn, không lạm dụng từ lóng mạng quá đà:** `クソ邪魔` được dịch mộc mạc và chuẩn xác tính chất cản trở giao thông là *"cực kỳ vướng víu"*, tránh lối dịch bỗ bã hoặc lạm dụng từ lóng mạng chợ búa (*"vướng mắt vãi chưởng"*).
+  - **Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng như *"tính thuận tiện khi bảo trì"*, *"thay đổi quy cách"*, người dịch dùng cách diễn đạt ngắn gọn: *"khả năng bảo trì"*, *"thay đổi đôi chút thông số"*; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
+  - **Nghệ thuật đặt tên vũ khí súc tích, thuần Việt:** `巨神殺し` được tinh giản thành *"Diệt Cự Thần"* (và so sánh với *"Diệt Người Khổng Lồ"*), loại bỏ chữ "Kẻ" dư thừa để tên trượng đanh thép, vang dội như tên một thần khí đích thực.
+
+
 
 
 

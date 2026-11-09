@@ -1,0 +1,127 @@
+{
+  "agent": "novel-editor",
+  "chapter": 39,
+  "summary": "Bản dịch cơ bản truyền tải tốt mạch truyện và các thuật ngữ chế tác súng trượng, tuy nhiên vẫn còn một số chỗ bị bôi vẽ kéo dài câu, dùng từ mang phong vị kiếm hiệp / cổ trang và tự ý chèn thành ngữ sai lệch so với bản gốc.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 29,
+      "current_text": "Từ trước tới nay, thù lao làm trượng của tôi đều được trả bằng hiện vật như lương thực, vật tư y tế, quần áo, nhiên liệu, dụng cụ hay tài liệu mỹ thuật. Những lúc không có món đồ nào đặc biệt muốn nhận, tôi sẽ lấy phiếu tiền mặt có chữ ký của phù thủy hoặc pháp sư, trên đó ghi rõ những cam kết như \"bảo chứng giá trị tương đương lương thực đủ dùng trong ... ngày\".",
+      "proposed_text": "Từ trước tới nay, thù lao làm trượng của tôi đều được trả bằng hiện vật như lương thực, vật tư y tế, quần áo, nhiên liệu, dụng cụ hay tài liệu mỹ thuật. Những lúc không có món nào đặc biệt muốn nhận, tôi sẽ lấy phiếu tiền do đích thân phù thủy hoặc pháp sư ký nhận, ghi dòng chữ \"Bảo đảm giá trị tương đương lương thực đủ dùng trong ... ngày\".",
+      "reason": "Bản dịch chèn thêm các cụm từ bôi vẽ như 'trên đó ghi rõ những cam kết như' làm câu văn dài dòng hơn nguyên tác JP.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 39,
+      "current_text": "Hiệp hội Thợ săn Tohoku cũng muốn nhân đà này mà tiến tới... nhưng xem chừng họ đang vấp phải một hòn đá tảng ngáng đường.",
+      "proposed_text": "Hiệp hội Thợ săn Tohoku cũng muốn nhân đà này tiến tới... nhưng xem chừng đang vấp phải một rào cản lớn.",
+      "reason": "Cụm '大きな壁' (bức tường lớn / rào cản lớn) bị tự ý biến tấu thành thành ngữ 'hòn đá tảng ngáng đường' làm kéo dài câu chữ.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 51,
+      "current_text": "Daidarabotchi là một người khổng lồ to xác đến kinh ngạc. Một con thú đi bằng hai chân thuộc phân lớp dài tới 100 mét, khoác trên mình lớp nham thạch cứng chắc như áo giáp.",
+      "proposed_text": "Daidarabotchi là một người khổng lồ to xác kinh khủng. Một con thú đi bằng hai chân dài cỡ 100 mét, khoác trên mình lớp đá tảng cứng chắc như áo giáp.",
+      "reason": "Dịch máy cấu trúc 'thuộc phân lớp' (translationese) và dịch sai '頑丈な岩石' (đá tảng cứng chắc) thành 'lớp nham thạch'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 61,
+      "current_text": "Nếu cỡ sói hay cừu thì nó còn cho qua, nhưng cứ hễ có kích thước cỡ con người, cỡ gấu hoặc sở hữu lượng ma lực cao là nó sẽ lập tức nhạy bén phát hiện ra, rồi ném những thân cây lớn, những tảng đá khổng lồ hoặc phóng ra thứ gì đó như khí độc ma pháp để đoạt mạng.",
+      "proposed_text": "Cỡ sói hay cừu thì nó còn cho qua, nhưng nếu cỡ con người, cỡ gấu hoặc sở hữu lượng ma lực cao là nó sẽ nhạy bén phát hiện ra ngay, rồi ném những thân cây lớn, tảng đá khổng lồ hoặc phóng ra thứ gì đó như khí độc ma pháp để đoạt mạng.",
+      "reason": "Sử dụng từ cấm 'hễ' (Bảng 2 anti-ai-guide.md) và diễn đạt rườm rà lặp từ so với câu gốc JP.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 5,
+      "line_approx": 69,
+      "current_text": "Việc toàn bộ đường bộ ngay giữa lòng quần đảo Nhật Bản bị phong tỏa hoàn toàn sẽ gây cản trở nghiêm trọng cho việc bắt đầu giao thương và qua lại sau này. Nói trắng ra là vướng mắt vãi chưởng.",
+      "proposed_text": "Việc toàn bộ đường bộ ngay giữa lòng quần đảo Nhật Bản bị phong tỏa hoàn toàn sẽ gây cản trở nghiêm trọng cho việc giao thương và qua lại sau này. Nói trắng ra là ngáng đường vãi chưởng.",
+      "reason": "Cụm 'クソ邪魔' chỉ việc cản trở đường sá, dịch thành 'vướng mắt' làm sai lệch sắc thái ngáng đường giao thông.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 75,
+      "current_text": "Thế nhưng, nó từng có tiền án quét sạch toàn bộ loài người, phù thủy và pháp sư trong địa bàn của mình.",
+      "proposed_text": "Thế nhưng, nó từng có tiền án giết sạch toàn bộ con người, phù thủy và pháp sư trong địa bàn của mình.",
+      "reason": "Từ '殺し尽くした' bị dịch nói giảm thành 'quét sạch', làm giảm nhẹ mức độ tàn bạo của con quái vật so với nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 97,
+      "current_text": "Hai khối ma thạch được đóng gói cẩn mật gửi tới gồm có \"Sát Sinh Thạch\" màu xám dày dặn nặng trịch, và \"Tinh Thiên Thạch\" mang sắc đen như bầu trời đêm điểm xuyết những tinh thể lấp lánh như tinh tú.",
+      "proposed_text": "Hai khối ma thạch được bọc cẩn thận gửi tới gồm \"Sát Sinh Thạch\" màu xám dày dặn nặng trịch, và \"Tinh Thiên Thạch\" mang sắc đen như bầu trời đêm điểm những đốm khoáng vật tựa vì sao.",
+      "reason": "Tự ý bôi vẽ thêm 'điểm xuyết những tinh thể lấp lánh như tinh tú' khi bản gốc chỉ có '星のような内包物を持つ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 103,
+      "current_text": "Cả hai đều là trang bị phục vụ cho chiến dịch thảo phạt Daidarabotchi.",
+      "proposed_text": "Cả hai đều là trang bị phục vụ cho chiến dịch tiêu diệt Daidarabotchi.",
+      "reason": "Dùng từ Hán-Việt kiếm hiệp 'thảo phạt' gây lạc quẻ trong Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 9,
+      "line_approx": 137,
+      "current_text": "Thử nghiệm đủ kiểu thì thấy hình dáng tựa như một cây ba toong là ổn nhất. Thiết kế theo cơ chế kiếm giấu trong gậy, lấy báng súng làm cán trượng ở chế độ trượng thông thường, đồng thời có thể biến hình bung các chi tiết của trượng ra để mở kính ngắm và tay cầm súng lục khi chuyển sang chế độ súng.",
+      "proposed_text": "Thử nghiệm đủ kiểu thì thấy hình dáng tựa như cây ba toong là ổn nhất. Thiết kế theo cơ chế gậy ngụy trang, lấy báng súng làm cán trượng ở chế độ trượng thông thường, đồng thời có thể triển khai cơ chế của trượng để mở kính ngắm và báng tay cầm súng lục khi chuyển sang chế độ súng.",
+      "reason": "Bản dịch diễn đạt dài dòng, bôi chữ ở đoạn bung mở cơ chế so với câu văn gãy gọn của tác giả.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 157,
+      "current_text": "Bởi lẽ một khi đã bị cong vênh hay móp méo thì việc sửa chữa sẽ cực kỳ khó khăn, nên đây là phương án tối ưu nhất.",
+      "proposed_text": "Một khi đã bị cong vênh hay móp méo thì sửa chữa sẽ cực kỳ khó khăn, nên đây là phương án tối ưu nhất.",
+      "reason": "Lạm dụng liên từ nối sáo rỗng 'Bởi lẽ một khi đã bị...' làm câu văn mất vẻ dứt khoát tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 11,
+      "line_approx": 163,
+      "current_text": "Chắc không phải tôi lo bò trắng răng đâu nhỉ. Tôi muốn tin rằng mình đã thấu hiểu đúng tâm ý của khách hàng.",
+      "proposed_text": "Chắc không phải tôi lắm chuyện làm thừa đâu nhỉ. Tôi muốn tin rằng mình đã nắm đúng tâm ý khách hàng.",
+      "reason": "Tự ý chèn thành ngữ 'lo bò trắng răng' sai lệch hoàn toàn nghĩa gốc của '余計な気を利かせた' (làm chuyện chu đáo thừa thãi/lắm chuyện).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 12,
+      "line_approx": 209,
+      "current_text": "Hình dáng là gậy có cơ chế biến hình.",
+      "proposed_text": "Hình dáng là gậy ngụy trang có cơ chế biến hình.",
+      "reason": "Dịch sót ý cốt lõi '仕込み杖' (gậy ngụy trang / giấu vũ khí bên trong) trong nguyên tác JP.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 227,
+      "current_text": "Một tác phẩm không khắc tên tác giả, chỉ nhờ chất lượng đỉnh cao mà những người sành sỏi mới nhận ra bàn tay của người chế tác thì cũng ngầu đét và chất chơi đấy, nhưng giấu một chiếc logo nho nhỏ vào bên trong cũng thú vị không kém.",
+      "proposed_text": "Một tác phẩm không khắc tên, chỉ nhờ chất lượng đỉnh cao mà người sành sỏi mới nhận ra tay nghề người chế tác tuy cũng rất phong trần và cuốn hút, nhưng giấu một chiếc logo bên trong thế này cũng thú vị chẳng kém.",
+      "reason": "Chèn tiếng lóng mạng 'ngầu đét và chất chơi' làm sai lệch vẻ đẹp thâm trầm, mộc mạc của 'シブい' trong chế tác thủ công.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 14,
+      "line_approx": 235,
+      "current_text": "Nào, lên đường đi thôi, những cây trượng của ta!",
+      "proposed_text": "Nào, lên đường đi thôi, những cây trượng của tôi!",
+      "reason": "Sử dụng đại từ cổ trang 'của ta' làm sai lệch phong cách nhân vật Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 15,
+      "line_approx": 237,
+      "current_text": "Hãy tiêu diệt Daidarabotchi và vang danh thiên hạ đi!",
+      "proposed_text": "Hãy tiêu diệt Daidarabotchi và làm rạng danh tên tuổi đi!",
+      "reason": "Lạm dụng thành ngữ mang phong vị kiếm hiệp 'vang danh thiên hạ' so với câu gốc JP.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    }
+  ]
+}

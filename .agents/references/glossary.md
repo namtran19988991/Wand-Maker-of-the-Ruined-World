@@ -276,3 +276,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 火守乃杖 (Himori no Tsue) | Hỏa Thủ Nãi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenji làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
 | 漫画喫茶 (Manga Kissa) | Quán cà phê manga | Văn hóa Nhật Bản / Đời sống | Mô hình dịch vụ giải trí phòng riêng phổ biến tại Nhật Bản, cung cấp truyện tranh, internet và đồ uống; nơi Tế Thạch Phù Thủy cắm chốt suốt ngày đêm. |
 | 警備隊 (Keibitai) | Đội cảnh vệ | Lực lượng trật tự / Vũ trang | Lực lượng tuần tra, giữ gìn an ninh trật tự và hỗ trợ diệt trừ ma vật tại các quận nội đô Tokyo thời kỳ hậu thảm họa. |
+| 銃杖 (ガン・ワンド) | Súng trượng | Khí cụ / Vũ khí ma pháp | Vũ khí kết hợp giữa trượng phép và súng săn, cơ chế biến hình gậy ngụy trang; vừa làm trượng vừa làm súng bắn đạn phong ấn. |
+| 封印弾 | Đạn phong ấn | Khí cụ / Đạn dược | Loại đạn tích hợp cơ chế thu nhỏ và tối ưu hóa từ bẫy ma thú; bắn tỉa từ xa làm chậm thời gian và kiềm tỏa ma vật. |
+| 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenji chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
+| 殺生石 (Sesshouseki) | Sát Sinh Thạch | Ma thạch | Khối ma thạch màu xám dày dặn nặng trịch từ vùng Tohoku dùng làm vật liệu chế bẫy ma thú và đạn phong ấn. |
+| 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
+| ダイダラボッチ (Daidarabotchi) | Daidarabotchi | Ma vật / Hạng Giáp 1 | Ma vật khổng lồ dài 100m hai chân khoác giáp đá tảng, chiếm cứ vùng hồ Inawashiro chia đôi đảo Honshu; có trí khôn tự tạo giáp và dùng nhiều ma pháp tiếng gầm. |
+| 猪苗代湖 (Inawashiro-ko) | Hồ Inawashiro | Địa danh / Thủy văn | Hồ nước lớn tại tỉnh Fukushima, trung tâm lãnh địa của Daidarabotchi. |

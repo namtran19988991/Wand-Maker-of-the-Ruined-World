@@ -46,6 +46,8 @@
 | Chèn từ lóng sến súa / thành ngữ bôi vẽ: *lỗ sặc gạch, trầy vi tróc vẩy* | Khẩu ngữ đời thường, chuẩn mực: *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
 | Sáo ngữ cải lương / thành ngữ phóng đại: *đằng sau bức màn nhung, bôi tro trát trấu vào mặt, ngổn ngang trăm mối* | Khẩu ngữ gãy gọn, đúng dung lượng gốc: *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
 | Cường điệu hóa sự bận rộn / phóng đại cảm xúc: *bận tối mắt tối mũi, ngầu bá cháy, ấm lòng ghê* | Khẩu ngữ đời thường, gãy gọn: *bận sấp mặt, ngầu vãi, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng khẩu ngữ thanh niên hiện đại mộc mạc, tự nhiên. |
+| Dịch máy "class" thành thuật ngữ kỹ thuật: *thuộc phân lớp...* | Khẩu ngữ ước lượng tự nhiên: *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
+| Văn phong kể chuyện lê thê / sến súa: *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | Ngắn gọn, gãy gọn: *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
 
 ---
 
@@ -78,6 +80,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* |
 | *táng tận lương tâm* | *quá tàn nhẫn* |
 | *xưng hô cổ trang với pet/con nhỏ: Ta - các ngươi, cõi đời/thế gian* | *Anh đây - mấy đứa/mấy nhóc, thế giới* |
+| *toàn cõi, vang danh thiên hạ, xưng "ngài" cho kính xưng 氏* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* |
 
 ---
 

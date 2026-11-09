@@ -23,7 +23,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 ---
 
-## 2. 4 Trụ Cột Văn Phong Bất Biến
+## 2. Các Trụ Cột Văn Phong Bất Biến & Ranh Giới Chuyển Ngữ
 
 1. **Tuyệt đối cấm Translationese & Cấu trúc sáo rỗng:**
    - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*...cho mà xem, ...chết đi được, toan làm*), ngắt dấu phẩy vụn vặt làm khựng mạch đọc (*tra cứu chi tiết tại Bảng 1 của anti-ai-guide.md*).
@@ -35,16 +35,17 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng.
    - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
    - Không lạm dụng thành ngữ, tục ngữ để thay thế câu trần thuật mộc mạc của tác giả.
-5. **Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể:** chỉ thay đổi cách diễn đạt khi thực sự cần thiết để câu văn mượt mà, tự nhiên hơn trong tiếng Việt.
-6. **Ưu tiên cách diễn đạt ngắn gọn, súc tích:** 
+5. **Ranh giới biến tấu & Tính ngắn gọn, súc tích (Brevity & Fidelity First):**
+   - **Bảo toàn chuẩn ngữ nghĩa:** Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể. Đặt tính ngắn gọn, cô đọng và chuẩn ngữ nghĩa lên hàng đầu.
+   - **Phạm vi biến tấu cho phép:** Chỉ thay đổi cách diễn đạt (cấu trúc ngữ pháp, ngắt câu, lựa chọn từ ngữ tự nhiên của người dịch) khi cách diễn đạt trong bản gốc không phù hợp hoặc gây đơ cứng trong ngữ cảnh tiếng Việt. Mọi biến tấu tuyệt đối không được làm sai lệch nội dung, không làm khác biệt quá lớn với bản gốc và không được diễn đạt dài dòng hơn câu gốc.
 
 ---
 
 ## 3. Cơ Chế Kích Hoạt Tư Duy & Chốt Chặn Kiểm Định
 
 1. **Kích hoạt tư duy tiền dịch thuật (Pre-flight Priming trong `<thought>`):**
-   - Trước khi dịch, AI bắt buộc chỉ ra 3-5 bẫy dịch máy tiềm ẩn trong chương (đối chiếu Bảng 1 & 2 của `anti-ai-guide.md`).
-   - Tham khảo 1-2 đoạn trích từ `human-samples.md` làm mỏ neo nhịp điệu để học cách xử lý câu văn gãy gọn.
+   - Trước khi dịch, AI bắt buộc chỉ ra danh sách bẫy dịch máy tiềm ẩn trong chương (đối chiếu Bảng 1 & 2 của `anti-ai-guide.md`).
+   - Tham khảo các đoạn trích từ `human-samples.md` làm mỏ neo nhịp điệu để học cách xử lý câu văn gãy gọn.
    - **Tôn chỉ tham chiếu:** Việc tham khảo `human-samples.md` và `anti-ai-guide.md` **chỉ nhằm mục đích tinh gọn câu chữ sao cho khớp với bản gốc nhất**, tuyệt đối không dùng để tô vẽ thêm.
 2. **Bộ lọc quét âm tính cơ học (Negative Linter Pass):**
    - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch toàn bộ từ cấm tại Bảng 1 & 2 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.

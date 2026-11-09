@@ -73,12 +73,15 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 安全音 | Âm an toàn | Ngữ âm học ma pháp | Âm xát ngắn chèn đầu câu khi nói ma pháp ngữ để ngăn kích hoạt nổ ma pháp ngoài ý muốn. |
 | 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật ma pháp | Kỹ thuật tái cấu trúc câu chú ma pháp né âm không thể phát âm, giúp người thường dùng được phép. |
 | 豊穣魔法迂回詠唱 | Niệm chú đường vòng ma pháp phì nhiêu | Kỹ thuật / Nông nghiệp | Bản cải tiến câu chú phì nhiêu giúp người thường niệm được mà không bị nổ vòm họng. |
-| 射撃魔法基幹呪文『撃てア゛―』 | Thần chú then chốt của ma pháp xạ kích "Bắn đi, A-a-a" | Thần chú sơ cấp | Câu chú xạ kích tốn ít ma lực nhất, nhưng người thường niệm một lần là ngất xỉu vì cạn kiệt ma lực. |
-| 凍る投げ槍ドゥ・ヴァアラー | Thương băng Du Vaara | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
-| 焔よジン・ガ | "Hỡi ngọn lửa, Jin Ga" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
+| 射撃魔法基幹呪文『撃てア゛―』 | Thần chú then chốt của ma pháp xạ kích "Bắn đi (A-a-a)" | Thần chú sơ cấp | Câu chú xạ kích tốn ít ma lực nhất, nhưng người thường niệm một lần là ngất xỉu vì cạn kiệt ma lực. |
+| 凍る投げ槍ドゥ・ヴァアラー | Thương băng (Du Vaara) | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
+| 焔よジン・ガ | "Hỡi ngọn lửa (Jin Ga)" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
 | 目玉クンヌム | Mục ngọc Kunnum (Kunnum) | Khái niệm ma pháp ngữ | Từ then chốt trong hệ ma pháp triệu hồi sử ma của Mục Ngọc Phù Thủy. |
 | 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
-| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra Mamugi ×××・×××, sắc trắng tinh khôi Vaara bao trùm khắp thế giới Putorae Keyaabu-to, một mùa lại tăng thêm Mata Gittagaida | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
+| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra (Mamugi ×××・×××), sắc trắng tinh khôi (Vaara) bao trùm khắp thế giới (Putorae Keyaabu-to), một mùa lại tăng thêm (Mata Gittagaida) | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
+| 狩りには×××キキ三つレトェあれば良いウェス・ァィヤ | Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya) | Thần chú khởi tạo cung tên ma pháp | Thần chú bước 1 của Murakumo tạo cung tên hoàng kim. |
+| 忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ | Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu) | Thần chú ẩn thân & quỹ đạo tên | Thần chú bước 2 của Murakumo che giấu sự hiện diện và dẫn đường tên từ tầng đối lưu. |
+| 狩るか×××・狩られるかポラ・×××× | Đi săn (×××) hay bị săn (Pora ××××) | Thần chú cường hóa sát thương cực hạn | Thần chú bước 3 tăng uy lực kinh thiên động địa nhưng nếu trượt sẽ phản phệ giết chết người dùng. |
 | ヴァアラー系統 | Hệ Vaara | Hệ ma pháp | Hệ ma pháp băng Lam Phù Thủy sử dụng. |
 | デーニッ系統 | Hệ Daenikh | Hệ ma pháp | Hệ ma pháp máu và cường hóa thể chất Hấp Huyết Pháp Sư sử dụng. |
 | 豊穣の魔法 | Ma pháp phì nhiêu | Ma pháp / Nông nghiệp | Ma pháp của Hoa Phù Thủy, kích thích cây trồng phát triển thần tốc, tăng gấp đôi sản lượng. |

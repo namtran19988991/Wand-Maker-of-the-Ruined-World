@@ -82,3 +82,23 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
   - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
   - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
 - Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*). Tuyệt đối không tự ý chèn từ láy vào các câu trần thuật thông thường của tác giả.
+
+---
+
+## 7. Quy Chuẩn Trình Bày Câu Niệm Chú Ma Pháp (Chant Nuances & Spell Formatting)
+
+Trong thế giới của tác phẩm, các câu thần chú ma pháp thường được tác giả kết hợp đan xen giữa từ ngữ tiếng Nhật thông thường (nghĩa câu chú) và ma pháp ngữ cổ đại (Katakana / Romaji / ký tự `×`, `×o×` tượng trưng cho những âm thanh vòm họng người thường không thể phát âm):
+
+- **Nguyên tắc phân định trong câu niệm chú:**
+  - **Phần phát âm thông thường (Nghĩa tiếng Việt):** Dịch nghĩa trọn vẹn và đặt ở **bên ngoài** dấu ngoặc đơn.
+  - **Phần phát âm không thông thường (Ma pháp ngữ cổ / Ký tự `×`):** Bắt buộc đặt **bên trong** dấu ngoặc đơn `(...)`.
+- **Ví dụ chuẩn mực:**
+  - `Đi săn (×××) hay bị săn (Pora ××××).`
+  - `"Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya). Vũ khí (Garuga), quyết tâm (×o×), và lời tiễn đưa của người vợ (Roro Raa)."`
+  - `"Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu)."`
+  - `"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!"`
+  - `"Đóng băng đi (Vaara)!"`
+  - `"Hỡi ngọn lửa (Jin Ga)."`
+  - `"Thương băng (Du Vaara)."`
+  - `"Ánh trăng tà (××)・làn gió mát (×× Fifi)・tất cả hãy hóa thành băng tuyết (Ii Vaara)."`
+  - `'Mùa kết tinh xoay vần (Grysta Hiazi). Hỡi người (Zei), thế giới phản chiếu (Optorae), trong đôi mắt ấy (Dadanida), thuộc về thế giới (O-o-optorae), của kẻ không phải (Kapaja), là con mồi bị ăn thịt (Hiti-hiti), nguyện ban ân huệ (Wewento)'!`

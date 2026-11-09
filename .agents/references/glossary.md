@@ -160,6 +160,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | フクロスズメ (Fukuro-suzume) | Chim sẻ túi | Ma thú / Sinh vật biến dị | Chim sẻ biến dị có túi mỡ kangaroo trước bụng, trung thành tuyệt đối với thủ lĩnh bầy, có khả năng chứa đồ cực lớn (kích thước tủ lạnh mini) và triệt tiêu trọng lượng đồ vật; gánh vác ngành vận tải tại Nông trại Ma thú Hokkaido. |
 | 鉄鋼羊 (Tekkou-hitsuji) | Cừu Thép | Ma thú / Sinh vật biến dị | Cừu biến dị nuôi tại Hokkaido; lớp lông cừu kháng lửa cực mạnh, cách nhiệt siêu việt và hóa cứng như thép khi gặp nhiệt độ cao, dùng dệt áo giáp chống đâm chống đạn tự nhiên. |
 | 砲台鳳仙花 (Houdai Housenka) | Pháo Đài Phượng Tiên Hoa | Ma thú / Thực vật biến dị | Ma vật thực vật cây một năm, cao bằng người trưởng thành; bắn hạt tiêu diệt động vật/ma vật đến gần để hạt nảy mầm trong xác thối; chuyên gia phòng thủ cứ điểm (diệt Hạng Bính 1, chặn Hạng Ất 3). |
+| 山熊 (Yamakuma) | Sơn Hùng | Ma thú / Đại Ma Thú | Đại Ma Thú khổng lồ dài khoảng 40m tại Hokkaido; trên bụng có hoa văn mặt trời, hai cổ tay mang vòng sáng thiêng liêng như vị thần hộ mệnh Kamuy phương Bắc; biểu tượng trên đồng 100 yên mới. |
 
 ---
 
@@ -226,7 +227,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 文京区役所 (Bunkyo Kuyakusho) | Tòa thị chính quận Bunkyo | Cơ quan hành chính / Địa danh | Trụ sở hành chính quận Bunkyo, nơi đặt căn cứ của Tiên Tri Pháp Sư và Ban Y tế. |
 | 品川区 (Shinagawa-ku) | Quận Shinagawa | Địa danh | Quận phía nam Tokyo, nơi bị ma vật tấn công ác liệt gây thương vong lớn trong đại dịch nấm. |
 | 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù Thủy Xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
-| 北海道魔獣農場 (Hokkaido Majuu Noujou) | Nông trang Ma thú Hokkaido | Tổ chức / Nông nghiệp ma thú | Nông trang chăn nuôi ma thú tại Hokkaido, gửi sứ giả và mẫu câu chú ma pháp tới Tokyo hỗ trợ nghiên cứu. |
+| 仙台東照宮 (Sendai Toushouguu) | Đền Sendai Toshogu | Địa danh / Công trình kiến trúc | Ngôi đền tại Sendai, nơi đặt trung khu hành chính của Hiệp hội Thợ săn Tohoku; hình ảnh trên đồng 10 yên mới. |
+| さっぽろテレビ塔 (Sapporo TV Tower) | Tháp truyền hình Sapporo | Công trình kiến trúc / Địa danh | Tháp truyền hình biểu tượng tại Sapporo, Hokkaido. |
+| 北海道魔獣農場 (Hokkaido Majuu Noujou) | Nông trại Ma thú Hokkaido | Tổ chức / Nông nghiệp ma thú | Nông trang chăn nuôi ma thú tại Hokkaido, gửi sứ giả và mẫu câu chú ma pháp tới Tokyo hỗ trợ nghiên cứu. |
 
 ---
 

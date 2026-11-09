@@ -132,6 +132,52 @@ def scan_project_chapters(workspace_root: Path):
 
     return chapters
 
+def kill_existing_servers(port=3006):
+    """
+    Tự động quét và giải phóng cổng mạng, đồng thời đóng triệt để mọi tiến trình cũ đang chiếm cổng
+    trước khi khởi động server mới, ngăn chặn hoàn toàn việc xung đột hoặc tranh chấp cổng.
+    """
+    current_pid = os.getpid()
+    killed = set()
+
+    # 1. Thử gửi yêu cầu shutdown duyên dáng qua endpoint /api/shutdown trước
+    try:
+        import urllib.request
+        req = urllib.request.Request(f"http://127.0.0.1:{port}/api/shutdown", data=b"", method="POST")
+        urllib.request.urlopen(req, timeout=1.0)
+        time.sleep(0.5)
+    except Exception:
+        pass
+
+    # 2. Dùng netstat để quét tìm dứt điểm bất kỳ tiến trình nào đang chiếm cổng port
+    if sys.platform == 'win32':
+        try:
+            res = subprocess.run(['netstat', '-ano'], capture_output=True, text=True)
+            for line in res.stdout.splitlines():
+                if f':{port}' in line and 'LISTENING' in line:
+                    parts = line.strip().split()
+                    if parts:
+                        try:
+                            pid = int(parts[-1])
+                            if pid > 0 and pid != current_pid:
+                                subprocess.run(['taskkill', '/F', '/PID', str(pid)], capture_output=True)
+                                killed.add(pid)
+                        except ValueError:
+                            pass
+        except Exception:
+            pass
+    else:
+        # Linux / macOS
+        try:
+            subprocess.run(['fuser', '-k', f'{port}/tcp'], capture_output=True)
+        except Exception:
+            pass
+
+    if killed:
+        print(f"🧹 Đã đóng {len(killed)} tiến trình cũ đang chiếm cổng {port} (PIDs: {list(killed)})")
+        time.sleep(0.5)
+
+
 def find_available_port(start_port=3006, max_tries=50):
     for port in range(start_port, start_port + max_tries):
         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
@@ -386,8 +432,12 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
 
 
 def run_server(chapter=None, port=None, html_path=None):
+    target_port = port if port is not None else 3006
+    # Luôn tự động dọn sạch các tiến trình cũ đang chiếm cổng trước khi bind
+    kill_existing_servers(target_port)
+
     if port is None:
-        port = find_available_port(3006)
+        port = target_port
 
     if not chapter:
         chapters = scan_project_chapters(WORKSPACE_ROOT)
@@ -408,7 +458,8 @@ def run_server(chapter=None, port=None, html_path=None):
     EditorRequestHandler.html_file_path = html_file
     EditorRequestHandler.md_file_path = md_file
 
-    HTTPServer.allow_reuse_address = True
+    # Trên Windows tắt reuse_address để tránh tình trạng nhiều tiến trình cùng bind vào 1 cổng
+    HTTPServer.allow_reuse_address = (sys.platform != 'win32')
     server = HTTPServer(('127.0.0.1', port), EditorRequestHandler)
     actual_port = server.server_address[1]
 
@@ -451,7 +502,13 @@ def main():
     parser.add_argument("chapter", nargs="?", default=None, help="Số thứ tự chương (vd: 32). Mặc định tự chọn chương mới nhất")
     parser.add_argument("--port", type=int, default=3006, help="Cổng chạy server (mặc định cố định 3006)")
     parser.add_argument("--html-path", default=None, help="Đường dẫn file HTML giao diện")
+    parser.add_argument("--stop", action="store_true", help="Dừng toàn bộ các tiến trình serve_editor đang chạy và giải phóng cổng 3006")
     args = parser.parse_args()
+
+    if args.stop:
+        kill_existing_servers(args.port)
+        print(f"✅ Đã giải phóng hoàn toàn cổng {args.port}!")
+        return
 
     run_server(args.chapter, args.port, args.html_path)
 

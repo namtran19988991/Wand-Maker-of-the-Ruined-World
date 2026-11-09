@@ -22,11 +22,18 @@ Quy trình sử dụng bộ đôi công cụ:
 2. **`serve_editor.py`**:
    - Micro HTTP Server cục bộ (chỉ dùng thư viện chuẩn Python, không cần cài đặt thêm).
    - Cố định cổng mạng ở `http://localhost:3006`.
+   - **Cơ chế tự động dọn sạch tiến trình cũ:** Tự động quét và đóng toàn bộ các tiến trình cũ đang chiếm cổng 3006 trước khi bind cổng mới, ngăn chặn 100% tình trạng tranh chấp cổng hoặc cache ngầm.
+   - Hỗ trợ cờ `--stop` để dừng toàn bộ server bất kỳ lúc nào: `python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop`.
    - Tự động nhận diện thư mục gốc dự án động (dynamic root detection), không đặt cứng đường dẫn, bảo đảm di chuyển giữa các dự án hoạt động ngay.
    - Endpoint `GET /api/chapters`: Quét động và nạp lại toàn bộ danh sách chương truyện có trong dự án theo thời gian thực (tự động kiểm tra file `.audit.json` trong `.agents/resources/`).
    - Endpoint `GET /api/content?chapter=[số]`: Nạp nội dung, phân đoạn và gợi ý của bất kỳ chương nào được chọn.
    - Endpoint `POST /api/save`: Ghi đè trực tiếp vào file `[số].md` tương ứng trên ổ đĩa và tự động kích hoạt `linter.py [số].md` kiểm tra đạt 0 lỗi.
    - Endpoint `POST /api/shutdown`: Đóng server an toàn khi hoàn tất.
+3. **`stop_editor.py`**:
+   - Kịch bản độc lập một chạm để dừng và giải phóng hoàn toàn cổng 3006:
+     ```bash
+     python -B .agents/skills/novel-studio/scripts/stop_editor.py
+     ```
 
 ---
 

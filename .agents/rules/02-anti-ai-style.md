@@ -16,10 +16,10 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 - **Bảo tồn văn phong mộc mạc của nguyên tác:**
   - Giữ đúng chất giọng khách quan, giản dị của tác giả. Tuyệt đối không cường điệu hóa nhân vật (như ép buộc nhân vật phải tếu táo, cà khịa hay chèn tiếng lóng mạng bừa bãi khi bản gốc không có).
-- **Ưu tiên ngôn ngữ đời thường, gần gũi với cuộc sống hiện đại:**
-  - Vì truyện mang tính chất đời thường, sử dụng từ ngữ tự nhiên, hiện đại trong giao tiếp hàng ngày; bài trừ từ ngữ sách vở khô cứng, từ văn học cũ hoặc các cách diễn đạt hoa mỹ sáo rỗng.
+- **Ưu tiên ngôn ngữ đời thường, gần gũi, tự nhiên với cuộc sống hiện đại:**
+  - Vì truyện mang tính chất đời thường, sử dụng từ ngữ tự nhiên, hiện đại trong giao tiếp hàng ngày; bài trừ từ ngữ sách vở khô cứng, từ văn học cũ hoặc các cách diễn đạt hoa mỹ sáo rỗng, nhưng vẫn cần đảm bảo khớp ý nghĩa với bản gốc nhất có thể.
 - **Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật:**
-  - Đặt mình vào bối cảnh, tâm trạng và mối quan hệ giữa các nhân vật để chọn giọng điệu vừa vặn, tránh lệch pha cảm xúc.
+  - Đặt mình vào bối cảnh, tâm trạng và mối quan hệ giữa các nhân vật để chọn giọng điệu vừa vặn, tránh làm sai lệch cảm xúc nhân vật.
 
 ---
 
@@ -35,6 +35,8 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng.
    - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
    - Không lạm dụng thành ngữ, tục ngữ để thay thế câu trần thuật mộc mạc của tác giả.
+5. **Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể:** chỉ thay đổi cách diễn đạt khi thực sự cần thiết để câu văn mượt mà, tự nhiên hơn trong tiếng Việt.
+6. **Ưu tiên cách diễn đạt ngắn gọn, súc tích:** 
 
 ---
 

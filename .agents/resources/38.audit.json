@@ -1,0 +1,160 @@
+{
+  "agent": "novel-editor",
+  "chapter": 38,
+  "summary": "Bản dịch chương 38 giữ đúng nhịp kể hài hước và mộc mạc của Kenji, tuy nhiên còn một số chỗ bị bôi vẽ cải lương quá đà (như đoạn tưởng niệm Hấp Huyết Pháp Sư), tự bịa thành ngữ, dùng từ Hán-Việt cổ trang hoặc cấu trúc Translationese đơ cứng. Các đề xuất tập trung tinh gọn câu chữ, trả lại sự mộc mạc tự nhiên và bảo tồn đúng giọng văn nguyên tác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Dù biết chuyện đó sẽ chẳng lặp lại lần hai, nhưng tôi vẫn không khỏi lo bò trắng răng rằng biết đâu rồng lại từ trên trời lao xuống bắt cóc mình thêm lần nữa. Tên đó vẻ ngoài rõ ngầu mà tính nết dở hơi thế, chẳng biết có cách nào trị được không nữa.",
+      "proposed_text": "Dù biết chuyện đó chẳng xảy ra lần nữa đâu, nhưng tôi vẫn không khỏi lo hão rồng lại từ trên trời lao xuống bắt cóc mình. Tên đó vẻ ngoài rõ ngầu mà tính nết như dở hơi, chẳng biết có cách nào trị được không nữa.",
+      "reason": "Bản dịch tự tiện chèn thành ngữ 'lo bò trắng răng' thay cho câu trần thuật mộc mạc của nguyên tác, diễn đạt vế sau lặp từ lê thê.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 9,
+      "current_text": "Vùi mình trong chăn ấm áp, vừa bất lịch sự xúc cơm trực tiếp từ âu ăn vụng vừa đọc cuốn tạp chí manga số mới nhất vô cùng quý giá, tôi chợt nghe thấy tiếng kêu \"Mee mee\" vọng lại từ phía cửa ra vào.",
+      "proposed_text": "Cuộn mình trong chăn ấm, vừa bất lịch sự xúc cơm ăn thẳng từ âu vừa đọc cuốn tạp chí manga số mới nhất quý giá, tôi chợt nghe thấy tiếng kêu \"Mee mee\" vọng lại từ phía cửa ra vào.",
+      "reason": "Tự ý bịa thêm hành vi 'ăn vụng' trong khi Kenji ở nhà một mình, đồng thời chèn thêm từ hoa mỹ 'vô cùng' làm dài dòng câu văn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 15,
+      "current_text": "Tôi cứ ngỡ nó lại giật mình vì thấy bóng mình phản chiếu trên cửa kính, nhưng tiếng chuông cửa vang lên đã phủ nhận suy đoán đó.",
+      "proposed_text": "Tôi cứ ngỡ nó lại giật mình vì thấy bóng mình phản chiếu trên cửa kính, nhưng nghe tiếng chuông cửa là biết ngay không phải.",
+      "reason": "Sử dụng cấu trúc văn mẫu sáo rỗng, Translationese ('đã phủ nhận suy đoán đó') thay cho câu khẩu ngữ gãy gọn của tác giả.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 23,
+      "current_text": "Tôi vừa bò ra khỏi chăn vừa cất tiếng gọi về phía cửa ra vào thì nhận được tiếng đáp lại đầy dõng dạc.",
+      "proposed_text": "Tôi vừa chui ra khỏi chăn vừa cất tiếng gọi ra cửa thì nghe thấy tiếng đáp lại đầy hăng hái.",
+      "reason": "Từ 'dõng dạc' bị dùng sai sắc thái khi mô tả tiếng kêu thú cưng ('mee'), làm biến tính ngữ khí mộc mạc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 27,
+      "current_text": "Tôi xỏ vội đôi dép lê bước ra cửa, đập vào mắt là cảnh tượng một con chồn tuyết với vẻ mặt bối rối khi bị Mokutan đứng bằng hai chân đe dọa, cùng với Hiyori đang ngồi xổm phía sau trong tư thế sẵn sàng che chắn cho con chồn bất cứ lúc nào.",
+      "proposed_text": "Xỏ vội đôi dép lê bước ra cửa, tôi thấy một con chồn tuyết mặt mày bối rối trước Mokutan đang đứng bằng hai chân đe dọa, cùng Hiyori ngồi xổm phía sau sẵn sàng che chắn cho nó bất cứ lúc nào.",
+      "reason": "Bản dịch bôi vẽ dài dòng ('đập vào mắt là cảnh tượng một con chồn tuyết với vẻ mặt...'), cần tinh gọn đúng dung lượng câu gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 53,
+      "current_text": "Giáo sư Ohinata run rẩy cái đuôi trong tay Hiyori.",
+      "proposed_text": "Nằm trong tay Hiyori, cái đuôi của Giáo sư Ohinata run lên bần bật.",
+      "reason": "Diễn đạt đơ cứng, vụng về ('run rẩy cái đuôi'). Cần chuyển thành câu văn hình tượng chuẩn tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 63,
+      "current_text": "Nghe đâu dù cứng lại nhưng độ dẻo dai vẫn được giữ nguyên. Đúng là loại vật liệu bá đạo đến mức quá đáng.",
+      "proposed_text": "Nghe đâu dù cứng lại nhưng độ dẻo dai vẫn được giữ nguyên. Đúng là thứ vật liệu bá đạo quá thể.",
+      "reason": "Diễn đạt rườm rà, thừa chữ ('bá đạo đến mức quá đáng') so với câu cảm thán cụt mộc mạc '最強素材過ぎる'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 65,
+      "current_text": "\"Các sản phẩm từ len cừu thép hiện nay đều do thợ đan len may thành quần áo, ưu tiên phân phối cho những yếu nhân không phải phù thủy hay pháp sư.",
+      "proposed_text": "\"Các sản phẩm từ len cừu thép hiện nay đều do thợ đan dệt thành trang phục, ưu tiên phân phối cho những yếu nhân không phải phù thủy hay pháp sư.",
+      "reason": "Dùng từ sai logic nghề nghiệp ('thợ đan len may thành quần áo'). Đan len thì phải dệt/đan thành trang phục.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 9,
+      "line_approx": 77,
+      "current_text": "Hiyori cuống quýt an ủi con chồn tuyết đang rũ rượi ria mép.",
+      "proposed_text": "Hiyori cuống quýt an ủi con chồn tuyết đang tiu nghỉu rũ cả ria mép.",
+      "reason": "Dùng từ láy 'rũ rượi' không đúng ngữ cảnh ria mép thú cưng cụp xuống khi buồn nản; nên dùng 'tiu nghỉu rũ cả ria mép'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 10,
+      "line_approx": 79,
+      "current_text": "Tôi suýt buột miệng bảo \"Đừng bận tâm\" nhưng kịp kìm lại ở cổ họng. Có vẻ chuyện này không phải thứ có thể giải quyết bằng một câu an ủi đơn giản.",
+      "proposed_text": "Tôi suýt buột miệng bảo \"Đừng bận tâm\" nhưng kịp kìm lại ở cổ họng. Có vẻ chuyện này chẳng thể xong chỉ bằng một câu an ủi suông.",
+      "reason": "Bôi vẽ câu chữ lê thê ('không phải thứ có thể giải quyết bằng một câu an ủi đơn giản') so với lời độc thoại ngắn gọn của Kenji.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 99,
+      "current_text": "Tôi bị khơi gợi tính tò mò nên rướn người về phía trước.",
+      "proposed_text": "Thấy hứng thú, tôi rướn người về phía trước.",
+      "reason": "Cấu trúc bị động cứng nhắc, dịch từng chữ (Translationese) làm giảm tính tự nhiên của câu văn trần thuật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 125,
+      "current_text": "Giáo sư Ohinata vỗ vỗ đôi chân trước nhỏ xíu đầy vui mừng, nhưng Hiyori lại cất giọng hoài nghi:",
+      "proposed_text": "Giáo sư Ohinata vỗ vỗ đôi chân trước nhỏ xíu đầy vui mừng, nhưng Hiyori lại dội một gáo nước lạnh với vẻ hoài nghi:",
+      "reason": "Bỏ sót hình ảnh ẩn dụ 'dội gáo nước lạnh' (水を差す) của nguyên tác, làm mất nét tương phản đối lập sinh động giữa hai nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 13,
+      "line_approx": 137,
+      "current_text": "Nghe nói đây là tòa nhà đặt trung khu hành chính của Hiệp hội Thợ săn Tohoku.",
+      "proposed_text": "Nghe nói đây là nơi đặt trung tâm hành chính của Hiệp hội Thợ săn Tohoku.",
+      "reason": "Dùng từ Hán-Việt cổ trang ('trung khu hành chính') trong bối cảnh tổ chức thời hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 14,
+      "line_approx": 141,
+      "current_text": "Bức họa tả thực Sơn Hùng - có vẻ do một họa sĩ tay nghề cao vẽ - được đính kèm làm tài liệu tham khảo, nhưng tỷ lệ thu phóng rõ ràng có vấn đề.",
+      "proposed_text": "Bức họa tả thực Sơn Hùng - có vẻ do một họa sĩ tay nghề cao vẽ - được đính kèm làm tài liệu tham khảo, nhưng tỷ lệ kích thước rõ ràng có vấn đề.",
+      "reason": "Dùng sai thuật ngữ kỹ thuật số ('tỷ lệ thu phóng' - zoom) cho tỷ lệ tranh vẽ đối chiếu (縮尺).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 15,
+      "line_approx": 151,
+      "current_text": "Toát lên vẻ tao nhã của tầng lớp thượng lưu, nhưng nét mặt lại cực kỳ hóm hỉnh với cái nháy mắt tinh nghịch, đậm chất diễn sâu.",
+      "proposed_text": "Mang khí chất tao nhã của tầng lớp thượng lưu, nhưng nét mặt lại cực kỳ hóm hỉnh với cái nháy mắt tinh nghịch, đậm vẻ làm màu.",
+      "reason": "Lặp từ 'toát lên' với câu trước và lạm dụng từ lóng mạng ('diễn sâu') thay cho sắc thái biểu diễn màu mè (ケレン味).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 16,
+      "line_approx": 153,
+      "current_text": "Cảm giác \"trông như người tốt\" toát ra ngay từ bức tranh thật đáng nể. Thế nhưng con người này đã hy sinh trong cuộc xâm lăng của Đại Quái Thú rồi...",
+      "proposed_text": "Cảm giác \"trông như người tốt\" toát ra ngay từ bức tranh thật rõ nét. Thế nhưng người này đã chết trong đợt Đại Quái Thú xâm lăng rồi...",
+      "reason": "Tự ý nâng tầm từ ngữ chính luận ('đã hy sinh') cho từ trần thuật khách quan mộc mạc của nguyên tác ('死んでる').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 17,
+      "line_approx": 165,
+      "current_text": "Về khoản đó, tôi vốn mang danh ẩn danh, lỡ phù thủy nào có nổi đóa thì đã có hệ thống an ninh Hiyori bảo kê nên hoàn toàn yên tâm.",
+      "proposed_text": "Về khoản đó, tôi vốn chẳng ai biết thân phận thực sự, lỡ phù thủy nào có nổi đóa thì đã có hệ thống an ninh Hiyori bảo kê nên hoàn toàn yên tâm.",
+      "reason": "Lối diễn đạt lủng củng, tối nghĩa ('mang danh ẩn danh') cần được làm trong sáng, mộc mạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 18,
+      "line_approx": 169,
+      "current_text": "Chỉ nhìn vào uy tín và lòng người thôi cũng đủ thấy tiếc thương cho một con người tài hoa bạc mệnh đã nằm xuống.",
+      "proposed_text": "Chỉ xét riêng về uy tín thôi cũng đủ thấy thật tiếc khi một người như thế lại qua đời.",
+      "reason": "Bôi vẽ sến súa, cải lương nặng nề ('tiếc thương cho một con người tài hoa bạc mệnh đã nằm xuống') làm sai lệch hoàn toàn chất giọng giản dị của tác giả.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 19,
+      "line_approx": 175,
+      "current_text": "Bản thân ả tuy là kẻ dở hơi, nhưng tôi không cưỡng lại được sức quyến rũ từ vẻ ngoài cực ngầu của loài rồng. Dù dở hơi thế nhưng ả cũng không hẳn là không có uy tín. Cơ mà cô em chỉ xứng làm đồng 1 yên tép riu nhất thôi nhé.",
+      "proposed_text": "Chính chủ tuy là một con rồng dở hơi, nhưng tôi không cưỡng lại được sức hấp dẫn từ vẻ ngoài cực ngầu của nó. Dù dở hơi thế nhưng nó cũng không hẳn là không có uy tín. Cơ mà mày chỉ xứng làm đồng 1 yên tép riu nhất thôi nhé.",
+      "reason": "Xưng hô cợt nhả lệch ngữ khí ('cô em') thay cho độc thoại nội tâm mộc mạc, dứt khoát của Kenji với con rồng bắt cóc mình ('お前').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}
+

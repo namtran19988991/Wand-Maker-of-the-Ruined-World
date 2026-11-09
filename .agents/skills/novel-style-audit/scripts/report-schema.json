@@ -17,8 +17,6 @@
     },
     "proposals": {
       "type": "array",
-      "minItems": 1,
-      "maxItems": 20,
       "description": "Danh sách các đề xuất tinh gọn, sửa lỗi diễn đạt lê thê, tô vẽ quá đà hoặc vi phạm từ cấm so với bản gốc",
       "items": {
         "type": "object",

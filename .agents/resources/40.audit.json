@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 40,
+  "summary": "Bản dịch nhìn chung tái hiện tốt không khí trận chiến bi tráng và nội tâm nhân vật Murakumo. Tuy nhiên, vẫn còn tồn đọng một số hạt sạn như dùng sai lượng từ ma pháp ('cây nào cây nấy'), lạm dụng từ chửi tục làm biến chất nhân vật ('đập chết mẹ nó đi'), dính từ cổ trang ('chuyện trăm năm'), dùng nhầm từ Hán-Việt ('vũ đài') và các lỗi lặp từ, bôi vẽ thành ngữ sến sẩm cần được gọt giũa để đạt độ tinh gọn, sát gốc tối đa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 41,
+      "current_text": "Những người yếu đuối, già cả, bệnh tật... đều bị đuổi ra ngoài khu vực phòng thủ, đẩy vào tử địa nơi đám ma vật ăn thịt người đang rình rập khắp chốn.",
+      "proposed_text": "Những người già yếu, bệnh tật đều bị đuổi ra ngoài khu vực phòng thủ, đẩy vào tử địa nơi đám ma vật ăn thịt người mặc sức tung hoành.",
+      "reason": "Bản dịch tự ý chèn dấu ba chấm '...' và dịch sai sắc thái của từ '闊歩' (vốn có nghĩa là nghênh ngang đi lại, mặc sức tung hoành chứ không phải 'rình rập'). Đề xuất gọt giũa gãy gọn và trả lại đúng ngữ nghĩa nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 61,
+      "current_text": "Dù sao thì trong đợt giảm bớt miệng ăn năm đó, ngay cả người thân cùng huyết thống họ cũng chẳng hề nể nang mà ruồng bỏ.",
+      "proposed_text": "Dù sao thì trong đợt giảm bớt miệng ăn năm đó, ngay cả người thân cùng huyết thống họ cũng vứt bỏ không ngoại lệ.",
+      "reason": "Bản dịch bôi vẽ cụm từ 'chẳng hề nể nang mà ruồng bỏ' làm lệch ngữ điệu khách quan, lạnh lùng của nguyên tác '例外とせず切り捨てた' (vứt bỏ không ngoại lệ). Cần tinh gọn sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 93,
+      "current_text": "Đó là một cô gái nhỏ nhắn, mảnh khảnh với mái tóc màu hồng cùng sự nhanh nhẹn, hoạt bát. Đã sở hữu gương mặt dễ thương, tính tình cô lại còn vui vẻ, gần gũi, khiến trái tim Murakumo bị hớp hồn từ lúc nào chẳng hay.",
+      "proposed_text": "Đó là một cô gái nhỏ nhắn, mảnh khảnh với mái tóc màu hồng cùng cử động lanh lẹ. Đã sở hữu gương mặt dễ thương, tính tình lại vui vẻ, gần gũi, cô đã hớp trọn tâm trí Murakumo từ lúc nào chẳng hay.",
+      "reason": "Bản dịch ghép từ lủng củng và dịch gượng gạo ('trái tim Murakumo bị hớp hồn') cho cụm từ gốc '村雲の心は気付いたら鷲掴みにされていた'. Cần diễn đạt tự nhiên, thuần Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 99,
+      "current_text": "Mỗi tháng một lần, Usagi Itsuwara lại mang nhu yếu phẩm tới, nhận lại cuốn nhật ký quan sát Daidarabotchi, trò chuyện dăm ba câu chuyện phiếm rồi rời đi.",
+      "proposed_text": "Mỗi tháng một lần, Usagi Itsuwara lại mang nhu yếu phẩm tới, nhận lại cuốn nhật ký quan sát Daidarabotchi, tán gẫu vài ba câu rồi rời đi.",
+      "reason": "Bản dịch bị lặp từ vụng về ('trò chuyện' đi kèm 'câu chuyện phiếm') và lê thê so với câu gốc '他愛もない話をして去っていく'. Đề xuất rút gọn mộc mạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 103,
+      "current_text": "Để xích lại gần cô hơn, việc muốn giãi bày rằng mình là một pháp sư cũng chẳng phải chỉ xuất hiện một hai lần.",
+      "proposed_text": "Để đến gần cô hơn, không dưới một hai lần anh từng muốn thổ lộ rằng mình là một pháp sư.",
+      "reason": "Bản dịch mắc lỗi diễn đạt rườm rà, cứng nhắc theo cấu trúc dịch từng chữ ('việc muốn giãi bày... cũng chẳng phải chỉ xuất hiện một hai lần') xa rời tiếng Việt tự nhiên. Đề xuất đổi thành cách diễn đạt mộc mạc, gãy gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 105,
+      "current_text": "Thế nhưng, những lời suýt bật ra khỏi cổ họng lại luôn thụt lùi vào trong mỗi khi anh nhìn thấy chiếc khăn quàng nơi cổ cô. Chiếc khăn quàng cùng vết sẹo giấu bên dưới khiến anh dù muốn hay không cũng nhớ tới tai nạn săn bắn đẫm máu suýt khiến Usagi Itsuwara đứt lìa cổ năm nào.",
+      "proposed_text": "Thế nhưng, những lời suýt bật ra khỏi miệng lại luôn bị nuốt ngược vào trong mỗi khi anh nhìn thấy chiếc khăn quàng nơi cổ cô. Chiếc khăn quàng cùng vết sẹo giấu bên dưới khiến anh dù muốn hay không cũng nhớ tới tai nạn săn bắn đẫm máu suýt lấy mạng Usagi Itsuwara năm nào.",
+      "reason": "Cụm từ 'thụt lùi vào trong' dùng cho lời nói nghe rất ngô nghê, không tự nhiên ('喉元まで出かかった言葉はいつも...引っ込んだ' nghĩa là nghẹn lại / nuốt ngược vào trong). Cần chỉnh sửa cho mộc mạc, chuẩn ngữ cảm tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 153,
+      "current_text": "Đập chết mẹ nó đi!!!\n\nBây giờ tôi đang bực hết cả mình đây.",
+      "proposed_text": "Giết chết nó đi!!!\n\nLúc này tâm trạng tao đang bực bội đến phát điên đây.",
+      "reason": "Bản dịch tự ý chèn tiếng chửi tục bình dân ('chết mẹ nó đi') làm biến chất ngữ khí của nhân vật Murakumo thành trẻ trâu/giang hồ mạng, vi phạm quy định bảo tồn giọng điệu khách quan, đúng mực của nguyên tác ('ぶっ殺せ！！！\n今、俺はムシャクシャしているんだ。').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 163,
+      "current_text": "Quả nhiên, khi trúng đòn bắn tỉa từ viên đạn đặc thù mang tên \"đạn phong ấn\", Daidarabotchi từ từ đứng dậy chậm chạp như một con rùa, rồi cất lên tiếng gầm kéo dài một cách bất thường.",
+      "proposed_text": "Quả nhiên, khi trúng đòn bắn tỉa từ viên đạn đặc thù mang tên \"đạn phong ấn\", Daidarabotchi lồm cồm gượng dậy chậm như rùa, rồi cất lên tiếng gầm kéo dài một cách bất thường.",
+      "reason": "Bản dịch lặp từ thừa thãi ('từ từ' và 'chậm chạp') khiến câu văn bị lê thê, nặng nề. Cần tinh gọn lại cho gãy gọn, giàu hình ảnh.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 181,
+      "current_text": "Chính vì là một pháp sư nên Murakumo hiểu rất rõ giới hạn của ma pháp. Thế nhưng, ma pháp của đám thợ săn thi triển cây nào cây nấy đều vượt xa giới hạn đó tới vài bậc.",
+      "proposed_text": "Chính vì là một pháp sư nên Murakumo hiểu rất rõ giới hạn của ma pháp. Thế nhưng, ma pháp của đám thợ săn thi triển đòn nào đòn nấy đều vượt xa giới hạn đó tới vài bậc.",
+      "reason": "Dùng sai lượng từ ngớ ngẩn ('ma pháp... cây nào cây nấy' do nhầm với cây trượng). Trong nguyên tác 'どれもこれも' dùng cho ma pháp phải dịch là 'đòn nào đòn nấy' hoặc 'phép nào phép nấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 191,
+      "current_text": "Lớp giáp phiền toái đã bị phá hủy. Giờ chỉ việc đập cho nó tơi bời hoa lá nữa thôi.",
+      "proposed_text": "Lớp giáp phiền toái đã bị phá hủy. Giờ chỉ việc đập cho nó tơi tả ra bã nữa thôi.",
+      "reason": "Bản dịch tự tiện chèn thành ngữ 'tơi bời hoa lá' mang giọng điệu sến súa, bông đùa không phù hợp với không khí trận chiến căng thẳng, lệch sắc thái hung hãn của cụm 'ボコボコのメタメタにしてやるだけだ' (đánh cho nhừ tử / dần cho ra bã).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 11,
+      "line_approx": 205,
+      "current_text": "Dù lượng sát thương gây ra lớn hơn khiến vết thương của nó dần nhiều thêm và ngày càng nặng, nhưng dù đã bị nã lượng ma pháp đủ để giết chết tới hai lần, nó vẫn còn sống. Vết thương lớn nhất cũng chỉ là một bên chân sắp đứt lìa.",
+      "proposed_text": "Tuy lượng sát thương gây ra lớn hơn khiến vết thương dần nhiều thêm và ngày càng nặng, nhưng dù đã hứng trọn lượng ma pháp đủ để lấy mạng tới hai lần, nó vẫn còn sống. Vết thương lớn nhất cũng chỉ là một bên chân sắp đứt lìa.",
+      "reason": "Bản dịch mắc lỗi câu ghép luộm thuộm khi lặp liên từ 'Dù... nhưng dù...' hai lần trong một câu ngắn. Cần tinh chỉnh liên từ đầu câu thành 'Tuy...' để nhịp đọc thoát ý, gãy gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 259,
+      "current_text": "Mà chính là gã đàn ông đã nẫng mất trái tim của Usagi Itsuwara trong lúc anh còn đang chần chừ do dự.",
+      "proposed_text": "Mà chính là kẻ đã chinh phục được trái tim của Usagi Itsuwara trong lúc anh còn đang khoanh tay đứng nhìn.",
+      "reason": "Bản dịch dùng từ dị hợm 'nẫng mất trái tim' (vi phạm bẫy bôi vẽ động từ phức tạp cho từ cướp/chiếm đoạt theo anti-ai-guide) và làm sai lệch ý nghĩa đẹp đẽ của cụm '心を射止めた男' (người đã bắn trúng / chiếm trọn trái tim). Cần sửa lại cho chuẩn mực và sát nghĩa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 263,
+      "current_text": "Một Usagi Itsuwara chìm trong đau khổ khi mất đi người đàn ông đã hứa hẹn chuyện trăm năm. Và rồi chính anh sẽ đứng bên cạnh dịu dàng an ủi cô...",
+      "proposed_text": "Một Usagi Itsuwara chìm trong đau khổ khi mất đi người đàn ông đã hẹn ước kết hôn. Và rồi chính anh sẽ đứng bên cạnh dịu dàng an ủi cô...",
+      "reason": "Bản dịch lạm dụng từ cổ trang 'chuyện trăm năm' cho cụm từ đời thường '結婚の約束をした男' (người đã hẹn ước kết hôn), vi phạm nghiêm trọng quy tắc bài trừ văn phong kiếm hiệp / cổ trang trong Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 14,
+      "line_approx": 269,
+      "current_text": "Dù có bất kỳ lý do gì đi chăng nữa, anh cũng chẳng bao giờ muốn nhìn thấy gương mặt đẫm lệ của cô.",
+      "proposed_text": "Dù có bất kỳ lý do gì đi chăng nữa, anh cũng chẳng muốn nhìn thấy khuôn mặt cô rơi lệ.",
+      "reason": "Bản dịch tự thêm từ ngữ cải lương, sến súa 'gương mặt đẫm lệ' cho từ vựng mộc mạc '泣き顔' (khuôn mặt khóc / khuôn mặt rơi lệ). Cần trả lại sự tự nhiên, chân thành cho cảm xúc nhân vật.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 15,
+      "line_approx": 285,
+      "current_text": "Đổi lấy việc uy lực tăng vọt theo cấp số nhân, nếu bắn trượt mục tiêu thì mũi tên sẽ quay lại đâm xuyên qua chính anh.",
+      "proposed_text": "Đổi lại uy lực tăng vọt khủng khiếp, nếu bắn trượt mục tiêu, mũi tên sẽ quay ngược lại cắm xuyên người anh.",
+      "reason": "Bản dịch tự chế cụm từ kỹ thuật 'theo cấp số nhân' không có trong nguyên tác ('爆発的向上' = tăng vọt bùng nổ / tăng vọt khủng khiếp). Cần tinh gọn lại cho gãy gọn, đúng dung lượng câu gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 301,
+      "current_text": "Hai nửa thân trên và thân dưới đã mất đi phần bụng của Daidarabotchi rơi xuống mặt đất tạo nên những tiếng động rung chuyển mặt đất.",
+      "proposed_text": "Hai nửa thân trên và thân dưới đã mất đi phần bụng của Daidarabotchi rơi xuống tạo nên những chấn động rung chuyển cả mặt đất.",
+      "reason": "Bản dịch mắc lỗi lặp từ thô thiển ('mặt đất... mặt đất') trong cùng một câu văn. Cần loại bỏ từ lặp để câu văn mượt mà và uyển chuyển hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 17,
+      "line_approx": 347,
+      "current_text": "Murakumo thậm chí còn chẳng có cơ hội bước lên vũ đài để cạnh tranh với tình địch.",
+      "proposed_text": "Murakumo thậm chí còn chẳng có cơ hội bước lên võ đài để cạnh tranh với tình địch.",
+      "reason": "Bản dịch dùng nhầm từ Hán-Việt 'vũ đài' (sân khấu múa kịch) thay vì 'võ đài' / 'sàn đấu' cho từ gốc '土俵' (sàn đấu sumo / võ đài). Cần sửa từ cho chuẩn xác ngữ nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 18,
+      "line_approx": 351,
+      "current_text": "Thế nhưng, việc bản thân đã cứu được người đàn ông mà người phụ nữ mình yêu đem lòng yêu thương, Murakumo cảm thấy vô cùng tự hào.",
+      "proposed_text": "Thế nhưng, việc bản thân đã cứu được người đàn ông mà người con gái anh yêu đem lòng say đắm, Murakumo cảm thấy vô cùng tự hào.",
+      "reason": "Bản dịch bị lặp từ vụng về ('người phụ nữ mình yêu đem lòng yêu thương') so với câu gốc '好きな女が好きになった男'. Đề xuất thay thế để loại bỏ từ lặp, giữ trọn nhịp điệu lắng đọng ở phần kết chương.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

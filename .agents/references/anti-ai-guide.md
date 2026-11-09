@@ -48,6 +48,8 @@
 | Cường điệu hóa sự bận rộn / phóng đại cảm xúc: *bận tối mắt tối mũi, ngầu bá cháy, ấm lòng ghê* | Khẩu ngữ đời thường, gãy gọn: *bận sấp mặt, ngầu vãi, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng khẩu ngữ thanh niên hiện đại mộc mạc, tự nhiên. |
 | Dịch máy "class" thành thuật ngữ kỹ thuật: *thuộc phân lớp...* | Khẩu ngữ ước lượng tự nhiên: *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
 | Văn phong kể chuyện lê thê / sến súa: *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | Ngắn gọn, gãy gọn: *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
+| Dịch máy "sự chuẩn bị tâm lý" cho 心構え | Khẩu ngữ đanh thép, giàu cảm xúc: *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
+| Dùng nhầm 'bọn mình / chúng mình' khi kể về việc riêng với người thứ ba | Dùng chuẩn xác đại từ loại trừ: *chúng tôi, bọn tôi* | Tránh gây hiểu lầm bao hàm cả người đang lắng nghe đối thoại. |
 
 ---
 
@@ -81,6 +83,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *táng tận lương tâm* | *quá tàn nhẫn* |
 | *xưng hô cổ trang với pet/con nhỏ: Ta - các ngươi, cõi đời/thế gian* | *Anh đây - mấy đứa/mấy nhóc, thế giới* |
 | *toàn cõi, vang danh thiên hạ, xưng "ngài" cho kính xưng 氏* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* |
+| *hẹn ước chuyện trăm năm (cho 結婚の約束), vũ đài (cho 土俵)* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* |
 
 ---
 

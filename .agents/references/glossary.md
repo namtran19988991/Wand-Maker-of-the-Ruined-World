@@ -228,6 +228,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 品川区 (Shinagawa-ku) | Quận Shinagawa | Địa danh | Quận phía nam Tokyo, nơi bị ma vật tấn công ác liệt gây thương vong lớn trong đại dịch nấm. |
 | 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù Thủy Xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
 | 仙台東照宮 (Sendai Toushouguu) | Đền Sendai Toshogu | Địa danh / Công trình kiến trúc | Ngôi đền tại Sendai, nơi đặt trung khu hành chính của Hiệp hội Thợ săn Tohoku; hình ảnh trên đồng 10 yên mới. |
+| 仙台市 (Sendai-shi) | Thành phố Sendai | Địa danh / Đô thị | Thành phố lớn tại tỉnh Miyagi, trung tâm hoạt động và căn cứ của Hiệp hội Thợ săn Tohoku. |
+| 西吾妻山 (Nishi-Azuma-yama) | Núi Nishi-Azuma | Địa danh / Núi non | Ngọn núi giáp ranh tỉnh Yamagata và Fukushima, nơi Hiệp hội Thợ săn Tohoku đặt đài quan sát theo dõi Daidarabotchi. |
 | さっぽろテレビ塔 (Sapporo TV Tower) | Tháp truyền hình Sapporo | Công trình kiến trúc / Địa danh | Tháp truyền hình biểu tượng tại Sapporo, Hokkaido. |
 | 北海道魔獣農場 (Hokkaido Majuu Noujou) | Nông trại Ma thú Hokkaido | Tổ chức / Nông nghiệp ma thú | Nông trang chăn nuôi ma thú tại Hokkaido, gửi sứ giả và mẫu câu chú ma pháp tới Tokyo hỗ trợ nghiên cứu. |
 

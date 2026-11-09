@@ -486,6 +486,30 @@
   - **Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng như *"tính thuận tiện khi bảo trì"*, *"thay đổi quy cách"*, người dịch dùng cách diễn đạt ngắn gọn: *"khả năng bảo trì"*, *"thay đổi đôi chút thông số"*; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
   - **Nghệ thuật đặt tên vũ khí súc tích, thuần Việt:** `巨神殺し` được tinh giản thành *"Diệt Cự Thần"* (và so sánh với *"Diệt Người Khổng Lồ"*), loại bỏ chữ "Kẻ" dư thừa để tên trượng đanh thép, vang dội như tên một thần khí đích thực.
 
+---
+
+## 19. Lột Tả Tâm Trạng Giằng Xé, Khẩu Ngữ Đời Thường & Nghệ Thuật Chọn Lọc Động Từ (Chương 40)
+
+*Phân cảnh Murakumo thầm thương Usagi Itsuwara, nỗi ngậm ngùi khi nhìn thấy chiếc nhẫn cưới và khoảnh khắc dằn lòng cứu giúp tình địch trong thầm lặng.*
+
+- **Bản gốc (JP):**
+  > もっと彼女に近づくために、魔法使いである事を打ち明けようと思った事も一度や二度ではない。しかし、喉元まで出かかった言葉はいつも彼女の首元のスカーフを見るたび引っ込んだ。
+  > ...「あ、これ？　大狼オキャクにダイダラボッチを倒したら結婚しようって言われてさ。まだ式は挙げてないけど、指輪だけ」
+  > ...村雲は悪い想像をした。結婚の約束をした男を失い、悲しみに暮れる兎イツワラ。そしてその横に立つ自分が優しく兎イツワラを慰め……
+  > ……そこまで考えた村雲は、ハッと笑い虚空に弓を構え矢をつがえる構えを取った。村雲は兎イツワラが好きだ。例えどんな理由があろうとも、泣き顔なんて見たくはない。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Để đến gần cô hơn, không dưới một hai lần anh từng muốn thổ lộ rằng mình là một pháp sư. Thế nhưng, những lời suýt bật ra khỏi miệng lại luôn bị nuốt ngược vào trong mỗi khi anh nhìn thấy chiếc khăn quàng nơi cổ cô.
+  > ..."A, cái này hả? Okyaku bảo sau khi hạ được Daidarabotchi thì chúng tôi sẽ làm đám cưới ấy mà. Bọn tôi vẫn chưa làm lễ, mới chỉ đeo nhẫn trước thôi."
+  > ...Murakumo đã tưởng tượng ra viễn cảnh tồi tệ ấy. Một Usagi Itsuwara chìm trong đau khổ khi mất đi người đàn ông đã hẹn ước kết hôn. Và rồi chính anh sẽ đứng bên cạnh dịu dàng an ủi cô...
+  > ...Nghĩ đến đó, Murakumo bỗng bật cười tự giễu rồi giơ tay làm tư thế giương cung và tra tên vào khoảng không vô định. Murakumo thích Usagi Itsuwara. Dù có vì bất kỳ lý do gì đi nữa, anh cũng chẳng bao giờ muốn nhìn thấy gương mặt đẫm lệ của cô.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Hình tượng hóa động từ giàu sức gợi:** `喉元まで出かかった言葉はいつも...引っ込んだ` được dịch thoát ý cực kỳ đắt giá thành *"những lời suýt bật ra khỏi miệng lại luôn bị nuốt ngược vào trong"*, lột tả trọn vẹn sự ngập ngừng, kìm nén của nhân vật thay vì dịch máy khô khan (*"lại thụt lùi vào"*).
+  - **Phân biệt chuẩn xác ngôi xưng đối thoại loại trừ:** Khi Usagi kể với Murakumo về hôn sự giữa cô và Okyaku, cô xưng *"chúng tôi / bọn tôi"* thay vì *"chúng mình / bọn mình"* (tránh gây ngộ nhận sang người đang lắng nghe).
+  - **Bài trừ từ ngữ Hán-Việt cổ / văn học sến:** Thay *"hứa hẹn chuyện trăm năm"* bằng *"hẹn ước kết hôn"*; thay *"bước lên vũ đài"* bằng *"bước lên võ đài"*; thay *"người phụ nữ mình yêu đem lòng yêu thương"* bằng *"người con gái anh yêu đem lòng say đắm"* để tránh lặp từ vụng về.
+
+
 
 
 

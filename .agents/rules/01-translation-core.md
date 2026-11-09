@@ -36,6 +36,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Kiểm định chất lượng 2 tầng bắt buộc:**
   - **Tầng 1 (Cơ học):** Bản dịch bắt buộc phải được quét bằng Linter Script (`linter.py`) và đạt tuyệt đối `0 errors` trước khi được phép bàn giao.
   - **Tầng 2 (Nghiệp vụ):** Bắt buộc phải có kết quả đối chiếu song ngữ độc lập từ Subagent `novel-editor` (bắt lỗi diễn đạt lê thê, tô vẽ quá đà hoặc vi phạm từ cấm so với bản gốc).
+  - **Nguyên tắc phân quyền quyết định audit:** Main Agent tuyệt đối **không tự ý trực tiếp sửa đổi** file `[số].md` theo kết quả audit. Việc quyết định áp dụng hay bỏ qua từng đề xuất thuộc toàn quyền của Người Dùng (thao tác trực tiếp trên Web Studio).
   - Đối chiếu toàn diện với bảng kiểm định tại 👉 `.agents/skills/novel-translator/checklist.md`.
 - **Quy chuẩn lưu trữ file:**
   - **Thư mục gốc workspace:** Chỉ lưu duy nhất file chương truyện dịch chuẩn theo định dạng số thứ tự: `1.md`, `85.md`, `120.md`...

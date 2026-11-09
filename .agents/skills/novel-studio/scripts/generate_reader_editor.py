@@ -10,6 +10,11 @@ Biến file chương truyện .md và audit.json thành một giao diện Đọc
 """
 
 import sys
+import os
+
+# Ngan chan tao bytecode cache (.pyc va __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 import json
 import html
 import re

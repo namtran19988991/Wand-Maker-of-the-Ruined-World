@@ -1,0 +1,247 @@
+[
+  {
+    "block_id": 1,
+    "vi_start_line": 3,
+    "vi_end_line": 9,
+    "jp_text": "37　無名叙事詩仮説 夏真っ盛りで猛暑日が続く今日この頃、田んぼの稲に穂が出始めた。\n\nこれからこの穂の中に実が入り膨らんでいき、秋の豊穣に繋がっていく。重要な時期だ。稲作は春から秋にかけてずっと重要な時期だけど、穂がつきはじめると特に気を遣う。\n\n去年は実入りを助ける実肥えをケチり過ぎて軽い籾が多かったので、今年は去年より多めに実肥えを撒く。\n\n化学肥料の新規生産が無い今、効果の高い肥料は貴重だ。グレムリン災害前は確実な収量増を見込んで多めに撒く事ができていた肥料も、量を見極め節約しながら使っていかないといけない。",
+    "vi_text": "Giữa những ngày hè nắng nóng gay gắt liên miên dạo gần đây, lúa ngoài đồng đã bắt đầu trổ bông.\n\nTừ giờ trở đi, những bông lúa này sẽ ngậm sữa rồi căng tròn dần, chuẩn bị cho mùa màng bội thu vào mùa thu tới. Đây là giai đoạn tối quan trọng. Trồng lúa thì từ xuân sang thu lúc nào cũng quan trọng cả, nhưng khi cây bắt đầu trổ bông thì lại càng phải chăm chút đặc biệt.\n\nNăm ngoái do quá ky bo phân bón thúc nuôi hạt nên thu về rất nhiều hạt thóc lép, vì vậy năm nay tôi bón phân thúc nhiều hơn năm ngoái.\n\nGiờ chẳng còn nơi nào sản xuất thêm phân bón hóa học mới, các loại phân bón hiệu quả cao đều trở nên quý giá. Trước thảm họa Gremlin, người ta có thể bón nhiều phân với hy vọng chắc chắn tăng năng suất, còn giờ đây tôi phải tính toán lượng phân thật chuẩn xác và tiết kiệm từng chút một khi sử dụng."
+  },
+  {
+    "block_id": 2,
+    "vi_start_line": 11,
+    "vi_end_line": 19,
+    "jp_text": "人糞や食材クズを発酵させるコンポストで有機肥料生産も試みているのだが、あんまり上手く行っていない。どうやら一人暮らしの廃棄量だと根本的に量が足りないらしい。\n\n一人分の生活廃棄物を集めて作る堆肥山は小さい。\n\n堆肥山が小さいと、堆肥の発酵の過程で生まれる熱がすぐ逃げてしまい、温度が上がらない。\n\n温度が上がらないと、堆肥の中の菌や寄生虫が死滅しない。\n\n菌や寄生虫が死滅しないと、良い堆肥にならない。",
+    "vi_text": "Tôi cũng đang thử làm phân hữu cơ bằng thùng ủ compost từ phân người và rác thải thực phẩm, nhưng mọi chuyện chẳng mấy suôn sẻ. Có vẻ như lượng rác thải sinh hoạt của một người sống độc thân về cơ bản là không đủ.\n\nĐống ủ gom từ rác thải sinh hoạt của một người quá nhỏ.\n\nKhi đống ủ nhỏ, nhiệt sinh ra trong quá trình lên men phân bón sẽ tản đi rất nhanh, nhiệt độ không tăng lên được.\n\nNhiệt độ không tăng thì vi khuẩn và ký sinh trùng trong phân ủ sẽ không bị tiêu diệt.\n\nVi khuẩn và ký sinh trùng không bị tiêu diệt thì chẳng thể tạo ra phân hữu cơ tốt."
+  },
+  {
+    "block_id": 3,
+    "vi_start_line": 21,
+    "vi_end_line": 29,
+    "jp_text": "火や熱湯で強制的に温度を上げると今度は殺すべきではない微生物まで殺してしまう。\n\nこういう理屈で一人暮らしの良質堆肥生産は難しかった。\n\n最近は火蜥蜴を加えて一人と三匹暮らしになったものの、アイツら炭が主食でウンチしないからな。排気ガスみたいなゲップを吐くだけだ。\n\n都心部では大量の生活廃棄物が出るので、肥料作りは上手くいっているらしい。肥料を輸入させてもらえばいい話ではあるが、あんまり生活基盤を外部に依存したくなかった。肥料が欲しけりゃアレをやれコレをやれ！　みたいに言われたら困るし。被害妄想だと思うけど。\n\n田んぼの世話をしつつ、断熱材と蒸気圧と火鉢を利用して半自動でコンポスト内の温度を一定に保つ絡繰り仕掛けの設計に取り組んでいるある日、大日向教授から手紙が届いた。",
+    "vi_text": "Còn nếu dùng lửa hay nước sôi cưỡng ép tăng nhiệt độ, vi sinh vật có lợi không nên giết cũng bị tiêu diệt theo.\n\nChính vì lẽ đó, việc một người sống độc thân tự sản xuất phân ủ chất lượng tốt là vô cùng khó khăn.\n\nGần đây có thêm đám kỳ giông lửa nên thành một người ba con, nhưng thức ăn chính của tụi nó là than củi và chẳng đi ngoài bao giờ. Tụi nó chỉ toàn ợ ra thứ khí giống như khói thải.\n\nỞ khu vực trung tâm đô thị thải ra một lượng lớn rác sinh hoạt nên nghe đâu việc sản xuất phân bón ở đó diễn ra rất thuận lợi. Chuyện nhập phân bón về dùng thì cũng đơn giản thôi, nhưng tôi không muốn để nền tảng sinh hoạt của mình phụ thuộc quá nhiều vào bên ngoài. Lỡ người ta bảo \"Muốn có phân bón thì làm cái này, làm cái kia đi!\" thì mệt lắm. Dù biết bản thân có hơi mắc chứng hoang tưởng tự hại.\n\nTrong lúc vừa chăm sóc đồng lúa, vừa mày mò thiết kế một cỗ máy cơ quan bán tự động tận dụng vật liệu cách nhiệt, áp suất hơi nước và lò than để giữ nhiệt độ bên trong thùng ủ luôn ổn định, một lá thư từ Giáo sư Ohinata gửi tới nơi."
+  },
+  {
+    "block_id": 4,
+    "vi_start_line": 31,
+    "vi_end_line": 39,
+    "jp_text": "内容はいつもの時候の挨拶から始まり都市部の近況、質問への解答などだったのだが「近々そちらへ遊びに行きたい」と書かれていて目を丸くした。\n\n大日向教授は俺が人間が苦手なのをよく理解してくれていて、そのへんの配慮が厚い。それなのにこんな事を言い出すなんて何事かと思ったら、続きに「変身魔法の安定化に成功した」と書かれていた。\n\nなにっ！\n\nそりゃつまり、オコジョモードと獣人モードを自在に行き来できるようになったって事ですかい！？\n\nうおおおお、激熱！",
+    "vi_text": "Nội dung thư mở đầu bằng những lời thăm hỏi thời tiết như thường lệ, tình hình gần đây ở khu vực thành thị, lời giải đáp cho các câu hỏi của tôi, thế nhưng dòng chữ \"Sắp tới em muốn đến chỗ anh chơi\" khiến tôi phải tròn xoe mắt.\n\nGiáo sư Ohinata vốn hiểu rất rõ chứng ngại con người của tôi nên luôn hết sức ý tứ trong chuyện này. Đang tự hỏi rốt cuộc có chuyện gì mà cô bé lại nói ra điều ấy, tôi đọc tiếp thì thấy viết: \"Em đã ổn định hóa thành công ma pháp biến thân\".\n\nCái gì cơ?!\n\nNghĩa là cô bé đã có thể tự do chuyển đổi qua lại giữa dạng chồn tuyết và dạng thú nhân rồi sao?!\n\nU oaaa, đỉnh quá!"
+  },
+  {
+    "block_id": 5,
+    "vi_start_line": 41,
+    "vi_end_line": 49,
+    "jp_text": "人型ではなく小さくてフワフワで可愛らしいオコジョになって訪ねてきてくれるなら、拒否する理由もない。俺はウキウキで熱烈大歓迎の手紙を返した。\n\n手紙配達人の青の魔女も一足先に教授の変身を見ていて、「オコジョになった慧ちゃんも可愛かった」と太鼓判を押していたから、なおさら楽しみで仕方ない。\n\n東京魔法大学学長、言語学科教授、更には魔女集会ご意見番として多忙を極める大日向教授だが、上手く日程に都合をつけ、九月の頭に久々に奥多摩を訪れた。\n\n迷いの霧の向こうから青の魔女の足元をてってこ歩いて現れた白いオコジョの姿を見て、思わず笑顔になってしまう。ウェルカム、ようこそ奥多摩パークへ！\n\n「教授、久しぶり」",
+    "vi_text": "Nếu không phải dạng người mà biến thành một chú chồn tuyết nhỏ nhắn, xù xì và đáng yêu đến thăm thì tôi chẳng có lý do gì để từ chối cả. Tôi hí hửng viết thư hồi đáp nhiệt liệt chào đón.\n\nNgười đưa thư là Lam Phù Thủy cũng đã được tận mắt chứng kiến màn biến thân của giáo sư từ trước, lại còn tấm tắc khen ngợi: \"Kei-chan lúc biến thành chồn tuyết cũng đáng yêu lắm\", thế nên tôi lại càng mong đợi khôn nguôi.\n\nDù vô cùng bận rộn với cương vị Hiệu trưởng Đại Học Ma Pháp Tokyo, Giáo sư Khoa Ngôn ngữ học, lại thêm cố vấn cấp cao cho Hội Nghị Phù Thủy, Giáo sư Ohinata vẫn sắp xếp chu toàn lịch trình để tới thăm Okutama vào đầu tháng Chín sau một thời gian dài.\n\nNhìn bóng dáng chú chồn tuyết trắng muốt từ phía bên kia làn sương mù lạc lối lon ton bước theo sau chân Lam Phù Thủy, tôi bất giác mỉm cười. Welcome, chào mừng đến với công viên Okutama!\n\n\"Giáo sư, lâu rồi không gặp.\""
+  },
+  {
+    "block_id": 6,
+    "vi_start_line": 51,
+    "vi_end_line": 59,
+    "jp_text": "「お久しぶりです、大利さん。またお会いできて嬉しいです！」\n\n足元に駆けよってきたオコジョの前にしゃがみ込み、小さな前脚と握手する。\n\n毛艶の良いオコジョボディの胸元には、チェーンの長さを短く調節された御守りアミュレットロケットペンダントが揺れていた。\n\nなるほどね。急にオコジョに戻ったじゃんか、と思ったが、前々から研究していたらしい。\n\n大日向教授のロケットペンダントは、俺が半年前に贈った御守りアミュレットだ。",
+    "vi_text": "\"Lâu quá không gặp, Oori-san. Lại được gặp anh em vui lắm!\"\n\nTôi ngồi xổm xuống trước mặt chú chồn tuyết đang lon ton chạy tới chân mình, bắt lấy hai cẳng trước nhỏ xíu của cô bé.\n\nTrước ngực cơ thể chồn tuyết với bộ lông bóng mượt, chiếc mặt dây chuyền bùa hộ mệnh locket amulet được thu ngắn sợi dây chuyền đang khẽ đung đưa.\n\nRa là vậy. Tôi cứ tưởng cô bé đột ngột biến lại thành chồn tuyết, hóa ra đã nghiên cứu từ trước đó rất lâu rồi.\n\nChiếc mặt dây chuyền locket của Giáo sư Ohinata là bùa hộ mệnh amulet do chính tay tôi tặng nửa năm trước."
+  },
+  {
+    "block_id": 7,
+    "vi_start_line": 61,
+    "vi_end_line": 69,
+    "jp_text": "父の写真を入れておきたいからロケットペンダント型にして欲しいという要望の他、チェーンの長さを短く調節ができるようにして欲しいという要望もあった。\n\n特に疑問に思わず要望通りにしたのだが、ちゃんと理由があった。チェーンの長さを可変にしたかったのは、人間形態とオコジョ形態で体のサイズが変わってもネックレスをつけていられるように、という意図だったらしい。\n\n「俺はオコジョに戻ってくれて嬉しいんだけどさ、教授はいいのか？」\n\n「いいのか、というのは？」\n\n「教授は人間の姿でいるのが好きなんだろ？　あっ、それともオコジョモードになると特殊能力がつくとか？」",
+    "vi_text": "Ngoài yêu cầu làm thành dạng mặt dây chuyền locket để lồng ảnh người cha quá cố vào bên trong, cô bé còn yêu cầu làm sao để có thể điều chỉnh độ dài sợi dây chuyền ngắn lại.\n\nLúc ấy tôi chẳng thắc mắc gì mà chỉ làm đúng theo yêu cầu, nào ngờ lại có lý do cả. Hóa ra cô bé muốn thay đổi độ dài dây chuyền là để dù kích thước cơ thể có thay đổi giữa dạng người và dạng chồn tuyết thì vẫn có thể đeo dây chuyền trên cổ.\n\n\"Tôi thì mừng vì giáo sư trở lại làm chồn tuyết rồi đấy, nhưng bản thân giáo sư có thấy ổn không?\"\n\n\"Ổn không là sao ạ?\"\n\n\"Không phải giáo sư thích ở dạng người hơn à? À, hay là khi ở dạng chồn tuyết thì có thêm năng lực đặc biệt nào đó?\""
+  },
+  {
+    "block_id": 8,
+    "vi_start_line": 71,
+    "vi_end_line": 79,
+    "jp_text": "例えば竜の魔女はデフォルトが人型の変身魔法の使い手だが、常にドラゴンに変身しているためそれが二つ名になっている。\n\nドラゴンは呪文詠唱無しで火を吐けるし、空を飛べるし、強靭な鱗があるし、とにかく強大で便利な数々のパワーを持っているからだ。あと本人の気質とドラゴンの性質がマッチしていてしっくり来るらしい。\n\nオコジョモードにも何か利点があるのかと思ったが、大日向教授は首を横に振った。\n\n「いえ、特殊能力は無いですね。人間の方が体が丈夫ですし、器用ですし、移動も早いです。お腹減りやすいですし、食べられる物減りますし、抜け毛も多いです」\n\n「メリットないじゃん……」",
+    "vi_text": "Chẳng hạn như Long Phù Thủy, vốn là người sử dụng ma pháp biến thân với dạng mặc định là con người, nhưng vì cô ta luôn biến thành rồng nên mới lấy luôn đó làm biệt danh.\n\nBởi vì rồng không cần niệm chú cũng có thể phun lửa, lại biết bay lượn trên bầu trời, có lớp vảy cứng cáp, tóm lại là sở hữu vô số năng lực hùng mạnh và tiện lợi. Hơn nữa nghe nói tính cách của cô ta cũng hợp với bản tính loài rồng nên cảm thấy rất vừa vặn.\n\nTôi tưởng dạng chồn tuyết cũng có lợi ích gì đó tương tự, nhưng Giáo sư Ohinata lại lắc đầu.\n\n\"Dạ không, chẳng có năng lực đặc biệt nào đâu ạ. Ở dạng người thì cơ thể dẻo dai hơn, khéo léo hơn, di chuyển cũng nhanh hơn. Dạng này thì nhanh đói bụng, đồ ăn ăn được cũng ít đi, lại còn rụng lông nhiều nữa.\"\n\n\"Thế thì chẳng có chút lợi ích nào rồi...\""
+  },
+  {
+    "block_id": 9,
+    "vi_start_line": 81,
+    "vi_end_line": 89,
+    "jp_text": "「メリットならありますよ？」\n\n「どんな」\n\n「こうやって大利さんに会えます」\n\n大日向教授は恥ずかしげもなくニコニコして言った。\n\nええ……？　それはメリットなのか？",
+    "vi_text": "\"Lợi ích thì có chứ ạ!\"\n\n\"Lợi ích gì cơ?\"\n\n\"Chính là được gặp Oori-san như thế này này.\"\n\nGiáo sư Ohinata không chút ngượng ngùng, tươi cười nói.\n\nHả...? Cái đó mà cũng tính là lợi ích á?"
+  },
+  {
+    "block_id": 10,
+    "vi_start_line": 91,
+    "vi_end_line": 99,
+    "jp_text": "「なんだ、俺の事好きなのかよ」\n\n「はい！　この姿ならお友達になれますか？」\n\n軽口のつもりが元気よくストレートカウンターパンチを返され、流石にビビる。\n\nひええ、陽キャ怖いよお！　俺と同じ言葉で喋っているはずなのに、言葉の全てから光が迸っている。恐ろしい。やはり陽の者は理解できない。\n\n「俺と友達になるために、人間とオコジョを自由に変身できるように頑張ったのか……？」",
+    "vi_text": "\"Gì thế, em thích tôi à?\"\n\n\"Dạ vâng! Ở hình dạng này thì chúng ta có thể làm bạn được không ạ?\"\n\nCứ tưởng nói đùa cho vui miệng, ai ngờ bị giáng trả một cú phản đòn trực diện đầy hào hứng khiến tôi hoảng hồn thực sự.\n\nỐi giồi ôi, mấy người hướng ngoại đáng sợ quá đi mất! Rõ ràng đang nói cùng một thứ tiếng với tôi, vậy mà từng câu từng chữ đều tỏa ra ánh sáng chói lọi. Thật kinh khủng. Quả nhiên tôi không tài nào hiểu nổi mấy kẻ thuộc hệ tỏa sáng này.\n\n\"Em cố gắng tập luyện để có thể tự do biến thân giữa người và chồn tuyết... chỉ để làm bạn với tôi thôi sao...?\""
+  },
+  {
+    "block_id": 11,
+    "vi_start_line": 101,
+    "vi_end_line": 109,
+    "jp_text": "「はい」\n\n「な、なんで？　自分で言うのもなんだけど、俺はそんなに友達になりたいと思うような人間じゃないだろ」\n\n俺が心からの疑問をぶつけると、見守っている青の魔女が失礼にも深々と頷いた。\n\nお前後でジェンガでボコるからな。\n\n「うーん。友達になりたいと思った理由は、友達になりたいと思ったからですね」",
+    "vi_text": "\"Dạ đúng ạ.\"\n\n\"T-Tại sao chứ? Tự tôi nói ra thì hơi kỳ, nhưng tôi đâu phải kiểu người mà người ta lại muốn kết bạn đến mức đó đâu.\"\n\nKhi tôi thốt ra nỗi thắc mắc tận đáy lòng, Lam Phù Thủy đứng quan sát bên cạnh lại gật đầu lia lịa một cách vô cùng bất lịch sự.\n\n(Lát nữa tôi đập cô tơi bời trong trò Jenga cho biết mặt.)\n\n\"Hừm. Lý do em muốn làm bạn là vì em muốn làm bạn thôi ạ.\""
+  },
+  {
+    "block_id": 12,
+    "vi_start_line": 111,
+    "vi_end_line": 119,
+    "jp_text": "「は？」\n\n「初めてお会いした時から、仲良くしたいな、お友達になりたいなと思っています。そんなに変な事でしょうか？」\n\n「変だろ」\n\n「慧ちゃんはこういう子だ。大利は慧ちゃんタイプの子に会った事が無いのか？」\n\n俺達の会話が堂々巡りになりそうなのを察してか、青の魔女が口を挟んできた。",
+    "vi_text": "\"Hả?\"\n\n\"Ngay từ lần đầu gặp mặt, em đã luôn nghĩ rằng mình muốn thân thiết hơn, muốn làm bạn với anh rồi. Bộ chuyện đó kỳ quặc lắm sao ạ?\"\n\n\"Kỳ chứ sao không.\"\n\n\"Kei-chan vốn là đứa trẻ như thế đấy. Oori chưa từng gặp kiểu người như Kei-chan bao giờ à?\"\n\nChắc nhận ra cuộc đối thoại của chúng tôi sắp rơi vào vòng luẩn quẩn nên Lam Phù Thủy liền xen vào."
+  },
+  {
+    "block_id": 13,
+    "vi_start_line": 121,
+    "vi_end_line": 129,
+    "jp_text": "聡明なはずの大日向教授があまりに意味不明な事を言うので、第三者の意見を伺う。\n\n「マジで意味分からん。どういう事なんだ」\n\n「理屈はない。要するに、慧ちゃんは人懐っこくて社交的なんだよ。それは知っているだろう？　大利のようなどうしようもない奴が相手でも友達になりたいと思ってくれるし、そのために頑張ってくれるんだ」\n\n「友達は頑張って努力してなるもんじゃないだろ。気が合うから、自然と仲良くなって、いつの間にか友達になってるのが本物の友達だ。俺とお前みたいに」\n\n「…………。まあ、そういう友達もある。でも慧ちゃんにとって友達はそういうものじゃないんだよ」",
+    "vi_text": "Người thông minh kiệt xuất như Giáo sư Ohinata mà lại nói ra những điều khó hiểu đến thế, nên tôi đành hỏi ý kiến của người thứ ba.\n\n\"Tôi thực sự không hiểu nổi. Rốt cuộc là sao chứ?\"\n\n\"Chẳng có đạo lý nào đâu. Tóm lại, Kei-chan là một cô bé rất thân thiện và thích kết giao xã hội. Chuyện đó anh cũng biết rồi còn gì? Dù đối phương có là một tên hết thuốc chữa như Oori thì con bé vẫn muốn làm bạn, và sẵn sàng nỗ lực vì điều đó.\"\n\n\"Bạn bè đâu phải thứ cứ nỗ lực phấn đấu là thành được. Hợp tính hợp nết, tự nhiên thân thiết rồi chẳng biết từ lúc nào đã thành bạn bè, đấy mới là bạn bè thực sự chứ. Như tôi với cô chẳng hạn.\"\n\n\"......... Ừ thì, cũng có kiểu bạn bè như thế. Nhưng với Kei-chan thì bạn bè không phải là điều như vậy đâu.\""
+  },
+  {
+    "block_id": 14,
+    "vi_start_line": 131,
+    "vi_end_line": 139,
+    "jp_text": "「？？？？？」\n\n優しく諭すように言われるが、やはり分からない。\n\nつまりどういう事なんだ？　俺の理解を超えている。\n\n継火の放火ックスから始まった複雑骨折人間関係はちゃんと理解して対処できたのに、大日向教授の考えは理解できない。\n\n頭を抱える俺に、大日向教授はソワソワ尻尾を振っている。青の魔女は溜息を吐いて話をまとめた。",
+    "vi_text": "\"?????\"\n\nDù được cô ấy nhẹ nhàng phân tích như khuyên bảo trẻ con, tôi vẫn chẳng tài nào hiểu nổi.\n\nTức là rốt cuộc thế nào? Điều này vượt quá tầm nhận thức của tôi rồi.\n\nMối quan hệ phức tạp bắt nguồn từ vụ phóng hỏa của Kế Hỏa tôi còn hiểu và giải quyết êm đẹp được, vậy mà suy nghĩ của Giáo sư Ohinata thì tôi lại chịu chết.\n\nThấy tôi ôm đầu bất lực, Giáo sư Ohinata bồn chồn ngoe nguẩy chiếc đuôi. Lam Phù Thủy thở dài một hơi rồi tóm gọn lại câu chuyện:"
+  },
+  {
+    "block_id": 15,
+    "vi_start_line": 141,
+    "vi_end_line": 149,
+    "jp_text": "「自分の心に従ったらいい。大利が考える友達の定義は一度忘れてしまえ。慧ちゃんに友達になって欲しいと言われてどう思った？」\n\n「陽キャ怖ぇなって思った」\n\n「お前なあ……まあいい。嫌だったか？」\n\n「嫌では……無かったかな？」\n\n何年も文通していたから、大日向教授が良い奴なのは知っている。",
+    "vi_text": "\"Anh cứ làm theo trái tim mình mách bảo đi. Tạm thời quên cái định nghĩa bạn bè của anh đi đã. Nghe Kei-chan bảo muốn làm bạn với anh, anh thấy thế nào?\"\n\n\"Tôi thấy dân hướng ngoại đáng sợ quá chừng.\"\n\n\"Anh thật là... Thôi được rồi. Anh có thấy ghét không?\"\n\n\"Ghét thì... chắc là không?\"\n\nĐã trao đổi thư từ suốt bao năm trời nên tôi biết rõ Giáo sư Ohinata là một người tốt."
+  },
+  {
+    "block_id": 16,
+    "vi_start_line": 151,
+    "vi_end_line": 159,
+    "jp_text": "手紙はいつも分かりやすくて親切だし、お菓子を毎回つけてくれるし。俺とは気性が合わないが、間違いなく裏表無く良い奴だ。\n\n友達になって欲しいと言われビビりはしたが、不愉快ではなかった。\n\n「なるほどね。なんとなく言いたい事わかった」\n\n「そうか。なら慧ちゃんにどう返せばいいかもう分かるだろう」\n\n促され、俺は改めてオコジョに向き直っていた。",
+    "vi_text": "Thư từ gửi đến lúc nào cũng rành mạch, chu đáo, lần nào cũng kèm theo bánh kẹo. Tính khí đôi bên tuy chẳng hợp nhau, nhưng chắc chắn cô bé là một người tốt bụng không chút toan tính hai mặt.\n\nNghe bảo muốn làm bạn tuy có khiến tôi giật thót, nhưng chẳng hề thấy khó chịu chút nào.\n\n\"Ra là vậy. Đại khái tôi cũng hiểu cô muốn nói gì rồi.\"\n\n\"Thế à. Vậy thì anh biết phải trả lời Kei-chan thế nào rồi chứ.\"\n\nĐược giục giã, tôi quay sang nhìn thẳng vào chú chồn tuyết."
+  },
+  {
+    "block_id": 17,
+    "vi_start_line": 161,
+    "vi_end_line": 169,
+    "jp_text": "尻尾をピンと立て少し緊張する大日向教授に言う。\n\n「悪い気はしなかった。友達でいい」\n\n「私と友達になってくれるんですか？」\n\n「まあ、そう」\n\n「ありがとうございます！　仲良くしましょう！」",
+    "vi_text": "Nhìn chiếc đuôi dựng thẳng đứng đầy vẻ căng thẳng của Giáo sư Ohinata, tôi cất lời:\n\n\"Tôi không thấy phiền đâu. Làm bạn cũng được.\"\n\n\"Anh đồng ý làm bạn với em thật ạ?\"\n\n\"Ừ thì, đại khái vậy.\"\n\n\"Em cảm ơn anh nhiều lắm! Chúng ta hãy hòa thuận với nhau nhé!\""
+  },
+  {
+    "block_id": 18,
+    "vi_start_line": 171,
+    "vi_end_line": 177,
+    "jp_text": "大日向教授は心底嬉しそうにピョンピョン跳びはねて大喜びした。\n\n可愛い。\n\nこの可愛い生き物がこんなに喜ぶなら、友達でいいか。\n\nでも一つ問題もある。",
+    "vi_text": "Giáo sư Ohinata nhảy tâng tâng mừng rỡ từ tận đáy lòng.\n\nĐáng yêu thật.\n\nNếu sinh vật đáng yêu này đã vui đến mức ấy, thôi thì làm bạn cũng tốt.\n\nNhưng vẫn còn một vấn đề."
+  },
+  {
+    "block_id": 19,
+    "vi_start_line": 179,
+    "vi_end_line": 187,
+    "jp_text": "俺はウンウン頷いて満足気な青の魔女に言った。\n\n「大日向教授と友達になるとさあ、お前との関係見直さないといけないんだよな」\n\n「おい、今度は何を言い出すつもりだ……？」\n\n「いやお前と俺はけっこう友達レベル高いじゃん？　いま友達になった大日向教授とお前じゃ、こう、親密度？　が違うのに、同じ『友達』って言葉で一括りにするのはおかしいだろ？」\n\n「なんだそんな話か。大利は難しく考えすぎだ。同じ友達でいいだろう？　友達にも色々あるんだから」",
+    "vi_text": "Tôi quay sang bảo Lam Phù Thủy, người đang gật gù ra chiều hài lòng:\n\n\"Nếu làm bạn với Giáo sư Ohinata thì tôi lại phải xem xét lại mối quan hệ với cô rồi đấy.\"\n\n\"Này, lần này anh lại tính nói cái gì nữa đây...?\"\n\n\"Thì chẳng phải cấp độ bạn bè giữa tôi với cô cao hơn hẳn sao? Cô với Giáo sư Ohinata vừa mới kết bạn đây rõ ràng có mức độ thân thiết khác nhau, thế mà cứ gom chung vào một chữ 'bạn bè' thì nghe vô lý quá đúng không?\"\n\n\"Tưởng chuyện gì. Oori suy nghĩ phức tạp quá rồi đấy. Cùng là bạn bè thì có làm sao đâu? Bạn bè cũng có năm bảy kiểu mà.\""
+  },
+  {
+    "block_id": 20,
+    "vi_start_line": 189,
+    "vi_end_line": 197,
+    "jp_text": "「いや納得いかない。だから今日から青の魔女は俺の親友ベストフレンドな」\n\n俺の言葉に青の魔女は固まった。\n\nこいつよく固まるな。仮面のせいで時々何考えてるか分からん。\n\n「…………。親友か。私は構わない。が、友達から親友に変わったなら、いつかもっと別の関係性になる可能性も考慮しておく事だな」\n\n「え。親友より上あったっけ？」",
+    "vi_text": "\"Không, tôi thấy không thỏa đáng. Thế nên từ hôm nay Lam Phù Thủy sẽ là bạn thân nhất best friend của tôi.\"\n\nTrước câu nói của tôi, Lam Phù Thủy bỗng sững người.\n\nCô này hay đứng hình thật đấy. Chiếc mặt nạ che mất khiến nhiều lúc tôi chẳng biết cô ấy đang nghĩ gì.\n\n\"......... Bạn thân à. Tôi thì không phiền đâu. Nhưng từ bạn bè chuyển thành bạn thân rồi, thì anh cũng nên cân nhắc đến khả năng một ngày nào đó sẽ phát triển thành một mối quan hệ khác đi đấy nhé.\"\n\n\"Hả. Trên bạn thân mà còn có cái khác nữa cơ à?\""
+  },
+  {
+    "block_id": 21,
+    "vi_start_line": 199,
+    "vi_end_line": 207,
+    "jp_text": "「分からないならいい。それより、親友になったなら青の魔女呼びは他人行儀だろう。いい加減苗字か名前で呼べ」\n\n「あー、それもそうか。クセで呼んでたわ。青、青、青なんだっけ？　青森？　青木？　お前ん家の表札に書いてあるやつだよな？」\n\n「青山だよ。青山ヒヨリだ」\n\n「じゃ、ヒヨリで」\n\n「そんなにアッサリ名前の方でいくのか……お前の距離感は一体どうなっている？　まったく」",
+    "vi_text": "\"Không hiểu thì thôi. Mà này, đã là bạn thân rồi thì gọi 'Lam Phù Thủy' nghe xa cách quá đấy. Mau gọi tôi bằng họ hoặc tên đi.\"\n\n\"À, ừ nhỉ. Do quen miệng nên cứ gọi thế. Lam, Lam, Lam gì ấy nhỉ? Aomori? Aoki? Cái tên ghi trên biển hiệu trước cửa nhà cô đúng không?\"\n\n\"Aoyama. Tôi là Aoyama Hiyori.\"\n\n\"Vậy gọi Hiyori nhé.\"\n\n\"Chọn ngay tên riêng nhẹ tênh thế à... Cái cảm thức về khoảng cách của anh rốt cuộc là kiểu gì vậy? Thật là.\""
+  },
+  {
+    "block_id": 22,
+    "vi_start_line": 209,
+    "vi_end_line": 217,
+    "jp_text": "ぶつぶつ言い始めた青の魔女改めヒヨリの袖を引き、まだぴょんぴょんしているオコジョを片手でキャッチして腕に抱きかかえ、俺はウキウキで家の中に入った。\n\n三人いるし、居間でトランプしようぜ！　二人でやれるトランプゲーってけっこう限られててつまんなかったんだよな。ボードゲームも三人いると遊びの幅が広がってイイ。\n\n友達増えてよかった～。でもこれ以上は増えなくていいな。\n\nそれから俺達は午前中をめいっぱいトランプやボードゲームで遊んだ。\n\n大日向教授はトランプもボードゲームも強かった。ムーブが強いのももちろんだが、口プが強い。",
+    "vi_text": "Tôi kéo tay áo của Lam Phù Thủy, à không, giờ là Hiyori, khi cô ấy đang lầm bầm cằn nhằn, rồi một tay túm gọn chú chồn tuyết vẫn đang nhảy tót tót bế vào lòng, hí hửng bước vào trong nhà.\n\nCó ba người rồi, ra phòng khách chơi bài tây thôi nào! Mấy trò bài tây chơi hai người khá hạn chế nên chán phèo. Board game có ba người chơi thì độ phong phú cũng tăng lên, thích thật.\n\nCó thêm bạn bè vui ghê. Nhưng thôi, không cần tăng thêm ai nữa đâu.\n\nSau đó, chúng tôi dành trọn cả buổi sáng để chơi bài tây và board game.\n\nGiáo sư Ohinata chơi bài tây hay board game đều cực kỳ cừ khôi. Những nước đi sắc sảo đã đành, mà đòn tâm lý của cô bé cũng vô cùng lợi hại."
+  },
+  {
+    "block_id": 23,
+    "vi_start_line": 219,
+    "vi_end_line": 227,
+    "jp_text": "一見してお互いに利益があるような提案を呑んで言う通りにすると、いつの間にか大日向教授が勝っているのだ。かといって大日向教授の要求を突っぱねても、なぜか勝てない。強くねぇ？　無理じゃん。\n\n腹いせにジェンガと双六で無双したが、全てのゲームで２位か３位しかとれなかったヒヨリはスネてしまった。実際は１回ボードゲームで１位になれたのだが、「接待プレイだ！」と無垢なオコジョにキレて本人から無効試合を言い出したのでノーカウントだ。\n\n実際に接待プレイだったのかどうかは分からない。もしそうだったとしたら接待が上手すぎる。\n\n昼飯は簡単に鮎の塩焼きと釜炊きご飯、きゅうりの浅漬けと味噌汁にした。全部自家製だ。\n\nヒヨリはちょいちょい昼飯を食いに来ているのでノーリアクションだったが、オコジョは大袈裟に喜びながら小皿によそった和食に顔を突っ込んでいた。",
+    "vi_text": "Cứ mỗi lần chấp nhận một đề xuất thoạt nhìn có lợi cho cả đôi bên rồi làm theo lời cô bé, chẳng biết từ lúc nào Giáo sư Ohinata đã giành phần thắng. Ngược lại, dù có khăng khăng cự tuyệt các yêu cầu của giáo sư thì chẳng hiểu sao tôi vẫn không thắng nổi. Quá mạnh luôn ấy chứ? Chơi sao lại được.\n\nĐể xả giận, tôi càn quét không đối thủ trong trò Jenga và Sugoroku, khiến Hiyori, người chỉ toàn về nhì hoặc về ba trong tất cả các trò chơi, dỗi ra mặt. Thực ra cô ấy từng về nhất một lần trong một ván board game, nhưng lại đùng đùng nổi giận với chú chồn tuyết ngây thơ rồi bảo \"Nhường nhau rõ ràng!\", tự đòi hủy bỏ kết quả ván đấu nên ván đó không được tính.\n\nThực tế có phải là nhường nhịn hay không thì tôi chịu. Nếu đúng là nhường thật thì trình độ nhường của con bé phải gọi là thượng thừa.\n\nBữa trưa được chuẩn bị đơn giản với cá ayu nướng muối, cơm nấu nồi gang, dưa chuột muối xổi và súp miso. Toàn bộ đều là đồ nhà làm.\n\nHiyori thỉnh thoảng vẫn ghé qua ăn trưa nên chẳng có phản ứng gì đặc biệt, nhưng chú chồn tuyết thì hớn hở ra mặt, cắm cúi cả khuôn mặt nhỏ vào đĩa đồ ăn Nhật được chia phần."
+  },
+  {
+    "block_id": 24,
+    "vi_start_line": 229,
+    "vi_end_line": 237,
+    "jp_text": "うまかろう、うまかろう。俺の料理は上手いし美味いのだ。俺は小学校の家庭科の授業で生まれて初めて包丁を握った時、リンゴの兎（リアル仕様）を作って先生を絶句させた事だってあるんだぞ。器用クラスタに料理下手はいないのだ。\n\n飯を食い終わって満腹になった俺達は、なんとなくゲームをする雰囲気ではなく、ちょっとのんびりしようという流れになった。\n\n食後のお茶（茶葉は大日向教授が持ってきてくれていた）を呑みながら、大日向教授の近況を聞く。\n\n「教授さあ、忙しいイメージあるけど今日は暇なん？」\n\n「大丈夫ですよ。今日は一日時間を空けました」",
+    "vi_text": "Ngon chứ gì, ngon chứ gì! Tay nghề nấu nướng của tôi vừa khéo léo lại vừa ngon miệng mà. Hồi tiểu học trong tiết nữ công gia chánh, lần đầu tiên cầm dao làm bếp tôi còn gọt một con thỏ bằng táo (phiên bản siêu thực) khiến giáo viên phải câm nín luôn cơ đấy. Đã thuộc hệ khéo tay thì làm gì có ai nấu ăn dở.\n\nĐánh chén no nê xong xuôi, bầu không khí chơi bời tự nhiên lắng xuống, mọi người chuyển sang trạng thái nghỉ ngơi thư thả.\n\nVừa nhâm nhi tách trà sau bữa ăn (trà khô do Giáo sư Ohinata mang tới), tôi vừa hỏi thăm tình hình gần đây của cô bé.\n\n\"Này giáo sư, tôi cứ nghĩ em bận lắm cơ, hôm nay rảnh rỗi thế à?\"\n\n\"Không sao đâu ạ. Hôm nay em đã dành trọn cả ngày để trống lịch trình rồi.\""
+  },
+  {
+    "block_id": 25,
+    "vi_start_line": 239,
+    "vi_end_line": 247,
+    "jp_text": "「じゃ、やっぱ普段は忙しいんだ」\n\n「そうですね。多忙な方だと思います」\n\n「最近は何やってんの？　授業やって、研究やって？」\n\n「うーん。そうですね、最近やってる事で面白いのは……」\n\nオコジョはちっちゃな腕を組んで考えた。",
+    "vi_text": "\"Vậy tính ra bình thường vẫn bận rộn lắm nhỉ.\"\n\n\"Dạ vâng. Em nghĩ mình cũng thuộc diện khá bận đấy ạ.\"\n\n\"Dạo này em làm những gì thế? Giảng dạy, rồi nghiên cứu à?\"\n\n\"Ưm. Để xem nào, chuyện thú vị em đang làm gần đây là...\"\n\nChú chồn tuyết khoanh hai cẳng trước nhỏ xíu lại suy nghĩ."
+  },
+  {
+    "block_id": 26,
+    "vi_start_line": 249,
+    "vi_end_line": 257,
+    "jp_text": "そこに仮面をズラしてお茶を啜っていたヒヨリが話を振る。\n\n「私が知ってる中だと無名叙事詩は面白かったな。大利にも話してあげたら？」\n\n「ほう？　無名叙事詩……！」\n\n何のことやら分からんが、名前の響きだけでもうオモロい。\n\n中学生の頃の感性が蘇ってくるようだ。「無名」とか「無双」という単語に心躍らせたあの頃。興味ありますねぇ！",
+    "vi_text": "Thấy vậy, Hiyori đang kéo lệch mặt nạ nhấp ngụm trà liền góp chuyện:\n\n\"Trong số những thứ tôi biết thì Sử thi Vô danh nghe khá thú vị đấy. Sao em không kể cho Oori nghe đi?\"\n\n\"Hửm? Sử thi Vô danh...!\"\n\nChẳng biết là thứ gì, nhưng chỉ nghe cái tên thôi đã thấy cuốn hút rồi.\n\nCảm xúc thời học sinh cấp hai như trỗi dậy trong tôi. Cái thời mà những từ ngữ như \"Vô danh\" hay \"Vô song\" từng làm trái tim tôi rộn ràng. Nghe là thấy hứng thú rồi đấy!"
+  },
+  {
+    "block_id": 27,
+    "vi_start_line": 259,
+    "vi_end_line": 267,
+    "jp_text": "「興味ありますか？　じゃあ、ざっとお話しましょうか。\n\n無名叙事詩仮説というのは、魔法言語学の根幹に関わるかも知れない仮説です。この仮説は、東北狩猟組合と北海道魔獣農場の使者さんたちを通して、魔法詠唱文のサンプルが増えた事で見えてきたものです」\n\n曰く、魔法の詠唱文の中に時系列や繋がりが窺えるものがあったそうだ。\n\nある魔法の詠唱内容と、別の魔法の詠唱内容がリンクしている。その魔法効果も関連性がある。\n\nこの事から、数多の魔法詠唱文は実は何か一つの大きな文章からの抜粋なのではないかと推測された。",
+    "vi_text": "\"Anh có hứng thú ạ? Vậy để em kể sơ qua cho anh nghe nhé.\n\nGiả thuyết Sử thi Vô danh là một giả thuyết có thể liên quan đến tận gốc rễ của ngành ngôn ngữ học ma pháp. Giả thuyết này dần hé lộ khi các mẫu câu niệm chú ma pháp tăng lên nhờ những sứ giả từ Hiệp hội Thợ săn Tohoku và Nông trang Ma thú Hokkaido mang tới.\"\n\nNghe kể, trong các câu niệm chú ma pháp có những điểm gợi ý về trình tự thời gian và mối liên kết với nhau.\n\nNội dung niệm chú của một ma pháp này lại liên kết với nội dung niệm chú của một ma pháp khác. Hiệu quả ma pháp của chúng cũng có sự tương quan mật thiết.\n\nTừ phát hiện này, người ta suy đoán rằng vô số câu niệm chú ma pháp thực chất chỉ là những đoạn trích từ một áng văn đồ sộ duy nhất."
+  },
+  {
+    "block_id": 28,
+    "vi_start_line": 269,
+    "vi_end_line": 277,
+    "jp_text": "「仮説提唱の一番大きなキッカケになったのは、呪殺呪文と反射呪文です。\n\n相手を呪い殺す呪殺呪文というものがありまして、その呪文はこうです。\n\n君を愛しているナトゥ・ヤウェ。でもデンニェ僕はクララ悪魔だからバァィエン、これがフクシッワ僕のクララ愛の形なんだよフィフィ・ヤウェ」\n\n言いながら、教授はメモ用紙に呪文の和訳を書いた。\n\n和訳を読み、ドン引きする。この詠唱文で効果が呪殺なのエグくね？",
+    "vi_text": "\"Cơ duyên lớn nhất để đề xuất giả thuyết này chính là thần chú nguyền chết và thần chú phản xạ.\n\nCó một loại thần chú nguyền rủa đối phương đến chết gọi là chú nguyền chết, và câu niệm chú ấy như thế này:\n\nTa yêu người Natu Yawe. Nhưng Den-nye vì ta là Kurara ác ma Ba-ien, nên đây chính là Fukushi-wa hình hài tình yêu Kurara của ta Fifi Yawe.\"\n\nVừa nói, giáo sư vừa viết bản dịch tiếng Nhật của câu thần chú ra một tờ giấy ghi chú.\n\nĐọc xong bản dịch, tôi không khỏi rùng mình ngán ngẩm. Câu niệm chú thế này mà hiệu quả lại là nguyền chết, nghe rợn người quá vậy?"
+  },
+  {
+    "block_id": 29,
+    "vi_start_line": 279,
+    "vi_end_line": 287,
+    "jp_text": "「悪魔やべぇな。愛情歪み過ぎだろ」\n\n「私もそれはちょっと思いました。それで、北海道魔獣農場の魔女さんが使う、魔法反射魔法の呪文がこうです。\n\n誰よりもンシュォンまずウータッ自分をほにゃらら愛しなさいヤーウェ」\n\n言いながら、教授は呪殺呪文和訳の下に反射呪文和訳を書いた。\n\n並べて見ると確かに関連性というか、やりとりが鮮明に分かる。",
+    "vi_text": "\"Tên ác ma này ghê thật đấy. Tình yêu gì mà méo mó vặn vẹo thế không biết.\"\n\n\"Em cũng từng nghĩ y như anh vậy. Và đây là câu thần chú của ma pháp phản xạ ma pháp do một nữ phù thủy ở Nông trang Ma thú Hokkaido sử dụng:\n\nTrước hết Uutak hãy yêu thương lấy Nshon bản thân mình honyarara hơn bất kỳ ai Yaawe.\"\n\nVừa nói, giáo sư vừa viết bản dịch của câu chú phản xạ ngay phía dưới bản dịch của câu chú nguyền chết.\n\nĐặt cạnh nhau thế này, quả thực thấy rõ sự liên quan, hay nói đúng hơn là một cuộc đối đáp sống động."
+  },
+  {
+    "block_id": 30,
+    "vi_start_line": 289,
+    "vi_end_line": 297,
+    "jp_text": "まず、\n\n「君を愛している。でも僕は悪魔だから、これが僕の愛の形なんだよ」\n\nとほざきながら、悪魔が誰かを呪い殺そうとする。\n\nそれに対し、呪いをかけられた誰かが\n\n「誰よりもまず自分を愛しなさい」",
+    "vi_text": "Trước tiên,\n\n\"Tôi yêu em. Nhưng vì tôi là ác ma, nên đây chính là hình hài tình yêu của tôi.\"\n\nVừa lảm nhảm những lời ấy, tên ác ma vừa định nguyền chết một ai đó.\n\nĐáp lại lời ấy, người bị nguyền rủa khuyên nhủ:\n\n\"Trước hết hãy yêu thương lấy chính mình hơn bất kỳ ai.\""
+  },
+  {
+    "block_id": 31,
+    "vi_start_line": 299,
+    "vi_end_line": 307,
+    "jp_text": "と説いて、歪んだ愛情と一緒に呪いを反射して悪魔に返しているのだ。\n\n「これさあ。悪魔が告白して、告白された誰か、たぶん聖職者的な奴に振られてるだろ。聖職者が言いそうな内容だし」\n\n「そう。まさにそれなんです！　会話の受け答えとしても成り立っていますし、魔法の効果としても呪殺を反射している事になります。\n\nこの呪文を使っている魔女さんは、なぜ自分を愛しなさいという内容の呪文が魔法反射になるのか首を傾げていたそうです。でも、呪殺魔法の詠唱文を踏まえて考えるとこれ以上ないほど明白でしょう？」\n\n「はーっ。なるほどなあ」",
+    "vi_text": "Và thế là cùng với tình yêu méo mó kia, lời nguyền bị phản xạ dội ngược trở lại tên ác ma.\n\n\"Cái này nhé. Chẳng phải là ác ma đi tỏ tình, rồi bị người được tỏ tình, chắc là một giáo sĩ nào đấy, từ chối thẳng thừng sao? Giọng điệu nghe đậm chất mấy vị tu sĩ hay nói còn gì.\"\n\n\"Dạ vâng! Đúng chính xác là như vậy đấy ạ! Xét về mặt hội thoại thì đây hoàn toàn là một màn đối đáp, mà xét về hiệu quả ma pháp thì nó cũng phản xạ lại phép nguyền chết.\n\nNữ phù thủy sử dụng câu thần chú này nghe nói từng thắc mắc mãi không hiểu vì sao một câu chú mang nội dung 'hãy yêu thương chính mình' lại có tác dụng phản xạ ma pháp. Nhưng nếu đối chiếu với câu niệm chú của ma pháp nguyền chết, mọi chuyện chẳng phải đã rõ như ban ngày rồi sao?\"\n\n\"Hàa. Hóa ra là vậy.\""
+  },
+  {
+    "block_id": 32,
+    "vi_start_line": 309,
+    "vi_end_line": 317,
+    "jp_text": "めちゃくちゃ面白い。\n\n詠唱文の和訳って詩的だなーとは思ってたんだよな。\n\nでもそれがマジで詩というか、詩的な文章の一部だとは考えもしなかった。\n\n言われてみればそうとしか思えないのに。\n\n「魔法言語学科では、全ての魔法詠唱文は一つの叙事詩から引用されているという学説が主流です。このタイトルの分からない壮大な叙事詩を、私達は仮に『無名叙事詩』と呼んでいるのです」",
+    "vi_text": "Thú vị ghê gớm.\n\nTôi vốn vẫn luôn nghĩ bản dịch của những câu niệm chú nghe thật giàu chất thơ.\n\nThế nhưng tôi chưa từng nghĩ rằng chúng thực sự là thơ, hay là một phần trích ra từ một áng văn thi vị nào đó.\n\nĐến khi được chỉ ra rồi thì thấy quả nhiên chẳng còn cách giải thích nào khác.\n\n\"Ở Khoa Ngôn ngữ Ma pháp, giả thuyết cho rằng toàn bộ các câu niệm chú ma pháp đều được trích dẫn từ một thiên sử thi duy nhất đang là trường phái chủ lưu. Thiên sử thi tráng lệ chưa rõ tiêu đề ấy được chúng em tạm gọi là 'Sử thi Vô danh'.\""
+  },
+  {
+    "block_id": 33,
+    "vi_start_line": 319,
+    "vi_end_line": 327,
+    "jp_text": "「最高か？　そのネーミングした奴に杖贈ってやりたいわ」\n\n「あはは、伝えておきますね」\n\n詠唱文から窺い知れる無名叙事詩は断片的過ぎて、全貌はまだ全然分かっていない。\n\nただ、悪魔と聖職者が登場して、物語の途中で王様になる人がいる、という事だけは確からしい。\n\n全ての魔法の源泉になっている無名叙事詩。読みた過ぎる。",
+    "vi_text": "\"Đỉnh chóp thế? Tôi muốn tặng ngay một cây trượng cho người nghĩ ra cái tên đó đấy.\"\n\n\"A ha ha, em sẽ chuyển lời lại giúp anh nhé.\"\n\nNhững manh mối về Sử thi Vô danh hé lộ qua các câu niệm chú vẫn còn quá manh mún, toàn cảnh câu chuyện hiện vẫn là một ẩn số.\n\nChỉ có điều dường như chắc chắn một điều rằng trong đó có sự xuất hiện của ác ma và giáo sĩ, rồi giữa câu chuyện sẽ có một người trở thành Quốc vương.\n\nThiên sử thi vô danh cội nguồn của mọi ma pháp. Muốn đọc quá đi mất."
+  },
+  {
+    "block_id": 34,
+    "vi_start_line": 329,
+    "vi_end_line": 337,
+    "jp_text": "「無名叙事詩の全文が分かったら教えてくれ。めちゃ興味あるわ」\n\n「はい、もちろん。私としては、無名叙事詩の内容を解き明かす事が、グレムリン災害を引き起こしたシャンタク座流星群の来歴を解き明かす事になるのではないかと期待しています。既に起きてしまった災害ですが、二度目、三度目が無いとは限らないですし。原因を知っておくに越した事はありません。\n\n……それに実は私も、無名叙事詩の全文が知りたくてたまりません！」\n\n「私が知ってる凍結魔法の詠唱文はけっこう悲しげなんだが、救いはあるんだろうか？」\n\n「げー、そうか、バッドエンド叙事詩ってパターンもあるのか。それはなんかヤだな」",
+    "vi_text": "\"Khi nào tìm ra toàn văn Sử thi Vô danh thì nhớ bảo tôi với nhé. Tôi tò mò ghê lắm đấy.\"\n\n\"Vâng, chắc chắn rồi ạ. Bản thân em rất kỳ vọng rằng việc giải mã nội dung Sử thi Vô danh sẽ giúp làm sáng tỏ nguồn gốc của trận mưa sao băng chòm Shantak, thứ đã châm ngòi cho thảm họa Gremlin. Dù thảm họa đã xảy ra rồi, nhưng chẳng ai dám chắc sẽ không có lần thứ hai hay lần thứ ba. Nắm được nguyên nhân thì vẫn tốt hơn cả.\n\n...Và thực ra chính em cũng đang nóng lòng muốn biết toàn bộ câu chuyện Sử thi Vô danh đến phát cuồng đây ạ!\"\n\n\"Câu niệm chú ma pháp đóng băng mà tôi biết nghe có vẻ khá bi thương, liệu kết cục có sự cứu rỗi nào không nhỉ?\"\n\n\"Ối, ra là vậy à, cũng có khả năng đây là một thiên sử thi kết thúc bi kịch sao. Nghe thế chán chết.\""
+  },
+  {
+    "block_id": 35,
+    "vi_start_line": 339,
+    "vi_end_line": 347,
+    "jp_text": "「どうなんでしょう？　単なるバッドエンドは無いと思います。バッドエンドだとしても少なくとも何かしらの教訓的内容は含まれているでしょうね。もちろんハッピーエンドの叙事詩だと私は嬉しいです」\n\n俺達はそれからしばらく、無名叙事詩の謎について大盛り上がりした。\n\n魔石やグレムリンの加工は奥が深い。\n\nしかし、魔法言語学も大概奥深い。\n\nこれからの研究の進歩に期待だ。",
+    "vi_text": "\"Ai mà biết được chứ? Em nghĩ chắc không đơn thuần chỉ là kết cục bi thảm đâu. Kể cả có là bad end đi chăng nữa thì ít nhất cũng sẽ ẩn chứa nội dung mang tính bài học nào đó. Nhưng dĩ nhiên nếu là một bản sử thi có hậu thì em sẽ vui lắm.\"\n\nChúng tôi sau đó đã hào hứng bàn luận rôm rả một hồi lâu về những bí ẩn xoay quanh Sử thi Vô danh.\n\nGia công ma thạch và Gremlin vốn đã vô cùng sâu sắc.\n\nThế nhưng, ngôn ngữ học ma pháp cũng ảo diệu chẳng kém phần.\n\nThật đáng để mong chờ vào những bước tiến nghiên cứu sắp tới."
+  }
+]

@@ -1,0 +1,167 @@
+{
+  "agent": "novel-editor",
+  "chapter": 37,
+  "summary": "Bản dịch chương 37 nhìn chung bám sát diễn biến và ngữ điệu đời thường của các nhân vật, song vẫn còn một số lỗi dịch sai nghĩa từ tượng hình (xù xì, siêu thực), lạm dụng từ phong vị kiếm hiệp / cổ trang (đạo lý, thượng thừa, ảo diệu, ta - người) và diễn đạt lê thê so với bản gốc.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 19,
+      "current_text": "Vi khuẩn và ký sinh trùng không bị tiêu diệt thì chẳng thể tạo ra phân hữu cơ tốt.",
+      "proposed_text": "Vi khuẩn và ký sinh trùng không bị tiêu diệt thì không thành phân ủ tốt được.",
+      "reason": "Bản gốc là chuỗi móc xích dứt khoát (A thì B, B thì C). Câu dịch dùng 'chẳng thể tạo ra phân hữu cơ tốt' vừa dài dòng vừa làm mất đi nhịp móc xích mộc mạc của nguyên tác ('良い堆肥にならない').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 29,
+      "current_text": "Trong lúc vừa chăm sóc đồng lúa, vừa mày mò thiết kế một cỗ máy cơ quan bán tự động tận dụng vật liệu cách nhiệt, áp suất hơi nước và lò than để giữ nhiệt độ bên trong thùng ủ luôn ổn định, một lá thư từ Giáo sư Ohinata gửi tới nơi.",
+      "proposed_text": "Trong lúc vừa chăm sóc đồng lúa, vừa mày mò thiết kế một thiết bị cơ học bán tự động tận dụng vật liệu cách nhiệt, áp suất hơi nước và lò than để giữ nhiệt độ bên trong thùng ủ luôn ổn định, một lá thư từ Giáo sư Ohinata gửi tới nơi.",
+      "reason": "Cụm 'cỗ máy cơ quan bán tự động' là lối dịch chép thô Hán-Việt cho từ '絡繰り仕掛け' (cơ cấu/thiết bị cơ học). Sửa thành 'thiết bị cơ học bán tự động' giúp câu văn gãy gọn và thuần Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 33,
+      "current_text": "Giáo sư Ohinata vốn hiểu rất rõ chứng ngại con người của tôi nên luôn hết sức ý tứ trong chuyện này. Đang tự hỏi rốt cuộc có chuyện gì mà cô bé lại nói ra điều ấy, tôi đọc tiếp thì thấy viết: \"Em đã ổn định hóa thành công ma pháp biến thân\".",
+      "proposed_text": "Giáo sư Ohinata vốn hiểu rất rõ chứng ngại con người của tôi nên luôn hết sức ý tứ trong chuyện này. Đang tự hỏi rốt cuộc có chuyện gì mà cô bé lại nói ra điều ấy, tôi đọc tiếp thì thấy viết: \"Em đã có thể duy trì ổn định ma pháp biến thân\".",
+      "reason": "Cụm 'đã ổn định hóa thành công ma pháp biến thân' mang nặng mùi Translationese kỹ thuật (dịch cứng chữ '安定化に成功した'). Trong ngữ cảnh thư từ bạn bè, nên diễn đạt mộc mạc tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 41,
+      "current_text": "Nếu không phải dạng người mà biến thành một chú chồn tuyết nhỏ nhắn, xù xì và đáng yêu đến thăm thì tôi chẳng có lý do gì để từ chối cả. Tôi hí hửng viết thư hồi đáp nhiệt liệt chào đón.",
+      "proposed_text": "Nếu không phải dạng người mà biến thành một chú chồn tuyết nhỏ nhắn, lông xù mềm mại và đáng yêu đến thăm thì tôi chẳng có lý do gì để từ chối cả. Tôi hí hửng viết thư hồi đáp nhiệt liệt chào đón.",
+      "reason": "Dịch sai ngữ nghĩa từ tượng hình: 'フワフワ' (fuwafuwa) là mềm mại, bồng bềnh, mượt mà của lông thú nhỏ; dịch thành 'xù xì' tạo cảm giác gồ ghề thô ráp, sai lệch hoàn toàn với hình ảnh đáng yêu của chồn tuyết.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 43,
+      "current_text": "Người đưa thư là Lam Phù Thủy cũng đã được tận mắt chứng kiến màn biến thân của giáo sư từ trước, lại còn tấm tắc khen ngợi: \"Kei-chan lúc biến thành chồn tuyết cũng đáng yêu lắm\", thế nên tôi lại càng mong đợi khôn nguôi.",
+      "proposed_text": "Người đưa thư là Lam Phù Thủy cũng đã được tận mắt chứng kiến màn biến thân của giáo sư từ trước, lại còn tấm tắc khen ngợi: \"Kei-chan lúc biến thành chồn tuyết cũng đáng yêu lắm\", thế nên tôi lại càng háo hức không chịu nổi.",
+      "reason": "'Mong đợi khôn nguôi' là cách diễn đạt văn học cũ, sến sẩm (vi phạm anti-ai-guide.md). Câu gốc 'なおさら楽しみで仕方ない' chỉ tâm trạng háo hức, mong chờ đến không chịu nổi của nhân vật.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 6,
+      "line_approx": 55,
+      "current_text": "Trước ngực cơ thể chồn tuyết với bộ lông bóng mượt, chiếc mặt dây chuyền bùa hộ mệnh locket amulet được thu ngắn sợi dây chuyền đang khẽ đung đưa.",
+      "proposed_text": "Trước khuôn ngực lông mượt của thân hình chồn tuyết, chiếc mề đay bùa hộ mệnh Amulet đã được thu ngắn sợi dây xích đang khẽ đung đưa.",
+      "reason": "Bản dịch bị bôi chữ và lặp từ luẩn quẩn ('mặt dây chuyền... locket amulet... sợi dây chuyền'). Tinh gọn lại bằng cách dùng 'mề đay bùa hộ mệnh Amulet' và 'sợi dây xích' giúp câu văn thoát ý và thanh thoát.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 61,
+      "current_text": "Ngoài yêu cầu làm thành dạng mặt dây chuyền locket để lồng ảnh người cha quá cố vào bên trong, cô bé còn yêu cầu làm sao để có thể điều chỉnh độ dài sợi dây chuyền ngắn lại.",
+      "proposed_text": "Ngoài nguyện vọng làm thành dạng mề đay locket để lồng ảnh của bố vào bên trong, cô bé còn muốn có thể thu ngắn sợi dây đeo lại.",
+      "reason": "Bản dịch tự ý chèn thêm chữ 'quá cố' không có trong nguyên tác ('父の写真'), đồng thời lặp đi lặp lại từ 'yêu cầu' và 'dây chuyền' gây nặng nề.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 105,
+      "current_text": "Khi tôi thốt ra nỗi thắc mắc tận đáy lòng, Lam Phù Thủy đứng quan sát bên cạnh lại gật đầu lia lịa một cách vô cùng bất lịch sự.",
+      "proposed_text": "Khi tôi thẳng thắn thốt ra nỗi thắc mắc từ tận đáy lòng, Lam Phù Thủy đứng quan sát bên cạnh lại gật đầu thật sâu một cách vô cùng bất lịch sự.",
+      "reason": "Dịch sai sắc thái cử chỉ: '深々と頷いた' là gật đầu dứt khoát, chậm rãi và sâu sắc (tỏ vẻ chí lý/đồng tình hoàn toàn). Dịch thành 'gật đầu lia lịa' (gật liên tục nhiều lần) làm biến dạng sắc thái hài hước điềm tĩnh của Lam Phù Thủy.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 9,
+      "line_approx": 121,
+      "current_text": "Người thông minh kiệt xuất như Giáo sư Ohinata mà lại nói ra những điều khó hiểu đến thế, nên tôi đành hỏi ý kiến của người thứ ba.",
+      "proposed_text": "Giáo sư Ohinata vốn rất thông minh mà lại nói ra những điều khó hiểu đến thế, nên tôi đành hỏi ý kiến của người thứ ba.",
+      "reason": "Tự ý chèn thêm tính từ khoa trương đao to búa lớn 'kiệt xuất' làm biến tấu phong cách mộc mạc của Kenji ('聡明なはずの大日向教授'). Lược bỏ để trả về sự giản dị sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 125,
+      "current_text": "\"Chẳng có đạo lý nào đâu. Tóm lại, Kei-chan là một cô bé rất thân thiện và thích kết giao xã hội. Chuyện đó anh cũng biết rồi còn gì? Dù đối phương có là một tên hết thuốc chữa như Oori thì con bé vẫn muốn làm bạn, và sẵn sàng nỗ lực vì điều đó.\"",
+      "proposed_text": "\"Chẳng có lý lẽ nào ở đây đâu. Tóm lại, Kei-chan là một cô bé rất thân thiện và thích giao lưu xã hội. Chuyện đó anh cũng biết rồi còn gì? Dù đối phương có là một tên hết thuốc chữa như Oori thì con bé vẫn muốn làm bạn, và sẵn sàng nỗ lực vì điều đó.\"",
+      "reason": "Dùng từ 'đạo lý' cho '理屈はない' mang nặng phong vị cổ trang/tiên hiệp/phim chưởng (Trụ cột 3). Ở đây Hiyori chỉ nói về lý lẽ, logic tâm lý đời thường.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 11,
+      "line_approx": 141,
+      "current_text": "\"Anh cứ làm theo trái tim mình mách bảo đi. Tạm thời quên cái định nghĩa bạn bè của anh đi đã. Nghe Kei-chan bảo muốn làm bạn với anh, anh thấy thế nào?\"",
+      "proposed_text": "\"Anh cứ nghe theo lòng mình đi. Tạm thời quên cái định nghĩa bạn bè của anh đi đã. Nghe Kei-chan bảo muốn làm bạn với anh, anh thấy thế nào?\"",
+      "reason": "Cụm 'làm theo trái tim mình mách bảo đi' quá sến sẩm và cải lương so với câu nói mộc mạc, cộc lốc của Hiyori ('自分の心に従ったらいい'). Chuyển thành 'nghe theo lòng mình đi' cho tự nhiên.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 171,
+      "current_text": "Giáo sư Ohinata nhảy tâng tâng mừng rỡ từ tận đáy lòng.",
+      "proposed_text": "Giáo sư Ohinata nhảy cẫng lên mừng rỡ từ tận đáy lòng.",
+      "reason": "Lạm dụng từ tượng hình sai ngữ cảnh: 'nhảy tâng tâng' không phải từ chuẩn để miêu tả động vật vui mừng nhảy cẫng lên ('ピョンピョン跳びはねて'). Sửa thành 'nhảy cẫng lên' vừa đúng tiếng Việt vừa sống động.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 13,
+      "line_approx": 201,
+      "current_text": "\"À, ừ nhỉ. Do quen miệng nên cứ gọi thế. Lam, Lam, Lam gì ấy nhỉ? Aomori? Aoki? Cái tên ghi trên biển hiệu trước cửa nhà cô đúng không?\"",
+      "proposed_text": "\"À, ừ nhỉ. Do quen miệng nên cứ gọi thế. Ao, Ao, Ao gì ấy nhỉ? Aomori? Aoki? Cái tên ghi trên biển hiệu trước cửa nhà cô đúng không?\"",
+      "reason": "Lỗi lệch pha ngữ âm: Kenji đang cố nhớ họ của Hiyori bắt đầu bằng chữ 'Ao' trong 'Ao no Majo' nên mới đoán 'Aomori? Aoki? Aoyama'. Bản dịch để 'Lam, Lam, Lam gì ấy nhỉ?' rồi câu sau lại đoán họ tiếng Nhật chữ A ('Aomori?') khiến ngữ cảnh đối thoại bị khựng và thiếu ăn khớp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 14,
+      "line_approx": 209,
+      "current_text": "Tôi kéo tay áo của Lam Phù Thủy, à không, giờ là Hiyori, khi cô ấy đang lầm bầm cằn nhằn, rồi một tay túm gọn chú chồn tuyết vẫn đang nhảy tót tót bế vào lòng, hí hửng bước vào trong nhà.",
+      "proposed_text": "Tôi kéo tay áo của Lam Phù Thủy, à không, giờ là Hiyori, khi cô ấy đang lầm bầm cằn nhằn, rồi một tay túm gọn chú chồn tuyết vẫn đang nhảy loi choi bế vào lòng, hí hửng bước vào trong nhà.",
+      "reason": "Dùng sai từ tượng hình: 'nhảy tót tót' không có nghĩa trong tiếng Việt khi tả hành động nhảy nhót của con vật (tót chỉ dùng trong 'đi tót', 'chạy tót'). Câu gốc 'まだぴょんぴょんしている' nên chuyển thành 'nhảy loi choi' hoặc 'nhảy tưng tưng'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 223,
+      "current_text": "Thực tế có phải là nhường nhịn hay không thì tôi chịu. Nếu đúng là nhường thật thì trình độ nhường của con bé phải gọi là thượng thừa.",
+      "proposed_text": "Thực tế có phải là nhường nhịn hay không thì tôi chịu. Nếu đúng là nhường thật thì con bé diễn khéo quá mức rồi.",
+      "reason": "Chèn từ ngữ kiếm hiệp 'thượng thừa' vào câu văn cảm thán đời thường của Light Novel ('接待が上手すぎる'). Sửa thành 'diễn khéo quá mức rồi' cho tự nhiên, đúng bản chất của '接待プレイ'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 16,
+      "line_approx": 229,
+      "current_text": "Ngon chứ gì, ngon chứ gì! Tay nghề nấu nướng của tôi vừa khéo léo lại vừa ngon miệng mà. Hồi tiểu học trong tiết nữ công gia chánh, lần đầu tiên cầm dao làm bếp tôi còn gọt một con thỏ bằng táo (phiên bản siêu thực) khiến giáo viên phải câm nín luôn cơ đấy. Đã thuộc hệ khéo tay thì làm gì có ai nấu ăn dở.",
+      "proposed_text": "Ngon chứ gì, ngon chứ gì! Tay nghề nấu nướng của tôi vừa khéo lại vừa ngon mà. Hồi tiểu học trong tiết nữ công gia chánh, lần đầu tiên cầm dao làm bếp tôi còn gọt một con thỏ bằng táo (phiên bản như thật) khiến giáo viên phải câm nín luôn cơ đấy. Đã thuộc hệ khéo tay thì làm gì có ai nấu ăn dở.",
+      "reason": "Dịch sai thuật ngữ nghệ thuật: 'リアル仕様' (phiên bản tả thực / như thật) bị dịch nhầm thành 'phiên bản siêu thực' (surrealism - trường phái nghệ thuật phi lý kỳ dị). Ở đây Kenji gọt thỏ giống như thật nên giáo viên mới ngỡ ngàng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 17,
+      "line_approx": 273,
+      "current_text": "Ta yêu người Natu Yawe. Nhưng Den-nye vì ta là Kurara ác ma Ba-ien, nên đây chính là Fukushi-wa hình hài tình yêu Kurara của ta Fifi Yawe.",
+      "proposed_text": "Tôi yêu em Natu Yawe. Nhưng Den-nye vì tôi là Kurara ác ma Ba-ien, nên đây chính là Fukushi-wa hình hài tình yêu Kurara của tôi Fifi Yawe.",
+      "reason": "Lạm dụng đại từ xưng hô cổ trang kiếm hiệp 'Ta - người' (Trụ cột 3), đồng thời gây bất nhất nghiêm trọng vì ở dòng 291 khi nhắc lại câu này, văn bản lại dịch thành 'Tôi yêu em'. Nguyên tác dùng '僕' và '君' là lời tỏ tình tình cảm thông thường.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 18,
+      "line_approx": 319,
+      "current_text": "\"Đỉnh chóp thế? Tôi muốn tặng ngay một cây trượng cho người nghĩ ra cái tên đó đấy.\"",
+      "proposed_text": "\"Đỉnh thế chứ lại? Tôi muốn tặng ngay một cây trượng cho người nghĩ ra cái tên đó đấy.\"",
+      "reason": "Lạm dụng tiếng lóng mạng xã hội hiện đại 'Đỉnh chóp' vi phạm quy tắc bảo tồn nguyên tác, không tự ý biến tấu nhân vật thành tếu táo/cà khịa mạng khi bản gốc chỉ là câu cảm thán giản dị '最高か？'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 19,
+      "line_approx": 343,
+      "current_text": "Gia công ma thạch và Gremlin vốn đã vô cùng sâu sắc.",
+      "proposed_text": "Nghề gia công ma thạch và Gremlin vốn đã có chiều sâu vô cùng.",
+      "reason": "Dùng từ không phù hợp: '奥が深い' khi nói về kỹ nghệ chế tác mang nghĩa 'có chiều sâu / uyên thâm', dịch thành 'vô cùng sâu sắc' (thường dùng cho lời nói/tính cách) nghe gượng gạo, không khớp với ngữ cảnh nghề thủ công.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 20,
+      "line_approx": 345,
+      "current_text": "Thế nhưng, ngôn ngữ học ma pháp cũng ảo diệu chẳng kém phần.",
+      "proposed_text": "Thế nhưng, ngôn ngữ học ma pháp cũng uyên thâm chẳng kém phần.",
+      "reason": "Tự ý chèn từ 'ảo diệu' mang phong vị tiên hiệp/phóng đại vào một lĩnh vực học thuật nghiêm túc, làm mất đi sự đối xứng chặt chẽ của cặp từ '奥が深い' - '大概奥深い' trong hai câu văn liền kề của tác giả.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    }
+  ]
+}

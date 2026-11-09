@@ -8,6 +8,11 @@ Kiểm tra tự động, báo cáo số dòng vi phạm kèm gợi ý sửa đ�
 
 import sys
 import os
+
+# Ngan chan tao bytecode cache (.pyc va __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+import os
 import re
 from pathlib import Path
 

@@ -36,12 +36,12 @@ Sau khi Subagent `novel-editor` hoàn tất kiểm toán và tạo file `.agents
 
 1. **Bước 1 — Sinh file giao diện HTML:**
    ```bash
-   python .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
+   python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
    ```
 2. **Bước 2 — Khởi chạy Micro Local Server trên cổng 3006 (Chạy ngầm):**
    - Main Agent dùng `run_command` với tham số `IsDaemon: true`:
    ```bash
-   python .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
+   python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
    ```
 3. **Bước 3 — Xuất báo cáo hoàn tất tổng hợp:**
    - Đưa link `http://localhost:3006` vào báo cáo hoàn tất chương để người dùng trực tiếp trải nghiệm và hiệu đính theo ý muốn.

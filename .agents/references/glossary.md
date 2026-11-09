@@ -95,6 +95,10 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 合唱 (Choir chanting) | Hợp xướng | Kỹ thuật ma pháp | Thuật ngữ chỉ việc đồng thanh niệm chú hiệp lực chia sẻ ma lực tiêu hao giữa những người có cùng chất giọng. |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
 | 呪殺魔法 | Ma pháp nguyền rủa | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù Thủy Xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền rủa kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
+| 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
+| 魔法反射魔法 | Ma pháp phản xạ ma pháp (Ma pháp phản xạ) | Ma pháp phòng thủ / Phản xạ | Ma pháp phản xạ lại các đòn ma pháp (với câu chú 'Trước hết hãy yêu thương lấy chính mình...'). |
+| 無名叙事詩 | Sử thi Vô danh | Khái niệm ma pháp ngữ | Thiên sử thi tráng lệ cổ xưa chưa rõ tiêu đề, được cho là cội nguồn trích dẫn của toàn bộ các câu niệm chú ma pháp. |
+| 無名叙事詩仮説 | Giả thuyết Sử thi Vô danh | Học thuyết ma pháp ngữ | Giả thuyết chủ lưu tại Khoa Ngôn ngữ Ma pháp cho rằng tất cả các câu niệm chú ma pháp đều là những đoạn trích từ một thiên sử thi duy nhất. |
 | 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền rủa thất bại. |
 | キノコ病 | Bệnh nấm (Dịch bệnh nấm) | Dịch bệnh ma pháp / Ký sinh | Dịch bệnh truyền nhiễm do bào tử ma vật nấm của tên pháp sư vùng Iruma gieo rắc; nấm mọc trên đỉnh đầu rút cạn ma lực và thể lực, trở nặng dẫn tới tử vong 100% nếu người bệnh từng ngất do cạn kiệt ma lực. |
 
@@ -222,6 +226,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 文京区役所 (Bunkyo Kuyakusho) | Tòa thị chính quận Bunkyo | Cơ quan hành chính / Địa danh | Trụ sở hành chính quận Bunkyo, nơi đặt căn cứ của Tiên Tri Pháp Sư và Ban Y tế. |
 | 品川区 (Shinagawa-ku) | Quận Shinagawa | Địa danh | Quận phía nam Tokyo, nơi bị ma vật tấn công ác liệt gây thương vong lớn trong đại dịch nấm. |
 | 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù Thủy Xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
+| 北海道魔獣農場 (Hokkaido Majuu Noujou) | Nông trang Ma thú Hokkaido | Tổ chức / Nông nghiệp ma thú | Nông trang chăn nuôi ma thú tại Hokkaido, gửi sứ giả và mẫu câu chú ma pháp tới Tokyo hỗ trợ nghiên cứu. |
 
 ---
 

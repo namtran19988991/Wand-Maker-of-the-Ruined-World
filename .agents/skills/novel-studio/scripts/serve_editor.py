@@ -8,6 +8,11 @@ Chỉ sử dụng thư viện chuẩn của Python (không cần pip install).
 
 import sys
 import os
+
+# Ngăn chặn tạo bytecode cache (.pyc và __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+
 import re
 import json
 import socket
@@ -427,13 +432,18 @@ def run_server(chapter=None, port=None, html_path=None):
     print(f"=======================================================\n")
     sys.stdout.flush()
 
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        print("\nĐã nhận lệnh dừng server.")
-    finally:
-        server.server_close()
-        print("Server đã đóng an toàn.")
+    while True:
+        try:
+            server.serve_forever()
+            break
+        except KeyboardInterrupt:
+            print("\nĐã nhận lệnh dừng server.")
+            break
+        except Exception as e:
+            sys.stderr.write(f"Cảnh báo lỗi server: {e}\n")
+            time.sleep(0.5)
+    server.server_close()
+    print("Server đã đóng an toàn.")
 
 
 def main():

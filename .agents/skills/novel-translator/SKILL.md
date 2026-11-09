@@ -66,7 +66,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 2. **Chạy Linter Script:**
    - Gọi công cụ `run_command` chạy:
      ```bash
-     python .agents/skills/novel-translator/scripts/linter.py [số].md
+     python -B .agents/skills/novel-translator/scripts/linter.py [số].md
      ```
    - Nếu phát hiện lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
 
@@ -76,21 +76,27 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `.agents/resources/[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
    - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ:
      ```bash
-     python .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json
+     python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
    - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `.agents/resources/[số].aligned.json`, `.agents/resources/[số]_jp.txt`, và `[số].md`.
    - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ đối chiếu từng cặp đoạn tiếng Nhật (`jp_text`) và tiếng Việt (`vi_text`) trong file `.agents/resources/[số].aligned.json`. Subagent sẽ **bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc dùng từ cấm trong `anti-ai-guide.md`**, từ đó đề xuất phương án sửa đổi tinh gọn, sát gốc nhất. Subagent lưu file JSON `.agents/resources/[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
 
 2. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
-   - Sau khi nhận tín hiệu từ Subagent, Main Agent kích hoạt kỹ năng `novel-studio`:
+   > [!CAUTION]
+   > **NGHIÊM CẤM TỰ Ý CHỈNH SỬA THEO KẾT QUẢ AUDIT:**
+   > Sau khi nhận được tín hiệu và kết quả kiểm toán từ Subagent `novel-editor`, Main Agent **TUYỆT ĐỐI KHÔNG ĐƯỢC TRỰC TIẾP CHỈNH SỬA** file `[số].md` theo danh sách `proposals` trong audit.
+   > Quyền quyết định áp dụng, chỉnh sửa hay bỏ qua bất kỳ đề xuất nào **hoàn toàn thuộc về Người Dùng**.
+   > Main Agent **CHỈ ĐƯỢC PHÉP** khởi động Studio Đọc & Biên Tập Trực Quan để nạp dữ liệu audit lên Drawer giao diện cho Người Dùng trực tiếp xem xét và quyết định.
+
+   - Kích hoạt kỹ năng `novel-studio` để khởi tạo không gian biên tập cho người dùng:
      * Chạy script sinh giao diện:
        ```bash
-       python .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
+       python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
        ```
      * Khởi chạy Micro Local Server xử lý lưu file trực tiếp và chạy Linter tự động (`IsDaemon: true`):
        ```bash
-       python .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
+       python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
        ```
    - **Đối chiếu QA Checklist:** Đọc `.agents/skills/novel-translator/checklist.md` và rà soát lần cuối qua 7 tiêu chí trước khi hoàn tất Pha 5.
 

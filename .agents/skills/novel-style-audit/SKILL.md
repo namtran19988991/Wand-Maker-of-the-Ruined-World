@@ -38,7 +38,7 @@ flowchart TD
 3. **Tiêu chuẩn soạn thảo `proposed_text`:**
    - **Tham khảo `human-samples.md`:** Học tập cách ngắt nhịp và chọn từ tự nhiên của người dịch để câu đề xuất gãy gọn, mộc mạc; bắt buộc ngắn gọn, khớp bản gốc và không được tô vẽ thêm.
    - **Tự kiểm duyệt từ cấm tuyệt đối:** Bản thân câu `proposed_text` tuyệt đối không được chứa bất kỳ từ cấm nào trong `anti-ai-guide.md` (Bảng 1 & Bảng 2).
-4. Quy mô đề xuất: Tinh gọn, đúng mực (tối đa 15-20 đề xuất, không ép số lượng ảo). Nếu bản dịch đã tốt thì chỉ nêu các điểm then chốt.
+4. Quy mô đề xuất: Tinh gọn, đúng mực, không ép số lượng ảo. Nếu bản dịch đã tốt thì chỉ nêu các điểm then chốt.
 
 ### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.

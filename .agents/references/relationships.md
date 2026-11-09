@@ -22,7 +22,7 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ / Tính cách |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
-| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô | Kenji vụng giao tiếp, nói chuyện ngang hàng thoải mái; khi đùa có thể gọi là "cô giáo"; trong độc thoại dẫn chuyện ưu tiên gọi "cô ấy", tránh lạm dụng "cô ta". |
+| Oori Kenji (Tôi) | Lam Phù Thủy | tôi | cô | Kenji vụng giao tiếp, nói chuyện ngang hàng thoải mái; khi đùa có thể gọi là "cô giáo"; từ chương 37 nâng cấp lên "bạn thân" (best friend) và bắt đầu gọi bằng tên "Hiyori"; trong độc thoại dẫn chuyện ưu tiên gọi "cô ấy", tránh lạm dụng "cô ta". |
 | Lam Phù Thủy | Oori Kenji | tôi (私) | anh | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa; đối thoại trực tiếp luôn xưng "tôi" và gọi "anh" (hoặc gọi thẳng tên "Oori"); trong độc thoại dẫn chuyện gọi là "cậu" hoặc "cậu ta". |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô | Vô tư lự, hòa nhã; lúc thân mật gọi là "Ao-chan"; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |

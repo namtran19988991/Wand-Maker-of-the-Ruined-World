@@ -7,6 +7,11 @@ giúp Subagent Editor dễ dàng đối chiếu, phân tích ngữ cảnh và đ
 """
 
 import sys
+import os
+
+# Ngan chan tao bytecode cache (.pyc va __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 import json
 import re
 from pathlib import Path

@@ -59,3 +59,4 @@
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
 | モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |
+| モクタン、セキタン、ツバキ (Mokutan, Sekitan, Tsubaki) | Mokutan, Sekitan, Tsubaki | Ba chú kỳ giông lửa do Kế Hỏa và Lam Phù Thủy sinh ra; được Kenji cấy Gremlin thuần dưỡng và đặt tên theo món khoái khẩu (Than củi, Than đá, Dầu hoa trà); nuôi trong lò phản xạ làm thợ rèn. |

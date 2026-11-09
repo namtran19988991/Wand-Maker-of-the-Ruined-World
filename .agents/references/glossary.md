@@ -131,6 +131,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | ピッチ (Pitch) | Hắc ín cứng (Pitch) | Vật liệu / Hóa học | Phần cặn đặc quánh thu được khi chưng cất hắc ín than gỗ, có khả năng chống thấm nước cực cao dùng đóng và sửa tàu thuyền gỗ. |
 | かんすい (Kansui) | Nước tro tàu (Kansui) | Thực phẩm / Đời sống | Dung dịch kiềm chứa kali cacbonat hòa tan từ tro củi, dùng để nhào bột làm sợi mì dai ngon. |
 | 魔物脅威度早見表 | Bảng tra cứu cấp độ đe dọa của ma vật | Tài liệu phân loại / Học thuật | Tài liệu phân loại mức độ nguy hiểm của ma vật (Ấn bản thứ 3) do Khoa Ma vật Đại Học Ma Pháp Tokyo phát hành; phân tầng theo Giáp (1-3), Ất (1-3) và Bính (1-4). |
+| 増肉係数 (Feed conversion ratio) | Hệ số chuyển đổi thức ăn / Hệ số tăng thịt | Chăn nuôi / Nông nghiệp | Chỉ số thể hiện lượng thức ăn cần thiết để sản xuất ra 1 đơn vị khối lượng thịt ở vật nuôi (ví dụ: cừu là 15,0; gà là 1,7). |
+| ジンギスカン (Jingisukan) | Jingisukan | Văn hóa ẩm thực | Món thịt cừu nướng trứ danh của Hokkaido. |
 
 ---
 
@@ -151,6 +153,9 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | 火蜥蜴 (Salamander) | Kỳ giông lửa (Salamander) | Sinh vật ma pháp / Ma vật biến dị | Con lai biến dị sinh ra từ màn mây mưa phóng hỏa giữa Kế Hỏa Phù Thủy và Lam Phù Thủy; kích thước cỡ ngón tay trỏ, toàn thân đỏ rực như lửa, đốm lửa ở đuôi, ngực đính Gremlin lam; ăn than củi và có thể phun lửa nung chảy cả sắt thép. |
 | 魔獣 | Ma thú | Sinh vật thuần hóa | Ma vật đáp ứng đủ 5 điều kiện chăn nuôi và chịu sự kiểm soát của con người sau khi cấy Gremlin. |
 | クラーケン (Kraken) | Kraken | Ma vật biển / Giáp loại 2 | Ma vật biển hùng mạnh cấp Giáp loại 2, từng hoành hành ven biển Hokkaido phá hủy tàu thuyền và bãi nuôi trồng, bị Nhân Ngư Phù Thủy tiêu diệt dưới đáy biển sâu. |
+| フクロスズメ (Fukuro-suzume) | Chim sẻ túi | Ma thú / Sinh vật biến dị | Chim sẻ biến dị có túi mỡ kangaroo trước bụng, trung thành tuyệt đối với thủ lĩnh bầy, có khả năng chứa đồ cực lớn (kích thước tủ lạnh mini) và triệt tiêu trọng lượng đồ vật; gánh vác ngành vận tải tại Nông trại Ma thú Hokkaido. |
+| 鉄鋼羊 (Tekkou-hitsuji) | Cừu Thép | Ma thú / Sinh vật biến dị | Cừu biến dị nuôi tại Hokkaido; lớp lông cừu kháng lửa cực mạnh, cách nhiệt siêu việt và hóa cứng như thép khi gặp nhiệt độ cao, dùng dệt áo giáp chống đâm chống đạn tự nhiên. |
+| 砲台鳳仙花 (Houdai Housenka) | Pháo Đài Phượng Tiên Hoa | Ma thú / Thực vật biến dị | Ma vật thực vật cây một năm, cao bằng người trưởng thành; bắn hạt tiêu diệt động vật/ma vật đến gần để hạt nảy mầm trong xác thối; chuyên gia phòng thủ cứ điểm (diệt Hạng Bính 1, chặn Hạng Ất 3). |
 
 ---
 

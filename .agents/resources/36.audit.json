@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 36,
+  "summary": "Bản dịch nhìn chung truyền tải tốt cốt truyện và thuật ngữ của chương, tuy nhiên vẫn còn một số câu mắc lỗi bôi vẽ từ ngữ sáo rỗng, dùng từ cấm 'cũng nên', chèn yếu tố kiếm hiệp 'thu hồi sát khí' và dịch sai nghĩa cục bộ ('thương vong', 'hưởng sái'). Các đề xuất tập trung tinh giản câu chữ, trả lại sự mộc mạc và chuẩn xác tuyệt đối theo nguyên tác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Nghe tiếng tôi gọi, ba chú kỳ giông lửa đang nghịch trong đống tro sau vườn liền kêu lên mấy tiếng, lon ton chạy lại rồi xếp thành một hàng ngang dưới chân tôi.",
+      "proposed_text": "Tôi vừa cất tiếng gọi, ba con kỳ giông lửa đang nghịch trong đống tro sau vườn liền kêu lên rồi chạy tới xếp thành một hàng ngang dưới chân tôi.",
+      "reason": "Bản dịch tự chèn thêm từ láy 'lon ton' khi bản gốc không có từ tượng thanh tương đương, câu mở đầu bị kéo dài thừa thãi so với nguyên tác.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 23,
+      "current_text": "Ba luồng lửa phun thẳng không trượt phát nào vào chiếc nồi nung, nung đỏ rực nó lên. Chưa đầy một phút, khối bạch kim bên trong đã chảy nhão nhoét rồi hóa lỏng.",
+      "proposed_text": "Ba luồng lửa bắn chuẩn xác vào chiếc nồi nung, khiến nó đỏ rực dần lên. Chưa đầy một phút, khối bạch kim bên trong đã chảy mềm rồi hóa lỏng.",
+      "reason": "Tự ý chèn tiếng lóng 'không trượt phát nào' và từ láy 'nhão nhoét' sai ngữ cảnh kỹ thuật nung kim loại, đồng thời bỏ sót sắc thái 'dần dần' của câu gốc JP.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 41,
+      "current_text": "Đám kỳ giông coi tôi là đồng loại, dường như chúng xem tôi như một trưởng lão trong bầy hoặc một cá thể trưởng thành. Nghĩ đến chênh lệch kích thước thì điều này cũng dễ hiểu. Thời gian đầu, chúng còn lo lắng đi vòng quanh ngửi mông tôi, thậm chí mấy lần định châm lửa đốt (chuyện này phải giấu nhẹm Lam Phù Thủy), rõ ràng là chúng coi tôi hoàn toàn cùng một giống loài.",
+      "proposed_text": "Đám kỳ giông có ý thức đồng loại dường như xem tôi như trưởng lão trong bầy hoặc một cá thể trưởng thành. Nghĩ đến chênh lệch kích thước thì điều này cũng dễ hiểu. Thời gian đầu, chúng còn lo lắng đi vòng quanh ngửi mông tôi, thậm chí mấy lần định châm lửa đốt (chuyện này phải giấu Lam Phù Thủy), rõ là coi tôi hoàn toàn cùng một giống loài.",
+      "reason": "Diễn đạt lặp từ lê thê ('coi tôi là đồng loại... xem tôi như... coi tôi hoàn toàn cùng một giống loài'), cần tinh gọn sát với kết cấu câu gốc tiếng Nhật.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 51,
+      "current_text": "Ngoài ra cũng cần chú ý đến tính cách của từng cá thể và tập tính của từng chủng loài. Có loài thích tiếp xúc thân mật, có loài chỉ tụ tập thành đàn chứ chẳng mấy khi đụng chạm. Nhiều ma vật còn sở hữu những tập tính rất riêng: có loài thích tắm nước, có loài lấy xác chết làm đồ chơi, hay thậm chí để đối phương liếm Gremlin như một minh chứng cho thấy đã hoàn toàn tin tưởng.",
+      "proposed_text": "Ngoài ra cũng cần chú ý đến tính cách của từng cá thể và tập tính của từng chủng loài. Có loài thích tiếp xúc thân mật, có loài chỉ tụ tập thành đàn chứ chẳng mấy khi đụng chạm. Nhiều ma vật còn sở hữu những tập tính rất riêng: có loài thích tắm nước, có loài lấy xác chết làm đồ chơi, hay thậm chí để đối phương liếm Gremlin như dấu hiệu tin tưởng.",
+      "reason": "Lối dịch translationese sách vở, dùng cụm từ sáo rỗng đao to búa lớn 'như một minh chứng cho thấy đã hoàn toàn tin tưởng' làm câu văn khô cứng, thiếu tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 63,
+      "current_text": "Đứa to nhất, luôn chạy đầu đàn, hống hách nhất và hiếu động nhất thì mê dầu hoa trà.",
+      "proposed_text": "Đứa to nhất, luôn chạy đầu đàn, thích ra vẻ ta đây nhất và hiếu động nhất thì mê dầu hoa trà.",
+      "reason": "Dùng từ Hán-Việt 'hống hách' sai lệch sắc thái nhân vật/thú cưng; bản gốc chỉ thể hiện việc chú kỳ giông thích ra vẻ ta đây, làm bộ oai phong.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 83,
+      "current_text": "Ăn no nê xong rồi lăn ra ngủ cũng là một tập tính khác của chúng. Nhắc mới nhớ, Kế Hỏa sau khi ăn than xong cũng ngủ tít mít. Có khi đây là tập tính của giống loài, hoặc là do cùng chung dòng máu cũng nên.",
+      "proposed_text": "Ăn no nê xong rồi lăn ra ngủ cũng là một tập tính của chúng. Nhắc mới nhớ, Kế Hỏa sau khi ăn than xong cũng đi ngủ. Có khi đây là tập tính giống loài, hoặc là do cùng chung dòng máu.",
+      "reason": "Vi phạm từ cấm trong anti-ai-guide.md (đuôi phỏng đoán lê thê '...cũng nên'); bôi vẽ thêm từ láy 'ngủ tít mít' khi gốc chỉ là câu trần thuật bình dị.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 7,
+      "line_approx": 87,
+      "current_text": "Chúng chẳng mấy mặn mà với việc chăm chút tổ ấm. Dù tôi đã cất công nhét rất nhiều phế liệu kim loại vào lò phản xạ, cái tổ hình bán cầu do chúng nung chảy kim loại làm nên lúc nào cũng xiêu vẹo, nham nhở. Dù một phần kim loại có bị gỉ sét thì chúng cũng chẳng hề bận tâm.",
+      "proposed_text": "Chúng chẳng mấy mặn mà với việc sửa sang tổ. Dù tôi đã cất công nhét rất nhiều kim loại làm vật liệu vào lò phản xạ, cái tổ hình bán cầu do chúng nung chảy kim loại làm nên lúc nào cũng xiêu vẹo, tồi tàn. Dù một phần kim loại có bị gỉ sét thì chúng cũng chẳng hề bận tâm.",
+      "reason": "Sến sẩm hóa cách diễn đạt ('tổ ấm'), chèn từ biến tấu ('phế liệu') làm câu văn xa rời sự mộc mạc của nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 89,
+      "current_text": "Thế nhưng nhân lúc chúng đi vắng, tôi thử sửa sang lại cái tổ xiêu vẹo ấy cho ngay ngắn, thì sau một hồi ngọ nguậy vẻ khó chịu, chúng lại phun lửa nung cho nó xiêu vẹo, nham nhở trở lại (dù hình dáng không giống lúc đầu). Xem ra theo quan niệm của kỳ giông lửa, chúng cố tình để tổ rách nát như vậy là có chủ đích cả. Đúng là chịu, chẳng thể hiểu nổi gu thẩm mỹ của loài kỳ giông.",
+      "proposed_text": "Thế nhưng nhân lúc chúng đi vắng, tôi thử sửa sang lại cái tổ xiêu vẹo ấy cho ngay ngắn, thì sau một hồi ngọ nguậy vẻ khó chịu, chúng lại phun lửa nung cho nó xiêu vẹo, nham nhở trở lại (dù hình dáng không giống lúc đầu). Xem ra theo quan niệm của kỳ giông lửa, chúng cố tình để tổ tồi tàn như vậy là có chủ đích cả. Đúng là chịu, tôi không tài nào hiểu nổi gu của kỳ giông.",
+      "reason": "Vi phạm anti-ai-guide.md (lạm dụng cụm cảm thán lê thê 'chẳng thể...'), kéo dài độc thoại nội tâm vốn dĩ rất ngắn gọn của nhân vật.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 9,
+      "line_approx": 97,
+      "current_text": "Khi đứng gần nhìn chúng phun lửa vào đám than củi còn đỏ để biến thành thức ăn, dù có hơi nóng ùa tới nhưng lại không hề nóng rát đến mức bất thường.",
+      "proposed_text": "Khi đứng gần nhìn chúng phun lửa vào thanh củi cháy dở để biến thành thức ăn, dù có luồng khí nóng phả tới nhưng lạ lùng ở chỗ nó lại không hề nóng.",
+      "reason": "Dịch sai ngữ nghĩa '薪' thành 'than củi', đồng thời làm mất đi sắc thái bất thường ma pháp của ngọn lửa trong câu gốc JP.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 115,
+      "current_text": "Sau khi nghe tôi thao thao bất tuyệt kể về thành quả huấn luyện và khoe khoang đủ điều, Lam Phù Thủy gật đầu đồng tình rồi thu hồi sát khí.",
+      "proposed_text": "Sau khi nghe tôi kể một hồi về thành quả huấn luyện kèm vài câu khoe khoang, Lam Phù Thủy gật đầu đồng tình rồi chịu bỏ qua.",
+      "reason": "Vi phạm nghiêm trọng Trụ cột 3 khi tự chèn từ kiếm hiệp 'thu hồi sát khí', đồng thời phóng tác bôi vẽ thêm từ láy 4 chữ 'thao thao bất tuyệt', 'khoe khoang đủ điều'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 11,
+      "line_approx": 133,
+      "current_text": "Mấy nhóc này đã được tôi cơ cấu sẵn để đào tạo thành nhân lực cho xưởng rèn rồi. Giờ cô đừng hòng nhảy vào giành lấy đấy nhé.",
+      "proposed_text": "Mấy nhóc này đã được tôi định sẵn nuôi lớn để làm thợ rèn cho xưởng rồi. Đến nước này cô đừng hòng nhảy vào giành lấy đấy nhé.",
+      "reason": "Dùng từ hành chính khô cứng ('cơ cấu sẵn thành nhân lực'), làm mất đi chất giọng đời thường mộc mạc của nhân vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 147,
+      "current_text": "Cừu Thép với lớp lông cừu mang giá trị vô cùng đắt đỏ.",
+      "proposed_text": "Cừu Thép với lớp lông cừu có giá trị cực cao.",
+      "reason": "Lỗi kết hợp từ translationese sai ngữ pháp tiếng Việt ('giá trị vô cùng đắt đỏ'), bôi vẽ tính từ sáo rỗng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 13,
+      "line_approx": 165,
+      "current_text": "Chỉ cần thuần dưỡng kỹ càng để được chúng công nhận là thủ lĩnh bầy, chúng sẽ lắng nghe và phục tùng mọi mệnh lệnh. Thậm chí chúng sẵn sàng đón nhận cái chết mà chẳng hề nao núng. Thật sự quá mức trung thành.",
+      "proposed_text": "Chỉ cần thuần dưỡng kỹ càng để được chúng công nhận là thủ lĩnh bầy, chúng sẽ lắng nghe và phục tùng răm rắp. Thậm chí chết cũng chẳng từ. Ngoan đến mức thấy thương luôn.",
+      "reason": "Phóng tác kịch tính hóa bằng cụm từ kiếm hiệp 'chẳng hề nao núng', dịch sai cảm xúc nguyên tác của từ '健気すぎる'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 14,
+      "line_approx": 215,
+      "current_text": "Thế nhưng nếu tăng được đàn, năng lực sản xuất cũng sẽ tăng theo. Một loại nguyên liệu tự nhiên có tính năng siêu việt thế này thì đầu tư bao nhiêu cũng xứng. Nếu có trang phục bằng lông Cừu Thép, đội cảnh vệ vốn ngày nào cũng chịu thương vong khi chiến đấu với ma vật chắc chắn sẽ đỡ vất vả hơn nhiều.",
+      "proposed_text": "Thế nhưng nếu tăng được đàn, năng lực sản xuất cũng sẽ tăng theo. Một loại nguyên liệu tự nhiên có tính năng siêu việt thế này thì đầu tư bao nhiêu cũng xứng. Nếu có trang phục dệt từ lông Cừu Thép, đội cảnh vệ vốn ngày nào cũng có người bị thương khi chiến đấu với ma vật chắc chắn sẽ đỡ vất vả hơn nhiều.",
+      "reason": "Dịch sai nghĩa từ '負傷' (bị thương) thành 'thương vong' (chết và bị thương), làm trầm trọng hóa tình tiết câu chuyện so với nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 15,
+      "line_approx": 253,
+      "current_text": "Tôi thực sự rất mong chờ vào mối quan hệ giao lưu sắp tới. Tôi sẽ đứng ngoài cuộc quan sát rồi hưởng sái những mối lợi ngon lành.",
+      "proposed_text": "Tôi thực sự rất mong chờ vào mối quan hệ giao lưu sắp tới. Tôi sẽ đứng ngoài quan sát rồi vơ lấy những phần béo bở nhất.",
+      "reason": "Dùng từ 'hưởng sái' sai ngữ cảnh và sắc thái; Kenji muốn chọn phần ngon nhất có lợi cho mình chứ không phải ăn ké đồ thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 16,
+      "line_approx": 261,
+      "current_text": "Mà thôi, đành chịu vậy. Đến Hội Đồng Phù Thủy Tokyo cũng đâu phải tất cả mọi người đều đồng lòng nhất trí kết đoàn đâu.",
+      "proposed_text": "Mà thôi, đành chịu vậy. Đến Hội Đồng Phù Thủy Tokyo cũng đâu phải ai ai cũng đồng lòng đoàn kết.",
+      "reason": "Cấu trúc lặp từ sáo rỗng ba lần liên tiếp ('đồng lòng nhất trí kết đoàn'), cần tinh gọn câu chữ đời thường.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 17,
+      "line_approx": 267,
+      "current_text": "Nghe đồn đó là một cộng đồng khá bất hảo, nên có khi họ chỉ muốn nhận viện trợ truyền dạy ma pháp phì nhiêu rồi không thèm đền đáp gì cũng nên.",
+      "proposed_text": "Nghe đồn đó là một cộng đồng khá bất hảo, nên có lẽ họ chỉ muốn nhận viện trợ truyền dạy ma pháp phì nhiêu rồi quỵt luôn không thèm đáp lại.",
+      "reason": "Vi phạm từ cấm trong anti-ai-guide.md (cụm từ phỏng đoán lê thê '...cũng nên'); câu văn cần dứt khoát, tự nhiên.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 18,
+      "line_approx": 275,
+      "current_text": "Thế nhưng trớ trêu thay, chính nhờ nó mà mối quan hệ giao lưu giữa các bên lại được thắt chặt hơn, những điều mới mẻ được đem đến, và những giá trị mới được khai sinh.",
+      "proposed_text": "Thế nhưng trớ trêu thay, chính nhờ nó mà mối quan hệ giao lưu được thắt chặt hơn, những điều mới mẻ được mang tới, và những điều mới mẻ được sinh ra.",
+      "reason": "Bôi vẽ câu chữ triết lý sáo rỗng ('những giá trị mới được khai sinh') làm mất đi chất giọng mộc mạc của tác giả.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

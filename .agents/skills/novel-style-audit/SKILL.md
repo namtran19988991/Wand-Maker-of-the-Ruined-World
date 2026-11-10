@@ -36,15 +36,18 @@ flowchart TD
 3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc
-1. Tra cứu và áp dụng 4 tiêu chí bắt lỗi tại: 👉 `references/style-audit-rubric.md`.
-2. Rà soát lần lượt từng Scene Block trong `aligned.json`. Chỉ đưa ra đề xuất khi phát hiện:
-   - Bản tiếng Việt diễn đạt dài dòng, lê thê so với câu gốc tiếng Nhật.
-   - Chèn thêm từ biến tấu, tô vẽ quá đà, bịa thành ngữ/từ láy hoặc sai lệch cảm xúc gốc.
-   - Vi phạm từ cấm trong `anti-ai-guide.md` hoặc cấu trúc Translationese rập khuôn.
-3. **Tiêu chuẩn soạn thảo `proposed_text`:**
-   - **Tham khảo `human-samples.md`:** Học tập cách ngắt nhịp và chọn từ tự nhiên của người dịch để câu đề xuất gãy gọn, mộc mạc; bắt buộc ngắn gọn, khớp bản gốc và không được tô vẽ thêm.
-   - **Tự kiểm duyệt từ cấm tuyệt đối:** Bản thân câu `proposed_text` tuyệt đối không được chứa bất kỳ từ cấm nào trong `anti-ai-guide.md` (Bảng 1 & Bảng 2).
-4. Quy mô đề xuất: Tinh gọn, đúng mực, không ép số lượng ảo. Nếu bản dịch đã tốt thì chỉ nêu các điểm then chốt.
+1. **Kích hoạt Giao thức Suy nghĩ sâu trong `<thought>` (Deep Reflection Protocol):**
+   - **Phân luồng Bối cảnh động:** Tra cứu **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại đầu file `human-samples.md` để đối chiếu từng Scene Block với nhóm kỹ thuật và các bài mẫu tương ứng (Thoại đời thường, Độc thoại hóm hỉnh, Chế tác kỹ thuật, Hành động kịch tính...).
+   - **Phẫu thuật song ngữ 3 câu hỏi (Contrast Drill):**
+     * Câu gốc JP thực sự có bao nhiêu ý và sắc thái gì?
+     * Bản dịch hiện tại có bị dài dòng, tô vẽ trạng từ hay lệch cảm xúc không?
+     * Dịch giả con người sẽ diễn đạt câu này thuần Việt, gãy gọn và sát gốc nhất như thế nào?
+   - **Tự kiểm duyệt đề xuất (Self-Verification Pass):**
+     * Câu `proposed_text` có ngắn hơn/bằng ý gốc không?
+     * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2) và 4 Điểm mù (Mục 5) không?
+     * Có bịa thêm từ láy/thành ngữ khi tiếng Nhật không có từ tượng thanh tương đương không?
+2. **Tiêu chuẩn soạn thảo đề xuất:** Tra cứu chi tiết tại 👉 `references/style-audit-rubric.md`.
+3. **Quy mô đề xuất:** Tinh gọn, đúng mực, chỉ đưa ra các đề xuất thực sự đắt giá nâng cao độ khớp gốc và gãy gọn; không ép số lượng ảo.
 
 ### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.

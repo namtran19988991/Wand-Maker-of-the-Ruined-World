@@ -94,10 +94,14 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
       Yêu cầu:
       1. Đọc DUY NHẤT file .agents/resources/[số].aligned.json để đối chiếu song ngữ từng cặp đoạn jp_text và vi_text (file này đã tích hợp đầy đủ 100% nguyên tác và bản dịch kèm số dòng tương ứng).
-     2. Bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc vi phạm từ cấm trong anti-ai-guide.md.
-     3. Đề xuất phương án sửa đổi tinh gọn, sát gốc nhất cho từng lỗi phát hiện.
-     4. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` (bắt buộc dùng đúng các trường: id, line_approx, current_text, proposed_text, reason, reference).
-     5. Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` cho tôi. Tuyệt đối không in toàn bộ danh sách proposals dài dòng vào tin nhắn.
+      2. Kích hoạt tư duy phản biện sâu trong <thought> theo Giao thức 3 bước:
+         - Phân luồng bối cảnh động (tra cứu Bảng Điều Hướng Phân Nhóm Bối Cảnh tại đầu file human-samples.md để áp dụng đúng kỹ thuật gọt câu theo từng loại phân cảnh).
+         - Phẫu thuật song ngữ 3 câu hỏi (so sánh dung lượng ý gốc vs bản dịch hiện tại vs cách diễn đạt thuần Việt tự nhiên).
+         - Tự kiểm duyệt câu đề xuất: Bắt buộc sạch 100% từ cấm trong anti-ai-guide.md (Bảng 1, Bảng 2, Mục 5) và không tô vẽ thêm.
+      3. Bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc vi phạm từ cấm trong anti-ai-guide.md.
+      4. Đề xuất phương án sửa đổi tinh gọn, sát gốc nhất cho từng lỗi phát hiện.
+      5. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` (bắt buộc dùng đúng các trường: id, line_approx, current_text, proposed_text, reason, reference).
+      6. Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` cho tôi. Tuyệt đối không in toàn bộ danh sách proposals dài dòng vào tin nhắn.
      ```
      > [!IMPORTANT]
      > **Quy chuẩn cách ly dữ liệu khi gọi Subagent:** Main Agent tuyệt đối KHÔNG đưa thêm đường dẫn hay nhắc đến các file `[số]_jp.txt` và `[số].md` trong Prompt hoặc tin nhắn gửi cho Subagent để tránh gây nhiễu chú ý (attention bias) và xung đột thẩm quyền đọc file của Subagent.

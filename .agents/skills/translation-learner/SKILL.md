@@ -37,23 +37,37 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   - **Cột 3 (LÝ DO CẤM - nếu có):** Toàn bộ phân tích lý do, ngữ cảnh sử dụng hoặc chữ Hán nguyên tác phải đưa vào cột này.
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không chèn các đoạn văn bản dài, không tự ý tạo thêm các mục phân tích tình huống lê thê làm phình to file và loãng sự chú ý của AI khi tra cứu.
 
-### 2. Cập nhật vào `.agents/references/human-samples.md` (Thư viện mẫu Few-Shot)
-- **Tiêu chí tiếp nhận:** Một câu văn trọn vẹn, một đoạn đối thoại hoặc độc thoại xuất sắc thể hiện rõ nhịp thở, nhạc tính và ngữ khí đời thường của dịch giả con người.
-- **Quy cách cập nhật:** Bổ sung vào cuối file dưới dạng phân cảnh mẫu chuẩn format:
-  ```markdown
-  ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
+### 2. Cập nhật vào `.agents/references/human-samples.md` (Chính Sách Thư Viện Tinh Hoa)
 
-  *Mô tả ngắn bối cảnh phân cảnh.*
+> [!IMPORTANT]
+> **Tôn chỉ "Thư Viện Tinh Hoa" (Curated Gold-Standard Benchmark):**
+> - `human-samples.md` là thư viện Few-Shot tinh hoa, tuyệt đối **không phải bãi chứa không giới hạn** mọi phân đoạn dịch.
+> - **Hạn ngạch dung lượng nội bộ nhóm:** Mỗi nhóm bối cảnh duy trì **tối đa 3 – 4 mẫu kinh điển nhất**. Khi nhóm đã đạt mốc này, mẫu mới xuất sắc sẽ được dùng để thay thế mẫu cũ ít điển hình hơn nhằm tránh trùng lặp phong cách.
+> - **Chính sách mở rộng nhóm mới:** Khi phát sinh thể loại cảnh hoàn toàn mới chưa có tiền lệ, `translation-learner` **hoàn toàn tự do bổ sung Nhóm Bối Cảnh mới** (Nhóm 5, Nhóm 6...) vào Bảng Điều Hướng. Toàn bộ file được kiểm soát an toàn dưới **700 – 800 dòng** (ngưỡng đọc trọn vẹn trong 1 lần duy nhất của công cụ `read_file`), bảo đảm Subagent đọc mượt mà 100%, không bị ngắt trang và triệt tiêu hiện tượng loãng chú ý.
 
-  - **Bản gốc (JP):**
-    > [Trích đoạn tiếng Nhật]
+- **Tiêu chí tiếp nhận:** Một câu văn trọn vẹn, một đoạn đối thoại hoặc độc thoại xuất sắc thể hiện rõ nhịp thở, nhạc tính và ngữ khí mộc mạc của dịch giả con người.
+- **Quy trình thẩm định & nâng cấp 2 bước:**
+  1. **Bước A — Thẩm định & Định vị nhóm bối cảnh:**
+     - Xác định phân cảnh mới thuộc Nhóm Bối Cảnh nào trong **Bảng Điều Hướng Phân Nhóm Bối Cảnh** ở đầu file `human-samples.md`.
+     - **Cơ chế thay thế / tinh lọc tự động:**
+       * *Trường hợp nhóm đó chưa đủ 3-4 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
+       * *Trường hợp nhóm đó đã đủ 3-4 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình, cảm xúc hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ yếu nhất/ít điển hình nhất** trong nhóm đó (hoặc tích hợp thêm điểm sáng mới vào phần phân tích của mẫu hiện có), **tuyệt đối không nối thêm làm phình to file**.
+       * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới (ví dụ: Đàm phán ngoại giao, Nghi thức ma pháp cổ):* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
+  2. **Bước B — Chuẩn hóa định dạng mẫu:**
+     ```markdown
+     ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
 
-  - **Bản dịch chuẩn người dịch (VI):**
-    > [Trích đoạn tiếng Việt chuẩn của người dùng]
+     *Mô tả ngắn bối cảnh phân cảnh.*
 
-  - **Điểm sáng người dịch cần học tập:**
-    - [Phân tích ngắn gọn 2-3 gạch đầu dòng về nghệ thuật chọn từ và ngắt câu]
-  ```
+     - **Bản gốc (JP):**
+       > [Trích đoạn tiếng Nhật]
+
+     - **Bản dịch chuẩn người dịch (VI):**
+       > [Trích đoạn tiếng Việt chuẩn của người dùng]
+
+     - **Điểm sáng người dịch cần học tập:**
+       - [Phân tích ngắn gọn 2-3 gạch đầu dòng về nghệ thuật chọn từ và ngắt câu]
+     ```
 
 ### 3. Cập nhật vào hệ thống từ điển (Nếu có phát sinh)
 - Nếu bản sửa làm rõ cặp xưng hô tương tác mới ➔ Bổ sung vào:

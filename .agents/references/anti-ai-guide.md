@@ -72,7 +72,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* |
 | *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* |
 | *giảo hoạt, trăng tà* | *gian sảo, trăng lặn* |
-| *hễ (nảy ra ý tưởng)* | *cứ (nảy ra ý tưởng)* |
+| *hễ* | *cứ* |
 | *khả nghi* | *đáng ngờ* |
 | *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
 | *thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* |
@@ -81,9 +81,12 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *nằm gai nếm mật* | *thắt lưng buộc bụng, chịu đựng* |
 | *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* |
 | *táng tận lương tâm* | *quá tàn nhẫn* |
-| *xưng hô cổ trang với pet/con nhỏ: Ta - các ngươi, cõi đời/thế gian* | *Anh đây - mấy đứa/mấy nhóc, thế giới* |
-| *toàn cõi, vang danh thiên hạ, xưng "ngài" cho kính xưng 氏* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* |
-| *hẹn ước chuyện trăm năm (cho 結婚の約束), vũ đài (cho 土俵)* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* |
+| *ta - các ngươi, cõi đời, thế gian* | *anh đây - mấy đứa/mấy nhóc, thế giới* |
+| *toàn cõi, vang danh thiên hạ, xưng ngài* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* |
+| *hẹn ước chuyện trăm năm, vũ đài* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* |
+| *chí bảo* | *bảo vật, đồ quý* |
+| *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* |
+| *đại quốc* | *cường quốc, nước lớn* |
 
 ---
 

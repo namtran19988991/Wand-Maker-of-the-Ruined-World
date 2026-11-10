@@ -45,9 +45,11 @@ SPECIAL_PATTERNS = [
 
 
 def clean_phrase(text: str) -> str:
-    """Làm sạch cụm từ trích xuất từ bảng markdown."""
+    """Làm sạch cụm từ trích xuất từ bảng markdown, tự động loại bỏ chú thích ngoặc đơn."""
     text = text.strip()
-    text = text.strip('"\'*`.,…')
+    # Loại bỏ chú thích trong ngoặc đơn như (cho 結婚の約束), (nảy ra ý tưởng)...
+    text = re.sub(r'\(.*?\)', '', text)
+    text = text.strip('"\'*`.,…: ')
     text = re.sub(r'^\.{2,}', '', text)
     text = re.sub(r'\.{2,}$', '', text)
     return text.strip()
@@ -55,7 +57,7 @@ def clean_phrase(text: str) -> str:
 
 def load_rules_from_guide(guide_path: Path):
     """
-    Trích xuất toàn bộ từ cấm và gợi ý thay thế trực tiếp từ anti-ai-guide.md.
+    Trích xuất toàn bộ từ cấm và gợi ý thay thế trực tiếp từ Mục 1 và Mục 2 của anti-ai-guide.md.
     Mỗi khi người dùng hoặc translation-learner cập nhật guide, script sẽ tự nhận diện ngay.
     """
     rules = {}
@@ -66,8 +68,18 @@ def load_rules_from_guide(guide_path: Path):
     try:
         content = guide_path.read_text(encoding="utf-8")
         lines = content.splitlines()
+        current_section = ""
+
         for line in lines:
             line_str = line.strip()
+            if line_str.startswith("## "):
+                current_section = line_str
+                continue
+
+            # Chỉ trích xuất từ Mục 1 (Bảng bài trừ văn dịch máy) và Mục 2 (Bảng chuyển đổi kiếm hiệp/cổ trang)
+            if not ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section):
+                continue
+
             # Bỏ qua các dòng không phải hàng của bảng markdown hoặc là header
             if not line_str.startswith('|') or line_str.startswith('|---') or 'CẤM DÙNG' in line_str:
                 continue
@@ -84,19 +96,20 @@ def load_rules_from_guide(guide_path: Path):
                 # Trích xuất các từ trong dấu *...* ở cột 1
                 matches = re.findall(r'\*([^*]+)\*', col_banned)
                 if not matches:
-                    # Nếu không có dấu *, lấy trực tiếp text trong ô nếu ngắn
                     candidate = clean_phrase(col_banned)
-                    if candidate and len(candidate) <= 30:
+                    if candidate and len(candidate) <= 35:
                         matches = [candidate]
 
                 for m in matches:
-                    parts = [clean_phrase(p) for p in m.split(',')]
+                    # Tách cả dấu phẩy lẫn dấu gạch chéo /
+                    parts = re.split(r'[,/]', m)
                     for p in parts:
-                        p_lower = p.lower()
+                        clean_p = clean_phrase(p)
+                        p_lower = clean_p.lower()
                         # Lọc các placeholder không phải từ cấm thực sự
                         if not p_lower or len(p_lower) < 2:
                             continue
-                        if any(token in p_lower for token in ["a,", "b", "a mà", "tùy ngữ cảnh"]):
+                        if any(token in p_lower for token in ["a,", "b", "a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
                             continue
                         # Bỏ qua nếu là từ ngắn trùng với từ thông dụng trừ khi có quy định
                         if p_lower in ["lũ", "toan"]:
@@ -154,8 +167,13 @@ def lint_file(file_path: Path, workspace_root: Path):
         # c) Kiểm tra từ cấm lấy động trực tiếp từ anti-ai-guide.md
         line_lower = line.lower()
         for banned_word, suggest_fix in guide_rules.items():
-            # Ranh giới từ regex an toàn
-            word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
+            # Xử lý linh hoạt cụm từ cấm có chứa dấu ba chấm (ví dụ: "thoăn thoắt... ra cái rụp")
+            if "..." in banned_word or "…" in banned_word:
+                escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
+                word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
+            else:
+                word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
+
             if re.search(word_pattern, line_lower):
                 errors.append((
                     idx, line_clean,

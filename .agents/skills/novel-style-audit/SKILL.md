@@ -25,8 +25,14 @@ flowchart TD
 ```
 
 ### Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ Phân Đoạn
-1. Main Agent đã phân đoạn song ngữ và tạo file: `.agents/resources/<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén). Ngoài ra, Main Agent còn cung cấp file nguyên tác tiếng Nhật đầy đủ `.agents/resources/<file_vi>_jp.txt` và file bản dịch tiếng Việt `<file_vi>.md`.
-2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `.agents/resources/<file_vi>.aligned.json`. Nếu cần kiểm tra thêm ngữ cảnh rộng, có thể đọc thêm `.agents/resources/<file_vi>_jp.txt` hoặc `<file_vi>.md`.
+> [!IMPORTANT]
+> **Ranh giới tài liệu & Tối ưu hóa Context (Strict Document Boundary):**
+> 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`) và số dòng tương ứng. **Tuyệt đối KHÔNG đọc thêm file `_jp.txt` hay `.md` riêng lẻ** để tránh làm phình to context window và lãng phí token.
+> 2. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...). Cấu trúc JSON đã được chuẩn hóa tuyệt đối tại `scripts/report-schema.json`.
+> 3. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
+
+1. Main Agent đã phân đoạn song ngữ và tạo file: `.agents/resources/<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén, không bỏ sót).
+2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `.agents/resources/<file_vi>.aligned.json` để tiến hành đối chiếu trực tiếp.
 3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc

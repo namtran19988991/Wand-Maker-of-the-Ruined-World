@@ -36,12 +36,20 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Kiểm định chất lượng 2 tầng bắt buộc:**
   - **Tầng 1 (Cơ học):** Bản dịch bắt buộc phải được quét bằng Linter Script (`linter.py`) và đạt tuyệt đối `0 errors` trước khi được phép bàn giao.
   - **Tầng 2 (Nghiệp vụ):** Bắt buộc phải có kết quả đối chiếu song ngữ độc lập từ Subagent `novel-editor` (bắt lỗi diễn đạt lê thê, tô vẽ quá đà hoặc vi phạm từ cấm so với bản gốc).
+  - **Quy chuẩn giao tiếp Main Agent ➔ Subagent:** Khi triệu hồi hoặc gửi tin nhắn cho Subagent `novel-editor`, Main Agent **bắt buộc chỉ bàn giao duy nhất file `.agents/resources/[số].aligned.json`** làm nguồn dữ liệu. Tuyệt đối **không nhắc đến, không yêu cầu kiểm tra hoặc cung cấp đường dẫn** của các file `_jp.txt` hay `.md` để bảo đảm Subagent không bị xung đột chỉ thị và không kích hoạt hành vi đọc file trái phép.
   - **Nguyên tắc phân quyền quyết định audit:** Main Agent tuyệt đối **không tự ý trực tiếp sửa đổi** file `[số].md` theo kết quả audit. Việc quyết định áp dụng hay bỏ qua từng đề xuất thuộc toàn quyền của Người Dùng (thao tác trực tiếp trên Web Studio).
   - Đối chiếu toàn diện với bảng kiểm định tại 👉 `.agents/skills/novel-translator/checklist.md`.
-- **Quy chuẩn lưu trữ file:**
+- **Quy chuẩn lưu trữ file & Nguồn dữ liệu đầu vào:**
+  - **Nguồn nguyên tác đầu vào (Khuyến nghị chuẩn):** Khuyến khích người dùng tạo sẵn file `.agents/resources/[số]_jp.txt` chứa toàn bộ nguyên tác tiếng Nhật. Phương thức này giúp bảo toàn 100% câu chữ bản gốc, tránh tràn context window chat và tối ưu tốc độ xử lý. Nếu người dùng dán vào chat, AI sẽ tự động lưu vào file này.
   - **Thư mục gốc workspace:** Chỉ lưu duy nhất file chương truyện dịch chuẩn theo định dạng số thứ tự: `1.md`, `85.md`, `120.md`...
   - **Thư mục tài nguyên phụ trợ (`.agents/resources/`):** Toàn bộ file trung gian phục vụ dịch và kiểm toán (`[số]_jp.txt`, `[số].aligned.json`, `[số].audit.json`) bắt buộc lưu tại đây để giữ thư mục gốc luôn ngăn nắp.
   - Tiêu đề đầu file bắt buộc: `# Chương [số]: [Tên chương]` (chỉ viết hoa đầu câu, tên riêng hoặc danh từ riêng).
+- **Quy chuẩn tra cứu dữ liệu & Quản trị ngữ cảnh (Database & Context Management):**
+  - **Cổng truy vấn ngữ cảnh độc quyền (Context Matcher Script API):** Toàn bộ việc trích xuất nhân vật, quan hệ xưng hô và thuật ngữ liên quan trực tiếp đến chương bắt buộc thực hiện duy nhất thông qua script:
+    `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt`
+  - **Tính đầy đủ & Sẵn sàng 100% của ngữ cảnh:** Bảng kết quả trả về từ script là nguồn dữ liệu chuẩn hóa, đầy đủ 100% cho chương hiện tại. AI sử dụng trực tiếp bảng ngữ cảnh này trong `<thought>` làm kim chỉ nam xuyên suốt quá trình dịch.
+  - **Phân định vai trò dữ liệu lưu trữ (Backend Databases):** Các file trong `.agents/references/` đóng vai trò là cơ sở dữ liệu backend cho script tra cứu ở Pha 1, và chỉ mở để ghi nhận bổ sung thực thể mới ở Pha 5 (Auto-Record).
+  - **Cẩm nang phong cách tập trung tại `style-guide.md`:** Mọi chính sách chuyển ngữ (Diction Policy), quy tắc kính ngữ tiếng Nhật và quy chuẩn tên nhân vật đều được tập trung duy nhất tại 👉 `.agents/references/style-guide.md` (Mục 8, 9, 10). AI bắt buộc đọc `style-guide.md` để nắm vững quy tắc hành văn.
 - **Quy chuẩn phản hồi trong khung Chat (Gọn gàng & Trực quan):**
   - **Tuyệt đối không** dán lại toàn bộ nội dung chương dài hay danh sách đề xuất chi tiết vào khung Chat (No Double-Summary). Mọi nội dung đọc và chỉnh sửa đều thực hiện qua Web Studio.
   - Cấu trúc phản hồi bắt buộc gồm 4 phần:

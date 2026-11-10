@@ -102,3 +102,51 @@ Trong thế giới của tác phẩm, các câu thần chú ma pháp thường �
   - `"Thương băng (Du Vaara)."`
   - `"Ánh trăng tà (××)・làn gió mát (×× Fifi)・tất cả hãy hóa thành băng tuyết (Ii Vaara)."`
   - `'Mùa kết tinh xoay vần (Grysta Hiazi). Hỡi người (Zei), thế giới phản chiếu (Optorae), trong đôi mắt ấy (Dadanida), thuộc về thế giới (O-o-optorae), của kẻ không phải (Kapaja), là con mồi bị ăn thịt (Hiti-hiti), nguyện ban ân huệ (Wewento)'!`
+
+---
+
+## 8. Chính Sách Chuyển Ngữ Thuật Ngữ & Diction Policy
+
+Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai trò quyết định tạo nên bầu không khí truyện:
+
+### 1. Khuyến khích Hán-Việt thông dụng, giàu tính gợi hình & âm hưởng hay
+- **Được phép và khuyến khích** sử dụng các từ Hán-Việt **thông dụng, quen thuộc** với độc giả Việt Nam khi dịch ma pháp, kỹ năng, chủng tộc, danh hiệu, sinh vật huyền bí... vì chúng mang lại âm hưởng tự nhiên, trang trọng và quen thuộc trong thể loại Light Novel Fantasy.
+  - *Nên dùng:* **"Hỏa Long"** thay vì *"Rồng Lửa"*.
+  - *Nên dùng:* **"Thủy Ma Pháp"** thay vì *"Phép thuật nước"*.
+  - *Nên dùng:* **"Lôi Tinh Linh"** thay vì *"Tinh Linh sét"*.
+  - *Nên dùng:* **"Thiên Thạch"** thay vì *"Đá Trời"*.
+
+### 2. Tuyệt đối tránh Hán-Việt cổ, tối nghĩa hoặc ít dùng
+- Không lạm dụng âm Hán-Việt thô/cổ mà người Việt hiện đại không hiểu nghĩa nếu không tra từ điển.
+- Khi gặp một từ gốc Hán-Việt bị **tối nghĩa / hiếm gặp**, AI áp dụng quy tắc xử lý linh hoạt:
+  > **Quy tắc chuyển dịch tương đương:** Nếu từ Hán-Việt trực tiếp quá tối nghĩa, hãy chuyển đổi sang một **từ Hán-Việt đồng nghĩa / gần nghĩa thông dụng hơn** hoặc **thuần Việt thoát nghĩa** mà độc giả hiểu ngay.
+  - **Ví dụ điển hình:**
+    - Cụm từ gốc: `鎧竜`
+    - Dịch âm Hán-Việt trực tiếp: `Khải Long` ❌ (*"Khải"* nghĩa là áo giáp, rất tối nghĩa).
+    - Chuyển sang Hán-Việt thông dụng tương đương: 👉 **`Thiết Long`** (hoặc *Thiết Giáp Long*) ✅.
+  - Tương tự: Nếu không tìm được từ Hán-Việt thông dụng tương đương phù hợp thì dịch hẳn sang thuần Việt thoát ý tự nhiên (Ví dụ: `神官` -> `Giáo sĩ` / `Tu sĩ`).
+
+### 3. Quy chuẩn định danh Fantasy toàn cầu
+- Thuật ngữ Fantasy phổ biến toàn cầu (Mana, Elf, Dwarf...) giữ nguyên dạng chuẩn.
+- Địa danh hoặc tên tổ chức chưa có: Ưu tiên phiên âm Katakana dạng Romaji chuẩn.
+
+---
+
+## 9. Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật (Pronouns & Honorifics Policy)
+
+1. **Xưng hô phải chuẩn quan hệ:** Trước khi dịch hội thoại, luôn xác định rõ ai đang nói với ai (tuổi tác, bối cảnh, thân sơ, thứ bậc).
+2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`).
+3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Kenji, mau nấp ra sau tôi!"` thay vì `"Anh Kenji, mau nấp..."`).
+4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
+   - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.
+   - Mỗi nhân vật khi đối thoại trực tiếp **chỉ dùng duy nhất MỘT đại từ cố định** (Ví dụ: chỉ ghi `anh`, tuyệt đối không ghi `anh / cậu`).
+   - Nếu nhân vật có cách gọi khác khi độc thoại nội tâm hoặc dẫn chuyện (như `cô ấy`, `cậu ta`), bắt buộc ghi chú riêng ở cột **"Ghi chú & Thái độ / Tính cách"**, không được chèn vào cột đại từ đối thoại.
+
+---
+
+## 10. Quy Chuẩn Tên Nhân Vật (Character Naming Policy)
+
+1. Tên nhân vật phải **giữ nguyên** và **nhất quán** xuyên suốt toàn bộ tác phẩm.
+2. Nếu nhân vật mới chưa có trong cơ sở dữ liệu `characters.md`:
+   - Tra cứu các chương đã dịch xem đã từng xuất hiện chưa.
+   - Nếu chưa có: Ưu tiên phiên âm Katakana dạng Romaji chuẩn phương Tây / Nhật Bản.

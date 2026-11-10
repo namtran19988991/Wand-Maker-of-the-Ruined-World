@@ -11,20 +11,24 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ## PHA 1: Tra Cứu, Khóa Ngữ Cảnh & Kích Hoạt Tư Duy (Context, Style & Pre-flight Priming)
 
-1. **Xác định mốc thời gian, bối cảnh & xưng hô nhân vật:**
+1. **Xác định nguồn nguyên tác & Trích xuất ngữ cảnh tự động (Pre-flight Context Matcher):**
    - Xác định số thứ tự chương đang dịch.
-   - Điều hướng tra cứu mốc tuổi tác, bước ngoặt quan hệ và cặp xưng hô tương ứng tại:
-     👉 `.agents/references/relationships.md`
-2. **Khóa thuật ngữ, danh xưng & chính sách chuyển ngữ (Diction Policy):**
-   - Tra cứu danh xưng nhân vật tại:
-     👉 `.agents/references/characters.md`
-   - Tra cứu thuật ngữ, ma pháp, địa danh và chính sách chuyển ngữ (ưu tiên Hán-Việt thông dụng gợi hình, tránh Hán-Việt cổ, quy tắc chuyển dịch tương đương) tại:
-     👉 `.agents/references/glossary.md`
+   - **Chuẩn bị nguồn nguyên tác (Single Source of Truth):**
+     * Nếu file `.agents/resources/[số]_jp.txt` đã có sẵn: Sử dụng trực tiếp làm nguồn dữ liệu.
+     * Nếu người dùng dán nguyên tác vào khung Chat: Main Agent dùng công cụ `write_file` **lưu ngay 100% nguyên tác vào file `.agents/resources/[số]_jp.txt`** trước khi tiến hành các bước tiếp theo (tuyệt đối không cắt bớt hay tóm tắt).
+   - **Trích xuất ngữ cảnh độc quyền qua Script API (Deterministic Context Matching):**
+     Main Agent dùng công cụ `run_command` thực thi script quét đối chiếu chương:
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt
+     ```
+     Script sẽ tự động quét cơ học 100% câu chữ tiếng Nhật trong chương, so khớp với cơ sở dữ liệu và trả về ngay **Bảng ngữ cảnh tinh gọn cho chương** (gồm chính xác các nhân vật, quan hệ xưng hô và thuật ngữ xuất hiện trong chương). Bảng kết quả này là nguồn dữ liệu chuẩn hóa và đầy đủ 100% để Main Agent sử dụng trực tiếp trong suốt quá trình dịch.
+2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
+   - Tra cứu chính sách thuật ngữ Hán-Việt, quy tắc xưng hô và biểu cảm tại:
+     👉 .agents/references/style-guide.md (Mục 8, 9, 10)
+   - Tra cứu cẩm nang bài trừ từ cấm tại:
+     👉 .agents/references/anti-ai-guide.md
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật ở Pha 5.
-3. **Định hình sắc thái & quy chuẩn phong cách đặc thù:**
-   - Tra cứu các quy chuẩn biểu cảm, xử lý thoại ngọng/biến âm, ALL CAPS, đại từ dẫn chuyện và quy chuẩn định danh tại:
-     👉 `.agents/references/style-guide.md`
-4. **Kích hoạt tư duy tiền dịch thuật & Khóa mục tiêu khớp gốc (Pre-flight Priming):**
+3. **Kích hoạt tư duy tiền dịch thuật & Khóa mục tiêu khớp gốc (Pre-flight Priming):**
    - **Quy tắc bắt buộc cho Main Agent:** Cố gắng giữ nguyên nội dung, cấu trúc ý và ngữ khí của bản gốc nhất có thể.
    - **Mục đích tham khảo `human-samples.md` và `anti-ai-guide.md`:** Mang mục đích cố gắng **tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc có cách diễn đạt đơn giản và tối ưu hơn trong tiếng Việt có thể tham khảo mà không thay đổi nội dung quá lớn so với bản gốc; **tuyệt đối không** sử dụng việc tham khảo 2 files này để tô vẽ làm cách diễn đạt nội dung trở nên quá khác so với bản gốc.
    - **Thực hiện trong phần tư duy (`<thought>`):**
@@ -72,14 +76,32 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ### Bước 4.2: Kiểm Định Tầng 2 - Subagent `novel-editor` (Bilingual Fidelity & Style Auditor)
 
-1. **Chuẩn bị dữ liệu đầy đủ 100% & Triệu hồi Subagent:**
-   - Main Agent dùng `write_file` lưu toàn bộ 100% nguyên tác JP do người dùng gửi vào file `.agents/resources/[số]_jp.txt` (tuyệt đối không tóm tắt, không cắt bớt).
-   - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ:
+1. **Chuẩn bị dữ liệu Scene Blocks & Triệu hồi Subagent:**
+   - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ (sử dụng file `[số]_jp.txt` đã chuẩn bị từ Pha 1):
      ```bash
      python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
-   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) cung cấp đường dẫn các file: `.agents/resources/[số].aligned.json`, `.agents/resources/[số]_jp.txt`, và `[số].md`.
+   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) với Prompt chuẩn hóa bắt buộc:
+     ```text
+     Bạn là Senior Light Novel Editor (Bilingual Fidelity & Style Auditor).
+     Hãy sử dụng kỹ năng `novel-style-audit` để thực hiện kiểm toán đối chiếu song ngữ độc lập cho Chương [số].
+
+      Đường dẫn các file:
+      - File aligned Scene Blocks (Nguồn dữ liệu song ngữ duy nhất): .agents/resources/[số].aligned.json
+      - Cẩm nang kiểm tra từ cấm & văn phong AI: .agents/references/anti-ai-guide.md
+      - Mẫu câu gãy gọn của người dịch: .agents/references/human-samples.md
+
+      Yêu cầu:
+      1. Đọc DUY NHẤT file .agents/resources/[số].aligned.json để đối chiếu song ngữ từng cặp đoạn jp_text và vi_text (file này đã tích hợp đầy đủ 100% nguyên tác và bản dịch kèm số dòng tương ứng).
+     2. Bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc vi phạm từ cấm trong anti-ai-guide.md.
+     3. Đề xuất phương án sửa đổi tinh gọn, sát gốc nhất cho từng lỗi phát hiện.
+     4. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` (bắt buộc dùng đúng các trường: id, line_approx, current_text, proposed_text, reason, reference).
+     5. Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` cho tôi. Tuyệt đối không in toàn bộ danh sách proposals dài dòng vào tin nhắn.
+     ```
+     > [!IMPORTANT]
+     > **Quy chuẩn cách ly dữ liệu khi gọi Subagent:** Main Agent tuyệt đối KHÔNG đưa thêm đường dẫn hay nhắc đến các file `[số]_jp.txt` và `[số].md` trong Prompt hoặc tin nhắn gửi cho Subagent để tránh gây nhiễu chú ý (attention bias) và xung đột thẩm quyền đọc file của Subagent.
+   - **Cơ chế chờ đợi tự động (Reactive Wakeup):** Sau khi phát lệnh `invoke_subagent`, Main Agent **kết thúc lượt gọi tool** để chờ Subagent xử lý trong background. Hệ thống sẽ tự động đánh thức Main Agent khi nhận được tin nhắn hoàn tất từ Subagent; tuyệt đối không tạo vòng lặp kiểm tra trạng thái.
    - Subagent `novel-editor` (sử dụng skill `skills/novel-style-audit`) sẽ đối chiếu từng cặp đoạn tiếng Nhật (`jp_text`) và tiếng Việt (`vi_text`) trong file `.agents/resources/[số].aligned.json`. Subagent sẽ **bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc dùng từ cấm trong `anti-ai-guide.md`**, từ đó đề xuất phương án sửa đổi tinh gọn, sát gốc nhất. Subagent lưu file JSON `.agents/resources/[số].audit.json` và gửi tín hiệu hoàn tất ngắn gọn qua `send_message`.
 
 2. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
@@ -110,8 +132,8 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - Nếu có xưng hô tương tác mới → Bổ sung vào:
      👉 `.agents/references/relationships.md`
      *(LƯU Ý BẮT BUỘC: Tuyệt đối không dùng dấu gạch chéo `/` ở cột đại từ đối thoại. Chỉ chọn 1 cách xưng hô cố định duy nhất; các biến thể độc thoại/dẫn chuyện đưa vào cột Ghi chú).*
-   - Nếu có thuật ngữ ma pháp/địa danh/tổ chức mới → Bổ sung vào:
-     👉 `.agents/references/glossary.md`
+   - Nếu có thuật ngữ ma pháp/địa danh/tổ chức mới → Bổ sung vào đúng bảng của 1 trong 11 phân mục chuẩn hóa tại:
+     👉 `.agents/references/glossary.md` (Mục 1: Chức vị, 2: Hệ thống ma pháp, 3: Câu thần chú & lời niệm, 4: Trượng phép & vũ khí, 5: Ma thạch & khoáng vật, 6: Ma vật & ma thú, 7: Thế lực & tổ chức, 8: Địa danh & kiến trúc, 9: Khoa học kỹ thuật & đời sống, 10: Văn hóa & tiếng lóng, 11: Khác; tuyệt đối không nối bừa vào cuối file).
 
 2. **Báo cáo hoàn tất trọn gói trong cùng một lượt phản hồi:**
    - **Quy tắc No Double-Summary:** Tuyệt đối không in lại toàn bộ danh sách chi tiết các đề xuất dài dòng vào Chat.

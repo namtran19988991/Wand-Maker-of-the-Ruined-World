@@ -31,6 +31,10 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 - **Quy cách cập nhật:** Bổ sung đúng **1 dòng duy nhất** vào bảng tương ứng:
   - Bảng 1: *Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)*
   - Bảng 2: *Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường*
+- **Quy chuẩn định dạng bắt buộc cho Script Linter (Strict Linter Format):**
+  - **Cột 1 (CẤM DÙNG):** Chỉ chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`. **TUYỆT ĐỐI KHÔNG chèn chữ Hán, chú thích tiếng Nhật hay mở ngoặc giải thích vào Cột 1** (vì Script Linter sẽ quét cơ học chuỗi này). Ví dụ chuẩn: `| *chí bảo, nhất phẩm* | ... |`
+  - **Cột 2 (ƯU TIÊN):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế.
+  - **Cột 3 (LÝ DO CẤM - nếu có):** Toàn bộ phân tích lý do, ngữ cảnh sử dụng hoặc chữ Hán nguyên tác phải đưa vào cột này.
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không chèn các đoạn văn bản dài, không tự ý tạo thêm các mục phân tích tình huống lê thê làm phình to file và loãng sự chú ý của AI khi tra cứu.
 
 ### 2. Cập nhật vào `.agents/references/human-samples.md` (Thư viện mẫu Few-Shot)
@@ -54,8 +58,8 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 ### 3. Cập nhật vào hệ thống từ điển (Nếu có phát sinh)
 - Nếu bản sửa làm rõ cặp xưng hô tương tác mới ➔ Bổ sung vào:
   👉 `.agents/references/relationships.md`
-- Nếu có thuật ngữ ma pháp / địa danh / tổ chức / nhân vật mới ➔ Bổ sung vào:
-  👉 `.agents/references/glossary.md` hoặc `characters.md`
+- Nếu có thuật ngữ ma pháp / địa danh / tổ chức / nhân vật mới ➔ Bổ sung vào đúng phân mục trong 11 mục chuẩn tại:
+  👉 `.agents/references/glossary.md` (chèn vào đúng bảng của 1 trong 11 phân mục chuẩn hóa, không nối bừa vào cuối file) hoặc `characters.md`
 
 ---
 

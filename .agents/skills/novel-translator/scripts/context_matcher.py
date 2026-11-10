@@ -78,11 +78,30 @@ def match_context(jp_text: str, workspace_root: Path):
                     found_char_names.add(v)
                 break
 
-    # Kenshi là MC luôn luôn có mặt
-    found_char_names.add("Kenshi")
-    found_char_names.add("oori")
-    found_char_names.add("俺")
-    found_char_names.add("tôi")
+    # Tự động nạp nhân vật chính (MC) từ characters.md (dòng đầu tiên hoặc có chứa 'nhân vật chính')
+    if char_rows:
+        # MC luôn là dòng đầu tiên trong characters.md hoặc dòng có ghi 'nhân vật chính'
+        mc_item = None
+        for item in char_rows:
+            raw_text = " ".join(item.get("cols", [])).lower()
+            if "nhân vật chính" in raw_text:
+                mc_item = item
+                break
+        if not mc_item:
+            mc_item = char_rows[0]
+        
+        cols = mc_item.get("cols", [])
+        if len(cols) >= 2:
+            jp_names_raw = cols[0]
+            jp_names = [clean_name(p) for p in re.split(r'[/()]', jp_names_raw) if clean_name(p)]
+            for n in jp_names:
+                found_char_names.add(n.lower())
+            vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
+            for v in vi_variants:
+                found_char_names.add(v)
+            found_char_names.add("俺")
+            found_char_names.add("私")
+            found_char_names.add("tôi")
 
     # 2. Quét ma trận xưng hô (Relationships)
     rel_rows = parse_markdown_table(rels_file)
@@ -99,7 +118,7 @@ def match_context(jp_text: str, workspace_root: Path):
         a_match = is_character_relevant(speaker_a, found_char_names)
         b_match = is_character_relevant(speaker_b, found_char_names)
 
-        # Nếu một trong hai bên là Độc giả / Tự thuật (dành cho MC Kenshi)
+        # Nếu một trong hai bên là Độc giả / Tự thuật (dành cho MC)
         if "tự thuật" in speaker_b.lower() or "độc giả" in speaker_b.lower():
             b_match = True
 

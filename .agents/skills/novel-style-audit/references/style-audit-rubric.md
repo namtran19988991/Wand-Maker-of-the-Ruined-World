@@ -8,12 +8,17 @@ Tài liệu này là sổ tay nghiệp vụ định hình "con mắt biên tập
 
 Rà soát từng cặp đoạn tiếng Nhật (`jp_text`) và tiếng Việt (`vi_text`) trong `aligned.json`. Đề xuất sửa đổi khi phát hiện các dấu hiệu sau:
 
-### Tiêu chí 1: Độ tinh gọn & Khớp bản gốc (Brevity & Faithfulness)
-- **Dấu hiệu bắt lỗi:** Bản tiếng Việt diễn đạt dài dòng, lê thê so với bản gốc; chèn thêm các liên từ, mệnh đề phụ hoặc giải thích dài dòng không có trong câu chữ của tác giả.
-- **Cách gọt giũa:** Tinh giản câu chữ, bám sát từng vế câu của nguyên tác tiếng Nhật, giữ câu văn gãy gọn và truyền tải đúng dung lượng ý.
+### Tiêu chí 1: Độ tinh gọn, Khớp bản gốc & Chống bồi từ (Zero-Padding & Faithfulness)
+- **Dấu hiệu bắt lỗi:**
+  - **Bồi từ vô căn cứ (Unprompted Padding):** Bản tiếng Việt tự ý chèn thêm thán từ, phó từ chỉ mức độ hoặc các từ nhấn mạnh mà câu gốc tiếng Nhật **KHÔNG HỀ CÓ** từ loại tương đương (đối chiếu danh mục từ cấm tại `anti-ai-guide.md`).
+  - **Giải nghĩa ngầm (Implicit Exposition):** Tự động suy diễn và giải thích câu chữ ngắn gọn, hàm súc của tác giả thành câu văn dài dòng, làm độ dài câu tiếng Việt vượt quá 1.2 lần câu gốc.
+  - **Chẻ câu & Bồi liên từ:** Tự ý chẻ câu đơn thành câu ghép nhiều vế với các liên từ nối dài dòng không có trong bản gốc.
+- **Cách gọt giũa:** Cắt bỏ 100% các từ bồi, bám sát từng vế câu của nguyên tác tiếng Nhật, giữ câu văn gãy gọn và truyền tải đúng dung lượng ý.
 
-### Tiêu chí 2: Giữ nguyên văn phong nguyên tác (Original Author's Voice)
-- **Dấu hiệu bắt lỗi:** Tự ý gán ghép hoặc cường điệu hóa phong cách nhân vật (như ép nhân vật phải tếu táo, cà khịa hay chèn tiếng lóng mạng bừa bãi); bôi vẽ triết lý sách vở hoặc kịch tính hóa quá mức.
+### Tiêu chí 2: Giữ nguyên văn phong nguyên tác & Tính cách nhân vật (Original Voice & Character Consistency)
+- **Dấu hiệu bắt lỗi:**
+  - Tự ý gán ghép hoặc cường điệu hóa phong cách nhân vật: Bắt lỗi nếu bản dịch biến nhân vật thành kẻ tăng động, bỗ bã, nhí nhảnh, chửi thề hay chêm tiếng lóng mạng bừa bãi khi bản gốc không có. Luôn bảo đảm hành vi, lời thoại và suy nghĩ phản ánh chính xác lứa tuổi, địa vị và tính cách vốn có của từng nhân vật trong nguyên tác.
+  - Bôi vẽ triết lý sách vở, diễn giải tâm lý thừa thãi hoặc kịch tính hóa quá mức.
 - **Cách gọt giũa:** Giữ nguyên sự mộc mạc, khách quan, đúng mực như nguyên tác của tác giả.
 
 ### Tiêu chí 3: Đối thoại trung thực với ngữ khí bản gốc (Dialogue Authenticity)

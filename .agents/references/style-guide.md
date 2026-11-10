@@ -29,8 +29,8 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
   Áp dụng khi nhắc đến nhân vật trong lời dẫn truyện hoặc trong lời thoại:
  - **Nhân vật chính diện / Người tốt:** Hạn chế dùng từ "kẻ", có thể dùng khi nhắc đến tính xấu của nhân vật:
     - Ví dụ 1: khi nhắc đến nhân vật chính, người tốt:
-        + Sai: "Kenshi là **kẻ** mà ai cũng biết".
-        + Đúng: "Kenshi là **người** mà ai cũng biết".
+        + Sai: "Nhân vật chính là **kẻ** mà ai cũng biết".
+        + Đúng: "Nhân vật chính là **người** mà ai cũng biết".
     - Ví dụ 2: khi nhắc đến tính xấu hoặc tự trào, lựa chọn cho phù hợp với ngữ cảnh:
         + Có thể dùng: "Vì tôi là một kẻ lười biếng"
         + Hoặc có thể dùng: "Vì tôi là một người lười biếng"
@@ -48,10 +48,10 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
 
 ## 4. Miêu Tả Cảm Xúc & Ngoại Truyện (Side Stories)
 
-Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật nữ:
-- Hành văn mềm mại, lắng đọng, sâu sắc.
-- Khắc họa tinh tế từng chuyển biến tâm lý, nét bối rối ngượng ngùng hay niềm vui nhỏ bé của nhân vật.
-- **Ràng buộc bất biến:** Vẫn phải bám sát 100% dung lượng câu chữ và sự mộc mạc nguyên tác; tuyệt đối không tự ý thêm thắt tính từ hoa mỹ, đao to búa lớn hay tô vẽ sến súa làm sai lệch cảm xúc nhân vật.
+Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật:
+- Hành văn mộc mạc, tự nhiên, sâu sắc đúng mức độ của nguyên tác.
+- Bám sát sự kìm nén cảm xúc và sự mộc mạc của câu chữ; **tuyệt đối không tự ý diễn giải, phóng đại hoặc bồi thêm các trạng từ mô tả tâm lý** khi bản gốc không có.
+- **Ràng buộc bất biến:** Bám sát 100% dung lượng câu chữ và sự mộc mạc nguyên tác; tuyệt đối không tự ý thêm thắt tính từ hoa mỹ, đao to búa lớn hay tô vẽ sến súa làm sai lệch cảm xúc nhân vật.
 
 ---
 
@@ -75,7 +75,7 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
 > [!IMPORTANT]
 > **Quy tắc cốt lõi: Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
 
-Để bảo tồn không khí trẻ trung, sinh động của Light Novel:
+Khi bản gốc thực sự có từ tượng thanh hoặc biểu cảm:
 - Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
   - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
   - `おや / あら` → `Ara` (thay vì: *"kìa"*).
@@ -109,12 +109,13 @@ Trong thế giới của tác phẩm, các câu thần chú ma pháp thường �
 
 Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai trò quyết định tạo nên bầu không khí truyện:
 
-### 1. Khuyến khích Hán-Việt thông dụng, giàu tính gợi hình & âm hưởng hay
-- **Được phép và khuyến khích** sử dụng các từ Hán-Việt **thông dụng, quen thuộc** với độc giả Việt Nam khi dịch ma pháp, kỹ năng, chủng tộc, danh hiệu, sinh vật huyền bí... vì chúng mang lại âm hưởng tự nhiên, trang trọng và quen thuộc trong thể loại Light Novel Fantasy.
+### 1. Chỉ dùng Hán-Việt thông dụng cho thuật ngữ Fantasy cố định (Kỹ năng, Ma pháp, Chủng tộc)
+- **Được phép sử dụng** các từ Hán-Việt **thông dụng, quen thuộc** với độc giả Việt Nam khi dịch ma pháp, kỹ năng, chủng tộc, danh hiệu, sinh vật huyền bí... vì chúng mang lại âm hưởng tự nhiên, trang trọng và quen thuộc trong thể loại Light Novel Fantasy.
   - *Nên dùng:* **"Hỏa Long"** thay vì *"Rồng Lửa"*.
   - *Nên dùng:* **"Thủy Ma Pháp"** thay vì *"Phép thuật nước"*.
   - *Nên dùng:* **"Lôi Tinh Linh"** thay vì *"Tinh Linh sét"*.
   - *Nên dùng:* **"Thiên Thạch"** thay vì *"Đá Trời"*.
+- **Phân định rạch ròi với văn trần thuật đời thường:** Trong các câu trần thuật hành động, trạng thái hoặc đối thoại đời thường, **tuyệt đối KHÔNG** dùng từ Hán-Việt sách vở, hành chính cũ (như: *liên danh, chấp bút, vang xa, diệt trừ, thị phạm...*). Bắt buộc dùng 100% từ thuần Việt bình dân, mộc mạc.
 
 ### 2. Tuyệt đối tránh Hán-Việt cổ, tối nghĩa hoặc ít dùng
 - Không lạm dụng âm Hán-Việt thô/cổ mà người Việt hiện đại không hiểu nghĩa nếu không tra từ điển.
@@ -136,7 +137,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 1. **Xưng hô phải chuẩn quan hệ:** Trước khi dịch hội thoại, luôn xác định rõ ai đang nói với ai (tuổi tác, bối cảnh, thân sơ, thứ bậc).
 2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`).
-3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Kenshi, mau nấp ra sau tôi!"` thay vì `"Anh Kenshi, mau nấp..."`).
+3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Taro, mau nấp ra sau tôi!"` thay vì `"Anh Taro, mau nấp..."`).
 4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
    - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.
    - Mỗi nhân vật khi đối thoại trực tiếp **chỉ dùng duy nhất MỘT đại từ cố định** (Ví dụ: chỉ ghi `anh`, tuyệt đối không ghi `anh / cậu`).

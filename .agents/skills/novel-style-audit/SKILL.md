@@ -40,10 +40,11 @@ flowchart TD
    - **Phân luồng Bối cảnh động:** Tra cứu **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại đầu file `human-samples.md` để đối chiếu từng Scene Block với nhóm kỹ thuật và các bài mẫu tương ứng (Thoại đời thường, Độc thoại hóm hỉnh, Chế tác kỹ thuật, Hành động kịch tính...).
    - **Phẫu thuật song ngữ 3 câu hỏi (Contrast Drill):**
      * Câu gốc JP thực sự có bao nhiêu ý và sắc thái gì?
-     * Bản dịch hiện tại có bị dài dòng, tô vẽ trạng từ hay lệch cảm xúc không?
+     * Bản dịch hiện tại có bị dài dòng, giải nghĩa ngầm, bồi thêm thán từ/phó từ mức độ không có trong gốc, hay làm lệch tính cách nhân vật (gán ghép sự tăng động, nhí nhảnh, chêm tiếng lóng bừa bãi khi bản gốc không có) không?
      * Dịch giả con người sẽ diễn đạt câu này thuần Việt, gãy gọn và sát gốc nhất như thế nào?
    - **Tự kiểm duyệt đề xuất (Self-Verification Pass):**
-     * Câu `proposed_text` có ngắn hơn/bằng ý gốc không?
+     * Câu `proposed_text` có ngắn hơn/bằng ý gốc và không vượt quá 1.2 lần câu gốc không?
+     * Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ tự bịa)?
      * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2) và 4 Điểm mù (Mục 5) không?
      * Có bịa thêm từ láy/thành ngữ khi tiếng Nhật không có từ tượng thanh tương đương không?
 2. **Tiêu chuẩn soạn thảo đề xuất:** Tra cứu chi tiết tại 👉 `references/style-audit-rubric.md`.

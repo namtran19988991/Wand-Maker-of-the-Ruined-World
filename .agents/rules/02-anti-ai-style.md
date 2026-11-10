@@ -15,11 +15,11 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 ## 1. Tôn Chỉ Văn Phong Dịch Giả & Bảo Tồn Nguyên Tác
 
 - **Bảo tồn văn phong mộc mạc của nguyên tác:**
-  - Giữ đúng chất giọng khách quan, giản dị của tác giả. Tuyệt đối không cường điệu hóa nhân vật (như ép buộc nhân vật phải tếu táo, cà khịa hay chèn tiếng lóng mạng bừa bãi khi bản gốc không có).
+  - Giữ đúng chất giọng khách quan, giản dị, trầm ổn của tác giả. Tuyệt đối không tự ý gán ghép hay cường điệu hóa phong cách nhân vật (như biến nhân vật thành kẻ tăng động, bỗ bã, nhí nhảnh, chửi thề hay chêm tiếng lóng mạng bừa bãi khi bản gốc không có). Luôn bảo đảm hành vi, lời thoại và suy nghĩ phản ánh chính xác lứa tuổi, địa vị và tính cách vốn có của từng nhân vật trong nguyên tác.
 - **Ưu tiên ngôn ngữ đời thường, gần gũi, tự nhiên với cuộc sống hiện đại:**
-  - Vì truyện mang tính chất đời thường, sử dụng từ ngữ tự nhiên, hiện đại trong giao tiếp hàng ngày; bài trừ từ ngữ sách vở khô cứng, từ văn học cũ hoặc các cách diễn đạt hoa mỹ sáo rỗng, nhưng vẫn cần đảm bảo khớp ý nghĩa với bản gốc nhất có thể.
+  - Sử dụng từ ngữ tự nhiên, hiện đại trong giao tiếp hàng ngày; bài trừ từ ngữ sách vở khô cứng, từ văn học cũ hoặc các cách diễn đạt hoa mỹ sáo rỗng, nhưng vẫn cần đảm bảo khớp ý nghĩa với bản gốc nhất có thể.
 - **Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật:**
-  - Đặt mình vào bối cảnh, tâm trạng và mối quan hệ giữa các nhân vật để chọn giọng điệu vừa vặn, tránh làm sai lệch cảm xúc nhân vật.
+  - Đặt mình vào bối cảnh, tâm trạng và mối quan hệ giữa các nhân vật để chọn giọng điệu vừa vặn, tránh làm sai lệch hoặc thổi phồng cảm xúc nhân vật.
 
 ---
 
@@ -27,18 +27,16 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 1. **Tuyệt đối cấm Translationese & Cấu trúc sáo rỗng:**
    - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*tra cứu chi tiết tại Bảng 1 của anti-ai-guide.md*).
-2. **Cấm bôi vẽ & Phóng tác sến sẩm (No Over-Embellishment):**
-   - Bám sát 100% dung lượng ý của câu gốc. Sử dụng từ ngữ đời thường, gãy gọn; tuyệt đối không tự chèn thêm tính từ, trạng từ hoa mỹ hoặc bịa thêm tình tiết/lời thoại không có trong bản gốc.
+2. **Cấm bôi vẽ, phóng tác & Chống bồi từ cơ học (Zero-Padding & No Over-Embellishment):**
+   - Triệt để tuân thủ nguyên tắc Tương đương cấu trúc và Trần dung lượng tại `01-translation-core.md`: Tuyệt đối không chèn thêm thán từ, phó từ chỉ mức độ hay tự giải nghĩa ngầm làm dài câu.
+   - Quét sạch các từ bồi phóng đại, thán từ tự bịa và từ ngữ sáo rỗng theo danh mục tra cứu tại Bảng 1 & 2 của `anti-ai-guide.md`.
+   - **Ranh giới biến tấu cho phép:** Ưu tiên số 1 luôn là bảo toàn chuẩn ngữ nghĩa và nhịp điệu của nguyên tác. Chỉ thay đổi cách diễn đạt (cấu trúc ngữ pháp, ngắt câu, lựa chọn từ ngữ tự nhiên của người dịch) khi câu dịch sát nghĩa gây đơ cứng trong ngữ cảnh tiếng Việt. Mọi biến tấu tuyệt đối không làm sai lệch nội dung, không làm khác biệt quá lớn với bản gốc và không được dài dòng hơn câu gốc.
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / phim chưởng / tu tiên Trung Quốc hoặc từ ngữ cổ trang phong kiến trong tiểu thuyết Light Novel hiện đại (*tra cứu chi tiết tại Bảng 2 của anti-ai-guide.md*).
 4. **Văn phong thuần Việt, điều tiết nhịp điệu & nguyên tắc dùng từ láy/thành ngữ:**
    - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng.
    - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
    - Không lạm dụng thành ngữ, tục ngữ để thay thế câu trần thuật mộc mạc của tác giả.
-5. **Ranh giới biến tấu & Tính ngắn gọn, súc tích (Brevity & Fidelity First):**
-   - **Bảo toàn chuẩn ngữ nghĩa:** Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể. Đặt tính trùng khớp nội dung với bản gốc, giữ sự ngắn gọn, cô đọng và chuẩn ngữ nghĩa lên hàng đầu.
-   - **Bảo toàn nhịp điệu:** Cố gắng giữ nguyên cách ngắt nhịp trong bản gốc nhiều nhất có thể. Đặt tính trùng khớp nhịp điệu với gốc lên hàng đầu.
-   - **Phạm vi biến tấu cho phép:** Chỉ thay đổi cách diễn đạt (cấu trúc ngữ pháp, ngắt câu, lựa chọn từ ngữ tự nhiên của người dịch) khi cách diễn đạt trong bản gốc không phù hợp hoặc gây đơ cứng trong ngữ cảnh tiếng Việt. Mọi biến tấu tuyệt đối không được làm sai lệch nội dung, không làm khác biệt quá lớn với bản gốc và không được diễn đạt dài dòng hơn câu gốc.
 
 ---
 
@@ -53,8 +51,9 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Đọc trực tiếp **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại file `human-samples.md`.
    - Tuyệt đối không giới hạn cố định ở một số nhóm tĩnh; Main Agent tự động nhận diện tất cả các phân cảnh trong chương hiện tại thuộc những nhóm nào trong Bảng Điều Hướng.
 2. **Neo giữ kỹ thuật gọt câu theo từng phân cảnh (Multi-Scene Anchoring):**
-   - Với **mỗi nhóm bối cảnh có mặt trong chương**, Main Agent bắt buộc trích xuất nguyên lý gọt câu và mẫu câu mỏ neo tương ứng từ `human-samples.md` vào `<thought>`.
-   - Bảo đảm mọi phân cảnh (dù là thoại đối đáp, độc thoại, chế tác hay hành động...) đều có mỏ neo kỹ thuật bảo vệ tương ứng, tránh tình trạng chỉ chọn 1 ví dụ dễ để đối phó rồi dịch máy các phân cảnh còn lại.
+   - Với **mỗi nhóm bối cảnh có mặt trong chương**, Main Agent trích xuất nguyên lý gọt câu từ `human-samples.md` vào `<thought>`.
+   - **LƯU Ý BẮT BUỘC:** `human-samples.md` chỉ nhằm mục đích học tập **kỹ thuật gọt câu ngắn lại và thoát nghĩa tự nhiên** của người dịch. **TUYỆT ĐỐI KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ các phân cảnh mẫu** vào các câu văn trần thuật bình thường.
+   - Bảo đảm mọi phân cảnh (dù là thoại đối đáp, độc thoại, chế tác hay hành động...) đều giữ sự mộc mạc, khách quan, không biến đổi tùy tiện.
 
 ### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Chốt Chặn Từ Cấm (Pre-flight Priming)
 1. **Rà soát trực diện theo Mục 1 & Mục 2:**
@@ -72,14 +71,14 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 > Tuyệt đối không lạm dụng `human-samples.md` để cố tình phóng tác, biến tấu hay uốn éo câu chữ khi bản gốc vốn đang diễn đạt mộc mạc và tự nhiên.
 
 Khi dịch các câu thoại, câu độc thoại then chốt hoặc các đoạn diễn đạt phức tạp, Main Agent tự chất vấn và trả lời 5 câu hỏi trong `<thought>`:
-1. *Dung lượng & Tính chuẩn xác (Brevity & Fidelity First):* Câu gốc tiếng Nhật thực sự truyền tải bao nhiêu ý? Có bị dịch thiếu hoặc thừa ý không? Bản tiếng Việt có đang dài dòng, lê thê hơn câu gốc không?
+1. *Dung lượng & Khống chế trần từ (Zero-Padding & Length Ceiling):* Câu gốc tiếng Nhật thực sự truyền tải bao nhiêu ý? Bản dịch có bị tự ý chèn thêm thán từ, phó từ mức độ, hay tự giải nghĩa ngầm không có trong gốc không? Độ dài có vượt quá 1.2 lần gốc không?
 2. *Ranh giới biến tấu & Kiểm tra giữ nguyên (Zero-Modification Check):* Câu gốc này nếu giữ nguyên cấu trúc và dịch mộc mạc sát nghĩa thì người Việt đọc có tự nhiên và trôi chảy không? **Nếu ĐÃ TỰ NHIÊN RỒI, TUYỆT ĐỐI GIỮ NGUYÊN, CẤM BIẾN TẤU.**
-3. *Văn phong mộc mạc & Ngữ khí đời thường (Mục 1):* Câu này người Việt đời thường nói thế nào cho tự nhiên nhất? Có bị sến sẩm, sách vở, kịch tính hóa hay mang màu sắc cổ trang kiếm hiệp không? Có giữ đúng tính cách nhân vật không?
+3. *Văn phong mộc mạc & Ngữ khí đời thường (Mục 1):* Câu này người Việt đời thường nói thế nào cho tự nhiên nhất? Có bị sến sẩm, sách vở, kịch tính hóa hay mang màu sắc cổ trang kiếm hiệp không? Có phản ánh đúng tính cách, lứa tuổi và ngữ khí nhân vật theo nguyên tác không?
 4. *Nguyên tắc từ láy & Thành ngữ (Mục 2.4):* Bản gốc tiếng Nhật có từ tượng thanh / từ tượng hình (`オノマトペ`) hoặc ngữ khí tương đương không? **Nếu bản gốc không có, tuyệt đối không tự bịa thêm từ láy hay thành ngữ khoa trương.**
-5. *Mục đích tham khảo `human-samples.md`:* Biến tấu này có thực sự cần thiết để giải cứu một câu văn bị đơ cứng / translationese không, hay AI đang tự ý tô vẽ thêm?
+5. *Mục đích tham khảo `human-samples.md`:* Biến tấu này có thực sự cần thiết để giải cứu một câu văn bị đơ cứng / translationese không, hay AI đang tự ý tô vẽ thêm? Tuyệt đối không sao chép tiếng lóng quá đà vào lời kể thông thường.
 
 ### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học
 1. **Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):**
-   - Trước khi dùng `write_file` lưu bản dịch thô, Main Agent rà soát nhanh trong `<thought>` danh sách các từ dễ sót (như "dẫu", "lũ", "toan", "hễ", các dấu gạch ngang dài `—`, ngoặc kép Nhật `「」`, `『』`, ba chấm `……`).
+   - Trước khi dùng `write_file` lưu bản dịch thô, Main Agent rà soát nhanh trong `<thought>` danh sách các từ cấm và ký tự cấm theo cẩm nang `anti-ai-guide.md` và `01-translation-core.md`.
 2. **Bộ lọc quét âm tính cơ học (Negative Linter Pass):**
    - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch 100% từ cấm tại Bảng 1 & 2 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.

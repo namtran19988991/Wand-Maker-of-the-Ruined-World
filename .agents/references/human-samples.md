@@ -140,7 +140,7 @@
   > Tôi nhảy cẫng lên vì phấn khích, mải mê tạo dáng và bắn phép liên tục.
 
 - **Điểm sáng người dịch cần học tập:**
-  - Thoại nội tâm và cảm thán đúng chuẩn giới trẻ / độc giả Light Novel:
+  - **Lưu ý nguyên tắc áp dụng:** Các thán từ hóm hỉnh dưới đây **CHỈ ĐƯỢC DÙNG** khi nguyên tác tiếng Nhật thực sự có thán từ/từ tượng thanh bộc phát tương đương (`ええっ！？`, `マジじゃん！？`, `すげぇーッ！`, `ビリビリ`). Tuyệt đối không tự ý sao chép các thán từ này vào các câu trần thuật hay độc thoại thông thường:
     - `「おー、ビリビリしてる...おもしれー！」` → `"Ố là la, nó rung tê tê nè... Vui ghê!"` (tự nhiên, không dịch máy kiểu *"Ồ, nó đang run rẩy, thú vị thật đấy"*).
     - `マジじゃん！？` → `"Thiệt luôn?!"` (ngắn gọn, đời thường).
     - `魔法が出ましたけど！？` → `"Ra chiêu được luôn nè?!"` (cực kỳ dí dỏm).

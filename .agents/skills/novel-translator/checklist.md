@@ -1,6 +1,6 @@
 # Bảng Kiểm Tra Chất Lượng Trước Khi Xuất File (QA Checklist)
 
-Trước khi lưu file chương `.md`, AI bắt buộc tự đối chiếu và báo cáo kết quả theo 7 tiêu chí sau:
+Trước khi hoàn tất quy trình và xuất báo cáo bàn giao (Pha 5), AI bắt buộc tự đối chiếu và báo cáo kết quả theo 7 tiêu chí sau:
 
 - [ ] **1. Độ trung thực 100% & Khớp gốc tối đa:** Dịch trọn vẹn toàn bộ nội dung, đúng ngôi kể, cố gắng giữ nguyên câu chữ và ý tứ của bản gốc nhất có thể; không tóm tắt, không lược bỏ, không tự ý bôi vẽ/phóng tác hay dùng từ ngữ biến tấu làm cách diễn đạt trở nên quá khác so với bản gốc.
 - [ ] **2. Triệt tiêu mùi AI & Vượt qua Kiểm định 2 tầng:** Đã thực thi Giao thức Suy nghĩ sâu 4 giai đoạn trong `<thought>` (quét động Bảng Điều Hướng `human-samples.md`, neo giữ kỹ thuật đa phân cảnh, chạy 5-Question Drill với chốt chặn Default 1:1 Fidelity); chạy script `linter.py` đạt `✅ [SUCCESS] 0 lỗi` (Tầng 1 cơ học); đã triệu hồi Subagent `novel-editor` đối chiếu song ngữ độc lập từ `aligned.json` (Tầng 2 đối chiếu song ngữ); câu văn gãy gọn mộc mạc, chỉ dùng từ láy khi bản gốc có từ tương đương.

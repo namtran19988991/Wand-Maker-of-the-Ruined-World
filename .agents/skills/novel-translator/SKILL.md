@@ -39,11 +39,11 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 ## PHA 2: Chuyển Ngữ Chính Xác & Đủ Ý (Accurate Translation với 5-Question Drill)
 
 - **Vận hành tư duy trong `<thought>` (Giai đoạn 3 của Giao thức):** Khi chuyển ngữ các câu thoại, câu độc thoại then chốt hoặc đoạn văn phức tạp, Main Agent tự chất vấn và giải quyết 5 câu hỏi:
-  1. *Dung lượng & Tính chuẩn xác:* Câu gốc có bao nhiêu ý? Có thừa/thiếu ý không? Có bị dài dòng hơn gốc không?
+  1. *Dung lượng & Khống chế trần từ (Zero-Padding & Length Ceiling):* Câu gốc có bao nhiêu ý? Có bị tự ý chèn thêm thán từ, phó từ mức độ, hay tự giải nghĩa ngầm không có trong gốc không? Độ dài có vượt quá 1.2 lần câu gốc không?
   2. *Chốt chặn Zero-Modification:* Dịch mộc mạc sát nghĩa có tự nhiên không? Nếu đã tự nhiên, cấm biến tấu.
-  3. *Văn phong mộc mạc & Ngữ khí đời thường:* Đúng chất đời thường hiện đại chưa? Có dính từ ngữ kiếm hiệp/sách vở không?
+  3. *Văn phong mộc mạc & Ngữ khí đời thường:* Đúng chất đời thường hiện đại chưa? Có dính từ ngữ kiếm hiệp/sách vở không? Có phản ánh đúng tính cách, lứa tuổi và ngữ khí nhân vật theo nguyên tác không?
   4. *Nguyên tắc từ láy & Thành ngữ:* Bản gốc có từ tượng thanh/ngữ khí không? Không có thì cấm tự bịa thêm.
-  5. *Mục đích tham khảo human-samples:* Biến tấu này có thực sự cần thiết để giải cứu câu đơ cứng không, hay đang tự ý vẽ thêm?
+  5. *Mục đích tham khảo human-samples:* Biến tấu này có thực sự cần thiết để giải cứu câu đơ cứng không, hay đang tự ý vẽ thêm? Tuyệt đối không sao chép tiếng lóng quá đà vào lời kể thông thường.
 - Chuyển ngữ đầy đủ 100% nội dung, giữ nguyên cấu trúc đoạn văn (cách nhau 1 dòng trống), đúng ngôi kể và tình tiết.
 - Tuân thủ nghiêm ngặt quy chuẩn dấu câu và ký tự quy định tại `.agents/rules/01-translation-core.md` (thoại `""`, nội tâm `()`, ba chấm `...`, không có `—` tùy tiện hay ký tự `『』`).
 
@@ -55,10 +55,11 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 > Bước then chốt để loại bỏ mùi dịch máy, bảo đảm câu văn thuần Việt tự nhiên mà vẫn giữ trọn vẹn sự mộc mạc của nguyên tác.
 
 - **Tuân thủ nguyên tắc:** Nắm vững 4 trụ cột bài trừ dịch máy tại `.agents/rules/02-anti-ai-style.md`.
+- **Rà soát Zero-Padding & Khống chế trần dung lượng:** Cắt bỏ 100% các thán từ đầu/cuối câu, phó từ mức độ tự ý chèn thêm; triệt tiêu các câu văn giải nghĩa ngầm làm dài dòng so với bản gốc.
 - **Giữ câu văn gãy gọn, tinh giản:** Triệt tiêu mọi từ ngữ đao to búa lớn hoặc cảm xúc bôi vẽ sến súa.
 - **Quy tắc dùng từ láy & khẩu ngữ:** Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.
 - **Tối ưu hóa cấu trúc:** Ngắt các câu ghép lê thê, biến đổi các liên từ cứng nhắc thành nhịp thở tự nhiên của tiếng Việt mà không làm đứt gãy ý nghĩa của câu gốc.
-- **Giai đoạn 4: Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):** Rà soát nhanh trong `<thought>` danh sách từ dễ sót (dẫu, lũ, toan, hễ, gạch ngang dài `—`, ngoặc kép Nhật `「」`, `『』`, ba chấm `……`) bảo đảm sạch 100% trước khi lưu file thô.
+- **Giai đoạn 4: Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):** Rà soát nhanh trong `<thought>` danh sách từ cấm và ký tự cấm theo `anti-ai-guide.md` và `01-translation-core.md`, bảo đảm sạch 100% trước khi lưu file thô.
 
 ---
 

@@ -13,6 +13,11 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 - **Ngôn ngữ đích**: Tiếng Việt (`vi`).
 - **Dịch đủ 100% & Khớp gốc tối đa**: Dịch trọn vẹn toàn bộ nội dung, cố gắng giữ nguyên ý tứ, ngữ khí và câu chữ của bản gốc nhất có thể. Tuyệt đối **không tóm tắt, không lược bỏ, không tự ý phóng tác** thêm thắt tình tiết hay dùng từ ngữ biến tấu làm cách diễn đạt trở nên quá khác so với bản gốc.
+- **Ràng buộc tương đương cấu trúc & Trần dung lượng (Structural Parity & Length Ceiling):**
+  - **Tương đương thành phần ngữ pháp (Zero-Padding):** Tuyệt đối không tự ý thêm các thành phần ngữ pháp (thán từ, phó từ chỉ mức độ, liên từ giải thích) nếu nguyên tác không có từ loại tương đương.
+  - **Bảo tồn cấu trúc mệnh đề (Clause Mirroring):** Câu gốc có bao nhiêu mệnh đề thì câu dịch giữ nguyên bấy nhiêu mệnh đề.
+  - **Không giải nghĩa ngầm (No Implicit Exposition):** Nếu tác giả dùng câu văn ngắn gọn, hàm súc hoặc có ý ngầm, hãy dịch trung thực đúng dung lượng câu chữ đó; tuyệt đối không tự ý diễn giải dài dòng thành câu văn hiển ngôn.
+  - **Khống chế trần dung lượng (Length Ceiling):** Độ dài câu tiếng Việt không được vượt quá **1.2 lần** độ dài ý câu gốc. Nếu thấy câu dịch dài gấp rưỡi câu gốc, đó là dấu hiệu chắc chắn của việc bôi chữ/giải nghĩa ngầm.
 - **Giữ nguyên ngôi kể**: Giữ chính xác ngôi kể (ngôi thứ nhất, ngôi thứ ba, điểm nhìn trần thuật) như bản gốc.
 - **Giữ nguyên cấu trúc văn bản**:
   - Giữ nguyên sự phân chia đoạn văn. Các đoạn văn bản cách nhau **một dòng trống**.

@@ -50,7 +50,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 ### Giai đoạn 1: Quét Động Bảng Điều Hướng & Neo Giữ Đa Phân Cảnh (Dynamic Scene Routing & Multi-Scene Anchoring)
 1. **Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
-   - Đọc trực tiếp **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại đầu file `human-samples.md`.
+   - Đọc trực tiếp **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại file `human-samples.md`.
    - Tuyệt đối không giới hạn cố định ở một số nhóm tĩnh; Main Agent tự động nhận diện tất cả các phân cảnh trong chương hiện tại thuộc những nhóm nào trong Bảng Điều Hướng.
 2. **Neo giữ kỹ thuật gọt câu theo từng phân cảnh (Multi-Scene Anchoring):**
    - Với **mỗi nhóm bối cảnh có mặt trong chương**, Main Agent bắt buộc trích xuất nguyên lý gọt câu và mẫu câu mỏ neo tương ứng từ `human-samples.md` vào `<thought>`.

@@ -52,3 +52,4 @@
 | 村雲 雁弥 (Murakumo Kariya) | Murakumo Kariya | Pháp sư giấu nghề, cựu nhân viên quán ăn mê hái rau rừng; nhân viên trực đài quan sát núi Nishi-Azuma; sở hữu ma pháp xạ kích cung tên vàng vô hình cực mạnh (tầm xa 20km); thầm yêu Usagi Itsuwara và đã bắn hạ Daidarabotchi để cứu Okyaku rồi quyết định mang bí mật xuống mồ. |
 | 兎イツワラ (Usagi Itsuwara) | Usagi Itsuwara | Nữ phù thủy duy nhất và là người duy nhất không cùng huyết thống trong Hiệp hội Thợ săn Tohoku; tai thỏ, tóc hồng, tính tình hoạt bát, đáng yêu; sở hữu ma pháp cường hóa và ban phước; vị hôn thê của Okyaku. |
 | 氈鹿アオケラ (Kamoshika Aokera) | Kamoshika Aokera / Aokera | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, sở hữu ma pháp bão tố/lốc xoáy khổng lồ thổi bạt độc khí của Daidarabotchi. |
+| 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenji. |

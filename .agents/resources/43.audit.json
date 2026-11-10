@@ -1,0 +1,135 @@
+{
+  "agent": "novel-editor",
+  "chapter": 43,
+  "summary": "Bản dịch chương 43 truyền tải tốt mạch truyện và các tình tiết y học ma pháp, tuy nhiên vẫn còn một số câu mắc lỗi bôi chữ dài dòng hơn nguyên tác, sót câu sửa nháp ('đến nhường nào... À không'), lạm dụng tiếng lóng mạng và tự chèn thành ngữ phóng đại.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Các nhà nghiên cứu phát cuồng lên, mở tiệc ăn mừng huyên náo đến quên cả trời đất; còn Giáo sư Ohinata, người chấp bút thay cho bức thư cảm ơn tập thể, thì rối rít xin lỗi vì gửi thư muộn.",
+      "proposed_text": "Các nhà nghiên cứu sướng phát cuồng, nhốn nháo như trẩy hội đến quên cả bản thân; còn Giáo sư Ohinata, người chấp bút thay cho bức thư cảm ơn tập thể, thì phải xin lỗi vì gửi thư muộn.",
+      "reason": "Nguyên tác 'お祭り騒ぎで我を忘れ' chỉ mang nghĩa bóng là phấn khích, nhốn nháo như trẩy hội đến quên cả bản thân. Bản dịch tự phóng tác thêm chi tiết 'mở tiệc ăn mừng huyên náo' và bôi vẽ từ ngữ 'rối rít xin lỗi'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 2,
+      "line_approx": 29,
+      "current_text": "Vì là \"nhìn nhận và xác định ma lực một cách sáng suốt\" nên gọi là \"Kenshi\" (Hiền Thị).\n\nChà chà, một cái tên đơn vị tuyệt vời làm sao!",
+      "proposed_text": "Vì mang ý nghĩa \"quan sát sáng suốt để định lượng\" ma lực nên gọi là \"Kenshi\" (Hiền Thị).\n\nChà, tên đơn vị hay đấy chứ!",
+      "reason": "Khắc phục cấu trúc dịch máy rập khuôn 'một cách...' và loại bỏ thán từ cảm thán sến súa kiểu văn học cổ ('tuyệt vời làm sao!'). Khẩu ngữ của Kenji khi khen ngợi chỉ cần mộc mạc, gãy gọn ('Chà, tên đơn vị hay đấy chứ!').",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Tránh thán từ sến súa & cấu trúc 'một cách...')"
+    },
+    {
+      "id": 3,
+      "line_approx": 37,
+      "current_text": "Con chồn tuyết tinh nghịch này, được lắm. Không trực tiếp lấy thẳng tên tôi mà lại đổi chữ kanji cho có vẻ hợp lý, quả là chiêu trò khôn lỏi. Bộ tưởng nếu dùng nguyên xi tên thật thì tôi sẽ ngại ngùng chắc? Đoán đúng tim đen rồi đấy!\n\nNhưng tôi cũng chẳng ghét bỏ gì đâu. Một khi tên tuổi của người chế tác vang xa thì lượng tiêu thụ sản phẩm cũng sẽ tăng lên trông thấy mà.",
+      "proposed_text": "Con chồn tuyết tinh nghịch này, chơi nhau được đấy. Không lấy thẳng tên tôi mà đổi chữ Hán cho có vẻ hợp lý, khéo lắt léo gớm. Bộ tưởng nếu dùng nguyên xi tên thật thì tôi sẽ ngại chắc? Đoán trúng phóc rồi đấy!\n\nNhưng tôi không ghét đâu nhé. Tên tuổi người chế tác mà được biết đến rộng rãi thì sản phẩm bán chạy trông thấy ngay.",
+      "reason": "'名前が売れる' là quán ngữ thông dụng chỉ việc có tiếng tăm, được nhiều người biết đến; bản dịch dùng 'vang xa' mang phong vị từ ngữ kiếm hiệp/cổ trang. Câu văn đề xuất gọt giũa khẩu ngữ đời thường hóm hỉnh và tinh gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 47,
+      "current_text": "Câu nói \"Kenji sở hữu lượng ma lực rất lớn\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.",
+      "proposed_text": "Câu nói \"Oori nhiều ma lực lắm\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.",
+      "reason": "Trong toàn bộ tác phẩm, Hiyori luôn gọi Kenji là 'Oori', bản dịch đặt chữ 'Kenji' vào trong câu trích thoại là sai lệch đại từ xưng hô. Ngoài ra cụm 'sở hữu lượng ma lực rất lớn' bị hành chính hóa, dịch mộc mạc 'nhiều ma lực lắm' đúng ngữ khí câu gốc '大利は魔力が多い'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "Những ma pháp đòi hỏi lượng ma lực vượt quá xa mức đang có thì hiển nhiên không thể thi triển. Thế nhưng, nếu cố sử dụng ma pháp trong tình trạng chỉ thiếu một chút xíu ma lực, thì giới hạn ma lực tối đa sẽ tự động bị bào mòn để gượng ép bù đắp vào phần còn thiếu và kích hoạt phép thuật.",
+      "proposed_text": "Phép thuật thiếu ma lực rõ rệt thì không thể thi triển. Thế nhưng, nếu cố dùng phép trong tình trạng chỉ thiếu một chút ma lực, thì lượng ma lực tối đa sẽ tự động bị bào bớt để gượng ép bù vào phần còn thiếu và kích hoạt phép thuật.",
+      "reason": "Câu gốc '魔力が明らかに不足している魔法は使用できない' rất ngắn gọn, bản dịch diễn đạt lê thê gấp đôi ('đòi hỏi lượng ma lực vượt quá xa mức đang có thì hiển nhiên...'). Cần rút gọn về đúng dung lượng ý gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 6,
+      "line_approx": 75,
+      "current_text": "Làm những chuyện nguy hiểm đến thế một cách tỉnh bơ, đủ hiểu loài người thời điểm đó mù mờ về ma pháp đến nhường nào... À không, đủ hiểu loài người thời đó thiếu hiểu biết về ma pháp đến mức nào. Đúng là tri thức là sức mạnh.\n\nMỗi khi biết được những chuyện như thế này, tôi lại càng thấm thía một điều: chắc hẳn vẫn còn vô số sự thật ma pháp quan trọng nằm lăn lóc khắp nơi mà chúng ta cần nhận ra nhưng vẫn chưa nhận ra được.",
+      "proposed_text": "Làm những chuyện nguy hiểm đến thế mà vẫn tỉnh bơ, đủ hiểu loài người thời đó thiếu hiểu biết về ma pháp đến mức nào. Đúng là tri thức là sức mạnh.\n\nMỗi khi nghe những chuyện này, tôi lại càng thấm thía: chắc hẳn vẫn còn đầy rẫy những sự thật ma pháp quan trọng mà chúng ta cần biết nhưng vẫn chưa nhận ra.",
+      "reason": "Bản dịch mắc lỗi biên tập nghiêm trọng khi để sót cả câu nháp tự sửa ('...đến nhường nào... À không, đủ hiểu...'), dính Translationese 'một cách tỉnh bơ' và dịch cụm 'ゴロゴロありそう' thành 'nằm lăn lóc khắp nơi' rất ngô nghê.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Sót câu sửa nháp & dịch từ tượng hình ngô nghê)"
+    },
+    {
+      "id": 7,
+      "line_approx": 95,
+      "current_text": "Toang rồi. Cái này là phải cần tới thuốc rồi.",
+      "proposed_text": "Nguy rồi. Cái này phải uống thuốc thôi.",
+      "reason": "'Toang rồi' là tiếng lóng mạng internet làm méo mó tính cách mộc mạc của nhân vật Kenji. Vế sau bị thừa chữ 'là phải cần tới'. Câu đề xuất gãy gọn, tự nhiên.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết khẩu ngữ"
+    },
+    {
+      "id": 8,
+      "line_approx": 119,
+      "current_text": "\"Giờ này mà còn kén chọn à, đồ ngốc!\"\n\nBị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn liền bế xốc tôi lên ngang người.",
+      "proposed_text": "\"Giờ này còn nói năng cái gì hả đồ ngốc!\"\n\nNổi đóa vì sốt ruột, Hiyori liền bế thốc tôi lên ngang người.",
+      "reason": "Kenji đang cằn nhằn sợ bác sĩ khám hỏi han chứ không hề kén chọn, '言ってる場合か' là 'giờ này còn nói năng gì nữa'. Cụm 'Bị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn' lạm dụng từ cảm xúc phóng đại/kiếm hiệp, đề xuất rút gọn súc tích.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Cấm phóng đại cảm xúc 'sôi máu' & dịch sai ngữ cảnh đối thoại)"
+    },
+    {
+      "id": 9,
+      "line_approx": 123,
+      "current_text": "Uầy, khỏe dã man...! Cảm giác như vừa bị một võ sĩ sumo hay đô vật lực lưỡng tóm gọn lấy vậy. Vừa vững chãi lại vừa an tâm đến lạ kỳ.",
+      "proposed_text": "Uầy, khỏe dã man...! Cảm giác như vừa được một võ sĩ sumo hay đô vật nhấc bổng lên vậy. Vừa vững chãi lại vừa an tâm hết sức.",
+      "reason": "'担がれた' là được vác/nhấc bổng lên, bản dịch dịch thành 'tóm gọn lấy' làm sai lệch tư thế hành động. Đuôi câu thêm 'đến lạ kỳ' là từ làm điệu sến sẩm không có trong nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Dịch sai động từ và thêm thắt tính từ)"
+    },
+    {
+      "id": 10,
+      "line_approx": 135,
+      "current_text": "Thế nhưng, ngay cả khi đang được vận chuyển hỏa tốc trong tư thế bế ngang thế này, cơn đau bụng vẫn vượt qua cả ngưỡng chịu đựng tưởng chừng không thể đau hơn được nữa, mỗi lúc một dữ dội hơn.",
+      "proposed_text": "Thế nhưng, dù đang được bế ngang phi như bay, bụng tôi vẫn đau vượt qua cả cái mức tưởng như không thể đau hơn được nữa.",
+      "reason": "Bản dịch bôi vẽ câu ghép lê thê gấp đôi dung lượng nguyên tác ('trong tư thế bế ngang thế này', 'vượt qua cả ngưỡng chịu đựng tưởng chừng... mỗi lúc một dữ dội hơn'). Đề xuất gọt ngắn để trả lại nhịp độ dồn dập của tình huống khẩn cấp.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 149,
+      "current_text": "Tại phòng khám sạch sẽ có giường và bàn làm việc, dưới sự túc trực của Hiyori, tôi liên tục trải qua các bước hỏi bệnh và sờ nắn khám bụng dồn dập. Cái mùi thuốc sát trùng nồng nặc đặc trưng của bệnh viện này đúng là khó ngửi thật. Trị nhanh nhanh cho tôi về có được không chứ. Không thì ai đó xịt giùm tôi chút nước hoa mùi sắt nung, than củi với gỗ giùm cái.",
+      "proposed_text": "Tại phòng khám sạch sẽ có giường và bàn làm việc, tôi được hỏi bệnh và sờ nắn khám liên hồi trong lúc Hiyori đứng bên cạnh. Cái mùi thuốc sát trùng nồng nặc đặc trưng của bệnh viện này đúng là khó chịu thật. Chữa nhanh cho tôi về có được không chứ. Không thì xịt hộ tôi ít nước hoa mùi sắt nung, than củi với mùi gỗ đi.",
+      "reason": "'dưới sự túc trực của Hiyori' nghe như điều dưỡng hoặc cai ngục (gốc chỉ là 'ヒヨリに付き添われながら' - có Hiyori đi cùng). Bản dịch bị lặp từ 'liên tục... dồn dập' và lặp thô từ 'giùm tôi... giùm cái'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 245,
+      "current_text": "Hoàn toàn không thể chống cự nổi. Cảm giác như bị ngắt cầu dao cái rụp, ý thức bay màu trong chớp mắt. Đo ván trong đúng một nốt nhạc.",
+      "proposed_text": "Chẳng thể chống cự nổi. Ý thức cứ thế lịm đi cái rụp. Đo ván sau đúng một đòn.",
+      "reason": "Lạm dụng chuỗi tiếng lóng mạng internet bôi vẽ: 'ngắt cầu dao', 'bay màu', 'trong đúng một nốt nhạc'. Câu gốc '正にストンって感じであっさり意識落とされた。ワンパンKO。' diễn đạt rất gọn gàng và hóm hỉnh.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết khẩu ngữ (Cấm lạm dụng tiếng lóng mạng phóng đại)"
+    },
+    {
+      "id": 13,
+      "line_approx": 265,
+      "current_text": "Phòng bệnh của tôi thuộc dạng phòng VIP, lại thêm việc Lam Phù Thủy đã giải thích qua tình hình với bệnh viện nhưng khéo léo giấu nhẹm nhiều thông tin tế nhị, nên trong suốt thời gian nằm viện hoàn toàn không có người lạ qua lại, thoải mái vô cùng.\n\nCác bình truyền dịch cũng được thay trong lúc tôi ngủ, phục vụ chu đáo tới tận chân răng.",
+      "proposed_text": "Phòng bệnh của tôi thuộc dạng phòng VIP, lại thêm việc Lam Phù Thủy đã nói trước với bệnh viện nhưng giấu đi nhiều chuyện, nên trong suốt thời gian nằm viện không hề có bóng người qua lại, thoải mái vô cùng.\n\nBình truyền dịch cũng được thay trong lúc tôi ngủ, chăm sóc chu đáo từ A đến Z.",
+      "reason": "Cụm 'khéo léo giấu nhẹm nhiều thông tin tế nhị' là lối hành văn bôi chữ dài dòng. 'chu đáo tới tận chân răng' là khẩu ngữ bôi vẽ phóng đại cho '至れり尽くせり', đề xuất dùng 'chu đáo từ A đến Z' mộc mạc và vừa vặn hơn.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Cấm thành ngữ bôi vẽ phóng đại & cắt gọt câu dài dòng)"
+    },
+    {
+      "id": 14,
+      "line_approx": 289,
+      "current_text": "Số lượng màu sắc mà người có thị giác tứ sắc phân biệt được được cho là gấp hàng chục đến hàng trăm lần so với thị giác tam sắc.",
+      "proposed_text": "Số lượng màu sắc mà người có thị giác tứ sắc phân biệt được cho là gấp hàng chục đến hàng trăm lần so với thị giác tam sắc.",
+      "reason": "Lỗi ngữ pháp lặp từ thô thiển: 'phân biệt được được cho là'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (Sửa lỗi lặp từ ngữ pháp)"
+    },
+    {
+      "id": 15,
+      "line_approx": 317,
+      "current_text": "\"Mấy thứ như đôi mắt này, bản thân tôi cứ nghĩ mình chơi 'cheat' cơ đấy.\"\n\n\"'Cheat'... sao?\"\n\n\"À, tiếng lóng ám chỉ sự gian lận, đặc biệt khác thường ấy mà...\"",
+      "proposed_text": "\"Đôi mắt này, bản thân tôi cũng thấy đúng là 'cheat' thật đấy chứ.\"\n\n\"'Cheat'... sao?\"\n\n\"À, từ lóng mang nghĩa đặc biệt hay khác thường ấy mà...\"",
+      "reason": "Kenji giải thích với bác sĩ rằng đây là từ lóng mang nghĩa 'đặc biệt hay khác thường' ('特別とか異常とかいう意味のスラングです'). Bản dịch tự ý chèn thêm 'sự gian lận' không có trong nguyên tác làm câu thoại gượng gạo.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Bám sát lời thoại gốc, không tự thêm ý)"
+    },
+    {
+      "id": 16,
+      "line_approx": 331,
+      "current_text": "Đám phù thủy với pháp sư biến dị tiến hóa kinh hồn bạt vía thật đấy, nhưng bên này là tiến hóa chính quy thuần Trái Đất đấy nhé! Đừng có mà coi thường tiềm năng của nhân loại. Hahaha!",
+      "proposed_text": "Phù thủy với pháp sư biến dị tiến hóa dị thường thật đấy, nhưng bên này là tiến hóa chính thống thuần chất Trái Đất đấy nhé! Cảm giác như kiểu đừng có mà coi thường tiềm năng của loài người vậy. Hahaha!",
+      "reason": "Loại bỏ từ 'đám' rập khuôn dịch máy, bài trừ thành ngữ đao to búa lớn 'kinh hồn bạt vía' (nguyên tác chỉ là 'とんでもない変異進化') và khôi phục đúng sắc thái độc thoại 'って感じだ' ('cảm giác như kiểu...').",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Cấm thành ngữ đao to búa lớn & lạm dụng từ 'đám')"
+    }
+  ]
+}

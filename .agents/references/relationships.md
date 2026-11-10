@@ -61,3 +61,5 @@
 | Mobu | Shirokarasu | tao | mày | Tên cơ bắp ngông cuồng, thô bạo, coi thường đàn bà; xưng "tao", gọi "mày", đôi khi gọi mỉa mai là "bà chị Shirokarasu" hoặc "con mụ Shirokarasu". |
 | Shirokarasu | Moeka | tôi | cô | Nữ thủ lĩnh chỉ đạo cận vệ đắc lực kiêm tay đao phủ số một của tổ chức; giữ phong thái bề trên điềm tĩnh, dứt khoát; trong khẩu lệnh bí mật xưng "ta". |
 | Moeka | Shirokarasu | em | Boss | Cận vệ trung thành tuyệt đối, phục tùng mọi mệnh lệnh ngầm của Shirokarasu mà không cần thắc mắc. |
+| 石矢 (Ishiya) | Lam Phù Thủy | tôi (私) | Lam Phù Thủy-sama | Bác sĩ ma pháp khám bệnh, cung kính và giữ kẽ trước phù thủy cấp cao. |
+| 石矢 (Ishiya) | Oori Kenji (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |

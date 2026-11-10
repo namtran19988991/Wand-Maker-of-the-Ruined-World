@@ -1,0 +1,247 @@
+[
+  {
+    "block_id": 1,
+    "vi_start_line": 3,
+    "vi_end_line": 11,
+    "jp_text": "43　病院に行こう 四本の構造色グレムリンを東京魔法大学に送った一週間後、教授陣の連名で感謝状が届いた。\n\nずっと魔力の定量測定をしたくてしたくてたまらなかった各研究チームにとって、魔力計は突然天から降って湧いた神器に等しい。使用のために順番待ちの列ができ、奪い合うように使われているらしい。狂喜する研究者たちはお祭り騒ぎで我を忘れ、感謝状をまとめて代筆した大日向教授は礼状が遅くなってしまったのを謝っていた。\n\nそんなに高く評価されると、俺の鼻も天狗になる。ぜひバンバン使って欲しい。でも作るのめちゃ大変だから大切に使ってくれよな。\n\n構造色グレムリンが使われた最初の研究は単位系の新設だった。\n\n魔力計測器はできた。ならば次は何よりもまず単位の決定が必要だ。",
+    "vi_text": "Một tuần sau khi gửi bốn thanh Gremlin màu cấu trúc đến Đại Học Ma Pháp Tokyo, một bức thư cảm ơn có chữ ký liên danh của các giáo sư đã được gửi tới tôi.\n\nĐối với các nhóm nghiên cứu vốn đã khao khát đo lường định lượng ma lực đến cháy bỏng từ bấy lâu nay, chiếc máy đo ma lực chẳng khác nào món thần khí từ trên trời rơi xuống. Nghe đâu người ta xếp thành hàng dài để chờ tới lượt, thậm chí còn tranh nhau sử dụng. Các nhà nghiên cứu phát cuồng lên, mở tiệc ăn mừng huyên náo đến quên cả trời đất; còn Giáo sư Ohinata, người chấp bút thay cho bức thư cảm ơn tập thể, thì rối rít xin lỗi vì gửi thư muộn.\n\nĐược đánh giá cao đến mức ấy khiến tôi cũng thấy tự hào ghê gớm. Rất mong mọi người cứ nhiệt tình sử dụng. Cơ mà làm ra nó vất vả lắm đấy, nên nhớ dùng cẩn thận giùm cái nhé.\n\nNghiên cứu đầu tiên ứng dụng Gremlin màu cấu trúc là việc thiết lập hệ đơn vị mới.\n\nThiết bị đo ma lực đã có. Vậy thì bước tiếp theo, điều cần làm trước nhất chính là xác định đơn vị đo."
+  },
+  {
+    "block_id": 2,
+    "vi_start_line": 13,
+    "vi_end_line": 21,
+    "jp_text": "長さならメートル。\n\n重さならグラム。\n\nでは魔力は？\n\n単位の決定には教授会議による侃々諤々の議論があったが、理論と実態の中間を取る事に決められた。\n\n構造色グレムリン魔力計測器を使い、無作為に選んだ1000人の保有魔力量を計測。すると保有魔力量最頻出値が400nm構造色グレムリンが示す1mmとほぼ一致した。",
+    "vi_text": "Chiều dài thì có mét.\n\nKhối lượng thì có gam.\n\nVậy còn ma lực?\n\nViệc xác định đơn vị đo đã trải qua những cuộc tranh luận nảy lửa trong hội đồng giáo sư, nhưng cuối cùng họ quyết định chọn điểm cân bằng giữa lý thuyết và thực tiễn.\n\nBằng cách dùng thiết bị đo ma lực Gremlin màu cấu trúc, họ đo lượng ma lực sở hữu của 1000 người được chọn ngẫu nhiên. Kết quả cho thấy giá trị xuất hiện nhiều nhất về lượng ma lực sở hữu gần như trùng khớp với mức 1mm hiển thị trên thanh Gremlin màu cấu trúc 400nm."
+  },
+  {
+    "block_id": 3,
+    "vi_start_line": 23,
+    "vi_end_line": 31,
+    "jp_text": "この事から、400nm魔力計に触れた時に目盛りを1mm変色させる魔力量を、魔力の基本単位である「1.0賢視けんし」。即ち1.0Kと定められた。\n\n挿絵(By みてみん)\n\n一般人一人分の魔力量がだいたい1K。分かりやすい。\n\n名前も分かりやすい。\n\n魔力を「賢く視て定める」から「賢視」。",
+    "vi_text": "Từ thực nghiệm này, lượng ma lực làm vạch chia đổi màu 1mm khi chạm vào máy đo ma lực 400nm được quy định là đơn vị cơ bản của ma lực: \"1.0 Kenshi\". Tức là 1.0K.\n\nLượng ma lực của một người bình thường vào khoảng 1K. Rất dễ hiểu.\n\nCái tên cũng rất dễ hiểu.\n\nVì là \"nhìn nhận và xác định ma lực một cách sáng suốt\" nên gọi là \"Kenshi\" (Hiền Thị).\n\nChà chà, một cái tên đơn vị tuyệt vời làm sao!"
+  },
+  {
+    "block_id": 4,
+    "vi_start_line": 33,
+    "vi_end_line": 41,
+    "jp_text": "いやあ、いい単位の名前だなぁ！\n\n俺の名前が大利賢師なのとは無関係かな！？\n\n大学からの礼状のオマケとしてついてきた手紙の単位系の話のところに、舌をペロリと出してウインクするオコジョちゃんの落書きがしてあったから、絶対わざとだ。\n\nお茶目オコジョめ、やってくれおる。直接俺の名前を使うのではなく文字を変えてそれらしくする工夫が小賢しい。そのままの名前にすると俺が恥ずかしがるとでも思ったか？　正解だよ！\n\nでも嫌いじゃないです。製作者の名前が売れると作品の売れ行きが目に見えて変わるからな。ペンネームが新単位の名前になったと考えれば全然オッケー。良いサプライズだよ、教授。",
+    "vi_text": "Chẳng biết có liên quan gì đến việc tên của tôi là Oori Kenji (Đại Lợi Hiền Sư) không nữa!?\n\nTrong bức thư đính kèm của trường đại học, ngay bên cạnh phần bàn về hệ đơn vị, có hình vẽ nguệch ngoạc một chú chồn tuyết đang lè lưỡi nháy mắt tinh nghịch, nên chắc chắn đây là hành động cố ý rồi.\n\nCon chồn tuyết tinh nghịch này, được lắm. Không trực tiếp lấy thẳng tên tôi mà lại đổi chữ kanji cho có vẻ hợp lý, quả là chiêu trò khôn lỏi. Bộ tưởng nếu dùng nguyên xi tên thật thì tôi sẽ ngại ngùng chắc? Đoán đúng tim đen rồi đấy!\n\nNhưng tôi cũng chẳng ghét bỏ gì đâu. Một khi tên tuổi của người chế tác vang xa thì lượng tiêu thụ sản phẩm cũng sẽ tăng lên trông thấy mà. Cứ coi như bút danh của mình đã trở thành tên của đơn vị đo mới thì hoàn toàn ổn áp. Một bất ngờ tuyệt vời đấy, giáo sư à.\n\nNhìn vào biểu đồ phân bố lượng ma lực của 1000 người bình thường được đính kèm trong thư, tôi mới thấy rõ lượng ma lực của bản thân dồi dào đến mức nào."
+  },
+  {
+    "block_id": 5,
+    "vi_start_line": 43,
+    "vi_end_line": 51,
+    "jp_text": "手紙に添付された一般人1000人の保有魔力量分布グラフを見ると、俺の魔力量がいかに多かったかよく分かる。\n\n俺の現在の魔力量は6.6K。\n\n火蜥蜴は44〜48Kだったから、火蜥蜴グレムリンを左手に埋め込んで減少した分を考えると、俺の元々の魔力は50Kちょっとだったようだ。\n\nかつてヒヨリが言っていた「大利は魔力が多い」という言葉は本当だった。\n\nなお、大日向教授の魔力は120K。",
+    "vi_text": "Lượng ma lực hiện tại của tôi là 6.6K.\n\nKỳ giông lửa vốn có từ 44 đến 48K, nên tính cả phần ma lực hao hụt sau khi cấy Gremlin kỳ giông lửa vào bàn tay trái thì lượng ma lực ban đầu của tôi rơi vào khoảng hơn 50K một chút.\n\nCâu nói \"Kenji sở hữu lượng ma lực rất lớn\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.\n\nNgoài ra, ma lực của Giáo sư Ohinata là 120K.\n\nTruyền Hỏa Phù Thủy, người sở hữu lượng ma lực đỉnh cao của nhân loại, đạt mức 200K."
+  },
+  {
+    "block_id": 6,
+    "vi_start_line": 53,
+    "vi_end_line": 61,
+    "jp_text": "人類最高峰の火継の魔女が200K。\n\n未来視の魔法使いは魔女集会ワーストの5100K。\n\n青の魔女は魔女集会トップの11000Kだったそうだ。\n\nやはり魔女と魔法使いは桁が違う。\n\n6.6Kの魔力では目玉の使い魔の魔法を使えないから、俺は火蜥蜴グレムリンを埋め込んでからはずっとヒヨリが出した使い魔をポケットに入れ持ち歩いている。氷槍魔法も魔力不足で使えなくなった。",
+    "vi_text": "Tiên Tri Pháp Sư là người đứng chót trong buổi họp mặt phù thủy với 5100K.\n\nCòn Lam Phù Thủy đứng đầu buổi họp mặt phù thủy với con số lên tới 11000K.\n\nQuả nhiên phù thủy và pháp sư ở cái đẳng cấp hoàn toàn khác biệt.\n\nVới 6.6K ma lực thì không thể thi triển ma pháp con mắt sử ma được, nên kể từ khi cấy Gremlin kỳ giông lửa, tôi luôn bỏ con mắt sử ma do Hiyori tạo ra vào túi áo để mang theo bên mình. Ma pháp thương băng cũng không thể dùng được nữa vì thiếu hụt ma lực.\n\nThế nhưng, với 6.6K ma lực thì vẫn có thể niệm câu chú cốt lõi của hỏa ma pháp hay băng kết ma pháp được hai đến ba lần, nên dù có bất tiện hơn trước nhưng cuộc sống nhìn chung vẫn khá thoải mái. 6.6K cũng đủ để xếp vào hàng ma lực dồi dào rồi. Nằm trong top 10% của nhân loại đấy chứ đùa."
+  },
+  {
+    "block_id": 7,
+    "vi_start_line": 63,
+    "vi_end_line": 71,
+    "jp_text": "だが、6.6Kあれば火魔法や凍結魔法の基幹呪文は2、3回唱えられるから、以前より不便にはなったもののまあまあ快適にやっている。6.6Kでも十分魔力多い方だし。人類の上位10%だぞ。\n\n魔法大学の歓喜と興奮が伝わってくる手紙の最後には、ちょっと怖い研究結果が記されていた。\n\n魔法医学科が早速魔力計を使って行った研究によると、魔力欠乏失神をすると魔力保有量が微減するそうだ。一度の失神で、だいたい0.05〜0.1Kの減少が起こる。\n\n魔力が明らかに不足している魔法は使用できない。しかし、魔力がほんの少し足りない状況で魔法を使おうとすると、魔力最大値が自動的に削れて不足分を無理やり補い魔法が発動。そして魔力がゼロになり失神する……という原理なのだそうだ。\n\n今までも魔力欠乏失神で魔力最大値が減少しているのではないか、という説があったのだが、何しろ減少量が少ない。加齢による減少なのか、測定誤差なのか、体調が影響しているのかなど、色々な理由が考えられ判然としなかった。",
+    "vi_text": "Ở cuối bức thư ngập tràn niềm hân hoan và phấn khởi của trường đại học ma pháp, có ghi lại một kết quả nghiên cứu hơi đáng sợ một chút.\n\nTheo nghiên cứu do Khoa Y học Ma pháp khẩn trương thực hiện ngay sau khi có máy đo ma lực, mỗi khi bị ngất xỉu vì kiệt quệ ma lực thì lượng ma lực sở hữu cực hạn sẽ bị giảm đi đôi chút. Mỗi lần ngất xỉu như vậy sẽ hao hụt khoảng 0.05 đến 0.1K.\n\nNhững ma pháp đòi hỏi lượng ma lực vượt quá xa mức đang có thì hiển nhiên không thể thi triển. Thế nhưng, nếu cố sử dụng ma pháp trong tình trạng chỉ thiếu một chút xíu ma lực, thì giới hạn ma lực tối đa sẽ tự động bị bào mòn để gượng ép bù đắp vào phần còn thiếu và kích hoạt phép thuật. Sau đó ma lực tụt về con số không và dẫn đến ngất xỉu... Nguyên lý là như thế đấy.\n\nTừ trước đến nay người ta cũng từng đặt ra giả thuyết rằng ngất xỉu vì kiệt ma lực sẽ làm sụt giảm ma lực cực hạn, ngặt nỗi lượng hao hụt quá nhỏ bé. Người ta không thể phân định rạch ròi xem đó là do suy giảm vì tuổi tác, do sai số đo đạc, hay do ảnh hưởng từ thể trạng sức khỏe.\n\nSau đại dịch nấm, ngất xỉu vì kiệt quệ ma lực đã trở thành điều cấm kỵ trong xã hội. Giờ đây lại có thêm một lý do chính đáng nữa để mọi người phải né tránh tình trạng ngất xỉu."
+  },
+  {
+    "block_id": 8,
+    "vi_start_line": 73,
+    "vi_end_line": 81,
+    "jp_text": "キノコパンデミックの後、世間では魔力欠乏失神がタブーになっている。だが更に失神を忌避すべき理由が出てきた事になる。\n\n今思うと恐ろしい。パンデミック前は大日向教授とかポンポン魔力欠乏失神起こしてたって話だもんな。教授の魔力2〜3Kぐらい減っていてもおかしくない。ヤバすぎ。\n\nそんなヤバい事を平気でやってたんだから、あの頃の人類がいかに魔法について無知だったかよく分かる。知は力なり、だ。\n\nこういう話を知るとつくづく思うのだが、まだまだ気付くべきなのに気付けていない重要な魔法的真実がゴロゴロありそうだよな。\n\n人類が魔法を知ってからまだ約五年。俺は、俺たちは魔法の深淵の縁に立ったばかり。地道な研究、試行錯誤あるのみだ。",
+    "vi_text": "Nghĩ lại mà thấy rợn người. Nghe nói trước thời kỳ đại dịch nấm bùng phát, cỡ như Giáo sư Ohinata cứ liên tục ngất xỉu vì kiệt ma lực như cơm bữa. Ma lực của giáo sư có bị hụt đi tầm 2 đến 3K cũng chẳng có gì lạ. Quá sức nguy hiểm.\n\nLàm những chuyện nguy hiểm đến thế một cách tỉnh bơ, đủ hiểu loài người thời điểm đó mù mờ về ma pháp đến nhường nào... À không, đủ hiểu loài người thời đó thiếu hiểu biết về ma pháp đến mức nào. Đúng là tri thức là sức mạnh.\n\nMỗi khi biết được những chuyện như thế này, tôi lại càng thấm thía một điều: chắc hẳn vẫn còn vô số sự thật ma pháp quan trọng nằm lăn lóc khắp nơi mà chúng ta cần nhận ra nhưng vẫn chưa nhận ra được.\n\nKể từ khi nhân loại biết đến ma pháp cho tới nay mới chỉ vẻn vẹn khoảng năm năm. Tôi, hay đúng hơn là tất cả chúng tôi, mới chỉ vừa đặt chân tới rìa của vực thẳm ma pháp mà thôi. Con đường duy nhất là kiên trì nghiên cứu và không ngừng thử nghiệm.\n\n* * *"
+  },
+  {
+    "block_id": 9,
+    "vi_start_line": 83,
+    "vi_end_line": 91,
+    "jp_text": "さて。\n\n三寒四温で春が近づくある日の事。\n\n俺はヒヨリの家で近々飼うつもりだというフクロスズメの羽の色についてカタログを一緒に見ながら相談に乗っていたのだが、突然腹が痛くなった。\n\n急にズキズキ痛み始めた腹を抑え、動揺する。\n\nへ、変だな。危ない物なんて食べた記憶は無いのに。",
+    "vi_text": "Thế rồi.\n\nVào một ngày nọ, khi tiết trời chuyển mùa báo hiệu mùa xuân đang tới gần.\n\nTôi đang cùng Hiyori xem tập danh mục mẫu để bàn luận về màu lông của con chim sẻ túi mà cô ấy dự định sẽ nuôi trong nhà thời gian tới, thì bỗng nhiên bụng tôi quặn đau.\n\nTôi ôm chặt lấy vùng bụng đang bắt đầu đau nhói từng cơn, trong lòng đầy hoang mang.\n\nL-Lạ thật đấy. Mình đâu nhớ là đã ăn phải thứ gì bậy bạ đâu cơ chứ."
+  },
+  {
+    "block_id": 10,
+    "vi_start_line": 93,
+    "vi_end_line": 101,
+    "jp_text": "しばらく痛みが収まるのを待ちながらヒヨリの話に相槌を打っていたのだが、腹の痛みは引いていくどころかどんどん悪化しはじめた。\n\nやべ。これお薬が必要なやつだ。\n\n「話さえぎってすまん。ヒヨリ、胃薬ってあるか？」\n\n「ん？　漢方なら。腹痛か？」\n\n「そう。腹が……すっげぇ痛い……！」",
+    "vi_text": "Tôi vừa cố gắng nhẫn nhịn chờ cơn đau lắng xuống vừa tiếp tục gật gù phụ họa theo câu chuyện của Hiyori, thế nhưng cơn đau bụng không hề thuyên giảm mà ngược lại ngày càng trở nên tồi tệ hơn.\n\nToang rồi. Cái này là phải cần tới thuốc rồi.\n\n\"Cắt ngang câu chuyện tí, xin lỗi nhé. Hiyori, cô có thuốc dạ dày không?\"\n\n\"Hửm? Thuốc đông y thì có. Đau bụng à?\"\n\n\"Ừ. Bụng tôi... đau kinh khủng...!\""
+  },
+  {
+    "block_id": 11,
+    "vi_start_line": 103,
+    "vi_end_line": 111,
+    "jp_text": "「……おい？　脂汗出てるぞ。大丈夫か？　立てるか？　おいっ！」\n\n立ちあがろうとしてフラついた俺はヒヨリに支えられた。\n\nヤバいヤバいヤバい。どんどん痛みが酷くなってくる！\n\n「い、胃薬早く……」\n\n「薬でどうにかなる感じじゃないだろ！　救急車、は、無くなったんだったクソが！　すぐ病院に行くぞ。歩けるか！？　大丈夫か！？」",
+    "vi_text": "\"...Này? Anh toát cả mồ hôi hột kìa. Có sao không? Đứng dậy được không? Này!\"\n\nTôi định đứng dậy nhưng lảo đảo suýt ngã, may mà được Hiyori đỡ kịp.\n\nNguy rồi nguy rồi nguy rồi. Cơn đau mỗi lúc một dữ dội hơn!\n\n\"T-Thuốc dạ dày, mau lên...\"\n\n\"Trông thế này thuốc thang làm sao giải quyết nổi! Xe cấp cứu... chết tiệt, làm gì còn nữa! Phải tới bệnh viện ngay thôi. Đi nổi không? Có sao không đấy!?\""
+  },
+  {
+    "block_id": 12,
+    "vi_start_line": 113,
+    "vi_end_line": 121,
+    "jp_text": "「病院？　嫌だ、薬で治す……」\n\n「だから薬で治らないだろコレは。自分で分からないのか？　すごい汗だぞ。顔色も酷い！」\n\n「病院はヤダ。医者って問診とかするじゃん……」\n\n「言ってる場合かバカッ！」\n\nブチギレたヒヨリは業を煮やし、俺を強制的に横抱きに抱え上げた。",
+    "vi_text": "\"Bệnh viện á? Không đi đâu, uống thuốc là khỏi mà...\"\n\n\"Đã bảo cái này uống thuốc làm sao mà khỏi được. Bộ anh không tự nhận ra à? Mồ hôi vã ra như tắm thế kia. Sắc mặt cũng tái mét rồi!\"\n\n\"Tôi không muốn đi viện đâu. Gặp bác sĩ là họ cứ hỏi han đủ thứ...\"\n\n\"Giờ này mà còn kén chọn à, đồ ngốc!\"\n\nBị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn liền bế xốc tôi lên ngang người."
+  },
+  {
+    "block_id": 13,
+    "vi_start_line": 123,
+    "vi_end_line": 131,
+    "jp_text": "うおっ、めちゃめちゃ力強い……！　お相撲さんかレスラーにガッシリ担がれたみたいだ。すごい安定感と安心感。\n\nヒヨリは俺を抱えたまま急いで玄関に行って靴をつっかけ、外に出る。そして俺を力強く抱え直し、頼れる凛々しい声で言った。\n\n「飛ばすぞ、掴まっていろ。沸き立て×××我が××血潮デーニッ」\n\n自己強化魔法をかけたヒヨリは、弾丸のように駆け出した。\n\n街中を風のように駆け抜けたヒヨリは、めちゃくちゃ速く走っているのに俺を全然揺らさなかった。",
+    "vi_text": "Uầy, khỏe dã man...! Cảm giác như vừa bị một võ sĩ sumo hay đô vật lực lưỡng tóm gọn lấy vậy. Vừa vững chãi lại vừa an tâm đến lạ kỳ.\n\nHiyori cứ thế bồng tôi chạy vội ra cửa, xỏ vội đôi giày rồi lao ra ngoài. Sau đó, cô chỉnh lại tư thế bế cho chắc tay hơn, cất giọng nghiêm nghị đầy vẻ đáng tin cậy:\n\n\"Tôi chạy hết tốc lực đây, bám chắc vào. Sục sôi đi ××× dòng máu ×× của ta (Dênit)!\"\n\nKhoác lên mình ma pháp cường hóa bản thân, Hiyori phóng vút đi như một viên đạn.\n\nLao vun vút qua những con phố như một cơn gió, dù chạy với tốc độ kinh hoàng nhưng Hiyori không hề làm tôi bị xóc nảy chút nào."
+  },
+  {
+    "block_id": 14,
+    "vi_start_line": 133,
+    "vi_end_line": 141,
+    "jp_text": "ううっ、病院か。嫌すぎる。医者にかかりたくないからせっかく自宅に医薬品準備してたのに。\n\nでも、横抱きで高速輸送されている間もこれ以上の痛みなんて無いと思った痛みを超えてますます腹が痛くなっていく。\n\n俺は泣いた。\n\nいてえ。いてえよ。\n\n医者は嫌だがこの激痛から解放してくれるならこの際もうなんでもいい。助けて！",
+    "vi_text": "Ư ư, bệnh viện sao. Ghét thật đấy. Ngại đi khám nên tôi mới cất công tích trữ sẵn một đống thuốc men ở nhà cơ mà.\n\nThế nhưng, ngay cả khi đang được vận chuyển hỏa tốc trong tư thế bế ngang thế này, cơn đau bụng vẫn vượt qua cả ngưỡng chịu đựng tưởng chừng không thể đau hơn được nữa, mỗi lúc một dữ dội hơn.\n\nTôi khóc thật luôn.\n\nĐau quá. Đau không chịu nổi nữa rồi.\n\nGhét bác sĩ thật đấy, nhưng giờ chỉ cần giải thoát tôi khỏi cơn đau quằn quại này thì thế nào cũng được. Cứu tôi với!"
+  },
+  {
+    "block_id": 15,
+    "vi_start_line": 143,
+    "vi_end_line": 151,
+    "jp_text": "ポロポロ泣いている間にヒヨリは街中を迅速に踏破し、俺を千代田区のデカい病院に担ぎ込んだ。道中聞いたところによると、この病院が一番医者が充実していてプライバシーも高いらしい。\n\n「私は青の魔女だ。最優先で最高の医者を出せ！」\n\nという鶴の一声で、病院は蜂の巣をつついたような騒ぎになった。急いで出てきた医院長によって俺たちは奥へ通される。\n\n清潔なベッドや机がある診察室で、俺はヒヨリに付き添われながら矢継ぎ早に問診や触診を受けた。このいかにも病院っぽい消毒薬の匂い、苦手だ。早めに治して帰してくんねぇかな。それか焼けた鉄と炭と木の匂いの香水つけてくれ。\n\n一通り診察を終えた先生は、最後に下腹部をグッと押して俺をギャン泣きさせた後、頷いた。",
+    "vi_text": "Trong lúc tôi đang thút thít rơi nước mắt, Hiyori đã nhanh chóng băng qua các dãy phố và vác tôi vào một bệnh viện lớn ở quận Chiyoda. Nghe cô nói trên đường đi thì đây là nơi có đội ngũ bác sĩ tốt nhất và tính bảo mật riêng tư cũng rất cao.\n\n\"Tôi là Lam Phù Thủy. Mau điều bác sĩ giỏi nhất tới đây, ưu tiên cấp một!\"\n\nChỉ một câu nói đầy quyền uy ấy đã khiến cả bệnh viện nhốn nháo như vỡ tổ ong. Vị viện trưởng tức tốc chạy ra và dẫn chúng tôi vào phòng khám bên trong.\n\nTại phòng khám sạch sẽ có giường và bàn làm việc, dưới sự túc trực của Hiyori, tôi liên tục trải qua các bước hỏi bệnh và sờ nắn khám bụng dồn dập. Cái mùi thuốc sát trùng nồng nặc đặc trưng của bệnh viện này đúng là khó ngửi thật. Trị nhanh nhanh cho tôi về có được không chứ. Không thì ai đó xịt giùm tôi chút nước hoa mùi sắt nung, than củi với gỗ giùm cái.\n\nSau khi hoàn tất một lượt thăm khám, vị bác sĩ nhấn mạnh một cái vào vùng bụng dưới khiến tôi ré lên khóc thét, rồi ông mới gật đầu:"
+  },
+  {
+    "block_id": 16,
+    "vi_start_line": 153,
+    "vi_end_line": 161,
+    "jp_text": "「虫垂炎かと思われます」\n\n「チュウスイエン……？　それ死ぬ病気ですか？」\n\n「なんでもする。先生、こいつを助けてくれ」\n\n「虫垂炎というのはいわゆる盲腸もうちょうの事です。今の時代でもできる簡単な手術で済みますよ。死にません」\n\n「盲腸……」",
+    "vi_text": "\"Nhiều khả năng là viêm ruột thừa.\"\n\n\"Viêm... ruột thừa? Bệnh đó có chết người không bác sĩ?\"\n\n\"Tôi có thể làm bất cứ điều gì. Xin bác sĩ hãy cứu lấy anh ấy.\"\n\n\"Viêm ruột thừa còn gọi là đau ruột thừa đấy. Thời buổi này chỉ cần làm một ca phẫu thuật đơn giản là khỏi thôi. Không chết được đâu.\"\n\n\"Đau ruột thừa...\""
+  },
+  {
+    "block_id": 17,
+    "vi_start_line": 163,
+    "vi_end_line": 171,
+    "jp_text": "盲腸。\n\n聞いた事あるぞ？\n\n確か簡単な事で有名な手術だったはずだ。\n\nじゃあ俺、死なないんですか？　こんなに死にそうなほど腹が痛いのに？\n\nそっか、良かった。",
+    "vi_text": "Đau ruột thừa.\n\nTừng nghe qua rồi thì phải?\n\nHình như nổi tiếng là một ca mổ rất đơn giản.\n\nVậy là mình không chết sao? Bụng đau muốn chết đi sống lại thế này mà không chết thật à?\n\nRa thế, may quá."
+  },
+  {
+    "block_id": 18,
+    "vi_start_line": 173,
+    "vi_end_line": 181,
+    "jp_text": "死にそうなだけで死なないらしい。\n\n「良かった、盲腸か。いや良くは無いが」\n\n後ろのヒヨリの露骨にホッとした声が聞こえる。俺もホッとしたが、先生は少し躊躇ってから付け加えた。\n\n「普段ならこのまま手術に入るのですが、実はつい先日新式の魔法検診法を導入しまして。魔法がお嫌でなければ、万が一の誤診を避けるためにも受けて頂けないでしょうか？　安全性は確かめられています」\n\n「是非お願いします」",
+    "vi_text": "Hóa ra chỉ là cảm giác như sắp chết chứ không chết thật.\n\n\"May quá, chỉ là đau ruột thừa thôi. À không, đau ruột thừa thì cũng chẳng may mắn gì cho cam.\"\n\nTiếng thở phào nhẹ nhõm lộ rõ của Hiyori vang lên phía sau lưng tôi. Bản thân tôi cũng trút được gánh nặng, nhưng vị bác sĩ hơi ngập ngừng một thoáng rồi nói thêm:\n\n\"Bình thường thì chúng tôi sẽ tiến hành phẫu thuật ngay, nhưng thực ra cách đây mấy hôm bệnh viện mới áp dụng phương pháp khám bệnh bằng ma pháp kiểu mới. Nếu cậu không bài xích ma pháp thì để tránh chẩn đoán nhầm, cậu có thể làm thêm bước kiểm tra này không? Độ an toàn đã được chứng minh rồi.\"\n\n\"Trăm sự nhờ bác sĩ.\""
+  },
+  {
+    "block_id": 19,
+    "vi_start_line": 183,
+    "vi_end_line": 191,
+    "jp_text": "先生の提案に、なぜか患者の俺ではなくヒヨリが即答した。\n\nいやいいけどさぁ。それで誤診回避率が上がるなら。\n\n「ついでにこいつの悪いところを全部調べてやってください」\n\n「分かりました。では術後に経過を見ながら可能な限りの精密検査を行いましょう。しかしまずは魔法検診ですね。石矢くん、ご説明を」\n\n先生が部屋の隅でカルテを持って立っていた若い青年に声をかけ後ろに下がると、代わりに青年が前に出てきた。",
+    "vi_text": "Trước lời đề nghị của bác sĩ, chẳng hiểu sao người trả lời ngay tắp lự lại là Hiyori chứ không phải bệnh nhân là tôi.\n\nThôi thì cũng được. Miễn là nó giúp tăng tỷ lệ tránh chẩn đoán sai.\n\n\"Tiện thể xin hãy kiểm tra toàn bộ những chỗ có vấn đề trên người anh ấy giùm tôi.\"\n\n\"Tôi hiểu rồi. Vậy thì sau ca mổ, chúng tôi sẽ vừa theo dõi tiến triển vừa làm các xét nghiệm chuyên sâu trong khả năng cho phép. Nhưng trước mắt hãy tiến hành khám ma pháp đã nhé. Cậu Ishiya, giải thích đi.\"\n\nVị viện trưởng gọi chàng thanh niên trẻ tuổi đang cầm bệnh án đứng ở góc phòng rồi lùi lại phía sau, nhường chỗ cho cậu thanh niên bước lên."
+  },
+  {
+    "block_id": 20,
+    "vi_start_line": 193,
+    "vi_end_line": 201,
+    "jp_text": "軽く一礼して説明を始める。\n\n「魔法医の石矢いしやです。\n\n今から使うのは目玉の魔女様の透視魔法の迂回詠唱です。三種類のグレムリンを使い、出力を変えながら三度身体の内部を透視します。X線検査のようなものだと思って下さって結構です。\n\nX線検査と違うのは、写真を現像できないため、患者様や付き添いの方へのご説明が難しい事。放射線量がゼロである事です。\n\n何かご質問はありますか？」",
+    "vi_text": "Cậu ấy cúi đầu chào nhẹ rồi bắt đầu giải thích:\n\n\"Tôi là Ishiya, bác sĩ ma pháp.\n\nPhương pháp tôi sắp sử dụng là kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy-sama. Tôi sẽ dùng ba loại Gremlin khác nhau, thay đổi công suất để nhìn thấu bên trong cơ thể ba lần. Mọi người cứ coi nó tương tự như chụp X-quang là được.\n\nĐiểm khác biệt so với chụp X-quang là chúng tôi không thể rửa ảnh ra phim nên sẽ hơi khó giải thích trực quan cho bệnh nhân và người nhà, bù lại thì lượng bức xạ hoàn toàn bằng không.\n\nHai người có câu hỏi nào không ạ?\""
+  },
+  {
+    "block_id": 21,
+    "vi_start_line": 203,
+    "vi_end_line": 211,
+    "jp_text": "俺達は首を横に振った。\n\nレントゲンが導入されていたとは心強い。大日向大先生、迂回詠唱の発明をマジでありがとう。おかげで俺、ちゃんとレントゲン検査受けられそうだ。\n\n俺達の同意を確認した石矢先生は頷き、いったんカルテを横に置き、①と書かれたシールが張られた小さなグレムリンを嵌めた杖を手に取った。\n\n「服は着たままで構いません……失礼ですが、青の魔女様はこちらへお願いできますか？　その位置に立っておられますと、魔女様まで透視してしまいますので」\n\nちょっとビクリとしたヒヨリはサッと横へ避けた。",
+    "vi_text": "Chúng tôi lắc đầu.\n\nBệnh viện đã đưa kỹ thuật chụp X-quang vào sử dụng thế này thì an tâm quá rồi. Đại giáo sư Ohinata à, thật lòng cảm ơn phát minh Niệm Chú Đường Vòng của em nhé. Nhờ đó mà tôi mới được chụp X-quang đàng hoàng thế này.\n\nSau khi xác nhận sự đồng ý của chúng tôi, bác sĩ Ishiya gật đầu, đặt tập hồ sơ bệnh án sang một bên rồi cầm lấy cây trượng gắn một viên Gremlin nhỏ có dán nhãn số 1.\n\n\"Cậu cứ mặc nguyên quần áo cũng được... Thứ lỗi cho tôi, Lam Phù Thủy-sama có thể vui lòng đứng sang bên này được không ạ? Nếu ngài đứng ở vị trí đó thì phép nhìn thấu sẽ soi trúng cả ngài mất.\"\n\nHiyori giật bắn mình một cái rồi vội né sang một bên."
+  },
+  {
+    "block_id": 22,
+    "vi_start_line": 213,
+    "vi_end_line": 221,
+    "jp_text": "なんかエッチな透視に悪用できてしまいそうな魔法っぽいな。まあエッチな能力とか魔法って医者にとっては大助かりな印象あるし、そんなもんかね。\n\n「両目をャヤクンヌム潰せばグーラッグ偽りではなく・ヲォンカパジャ太陽の如く輝くものがフラヒトィヤッミ゛ゾ見えなくなるリソンヌムとでも・カカ？」\n\n同じ呪文は事前に言われた通り、杖を持ち替えながら三度唱えられた。\n\nグレムリンの大きさと形状的に、出力は0.7倍、1.1倍、1.5倍ってところかな。\n\nふん。やるじゃねぇか。そうやって細かく出力を変える事で透視レベルを変える工夫を褒めてやりたいところだが、激痛で喋れないから早く手術して？　吐き気もしてきた。口から胃がまろび出そう。",
+    "vi_text": "Nghe có vẻ là loại ma pháp rất dễ bị kẻ xấu lạm dụng để nhìn trộm mấy trò đen tối nhỉ. Cơ mà mấy siêu năng lực hay ma pháp nhìn thấu kiểu ấy đối với bác sĩ lại là cứu cánh tuyệt vời, chắc là thế rồi.\n\n\"Nếu móc cả hai mắt y-a-ku-n-nu-mu g-u-r-a-g-gu, liệu những thứ không phải giả dối o-on-ka-pa-ja sáng rực như mặt trời f-u-ra-hi-to-i-ya-m-mi-zo có trở nên vô hình r-i-so-n-nu-mu được không ka-ka?\"\n\nĐúng như lời dặn từ trước, cùng một câu chú ấy được niệm ba lần khi cậu ấy lần lượt đổi trượng.\n\nNhìn qua kích thước và hình dáng của các viên Gremlin, công suất chắc rơi vào khoảng 0,7 lần, 1,1 lần và 1,5 lần.\n\nHừm. Khá đấy chứ. Lẽ ra tôi phải dành lời khen cho sự khéo léo điều chỉnh mức độ nhìn thấu bằng cách chia nhỏ công suất như thế này, nhưng cơn đau dữ dội khiến tôi chẳng mở nổi miệng, làm ơn mổ nhanh nhanh giùm cái được không? Cả cảm giác buồn nôn cũng bắt đầu ập tới nữa rồi. Dạ dày như sắp lộn ngược trào ra khỏi họng đến nơi."
+  },
+  {
+    "block_id": 23,
+    "vi_start_line": 223,
+    "vi_end_line": 231,
+    "jp_text": "透視魔法診断の結果も盲腸を示していたらしく、俺の承諾を経て手術にGOサインが出る。\n\n俺は手術着にパパッと着替えさせられ、テレビでよく見た例の患者を乗せてガラガラ運ぶ移動式ベッドみたいなやつに乗せられ手術室に運ばれた。\n\n手術室の前で心配そうなヒヨリと別れ、いざ戦場へ。\n\n手術着を着たお医者さんが五人で俺を取り囲み、そのうち一人が俺にテキパキ酸素マスクをつけ、もう一人が俺の腕に注射の針をブッスリ刺した。\n\n「鎮静薬の注射です。麻酔もかけますね。大丈夫ですよ、起きた時には手術が済んでいますからね」",
+    "vi_text": "Kết quả chẩn đoán bằng ma pháp nhìn thấu quả nhiên cũng chỉ ra chứng đau ruột thừa, và sau khi có sự đồng ý của tôi, tín hiệu phẫu thuật chính thức được bật đèn xanh.\n\nTôi được thay vội bộ đồ phẫu thuật, rồi được đặt lên chiếc giường đẩy lăn bánh lách cách chuyên chở bệnh nhân hay thấy trên tivi để đưa vào phòng mổ.\n\nTạm biệt Hiyori với khuôn mặt đầy vẻ lo lắng ở trước cửa phòng phẫu thuật, tôi chính thức bước vào chiến trường.\n\nNăm vị bác sĩ mặc trang phục phẫu thuật vây quanh tôi. Một người trong số họ nhanh nhẹn đeo mặt nạ dưỡng khí cho tôi, còn một người khác cắm phập mũi kim tiêm vào cánh tay tôi.\n\n\"Tiêm thuốc an thần đây. Chúng tôi sẽ tiến hành gây mê luôn nhé. Cứ yên tâm, lúc cậu tỉnh dậy thì ca mổ đã xong xuôi rồi.\""
+  },
+  {
+    "block_id": 24,
+    "vi_start_line": 233,
+    "vi_end_line": 241,
+    "jp_text": "鎮静薬に麻酔だぁ～？　それ強制的に意識落とされるって事だろ？\n\nなんか嫌だな。この眠りが永遠の眠りになる可能性も無くはないんだし。\n\n俺は大利賢師だぞ。小癪な麻酔薬程度、軽く耐え――――\n\n――――病室のベッドで目が覚めた時には全て終わっていた。\n\nお医者さんのお薬、強くない？",
+    "vi_text": "Thuốc an thần rồi lại còn gây mê nữa á? Thế chẳng phải là bị ép ngất đi sao?\n\nCứ thấy gai gai người thế nào ấy. Nhỡ đâu giấc ngủ này lại biến thành giấc ngủ ngàn thu thì sao chứ, đâu phải là hoàn toàn không có khả năng.\n\n(Mình là Oori Kenji cơ mà. Dăm ba cái liều thuốc mê cỏn con này, ta đây thừa sức chịu...)\n\n* * *\n\nĐến khi mở mắt ra trên chiếc giường ở phòng bệnh thì mọi chuyện đã xong xuôi cả rồi."
+  },
+  {
+    "block_id": 25,
+    "vi_start_line": 243,
+    "vi_end_line": 251,
+    "jp_text": "全然逆らえなかった。正にストンって感じであっさり意識落とされた。ワンパンKO。\n\nありゃ勝てねぇわ、と敗北感に沈みながら何度か瞬きして意識をハッキリさせ、ベッド横の椅子に座っていたヒヨリに声をかける。\n\n「おはよう。どれぐらい経った？」\n\n「！？　大利が起きた！　良かった～……！　今は手術が終わってから30分ぐらいだ。お前、けっこう麻酔に弱いみたいだぞ。普通はもっと早く起きるという話だったから、心配した」\n\n「おー、そうなん？　良かった永眠しなくて」",
+    "vi_text": "Thuốc của bác sĩ có phải là mạnh quá rồi không?\n\nHoàn toàn không thể chống cự nổi. Cảm giác như bị ngắt cầu dao cái rụp, ý thức bay màu trong chớp mắt. Đo ván trong đúng một nốt nhạc.\n\nCái đó thì đọ sao lại được, tôi vừa chìm trong cảm giác thất bại ê chề vừa chớp mắt vài lần để lấy lại tỉnh táo, rồi cất tiếng gọi Hiyori đang ngồi trên chiếc ghế bên cạnh giường bệnh.\n\n\"Chào buổi sáng. Trôi qua bao lâu rồi?\"\n\n\"!? Oori tỉnh rồi! May quá đi mất...! Bây giờ là khoảng ba mươi phút sau khi ca mổ kết thúc. Anh có vẻ khá nhạy cảm với thuốc mê đấy. Nghe bảo bình thường người ta tỉnh sớm hơn nhiều, làm tôi lo mãi.\""
+  },
+  {
+    "block_id": 26,
+    "vi_start_line": 253,
+    "vi_end_line": 261,
+    "jp_text": "「やめろ。笑えない」\n\n「いや本当に。手術受けるの人生初だったからさあ」\n\nヒヨリは黙って俺の片手をぎゅーっと握りしめた。\n\nけっこうな力で握りしめられている気がするが、まだちょっと感覚が鈍い。麻酔残ってるなこれ。\n\n麻酔が切れると共にじわじわきた腹痛を痛み止めで抑えてもらいながら、俺は術後三日間を点滴で凌いだ。",
+    "vi_text": "\"Ồ, thế à? May mà không ngủ luôn ngàn thu.\"\n\n\"Đừng có nói gở. Chẳng buồn cười chút nào đâu.\"\n\n\"Thật mà. Đời tôi lần đầu tiên phải lên bàn mổ đấy chứ.\"\n\nHiyori im lặng, siết chặt lấy một bàn tay của tôi.\n\nCảm giác cô ấy nắm tay khá mạnh, nhưng xúc giác của tôi vẫn còn hơi tê bì. Xem ra thuốc mê vẫn chưa tan hết hoàn toàn."
+  },
+  {
+    "block_id": 27,
+    "vi_start_line": 263,
+    "vi_end_line": 271,
+    "jp_text": "俺の病室はいわゆるVIPルームらしく、青の魔女が病院に色々伏せながら事情を伝えてくれた事もあり、入院中は人の気配がなく快適そのものだった。\n\n点滴の袋も俺が寝てる間にやってくれてたし、至れり尽くせり。\n\nだが、術後四日目に快適生活に邪魔が入った。\n\n術後初めてとなる軽い食事を持ってきたお医者さん（最初に問診をしてきた医院長）が、カルテを片手に重要な話があると言ってきたのだ。\n\n顔色を変える俺と緊張して身を固くするヒヨリに、医者は丁寧に言った。",
+    "vi_text": "Nhờ có thuốc giảm đau xoa dịu cơn đau bụng âm ỉ trỗi dậy khi thuốc mê tan dần, tôi đã vượt qua ba ngày sau phẫu thuật bằng cách truyền dịch.\n\nPhòng bệnh của tôi thuộc dạng phòng VIP, lại thêm việc Lam Phù Thủy đã giải thích qua tình hình với bệnh viện nhưng khéo léo giấu nhẹm nhiều thông tin tế nhị, nên trong suốt thời gian nằm viện hoàn toàn không có người lạ qua lại, thoải mái vô cùng.\n\nCác bình truyền dịch cũng được thay trong lúc tôi ngủ, phục vụ chu đáo tới tận chân răng.\n\nThế nhưng đến ngày thứ tư sau ca mổ, cuộc sống êm ấm ấy đã bị gián đoạn.\n\nVị bác sĩ mang bữa ăn nhẹ đầu tiên sau phẫu thuật đến cho tôi (chính là ông viện trưởng đã khám bệnh ban đầu), một tay cầm hồ sơ bệnh án và thông báo rằng có một chuyện quan trọng cần trao đổi."
+  },
+  {
+    "block_id": 28,
+    "vi_start_line": 273,
+    "vi_end_line": 281,
+    "jp_text": "「安心して下さい。悪い話ではありません」\n\n「なんだ、良い話か。びっくりした」\n\n「そうですね。良い話です。しかし少し奇妙に聞こえる話かも知れません。お眠りの間に色々な健康診断や検査をさせていただいたのですが、その結果がですね……」\n\nお医者さんの話によると、俺はビックリ人間らしい。\n\n自分がビックリ器用人間なのはとっくの昔に分かっていた事だが、医学的、人類学的にもある程度の説明がされた。",
+    "vi_text": "Nhìn thấy tôi biến sắc còn Hiyori thì căng thẳng cứng đờ cả người, vị bác sĩ liền ôn tồn nói:\n\n\"Xin hai người cứ an tâm. Đây không phải chuyện xấu đâu.\"\n\n\"Gì chứ, tin tốt à. Làm tôi giật cả mình.\"\n\n\"Đúng vậy. Là chuyện tốt. Nhưng có thể nghe sẽ hơi kỳ lạ một chút. Trong lúc cậu ngủ say, chúng tôi đã tiến hành nhiều đợt kiểm tra sức khỏe và xét nghiệm toàn diện, và kết quả cho thấy...\"\n\nTheo lời bác sĩ, hóa ra tôi là một \"dị nhân\" đích thực."
+  },
+  {
+    "block_id": 29,
+    "vi_start_line": 283,
+    "vi_end_line": 291,
+    "jp_text": "人間は、猿から進化した。\n\nしかし実のところ、まだ進化の途上である。\n\n例えば世の中には稀に四色色覚の人がいる。通常の人が三種類の視細胞を持つ三色色覚なのに対し、四色色覚の人は四種類の視細胞を持つ。\n\n四色色覚の人が識別できる色の数は、三色色覚の数十倍から百倍と言われる。\n\nこれはまさに進化と呼ぶべきもので、四色色覚にデメリットはない。三色色覚の完全上位互換と言える。",
+    "vi_text": "Việc bản thân khéo tay dị thường thì tôi đã biết tỏng từ đời nào rồi, nhưng giờ đây nó đã được giải thích thỏa đáng dưới góc độ y học và nhân chủng học.\n\nCon người tiến hóa từ loài vượn.\n\nThế nhưng trên thực tế, chúng ta vẫn đang trong quá trình tiến hóa không ngừng.\n\nChẳng hạn như trên thế giới hiếm hoi lắm mới có những người sở hữu thị giác tứ sắc. Trong khi người bình thường chỉ có ba loại tế bào nón cảm nhận thị giác tam sắc, thì người có thị giác tứ sắc lại sở hữu tới bốn loại tế bào nón.\n\nSố lượng màu sắc mà người có thị giác tứ sắc phân biệt được được cho là gấp hàng chục đến hàng trăm lần so với thị giác tam sắc."
+  },
+  {
+    "block_id": 30,
+    "vi_start_line": 293,
+    "vi_end_line": 301,
+    "jp_text": "そして俺の眼も進化しているらしい。眼球周辺と内部に非常に特殊な組織が見られるとの事。断定はできないが、分解能が大幅に向上し、顕微鏡のように物が見えているのではないか、という話だ。\n\nまあそうですね。この眼は遺伝です。母も目が良かったし、姉も良かった。どちらも俺ほどではなかったけど。母方の遺伝だろう。\n\n心臓も特殊で、拍動回数が10秒に一回ぐらいしかない。代わりに一回の拍動で大量の血液を送り出しているそうだ。これについては症例があり、特殊ではあるものの健康に支障はないとのこと。\n\nそうなんすよ。コレ便利なんすよ。普通の人は心臓がドクドクいうからその震動が指に伝わり手が震えるというが、俺は10秒に1回しか拍動しないから、かなり安定して作業ができる。\n\n最後に手指も変化しているらしい。可動域が広く柔軟でありながら固定時の安定性が高く、しかも繊細な動きができるだろうという話。",
+    "vi_text": "Đây đích thực là thứ xứng đáng được gọi là tiến hóa, và thị giác tứ sắc hoàn toàn không có bất kỳ nhược điểm nào. Có thể coi nó là bản nâng cấp toàn diện vượt trội so với thị giác tam sắc.\n\nVà đôi mắt của tôi dường như cũng đang tiến hóa. Bác sĩ cho biết xung quanh và bên trong nhãn cầu của tôi xuất hiện các tổ chức mô vô cùng đặc thù. Dù chưa thể khẳng định tuyệt đối, nhưng khả năng cao là độ phân giải của mắt tôi đã tăng vọt đáng kể, giúp tôi nhìn mọi vật như thể qua một chiếc kính hiển vi.\n\nThì đúng là vậy mà. Đôi mắt này là do di truyền. Mẹ tôi mắt rất tinh, chị gái tôi cũng thế. Dù cả hai người đều không đến mức như tôi. Chắc là thừa hưởng gen bên ngoại rồi.\n\nTrái tim tôi cũng rất đặc biệt, nhịp đập chỉ vào khoảng mười giây một lần. Bù lại, mỗi nhịp co bóp lại tống đi một lượng máu khổng lồ. Về điểm này thì trong y văn đã từng có tiền lệ bệnh án, tuy đặc thù nhưng không gây ảnh hưởng gì tới sức khỏe.\n\nChuẩn không cần chỉnh luôn. Cái này tiện lợi dã man. Người bình thường do tim đập thình thịch nên chấn động truyền tới ngón tay làm tay bị run, còn tôi cứ mười giây mới đập một nhịp nên có thể thao tác vô cùng chuẩn xác và ổn định."
+  },
+  {
+    "block_id": 31,
+    "vi_start_line": 303,
+    "vi_end_line": 311,
+    "jp_text": "知ってた。だって俺、両手全部の指を同時に反らせて手の甲にくっつけられるもん。同じ事ができる人なんて見た事ないぞ。\n\n「魔法使いに変異していたという事か？」\n\nヒヨリがどこか期待しているような声で言ったが、お医者さんは首を横に振った。\n\n「魔法使いではないですね。発声器官の変異は見られませんし、魔力の増大もありません。左手甲に埋め込んだグレムリンによる魔力最大値減少を差し引いても、十分人間の範疇です。臓器などもかなり若々しいですが、普通です。非常に特殊で特異な事例ではありますが、魔法変異と異なり全て医学的に説明がつきます。我々人類の進化の延長線上、その最先端の一つにあると言えるでしょう」\n\n「ほー」",
+    "vi_text": "Cuối cùng, các ngón tay của tôi dường như cũng có sự biến đổi. Khớp ngón tay có biên độ cử động rộng và dẻo dai, nhưng khi cần cố định lại đạt độ vững chắc cực cao, hơn nữa còn có thể thực hiện những chuyển động tinh vi chuẩn xác.\n\nCái này tôi biết từ lâu rồi. Bởi vì tôi có thể bẻ cong toàn bộ các ngón ở cả hai bàn tay gập ngược ra sau chạm sát vào mu bàn tay cùng lúc cơ mà. Tôi chưa từng thấy ai làm được điều tương tự bao giờ cả.\n\n\"Nghĩa là anh ấy đã biến dị thành pháp sư sao?\"\n\nHiyori lên tiếng với giọng điệu có phần mong đợi, nhưng vị bác sĩ khẽ lắc đầu:\n\n\"Không phải pháp sư đâu. Chúng tôi không thấy bất kỳ biến dị nào ở cơ quan phát âm, lượng ma lực cũng không hề gia tăng. Ngay cả khi trừ đi phần cực hạn ma lực bị sụt giảm do viên Gremlin cấy vào mu bàn tay trái, cậu ấy vẫn hoàn toàn nằm trong giới hạn của con người. Các cơ quan nội tạng khá trẻ trung nhưng cũng rất bình thường. Dù đây là một trường hợp vô cùng dị biệt và đặc thù, nhưng khác với đột biến ma pháp, tất cả đều có thể giải thích thỏa đáng bằng y học. Có thể nói cậu ấy đang đứng ở một trong những mũi nhọn tiên phong trên tiến trình tiến hóa của nhân loại chúng ta.\""
+  },
+  {
+    "block_id": 32,
+    "vi_start_line": 313,
+    "vi_end_line": 321,
+    "jp_text": "聞かされた話はだいたい全部分かっていた事だが、改めて医学的見地から太鼓判を押されると納得する。\n\n「この眼とか我ながらチートだなと思ってたんですけどね」\n\n「チート……？」\n\n「あ、特別とか異常とかいう意味のスラングです……」\n\n「ああ、失礼しました。新しい言葉に疎いものでして。視力の革命的進化ですが、進化史を紐解けば非常に珍しいですが無い事ではありませんよ。",
+    "vi_text": "\"Ồ...\"\n\nNhững điều vừa nghe thực ra tôi đều đã tự biết cả rồi, nhưng khi được giới y khoa chính thức công nhận và bảo chứng thì thấy xuôi tai hẳn.\n\n\"Mấy thứ như đôi mắt này, bản thân tôi cứ nghĩ mình chơi 'cheat' cơ đấy.\"\n\n\"'Cheat'... sao?\"\n\n\"À, tiếng lóng ám chỉ sự gian lận, đặc biệt khác thường ấy mà...\""
+  },
+  {
+    "block_id": 33,
+    "vi_start_line": 323,
+    "vi_end_line": 331,
+    "jp_text": "例えば、生物が眼球を獲得した時の進化はまさに革命的なものでした。平面視しかできなかった構造が、立体視ができる構造に変わったんですね。類人猿が獲得した眼窩後壁の進化もまた革命的でした。眼球の後ろに骨盤が形成された事により、視座が飛躍的に安定し、揺れないハッキリした視界を手に入れたのです。\n\nあなたの眼に起きた変化も、今挙げた眼の進化の大転換点に比肩する……いや、これは言い過ぎですね。ですが間違いなく素晴らしい進化の一歩ですよ」\n\n「進化史ってすげー！」\n\n魔女や魔法使いはとんでもない変異進化してるけど、こちとら純地球産正当進化じゃい！　人類の可能性を舐めるなって感じだ。ガハハ！\n\n「そうだ。ヒヨリも健康診断してもらったらどうだ？　なんかおかしいところ見つかるかも知れないし」",
+    "vi_text": "\"À, xin lỗi cậu nhé. Tôi hơi mù mờ về mấy từ ngữ mới của giới trẻ. Sự tiến hóa mang tính cách mạng của thị lực tuy vô cùng hiếm hoi trong lịch sử tiến hóa, nhưng không phải chưa từng xảy ra đâu.\n\nChẳng hạn như khi sinh vật tiến hóa có được nhãn cầu, đó thực sự là một cuộc cách mạng. Từ cấu trúc chỉ nhìn được mặt phẳng chuyển sang cấu trúc có thể nhìn thấy không gian ba chiều. Sự tiến hóa hình thành thành sau hốc mắt mà loài vượn nhân hình đạt được cũng là một bước ngoặt vĩ đại. Nhờ có cấu trúc xương nâng đỡ phía sau nhãn cầu, góc nhìn trở nên ổn định vượt bậc, giúp chúng có được tầm nhìn rõ ràng và không bị rung lắc.\n\nSự biến đổi xảy ra ở đôi mắt của cậu cũng có thể sánh ngang với các bước ngoặt tiến hóa nhãn cầu vừa nêu... Ấy, nói vậy thì hơi quá lời rồi. Thế nhưng đó chắc chắn là một bước tiến hóa tuyệt vời đấy.\"\n\n\"Lịch sử tiến hóa đỉnh thật đấy!\"\n\nĐám phù thủy với pháp sư biến dị tiến hóa kinh hồn bạt vía thật đấy, nhưng bên này là tiến hóa chính quy thuần Trái Đất đấy nhé! Đừng có mà coi thường tiềm năng của nhân loại. Hahaha!"
+  },
+  {
+    "block_id": 34,
+    "vi_start_line": 333,
+    "vi_end_line": 341,
+    "jp_text": "「ハッ！　魔女に健康診断なんて無駄だよ。私は見た目こそ人だが、心臓が無いし、深部体温は氷点下だ。診断してもどうせおかしいところしか見つからない」\n\n「やば。手とか普通に温かいのになあ。脈もあるのに」\n\nヒヨリの手をにぎにぎふにふにしてみるが、感触は完全に普通の女性の手だ。\n\nこの手でどうやってあのパワーを出しているのか意味不明。\n\nパッと見普通の美少女なのにな。解せぬ。",
+    "vi_text": "\"Phải rồi. Hay là Hiyori cũng khám sức khỏe thử xem sao? Biết đâu lại tìm ra chỗ nào đó bất thường thì sao.\"\n\n\"Xì! Phù thủy mà đi khám sức khỏe thì có mà vô ích. Tôi mang ngoại hình con người thật đấy, nhưng không có tim, nhiệt độ phần lõi cơ thể thì dưới độ âm. Khám ra kiểu gì cũng toàn thấy bất thường thôi.\"\n\n\"Kỳ quặc thật đấy. Bàn tay trông bình thường ấm áp thế này cơ mà. Lại còn có cả mạch đập nữa chứ.\"\n\nTôi thử nắm nắm nắn nắn bàn tay của Hiyori, nhưng xúc cảm sờ vào hoàn toàn là bàn tay của một cô gái bình thường.\n\nBàn tay mềm mại thế này làm sao phát ra được cái sức mạnh khủng khiếp đến thế cơ chứ, đúng là không tài nào hiểu nổi."
+  },
+  {
+    "block_id": 35,
+    "vi_start_line": 343,
+    "vi_end_line": 353,
+    "jp_text": "俺が固まってぴくりとも動かないヒヨリの手を調べていると、お医者さんはニコニコしながらお大事に、と言い、経過が順調なら明日には退院できると言って去って行った。\n\nいやあ、腹に大激痛が走った時は俺は死ぬんだと思ったが、なんとかなるもんだ。\n\n俺の超絶器用さの源泉もちゃんと医学的に理解できたし（かなり噛み砕いて説明してくれていた感はあった）、トータル悪いアクシデントではなかったんじゃないですかね。\n\n明日には退院だ。\n\n帰ったらリハビリしながら、入院中ほったらかしだった火蜥蜴の世話をしてやらないとな。",
+    "vi_text": "Nhìn qua rõ ràng là một thiếu nữ xinh đẹp bình thường. Thật khó hiểu.\n\nTrong lúc tôi đang săm soi bàn tay của Hiyori đang đứng đờ ra không dám nhúc nhích, vị bác sĩ mỉm cười chúc tôi chóng bình phục, rồi bảo nếu tiến triển thuận lợi thì ngày mai tôi có thể xuất viện rồi rời đi.\n\nChà, lúc cơn đau bụng dữ dội ập đến cứ tưởng quả này mình chết chắc rồi, vậy mà mọi chuyện vẫn đâu vào đấy cả.\n\nNguồn gốc sự khéo léo siêu phàm của bản thân cũng đã được hiểu rõ dưới góc độ y học (dù cảm giác bác sĩ đã phải đơn giản hóa cách giải thích đi rất nhiều), tính ra đây cũng chẳng phải là một tai nạn tồi tệ gì cho cam.\n\nNgày mai là được xuất viện rồi.\n\nVề đến nhà, vừa hồi phục sức khỏe tôi sẽ vừa phải chăm sóc lại cho con kỳ giông lửa bị bỏ bê suốt mấy ngày nằm viện mới được."
+  }
+]

@@ -36,6 +36,7 @@
 | さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Suginami; bản tính NEET ru rú trong phòng, tạo Golem người đá để thay mình diệt ma vật; thích đọc manga. |
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
+| 魔法医 | Bác sĩ ma pháp | Chức vị / Y tế | Bác sĩ được đào tạo ứng dụng ma pháp và Niệm Chú Đường Vòng trong chẩn đoán và điều trị y tế tại các bệnh viện. |
 
 ---
 
@@ -70,6 +71,8 @@
 | 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền rủa thất bại. |
 | キノコ病 | Bệnh nấm (Dịch bệnh nấm) | Dịch bệnh ma pháp / Ký sinh | Dịch bệnh truyền nhiễm do bào tử ma vật nấm của tên pháp sư vùng Iruma gieo rắc; nấm mọc trên đỉnh đầu rút cạn ma lực và thể lực, trở nặng dẫn tới tử vong 100% nếu người bệnh từng ngất do cạn kiệt ma lực. |
 | 時間加速魔法 | Ma pháp gia tốc thời gian | Ma pháp thời gian / Kỹ thuật ma pháp | Ma pháp thứ ba của Daidarabotchi dùng vào phút chót trước khi chết, tương ứng với viên Gremlin màu đen 15mm. |
+| 賢視 (Kenshi) / K | Kenshi / K | Đơn vị ma lực | Đơn vị cơ bản của ma lực do Đại Học Ma Pháp Tokyo quy định (1.0K = lượng ma lực làm đổi màu 1mm trên thanh Gremlin màu cấu trúc 400nm, tương đương lượng ma lực trung bình của một người bình thường); đặt theo tên của Oori Kenji. |
+| 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
 
 ---
 

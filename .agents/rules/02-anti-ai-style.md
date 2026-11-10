@@ -26,7 +26,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 ## 2. Các Trụ Cột Văn Phong Bất Biến & Ranh Giới Chuyển Ngữ
 
 1. **Tuyệt đối cấm Translationese & Cấu trúc sáo rỗng:**
-   - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*...cho mà xem, ...chết đi được, toan làm*), ngắt dấu phẩy vụn vặt làm khựng mạch đọc (*tra cứu chi tiết tại Bảng 1 của anti-ai-guide.md*).
+   - Cấm các lối dịch thụ động, rập khuôn, nhấn mạnh thừa thãi (*tra cứu chi tiết tại Bảng 1 của anti-ai-guide.md*).
 2. **Cấm bôi vẽ & Phóng tác sến sẩm (No Over-Embellishment):**
    - Bám sát 100% dung lượng ý của câu gốc. Sử dụng từ ngữ đời thường, gãy gọn; tuyệt đối không tự chèn thêm tính từ, trạng từ hoa mỹ hoặc bịa thêm tình tiết/lời thoại không có trong bản gốc.
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
@@ -36,7 +36,8 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
    - Không lạm dụng thành ngữ, tục ngữ để thay thế câu trần thuật mộc mạc của tác giả.
 5. **Ranh giới biến tấu & Tính ngắn gọn, súc tích (Brevity & Fidelity First):**
-   - **Bảo toàn chuẩn ngữ nghĩa:** Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể. Đặt tính ngắn gọn, cô đọng và chuẩn ngữ nghĩa lên hàng đầu.
+   - **Bảo toàn chuẩn ngữ nghĩa:** Cố gắng giữ nguyên ý nghĩa trong bản gốc nhất có thể. Đặt tính trùng khớp nội dung với bản gốc, giữ sự ngắn gọn, cô đọng và chuẩn ngữ nghĩa lên hàng đầu.
+   - **Bảo toàn nhịp điệu:** Cố gắng giữ nguyên cách ngắt nhịp trong bản gốc nhiều nhất có thể. Đặt tính trùng khớp nhịp điệu với gốc lên hàng đầu.
    - **Phạm vi biến tấu cho phép:** Chỉ thay đổi cách diễn đạt (cấu trúc ngữ pháp, ngắt câu, lựa chọn từ ngữ tự nhiên của người dịch) khi cách diễn đạt trong bản gốc không phù hợp hoặc gây đơ cứng trong ngữ cảnh tiếng Việt. Mọi biến tấu tuyệt đối không được làm sai lệch nội dung, không làm khác biệt quá lớn với bản gốc và không được diễn đạt dài dòng hơn câu gốc.
 
 ---

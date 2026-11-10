@@ -68,6 +68,7 @@
 | 無名叙事詩仮説 | Giả thuyết Sử thi Vô danh | Học thuyết ma pháp ngữ | Giả thuyết chủ lưu tại Khoa Ngôn ngữ Ma pháp cho rằng tất cả các câu niệm chú ma pháp đều là những đoạn trích từ một thiên sử thi duy nhất. |
 | 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền rủa thất bại. |
 | キノコ病 | Bệnh nấm (Dịch bệnh nấm) | Dịch bệnh ma pháp / Ký sinh | Dịch bệnh truyền nhiễm do bào tử ma vật nấm của tên pháp sư vùng Iruma gieo rắc; nấm mọc trên đỉnh đầu rút cạn ma lực và thể lực, trở nặng dẫn tới tử vong 100% nếu người bệnh từng ngất do cạn kiệt ma lực. |
+| 時間加速魔法 | Ma pháp gia tốc thời gian | Ma pháp thời gian / Kỹ thuật ma pháp | Ma pháp thứ ba của Daidarabotchi dùng vào phút chót trước khi chết, tương ứng với viên Gremlin màu đen 15mm. |
 
 ---
 
@@ -107,6 +108,7 @@
 | 銃杖 (ガン・ワンド) | Súng trượng | Khí cụ / Vũ khí ma pháp | Vũ khí kết hợp giữa trượng phép và súng săn, cơ chế biến hình gậy ngụy trang; vừa làm trượng vừa làm súng bắn đạn phong ấn. |
 | 封印弾 | Đạn phong ấn | Khí cụ / Đạn dược | Loại đạn tích hợp cơ chế thu nhỏ và tối ưu hóa từ bẫy ma thú; bắn tỉa từ xa làm chậm thời gian và kiềm tỏa ma vật. |
 | 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenji chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
+| 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
 
 ---
 
@@ -121,10 +123,11 @@
 | 琥珀の魔石 | Ma thạch hổ phách | Ma thạch | Khối ma thạch dẹt nhỏ hơn bàn tay xòe, màu hổ phách đục không nhìn xuyên thấu, do Địa Ngục Phù Thủy trao tặng để chế trượng. |
 | メテオフレイム (Meteor Flame) | Meteor Flame | Ma thạch | Ma thạch đỏ khổng lồ cỡ quả dưa lưới của Long Phù Thủy. |
 | ブラッドムーン (Blood Moon) | Blood Moon | Ma thạch | Ma thạch đỏ của cố Hấp Huyết Pháp Sư, bị Long Phù Thủy chiếm lấy sau khi ông qua đời. |
-| 双子グレムリン | Gremlin song sinh | Khái niệm gia công ma pháp | Các dải Mobius được gia công hoàn toàn giống hệt nhau từ cùng một khối Gremlin gốc nhằm tạo liên kết đồng nhất như anh em sinh đôi. |
+| 双子グレムリン | Gremlin song sinh | Khái niệm gia công ma pháp | Các dải Mobius được gia công hoàn toàn giống hệt nhau từ cùng một viên Gremlin gốc nhằm tạo liên kết đồng nhất như anh em sinh đôi. |
 | マーブルグレムリン | Gremlin cẩm thạch | Chủng Gremlin biến dị | Hạt Gremlin mang hoa văn sọc hai màu loang lổ lấy từ nấm ký sinh hoặc tái đông đặc nhân tạo; gồm màu trắng sữa cố định từ nấm/điện và màu ngẫu nhiên bắt nguồn từ thành phần máu vật chủ. |
 | 殺生石 (Sesshouseki) | Sát Sinh Thạch | Ma thạch | Khối ma thạch màu xám dày dặn nặng trịch từ vùng Tohoku dùng làm vật liệu chế bẫy ma thú và đạn phong ấn. |
 | 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
+| 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
 
 ---
 

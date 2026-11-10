@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 41,
+  "summary": "Bản dịch nhìn chung nắm bắt tốt mạch truyện và thuật ngữ kỹ thuật, song vẫn còn một số điểm mắc bẫy Translationese ('một cách êm đẹp'), đại từ kiếm hiệp cấm kỵ ('các người'), lạm dụng từ láy AI ('thoăn thoắt') và bôi vẽ kéo dài câu so với nguyên tác. Đã đề xuất 10 điểm chỉnh sửa giúp câu văn gãy gọn, tinh chuẩn và sát đúng ngữ khí tác giả.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Chứ còn gì nữa? Nói sao nhỉ? Chắc đây chính là cái gọi là tài năng chăng? Cái sự thiên tài của mình làm chính mình cũng phải thấy sợ.",
+      "proposed_text": "Chứ còn gì nữa? Nói sao nhỉ? Chắc đây chính là thứ gọi là tài năng chăng? Tự tôi cũng thấy sợ cái sự thiên tài của mình ghê.",
+      "reason": "Vế cuối lặp từ luẩn quẩn và vụng về ('của mình làm chính mình'). Câu gốc '自分の天才性が恐ろしいぜ' là tiếng lòng tự sướng hóm hỉnh, dùng 'Tự tôi cũng thấy sợ cái sự thiên tài của mình ghê' giúp câu văn gãy gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết nhịp điệu"
+    },
+    {
+      "id": 2,
+      "line_approx": 31,
+      "current_text": "Theo lời giải thích trong thư, ngay khoảnh khắc cận kề cái chết, khi Daidarabotchi chuẩn bị giãy giụa lần cuối thì phần thân trên của nó bỗng nhiên nổ tung, trở thành đòn kết liễu.",
+      "proposed_text": "Theo lời giải thích trong thư, khi Daidarabotchi định giãy giụa lần cuối trước lúc chết thì phần thân của nó bỗng nhiên nổ tung, trở thành đòn kết liễu.",
+      "reason": "Bản dịch bôi vẽ nhân đôi trạng thái ('ngay khoảnh khắc cận kề cái chết, khi Daidarabotchi chuẩn bị giãy giụa lần cuối'), làm câu dài gấp đôi bản gốc. Gốc '死亡寸前に最後の悪あがきをしようとした時' chỉ cần diễn đạt gãy gọn, đồng thời '胴体' là phần thân chứ không phải 'thân trên'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (anti-ai-guide.md: Mục 5 - Điểm mù AI)"
+    },
+    {
+      "id": 3,
+      "line_approx": 81,
+      "current_text": "Tạm thời tôi nghĩ mấy chuyện kiểu này cứ quẳng sang cho Đại Học Ma Pháp là xong. Nơi quy tụ những bộ não xuất chúng như Đại Học Ma Pháp Tokyo chắc sẽ cùng nhau xúm lại giải mã bí ẩn một cách êm đẹp thôi. Dù đôi khi họ cũng chẳng giải nổi, hoặc phải mất rất nhiều thời gian.",
+      "proposed_text": "Tạm thời tôi nghĩ mấy chuyện kiểu này cứ quẳng sang cho Đại Học Ma Pháp là xong. Nơi quy tụ những bộ não xuất chúng như Đại Học Ma Pháp Tokyo chắc sẽ xúm vào tháo gỡ thắc mắc đâu vào đấy thôi. Dù đôi khi họ cũng chẳng giải nổi, hoặc phải mất rất nhiều thời gian.",
+      "reason": "Bản dịch mắc cấu trúc Translationese đơ cứng 'một cách êm đẹp' và lặp từ 'cùng nhau xúm lại'. '良い感じに...疑問を紐解いてくれる' trong ngữ khí tếu táo của Kenji dịch thành 'xúm vào tháo gỡ thắc mắc đâu vào đấy' sẽ thuần Việt và sống động hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (anti-ai-guide.md: Bảng 1)"
+    },
+    {
+      "id": 4,
+      "line_approx": 93,
+      "current_text": "Đúng là chỉ xem qua thông số kỹ thuật trên thư từ khác hẳn so với việc tận mắt nhìn thấy hiện vật. Những khối Gremlin màu đồng đỏ tỏa sáng rực rỡ đầy hoang dại và mạnh mẽ, với kích thước đáng kinh ngạc là 90mm và 60mm. Kích thước khổng lồ này đã vượt qua kỷ lục 80mm của khối Gremlin Đại Quái Thú từng nắm giữ vị trí lớn nhất từ trước tới nay tận 10mm.",
+      "proposed_text": "Đúng là xem qua thông số trên thư khác hẳn so với việc tận mắt nhìn thấy hiện vật. Khối Gremlin màu đồng đỏ ánh lên vẻ hoang dại đầy mạnh mẽ, với kích thước đáng kinh ngạc là 90mm và 60mm. Một kích cỡ khổng lồ, xô đổ kỷ lục 80mm từng giữ vị trí lớn nhất của Gremlin Đại Quái Thú tận 10mm.",
+      "reason": "Bản dịch chèn thêm tính từ bôi vẽ 'tỏa sáng rực rỡ đầy hoang dại...', đồng thời câu sau bị lặp từ 'kích thước' và diễn đạt lê thê. Tinh gọn câu văn theo đúng phong cách quan sát của người thợ chế tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (human-samples.md: Mục 8)"
+    },
+    {
+      "id": 5,
+      "line_approx": 129,
+      "current_text": "Đồ của tôi được tặng nên tôi muốn dùng thế nào là quyền của tôi. Cơ mà nói với bà mẹ Hiyori chắc chắn sẽ bị mắng là tiêu xài hoang phí quá trớn, nên trước khi món đồ trưng bày hoàn thành thì tôi cứ giấu nhẹm cô ta đi đã.",
+      "proposed_text": "Đồ của tôi được tặng nên tôi muốn dùng thế nào là quyền của tôi. Cơ mà nói với bà mẹ Hiyori chắc chắn sẽ bị mắng là tiêu xài hoang phí quá trớn, nên trước khi món đồ trưng bày hoàn thành thì tôi cứ giữ bí mật với cô ta đã.",
+      "reason": "Lỗi diễn đạt tiếng Việt nghiêm trọng: 'giấu nhẹm cô ta đi' mang nghĩa giấu con người Hiyori vào chỗ nào đó. Bản gốc '奴にはナイショにしておく' nghĩa là giữ bí mật chuyện này với cô ta.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Diễn đạt chuẩn xác"
+    },
+    {
+      "id": 6,
+      "line_approx": 143,
+      "current_text": "Đạt đến đẳng cấp thợ thủ công thiên tài như tôi thì chẳng cần vẽ phác nét định hình lên khối Gremlin làm gì. Tôi cứ thế thoăn thoắt gọt đẽo, cảm giác như đang bóc tách để moi chú kỳ giông lửa vốn đang nằm ẩn mình bên trong khối Gremlin ra vậy.",
+      "proposed_text": "Đạt đến đẳng cấp thợ thủ công thiên tài như tôi thì chẳng cần vẽ phác nét định hình lên khối Gremlin làm gì. Tôi cứ thế gọt ngọt xớt, cảm giác như đang đào chú kỳ giông lửa vốn nằm vùi bên trong khối Gremlin ra vậy.",
+      "reason": "Vi phạm từ cấm AI-isms khi lạm dụng từ láy 'thoăn thoắt' (anti-ai-guide.md Bảng 1 dòng 40), đồng thời bôi vẽ chuỗi động từ sến súa 'bóc tách để moi... vốn đang nằm ẩn mình'. Câu gốc 'サクサク削れる' và '埋まっている火蜥蜴を掘り出す' là ngôn ngữ mộc mạc của người thợ thủ công.",
+      "reference": "Trụ cột 2 & Trụ cột 4: Cấm bôi vẽ & Bài trừ từ láy AI-isms (anti-ai-guide.md: Bảng 1 dòng 40)"
+    },
+    {
+      "id": 7,
+      "line_approx": 177,
+      "current_text": "Khác với Hiyori đang tỏa ra luồng khí tiếc của lộ rõ mồn một, chú chồn tuyết thoăn thoắt nhảy ra khỏi túi áo ngực rồi đáp xuống trước món đồ trang trí kỳ giông lửa, đôi mắt lấp lánh tỏ rõ sự thán phục chân thành.",
+      "proposed_text": "Khác với Hiyori đang tỏa ra luồng khí tiếc của lộ rõ mồn một, chú chồn tuyết nhảy tót ra khỏi túi áo ngực rồi đáp xuống trước món đồ trang trí kỳ giông lửa, đôi mắt lấp lánh tỏ rõ sự thích thú.",
+      "reason": "Lạm dụng từ láy AI 'thoăn thoắt' cho một cú nhảy ('ぴょんと飛び降り'), đồng thời dùng cụm từ văn vẻ sến sẩm 'tỏ rõ sự thán phục chân thành' cho biểu cảm một con chồn ('素直に感動してくれた'). Thay bằng 'nhảy tót' và 'tỏ rõ sự thích thú' để câu văn gãy gọn, tự nhiên.",
+      "reference": "Trụ cột 2 & Trụ cột 4: Cấm bôi vẽ sến súa & Lạm dụng từ láy (anti-ai-guide.md: Bảng 1 dòng 40)"
+    },
+    {
+      "id": 8,
+      "line_approx": 221,
+      "current_text": "\"Chuyện đó tôi vẫn chưa hết ấm ức đâu đấy. Đừng có tùy tiện phát tán thứ vũ khí mang công nghệ vượt thời đại khiến tôi khó lòng bảo vệ an toàn cho Oori nữa.\"",
+      "proposed_text": "\"Chuyện đó tôi vẫn chưa đồng tình đâu đấy. Đừng có tùy tiện phát tán thứ vũ khí mang công nghệ vượt thời đại khiến tôi khó lòng bảo vệ an toàn cho Oori nữa.\"",
+      "reason": "Dịch sai lệch sắc thái nhân vật: 'その件はまだ納得してないからな' là Hiyori chưa chấp nhận/chưa đồng tình với việc Kenji phân phát vũ khí nguy hiểm. Dịch 'chưa hết ấm ức' làm Hiyori thành người hờn dỗi trẻ con, mất đi sự chín chắn và vị thế đàm phán nghiêm túc.",
+      "reference": "Trụ cột 4: Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật"
+    },
+    {
+      "id": 9,
+      "line_approx": 235,
+      "current_text": "\"Hả? Đại Học Ma Pháp các người làm cái gì thế? Toàn mấy đề tài nghiên cứu nghe cuốn hút không hồi kết vậy. Nói rõ hơn xem nào.\"",
+      "proposed_text": "\"Hả? Cái trường Đại Học Ma Pháp rốt cuộc là thế nào vậy? Toàn làm mấy nghiên cứu nghe thú vị vô cùng thế. Nói rõ hơn xem nào.\"",
+      "reason": "Vi phạm nghiêm trọng Bảng 2 anti-ai-guide.md (dòng 84) khi dùng đại từ kiếm hiệp/cổ trang cấm kỵ 'các người'. Ngoài ra, 'cuốn hút không hồi kết' là cách dịch máy thô cứng cho '無限にオモロそう'. Câu sửa trả lại khẩu ngữ sảng khoái, tự nhiên của Kenji.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang (anti-ai-guide.md: Bảng 2 dòng 84)"
+    },
+    {
+      "id": 10,
+      "line_approx": 311,
+      "current_text": "Dựa vào hình dáng kèn harmonica được vẽ trong tài liệu thiết kế, tôi xác định kết cấu tối thiểu cần thiết để phát ra âm thanh, rồi gọt đẽo ra sáu phôi kèn harmonica cực kỳ mỏng manh và dễ vỡ, cùng một chiếc phôi lớn hơn một cỡ đóng vai trò tiêu điểm cho nghi thức. Tổng cộng là bảy chiếc. Nếu không làm phôi mỏng manh đến mức ấy thì không tài nào khoét đủ bảy chiếc từ một khối được.",
+      "proposed_text": "Dựa vào hình dáng kèn harmonica được vẽ trong tài liệu thiết kế, tôi xác định kết cấu tối thiểu cần thiết để phát ra âm thanh, rồi gọt đẽo ra sáu phôi kèn harmonica siêu mỏng và dễ vỡ, cùng một chiếc phôi lớn hơn một cỡ đóng vai trò tiêu điểm cho nghi thức. Tổng cộng là bảy chiếc. Nếu không làm phôi mỏng đến mức ấy thì không tài nào khoét đủ bảy chiếc từ một khối được.",
+      "reason": "Lặp từ 'mỏng manh' tới 2 lần trong một đoạn ngắn với sắc thái yếu đuối ủy mị. Với bối cảnh gia công kỹ thuật phôi đá Gremlin ('めちゃめちゃ薄く脆い'), dùng 'siêu mỏng và dễ vỡ' cùng 'mỏng đến mức ấy' chuẩn xác với thuật ngữ người thợ hơn.",
+      "reference": "Trụ cột 2 & Trụ cột 4: Ngôn ngữ chế tác thực tế đời thường (human-samples.md: Mục 9)"
+    }
+  ]
+}

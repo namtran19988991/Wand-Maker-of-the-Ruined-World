@@ -13,10 +13,10 @@
 
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
-| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 |
-| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6 |
-| **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 |
-| **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn sắc sảo thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 |
+| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ) |
+| **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
+| **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn sắc sảo thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
 
 ---
 

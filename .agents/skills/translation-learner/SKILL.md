@@ -33,9 +33,16 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   - Bảng 2: *Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường*
 - **Quy chuẩn định dạng bắt buộc cho Script Linter (Strict Linter Format):**
   - **Cột 1 (CẤM DÙNG):** Chỉ chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`. **TUYỆT ĐỐI KHÔNG chèn chữ Hán, chú thích tiếng Nhật hay mở ngoặc giải thích vào Cột 1** (vì Script Linter sẽ quét cơ học chuỗi này). Ví dụ chuẩn: `| *chí bảo, nhất phẩm* | ... |`
+  - **Quy tắc trích xuất từ khóa gốc (Root Keyword Extraction Rule):**
+    * Khi phát hiện lỗi thuộc về thói quen bôi chữ, cải lương, sến sẩm (ví dụ bôi chữ thành câu dài như *"sống giữa cõi đời đầy bon chen"*), AI **tuyệt đối không chỉ ghi mỗi cụm từ dài** đó vào Cột 1 (vì Linter chỉ bắt được khi câu trùng khớp 100% cụm dài).
+    * **Bắt buộc bóc tách các từ khóa gốc ngắn gọn (Root Keywords)** đại diện cho lối diễn đạt đó và đặt vào trong `*...*`, phân cách bằng dấu phẩy `,`. Ví dụ chuẩn: `| *sống giữa cõi đời đầy bon chen, cõi đời, bon chen* | ... |`. Nhờ đó, bất kể câu gốc tiếng Nhật diễn đạt thế nào, nếu bản dịch tiếng Việt xuất hiện từ khóa gốc sến súa này thì Linter đều sẽ chặn đứng 100%.
   - **Cột 2 (ƯU TIÊN):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế.
   - **Cột 3 (LÝ DO CẤM - nếu có):** Toàn bộ phân tích lý do, ngữ cảnh sử dụng hoặc chữ Hán nguyên tác phải đưa vào cột này.
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không chèn các đoạn văn bản dài, không tự ý tạo thêm các mục phân tích tình huống lê thê làm phình to file và loãng sự chú ý của AI khi tra cứu.
+- 🛡️ **Chốt chặn kiểm thử cơ học bắt buộc (Post-Update Linter Verification):**
+  Ngay sau khi ghi file `anti-ai-guide.md`, AI bắt buộc chạy lệnh:
+  `python -B .agents/skills/novel-translator/scripts/linter.py --text "cụm từ cấm vừa thêm"`
+  để xác nhận regex của linter đã nạp thành công và báo lỗi đúng từ cấm đó.
 
 ### 2. Cập nhật vào `.agents/references/human-samples.md` (Chính Sách Thư Viện Tinh Hoa)
 
@@ -53,6 +60,8 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
        * *Trường hợp nhóm đó chưa đủ 3-4 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
        * *Trường hợp nhóm đó đã đủ 3-4 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình, cảm xúc hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ yếu nhất/ít điển hình nhất** trong nhóm đó (hoặc tích hợp thêm điểm sáng mới vào phần phân tích của mẫu hiện có), **tuyệt đối không nối thêm làm phình to file**.
        * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới (ví dụ: Đàm phán ngoại giao, Nghi thức ma pháp cổ):* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
+     - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
+       Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)` (ví dụ: `Mục 1 (Khẩu Ngữ Đời Thường, Tránh Kịch Tính Hóa)`). Không thay đổi cấu trúc các cột bảng markdown để script trích xuất hoạt động trơn tru.
   2. **Bước B — Chuẩn hóa định dạng mẫu:**
      ```markdown
      ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
@@ -68,6 +77,10 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
      - **Điểm sáng người dịch cần học tập:**
        - [Phân tích ngắn gọn 2-3 gạch đầu dòng về nghệ thuật chọn từ và ngắt câu]
      ```
+- 🛡️ **Chốt chặn kiểm thử script bắt buộc (Post-Update Sample Extractor Verification):**
+  Ngay sau khi cập nhật `human-samples.md`, AI bắt buộc chạy lệnh:
+  `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`
+  để xác nhận script phân tích cú pháp thành công 100%, không bị lỗi định dạng.
 
 ### 3. Cập nhật vào hệ thống từ điển (Nếu có phát sinh)
 - Nếu bản sửa làm rõ cặp xưng hô tương tác mới ➔ Bổ sung vào:

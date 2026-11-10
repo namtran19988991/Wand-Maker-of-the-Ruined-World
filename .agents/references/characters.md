@@ -53,3 +53,4 @@
 | 兎イツワラ (Usagi Itsuwara) | Usagi Itsuwara | Nữ phù thủy duy nhất và là người duy nhất không cùng huyết thống trong Hiệp hội Thợ săn Tohoku; tai thỏ, tóc hồng, tính tình hoạt bát, đáng yêu; sở hữu ma pháp cường hóa và ban phước; vị hôn thê của Okyaku. |
 | 氈鹿アオケラ (Kamoshika Aokera) | Kamoshika Aokera / Aokera | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, sở hữu ma pháp bão tố/lốc xoáy khổng lồ thổi bạt độc khí của Daidarabotchi. |
 | 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenshi. |
+| 花の魔女の子株 (Hana no Majo no Kokabu) | Mầm non của Hoa Phù Thủy | "Đứa con" mầm non của Hoa Phù Thủy; mang hình hài bé gái với nửa thân trên là người, nửa thân dưới là lá và cánh hoa; tóc xanh dài cài hoa đỏ; đi lạc đến Okutama tìm Kenshi. |

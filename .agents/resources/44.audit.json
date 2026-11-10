@@ -1,0 +1,119 @@
+{
+  "agent": "novel-editor",
+  "chapter": 44,
+  "summary": "Bản dịch chương 44 bám sát tình tiết và phân đoạn nguyên tác tốt. Tuy nhiên, vẫn còn một số điểm mắc lỗi bồi từ đao to búa lớn (Zero-Padding), cấu trúc Translationese lê thê, từ cấm trong cẩm nang (như 'vỏn vẹn', 'mất trọn'), dùng từ kiếm hiệp không phù hợp và đặc biệt là dịch sai sắc thái cấu trúc ngữ pháp 'ヤクザはヤクザでも' làm hiểu lầm nhân vật chính cũng là Yakuza.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 21,
+      "current_text": "Đúng hơn là viễn cảnh tồi tệ nhất tôi từng tưởng tượng rằng trở về thấy cả căn nhà đã cháy rụi không biến thành sự thật thì đã may mắn lắm rồi.",
+      "proposed_text": "Đúng hơn là tưởng tượng tồi tệ nhất về nhà thấy căn nhà cháy rụi đã không thành hiện thực, thế là may lắm rồi.",
+      "reason": "Bản dịch diễn đạt quá dài dòng (32 từ), mắc cấu trúc Translationese rườm rà ('viễn cảnh tồi tệ nhất tôi từng tưởng tượng rằng... không biến thành sự thật thì đã...'). Sửa lại gãy gọn theo đúng dung lượng gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 29,
+      "current_text": "Trong lúc tôi thong thả dọn dẹp nhà cửa, phân loại hạt giống lúa và ươm mạ, mọi chuyện bên ngoài vẫn tiếp tục xoay vần.",
+      "proposed_text": "Trong lúc tôi nhẩn nha dọn dẹp nhà cửa, chọn thóc giống và ươm mạ, ngoài kia bao nhiêu chuyện vẫn cứ thế diễn ra.",
+      "reason": "'ダラダラ' mang sắc thái nhẩn nha, uể oải đặc trưng của Kenshi chứ không phải 'thong thả' tao nhã; 'mọi chuyện bên ngoài vẫn tiếp tục xoay vần' là cách diễn đạt cổ trang, đao to búa lớn cho câu gốc mộc mạc '色々と物事は進んでいく'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; human-samples.md: Nhóm 2"
+    },
+    {
+      "id": 3,
+      "line_approx": 37,
+      "current_text": "Đúng như tên gọi, Hiệp hội Thợ săn Tohoku rất phát triển về săn bắn, số người nắm vững kỹ thuật mổ xẻ cũng đông, nên không chỉ dừng lại ở việc tiêu diệt ma vật, khả năng lột lấy nguyên liệu và tận dụng của họ cũng vượt trội hơn hẳn so với Tokyo.",
+      "proposed_text": "Đúng như tên gọi, Hiệp hội Thợ săn Tohoku rất phát triển về săn bắn, nhiều người nắm vững kỹ thuật giải phẫu xẻ thịt, nên không chỉ dừng lại ở việc tiêu diệt ma vật, khâu thu hoạch và tận dụng nguyên liệu của họ cũng vượt xa Tokyo.",
+      "reason": "Cụm từ 'khả năng lột lấy nguyên liệu' dịch thô cứng, lủng củng; sửa lại dùng từ ngữ chuyên môn săn bắt tự nhiên ('thu hoạch và tận dụng nguyên liệu', 'vượt xa Tokyo' thay vì 'vượt trội hơn hẳn so với Tokyo').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 53,
+      "current_text": "Hiệp ước Hồ Biwa đã xảy ra chính biến bắt nguồn từ đại dịch nấm, dẫn đến lục đục nội bộ triền miên.\n\nThế nhưng vào khoảng đầu năm mới, Băng Arataki có căn cứ tại Kyushu đã mở cuộc tập kích chớp nhoáng, đánh chiếm và khống chế Hiệp ước Hồ Biwa.",
+      "proposed_text": "Hiệp ước Hồ Biwa xảy ra chính biến bắt nguồn từ đại dịch nấm, dẫn đến nội bộ lục đục.\n\nThế nhưng vào khoảng đầu năm mới, Băng Arataki có căn cứ tại Kyushu đã tập kích chớp nhoáng và khống chế Hiệp ước Hồ Biwa.",
+      "reason": "Bản dịch tự bồi thêm phó từ 'triền miên' không có trong gốc ('内部でごたついていた') và bôi vẽ chuỗi 3 động từ 'mở cuộc tập kích chớp nhoáng, đánh chiếm và khống chế' cho câu gốc chỉ có 2 động từ ('襲撃、制圧').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Zero-Padding)"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "Có lẽ nhờ bản tính chuộng hòa bình, né tránh xung đột của người Nhật, nên dù xảy ra đủ thứ chuyện thì Hội Đồng Phù Thủy Tokyo vẫn gắn kết lỏng lẻo với nhau, duy trì được pháp luật và trật tự.",
+      "proposed_text": "Có lẽ nhờ tính cách hay né tránh xung đột của người Nhật, nên dù xảy ra đủ thứ chuyện thì Hội Đồng Phù Thủy Tokyo vẫn gắn kết lỏng lẻo với nhau, duy trì được pháp luật và trật tự.",
+      "reason": "Bản gốc chỉ có '衝突を避けがちな国民性' (tính cách hay né tránh xung đột), bản dịch tự ý phóng tác thêm 'chuộng hòa bình' (Zero-Padding) làm dài dòng câu văn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 75,
+      "current_text": "Miệng thì bảo là tập kích đánh chiếm, nhưng biết đâu thực tế lại là thấy tranh chấp nội bộ của Hiệp ước Hồ Biwa chướng mắt quá nên mới đành can thiệp, giải cứu những người dân đang khốn đốn vì nội chiến! Có khi câu chuyện lại là thế. Cùng là Yakuza, mong sao họ chí ít cũng là kiểu Yakuza nghĩa hiệp.",
+      "proposed_text": "Bảo là tập kích khống chế thế thôi chứ biết đâu thực tế lại là thấy lục đục nội bộ của Hiệp ước Hồ Biwa chướng mắt quá nên mới đành can thiệp, cứu giúp những người dân đang khốn đốn vì nội chiến! Có khi câu chuyện lại là thế. Dù là Yakuza thì chí ít cũng hãy là Yakuza nghĩa hiệp đi chứ.",
+      "reason": "Dịch 'Cùng là Yakuza' làm sai lệch nghiêm trọng ngữ nghĩa của cấu trúc 'ヤクザはヤクザでも' (khiến người đọc hiểu lầm Kenshi cũng là Yakuza). Sửa lại chính xác thành 'Dù là Yakuza thì chí ít cũng hãy là...'.",
+      "reference": "Trụ cột 1: Cấm Translationese làm sai lệch ngữ nghĩa"
+    },
+    {
+      "id": 7,
+      "line_approx": 101,
+      "current_text": "Nghĩ lại mới thấy nền giáo dục Nhật Bản trước thảm họa Gremlin đủ đầy đến mức nào. Hồi đó chỉ toàn nảy sinh những vấn đề thời bình như phụ huynh gây rối hay kẻ đáng ngờ lẻn vào trường. Còn bây giờ thì có quái vật thực sự, ở những khu vực trị an kém thì chẳng cần đến phụ huynh quái chiêu, quái vật ăn thịt người xuất hiện ngay giữa sân trường cũng có.",
+      "proposed_text": "Nghĩ lại mới thấy nền giáo dục Nhật Bản trước thảm họa Gremlin sung sướng đến mức nào. Hồi đó chỉ toàn nảy sinh những vấn đề thời bình như phụ huynh quái vật hay kẻ đáng ngờ lẻn vào trường. Còn bây giờ thì có quái vật thứ thiệt luôn, ở những khu vực trị an kém thì chẳng cần đến phụ huynh quái vật, quái vật ăn thịt người xuất hiện ngay giữa sân trường cũng có.",
+      "reason": "Tác giả chơi chữ đối chiếu giữa 'モンスターペアレント' (phụ huynh quái vật) với 'ガチモンスター' (quái vật thứ thiệt). Bản dịch lúc thì dịch 'phụ huynh gây rối', lúc lại dịch 'phụ huynh quái chiêu' làm mất hoàn toàn nét hóm hỉnh chơi chữ của nguyên tác.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác; human-samples.md: Nhóm 2"
+    },
+    {
+      "id": 8,
+      "line_approx": 105,
+      "current_text": "Chỉ đứng ngoài nghe như chuyện thiên hạ thôi đã thấy khổ sở rồi, những người trong cuộc hẳn là đang rối như tơ vò. Cầu cho tai qua nạn khỏi...",
+      "proposed_text": "Chỉ nghe như chuyện của người ta thôi đã thấy mệt rồi, những người trong cuộc hẳn là đang cuống cuồng hết cả lên. Mô Phật~",
+      "reason": "'南無～' là câu cảm thán tưng tửng cửa miệng của Kenshi (Mô Phật~), bản dịch tô vẽ thành lời cầu nguyện nghiêm túc 'Cầu cho tai qua nạn khỏi...' làm sến hóa và sai lệch hoàn toàn ngữ khí nhân vật.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; anti-ai-guide.md: Điểm mù 1"
+    },
+    {
+      "id": 9,
+      "line_approx": 119,
+      "current_text": "Bản thân ma vật cấp Giáp vốn dĩ đã vô cùng hùng mạnh. Chỉ có Phù Thủy hoặc pháp sư mới có thể tiêu diệt được chúng.",
+      "proposed_text": "Ma vật cấp Giáp bình thường vốn đã rất mạnh rồi. Chỉ có Phù Thủy hoặc pháp sư mới có thể tiêu diệt được chúng.",
+      "reason": "Bản gốc chỉ ngắn gọn '甲類魔物はただでさえ強力だ', bản dịch nhồi nhét cả 3 cụm từ đao to búa lớn ('Bản thân', 'vốn dĩ', 'vô cùng hùng mạnh') gây lê thê và sáo rỗng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Zero-Padding)"
+    },
+    {
+      "id": 10,
+      "line_approx": 123,
+      "current_text": "Hiện tại, số ma vật cấp Giáp sở hữu Gremlin đen chỉ chiếm khoảng một phần năm tổng số, và thời gian duy trì gia tốc của chúng cũng chỉ vỏn vẹn vài giây.",
+      "proposed_text": "Hiện tại, số ma vật cấp Giáp mang Gremlin đen chỉ chiếm khoảng một phần năm tổng số, và thời gian duy trì gia tốc của chúng cũng chỉ tầm vài giây.",
+      "reason": "Vi phạm từ cấm 'vỏn vẹn' trong anti-ai-guide.md (Bảng 1); câu gốc chỉ là '数秒程度' (khoảng vài giây / tầm vài giây), không hề có từ cảm xúc phóng đại.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 11,
+      "line_approx": 139,
+      "current_text": "Việc đẳng cấp của ma vật tăng lên chỉ tổ gây thêm tai họa chứ chẳng mang lại chút lợi lộc nào.",
+      "proposed_text": "Việc cấp độ của ma vật tăng lên chỉ có trăm hại mà không một lợi.",
+      "reason": "Dịch 'レベル' thành 'đẳng cấp' mang màu sắc kiếm hiệp cổ trang không phù hợp; thành ngữ '百害あって一利なし' nên dịch gãy gọn, chuẩn xác thành 'trăm hại mà không một lợi'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 12,
+      "line_approx": 147,
+      "current_text": "Tôi phải lấy lại phong độ cho cơ thể đã trở nên trì trệ trước khi bước vào vụ cấy. Tsubaki với cái thói ngạo nghễ nhất đàn thì mải đuổi theo cào cào rồi dùng chân trước tóm lấy...",
+      "proposed_text": "Tôi phải vận động cho cơ thể bớt ì ạch trước khi bước vào vụ cấy. Tsubaki có tính làm tướng nhất đàn thì mải đuổi theo cào cào rồi dùng chân trước tóm lấy...",
+      "reason": "'Lấy lại phong độ cho cơ thể đã trở nên trì trệ' quá đao to búa lớn cho '鈍った体を戻しておかないといけない'; từ 'ngạo nghễ' mang phong vị kiếm hiệp Trung Quốc, không đúng với khẩu ngữ đời thường hóm hỉnh '態度がデカい' (tính làm tướng, vênh váo) dành cho con kỳ giông cưng.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; anti-ai-guide.md"
+    },
+    {
+      "id": 13,
+      "line_approx": 195,
+      "current_text": "Tôi phải mất trọn vài phút để gom góp hết can đảm gặp người lạ, phòng hờ nên cầm Mokutan và Sekitan trên hai tay thay cho súng phun lửa, rồi tiến về phía phát ra tiếng gọi.",
+      "proposed_text": "Tôi phải mất hẳn vài phút để lấy hết can đảm gặp người lạ, phòng hờ nên cầm Mokutan và Sekitan trên hai tay thay cho súng phun lửa, rồi tiến về phía phát ra tiếng gọi.",
+      "reason": "Vi phạm cấu trúc sến sẩm 'mất trọn' trong anti-ai-guide.md (Bảng 1). Câu gốc 'たっぷり数分かけて' dịch mộc mạc là 'mất hẳn vài phút'.",
+      "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy"
+    },
+    {
+      "id": 14,
+      "line_approx": 215,
+      "current_text": "Gương mặt bất an của cô bé bỗng chốc biến mất, nét mặt rạng rỡ hẳn lên rồi vui vẻ chạy ùa về phía tôi.",
+      "proposed_text": "Khuôn mặt bất an của cô bé bỗng chốc rạng rỡ hẳn lên, vui vẻ chạy ùa về phía tôi.",
+      "reason": "Bản dịch bị lặp từ vụng về ('Gương mặt... biến mất, nét mặt rạng rỡ...'). Tinh gọn lại theo một nhịp câu thanh thoát, khớp đúng nhịp gốc ('不安そうな表情から一変、パッと顔を輝かせ').",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Ngắt nhịp tự nhiên"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ flowchart TD
 > [!IMPORTANT]
 > **Ranh giới tài liệu & Tối ưu hóa Context (Strict Document Boundary):**
 > 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`) và số dòng tương ứng. **Tuyệt đối KHÔNG đọc thêm file `_jp.txt` hay `.md` riêng lẻ** để tránh làm phình to context window và lãng phí token.
-> 2. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...). Cấu trúc JSON đã được chuẩn hóa tuyệt đối tại `scripts/report-schema.json`.
+> 2. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...). Cấu trúc JSON đã được chuẩn hóa tuyệt đối tại `scripts/report-schema.json`. Ngoại lệ duy nhất: Được phép dùng lệnh `run_command` chạy script `sample_extractor.py` để trích xuất bài mẫu bối cảnh.
 > 3. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
 
 1. Main Agent đã phân đoạn song ngữ và tạo file: `.agents/resources/<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén, không bỏ sót).
@@ -37,7 +37,7 @@ flowchart TD
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc
 1. **Kích hoạt Giao thức Suy nghĩ sâu trong `<thought>` (Deep Reflection Protocol):**
-   - **Phân luồng Bối cảnh động:** Tra cứu **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại đầu file `human-samples.md` để đối chiếu từng Scene Block với nhóm kỹ thuật và các bài mẫu tương ứng (Thoại đời thường, Độc thoại hóm hỉnh, Chế tác kỹ thuật, Hành động kịch tính...).
+   - **Phân luồng Bối cảnh động & Trích xuất bài mẫu qua Script:** Dùng công cụ `run_command` chạy script `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm có trong chương]` (hoặc `--list`) để nạp trực tiếp 100% nội dung các bài mẫu và điểm sáng người dịch vào context thay vì đọc thủ công `human-samples.md`. Đối chiếu từng Scene Block với nhóm kỹ thuật tương ứng (Thoại đời thường, Độc thoại hóm hỉnh, Chế tác kỹ thuật, Hành động kịch tính...).
    - **Phẫu thuật song ngữ 3 câu hỏi (Contrast Drill):**
      * Câu gốc JP thực sự có bao nhiêu ý và sắc thái gì?
      * Bản dịch hiện tại có bị dài dòng, giải nghĩa ngầm, bồi thêm thán từ/phó từ mức độ không có trong gốc, hay làm lệch tính cách nhân vật (gán ghép sự tăng động, nhí nhảnh, chêm tiếng lóng bừa bãi khi bản gốc không có) không?
@@ -56,7 +56,12 @@ flowchart TD
    - `reason`: Nêu rõ khuyết điểm hoặc lý do cần sửa đổi (diễn đạt dài dòng, tô vẽ biến tấu quá đà, dùng từ cấm).
    - `reference`: Điền chỉ mục Trụ cột tương ứng theo hướng dẫn tại `references/style-audit-rubric.md`.
 3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/34.audit.json`) tại thư mục tài nguyên dự án.
-4. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
+4. **Kiểm Định Cơ Học Bằng Linter:** Dùng công cụ `run_command` chạy script kiểm định:
+   ```bash
+   python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
+   ```
+   Nếu phát hiện lỗi vi phạm từ cấm trong các câu `proposed_text`, Subagent bắt buộc dùng `write_file` sửa lại cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
+5. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.
    - **CHỈ GỬI** một khối JSON tín hiệu trạng thái ngắn gọn:
      ```json

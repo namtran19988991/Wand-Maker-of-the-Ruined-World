@@ -31,7 +31,10 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
    - **Quy tắc bất biến (Default 1:1 Fidelity):** Luôn lấy việc bảo toàn chuẩn ngữ nghĩa và nhịp điệu câu của bản gốc làm ưu tiên số 1; chỉ biến tấu khi câu dịch sát nghĩa gây đơ cứng/translationese trong tiếng Việt; tuyệt đối không dùng `human-samples.md` để tô vẽ, phóng tác làm xa rời nguyên tác.
    - **Thực thi Giai đoạn 1 & 2 của Giao thức Suy nghĩ sâu trong `<thought>`:**
-     * **Quét động Bảng Điều Hướng & Neo giữ đa phân cảnh:** Đọc Bảng Điều Hướng ở đầu file `human-samples.md`, nhận diện tất cả các phân cảnh trong chương thuộc những nhóm bối cảnh nào; trích xuất nguyên lý gọt câu và mẫu mỏ neo tương ứng cho **từng nhóm bối cảnh có mặt trong chương**.
+     * **Quét động Bảng Điều Hướng & Trích xuất bài mẫu qua Script:** 
+       1. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list` để nhận diện các nhóm bối cảnh trong chương.
+       2. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm có trong chương]` để trích xuất trực tiếp 100% nội dung các Mục mẫu tương ứng vào context.
+       3. Đưa các cặp câu mẫu chuẩn (JP vs VI) và nguyên lý gọt câu vào `<thought>` để neo giữ kỹ thuật xử lý (chỉ áp dụng khi câu gốc dịch sát bị đơ cứng/dịch máy; nếu câu gốc dịch mộc mạc đã tự nhiên thì bắt buộc giữ nguyên 1:1, cấm biến tấu).
      * **Lập ma trận bẫy dịch máy & Chốt chặn từ cấm:** Rà soát cụ thể các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy thành Translationese (Bảng 1 `anti-ai-guide.md`), nguy cơ kiếm hiệp/cổ trang (Bảng 2) và 4 điểm mù AI (Mục 5); khóa trước phương án dịch mộc mạc đời thường.
 
 ---
@@ -90,20 +93,20 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      Bạn là Senior Light Novel Editor (Bilingual Fidelity & Style Auditor).
      Hãy sử dụng kỹ năng `novel-style-audit` để thực hiện kiểm toán đối chiếu song ngữ độc lập cho Chương [số].
 
-      Đường dẫn các file:
+      Đường dẫn các file & công cụ:
       - File aligned Scene Blocks (Nguồn dữ liệu song ngữ duy nhất): .agents/resources/[số].aligned.json
       - Cẩm nang kiểm tra từ cấm & văn phong AI: .agents/references/anti-ai-guide.md
-      - Mẫu câu gãy gọn của người dịch: .agents/references/human-samples.md
+      - Script trích xuất bài mẫu người dịch (run_command): python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm]
 
       Yêu cầu:
       1. Đọc DUY NHẤT file .agents/resources/[số].aligned.json để đối chiếu song ngữ từng cặp đoạn jp_text và vi_text (file này đã tích hợp đầy đủ 100% nguyên tác và bản dịch kèm số dòng tương ứng).
       2. Kích hoạt tư duy phản biện sâu trong <thought> theo Giao thức 3 bước:
-         - Phân luồng bối cảnh động (tra cứu Bảng Điều Hướng Phân Nhóm Bối Cảnh tại đầu file human-samples.md để áp dụng đúng kỹ thuật gọt câu theo từng loại phân cảnh).
+         - Phân luồng bối cảnh động: Chạy script sample_extractor.py để nạp trực tiếp bài mẫu người dịch theo nhóm bối cảnh có trong chương thay vì đọc thủ công file human-samples.md.
          - Phẫu thuật song ngữ 3 câu hỏi (so sánh dung lượng ý gốc vs bản dịch hiện tại vs cách diễn đạt thuần Việt tự nhiên).
          - Tự kiểm duyệt câu đề xuất: Bắt buộc sạch 100% từ cấm trong anti-ai-guide.md (Bảng 1, Bảng 2, Mục 5) và không tô vẽ thêm.
       3. Bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà so với bản gốc hoặc vi phạm từ cấm trong anti-ai-guide.md.
       4. Đề xuất phương án sửa đổi tinh gọn, sát gốc nhất cho từng lỗi phát hiện.
-      5. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` (bắt buộc dùng đúng các trường: id, line_approx, current_text, proposed_text, reason, reference).
+      5. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` và chạy script `python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/[số].audit.json` để kiểm định bảo đảm đạt 0 lỗi từ cấm.
       6. Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` cho tôi. Tuyệt đối không in toàn bộ danh sách proposals dài dòng vào tin nhắn.
      ```
      > [!IMPORTANT]

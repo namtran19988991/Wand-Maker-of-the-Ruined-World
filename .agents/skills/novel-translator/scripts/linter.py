@@ -3,18 +3,29 @@
 """
 Negative Linter Pass - Novel Translator Guardrail
 Tự động trích xuất 100% từ cấm & giải pháp thay thế từ anti-ai-guide.md.
-Kiểm tra tự động, báo cáo số dòng vi phạm kèm gợi ý sửa đổi trực tiếp.
+Hỗ trợ kiểm tra:
+1. File chương dịch Markdown: python linter.py <file.md>
+2. File đề xuất của Biên tập viên (Audit JSON): python linter.py --audit <file.audit.json>
+3. Câu văn trực tiếp: python linter.py --text "câu văn cần kiểm tra"
 """
 
 import sys
 import os
-
-# Ngan chan tao bytecode cache (.pyc va __pycache__)
-sys.dont_write_bytecode = True
-os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
-import os
+import json
 import re
 from pathlib import Path
+
+# Ngăn chặn tạo bytecode cache (.pyc và __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+
+# Đảm bảo in UTF-8 trên Windows console
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 
 # Ký tự dấu câu cấm tuyệt đối theo rule 01 & style-guide
 BANNED_PUNCTUATION = [
@@ -47,7 +58,6 @@ SPECIAL_PATTERNS = [
 def clean_phrase(text: str) -> str:
     """Làm sạch cụm từ trích xuất từ bảng markdown, tự động loại bỏ chú thích ngoặc đơn."""
     text = text.strip()
-    # Loại bỏ chú thích trong ngoặc đơn như (cho 結婚の約束), (nảy ra ý tưởng)...
     text = re.sub(r'\(.*?\)', '', text)
     text = text.strip('"\'*`.,…: ')
     text = re.sub(r'^\.{2,}', '', text)
@@ -58,7 +68,6 @@ def clean_phrase(text: str) -> str:
 def load_rules_from_guide(guide_path: Path):
     """
     Trích xuất toàn bộ từ cấm và gợi ý thay thế trực tiếp từ Mục 1 và Mục 2 của anti-ai-guide.md.
-    Mỗi khi người dùng hoặc translation-learner cập nhật guide, script sẽ tự nhận diện ngay.
     """
     rules = {}
     if not guide_path.exists():
@@ -80,7 +89,6 @@ def load_rules_from_guide(guide_path: Path):
             if not ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section):
                 continue
 
-            # Bỏ qua các dòng không phải hàng của bảng markdown hoặc là header
             if not line_str.startswith('|') or line_str.startswith('|---') or 'CẤM DÙNG' in line_str:
                 continue
 
@@ -89,11 +97,9 @@ def load_rules_from_guide(guide_path: Path):
                 col_banned = cols[0]
                 col_suggest = cols[1]
 
-                # Làm sạch gợi ý sửa (cột 2)
                 clean_sugg = re.sub(r'^[A-Za-zÀ-ỹ\s,./-]+:\s*', '', col_suggest)
                 clean_sugg = clean_sugg.strip('*').strip()
 
-                # Trích xuất các từ trong dấu *...* ở cột 1
                 matches = re.findall(r'\*([^*]+)\*', col_banned)
                 if not matches:
                     candidate = clean_phrase(col_banned)
@@ -101,19 +107,16 @@ def load_rules_from_guide(guide_path: Path):
                         matches = [candidate]
 
                 for m in matches:
-                    # Tách cả dấu phẩy lẫn dấu gạch chéo /
                     parts = re.split(r'[,/]', m)
                     for p in parts:
                         clean_p = clean_phrase(p)
                         p_lower = clean_p.lower()
-                        # Lọc các placeholder không phải từ cấm thực sự
                         if not p_lower or len(p_lower) < 2:
                             continue
                         if any(token in p_lower for token in ["a,", "b", "a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
                             continue
-                        # Bỏ qua nếu là từ ngắn trùng với từ thông dụng trừ khi có quy định
                         if p_lower in ["lũ", "toan"]:
-                            continue  # đã xử lý bằng SPECIAL_PATTERNS
+                            continue
 
                         rules[p_lower] = clean_sugg
     except Exception as e:
@@ -122,7 +125,54 @@ def load_rules_from_guide(guide_path: Path):
     return rules
 
 
+def check_text_violations(text: str, guide_rules: dict):
+    """
+    Hàm lõi kiểm tra một đoạn văn bản xem có vi phạm dấu câu, regex đặc thù hay từ cấm không.
+    Trả về danh sách tuple: (reason, suggestion)
+    """
+    violations = []
+    text_clean = text.strip()
+    if not text_clean:
+        return violations
+
+    # a) Kiểm tra ký tự / dấu câu cấm
+    for char, reason, fix in BANNED_PUNCTUATION:
+        if char in text_clean:
+            violations.append((f"Ký tự cấm '{char}' ({reason})", fix))
+
+    # b) Kiểm tra các pattern regex đặc thù (toan làm, lũ người...)
+    for pattern, label, fix in SPECIAL_PATTERNS:
+        match = re.search(pattern, text_clean, re.IGNORECASE)
+        if match:
+            violations.append((f"Cấu trúc cấm: '{match.group(0)}' ({label})", fix))
+
+    # c) Kiểm tra từ cấm lấy động trực tiếp từ anti-ai-guide.md
+    text_lower = text_clean.lower()
+    for banned_word, suggest_fix in guide_rules.items():
+        if "..." in banned_word or "…" in banned_word:
+            escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
+            word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
+        else:
+            word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
+
+        if re.search(word_pattern, text_lower):
+            violations.append((
+                f"Từ cấm trong anti-ai-guide.md: '{banned_word}'",
+                f"Thay bằng: {suggest_fix}"
+            ))
+
+    # d) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
+    if text_clean.startswith("- \"") or text_clean.startswith("— \""):
+        violations.append((
+            "Thoại trực tiếp có gạch đầu dòng thừa thãi",
+            "Bỏ dấu gạch đầu dòng, chỉ giữ ngoặc kép `\"...\"`"
+        ))
+
+    return violations
+
+
 def lint_file(file_path: Path, workspace_root: Path):
+    """Kiểm định toàn bộ một file chương dịch .md."""
     if not file_path.exists():
         print(f"[ERROR] File không tồn tại: {file_path}")
         return False
@@ -149,45 +199,9 @@ def lint_file(file_path: Path, workspace_root: Path):
         if not line_clean:
             continue
 
-        # a) Kiểm tra ký tự / dấu câu cấm
-        for char, reason, fix in BANNED_PUNCTUATION:
-            if char in line:
-                errors.append((idx, line_clean, f"Ký tự cấm '{char}' ({reason})", fix))
-
-        # b) Kiểm tra các pattern regex đặc thù (toan làm, lũ người...)
-        for pattern, label, fix in SPECIAL_PATTERNS:
-            match = re.search(pattern, line_clean, re.IGNORECASE)
-            if match:
-                errors.append((
-                    idx, line_clean,
-                    f"Cấu trúc cấm: '{match.group(0)}' ({label})",
-                    fix
-                ))
-
-        # c) Kiểm tra từ cấm lấy động trực tiếp từ anti-ai-guide.md
-        line_lower = line.lower()
-        for banned_word, suggest_fix in guide_rules.items():
-            # Xử lý linh hoạt cụm từ cấm có chứa dấu ba chấm (ví dụ: "thoăn thoắt... ra cái rụp")
-            if "..." in banned_word or "…" in banned_word:
-                escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
-                word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
-            else:
-                word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
-
-            if re.search(word_pattern, line_lower):
-                errors.append((
-                    idx, line_clean,
-                    f"Từ cấm trong anti-ai-guide.md: '{banned_word}'",
-                    f"Thay bằng: {suggest_fix}"
-                ))
-
-        # d) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
-        if line_clean.startswith("- \"") or line_clean.startswith("— \""):
-            errors.append((
-                idx, line_clean,
-                "Thoại trực tiếp có gạch đầu dòng thừa thãi",
-                "Bỏ dấu gạch đầu dòng, chỉ giữ ngoặc kép `\"...\"`"
-            ))
+        line_violations = check_text_violations(line_clean, guide_rules)
+        for reason, fix in line_violations:
+            errors.append((idx, line_clean, reason, fix))
 
     # In kết quả kiểm định
     print("=" * 80)
@@ -210,19 +224,122 @@ def lint_file(file_path: Path, workspace_root: Path):
         return False
 
 
-if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Sử dụng: python linter.py <đường_dẫn_file_chuong.md>")
-        sys.exit(1)
+def lint_audit_file(audit_path: Path, workspace_root: Path):
+    """
+    Kiểm định tự động tất cả các câu proposed_text trong file audit JSON của Biên tập viên.
+    Bảo đảm các đề xuất của Subagent novel-editor sạch 100% từ cấm trước khi gửi.
+    """
+    if not audit_path.exists():
+        print(f"[ERROR] File audit không tồn tại: {audit_path}")
+        return False
 
-    target_file = Path(sys.argv[1]).resolve()
-    # Tìm workspace root chứa thư mục .agents
+    guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
+    guide_rules = load_rules_from_guide(guide_path)
+
+    try:
+        data = json.loads(audit_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"[ERROR] Không thể đọc JSON từ {audit_path}: {e}")
+        return False
+
+    proposals = data.get("proposals", [])
+    errors = []
+
+    for prop in proposals:
+        prop_id = prop.get("id", "?")
+        line_approx = prop.get("line_approx", 0)
+        proposed_text = prop.get("proposed_text", "")
+        if not proposed_text:
+            continue
+
+        # Có thể proposed_text chứa nhiều dòng, duyệt từng dòng
+        for sub_line in proposed_text.splitlines():
+            line_violations = check_text_violations(sub_line, guide_rules)
+            for reason, fix in line_violations:
+                errors.append((prop_id, line_approx, sub_line, reason, fix))
+
+    print("=" * 80)
+    print(f"BÁO CÁO KIỂM ĐỊNH AUDIT LINTER TỰ ĐỘNG: {audit_path.name}")
+    print(f"Tổng số đề xuất kiểm tra: {len(proposals)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc)")
+    print("=" * 80)
+
+    if not errors:
+        print(f"✅ [SUCCESS] 0 lỗi! Toàn bộ đề xuất trong {audit_path.name} hoàn toàn sạch 100% từ cấm!")
+        print("=" * 80)
+        return True
+    else:
+        print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm trong các đề xuất của BTV:\n")
+        for p_id, line_no, text, reason, suggestion in errors:
+            snippet = text if len(text) <= 65 else text[:62] + "..."
+            print(f"  • Proposal #{p_id} (Dòng ~{line_no}): {reason}")
+            print(f"    Đề xuất     : \"{snippet}\"")
+            print(f"    💡 Gợi ý sửa : {suggestion}\n")
+        print("=" * 80)
+        return False
+
+
+def lint_text_string(text: str, workspace_root: Path):
+    """Kiểm tra nhanh một chuỗi văn bản đơn lẻ."""
+    guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
+    guide_rules = load_rules_from_guide(guide_path)
+
+    violations = check_text_violations(text, guide_rules)
+    print("=" * 80)
+    print(f"KIỂM TRA VĂN BẢN TRỰC TIẾP")
+    print(f"Đoạn kiểm tra: \"{text}\"")
+    print("=" * 80)
+    if not violations:
+        print("✅ [CLEAN] Đoạn văn bản hoàn toàn sạch từ cấm!")
+        return True
+    else:
+        print(f"❌ Phát hiện {len(violations)} vi phạm:")
+        for reason, fix in violations:
+            print(f"  • {reason} ➔ Gợi ý: {fix}")
+        return False
+
+
+def find_workspace_root() -> Path:
     current = Path.cwd()
     workspace = current
     while workspace.parent != workspace:
         if (workspace / ".agents").exists():
-            break
+            return workspace
         workspace = workspace.parent
+    return current
 
-    success = lint_file(target_file, workspace)
-    sys.exit(0 if success else 1)
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("Sử dụng:")
+        print("  1. Kiểm định file chương:  python linter.py <file.md>")
+        print("  2. Kiểm định file audit:    python linter.py --audit <file.audit.json>")
+        print("  3. Kiểm định chuỗi câu:     python linter.py --text \"câu văn cần test\"")
+        sys.exit(1)
+
+    workspace = find_workspace_root()
+
+    arg1 = sys.argv[1].lower()
+    if arg1 in ("--audit", "-a"):
+        if len(sys.argv) < 3:
+            print("❌ Lỗi: Thiếu đường dẫn file audit. Cú pháp: python linter.py --audit <file.audit.json>")
+            sys.exit(1)
+        audit_file = Path(sys.argv[2]).resolve()
+        success = lint_audit_file(audit_file, workspace)
+        sys.exit(0 if success else 1)
+
+    elif arg1 in ("--text", "-t"):
+        if len(sys.argv) < 3:
+            print("❌ Lỗi: Thiếu văn bản cần kiểm tra. Cú pháp: python linter.py --text \"...\"")
+            sys.exit(1)
+        test_text = " ".join(sys.argv[2:])
+        success = lint_text_string(test_text, workspace)
+        sys.exit(0 if success else 1)
+
+    else:
+        target_file = Path(sys.argv[1]).resolve()
+        # Tự động nhận diện nếu người dùng truyền file .json thay vì .md
+        if target_file.suffix.lower() == ".json":
+            success = lint_audit_file(target_file, workspace)
+        else:
+            success = lint_file(target_file, workspace)
+        sys.exit(0 if success else 1)

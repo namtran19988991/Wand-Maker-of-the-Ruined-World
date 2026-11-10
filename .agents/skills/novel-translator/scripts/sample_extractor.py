@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+sample_extractor.py
+Công cụ trích xuất ví dụ mẫu văn phong và nguyên lý gọt câu từ human-samples.md.
+Hỗ trợ:
+- Xem danh mục Bảng Điều Hướng Phân Nhóm Bối Cảnh (--list / -l)
+- Trích xuất chi tiết các bài mẫu theo Nhóm Bối Cảnh (ví dụ: sample_extractor.py 1 2)
+- Trích xuất chi tiết theo số hiệu Mục (ví dụ: sample_extractor.py -s 4 5)
+"""
+
+import sys
+import re
+from pathlib import Path
+
+# Đảm bảo in UTF-8 trên Windows console
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
+HUMAN_SAMPLES_PATH = PROJECT_ROOT / ".agents" / "references" / "human-samples.md"
+
+
+def load_human_samples():
+    if not HUMAN_SAMPLES_PATH.exists():
+        print(f"❌ Không tìm thấy file: {HUMAN_SAMPLES_PATH}", file=sys.stderr)
+        sys.exit(1)
+    return HUMAN_SAMPLES_PATH.read_text(encoding="utf-8")
+
+
+def parse_taxonomy(content):
+    """
+    Trích xuất bảng Taxonomy từ human-samples.md.
+    Trả về dict: { group_num: { 'name': ..., 'desc': ..., 'sections': [int, ...] } }
+    """
+    groups = {}
+    row_pattern = re.compile(
+        r"\|\s*\*\*Nhóm\s*(\d+)[:\s]*(.*?)\*\*\s*\|\s*(.*?)\s*\|\s*([^|\n]+)\|",
+        re.IGNORECASE,
+    )
+    for m in row_pattern.finditer(content):
+        g_num = int(m.group(1))
+        g_title = m.group(2).strip()
+        g_desc = m.group(3).strip()
+        sec_str = m.group(4)
+        secs = [int(s) for s in re.findall(r"\b(\d+)\b", sec_str)]
+        groups[g_num] = {
+            "num": g_num,
+            "name": f"Nhóm {g_num}: {g_title}",
+            "desc": g_desc,
+            "sections": secs,
+        }
+    return groups
+
+
+def parse_sections(content):
+    """
+    Trích xuất từng mục `## <số>. <Tiêu đề>...` trong file.
+    Trả về dict: { sec_num: { 'title': ..., 'content': ... } }
+    """
+    sections = {}
+    pattern = re.compile(
+        r"(^|\n)##\s*(\d+)\.\s*([^\n]+)\n(.*?)(?=(\n##\s*\d+\.|\Z))",
+        re.DOTALL,
+    )
+    for m in pattern.finditer(content):
+        sec_num = int(m.group(2))
+        sec_title = m.group(3).strip()
+        sec_body = m.group(4).strip()
+        # Loại bỏ các dấu phân cách --- ở cuối nếu có
+        sec_body = re.sub(r"(\n---)+\Z", "", sec_body).strip()
+        sections[sec_num] = {
+            "num": sec_num,
+            "title": f"## {sec_num}. {sec_title}",
+            "body": sec_body,
+        }
+    return sections
+
+
+def print_taxonomy(groups, sections=None):
+    print("=" * 95)
+    print("📋 BẢNG ĐIỀU HƯỚNG PHÂN NHÓM BỐI CẢNH (SCENE TAXONOMY & INDEX)")
+    print("=" * 95)
+    for g_num, g in sorted(groups.items()):
+        print(f"\n🏷️  {g['name'].upper()}")
+        print(f"   Trọng tâm : {g['desc']}")
+        sec_details = []
+        for s in g["sections"]:
+            if sections and s in sections:
+                # Lấy tên ngắn gọn từ title: "## 4. Dẫn Nhập & Khắc Họa Lối Sống..." -> "Dẫn Nhập & Khắc Họa Lối Sống..."
+                clean_title = re.sub(r"^##\s*\d+\.\s*", "", sections[s]["title"]).split("(")[0].strip()
+                sec_details.append(f"Mục {s} ({clean_title})")
+            else:
+                sec_details.append(f"Mục {s}")
+        print(f"   Các mẫu   : {' | '.join(sec_details)}")
+    print("\n" + "=" * 95)
+    print("💡 CÁCH SỬ DỤNG DÀNH CHO MAIN AGENT & SUBAGENT:")
+    print("  1. Tra cứu nhóm:     python -B sample_extractor.py --list")
+    print("  2. Lấy mẫu theo nhóm: python -B sample_extractor.py 1 2       (Lấy toàn bộ mẫu của Nhóm 1 và 2)")
+    print("  3. Lấy mẫu theo mục:  python -B sample_extractor.py -s 4 7    (Lấy trực tiếp Mục 4 và Mục 7)")
+    print("=" * 95)
+
+
+def print_sections(sec_nums, sections, groups=None):
+    if not sec_nums:
+        print("⚠️ Không tìm thấy bài mẫu nào tương ứng.")
+        return
+
+    print("=" * 80)
+    print(f"📖 TRÍCH XUẤT CÁC BÀI MẪU CHUẨN NGƯỜI DỊCH ({len(sec_nums)} MỤC)")
+    print("=" * 80)
+
+    for i, s_num in enumerate(sec_nums, start=1):
+        if s_num not in sections:
+            print(f"\n⚠️ Mục {s_num}: Không tìm thấy nội dung trong human-samples.md.")
+            continue
+
+        sec = sections[s_num]
+        print(f"\n{'━'*80}")
+        print(f"📌 BÀI MẪU {i}: {sec['title']}")
+        print(f"{'━'*80}\n")
+        print(sec["body"])
+        print()
+
+
+def main():
+    content = load_human_samples()
+    groups = parse_taxonomy(content)
+    sections = parse_sections(content)
+
+    args = sys.argv[1:]
+
+    if not args or "--list" in args or "-l" in args:
+        print_taxonomy(groups, sections)
+        return
+
+    # Kiểm tra cờ --sections / -s
+    if "--sections" in args or "-s" in args:
+        sec_args = []
+        skip_flag = False
+        for arg in args:
+            if arg in ("--sections", "-s"):
+                continue
+            for part in arg.replace(",", " ").split():
+                if part.isdigit():
+                    sec_args.append(int(part))
+        print_sections(sec_args, sections, groups)
+        return
+
+    # Mặc định: nhận các số nhóm (ví dụ: 1 2 hoặc 1,2 hoặc Nhóm 2)
+    selected_groups = []
+    for arg in args:
+        # Xử lý chuỗi có thể là "1", "1,2", "Nhóm 2"
+        nums = re.findall(r"\d+", arg)
+        for n in nums:
+            selected_groups.append(int(n))
+
+    # Lọc bỏ trùng lặp mà vẫn giữ thứ tự
+    selected_groups = list(dict.fromkeys(selected_groups))
+
+    if not selected_groups:
+        print("❌ Tham số không hợp lệ. Hãy chỉ định số nhóm (ví dụ: 1 2) hoặc dùng --list.", file=sys.stderr)
+        sys.exit(1)
+
+    target_sections = []
+    for g_num in selected_groups:
+        if g_num in groups:
+            target_sections.extend(groups[g_num]["sections"])
+        else:
+            print(f"⚠️ Nhóm {g_num} không có trong Bảng Điều Hướng (hiện có: {list(groups.keys())})", file=sys.stderr)
+
+    target_sections = list(dict.fromkeys(target_sections))
+    print_sections(target_sections, sections, groups)
+
+
+if __name__ == "__main__":
+    main()

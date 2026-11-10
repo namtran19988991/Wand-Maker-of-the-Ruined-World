@@ -46,14 +46,22 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 > **VẬN HÀNH TƯ DUY SÂU TRONG `<thought>`:**
 > Trước và trong suốt quá trình chuyển ngữ, Main Agent bắt buộc phải thực thi tư duy phản biện sâu sắc bên trong thẻ `<thought>`. Tuyệt đối không đọc lướt các file tham chiếu hay liệt kê hình thức, mà phải áp dụng triệt để theo 4 giai đoạn sau:
 
-### Giai đoạn 1: Quét Động Bảng Điều Hướng & Neo Giữ Đa Phân Cảnh (Dynamic Scene Routing & Multi-Scene Anchoring)
-1. **Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
-   - Đọc trực tiếp **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại file `human-samples.md`.
-   - Tuyệt đối không giới hạn cố định ở một số nhóm tĩnh; Main Agent tự động nhận diện tất cả các phân cảnh trong chương hiện tại thuộc những nhóm nào trong Bảng Điều Hướng.
-2. **Neo giữ kỹ thuật gọt câu theo từng phân cảnh (Multi-Scene Anchoring):**
-   - Với **mỗi nhóm bối cảnh có mặt trong chương**, Main Agent trích xuất nguyên lý gọt câu từ `human-samples.md` vào `<thought>`.
-   - **LƯU Ý BẮT BUỘC:** `human-samples.md` chỉ nhằm mục đích học tập **kỹ thuật gọt câu ngắn lại và thoát nghĩa tự nhiên** của người dịch. **TUYỆT ĐỐI KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ các phân cảnh mẫu** vào các câu văn trần thuật bình thường.
-   - Bảo đảm mọi phân cảnh (dù là thoại đối đáp, độc thoại, chế tác hay hành động...) đều giữ sự mộc mạc, khách quan, không biến đổi tùy tiện.
+### Giai đoạn 1: Quét Động Bảng Điều Hướng & Trích Xuất Mẫu Bối Cảnh Bằng Script (Scene Taxonomy & Script-based Sample Extraction)
+1. **Bước 1.1: Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
+   - Main Agent dùng lệnh xem danh mục Bảng Điều Hướng Phân Nhóm Bối Cảnh:
+     `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`
+   - Đối chiếu với toàn bộ nội dung chương tiếng Nhật (vừa quét ở `context_matcher.py`) để nhận diện tất cả các phân cảnh trong chương thuộc những nhóm bối cảnh nào (Nhóm 1: Thoại đời thường, Nhóm 2: Độc thoại hóm hỉnh, Nhóm 3: Chế tác/đời sống, Nhóm 4: Hành động kịch tính...).
+2. **Bước 1.2: Trích xuất trực tiếp bài mẫu tương ứng qua Script (Deterministic Sample Extraction):**
+   - Với tất cả các nhóm bối cảnh đã nhận diện được trong chương, Main Agent bắt buộc gọi script trích xuất:
+     `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm có trong chương]`
+   - **Tuyệt đối không mò mẫm hay ước lượng số dòng:** Script tự động nạp 100% nội dung bài mẫu (gốc JP, bản dịch VI, phân tích gọt câu của người dịch) vào context, loại bỏ hoàn toàn tình trạng đọc thiếu dòng, đọc lướt hay bỏ qua bài mẫu.
+3. **Bước 1.3: Neo giữ kỹ thuật gọt câu & học tập nguyên lý vào `<thought>` (In-Thought Anchoring):**
+   - Main Agent trích xuất các kỹ thuật gọt câu từ kết quả script vào `<thought>` theo nguyên tắc:
+     * **Chỉ áp dụng khi cần giải cứu câu dịch máy:** Kỹ thuật gọt câu và thoát nghĩa của người dịch **CHỈ ĐƯỢC PHÉP TRIỂN KHAI** khi câu gốc nếu dịch bám từng chữ (word-by-word) sẽ gây lủng củng, đơ cứng hoặc khó hiểu trong tiếng Việt.
+     * **Nguyên tắc Giữ nguyên mặc định (Zero-Modification Rule):** Nếu câu gốc tiếng Nhật vốn đã ngắn gọn, dễ hiểu và khi dịch sát nghĩa tiếng Việt đọc đã tự nhiên, chuẩn xác thì **BẮT BUỘC GIỮ NGUYÊN NGHĨA VÀ CẤU TRÚC GỐC, TUYỆT ĐỐI CẤM BIẾN TẤU HOẶC TÔ VẼ THÊM**.
+     * Khóa nguyên lý xử lý câu phù hợp cho từng phân cảnh trong chương.
+   - **LƯU Ý BẮT BUỘC:** `human-samples.md` chỉ nhằm mục đích học tập **kỹ thuật xử lý khi câu gốc bị đơ cứng**. **TUYỆT ĐỐI KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ các phân cảnh mẫu** vào các câu văn trần thuật bình thường; không dùng để phóng tác làm sai lệch nguyên tác.
+   - Bảo đảm mọi phân cảnh (dù là thoại đối đáp, độc thoại, chế tác hay hành động...) đều giữ sự mộc mạc, khách quan, trung thực tối đa với nguyên tác.
 
 ### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Chốt Chặn Từ Cấm (Pre-flight Priming)
 1. **Rà soát trực diện theo Mục 1 & Mục 2:**
@@ -73,7 +81,9 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 Khi dịch các câu thoại, câu độc thoại then chốt hoặc các đoạn diễn đạt phức tạp, Main Agent tự chất vấn và trả lời 5 câu hỏi trong `<thought>`:
 1. *Dung lượng & Khống chế trần từ (Zero-Padding & Length Ceiling):* Câu gốc tiếng Nhật thực sự truyền tải bao nhiêu ý? Bản dịch có bị tự ý chèn thêm thán từ, phó từ mức độ, hay tự giải nghĩa ngầm không có trong gốc không? Độ dài có vượt quá 1.2 lần gốc không?
 2. *Ranh giới biến tấu & Kiểm tra giữ nguyên (Zero-Modification Check):* Câu gốc này nếu giữ nguyên cấu trúc và dịch mộc mạc sát nghĩa thì người Việt đọc có tự nhiên và trôi chảy không? **Nếu ĐÃ TỰ NHIÊN RỒI, TUYỆT ĐỐI GIỮ NGUYÊN, CẤM BIẾN TẤU.**
-3. *Văn phong mộc mạc & Ngữ khí đời thường (Mục 1):* Câu này người Việt đời thường nói thế nào cho tự nhiên nhất? Có bị sến sẩm, sách vở, kịch tính hóa hay mang màu sắc cổ trang kiếm hiệp không? Có phản ánh đúng tính cách, lứa tuổi và ngữ khí nhân vật theo nguyên tác không?
+3. *Văn phong mộc mạc, triệt tiêu cải lương & sến súa (Anti-Melodrama & Root Check):* Câu này người Việt đời thường nói thế nào cho tự nhiên và mộc mạc nhất? Có đang bị làm điệu, sến sẩm, cải lương, kịch tính hóa hay mang màu sắc văn học cũ / cổ trang không?
+   - **Chốt chặn triệt tiêu sến súa:** Bắt buộc triệt tiêu mọi từ ngữ mang âm hưởng cải lương hoặc ủy mị (như *cõi đời, cõi trần, chốn nhân gian, cõi lòng, khôn tả, khôn nguôi, nơi chốn thân thương, nỗi khổ ải...*) khi nguyên tác chỉ trần thuật mộc mạc, khách quan.
+   - Có phản ánh đúng lứa tuổi, địa vị và tính cách vốn có của nhân vật theo nguyên tác không?
 4. *Nguyên tắc từ láy & Thành ngữ (Mục 2.4):* Bản gốc tiếng Nhật có từ tượng thanh / từ tượng hình (`オノマトペ`) hoặc ngữ khí tương đương không? **Nếu bản gốc không có, tuyệt đối không tự bịa thêm từ láy hay thành ngữ khoa trương.**
 5. *Mục đích tham khảo `human-samples.md`:* Biến tấu này có thực sự cần thiết để giải cứu một câu văn bị đơ cứng / translationese không, hay AI đang tự ý tô vẽ thêm? Tuyệt đối không sao chép tiếng lóng quá đà vào lời kể thông thường.
 

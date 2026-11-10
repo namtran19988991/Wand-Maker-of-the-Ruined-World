@@ -116,6 +116,7 @@
 | 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenshi chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
 | 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
 | 構造色グレムリン棒 / 構造色グレムリン | Thanh Gremlin màu cấu trúc / Gremlin màu cấu trúc | Khí cụ đo lường ma pháp | Thanh Gremlin khắc các rãnh nano (200-500nm) đóng vai trò thước đo định lượng và thanh hiển thị lượng ma lực còn lại của người và ma vật; vật mẫu chuẩn gửi tới Đại Học Ma Pháp Tokyo. |
+| グレムリン榴弾 | Lựu đạn Gremlin | Vũ khí / Đạn dược | Loại lựu đạn chuyên dụng diệt ma vật cấp Giáp bằng cách tận dụng những mảnh Gremlin sắc nhọn do Khoa Gremlin Đại Học Ma Pháp Tokyo nghiên cứu. |
 
 ---
 
@@ -135,6 +136,7 @@
 | 殺生石 (Sesshouseki) | Sát Sinh Thạch | Ma thạch | Khối ma thạch màu xám dày dặn nặng trịch từ vùng Tohoku dùng làm vật liệu chế bẫy ma thú và đạn phong ấn. |
 | 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
 | 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
+| 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật cấp Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
 
 ---
 
@@ -233,6 +235,7 @@
 | さっぽろテレビ塔 (Sapporo TV Tower) | Tháp truyền hình Sapporo | Công trình kiến trúc / Địa danh | Tháp truyền hình biểu tượng tại Sapporo, Hokkaido. |
 | ドラゴンポート (Dragonport) | Bãi đáp rồng | Công trình / Giao thông | Bãi cất hạ cánh chuyên dụng dành cho Long Phù Thủy, xây dựng tại trung tâm Tokyo dựa trên mô hình bãi đáp trực thăng. |
 | 猪苗代湖 (Inawashiro-ko) | Hồ Inawashiro | Địa danh / Thủy văn | Hồ nước lớn tại tỉnh Fukushima, trung tâm lãnh địa của Daidarabotchi. |
+| 石狩炭田 (Ishikari Tanden) | Mỏ than Ishikari | Địa danh / Khai khoáng | Khu mỏ than lớn tại Hokkaido khai thác than đá giá rẻ xuất khẩu về Tokyo. |
 
 ---
 
@@ -288,6 +291,9 @@
 | ハリティ (हारीती / Hariti) | Hariti (Quỷ Tử Mẫu) | Khái niệm tôn giáo / Thần thoại | Tên tiếng Phạn của Quỷ Tử Mẫu Thần, vị thần Phật giáo buông bỏ ăn thịt người để trở thành thần hộ pháp; tên khắc chúc phúc trên trượng của Địa Ngục Phù Thủy. |
 | 山言葉 (Yamakotoba) | Mật ngữ núi rừng | Văn hóa / Ngôn ngữ học | Hệ thống ngôn ngữ kiêng kỵ của các thợ săn Matagi truyền thống, dùng thay thế tên gọi thông thường khi tiếp xúc với thần linh hoặc sinh vật cõi khác (như gọi chó sói là Okyaku, gấu là Itazu). |
 | 漫画喫茶 (Manga Kissa) | Quán cà phê manga | Văn hóa Nhật Bản / Đời sống | Mô hình dịch vụ giải trí phòng riêng phổ biến tại Nhật Bản, cung cấp truyện tranh, internet và đồ uống; nơi Tế Thạch Phù Thủy cắm chốt suốt ngày đêm. |
+| ひとめぼれ (Hitomebore) | Gạo Hitomebore | Văn hóa ẩm thực / Nông sản | Thương hiệu gạo nổi tiếng thơm ngon của vùng Tohoku còn sót lại và được xuất khẩu về Tokyo. |
+| ずんだ餅 (Zundamochi) | Bánh Zundamochi | Văn hóa ẩm thực | Món bánh nếp nhân đậu nành non nghiền ngọt đặc sản của vùng Sendai/Tohoku. |
+| 鮭とば (Saketoba) | Cá hồi khô Saketoba | Văn hóa ẩm thực | Món đặc sản cá hồi khô xé sợi của Hokkaido tiếp tục được sản xuất và giao thương sau thảm họa. |
 
 ---
 

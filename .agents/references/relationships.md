@@ -63,3 +63,5 @@
 | Moeka | Shirokarasu | em | Boss | Cận vệ trung thành tuyệt đối, phục tùng mọi mệnh lệnh ngầm của Shirokarasu mà không cần thắc mắc. |
 | 石矢 (Ishiya) | Lam Phù Thủy | tôi (私) | Lam Phù Thủy-sama | Bác sĩ ma pháp khám bệnh, cung kính và giữ kẽ trước phù thủy cấp cao. |
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
+| Mầm non của Hoa Phù Thủy | Oori Kenshi (Tôi) | cháu | chú | Tính tình ngây thơ, mừng rỡ khi tìm thấy Kenshi; gọi Kenshi là "chú" (おじさん). |
+| Oori Kenshi (Tôi) | Mầm non của Hoa Phù Thủy | chú | nhóc | Bàng hoàng kinh ngạc khi thấy đứa trẻ nửa người nửa thực vật của Hoa Phù Thủy tìm đến tận Okutama. |

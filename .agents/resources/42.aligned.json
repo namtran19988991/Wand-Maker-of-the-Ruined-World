@@ -1,0 +1,142 @@
+[
+  {
+    "block_id": 1,
+    "vi_start_line": 3,
+    "vi_end_line": 11,
+    "jp_text": "42　魔力を測ろう！ 魔法大学で行われた管楽儀式魔法七祭具の機能テストの結果は、まずまずだった。\n\n詠唱不可音1種を含む魔法（夜の魔女の魔法）を発動させる事はできた一方で、たった一度の使用で祭具に亀裂ができてしまったそうだ。使えてあと一回か二回か。\n\nしかも管楽儀式魔法七祭具のグレムリンは球体じゃないし、幾何学的形状でもないので、魔法威力増幅倍率は0.8倍になってしまっていた。\n\n二割の威力ダウンを差し引いても、詠唱不可音の一つを人類が克服したという事実は極めて大きい。異常振動で一発自己破壊より遥かに良い結果だし。\n\n更なる発展と安定化を目指し現在は初回実験で得られた貴重なデータを慎重に分析中だ。",
+    "vi_text": "Kết quả thử nghiệm chức năng của Bảy tế cụ nghi thức ma pháp nhạc khí diễn ra tại Đại học Ma pháp ở mức tạm ổn.\n\nTuy có thể kích hoạt được ma pháp chứa một loại âm không thể xướng niệm (ma pháp của Dạ Phù Thủy), nhưng nghe đâu chỉ sau đúng một lần sử dụng, trên tế cụ đã xuất hiện vết nứt. Cùng lắm cũng chỉ dùng thêm được một hoặc hai lần nữa là cùng.\n\nĐã vậy, Gremlin của Bảy tế cụ nghi thức ma pháp nhạc khí không phải hình cầu, cũng chẳng mang hình khối hình học, nên hệ số khuếch đại uy lực ma pháp chỉ đạt 0,8 lần.\n\nDù bị giảm mất hai mươi phần trăm uy lực, nhưng việc nhân loại đã khắc phục được một trong những âm không thể xướng niệm vẫn là một bước tiến vô cùng to lớn. Dù sao kết quả này cũng tốt hơn hẳn việc nó tự nổ tung ngay phát đầu tiên vì rung chấn bất thường.\n\nĐể hướng tới sự phát triển và tính ổn định cao hơn, hiện tại họ đang cẩn thận phân tích những dữ liệu quý giá thu được từ lần thực nghiệm đầu tiên."
+  },
+  {
+    "block_id": 2,
+    "vi_start_line": 13,
+    "vi_end_line": 21,
+    "jp_text": "今後は空間幾何学や音響物理学に詳しい識者を募集し、形状と効果の関連性をより詳しく洗い出す地道な作業から再出発する予定との事。\n\n研究を進めるにはかなり時間がかかりそう。まあでもそんなものだ。何事も。大学の教授陣と学生諸氏には頑張って欲しい。\n\nそして研究結果だけ書類で教えてくれ。待ってるから。\n\n一方その頃俺はというと、黒色グレムリンの謎を自分なりに考えていた。\n\n炭こたつでぬくぬくして、川魚の皮煎餅をつまみに自家製のどぶろくを飲みながら（酒税法自然消滅万歳！）色々考えた結果、構造色になっていたのでは？　という仮説を立てられた。",
+    "vi_text": "Nghe bảo sắp tới họ dự định chiêu mộ thêm các chuyên gia am hiểu về hình học không gian và vật lý âm học, bắt đầu lại từ công việc cần mẫn là làm rõ mối liên hệ giữa hình dạng và hiệu quả một cách chi tiết hơn.\n\nXem chừng việc nghiên cứu sẽ tốn kha khá thời gian. Cơ mà chuyện gì chẳng thế. Mong là các vị giáo sư cùng các cô cậu sinh viên của trường đại học sẽ cố gắng hết mình.\n\nVà nhớ gửi tài liệu báo cáo kết quả nghiên cứu cho tôi là được. Tôi vẫn đang đợi đấy nhé.\n\nVề phần tôi vào lúc đó, tôi đang tự mình nghiền ngẫm về bí ẩn của viên Gremlin màu đen.\n\nNgồi sưởi ấm trong bàn sưởi kotatsu chạy than, nhắm món da cá suối chiên giòn rụm với rượu gạo tự nấu (hoan hô Luật thuế rượu tự động biến mất!), sau một hồi suy đi tính lại, tôi đã đặt ra một giả thuyết: liệu đó có phải là màu cấu trúc không?"
+  },
+  {
+    "block_id": 3,
+    "vi_start_line": 23,
+    "vi_end_line": 31,
+    "jp_text": "黒色グレムリンの黒色が構造色だったとすれば、なぜ塵になっていたかは分からないが、異質な発色の理由は説明できる。\n\n構造色とは、その名の通り構造が作る色だ。化学的な発色色素ではなく、物理的な構造でも色は出る。\n\n例えばコンパクトディスクCDは裏返すと見る角度によって虹色に色付いて見えるが、これは構造色に由来する。CDにデータを記録するため彫られた微細な凸凹が光を屈折させ、虹色染料無しで虹色に見せているのだ。\n\n自然界にも構造色はある。クジャクやハチドリの鮮やかな色は、色素ではなく物理構造による光の屈折が生み出している。ブルーベリーやモルフォ蝶の青色もそう。というか、自然界の生物の青色は99.9%構造色だ。だから「幸せの青い鳥」とか「奇跡の青バラ」なんていう概念があるわけで。\n\n物理学の妙にも思える構造色は、生き物にとっては珍しくもない装備だ。",
+    "vi_text": "Nếu màu đen của viên Gremlin màu đen thực sự là màu cấu trúc, tuy vẫn chưa rõ tại sao nó lại hóa thành tro bụi, nhưng ta có thể giải thích được lý do tạo nên thứ màu sắc dị thường ấy.\n\nMàu cấu trúc đúng như tên gọi, là màu sắc được tạo nên từ cấu trúc. Không cần đến sắc tố hóa học, màu sắc vẫn có thể xuất hiện nhờ vào cấu trúc vật lý.\n\nChẳng hạn như đĩa CD, khi lật mặt sau lại, tùy vào góc nhìn mà ta thấy nó ánh lên bảy sắc cầu vồng, đó chính là nhờ màu cấu trúc. Những rãnh lồi lõm li ti được khắc để ghi dữ liệu trên đĩa CD đã làm khúc xạ ánh sáng, tạo ra màu cầu vồng mà không cần dùng đến bất kỳ loại phẩm màu nào.\n\nTrong tự nhiên cũng có màu cấu trúc. Màu sắc rực rỡ của loài công hay chim ruồi được tạo ra bởi sự khúc xạ ánh sáng từ cấu trúc vật lý chứ không phải sắc tố. Sắc xanh của quả việt quất hay bướm Morpho cũng vậy. Đúng hơn là đến 99,9% màu xanh lam ở các sinh vật tự nhiên đều là màu cấu trúc. Vì thế mới có những khái niệm như \"chú chim xanh hạnh phúc\" hay \"hoa hồng xanh kỳ tích\".\n\nMàu cấu trúc ngỡ như sự kỳ diệu của vật lý ấy, đối với sinh vật lại chẳng phải trang bị gì hiếm hoi."
+  },
+  {
+    "block_id": 4,
+    "vi_start_line": 33,
+    "vi_end_line": 41,
+    "jp_text": "という事は。\n\nダイダラボッチの黒色グレムリンも、構造色だった可能性がある。\n\nダイダラボッチも魔物に変異する前は動物だったはず。何かしらの構造色を持っていて、それがグレムリンに現れたとしてもおかしくない。\n\nつまり、ダイダラボッチのグレムリンは全て赤銅色だった。そのうち一つの一番小さなグレムリンに細かい物理構造の溝ができていて、光の屈折と吸収で黒色に見えていただけ。\n\nこれが俺の仮説だ。",
+    "vi_text": "Nghĩa là.\n\nViên Gremlin màu đen của Daidarabotchi cũng hoàn toàn có khả năng là màu cấu trúc.\n\nDaidarabotchi trước khi biến dị thành ma vật hẳn cũng từng là một loài động vật. Việc nó sở hữu một dạng màu cấu trúc nào đó rồi biểu hiện lên Gremlin cũng là điều dễ hiểu.\n\nNói cách khác, toàn bộ Gremlin của Daidarabotchi vốn đều là màu đỏ đồng. Chỉ có một viên nhỏ nhất trong số đó sở hữu những rãnh cấu trúc vật lý cực mịn, khiến ánh sáng bị khúc xạ và hấp thụ nên trông mới thành màu đen.\n\nĐó là giả thuyết của tôi."
+  },
+  {
+    "block_id": 5,
+    "vi_start_line": 43,
+    "vi_end_line": 51,
+    "jp_text": "塵化の説明はできないが、色については納得がいく。\n\n俺は仮説を検証するため、グレムリンに構造色を彫ってみる事にした。\n\n黒色は光を一切反射しない色だから、とりあえず適当なグレムリンの表面に光を吸収する物理構造を掘り込んでいく。ピッタリ500ナノメートル単位で、規則的に。\n\n鉄鋼羊の作業手袋は使い心地がよく、これだけ繊細な彫りをしていても指の動きを邪魔しない。俺は軽々と、とまでは行かなかったが、１日かけて1cmの長さの黒色構造色の溝をグレムリンに刻んだ。\n\nシパシパする目を擦りながら改めて構造色グレムリンを見る。",
+    "vi_text": "Dù chưa giải thích được việc nó hóa thành tro bụi, nhưng về phần màu sắc thì hoàn toàn hợp lý.\n\nĐể kiểm chứng giả thuyết, tôi quyết định thử khắc màu cấu trúc lên Gremlin.\n\nVì màu đen là màu không phản xạ bất kỳ ánh sáng nào, nên trước hết tôi chọn một viên Gremlin bất kỳ rồi bắt đầu khắc lên bề mặt nó cấu trúc vật lý có khả năng hấp thụ ánh sáng. Khắc đều đặn theo từng khoảng cách chuẩn xác 500 nanomet.\n\nGăng tay lao động làm từ lông Cừu Thép dùng rất êm, dù thao tác điêu khắc tinh vi đến mức này cũng không hề cản trở cử động ngón tay. Tuy không đến mức nhẹ nhàng, nhưng tôi đã mất trọn một ngày để khắc xong những đường rãnh màu cấu trúc đen dài 1 cm lên viên Gremlin.\n\nVừa dụi đôi mắt mỏi cay, tôi vừa ngắm lại viên Gremlin màu cấu trúc."
+  },
+  {
+    "block_id": 6,
+    "vi_start_line": 53,
+    "vi_end_line": 61,
+    "jp_text": "うむ、確かに黒色になっている。黒色塗料なんて一切使っていないのに。これぞ構造色。理屈は分かっていても不思議だ。\n\n俺は一度作業手袋を外し、構造色をつついて塵になったりしないかチェックしたのだが、そこで奇妙な事が起きた。\n\n黒色構造色を指先でつついた瞬間、一瞬だけ黒が白に変わったのだ。錯覚ではない。確かに見た。\n\n今度はつつくだけではなく、べたっと触ってみる。すると、黒色構造色はサッと白色に変わった。\n\nそして指を離すと再びサッと黒色に戻る。",
+    "vi_text": "Ừm, đúng là đã biến thành màu đen thật. Rõ ràng chẳng dùng một giọt sơn đen nào. Đúng là màu cấu trúc có khác. Dù hiểu rõ nguyên lý nhưng vẫn thấy kỳ diệu thật.\n\nTôi tháo găng tay ra, chọc thử vào phần màu cấu trúc xem nó có bị biến thành tro bụi hay không, đúng lúc đó một chuyện kỳ lạ đã xảy ra.\n\nKhoảnh khắc đầu ngón tay chạm vào phần màu cấu trúc đen, màu đen bỗng chốc chuyển sang màu trắng trong tíc tắc. Không phải ảo giác. Tôi thấy rất rõ ràng.\n\nLần này không chỉ chọc nhẹ, tôi áp cả ngón tay lên. Thế là mảng màu cấu trúc đen lập tức chuyển hẳn sang màu trắng.\n\nRồi khi nhấc tay ra, nó lại nhanh chóng trở về màu đen."
+  },
+  {
+    "block_id": 7,
+    "vi_start_line": 63,
+    "vi_end_line": 71,
+    "jp_text": "おお？\n\nなんだこのオモシロ現象。\n\nうーん。これは人の接触に反応しているのか……？\n\nいや違うな。温度か？　魔力か？\n\n氷で冷やした指で触ってみたり、湯たんぽで温めた指で触ってみたりしたが、どうやら温度は関係無いらしいと分かる。",
+    "vi_text": "Ồ?\n\nHiện tượng thú vị gì thế này?\n\nỪm... Thứ này phản ứng với việc tiếp xúc của con người sao...?\n\nKhông, không phải. Là nhiệt độ chăng? Hay ma lực?\n\nTôi thử chạm vào bằng ngón tay vừa ướp đá lạnh, rồi lại thử bằng ngón tay vừa áp vào túi chườm nóng, hóa ra nhiệt độ chẳng liên quan gì."
+  },
+  {
+    "block_id": 8,
+    "vi_start_line": 73,
+    "vi_end_line": 81,
+    "jp_text": "それと素肌で触らないとダメだ。手袋越しでは反応しない。素肌で、というか肉体を直接触れさせれば、肘でも頬でも舌でも黒から白への変色反応を示した。\n\n魔力に反応してるっぽくないか？　これ。\n\n生命力とか寿命とかに反応してる可能性もあるけど、今までグレムリン加工によって発揮されてきた様々な効果は、全て魔力や魔法がらみだ。今回も魔力・魔法がらみと考えていいだろう。\n\n反射炉に行って朝靄の中で微睡んでいる三匹の火蜥蜴に構造色グレムリンを押し付けてみても、押し付けている間だけ黒から白に変色する。変色反応に個人差（種族差）は無いようだ。\n\n一人でできる検証はそこで止まってしまったので、俺は魔力の専門家を召集した。",
+    "vi_text": "Hơn nữa phải chạm bằng da thịt mới được. Qua lớp găng tay thì chẳng có phản ứng nào. Nhưng chỉ cần chạm trực tiếp bằng da thịt, dù là khuỷu tay, má hay đầu lưỡi, nó đều phản ứng đổi màu từ đen sang trắng.\n\nChẳng lẽ thứ này đang phản ứng với ma lực sao?\n\nCũng có khả năng nó phản ứng với sinh lực hay tuổi thọ, nhưng những hiệu ứng xuất hiện qua quá trình gia công Gremlin từ trước đến nay đều dính dáng đến ma lực hoặc ma pháp. Lần này chắc cũng liên quan đến ma lực hay ma pháp thôi.\n\nTôi ra lò phản xạ, ấn viên Gremlin màu cấu trúc vào ba con kỳ giông lửa đang mơ màng trong làn sương sớm, trong lúc áp vào thì nó cũng đổi từ đen sang trắng. Xem ra phản ứng đổi màu này không có sự khác biệt giữa các cá thể (hay chủng tộc).\n\nViệc kiểm chứng một mình đến đây là tắc tị, nên tôi quyết định triệu tập một chuyên gia về ma lực."
+  },
+  {
+    "block_id": 9,
+    "vi_start_line": 83,
+    "vi_end_line": 91,
+    "jp_text": "もちろん、ヒヨリだ。\n\n早朝に叩き起こされ迷いの霧を割って現れたヒヨリは不機嫌そうだったが、ブツブツ言いながらも構造色グレムリンの検証に協力してくれた。\n\n「ふぅん。確かに色が変わるな」\n\n構造色グレムリンに指を当てたヒヨリは頷いて言う。俺は勢い込んで聞いた。\n\n「なあ、この変色って魔力関係？　固有色とは関係無さそうなんだけど」",
+    "vi_text": "Dĩ nhiên là Hiyori rồi.\n\nBị dựng dậy từ sáng sớm tinh mơ rồi rẽ màn sương mù mê hoặc bước tới, mặt Hiyori nom có vẻ khó chịu, nhưng dù miệng càu nhàu cô ấy vẫn chịu hợp tác kiểm chứng viên Gremlin màu cấu trúc cùng tôi.\n\n\"Hửm. Đúng là đổi màu thật.\"\n\nĐặt ngón tay lên viên Gremlin màu cấu trúc, Hiyori gật đầu nói. Tôi hào hứng hỏi ngay:\n\n\"Này, chuyện đổi màu này có liên quan tới ma lực không? Trông không giống liên quan đến màu sắc đặc hữu lắm.\""
+  },
+  {
+    "block_id": 10,
+    "vi_start_line": 93,
+    "vi_end_line": 101,
+    "jp_text": "「待て。調べる」\n\nヒヨリは短く言って動かなくなる。俺には分からないが、魔力コントロールでなんかしているのだろう。\n\n朝っぱらから呼びつけてもお願い聞いてくれるヒヨリはやっぱ親友だな！\n\nでも俺も真夜中に急に「話を聞いて欲しい」とか言って魔法大学非常勤講師の職を受けるべきか受けざるべきかのお悩み相談に付き合わされたりするからお相子だ。ここは似たもの同士とさせていただこう。\n\nしばらく構造色グレムリンに指をあてたまま彫像のように動かなかったヒヨリだが、不意に仮面を外しグレムリンに鼻先が触れるぐらい顔を近づけじぃーっと視た。",
+    "vi_text": "\"Đợi đã. Để tôi kiểm tra.\"\n\nHiyori đáp cộc lốc một câu rồi đứng im bất động. Tôi thì chịu, nhưng chắc cô ấy đang dùng khả năng kiểm soát ma lực để làm gì đó.\n\nBị gọi tới từ sáng sớm tinh mơ mà vẫn chịu nghe theo nhờ vả, Hiyori đúng là bạn thân chí cốt có khác!\n\nNhưng chính tôi cũng từng bị cô ấy nửa đêm nửa hôm bỗng dưng bảo \"muốn tâm sự chút\" rồi bắt ngồi nghe tư vấn xem có nên nhận việc làm giảng viên thỉnh giảng ở Đại học Ma pháp hay không, nên coi như huề nhau. Đoạn này cứ coi như chúng tôi kẻ tám lạng người nửa cân đi.\n\nSau một lúc giữ ngón tay trên viên Gremlin màu cấu trúc và đứng im như tượng, Hiyori bất chợt tháo mặt nạ ra, ghé sát mặt đến mức chóp mũi suýt chạm vào viên Gremlin rồi nhìn chăm chú."
+  },
+  {
+    "block_id": 11,
+    "vi_start_line": 103,
+    "vi_end_line": 111,
+    "jp_text": "その状態で少し間を置くと、今度は構造色グレムリンがすごいスピードで白黒白黒と切り替わり始める。\n\nなんかやってるぅ！　なにやってるのかわからーん！\n\nしかし俺は「待て」ができる伝説的魔法杖職人なので、ヒヨリが調べ終わるまで全ての質問を飲み込み大人しく待つ。\n\nそれからさらに１０分ぐらい経ってから、ヒヨリは構造色グレムリンから顔を離し仮面をつけなおした。\n\n「だいたい分かった。このグレムリンは魔力保有量に反応している」",
+    "vi_text": "Giữ nguyên tư thế đó một lát, lần này viên Gremlin màu cấu trúc bắt đầu chớp nháy trắng đen trắng đen liên tục với tốc độ chóng mặt.\n\nĐang làm gì đó rồi! Nhưng mà tôi chịu chẳng biết đang làm cái gì!\n\nTuy nhiên, vì tôi là thợ làm trượng ma pháp huyền thoại biết ngoan ngoãn \"chờ lệnh\", nên tôi nén lại mọi câu hỏi, kiên nhẫn đợi Hiyori kiểm tra xong.\n\nKhoảng mười phút sau, Hiyori mới ngẩng mặt lên khỏi viên Gremlin màu cấu trúc rồi đeo lại mặt nạ.\n\n\"Tôi hiểu sơ sơ rồi. Viên Gremlin này đang phản ứng với lượng ma lực sở hữu.\""
+  },
+  {
+    "block_id": 12,
+    "vi_start_line": 113,
+    "vi_end_line": 121,
+    "jp_text": "「ほう。詳しく」\n\n魔力関係の何かだという事は俺もわかっていた。\n\nしかし、魔力保有量とな？\n\n魔力計測器になってるって事？\n\n「これには私の現在の魔力残量が現れている。見ていろ…………ほら。魔力を絞って圧力を下げたら、つまり魔力切れの偽装をしたら目盛りが下がっただろう？」",
+    "vi_text": "\"Hử. Nói rõ hơn xem.\"\n\nChuyện nó liên quan đến ma lực thì tôi cũng đoán ra được.\n\nNhưng mà, lượng ma lực sở hữu ư?\n\nNghĩa là nó đã biến thành máy đo ma lực sao?\n\n\"Trên này đang hiển thị lượng ma lực còn lại hiện tại của tôi. Nhìn kỹ nhé... Thấy chưa? Khi tôi siết bớt ma lực để giảm áp suất xuống, tức là giả vờ như cạn kiệt ma lực, vạch đo đã tụt xuống rồi đúng không?\""
+  },
+  {
+    "block_id": 13,
+    "vi_start_line": 123,
+    "vi_end_line": 131,
+    "jp_text": "「おおーっ」\n\nヒヨリがやったらしい魔力コントロールは俺にはサッパリ分からないが、魔力コントロールの結果は目で見る事ができた。\n\nヒヨリは構造色グレムリンの端に指をあてているのだが、黒いグレムリンが音量ゲージを上げるように指の接触点から白く染まっていったり、黒く戻っていったりしている。\n\n俺の目には構造色を出すために刻んだ500ナノメートル間隔の横線が、目盛り線のような役割を果たしているのがはっきり見えた。\n\nヒヨリが「魔力を上げる」といえば黒色構造色の目盛りが白く染まっていき、「魔力を下げる」といえば白く染まった目盛りが黒に戻っていく。",
+    "vi_text": "\"Ồ ồ!\"\n\nCách Hiyori kiểm soát ma lực thì tôi hoàn toàn chịu chết, nhưng kết quả của việc ấy thì mắt thường lại thấy rõ mồn một.\n\nHiyori đang đặt ngón tay vào mép viên Gremlin màu cấu trúc, và viên Gremlin đen nhánh ấy cứ như thanh hiển thị âm lượng, từ điểm tiếp xúc với ngón tay chuyển dần sang màu trắng, rồi lại rút về màu đen.\n\nTrong mắt tôi, những đường rãnh ngang cách nhau 500 nanomet được khắc để tạo màu cấu trúc đang đóng vai trò y hệt như những vạch chia độ.\n\nCứ khi Hiyori bảo \"tăng ma lực\" là các vạch màu cấu trúc đen lại chuyển trắng, còn khi cô ấy bảo \"hạ ma lực\" thì các vạch trắng lại chuyển dần về đen."
+  },
+  {
+    "block_id": 14,
+    "vi_start_line": 133,
+    "vi_end_line": 141,
+    "jp_text": "原理も、見た目もわかりやすい。\n\nグレムリンに刻んだ500ナノメートルの構造色横線集合が魔力残量ゲージになってる！\n\n「魔力残量と目盛りは正比例してる。ほら、接触する魔力を二倍にしたら変色幅が二倍になった」\n\n「これ、構造色グレムリンが魔力残量ゲージになってるって理解で合ってるか？」\n\n「そうだな。魔女か魔法使いならこうやっていくらでも目盛りを変えられるが、魔力コントロールができない人間の正確な魔力残量チェックに使えるのは間違いない」",
+    "vi_text": "Cả nguyên lý lẫn biểu hiện đều dễ hiểu vô cùng.\n\nTập hợp những đường rãnh ngang tạo màu cấu trúc cách nhau 500 nanomet khắc trên viên Gremlin đã biến thành thanh đo lượng ma lực còn lại!\n\n\"Lượng ma lực còn lại và vạch chia tỷ lệ thuận với nhau. Nhìn này, khi tăng gấp đôi lượng ma lực tiếp xúc thì độ dài dải đổi màu cũng tăng gấp đôi.\"\n\n\"Nghĩa là viên Gremlin màu cấu trúc này đang đóng vai trò thanh đo lượng ma lực còn lại, tôi hiểu vậy có đúng không?\"\n\n\"Đúng vậy. Nếu là phù thủy hay pháp sư thì có thể tùy ý điều chỉnh vạch đo như thế này, nhưng chắc chắn có thể dùng nó để kiểm tra chính xác lượng ma lực còn lại của những người không biết kiểm soát ma lực.\""
+  },
+  {
+    "block_id": 15,
+    "vi_start_line": 143,
+    "vi_end_line": 151,
+    "jp_text": "「マジか。この機能ずっと待ってた……！」\n\n激熱大勝利演出を幻視する。\n\n俺は感動に打ち震えた。\n\n今まで、魔力の定量測定をできた試しはない。\n\n魔女の感覚頼りで「お前は魔力が多い」とか、射撃魔法基幹呪文「撃てア゛ー」を一度だけ撃てる魔力量だから君は魔力少ないね、とか、そういう評価基準で魔力を測るしかなかった。",
+    "vi_text": "\"Thật sao? Tôi đã ngóng chờ chức năng này từ lâu lắm rồi...!\"\n\nTrong đầu tôi lập tức hiện lên cảnh tượng đại thắng lợi rực lửa.\n\nTôi run lên vì xúc động.\n\nTừ trước đến nay, chưa từng có ai đo đạc được định lượng ma lực.\n\nNgười ta chỉ có thể đo ma lực dựa trên cảm tính của các phù thủy như \"ngươi có nhiều ma lực đấy\", hoặc qua những tiêu chuẩn đánh giá kiểu như cậu chỉ đủ ma lực để thi triển câu thần chú xạ kích cơ bản \"Bắn đi, A-a-a\" đúng một lần nên ma lực của cậu ít lắm."
+  },
+  {
+    "block_id": 16,
+    "vi_start_line": 153,
+    "vi_end_line": 161,
+    "jp_text": "ところが。\n\nこの構造色グレムリンは目盛りで魔力保有量、魔力残量を目視できる。\n\n魔力の物差しを手に入れたのだ。\n\nいうなれば、今まで人類は「親指と人差し指を広げたぐらいの長さ」という曖昧でフワフワした表現に頼って魔法を研究していたようなものだ。\n\nしかし構造色グレムリンを物差しとして使えば「188.2mmの長さ」というような具体的な数値を使って研究できる。",
+    "vi_text": "Thế nhưng.\n\nViên Gremlin màu cấu trúc này lại có thể giúp ta nhìn thấy tận mắt lượng ma lực sở hữu cũng như lượng ma lực còn lại thông qua các vạch chia.\n\nChúng tôi đã có được cây thước đo ma lực trong tay.\n\nCó thể nói, từ trước tới giờ nhân loại nghiên cứu ma pháp chẳng khác nào dựa vào những cách diễn đạt mơ hồ, chung chung như \"dài cỡ một gang tay tính từ ngón cái đến ngón trỏ\".\n\nNhưng nếu dùng Gremlin màu cấu trúc làm thước đo, ta có thể dựa vào những con số cụ thể như \"chiều dài 188,2 mm\" để tiến hành nghiên cứu."
+  },
+  {
+    "block_id": 17,
+    "vi_start_line": 163,
+    "vi_end_line": 171,
+    "jp_text": "研究精度も研究の幅も飛躍的に跳ね上がる。\n\n革命。これは革命……！\n\nエラいこっちゃ。ダイダラボッチの黒色グレムリンの謎を解明するつもりが、うっかりとんでもない物を作ってしまった。\n\n「大利、喜ぶのはいいんだがこのグレムリンでは私の魔力は測りきれない。目盛りをオーバーしてしまう。というかお前の魔力ですら目盛りオーバーだろう？」\n\n「任せろ任せろ。機能と理屈が分かればこっちのもんだ。すぐ、すぐ改良できるから待ってろ！」",
+    "vi_text": "Cả độ chuẩn xác lẫn quy mô nghiên cứu đều sẽ tăng vọt theo cấp số nhân.\n\nCách mạng. Đây đích thị là một cuộc cách mạng...!\n\nPhen này to chuyện rồi. Vốn chỉ định giải mã bí ẩn về viên Gremlin màu đen của Daidarabotchi, ai ngờ tôi lại vô tình làm ra một thứ kinh thiên động địa thế này.\n\n\"Oori, anh vui mừng thì cũng được thôi, nhưng viên Gremlin này không đo hết được ma lực của tôi đâu. Vạch đo bị vượt quá mức rồi. Mà nói đúng hơn thì ngay cả ma lực của anh cũng đã vượt mức vạch chia rồi còn gì?\"\n\n\"Cứ để tôi lo, để tôi lo. Nắm được chức năng với nguyên lý rồi thì dễ như trở bàn tay. Tôi sẽ cải tiến nó ngay đây, cô đợi đấy!\""
+  },
+  {
+    "block_id": 18,
+    "vi_start_line": 173,
+    "vi_end_line": 181,
+    "jp_text": "もう脳内の閃き回路がビッカビカだ。\n\n俺は全速力でヒヨリの莫大な魔力を計測できる構造色グレムリンの作成に取り掛かった。\n\nまずは軽い実証実験から。\n\n500nm幅の横線で黒色構造色を作ったグレムリンは、魔力感知表示能力が敏感過ぎて俺の魔力ですらオーバーフローを起こした。\n\nそこで700nm、600nm、400nm、300nm、200nmのそれぞれの幅の横線でも構造色を作ってみる。",
+    "vi_text": "Mạch cảm hứng trong đầu tôi đang lóe sáng rực rỡ.\n\nTôi lao ngay vào chế tác viên Gremlin màu cấu trúc có khả năng đo lường lượng ma lực khổng lồ của Hiyori.\n\nTrước tiên là làm vài thí nghiệm kiểm chứng nhỏ.\n\nViên Gremlin tạo màu cấu trúc đen bằng các đường rãnh ngang rộng 500 nm có khả năng cảm ứng và hiển thị ma lực quá nhạy, đến mức ngay cả ma lực của tôi cũng khiến nó bị tràn vạch đo.\n\nThế là tôi thử tạo màu cấu trúc bằng các đường rãnh ngang với độ rộng lần lượt là 700 nm, 600 nm, 400 nm, 300 nm và 200 nm."
+  },
+  {
+    "block_id": 19,
+    "vi_start_line": 183,
+    "vi_end_line": 191,
+    "jp_text": "すると、横線の幅が短くなるほど魔力感知表示能力が鈍感になると分かった。\n\nつまり200nm幅の横線で構造色を刻んだグレムリンなら、魔女の桁外れの保有魔力すら精密に測定できてしまうのだ。\n\n俺は融解再凝固グレムリンでも天然グレムリンと同じ魔力保有量表示機能が働く事を確認し（この実験をしているあたりで暇を持て余したヒヨリは家に帰った）、４本の20cmの長さのグレムリン棒を鋳造した。\n\nそして、それぞれの棒に500nm、400nm、300nm、200nm幅の構造色横線を刻み込んでいく。\n\n流石の俺もナノメートル単位の加工には手こずる。四本の棒全てに４通りの構造色をつけ終わるまでに、毎日10時間労働したのに50日もかかってしまった。途中で慣れてきて加速したのにコレである。今までで最大の工数をかけた仕事になった。",
+    "vi_text": "Kết quả cho thấy, khoảng cách giữa các đường rãnh ngang càng hẹp thì khả năng cảm ứng và hiển thị ma lực lại càng bớt nhạy.\n\nNói cách khác, nếu dùng viên Gremlin được khắc màu cấu trúc bằng rãnh ngang rộng 200 nm, ta thậm chí có thể đo đạc chính xác cả lượng ma lực sở hữu kinh người của các phù thủy.\n\nSau khi xác nhận Gremlin nung chảy tái đông đặc cũng có chức năng hiển thị lượng ma lực sở hữu y hệt như Gremlin tự nhiên (tầm lúc tôi đang làm thí nghiệm này thì Hiyori thấy rảnh rỗi quá nên đã đi về nhà), tôi đã đúc bốn thanh Gremlin dài 20 cm.\n\nKế đó, tôi lần lượt khắc các đường rãnh ngang tạo màu cấu trúc rộng 500 nm, 400 nm, 300 nm và 200 nm lên từng thanh.\n\nDù là tôi thì việc gia công ở cấp độ nanomet cũng là một thử thách trầy trật. Để hoàn thành việc tạo bốn mức màu cấu trúc trên cả bốn thanh, dù ngày nào cũng cắm mặt làm mười tiếng đồng hồ mà tôi vẫn mất tới năm mươi ngày. Dù về sau đã quen tay và đẩy nhanh tốc độ hơn mà vẫn thế đấy. Đây chính là công việc ngốn nhiều thời gian và công sức nhất của tôi từ trước tới nay."
+  },
+  {
+    "block_id": 20,
+    "vi_start_line": 193,
+    "vi_end_line": 203,
+    "jp_text": "だが、おかげで全ての人、魔女、魔法使い、魔物の魔力量を精密計測できるようになった。\n\n俺の魔力も、火蜥蜴の魔力も。あの青の魔女のクソデカ魔力ですら測れてしまう。\n\n俺は新世界を切り開く新単位系の基準標本となるべき偉大な四本の構造色グレムリンを東京魔法大学に送り付けた。\n\nガハハ！　恐れおののき腰を抜かすがいい。\n\n間違いなく俺以外の誰にも作れないスーパーオーバーテクノロジーだ。\n\n国宝指定してもいいぞ！",
+    "vi_text": "Nhưng bù lại, giờ đây tôi đã có thể đo đạc chuẩn xác lượng ma lực của mọi người thường, phù thủy, pháp sư cho tới ma vật.\n\nMa lực của tôi, ma lực của đám kỳ giông lửa. Thậm chí cả lượng ma lực khổng lồ của Lam Phù Thủy kia cũng đo được tất.\n\nTôi gửi bốn thanh Gremlin màu cấu trúc vĩ đại đóng vai trò vật mẫu chuẩn cho hệ thống đơn vị đo mới mở ra một thời đại mới tới Đại học Ma pháp Tokyo.\n\nGahaha! Cứ việc kinh hồn bạt vía mà ngã ngửa ra đi nhé.\n\nĐây chắc chắn là công nghệ siêu việt vượt thời đại mà ngoài tôi ra chẳng ai trên đời này làm nổi.\n\nCó xếp vào hàng bảo vật quốc gia cũng xứng đáng lắm đấy!"
+  }
+]

@@ -35,6 +35,7 @@
 | 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
 | さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Suginami; bản tính NEET ru rú trong phòng, tạo Golem người đá để thay mình diệt ma vật; thích đọc manga. |
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
+| 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
 
 ---
 
@@ -109,6 +110,7 @@
 | 封印弾 | Đạn phong ấn | Khí cụ / Đạn dược | Loại đạn tích hợp cơ chế thu nhỏ và tối ưu hóa từ bẫy ma thú; bắn tỉa từ xa làm chậm thời gian và kiềm tỏa ma vật. |
 | 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenji chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
 | 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
+| 構造色グレムリン棒 / 構造色グレムリン | Thanh Gremlin màu cấu trúc / Gremlin màu cấu trúc | Khí cụ đo lường ma pháp | Thanh Gremlin khắc các rãnh nano (200-500nm) đóng vai trò thước đo định lượng và thanh hiển thị lượng ma lực còn lại của người và ma vật; vật mẫu chuẩn gửi tới Đại Học Ma Pháp Tokyo. |
 
 ---
 
@@ -265,6 +267,7 @@
 | 精油 (エッセンシャルオイル) | Tinh dầu (Essential oil) | Dược liệu / Thực vật học | Chất dịch trong suốt do Hoa Phù Thủy tiết ra để diệt khuẩn và côn trùng; có tác dụng diệt sạch nấm ma pháp chỉ nhờ các hạt bay hơi. |
 | 花の魔女の秘蜜 | Mật ngọt bí mật của Hoa Phù Thủy | Dược chất / Bí mật | Chất dịch màu vàng kim tiết ra từ cánh hoa của Hoa Phù Thủy, có vị ngọt thanh ngào ngạt, đem lại sinh lực dồi dào; thứ khiến nhiều kẻ sẵn sàng giết người để biết được. |
 | 秘伝のタレ | Nước sốt bí truyền | Dược phẩm / Thực phẩm | Hỗn hợp dịch dạ dày của nhiều loài ma vật do Hiệp hội Thợ săn Tohoku sáng chế; có tác dụng giải độc thịt ma vật sau khi ngâm từ 3-5 ngày để người thường ăn được. |
+| 構造色 (Kouzoushoku) | Màu cấu trúc | Khái niệm vật lý / Quang học | Màu sắc sinh ra từ cấu trúc vật lý vi mô làm tán xạ và khúc xạ ánh sáng chứ không nhờ sắc tố hóa học (như đĩa CD, cánh bướm Morpho, lông chim công). |
 
 ---
 

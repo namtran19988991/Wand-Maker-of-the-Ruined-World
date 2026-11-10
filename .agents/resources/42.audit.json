@@ -1,0 +1,104 @@
+{
+  "agent": "novel-editor",
+  "chapter": 42,
+  "summary": "Bản dịch cơ bản bám sát cốt truyện và diễn biến kỹ thuật chế tác, tuy nhiên vẫn tồn tại một số vi phạm từ cấm (xưng hô cổ trang 'ngươi', sáo ngữ cải lương 'trên đời này', lối kể chuyện bôi vẽ 'mất trọn một ngày'), lạm dụng thành ngữ kiếm hiệp khoa trương ('kinh thiên động địa', 'kinh hồn bạt vía') và cấu trúc Translationese danh từ hóa làm câu văn đơ cứng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Nghe bảo sắp tới họ dự định chiêu mộ thêm các chuyên gia am hiểu về hình học không gian và vật lý âm học, bắt đầu lại từ công việc cần mẫn là làm rõ mối liên hệ giữa hình dạng và hiệu quả một cách chi tiết hơn.",
+      "proposed_text": "Nghe bảo sắp tới họ dự định tìm kiếm thêm các chuyên gia am hiểu về hình học không gian và vật lý âm học, bắt đầu lại từ công việc tỉ mẩn là bóc tách kỹ hơn mối liên hệ giữa hình dạng và hiệu quả.",
+      "reason": "Loại bỏ cấu trúc dịch máy rập khuôn 'một cách chi tiết hơn' (Translationese); dùng từ 'tỉ mẩn là bóc tách kỹ hơn' giúp câu văn gãy gọn, tự nhiên và sát nghĩa gốc hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; anti-ai-guide.md: Bảng 1"
+    },
+    {
+      "id": 2,
+      "line_approx": 23,
+      "current_text": "Nếu màu đen của viên Gremlin màu đen thực sự là màu cấu trúc, tuy vẫn chưa rõ tại sao nó lại hóa thành tro bụi, nhưng ta có thể giải thích được lý do tạo nên thứ màu sắc dị thường ấy.",
+      "proposed_text": "Nếu sắc đen của viên Gremlin đen thực sự là màu cấu trúc, tuy chưa rõ tại sao nó lại hóa thành tro bụi, nhưng ta có thể giải thích được lý do tạo nên thứ màu sắc dị thường ấy.",
+      "reason": "Khắc phục lỗi lặp từ vụng về ('màu đen của viên Gremlin màu đen') làm câu văn mất tự nhiên; tinh giản câu chữ giúp nhịp văn mượt mà và thanh thoát hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác; anti-ai-guide.md: Mục 3 Kỹ thuật ngắt nhịp"
+    },
+    {
+      "id": 3,
+      "line_approx": 49,
+      "current_text": "Găng tay lao động làm từ lông Cừu Thép dùng rất êm, dù thao tác điêu khắc tinh vi đến mức này cũng không hề cản trở cử động ngón tay. Tuy không đến mức nhẹ nhàng, nhưng tôi đã mất trọn một ngày để khắc xong những đường rãnh màu cấu trúc đen dài 1 cm lên viên Gremlin.",
+      "proposed_text": "Găng tay lao động làm từ lông Cừu Thép dùng rất êm, dù thao tác điêu khắc tinh vi đến mức này cũng không hề cản trở cử động ngón tay. Dù chẳng dễ dàng gì, tôi cũng mất cả một ngày mới khắc xong đường rãnh màu cấu trúc đen dài 1 cm lên viên Gremlin.",
+      "reason": "Xóa bỏ từ ngữ bôi vẽ sến súa của AI ('mất trọn một ngày' - vi phạm anti-ai-guide dòng 50); diễn đạt mộc mạc, gãy gọn đúng phong thái người thợ thủ công.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; anti-ai-guide.md: Bảng 1 dòng 50"
+    },
+    {
+      "id": 4,
+      "line_approx": 57,
+      "current_text": "Khoảnh khắc đầu ngón tay chạm vào phần màu cấu trúc đen, màu đen bỗng chốc chuyển sang màu trắng trong tíc tắc. Không phải ảo giác. Tôi thấy rất rõ ràng.",
+      "proposed_text": "Khoảnh khắc lấy đầu ngón tay chọc vào phần màu cấu trúc đen, màu đen thoắt cái liền chuyển sang trắng trong tích tắc. Không phải ảo giác. Tôi nhìn thấy rất rõ.",
+      "reason": "Sửa lại động từ chuẩn xác cho 'つついた' thành 'chọc vào' (thay vì 'chạm vào' gây mất tương phản với hành động 'áp cả ngón tay' ở câu sau); cắt bỏ chuỗi trạng từ bôi vẽ thừa thãi ('bỗng chốc... trong tíc tắc').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "Ừm... Thứ này phản ứng với việc tiếp xúc của con người sao...?",
+      "proposed_text": "Ừm... Thứ này phản ứng khi con người chạm vào à...?",
+      "reason": "Khắc phục cấu trúc dịch máy rập khuôn danh từ hóa ('việc tiếp xúc của con người'); dùng khẩu ngữ tự nhiên, gần gũi đúng tính chất độc thoại của Kenji.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; anti-ai-guide.md: Bảng 1"
+    },
+    {
+      "id": 6,
+      "line_approx": 121,
+      "current_text": "\"Trên này đang hiển thị lượng ma lực còn lại hiện tại của tôi. Nhìn kỹ nhé... Thấy chưa? Khi tôi siết bớt ma lực để giảm áp suất xuống, tức là giả vờ như cạn kiệt ma lực, vạch đo đã tụt xuống rồi đúng không?\"",
+      "proposed_text": "\"Trên này đang hiển thị lượng ma lực hiện còn của tôi. Nhìn kỹ nhé... Thấy chưa? Khi tôi siết bớt ma lực để giảm áp suất xuống, tức là giả vờ như cạn kiệt ma lực, vạch đo đã tụt xuống rồi đúng không?\"",
+      "reason": "Tinh giản cụm từ lặp nghĩa luộm thuộm ('còn lại hiện tại' -> 'hiện còn'), giúp lời thoại của Hiyori gãy gọn, tự nhiên và sắc sảo hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+    },
+    {
+      "id": 7,
+      "line_approx": 151,
+      "current_text": "Người ta chỉ có thể đo ma lực dựa trên cảm tính của các phù thủy như \"ngươi có nhiều ma lực đấy\", hoặc qua những tiêu chuẩn đánh giá kiểu như cậu chỉ đủ ma lực để thi triển câu thần chú xạ kích cơ bản \"Bắn đi, A-a-a\" đúng một lần nên ma lực của cậu ít lắm.",
+      "proposed_text": "Người ta chỉ có thể đo ma lực dựa trên cảm tính của các phù thủy như \"cậu có nhiều ma lực đấy\", hoặc qua những tiêu chuẩn đánh giá kiểu như cậu chỉ đủ ma lực để thi triển câu thần chú xạ kích cơ bản \"Bắn đi, A-a-a\" đúng một lần nên ma lực của cậu ít lắm.",
+      "reason": "Loại bỏ đại từ cổ trang/kiếm hiệp bị cấm 'ngươi' (vi phạm nghiêm trọng anti-ai-guide.md Bảng 2 dòng 84), chuyển sang xưng hô 'cậu' tự nhiên đúng chuẩn Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; anti-ai-guide.md: Bảng 2 dòng 84"
+    },
+    {
+      "id": 8,
+      "line_approx": 167,
+      "current_text": "Phen này to chuyện rồi. Vốn chỉ định giải mã bí ẩn về viên Gremlin màu đen của Daidarabotchi, ai ngờ tôi lại vô tình làm ra một thứ kinh thiên động địa thế này.",
+      "proposed_text": "Phen này to chuyện rồi. Vốn chỉ định giải mã bí ẩn về viên Gremlin màu đen của Daidarabotchi, ai ngờ tôi lại vô tình làm ra một thứ ngoài sức tưởng tượng thế này.",
+      "reason": "Loại bỏ thành ngữ đao to búa lớn mang phong vị kiếm hiệp 'kinh thiên động địa' (vi phạm Trụ cột 3 và anti-ai-guide); thay bằng cụm từ đời thường 'ngoài sức tưởng tượng' vừa vặn với ý gốc 'とんでもない物'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; anti-ai-guide.md: Bảng 2"
+    },
+    {
+      "id": 9,
+      "line_approx": 191,
+      "current_text": "Dù là tôi thì việc gia công ở cấp độ nanomet cũng là một thử thách trầy trật. Để hoàn thành việc tạo bốn mức màu cấu trúc trên cả bốn thanh, dù ngày nào cũng cắm mặt làm mười tiếng đồng hồ mà tôi vẫn mất tới năm mươi ngày. Dù về sau đã quen tay và đẩy nhanh tốc độ hơn mà vẫn thế đấy. Đây chính là công việc ngốn nhiều thời gian và công sức nhất của tôi từ trước tới nay.",
+      "proposed_text": "Đến cả tôi cũng phải chật vật với việc gia công ở cấp độ nanomet. Để hoàn thành việc tạo bốn mức màu cấu trúc trên cả bốn thanh, dù ngày nào cũng cắm mặt làm mười tiếng đồng hồ mà tôi vẫn mất tới năm mươi ngày. Dù về sau đã quen tay và đẩy nhanh tốc độ hơn mà vẫn thế đấy. Đây chính là công việc ngốn nhiều thời gian và công sức nhất của tôi từ trước tới nay.",
+      "reason": "Xóa bỏ lối dịch bôi vẽ danh từ hóa ('là một thử thách trầy trật' - vi phạm anti-ai-guide dòng 46); dùng động từ thuần Việt 'phải chật vật' đúng nghĩa '手こずる', giúp câu văn mộc mạc và chân thực.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; anti-ai-guide.md: Bảng 1 dòng 46"
+    },
+    {
+      "id": 10,
+      "line_approx": 197,
+      "current_text": "Tôi gửi bốn thanh Gremlin màu cấu trúc vĩ đại đóng vai trò vật mẫu chuẩn cho hệ thống đơn vị đo mới mở ra một thời đại mới tới Đại học Ma pháp Tokyo.",
+      "proposed_text": "Tôi gửi tới Đại học Ma pháp Tokyo bốn thanh Gremlin màu cấu trúc vĩ đại, thứ sẽ trở thành mẫu chuẩn cho một hệ đơn vị mới mở ra thế giới mới.",
+      "reason": "Khắc phục câu ghép lê thê và lỗi lặp từ rườm rà ('mới mở ra một thời đại mới'); dịch sát nghĩa gốc '新世界' ('thế giới mới') và sắp xếp lại trật tự câu cho uyển chuyển, dứt khoát.",
+      "reference": "Trụ cột 1: Cấm Translationese; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+    },
+    {
+      "id": 11,
+      "line_approx": 199,
+      "current_text": "Gahaha! Cứ việc kinh hồn bạt vía mà ngã ngửa ra đi nhé.",
+      "proposed_text": "Gahaha! Cứ việc sợ đến bủn rủn chân tay mà ngã ngửa ra đi nhé!",
+      "reason": "Loại bỏ thành ngữ Hán-Việt cổ trang 'kinh hồn bạt vía' (vi phạm Trụ cột 3); dùng khẩu ngữ thuần Việt giàu hình ảnh 'sợ đến bủn rủn chân tay' đúng chất '腰を抜かす' và ngữ khí tếu táo của Kenji.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; anti-ai-guide.md: Bảng 2"
+    },
+    {
+      "id": 12,
+      "line_approx": 201,
+      "current_text": "Đây chắc chắn là công nghệ siêu việt vượt thời đại mà ngoài tôi ra chẳng ai trên đời này làm nổi.",
+      "proposed_text": "Đây chắc chắn là siêu công nghệ vượt thời đại mà ngoài tôi ra chẳng ai làm nổi.",
+      "reason": "Cắt bỏ cụm từ cải lương bôi vẽ 'trên đời này' (vi phạm trực tiếp anti-ai-guide.md dòng 25); trả lại câu văn dứt khoát, mộc mạc và trung thành với bản gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; anti-ai-guide.md: Bảng 1 dòng 25"
+    }
+  ]
+}
+

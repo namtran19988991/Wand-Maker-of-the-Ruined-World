@@ -28,27 +28,28 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - Tra cứu cẩm nang bài trừ từ cấm tại:
      👉 .agents/references/anti-ai-guide.md
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật ở Pha 5.
-3. **Kích hoạt tư duy tiền dịch thuật & Khóa mục tiêu khớp gốc (Pre-flight Priming):**
-   - **Quy tắc bắt buộc cho Main Agent:** Cố gắng giữ nguyên nội dung, cấu trúc ý và ngữ khí của bản gốc nhất có thể.
-   - **Mục đích tham khảo `human-samples.md` và `anti-ai-guide.md`:** Mang mục đích cố gắng **tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc có cách diễn đạt đơn giản và tối ưu hơn trong tiếng Việt có thể tham khảo mà không thay đổi nội dung quá lớn so với bản gốc; **tuyệt đối không** sử dụng việc tham khảo 2 files này để tô vẽ làm cách diễn đạt nội dung trở nên quá khác so với bản gốc.
-   - **Thực hiện trong phần tư duy (`<thought>`):**
-     - Liệt kê cụ thể 3-5 bẫy dịch máy / điểm nóng tiềm ẩn trong chương hiện tại (đối chiếu Bảng 1 & 2 của `anti-ai-guide.md`).
-     - Xác định trước chiến lược chuyển ngữ tinh gọn, mộc mạc và sát nghĩa gốc.
+3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
+   - **Quy tắc bất biến (Default 1:1 Fidelity):** Luôn lấy việc bảo toàn chuẩn ngữ nghĩa và nhịp điệu câu của bản gốc làm ưu tiên số 1; chỉ biến tấu khi câu dịch sát nghĩa gây đơ cứng/translationese trong tiếng Việt; tuyệt đối không dùng `human-samples.md` để tô vẽ, phóng tác làm xa rời nguyên tác.
+   - **Thực thi Giai đoạn 1 & 2 của Giao thức Suy nghĩ sâu trong `<thought>`:**
+     * **Quét động Bảng Điều Hướng & Neo giữ đa phân cảnh:** Đọc Bảng Điều Hướng ở đầu file `human-samples.md`, nhận diện tất cả các phân cảnh trong chương thuộc những nhóm bối cảnh nào; trích xuất nguyên lý gọt câu và mẫu mỏ neo tương ứng cho **từng nhóm bối cảnh có mặt trong chương**.
+     * **Lập ma trận bẫy dịch máy & Chốt chặn từ cấm:** Rà soát cụ thể các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy thành Translationese (Bảng 1 `anti-ai-guide.md`), nguy cơ kiếm hiệp/cổ trang (Bảng 2) và 4 điểm mù AI (Mục 5); khóa trước phương án dịch mộc mạc đời thường.
 
 ---
 
-## PHA 2: Chuyển Ngữ Chính Xác & Đủ Ý (Accurate Translation)
+## PHA 2: Chuyển Ngữ Chính Xác & Đủ Ý (Accurate Translation với 5-Question Drill)
 
+- **Vận hành tư duy trong `<thought>` (Giai đoạn 3 của Giao thức):** Khi chuyển ngữ các câu thoại, câu độc thoại then chốt hoặc đoạn văn phức tạp, Main Agent tự chất vấn và giải quyết 5 câu hỏi:
+  1. *Dung lượng & Tính chuẩn xác:* Câu gốc có bao nhiêu ý? Có thừa/thiếu ý không? Có bị dài dòng hơn gốc không?
+  2. *Chốt chặn Zero-Modification:* Dịch mộc mạc sát nghĩa có tự nhiên không? Nếu đã tự nhiên, cấm biến tấu.
+  3. *Văn phong mộc mạc & Ngữ khí đời thường:* Đúng chất đời thường hiện đại chưa? Có dính từ ngữ kiếm hiệp/sách vở không?
+  4. *Nguyên tắc từ láy & Thành ngữ:* Bản gốc có từ tượng thanh/ngữ khí không? Không có thì cấm tự bịa thêm.
+  5. *Mục đích tham khảo human-samples:* Biến tấu này có thực sự cần thiết để giải cứu câu đơ cứng không, hay đang tự ý vẽ thêm?
 - Chuyển ngữ đầy đủ 100% nội dung, giữ nguyên cấu trúc đoạn văn (cách nhau 1 dòng trống), đúng ngôi kể và tình tiết.
-- Cố gắng giữ nguyên văn phong, ngữ khí và ý tứ của bản gốc, không tự ý chèn các từ ngữ biến tấu làm xa rời nguyên tác.
-- Tuân thủ nghiêm ngặt quy chuẩn dấu câu và ký tự quy định tại `.agents/rules/01-translation-core.md`:
-  - Thoại trực tiếp trong ngoặc kép `""`.
-  - Suy nghĩ / nội tâm trong ngoặc đơn `()`.
-  - Dấu `『』`: Tuyệt đối không để sót ký tự `『』` tiếng Nhật; chuyển đổi hoặc lược bỏ theo hướng dẫn tại `.agents/references/style-guide.md`.
+- Tuân thủ nghiêm ngặt quy chuẩn dấu câu và ký tự quy định tại `.agents/rules/01-translation-core.md` (thoại `""`, nội tâm `()`, ba chấm `...`, không có `—` tùy tiện hay ký tự `『』`).
 
 ---
 
-## PHA 3: Biên Tập Gọt Giũa Tinh Gọn Khớp Gốc (Polishing Pass - Anti-AI & Fidelity)
+## PHA 3: Biên Tập Gọt Giũa Tinh Gọn & Tự Thẩm Định Âm Tính (Polishing & Pre-write Pass)
 
 > [!IMPORTANT]
 > Bước then chốt để loại bỏ mùi dịch máy, bảo đảm câu văn thuần Việt tự nhiên mà vẫn giữ trọn vẹn sự mộc mạc của nguyên tác.
@@ -57,6 +58,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 - **Giữ câu văn gãy gọn, tinh giản:** Triệt tiêu mọi từ ngữ đao to búa lớn hoặc cảm xúc bôi vẽ sến súa.
 - **Quy tắc dùng từ láy & khẩu ngữ:** Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.
 - **Tối ưu hóa cấu trúc:** Ngắt các câu ghép lê thê, biến đổi các liên từ cứng nhắc thành nhịp thở tự nhiên của tiếng Việt mà không làm đứt gãy ý nghĩa của câu gốc.
+- **Giai đoạn 4: Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):** Rà soát nhanh trong `<thought>` danh sách từ dễ sót (dẫu, lũ, toan, hễ, gạch ngang dài `—`, ngoặc kép Nhật `「」`, `『』`, ba chấm `……`) bảo đảm sạch 100% trước khi lưu file thô.
 
 ---
 

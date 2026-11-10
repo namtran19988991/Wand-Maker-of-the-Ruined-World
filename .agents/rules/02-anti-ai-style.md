@@ -42,11 +42,44 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 
 ---
 
-## 3. Cơ Chế Kích Hoạt Tư Duy & Chốt Chặn Kiểm Định
+## 3. Giao Thức Suy Nghĩ Sâu Bắt Buộc Của Main Agent (Deep Thinking & Style Alignment Protocol)
 
-1. **Kích hoạt tư duy tiền dịch thuật (Pre-flight Priming trong `<thought>`):**
-   - Trước khi dịch, AI bắt buộc chỉ ra danh sách bẫy dịch máy tiềm ẩn trong chương (đối chiếu Bảng 1 & 2 của `anti-ai-guide.md`).
-   - Tham khảo các đoạn trích từ `human-samples.md` làm mỏ neo nhịp điệu để học cách xử lý câu văn gãy gọn.
-   - **Tôn chỉ tham chiếu:** Việc tham khảo `human-samples.md` và `anti-ai-guide.md` **chỉ nhằm mục đích tinh gọn câu chữ sao cho khớp với bản gốc nhất**, tuyệt đối không dùng để tô vẽ thêm.
+> [!IMPORTANT]
+> **VẬN HÀNH TƯ DUY SÂU TRONG `<thought>`:**
+> Trước và trong suốt quá trình chuyển ngữ, Main Agent bắt buộc phải thực thi tư duy phản biện sâu sắc bên trong thẻ `<thought>`. Tuyệt đối không đọc lướt các file tham chiếu hay liệt kê hình thức, mà phải áp dụng triệt để theo 4 giai đoạn sau:
+
+### Giai đoạn 1: Quét Động Bảng Điều Hướng & Neo Giữ Đa Phân Cảnh (Dynamic Scene Routing & Multi-Scene Anchoring)
+1. **Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
+   - Đọc trực tiếp **Bảng Điều Hướng Phân Nhóm Bối Cảnh (Scene Taxonomy & Index)** tại đầu file `human-samples.md`.
+   - Tuyệt đối không giới hạn cố định ở một số nhóm tĩnh; Main Agent tự động nhận diện tất cả các phân cảnh trong chương hiện tại thuộc những nhóm nào trong Bảng Điều Hướng.
+2. **Neo giữ kỹ thuật gọt câu theo từng phân cảnh (Multi-Scene Anchoring):**
+   - Với **mỗi nhóm bối cảnh có mặt trong chương**, Main Agent bắt buộc trích xuất nguyên lý gọt câu và mẫu câu mỏ neo tương ứng từ `human-samples.md` vào `<thought>`.
+   - Bảo đảm mọi phân cảnh (dù là thoại đối đáp, độc thoại, chế tác hay hành động...) đều có mỏ neo kỹ thuật bảo vệ tương ứng, tránh tình trạng chỉ chọn 1 ví dụ dễ để đối phó rồi dịch máy các phân cảnh còn lại.
+
+### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Chốt Chặn Từ Cấm (Pre-flight Priming)
+1. **Rà soát trực diện theo Mục 1 & Mục 2:**
+   - Chỉ ra cụ thể các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy thành Translationese (đối chiếu Bảng 1 của `anti-ai-guide.md`).
+   - Chỉ ra các nguy cơ sa vào phong cách Tiên hiệp / Kiếm hiệp / Cổ trang (đối chiếu Bảng 2 của `anti-ai-guide.md`).
+   - Rà soát 4 điểm mù kinh điển của AI (Mục 5 của `anti-ai-guide.md`).
+2. **Khóa trước phương án chuyển ngữ thuần Việt:** Xác định trước cách dịch mộc mạc, đời thường cho các điểm nóng đó trước khi bắt tay vào viết.
+
+### Giai đoạn 3: Phẫu Thuật Tự Vấn 5 Câu Hỏi Trong Quá Trình Dịch (5-Question In-Thought Drill)
+
+> [!CAUTION]
+> **CHỐT CHẶN PHÒNG VỆ CỐT LÕI (DEFAULT 1:1 FIDELITY GUARDRAIL):**
+> Ưu tiên số 1 luôn là **Bảo toàn chuẩn ngữ nghĩa & Bảo toàn nhịp ngắt câu của bản gốc**.
+> Việc tham khảo kỹ thuật trong `human-samples.md` **CHỈ ĐƯỢC PHÉP ÁP DỤNG** khi câu gốc nếu dịch sát từng chữ (word-by-word) sẽ gây lủng củng, đơ cứng hoặc sặc mùi dịch máy trong tiếng Việt.
+> Tuyệt đối không lạm dụng `human-samples.md` để cố tình phóng tác, biến tấu hay uốn éo câu chữ khi bản gốc vốn đang diễn đạt mộc mạc và tự nhiên.
+
+Khi dịch các câu thoại, câu độc thoại then chốt hoặc các đoạn diễn đạt phức tạp, Main Agent tự chất vấn và trả lời 5 câu hỏi trong `<thought>`:
+1. *Dung lượng & Tính chuẩn xác (Brevity & Fidelity First):* Câu gốc tiếng Nhật thực sự truyền tải bao nhiêu ý? Có bị dịch thiếu hoặc thừa ý không? Bản tiếng Việt có đang dài dòng, lê thê hơn câu gốc không?
+2. *Ranh giới biến tấu & Kiểm tra giữ nguyên (Zero-Modification Check):* Câu gốc này nếu giữ nguyên cấu trúc và dịch mộc mạc sát nghĩa thì người Việt đọc có tự nhiên và trôi chảy không? **Nếu ĐÃ TỰ NHIÊN RỒI, TUYỆT ĐỐI GIỮ NGUYÊN, CẤM BIẾN TẤU.**
+3. *Văn phong mộc mạc & Ngữ khí đời thường (Mục 1):* Câu này người Việt đời thường nói thế nào cho tự nhiên nhất? Có bị sến sẩm, sách vở, kịch tính hóa hay mang màu sắc cổ trang kiếm hiệp không? Có giữ đúng tính cách nhân vật không?
+4. *Nguyên tắc từ láy & Thành ngữ (Mục 2.4):* Bản gốc tiếng Nhật có từ tượng thanh / từ tượng hình (`オノマトペ`) hoặc ngữ khí tương đương không? **Nếu bản gốc không có, tuyệt đối không tự bịa thêm từ láy hay thành ngữ khoa trương.**
+5. *Mục đích tham khảo `human-samples.md`:* Biến tấu này có thực sự cần thiết để giải cứu một câu văn bị đơ cứng / translationese không, hay AI đang tự ý tô vẽ thêm?
+
+### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học
+1. **Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):**
+   - Trước khi dùng `write_file` lưu bản dịch thô, Main Agent rà soát nhanh trong `<thought>` danh sách các từ dễ sót (như "dẫu", "lũ", "toan", "hễ", các dấu gạch ngang dài `—`, ngoặc kép Nhật `「」`, `『』`, ba chấm `……`).
 2. **Bộ lọc quét âm tính cơ học (Negative Linter Pass):**
-   - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch toàn bộ từ cấm tại Bảng 1 & 2 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.
+   - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch 100% từ cấm tại Bảng 1 & 2 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.

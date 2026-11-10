@@ -1,7 +1,7 @@
 {
   "agent": "novel-editor",
   "chapter": 38,
-  "summary": "Bản dịch chương 38 giữ đúng nhịp kể hài hước và mộc mạc của Kenji, tuy nhiên còn một số chỗ bị bôi vẽ cải lương quá đà (như đoạn tưởng niệm Hấp Huyết Pháp Sư), tự bịa thành ngữ, dùng từ Hán-Việt cổ trang hoặc cấu trúc Translationese đơ cứng. Các đề xuất tập trung tinh gọn câu chữ, trả lại sự mộc mạc tự nhiên và bảo tồn đúng giọng văn nguyên tác.",
+  "summary": "Bản dịch chương 38 giữ đúng nhịp kể hài hước và mộc mạc của Kenshi, tuy nhiên còn một số chỗ bị bôi vẽ cải lương quá đà (như đoạn tưởng niệm Hấp Huyết Pháp Sư), tự bịa thành ngữ, dùng từ Hán-Việt cổ trang hoặc cấu trúc Translationese đơ cứng. Các đề xuất tập trung tinh gọn câu chữ, trả lại sự mộc mạc tự nhiên và bảo tồn đúng giọng văn nguyên tác.",
   "proposals": [
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "line_approx": 9,
       "current_text": "Vùi mình trong chăn ấm áp, vừa bất lịch sự xúc cơm trực tiếp từ âu ăn vụng vừa đọc cuốn tạp chí manga số mới nhất vô cùng quý giá, tôi chợt nghe thấy tiếng kêu \"Mee mee\" vọng lại từ phía cửa ra vào.",
       "proposed_text": "Cuộn mình trong chăn ấm, vừa bất lịch sự xúc cơm ăn thẳng từ âu vừa đọc cuốn tạp chí manga số mới nhất quý giá, tôi chợt nghe thấy tiếng kêu \"Mee mee\" vọng lại từ phía cửa ra vào.",
-      "reason": "Tự ý bịa thêm hành vi 'ăn vụng' trong khi Kenji ở nhà một mình, đồng thời chèn thêm từ hoa mỹ 'vô cùng' làm dài dòng câu văn.",
+      "reason": "Tự ý bịa thêm hành vi 'ăn vụng' trong khi Kenshi ở nhà một mình, đồng thời chèn thêm từ hoa mỹ 'vô cùng' làm dài dòng câu văn.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
@@ -80,7 +80,7 @@
       "line_approx": 79,
       "current_text": "Tôi suýt buột miệng bảo \"Đừng bận tâm\" nhưng kịp kìm lại ở cổ họng. Có vẻ chuyện này không phải thứ có thể giải quyết bằng một câu an ủi đơn giản.",
       "proposed_text": "Tôi suýt buột miệng bảo \"Đừng bận tâm\" nhưng kịp kìm lại ở cổ họng. Có vẻ chuyện này chẳng thể xong chỉ bằng một câu an ủi suông.",
-      "reason": "Bôi vẽ câu chữ lê thê ('không phải thứ có thể giải quyết bằng một câu an ủi đơn giản') so với lời độc thoại ngắn gọn của Kenji.",
+      "reason": "Bôi vẽ câu chữ lê thê ('không phải thứ có thể giải quyết bằng một câu an ủi đơn giản') so với lời độc thoại ngắn gọn của Kenshi.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
@@ -152,9 +152,8 @@
       "line_approx": 175,
       "current_text": "Bản thân ả tuy là kẻ dở hơi, nhưng tôi không cưỡng lại được sức quyến rũ từ vẻ ngoài cực ngầu của loài rồng. Dù dở hơi thế nhưng ả cũng không hẳn là không có uy tín. Cơ mà cô em chỉ xứng làm đồng 1 yên tép riu nhất thôi nhé.",
       "proposed_text": "Chính chủ tuy là một con rồng dở hơi, nhưng tôi không cưỡng lại được sức hấp dẫn từ vẻ ngoài cực ngầu của nó. Dù dở hơi thế nhưng nó cũng không hẳn là không có uy tín. Cơ mà mày chỉ xứng làm đồng 1 yên tép riu nhất thôi nhé.",
-      "reason": "Xưng hô cợt nhả lệch ngữ khí ('cô em') thay cho độc thoại nội tâm mộc mạc, dứt khoát của Kenji với con rồng bắt cóc mình ('お前').",
+      "reason": "Xưng hô cợt nhả lệch ngữ khí ('cô em') thay cho độc thoại nội tâm mộc mạc, dứt khoát của Kenshi với con rồng bắt cóc mình ('お前').",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     }
   ]
 }
-

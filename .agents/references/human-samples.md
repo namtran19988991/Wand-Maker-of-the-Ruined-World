@@ -13,8 +13,8 @@
 
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
-| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3 |
-| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenji; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6 |
+| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 |
+| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6 |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn sắc sảo thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 |
 
@@ -22,7 +22,7 @@
 
 ## 1. Khẩu Ngữ Đời Thường, Tránh Kịch Tính Hóa & Tinh Tế Trong Ngữ Khí (Chương 22)
 
-*Phân cảnh Kenji nhận xét về khối băng của Lam Phù Thủy, phản xạ lao mình đỡ đòn và sự tự tin của người thợ.*
+*Phân cảnh Kenshi nhận xét về khối băng của Lam Phù Thủy, phản xạ lao mình đỡ đòn và sự tự tin của người thợ.*
 
 - **Bản gốc (JP):**
   > けど、二年半かけて解凍しなきゃならん大氷河をたった一発の魔法で創り出した青の魔女はどうなってんだよ。世界のバグかお前は。
@@ -74,7 +74,7 @@
 
 ## 3. Khẩu Ngữ Tinh Giản, Thoát Bẫy Word-by-Word & Tránh Tô Vẽ Sáo Rỗng (Chương 21)
 
-*Phân cảnh Kenji nhận định về đặc điểm của Địa Ngục Phù Thủy, gửi mẫu thử nghiệm Gremlin và thiết kế đầu tích trượng.*
+*Phân cảnh Kenshi nhận định về đặc điểm của Địa Ngục Phù Thủy, gửi mẫu thử nghiệm Gremlin và thiết kế đầu tích trượng.*
 
 - **Bản gốc (JP):**
   > 口三つで魔法三つというのは単純に強いが、強いばかりではない。
@@ -200,7 +200,7 @@
 
 ## 8. Nghệ Thuật Tinh Giản, Chống Bôi Vẽ & Giữ Nhịp Đời Thường (Chương 19)
 
-*Phân cảnh Kenji đánh giá phương pháp gia công của Đại Học Ma Pháp và phân cảnh chạm trán Địa Ngục Phù Thủy.*
+*Phân cảnh Kenshi đánh giá phương pháp gia công của Đại Học Ma Pháp và phân cảnh chạm trán Địa Ngục Phù Thủy.*
 
 - **Bản gốc (JP):**
   > 大量の研磨剤を湯水のように使い、一切の切削を行わず、研磨だけで形を整える……！
@@ -228,7 +228,7 @@
 
 ## 9. Khẩu Ngữ Đời Thường Gãy Gọn, Tinh Giản Cấu Trúc Kỹ Thuật & Đặt Tên Diệt Cự Thần (Chương 39)
 
-*Phân cảnh Kenji đánh giá tập tính ngáng đường của Daidarabotchi, sáng tạo cấu trúc đạn phong ấn tối ưu bảo trì và đặt tên cho bộ súng trượng "Diệt Cự Thần".*
+*Phân cảnh Kenshi đánh giá tập tính ngáng đường của Daidarabotchi, sáng tạo cấu trúc đạn phong ấn tối ưu bảo trì và đặt tên cho bộ súng trượng "Diệt Cự Thần".*
 
 - **Bản gốc (JP):**
   > 日本列島のド真ん中の陸路が全て完全に通行禁止になっているのは、これから交易・交流を始める上で著しい害になる。端的に言ってクソ邪魔。
@@ -338,5 +338,33 @@
   - **Khẩu ngữ đời thường bộc trực, không văn vẻ sách vở:** Thay vì dịch máy khuôn sáo (*"hiệu quả so với tiêu hao ma lực là lớn vô lý"*), chuyển ngữ mộc mạc và gãy gọn: *"Một câu ma pháp như hạch vừa ngốn nhiều ma lực vừa duy trì chẳng nổi mười phút..."*.
   - **Xưng hô sắc bén, chuẩn vị thế:** Thủ lĩnh ngầm xưng hô với cận vệ ruột bằng đại từ *"cô"* (*"Vất vả cho cô rồi"*, *"Nhờ cô nhé"*), thể hiện sự điềm tĩnh và quyền uy thay vì lối xưng hô "chị - em" thân mật ủy mị.
   - **Bài trừ triệt để thành ngữ kiếm hiệp / cổ trang:** Thay *"chạm vào vảy ngược"* bằng *"chọc giận"*; thay *"nằm gai nếm mật"* bằng *"thắt lưng buộc bụng"*; thay *"gió tanh mưa máu"* bằng *"địa ngục trần gian khét tiếng hỗn loạn"*.
+
+---
+
+## 13. Khẩu Ngữ Cấp Cứu, Tinh Giản Thoại & Độc Thoại Hóm Hỉnh (Chương 43)
+
+*Phân cảnh Kenshi quặn đau ruột thừa cấp tính, sự hoảng hốt của Hiyori khi bế Kenshi chạy cấp cứu và câu thần chú thấu thị tại bệnh viện.*
+
+- **Bản gốc (JP):**
+  > 「薬で治るような様子じゃないでしょ！　救急車は……クソッ、もうないんだ！　今すぐ病院行くわよ。歩ける？　大丈夫！？」
+  > ...「医者は質問が多いから嫌なんだ……」
+  > ...お、重い……！　まるで相撲取りかプロレスラーに担ぎ上げられたかのようだ。やたらと安定感があって妙に安心する。
+  > ...「飛ばすわよ、しっかり捕まってて。『湧き立て×××我が血脈××（デーニット）』」
+  > ...「蒼の魔女よ。最高位の医師を回しなさい、最優先で！」
+  > ...「両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka）」
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > "Trông không giống uống thuốc là sẽ khỏi đâu! Xe cấp cứu... chết tiệt, làm gì còn nữa! Phải tới bệnh viện ngay. Đi nổi không? Có sao không đấy!?"
+  > ... "Tôi không muốn đi viện đâu. Bác sĩ hay hỏi lắm..."
+  > ... Uầy, khỏe vãi...! Cảm giác như vừa được một võ sĩ sumo hay đô vật vác lên vậy. Vừa vững chãi lại vừa an tâm.
+  > ... "Tôi sẽ tăng tốc đấy, bám chắc vào. Sục sôi đi (×××) dòng máu (××) của ta (Denitt)!"
+  > ... "Tôi là Lam Phù Thủy. Mau điều bác sĩ giỏi nhất tới đây, ưu tiên hàng đầu!"
+  > ... "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?"
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Khẩu ngữ đời thường, gãy gọn trong tình huống cấp bách:** `薬で治るような様子じゃない` dịch mộc mạc: *"Trông không giống uống thuốc là sẽ khỏi đâu"*; `医者は質問が多いから嫌なんだ` dịch ngắn gọn, chân thật: *"Bác sĩ hay hỏi lắm..."* thay vì dịch dông dài sách vở.
+  - **Độc thoại nội tâm dí dỏm, bộc trực:** Dùng khẩu ngữ thanh niên mộc mạc: *"Uầy, khỏe vãi...!"* thay vì dùng từ cảm thán sáo rỗng (*"khỏe dã man"*); cách diễn đạt dứt khoát *"Tôi đã khóc. Đau quá. Đau không chịu nổi."*, *"Đúng là không có cửa thắng"*.
+  - **Chuẩn hóa cấu trúc thần chú:** Dịch trọn vẹn ngữ nghĩa từng vế tiếng Việt kèm phiên âm romaji đặt trong ngoặc đơn sau mỗi vế, không tự tiện chèn dấu gạch nối giữa các âm tiết.
+  - **Giữ từ ngữ thuần Việt, chính xác vị thế:** `最優先` dịch là *"ưu tiên hàng đầu"* thay vì *"ưu tiên cấp một"*; `蜂の巣をつついたような騒ぎ` dịch chuẩn thành ngữ *"nhốn nháo như ong vỡ tổ"*.
 
 ---

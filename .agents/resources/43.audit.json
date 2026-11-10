@@ -16,7 +16,7 @@
       "line_approx": 29,
       "current_text": "Vì là \"nhìn nhận và xác định ma lực một cách sáng suốt\" nên gọi là \"Kenshi\" (Hiền Thị).\n\nChà chà, một cái tên đơn vị tuyệt vời làm sao!",
       "proposed_text": "Vì mang ý nghĩa \"quan sát sáng suốt để định lượng\" ma lực nên gọi là \"Kenshi\" (Hiền Thị).\n\nChà, tên đơn vị hay đấy chứ!",
-      "reason": "Khắc phục cấu trúc dịch máy rập khuôn 'một cách...' và loại bỏ thán từ cảm thán sến súa kiểu văn học cổ ('tuyệt vời làm sao!'). Khẩu ngữ của Kenji khi khen ngợi chỉ cần mộc mạc, gãy gọn ('Chà, tên đơn vị hay đấy chứ!').",
+      "reason": "Khắc phục cấu trúc dịch máy rập khuôn 'một cách...' và loại bỏ thán từ cảm thán sến súa kiểu văn học cổ ('tuyệt vời làm sao!'). Khẩu ngữ của Kenshi khi khen ngợi chỉ cần mộc mạc, gãy gọn ('Chà, tên đơn vị hay đấy chứ!').",
       "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Tránh thán từ sến súa & cấu trúc 'một cách...')"
     },
     {
@@ -30,9 +30,9 @@
     {
       "id": 4,
       "line_approx": 47,
-      "current_text": "Câu nói \"Kenji sở hữu lượng ma lực rất lớn\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.",
+      "current_text": "Câu nói \"Kenshi sở hữu lượng ma lực rất lớn\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.",
       "proposed_text": "Câu nói \"Oori nhiều ma lực lắm\" mà Hiyori từng bảo trước đây quả thực không sai chút nào.",
-      "reason": "Trong toàn bộ tác phẩm, Hiyori luôn gọi Kenji là 'Oori', bản dịch đặt chữ 'Kenji' vào trong câu trích thoại là sai lệch đại từ xưng hô. Ngoài ra cụm 'sở hữu lượng ma lực rất lớn' bị hành chính hóa, dịch mộc mạc 'nhiều ma lực lắm' đúng ngữ khí câu gốc '大利は魔力が多い'.",
+      "reason": "Trong toàn bộ tác phẩm, Hiyori luôn gọi Kenshi là 'Oori', bản dịch đặt chữ 'Kenshi' vào trong câu trích thoại là sai lệch đại từ xưng hô. Ngoài ra cụm 'sở hữu lượng ma lực rất lớn' bị hành chính hóa, dịch mộc mạc 'nhiều ma lực lắm' đúng ngữ khí câu gốc '大利は魔力が多い'.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (No Over-Embellishment)"
     },
     {
@@ -56,7 +56,7 @@
       "line_approx": 95,
       "current_text": "Toang rồi. Cái này là phải cần tới thuốc rồi.",
       "proposed_text": "Nguy rồi. Cái này phải uống thuốc thôi.",
-      "reason": "'Toang rồi' là tiếng lóng mạng internet làm méo mó tính cách mộc mạc của nhân vật Kenji. Vế sau bị thừa chữ 'là phải cần tới'. Câu đề xuất gãy gọn, tự nhiên.",
+      "reason": "'Toang rồi' là tiếng lóng mạng internet làm méo mó tính cách mộc mạc của nhân vật Kenshi. Vế sau bị thừa chữ 'là phải cần tới'. Câu đề xuất gãy gọn, tự nhiên.",
       "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết khẩu ngữ"
     },
     {
@@ -64,7 +64,7 @@
       "line_approx": 119,
       "current_text": "\"Giờ này mà còn kén chọn à, đồ ngốc!\"\n\nBị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn liền bế xốc tôi lên ngang người.",
       "proposed_text": "\"Giờ này còn nói năng cái gì hả đồ ngốc!\"\n\nNổi đóa vì sốt ruột, Hiyori liền bế thốc tôi lên ngang người.",
-      "reason": "Kenji đang cằn nhằn sợ bác sĩ khám hỏi han chứ không hề kén chọn, '言ってる場合か' là 'giờ này còn nói năng gì nữa'. Cụm 'Bị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn' lạm dụng từ cảm xúc phóng đại/kiếm hiệp, đề xuất rút gọn súc tích.",
+      "reason": "Kenshi đang cằn nhằn sợ bác sĩ khám hỏi han chứ không hề kén chọn, '言ってる場合か' là 'giờ này còn nói năng gì nữa'. Cụm 'Bị chọc tức đến sôi máu, Hiyori mất hết kiên nhẫn' lạm dụng từ cảm xúc phóng đại/kiếm hiệp, đề xuất rút gọn súc tích.",
       "reference": "anti-ai-guide.md: Bảng bài trừ văn dịch máy (Cấm phóng đại cảm xúc 'sôi máu' & dịch sai ngữ cảnh đối thoại)"
     },
     {
@@ -120,7 +120,7 @@
       "line_approx": 317,
       "current_text": "\"Mấy thứ như đôi mắt này, bản thân tôi cứ nghĩ mình chơi 'cheat' cơ đấy.\"\n\n\"'Cheat'... sao?\"\n\n\"À, tiếng lóng ám chỉ sự gian lận, đặc biệt khác thường ấy mà...\"",
       "proposed_text": "\"Đôi mắt này, bản thân tôi cũng thấy đúng là 'cheat' thật đấy chứ.\"\n\n\"'Cheat'... sao?\"\n\n\"À, từ lóng mang nghĩa đặc biệt hay khác thường ấy mà...\"",
-      "reason": "Kenji giải thích với bác sĩ rằng đây là từ lóng mang nghĩa 'đặc biệt hay khác thường' ('特別とか異常とかいう意味のスラングです'). Bản dịch tự ý chèn thêm 'sự gian lận' không có trong nguyên tác làm câu thoại gượng gạo.",
+      "reason": "Kenshi giải thích với bác sĩ rằng đây là từ lóng mang nghĩa 'đặc biệt hay khác thường' ('特別とか異常とかいう意味のスラングです'). Bản dịch tự ý chèn thêm 'sự gian lận' không có trong nguyên tác làm câu thoại gượng gạo.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Bám sát lời thoại gốc, không tự thêm ý)"
     },
     {

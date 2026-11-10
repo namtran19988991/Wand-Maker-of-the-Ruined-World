@@ -1,7 +1,7 @@
 {
   "agent": "novel-editor",
   "chapter": 35,
-  "summary": "Bản dịch chương 35 nhìn chung đã truyền tải khá tốt sự hài hước và tính logic của Kenji, tuy nhiên còn mắc một số lỗi diễn đạt lê thê so với câu gốc JP, dịch sai vị trí địa lý ('ngoài khơi' thay vì 'ven biển'), tự ý chèn thành ngữ bôi vẽ ('từng chân tơ kẽ tóc', 'ngàn cân treo sợi tóc', 'nói toạc móng heo', 'Chết là hết'), dùng từ ngữ kiếm hiệp/tu tiên ('bạo phát', 'thống khổ', Kenji xưng 'Ta' với thằn lằn con) và vi phạm từ cấm ('lũ kỳ giông lửa', 'cõi đời').",
+  "summary": "Bản dịch chương 35 nhìn chung đã truyền tải khá tốt sự hài hước và tính logic của Kenshi, tuy nhiên còn mắc một số lỗi diễn đạt lê thê so với câu gốc JP, dịch sai vị trí địa lý ('ngoài khơi' thay vì 'ven biển'), tự ý chèn thành ngữ bôi vẽ ('từng chân tơ kẽ tóc', 'ngàn cân treo sợi tóc', 'nói toạc móng heo', 'Chết là hết'), dùng từ ngữ kiếm hiệp/tu tiên ('bạo phát', 'thống khổ', Kenshi xưng 'Ta' với thằn lằn con) và vi phạm từ cấm ('lũ kỳ giông lửa', 'cõi đời').",
   "proposals": [
     {
       "id": 1,
@@ -40,7 +40,7 @@
       "line_approx": 67,
       "current_text": "Tôi cũng hứng thú với ma thú đấy, nhưng hiện tại tôi đã bận tối mắt tối mũi với mấy con kỳ giông lửa rồi, nên việc rơi vào tay mình chỉ là một xấp giấy tờ lại thành ra may.",
       "proposed_text": "Tôi cũng hứng thú với ma thú đấy, nhưng hiện tại đang bù đầu với mấy con kỳ giông lửa rồi nên nhận về mỗi xấp giấy tờ lại thành ra may.",
-      "reason": "Tránh cường điệu hóa cảm xúc nhân vật ('bận tối mắt tối mũi' cho 手一杯), đồng thời xóa dấu phẩy thừa trước liên từ 'nên'; giữ giọng độc thoại mộc mạc, gãy gọn của Kenji.",
+      "reason": "Tránh cường điệu hóa cảm xúc nhân vật ('bận tối mắt tối mũi' cho 手一杯), đồng thời xóa dấu phẩy thừa trước liên từ 'nên'; giữ giọng độc thoại mộc mạc, gãy gọn của Kenshi.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
@@ -160,7 +160,7 @@
       "line_approx": 345,
       "current_text": "Từ hôm nay các nhóc là thành viên của nhà Oori. Đừng xem Kế Hỏa là mẹ làm gì. Ta cũng không đời nào giao các nhóc cho Lam Phù Thủy đâu.",
       "proposed_text": "Từ hôm nay các nhóc là thành viên của nhà Oori. Đừng nhận Kế Hỏa làm mẹ làm gì. Anh cũng không đời nào giao các nhóc cho Lam Phù Thủy đâu.",
-      "reason": "Xóa bỏ đại từ nhân xưng mang màu sắc cổ trang/kiếm hiệp ('Ta'), bảo đảm tính nhất quán trong khẩu ngữ thân mật đời thường của Kenji ('Anh').",
+      "reason": "Xóa bỏ đại từ nhân xưng mang màu sắc cổ trang/kiếm hiệp ('Ta'), bảo đảm tính nhất quán trong khẩu ngữ thân mật đời thường của Kenshi ('Anh').",
       "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
     }
   ]

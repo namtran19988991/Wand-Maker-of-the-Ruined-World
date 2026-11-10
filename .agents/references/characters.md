@@ -5,8 +5,8 @@
 
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
-| 大利 賢師 (Oori Kenji) / 俺 | Oori Kenji / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
-| 青梅の魔女 / 青の魔女 / 青山ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenji. |
+| 大利 賢師 (Oori Kenshi) / 俺 | Oori Kenshi / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
+| 青梅の魔女 / 青の魔女 / 青山ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
@@ -21,11 +21,11 @@
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |
 | 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Phù thủy Tokyo bị suy giảm trí tuệ do hợp nhất với lươn điện, phụ trách khôi phục thủy sản Vịnh Tokyo. |
-| 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenji về tổ. |
+| 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenshi về tổ. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển cơ thể người chết não). |
 | 財前 金太郎 (Zaizen Kintarou) | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |
 | 半田 作之助 (Handa Sakunosuke) | Handa Sakunosuke | Cựu thợ sửa ống nước ở Saitama, sinh viên khoa Ngôn ngữ học; người nảy ra ý tưởng van Tesla và trở thành Giáo sư khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo. |
-| 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Phù thủy cai quản quận Adachi; thân hình hộ pháp cao trên 1m9, có hai sừng, mặc áo tokkoufuku kiểu nữ quái xế; bị ma lực bạo phát suốt hai năm rưỡi và được giải thoát nhờ trượng phép do Kenji chế tác; bị đồn là phù thủy ăn thịt người. |
+| 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Phù thủy cai quản quận Adachi; thân hình hộ pháp cao trên 1m9, có hai sừng, mặc áo tokkoufuku kiểu nữ quái xế; bị ma lực bạo phát suốt hai năm rưỡi và được giải thoát nhờ trượng phép do Kenshi chế tác; bị đồn là phù thủy ăn thịt người. |
 | 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
@@ -48,8 +48,8 @@
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
 | モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |
-| モクタン、セキタン、ツバキ (Mokutan, Sekitan, Tsubaki) | Mokutan, Sekitan, Tsubaki | Ba chú kỳ giông lửa do Kế Hỏa và Lam Phù Thủy sinh ra; được Kenji cấy Gremlin thuần dưỡng và đặt tên theo món khoái khẩu (Than củi, Than đá, Dầu hoa trà); nuôi trong lò phản xạ làm thợ rèn. |
+| モクタン、セキタン、ツバキ (Mokutan, Sekitan, Tsubaki) | Mokutan, Sekitan, Tsubaki | Ba chú kỳ giông lửa do Kế Hỏa và Lam Phù Thủy sinh ra; được Kenshi cấy Gremlin thuần dưỡng và đặt tên theo món khoái khẩu (Than củi, Than đá, Dầu hoa trà); nuôi trong lò phản xạ làm thợ rèn. |
 | 村雲 雁弥 (Murakumo Kariya) | Murakumo Kariya | Pháp sư giấu nghề, cựu nhân viên quán ăn mê hái rau rừng; nhân viên trực đài quan sát núi Nishi-Azuma; sở hữu ma pháp xạ kích cung tên vàng vô hình cực mạnh (tầm xa 20km); thầm yêu Usagi Itsuwara và đã bắn hạ Daidarabotchi để cứu Okyaku rồi quyết định mang bí mật xuống mồ. |
 | 兎イツワラ (Usagi Itsuwara) | Usagi Itsuwara | Nữ phù thủy duy nhất và là người duy nhất không cùng huyết thống trong Hiệp hội Thợ săn Tohoku; tai thỏ, tóc hồng, tính tình hoạt bát, đáng yêu; sở hữu ma pháp cường hóa và ban phước; vị hôn thê của Okyaku. |
 | 氈鹿アオケラ (Kamoshika Aokera) | Kamoshika Aokera / Aokera | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, sở hữu ma pháp bão tố/lốc xoáy khổng lồ thổi bạt độc khí của Daidarabotchi. |
-| 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenji. |
+| 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenshi. |

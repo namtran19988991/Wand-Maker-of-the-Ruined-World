@@ -78,8 +78,8 @@ def match_context(jp_text: str, workspace_root: Path):
                     found_char_names.add(v)
                 break
 
-    # Kenji là MC luôn luôn có mặt
-    found_char_names.add("kenji")
+    # Kenshi là MC luôn luôn có mặt
+    found_char_names.add("Kenshi")
     found_char_names.add("oori")
     found_char_names.add("俺")
     found_char_names.add("tôi")
@@ -99,7 +99,7 @@ def match_context(jp_text: str, workspace_root: Path):
         a_match = is_character_relevant(speaker_a, found_char_names)
         b_match = is_character_relevant(speaker_b, found_char_names)
 
-        # Nếu một trong hai bên là Độc giả / Tự thuật (dành cho MC Kenji)
+        # Nếu một trong hai bên là Độc giả / Tự thuật (dành cho MC Kenshi)
         if "tự thuật" in speaker_b.lower() or "độc giả" in speaker_b.lower():
             b_match = True
 

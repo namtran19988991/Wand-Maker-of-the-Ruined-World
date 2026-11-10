@@ -1,14 +1,14 @@
 {
   "agent": "novel-editor",
   "chapter": 32,
-  "summary": "Bản dịch chương 32 nhìn chung bám sát cốt truyện và thuật ngữ kỹ thuật, song vẫn còn vướng một số hạt sạn văn phong AI như bôi vẽ cảm xúc sến sẩm, câu ghép lê thê và đối thoại thiếu chất khẩu ngữ tếu táo của Kenji. Các đề xuất dưới đây tập trung trả lại sự gãy gọn mộc mạc, làm sống động lời thoại đời thường và sửa lỗi gõ máy cơ học.",
+  "summary": "Bản dịch chương 32 nhìn chung bám sát cốt truyện và thuật ngữ kỹ thuật, song vẫn còn vướng một số hạt sạn văn phong AI như bôi vẽ cảm xúc sến sẩm, câu ghép lê thê và đối thoại thiếu chất khẩu ngữ tếu táo của Kenshi. Các đề xuất dưới đây tập trung trả lại sự gãy gọn mộc mạc, làm sống động lời thoại đời thường và sửa lỗi gõ máy cơ học.",
   "proposals": [
     {
       "id": 1,
       "line_approx": 39,
       "current_text": "\"Nghe có vẻ nguy hiểm đấy chứ...?\"\n\n\"Đúng vậy ạ. Nguy hiểm lắm luôn. Thế nên em mới lo ngay ngáy suốt mấy hôm nay.\"",
       "proposed_text": "\"Nghe căng vậy...?\"\n\n\"Đúng thế đấy ạ. Nguy hiểm lắm luôn ấy, nên em mới lo ngay ngáy suốt mấy hôm nay.\"",
-      "reason": "Kenji dùng khẩu ngữ đời thường ngắn gọn 'やばくね', dịch thành 'Nghe có vẻ nguy hiểm đấy chứ...?' nghe quá sách vở, trang trọng như văn bản y tế. Lời đối đáp của Kế Hỏa cũng cần tăng tính khẩu ngữ tự nhiên.",
+      "reason": "Kenshi dùng khẩu ngữ đời thường ngắn gọn 'やばくね', dịch thành 'Nghe có vẻ nguy hiểm đấy chứ...?' nghe quá sách vở, trang trọng như văn bản y tế. Lời đối đáp của Kế Hỏa cũng cần tăng tính khẩu ngữ tự nhiên.",
       "reference": "anti-ai-guide.md - Bảng chuyển đổi văn dịch máy"
     },
     {
@@ -24,7 +24,7 @@
       "line_approx": 73,
       "current_text": "Dù sao tôi cũng là một thợ làm trượng phép cơ mà. Tuy dạo này cũng có lấn sân sang làm bùa hộ mệnh, nhưng quả nhiên chỉ khi chế tác trượng phép thì nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất. Đây chính là thiên chức của đời tôi.",
       "proposed_text": "Dù sao tôi cũng là thợ làm trượng phép cơ mà. Tuy dạo này cũng có lấn sân sang làm bùa hộ mệnh, nhưng quả nhiên chỉ khi chế tác trượng phép thì tôi mới thấy hào hứng nhất. Đây chính là thiên chức của đời tôi.",
-      "reason": "AI tự ý bôi vẽ thêm cụm từ hoa mỹ sến sẩm 'nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất' cho một cụm khẩu ngữ đơn giản '一番テンション上がる', làm sai lệch chất giọng mộc mạc, tếu táo của Kenji.",
+      "reason": "AI tự ý bôi vẽ thêm cụm từ hoa mỹ sến sẩm 'nhiệt huyết trong tôi mới bùng cháy mãnh liệt nhất' cho một cụm khẩu ngữ đơn giản '一番テンション上がる', làm sai lệch chất giọng mộc mạc, tếu táo của Kenshi.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sến sẩm"
     },
     {
@@ -56,9 +56,8 @@
       "line_approx": 195,
       "current_text": "Phù thủy cầm trượng của tôi càng lập được nhiều chiến công, danh tiếng về những cây trượng của tôi sẽ càng vang xa. Tuyệt cú mèo luôn!",
       "proposed_text": "Phù thủy cầm trượng của tôi càng lập nhiều chiến công, danh tiếng về những cây trượng của tôi sẽ càng vang xa. Thế thì còn gì bằng!",
-      "reason": "Thán từ 'Tuyệt cú mèo luôn!' mang phong vị cũ kỹ, cải lương của những thập niên trước, hoàn toàn lệch tông với khẩu ngữ thanh niên hiện đại của Kenji khi thốt lên '最高だな！'.",
+      "reason": "Thán từ 'Tuyệt cú mèo luôn!' mang phong vị cũ kỹ, cải lương của những thập niên trước, hoàn toàn lệch tông với khẩu ngữ thanh niên hiện đại của Kenshi khi thốt lên '最高だな！'.",
       "reference": "anti-ai-guide.md - Thán từ khẩu ngữ đời thường"
     }
   ]
 }
-

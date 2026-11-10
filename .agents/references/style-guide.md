@@ -29,8 +29,8 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
   Áp dụng khi nhắc đến nhân vật trong lời dẫn truyện hoặc trong lời thoại:
  - **Nhân vật chính diện / Người tốt:** Hạn chế dùng từ "kẻ", có thể dùng khi nhắc đến tính xấu của nhân vật:
     - Ví dụ 1: khi nhắc đến nhân vật chính, người tốt:
-        + Sai: "Kenji là **kẻ** mà ai cũng biết".
-        + Đúng: "Kenji là **người** mà ai cũng biết".
+        + Sai: "Kenshi là **kẻ** mà ai cũng biết".
+        + Đúng: "Kenshi là **người** mà ai cũng biết".
     - Ví dụ 2: khi nhắc đến tính xấu hoặc tự trào, lựa chọn cho phù hợp với ngữ cảnh:
         + Có thể dùng: "Vì tôi là một kẻ lười biếng"
         + Hoặc có thể dùng: "Vì tôi là một người lười biếng"
@@ -136,7 +136,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 1. **Xưng hô phải chuẩn quan hệ:** Trước khi dịch hội thoại, luôn xác định rõ ai đang nói với ai (tuổi tác, bối cảnh, thân sơ, thứ bậc).
 2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`).
-3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Kenji, mau nấp ra sau tôi!"` thay vì `"Anh Kenji, mau nấp..."`).
+3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Kenshi, mau nấp ra sau tôi!"` thay vì `"Anh Kenshi, mau nấp..."`).
 4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
    - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.
    - Mỗi nhân vật khi đối thoại trực tiếp **chỉ dùng duy nhất MỘT đại từ cố định** (Ví dụ: chỉ ghi `anh`, tuyệt đối không ghi `anh / cậu`).

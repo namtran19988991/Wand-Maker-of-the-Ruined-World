@@ -71,7 +71,7 @@
 | 呪い返し | Lời nguyền phản phệ / Phản phệ | Hiện tượng ma pháp | Tình trạng ma lực phản phệ cực mạnh gây tử vong cho người dùng khi thi triển ma pháp nguyền rủa thất bại. |
 | キノコ病 | Bệnh nấm (Dịch bệnh nấm) | Dịch bệnh ma pháp / Ký sinh | Dịch bệnh truyền nhiễm do bào tử ma vật nấm của tên pháp sư vùng Iruma gieo rắc; nấm mọc trên đỉnh đầu rút cạn ma lực và thể lực, trở nặng dẫn tới tử vong 100% nếu người bệnh từng ngất do cạn kiệt ma lực. |
 | 時間加速魔法 | Ma pháp gia tốc thời gian | Ma pháp thời gian / Kỹ thuật ma pháp | Ma pháp thứ ba của Daidarabotchi dùng vào phút chót trước khi chết, tương ứng với viên Gremlin màu đen 15mm. |
-| 賢視 (Kenshi) / K | Kenshi / K | Đơn vị ma lực | Đơn vị cơ bản của ma lực do Đại Học Ma Pháp Tokyo quy định (1.0K = lượng ma lực làm đổi màu 1mm trên thanh Gremlin màu cấu trúc 400nm, tương đương lượng ma lực trung bình của một người bình thường); đặt theo tên của Oori Kenji. |
+| 賢視 (Kenshi) / K | Kenshi / K | Đơn vị ma lực | Đơn vị cơ bản của ma lực do Đại Học Ma Pháp Tokyo quy định (1.0K = lượng ma lực làm đổi màu 1mm trên thanh Gremlin màu cấu trúc 400nm, tương đương lượng ma lực trung bình của một người bình thường); đặt theo tên của Oori Kenshi. |
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
 
 ---
@@ -88,7 +88,9 @@
 | 狩りには×××キキ三つレトェあれば良いウェス・ァィヤ | Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya) | Thần chú khởi tạo cung tên ma pháp | Thần chú bước 1 của Murakumo tạo cung tên hoàng kim. |
 | 忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ | Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu) | Thần chú ẩn thân & quỹ đạo tên | Thần chú bước 2 của Murakumo che giấu sự hiện diện và dẫn đường tên từ tầng đối lưu. |
 | 狩るか×××・狩られるかポラ・×××× | Đi săn (×××) hay bị săn (Pora ××××) | Thần chú cường hóa sát thương cực hạn | Thần chú bước 3 tăng uy lực kinh thiên động địa nhưng nếu trượt sẽ phản phệ giết chết người dùng. |
+| 沸き立て×××我が××血潮デーニッ | Sục sôi đi (×××) dòng máu (××) của ta (Dênit) | Thần chú cường hóa thể chất | Thần chú cường hóa tốc độ và thể lực hệ Daenikh của Hiyori (học lại từ Hấp Huyết Pháp Sư). |
 | 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
+| 両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka） | "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?" | Thần chú thấu thị (Y tế / Chụp X-quang) | Câu thần chú thấu thị của Mục Ngọc Phù Thủy được bác sĩ ma pháp Ishiya dùng qua kỹ thuật Niệm Chú Đường Vòng với 3 cấp độ công suất để chụp X-quang chẩn đoán viêm ruột thừa cho Kenshi. |
 
 ---
 
@@ -96,22 +98,22 @@
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
-| ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà hai lớp cầu do Kenji chế tác từ tinh thể trạm biến áp. |
-| キュアノス | Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenji chế tác riêng cho Lam Phù Thủy. |
-| 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenji làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
+| ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà hai lớp cầu do Kenshi chế tác từ tinh thể trạm biến áp. |
+| キュアノス | Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenshi chế tác riêng cho Lam Phù Thủy. |
+| 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenshi làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
-| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenji chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
+| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenshi chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
 | 十三祭具 | Mười ba tế cụ | Bộ khí cụ ma pháp | Bộ 13 dải Mobius gồm 12 vòng nhỏ chia sẻ ma lực và 1 vòng lớn làm tiêu điểm phóng xuất ma pháp, chế tác từ Gremlin 80mm của Đại Quái Thú. |
 | 血杖ヴァンピール | Huyết Trượng Vampir | Trượng phép | Trượng ma thạch đầu tiên do Đại Học Ma Pháp Tokyo chế tạo từ ma thạch Blood Moon, Kyogoku Yamato sử dụng làm tiên phong trong chiến dịch tái chiếm quận Minato. |
 | 焦点杖 | Trượng tiêu điểm | Khí cụ ma pháp | Cây trượng chỉ huy trong bộ Mười ba tế cụ nghi thức ma pháp, dùng để định vị mục tiêu và phóng xuất ma pháp tập hợp. |
 | 錫杖 (Khakkhara) | Tích trượng | Khí cụ / Vũ khí | Gậy tu hành Phật giáo có gắn các vòng kim loại; nguồn cảm hứng hình thức cho trượng phép của Địa Ngục Phù Thủy. |
 | 御守り (アミュレット) | Bùa hộ mệnh (Amulet) | Phụ kiện ma pháp / Khí cụ | Phụ kiện trang sức (mặt dây chuyền, nhẫn...) chế tác từ Gremlin cẩm thạch pha máu của người dùng theo tỷ lệ 2:8; giúp tăng tốc độ hồi phục ma lực tối đa 5% khi ở trong phạm vi 1-2m. |
-| 七支刀型ゲテモノ魔法杖 | Trượng phép kì dị hình Thất Chi Đao | Trượng phép giải trí | Cây trượng phép quái chiêu lấy cảm hứng từ thanh bảo kiếm Thất Chi Đao do Kenji chế tác nghịch ngợm giải trí sau đợt nghiên cứu bùa hộ mệnh. |
+| 七支刀型ゲテモノ魔法杖 | Trượng phép kì dị hình Thất Chi Đao | Trượng phép giải trí | Cây trượng phép quái chiêu lấy cảm hứng từ thanh bảo kiếm Thất Chi Đao do Kenshi chế tác nghịch ngợm giải trí sau đợt nghiên cứu bùa hộ mệnh. |
 | マモノバサミ | Bẫy ma thú (Bẫy ma thú dạng kẹp) | Khí cụ săn bắn / Bẫy | Bẫy thú cải tiến cắm các mảnh ma thạch hai màu xen kẽ; khi nạp ma lực sẽ làm chậm dòng thời gian của đối tượng lọt vào bên trong, giúp bắt sống hoặc tiêu diệt ma vật dễ dàng. |
-| 火守乃杖 (Himori no Tsue) | Hỏa Thủ Nãi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenji làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
+| 火守乃杖 (Himori no Tsue) | Hỏa Thủ Nãi Trượng | Trượng phép / Đạo cụ phong ấn | Cây trượng phép dạng đèn lồng hai lớp phong ấn bọc phiến thạch anh Kenshi làm riêng cho Kế Hỏa Phù Thủy; làm chậm dòng thời gian 1/40.000 lần (1 ngày trong bằng 110 năm ngoài), khuếch đại ma pháp 3 lần, ngăn ma lực chảy ngược và buff hỏa ma pháp cho người có quan hệ huyết thống. |
 | 銃杖 (ガン・ワンド) | Súng trượng | Khí cụ / Vũ khí ma pháp | Vũ khí kết hợp giữa trượng phép và súng săn, cơ chế biến hình gậy ngụy trang; vừa làm trượng vừa làm súng bắn đạn phong ấn. |
 | 封印弾 | Đạn phong ấn | Khí cụ / Đạn dược | Loại đạn tích hợp cơ chế thu nhỏ và tối ưu hóa từ bẫy ma thú; bắn tỉa từ xa làm chậm thời gian và kiềm tỏa ma vật. |
-| 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenji chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
+| 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenshi chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
 | 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
 | 構造色グレムリン棒 / 構造色グレムリン | Thanh Gremlin màu cấu trúc / Gremlin màu cấu trúc | Khí cụ đo lường ma pháp | Thanh Gremlin khắc các rãnh nano (200-500nm) đóng vai trò thước đo định lượng và thanh hiển thị lượng ma lực còn lại của người và ma vật; vật mẫu chuẩn gửi tới Đại Học Ma Pháp Tokyo. |
 
@@ -121,7 +123,7 @@
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
-| オクタメテオライト | Oktameteorite | Khoáng thạch ma pháp | Thiên thạch ma thạch màu lam xám rơi xuống Okutama, độ cứng Mohs 11; báu vật của Kenji. |
+| オクタメテオライト | Oktameteorite | Khoáng thạch ma pháp | Thiên thạch ma thạch màu lam xám rơi xuống Okutama, độ cứng Mohs 11; báu vật của Kenshi. |
 | 水晶 (電波/電気を喰う結晶) | Tinh thể ăn điện | Dị tượng / Tinh thể bí ẩn | Dị tượng tinh thể trắng sữa ký sinh phá hủy đồ điện sau mưa sao băng. |
 | 魔法石 | Ma thạch | Khoáng vật ma pháp | Khoáng thạch phát động ma pháp khi kích hoạt bằng âm thanh đúng tần số riêng. |
 | グレムリン | Gremlin | Tinh thể / Bào tử ma thạch | Bào tử ma thạch ký sinh ăn điện phá hủy máy móc sau thảm họa. |
@@ -145,11 +147,11 @@
 | 魔法生物 | Sinh vật ma pháp | Sinh vật huyền bí | Động vật hoang dã mang đá quý trên cơ thể, dùng tiếng kêu kích hoạt phép. |
 | 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang ngọc đỏ trên trán, bắn được tia sáng. |
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
-| フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenji nhìn nhầm với hình dạng chồn của Kei. |
+| フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenshi nhìn nhầm với hình dạng chồn của Kei. |
 | 目玉の使い魔 | Con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. |
 | 獣カマキリ | Thú bọ ngựa | Quái vật biến dị / Chimera | Ma vật chimera kết hợp giữa dã thú và bọ ngựa làm tổ tại Tháp Tokyo, đuôi bắn gai nhọn như đạn ghém; có cá thể bảy màu khổng lồ làm thủ lĩnh. |
 | 子株 (Kokabu) | Mầm non | Sinh học / Thực vật ma pháp | Đứa con sinh ra từ cành rễ và hoa của Hoa Phù Thủy; nửa thân trên mang hình người, nửa thân dưới là rễ cuống hoa. |
-| ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenji nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
+| ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenshi nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
 | 火蜥蜴 (Salamander) | Kỳ giông lửa (Salamander) | Sinh vật ma pháp / Ma vật biến dị | Con lai biến dị sinh ra từ màn mây mưa phóng hỏa giữa Kế Hỏa Phù Thủy và Lam Phù Thủy; kích thước cỡ ngón tay trỏ, toàn thân đỏ rực như lửa, đốm lửa ở đuôi, ngực đính Gremlin lam; ăn than củi và có thể phun lửa nung chảy cả sắt thép. |
 | 魔獣 | Ma thú | Sinh vật thuần hóa | Ma vật đáp ứng đủ 5 điều kiện chăn nuôi và chịu sự kiểm soát của con người sau khi cấy Gremlin. |
 | クラーケン (Kraken) | Kraken | Ma vật biển / Giáp loại 2 | Ma vật biển hùng mạnh cấp Giáp loại 2, từng hoành hành ven biển Hokkaido phá hủy tàu thuyền và bãi nuôi trồng, bị Nhân Ngư Phù Thủy tiêu diệt dưới đáy biển sâu. |
@@ -167,7 +169,7 @@
 |---|---|---|---|
 | 東京魔女集会 | Hội Đồng Phù Thủy Tokyo | Tổ chức / Chính trị | Liên minh phù thủy/pháp sư Tokyo và vùng phụ cận phụ trách trị an, cứu trợ và phân định trật tự sau thảm họa. |
 | 東京魔法大学 (Tokyo Mahou Daigaku) | Đại Học Ma Pháp Tokyo | Cơ sở giáo dục / Học thuật | Trường đại học ma pháp đầu tiên tại quận Bunkyo do Ohinata Kei làm hiệu trưởng, đào tạo Ma Thuật Sư. |
-| 青梅 (青山ヒヨリの統治領域) | Địa bàn cai quản của Lam Phù Thủy | Địa bàn thế lực | Thành phố Ome phía tây Tokyo do Aoyama Hiyori (Lam Phù Thủy) bảo hộ và duy trì trật tự; giáp ranh Okutama của Kenji. |
+| 青梅 (青山ヒヨリの統治領域) | Địa bàn cai quản của Lam Phù Thủy | Địa bàn thế lực | Thành phố Ome phía tây Tokyo do Aoyama Hiyori (Lam Phù Thủy) bảo hộ và duy trì trật tự; giáp ranh Okutama của Kenshi. |
 | 竜の魔女の縄張り | Địa bàn của Long Phù Thủy | Địa bàn thế lực | Khu vực Musashimurayama, Higashiyamato, Higashimurayama xung quanh con đập vỡ do Long Phù Thủy chiếm cứ. |
 | 文京区 (未来視の魔法使いの統治領域) | Khu vực quản lý của Tiên Tri Pháp Sư | Địa bàn thế lực | Quận Bunkyo, khu vực an toàn nhất Tokyo; phụ trách cứu tế chống nạn đói và bảo tồn an ninh. |
 | 荒川・台東区 (花の魔女の統治領域) | Địa bàn cai quản của Hoa Phù Thủy | Địa bàn thế lực | Quận Arakawa và Taito do Hoa Phù Thủy cai quản; trung tâm nông nghiệp ma pháp cung cấp lương thực. |
@@ -175,7 +177,7 @@
 | 八王子の統治領域 | Địa bàn cai quản của Phù Thủy Xứ Hachioji | Địa bàn thế lực | Thành phố Hachioji phía tây Tokyo, do Phù Thủy Xứ Hachioji quản lý bằng xích phong ấn. |
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Dân sự | Lực lượng chuyên thu hồi kim loại quý, đá quý và vật tư y tế trong phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 | 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
-| 魔女集会 | Buổi họp mặt phù thủy | Tổ chức / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận. |
+| 魔女集会 / 魔女の集会 | Hội đồng Phù thủy | Tổ chức / Chính trị / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận; cũng chỉ tổ chức quyền lực tối cao quản lý Tokyo. |
 | 港区自治警備隊 | Đội Tự vệ Quận Minato / Đội Cảnh bị Quận Minato | Lực lượng vũ trang / Cảnh bị | Lực lượng tuần tra tự quản của cư dân quận Minato bảo vệ địa bàn trước thảm họa ma vật. |
 | 港区奪還作戦 | Chiến dịch tái chiếm quận Minato | Chiến dịch / Quân sự | Chiến dịch do Hội Đồng Phù Thủy Tokyo và Đại Học Ma Pháp Tokyo phối hợp phát động ngày 25/12 nhằm đoạt lại quận Minato từ tay ma vật. |
 | 文京区医療班 | Ban Y tế Quận Bunkyo | Tổ chức / Y tế | Lực lượng y tế thuộc địa bàn quản lý của Tiên Tri Pháp Sư tại quận Bunkyo, chịu trách nhiệm phòng chống dịch bệnh và chăm sóc sức khỏe cộng đồng. |
@@ -193,9 +195,9 @@
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
-| 奥多摩 (Okutama) | Okutama | Địa danh | Vùng đồi núi phía tây Tokyo, nơi Kenji ở ẩn. |
+| 奥多摩 (Okutama) | Okutama | Địa danh | Vùng đồi núi phía tây Tokyo, nơi Kenshi ở ẩn. |
 | 青梅 (Ome) | Ome | Địa danh | Thành phố phía tây Tokyo do Lam Phù Thủy cai quản. |
-| 奥多摩変電所 (Okutama Hendensho) | Trạm biến áp Okutama | Địa danh | Nơi Kenji đến thu thập tinh thể điện. |
+| 奥多摩変電所 (Okutama Hendensho) | Trạm biến áp Okutama | Địa danh | Nơi Kenshi đến thu thập tinh thể điện. |
 | 東京都 (Tokyo-to) | Tokyo | Địa danh | Thủ đô Nhật Bản. |
 | 入間 (Iruma) | Iruma | Địa danh | Thành phố thuộc tỉnh Saitama giáp ranh Tokyo. |
 | 港区 (Minato-ku) | Quận Minato | Địa danh | Quận ven biển vịnh Tokyo, nơi quái thú khổng lồ từng đổ bộ. |
@@ -205,7 +207,7 @@
 | 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố giáp Ome, bị đóng băng toàn bộ sau đòn Kyanos của Lam Phù Thủy. |
 | あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Nơi tổ chức buổi họp mặt bất thường của Hội Đồng Phù Thủy Tokyo. |
 | 葛飾区 (Katsushika-ku) | Quận Katsushika | Địa danh | Quận phía đông Tokyo nơi lập nông trường khai hoang nhưng bị ma vật cắn phá. |
-| 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Quê hương của Kenji, nổi tiếng với món thịt cốt lết sốt miso. |
+| 愛知 (Aichi) | Tỉnh Aichi / Aichi | Địa danh | Quê hương của Kenshi, nổi tiếng với món thịt cốt lết sốt miso. |
 | 荒川区 (Arakawa-ku) | Quận Arakawa | Địa danh | Quận ở Tokyo do Hoa Phù Thủy cai quản cùng quận Taito. |
 | 台東区 (Taito-ku) | Quận Taito | Địa danh | Quận ở Tokyo do Hoa Phù Thủy cai quản cùng quận Arakawa. |
 | 文京区 (Bunkyo-ku) | Quận Bunkyo | Địa danh | Quận do Tiên Tri Pháp Sư cai quản, nơi bảo tồn tốt nhất và là trung tâm an ninh Tokyo. |
@@ -247,7 +249,7 @@
 | へき開面 (Cleavage plane) | Mặt cát khai | Khái niệm khoáng vật học | Mặt phẳng cấu trúc tinh thể dễ bị nứt vỡ khi chịu lực tác động. |
 | 吊り橋効果 (Suspension bridge effect) | Hiệu ứng cầu treo | Khái niệm tâm lý | Hiện tượng tâm lý khi ở trong tình cảnh nguy hiểm kích thích khiến nhịp tim tăng vọt dễ ngộ nhận là rung động tình cảm. |
 | 研削盤 (Grinder) | Máy mài cơ bản / Máy mài trục (Grinder) | Khí cụ / Cơ khí | Máy mài trục cơ bản chạy bằng năng lượng guồng nước thông qua hệ thống bánh răng, ròng rọc và thế năng do phòng nghiên cứu Handa cải tạo. |
-| 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenji tự dựng trên đồi sau nhà. |
+| 反射炉 (Hansharo) | Lò phản xạ | Kỹ thuật / Công nghệ | Lò nung nhiệt độ cao đạt 1600 độ C không dùng điện ga, Kenshi tự dựng trên đồi sau nhà. |
 | 登り窯 (Noborigama) | Lò dốc | Kỹ thuật / Lò nung | Loại lò nung gốm sứ đạt nhiệt độ 1200 độ C. |
 | 木炭自動車 | Xe chạy than củi | Phương tiện cơ khí | Phương tiện chạy bằng khí than củi công suất thấp thời hậu tận thế, dùng nối thành đoàn tàu chở hàng trên tuyến Marunouchi cũ. |
 | 雨樋式地上水道網 | Mạng lưới máng dẫn nước trên mặt đất | Công trình / Kỹ thuật | Hệ thống cấp nước lộ thiên bằng máng xối trên mặt đất thay thế mạng lưới cấp nước ngầm đã tê liệt tại Tokyo. |
@@ -279,7 +281,7 @@
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
 | ジンギスカン (Jingisukan) | Jingisukan | Văn hóa ẩm thực | Món thịt cừu nướng trứ danh của Hokkaido. |
-| ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng Otaku | Cách gọi đùa giữa Kenji và Lam Phù Thủy về việc cuồng động vật lông xù thay vì con người. |
+| ケモナー / ヒトナー | Cuồng thú (Kemona) / Cuồng người (Hitona) | Tiếng lóng Otaku | Cách gọi đùa giữa Kenshi và Lam Phù Thủy về việc cuồng động vật lông xù thay vì con người. |
 | 特攻服 (Tokkoufuku) | Trang phục Tokkoufuku | Đời sống / Trang phục | Loại áo khoác dài thụng thình thêu khẩu hiệu đặc trưng của giới quái xế (bousouzoku) Nhật Bản. |
 | 土下座 (Dogeza) | Dập đầu tạ tội (Dogeza) | Văn hóa Nhật Bản | Tư thế quỳ sụp dập đầu sát đất để tạ lỗi hoặc khẩn cầu tha thiết. |
 | 浦島太郎 (Urashima Taro) | Urashima Taro | Văn hóa / Tích truyện | Nhân vật cổ tích Nhật Bản xuống Long Cung ít ngày nhưng trở về trần gian thì đã qua hàng trăm năm. |
@@ -294,5 +296,5 @@
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
 | シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Mưa sao băng ngày 4/4 mang theo ma thạch gây ra thảm họa Gremlin. |
-| 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenji và em gái Lam Phù Thủy yêu thích. |
+| 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenshi và em gái Lam Phù Thủy yêu thích. |
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |

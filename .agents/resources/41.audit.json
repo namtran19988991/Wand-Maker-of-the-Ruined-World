@@ -24,7 +24,7 @@
       "line_approx": 81,
       "current_text": "Tạm thời tôi nghĩ mấy chuyện kiểu này cứ quẳng sang cho Đại Học Ma Pháp là xong. Nơi quy tụ những bộ não xuất chúng như Đại Học Ma Pháp Tokyo chắc sẽ cùng nhau xúm lại giải mã bí ẩn một cách êm đẹp thôi. Dù đôi khi họ cũng chẳng giải nổi, hoặc phải mất rất nhiều thời gian.",
       "proposed_text": "Tạm thời tôi nghĩ mấy chuyện kiểu này cứ quẳng sang cho Đại Học Ma Pháp là xong. Nơi quy tụ những bộ não xuất chúng như Đại Học Ma Pháp Tokyo chắc sẽ xúm vào tháo gỡ thắc mắc đâu vào đấy thôi. Dù đôi khi họ cũng chẳng giải nổi, hoặc phải mất rất nhiều thời gian.",
-      "reason": "Bản dịch mắc cấu trúc Translationese đơ cứng 'một cách êm đẹp' và lặp từ 'cùng nhau xúm lại'. '良い感じに...疑問を紐解いてくれる' trong ngữ khí tếu táo của Kenji dịch thành 'xúm vào tháo gỡ thắc mắc đâu vào đấy' sẽ thuần Việt và sống động hơn.",
+      "reason": "Bản dịch mắc cấu trúc Translationese đơ cứng 'một cách êm đẹp' và lặp từ 'cùng nhau xúm lại'. '良い感じに...疑問を紐解いてくれる' trong ngữ khí tếu táo của Kenshi dịch thành 'xúm vào tháo gỡ thắc mắc đâu vào đấy' sẽ thuần Việt và sống động hơn.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (anti-ai-guide.md: Bảng 1)"
     },
     {
@@ -64,7 +64,7 @@
       "line_approx": 221,
       "current_text": "\"Chuyện đó tôi vẫn chưa hết ấm ức đâu đấy. Đừng có tùy tiện phát tán thứ vũ khí mang công nghệ vượt thời đại khiến tôi khó lòng bảo vệ an toàn cho Oori nữa.\"",
       "proposed_text": "\"Chuyện đó tôi vẫn chưa đồng tình đâu đấy. Đừng có tùy tiện phát tán thứ vũ khí mang công nghệ vượt thời đại khiến tôi khó lòng bảo vệ an toàn cho Oori nữa.\"",
-      "reason": "Dịch sai lệch sắc thái nhân vật: 'その件はまだ納得してないからな' là Hiyori chưa chấp nhận/chưa đồng tình với việc Kenji phân phát vũ khí nguy hiểm. Dịch 'chưa hết ấm ức' làm Hiyori thành người hờn dỗi trẻ con, mất đi sự chín chắn và vị thế đàm phán nghiêm túc.",
+      "reason": "Dịch sai lệch sắc thái nhân vật: 'その件はまだ納得してないからな' là Hiyori chưa chấp nhận/chưa đồng tình với việc Kenshi phân phát vũ khí nguy hiểm. Dịch 'chưa hết ấm ức' làm Hiyori thành người hờn dỗi trẻ con, mất đi sự chín chắn và vị thế đàm phán nghiêm túc.",
       "reference": "Trụ cột 4: Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật"
     },
     {
@@ -72,7 +72,7 @@
       "line_approx": 235,
       "current_text": "\"Hả? Đại Học Ma Pháp các người làm cái gì thế? Toàn mấy đề tài nghiên cứu nghe cuốn hút không hồi kết vậy. Nói rõ hơn xem nào.\"",
       "proposed_text": "\"Hả? Cái trường Đại Học Ma Pháp rốt cuộc là thế nào vậy? Toàn làm mấy nghiên cứu nghe thú vị vô cùng thế. Nói rõ hơn xem nào.\"",
-      "reason": "Vi phạm nghiêm trọng Bảng 2 anti-ai-guide.md (dòng 84) khi dùng đại từ kiếm hiệp/cổ trang cấm kỵ 'các người'. Ngoài ra, 'cuốn hút không hồi kết' là cách dịch máy thô cứng cho '無限にオモロそう'. Câu sửa trả lại khẩu ngữ sảng khoái, tự nhiên của Kenji.",
+      "reason": "Vi phạm nghiêm trọng Bảng 2 anti-ai-guide.md (dòng 84) khi dùng đại từ kiếm hiệp/cổ trang cấm kỵ 'các người'. Ngoài ra, 'cuốn hút không hồi kết' là cách dịch máy thô cứng cho '無限にオモロそう'. Câu sửa trả lại khẩu ngữ sảng khoái, tự nhiên của Kenshi.",
       "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang (anti-ai-guide.md: Bảng 2 dòng 84)"
     },
     {

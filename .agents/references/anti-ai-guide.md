@@ -50,6 +50,9 @@
 | Văn phong kể chuyện lê thê / sến súa: *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | Ngắn gọn, gãy gọn: *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
 | Dịch máy "sự chuẩn bị tâm lý" cho 心構え | Khẩu ngữ đanh thép, giàu cảm xúc: *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
 | Dùng nhầm 'bọn mình / chúng mình' khi kể về việc riêng với người thứ ba | Dùng chuẩn xác đại từ loại trừ: *chúng tôi, bọn tôi* | Tránh gây hiểu lầm bao hàm cả người đang lắng nghe đối thoại. |
+| *chữ ký liên danh, chấp bút thay* | *chữ ký của toàn bộ..., thay mặt soạn...* | Tránh dùng từ Hán-Việt sách vở, hành chính cũ cho hành động đời thường (`連名で, 代筆した`). |
+| *vị bác sĩ, vị viện trưởng* | *bác sĩ, viện trưởng* | Thói quen thêm tiền tố "vị" trịnh trọng hóa danh xưng nghề nghiệp vô lối, gây cảm giác xa cách, cứng đờ. |
+| *chu đáo tới tận chân răng, phục vụ tới tận chân răng* | *chăm sóc tận tình, phục vụ chu đáo* | Thành ngữ tự chế bôi vẽ phóng đại của AI; dùng từ ngữ đúng mực cho `至れり尽くせり`. |
 
 ---
 
@@ -87,20 +90,21 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *chí bảo* | *bảo vật, đồ quý* |
 | *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* |
 | *đại quốc* | *cường quốc, nước lớn* |
+| *ngủ luôn ngàn thu* | *ngủ mãi luôn, chết đi* |
 
 ---
 
 ## 3. 4 Kỹ Thuật Ngắt Nhịp & Cấu Trúc Câu Thuần Việt
 
 1. **Tách câu ngắn tạo điểm nhấn (Tránh câu ghép lê thê):**
-   - ❌ *Sai (AI nối câu dài dòng):* `"Kenji cảm thấy rất kiệt sức sau khi chế tác liên tục nhiều ngày nhưng khi nhìn thấy ma thạch phát sáng ổn định thì toàn bộ sự mệt mỏi trong anh liền tan biến."`
-   - ✅ *Đúng (Người dịch ngắt nhịp):* `"Mấy ngày ròng rã chế tác vắt kiệt sức lực của Kenji. Thế nhưng, chỉ cần nhìn thấy viên ma thạch phát sáng ổn định, bao mỏi mệt trong anh bỗng chốc liền tan biến."`
+   - ❌ *Sai (AI nối câu dài dòng):* `"Kenshi cảm thấy rất kiệt sức sau khi chế tác liên tục nhiều ngày nhưng khi nhìn thấy ma thạch phát sáng ổn định thì toàn bộ sự mệt mỏi trong anh liền tan biến."`
+   - ✅ *Đúng (Người dịch ngắt nhịp):* `"Mấy ngày ròng rã chế tác vắt kiệt sức lực của Kenshi. Thế nhưng, chỉ cần nhìn thấy viên ma thạch phát sáng ổn định, bao mỏi mệt trong anh bỗng chốc liền tan biến."`
 2. **Dùng liên từ nối thay cho dấu phẩy ngắt vụn:**
    - ❌ *Sai (Phẩy vụn):* `"Bực mình thật đấy, nhưng tôi cũng bán đồ ăn theo không phép, thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
    - ✅ *Đúng (Dùng liên từ "nên"):* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép nên thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
 3. **Lược bỏ đại từ nhân xưng lặp thừa:**
-   - ❌ *Sai (Lặp tên liên tục):* `"Kenji nhìn khối ma thạch. Sau đó Kenji cầm búa lên. Kenji bắt đầu đục."`
-   - ✅ *Đúng (Liền mạch):* `"Kenji dán mắt vào khối ma thạch, cẩn trọng cầm chiếc búa lên rồi bắt đầu đục từng nhát chuẩn xác."`
+   - ❌ *Sai (Lặp tên liên tục):* `"Kenshi nhìn khối ma thạch. Sau đó Kenshi cầm búa lên. Kenshi bắt đầu đục."`
+   - ✅ *Đúng (Liền mạch):* `"Kenshi dán mắt vào khối ma thạch, cẩn trọng cầm chiếc búa lên rồi bắt đầu đục từng nhát chuẩn xác."`
 4. **Tôn trọng nhịp ngắt câu cụt kịch tính:**
    - ❌ *Sai (AI tự ý nối câu):* `"Sét là hiện tượng tĩnh điện xảy ra trong mây và loại tinh thể này đã ăn điện để lớn lên."`
    - ✅ *Đúng (Ngắt câu cụt định mệnh):* `"Sét là hiện tượng tĩnh điện quy mô lớn trong mây. Tĩnh điện. Điện. Loại tinh thể này ăn điện để phát triển."`

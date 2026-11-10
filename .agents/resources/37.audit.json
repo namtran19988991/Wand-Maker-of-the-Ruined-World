@@ -72,7 +72,7 @@
       "line_approx": 121,
       "current_text": "Người thông minh kiệt xuất như Giáo sư Ohinata mà lại nói ra những điều khó hiểu đến thế, nên tôi đành hỏi ý kiến của người thứ ba.",
       "proposed_text": "Giáo sư Ohinata vốn rất thông minh mà lại nói ra những điều khó hiểu đến thế, nên tôi đành hỏi ý kiến của người thứ ba.",
-      "reason": "Tự ý chèn thêm tính từ khoa trương đao to búa lớn 'kiệt xuất' làm biến tấu phong cách mộc mạc của Kenji ('聡明なはずの大日向教授'). Lược bỏ để trả về sự giản dị sát gốc.",
+      "reason": "Tự ý chèn thêm tính từ khoa trương đao to búa lớn 'kiệt xuất' làm biến tấu phong cách mộc mạc của Kenshi ('聡明なはずの大日向教授'). Lược bỏ để trả về sự giản dị sát gốc.",
       "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
@@ -104,7 +104,7 @@
       "line_approx": 201,
       "current_text": "\"À, ừ nhỉ. Do quen miệng nên cứ gọi thế. Lam, Lam, Lam gì ấy nhỉ? Aomori? Aoki? Cái tên ghi trên biển hiệu trước cửa nhà cô đúng không?\"",
       "proposed_text": "\"À, ừ nhỉ. Do quen miệng nên cứ gọi thế. Ao, Ao, Ao gì ấy nhỉ? Aomori? Aoki? Cái tên ghi trên biển hiệu trước cửa nhà cô đúng không?\"",
-      "reason": "Lỗi lệch pha ngữ âm: Kenji đang cố nhớ họ của Hiyori bắt đầu bằng chữ 'Ao' trong 'Ao no Majo' nên mới đoán 'Aomori? Aoki? Aoyama'. Bản dịch để 'Lam, Lam, Lam gì ấy nhỉ?' rồi câu sau lại đoán họ tiếng Nhật chữ A ('Aomori?') khiến ngữ cảnh đối thoại bị khựng và thiếu ăn khớp.",
+      "reason": "Lỗi lệch pha ngữ âm: Kenshi đang cố nhớ họ của Hiyori bắt đầu bằng chữ 'Ao' trong 'Ao no Majo' nên mới đoán 'Aomori? Aoki? Aoyama'. Bản dịch để 'Lam, Lam, Lam gì ấy nhỉ?' rồi câu sau lại đoán họ tiếng Nhật chữ A ('Aomori?') khiến ngữ cảnh đối thoại bị khựng và thiếu ăn khớp.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
     },
     {
@@ -128,7 +128,7 @@
       "line_approx": 229,
       "current_text": "Ngon chứ gì, ngon chứ gì! Tay nghề nấu nướng của tôi vừa khéo léo lại vừa ngon miệng mà. Hồi tiểu học trong tiết nữ công gia chánh, lần đầu tiên cầm dao làm bếp tôi còn gọt một con thỏ bằng táo (phiên bản siêu thực) khiến giáo viên phải câm nín luôn cơ đấy. Đã thuộc hệ khéo tay thì làm gì có ai nấu ăn dở.",
       "proposed_text": "Ngon chứ gì, ngon chứ gì! Tay nghề nấu nướng của tôi vừa khéo lại vừa ngon mà. Hồi tiểu học trong tiết nữ công gia chánh, lần đầu tiên cầm dao làm bếp tôi còn gọt một con thỏ bằng táo (phiên bản như thật) khiến giáo viên phải câm nín luôn cơ đấy. Đã thuộc hệ khéo tay thì làm gì có ai nấu ăn dở.",
-      "reason": "Dịch sai thuật ngữ nghệ thuật: 'リアル仕様' (phiên bản tả thực / như thật) bị dịch nhầm thành 'phiên bản siêu thực' (surrealism - trường phái nghệ thuật phi lý kỳ dị). Ở đây Kenji gọt thỏ giống như thật nên giáo viên mới ngỡ ngàng.",
+      "reason": "Dịch sai thuật ngữ nghệ thuật: 'リアル仕様' (phiên bản tả thực / như thật) bị dịch nhầm thành 'phiên bản siêu thực' (surrealism - trường phái nghệ thuật phi lý kỳ dị). Ở đây Kenshi gọt thỏ giống như thật nên giáo viên mới ngỡ ngàng.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
     },
     {

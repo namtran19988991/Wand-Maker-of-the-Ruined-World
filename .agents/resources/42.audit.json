@@ -40,7 +40,7 @@
       "line_approx": 67,
       "current_text": "Ừm... Thứ này phản ứng với việc tiếp xúc của con người sao...?",
       "proposed_text": "Ừm... Thứ này phản ứng khi con người chạm vào à...?",
-      "reason": "Khắc phục cấu trúc dịch máy rập khuôn danh từ hóa ('việc tiếp xúc của con người'); dùng khẩu ngữ tự nhiên, gần gũi đúng tính chất độc thoại của Kenji.",
+      "reason": "Khắc phục cấu trúc dịch máy rập khuôn danh từ hóa ('việc tiếp xúc của con người'); dùng khẩu ngữ tự nhiên, gần gũi đúng tính chất độc thoại của Kenshi.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; anti-ai-guide.md: Bảng 1"
     },
     {
@@ -88,7 +88,7 @@
       "line_approx": 199,
       "current_text": "Gahaha! Cứ việc kinh hồn bạt vía mà ngã ngửa ra đi nhé.",
       "proposed_text": "Gahaha! Cứ việc sợ đến bủn rủn chân tay mà ngã ngửa ra đi nhé!",
-      "reason": "Loại bỏ thành ngữ Hán-Việt cổ trang 'kinh hồn bạt vía' (vi phạm Trụ cột 3); dùng khẩu ngữ thuần Việt giàu hình ảnh 'sợ đến bủn rủn chân tay' đúng chất '腰を抜かす' và ngữ khí tếu táo của Kenji.",
+      "reason": "Loại bỏ thành ngữ Hán-Việt cổ trang 'kinh hồn bạt vía' (vi phạm Trụ cột 3); dùng khẩu ngữ thuần Việt giàu hình ảnh 'sợ đến bủn rủn chân tay' đúng chất '腰を抜かす' và ngữ khí tếu táo của Kenshi.",
       "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang; anti-ai-guide.md: Bảng 2"
     },
     {
@@ -101,4 +101,3 @@
     }
   ]
 }
-

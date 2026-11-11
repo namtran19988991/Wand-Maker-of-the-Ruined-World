@@ -88,40 +88,47 @@ def load_rules_from_guide(guide_path: Path):
                 current_section = line_str
                 continue
 
-            # Chỉ trích xuất từ Mục 1 (Bảng bài trừ văn dịch máy) và Mục 2 (Bảng chuyển đổi kiếm hiệp/cổ trang)
-            if not ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section):
+            # Trích xuất từ Mục 1, Mục 2 và Mục 6 (Bảng chuẩn hóa chống nâng cấp động từ & tính từ)
+            is_sec1_or_2 = ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section)
+            is_sec6 = ("6. Bảng Chuẩn Hóa" in current_section)
+            if not (is_sec1_or_2 or is_sec6):
                 continue
 
             if not line_str.startswith('|') or line_str.startswith('|---') or 'CẤM DÙNG' in line_str:
                 continue
 
             cols = [c.strip() for c in line_str.split('|')[1:-1]]
-            if len(cols) >= 2:
+            if is_sec6 and len(cols) >= 3:
+                col_banned = cols[1]
+                col_suggest = cols[2]
+            elif is_sec1_or_2 and len(cols) >= 2:
                 col_banned = cols[0]
                 col_suggest = cols[1]
+            else:
+                continue
 
-                clean_sugg = re.sub(r'^[A-Za-zÀ-ỹ\s,./-]+:\s*', '', col_suggest)
-                clean_sugg = clean_sugg.strip('*').strip()
+            clean_sugg = re.sub(r'^[A-Za-zÀ-ỹ\s,./-]+:\s*', '', col_suggest)
+            clean_sugg = clean_sugg.strip('*').strip()
 
-                matches = re.findall(r'\*([^*]+)\*', col_banned)
-                if not matches:
-                    candidate = clean_phrase(col_banned)
-                    if candidate and len(candidate) <= 35:
-                        matches = [candidate]
+            matches = re.findall(r'\*([^*]+)\*', col_banned)
+            if not matches:
+                candidate = clean_phrase(col_banned)
+                if candidate and len(candidate) <= 35:
+                    matches = [candidate]
 
-                for m in matches:
-                    parts = re.split(r'[,/]', m)
-                    for p in parts:
-                        clean_p = clean_phrase(p)
-                        p_lower = clean_p.lower()
-                        if not p_lower or len(p_lower) < 2:
-                            continue
-                        if p_lower in ["a", "b", "a,"] or any(token in p_lower for token in ["a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
-                            continue
-                        if p_lower in ["lũ", "toan"]:
-                            continue
+            for m in matches:
+                parts = re.split(r'[,/]', m)
+                for p in parts:
+                    clean_p = clean_phrase(p)
+                    p_lower = clean_p.lower()
+                    if not p_lower or len(p_lower) < 2:
+                        continue
+                    if p_lower in ["a", "b", "a,"] or any(token in p_lower for token in ["a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
+                        continue
+                    if p_lower in ["lũ", "toan"]:
+                        continue
 
-                        rules[p_lower] = clean_sugg
+                    rules[p_lower] = clean_sugg
     except Exception as e:
         print(f"[WARN] Lỗi khi đọc anti-ai-guide.md: {e}")
 
@@ -301,6 +308,85 @@ def lint_text_string(text: str, workspace_root: Path):
         return False
 
 
+def lint_aligned_file(aligned_path: Path, workspace_root: Path):
+    """
+    Kiểm định tự động toàn diện file aligned Scene Blocks song ngữ:
+    1. Quét sạch từ cấm trong toàn bộ các câu vi_text.
+    2. Cảnh báo trần dung lượng (Length Ceiling): bắt các câu tiếng Việt dài bất thường so với câu gốc JP (> 0.88 từ VI / ký tự JP khi câu có độ dài đáng kể).
+    """
+    if not aligned_path.exists():
+        print(f"[ERROR] File aligned không tồn tại: {aligned_path}")
+        return False
+
+    guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
+    guide_rules = load_rules_from_guide(guide_path)
+
+    try:
+        data = json.loads(aligned_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"[ERROR] Không thể đọc JSON từ {aligned_path}: {e}")
+        return False
+
+    scenes = data if isinstance(data, list) else data.get("scenes", [])
+    errors = []
+    warnings = []
+
+    for s_idx, scene in enumerate(scenes, start=1):
+        vi_text = scene.get("vi_text", "").strip()
+        jp_text = scene.get("jp_text", "").strip()
+        if not vi_text:
+            continue
+
+        violations = check_text_violations(vi_text, guide_rules)
+        for reason, fix in violations:
+            errors.append((s_idx, vi_text, reason, fix))
+
+        jp_chars = len(re.sub(r'\s+', '', jp_text))
+        vi_words = len(vi_text.split())
+        if jp_chars >= 20 and (vi_words / jp_chars) > 0.88:
+            ratio = vi_words / jp_chars
+            warnings.append((
+                s_idx, jp_text, vi_text,
+                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt ngưỡng 0.88)",
+                "Câu dịch tiếng Việt đang dài bất thường so với nguyên tác; hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không."
+            ))
+
+    print("=" * 80)
+    print(f"BÁO CÁO KIỂM ĐỊNH SONG NGỮ ALIGNED LINTER: {aligned_path.name}")
+    print(f"Tổng số Scene Blocks: {len(scenes)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc)")
+    print("=" * 80)
+
+    if errors:
+        print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm / dấu câu bắt buộc phải sửa:\n")
+        for s_no, text, reason, suggestion in errors:
+            snippet = text if len(text) <= 65 else text[:62] + "..."
+            print(f"  • Block {s_no:2d}: {reason}")
+            print(f"    Trích đoạn : \"{snippet}\"")
+            print(f"    💡 Gợi ý sửa: {suggestion}\n")
+
+    if warnings:
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} đoạn có dấu hiệu bồi chữ / vượt trần dung lượng (Length Ceiling):\n")
+        for s_no, jp, vi, reason, suggestion in warnings:
+            jp_snip = jp if len(jp) <= 50 else jp[:47] + "..."
+            vi_snip = vi if len(vi) <= 65 else vi[:62] + "..."
+            print(f"  • Block {s_no:2d}: {reason}")
+            print(f"    Gốc JP     : \"{jp_snip}\"")
+            print(f"    Dịch VI    : \"{vi_snip}\"")
+            print(f"    💡 Lưu ý   : {suggestion}\n")
+
+    if not errors and not warnings:
+        print("✅ [SUCCESS] 0 lỗi! Toàn bộ Scene Blocks hoàn toàn sạch từ cấm và đạt chuẩn dung lượng!")
+        print("=" * 80)
+        return True
+    elif not errors:
+        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo dung lượng.")
+        print("=" * 80)
+        return True
+    else:
+        print("=" * 80)
+        return False
+
+
 def find_workspace_root() -> Path:
     current = Path.cwd()
     workspace = current
@@ -316,7 +402,8 @@ if __name__ == "__main__":
         print("Sử dụng:")
         print("  1. Kiểm định file chương:  python linter.py <file.md>")
         print("  2. Kiểm định file audit:    python linter.py --audit <file.audit.json>")
-        print("  3. Kiểm định chuỗi câu:     python linter.py --text \"câu văn cần test\"")
+        print("  3. Kiểm định song ngữ:      python linter.py --aligned <file.aligned.json>")
+        print("  4. Kiểm định chuỗi câu:     python linter.py --text \"câu văn cần test\"")
         sys.exit(1)
 
     workspace = find_workspace_root()
@@ -328,6 +415,14 @@ if __name__ == "__main__":
             sys.exit(1)
         audit_file = Path(sys.argv[2]).resolve()
         success = lint_audit_file(audit_file, workspace)
+        sys.exit(0 if success else 1)
+
+    elif arg1 in ("--aligned", "-al"):
+        if len(sys.argv) < 3:
+            print("❌ Lỗi: Thiếu đường dẫn file aligned. Cú pháp: python linter.py --aligned <file.aligned.json>")
+            sys.exit(1)
+        aligned_file = Path(sys.argv[2]).resolve()
+        success = lint_aligned_file(aligned_file, workspace)
         sys.exit(0 if success else 1)
 
     elif arg1 in ("--text", "-t"):
@@ -342,7 +437,10 @@ if __name__ == "__main__":
         target_file = Path(sys.argv[1]).resolve()
         # Tự động nhận diện nếu người dùng truyền file .json thay vì .md
         if target_file.suffix.lower() == ".json":
-            success = lint_audit_file(target_file, workspace)
+            if "aligned" in target_file.name.lower():
+                success = lint_aligned_file(target_file, workspace)
+            else:
+                success = lint_audit_file(target_file, workspace)
         else:
             success = lint_file(target_file, workspace)
         sys.exit(0 if success else 1)

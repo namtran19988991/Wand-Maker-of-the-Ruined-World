@@ -37,6 +37,8 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
    - Ngắt câu linh hoạt, tránh câu ghép lê thê bằng phẳng.
    - **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
    - Không lạm dụng thành ngữ, tục ngữ để thay thế câu trần thuật mộc mạc của tác giả.
+5. **Cấm nâng cấp động từ & tính từ (No Vocabulary Escalation):**
+   - Tác giả Light Novel sử dụng từ vựng tiếng Nhật đời thường, mộc mạc và trực diện. AI tuyệt đối **không được tự ý "nâng cấp"** các động từ, tính từ đơn giản thành từ Hán-Việt bóng bẩy, kiếm hiệp hoặc phóng đại mức độ (*tra cứu chi tiết tại Bảng 6 của anti-ai-guide.md*).
 
 ---
 
@@ -82,13 +84,14 @@ Khi dịch các câu thoại, câu độc thoại then chốt hoặc các đoạ
 1. *Dung lượng & Khống chế trần từ (Zero-Padding & Length Ceiling):* Câu gốc tiếng Nhật thực sự truyền tải bao nhiêu ý? Bản dịch có bị tự ý chèn thêm thán từ, phó từ mức độ, hay tự giải nghĩa ngầm không có trong gốc không? Độ dài có vượt quá 1.2 lần gốc không?
 2. *Ranh giới biến tấu & Kiểm tra giữ nguyên (Zero-Modification Check):* Câu gốc này nếu giữ nguyên cấu trúc và dịch mộc mạc sát nghĩa thì người Việt đọc có tự nhiên và trôi chảy không? **Nếu ĐÃ TỰ NHIÊN RỒI, TUYỆT ĐỐI GIỮ NGUYÊN, CẤM BIẾN TẤU.**
 3. *Văn phong mộc mạc, triệt tiêu cải lương & sến súa (Anti-Melodrama & Root Check):* Câu này người Việt đời thường nói thế nào cho tự nhiên và mộc mạc nhất? Có đang bị làm điệu, sến sẩm, cải lương, kịch tính hóa hay mang màu sắc văn học cũ / cổ trang không?
-   - **Chốt chặn triệt tiêu sến súa:** Bắt buộc triệt tiêu mọi từ ngữ mang âm hưởng cải lương hoặc ủy mị (như *cõi đời, cõi trần, chốn nhân gian, cõi lòng, khôn tả, khôn nguôi, nơi chốn thân thương, nỗi khổ ải...*) khi nguyên tác chỉ trần thuật mộc mạc, khách quan.
+   - **Chốt chặn triệt tiêu sến súa & chống nâng cấp từ vựng:** Bắt buộc triệt tiêu mọi từ ngữ mang âm hưởng cải lương, ủy mị hoặc từ ngữ bóng bẩy khi nguyên tác chỉ trần thuật mộc mạc, khách quan (*đối chiếu Bảng 1 & 2 của anti-ai-guide.md*). Động từ và tính từ phải giữ đúng mức độ đời thường, tuyệt đối không tự ý nâng cấp thành từ Hán-Việt hay từ văn học cũ (*đối chiếu Bảng 6 của anti-ai-guide.md*).
    - Có phản ánh đúng lứa tuổi, địa vị và tính cách vốn có của nhân vật theo nguyên tác không?
 4. *Nguyên tắc từ láy & Thành ngữ (Mục 2.4):* Bản gốc tiếng Nhật có từ tượng thanh / từ tượng hình (`オノマトペ`) hoặc ngữ khí tương đương không? **Nếu bản gốc không có, tuyệt đối không tự bịa thêm từ láy hay thành ngữ khoa trương.**
 5. *Mục đích tham khảo `human-samples.md`:* Biến tấu này có thực sự cần thiết để giải cứu một câu văn bị đơ cứng / translationese không, hay AI đang tự ý tô vẽ thêm? Tuyệt đối không sao chép tiếng lóng quá đà vào lời kể thông thường.
 
 ### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học
 1. **Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):**
-   - Trước khi dùng `write_file` lưu bản dịch thô, Main Agent rà soát nhanh trong `<thought>` danh sách các từ cấm và ký tự cấm theo cẩm nang `anti-ai-guide.md` và `01-translation-core.md`.
+   - Trước khi dùng `write_file` lưu bản dịch thô, Main Agent rà soát nhanh trong `<thought>` danh sách các từ cấm và ký tự cấm theo cẩm nang `anti-ai-guide.md` (Bảng 1, 2 và 6) và `01-translation-core.md`.
 2. **Bộ lọc quét âm tính cơ học (Negative Linter Pass):**
-   - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch 100% từ cấm tại Bảng 1 & 2 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.
+   - Bản dịch bắt buộc phải chạy qua script `linter.py` và đạt `0 errors`, quét sạch 100% từ cấm tại Bảng 1, 2 & 6 trong `anti-ai-guide.md`, cấu trúc rập khuôn và ký tự tiếng Nhật sót lại.
+   - Đồng thời chạy kiểm tra song ngữ: `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json` để phát hiện cảnh báo dôi dư dung lượng câu (Length Ceiling).

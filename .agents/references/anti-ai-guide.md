@@ -59,6 +59,22 @@
 | *muốn chết luôn, nhớ muốn chết luôn* | *nhớ lắm, rất nhớ, muốn gặp lắm* | Khẩu ngữ phóng đại thái quá khi dịch thoại trẻ con nhõng nhẽo (`あいたかったんだから`). |
 | *mặt cắt không còn một giọt máu* | *máu trong người lạnh ngắt, tái mét mặt* | AI lạm dụng thành ngữ sáo rỗng cho `血の気が引いた`; người thật dịch chân thực, đúng cảm giác giật mình. |
 | *mối dây huyết thống không thể lẫn vào đâu được* | *mối liên hệ huyết thống, rõ ràng là máu mủ* | AI bôi chữ sáo rỗng đao to búa lớn khi dịch `確かな血の繋がりが見えた`. |
+| *êm thấm, trong êm thấm* | *không để lại bất kỳ hậu quả nào, yên ổn, bình thường* | Tự chèn trạng từ cảm xúc tô vẽ khi gốc `何事もなく` chỉ là không xảy ra chuyện gì. |
+| *khôn lường, mối đe dọa khôn lường* | *mối đe dọa lớn, rất nguy hiểm, khó lường* | Tính từ sáo rỗng đao to búa lớn của AI khi gốc `脅威だ` chỉ là "là mối đe dọa". |
+| *tột độ, quẫn bách tột độ, cực độ* | *rất, đau đớn, quẫn bách (hoặc lược bỏ phó từ phóng đại)* | Tật xấu bồi từ "tột độ, cực độ" làm câu văn bị cường điệu hóa cảm xúc. |
+| *ròng ròng, túa ra ròng ròng* | *chảy ròng ròng, toát mồ hôi, chảy mồ hôi hột* | Bôi vẽ từ láy/tính từ phóng đại hành vi nhân vật khi gốc `脂汗を流し` chỉ là toát mồ hôi hột. |
+| *khôn cùng, tồi tệ khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
+| *dài thườn thượt, hơi thở dài thườn thượt* | *thở dài, thở hắt ra một hơi yếu ớt, thở hắt ra* | Dịch sai sắc thái và bôi chữ: `気の抜けた息` là hơi thở yếu ớt vì kiệt sức, không phải thở dài thườn thượt. |
+| *khóc như mưa* | *khóc nức nở, bật khóc, rơm rớm nước mắt* | Thành ngữ sáo rỗng phóng đại cảm xúc khi gốc `ボロボロ泣いて` chỉ là khóc nức nở / rơi nước mắt. |
+| *chẳng ai hay* | *không ai biết, chẳng ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
+| *bặt vô âm tín, không tăm hơi và bặt vô âm tín, không tăm hơi* | *cắt đứt liên lạc, biến mất, không liên lạc được* | Bôi thành ngữ 4 chữ sáo rỗng khi gốc `音信不通` chỉ là cắt đứt liên lạc / mất liên lạc. |
+| *hơn bao giờ hết* | *đặc biệt, rất, vô cùng* | AI có thói quen tự thêm "hơn bao giờ hết" làm phóng đại mức độ khi gốc `特に` chỉ là "đặc biệt". |
+| *hổng chịu, hổng chịu đâu* | *không chịu đâu, không chịu, không được* | Nhí nhảnh hóa, làm điệu giả trân khi dịch ngữ khí thoái lui trẻ con (`やだ`). |
+| *tỷ lệ thương vong* | *tỷ lệ bị thương* | Dịch sai thuật ngữ cơ bản: `負傷` là bị thương, không bao gồm tử vong (`死亡`). |
+| *chao đảo, tầm nhìn chao đảo* | *rung lắc, chao đảo nhẹ, lắc lư* | Nâng cấp từ ngữ quá đà khi gốc chỉ là rung lắc, hoa mắt (`揺れる`). |
+| *nhìn thấu tỏ tường* | *nhìn thấu, nhìn bao quát, nắm bắt toàn bộ* | Bôi chữ sến súa cho `十全には視ていられない` (không thể nhìn bao quát). |
+| *chạm ngưỡng quá tải* | *quá tải, chạm giới hạn* | Bồi từ sáo rỗng "chạm ngưỡng" khi gốc `飽和` chỉ là quá tải / bão hòa. |
+| *đặc ân, đặc ân từ kiệt tác* | *lợi ích, ưu thế, tác dụng* | Tránh dùng từ tôn giáo / thần thoại cho `恩恵` (lợi ích mang lại từ trang bị). |
 
 ---
 
@@ -98,6 +114,12 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *đại quốc* | *cường quốc, nước lớn* |
 | *ngàn thu, ngủ luôn ngàn thu* | *ngủ mãi luôn, chết đi* |
 | *đại bản doanh, thôn tính* | *căn cứ, trụ sở, sáp nhập, chiếm đóng* |
+| *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* |
+| *ách thống trị* | *sự cai trị, quyền cai quản* |
+| *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* |
+| *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* |
+| *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, tác phẩm, trượng phép thửa riêng* |
+| *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* |
 
 ---
 
@@ -140,3 +162,29 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | **2. Làm điệu cổ trang / sến sẩm** | *Bản cô nương đây chưa từng có diễm phúc nhận cái danh xưng cao quý ngút trời ấy...* | *Tôi chẳng có ý định nhận cái danh xưng to tát ấy đâu...* | Dùng ngôn từ đời thường của giới trẻ hiện đại; cấm khẩu khí phim chưởng. |
 | **3. Cường điệu hoa mỹ & dài dòng** | *Nó kém hiệu quả đến cùng cực nên tôi thậm chí còn chưa từng mảy may nghĩ tới.* | *Nó kém hiệu quả đến nực cười nên tôi còn chẳng buồn nghĩ tới.* | Dùng khẩu ngữ dứt khoát, sắc sảo; tránh các từ văn vẻ lê thê ("mảy may", "cùng cực"). |
 | **4. Kết câu lải nhải** | *Làm bất cứ việc gì mà có nhiều người chung tay thì tốc độ cũng khác hẳn làm một mình.* | *Làm gì cũng nhanh hơn hẳn một mình làm.* | Độc thoại nội tâm của nhân vật phải ngắn gọn, đanh thép, đúng chất khẩu ngữ. |
+
+---
+
+## 6. Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table)
+
+> [!CAUTION]
+> **CẤM NÂNG CẤP TỪ VỰNG (NO VOCABULARY ESCALATION):**
+> Tác giả Light Novel sử dụng từ vựng tiếng Nhật đời thường, mộc mạc và trực diện. AI tuyệt đối **không được tự ý "nâng cấp"** các động từ, tính từ đơn giản thành từ Hán-Việt bóng bẩy, kiếm hiệp hoặc phóng đại mức độ.
+
+| Khái niệm / Từ gốc (JP) | AI thường tự nâng cấp (CẤM DÙNG ❌) | Dịch mộc mạc chuẩn xác (BẮT BUỘC ✅) | Ghi chú & Sắc thái |
+|---|---|---|---|
+| `修得する` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | **học được, nắm được, sử dụng được** | Học được kỹ năng/ma pháp đời thường, không phải lĩnh hội đạo pháp. |
+| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | **đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng** | Là hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `天下一` | *số một thiên hạ, vô địch thiên hạ* | **số một thế giới, giỏi nhất thế giới, đỉnh nhất** | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
+| `恩恵` (từ trang bị) | *đặc ân, đặc ân từ kiệt tác* | **lợi ích, ưu thế, công dụng, tác dụng** | Trang bị mang lại lợi ích thực tế cho người dùng, không phải ban phát đặc ân tôn giáo. |
+| `特に` | *hơn bao giờ hết* | **đặc biệt, rất, vô cùng** | Gốc chỉ là trạng từ chỉ mức độ "đặc biệt", không có so sánh tuyệt đối với quá khứ. |
+| `統治` | *ách thống trị* | **sự cai trị, quyền cai quản, cách quản lý** | Dùng từ khách quan trung tính, tránh từ cải lương mang âm hưởng phong kiến cũ. |
+| `明け渡す` | *dâng, sẵn lòng dâng* | **trao lại, giao lại, nhường lại** | Trao giao quyền quản lý hành chính, không phải thần dân dâng phẩm vật cho vua. |
+| `負傷率` | *tỷ lệ thương vong* | **tỷ lệ bị thương** | `負傷` là bị thương; `死傷` hay `死` mới là chết/thương vong. Cấm phóng đại chết chóc. |
+| `揺れる` | *chao đảo, tầm nhìn chao đảo* | **rung lắc, đảo lộn, hoa mắt** | Gốc chỉ thị giác bị rung lắc cơ học do choáng váng. |
+| `気の抜けた息` | *hơi thở dài thườn thượt* | **thở hắt ra một hơi yếu ớt, thở hắt ra** | Hơi thở yếu ớt khi kiệt sức ngất xỉu, không phải thở dài ngao ngán. |
+| `ボロボロ泣いて` | *khóc như mưa* | **khóc nức nở, bật khóc, rơi nước mắt** | Khóc không kìm được nước mắt, tránh dùng thành ngữ phóng đại sáo rỗng. |
+| `何事もなく` | *trong êm thấm* | **mà không để lại hậu quả nào, yên ổn, bình thường** | Diễn đạt trung thực việc không có chuyện gì xảy ra, tránh từ tô vẽ cảm xúc. |
+| `音信不通` | *không tăm hơi và bặt vô âm tín* | **biến mất và cắt đứt liên lạc, mất liên lạc** | Nói thẳng sự việc mất liên lạc, cấm bôi thành ngữ 4 chữ kiếm hiệp/văn học. |
+| `十全には視ていられない` | *nhìn thấu tỏ tường* | **nhìn bao quát, nắm bắt toàn bộ** | Khả năng bao quát vấn đề, tránh dùng từ ghép hoa mỹ cổ trang. |
+| `飽和する` | *chạm ngưỡng quá tải* | **quá tải, chạm tới giới hạn** | Dùng từ ngữ đơn giản, gãy gọn, không bồi thêm từ đệm "chạm ngưỡng". |

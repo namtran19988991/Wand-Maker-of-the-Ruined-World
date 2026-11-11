@@ -39,8 +39,8 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 ## 3. Quy Chuẩn Kiểm Định, Lưu Trữ & Báo Cáo Đầu Ra
 
 - **Kiểm định chất lượng 2 tầng bắt buộc:**
-  - **Tầng 1 (Cơ học):** Bản dịch bắt buộc phải được quét bằng Linter Script (`linter.py`) và đạt tuyệt đối `0 errors` trước khi được phép bàn giao.
-  - **Tầng 2 (Nghiệp vụ):** Bắt buộc phải có kết quả đối chiếu song ngữ độc lập từ Subagent `novel-editor` (bắt lỗi diễn đạt lê thê, tô vẽ quá đà hoặc vi phạm từ cấm so với bản gốc).
+  - **Tầng 1 (Cơ học & Trần dung lượng):** Bản dịch bắt buộc phải được quét bằng Linter Script (`python -B .agents/skills/novel-translator/scripts/linter.py [số].md`) và đạt tuyệt đối `0 errors` trước khi được phép bàn giao. Sau khi phân chia Scene Blocks, bắt buộc chạy thêm lệnh kiểm tra song ngữ: `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json` để rà soát cảnh báo bôi chữ / vượt trần dung lượng (Length Ceiling) và bảo đảm toàn bộ các khối Scene Blocks sạch 100% từ cấm.
+  - **Tầng 2 (Nghiệp vụ):** Bắt buộc phải có kết quả đối chiếu song ngữ độc lập từ Subagent `novel-editor` (bắt lỗi diễn đạt lê thê, tô vẽ quá đà, nâng cấp từ vựng hoặc vi phạm từ cấm so với bản gốc).
   - **Quy chuẩn giao tiếp Main Agent ➔ Subagent:** Khi triệu hồi hoặc gửi tin nhắn cho Subagent `novel-editor`, Main Agent **bắt buộc chỉ bàn giao duy nhất file `.agents/resources/[số].aligned.json`** làm nguồn dữ liệu. Tuyệt đối **không nhắc đến, không yêu cầu kiểm tra hoặc cung cấp đường dẫn** của các file `_jp.txt` hay `.md` để bảo đảm Subagent không bị xung đột chỉ thị và không kích hoạt hành vi đọc file trái phép.
   - **Nguyên tắc phân quyền quyết định audit:** Main Agent tuyệt đối **không tự ý trực tiếp sửa đổi** file `[số].md` theo kết quả audit. Việc quyết định áp dụng hay bỏ qua từng đề xuất thuộc toàn quyền của Người Dùng (thao tác trực tiếp trên Web Studio).
   - Đối chiếu toàn diện với bảng kiểm định tại 👉 `.agents/skills/novel-translator/checklist.md`.

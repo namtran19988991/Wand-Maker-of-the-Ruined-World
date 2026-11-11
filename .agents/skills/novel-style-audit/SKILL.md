@@ -45,8 +45,9 @@ flowchart TD
    - **Tự kiểm duyệt đề xuất (Self-Verification Pass):**
      * Câu `proposed_text` có ngắn hơn/bằng ý gốc và không vượt quá 1.2 lần câu gốc không?
      * Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ tự bịa)?
-     * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2) và 4 Điểm mù (Mục 5) không?
+     * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2 và Bảng 6 - Chống nâng cấp từ vựng) và 4 Điểm mù (Mục 5) không?
      * Có bịa thêm từ láy/thành ngữ khi tiếng Nhật không có từ tượng thanh tương đương không?
+     * Động từ/tính từ đã mộc mạc và trực diện chưa (không nâng cấp thành từ Hán-Việt bóng bẩy)?
 2. **Tiêu chuẩn soạn thảo đề xuất:** Tra cứu chi tiết tại 👉 `references/style-audit-rubric.md`.
 3. **Quy mô đề xuất:** Tinh gọn, đúng mực, chỉ đưa ra các đề xuất thực sự đắt giá nâng cao độ khớp gốc và gãy gọn; không ép số lượng ảo.
 

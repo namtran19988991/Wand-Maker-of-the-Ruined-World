@@ -144,49 +144,13 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```
      Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
 
-   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) với Prompt chuẩn hóa bắt buộc:
+   - Gọi `invoke_subagent` (TypeName: `novel-editor`, Role: `Senior Light Novel Editor` theo quy chuẩn tại `.agents/agents/novel-editor.md`) với Dispatch Prompt tinh gọn chuẩn hóa:
 
      ```text
-     Bạn là Senior Light Novel Editor (Bilingual Fidelity & Style Auditor).
-
-     Hãy sử dụng kỹ năng `novel-style-audit` để thực hiện kiểm toán đối chiếu song ngữ độc lập cho Chương [số].
-
-      Đường dẫn các file & công cụ:
-
-       - File aligned Scene Blocks (Nguồn dữ liệu song ngữ duy nhất): .agents/resources/[số].aligned.json (chứa dữ liệu song ngữ và trường style_nuances)
-
-       - Script Radar tiền kiểm song ngữ (run_command): python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json
-
-       - Script trích xuất bài mẫu người dịch (run_command): python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm]
-
-       - Script kiểm định hậu kiểm file audit (run_command): python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/[số].audit.json
-
-       - Script tra cứu quy chuẩn văn phong (run_command): python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
-
-       *(LƯU Ý: Tuyệt đối KHÔNG CẦN mở đọc file anti-ai-guide.md 200 dòng vì script Linter đã tích hợp sẵn toàn bộ 211 quy tắc).*
-
-       Yêu cầu:
-
-        1. Chạy ngay Radar tiền kiểm song ngữ `linter.py --aligned` để nhận diện các cảnh báo văn phong đặc thù (style_nuances: niệm chú Mục 7, nói ngọng Mục 1...), các block dính cảnh báo Length Ceiling bôi chữ, và vi phạm từ cấm.
-
-        2. Đọc DUY NHẤT file .agents/resources/[số].aligned.json để đối chiếu song ngữ từng cặp đoạn jp_text và vi_text.
-
-        3. Kích hoạt tư duy phản biện sâu trong <thought> theo Giao thức 3 bước:
-
-           - Quét Radar & Phân luồng bối cảnh động: Chạy sample_extractor.py nạp bài mẫu theo nhóm bối cảnh; tra cứu quy chuẩn văn phong bằng style_extractor.py (Mục 8 Diction, Mục 9 Kính ngữ, Mục 10 Tên nhân vật...) khi cần đối chiếu; nắm vững quy chuẩn style_nuances để audit cú pháp niệm chú/nói ngọng/kính ngữ của Main Agent.
-
-           - Phẫu thuật song ngữ 3 câu hỏi (so sánh dung lượng ý gốc vs bản dịch hiện tại vs cách diễn đạt thuần Việt tự nhiên).
-
-           - Tự kiểm duyệt câu đề xuất: Tinh gọn, sát gốc và chạy linter.py --audit bảo đảm 100% đạt 0 lỗi trước khi bàn giao.
-
-        4. Bắt lỗi nếu bản tiếng Việt diễn đạt quá dài dòng so với bản gốc, sử dụng quá nhiều từ biến tấu, tô vẽ quá đà, làm sai lệch cảm xúc hoặc vi phạm quy chuẩn văn phong đặc thù (style_nuances).
-
-        5. Đề xuất phương án sửa đổi tinh gọn, sát gốc nhất cho từng lỗi phát hiện.
-
-        6. Lưu toàn bộ kết quả vào file .agents/resources/[số].audit.json chuẩn 100% theo schema `skills/novel-style-audit/scripts/report-schema.json` và chạy script `python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/[số].audit.json` để kiểm định bảo đảm đạt 0 lỗi từ cấm.
-
-        7. Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` cho tôi. Tuyệt đối không in toàn bộ danh sách proposals dài dòng vào tin nhắn.
-
+     Hãy thực hiện kiểm toán đối chiếu song ngữ độc lập cho Chương [số] theo đúng quy chuẩn và kỹ năng `novel-style-audit`.
+     - Nguồn dữ liệu song ngữ duy nhất: .agents/resources/[số].aligned.json
+     - File lưu kết quả kiểm toán: .agents/resources/[số].audit.json
+     Sau khi lưu file và chạy linter hậu kiểm đạt 0 lỗi, gửi tín hiệu hoàn tất ngắn gọn qua send_message.
      ```
      > [!IMPORTANT]
 

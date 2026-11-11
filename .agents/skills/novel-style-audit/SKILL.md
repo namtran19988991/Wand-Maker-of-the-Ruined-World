@@ -13,7 +13,7 @@ Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bư�
 
 - **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu lưu tại file `[số].audit.json`.
 - **`references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi diễn đạt lê thê, tô vẽ quá đà, quy chuẩn đối chiếu `aligned.json` và quy chuẩn điền trường tham chiếu.
-- **`references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection) và cơ chế Black-box của các script.
+- **`references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection), công cụ tra cứu thực thể (`entity_recorder.py search`) và cơ chế Black-box của các script.
 
 ---
 
@@ -28,7 +28,7 @@ flowchart TD
 > [!IMPORTANT]
 > **Ranh giới tài liệu & Tối ưu hóa Context (Strict Document Boundary):**
 > 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`), số dòng tương ứng và trường `style_nuances` (cảnh báo quy chuẩn văn phong đặc thù của chương).
-> 2. Tuyệt đối **KHÔNG CẦN mở đọc file `anti-ai-guide.md` 200 dòng** vì toàn bộ 209 quy tắc đã được tích hợp tự động qua script Linter.
+> 2. Tuyệt đối **KHÔNG CẦN mở đọc file `anti-ai-guide.md` 200 dòng** vì toàn bộ quy tắc đã được tích hợp tự động qua script Linter.
 > 3. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...).
 > 4. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
 
@@ -54,11 +54,21 @@ flowchart TD
    python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
 
    ```
-   *(Ví dụ: `python -B .agents/skills/novel-translator/scripts/style_extractor.py 8 9 10` hoặc cờ `--list` để xem mục lục 10 mục).* Tuyệt đối KHÔNG cần mở đọc toàn bộ file `style-guide.md` thủ công.
+   *(Xem danh mục chỉ mục: `python -B .../style_extractor.py --list`).* Tuyệt đối KHÔNG cần mở đọc toàn bộ file `style-guide.md` thủ công.
 
-3. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
+3. **Tra Cứu Nhanh Thực Thể, Xưng Hô & Tiền Lệ Xuyên Chương (Entity & Precedent Lookup):**
+   Khi có nghi vấn về tên nhân vật, quan hệ xưng hô hoặc định danh thuật ngữ so với cơ sở dữ liệu dự án, Subagent dùng công cụ `run_command` tra cứu:
+   ```bash
+   python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
+   ```
+   Khi cần tra cứu cách các chương trước chuyển ngữ một cụm từ đặc thù:
+   ```powershell
+   Select-String -Path "[0-9]*.md" -Pattern "<cụm từ>" -Context 1,1
+   ```
 
-4. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling, quy chuẩn niệm chú ma pháp hoặc danh xưng/kính ngữ.
+4. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
+
+5. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling, quy chuẩn niệm chú ma pháp hoặc danh xưng/kính ngữ.
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc
 

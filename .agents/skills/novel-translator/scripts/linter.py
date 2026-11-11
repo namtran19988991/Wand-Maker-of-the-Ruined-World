@@ -11,6 +11,9 @@ Hỗ trợ kiểm tra:
 
 import sys
 import os
+# Ngan chan tao bytecode cache (.pyc va __pycache__)
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 import json
 import re
 from pathlib import Path
@@ -113,7 +116,7 @@ def load_rules_from_guide(guide_path: Path):
                         p_lower = clean_p.lower()
                         if not p_lower or len(p_lower) < 2:
                             continue
-                        if any(token in p_lower for token in ["a,", "b", "a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
+                        if p_lower in ["a", "b", "a,"] or any(token in p_lower for token in ["a mà", "tùy ngữ cảnh", "ngắt dấu phẩy"]):
                             continue
                         if p_lower in ["lũ", "toan"]:
                             continue

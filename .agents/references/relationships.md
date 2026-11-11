@@ -65,3 +65,4 @@
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
 | Mầm non của Hoa Phù Thủy | Oori Kenshi (Tôi) | cháu | chú | Tính tình ngây thơ, mừng rỡ khi tìm thấy Kenshi; gọi Kenshi là "chú" (おじさん). |
 | Oori Kenshi (Tôi) | Mầm non của Hoa Phù Thủy | chú | nhóc | Bàng hoàng kinh ngạc khi thấy đứa trẻ nửa người nửa thực vật của Hoa Phù Thủy tìm đến tận Okutama. |
+| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp xưng "anh" (hoặc "anh đây"), gọi "mấy đứa" (khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa"). |

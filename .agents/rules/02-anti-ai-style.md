@@ -50,7 +50,7 @@ description: "Nguyên tắc cốt lõi: Định hướng văn phong người d�
 1. **Bước 1.1: Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
    - Main Agent dùng lệnh xem danh mục Bảng Điều Hướng Phân Nhóm Bối Cảnh:
      `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`
-   - Đối chiếu với toàn bộ nội dung chương tiếng Nhật (vừa quét ở `context_matcher.py`) để nhận diện tất cả các phân cảnh trong chương thuộc những nhóm bối cảnh nào (Nhóm 1: Thoại đời thường, Nhóm 2: Độc thoại hóm hỉnh, Nhóm 3: Chế tác/đời sống, Nhóm 4: Hành động kịch tính...).
+   - Đối chiếu với toàn bộ nội dung chương tiếng Nhật (vừa quét ở `context_matcher.py`) để nhận diện tất cả các phân cảnh trong chương thuộc những nhóm bối cảnh nào.
 2. **Bước 1.2: Trích xuất trực tiếp bài mẫu tương ứng qua Script (Deterministic Sample Extraction):**
    - Với tất cả các nhóm bối cảnh đã nhận diện được trong chương, Main Agent bắt buộc gọi script trích xuất:
      `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm có trong chương]`

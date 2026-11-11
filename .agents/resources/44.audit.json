@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 44,
+  "summary": "Bản dịch chương 44 bám sát nội dung và ngữ cảnh mộc mạc của nguyên tác. Tuy nhiên vẫn còn một số chỗ bị bồi từ diễn giải lê thê, lặp từ tả cảm xúc, lạm dụng Hán-Việt kiếm hiệp/tối nghĩa cho danh xưng phù thủy và bồi thêm thói quen phóng đại của AI.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Có vẻ như để tìm thức ăn đã cạn kiệt, chúng đã lục tung mọi kệ tủ, mọi ngóc ngách tủ âm tường trong nhà. Tro trong lò rèn ở xưởng và bếp lò ở gian đất nện đều bị cào sạch ra vương vãi khắp nơi, trong nhà bừa bộn tanh bành. Thích làm gì thì làm. Thậm chí còn có cả dấu vết cửa cuốn nhà kho bị lửa nung chảy để chui vào sục sạo bên trong.",
+      "proposed_text": "Có vẻ như để tìm thức ăn đã cạn kiệt, chúng đã lục tung mọi kệ tủ, mọi tủ âm tường trong nhà. Tro trong lò rèn ở xưởng và bếp lò ở gian đất nện đều bị cào sạch vương vãi khắp nơi, trong nhà bừa bộn tanh bành. Đúng là quậy phá thả phanh. Thậm chí còn có cả dấu vết cửa cuốn nhà kho bị lửa nung chảy để chui vào sục sạo bên trong.",
+      "reason": "Tinh giản bồi từ ('mọi ngóc ngách') và chuyển ngữ chuẩn xác ngữ khí phàn nàn của tác giả cho cụm 'やりたい放題だ' thành 'Đúng là quậy phá thả phanh' thay vì dịch nhầm thành 'Thích làm gì thì làm'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 17,
+      "current_text": "Đám kỳ giông lửa nhả tàn lửa qua khóe miệng giận dỗi một lúc, nhưng khi tôi lấy bàn chải đánh răng ra bắt đầu chà rửa lớp vảy lấm lem toàn tro, bụi và bùn khô của chúng, chúng liền ngoáy tít đuôi và vui vẻ trở lại.",
+      "proposed_text": "Đám kỳ giông lửa nhả tàn lửa giận dỗi một lúc, nhưng khi tôi lấy bàn chải đánh răng ra bắt đầu chà rửa cơ thể bám đầy tro, bụi và bùn khô của chúng, chúng liền ngoáy tít đuôi và vui vẻ trở lại.",
+      "reason": "Loại bỏ danh từ tự bịa ('lớp vảy') và các từ bồi thừa thãi ('qua khóe miệng', 'lấm lem toàn'), bám sát dung lượng câu chữ gốc JP (灰と埃と乾いた泥で汚れ切った体を磨いてやり始める).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 29,
+      "current_text": "Trong lúc tôi uể oải dọn dẹp nhà cửa, sàng lọc thóc giống và ươm mạ, mọi chuyện ngoài kia vẫn tiếp tục xoay vần. Tôi lấy những lá thư đều đặn gửi tới từ hai người họ đọc thay báo để giết thời gian, tạm gác việc chế tác trượng sang một bên, thong thả dành trọn những ngày đầu xuân để tĩnh dưỡng.",
+      "proposed_text": "Trong lúc tôi túc tắc dọn dẹp nhà cửa, sàng lọc thóc giống và ươm mạ, đủ thứ chuyện ngoài kia vẫn cứ thế tiếp diễn. Tôi lấy những lá thư hai người họ đều đặn gửi tới đọc thay báo để giết thời gian, tạm gác việc làm trượng sang một bên, thong thả dành những ngày đầu xuân để tĩnh dưỡng.",
+      "reason": "Loại bỏ lối hành văn triết lý sến súa của AI ('tiếp tục xoay vần') và từ bồi ('dành trọn'), chuyển dịch sát sắc thái thong dong mộc mạc của nguyên tác (ダラダラ, 色々と物事は進んでいく).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 33,
+      "current_text": "Tuy có đôi chút trục trặc như người dân xếp hàng dài dằng dặc để đổi tem phiếu lấy tiền mới, hay dù đã tuyên truyền rộng rãi nhưng vẫn không ít người cố dùng tiền cũ, song nhìn chung mọi việc đều suôn sẻ. Ngay cả các khu vực do những phù thủy ít giao thiệp với bên ngoài cai quản như Tri Chu Phù Thủy, Cương Thi Phù Thủy hay Tế Thạch Phù Thủy cũng đã chấp nhận nền kinh tế tiền tệ, tạo nên một khối kinh tế bao gồm cả Hiệp hội Thợ săn Tohoku lẫn Nông trại Ma thú Hokkaido.",
+      "proposed_text": "Tuy có đôi chút trục trặc như người dân xếp hàng dài dằng dặc để đổi tem phiếu lấy tiền mới, hay dù đã tuyên truyền rộng rãi nhưng vẫn liên tục có người cố dùng tiền cũ, song nhìn chung mọi việc đều suôn sẻ. Ngay cả các khu vực do những phù thủy ít giao thiệp với bên ngoài cai quản như Phù Thủy Nhện, Phù Thủy Zombie hay Phù Thủy Đá Cuội cũng đã chấp nhận nền kinh tế tiền tệ, tạo nên một khối kinh tế bao gồm cả Hiệp hội Thợ săn Tohoku lẫn Nông trại Ma thú Hokkaido.",
+      "reason": "Loại bỏ lối dịch lạm dụng Hán-Việt cổ trang / kiếm hiệp và Hán-Việt tối nghĩa ('Tri Chu', 'Cương Thi', 'Tế Thạch'), trả về danh xưng thuần Việt và chuẩn Katakana hiện đại theo Style Guide ('Phù Thủy Nhện, Phù Thủy Zombie hay Phù Thủy Đá Cuội').",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 5,
+      "line_approx": 55,
+      "current_text": "Thế nhưng vào khoảng đầu năm mới, Băng Arataki có đại bản doanh đặt tại Kyushu đã bất ngờ tập kích đánh chiếm Hiệp ước Hồ Biwa với tốc độ chớp nhoáng.",
+      "proposed_text": "Thế nhưng vào khoảng đầu năm mới, Băng Arataki có căn cứ tại Kyushu đã mở đợt tập kích chớp nhoáng và áp chế Hiệp ước Hồ Biwa.",
+      "reason": "Cắt bỏ lối dịch bồi chữ kép ('bất ngờ... đánh chiếm... với tốc độ chớp nhoáng') và từ Hán-Việt quân sự cổ ('đại bản doanh' cho 本拠地), gọt câu gãy gọn sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 75,
+      "current_text": "Miệng thì bảo tập kích đánh chiếm, nhưng biết đâu thực tế lại là bất đắc dĩ phải can thiệp vào cuộc nội chiến chướng tai gai mắt của Hiệp ước Hồ Biwa, rồi dang tay cứu giúp những người dân đang khốn đốn vì cảnh xung đột nội bộ! Biết đâu câu chuyện lại theo kiểu đó. Dù có là Yakuza đi nữa thì ít ra cũng mong họ là Yakuza trượng nghĩa.",
+      "proposed_text": "Nói là tập kích khống chế thế thôi, chứ biết đâu thực tế lại là bất đắc dĩ phải can thiệp vào vụ lục đục nội bộ chướng mắt của Hiệp ước Hồ Biwa, rồi cứu giúp những người dân đang khốn đốn vì tranh chấp nội bộ! Biết đâu lại là chuyện kiểu thế. Đã là Yakuza thì ít ra cũng mong họ là Yakuza trượng nghĩa.",
+      "reason": "Cắt bỏ các từ bồi phóng đại kịch tính ('cuộc nội chiến' cho 内輪モメ) và sến súa ('dang tay cứu giúp'), trả về khẩu ngữ độc thoại mộc mạc của Kenshi.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 91,
+      "current_text": "Chuyện xếp khối lớp đã đủ phiền phức, đằng này lại còn chuyện bị ma vật tấn công trên đường đi học, cả nhóm học sinh tan trường cùng nhau bị lạc sạch, phụ huynh vì lo lắng cho con nên kéo đến đón tạo thành cảnh tắc nghẽn hỗn loạn, rồi cả vụ đánh nhau tóe khói trong trường đến mức dùng cả ma pháp khiến người ta bị thương, đủ thứ vấn đề cứ thế dồn dập kéo tới.",
+      "proposed_text": "Chuyện xếp khối lớp đã đủ phiền phức, đằng này lại còn chuyện bị ma vật tấn công trên đường đi học, cả nhóm học sinh tan trường cùng nhau bị lạc sạch, phụ huynh lo cho con kéo đến đón gây cảnh ùn tắc hỗn loạn, rồi cả vụ ẩu đả lớn xả cả ma pháp trong trường làm người ta bị thương, hết chuyện nọ đến chuyện kia, vấn đề cứ thế nối tiếp vấn đề.",
+      "reason": "Loại bỏ thành ngữ tự bịa ('đánh nhau tóe khói') và cấu trúc diễn giải lê thê, bám sát từng vế câu liệt kê của nguyên tác (魔法をぶっ放して怪我人を出した大喧嘩事件, 問題につぐ問題).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 8,
+      "line_approx": 149,
+      "current_text": "Tsubaki có tính trịch thượng nhất thì đuổi theo cào cào rồi dùng chân trước vồ lấy; Mokutan tính tò mò tột độ thì hết đuổi bướm lại thử thổi lửa vào hoa bồ công anh, bận rộn không ngơi; còn Sekitan tính tình chậm chạp thì hay rớt lại phía sau, thỉnh thoảng lại bị Tsubaki lấy đuôi chọc vào người để giục giã.",
+      "proposed_text": "Tsubaki vênh váo nhất thì đuổi theo cào cào rồi lấy chân trước vồ; Mokutan vốn tính tò mò thì hết đuổi bướm lại thử thổi lửa vào túm lông bồ công anh, bận rộn không ngơi; còn Sekitan lề mề hay rớt lại phía sau nên thỉnh thoảng lại bị Tsubaki lấy đuôi chọc để giục giã.",
+      "reason": "Bỏ từ ngữ Hán-Việt quan cách ('trịch thượng' cho 態度がデカい), bỏ phó từ phóng đại ('tột độ'), dịch chuẩn xác danh từ タンポポの綿毛 (túm lông bồ công anh) và tinh gọn nhịp câu mô tả đàn kỳ giông.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 195,
+      "current_text": "Tôi mất trọn vài phút để lấy hết can đảm đối mặt với người lạ, phòng hờ cầm theo Mokutan và Sekitan trên hai tay làm súng phun lửa dự phòng, rồi bước về phía phát ra tiếng gọi.",
+      "proposed_text": "Tôi mất cả mấy phút để lấy hết can đảm đối mặt với người lạ, để cho chắc ăn thì cầm Mokutan và Sekitan trên hai tay làm súng phun lửa, rồi bước về phía phát ra tiếng gọi.",
+      "reason": "Bỏ từ bồi văn học của AI ('mất trọn') và khắc phục lỗi lặp từ vụng về ('phòng hờ... dự phòng'), đưa về khẩu ngữ đời thường mộc mạc của Kenshi.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 215,
+      "current_text": "Vẻ mặt bất an của cô bé biến mất tăm, khuôn mặt bừng sáng rạng rỡ rồi mừng rỡ chạy ùa về phía tôi.",
+      "proposed_text": "Vẻ bất an trên mặt cô bé thoắt biến mất, gương mặt bừng sáng rồi vui vẻ chạy ùa về phía tôi.",
+      "reason": "Khắc phục lỗi lặp từ cập kê ('rạng rỡ rồi mừng rỡ') và các từ bồi phóng đại cảm xúc, trả lại câu văn tả hành động sinh động, gãy gọn sát gốc (パッと顔を輝かせ嬉しそうに駆け寄ってくる).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

@@ -93,6 +93,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* |
 | *đại quốc* | *cường quốc, nước lớn* |
 | *ngàn thu, ngủ luôn ngàn thu* | *ngủ mãi luôn, chết đi* |
+| *đại bản doanh, thôn tính* | *căn cứ, trụ sở, sáp nhập, chiếm đóng* |
 
 ---
 

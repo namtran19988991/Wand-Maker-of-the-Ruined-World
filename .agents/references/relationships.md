@@ -47,12 +47,12 @@
 | Đội viên tái chiếm Minato (Dareda...) | Kyogoku Yamato | tôi | Đội trưởng | Tuyệt đối tuân lệnh và tin cậy người chỉ huy mũi nhọn. |
 | Oori Kenshi (Tôi) | Hoa Phù Thủy | tôi (俺) | cô | Vụng giao tiếp, sợ bị giết, đối thoại lễ phép xen lẫn thực tế; trong độc thoại gọi là "cô ta". |
 | Hoa Phù Thủy | Oori Kenshi (Tôi) | ta (私) | cậu (貴方) | Điềm đạm, tao nhã, bí ẩn; cảm động vì Kenshi thấu hiểu và đắp mộ cho mầm non đầu lòng; ép Kenshi uống mật ngọt bí mật. |
-| Okyaku (Đại Lang Okyaku) | Ohinata Kei | tôi (私) | cô | Tôn trọng vị thế học giả/Hiệu trưởng của Kei; khi trang trọng gọi "Giáo sư Ohinata"; trong suy nghĩ gọi "cô bé". |
-| Ohinata Kei | Đại Lang Okyaku | em (私) | anh | Lễ phép, hồn nhiên; gọi thân mật là "Ookami-san" vì cùng hội tai thú. |
-| Đại Lang Okyaku | Lam Phù Thủy | tôi (私) | cô | Thấy cô vệ sĩ đeo mặt nạ vô cùng nguy hiểm và lạnh lùng; trong suy nghĩ gọi "cô ấy". |
-| Lam Phù Thủy | Đại Lang Okyaku | tôi (私) | anh | Lạnh lùng cảnh cáo không được chạm vào một đầu ngón tay của Kei. |
-| Đại Lang Okyaku | Mục Ngọc Phù Thủy | tôi (私) | cô | Lịch sự, hòa nhã trong cuộc họp trao đổi hỗ trợ phục hưng. |
-| Mục Ngọc Phù Thủy | Đại Lang Okyaku | tôi (私) | anh | Trưởng ban điều phối thân thiện, chu đáo đón tiếp sứ giả viện trợ. |
+| Okyaku | Ohinata Kei | tôi (私) | cô | Tôn trọng vị thế học giả/Hiệu trưởng của Kei; khi trang trọng gọi "Giáo sư Ohinata"; trong suy nghĩ gọi "cô bé". |
+| Ohinata Kei | Okyaku | em (私) | anh | Lễ phép, hồn nhiên; gọi thân mật là "Ookami-san" vì cùng hội tai thú. |
+| Okyaku | Lam Phù Thủy | tôi (私) | cô | Thấy cô vệ sĩ đeo mặt nạ vô cùng nguy hiểm và lạnh lùng; trong suy nghĩ gọi "cô ấy". |
+| Lam Phù Thủy | Okyaku | tôi (私) | anh | Lạnh lùng cảnh cáo không được chạm vào một đầu ngón tay của Kei. |
+| Okyaku | Mục Ngọc Phù Thủy | tôi (私) | cô | Lịch sự, hòa nhã trong cuộc họp trao đổi hỗ trợ phục hưng. |
+| Mục Ngọc Phù Thủy | Okyaku | tôi (私) | anh | Trưởng ban điều phối thân thiện, chu đáo đón tiếp sứ giả viện trợ. |
 | Oori Kenshi (Tôi) | Kế Hỏa Phù Thủy | tôi (俺) | cô | Ban đầu cảnh giác sợ bị lừa, sau nể sự hiểu biết hóa học và đồng cảm tính hướng nội; độc thoại gọi là "cô ấy", "cô bé", "Kế Hỏa". |
 | Kế Hỏa Phù Thủy | Oori Kenshi (Tôi) | em (私) | anh thợ | Lễ phép, ngại ngùng; luôn xưng "em", gọi "anh thợ" (職人さん). |
 | Kế Hỏa Phù Thủy | Lam Phù Thủy | em (私) | chị Ao-chan-san | Fan cuồng từ thời Lam Phù Thủy làm người mẫu học sinh; cực kỳ sùng bái và gắn bó; gọi "chị Ao-chan-san" (青ちゃんさん). |
@@ -64,7 +64,7 @@
 | 石矢 (Ishiya) | Lam Phù Thủy | tôi (私) | Lam Phù Thủy-sama | Bác sĩ ma pháp khám bệnh, cung kính và giữ kẽ trước phù thủy cấp cao. |
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
 | Fuyou (Mầm non của Hoa Phù Thủy) | Oori Kenshi (Tôi) | con | chú | Tính tình ngây thơ, quấn quýt và quý mến Kenshi; gọi Kenshi là "chú" (おじさん), xưng "con" (hoặc tự xưng "người ta"); chuyển tới cắm rễ tại Okutama. |
-| Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | chú | nhóc | Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama; độc thoại gọi là "con bé", "con bé mầm non". |
+| Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | ta | nhóc | Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama; độc thoại gọi là "con bé", "con bé mầm non". |
 | Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | con | Phù Thủy Lam | Lễ phép chào hỏi curtsy kiểu tiểu thư; gọi là "Phù Thủy Lam" (アオのまじょ), tự xưng "con". |
 | Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | ta | con | Ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp xưng "anh" (hoặc "anh đây"), gọi "mấy đứa" (khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa"). |

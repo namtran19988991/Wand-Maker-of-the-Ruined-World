@@ -1,0 +1,95 @@
+{
+  "agent": "novel-editor",
+  "chapter": 46,
+  "summary": "Chương 46 chuyển ngữ khá trôi chảy và bắt nhịp hài hước sinh động, nhưng vẫn tồn tại một số hạt sạn: hiểu lệch sắc thái câu thoại ngây ngô của Fuyou, dùng từ Hán-Việt/cổ trang (thất thố, tôn ti trật tự, hoặc giả), độc thoại tự xưng 'ta' và dính từ cấm 'lũ', cùng các lỗi bồi từ phóng đại và thán từ kỳ quặc. Đề xuất tinh gọn giúp lời văn gãy gọn, chuẩn xác và trung thành với nguyên tác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Tôi luồn hai tay vào hai bên sườn con bé rồi nhấc bổng cái phụt lên, khiến Fuyou tròn xoe mắt ngơ ngác.",
+      "proposed_text": "Tôi luồn hai tay vào hai bên sườn con bé rồi nhấc phựt lên, khiến Fuyou lộ vẻ ngạc nhiên.",
+      "reason": "Bản dịch dùng từ tượng thanh 'cái phụt' đi kèm 'nhấc bổng' nghe gượng gạo, đồng thời tự vẽ thêm 'tròn xoe mắt' không có trong nguyên tác. Đề xuất gọt gọn, sát với '両脇腹に手を入れてスポンと引き抜くと、フヨウはびっくりした顔をする'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 17,
+      "current_text": "\"Ơ. Chỗ này hổng được hả chú? Ở gần nhà hơn mới tốt chứ?\"",
+      "proposed_text": "\"Ơ. Chỗ này không được ạ? Chú muốn gần nhà hơn nữa cơ à?\"",
+      "reason": "Fuyou ngây thơ tưởng Kenshi nhổ mình lên vì muốn mình cắm rễ gần nhà hơn nữa (もっとおうちのちかくがいい？). Bản dịch biến câu hỏi thành lời đề xuất 'Ở gần nhà hơn mới tốt chứ?' làm lệch ý của đứa trẻ.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Ngữ khí nhân vật"
+    },
+    {
+      "id": 3,
+      "line_approx": 65,
+      "current_text": "Đối phương là người lớn đàng hoàng mà tôi nói chuyện còn chẳng ra hồn nữa là. Làm sao tôi biết lựa lời ý tứ để khéo léo chăm chút cho một đứa trẻ được chứ! Xin lỗi nhóc nhiều nhé!!!",
+      "proposed_text": "Đối phương là người lớn đàng hoàng mà tôi nói chuyện còn chẳng ra hồn nữa là. Nói chuyện với trẻ con mà đòi tôi phải biết lựa lời để ý tứ thì làm sao nổi chứ! Xin lỗi nhóc nhé!!!",
+      "reason": "Câu dịch bôi chữ dài dòng với cụm kép 'lựa lời ý tứ để khéo léo chăm chút cho một đứa trẻ', làm loãng ngữ khí càu nhàu bực bội mộc mạc của Kenshi (子供相手に言葉を選んで気遣った会話なんてできるわけねーだろ).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 69,
+      "current_text": "Khi tôi xua xua tay làm động tác đuổi đi, Fuyou liền thu tọt nước mắt lại, vung vẩy rễ cây cùng dây leo mà bùng nổ nỗi ấm ức. Hóa ra nãy giờ nhóc khóc vờ đấy à, ranh thật.",
+      "proposed_text": "Khi tôi xua tay làm động tác đuổi đi, Fuyou liền nín bặt nước mắt, vung vẩy rễ cây cùng dây leo bộc phát nỗi ấm ức. Hóa ra nãy giờ nhóc khóc vờ đấy à, ranh thật.",
+      "reason": "Cụm 'thu tọt nước mắt lại' diễn đạt kỳ quặc và thô kệch cho '涙を引っ込め'. Đề xuất chuyển thành 'nín bặt nước mắt' tự nhiên và thuần Việt hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 111,
+      "current_text": "Thấy tôi lăn đùng ra nền đất sân sau, gào rách cả họng rồi giãy đành đạch ăn vạ, Fuyou giật mình sững sờ chết trân tại chỗ.",
+      "proposed_text": "Thấy tôi lăn đùng ra đất sân sau, gào hết cỡ rồi giãy giụa ăn vạ, Fuyou giật mình đứng hình tại chỗ.",
+      "reason": "Bản dịch mắc điểm mù kinh điển của AI khi dồn dập chuỗi từ phóng đại 'giật mình sững sờ chết trân tại chỗ' cho cụm từ mộc mạc 'びっくりして固まった'. Đề xuất tinh gọn, giữ nhịp câu hài hước.",
+      "reference": "anti-ai-guide.md: Mục 5 - Điểm mù kinh điển của AI"
+    },
+    {
+      "id": 6,
+      "line_approx": 121,
+      "current_text": "\"Hở... đ-đó... con xin lỗi vì đã nhõng nhẽo vô lý ạ...\"",
+      "proposed_text": "\"Hở... d-dạ... con xin lỗi vì đã nhõng nhẽo ạ...\"",
+      "reason": "Thán từ ấp úng 'あ、あの……' khi đứa trẻ hoảng sợ nhận lỗi bị dịch máy hoặc gõ lỗi thành 'đ-đó...' rất vô lý và phá vỡ ngữ cảnh. Đề xuất đổi thành 'd-dạ...' phù hợp khẩu ngữ trẻ con.",
+      "reference": "Trụ cột 1: Cấm Translationese & Lỗi dùng từ kỳ quặc"
+    },
+    {
+      "id": 7,
+      "line_approx": 127,
+      "current_text": "Hừ, ta đã dùng sự đáng sợ của người lớn dạy cho đứa ranh con một bài học nhớ đời rồi đấy nhé.\n\nThấy chưa, cái thứ khí thế mà lũ ranh con tuyệt đối không tài nào phát ra nổi. Liệu hồn mà đừng bao giờ chống đối nữa.",
+      "proposed_text": "Hừ, mình đã dùng sự đáng sợ của người lớn dạy cho con nhóc một bài học nhớ đời rồi đấy nhé.\n\nThấy chưa, thứ khí thế mà trẻ con không đời nào có được. Liệu hồn mà đừng bao giờ chống đối nữa.",
+      "reason": "Kenshi tự xưng 'ta' trong độc thoại nội tâm mang phong vị kiếm hiệp lệch bối cảnh. Đồng thời vi phạm từ cấm 'lũ' trong anti-ai-guide.md và bôi chữ kéo dài câu (子供には決して出せない迫力を).",
+      "reference": "anti-ai-guide.md: Bảng 1 (Từ cấm 'lũ') & Bảng 2 (Kiếm hiệp)"
+    },
+    {
+      "id": 8,
+      "line_approx": 213,
+      "current_text": "Việc chúng chỉ dọa dẫm, gầm ghè, hay huých nhẹ vào nhau khi thiết lập tôn ti trật tự đều có lý do xác đáng của nó. Ma vật cũng chẳng khác là bao.",
+      "proposed_text": "Việc chúng chỉ dọa dẫm, gầm ghè, hay huých nhẹ vào nhau khi phân định thứ bậc đều có lý do xác đáng cả. Ma vật cũng chẳng khác là bao.",
+      "reason": "Cụm từ Hán-Việt 'thiết lập tôn ti trật tự' mang sắc thái phong kiến/nho giáo cổ kính, lạc quẻ khi mô tả tập tính tranh giành ngôi thứ tự nhiên của động vật và ma thú (上下関係を決める時).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 9,
+      "line_approx": 231,
+      "current_text": "Nhờ có lời cảnh báo, ngày mà theo lẽ thường Kyanos sẽ bị trộm đã trôi qua bình yên vô sự.",
+      "proposed_text": "Nhờ có lời cảnh báo, ngày mà đáng lẽ Kyanos đã bị trộm đã trôi qua bình yên vô sự.",
+      "reason": "Dịch sai lệch ý nghĩa nghiêm trọng: '本来キュアノスが盗まれるはずの日' là ngày mà theo dự tính/đáng lẽ Kyanos bị trộm (nếu không có tiên tri). Dịch thành 'theo lẽ thường' khiến câu mang nghĩa việc Kyanos bị trộm là chuyện bình thường hàng ngày.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Chuẩn xác ngữ nghĩa"
+    },
+    {
+      "id": 10,
+      "line_approx": 249,
+      "current_text": "Rốt cuộc thủ phạm là kẻ nào? Thật đáng ngờ.\n\n* * *\n\nVề phần cá nhân, dù biết là không phải phép nhưng tôi lại thấy có chút háo hức trước tin Kyanos suýt bị trộm. Đúng là thất thố thật nên tôi chẳng dại gì mà nói ra miệng.",
+      "proposed_text": "Rốt cuộc thủ phạm là kẻ nào? Điềm chẳng lành chút nào.\n\n* * *\n\nVề phần cá nhân, dù biết là không đúng đắn nhưng tôi lại thấy có chút háo hức trước tin Kyanos suýt bị trộm. Nghĩ vậy đúng là vô duyên thật nên tôi chẳng dại gì mà nói ra miệng.",
+      "reason": "'不穏だ' là điềm chẳng lành, dự cảm bất an, dịch 'thật đáng ngờ' làm giảm đi sắc thái nguy hiểm rình rập. Từ 'thất thố' là từ Hán-Việt cổ trang xa lạ với khẩu ngữ đời thường của Kenshi (マジで不謹慎).",
+      "reference": "anti-ai-guide.md: Bảng 2 (Kiếm hiệp/Cổ trang) & Trụ cột 4"
+    },
+    {
+      "id": 11,
+      "line_approx": 271,
+      "current_text": "Giờ đây, một thảm kịch tương đương như thế sắp sửa ập đến. Hoặc giả, nó đã bắt đầu diễn ra rồi.",
+      "proposed_text": "Giờ đây, một biến cố tương đương như thế sắp sửa ập đến. Hoặc là, nó đã bắt đầu diễn ra rồi.",
+      "reason": "Từ 'Hoặc giả' là lối dùng từ cổ trang/kiếm hiệp của 'もしくは', làm mất tính khẩn trương đời thường của câu trần thuật. Đề xuất đổi thành 'Hoặc là' tự nhiên, gãy gọn.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    }
+  ]
+}

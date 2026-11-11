@@ -1,0 +1,111 @@
+{
+  "agent": "novel-editor",
+  "chapter": 47,
+  "summary": "Chương 47 có nhịp kể dồn dập, căng thẳng về sự hy sinh đến kiệt cùng của Tiên Tri Pháp Sư để cảnh báo Tokyo trước đòn tập kích của Băng Arataki. Bản dịch cơ bản truyền tải tốt nội dung nhưng còn vướng một số lỗi bôi chữ phóng đại, dùng từ kiếm hiệp cổ trang (thiên hạ, dâng), tiếng lóng mạng (trong một nốt nhạc), từ cảm thán nhí nhảnh sai lệch nhân vật (hổng chịu) và từ sến súa (âu cũng nhờ).",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 31,
+      "current_text": "Chẳng mấy chốc tỷ lệ thương vong của các phù thủy sẽ tăng cao, rồi họ sẽ buộc phải xuất kích ngay cả khi đang mang thương tích.",
+      "proposed_text": "Rồi tỷ lệ bị thương của các phù thủy sẽ tăng lên, khiến họ buộc phải xuất kích ngay cả khi đang mang thương tích.",
+      "reason": "Nguyên tác là '負傷率' (tỷ lệ bị thương), dịch thành 'tỷ lệ thương vong' (chết và bị thương) làm sai lệch diễn tiến logic của tác giả (ở câu kế tiếp mới phân tích: bị thương dẫn tới trọng thương, trọng thương mới dẫn đến tử vong). Đề xuất tinh gọn và chuẩn xác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác sai lệch nguyên tác"
+    },
+    {
+      "id": 2,
+      "line_approx": 33,
+      "current_text": "Cố chấp ra trận lúc bị thương sẽ dẫn đến trọng thương.",
+      "proposed_text": "Gượng đau ra trận sẽ dẫn đến trọng thương.",
+      "reason": "'負傷を押して' nghĩa là nén đau / gượng đau / nén thương tật ra trận vì hoàn cảnh thiếu người, dịch thành 'cố chấp' làm méo mó tính cách nhân vật thành bướng bỉnh ngang ngạnh.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Ngữ cảnh nhân vật"
+    },
+    {
+      "id": 3,
+      "line_approx": 81,
+      "current_text": "Khoa Ma vật học của Đại Học Ma Pháp từng ghi nhận các trường hợp những loài ma vật khác nhau thiết lập mối quan hệ cộng sinh ở mức độ nhất định, nhưng chưa từng có tiền lệ nào cho thấy chúng có hành vi thể hiện tính tổ chức và phục tùng kỷ luật.",
+      "proposed_text": "Khoa Ma vật học của Đại Học Ma Pháp từng ghi nhận trường hợp các loài ma vật khác nhau thiết lập mối quan hệ cộng sinh ở mức độ nhất định, nhưng chưa từng thấy trường hợp nào cho thấy hành vi có sự chỉ huy thống nhất.",
+      "reason": "Nguyên tác '統率が窺える行動' chỉ là hành vi cho thấy có sự thống lĩnh / chỉ huy. Bản dịch bồi thêm cụm từ sáo rỗng 'và phục tùng kỷ luật' (zero-padding), làm câu văn lê thê sách vở.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Chống bồi từ cơ học (Zero-Padding)"
+    },
+    {
+      "id": 4,
+      "line_approx": 87,
+      "current_text": "Bởi lẽ đám ma vật cấp Giáp dị thường vốn đang gieo rắc kinh hoàng cho các cộng đồng người sống sót khắp nơi sẽ vượt biển rời đi về hướng đông, nên chỉ cần cắn răng vượt qua giai đoạn cao điểm, dù có phải trả giá bằng hy sinh thì sau đó chuỗi ngày bình yên cũng sẽ đến.",
+      "proposed_text": "Bởi lẽ đám ma vật cấp Giáp dị thường đang gây khốn đốn cho các cộng đồng người sống sót khắp nơi sẽ vượt biển rời đi về hướng đông, nên chỉ cần vượt qua giai đoạn căng thẳng nhất, dù có hy sinh nhưng sau đó bình yên sẽ chờ đón.",
+      "reason": "Bản dịch bôi chữ dài gấp đôi bản gốc, chèn thêm hàng loạt từ phóng đại kịch tính ('gieo rắc kinh hoàng', 'cắn răng vượt qua', 'chuỗi ngày bình yên cũng sẽ đến') làm câu văn bị sến và lê thê, vi phạm trần dung lượng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 5,
+      "line_approx": 113,
+      "current_text": "Đứng ở lập trường của Tiên Tri Pháp Sư, nếu Băng Arataki có thể cai trị tốt thì ông sẵn lòng dâng toàn bộ quyền lực chính trị và kinh tế của Tokyo cho chúng.",
+      "proposed_text": "Đứng ở lập trường của Tiên Tri Pháp Sư, nếu Băng Arataki cai trị tốt thì ông sẵn lòng trao lại toàn bộ chính trị và kinh tế của Tokyo cho chúng.",
+      "reason": "'明け渡したい' chỉ là bàn giao / trao lại / nhượng lại. Dùng từ 'dâng' mang nặng phong vị cổ trang phong kiến của kẻ bề tôi dâng đồ cho vua chúa, lệch lạc hoàn toàn với vị thế người đứng đầu Tokyo trong Light Novel hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 6,
+      "line_approx": 137,
+      "current_text": "Trộm được trượng ma pháp từ tay Lam Phù Thủy đâu phải chuyện ai cũng làm nổi. Kẻ thủ ác chắc chắn phải là phù thủy hoặc pháp sư.",
+      "proposed_text": "Trộm được trượng ma pháp từ tay Lam Phù Thủy đâu phải chuyện ai cũng làm nổi. Thủ phạm chắc chắn phải là phù thủy hoặc pháp sư.",
+      "reason": "'犯人' (thủ phạm / kẻ gây án) bị dịch thành 'kẻ thủ ác' - một từ Hán-Việt đao to búa lớn kịch tính hóa như phim chưởng cổ điển, không phù hợp cho ngữ cảnh vụ trộm đồ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 147,
+      "current_text": "Nếu Kyanos rơi vào tay Băng Arataki, khả năng cao là các phù thủy sẽ bị quét sạch trong một nốt nhạc bởi thứ ma pháp được cường hóa dị thường.",
+      "proposed_text": "Nếu Kyanos rơi vào tay Băng Arataki, khả năng cao là các phù thủy sẽ bị quét sạch hàng loạt bởi thứ ma pháp được cường hóa dị thường.",
+      "reason": "Tự ý chèn tiếng lóng mạng 'trong một nốt nhạc' khi nguyên tác chỉ dùng 'まとめて薙ぎ払われる' (bị quét sạch cùng lúc / quét sạch hàng loạt). Vi phạm cấm chèn tiếng lóng mạng bừa bãi.",
+      "reference": "anti-ai-guide.md: Mục 1 & 2 - Cấm chèn tiếng lóng mạng bừa bãi"
+    },
+    {
+      "id": 8,
+      "line_approx": 175,
+      "current_text": "Việc Cương Thi Phù Thủy, kẻ đang nắm trong tay hàng triệu xác sống chen chúc tại khu vực cai quản, chịu ngoan ngoãn ru rú trong nhà hưởng thụ thú vui mê thi thể và lập dàn hậu cung nghịch đảo, nếu không phải tự phụ thì âu cũng nhờ sức răn đe từ ma pháp tiên tri.",
+      "proposed_text": "Việc Cương Thi Phù Thủy, kẻ đang nắm trong tay hàng triệu xác sống chen chúc tại khu vực cai quản, chịu ngoan ngoãn ru rú trong nhà hưởng thụ thú vui mê thi thể và lập dàn hậu cung đảo ngược, nếu không phải tự phụ thì cũng là nhờ sức răn đe từ ma pháp tiên tri.",
+      "reason": "Chứa từ cấm trực tiếp 'âu cũng nhờ' (anti-ai-guide.md Bảng 1 dòng 29: cấm dùng các từ sến súa văn học cũ 'dẫu, âu cũng là'). Chuyển ngữ sang lối hành văn tự nhiên gãy gọn.",
+      "reference": "anti-ai-guide.md: Bảng 1 - Dòng 29: Cấm từ văn học cũ / sến súa ('âu cũng là')"
+    },
+    {
+      "id": 9,
+      "line_approx": 209,
+      "current_text": "Chống khuỷu tay lên bàn làm việc, mồ hôi hột túa ra ròng ròng trong cơn quẫn bách tột độ, nữ thư ký túc trực bên cạnh với nét mặt căng thẳng liền gặng hỏi ngắn gọn.",
+      "proposed_text": "Chống khuỷu tay lên bàn làm việc, vã mồ hôi lạnh trong nỗi khổ tâm giằng xé, nữ thư ký túc trực bên cạnh với vẻ mặt căng thẳng liền hỏi thẳng:",
+      "reason": "Phóng đại cảm xúc quá đà và bồi chữ: '脂汗を流し懊悩していると' (vã mồ hôi lạnh trong nỗi giằng xé / khổ sở) bị bôi thành 'mồ hôi hột túa ra ròng ròng trong cơn quẫn bách tột độ', lại thêm 'gặng hỏi ngắn gọn' (nguyên tác chỉ là hỏi thẳng).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng đại cảm xúc quá đà"
+    },
+    {
+      "id": 10,
+      "line_approx": 257,
+      "current_text": "Bảo cô ấy xử lý ả đó xong thì lập tức cấp tốc tới hội quân ở quận Bunkyo.",
+      "proposed_text": "Bảo cô ấy xử lý ả đó xong thì mau chóng tới hội quân ở quận Bunkyo.",
+      "reason": "Lặp từ thừa thãi 'lập tức cấp tốc' ('急いで' chỉ là mau chóng / khẩn trương). Tinh gọn câu chữ để bảo đảm nhịp điệu dứt khoát của mệnh lệnh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc lặp từ sáo rỗng"
+    },
+    {
+      "id": 11,
+      "line_approx": 275,
+      "current_text": "Dù được hưởng trọn vẹn đặc ân từ kiệt tác đặt làm riêng của người thợ chế tác trượng số một thiên hạ để liên tục thi triển ma pháp, nhưng khi vượt qua con số ba mươi lần, Tiên Tri Pháp Sư rốt cuộc cũng chẳng thể cất nổi câu niệm chú.",
+      "proposed_text": "Dù nhận được trọn vẹn lợi ích từ món đồ đặt làm riêng của người thợ chế tác trượng giỏi nhất trần đời để liên tục thi triển ma pháp, nhưng khi vượt quá ba mươi lần, Tiên Tri Pháp Sư rốt cuộc cũng chẳng thể cất nổi câu niệm chú.",
+      "reason": "Vi phạm từ cấm kiếm hiệp / cổ trang: 'thiên hạ' (Bảng 2, dòng 94 của anti-ai-guide.md). Đồng thời câu dịch hiện tại bôi vẽ hoa mỹ ('đặc ân từ kiệt tác') không có trong nguyên tác.",
+      "reference": "Trụ cột 3: Bài trừ phong cách Tiên hiệp / Kiếm hiệp ('thiên hạ') & Bôi vẽ hoa mỹ"
+    },
+    {
+      "id": 12,
+      "line_approx": 293,
+      "current_text": "\"Hổng chịu... Không được... Vẫn còn... Vẫn còn thêm một lần nữa...! Sục sôi đi (×××) dòng máu (××) của ta (Dênit)!\"",
+      "proposed_text": "\"Không chịu... Không được... Vẫn còn... Vẫn còn thêm một lần nữa...! Sục sôi đi (×××) dòng máu (××) của ta (Dênit)!\"",
+      "reason": "Dùng từ 'Hổng chịu' làm sai lệch nghiêm trọng ngữ khí nhân vật, biến vị lãnh đạo tôn kính của Tokyo đang kiệt sức trong tình thế nguy nan thành đứa trẻ nũng nịu nhí nhảnh kiểu teenfic lố lăng. Phải dùng khẩu ngữ chuẩn mực 'Không chịu... Không được...'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Ngữ khí nhân vật"
+    },
+    {
+      "id": 13,
+      "line_approx": 307,
+      "current_text": "Đến tận lúc vào đến nơi sơ tán, Tiên Tri Pháp Sư vẫn lầm bầm trong miệng và mút ngón tay của cô thư ký, để rồi cuối cùng buông ra một hơi thở dài thườn thượt cùng những tiếng bập bẹ ú ớ như trẻ sơ sinh tập nói, rồi chìm vào cơn hôn mê.",
+      "proposed_text": "Đến tận lúc vào đến nơi sơ tán, Tiên Tri Pháp Sư vẫn lầm bầm trong miệng và mút ngón tay của cô thư ký, để rồi cuối cùng thở hắt ra một hơi yếu ớt cùng những lời bập bẹ ú ớ như trẻ sơ sinh, rồi chìm vào hôn mê.",
+      "reason": "'気の抜けた息を吐き' bị dịch thành 'buông ra một hơi thở dài thườn thượt' - cụm từ chỉ sự chán chường ngán ngẩm, hoàn toàn sai với thể trạng của người bị tổn thương não bộ kiệt sức ngất xỉu. Đề xuất đổi thành 'thở hắt ra một hơi yếu ớt'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Ngữ cảnh nhân vật"
+    }
+  ]
+}

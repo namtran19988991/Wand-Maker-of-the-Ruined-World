@@ -91,6 +91,7 @@
 | 沸き立て×××我が××血潮デーニッ | Sục sôi đi (×××) dòng máu (××) của ta (Dênit) | Thần chú cường hóa thể chất | Thần chú cường hóa tốc độ và thể lực hệ Daenikh của Hiyori (học lại từ Hấp Huyết Pháp Sư). |
 | 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
 | 両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka） | "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?" | Thần chú thấu thị (Y tế / Chụp X-quang) | Câu thần chú thấu thị của Mục Ngọc Phù Thủy được bác sĩ ma pháp Ishiya dùng qua kỹ thuật Niệm Chú Đường Vòng với 3 cấp độ công suất để chụp X-quang chẩn đoán viêm ruột thừa cho Kenshi. |
+| 俺のザガァ゛今日はヌヲゥ終わるプオ。お前のンーロ明日にイュッン道標を×××クナック | "Của ta (Zagaa), ngày hôm nay (Nuwo) khép lại (Puo). Của ngươi (Nro), vào ngày mai (Iyun), vạch lối chỉ đường (××× Knack)..." | Thần chú tiên tri | Câu niệm chú nhìn trước tương lai của Tiên Tri Pháp Sư; thi triển nhiều lần liên tục sẽ gây ma lực chảy ngược làm tổn thương não bộ và thoái lui nhận thức về trạng thái trẻ con. |
 
 ---
 
@@ -116,7 +117,7 @@
 | 巨神殺し (きょじんごろし) | Diệt Cự Thần | Trượng phép / Súng trượng | Bộ 5 cây súng trượng biến hình gậy ngụy trang đánh số từ Nhất đến Ngũ do Kenshi chế tác cho Hiệp hội Thợ săn Tohoku săn Daidarabotchi. |
 | 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
 | 構造色グレムリン棒 / 構造色グレムリン | Thanh Gremlin màu cấu trúc / Gremlin màu cấu trúc | Khí cụ đo lường ma pháp | Thanh Gremlin khắc các rãnh nano (200-500nm) đóng vai trò thước đo định lượng và thanh hiển thị lượng ma lực còn lại của người và ma vật; vật mẫu chuẩn gửi tới Đại Học Ma Pháp Tokyo. |
-| グレムリン榴弾 | Lựu đạn Gremlin | Vũ khí / Đạn dược | Loại lựu đạn chuyên dụng diệt ma vật cấp Giáp bằng cách tận dụng những mảnh Gremlin sắc nhọn do Khoa Gremlin Đại Học Ma Pháp Tokyo nghiên cứu. |
+| グレムリン榴弾 | Lựu đạn Gremlin | Vũ khí / Đạn dược | Loại lựu đạn chuyên dụng diệt ma vật hạng Giáp bằng cách tận dụng những mảnh Gremlin sắc nhọn do Khoa Gremlin Đại Học Ma Pháp Tokyo nghiên cứu. |
 
 ---
 
@@ -136,7 +137,7 @@
 | 殺生石 (Sesshouseki) | Sát Sinh Thạch | Ma thạch | Khối ma thạch màu xám dày dặn nặng trịch từ vùng Tohoku dùng làm vật liệu chế bẫy ma thú và đạn phong ấn. |
 | 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
 | 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
-| 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật cấp Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
+| 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
 
 ---
 
@@ -156,7 +157,7 @@
 | ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenshi nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |
 | 火蜥蜴 (Salamander) | Kỳ giông lửa (Salamander) | Sinh vật ma pháp / Ma vật biến dị | Con lai biến dị sinh ra từ màn mây mưa phóng hỏa giữa Kế Hỏa Phù Thủy và Lam Phù Thủy; kích thước cỡ ngón tay trỏ, toàn thân đỏ rực như lửa, đốm lửa ở đuôi, ngực đính Gremlin lam; ăn than củi và có thể phun lửa nung chảy cả sắt thép. |
 | 魔獣 | Ma thú | Sinh vật thuần hóa | Ma vật đáp ứng đủ 5 điều kiện chăn nuôi và chịu sự kiểm soát của con người sau khi cấy Gremlin. |
-| クラーケン (Kraken) | Kraken | Ma vật biển / Giáp loại 2 | Ma vật biển hùng mạnh cấp Giáp loại 2, từng hoành hành ven biển Hokkaido phá hủy tàu thuyền và bãi nuôi trồng, bị Nhân Ngư Phù Thủy tiêu diệt dưới đáy biển sâu. |
+| クラーケン (Kraken) | Kraken | Ma vật biển / Hạng Giáp 2 | Ma vật biển hùng mạnh hạng Giáp 2, từng hoành hành ven biển Hokkaido phá hủy tàu thuyền và bãi nuôi trồng, bị Nhân Ngư Phù Thủy tiêu diệt dưới đáy biển sâu. |
 | フクロスズメ (Fukuro-suzume) | Chim sẻ túi | Ma thú / Sinh vật biến dị | Chim sẻ biến dị có túi mỡ kangaroo trước bụng, trung thành tuyệt đối với thủ lĩnh bầy, có khả năng chứa đồ cực lớn (kích thước tủ lạnh mini) và triệt tiêu trọng lượng đồ vật; gánh vác ngành vận tải tại Nông trại Ma thú Hokkaido. |
 | 鉄鋼羊 (Tekkou-hitsuji) | Cừu Thép | Ma thú / Sinh vật biến dị | Cừu biến dị nuôi tại Hokkaido; lớp lông cừu kháng lửa cực mạnh, cách nhiệt siêu việt và hóa cứng như thép khi gặp nhiệt độ cao, dùng dệt áo giáp chống đâm chống đạn tự nhiên. |
 | 砲台鳳仙花 (Houdai Housenka) | Pháo Đài Phượng Tiên Hoa | Ma thú / Thực vật biến dị | Ma vật thực vật cây một năm, cao bằng người trưởng thành; bắn hạt tiêu diệt động vật/ma vật đến gần để hạt nảy mầm trong xác thối; chuyên gia phòng thủ cứ điểm (diệt Hạng Bính 1, chặn Hạng Ất 3). |

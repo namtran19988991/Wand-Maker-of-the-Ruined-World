@@ -14,7 +14,8 @@
 
 | Script | Lệnh CLI & Cờ tiện ích | Mục đích & Chức năng | Cơ chế hoạt động Black-box |
 |---|---|---|---|
-| **`context_matcher.py`** | `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt` | Quét cơ học nguyên tác JP, trích xuất 5 mục ngữ cảnh: Nhân vật, Xưng hô, Thuật ngữ, Bẫy thực tế có lý do và Cảnh báo văn phong Mục 5. | Quét chuỗi chính xác 100%, không cần đọc thủ công các file từ điển 1.200 dòng. |
+| **`context_matcher.py`** | `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt` | Quét cơ học nguyên tác JP, trích xuất 5 mục ngữ cảnh: Nhân vật, Xưng hô, Thuật ngữ, Bẫy thực tế có lý do và Cảnh báo văn phong Mục 5 kèm Chỉ mục Style Guide. | Quét chuỗi chính xác 100%, không cần đọc thủ công các file từ điển 1.200 dòng. |
+| **`style_extractor.py`** | • Xem danh mục: `.../style_extractor.py -l` (hoặc `--list`)<br>• **Trích xuất mục:** `.../style_extractor.py 8 10` (hoặc `-s 8 10`) | Nạp trực tiếp 100% chi tiết các mục quy chuẩn văn phong từ `style-guide.md` (như Mục 8 Diction, Mục 10 Tên nhân vật, Mục 9 Kính ngữ...). | Trích xuất theo số mục chính xác, loại bỏ nhu cầu mở đọc file `style-guide.md` 150 dòng. |
 | **`sample_extractor.py`** | • Xem danh mục: `.../sample_extractor.py -l` (hoặc `--list`)<br>• Theo nhóm: `.../sample_extractor.py 1 4`<br>• **Theo mục đích danh:** `.../sample_extractor.py -s 1 12` (hoặc `--sections`) | Nạp trực tiếp 100% bài mẫu gọt câu của dịch giả vào `<thought>`, thay thế đọc file `human-samples.md` 250+ dòng. | Phân tích taxonomy bảng điều hướng tự động, nạp đúng dung lượng cần thiết. |
 | **`preflight_validator.py`** | `python -B .agents/skills/novel-translator/scripts/preflight_validator.py .agents/resources/[số].preflight.json` | Xác thực Cổng Tiền Kiểm Tư Duy trước Pha 2 (ngắn <2.5k: 1–3 bẫy; tiêu chuẩn 2.5k–5k: 3–5 bẫy; dài >5k: 5–7 bẫy; 3 câu phẫu thuật). | Bắt buộc đạt `0 errors` mới được phép bắt đầu dịch thô. |
 | **`trap_scanner.py`** | `python -B .agents/skills/novel-translator/scripts/trap_scanner.py .agents/resources/[số]_jp.txt` | Quét độc lập các bẫy từ cấm thực tế có trong văn bản JP (module lõi của Mục 4 `context_matcher`). | So khớp từ gốc JP với 209 quy tắc trong `anti-ai-guide.md`. |
@@ -42,7 +43,7 @@ Khi đang dịch hoặc biên tập ở Pha 2 & Pha 3 mà phân vân một từ 
 ```bash
 python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
 ```
-*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*  
+*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*
 💡 **Lưu ý trên Windows PowerShell:** Khi kiểm tra câu có chứa ký tự đặc biệt (`$`) hoặc dấu ngoặc kép lồng nhau, luôn bọc câu trong cặp dấu nháy đơn `'...'` hoặc nháy kép `"..."` để tránh bị hiểu nhầm thành biến shell: `python -B .../linter.py -t 'câu văn cần test'`.
 
 ### ⚡ Tra Cứu Nhanh Thực Thể Database (Fast Entity Search)
@@ -57,6 +58,13 @@ Khi chỉ cần xem 1 hoặc 2 bài mẫu cụ thể thay vì nạp cả nhóm b
 ```bash
 python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s 1 12
 ```
+
+### ⚡ Tra Cứu Chi Tiết Quy Chuẩn Văn Phong (Style Extractor)
+Khi cần tra cứu chi tiết các quy chuẩn văn phong từ `style-guide.md` (như Mục 8 Diction Policy, Mục 10 Tên nhân vật, Mục 9 Kính ngữ, Mục 3 Lời dẫn truyện...):
+```bash
+python -B .agents/skills/novel-translator/scripts/style_extractor.py 8 10
+```
+*Xem toàn bộ bảng chỉ mục 10 quy chuẩn: `python -B .../style_extractor.py --list`.*
 
 ### ⚡ Smart Auto-Detection Của Linter
 Không cần nhớ cờ `-al` hay `-a`, chỉ cần truyền thẳng đường dẫn file `.json`:

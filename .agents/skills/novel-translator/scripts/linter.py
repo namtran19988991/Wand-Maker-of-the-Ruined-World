@@ -38,7 +38,11 @@ BANNED_PUNCTUATION = [
     ("』", "Dấu ngoặc kép đôi tiếng Nhật 』 (phải bỏ hoặc đổi thành \"\" theo style-guide)", "\" hoặc bỏ"),
     ("……", "Dấu ba chấm tiếng Nhật …… (phải đổi thành ... tiếng Việt)", "..."),
     ("—", "Dấu gạch ngang dài em-dash — (cấm dùng bừa bãi theo rule 01)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
-    ("―", "Dấu gạch ngang dài horizontal bar ― (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng")
+    ("―", "Dấu gạch ngang dài horizontal bar ― (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
+    ("–", "Dấu gạch ngang en-dash – (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
+    ("〜", "Dấu sóng wave dash tiếng Nhật 〜 (cấm để sót)", "bỏ hoặc dùng dấu ..."),
+    ("～", "Dấu sóng fullwidth tilde tiếng Nhật ～ (cấm để sót)", "bỏ hoặc dùng dấu ..."),
+    ("\u3000", "Khoảng trắng thụt đầu dòng kiểu Nhật toàn giác (cấm để sót)", "xóa khoảng trắng thụt dòng")
 ]
 
 # Các pattern regex đặc thù (như "toan + động từ", "lũ + danh từ")

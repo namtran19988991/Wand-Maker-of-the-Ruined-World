@@ -179,7 +179,7 @@ def match_context(jp_text: str, workspace_root: Path):
                 break
         if not mc_item:
             mc_item = char_rows[0]
-        
+
         cols = mc_item.get("cols", [])
         if len(cols) >= 2:
             jp_names_raw = cols[0]
@@ -228,7 +228,11 @@ def match_context(jp_text: str, workspace_root: Path):
         if len(cols) < 2:
             continue
         jp_term_raw = cols[0]
-        terms = [clean_term(p) for p in re.split(r'[/()]', jp_term_raw) if clean_term(p)]
+        raw_parts = [clean_term(p) for p in re.split(r'[/()]', jp_term_raw) if clean_term(p)]
+        terms = set()
+        for p in raw_parts:
+            terms.add(p)
+            terms.add(p.replace(" ", "").replace("　", ""))
         for t in terms:
             if len(t) >= 2 and t in jp_text:
                 found_terms.append({
@@ -259,7 +263,12 @@ def clean_term(text: str) -> str:
 def is_character_relevant(speaker_name: str, found_set: set) -> bool:
     s_lower = speaker_name.lower()
     for token in found_set:
-        if token in s_lower:
+        if len(token) >= 2:
+            if token in s_lower or s_lower in token:
+                return True
+    s_tokens = [p.strip().lower() for p in re.split(r'[/()\s,]+', speaker_name) if len(p.strip()) >= 2]
+    for st in s_tokens:
+        if st in found_set:
             return True
     return False
 
@@ -317,16 +326,45 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append("*Chương ngắn hoặc không phát hiện bẫy từ cấm cố định từ cẩm nang (AI tự nhận diện bối cảnh tổng quát).*")
     out.append("")
 
-        # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts)
-    out.append(f"## 5. Lưu Ý Quy Chuẩn Văn Phong Đặc Thù Của Chương ({len(nuances)} cảnh báo)")
+        # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts & Taxonomy)
+    out.append(f"## 5. Quy Chuẩn Văn Phong Đặc Thù & Bảng Chỉ Mục Cẩm Nang (Style Nuances & Taxonomy)")
     if nuances:
+        out.append(f"### 5.1. Các Cảnh Báo Văn Phong Tự Động Nhận Diện Trong Chương ({len(nuances)} cảnh báo)")
         for idx, nu in enumerate(nuances, start=1):
-            out.append(f"### 5.{idx}. {nu['title']}")
+            out.append(f"#### 5.1.{idx}. {nu['title']}")
             for r in nu['rules']:
                 out.append(f"- {r}")
             out.append("")
     else:
-        out.append("*Văn phong trần thuật tiêu chuẩn, không có cấu trúc dị biệt.*\n")
+        out.append("*Văn phong trần thuật tiêu chuẩn, không có cấu trúc dị biệt.*")
+        out.append("")
+
+    # Bảng chỉ mục 10 mục của style-guide.md
+    out.append("### 5.2. Bảng Chỉ Mục 10 Quy Chuẩn Văn Phong (`style-guide.md`)")
+    out.append("| Mục | Tên quy chuẩn | Tóm lược cốt lõi |")
+    out.append("|---|---|---|")
+    style_index_rows = [
+        ("Mục 1", "Giọng Nói Ngọng & Biến Âm", "Cấm dấu gạch nối chia cắt từ; dùng biến âm ngọt ngào tự nhiên khi bản gốc thực sự ngọng."),
+        ("Mục 2", "Quy Tắc Viết Hoa Toàn Bộ (ALL CAPS)", "Chỉ dùng chữ in hoa toàn bộ khi hét toáng, gầm rú (雄叫び) hoặc phấn khích tột độ bùng nổ âm lượng."),
+        ("Mục 3", "Quy tắc khi nhắc đến nhân vật trong lời dẫn truyện", "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'."),
+        ("Mục 4", "Miêu Tả Cảm Xúc & Ngoại Truyện", "Bám sát sự mộc mạc nguyên tác; tuyệt đối không tự thêm tính từ hoa mỹ, đao to búa lớn hay trạng từ tâm lý."),
+        ("Mục 5", "Quy Chuẩn Xử Lý Định Danh & Ngoặc 『』", "Đổi 『』 thành ngoặc kép khi định danh chính thức; BẮT BUỘC BỎ HẲN khi là bổ ngữ trần thuật thông thường."),
+        ("Mục 6", "Từ Tượng Thanh & Phiên Âm Biểu Cảm", "Chỉ dùng khi bản gốc thực sự có từ tượng thanh; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...)."),
+        ("Mục 7", "Quy Chuẩn Niệm Chú Ma Pháp", "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...)."),
+        ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa."),
+        ("Mục 9", "Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật", "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'."),
+        ("Mục 10", "Quy Chuẩn Tên Nhân Vật (Naming Policy)", "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.")
+    ]
+    for m, name, desc in style_index_rows:
+        out.append(f"| **{m}** | {name} | {desc} |")
+    out.append("")
+    out.append("> 💡 **CƠ CHẾ TRA CỨU NHANH BẰNG SCRIPT (Style Extractor API):**")
+    out.append("> Khi gặp bất kỳ phân cảnh hoặc câu văn nào cần đối chiếu sâu quy chuẩn chi tiết (ví dụ: cần tra cứu Mục 8 Diction Policy, Mục 10 Tên nhân vật, hay Mục 3 Lời dẫn truyện), AI **chạy ngay lệnh CLI sau** thay vì mở đọc toàn bộ file `style-guide.md`:")
+    out.append("> ```bash")
+    out.append("> python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục 1-10]")
+    out.append("> ```")
+    out.append("> *(Ví dụ: `python -B .agents/skills/novel-translator/scripts/style_extractor.py 8 10` để trích xuất 100% chi tiết Mục 8 và Mục 10)*")
+    out.append("")
 
     return "\n".join(out)
 

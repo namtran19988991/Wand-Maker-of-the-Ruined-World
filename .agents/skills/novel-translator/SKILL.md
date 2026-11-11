@@ -47,9 +47,11 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      - Mục 5: Lưu ý quy chuẩn văn phong đặc thù của chương (tự động phát hiện niệm chú ma pháp Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2). Main Agent đọc và áp dụng trực tiếp từ bảng kết quả này vào `<thought>`, không cần mở đọc thủ công file `style-guide.md` 150 dòng.
 
 2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
-   - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py`. (Chỉ mở `style-guide.md` Mục 8, 9, 10 khi cần tra cứu sâu chính sách Hán-Việt hay kính ngữ).
+   - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py` (bao gồm niệm chú Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2, và Kính ngữ -sama/-san Mục 9.2).
    - Tra cứu cẩm nang bài trừ từ cấm tại:
      👉 .agents/references/anti-ai-guide.md
+   - **Cơ chế Fallback đọc tài liệu liên quan:** Chỉ mở đọc trực tiếp các tài liệu tham chiếu (`style-guide.md`, `relationships.md`, `characters.md`, `glossary.md`) khi **không thể thực thi qua script** (script lỗi/crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương. Khi có phát sinh đọc tài liệu, bắt buộc phải báo cáo lý do ở Báo cáo hoàn tất (Pha 5).
+   - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật tự động ở Pha 5 bằng `entity_recorder.py`.
 
 3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
@@ -280,6 +282,12 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
    Tuyệt đối **không mở file markdown 600 dòng để đọc và chèn thủ công**. Main Agent bắt buộc sử dụng script `entity_recorder.py` để ghi nhận thực thể mới tự động và an toàn:
 
+   - **Tra cứu nhanh thực thể (trên cả 3 database characters, relationships, glossary):**
+
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa JP hoặc VI>"
+     ```
+
    - **Thêm nhân vật mới:**
 
      ```bash
@@ -327,6 +335,8 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
         > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*  
 
         > 💡 *Bạn có thể click trực tiếp vào văn bản để chỉnh sửa tại chỗ, mở danh sách chương ở header để đổi chương, mở bảng gợi ý của BTV ở cạnh phải và bấm `💾 Lưu Vào File [số].md` bất kỳ lúc nào.*
+
+      5. **Báo cáo lý do đọc tài liệu thủ công (NẾU CÓ PHÁT SINH):** Nêu rõ tên file đã đọc và lý do script không đáp ứng được (theo cơ chế Fallback để người dùng nắm bắt và cải tiến script trong tương lai).
 
          > 🧹 *Khi cần dừng máy chủ Studio hoặc giải phóng cổng mạng 3006: `python -B .agents/skills/novel-studio/scripts/stop_editor.py 3006`.*
 

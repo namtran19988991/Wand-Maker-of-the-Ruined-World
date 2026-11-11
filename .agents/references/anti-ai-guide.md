@@ -120,6 +120,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `天下` / `天下一` | *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
 | `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, hàng thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `異変` / `異常` | *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* | Hiện tượng bất thường, tránh từ ngữ huyền huyễn. |
+| `様` / `魔女様` | *đại nhân, Phù Thủy đại nhân* | *-sama, Phù Thủy-sama* | Tuân thủ Mục 9 style-guide.md: Giữ nguyên hậu tố kính ngữ tiếng Nhật -sama, cấm dịch thành "đại nhân" phong cách phim cổ trang Trung Quốc. |
 
 ---
 

@@ -52,13 +52,16 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Nguyên tắc sử dụng công cụ Hộp Đen (Black-Box Tool Execution):**
   - Toàn bộ các script trong `.agents/skills/*/scripts/` là các công cụ hoàn chỉnh, độc lập. Main Agent và Subagent **tuyệt đối không được đọc mã nguồn** các file `.py` này (tránh lãng phí token và phân tán sự chú ý).
   - Tuyệt đối không dùng các lệnh shell tìm kiếm thủ công (như PowerShell `Select-String`, grep) để tra cứu từ cấm.
-  - Khi cần kiểm tra nhanh từ ngữ hoặc câu văn, bắt buộc dùng lệnh CLI nhanh: `python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ cần test"`.
+  - Khi cần kiểm tra nhanh từ ngữ hoặc câu văn, bắt buộc dùng lệnh CLI nhanh: `python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ cần test"`.
+  - **Cơ chế Fallback đọc tài liệu liên quan:** Main Agent và Subagent chỉ được phép mở đọc trực tiếp các tài liệu tham chiếu trong `.agents/references/` khi **không thể thực thi qua script** (script bị lỗi, crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương.
+  - **Quy định báo cáo phát sinh đọc tài liệu:** Khi có phát sinh việc đọc tài liệu thủ công, trong báo cáo kết quả dịch ở khung Chat, AI **bắt buộc phải báo cáo thêm một mục riêng: "Lý do phải đọc tài liệu thay vì qua script"** (chỉ rõ file nào đã đọc, lý do cụ thể script không đáp ứng được hoặc thông tin bị sót) để người dùng có cơ sở cải tiến script trong tương lai.
   - Mọi cú pháp script, cờ tiện ích và hướng dẫn tra cứu tập trung duy nhất tại 👉 `.agents/references/tooling-guide.md`.
 - **Quy chuẩn tra cứu dữ liệu & Quản trị ngữ cảnh (Database & Context Management):**
   - **Cổng truy vấn ngữ cảnh độc quyền (Context Matcher Script API):** Toàn bộ việc trích xuất nhân vật, quan hệ xưng hô và thuật ngữ liên quan trực tiếp đến chương bắt buộc thực hiện duy nhất thông qua script:
     `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt`
   - **Tính đầy đủ & Sẵn sàng 100% của ngữ cảnh:** Bảng kết quả trả về từ script là nguồn dữ liệu chuẩn hóa, đầy đủ 100% cho chương hiện tại. AI sử dụng trực tiếp bảng ngữ cảnh này trong `<thought>` làm kim chỉ nam xuyên suốt quá trình dịch.
-  - **Phân định vai trò dữ liệu lưu trữ (Backend Databases):** Các file trong `.agents/references/` đóng vai trò là cơ sở dữ liệu backend cho script tra cứu ở Pha 1, và chỉ ghi nhận bổ sung thực thể mới ở Pha 5 thông qua `entity_recorder.py`.
+  - **Phân định vai trò dữ liệu lưu trữ (Backend Databases):** Các file trong `.agents/references/` đóng vai trò là cơ sở dữ liệu backend cho script tra cứu ở Pha 1, và chỉ ghi nhận bổ sung thực thể mới ở Pha 5 thông qua `entity_recorder.py`.
+  - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
   - **Cẩm nang phong cách tập trung tại `style-guide.md`:** Mọi chính sách chuyển ngữ (Diction Policy), quy tắc kính ngữ tiếng Nhật và quy chuẩn tên nhân vật đều được tập trung duy nhất tại 👉 `.agents/references/style-guide.md` (Mục 8, 9, 10). AI bắt buộc đọc `style-guide.md` để nắm vững quy tắc hành văn.
 - **Quy chuẩn phản hồi trong khung Chat (Gọn gàng & Trực quan):**
   - **Tuyệt đối không** dán lại toàn bộ nội dung chương dài hay danh sách đề xuất chi tiết vào khung Chat (No Double-Summary). Mọi nội dung đọc và chỉnh sửa đều thực hiện qua Web Studio.
@@ -69,4 +72,6 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
     3. Tóm tắt kết quả kiểm toán từ Subagent BTV (tổng số đề xuất tinh gọn sát gốc, nhận xét tổng quan).
     4. Đường link mở Studio Đọc & Biên Tập trực quan:
        > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
-       > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*
+       > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*
+
+    5. **Báo cáo lý do đọc tài liệu thủ công (NẾU CÓ PHÁT SINH):** Nêu rõ tên file đã đọc và lý do script không đáp ứng được (theo cơ chế Fallback).

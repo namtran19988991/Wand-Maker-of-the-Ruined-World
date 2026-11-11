@@ -106,6 +106,19 @@ def detect_style_nuances(jp_text: str):
             ]
         })
 
+    # 5. Phát hiện kính ngữ & hậu tố danh xưng tiếng Nhật (Mục 9.2 style-guide.md)
+    honorific_patterns = [r'魔女様', r'青の魔女さん', r'[\u4e00-\u9faf\u3040-\u30ff]+(?:様|さん|ちゃん|くん|先生|どの)']
+    has_honorifics = any(re.search(p, jp_text) for p in honorific_patterns)
+    if has_honorifics:
+        nuances.append({
+            "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+            "rules": [
+                "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+                "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+                "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+            ]
+        })
+
     return nuances
 
 def match_context(jp_text: str, workspace_root: Path):
@@ -126,20 +139,35 @@ def match_context(jp_text: str, workspace_root: Path):
             continue
         jp_names_raw = cols[0]
         # Tách các biến thể tên tiếng Nhật (qua dấu /, ngoặc đơn)
-        jp_names = [clean_name(p) for p in re.split(r'[/()]', jp_names_raw) if clean_name(p)]
-        for name in jp_names:
-            if len(name) >= 2 and name in jp_text:
-                found_chars.append({
-                    "jp_raw": cols[0],
-                    "vi_name": cols[1],
-                    "role": cols[2] if len(cols) > 2 else ""
-                })
-                for n in jp_names:
-                    found_char_names.add(n.lower())
-                vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
-                for v in vi_variants:
-                    found_char_names.add(v)
+        raw_tokens = [p.strip() for p in re.split(r'[/()]', jp_names_raw) if p.strip()]
+        search_variants = set()
+        for tok in raw_tokens:
+            search_variants.add(tok)
+            search_variants.add(tok.replace(" ", ""))
+            for part in tok.split():
+                if len(part) >= 2:
+                    search_variants.add(part)
+
+        matched = False
+        for var in search_variants:
+            if len(var) >= 2 and var in jp_text:
+                matched = True
                 break
+
+        if matched:
+            found_chars.append({
+                "jp_raw": cols[0],
+                "vi_name": cols[1],
+                "role": cols[2] if len(cols) > 2 else ""
+            })
+            for var in search_variants:
+                found_char_names.add(var.lower())
+            vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
+            for v in vi_variants:
+                found_char_names.add(v)
+                for part in v.split():
+                    if len(part) >= 2:
+                        found_char_names.add(part)
 
     # Tự động nạp MC
     if char_rows:

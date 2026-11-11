@@ -20,7 +20,7 @@
 | **`trap_scanner.py`** | `python -B .agents/skills/novel-translator/scripts/trap_scanner.py .agents/resources/[số]_jp.txt` | Quét độc lập các bẫy từ cấm thực tế có trong văn bản JP (module lõi của Mục 4 `context_matcher`). | So khớp từ gốc JP với 209 quy tắc trong `anti-ai-guide.md`. |
 | **`linter.py`** | • Kiểm định file md: `python -B .../linter.py [số].md`<br>• **Kiểm tra nhanh chuỗi câu:** `python -B .../linter.py -t "câu/từ"` (hoặc `--text`)<br>• Radar song ngữ: `python -B .../linter.py -al <file.aligned.json>` (hoặc `--aligned`)<br>• Hậu kiểm file audit: `python -B .../linter.py -a <file.audit.json>` (hoặc `--audit`)<br>• **Smart Auto-Detection:** Truyền thẳng file `.json`, script tự nhận diện `aligned` hay `audit`. | Kiểm định cơ học 209 quy tắc động từ `anti-ai-guide.md`, kiểm tra format tiêu đề, dấu câu, trần dung lượng và in QA Checklist 7 tiêu chí. | Tự động phân loại định dạng file đầu vào, nạp regex động không cần bảo trì thủ công. |
 | **`aligner.py`** | `python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json` | Chia Scene Blocks song ngữ (100% nội dung) và tự động nhúng `style_nuances` vào đầu file JSON cho Subagent. | **Cơ chế ngắt block:** Dựa trên dòng trống (`\n\n`) giữa các đoạn văn, gom 3–5 đoạn thành 1 Scene Block. (Bản dịch bắt buộc cách nhau 1 dòng trống chuẩn). |
-| **`entity_recorder.py`** | • Nhân vật: `python -B .../entity_recorder.py character "<jp>" "<vi>" "<mô tả>"`<br>• Xưng hô: `python -B .../entity_recorder.py relationship "<A>" "<B>" "<xưng>" "<gọi>" "<ghi chú>"`<br>• Thuật ngữ: `python -B .../entity_recorder.py glossary <1-11> "<jp>" "<vi>" "<mô tả>"` | Tự động ghi nhận thực thể mới vào đúng bảng trong `characters.md`, `relationships.md`, `glossary.md` ở Pha 5. | Tự động kiểm tra trùng lặp và **khóa cứng cấm dấu gạch chéo `/`** trong cột xưng hô đối thoại. |
+| **`entity_recorder.py`** | • **Tra cứu nhanh:** `python -B .../entity_recorder.py search "<từ khóa>"`<br>• Nhân vật: `python -B .../entity_recorder.py character "<jp>" "<vi>" "<mô tả>"`<br>• Xưng hô: `python -B .../entity_recorder.py relationship "<A>" "<B>" "<xưng>" "<gọi>" "<ghi chú>"`<br>• Thuật ngữ: `python -B .../entity_recorder.py glossary <1-11> "<jp>" "<vi>" "<mô tả>"` | Tra cứu hoặc tự động ghi nhận thực thể mới vào đúng bảng trong `characters.md`, `relationships.md`, `glossary.md`. | Tự động kiểm tra trùng lặp và **khóa cứng cấm dấu gạch chéo `/`** trong cột xưng hô đối thoại. |
 
 ---
 
@@ -42,7 +42,15 @@ Khi đang dịch hoặc biên tập ở Pha 2 & Pha 3 mà phân vân một từ 
 ```bash
 python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
 ```
-*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*
+*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*  
+💡 **Lưu ý trên Windows PowerShell:** Khi kiểm tra câu có chứa ký tự đặc biệt (`$`) hoặc dấu ngoặc kép lồng nhau, luôn bọc câu trong cặp dấu nháy đơn `'...'` hoặc nháy kép `"..."` để tránh bị hiểu nhầm thành biến shell: `python -B .../linter.py -t 'câu văn cần test'`.
+
+### ⚡ Tra Cứu Nhanh Thực Thể Database (Fast Entity Search)
+Khi cần tra cứu nhanh nhân vật, quan hệ xưng hô hoặc thuật ngữ trong toàn bộ 3 database (`characters.md`, `relationships.md`, `glossary.md`) mà không muốn mở đọc file:
+```bash
+python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "từ khóa JP hoặc VI"
+```
+*Script sẽ quét cơ học cả 3 file và trả về bảng kết quả chi tiết trong 0.05 giây.*
 
 ### ⚡ Trích Xuất Đích Danh Mục Bài Mẫu Nhỏ Gọn
 Khi chỉ cần xem 1 hoặc 2 bài mẫu cụ thể thay vì nạp cả nhóm bối cảnh:
@@ -57,4 +65,15 @@ python -B .agents/skills/novel-translator/scripts/linter.py .agents/resources/47
 python -B .agents/skills/novel-translator/scripts/linter.py .agents/resources/47.audit.json
 ```
 *Linter tự động nhận diện từ khóa trong tên file và chạy đúng chế độ kiểm định.*
+
+### ⚡ Tra Cứu Tiền Lệ Từ Các Chương Trước (Cross-Chapter Search)
+Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước mà **tuyệt đối không đọc toàn bộ file chương**:
+```powershell
+Select-String -Path "[0-9]*.md" -Pattern "cụm từ cần tra" -Context 1,1
+```
+*Lệnh chỉ trích xuất các dòng khớp kèm 1 dòng ngữ cảnh trước sau, tránh hoàn toàn nguy cơ tràn context.*
+
+### ⚡ Cơ Chế Fallback Đọc Tài Liệu & Nghĩa Vụ Báo Cáo
+- AI chỉ được phép mở đọc trực tiếp các tài liệu tham chiếu trong `.agents/references/` khi script bị lỗi/crash hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương.
+- Khi có phát sinh đọc tài liệu thủ công, AI **bắt buộc phải báo cáo lý do ở mục 5 của phản hồi Chat** để người dùng nắm được dữ liệu cải tiến script trong tương lai.
 

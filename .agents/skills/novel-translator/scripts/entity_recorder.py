@@ -202,6 +202,100 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     return True
 
 
+def search_entities(workspace: Path, query: str) -> bool:
+    """
+    Tra cứu nhanh một từ khóa (tiếng Nhật hoặc tiếng Việt) trên cả 3 cơ sở dữ liệu:
+    characters.md, relationships.md và glossary.md mà không cần AI mở đọc file thủ công.
+    """
+    query_str = query.strip()
+    if not query_str:
+        print("❌ [ERROR] Vui lòng nhập từ khóa cần tra cứu.")
+        return False
+
+    q_lower = query_str.lower()
+    ref_dir = workspace / ".agents" / "references"
+    total_found = 0
+
+    print("=" * 80)
+    print(f"🔍 KẾT QUẢ TRA CỨU CƠ SỞ DỮ LIỆU THỰC THỂ: '{query_str}'")
+    print("=" * 80)
+
+    # 1. Tìm trong characters.md
+    chars_file = ref_dir / "characters.md"
+    if chars_file.exists():
+        char_matches = []
+        for line in chars_file.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("|") and not line.strip().startswith("|---") and not "Tên gốc" in line:
+                cols = [c.strip() for c in line.split("|")[1:-1]]
+                if any(q_lower in c.lower() for c in cols):
+                    jp = cols[0] if len(cols) > 0 else ""
+                    vi = cols[1] if len(cols) > 1 else ""
+                    role = cols[2] if len(cols) > 2 else ""
+                    char_matches.append(f"  • {jp:<20} ➔ {vi:<30} | {role}")
+
+        if char_matches:
+            print(f"\n👤 [NHÂN VẬT - characters.md] ({len(char_matches)} kết quả):")
+            for m in char_matches:
+                print(m)
+            total_found += len(char_matches)
+
+    # 2. Tìm trong relationships.md
+    rels_file = ref_dir / "relationships.md"
+    if rels_file.exists():
+        rel_matches = []
+        for line in rels_file.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("|") and not line.strip().startswith("|---") and not "Người nói" in line:
+                cols = [c.strip() for c in line.split("|")[1:-1]]
+                if any(q_lower in c.lower() for c in cols):
+                    spk_a = cols[0] if len(cols) > 0 else ""
+                    spk_b = cols[1] if len(cols) > 1 else ""
+                    p_a = cols[2] if len(cols) > 2 else ""
+                    p_b = cols[3] if len(cols) > 3 else ""
+                    note = cols[4] if len(cols) > 4 else ""
+                    rel_matches.append(f"  • {spk_a} ➔ {spk_b}: xưng {p_a}, gọi {p_b} | {note}")
+
+        if rel_matches:
+            print(f"\n🤝 [XƯNG HÔ - relationships.md] ({len(rel_matches)} kết quả):")
+            for m in rel_matches:
+                print(m)
+            total_found += len(rel_matches)
+
+    # 3. Tìm trong glossary.md
+    gloss_file = ref_dir / "glossary.md"
+    if gloss_file.exists():
+        gloss_matches = []
+        cur_cat = "Chung"
+        for line in gloss_file.read_text(encoding="utf-8").splitlines():
+            l_strip = line.strip()
+            if l_strip.startswith("## "):
+                cur_cat = l_strip.replace("## ", "").strip()
+                continue
+            if l_strip.startswith("|") and not l_strip.startswith("|---") and not "Tên gốc" in line:
+                cols = [c.strip() for c in line.split("|")[1:-1]]
+                if any(q_lower in c.lower() for c in cols):
+                    jp = cols[0] if len(cols) > 0 else ""
+                    vi = cols[1] if len(cols) > 1 else ""
+                    desc = cols[3] if len(cols) > 3 else (cols[2] if len(cols) > 2 else "")
+                    gloss_matches.append(f"  • [{cur_cat}] {jp} ➔ {vi} | {desc}")
+
+        if gloss_matches:
+            print(f"\n📖 [THUẬT NGỮ - glossary.md] ({len(gloss_matches)} kết quả):")
+            for m in gloss_matches:
+                print(m)
+            total_found += len(gloss_matches)
+
+    print("\n" + "=" * 80)
+    if total_found == 0:
+        print(f"❌ Không tìm thấy thực thể nào khớp với từ khóa '{query_str}'.")
+        print("💡 Gợi ý: Kiểm tra lại chính tả hoặc thêm thực thể mới qua: python entity_recorder.py <character|relationship|glossary>")
+        print("=" * 80)
+        return False
+    else:
+        print(f"✅ Đã tìm thấy tổng cộng {total_found} thực thể phù hợp.")
+        print("=" * 80)
+        return True
+
+
 def main():
     parser = argparse.ArgumentParser(description="Entity Recorder - Novel Translator Auto-Record Helper")
     subparsers = parser.add_subparsers(dest="command", help="Loại thực thể cần thêm")
@@ -228,6 +322,10 @@ def main():
     gloss_parser.add_argument("--type", default="", help="Phân loại / Cấp bậc")
     gloss_parser.add_argument("--desc", default="", help="Ý nghĩa, bối cảnh & quy chuẩn dịch")
 
+    # 4. Search parser
+    search_parser = subparsers.add_parser("search", help="Tra cứu nhanh thực thể trong database (characters, relationships, glossary)")
+    search_parser.add_argument("query", help="Từ khóa tiếng Nhật hoặc tiếng Việt cần tra cứu")
+
     args = parser.parse_args()
     if not args.command:
         parser.print_help()
@@ -241,6 +339,8 @@ def main():
         success = add_relationship(workspace, args.a, args.b, args.self_a, args.call_b, args.note)
     elif args.command == "glossary":
         success = add_glossary(workspace, args.cat, args.jp, args.vi, args.type, args.desc)
+    elif args.command == "search":
+        success = search_entities(workspace, args.query)
     else:
         success = False
 

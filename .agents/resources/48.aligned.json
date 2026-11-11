@@ -15,6 +15,14 @@
         "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
         "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
       ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
     }
   ],
   "scenes": [
@@ -23,168 +31,168 @@
       "vi_start_line": 3,
       "vi_end_line": 11,
       "jp_text": "48　好きな財宝発表ドラゴン 「ほら魔女様。食べて、食べて」\n\n「ううっ、もったいないの……」\n\n竜の魔女は決壊したダムの横腹に掘った巨大な洞窟の中で、泣く泣くグレムリンを食べていた。せっかく集めたキラキラの財宝を食べるのを渋る竜の魔女を、副官の小太り男財前ざいぜん金太郎きんたろうが急かす。\n\nそれは竜の魔女の戦闘準備だった。\n\nドラゴンは体内に炎を持っていて、強力な炎の吐息ブレスを吐く事ができる。だが体内の炎にはもう一つ重要な役割があった。",
-      "vi_text": "\"Nào Phù Thủy-sama. Ngài ăn đi, ăn đi mà.\"\n\n\"Ư ư, tiếc của lắm đó...\"\n\nTrong hang động khổng lồ được đào bên sườn con đập bị vỡ, Long Phù Thủy vừa khóc ròng vừa nuốt từng con Gremlin. Gã phó quan hơi đẫy đà Zaizen Kintarou liên tục thúc giục vị Phù Thủy đang tiếc rẻ, chẳng nỡ ăn số báu vật lấp lánh mà mình cất công gom góp bấy lâu.\n\nĐó là quá trình chuẩn bị chiến đấu của Long Phù Thủy.\n\nLoài rồng sở hữu ngọn lửa bên trong cơ thể và có thể phun ra những hơi thở rực lửa đầy uy lực. Song, ngọn lửa nội tại đó còn gánh vác một vai trò quan trọng khác."
+      "vi_text": "\"Nào Phù Thủy-sama. Ăn đi, ăn đi chứ.\"\n\n\"Ư ư, tiếc lắm đó...\"\n\nBên trong hang động khổng lồ được đào bên sườn một con đập vỡ, Long Phù Thủy đang ngậm ngùi ăn từng khối Gremlin. Trước cảnh Long Phù Thủy ngập ngừng không nỡ nuốt mớ báu vật lấp lánh cất công gom góp bấy lâu, cấp phó của cô là Zaizen Kintarou, một gã đàn ông hơi đẫm người, không ngừng thúc giục.\n\nĐó là quá trình chuẩn bị chiến đấu của Long Phù Thủy.\n\nLoài rồng chứa sẵn ngọn lửa trong cơ thể và có thể phun ra những luồng hơi thở lửa dữ dội. Nhưng ngọn lửa bên trong cơ thể chúng còn có một vai trò quan trọng khác."
     },
     {
       "block_id": 2,
       "vi_start_line": 13,
       "vi_end_line": 21,
       "jp_text": "グレムリンの消化である。\n\nドラゴンはグレムリンを食べ、体内の炎でドロドロに溶かし、溶けたグレムリンを全身に巡らせ自己強化を行う事ができる。ブレスは強力になり、飛行速度は上がり、膂力も上昇。俊敏性、動体視力、魔法抵抗力に至るまで凡そ全ての身体能力が底上げされる。ドラゴンが魔物の中でも最強種の一角に数え上げられる所以だ。\n\n「ここに来る荒瀧組は魔石を持っているというじゃありませんか。出し惜しみをして負けたら元も子もないですよ」\n\n「そうなの。でもお宝減っちゃうの」\n\n強欲ドラゴンは巣に敷き詰めた山脈のような金銀財宝を見ながら、ほんの一山のグレムリンを食べるのを渋る。食が進んでいない。",
-      "vi_text": "Đó là tiêu hóa Gremlin.\n\nKhi rồng ăn Gremlin, ngọn lửa trong cơ thể sẽ nung chảy chúng thành chất lỏng sền sệt, rồi luân chuyển dòng Gremlin nóng chảy đó khắp toàn thân để tự cường hóa bản thân. Hơi thở lửa sẽ mạnh mẽ hơn, tốc độ bay tăng lên, lực cánh tay cũng mạnh hơn. Từ độ nhanh nhẹn, thị lực động cho đến cả kháng ma pháp, gần như mọi năng lực thể chất đều được nâng cấp toàn diện. Đó là lý do loài rồng luôn được xếp vào hàng ngũ những kẻ mạnh nhất trong các loài ma vật.\n\n\"Chẳng phải người ta đồn Băng Arataki kéo đến đây có nắm giữ ma thạch sao? Ngài mà cứ tiếc của rồi để thua thì mất cả chì lẫn chài đấy ạ.\"\n\n\"Biết là thế rồi. Nhưng báu vật sẽ vơi đi mất đấy.\"\n\nCon rồng tham lam vừa nhìn núi vàng bạc châu báu trải kín cả tổ, vừa tiếc nuối khi phải ăn một đụn Gremlin nhỏ xíu. Miếng ăn chẳng hề trôi chảy chút nào."
+      "vi_text": "Đó là tiêu hóa Gremlin.\n\nRồng có thể ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy chúng thành dạng sền sệt, rồi luân chuyển lượng Gremlin đã tan chảy đó đi khắp toàn thân để tự cường hóa bản thân. Đòn hơi thở trở nên uy lực hơn, tốc độ bay tăng lên, sức mạnh cơ bắp cũng gia tăng. Từ độ nhanh nhẹn, thị lực bắt chuyển động cho đến khả năng kháng ma pháp, gần như mọi năng lực thể chất đều được nâng tầm. Đó là lý do vì sao loài rồng được xếp vào hàng ngũ những chủng loài mạnh nhất trong số các ma vật.\n\n\"Chẳng phải người của Băng Arataki kéo đến đây có sở hữu ma thạch sao? Nếu cứ tiếc của rồi thua trận thì mất cả chì lẫn chài đấy ạ.\"\n\n\"Biết là thế rồi. Nhưng báu vật của ta sẽ vơi đi mất đó.\"\n\nCon rồng tham lam vừa nhìn núi vàng bạc châu báu trải kín tổ, vừa ngần ngại không nỡ nuốt một đống Gremlin nhỏ nhoi. Chẳng buồn ăn uống gì."
     },
     {
       "block_id": 3,
       "vi_start_line": 23,
       "vi_end_line": 31,
       "jp_text": "財前はどうにかこうにか竜の魔女を宥めすかす。\n\n「魔女様、これは先行投資ですよ。グレムリンを食べて、敵を捻り潰して、魔石を手に入れるんです。魔石、お好きでしょう？」\n\n「好き好き。大好きなの！　ううっ、これは先行投資。先行投資なの……！」\n\n竜の魔女は自分に言い聞かせながらなんとか必要量のグレムリンを食らった。グレムリンが巨体の体内を巡りはじめ、赤い鱗が仄かな魔法の光を帯び、威圧感が増す。\n\n財前が通信配達用に持ち歩いているフクロスズメは、ドラゴンの存在感に耐えきれず胸ポケットの中で気絶した。忠誠心厚いフクロスズメは戦闘態勢に入ったドラゴンからの逃走本能に耐えたが、圧力には耐えきれなかったのだ。涙ぐましい。",
-      "vi_text": "Zaizen đành phải lựa lời dỗ dành Long Phù Thủy bằng mọi giá.\n\n\"Phù Thủy-sama, đây là đầu tư đi trước mà. Ngài cứ ăn Gremlin, nghiền nát kẻ thù rồi đoạt lấy ma thạch. Ngài thích ma thạch lắm đúng không?\"\n\n\"Thích chứ, thích chứ. Thích nhất trần đời luôn đấy! Ư ư, đây là đầu tư đi trước. Là đầu tư đi trước đó...!\"\n\nLong Phù Thủy vừa tự nhủ vừa cố nuốt trôi lượng Gremlin cần thiết. Gremlin bắt đầu luân chuyển khắp cơ thể khổng lồ, những lớp vảy đỏ ánh lên làn quang mang ma pháp nhạt nhòa, khiến áp lực tỏa ra càng thêm nồng đậm.\n\nCon chim sẻ túi mà Zaizen mang theo bên mình để đưa tin liên lạc không chịu nổi áp lực từ con rồng nên đã ngất lịm trong túi áo ngực. Chú chim sẻ túi trung thành tuy kìm nén được bản năng tháo chạy trước một con rồng đã vào thế chiến đấu, nhưng lại chẳng thể chống đỡ nổi uy áp nghẹt thở. Thật đáng thương làm sao."
+      "vi_text": "Zaizen đành phải hết lời dỗ dành Long Phù Thủy.\n\n\"Phù Thủy-sama, đây là đầu tư đón đầu đấy ạ. Ăn Gremlin, nghiền nát kẻ địch rồi đoạt lấy ma thạch. Ngài thích ma thạch lắm đúng không?\"\n\n\"Thích chứ, thích lắm chứ! Ư ư, đây là đầu tư đón đầu. Là đầu tư đón đầu đấy...!\"\n\nLong Phù Thủy vừa tự nhủ với bản thân vừa ráng nuốt cho đủ lượng Gremlin cần thiết. Gremlin bắt đầu luân chuyển khắp cơ thể khổng lồ, những lớp vảy đỏ tỏa ra ánh sáng ma pháp mờ ảo, cảm giác áp bức tỏa ra càng thêm nặng nề.\n\nChú chim sẻ túi mà Zaizen mang theo bên người để đưa thư liên lạc không chịu nổi áp lực từ con rồng nên đã ngất lịm ngay trong túi áo ngực. Dù chú chim sẻ túi đầy lòng trung thành đã cố kìm nén bản năng tháo chạy trước con rồng đang vào trạng thái chiến đấu, nhưng áp lực tỏa ra vẫn là quá sức chịu đựng. Thật đáng thương làm sao."
     },
     {
       "block_id": 4,
       "vi_start_line": 33,
       "vi_end_line": 41,
       "jp_text": "準備を終えた竜の魔女はノシノシ歩いて巣の外に出る。外で待機していた警備隊を引きつれ埼玉県境に向かうと、屋根が全損した球場ベルーナドームから一人の魔女がやってきた。\n\n黒い着物を着崩し、腰から下が馬になっている４０代ほどの女だ。右手には抜き身の刀を持っている。\n\n「あれ？　知った顔なの。えーと、木和田きわだ？」\n\n「ああ、久しぶりだね、竜の魔女。その様子じゃ未来視の警告が飛んでるみたいだねぇ」\n\nぞろぞろ警備隊を引きつれた竜の魔女に、半人半馬の魔女木和田きわだは妖艶に微笑む。",
-      "vi_text": "Long Phù Thủy sau khi chuẩn bị xong xuôi liền sải những bước nặng nề ra khỏi tổ. Dẫn theo đội cảnh vệ đang chờ sẵn bên ngoài tiến về phía ranh giới tỉnh Saitama, một phù thủy bỗng xuất hiện từ phía Belluna Dome, sân vận động có phần mái đã sụp đổ hoàn toàn.\n\nĐó là một phụ nữ tầm bốn mươi tuổi, mặc bộ kimono đen trễ nải, từ thắt lưng trở xuống là thân ngựa. Bàn tay phải của ả đang lăm lăm một thanh đao tuốt trần.\n\n\"Ủa? Mặt quen quen nè. Ờm, Kiwada?\"\n\n\"À, lâu rồi không gặp nhỉ, Long Phù Thủy. Nhìn bộ dạng này chắc là có lời cảnh báo từ Tiên Tri bay tới rồi hả?\"\n\nThấy Long Phù Thủy kéo theo cả đội cảnh vệ rầm rộ, nữ phù thủy nửa người nửa ngựa Kiwada khẽ mỉm cười đầy ma mị."
+      "vi_text": "Chuẩn bị xong xuôi, Long Phù Thủy lững thững bước ra khỏi tổ. Dẫn theo đội cảnh vệ đang túc trực bên ngoài hướng về phía ranh giới tỉnh Saitama, một nữ phù thủy từ sân vận động Belluna Dome đã sập hoàn toàn phần mái che đang tiến lại gần.\n\nĐó là một phụ nữ tầm bốn mươi tuổi, mặc bộ kimono đen phanh ngực, nửa thân dưới là mình ngựa. Tay phải ả lăm lăm một thanh đao tuốt trần.\n\n\"Ủa? Người quen nè. Để xem nào... Kiwada à?\"\n\n\"À, lâu rồi không gặp nhỉ, Long Phù Thủy. Xem bộ dạng kia thì có vẻ lời cảnh báo của Tiên Tri đã tới nơi rồi đấy.\"\n\nTrước Long Phù Thủy dẫn theo cả đám cảnh vệ kéo đến, nữ phù thủy nửa người nửa ngựa Kiwada nở nụ cười đầy ma mị."
     },
     {
       "block_id": 5,
       "vi_start_line": 43,
       "vi_end_line": 51,
       "jp_text": "竜の魔女は木和田本人よりも左手に握られた魔石に目が釘付けだった。\n\n「侵略計画は聞いてるの。魔石と首と腰のアクセ全部置いてさっさと失せるの。あと刀も。そうすれば見逃してやるの」\n\n「言うねぇ。アンタは厄介な魔女だ。でも魔石持った私に勝てるとでも？　悪いこた言わない、降参しな。厚遇するように組長に口添えしてやるから。そっちの取り巻きもね。暴力が支配する世界、好きだろ？」\n\n「好きなの。でもその世界だと青の魔女が女王なの。肩身狭いの。今ぐらいの感じの世界が一番居心地いいの」\n\n「そうかい、そうかい……」",
-      "vi_text": "Nhưng Long Phù Thủy lại dán chặt mắt vào viên ma thạch nắm trong tay trái Kiwada hơn là bản thân ả.\n\n\"Ta nghe về kế hoạch xâm lược rồi đấy. Để lại ma thạch cùng toàn bộ phụ kiện ở cổ với eo rồi cút xéo ngay. Cả thanh đao nữa. Như thế thì ta tha cho đấy.\"\n\n\"Mạnh miệng gớm nhỉ. Ngươi quả là một phù thủy rắc rối. Nhưng ngươi nghĩ mình thắng nổi người cầm ma thạch như ta sao? Ta khuyên thật lòng, đầu hàng đi. Ta sẽ nói giúp với tổ trưởng để đối đãi tử tế với ngươi, cả đám tay sai đằng kia nữa. Thế giới nơi bạo lực thống trị, ngươi cũng thích mà, đúng không?\"\n\n\"Thích chứ. Nhưng ở cái thế giới đó thì Lam Phù Thủy là nữ vương mất rồi. Sống khúm núm mệt mỏi lắm. Thế giới cứ tầm tầm như hiện tại mới là dễ chịu nhất đấy.\"\n\n\"Thế à, thế à...\""
+      "vi_text": "Thế nhưng ánh mắt của Long Phù Thủy lại dán chặt vào viên ma thạch nắm trong tay trái Kiwada hơn là bản thân ả.\n\n\"Ta có nghe về kế hoạch xâm lược rồi đấy. Để lại ma thạch cùng toàn bộ phụ kiện trên cổ với hông rồi biến đi cho khuất mắt. Cả thanh đao nữa. Làm thế thì ta tha cho đấy.\"\n\n\"Mạnh miệng gớm nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi đang cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi. Tôi sẽ nói đỡ với trùm băng để đối đãi tử tế với cô. Cả đám bậu xậu bên đó nữa. Cô thích một thế giới bị bạo lực chi phối mà, đúng không?\"\n\n\"Thích chứ. Nhưng ở một thế giới như thế thì Lam Phù Thủy sẽ là nữ hoàng mất. Ta sẽ lép vế lắm. Một thế giới cứ như bây giờ là dễ thở nhất với ta đó.\"\n\n\"Vậy à, vậy à...\""
     },
     {
       "block_id": 6,
       "vi_start_line": 53,
       "vi_end_line": 61,
       "jp_text": "木和田きわだの笑みの質が変わる。\n\n獲物を前に舌なめずりするような猛獣の笑みだ。\n\n比喩ではなく、空気が震えた。\n\n木和田きわだから魔石を通して増幅された魔力が迸り、ビリビリと肌を刺す。地面の木の葉や砂利が震え、不自然なつむじ風が逆巻いた。\n\n竜の魔女は平然としている。巨体をかがめ前傾姿勢をとり、魔力と殺意を漲らせる。",
-      "vi_text": "Nụ cười của Kiwada đổi khác.\n\nĐó là nụ cười của một con mãnh thú đang liếm mép trước con mồi.\n\nKhông phải phép ẩn dụ, không khí xung quanh thực sự rung chuyển.\n\nMa lực được khuếch đại qua viên ma thạch từ người Kiwada bùng phát, châm chích buốt rát lên da thịt. Lá cây cùng sỏi đá trên mặt đất rung bần bật, một cơn lốc xoáy bất thường cuộn ngược lên.\n\nLong Phù Thủy vẫn thản nhiên. Cô ta hạ thấp tấm thân đồ sộ xuống thế thủ lao người về phía trước, khiến ma lực và sát ý sục sôi tỏa khắp xung quanh."
+      "vi_text": "Nụ cười của Kiwada bỗng đổi sắc.\n\nĐó là nụ cười của một con mãnh thú thèm thuồng liếm mép trước con mồi.\n\nChẳng phải là ẩn dụ, bầu không khí thực sự rung chuyển.\n\nMa lực được khuếch đại qua viên ma thạch từ người Kiwada bùng phát, châm chích buốt rát lên da thịt. Lá cây cùng sỏi đá dưới mặt đất rung lên, một cơn lốc xoáy dị thường nổi lên cuộn ngược.\n\nLong Phù Thủy vẫn bình thản. Cô hạ thấp thân hình đồ sộ, rướn người về phía trước, để ma lực và sát khí tràn trề khắp cơ thể."
     },
     {
       "block_id": 7,
       "vi_start_line": 63,
       "vi_end_line": 71,
       "jp_text": "息のつまる一触即発の張りつめた空気の中、警備隊と財前は後ずさりしてヒソヒソ声を交わす。\n\n「あー、すみません。ちょっといいですか」\n\n短い囁き合いの後、見るからに腰が引けた様子の警備隊を代表し、財前は挙手していけしゃあしゃあと言った。\n\n「気が変わりました。我々は勝った方につきます。魔物から市民を守ってくれる強者であれば、トップは誰でも良いんですよね」\n\n「はー！？　ざいぜんんんんん！　裏切りやがったの！？　てめー覚えとくの！」",
-      "vi_text": "Giữa bầu không khí căng như dây đàn sắp nổ tung đến nghẹt thở, đội cảnh vệ cùng Zaizen rụt rè lùi lại phía sau, thì thào to nhỏ với nhau.\n\n\"À, xin lỗi. Cho tôi ngắt lời một chút được không?\"\n\nSau vài lời thì thầm ngắn ngủi, đại diện cho đội cảnh vệ với vẻ mặt rõ ràng là đang chùn bước, Zaizen giơ tay lên rồi trơ trẽn cất lời.\n\n\"Chúng tôi đổi ý rồi. Phe chúng tôi sẽ theo bên nào thắng. Miễn là kẻ mạnh bảo vệ được người dân khỏi ma vật thì người đứng đầu là ai cũng được, đúng không ạ?\"\n\n\"Hả!? Zaizennnnn! Ngươi dám phản bội ta hả!? Quân khốn khiếp, nhớ mặt ta đấy!\""
+      "vi_text": "Giữa bầu không khí căng thẳng nghẹt thở như thể chỉ chực chờ bùng nổ, đám cảnh vệ cùng Zaizen lại lùi dần về phía sau rồi thì thầm to nhỏ với nhau.\n\n\"À, xin lỗi. Cho tôi ngắt lời một chút được không?\"\n\nSau vài lời thì thầm ngắn ngủi, đại diện cho đám cảnh vệ với dáng vẻ rõ ràng là đang chùn bước, Zaizen giơ tay lên rồi trơ trẽn cất lời.\n\n\"Chúng tôi đổi ý rồi. Chúng tôi sẽ theo phe thắng cuộc. Miễn là kẻ mạnh có thể bảo vệ người dân khỏi ma vật thì người đứng đầu là ai cũng được mà, đúng không?\"\n\n\"Hả?! Zaizeeennnn! Ngươi dám phản bội ta đấy à?! Mày cứ nhớ mặt đấy nhé!\""
     },
     {
       "block_id": 8,
       "vi_start_line": 73,
       "vi_end_line": 81,
       "jp_text": "「アハハ、嫌いじゃないよ！　そんなら風見鶏は引っ込んでな！」\n\n武器を放り出しスタコラサッサと逃げていく警備隊に笑った木和田きわだは、刀を低く後ろに構え爆発的な突進を行い戦いの火蓋を切った。\n\n「風のケテネレ斬り方はゥラッスー岩鋼に××××習ったジェジュ」\n\n「その×××石像はププポ世界のプトラエ終わりまでトッ・カリフス墓を××守るだろうヂジミグ」\n\n木和田の刃が届く前に、竜の魔女は口から大きなグレムリンを吐き捨てさざれ石の呪文を唱えながら大空に飛び立つ。",
-      "vi_text": "\"A ha ha, ta không ghét trò này đâu! Đã thế thì mấy kẻ gió chiều nào theo chiều nấy cứ lùi lại phía sau đi!\"\n\nCười lớn trước cảnh đội cảnh vệ vứt bỏ vũ khí cắm đầu tháo chạy thục mạng, Kiwada hạ thấp thanh đao ra sau lưng rồi tung ra cú lao mình bùng nổ, chính thức khai màn cuộc chiến.\n\n\"Cách chém (Ketenere) của gió (Urassuu), đã học (Jeju) từ đá thép (××××).\"\n\n\"Bức tượng đá (××× Pupupo) đó sẽ bảo vệ (Jijimigu) phần mộ (×× To-Karifusu) cho đến ngày tàn (Putorae) của thế giới.\"\n\nTrước khi lưỡi đao của Kiwada kịp chạm tới, Long Phù Thủy nhổ ra một con Gremlin cỡ lớn từ trong miệng, vừa niệm câu chú đá sỏi vừa tung cánh vút lên bầu trời bao la."
+      "vi_text": "\"A ha ha, tôi không ghét kiểu đó đâu! Đã thế thì mấy kẻ gió chiều nào theo chiều nấy biến ra sau đi!\"\n\nCười nhạo đám cảnh vệ vứt bỏ vũ khí cắm đầu tháo chạy, Kiwada hạ thấp đao ra sau lưng rồi lao vọt tới với tốc độ bùng nổ, mở màn trận chiến.\n\n\"Cách chém (Urassuu) của gió (Ketenere), học được (Jeju) từ đá thép (××××).\"\n\n\"Tượng đá đó (Pupupo ×××) sẽ canh giữ (Jijimigu) ngôi mộ (××) cho đến ngày tàn (To・Karifusu) của thế giới (Putorae).\"\n\nTrước khi lưỡi đao của Kiwada chạm tới, Long Phù Thủy nhổ ra một khối Gremlin lớn từ trong miệng, vừa niệm câu chú đá cuội vừa vỗ cánh bay vút lên bầu trời bao la."
     },
     {
       "block_id": 9,
       "vi_start_line": 83,
       "vi_end_line": 91,
       "jp_text": "木和田は一瞬にしてグレムリンを中心に形成された岩の両翼を持つ岩人形ガーゴイルを一刀のもとに切り捨てようとしたが、驚くほど強靭な岩に阻まれ胴を半分断つに留まった。\n\n素早く刃を引いて数度斬り付けるも、交差した両腕に受け止められ、逆に蹴りを入れられる。\n\n木和田は蹴りを前脚で受け止め、数メートル吹き飛び四足で重々しく着地し悪態をついた。\n\n「堅いって！　この魔力バカ！　どんだけ魔力注いだんだい！？」\n\n「そのまま地上で遊んでるの！　上から焼いてあげるの！」",
-      "vi_text": "Kiwada vung đao định chém đứt đôi con gargoyle đá có đôi cánh bằng nham thạch vừa thành hình trong chớp mắt lấy Gremlin làm tâm điểm, nhưng khối đá cứng cáp đến kinh ngạc đã cản đường đao, chỉ khiến ả chém đứt được nửa thân mình nó.\n\nẢ mau lẹ thu đao lại rồi chém thêm vài nhát, nhưng đều bị đôi cánh tay bắt chéo đỡ lấy, rồi còn bị nó đá trả lại một cú.\n\nKiwada dùng hai chân trước đỡ đòn đá, bị hất văng đi vài mét rồi dậm cả bốn chân tiếp đất nặng nề, miệng không ngớt chửi thề.\n\n\"Cứng thế không biết! Đồ ngốc ma lực này! Rốt cuộc ngươi dồn bao nhiêu ma lực vào đấy hả!?\"\n\n\"Cứ ở yên dưới đất mà chơi đi nhé! Ta sẽ thiêu ngươi từ trên cao xuống đấy!\""
+      "vi_text": "Kiwada định chém đứt đôi con gargoyle mang đôi cánh đá vừa được hình thành trong chớp mắt quanh khối Gremlin chỉ bằng một nhát đao, nhưng lớp đá cứng cáp đến kinh ngạc đã cản lại, khiến lưỡi đao chỉ cắt được một nửa thân mình của nó.\n\nẢ nhanh chóng rút đao rồi chém liên tiếp thêm vài nhát, nhưng đều bị đôi tay đan chéo của con quái đỡ lấy, rồi ả còn bị nó tung một cú đá phản công.\n\nKiwada dùng hai chân trước đỡ lấy cú đá, văng đi vài mét rồi nặng nề tiếp đất bằng cả bốn chân và buông lời chửi thề.\n\n\"Cứng thế không biết! Đồ thừa ma lực này! Cô đã rót bao nhiêu ma lực vào đấy hả?!\"\n\n\"Cứ ở yên dưới đất mà chơi đi! Ta sẽ nướng chín ngươi từ trên này đấy!\""
     },
     {
       "block_id": 10,
       "vi_start_line": 93,
       "vi_end_line": 101,
       "jp_text": "上空を旋回する竜の魔女は高笑いし、強烈な紅蓮の炎ブレスを地上に吹きつける。\n\n木和田の前からは強力なゴーレムの突進。後ろからは灼熱の大津波。\n\n挟み撃ちにされた木和田は、舌打ちして追加の呪文を唱えた。\n\n「虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ」\n\n「げ」",
-      "vi_text": "Long Phù Thủy lượn vòng trên không trung cười ha hả, phun thẳng luồng hơi thở lửa hồng liên dữ dội xuống mặt đất.\n\nPhía trước mặt Kiwada là cú húc như vũ bão của con golem hùng mạnh. Phía sau lưng là cơn đại hồng thủy rực lửa thiêu đốt.\n\nRơi vào thế gọng kìm, Kiwada tặc lưỡi rồi niệm tiếp một câu chú khác.\n\n\"Cách phi (Gyodo) trên cầu vồng (Utashia), đã học (Jeju) từ cơn gió (Ketenere).\"\n\n\"Ặc.\""
+      "vi_text": "Lượn vòng trên bầu trời, Long Phù Thủy cười lớn rồi phun luồng hơi thở lửa đỏ rực dữ dội xuống mặt đất.\n\nTrước mặt Kiwada là cú húc như trời giáng của con golem. Phía sau lại là cơn sóng thần rực lửa nóng bỏng.\n\nBị kẹp giữa hai gọng kìm, Kiwada tặc lưỡi rồi niệm thêm một câu chú.\n\n\"Cách phi nước đại (Utashia) của cầu vồng (Gyodo), học được (Jeju) từ gió (Ketenere).\"\n\n\"Ặc.\""
     },
     {
       "block_id": 11,
       "vi_start_line": 103,
       "vi_end_line": 111,
       "jp_text": "木和田の脚が一瞬光り、空気を捉え空へ駆け上がる。\n\n木和田はガーゴイルが地上から飛んで追ってくるのを警戒して下を見たが、紅蓮の津波の中で岩人形は両腕をぶんぶん空へ向け振り回すばかりだった。\n\n「なんだい、あの岩の翼は飾りか！」\n\n「お前飛べるなんて聞いてないの！」\n\n「そりゃ言ってないからねぇ！」",
-      "vi_text": "Bốn chân Kiwada lóe sáng trong tích tắc, đạp vào không khí rồi phóng vụt lên trời cao.\n\nKiwada cảnh giác nhìn xuống bên dưới vì sợ con gargoyle từ mặt đất sẽ bay đuổi theo, nhưng giữa cơn sóng thần lửa đỏ, người đá chỉ biết huơ huơ hai cánh tay lên trời trong vô vọng.\n\n\"Cái gì thế kia, đôi cánh đá đó chỉ để làm cảnh thôi à!\"\n\n\"Ta đâu có nghe ai bảo ngươi biết bay đâu chứ!\"\n\n\"Thì ta đã nói với ngươi bao giờ đâu!\""
+      "vi_text": "Chân của Kiwada lóe sáng trong khoảnh khắc, đạp vào không khí rồi phi vọt lên trời cao.\n\nKiwada đề phòng con gargoyle từ mặt đất bay lên đuổi theo nên liếc nhìn xuống, nhưng giữa làn sóng lửa đỏ rực, người đá chỉ biết huơ huơ hai cánh tay lên trời trong vô vọng.\n\n\"Cái gì thế, đôi cánh đá đó chỉ để làm cảnh à?!\"\n\n\"Ngươi biết bay sao không ai nói cho ta biết hả!\"\n\n\"Thì tôi đã nói đâu nào!\""
     },
     {
       "block_id": 12,
       "vi_start_line": 113,
       "vi_end_line": 121,
       "jp_text": "慌てる竜の魔女を、半人半馬の魔女が空を駆け追い回す。\n\n竜の魔女は翼をはためかせ雲を突き抜け急加速したが、木和田は追いすがる。\n\nしかし、魔石で強化された空歩魔法をもってしてもなお竜の魔女の方が速かった。少しずつ引き離されていく。\n\n空中戦では竜の魔女に一日の長があった。木和田は追いつけない上に、曲芸飛行のような軌道で飛び器用に背後に吐いてくるブレスを避けるために負担を強いられた。\n\n雲を強く踏みしめ突進して距離を詰めようとするも、差は縮まらない。",
-      "vi_text": "Ả phù thủy nửa người nửa ngựa tung vó trên không trung, rượt đuổi con Long Phù Thủy đang cuống cuồng hoảng loạn.\n\nLong Phù Thủy vỗ mạnh đôi cánh xé toạc tầng mây nhằm tăng tốc tối đa, nhưng Kiwada vẫn bám đuổi sát nút phía sau.\n\nThế nhưng, ngay cả ma pháp đạp gió không hành được cường hóa bằng ma thạch cũng không bì lại tốc độ của Long Phù Thủy. Khoảng cách giữa đôi bên dần dần bị nới rộng.\n\nTrong không chiến, Long Phù Thủy rõ ràng chiếm thế thượng phong. Kiwada không những không đuổi kịp mà còn phải chật vật tránh né những luồng hơi thở lửa được nhả khéo léo ra sau lưng theo những quỹ đạo lượn nhào lộn điệu nghệ.\n\nẢ dồn lực đạp mạnh lên từng đám mây phóng tới để hòng rút ngắn khoảng cách, nhưng cách biệt vẫn chẳng hề suy suyển."
+      "vi_text": "Nữ phù thủy nửa người nửa ngựa chạy trên không rượt đuổi Long Phù Thủy đang luống cuống.\n\nLong Phù Thủy đập cánh lao vút xuyên qua tầng mây để tăng tốc đột ngột, nhưng Kiwada vẫn bám sát nút phía sau.\n\nDù vậy, ngay cả khi dùng ma pháp không hành đã được ma thạch cường hóa, Long Phù Thủy vẫn là kẻ nhanh hơn. Khoảng cách giữa hai bên dần bị nới rộng.\n\nXét về không chiến, Long Phù Thủy rõ ràng trên cơ một bậc. Không chỉ không đuổi kịp, Kiwada còn phải chịu áp lực nặng nề để né những đòn hơi thở mà đối phương vừa bay lượn nhào lộn điệu nghệ vừa khéo léo phun ngược về phía sau.\n\nDù đạp mạnh lên mây lao tới nhằm thu hẹp khoảng cách, khoảng cách vẫn không thể rút ngắn lại."
     },
     {
       "block_id": 13,
       "vi_start_line": 123,
       "vi_end_line": 131,
       "jp_text": "木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。\n\n「仕方ない。この距離でも増幅すれば……鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ」\n\n魔石で増幅された不可視の波動が放たれ、竜の魔女を襲う。\n\n竜の魔女は巨大な何かで上から抑えつけられたように大きく高度を落とし失速したが、すぐに全身の輝く赤い鱗が不可視の圧力を相殺し態勢を立て直した。\n\n「げぶっ！？　んんんッ、ザ、ザコが！　ぜぜぜ全然効かねぇの！」",
-      "vi_text": "Kiwada nhíu chặt mày, tra đao vào bao rồi giơ cả hai tay về phía Long Phù Thủy.\n\n\"Hết cách rồi. Ở khoảng cách này nếu khuếch đại lên thì... Cách hạ (Nyankya) loài chim (Ukoiro), đã học (Jeju) từ cầu vồng (Gyodo).\"\n\nMột luồng sóng xung kích vô hình được ma thạch khuếch đại phóng vút ra, ập thẳng vào Long Phù Thủy.\n\nNhư thể bị một thứ gì đó khổng lồ đè nghiến từ trên xuống, Long Phù Thủy rơi tự do mất đà giảm độ cao trầm trọng, nhưng lớp vảy đỏ rực rỡ khắp toàn thân cô ta lập tức triệt tiêu áp lực vô hình, giúp cô lấy lại thăng bằng.\n\n\"Hự ặc!? Hừm hừm, đồ... đồ tép riu! C-c-chẳng xi nhê gì đâu nhé!\""
+      "vi_text": "Kiwada nhíu chặt mày, tra đao vào vỏ rồi hướng cả hai tay về phía Long Phù Thủy.\n\n\"Đành vậy. Ở khoảng cách này nếu khuếch đại lên thì... Cách bắn rơi (Ukoiro) loài chim (Nyankya), học được (Jeju) từ cầu vồng (Gyodo).\"\n\nMột làn sóng vô hình được ma thạch khuếch đại phóng ra, ập thẳng vào Long Phù Thủy.\n\nNhư thể bị một thứ gì đó khổng lồ đè bẹp từ bên trên, Long Phù Thủy tụt độ cao thảm hại và mất đà, nhưng những lớp vảy đỏ rực khắp người cô nhanh chóng triệt tiêu áp lực vô hình, giúp cô lấy lại tư thế thăng bằng.\n\n\"Ọc?! Hừ... Đ-Đồ tép riu! Ch-Ch-Chẳng hề hấn gì đâu đấy!\""
     },
     {
       "block_id": 14,
       "vi_start_line": 133,
       "vi_end_line": 141,
       "jp_text": "「落ちない！？　しぶといねぇ！　鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ」\n\n「がぶーっ！？　だっ、だから効かないって言って」\n\n「鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ」\n\n「ぼげーっ！！！」\n\n三度強制的に高度を落とされた竜の魔女は、開戦地点近くの多摩湖に大きな水柱を上げて墜落した。",
-      "vi_text": "\"Không rơi xuống sao!? Dai thật đấy! Cách hạ (Nyankya) loài chim (Ukoiro), đã học (Jeju) từ cầu vồng (Gyodo).\"\n\n\"Á ặc!? Đ-Đã bảo là không ăn thua rồi mà...\"\n\n\"Cách hạ (Nyankya) loài chim (Ukoiro), đã học (Jeju) từ cầu vồng (Gyodo).\"\n\n\"Oáccc!!!\"\n\nBị ép rơi độ cao tới ba lần liên tiếp, Long Phù Thủy rơi tự do xuống hồ Tama gần điểm nổ ra cuộc chiến, làm bắn lên một cột nước khổng lồ."
+      "vi_text": "\"Không rơi à?! Dai sức gớm nhỉ! Cách bắn rơi (Ukoiro) loài chim (Nyankya), học được (Jeju) từ cầu vồng (Gyodo).\"\n\n\"Ặc ặc?! Đ-Đã bảo là không ăn thua gì rồi m...\"\n\n\"Cách bắn rơi (Ukoiro) loài chim (Nyankya), học được (Jeju) từ cầu vồng (Gyodo).\"\n\n\"Ục ặc!!!\"\n\nBị ép tụt độ cao đến ba lần, Long Phù Thủy rơi cắm đầu xuống hồ Tama gần nơi bắt đầu giao chiến, dựng lên một cột nước khổng lồ."
     },
     {
       "block_id": 15,
       "vi_start_line": 143,
       "vi_end_line": 151,
       "jp_text": "犬かきならぬ竜かきで鼻から水を噴きながら岸辺に這い上がった竜の魔女は、ぶるぶる巨体をふるわせ水気を飛ばす。そして数歩の距離を取り目の前で刀を構える木和田を見て蒼褪め喉を鳴らした。\n\n「い、いいの？　そんなとこにいたら焼いちゃうの」\n\n「この距離ならアンタのブレスより斬る方が早い。嚙みつけもしないだろう？　もちろん、呪文を唱える隙も与えない」\n\n「うぐぐ……！」\n\n「片足が無いんじゃあ、近接で私と戦えないだろ。降参しな」",
-      "vi_text": "Không phải bơi chó mà là bơi rồng, Long Phù Thủy vừa phụt nước qua lỗ mũi vừa bò lên bờ, lắc mạnh tấm thân khổng lồ để rũ sạch nước. Nhưng vừa nhìn thấy Kiwada đứng cách đó chỉ vài bước chân đang chĩa đao vào mặt mình, sắc mặt cô tái mét, cổ họng ực lên một tiếng.\n\n\"Đ-Được không đấy? Đứng ở chỗ đó là ta thiêu ra tro luôn đấy.\"\n\n\"Khoảng cách này thì một nhát chém của ta còn nhanh hơn hơi thở của ngươi. Ngươi cũng chẳng cắn tới ta được đâu nhỉ? Lẽ dĩ nhiên, ta cũng không cho ngươi kịp mở miệng niệm chú đâu.\"\n\n\"Ư gừ gừ...!\"\n\n\"Cụt mất một chân thì cận chiến sao đọ lại ta. Đầu hàng đi.\""
+      "vi_text": "Dùng kiểu bơi chó, à không, bơi rồng vừa phì nước ra khỏi mũi vừa bò lên bờ, Long Phù Thủy lắc mạnh thân hình đồ sộ để rũ sạch nước. Rồi nhìn thấy Kiwada đang thủ đao cách mình chỉ vài bước chân ngay trước mặt, mặt cô tái mét, cổ họng ực lên một tiếng.\n\n\"Đ-Được không đó? Đứng ở chỗ đấy là ta nướng chín đấy nhé.\"\n\n\"Ở khoảng cách này thì nhát chém của tôi còn nhanh hơn cả hơi thở của cô. Cô cũng chẳng cắn tới tôi được đâu đúng không? Đương nhiên, tôi cũng chẳng cho cô cơ hội để kịp niệm chú đâu.\"\n\n\"Ư ư ư...!\"\n\n\"Mất một chân thì cô đánh cận chiến với tôi thế quái nào được. Đầu hàng đi.\""
     },
     {
       "block_id": 16,
       "vi_start_line": 153,
       "vi_end_line": 161,
       "jp_text": "「…………」\n\n「なんとか言ったらどうなんだい？　ん？」\n\n「……なんとか、なの」\n\n「んー？　ああ、時間稼ぎか。さっきのガーゴイルで私を背後から襲おうとしてるね？　五秒以内に降参しなけりゃ斬り殺す。いーち、にーい」\n\n「ぐう～……！」",
-      "vi_text": "\"...\"\n\n\"Sao không hé răng lấy một lời đi? Hử?\"\n\n\"...Lấy một lời, đấy.\"\n\n\"Hửm? À, câu giờ đấy à. Ngươi tính dùng con gargoyle lúc nãy đánh lén sau lưng ta chứ gì? Không chịu đầu hàng trong vòng năm giây thì ta chém chết tươi. Mộ-ột, ha-ai.\"\n\n\"Gừ ư...!\""
+      "vi_text": "\"............\"\n\n\"Sao không nói gì đi chứ? Hử?\"\n\n\"...Gì đi chứ, đấy.\"\n\n\"Hử? À, câu giờ à. Định dùng con gargoyle lúc nãy đánh lén sau lưng tôi chứ gì? Trong vòng năm giây không chịu đầu hàng là tôi chém chết đấy. Một... hai...\"\n\n\"Gừ...!\""
     },
     {
       "block_id": 17,
       "vi_start_line": 163,
       "vi_end_line": 171,
       "jp_text": "「さーん、しーい、」\n\n「こっ、こうさ」\n\nなんなら斬り殺したそうにも見える嗜虐的な笑みを浮かべた木和田は、降参の言葉を聞く寸前に馬体の横腹に四本の氷槍を食らいよろめいた。\n\n完全に意識外からの奇襲にたたらを踏み、思わず横を向く。\n\nそこには茂みに伏せた、武器を放り出し逃げたはずの警備隊と財前がいた。",
-      "vi_text": "\"Ba-a, bố-ốn,\"\n\n\"Đ-Đầu hà...\"\n\nKiwada đang nở nụ cười tàn bạo như thể chỉ chực chém chết đối phương, nhưng ngay trước khoảnh khắc nghe thấy lời xin hàng, hông thân ngựa của ả bỗng trúng liền bốn ngọn băng thương khiến ả lảo đảo.\n\nĐòn đánh lén hoàn toàn nằm ngoài dự tính khiến ả bước hụt, bất giác ngoảnh đầu sang bên cạnh.\n\nỞ đó, núp sau bụi rậm, chính là Zaizen cùng đội cảnh vệ ngỡ như đã vứt vũ khí tháo chạy trước đó."
+      "vi_text": "\"Ba... bốn...\"\n\n\"Đ-Đầu hà...\"\n\nNở nụ cười tàn nhẫn như thể chỉ muốn chém chết đối phương cho xong, ngay trước khoảnh khắc nghe thấy lời đầu hàng, Kiwada bỗng trúng bốn ngọn thương băng găm thẳng vào mạn sườn thân ngựa khiến ả lảo đảo.\n\nĐòn đánh lén hoàn toàn nằm ngoài dự tính khiến ả lảo đảo lùi lại, theo phản xạ quay ngoắt sang bên cạnh.\n\nỞ đằng kia, ẩn nấp trong lùm cây, chính là Zaizen cùng đám cảnh vệ ngỡ như đã vứt bỏ vũ khí tháo chạy."
     },
     {
       "block_id": 18,
       "vi_start_line": 173,
       "vi_end_line": 181,
       "jp_text": "「やっちまえ魔女様！」\n\n「ここでやれなきゃアンタはただのトカゲだ！」\n\n警備隊の野次を聞き、慌てて目を前に戻す。\n\nそこには欲望に目をギラつかせ凶悪に笑い、大きな顎の奥に高熱の炎を灯す竜の魔女の姿があった。\n\n「大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ」",
-      "vi_text": "\"Làm thịt ả đi Phù Thủy-sama!\"\n\n\"Không xử được ả ở đây thì ngài cũng chỉ là một con thằn lằn thôi đấy!\"\n\nNghe thấy tiếng hò hét của đám lính cảnh vệ, ả vội vàng quay phắt mắt lại phía trước.\n\nTrước mặt ả lúc này là hình ảnh Long Phù Thủy với đôi mắt ánh lên vẻ tham lam đang cười một cách tàn độc, sâu trong chiếc hàm khổng lồ đã thắp lên ngọn lửa nóng bỏng.\n\n\"Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) nghe đâu đang rực cháy (Tsushinga Naashinka)!\""
+      "vi_text": "\"Xử nó đi Phù Thủy-sama!\"\n\n\"Không hạ được ả lúc này thì cô chỉ là một con thằn lằn thôi đấy!\"\n\nNghe tiếng hò hét cổ vũ của đám cảnh vệ, ả vội vàng quay mắt nhìn lại phía trước.\n\nỞ đó, Long Phù Thủy với đôi mắt sáng quắc lên vì lòng tham đang nở nụ cười hung hãn, thắp lên ngọn lửa nóng rực sâu bên trong bộ hàm khổng lồ.\n\n\"Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) nghe đâu đang rực cháy (Tsushinga) đấy (Naashinka)!\""
     },
     {
       "block_id": 19,
       "vi_start_line": 183,
       "vi_end_line": 191,
       "jp_text": "「しまっ」\n\n全身に巡るグレムリンで強化されたドラゴンのブレスに、焔魔法の重ねがけ。\n\n目も眩むような輝きを放つ真紅の熱線は木和田を飲み込んだ。\n\n木和田は炎の中で悶え躍る黒い影になり、影は見る間にボロボロ焼き崩れていく。\n\nそして数秒の後にブレスが止むと、後には煙を上げる白い灰の小山だけが残った。",
-      "vi_text": "\"Chết tiệt...\"\n\nHơi thở rồng được cường hóa bởi dòng Gremlin luân chuyển khắp cơ thể, nay lại được bồi thêm ngọn lửa ma pháp.\n\nTia nhiệt màu đỏ thẫm rực rỡ đến chói mắt nuốt chửng Kiwada.\n\nKiwada hóa thành một bóng đen quằn quại nhảy múa giữa biển lửa, rồi chiếc bóng ấy nhanh chóng vỡ vụn, cháy rụi trong tích tắc.\n\nVài giây sau, khi hơi thở rồng dứt hẳn, nơi đó chỉ còn trơ lại một gò tro trắng bốc khói nghi ngút."
+      "vi_text": "\"Chết tiệt...\"\n\nHơi thở của rồng được cường hóa bởi lượng Gremlin luân chuyển khắp cơ thể, nay lại được chồng thêm một lớp ma pháp lửa.\n\nTia nhiệt đỏ thẫm chói lòa nuốt chửng lấy Kiwada.\n\nKiwada biến thành một cái bóng đen quằn quại giữa ngọn lửa, và cái bóng ấy nhanh chóng tan rã, cháy rụi trong nháy mắt.\n\nVài giây sau, khi luồng hơi thở lửa ngưng lại, phía sau chỉ còn trơ trọi một đụn tro trắng bốc khói nghi ngút."
     },
     {
       "block_id": 20,
       "vi_start_line": 193,
       "vi_end_line": 201,
       "jp_text": "木和田は焼け死んだ。\n\n「ふん！　雑魚が、なの！　そうなの、やっぱり私はちゃんと強いの！　ガーッハッハッハなの！」\n\n竜の魔女は高笑いしてノシノシ灰の山に歩み寄り、鼻息で灰を吹き飛ばす。すると、熱を放つ魔石が姿を現した。\n\n全ての魔石は隕石であり、グレムリンと違い大気圏突入の高熱を耐えるだけの極めて高い耐熱性を持つ。ドラゴンの炎でも溶けはしない。\n\n高熱を帯びる魔石を涎を垂らしながらいそいそ腹袋にしまいこみ喜びの舞を踊る竜の魔女のもとに、警備隊と財前がワイワイガヤガヤ寄ってくる。",
-      "vi_text": "Kiwada đã bị thiêu chết.\n\n\"Hừ! Đồ tép riu, thế đấy! Đúng thế rồi, quả nhiên ta đây vẫn mạnh mẽ lắm đấy chứ! Khà khà khà, chuẩn luôn rồi nè!\"\n\nLong Phù Thủy cười vang rồi nện từng bước nặng trịch đến gần gò tro, thở mạnh một hơi thổi bay đống tàn tro. Ngay tức khắc, một viên ma thạch vẫn còn tỏa nhiệt lộ ra.\n\nMọi ma thạch đều là vẫn thạch vũ trụ rơi xuống, không giống như Gremlin, chúng sở hữu khả năng chịu nhiệt cực cao đủ để chịu đựng sức nóng khi lao qua bầu khí quyển. Ngay cả ngọn lửa của rồng cũng không thể làm tan chảy chúng.\n\nLong Phù Thủy vừa chảy cả nước dãi vừa tí tởn nhét viên ma thạch nóng hổi vào chiếc túi trước bụng rồi nhảy múa mừng rỡ, lúc này đám lính cảnh vệ cùng Zaizen mới ồn ào vây lại gần."
+      "vi_text": "Kiwada đã bị thiêu chết.\n\n\"Hừ! Đồ tép riu, thế đấy! Thấy chưa, quả nhiên ta vẫn mạnh mẽ lắm đó! Ha ha ha ha ha!\"\n\nLong Phù Thủy cười lớn rồi lững thững bước lại gần đụn tro tàn, phì mũi một cái để thổi bay lớp tro. Ngay lập tức, viên ma thạch vẫn còn tỏa nhiệt hiện ra trước mắt.\n\nMọi ma thạch đều là thiên thạch, không giống như Gremlin, chúng có khả năng chịu nhiệt cực cao đủ để chịu đựng sức nóng khủng khiếp khi ma sát với bầu khí quyển. Lửa của rồng cũng không thể làm nó tan chảy.\n\nTrong khi Long Phù Thủy vừa chảy cả nước dãi vừa hối hả nhét viên ma thạch nóng hổi vào chiếc túi trước bụng rồi nhảy múa mừng rỡ, Zaizen cùng đám cảnh vệ cũng í ới kéo lại gần."
     },
     {
       "block_id": 21,
       "vi_start_line": 203,
       "vi_end_line": 211,
       "jp_text": "「鋭い魔女かと思いましたが、案外バカでしたね。こんな古典的な作戦にここまで綺麗に引っかかるとは」\n\n「作戦？　……あっ。ざ、財前、お前はデキる奴なの。知ってたの。もちろん信用してたの」\n\n「いやあ、光栄です。魔女様も迫真の演技でしたよ。まるで本当に私が裏切ったと思ったように見えました」\n\n財前はでっぷりした腹を揺らして愉快そうに笑い、竜の魔女も釣られて少し気まずそうに笑った。\n\n警備隊は行儀悪く灰と化した魔女の亡骸にツバを吐いたり、中指を突き立てたりしながら談笑している。",
-      "vi_text": "\"Tôi cứ tưởng là một mụ phù thủy sắc sảo lắm, hóa ra lại ngốc nghếch bất ngờ. Không ngờ ả lại sập một cái bẫy kinh điển ngọt xớt đến thế này.\"\n\n\"Kế hoạch á? ...A. Z-Zaizen, ngươi quả là một tên được việc đấy. Ta biết tỏng rồi nhé. Đương nhiên là ta luôn tin tưởng ngươi rồi.\"\n\n\"Ây da, tôi vinh hạnh lắm. Phù Thủy-sama diễn cũng đạt ghê cơ, trông cứ như ngài thật sự nghĩ tôi đã phản bội ngài vậy đó.\"\n\nZaizen rung cái bụng phệ cười khoái chí, Long Phù Thủy cũng phụ họa theo bằng một nụ cười có phần hơi gượng gạo.\n\nĐám lính cảnh vệ vô ý thức nhổ nước bọt, thậm chí giơ ngón tay thối vào nắm tro tàn của ả phù thủy vừa chết trong lúc rôm rả chuyện trò."
+      "vi_text": "\"Cứ tưởng là một phù thủy sắc sảo thế nào, hóa ra lại ngốc nghếch đến thế. Không ngờ lại mắc bẫy một kế hoạch kinh điển một cách trọn vẹn đến mức này.\"\n\n\"Kế hoạch á? ...A. Z-Zaizen, ngươi quả là một tên được việc đấy. Ta biết tỏng rồi nhé. Đương nhiên là ta luôn tin tưởng ngươi rồi.\"\n\n\"Ấy chà, tôi thật vinh hạnh. Phù Thủy-sama diễn xuất cũng chân thực lắm ạ. Cứ như thể ngài thực sự nghĩ là tôi đã phản bội vậy.\"\n\nZaizen rung rung cái bụng phệ cười khoái chí, Long Phù Thủy cũng hùa theo cười một cách có phần gượng gạo.\n\nĐám cảnh vệ thì thô lỗ nhổ bãi nước bọt vào đống tro tàn của nữ phù thủy, giơ ngón tay giữa rồi cười nói rôm rả."
     },
     {
       "block_id": 22,
       "vi_start_line": 213,
       "vi_end_line": 221,
       "jp_text": "「馬鹿が。魔石握りしめてるだけの木っ端魔女にウチの魔女様が負けるかよ」\n\n「そうだそうだ。つえーだけが取り柄なんだから」\n\n「財前さんの作戦なけりゃ負けてたけどな……」\n\n「まあ財前さんは魔女様の外付け頭脳だから。実質魔女様の単独勝利だろ」\n\n「そうかな？　そうかも」",
-      "vi_text": "\"Đồ ngu. Loại phù thủy tép riu chỉ biết bám víu vào ma thạch mà đòi thắng nổi Phù Thủy-sama nhà này sao.\"\n\n\"Phải đấy, phải đấy. Được mỗi cái khỏe là điểm mạnh duy nhất của ngài ấy thôi mà.\"\n\n\"Cơ mà không có kế hoạch của anh Zaizen thì ngài ấy thua chắc rồi...\"\n\n\"Thì anh Zaizen là bộ não cắm ngoài của Phù Thủy-sama mà. Coi như đây là chiến thắng của một mình ngài ấy rồi còn gì.\"\n\n\"Thế à? Chắc là vậy rồi.\""
+      "vi_text": "\"Đồ ngu. Phù Thủy-sama nhà mình làm sao mà thua một con mụ phù thủy tép riu chỉ biết bấu víu vào viên ma thạch được.\"\n\n\"Chuẩn chuẩn. Bả được mỗi cái khỏe thôi mà.\"\n\n\"Cơ mà không có kế hoạch của anh Zaizen thì thua chắc rồi...\"\n\n\"Thì anh Zaizen là bộ não gắn ngoài của Phù Thủy-sama còn gì. Về cơ bản cũng coi như Phù Thủy-sama thắng một mình rồi.\"\n\n\"Thế à? Chắc thế đấy.\""
     },
     {
       "block_id": 23,
       "vi_start_line": 223,
       "vi_end_line": 231,
       "jp_text": "辛勝だったが、結果だけ見れば魔石持ちの魔女を相手に犠牲無し、負傷すら無しの完全勝利である。浮かれる竜の魔女に、財前は咳払いして提言した。\n\n「魔女様。他の魔女の救援に行かなくてよろしいのですか？　もっと魔石が手に入りますよ」\n\n「んー、へとへとなの。今日は魔石ちゃんを抱いて寝るの。で、明日またゴミどもを襲って可哀そうな魔石ちゃんを回収してあげるの。１日１個なの！」\n\n「左様ですか。では、お出かけの際の領地の守りはお任せ下さい。まあ、魔女か魔法使いが来たら降参しますが、魔女様が後で取り返しやすいようにはしておきますので」\n\n「よきに計らえなの。ふあああ、もう寝るの。あと任せたの」",
-      "vi_text": "Tuy thắng trong gang tấc nhưng nếu chỉ nhìn vào kết quả, đối đầu với một phù thủy có ma thạch mà không có lấy một ai thiệt mạng hay thậm chí chẳng có ai bị thương, đây chính là một thắng lợi trọn vẹn. Thấy Long Phù Thủy đang mừng rỡ hãnh diện, Zaizen khẽ hắng giọng rồi lên tiếng nhắc nhở.\n\n\"Phù Thủy-sama. Ngài không đi chi viện cho các phù thủy khác sao? Sẽ kiếm thêm được nhiều ma thạch nữa đấy ạ.\"\n\n\"Hừm, ta mệt lử cả người rồi. Hôm nay ta phải ôm bé ma thạch ngủ một giấc đã. Rồi ngày mai ta lại đi tập kích đám rác rưởi kia để giải cứu cho mấy bé ma thạch tội nghiệp. Mỗi ngày chỉ một viên thôi đấy!\"\n\n\"Thế ạ. Vậy lúc ngài ra ngoài, việc trông coi lãnh địa xin cứ giao phó cho tôi. Cơ mà ngộ nhỡ có phù thủy hay pháp sư nào khác kéo đến thì chúng tôi xin hàng ngay, nhưng tôi sẽ liệu đường để sau này Phù Thủy-sama tiện bề lấy lại địa bàn ạ.\"\n\n\"Cứ liệu mà làm đấy nhé. Oáp... ta đi ngủ đây. Còn lại giao cho ngươi hết đó.\""
+      "vi_text": "Dù là một trận thắng suýt soát, nhưng nếu chỉ nhìn vào kết quả thì đây là một chiến thắng trọn vẹn trước phù thủy sở hữu ma thạch mà không có ai hy sinh, thậm chí chẳng hề có một vết thương. Thấy Long Phù Thủy đang hớn hở, Zaizen hắng giọng rồi lên tiếng đề xuất.\n\n\"Phù Thủy-sama. Ngài không đi tiếp viện cho các phù thủy khác sao? Sẽ kiếm thêm được nhiều ma thạch hơn đấy ạ.\"\n\n\"Hừm, mệt lả rồi nè. Hôm nay ta sẽ ôm bé ma thạch ngủ. Rồi ngày mai ta lại đi tập kích đám rác rưởi để giải cứu những bé ma thạch tội nghiệp về. Mỗi ngày một viên đó!\"\n\n\"Thế ạ. Vậy thì việc bảo vệ lãnh thổ khi ngài đi vắng cứ giao lại cho tôi. Dù nếu có phù thủy hay pháp sư nào tới thì tôi sẽ đầu hàng ngay, nhưng tôi sẽ tính toán sao cho Phù Thủy-sama dễ dàng đòi lại lãnh thổ sau này.\"\n\n\"Tùy ngươi liệu liệu mà tính đấy. Oáp, ta đi ngủ đây. Việc còn lại giao cho ngươi đó.\""
     },
     {
       "block_id": 24,
       "vi_start_line": 233,
       "vi_end_line": 241,
       "jp_text": "「お休みなさいませ、魔女様」\n\n財前は丁寧に礼をして、ノシノシ巣に戻っていく竜の魔女を見送った。\n\n誘拐、人材の無駄遣い、泥棒と本能のままにやりたい放題の竜の魔女だが、とにかく強い。\n\n青の魔女さえいなければ魔女集会トップ戦力なのだから、その強さは超越者たちの中でも頭一つ抜けている。\n\n竜の魔女がいる限り、彼女の領土は安泰だった。",
-      "vi_text": "\"Chúc Phù Thủy-sama ngủ ngon.\"\n\nZaizen lịch thiệp cúi chào, đưa mắt nhìn theo Long Phù Thủy đang lững thững nện từng bước nặng nề trở về tổ.\n\nBắt cóc, lãng phí nhân tài, trộm cắp, Long Phù Thủy cứ mặc cho bản năng mà thích gì làm nấy, nhưng khổ nỗi cô ta lại quá mạnh.\n\nChỉ cần không có Lam Phù Thủy, cô ta chính là lực lượng chiến đấu hàng đầu của Hội đồng Phù thủy, sức mạnh ấy vượt trội hơn hẳn một bậc so với những kẻ siêu việt khác.\n\nChừng nào Long Phù Thủy còn ở đây, lãnh địa của cô ta vẫn luôn được bình yên."
+      "vi_text": "\"Chúc ngài ngủ ngon, Phù Thủy-sama.\"\n\nZaizen cung kính cúi chào, dõi theo bóng dáng Long Phù Thủy đang lững thững bước về tổ.\n\nBắt cóc, lãng phí nhân tài, trộm cắp, làm càn làm bậy theo đúng bản năng, Long Phù Thủy là thế nhưng cô ta mạnh không thể bàn cãi.\n\nChỉ cần không có Lam Phù Thủy thì cô ta chính là lực lượng chiến đấu số một của Hội Đồng Phù Thủy, sức mạnh ấy vượt trội hơn hẳn một bậc so với những kẻ siêu việt khác.\n\nChừng nào Long Phù Thủy còn ở đây, lãnh thổ của cô vẫn sẽ bình yên vô sự."
     }
   ]
 }

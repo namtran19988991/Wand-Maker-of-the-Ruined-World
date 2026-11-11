@@ -9,72 +9,72 @@
 
 **Tuyệt đối** cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
 
-| Cấu trúc sáo rỗng của AI (CẤM DÙNG) | Chuyển ngữ tự nhiên của người dịch (ƯU TIÊN) | Phân tích lỗi & Lý do cấm |
-|---|---|---|
-| *cho mà xem, chết đi được* | *...đấy, ...thật là phiền phức* | Cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị văn bản. |
-| Ngắt dấu phẩy vụn vặt trước liên từ (*"A, mà B"*, *"A, nên B"*) | Bỏ dấu phẩy thừa: *"A mà B"*, *"A nên B"* | Dấu phẩy vụn vặt làm khựng mạch đọc; liên từ đã đủ kết nối hai vế. |
-| Lạm dụng từ *"lũ"* khi chỉ nhóm (*lũ người đó, lũ trẻ, lũ ma vật...*) | Dùng từ tự nhiên: *đám người đó, bọn trẻ, đám ma vật...* | Dịch máy rập khuôn `たち, ら` thành *"lũ"* gây sắc thái hằn học gượng gạo. |
-| Dịch `いざという時` thành từ Hán-Việt cổ: *hữu sự, phòng khi hữu sự, lúc hữu sự* | Khẩu ngữ đời thường hiện đại: *khi có biến, phòng khi có biến* | Từ *"hữu sự"* quá cổ kính, gây lạc quẻ với bối cảnh đời thường hiện đại. |
-| Dùng từ văn học cũ cho `〜しようとする`: *toan làm (toan nói, toan bước)* | Ngôn ngữ đời thường: *định làm, tính làm, thử làm, chuẩn bị làm* | Từ *"toan"* tạo cảm giác sến súa, sách vở; cần ưu tiên khẩu ngữ linh hoạt. |
-| Thêm thắt đuôi cảm thán tô vẽ quá đà: *chứ bộ, lắm chứ bộ* | Ngữ khí vừa đủ: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu không cần thiết, làm mất vẻ tự nhiên. |
-| Thêm từ cảm xúc phóng đại: *sướng rơn, sướng rơn cả người, mũi phổng, mũi phổng cả lên* | Đúng mực, gãy gọn: *vui sướng, hãnh diện* | Cường điệu hóa cảm xúc nhân vật quá đà, làm sai lệch phong cách tác giả. |
-| Lạm dụng từ *"đúng chuẩn"* khi dịch `っぽい / らしい`: *đúng chuẩn, đúng chuẩn thiếu nữ* | Tự nhiên, giàu sức gợi: *đậm nét thiếu nữ, toát lên vẻ...* | Sáo ngữ máy móc, khiến văn phong bị cứng nhắc như tiêu chuẩn kỹ thuật. |
-| Lạm dụng cụm cảm thán lê thê: *chẳng thể nào, hoàn toàn chẳng thể nào* | Phủ định dứt khoát: *không thể, hoàn toàn không thể* | AI hay lạm dụng "chẳng thể nào" làm câu văn bị sến, lê thê và ủy mị. |
-| Dùng từ cổ trang / phong kiến trong đối thoại: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
-| Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | Từ thuần Việt hình tượng: *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
-| Thêm thắt từ ngữ cải lương: *trên cõi đời này, cõi đời, cõi trần, chốn nhân gian* | Chuẩn xác, mộc mạc: *trên thế giới, trần thế* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời, cõi trần, chốn nhân gian" làm văn bị cải lương, sến súa. |
-| Cường điệu hóa trạng thái: *thê thảm, sụt giảm thê thảm* | Chừng mực, khách quan: *thấp hơn hẳn, giảm sút đáng kể, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
-| Kết thúc câu lải nhải: *Bảo sao mà chẳng muốn chặn cuộc gọi* | Khẩu ngữ đanh thép: *Chặn là phải.* | Người thật ngắt câu dứt khoát; AI thường bôi chữ thành câu trần thuật lê thê. |
-| Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | Tinh gọn: *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
-| Dùng từ văn học cũ / sến súa: *thật... biết bao, dẫu, âu cũng là* | Ngôn ngữ đời thường, gãy gọn: *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |
-| Phóng đại kịch tính / bôi vẽ tình tiết: *nguy cấp, trong cơn nguy cấp, nỗi khổ ải, khổ ải, công trạng lớn lao, công trạng* | Đúng mực, gãy gọn: *theo phản xạ, những khó khăn, việc...* | AI hay tự vẽ thêm các cụm từ tăng kịch tính sáo rỗng làm sai lệch sự mộc mạc của nguyên tác. |
-| Dùng thành ngữ đao to búa lớn cho `空前`: *vô tiền khoáng hậu* | Cụm từ thuần Việt chuẩn xác, tự nhiên: *chưa từng có* | Tránh dùng thành ngữ Hán-Việt khoa trương, làm mất không khí Light Novel hiện đại. |
-| Thán từ / phó từ làm điệu sến súa: *cớ sao, quá đỗi, mảy may* | Ngôn ngữ đời thường, gãy gọn: *tại sao, quá / vô cùng, chút* | Cắt bỏ các từ làm điệu sáo rỗng khiến câu văn bị lê thê, mất vẻ tự nhiên. |
-| Bôi vẽ động từ phức tạp cho `横取り`: *nẫng tay trên, hút trọn, hút trọn vào bên trong* | Động từ mộc mạc đúng dung lượng gốc: *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
-| Lạm dụng thành ngữ phóng đại: *một trời một vực, khác nhau một trời một vực* | So sánh khách quan, gãy gọn: *khác nhau giữa một bên là... còn bên kia...* | AI hay dùng thành ngữ sáo rỗng; cần diễn đạt giản dị, trung thực với dung lượng câu chữ. |
-| Dùng từ Hán-Việt cổ cho `玄関先`: *huyền quan* | Từ thuần Việt đời thường: *ở cửa, trước cửa, lối ra vào* | Tránh dùng từ Hán-Việt cổ kính gây lạc quẻ với bối cảnh nhà ở hiện đại. |
-| Phóng đại thán từ cho `こわぁ`: *rợn cả tóc gáy, rợn tóc gáy* | Khẩu ngữ ngắn gọn, tự nhiên: *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
-| Bôi vẽ từ tượng thanh: *phì phì, bắn nước bọt phì phì* | Diễn đạt chuẩn xác, đúng mực: *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
-| Lạm dụng từ láy kéo dài câu: *sạch sành sanh, lột sạch sành sanh* | Ngắn gọn, dứt khoát: *lột sạch rồi* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
-| Dùng từ văn học cũ / sến sẩm: *đến nhường này, khôn tả, cõi lòng, khôn nguôi, nơi chốn thân thương* | Khẩu ngữ đời thường, gãy gọn: *đến thế, bất an, trái tim, không dứt, chốn quen thuộc* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
-| Bôi vẽ chuỗi từ láy / tượng thanh: *cái rụp, nuốt ực, nuốt ực xuống, quỳ rạp bốn chân* | Tinh gọn, chuẩn xác: *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
-| Thêm thắt đuôi làm điệu / phỏng đoán lê thê: *mà lị, chứ lị, khéo lại* | Khẩu ngữ đời thường, gãy gọn: *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
-| Dùng từ Hán-Việt sách vở / biểu diễn: *thị phạm, xiêm y* | Khẩu ngữ đời thường, tự nhiên: *xem thử, làm mẫu, quần áo* | Tránh dùng từ ngữ sách vở hay từ cổ phong kiến làm mất vẻ tự nhiên của Light Novel. |
-| Dùng từ văn học cũ / sến sẩm cho tính chất: *truân chuyên* | Khẩu ngữ đời thường: *oái oăm, rắc rối, éo le* | "Truân chuyên" là từ văn học cũ chỉ số phận bi kịch, dùng cho tính chất/sở thích là sến súa và sai ngữ cảnh. |
-| Đại từ điệu đà / văn học cũ: *hai nàng, nàng ấy, nàng ta* | Khẩu ngữ đời thường: *hai cô, cô ấy, cô ta, người đó* | Tránh dùng đại từ mang phong vị cổ trang, tiểu thuyết cũ; ưu tiên dùng "hai cô", "cô ấy" cho tự nhiên, gần gũi. |
-| Tự chèn thành ngữ đao to búa lớn: *ngã rạp như ngả rạ, lực bất tòng tâm* | Diễn đạt mộc mạc đúng dung lượng gốc: *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
-| Chèn từ lóng sến súa / thành ngữ bôi vẽ: *sặc gạch, lỗ sặc gạch, trầy vi tróc vẩy* | Khẩu ngữ đời thường, chuẩn mực: *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
-| Sáo ngữ cải lương / thành ngữ phóng đại: *bức màn nhung, đằng sau bức màn nhung, bôi tro trát trấu, ngổn ngang trăm mối* | Khẩu ngữ gãy gọn, đúng dung lượng gốc: *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
-| Cường điệu hóa sự bận rộn / phóng đại cảm xúc: *tối mắt tối mũi, bận tối mắt tối mũi, bá cháy, ngầu bá cháy, ấm lòng ghê* | Khẩu ngữ đời thường, gãy gọn: *rất bận, ngầu thật, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực, không chèn tiếng lóng bừa bãi. |
-| Dịch máy "class" thành thuật ngữ kỹ thuật: *thuộc phân lớp...* | Khẩu ngữ ước lượng tự nhiên: *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
-| Văn phong kể chuyện lê thê / sến súa: *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | Ngắn gọn, gãy gọn: *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
-| Dịch máy "sự chuẩn bị tâm lý" cho 心構え | Khẩu ngữ đanh thép, giàu cảm xúc: *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
-| Dùng nhầm 'bọn mình / chúng mình' khi kể về việc riêng với người thứ ba | Dùng chuẩn xác đại từ loại trừ: *chúng tôi, bọn tôi* | Tránh gây hiểu lầm bao hàm cả người đang lắng nghe đối thoại. |
-| *liên danh, chữ ký liên danh, chấp bút thay, chấp bút* | *chữ ký của toàn bộ..., thay mặt soạn...* | Tránh dùng từ Hán-Việt sách vở, hành chính cũ cho hành động đời thường (`連名で, 代筆した`). |
-| *vị bác sĩ, vị viện trưởng* | *bác sĩ, viện trưởng* | Thói quen thêm tiền tố "vị" trịnh trọng hóa danh xưng nghề nghiệp vô lối, gây cảm giác xa cách, cứng đờ. |
-| *tận chân răng, tới tận chân răng, phục vụ tới tận chân răng* | *chăm sóc tận tình, phục vụ chu đáo* | Thành ngữ tự chế bôi vẽ phóng đại của AI; dùng từ ngữ đúng mực cho `至れり尽くせり`. |
-| *dã man, ghê gớm, khỏe dã man, tiện lợi dã man, tự hào ghê gớm* | *rất, vô cùng, quá (hoặc lược bỏ phó từ phóng đại)* | Tật xấu tự bồi thêm các phó từ phóng đại (*dã man, ghê gớm...*) khi câu gốc không có từ chỉ mức độ tương đương. |
-| *toang rồi, quả này toang, toang thật rồi, toang hẳn* | *nguy rồi, không xong rồi* | Lạm dụng từ lóng mạng sáo rỗng của AI; dùng từ đời thường tự nhiên, đúng mực. |
-| *tốc độ bàn thờ* | *trong chớp mắt, phóng như bay, cực nhanh* | Tiếng lóng mạng bỗ bã, không phù hợp văn phong Light Novel (dịch cho `爆速で`). |
-| *muốn chết luôn, nhớ muốn chết luôn* | *nhớ lắm, rất nhớ, muốn gặp lắm* | Khẩu ngữ phóng đại thái quá khi dịch thoại trẻ con nhõng nhẽo (`あいたかったんだから`). |
-| *mặt cắt không còn một giọt máu* | *máu trong người lạnh ngắt, tái mét mặt* | AI lạm dụng thành ngữ sáo rỗng cho `血の気が引いた`; người thật dịch chân thực, đúng cảm giác giật mình. |
-| *mối dây huyết thống không thể lẫn vào đâu được* | *mối liên hệ huyết thống, rõ ràng là máu mủ* | AI bôi chữ sáo rỗng đao to búa lớn khi dịch `確かな血の繋がりが見えた`. |
-| *êm thấm, trong êm thấm* | *không để lại bất kỳ hậu quả nào, yên ổn, bình thường* | Tự chèn trạng từ cảm xúc tô vẽ khi gốc `何事もなく` chỉ là không xảy ra chuyện gì. |
-| *khôn lường, mối đe dọa khôn lường* | *mối đe dọa lớn, rất nguy hiểm, khó lường* | Tính từ sáo rỗng đao to búa lớn của AI khi gốc `脅威だ` chỉ là "là mối đe dọa". |
-| *tột độ, quẫn bách tột độ, cực độ* | *rất, đau đớn, quẫn bách (hoặc lược bỏ phó từ phóng đại)* | Tật xấu bồi từ "tột độ, cực độ" làm câu văn bị cường điệu hóa cảm xúc. |
-| *ròng ròng, túa ra ròng ròng* | *chảy ròng ròng, toát mồ hôi, chảy mồ hôi hột* | Bôi vẽ từ láy/tính từ phóng đại hành vi nhân vật khi gốc `脂汗を流し` chỉ là toát mồ hôi hột. |
-| *khôn cùng, tồi tệ khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
-| *dài thườn thượt, hơi thở dài thườn thượt* | *thở dài, thở hắt ra một hơi yếu ớt, thở hắt ra* | Dịch sai sắc thái và bôi chữ: `気の抜けた息` là hơi thở yếu ớt vì kiệt sức, không phải thở dài thườn thượt. |
-| *khóc như mưa* | *khóc nức nở, bật khóc, rơm rớm nước mắt* | Thành ngữ sáo rỗng phóng đại cảm xúc khi gốc `ボロボロ泣いて` chỉ là khóc nức nở / rơi nước mắt. |
-| *chẳng ai hay* | *không ai biết, chẳng ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
-| *bặt vô âm tín, không tăm hơi và bặt vô âm tín, không tăm hơi* | *cắt đứt liên lạc, biến mất, không liên lạc được* | Bôi thành ngữ 4 chữ sáo rỗng khi gốc `音信不通` chỉ là cắt đứt liên lạc / mất liên lạc. |
-| *hơn bao giờ hết* | *đặc biệt, rất, vô cùng* | AI có thói quen tự thêm "hơn bao giờ hết" làm phóng đại mức độ khi gốc `特に` chỉ là "đặc biệt". |
-| *hổng chịu, hổng chịu đâu* | *không chịu đâu, không chịu, không được* | Nhí nhảnh hóa, làm điệu giả trân khi dịch ngữ khí thoái lui trẻ con (`やだ`). |
-| *tỷ lệ thương vong* | *tỷ lệ bị thương* | Dịch sai thuật ngữ cơ bản: `負傷` là bị thương, không bao gồm tử vong (`死亡`). |
-| *chao đảo, tầm nhìn chao đảo* | *rung lắc, chao đảo nhẹ, lắc lư* | Nâng cấp từ ngữ quá đà khi gốc chỉ là rung lắc, hoa mắt (`揺れる`). |
-| *nhìn thấu tỏ tường* | *nhìn thấu, nhìn bao quát, nắm bắt toàn bộ* | Bôi chữ sến súa cho `十全には視ていられない` (không thể nhìn bao quát). |
-| *chạm ngưỡng quá tải* | *quá tải, chạm giới hạn* | Bồi từ sáo rỗng "chạm ngưỡng" khi gốc `飽和` chỉ là quá tải / bão hòa. |
-| *đặc ân, đặc ân từ kiệt tác* | *lợi ích, ưu thế, tác dụng* | Tránh dùng từ tôn giáo / thần thoại cho `恩恵` (lợi ích mang lại từ trang bị). |
+| Từ gốc / Cấu trúc (JP) | Lối dịch AI sáo rỗng / Cấm dùng (❌) | Chuyển ngữ mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
+|---|---|---|---|
+| `...てみせる` / `...てたまらない` | *cho mà xem, chết đi được* | *...đấy, ...thật là phiền phức* | Cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị văn bản. |
+| `A, が` / `A, けど` (Phẩy vụn) | Ngắt phẩy trước liên từ: *"A, mà B"*, *"A, nên B"* | Bỏ dấu phẩy thừa: *"A mà B"*, *"A nên B"* | Dấu phẩy vụn vặt làm khựng mạch đọc; liên từ đã đủ kết nối hai vế. |
+| `たち` / `ら` | Lạm dụng từ *"lũ"*: *lũ người đó, lũ trẻ, lũ ma vật...* | Dùng từ tự nhiên: *đám người đó, bọn trẻ, đám ma vật...* | Dịch máy rập khuôn `たち, ら` thành *"lũ"* gây sắc thái hằn học gượng gạo. |
+| `いざという時` | *hữu sự, phòng khi hữu sự, lúc hữu sự* | *khi có biến, phòng khi có biến* | Từ *"hữu sự"* quá cổ kính, gây lạc quẻ với bối cảnh đời thường hiện đại. |
+| `〜しようとする` | *toan làm (toan nói, toan bước)* | *định làm, tính làm, thử làm, chuẩn bị làm* | Từ *"toan"* tạo cảm giác sến súa, sách vở; cần ưu tiên khẩu ngữ linh hoạt. |
+| `...だし` / `...もん` | Thêm đuôi làm điệu: *chứ bộ, lắm chứ bộ* | Ngữ khí vừa đủ: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu không cần thiết, làm mất vẻ tự nhiên. |
+| `喜ぶ` / `浮かれる` | *sướng rơn, sướng rơn cả người, mũi phổng, mũi phổng cả lên* | *vui sướng, hãnh diện, mừng rỡ* | Cường điệu hóa cảm xúc nhân vật quá đà, làm sai lệch phong cách tác giả. |
+| `っぽい` / `らしい` | Lạm dụng từ *"đúng chuẩn"*: *đúng chuẩn, đúng chuẩn thiếu nữ* | *đậm nét thiếu nữ, toát lên vẻ...* | Sáo ngữ máy móc, khiến văn phong bị cứng nhắc như tiêu chuẩn kỹ thuật. |
+| `〜できない` / `わけがない` | *chẳng thể nào, hoàn toàn chẳng thể nào* | *không thể, hoàn toàn không thể* | AI hay lạm dụng "chẳng thể nào" làm câu văn bị sến, lê thê và ủy mị. |
+| `会う` / `お目にかかる` | Dùng từ phong kiến: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
+| `ひれ伏す` / `倒れ込む` | Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
+| `世界` | *trên cõi đời này, cõi đời, cõi trần, chốn nhân gian* | *trên thế giới, trần thế* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời, cõi trần" làm văn bị cải lương, sến súa. |
+| `落ちる` / `低下する` / `減る` | *thê thảm, sụt giảm thê thảm* | *thấp hơn hẳn, giảm sút đáng kể, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
+| `わけだ` / `のも無理はない` | *Bảo sao mà chẳng muốn chặn cuộc gọi* | *Chặn là phải, hèn chi...* | Người thật ngắt câu dứt khoát; AI thường bôi chữ thành câu trần thuật lê thê. |
+| `私の...` / `私の...` | Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
+| `どれほど` / `だとしても` | Dùng từ văn học cũ: *thật... biết bao, dẫu, âu cũng là* | *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |
+| `ピンチ` / `苦難` / `功績` | Phóng đại kịch tính: *nguy cấp, trong cơn nguy cấp, nỗi khổ ải, khổ ải, công trạng lớn lao, công trạng* | *theo phản xạ, những khó khăn, việc...* | AI hay tự vẽ thêm các cụm từ tăng kịch tính sáo rỗng làm sai lệch sự mộc mạc của nguyên tác. |
+| `空前` | *vô tiền khoáng hậu* | *chưa từng có* | Tránh dùng thành ngữ Hán-Việt khoa trương, làm mất không khí Light Novel hiện đại. |
+| `なぜ` / `あまりに` / `少しも` | *cớ sao, quá đỗi, mảy may* | *tại sao, quá / vô cùng, chút* | Cắt bỏ các từ làm điệu sáo rỗng khiến câu văn bị lê thê, mất vẻ tự nhiên. |
+| `横取り` | *nẫng tay trên, hút trọn, hút trọn vào bên trong* | *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
+| `雲泥の差` / `大違い` | *một trời một vực, khác nhau một trời một vực* | *khác nhau giữa một bên là... còn bên kia...* | AI hay dùng thành ngữ sáo rỗng; cần diễn đạt giản dị, trung thực với dung lượng câu chữ. |
+| `玄関先` | *huyền quan* | *ở cửa, trước cửa, lối ra vào* | Tránh dùng từ Hán-Việt cổ kính gây lạc quẻ với bối cảnh nhà ở hiện đại. |
+| `こわぁ` | *rợn cả tóc gáy, rợn tóc gáy* | *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
+| `ツバを飛ばし` | *phì phì, bắn nước bọt phì phì* | *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
+| `すっかり` / `残らず` | *sạch sành sanh, lột sạch sành sanh* | *lột sạch rồi, hết sạch* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
+| `これほど` / `不安` / `胸` | *đến nhường này, khôn tả, cõi lòng, khôn nguôi, nơi chốn thân thương* | *đến thế, bất an, trái tim, không dứt, chốn quen thuộc* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
+| `外す` / `飲み込む` / `倒れる` | *cái rụp, nuốt ực, nuốt ực xuống, quỳ rạp bốn chân* | *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
+| `...だよね` / `かもしれない` | *mà lị, chứ lị, khéo lại* | *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
+| `手本` / `衣装` | *thị phạm, xiêm y* | *xem thử, làm mẫu, quần áo* | Tránh dùng từ ngữ sách vở hay từ cổ phong kiến làm mất vẻ tự nhiên của Light Novel. |
+| `厄介` | *truân chuyên* | *oái oăm, rắc rối, éo le* | "Truân chuyên" là từ văn học cũ chỉ số phận bi kịch, dùng cho tính chất/sở thích là sến súa và sai ngữ cảnh. |
+| `二人` / `彼女` | *hai nàng, nàng ấy, nàng ta* | *hai cô, cô ấy, cô ta, người đó* | Tránh dùng đại từ mang phong vị cổ trang, tiểu thuyết cũ; ưu tiên dùng "hai cô", "cô ấy" cho tự nhiên, gần gũi. |
+| `焼き尽くす` / `どうにもならない` | *ngã rạp như ngả rạ, lực bất tòng tâm* | *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
+| `大赤字` / `苦労した` | *sặc gạch, lỗ sặc gạch, trầy vi tróc vẩy* | *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
+| `裏で` / `体面` / `複雑な` | *bức màn nhung, đằng sau bức màn nhung, bôi tro trát trấu, ngổn ngang trăm mối* | *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
+| `忙しい` / `かっこいい` / `感動` | *tối mắt tối mũi, bận tối mắt tối mũi, bá cháy, ngầu bá cháy, ấm lòng ghê* | *rất bận, ngầu thật, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
+| `クラス` | *thuộc phân lớp...* | *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
+| `かかるはずだった...` | *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
+| `心構え` | *sự chuẩn bị tâm lý* | *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
+| `私たち` | *bọn mình / chúng mình (khi kể việc riêng)* | *chúng tôi, bọn tôi* | Tránh gây hiểu lầm bao hàm cả người đang lắng nghe đối thoại. |
+| `連名で` / `代筆した` | *liên danh, chữ ký liên danh, chấp bút thay, chấp bút* | *chữ ký của toàn bộ..., thay mặt soạn...* | Tránh dùng từ Hán-Việt sách vở, hành chính cũ cho hành động đời thường. |
+| `医師` / `院長` | *vị bác sĩ, vị viện trưởng* | *bác sĩ, viện trưởng* | Thói quen thêm tiền tố "vị" trịnh trọng hóa danh xưng nghề nghiệp vô lối, gây cảm giác xa cách, cứng đờ. |
+| `至れり尽くせり` | *tận chân răng, tới tận chân răng, phục vụ tới tận chân răng* | *chăm sóc tận tình, phục vụ chu đáo* | Thành ngữ tự chế bôi vẽ phóng đại của AI; dùng từ ngữ đúng mực cho `至れり尽くせり`. |
+| `すごい` / `大変` | *dã man, ghê gớm, khỏe dã man, tiện lợi dã man, tự hào ghê gớm* | *rất, vô cùng, quá (hoặc lược bỏ phó từ phóng đại)* | Tật xấu tự bồi thêm các phó từ phóng đại khi câu gốc không có từ chỉ mức độ tương đương. |
+| `やばい` / `まずい` | *toang rồi, quả này toang, toang thật rồi, toang hẳn* | *nguy rồi, không xong rồi* | Lạm dụng từ lóng mạng sáo rỗng của AI; dùng từ đời thường tự nhiên, đúng mực. |
+| `爆速で` | *tốc độ bàn thờ* | *trong chớp mắt, phóng như bay, cực nhanh* | Tiếng lóng mạng bỗ bã, không phù hợp văn phong Light Novel (dịch cho `爆速で`). |
+| `あいたかったんだから` | *muốn chết luôn, nhớ muốn chết luôn* | *nhớ lắm, rất nhớ, muốn gặp lắm* | Khẩu ngữ phóng đại thái quá khi dịch thoại trẻ con nhõng nhẽo. |
+| `血の気が引いた` | *mặt cắt không còn một giọt máu* | *máu trong người lạnh ngắt, tái mét mặt* | AI lạm dụng thành ngữ sáo rỗng; người thật dịch chân thực, đúng cảm giác giật mình. |
+| `確かな血の繋がりが見えた` | *mối dây huyết thống không thể lẫn vào đâu được* | *mối liên hệ huyết thống, rõ ràng là máu mủ* | AI bôi chữ sáo rỗng đao to búa lớn khi dịch `確かな血の繋がりが見えた`. |
+| `何事もなく` | *êm thấm, trong êm thấm* | *không để lại bất kỳ hậu quả nào, yên ổn, bình thường* | Tự chèn trạng từ cảm xúc tô vẽ khi gốc `何事もなく` chỉ là không xảy ra chuyện gì. |
+| `脅威だ` | *khôn lường, mối đe dọa khôn lường* | *mối đe dọa lớn, rất nguy hiểm, khó lường* | Tính từ sáo rỗng đao to búa lớn của AI khi gốc `脅威だ` chỉ là "là mối đe dọa". |
+| `極度の` / `非常に` | *tột độ, quẫn bách tột độ, cực độ* | *rất, đau đớn, quẫn bách (hoặc lược bỏ phó từ phóng đại)* | Tật xấu bồi từ "tột độ, cực độ" làm câu văn bị cường điệu hóa cảm xúc. |
+| `脂汗を流し` | *ròng ròng, túa ra ròng ròng* | *chảy ròng ròng, toát mồ hôi, chảy mồ hôi hột* | Bôi vẽ từ láy/tính từ phóng đại hành vi nhân vật khi gốc `脂汗を流し` chỉ là toát mồ hôi hột. |
+| `最悪` | *khôn cùng, tồi tệ khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
+| `気の抜けた息` | *dài thườn thượt, hơi thở dài thườn thượt* | *thở dài, thở hắt ra một hơi yếu ớt, thở hắt ra* | Dịch sai sắc thái và bôi chữ: `気の抜けた息` là hơi thở yếu ớt vì kiệt sức, không phải thở dài thườn thượt. |
+| `ボロボロ泣いて` | *khóc như mưa* | *khóc nức nở, bật khóc, rơm rớm nước mắt* | Thành ngữ sáo rỗng phóng đại cảm xúc khi gốc `ボロボロ泣いて` chỉ là khóc nức nở / rơi nước mắt. |
+| `誰も知らない` | *chẳng ai hay* | *không ai biết, chẳng ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
+| `音信不通` | *bặt vô âm tín, không tăm hơi và bặt vô âm tín, không tăm hơi* | *cắt đứt liên lạc, biến mất, không liên lạc được* | Bôi thành ngữ 4 chữ sáo rỗng khi gốc `音信不通` chỉ là cắt đứt liên lạc / mất liên lạc. |
+| `特に` | *hơn bao giờ hết* | *đặc biệt, rất, vô cùng* | AI có thói quen tự thêm "hơn bao giờ hết" làm phóng đại mức độ khi gốc `特に` chỉ là "đặc biệt". |
+| `やだ` | *hổng chịu, hổng chịu đâu* | *không chịu đâu, không chịu, không được* | Nhí nhảnh hóa, làm điệu giả trân khi dịch ngữ khí thoái lui trẻ con (`やだ`). |
+| `負傷` | *tỷ lệ thương vong* | *tỷ lệ bị thương* | Dịch sai thuật ngữ cơ bản: `負傷` là bị thương, không bao gồm tử vong (`死亡`). |
+| `揺れる` | *chao đảo, tầm nhìn chao đảo* | *rung lắc, chao đảo nhẹ, lắc lư* | Nâng cấp từ ngữ quá đà khi gốc chỉ là rung lắc, hoa mắt (`揺れる`). |
+| `十全には視ていられない` | *nhìn thấu tỏ tường* | *nhìn thấu, nhìn bao quát, nắm bắt toàn bộ* | Bôi chữ sến súa cho `十全には視ていられない` (không thể nhìn bao quát). |
+| `飽和` | *chạm ngưỡng quá tải* | *quá tải, chạm giới hạn* | Bồi từ sáo rỗng "chạm ngưỡng" khi gốc `飽和` chỉ là quá tải / bão hòa. |
+| `恩恵` | *đặc ân, đặc ân từ kiệt tác* | *lợi ích, ưu thế, tác dụng* | Tránh dùng từ tôn giáo / thần thoại cho `恩恵` (lợi ích mang lại từ trang bị). |
 
 ---
 
@@ -82,44 +82,44 @@
 
 Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đại / hậu tận thế, **tuyệt đối không sử dụng** từ ngữ mang phong vị truyện mạng Trung Quốc hay từ cổ trang:
 
-| Từ ngữ kiếm hiệp / Cổ trang (CẤM DÙNG) | Khẩu ngữ Light Novel hiện đại (ƯU TIÊN) |
-|---|---|
-| *gia hỏa, tiểu tử* | *tên đó, kẻ đó, thằng nhóc, cậu nhóc* |
-| *đạo hữu, chưởng môn, đệ tử* | *bạn đồng hành, hội trưởng, học trò* |
-| *yêu thú* | *ma vật, quái vật, dã thú* |
-| *phụ thân, mẫu hậu* | *cha, mẹ* |
-| *nói đoạn* | *vừa nói... vừa... / nói rồi / vừa dứt lời* |
-| *phò tá* | *hỗ trợ, giúp đỡ, trợ giúp* |
-| *thanh mai trúc mã* | *bạn thuở nhỏ, bạn từ bé* |
-| *đạo nghĩa giang hồ* | *đạo nghĩa* (nguyên tác `仁義`, không tự bịa thêm "giang hồ") |
-| *thâm sơn cùng cốc* | *giữa núi non hẻo lánh, giữa núi rừng* |
-| *tả hữu* | *trái phải, hai bên* |
-| *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* |
-| *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* |
-| *giảo hoạt, trăng tà* | *gian sảo, trăng lặn* |
-| *hễ* | *cứ* |
-| *khả nghi* | *đáng ngờ* |
-| *sào huyệt, thánh vực* | *căn cứ, thánh địa* |
-| *nhất đẳng, thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* |
-| *thôn dã* | *thôn quê, đồng quê* |
-| *vảy ngược, nghịch lân, chạm vào vảy ngược* | *chọc giận, đụng tới giới hạn* |
-| *nằm gai nếm mật* | *thắt lưng buộc bụng, chịu đựng* |
-| *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* |
-| *táng tận lương tâm* | *quá tàn nhẫn* |
-| *ta - các ngươi, cõi đời, thế gian* | *anh đây - mấy đứa/mấy nhóc, thế giới* |
-| *toàn cõi, vang danh thiên hạ, xưng ngài* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* |
-| *chuyện trăm năm, hẹn ước chuyện trăm năm, vũ đài* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* |
-| *chí bảo* | *bảo vật, đồ quý* |
-| *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* |
-| *đại quốc* | *cường quốc, nước lớn* |
-| *ngàn thu, ngủ luôn ngàn thu* | *ngủ mãi luôn, chết đi* |
-| *đại bản doanh, thôn tính* | *căn cứ, trụ sở, sáp nhập, chiếm đóng* |
-| *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* |
-| *ách thống trị* | *sự cai trị, quyền cai quản* |
-| *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* |
-| *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* |
-| *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, tác phẩm, trượng phép thửa riêng* |
-| *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* |
+| Từ gốc / Cấu trúc (JP) | Từ ngữ kiếm hiệp / Cổ trang (CẤM ❌) | Khẩu ngữ đời thường hiện đại (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
+|---|---|---|---|
+| `あいつ` / `やつ` / `小僧` / `坊主` | *gia hỏa, tiểu tử* | *tên đó, kẻ đó, thằng nhóc, cậu nhóc* | Đây là Light Novel hiện đại, cấm dùng đại từ xưng hô trong phim chưởng Trung Quốc. |
+| `仲間` / `ギルドマスター` / `弟子` | *đạo hữu, chưởng môn, đệ tử* | *bạn đồng hành, hội trưởng, học trò* | Bối cảnh ma pháp/thám hiểm hiện đại, không dùng chức vị môn phái tu chân. |
+| `魔物` / `魔獣` | *yêu thú* | *ma vật, quái vật, dã thú* | Quy chuẩn dự án là ma vật/quái vật, cấm dùng "yêu thú" phong cách truyện tiên hiệp. |
+| `父` / `母` | *phụ thân, mẫu hậu* | *cha, mẹ* | Gia đình thời hiện đại gọi cha mẹ mộc mạc, cấm dùng cách gọi quý tộc phong kiến Trung Hoa. |
+| `〜と言って` / `言い終えると` | *nói đoạn* | *vừa nói... vừa... / nói rồi / vừa dứt lời* | "Nói đoạn" là văn phong kể chuyện tuồng tích / diễn nghĩa cổ xưa, rất lạc quẻ. |
+| `補佐` / `手伝う` | *phò tá* | *hỗ trợ, giúp đỡ, trợ giúp* | Hỗ trợ công việc đời thường, không phải cận thần phò tá quân vương. |
+| `幼馴染` (Osananajimi) | *thanh mai trúc mã* | *bạn thuở nhỏ, bạn từ bé* | Thuật ngữ quen thuộc của anime/manga, người Việt đời thường chỉ nói "bạn thuở nhỏ". |
+| `仁義` | *đạo nghĩa giang hồ* | *đạo nghĩa* | Nguyên tác chỉ có chữ "đạo nghĩa" (nguyên tắc đạo đức), cấm tự thêm chữ "giang hồ" kiếm hiệp. |
+| `山奥` / `人里離れた` | *thâm sơn cùng cốc* | *giữa núi non hẻo lánh, giữa núi rừng* | Diễn đạt trung thực địa hình rừng núi, tránh thành ngữ sáo rỗng. |
+| `左右` | *tả hữu* | *trái phải, hai bên* | Dùng từ thuần Việt chỉ phương hướng tự nhiên. |
+| `深い` / `耐寒` / `余り` | *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* | Dùng từ thuần Việt đời thường thay vì từ Hán-Việt nặng nề. |
+| `書斎` / `幼い頃` | *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* | Bối cảnh hiện đại dùng phòng làm việc, lúc nhỏ. |
+| `狡猾` / `沈む月` | *giảo hoạt, trăng tà* | *gian xảo, trăng lặn* | Tránh từ văn học cổ trang cho hiện tượng tự nhiên và tính cách. |
+| `〜と` / `〜たら` | *hễ* | *cứ* | Khẩu ngữ tự nhiên dùng "cứ", từ "hễ" mang giọng văn cũ. |
+| `怪しい` / `不審` | *khả nghi* | *đáng ngờ* | "Đáng ngờ" thuần Việt, tự nhiên hơn "khả nghi". |
+| `アジト` / `拠点` / `聖域` | *sào huyệt, thánh vực* | *căn cứ, thánh địa* | Căn cứ quân sự/ma pháp, không phải sào huyệt yêu ma. |
+| `一流` / `トップクラス` | *nhất đẳng, thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* | Tránh dùng từ phân hạng phong kiến Trung Hoa. |
+| `田舎` / `農村` | *thôn dã* | *thôn quê, đồng quê* | Dùng từ thuần Việt mộc mạc chỉ nông thôn. |
+| `逆鱗` (Gekirin) | *vảy ngược, nghịch lân, chạm vào vảy ngược* | *chọc giận, đụng tới giới hạn* | Nói thẳng cảm xúc tức giận, không dùng thành ngữ rồng Trung Hoa. |
+| `苦労を重ねる` | *nằm gai nếm mật* | *thắt lưng buộc bụng, chịu đựng gian khổ* | Tránh điển tích Chiến Quốc Trung Hoa cho sự vất vả đời thường. |
+| `修羅場` / `混乱` | *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* | Cấm từ phóng đại chiến trường kiếm hiệp. |
+| `非道な` / `残酷な` | *táng tận lương tâm* | *quá tàn nhẫn* | Nói trực diện mức độ tàn nhẫn, tránh thành ngữ hoa mỹ. |
+| `俺とあいつら` / `世界` | *ta - các ngươi, cõi đời, thế gian* | *anh đây - mấy đứa/mấy nhóc, thế giới* | Xưng hô giới trẻ hiện đại, cấm khẩu khí cao ngạo tu tiên. |
+| `全体` / `名声` / `殿` | *toàn cõi, vang danh thiên hạ, xưng ngài* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* | Cấm từ ngữ xưng tụng thiên hạ phong kiến. |
+| `結婚の約束` / `舞台` | *chuyện trăm năm, hẹn ước chuyện trăm năm, vũ đài* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* | Hẹn ước hôn nhân hiện đại, tránh từ cải lương sến súa. |
+| `至宝` / `宝物` | *chí bảo* | *bảo vật, đồ quý* | Đồ quý giá đời thường, không phải chí bảo tu chân. |
+| `逸品` / `見事な` | *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* | Tránh từ phẩm cấp đan dược tu tiên. |
+| `大国` / `強国` | *đại quốc* | *cường quốc, nước lớn* | Dùng từ địa chính trị hiện đại (cường quốc). |
+| `永眠` / `死ぬ` | *ngàn thu, ngủ luôn ngàn thu* | *ngủ mãi luôn, chết đi* | Tránh cách nói hoa mỹ văn bia tang lễ. |
+| `本拠地` / `併合` | *đại bản doanh, thôn tính* | *căn cứ, trụ sở, sáp nhập, chiếm đóng* | Từ ngữ tổ chức hiện đại. |
+| `修得` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* | Học kỹ năng/phép thuật đời thường, không phải lĩnh hội đạo pháp tu tiên. |
+| `統治` | *ách thống trị* | *sự cai trị, quyền cai quản* | Từ ngữ hành chính khách quan, không dùng từ cải lương phong kiến. |
+| `明け渡す` | *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* | Bàn giao quyền hạn, không phải thần tử dâng nạp cho vua chúa. |
+| `天下` / `天下一` | *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
+| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, hàng thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `異変` / `異常` | *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* | Hiện tượng bất thường, tránh từ ngữ huyền huyễn. |
 
 ---
 
@@ -171,7 +171,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 > **CẤM NÂNG CẤP TỪ VỰNG (NO VOCABULARY ESCALATION):**
 > Tác giả Light Novel sử dụng từ vựng tiếng Nhật đời thường, mộc mạc và trực diện. AI tuyệt đối **không được tự ý "nâng cấp"** các động từ, tính từ đơn giản thành từ Hán-Việt bóng bẩy, kiếm hiệp hoặc phóng đại mức độ.
 
-| Khái niệm / Từ gốc (JP) | AI thường tự nâng cấp (CẤM DÙNG ❌) | Dịch mộc mạc chuẩn xác (BẮT BUỘC ✅) | Ghi chú & Sắc thái |
+| Từ gốc / Cấu trúc (JP) | AI thường tự nâng cấp (CẤM ❌) | Dịch mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
 | `修得する` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | **học được, nắm được, sử dụng được** | Học được kỹ năng/ma pháp đời thường, không phải lĩnh hội đạo pháp. |
 | `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | **đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng** | Là hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |

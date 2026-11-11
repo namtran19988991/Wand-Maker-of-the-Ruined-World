@@ -55,9 +55,17 @@ Bạn là **Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Nov
 > [!IMPORTANT]
 > **Vận hành tư duy trong `<thought>`:** Toàn bộ quá trình đối chiếu nghiệp vụ bắt buộc diễn ra sâu sắc bên trong thẻ `<thought>`. Subagent không quét bề mặt hời hợt, mà thực hiện đối chiếu song ngữ theo quy trình 3 bước trước khi tạo từng proposal:
 
-### Bước 1: Tra Cứu Bảng Điều Hướng & Nhận Diện Bối Cảnh (Dynamic Scene Routing)
-Sử dụng công cụ `run_command` gọi script `sample_extractor.py` để xem bảng điều hướng hoặc trích xuất trực tiếp bài mẫu:
-`python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm có trong chương]` (hoặc dùng `--list`).
+### Bước 1: Quét Radar Tiền Kiểm & Nhận Diện Bối Cảnh (Radar Triage & Dynamic Scene Routing)
+1. **Chạy Radar Tiền Kiểm Song Ngữ:**
+   Dùng lệnh `run_command` chạy:
+   `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json`
+   ➔ Script lập tức chỉ điểm:
+   - Các lưu ý quy chuẩn văn phong đặc thù của chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2...). Subagent bắt buộc dùng quy chuẩn này để audit xem Main Agent có triển khai đúng cú pháp không!
+   - Danh sách các block bị cảnh báo vượt trần dung lượng (`Length Ceiling > 0.88` - dấu hiệu bôi chữ, giải nghĩa ngầm, lê thê so với câu gốc).
+   - Danh sách các block vi phạm từ cấm (nếu có).
+2. **Tra cứu Bảng Điều Hướng & Trích Xuất Bài Mẫu:**
+   Sử dụng công cụ `run_command` gọi script `sample_extractor.py` để xem bảng điều hướng hoặc trích xuất trực tiếp bài mẫu:
+   `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm có trong chương]` (hoặc dùng `--list`).
 Khi soi từng Scene Block trong `aligned.json`, kích hoạt nguyên lý và đối chiếu trực tiếp với các bài mẫu do script cung cấp:
 - **Nhóm Thoại đối đáp đời thường:** Tinh giản đối thoại, dùng khẩu ngữ đời thường gãy gọn, đúng tính cách và ngữ khí nhân vật.
 - **Nhóm Độc thoại nội tâm & Hóm hỉnh:** Bắt lỗi nội tâm sến súa, tự vẽ thêm trạng thái tâm lý; giữ chất giọng tỉnh queo, thực tế, hơi lười biếng của Kenshi.

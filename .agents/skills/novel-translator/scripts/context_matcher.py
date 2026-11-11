@@ -3,8 +3,8 @@
 """
 Pre-flight Context Matcher - Novel Translator
 Tự động quét toàn bộ văn bản nguyên tác tiếng Nhật của chương,
-so khớp với cơ sở dữ liệu characters.md, relationships.md, glossary.md
-và trích xuất bảng ngữ cảnh tinh gọn (chỉ chứa các thực thể thực sự xuất hiện trong chương).
+so khớp với cơ sở dữ liệu characters.md, relationships.md, glossary.md và anti-ai-guide.md
+để trích xuất bảng ngữ cảnh tinh gọn và bẫy từ cấm thực tế xuất hiện trong chương kèm lý do.
 """
 
 import sys
@@ -16,6 +16,14 @@ os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 
 import re
 from pathlib import Path
+
+# Nạp module trap_scanner cùng thư mục
+try:
+    from trap_scanner import scan_chapter_traps
+except ImportError:
+    script_dir = Path(__file__).resolve().parent
+    sys.path.insert(0, str(script_dir))
+    from trap_scanner import scan_chapter_traps
 
 
 def parse_markdown_table(file_path: Path):
@@ -43,11 +51,69 @@ def parse_markdown_table(file_path: Path):
     return rows
 
 
+
+
+def detect_style_nuances(jp_text: str):
+    """
+    Tự động quét các hiện tượng văn phong đặc thù của chương và trích xuất quy chuẩn tương ứng
+    từ style-guide.md (giúp AI không cần mở đọc thủ công file style-guide.md 150 dòng).
+    """
+    nuances = []
+
+    # 1. Phát hiện câu niệm chú ma pháp (Mục 7)
+    chant_patterns = [r'[x✕✖×]', r'[A-Za-z]{3,}\s+[A-Za-z]{3,}', r'詠唱', r'呪文', r'Vaara', r'Retoe', r'Torika']
+    has_chant = any(re.search(p, jp_text) for p in chant_patterns)
+    if has_chant:
+        nuances.append({
+            "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+            "rules": [
+                "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+                "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+                "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+            ]
+        })
+
+    # 2. Phát hiện nói ngọng / thoái lui nhận thức (Mục 1)
+    baby_talk_patterns = [r'でちゅ', r'〜ぁ', r'きょわい', r'しゅごい', r'未来視.*(?:俺|幼児|退行|赤ちゃん|子供)']
+    has_baby_talk = any(re.search(p, jp_text) for p in baby_talk_patterns) or ("未来視" in jp_text and "あいたかった" in jp_text)
+    if has_baby_talk:
+        nuances.append({
+            "title": "👶 QUY CHUẨN NÓI NGỌNG & BIẾN ÂM (Mục 1 style-guide.md)",
+            "rules": [
+                "TUYỆT ĐỐI CẤM dùng dấu gạch nối chia cắt từ (như `cẩ-n thậ-n`, `chà-o`, `mừ-ng`).",
+                "Dùng biến âm phụ âm/vần ngọt ngào và tự nhiên: \"H-hông... sao?\", \"Mừn dề nà ạ!\", \"Nủ ngon ạ!\"."
+            ]
+        })
+
+    # 3. Phát hiện dấu ngoặc vuông kép 『』 (Mục 5)
+    if "『" in jp_text or "』" in jp_text:
+        nuances.append({
+            "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+            "rules": [
+                "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+                "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+            ]
+        })
+
+    # 4. Phát hiện tiếng thét / Gầm rú (ALL CAPS Policy - Mục 2)
+    shout_patterns = [r'雄叫び', r'絶叫', r'叫んだ', r'[！!]{2,}']
+    if any(re.search(p, jp_text) for p in shout_patterns):
+        nuances.append({
+            "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+            "rules": [
+                "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+                "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+            ]
+        })
+
+    return nuances
+
 def match_context(jp_text: str, workspace_root: Path):
     ref_dir = workspace_root / ".agents" / "references"
     chars_file = ref_dir / "characters.md"
     rels_file = ref_dir / "relationships.md"
     gloss_file = ref_dir / "glossary.md"
+    guide_file = ref_dir / "anti-ai-guide.md"
 
     # 1. Quét nhân vật (Characters)
     char_rows = parse_markdown_table(chars_file)
@@ -62,25 +128,21 @@ def match_context(jp_text: str, workspace_root: Path):
         # Tách các biến thể tên tiếng Nhật (qua dấu /, ngoặc đơn)
         jp_names = [clean_name(p) for p in re.split(r'[/()]', jp_names_raw) if clean_name(p)]
         for name in jp_names:
-            # Bỏ qua từ quá ngắn hoặc quá phổ thông như '俺'
             if len(name) >= 2 and name in jp_text:
                 found_chars.append({
                     "jp_raw": cols[0],
                     "vi_name": cols[1],
                     "role": cols[2] if len(cols) > 2 else ""
                 })
-                # Lưu các tên nhận diện để lọc relationship (tách cả tiếng Nhật và tiếng Việt)
                 for n in jp_names:
                     found_char_names.add(n.lower())
-                # Tách các biến thể tên tiếng Việt qua dấu /, ()
                 vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
                 for v in vi_variants:
                     found_char_names.add(v)
                 break
 
-    # Tự động nạp nhân vật chính (MC) từ characters.md (dòng đầu tiên hoặc có chứa 'nhân vật chính')
+    # Tự động nạp MC
     if char_rows:
-        # MC luôn là dòng đầu tiên trong characters.md hoặc dòng có ghi 'nhân vật chính'
         mc_item = None
         for item in char_rows:
             raw_text = " ".join(item.get("cols", [])).lower()
@@ -114,11 +176,9 @@ def match_context(jp_text: str, workspace_root: Path):
         speaker_a = cols[0]
         speaker_b = cols[1]
 
-        # Kiểm tra xem cả A và B có liên quan đến các nhân vật xuất hiện không
         a_match = is_character_relevant(speaker_a, found_char_names)
         b_match = is_character_relevant(speaker_b, found_char_names)
 
-        # Nếu một trong hai bên là Độc giả / Tự thuật (dành cho MC)
         if "tự thuật" in speaker_b.lower() or "độc giả" in speaker_b.lower():
             b_match = True
 
@@ -140,7 +200,6 @@ def match_context(jp_text: str, workspace_root: Path):
         if len(cols) < 2:
             continue
         jp_term_raw = cols[0]
-        # Tách các biến thể thuật ngữ tiếng Nhật
         terms = [clean_term(p) for p in re.split(r'[/()]', jp_term_raw) if clean_term(p)]
         for t in terms:
             if len(t) >= 2 and t in jp_text:
@@ -153,7 +212,11 @@ def match_context(jp_text: str, workspace_root: Path):
                 })
                 break
 
-    return found_chars, found_rels, found_terms
+    # 4. Quét bẫy từ cấm thực tế có trong chương (Anti-AI Traps)
+    found_traps = scan_chapter_traps(jp_text, guide_file)
+
+    nuances = detect_style_nuances(jp_text)
+    return found_chars, found_rels, found_terms, found_traps, nuances
 
 
 def clean_name(text: str) -> str:
@@ -173,7 +236,7 @@ def is_character_relevant(speaker_name: str, found_set: set) -> bool:
     return False
 
 
-def format_markdown_report(chapter_name: str, chars, rels, terms) -> str:
+def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances) -> str:
     out = []
     out.append(f"# BẢNG NGỮ CẢNH TRÍCH XUẤT TỰ ĐỘNG CHO CHƯƠNG: {chapter_name}")
     out.append("> *Dữ liệu được lọc tự động qua so khớp cơ học chính xác 100% với nguyên tác tiếng Nhật.*")
@@ -213,6 +276,30 @@ def format_markdown_report(chapter_name: str, chars, rels, terms) -> str:
         out.append("*Không phát hiện thuật ngữ đặc thù.*")
     out.append("")
 
+    # 4. Bẫy từ cấm thực tế phát hiện trong chương (kèm cột Lý do & Sắc thái)
+    out.append(f"## 4. Bẫy Dịch Máy & Nâng Cấp Từ Vựng Phát Hiện Trong Chương ({len(traps)} bẫy)")
+    out.append("> 🚨 **Main Agent BẮT BUỘC** phải đưa các bẫy thực tế dưới đây vào file `.preflight.json` để khóa trước phương án dịch mộc mạc!")
+    if traps:
+        out.append("| Từ gốc (JP) | Xuất hiện | AI thường tự nâng cấp (CẤM ❌) | Dịch mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
+        out.append("|---|---|---|---|---|---|")
+        for t in traps[:12]:  # Hiển thị tối đa top 12
+            note_display = t['note'] if t['note'] else "Bảo toàn câu chữ mộc mạc theo cẩm nang."
+            out.append(f"| `{t['primary_jp']}` | {t['occurrences']} lần | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
+    else:
+        out.append("*Chương ngắn hoặc không phát hiện bẫy từ cấm cố định từ cẩm nang (AI tự nhận diện bối cảnh tổng quát).*")
+    out.append("")
+
+        # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts)
+    out.append(f"## 5. Lưu Ý Quy Chuẩn Văn Phong Đặc Thù Của Chương ({len(nuances)} cảnh báo)")
+    if nuances:
+        for idx, nu in enumerate(nuances, start=1):
+            out.append(f"### 5.{idx}. {nu['title']}")
+            for r in nu['rules']:
+                out.append(f"- {r}")
+            out.append("")
+    else:
+        out.append("*Văn phong trần thuật tiêu chuẩn, không có cấu trúc dị biệt.*\n")
+
     return "\n".join(out)
 
 
@@ -226,7 +313,6 @@ def main():
         print(f"[ERROR] Không tìm thấy file nguyên tác: {jp_path}")
         sys.exit(1)
 
-    # Tìm workspace root
     current = jp_path.parent
     workspace = current
     while workspace.parent != workspace:
@@ -235,12 +321,11 @@ def main():
         workspace = workspace.parent
 
     jp_text = jp_path.read_text(encoding="utf-8")
-    chars, rels, terms = match_context(jp_text, workspace)
-    report = format_markdown_report(jp_path.name, chars, rels, terms)
+    chars, rels, terms, traps, nuances = match_context(jp_text, workspace)
+    report = format_markdown_report(jp_path.name, chars, rels, terms, traps, nuances)
 
     print(report)
 
 
 if __name__ == "__main__":
     main()
-

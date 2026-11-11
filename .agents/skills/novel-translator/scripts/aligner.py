@@ -16,6 +16,12 @@ import json
 import re
 from pathlib import Path
 
+try:
+    from context_matcher import detect_style_nuances
+except ImportError:
+    sys.path.append(str(Path(__file__).parent))
+    from context_matcher import detect_style_nuances
+
 
 def clean_paragraphs(text: str):
     """Tách văn bản thành danh sách các đoạn không rỗng kèm số dòng ước tính."""
@@ -129,7 +135,13 @@ def main():
             output_path = resources_dir / f"{vi_file.stem}.aligned.json"
         else:
             output_path = vi_file.with_suffix(".aligned.json")
-    output_path.write_text(json.dumps(blocks, ensure_ascii=False, indent=2), encoding="utf-8")
+    nuances = detect_style_nuances(jp_content)
+    payload = {
+        "chapter": vi_file.stem,
+        "style_nuances": nuances,
+        "scenes": blocks
+    }
+    output_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"✅ Đã phân chia thành công {len(blocks)} Scene Blocks song ngữ!")
     print(f"👉 File kết quả: {output_path}")

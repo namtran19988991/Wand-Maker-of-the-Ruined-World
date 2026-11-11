@@ -1,0 +1,81 @@
+{
+  "chapter": 47,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "修得",
+      "ai_risk_escalation": "lĩnh hội, tu luyện (kiếm hiệp / nâng cấp từ vựng)",
+      "mandatory_plain_vietnamese": "học được, nắm được",
+      "rule_reference": "anti-ai-guide.md Table 6"
+    },
+    {
+      "jp_phrase": "特注品",
+      "ai_risk_escalation": "sản phẩm đặt làm riêng (rườm rà, translationese)",
+      "mandatory_plain_vietnamese": "hàng đặt riêng",
+      "rule_reference": "anti-ai-guide.md Table 1"
+    },
+    {
+      "jp_phrase": "天下一",
+      "ai_risk_escalation": "thiên hạ đệ nhất (phong cách kiếm hiệp / cổ trang)",
+      "mandatory_plain_vietnamese": "số một thế giới, giỏi nhất thế giới",
+      "rule_reference": "anti-ai-guide.md Table 2"
+    },
+    {
+      "jp_phrase": "恩恵",
+      "ai_risk_escalation": "ơn huệ, hồng ân (cải lương / nâng cấp từ vựng)",
+      "mandatory_plain_vietnamese": "lợi ích, công dụng",
+      "rule_reference": "anti-ai-guide.md Table 6"
+    },
+    {
+      "jp_phrase": "飽和",
+      "ai_risk_escalation": "chạm ngưỡng quá tải, đạt đến điểm bão hòa (tô vẽ bôi chữ)",
+      "mandatory_plain_vietnamese": "bị quá tải",
+      "rule_reference": "anti-ai-guide.md Table 1 & Table 6"
+    },
+    {
+      "jp_phrase": "統治",
+      "ai_risk_escalation": "ách thống trị (phong kiến / kịch tính hóa)",
+      "mandatory_plain_vietnamese": "sự cai trị, quyền cai quản, cách quản lý",
+      "rule_reference": "anti-ai-guide.md Table 2 & Table 6"
+    },
+    {
+      "jp_phrase": "負傷率",
+      "ai_risk_escalation": "tỷ lệ thương vong (phóng đại chết chóc)",
+      "mandatory_plain_vietnamese": "tỷ lệ bị thương",
+      "rule_reference": "anti-ai-guide.md Table 6"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "『天下一の技術を持つ職人』ではなく『天下一の技術を修得した職人』なのだ。",
+      "zero_padding_check": "Không thêm thán từ hay từ bồi. Giữ nguyên 2 vế đối xứng của câu gốc.",
+      "plain_verb_check": "Dùng 'học được' thay vì 'lĩnh hội'; dùng 'số một thế giới' thay vì 'thiên hạ đệ nhất'.",
+      "length_ceiling_target": "Khống chế trần dung lượng câu dịch dưới 1.2 lần câu gốc.",
+      "locked_vietnamese": "Không phải là \"người thợ sở hữu tay nghề số một thế giới\", mà là \"người thợ học được tay nghề số một thế giới\"."
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "魔力を流し続ければ飽和して杖が壊れる。",
+      "zero_padding_check": "Câu điều kiện 3 nhịp ngắn gọn, không thêm giải thích ngầm hay thán từ.",
+      "plain_verb_check": "Dùng 'bị quá tải', không dùng 'chạm ngưỡng quá tải' hay 'đạt cực hạn'.",
+      "length_ceiling_target": "14 từ tiếng Việt cho 19 ký tự Nhật, đạt chuẩn trần dung lượng.",
+      "locked_vietnamese": "Nếu tiếp tục truyền ma lực, cây gậy sẽ bị quá tải rồi hỏng."
+    },
+    {
+      "scene_block_id": 3,
+      "jp_sentence": "魔道具としての杖の恩恵を最大限に引き出すことが出来る。",
+      "zero_padding_check": "1 mệnh đề trần thuật duy nhất, không thêm phó từ cảm thán.",
+      "plain_verb_check": "Dùng 'lợi ích' thay vì 'ơn huệ' hay 'hồng ân'.",
+      "length_ceiling_target": "Câu dịch mộc mạc 13 từ, bảo toàn dung lượng ngắn gọn.",
+      "locked_vietnamese": "Có thể phát huy tối đa lợi ích của một cây gậy ma cụ."
+    }
+  ],
+  "structural_parity_commitments": {
+    "zero_padding_guarantee": true,
+    "clause_mirroring_guarantee": true,
+    "no_implicit_exposition": true,
+    "no_vocabulary_escalation": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

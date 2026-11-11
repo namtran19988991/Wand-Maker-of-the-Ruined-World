@@ -27,13 +27,22 @@ flowchart TD
 ### Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ Phân Đoạn
 > [!IMPORTANT]
 > **Ranh giới tài liệu & Tối ưu hóa Context (Strict Document Boundary):**
-> 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`) và số dòng tương ứng. **Tuyệt đối KHÔNG đọc thêm file `_jp.txt` hay `.md` riêng lẻ** để tránh làm phình to context window và lãng phí token.
-> 2. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...). Cấu trúc JSON đã được chuẩn hóa tuyệt đối tại `scripts/report-schema.json`. Ngoại lệ duy nhất: Được phép dùng lệnh `run_command` chạy script `sample_extractor.py` để trích xuất bài mẫu bối cảnh.
-> 3. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
+> 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`), số dòng tương ứng và trường `style_nuances` (cảnh báo quy chuẩn văn phong đặc thù của chương).
+> 2. Tuyệt đối **KHÔNG CẦN mở đọc file `anti-ai-guide.md` 200 dòng** vì toàn bộ 209 quy tắc đã được tích hợp tự động qua script Linter.
+> 3. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...).
+> 4. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
 
-1. Main Agent đã phân đoạn song ngữ và tạo file: `.agents/resources/<file_vi>.aligned.json` (chứa toàn bộ 100% các Scene Blocks song ngữ của cả chương, không cắt xén, không bỏ sót).
-2. Subagent sử dụng công cụ `read_file` đọc toàn bộ file `.agents/resources/<file_vi>.aligned.json` để tiến hành đối chiếu trực tiếp.
-3. Nắm bắt ngữ cảnh từng Scene Block: đối chiếu trực tiếp đoạn tiếng Nhật gốc (`jp_text`) với đoạn tiếng Việt tạm dịch (`vi_text`) kèm vị trí dòng chuẩn xác (`vi_start_line`, `vi_end_line`).
+1. **Khởi chạy Radar Tiền Kiểm Song Ngữ:**
+   Dùng công cụ `run_command` chạy ngay:
+   ```bash
+   python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/<file_vi>.aligned.json
+   ```
+   Radar sẽ lập tức chỉ điểm:
+   - Các quy chuẩn văn phong đặc thù cần tuân thủ trong chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2).
+   - Danh sách các Scene Block dính cảnh báo bôi chữ / vượt trần dung lượng (`Length Ceiling > 0.88`).
+   - Danh sách các Scene Block dính từ cấm (nếu có).
+2. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
+3. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling hoặc quy chuẩn niệm chú ma pháp.
 
 ### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Tinh Gọn Sát Gốc
 1. **Kích hoạt Giao thức Suy nghĩ sâu trong `<thought>` (Deep Reflection Protocol):**

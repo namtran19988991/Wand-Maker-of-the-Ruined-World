@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PreflightThinkingReport",
+  "description": "Schema bắt buộc cho file tiền kiểm tư duy Deep Thinking trước khi dịch",
+  "type": "object",
+  "required": [
+    "chapter",
+    "anti_ai_traps_identified",
+    "key_sentences_drill",
+    "structural_parity_commitments"
+  ],
+  "properties": {
+    "chapter": {
+      "type": "integer",
+      "description": "Số thứ tự chương đang dịch"
+    },
+    "anti_ai_traps_identified": {
+      "type": "array",
+      "description": "Danh sách các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy hoặc nâng cấp từ vựng",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "jp_phrase",
+          "ai_risk_escalation",
+          "mandatory_plain_vietnamese",
+          "rule_reference"
+        ],
+        "properties": {
+          "jp_phrase": {
+            "type": "string",
+            "description": "Từ hoặc cụm từ tiếng Nhật gốc có nguy cơ"
+          },
+          "ai_risk_escalation": {
+            "type": "string",
+            "description": "Cách dịch AI thường tự nâng cấp / bôi chữ / sến súa (CẤM DÙNG)"
+          },
+          "mandatory_plain_vietnamese": {
+            "type": "string",
+            "description": "Phương án dịch mộc mạc đời thường khóa trước (BẮT BUỘC)"
+          },
+          "rule_reference": {
+            "type": "string",
+            "description": "Chỉ mục tham chiếu trong anti-ai-guide.md (ví dụ: Table 1, Table 2, Table 6)"
+          }
+        }
+      }
+    },
+    "key_sentences_drill": {
+      "type": "array",
+      "description": "Phẫu thuật tự vấn 5 câu hỏi cho các câu then chốt / phức tạp trong chương",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_block_id",
+          "jp_sentence",
+          "zero_padding_check",
+          "plain_verb_check",
+          "length_ceiling_target",
+          "locked_vietnamese"
+        ],
+        "properties": {
+          "scene_block_id": {
+            "type": "integer",
+            "description": "ID hoặc số thứ tự đoạn / Scene Block chứa câu này"
+          },
+          "jp_sentence": {
+            "type": "string",
+            "description": "Câu văn tiếng Nhật gốc cần phẫu thuật"
+          },
+          "zero_padding_check": {
+            "type": "string",
+            "description": "Kiểm tra Zero-Padding: Đã cắt bỏ những thán từ, phó từ mức độ, liên từ thừa thãi nào?"
+          },
+          "plain_verb_check": {
+            "type": "string",
+            "description": "Kiểm tra động từ/tính từ mộc mạc: Đã triệt tiêu từ Hán-Việt bóng bẩy nào?"
+          },
+          "length_ceiling_target": {
+            "type": "string",
+            "description": "Khống chế trần dung lượng: Ước lượng số từ tiếng Việt so với độ dài câu gốc"
+          },
+          "locked_vietnamese": {
+            "type": "string",
+            "description": "Bản dịch tiếng Việt chuẩn mực đã khóa, dùng trực tiếp khi viết file"
+          }
+        }
+      }
+    },
+    "structural_parity_commitments": {
+      "type": "object",
+      "description": "Cam kết các nguyên tắc cấu trúc bất biến cho chương này",
+      "required": [
+        "no_implicit_exposition",
+        "no_melodrama",
+        "no_onomatopoeia_invention"
+      ],
+      "properties": {
+        "no_implicit_exposition": {
+          "type": "boolean",
+          "description": "Cam kết không tự ý giải nghĩa ngầm làm dài câu"
+        },
+        "no_melodrama": {
+          "type": "boolean",
+          "description": "Cam kết triệt tiêu cảm xúc sến súa, cải lương, kịch tính hóa"
+        },
+        "no_onomatopoeia_invention": {
+          "type": "boolean",
+          "description": "Cam kết không tự bịa thêm từ láy khi bản gốc không có từ tượng thanh"
+        }
+      }
+    }
+  }
+}

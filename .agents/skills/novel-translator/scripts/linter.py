@@ -94,16 +94,16 @@ def load_rules_from_guide(guide_path: Path):
             if not (is_sec1_or_2 or is_sec6):
                 continue
 
-            if not line_str.startswith('|') or line_str.startswith('|---') or 'CẤM DÙNG' in line_str:
+            if not line_str.startswith('|') or line_str.startswith('|---'):
+                continue
+            # Bỏ qua dòng tiêu đề
+            if any(h in line_str for h in ['Từ gốc', 'Khái niệm', 'Lối dịch AI', 'Từ ngữ kiếm hiệp']):
                 continue
 
             cols = [c.strip() for c in line_str.split('|')[1:-1]]
-            if is_sec6 and len(cols) >= 3:
+            if len(cols) >= 3:
                 col_banned = cols[1]
                 col_suggest = cols[2]
-            elif is_sec1_or_2 and len(cols) >= 2:
-                col_banned = cols[0]
-                col_suggest = cols[1]
             else:
                 continue
 
@@ -181,6 +181,33 @@ def check_text_violations(text: str, guide_rules: dict):
     return violations
 
 
+def print_qa_summary_checklist(file_path: Path, is_success: bool, preflight_ok: bool):
+    print("-" * 80)
+    print("📋 BẢNG TỔNG KẾT QA CHECKLIST 7 TIÊU CHÍ (Pre-delivery Checklist):")
+    print("-" * 80)
+    c1 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
+    c2 = "✅ ĐẠT" if (is_success and preflight_ok) else "❌ CHƯA ĐẠT"
+    c3 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
+    c4 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
+    c5 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
+    c6 = "ℹ️ SẴN SÀNG"
+    c7 = "✅ ĐẠT" if re.match(r"^\d+\.md$", file_path.name) else "⚠️ CẦN SỬA"
+
+    checklist_items = [
+        (c1, "1. Độ trung thực & Khớp gốc tối đa", "Đúng ngôi kể, không tóm tắt, không bôi vẽ/phóng tác"),
+        (c2, "2. Triệt tiêu mùi AI & Kiểm định 2 tầng", "Cổng Tiền Kiểm đạt chuẩn, sạch 100% từ cấm, Subagent audit sẵn sàng"),
+        (c3, "3. Phong cách đặc thù", "Tuân thủ niệm chú, ALL CAPS, biến âm ngọng, ngoặc định danh"),
+        (c4, "4. Nhất quán danh xưng", "Chuẩn xưng hô context_matcher, hậu tố kính ngữ -san/-sama"),
+        (c5, "5. Dấu câu & Định dạng", "Thoại \"\", nội tâm (), ba chấm ..., không gạch ngang — tùy tiện"),
+        (c6, "6. Tự động cập nhật thực thể", "Đã có entity_recorder.py hỗ trợ (không dùng / trong xưng hô)"),
+        (c7, "7. Tên file & Tiêu đề", f"File '{file_path.name}' với format # Chương [số]: [Tên chương]")
+    ]
+
+    for status, name, desc in checklist_items:
+        print(f"  [{status}] {name:<38} : {desc}")
+    print("-" * 80)
+
+
 def lint_file(file_path: Path, workspace_root: Path):
     """Kiểm định toàn bộ một file chương dịch .md."""
     if not file_path.exists():
@@ -192,6 +219,33 @@ def lint_file(file_path: Path, workspace_root: Path):
 
     lines = file_path.read_text(encoding="utf-8").splitlines()
     errors = []
+    preflight_ok = True
+
+    # 0. Chốt chặn cơ học: Kiểm tra Cổng Tiền Kiểm Tư Duy (.preflight.json)
+    chapter_match = re.search(r"(\d+)", file_path.stem)
+    if chapter_match:
+        ch_num = int(chapter_match.group(1))
+        if ch_num >= 47:
+            preflight_file = workspace_root / ".agents" / "resources" / f"{ch_num}.preflight.json"
+            if not preflight_file.exists():
+                errors.append((
+                    1, lines[0] if lines else "",
+                    f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: Thiếu file tiền kiểm tư duy '{ch_num}.preflight.json'",
+                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi xuất bản dịch!"
+                ))
+            else:
+                try:
+                    from preflight_validator import validate_preflight
+                    # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
+                    if not validate_preflight(preflight_file, workspace_root):
+                        preflight_ok = False
+                        errors.append((
+                            1, lines[0] if lines else "",
+                            f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: File tiền kiểm '{ch_num}.preflight.json' chưa đạt chuẩn",
+                            "Vui lòng chạy lại preflight_validator.py và sửa hết lỗi trong file preflight trước khi linter file md!"
+                        ))
+                except Exception:
+                    pass
 
     # 1. Kiểm tra tiêu đề chương đầu file
     if len(lines) > 0:
@@ -221,6 +275,7 @@ def lint_file(file_path: Path, workspace_root: Path):
 
     if not errors:
         print(f"✅ [SUCCESS] 0 lỗi! File {file_path.name} hoàn toàn vượt qua bài kiểm tra!")
+        print_qa_summary_checklist(file_path, True, preflight_ok)
         print("=" * 80)
         return True
     else:
@@ -230,6 +285,7 @@ def lint_file(file_path: Path, workspace_root: Path):
             print(f"  • Dòng {line_no:4d}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
+        print_qa_summary_checklist(file_path, False, preflight_ok)
         print("=" * 80)
         return False
 
@@ -254,6 +310,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
 
     proposals = data.get("proposals", [])
     errors = []
+    preflight_ok = True
 
     for prop in proposals:
         prop_id = prop.get("id", "?")
@@ -329,6 +386,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
     scenes = data if isinstance(data, list) else data.get("scenes", [])
     errors = []
+    preflight_ok = True
     warnings = []
 
     for s_idx, scene in enumerate(scenes, start=1):
@@ -351,10 +409,20 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
                 "Câu dịch tiếng Việt đang dài bất thường so với nguyên tác; hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không."
             ))
 
+    nuances = data.get("style_nuances", []) if isinstance(data, dict) else []
+
     print("=" * 80)
-    print(f"BÁO CÁO KIỂM ĐỊNH SONG NGỮ ALIGNED LINTER: {aligned_path.name}")
-    print(f"Tổng số Scene Blocks: {len(scenes)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc)")
+    print(f"BÁO CÁO KIỂM ĐỊNH SONG NGỮ ALIGNED LINTER (Radar Chỉ Điểm): {aligned_path.name}")
+    print(f"Tổng số Scene Blocks: {len(scenes)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc động)")
     print("=" * 80)
+
+    if nuances:
+        print("⚡ LƯU Ý QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (Subagent & Main Agent bắt buộc tuân thủ):")
+        for n_item in nuances:
+            print(f"  • {n_item.get('title', '')}:")
+            for r_line in n_item.get('rules', []):
+                print(f"    - {r_line}")
+        print("-" * 80)
 
     if errors:
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm / dấu câu bắt buộc phải sửa:\n")

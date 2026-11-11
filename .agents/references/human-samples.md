@@ -14,7 +14,7 @@
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu) |
-| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Tiếng gọi trong sương) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn sắc sảo thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
 
@@ -369,37 +369,39 @@
 
 ---
 
-## 14. Khắc Họa Ma Thú Đời Thường, Độc Thoại Thực Dụng & Thoại Trẻ Em Tự Nhiên (Chương 44)
+## 14. Khắc Họa Ma Thú & Trẻ Em Đời Thường, Xưng Hô Tự Nhiên & Khẩu Ngữ Độc Thoại (Chương 44 - 45)
 
-*Phân cảnh Kenshi dắt ba con kỳ giông lửa đi dạo, độc thoại khi nghe tiếng bé gái gọi người thân trong sương mù và nhận diện mầm non của Hoa Phù Thủy.*
+*Phân cảnh Kenshi dắt ba con kỳ giông lửa đi dạo, nhận diện mầm non của Hoa Phù Thủy, nỗi sợ bị ăn thịt và màn chạm trán giữa bé Fuyou cùng Lam Phù Thủy.*
 
 - **Bản gốc (JP):**
   > しっかり群れの序列を理解している火蜥蜴たちは、散歩していると決して俺の前を歩かない。後ろをちょこちょこついて来る。
   > 一番態度がデカいツバキはバッタを追いかけて前脚で捕まえているし、好奇心旺盛なモクタンはチョウチョを追ったりタンポポの綿毛に火を吹いてみたりと忙しない。のんびり屋のセキタンは遅れがちなので、たびたびツバキに尻尾をつつかれ急かされていた。
-  > ...俺はたっぷり数分かけて知らん人に会うための勇気を振り絞り、念のためにモクタンとセキタンを火炎放射器代わりに両手に持ち、声のする方へ向かった。
-  > 迷子の子供は青梅線の線路まで案内してやり、都心部に続く方向を教えてやれば十分だろう。自宅に辿り着けるかまでは知らん。そこまで責任は持てない。
   > ...「あーっ！　おじさんだー！　やっとみつけた！」
-  > 女の子は不安そうな表情から一変、パッと顔を輝かせ嬉しそうに駆け寄ってくる。
-  > 俺は腰を抜かすほど驚いた。
-  > あれぇええええええええええ！？
-  > お前、花の魔女のとこの子株じゃん！？
-  > どうしてここに！？
+  > ...「おじさん、ずーっとさがしてたんだからね。あいたかったんだから♡」
+  > スーッと血の気が引いた。花の魔女は人を喰うという話が頭を過ぎる。親が親なら、子も子だ。
+  > ...俺とフヨウの間に飛び込んで急停止し突風を吹き散らし、フヨウにキュアノスの先端をビタリと向けたところで鬼気迫る迫力は萎んだ。
+  > ...視線に気付いたフヨウは青の魔女様にしっかり向き直り、花びらのスカートをちょこんと持って挨拶カーテシーをする。
+  > 「アオのまじょ。わたしのなまえはフヨウ！　１さいです。いいこですっ」
+  > 「……ああ、うん。青の魔女です。自己紹介できて偉いね」
+  > 「えへ」
 
 - **Bản dịch chuẩn người dịch (VI):**
   > Đám kỳ giông lửa hiểu rất rõ thứ bậc trong đàn, khi đi dạo chúng tuyệt đối không bao giờ bước trước tôi. Cả ba đứa lon ton lẽo đẽo theo sau lưng.
   > Tsubaki vênh váo nhất thì đuổi theo cào cào rồi lấy chân trước vồ, Mokutan hiếu kỳ thì hết đuổi theo bướm lại thử khè lửa vào bông bồ công anh không ngơi nghỉ, còn Sekitan lề mề hay rớt lại phía sau nên thỉnh thoảng lại bị Tsubaki lấy đuôi chọc để thúc giục.
-  > ...Tôi đã phải mất mấy phút để lấy hết can đảm đối mặt với người lạ, để cho chắc ăn thì cầm Mokutan và Sekitan trên hai tay làm súng phun lửa, rồi bước về phía phát ra tiếng gọi.
-  > Chỉ cần dẫn đứa trẻ lạc này ra đường ray tuyến Ome rồi chỉ cho con bé hướng đi về phía trung tâm thủ đô là đủ rồi. Còn chuyện nó có về được tận nhà hay không thì tôi chịu. Tôi không thể gánh vác trách nhiệm đến mức ấy.
   > ..."A! Chú kìa! Cuối cùng cũng tìm thấy rồi!"
-  > Vẻ bất an trên mặt cô bé nhanh chóng biến mất, gương mặt bừng sáng rồi vui vẻ chạy ùa về phía tôi.
-  > Tôi kinh ngạc đến mức bủn rủn cả chân.
-  > Hảảảảảảảảảảảả!?
-  > Nhóc là mầm non bên chỗ Hoa Phù Thủy mà!?
-  > Sao lại ở đây!?
+  > ..."Chú ơi, con tìm chú mãi đó. nhớ chú lắm♡"
+  > Máu trong người tôi lập tức lạnh ngắt. Chuyện Hoa Phù Thủy ăn thịt người bỗng thoáng qua trong đầu. Đúng là mẹ nào con nấy mà.
+  > ...Cô ấy phóng tới chắn giữa tôi và Fuyou rồi phanh gấp làm gió thổi thốc tứ phía, nhưng vừa chĩa thẳng đầu trượng Kyanos vào người Fuyou thì khí thế dữ dội bỗng xẹp xuống.
+  > ...Nhận ra ánh nhìn đó, Fuyou lập tức quay thẳng người về phía Lam Phù Thủy-sama, khẽ nhấc tà váy cánh hoa rồi duyên dáng nhún chào.
+  > "Lam Phù Thủy ơi. Tên con là Fuyou! Con 1 tuổi. Con là bé ngoan ạ."
+  > "...À, ừ. Ta là Lam Phù Thủy. Biết tự giới thiệu bản thân là giỏi lắm."
+  > "Ehehe."
 
 - **Điểm sáng người dịch cần học tập:**
   - **Khắc họa tính cách sinh vật mộc mạc, giàu sức gợi:** `態度がデカい` dịch là *"vênh váo nhất"* thay vì dịch sách vở *"trịch thượng"*; `好奇心旺盛` dịch gãy gọn là *"hiếu kỳ"*; `火を吹いて` dịch cực đắt là *"khè lửa"* thay vì "thổi lửa"; `のんびり屋` dịch là *"lề mề"*.
-  - **Khẩu ngữ độc thoại thực dụng, hóm hỉnh:** `知らん人に会うための勇気を振り絞り` dịch là *"mất mấy phút để lấy hết can đảm đối mặt với người lạ"*; `念のために` dịch thành khẩu ngữ đời thường *"để cho chắc ăn thì..."* thay vì rập khuôn *"phòng hờ"*.
-  - **Thoại trẻ con tự nhiên, không bồi từ thừa:** `やっとみつけた` dịch ngắn gọn, hồn nhiên: *"Cuối cùng cũng tìm thấy rồi!"*, không tự ý bồi thêm xưng hô "cháu - chú" làm câu thoại nặng nề, lê thê.
+  - **Xưng hô và ngữ khí trẻ con tự nhiên, đáng yêu:** Bé 1 tuổi xưng "con - chú", dùng từ cảm thán ngây thơ (`Ehehe`, `Uwa`, `Ể`) thay cho tiếng cười gượng gạo kiểu văn xuôi (`Hi hi`, `Ơ`); câu nhõng nhẽo mộc mạc *"nhớ chú lắm"* thay vì dịch phóng đại sáo rỗng (*"nhớ muốn chết luôn"*).
+  - **Bảo tồn trọn vẹn ngữ nghĩa gốc, tránh bôi chữ (Zero-Padding):** `スーッと血の気が引いた` dịch sát nghĩa chân thực là *"Máu trong người tôi lập tức lạnh ngắt"* thay vì lạm dụng thành ngữ sáo rỗng (*"Mặt cắt không còn một giọt máu"*); `確かな血の繋がりが見えた` dịch gãy gọn *"có thể nhìn thấy rõ mối liên hệ huyết thống"* thay vì bôi chữ (*"mối dây huyết thống không thể lẫn vào đâu được"*).
+  - **Bài trừ tiếng lóng mạng bỗ bã:** `爆速で` dịch là *"trong chớp mắt"*, tuyệt đối cấm dùng tiếng lóng thô (*"tốc độ bàn thờ"*); `鬼気迫る迫力は萎んだ` dịch mộc mạc *"khí thế dữ dội bỗng xẹp xuống"* thay vì tô vẽ (*"khí thế hừng hực bỗng chốc xẹp lép"*).
+  - **Giữ kính ngữ tinh tế & động từ cử chỉ mềm mại:** Lời dẫn chuyện của Kenshi chêm kính ngữ hóm hỉnh `Lam Phù Thủy-sama` (`青の魔女様`); động từ cử chỉ mềm mại, dịu dàng: *"duyên dáng nhún chào"* cho `挨拶カーテシー`, *"nhẹ nhàng gạt ra"* thay vì thô bạo *"gạt phắt"*.
 
 ---

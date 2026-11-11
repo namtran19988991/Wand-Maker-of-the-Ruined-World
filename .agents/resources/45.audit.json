@@ -1,0 +1,88 @@
+{
+  "agent": "novel-editor",
+  "chapter": 45,
+  "summary": "Bản dịch Chương 45 tái hiện sinh động không khí hài hước, đáng yêu của bé Fuyou cùng các màn đối đáp dí dỏm. Tuy nhiên, văn bản còn sót một số lỗi dịch máy đơ cứng ('ứng viên lãnh địa', 'một cách...'), vi phạm từ cấm ('cho xem', 'trần đời'), lạm dụng tiếng lóng mạng bỗ bã ('tốc độ bàn thờ'), thành ngữ cổ trang ('ghi lòng tạc dạ') và dịch nhầm đại từ chủng tộc ('giống loài chúng ta'). Các đề xuất tập trung tinh gọn câu chữ, chuẩn hóa thuật ngữ và bảo toàn trọn vẹn ngữ khí mộc mạc của nguyên tác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Dù lớn nhanh như thổi nhưng khuôn mặt con bé lại giống Hoa Phù Thủy như đúc, nhìn là thấy ngay mối dây huyết thống không thể lẫn vào đâu được.",
+      "proposed_text": "Dù lớn nhanh như thổi nhưng khuôn mặt con bé lại giống Hoa Phù Thủy như đúc, thấy rõ cùng một dòng máu.",
+      "reason": "Bản dịch bôi chữ lê thê cho cụm '確かな血の繋がりが見えた' thành 'nhìn là thấy ngay mối dây huyết thống không thể lẫn vào đâu được'. Đề xuất tinh gọn, trả lại nhịp văn gãy gọn của nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (01-translation-core.md)"
+    },
+    {
+      "id": 2,
+      "line_approx": 49,
+      "current_text": "Con cái của giống loài chúng ta lớn với tốc độ khác xa so với con người nhỉ.",
+      "proposed_text": "Con non thuộc giống loài của ta dường như lớn với tốc độ khác xa so với con người nhỉ.",
+      "reason": "Dịch sai đại từ '私の種族' (giống loài của ta) thành 'giống loài chúng ta'. Kenshi là con người thuần túy, việc dịch 'chúng ta' vừa gây mâu thuẫn trực tiếp với vế so sánh sau ('khác xa so với con người') vừa làm sai lệch thân phận nhân vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Sai lệch ngữ nghĩa; anti-ai-guide.md: Quy tắc đại từ loại trừ"
+    },
+    {
+      "id": 3,
+      "line_approx": 63,
+      "current_text": "Cần phải gấp rút chuyển con bé đến một ứng viên lãnh địa chất lượng, thích hợp để cắm rễ và sống trọn cả đời.",
+      "proposed_text": "Cần phải gấp rút chuyển con bé đến một vùng đất tiềm năng lý tưởng, thích hợp để cắm rễ và sống trọn cả đời.",
+      "reason": "'良質な縄張り候補地' bị dịch máy thô cứng (word-by-word) thành 'ứng viên lãnh địa chất lượng'. Trong tiếng Việt, 'ứng viên' chỉ dùng cho con người; địa điểm dự kiến làm căn cứ/lãnh địa phải dùng 'vùng đất tiềm năng' hoặc 'địa điểm lý tưởng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 84,
+      "current_text": "Ta đoán chắc là qua tháng đầu tiên con bé sẽ bắt đầu trốn viết thư cho xem.",
+      "proposed_text": "Ta đoán chắc chỉ qua tháng đầu tiên là con bé sẽ bắt đầu lười viết thư đấy.",
+      "reason": "Vi phạm từ cấm tuyệt đối 'cho xem' (Bảng 1 của anti-ai-guide.md). Câu gốc chỉ trần thuật 'サボりはじめると思うので', bản dịch đã tự ý bồi thêm đuôi cảm thán rập khuôn của AI.",
+      "reference": "anti-ai-guide.md: Bảng 1 (Bài trừ văn dịch máy)"
+    },
+    {
+      "id": 5,
+      "line_approx": 126,
+      "current_text": "\"Ơ, thật ạ!? Hoan hô! Cháu thích chú nhất trần đời♡\"",
+      "proposed_text": "\"Ơ, thật ạ!? Hoan hô! Cháu thích chú nhất luôn♡\"",
+      "reason": "Bản dịch tự chèn từ bồi sến sẩm 'nhất trần đời' phóng đại cảm xúc trẻ con (vi phạm Bảng 1 & 2 của anti-ai-guide.md: cấm dùng 'cõi đời, trần đời'). Câu gốc 'おじさんだいすきー♡' chỉ là lời reo vui hồn nhiên của bé gái.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác; anti-ai-guide.md: Bảng 1 & 2"
+    },
+    {
+      "id": 6,
+      "line_approx": 141,
+      "current_text": "Được cứu mạng rồi ghi lòng tạc dạ thì tôi hiểu, nhưng thế mà cũng thích được à?",
+      "proposed_text": "Được cứu mạng nên mang ơn thì tôi hiểu, nhưng thế mà cũng thích được à?",
+      "reason": "Dùng thành ngữ Hán-Việt sáo rỗng 'ghi lòng tạc dạ' mang phong vị phim cổ trang cho cụm từ đời thường '恩に着る' (mang ơn / biết ơn), làm mất chất giọng độc thoại tỉnh queo, mộc mạc của Kenshi.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Cổ trang; anti-ai-guide.md: Bảng 2"
+    },
+    {
+      "id": 7,
+      "line_approx": 147,
+      "current_text": "từ bên kia con đường, Hiyori đang siết chặt trượng Kyanos lao tới với tốc độ bàn thờ.",
+      "proposed_text": "từ bên kia con đường, Hiyori đang siết chặt trượng Kyanos lao tới trong chớp mắt.",
+      "reason": "Tự ý chèn tiếng lóng mạng bỗ bã 'tốc độ bàn thờ' không có trong nguyên tác ('爆速で'). Vi phạm quy định về bảo tồn văn phong mộc mạc của tác giả, không được gán ghép ngôn từ giang hồ mạng làm méo mó tác phẩm.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác; 02-anti-ai-style.md Mục 1"
+    },
+    {
+      "id": 8,
+      "line_approx": 154,
+      "current_text": "\"Oa, cây trượng đẹp quá... A! Có cả thư cho Phù Thủy Lam nữa này. Của cô đây ạ!\"",
+      "proposed_text": "\"Oa, cây trượng đẹp quá... A! Có cả thư cho Lam Phù Thủy nữa này. Của cô đây ạ!\"",
+      "reason": "Đảo lộn định danh nhân vật thành 'Phù Thủy Lam', vi phạm tính nhất quán của thuật ngữ 'Lam Phù Thủy' (青の魔女) đã được chuẩn hóa trong toàn bộ tác phẩm.",
+      "reference": "Trụ cột 1: Chuẩn hóa thuật ngữ & định danh nhân vật"
+    },
+    {
+      "id": 9,
+      "line_approx": 162,
+      "current_text": "Hiyori nhìn chăm chăm Fuyou bằng ánh mắt đầy nghi hoặc. Nhận ra ánh nhìn đó, Fuyou lập tức quay thẳng người về phía ngài Lam Phù Thủy, khẽ nhấc tà váy cánh hoa rồi nhún gối chào một cách điệu đà.\n\n\"Phù Thủy Lam ơi. Tên cháu là Fuyou! Cháu 1 tuổi. Cháu là bé ngoan ạ.\"",
+      "proposed_text": "Hiyori nhìn chăm chăm Fuyou bằng ánh mắt đầy nghi hoặc. Nhận ra ánh nhìn đó, Fuyou lập tức quay thẳng người về phía ngài Lam Phù Thủy, khẽ nhấc tà váy cánh hoa nhún gối chào.\n\n\"Lam Phù Thủy ơi. Tên cháu là Fuyou! Cháu 1 tuổi. Cháu là bé ngoan ạ.\"",
+      "reason": "Bỏ cấu trúc dịch máy rập khuôn 'một cách...' và tính từ tự bôi vẽ 'điệu đà' cho động tác chào curtsy; đồng thời sửa 'Phù Thủy Lam' thành 'Lam Phù Thủy' cho đồng bộ thuật ngữ.",
+      "reference": "Trụ cột 1: Cấm Translationese; Trụ cột 2: Cấm bôi vẽ tính từ thừa"
+    },
+    {
+      "id": 10,
+      "line_approx": 182,
+      "current_text": "Tôi gạt phắt mấy sợi dây leo đang lén lút bò lên tay mình, ra hiệu cho đám kỳ giông lửa rồi rảo bước về nhà.",
+      "proposed_text": "Tôi nhẹ nhàng gạt mấy sợi dây leo đang len lén bò lên tay mình ra, ra hiệu cho đám kỳ giông lửa rồi rảo bước về nhà.",
+      "reason": "Dịch sai sắc thái từ 'そーっと' (nhẹ nhàng, khẽ khàng) thành 'gạt phắt' (mạnh bạo, dứt khoát). Kenshi vừa tự nhủ phải cẩn thận tránh làm Fuyou bị thương kẻo Hoa Phù Thủy nổi điên, nên động tác của anh phải là nhẹ nhàng gạt ra; dịch 'gạt phắt' mâu thuẫn trực tiếp với tâm lý cẩn trọng của nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong và sắc thái nhân vật nguyên tác"
+    }
+  ]
+}
+

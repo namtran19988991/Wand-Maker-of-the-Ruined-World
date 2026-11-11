@@ -63,6 +63,8 @@
 | Moeka | Shirokarasu | em | Boss | Cận vệ trung thành tuyệt đối, phục tùng mọi mệnh lệnh ngầm của Shirokarasu mà không cần thắc mắc. |
 | 石矢 (Ishiya) | Lam Phù Thủy | tôi (私) | Lam Phù Thủy-sama | Bác sĩ ma pháp khám bệnh, cung kính và giữ kẽ trước phù thủy cấp cao. |
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
-| Mầm non của Hoa Phù Thủy | Oori Kenshi (Tôi) | cháu | chú | Tính tình ngây thơ, mừng rỡ khi tìm thấy Kenshi; gọi Kenshi là "chú" (おじさん). |
-| Oori Kenshi (Tôi) | Mầm non của Hoa Phù Thủy | chú | nhóc | Bàng hoàng kinh ngạc khi thấy đứa trẻ nửa người nửa thực vật của Hoa Phù Thủy tìm đến tận Okutama. |
+| Fuyou (Mầm non của Hoa Phù Thủy) | Oori Kenshi (Tôi) | con | chú | Tính tình ngây thơ, quấn quýt và quý mến Kenshi; gọi Kenshi là "chú" (おじさん), xưng "con" (hoặc tự xưng "người ta"); chuyển tới cắm rễ tại Okutama. |
+| Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | chú | nhóc | Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama; độc thoại gọi là "con bé", "con bé mầm non". |
+| Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | con | Phù Thủy Lam | Lễ phép chào hỏi curtsy kiểu tiểu thư; gọi là "Phù Thủy Lam" (アオのまじょ), tự xưng "con". |
+| Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | ta | con | Ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp xưng "anh" (hoặc "anh đây"), gọi "mấy đứa" (khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa"). |

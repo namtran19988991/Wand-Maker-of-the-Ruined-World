@@ -55,3 +55,4 @@
 | 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenshi. |
 | フヨウ / 花の魔女の子株 (Fuyou / Hana no Majo no Kokabu) | Fuyou / Mầm non của Hoa Phù Thủy | Con gái thứ hai của Hoa Phù Thủy; tên đặt theo hoa phù dung (芙蓉); mang hình hài bé gái với nửa thân trên là người, nửa thân dưới là lá và cánh hoa; tóc xanh dài cài hoa đỏ; được mẹ gửi đến Okutama để cắm rễ và sống cùng Kenshi. |
 | 清水 (Shimizu) | Shimizu | Nhân viên thuộc tổ truyền tin của Tiên Tri Pháp Sư tại Tòa thị chính quận Bunkyo. |
+| 木和田 | **Kiwada** | Nữ phù thủy nửa người nửa ngựa của Băng Arataki, khoảng 40 tuổi, cầm ma thạch dùng đao và không hành ma pháp |

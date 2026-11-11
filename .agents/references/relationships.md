@@ -68,3 +68,5 @@
 | Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | con | Phù Thủy Lam | Lễ phép chào hỏi curtsy kiểu tiểu thư; gọi là "Phù Thủy Lam" (アオのまじょ), tự xưng "con". |
 | Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | ta | con | Ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp xưng "anh" (hoặc "anh đây"), gọi "mấy đứa" (khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa"). |
+| Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
+| Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |

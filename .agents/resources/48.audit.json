@@ -1,143 +1,95 @@
 {
   "agent": "novel-editor",
   "chapter": 48,
-  "summary": "Chương 48 thể hiện tốt không khí hài hước châm biếm xen lẫn trận chiến ma pháp kịch tính giữa Long Phù Thủy và Kiwada. Tuy nhiên, bản dịch còn dính lỗi ngữ pháp chủ ngữ treo (Dangling modifier) ở cảnh chạm trán, cấu trúc dịch máy rập khuôn 'một cách...', từ sáo rỗng bóng bẩy ('nâng tầm'), cùng một số chỗ bồi từ kịch tính hóa và lặp từ trong các câu liền kề.",
+  "summary": "Bản dịch Chương 48 nhìn chung truyền tải tốt sự kịch tính và hài hước của trận chiến. Tuy nhiên, vẫn còn một số điểm cần tinh chỉnh: vi phạm quy chuẩn hậu tố '-san' của Zaizen, dịch nhầm nghĩa ngữ cảnh ('後には' thành 'phía sau'), chêm thành ngữ tô vẽ không có trong bản gốc ('như ngàn cân treo sợi tóc', 'như trời giáng'), dùng từ kiếm hiệp cổ trang ('Khá khen cho cái miệng đấy', 'ngâm xướng câu chú') và dịch lệch sắc thái câu ủy quyền 'よきに計らえ'.",
   "proposals": [
     {
       "id": 1,
-      "line_approx": 7,
-      "current_text": "Bên trong hang động khổng lồ được đào bên sườn một con đập vỡ, Long Phù Thủy đang ngậm ngùi ăn từng khối Gremlin. Trước cảnh Long Phù Thủy ngập ngừng không nỡ nuốt mớ báu vật lấp lánh cất công gom góp bấy lâu, cấp phó của cô là Zaizen Kintarou, một gã đàn ông hơi đẫm người, không ngừng thúc giục.",
-      "proposed_text": "Bên trong hang động khổng lồ khoét bên sườn con đập vỡ, Long Phù Thủy đang ngậm ngùi ăn Gremlin. Thấy cô cứ tiếc rẻ chẳng nỡ nuốt mớ báu vật lấp lánh cất công gom góp bấy lâu, cấp phó Zaizen Kintarou, một gã hơi đẫm người, liền liên tục giục giã.",
-      "reason": "Khắc phục thể bị động dịch máy 'được đào', bỏ từ đệm tự thêm 'từng khối' không có trong nguyên tác; đồng thời tinh gọn cấu trúc câu ghép lê thê 'Trước cảnh... không ngừng thúc giục' thành câu văn gãy gọn, đúng nhịp trần thuật của tác giả.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+      "line_approx": 15,
+      "current_text": "Rồng ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy thành dạng sền sệt, rồi luân chuyển lượng Gremlin tan chảy đó đi khắp toàn thân để tự cường hóa bản thân.",
+      "proposed_text": "Rồng ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy thành dạng sền sệt, rồi luân chuyển lượng Gremlin tan chảy đó đi khắp toàn thân để tự cường hóa.",
+      "reason": "Loại bỏ từ bồi lặp nghĩa 'tự... bản thân' (自己強化を行う事ができる), giúp câu văn gãy gọn và chính xác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (Zero-Padding Mandate)"
     },
     {
       "id": 2,
-      "line_approx": 15,
-      "current_text": "Rồng có thể ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy chúng thành dạng sền sệt, rồi luân chuyển lượng Gremlin đã tan chảy đó đi khắp toàn thân để tự cường hóa bản thân. Đòn hơi thở trở nên uy lực hơn, tốc độ bay tăng lên, sức mạnh cơ bắp cũng gia tăng. Từ độ nhanh nhẹn, thị lực bắt chuyển động cho đến khả năng kháng ma pháp, gần như mọi năng lực thể chất đều được nâng tầm. Đó là lý do vì sao loài rồng được xếp vào hàng ngũ những chủng loài mạnh nhất trong số các ma vật.",
-      "proposed_text": "Rồng có thể ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy chúng thành dạng sền sệt, rồi dẫn lượng Gremlin tan chảy đi khắp cơ thể để tự cường hóa. Đòn hơi thở trở nên uy lực hơn, tốc độ bay tăng lên, sức mạnh cơ bắp cũng gia tăng. Từ độ nhanh nhẹn, thị lực bắt chuyển động cho đến khả năng kháng ma pháp, gần như mọi năng lực thể chất đều được tăng cường toàn diện. Đó là lý do loài rồng được xếp vào hàng ngũ những loài ma vật mạnh nhất.",
-      "reason": "Lược bỏ lỗi lặp nghĩa translationese 'tự... bản thân', thay thế từ AI-ism bóng bẩy 'nâng tầm' bằng 'tăng cường toàn diện' sát với gốc (底上げされる), và tinh giản từ ghép lai 'chủng loài' thành 'loài'.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+      "line_approx": 23,
+      "current_text": "Zaizen tìm đủ mọi cách dỗ dành dỗ ngọt Long Phù Thủy.",
+      "proposed_text": "Zaizen tìm đủ mọi cách dỗ dành Long Phù Thủy.",
+      "reason": "Gốc tiếng Nhật chỉ là '宥めすかす' (dỗ dành), việc dùng chuỗi từ kép 'dỗ dành dỗ ngọt' gây thừa thãi, rườm rà.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Zero-Padding Mandate)"
     },
     {
       "id": 3,
-      "line_approx": 29,
-      "current_text": "Long Phù Thủy vừa tự nhủ với bản thân vừa ráng nuốt cho đủ lượng Gremlin cần thiết. Gremlin bắt đầu luân chuyển khắp cơ thể khổng lồ, những lớp vảy đỏ tỏa ra ánh sáng ma pháp mờ ảo, cảm giác áp bức tỏa ra càng thêm nặng nề.",
-      "proposed_text": "Long Phù Thủy vừa tự nhủ vừa ráng nuốt cho đủ lượng Gremlin cần thiết. Gremlin bắt đầu luân chuyển khắp cơ thể đồ sộ, lớp vảy đỏ tỏa ra ánh ma pháp mờ ảo, khí thế áp bức càng thêm nặng nề.",
-      "reason": "Bỏ lặp nghĩa 'tự nhủ với bản thân', tinh gọn cụm từ bôi chữ 'cảm giác áp bức tỏa ra càng thêm nặng nề' thành 'khí thế áp bức càng thêm nặng nề', vừa vặn với dung lượng ý của cụm từ gốc (威圧感が増す).",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+      "line_approx": 47,
+      "current_text": "\"Khá khen cho cái miệng đấy. Ngươi quả là một phù thủy rắc rối. Nhưng ngươi nghĩ mình thắng nổi một kẻ nắm giữ ma thạch như ta sao? Ta nói thật lòng đấy, đầu hàng đi. Ta sẽ nói giúp một tiếng với tổ trưởng để đối đãi hậu hĩnh với ngươi. Cả đám tùy tùng đằng kia nữa. Một thế giới bị bạo lực chi phối, ngươi thích mà đúng không?\"",
+      "proposed_text": "\"Mạnh miệng gớm nhỉ. Ngươi quả là một phù thủy rắc rối. Nhưng ngươi nghĩ mình thắng nổi một kẻ cầm ma thạch như ta sao? Ta nói thật lòng đấy, đầu hàng đi. Ta sẽ nói giúp một tiếng với tổ trưởng để đối đãi hậu hĩnh với ngươi. Cả đám tùy tùng đằng kia nữa. Một thế giới bị bạo lực chi phối, ngươi thích mà đúng không?\"",
+      "reason": "Cụm 'Khá khen cho cái miệng đấy' mang phong vị phim chưởng cổ trang/kiếm hiệp Trung Quốc, không đúng với ngữ khí yakuza hiện đại của Kiwada ('言うねぇ' = Mạnh miệng gớm nhỉ / To mồm đấy).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang (anti-ai-guide.md Bảng 2)"
     },
     {
       "id": 4,
-      "line_approx": 35,
-      "current_text": "Chuẩn bị xong xuôi, Long Phù Thủy lững thững bước ra khỏi tổ. Dẫn theo đội cảnh vệ đang túc trực bên ngoài hướng về phía ranh giới tỉnh Saitama, một nữ phù thủy từ sân vận động Belluna Dome đã sập hoàn toàn phần mái che đang tiến lại gần.",
-      "proposed_text": "Chuẩn bị xong xuôi, Long Phù Thủy lững thững bước ra khỏi tổ. Vừa dẫn theo đội cảnh vệ túc trực bên ngoài tiến về phía ranh giới tỉnh Saitama, cô thấy một nữ phù thủy đang đi tới từ sân vận động Belluna Dome đã sập nát toàn bộ mái che.",
-      "reason": "Sửa lỗi ngữ pháp chủ ngữ treo (Dangling modifier) nghiêm trọng khiến người đọc hiểu nhầm Kiwada là người dẫn đầu đội cảnh vệ, khôi phục lại chủ thể hành động chính xác của Long Phù Thủy đúng theo nguyên tác (向かうと... やってきた).",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+      "line_approx": 63,
+      "current_text": "Giữa bầu không khí ngột ngạt căng thẳng như ngàn cân treo sợi tóc, đám cảnh vệ cùng Zaizen lùi lại phía sau rồi thì thào to nhỏ với nhau.",
+      "proposed_text": "Giữa bầu không khí căng thẳng ngột ngạt, chực chờ bùng nổ, đám cảnh vệ cùng Zaizen lùi lại phía sau rồi thì thào với nhau.",
+      "reason": "Bản gốc '一触即発の張りつめた空気' chỉ là không khí căng thẳng chực bùng nổ, việc tự ý chèn thêm thành ngữ 'như ngàn cân treo sợi tóc' và bồi cụm 'thì thào to nhỏ' làm câu văn sáo rỗng, lê thê.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
     },
     {
       "id": 5,
-      "line_approx": 63,
-      "current_text": "Giữa bầu không khí căng thẳng nghẹt thở như thể chỉ chực chờ bùng nổ, đám cảnh vệ cùng Zaizen lại lùi dần về phía sau rồi thì thầm to nhỏ với nhau.",
-      "proposed_text": "Giữa bầu không khí nghẹt thở căng như dây đàn, đám cảnh vệ cùng Zaizen lại lùi dần ra sau rồi thì thầm to nhỏ với nhau.",
-      "reason": "Cắt bỏ chuỗi tính từ bồi đắp dồn dập 'căng thẳng nghẹt thở như thể chỉ chực chờ bùng nổ' làm câu văn lê thê, cô đọng lại thành 'nghẹt thở căng như dây đàn' vừa vặn với dung lượng gốc (息のつまる一触即発の張りつめた空気).",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+      "line_approx": 95,
+      "current_text": "Trước mặt Kiwada là cú húc như trời giáng của con golem. Phía sau lưng là cơn sóng thần thiêu đốt rực lửa.",
+      "proposed_text": "Trước mặt Kiwada là cú húc đầy uy lực của con golem. Phía sau lưng là cơn sóng thần thiêu đốt rực lửa.",
+      "reason": "Bản gốc chỉ dùng tính từ mộc mạc '強力なゴーレムの突進', bản dịch tự ý phóng đại bằng thành ngữ 'như trời giáng' làm sai lệch phong cách mộc mạc của tác giả.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ (Plain Verb & Adjective Principle)"
     },
     {
       "id": 6,
-      "line_approx": 71,
-      "current_text": "\"Hả?! Zaizeeennnn! Ngươi dám phản bội ta đấy à?! Mày cứ nhớ mặt đấy nhé!\"",
-      "proposed_text": "\"Hả?! Zaizeeennnn! Dám phản bội ta đấy à?! Ngươi cứ nhớ mặt đấy nhé!\"",
-      "reason": "Khắc phục sự xung đột đại từ xưng hô trong cùng một câu thoại ('Ngươi dám...' chuyển đột ngột sang 'Mày cứ...'), thống nhất đại từ bề trên 'ta - ngươi' mang sắc thái giận dỗi trẻ con của Long Phù Thủy.",
-      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+      "line_approx": 147,
+      "current_text": "\"Ở cự ly này, nhát chém của ta còn nhanh hơn hơi thở lửa của ngươi nhiều. Ngươi cũng chẳng cắn tới được đâu nhỉ? Lẽ dĩ nhiên, ta cũng sẽ không cho ngươi cơ hội ngâm xướng câu chú nào đâu.\"",
+      "proposed_text": "\"Ở cự ly này, nhát chém của ta còn nhanh hơn hơi thở lửa của ngươi nhiều. Ngươi cũng chẳng cắn tới được đâu nhỉ? Lẽ dĩ nhiên, ta cũng chẳng chừa cho ngươi kẽ hở để niệm chú đâu.\"",
+      "reason": "Tự ý nâng cấp cụm từ đời thường '呪文を唱える隙' thành từ ngữ kiếm hiệp 'ngâm xướng câu chú', làm mất vẻ bụi bặm, trực diện trong lời nói của Kiwada.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ & Trụ cột 3: Bài trừ phong vị kiếm hiệp"
     },
     {
       "id": 7,
-      "line_approx": 81,
-      "current_text": "Trước khi lưỡi đao của Kiwada chạm tới, Long Phù Thủy nhổ ra một khối Gremlin lớn từ trong miệng, vừa niệm câu chú đá cuội vừa vỗ cánh bay vút lên bầu trời bao la.",
-      "proposed_text": "Trước khi lưỡi đao của Kiwada chạm tới, Long Phù Thủy nhổ một khối Gremlin lớn khỏi miệng, vừa niệm câu chú đá cuội vừa bay vút lên bầu trời.",
-      "reason": "Lược bỏ các từ tô vẽ phóng tác thêm không có trong bản gốc ('vỗ cánh', 'bao la') và gọt bỏ lỗi diễn đạt lặp từ 'nhổ ra... từ trong miệng'.",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+      "line_approx": 167,
+      "current_text": "Hoàn toàn bất ngờ trước đòn tập kích nằm ngoài tầm cảnh giác, ả lảo đảo đứng không vững, quay sang nhìn.",
+      "proposed_text": "Đòn tập kích hoàn toàn bất ngờ khiến ả chới với sẩy chân, bất giác quay sang nhìn.",
+      "reason": "Câu trước đã dùng từ 'lảo đảo', câu sau tiếp tục lặp lại 'lảo đảo đứng không vững'; cụm 'たたらを踏み' nên dịch thoát là 'chới với sẩy chân' để gãy gọn và tránh lặp từ.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
       "id": 8,
-      "line_approx": 83,
-      "current_text": "Kiwada định chém đứt đôi con gargoyle mang đôi cánh đá vừa được hình thành trong chớp mắt quanh khối Gremlin chỉ bằng một nhát đao, nhưng lớp đá cứng cáp đến kinh ngạc đã cản lại, khiến lưỡi đao chỉ cắt được một nửa thân mình của nó.",
-      "proposed_text": "Kiwada định dùng một nhát đao chém đứt đôi con gargoyle cánh đá vừa tức tốc hình thành quanh khối Gremlin, nhưng lớp đá cứng đến kinh ngạc đã cản lại, nhát chém chỉ cắt được nửa thân mình.",
-      "reason": "Ngắt nhịp câu hành động gãy gọn, loại bỏ các cụm mệnh đề phụ rườm rà ('mang đôi cánh đá vừa được hình thành trong chớp mắt', 'khiến lưỡi đao chỉ cắt được một nửa thân mình của nó'), tái hiện nhịp độ giao chiến dồn dập.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+      "line_approx": 191,
+      "current_text": "Vài giây sau khi luồng hơi thở lửa ngưng lại, phía sau chỉ còn trơ trọi một ụ tro trắng bốc khói nghi ngút.",
+      "proposed_text": "Vài giây sau khi luồng hơi thở lửa ngưng lại, nơi đó chỉ còn trơ trọi một ụ tro trắng bốc khói nghi ngút.",
+      "reason": "Dịch sai nghĩa ngữ cảnh của '後には' (sau đó / nơi ấy đọng lại sau cùng) thành 'phía sau' (behind); Kiwada đứng đối diện bị thiêu rụi thành ụ tro chứ không phải ở phía sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Lỗi dịch sai ngữ cảnh"
     },
     {
       "id": 9,
-      "line_approx": 95,
-      "current_text": "Trước mặt Kiwada là cú húc như trời giáng của con golem. Phía sau lại là cơn sóng thần rực lửa nóng bỏng.",
-      "proposed_text": "Trước mặt Kiwada là cú tông cực mạnh của con golem. Phía sau lại là cơn sóng thần nóng rực.",
-      "reason": "Loại bỏ thành ngữ sáo rỗng tự thêm 'như trời giáng' và cụm từ bồi phóng đại 'rực lửa nóng bỏng', trả lại miêu tả trực diện, mộc mạc của nguyên tác (強力なゴーレムの突進、灼熱の大津波).",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê; Trụ cột 4: Giữ nguyên văn phong nguyên tác"
+      "line_approx": 217,
+      "current_text": "\"Cơ mà không có kế hoạch của anh Zaizen thì thua chắc rồi...\"",
+      "proposed_text": "\"Cơ mà không có kế hoạch của Zaizen-san thì thua chắc rồi...\"",
+      "reason": "Vi phạm quy chuẩn giữ nguyên hậu tố tiếng Nhật '-san' theo style_nuances và Mục 9.2 style-guide; các chương trước (Chương 13, 14, 47) đều thống nhất dùng 'Zaizen-san'.",
+      "reference": "Quy chuẩn Kính ngữ & Hậu tố tiếng Nhật (Mục 9.2 style-guide.md)"
     },
     {
       "id": 10,
-      "line_approx": 105,
-      "current_text": "Kiwada đề phòng con gargoyle từ mặt đất bay lên đuổi theo nên liếc nhìn xuống, nhưng giữa làn sóng lửa đỏ rực, người đá chỉ biết huơ huơ hai cánh tay lên trời trong vô vọng.",
-      "proposed_text": "Kiwada đề phòng con gargoyle từ mặt đất bay lên đuổi theo nên liếc nhìn xuống, nhưng giữa làn sóng lửa đỏ rực, người đá chỉ biết quơ loạn hai cánh tay lên trời.",
-      "reason": "Loại bỏ cụm từ cải lương tự vẽ thêm tâm trạng 'trong vô vọng' khi bản gốc chỉ miêu tả hành động thuần túy mang tính khôi hài (ぶんぶん空へ向け振り回すばかりだった).",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
+      "line_approx": 219,
+      "current_text": "\"Thì anh Zaizen là bộ não cắm ngoài của Phù Thủy-sama mà lại. Về thực chất vẫn là chiến thắng đơn độc của Phù Thủy-sama chứ còn gì.\"",
+      "proposed_text": "\"Thì Zaizen-san là bộ não cắm ngoài của Phù Thủy-sama mà lại. Về thực chất vẫn là chiến thắng đơn độc của Phù Thủy-sama chứ còn gì.\"",
+      "reason": "Vi phạm quy chuẩn giữ nguyên hậu tố tiếng Nhật '-san' theo style_nuances và Mục 9.2 style-guide; cần đồng bộ 'Zaizen-san' như toàn bộ tiền lệ của truyện.",
+      "reference": "Quy chuẩn Kính ngữ & Hậu tố tiếng Nhật (Mục 9.2 style-guide.md)"
     },
     {
       "id": 11,
-      "line_approx": 121,
-      "current_text": "Dù đạp mạnh lên mây lao tới nhằm thu hẹp khoảng cách, khoảng cách vẫn không thể rút ngắn lại.",
-      "proposed_text": "Dù đạp mạnh lên mây lao tới nhằm thu hẹp cự ly, khoảng cách vẫn chẳng thể rút ngắn.",
-      "reason": "Khắc phục lỗi lặp từ thô thiển ('khoảng cách... khoảng cách') trong cùng một câu đơn, thay bằng từ đồng nghĩa tự nhiên giúp nhịp câu trôi chảy.",
-      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác"
-    },
-    {
-      "id": 12,
-      "line_approx": 129,
-      "current_text": "Như thể bị một thứ gì đó khổng lồ đè bẹp từ bên trên, Long Phù Thủy tụt độ cao thảm hại và mất đà, nhưng những lớp vảy đỏ rực khắp người cô nhanh chóng triệt tiêu áp lực vô hình, giúp cô lấy lại tư thế thăng bằng.",
-      "proposed_text": "Như thể bị một thứ khổng lồ đè xuống từ bên trên, Long Phù Thủy tụt mạnh độ cao và mất đà, nhưng lớp vảy đỏ rực khắp người nhanh chóng triệt tiêu áp lực vô hình, giúp cô lấy lại tư thế thăng bằng.",
-      "reason": "Bỏ từ ngữ phóng đại cải lương 'tụt độ cao thảm hại' (nguyên tác chỉ dùng 大きく高度を落とし - tụt mạnh độ cao) và gọt bớt các từ đệm rườm rà ('thứ gì đó', 'của cô').",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
-    },
-    {
-      "id": 13,
-      "line_approx": 167,
-      "current_text": "Nở nụ cười tàn nhẫn như thể chỉ muốn chém chết đối phương cho xong, ngay trước khoảnh khắc nghe thấy lời đầu hàng, Kiwada bỗng trúng bốn ngọn thương băng găm thẳng vào mạn sườn thân ngựa khiến ả lảo đảo.\n\nĐòn đánh lén hoàn toàn nằm ngoài dự tính khiến ả lảo đảo lùi lại, theo phản xạ quay ngoắt sang bên cạnh.",
-      "proposed_text": "Nở nụ cười tàn độc như chỉ muốn chém chết đối phương cho xong, ngay trước khoảnh khắc nghe thấy lời đầu hàng, Kiwada bỗng trúng bốn ngọn thương băng găm thẳng vào mạn sườn thân ngựa khiến ả loạng choạng.\n\nĐòn đánh lén hoàn toàn nằm ngoài dự tính khiến ả lỡ đà giật lùi, bất giác quay ngoắt sang bên cạnh.",
-      "reason": "Khắc phục lỗi lặp từ vụng về ('khiến ả lảo đảo' ở cả hai câu văn liền kề), chuyển ngữ chuẩn xác thành ngữ tiếng Nhật 'たたらを踏む' (lỡ đà/hụt chân) thay vì dịch lặp từ.",
-      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác"
-    },
-    {
-      "id": 14,
-      "line_approx": 177,
-      "current_text": "Nghe tiếng hò hét cổ vũ của đám cảnh vệ, ả vội vàng quay mắt nhìn lại phía trước.",
-      "proposed_text": "Nghe tiếng la ó chọc ngoáy của đám cảnh vệ, ả vội vàng nhìn lại phía trước.",
-      "reason": "Dịch sai bản chất từ gốc: '野次' là tiếng la ó chọc ngoáy/xách mé ('Không hạ được ả lúc này thì cô chỉ là một con thằn lằn thôi đấy!'), hoàn toàn không phải 'hò hét cổ vũ'.",
-      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác"
-    },
-    {
-      "id": 15,
-      "line_approx": 199,
-      "current_text": "Mọi ma thạch đều là thiên thạch, không giống như Gremlin, chúng có khả năng chịu nhiệt cực cao đủ để chịu đựng sức nóng khủng khiếp khi ma sát với bầu khí quyển. Lửa của rồng cũng không thể làm nó tan chảy.",
-      "proposed_text": "Mọi ma thạch đều là thiên thạch, không như Gremlin, chúng có khả năng chịu nhiệt cực cao để chống chọi được sức nóng dữ dội khi lao qua tầng khí quyển. Ngay cả lửa của rồng cũng không thể làm chúng tan chảy.",
-      "reason": "Tinh giản lối diễn đạt bôi chữ 'chịu nhiệt cực cao đủ để chịu đựng sức nóng khủng khiếp khi ma sát với...', trả lại câu văn thuyết minh khoa học mạch lạc, ngắn gọn.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng; Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê"
-    },
-    {
-      "id": 16,
-      "line_approx": 205,
-      "current_text": "\"Cứ tưởng là một phù thủy sắc sảo thế nào, hóa ra lại ngốc nghếch đến thế. Không ngờ lại mắc bẫy một kế hoạch kinh điển một cách trọn vẹn đến mức này.\"",
-      "proposed_text": "\"Cứ tưởng là một phù thủy sắc sảo thế nào, hóa ra lại ngốc nghếch đến thế. Không ngờ lại sập một cái bẫy kinh điển gọn ghẽ đến mức này.\"",
-      "reason": "Triệt tiêu trạng từ dịch máy rập khuôn 'một cách trọn vẹn', thay bằng khẩu ngữ tự nhiên 'gọn ghẽ' sát với sắc thái tiếng Nhật (綺麗に引っかかる).",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
-    },
-    {
-      "id": 17,
-      "line_approx": 209,
-      "current_text": "Zaizen rung rung cái bụng phệ cười khoái chí, Long Phù Thủy cũng hùa theo cười một cách có phần gượng gạo.",
-      "proposed_text": "Zaizen rung rung cái bụng phệ cười khoái chí, Long Phù Thủy cũng hùa theo cười với vẻ hơi gượng gạo.",
-      "reason": "Xóa bỏ cấu trúc Translationese 'cười một cách có phần gượng gạo', chuyển thành diễn đạt thuần Việt tự nhiên 'cười với vẻ hơi gượng gạo' (少し気まずそうに笑った).",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+      "line_approx": 231,
+      "current_text": "\"Ngươi liệu mà liệu đấy nhé. Oa oa, ta đi ngủ đây. Việc còn lại giao cho ngươi đấy.\"",
+      "proposed_text": "\"Cứ liệu việc mà làm đấy nhé. Oa oa, ta đi ngủ đây. Việc còn lại giao cho ngươi đấy.\"",
+      "reason": "'よきに計らえ' là câu ủy quyền tùy nghi xử lý (tương tự 'tùy cơ ứng biến / cứ liệu việc mà làm'); bản dịch 'Ngươi liệu mà liệu đấy nhé' mang ngữ khí cảnh cáo đe dọa làm sai lệch cảm xúc nhân vật.",
+      "reference": "Trụ cột 2 & anti-ai-guide: Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật"
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
+  "$schema": "./preflight-schema.json",
   "chapter": 48,
   "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
     {
       "jp_phrase": "たら",
       "ai_risk_escalation": "hễ",
@@ -21,13 +28,13 @@
     },
     {
       "jp_phrase": "けど",
-      "ai_risk_escalation": "Ngắt phẩy trước liên từ",
-      "mandatory_plain_vietnamese": "Không ngắt phẩy trước liên từ",
+      "ai_risk_escalation": "Ngắt phẩy vụn vặt trước liên từ",
+      "mandatory_plain_vietnamese": "Bỏ dấu phẩy vụn vặt trước liên từ để viết liền mạch",
       "rule_reference": "Table 1 (Translationese)"
     },
     {
       "jp_phrase": "たち",
-      "ai_risk_escalation": "Lạm dụng từ 'lũ': lũ người đó, lũ trẻ, lũ ma vật...",
+      "ai_risk_escalation": "Lạm dụng từ \"lũ\": lũ người đó, lũ trẻ, lũ ma vật...",
       "mandatory_plain_vietnamese": "Dùng từ tự nhiên: đám người đó, bọn trẻ, đám ma vật...",
       "rule_reference": "Table 1 (Translationese)"
     },
@@ -52,28 +59,28 @@
   ],
   "key_sentences_drill": [
     {
-      "scene_block_id": 3,
-      "jp_sentence": "ドラゴンは体内に炎を持っていて、強力な炎の吐息ブレスを吐く事ができる。だが体内の炎にはもう一つ重要な役割があった。",
-      "zero_padding_check": "Cắt bỏ các thán từ, không chèn 'thật ra', 'hóa ra', 'vốn dĩ'. Giữ hai câu độc lập rõ ràng.",
-      "plain_verb_check": "Dùng động từ đơn giản 'chứa ngọn lửa', 'phun ra luồng hơi thở lửa dữ dội', không dùng 'hơi thở long viêm cuồng bạo' hay từ ngữ kiếm hiệp.",
-      "length_ceiling_target": "28 từ tiếng Việt tương ứng 2 mệnh đề gốc.",
-      "locked_vietnamese": "Loài rồng chứa sẵn ngọn lửa trong cơ thể và có thể phun ra những luồng hơi thở lửa dữ dội. Nhưng ngọn lửa bên trong cơ thể chúng còn có một vai trò quan trọng khác."
-    },
-    {
-      "scene_block_id": 13,
+      "scene_block_id": 1,
       "jp_sentence": "「侵略計画は聞いてるの。魔石と首と腰のアクセ全部置いてさっさと失せるの。あと刀も。そうすれば見逃してやるの」",
-      "zero_padding_check": "Khẩu ngữ của Long Phù Thủy với đuôi câu 'đấy / nè / đó' (なの). Cắt bỏ các từ đệm cải lương 'ngươi có biết chăng', 'hãy mau mau'.",
-      "plain_verb_check": "Dùng 'để lại', 'biến đi', 'bỏ qua cho', không dùng 'giao nộp báu vật', 'tha mạng'.",
-      "length_ceiling_target": "35 từ tiếng Việt, gãy gọn, sắc sảo.",
-      "locked_vietnamese": "\"Ta có nghe về kế hoạch xâm lược rồi đấy. Để lại ma thạch cùng toàn bộ phụ kiện trên cổ với hông rồi biến đi cho khuất mắt. Cả thanh đao nữa. Làm thế thì ta tha cho đấy.\""
+      "zero_padding_check": "Không thêm thán từ bôi vẽ, không thêm liên từ giải thích; giữ nguyên ngữ khí cộc lốc và trẻ con của Long Phù Thủy với đuôi câu 'đấy / nè / đó' (なの).",
+      "plain_verb_check": "Dùng động từ mộc mạc 'chuồn đi', 'biến đi', 'để lại', 'tha cho'; không dùng 'cút xéo', 'khuất mắt', 'hành thích'.",
+      "length_ceiling_target": "Dung lượng gốc 58 ký tự JP -> mục tiêu tiếng Việt dưới 30 từ, tỷ lệ < 1.2.",
+      "locked_vietnamese": "\"Kế hoạch xâm lăng ta nghe rồi đấy. Để hết ma thạch cùng phụ kiện ở cổ với eo lại rồi mau biến đi. Cả đao nữa. Làm thế thì ta tha mạng cho đấy.\""
     },
     {
-      "scene_block_id": 60,
+      "scene_block_id": 2,
+      "jp_sentence": "「気が変わりました。我々は勝った方につきます。魔物から市民を守ってくれる強者であれば、トップは誰でも良いんですよね」",
+      "zero_padding_check": "Không tự bôi thêm các từ giải nghĩa ngầm, giữ nguyên sự thực dụng, trơ trẽn đầy hài hước của Zaizen khi trở cờ.",
+      "plain_verb_check": "Dùng động từ mộc mạc 'đổi ý', 'theo phe bên thắng', 'bảo vệ'; không dùng từ Hán-Việt bóng bẩy như 'phụng sự', 'bảo bọc'.",
+      "length_ceiling_target": "Dung lượng gốc 60 ký tự JP -> mục tiêu tiếng Việt dưới 35 từ, tỷ lệ < 1.2.",
+      "locked_vietnamese": "\"Tôi đổi ý rồi. Chúng tôi sẽ theo phe bên thắng. Miễn là kẻ mạnh bảo vệ được người dân khỏi ma vật thì người đứng đầu là ai cũng được mà nhỉ.\""
+    },
+    {
+      "scene_block_id": 3,
       "jp_sentence": "辛勝だったが、結果だけ見れば魔石持ちの魔女を相手に犠牲無し、負傷すら無しの完全勝利である。浮かれる竜の魔女に、財前は咳払いして提言した。",
-      "zero_padding_check": "Cắt bỏ các từ bồi phóng đại như 'quả thật là', 'thật không ngờ'.",
-      "plain_verb_check": "Dùng 'thắng suýt soát', 'chiến thắng trọn vẹn', 'hớn hở / vui sướng' (cho 浮かれる, cấm 'sướng rơn', 'phổng mũi'), 'hắng giọng', 'đề xuất'.",
-      "length_ceiling_target": "38 từ tiếng Việt, ngắn gọn, chuẩn xác.",
-      "locked_vietnamese": "Dù là một trận thắng suýt soát, nhưng nếu chỉ nhìn vào kết quả thì đây là một chiến thắng trọn vẹn trước phù thủy sở hữu ma thạch mà không có ai hy sinh, thậm chí chẳng hề có một vết thương. Thấy Long Phù Thủy đang hớn hở, Zaizen hắng giọng rồi lên tiếng đề xuất."
+      "zero_padding_check": "Không chèn thêm 'vô cùng', 'hết sức'; dịch chính xác '負傷' là 'bị thương' (không dịch nhầm thành thương vong); dịch '浮かれる' mộc mạc là 'hãnh diện vui sướng', cấm dùng 'sướng rơn'.",
+      "plain_verb_check": "Dùng từ ngữ giản dị, gãy gọn: 'thắng chật vật', 'không ai hy sinh hay thậm chí bị thương', 'hắng giọng đề xuất'.",
+      "length_ceiling_target": "Dung lượng gốc 74 ký tự JP -> mục tiêu tiếng Việt dưới 40 từ, tỷ lệ < 1.2.",
+      "locked_vietnamese": "Tuy thắng chật vật, nhưng nếu chỉ nhìn vào kết quả thì đây là một chiến thắng trọn vẹn trước đối thủ là phù thủy sở hữu ma thạch: không một ai hy sinh, thậm chí chẳng ai bị thương. Trước một Long Phù Thủy đang hãnh diện vui sướng, Zaizen hắng giọng đưa ra đề xuất."
     }
   ],
   "structural_parity_commitments": {

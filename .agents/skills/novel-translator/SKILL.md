@@ -47,13 +47,9 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      - Mục 5: Lưu ý quy chuẩn văn phong đặc thù của chương (tự động phát hiện niệm chú ma pháp Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2). Main Agent đọc và áp dụng trực tiếp từ bảng kết quả này vào `<thought>`, không cần mở đọc thủ công file `style-guide.md` 150 dòng.
 
 2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
-
    - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py`. (Chỉ mở `style-guide.md` Mục 8, 9, 10 khi cần tra cứu sâu chính sách Hán-Việt hay kính ngữ).
-
    - Tra cứu cẩm nang bài trừ từ cấm tại:
-
      👉 .agents/references/anti-ai-guide.md
-
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật tự động ở Pha 5 bằng `entity_recorder.py`.
 
 3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
@@ -63,10 +59,8 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - **Thực thi Giai đoạn 1 & 2 của Giao thức Suy nghĩ sâu trong `<thought>`:**
 
      * **Quét động Bảng Điều Hướng & Trích xuất bài mẫu qua Script:** 
-
-       1. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list` để nhận diện các nhóm bối cảnh trong chương.
-
-       2. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm có trong chương]` để trích xuất trực tiếp 100% nội dung các Mục mẫu tương ứng vào context.
+        1. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -l` (hoặc `--list`) để nhận diện các nhóm bối cảnh trong chương.
+        2. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm]` (hoặc dùng cờ `-s` để nạp đích danh mục bài mẫu, ví dụ: `-s 1 12`) để trích xuất trực tiếp bài mẫu tương ứng vào context.
 
        3. Đưa các cặp câu mẫu chuẩn (JP vs VI) và nguyên lý gọt câu vào `<thought>` để neo giữ kỹ thuật xử lý (chỉ áp dụng khi câu gốc dịch sát bị đơ cứng/dịch máy; nếu câu gốc dịch mộc mạc đã tự nhiên thì bắt buộc giữ nguyên 1:1, cấm biến tấu).
 
@@ -137,6 +131,18 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 - **Quy tắc dùng từ láy & khẩu ngữ:** Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.
 
 - **Tối ưu hóa cấu trúc:** Ngắt các câu ghép lê thê, biến đổi các liên từ cứng nhắc thành nhịp thở tự nhiên của tiếng Việt mà không làm đứt gãy ý nghĩa của câu gốc.
+
+- **Kiểm tra nhanh từ cấm/câu văn trực tiếp (Fast Negative Check):**
+
+  Khi phân vân một từ ngữ hoặc cách diễn đạt có bị cấm hay không (ví dụ: *"bất giác"*, *"sướng rơn"*, *"cho mà xem"*...), TUYỆT ĐỐI KHÔNG dùng PowerShell grep hay mở đọc file cẩm nang. Hãy chạy ngay lệnh kiểm tra nhanh 0.1s:
+
+  ```bash
+
+  python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
+
+  ```
+
+  Script sẽ quét qua toàn bộ 209 quy tắc và trả về kết quả `[CLEAN]` hoặc `[FAILED]` kèm phương án sửa mộc mạc ngay lập tức.
 
 - **Giai đoạn 4: Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):** Rà soát nhanh trong `<thought>` danh sách từ cấm và ký tự cấm theo `anti-ai-guide.md` và `01-translation-core.md`, bảo đảm sạch 100% trước khi lưu file thô.
 
@@ -321,4 +327,6 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
         > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*  
 
         > 💡 *Bạn có thể click trực tiếp vào văn bản để chỉnh sửa tại chỗ, mở danh sách chương ở header để đổi chương, mở bảng gợi ý của BTV ở cạnh phải và bấm `💾 Lưu Vào File [số].md` bất kỳ lúc nào.*
+
+         > 🧹 *Khi cần dừng máy chủ Studio hoặc giải phóng cổng mạng 3006: `python -B .agents/skills/novel-studio/scripts/stop_editor.py 3006`.*
 

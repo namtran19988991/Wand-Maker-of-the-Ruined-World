@@ -1,0 +1,60 @@
+# Sổ Tay Tra Cứu Công Cụ Tập Trung (Tooling & CLI Reference Guide)
+
+> [!IMPORTANT]
+> **NGUYÊN TẮC THỰC THI HỘP ĐEN (BLACK-BOX TOOL EXECUTION):**
+> - Toàn bộ các script trong `.agents/skills/*/scripts/` là các công cụ hoàn chỉnh, đã được kiểm thử và bảo đảm tính toàn vẹn 100%.
+> - Main Agent và Subagent **TUYỆT ĐỐI KHÔNG ĐƯỢC ĐỌC MÃ NGUỒN** các file script Python này (tránh lãng phí token và phân tán ngữ cảnh).
+> - Chỉ thực thi lệnh theo đúng cú pháp CLI được quy định dưới đây và xử lý dựa trên kết quả trả về của script.
+
+---
+
+## 1. Danh Mục Toàn Bộ 10 Script & Cú Pháp Lệnh CLI
+
+### 1.1. Bộ Công Cụ Dịch Thuật & Kiểm Định (`novel-translator`)
+
+| Script | Lệnh CLI & Cờ tiện ích | Mục đích & Chức năng | Cơ chế hoạt động Black-box |
+|---|---|---|---|
+| **`context_matcher.py`** | `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt` | Quét cơ học nguyên tác JP, trích xuất 5 mục ngữ cảnh: Nhân vật, Xưng hô, Thuật ngữ, Bẫy thực tế có lý do và Cảnh báo văn phong Mục 5. | Quét chuỗi chính xác 100%, không cần đọc thủ công các file từ điển 1.200 dòng. |
+| **`sample_extractor.py`** | • Xem danh mục: `.../sample_extractor.py -l` (hoặc `--list`)<br>• Theo nhóm: `.../sample_extractor.py 1 4`<br>• **Theo mục đích danh:** `.../sample_extractor.py -s 1 12` (hoặc `--sections`) | Nạp trực tiếp 100% bài mẫu gọt câu của dịch giả vào `<thought>`, thay thế đọc file `human-samples.md` 250+ dòng. | Phân tích taxonomy bảng điều hướng tự động, nạp đúng dung lượng cần thiết. |
+| **`preflight_validator.py`** | `python -B .agents/skills/novel-translator/scripts/preflight_validator.py .agents/resources/[số].preflight.json` | Xác thực Cổng Tiền Kiểm Tư Duy trước Pha 2 (ngắn <2.5k: 1–3 bẫy; tiêu chuẩn 2.5k–5k: 3–5 bẫy; dài >5k: 5–7 bẫy; 3 câu phẫu thuật). | Bắt buộc đạt `0 errors` mới được phép bắt đầu dịch thô. |
+| **`trap_scanner.py`** | `python -B .agents/skills/novel-translator/scripts/trap_scanner.py .agents/resources/[số]_jp.txt` | Quét độc lập các bẫy từ cấm thực tế có trong văn bản JP (module lõi của Mục 4 `context_matcher`). | So khớp từ gốc JP với 209 quy tắc trong `anti-ai-guide.md`. |
+| **`linter.py`** | • Kiểm định file md: `python -B .../linter.py [số].md`<br>• **Kiểm tra nhanh chuỗi câu:** `python -B .../linter.py -t "câu/từ"` (hoặc `--text`)<br>• Radar song ngữ: `python -B .../linter.py -al <file.aligned.json>` (hoặc `--aligned`)<br>• Hậu kiểm file audit: `python -B .../linter.py -a <file.audit.json>` (hoặc `--audit`)<br>• **Smart Auto-Detection:** Truyền thẳng file `.json`, script tự nhận diện `aligned` hay `audit`. | Kiểm định cơ học 209 quy tắc động từ `anti-ai-guide.md`, kiểm tra format tiêu đề, dấu câu, trần dung lượng và in QA Checklist 7 tiêu chí. | Tự động phân loại định dạng file đầu vào, nạp regex động không cần bảo trì thủ công. |
+| **`aligner.py`** | `python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json` | Chia Scene Blocks song ngữ (100% nội dung) và tự động nhúng `style_nuances` vào đầu file JSON cho Subagent. | **Cơ chế ngắt block:** Dựa trên dòng trống (`\n\n`) giữa các đoạn văn, gom 3–5 đoạn thành 1 Scene Block. (Bản dịch bắt buộc cách nhau 1 dòng trống chuẩn). |
+| **`entity_recorder.py`** | • Nhân vật: `python -B .../entity_recorder.py character "<jp>" "<vi>" "<mô tả>"`<br>• Xưng hô: `python -B .../entity_recorder.py relationship "<A>" "<B>" "<xưng>" "<gọi>" "<ghi chú>"`<br>• Thuật ngữ: `python -B .../entity_recorder.py glossary <1-11> "<jp>" "<vi>" "<mô tả>"` | Tự động ghi nhận thực thể mới vào đúng bảng trong `characters.md`, `relationships.md`, `glossary.md` ở Pha 5. | Tự động kiểm tra trùng lặp và **khóa cứng cấm dấu gạch chéo `/`** trong cột xưng hô đối thoại. |
+
+---
+
+### 1.2. Bộ Công Cụ Studio Đọc & Biên Tập (`novel-studio`)
+
+| Script | Lệnh CLI | Mục đích & Chức năng |
+|---|---|---|
+| **`generate_reader_editor.py`** | `python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006` | Sinh file HTML Studio đọc truyện và biên tập trực quan kèm Drawer chứa đề xuất của BTV. |
+| **`serve_editor.py`** | `python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<path_to_html>"` *(chạy `IsDaemon: true`)* | Khởi chạy Micro Local Server xử lý lưu file trực tiếp từ trình duyệt và chạy Linter tự động khi bấm lưu. |
+| **`stop_editor.py`** | `python -B .agents/skills/novel-studio/scripts/stop_editor.py [port]` *(mặc định port 3006)* | Quét và dừng toàn bộ tiến trình chiếm cổng 3006 khi kết thúc quy trình hoặc cần khởi động lại. |
+
+---
+
+## 2. Các Tiện Ích Cực Nhanh Cần Ghi Nhớ Khi Làm Việc
+
+### ⚡ Kiểm Tra Nhanh Một Từ Hoặc Câu Văn (Fast Negative Check)
+Khi đang dịch hoặc biên tập ở Pha 2 & Pha 3 mà phân vân một từ ngữ có bị cấm không (ví dụ: *"bất giác"*, *"sướng rơn"*, *"cho mà xem"*):
+👉 **TUYỆT ĐỐI KHÔNG dùng PowerShell `Select-String` hay mở đọc file `anti-ai-guide.md`**. Hãy chạy ngay:
+```bash
+python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
+```
+*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*
+
+### ⚡ Trích Xuất Đích Danh Mục Bài Mẫu Nhỏ Gọn
+Khi chỉ cần xem 1 hoặc 2 bài mẫu cụ thể thay vì nạp cả nhóm bối cảnh:
+```bash
+python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s 1 12
+```
+
+### ⚡ Smart Auto-Detection Của Linter
+Không cần nhớ cờ `-al` hay `-a`, chỉ cần truyền thẳng đường dẫn file `.json`:
+```bash
+python -B .agents/skills/novel-translator/scripts/linter.py .agents/resources/47.aligned.json
+python -B .agents/skills/novel-translator/scripts/linter.py .agents/resources/47.audit.json
+```
+*Linter tự động nhận diện từ khóa trong tên file và chạy đúng chế độ kiểm định.*
+

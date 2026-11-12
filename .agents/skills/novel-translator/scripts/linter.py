@@ -88,16 +88,16 @@ def load_rules_from_guide(guide_path: Path):
                 current_section = line_str
                 continue
 
-            # Trích xuất từ Mục 1, Mục 2 và Mục 6 (Bảng chuẩn hóa chống nâng cấp động từ & tính từ)
-            is_sec1_or_2 = ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section)
-            is_sec6 = ("6. Bảng Chuẩn Hóa" in current_section)
-            if not (is_sec1_or_2 or is_sec6):
+            # Trích xuất từ Mục 1, Mục 2 và Mục 3 (Bảng chuẩn hóa chống nâng cấp động từ & tính từ)
+            is_sec1_or_2 = ("1. Bảng Bài Trừ" in current_section or "2. Bảng Chuyển Đổi" in current_section or "2. Bảng Bài Trừ" in current_section)
+            is_sec3 = ("3. Bảng Chuẩn Hóa" in current_section or "6. Bảng Chuẩn Hóa" in current_section or "Bảng Chuẩn Hóa" in current_section)
+            if not (is_sec1_or_2 or is_sec3):
                 continue
 
             if not line_str.startswith('|') or line_str.startswith('|---'):
                 continue
             # Bỏ qua dòng tiêu đề
-            if any(h in line_str for h in ['Từ gốc', 'Khái niệm', 'Lối dịch AI', 'Từ ngữ kiếm hiệp']):
+            if any(h in line_str for h in ['Từ gốc', 'Khái niệm', 'Lối dịch AI', 'Từ ngữ kiếm hiệp', 'AI thường tự nâng cấp']):
                 continue
 
             cols = [c.strip() for c in line_str.split('|')[1:-1]]

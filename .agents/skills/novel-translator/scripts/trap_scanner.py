@@ -4,7 +4,7 @@
 Trap Scanner Module - Novel Translator
 Tự động quét văn bản nguyên tác tiếng Nhật của chương,
 đối chiếu với anti-ai-guide.md để trích xuất các từ bẫy thực tế có trong chương.
-Cả 3 bảng (Bảng 1, Bảng 2, Bảng 6) đều được chuẩn hóa 4 cột thống nhất:
+Cả 3 bảng (Bảng 1, Bảng 2, Bảng 3) đều được chuẩn hóa 4 cột thống nhất:
 [0]: Từ gốc JP | [1]: AI Risk (Cấm) | [2]: Dịch mộc mạc (Bắt buộc) | [3]: Lý do & Sắc thái
 """
 
@@ -38,11 +38,11 @@ def load_traps_knowledge_base(guide_path: Path):
         if line_str.startswith("## 1.") or "Bảng Bài Trừ Văn Dịch Máy" in line_str:
             current_section = "Table 1 (Translationese)"
             continue
-        elif line_str.startswith("## 2.") or "Bảng Chuyển Đổi Từ Kiếm Hiệp" in line_str:
+        elif line_str.startswith("## 2.") or "Bảng Chuyển Đổi Từ Kiếm Hiệp" in line_str or "Bảng Bài Trừ Phong Cách Tiên Hiệp" in line_str:
             current_section = "Table 2 (Kiếm hiệp / Cổ trang)"
             continue
-        elif line_str.startswith("## 6.") or "Bảng Chuẩn Hóa Chống Nâng Cấp" in line_str:
-            current_section = "Table 6 (Chống nâng cấp từ vựng)"
+        elif line_str.startswith("## 3.") or line_str.startswith("## 6.") or "Bảng Chuẩn Hóa Chống Nâng Cấp" in line_str:
+            current_section = "Table 3 (Chống nâng cấp từ vựng)"
             continue
         elif line_str.startswith("## "):
             current_section = None
@@ -112,7 +112,7 @@ def load_traps_knowledge_base(guide_path: Path):
 def scan_chapter_traps(jp_text: str, guide_path: Path):
     """
     Quét toàn bộ văn bản tiếng Nhật của chương và phát hiện tất cả các bẫy thực tế có trong chương.
-    Ưu tiên số 1: Table 6 (Chống nâng cấp từ vựng).
+    Ưu tiên số 1: Table 3 (Chống nâng cấp từ vựng).
     Ưu tiên số 2: Tần suất xuất hiện (occurrences).
     """
     traps_db = load_traps_knowledge_base(guide_path)
@@ -144,8 +144,8 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
                 "section": item["section"]
             })
 
-    # Sắp xếp ưu tiên: Table 6 lên trước, sau đó theo số lần xuất hiện giảm dần
-    detected.sort(key=lambda x: (1 if "Table 6" in x["section"] else 0, x["occurrences"]), reverse=True)
+    # Sắp xếp ưu tiên: Table 3 lên trước, sau đó theo số lần xuất hiện giảm dần
+    detected.sort(key=lambda x: (1 if ("Table 3" in x["section"] or "Table 6" in x["section"]) else 0, x["occurrences"]), reverse=True)
     return detected
 
 

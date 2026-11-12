@@ -14,9 +14,9 @@
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu) |
-| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, hơi lười biếng của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
-| **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn sắc sảo thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
+| **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn trực diện thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
 
 ---
 
@@ -132,7 +132,7 @@
   > 俺ははしゃぎまわり、夢中になって決めポーズをしながら魔法を撃ちまくった。
 
 - **Bản dịch chuẩn người dịch (VI):**
-  > Tôi, với sự ngây thơ của mình, đã thử phát ra âm thanh trùng với tần số đó như đang hát, rồi chạm vào viên Oktameteorite và reo lên: "Ố là la, nó rung tê tê nè, tê tê nè. Vui ghê!".
+  > Tôi, với sự ngây thơ của mình, đã thử phát ra âm thanh trùng với tần số đó như đang hát, rồi chạm vào viên Oktameteorite và reo lên: "Ố là la, nó rung rung nè, rung nè. Vui ghê!".
   > ...Hả?!
   > Thiệt luôn?!
   > Ra chiêu được luôn nè?!
@@ -141,7 +141,7 @@
 
 - **Điểm sáng người dịch cần học tập:**
   - **Lưu ý nguyên tắc áp dụng:** Các thán từ hóm hỉnh dưới đây **CHỈ ĐƯỢC DÙNG** khi nguyên tác tiếng Nhật thực sự có thán từ/từ tượng thanh bộc phát tương đương (`ええっ！？`, `マジじゃん！？`, `すげぇーッ！`, `ビリビリ`). Tuyệt đối không tự ý sao chép các thán từ này vào các câu trần thuật hay độc thoại thông thường:
-    - `「おー、ビリビリしてる...おもしれー！」` → `"Ố là la, nó rung tê tê nè... Vui ghê!"` (tự nhiên, không dịch máy kiểu *"Ồ, nó đang run rẩy, thú vị thật đấy"*).
+    - `「おー、ビリビリしてる...おもしれー！」` → `"Ố là la, nó rung rung nè... Vui ghê!"` (tự nhiên, không dịch máy kiểu *"Ồ, nó đang run rẩy, thú vị thật đấy"*).
     - `マジじゃん！？` → `"Thiệt luôn?!"` (ngắn gọn, đời thường).
     - `魔法が出ましたけど！？` → `"Ra chiêu được luôn nè?!"` (cực kỳ dí dỏm).
     - `す、すげぇーッ！` → `"Đ... Đỉnh quááá!"`.

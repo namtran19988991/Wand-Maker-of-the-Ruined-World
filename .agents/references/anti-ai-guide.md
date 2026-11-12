@@ -1,11 +1,12 @@
 # Cẩm Nang Tra Cứu Quy Tắc Biên Tập Chuẩn Dịch Giả (Anti-AI Quick Guide)
 
 > [!TIP]
-> **Sổ tay tra cứu nhanh:** File này là công cụ tra cứu tức thì tại Pha 3 để quét sạch từ cấm, bẫy Translationese và điều tiết nhịp điệu câu văn. Mục đích tham khảo là **cố gắng tinh gọn bản dịch sao cho khớp với bản gốc nhất** khi cách diễn đạt trong bản gốc không phù hợp hoặc tiếng Việt có cách diễn đạt đơn giản, tối ưu hơn; **tuyệt đối không** dùng để tô vẽ làm câu văn trở nên quá khác so với bản gốc. Đối chiếu mẫu tham khảo thêm tại `.agents/references/human-samples.md`.
+> **Cơ sở dữ liệu quy chuẩn từ vựng & bẫy dịch máy (Lexicon Database):**
+> File này đóng vai trò là cơ sở dữ liệu gốc cung cấp quy tắc cho các công cụ tự động hóa (`context_matcher.py`, `trap_scanner.py`, `linter.py`). AI áp dụng trực tiếp các bẫy thực tế do script trích xuất vào `<thought>` và dùng lệnh CLI `python -B .agents/skills/novel-translator/scripts/linter.py -t "<cụm từ>"` để kiểm tra nhanh tức thì (chỉ mở đọc trực tiếp toàn bộ file này khi xảy ra trường hợp Fallback hoặc khi đúc rút tri thức tại kỹ năng `translation-learner`).
 
 ---
 
-## 1. Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)
+## 1. Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist - Bảng 1)
 
 **Tuyệt đối** cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
 
@@ -72,13 +73,21 @@
 | `やだ` | *hổng chịu, hổng chịu đâu* | *không chịu đâu, không chịu, không được* | Nhí nhảnh hóa, làm điệu giả trân khi dịch ngữ khí thoái lui trẻ con (`やだ`). |
 | `負傷` | *tỷ lệ thương vong* | *tỷ lệ bị thương* | Dịch sai thuật ngữ cơ bản: `負傷` là bị thương, không bao gồm tử vong (`死亡`). |
 | `揺れる` | *chao đảo, tầm nhìn chao đảo* | *rung lắc, chao đảo nhẹ, lắc lư* | Nâng cấp từ ngữ quá đà khi gốc chỉ là rung lắc, hoa mắt (`揺れる`). |
-| `十全には視ていられない` | *nhìn thấu tỏ tường* | *nhìn thấu, nhìn bao quát, nắm bắt toàn bộ* | Bôi chữ sến súa cho `十全には視ていられない` (không thể nhìn bao quát). |
+| `十全には視ていられない` | *nhìn thấu tỏ tường* | *nhìn bao quát, nắm bắt toàn bộ* | Bôi chữ sến súa cho `十全には視ていられない` (không thể nhìn bao quát). |
 | `飽和` | *chạm ngưỡng quá tải* | *quá tải, chạm giới hạn* | Bồi từ sáo rỗng "chạm ngưỡng" khi gốc `飽和` chỉ là quá tải / bão hòa. |
 | `恩恵` | *đặc ân, đặc ân từ kiệt tác* | *lợi ích, ưu thế, tác dụng* | Tránh dùng từ tôn giáo / thần thoại cho `恩恵` (lợi ích mang lại từ trang bị). |
+| `修得する` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* | Học kỹ năng/ma pháp đời thường, không phải lĩnh hội đạo pháp tu tiên. |
+| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `天下一` | *số một thiên hạ, vô địch thiên hạ* | *số một thế giới, giỏi nhất thế giới, đỉnh nhất* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
+| `統治` | *ách thống trị* | *sự cai trị, quyền cai quản, cách quản lý* | Dùng từ khách quan trung tính, tránh từ cải lương mang âm hưởng phong kiến cũ. |
+| `明け渡す` | *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* | Trao giao quyền quản lý hành chính, không phải thần dân dâng phẩm vật cho vua. |
+| `非道な` / `残酷な` | *táng tận lương tâm* | *quá tàn nhẫn* | Nói trực diện mức độ tàn nhẫn, tránh thành ngữ hoa mỹ. |
+| `苦難` | *khổ ải, nỗi khổ ải* | *những khó khăn, gian nan* | Tránh từ tôn giáo sến súa cho sự vất vả đời thường. |
+| `功績` | *công trạng lớn lao, công trạng* | *thành tích, kết quả, đóng góp* | Tránh từ xưng tụng phong kiến. |
 
 ---
 
-## 2. Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường
+## 2. Bảng Bài Trừ Phong Cách Tiên Hiệp, Kiếm Hiệp & Cổ Trang (Anti-Xianxia & Anti-Wuxia Blacklist - Bảng 2)
 
 Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đại / hậu tận thế, **tuyệt đối không sử dụng** từ ngữ mang phong vị truyện mạng Trung Quốc hay từ cổ trang:
 
@@ -123,49 +132,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 
 ---
 
-## 3. 4 Kỹ Thuật Ngắt Nhịp & Cấu Trúc Câu Thuần Việt
-
-1. **Tách câu ngắn tạo điểm nhấn (Tránh câu ghép lê thê):**
-   - ❌ *Sai (AI nối câu dài dòng):* `"Kenshi cảm thấy rất kiệt sức sau khi chế tác liên tục nhiều ngày nhưng khi nhìn thấy ma thạch phát sáng ổn định thì toàn bộ sự mệt mỏi trong anh liền tan biến."`
-   - ✅ *Đúng (Người dịch ngắt nhịp):* `"Mấy ngày ròng rã chế tác vắt kiệt sức lực của Kenshi. Thế nhưng, chỉ cần nhìn thấy viên ma thạch phát sáng ổn định, bao mỏi mệt trong anh bỗng chốc liền tan biến."`
-2. **Dùng liên từ nối thay cho dấu phẩy ngắt vụn:**
-   - ❌ *Sai (Phẩy vụn):* `"Bực mình thật đấy, nhưng tôi cũng bán đồ ăn theo không phép, thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
-   - ✅ *Đúng (Dùng liên từ "nên"):* `"Bực mình thật đấy, nhưng bản thân tôi cũng đang bán đồ ăn theo không phép nên thành ra chẳng thể làm gắt được, nghĩ mà tức anh ách."`
-3. **Lược bỏ đại từ nhân xưng lặp thừa:**
-   - ❌ *Sai (Lặp tên liên tục):* `"Kenshi nhìn khối ma thạch. Sau đó Kenshi cầm búa lên. Kenshi bắt đầu đục."`
-   - ✅ *Đúng (Liền mạch):* `"Kenshi dán mắt vào khối ma thạch, cẩn trọng cầm chiếc búa lên rồi bắt đầu đục từng nhát chuẩn xác."`
-4. **Tôn trọng nhịp ngắt câu cụt kịch tính:**
-   - ❌ *Sai (AI tự ý nối câu):* `"Sét là hiện tượng tĩnh điện xảy ra trong mây và loại tinh thể này đã ăn điện để lớn lên."`
-   - ✅ *Đúng (Ngắt câu cụt định mệnh):* `"Sét là hiện tượng tĩnh điện quy mô lớn trong mây. Tĩnh điện. Điện. Loại tinh thể này ăn điện để phát triển."`
-
----
-
-## 4. Nguyên Tắc Sử Dụng Từ Láy & Thành Ngữ (Tra Cứu Nhanh)
-
-> [!IMPORTANT]
-> **NGUYÊN TẮC BẤT BIẾN:**
-> **Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
-> - Tuyệt đối không tự ý thay thế câu trần thuật mộc mạc, bình thường của tác giả bằng các thành ngữ tục ngữ làm phóng đại cảm xúc hay sai lệch mức độ câu gốc.
-> - Việc tham khảo kho từ dưới đây chỉ nhằm mục đích chuyển dịch khi bản gốc có từ láy / từ tượng thanh (`オノマトペ`) hoặc từ ngữ gợi hình tương ứng.
-
-- **Biểu cảm & Ánh mắt:** *ngơ ngác, bẽn lẽn, bần bật, rơm rớm, phụng phịu, rạng rỡ, thẫn thờ.*
-- **Cử chỉ & Hành động:** *thoăn thoắt, lóng ngóng, lí nhí, rụt rè, run rẩy, chập chững, hối hả, vội vã.*
-- **Âm thanh đời thường:** *khúc khích, thì thào, rục rịch, ríu rít, lách cách, rung tê tê.*
-
----
-
-## 5. 4 "Điểm Mù" Kinh Điển Của AI & Cách Khắc Phục
-
-| Bẫy AI thường mắc | Câu sai điển hình của AI ❌ | Cách sửa chuẩn người dịch ✅ | Điểm cốt lõi cần nhớ |
-|---|---|---|---|
-| **1. Bôi vẽ cảm xúc thừa thãi** | *Được coi như anh hùng thì sướng rơn cả người... tung hô thì mũi phổng cả lên.* | *Được coi như anh hùng thì vui sướng... tung hô thì hãnh diện.* | Không chèn từ ngữ cảm xúc phóng đại; giữ sự gãy gọn mộc mạc của nguyên tác. |
-| **2. Làm điệu cổ trang / sến sẩm** | *Bản cô nương đây chưa từng có diễm phúc nhận cái danh xưng cao quý ngút trời ấy...* | *Tôi chẳng có ý định nhận cái danh xưng to tát ấy đâu...* | Dùng ngôn từ đời thường của giới trẻ hiện đại; cấm khẩu khí phim chưởng. |
-| **3. Cường điệu hoa mỹ & dài dòng** | *Nó kém hiệu quả đến cùng cực nên tôi thậm chí còn chưa từng mảy may nghĩ tới.* | *Nó kém hiệu quả đến nực cười nên tôi còn chẳng buồn nghĩ tới.* | Dùng khẩu ngữ dứt khoát, sắc sảo; tránh các từ văn vẻ lê thê ("mảy may", "cùng cực"). |
-| **4. Kết câu lải nhải** | *Làm bất cứ việc gì mà có nhiều người chung tay thì tốc độ cũng khác hẳn làm một mình.* | *Làm gì cũng nhanh hơn hẳn một mình làm.* | Độc thoại nội tâm của nhân vật phải ngắn gọn, đanh thép, đúng chất khẩu ngữ. |
-
----
-
-## 6. Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table)
+## 3. Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table - Bảng 3)
 
 > [!CAUTION]
 > **CẤM NÂNG CẤP TỪ VỰNG (NO VOCABULARY ESCALATION):**
@@ -188,3 +155,4 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `音信不通` | *không tăm hơi và bặt vô âm tín* | **biến mất và cắt đứt liên lạc, mất liên lạc** | Nói thẳng sự việc mất liên lạc, cấm bôi thành ngữ 4 chữ kiếm hiệp/văn học. |
 | `十全には視ていられない` | *nhìn thấu tỏ tường* | **nhìn bao quát, nắm bắt toàn bộ** | Khả năng bao quát vấn đề, tránh dùng từ ghép hoa mỹ cổ trang. |
 | `飽和する` | *chạm ngưỡng quá tải* | **quá tải, chạm tới giới hạn** | Dùng từ ngữ đơn giản, gãy gọn, không bồi thêm từ đệm "chạm ngưỡng". |
+

@@ -27,13 +27,13 @@ Kích hoạt khi người dùng yêu cầu: *"so sánh bản tôi sửa", "học
 
 AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc, **tuyệt đối không làm phá vỡ cấu trúc đồng nhất** của các file tham chiếu:
 
-### 1. Cập nhật vào `.agents/references/anti-ai-guide.md` (Sổ tay tra cứu nhanh)
+### 1. Cập nhật vào `.agents/references/anti-ai-guide.md` (Cơ Sở Dữ Liệu Tra Cứu Nhanh)
 
 - **Tiêu chí tiếp nhận:** Áp dụng cho các từ cấm đơn lẻ, cụm từ sáo rỗng (AI-isms), từ ngữ kiếm hiệp/cổ trang cần tránh, bẫy Translationese có tính quy luật, hoặc động từ/tính từ bị AI tự ý nâng cấp.
 - **Phân loại bảng tiếp nhận (1 trong 3 bảng chuẩn):**
-  - **Bảng 1:** *Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)*: Các lối dịch thụ động, phẩy vụn, thán từ làm điệu (*cho mà xem, chứ bộ*), liên từ cứng nhắc.
-  - **Bảng 2:** *Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường*: Từ ngữ phim chưởng, tu tiên (*yêu thú, gia hỏa, đạo hữu, hễ, thâm sơn cùng cốc*).
-  - **Bảng 6:** *Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table)*: Động từ/tính từ mộc mạc bị biến thành từ Hán-Việt bóng bẩy (*lĩnh hội, kiệt tác, vô địch thiên hạ, đặc ân, ách thống trị, thương vong*).
+  - **Bảng 1:** *Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)*: Các lối dịch thụ động, phẩy vụn, thán từ làm điệu, liên từ cứng nhắc.
+  - **Bảng 2:** *Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường*: Từ ngữ phim chưởng, tu tiên, từ cổ phong kiến.
+  - **Bảng 3:** *Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table)*: Động từ/tính từ mộc mạc bị biến thành từ Hán-Việt bóng bẩy.
 - **Quy chuẩn cấu trúc 4 CỘT BẮT BUỘC (Strict 4-Column Schema):**
   Cả 3 bảng bắt buộc tuân thủ cấu trúc 4 cột đồng nhất để script `trap_scanner.py` và `linter.py` parse chính xác:
   ```markdown
@@ -41,14 +41,14 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   ```
   - **Cột 1 (Từ gốc / Cấu trúc JP):** Bắt buộc phải có từ hoặc ngữ pháp tiếng Nhật nguyên tác (ví dụ: `修得する`, `あいつ`, `魔物`, `落ちる`). Đây là nguồn để script `trap_scanner.py` quét tự động bẫy thực tế từ file tiếng Nhật!
   - **Cột 2 (CẤM DÙNG ❌):** Chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`.
-    * **Quy tắc trích xuất từ khóa gốc (Root Keyword Extraction Rule):** Nếu là lỗi bôi chữ/cải lương (như *"sống giữa cõi đời đầy bon chen"*), bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *sống giữa cõi đời đầy bon chen, cõi đời, bon chen* |`. Linter sẽ dựa vào đây để quét tự động 100%.
+    * **Quy tắc trích xuất từ khóa gốc (Root Keyword Extraction Rule):** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Linter sẽ dựa vào đây để quét tự động 100%.
   - **Cột 3 (BẮT BUỘC ✅):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế (in đậm hoặc in nghiêng rõ ràng).
   - **Cột 4 (Lý do & Sắc thái cốt lõi):** Giải thích ngắn gọn tại sao cấm và sắc thái cần truyền tải, làm nguồn tri thức để Main Agent lập phương án dịch trong Cổng Tiền Kiểm (Preflight Gate).
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không thêm/bớt cột của bảng, không để trống cột JP, không chèn các đoạn phân tích tình huống lê thê làm phình to bảng tra cứu nhanh.
 - 🛡️ **Chốt chặn kiểm thử cơ học bắt buộc (Post-Update Verification):**
   Ngay sau khi ghi file `anti-ai-guide.md`, AI bắt buộc chạy 2 lệnh:
   1. `python -B .agents/skills/novel-translator/scripts/linter.py --text "từ cấm vừa thêm"` ➔ Xác nhận Linter đã nạp quy tắc mới và bắt lỗi chính xác.
-  2. `python -B .agents/skills/novel-translator/scripts/linter.py 47.md` ➔ Xác nhận không gây lỗi hồi quy trên bản dịch hiện tại.
+  2. `python -B .agents/skills/novel-translator/scripts/linter.py [số].md` ➔ Xác nhận không gây lỗi hồi quy trên bản dịch chương vừa hiệu đính.
 
 ---
 
@@ -67,9 +67,9 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
      - **Cơ chế thay thế / tinh lọc tự động:**
        * *Trường hợp nhóm đó chưa đủ 3-4 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
        * *Trường hợp nhóm đó đã đủ 3-4 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ ít điển hình nhất** trong nhóm đó, **tuyệt đối không nối thêm làm phình to file**.
-       * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới (ví dụ: Đàm phán ngoại giao, Nghi thức ma pháp cổ):* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
+       * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới:* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
      - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
-       Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)` (ví dụ: `Mục 1 (Khẩu Ngữ Đời Thường, Tránh Kịch Tính Hóa)`).
+       Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)`.
   2. **Bước B — Chuẩn hóa định dạng mẫu:**
      ```markdown
      ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
@@ -113,7 +113,6 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
    ```bash
    python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary <số phân mục 1-11> "<thuật ngữ JP>" "<thuật ngữ VI>" "<mô tả>"
    ```
-   *(1: Chức vị, 2: Hệ thống ma pháp, 3: Câu thần chú, 4: Vũ khí/trượng phép, 5: Ma thạch, 6: Ma vật/ma thú, 7: Tổ chức, 8: Địa danh, 9: Khoa học kỹ thuật, 10: Văn hóa/tiếng lóng, 11: Khác).*
 
 ---
 
@@ -122,6 +121,7 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
 Sau khi cập nhật, AI báo cáo ngắn gọn, rõ ràng cho người dùng:
 1. **Tóm tắt điểm sáng cốt lõi:** Những quy tắc vàng và phong cách hành văn đã học được từ bản chỉnh sửa của người dùng.
 2. **Báo cáo vị trí cập nhật cụ thể:**
-   - Đã thêm từ nào vào Bảng 1, Bảng 2 hay Bảng 6 trong `.agents/references/anti-ai-guide.md` (kèm từ JP và lý do).
+   - Đã thêm từ nào vào Bảng 1, Bảng 2 hay Bảng 3 trong `.agents/references/anti-ai-guide.md` (kèm từ JP và lý do).
    - Đã lưu phân cảnh mẫu nào vào `.agents/references/human-samples.md` (mục mấy).
    - Các thuật ngữ / xưng hô mới đã ghi nhận qua `entity_recorder.py` (nếu có).
+

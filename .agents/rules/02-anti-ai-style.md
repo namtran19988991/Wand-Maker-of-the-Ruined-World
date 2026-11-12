@@ -66,9 +66,12 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
      * **Nguyên tắc Giữ nguyên mặc định (Zero-Modification Rule):** Nếu câu gốc tiếng Nhật khi dịch sát nghĩa 1:1 sang tiếng Việt đã đúng ngữ pháp, tự nhiên và hiểu rõ nghĩa -> **BẮT BUỘC GIỮ NGUYÊN 1:1, TUYỆT ĐỐI CẤM DÙNG `human-samples.md` ĐỂ BIẾN TẤU HOẶC TÔ VẼ THÊM**.
      * **Chốt chặn Cách ly biểu cảm (No Feature Bleed):** `human-samples.md` chỉ nhằm học tập **phương pháp tư duy gọt câu**. Tuyệt đối KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ bài mẫu áp vào các câu trần thuật hoặc bối cảnh khác khi nguyên tác không có yếu tố tương đương.
 
-### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Khóa Từ Vựng Mộc Mạc (Pre-flight Lexical Lock)
-1. Dựa trên kết quả quét từ `context_matcher.py` (Mục 4), liệt kê trực tiếp vào `<thought>` các cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3).
-2. Khóa chặt phương án dịch thô mộc mạc (`[Cụm JP]` ➔ `[Phương án tiếng Việt cơ bản nhất]`) trước khi tiến hành dịch.
+### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Khóa Nhịp Cú Pháp (Pre-flight Lexical & Syntactic Lock)
+1. **Khóa từ vựng mộc mạc (`anti_ai_traps_identified`):** Dựa trên kết quả quét bẫy thực tế từ `context_matcher.py` (Mục 4), liệt kê các cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3). Khóa phương án dịch mộc mạc đời thường tương ứng trước khi tiến hành dịch.
+2. **Khóa nhịp cú pháp (`syntactic_rhythm_locks`):** Khóa trước cấu trúc và nhịp ngắt cho các câu then chốt trong chương:
+   - Bắt buộc có **ít nhất 1 câu khóa không đổi cú pháp** (`lock_type: "clause_parity_lock"`): Giữ nguyên số lượng mệnh đề 1:1, cấm tự ý chèn cặp liên từ phân tích hoặc từ nối giải thích khi nguyên tác không có.
+   - Các câu thuộc ngoại lệ cấu trúc đặc thù (`lock_type: "special_structure_exception"`): Tra cứu dấu hiệu nhận diện và phương pháp xử lý tại Mục 11 của `style-guide.md` (qua `style_extractor.py 11` hoặc `sample_extractor.py -r`). Chỉ khai báo khi chương thực tế có câu thuộc ngoại lệ; không bắt buộc nếu chương không có ngoại lệ.
+3. Toàn bộ các khóa này được xuất ra file `.agents/resources/[số].preflight.json` và được kiểm định tự động qua `preflight_validator.py`.
 
 ### Giai đoạn 3: Phễu Chuyển Ngữ 2 Bước & 5 Câu Hỏi Kiểm Toán (2-Step Draft-then-Verify Funnel)
 

@@ -61,13 +61,14 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     warnings = []
 
     # 1. Kiểm tra các trường bắt buộc cấp 1
-    required_fields = ["chapter", "anti_ai_traps_identified", "key_sentences_drill", "structural_parity_commitments"]
+    required_fields = ["chapter", "anti_ai_traps_identified", "syntactic_rhythm_locks", "key_sentences_drill", "structural_parity_commitments"]
     for f in required_fields:
         if f not in data:
             errors.append(f"Thiếu trường bắt buộc cấp 1: '{f}'")
 
     chapter = data.get("chapter")
     traps = data.get("anti_ai_traps_identified", [])
+    syntax_locks = data.get("syntactic_rhythm_locks", [])
     drills = data.get("key_sentences_drill", [])
     commitments = data.get("structural_parity_commitments", {})
 
@@ -91,16 +92,19 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         level_name = "Ngắn (<2.5k)"
         min_drills_required = 2
         min_traps_required = max(1, min(len(detected_real_traps), 3))
+        min_syntax_locks_required = 2
     elif char_count >= 2500 and char_count <= 5000:
         # Cấp độ 2: Chương tiêu chuẩn (2.500 - 5.000 ký tự JP)
         level_name = "Tiêu chuẩn (2.5k-5k)"
         min_drills_required = 3
         min_traps_required = max(3, min(len(detected_real_traps), 5))
+        min_syntax_locks_required = 4
     else:
         # Cấp độ 3: Chương dài (> 5.000 ký tự JP)
         level_name = "Dài (>5k)"
         min_drills_required = 3
         min_traps_required = max(5, min(len(detected_real_traps), 7))
+        min_syntax_locks_required = 6
 
     # 3. Kiểm tra số lượng & chất lượng bẫy từ cấm (anti_ai_traps_identified)
     if not isinstance(traps, list) or len(traps) < min_traps_required:
@@ -138,7 +142,26 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                 f"Gợi ý các bẫy thực tế cần đưa vào: {', '.join(top_suggestions)}"
             )
 
-    # 5. Kiểm tra số lượng câu phẫu thuật then chốt (Key Sentences Drill)
+    # 5. Kiểm tra danh mục khóa nhịp cú pháp (syntactic_rhythm_locks - ngưỡng 2 - 4 - 6)
+    if not isinstance(syntax_locks, list) or len(syntax_locks) < min_syntax_locks_required:
+        errors.append(f"Danh sách khóa nhịp cú pháp (syntactic_rhythm_locks) phải có ít nhất {min_syntax_locks_required} câu (hiện có: {len(syntax_locks) if isinstance(syntax_locks, list) else 0})")
+    else:
+        clause_parity_count = 0
+        for idx, sl in enumerate(syntax_locks, start=1):
+            for subf in ["jp_sentence", "lock_type", "syntax_rationale", "locked_vietnamese"]:
+                if subf not in sl or not str(sl[subf]).strip():
+                    errors.append(f"Khóa cú pháp #{idx}: Thiếu trường '{subf}' hoặc giá trị rỗng")
+
+            l_type = str(sl.get("lock_type", "")).strip()
+            if l_type == "clause_parity_lock":
+                clause_parity_count += 1
+            elif l_type != "special_structure_exception":
+                errors.append(f"Khóa cú pháp #{idx}: 'lock_type' phải là 'clause_parity_lock' hoặc 'special_structure_exception' (hiện là: '{l_type}')")
+
+        if clause_parity_count < 1:
+            errors.append("Trong danh sách 'syntactic_rhythm_locks' bắt buộc phải có ít nhất 1 câu khóa không đổi cú pháp ('clause_parity_lock' - giữ nguyên số mệnh đề 1:1, cấm chèn liên từ).")
+
+    # 6. Kiểm tra số lượng câu phẫu thuật then chốt (Key Sentences Drill)
     if not isinstance(drills, list) or len(drills) < min_drills_required:
         errors.append(f"Danh sách câu phẫu thuật (key_sentences_drill) phải có ít nhất {min_drills_required} câu (hiện có: {len(drills) if isinstance(drills, list) else 0})")
     else:
@@ -147,7 +170,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                 if subf not in d or not str(d[subf]).strip():
                     errors.append(f"Câu phẫu thuật #{idx}: Thiếu trường '{subf}' hoặc giá trị rỗng")
 
-    # 6. Kiểm tra các cam kết cấu trúc (structural_parity_commitments)
+    # 7. Kiểm tra các cam kết cấu trúc (structural_parity_commitments)
     if not isinstance(commitments, dict):
         errors.append("Trường 'structural_parity_commitments' phải là một đối tượng JSON (dict)")
     else:
@@ -169,13 +192,21 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                 for reason, fix in v_list:
                     errors.append(f"Bẫy #{idx} (mandatory_plain_vietnamese): {reason} ➔ Gợi ý: {fix}")
 
-        # Quét các câu locked_vietnamese
+        # Quét các câu locked_vietnamese trong drills
         if isinstance(drills, list):
             for idx, d in enumerate(drills, start=1):
                 vi_cand = str(d.get("locked_vietnamese", ""))
                 v_list = check_text_violations(vi_cand, guide_rules)
                 for reason, fix in v_list:
                     errors.append(f"Câu phẫu thuật #{idx} (locked_vietnamese): {reason} ➔ Gợi ý: {fix}")
+
+        # Quét các câu locked_vietnamese trong syntax_locks
+        if isinstance(syntax_locks, list):
+            for idx, sl in enumerate(syntax_locks, start=1):
+                vi_cand = str(sl.get("locked_vietnamese", ""))
+                v_list = check_text_violations(vi_cand, guide_rules)
+                for reason, fix in v_list:
+                    errors.append(f"Khóa cú pháp #{idx} (locked_vietnamese): {reason} ➔ Gợi ý: {fix}")
 
     except Exception as e:
         warnings.append(f"Không thể chạy quét từ cấm qua linter.py: {e}")
@@ -184,7 +215,8 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     print("=" * 80)
     print(f"BÁO CÁO KIỂM ĐỊNH TIỀN KIỂM TƯ DUY (PRE-FLIGHT GATE): {preflight_path.name}")
     print(f"Chương: {chapter} | Dung lượng JP: {char_count} ký tự ({level_name}) | Bẫy thực tế phát hiện: {len(detected_real_traps)}")
-    print(f"Số bẫy đã khóa: {len(traps) if isinstance(traps, list) else 0} (Khớp thực tế: {len(matched_real_traps) if detected_real_traps else 'N/A'}/{min_traps_required} min)")
+    print(f"Số bẫy từ cấm đã khóa: {len(traps) if isinstance(traps, list) else 0} (Khớp thực tế: {len(matched_real_traps) if detected_real_traps else 'N/A'}/{min_traps_required} min)")
+    print(f"Số câu khóa nhịp cú pháp: {len(syntax_locks) if isinstance(syntax_locks, list) else 0}/{min_syntax_locks_required} min")
     print(f"Số câu phẫu thuật: {len(drills) if isinstance(drills, list) else 0}/{min_drills_required} min")
     print("=" * 80)
 

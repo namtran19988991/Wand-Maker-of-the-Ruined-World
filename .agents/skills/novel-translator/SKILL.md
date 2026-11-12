@@ -53,9 +53,10 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 4. **Tạo Cổng Tiền Kiểm Tư Duy Bắt Buộc (`.agents/resources/[số].preflight.json`) & Chạy Script Thẩm Định (Prerequisite Gate):**
    - Để ngăn ngừa tuyệt đối việc bỏ sót hoặc làm lướt Giao thức Suy nghĩ sâu, Main Agent **bắt buộc phải xuất ra file `.agents/resources/[số].preflight.json`** tuân thủ schema `.agents/skills/novel-translator/scripts/preflight-schema.json`.
    - File này ghi nhận cụ thể theo 3 cấp độ dung lượng chương:
-     * **Chương ngắn (< 2.500 ký tự JP):** Tối thiểu 1–3 bẫy từ cấm thực tế và 2 câu phẫu thuật 5-Question Drill.
-     * **Chương tiêu chuẩn (2.500 – 5.000 ký tự JP):** Tối thiểu 3–5 bẫy từ cấm thực tế và 3 câu phẫu thuật 5-Question Drill.
-     * **Chương dài (> 5.000 ký tự JP):** Tối thiểu 5–7 bẫy từ cấm thực tế và 3 câu phẫu thuật 5-Question Drill.
+     * **Chương ngắn (< 2.500 ký tự JP):** Tối thiểu 1–3 bẫy từ cấm thực tế, tối thiểu 2 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 2 câu phẫu thuật 5-Question Drill.
+     * **Chương tiêu chuẩn (2.500 – 5.000 ký tự JP):** Tối thiểu 3–5 bẫy từ cấm thực tế, tối thiểu 4 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
+     * **Chương dài (> 5.000 ký tự JP):** Tối thiểu 5–7 bẫy từ cấm thực tế, tối thiểu 6 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
+     * **Quy chuẩn danh mục Khóa Nhịp Cú Pháp (syntactic_rhythm_locks theo ngưỡng 2 - 4 - 6):** Bắt buộc có ít nhất 1 câu clause_parity_lock (khóa nguyên số lượng mệnh đề 1:1, cấm tự chèn cặp liên từ phân tích). Các câu thuộc 3 ngoại lệ (special_structure_exception theo Mục 11) chỉ khai báo khi chương thực tế có xuất hiện; nếu không có ngoại lệ nào, toàn bộ 2 - 4 - 6 câu đều là clause_parity_lock.
      * Danh sách bẫy bắt buộc phải khớp với các bẫy thực tế do `context_matcher.py` quét ra (Mục 4), cấm bịa từ ngoài bối cảnh; mỗi bẫy ghi rõ phương án dịch mộc mạc đã khóa (`mandatory_plain_vietnamese`).
      * Mỗi câu phẫu thuật ghi rõ phân tích 5 câu hỏi và câu dịch chốt (`locked_vietnamese`). **Quy tắc bắt buộc cho `locked_vietnamese`:** Phải được dẫn xuất trực tiếp từ `[Bản Thô 1:1]`. Nếu bản dịch thô sát nghĩa 1:1 đã đúng ngữ pháp tiếng Việt thì bắt buộc giữ nguyên làm `locked_vietnamese`; tuyệt đối không đưa câu văn đã qua "nhuận sắc/tô vẽ" vào `preflight.json`.
      * Cam kết tuân thủ trần dung lượng và nguyên tắc không nâng cấp động từ/tính từ.

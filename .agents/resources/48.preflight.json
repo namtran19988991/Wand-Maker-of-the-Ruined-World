@@ -62,6 +62,44 @@
       "rule_reference": "Table 1 (Translationese)"
     }
   ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "空中戦では竜の魔女に一日の長があった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật đơn ngắn 1 mệnh đề mộc mạc -> Khóa 1:1, cấm tự chèn cặp liên từ phân tích 'về khoản... thì...'.",
+      "locked_vietnamese": "Trong không chiến, Long Phù Thủy chiếm ưu thế rõ rệt."
+    },
+    {
+      "jp_sentence": "木和田は追いつけない上に、曲芸飛行のような軌道で飛び器用に背後に吐いてくるブレスを避けるために負担を強いられた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép 2 vế trần thuật dồn dập -> Khóa 1:1, cấm chèn cặp liên từ 'chẳng những không... mà còn'.",
+      "locked_vietnamese": "Kiwada không đuổi kịp, lại còn phải chịu nhiều áp lực để né luồng hơi thở lửa mà đối phương vừa lượn bay lắt léo vừa khéo léo phun ngược về sau."
+    },
+    {
+      "jp_sentence": "雲を強く踏みしめ突進して距離を詰めようとするも、差は縮まらない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu hành động đối lập 2 mệnh đề -> Khóa 1:1, cấm bồi cặp liên từ 'dù... vẫn...'.",
+      "locked_vietnamese": "Cô ta đạp mạnh lên mây lao tới hòng thu hẹp khoảng cách, nhưng cách biệt vẫn không hề rút ngắn."
+    },
+    {
+      "jp_sentence": "木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Chuỗi hành động dứt khoát của nhân vật -> Khóa 1:1 nhịp ngắt, không tự chèn từ nối thừa 'rồi'.",
+      "locked_vietnamese": "Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy."
+    },
+    {
+      "jp_sentence": "言うねぇ。アンタは厄介な魔女だ。でも魔石持った私に勝てるとでも？　悪いこた言わない、降参しな。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Chuỗi thoại 4 câu đơn ngắn đanh thép của Kiwada -> Khóa 1:1 giữ nguyên 4 câu ngắn, cấm ghép câu.",
+      "locked_vietnamese": "Mạnh miệng gớm nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
+    },
+    {
+      "jp_sentence": "誘拐、人材の無駄遣い、泥棒と本能のままにやりたい放題の竜の魔女だが、とにかく強い。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề bổ ngữ đứng trước dài (Left-branching Complex Clause) theo Mục 11 -> Đưa danh sách thói xấu lên đầu làm tiền đề, chốt lại tính cách ở đuôi câu.",
+      "locked_vietnamese": "Bắt cóc, lãng phí nhân tài, trộm cắp, thuận theo bản năng mà thích gì làm nấy, Long Phù Thủy là như thế đấy, nhưng tóm lại là ả rất mạnh."
+    }
+  ],
   "key_sentences_drill": [
     {
       "scene_block_id": 1,

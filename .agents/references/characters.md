@@ -56,3 +56,4 @@
 | フヨウ / 花の魔女の子株 (Fuyou / Hana no Majo no Kokabu) | Fuyou / Mầm non của Hoa Phù Thủy | Con gái thứ hai của Hoa Phù Thủy; tên đặt theo hoa phù dung (芙蓉); mang hình hài bé gái với nửa thân trên là người, nửa thân dưới là lá và cánh hoa; tóc xanh dài cài hoa đỏ; được mẹ gửi đến Okutama để cắm rễ và sống cùng Kenshi. |
 | 清水 (Shimizu) | Shimizu | Nhân viên thuộc tổ truyền tin của Tiên Tri Pháp Sư tại Tòa thị chính quận Bunkyo. |
 | 木和田 | **Kiwada** | Nữ phù thủy nửa người nửa ngựa của Băng Arataki, khoảng 40 tuổi, cầm ma thạch dùng đao và không hành ma pháp |
+| 七瀬 七海 (Nanase Nanami) | **Nanase Nanami** | Phó giáo sư Khoa Ngôn ngữ Ma pháp, Đại Học Ma Pháp Tokyo; dùng ma pháp giả chết ẩn nấp thu thập tin tức khi trường bị tấn công và thẳng thắn thức tỉnh Lam Phù Thủy. |

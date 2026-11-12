@@ -1,0 +1,116 @@
+{
+  "chapter": 49,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "hai cô, cô ấy, cô ta, người đó",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "Lạm dụng từ 'lũ': lũ người đó, lũ trẻ, lũ ma vật...",
+      "mandatory_plain_vietnamese": "đám người đó, bọn trẻ, đám ma vật...",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "父",
+      "ai_risk_escalation": "phụ thân, mẫu hậu",
+      "mandatory_plain_vietnamese": "cha, mẹ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "不安",
+      "ai_risk_escalation": "đến nhường này, khôn tả, cõi lòng, khôn nguôi, nơi chốn thân thương",
+      "mandatory_plain_vietnamese": "đến thế, bất an, trái tim, không dứt, chốn quen thuộc",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "最悪",
+      "ai_risk_escalation": "khôn cùng, tồi tệ khôn cùng",
+      "mandatory_plain_vietnamese": "vô cùng tồi tệ, rất tệ, tồi tệ",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "未来視の警告を受け取り自分を監視していた荒瀧組の魔女を瞬殺した青の魔女は、文京区へ全力疾走していた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động mở đầu gồm 2 vế nối tiếp logic. Giữ nguyên 2 mệnh đề 1:1, không thêm liên từ giải thích hay thán từ.",
+      "locked_vietnamese": "Nhận được cảnh báo của Tiên Tri và hạ sát chớp nhoáng nữ phù thủy băng Arataki đang theo dõi mình, Lam Phù Thủy dốc toàn lực lao nhanh về phía quận Bunkyo."
+    },
+    {
+      "jp_sentence": "見えたのは漆黒のドームだけで、霧は広がっていないし、蜘蛛の巣も見えない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu quan sát trực diện liệt kê 3 dấu hiệu thực tế ngắn gọn. Giữ nguyên cấu trúc liệt kê quan sát, không thêm thắt từ nối phân tích.",
+      "locked_vietnamese": "Thứ cô nhìn thấy chỉ có mái vòm đen tuyền, sương mù không hề lan rộng, cũng không thấy bóng dáng mạng nhện đâu."
+    },
+    {
+      "jp_sentence": "正直言って、頼りない。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Độc thoại ngắn cụt lột tả tính cách / trọng tâm cảm xúc (Ngoại lệ 3 Mục 11). Nhận xét ngắn cụt, dứt khoát của Lam Phù Thủy. Giữ đúng nhịp câu cụt đanh thép, không bôi dài dòng thành câu phân tích sách vở.",
+      "locked_vietnamese": "Thành thật mà nói, không đáng tin cậy chút nào."
+    },
+    {
+      "jp_sentence": "不安は的中し、さほど間を置かず漆黒のドームは宙に溶けるように消え去った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật diễn biến 2 vế. Khóa nguyên vẹn 2 mệnh đề, cấm dùng từ cải lương 'cõi lòng' hay 'khôn nguôi'.",
+      "locked_vietnamese": "Nỗi bất an đã thành sự thật, không lâu sau, mái vòm đen tuyền tan biến vào không trung."
+    },
+    {
+      "jp_sentence": "「この野郎……！　次、お前！　杖職人はどこにいる！？　何者だ！？」",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Khẩu ngữ đe dọa dồn dập, cộc cằn của bọn cướp Arataki. Giữ nguyên các câu ngắn giật cục, không văn vẻ hoa mỹ.",
+      "locked_vietnamese": "\"Thằng chó này...! Tiếp theo, mày! Thợ chế tác trượng đang ở đâu!? Hắn là ai!?\""
+    },
+    {
+      "jp_sentence": "青の魔女は大利に贈られた御守りアミュレットを服の上から握りしめ、必ず大日向を見つけ出し、救い出す事を己自身に誓った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu kết chương thể hiện quyết tâm của Lam Phù Thủy. Giữ nguyên 2 vế hành động, bảo toàn trần dung lượng.",
+      "locked_vietnamese": "Lam Phù Thủy nắm chặt chiếc bùa hộ mệnh Oori tặng qua lớp áo, tự thề với lòng nhất định sẽ tìm ra và giải cứu Ohinata."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "走りながら目玉の使い魔を使い大利に念入り過ぎるほど念入りに「絶対に奥多摩から出るな」と厳命し、丸ごと更地にされる恐れがあるという特級危険地帯文京区のど真ん中にいる大日向慧を助けるために疾走する。",
+      "zero_padding_check": "Cắt bỏ các từ nối thừa như 'đồng thời', 'trong lúc đó', 'rồi thì'. Không thêm thán từ.",
+      "plain_verb_check": "Dùng 'nghiêm lệnh', 'dặn đi dặn lại kỹ càng', 'san phẳng hoàn toàn' thay vì bóng bẩy.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.05, dưới trần 1.2.",
+      "locked_vietnamese": "Vừa chạy, cô vừa dùng con mắt sử ma dặn đi dặn lại Oori kỹ đến mức thừa thãi: \"Tuyệt đối không được rời khỏi Okutama\", rồi lao nhanh đi cứu Ohinata Kei đang ở ngay trung tâm quận Bunkyo, nơi là vùng nguy hiểm đặc cấp có nguy cơ bị san phẳng hoàn toàn."
+    },
+    {
+      "scene_block_id": 6,
+      "jp_sentence": "監視役を殺すのではなく情報を引き出すべきだったか、と後悔するが、殺してしまったものは取り返しがつかない。",
+      "zero_padding_check": "Không thêm 'trong lòng', 'vô cùng', 'khôn nguôi'. Giữ cấu trúc hối hận thực dụng.",
+      "plain_verb_check": "Dùng từ đời thường: 'hối hận', 'không thể cứu vãn'.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.0, đạt chuẩn.",
+      "locked_vietnamese": "Cô hối hận tự hỏi liệu có nên moi thông tin thay vì giết kẻ theo dõi, nhưng người đã giết thì không thể cứu vãn."
+    },
+    {
+      "scene_block_id": 152,
+      "jp_sentence": "青の魔女は大利に贈られた御守りアミュレットを服の上から握りしめ、必ず大日向を見つけ出し、救い出す事を己自身に誓った。",
+      "zero_padding_check": "Cắt bỏ các thán từ, không thêm trạng từ sến súa như 'trong cõi lòng sâu thẳm'.",
+      "plain_verb_check": "Dùng 'nắm chặt', 'thề với lòng', 'tìm ra và giải cứu' thuần Việt, không bóng bẩy kiếm hiệp.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.1, dưới trần 1.2.",
+      "locked_vietnamese": "Lam Phù Thủy nắm chặt chiếc bùa hộ mệnh Oori tặng qua lớp áo, tự thề với lòng nhất định sẽ tìm ra và giải cứu Ohinata."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

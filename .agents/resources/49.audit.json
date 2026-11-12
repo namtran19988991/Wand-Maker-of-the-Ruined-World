@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 49,
+  "summary": "Bản dịch chương 49 nhìn chung nắm bắt tốt mạch truyện dồn dập và không khí căng thẳng khi quận Bunkyo bị tập kích. Tuy nhiên, bản dịch vẫn còn rải rác một số lỗi bồi thành ngữ 4 chữ, chèn tiếng lóng thô thiển và một vài chỗ tự ý suy diễn hành động hoặc dịch lệch ngữ cảnh so với nguyên tác tiếng Nhật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 27,
+      "current_text": "Không có lý do gì để Dạ Phù Thủy tự ý giải trừ ma pháp giữa lúc dầu sôi lửa bỏng thế này. Bị ép phải giải trừ, tức là cô ta đã thất bại, đó là phán đoán hợp lý nhất.",
+      "proposed_text": "Không có lý do gì để Dạ Phù Thủy giải trừ ma pháp giữa cơn khủng hoảng này. Bị ép phải giải trừ, tức là cô ta đã thất bại, đó là phán đoán hợp lý nhất.",
+      "reason": "Lược bỏ từ bồi 'tự ý' và thay thành ngữ 4 chữ bôi vẽ 'dầu sôi lửa bỏng' bằng cụm từ mộc mạc sát gốc 'giữa cơn khủng hoảng này' (この危機の最中にあって).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 61,
+      "current_text": "Sau khi cảm ơn người mẹ đã giúp mình cải trang cùng cậu con trai cất tiếng cổ vũ: \"Hãy tiêu diệt kẻ xấu nhé!\", Lam Phù Thủy lại rảo bước tiến về phía trung tâm quận Bunkyo. Để giấu trượng Kyanos, cô mượn chiếc túi đựng kiếm tre của người chồng quá cố của người mẹ. Cô cũng thu liễm ma lực cẩn thận, ngụy trang thành thường dân một cách chu đáo.",
+      "proposed_text": "Sau khi cảm ơn người mẹ đã giúp mình cải trang cùng cậu con trai cất tiếng cổ vũ: \"Hãy tiêu diệt kẻ xấu nhé!\", Lam Phù Thủy lại rảo bước tiến về phía trung tâm quận Bunkyo. Để giấu trượng Kyanos, cô mượn chiếc túi đựng kiếm tre của người chồng quá cố. Cô cũng kìm ma lực cẩn thận, ngụy trang thành thường dân thật kỹ.",
+      "reason": "Hạ cấp từ Hán-Việt kiếm hiệp 'thu liễm' về động từ mộc mạc 'kìm' (抑え), lược bỏ cụm từ lặp thừa 'của người mẹ' và gọt gọn câu văn theo nguyên tác.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 3,
+      "line_approx": 81,
+      "current_text": "Lam Phù Thủy lại nhắc đi nhắc lại với Oori thêm lần nữa: \"Tuyệt đối không được rời khỏi Okutama\", rồi mới giải trừ và làm biến mất sử ma mắt. Bởi nếu Oori đột ngột liên lạc trong lúc cô đang làm nhiệm vụ ẩn mật thì sẽ rất rắc rối.",
+      "proposed_text": "Lam Phù Thủy lại dặn đi dặn lại Oori thêm lần nữa: \"Tuyệt đối không được rời khỏi Okutama\", rồi mới giải trừ sử ma mắt. Bởi nếu Oori đột ngột gọi đến trong lúc cô đang ẩn mình thì sẽ rất rắc rối.",
+      "reason": "Cắt bỏ cụm từ bồi mang phong vị kiếm hiệp 'làm nhiệm vụ ẩn mật' và từ thừa 'làm biến mất', hạ về cách diễn đạt đời thường sát mặt chữ 'trong lúc cô đang ẩn mình' (隠密中に).",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 4,
+      "line_approx": 83,
+      "current_text": "Xét tới ý thức nguy cơ mỏng manh của Oori, cô cảm thấy dù đã bảo đừng liên lạc nhưng vẫn có khả năng anh sẽ gọi đến vào thời điểm tồi tệ nhất vì một lý do ngẫu nhiên nào đó. Cô muốn triệt tiêu mọi yếu tố bất định.",
+      "proposed_text": "Xét tới tính thiếu cảnh giác của Oori, cô cảm thấy dù đã dặn đừng gọi nhưng vẫn có khả năng anh sẽ gọi đến vào thời điểm tồi tệ nhất vì lý do nào đó. Cô muốn loại bỏ mọi yếu tố bất định.",
+      "reason": "Khắc phục lỗi dịch từng chữ khô cứng (Translationese) 'ý thức nguy cơ mỏng manh' (危機感の薄さ) thành 'tính thiếu cảnh giác' tự nhiên, chuẩn văn phong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 109,
+      "current_text": "Theo phản xạ, cô toan vung túi đựng kiếm tre đập một cú thì kịp nhận ra người vừa xuất hiện bên cạnh là Phó giáo sư Khoa Ngôn ngữ Ma pháp Nanase Nanami, liền dừng tay lại ngay trước đường tơ kẽ tóc.",
+      "proposed_text": "Theo phản xạ, cô toan dùng túi kiếm tre đập một cú thì nhận ra người vừa xuất hiện bên cạnh là Phó giáo sư Khoa Ngôn ngữ Ma pháp Nanase Nanami, liền dừng lại trong gang tấc.",
+      "reason": "Xóa bỏ thành ngữ 4 chữ tô vẽ 'đường tơ kẽ tóc' không có trong gốc, trả về cụm từ trực diện 'dừng lại trong gang tấc' (寸前で止める) và cắt bớt từ bồi lê thê.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 143,
+      "current_text": "Không còn cơ hội chiến thắng, Mục Ngọc Phù Thủy đành làm theo lời khuyến cáo đầu hàng và chịu trói.",
+      "proposed_text": "Không còn cơ hội chiến thắng, Mục Ngọc Phù Thủy đành chấp nhận lời kêu gọi đầu hàng.",
+      "reason": "Cắt bỏ cụm từ tự ý bồi thêm 'và chịu trói' không có trong bản gốc (降参した chỉ mang nghĩa đầu hàng), trả lại câu văn ngắn gọn sát nghĩa 1:1.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 7,
+      "line_approx": 151,
+      "current_text": "Quận Katsushika từng bị san phẳng sau khi một pháp sư làm bạo phát ma pháp rồi nổ tung mà chết, còn Địa Ngục Phù Thủy cũng từng khiến khu vực quản lý sụp đổ vì ma pháp bạo phát. Uy lực của thứ vũ khí sống đó đã được chứng minh trên thực tế.",
+      "proposed_text": "Quận Katsushika từng bị san phẳng khi một pháp sư bạo phát ma pháp rồi nổ tung, còn Địa Ngục Phù Thủy cũng từng làm sụp đổ khu quản lý vì ma pháp bạo phát. Uy lực của quả bom này đã được thực tế chứng minh.",
+      "reason": "Cắt bỏ cụm từ tô vẽ quá đà 'thứ vũ khí sống đó', trả về danh từ trực diện của nguyên tác 'quả bom này' (爆弾) và tinh giản các vế câu dài dòng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 8,
+      "line_approx": 189,
+      "current_text": "Tránh tiếp cú đấm thứ hai rồi tròn mắt kinh ngạc, cô thấy Phó giáo sư Nanase đang siết chặt nắm đấm, kìm giọng trong cơn thịnh nộ tột cùng.",
+      "proposed_text": "Tránh tiếp cú đấm thứ hai rồi tròn mắt kinh ngạc, cô thấy Phó giáo sư Nanase đang siết chặt nắm đấm, hạ giọng kìm nén cơn giận.",
+      "reason": "Hạ cấp cụm từ phóng đại cảm xúc 'trong cơn thịnh nộ tột cùng' về đúng mức độ diễn đạt của nguyên tác 'hạ giọng kìm nén cơn giận' (声を潜めたまま静かに激怒し).",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 9,
+      "line_approx": 199,
+      "current_text": "\"Đấy thấy chưa! Ngài có biết cái gì đâu! Em xin mạo muội nói thẳng, ngài chỉ là kẻ làm màu ra vẻ người bảo hộ thôi. Ngài có bảo vệ được cái gì đâu!\"",
+      "proposed_text": "\"Đấy thấy chưa! Ngài có biết cái gì đâu! Em xin mạo muội nói thẳng, ngài chỉ đang tự huyễn mình là người bảo vệ thôi. Ngài có bảo vệ được cái gì đâu!\"",
+      "reason": "Loại bỏ tiếng lóng mạng bừa bãi 'làm màu ra vẻ' không phù hợp với ngữ cảnh lời thoại trang trọng của một Phó giáo sư (僭越ながら...守護者気取り), trả về giọng văn nghiêm túc đúng nguyên tác.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 10,
+      "line_approx": 205,
+      "current_text": "Tên Thủ lĩnh phát hiện ra và móc họng ép nôn độc nên em ấy mới giữ được tính mạng, nhưng hiện vẫn đang bất tỉnh.",
+      "proposed_text": "Tên Thủ lĩnh phát hiện ra và ép nôn thuốc độc nên em ấy mới giữ được tính mạng, nhưng hiện vẫn đang bất tỉnh.",
+      "reason": "Cắt bỏ hành động tự suy diễn thô thiển 'móc họng' không có trong nguyên tác (毒を吐かせた chỉ là ép nôn thuốc độc ra), bảo đảm độ trung thực tuyệt đối.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 11,
+      "line_approx": 211,
+      "current_text": "Vậy mà ngài không thèm ở bên cạnh bảo vệ, lại cứ khăng khăng bám lấy một thành phố trống rỗng. Vì ngài không ở bên, nên giờ đây tính mạng của Giáo sư đang ngàn cân treo sợi tóc trong tay kẻ địch.",
+      "proposed_text": "Vậy mà ngài không thèm ở bên cạnh bảo vệ, lại cứ khăng khăng bám lấy thành phố trống rỗng. Vì ngài không ở bên, nên giờ đây tính mạng của Giáo sư đang lâm nguy trong tay kẻ địch.",
+      "reason": "Thay thế thành ngữ sáo rỗng 'ngàn cân treo sợi tóc' bằng từ ngữ trực diện, mộc mạc sát với nguyên tác 'lâm nguy' (命が危うい).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 12,
+      "line_approx": 229,
+      "current_text": "Địa Ngục Phù Thủy dù cũng mất đi những điều cần bảo vệ giống như cô, nhưng người ta vẫn ngẩng cao đầu hướng về phía trước.",
+      "proposed_text": "Địa Ngục Phù Thủy dù cũng mất đi những điều cần bảo vệ giống như cô, nhưng vẫn luôn nhìn về phía trước mà bước tiếp.",
+      "reason": "Cắt bỏ cụm từ hình tượng hóa tự bịa 'ngẩng cao đầu', trả về đúng cấu trúc hành động thực tế của nguyên tác 'nhìn về phía trước mà bước tiếp' (前を見据え進んでいった).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 13,
+      "line_approx": 233,
+      "current_text": "Đương nhiên, kẻ đáng trách nhất vẫn là băng Arataki đã tràn vào reo rắc bạo lực.",
+      "proposed_text": "Đương nhiên, kẻ đáng trách nhất vẫn là băng Arataki đã tràn vào gieo rắc bạo lực.",
+      "reason": "Sửa lỗi chính tả tiếng Việt 'reo rắc' thành 'gieo rắc' theo đúng chuẩn từ vựng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 14,
+      "line_approx": 251,
+      "current_text": "Lam Phù Thủy như thể bị Nanase đá đít đuổi ra khỏi bụi rậm đang ẩn nấp.",
+      "proposed_text": "Lam Phù Thủy gần như bị Nanase đá văng ra khỏi bụi rậm đang ẩn nấp.",
+      "reason": "Loại bỏ từ lóng thô thiển 'đá đít' làm méo mó văn phong điềm tĩnh của truyện, trả lại cách diễn đạt đúng ngữ khí của tác giả (半分蹴り出されるようにして).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 255,
+      "current_text": "Nếu không may bị phát hiện và đối phương lấy sự an nguy của Ohinata ra làm bia đỡ đạn uy hiếp, cô thừa biết mình sẽ dễ dàng chịu khuất phục. Dù vì bất kỳ ai đi chăng nữa, cô cũng tuyệt đối không được để bị phát hiện.",
+      "proposed_text": "Nếu không may bị phát hiện và đối phương lấy sự an toàn của Ohinata ra làm lá chắn uy hiếp, cô thừa biết mình sẽ dễ dàng chịu khuất phục. Dù vì bất kỳ ai đi chăng nữa, cô cũng tuyệt đối không được để bị phát hiện.",
+      "reason": "Sửa lỗi dịch sai lệch bản chất tình huống từ 'bia đỡ đạn' (meat shield) thành 'lá chắn' (盾) để làm rõ ý đối phương dùng con tin uy hiếp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 16,
+      "line_approx": 277,
+      "current_text": "\"Khốn kiếp, mày cút đi. Tiếp theo, là mày. Thợ chế tác trượng đang ở đâu?\"",
+      "proposed_text": "\"Khốn kiếp, mày thì thôi đi. Tiếp theo, tới mày. Thợ chế tác trượng đang ở đâu?\"",
+      "reason": "Sửa lỗi dịch sai ngữ cảnh vật lý: con tin đang bị trói quỳ dưới đất không thể 'cút đi'; nguyên tác 'お前はもういい' mang nghĩa 'mày thì thôi đi / bỏ qua mày'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 17,
+      "line_approx": 295,
+      "current_text": "Nhờ anh khăng khăng từ chối xuất đầu lộ diện, băng Arataki mới hoàn toàn mù tịt không hiểu nổi cái quái gì đang diễn ra.",
+      "proposed_text": "Nhờ anh liên tục từ chối lộ diện trước công chúng, băng Arataki mới hoàn toàn mù tịt không hiểu nổi chuyện gì đang diễn ra.",
+      "reason": "Thay thế thành ngữ Hán-Việt cổ trang / kiếm hiệp 'xuất đầu lộ diện' bằng cụm từ hiện đại đời thường 'lộ diện trước công chúng' (表舞台への顔出し).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 18,
+      "line_approx": 301,
+      "current_text": "Thế nhưng nhìn thấy kẻ địch rối như tơ vò chỉ vì chứng sợ tiếp xúc xã hội cứng đầu của Oori, cô lại thấy nhẹ cả người.",
+      "proposed_text": "Thế nhưng nhìn thấy kẻ địch rối bời chỉ vì chứng sợ xã hội cứng đầu của Oori, cô lại thấy nhẹ cả người.",
+      "reason": "Loại bỏ thành ngữ 4 chữ 'rối như tơ vò' khi nguyên tác chỉ dùng động từ mộc mạc '敵が混乱している' (kẻ địch rối bời / hỗn loạn).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    }
+  ]
+}

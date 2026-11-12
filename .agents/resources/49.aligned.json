@@ -1,0 +1,240 @@
+{
+  "chapter": "49",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "未来視の警告を受け取り自分を監視していた荒瀧組の魔女を瞬殺した青の魔女は、文京区へ全力疾走していた。\n\n走りながら目玉の使い魔を使い大利に念入り過ぎるほど念入りに「絶対に奥多摩から出るな」と厳命し、丸ごと更地にされる恐れがあるという特級危険地帯文京区のど真ん中にいる大日向慧を助けるために疾走する。\n\n最悪、大日向だけ助けて逃げる事も視野に入れなければならない。\n\n未来視の対応力を飽和させる同時多発的攻撃は、確かに有効だった。相手は無策で魔女集会に殴り込む馬鹿ではない。\n\n少なくとも作戦の絵図を描いた頭の良い敵が一人はいる。何をしてくるか、何をされているのか分からない。",
+      "vi_text": "Sau khi nhận được cảnh báo của Tiên Tri và nhanh chóng tiêu diệt nữ phù thủy băng Arataki đang theo dõi mình, Lam Phù Thủy dốc toàn lực lao nhanh về phía quận Bunkyo.\n\nVừa chạy, cô vừa dùng con mắt sử ma dặn đi dặn lại Oori kỹ đến mức thừa thãi: \"Tuyệt đối không được rời khỏi Okutama\", rồi lao nhanh đi cứu Ohinata Kei đang ở ngay trung tâm quận Bunkyo, nơi là vùng đặc biệt nguy hiểm có nguy cơ bị san phẳng hoàn toàn.\n\nTrường hợp xấu nhất, cô cũng phải tính đến phương án chỉ cứu Ohinata rồi bỏ trốn.\n\nCuộc tấn công đồng loạt ở nhiều nơi nhằm làm quá tải khả năng ứng phó của Tiên Tri quả thực rất hiệu quả. Đối phương không phải là những kẻ ngu ngốc đâm đầu vào Hội Đồng Phù Thủy mà không có kế sách gì.\n\nÍt nhất cũng có một kẻ địch thông minh đã vạch ra toàn bộ kế hoạch tác chiến. Cô không rõ chúng sắp làm gì, và cũng không biết chúng đang làm những gì."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "監視役を殺すのではなく情報を引き出すべきだったか、と後悔するが、殺してしまったものは取り返しがつかない。そもそも尋問の方法など知らないし、情報を引き出すために時間がかかれば大日向の救助に間に合わなくなる可能性もある。\n\nビル群やマンションの屋上を飛び移り、高所から異変を探しつつ最短経路を走っていた青の魔女は、遠くで漆黒の巨大半球状ドームが展開されるのを見た。\n\n夜の魔女の魔法だ。場所は、ちょうど文京区。青の魔女の到着を待たずして、荒瀧組の襲撃は始まってしまっていた。\n\n見えたのは漆黒のドームだけで、霧は広がっていないし、蜘蛛の巣も見えない。蜘蛛の魔女は防衛戦参加を拒否したようだった。すると東京の心臓部、文京区を守っているのは目玉の魔女、夜の魔女、煙草の魔女の三人だけになる。\n\n正直言って、頼りない。",
+      "vi_text": "Cô hối hận tự hỏi liệu có nên moi thông tin thay vì giết kẻ theo dõi, nhưng người đã giết thì không thể cứu vãn. Vốn dĩ cô không biết cách tra khảo, hơn nữa nếu mất thời gian moi thông tin thì có khi lại không kịp đến cứu Ohinata.\n\nNhảy qua lại giữa các dãy nhà cao tầng và sân thượng chung cư, vừa quan sát những hiện tượng khác thường từ trên cao vừa chạy theo con đường ngắn nhất, Lam Phù Thủy nhìn thấy một mái vòm bán cầu khổng lồ đen tuyền đang giăng ra ở đằng xa.\n\nĐó là ma pháp của Dạ Phù Thủy. Địa điểm chính là quận Bunkyo. Cuộc tập kích của băng Arataki đã bắt đầu từ trước khi Lam Phù Thủy kịp tới nơi.\n\nThứ cô nhìn thấy chỉ có mái vòm đen tuyền, sương mù không hề lan rộng, cũng không thấy bóng dáng mạng nhện đâu. Có vẻ Tri Chu Phù Thủy đã từ chối tham gia trận chiến phòng thủ. Như vậy thì người bảo vệ trái tim của Tokyo, quận Bunkyo, chỉ còn lại ba người: Mục Ngọc Phù Thủy, Dạ Phù Thủy và Yên Thảo Phù Thủy.\n\nThành thật mà nói, không đáng tin cậy chút nào."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "これが夜間ならば夜の魔女は強くなるが、現在は真昼間である。並の魔女が三人では全員魔石持ちだという荒瀧組の襲撃をどこまで凌げるか。\n\n不安は的中し、さほど間を置かず漆黒のドームは宙に溶けるように消え去った。\n\n夜の魔女がこの危機の最中にあって魔法を解く理由はない。解かされた、つまり敗北したと考えるのが妥当だ。\n\nいくら三人が戦闘向きの魔女ではないと言っても、早過ぎた。やはり荒瀧組はなんらかの勝算を持って文京区を襲撃し、そしてそれは成功してしまったのだ。\n\nだが不幸中の幸いで、文京区が更地になっているようには見えない。少なくとも今はまだ。",
+      "vi_text": "Nếu là ban đêm thì Dạ Phù Thủy sẽ rất mạnh, nhưng hiện tại lại là giữa trưa. Ba phù thủy hạng xoàng liệu có thể cầm cự được bao lâu trước đợt tấn công của băng Arataki, nơi mà ai ai cũng mang theo ma thạch?\n\nNỗi bất an đã thành sự thật, không lâu sau, mái vòm đen tuyền tan biến vào không trung.\n\nKhông có lý do gì để Dạ Phù Thủy tự ý giải trừ ma pháp giữa lúc tình thế nguy ngập thế này. Bị ép phải giải trừ, tức là cô ta đã thất bại, đó là phán đoán hợp lý nhất.\n\nDù cả ba người họ không phải là những phù thủy chuyên chiến đấu đi chăng nữa, thì chuyện này cũng diễn ra quá nhanh. Quả nhiên băng Arataki đã nắm chắc phần thắng nào đó khi tập kích quận Bunkyo, và chúng đã thành công.\n\nNhưng trong cái rủi có cái may, quận Bunkyo trông vẫn chưa bị san phẳng. Ít nhất là vào lúc này."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "全力疾走していた青の魔女は文京区が陥落したと見て作戦を変えた。地上に降り、民家のドアを蹴破り押し入る。\n\n緊急事態宣言下にあり屋内で立てこもっていた母子家族は、母が包丁を、その息子らしき少年が角材を持って震えあがっていた。\n\n「ひっ！　……あ、青の魔女様？」\n\n「乱暴ですまないが、とにかく急いでいる。一般人に変装したい。服を貸してもらえるか？」\n\n「え。あ、は、はいっ！」",
+      "vi_text": "Lam Phù Thủy đang dốc toàn lực lao đi liền đổi kế hoạch khi nhận thấy quận Bunkyo đã thất thủ. Cô đáp xuống mặt đất, đạp tung cửa một căn nhà dân rồi xông vào.\n\nGia đình hai mẹ con đang cố thủ trong nhà theo lệnh ban bố tình trạng khẩn cấp run rẩy sợ hãi, người mẹ cầm một con dao làm bếp còn cậu thiếu niên có vẻ là con trai thì cầm một khúc gỗ.\n\n\"Hiiii!... L-Lam Phù Thủy-sama?\"\n\n\"Xin lỗi vì đã thô bạo, nhưng tôi đang rất vội. Tôi muốn cải trang thành thường dân. Có thể cho tôi mượn quần áo được không?\"\n\n\"Ể? A, v-vâng ạ!\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "母親は慌てて包丁を放り出し、箪笥から服を引っ張り出し青の魔女に渡した。青の魔女は胸の窮屈さと腰回りの緩さに難儀したが、ひとまず違和感の無いありふれた服装に着替える。\n\n仮面、ボロボロの黒コート、キュアノスは青の魔女の識別記号として非常に有名だ。逆にいえばその三つが無ければ人間そのものの容姿をしている青の魔女は一般人に紛れ込める。\n\n「あ、あのう……」\n\n「なんだ」\n\n「僭越ながら、一般人に変装なされるなら、お顔を少し汚した方がよろしいかと」",
+      "vi_text": "Người mẹ vội vã vứt con dao sang một bên, lôi quần áo từ trong tủ ra đưa cho Lam Phù Thủy. Lam Phù Thủy thấy hơi khó chịu vì phần ngực thì chật ních còn vòng eo lại rộng thùng thình, nhưng trước mắt cô vẫn thay sang bộ đồ bình thường trông không có gì kỳ lạ.\n\nMặt nạ, chiếc áo khoác đen rách rưới và trượng Kyanos là những dấu hiệu nhận diện cực kỳ nổi tiếng của Lam Phù Thủy. Nói cách khác, chỉ cần không có ba thứ đó, Lam Phù Thủy với diện mạo y hệt con người hoàn toàn có thể trà trộn vào dân thường.\n\n\"À, ừm...\"\n\n\"Gì thế?\"\n\n\"Xin lỗi, nhưng nếu ngài muốn cải trang thành thường dân thì nên bôi bẩn mặt một chút thì tốt hơn ạ.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "「なぜだ」\n\n「そのー、青の魔女様はお美しいので。掃き溜めに鶴と言いますか。つまり、お顔だけでもとても目立ちます」\n\n「あ、ああ」\n\nなんだか気まずくなりながら、青の魔女はありがたく灰と埃、少しの土で顔を汚し、長く艶やかに纏められた黒髪を適度にぼさぼさにしてもらった。良い気分ではないが、必要な事だ。\n\n変装を手伝ってくれた母と、「悪いやつ、やっつけて！」と声援をくれたその息子に礼を言い、青の魔女は改めて文京区の中心へ早足に向かう。キュアノスを隠す入れ物には、亡き夫のものだという竹刀袋を借りた。魔力もしっかり抑え、一般人への擬態は念入りに。",
+      "vi_text": "\"Tại sao?\"\n\n\"Thì là... Lam Phù Thủy-sama rất xinh đẹp ạ. Kiểu như hạc đứng giữa bầy gà vậy. Tóm lại là chỉ riêng gương mặt ngài thôi cũng đã quá nổi bật rồi.\"\n\n\"À, ừ.\"\n\nTuy cảm thấy có chút ngượng ngùng, Lam Phù Thủy vẫn vui vẻ để người mẹ bôi tro bụi và chút bùn đất lên mặt, rồi làm cho mái tóc đen dài bóng mượt được búi gọn gàng của mình trở nên rối đi một chút. Dù không dễ chịu gì, nhưng đây là việc cần thiết.\n\nSau khi cảm ơn người mẹ đã giúp mình cải trang cùng cậu con trai cất tiếng cổ vũ: \"Hãy tiêu diệt kẻ xấu nhé!\", Lam Phù Thủy lại rảo bước tiến về phía trung tâm quận Bunkyo. Để giấu trượng Kyanos, cô mượn chiếc túi đựng kiếm tre của người chồng quá cố. Cô cũng kìm nén ma lực cẩn thận, ngụy trang thành thường dân thật kỹ."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "未来視が意識不明になり、目玉の魔女が敗北したのなら、実質魔女集会は群として動くための頭を失った事になる。\n\nただでさえ協調性に欠ける魔女集会は、統率者がいなければ烏合の衆だ。烏の中に一匹混ざった竜はそれなりに暴れてくれるだろうが、いまいち信用がおけない。\n\n暴力的ではあるが統率が取れている荒瀧組が魔女集会の中枢を掌握してしまったのなら、青の魔女ももう力任せには暴れられない。まさか大怪獣の時と同じように文京区を丸ごと氷漬けにするわけにもいかないのだから。\n\n従って青の魔女がするべきはゲリラ活動。密かに動いて荒瀧組の情報を探り、ここぞというポイントを見つけ一気呵成に吹き飛ばす事だ。\n\n荒瀧組がどこまで魔女集会の内部情報を知っているか分からない。",
+      "vi_text": "Nếu Tiên Tri đã bất tỉnh còn Mục Ngọc Phù Thủy thì bại trận, trên thực tế Hội Đồng Phù Thủy đã mất đi cái đầu để chỉ huy hoạt động như một tập thể.\n\nVốn dĩ Hội Đồng Phù Thủy đã thiếu tính phối hợp, nếu không có người lãnh đạo thì chỉ là một đám ô hợp. Một con rồng lẫn vào giữa bầy quạ có thể sẽ quậy phá được phần nào, nhưng cô không mấy tin tưởng.\n\nNếu băng Arataki tuy bạo lực nhưng có kỷ luật đã nắm giữ được đầu não của Hội Đồng Phù Thủy, thì Lam Phù Thủy cũng không thể cậy sức mà làm loạn được nữa. Bởi cô đâu thể đóng băng toàn bộ quận Bunkyo như thời điểm đối phó với Đại Quái Thú.\n\nVì vậy, điều Lam Phù Thủy cần làm là tác chiến du kích. Âm thầm hành động thăm dò thông tin về băng Arataki, tìm ra điểm mấu chốt quyết định rồi thổi bay tất cả trong một đòn.\n\nCô không rõ băng Arataki biết được bao nhiêu thông tin nội bộ của Hội Đồng Phù Thủy."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "襲撃の手際を考えると竜の魔女が相当ポロポロ情報を漏らしたと察せられるが、青の魔女の監視役が舐め腐った雑魚魔女だった事から考えるに、荒瀧組が持つ情報には相当穴がある。\n\n青の魔女は、大日向が上手く荒瀧組から逃げ、隠れてくれている事を祈った。\n\n青の魔女が大日向を溺愛していると知られていれば、人質に取られる事は想像に難くない。\n\nそうなれば青の魔女は荒瀧組に逆らえなくなる。もちろん、細かな状況次第ではあるが……\n\n青の魔女はもう一度しつこく大利に「絶対に奥多摩から出ないように」と念押ししてから、目玉の使い魔を解除して消した。隠密中に急に大利から通話が来ると困るからだ。",
+      "vi_text": "Xem xét mức độ bài bản của cuộc tập kích, có thể đoán Long Phù Thủy đã làm rò rỉ kha khá thông tin, nhưng nhìn vào việc kẻ theo dõi Lam Phù Thủy chỉ là một nữ phù thủy tép riu đầy khinh địch thì thông tin của băng Arataki vẫn còn rất nhiều lỗ hổng.\n\nLam Phù Thủy thầm cầu mong Ohinata đã trốn thoát thành công khỏi băng Arataki và đang ẩn nấp an toàn.\n\nNếu chúng biết Lam Phù Thủy hết mực cưng chiều Ohinata, việc cô bé bị bắt làm con tin là điều không khó để hình dung.\n\nKhi đó, Lam Phù Thủy sẽ không thể chống lại băng Arataki. Tất nhiên, còn tùy thuộc vào tình hình cụ thể...\n\nLam Phù Thủy lại nhắc đi nhắc lại với Oori thêm lần nữa: \"Tuyệt đối không được rời khỏi Okutama\", rồi mới giải trừ con mắt sử ma. Bởi nếu Oori đột ngột liên lạc trong lúc cô đang ẩn mình thì sẽ rất rắc rối."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "大利の危機感の薄さを鑑みれば、通話をしてくるなと言っても何かの拍子に最悪のタイミングで通話してくる可能性はあるように思えた。不確定要素は消しておきたい。\n\n緊急事態宣言下でも往来に多少の人の行き来はあり、それとなく周囲の様子を観察しながら文京区中心部に向かう青の魔女は見咎められなかった。\n\n不安げで混乱した様子の警備隊の話を盗み聞いたところによると、やはり目玉の魔女、夜の魔女、煙草の魔女は敗北したようだった。\n\nしかし荒瀧組は三人の降参を受け入れ、殺してはいないらしい。\n\nそして未来視は初動の指示の後に指揮を執る事ができていないが、捕まったとか、殺されたとか、そんな話も出ていない。上手く潜伏してくれているようだ。",
+      "vi_text": "Xét tới tính thiếu cảnh giác của Oori, cô cảm thấy dù đã dặn đừng gọi nhưng vẫn có khả năng anh ta sẽ gọi đến vào thời điểm tồi tệ nhất vì lý do nào đó. Cô muốn loại bỏ mọi yếu tố bất định.\n\nNgay cả trong tình trạng khẩn cấp, trên đường vẫn có vài người qua lại, nên Lam Phù Thủy vừa để ý quan sát xung quanh vừa hướng về khu trung tâm quận Bunkyo mà không bị ai nghi ngờ.\n\nNghe lỏm cuộc trò chuyện của đội cảnh vệ trông có vẻ đầy bất an và hoang mang, quả nhiên Mục Ngọc Phù Thủy, Dạ Phù Thủy và Yên Thảo Phù Thủy đều đã bị đánh bại.\n\nTuy nhiên, băng Arataki đã chấp nhận sự đầu hàng của ba người và dường như không giết họ.\n\nCòn Tiên Tri tuy không thể chỉ huy sau những chỉ thị ban đầu, nhưng cũng không có tin tức nào nói rằng ông bị bắt hay bị giết. Có vẻ ông ta đã ẩn nấp thành công."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "青の魔女は早足に歩きながら耳で拾える限りの情報を拾いつつ、一番大日向がいる可能性の高い東京魔法大学の門前まで来た。\n\n大学内部には明らかに学生でも教員でも無い、如何にもチンピラといった格好の男や女がウロついている。全員一気に殺すのは簡単だが、そうすれば奥に見える魔力の揺らぎの主、魔法使いか魔女が飛んでくるだろう。\n\n魔女と魔法使いを含め、大学内の敵を皆殺しにする自信はある。\n\nしかし、大日向の所在も安否も分からない今は安易に暴れるわけにはいかない。\n\n大日向教授（父）の銅像の後ろの茂みに隠れながら、さてどう探りを入れようかと考えていると、急に小声で話しかけられた。",
+      "vi_text": "Lam Phù Thủy vừa rảo bước vừa thu thập tất cả thông tin có thể nghe được, rồi đi đến trước cổng Đại Học Ma Pháp Tokyo, nơi có khả năng Ohinata đang ở đó cao nhất.\n\nBên trong trường đại học, những gã đàn ông và đàn bà ăn mặc đậm chất du côn, rõ ràng không phải là sinh viên hay giảng viên, đang lượn lờ qua lại. Giết sạch bọn chúng cùng một lúc thì rất dễ, nhưng nếu làm vậy, kẻ đang tạo ra dao động ma lực mập mờ ở phía sâu bên trong, dù là pháp sư hay phù thủy, chắc chắn sẽ lập tức bay tới.\n\nCô tự tin có thể giết sạch kẻ địch bên trong trường, bao gồm cả phù thủy lẫn pháp sư.\n\nThế nhưng hiện tại, khi tung tích và sự an nguy của Ohinata vẫn chưa rõ ràng, cô không thể hành động bừa bãi.\n\nTrong lúc nấp sau bụi cây phía sau bức tượng đồng của Giáo sư Ohinata (cha) và suy tính cách thăm dò, đột nhiên có tiếng người thì thầm gọi cô."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "「魔女様。青の魔女様ですよね？」\n\n「！？」\n\n青の魔女は突然隣に湧き出した気配と声に悲鳴を上げかけた。\n\n咄嗟に竹刀袋でぶん殴ろうとして、隣に湧き出たのが魔法言語学科助教授の七瀬ななせ七海ななみ女史だと気付き寸前で止める。\n\n七瀬はまつ毛の先で止まった凶器に冷や汗を流し、両手を上げた。",
+      "vi_text": "\"Phù Thủy-sama. Ngài là Lam Phù Thủy-sama phải không ạ?\"\n\n\"!?\"\n\nLam Phù Thủy suýt nữa thì hét toáng lên trước sự hiện diện và giọng nói bất thình lình xuất hiện ngay bên cạnh.\n\nTheo phản xạ, cô định dùng túi kiếm tre đập một cú thì nhận ra người vừa xuất hiện bên cạnh là Phó giáo sư Khoa Ngôn ngữ Ma pháp Nanase Nanami, liền dừng lại trong gang tấc.\n\nNanase toát mồ hôi hột trước món hung khí dừng lại ngay sát đầu lông mi liền vội vã giơ hai tay lên."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "「す、すみません……」\n\n「驚いた。まるで気配が無かったぞ」\n\n「仮死魔法を使ってずっと隠れていました。そうしたら魔女様が近くに来られたので」\n\n「ああ。なるほど、素晴らしい判断だ」\n\n青の魔女は感心し、頷いた。流石はエリート集団魔法大学の助教授だ。",
+      "vi_text": "\"X-Xin lỗi ngài...\"\n\n\"Làm tôi giật cả mình. Hoàn toàn không thấy chút khí tức nào cả.\"\n\n\"Tôi đã dùng ma pháp giả chết để trốn suốt từ nãy đến giờ. Thấy Phù Thủy-sama đến gần nên tôi mới ra mặt ạ.\"\n\n\"À. Ra vậy, phán đoán tuyệt vời lắm.\"\n\nLam Phù Thủy thầm thán phục rồi gật đầu. Quả không hổ danh là Phó giáo sư của trường Đại Học Ma Pháp tập hợp toàn những nhân vật ưu tú."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "仮死魔法は蜘蛛の魔女の魔法の一つで、魔物や魔女、魔法使いから視覚的にも嗅覚的にも感知されにくくなる。喋ったり動いたりした途端に魔法が解けるし、視界の中に目立つ形で入れば流石に気付かれるので奇襲に使えるものではないが、敵をやり過ごすには最適である。正に今のような状況で難を逃れるには最適解と言えるだろう。\n\n仮死魔法の効果中でも普通に見聞きはできる。ありがたい事に、七瀬助教授は大学内で起きたり話されたりした事をほとんど知っていた。文京区役所の戦いの一部始終も。目玉の使い魔で探りを入れたりもしていたという（途中で破壊されてしまったが）。\n\n青の魔女は銅像の後ろの茂みにしゃがみ込みつつ、七瀬助教授からヒソヒソ声で事の顛末を聞いた。\n\n七瀬助教授は緊急事態宣言発令時に大学構内にいたので、文京区役所に起きた戦いの全てを実際に見たわけではない。ただ、戦いの結末は目玉の使い魔が間に合って見る事ができていた。\n\nそれによると、荒瀧組の魔女が魔法暴走魔法を使ったらしい。",
+      "vi_text": "Ma pháp giả chết là một trong những ma pháp của Tri Chu Phù Thủy, khiến bản thân khó bị ma vật, phù thủy hay pháp sư phát hiện cả về thị giác lẫn khứu giác. Chỉ cần cất tiếng nói hay cử động là ma pháp sẽ lập tức bị giải trừ, hơn nữa nếu lọt vào tầm mắt đối phương một cách lộ liễu thì kiểu gì cũng bị phát hiện nên không thể dùng để đánh lén, nhưng để trốn tránh kẻ địch thì lại là lựa chọn tối ưu. Nói không chừng, đây chính là giải pháp hoàn hảo nhất để thoát nạn trong tình cảnh hiện tại.\n\nNgay cả trong thời gian ma pháp giả chết phát huy tác dụng, người dùng vẫn có thể nghe nhìn bình thường. Rất may là Phó giáo sư Nanase gần như nắm rõ mọi việc diễn ra và được bàn tán bên trong trường đại học. Cả toàn bộ diễn biến trận chiến ở Tòa thị chính quận Bunkyo nữa. Nghe nói cô ấy cũng đã dùng mắt sử ma để dò la tình hình (dù giữa chừng đã bị phá hủy).\n\nVừa ngồi xổm trong bụi rậm sau bức tượng đồng, Lam Phù Thủy vừa lắng nghe Phó giáo sư Nanase thì thào kể lại ngọn ngành sự việc.\n\nVì Phó giáo sư Nanase đang ở trong khuôn viên trường đại học vào thời điểm ban bố tình trạng khẩn cấp, nên cô ấy không trực tiếp chứng kiến toàn bộ trận chiến xảy ra ở Tòa thị chính quận Bunkyo. Tuy nhiên, con mắt sử ma đã kịp đến nơi để cô nhìn thấy kết cục của trận đánh.\n\nTheo lời cô ấy, dường như một nữ phù thủy của băng Arataki đã sử dụng ma pháp gây bạo phát ma pháp."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "区役所に攻めてきた敵は三人。全員魔石持ちだった。そのうち一人は使い魔到着前に死んでいて、魔女集会の三人の奮戦ぶりが窺い知れる。\n\nしかし煙草の魔女が残り二人を一網打尽にすべく大魔法を唱えた瞬間、敵の魔女が未知の呪文を詠唱。途端に煙草の魔女は魔力コントロールを著しく崩し、魔法を暴走させかけた。\n\n煙草の魔女の杖は量産品で、性能が低い。目玉の魔女は慌てて自分の0933謹製特注杖を握らせ、辛うじて魔力の制御を取り戻させ大魔法が完全に制御下を離れる惨事は防がれた。\n\nが、一連の混乱の隙に夜の魔女は杖を腕ごと持っていかれ、気絶。夜の魔法が解除される。\n\n煙草の魔女は魔法を暴走させかけたせいで疲労困憊。",
+      "vi_text": "Kẻ địch tấn công vào Tòa thị chính gồm ba người. Tất cả đều mang theo ma thạch. Trong số đó, một tên đã chết trước khi con mắt sử ma kịp tới nơi, cho thấy ba người của Hội Đồng Phù Thủy đã chiến đấu quả cảm đến mức nào.\n\nThế nhưng đúng khoảnh khắc Yên Thảo Phù Thủy xướng niệm đại ma pháp để tóm gọn hai kẻ còn lại trong một mẻ lưới, nữ phù thủy của đối phương đã ngâm xướng một câu chú lạ lẫm. Ngay lập tức, việc kiểm soát ma lực của Yên Thảo Phù Thủy bị rối loạn nghiêm trọng, suýt nữa khiến ma pháp bạo phát.\n\nCây trượng của Yên Thảo Phù Thủy là hàng sản xuất hàng loạt, hiệu năng rất thấp. Mục Ngọc Phù Thủy vội vàng đưa cây trượng đặt làm riêng do 0933 chế tác của mình vào tay cô ta, giúp cô ta chật vật lấy lại quyền kiểm soát ma lực và ngăn chặn được thảm kịch đại ma pháp hoàn toàn mất kiểm soát.\n\nThế nhưng trong lúc hỗn loạn đó, Dạ Phù Thủy đã bị chém đứt cả cánh tay lẫn cây trượng rồi ngất đi. Ma pháp bóng đêm vì thế mà bị giải trừ.\n\nYên Thảo Phù Thủy kiệt sức hoàn toàn do suýt làm bạo phát ma pháp."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 153,
+      "jp_text": "勝ち目を失った目玉の魔女は降伏勧告に従い、降参した。\n\n青の魔女は相手が相手だとはいえ負けるのが早いと思っていたが、納得した。\n\n荒瀧組は最悪文京区を更地にすると聞いていた。隠し玉の正体は大規模広範囲魔法ではなく、魔法暴走だったのだ。\n\n魔女や魔法使いの魔力コントロールを乱し、大魔法を暴走させれば、敵を極めて強力な爆弾に変えられるも同然。\n\n葛飾区は魔法使いが魔法を暴走させ、爆死して更地になったし、地獄の魔女も魔法の暴走で管理区を崩壊させている。爆弾の威力は実証済みだ。\n\nそんな魔法があるとなると迂闊にキュアノスを使えない。",
+      "vi_text": "Không còn cơ hội chiến thắng, Mục Ngọc Phù Thủy đành làm theo lời khuyến cáo đầu hàng và chịu trói.\n\nLam Phù Thủy vốn nghĩ dù đối thủ có là ai đi nữa thì họ cũng bại trận quá nhanh, nhưng giờ thì cô đã hiểu ra.\n\nCô từng nghe nói trong trường hợp xấu nhất băng Arataki sẽ san phẳng quận Bunkyo. Hóa ra át chủ bài thực sự của chúng không phải là ma pháp diện rộng quy mô lớn, mà chính là bạo phát ma pháp.\n\nNếu làm rối loạn khả năng kiểm soát ma lực của phù thủy hoặc pháp sư khiến đại ma pháp bạo phát, không khác nào biến đối phương thành một quả bom cực kỳ uy lực.\n\nQuận Katsushika từng bị san phẳng sau khi một pháp sư làm bạo phát ma pháp rồi nổ tung mà chết, còn Địa Ngục Phù Thủy cũng từng khiến khu vực quản lý sụp đổ vì ma pháp bạo phát. Uy lực của thứ vũ khí sống đó đã được chứng minh trên thực tế.\n\nNếu có loại ma pháp như vậy tồn tại, cô không thể tùy tiện sử dụng trượng Kyanos."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "jp_text": "キュアノスで異常増幅した魔法はコントロールが難しい。暴走させられたら文京区どころか東京の半分が氷河に沈むだろう。\n\nちょうど三人の魔女が区役所で敗北した頃、魔法大学には「組長」と「若頭」と呼ばれる二人の魔法使いが取り巻きの兵力を率いて攻め込んできた。\n\n魔法大学は徹底抗戦派と無血開城派で割れていて、大日向教授の制止を振り切った徹底抗戦派が二人の魔法使いの迎撃を行う。\n\n戦闘学科を中心にした教授陣と学生たちは、研究用に大学に保管されていたマモノバサミに上手く若頭をひっかける事に成功し、魔法の集中砲火を浴びせた。\n\nが、魔法の根本的威力不足は如何ともしがたい。",
+      "vi_text": "Ma pháp được khuếch đại dị thường qua Kyanos rất khó kiểm soát. Nếu bị ép bạo phát, không những quận Bunkyo mà có khi phân nửa Tokyo sẽ chìm trong sông băng.\n\nĐúng vào khoảng thời gian ba nữ phù thủy bại trận ở Tòa thị chính, hai pháp sư được gọi là \"Thủ lĩnh\" và \"Phó thủ lĩnh\" đã dẫn theo đám tùy tùng đánh tràn vào Đại Học Ma Pháp.\n\nĐại Học Ma Pháp bị chia rẽ giữa phe kiên quyết kháng cự và phe mở cửa đầu hàng trong hòa bình; phớt lờ lời can ngăn của Giáo sư Ohinata, phe kiên quyết kháng cự đã xông ra nghênh chiến hai pháp sư.\n\nĐội ngũ giảng viên cùng sinh viên nòng cốt là Khoa Chiến đấu đã gài bẫy thành công tên Phó thủ lĩnh vào chiếc bẫy ma thú được lưu trữ trong trường để phục vụ nghiên cứu, rồi dội hỏa lực ma pháp dồn dập vào hắn.\n\nThế nhưng việc ma pháp thiếu hụt uy lực căn bản là điều không thể bù đắp nổi."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "jp_text": "若頭は全身痣まみれになり膝をついたが、大きな負傷はなく。徹底抗戦派は組長が唱えた魔法によって全員屈服させられ、敗北した。\n\n「屈服というのは？　まさか傀儡魔法か？」\n\n青の魔女に緊張が走る。入間と同じ魔法の使い手だとすれば、いよいよ魔女集会壊滅が現実のものとして見えてきてしまう。\n\nしかし七瀬助教授は首を横に振った。\n\n「いえ。効果としては『命令に逆らえなくなる』という感じに見えました。命令に逆らおうとして口と体が動かなくなるなど、明らかに逆らう意思自体は持てていたので、思考が捻じ曲げられているわけではないですね。魔法をかけてから効果が発揮されるまでに３０秒ほどの猶予期間もありました。傀儡魔法の基幹単語も含まれていませんでした」",
+      "vi_text": "Tên Phó thủ lĩnh tuy bầm dập khắp người và phải quỳ sụp xuống, song không bị thương tích gì nặng. Toàn bộ phe kiên quyết kháng cự đều bị ma pháp mà tên Thủ lĩnh thi triển khuất phục và chịu thất bại.\n\n\"Khuất phục là sao? Chẳng lẽ là ma pháp khiển rối?\"\n\nLam Phù Thủy thoáng căng thẳng. Nếu đối phương là kẻ sử dụng cùng loại ma pháp với tên Iruma, viễn cảnh Hội Đồng Phù Thủy bị hủy diệt sẽ thực sự cận kề ngay trước mắt.\n\nThế nhưng Phó giáo sư Nanase lắc đầu.\n\n\"Dạ không. Về hiệu quả, tôi thấy nó giống như 'không thể làm trái mệnh lệnh' hơn. Khi cố chống lại mệnh lệnh thì miệng và cơ thể sẽ bất động, rõ ràng họ vẫn giữ được ý chí phản kháng nên suy nghĩ không hề bị bóp méo. Từ lúc thi triển ma pháp cho đến khi phát huy tác dụng còn có khoảng ba mươi giây trễ. Trong đó cũng không hề có các từ ngữ then chốt của ma pháp khiển rối.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "jp_text": "「基幹単語が違うなら傀儡魔法じゃないな。良かった……」\n\n「大学に連行されてきた三人の魔女様には、教授や学生に使ったのとは別の呪文を唱えていましたし、呪文とは別に契約への同意を求めていました。どうも魔女様方には同意が必要な魔法を使う必要があるようでして、お三方とも同意を拒否され、同意を得るため拷問の準備を始めるという話をしていました」\n\n「穴の多い魔法だな。組長とやらは劣化入間と考えて良さそうだ」\n\n比較対象を思って安堵した青の魔女を、七瀬助教授は目を吊り上げ見咎めた。\n\n「何を安心しているんですか。未来視様が倒れ、目玉の魔女様が拘束され拷問にかけられようとしているんです。状況を打開できるのは青の魔女様だけなんですよ」",
+      "vi_text": "\"Nếu từ ngữ then chốt khác biệt thì không phải là ma pháp khiển rối rồi. May quá...\"\n\n\"Với ba vị Phù Thủy-sama bị áp giải về trường, chúng niệm một câu chú khác hẳn câu dùng cho các giáo sư và sinh viên, ngoài câu chú ra còn bắt họ phải đồng ý giao ước. Xem chừng với các Phù Thủy-sama, chúng bắt buộc phải dùng loại ma pháp cần sự ưng thuận, nhưng cả ba người đều từ chối, nên chúng đang nói chuyện chuẩn bị tra tấn để ép họ đồng ý.\"\n\n\"Một thứ ma pháp đầy sơ hở. Có vẻ tên Thủ lĩnh đó chỉ là phiên bản lỗi của Iruma thôi.\"\n\nThấy Lam Phù Thủy tỏ ra nhẹ nhõm khi so sánh đối tượng, Phó giáo sư Nanase nhướng mắt lườm trách.\n\n\"Ngài còn thở phào cái gì chứ! Tiên Tri-sama thì gục ngã, Mục Ngọc Phù Thủy-sama thì bị trói và sắp sửa bị tra tấn. Người duy nhất có thể xoay chuyển tình thế này chỉ có Lam Phù Thủy-sama thôi đấy!\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "jp_text": "「あ、ああ。悪い。しかし私としては慧ちゃんさえ助かれば……」\n\n青の魔女は言いかけ、顔面に飛んできたグーパンチを反射的に避けた。\n\n続く二発目も避け、目を白黒させると、七瀬助教授は声を潜めたまま静かに激怒し拳を固く握りしめていた。\n\n「ふざけるのも大概にして頂かないと私も手が出ますよ？\n\n何が慧ちゃんさえ助かれば、ですか。",
+      "vi_text": "\"À, ừ. Tôi xin lỗi. Nhưng đối với tôi, chỉ cần Kei-chan được cứu là...\"\n\nLam Phù Thủy vừa nói được nửa câu thì theo phản xạ né được một cú đấm thẳng nhắm vào mặt.\n\nTránh tiếp cú đấm thứ hai rồi tròn mắt kinh ngạc, cô thấy Phó giáo sư Nanase đang siết chặt nắm đấm, kìm giọng trong cơn thịnh nộ tột cùng.\n\n\"Nếu ngài không chịu thôi ngay cái trò đùa cợt ấy đi thì tôi cũng không nương tay nữa đâu đấy?\n\nCái gì mà chỉ cần Kei-chan được cứu chứ?"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "jp_text": "貴女が。貴女が廃墟なんかを守っているせいで。大日向教授は、服毒自殺未遂をしたんです」\n\n「……なんだって？」\n\n「ほら！　知りもしない！　僭越ながら申し上げますが、貴女はただの守護者気取りです。全然守れてなんかいません」\n\n血の気が引く青の魔女に、七瀬助教授は舌打ちして懇々と状況を説く。\n\n「大日向教授は聡明です。自分が敵の手に落ちれば、貴女への人質に使われると分かっていた。だからギリギリまで荒瀧組に交渉を試み、交渉が決裂した途端に毒を飲みました。",
+      "vi_text": "Là do ngài! Chính vì ngài cứ bám lấy bảo vệ cái đống tàn tích ấy, mà Giáo sư Ohinata đã uống thuốc độc tự sát không thành đấy!\"\n\n\"...Cô nói cái gì cơ?\"\n\n\"Đấy thấy chưa! Ngài có biết cái gì đâu! Tôi xin mạo muội nói thẳng, ngài chỉ là kẻ làm màu ra vẻ người bảo hộ thôi. Ngài có bảo vệ được cái gì đâu!\"\n\nNhìn Lam Phù Thủy mặt mày cắt không còn giọt máu, Phó giáo sư Nanase tặc lưỡi rồi gay gắt giải thích cặn kẽ tình hình.\n\n\"Giáo sư Ohinata rất thông minh. Em ấy biết rõ nếu mình rơi vào tay kẻ địch thì sẽ bị dùng làm con tin để uy hiếp ngài. Cho nên em ấy đã cố gắng đàm phán với băng Arataki đến tận giây phút cuối cùng, và ngay khi đàm phán đổ vỡ, em ấy liền uống độc."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "jp_text": "組長が気付いて毒を吐かせたので一命は取り留めましたが、意識不明です。\n\n大日向教授に、まだ１５歳の女の子に、そこまでさせたのは貴女です！\n\n貴女が彼女を溺愛するから、彼女には人質としての価値が生まれてしまった。\n\nそれなのに貴女は傍で守る事もしないで空っぽの街に固執して。傍にいなかったせいで、教授はいま敵の手の中で命が危うい。\n\n貴女が教授の傍にいれば。最初から文京区にいれば。大学は落ちていなかったし、目玉の魔女様も、夜の魔女様も、煙草の魔女様も、敵に降伏せずに済んだ。未来視様だって倒れるまで無理をする必要はきっと無かった。",
+      "vi_text": "Tên Thủ lĩnh phát hiện ra và móc họng ép nôn độc nên em ấy mới giữ được tính mạng, nhưng hiện vẫn đang bất tỉnh.\n\nNgười đã dồn Giáo sư Ohinata, dồn một cô bé mới mười lăm tuổi đến bước đường cùng đó chính là ngài!\n\nChính vì ngài cưng chiều em ấy quá mức, nên em ấy mới biến thành con tin có giá trị lớn đến thế.\n\nVậy mà ngài không thèm ở bên cạnh bảo vệ, lại cứ khăng khăng bám lấy một thành phố trống rỗng. Vì ngài không ở bên, nên giờ đây tính mạng của Giáo sư đang ngàn cân treo sợi tóc trong tay kẻ địch.\n\nGiá như ngài ở bên cạnh Giáo sư! Giá như ngay từ đầu ngài đã có mặt ở quận Bunkyo! Trường đại học đã không thất thủ, Mục Ngọc Phù Thủy-sama, Dạ Phù Thủy-sama và Yên Thảo Phù Thủy-sama đã không phải đầu hàng kẻ địch. Cả Tiên Tri-sama chắc chắn cũng không cần phải gồng mình quá sức đến mức gục ngã!"
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "jp_text": "分かりますよ、貴女のトラウマと悲しみは私の想像には余るものでしょう。当時貴女はまだ高校三年生だった。\n\nでも、いつまでセンチメンタルに浸って青梅に引きこもるつもりですか！　今を見て下さい！」\n\n三度目の拳を、青の魔女は避けなかった。顔面に拳が突き刺さるが、微動だにしない。\n\n七瀬は砕けそうに痛む拳をもう一度構え、怒気を発しながら脅す。\n\n「もう一発いくか、目を覚まして状況を打開するために真面目にちゃんと働くか。どっちにします？」",
+      "vi_text": "Tôi hiểu chứ, những tổn thương và nỗi đau của ngài có lẽ vượt xa trí tưởng tượng của tôi. Khi ấy ngài mới chỉ là học sinh năm ba cao trung.\n\nNhưng ngài định đắm chìm trong nỗi ủy mị sầu não ấy rồi ru rú ở Ome đến bao giờ nữa! Hãy nhìn vào thực tại trước mắt đi!\"\n\nĐến cú đấm thứ ba, Lam Phù Thủy không né tránh nữa. Nắm đấm giáng thẳng vào mặt cô, nhưng cô không hề lay chuyển một phân.\n\nNanase lại giơ nắm tay đau nhói như muốn gãy lên lần nữa, vừa hầm hầm giận dữ vừa đe dọa.\n\n\"Ăn thêm một đấm nữa, hay là tỉnh ngộ ra rồi nghiêm túc làm việc đàng hoàng để xoay chuyển tình thế? Ngài chọn cái nào?\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "jp_text": "「……動こう。確かに全て私のせいだ」\n\n青の魔女は明白な危機下で第三者に厳しく言われ、胸の痛みと激しい自責に苦しんだ。\n\n地獄の魔女は、自分と同じように護るべきものを失ってもなお、前を見据え進んでいった。\n\n彼女を見習ってそうすべきだったのだ。もっと早くに。\n\n当然、最も悪いのは攻め入ってきて暴力を振り撒いている荒瀧組だ。",
+      "vi_text": "\"...Tôi sẽ hành động. Quả thực mọi chuyện đều là lỗi của tôi.\"\n\nBị một người ngoài chỉ trích gay gắt ngay giữa cơn khủng hoảng rõ mười mươi, Lam Phù Thủy day dứt trong nỗi đau nhói lồng ngực và sự tự trách dữ dội.\n\nĐịa Ngục Phù Thủy dù cũng mất đi những điều cần bảo vệ giống như cô, nhưng người ta vẫn ngẩng cao đầu hướng về phía trước.\n\nLẽ ra cô phải học theo cô ấy từ sớm hơn.\n\nĐương nhiên, kẻ đáng trách nhất vẫn là băng Arataki đã tràn vào reo rắc bạo lực."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "jp_text": "しかし次に悪いのは自分だ、と青の魔女は己を責めた。\n\n再び大切なものを取りこぼしかけるまで、青の魔女は過去に後ろ髪を引かれたままだった。\n\n七瀬助教授は顔つきが変わった青の魔女に、構えた拳を下げた。\n\nまだ怒りの色を残しながらも、更に貴重な情報を授けてくれる。\n\n仲間が倒れ、囚われていくのを見ながら、飛び出していきたい衝動に耐え、情報収集に徹してくれていたおかげで、青の魔女には充分な情報が渡る。",
+      "vi_text": "Thế nhưng kẻ đáng trách tiếp theo chính là bản thân mình, Lam Phù Thủy thầm tự cắn rứt.\n\nCho đến khi suýt đánh mất thêm một thứ quý giá nữa, Lam Phù Thủy vẫn mãi bị níu chân bởi quá khứ.\n\nThấy nét mặt của Lam Phù Thủy đã thay đổi, Phó giáo sư Nanase hạ nắm đấm xuống.\n\nDù sắc mặt vẫn còn vương nét giận dữ, cô ấy vẫn cung cấp thêm những thông tin vô cùng quý giá.\n\nNhờ Nanase đã nén lại thôi thúc muốn lao ra khi thấy đồng đội ngã xuống và bị bắt giữ để chuyên tâm thu thập tin tức, Lam Phù Thủy mới có được đầy đủ thông tin cần thiết."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "jp_text": "「荒瀧組は中庭に有力者たちを集め、魔法で屈服させ、情報を引き出しています。大日向教授の所在は隠されてしまい不明ですが、闇雲に探して回るよりまずは中庭の様子を窺うのが良いでしょう」\n\n「ああ、分かった」\n\n「私はもう魔力が１Ｋも残っていません。お役に立てませんから、後は青の魔女様にお任せします。いいですか？　死んでも大日向教授は助けて下さい。それが貴女が果たすべき最低限の責任です。そしてその後に敵を一掃して下さい。できないとは言わせませんよ」\n\n青の魔女は七瀬に半分蹴り出されるようにして隠れていた茂みから追い出された。\n\n青の魔女は早速言われた通り中庭の様子を見に行こうとする。が、門から中庭にかけてのルートには荒瀧組の手の者と思われるチンピラがうろついていたので、建物の影で大きく跳躍して屋上へ移動し、屋上伝いに中庭が見える位置へ移動した。",
+      "vi_text": "\"Băng Arataki đang tập trung những nhân vật có tầm ảnh hưởng ở sân trong, dùng ma pháp khuất phục họ để moi thông tin. Tung tích của Giáo sư Ohinata đã bị giấu kín nên không rõ ở đâu, nhưng thay vì mò mẫm vô định thì tốt nhất ngài nên đến thám thính tình hình sân trong trước đã.\"\n\n\"Ừ, tôi hiểu rồi.\"\n\n\"Ma lực của tôi không còn nổi 1k. Tôi không giúp gì được nữa nên việc còn lại đành nhờ cậy Lam Phù Thủy-sama. Nghe rõ chưa ạ? Dù có phải chết ngài cũng phải cứu cho bằng được Giáo sư Ohinata. Đó là trách nhiệm tối thiểu ngài phải hoàn thành. Rồi sau đó hãy quét sạch toàn bộ kẻ địch. Tôi không cho phép ngài nói không làm được đâu đấy.\"\n\nLam Phù Thủy như thể bị Nanase đá đít đuổi ra khỏi bụi rậm đang ẩn nấp.\n\nLam Phù Thủy lập tức định đi quan sát sân trong đúng như lời dặn. Thế nhưng dọc tuyến đường từ cổng vào sân trong đều có tay chân của băng Arataki lượn lờ, nên cô mượn bóng râm của tòa nhà bật nhảy một cú thật cao lên sân thượng, rồi lần theo các nóc nhà di chuyển đến vị trí có thể nhìn xuống sân trong."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "jp_text": "もし発見されてしまい、大日向の身の安全を盾に脅迫されれば、容易く屈する自信がある。誰のためにも見つかってはいけない。\n\n幸い誰にも見つからず、青の魔女は中庭が覗けるいい位置につく事ができた。\n\n中庭にはまるで銃殺前の整列のように後ろ手に縛られた教授たちや近隣の有力者たち（魔女を除く）が横一列に膝をつき並べられている。\n\nその有力者たちに、五十がらみの厳つい顔をした男が肩に手を置いては魔法をかけていた。全員に魔法をかけ終えると尋問をはじめる。耳を澄ませると、小さく会話が聞こえてくる。\n\n「もう一度聞くぞ。嘘偽りなく答えろ。杖職人はどこにいる？」",
+      "vi_text": "Nếu không may bị phát hiện và đối phương lấy sự an nguy của Ohinata ra làm bia đỡ đạn uy hiếp, cô thừa biết mình sẽ dễ dàng chịu khuất phục. Dù vì bất kỳ ai đi chăng nữa, cô cũng tuyệt đối không được để bị phát hiện.\n\nMay mắn là không ai trông thấy, Lam Phù Thủy đã chiếm được một vị trí rất thuận lợi để nhìn xuống sân trong.\n\nTại sân trong, các giáo sư và những nhân vật có vai vế lân cận (không bao gồm các phù thủy) bị trói ngoặt tay sau lưng đang quỳ thành một hàng ngang, không khác nào một buổi xếp hàng trước khi bị xử bắn.\n\nMột gã đàn ông khoảng năm mươi tuổi với khuôn mặt hung tợn lần lượt đặt tay lên vai từng người có vai vế đó để niệm ma pháp. Sau khi đặt bùa chú lên toàn bộ bọn họ, hắn bắt đầu tra khảo. Lắng tai nghe kỹ, cô có thể nghe thấy những mẩu đối thoại khe khẽ vọng lại.\n\n\"Tao hỏi lại lần nữa. Liệu mà trả lời cho thật thà. Thợ chế tác trượng đang ở đâu?\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "jp_text": "「分かりません。青梅市にいると聞いています」\n\n「名前は？　0933じゃないぞ、本名だ」\n\n「分かりません」\n\n「性別は？　年齢は？」\n\n「男か女。年齢は５～１５０歳の可能性が高いです」",
+      "vi_text": "\"Tôi không biết. Tôi chỉ nghe nói người đó đang ở thành phố Ome.\"\n\n\"Tên là gì? Không phải cái mã 0933, tao muốn biết tên thật.\"\n\n\"Tôi không biết.\"\n\n\"Giới tính? Bao nhiêu tuổi?\"\n\n\"Nam hoặc nữ. Tuổi tác thì khả năng cao là từ năm đến một trăm năm mươi tuổi.\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "jp_text": "不明瞭極まる回答を聞き、組長と思われる魔法使いは唸った。\n\n「くそっ、お前はもういい。次、お前だ。杖職人はどこにいる？」\n\n「分かりません。僕は杖職人が現在貿易船で密かに北海道へ送られ技術提供をしているという話を信じています」\n\n「名前は？　性別は？　年齢は？」\n\n「全て分かりません」",
+      "vi_text": "Nghe câu trả lời mơ hồ đến cực điểm, gã pháp sư có vẻ là tên Thủ lĩnh gầm gừ cáu kỉnh.\n\n\"Khốn kiếp, mày cút đi. Tiếp theo, là mày. Thợ chế tác trượng đang ở đâu?\"\n\n\"Tôi không biết. Tôi thì tin vào lời đồn rằng thợ chế tác trượng hiện đã được tàu buôn bí mật đưa tới Hokkaido để hỗ trợ kỹ thuật rồi.\"\n\n\"Tên gì? Giới tính? Tuổi tác?\"\n\n\"Tất cả tôi đều không biết.\""
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "jp_text": "またもや中身の無い答えが返り、魔法使いはイライラと頭を掻く。\n\n「この野郎……！　次、お前！　杖職人はどこにいる！？　何者だ！？」\n\n「分かりません。私は杖職人と未来視様の同一人物説を支持しています」\n\n「ふざけやがって……！　全員話が違うじゃねぇか。どうなってやがる？」\n\n話を盗み聞く青の魔女は思わず微笑んだ。今この時ほど大利のコミュ障に感謝した事はない。",
+      "vi_text": "Lại thêm một câu trả lời vô nghĩa nữa, gã pháp sư bực bội gãi đầu.\n\n\"Thằng chó này...! Tiếp theo, mày! Thợ chế tác trượng đang ở đâu!? Hắn là ai!?\"\n\n\"Tôi không biết. Tôi ủng hộ giả thuyết thợ chế tác trượng và Tiên Tri-sama là cùng một người.\"\n\n\"Lũ khốn này giỡn mặt tao à...! Đứa nào nói cũng một nẻo thế hả? Rốt cuộc là thế nào đây?\"\n\nNghe lỏm được những lời đó, Lam Phù Thủy bất giác mỉm cười. Chưa bao giờ cô cảm thấy biết ơn chứng sợ giao tiếp của Oori như lúc này."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 305,
+      "jp_text": "表舞台への顔出しを拒否し続けてきたおかげで、荒瀧組はワケが分からなくなっている。\n\nもしも大利が社交的で人格的に優れ積極的に社会と交流を持っていたら、とっくに居場所の情報を抜き出され、大利の身に危機が迫っていただろう。\n\n依然、事態は深刻だ。\n\nしかし大利の意固地な対人恐怖症のせいで敵が混乱しているのを見ていると、肩の力が抜ける。\n\n大利はあんなにぽけーっとしているのに、名前が出るだけでなんとかなりそうだと不思議と思わせてくれる。\n\n青の魔女は大利に贈られた御守りアミュレットを服の上から握りしめ、必ず大日向を見つけ出し、救い出す事を己自身に誓った。",
+      "vi_text": "Nhờ anh khăng khăng từ chối xuất đầu lộ diện, băng Arataki mới hoàn toàn mù tịt không hiểu nổi cái quái gì đang diễn ra.\n\nNếu Oori là một người khéo giao tiếp, nhân cách tuyệt vời và tích cực hòa nhập với xã hội, có lẽ thông tin về nơi ở của anh đã bị moi ra từ lâu, và hiểm nguy ắt hẳn đã ập đến với anh rồi.\n\nTình hình hiện tại vẫn vô cùng nghiêm trọng.\n\nThế nhưng nhìn thấy kẻ địch rối như tơ vò chỉ vì chứng sợ tiếp xúc xã hội cứng đầu của Oori, cô lại thấy nhẹ cả người.\n\nOori rõ ràng ngơ ngơ ngác ngác như thế, vậy mà chỉ cần cái tên anh được nhắc đến, kỳ lạ thay lại khiến người ta cảm thấy mọi chuyện rồi sẽ ổn thôi.\n\nLam Phù Thủy nắm chặt chiếc bùa hộ mệnh Oori tặng qua lớp áo, tự thề với lòng nhất định sẽ tìm ra và giải cứu Ohinata."
+    }
+  ]
+}

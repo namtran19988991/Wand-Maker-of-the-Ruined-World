@@ -20,7 +20,8 @@
 | `...だし` / `...もん` | Thêm đuôi làm điệu: *chứ bộ, lắm chứ bộ* | Ngữ khí vừa đủ: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu không cần thiết, làm mất vẻ tự nhiên. |
 | `喜ぶ` / `浮かれる` | *sướng rơn, sướng rơn cả người, mũi phổng, mũi phổng cả lên* | *vui sướng, hãnh diện, mừng rỡ* | Cường điệu hóa cảm xúc nhân vật quá đà, làm sai lệch phong cách tác giả. |
 | `っぽい` / `らしい` | Lạm dụng từ *"đúng chuẩn"*: *đúng chuẩn, đúng chuẩn thiếu nữ* | *đậm nét thiếu nữ, toát lên vẻ...* | Sáo ngữ máy móc, khiến văn phong bị cứng nhắc như tiêu chuẩn kỹ thuật. |
-| `〜できない` / `わけがない` | *chẳng thể nào, hoàn toàn chẳng thể nào* | *không thể, hoàn toàn không thể* | AI hay lạm dụng "chẳng thể nào" làm câu văn bị sến, lê thê và ủy mị. |
+| `〜できない` / `見えない` / `分からない` / `ない` | *chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn, chẳng đáng, chẳng ai, chẳng thể nào, hoàn toàn chẳng thể nào* | *không thấy, không thể, không biết, không có, không mấy, không còn, không đáng, không ai, hoàn toàn không thể* | Thay toàn bộ từ "chẳng" bằng "không" cho văn phong đơn giản, mộc mạc đời thường; từ "chẳng" mang hơi hướng nhấn mạnh cảm xúc, sến sẩm và làm điệu. |
+| `それに` / `しかも` / `また` | *vả lại* | *hơn nữa, ngoài ra, và, đồng thời* | "Vả lại" là cấu trúc văn học cũ, ít dùng trong cách nói hiện đại; thay bằng liên từ hiện đại, tự nhiên. |
 | `会う` / `お目にかかる` | Dùng từ phong kiến: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
 | `ひれ伏す` / `倒れ込む` | Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
 | `世界` | *trên cõi đời này, cõi đời, cõi trần, chốn nhân gian* | *trên thế giới, trần thế* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời, cõi trần" làm văn bị cải lương, sến súa. |
@@ -68,7 +69,7 @@
 | `最悪` | *khôn cùng, tồi tệ khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
 | `気の抜けた息` | *dài thườn thượt, hơi thở dài thườn thượt* | *thở dài, thở hắt ra một hơi yếu ớt, thở hắt ra* | Dịch sai sắc thái và bôi chữ: `気の抜けた息` là hơi thở yếu ớt vì kiệt sức, không phải thở dài thườn thượt. |
 | `ボロボロ泣いて` | *khóc như mưa* | *khóc nức nở, bật khóc, rơm rớm nước mắt* | Thành ngữ sáo rỗng phóng đại cảm xúc khi gốc `ボロボロ泣いて` chỉ là khóc nức nở / rơi nước mắt. |
-| `誰も知らない` | *chẳng ai hay* | *không ai biết, chẳng ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
+| `誰も知らない` | *chẳng ai hay* | *không ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
 | `音信不通` | *bặt vô âm tín, không tăm hơi và bặt vô âm tín, không tăm hơi* | *cắt đứt liên lạc, biến mất, không liên lạc được* | Bôi thành ngữ 4 chữ sáo rỗng khi gốc `音信不通` chỉ là cắt đứt liên lạc / mất liên lạc. |
 | `特に` | *hơn bao giờ hết* | *đặc biệt, rất, vô cùng* | AI có thói quen tự thêm "hơn bao giờ hết" làm phóng đại mức độ khi gốc `特に` chỉ là "đặc biệt". |
 | `やだ` | *hổng chịu, hổng chịu đâu* | *không chịu đâu, không chịu, không được* | Nhí nhảnh hóa, làm điệu giả trân khi dịch ngữ khí thoái lui trẻ con (`やだ`). |

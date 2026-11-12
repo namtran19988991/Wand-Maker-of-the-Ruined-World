@@ -459,6 +459,123 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         return False
 
 
+def lint_preflight_file(preflight_path: Path, workspace_root: Path):
+    """
+    Kiểm định tự động tất cả các câu tiếng Việt đã khóa trong file preflight JSON.
+    Bao gồm:
+    - mandatory_plain_vietnamese trong anti_ai_traps_identified
+    - locked_vietnamese trong syntactic_rhythm_locks
+    - locked_vietnamese trong key_sentences_drill
+    """
+    if not preflight_path.exists():
+        print(f"❌ [ERROR] File preflight không tồn tại: {preflight_path}")
+        return False
+
+    guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
+    guide_rules = load_rules_from_guide(guide_path)
+
+    try:
+        data = json.loads(preflight_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"❌ [ERROR] Không thể đọc JSON từ {preflight_path}: {e}")
+        return False
+
+    chapter = data.get("chapter", "?")
+    traps = data.get("anti_ai_traps_identified", [])
+    syntax_locks = data.get("syntactic_rhythm_locks", [])
+    drills = data.get("key_sentences_drill", [])
+
+    errors = []
+    total_checked = 0
+
+    # 1. Quét mandatory_plain_vietnamese
+    if isinstance(traps, list):
+        for idx, t in enumerate(traps, start=1):
+            text = str(t.get("mandatory_plain_vietnamese", "")).strip()
+            if not text:
+                continue
+            total_checked += 1
+            v_list = check_text_violations(text, guide_rules)
+            for reason, fix in v_list:
+                errors.append(f"Bẫy #{idx} (mandatory_plain_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
+
+    # 2. Quét syntactic_rhythm_locks
+    if isinstance(syntax_locks, list):
+        for idx, sl in enumerate(syntax_locks, start=1):
+            text = str(sl.get("locked_vietnamese", "")).strip()
+            if not text:
+                continue
+            total_checked += 1
+            v_list = check_text_violations(text, guide_rules)
+            for reason, fix in v_list:
+                errors.append(f"Khóa cú pháp #{idx} (locked_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
+
+    # 3. Quét key_sentences_drill
+    if isinstance(drills, list):
+        for idx, d in enumerate(drills, start=1):
+            text = str(d.get("locked_vietnamese", "")).strip()
+            if not text:
+                continue
+            total_checked += 1
+            v_list = check_text_violations(text, guide_rules)
+            for reason, fix in v_list:
+                errors.append(f"Câu phẫu thuật #{idx} (locked_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
+
+    print("=" * 80)
+    print(f"BÁO CÁO KIỂM ĐỊNH LINTER TIỀN KIỂM (PRE-FLIGHT): {preflight_path.name}")
+    print(f"Chương: {chapter} | Tổng số câu/cụm từ tiếng Việt đã quét: {total_checked}")
+    print("=" * 80)
+
+    if errors:
+        print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm trong các câu khóa:\n")
+        for err in errors:
+            print(f"  • {err}")
+        print("\n💡 Hãy sửa các câu khóa trong preflight.json trước khi bước vào Pha 2!")
+        print("=" * 80)
+        return False
+    else:
+        print("✅ [SUCCESS] 0 lỗi! Toàn bộ các câu khóa và phương án dịch trong preflight hoàn toàn sạch từ cấm!")
+        print("=" * 80)
+        return True
+
+
+def lint_file_lines(file_path: Path, workspace_root: Path):
+    """
+    Kiểm tra nhanh danh sách các câu văn trong một file text (mỗi dòng một câu).
+    Giúp kiểm tra hàng loạt câu mà không lo lỗi escape ký tự shell trên PowerShell.
+    """
+    if not file_path.exists():
+        print(f"❌ [ERROR] File không tồn tại: {file_path}")
+        return False
+
+    guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
+    guide_rules = load_rules_from_guide(guide_path)
+
+    lines = [line.strip() for line in file_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    errors = []
+
+    print("=" * 80)
+    print(f"BÁO CÁO KIỂM ĐỊNH DANH SÁCH CÂU VĂN: {file_path.name}")
+    print(f"Tổng số dòng/câu kiểm tra: {len(lines)}")
+    print("=" * 80)
+
+    for idx, line in enumerate(lines, start=1):
+        v_list = check_text_violations(line, guide_rules)
+        for reason, fix in v_list:
+            errors.append(f"Dòng {idx} (\"{line}\"): {reason} ➔ Gợi ý: {fix}")
+
+    if errors:
+        print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm:\n")
+        for err in errors:
+            print(f"  • {err}")
+        print("=" * 80)
+        return False
+    else:
+        print("✅ [SUCCESS] 0 lỗi! Toàn bộ các dòng trong file hoàn toàn sạch từ cấm!")
+        print("=" * 80)
+        return True
+
+
 def find_workspace_root() -> Path:
     current = Path.cwd()
     workspace = current
@@ -472,10 +589,12 @@ def find_workspace_root() -> Path:
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Sử dụng:")
-        print("  1. Kiểm định file chương:  python linter.py <file.md>")
-        print("  2. Kiểm định file audit:    python linter.py --audit <file.audit.json>")
-        print("  3. Kiểm định song ngữ:      python linter.py --aligned <file.aligned.json>")
-        print("  4. Kiểm định chuỗi câu:     python linter.py --text \"câu văn cần test\"")
+        print("  1. Kiểm định file chương:     python linter.py <file.md>")
+        print("  2. Kiểm định file audit:       python linter.py --audit <file.audit.json>")
+        print("  3. Kiểm định song ngữ:         python linter.py --aligned <file.aligned.json>")
+        print("  4. Kiểm định file preflight:   python linter.py --preflight <file.preflight.json>")
+        print("  5. Kiểm định file danh sách:   python linter.py --file <file.txt>")
+        print("  6. Kiểm định chuỗi câu:        python linter.py --text \"câu văn cần test\"")
         sys.exit(1)
 
     workspace = find_workspace_root()
@@ -497,6 +616,22 @@ if __name__ == "__main__":
         success = lint_aligned_file(aligned_file, workspace)
         sys.exit(0 if success else 1)
 
+    elif arg1 in ("--preflight", "-p"):
+        if len(sys.argv) < 3:
+            print("❌ Lỗi: Thiếu đường dẫn file preflight. Cú pháp: python linter.py --preflight <file.preflight.json>")
+            sys.exit(1)
+        preflight_file = Path(sys.argv[2]).resolve()
+        success = lint_preflight_file(preflight_file, workspace)
+        sys.exit(0 if success else 1)
+
+    elif arg1 in ("--file", "-f"):
+        if len(sys.argv) < 3:
+            print("❌ Lỗi: Thiếu đường dẫn file text. Cú pháp: python linter.py --file <file.txt>")
+            sys.exit(1)
+        test_file = Path(sys.argv[2]).resolve()
+        success = lint_file_lines(test_file, workspace)
+        sys.exit(0 if success else 1)
+
     elif arg1 in ("--text", "-t"):
         if len(sys.argv) < 3:
             print("❌ Lỗi: Thiếu văn bản cần kiểm tra. Cú pháp: python linter.py --text \"...\"")
@@ -511,6 +646,8 @@ if __name__ == "__main__":
         if target_file.suffix.lower() == ".json":
             if "aligned" in target_file.name.lower():
                 success = lint_aligned_file(target_file, workspace)
+            elif "preflight" in target_file.name.lower():
+                success = lint_preflight_file(target_file, workspace)
             else:
                 success = lint_audit_file(target_file, workspace)
         else:

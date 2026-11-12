@@ -70,3 +70,5 @@
 | Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp xưng "anh" (hoặc "anh đây"), gọi "mấy đứa" (khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa"). |
 | Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |
+| Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
+| Lam Phù Thủy | Nanase Nanami | **tôi** | **cô** | Lãnh đạo cấp cao với cấp dưới; biết ơn vì tin tức tình báo và tiếp thu lời cảnh tỉnh |

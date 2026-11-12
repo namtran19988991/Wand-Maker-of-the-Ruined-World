@@ -73,6 +73,7 @@
 | 時間加速魔法 | Ma pháp gia tốc thời gian | Ma pháp thời gian / Kỹ thuật ma pháp | Ma pháp thứ ba của Daidarabotchi dùng vào phút chót trước khi chết, tương ứng với viên Gremlin màu đen 15mm. |
 | 賢視 (Kenshi) / K | Kenshi / K | Đơn vị ma lực | Đơn vị cơ bản của ma lực do Đại Học Ma Pháp Tokyo quy định (1.0K = lượng ma lực làm đổi màu 1mm trên thanh Gremlin màu cấu trúc 400nm, tương đương lượng ma lực trung bình của một người bình thường); đặt theo tên của Oori Kenshi. |
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
+| 魔法暴走魔法 | **Ma pháp gây bạo phát ma pháp** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 
 ---
 
@@ -156,7 +157,7 @@
 | 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang ngọc đỏ trên trán, bắn được tia sáng. |
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
 | フェレット (Ferret) | Chồn sương | Động vật họ chồn | Loài chồn cảnh, thoạt đầu bị Kenshi nhìn nhầm với hình dạng chồn của Kei. |
-| 目玉の使い魔 | Con mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. |
+| 目玉の使い魔 | Con mắt sử ma / Mắt sử ma | Sinh vật triệu hồi | Sử ma hình nhãn cầu do Mục Ngọc Phù Thủy sáng tạo; chia sẻ thị giác, âm thanh, giọng nói; bay cao 10m, mang được 2-3kg đồ. Dịch linh hoạt là "con mắt sử ma" hoặc "mắt sử ma" tùy ngữ cảnh. |
 | 獣カマキリ | Thú bọ ngựa | Quái vật biến dị / Chimera | Ma vật chimera kết hợp giữa dã thú và bọ ngựa làm tổ tại Tháp Tokyo, đuôi bắn gai nhọn như đạn ghém; có cá thể bảy màu khổng lồ làm thủ lĩnh. |
 | 子株 (Kokabu) | Mầm non | Sinh học / Thực vật ma pháp | Đứa con sinh ra từ cành rễ và hoa của Hoa Phù Thủy; nửa thân trên mang hình người, nửa thân dưới là rễ cuống hoa. |
 | ヤマメ (Yamame) | Cá anh đào (Cá hồi suối Nhật Bản) | Động vật / Thủy sản | Loài cá hồi nước ngọt sống ở thượng nguồn sông suối; Kenshi nuôi trong ao nhân tạo ở Okutama để tích trữ làm lương thực mùa đông. |

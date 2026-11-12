@@ -73,7 +73,8 @@
 | 時間加速魔法 | Ma pháp gia tốc thời gian | Ma pháp thời gian / Kỹ thuật ma pháp | Ma pháp thứ ba của Daidarabotchi dùng vào phút chót trước khi chết, tương ứng với viên Gremlin màu đen 15mm. |
 | 賢視 (Kenshi) / K | Kenshi / K | Đơn vị ma lực | Đơn vị cơ bản của ma lực do Đại Học Ma Pháp Tokyo quy định (1.0K = lượng ma lực làm đổi màu 1mm trên thanh Gremlin màu cấu trúc 400nm, tương đương lượng ma lực trung bình của một người bình thường); đặt theo tên của Oori Kenshi. |
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
-| 魔法暴走魔法 | **Ma pháp gây bạo phát ma pháp** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
+| 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
+| 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
 
 ---
 

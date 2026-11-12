@@ -13,7 +13,7 @@
 
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
-| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu) |
+| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13, 16 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu; Phản biện nảy lửa & Xưng hô chuẩn mực) |
 | **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn trực diện thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
@@ -457,5 +457,37 @@
    - *Gốc JP:* `白鴉からしてみれば至極当然、アホの極みである。`
    - *Lý do giữ câu cụt:* Tách thành câu cụt 5 chữ: *"Ngu hết phần thiên hạ."* Giữ trọn sự lạnh lùng, dứt khoát của nhân vật thay vì dịch bôi chữ thành câu đầy đủ chủ-vị.
 
+---
+
+## 16. Phản Biện Nảy Lửa, Tinh Giản Khẩu Ngữ & Xưng Hô Chuẩn Mực (Chương 49)
+
+### Bối cảnh & Tinh thần cốt lõi
+- **Ngữ cảnh:** Phó giáo sư Nanase Nanami chất vấn gay gắt quyết định mạo hiểm của Lam Phù Thủy khi sử dụng Kei (một cô bé 15 tuổi) làm mồi nhử trong chiến dịch trấn áp băng cướp Arataki.
+- **Quan hệ xưng hô:**
+  - Nanase ➔ Lam Phù Thủy: `tôi - ngài` (thể hiện vị thế cấp dưới nói chuyện với cấp trên/đại phù thủy nhưng thái độ cực kỳ thẳng thắn, quyết liệt).
+  - Lam Phù Thủy ➔ Nanase: `tôi - cô` (điềm đạm, giữ khoảng cách xã giao chuẩn mực).
+  - Nanase gọi Kei: `cô bé` (nhấn mạnh sự non nớt về tuổi tác của một đứa trẻ 15 tuổi, phản đối dùng từ "em ấy" làm giảm tính nghiêm trọng).
+
+### Đối chiếu Chuyển ngữ Tinh gọn
+
+- **Bản gốc (JP):**
+  > 「七瀬准教授、安心してください。首尾よく終わりました」
+  > 「……青の魔女様、何が安心ですか。はっきり言わせてもらいますが、かなり危うい橋を渡っていましたよ」
+  > 「けーちゃんを囮にする作戦自体は非常に有効だったと思います。ただ、あの子はまだ１５歳の女の子です」
+
+- **Bản dịch bôi chữ / sáo rỗng (CẤM ❌):**
+  > *"Phó giáo sư Nanase, cô cứ yên tâm đi. Mọi chuyện đã kết thúc êm thấm tốt đẹp rồi."*
+  > *"……Thưa ngài Lam Phù Thủy, ngài bảo an tâm là an tâm thế nào cơ chứ? Tôi xin phép được nói thẳng một lời, ngài vừa mới dấn thân qua một cây cầu vô cùng nguy hiểm đấy."*
+  > *"Kế hoạch lấy bé Kei làm mồi nhử quả thực vô cùng hiệu quả. Có điều, em ấy dẫu sao cũng chỉ là một cô bé mới tròn mười lăm tuổi mà thôi."*
+  > $\rightarrow$ **Lỗi AI thường gặp:** Chèn thêm các từ bồi sến súa (`êm thấm tốt đẹp rồi`, `cơ chứ`, `xin phép được nói thẳng một lời`, `dấn thân qua một cây cầu`, `dẫu sao cũng chỉ là... mà thôi`), dịch non xưng hô (`bé Kei`, `em ấy`).
+
+- **Bản dịch chuẩn người dịch - Tinh gọn, gãy gọn (BẮT BUỘC ✅):**
+  > "Phó giáo sư Nanase, cô cứ yên tâm. Mọi chuyện đã kết thúc êm đẹp."
+  > "...Ngài Lam Phù Thủy, ngài còn yên tâm cái gì vậy? Tôi xin phép nói thẳng, ngài vừa đi trên dây đấy."
+  > "Kế hoạch lấy Kei làm mồi nhử rất hiệu quả. Nhưng cô bé mới có mười lăm tuổi thôi."
+
+### Bài học rút ra
+1. **Khẩu ngữ phản biện đanh thép:** Thoại tranh luận phải dứt khoát, dùng từ ngữ trực diện đời thường (`ngài còn yên tâm cái gì vậy?`, `ngài vừa đi trên dây đấy`), không bồi thêm từ đệm khách sáo dài dòng.
+2. **Khóa chặt danh xưng theo bản chất tình huống:** Trong tình huống phê phán việc đẩy trẻ em vào nguy hiểm, việc dùng `cô bé` (`あの子はまだ１５歳の女の子です`) mang sức nặng đạo đức và tính phê phán mạnh hơn hẳn cách xưng hô thân mật chung chung.
 
 ---

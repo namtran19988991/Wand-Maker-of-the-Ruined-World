@@ -88,6 +88,11 @@
 | `功績` | *công trạng lớn lao, công trạng* | *thành tích, kết quả, đóng góp* | Tránh từ xưng tụng phong kiến. |
 | `副官` | *viên phó* | *phụ tá* | Tránh lối dùng từ gượng gạo mang sắc thái quân sự cũ; dùng "phụ tá" tự nhiên và phù hợp với chức năng hành chính hiện đại. |
 | `急かす` | *giục giã* | *thúc giục* | "Giục giã" mang âm điệu thúc hối cũ kỹ; "thúc giục" tự nhiên và đời thường hơn. |
+| `胸がチクチク痛む` | *day dứt trong nỗi đau nhói lồng ngực* | *trong lòng nhói lên đau đớn, thấy nhói lòng* | Cảm xúc nhói lòng mộc mạc, cấm bôi vẽ dài dòng sến súa. |
+| `血の気が引く` | *mặt mày cắt không còn giọt máu* | *tái mặt, mặt cắt không còn hạt máu, mặt tái mét* | Phản ứng sợ hãi tái mét, tránh dùng thành ngữ phóng tác hoa mỹ lê thê. |
+| `一網打尽` | *tóm gọn trong một mẻ lưới* | *quét sạch, bắt trọn một mẻ, tóm gọn* | Ngữ cảnh trấn áp/truy quét tội phạm, dùng từ trực diện gãy gọn. |
+| `盾に` | *làm bia đỡ đạn* | *làm lá chắn, che chắn* | Gốc chỉ là lá chắn (`盾`), không phóng tác thành bia đỡ đạn. |
+| `こんがらがって` | *rối như tơ vò* | *rối tung, rối bời* | Cảm xúc rối bời mộc mạc, tránh lạm dụng thành ngữ 4 chữ sáo rỗng. |
 
 ---
 
@@ -160,4 +165,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `音信不通` | *không tăm hơi và bặt vô âm tín* | **biến mất và cắt đứt liên lạc, mất liên lạc** | Nói thẳng sự việc mất liên lạc, cấm bôi thành ngữ 4 chữ kiếm hiệp/văn học. |
 | `十全には視ていられない` | *nhìn thấu tỏ tường* | **nhìn bao quát, nắm bắt toàn bộ** | Khả năng bao quát vấn đề, tránh dùng từ ghép hoa mỹ cổ trang. |
 | `飽和する` | *chạm ngưỡng quá tải* | **quá tải, chạm tới giới hạn** | Dùng từ ngữ đơn giản, gãy gọn, không bồi thêm từ đệm "chạm ngưỡng". |
+| `降伏勧告に応じ` | *đáp ứng lời kêu gọi đầu hàng* | **chấp nhận đầu hàng, chịu đầu hàng** | Động từ phản ứng hành chính/quân sự gọn gàng, tránh từ ngữ hành chính rườm rà. |
+| `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngây người, thẫn thờ** | Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
+| `部下` | *thuộc cấp* | **thuộc hạ, tay chân, cấp dưới** | Dùng từ đời thường tương ứng ngữ cảnh tổ chức/băng nhóm, tránh từ Hán-Việt hành chính khô cứng. |
 

@@ -55,6 +55,7 @@
 | `医師` / `院長` | *vị bác sĩ, vị viện trưởng* | *bác sĩ, viện trưởng* | Thói quen thêm tiền tố "vị" trịnh trọng hóa danh xưng nghề nghiệp vô lối, gây cảm giác xa cách, cứng đờ. |
 | `至れり尽くせり` | *tận chân răng, tới tận chân răng, phục vụ tới tận chân răng* | *chăm sóc tận tình, phục vụ chu đáo* | Thành ngữ tự chế bôi vẽ phóng đại của AI; dùng từ ngữ đúng mực cho `至れり尽くせり`. |
 | `すごい` / `大変` | *dã man, ghê gớm, khỏe dã man, tiện lợi dã man, tự hào ghê gớm* | *rất, vô cùng, quá (hoặc lược bỏ phó từ phóng đại)* | Tật xấu tự bồi thêm các phó từ phóng đại khi câu gốc không có từ chỉ mức độ tương đương. |
+| `〜ねぇ` / `しぶとい` | *gớm nhỉ, dai dẳng gớm nhỉ, mạnh miệng gớm nhỉ* | *lì lợm thật, cứng đầu quá, cứng đầu thế, cứng đầu quá đấy, mạnh miệng nhỉ* | Cấm cấu trúc nhấn mạnh đệm đuôi 'gớm nhỉ' gây cảm giác đay nghiến, kịch tính hóa giả tạo; tùy ngữ cảnh dùng cách diễn đạt đời thường gãy gọn (lì lợm thật, cứng đầu quá/thế/quá đấy). |
 | `やばい` / `まずい` | *toang rồi, quả này toang, toang thật rồi, toang hẳn* | *nguy rồi, không xong rồi* | Lạm dụng từ lóng mạng sáo rỗng của AI; dùng từ đời thường tự nhiên, đúng mực. |
 | `爆速で` | *tốc độ bàn thờ* | *trong chớp mắt, phóng như bay, cực nhanh* | Tiếng lóng mạng bỗ bã, không phù hợp văn phong Light Novel (dịch cho `爆速で`). |
 | `あいたかったんだから` | *muốn chết luôn, nhớ muốn chết luôn* | *nhớ lắm, rất nhớ, muốn gặp lắm* | Khẩu ngữ phóng đại thái quá khi dịch thoại trẻ con nhõng nhẽo. |

@@ -91,7 +91,7 @@
       "jp_sentence": "言うねぇ。アンタは厄介な魔女だ。でも魔石持った私に勝てるとでも？　悪いこた言わない、降参しな。",
       "lock_type": "clause_parity_lock",
       "syntax_rationale": "Chuỗi thoại 4 câu đơn ngắn đanh thép của Kiwada -> Khóa 1:1 giữ nguyên 4 câu ngắn, cấm ghép câu.",
-      "locked_vietnamese": "Mạnh miệng gớm nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
+      "locked_vietnamese": "Mạnh miệng nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
     },
     {
       "jp_sentence": "誘拐、人材の無駄遣い、泥棒と本能のままにやりたい放題の竜の魔女だが、とにかく強い。",
@@ -115,7 +115,7 @@
       "zero_padding_check": "Giữ đúng nhịp ngắt 4 câu đơn ngắn của Kiwada, không tự ý ghép câu bằng liên từ.",
       "plain_verb_check": "Dịch '厄介' là 'rắc rối' thay vì 'truân chuyên'; '悪いこた言わない' dịch là 'tôi khuyên thật lòng đấy' thay vì sến súa.",
       "length_ceiling_target": "Tiếng Việt khoảng 33 từ, bám sát từng mệnh đề ngắn của bản gốc.",
-      "locked_vietnamese": "Mạnh miệng gớm nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
+      "locked_vietnamese": "Mạnh miệng nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
     },
     {
       "scene_block_id": 3,

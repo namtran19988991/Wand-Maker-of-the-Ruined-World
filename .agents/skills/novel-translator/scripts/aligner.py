@@ -68,6 +68,20 @@ def align_blocks(jp_text: str, vi_text: str, max_paras_per_block: int = 5):
     if vi_paras and vi_paras[0]["text"].startswith("# Chương"):
         vi_paras = vi_paras[1:]
 
+    # Loại bỏ dòng tiêu đề '[số] Tên chương' ở bản gốc tiếng Nhật nếu có
+    if jp_paras and re.match(r'^\d+[\s　]+', jp_paras[0]["text"]):
+        first_text = jp_paras[0]["text"]
+        # Nếu đoạn chỉ chứa tiêu đề chương:
+        if not any(q in first_text for q in ['「', '『', '（', '(']) and len(first_text) < 50:
+            jp_paras = jp_paras[1:]
+        else:
+            # Nếu tiêu đề bị dính liền với câu thoại/nội dung đầu tiên:
+            cleaned_first = re.sub(r'^\d+[\s　]+[^\s　「『]+[\s　]*', '', first_text).strip()
+            if cleaned_first:
+                jp_paras[0]["text"] = cleaned_first
+            else:
+                jp_paras = jp_paras[1:]
+
     n_jp = len(jp_paras)
     n_vi = len(vi_paras)
 

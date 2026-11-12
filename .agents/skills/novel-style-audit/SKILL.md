@@ -13,7 +13,7 @@ Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bư�
 
 - **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu lưu tại file `[số].audit.json`.
 - **`references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi diễn đạt lê thê, tô vẽ quá đà, quy chuẩn đối chiếu `aligned.json` và quy chuẩn điền 5 Trụ cột tham chiếu.
-- **`references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection) và cơ chế Black-box của các script.
+- **`references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection), công cụ tra cứu thực thể (`entity_recorder.py search`) và cơ chế Black-box của các script.
 
 ---
 
@@ -40,13 +40,30 @@ flowchart TD
    python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/<file_vi>.aligned.json
    ```
    Radar sẽ lập tức chỉ điểm:
-   - Các quy chuẩn văn phong đặc thù cần tuân thủ trong chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2).
+   - Các quy chuẩn văn phong đặc thù cần tuân thủ trong chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2, kính ngữ tiếng Nhật Mục 9...).
    - Danh sách các Scene Block dính cảnh báo bôi chữ / vượt trần dung lượng (`Length Ceiling > 0.88`).
    - Danh sách các Scene Block dính từ cấm (nếu có).
 
-2. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
+2. **Tra Cứu Nhanh Quy Chuẩn Văn Phong Bằng Script (On-Demand Style Extractor):**
+   Khi phát hiện các điểm chạm về quy chuẩn văn phong cần rà soát sâu (Mục 8 Diction Policy, Mục 9 Kính ngữ & Danh xưng, Mục 10 Tên nhân vật, Mục 3 Lời dẫn truyện...), Subagent dùng công cụ `run_command` tra cứu:
+   ```bash
+   python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
+   ```
+   *(Xem danh mục chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).* Tuyệt đối KHÔNG cần mở đọc toàn bộ file `style-guide.md` thủ công.
 
-3. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling hoặc quy chuẩn niệm chú ma pháp.
+3. **Tra Cứu Nhanh Thực Thể, Xưng Hô & Tiền Lệ Xuyên Chương (Entity & Precedent Lookup):**
+   Khi có nghi vấn về tên nhân vật, quan hệ xưng hô hoặc định danh thuật ngữ so với cơ sở dữ liệu dự án, Subagent dùng công cụ `run_command` tra cứu:
+   ```bash
+   python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
+   ```
+   Khi cần tra cứu cách các chương trước chuyển ngữ một cụm từ đặc thù:
+   ```powershell
+   Select-String -Path "[0-9]*.md" -Pattern "<cụm từ>" -Context 1,1
+   ```
+
+4. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
+
+5. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling, quy chuẩn niệm chú ma pháp hoặc danh xưng/kính ngữ.
 
 ---
 
@@ -62,7 +79,7 @@ flowchart TD
      * Câu `proposed_text` có ngắn hơn hoặc bằng câu `vi_text` ban đầu không? Có đảm bảo không vượt trần dung lượng (`Length Ceiling <= 0.88` / `1.2x`) không?
      * Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ, liên từ tự bịa)?
      * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2 và Bảng 3 - Chống nâng cấp từ vựng) không?
-     * Có tuân thủ đúng quy chuẩn danh xưng, kính ngữ và tên nhân vật theo trường `style_nuances` của chương không?
+     * Có tuân thủ đúng quy chuẩn danh xưng, kính ngữ và tên nhân vật theo trường `style_nuances` của chương (và tra cứu `style_extractor.py 8 10` nếu cần) không?
      * Có chứa bất kỳ từ láy hay thành ngữ nào khi `jp_text` không có từ tượng thanh tương đương không?
      * Động từ/tính từ đã được hạ cấp về từ đời thường trực diện chưa?
 
@@ -77,15 +94,19 @@ flowchart TD
 ### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
 
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.
+
 2. Thiết lập chính xác 2 trường quan trọng cho mỗi đề xuất:
    - `reason`: Nêu rõ khuyết điểm cụ thể cần cắt bỏ hoặc từ vựng cần hạ cấp.
    - `reference`: Điền đúng chỉ mục Trụ cột 1 - 5 tương ứng.
-3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` tại thư mục tài nguyên dự án.
+
+3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/34.audit.json`) tại thư mục tài nguyên dự án.
+
 4. **Kiểm Định Cơ Học Bằng Linter:** Dùng công cụ `run_command` chạy script kiểm định:
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
    Nếu phát hiện lỗi vi phạm từ cấm trong các câu `proposed_text`, Subagent bắt buộc dùng `write_file` sửa lại cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
+
 5. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.
    - **CHỈ GỬI** một khối JSON tín hiệu trạng thái ngắn gọn:
@@ -99,4 +120,3 @@ flowchart TD
        "summary": "Nhận xét tổng quan về độ khớp gốc và tinh gọn của chương (ngắn gọn 2 câu)"
      }
      ```
-

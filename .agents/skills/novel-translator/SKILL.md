@@ -5,7 +5,9 @@ description: Quy trình dịch thuật và biên tập tiểu thuyết chuyên n
 
 # Quy Trình Dịch Thuật Tiểu Thuyết Chuyên Nghiệp (Novel Translator Workflow)
 
-Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc dùng lệnh dịch thuật, hãy tuân thủ nghiêm ngặt **Quy trình 5 Pha (5-Pass Pipeline)** sau đây:
+Quy trình dịch thuật và biên tập chuẩn gồm **5 Pha khép kín**, bảo đảm tính trung thực tuyệt đối với nguyên tác, giọng văn tự nhiên thuần Việt, triệt tiêu văn phong AI và tự động hóa tối đa việc quản trị dữ liệu.
+
+Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc đưa link/tên chương, Main Agent bắt buộc tuân thủ nghiêm ngặt 5 pha dưới đây:
 
 ---
 
@@ -26,12 +28,14 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      - Mục 2: Ma trận xưng hô tương tác chuẩn xác giữa các nhân vật.
      - Mục 3: Thuật ngữ liên quan trực tiếp đến chương.
      - Mục 4: Bẫy dịch máy & Nâng cấp từ vựng thực tế trong chương kèm lý do & sắc thái cốt lõi (dùng để nạp vào Preflight Gate).
-     - Mục 5: Lưu ý quy chuẩn văn phong đặc thù của chương (tự động phát hiện niệm chú ma pháp Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2). Main Agent đọc và áp dụng trực tiếp từ bảng kết quả này vào `<thought>`, không cần mở đọc thủ công file `style-guide.md` 150 dòng.
+     - Mục 5: Quy chuẩn văn phong đặc thù & Bảng chỉ mục cẩm nang (tự động nhận diện cảnh báo văn phong thực tế và cung cấp Bảng chỉ mục 10 quy chuẩn của `style-guide.md` kèm hướng dẫn tra cứu qua `style_extractor.py`).
 
 2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
-   - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py`.
-   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi cần kiểm tra nhanh một từ/cụm từ bất kỳ, dùng lệnh CLI `python -B .agents/skills/novel-translator/scripts/linter.py -t "<cụm từ>"` (tuyệt đối không mở đọc trực tiếp file `anti-ai-guide.md`).
+   - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py` kèm Bảng chỉ mục 10 quy chuẩn. Khi cần tra cứu chi tiết bất kỳ mục nào (như Mục 8 Diction Policy, Mục 10 Tên nhân vật, Mục 9 Kính ngữ, Mục 3 Lời dẫn chuyện), AI chạy ngay lệnh CLI:
+     `python -B .agents/skills/novel-translator/scripts/style_extractor.py [số mục]` (ví dụ: `style_extractor.py 8 10`) thay vì mở đọc toàn bộ file `style-guide.md` 150 dòng.
+   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi cần kiểm tra nhanh một từ/cụm từ bất kỳ, dùng lệnh CLI: `python -B .agents/skills/novel-translator/scripts/linter.py -t "<cụm từ>"`.
    - **Cơ chế Fallback đọc tài liệu liên quan:** Chỉ mở đọc trực tiếp các tài liệu tham chiếu (`style-guide.md`, `anti-ai-guide.md`, `relationships.md`, `characters.md`, `glossary.md`) khi **không thể thực thi qua script** (script lỗi/crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương. Khi có phát sinh đọc tài liệu, bắt buộc phải báo cáo lý do ở Báo cáo hoàn tất (Pha 5).
+   - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật tự động ở Pha 5 bằng `entity_recorder.py`.
 
 3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
@@ -59,31 +63,30 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```bash
      python -B .agents/skills/novel-translator/scripts/preflight_validator.py .agents/resources/[số].preflight.json
      ```
-     Bắt buộc phải đạt `✅ [SUCCESS] 0 lỗi!` mới được phép bắt đầu Pha 2. Nếu thiếu file này hoặc file chưa đạt chuẩn, `linter.py` ở Pha 4 sẽ tự động khóa cứng (Hard Block) và từ chối nghiệm thu.
+     Chỉ khi validator trả về `[SUCCESS] Báo cáo tiền kiểm hợp lệ!`, Main Agent mới được phép bước vào Pha 2.
 
 ---
 
-## PHA 2: Chuyển Ngữ Chính Xác & Đủ Ý (Accurate Translation với 2-Step Funnel)
+## PHA 2: Chuyển Ngữ Tinh Gọn Sát Gốc 1:1 (Direct Drafting)
 
-- **Vận hành tư duy trong `<thought>` (Giai đoạn 3 của Giao thức):** Khi chuyển ngữ các câu thoại, câu độc thoại then chốt hoặc đoạn văn phức tạp, Main Agent **bắt buộc neo giữ bằng cấu trúc 3 dòng**:
-  - `[Gốc JP]`: *(Trích câu gốc tiếng Nhật)*
-  - `[Bản Thô 1:1]`: *(Dịch sát nghĩa đen từng từ với động từ/tính từ tiếng Việt cơ bản nhất, tuyệt đối chưa thêm bất kỳ từ trang trí hay liên từ nào)*
-  - `[Kiểm toán 5 Câu Hỏi & Chốt]`:
-    1. *Zero-Modification Check:* Bản Thô 1:1 có đúng ngữ pháp tiếng Việt không? Nếu đã đúng -> **CHỐT LUÔN BẢN THÔ 1:1 LÀM KẾT QUẢ CUỐI CÙNG, DỪNG LẠI NGAY, CẤM SỬA ĐỔI.**
-    2. *Zero-Padding & Length Ceiling:* Có bị lén chèn thêm thán từ, phó từ mức độ, từ nối chuyển tiếp hay giải nghĩa ngầm không? Độ dài có vượt quá 1.2 lần câu gốc (`ratio > 0.88`) không? Nếu có -> Xóa ngay từ thừa.
-    3. *Chống nâng cấp từ vựng & Triệt tiêu sến súa:* Động từ và tính từ có giữ đúng cấp độ đời thường như Bản Thô 1:1 không, hay vừa bị nâng cấp thành từ Hán-Việt bóng bẩy / văn học cũ / sến súa (tuân thủ Bảng 1, 2, 6)?
-    4. *Khóa Từ láy & Thành ngữ:* Trong câu gốc JP có từ tượng thanh (`オノマトペ`) không? Không có -> Xóa sạch từ láy và thành ngữ.
-    5. *Kiểm tra lạm dụng human-samples:* Có đang tự ý phóng tác thêm thắt không?
-
-- Chuyển ngữ đầy đủ 100% nội dung, giữ nguyên cấu trúc đoạn văn (cách nhau 1 dòng trống), đúng ngôi kể và tình tiết.
-- Tuân thủ nghiêm ngặt quy chuẩn dấu câu và ký tự quy định tại `.agents/rules/01-translation-core.md` (thoại `""`, nội tâm `()`, ba chấm `...`, không có `—` tùy tiện hay ký tự `『』`).
+1. **Nguyên tắc chuyển ngữ:**
+   - Dịch tuần tự từng đoạn, bảo toàn 100% cấu trúc đoạn văn của nguyên tác.
+   - Bám sát nhân vật, danh xưng, đại từ đã được khóa ở Pha 1.
+   - **Triệt tiêu thói quen tự ý thêm thắt:** Dịch thẳng, mộc mạc theo nghĩa đen trước. Tuyệt đối không thêm trạng từ nhấn mạnh, tính từ tu từ hay từ nối chuyển tiếp nếu tiếng Nhật không có từ loại tương đương.
+   - **Thực thi Phễu chuyển ngữ 2 bước trong `<thought>`:**
+     Đối với các câu thoại quan trọng, độc thoại và miêu tả chính, viết rõ 3 dòng mỏ neo:
+     * `[Gốc JP]`: *(câu tiếng Nhật)*
+     * `[Bản Thô 1:1]`: *(dịch thô sát nghĩa từng từ, không thêm thắt)*
+     * `[Kiểm toán & Chốt]`: Áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng. Nếu `[Bản Thô 1:1]` đã rõ nghĩa và đúng ngữ pháp tiếng Việt -> **CHỐT LUÔN BẢN THÔ 1:1, CẤM TÔ VẼ**.
+   - **Áp dụng chính xác các câu đã khóa:** Bắt buộc áp dụng nguyên văn các câu `locked_vietnamese` từ `.agents/resources/[số].preflight.json` vào các vị trí tương ứng trong bản dịch.
 
 ---
 
-## PHA 3: Thanh Lọc Từ Thừa & Tự Thẩm Định Âm Tính (Zero-Padding Strip & Pre-write Pass)
+## PHA 3: Cắt Gọt Từ Bồi & Tự Thẩm Định Âm Tính (Zero-Padding Strip & Pre-write Pass)
 
 > [!IMPORTANT]
-> **NGHIÊM CẤM NHUẬN SẮC (NO POLISHING):** Pha này KHÔNG PHẢI để làm đẹp hay làm mượt câu văn. Mục đích duy nhất của Pha 3 là **đối chiếu lại với bản gốc để cắt bỏ mọi từ ngữ do AI vô tình thêm thắt** trong lúc dịch ở Pha 2.
+> **PHA CỦA PHÉP TRỪ (SUBTRACTIVE EDITING):**
+> Pha này KHÔNG PHẢI là pha "nhuận sắc" hay "viết lại cho hay". Đây là pha **Phẫu thuật cắt bỏ từ thừa (Pruning Pass)** để đưa câu văn trở về trạng thái mộc mạc, gãy gọn và sát gốc nhất.
 
 - **Tuân thủ nguyên tắc:** Áp dụng triệt để Giao thức Bảo toàn nguyên tác tại `.agents/rules/02-anti-ai-style.md`.
 - **Phẫu thuật cắt bỏ từ bồi (Zero-Padding Strip):**
@@ -93,39 +96,31 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
   - Giữ nguyên nhịp ngắt câu của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả**.
 - **Kiểm soát từ láy & khẩu ngữ:** Rà soát toàn bộ các từ láy xuất hiện trong bản nháp. Nếu câu gốc tiếng Nhật tại vị trí đó không có từ tượng thanh/tượng hình (`オノマトペ`) -> **BẮT BUỘC XÓA TỪ LÁY, đổi về từ đơn**.
 - **Kiểm tra nhanh từ cấm trực tiếp (Fast Negative Check):**
-  Khi phân vân một từ ngữ hoặc cách diễn đạt có bị cấm hay không, TUYỆT ĐỐI KHÔNG dùng PowerShell grep hay mở đọc file cẩm nang. Hãy chạy ngay lệnh kiểm tra nhanh 0.1s:
-  ```bash
-  python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
-  ```
-- **Giai đoạn 4: Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):** Rà soát nhanh trong `<thought>` đảm bảo không sót ký tự tiếng Nhật, đúng quy chuẩn dấu câu (`""`, `()`, `...`, `* * *`) tại `01-translation-core.md` trước khi gọi `write_file`.
+  - Khi nghi vấn bất kỳ từ/cụm từ nào, chạy lệnh CLI kiểm tra 0.1s:
+    ```bash
+    python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ cần kiểm tra"
+    ```
+- **Xuất file chương:** Dùng công cụ `write_file` lưu bản dịch hoàn thiện vào file `[số].md` tại thư mục gốc workspace.
+  - Tiêu đề đầu file bắt buộc: `# Chương [số]: [Tên chương]` (chỉ viết hoa chữ cái đầu và danh từ riêng).
+  - Giữa các đoạn văn cách nhau đúng 1 dòng trống.
 
 ---
 
-## PHA 4: Kiểm Định 2 Tầng (Linter Cơ Học & Subagent Novel-Editor)
+## PHA 4: Kiểm Định Cơ Học Hai Bước & Đối Chiếu Song Ngữ Độc Lập (QA & Bilingual Audit)
 
-> [!IMPORTANT]
-> Bản dịch bắt buộc phải vượt qua cả 2 tầng kiểm định: **Tầng 1 (Sạch từ cấm cơ học & kiểm soát trần dung lượng song ngữ)** và **Tầng 2 (Đối chiếu song ngữ, bắt lỗi lê thê / tô vẽ bằng Subagent Editor)** trước khi hoàn tất.
-
-### Bước 4.1: Kiểm Định Tầng 1 - Negative Linter Script Cơ Học & Chốt Chặn Tiền Kiểm
-
-1. **Ghi file thô:** Dùng công cụ `write_file` lưu bản dịch vào file `[số].md`.
-2. **Chạy Linter Script (Tự động xác thực Preflight Gate & quét từ cấm):**
-   - Gọi công cụ `run_command` chạy:
+1. **Kiểm tra tự động cơ học bằng Linter (Negative Linter Pass):**
+   - Main Agent chạy script kiểm tra:
      ```bash
      python -B .agents/skills/novel-translator/scripts/linter.py [số].md
      ```
-   - Script tự động kích hoạt **Hard Gate**: Kiểm tra file `.agents/resources/[số].preflight.json` đã tồn tại và vượt qua kiểm định chưa. Nếu chưa, linter sẽ lập tức báo lỗi `[BLOCKED]` và từ chối nghiệm thu.
-   - Quét sạch 100% từ cấm theo Bảng 1, 2 và 6 của `anti-ai-guide.md`.
-   - Nếu phát hiện lỗi (`FAILED`), AI **bắt buộc** dùng `edit_file` sửa hết toàn bộ các dòng vi phạm rồi chạy lại script cho tới khi đạt `✅ [SUCCESS] 0 lỗi`.
+   - **Chế tài xử lý vi phạm:** Nếu Linter báo lỗi (`❌ [FAILURE] Phát hiện vi phạm`), Main Agent dùng công cụ `edit_file` sửa triệt để các vị trí vi phạm trong `[số].md` và chạy lại Linter cho đến khi đạt `✅ [SUCCESS] 0 lỗi!`.
 
-### Bước 4.2: Kiểm Định Song Ngữ (`--aligned`) & Subagent `novel-editor` (Bilingual Fidelity Auditor)
-
-1. **Chuẩn bị dữ liệu Scene Blocks, Quét trần dung lượng & Triệu hồi Subagent:**
-   - Dùng công cụ `run_command` chạy script căn chỉnh Scene Blocks song ngữ (sử dụng file `[số]_jp.txt` đã chuẩn bị từ Pha 1):
+2. **Căn chỉnh song ngữ Scene Blocks & Khởi chạy Subagent BTV:**
+   - **Phân chia khối dữ liệu song ngữ tự động:** Chạy script căn chỉnh:
      ```bash
-     python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json
+     python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md
      ```
-     Script sẽ tự động phân chia toàn bộ chương thành các Scene Blocks song ngữ chi tiết (100% nội dung).
+     Script sẽ tạo file `.agents/resources/[số].aligned.json` chứa từng cặp Scene Block song ngữ (`jp_text`, `vi_text`).
 
    - **Chạy kiểm định song ngữ và trần dung lượng (Bắt buộc trước khi gọi Subagent):**
      ```bash
@@ -148,7 +143,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
    - **Cơ chế chờ đợi tự động (Reactive Wakeup):** Sau khi phát lệnh `invoke_subagent`, Main Agent **kết thúc lượt gọi tool** để chờ Subagent xử lý trong background. Hệ thống sẽ tự động đánh thức Main Agent khi nhận được tin nhắn hoàn tất từ Subagent; tuyệt đối không tạo vòng lặp kiểm tra trạng thái.
 
-2. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
+3. **Main Agent Khởi Động Studio Đọc & Biên Tập Trực Quan (Kỹ năng `novel-studio`):**
    > [!CAUTION]
    > **NGHIÊM CẤM TỰ Ý CHỈNH SỬA THEO KẾT QUẢ AUDIT:**
    > Sau khi nhận được tín hiệu và kết quả kiểm toán từ Subagent `novel-editor`, Main Agent **TUYỆT ĐỐI KHÔNG ĐƯỢC TRỰC TIẾP CHỈNH SỬA** file `[số].md` theo danh sách `proposals` trong audit. Quyền quyết định áp dụng, chỉnh sửa hay bỏ qua bất kỳ đề xuất nào **hoàn toàn thuộc về Người Dùng**.
@@ -170,6 +165,10 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 1. **Tự động cập nhật dữ liệu mới qua Script CLI (Dynamic Auto-Record):**
    Tuyệt đối **không mở file markdown 600 dòng để đọc và chèn thủ công**. Main Agent bắt buộc sử dụng script `entity_recorder.py` để ghi nhận thực thể mới tự động và an toàn:
+   - **Tra cứu nhanh thực thể (trên cả 3 database characters, relationships, glossary):**
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa JP hoặc VI>"
+     ```
    - **Thêm nhân vật mới:**
      ```bash
      python -B .agents/skills/novel-translator/scripts/entity_recorder.py character "<tên JP>" "<tên VI>" "<vai trò/đặc điểm>"
@@ -194,4 +193,6 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
         > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
         > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*  
         > 💡 *Bạn có thể click trực tiếp vào văn bản để chỉnh sửa tại chỗ, mở danh sách chương ở header để đổi chương, mở bảng gợi ý của BTV ở cạnh phải và bấm `💾 Lưu Vào File [số].md` bất kỳ lúc nào.*
-     5. *(Nếu có)* **Báo cáo Fallback:** Nêu rõ lý do mở đọc tài liệu trực tiếp nếu có phát sinh script lỗi trong quá trình thực thi.
+     5. **Báo cáo lý do đọc tài liệu thủ công (NẾU CÓ PHÁT SINH):** Nêu rõ tên file đã đọc và lý do script không đáp ứng được (theo cơ chế Fallback để người dùng nắm bắt và cải tiến script trong tương lai).
+
+        > 🧹 *Khi cần dừng máy chủ Studio hoặc giải phóng cổng mạng 3006: `python -B .agents/skills/novel-studio/scripts/stop_editor.py 3006`.*

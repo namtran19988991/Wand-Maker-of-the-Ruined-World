@@ -237,6 +237,7 @@
 | ドラゴンポート (Dragonport) | Bãi đáp rồng | Công trình / Giao thông | Bãi cất hạ cánh chuyên dụng dành cho Long Phù Thủy, xây dựng tại trung tâm Tokyo dựa trên mô hình bãi đáp trực thăng. |
 | 猪苗代湖 (Inawashiro-ko) | Hồ Inawashiro | Địa danh / Thủy văn | Hồ nước lớn tại tỉnh Fukushima, trung tâm lãnh địa của Daidarabotchi. |
 | 石狩炭田 (Ishikari Tanden) | Mỏ than Ishikari | Địa danh / Khai khoáng | Khu mỏ than lớn tại Hokkaido khai thác than đá giá rẻ xuất khẩu về Tokyo. |
+| ベルーナドーム | **Sân vận động Belluna Dome** |  | Sân vận động bóng chày có mái vòm tại Tokorozawa, tỉnh Saitama; mái vòm đã bị sập hoàn toàn sau thảm họa. |
 
 ---
 

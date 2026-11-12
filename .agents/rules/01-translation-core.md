@@ -1,3 +1,8 @@
+---
+trigger: always_on
+description: "Quy tắc dịch thuật cốt lõi: 100% nội dung, khớp gốc tối đa, ngôi kể, quy chuẩn dấu câu, kiểm định QA, định dạng file đầu ra và báo cáo kết quả."
+---
+
 # Quy Tắc Dịch Thuật Cốt Lõi (Core Translation Rules)
 
 File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch thuật trong toàn bộ dự án.
@@ -39,25 +44,32 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
   - **Quy chuẩn giao tiếp Main Agent ➔ Subagent:** Khi triệu hồi hoặc gửi tin nhắn cho Subagent `novel-editor`, Main Agent **bắt buộc chỉ bàn giao duy nhất file `.agents/resources/[số].aligned.json`** làm nguồn dữ liệu. Tuyệt đối **không nhắc đến, không yêu cầu kiểm tra hoặc cung cấp đường dẫn** của các file `_jp.txt` hay `.md` để bảo đảm Subagent không bị xung đột chỉ thị và không kích hoạt hành vi đọc file trái phép.
   - **Nguyên tắc phân quyền quyết định audit:** Main Agent tuyệt đối **không tự ý trực tiếp sửa đổi** file `[số].md` theo kết quả audit. Việc quyết định áp dụng hay bỏ qua từng đề xuất thuộc toàn quyền của Người Dùng (thao tác trực tiếp trên Web Studio).
   - Đối chiếu toàn diện với bảng kiểm định tại 👉 `.agents/skills/novel-translator/checklist.md`.
+
 - **Quy chuẩn lưu trữ file & Nguồn dữ liệu đầu vào:**
   - **Nguồn nguyên tác đầu vào (Khuyến nghị chuẩn):** Khuyến khích người dùng tạo sẵn file `.agents/resources/[số]_jp.txt` chứa toàn bộ nguyên tác tiếng Nhật. Phương thức này giúp bảo toàn 100% câu chữ bản gốc, tránh tràn context window chat và tối ưu tốc độ xử lý. Nếu người dùng dán vào chat, AI sẽ tự động lưu vào file này.
   - **Thư mục gốc workspace:** Chỉ lưu duy nhất file chương truyện dịch chuẩn theo định dạng số thứ tự: `1.md`, `85.md`, `120.md`...
   - **Thư mục tài nguyên phụ trợ (`.agents/resources/`):** Toàn bộ file trung gian phục vụ dịch và kiểm toán (`[số]_jp.txt`, `[số].preflight.json`, `[số].aligned.json`, `[số].audit.json`) bắt buộc lưu tại đây để giữ thư mục gốc luôn ngăn nắp.
   - Tiêu đề đầu file bắt buộc: `# Chương [số]: [Tên chương]` (chỉ viết hoa đầu câu, tên riêng hoặc danh từ riêng).
+
 - **Nguyên tắc sử dụng công cụ Hộp Đen (Black-Box Tool Execution):**
   - Toàn bộ các script trong `.agents/skills/*/scripts/` là các công cụ hoàn chỉnh, độc lập. Main Agent và Subagent **tuyệt đối không được đọc mã nguồn** các file `.py` này (tránh lãng phí token và phân tán sự chú ý).
   - Tuyệt đối không dùng các lệnh shell tìm kiếm thủ công (như PowerShell `Select-String`, grep) để tra cứu từ cấm.
   - Khi cần kiểm tra nhanh từ ngữ hoặc câu văn, bắt buộc dùng lệnh CLI nhanh: `python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ cần test"`.
+  - **Cơ chế Fallback đọc tài liệu liên quan:** Main Agent và Subagent chỉ được phép mở đọc trực tiếp các tài liệu tham chiếu trong `.agents/references/` khi **không thể thực thi qua script** (script bị lỗi, crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương.
+  - **Quy định báo cáo phát sinh đọc tài liệu:** Khi có phát sinh việc đọc tài liệu thủ công, trong báo cáo kết quả dịch ở khung Chat, AI **bắt buộc phải báo cáo thêm một mục riêng: "Lý do phải đọc tài liệu thay vì qua script"** (chỉ rõ file nào đã đọc, lý do cụ thể script không đáp ứng được hoặc thông tin bị sót) để người dùng có cơ sở cải tiến script trong tương lai.
   - Mọi cú pháp script, cờ tiện ích và hướng dẫn tra cứu tập trung duy nhất tại 👉 `.agents/references/tooling-guide.md`.
+
 - **Quy chuẩn tra cứu dữ liệu & Quản trị ngữ cảnh (Database & Context Management):**
   - **Cổng truy vấn ngữ cảnh độc quyền (Context Matcher Script API):** Toàn bộ việc trích xuất nhân vật, quan hệ xưng hô, thuật ngữ, bẫy từ cấm thực tế và lưu ý văn phong đặc thù liên quan trực tiếp đến chương bắt buộc thực hiện duy nhất thông qua script:
     `python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt`
   - **Tính đầy đủ & Sẵn sàng 100% của ngữ cảnh:** Bảng kết quả trả về từ script là nguồn dữ liệu chuẩn hóa, đầy đủ 100% cho chương hiện tại. AI sử dụng trực tiếp bảng ngữ cảnh này trong `<thought>` làm kim chỉ nam xuyên suốt quá trình dịch.
   - **Phân định vai trò dữ liệu lưu trữ (Backend Databases):** Các file trong `.agents/references/` đóng vai trò là cơ sở dữ liệu backend cho script tra cứu ở Pha 1, và chỉ ghi nhận bổ sung thực thể mới ở Pha 5 thông qua `entity_recorder.py`.
-  - **Cẩm nang phong cách tập trung tại `style-guide.md`:** Văn phong đặc thù của chương (niệm chú Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2) được `context_matcher.py` (Mục 5) tự động trích xuất. Mọi chính sách chuyển ngữ chung (Diction Policy), quy tắc kính ngữ tiếng Nhật và quy chuẩn tên nhân vật đều được tập trung tại `.agents/references/style-guide.md` (Mục 8, 9, 10). AI áp dụng trực tiếp các quy chuẩn đã được kiểm soát cơ học qua `context_matcher.py`, `entity_recorder.py` và `linter.py` (tuyệt đối không mở đọc trực tiếp toàn bộ file `style-guide.md` trừ trường hợp Fallback khi script lỗi).
+  - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
+  - **Cẩm nang phong cách tập trung tại `style-guide.md` & Trích xuất qua `style_extractor.py`:** Văn phong đặc thù của chương (niệm chú Mục 7, nói ngọng Mục 1, dấu 『』 Mục 5, ALL CAPS Mục 2) được `context_matcher.py` (Mục 5) tự động trích xuất kèm bảng chỉ mục. Mọi chính sách chuyển ngữ chung (Diction Policy), quy tắc kính ngữ tiếng Nhật và quy chuẩn tên nhân vật đều được tập trung tại `.agents/references/style-guide.md` (Mục 8, 9, 10). Khi cần tra cứu chi tiết, AI chạy lệnh CLI: `python -B .agents/skills/novel-translator/scripts/style_extractor.py [số mục]` (ví dụ: `style_extractor.py 8 10`), tuyệt đối không mở đọc trực tiếp toàn bộ file 150 dòng trừ trường hợp Fallback khi script lỗi.
+
 - **Quy chuẩn phản hồi trong khung Chat (Gọn gàng & Trực quan):**
   - **Tuyệt đối không** dán lại toàn bộ nội dung chương dài hay danh sách đề xuất chi tiết vào khung Chat (No Double-Summary). Mọi nội dung đọc và chỉnh sửa đều thực hiện qua Web Studio.
-  - Cấu trúc phản hồi bắt buộc gồm 4 phần cố định (và phần 5 nếu có phát sinh Fallback):
+  - Cấu trúc phản hồi bắt buộc gồm 4 phần (và mục 5 nếu có phát sinh Fallback):
     1. Cú pháp xác nhận chuẩn:
        > `"Tôi xác nhận đã tuân thủ đúng theo rules và skills để hoàn tất dịch thuật cho chương # Chương [số]: [Tên chương]"`
     2. Tóm tắt kết quả Linter cơ học (đạt 0 lỗi) và checklist kiểm định.
@@ -65,4 +77,4 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
     4. Đường link mở Studio Đọc & Biên Tập trực quan:
        > 👉 **Mở trình đọc & sửa trực tiếp:** [http://localhost:3006](http://localhost:3006)  
        > *(Hoặc mở file HTML Artifact: `reader_chapter_[số].html`)*
-    5. *(Nếu có)* Báo cáo Fallback: Nêu rõ lý do cần mở đọc tài liệu trực tiếp nếu script gặp sự cố.
+    5. **Báo cáo lý do đọc tài liệu thủ công (NẾU CÓ PHÁT SINH):** Nêu rõ tên file đã đọc và lý do script không đáp ứng được (theo cơ chế Fallback).

@@ -75,9 +75,10 @@ def load_traps_knowledge_base(guide_path: Path):
             sub_parts = re.split(r'[,、\s]+', clean_m)
             for sp in sub_parts:
                 if any(0x3040 <= ord(c) <= 0x30ff or 0x4e00 <= ord(c) <= 0x9fff for c in sp):
-                    if len(sp) >= 2:
+                    is_valid_len = len(sp) >= 2 or (len(sp) == 1 and 0x4e00 <= ord(sp) <= 0x9fff)
+                    if is_valid_len:
                         base = sp.replace("する", "").strip()
-                        if len(base) >= 2:
+                        if len(base) >= 1:
                             jp_candidates.append(base)
                         jp_candidates.append(sp)
 
@@ -85,9 +86,10 @@ def load_traps_knowledge_base(guide_path: Path):
         if not jp_candidates:
             cjk_matches = re.findall(r'[\u3040-\u30ff\u4e00-\u9fff]+', raw_col0)
             for m in cjk_matches:
-                if len(m) >= 2:
+                is_valid_len = len(m) >= 2 or (len(m) == 1 and 0x4e00 <= ord(m) <= 0x9fff)
+                if is_valid_len:
                     base = m.replace("する", "").strip()
-                    if len(base) >= 2:
+                    if len(base) >= 1:
                         jp_candidates.append(base)
                     jp_candidates.append(m)
 
@@ -123,7 +125,8 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
         matched_in_text = []
         occurrences = 0
         for jp in item["jp_phrases"]:
-            if len(jp) >= 2 and jp in jp_text:
+            is_valid_len = len(jp) >= 2 or (len(jp) == 1 and 0x4e00 <= ord(jp) <= 0x9fff)
+            if is_valid_len and jp in jp_text:
                 count = jp_text.count(jp)
                 occurrences += count
                 matched_in_text.append(jp)

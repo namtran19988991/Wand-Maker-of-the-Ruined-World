@@ -1,0 +1,122 @@
+{
+  "chapter": 50,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu ma, yêu thú, tà vật",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "けど",
+      "ai_risk_escalation": "dẫu vậy, tuy nhiên rằng",
+      "mandatory_plain_vietnamese": "nhưng, cơ mà",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "chúng nó, bọn chúng, lũ",
+      "mandatory_plain_vietnamese": "đám, các, bọn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đậm chất, ra dáng vẻ, toát lên vẻ",
+      "mandatory_plain_vietnamese": "kiểu, giống như, trông như",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "だし",
+      "ai_risk_escalation": "vả lại, hơn thế nữa",
+      "mandatory_plain_vietnamese": "với lại, hơn nữa, ngoài ra, lại còn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "すごい",
+      "ai_risk_escalation": "khôn xiết, tột cùng, kinh thiên động địa",
+      "mandatory_plain_vietnamese": "ghê thật, quá đỉnh, dữ dội",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "真の親友とは！　親友が困っていたら、来るなと言われても助けにいくものであるッ！",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Khóa giữ nguyên cấu trúc cảm thán và mệnh đề điều kiện 1:1, không thêm liên từ giải thích dài dòng.",
+      "locked_vietnamese": "Bạn thân chí cốt là gì chứ! Đã là bạn thân thì dù có bị bảo đừng đến cũng phải đi cứu!"
+    },
+    {
+      "jp_sentence": "そういろんな漫画で読んだし、俺も納得するところだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 mệnh đề ngắn gọn mộc mạc, không bôi thêm trạng từ.",
+      "locked_vietnamese": "Manga nào cũng dạy thế, và tôi hoàn toàn tán thành."
+    },
+    {
+      "jp_sentence": "おどろおどろしい見た目とかけ離れた可愛らしい女の子の声が聞こえ、一瞬耳か頭がおかしくなったのかと思った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp quan sát và phản xạ của Kenshi.",
+      "locked_vietnamese": "Một giọng bé gái đáng yêu vang lên trái ngược hoàn toàn với vẻ ngoài đáng sợ, làm tôi thoáng nghĩ tai hay đầu mình có vấn đề rồi."
+    },
+    {
+      "jp_sentence": "どのへんが魔女なんだよ、人要素無さ過ぎ！　いいね！　最高！",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Khẩu ngữ bộc phát hóm hỉnh, giữ trọn câu cảm thán cụt.",
+      "locked_vietnamese": "Chỗ nào là phù thủy cơ chứ, không có tí nét người nào luôn! Hay đấy! Tuyệt vời!"
+    },
+    {
+      "jp_sentence": "急に話が簡単になったな。つまり、俺はここでいつも通りに杖を作ればいいわけだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp suy nghĩ mộc mạc của Kenshi.",
+      "locked_vietnamese": "Tự dưng chuyện lại trở nên đơn giản. Tức là, tôi chỉ cần ở đây làm trượng như mọi khi là được."
+    },
+    {
+      "jp_sentence": "うおお、杖作りなら俺に任せろーッ！",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Hò hét bốc đồng, giữ nguyên âm vang kết chương.",
+      "locked_vietnamese": "Uooo, làm trượng thì cứ để tôi loooo!"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "真の親友とは！　親友が困っていたら、来るなと言われても助けにいくものであるッ！",
+      "zero_padding_check": "Không chèn liên từ giải thích 'chính là bởi vì'. Giữ nguyên câu cảm thán đanh thép.",
+      "plain_verb_check": "Dùng 'đi cứu' thay vì 'ra tay tương trợ', 'ứng cứu'.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.05.",
+      "locked_vietnamese": "Bạn thân chí cốt là gì chứ! Đã là bạn thân thì dù có bị bảo đừng đến cũng phải đi cứu!"
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "これはね、助けに行っても無駄かもとか、助けに行って何の役に立つんだとか、そういう問題じゃないんだよね。",
+      "zero_padding_check": "Giữ đúng khẩu ngữ trần tình mộc mạc của Kenshi, không bôi vẽ triết lý sáo rỗng.",
+      "plain_verb_check": "Dùng từ đời thường: 'làm được trò trống gì', 'không phải vấn đề kiểu đó'.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.1.",
+      "locked_vietnamese": "Cái này ấy mà, đi cứu có thể vô ích hay đi cứu thì làm được trò trống gì, vốn dĩ không phải vấn đề kiểu đó."
+    },
+    {
+      "scene_block_id": 5,
+      "jp_sentence": "俺は天井から糸にぶら下がりスルスル降りてきた魔石を受け取り、ガッツポーズした。",
+      "zero_padding_check": "Không bôi thêm tính từ miêu tả cảm xúc 'hân hoan', 'vô cùng đắc ý'.",
+      "plain_verb_check": "Dùng 'thả trượt xuống', 'siết chặt nắm đấm ăn mừng'.",
+      "length_ceiling_target": "Tỷ lệ ký tự VI/JP xấp xỉ 1.05.",
+      "locked_vietnamese": "Tôi đón lấy viên ma thạch treo trên sợi tơ từ trần nhà thả trượt xuống, rồi siết chặt nắm đấm ăn mừng."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

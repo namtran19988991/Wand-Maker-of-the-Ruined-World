@@ -33,7 +33,10 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 3. **Bài trừ phong cách Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:**
    - Tuyệt đối cấm dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng / phim chưởng / tu tiên Trung Quốc hoặc từ ngữ cổ trang phong kiến trong tiểu thuyết Light Novel hiện đại (tuân thủ danh mục bài trừ tại Bảng 2 của `anti-ai-guide.md`).
 4. **Bảo toàn nhịp câu & Khóa chặt nguyên tắc Từ láy / Thành ngữ (Clause Parity & Onomatopoeia Lock):**
-   - **Bảo toàn mệnh đề:** Giữ nguyên nhịp ngắt câu của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây lủng củng ngữ pháp tiếng Việt; cấm tự ý nối các câu đơn ngắn của tác giả lại với nhau.
+   - **Bảo toàn mệnh đề & Khóa nhịp ngắt (Clause Mirroring & Rhythm Lock):**
+     * Giữ nguyên nhịp ngắt câu và cấu trúc mệnh đề của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây lủng củng ngữ pháp tiếng Việt; tuyệt đối cấm tự ý nối các câu đơn ngắn của tác giả lại với nhau.
+     * **Hạn chế bồi cặp liên từ / từ nối phân tích:** Ưu tiên giữ lối liên kết trần thuật tự nhiên của tác giả; chỉ sử dụng cặp liên từ khi câu gốc rơi vào các cấu trúc đặc thù thực sự khó diễn đạt tự nhiên trong tiếng Việt. Khi nghi vấn, chạy lệnh python -B .agents/skills/novel-translator/scripts/style_extractor.py 11 (hoặc sample_extractor.py -r) để tra cứu hướng dẫn nhận diện 3 trường hợp cấu trúc đặc thù tại style-guide.md. Tuyệt đối không lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
+     * **Điều hướng tham khảo `human-samples.md`:** Các kỹ thuật ngắt nhịp câu trong bài mẫu (trích xuất qua `sample_extractor.py`) chỉ để học phương pháp tư duy xử lý khi gặp cấu trúc đặc thù, tuyệt đối không được dùng làm cớ để tự ý xé nhỏ, đảo lộn vế câu hay thêm từ nối làm sai lệch phong cách nguyên bản đối với các câu trần thuật thông thường.
    - **Khóa từ láy & khẩu ngữ:** **CHỈ ĐƯỢC DÙNG** từ láy hoặc khẩu ngữ khi câu gốc tiếng Nhật thực sự có mặt chữ Từ tượng thanh / Từ tượng hình (`オノマトペ`) hoặc ngữ khí tương đương; **nếu bản gốc chỉ là động từ/tính từ trần thuật đơn thuần, tuyệt đối cấm tự bịa từ láy**.
    - **Cấm lạm dụng thành ngữ:** Không dùng thành ngữ, tục ngữ 4 chữ để thay thế cho câu trần thuật mộc mạc của tác giả.
 5. **Cấm nâng cấp động từ & tính từ (No Vocabulary Escalation):**

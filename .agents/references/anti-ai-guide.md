@@ -84,6 +84,8 @@
 | `非道な` / `残酷な` | *táng tận lương tâm* | *quá tàn nhẫn* | Nói trực diện mức độ tàn nhẫn, tránh thành ngữ hoa mỹ. |
 | `苦難` | *khổ ải, nỗi khổ ải* | *những khó khăn, gian nan* | Tránh từ tôn giáo sến súa cho sự vất vả đời thường. |
 | `功績` | *công trạng lớn lao, công trạng* | *thành tích, kết quả, đóng góp* | Tránh từ xưng tụng phong kiến. |
+| `副官` | *viên phó* | *phụ tá* | Tránh lối dùng từ gượng gạo mang sắc thái quân sự cũ; dùng "phụ tá" tự nhiên và phù hợp với chức năng hành chính hiện đại. |
+| `急かす` | *giục giã* | *thúc giục* | "Giục giã" mang âm điệu thúc hối cũ kỹ; "thúc giục" tự nhiên và đời thường hơn. |
 
 ---
 

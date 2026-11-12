@@ -78,7 +78,46 @@ def parse_sections(content):
     return sections
 
 
-def print_taxonomy(groups, sections=None):
+def extract_special_guide(content):
+    """
+    Trích xuất phần nguyên tắc nhịp ngắt đặc thù.
+    Ưu tiên đọc Mục 11 từ style-guide.md.
+    """
+    style_guide_path = PROJECT_ROOT / ".agents" / "references" / "style-guide.md"
+    if style_guide_path.exists():
+        try:
+            with open(style_guide_path, "r", encoding="utf-8") as f:
+                sg_text = f.read()
+            m = re.search(r"(##\s*11\.\s*Nguyên Tắc Nhận Diện Cấu Trúc Đặc Thù.*?\n)(.*?)(?=(?:\n##\s*\d+\.|\Z))", sg_text, re.DOTALL)
+            if m:
+                title = m.group(1).strip().lstrip("#").strip()
+                body = m.group(2).strip()
+                body = re.sub(r"(\n---)+\Z", "", body).strip()
+                return title, body
+        except Exception:
+            pass
+
+    # Fallback nếu đọc trực tiếp trong human-samples.md
+    m = re.search(r"(##\s*NGUYÊN TẮC NHẬN DIỆN CẤU TRÚC ĐẶC THÙ.*?\n)(.*?)(?=\n##\s*\d+\.|\Z)", content, re.DOTALL)
+    if m:
+        title = m.group(1).strip().lstrip("#").strip()
+        body = m.group(2).strip()
+        body = re.sub(r"(\n---)+\Z", "", body).strip()
+        return title, body
+    return None, None
+
+
+def print_special_guide(title, body):
+    if not body:
+        return
+    print("=" * 95)
+    print(f"📖 {title.upper()}")
+    print("=" * 95)
+    print(body)
+    print("\n" + "=" * 95)
+
+
+def print_taxonomy(groups, sections=None, special_title=None):
     print("=" * 95)
     print("📋 BẢNG ĐIỀU HƯỚNG PHÂN NHÓM BỐI CẢNH (SCENE TAXONOMY & INDEX)")
     print("=" * 95)
@@ -94,11 +133,17 @@ def print_taxonomy(groups, sections=None):
             else:
                 sec_details.append(f"Mục {s}")
         print(f"   Các mẫu   : {' | '.join(sec_details)}")
+
+    if special_title:
+        print(f"\n🧭 HƯỚNG DẪN ĐẶC THÙ: {special_title}")
+        print("   (Xem chi tiết bằng lệnh: python -B sample_extractor.py --rhythm hoặc -r)")
+
     print("\n" + "=" * 95)
     print("💡 CÁCH SỬ DỤNG DÀNH CHO MAIN AGENT & SUBAGENT:")
-    print("  1. Tra cứu nhóm:     python -B sample_extractor.py --list")
-    print("  2. Lấy mẫu theo nhóm: python -B sample_extractor.py 1 2       (Lấy toàn bộ mẫu của Nhóm 1 và 2)")
-    print("  3. Lấy mẫu theo mục:  python -B sample_extractor.py -s 4 7    (Lấy trực tiếp Mục 4 và Mục 7)")
+    print("  1. Tra cứu nhóm:       python -B sample_extractor.py --list")
+    print("  2. Xem quy tắc nhịp:   python -B sample_extractor.py --rhythm (hoặc -r)")
+    print("  3. Lấy mẫu theo nhóm:  python -B sample_extractor.py 1 2       (Lấy toàn bộ mẫu của Nhóm 1 và 2)")
+    print("  4. Lấy mẫu theo mục:   python -B sample_extractor.py -s 4 7    (Lấy trực tiếp Mục 4 và Mục 7)")
     print("=" * 95)
 
 
@@ -128,11 +173,17 @@ def main():
     content = load_human_samples()
     groups = parse_taxonomy(content)
     sections = parse_sections(content)
+    special_title, special_body = extract_special_guide(content)
 
     args = sys.argv[1:]
 
+    # Cờ xem nguyên tắc nhận diện nhịp ngắt đặc thù: --rhythm / -r
+    if "--rhythm" in args or "-r" in args:
+        print_special_guide(special_title, special_body)
+        return
+
     if not args or "--list" in args or "-l" in args:
-        print_taxonomy(groups, sections)
+        print_taxonomy(groups, sections, special_title)
         return
 
     # Kiểm tra cờ --sections / -s

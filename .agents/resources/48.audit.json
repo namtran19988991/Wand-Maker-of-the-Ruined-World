@@ -1,96 +1,87 @@
 {
   "agent": "novel-editor",
   "chapter": 48,
-  "summary": "Bản dịch Chương 48 nhìn chung truyền tải tốt sự kịch tính và hài hước của trận chiến. Tuy nhiên, vẫn còn một số điểm cần tinh chỉnh: vi phạm quy chuẩn hậu tố '-san' của Zaizen, dịch nhầm nghĩa ngữ cảnh ('後には' thành 'phía sau'), chêm thành ngữ tô vẽ không có trong bản gốc ('như ngàn cân treo sợi tóc', 'như trời giáng'), dùng từ kiếm hiệp cổ trang ('Khá khen cho cái miệng đấy', 'ngâm xướng câu chú') và dịch lệch sắc thái câu ủy quyền 'よきに計らえ'.",
+  "summary": "Chương 48 tái hiện trận không chiến và phục kích kịch tính, hài hước giữa Long Phù Thủy cùng phụ tá Zaizen với nữ phù thủy nửa người nửa ngựa Kiwada của Băng Arataki. Bản dịch cơ bản mượt mà, bám sát diễn biến nhưng còn một số điểm bôi chữ giải nghĩa ngầm, dịch ngô nghê (búp bê đá/con rối đá cho Gargoyle), dùng từ Hán-Việt kiếm hiệp/tiên hiệp (ma pháp diễm hỏa, tung cước, đơn thương độc mã) và từ cổ trang (thái bình).",
   "proposals": [
     {
       "id": 1,
       "line_approx": 15,
-      "current_text": "Rồng ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy thành dạng sền sệt, rồi luân chuyển lượng Gremlin tan chảy đó đi khắp toàn thân để tự cường hóa bản thân.",
-      "proposed_text": "Rồng ăn Gremlin, dùng ngọn lửa trong cơ thể nung chảy thành dạng sền sệt, rồi luân chuyển lượng Gremlin tan chảy đó đi khắp toàn thân để tự cường hóa.",
-      "reason": "Loại bỏ từ bồi lặp nghĩa 'tự... bản thân' (自己強化を行う事ができる), giúp câu văn gãy gọn và chính xác.",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (Zero-Padding Mandate)"
+      "current_text": "Gần như toàn bộ năng lực thể chất từ độ nhanh nhẹn, thị giác động cho tới kháng ma pháp đều được nâng lên một tầm cao mới. Đó là lý do loài rồng được xếp vào hàng những loài mạnh nhất trong số các ma vật.",
+      "proposed_text": "Gần như toàn bộ năng lực thể chất từ độ nhanh nhẹn, thị giác động cho tới kháng ma pháp đều được nâng cao. Đó là lý do loài rồng được xếp vào hàng những loài mạnh nhất trong số các ma vật.",
+      "reason": "Bản gốc '底上げされる' chỉ mang nghĩa nâng cao mặt bằng chung / đồng loạt tăng lên, bản dịch dùng cụm sáo rỗng 'đều được nâng lên một tầm cao mới' gây lê thê và tô vẽ quá đà.",
+      "reference": "Trụ cột 2 & 5: Cấm bôi vẽ, sáo rỗng và nâng cấp phóng đại mức độ"
     },
     {
       "id": 2,
-      "line_approx": 23,
-      "current_text": "Zaizen tìm đủ mọi cách dỗ dành dỗ ngọt Long Phù Thủy.",
-      "proposed_text": "Zaizen tìm đủ mọi cách dỗ dành Long Phù Thủy.",
-      "reason": "Gốc tiếng Nhật chỉ là '宥めすかす' (dỗ dành), việc dùng chuỗi từ kép 'dỗ dành dỗ ngọt' gây thừa thãi, rườm rà.",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Phóng tác lê thê (Zero-Padding Mandate)"
+      "line_approx": 61,
+      "current_text": "Long Phù Thủy vẫn bình thản. Cô hạ thấp thân hình đồ sộ, rướn người về phía trước, dồn ứ ma lực và sát ý.",
+      "proposed_text": "Long Phù Thủy vẫn bình thản. Cô khom thân hình đồ sộ cúi người về phía trước, sục sôi ma lực và sát ý.",
+      "reason": "Động từ '漲らせる' nghĩa là dâng trào, sôi sục, tràn ngập; bản dịch dùng 'dồn ứ' mang sắc thái tắc nghẽn, tiêu cực làm sai lệch khí thế và cảm xúc của nhân vật.",
+      "reference": "Trụ cột 1 & 5: Dịch sai lệch sắc thái động từ nguyên tác"
     },
     {
       "id": 3,
-      "line_approx": 47,
-      "current_text": "\"Khá khen cho cái miệng đấy. Ngươi quả là một phù thủy rắc rối. Nhưng ngươi nghĩ mình thắng nổi một kẻ nắm giữ ma thạch như ta sao? Ta nói thật lòng đấy, đầu hàng đi. Ta sẽ nói giúp một tiếng với tổ trưởng để đối đãi hậu hĩnh với ngươi. Cả đám tùy tùng đằng kia nữa. Một thế giới bị bạo lực chi phối, ngươi thích mà đúng không?\"",
-      "proposed_text": "\"Mạnh miệng gớm nhỉ. Ngươi quả là một phù thủy rắc rối. Nhưng ngươi nghĩ mình thắng nổi một kẻ cầm ma thạch như ta sao? Ta nói thật lòng đấy, đầu hàng đi. Ta sẽ nói giúp một tiếng với tổ trưởng để đối đãi hậu hĩnh với ngươi. Cả đám tùy tùng đằng kia nữa. Một thế giới bị bạo lực chi phối, ngươi thích mà đúng không?\"",
-      "reason": "Cụm 'Khá khen cho cái miệng đấy' mang phong vị phim chưởng cổ trang/kiếm hiệp Trung Quốc, không đúng với ngữ khí yakuza hiện đại của Kiwada ('言うねぇ' = Mạnh miệng gớm nhỉ / To mồm đấy).",
-      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang (anti-ai-guide.md Bảng 2)"
+      "line_approx": 83,
+      "current_text": "Kiwada định chém đứt đôi con búp bê đá (Gargoyle) mang đôi cánh đá vừa được hình thành tức khắc lấy khối Gremlin làm tâm chỉ bằng một nhát đao, song lớp đá kiên cố đến kinh ngạc đã cản đường khiến đòn chém chỉ dừng lại ở việc cắt đứt nửa thân mình nó.",
+      "proposed_text": "Kiwada định chém đứt đôi tượng đá (Gargoyle) có đôi cánh đá vừa tức tốc hình thành quanh khối Gremlin chỉ bằng một nhát đao, nhưng bị lớp đá cứng rắn đến kinh ngạc cản lại, chỉ chém đứt được nửa thân mình.",
+      "reason": "'岩人形' là tượng đá/người đá (Gargoyle), dịch thành 'con búp bê đá' nghe ngô nghê; vế sau diễn đạt lê thê giải nghĩa ngầm, cần tinh gọn theo sát cấu trúc gốc '胴を半分断つに留まった'.",
+      "reference": "Trụ cột 1 & 2: Cấm dịch máy ngô nghê và diễn đạt lê thê so với bản gốc"
     },
     {
       "id": 4,
-      "line_approx": 63,
-      "current_text": "Giữa bầu không khí ngột ngạt căng thẳng như ngàn cân treo sợi tóc, đám cảnh vệ cùng Zaizen lùi lại phía sau rồi thì thào to nhỏ với nhau.",
-      "proposed_text": "Giữa bầu không khí căng thẳng ngột ngạt, chực chờ bùng nổ, đám cảnh vệ cùng Zaizen lùi lại phía sau rồi thì thào với nhau.",
-      "reason": "Bản gốc '一触即発の張りつめた空気' chỉ là không khí căng thẳng chực bùng nổ, việc tự ý chèn thêm thành ngữ 'như ngàn cân treo sợi tóc' và bồi cụm 'thì thào to nhỏ' làm câu văn sáo rỗng, lê thê.",
-      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+      "line_approx": 85,
+      "current_text": "Ả mau lẹ thu đao lại rồi chém thêm vài nhát, nhưng đều bị đôi cánh tay bắt chéo của con rối đá chặn đứng, thậm chí còn bị nó tung cước đá ngược lại.",
+      "proposed_text": "Ả mau lẹ thu đao lại rồi chém thêm vài nhát, nhưng đều bị đôi cánh tay bắt chéo của tượng đá chặn đứng, thậm chí còn bị đá ngược lại.",
+      "reason": "'逆に蹴りを入れられる' chỉ là bị đá ngược lại, bản dịch dùng 'tung cước đá ngược lại' vừa mang phong vị kiếm hiệp vừa lặp nghĩa thừa thãi; đồng thời sửa 'con rối đá' thành 'tượng đá' cho chuẩn xác.",
+      "reference": "Trụ cột 3 & 5: Bài trừ từ Hán-Việt kiếm hiệp lặp từ"
     },
     {
       "id": 5,
-      "line_approx": 95,
-      "current_text": "Trước mặt Kiwada là cú húc như trời giáng của con golem. Phía sau lưng là cơn sóng thần thiêu đốt rực lửa.",
-      "proposed_text": "Trước mặt Kiwada là cú húc đầy uy lực của con golem. Phía sau lưng là cơn sóng thần thiêu đốt rực lửa.",
-      "reason": "Bản gốc chỉ dùng tính từ mộc mạc '強力なゴーレムの突進', bản dịch tự ý phóng đại bằng thành ngữ 'như trời giáng' làm sai lệch phong cách mộc mạc của tác giả.",
-      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ (Plain Verb & Adjective Principle)"
+      "line_approx": 105,
+      "current_text": "Kiwada nhìn xuống bên dưới vì cảnh giác con Gargoyle sẽ bay từ mặt đất đuổi theo, song giữa cơn sóng thần rực lửa, con rối đá chỉ biết quơ qua quơ lại hai cánh tay lên trời trong vô vọng.",
+      "proposed_text": "Kiwada nhìn xuống bên dưới vì cảnh giác con Gargoyle sẽ bay từ mặt đất đuổi theo, song giữa cơn sóng thần rực lửa, tượng đá chỉ biết vung vẩy hai cánh tay lên trời.",
+      "reason": "Bản gốc '両腕をぶんぶん空へ向け振り回すばかりだった' không hề có cụm 'trong vô vọng', bản dịch tự bồi thêm từ giải nghĩa ngầm vi phạm Zero-Padding; đồng thời chỉnh 'con rối đá' thành 'tượng đá'.",
+      "reference": "Trụ cột 2: Cấm chèn thêm trạng từ/tính từ giải nghĩa ngầm (Zero-Padding)"
     },
     {
       "id": 6,
-      "line_approx": 147,
-      "current_text": "\"Ở cự ly này, nhát chém của ta còn nhanh hơn hơi thở lửa của ngươi nhiều. Ngươi cũng chẳng cắn tới được đâu nhỉ? Lẽ dĩ nhiên, ta cũng sẽ không cho ngươi cơ hội ngâm xướng câu chú nào đâu.\"",
-      "proposed_text": "\"Ở cự ly này, nhát chém của ta còn nhanh hơn hơi thở lửa của ngươi nhiều. Ngươi cũng chẳng cắn tới được đâu nhỉ? Lẽ dĩ nhiên, ta cũng chẳng chừa cho ngươi kẽ hở để niệm chú đâu.\"",
-      "reason": "Tự ý nâng cấp cụm từ đời thường '呪文を唱える隙' thành từ ngữ kiếm hiệp 'ngâm xướng câu chú', làm mất vẻ bụi bặm, trực diện trong lời nói của Kiwada.",
-      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ & Trụ cột 3: Bài trừ phong vị kiếm hiệp"
+      "line_approx": 121,
+      "current_text": "Dù đạp mạnh lên mây lao tới nhằm thu hẹp cự ly, khoảng cách vẫn chẳng hề suy giảm.",
+      "proposed_text": "Dù đạp mạnh lên mây lao tới nhằm thu hẹp cự ly, khoảng cách vẫn không thể rút ngắn.",
+      "reason": "'差は縮まらない' là khoảng cách không thu hẹp/không rút ngắn; 'khoảng cách suy giảm' là cách kết hợp từ sai ngữ nghĩa trong tiếng Việt.",
+      "reference": "Trụ cột 1: Sửa lỗi dùng từ sai kết hợp ngữ nghĩa trong tiếng Việt"
     },
     {
       "id": 7,
-      "line_approx": 167,
-      "current_text": "Hoàn toàn bất ngờ trước đòn tập kích nằm ngoài tầm cảnh giác, ả lảo đảo đứng không vững, quay sang nhìn.",
-      "proposed_text": "Đòn tập kích hoàn toàn bất ngờ khiến ả chới với sẩy chân, bất giác quay sang nhìn.",
-      "reason": "Câu trước đã dùng từ 'lảo đảo', câu sau tiếp tục lặp lại 'lảo đảo đứng không vững'; cụm 'たたらを踏み' nên dịch thoát là 'chới với sẩy chân' để gãy gọn và tránh lặp từ.",
-      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+      "line_approx": 165,
+      "current_text": "\"T-hàng...\"",
+      "proposed_text": "\"Đ-đầu hà...\"",
+      "reason": "Nguyên tác 'こっ、こうさ' là tiếng lắp bắp ngập ngừng chưa nói hết từ '降参' (đầu hàng); dịch 'T-hàng...' là ngắt chữ cụt lủn dị hợm, sửa thành 'Đ-đầu hà...' vừa tự nhiên vừa đúng phản xạ ngôn ngữ.",
+      "reference": "Trụ cột 4: Giữ đúng khẩu ngữ và nhịp ngắt câu tiếng Việt tự nhiên"
     },
     {
       "id": 8,
-      "line_approx": 191,
-      "current_text": "Vài giây sau khi luồng hơi thở lửa ngưng lại, phía sau chỉ còn trơ trọi một ụ tro trắng bốc khói nghi ngút.",
-      "proposed_text": "Vài giây sau khi luồng hơi thở lửa ngưng lại, nơi đó chỉ còn trơ trọi một ụ tro trắng bốc khói nghi ngút.",
-      "reason": "Dịch sai nghĩa ngữ cảnh của '後には' (sau đó / nơi ấy đọng lại sau cùng) thành 'phía sau' (behind); Kiwada đứng đối diện bị thiêu rụi thành ụ tro chứ không phải ở phía sau.",
-      "reference": "Trụ cột 1: Cấm Translationese & Lỗi dịch sai ngữ cảnh"
+      "line_approx": 185,
+      "current_text": "Hơi thở của rồng được cường hóa bằng Gremlin luân chuyển khắp cơ thể, nay còn được phủ thêm một tầng ma pháp diễm hỏa.",
+      "proposed_text": "Hơi thở của rồng được cường hóa bằng Gremlin luân chuyển khắp cơ thể, nay còn được bồi thêm một tầng ma pháp ngọn lửa.",
+      "reason": "'焔魔法' là ma pháp ngọn lửa (ở câu chú trước dịch là 'Ngọn lửa (Jin Ga)'), bản dịch nâng cấp thành 'ma pháp diễm hỏa' mang phong vị tiên hiệp/kiếm hiệp Trung Quốc xa lạ với light novel.",
+      "reference": "Trụ cột 3 & 5: Bài trừ từ ngữ Hán-Việt kiếm hiệp / tiên hiệp"
     },
     {
       "id": 9,
-      "line_approx": 217,
-      "current_text": "\"Cơ mà không có kế hoạch của anh Zaizen thì thua chắc rồi...\"",
-      "proposed_text": "\"Cơ mà không có kế hoạch của Zaizen-san thì thua chắc rồi...\"",
-      "reason": "Vi phạm quy chuẩn giữ nguyên hậu tố tiếng Nhật '-san' theo style_nuances và Mục 9.2 style-guide; các chương trước (Chương 13, 14, 47) đều thống nhất dùng 'Zaizen-san'.",
-      "reference": "Quy chuẩn Kính ngữ & Hậu tố tiếng Nhật (Mục 9.2 style-guide.md)"
+      "line_approx": 219,
+      "current_text": "\"Thì Zaizen-san là bộ não cắm ngoài của Phù Thủy-sama mà. Về bản chất thì vẫn là Phù Thủy-sama đơn thương độc mã giành chiến thắng còn gì.\"",
+      "proposed_text": "\"Thì Zaizen-san là bộ não cắm ngoài của Phù Thủy-sama mà. Về bản chất thì vẫn là một mình Phù Thủy-sama giành chiến thắng còn gì.\"",
+      "reason": "Bản gốc '単独勝利' là một mình chiến thắng, bản dịch tự ý chèn thành ngữ kiếm hiệp 'đơn thương độc mã' làm biến dạng văn phong đối thoại đời thường.",
+      "reference": "Trụ cột 3 & 4: Cấm tự chèn thành ngữ 4 chữ kiếm hiệp"
     },
     {
       "id": 10,
-      "line_approx": 219,
-      "current_text": "\"Thì anh Zaizen là bộ não cắm ngoài của Phù Thủy-sama mà lại. Về thực chất vẫn là chiến thắng đơn độc của Phù Thủy-sama chứ còn gì.\"",
-      "proposed_text": "\"Thì Zaizen-san là bộ não cắm ngoài của Phù Thủy-sama mà lại. Về thực chất vẫn là chiến thắng đơn độc của Phù Thủy-sama chứ còn gì.\"",
-      "reason": "Vi phạm quy chuẩn giữ nguyên hậu tố tiếng Nhật '-san' theo style_nuances và Mục 9.2 style-guide; cần đồng bộ 'Zaizen-san' như toàn bộ tiền lệ của truyện.",
-      "reference": "Quy chuẩn Kính ngữ & Hậu tố tiếng Nhật (Mục 9.2 style-guide.md)"
-    },
-    {
-      "id": 11,
-      "line_approx": 231,
-      "current_text": "\"Ngươi liệu mà liệu đấy nhé. Oa oa, ta đi ngủ đây. Việc còn lại giao cho ngươi đấy.\"",
-      "proposed_text": "\"Cứ liệu việc mà làm đấy nhé. Oa oa, ta đi ngủ đây. Việc còn lại giao cho ngươi đấy.\"",
-      "reason": "'よきに計らえ' là câu ủy quyền tùy nghi xử lý (tương tự 'tùy cơ ứng biến / cứ liệu việc mà làm'); bản dịch 'Ngươi liệu mà liệu đấy nhé' mang ngữ khí cảnh cáo đe dọa làm sai lệch cảm xúc nhân vật.",
-      "reference": "Trụ cột 2 & anti-ai-guide: Bảo tồn trọn vẹn ngữ khí & cảm xúc nhân vật"
+      "line_approx": 241,
+      "current_text": "Chừng nào Long Phù Thủy còn ở đây, lãnh thổ của cô vẫn sẽ luôn thái bình.",
+      "proposed_text": "Chừng nào Long Phù Thủy còn ở đây, lãnh thổ của cô vẫn luôn yên ổn.",
+      "reason": "Bản gốc '安泰' nghĩa là yên ổn, vững vàng; dùng từ 'thái bình' mang màu sắc cổ trang phong kiến Trung Quốc không phù hợp bối cảnh thế giới fantasy hiện đại.",
+      "reference": "Trụ cột 3 & 5: Cấm dùng từ ngữ Hán-Việt cổ trang phong kiến"
     }
   ]
 }
-

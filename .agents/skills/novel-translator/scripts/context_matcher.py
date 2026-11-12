@@ -26,6 +26,60 @@ except ImportError:
     from trap_scanner import scan_chapter_traps
 
 
+# Các từ chung chung, danh từ chung tránh bắt nhầm khi cắt ngắn
+GENERIC_STOPWORDS = {
+    "魔女", "魔法使い", "魔術師", "魔法", "魔力", "魔物", "魔獣", "世界",
+    "教授", "助教", "先生", "学長", "組長", "隊長", "人間", "少女", "少年",
+    "majo", "no", "san", "sama", "kun", "chan", "kokabu"
+}
+
+PREFIX_CLEAN = r'^(?:故・|元・|大・|小・|第[0-9一二三四五六七八九十]+)'
+SUFFIX_CLEAN = r'(?:助教|教授|先生|組長|隊長|三曹|二曹|一曹|曹長|士長|閣下)$'
+
+
+def generate_hierarchical_variants(raw_entry: str) -> list:
+    """
+    Tự động sinh các biến thể tìm kiếm theo nguyên tắc Longest-to-Shortest Window
+    dựa trên các phân cách tự nhiên (dấu ngoặc, slash, dấu chấm giữa, trợ từ の, khoảng trắng)
+    mà không cần hardcode từ khóa theo bất kỳ bộ truyện hay thể loại nào.
+    """
+    tokens = [p.strip() for p in re.split(r'[/()（）【】\[\]「」『』,，;；・]', raw_entry) if p.strip()]
+    variants = []
+    seen = set()
+
+    def add(v):
+        v = v.strip()
+        if len(v) >= 2 and v.lower() not in seen and v.lower() not in GENERIC_STOPWORDS:
+            seen.add(v.lower())
+            variants.append(v)
+
+    # Tầng 1: Full token & bỏ khoảng trắng
+    for tok in tokens:
+        add(tok)
+        add(tok.replace(" ", "").replace("　", ""))
+
+    # Tầng 2: Tách theo ranh giới tự nhiên (khoảng trắng, trợ từ 'の')
+    for tok in tokens:
+        for sub in tok.split():
+            add(sub)
+        if "の" in tok:
+            for sub in tok.split("の"):
+                add(sub)
+
+    # Tầng 3: Tách tiền tố / hậu tố chức vị tự nhiên
+    for tok in list(variants):
+        stripped_prefix = re.sub(PREFIX_CLEAN, '', tok).strip()
+        if stripped_prefix != tok:
+            add(stripped_prefix)
+        stripped_suffix = re.sub(SUFFIX_CLEAN, '', tok).strip()
+        if stripped_suffix != tok:
+            add(stripped_suffix)
+
+    # Sắp xếp từ dài nhất đến ngắn nhất (Longest-to-Shortest Window)
+    variants.sort(key=lambda s: len(s), reverse=True)
+    return variants
+
+
 def parse_markdown_table(file_path: Path):
     """Đọc và trích xuất các dòng trong bảng markdown."""
     if not file_path.exists():
@@ -138,15 +192,8 @@ def match_context(jp_text: str, workspace_root: Path):
         if len(cols) < 2:
             continue
         jp_names_raw = cols[0]
-        # Tách các biến thể tên tiếng Nhật (qua dấu /, ngoặc đơn)
-        raw_tokens = [p.strip() for p in re.split(r'[/()]', jp_names_raw) if p.strip()]
-        search_variants = set()
-        for tok in raw_tokens:
-            search_variants.add(tok)
-            search_variants.add(tok.replace(" ", ""))
-            for part in tok.split():
-                if len(part) >= 2:
-                    search_variants.add(part)
+        # Sinh danh sách biến thể theo nguyên tắc Longest-to-Shortest Window
+        search_variants = generate_hierarchical_variants(jp_names_raw)
 
         matched = False
         for var in search_variants:
@@ -228,11 +275,8 @@ def match_context(jp_text: str, workspace_root: Path):
         if len(cols) < 2:
             continue
         jp_term_raw = cols[0]
-        raw_parts = [clean_term(p) for p in re.split(r'[/()]', jp_term_raw) if clean_term(p)]
-        terms = set()
-        for p in raw_parts:
-            terms.add(p)
-            terms.add(p.replace(" ", "").replace("　", ""))
+        # Sinh danh sách biến thể thuật ngữ theo nguyên tắc Longest-to-Shortest Window
+        terms = generate_hierarchical_variants(jp_term_raw)
         for t in terms:
             if len(t) >= 2 and t in jp_text:
                 found_terms.append({

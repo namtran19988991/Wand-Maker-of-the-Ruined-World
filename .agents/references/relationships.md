@@ -25,7 +25,7 @@
 | Ohinata Kei | Tiên Tri Pháp Sư | cháu (私) | chú | Lễ phép, chững chạc; khi viết thư gọi thân mật là "bác Tiên Tri". |
 | Oori Kenshi (Tôi) | Long Phù Thủy | tôi (俺) | cô | Ban đầu căm phẫn vì bị cướp báu vật; khi giận dữ gọi là "mày"; trong độc thoại gọi là "ả Long Phù Thủy". |
 | Long Phù Thủy | Oori Kenshi (Tôi) | ta (私) | ngươi | Giọng thiếu nữ trong lốt rồng khổng lồ; tính tình tùy hứng, trẻ con nhưng ngang ngược; đuôi câu hay có "đấy / nè / đó" (なの); coi Kenshi là thợ làm đồ chơi riêng. |
-| Zaizen Kintarou | Long Phù Thủy | tôi (私) | Phù Thủy-sama | Cung kính, phụng sự chu toàn trong việc điều hành quản lý địa bàn; ngầm thừa nhận tính cách Long Phù Thủy hơi khó đỡ. |
+| Zaizen Kintarou | Long Phù Thủy | tôi (私) | Phù Thủy-sama | Cung kính, phụng sự chu toàn; khi dùng đại từ thay thế trong câu gọi là "ngài" (không dùng "cô"); ngầm thừa nhận tính cách Long Phù Thủy hơi khó đỡ. |
 | Long Phù Thủy | Zaizen Kintarou | ta (私) | Zaizen | Tin cậy giao việc quản lý nội chính, xưng hô cấp trên với cấp dưới, đuôi câu có "đấy / nè / đó" (なの). |
 | Oori Kenshi (Tôi) | Zaizen Kintarou | tôi (俺) | ông | Lịch sự, nể người từng trải; khi trang trọng gọi "Zaizen-san". |
 | Zaizen Kintarou | Oori Kenshi (Tôi) | tôi (私) | cậu | Hòa nhã, lịch thiệp; khi trang trọng gọi "Oori-san". |

@@ -109,9 +109,11 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
    python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship "<A>" "<B>" "<A xưng>" "<A gọi B>" "<ghi chú>"
    ```
    *(Script sẽ tự động chặn cứng nếu phát hiện dấu gạch chéo `/` ở cột đại từ đối thoại).*
-3. **Nếu phát sinh thuật ngữ mới (thuộc 1 trong 11 phân mục của `glossary.md`):**
+3. **Nếu phát sinh thuật ngữ mới hoặc câu thần chú mới (thuộc 1 trong 11 phân mục của `glossary.md`):**
+   - Tra cứu danh sách phân mục: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary -l`
+   - Thêm vào phân mục tương ứng (Mọi câu niệm chú, thần chú ma pháp cổ đại BẮT BUỘC lưu vào Mục 3):
    ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary <số phân mục 1-11> "<thuật ngữ JP>" "<thuật ngữ VI>" "<mô tả>"
+   python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --cat <1-11> --jp "<thuật ngữ/câu chú JP>" --vi "<dịch chuẩn VI>" --type "<phân loại>" --desc "<mô tả>"
    ```
 
 ---

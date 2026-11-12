@@ -296,6 +296,20 @@ def search_entities(workspace: Path, query: str) -> bool:
         return True
 
 
+def list_glossary_categories() -> bool:
+    print("=" * 80)
+    print("📚 DANH SÁCH 11 PHÂN MỤC TRONG GLOSSARY.MD")
+    print("=" * 80)
+    for cat_num, cat_title in GLOSSARY_CATEGORIES.items():
+        clean_title = cat_title.lstrip("#").strip()
+        print(f"  [{cat_num:2d}] {clean_title}")
+    print("=" * 80)
+    print("💡 Cú pháp thêm thuật ngữ:")
+    print("   python entity_recorder.py glossary --cat <1-11> --jp \"<từ gốc>\" --vi \"<dịch chuẩn>\" --type \"<loại>\" --desc \"<mô tả>\"")
+    print("=" * 80)
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description="Entity Recorder - Novel Translator Auto-Record Helper")
     subparsers = parser.add_subparsers(dest="command", help="Loại thực thể cần thêm")
@@ -316,9 +330,10 @@ def main():
 
     # 3. Glossary parser
     gloss_parser = subparsers.add_parser("glossary", help="Thêm thuật ngữ mới vào glossary.md")
-    gloss_parser.add_argument("--cat", required=True, help="Số mục (1..11) hoặc tên phân mục")
-    gloss_parser.add_argument("--jp", required=True, help="Tên gốc tiếng Nhật")
-    gloss_parser.add_argument("--vi", required=True, help="Dịch chuẩn tiếng Việt")
+    gloss_parser.add_argument("-l", "--list", action="store_true", help="Xem danh sách 11 phân mục của glossary.md")
+    gloss_parser.add_argument("--cat", help="Số mục (1..11) hoặc tên phân mục")
+    gloss_parser.add_argument("--jp", help="Tên gốc tiếng Nhật")
+    gloss_parser.add_argument("--vi", help="Dịch chuẩn tiếng Việt")
     gloss_parser.add_argument("--type", default="", help="Phân loại / Cấp bậc")
     gloss_parser.add_argument("--desc", default="", help="Ý nghĩa, bối cảnh & quy chuẩn dịch")
 
@@ -338,7 +353,14 @@ def main():
     elif args.command == "relationship":
         success = add_relationship(workspace, args.a, args.b, args.self_a, args.call_b, args.note)
     elif args.command == "glossary":
-        success = add_glossary(workspace, args.cat, args.jp, args.vi, args.type, args.desc)
+        if args.list:
+            success = list_glossary_categories()
+        else:
+            if not args.cat or not args.jp or not args.vi:
+                print("❌ [ERROR] Khi thêm thuật ngữ mới, các tham số --cat, --jp, và --vi là bắt buộc.")
+                print("💡 Dùng 'python entity_recorder.py glossary -l' để xem danh sách phân mục.")
+                sys.exit(1)
+            success = add_glossary(workspace, args.cat, args.jp, args.vi, args.type, args.desc)
     elif args.command == "search":
         success = search_entities(workspace, args.query)
     else:

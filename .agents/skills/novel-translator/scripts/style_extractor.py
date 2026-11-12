@@ -39,7 +39,8 @@ STYLE_SUMMARIES = {
     7: "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...).",
     8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'.",
-    10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji."
+    10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
+    11: "Khóa nhịp câu 1:1 mặc định; chỉ cho phép đổi nhịp/tách câu ở 3 cấu trúc đặc thù (chuỗi Te, mệnh đề bổ ngữ dài, câu cụt đanh thép)."
 }
 
 

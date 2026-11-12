@@ -92,6 +92,11 @@
 | 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
 | 両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka） | "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?" | Thần chú thấu thị (Y tế / Chụp X-quang) | Câu thần chú thấu thị của Mục Ngọc Phù Thủy được bác sĩ ma pháp Ishiya dùng qua kỹ thuật Niệm Chú Đường Vòng với 3 cấp độ công suất để chụp X-quang chẩn đoán viêm ruột thừa cho Kenshi. |
 | 俺のザガァ゛今日はヌヲゥ終わるプオ。お前のンーロ明日にイュッン道標を×××クナック | "Của ta (Zagaa), ngày hôm nay (Nuwo) khép lại (Puo). Của ngươi (Nro), vào ngày mai (Iyun), vạch lối chỉ đường (××× Knack)..." | Thần chú tiên tri | Câu niệm chú nhìn trước tương lai của Tiên Tri Pháp Sư; thi triển nhiều lần liên tục sẽ gây ma lực chảy ngược làm tổn thương não bộ và thoái lui nhận thức về trạng thái trẻ con. |
+| 風のケテネレ斬り方はゥラッスー岩鋼に××××習ったジェジュ | **Cách chém (Urassuu) của gió (Ketenere) đã học (Jeju) từ đá thép (××××)** | Ma pháp trảm kích | Ma pháp kiếm thuật phong hệ của Kiwada; chém ra đao phong sắc bén được ma thạch khuếch đại. |
+| その×××石像はププポ世界のプトラエ終わりまでトッ・カリフス墓を××守るだろうヂジミグ | **Tượng đá (Pupupo) đó (×××) sẽ canh giữ (Jijimigu) ngôi mộ (××) cho đến ngày tàn (To-Karifusu) của thế giới (Putorae)** | Thần chú Sazareishi | Thần chú tạo tượng đá hộ vệ (Gargoyle) có cánh từ Gremlin của Long Phù Thủy. |
+| 虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ | **Cách chạy (Utashi'a) của cầu vồng (Gyodo) đã học (Jeju) từ gió (Ketenere)** | Không hành ma pháp | Ma pháp không bộ (bước đi trên không) của Kiwada, giúp đạp không khí phi vút lên trời. |
+| 鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ | **Cách hạ (Ukoiro) loài chim (Nyankya) đã học (Jeju) từ cầu vồng (Gyodo)** | Ma pháp xung kích rơi rụng | Ma pháp tầm xa của Kiwada, phóng ra sóng xung kích vô hình đè nặng ép mục tiêu trên không rơi xuống. |
+| 大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ | **Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) hình như là (Naashinka) đang cháy (Tsushinga) đó!** | Hỏa ma pháp cường hóa | Câu chú hỏa diễm của Long Phù Thủy bọc thêm vào hơi thở Breath của rồng sau khi nuốt Gremlin. |
 
 ---
 

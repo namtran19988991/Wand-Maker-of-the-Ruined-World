@@ -151,3 +151,31 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 2. Nếu nhân vật mới chưa có trong cơ sở dữ liệu `characters.md`:
    - Tra cứu các chương đã dịch xem đã từng xuất hiện chưa.
    - Nếu chưa có: Ưu tiên phiên âm Katakana dạng Romaji chuẩn phương Tây / Nhật Bản.
+
+---
+
+## 11. Nguyên Tắc Nhận Diện Cấu Trúc Đặc Thù & Kỹ Thuật Điều Chỉnh Nhịp Ngắt
+
+> [!IMPORTANT]
+> **ĐIỀU HƯỚNG CỐT LÕI (CHỈ ÁP DỤNG CHO 3 CẤU TRÚC ĐẶC THÙ):**
+> Mặc định bản dịch bắt buộc phải **giữ nguyên 1:1 số lượng mệnh đề và nhịp ngắt câu của nguyên tác**. Tuyệt đối không tự ý ngắt xé nhỏ câu hoặc đảo lộn vế câu khi bản dịch 1:1 đã đúng ngữ pháp và tự nhiên.
+> Bạn **CHỈ ĐƯỢC PHÉP** áp dụng kỹ thuật điều chỉnh nhịp câu (đảo trật tự vế hoặc tách câu) khi câu gốc rơi vào **3 cấu trúc đặc thù** dưới đây:
+
+### 1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)
+- **Dấu hiệu nhận diện trong câu JP:** Câu ghép chứa từ 3 đến 4 hành động/trạng thái liên tiếp nối nhau bằng thể `て` (`～て、～て、～て...`) hoặc thể liên tiến `ず`, tạo thành một chuỗi mệnh đề dài trên 40–50 ký tự.
+- **Vấn đề nếu dịch 1:1 ép vào 1 câu:** Tiếng Việt sẽ bị ngạt thở, dồn ứ các từ nối ("rồi", "và") hoặc gây lủng củng, tối nghĩa quan hệ nguyên nhân - kết quả.
+- **Kỹ thuật xử lý chuẩn:** Tách đôi câu tại **ranh giới chuyển ý lớn nhất** (ranh giới giữa *nguyên nhân lớn* và *chuỗi hành động hệ quả*).
+- **Xem ví dụ thực tế:** Tra cứu Mục 4 trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 4`.
+
+### 2. Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài (Left-branching Complex Clause)
+- **Dấu hiệu nhận diện trong câu JP:** Cụm động từ/tính từ dài đóng vai trò bổ nghĩa cho một danh từ đứng sau (cấu trúc ngữ pháp nhánh trái của tiếng Nhật: `[Cụm hành động cực dài] + Danh từ`).
+- **Vấn đề nếu dịch 1:1 ép trật tự từ:** Tiếng Việt là ngôn ngữ nhánh phải (danh từ đứng trước, bổ ngữ đứng sau). Nếu dịch rập khuôn: `"Danh từ [người/kẻ mà đã làm hàng loạt hành động dài dòng] là..."`, câu sẽ rất nặng nề, lủng củng và làm mất đi điểm rơi ngữ khí của câu thoại/câu trần thuật.
+- **Kỹ thuật xử lý chuẩn:** **Đảo trật tự logic hành động** — Đưa toàn bộ hành động hoặc tiền đề phi lý lên đầu câu làm nền, sau đó mới nêu danh từ và chốt hạ bằng cảm thán/nhận xét ở cuối câu.
+- **Xem ví dụ thực tế:** Tra cứu Mục 1 trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 1`.
+
+### 3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
+- **Dấu hiệu nhận diện trong câu JP:** Tác giả kết thúc câu bằng các danh từ trơ trọi, tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `～のだ`, `～決まっている`).
+- **Vấn đề nếu dịch dài dòng:** Nếu AI cố bôi chữ thành câu trần thuật đầy đủ chủ-vị sách vở (*"Đứng từ góc nhìn của nhân vật thì chuyện đó là đỉnh cao của sự ngu ngốc"*), tính cách lạnh lùng, lão luyện của nhân vật sẽ bị biến mất.
+- **Kỹ thuật xử lý chuẩn:** Giữ đúng **nhịp câu cụt đanh thép** (3 – 5 chữ) để tạo điểm nhấn khẩu ngữ và lột tả phong thái nhân vật.
+- **Xem ví dụ thực tế:** Tra cứu Mục 12 trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 12`.
+

@@ -92,8 +92,10 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 - **Phẫu thuật cắt bỏ từ bồi (Zero-Padding Strip):**
   - Quét và xóa 100% các thán từ đầu/cuối câu, các phó từ chỉ mức độ, các liên từ/trạng từ chuyển tiếp hoặc từ đệm cảm xúc (tuân thủ danh mục bài trừ tại Bảng 1 của `anti-ai-guide.md`) nếu câu tiếng Nhật tương ứng không có mặt chữ tương đương.
   - Hạ cấp toàn bộ các động từ/tính từ Hán-Việt bóng bẩy về lại từ đời thường cơ bản nhất tương ứng 1:1 với từ gốc tiếng Nhật (tuân thủ Bảng 3 của `anti-ai-guide.md`).
-- **Bảo toàn cấu trúc mệnh đề (Clause Mirroring Check):**
+- **Bảo toàn cấu trúc mệnh đề & Khóa nhịp ngắt (Clause Mirroring Check):**
   - Giữ nguyên nhịp ngắt câu của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả**.
+  - **Hạn chế cặp liên từ:** Ưu tiên bảo toàn mạch trần thuật tự nhiên; chỉ sử dụng cặp liên từ khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
+  - Không lạm dụng kỹ thuật ngắt nhịp của `human-samples.md` để phá vỡ cấu trúc câu và sự liền mạch của nguyên tác.
 - **Kiểm soát từ láy & khẩu ngữ:** Rà soát toàn bộ các từ láy xuất hiện trong bản nháp. Nếu câu gốc tiếng Nhật tại vị trí đó không có từ tượng thanh/tượng hình (`オノマトペ`) -> **BẮT BUỘC XÓA TỪ LÁY, đổi về từ đơn**.
 - **Kiểm tra nhanh từ cấm trực tiếp (Fast Negative Check):**
   - Khi nghi vấn bất kỳ từ/cụm từ nào, chạy lệnh CLI kiểm tra 0.1s:
@@ -177,9 +179,14 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      ```bash
      python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship "<A>" "<B>" "<A xưng>" "<A gọi B>" "<ghi chú>"
      ```
-   - **Thêm thuật ngữ mới vào đúng 1 trong 11 phân mục của glossary:**
+   - **Xem danh sách 11 phân mục của glossary:**
      ```bash
-     python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary <số phân mục 1-11> "<thuật ngữ JP>" "<thuật ngữ VI>" "<mô tả>"
+     python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary -l
+     ```
+   - **Thêm thuật ngữ hoặc câu thần chú mới vào đúng 1 trong 11 phân mục của glossary:**
+     *(LƯU Ý: Mọi câu niệm chú, thần chú ma pháp cổ đại BẮT BUỘC lưu vào Mục 3: `## 3. Câu Thần Chú & Lời Niệm (Spells & Chants)`)*
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --cat <1-11> --jp "<thuật ngữ/câu chú JP>" --vi "<dịch chuẩn VI>" --type "<phân loại>" --desc "<mô tả/ngữ cảnh>"
      ```
 
 2. **Báo cáo hoàn tất trọn gói trong cùng một lượt phản hồi:**

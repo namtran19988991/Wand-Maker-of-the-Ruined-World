@@ -1,5 +1,4 @@
 {
-  "$schema": "./preflight-schema.json",
   "chapter": 48,
   "anti_ai_traps_identified": [
     {
@@ -11,76 +10,82 @@
     {
       "jp_phrase": "たら",
       "ai_risk_escalation": "hễ",
-      "mandatory_plain_vietnamese": "cứ",
+      "mandatory_plain_vietnamese": "cứ, nếu",
       "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
     },
     {
       "jp_phrase": "世界",
       "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần, chốn nhân gian",
-      "mandatory_plain_vietnamese": "trên thế giới, trần thế",
+      "mandatory_plain_vietnamese": "thế giới",
       "rule_reference": "Table 1 (Translationese)"
     },
     {
       "jp_phrase": "魔物",
       "ai_risk_escalation": "yêu thú",
-      "mandatory_plain_vietnamese": "ma vật, quái vật, dã thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
       "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
-    },
-    {
-      "jp_phrase": "けど",
-      "ai_risk_escalation": "Ngắt phẩy vụn vặt trước liên từ",
-      "mandatory_plain_vietnamese": "Bỏ dấu phẩy vụn vặt trước liên từ để viết liền mạch",
-      "rule_reference": "Table 1 (Translationese)"
-    },
-    {
-      "jp_phrase": "たち",
-      "ai_risk_escalation": "Lạm dụng từ \"lũ\": lũ người đó, lũ trẻ, lũ ma vật...",
-      "mandatory_plain_vietnamese": "Dùng từ tự nhiên: đám người đó, bọn trẻ, đám ma vật...",
-      "rule_reference": "Table 1 (Translationese)"
-    },
-    {
-      "jp_phrase": "浮かれる",
-      "ai_risk_escalation": "sướng rơn, sướng rơn cả người, mũi phổng, mũi phổng cả lên",
-      "mandatory_plain_vietnamese": "vui sướng, hãnh diện, mừng rỡ",
-      "rule_reference": "Table 1 (Translationese)"
     },
     {
       "jp_phrase": "厄介",
       "ai_risk_escalation": "truân chuyên",
-      "mandatory_plain_vietnamese": "oái oăm, rắc rối, éo le",
+      "mandatory_plain_vietnamese": "rắc rối, phiền toái, oái oăm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "浮かれる",
+      "ai_risk_escalation": "sướng rơn, sướng rơn cả người, mũi phổng phao",
+      "mandatory_plain_vietnamese": "vui sướng, hãnh diện, mừng rỡ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "Lạm dụng từ 'lũ': lũ người đó, lũ trẻ, lũ ma vật",
+      "mandatory_plain_vietnamese": "Dùng từ tự nhiên: đám người đó, bọn trẻ, đám ma vật",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "らしい",
+      "ai_risk_escalation": "Lạm dụng từ 'đúng chuẩn': đúng chuẩn, đúng chuẩn thiếu nữ",
+      "mandatory_plain_vietnamese": "đậm nét thiếu nữ, toát lên vẻ, nghe nói là",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "彼女",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "cô ấy, cô ta, người đó",
       "rule_reference": "Table 1 (Translationese)"
     },
     {
       "jp_phrase": "負傷",
       "ai_risk_escalation": "tỷ lệ thương vong",
-      "mandatory_plain_vietnamese": "tỷ lệ bị thương",
+      "mandatory_plain_vietnamese": "bị thương",
       "rule_reference": "Table 1 (Translationese)"
     }
   ],
   "key_sentences_drill": [
     {
       "scene_block_id": 1,
-      "jp_sentence": "「侵略計画は聞いてるの。魔石と首と腰のアクセ全部置いてさっさと失せるの。あと刀も。そうすれば見逃してやるの」",
-      "zero_padding_check": "Không thêm thán từ bôi vẽ, không thêm liên từ giải thích; giữ nguyên ngữ khí cộc lốc và trẻ con của Long Phù Thủy với đuôi câu 'đấy / nè / đó' (なの).",
-      "plain_verb_check": "Dùng động từ mộc mạc 'chuồn đi', 'biến đi', 'để lại', 'tha cho'; không dùng 'cút xéo', 'khuất mắt', 'hành thích'.",
-      "length_ceiling_target": "Dung lượng gốc 58 ký tự JP -> mục tiêu tiếng Việt dưới 30 từ, tỷ lệ < 1.2.",
-      "locked_vietnamese": "\"Kế hoạch xâm lăng ta nghe rồi đấy. Để hết ma thạch cùng phụ kiện ở cổ với eo lại rồi mau biến đi. Cả đao nữa. Làm thế thì ta tha mạng cho đấy.\""
+      "jp_sentence": "ドラゴンはグレムリンを食べ、体内の炎でドロドロに溶かし、溶けたグレムリンを全身に巡らせ自己強化を行う事ができる。",
+      "zero_padding_check": "Không thêm trạng từ mức độ hay liên từ nối dài dòng; giữ nguyên cấu trúc liệt kê hành động nối tiếp.",
+      "plain_verb_check": "Dùng 'làm tan chảy', 'luân chuyển', 'tự cường hóa'; không dùng từ Hán-Việt cổ như 'nung chảy', 'luyện hóa'.",
+      "length_ceiling_target": "Tiếng Việt khoảng 32 từ, tương đương dung lượng câu gốc 53 ký tự tiếng Nhật (tỷ lệ chuẩn).",
+      "locked_vietnamese": "Rồng có thể ăn Gremlin, dùng ngọn lửa trong cơ thể làm tan chảy thành dạng sền sệt, rồi luân chuyển Gremlin đã tan chảy đi khắp cơ thể để tự cường hóa."
     },
     {
       "scene_block_id": 2,
-      "jp_sentence": "「気が変わりました。我々は勝った方につきます。魔物から市民を守ってくれる強者であれば、トップは誰でも良いんですよね」",
-      "zero_padding_check": "Không tự bôi thêm các từ giải nghĩa ngầm, giữ nguyên sự thực dụng, trơ trẽn đầy hài hước của Zaizen khi trở cờ.",
-      "plain_verb_check": "Dùng động từ mộc mạc 'đổi ý', 'theo phe bên thắng', 'bảo vệ'; không dùng từ Hán-Việt bóng bẩy như 'phụng sự', 'bảo bọc'.",
-      "length_ceiling_target": "Dung lượng gốc 60 ký tự JP -> mục tiêu tiếng Việt dưới 35 từ, tỷ lệ < 1.2.",
-      "locked_vietnamese": "\"Tôi đổi ý rồi. Chúng tôi sẽ theo phe bên thắng. Miễn là kẻ mạnh bảo vệ được người dân khỏi ma vật thì người đứng đầu là ai cũng được mà nhỉ.\""
+      "jp_sentence": "言うねぇ。アンタは厄介な魔女だ。でも魔石持った私に勝てるとでも？　悪いこた言わない、降参しな。",
+      "zero_padding_check": "Giữ đúng nhịp ngắt 4 câu đơn ngắn của Kiwada, không tự ý ghép câu bằng liên từ.",
+      "plain_verb_check": "Dịch '厄介' là 'rắc rối' thay vì 'truân chuyên'; '悪いこた言わない' dịch là 'tôi khuyên thật lòng đấy' thay vì sến súa.",
+      "length_ceiling_target": "Tiếng Việt khoảng 33 từ, bám sát từng mệnh đề ngắn của bản gốc.",
+      "locked_vietnamese": "Mạnh miệng gớm nhỉ. Cô đúng là một phù thủy rắc rối. Nhưng cô nghĩ mình thắng nổi tôi khi tôi cầm ma thạch à? Tôi khuyên thật lòng đấy, đầu hàng đi."
     },
     {
       "scene_block_id": 3,
-      "jp_sentence": "辛勝だったが、結果だけ見れば魔石持ちの魔女を相手に犠牲無し、負傷すら無しの完全勝利である。浮かれる竜の魔女に、財前は咳払いして提言した。",
-      "zero_padding_check": "Không chèn thêm 'vô cùng', 'hết sức'; dịch chính xác '負傷' là 'bị thương' (không dịch nhầm thành thương vong); dịch '浮かれる' mộc mạc là 'hãnh diện vui sướng', cấm dùng 'sướng rơn'.",
-      "plain_verb_check": "Dùng từ ngữ giản dị, gãy gọn: 'thắng chật vật', 'không ai hy sinh hay thậm chí bị thương', 'hắng giọng đề xuất'.",
-      "length_ceiling_target": "Dung lượng gốc 74 ký tự JP -> mục tiêu tiếng Việt dưới 40 từ, tỷ lệ < 1.2.",
-      "locked_vietnamese": "Tuy thắng chật vật, nhưng nếu chỉ nhìn vào kết quả thì đây là một chiến thắng trọn vẹn trước đối thủ là phù thủy sở hữu ma thạch: không một ai hy sinh, thậm chí chẳng ai bị thương. Trước một Long Phù Thủy đang hãnh diện vui sướng, Zaizen hắng giọng đưa ra đề xuất."
+      "jp_sentence": "誘拐、人材の無駄遣い、泥棒と本能のままにやりたい放題の竜の魔女だが、とにかく強い。",
+      "zero_padding_check": "Liệt kê trực tiếp các thói xấu mà không chèn thêm từ bình luận hay phán xét đạo đức.",
+      "plain_verb_check": "Dùng 'thích gì làm nấy', 'rất mạnh', không nâng cấp thành 'tùy tâm sở dục' hay 'vô địch thiên hạ'.",
+      "length_ceiling_target": "Tiếng Việt khoảng 24 từ, dứt khoát như nguyên tác.",
+      "locked_vietnamese": "Bắt cóc, lãng phí nhân tài, trộm cắp, thuận theo bản năng mà thích gì làm nấy, Long Phù Thủy là như thế đấy, nhưng tóm lại là ả rất mạnh."
     }
   ],
   "structural_parity_commitments": {

@@ -1,0 +1,177 @@
+{
+  "chapter": "52",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "大日向にピッタリくっつき警戒しているコウモリ顔の魔法使いは魔力に敏感で、青の魔女は近づけなかった。距離を離して魔法で狙撃しようにも、魔力の動きを感知され避けられるだろう。それほどまでに鋭い。\n\nだが、半田作之助が行ったダイナマイト自爆は魔力が全く関係しない、純物理的なものだ。\n\nゆえにコウモリ顔の魔法使いにとって部屋の壁を壊した爆発は完璧な不意打ちになり、大きく気が逸れた。\n\n大学中央塔の大時計の裏に隠れていた青の魔女は、千載一遇のチャンスに素早く動いた。",
+      "vi_text": "Tên pháp sư mặt dơi đang bám sát Ohinata và luôn cảnh giác kia rất nhạy cảm với ma lực, nên Lam Phù Thủy không thể tiếp cận. Dù có kéo giãn khoảng cách để bắn tỉa bằng ma pháp, hẳn hắn cũng sẽ cảm nhận được chuyển động của ma lực mà né tránh. Hắn nhạy bén đến mức đó.\n\nNhưng màn tự sát bằng thuốc nổ mà Handa Sakunosuke thực hiện lại hoàn toàn không liên quan đến ma lực, chỉ thuần túy là vật lý.\n\nVì vậy, đối với tên pháp sư mặt dơi, vụ nổ phá sập tường phòng đã trở thành một đòn đánh úp hoàn hảo, làm hắn mất tập trung nghiêm trọng.\n\nLam Phù Thủy đang nấp phía sau chiếc đồng hồ lớn ở tháp trung tâm của trường đại học đã nhanh chóng hành động trước cơ hội ngàn năm có một."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "キュアノスの照準をコウモリ顔に向ける。だが、ようやく油断したとはいえ、大日向と距離が近過ぎる。万が一にも巻き込んでしまったら？\n\nその躊躇は、第三者の介入で取り払われた。\n\n酷く見えにくく気配も朧な、小さな何かが爆発で空いた壁の穴から飛び込んできて、コウモリ顔に体当たりして吹っ飛ばしたのだ。\n\n青の魔女は思わず拳を握りしめた。\n\n潜伏し、機を窺っていたのは自分だけでは無かったのだ。",
+      "vi_text": "Cô hướng tâm ngắm của Kyanos về phía tên mặt dơi. Nhưng dù hắn đã mất cảnh giác, khoảng cách với Ohinata vẫn quá gần. Nhỡ vô tình cuốn cả cô bé vào thì sao?\n\nSự do dự đó đã được xóa bỏ nhờ sự can thiệp của bên thứ ba.\n\nMột thứ gì đó nhỏ bé rất khó nhìn thấy và hiện diện cũng mờ nhạt đã lao vọt vào từ cái lỗ trên tường do vụ nổ tạo ra, húc thẳng vào tên mặt dơi rồi hất văng hắn đi.\n\nLam Phù Thủy không kìm được mà nắm chặt tay.\n\nNgười đang ẩn nấp và rình thời cơ không chỉ có một mình cô."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "積み上げられた映写機やプリンターの山に突っ込んだコウモリ顔の魔法使いに、青の魔女は抑えていた冷たい殺意と共に必殺の魔法を唱えた。\n\n「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n冷気を押し固めた純白の三叉矛が瞬時に形成され、残像を残し音を置き去りにする超速度で真下へ射出される。\n\nそして射出した次の瞬間には、四階層分の床を貫きコウモリ顔の魔法使いを頭から股間までまっすぐ串刺しにし、地に縫い留め即死させた。\n\n俄かに、大学が騒がしくなる。",
+      "vi_text": "Nhắm vào tên pháp sư mặt dơi vừa lao sầm vào đống máy chiếu và máy in chất cao, Lam Phù Thủy niệm ma pháp tất sát cùng sát ý lạnh lẽo đang kìm nén.\n\n\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nCây đinh ba trắng tinh nén chặt từ khí lạnh lập tức thành hình, phóng thẳng xuống ngay bên dưới với siêu tốc độ để lại dư ảnh và bỏ lại cả âm thanh phía sau.\n\nKhoảnh khắc tiếp theo ngay sau khi phóng đi, nó đâm xuyên qua bốn tầng sàn nhà, xiên thẳng qua tên pháp sư mặt dơi từ đầu xuống tận háng, ghim chặt hắn xuống đất khiến hắn chết ngay lập tức.\n\nBỗng chốc, trường đại học trở nên ồn ào."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "初撃で位置がバレた。暴走魔法の使い手を仕留めるまで、一時的にキュアノスは使えなくなる。\n\n青の魔女は何よりもまず大日向を助けに行こうとしたが、小さな何者かが大日向を引きずりかなりの速度で廊下を走り激戦地から引き離していってくれているのに気付いた。\n\nキスしたくなるぐらいの素晴らしい働きだった。敵の一掃が終わったら是非礼を言いたい。\n\nだが、まずは掃除が先だ。\n\n素早く全体の状況を確認する。荒瀧組組長はダイナマイトの爆発を至近距離で受けたが、まだ死んでおらず爆心地から立ち上がろうとしていた。",
+      "vi_text": "Đòn đánh đầu tiên đã làm lộ vị trí. Cho đến khi hạ được kẻ dùng ma pháp gây bạo phát, cô tạm thời không thể sử dụng Kyanos.\n\nLam Phù Thủy định đi cứu Ohinata trước tiên hơn bất cứ việc gì, nhưng cô nhận ra có thứ gì đó nhỏ bé đang kéo Ohinata chạy dọc hành lang với tốc độ khá nhanh, đưa cô bé rời xa khỏi vùng giao tranh ác liệt.\n\nĐó là màn thể hiện tuyệt vời đến mức cô muốn hôn cho một cái. Sau khi quét sạch kẻ địch xong, nhất định cô phải nói lời cảm ơn.\n\nNhưng trước hết phải dọn dẹp đã.\n\nCô nhanh chóng xác nhận tình hình chung. Thủ lĩnh băng Arataki hứng trọn vụ nổ thuốc nổ ở cự ly gần, nhưng vẫn chưa chết và đang định đứng dậy từ tâm vụ nổ."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "「凍る投げ槍ドゥ・ヴァアラー」\n\nキュアノスを腰に差した青の魔女は、牽制に魔法を無手で速射して組長を地面に叩き伏せつつ、大時計の後ろから飛び出し、大きく空へ跳躍した。\n\n跳び先は南棟一階の購買。魔法暴走の使い手と、その護衛の二人の魔女がいる場所だ。\n\n「！？　姐さん下がって！　我らはナウテッ城塞ドッド！」\n\n派手に動いたので、当然気付かれる。",
+      "vi_text": "\"Thương băng (Du Vaara)\"\n\nLam Phù Thủy giắt Kyanos bên hông, vừa bắn nhanh ma pháp bằng tay không để kiềm chế và quật ngã tên Thủ lĩnh xuống đất, vừa lao ra từ phía sau chiếc đồng hồ lớn rồi bật nhảy lên không trung.\n\nĐích đến của cú nhảy là quầy bán hàng ở tầng một tòa nhà phía nam. Đó là nơi hai phù thủy gồm kẻ dùng ma pháp gây bạo phát ma lực và hộ vệ của ả đang ở.\n\n\"!? Chị đại, lùi lại đi! Chúng ta là (Nautet) pháo đài (Doddo)!\"\n\nDo di chuyển quá nổi bật nên đương nhiên cô bị phát hiện."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "赤髪の護衛魔女が呪文を唱えると、目の前の空中に輝く強固な半透明の防壁が出現し、行く手を阻んだ。\n\n青の魔女は空中で身を翻し防壁を蹴って地上に一気に降り立つ。\n\n「沸き立て×××我が血潮××デーニッ」\n\nそして獣の如き低い態勢からの爆発的踏み込みで防壁を強引に蹴り破り、赤髪の魔女を押し倒し馬乗りになった。\n\n必死の形相で何か唱えようとする魔女の口に、サブウェポンの拳銃の銃口を突っ込み引き金を引きながら、泡を食って逃げようとしている暴走魔法魔女の背中に無手で魔法を撃つ。",
+      "vi_text": "Khi phù thủy hộ vệ tóc đỏ niệm chú, một bức tường chắn bán trong suốt kiên cố phát sáng xuất hiện giữa không trung ngay trước mắt, chặn đường tiến của cô.\n\nLam Phù Thủy xoay người giữa không trung, đạp vào bức tường chắn rồi đáp thẳng một mạch xuống mặt đất.\n\n\"Sục sôi đi (×××) dòng máu (××) của ta (Denitt)\"\n\nRồi bằng một bước dậm nhảy bùng nổ từ tư thế hạ thấp người như dã thú, cô dùng sức đạp vỡ bức tường chắn, đè ngã phù thủy tóc đỏ và ngồi cưỡi lên người ả.\n\nCô vừa nhét nòng khẩu súng lục làm vũ khí phụ vào miệng ả phù thủy đang định niệm gì đó với vẻ mặt liều mạng rồi bóp cò, vừa bắn ma pháp bằng tay không vào lưng ả phù thủy dùng ma pháp bạo phát đang hoảng sợ bỏ chạy."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n瞬きの後、暴走魔法の魔女は背中から心臓を貫かれ大地に掲げられる奇怪な死のオブジェと化した。\n\nわざわざ護衛をつけているだけあり、魔女にしては脆かった。二発目を撃つために練り上げていた魔力は、代わりに口から血を吐き意識を朦朧とさせている護衛に使う事にする。\n\n「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n五発の銃弾を口内に接射され喋る事ができない護衛は、頭部を白い三叉矛に潰され死んだ。",
+      "vi_text": "\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nSau một cái chớp mắt, phù thủy dùng ma pháp gây bạo phát bị đâm xuyên tim từ sau lưng, hóa thành một bức tượng xác chết kỳ dị bị giương cao trên mặt đất.\n\nĐúng như việc phải mất công bố trí hộ vệ đi kèm, so với một phù thủy thì ả khá yếu. Lượng ma lực đã tích tụ để bắn phát thứ hai, cô quyết định dùng cho ả hộ vệ đang hộc máu miệng và rơi vào trạng thái choáng váng bên dưới.\n\n\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nẢ hộ vệ bị bắn áp sát năm viên đạn vào trong miệng nên không thể nói được nữa, bị cây đinh ba màu trắng nghiền nát phần đầu rồi chết."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "ほんの十数秒で、三名の魔女と魔法使いが死んだ。\n\n大学にいるのは残り二人。\n\n青の魔女は再びキュアノスを手に握りしめ冷たい魔力を滾らせる。\n\n青の魔女を中心に莫大な魔力が溢れ、大学に白い霜の波が広がっていった。\n\n氷の女王が、君臨した。",
+      "vi_text": "Chỉ trong hơn mười giây ngắn ngủi, ba phù thủy và pháp sư đã mất mạng.\n\nỞ trường đại học chỉ còn lại hai người.\n\nLam Phù Thủy lại nắm chặt Kyanos trong tay, khuấy động nguồn ma lực lạnh giá.\n\nNguồn ma lực to lớn tràn ra lấy Lam Phù Thủy làm trung tâm, làn sóng sương giá màu trắng lan rộng khắp trường đại học.\n\nNữ hoàng Băng giá đã ngự trị."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "徒党を組んで構内に群れていた荒瀧組の下っ端たちが、恐慌状態に陥り我先に逃げていこうとする。\n\nだが団子になって逃げようとする下っ端集団の数名が、まとめて空に吹き飛ばされた。\n\n恐怖に固まり動けなくなった下っ端の人垣を割り、若頭と呼ばれていたスキンヘッドの魔法使いが肩を怒らせ姿を現す。\n\n魔法杖のつもりだろうか？　木の棒きれに魔石をくっつけただけの陳腐な武器を青の魔女に向け、悪鬼そのものの形相で叫ぶ。\n\n「女ァーッ！　生きて帰れると思うなや！　大地のプーラプ大穴よりギャガ来たりてボヲロォ、」",
+      "vi_text": "Đám đàn em băng Arataki đang tụ tập thành bầy trong khuôn viên trường rơi vào trạng thái hoảng loạn, tranh nhau định bỏ chạy trước.\n\nNhưng vài tên trong nhóm đàn em đang dồn cục lại định bỏ chạy đã bị thổi bay cả đám lên không trung.\n\nRẽ đám đông đàn em đang chết đứng vì sợ hãi không thể cử động, tên pháp sư đầu trọc được gọi là Phó thủ lĩnh gồng vai lộ diện.\n\nHắn coi thứ đó là trượng phép sao? Hắn chĩa thứ vũ khí tầm thường chỉ là một khúc gỗ gắn ma thạch về phía Lam Phù Thủy, hét lên với bộ mặt như ác quỷ thực thụ.\n\n\"Con đàn bà kiaaa! Đừng tưởng có thể sống sót trở về! Từ cái hố lớn (Gyaga) của mặt đất (Purapu), hãy đến đây (Boworoo),\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "「凍る投げ槍ドゥ・ヴァアラー」\n\n青の魔女は愚かにも啖呵を切って姿を現した若頭の詠唱を、正確に狙いをつけた速射で妨害する。\n\n氷槍魔法は詠唱の短さ、威力、燃費、射程、速度など全てが高度に纏まった非常に使い勝手の良い魔法である。そこに青の魔女の高い魔力コントロール技術が加われば、全てが更に底上げされ命中精度までもが高められる。\n\n若頭は氷槍を避けようとしたが、避けきれず頬を撃たれ詠唱を中断してしまった。\n\n信じられない、という顔をしながらも再度呪文を唱えようとする若頭に、青の魔女は情け容赦なく追撃した。",
+      "vi_text": "\"Thương băng (Du Vaara)\"\n\nLam Phù Thủy dùng một đòn bắn nhanh nhắm chuẩn xác để cắt ngang lời niệm chú của tên Phó thủ lĩnh ngu xuẩn vừa lớn tiếng thách thức rồi lộ diện kia.\n\nMa pháp thương băng là một ma pháp rất dễ sử dụng khi mọi yếu tố như câu chú ngắn, uy lực, mức tiêu hao, tầm bắn và tốc độ đều đạt độ cân bằng cao. Khi cộng thêm kỹ thuật kiểm soát ma lực trình độ cao của Lam Phù Thủy vào đó, mọi thứ lại càng được nâng lên và cả độ chính xác cũng tăng cao.\n\nTên Phó thủ lĩnh định né ngọn thương băng nhưng không kịp, bị bắn trúng má khiến câu niệm chú bị gián đoạn.\n\nTrước tên Phó thủ lĩnh dù mang vẻ mặt không thể tin nổi nhưng vẫn định niệm chú lại lần nữa, Lam Phù Thủy không chút nương tay bồi thêm đòn truy kích."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\nキュアノスで威力を引き上げられた魔法により、またもや串刺し死体ができあがる。\n\n一方的な虐殺を目の当たりにした下っ端たちは、完全に戦意を喪失した。\n\nある者は失禁し、ある者は土下座して恐怖に泣きながら命乞いを始める。\n\n木っ端の始末は後で良い。",
+      "vi_text": "\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nBằng ma pháp đã được Kyanos nâng cao uy lực, thêm một cái xác bị xiên thẳng nữa lại xuất hiện.\n\nTận mắt chứng kiến cuộc tàn sát một chiều, đám đàn em hoàn toàn mất sạch ý chí chiến đấu.\n\nKẻ thì tiểu ra quần, kẻ thì dập đầu sát đất vừa khóc vì sợ hãi vừa bắt đầu van xin tha mạng.\n\nĐám tôm tép để xử lý sau cũng được."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 117,
+      "jp_text": "青の魔女は、最後に残った魔法使いの元に歩を進めた。\n\n半田作之助の自爆のあと、青の魔女はしぶとく生きていた組長に一発牽制を入れた。しかし、氷槍魔法は牽制には有効だが、魔法使い相手に致命打になる魔法ではない。\n\nとっくに立ち上がり、魔法なり拳なりで襲い掛かってきていてもおかしくはなかった。\n\n改めて相対すると、組長の深手が良く分かった。",
+      "vi_text": "Lam Phù Thủy cất bước tiến về phía tên pháp sư cuối cùng còn sót lại.\n\nSau vụ tự sát bằng thuốc nổ của Handa Sakunosuke, Lam Phù Thủy đã bắn một đòn kiềm chế vào tên Thủ lĩnh vẫn còn sống dai. Tuy nhiên, ma pháp thương băng dù có hiệu quả kiềm chế nhưng không phải là ma pháp tạo ra đòn chí mạng trước một pháp sư.\n\nDù hắn có đứng dậy từ lâu và lao vào tấn công bằng ma pháp hay nắm đấm thì cũng không có gì lạ.\n\nKhi đối diện trực tiếp một lần nữa, cô thấy rõ vết thương nặng của tên Thủ lĩnh."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "jp_text": "体の前面が黒く焦げ赤く腫れ上がり、顎がぐちゃぐちゃになっていた。\n\n魔法の援護が飛んでこなかったはずである。あの顎で正確な発音は不可能だ。\n\n組長は、歩み寄る青の魔女から逃げる意思を見せず、ボロボロの体を引きずり、不規則に痙攣する足でむしろ一歩一歩近づいてきていた。\n\n若頭もそうだったが、荒瀧組という連中は戦意が高かった（少なくとも魔女と魔法使いは）。敗軍の将とは思えない、堂々とした闊歩を見せた組長は青の魔女を指さし、自分を指さし、拳を構える。\n\n喋れないため、手で意図を伝えるしかないのだ。",
+      "vi_text": "Phía trước cơ thể hắn cháy đen và sưng đỏ, phần cằm đã nát bét.\n\nHẳn là vì thế nên mới không có ma pháp yểm trợ nào bay tới. Với cái cằm đó thì không thể nào phát âm chính xác được.\n\nTên Thủ lĩnh không tỏ ý định bỏ chạy khỏi Lam Phù Thủy đang bước tới, mà kéo lê cơ thể tàn tạ, dùng đôi chân co giật bất thường tiến từng bước lại gần cô.\n\nTên Phó thủ lĩnh cũng vậy, đám người băng Arataki có ý chí chiến đấu rất cao (ít nhất là các phù thủy và pháp sư). Tên Thủ lĩnh sải bước đầy khí phách không giống tướng bại trận chút nào, chỉ tay vào Lam Phù Thủy, chỉ vào bản thân rồi giơ nắm đấm thủ thế.\n\nVì không nói được nên hắn đành phải dùng tay để truyền đạt ý định."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "jp_text": "青の魔女はその意図を正確に汲み取った。\n\n一対一、拳で戦え、と言いたいらしい。\n\nしかしそんな要求に応じる必要はどこにもない。青の魔女は三叉矛魔法の必中圏内まで歩み寄ってから、キュアノスを向け半死体にトドメを刺す魔法を唱えた。\n\n「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n目にも止まらぬ速さで射出された氷の矛が、組長に命中する。",
+      "vi_text": "Lam Phù Thủy hiểu chính xác ý định đó.\n\nCó vẻ hắn muốn nói là hãy đấu tay đôi bằng nắm đấm.\n\nNhưng cô không việc gì phải đáp ứng yêu cầu đó. Lam Phù Thủy bước tới cho đến khi vào trong tầm bắn chắc chắn trúng đích của ma pháp đinh ba, rồi chĩa Kyanos ra và niệm ma pháp kết liễu kẻ đang nửa sống nửa chết kia.\n\n\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nCây đinh ba bằng băng được phóng ra với tốc độ mắt thường không kịp nhìn thấy đã bắn trúng tên Thủ lĩnh."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "jp_text": "しかし、矛は敵を貫かず、浅く刺さるに留まった。\n\n組長は大きくよろめいたが、胸に刺さった矛を引き抜き投げ捨て、再び鬼気迫る気迫で青の魔女に一歩一歩向かってくる。\n\n「…………！？」\n\n青の魔女は警戒し、眉根を寄せた。\n\n手応えがおかしかった。",
+      "vi_text": "Tuy nhiên, cây đinh ba không đâm xuyên qua kẻ địch mà chỉ cắm nông vào người hắn.\n\nTên Thủ lĩnh mất thăng bằng lùi lại, nhưng hắn rút cây đinh ba cắm trên ngực ra ném đi, rồi lại mang khí phách rợn người tiến từng bước về phía Lam Phù Thủy.\n\n\"...!?\"\n\nLam Phù Thủy cảnh giác, nhíu mày.\n\nCảm giác truyền lại rất lạ."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "jp_text": "ただ堅いわけではない。\n\n魔法の通りが悪いような。魔法に耐性を持っているような。\n\n青の魔女は近づいてくる組長をじっと観察している内に奇妙な感覚を覚え、そして気付いた。\n\n恐らく、組長は自分と同族だ。\n\n覚えている魔法こそ違うが、自分と同じように心臓を持たず、冷気に高い耐性を持っている。そういう種族なのだ。",
+      "vi_text": "Không chỉ đơn thuần là cứng.\n\nCứ như thể ma pháp khó xuyên qua. Như thể hắn có sức kháng ma pháp vậy.\n\nTrong lúc chăm chú quan sát tên Thủ lĩnh đang tiến lại gần, Lam Phù Thủy cảm thấy một cảm giác kỳ lạ, rồi cô nhận ra.\n\nCó lẽ tên Thủ lĩnh là đồng tộc với cô.\n\nTuy ma pháp ghi nhớ được có khác nhau, nhưng hắn cũng giống như cô, không có trái tim và có sức kháng khí lạnh rất cao. Đó là chủng tộc như vậy."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "jp_text": "キュアノスで強化していてもなお、凍結魔法の通りが悪すぎる。\n\n耐性があるだけで無効化はできていないから、ゴリ押しで殺せはするだろう。\n\nしかし青の魔女は別の方法を選択した。\n\n人生の幕引きとして一対一の殴り合いをご所望の、腹立たしい時代錯誤の化石のような半死体に歩み寄り、その両手を掴んでやる。\n\n組長は焼け焦げた顔で獰猛に笑い、グッと力を入れ、青の魔女を圧倒しようとする。",
+      "vi_text": "Dù đã cường hóa bằng Kyanos, hiệu quả xuyên thấu của ma pháp đóng băng vẫn quá kém.\n\nHắn chỉ có sức kháng chứ không thể vô hiệu hóa hoàn toàn, nên nếu cứ dùng sức ép tới thì vẫn giết được.\n\nNhưng Lam Phù Thủy đã chọn một phương pháp khác.\n\nCô bước tới chỗ kẻ nửa sống nửa chết lỗi thời đáng ghét như hóa thạch đang đòi đấu tay đôi một chọi một để khép lại cuộc đời kia, rồi nắm lấy cả hai tay hắn.\n\nTên Thủ lĩnh nở nụ cười hung tợn trên khuôn mặt cháy sém, gồng mạnh sức lực, định áp đảo Lam Phù Thủy."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "jp_text": "竜の魔女に匹敵するか上回るほどの、大した膂力だった。凄まじい力をかけられ、踏みしめた大地が陥没する。\n\nだが律儀に付き合ってやるつもりは毛頭ない。\n\n青の魔女は組み合いながら、魔法を唱えた。\n\n接触が要求され、詠唱が長く魔力消費が大きい代わりに、強力無比の魔法を。\n\n「沸き立て×××我が××血潮デーニッ、我が××怒りギュナ。貴様のハトバト血をデーニッ一滴残らずダワータグ・絞り出しミミ゛ン、先祖へのラソテフ贖いと××リ×しようクワワ」",
+      "vi_text": "Đó là một sức mạnh cơ bắp đáng gờm, ngang ngửa hoặc thậm chí vượt qua cả Long Phù Thủy. Chịu một lực ép kinh người, mặt đất dưới chân cô lún sụp xuống.\n\nNhưng cô hoàn toàn không có ý định tử tế chiều theo ý hắn.\n\nTrong lúc khóa tay đọ sức, Lam Phù Thủy niệm ma pháp.\n\nMột ma pháp đòi hỏi phải tiếp xúc trực tiếp, câu niệm chú dài và tiêu hao nhiều ma lực, nhưng đổi lại có uy lực mạnh vô song.\n\n\"Sục sôi đi (×××) dòng máu (××) của ta (Denitt), cơn giận (××) của ta (Gyuna). Vắt kiệt (Mimin) máu (Denitt) của ngươi (Hatobato) không chừa một giọt (Dawatagu), đem làm (Kuwawa) vật chuộc tội (××ri×) trước tổ tiên (Rasotefu)\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "jp_text": "血の魔法が唱えられ、悍ましい赤色の霧が組長にまとわりつく。\n\n組長は血を吐きながら呻きしぶとく魔力コントロールで抵抗しようとした。\n\nしかし青の魔女に敵うはずもなく。\n\nささやかな抵抗は紙のように破られ、組長は全身の穴という穴、全ての傷口から魔力と血を吹き出し、枯れ木のようにカラカラに乾いて、死んだ。\n\n一息ついた青の魔女は、遠巻きに固唾を呑んで自分を見ている学生や教授陣に気付いた。群衆はまだ、事態の収束を飲み込めていないらしい。",
+      "vi_text": "Ma pháp máu được xướng lên, làn sương màu đỏ ghê rợn quấn lấy tên Thủ lĩnh.\n\nTên Thủ lĩnh vừa hộc máu vừa rên lên, ngoan cố định dùng khả năng kiểm soát ma lực để chống cự.\n\nNhưng làm sao hắn có thể địch lại Lam Phù Thủy.\n\nSự kháng cự không đáng kể bị xé toạc như giấy, tên Thủ lĩnh phun ma lực và máu ra từ mọi lỗ hổng cùng toàn bộ vết thương trên khắp cơ thể, khô quắt lại như khúc cây khô rồi chết.\n\nThở phào một hơi, Lam Phù Thủy nhận ra các sinh viên và đội ngũ giáo sư đang đứng từ xa nín thở nhìn mình. Đám đông có vẻ vẫn chưa kịp tiêu hóa việc tình hình đã được giải quyết xong."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "jp_text": "知った事ではない、大日向だけが大切だ。\n\nそう思って、給水塔の根本に大日向を横たえ、ぴょんぴょん飛んでアピールしている小さな誰かの元に行こうとした青の魔女だったが、ふと七瀬助教授の言葉を思い出した。\n\nこれから過去ではなく前を向いて進んでいくなら、大日向や大利だけと仲良くしているわけにはいかない。\n\n今回、魔法大学は一致団結して事にあたった。\n\n誰一人、裏切り者などいなかった。",
+      "vi_text": "Cô không quan tâm, chỉ có Ohinata mới là quan trọng.\n\nNghĩ vậy, Lam Phù Thủy định đi tới chỗ ai đó nhỏ bé đang đặt Ohinata nằm dưới chân tháp nước rồi nhảy tưng tưng để gây sự chú ý, nhưng cô chợt nhớ lại lời của Phó giáo sư Nanase.\n\nTừ giờ trở đi, nếu muốn hướng về phía trước chứ không phải quá khứ, cô không thể chỉ thân thiết với mỗi mình Ohinata và Oori được.\n\nLần này, Đại Học Ma Pháp đã đồng lòng đoàn kết để ứng phó với sự việc.\n\nKhông có lấy một kẻ phản bội nào."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "jp_text": "誰もが、その人なりの全力を尽くしていた。\n\n彼らは信頼できる。\n\n青の魔女は立ち止まり、振り返って、見守る群衆にキュアノスを掲げて応えた。\n\n「喜べ、魔法大学は解放された！　君達の働きだ！」\n\n途端に爆発した大歓声を背に、青の魔女はいそいそと大日向の元に向かう。",
+      "vi_text": "Ai nấy đều đã dốc hết toàn lực theo cách của riêng mình.\n\nCó thể tin tưởng họ được.\n\nLam Phù Thủy dừng bước, quay người lại, giơ cao Kyanos đáp lại đám đông đang dõi theo.\n\n\"Hãy vui mừng lên, Đại Học Ma Pháp đã được giải phóng! Đó là công sức của mọi người!\"\n\nĐể lại tiếng reo hò vang dội lập tức bùng nổ phía sau lưng, Lam Phù Thủy hăm hở bước về phía Ohinata."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "jp_text": "東京魔女集会の中枢を襲った荒瀧組の主要な魔女と魔法使いは全滅した。\n\n残るは東京各地を多方向から襲っている数名の魔女だけ。\n\nしかしそれも竜の魔女が魔石目当てに嬉々として残党処理していくだろう。手こずるようなら手伝ってやってもいい。\n\n荒瀧組のトップは死んだ。もう組織を纏める者はない。\n\n青の魔女らによる魔法大学制圧をもって、事実上、荒瀧組の東京襲撃事件は終結した。",
+      "vi_text": "Các phù thủy và pháp sư chủ chốt của băng Arataki tập kích vào đầu não Hội Đồng Phù Thủy Tokyo đã bị tiêu diệt toàn bộ.\n\nChỉ còn lại vài phù thủy đang tấn công khắp nơi ở Tokyo từ nhiều hướng.\n\nNhưng đám đó chắc cũng sẽ bị Long Phù Thủy hớn hở đi dọn dẹp tàn quân vì nhắm tới ma thạch thôi. Nếu ả gặp khó khăn thì cô qua phụ giúp một tay cũng được.\n\nKẻ đứng đầu băng Arataki đã chết. Không còn ai thống lĩnh tổ chức nữa.\n\nVới việc nhóm Lam Phù Thủy trấn áp thành công Đại Học Ma Pháp, trên thực tế, vụ tập kích Tokyo của băng Arataki đã khép lại."
+    }
+  ]
+}

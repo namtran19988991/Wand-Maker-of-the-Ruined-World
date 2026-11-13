@@ -1,0 +1,117 @@
+{
+  "chapter": 52,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thấy, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể, không được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm, toan bước, toan nói",
+      "mandatory_plain_vietnamese": "định làm, tính làm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "らしい",
+      "ai_risk_escalation": "đúng chuẩn",
+      "mandatory_plain_vietnamese": "có vẻ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ đàn em, lũ người đó",
+      "mandatory_plain_vietnamese": "đám đàn em, nhóm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng",
+      "mandatory_plain_vietnamese": "hai phù thủy, hai người",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "非常に",
+      "ai_risk_escalation": "tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "残らず",
+      "ai_risk_escalation": "sạch sành sanh",
+      "mandatory_plain_vietnamese": "không chừa một giọt, hết sạch",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "キュアノスの照準をコウモリ顔に向ける。だが、ようやく油断したとはいえ、大日向と距離が近過ぎる。万が一にも巻き込んでしまったら？",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Ba câu trần thuật và độc thoại ngắn liên tiếp; giữ nguyên số lượng câu và mệnh đề 1:1, cấm gộp câu hay thêm liên từ phân tích.",
+      "locked_vietnamese": "Cô hướng tâm ngắm của Kyanos về phía tên mặt dơi. Nhưng dù hắn đã mất cảnh giác, khoảng cách với Ohinata vẫn quá gần. Nhỡ vô tình cuốn cả cô bé vào thì sao?"
+    },
+    {
+      "jp_sentence": "初撃で位置がバレた。暴走魔法の使い手を仕留めるまで、一時的にキュアノスは使えなくなる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Hai câu trần thuật trực diện; khóa nguyên số mệnh đề 1:1, không chèn từ nối giải thích.",
+      "locked_vietnamese": "Đòn đánh đầu tiên đã làm lộ vị trí. Cho đến khi hạ được kẻ dùng ma pháp gây bạo phát, cô tạm thời không thể sử dụng Kyanos."
+    },
+    {
+      "jp_sentence": "ほんの十数秒で、三名の魔女と魔法使いが死んだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu đơn trần thuật kết thúc phân cảnh; giữ nguyên cấu trúc 1:1, không bồi phó từ cảm thán.",
+      "locked_vietnamese": "Chỉ trong hơn mười giây ngắn ngủi, ba phù thủy và pháp sư đã mất mạng."
+    },
+    {
+      "jp_sentence": "体の前面が黒く焦げ赤く腫れ上がり、顎がぐちゃぐちゃになっていた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép 2 vế miêu tả trực diện thương tích; giữ nguyên 2 mệnh đề 1:1, bảo toàn từ tượng hình ぐちゃぐちゃ thành nát bét.",
+      "locked_vietnamese": "Phía trước cơ thể hắn cháy đen và sưng đỏ, phần cằm đã nát bét."
+    },
+    {
+      "jp_sentence": "青の魔女は警戒し、眉根を寄せた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn gọn mở đầu chuỗi phản ứng; khóa nguyên 2 hành động, cấm gộp với các câu ngắn phía sau.",
+      "locked_vietnamese": "Lam Phù Thủy cảnh giác, nhíu mày."
+    },
+    {
+      "jp_sentence": "人生の幕引きとして一対一の殴り合いをご所望の、腹立たしい時代錯誤の化石のような半死体に歩み寄り、その両手を掴んでやる。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 (Mục 11 - Mệnh đề định ngữ nhánh trái quá dài bổ nghĩa cho danh từ 半死体): Đưa danh từ 'kẻ nửa sống nửa chết' lên trước cụm bổ ngữ trong tiếng Việt để thuận ngữ pháp tiếng Việt mà vẫn giữ đúng số mệnh đề.",
+      "locked_vietnamese": "Cô bước tới chỗ kẻ nửa sống nửa chết lỗi thời đáng ghét như hóa thạch đang đòi đấu tay đôi một chọi một để khép lại cuộc đời kia, rồi nắm lấy cả hai tay hắn."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 11,
+      "jp_sentence": "そして射出した次の瞬間には、四階層分の床を貫きコウモリ顔の魔法使いを頭から股間までまっすぐ串刺しにし、地に縫い留め即死させた。",
+      "zero_padding_check": "Cắt toàn bộ phó từ phóng đại và từ nối thừa, dịch thẳng theo chuỗi động từ gốc.",
+      "plain_verb_check": "Dùng động từ thuần Việt trực diện: đâm xuyên, xiên thẳng, ghim chặt, chết ngay lập tức.",
+      "length_ceiling_target": "36 từ VI / 63 ký tự JP, đạt dưới ngưỡng Length Ceiling <= 0.88.",
+      "locked_vietnamese": "Khoảnh khắc tiếp theo ngay sau khi phóng đi, nó đâm xuyên qua bốn tầng sàn nhà, xiên thẳng qua tên pháp sư mặt dơi từ đầu xuống tận háng, ghim chặt hắn xuống đất khiến hắn chết ngay lập tức."
+    },
+    {
+      "scene_block_id": 22,
+      "jp_sentence": "跳び先は南棟一階の購買。魔法暴走の使い手と、その護衛の二人の魔女がいる場所だ。",
+      "zero_padding_check": "Giữ nguyên 2 câu ngắn gọn, giải thích chính xác cụm danh từ 'hai phù thủy gồm kẻ dùng ma pháp gây bạo phát ma lực và hộ vệ của ả'.",
+      "plain_verb_check": "Dùng từ đời thường: đích đến, quầy bán hàng, đang ở.",
+      "length_ceiling_target": "32 từ VI / 40 ký tự JP, đạt chuẩn dung lượng.",
+      "locked_vietnamese": "Đích đến của cú nhảy là quầy bán hàng ở tầng một tòa nhà phía nam. Đó là nơi hai phù thủy gồm kẻ dùng ma pháp gây bạo phát ma lực và hộ vệ của ả đang ở."
+    },
+    {
+      "scene_block_id": 62,
+      "jp_sentence": "ささやかな抵抗は紙のように破られ、組長は全身の穴という穴、全ての傷口から魔力と血を吹き出し、枯れ木のようにカラカラに乾いて、死んだ。",
+      "zero_padding_check": "Không thêm thán từ hay tính từ bi lụy; chỉ giữ từ láy 'khô quắt' vì bản gốc có từ tượng thanh カラカラに.",
+      "plain_verb_check": "Dùng động từ trực diện: xé toạc, phun, khô quắt lại, chết.",
+      "length_ceiling_target": "36 từ VI / 65 ký tự JP, đạt chuẩn Length Ceiling <= 0.88.",
+      "locked_vietnamese": "Sự kháng cự không đáng kể bị xé toạc như giấy, tên Thủ lĩnh phun ma lực và máu ra từ mọi lỗ hổng cùng toàn bộ vết thương trên khắp cơ thể, khô quắt lại như khúc cây khô rồi chết."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}
+

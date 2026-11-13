@@ -1,0 +1,72 @@
+{
+  "agent": "novel-editor",
+  "chapter": 52,
+  "summary": "Bản dịch Chương 52 nhìn chung bám sát nguyên tác, xử lý tốt quy chuẩn câu niệm chú ma pháp và đạt 0 lỗi Linter. Chỉ cần tinh giản cục bộ 8 chỗ để cắt bỏ từ tự chèn không có trong bản gốc, hạ cấp động từ bị nâng cấp và xử lý vài cấu trúc dịch máy.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 65,
+      "current_text": "Đúng như việc phải mất công bố trí hộ vệ đi kèm, so với một phù thủy thì ả khá yếu. Lượng ma lực đã tích tụ để bắn phát thứ hai, cô quyết định dùng cho ả hộ vệ đang hộc máu miệng và rơi vào trạng thái choáng váng bên dưới.",
+      "proposed_text": "Đúng như việc phải mất công bố trí hộ vệ, so với một phù thủy thì ả khá yếu. Lượng ma lực đã tích tụ để bắn phát thứ hai, cô quyết định dùng cho ả hộ vệ đang hộc máu miệng, ý thức mơ màng.",
+      "reason": "Tự chèn cụm 'bên dưới' không có trong bản gốc JP, diễn đạt 'rơi vào trạng thái choáng váng' dài dòng hơn '意識を朦朧とさせている', đồng thời thừa chữ 'đi kèm'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 71,
+      "current_text": "Chỉ trong hơn mười giây ngắn ngủi, ba phù thủy và pháp sư đã mất mạng.",
+      "proposed_text": "Chỉ trong hơn mười giây, ba phù thủy và pháp sư đã chết.",
+      "reason": "Tự bồi thêm tính từ 'ngắn ngủi' (trong khi 'ほんの' đã dịch là 'Chỉ') và nâng cấp động từ đơn giản '死んだ' ('đã chết') thành 'đã mất mạng'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 3,
+      "line_approx": 99,
+      "current_text": "Trước tên Phó thủ lĩnh dù mang vẻ mặt không thể tin nổi nhưng vẫn định niệm chú lại lần nữa, Lam Phù Thủy không chút nương tay bồi thêm đòn truy kích.",
+      "proposed_text": "Trước tên Phó thủ lĩnh mang vẻ mặt không thể tin nổi nhưng vẫn định niệm chú lại lần nữa, Lam Phù Thủy không chút nương tay bồi thêm một đòn.",
+      "reason": "Cụm 'bồi thêm đòn truy kích' bị lặp nghĩa kép cho một động từ đơn '追撃した', đồng thời thừa liên từ 'dù'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 153,
+      "current_text": "Trong lúc chăm chú quan sát tên Thủ lĩnh đang tiến lại gần, Lam Phù Thủy cảm thấy một cảm giác kỳ lạ, rồi cô nhận ra.",
+      "proposed_text": "Trong lúc chăm chú quan sát tên Thủ lĩnh đang tiến lại gần, Lam Phù Thủy có một cảm giác kỳ lạ, rồi cô nhận ra.",
+      "reason": "Dịch word-by-word '感覚を覚え' thành 'cảm thấy một cảm giác' gây lặp từ nặng nề kiểu Translationese.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 165,
+      "current_text": "Cô bước tới chỗ kẻ nửa sống nửa chết lỗi thời đáng ghét như hóa thạch đang đòi đấu tay đôi một chọi một để khép lại cuộc đời kia, rồi nắm lấy cả hai tay hắn.",
+      "proposed_text": "Cô bước tới chỗ kẻ nửa sống nửa chết lỗi thời đáng ghét như hóa thạch đang đòi đánh tay đôi để khép lại cuộc đời kia, rồi nắm lấy cả hai tay hắn.",
+      "reason": "Cụm 'đấu tay đôi một chọi một' lặp nghĩa dư thừa cho '一対一の殴り合い'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 167,
+      "current_text": "Tên Thủ lĩnh nở nụ cười hung tợn trên khuôn mặt cháy sém, gồng mạnh sức lực, định áp đảo Lam Phù Thủy.",
+      "proposed_text": "Tên Thủ lĩnh cười hung tợn trên khuôn mặt cháy sém, dồn mạnh sức, định áp đảo Lam Phù Thủy.",
+      "reason": "Biến động từ đơn '笑い' ('cười') thành cụm danh từ hóa 'nở nụ cười' và kéo dài '力を入れ' thành 'gồng mạnh sức lực'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 7,
+      "line_approx": 187,
+      "current_text": "Thở phào một hơi, Lam Phù Thủy nhận ra các sinh viên và đội ngũ giáo sư đang đứng từ xa nín thở nhìn mình. Đám đông có vẻ vẫn chưa kịp tiêu hóa việc tình hình đã được giải quyết xong.",
+      "proposed_text": "Thở phào một hơi, Lam Phù Thủy nhận ra các sinh viên và đội ngũ giáo sư đang đứng từ xa nín thở nhìn mình. Đám đông có vẻ vẫn chưa hiểu nổi mọi chuyện đã kết thúc.",
+      "reason": "Dịch từng chữ '飲み込めていない' thành 'chưa kịp tiêu hóa việc tình hình đã được giải quyết xong' vừa sượng ngữ pháp vừa tự chèn thêm chữ 'kịp'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 8,
+      "line_approx": 213,
+      "current_text": "Nhưng đám đó chắc cũng sẽ bị Long Phù Thủy hớn hở đi dọn dẹp tàn quân vì nhắm tới ma thạch thôi. Nếu ả gặp khó khăn thì cô qua phụ giúp một tay cũng được.",
+      "proposed_text": "Nhưng chắc Long Phù Thủy cũng sẽ hớn hở đi dọn dẹp đám tàn quân đó vì nhắm tới ma thạch thôi. Nếu ả gặp khó khăn thì cô qua phụ giúp một tay cũng được.",
+      "reason": "Bản gốc JP viết ở thể chủ động ('竜の魔女が...'), bản dịch chuyển sang bị động ('bị Long Phù Thủy đi dọn dẹp') làm câu sượng kiểu Translationese.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}
+

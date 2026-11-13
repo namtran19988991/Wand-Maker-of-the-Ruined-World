@@ -101,6 +101,8 @@
 | 大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ | **Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) hình như là (Naashinka) đang cháy (Tsushinga) đó!** | Hỏa ma pháp cường hóa | Câu chú hỏa diễm của Long Phù Thủy bọc thêm vào hơi thở Breath của rồng sau khi nuốt Gremlin. |
 | 火山も×××××その星灯りにキァキヤ耐え兼ねてロヲウォリ、身を縮めエンィエンシュォアベギ大地に・チッーテ隠れたッピカ | **Núi lửa cũng (×××××) không chịu nổi ánh sao đó (Kyakya rowowori), co mình (Enyenshuoabegi) trốn vào lòng đất (Chitte ppika)** | Câu Thần Chú | Thần chú thu nhỏ kích thước của Tri Chu Phù Thủy tác dụng lên mồi nhử |
 | 汝をシスゥ我が××騎士にトオィンク任ずるサァオ。二心××あればオーオ魔力で××××応えよデェナェイ | **Bổ nhiệm ngươi (Sisuu) làm kỵ sĩ của ta (Toonku saao). Nếu có hai lòng (××), hãy lấy ma lực (Oo) mà đáp lại (×××× denaee)** | Câu Thần Chú | Thần chú khế ước cưỡng chế phục tùng của Băng Arataki |
+| 両目をャヤクンヌム潰せばグーラッグ・真実が×××見えなくなるリソンヌムとでも・カカ？ | **Nếu phá hủy cả hai mắt (Yayakunnumu gu-raggu), thì chẳng phải sự thật (×××) sẽ không còn nhìn thấy nữa sao (Risonnumu kaka)?** | Thần chú thấu thị / liên kết mắt sử ma | Thần chú của Mục Ngọc Phù Thủy được Tri Chu Phù Thủy sử dụng để liên kết con mắt sử ma vào mồi nhử; ngữ cảnh chương 51. |
+| 迷いカナン惑えジエロ、狩人××× | **Hãy lạc lối (Kanan) và hoang mang đi (Jiero), hỡi thợ săn (×××)** | Thần chú mê hoặc / sương mù | Thần chú tạo sương mù mê hoặc và che giấu sự hiện diện của Tri Chu Phù Thủy; ngữ cảnh chương 51. |
 
 ---
 

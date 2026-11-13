@@ -1,0 +1,198 @@
+{
+  "chapter": "51",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "蜘蛛の魔女が敵から奪取していた魔石は子供の握りこぶしサイズで、上品な桔梗色をしていた。濃く静かな紫の色味は力強くも物静かな蜘蛛によくマッチしている。\n\n今回は大日向教授の救出が目的だ。服毒自殺未遂をしたという大日向教授は、できるだけ早く助けて医者に診せてやりたい。悠長に凝ったデザインの杖にしてみたり、新機軸を打ち出してみたりといった事をする余裕はない。残念ながら。\n\n基本的な構造の多層構造核＋逆流防止機構でまとめるのが良い。\n\n俺は鉄鋼羊手袋をはめ、工具鞄からグレムリン刃の彫刻刀と曲がり鈎、各種研磨剤を取り出した。\n\n多層構造加工は層が多いほど時間がかかる。比較的短時間でできる二層加工にとどめておき、威力が足りなければ三層、四層と増やしていくのが無難だ。",
+      "vi_text": "Viên ma thạch mà Tri Chu Phù Thủy cướp được từ kẻ địch có kích cỡ bằng nắm tay trẻ con, mang màu hoa cát cánh thanh nhã. Sắc tím đậm và tĩnh lặng rất hợp với một con nhện mạnh mẽ mà trầm lặng.\n\nMục tiêu lần này là giải cứu Giáo sư Ohinata. Tôi muốn cứu Giáo sư Ohinata, người được cho là vừa uống thuốc độc tự sát bất thành, càng sớm càng tốt để đưa đến bác sĩ khám. Tôi không có thời gian rảnh rỗi để làm ra một cây trượng thiết kế cầu kỳ, hay thử nghiệm những ý tưởng mới mang tính đột phá. Thật đáng tiếc.\n\nTốt nhất là gói gọn trong cấu trúc cơ bản gồm lõi đa tầng kết hợp cơ chế chống dòng chảy ngược.\n\nTôi đeo găng tay Cừu Thép vào, lấy con dao khắc lưỡi Gremlin, móc cong và các loại chất mài giũa từ trong túi đồ nghề ra.\n\nGia công cấu trúc đa tầng càng nhiều tầng thì càng mất thời gian. Giữ ở mức gia công hai tầng có thể hoàn thành trong thời gian tương đối ngắn, nếu uy lực không đủ thì tăng lên ba tầng, bốn tầng sau sẽ là phương án an toàn."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "シートを敷いて座り込み、火蜥蜴たちを呼び集め手元を照らしてもらう。球形に削って形を整えながら、俺は蜘蛛の魔女にヒアリングをした。\n\n「杖のデザインについてなんですけど。その脚だと杖握るの難しいですよね？　こういう形状なら扱いやすいみたいな希望あります？」\n\n「え。そういう希望できるの？　どうしようかな……」\n\n「基本形は普通の杖ですね。俺が腰にさしてるコレ、このヘンデンショーくんみたいな」\n\n「うーん……脚に装着できると助かるかも。あと、疑似餌に持たせる事もあるかも知れないから、人間の手で持てるようにもして欲しいかな……」",
+      "vi_text": "Tôi trải tấm bạt ra rồi ngồi bệt xuống, gọi đàn kỳ giông lửa lại để chúng chiếu sáng đôi tay. Vừa gọt giũa chỉnh hình khối cầu, tôi vừa hỏi ý kiến của Tri Chu Phù Thủy.\n\n“Về thiết kế của trượng thì... Với những cái chân đó thì cô khó cầm trượng đúng không? Cô có mong muốn kiểu hình dáng nào sẽ dễ dùng hơn không?”\n\n“Hả. Được yêu cầu kiểu đó sao? Nên thế nào nhỉ...”\n\n“Hình dạng cơ bản là cây trượng bình thường. Giống như món tôi đang giắt bên hông đây, Hendensho-kun này chẳng hạn.”\n\n“Ưm... Nếu gắn được vào chân thì có khi sẽ đỡ cho tôi hơn. Với lại, cũng có thể tôi sẽ để mồi nhử cầm, nên tôi cũng muốn tay người cầm được nữa...”"
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "「なるほど。じゃあそうですね。それなら普通の杖の形をベースにして、脚のホルダーに挿して固定できるようにしましょう。というか疑似餌ってそんな色々できるんですか？」\n\n「うん。こうやって魔力糸で操ってね……」\n\n蜘蛛の魔女が前脚を二本宙に挙げて指揮するように動かすと、薄い霧の向こうからヒヨリがやってきた。\n\nと、思ったら何とも言い難い不思議な材質の素材でできた人形だった。\n\n思わず切削の手を止めて観察してしまう。ヒヨリとは全然似ても似つかない、のっぺりとした白い鉱物でできている人型なのに、なぜヒヨリだと思ってしまうんだろう。一度騙されて、ヒヨリではないと知っているのに。そういう魔法か？",
+      "vi_text": "“Ra vậy. Vậy thì thế này nhé. Cứ lấy hình dáng trượng bình thường làm chuẩn, rồi thiết kế sao cho có thể cắm vào bao giữ ở chân để cố định. Mà mồi nhử làm được nhiều trò thế cơ à?”\n\n“Ừm. Dùng tơ ma lực điều khiển như thế này này...”\n\nTri Chu Phù Thủy giơ hai chân trước lên không trung rồi cử động như đang chỉ huy, thế là từ phía sau màn sương mỏng, Hiyori bước tới.\n\nCứ ngỡ là thế, nhưng hóa ra đó là một con búp bê làm từ chất liệu kỳ lạ khó tả.\n\nTôi bất giác dừng tay gọt giũa để quan sát. Rõ ràng là một hình nhân làm bằng khoáng vật màu trắng nhẵn thín, không hề giống với Hiyori một chút nào, vậy mà sao tôi lại nghĩ đó là Hiyori nhỉ? Dù đã bị lừa một lần và biết rõ đó không phải Hiyori. Là loại ma pháp kiểu đó sao?"
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "「これは認識をおかしくさせる魔法がかかってるんですか？」\n\n「ううん。疑似餌の性質だね。魔法はかけてない。親しい人とか、愛する人の姿に見えるみたい……かなり頑丈。あと、私が強化魔法とか仮死魔法とか、自分自身に作用する系の魔法を使うと、効果が全部疑似餌に行くの。だから疑似餌を強くして操って戦ったり、疑似餌に死んだフリさせたり、竜に変身させて空を飛ばせたりもできるよ……」\n\n「強くね？」\n\n自分は安全な場所に隠れて、疑似餌を遠隔操作して騙したり攻撃したりできるって事だろ？\n\nやれる事エグいぞ。陰険戦法やりたい放題だ。",
+      "vi_text": "“Cái này có yểm ma pháp làm rối loạn nhận thức à?”\n\n“Không đâu. Đó là đặc tính của mồi nhử. Tôi không yểm ma pháp. Trông nó sẽ giống hình dáng của người thân thiết hay người mình yêu thương... Khá là chắc chắn đấy. Với lại, nếu tôi dùng ma pháp tác dụng lên bản thân như ma pháp cường hóa hay ma pháp giả chết, toàn bộ hiệu quả sẽ truyền sang mồi nhử. Thế nên tôi có thể cường hóa mồi nhử rồi điều khiển nó chiến đấu, bắt nó giả chết, hay biến nó thành rồng bay lượn trên trời nữa...”\n\n“Mạnh thế à?”\n\nNghĩa là bản thân nấp ở nơi an toàn, rồi điều khiển mồi nhử từ xa để đánh lừa hoặc tấn công kẻ địch chứ gì?\n\nỨng dụng được nhiều trò hiểm thật đấy. Thỏa sức dùng chiến thuật hiểm độc."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "「魔力コントロールが上手い青の魔女とか目玉の魔女が使えば強いと思う。でも、私はコントロールちょっと怪しいから。距離を離して操ろうとすると精度を上げれば強度が、強度を上げれば精度が犠牲になっちゃう……」\n\n「そこで俺の杖の出番、と。任せて下さいよ、威力と反動の問題は解決できるんで。蜘蛛の魔女さんにピッタリの専用杖を作ってみせます」\n\n自信が無さそうな蜘蛛の魔女の前脚を撫でて勇気づけ、切削に戻る。\n\n蜘蛛の魔女はキィと鳴き、感情が読めない視線をじいっと俺に注いだ。\n\n集中し特急で紫魔石を二重構造に加工し磨き上げたら、核は完成だ。続いて柄の加工に入る。",
+      "vi_text": "“Tôi nghĩ nếu Lam Phù Thủy hay Mục Ngọc Phù Thủy, những người kiểm soát ma lực giỏi sử dụng thì sẽ mạnh. Nhưng khả năng kiểm soát của tôi hơi kém. Nếu đứng cách xa mà điều khiển thì tăng độ chính xác sẽ làm giảm độ bền, còn tăng độ bền thì độ chính xác lại bị giảm mất...”\n\n“Thế mới là lúc trượng của tôi phát huy tác dụng chứ. Cứ giao cho tôi, vấn đề uy lực và độ giật tôi giải quyết được. Tôi sẽ làm cho Tri Chu Phù Thủy-san một cây trượng chuyên dụng vừa khít luôn.”\n\nTôi xoa chân trước của Tri Chu Phù Thủy vốn đang có vẻ thiếu tự tin để khích lệ, rồi quay lại việc gọt giũa.\n\nTri Chu Phù Thủy kêu khẽ một tiếng, chằm chằm nhìn tôi với ánh mắt không đọc ra cảm xúc.\n\nSau khi tập trung gia công siêu tốc viên ma thạch tím thành cấu trúc hai lớp và đánh bóng xong xuôi, phần lõi đã hoàn thành. Tiếp theo, tôi chuyển sang gia công phần cán."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "駅のホームに設置されたベンチの脚が良い感じだったので、火蜥蜴部隊に焼き切ってもらい、杖の柄としてそのまま利用。\n\n数年来の相棒だったヘンデンショーくんのグレムリンを取り外し、蜘蛛の魔女にホームのタイルを削って作ってもらった鋳型に融解させて流し込み、逆流防止機構を鋳造する。冷えて固まった機構は柄に内蔵し、内部でズレないようしっかり固定する。さらばヘンデンショーくん。\n\nで、核と柄を合体させれば急造感アリアリの蜘蛛の魔女専用杖になる。\n\n杖に合わせたホルスターも工具鞄の革を切って作り、蜘蛛の魔女の足に括りつける。\n\n後は杖を引き渡すだけなのだが、女性に持たせる杖としては無骨過ぎて流石に申し訳ない。気持ち程度の装飾としてWitch of Arachneの銘と火蜥蜴ロゴをササッと浅く削って入れておいた。すみませんね、じっくり良い感じのネーミングを考える時間も無さそうなんで。",
+      "vi_text": "Chân chiếc ghế dài đặt ở sân ga trông khá ổn, nên tôi nhờ đội kỳ giông lửa nung cắt rời ra rồi dùng luôn làm cán trượng.\n\nTôi tháo Gremlin từ Hendensho-kun, người bạn đồng hành suốt mấy năm qua, rồi nung chảy và rót vào chiếc khuôn do Tri Chu Phù Thủy đục từ viên gạch lát sân ga để đúc cơ chế chống dòng chảy ngược. Bộ cơ chế sau khi nguội và đông cứng được lắp vào bên trong cán, cố định thật chặt để không bị xê dịch. Tạm biệt nhé, Hendensho-kun.\n\nRồi ghép lõi và cán lại với nhau là thành cây trượng chuyên dụng cho Tri Chu Phù Thủy toát rõ vẻ làm vội.\n\nTôi cũng cắt da từ túi đồ nghề để làm bao đựng vừa với trượng, rồi buộc vào chân của Tri Chu Phù Thủy.\n\nGiờ chỉ còn việc bàn giao trượng, nhưng trao một cây trượng thô kệch thế này cho phụ nữ thì quả thật hơi ngại. Để gọi là có chút trang trí, tôi nhanh tay khắc nông dòng chữ Witch of Arachne và biểu tượng kỳ giông lửa lên. Thông cảm nhé, có vẻ tôi không có thời gian để thong thả nghĩ ra một cái tên thật hay nữa rồi."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "「できました。どうぞ」\n\n「ありがとう……」\n\n蜘蛛の魔女専用杖Witch of Arachneを捧げ渡そうと片膝をつくと、蜘蛛の魔女も恭しく拝領する姿勢を取ったので、お互い姿勢を下げてお見合いする感じになってしまった。\n\n俺達は笑い合い、それから蜘蛛の魔女は前脚のホルスターに収めた魔石杖を軽く動かし感触を確かめた。\n\n「どうでしょう。どこか違和感などがあればすぐ直しますよ」",
+      "vi_text": "“Xong rồi đây. Xin mời.”\n\n“Cảm ơn cậu...”\n\nKhi tôi quỳ một gối để trao cây trượng chuyên dụng Witch of Arachne, Tri Chu Phù Thủy cũng cúi mình làm điệu bộ cung kính đón nhận, thành ra cả hai hạ thấp người nhìn nhau như trong buổi xem mắt.\n\nChúng tôi cùng bật cười, sau đó Tri Chu Phù Thủy khẽ cử động cây ma thạch trượng đã tra vào bao ở chân trước để cảm nhận độ vừa vặn.\n\n“Thế nào rồi? Nếu có chỗ nào cấn hay khó chịu thì tôi sửa ngay.”"
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "「大丈夫。ピッタリ。すごいね、魔石杖ってこんなに魔力の通りがいいんだ。みんな欲しがるはずだよ……うん。これならいけそう。0933の友達の大日向教授を助ければいいんだよね……？」\n\n「はい。お願いします。大丈夫ですか？」\n\n「任せて。魔法たくさん唱えるから、一応下がっててね……」\n\n蜘蛛の魔女は俺と火蜥蜴たちを後ろに下がらせ、棒立ちしている疑似餌の前に立ち、立て続けに魔法を使った。\n\n「息子のヨモホロ無事がゲジュヤ・分かるならタケタテェエ、この目をクンヌム抉ってもいい・ワーア」",
+      "vi_text": "“Không sao đâu. Vừa khít luôn. Tuyệt thật đấy, ma thạch trượng dẫn ma lực thông suốt đến mức này cơ à. Thảo nào ai cũng muốn có... Ừm. Thế này thì làm được rồi. Cứ cứu Giáo sư Ohinata, bạn của 0933 là được đúng không...?”\n\n“Vâng. Nhờ cậy cô nhé. Cô có ổn không đấy?”\n\n“Cứ giao cho tôi. Tôi sắp niệm nhiều ma pháp lắm, cậu cứ lùi lại một chút nhé...”\n\nTri Chu Phù Thủy bảo tôi và đàn kỳ giông lửa lùi về phía sau, rồi đứng trước mồi nhử đang đứng đơ ra đó, bắt đầu dùng ma pháp liên tiếp.\n\n“Chỉ cần biết con trai bình an (Yomohoro), móc mắt này ra cũng được (Gejuya Taketateee, Kunnumu Wa-a).”"
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "「両目をャヤクンヌム潰せばグーラッグ・真実が×××見えなくなるリソンヌムとでも・カカ？」\n\n「火山も×××××その星灯りにキァキヤ耐え兼ねてロヲウォリ、身を縮めエンィエンシュォアベギ大地に・チッーテ隠れたッピカ」\n\n「迷いカナン惑えジエロ、狩人×××」\n\n「沸き立て×××我が××血潮デーニッ」\n\n複眼の目玉の使い魔が出現し、疑似餌の頭部の凹みに収まる。",
+      "vi_text": "“Dù phá hủy cả hai mắt (Yayakunnumu gu-raggu), lẽ nào sự thật (×××) sẽ không nhìn thấy nữa sao (Risonnumu kaka)?”\n\n“Núi lửa cũng (×××××) không chịu nổi ánh sao đó (Kyakya rowowori), co mình (Enyenshuoabegi) trốn vào lòng đất (Chitte ppika).”\n\n“Hãy lạc lối (Kanan) hoang mang đi (Jiero), hỡi thợ săn (×××).”\n\n“Sục sôi đi (×××) dòng máu (××) của ta (Denit).”\n\nMột con mắt sử ma nhiều tròng xuất hiện, chui vào hõm trên đầu của mồi nhử."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "目玉の使い魔の目が一瞬僅かに光る。\n\n疑似餌が風船が破裂するような音とともに煙を出し、親指サイズに変身する。\n\n疑似餌が濃い迷いの霧を吹きつけられオーラのように纏い、存在感が希薄になる。\n\nそして最後に身体強化魔法がかかり、疑似餌は蜘蛛の魔女が掲げた二本の前脚の繊細な動きに合わせ、地下鉄から地上に繋がる階段へ凄いスピードで駆けていった。\n\n「疑似餌と視覚と聴覚を共有した。見つかりにくくしたし、壁を透視できるから、大日向教授は楽に探せると思う……ああ、本当にすごいね杖の力は。離れても離れてもこんなに操れる。精度に集中しても元の出力が高いから……うん。オコジョの女の子を見つけたら、疑似餌に担がせてここに運べばいいかな？」",
+      "vi_text": "Con ngươi của mắt sử ma khẽ lóe sáng trong thoáng chốc.\n\nMồi nhử phát ra tiếng động như quả bóng bay nổ tung kèm theo làn khói, rồi biến thành kích cỡ bằng ngón tay cái.\n\nMồi nhử được phun lên một màn sương mờ ảo dày đặc rồi bao bọc lấy nó như một luồng hào quang, khiến sự hiện diện của nó trở nên mờ nhạt.\n\nVà cuối cùng, ma pháp cường hóa cơ thể được kích hoạt, mồi nhử nương theo cử động tinh tế từ hai chiếc chân trước giơ lên của Tri Chu Phù Thủy, lao vút lên cầu thang nối từ ga tàu điện ngầm lên mặt đất với tốc độ cực nhanh.\n\n“Tôi đã chia sẻ thị giác và thính giác với mồi nhử rồi. Tôi đã làm cho nó khó bị phát hiện hơn, lại còn có thể nhìn xuyên tường nên chắc sẽ tìm Giáo sư Ohinata dễ dàng thôi... A, sức mạnh của cây trượng thật sự tuyệt vời quá. Dù có cách xa bao nhiêu đi nữa vẫn điều khiển được thế này. Kể cả khi tập trung vào độ chính xác thì công suất gốc vẫn rất cao... Ừm. Nếu tìm thấy cô bé chồn tuyết, cứ để mồi nhử cõng mang về đây là được đúng không?”"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "「あ～、どうだろう。状況次第？　たぶんヒヨリ、青の魔女が近くにいるはずなので、そことの兼ね合いも、みたいな」\n\n「分かった。とりあえず探して見つけるね……」\n\n「お願いします」\n\n蜘蛛の魔女と疑似餌は目玉の使い魔で繋がっている。映像は蜘蛛の魔女にしか見えないが、音は俺にも聞こえてきた。\n\n高速で走る足音、風切り音。",
+      "vi_text": "“A~, để xem thế nào đã. Tùy vào tình hình chứ? Chắc là Hiyori, tức Lam Phù Thủy đang ở gần đó, nên còn phải phối hợp với cô ấy nữa chẳng hạn.”\n\n“Tôi hiểu rồi. Trước mắt cứ tìm ra con bé đã nhé...”\n\n“Trông cậy cả vào cô.”\n\nTri Chu Phù Thủy và mồi nhử kết nối với nhau qua con mắt sử ma. Hình ảnh thì chỉ Tri Chu Phù Thủy thấy được, nhưng âm thanh thì tôi cũng nghe thấy.\n\nTiếng bước chân chạy như bay, tiếng gió rít."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "茂みをかき分けるガサゴソ音。\n\nやがて足音は金属音に代わり、人の話し声が聞こえてきた。\n\n「換気ダクトに入ったよ。南棟の端から順番に見てく」\n\n俺は両脚で魔力糸を操り疑似餌を動かしている蜘蛛の魔女の気を散らさないよう、黙って頷いた。\n\n漏れ聞こえる声、九州訛りのある会話を聞く限りだと、大学には「親分」「若頭」「舎弟頭」の三名の魔法使いに加え、文京区役所を落としてから捕虜を連行し合流した二名の「魔女衆」がいるらしい。全部で五名だ。",
+      "vi_text": "Tiếng sột soạt rẽ qua bụi rậm.\n\nMột lát sau, tiếng bước chân chuyển thành âm thanh kim loại, rồi tiếng người nói chuyện vọng lại.\n\n“Nó chui vào đường ống thông gió rồi. Tôi sẽ kiểm tra lần lượt từ đầu tòa nhà phía nam.”\n\nTôi lặng lẽ gật đầu để tránh làm Tri Chu Phù Thủy xao nhãng trong lúc cô đang dùng hai chân điều khiển tơ ma lực di chuyển mồi nhử.\n\nTheo những gì nghe lỏm được từ các cuộc trò chuyện mang ngữ điệu Kyushu, tại trường đại học có ba ma pháp sứ gồm “Thủ Lĩnh”, “Trưởng Chi” và “Đầu Đàng”, cộng thêm hai “Nữ Phù Thủy” đã áp giải tù nhân đến hội quân sau khi chiếm được tòa thị chính quận Bunkyo. Tổng cộng là năm người."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "東京各地を包囲するように侵攻している複数名の魔女については「木和田きわだの姐さん」の仕切りだと分かった。\n\n大学構内をウロついているのは普通の人間の下っ端たちで、絶叫するビーバーのような叫び声と苦悶の声、馬鹿笑いが聞こえたので、射撃魔法基幹呪文「撃てア゛ー」が使える奴が混ざっていると思われる。\n\n荒瀧組の支配領域である九州にも、かつて魔法大学から人員が派遣され、豊穣魔法を伝えている。「撃てア゛ー」もその時に伝わってしまったのだろう。\n\n社会のゴミどもが、恩をアダで返しやがって……！\n\n「南棟にはいなかった。あと中庭で要人を並べてやってた契約魔法、やめてるね。中庭には誰もいない。そろそろ夜だし、屋内に入ったのかな……？」",
+      "vi_text": "Tôi cũng biết được rằng các phù thủy đang tiến công bao vây khắp các nơi ở Tokyo là do “chị Kiwada” chỉ huy.\n\nNhững kẻ lảng vảng trong khuôn viên trường đại học là đám tay sai người thường. Vì nghe thấy những tiếng la hét như hải ly gào thét xen lẫn tiếng rên rỉ đau đớn cùng tiếng cười khả ố, nên tôi đoán trong số đó có cả những kẻ dùng được thần chú then chốt của ma pháp xạ kích “Bắn đi (A-a-a)”.\n\nKyushu, địa bàn thống trị của Băng Arataki, trước đây từng được Đại Học Ma Pháp cử người tới truyền dạy ma pháp phì nhiêu. Chắc hẳn câu chú “Bắn đi (A-a-a)” cũng bị truyền ra ngoài vào thời điểm đó.\n\nĐúng là đám rác rưởi của xã hội, dám lấy oán báo ơn...!\n\n“Không có ở tòa nhà phía nam. Với lại họ cũng dừng trò bắt các nhân vật quan trọng xếp hàng ở sân giữa để niệm khế ước ma pháp rồi. Sân giữa không có ai cả. Trời sắp tối rồi, chắc chuyển vào trong nhà chăng...?”"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "ぶつぶつ言いながら疑似餌を動かしていた蜘蛛の魔女だが、突然ビクリとして、動かなくなった。俺も息を止めて気配を殺す。\n\n数十秒動かなくなっていた蜘蛛の魔女は、やがてゆるゆると息を吐いて両脚を細かく動かした。\n\n「0933、たぶん大日向教授を見つけたと思う。でもすごく勘の鋭い、気を張り詰めた魔法使いにバレそうになった。悪魔っぽい……いや、コウモリかな。コウモリ顔の奴」\n\n「若頭ですかね？　舎弟頭？　親分は見た目人間なんですよね？」\n\n「待ってね。少し黙る。集中させて……」",
+      "vi_text": "Tri Chu Phù Thủy vừa lẩm bẩm vừa điều khiển mồi nhử, bỗng giật nảy mình rồi bất động. Tôi cũng nín thở che giấu tung tích.\n\nSau mấy chục giây bất động, cuối cùng Tri Chu Phù Thủy cũng từ từ thở ra rồi khẽ cử động hai chân.\n\n“0933, hình như tôi tìm thấy Giáo sư Ohinata rồi. Nhưng suýt nữa thì bị một tên ma pháp sứ cực kỳ nhạy bén, cảnh giác cao độ phát hiện ra. Trông như ác quỷ... Không, là dơi thì phải. Tên có khuôn mặt dơi.”\n\n“Là Trưởng Chi chăng? Hay Đầu Đàng? Tên Thủ Lĩnh trông giống người thường đúng không?”\n\n“Chờ một chút. Im lặng nào. Để tôi tập trung...”"
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "それから蜘蛛の魔女はしばらく慎重に両前脚を動かした。俺には視えないが、足先から繋がった魔力糸で繊細に疑似餌を操り、敵の警戒網を掻い潜ろうとしてくれている。俺は邪魔をしないように心の中で応援した。\n\n頑張れ～、事態は魔女様にかかってるんですよ。鉄火場嫌いみたいで本当に申し訳ないけど、あなただけが頼りなんです。なんとか、なんとかお願いします。\n\n息の詰まるような時間の後、蜘蛛の魔女は少し力を抜き、複眼を俺に向けて状況を教えてくれた。\n\n「大日向教授は埃をかぶった機械がいっぱい入ってる倉庫みたいな部屋に閉じ込められてる。顔色は悪いし意識無さそうだけど、息はしてる。その横に舎弟頭のコウモリ顔魔法使いが立ってて、神経尖らせてる。青の魔女が取り返しにくるのを警戒してるみたい……」\n\n「青の魔女はどこに？」",
+      "vi_text": "Sau đó, Tri Chu Phù Thủy cẩn trọng cử động hai chân trước thêm một lúc. Dù tôi không nhìn thấy, nhưng cô ấy đang dùng sợi tơ ma lực nối từ đầu chân để điều khiển mồi nhử một cách tinh vi, cố gắng luồn lách qua mạng lưới cảnh giới của kẻ địch. Tôi chỉ biết thầm cổ vũ trong lòng để không làm phiền cô ấy.\n\nCố lên nào, tình hình đều trông cậy vào Phù Thủy-sama cả đấy. Dù biết cô ghét chốn đao kiếm đầu rơi máu chảy thế này và tôi thật sự rất áy náy, nhưng chỉ có thể trông cậy vào cô thôi. Xin hãy làm được, xin cô đấy.\n\nSau khoảng thời gian nghẹt thở, Tri Chu Phù Thủy hơi thả lỏng rồi hướng những con mắt kép về phía tôi để thông báo tình hình.\n\n“Giáo sư Ohinata đang bị nhốt trong một căn phòng như nhà kho chứa đầy máy móc phủ bụi. Sắc mặt ông ấy rất tệ và dường như đã mất ý thức, nhưng vẫn còn thở. Đứng cạnh ông ấy là tên ma pháp sứ mặt dơi giữ chức Đầu Đàng, hắn đang căng như dây đàn. Có vẻ hắn đang đề phòng Lam Phù Thủy tới cướp người...”\n\n“Lam Phù Thủy đang ở đâu?”"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "「分からない。構内の男子トイレの鍵がかかった個室に、爪を剥がされて首を折られた下っ端の死体があった。死体に霜が降りてたから、青の魔女の仕業だと思う。構内にはいるみたい。でも上手く隠れてるね……」\n\n俺は頷いた。やはりヒヨリも大学に来ている。朗報だ。\n\nまだ大学の敵の魔女・魔法使いが生きているという事は、ヒヨリは大日向教授の場所が分かっていないか、分かっているが警戒が厳しく手を出しあぐねているのだろう。尋問はしたみたいだから、場所は分かっているのかも。\n\n「大日向教授を助けて青の魔女に知らせれば、後は全部片づけてくれます。いけそうですか？」\n\n「ごめん。ちょっと難しい。今、教授が閉じ込められてる部屋の隣の部屋の隅に疑似餌を置いてるんだけど、これ以上近づくと気付かれる。今いる部屋は……尋問部屋かな？　床に血の跡がある……」",
+      "vi_text": "“Tôi không biết. Trong buồng vệ sinh nam có khóa cửa ở khuôn viên trường có xác một tên tay sai bị lột móng và bẻ gãy cổ. Trên thi thể có phủ một lớp sương giá, tôi nghĩ là do Lam Phù Thủy làm. Cô ấy chắc chắn đang ở trong khuôn viên trường. Nhưng đang ẩn nấp rất khéo...”\n\nTôi gật đầu. Quả nhiên Hiyori cũng đã tới trường đại học. Đúng là tin mừng.\n\nViệc đám phù thủy và ma pháp sứ của kẻ địch ở trường đại học vẫn còn sống đồng nghĩa với việc Hiyori chưa biết vị trí của Giáo sư Ohinata, hoặc đã biết nhưng sự phòng bị quá nghiêm ngặt nên chưa thể ra tay. Nhìn cách cô ấy tra khảo thì có lẽ đã nắm được vị trí rồi cũng nên.\n\n“Chỉ cần cứu được Giáo sư Ohinata rồi báo cho Lam Phù Thủy biết, phần còn lại cô ấy sẽ dọn dẹp sạch sẽ. Liệu có làm được không cô?”\n\n“Xin lỗi nhé. Hơi khó đấy. Hiện giờ tôi đang để mồi nhử ở góc căn phòng cạnh phòng giam giáo sư, nhưng nếu đến gần hơn nữa sẽ bị phát hiện. Căn phòng hiện tại là... phòng tra tấn chăng? Trên sàn có vết máu...”"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "「うーん……なんとか大日向教授とその見張りを引き離せれば。俺が行って陽動かけてきましょうか？」\n\n「　絶　対　ダ　メ　！　最悪、人質が二人に増えちゃう。お願いだから危ないところに行かないで……」\n\n「す、すみません」\n\n凄い剣幕で言われて怯む。\n\n言ってみただけじゃん。いや俺もワンチャンあるかなと思っただけですよ。ワンチャンも無いかぁ。",
+      "vi_text": "“Ưm... Giá mà tách được Giáo sư Ohinata và tên canh gác ra. Hay là tôi ra làm mồi nhử nghi binh nhé?”\n\n“TUYỆT ĐỐI KHÔNG ĐƯỢC! Tệ nhất là con số con tin lại tăng lên hai người đấy. Xin cậu đấy, đừng có lao vào nơi nguy hiểm...”\n\n“X-xin lỗi cô.”\n\nBị quát bằng thái độ dữ dội khiến tôi chùn bước.\n\nTôi chỉ buột miệng nói thế thôi mà. Không, tôi cũng chỉ nghĩ xem liệu có cơ may nào không thôi. Đúng là không có lấy một cơ may nào rồi."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "青の魔女も蜘蛛の魔女も花の魔女の子も、実力者たちはみんな口を揃えてお前は大人しくしてろって言うんだよな。\n\nヘンデンショーで武装して、護衛連れて、工具鞄背負って地下道でスニーキングして。俺なりに警戒しつつこの危険地帯に来たつもりだけど、危険の見積もりが甘かったかも知れない。\n\n「うーん、うーん……でも、陽動は良い案かも。舎弟頭は警戒してるけど、びくびくもしてる。何かで驚かせれば、その隙に大日向教授を助けられそう……」\n\n「陽動。驚かせる。いやどうしよう？　俺は行ったらまずい。火蜥蜴行かせてもなあ。ツバキ、お前行けたりする？」\n\n「ミミミ？　ミーッ」",
+      "vi_text": "Lam Phù Thủy, Tri Chu Phù Thủy lẫn cô bé mầm non của Hoa Phù Thủy, mấy kẻ có thực lực ai nấy đều đồng thanh bảo tôi hãy ngồi yên một chỗ.\n\nVũ trang bằng Hendensho, dắt theo hộ vệ, vác túi đồ nghề len lỏi lén lút qua đường hầm dưới lòng đất. Tôi cứ ngỡ bản thân đã vừa cảnh giác vừa bước vào vùng nguy hiểm này theo cách của mình, nhưng có lẽ tôi đã đánh giá quá thấp mức độ nguy hiểm rồi.\n\n“Ưm, ừm... Nhưng mà nghi binh có khi lại là ý hay đấy. Tên Đầu Đàng cảnh giác cao nhưng cũng đang nơm nớp lo sợ. Nếu làm hắn giật mình bằng thứ gì đó, nhân cơ hội ấy chắc sẽ cứu được Giáo sư Ohinata...”\n\n“Nghi binh. Làm hắn giật mình. Giờ tính sao đây? Tôi mà đi thì hỏng việc. Cho kỳ giông lửa đi cũng không ổn. Tsubaki, mày đi được không?”\n\n“Mimi mi? Mii-!”"
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "「そうだよな～、お腹減ったよな」\n\n「杖で増幅してるけど、私の魔力はあんまり多くない。いつまでも魔法は続かない。できれば早めに決着つけたいな……コウモリっぽいやつ、見た目的に夜になったら活動的になりそうだし……」\n\n「先に青の魔女を探すのは？」\n\n「アリ。でも、このまま隣の部屋で待機して、隙ができるのを待つのもアリ……」\n\n俺達はあーでもない、こーでもないとしばらく作戦会議をしていたが、蜘蛛の魔女が突然黙り込み、静かにするようジェスチャーしてきた。",
+      "vi_text": "“Biết ngay mà~, mày đói bụng rồi đúng không.”\n\n“Tuy có trượng khuếch đại nhưng lượng ma lực của tôi không nhiều lắm. Ma pháp không thể duy trì mãi được. Nếu được thì tôi muốn giải quyết dứt điểm sớm... Tên trông giống dơi đó, nhìn tướng mạo có vẻ đêm xuống sẽ càng hoạt động mạnh hơn...”\n\n“Tìm Lam Phù Thủy trước thì sao?”\n\n“Cũng được. Nhưng cứ mai phục ở phòng bên cạnh để chờ sơ hở thì cũng là một cách...”\n\nChúng tôi bàn tính hết cách này đến cách khác một hồi, thì Tri Chu Phù Thủy bỗng im bặt rồi ra hiệu bảo tôi giữ im lặng."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "使い魔越しに足音が聞こえ、部屋のドアが開く音がする。\n\n誰か疑似餌が潜伏している部屋に入って来た。\n\nしばらくガサゴソ動く音がして、小さなうめき声がした後、そこそこ歳のいったシブい男の声がした。\n\n『てめぇなあ。素直に降伏すれば契約魔法は勘弁したるとは言ったが、降伏してから反抗したらソイツは裏切りだ。処罰せん事には示しがつかん。\n\nだが俺はお前さんを高く買ってる。実績もそうだが、他の連中とは目が違う。足の指を二、三本詰めて、契約魔法かけるだけで済ませたるわ』",
+      "vi_text": "Qua mắt sử ma, tôi nghe thấy tiếng bước chân, rồi đến tiếng mở cửa phòng.\n\nCó ai đó đã bước vào căn phòng mà mồi nhử đang ẩn nấp.\n\nSau một hồi phát ra tiếng động sột soạt cùng tiếng rên rỉ khe khẽ, một giọng đàn ông trầm khàn khá lớn tuổi vang lên.\n\n“Mày đấy nhé. Tao đã bảo nếu ngoan ngoãn đầu hàng thì tao tha không niệm khế ước ma pháp, nhưng đầu hàng rồi lại còn phản kháng thì đó là tội phản bội. Không trừng phạt thì lấy gì làm gương cho kẻ khác.\n\nĐương nhiên tao đánh giá mày rất cao. Không chỉ thành tích, mà ánh mắt mày cũng khác hẳn những đứa khác. Chặt hai, ba ngón chân của mày rồi niệm khế ước ma pháp là xong.”"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "床を強く踏みつける音がして、蜘蛛の魔女がビクッと震える。\n\nしかし、悲鳴は一切聞こえ無かった。\n\n『ほぉ……声一つ上げんとは、やはり大したタマだ。魔法で無理やり従わせるのが惜しい男だ。が、裏切りのケジメはつけてもらうぞ。汝をシスゥ我が××騎士にトオィンク任ずるサァオ。二心××あればオーオ魔力で××××応えよデェナェイ』\n\n少しの静けさの後、シブい男の声が重々しく言う。\n\n『お前が自由に喋れるのはあと３０秒だ。言い残す事はあるか？』",
+      "vi_text": "Tiếng nện chân thật mạnh xuống sàn vang lên khiến Tri Chu Phù Thủy giật mình run rẩy.\n\nThế nhưng, tuyệt nhiên không nghe thấy bất kỳ tiếng thét nào.\n\n“Hồ... Không thốt ra lấy một tiếng, đúng là gan lì thật. Bắt một kẻ như mày phải phục tùng bằng ma pháp thì quả là phí hoài. Nhưng tội phản bội thì vẫn phải trả giá. Bổ nhiệm ngươi (Sisuu) làm kỵ sĩ của ta (Toonku saao). Nếu có hai lòng (××), hãy lấy ma lực (Oo) mà đáp lại (×××× denaee).”\n\nSau một thoáng tĩnh lặng, giọng người đàn ông trầm khàn cất lên đầy nặng nề.\n\n“Mày chỉ còn ba mươi giây để nói chuyện tự do thôi. Có lời trăn trối nào không?”"
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "その言葉に、沈黙していた男の声が答えた。\n\n『……私はさいたま市出身でね。超越者たちに護られ平和慣れした都民とは違う。子供や老人、怪我をして助けを求める女性から物資を奪い、魔物への囮にして生き延びてきた。この手はとっくに血に汚れている。\n\n悪いがアンタに従う高潔な騎士にはなれん。もう一度悪虐に身を染めるのも御免被る』\n\n『なんだ、自殺するつもりか？　お前に人質の価値は無い。漢として死を選ぶっちゅうんなら止めんぞ』\n\n理解を示している風のシブい声に、もう一人の男は朗らかに軽く笑って言った。",
+      "vi_text": "Đáp lại lời đó, giọng người đàn ông đang im lặng cất lên.\n\n“...Tôi xuất thân từ thành phố Saitama. Không giống như đám cư dân Tokyo quen sống trong cảnh thái bình dưới sự bảo bọc của những kẻ siêu việt. Tôi từng cướp bóc nhu yếu phẩm của trẻ em, người già, những phụ nữ bị thương đang cầu cứu, rồi biến họ thành mồi nhử cho ma vật để sống sót. Đôi bàn tay này từ lâu đã nhuốm máu rồi.\n\nRất tiếc nhưng tôi không thể trở thành kỵ sĩ cao khiết phục tùng ông được. Nhuộm tay vào điều ác độc một lần nữa thì tôi cũng xin kiếu.”\n\n“Gì đây, tính tự sát à? Mày không có chút giá trị làm con tin nào cả. Đã chọn cái chết như một đấng nam nhi thì tao cũng không cản.”\n\nTrước giọng nói trầm khàn ra vẻ thấu hiểu ấy, người đàn ông kia khẽ cười sảng khoái rồi nói."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "jp_text": "『いいや、違う。\n\n半田作之助、人生最後の実験だ。題して\n\n“ダイナマイトで魔法使いは殺せるか？”』\n\n『……！？　お前ッ、』\n\n使い魔越しに会話を聞いていた俺の脳に言葉が染み込む前に、凄まじい爆発音が聞こえた。",
+      "vi_text": "“Không, ông nhầm rồi.\n\nHanda Sakunosuke, thí nghiệm cuối cùng của cuộc đời. Mang tên:\n\n‘Liệu dynamite có giết được ma pháp sứ không?’”\n\n“...!? Thằng ranh mày-”\n\nTrước khi những lời đó kịp ngấm vào não tôi qua con mắt sử ma, một tiếng nổ kinh hoàng đã vang lên."
+    }
+  ]
+}

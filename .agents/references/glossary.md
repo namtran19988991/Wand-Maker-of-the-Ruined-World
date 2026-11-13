@@ -99,6 +99,8 @@
 | 虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ | **Cách chạy (Utashi'a) của cầu vồng (Gyodo) đã học (Jeju) từ gió (Ketenere)** | Không hành ma pháp | Ma pháp không bộ (bước đi trên không) của Kiwada, giúp đạp không khí phi vút lên trời. |
 | 鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ | **Cách hạ (Ukoiro) loài chim (Nyankya) đã học (Jeju) từ cầu vồng (Gyodo)** | Ma pháp xung kích rơi rụng | Ma pháp tầm xa của Kiwada, phóng ra sóng xung kích vô hình đè nặng ép mục tiêu trên không rơi xuống. |
 | 大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ | **Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) hình như là (Naashinka) đang cháy (Tsushinga) đó!** | Hỏa ma pháp cường hóa | Câu chú hỏa diễm của Long Phù Thủy bọc thêm vào hơi thở Breath của rồng sau khi nuốt Gremlin. |
+| 火山も×××××その星灯りにキァキヤ耐え兼ねてロヲウォリ、身を縮めエンィエンシュォアベギ大地に・チッーテ隠れたッピカ | **Núi lửa cũng (×××××) không chịu nổi ánh sao đó (Kyakya rowowori), co mình (Enyenshuoabegi) trốn vào lòng đất (Chitte ppika)** | Câu Thần Chú | Thần chú thu nhỏ kích thước của Tri Chu Phù Thủy tác dụng lên mồi nhử |
+| 汝をシスゥ我が××騎士にトオィンク任ずるサァオ。二心××あればオーオ魔力で××××応えよデェナェイ | **Bổ nhiệm ngươi (Sisuu) làm kỵ sĩ của ta (Toonku saao). Nếu có hai lòng (××), hãy lấy ma lực (Oo) mà đáp lại (×××× denaee)** | Câu Thần Chú | Thần chú khế ước cưỡng chế phục tùng của Băng Arataki |
 
 ---
 
@@ -125,6 +127,8 @@
 | 管楽儀式魔法七祭具 / 管楽儀式魔法祭具 | Bảy tế cụ nghi thức ma pháp nhạc khí / Tế cụ nghi thức ma pháp nhạc khí | Bộ khí cụ ma pháp | Bộ khí cụ gồm 6 phôi kèn harmonica bằng Gremlin cực mỏng bọc vỏ kim loại và gỗ, cùng 1 phôi lớn làm tiêu điểm nghi thức, chế tác từ Gremlin 90mm của Daidarabotchi để con người phát âm không thể phát âm. |
 | 構造色グレムリン棒 / 構造色グレムリン | Thanh Gremlin màu cấu trúc / Gremlin màu cấu trúc | Khí cụ đo lường ma pháp | Thanh Gremlin khắc các rãnh nano (200-500nm) đóng vai trò thước đo định lượng và thanh hiển thị lượng ma lực còn lại của người và ma vật; vật mẫu chuẩn gửi tới Đại Học Ma Pháp Tokyo. |
 | グレムリン榴弾 | Lựu đạn Gremlin | Vũ khí / Đạn dược | Loại lựu đạn chuyên dụng diệt ma vật hạng Giáp bằng cách tận dụng những mảnh Gremlin sắc nhọn do Khoa Gremlin Đại Học Ma Pháp Tokyo nghiên cứu. |
+| Witch of Arachne | **Witch of Arachne** | Trượng Phép | Trượng chuyên dụng hai lớp của Tri Chu Phù Thủy chế từ chân ghế sân ga, van chống dòng chảy ngược đúc từ Gremlin của Hendensho |
+| 逆流防止機構 | **Cơ chế chống ma lực chảy ngược** | Cơ Chế / Khí Cụ | Bộ phận cơ chế tích hợp trong trượng phép giúp ngăn dòng ma lực chảy ngược gây sát thương cho người dùng |
 
 ---
 

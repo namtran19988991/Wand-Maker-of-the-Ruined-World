@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 51,
+  "summary": "Bản dịch chương 51 cơ bản bám sát diễn biến và chuẩn hóa tốt các câu thần chú ma pháp. Tuy nhiên vẫn tồn tại một số lỗi cơ học như bôi vẽ cụm từ sáo rỗng kiếm hiệp ('chốn đao kiếm đầu rơi máu chảy'), tự ý nâng cấp từ vựng ('tiếng cười khả ố', 'nhìn tướng mạo'), lạm dụng từ láy kép ('len lỏi lén lút') và dịch sai lệch liên từ nghịch nghĩa ('だが' thành 'Đương nhiên').",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 125,
+      "current_text": "Những kẻ lảng vảng trong khuôn viên trường đại học là đám tay sai người thường. Vì nghe thấy những tiếng la hét như hải ly gào thét xen lẫn tiếng rên rỉ đau đớn cùng tiếng cười khả ố, nên tôi đoán trong số đó có cả những kẻ dùng được thần chú then chốt của ma pháp xạ kích “Bắn đi (A-a-a)”.",
+      "proposed_text": "Những kẻ lảng vảng trong khuôn viên trường đại học là đám tay sai người thường. Vì nghe thấy tiếng thét như hải ly gào lên xen lẫn tiếng rên rỉ đau đớn cùng tiếng cười hô hố, nên tôi đoán trong số đó có kẻ dùng được câu chú then chốt của ma pháp xạ kích “Bắn đi (A-a-a)”.",
+      "reason": "Bản dịch bị bôi vẽ lặp từ ('những tiếng la hét như hải ly gào thét'), tự ý nâng cấp từ vựng Hán-Việt bóng bẩy mang sắc thái phán xét ('tiếng cười khả ố' thay vì cười hô hố/sằng sặc cho '馬鹿笑い'). Đề xuất gọt sạch từ lặp và trả lại từ ngữ đời thường trực diện.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 2,
+      "line_approx": 133,
+      "current_text": "Tri Chu Phù Thủy vừa lẩm bẩm vừa điều khiển mồi nhử, bỗng giật nảy mình rồi bất động. Tôi cũng nín thở che giấu tung tích.",
+      "proposed_text": "Tri Chu Phù Thủy vừa lẩm bẩm vừa điều khiển mồi nhử, bỗng giật nảy mình rồi bất động. Tôi cũng nín thở thu giấu khí tức.",
+      "reason": "Cụm từ '気配を殺す' nghĩa là ẩn giấu khí tức/dấu hiệu hiện diện, bản dịch dùng từ 'che giấu tung tích' mang phong vị truyện trinh thám/kiếm hiệp sáo rỗng và sai lệch ý nghĩa thực tế khi nhân vật đang ngồi im trong ga ngầm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 141,
+      "current_text": "“Chờ một chút. Im lặng nào. Để tôi tập trung...”",
+      "proposed_text": "“Chờ một chút. Tôi im lặng một lát đây. Để tôi tập trung...”",
+      "reason": "Bản gốc '少し黙る' là chủ ngữ người nói tự nói về mình (im lặng để tập trung điều khiển vì trước đó đang lẩm bẩm). Dịch thành 'Im lặng nào' biến thành câu mệnh lệnh nhắc người khác, làm sai lệch ngữ khí và tính cách nhút nhát của nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 4,
+      "line_approx": 145,
+      "current_text": "Cố lên nào, tình hình đều trông cậy vào Phù Thủy-sama cả đấy. Dù biết cô ghét chốn đao kiếm đầu rơi máu chảy thế này và tôi thật sự rất áy náy, nhưng chỉ có thể trông cậy vào cô thôi. Xin hãy làm được, xin cô đấy.",
+      "proposed_text": "Cố lên nào, tình hình trông cậy cả vào Phù Thủy-sama đấy. Dù biết cô ghét nơi chém giết nguy hiểm thế này và tôi thật sự rất áy náy, nhưng chỉ có thể trông cậy vào cô thôi. Xin hãy làm được, xin cô đấy.",
+      "reason": "Từ '鉄火場' (nơi bom đạn / nơi chém giết nguy hiểm) bị dịch bôi vẽ thành chuỗi từ kiếm hiệp cổ trang sến súa 'chốn đao kiếm đầu rơi máu chảy thế này'. Cần áp dụng Phép Trừ hạ cấp về từ ngữ đời thường, gãy gọn.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 5,
+      "line_approx": 153,
+      "current_text": "“Tôi không biết. Trong buồng vệ sinh nam có khóa cửa ở khuôn viên trường có xác một tên tay sai bị lột móng và bẻ gãy cổ. Trên thi thể có phủ một lớp sương giá, tôi nghĩ là do Lam Phù Thủy làm. Cô ấy chắc chắn đang ở trong khuôn viên trường. Nhưng đang ẩn nấp rất khéo...”",
+      "proposed_text": "“Tôi không biết. Trong buồng vệ sinh nam có khóa cửa ở khuôn viên trường có xác một tên tay sai bị lột móng và bẻ gãy cổ. Trên thi thể có phủ một lớp sương giá, tôi nghĩ là do Lam Phù Thủy làm. Có vẻ cô ấy đang ở trong khuôn viên trường. Nhưng đang ẩn nấp rất khéo...”",
+      "reason": "Nguyên tác '構内にはいるみたい' chỉ mang tính phỏng đoán (có vẻ/hình như), bản dịch tự bồi phó từ khẳng định tuyệt đối 'chắc chắn đang ở', vi phạm nguyên tắc Tương đương thành phần ngữ pháp và làm tăng dung lượng không cần thiết.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 163,
+      "current_text": "“Ưm... Giá mà tách được Giáo sư Ohinata và tên canh gác ra. Hay là tôi ra làm mồi nhử nghi binh nhé?”",
+      "proposed_text": "“Ưm... Giá mà tách được Giáo sư Ohinata và tên canh gác ra. Hay là tôi ra đánh lạc hướng nhé?”",
+      "reason": "Cụm từ 'làm mồi nhử nghi binh' bị thừa từ bồi và gây trùng lặp, nhầm lẫn với thuật ngữ 'mồi nhử' (疑似餌) của Tri Chu Phù Thủy xuyên suốt chương. Bản gốc '陽動かけてきましょうか' chỉ đơn thuần là đi đánh lạc hướng/nghi binh.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 173,
+      "current_text": "Lam Phù Thủy, Tri Chu Phù Thủy lẫn cô bé mầm non của Hoa Phù Thủy, mấy kẻ có thực lực ai nấy đều đồng thanh bảo tôi hãy ngồi yên một chỗ.",
+      "proposed_text": "Lam Phù Thủy, Tri Chu Phù Thủy lẫn cô bé của Hoa Phù Thủy, mấy kẻ có thực lực ai nấy đều đồng thanh bảo tôi hãy ngồi yên một chỗ.",
+      "reason": "Bản gốc chỉ là '花の魔女の子' (đứa bé/cô bé của Hoa Phù Thủy). Bản dịch tự chèn thêm chữ 'mầm non' không có trong nguyên tác, gây khiên cưỡng và thừa từ.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 175,
+      "current_text": "Vũ trang bằng Hendensho, dắt theo hộ vệ, vác túi đồ nghề len lỏi lén lút qua đường hầm dưới lòng đất. Tôi cứ ngỡ bản thân đã vừa cảnh giác vừa bước vào vùng nguy hiểm này theo cách của mình, nhưng có lẽ tôi đã đánh giá quá thấp mức độ nguy hiểm rồi.",
+      "proposed_text": "Vũ trang bằng Hendensho, dắt theo hộ vệ, vác túi đồ nghề lẻn qua đường hầm dưới lòng đất. Tôi cứ ngỡ bản thân đã vừa cảnh giác vừa bước vào vùng nguy hiểm này theo cách của mình, nhưng có lẽ tôi đã đánh giá quá thấp mức độ nguy hiểm rồi.",
+      "reason": "Từ 'スニーキングして' (sneaking) bị dịch thành cặp từ láy đôi thừa thãi 'len lỏi lén lút'. Áp dụng Phép Trừ tinh gọn thành 'lẻn qua' vừa gãy gọn vừa sát nghĩa gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 9,
+      "line_approx": 185,
+      "current_text": "“Tuy có trượng khuếch đại nhưng lượng ma lực của tôi không nhiều lắm. Ma pháp không thể duy trì mãi được. Nếu được thì tôi muốn giải quyết dứt điểm sớm... Tên trông giống dơi đó, nhìn tướng mạo có vẻ đêm xuống sẽ càng hoạt động mạnh hơn...”",
+      "proposed_text": "“Tuy có trượng khuếch đại nhưng lượng ma lực của tôi không nhiều lắm. Ma pháp không thể duy trì mãi được. Nếu được thì tôi muốn giải quyết dứt điểm sớm... Tên trông giống dơi đó, nhìn vẻ ngoài có vẻ đêm xuống sẽ càng hoạt động mạnh hơn...”",
+      "reason": "Từ '見た目的に' (xét theo bề ngoài / nhìn vẻ ngoài) bị tự ý nâng cấp thành từ Hán-Việt kiếm hiệp/nhân tướng học 'nhìn tướng mạo', vi phạm nguyên tắc dùng từ đời thường trực diện.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 10,
+      "line_approx": 201,
+      "current_text": "Đương nhiên tao đánh giá mày rất cao. Không chỉ thành tích, mà ánh mắt mày cũng khác hẳn những đứa khác. Chặt hai, ba ngón chân của mày rồi niệm khế ước ma pháp là xong.”",
+      "proposed_text": "Nhưng tao đánh giá mày rất cao. Không chỉ thành tích, mà ánh mắt mày cũng khác hẳn những đứa khác. Chặt hai, ba ngón chân của mày rồi niệm khế ước ma pháp là xong.”",
+      "reason": "Bản gốc dùng liên từ chuyển tiếp nghịch nghĩa 'だが' (nhưng) để đối lập sự trừng phạt với việc nương tay. Bản dịch dịch thành 'Đương nhiên' làm sai lệch hoàn toàn logic ngữ nghĩa của câu nói.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "chapter": 51,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn, chẳng đáng, chẳng ai",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không còn, không đáng, không ai",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "なぜ",
+      "ai_risk_escalation": "cớ sao, quá đỗi, mảy may (lối hành văn sáo rỗng làm điệu)",
+      "mandatory_plain_vietnamese": "tại sao, sao lại",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ (mang giọng văn kiếm hiệp / văn học cũ)",
+      "mandatory_plain_vietnamese": "cứ / khi / nếu",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người đó, lũ trẻ, lũ ma vật (sắc thái hằn học dịch máy)",
+      "mandatory_plain_vietnamese": "đám người đó, bọn trẻ, đám ma vật",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn (sáo ngữ máy móc, đơ cứng như tiêu chuẩn kỹ thuật)",
+      "mandatory_plain_vietnamese": "đậm nét, toát lên vẻ, hơi hướng",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "すごい",
+      "ai_risk_escalation": "dã man, ghê gớm, khỏe dã man (tự bồi phó từ phóng đại)",
+      "mandatory_plain_vietnamese": "rất, vô cùng, quá",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân (kiếm hiệp / cổ trang Trung Quốc)",
+      "mandatory_plain_vietnamese": "-sama, Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "悠長に凝ったデザインの杖にしてみたり、新機軸を打ち出してみたりといった事をする余裕はない。残念ながら。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật thực tế của Kenshi. Giữ nguyên 2 vế ngắn gọn mộc mạc, cấm tự ý chèn cặp liên từ phân tích.",
+      "locked_vietnamese": "Tôi không có thời gian rảnh rỗi để làm ra một cây trượng thiết kế cầu kỳ, hay thử nghiệm những ý tưởng mới mang tính đột phá. Thật đáng tiếc."
+    },
+    {
+      "jp_sentence": "自分は安全な場所に隠れて、疑似餌を遠隔操作して騙したり攻撃したりできるって事だろ？",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu độc thoại logic của nhân vật chính, giữ nguyên cấu trúc điều kiện - kết quả đời thường.",
+      "locked_vietnamese": "Nghĩa là bản thân nấp ở nơi an toàn, rồi điều khiển mồi nhử từ xa để đánh lừa hoặc tấn công kẻ địch chứ gì?"
+    },
+    {
+      "jp_sentence": "死体に霜が降りてたから、青の魔女の仕業だと思う。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn gọn, mộc mạc, giữ nguyên số mệnh đề 1:1.",
+      "locked_vietnamese": "Trên thi thể có phủ một lớp sương giá, tôi nghĩ là do Lam Phù Thủy làm."
+    },
+    {
+      "jp_sentence": "青の魔女も蜘蛛の魔女も花の魔女の子も、実力者たちはみんな口を揃えてお前は大人しくしてろって言うんだよな。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Độc thoại nội tâm hóm hỉnh, liệt kê ba nhân vật và cảm nghĩ đời thường của Kenshi.",
+      "locked_vietnamese": "Lam Phù Thủy, Tri Chu Phù Thủy lẫn cô bé mầm non của Hoa Phù Thủy, mấy kẻ có thực lực ai nấy đều đồng thanh bảo tôi hãy ngồi yên một chỗ."
+    },
+    {
+      "jp_sentence": "足の指を二、三本詰めて、契約魔法かけるだけで済ませたるわ",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Lời đe dọa của tên mafia sừng sỏ, giữ nhịp ngắn dứt khoát không hoa mỹ.",
+      "locked_vietnamese": "Chặt hai, ba ngón chân của mày rồi niệm khế ước ma pháp là xong."
+    },
+    {
+      "jp_sentence": "半田作之助、人生最後の実験だ。題して“ダイナマイトで魔法使いは殺せるか？”",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Tuyên bố đanh thép và châm biếm của Handa trước lúc nổ tung, giữ nguyên nhịp kịch tính ngắn gọn.",
+      "locked_vietnamese": "Handa Sakunosuke, thí nghiệm cuối cùng của cuộc đời. Mang tên: “Liệu dynamite có giết được ma pháp sứ không?”"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "蜘蛛の魔女が敵から奪取していた魔石は子供の握りこぶしサイズで、上品な桔梗色をしていた。",
+      "zero_padding_check": "Không thêm trạng từ mức độ 'thực sự', 'vô cùng', không bôi chữ giải nghĩa.",
+      "plain_verb_check": "Dùng từ mộc mạc 'cướp được', 'kích cỡ bằng nắm tay trẻ con', 'màu hoa cát cánh thanh nhã', không dùng từ Hán-Việt hoa mỹ như 'diễm lệ', 'tao nhã phi phàm'.",
+      "length_ceiling_target": "JP 42 ký tự -> VI 20 từ, bảo đảm tỷ lệ cân xứng.",
+      "locked_vietnamese": "Viên ma thạch mà Tri Chu Phù Thủy cướp được từ kẻ địch có kích cỡ bằng nắm tay trẻ con, mang màu hoa cát cánh thanh nhã."
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "今回は大日向教授の救出が目的だ。服毒自殺未遂をしたという大日向教授は、できるだけ早く助けて医者に診せてやりたい。",
+      "zero_padding_check": "Cắt bỏ các từ nối 'do đó', 'chính vì thế', giữ trần thuật thẳng thắn 1:1.",
+      "plain_verb_check": "Dùng 'giải cứu Giáo sư Ohinata', 'uống thuốc độc tự sát bất thành', 'đưa đến bác sĩ khám', tránh sến hóa hay cải lương.",
+      "length_ceiling_target": "JP 61 ký tự -> VI 30 từ.",
+      "locked_vietnamese": "Mục tiêu lần này là giải cứu Giáo sư Ohinata. Tôi muốn cứu Giáo sư Ohinata, người được cho là vừa uống thuốc độc tự sát bất thành, càng sớm càng tốt để đưa đến bác sĩ khám."
+    },
+    {
+      "scene_block_id": 3,
+      "jp_sentence": "悪いがアンタに従う高潔な騎士にはなれん。もう一度悪虐に身を染めるのも御免被る",
+      "zero_padding_check": "Cắt bỏ trạng từ kịch tính hóa; giữ đúng sự bình thản, dứt khoát của một con người từng trải.",
+      "plain_verb_check": "Dùng 'không thể trở thành kỵ sĩ cao khiết phục tùng ông', 'nhuộm tay vào điều ác độc một lần nữa thì tôi cũng xin kiếu', từ ngữ mộc mạc, dứt khoát.",
+      "length_ceiling_target": "JP 48 ký tự -> VI 25 từ.",
+      "locked_vietnamese": "Rất tiếc nhưng tôi không thể trở thành kỵ sĩ cao khiết phục tùng ông được. Nhuộm tay vào điều ác độc một lần nữa thì tôi cũng xin kiếu."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -72,3 +72,5 @@
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |
 | Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
 | Lam Phù Thủy | Nanase Nanami | **tôi** | **cô** | Lãnh đạo cấp cao với cấp dưới; biết ơn vì tin tức tình báo và tiếp thu lời cảnh tỉnh |
+| Oori Kenshi | Tri Chu Phù Thủy | **tôi** | **cô** | Nói chuyện lịch sự khách khí, ngưỡng mộ vẻ đẹp công năng của loài nhện, xưng hô Tri Chu Phù Thủy-san |
+| Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **cậu** | Giọng bé gái dễ thương rụt rè, gọi cậu hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |

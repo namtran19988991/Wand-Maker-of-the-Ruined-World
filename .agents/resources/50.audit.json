@@ -1,66 +1,135 @@
 {
-  "chapter": "50",
-  "audit_version": "1.0",
-  "total_scenes": 39,
-  "summary": "Bản dịch của Main Agent bám sát mạch truyện và nắm tốt ngữ khí nhân vật Kenshi. Tuy nhiên, một số đoạn còn bị bồi thêm từ ngữ miêu tả, giải nghĩa ngầm hoặc chèn trạng từ phóng đại không có trong nguyên tác tiếng Nhật. Đã thực hiện phép trừ để gọt giũa tinh gọn và khôi phục nhịp kể tự nhiên 1:1.",
+  "agent": "novel-editor",
+  "chapter": 50,
+  "summary": "Bản dịch chương 50 nắm bắt tốt cốt truyện và nhịp điệu hài hước của Kenshi, tuy nhiên còn mắc một số lỗi nâng cấp từ vựng ('nguy khốn', 'hạ sát'), dùng từ kiếm hiệp/cổ trang ('khí tức', 'thỉnh cầu', 'đội ơn') và bôi vẽ tính từ cảm xúc/từ thừa không có trong nguyên tác.",
   "proposals": [
     {
-      "block_id": 2,
-      "vi_start_line": 11,
-      "vi_end_line": 19,
-      "current_text": "Vì là bạn thân, nên mới đi cứu...!\n\nTôi không giống cái đám rác rưởi bình thường thì mồm mép kêu bạn bè bạn thân này nọ, đến lúc bạn gặp hoạn nạn thì bắt đầu viện đủ lý lẽ để không đi cứu rồi vờ như không quen biết, giương cao cái thứ tình bạn giả tạo rẻ tiền đâu nhé.\n\nĐến tận giờ tôi vẫn chưa thực sự hiểu rõ cái khái niệm bạn bè thông thường cho lắm.\n\nTôi có định nghĩa \"bạn bè là như thế này\" theo cách của riêng mình.\n\nVới lại Hiyori cũng từng bảo \"bạn bè có muôn hình vạn trạng\" mà.",
-      "proposed_text": "Vì là bạn thân, nên mới đi cứu...!\n\nTôi không giống cái đám rác rưởi ngày thường mồm mép bảo bạn bè bạn thân, đến lúc bạn gặp nạn lại viện lý lẽ không đi cứu rồi vờ như không biết, giương cao cái vỏ bọc tình bạn đâu nhé.\n\nĐến giờ tôi vẫn chưa thực sự hiểu rõ khái niệm bạn bè thông thường cho lắm.\n\nTôi có định nghĩa \"bạn bè là như thế này\" theo cách của riêng mình.\n\nVới lại Hiyori cũng từng bảo \"bạn bè có muôn hình vạn trạng\" mà.",
-      "reason": "Lược bỏ các từ bồi và diễn giải lê thê ('bình thường thì mồm mép kêu... này nọ', 'bắt đầu viện đủ lý lẽ', 'cái thứ tình bạn giả tạo rẻ tiền' -> 'vỏ bọc tình bạn' cho '友達の紛い物概念'), đưa về nhịp câu gãy gọn sát với JP '友達の紛い物概念を振りかざすゴミ共とは違うぞ'."
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Tôi không giống cái đám rác rưởi bình thường thì mồm mép kêu bạn bè bạn thân này nọ, đến lúc bạn gặp hoạn nạn thì bắt đầu viện đủ lý lẽ để không đi cứu rồi vờ như không quen biết, giương cao cái thứ tình bạn giả tạo rẻ tiền đâu nhé.",
+      "proposed_text": "Tôi không giống đám rác rưởi bình thường thì mồm bảo bạn bè bạn thân, đến lúc bạn gặp nạn lại kiếm cớ không đi cứu rồi vờ như không quen, giương cao cái khái niệm bạn bè giả tạo đâu.",
+      "reason": "Bản dịch bôi vẽ quá nhiều từ ngữ dông dài ('mồm mép kêu... này nọ', 'bắt đầu viện đủ lý lẽ', 'cái thứ tình bạn giả tạo rẻ tiền đâu nhé') làm câu văn lê thê gấp đôi bản gốc JP.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
-      "block_id": 3,
-      "vi_start_line": 21,
-      "vi_end_line": 29,
-      "current_text": "Đối với tôi, bạn bè là người sẽ lập tức đi cứu Hiyori khi cô ấy dặn đi dặn lại rằng tuyệt đối phải ở yên tại Okutama rồi một mình lao ra chiến trường.\n\nNghe đâu quận Bunkyo đang nguy khốn lắm. Vậy thì Giáo sư Ohinata hẳn cũng lành ít dữ nhiều rồi.\n\nLam Phù Thủy-sama mạnh nhất nên đám hung thủ tập kích ngang ngược như băng Arataki chắc chắn sẽ bị tiêu diệt sạch thôi, cơ mà tính cô ấy hơi vụng về. Tôi chỉ lo cô ấy lỡ tay không biết tiết chế lực mà cuốn luôn cả Giáo sư Ohinata vào thì khổ.\n\nSau khi thành tâm cầu nguyện trước Thiên Thạch Okutama thờ trong xưởng, tôi dùng 3 bao phân bón hóa học giấu kỹ để mua chuộc Fuyou khi con bé đang vươn rễ níu chân không cho tôi đi, rồi cầm theo trượng phép chiến đấu Hendensho, khoác balo dụng cụ lên lưng và dắt theo đám kỳ giông lửa rời khỏi Okutama.\n\nNếu đi cứu mà thành công cốc thì cũng không sao.",
-      "proposed_text": "Đối với tôi, bạn bè là người sẽ đi cứu Hiyori khi cô ấy dặn tuyệt đối phải ở yên tại Okutama rồi lao ra chiến trường.\n\nNghe đâu quận Bunkyo đang nguy lắm. Thế thì Giáo sư Ohinata cũng nguy rồi.\n\nLam Phù Thủy-sama mạnh nhất nên đám hung thủ tập kích ngang ngược như băng Arataki chắc chắn sẽ bị giết sạch thôi, cơ mà cô ấy hơi vụng về. Tôi chỉ lo cô ấy không biết tiết chế sức mà cuốn luôn cả Giáo sư Ohinata vào.\n\nSau khi cầu nguyện trước Thiên Thạch Okutama thờ trong xưởng, tôi dùng ba bao phân bón hóa học giấu kỹ mua chuộc Fuyou khi nó vươn rễ níu chân không cho tôi đi, rồi cầm trượng phép chiến đấu Hendensho, khoác balo dụng cụ và dắt theo đám kỳ giông lửa rời Okutama.\n\nNếu đi cứu mà thành công cốc thì cũng tốt.",
-      "reason": "Cắt bỏ thành ngữ và từ tô vẽ ('lành ít dữ nhiều' cho 'ヤバいって事だ', 'tiêu diệt sạch' cho '皆殺し', 'thành tâm cầu nguyện' cho 'お祈り', 'khoác lên lưng', 'thì khổ'). Đồng thời sửa 'thì cũng không sao' thành 'thì cũng tốt' bám sát chữ 'それで良し'."
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Đối với tôi, bạn bè là người sẽ lập tức đi cứu Hiyori khi cô ấy dặn đi dặn lại rằng tuyệt đối phải ở yên tại Okutama rồi một mình lao ra chiến trường.",
+      "proposed_text": "Với tôi, bạn bè là phải đi cứu Hiyori, người đã dặn tuyệt đối phải ở yên tại Okutama rồi lao ra chiến trường.",
+      "reason": "Bản gốc JP không hề có các từ 'lập tức', 'dặn đi dặn lại', 'một mình'. Bản dịch tự ý bồi thêm từ ngữ làm kéo dài câu văn và sai lệch nhịp kể chuyện.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
-      "block_id": 10,
-      "vi_start_line": 91,
-      "vi_end_line": 99,
-      "current_text": "Tôi đọc lướt qua cuốn sổ tay hướng dẫn lái xe nằm trong hộc bảng điều khiển dưới ghế lái, dùng công cụ tháo rời toa chở hàng phía sau ra, châm lửa vào nhiên liệu rồi khởi động xe than củi.\n\nĐi bằng cái này nhanh hơn đi bộ nhiều. Tự ý lấy lái thế này thì hơi ngại thật, nhưng giờ đang là tình huống khẩn cấp mà.\n\nKhởi hành nào.\n\nChiếc xe than củi chầm chậm lăn bánh, có lẽ nhờ tháo bỏ toa hàng nặng trịch phía sau nên nó tăng tốc dần dần, chở chúng tôi lao đi với tốc độ rất nhanh.\n\n\"Miii!\"",
-      "proposed_text": "Tôi đọc lướt qua cuốn sổ tay hướng dẫn lái xe nằm trong hộc bảng điều khiển dưới ghế lái, dùng công cụ tháo rời toa chở hàng ra, châm lửa vào nhiên liệu rồi khởi động xe than củi.\n\nĐi bằng xe này nhanh hơn đi bộ nhiều. Tự ý lấy lái thế này thì không phải, nhưng giờ đang là lúc khẩn cấp mà.\n\nKhởi hành nào.\n\nChiếc xe than củi chầm chậm lăn bánh, một phần nhờ tháo bớt toa hàng nặng trịch nên nó dần tăng tốc, chở chúng tôi lao đi rất nhanh.\n\n\"Miii!\"",
-      "reason": "Khắc phục cảnh báo Length Ceiling (tỷ lệ 0.99 > 0.88). Cắt các từ bồi và giải nghĩa dài ('phía sau', 'hơi ngại thật' -> 'không phải' cho '悪いが', 'tình huống khẩn cấp' -> 'lúc khẩn cấp', 'với tốc độ rất nhanh' -> 'rất nhanh' cho 'すごいスピードで')."
+      "id": 3,
+      "line_approx": 23,
+      "current_text": "Nghe đâu quận Bunkyo đang nguy khốn lắm. Vậy thì Giáo sư Ohinata hẳn cũng lành ít dữ nhiều rồi.",
+      "proposed_text": "Nghe đâu quận Bunkyo đang nguy lắm. Thế thì Giáo sư Ohinata cũng nguy rồi.",
+      "reason": "Bản gốc dùng khẩu ngữ đời thường lặp lại hai lần 'ヤバい'. Bản dịch tự ý nâng cấp thành từ Hán-Việt bóng bẩy 'nguy khốn' và tự bịa thành ngữ 4 chữ 'lành ít dữ nhiều' (vi phạm Bảng 3 và điều cấm lạm dụng thành ngữ).",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
     },
     {
-      "block_id": 13,
-      "vi_start_line": 121,
-      "vi_end_line": 129,
-      "current_text": "Biết đâu Giáo sư Ohinata đã sơ tán sang một quận khác từ lâu rồi cũng nên.\n\nTrước hết là thu thập thông tin à? Hay là cử đám kỳ giông lửa đi trinh sát để nắm bắt tình hình... Nhưng mà tụi nó đâu biết nói, có phát hiện ra gì thì cũng không thể báo cáo lại cho tôi được. Nhỡ bị ai bắt gặp thì tệ nhất là bị coi thành ma vật hoang dã rồi bị tấn công thì nguy.\n\nThế thì đích thân tôi đi trinh sát? Nghĩ thôi đã thấy ngại rồi.\n\nQuận Bunkyo toàn quân địch, mà trước cả quân địch thì ở đây toàn là người với người. Giá như có ai tóm tắt thông tin vào một tờ giấy rồi gấp thành máy bay giấy phi thẳng đến chỗ tôi thì tốt biết mấy. Chắc là không có chuyện đó rồi.\n\nĐang mải suy nghĩ thì tôi bỗng cảm nhận được một luồng khí tức nào đó.",
-      "proposed_text": "Biết đâu Giáo sư Ohinata đã sơ tán sang một quận khác từ lâu rồi cũng nên.\n\nTrước hết là thu thập thông tin à? Cử đám kỳ giông lửa đi trinh sát để nắm bắt tình hình... Nhưng tụi nó đâu biết nói, có phát hiện ra gì cũng không báo cáo lại được. Bị ai bắt gặp thì tệ nhất là bị tưởng nhầm thành ma vật hoang dã rồi bị tấn công mất.\n\nThế thì đích thân tôi đi trinh sát? Ngại lắm.\n\nQuận Bunkyo toàn quân địch, mà trước cả quân địch thì ở đây toàn là người với người. Có ai tóm tắt thông tin vào mảnh giấy rồi phi máy bay giấy tới chỗ tôi thì tốt. Không thể nào rồi.\n\nĐang mải suy nghĩ thì tôi bỗng cảm nhận được một luồng khí tức nào đó.",
-      "proposed_text": "Biết đâu Giáo sư Ohinata đã sơ tán sang một quận khác từ lâu rồi cũng nên.\n\nTrước hết là thu thập thông tin à? Cử đám kỳ giông lửa đi trinh sát để nắm tình hình... Nhưng tụi nó đâu biết nói, có thấy gì cũng chẳng báo cáo lại được. Bị ai bắt gặp thì tệ nhất là bị tưởng nhầm thành ma vật hoang dã rồi bị tấn công mất.\n\nThế thì đích thân tôi đi trinh sát? Ngại lắm.\n\nQuận Bunkyo toàn quân địch, mà trước cả quân địch thì ở đây toàn là người với người. Có ai tóm tắt thông tin vào mảnh giấy rồi phi máy bay giấy tới chỗ tôi thì tốt. Chịu thôi.\n\nĐang mải suy nghĩ thì tôi bỗng cảm thấy có bóng dáng ai đó.",
-      "reason": "Cắt bỏ bồi từ và khẩu ngữ tự thêm ('Nghĩ thôi đã thấy...', 'giá như... thì tốt biết mấy', 'chắc là không có chuyện đó rồi' -> 'Chịu thôi' cho '無理か', 'khí tức' hạ cấp về 'bóng dáng ai đó' cho '何かの気配')."
+      "id": 4,
+      "line_approx": 27,
+      "current_text": "Sau khi thành tâm cầu nguyện trước Thiên Thạch Okutama thờ trong xưởng, tôi dùng 3 bao phân bón hóa học giấu kỹ để mua chuộc Fuyou khi con bé đang vươn rễ níu chân không cho tôi đi, rồi cầm theo trượng phép chiến đấu Hendensho, khoác balo dụng cụ lên lưng và dắt theo đám kỳ giông lửa rời khỏi Okutama.",
+      "proposed_text": "Sau khi cầu nguyện trước Thiên Thạch Okutama thờ trong xưởng, tôi dùng 3 bao phân bón hóa học giấu kỹ để mua chuộc Fuyou khi con bé lấy rễ níu chân không cho tôi đi, rồi cầm trượng phép chiến đấu Hendensho, đeo túi dụng cụ và dắt theo đám kỳ giông lửa rời khỏi Okutama.",
+      "reason": "Bản gốc chỉ là 'お祈りしてから' (cầu nguyện xong), bản dịch tự bồi thêm từ 'thành tâm' sáo rỗng. Dùng 'túi dụng cụ' chuẩn xác với '工具鞄' thay vì 'balo dụng cụ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
-      "block_id": 14,
-      "vi_start_line": 131,
-      "vi_end_line": 139,
-      "current_text": "Đưa mắt nhìn quanh, qua màn sương mỏng giăng mờ ảo, tôi lờ mờ thấy bóng dáng Hiyori. Cô ấy đang vẫy tay với tôi.\n\n\"Ồ, tình cờ ghê ta! Hiyori ơi, tôi nè tôi nè! Tôi lo cho Giáo sư Ohinata quá nên đến xem có giúp được gì không này!\"\n\nTôi cũng vẫy tay đáp lại rồi cất tiếng gọi, nhưng không có tiếng trả lời. Hiyori chỉ lẳng lặng vẫy tay ra hiệu cho tôi lại gần.\n\nÀ thì, dù là dưới lòng đất ít người để ý, nơi đây vẫn là chiến trường mà quân địch đang tràn vào. Bô bô cái mồm đúng là ngớ ngẩn thật.\n\nTôi bước lại gần Hiyori định bụng bàn bạc nhỏ tiếng.",
-      "proposed_text": "Đưa mắt nhìn quanh, qua làn sương mỏng, tôi lờ mờ thấy bóng dáng Hiyori. Cô ấy đang vẫy tay với tôi.\n\n\"Ồ, tình cờ ghê! Hiyori ơi, tôi nè tôi nè! Tôi lo cho Giáo sư Ohinata quá nên đến xem có giúp được gì không này!\"\n\nTôi vẫy tay gọi lại, nhưng không có tiếng trả lời. Hiyori lặng lẽ vẫy tay ra hiệu cho tôi lại gần.\n\nÀ thì, dù là dưới lòng đất ít người để ý, nơi đây vẫn là chiến trường quân địch đang tràn vào. Bô bô cái mồm đúng là ngốc thật.\n\nTôi bước lại gần Hiyori định bàn bạc nhỏ tiếng.",
-      "reason": "Tinh giản các trạng từ và tính từ bồi thêm ('giăng mờ ảo', 'ghê ta' -> 'ghê', 'đáp lại rồi cất tiếng gọi', 'lẳng lặng' -> 'lặng lẽ', 'ngớ ngẩn thật' -> 'ngốc thật' cho 'アホか', 'định bụng' -> 'định')."
+      "id": 5,
+      "line_approx": 33,
+      "current_text": "Nguy cơ thợ chế tác trượng phép siêu cấp đại thiên tài bị phe địch bắt giữ lớn đến mức nào, dù là kẻ bị Hiyori cằn nhằn suốt ngày vì thiếu ý thức nguy hiểm như tôi thì ít nhiều cũng tự lượng sức mình được.",
+      "proposed_text": "Nguy cơ thợ chế tác trượng phép siêu cấp đại thiên tài bị phe địch bắt giữ lớn đến mức nào, dù là kẻ bị Hiyori cằn nhằn suốt vì thiếu cảm giác nguy hiểm như tôi thì ít ra cũng hiểu được.",
+      "reason": "Dịch sai nghĩa cụm '流石に分かる' (ít ra cũng hiểu được mức độ nguy hiểm) thành 'ít nhiều cũng tự lượng sức mình được' (đánh giá năng lực bản thân, sai lệch so với văn cảnh).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
     },
     {
-      "block_id": 26,
-      "vi_start_line": 250,
-      "vi_end_line": 258,
-      "current_text": "Đang nói chuyện bằng giọng điệu điềm đạm, Tri Chu Phù Thủy bỗng lớn tiếng làm tôi giật bắn mình.\n\nGì thế? Bộ tôi vừa giẫm phải bẫy ngầm gì à? Ai mà biết được bẫy ngầm của phù thủy là cái gì chứ!\n\n\"X-xin lỗi vì đã lớn tiếng. Ừm thì, thật ra là tôi có thể nhìn thấy nỗi sợ hãi. Tôi nhìn thấu được nỗi sợ của đối phương, mà đối phương càng sợ thì trông lại càng ngon miệng...\"\n\n\"Căng thế~. Kiểu sở thích bị biến đổi khi xảy ra đột biến biến dị à?\"\n\nChẳng lẽ cái chứng thèm ăn thịt người ở các phù thủy lại phổ biến đến thế sao? Địa Ngục Phù Thủy trước kia cũng y hệt thế còn gì.",
-      "proposed_text": "Đang nói bằng giọng điềm đạm, Tri Chu Phù Thủy bỗng lớn tiếng làm tôi giật mình.\n\nGì thế? Bộ tôi vừa giẫm phải bẫy gì à? Ai mà biết được chỗ nhạy cảm của phù thủy là cái gì chứ!\n\n\"X-xin lỗi vì đã lớn tiếng. Ừm thì, thật ra là tôi có thể nhìn thấy nỗi sợ hãi. Tôi nhìn thấy nỗi sợ của đối phương, đối phương càng sợ thì trông lại càng ngon miệng...\"\n\n\"Căng thế~. Kiểu sở thích bị đổi khi biến dị à?\"\n\nChẳng lẽ chứng thèm ăn thịt người ở các phù thủy lại phổ biến thế sao? Địa Ngục Phù Thủy trước kia cũng y hệt thế còn gì.",
-      "reason": "Sửa lỗi lặp từ bồi ('biến đổi khi xảy ra đột biến biến dị' thừa thãi cho '変異した時の性癖変化'), lược bớt từ đệm ('giọng điệu' -> 'giọng', 'giật bắn mình' -> 'giật mình', 'nhìn thấu' -> 'nhìn thấy' cho '視える', 'cái chứng' -> 'chứng')."
+      "id": 6,
+      "line_approx": 51,
+      "current_text": "Những mảng tường bong tróc từng mảng sơn và gạch lát bị địa y bám dày đặc trông như những vệt ố đen, gần lối vào thì lá khô từ trên mặt đất bay xuống dồn lại thành từng đống ở góc tường, xen lẫn những khóm cỏ dại khẳng khiu mọc chen chúc.",
+      "proposed_text": "Trên bức tường chỗ tróc sơn chỗ bong gạch lát, địa y bò lan trông như những vệt ố đen; gần lối vào, lá khô từ mặt đất bay xuống dồn lại ở góc tường, mọc lên vài khóm cỏ dại khẳng khiu còi cọc.",
+      "reason": "Bản dịch bị lặp từ 'mảng tường... mảng sơn', và tự ý bịa thêm cụm 'mọc chen chúc' trong khi bản gốc chỉ miêu tả cỏ dại còi cọc khẳng khiu đơn lẻ ('痩せてひょろりとした雑草が生えている').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
     },
     {
-      "block_id": 36,
-      "vi_start_line": 350,
-      "vi_end_line": 358,
-      "current_text": "\"Tôi không rõ. Chắc là vẫn chưa chết đâu. Với lại, có vẻ như cô ấy vẫn chưa bị đưa ra khỏi khuôn viên trường đại học. Nhưng trong trường toàn là người của băng Arataki. Rất khó để thăm dò...\"\n\n\"Căng thế cơ à.\"\n\nTôi ôm đầu ảo não.\n\nĐến cả phù thủy còn bảo khó thăm dò, thế thì loại như tôi lại càng vô phương chứ còn gì nữa? Lén lẻn vào chắc chắn sẽ bị phát hiện rồi tóm gọn ngay tức khắc.\n\nĐám kỳ giông lửa hộ vệ mà tôi trông cậy, đối phó xua đuổi ma vật thông thường thì được chứ gặp phải phù thủy hay pháp sư thì chúng sợ đến mức đơ người ra không nhúc nhích nổi.",
-      "proposed_text": "\"Tôi không rõ. Chắc là vẫn chưa chết đâu. Với lại, có vẻ như cô ấy vẫn chưa bị đưa ra khỏi trường. Nhưng trong trường toàn là người của băng Arataki. Rất khó để thăm dò...\"\n\n\"Căng thế cơ à.\"\n\nTôi ôm đầu.\n\nĐến cả phù thủy còn bảo khó thăm dò, loại như tôi lại càng không có cửa rồi đúng không? Lẻn vào là bị phát hiện rồi tóm gọn ngay.\n\nĐám kỳ giông lửa hộ vệ mà tôi trông cậy, xua đuổi ma vật thì được chứ gặp phải phù thủy hay pháp sư thì sợ đến mức đơ người ra không nhúc nhích nổi.",
-      "reason": "Cắt bỏ các từ bồi và phóng tác cảm xúc ('ảo não' cho '頭を抱える' chỉ là ôm đầu, 'vô phương chứ còn gì nữa' -> 'không có cửa rồi đúng không?' cho 'なおさら無理じゃね？', 'lén lẻn vào... tóm gọn ngay tức khắc' -> 'Lẻn vào là bị phát hiện rồi tóm gọn ngay', 'đối phó xua đuổi ma vật thông thường')."
+      "id": 7,
+      "line_approx": 129,
+      "current_text": "Đang mải suy nghĩ thì tôi bỗng cảm nhận được một luồng khí tức nào đó.",
+      "proposed_text": "Đang mải suy nghĩ thì tôi bỗng cảm nhận được có động tĩnh gì đó.",
+      "reason": "Bản gốc chỉ là 'ふと何かの気配を感じた' (bỗng cảm thấy có gì đó / có động tĩnh gì đó). Bản dịch dùng 'luồng khí tức' mang đậm phong cách truyện tu tiên / kiếm hiệp chưởng Tàu (vi phạm nghiêm trọng Bảng 2 anti-ai-guide.md).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 8,
+      "line_approx": 149,
+      "current_text": "Ngay khoảnh khắc tôi sững sờ dừng bước vì bối rối, tôi liền bị thứ gì đó túm chặt rồi nhấc bổng lên không trung.",
+      "proposed_text": "Khoảnh khắc tôi bối rối dừng bước, tôi liền bị thứ gì đó túm lấy rồi nhấc bổng lên không trung.",
+      "reason": "Bản dịch bồi chữ lặp nghĩa thừa thãi 'sững sờ... vì bối rối' cho một từ đơn '困惑して' trong bản gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 157,
+      "current_text": "Cả đám chúng tôi cùng lủng lẳng trên không trung, vùng vẫy trong vô vọng.",
+      "proposed_text": "Cả bọn tôi cùng nhau lơ lửng trên không mà giãy giụa.",
+      "reason": "Bản gốc tác giả dùng giọng điệu tếu táo hài hước '俺達は仲良く宙づり状態でジタバタした'. Bản dịch tự bịa thêm 'trong vô vọng' làm câu văn sến súa, bi thảm hóa giả tạo không có trong nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 223,
+      "current_text": "\"À, không phải đâu. Ngược lại thì đúng hơn. Bạn tôi đang ở quận Bunkyo, nghe bảo gặp nguy khốn nên tôi đến cứu.\"",
+      "proposed_text": "\"À, không phải đâu. Ngược lại thì đúng hơn. Bạn tôi đang ở quận Bunkyo, đang gặp nguy nên tôi đến cứu.\"",
+      "reason": "Bản gốc dùng từ 'ピンチ' (lâm nguy / gặp nguy). Bản dịch tự nâng cấp thành từ Hán-Việt cổ 'nguy khốn' (Bảng 3) và tự chèn thêm 'nghe bảo' không có trong mặt chữ JP.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 11,
+      "line_approx": 231,
+      "current_text": "Tri Chu Phù Thủy cất giọng đầy áy náy xin lỗi, rồi nhả tơ hạ chúng tôi xuống mặt đất.",
+      "proposed_text": "Tri Chu Phù Thủy áy náy xin lỗi, rồi tháo tơ hạ chúng tôi xuống mặt đất.",
+      "reason": "Dịch sai hành động thực tế: Bản gốc là '糸を解いて' (cởi tơ / tháo tơ trói ra), bản dịch lại viết thành 'nhả tơ' (phun tơ trói thêm).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 255,
+      "current_text": "\"Căng thế~. Kiểu sở thích bị biến đổi khi xảy ra đột biến biến dị à?\"",
+      "proposed_text": "\"Căng thế~. Kiểu sở thích thay đổi khi bị biến dị ấy hả?\"",
+      "reason": "Bản dịch bị lặp từ ngớ ngẩn ('đột biến biến dị') cho cụm từ '変異した時' (khi bị biến dị), câu văn luộm thuộm kém tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 13,
+      "line_approx": 323,
+      "current_text": "\"A, người đó à. Tôi có nghe tên rồi. Hiện tại Đại Học Ma Pháp đang nguy khốn lắm... Cả ủy ban quận cũng thất thủ rồi...\"\n\n\"Tri Chu Phù Thủy-san có vẻ nắm rõ tình hình nhỉ? Tôi mù tịt hoàn toàn nên nếu cô chỉ dẫn giùm thì đội ơn cô quá.\"",
+      "proposed_text": "\"A, người đó à. Tôi có nghe tên rồi. Giờ Đại Học Ma Pháp đang nguy lắm... Cả ủy ban quận cũng thất thủ rồi...\"\n\n\"Tri Chu Phù Thủy-san có vẻ nắm rõ tình hình nhỉ? Tôi mù tịt hoàn toàn nên nếu cô chỉ bảo giúp thì tốt quá.\"",
+      "reason": "1) '大変' bị nâng cấp thành 'nguy khốn' (Bảng 3). 2) '助かります' bị dịch thành 'đội ơn cô quá' mang phong cách phong kiến/cổ trang/cải lương xa lạ với khẩu ngữ nhân vật (Trụ cột 3).",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 14,
+      "line_approx": 343,
+      "current_text": "Trong trận chiến ở Ủy ban quận Bunkyo, dù Hội Đồng Phù Thủy Tokyo đã hạ sát được một nữ phù thủy của băng Arataki nhưng cuối cùng vẫn bại trận. Ba người chấp nhận đầu hàng gồm Mục Ngọc Phù Thủy, Dạ Phù Thủy và Yên Thảo Phù Thủy đã bị giải đến chỗ hai kẻ cầm đầu được gọi là \"Tổ trưởng\" và \"Phó tướng\" đang chiếm đóng tại Đại Học Ma Pháp.\n\nỞ Đại Học Ma Pháp, Tổ trưởng sử dụng ma pháp khế ước để cưỡng ép lập giao ước, bắt rất nhiều người phải phục tùng theo ý hắn. Giáo sư Ohinata để từ chối quy phục, hoặc có thể vì sợ bản thân bị bắt làm con tin nên đã uống thuốc độc tự sát và đang trong tình trạng hôn mê nguy kịch. Cô bé đã bị băng Arataki bắt giữ và hiện không rõ tung tích ở đâu.",
+      "proposed_text": "Trong trận chiến ở Ủy ban quận Bunkyo, dù Hội Phù Thủy Tokyo đã giết được một nữ phù thủy của băng Arataki nhưng vẫn bại trận. Ba người đầu hàng gồm Mục Ngọc Phù Thủy, Dạ Phù Thủy và Yên Thảo Phù Thủy đã bị giải đến chỗ hai kẻ cầm đầu được gọi là \"Tổ trưởng\" và \"Phó tướng\" ở Đại Học Ma Pháp.\n\nỞ Đại Học Ma Pháp, Tổ trưởng dùng ma pháp giao ước để cưỡng ép ký khế ước, bắt nhiều người phải quy phục. Giáo sư Ohinata để từ chối phục tùng, hoặc vì sợ bị làm con tin nên đã uống thuốc độc và đang trong tình trạng hôn mê nguy kịch. Cô bé đã bị băng Arataki bắt giữ và hiện không rõ tung tích ở đâu.",
+      "reason": "1) '殺害する' bị nâng cấp thành từ kiếm hiệp 'hạ sát' (Bảng 2 & 3). 2) Tự bồi thêm từ 'chiếm đóng' và 'tự sát' không có trong nguyên tác JP ('魔法大学にいる', '服毒して'). Cắt bỏ từ thừa giúp câu văn gãy gọn sát gốc.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 15,
+      "line_approx": 351,
+      "current_text": "\"Căng thế cơ à.\"\n\nTôi ôm đầu ảo não.\n\nĐến cả phù thủy còn bảo khó thăm dò, thế thì loại như tôi lại càng vô phương chứ còn gì nữa? Lén lẻn vào chắc chắn sẽ bị phát hiện rồi tóm gọn ngay tức khắc.",
+      "proposed_text": "\"Căng thế cơ à.\"\n\nTôi ôm đầu.\n\nPhù thủy còn bảo khó thăm dò thì tôi lại càng chịu. Có lẻn vào cũng bị phát hiện rồi bắt sống ngay thôi.",
+      "reason": "1) Tự bồi tính từ cảm xúc 'ảo não' không có trong bản gốc (頭を抱える = Ôm đầu). 2) Bôi vẽ diễn đạt lê thê sáo rỗng ('loại như tôi', 'vô phương chứ còn gì nữa', 'lén lẻn vào... ngay tức khắc') trong khi câu gốc của tác giả rất trực diện, đời thường.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 371,
+      "current_text": "\"Tôi sẽ giúp anh cứu Giáo sư Ohinata. Nhưng mà, tôi có một thỉnh cầu...\"\n\n\"A, được chứ. Tôi đồng ý.\"\n\n\"Tôi còn chưa nói nội dung thỉnh cầu mà...?\"",
+      "proposed_text": "\"Tôi sẽ giúp anh cứu Giáo sư Ohinata. Nhưng mà, tôi có một chuyện muốn nhờ...\"\n\n\"A, được chứ. Tôi đồng ý.\"\n\n\"Tôi còn chưa nói chuyện muốn nhờ là gì mà...?\"",
+      "reason": "Từ 'お願い' (lời nhờ vả / việc muốn nhờ) trong giao tiếp đời thường tiếng Nhật bị dịch thành từ Hán-Việt cổ trang phong kiến 'thỉnh cầu', làm biến dạng tính cách nhân vật.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
     }
   ]
 }
-

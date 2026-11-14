@@ -1,0 +1,106 @@
+{
+  "chapter": 57,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, hoàn toàn chẳng thể",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, chưa thấy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "trên thế giới, thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "nếu, khi, cứ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "怪しい",
+      "ai_risk_escalation": "khả nghi",
+      "mandatory_plain_vietnamese": "hơi khó nói, đáng ngờ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "魔力を鍛えていると、どこかの時点で魔力が揺らぎ始める。魔法の制御能力が落ち、逆流が大きくなる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật giải thích cơ chế gồm 2 câu ngắn, câu sau có 2 mệnh đề nối tự nhiên. Khóa nguyên số lượng mệnh đề 1:1, không tự ý thêm cặp liên từ phân tích hay từ nối giải thích.",
+      "locked_vietnamese": "Khi rèn luyện ma lực, đến một lúc nào đó ma lực sẽ bắt đầu dao động. Khả năng kiểm soát ma pháp giảm xuống, tình trạng chảy ngược cũng nặng hơn."
+    },
+    {
+      "jp_sentence": "だから、魔力量は際限なく増やせはするのだが、どこかの段階でデメリットが生じ重くなっていくので、現実的に考えると限界がある、というわけだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu giải thích kết luận giữ nguyên cấu trúc 3 mệnh đề tương đương, khóa không bồi cụm dài dòng cho 'というわけだ' theo Bảng 1.",
+      "locked_vietnamese": "Vì vậy, lượng ma lực đúng là có thể tăng không giới hạn, nhưng đến một giai đoạn nào đó tác hại sẽ xuất hiện và nặng dần, nên xét trên thực tế thì vẫn có giới hạn."
+    },
+    {
+      "jp_sentence": "俺が作った瞑想室は部屋としては狭いが、物としてはデカい。都心で使われている魔力鍛錬棺も仮設トイレぐらいのサイズだ。持ち運べない事もないが、デカすぎる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Chuỗi 3 câu trần thuật đối chiếu mộc mạc, giữ nguyên nhịp ngắt câu ngắn của nguyên tác, không tự ý gộp câu hay chêm cặp liên từ.",
+      "locked_vietnamese": "Phòng thiền tôi làm thì xét như một căn phòng tuy hẹp, nhưng xét như món đồ thì lại to. Quan tài rèn luyện ma lực dùng ở trung tâm thành phố cũng cỡ một cái nhà vệ sinh di động. Không phải là không mang đi được, nhưng to quá."
+    },
+    {
+      "jp_sentence": "川遊び前日になり、フラワーコーラ（新通貨発行後に発売された台東区の名産品。植物成分を上手く使って作った疑似コーラ）をケースで持ってきたヒヨリにオマケの布で包んでプレゼントすると、嬉しそうに受け取ってくれた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 Mục 11 (Left-branching Complex Clause): Định ngữ mô tả Hiyori mang thùng Flower Cola đặt trước danh từ Hiyori dài nhiều lớp. Đưa hành động mang Flower Cola lên làm vế mở đầu thuận chiều thời gian tiếng Việt rồi mới tới hành động tặng và nhận.",
+      "locked_vietnamese": "Đến hôm trước ngày đi chơi suối, Hiyori mang qua một thùng Flower Cola (đặc sản quận Taito bán ra sau khi phát hành tiền tệ mới, là loại nước giống cola chế biến khéo léo từ thành phần thực vật), tôi liền gói cây trượng trong tấm vải tặng kèm rồi tặng cho cô ấy, và cô ấy đã vui vẻ nhận lấy."
+    },
+    {
+      "jp_sentence": "そんな必要性は、全く無い！",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 3 Mục 11 (Staccato Thought Fragments): Độc thoại phủ định dứt khoát, giữ nhịp câu cụt gọn gàng, tuyệt đối không bôi chữ thành giải thích dài dòng và tránh từ cấm 'chẳng'.",
+      "locked_vietnamese": "Sự cần thiết đó thì hoàn toàn không có!"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "工作精度も低くて大丈夫で、超難易度のグレムリン加工に慣れた職人たちと冶金業者（主にゼンマイ動力部の製造を担った）の手により、魔力鍛錬棺は急ピッチで量産され、東京各地に配置されていった。",
+      "zero_padding_check": "Không thêm thán từ, phó từ mức độ hay từ nối phân tích thừa; bỏ 'một cách' trước tính từ; dịch thẳng '急ピッチで' là 'nhanh chóng'.",
+      "plain_verb_check": "Dùng từ mộc mạc đời thường: 'quen gia công', 'phụ trách chế tạo', 'sản xuất hàng loạt', 'bố trí khắp Tokyo'; tránh Hán-Việt sách vở như 'cấp tốc', 'đảm đương'.",
+      "length_ceiling_target": "Khoảng 48 từ tiếng Việt, giữ sát thông tin gốc không giải thích ngầm.",
+      "locked_vietnamese": "Độ chính xác gia công thấp cũng không sao, nên nhờ tay những người thợ đã quen gia công Gremlin siêu khó và các xưởng luyện kim (chủ yếu phụ trách chế tạo bộ phận động cơ dây cót), quan tài rèn luyện ma lực nhanh chóng được sản xuất hàng loạt rồi bố trí khắp Tokyo."
+    },
+    {
+      "scene_block_id": 9,
+      "jp_sentence": "日本人はね、小型化が得意な民族なんですよ。アメリカ人の発明品を日本人が小型化して中国人が量産しユダヤ人が儲ける、なんて国際ジョークもあるぐらいだし。",
+      "zero_padding_check": "Khóa đuôi 'だし' không dùng 'chứ bộ' (Table 1) hay thêm từ đệm sáo rỗng; giữ nhịp tự nhiên 2 câu sát bản gốc.",
+      "plain_verb_check": "Dùng động từ phổ thông 'giỏi thu nhỏ', 'phát minh', 'sản xuất hàng loạt', 'kiếm lời'; không nâng cấp từ vựng bóng bẩy.",
+      "length_ceiling_target": "Khoảng 42 từ tiếng Việt, khớp tỷ lệ 1:1 câu gốc.",
+      "locked_vietnamese": "Người Nhật vốn là dân tộc giỏi thu nhỏ đồ đạc lắm đấy. Đến mức còn có câu đùa quốc tế rằng phát minh của người Mỹ sẽ được người Nhật thu nhỏ lại, người Trung Quốc sản xuất hàng loạt còn người Do Thái thì kiếm lời."
+    },
+    {
+      "scene_block_id": 16,
+      "jp_sentence": "「蜘蛛の魔女の蜘蛛糸と、鉄鋼羊のウールの交織で織り上げた布で仕立てたローブだ。熱耐性があって頑丈。魔法にも少しだけ耐性がある。汚れに強くて折り目が付きにくくて、軽いし色落ちも……あー、まあ、要するに天下の青の魔女様の専用ローブだ。",
+      "zero_padding_check": "Không thêm tính từ hoa mỹ vào phần liệt kê đặc tính vải; giữ đúng hậu tố kính ngữ '-sama' và bỏ hẳn từ cấm 'thiên hạ'.",
+      "plain_verb_check": "Dùng từ ngữ thợ thủ công đơn giản: 'dệt kết hợp', 'chịu nhiệt', 'bền chắc', 'chống bám bẩn', 'khó nhăn', 'không phai màu', 'nổi danh khắp nơi' thay cho 'thiên hạ'.",
+      "length_ceiling_target": "Khoảng 65 từ tiếng Việt, bám sát từng vế liệt kê.",
+      "locked_vietnamese": "\"Đây là chiếc áo choàng may từ vải dệt kết hợp tơ nhện của Tri Chu Phù Thủy và len lông Cừu Thép. Chịu nhiệt tốt lại bền chắc. Cũng kháng được một chút ma pháp nữa. Chống bám bẩn, khó nhăn, nhẹ mà cũng không phai màu... À thì, nói tóm lại là áo choàng riêng dành cho Lam Phù Thủy-sama nổi danh khắp nơi."
+    },
+    {
+      "scene_block_id": 21,
+      "jp_sentence": "急に抱きしめられ、まだ動揺が抜けない。以前は血と硝煙の臭いがして物騒だったヒヨリだが、なんか香水の良い匂いしたな。",
+      "zero_padding_check": "Cắt bỏ mọi từ láy tự bịa (như 'thoang thoảng', 'thơm ngào ngạt'), chỉ giữ đúng thông tin gốc 'có mùi nước hoa thơm'.",
+      "plain_verb_check": "Dùng 'vẫn chưa hết bối rối', 'mùi máu và thuốc súng', 'có mùi nước hoa thơm thật đấy'; tránh dùng sến súa.",
+      "length_ceiling_target": "Khoảng 32 từ tiếng Việt, giữ gọn 2 câu sát gốc.",
+      "locked_vietnamese": "Bị ôm bất ngờ nên tôi vẫn chưa hết bối rối. Hiyori trước đây toàn mùi máu và thuốc súng đầy nguy hiểm, vậy mà giờ lại có mùi nước hoa thơm thật đấy."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -141,6 +141,7 @@
 | Witch of Gaze | **Witch of Gaze** | Trượng phép | Cây trượng ma thạch lõi 5 tầng có cơ chế chống ma lực chảy ngược và bộ đo ma lực do Kenshi chế tác cho Mục Ngọc Phù Thủy. |
 | Nyx Cane | **Nyx Cane** | Trượng phép | Cây trượng ma thạch lõi 5 tầng có cơ chế chống ma lực chảy ngược và bộ đo ma lực do Kenshi chế tác cho Dạ Phù Thủy. |
 | 具志堅ステークス | **Gushiken Stakes** | Trượng phép | Cây trượng ma thạch thử nghiệm vỏ cầu bọc lõi fractal thập nhị diện đều kèm lõi 2 tầng ở chuôi trượng do Kenshi chế tác cho Yên Thảo Phù Thủy, cho phép giữ ma pháp chờ và kích hoạt hai phép cùng lúc. |
+| 賢者の杖 (ワイズ・ワンド) | **Trượng Hiền Giả** | Trượng rèn luyện ma lực | Cây trượng gỗ rèn luyện ma lực mọi lúc mọi nơi do Kenshi sáng chế từ gỗ cứng của Fuyou, đầu trượng gắn u gỗ đính viên sapphire lớn cùng cơ cấu nam châm dây cót bên trong; được tặng cho Hiyori. |
 
 ---
 
@@ -305,6 +306,7 @@
 | 魔力増強薬 / 魔力ドラッグ | **Thuốc tăng cường ma lực / Ma túy ma lực** | Dược phẩm ma pháp | Thuốc tinh luyện từ nhựa cây ma vật Treant do phe bồ câu Hiệp ước Hồ Biwa điều chế; giúp tăng ma lực tạm thời vượt giới hạn nhưng làm giảm ma lực tối đa và gây nghiện nặng ở người có ít ma lực. |
 | 磁覚 | **Từ giác** | Sinh học / Giác quan | Giác quan thứ sáu ở phần đầu con người và một số loài động vật giúp cảm nhận từ trường trong vô thức. |
 | 磁場逆再生機構 | **Cơ chế đảo ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
+| 魔力鍛錬棺 | **Quan tài rèn luyện ma lực** | Thiết bị ma pháp | Thiết bị dạng hộp đứng cỡ nhà vệ sinh di động gắn nam châm xung quanh và xoay bằng động cơ dây cót, sản xuất hàng loạt ở Tokyo để người dân rèn luyện ma lực. |
 
 ---
 
@@ -325,6 +327,7 @@
 | 鮭とば (Saketoba) | Cá hồi khô Saketoba | Văn hóa ẩm thực | Món đặc sản cá hồi khô xé sợi của Hokkaido tiếp tục được sản xuất và giao thương sau thảm họa. |
 | 暴力団対策法 | **Luật phòng chống Tội phạm có tổ chức** | Đạo luật | Đạo luật chống Yakuza ban hành năm 1992 tại Nhật Bản (viết tắt: 暴対法 ➔ Luật phòng chống Tội phạm). |
 | 暴対法 | **Luật phòng chống Tội phạm** | Đạo luật (viết tắt) | Tên gọi tắt của Luật phòng chống Tội phạm có tổ chức (暴力団対策法). |
+| フラワーコーラ | **Flower Cola** | Đặc sản / Đồ uống | Thức uống giả cola chế biến từ thành phần thực vật, đặc sản mới của quận Taito ra mắt sau khi phát hành tiền tệ mới. |
 
 ---
 

@@ -1,0 +1,176 @@
+{
+  "chapter": "56",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "俺の好みを分かっているナイスなオコジョは、魔力鍛錬法やその発見経緯について書類にまとめて奥多摩に送ってくれた。\n\nありがたく読ませてもらったのだが、これが中々面白い。\n\n東京魔法大学変異学科は、魔物や人間の変異について研究する学科である。\n\nグレムリン災害発生直後、帯電体質の人は魔女や魔法使いになった。一部の動物も魔物に変じるようになった。その変異の原理を解明できれば、人工的に魔女や魔法使いを作り出したり、動物の魔物化を阻止したりできる。かも知れない。\n\n逆に魔女になって苦しんでいる蜘蛛の魔女のような人を元に戻せる可能性もある。夢が広がる。",
+      "vi_text": "Cô bé chồn tuyết tuyệt vời hiểu rõ sở thích của tôi đã tổng hợp về phương pháp rèn luyện ma lực và quá trình phát hiện ra nó thành tài liệu rồi gửi tới Okutama cho tôi.\n\nTôi trân trọng đón đọc, và nội dung này khá thú vị.\n\nKhoa Biến dị của Đại Học Ma Pháp Tokyo là khoa nghiên cứu về sự biến dị của ma vật và con người.\n\nNgay sau khi thảm họa Gremlin xảy ra, những người có thể chất tích điện đã trở thành phù thủy hay pháp sư. Một số loài động vật cũng biến thành ma vật. Nếu làm sáng tỏ được nguyên lý biến dị đó, ta có thể tạo ra phù thủy hay pháp sư nhân tạo, hoặc ngăn chặn việc động vật biến thành ma vật. Cũng có thể lắm.\n\nNgược lại, cũng có khả năng đưa những người đang khổ sở vì trở thành phù thủy như Tri Chu Phù Thủy trở lại như cũ. Thật đáng mong chờ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "しかし今まで変異学科は影が薄かった。\n\nグレムリン工学科は汎用杖を作ったり逆流防止機構を発明したり成果が著しい。\n\n言語学科も活躍目覚ましく、各種迂回詠唱は言わずもがな。無名叙事詩なども長大かつ重要な研究テーマだ。\n\n戦闘学科では各地の警備隊の実戦データを元に軍事教育が行われ、魔術師戦闘を洗練すると共に毎年何十人という数の腕利き魔術師を輩出している。\n\n魔物学科は甲乙丙の魔物分類を考案した他、魔物の生態研究を進め、北海道魔獣農場がもたらした魔獣使役についても掘り下げており、重要性は高い。",
+      "vi_text": "Thế nhưng từ trước đến nay, Khoa Biến dị lại khá mờ nhạt.\n\nKhoa Công nghệ Gremlin đạt nhiều thành tựu nổi bật như chế tạo trượng phổ thông hay phát minh cơ chế chống ma lực chảy ngược.\n\nKhoa Ngôn ngữ cũng hoạt động vô cùng nổi trội, các loại Niệm Chú Đường Vòng thì khỏi phải bàn. Sử thi Vô danh cũng là đề tài nghiên cứu đồ sộ và quan trọng.\n\nTại Khoa Chiến đấu, việc huấn luyện quân sự được thực hiện dựa trên dữ liệu thực chiến của đội cảnh vệ các nơi, vừa hoàn thiện lối chiến đấu của ma thuật sư vừa đào tạo ra hàng chục ma thuật sư tài giỏi mỗi năm.\n\nKhoa Ma vật ngoài việc nghĩ ra hệ thống phân loại ma vật Giáp, Ất, Bính, còn đẩy mạnh nghiên cứu sinh thái ma vật và đào sâu về việc điều khiển ma thú do Nông trại Ma thú Hokkaido truyền lại, giữ vai trò rất quan trọng."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "魔法医学科は超重要だ。研究しているのは主にキノコ病だが、未知の魔法病流行が発生した場合の対応マニュアル作成もやっている。魔法や魔物生産物の医学利用研究の成果は俺も盲腸の時に助けられた。\n\n変異学科は特別目立つ成果を上げていなかったが、成果に繋がっていないだけで、ずーっと地道にデータ蓄積をしていた。\n\n魔力鍛錬法の発見・実用化は、そうした地道なデータ蓄積の結晶だった。\n\n魔力鍛錬法は三種類の魔力最大値減少現象から導き出された。\n\nまずは魔力欠乏失神による最大値減少。",
+      "vi_text": "Khoa Y học Ma pháp thì siêu quan trọng. Họ chủ yếu nghiên cứu bệnh nấm, nhưng cũng soạn thảo cả sổ tay ứng phó khi dịch bệnh ma pháp chưa rõ nguồn gốc bùng phát. Tôi cũng từng được cứu một phen hồi bị viêm ruột thừa nhờ thành quả nghiên cứu ứng dụng y học của ma pháp và vật phẩm từ ma vật.\n\nKhoa Biến dị không tạo ra thành tựu nào đặc biệt nổi bật, nhưng chỉ là chưa dẫn tới kết quả thôi, chứ họ vẫn luôn kiên trì tích lũy dữ liệu suốt từ đó đến nay.\n\nViệc phát hiện và đưa phương pháp rèn luyện ma lực vào thực tiễn chính là thành quả kết tinh từ quá trình tích lũy dữ liệu bền bỉ ấy.\n\nPhương pháp rèn luyện ma lực được suy ra từ ba hiện tượng làm giảm ma lực tối đa.\n\nĐầu tiên là việc giảm ma lực tối đa do ngất vì kiệt ma lực."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "変異学科の教授はけっこうエキセントリックな人で、ちょっと変だ。\n\n講義の時は普通。しかし、彼の研究室に入りたいと言った学生には、一度実験台になれ、と試練を課す。\n\n自らが実験台になる覚悟無き者に、他の生き物で実験を行う価値無し！　と言うのである。\n\n何その武士道みたいな。研究者が言う事ではないよな……？\n\n変異学科の講義を受けるだけなら普通なのだが、研究室に入ろうとするとハードルが高い。",
+      "vi_text": "Giáo sư Khoa Biến dị là một người khá lập dị, hơi khác người một chút.\n\nLúc lên lớp thì bình thường. Thế nhưng với những sinh viên muốn vào phòng thí nghiệm của ông, ông đều đặt ra thử thách rằng phải làm vật thí nghiệm một lần.\n\nÔng nói: \"Kẻ không có quyết tâm tự biến mình thành vật thí nghiệm thì không có tư cách làm thí nghiệm trên sinh vật khác!\"\n\nCái kiểu tinh thần võ sĩ đạo gì thế không biết. Đâu phải câu mà một nhà nghiên cứu nên nói chứ...?\n\nNếu chỉ nghe giảng ở Khoa Biến dị thì bình thường, nhưng muốn vào phòng thí nghiệm thì rào cản lại rất cao."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "変異学科研究室では、研究室に入りたいという有志の学生を使い魔力欠乏失神の原理研究が行われた。\n\n魔力を使い果たした時、魔力最大値は減少する。この時、一体何が起きているのか？　魔女や魔法使いは変異に際して莫大な魔力を手に入れた。ならば、その逆の魔力減少もある種の変異には違いない。\n\n考え得る限りのあらゆる方法で調査が行われた結果、魔力欠乏失神による魔力減少時には磁場の変化が起きていると判明した。頭部を中心に微弱な磁力が放射されるのだ。\n\n魔力やグレムリンは電気と関係が深い。\n\nそして電気は磁力と関係が深い。",
+      "vi_text": "Tại phòng thí nghiệm Khoa Biến dị, họ đã dùng các sinh viên tình nguyện muốn gia nhập phòng thí nghiệm để nghiên cứu nguyên lý của chứng ngất do kiệt ma lực.\n\nKhi dùng cạn ma lực, lượng ma lực tối đa sẽ giảm xuống. Lúc này, rốt cuộc có chuyện gì đã xảy ra? Phù thủy và pháp sư khi biến dị đã có được lượng ma lực khổng lồ. Vậy thì sự suy giảm ma lực ngược lại cũng chắc chắn là một dạng biến dị.\n\nKết quả điều tra bằng mọi phương pháp có thể nghĩ ra cho thấy khi ma lực giảm do ngất vì kiệt ma lực, sự biến đổi từ trường đã xảy ra. Một lượng từ lực yếu ớt được phát ra tập trung quanh vùng đầu.\n\nMa lực và Gremlin có mối liên hệ mật thiết với điện.\n\nVà điện thì có mối liên hệ mật thiết với từ lực."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "魔力の変化に磁力が伴うのは、充分有り得る話だった。\n\n魔女や魔法使いは魔力を知覚しコントロールできるが、磁力は分からない。変異学科の人体実験が無ければ、魔力最大値減少時に磁場変化は発見されなかっただろう。\n\n変異学科研究室では、この磁場変化の逆再生が試みられた。\n\n頭部を中心に魔力減少時に発生する磁場変化を逆再生するように与えられれば、魔力が増大するのでは？　と考えたのだ。\n\n早速専用の実験室が作られ、磁石を集め、部屋に磁場を作り出し、学生の一人に逆再生磁場変化を与える実験が行われた。",
+      "vi_text": "Chuyện sự thay đổi ma lực đi kèm với từ lực là điều hoàn toàn có khả năng xảy ra.\n\nPhù thủy và pháp sư có thể cảm nhận và kiểm soát ma lực, nhưng lại không nhận biết được từ lực. Nếu không có thí nghiệm trên cơ thể người của Khoa Biến dị, hẳn người ta đã không thể phát hiện ra sự biến đổi từ trường khi ma lực tối đa suy giảm.\n\nTại phòng thí nghiệm Khoa Biến dị, người ta đã thử chạy ngược lại sự biến đổi từ trường này.\n\nHọ nghĩ rằng nếu tác động vào vùng đầu theo kiểu chạy ngược lại biến đổi từ trường phát sinh lúc giảm ma lực thì liệu ma lực có tăng lên hay không?\n\nNgay lập tức, một phòng thí nghiệm chuyên dụng được lập ra, họ gom nam châm, tạo ra từ trường trong phòng rồi tiến hành thí nghiệm tác động biến đổi từ trường chạy ngược lên một sinh viên."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "その結果、その学生はとんでもない目に遭った。\n\n激しい頭痛、吐き気、眩暈、幻覚、注意力の低下、失語、失認、記憶障害などなど、脳障害のフルセットを喰らったのである。\n\n実験が短時間だったおかげもあり、死には至らなかったのだが、学生は後遺症に苦しむ事になった。\n\nマイナスの成果ではあるが、確かに変化は観測された。\n\n変異学科としては更なるデータが欲しい！",
+      "vi_text": "Kết quả là sinh viên đó đã phải hứng chịu một tình cảnh kinh khủng.\n\nĐau đầu dữ dội, buồn nôn, chóng mặt, ảo giác, suy giảm khả năng tập trung, mất ngôn ngữ, mất nhận thức, rối loạn trí nhớ..., cậu ta lãnh trọn đầy đủ các loại tổn thương não.\n\nCũng nhờ thời gian thí nghiệm ngắn nên chưa đến mức mất mạng, nhưng sinh viên đó lại phải chịu đựng di chứng về sau.\n\nTuy là kết quả tiêu cực, nhưng chắc chắn đã quan sát thấy sự thay đổi.\n\nVề phía Khoa Biến dị, họ muốn có thêm dữ liệu!"
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "しかし、いくらなんでも危険すぎる。最初の実験で学生が死亡しなかったのは単なる幸運だった。変異学科の教授は我が身を使って追試を行い、後遺症で半身不随になっている。\n\n学長である大日向教授もこれには難色を示し、あまり危険な実験をしないように、というお達しがあった。魔法言語学科も初期には実験失敗でおびただしい死者を出しているから、あまり強く禁じなかったらしいが。人の事言えないもんな。\n\n変異学科が扱った二つ目の魔力最大値減少現象は、グレムリン埋め込みだ。\n\n魔物のグレムリンを体に埋め込むと、グレムリンに応じた量の魔力最大値減少が起きる。\n\nこれは魔力欠乏失神の例と違い、何日もかけてゆっくり減少が進行していくため、何がおきているのか観察しやすい。",
+      "vi_text": "Thế nhưng, dù thế nào thì việc đó cũng quá nguy hiểm. Chuyện sinh viên ở thí nghiệm đầu tiên không chết chỉ đơn thuần là nhờ may mắn. Giáo sư Khoa Biến dị đã dùng chính thân mình để thử nghiệm kiểm chứng lại, và kết quả là bị liệt nửa người do di chứng.\n\nHiệu trưởng là Giáo sư Ohinata cũng tỏ ý phản đối chuyện này và ra chỉ thị yêu cầu không tiến hành những thí nghiệm quá nguy hiểm. Có vẻ vì Khoa Ngôn ngữ Ma pháp hồi đầu cũng từng gây ra vô số ca tử vong do thí nghiệm thất bại nên cô bé cũng không cấm đoán quá gay gắt. Đâu có tư cách nói người khác mà.\n\nHiện tượng làm giảm ma lực tối đa thứ hai mà Khoa Biến dị nghiên cứu chính là cấy ghép Gremlin.\n\nKhi cấy Gremlin của ma vật vào cơ thể, lượng ma lực tối đa sẽ giảm đi một mức tương ứng với viên Gremlin đó.\n\nKhác với trường hợp ngất do kiệt ma lực, ở đây quá trình suy giảm diễn ra chậm qua nhiều ngày nên rất dễ quan sát xem chuyện gì đang xảy ra."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "グレムリン埋め込みでも、魔力欠乏失神と同じく磁場変化が観測された。\n\nしかし、その変化の仕方が魔力欠乏失神時のものと違った。\n\n変異学科は魔法医学科との取り合いの末に獲得した死刑囚を献体にして磁場の逆再生実験を行ったが、半身の痺れ、視覚障害、失神、脳内出血などが見られ、献体は死亡した。\n\n献体の確保が難しく、危険な実験は献体無しにはできないため、困った変異学科ではしばらく入手したデータの分析と、理論構築や仮説の検証が行われた。\n\n変異学科の見解としては、魔力の増減に頭部の何かが深く関わっているのは間違いない。",
+      "vi_text": "Ở trường hợp cấy ghép Gremlin cũng quan sát thấy sự biến đổi từ trường giống như lúc ngất do kiệt ma lực.\n\nTuy nhiên, cách thức biến đổi của nó lại khác với lúc ngất do kiệt ma lực.\n\nKhoa Biến dị đã dùng tử tù giành được sau cuộc tranh chấp với Khoa Y học Ma pháp làm vật thí nghiệm để thực hiện thử nghiệm chạy ngược từ trường, nhưng xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong.\n\nVì khó kiếm vật thí nghiệm mà các thí nghiệm nguy hiểm lại không thể tiến hành nếu thiếu đối tượng thử nghiệm, nên Khoa Biến dị lâm vào thế bí và đành tạm thời chuyển sang phân tích dữ liệu thu thập được, xây dựng lý thuyết và kiểm chứng giả thuyết.\n\nTheo nhận định của Khoa Biến dị, chắc chắn có thứ gì đó ở phần đầu liên quan mật thiết đến việc tăng giảm ma lực."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "根拠は「頭部磁場変化」「磁覚」「キノコ病」だ。\n\nまず、魔力欠乏失神とグレムリン埋め込みの両方で頭部を中心とした磁場変化が見られた。\n\n次に、その磁場を感じ取る「磁覚」を人は頭部に持っている。\n\n東京大学とカリフォルニア工科大学の共同研究チームが2019年に発表した論文によると、全ての人間は磁気を感じ取る能力を持っている。\n\n地磁気を感じ取る「磁覚」は渡り鳥や鮭など、長距離移動を行う習性を持つ多くの動物が持っているものだ。",
+      "vi_text": "Căn cứ là \"biến đổi từ trường vùng đầu\", \"từ giác\" và \"bệnh nấm\".\n\nĐầu tiên, ở cả hai trường hợp ngất do kiệt ma lực và cấy ghép Gremlin đều ghi nhận sự biến đổi từ trường tập trung quanh vùng đầu.\n\nTiếp theo, con người sở hữu \"từ giác\" ở phần đầu để cảm nhận từ trường đó.\n\nTheo bài báo khoa học do nhóm nghiên cứu chung giữa Đại học Tokyo và Viện Công nghệ California công bố năm 2019, tất cả con người đều có khả năng cảm nhận từ tính.\n\n\"Từ giác\" giúp cảm nhận từ trường Trái Đất là giác quan mà nhiều loài động vật có tập tính di cư đường dài như chim di trú hay cá hồi sở hữu."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "人間もごく小さなものではあるが、この磁覚を持つ。論文によれば男女３４人に対し頭部を磁気で刺激する実験を行ったところ、磁気の向きに応じて脳波が異なる反応をしめしたという。\n\nこの反応は完全な無意識下で行われ、自分が磁力を感じている事にすら気付けないほどささやかなものだ。\n\nしかし間違いなく、人は味覚・触覚・聴覚・視覚・嗅覚のどれとも違う第六の感覚、磁覚を頭部に持っている。\n\n最後にキノコ病。\n\nキノコパンデミックのキノコは必ず頭部に生えた。",
+      "vi_text": "Con người cũng có từ giác này, dù rất yếu. Theo bài báo, khi tiến hành thí nghiệm kích thích phần đầu bằng từ trường đối với 34 nam nữ, sóng não đã cho thấy những phản ứng khác nhau tùy theo hướng từ trường.\n\nPhản ứng này diễn ra hoàn toàn trong vô thức, nhỏ đến mức bản thân còn không nhận ra mình đang cảm nhận từ lực.\n\nThế nhưng không sai vào đâu được, con người sở hữu ở phần đầu một giác quan thứ sáu khác biệt hoàn toàn với vị giác, xúc giác, thính giác, thị giác hay khứu giác, đó chính là từ giác.\n\nCuối cùng là bệnh nấm.\n\nNấm trong đại dịch nấm luôn mọc trên đầu."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "ただの一例の例外もなく、頭部に。\n\nそこには必然性がある。詠唱時にも、魔力は必ず口から放出される。即ち頭部から。\n\n目に見えない魔力的に重要な何かが頭部にあるに違いない。\n\n変異学科はよくデータを検証し理論構築に勤しみ、いくつもの仮説を立てたが、とにかく献体が少ない！　磁場逆再生実験は危険すぎて、なかなかできない。\n\nそのせいで変異学科の研究は亀の歩みだった。",
+      "vi_text": "Không có lấy một trường hợp ngoại lệ nào, đều mọc ở đầu.\n\nChuyện đó có tính tất yếu của nó. Ngay cả khi niệm chú, ma lực cũng luôn phóng ra từ miệng. Tức là từ vùng đầu.\n\nChắc chắn có một thứ gì đó vô hình nhưng quan trọng về mặt ma lực nằm ở trên đầu.\n\nKhoa Biến dị rất chăm chỉ kiểm chứng dữ liệu, dốc sức xây dựng lý thuyết và đặt ra nhiều giả thuyết, nhưng vật thí nghiệm quá ít! Thí nghiệm chạy ngược từ trường lại quá nguy hiểm nên không dễ gì thực hiện được.\n\nChính vì vậy, tiến độ nghiên cứu của Khoa Biến dị chậm như rùa."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "そこにブチ込まれたのが、魔力ドラッグと、荒瀧組の下っ端捕虜５００名である。\n\n変異学科は熱狂した。\n\n三つ目の魔力最大値減少現象！\n\n使い潰しても全く心が痛まない大量の献体！\n\n激アツの新しい研究材料を使い、変異学科はずっと理論だけ温めていた何十という実験を一気に進めた。",
+      "vi_text": "Đúng lúc đó, thứ được tống thẳng vào là ma túy ma lực cùng 500 tên tù binh đàn em của Băng Arataki.\n\nKhoa Biến dị vô cùng phấn khích.\n\nHiện tượng làm giảm ma lực tối đa thứ ba!\n\nMột lượng lớn vật thí nghiệm có dùng đến kiệt sức cũng hoàn toàn không thấy áy náy!\n\nCó được nguồn nguyên liệu nghiên cứu mới cực kỳ hấp dẫn này, Khoa Biến dị lập tức triển khai một mạch hàng chục thí nghiệm mà bấy lâu nay họ chỉ ấp ủ trên lý thuyết."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "大量の献体を消費して三種類の魔力最大値減少現象を比較し、磁場逆再生時の脳障害の法則を割り出す。\n\nそれによって、脳障害を起こさず、頭部に適切な磁場変化を与え、それによって魔力最大値を増加させる魔力鍛錬法が打ち立てられたのである。\n\n変異学科が弛まぬ努力の末に発見した法則性によれば、魔力鍛錬法には磁場変化と瞑想の二つが必要だ。\n\n磁場変化は磁石で起こす。縦に立たせた棺に大量の磁石を張り付けた装置に人を入れ、棺を一定の速度でゆっくり回転させる。これによって適切な磁場変化が頭部に与えられる。\n\nだが、磁場変化だけだと不十分だ。この磁場変化は魔力を増大させるが、凄まじい脳障害に襲われる。",
+      "vi_text": "Họ tiêu tốn lượng lớn vật thí nghiệm để so sánh ba hiện tượng làm giảm ma lực tối đa, qua đó tìm ra quy luật gây tổn thương não khi chạy ngược từ trường.\n\nNhờ vậy, họ đã thiết lập được phương pháp rèn luyện ma lực: không gây tổn thương não, tác động biến đổi từ trường phù hợp lên phần đầu, qua đó làm tăng lượng ma lực tối đa.\n\nTheo quy luật mà Khoa Biến dị phát hiện ra sau nỗ lực không ngừng, phương pháp rèn luyện ma lực cần hai yếu tố là biến đổi từ trường và thiền định.\n\nBiến đổi từ trường được tạo ra bằng nam châm. Người ta đưa một người vào trong thiết bị gồm một chiếc quan tài dựng đứng có dán đầy nam châm, rồi cho chiếc quan tài đó xoay chậm với tốc độ cố định. Nhờ vậy, phần đầu sẽ nhận được sự biến đổi từ trường phù hợp.\n\nTuy nhiên, chỉ có biến đổi từ trường thôi thì chưa đủ. Sự biến đổi từ trường này làm tăng ma lực thật đấy, nhưng người thực hiện sẽ bị tổn thương não dữ dội."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "そこで瞑想が必要になる。\n\nざっくり言うと、磁場変化中に余計な事を考えていると頭がおかしくなって死ぬ。\n\nこれには色々と脳科学的な理屈はあるが、脳科学では説明のつかない未解明の現象も付随しているようで、変異学科は「理屈は分からんが、こうやれば大丈夫」という部分だけを突き止めた。\n\nそれが瞑想だ。\n\n磁場変化中には動いてはいけない（磁場の放射点がズレるから）。",
+      "vi_text": "Lúc này, thiền định trở nên cần thiết.\n\nNói đại khái thì trong lúc từ trường biến đổi mà nghĩ chuyện không đâu thì đầu óc sẽ hỏng rồi chết.\n\nChuyện này tuy có nhiều lý giải về mặt khoa học thần kinh, nhưng dường như cũng đi kèm những hiện tượng chưa thể giải thích bằng khoa học não bộ, thế nên Khoa Biến dị chỉ tìm ra phần \"tuy không rõ lý do, nhưng cứ làm thế này là ổn\".\n\nĐó chính là thiền định.\n\nTrong lúc từ trường biến đổi, tuyệt đối không được cử động (vì điểm phát từ trường sẽ bị lệch)."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "そして、何も考えてはいけない。\n\n意識を無にするのだ。「明鏡止水」とか「無我の境地」とか呼ばれる、何も考えず心を鎮めた状態にならなければならない。\n\n少しでも心を乱したり、何か考えたりすると、それが脳に現れ、脳障害の原因になる。\n\nかなり厳しい要求に思えるが、この瞑想は訓練によって誰でも習得できるし、訓練しなくてもできる人もいる。\n\n瞑想講師として大学に招聘された高僧は一発で瞑想状態に入り、何一つ脳障害を負う事なく、ケロリとして魔力を増大させた。変異学科の教授も一発成功させた。",
+      "vi_text": "Và cũng không được nghĩ bất cứ điều gì.\n\nPhải đưa ý thức về trạng thái trống rỗng. Tức là phải đạt tới trạng thái tĩnh tâm không suy nghĩ gì, thường được gọi là \"tâm lặng như nước\" hay \"cảnh giới vô ngã\".\n\nChỉ cần tâm trí hơi xao động hoặc nghĩ đến chuyện gì đó, điều ấy sẽ biểu hiện lên não bộ và trở thành nguyên nhân gây tổn thương não.\n\nNghe có vẻ là yêu cầu khá khắt khe, nhưng trạng thái thiền định này ai cũng có thể luyện tập để thành thạo, thậm chí có người không cần luyện cũng làm được.\n\nVị cao tăng được trường đại học mời về làm giảng viên hướng dẫn thiền định đã lập tức bước vào trạng thái thiền ngay lần đầu tiên, tỉnh bơ tăng ma lực mà không chịu bất kỳ tổn thương não nào. Giáo sư Khoa Biến dị cũng thành công ngay phát đầu."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "変異学科研究室の学生たちは個人差があるが、３～２０日ぐらいで瞑想状態に入れるようになり、全員脳にダメージを負う事なく魔力を増大させた。\n\nもしも磁場逆再生の途中で瞑想状態が切れても、脳障害の前兆としてだんだん頭痛が酷くなってくるので、頭痛を感じてからすぐ中断すれば害は出ない。\n\nただし、瞑想しても完璧にダメージを回避できるわけではないので、一回魔力鍛錬をやったら２４時間は間を空けるのが望ましい、というのが医学的見解である。連続で行うと脳障害の危険が高まる。\n\n魔力鍛錬は一日一度、というわけだ。\n\n魔力鍛錬は適切な磁場の構築と運用が求められ、瞑想スキルも必須だ。",
+      "vi_text": "Các sinh viên trong phòng thí nghiệm Khoa Biến dị tuy có khác biệt tùy từng người, nhưng mất khoảng 3 đến 20 ngày là vào được trạng thái thiền, và tất cả đều đã tăng được ma lực mà không bị tổn hại gì ở não.\n\nGiả sử giữa chừng quá trình chạy ngược từ trường mà trạng thái thiền bị đứt quãng, cơn đau đầu sẽ dần nặng lên như dấu hiệu báo trước của tổn thương não, nên chỉ cần dừng ngay khi thấy đau đầu thì sẽ không gây hại gì.\n\nTuy nhiên, vì dù có thiền định cũng không thể né tránh hoàn toàn tổn thương, nên theo nhận định y khoa, sau mỗi lần rèn luyện ma lực cần nghỉ cách quãng 24 tiếng. Nếu thực hiện liên tục, nguy cơ tổn thương não sẽ tăng cao.\n\nNghĩa là mỗi ngày chỉ rèn luyện ma lực một lần.\n\nViệc rèn luyện ma lực đòi hỏi phải thiết lập và vận hành từ trường phù hợp, đồng thời kỹ năng thiền định cũng là điều kiện bắt buộc."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "誰でも簡単にできるものではない。\n\nしかし、設備があり、瞑想スキルを修得すれば、難しくはあるが誰でもできる。\n\n魔力鍛錬は一度の磁場逆再生で0.2K魔力最大値を増大させる事ができる。\n\nこの数値には個人差がない。魔女や魔法使いでも魔力を増大させられるかはまだ不明だ。東京魔女集会で瞑想できる奴が誰もいないから（早速トレーニング中の人はいる）。\n\n魔力の増大に上限があるかどうか、つまりここまでは成長するけどそれ以上は無理、という頭打ちラインがあるかも、まだ分かっていない。",
+      "vi_text": "Đây không phải chuyện ai cũng làm được dễ dàng.\n\nThế nhưng, chỉ cần có thiết bị và nắm vững kỹ năng thiền định, thì tuy khó nhưng ai cũng làm được.\n\nMỗi lần chạy ngược từ trường để rèn luyện ma lực có thể làm tăng ma lực tối đa thêm 0.2K.\n\nCon số này không khác biệt giữa từng cá nhân. Còn chuyện phù thủy hay pháp sư có tăng được ma lực hay không thì vẫn chưa rõ. Vì trong Hội Đồng Phù Thủy Tokyo không có ai biết thiền cả (tuy nhiên đã có người lập tức bắt đầu tập luyện rồi).\n\nChuyện việc tăng ma lực có giới hạn trên hay không, tức là có mức trần kiểu chỉ tăng tới đây chứ không thể hơn nữa hay không, hiện vẫn chưa rõ."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "とりあえず変異学科の生徒たちは全員五回の瞑想を済ませ、まだ誰も成長が止まっていないから、誰でも最低1Kは伸ばせると考えて良さそうである。\n\n特殊な事例として、魔獣使いはこの魔力鍛錬法で魔力最大値を伸ばせないと分かっている。魔力最大値が伸びる代わりに、埋め込んだグレムリンがほんの少し肥大化するのだそうだ。面白い現象だ。\n\nでも、その理屈だと俺は魔力鍛錬できない。しようとすると面倒な手順が要る。\n\n俺は火蜥蜴グレムリンを左手甲に埋め込んでいる。手先の動きを邪魔しないように気を付けてベストな位置に埋め込んであるから、肥大化して大きさが変わると器用さに支障が出る。\n\n理論的には一度埋め込んだグレムリンを摘出して、魔力鍛錬で魔力を増やし、またグレムリンを埋め込めば魔力を増やせる。実際、変異学科の学生の一人である魔獣使い（フクロスズメ飼育者）がその方法で魔力を増やせたそうだ。",
+      "vi_text": "Trước mắt, tất cả học viên Khoa Biến dị đều đã hoàn thành năm lần thiền và chưa có ai bị chững lại cả, nên có thể coi như ai cũng tăng được tối thiểu 1K.\n\nCó một trường hợp đặc biệt đã được xác nhận là Ma Thú Sư không thể dùng phương pháp rèn luyện ma lực này để tăng ma lực tối đa. Nghe nói thay vì tăng ma lực tối đa, viên Gremlin cấy trong người lại phình to ra một chút. Một hiện tượng thú vị thật.\n\nNhưng theo lý thuyết đó thì tôi không thể rèn luyện ma lực được. Nếu muốn làm thì phải qua những bước rất phức tạp.\n\nTôi cấy Gremlin kỳ giông lửa vào mu bàn tay trái. Do đã cẩn thận cấy ở vị trí tốt nhất để không vướng cử động đầu ngón tay, nên nếu nó phình to làm thay đổi kích thước thì sẽ gây trở ngại cho sự khéo léo.\n\nVề mặt lý thuyết, nếu lấy viên Gremlin đã cấy ra một lần, dùng phương pháp rèn luyện ma lực để tăng ma lực, rồi cấy lại Gremlin vào người thì vẫn tăng được ma lực. Thực tế, nghe nói có một Ma Thú Sư là sinh viên Khoa Biến dị (người nuôi chim sẻ túi) đã tăng được ma lực bằng cách đó."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "が、グレムリンを引っこ抜いている間、火蜥蜴たちとの絆が切れてしまう。\n\n俺は火蜥蜴グレムリン移植で45Kぐらい魔力を減らした。一日0.2Kの魔力鍛錬で減った分の魔力を戻すだけで半年以上かかる。\n\n半年も火蜥蜴たちと触れ合えないなんてあり得ないぞ。\n\nその間、誰が餌をやるんだ？　誰が鱗を磨いてやるんだ？　お腹をぷにぷにできないし、一緒に散歩もできない。\n\n耐えられん。無理。",
+      "vi_text": "Nhưng trong khoảng thời gian rút Gremlin ra, mối liên kết với đám kỳ giông lửa sẽ bị cắt đứt.\n\nTôi đã mất khoảng 45K ma lực khi cấy ghép Gremlin kỳ giông lửa. Chỉ riêng việc bù lại phần ma lực bị giảm đó bằng cách rèn luyện 0.2K mỗi ngày đã mất hơn nửa năm rồi.\n\nChuyện suốt nửa năm không được tiếp xúc với đám kỳ giông lửa là điều không thể xảy ra.\n\nTrong thời gian đó, ai sẽ cho chúng ăn? Ai sẽ đánh bóng vảy cho chúng? Tôi sẽ không thể nắn cái bụng mềm mềm của chúng, cũng không thể đi dạo cùng chúng được.\n\nKhông chịu nổi. Không làm được."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "一応、瞑想は習得しておきたい。\n\n大日向教授から送られてきた資料を参考に、七本の杖を作って有り余っている金で磁石を買い集め、家に瞑想室も作ってみよう。複雑な磁場が作り出す魔法的意味を持つ磁力線は杖を作る上で参考になりそうだし。\n\nしかし俺が魔力鍛錬で魔力を増やす事はないだろう。\n\n人間は魔力が少ない。発音的には唱えられるが、魔力が足りなくて使えない魔法は多い。\n\n魔力鍛錬法はその魔力量の壁を打ち崩せる、途轍もなく重要な発見だ。",
+      "vi_text": "Dù sao thì tôi cũng muốn học cho được cách thiền định.\n\nTham khảo tài liệu do Giáo sư Ohinata gửi tới, tôi thử dùng số tiền dư dả nhờ làm bảy cây trượng để mua gom nam châm, làm thêm cả phòng thiền ở nhà xem sao. Đường sức từ mang ý nghĩa ma pháp do từ trường phức tạp tạo ra trông cũng có ích cho việc chế tạo trượng nữa.\n\nThế nhưng chắc tôi sẽ không dùng phương pháp rèn luyện ma lực để tăng ma lực đâu.\n\nCon người có ít ma lực. Có rất nhiều ma pháp tuy về mặt phát âm thì niệm được, nhưng lại không đủ ma lực để sử dụng.\n\nPhương pháp rèn luyện ma lực là một phát hiện quan trọng đến mức phi thường, có thể phá vỡ bức tường giới hạn lượng ma lực đó."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "今回研究が発表された事により、これから磁場逆再生機構は増産され、瞑想習得者が増えていくだろう。\n\n現状は研究室レベルで安全性が確認され、データが採られているに過ぎない。\n\n東京に住む二百万人を超える市民たちが魔力鍛錬を始めればデータが飛躍的に増えるし、きっと新たに分かっていく事もある。\n\n何も分からないとしても、誰でも最低1Kの魔力を増やせるのはほぼ確かだ。\n\nつまり今まで射撃魔法基幹呪文撃てア゛ーすら使えなかった人が、魔法を使えるようになる。",
+      "vi_text": "Nhờ công bố nghiên cứu lần này, sắp tới cơ chế chạy ngược từ trường sẽ được sản xuất hàng loạt, và số người học được thiền định cũng sẽ tăng lên.\n\nHiện tại mới chỉ dừng ở mức xác nhận độ an toàn và thu thập dữ liệu trong phạm vi phòng thí nghiệm.\n\nNếu hơn hai triệu người dân sinh sống tại Tokyo bắt đầu rèn luyện ma lực, lượng dữ liệu sẽ tăng vọt, và chắc chắn sẽ có thêm những điều mới được làm sáng tỏ.\n\nDù không phát hiện thêm được gì mới đi nữa, gần như chắc chắn ai cũng có thể tăng tối thiểu 1K ma lực.\n\nNói cách khác, những người từ trước đến nay ngay cả câu thần chú then chốt của ma pháp xạ kích \"Bắn đi (A-a-a)\" cũng không dùng nổi, giờ đây sẽ sử dụng được ma pháp."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 233,
+      "jp_text": "人類は、鍛錬さえすれば全員魔法を使えるようになったのだ。\n\n新時代の幕開けだ。\n\n魔力鍛錬をひたすら続け、1万Kぐらいの超絶魔力を手に入れる元一般人も現れるかも知れない！　胸が熱くなる。\n\n俺は魔力鍛錬が事実上できないから、このビッグウェーブに乗る事はできない。\n\nだが、ビッグウェーブに乗る人々に向けて何かする事はできそう。\n\n魔力鍛錬理論を応用して、何か新しい魔法杖を作れないか考えてみよう……",
+      "vi_text": "Chỉ cần rèn luyện, toàn thể nhân loại đều đã có thể sử dụng ma pháp.\n\nKỷ nguyên mới đã bắt đầu.\n\nBiết đâu sẽ xuất hiện cả những người vốn là dân thường nhưng kiên trì rèn luyện ma lực để sở hữu lượng ma lực khổng lồ cỡ 10.000K! Nghĩ thôi đã thấy phấn chấn trong lòng.\n\nTôi trên thực tế không thể rèn luyện ma lực, nên không thể bắt kịp làn sóng lớn này được.\n\nNhưng có vẻ tôi vẫn có thể làm gì đó hướng tới những người đang bắt kịp làn sóng lớn này.\n\nThử nghĩ xem liệu có thể ứng dụng lý thuyết rèn luyện ma lực để chế tạo một cây trượng ma pháp mới nào đó không nhỉ..."
+    }
+  ]
+}

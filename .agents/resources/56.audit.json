@@ -1,0 +1,111 @@
+{
+  "agent": "novel-editor",
+  "chapter": 56,
+  "summary": "Bản dịch Chương 56 bám sát nghĩa gốc, chuẩn thuật ngữ và giữ tốt giọng văn giải thích điềm tĩnh của Kenshi. Chỉ cần tinh giản thêm một số chỗ bồi từ nối, lặp ý, thành ngữ sáo hoặc trật tự dịch chữ để câu văn gãy gọn 1:1 hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 25,
+      "current_text": "Khoa Biến dị không tạo ra thành tựu nào đặc biệt nổi bật, nhưng chỉ là chưa dẫn tới kết quả thôi, chứ họ vẫn luôn kiên trì tích lũy dữ liệu suốt từ đó đến nay.",
+      "proposed_text": "Khoa Biến dị không tạo ra thành tựu nào đặc biệt nổi bật, nhưng chỉ là chưa dẫn tới kết quả thôi, chứ họ vẫn luôn kiên trì tích lũy dữ liệu.",
+      "reason": "Bồi thừa cụm \"suốt từ đó đến nay\" không có trong bản gốc (`ずーっと` đã được thể hiện qua \"vẫn luôn\").",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 47,
+      "current_text": "Kết quả điều tra bằng mọi phương pháp có thể nghĩ ra cho thấy khi ma lực giảm do ngất vì kiệt ma lực, sự biến đổi từ trường đã xảy ra. Một lượng từ lực yếu ớt được phát ra tập trung quanh vùng đầu.",
+      "proposed_text": "Kết quả điều tra bằng mọi phương pháp có thể nghĩ ra cho thấy khi ma lực giảm do ngất vì kiệt ma lực, sự biến đổi từ trường đã xảy ra. Một lượng từ lực rất yếu phát ra tập trung quanh vùng đầu.",
+      "reason": "Dùng tính từ \"yếu ớt\" mang sắc thái cảm xúc không phù hợp với thuật ngữ vật lý `微弱な磁力` (từ lực rất yếu), đồng thời bỏ cấu trúc bị động \"được phát ra\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 63,
+      "current_text": "Kết quả là sinh viên đó đã phải hứng chịu một tình cảnh kinh khủng.",
+      "proposed_text": "Kết quả là sinh viên đó đã gặp phải chuyện kinh khủng.",
+      "reason": "Cụm \"đã phải hứng chịu một tình cảnh kinh khủng\" diễn đạt dài dòng và gượng ép so với `とんでもない目に遭った`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 65,
+      "current_text": "Đau đầu dữ dội, buồn nôn, chóng mặt, ảo giác, suy giảm khả năng tập trung, mất ngôn ngữ, mất nhận thức, rối loạn trí nhớ..., cậu ta lãnh trọn đầy đủ các loại tổn thương não.",
+      "proposed_text": "Đau đầu dữ dội, buồn nôn, chóng mặt, ảo giác, suy giảm khả năng tập trung, mất ngôn ngữ, mất nhận thức, rối loạn trí nhớ..., cậu ta lãnh trọn bộ tổn thương não.",
+      "reason": "Bồi thừa chữ \"đầy đủ các loại\" gây lặp ý với \"trọn\" (`フルセット` chỉ cần dịch gọn là \"trọn bộ\").",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 73,
+      "current_text": "Thế nhưng, dù thế nào thì việc đó cũng quá nguy hiểm. Chuyện sinh viên ở thí nghiệm đầu tiên không chết chỉ đơn thuần là nhờ may mắn. Giáo sư Khoa Biến dị đã dùng chính thân mình để thử nghiệm kiểm chứng lại, và kết quả là bị liệt nửa người do di chứng.",
+      "proposed_text": "Thế nhưng, dù thế nào thì việc đó cũng quá nguy hiểm. Chuyện sinh viên ở thí nghiệm đầu tiên không chết chỉ đơn thuần là nhờ may mắn. Giáo sư Khoa Biến dị đã dùng chính thân mình để thử nghiệm lại, rồi bị liệt nửa người do di chứng.",
+      "reason": "Bồi thêm từ nối giải thích \"và kết quả là\" không có trong bản gốc và lặp ý \"thử nghiệm kiểm chứng lại\" cho `追試`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 87,
+      "current_text": "Khoa Biến dị đã dùng tử tù giành được sau cuộc tranh chấp với Khoa Y học Ma pháp làm vật thí nghiệm để thực hiện thử nghiệm chạy ngược từ trường, nhưng xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong.",
+      "proposed_text": "Khoa Biến dị dùng tử tù giành được sau cuộc tranh chấp với Khoa Y học Ma pháp làm vật thí nghiệm để thử nghiệm chạy ngược từ trường, nhưng xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi vật thí nghiệm tử vong.",
+      "reason": "Bản dịch bỏ sót chủ ngữ `献体は` ở vế cuối (\"rồi tử vong\") gây nhập nhằng chủ ngữ, đồng thời cắt từ thừa \"đã\", \"thực hiện\" để giữ câu gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 89,
+      "current_text": "Vì khó kiếm vật thí nghiệm mà các thí nghiệm nguy hiểm lại không thể tiến hành nếu thiếu đối tượng thử nghiệm, nên Khoa Biến dị lâm vào thế bí và đành tạm thời chuyển sang phân tích dữ liệu thu thập được, xây dựng lý thuyết và kiểm chứng giả thuyết.",
+      "proposed_text": "Vì khó kiếm vật thí nghiệm mà các thí nghiệm nguy hiểm lại không thể tiến hành nếu thiếu đối tượng thử nghiệm, nên Khoa Biến dị gặp khó khăn và tạm thời phân tích dữ liệu thu thập được, xây dựng lý thuyết và kiểm chứng giả thuyết.",
+      "reason": "Tự chèn thành ngữ \"lâm vào thế bí\" và từ bồi \"và đành\", \"chuyển sang\" cho động từ đơn giản `困った` (gặp khó khăn).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 8,
+      "line_approx": 151,
+      "current_text": "Trong lúc từ trường biến đổi, tuyệt đối không được cử động (vì điểm phát từ trường sẽ bị lệch).",
+      "proposed_text": "Trong lúc từ trường biến đổi, không được cử động (vì điểm phát từ trường sẽ bị lệch).",
+      "reason": "Bồi thừa phó từ nhấn mạnh \"tuyệt đối\" không có trong bản gốc (`動いてはいけない`).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 161,
+      "current_text": "Vị cao tăng được trường đại học mời về làm giảng viên hướng dẫn thiền định đã lập tức bước vào trạng thái thiền ngay lần đầu tiên, tỉnh bơ tăng ma lực mà không chịu bất kỳ tổn thương não nào. Giáo sư Khoa Biến dị cũng thành công ngay phát đầu.",
+      "proposed_text": "Vị cao tăng được trường đại học mời về làm giảng viên thiền định đã vào trạng thái thiền ngay lần đầu, tỉnh bơ tăng ma lực mà không chịu bất kỳ tổn thương não nào. Giáo sư Khoa Biến dị cũng thành công ngay phát đầu.",
+      "reason": "Diễn đạt dài dòng và lặp ý: bồi thừa \"hướng dẫn\", \"bước\" và lặp cả \"lập tức\" lẫn \"ngay lần đầu tiên\" cho một cụm `一発で`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 179,
+      "current_text": "Con số này không khác biệt giữa từng cá nhân. Còn chuyện phù thủy hay pháp sư có tăng được ma lực hay không thì vẫn chưa rõ. Vì trong Hội Đồng Phù Thủy Tokyo không có ai biết thiền cả (tuy nhiên đã có người lập tức bắt đầu tập luyện rồi).",
+      "proposed_text": "Con số này không khác biệt giữa từng cá nhân. Còn chuyện phù thủy hay pháp sư có tăng được ma lực hay không thì vẫn chưa rõ. Vì trong Hội Đồng Phù Thủy Tokyo không có ai biết thiền cả (đã có người lập tức bắt đầu tập luyện rồi).",
+      "reason": "Tự chèn liên từ \"tuy nhiên\" trong ngoặc đơn khi bản gốc không có.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 227,
+      "current_text": "Biết đâu sẽ xuất hiện cả những người vốn là dân thường nhưng kiên trì rèn luyện ma lực để sở hữu lượng ma lực khổng lồ cỡ 10.000K! Nghĩ thôi đã thấy phấn chấn trong lòng.",
+      "proposed_text": "Biết đâu sẽ xuất hiện cả những người vốn là dân thường nhưng kiên trì rèn luyện ma lực để sở hữu lượng ma lực khổng lồ cỡ 10.000K! Lòng thấy phấn chấn.",
+      "reason": "Bồi thừa cụm \"Nghĩ thôi đã\" không có trong câu gốc ngắn gọn `胸が熱くなる。`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 229,
+      "current_text": "Tôi trên thực tế không thể rèn luyện ma lực, nên không thể bắt kịp làn sóng lớn này được.",
+      "proposed_text": "Trên thực tế, tôi không thể rèn luyện ma lực nên không thể bắt kịp làn sóng lớn này được.",
+      "reason": "Dịch theo trật tự từ tiếng Nhật (\"Tôi trên thực tế\") gây gượng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 13,
+      "line_approx": 231,
+      "current_text": "Nhưng có vẻ tôi vẫn có thể làm gì đó hướng tới những người đang bắt kịp làn sóng lớn này.",
+      "proposed_text": "Nhưng có vẻ tôi vẫn có thể làm gì đó cho những người đang bắt kịp làn sóng lớn này.",
+      "reason": "Dùng cụm từ dịch sát chữ \"hướng tới\" (`に向けて`) nghe khô cứng, thay bằng \"cho\" tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

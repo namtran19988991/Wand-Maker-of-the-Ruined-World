@@ -1,0 +1,124 @@
+{
+  "chapter": 56,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật, dã thú",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ sinh viên, lũ kỳ giông, lũ người",
+      "mandatory_plain_vietnamese": "các sinh viên, đám kỳ giông lửa, người dân",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, và, đồng thời",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm, toan thử",
+      "mandatory_plain_vietnamese": "định làm, tính làm, thử làm, chuẩn bị làm",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "深い",
+      "ai_risk_escalation": "thâm sâu, kháng hàn, dôi dư",
+      "mandatory_plain_vietnamese": "sâu sắc, mật thiết, sâu",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "胸",
+      "ai_risk_escalation": "cõi lòng rạo rực đến nhường này, khôn nguôi",
+      "mandatory_plain_vietnamese": "trong lòng thấy phấn chấn, thấy nóng ran trong lòng",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "その変異の原理を解明できれば、人工的に魔女や魔法使いを作り出したり、動物の魔物化を阻止したりできる。かも知れない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc điều kiện + 2 vế liệt kê, đồng thời giữ nguyên nhịp ngắt câu ngắn cuối đoạn để bảo toàn sắc thái ngập ngừng 1:1 của tác giả.",
+      "locked_vietnamese": "Nếu làm sáng tỏ được nguyên lý biến dị đó, ta có thể tạo ra phù thủy hay pháp sư nhân tạo, hoặc ngăn chặn việc động vật biến thành ma vật. Cũng có thể lắm."
+    },
+    {
+      "jp_sentence": "早速専用の実験室が作られ、磁石を集め、部屋に磁場を作り出し、学生の一人に逆再生磁場変化を与える実験が行われた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên chuỗi 4 mệnh đề trần thuật nối tiếp nhau theo trình tự thời gian, không tự ý thêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Ngay lập tức, một phòng thí nghiệm chuyên dụng được lập ra, họ gom nam châm, tạo ra từ trường trong phòng rồi tiến hành thí nghiệm tác động biến đổi từ trường chạy ngược lên một sinh viên."
+    },
+    {
+      "jp_sentence": "この反応は完全な無意識下で行われ、自分が磁力を感じている事にすら気付けないほどささやかなものだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Khóa nguyên 2 vế câu giải thích khoa học ngắn gọn, không chèn phó từ nhấn mạnh thừa.",
+      "locked_vietnamese": "Phản ứng này diễn ra hoàn toàn trong vô thức, nhỏ đến mức bản thân còn không nhận ra mình đang cảm nhận từ lực."
+    },
+    {
+      "jp_sentence": "ざっくり言うと、磁場変化中に余計な事を考えていると頭がおかしくなって死ぬ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ giọng văn tóm tắt thẳng thắn, đời thường của nhân vật chính, không thêm từ láy hoặc diễn giải dài dòng.",
+      "locked_vietnamese": "Nói đại khái thì trong lúc từ trường biến đổi mà nghĩ chuyện không đâu thì đầu óc sẽ hỏng rồi chết."
+    },
+    {
+      "jp_sentence": "俺は火蜥蜴グレムリンを左手甲に埋め込んでいる。手先の動きを邪魔しないように気を付けてベストな位置に埋め込んであるから、肥大化して大きさが変わると器用さに支障が出る。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ đúng nhịp 2 câu giải thích thực tế của người thợ thủ công, bảo toàn quan hệ nhân quả 1:1.",
+      "locked_vietnamese": "Tôi cấy Gremlin kỳ giông lửa vào mu bàn tay trái. Do đã cẩn thận cấy ở vị trí tốt nhất để không vướng cử động đầu ngón tay, nên nếu nó phình to làm thay đổi kích thước thì sẽ gây trở ngại cho sự khéo léo."
+    },
+    {
+      "jp_sentence": "耐えられん。無理。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Áp dụng ngoại lệ 3 Mục 11 (Staccato Thought Fragments): Giữ nguyên 2 câu độc thoại cụt ngắn gọn để giữ đúng phản ứng dứt khoát của nhân vật.",
+      "locked_vietnamese": "Không chịu nổi. Không làm được."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "俺の好みを分かっているナイスなオコジョは、魔力鍛錬法やその発見経緯について書類にまとめて奥多摩に送ってくれた。",
+      "zero_padding_check": "Không thêm thán từ hay từ đệm ca ngợi; dịch sát 'ナイスなオコジョ' là 'cô bé chồn tuyết tuyệt vời'.",
+      "plain_verb_check": "Dùng động từ thường 'tổng hợp', 'gửi tới' thay cho từ Hán-Việt nặng nề.",
+      "length_ceiling_target": "38 từ tiếng Việt, giữ đúng dung lượng thông tin bản gốc (54 ký tự JP).",
+      "locked_vietnamese": "Cô bé chồn tuyết tuyệt vời hiểu rõ sở thích của tôi đã tổng hợp về phương pháp rèn luyện ma lực và quá trình phát hiện ra nó thành tài liệu rồi gửi tới Okutama cho tôi."
+    },
+    {
+      "scene_block_id": 4,
+      "jp_sentence": "戦闘学科では各地の警備隊の実戦データを元に軍事教育が行われ、魔術師戦闘を洗練すると共に毎年何十人という数の腕利き魔術師を輩出している。",
+      "zero_padding_check": "Không thêm từ nối giải thích hay phó từ chỉ mức độ.",
+      "plain_verb_check": "Dùng 'hoàn thiện', 'đào tạo ra', 'tài giỏi' thay cho từ Hán-Việt sách vở.",
+      "length_ceiling_target": "41 từ tiếng Việt, khớp 1:1 với 67 ký tự JP.",
+      "locked_vietnamese": "Tại Khoa Chiến đấu, việc huấn luyện quân sự được thực hiện dựa trên dữ liệu thực chiến của đội cảnh vệ các nơi, vừa hoàn thiện lối chiến đấu của ma thuật sư vừa đào tạo ra hàng chục ma thuật sư tài giỏi mỗi năm."
+    },
+    {
+      "scene_block_id": 16,
+      "jp_sentence": "変異学科は魔法医学科との取り合いの末に獲得した死刑囚を献体にして磁場の逆再生実験を行ったが、半身の痺れ、視覚障害、失神、脳内出血などが見られ、献体は死亡した。",
+      "zero_padding_check": "Loại bỏ mọi trạng từ bình luận cảm xúc, liệt kê khách quan đúng các triệu chứng y khoa.",
+      "plain_verb_check": "Dùng 'giành được', 'vật thí nghiệm', 'tử vong' mộc mạc đúng báo cáo.",
+      "length_ceiling_target": "46 từ tiếng Việt, tương đương 79 ký tự JP.",
+      "locked_vietnamese": "Khoa Biến dị đã dùng tử tù giành được sau cuộc tranh chấp với Khoa Y học Ma pháp làm vật thí nghiệm để thực hiện thử nghiệm chạy ngược từ trường, nhưng xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong."
+    },
+    {
+      "scene_block_id": 35,
+      "jp_sentence": "大日向教授から送られてきた資料を参考に、七本の杖を作って有り余っている金で磁石を買い集め、家に瞑想室も作ってみよう。複雑な磁場が作り出す魔法的意味を持つ磁力線は杖を作る上で参考になりそうだし。",
+      "zero_padding_check": "Không thêm 'chứ bộ' ở cuối câu cho 'だし', dùng 'nữa' gọn gàng.",
+      "plain_verb_check": "Dùng 'mua gom', 'dư dả', 'có ích' thay cho từ Hán-Việt cầu kỳ.",
+      "length_ceiling_target": "57 từ tiếng Việt, tương ứng 95 ký tự JP.",
+      "locked_vietnamese": "Tham khảo tài liệu do Giáo sư Ohinata gửi tới, tôi thử dùng số tiền dư dả nhờ làm bảy cây trượng để mua gom nam châm, làm thêm cả phòng thiền ở nhà xem sao. Đường sức từ mang ý nghĩa ma pháp do từ trường phức tạp tạo ra trông cũng có ích cho việc chế tạo trượng nữa."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

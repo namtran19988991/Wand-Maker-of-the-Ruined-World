@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 54,
+  "summary": "Bản dịch Chương 54 đã bám sát ý gốc, sạch từ cấm và tuân thủ tốt quy chuẩn danh xưng cũng như ALL CAPS. Chỉ còn một vài chỗ rải rác bị đệm từ 'luôn', lỗi kết hợp từ và cấu trúc bị động dịch máy cần gọt gọn để sát ngữ khí bản gốc hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 101,
+      "current_text": "\"Đừng có đùa! Anh có hiểu cảm giác của tôi lúc gửi Kei-chan ở bệnh viện rồi về Okutama xem tình hình không hả!? Cho đến lúc nghe Fuyou kể tôi cứ tưởng anh bị bắt cóc rồi đấy! Suýt thì đứng tim luôn rồi! Đồ ngốc! Đồ đại ngốc!\"",
+      "proposed_text": "\"Đừng có đùa! Anh có hiểu cảm giác của tôi lúc gửi Kei-chan ở bệnh viện rồi về Okutama xem tình hình không hả!? Cho đến lúc nghe Fuyou kể tôi cứ tưởng anh bị bắt cóc rồi đấy! Suýt thì đứng tim! Đồ ngốc! Đồ đại ngốc!\"",
+      "reason": "Cắt bỏ cụm trợ từ đệm thừa 'luôn rồi' sau 'Suýt thì' trong câu 'Suýt thì đứng tim luôn rồi!' (bản gốc JP '心臓が止まるかと！' không có từ đệm này).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 107,
+      "current_text": "Hiyori định tát tôi nhưng vào phút chót lý trí kịp giữ lại, bàn tay dừng sát bên má. Dù vậy tôi vẫn bị luồng khí đẩy ra đập trúng, đầu tôi bị rung mạnh bởi cú va đập còn nặng hơn cả cái tát bình thường.",
+      "proposed_text": "Hiyori định tát tôi nhưng vào phút chót lý trí kịp giữ lại, bàn tay dừng sát bên má. Dù vậy tôi vẫn bị luồng khí đẩy ra đập trúng, chấn động còn mạnh hơn cả cái tát bình thường làm đầu tôi lắc mạnh.",
+      "reason": "Sửa cấu trúc bị động dịch máy 'đầu tôi bị rung mạnh bởi cú va đập' (lặp 'bị ... bởi' và lặp đại từ 'tôi') về câu chủ động gọn gàng, khớp nghĩa gốc '並のビンタよりキツイ衝撃で頭が揺さぶられる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 127,
+      "current_text": "\"LẦN SAU!? Anh định làm lại nữa hả!? ANH ĐẤY!!\"",
+      "proposed_text": "\"LẦN SAU!? Anh định làm lại nữa hả!? ANH NÀY!!\"",
+      "reason": "Thay cụm dịch chữ gượng 'ANH ĐẤY!!' (dịch thô từ 'お前ーッ！') bằng cách gọi trách móc tự nhiên hơn trong khẩu ngữ tiếng Việt là 'ANH NÀY!!'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 147,
+      "current_text": "\"Ừm. Này nhé, người ngoài như tôi nói thì không có sức thuyết phục nhưng chuyện Lam Phù Thủy bảo bọc thái quá là thật đấy. Oori không phải bảo vật. Là bạn bè đúng không...? Cứ khăng khăng cất kỹ vào rồi ngăn cản việc bản thân cậu ấy muốn làm là không tốt đâu...\"",
+      "proposed_text": "\"Ừm. Này nhé, người ngoài như tôi nói thì không có sức thuyết phục nhưng chuyện Lam Phù Thủy bảo bọc quá mức là thật đấy. Oori không phải bảo vật. Là bạn bè đúng không...? Cứ cất kỹ vào rồi ngăn cản việc bản thân cậu ấy muốn làm là không tốt đâu...\"",
+      "reason": "Cắt bỏ từ láy tự bịa 'khăng khăng' làm lệch sắc thái gốc '大切に仕舞い込もうとして' (nâng niu cất kỹ vào, không phải cứng đầu khăng khăng), đồng thời hạ từ Hán-Việt 'thái quá' về từ đời thường 'quá mức'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 159,
+      "current_text": "\"Đó là vấn đề ở chỗ có thấy thông suốt hay không. Cô hãy nghe Oori nói nhiều hơn, hiểu suy nghĩ với ý kiến của cậu ấy hơn đi. Nếu cậu ấy hiểu được rằng Lam Phù Thủy cũng mong Oori đừng hành động vì chính cậu ấy nhiều ngang với việc Oori muốn hành động vì bạn bè, thì chắc Oori đã không đi đâu...\"",
+      "proposed_text": "\"Đó là vấn đề ở chỗ có thấy thông suốt hay không. Cô hãy nghe Oori nói nhiều hơn, hiểu suy nghĩ với ý kiến của cậu ấy hơn đi. Nếu cậu ấy hiểu rằng Lam Phù Thủy cũng vì Oori mà mong cậu ấy đừng hành động chẳng kém gì việc Oori muốn hành động vì bạn bè, thì chắc Oori đã không đi đâu...\"",
+      "reason": "Sửa trật tự dịch máy gây hiểu nhầm ở cụm 'mong Oori đừng hành động vì chính cậu ấy' (đảo 'vì Oori' lên đúng vị trí chỉ mục đích của Lam Phù Thủy), thay 'nhiều ngang với' thành 'chẳng kém gì' và cắt bỏ chữ 'được' thừa trong 'hiểu được rằng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 169,
+      "current_text": "\"Với lại nhé, nhờ Oori chịu đến mà tôi mới được làm cho cây trượng. Nhờ được làm cây trượng mà tôi mới cứu được Giáo sư Ohinata... Cũng nhờ may mắn nữa nhưng Oori và Lam Phù Thủy đã thật sự giúp đỡ lẫn nhau, hợp lực đối đầu với băng Arataki...",
+      "proposed_text": "\"Với lại nhé, nhờ Oori đến mà tôi mới được làm cho cây trượng. Nhờ được làm cây trượng mà tôi mới cứu được Giáo sư Ohinata... Cũng nhờ may mắn nữa nhưng Oori và Lam Phù Thủy đã thật sự giúp đỡ lẫn nhau, hợp lực đối đầu với băng Arataki...",
+      "reason": "Cắt bỏ chữ 'chịu' thêm thắt trong 'nhờ Oori chịu đến' (bản gốc JP chỉ là '大利が来てくれたおかげで', không có hàm ý Oori miễn cưỡng mới chịu đến).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 171,
+      "current_text": "Tấm lòng của Oori rất tốt bụng và tuyệt vời, kết quả cũng tốt nữa. Chỉ là cách làm hơi dở chút thôi. Vì vậy đừng giận cậu ấy nhiều quá nhé. Nếu lần sau có chuyện tương tự, tôi cũng sẽ dùng bảy con mắt này canh chừng và giúp đỡ nữa...\"",
+      "proposed_text": "Tấm lòng của Oori rất tốt đẹp và tuyệt vời, kết quả cũng tốt nữa. Chỉ là cách làm hơi dở chút thôi. Vì vậy đừng giận cậu ấy nhiều quá nhé. Nếu lần sau có chuyện tương tự, tôi cũng sẽ dùng bảy con mắt này canh chừng và giúp đỡ nữa...\"",
+      "reason": "Sửa lỗi kết hợp từ gượng 'Tấm lòng của Oori rất tốt bụng' ('tốt bụng' chỉ đi với người, không đi với 'tấm lòng'; đổi thành 'tốt đẹp' để khớp '気持ちは優しくて').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 8,
+      "line_approx": 181,
+      "current_text": "Ăn nói khéo ghê luôn. Tri Chu Phù Thủy lên làm người đứng đầu Hội đồng Phù thủy luôn đi.",
+      "proposed_text": "Ăn nói khéo ghê. Tri Chu Phù Thủy lên làm người đứng đầu Hội đồng Phù thủy luôn đi.",
+      "reason": "Cắt bỏ từ đệm 'luôn' cuối câu đầu ('めっちゃ口上手いじゃん' không có từ đệm tương đương) để tránh lặp từ 'luôn' với câu ngay sau.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 193,
+      "current_text": "Tôi giơ tay chào hướng theo bóng lưng ấy để tiễn cô ấy. Lam Phù Thủy trông hơi do dự một chút, rồi đặt tay lên ngực, khẽ cúi người chào một cái.",
+      "proposed_text": "Tôi giơ tay chào tiễn theo bóng lưng cô ấy. Lam Phù Thủy trông hơi do dự, rồi đặt tay lên ngực, khẽ cúi người chào một cái.",
+      "reason": "Cắt bỏ cụm rườm rà lặp từ 'hướng theo bóng lưng ấy để tiễn cô ấy' và cắt từ chỉ mức độ thừa 'một chút' khi đã có 'hơi' ('hơi do dự một chút' chỉ tương ứng một chữ '少し' trong bản gốc).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 195,
+      "current_text": "Chà, đúng là một phù thủy tốt. Tốt ngang ngửa với Lam Phù Thủy luôn. Sau này tôi vẫn muốn thân thiết với cô ấy.",
+      "proposed_text": "Chà, đúng là một phù thủy tốt. Tốt ngang ngửa Lam Phù Thủy. Sau này tôi vẫn muốn thân thiết với cô ấy.",
+      "reason": "Cắt bỏ từ đệm cuối câu 'luôn' và giới từ thừa 'với' ở câu 'Tốt ngang ngửa với Lam Phù Thủy luôn.' để khớp gọn bản gốc '青の魔女とタメ張るぐらい良い魔女だ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "chapter": "54",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "蜘蛛の魔女が大日向教授を無事ヒヨリに引き渡した後、俺は火蜥蜴と一緒に彼女の背に乗って地下鉄を逆走していた。かなりのスピードだ。行きに乗って来た木炭車に勝るとも劣らない。\n\n巨大蜘蛛の背中は堅くて座ると尻が痛かったが、鋭く凶悪な大棘の一つを掴み、もう一つに背を持たせかければ、案外体勢は安定した。\n\n水没箇所を避け、八本の足で壁を器用にガサガサ走りながら、蜘蛛の魔女は思慮深げに呟く。\n\n「奥多摩に送るのはいいんだけど。正直に謝った方がいいんじゃないかな……」",
+      "vi_text": "Sau khi Tri Chu Phù Thủy bàn giao an toàn Giáo sư Ohinata cho Hiyori, tôi cùng đám kỳ giông lửa ngồi trên lưng cô ấy chạy ngược tuyến tàu điện ngầm. Tốc độ khá nhanh. Không hề thua kém chiếc xe than củi lúc đi.\n\nLưng con nhện khổng lồ cứng nên ngồi đau mông, nhưng cứ nắm một chiếc gai lớn sắc nhọn dữ tợn rồi tựa lưng vào chiếc khác thì tư thế lại ổn định không ngờ.\n\nVừa tránh những chỗ ngập nước và dùng tám chân chạy sột soạt khéo léo trên tường, Tri Chu Phù Thủy vừa lẩm bẩm vẻ suy tư.\n\n\"Đưa về Okutama thì được thôi. Nhưng thành thật xin lỗi vẫn hơn đấy chứ...\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "「いや無理無理無理、ものっっっすごい念入りに『奥多摩から絶対出るな』って言われてたんですよ？　バカほど怒られるに決まってる。バレない内に帰らないと」\n\n「青の魔女は良い人だよ。ちゃんと説明すれば分かってくれると思う。今みたいになる前に会った事あるけど、怖がってたのにすごく優しくしてくれた……」\n\n「ええ？　ちょっとイメージ湧かないな。それいつの話です？」\n\n「入間のクーデター前の話。今でも時々、入間さえいなければきっと全部上手くいってたのにって思うよ……」\n\n俺が突然始まったサバイバル生活に悪戦苦闘してた頃の話か。",
+      "vi_text": "\"Không, không đời nào, cô ấy dặn tôi cực kỳ kỹ là 'Tuyệt đối không được ra khỏi Okutama' đấy nhé? Kiểu gì cũng bị mắng cho một trận mất. Phải về trước khi bị lộ mới được.\"\n\n\"Lam Phù Thủy là người tốt đấy. Tôi nghĩ giải thích rõ ràng là cô ấy sẽ hiểu thôi. Trước khi trở thành thế này tôi từng gặp cô ấy rồi, dù tôi sợ lắm nhưng cô ấy vẫn rất tốt với tôi...\"\n\n\"Hả? Tôi hơi khó hình dung đấy. Chuyện đó từ hồi nào thế?\"\n\n\"Chuyện trước cuộc đảo chính ở Iruma cơ. Đến giờ thỉnh thoảng tôi vẫn nghĩ, giá như không có Iruma thì chắc chắn mọi chuyện đã suôn sẻ cả rồi...\"\n\nChuyện hồi tôi còn đang vật lộn với cuộc sống sinh tồn bất ngờ bắt đầu sao."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "あの頃に街の方で何が起きてたか、俺全然知らないんだよなぁ。\n\n伝え聞く限りだとクーデターを起こした入間の魔法使いは相当邪悪な奴だったらしいし、蜘蛛の魔女は今回侵攻してきた荒瀧組組長が使う激ヤバ契約魔法を「劣化入間」と評していた。どんだけヤバい奴だったのやら。くたばってくれて良かった。\n\n俺の知らない歴史上の大事件に思いを馳せていると、蜘蛛の魔女がだんだん速度を落とし、停止した。\n\n駅のホームの看板には「古里」と書かれている。奥多摩はまだ二駅先だ。\n\n「どうしたんです？　魔物いました？」",
+      "vi_text": "Hồi đó ngoài phố xảy ra chuyện gì, tôi hoàn toàn không biết gì cả.\n\nTheo những gì nghe kể thì tên pháp sư vùng Iruma gây ra cuộc đảo chính rất độc ác, còn Tri Chu Phù Thủy nhận xét thứ ma pháp khế ước cực kỳ nguy hiểm mà Thủ lĩnh băng Arataki mang tới lần này chỉ là \"phiên bản lỗi của Iruma\". Không biết hắn là tên nguy hiểm cỡ nào nữa. May mà hắn chết rồi.\n\nĐang lúc tôi mải nghĩ về sự kiện lịch sử lớn mà mình không biết đó, Tri Chu Phù Thủy giảm dần tốc độ rồi dừng lại.\n\nBiển hiệu trên sân ga ghi chữ \"Kori\". Vẫn còn hai ga nữa mới tới Okutama.\n\n\"Có chuyện gì vậy? Có ma vật à?\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "「…………。うーん、ねぇ0933。もしかして、奥多摩に花の魔女いない……？」\n\n蜘蛛の魔女はじりじり後ずさりしながら、嫌そうに言う。\n\n「花の魔女はいませんが、花の魔女の娘がいますね。花の魔女嫌いなんですか？」\n\n「嫌いじゃないよ。ただ、花の魔女の精油の匂いがする。段々濃くなってる。これ以上進んだら、私死んじゃう……」\n\n「あっ！？　そうだ、そうだった！　下がって下がって！」",
+      "vi_text": "\"...Ừm, này 0933. Có khi nào ở Okutama có Hoa Phù Thủy không...?\"\n\nTri Chu Phù Thủy vừa nhích lùi từng bước về sau vừa nói với vẻ khó chịu.\n\n\"Hoa Phù Thủy thì không có, nhưng có con gái của Hoa Phù Thủy đấy. Cô ghét Hoa Phù Thủy sao?\"\n\n\"Không phải ghét. Chỉ là có mùi tinh dầu của Hoa Phù Thủy. Càng lúc càng nồng. Nếu tiến thêm nữa thì tôi chết mất...\"\n\n\"Á!? Đúng rồi, đúng là thế! Lùi lại, lùi lại đi!\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "一年と少し前の記憶がよみがえり、大慌てで後退を促す。\n\nそうだ。花の魔女は言っていた。「私の精油はキノコ以外の魔法菌や昆虫の魔物も殺す」と。\n\n蜘蛛は昆虫ではないけど、フヨウの精油は蜘蛛と同じ節足動物であるムカデの魔物にも効いていた。なら、蜘蛛にも効くだろう。\n\nやべぇ。蜘蛛の魔女の天敵だ！\n\n奥多摩を守るフヨウには、魔法菌や昆虫魔物対策として精油を漂わせてもらっている。それがまさかこんなところで裏目に出るとは。",
+      "vi_text": "Ký ức hơn một năm trước ùa về, tôi hoảng hốt giục cô ấy lùi lại.\n\nPhải rồi. Hoa Phù Thủy từng nói: \"Tinh dầu của ta giết cả khuẩn ma pháp ngoài nấm kia lẫn ma vật côn trùng.\"\n\nNhện không phải côn trùng, nhưng tinh dầu của Fuyou từng có tác dụng lên ma vật rết vốn là động vật chân đốt giống nhện. Vậy thì chắc cũng có tác dụng với nhện thôi.\n\nGay rồi. Đúng là thiên địch của Tri Chu Phù Thủy!\n\nĐể bảo vệ Okutama, tôi nhờ Fuyou rải sẵn tinh dầu nhằm đối phó khuẩn ma pháp và ma vật côn trùng. Không ngờ chuyện đó lại phản tác dụng ngay ở đây."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "「すみません！　本ッ当ごめんなさい、これは流石に忘れてたじゃ済まないですよね、本当に申し訳ない。平にご容赦を」\n\n「いいよ、大丈夫……パンデミックの時に匂い嗅いで覚えてたから、突っ込んで死んだりはしないよ。ただ、絶対近寄りたくないかな。送るの、ここまででいい……？」\n\n「そりゃもう。下がって下がって、もっと下がって」\n\n俺は蜘蛛の魔女に充分下がってもらってから、背から降りた。\n\n腹をすかせ、格上の強者の背に乗せられ、すっかり疲れて不満げな火蜥蜴たちも背から降ろしてやり、最後に工具鞄も降ろす。",
+      "vi_text": "\"Xin lỗi! Tôi thật sự rất xin lỗi, chuyện này đúng là không thể bảo quên là xong được, tôi thật lòng xin lỗi. Mong cô bỏ qua cho.\"\n\n\"Không sao đâu, ổn mà... Hồi đại dịch tôi từng ngửi thấy mùi này và nhớ kỹ rồi nên không đâm đầu vào để chết đâu. Chỉ là tôi tuyệt đối không muốn lại gần thôi. Tôi đưa cậu đến đây được rồi nhé...?\"\n\n\"Tất nhiên rồi. Lùi lại, lùi lại, lùi thêm nữa đi.\"\n\nTôi đợi Tri Chu Phù Thủy lùi ra đủ xa rồi mới trèo xuống khỏi lưng cô ấy.\n\nTôi cũng bế đám kỳ giông lửa đang đói bụng, mệt lử và có vẻ bất mãn vì phải ngồi trên lưng kẻ mạnh hơn hẳn xuống khỏi lưng cô ấy, rồi cuối cùng hạ túi đồ nghề xuống."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "「荷物はこれで全部ですかね？」\n\n「うん。杖、本当に貰っちゃっていいの？　必要なら返すよ……？」\n\n「いやいや謙虚すぎますよ、それは。あげたんだから、貰って下さい。それは蜘蛛の魔女さんのためだけに作った、専用の杖です。是非使って下さい。というか作りが粗すぎて俺の方が申し訳ないぐらいで。一度預かってちゃんとしたのに作り直しましょうか？」\n\n「ううん、これがいい。せっかく0933が私のために作ってくれたんだから……」\n\n蜘蛛の魔女はキィと鳴き、杖をホルダーに挿した足をカサカサ動かした。",
+      "vi_text": "\"Đồ đạc thế này là hết rồi nhỉ?\"\n\n\"Ừ. Cây trượng này, tôi nhận luôn thật có được không? Nếu cần thì tôi trả lại đấy...?\"\n\n\"Không không, cô khiêm tốn quá rồi đấy. Tôi đã tặng rồi thì cô cứ nhận đi. Đó là cây trượng chuyên dụng tôi làm riêng cho một mình Tri Chu Phù Thủy-san thôi. Cô nhất định hãy dùng nhé. Mà đúng ra làm thô sơ quá nên chính tôi mới thấy ngại đây. Hay tôi cầm về rồi làm lại một cây tử tế hơn cho cô nhé?\"\n\n\"Không, tôi thích cây này. Vì 0933 đã cất công làm cho tôi mà...\"\n\nTri Chu Phù Thủy kêu kít một tiếng, rồi cử động sột soạt chiếc chân đang giắt trượng trong bao đựng."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "うーん。職人としては不満の残る出来だが、お客さんが満足してくれてるなら、まあいいか。\n\n「奥多摩に迷いの霧張ってるの、花の魔女の娘でフヨウっていうんですけど、蜘蛛の魔女さんとかその使い魔は通すように言っとくんで。いつでも遊びに……は無理なのか。手紙とか下さいよ」\n\n「……！？　…………うん。青の魔女が許してくれればね……」\n\n「大丈夫ですって。あいつ口やかましいとこあるけど、俺にけっこう甘いんで頼み込めば押し切れます」\n\n「そっか。0933、後ろ見た方がいいよ……」",
+      "vi_text": "Ừm. Với tư cách một người thợ thì thành phẩm vẫn chưa ưng ý lắm, nhưng khách hàng hài lòng rồi thì thôi vậy.\n\n\"Người giăng sương mù lạc lối ở Okutama là con gái của Hoa Phù Thủy tên Fuyou, tôi sẽ dặn con bé cho phép Tri Chu Phù Thủy-san và sử ma của cô đi qua. Lúc nào rảnh ghé chơi... mà chắc không được nhỉ. Vậy cô gửi thư cho tôi nhé.\"\n\n\"...!? ...Ừ. Nếu Lam Phù Thủy cho phép thì...\"\n\n\"Không sao đâu mà. Cô ấy hơi khó tính thế thôi nhưng cũng khá chiều tôi nên cứ năn nỉ là được ngay.\"\n\n\"Thế à. 0933, cậu nhìn ra sau thì hơn đấy...\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "「後ろ？」\n\n言われて振り返ると、一歩しか離れていないド近距離にブチギレ青の魔女様がいた。\n\nキュアノスは持っているが、いつもの黒いボロボロのコートではなく、普通の女性のような服を着て、仮面もつけていない。\n\n顔が露出しているので、憤怒の表情がよく見えてしまった。\n\n全身から血の気が引く。",
+      "vi_text": "\"Phía sau?\"\n\nNghe thế tôi quay lại nhìn, ngay ở cự ly gần sát chỉ cách một bước chân là Lam Phù Thủy-sama đang giận điên lên.\n\nTay vẫn cầm Kyanos, nhưng cô ấy không mặc chiếc áo choàng đen rách rưới mọi khi mà mặc quần áo như phụ nữ bình thường, cũng không đeo mặt nạ.\n\nVì để lộ mặt nên tôi thấy rất rõ vẻ mặt giận dữ của cô ấy.\n\nMáu toàn thân tôi như rút sạch."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "「ヒッ」\n\n「大利ーッ！！　お前、このバカが！　奥多摩から出るなとあれだけ言ったのに！」\n\n「おわわわわ……！」\n\n激怒のあまり、ヒヨリの足元の水たまりが凍り付いた。魔力漏れてる漏れてる！\n\nやべぇ、見つかったら怒るだろうなと思ってたけど、思った三倍怒ってるぅ！",
+      "vi_text": "\"Hức\"\n\n\"OORIII!! Anh, cái đồ ngốc này! Tôi đã dặn bao nhiêu lần là đừng có ra khỏi Okutama rồi mà!\"\n\n\"Ối ối ối ối...!\"\n\nGiận quá mức, vũng nước dưới chân Hiyori đóng băng luôn. Ma lực rò ra ngoài rồi kìa!\n\nGay rồi, tôi đã nghĩ bị phát hiện là cô ấy sẽ giận nhưng cô ấy giận gấp ba lần tôi nghĩ luôn!"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "「ふざけるなよ！　慧ちゃんを病院に預けて奥多摩を見に行った私の気持ちが分かるか！？　フヨウに話を聞くまで攫われたかと思ったんだぞ！　心臓が止まるかと！　バカ！　この大バカが！」\n\n「い、いやでも、お前は親友だし、教授は友達だ。友達のピンチなんだから、助けにいかないとって思って」\n\n「間抜けーッ！　大利に戦場で何ができる！？　人質が増えるだけだろうがーッ！！」\n\nヒヨリは俺にビンタしようとしたが、ギリギリで自制心が働き、平手は頬の横で止まった。それでも押し出された空気で殴られ、並のビンタよりキツイ衝撃で頭が揺さぶられる。\n\n「すっ、すまん、悪かったよ。言われた通り引きこもってた方が賢いのは分かる。でも俺なりに考えたんだ、武器持ったし、火蜥蜴連れてるし、工具鞄も持ったし、こうやって目立たないように地下を通って」",
+      "vi_text": "\"Đừng có đùa! Anh có hiểu cảm giác của tôi lúc gửi Kei-chan ở bệnh viện rồi về Okutama xem tình hình không hả!? Cho đến lúc nghe Fuyou kể tôi cứ tưởng anh bị bắt cóc rồi đấy! Suýt thì đứng tim luôn rồi! Đồ ngốc! Đồ đại ngốc!\"\n\n\"K-không nhưng cô là bạn thân, còn giáo sư là bạn mà. Bạn đang gặp nạn nên tôi nghĩ mình phải đi cứu thôi.\"\n\n\"ĐỒ NGỐC! Ở chiến trường thì Oori làm được cái gì hả!? CHỈ TỔ LÀM THÊM CON TIN THÔI CHỨ GÌ NỮA!!\"\n\nHiyori định tát tôi nhưng vào phút chót lý trí kịp giữ lại, bàn tay dừng sát bên má. Dù vậy tôi vẫn bị luồng khí đẩy ra đập trúng, đầu tôi bị rung mạnh bởi cú va đập còn nặng hơn cả cái tát bình thường.\n\n\"X-xin lỗi, lỗi tại tôi. Tôi biết ở yên trong nhà như cô dặn thì khôn ngoan hơn. Nhưng tôi cũng tự nghĩ kỹ rồi mà, tôi mang vũ khí, dắt kỳ giông lửa, mang cả túi đồ nghề, rồi đi đường ngầm thế này cho đỡ gây chú ý...\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "「黙れ。魔女と魔法使い相手にそんな小細工が通じると思うな。もし蜘蛛の魔女が……ああ、分かったぞ？　大利、お前、文京区の下まで来てただろう！　そうだな！？　そうでもなければその脚についてる魔石杖に説明がつかないからなあぁあ！！？」\n\n「あわわわ、ごめんごめんごめん！　もうしない！　俺もヤバいと思ったから！　罠にかかって死んだと思ったし！　もう二度とこんな事はしない！　誓う誓う！」\n\n「絶対奥多摩から出ないと誓っておきながらノコノコ出てきたクセに、どの口で！　なんのために奥多摩の護りを固めたと思っている？　ふざけっ、このっ、バカバカバカ！」\n\nヒヨリはますますヒートアップしていく。\n\nこ、こわいぃいい！",
+      "vi_text": "\"Im đi. Đừng nghĩ mấy trò vặt đó có tác dụng trước phù thủy và pháp sư. Nhỡ Tri Chu Phù Thủy mà... À, hiểu rồi nhé? Oori, anh đã đến tận dưới quận Bunkyo rồi đúng không! Đúng chứ!? NẾU KHÔNG THÌ CÂY TRƯỢNG MA THẠCH GẮN TRÊN CHÂN KIA GIẢI THÍCH SAO ĐÂY HẢẢẢ!!?\"\n\n\"Á á á, xin lỗi xin lỗi xin lỗi! Tôi không làm nữa đâu! Chính tôi cũng thấy nguy rồi mà! Dính bẫy tôi còn tưởng chết rồi chứ! Không bao giờ làm chuyện này nữa đâu! Thề luôn, thề luôn!\"\n\n\"Đã thề tuyệt đối không ra khỏi Okutama mà còn nhởn nhơ đi ra, giờ còn nói thế được à! Anh nghĩ tôi gia cố phòng thủ cho Okutama để làm gì? Đùa à, đồ ngốc, ngốc, ngốc!\"\n\nHiyori càng lúc càng bốc hỏa.\n\nĐ-đáng sợ quááá!"
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "jp_text": "しかも全部正論。死ぬほど心配かけたのも心が痛い。\n\nいやマジごめん！\n\n「すみませんでした。あの、次からはちゃんとヒヨリに相談してから奥多摩を出るようにするから」\n\n「次！？　またやるつもりか！？　お前ーッ！」\n\nダメだー！　俺が何か言うたびに火に油を注いでいる気がする。",
+      "vi_text": "Mà toàn là lý lẽ đúng. Làm cô ấy lo đến suýt chết thế này tôi cũng thấy có lỗi.\n\nXin lỗi thật sự đấy!\n\n\"Tôi xin lỗi. À, từ lần sau tôi sẽ bàn kỹ với Hiyori trước rồi mới ra khỏi Okutama.\"\n\n\"LẦN SAU!? Anh định làm lại nữa hả!? ANH ĐẤY!!\"\n\nHỏng rồi! Cảm giác cứ mỗi lần tôi mở miệng là lại đổ thêm dầu vào lửa."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "jp_text": "実際俺が悪いし、何を言っても無駄だ。\n\n俺が冷たいコンクリートに正座して「はい」「ごめんなさい」を出力するマシーンになっていると、青の魔女の剣幕に引いていた蜘蛛の魔女がおずおずと救いの糸を垂らしてくれた。\n\n「青の魔女、ちょっといい？」\n\n「なんだ！？　今取り込み中！　話は後にしてくれ！」\n\n「私の疑似餌の効果、知ってるでしょ？　0933……大利は、疑似餌が青の魔女の姿に見えてたよ。大利は青の魔女を一番大切に想ってる。本当に、心から助けようと思って動いたの。許してあげて……」",
+      "vi_text": "Thực tế là lỗi tại tôi, nói gì cũng vô ích.\n\nTrong lúc tôi quỳ gối trên nền bê tông lạnh và biến thành cái máy phát ra hai câu \"vâng\", \"tôi xin lỗi\", Tri Chu Phù Thủy nãy giờ bị khí thế của Lam Phù Thủy làm cho sững lại liền rụt rè thả xuống cho tôi một sợi tơ cứu giúp.\n\n\"Lam Phù Thủy, tôi nói một chút được không?\"\n\n\"Gì thế?! Đang có việc! Để nói chuyện sau đi!\"\n\n\"Cô biết hiệu quả con mồi nhử của tôi đúng không? 0933... Oori đã nhìn thấy mồi nhử mang hình dáng của Lam Phù Thủy đấy. Oori coi trọng Lam Phù Thủy nhất. Cậu ấy thật sự, thật lòng muốn đi cứu cô nên mới hành động. Cô tha cho cậu ấy đi...\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "jp_text": "「は……？　そっ……！　い、いや……っ！　……うああっ、頭がおかしくなりそうだ！　大利貴様いい加減にしろよ！　お前は私の情緒をどうしたいんだ！？」\n\n蜘蛛の魔女の取り成しを聞き、様子がおかしくなったヒヨリは叫び声をあげながら地下鉄の壁をぶん殴った。蜘蛛の巣状に亀裂が入り、天井からパラパラと埃が落ちて来る。\n\nやめろやめろ、崩落したら下敷きになって死ぬ！\n\n「うーん。あのね、部外者の私が言っても説得力無いけど、青の魔女が過保護なのは確かだと思うよ。大利は宝物じゃない。友達なんでしょ……？　大切に仕舞い込もうとして、本人がやりたい事を邪魔するのはよくないよ……」\n\n「何を言っている？　コイツを守ってくれていた……んだよな？　護衛をしてくれていたのには感謝するが、お前も大利の危なっかしさは分かっただろう。ほったらかしになんてできるか！」",
+      "vi_text": "\"Hả...? Ch-chuyện...! Kh-không...! ...Uaaa, đầu tôi sắp loạn lên mất thôi! Oori, anh vừa phải thôi nhé! Anh định làm gì với cảm xúc của tôi hả!?\"\n\nNghe lời nói đỡ của Tri Chu Phù Thủy, Hiyori bỗng trở nên kỳ lạ, vừa hét lên vừa đấm mạnh vào bức tường tàu điện ngầm. Vết nứt hình mạng nhện hiện ra, bụi từ trên trần rơi lả tả xuống.\n\nThôi đi, thôi đi, sập xuống là bị đè chết bây giờ!\n\n\"Ừm. Này nhé, người ngoài như tôi nói thì không có sức thuyết phục nhưng chuyện Lam Phù Thủy bảo bọc thái quá là thật đấy. Oori không phải bảo vật. Là bạn bè đúng không...? Cứ khăng khăng cất kỹ vào rồi ngăn cản việc bản thân cậu ấy muốn làm là không tốt đâu...\"\n\n\"Cô đang nói gì vậy? Cô đã bảo vệ tên này... đúng không? Tôi cảm ơn vì cô đã hộ tống, nhưng chắc cô cũng thấy Oori liều lĩnh đến mức nào rồi đấy. Làm sao mà bỏ mặc được!\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "jp_text": "「うん。かなり危ない事言ってたし、それは私も思う……でも青の魔女がもっと大利が話しやすいようにしてあげてれば、状況は違ったとも思う。『絶対に外に出るな、たとえどんな理由があっても』って感じで言ったんじゃない……？」\n\n口を開くとまたヒヨリがヒートアップしそうだったので、俺は激しく頷いた。\n\nヒヨリはイライラと腕を組み指先で腕を叩きながら言う。\n\n「それならどうすれば良かったと？　一緒に連れていくなんて論外だ」\n\n「納得感の問題なんだよ。もっと大利の話を聞いて、大利の考えとか意見を知ってあげて。大利が友達のために動きたいのと同じぐらい、青の魔女も大利のために動かないでいて欲しいって思ってるって気持ちが伝われば、大利は動かなかったんじゃないかな……」",
+      "vi_text": "\"Ừ. Cậu ấy cũng nói mấy chuyện khá nguy hiểm nên tôi cũng thấy thế... Nhưng tôi nghĩ nếu Lam Phù Thủy chịu để Oori dễ mở lời hơn thì mọi chuyện đã khác rồi. Có phải cô đã nói kiểu như 'Tuyệt đối không được ra ngoài, dù có bất kỳ lý do gì' không...?\"\n\nThấy cứ mở miệng là Hiyori lại sắp bốc hỏa nên tôi gật đầu thật mạnh.\n\nHiyori khoanh tay vẻ bực dọc, vừa gõ ngón tay lên cánh tay vừa nói.\n\n\"Vậy thì tôi phải làm thế nào mới đúng? Chuyện mang đi cùng thì miễn bàn.\"\n\n\"Đó là vấn đề ở chỗ có thấy thông suốt hay không. Cô hãy nghe Oori nói nhiều hơn, hiểu suy nghĩ với ý kiến của cậu ấy hơn đi. Nếu cậu ấy hiểu được rằng Lam Phù Thủy cũng mong Oori đừng hành động vì chính cậu ấy nhiều ngang với việc Oori muốn hành động vì bạn bè, thì chắc Oori đã không đi đâu...\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "jp_text": "「…………」\n\n青の魔女が俺を疑わしげに見てきたので、俺は頷いた。\n\nまあ、本音を言えば友達概念の教科書として漫画や小説を使って影響されたのが悪かった気はする。「友達のために危険を冒す」ってカッコいいし、真の友達感あるけど、時と場合によるよな。それはそう。\n\n黙り込んだヒヨリに、蜘蛛の魔女はゆっくりそっと背中を押すように言葉を紡ぐ。\n\n「それにね、大利が来てくれたおかげで、私は杖を作ってもらえた。杖を作ってもらえたおかげで、大日向教授を助けられた……幸運のおかげでもあるけど、大利と青の魔女はちゃんと助け合って、力を合わせて荒瀧組に立ち向かえた……",
+      "vi_text": "\"...\"\n\nThấy Lam Phù Thủy nhìn mình vẻ ngờ vực, tôi liền gật đầu.\n\nMà nói thật lòng thì tôi cũng thấy dở khi lấy manga với tiểu thuyết làm sách giáo khoa cho khái niệm bạn bè rồi bị ảnh hưởng theo. \"Mạo hiểm vì bạn bè\" nghe thì ngầu và có cảm giác bạn thật sự đấy nhưng cũng còn tùy hoàn cảnh nữa. Đúng là thế.\n\nTrước sự im lặng của Hiyori, Tri Chu Phù Thủy từ tốn khẽ cất lời như muốn đẩy nhẹ lưng cô ấy.\n\n\"Với lại nhé, nhờ Oori chịu đến mà tôi mới được làm cho cây trượng. Nhờ được làm cây trượng mà tôi mới cứu được Giáo sư Ohinata... Cũng nhờ may mắn nữa nhưng Oori và Lam Phù Thủy đã thật sự giúp đỡ lẫn nhau, hợp lực đối đầu với băng Arataki..."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "jp_text": "大利の気持ちは優しくて素晴らしかった、結果も良かった。やり方がちょっと悪かっただけ。だから、あんまり怒らないであげて欲しいな。次同じような事があれば、私もこの七つの目を光らせて見守るし、助けるから……」\n\nヒヨリはかなり長く沈黙したが、最後には不承不承頷いた。\n\n「分かった。言いたい事はもう言ったし、これ以上は無しでいい」\n\nく、蜘蛛の魔女様～ッ！\n\n荒ぶる神の怒りが鎮められた！　あなたが救世主か？",
+      "vi_text": "Tấm lòng của Oori rất tốt bụng và tuyệt vời, kết quả cũng tốt nữa. Chỉ là cách làm hơi dở chút thôi. Vì vậy đừng giận cậu ấy nhiều quá nhé. Nếu lần sau có chuyện tương tự, tôi cũng sẽ dùng bảy con mắt này canh chừng và giúp đỡ nữa...\"\n\nHiyori im lặng khá lâu nhưng cuối cùng cũng miễn cưỡng gật đầu.\n\n\"Được rồi. Chuyện muốn nói tôi cũng nói hết rồi, thôi không nhắc thêm nữa.\"\n\nT-Tri Chu Phù Thủy-sama~!\n\nCơn giận của vị thần hung dữ đã được xoa dịu rồi! Cô là cứu tinh đấy à?"
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "jp_text": "めっちゃ口上手いじゃん。もう蜘蛛の魔女が魔女集会のトップになってくれ。\n\n「大利お前、蜘蛛の魔女に感謝しろよ。というかなんか二人の距離近くないか？」\n\n「いや……？　普通ぐらいじゃないか？」\n\n「そうか？　いやそうは見えないな」\n\n「アッごめんそろそろ帰るね。私はこの先に行けないから、二人だけで奥多摩に帰って。それじゃ、また……」",
+      "vi_text": "Ăn nói khéo ghê luôn. Tri Chu Phù Thủy lên làm người đứng đầu Hội đồng Phù thủy luôn đi.\n\n\"Oori, anh nhớ phải cảm ơn Tri Chu Phù Thủy đấy nhé. Mà này, sao khoảng cách giữa hai người trông gần thế?\"\n\n\"Hả...? Cũng bình thường mà?\"\n\n\"Thế à? Nhưng tôi không thấy thế đâu.\"\n\n\"Á xin lỗi, tôi cũng phải về đây. Tôi không đi tiếp được nữa nên hai người tự về Okutama nhé. Vậy nhé, hẹn gặp lại...\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "jp_text": "蜘蛛の魔女は少し慌てた様子でガサガサと地下鉄の奥の暗闇に消えていった。\n\n俺はその後姿に敬礼をして見送る。青の魔女は少し迷った様子だったが、胸に手を当て、軽く腰を曲げ一礼した。\n\nいやあ、いい魔女だった。青の魔女とタメ張るぐらい良い魔女だ。今後も仲良くしたい。\n\n未来視が倒れ、非常事態宣言が発令され、荒瀧組の襲撃が始まった時はどうなる事かと思った。なんとかなるものだ。\n\n犠牲者が出たのは、悲しい事だ。特に半田教授は初めて声を聞いたと思ったらそれは遺言だった。彼の犠牲はつくづく惜しまれる。",
+      "vi_text": "Tri Chu Phù Thủy có vẻ hơi vội vàng, bước sột soạt rồi biến mất vào bóng tối sâu trong đường tàu điện ngầm.\n\nTôi giơ tay chào hướng theo bóng lưng ấy để tiễn cô ấy. Lam Phù Thủy trông hơi do dự một chút, rồi đặt tay lên ngực, khẽ cúi người chào một cái.\n\nChà, đúng là một phù thủy tốt. Tốt ngang ngửa với Lam Phù Thủy luôn. Sau này tôi vẫn muốn thân thiết với cô ấy.\n\nLúc Tiên Tri gục xuống, lệnh tình trạng khẩn cấp được ban bố, rồi cuộc tập kích của băng Arataki bắt đầu, tôi cứ nghĩ không biết mọi chuyện sẽ ra sao. Vậy mà cuối cùng cũng qua được.\n\nChuyện có người hy sinh thật đáng buồn. Đặc biệt là Giáo sư Handa, vừa mới nghe giọng ông ấy lần đầu tiên thì đó lại chính là lời trăn trối. Sự hy sinh của ông ấy thật sự rất đáng tiếc."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "jp_text": "だが、お陰で東京魔女集会は勝利した。\n\n偉大なグレムリン工学教授は一命をもって敵勢力撃滅の突破口を開いた。その散りざまを惜しみ、そして惜しみない賞賛を送りたい。\n\nもう一つ忘れてはならないのは、荒瀧組は全員魔石持ちだったという事だ。\n\nとんでもないヤクザ集団は、死んで大量の魔石を魔女集会にもたらした。\n\n色々な事後処理が終わるまで魔石の総数は分からない。しかし間違いなく一個や二個ではない。",
+      "vi_text": "Nhưng nhờ vậy mà Hội Đồng Phù Thủy Tokyo đã chiến thắng.\n\nVị giáo sư Công nghệ Gremlin vĩ đại đã dùng chính mạng sống của mình để mở ra bước đột phá tiêu diệt lực lượng địch. Tôi thương tiếc sự hy sinh ấy, và muốn gửi tới ông lời khen ngợi hết lòng.\n\nMột chuyện nữa không thể quên là toàn bộ thành viên băng Arataki đều sở hữu ma thạch.\n\nBăng nhóm yakuza kinh khủng đó sau khi chết đã mang lại một lượng lớn ma thạch cho Hội đồng Phù thủy.\n\nChừng nào chưa xử lý xong mọi việc sau trận đánh thì chưa biết được tổng số ma thạch là bao nhiêu. Nhưng chắc chắn không phải chỉ có một hay hai viên."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "jp_text": "荒瀧組に荒らされた東京は、その魔石で立て直せると信じたい。\n\n魔石の出番。\n\nつまり、俺の出番だ。\n\n魔女集会が回収した魔石を使って作る杖について、今から考えておかないとな。\n\n忙しくなりそうだ！",
+      "vi_text": "Tôi muốn tin rằng Tokyo bị băng Arataki tàn phá sẽ có thể vực dậy nhờ số ma thạch đó.\n\nĐến lượt của ma thạch.\n\nTức là, đến lượt tôi.\n\nTừ giờ phải nghĩ dần về những cây trượng sẽ làm bằng số ma thạch mà Hội đồng Phù thủy thu hồi được thôi.\n\nSắp bận rồi đây!"
+    }
+  ]
+}

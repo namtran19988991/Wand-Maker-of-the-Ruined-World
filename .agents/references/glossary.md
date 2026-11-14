@@ -76,6 +76,7 @@
 | 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
 | 調布の魔女 (Choufu no Majo) | **Phù Thủy Xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
+| 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 
 ---
 
@@ -135,6 +136,7 @@
 | グレムリン榴弾 | Lựu đạn Gremlin | Vũ khí / Đạn dược | Loại lựu đạn chuyên dụng diệt ma vật hạng Giáp bằng cách tận dụng những mảnh Gremlin sắc nhọn do Khoa Gremlin Đại Học Ma Pháp Tokyo nghiên cứu. |
 | Witch of Arachne | **Witch of Arachne** | Trượng Phép | Trượng chuyên dụng hai lớp của Tri Chu Phù Thủy chế từ chân ghế sân ga, van chống dòng chảy ngược đúc từ Gremlin của Hendensho |
 | 逆流防止機構 | **Cơ chế chống ma lực chảy ngược** | Cơ Chế / Khí Cụ | Bộ phận cơ chế tích hợp trong trượng phép giúp ngăn dòng ma lực chảy ngược gây sát thương cho người dùng |
+| 魔石杖 (Maseki-zue) | **Trượng ma thạch** | Trượng phép | Tên gọi chung cho loại trượng phép sử dụng lõi ma thạch do Kenshi chế tác. |
 
 ---
 
@@ -255,6 +257,7 @@
 | 猪苗代湖 (Inawashiro-ko) | Hồ Inawashiro | Địa danh / Thủy văn | Hồ nước lớn tại tỉnh Fukushima, trung tâm lãnh địa của Daidarabotchi. |
 | 石狩炭田 (Ishikari Tanden) | Mỏ than Ishikari | Địa danh / Khai khoáng | Khu mỏ than lớn tại Hokkaido khai thác than đá giá rẻ xuất khẩu về Tokyo. |
 | ベルーナドーム | **Sân vận động Belluna Dome** |  | Sân vận động bóng chày có mái vòm tại Tokorozawa, tỉnh Saitama; mái vòm đã bị sập hoàn toàn sau thảm họa. |
+| 古里 (Kori) | **Kori** | Ga tàu / Địa danh | Ga tàu trên tuyến Ome gần khu vực Okutama, cách Okutama hai ga. |
 
 ---
 

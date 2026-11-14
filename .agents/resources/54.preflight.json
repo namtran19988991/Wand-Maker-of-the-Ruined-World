@@ -1,0 +1,124 @@
+{
+  "chapter": 54,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない (phủ định tương tự)",
+      "ai_risk_escalation": "chẳng thấy, chẳng biết, chẳng có, chẳng thể",
+      "mandatory_plain_vietnamese": "không thấy, không biết, không có, không thể",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "けど",
+      "ai_risk_escalation": "Ngắt phẩy thừa trước liên từ giữa hai vế ngắn",
+      "mandatory_plain_vietnamese": "Bỏ dấu phẩy thừa trước các từ nối nhưng, mà, nên",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama, Tri Chu Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, với lại",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "血の気が引く",
+      "ai_risk_escalation": "mặt mày cắt không còn giọt máu",
+      "mandatory_plain_vietnamese": "máu toàn thân rút sạch, tái mặt",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "宝物",
+      "ai_risk_escalation": "chí bảo",
+      "mandatory_plain_vietnamese": "bảo vật",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "蜘蛛の魔女が大日向教授を無事ヒヨリに引き渡した後、俺は火蜥蜴と一緒に彼女の背に乗って地下鉄を逆走していた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động đơn giản, giữ nguyên 2 mệnh đề 1:1 theo trật tự thời gian mà không chèn cặp liên từ phân tích.",
+      "locked_vietnamese": "Sau khi Tri Chu Phù Thủy bàn giao an toàn Giáo sư Ohinata cho Hiyori, tôi cùng đám kỳ giông lửa ngồi trên lưng cô ấy chạy ngược tuyến tàu điện ngầm."
+    },
+    {
+      "jp_sentence": "俺の知らない歴史上の大事件に思いを馳せていると、蜘蛛の魔女がだんだん速度を落とし、停止した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật mộc mạc, giữ nguyên nhịp chuyển cảnh giữa độc thoại nội tâm và hành động dừng lại của Tri Chu Phù Thủy.",
+      "locked_vietnamese": "Đang lúc tôi mải nghĩ về sự kiện lịch sử lớn mà mình không biết đó, Tri Chu Phù Thủy giảm dần tốc độ rồi dừng lại."
+    },
+    {
+      "jp_sentence": "ヒヨリは俺にビンタしようとしたが、ギリギリで自制心が働き、平手は頬の横で止まった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu hành động giữ nguyên 3 mệnh đề tương ứng, tránh thêm từ nối phân tích hay thay động từ 'định tát' bằng 'toan tát'.",
+      "locked_vietnamese": "Hiyori định tát tôi nhưng vào phút chót lý trí kịp giữ lại, bàn tay dừng sát bên má."
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女の取り成しを聞き、様子がおかしくなったヒヨリは叫び声をあげながら地下鉄の壁をぶん殴った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp trần thuật trực diện từ tiếp nhận thông tin đến phản ứng đấm tường.",
+      "locked_vietnamese": "Nghe lời nói đỡ của Tri Chu Phù Thủy, Hiyori bỗng trở nên kỳ lạ, vừa hét lên vừa đấm mạnh vào bức tường tàu điện ngầm."
+    },
+    {
+      "jp_sentence": "ヒヨリはかなり長く沈黙したが、最後には不承不承頷いた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn hai vế rõ nghĩa 1:1, giữ nguyên sắc thái miễn cưỡng và không tách hay thêm từ bồi.",
+      "locked_vietnamese": "Hiyori im lặng khá lâu nhưng cuối cùng cũng miễn cưỡng gật đầu."
+    },
+    {
+      "jp_sentence": "腹をすかせ、格上の強者の背に乗せられ、すっかり疲れて不満げな火蜥蜴たちも背から降ろしてやり、最後に工具鞄も降ろす。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Thuộc ngoại lệ 2 Mục 11 (Left-branching Complex Clause): cụm định ngữ rất dài đứng trước danh từ '火蜥蜴たち'. Đưa danh từ 'đám kỳ giông lửa' lên trước phần mô tả trạng thái để thuận ngữ pháp tiếng Việt mà không thêm từ bồi.",
+      "locked_vietnamese": "Tôi cũng bế đám kỳ giông lửa đang đói bụng, mệt lử và có vẻ bất mãn vì phải ngồi trên lưng kẻ mạnh hơn hẳn xuống khỏi lưng cô ấy, rồi cuối cùng hạ túi đồ nghề xuống."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "巨大蜘蛛の背中は堅くて座ると尻が痛かったが、鋭く凶悪な大棘の一つを掴み、もう一つに背を持たせかければ、案外体勢は安定した。",
+      "zero_padding_check": "Cắt bỏ chữ 'hễ' (cấm theo bẫy 'たら'), dùng 'cứ', bỏ từ nối thừa, giữ nhịp tương đương mệnh đề gốc.",
+      "plain_verb_check": "Dùng từ mộc mạc: cứng, đau mông, nắm, tựa lưng, sắc nhọn dữ tợn, ổn định không ngờ.",
+      "length_ceiling_target": "36 từ Việt / 64 ký tự JP (gọn, không bôi chữ).",
+      "locked_vietnamese": "Lưng con nhện khổng lồ cứng nên ngồi đau mông, nhưng cứ nắm một chiếc gai lớn sắc nhọn dữ tợn rồi tựa lưng vào chiếc khác thì tư thế lại ổn định không ngờ."
+    },
+    {
+      "scene_block_id": 10,
+      "jp_sentence": "「黙れ。魔女と魔法使い相手にそんな小細工が通じると思うな。もし蜘蛛の魔女が……ああ、分かったぞ？　大利、お前、文京区の下まで来てただろう！　そうだな！？　そうでもなければその脚についてる魔石杖に説明がつかないからなあぁあ！！？」",
+      "zero_padding_check": "Giữ nguyên các câu ngắt rời của lời mắng, không nối câu hay thêm thán từ đệm thừa.",
+      "plain_verb_check": "Dùng khẩu ngữ trực diện: Im đi, trò vặt, dưới quận Bunkyo, trượng ma thạch; chỉ ALL CAPS đúng phần hét cuối câu.",
+      "length_ceiling_target": "59 từ Việt / 121 ký tự JP (khớp nhịp cao trào).",
+      "locked_vietnamese": "\"Im đi. Đừng nghĩ mấy trò vặt đó có tác dụng trước phù thủy và pháp sư. Nhỡ Tri Chu Phù Thủy mà... À, hiểu rồi nhé? Oori, anh đã đến tận dưới quận Bunkyo rồi đúng không! Đúng chứ!? NẾU KHÔNG THÌ CÂY TRƯỢNG MA THẠCH GẮN TRÊN CHÂN KIA GIẢI THÍCH SAO ĐÂY HẢẢẢ!!?\""
+    },
+    {
+      "scene_block_id": 14,
+      "jp_sentence": "「私の疑似餌の効果、知ってるでしょ？　0933……大利は、疑似餌が青の魔女の姿に見えてたよ。大利は青の魔女を一番大切に想ってる。本当に、心から助けようと思って動いたの。許してあげて……」",
+      "zero_padding_check": "Không lặp đại từ sở hữu thừa, không thêm từ sến súa như 'xuất phát từ tận đáy lòng thiêng liêng'.",
+      "plain_verb_check": "Dùng các từ trực diện, nhất quán thuật ngữ 'mồi nhử', xưng hô 'tôi - cô' và gọi '0933... Oori'.",
+      "length_ceiling_target": "49 từ Việt / 94 ký tự JP (sát 1:1).",
+      "locked_vietnamese": "\"Cô biết hiệu quả con mồi nhử của tôi đúng không? 0933... Oori đã nhìn thấy mồi nhử mang hình dáng của Lam Phù Thủy đấy. Oori coi trọng Lam Phù Thủy nhất. Cậu ấy thật sự, thật lòng muốn đi cứu cô nên mới hành động. Cô tha cho cậu ấy đi...\""
+    },
+    {
+      "scene_block_id": 22,
+      "jp_sentence": "偉大なグレムリン工学教授は一命をもって敵勢力撃滅の突破口を開いた。その散りざまを惜しみ、そして惜しみない賞賛を送りたい。",
+      "zero_padding_check": "Tránh văn bia tang lễ hay thêm tính từ hoa mỹ, không dùng 'diệt trừ' hay 'khúc tráng ca'.",
+      "plain_verb_check": "Thay Hán-Việt hành chính bằng 'tiêu diệt lực lượng địch', 'sự hy sinh ấy', 'gửi tới ông lời khen ngợi hết lòng'.",
+      "length_ceiling_target": "38 từ Việt / 60 ký tự JP (trang trọng vừa mức, mộc mạc).",
+      "locked_vietnamese": "Vị giáo sư Công nghệ Gremlin vĩ đại đã dùng chính mạng sống của mình để mở ra bước đột phá tiêu diệt lực lượng địch. Tôi thương tiếc sự hy sinh ấy, và muốn gửi tới ông lời khen ngợi hết lòng."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

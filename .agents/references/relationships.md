@@ -73,4 +73,6 @@
 | Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
 | Lam Phù Thủy | Nanase Nanami | **tôi** | **cô** | Lãnh đạo cấp cao với cấp dưới; biết ơn vì tin tức tình báo và tiếp thu lời cảnh tỉnh |
 | Oori Kenshi | Tri Chu Phù Thủy | **tôi** | **cô** | Nói chuyện lịch sự khách khí, ngưỡng mộ vẻ đẹp công năng của loài nhện, xưng hô Tri Chu Phù Thủy-san |
-| Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **cậu** | Giọng bé gái dễ thương rụt rè, gọi cậu hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |
+| Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **anh** | Giọng bé gái dễ thương rụt rè, gọi anh hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |
+| Tri Chu Phù Thủy | Lam Phù Thủy | **tôi** | **cô** | Nói chuyện nhẹ nhàng, gọi đối phương là Lam Phù Thủy hoặc cô; đứng ra giảng hòa cho Kenshi. |
+| Lam Phù Thủy | Tri Chu Phù Thủy | **tôi** | **cô** | Ban đầu cáu kỉnh khi đang mắng Kenshi, sau đó cảm ơn vì đã hộ tống Kenshi; thái độ thẳng thắn. |

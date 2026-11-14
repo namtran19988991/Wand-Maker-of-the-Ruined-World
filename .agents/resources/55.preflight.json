@@ -1,0 +1,116 @@
+{
+  "chapter": 55,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người đó, lũ ma vật, lũ thuộc hạ",
+      "mandatory_plain_vietnamese": "đám đàn em, bọn thuộc hạ, đám ma vật",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "怪しい",
+      "ai_risk_escalation": "khả nghi",
+      "mandatory_plain_vietnamese": "đáng ngờ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm, toan tính",
+      "mandatory_plain_vietnamese": "định làm, tính làm",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "荒瀧組撃退から数日の間、東京は事後処理に追われた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật sự kiện đơn giản, giữ nguyên 1:1 cấu trúc mệnh đề, không thêm liên từ chuyển tiếp hay tính từ phóng đại.",
+      "locked_vietnamese": "Trong vài ngày sau khi đánh lui Băng Arataki, Tokyo tất bật xử lý hậu quả."
+    },
+    {
+      "jp_sentence": "荒瀧組は、敵対勢力を制圧し、捕虜を捕り、捕虜を魔法で従え勢力下に組み込む戦法を好んだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp liệt kê các hành động liên tiếp của bản gốc, không chêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Băng Arataki chuộng chiến thuật chế áp thế lực thù địch, bắt tù binh, rồi dùng ma pháp khuất phục tù binh để thu nạp dưới trướng."
+    },
+    {
+      "jp_sentence": "そうすると福岡に魔女と魔法使いは一人もいなくなる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu suy luận ngắn gọn 1:1, giữ nguyên độ trực diện và không giải thích thêm.",
+      "locked_vietnamese": "Như vậy thì ở Fukuoka sẽ không còn một phù thủy hay pháp sư nào nữa."
+    },
+    {
+      "jp_sentence": "人魚の魔女は良い魔女だが、いかんせん知能が怪しい。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc hai vế đối lập mộc mạc, dùng đúng từ 'đáng ngờ' thay cho 'khả nghi'.",
+      "locked_vietnamese": "Nhân Ngư Phù Thủy là một phù thủy tốt, nhưng ngặt nỗi trí tuệ lại đáng ngờ."
+    },
+    {
+      "jp_sentence": "この杖の面白いところは、疑似的に二つの魔法を同時使用できる事だ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu giải thích kỹ thuật trực diện, bảo toàn cấu trúc hai vế 1:1.",
+      "locked_vietnamese": "Điểm thú vị của cây trượng này là có thể sử dụng hai ma pháp cùng lúc theo kiểu giả lập."
+    },
+    {
+      "jp_sentence": "前回彼に送ったグレムリン杖の時も頼まれた話なのだが、とにかく高性能な魔力逆流防止機構が欲しいとの事だったので、故・半田教授の過去の論文を全て取り寄せ、現状の最新理論に基づき作り得る最高の機構を最高の精度で仕上げた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 1 (Mục 11): Chuỗi mệnh đề nối dài bằng thể liên tiến và mệnh đề nguyên nhân (~ので), tách đôi tại ranh giới nguyên nhân - hành động chế tác để tránh câu tiếng Việt bị ngạt thở.",
+      "locked_vietnamese": "Chuyện này cũng từng được nhờ từ hồi tôi gửi cho anh ta cây trượng Gremlin lần trước, anh ta bảo dù thế nào cũng muốn có cơ chế chống ma lực chảy ngược hiệu năng cao. Vì vậy, tôi cho chuyển toàn bộ các bài báo khoa học trước đây của cố Giáo sư Handa về, rồi dựa trên lý thuyết mới nhất hiện tại để hoàn thiện cơ chế tốt nhất có thể chế tạo với độ chính xác cao nhất."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "どういう心境の変化だろうか？　雰囲気がちょっと明るくなった気がする。よー分からんが、親友がハッピーなら俺もハピハピハッピーだ。",
+      "zero_padding_check": "Không thêm từ đệm sáo rỗng, thay 'chẳng hiểu' bằng 'không hiểu', giữ nguyên sắc thái hóm hỉnh đời thường của cụm lặp 'ハピハピハッピー'.",
+      "plain_verb_check": "Dùng từ mộc mạc 'cảm giác', 'sáng sủa hơn', 'vui', tránh từ láy tự bịa hay Hán-Việt cầu kỳ.",
+      "length_ceiling_target": "33 từ tiếng Việt, khớp sát dung lượng câu gốc.",
+      "locked_vietnamese": "Không biết tâm trạng có thay đổi gì nhỉ? Tôi có cảm giác bầu không khí đã hơi sáng sủa hơn một chút. Không hiểu rõ lắm, nhưng nếu bạn thân vui thì tôi cũng vui vui vui."
+    },
+    {
+      "scene_block_id": 12,
+      "jp_sentence": "竜の魔女は性懲りもなくコッソリ２個ほどパチろうとしていたが（ヒヨリが倒した監視役の魔女と、調布の魔女を連行中だった魔法使いが持っていた魔石）、ヒヨリに脅されるとゲロった。マジでしょーもなドラゴン。",
+      "zero_padding_check": "Giữ nguyên cấu trúc giải thích trong ngoặc đơn và câu cảm thán ngắn cuối đoạn, không bồi thêm phó từ phóng đại hay giải thích ngầm.",
+      "plain_verb_check": "Dùng động từ khẩu ngữ mộc mạc 'lén cuỗm', 'dọa', 'khai tuột ra', 'hết nói nổi'.",
+      "length_ceiling_target": "46 từ tiếng Việt, tương đương mật độ thông tin câu gốc.",
+      "locked_vietnamese": "Long Phù Thủy vẫn chứng nào tật nấy định lén cuỗm khoảng 2 viên (ma thạch mà phù thủy giám sát bị Hiyori hạ và pháp sư đang áp giải Phù Thủy Xứ Chofu mang theo), nhưng bị Hiyori dọa thì khai tuột ra. Đúng là con rồng hết nói nổi."
+    },
+    {
+      "scene_block_id": 21,
+      "jp_sentence": "まだ新貨幣流通量が少ないのに俺一人にそんなに現金で支払ったら経済に影響が出るので、俺は１億円分だけ貰い、残りは継火に貰ってからずっと放置していた品川区の金属加工工場に銀行を介してブチ込んでもらうよう頼んだ。",
+      "zero_padding_check": "Bám sát từng mệnh đề nhân quả, không chèn thêm cặp liên từ phân tích dư thừa.",
+      "plain_verb_check": "Dùng động từ cơ bản 'nhận', 'bỏ không', 'nhờ', 'rót thẳng vào' tương ứng với bản gốc.",
+      "length_ceiling_target": "52 từ tiếng Việt, bảo toàn trọn vẹn thông số kỹ thuật và hành động.",
+      "locked_vietnamese": "Lượng lưu thông tiền mới vẫn còn ít, nếu trả nhiều tiền mặt như vậy cho một mình tôi thì sẽ ảnh hưởng đến kinh tế, nên tôi chỉ nhận phần 100 triệu yên, phần còn lại nhờ chuyển qua ngân hàng rót thẳng vào xưởng gia công kim loại ở quận Shinagawa mà tôi bỏ không suốt từ khi nhận từ Kế Hỏa."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

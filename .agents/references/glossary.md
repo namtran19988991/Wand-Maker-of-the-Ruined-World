@@ -77,6 +77,7 @@
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
 | 調布の魔女 (Choufu no Majo) | **Phù Thủy Xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
+| 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 
 ---
 
@@ -137,6 +138,9 @@
 | Witch of Arachne | **Witch of Arachne** | Trượng Phép | Trượng chuyên dụng hai lớp của Tri Chu Phù Thủy chế từ chân ghế sân ga, van chống dòng chảy ngược đúc từ Gremlin của Hendensho |
 | 逆流防止機構 | **Cơ chế chống ma lực chảy ngược** | Cơ Chế / Khí Cụ | Bộ phận cơ chế tích hợp trong trượng phép giúp ngăn dòng ma lực chảy ngược gây sát thương cho người dùng |
 | 魔石杖 (Maseki-zue) | **Trượng ma thạch** | Trượng phép | Tên gọi chung cho loại trượng phép sử dụng lõi ma thạch do Kenshi chế tác. |
+| Witch of Gaze | **Witch of Gaze** | Trượng phép | Cây trượng ma thạch lõi 5 tầng có cơ chế chống ma lực chảy ngược và bộ đo ma lực do Kenshi chế tác cho Mục Ngọc Phù Thủy. |
+| Nyx Cane | **Nyx Cane** | Trượng phép | Cây trượng ma thạch lõi 5 tầng có cơ chế chống ma lực chảy ngược và bộ đo ma lực do Kenshi chế tác cho Dạ Phù Thủy. |
+| 具志堅ステークス | **Gushiken Stakes** | Trượng phép | Cây trượng ma thạch thử nghiệm vỏ cầu bọc lõi fractal thập nhị diện đều kèm lõi 2 tầng ở chuôi trượng do Kenshi chế tác cho Yên Thảo Phù Thủy, cho phép giữ ma pháp chờ và kích hoạt hai phép cùng lúc. |
 
 ---
 

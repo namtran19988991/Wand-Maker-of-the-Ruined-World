@@ -13,7 +13,6 @@
 | Từ gốc / Cấu trúc (JP) | Lối dịch AI sáo rỗng / Cấm dùng (❌) | Chuyển ngữ mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
 | `...てみせる` / `...てたまらない` | *cho mà xem, chết đi được* | *...đấy, ...thật là phiền phức* | Cụm từ nhấn mạnh sáo rỗng của dịch máy, làm giảm giá trị văn bản. |
-| `A, が` / `A, けど` (Phẩy vụn) | Ngắt phẩy trước liên từ: *"A, mà B"*, *"A, nên B"* | Bỏ dấu phẩy thừa: *"A mà B"*, *"A nên B"* | Dấu phẩy vụn vặt làm khựng mạch đọc; liên từ đã đủ kết nối hai vế. |
 | `たち` / `ら` | Lạm dụng từ *"lũ"*: *lũ người đó, lũ trẻ, lũ ma vật...* | Dùng từ tự nhiên: *đám người đó, bọn trẻ, đám ma vật...* | Dịch máy rập khuôn `たち, ら` thành *"lũ"* gây sắc thái hằn học gượng gạo. |
 | `いざという時` | *hữu sự, phòng khi hữu sự, lúc hữu sự* | *khi có biến, phòng khi có biến* | Từ *"hữu sự"* quá cổ kính, gây lạc quẻ với bối cảnh đời thường hiện đại. |
 | `〜しようとする` | *toan làm (toan nói, toan bước)* | *định làm, tính làm, thử làm, chuẩn bị làm* | Từ *"toan"* tạo cảm giác sến súa, sách vở; cần ưu tiên khẩu ngữ linh hoạt. |

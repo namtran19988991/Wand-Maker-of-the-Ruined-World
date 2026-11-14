@@ -76,3 +76,4 @@
 | Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **anh** | Giọng bé gái dễ thương rụt rè, gọi anh hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |
 | Tri Chu Phù Thủy | Lam Phù Thủy | **tôi** | **cô** | Nói chuyện nhẹ nhàng, gọi đối phương là Lam Phù Thủy hoặc cô; đứng ra giảng hòa cho Kenshi. |
 | Lam Phù Thủy | Tri Chu Phù Thủy | **tôi** | **cô** | Ban đầu cáu kỉnh khi đang mắng Kenshi, sau đó cảm ơn vì đã hộ tống Kenshi; thái độ thẳng thắn. |
+| Oori Kenshi (Tôi) | Tiên Tri Pháp Sư | **tôi** | **ông** | Trong lời dẫn truyện hoặc độc thoại khi nhắc đến Tiên Tri Pháp Sư luôn dùng đại từ 'ông ấy' (hoặc 'ông ta', 'ông chú Tiên Tri'). |

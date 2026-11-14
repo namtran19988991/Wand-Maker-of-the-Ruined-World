@@ -1,0 +1,55 @@
+{
+  "agent": "novel-editor",
+  "chapter": 55,
+  "summary": "Bản dịch Chương 55 bám sát nguyên tác tiếng Nhật, sạch từ cấm, văn phong mộc mạc và giữ chuẩn thuật ngữ dự án. Chỉ có 6 điểm nhỏ cần gọt nhẹ để loại bỏ sắc thái cổ trang, từ Hán-Việt gượng gạo và vài chỗ bồi từ/phóng tác nhẹ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 17,
+      "current_text": "Băng Arataki chuộng chiến thuật chế áp thế lực thù địch, bắt tù binh, rồi dùng ma pháp khuất phục tù binh để thu nạp dưới trướng.",
+      "proposed_text": "Băng Arataki chuộng chiến thuật chế áp thế lực thù địch, bắt tù binh, rồi dùng ma pháp khuất phục tù binh để đưa vào phe mình.",
+      "reason": "Cụm 'thu nạp dưới trướng' mang sắc thái cổ trang, kiếm hiệp; nguyên tác '勢力下に組み込む' chỉ mang nghĩa đơn giản là đưa vào phe/thế lực của mình.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "Biến địch thành đồng minh đương nhiên hiệu quả hơn hẳn việc tiêu diệt. Về mặt lý thuyết thì đó là phương án tối ưu, nhưng thực tế lại gần như bất khả thi, vậy mà vị thủ lĩnh đó đã biến phương án tốt nhất ấy thành hiện thực.",
+      "proposed_text": "Biến địch thành đồng minh đương nhiên hiệu quả hơn hẳn việc tiêu diệt. Về mặt lý thuyết thì đó là phương án tối ưu, nhưng thực tế lại gần như bất khả thi, vậy mà thủ lĩnh đó đã biến phương án tốt nhất ấy thành hiện thực.",
+      "reason": "Bỏ chữ 'vị' (kính từ bồi thêm) trước 'thủ lĩnh đó' cho khớp nguyên tác '組長は' và nhất quán thái độ của người kể chuyện với phe địch.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 169,
+      "current_text": "\"Yên Thảo Phù Thủy\", người trước giờ bị nghi nghiện thuốc và làm trùm ma túy, cũng thể hiện được màn trình diễn đáng tin cậy trong cuộc xâm lăng của Băng Arataki lần này nên cũng được chọn.",
+      "proposed_text": "\"Yên Thảo Phù Thủy\", người trước giờ bị nghi nghiện thuốc và làm trùm ma túy, cũng có đóng góp đáng tin cậy trong cuộc xâm lăng của Băng Arataki lần này nên được chọn.",
+      "reason": "Cắt bỏ cụm từ bồi vẽ 'thể hiện được màn trình diễn' (dịch từ '働きを見せた' dễ gây cảm giác biểu diễn sân khấu) và lược bớt chữ 'cũng' bị lặp ở cuối câu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 177,
+      "current_text": "Hiệp ước Hồ Biwa xem chừng cũng đang chật vật lắm. Tôi cũng thấy thế là hợp lý. Dù sao tôi cũng muốn quảng bá danh tiếng trượng ma thạch thương hiệu của mình sang tận Hiệp ước Hồ Biwa mà.",
+      "proposed_text": "Hiệp ước Hồ Biwa xem chừng cũng đang chật vật lắm. Tôi cũng thấy thế là hợp lý. Với lại tôi muốn quảng bá danh tiếng trượng ma thạch thương hiệu của mình tới Hiệp ước Hồ Biwa.",
+      "reason": "Cắt bỏ các từ bồi 'Dù sao', 'sang tận', 'mà' không có trong nguyên tác và tránh lặp từ 'cũng'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 239,
+      "current_text": "Cảm giác như vừa né được pha đặt tên lòe loẹt cho con mình ngay phút chót vậy. Sao tự dưng lại bị dọa hết hồn thế này chứ.",
+      "proposed_text": "Cảm giác như vừa né được pha đặt tên lòe loẹt cho con mình ngay phút chót vậy. Sao lại bị làm cho cuống thế này nhỉ.",
+      "reason": "Cắt bỏ từ bồi 'tự dưng' và hạ sắc thái cụm phóng tác thành ngữ 'bị dọa hết hồn' về đúng nghĩa gốc 'あせらされた' (bị làm cho cuống).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 249,
+      "current_text": "Mà sau khi tỉnh lại hậu cuộc tập kích của Băng Arataki, nghe đâu anh ta bị cô thư ký vừa khóc vừa năn nỉ nên đã có khoảng hai tuần đi nghỉ dưỡng bí mật để thư giãn, cứ tin là không có tương lai nào Tiên Tri chết vì làm việc quá sức đâu.",
+      "proposed_text": "Mà từ lúc tỉnh lại sau cuộc tập kích của Băng Arataki, nghe đâu anh ta bị cô thư ký vừa khóc vừa năn nỉ nên đã đi nghỉ dưỡng bí mật khoảng hai tuần để nghỉ ngơi, cứ tin là không có tương lai nào Tiên Tri chết vì làm việc quá sức đâu.",
+      "reason": "Sửa cụm dịch gượng 'hậu cuộc tập kích' thành cách nói tự nhiên 'từ lúc tỉnh lại sau cuộc tập kích' và gọt gọn cụm 'đã có khoảng hai tuần đi nghỉ dưỡng... để thư giãn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

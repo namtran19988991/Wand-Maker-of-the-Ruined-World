@@ -92,6 +92,9 @@
 | `一網打尽` | *tóm gọn trong một mẻ lưới* | *quét sạch, bắt trọn một mẻ, tóm gọn* | Ngữ cảnh trấn áp/truy quét tội phạm, dùng từ trực diện gãy gọn. |
 | `盾に` | *làm bia đỡ đạn* | *làm lá chắn, che chắn* | Gốc chỉ là lá chắn (`盾`), không phóng tác thành bia đỡ đạn. |
 | `こんがらがって` | *rối như tơ vò* | *rối tung, rối bời* | Cảm xúc rối bời mộc mạc, tránh lạm dụng thành ngữ 4 chữ sáo rỗng. |
+| `ブチ込まれた` | *tống thẳng vào* | *ném thẳng vào tay họ, đưa thẳng vào* | Diễn đạt sinh động, đúng khẩu ngữ đời thường thay cho từ thô cứng. |
+| `困った / 窮地に陥る` | *lâm vào thế bí* | *gặp khó khăn, rơi vào thế khó* | Tránh ẩn dụ sáo rỗng, dùng trực tiếp nghĩa đen rõ ràng. |
+| `胸が熱くなる` | *phấn chấn trong lòng* | *thấy phấn khích rồi, thấy hào hứng* | Bỏ cụm "trong lòng" dư thừa ở câu cảm thán ngắn. |
 
 ---
 

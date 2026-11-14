@@ -17,7 +17,7 @@
 | **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn trực diện thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15, 17 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật; Chuẩn hóa cấu trúc giải thích) |
 
 ---
 
@@ -489,5 +489,42 @@
 ### Bài học rút ra
 1. **Khẩu ngữ phản biện đanh thép:** Thoại tranh luận phải dứt khoát, dùng từ ngữ trực diện đời thường (`ngài còn yên tâm cái gì vậy?`, `ngài vừa đi trên dây đấy`), không bồi thêm từ đệm khách sáo dài dòng.
 2. **Khóa chặt danh xưng theo bản chất tình huống:** Trong tình huống phê phán việc đẩy trẻ em vào nguy hiểm, việc dùng `cô bé` (`あの子はまだ１５歳の女の子です`) mang sức nặng đạo đức và tính phê phán mạnh hơn hẳn cách xưng hô thân mật chung chung.
+
+---
+
+## 17. Chuẩn Hóa Cấu Trúc Giải Thích, Khi Nào Đổi Nhịp & Khi Nào Giữ Nguyên 1:1 (Chương 56)
+
+*Phân cảnh đối chiếu kỹ thuật xử lý văn phong giải thích lý thuyết và trần thuật nghiên cứu: phân biệt rõ các trường hợp ĐƯỢC PHÉP đổi nhịp/đảo vế để câu tiếng Việt tự nhiên và các trường hợp NÊN GIỮ NGUYÊN 1:1 theo nguyên tác.*
+
+### A. Trường hợp ĐƯỢC PHÉP đổi nhịp & đảo cấu trúc
+
+- **Bản gốc (JP) - Chương 56:**
+  > 変異学科は特別目立つ成果を上げていなかったが、成果に繋がっていないだけで、ずーっと地道にデータ蓄積をしていた。
+  > 変異学科は魔法医学科との取り合いの末に獲得した死刑囚を献体にして磁場の逆再生実験を行ったが、半身の痺れ、視覚障害、失神、脳内出血などが見られ、献体は死亡した。
+  > 魔力の増大に上限があるかどうか、つまりここまでは成長するけどそれ以上は無理、という頭打ちラインがあるかも、まだ分かっていない。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Khoa Biến dị không tạo ra thành tựu nào đặc biệt nổi bật, nhưng họ vẫn luôn kiên trì tích lũy dữ liệu. Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.
+  > Sau cuộc tranh chấp với Khoa Y học Ma pháp, Khoa Biến dị đã có được một tử tù làm vật thí nghiệm để thử nghiệm đảo ngược từ trường, và tử tù đã xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong.
+  > Cũng chưa rõ liệu việc gia tăng ma lực có giới hạn tối đa hay không, tức là liệu có một ngưỡng trần mà tại đó sự phát triển sẽ dừng lại và không thể tăng thêm được nữa hay không.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Tách vế nhượng bộ kẹp giữa (`～だけで`) ra cuối câu:** Khi câu JP kẹp một vế nhượng bộ ở giữa (`nhưng chỉ là chưa dẫn tới kết quả thôi, chứ...`), tách vế đó thành một câu riêng ở cuối (`Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.`) giúp vế chính liền mạch và nhấn mạnh rõ sự kiên trì.
+  - **Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ:** Tách định ngữ nhánh trái (`Sau cuộc tranh chấp với Khoa Y học Ma pháp,`) lên đầu câu làm nền, đồng thời lặp lại chủ ngữ `tử tù` ở vế triệu chứng thay vì bỏ trống chủ ngữ.
+  - **Đưa động từ nhận định (`まだ分かっていない`) lên đầu câu giải thích dài:** Với câu dài có giải thích `つまり...`, đưa `Cũng chưa rõ liệu...` lên đầu câu giúp người đọc nắm ngay trọng tâm thay vì phải đợi đến cuối câu.
+
+### B. Trường hợp NÊN GIỮ NGUYÊN trật tự & nhịp 1:1
+
+- **Bản gốc (JP) - Chương 56:**
+  > 瞑想講師として大学に招聘された高僧は一発で瞑想状態に入り、何一つ脳障害を負う事なく、ケロリとして魔力を増大させた。
+  > 胸が熱くなる。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Vị cao tăng được trường đại học mời về làm giảng viên thiền định đã vào trạng thái thiền ngay lập tức, không hề gặp phải bất kỳ tổn thương não nào, trái lại còn hoàn toàn bình an vô sự và gia tăng được ma lực của bản thân.
+  > Nghĩ đến thôi đã thấy phấn khích rồi.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **Giữ đúng trật tự 3 vế đã thuận chiều thời gian:** Khi câu gốc liệt kê trình tự rõ ràng (*vào thiền ➔ không bị tổn thương não ➔ tăng ma lực*), tuyệt đối không tự ý đảo vế 3 lên trước vế 2 hoặc dùng khẩu ngữ suồng sã (`tỉnh bơ`) làm lệch sắc thái trang trọng của nhân vật.
+  - **Giữ nguyên nhịp câu cảm thán ngắn cuối đoạn:** `胸が熱くなる。` dịch gọn thành `Nghĩ đến thôi đã thấy phấn khích rồi.`, không tự ý thêm cụm `trong lòng` thừa thãi.
 
 ---

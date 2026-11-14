@@ -304,7 +304,7 @@
 | 構造色 (Kouzoushoku) | Màu cấu trúc | Khái niệm vật lý / Quang học | Màu sắc sinh ra từ cấu trúc vật lý vi mô làm tán xạ và khúc xạ ánh sáng chứ không nhờ sắc tố hóa học (như đĩa CD, cánh bướm Morpho, lông chim công). |
 | 魔力増強薬 / 魔力ドラッグ | **Thuốc tăng cường ma lực / Ma túy ma lực** | Dược phẩm ma pháp | Thuốc tinh luyện từ nhựa cây ma vật Treant do phe bồ câu Hiệp ước Hồ Biwa điều chế; giúp tăng ma lực tạm thời vượt giới hạn nhưng làm giảm ma lực tối đa và gây nghiện nặng ở người có ít ma lực. |
 | 磁覚 | **Từ giác** | Sinh học / Giác quan | Giác quan thứ sáu ở phần đầu con người và một số loài động vật giúp cảm nhận từ trường trong vô thức. |
-| 磁場逆再生機構 | **Cơ chế chạy ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
+| 磁場逆再生機構 | **Cơ chế đảo ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
 
 ---
 

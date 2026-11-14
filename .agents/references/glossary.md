@@ -75,6 +75,7 @@
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
 | 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
+| 調布の魔女 (Choufu no Majo) | **Phù Thủy Xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
 
 ---
 
@@ -294,6 +295,7 @@
 | 花の魔女の秘蜜 | Mật ngọt bí mật của Hoa Phù Thủy | Dược chất / Bí mật | Chất dịch màu vàng kim tiết ra từ cánh hoa của Hoa Phù Thủy, có vị ngọt thanh ngào ngạt, đem lại sinh lực dồi dào; thứ khiến nhiều kẻ sẵn sàng giết người để biết được. |
 | 秘伝のタレ | Nước sốt bí truyền | Dược phẩm / Thực phẩm | Hỗn hợp dịch dạ dày của nhiều loài ma vật do Hiệp hội Thợ săn Tohoku sáng chế; có tác dụng giải độc thịt ma vật sau khi ngâm từ 3-5 ngày để người thường ăn được. |
 | 構造色 (Kouzoushoku) | Màu cấu trúc | Khái niệm vật lý / Quang học | Màu sắc sinh ra từ cấu trúc vật lý vi mô làm tán xạ và khúc xạ ánh sáng chứ không nhờ sắc tố hóa học (như đĩa CD, cánh bướm Morpho, lông chim công). |
+| 魔力増強薬 / 魔力ドラッグ | **Thuốc tăng cường ma lực / Ma túy ma lực** | Dược phẩm ma pháp | Thuốc tinh luyện từ nhựa cây ma vật Treant do phe bồ câu Hiệp ước Hồ Biwa điều chế; giúp tăng ma lực tạm thời vượt giới hạn nhưng làm giảm ma lực tối đa và gây nghiện nặng ở người có ít ma lực. |
 
 ---
 
@@ -312,6 +314,8 @@
 | ひとめぼれ (Hitomebore) | Gạo Hitomebore | Văn hóa ẩm thực / Nông sản | Thương hiệu gạo nổi tiếng thơm ngon của vùng Tohoku còn sót lại và được xuất khẩu về Tokyo. |
 | ずんだ餅 (Zundamochi) | Bánh Zundamochi | Văn hóa ẩm thực | Món bánh nếp nhân đậu nành non nghiền ngọt đặc sản của vùng Sendai/Tohoku. |
 | 鮭とば (Saketoba) | Cá hồi khô Saketoba | Văn hóa ẩm thực | Món đặc sản cá hồi khô xé sợi của Hokkaido tiếp tục được sản xuất và giao thương sau thảm họa. |
+| 暴力団対策法 | **Luật phòng chống Tội phạm có tổ chức** | Đạo luật | Đạo luật chống Yakuza ban hành năm 1992 tại Nhật Bản (viết tắt: 暴対法 ➔ Luật phòng chống Tội phạm). |
+| 暴対法 | **Luật phòng chống Tội phạm** | Đạo luật (viết tắt) | Tên gọi tắt của Luật phòng chống Tội phạm có tổ chức (暴力団対策法). |
 
 ---
 

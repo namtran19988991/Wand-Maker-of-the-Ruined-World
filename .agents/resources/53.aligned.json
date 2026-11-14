@@ -1,0 +1,246 @@
+{
+  "chapter": "53",
+  "style_nuances": [
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "時は1992年。荒瀧虎太郎が二十歳ハタチの時、暴力団対策法ができた。いわゆる暴対法ぼうたいほうと呼ばれるものだ。\n\nそれまで仁義と任侠を掲げ、必要悪を説き、しかしその表看板の裏で大儲けしていた荒瀧組は、暗黒の時代に突入した。\n\n暴対法は法治国家にあるまじき、理不尽な法律だった。\n\n警察の機嫌を損ねればヤクザ程度いつでも潰せるぞ？　とでも言わんばかりの無茶苦茶な内容で、軽い脅しやちょっとした誘拐、些細な麻薬販売だけでもヤクザは刑務所にブチ込まれた。\n\n虎太郎の父である荒瀧組初代組長、荒瀧岩夫は他の組に若い衆を殺されたカエシのために、繁華街で敵の組の幹部を二人撃ち殺した。しかし、たったそれだけの事で実刑判決を食らった。慈悲深くもカタギに気を遣い、死人をスジモノだけに収めたというのに、だ。",
+      "vi_text": "Vào năm 1992. Khi Arataki Kotarou hai mươi tuổi, Luật phòng chống Tội phạm có tổ chức ra đời. Đó là thứ thường được gọi là Luật phòng chống Tội phạm.\n\nBăng Arataki vốn luôn nêu cao nhân nghĩa và hiệp nghĩa, rao giảng về cái ác cần thiết nhưng lại kiếm bộn tiền sau tấm biển hiệu đó, đã bước vào thời kỳ đen tối.\n\nLuật phòng chống Tội phạm là một đạo luật vô lý không nên tồn tại ở một nhà nước pháp quyền.\n\nNội dung vô lý như thể muốn nói rằng chỉ cần làm phật ý cảnh sát thì cỡ Yakuza lúc nào cũng có thể bị nghiền nát, chỉ một chút đe dọa nhẹ, một vụ bắt cóc nhỏ hay buôn bán ma túy vặt vãnh thôi cũng đủ khiến Yakuza bị tống vào tù.\n\nCha của Kotarou là Thủ lĩnh đời đầu của Băng Arataki, Arataki Iwao, để trả thù cho đàn em bị băng khác giết hại, đã bắn chết hai cán bộ của băng đối địch ngay tại khu phố sầm uất. Thế nhưng, chỉ vì bấy nhiêu chuyện đó mà ông ta phải lĩnh án tù giam. Dù đã đầy lòng từ bi, biết để ý đến người dân lương thiện và chỉ gói gọn số người chết trong giới xã hội đen mà thôi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "捕まってしまった父の跡目を継ぎ、二代目荒瀧組組長となった荒瀧虎太郎は、時代の波を上手く乗りこなし、様々なシノギを展開した。\n\nホストクラブや風俗の運営。電話詐欺。馬鹿な子供を言いくるめ強盗の使い走りにしたり、麻薬の売りも間に人を噛ませ警察の捜査が荒瀧組に及ばないようにした。\n\n昔は地元の大企業に根を張り左うちわだった荒瀧組だが、暴対法のせいで最早そうはいかない。それでもケチな商売を駆使して上手く生き延びた。\n\n時々はドカンと稼げる事もあったが、年々組織規模は縮小。ライバルだった組も、自然消滅したり、解散宣言を出して消えたりした。\n\n虎太郎の奮闘虚しく、真綿で首を絞められるように、荒瀧組は小さくなっていく。",
+      "vi_text": "Kế thừa vị trí của người cha đã bị bắt và trở thành Thủ lĩnh đời thứ hai của Băng Arataki, Arataki Kotarou khéo léo lướt theo con sóng thời đại, triển khai đủ loại mánh làm ăn.\n\nĐiều hành câu lạc bộ host và tiệm đèn đỏ. Lừa đảo qua điện thoại. Dùng lời ngon ngọt dụ dỗ đám trẻ ngu ngốc làm chân sai vặt đi cướp bóc, còn việc bán ma túy thì cài người trung gian ở giữa để cuộc điều tra của cảnh sát không sờ gáy tới Băng Arataki.\n\nTrước kia Băng Arataki từng cắm rễ vào các tập đoàn lớn ở địa phương và sống sung túc nhàn hạ, nhưng vì Luật phòng chống Tội phạm nên giờ không thể làm vậy được nữa. Dù thế, chúng vẫn tận dụng đủ thứ mánh làm ăn nhỏ nhặt để khéo léo sống sót.\n\nThỉnh thoảng cũng có lúc kiếm được một mẻ lớn, nhưng quy mô tổ chức cứ thu hẹp dần qua từng năm. Các băng đối thủ cũng tự nhiên biến mất, hoặc tuyên bố giải tán rồi xóa sổ.\n\nMọi nỗ lực phấn đấu của Kotarou đều trở nên vô ích, Băng Arataki cứ ngày một teo tóp lại như bị siết cổ dần bằng lụa mềm."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "年号が令和に変わり、新時代に世間が沸いても、荒瀧組は依然暗黒時代のまま。\n\n荒瀧組による全国統一の夢を果たせず獄中死した父、初代組長の無念を思うと怒りがこみ上げた。\n\nそんな中起きたグレムリン災害は、世界を一変させた。\n\nなんと、虎太郎の弟である荒瀧虎次郎と、その愛人の木和田曜子が魔法使いと魔女として覚醒する凄まじい幸運に恵まれたのである。\n\nここしかない。",
+      "vi_text": "Ngay cả khi niên hiệu đổi sang Reiwa và người đời sục sôi trước thời đại mới, Băng Arataki vẫn chìm trong thời kỳ đen tối như cũ.\n\nCứ nghĩ đến nỗi uất hận của người cha là Thủ lĩnh đời đầu đã chết trong tù khi chưa thực hiện được giấc mộng thống nhất toàn quốc của Băng Arataki, cơn giận trong lòng hắn lại bốc lên.\n\nGiữa lúc đó, thảm họa Gremlin xảy ra đã làm thay đổi hoàn toàn thế giới.\n\nKhông ngờ rằng em trai của Kotarou là Arataki Kojirou cùng nhân tình của hắn là Kiwada Youko lại được ban cho vận may lớn lao khi thức tỉnh thành pháp sư và phù thủy.\n\nChỉ có cơ hội này thôi."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "虎太郎は長年の鬱憤を晴らす時が来たと確信した。\n\n父の夢、自分の夢、荒瀧組の夢。ヤクザ史上誰もが夢を見、しかし成し遂げた者のない、全国制覇に乗り出す時が来たのだ。\n\n30年以上の長きに渡り、社会のゴミと蔑まれてきた荒瀧組が、その恐ろしさを世に知らしめる時が来た。\n\n散々荒瀧組をナメ腐りやがった、お行儀の良いお高くとまった良い子ちゃんたちに、真の力というものを見せてやる時が来た！！\n\n虎太郎はすぐに弟の虎次郎を荒瀧組三代目組長に指名し、自分は相談役の座についた。",
+      "vi_text": "Kotarou tin chắc rằng thời khắc giải tỏa nỗi uất ức tích tụ suốt bao năm qua đã tới.\n\nGiấc mộng của cha, giấc mộng của bản thân hắn, giấc mộng của Băng Arataki. Đã đến lúc bắt tay vào công cuộc xưng bá toàn quốc mà trong lịch sử Yakuza ai cũng từng mơ ước nhưng chưa một kẻ nào đạt thành.\n\nĐã đến lúc Băng Arataki, những kẻ bị khinh miệt là rác rưởi của xã hội suốt hơn 30 năm dài đằng đẵng, cho thế giới biết đến sự đáng sợ của mình.\n\nĐã đến lúc cho đám con ngoan trò giỏi ra vẻ thanh cao tử tế vốn đã coi khinh Băng Arataki đủ điều kia thấy thế nào là sức mạnh thực sự!!\n\nKotarou lập tức chỉ định em trai Kojirou làm Thủ lĩnh đời thứ ba của Băng Arataki, còn bản thân thì ngồi vào ghế Cố vấn."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "虎次郎は魔法使いになる際に、元々強かった肉体を更に強靭にし、カリスマ性のようなものを出すようになっていた。父が歳を食ってからの子である虎次郎は40代前半で、虎太郎と比べればまだまだ若い。頭の巡りもそう悪くはない。組を率いる三代目として申し分なかった。\n\n一つ問題があるとすれば、魔法使いになり無用な情けを覚えてしまった事だ。\n\n父の薫陶を受け、情け容赦無い武闘派だった弟は、変異のせいで理解し難い仁義じみた思想に目覚めてしまっていた。建前として仁義を使うのではなく、本当に仁義を信じているかのように。それは騎士道精神にもどこか似ていた。\n\n荒瀧組三代目組長の方針として、降伏した者への慈悲深い扱いが定められた。\n\nたとえどんな敵であろうとも、素直に降伏し、荒瀧組に忠誠を誓えば、決して殺さないし、契約魔法で縛りもしない。",
+      "vi_text": "Khi trở thành pháp sư, cơ thể vốn đã khỏe mạnh của Kojirou lại càng thêm cường tráng, đồng thời toát ra một thứ giống như sức hút của người lãnh đạo. Kojirou là đứa con sinh ra khi cha đã có tuổi nên mới ở đầu độ tuổi 40, so với Kotarou thì vẫn còn trẻ chán. Đầu óc xoay xở cũng không tệ. Hắn hoàn toàn xứng đáng làm Thủ lĩnh đời thứ ba dẫn dắt băng đảng.\n\nNếu có một vấn đề, thì đó là việc sau khi trở thành pháp sư, hắn lại sinh ra lòng thương hại vô dụng.\n\nĐứa em trai từng chịu sự dạy dỗ của cha và vốn là kẻ theo phái vũ lực không chút khoan nhượng, nay vì biến dị mà lại thức tỉnh tư tưởng giống như đạo nghĩa rất khó hiểu. Không phải lấy đạo nghĩa làm bình phong bề ngoài, mà như thể hắn thực sự tin vào đạo nghĩa vậy. Điều đó có nét gì đó giống với tinh thần hiệp sĩ.\n\nChính sách của Thủ lĩnh đời thứ ba Băng Arataki quy định phải đối xử khoan hồng với những kẻ đầu hàng.\n\nDù là kẻ địch nào đi nữa, chỉ cần ngoan ngoãn đầu hàng và thề trung thành với Băng Arataki thì sẽ không bao giờ bị giết, cũng không bị trói buộc bằng ma pháp khế ước."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "生ぬるすぎる大綱に虎太郎はイラついたが、自分が相談役として助けてやればよい、となんとか吞み込んだ。\n\n虎太郎ならば、敵にも味方にも片端から契約魔法をかけ、全員決して逆らえないよう縛る。裏切りと離反はヤクザの日常茶飯事であるから。\n\n新組長も決して平和ボケをしているわけではなく、情けをかけたにも拘わらず裏切った者は死をもって罰する、と宣言したから、まあ、その点はギリギリ評価できた。\n\n相談役として虎太郎が絵図を描き、組長である虎次郎が絵図を現実のものにする。\n\n兄弟は力を合わせ、瞬く間に福岡を平定。大災害の中にあって40万人規模の人口を擁する一大生存者コミュニティを築き上げた。",
+      "vi_text": "Kotarou rất bực mình trước đường lối quá nửa vời đó, nhưng hắn tự nhủ mình chỉ cần hỗ trợ với tư cách Cố vấn là được, rồi cố nuốt cục tức xuống.\n\nNếu là Kotarou, hắn sẽ niệm ma pháp khế ước lên tất cả bất kể địch hay ta để trói buộc khiến toàn bộ không bao giờ làm trái lệnh được. Bởi phản bội và ly khai vốn là chuyện cơm bữa của giới Yakuza.\n\nTân Thủ lĩnh cũng không phải bị hòa bình làm cho lú lẫn, hắn tuyên bố kẻ nào đã được tha mạng mà vẫn phản bội thì sẽ bị xử tử, nên ở điểm đó coi như tạm chấp nhận được.\n\nVới tư cách Cố vấn, Kotarou vẽ ra kế hoạch, còn Thủ lĩnh Kojirou biến kế hoạch đó thành hiện thực.\n\nHai anh em hợp sức lại, chỉ trong chớp mắt đã bình định xong Fukuoka. Giữa đại thảm họa, họ đã dựng nên một cộng đồng người sống sót quy mô lớn với dân số lên tới 400.000 người."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "もちろん、組長とその愛人の息の合った暴力によって屈服し、荒瀧組の傘下に加えられた魔女や魔法使いが全員最初から組長に忠実だったわけではない。\n\n契約を結ばされ逆らえないだけで、今に見ていろ、という顔をする者も多かった。\n\nそういう者は、相談役である虎太郎がじっくり調略した。\n\n拷問を行い、良い警官と悪い警官の手口で心を揺さぶり。\n\n人質をとったり、抵抗感の少ない軽い悪さをさせズルズル引きずり込んだり。同じ釜の飯を食ったり、家族を先に落としその家族の口から本命を落とさせるのも有効だ。",
+      "vi_text": "Tất nhiên, không phải tất cả các phù thủy và pháp sư bị khuất phục trước bạo lực ăn ý của Thủ lĩnh cùng nhân tình rồi bị thu nạp vào dưới trướng Băng Arataki đều trung thành với Thủ lĩnh ngay từ đầu.\n\nCó rất nhiều kẻ chỉ vì bị ép ký khế ước nên không thể chống đối, chứ trên mặt vẫn hiện rõ vẻ \"cứ đợi đấy\".\n\nNhững kẻ như vậy đều được Cố vấn Kotarou từ từ thu phục.\n\nHắn tiến hành tra tấn, dùng mánh khóe đóng vai cảnh sát tốt và cảnh sát xấu để làm lung lay tâm lý.\n\nBắt giữ con tin, hoặc ép làm những việc xấu nhẹ nhàng ít gây cảm giác kháng cự rồi kéo tuột chúng lún sâu vào. Cùng ăn chung một nồi cơm, hay khuất phục gia đình chúng trước rồi dùng chính miệng người nhà để thuyết phục mục tiêu chính cũng rất hiệu quả."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "一度馴染んでしまえば、後は容易い。\n\n特に琵琶湖協定強襲制圧は、激しい戦闘を経て荒瀧組の団結力と忠誠心を増した。\n\n１名の犠牲者を出したものの、代わりに琵琶湖協定タカ派の一人であり、荒瀧組の手引きをした魔女が代わりに加入。差し引きトントンで、荒瀧組は勢いに乗った。\n\n上手く行くときは全てが上手く行くもので、琵琶湖協定のハト派が隠していた魔力増強薬の現物と製法を確保し、荒瀧組はますます強くなった。\n\n魔力増強薬は木に顔がついた気色の悪い魔物（樹老人トレントと呼ばれる）の樹液を精製して作るクスリで、飲むだけで魔力を保有限界を超え回復させブーストできる。",
+      "vi_text": "Một khi đã quen rồi thì mọi chuyện về sau rất dễ dàng.\n\nĐặc biệt, cuộc tập kích trấn áp Hiệp ước Hồ Biwa trải qua giao chiến ác liệt đã làm tăng thêm sức đoàn kết và lòng trung thành của Băng Arataki.\n\nDù có một người bỏ mạng, nhưng bù lại một phù thủy thuộc phe diều hâu của Hiệp ước Hồ Biwa vốn là kẻ dẫn đường cho Băng Arataki đã gia nhập thay thế. Tính ra hòa vốn, Băng Arataki càng thêm thừa thắng xông lên.\n\nKhi mọi chuyện đã suôn sẻ thì việc gì cũng thuận buồm xuôi gió, chúng thu giữ được cả hiện vật lẫn công thức điều chế thuốc tăng cường ma lực do phe bồ câu của Hiệp ước Hồ Biwa cất giấu, giúp Băng Arataki ngày càng lớn mạnh hơn.\n\nThuốc tăng cường ma lực là loại thuốc được điều chế bằng cách tinh luyện nhựa của loài ma vật kinh tởm có khuôn mặt trên thân cây (được gọi là Treant), chỉ cần uống vào là có thể hồi phục và đẩy ma lực vượt quá giới hạn sở hữu."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "これによって、荒瀧組の下っ端たちが魔法を唱えるだけの魔力を確保でき、戦力化した。まあ戦力化したといっても、魔女や魔法使いに比べればたかが知れているが。\n\n魔力増強薬にはデメリットもあり、荒瀧組の首脳陣は使用せず、下っ端に流すか、調略の手札として使う事が決められた。\n\n魔力増強薬は飲むだけで手軽に魔力を増やせる。だが、それは一時的なものであり、増えた魔力は使えば消える。更に、飲むたびに魔力最大値を減らしていく。下っ端の中にはクスリのキメ過ぎで塵になって消えたバカもいた。\n\n煙草や酒が年齢が若いほど依存性を高めるように、この魔力ドラッグも一定の法則で依存性を発揮した。保有魔力量が少なければ少ないほど、飲んだ際の全能感が増し、依存性と常習性が増すのである。\n\n魔女や魔法使いはまったくハマらない。一般人にとっては強烈な魔力ドーピングも、超越者にとっては大した増強にならない。魔力最大値が減るだけ損とすら言える。",
+      "vi_text": "Nhờ thứ này, đám đàn em cấp thấp của Băng Arataki có thể đảm bảo đủ lượng ma lực để niệm ma pháp, trở thành lực lượng chiến đấu. Mà nói là lực lượng chiến đấu chứ so với phù thủy hay pháp sư thì cũng không đáng là bao.\n\nThuốc tăng cường ma lực cũng có tác dụng phụ, ban đầu não của Băng Arataki quyết định không sử dụng mà chỉ tuồn xuống cho đám đàn em cấp thấp, hoặc dùng làm quân bài thu phục người khác.\n\nThuốc tăng cường ma lực chỉ cần uống vào là tăng được ma lực một cách dễ dàng. Nhưng đó chỉ là tạm thời, phần ma lực tăng thêm cứ dùng là sẽ biến mất. Hơn nữa, mỗi lần uống sẽ làm giảm giới hạn ma lực tối đa. Trong số đám đàn em cấp thấp đã có những tên ngu ngốc vì dùng thuốc quá liều mà hóa thành tro bụi rồi biến mất.\n\nGiống như thuốc lá hay rượu bia càng trẻ tuổi thì tính gây nghiện càng cao, thứ ma túy ma lực này cũng phát huy tính gây nghiện theo một quy luật nhất định. Lượng ma lực sở hữu càng ít thì cảm giác toàn năng khi uống vào càng lớn, tính lệ thuộc và thói quen nghiện ngập cũng càng tăng cao.\n\nPhù thủy và pháp sư hoàn toàn không bị nghiện. Thứ doping ma lực mãnh liệt đối với người thường này lại không mang tới sự gia tăng đáng kể nào đối với những kẻ siêu việt. Thậm chí có thể nói việc bị giảm ma lực tối đa chỉ tổ làm họ thiệt thòi."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "しかし、豊穣魔法を唱える魔力すら持っていない雑魚にとっては麻薬に等しい。一度使えば手放せなくなる強力なドラッグだ。\n\n新たな武器を手にした荒瀧組は、制圧した琵琶湖協定の中核を契約魔法と魔力ドラッグで手中に収め、逆らえないようにしてからそのままの勢いで東京へ駆け上がった。\n\n琵琶湖協定から奪った魔石で、荒瀧組は全員が魔石を持つに至っている。虎に翼である。侵攻を止める理由はない。\n\n組長は東京には豊穣魔法の恩があると腑抜けた事を言い出したが、虎太郎が奴らはキノコ病を持ち込んだから恩はナシだと言うと、それで納得した。\n\n前時代の首都東京を治めている東京魔女集会は、日本の生存者コミュニティの中で最大規模を誇る。",
+      "vi_text": "Thế nhưng, đối với đám tép riu ngay cả ma lực để niệm ma pháp phì nhiêu cũng không có thì nó không khác gì ma túy. Đó là thứ thuốc gây nghiện cực mạnh một khi đã dùng là không thể dứt ra được.\n\nNắm trong tay thứ vũ khí mới, Băng Arataki dùng ma pháp khế ước và ma túy ma lực thâu tóm nhóm nòng cốt của Hiệp ước Hồ Biwa vừa bị trấn áp, khiến chúng không thể chống đối rồi giữ nguyên khí thế đó tiến thẳng lên Tokyo.\n\nNhờ số ma thạch cướp được từ Hiệp ước Hồ Biwa, toàn bộ thành viên Băng Arataki đều đã sở hữu ma thạch. Đúng là như hổ mọc thêm cánh. Không có lý do gì để dừng cuộc xâm lược lại.\n\nThủ lĩnh bắt đầu nói những lời nhu nhược rằng Tokyo có ơn truyền dạy ma pháp phì nhiêu, nhưng khi Kotarou bảo chính bọn chúng đã mang dịch bệnh nấm tới nên không còn ơn nghĩa gì nữa, hắn đã bị thuyết phục.\n\nHội Đồng Phù Thủy Tokyo đang cai quản thủ đô Tokyo của thời đại trước tự hào là cộng đồng người sống sót có quy mô lớn nhất Nhật Bản."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "総人口200～400万人。魔女と魔法使いの数は15～30人。竜の魔女から引き出した情報はどうにも信頼性に欠けるが、その「竜の魔女」に加え、「未来視の魔法使い」「青の魔女」が危険なのは間違いない。その三人を落とせば、東京魔女集会は落ちる。\n\n魔女集会は団結力が低い。アタマを潰し、一発逆転を起こし得る特記戦力を倒すか取り込むかできれば、あとは各個撃破でしまいだ。\n\n荒瀧組の魔女と魔法使いは合わせて10人。東京魔女集会は多く見積もっても30人。\n\nただし、10人側は一致団結し、30人側は中核を担う数人を潰せば烏合の衆。\n\n勝てる。",
+      "vi_text": "Tổng dân số từ 2 đến 4 triệu người. Số lượng phù thủy và pháp sư khoảng 15 đến 30 người. Thông tin moi được từ Long Phù Thủy tuy thiếu độ tin cậy, nhưng ngoài \"Long Phù Thủy\" đó ra, chắc chắn \"Tiên Tri Pháp Sư\" và \"Lam Phù Thủy\" là những kẻ nguy hiểm. Chỉ cần hạ được ba người đó, Hội Đồng Phù Thủy Tokyo sẽ sụp đổ.\n\nHội đồng Phù thủy có tính đoàn kết thấp. Chỉ cần đập nát đầu não, đánh bại hoặc thu nạp được các lực lượng đặc biệt có khả năng lật ngược tình thế, phần còn lại cứ bẻ gãy từng người một là xong.\n\nPhù thủy và pháp sư của Băng Arataki cộng lại có 10 người. Hội Đồng Phù Thủy Tokyo ước tính nhiều nhất cũng khoảng 30 người.\n\nTuy nhiên, phe 10 người lại đoàn kết một lòng, còn phe 30 người chỉ cần đập tan vài nhân vật nòng cốt là sẽ thành đám ô hợp.\n\nThắng được."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "虎太郎はそう踏んだ。\n\n琵琶湖協定を犠牲少なく陥落させる絵図を描いてみせた虎太郎だったが、流石に未来視の魔法使いは名前から察せられる通り一筋縄ではいかなかった。\n\n内通者を作ろうと一番落としやすそうな世田谷の魔女に接触しようとしたのだが、尽く上手く行かない。単なる偶然の失敗ではなく、明らかな妨害による失敗だった。\n\n魔力ドラッグで内部から腐敗させようとしても、これまた上手くいかない。\n\n東京にも裏社会はあり、禁制品を扱っている闇商人はいた。が、未来視の魔法使いに完全にビビってしまっていて、魔力ドラッグの流通は現物を仲介者を通して渡しこそしたものの、懐にしまいこまれてしまい全く表に流れない。",
+      "vi_text": "Kotarou đã tính toán như vậy.\n\nDù Kotarou đã vẽ ra kế hoạch đánh sập Hiệp ước Hồ Biwa với rất ít thương vong, nhưng quả nhiên Tiên Tri Pháp Sư đúng như cái tên của mình, không hề dễ đối phó chút nào.\n\nHắn định tiếp cận Phù Thủy Xứ Setagaya, người có vẻ dễ mua chuộc nhất để cài làm nội gián, nhưng mọi nỗ lực đều không thành. Đó không phải là thất bại ngẫu nhiên đơn thuần, mà là thất bại do có sự cản trở rõ rệt.\n\nDù định dùng ma túy ma lực để làm mục ruỗng từ bên trong, chuyện đó cũng không suôn sẻ.\n\nỞ Tokyo cũng có thế giới ngầm và những tay buôn lậu chuyên kinh doanh hàng cấm. Thế nhưng, chúng hoàn toàn khiếp sợ Tiên Tri Pháp Sư, việc lưu thông ma túy ma lực dù đã trao tận tay hàng thật thông qua người trung gian nhưng lại bị giấu biệt đi, hoàn toàn không được tuồn ra ngoài."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "内通者を作るのと魔力ドラッグを流すのを諦め、一番隠密が得意な魔女に青の魔女の音に聞く最強魔法杖「キュアノス」を盗ませようとするも、それさえ失敗。\n\n盗む前兆など全く見せていなかったはずなのに、突然青の魔女が露骨に警戒し始め、手を出せなくなったのだ。\n\nいくら荒瀧組が団結していても、ここまで作戦を読まれ、敵の最大戦力が警戒していると、手を出せない。\n\nしかし突破口はあった。\n\n未来視の魔法使いと水面下で謀略をぶつけ合っていた虎太郎は、未来視の魔法使いの限界に気付いた。",
+      "vi_text": "Từ bỏ việc cài nội gián và tuồn ma túy ma lực, hắn định cử phù thủy giỏi ẩn nấp nhất đi đánh cắp cây trượng ma pháp mạnh nhất trứ danh \"Kyanos\" của Lam Phù Thủy, nhưng ngay cả việc đó cũng thất bại.\n\nDù đáng lẽ chưa hề để lộ bất kỳ dấu hiệu báo trước nào của vụ trộm, Lam Phù Thủy đột nhiên bắt đầu cảnh giác ra mặt khiến chúng không thể ra tay được nữa.\n\nCho dù Băng Arataki có đoàn kết đến mấy, khi kế hoạch bị bắt bài đến mức này và chiến lực mạnh nhất của kẻ địch đã cảnh giác, chúng cũng không thể manh động.\n\nThế nhưng vẫn có điểm đột phá.\n\nTrong quá trình ngầm đấu trí với Tiên Tri Pháp Sư, Kotarou đã nhận ra giới hạn của ông ta."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "作戦は妨害される。荒瀧組を追い払いたがっているような感触もした。しかし、どうやら荒瀧組の総数は分かっていないし、仕掛けた謀略全てが丹念に潰されているわけでもない。\n\n未来視の魔法使いの対応力には限界がある。\n\nそこで、虎太郎は弟である組長に進言し、未来視の魔法使いの対応力を飽和させる多方面攻撃を献策した。\n\n１０人が一丸となって攻め入るより、敵の性質から考えるにある程度数を分散させた方が効く。\n\n虎太郎の策は、当たった。",
+      "vi_text": "Kế hoạch bị cản trở. Hắn cũng cảm nhận được đối phương đang muốn xua đuổi Băng Arataki đi. Tuy nhiên, có vẻ như đối phương vẫn chưa nắm được tổng quân số của Băng Arataki, và cũng không phải mọi âm mưu hắn giăng ra đều bị đập tan triệt để.\n\nKhả năng ứng phó của Tiên Tri Pháp Sư có giới hạn.\n\nVì vậy, Kotarou đã kiến nghị với em trai là Thủ lĩnh, hiến kế tấn công đa hướng nhằm làm quá tải khả năng ứng phó của Tiên Tri Pháp Sư.\n\nXét theo tính chất của kẻ địch, việc phân tán quân số ở mức độ nhất định sẽ hiệu quả hơn là cả 10 người cùng gom lại thành một khối để tấn công.\n\nKế sách của Kotarou đã trúng đích."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "半分ほど策は読まれてしまったようだったが、文京区役所からは魔女打倒を知らせる赤い狼煙が上がり、魔法大学からも制圧と人質確保を知らせる赤い煙が上がった。調布市からも赤い狼煙が見えた。\n\n荒瀧組の東京侵攻は、現実的なラインで考え得る最高のスタートを切った。\n\nしかしその後が良くない。\n\n未来視の死亡確認を知らせる黒い狼煙がなかなか上がらない。\n\n青の魔女と竜の魔女の無力化を知らせる煙も上がらないまま、夕方になり、夜が近づいてくる。",
+      "vi_text": "Dù có vẻ một nửa kế hoạch đã bị nhìn thấu, nhưng từ Tòa thị chính quận Bunkyo đã bốc lên cột khói đỏ báo hiệu đánh bại phù thủy, và từ Đại Học Ma Pháp cũng bốc lên làn khói đỏ báo hiệu đã trấn áp và bắt giữ con tin. Từ thành phố Chofu cũng nhìn thấy cột khói đỏ.\n\nCuộc xâm lược Tokyo của Băng Arataki đã có một khởi đầu tốt nhất có thể nghĩ tới trên thực tế.\n\nThế nhưng diễn biến sau đó lại không ổn.\n\nCột khói đen báo hiệu xác nhận cái chết của Tiên Tri mãi vẫn không thấy bốc lên.\n\nKhói báo hiệu đã vô hiệu hóa Lam Phù Thủy và Long Phù Thủy cũng không được đốt lên, trời cứ thế ngả về chiều rồi màn đêm dần buông xuống."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "虎太郎は、戦闘力の低い荒瀧組相談役である。\n\n一応、「撃てア゛ー」の魔法を30発撃つ事ができ、一般人相手ならば無双できるが、超越者同士の戦いに巻き込まれれば即死する。\n\nゆえに虎太郎は安全な江東区の高層マンション最上階に手下と共に密かに陣取り、望遠鏡を使い全体の戦況を見ていた。\n\nそろそろ日が沈むかという頃になって、初撃以降膠着していた戦況は動いた。\n\nそれも、荒瀧組にとって悪い方へ。",
+      "vi_text": "Kotarou là Cố vấn của Băng Arataki với sức chiến đấu thấp.\n\nTuy hắn có thể bắn được 30 phát ma pháp \"Bắn đi (A-a-a)\", đủ sức áp đảo nếu đối thủ là người thường, nhưng nếu bị cuốn vào cuộc chiến giữa những kẻ siêu việt thì sẽ mất mạng ngay lập tức.\n\nDo đó, Kotarou cùng đám đàn em bí mật đóng chốt ở tầng cao nhất của một tòa chung cư cao tầng an toàn tại quận Koto, dùng ống nhòm quan sát tình hình chiến sự tổng thể.\n\nĐến khoảng thời gian mặt trời sắp lặn, cục diện chiến trường vốn rơi vào thế giằng co sau đợt tấn công đầu tiên đã có biến chuyển.\n\nHơn nữa, lại theo chiều hướng xấu đối với Băng Arataki."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "山の方からやってきたドラゴンが、文京区のあたりに着陸。すぐに舞い上がったかと思えば、花の魔女の領地へ飛んでいき、突如上空に現れた巨大な白い渦が大地に落下し街並みを白く染めた。\n\nそれだけではない。高速でビル群の間をすり抜け飛んだドラゴンは、数区離れた場所でも同じように巨大な白い渦を出現させ、冷気の渦でビルを凍り付かせた。\n\n虎太郎は歯を砕かんばかりに噛みしめ、望遠鏡を放り投げ、手下を連れ大急ぎで高層マンションを降り始めた。\n\n荒瀧組は、敗北した。\n\nドラゴンが自由に飛んでいるという事は、竜の魔女と最も相性の良い最大戦力の一つ、木和田が殺されたという事だ。これで１名が落ちたのが分かる。",
+      "vi_text": "Con rồng bay tới từ phía ngọn núi đáp xuống khu vực quận Bunkyo. Vừa mới tung cánh bay vọt lên lại lập tức lao về phía lãnh địa của Hoa Phù Thủy, một vòng xoáy trắng khổng lồ bất ngờ xuất hiện trên bầu trời rồi giáng xuống mặt đất, nhuộm trắng cả khu phố.\n\nKhông chỉ có vậy. Con rồng luồn lách với tốc độ cao qua các tòa nhà rồi bay tới một nơi cách đó vài quận, tiếp tục làm xuất hiện một vòng xoáy trắng khổng lồ tương tự, đóng băng các tòa nhà bằng vòng xoáy khí lạnh.\n\nKotarou nghiến răng như muốn vỡ vụn, quẳng ống nhòm đi, dẫn theo đám đàn em vội vã đi xuống khỏi tòa chung cư cao tầng.\n\nBăng Arataki đã bại trận.\n\nViệc con rồng đang tự do bay lượn có nghĩa là một trong những chiến lực mạnh nhất đồng thời khắc chế tốt nhất Long Phù Thủy, Kiwada, đã bị giết. Từ đây có thể biết một người đã ngã xuống."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "強力な冷気の魔法は、青の魔女のものだ。青の魔女が暴れ始めるまでその危険を知らせる狼煙が上がらなかったという事は、監視役の栗原は殺されている。これで２名。\n\n人質も明らかに機能していないから、魔法大学を制圧したはずの組長、若頭、舎弟頭は殺されている。これで５名。\n\n時間的に、区役所を制圧した三人は既に魔法大学に合流しているはずだ。しかし、文京区に降り立ったドラゴンはなんの迎撃も受けていなかった。青の魔女は暴走魔法の格好の的である強力な魔法を撃っていたのに、何もない。つまり、区役所担当の魔女三人も十中八九全員殺されている。これで８名。\n\n花の魔女の管理区は、斑鳩いかるがが攻めていた。そこに上空から自然災害の如き魔法が降り注いだのなら、持久戦タイプで魔力をすり減らしていただろう斑鳩は防ぐ事ができず死んだだろう。これで９名。\n\n調布の魔女を首尾よく倒し連行中だった獅子堂ししどうも、流れから考えて移動中に最後の青の魔女の魔法で殺されたと思って間違いない。",
+      "vi_text": "Ma pháp khí lạnh hùng mạnh kia là của Lam Phù Thủy. Việc không có cột khói nào báo hiệu nguy hiểm bốc lên cho đến tận lúc Lam Phù Thủy bắt đầu nổi điên có nghĩa là người làm nhiệm vụ giám sát, Kurihara, đã bị giết. Vậy là hai người.\n\nCon tin rõ ràng cũng không còn tác dụng, tức là Thủ lĩnh, Phó thủ lĩnh và Đại ca vốn đã trấn áp Đại Học Ma Pháp đều đã bị giết. Vậy là năm người.\n\nXét về mặt thời gian, ba người trấn áp Tòa thị chính đáng lẽ đã hội quân ở Đại Học Ma Pháp rồi. Thế nhưng, con rồng đáp xuống quận Bunkyo lại không hề vấp phải bất kỳ đòn đánh chặn nào. Lam Phù Thủy đã bắn ma pháp cực mạnh vốn là mục tiêu lý tưởng cho ma pháp gây bạo phát, vậy mà không có gì xảy ra. Nói cách khác, ba phù thủy phụ trách Tòa thị chính mười phần thì đến tám chín phần cũng đã bị giết sạch. Vậy là tám người.\n\nKhu vực quản lý của Hoa Phù Thủy do Ikaruga tấn công. Nếu một ma pháp chẳng khác nào thiên tai giáng xuống từ trên trời vào nơi đó, Ikaruga vốn thuộc kiểu đánh tiêu hao chắc hẳn đã bị bào mòn ma lực và không thể phòng ngự nổi mà bỏ mạng rồi. Vậy là chín người.\n\nShishidou, người đã thuận lợi đánh bại Phù Thủy Xứ Chofu và đang trên đường áp giải về, xét theo tình hình thì chắc chắn cũng đã bị giết bởi đòn ma pháp cuối cùng của Lam Phù Thủy trong lúc di chuyển."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "これで、１０名。\n\n荒瀧組の魔女と魔法使いは、全員殺された。\n\n荒瀧虎太郎は逃げた。\n\n必死に逃げた。\n\nいつ上空にドラゴンが飛んできて、絶望の白い渦が降り注ぐかと恐れながら、逃げに逃げた。",
+      "vi_text": "Vậy là mười người.\n\nToàn bộ phù thủy và pháp sư của Băng Arataki đều đã bị giết sạch.\n\nArataki Kotarou bỏ chạy.\n\nHắn bán sống bán chết bỏ chạy.\n\nVừa nơm nớp lo sợ không biết lúc nào con rồng sẽ bay tới trên bầu trời và trút vòng xoáy trắng tuyệt vọng xuống, hắn vừa cắm đầu chạy trốn."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "逃げる方角は北だ。南の本拠地方面に逃げ込む事はできない。\n\n組長が死んだのなら、契約を結ばされていた奴らが全員自由になっている。\n\nどうにかして逃げ込んだところで、恨み骨髄の民衆に袋叩きにされて死ぬ。\n\n逃げるとしたら北しかない。\n\n夜を徹して走り続け逃げた虎太郎は、手下を見張りに立たせ、国道沿いのパーキングエリアの売店のバックヤードで浅い眠りについた。",
+      "vi_text": "Hướng chạy trốn là phía bắc. Hắn không thể chạy về phía căn cứ chính ở miền nam được.\n\nNếu Thủ lĩnh đã chết, toàn bộ những kẻ bị ép ký khế ước đều đã được tự do.\n\nDù có tìm cách chạy trốn về được tới đó đi nữa, hắn cũng sẽ bị đám dân chúng hận thấu xương vây đánh đến chết.\n\nNếu muốn chạy trốn thì chỉ có hướng bắc mà thôi.\n\nSau khi chạy trốn suốt cả đêm ròng, Kotarou cắt cử đàn em đứng canh gác, còn mình thì chợp mắt ngủ nông trong kho sau của quầy hàng tại trạm dừng nghỉ ven quốc lộ."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "そして起きた時には、一人になっていた。\n\n手下は全員逃げていた。\n\n虎太郎は呆然とした。\n\nよろよろと売店を出て、荒れ果てた国道に、たった一人で立つ。\n\n風雨に晒され錆びが浮いた放置車両の車列の間から、木の枝が顔を出している。",
+      "vi_text": "Và khi thức dậy, hắn chỉ còn lại một mình.\n\nĐám đàn em đã bỏ trốn sạch.\n\nKotarou chết lặng.\n\nHắn bước thấp bước cao ra khỏi quầy hàng, đứng trơ trọi một mình trên con đường quốc lộ hoang tàn.\n\nGiữa đoàn xe bị bỏ hoang phơi mình trong mưa gió đã nổi đầy rỉ sét, những cành cây vươn dài nhô ra."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "小鳥の囀りが聞こえ、国道沿いの山際で若芽を食む鹿がじろじろ虎太郎を見ていた。\n\n無性に怒りが込み上げてきて、虎太郎は鹿に射撃魔法を撃った。\n\nしかし魔法は当たらず、鹿は少し驚いて後ずさったものの、少しの間を置いてまた若芽をのんびり食べ始める。大して怯えもしていない。\n\n「ナメやがって！　この俺をっ、荒瀧組をナメやがって！　ナメやがってナメやがってぇえええ！！　ア゛ー！　ア゛ア゛ア゛ア゛ア゛ア゛ー！！」\n\n虎太郎は半ば錯乱し、めちゃくちゃに魔法を乱射した。",
+      "vi_text": "Tiếng chim non hót vang vọng lại, một con hươu đang gặm chồi non bên sườn núi dọc quốc lộ cứ nhìn chằm chằm vào Kotarou.\n\nCơn giận vô cớ bốc lên, Kotarou bắn ma pháp xạ kích vào con hươu.\n\nThế nhưng ma pháp không trúng đích, con hươu chỉ hơi giật mình lùi lại phía sau, nghỉ một nhịp rồi lại thong thả gặm chồi non tiếp. Nó không hề tỏ ra sợ hãi là bao.\n\n\"Dám coi thường tao! Dám coi thường tao, coi thường Băng Arataki này! Dám coi thường, dám coi thường taooo!! A-a-a! A-A-A-A-A-A!!\"\n\nKotarou nửa như phát điên, xả ma pháp loạn xạ."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "jp_text": "そして我に返った時、鹿はいなくなっていた。\n\n額に青筋を立て荒い息を吐く虎太郎は、深呼吸をして己を落ち着かせた。\n\nそして考える。考える事こそが武器だから。未来が視える魔法使いすら手こずらせた、一級品の武器だ。\n\n虎太郎はしばしの熟考の末、東北狩猟組合を乗っ取る事にした。\n\n再び雌伏の時が来るだろう。しかし、東北狩猟組合の魔女や魔法使いたちに上手く取り入れば、荒瀧組再興も夢ではない。",
+      "vi_text": "Và khi hắn tỉnh táo lại, con hươu đã biến mất.\n\nKotarou nổi gân xanh trên trán, thở hồng hộc rồi hít sâu một hơi để trấn tĩnh bản thân.\n\nVà rồi hắn suy nghĩ. Bởi việc suy nghĩ chính là vũ khí của hắn. Đó là thứ vũ khí hạng nhất từng khiến ngay cả một pháp sư nhìn thấy tương lai cũng phải chật vật.\n\nSau một hồi suy tính kỹ lưỡng, Kotarou quyết định sẽ thâu tóm Hiệp hội Thợ săn Tohoku.\n\nChắc hẳn thời kỳ ẩn mình chờ thời sẽ lại tới. Thế nhưng, chỉ cần khéo léo lấy lòng các phù thủy và pháp sư của Hiệp hội Thợ săn Tohoku, việc phục hưng Băng Arataki không phải là một giấc mộng hão huyền."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "jp_text": "荒瀧組は長い暗闇の時代を耐え抜いた。\n\n今度も耐え抜いてみせる。荒瀧虎太郎が生きている限り、荒瀧組は終わらない。\n\n仙台にあるという噂の東北狩猟組合を目指し、東京魔女集会への復讐を誓い歯ぎしりしながら黙々と歩いていた虎太郎は、対面からやってくる荷車を引く一団と出会った。\n\n一団の数は２０人ほどで、全員猟銃を背負っている。\n\n一団はお互いの距離が３０歩ほどになると立ち止まり、不審そうに声をかけてきた。",
+      "vi_text": "Băng Arataki đã chịu đựng vượt qua thời kỳ đen tối dài đằng đẵng.\n\nLần này hắn cũng sẽ chịu đựng vượt qua. Chừng nào Arataki Kotarou còn sống, Băng Arataki sẽ không kết thúc.\n\nHướng về Hiệp hội Thợ săn Tohoku nghe đồn nằm ở Sendai, Kotarou vừa nghiến răng thề sẽ trả thù Hội Đồng Phù Thủy Tokyo vừa lặng lẽ bước đi, rồi hắn bắt gặp một đoàn người đang kéo xe hàng đi từ hướng đối diện tới.\n\nĐoàn người có khoảng 20 người, tất cả đều đeo súng săn trên lưng.\n\nKhi khoảng cách giữa hai bên còn chừng 30 bước chân, đoàn người dừng lại và tỏ vẻ nghi ngờ lên tiếng hỏi."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "jp_text": "「一応聞きたいんだが、魔物じゃないよな！？　すまんが喋ってみてくれないか！」\n\n「ああ！　魔物じゃない！」\n\n虎太郎が友好的な表情を張り付け、両手を上げながら答えると、一団にホッとした雰囲気が広がった。\n\n一気に気を緩めた一団は、荷物を満載した荷車を引いて虎太郎に近づき、代表者らしき人の良さそうな髭の男が物珍しそうに聞いて来る。\n\n「アンタどうした、こんなところに一人で。魔術師だって一人じゃ危ねぇぞ。魔法使い……でもないよな？」",
+      "vi_text": "\"Tôi muốn hỏi cho chắc một chút, ông không phải ma vật đấy chứ!? Xin lỗi nhưng ông thử nói gì đó xem nào!\"\n\n\"À! Tôi không phải ma vật đâu!\"\n\nKhi Kotarou trưng ra vẻ mặt thân thiện và giơ hai tay lên trả lời, bầu không khí nhẹ nhõm lan tỏa khắp đoàn người.\n\nĐoàn người lập tức buông lỏng cảnh giác, kéo những chiếc xe chất đầy hàng hóa tiến lại gần Kotarou, một người đàn ông râu ria trông có vẻ tốt bụng ra dáng người đại diện tò mò hỏi hắn.\n\n\"Sao ông lại đi một mình ở chỗ thế này? Ngay cả Ma Thuật Sư đi một mình cũng nguy hiểm lắm đấy. Ông cũng đâu phải... pháp sư nhỉ?\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "jp_text": "「ああ違う。一人でこんなところを歩いているのはやっぱり珍しいか」\n\n「そりゃあな。東京の魔女とウチの狩人が定期駆除しちゃあいるが、魔物が出るのも珍しくない。俺の隊は優秀な魔術師を護衛につけてるがね、甲類が出た日にゃあ逃げるのも厳しい。そこをアンタ、一人でぽつんと歩いてるもんだから、人型の魔物かと思ったぞ」\n\n髭の男は交易商人だと名乗り、一人で歩いていた事情を聞いて来る。\n\n虎太郎は素早く頭を巡らせ、答えた。\n\n「実は東京の商売で大失敗しちまってな。ほら、新通貨が発行されただろう？　アレの関係で大ポカをな。嫁にも子供にも逃げられちまって、無一文で、東京には居づらい。で、東北狩猟組合のお膝元で再出発できないもんかとね。一人で歩いてたのは、確かに不用心だったな。家族に見捨てられたショックで頭が変になってたらしい」",
+      "vi_text": "\"À, không phải. Đi bộ một mình ở chỗ thế này quả nhiên là lạ lắm sao?\"\n\n\"Chứ còn gì nữa. Dù phù thủy của Tokyo và thợ săn bên chỗ chúng tôi vẫn đi càn quét định kỳ, nhưng chuyện ma vật xuất hiện cũng không hiếm đâu. Đội của tôi tuy có thuê Ma Thuật Sư giỏi làm hộ vệ, nhưng vào ngày mà ma vật hạng Giáp xuất hiện thì ngay cả việc chạy trốn cũng khó khăn. Thế mà ông lại lủi thủi đi bộ một mình ở chỗ đó, nên tôi còn tưởng là ma vật hình người đấy.\"\n\nNgười đàn ông râu ria tự xưng là thương nhân giao dịch, rồi hỏi thăm hoàn cảnh vì sao hắn lại đi bộ một mình.\n\nKotarou nhanh chóng xoay chuyển đầu óc rồi trả lời.\n\n\"Thật ra tôi vừa làm ăn thất bại nặng nề ở Tokyo. Này nhé, chẳng phải tiền tệ mới vừa được phát hành sao? Tôi phạm phải một sai lầm lớn liên quan đến thứ đó. Vợ con đều bỏ đi cả, trong tay không còn một xu nên cũng khó lòng ở lại Tokyo. Thế là tôi tính xem liệu có thể làm lại từ đầu tại địa bàn của Hiệp hội Thợ săn Tohoku hay không. Đi bộ một mình thế này đúng là bất cẩn thật. Chắc tại cú sốc bị gia đình ruồng bỏ làm đầu óc tôi đâm ra lẫn thẫn rồi.\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "jp_text": "「そりゃあ、気の毒になあ。悪いが俺達はこれから東京に荷を運ばなきゃならん。仙台に同行させてはやれんが……」\n\n「いやいや、いいんだ。そっちの仕事を優先してくれ。こんなオッサンのために時間を使わせるのは悪い。ただ、東京で荷を降ろしたら仙台に戻るんだろう？　その帰り道にご一緒させて貰えないか？」\n\n「ああ、それなら全然構わん。アンタ、名前は？」\n\n「木和田だ」\n\n咄嗟に出てきた偽名は弟の愛人のものだった。荒瀧の名を隠すのは業腹だったが、今はそうも言っていられない。",
+      "vi_text": "\"Thế thì thật đáng thương quá. Ngại quá nhưng bây giờ chúng tôi phải chở hàng tới Tokyo. Không thể cho ông đi cùng tới Sendai được...\"\n\n\"Không, không sao đâu. Các anh cứ ưu tiên công việc của mình đi. Để mọi người phải tốn thời gian vì một ông chú thế này thì ngại lắm. Chỉ là, sau khi dỡ hàng ở Tokyo xong thì các anh sẽ quay về Sendai đúng không? Lúc quay về đó cho tôi đi cùng với được không?\"\n\n\"À, nếu vậy thì hoàn toàn không thành vấn đề. Mà ông tên là gì?\"\n\n\"Tôi là Kiwada.\"\n\nCái tên giả bật ra trong thoáng chốc lại là tên nhân tình của em trai hắn. Phải che giấu cái tên Arataki khiến hắn rất tức tối trong bụng, nhưng lúc này không thể câu nệ chuyện đó được."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "jp_text": "「木和田さん、俺達と一緒にいったん東京に戻るかい？」\n\n「ああいや、知り合いに会うと気まずいんでね。近くのパーキングエリアに隠れてアンタらの戻りを待ってるよ。次に東京に戻るのは東北狩猟組合の御用達商人になってからって決めてるのさ」\n\n「はっは、大きく出たなあ！」\n\n髭の男は快活に笑い、虎太郎も調子を合わせて明るく笑ってみせた。\n\nそのまま一度別れる雰囲気になったのだが、フードを被った男が挙手して話に入ってきた。",
+      "vi_text": "\"Kiwada-san này, hay là ông cứ tạm quay lại Tokyo cùng chúng tôi nhé?\"\n\n\"À không, gặp lại người quen thì ngại lắm. Tôi sẽ trốn ở trạm dừng nghỉ gần đây chờ các anh quay lại. Tôi đã quyết tâm lần tới quay lại Tokyo phải là sau khi đã trở thành thương nhân chuyên cung cấp hàng cho Hiệp hội Thợ săn Tohoku rồi.\"\n\n\"Ha ha, ông mạnh miệng thật đấy!\"\n\nNgười đàn ông râu ria cười sảng khoái, Kotarou cũng hùa theo nở nụ cười tươi tỉnh.\n\nBầu không khí đang định tạm thời chia tay tại đó, thì một người đàn ông đội mũ trùm đầu giơ tay lên xen vào cuộc trò chuyện."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "jp_text": "「すみません、俺、木和田さんをこのまま一人にさせるのはちょっと心配です。事情があったとしても、一人で交易路を歩くなんて危なくて仕方ない。身を守るために必要な簡単な事だけでも教えておきたいんですけど」\n\n「ああ、そりゃそうだ。そうした方がいいな。木和田さん、彼はウチの商隊の護衛だ。腕利きの魔術師なんでね、彼の話は参考になると思いますよ」\n\n「構いませんか？　自衛に役立つ簡単な魔法と心構えを教えたいんです」\n\n「ああ、そりゃもう願ったりですよ。お願いできますか」\n\n「ではあちらに。ここで魔法を撃って人に当たったら危ないですし」",
+      "vi_text": "\"Xin lỗi, tôi thấy để Kiwada-san ở lại một mình thế này hơi đáng lo. Dù có hoàn cảnh riêng đi nữa thì việc đi bộ một mình trên tuyến đường giao thương thế này vẫn quá nguy hiểm. Tôi muốn chỉ cho ông ấy một vài điều đơn giản cần thiết để tự bảo vệ bản thân.\"\n\n\"À, đúng thế thật. Nên làm vậy thì hơn. Kiwada-san, cậu ấy là hộ vệ của đoàn buôn chúng tôi đấy. Vì là một Ma Thuật Sư lành nghề nên tôi nghĩ lời cậu ấy nói sẽ giúp ích được cho ông.\"\n\n\"Ông không phiền chứ? Tôi muốn chỉ cho ông ma pháp đơn giản và cách chuẩn bị tâm lý giúp ích cho việc tự vệ.\"\n\n\"Ồ, được thế thì còn gì bằng. Nhờ cậu giúp tôi nhé.\"\n\n\"Vậy mời ông đi lối kia. Bắn ma pháp ở đây lỡ trúng người khác thì nguy hiểm lắm.\""
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 293,
+      "vi_end_line": 301,
+      "jp_text": "虎太郎はフードの魔術師に連れられ、商隊から少し離れた国道沿いの木立に入った。\n\n虎太郎はほくそ笑んだ。人間でも扱える魔法はいくつ覚えていてもいい。虎太郎最大の能力は作戦立案だが、魔力量だってかなり多い。こんなところで手札を増やせるとは、運が向いてきた。\n\nやはりどん底まで落ちれば後は上がるしかないという事か。\n\n木立の中で用心深く周囲を見回していたフードの魔術師は、一つ頷き、虎太郎に淡々と言った。\n\n「アンタからは悪質な獣の匂いがする。悪いが兎イツワラには近づけさせられない」",
+      "vi_text": "Kotarou được người Ma Thuật Sư đội mũ trùm đầu dẫn đi, bước vào một lùm cây ven quốc lộ cách đoàn buôn một quãng nhỏ.\n\nKotarou cười thầm trong bụng. Những ma pháp mà con người có thể sử dụng được thì học thêm bao nhiêu cũng tốt. Năng lực lớn nhất của Kotarou là vạch kế hoạch tác chiến, nhưng lượng ma lực của hắn cũng khá dồi dào. Không ngờ lại có thể tăng thêm quân bài tẩy ở một nơi thế này, vận may đang mỉm cười với hắn rồi.\n\nQuả nhiên khi đã rơi xuống tận đáy vực thì chỉ còn nước đi lên mà thôi.\n\nTrong lùm cây, người Ma Thuật Sư đội mũ trùm đầu thận trọng quan sát xung quanh một lượt, khẽ gật đầu một cái rồi thản nhiên nói với Kotarou.\n\n\"Từ người ông bốc ra mùi của một con thú độc ác. Xin lỗi nhưng tôi không thể để ông đến gần Usagi Itsuwara được.\""
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 303,
+      "vi_end_line": 311,
+      "jp_text": "「イツワラ？　何を言っ」\n\n言葉の途中で、虎太郎の首は両手に掴まれ360度回転した。\n\nフードの魔術師は冷たい目で倒れた死体を見下ろし、足で蹴り転がし灌木の茂みに押し込む。\n\nそれから木の幹に背をもたせかけ時間を潰したフードの魔術師は、怪しまれない程度の時間を空けてから商隊に戻った。\n\n「おかえり、村雲さん。彼は？」",
+      "vi_text": "\"Itsuwara? Cậu đang nói cái...\"\n\nNgay giữa chừng câu nói, cổ của Kotarou bị hai bàn tay túm lấy rồi vặn xoay một vòng 360 độ.\n\nNgười Ma Thuật Sư đội mũ trùm đầu dùng ánh mắt lạnh băng nhìn xuống cái xác vừa đổ gục, lấy chân đá lăn đi rồi nhét sâu vào trong bụi cây rậm rạp.\n\nSau đó, người Ma Thuật Sư đội mũ trùm đầu tựa lưng vào thân cây giết thời gian, chờ qua một khoảng thời gian vừa đủ để không bị nghi ngờ rồi mới quay lại đoàn buôn.\n\n\"Mừng cậu quay lại, Murakumo-san. Ông ấy đâu rồi?\""
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 313,
+      "vi_end_line": 321,
+      "jp_text": "「ああ、木和田さんはやっぱり我々を待たず自分一人で行く事にしたそうです。止める間もなく行ってしまいました」\n\n「ありゃ。いやあ、危ないと思うんだがなあ。まあちょっと雰囲気が変だったし、何か急ぎの事情があるんかね」\n\n「そうですね。彼には彼の事情があったんでしょう。しかし、俺たちには俺たちの事情がある。さあ、出発しましょう。今日中に交易品を東京に届けてしまわないと」\n\n「そうだな。さあ小休止は終わりだ！　早いとこ魔女集会の管理区に入って一息つこうや！」\n\nそして商隊は何事もなく、東京へ向かって出発した。",
+      "vi_text": "\"À, Kiwada-san bảo suy đi tính lại vẫn quyết định tự đi một mình chứ không đợi chúng ta nữa. Tôi chưa kịp ngăn lại thì ông ấy đã đi mất rồi.\"\n\n\"Ủa thế à. Chà, tôi thấy nguy hiểm lắm đấy. Mà trông bầu không khí của ông ta cũng hơi lạ, chắc là có việc gì đó gấp gáp chăng.\"\n\n\"Vâng, chắc vậy. Hẳn là ông ấy cũng có nỗi khổ riêng của mình. Tuy nhiên, chúng ta cũng có công việc của chúng ta. Nào, xuất phát thôi. Chúng ta phải giao hàng hóa tới Tokyo ngay trong hôm nay đấy.\"\n\n\"Đúng thế. Nào, giờ nghỉ giải lao kết thúc rồi! Mau chóng tiến vào khu vực quản lý của Hội đồng Phù thủy rồi nghỉ ngơi một hơi thôi!\"\n\nVà cứ thế, đoàn buôn lên đường hướng về phía Tokyo như chưa hề có chuyện gì xảy ra."
+    }
+  ]
+}

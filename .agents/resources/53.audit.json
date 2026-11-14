@@ -1,0 +1,127 @@
+{
+  "agent": "novel-editor",
+  "chapter": 53,
+  "summary": "Bản dịch Chương 53 bám sát mạch truyện và lột tả tốt góc nhìn của Arataki Kotarou, đạt chuẩn dung lượng cơ học. Đã đề xuất 15 chỉnh sửa theo nguyên tắc Phép Trừ nhằm cắt bỏ các từ láy/thành ngữ 4 chữ tự thêm không có từ tượng thanh tương đương và hạ cấp một số cụm từ tô vẽ về ngôn ngữ trần thuật trực diện sát nguyên tác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Dùng lời ngon ngọt dụ dỗ đám trẻ ngu ngốc làm chân sai vặt đi cướp bóc, còn việc bán ma túy thì cài người trung gian ở giữa để cuộc điều tra của cảnh sát không sờ gáy tới Băng Arataki.",
+      "proposed_text": "Dụ dỗ đám trẻ ngu ngốc làm chân sai vặt đi cướp, còn việc bán ma túy thì cài người ở giữa để cuộc điều tra của cảnh sát không chạm tới Băng Arataki.",
+      "reason": "Cắt bỏ cụm từ bồi 'Dùng lời ngon ngọt', từ lặp nghĩa 'trung gian' (đã có 'ở giữa' tương ứng với '間に') và hạ cấp tiếng lóng 'sờ gáy tới' về động từ mộc mạc 'chạm tới' sát với '及ばない'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Mọi nỗ lực phấn đấu của Kotarou đều trở nên vô ích, Băng Arataki cứ ngày một teo tóp lại như bị siết cổ dần bằng lụa mềm.",
+      "proposed_text": "Nỗ lực của Kotarou trở nên vô ích, Băng Arataki cứ nhỏ dần đi như bị siết cổ bằng lụa mềm.",
+      "reason": "Lược bỏ từ bồi 'Mọi... phấn đấu... đều' và hạ cấp từ láy giàu hình tượng 'teo tóp lại' về tính từ cơ bản 'nhỏ dần đi' sát với '小さくなっていく'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 3,
+      "line_approx": 33,
+      "current_text": "Kotarou tin chắc rằng thời khắc giải tỏa nỗi uất ức tích tụ suốt bao năm qua đã tới.",
+      "proposed_text": "Kotarou tin chắc đã đến lúc giải tỏa nỗi uất ức bao năm qua.",
+      "reason": "Cắt bỏ cụm từ tự giải nghĩa 'tích tụ suốt' không có trong '長年の鬱憤' và đưa 'thời khắc... đã tới' về 'đã đến lúc' khớp với '時が来た'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 37,
+      "current_text": "Đã đến lúc Băng Arataki, những kẻ bị khinh miệt là rác rưởi của xã hội suốt hơn 30 năm dài đằng đẵng, cho thế giới biết đến sự đáng sợ của mình.",
+      "proposed_text": "Đã đến lúc Băng Arataki, những kẻ bị khinh miệt là rác rưởi của xã hội suốt hơn 30 năm dài, cho người đời biết đến sự đáng sợ của mình.",
+      "reason": "Xóa từ láy 'đằng đẵng' tự thêm khi câu gốc '30年以上の長きに渡り' không có từ tượng thanh/tượng hình, và chỉnh 'thế giới' thành 'người đời' sát với '世に'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 79,
+      "current_text": "Khi mọi chuyện đã suôn sẻ thì việc gì cũng thuận buồm xuôi gió, chúng thu giữ được cả hiện vật lẫn công thức điều chế thuốc tăng cường ma lực do phe bồ câu của Hiệp ước Hồ Biwa cất giấu, giúp Băng Arataki ngày càng lớn mạnh hơn.",
+      "proposed_text": "Khi mọi chuyện đã suôn sẻ thì việc gì cũng suôn sẻ, chúng thu giữ được cả hiện vật lẫn công thức điều chế thuốc tăng cường ma lực do phe bồ câu của Hiệp ước Hồ Biwa cất giấu, Băng Arataki ngày càng mạnh hơn.",
+      "reason": "Không dùng thành ngữ 4 chữ 'thuận buồm xuôi gió' để thay cho cấu trúc lặp từ mộc mạc '上手く行くときは全てが上手く行くもので', đồng thời bỏ từ nối 'giúp' và rút 'lớn mạnh' về 'mạnh' sát với '強くなった'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 85,
+      "current_text": "Thuốc tăng cường ma lực cũng có tác dụng phụ, ban đầu não của Băng Arataki quyết định không sử dụng mà chỉ tuồn xuống cho đám đàn em cấp thấp, hoặc dùng làm quân bài thu phục người khác.",
+      "proposed_text": "Thuốc tăng cường ma lực cũng có tác dụng phụ, nhóm đầu não của Băng Arataki quyết định không sử dụng mà tuồn xuống cho đám đàn em cấp thấp, hoặc dùng làm quân bài thu phục.",
+      "reason": "Sửa cụm 'ban đầu não' dễ gây hiểu lầm khi đọc ('ban đầu, não...') sang 'nhóm đầu não' ('首脳陣'), đồng thời cắt bỏ các từ bồi 'chỉ' và 'người khác' không có trong bản gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 151,
+      "current_text": "Khói báo hiệu đã vô hiệu hóa Lam Phù Thủy và Long Phù Thủy cũng không được đốt lên, trời cứ thế ngả về chiều rồi màn đêm dần buông xuống.",
+      "proposed_text": "Khói báo hiệu đã vô hiệu hóa Lam Phù Thủy và Long Phù Thủy cũng không bốc lên, trời cứ thế về chiều rồi màn đêm đến gần.",
+      "reason": "Hạ cấp lối diễn đạt văn vẻ 'màn đêm dần buông xuống' về cụm từ trực diện 'màn đêm đến gần' sát với '夜が近づいてくる', đồng thời dịch '上がらない' đồng nhất là 'không bốc lên'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 8,
+      "line_approx": 159,
+      "current_text": "Đến khoảng thời gian mặt trời sắp lặn, cục diện chiến trường vốn rơi vào thế giằng co sau đợt tấn công đầu tiên đã có biến chuyển.",
+      "proposed_text": "Đến lúc mặt trời sắp lặn, tình hình chiến sự giằng co từ sau đợt tấn công đầu tiên đã có chuyển biến.",
+      "reason": "Rút gọn cụm dịch chữ dài dòng 'Đến khoảng thời gian' ('頃になって') và cắt bỏ cụm từ bồi 'vốn rơi vào thế' trước động từ '膠着していた'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 9,
+      "line_approx": 163,
+      "current_text": "Con rồng bay tới từ phía ngọn núi đáp xuống khu vực quận Bunkyo. Vừa mới tung cánh bay vọt lên lại lập tức lao về phía lãnh địa của Hoa Phù Thủy, một vòng xoáy trắng khổng lồ bất ngờ xuất hiện trên bầu trời rồi giáng xuống mặt đất, nhuộm trắng cả khu phố.",
+      "proposed_text": "Con rồng bay tới từ phía ngọn núi đáp xuống khu vực quận Bunkyo. Vừa mới bay vọt lên đã bay về phía lãnh địa của Hoa Phù Thủy, một vòng xoáy trắng khổng lồ bất ngờ xuất hiện trên bầu trời rồi rơi xuống mặt đất, nhuộm trắng cả khu phố.",
+      "reason": "Cắt bỏ chi tiết tô vẽ 'tung cánh', 'lập tức lao' không có trong 'すぐに舞い上がったかと思えば...飛んでいき', và hạ cấp động từ 'giáng xuống' về 'rơi xuống' sát với '落下し'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 189,
+      "current_text": "Hắn bán sống bán chết bỏ chạy.",
+      "proposed_text": "Hắn liều mạng bỏ chạy.",
+      "reason": "Không dùng thành ngữ 4 chữ 'bán sống bán chết' để dịch phó từ cơ bản '必死に', trả về từ phổ thông ngắn gọn 'liều mạng'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 11,
+      "line_approx": 191,
+      "current_text": "Vừa nơm nớp lo sợ không biết lúc nào con rồng sẽ bay tới trên bầu trời và trút vòng xoáy trắng tuyệt vọng xuống, hắn vừa cắm đầu chạy trốn.",
+      "proposed_text": "Vừa lo sợ không biết lúc nào con rồng sẽ bay tới trên bầu trời và trút vòng xoáy trắng tuyệt vọng xuống, hắn vừa chạy trốn không ngừng.",
+      "reason": "Xóa từ láy 'nơm nớp' và cụm khẩu ngữ 'cắm đầu' tự thêm khi câu gốc '恐れながら、逃げに逃げた' chỉ dùng động từ trần thuật cơ bản.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 12,
+      "line_approx": 209,
+      "current_text": "Hắn bước thấp bước cao ra khỏi quầy hàng, đứng trơ trọi một mình trên con đường quốc lộ hoang tàn.",
+      "proposed_text": "Hắn loạng choạng bước ra khỏi quầy hàng, đứng chỉ có một mình trên con đường quốc lộ hoang tàn.",
+      "reason": "Thay thành ngữ 'bước thấp bước cao' bằng từ tượng hình sát gốc 'loạng choạng' ('よろよろと') và xóa từ láy 'trơ trọi' tự thêm vào 'たった一人で立つ'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 13,
+      "line_approx": 213,
+      "current_text": "Tiếng chim non hót vang vọng lại, một con hươu đang gặm chồi non bên sườn núi dọc quốc lộ cứ nhìn chằm chằm vào Kotarou.",
+      "proposed_text": "Nghe thấy tiếng chim nhỏ hót, một con hươu đang gặm chồi non bên sườn núi dọc quốc lộ cứ nhìn chằm chằm vào Kotarou.",
+      "reason": "Chỉnh 'chim non' về đúng nghĩa 'chim nhỏ' ('小鳥') và cắt bỏ từ tô vẽ âm lượng 'vang vọng lại' không có trong '小鳥の囀りが聞こえ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 14,
+      "line_approx": 231,
+      "current_text": "Chắc hẳn thời kỳ ẩn mình chờ thời sẽ lại tới. Thế nhưng, chỉ cần khéo léo lấy lòng các phù thủy và pháp sư của Hiệp hội Thợ săn Tohoku, việc phục hưng Băng Arataki không phải là một giấc mộng hão huyền.",
+      "proposed_text": "Chắc hẳn thời kỳ ẩn mình chờ thời sẽ lại tới. Thế nhưng, chỉ cần khéo léo lấy lòng các phù thủy và pháp sư của Hiệp hội Thợ săn Tohoku, việc phục hưng Băng Arataki cũng không phải là giấc mộng.",
+      "reason": "Cắt bỏ từ láy 'hão huyền' tự bồi thêm vào cuối câu '荒瀧組再興も夢ではない'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 295,
+      "current_text": "Kotarou cười thầm trong bụng. Những ma pháp mà con người có thể sử dụng được thì học thêm bao nhiêu cũng tốt. Năng lực lớn nhất của Kotarou là vạch kế hoạch tác chiến, nhưng lượng ma lực của hắn cũng khá dồi dào. Không ngờ lại có thể tăng thêm quân bài tẩy ở một nơi thế này, vận may đang mỉm cười với hắn rồi.",
+      "proposed_text": "Kotarou cười thầm. Những ma pháp con người có thể dùng được thì nhớ thêm bao nhiêu cũng tốt. Năng lực lớn nhất của Kotarou là vạch kế hoạch tác chiến, nhưng lượng ma lực của hắn cũng khá nhiều. Lại có thể tăng thêm quân bài ở một nơi thế này, vận may đã quay về phía hắn rồi.",
+      "reason": "Hạ cấp tính từ 'dồi dào' về 'nhiều' ('多い'), bỏ từ bồi 'tẩy' trong 'quân bài tẩy' ('手札' chỉ là bài trên tay) và đưa lối nói hoa mỹ 'vận may đang mỉm cười với hắn' về sát gốc '運が向いてきた'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    }
+  ]
+}

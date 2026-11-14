@@ -1,0 +1,116 @@
+{
+  "chapter": 53,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "父",
+      "ai_risk_escalation": "phụ thân",
+      "mandatory_plain_vietnamese": "cha",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người, lũ phù thủy",
+      "mandatory_plain_vietnamese": "đám, những, các",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu, khi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "仁義",
+      "ai_risk_escalation": "đạo nghĩa giang hồ",
+      "mandatory_plain_vietnamese": "đạo nghĩa",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm",
+      "mandatory_plain_vietnamese": "định làm, tìm cách làm",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "虎太郎の父である荒瀧組初代組長、荒瀧岩夫は他の組に若い衆を殺されたカエシのために、繁華街で敵の組の幹部を二人撃ち殺した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 vế câu trần thuật, không thêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Cha của Kotarou là Thủ lĩnh đời đầu của Băng Arataki, Arataki Iwao, để trả thù cho đàn em bị băng khác giết hại, đã bắn chết hai cán bộ của băng đối địch ngay tại khu phố sầm uất."
+    },
+    {
+      "jp_sentence": "捕まってしまった父の跡目を継ぎ、二代目荒瀧組組長となった荒瀧虎太郎は、時代の波を上手く乗りこなし、様々なシノギを展開した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc mệnh đề trần thuật trực diện.",
+      "locked_vietnamese": "Kế thừa vị trí của người cha đã bị bắt và trở thành Thủ lĩnh đời thứ hai của Băng Arataki, Arataki Kotarou khéo léo lướt theo con sóng thời đại, triển khai đủ loại mánh làm ăn."
+    },
+    {
+      "jp_sentence": "相談役として虎太郎が絵図を描き、組長である虎次郎が絵図を現実のものにする。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Bảo toàn 2 mệnh đề sóng đôi 1:1, không thêm từ nối thừa.",
+      "locked_vietnamese": "Với tư cách Cố vấn, Kotarou vẽ ra kế hoạch, còn Thủ lĩnh Kojirou biến kế hoạch đó thành hiện thực."
+    },
+    {
+      "jp_sentence": "山の方からやってきたドラゴンが、文京区のあたりに着陸。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên câu đơn ngắn gọn như bản gốc.",
+      "locked_vietnamese": "Con rồng bay tới từ phía ngọn núi đáp xuống khu vực quận Bunkyo."
+    },
+    {
+      "jp_sentence": "虎太郎は歯を砕かんばかりに噛みしめ、望遠鏡を放り投げ、手下を連れ大急ぎで高層マンションを降り始めた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên chuỗi hành động dồn dập trong một câu, không tách vụn hay thêm liên từ.",
+      "locked_vietnamese": "Kotarou nghiến răng như muốn vỡ vụn, quẳng ống nhòm đi, dẫn theo đám đàn em vội vã đi xuống khỏi tòa chung cư cao tầng."
+    },
+    {
+      "jp_sentence": "言葉の途中で、虎太郎の首は両手に掴まれ360度回転した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Bảo toàn sự ngắn gọn, lạnh lùng 1:1 của câu trần thuật hành động.",
+      "locked_vietnamese": "Ngay giữa chừng câu nói, cổ của Kotarou bị hai bàn tay túm lấy rồi vặn xoay một vòng 360 độ."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "散々荒瀧組をナメ腐りやがった、お行儀の良いお高くとまった良い子ちゃんたちに、真の力というものを見せてやる時が来た！！",
+      "zero_padding_check": "Không thêm thán từ hay từ nối thừa, giữ nguyên cấu trúc cảm thán cuối câu.",
+      "plain_verb_check": "Dùng từ đời thường ('con ngoan trò giỏi', 'ra vẻ thanh cao', 'coi khinh'), không nâng cấp từ vựng.",
+      "length_ceiling_target": "30 từ VI / 57 ký tự JP (Ratio < 0.88)",
+      "locked_vietnamese": "Đã đến lúc cho đám con ngoan trò giỏi ra vẻ thanh cao tử tế vốn đã coi khinh Băng Arataki đủ điều kia thấy thế nào là sức mạnh thực sự!!"
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "もちろん、組長とその愛人の息の合った暴力によって屈服し、荒瀧組の傘下に加えられた魔女や魔法使いが全員最初から組長に忠実だったわけではない。",
+      "zero_padding_check": "Không chèn thêm liên từ giải thích, giữ đúng cấu trúc phủ định một phần.",
+      "plain_verb_check": "Từ vựng trực diện ('bị khuất phục', 'ăn ý', 'nhân tình', 'trung thành'), không hoa mỹ hóa.",
+      "length_ceiling_target": "36 từ VI / 68 ký tự JP (Ratio < 0.88)",
+      "locked_vietnamese": "Tất nhiên, không phải tất cả các phù thủy và pháp sư bị khuất phục trước bạo lực ăn ý của Thủ lĩnh cùng nhân tình rồi bị thu nạp vào dưới trướng Băng Arataki đều trung thành với Thủ lĩnh ngay từ đầu."
+    },
+    {
+      "scene_block_id": 6,
+      "jp_sentence": "アンタからは悪質な獣の匂いがする。悪いが兎イツワラには近づけさせられない",
+      "zero_padding_check": "Không thêm từ đệm cuối câu, giữ nguyên câu ngắn gọn sát gốc.",
+      "plain_verb_check": "Giữ nguyên từ đời thường ('mùi của một con thú độc ác'), không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "26 từ VI / 36 ký tự JP (Ratio < 0.88)",
+      "locked_vietnamese": "Từ người ông bốc ra mùi của một con thú độc ác. Xin lỗi nhưng tôi không thể để ông đến gần Usagi Itsuwara được."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -57,3 +57,5 @@
 | 清水 (Shimizu) | Shimizu | Nhân viên thuộc tổ truyền tin của Tiên Tri Pháp Sư tại Tòa thị chính quận Bunkyo. |
 | 木和田 | **Kiwada** | Nữ phù thủy nửa người nửa ngựa của Băng Arataki, khoảng 40 tuổi, cầm ma thạch dùng đao và không hành ma pháp |
 | 七瀬 七海 (Nanase Nanami) | **Nanase Nanami** | Phó giáo sư Khoa Ngôn ngữ Ma pháp, Đại Học Ma Pháp Tokyo; dùng ma pháp giả chết ẩn nấp thu thập tin tức khi trường bị tấn công và thẳng thắn thức tỉnh Lam Phù Thủy. |
+| 荒瀧虎太郎 (Arataki Kotarou) | **Arataki Kotarou** | Thủ lĩnh đời thứ hai và Cố vấn của Băng Arataki, anh trai của Kojirou; người vạch mưu lược thâu tóm Hiệp ước Hồ Biwa và tấn công Tokyo; bị Murakumo Kariya bẻ cổ tiêu diệt trên đường trốn chạy về phía bắc. |
+| 荒瀧虎次郎 (Arataki Kojirou) | **Arataki Kojirou** | Thủ lĩnh đời thứ ba của Băng Arataki, em trai của Kotarou và là nhân tình của Kiwada Youko; pháp sư thức tỉnh ma pháp khế ước và thể chất cường tráng; tử trận tại Đại Học Ma Pháp Tokyo dưới tay Lam Phù Thủy. |

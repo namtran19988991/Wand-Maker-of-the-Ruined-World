@@ -1,0 +1,71 @@
+{
+  "agent": "novel-editor",
+  "chapter": 58,
+  "summary": "Bản dịch Chương 58 nhìn chung bám sát nguyên tác, giữ tốt giọng văn đời thường, hóm hỉnh và tuân thủ quy chuẩn xưng hô, thuật ngữ. Chỉ có 8 điểm nhỏ cần tinh gọn để cắt bỏ từ bồi khẩu ngữ, từ cầu khiến lạc tông, thành ngữ 4 chữ hoặc dịch rập khuôn cấu trúc tiếng Nhật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "\"Hôm nay trời quang mây tạnh nhé. Đúng là ngày đẹp để chơi sông nhỉ.\"",
+      "proposed_text": "\"Hôm nay trời quang đãng nhé. Đúng là ngày đẹp để chơi sông nhỉ.\"",
+      "reason": "Bản gốc JP (本日は晴天なり) chỉ nói trời quang/nắng đẹp, việc dùng thành ngữ 4 chữ \"trời quang mây tạnh\" tự thêm ý không có trong gốc; đổi về \"trời quang đãng\" giúp sát nghĩa và gọn hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 33,
+      "current_text": "Trong lúc tôi đang ngẩn người nhìn dáng vẻ mặc đồ bơi có phần mới mẻ của Hiyori, phía Hiyori cũng nhìn tôi chằm chằm.",
+      "proposed_text": "Trong lúc tôi đang ngẩn người nhìn dáng vẻ mặc đồ bơi có phần mới mẻ của Hiyori, cô ấy cũng nhìn tôi chằm chằm.",
+      "reason": "Cụm \"phía Hiyori\" dịch rập khuôn cấu trúc ～の方 của tiếng Nhật gây đơ cứng và lặp tên riêng; thay bằng \"cô ấy\" giúp câu tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 47,
+      "current_text": "Khi tôi ăn miếng trả miếng nhìn chằm chằm lại, Hiyori nhận ra ánh mắt rồi hơi rụt người lại với vẻ ngượng ngùng.",
+      "proposed_text": "Khi tôi không chịu thua nhìn chằm chằm lại, Hiyori nhận ra ánh mắt rồi hơi rụt người lại với vẻ ngượng ngùng.",
+      "reason": "Tự ý dùng thành ngữ 4 chữ \"ăn miếng trả miếng\" mang sắc thái thù địch để dịch động từ đơn giản 張り合って (cạnh tranh, không chịu thua), làm lệch sắc thái trêu đùa của bản gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 4,
+      "line_approx": 75,
+      "current_text": "\"Cô nói cái gì thế? Tôi đang bảo nhìn thấy hơi ngại nên hãy che da lại đi mà! Này, áo hoodie của tôi. Mặc cái này vào đi.\"",
+      "proposed_text": "\"Cô nói cái gì thế? Tôi đang bảo nhìn thấy hơi ngại nên che da lại đi mà! Này, áo hoodie của tôi. Mặc cái này vào đi.\"",
+      "reason": "Tự chèn từ cầu khiến sách vở \"hãy\" không có trong câu thoại vội vã của bản gốc (肌隠してくれって言ってんの！), gây khập khiễng với ngữ khí khẩu ngữ \"đi mà!\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 147,
+      "current_text": "Daidarabotchi thì ngược lại, nó tha cho ma vật yếu và động vật. Nghe nói trong lãnh địa của nó tràn ngập đám tép riu kiểu đó. Đổi lại, nó rất nhạy với việc ma vật mạnh hay phù thủy, pháp sư xâm nhập lãnh địa, nghe đâu sẽ truy sát dai dẳng và triệt để cho bằng được. Vì thế ma vật càng mạnh càng né tránh lãnh địa của Daidarabotchi.",
+      "proposed_text": "Daidarabotchi thì ngược lại, nó tha cho ma vật yếu và động vật. Nghe nói trong lãnh địa của nó tràn ngập đám tép riu kiểu đó. Đổi lại, nó rất nhạy với việc ma vật mạnh hay phù thủy, pháp sư xâm nhập lãnh địa, nghe đâu sẽ tìm giết dai dẳng và triệt để. Vì thế ma vật càng mạnh càng né tránh lãnh địa của Daidarabotchi.",
+      "reason": "Nâng cấp động từ 殺しにかかってきた thành từ Hán-Việt nặng màu hành động \"truy sát\" và tự bồi cụm \"cho bằng được\" không có trong nguyên tác; hạ về \"tìm giết\" và cắt bỏ phần đệm thừa.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 6,
+      "line_approx": 157,
+      "current_text": "\"Trước khi tôi hay đến Okutama thì ở đây cũng đâu có ma vật mạnh xuất hiện đúng không? Ngay cả khi có tôi ở đó thì ma vật vẫn tự tiện kéo tới thành phố Ome, nên tôi không liên quan đâu. Có hai lý do có thể nghĩ đến.",
+      "proposed_text": "\"Trước khi tôi hay đến Okutama thì ở đây cũng đâu có ma vật mạnh xuất hiện đúng không? Ngay cả khi có tôi thì ma vật vẫn tự tiện kéo tới thành phố Ome, nên tôi không liên quan đâu. Có hai lý do có thể nghĩ đến.",
+      "reason": "Cụm \"ở đó\" tự chèn thêm vào câu (私がいても không có \"ở đó\") vừa dư thừa vừa dễ gây hiểu nhầm quy chiếu sang Okutama ở câu trước thay vì thành phố Ome ở vế sau.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 175,
+      "current_text": "Hiyori đáng ghét, dám cười thật luôn mới ghê chứ. Không tha được.",
+      "proposed_text": "Hiyori đáng ghét, dám cười thật luôn. Không tha được.",
+      "reason": "Tự ý bồi thêm cụm khẩu ngữ \"mới ghê chứ\" không có trong nguyên tác (素で笑いやがった), làm câu độc thoại bị kéo dài và cường điệu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 181,
+      "current_text": "Nghe nói trước khi nuôi cô ấy đã mượn sách ở thư viện đại học để tìm hiểu về ma vật, nhưng theo lời cô ấy thì không nhớ từng thấy thông tin nào dưới góc độ ma vật học có thể giải thích được sự yên bình của Okutama.",
+      "proposed_text": "Nghe nói trước khi nuôi cô ấy đã mượn sách ở thư viện đại học để tìm hiểu về ma vật, nhưng cô ấy bảo không nhớ từng thấy thông tin nào dưới góc độ ma vật học có thể giải thích được sự yên bình của Okutama.",
+      "reason": "Cụm \"theo lời cô ấy thì\" diễn đạt dài dòng, không có trong nguyên tác (～という話である) và làm khuyết chủ ngữ ở vế sau; rút gọn thành \"cô ấy bảo\" giúp câu mạch lạc và ngắn gọn hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

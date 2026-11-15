@@ -307,6 +307,7 @@
 | 磁覚 | **Từ giác** | Sinh học / Giác quan | Giác quan thứ sáu ở phần đầu con người và một số loài động vật giúp cảm nhận từ trường trong vô thức. |
 | 磁場逆再生機構 | **Cơ chế đảo ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
 | 魔力鍛錬棺 | **Quan tài rèn luyện ma lực** | Thiết bị ma pháp | Thiết bị dạng hộp đứng cỡ nhà vệ sinh di động gắn nam châm xung quanh và xoay bằng động cơ dây cót, sản xuất hàng loạt ở Tokyo để người dân rèn luyện ma lực. |
+| 新円 / 旧円 | **yên mới / yên cũ** | Tiền tệ | Hệ thống tiền tệ tái phát hành sau thảm họa Gremlin với tỷ giá 1 yên mới bằng 10 yên cũ. |
 
 ---
 
@@ -328,6 +329,7 @@
 | 暴力団対策法 | **Luật phòng chống Tội phạm có tổ chức** | Đạo luật | Đạo luật chống Yakuza ban hành năm 1992 tại Nhật Bản (viết tắt: 暴対法 ➔ Luật phòng chống Tội phạm). |
 | 暴対法 | **Luật phòng chống Tội phạm** | Đạo luật (viết tắt) | Tên gọi tắt của Luật phòng chống Tội phạm có tổ chức (暴力団対策法). |
 | フラワーコーラ | **Flower Cola** | Đặc sản / Đồ uống | Thức uống giả cola chế biến từ thành phần thực vật, đặc sản mới của quận Taito ra mắt sau khi phát hành tiền tệ mới. |
+| 賽の河原 (Sai no Kawara) | **Sai no Kawara** | Điển tích văn hóa | Bờ sông nơi vong linh trẻ nhỏ xếp tháp đá trong tín ngưỡng dân gian Nhật Bản; trò xếp đá bên sông (Sai no Kawara). |
 
 ---
 

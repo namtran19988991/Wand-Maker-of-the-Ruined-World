@@ -1,0 +1,106 @@
+{
+  "chapter": 58,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng đáng",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không đáng",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "やつ",
+      "ai_risk_escalation": "gia hỏa, tiểu tử",
+      "mandatory_plain_vietnamese": "con, thứ, loại, món",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "盾に",
+      "ai_risk_escalation": "làm bia đỡ đạn",
+      "mandatory_plain_vietnamese": "làm lá chắn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "特に",
+      "ai_risk_escalation": "hơn bao giờ hết",
+      "mandatory_plain_vietnamese": "đặc biệt",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "昨日贈ったばかりの新ローブを着てウキウキ奥多摩に遊びに来たヒヨリは、クーラーボックスとビーチパラソル、バーベキューセットと水着や日焼け止めを入れたバッグを全部まとめて担いで鼻歌を歌いながら川辺に向かった。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cấu trúc mệnh đề bổ ngữ nhánh trái đứng trước danh từ chính (Left-branching Complex Clause theo Mục 11.2): đưa hành động mặc áo choàng lên đầu câu làm tiền đề rồi nối tiếp mạch hành động của Hiyori, tránh dịch rập khuôn 'Hiyori, người mặc...'.",
+      "locked_vietnamese": "Mặc chiếc áo choàng mới vừa tặng hôm qua, Hiyori hớn hở đến Okutama chơi, vác gọn toàn bộ thùng giữ lạnh, dù đi biển, bộ đồ nướng BBQ cùng túi đựng đồ bơi và kem chống nắng, vừa hát nhẩm vừa đi về phía bờ sông."
+    },
+    {
+      "jp_sentence": "東京は艱難辛苦を乗り越え、七転び八起きで少しずつ文明を復興させ、平和に近づいている。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật mộc mạc liệt kê các bước tiến triển: giữ nguyên số lượng mệnh đề 1:1 theo trình tự gốc, không chèn cặp liên từ phân tích hay từ nối giải thích thừa.",
+      "locked_vietnamese": "Tokyo đã vượt qua gian nan vất vả, ngã bảy lần đứng dậy tám lần để từng chút một khôi phục văn minh và tiến gần tới hòa bình."
+    },
+    {
+      "jp_sentence": "その代わり、強大な魔物や魔女・魔法使いの縄張り侵入には目敏く、執拗かつ徹底的に殺しにかかってきたそうだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật giải thích tập tính của Daidarabotchi: giữ nguyên cấu trúc mệnh đề 1:1, dùng động từ trực diện, không tách vế hoặc thêm từ đệm cảm xúc.",
+      "locked_vietnamese": "Đổi lại, nó rất nhạy với việc ma vật mạnh hay phù thủy, pháp sư xâm nhập lãnh địa, nghe đâu sẽ truy sát dai dẳng và triệt để cho bằng được."
+    },
+    {
+      "jp_sentence": "第一、乙類魔物以上をオクタメテオライトが拒絶しているとしたら、推定乙類の火蜥蜴とフヨウが平然としていられるのはおかしい。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu lập luận điều kiện trực diện 2 vế: giữ nguyên mệnh đề giả định và kết luận 1:1, không bồi thêm liên từ chuyển tiếp dài dòng.",
+      "locked_vietnamese": "Thứ nhất, nếu Oktameteorite bài xích ma vật từ hạng Ất trở lên, thì việc kỳ giông lửa và Fuyou ước chừng ở hạng Ất vẫn bình thản ở đây được là rất vô lý."
+    },
+    {
+      "jp_sentence": "謎だ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu độc thoại ngắn cụt kết thúc đoạn (Staccato Thought Fragment theo Mục 11.3): giữ đúng nhịp câu ngắn 3 chữ để bảo toàn sự dứt khoát của nhân vật.",
+      "locked_vietnamese": "Bí ẩn thật."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 7,
+      "jp_sentence": "まあラベルに直接書かれた値段は1980新円（19800旧円）だったから、こういう生活必需品に含まれない嗜好品的な物はまだまだ貴重という事か。",
+      "zero_padding_check": "Không thêm từ đệm nhấn mạnh như 'thậm chí', 'quả thực', 'đến mức'. Chuyển trực tiếp '嗜好品的な物' thành 'những món đồ mang tính xa xỉ không thuộc nhóm nhu yếu phẩm'.",
+      "plain_verb_check": "Dùng động từ, tính từ phổ thông: 'ghi trực tiếp', 'quý hiếm', tránh từ hoa mỹ sáo rỗng.",
+      "length_ceiling_target": "32 từ tiếng Việt, bám sát dung lượng thông tin gốc 1:1 (<= 1.2x).",
+      "locked_vietnamese": "Mà giá ghi trực tiếp trên nhãn là 1.980 yên mới (19.800 yên cũ), nên những món đồ mang tính xa xỉ không thuộc nhóm nhu yếu phẩm thế này vẫn còn rất quý hiếm."
+    },
+    {
+      "scene_block_id": 22,
+      "jp_sentence": "「ああ、そこは心配するな。魔女は素肌でも頑丈だ。不意の襲撃でもお前の盾になるぐらい問題ない。安心しろ」",
+      "zero_padding_check": "Không thêm thán từ thừa hay từ đệm cảm xúc; giữ nguyên 4 câu ngắn gọn của Hiyori, dịch đúng ngôi 'tôi - anh'.",
+      "plain_verb_check": "Khóa bẫy '盾に': dùng 'làm lá chắn' thay vì phóng tác thành 'làm bia đỡ đạn'; dùng tính từ mộc mạc 'cứng cáp' cho '頑丈'.",
+      "length_ceiling_target": "29 từ tiếng Việt, ngắn gọn dứt khoát ngang nguyên tác.",
+      "locked_vietnamese": "\"À, chuyện đó thì đừng lo. Phù thủy dù là da thịt trần cũng cứng cáp lắm. Kể cả bị tập kích bất ngờ thì làm lá chắn cho anh cũng không thành vấn đề. Yên tâm đi.\""
+    },
+    {
+      "scene_block_id": 45,
+      "jp_sentence": "奥多摩にもダイダラボッチ型の「そこにいるだけで強い魔物が近づかない、近づいたとしても即殺す」めちゃつよ魔物が潜んでいるとすれば、奥多摩の平和さは合理的に説明できる。",
+      "zero_padding_check": "Không thêm dấu gạch ngang dài (—) hay từ giải thích ngầm; giữ cấu trúc trích dẫn trong ngoặc kép của nguyên tác.",
+      "plain_verb_check": "Dịch 'めちゃつよ魔物' thành 'ma vật siêu mạnh' sát khẩu ngữ Kenshi, dùng 'ẩn nấp' thay vì từ Hán-Việt nặng nề.",
+      "length_ceiling_target": "42 từ tiếng Việt, khớp đúng số mệnh đề câu gốc.",
+      "locked_vietnamese": "Nếu ở Okutama cũng ẩn nấp một con ma vật siêu mạnh kiểu Daidarabotchi, dạng \"chỉ cần ở đó là ma vật mạnh không lại gần, còn có lại gần cũng giết ngay\", thì sự yên bình của Okutama có thể giải thích hợp lý."
+    },
+    {
+      "scene_block_id": 55,
+      "jp_sentence": "火蜥蜴もフヨウも生まれつきグレムリンを持っているから、魔女の子とはいえ判定的には魔物のはずだ。",
+      "zero_padding_check": "Không thêm cặp liên từ phức tạp, chỉ dùng một cặp 'nên... dù...' tương ứng 'から... とはいえ' của gốc.",
+      "plain_verb_check": "Giữ nguyên thuật ngữ cố định 'kỳ giông lửa', 'Fuyou', 'Gremlin', 'ma vật'; dùng từ phổ thông 'bẩm sinh', 'phân định'.",
+      "length_ceiling_target": "31 từ tiếng Việt, bám sát độ dài và lập luận trực diện của câu gốc.",
+      "locked_vietnamese": "Cả kỳ giông lửa lẫn Fuyou đều có Gremlin bẩm sinh, nên dù là con của phù thủy thì về mặt phân định cũng phải là ma vật mới đúng."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "chapter": 59,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không còn",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật, dã thú",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "異変",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "biến dị kỳ lạ, hiện tượng khác thường, sự bất thường",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người đó, lũ ma vật",
+      "mandatory_plain_vietnamese": "đám ma vật, đám người, nhóm",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu, khi",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, và, đồng thời",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "青の魔女は今まで三度東京を救った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn mở chương, giữ nguyên 1 mệnh đề trực diện 1:1 không bồi từ.",
+      "locked_vietnamese": "Lam Phù Thủy đến nay đã ba lần cứu Tokyo."
+    },
+    {
+      "jp_sentence": "押しも押されぬ最強の魔女であり、情け容赦なく、性格もとっつきにくい青の魔女は今まで畏怖と共に語られてきたが、最近は人気が高まってきた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 Mục 11 (Left-branching Complex Clause): Cụm định ngữ đứng trước danh từ Lam Phù Thủy quá dài, giữ nguyên mạch 2 vế đối lập (trước đây - gần đây) nhưng đặt cụm miêu tả làm tiền đề đầu câu.",
+      "locked_vietnamese": "Là phù thủy mạnh nhất không thể bàn cãi, không hề nương tay và tính cách cũng khó gần, từ trước tới nay Lam Phù Thủy vẫn được nhắc đến cùng sự kính sợ, nhưng gần đây cô ấy ngày càng được yêu thích."
+    },
+    {
+      "jp_sentence": "安価な大量生産では絶対に競争に勝てないから、俺のターゲットは高級品を求める層なのだ。安売りはしないし、質を落としてまで量産もしない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc 2 câu và số mệnh đề của nguyên tác, dùng 'không' thay cho 'chẳng', tránh từ nối học thuật.",
+      "locked_vietnamese": "Sản xuất hàng loạt giá rẻ thì chắc chắn không cạnh tranh nổi, nên đối tượng của tôi là nhóm khách tìm kiếm hàng cao cấp. Tôi không bán phá giá, cũng không hạ chất lượng để sản xuất hàng loạt."
+    },
+    {
+      "jp_sentence": "もうゴールでいいよな。作業が大変な割に作ってて面白みが無いし、いい加減疲れたし飽きた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 câu độc thoại thực dụng, mộc mạc, giữ đúng nhịp chán nản trực tiếp của Kenshi.",
+      "locked_vietnamese": "Thế này là đạt mục tiêu rồi nhỉ. Công việc thì vất vả mà làm lại không thấy thú vị gì, tôi cũng mệt và chán rồi."
+    },
+    {
+      "jp_sentence": "採れたての落花生、里芋、レンコン、人参に、フヨウが俺より上手く育ててくれたでっかい椎茸を千切って全部鍋にぶち込み、自家製醤油と一緒にじっくりコトコト煮込んで旬の食材の煮物にする。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 1 Mục 11: Chuỗi hành động dài 89 ký tự nối liên tiếp bằng thể て; giữ mạch liệt kê nguyên liệu rồi ngắt nhịp tự nhiên sang thao tác xé nấm cho vào nồi ninh.",
+      "locked_vietnamese": "Lạc mới thu hoạch, khoai sọ, củ sen, cà rốt, thêm cả nấm hương to đùng mà Fuyou trồng khéo hơn tôi, tôi xé nhỏ tất cả rồi ném hết vào nồi, ninh liu riu cùng nước tương tự làm thành món hầm nguyên liệu theo mùa."
+    },
+    {
+      "jp_sentence": "黒グレムリンの消滅までにかかる時間は個体差がある。長ければ３時間、早ければ１０分もたない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 câu giải thích kỹ thuật gọn gàng 1:1 của Hiyori, không thêm từ nối giải thích thừa.",
+      "locked_vietnamese": "Thời gian cho tới khi Gremlin đen tan biến tùy thuộc vào từng cá thể. Lâu thì 3 tiếng, nhanh thì không trụ nổi 10 phút."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 4,
+      "jp_sentence": "俺が見ていない時は仮面を外している事も多く、多大な功績、ファッション、顔の良さが合わさり、青の魔女は大学でキャーキャー言われているらしい。",
+      "zero_padding_check": "Không thêm thán từ hay phó từ phóng đại; giữ nguyên ngữ khí nghe kể 'nghe nói'.",
+      "plain_verb_check": "Dùng 'tháo mặt nạ', 'khuôn mặt đẹp', 'được hò reo' thay cho từ Hán-Việt hoa mỹ.",
+      "length_ceiling_target": "33 từ VI so với 66 ký tự JP (đạt trần dung lượng).",
+      "locked_vietnamese": "Những lúc tôi không nhìn thấy thì cô ấy cũng thường tháo mặt nạ ra, cộng thêm chiến công lớn, thời trang và khuôn mặt đẹp, nghe nói Lam Phù Thủy ở trường đại học được người ta hò reo hâm mộ lắm."
+    },
+    {
+      "scene_block_id": 15,
+      "jp_sentence": "まあ俺は一足先に鉄鋼羊＆蜘蛛糸の最強ローブを青の魔女様に献上したんですけどね。時代の最先端をいけ、ヒヨリ。",
+      "zero_padding_check": "Giữ nguyên khẩu khí tự hào nhẹ của Kenshi, giữ hậu tố -sama theo Mục 9 style-guide.",
+      "plain_verb_check": "Dùng 'tặng cho' thay vì từ cổ trang như 'tiến cống'; dùng 'Lam Phù Thủy-sama' thay vì 'đại nhân'.",
+      "length_ceiling_target": "32 từ VI so với 54 ký tự JP.",
+      "locked_vietnamese": "Mà tôi thì đã đi trước một bước, tặng chiếc áo choàng mạnh nhất làm từ lông Cừu Thép và tơ nhện cho Lam Phù Thủy-sama rồi đấy nhé. Hãy đi đầu thời đại đi, Hiyori."
+    },
+    {
+      "scene_block_id": 50,
+      "jp_sentence": "「考えたんだが。超遠距離から同時詠唱をしているという可能性は無いか。異常震動の大きさが距離に反比例するなら？」",
+      "zero_padding_check": "Giữ nguyên cấu trúc 3 câu ngắn tách biệt của lời thoại Hiyori, không nối gộp hay thêm liên từ giải thích.",
+      "plain_verb_check": "Dùng từ trực diện 'niệm chú đồng thời từ khoảng cách siêu xa', 'tỷ lệ nghịch với khoảng cách'.",
+      "length_ceiling_target": "29 từ VI so với 55 ký tự JP.",
+      "locked_vietnamese": "\"Tôi có nghĩ thế này. Liệu có khả năng ai đó đang niệm chú đồng thời từ khoảng cách siêu xa không. Nếu độ lớn của rung chấn bất thường tỷ lệ nghịch với khoảng cách thì sao?\""
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

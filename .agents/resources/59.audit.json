@@ -1,0 +1,63 @@
+{
+  "agent": "novel-editor",
+  "chapter": 59,
+  "summary": "Bản dịch Chương 59 nhìn chung rất mộc mạc, giữ đúng giọng văn điềm tĩnh của Kenshi, tuân thủ tốt quy chuẩn kính ngữ (-sama, -san) và niệm chú. Chỉ còn một vài chỗ nhỏ bị đệm thêm từ thừa, dùng từ hơi sáo hoặc dịch sát chữ gây gượng nhẹ cần gọt bớt.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 29,
+      "current_text": "Đặc biệt là bùa hộ mệnh có nhu cầu tăng cao, nhiều xưởng chế tạo mới liên tiếp được lập ra.",
+      "proposed_text": "Đặc biệt là bùa hộ mệnh có nhu cầu tăng cao, nhiều xưởng chế tạo mới được lập ra.",
+      "reason": "Cắt bỏ từ 'liên tiếp' tự chèn thêm vì câu gốc JP (製造工房がいくつも新設されている) chỉ nói có nhiều xưởng mới được lập.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 65,
+      "current_text": "Hiện nay họ đã mở tới chi nhánh thứ 5, còn chi nhánh thứ 6 và thứ 7 đang chuẩn bị khai trương. Ngoài ra, nghe nói chi nhánh thứ 2 đặt tại quận Bunkyo từng bị Băng Arataki đập phá tan hoang và chịu thiệt hại nặng nề. Đồ rác rưởi.",
+      "proposed_text": "Hiện nay họ đã mở tới chi nhánh thứ 5, còn chi nhánh thứ 6 và thứ 7 đang chuẩn bị khai trương. Ngoài ra, nghe nói chi nhánh thứ 2 đặt tại quận Bunkyo từng bị Băng Arataki đập phá và chịu thiệt hại nặng nề. Đồ rác rưởi.",
+      "reason": "Cắt bỏ từ phóng đại 'tan hoang' không có trong nguyên tác (店を荒らされ).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 97,
+      "current_text": "Để xác định giới hạn của việc rèn luyện ma lực, cần có phù thủy hay pháp sư nhìn trực tiếp sự dao động ma lực, hoặc kiểm tra độ dao động bằng máy đo ma lực. Vì không thể bắt những bậc siêu việt dạo này đang đặc biệt bận rộn do sự bất thường của ma vật hạng Giáp phải ngồi canh người thường rèn luyện ma lực, nên trên thực tế máy đo ma lực là thứ bắt buộc phải có.",
+      "proposed_text": "Để xác định giới hạn của việc rèn luyện ma lực, cần có phù thủy hay pháp sư nhìn trực tiếp sự dao động ma lực, hoặc kiểm tra độ dao động bằng máy đo ma lực. Vì không thể bắt những người siêu việt dạo này đang đặc biệt bận rộn do sự bất thường của ma vật hạng Giáp phải ngồi canh người thường rèn luyện ma lực, nên trên thực tế máy đo ma lực là thứ bắt buộc phải có.",
+      "reason": "Hạ cấp cụm từ mang sắc thái cổ trang 'những bậc siêu việt' (超越者たち) về 'những người siêu việt' cho tự nhiên và nhất quán với các chương trước.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 4,
+      "line_approx": 135,
+      "current_text": "Thịt con ma vật hươu biến dị bị đám kỳ giông lửa phun lửa hạ gục ở gần lò phản xạ rồi hưng phấn vây quanh thì đem ngâm vào nước sốt bí truyền để giải độc. Sau đó chỉ rắc muối đơn giản rồi nướng lên làm bít tết.",
+      "proposed_text": "Thịt con ma vật hươu biến dị mà đám kỳ giông lửa phun lửa hạ gục rồi hưng phấn ở gần lò phản xạ thì đem ngâm vào nước sốt bí truyền để giải độc. Sau đó chỉ rắc muối đơn giản rồi nướng lên làm bít tết.",
+      "reason": "Cắt bỏ chi tiết 'vây quanh' tự bịa thêm vì bản gốc JP (火蜥蜴たちが火炎放射で仕留め興奮していた) chỉ nói đám kỳ giông lửa phun lửa hạ gục rồi hưng phấn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 143,
+      "current_text": "Chuyện xảy ra vào một ngày thu đã vào độ sâu như thế.",
+      "proposed_text": "Chuyện xảy ra vào một ngày cuối thu như thế.",
+      "reason": "Sửa lỗi dịch sát chữ đơ cứng 'thu đã vào độ sâu' (秋も深まる) về cách diễn đạt tiếng Việt tự nhiên, gọn gàng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 209,
+      "current_text": "Đúng rồi. Độ rung này tuy kích thước khác nhau, nhưng rất giống thứ đó.",
+      "proposed_text": "Đúng rồi. Độ rung này tuy độ lớn khác nhau, nhưng rất giống thứ đó.",
+      "reason": "Sửa lỗi dịch sát chữ 'kích thước' (大きさ) khi nói về độ rung (震動) sang 'độ lớn' cho tự nhiên và nhất quán với đoạn 25.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 245,
+      "current_text": "Trong lúc tôi đang nghiêng đầu suy nghĩ, Hiyori vốn cũng đang mải suy nghĩ liền giơ nhẹ tay lên rồi nói.",
+      "proposed_text": "Trong lúc tôi đang nghiêng đầu, Hiyori vốn cũng đang mải suy nghĩ giơ nhẹ tay lên nói.",
+      "reason": "Cắt bỏ từ 'suy nghĩ' bị lặp thêm sau 'nghiêng đầu' (首を傾げていると) và các từ nối đệm 'liền', 'rồi' không có trong bản gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

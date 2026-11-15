@@ -215,6 +215,9 @@
 | 荒瀧組 | Băng Arataki | Tổ chức / Thế lực | Một trong năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 渡鴉 (Watarikarasu) | Băng Watarikarasu | Tổ chức / Thế giới ngầm | Đường dây buôn bán chợ đen khét tiếng tại quận Suginami do Shirokarasu cầm đầu, đội lốt tiệm cầm đồ và trại trẻ mồ côi. |
 | 警備隊 (Keibitai) | Đội cảnh vệ | Lực lượng trật tự / Vũ trang | Lực lượng tuần tra, giữ gìn an ninh trật tự và hỗ trợ diệt trừ ma vật tại các quận nội đô Tokyo thời kỳ hậu thảm họa. |
+| 赤水門工房 (Akasuimon Koubou) | **Xưởng Akasuimon** | Tổ chức | Xưởng sản xuất trượng phép cao cấp tại quận Kita có chất lượng xếp sau 0933, quy tụ nhiều cựu sinh viên Khoa Công nghệ Gremlin và cung cấp trượng cho đội cảnh vệ các quận. |
+| 浅草水車センター (Asakusa Suisha Center) | **Asakusa Suisha Center** | Tổ chức | Xưởng lớn dọc sông Sumida sử dụng động lực từ hệ thống guồng nước để sản xuất hàng loạt trượng phép bình dân và bột mài Gremlin. |
+| アトリエTODOROKI (Atelier TODOROKI) | **Atelier TODOROKI** | Tổ chức | Hãng ma cụ lớn nhất ngành bùa hộ mệnh với hơn 70% thị phần, nổi bật với dịch vụ lấy máu buổi sáng và giao hàng buổi chiều. |
 
 ---
 

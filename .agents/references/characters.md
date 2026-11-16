@@ -61,3 +61,4 @@
 | 荒瀧虎次郎 (Arataki Kojirou) | **Arataki Kojirou** | Thủ lĩnh đời thứ ba của Băng Arataki, em trai của Kotarou và là nhân tình của Kiwada Youko; pháp sư thức tỉnh ma pháp khế ước và thể chất cường tráng; tử trận tại Đại Học Ma Pháp Tokyo dưới tay Lam Phù Thủy. |
 | 海老名昭典 (Ebina Akinori) | **Ebina Akinori** | Chủ tiệm bán buôn Gremlin 'Đá ma pháp Ebina' tại chợ đầu mối trung ương quận Minato; em trai ruột của Ebina Shiori (Nhân Ngư Phù Thủy). |
 | 海老名汐梨 (Ebina Shiori) | **Ebina Shiori** | Tên thật của Nhân Ngư Phù Thủy, chị gái ruột của Ebina Akinori; nguyên nhân viên thủy cung, dung hợp với lươn điện trong thảm họa Gremlin. |
+| ワルディフリード・クヴァント (Waldifried Quant) | **Waldifried Quant (Giáo sư Quant)** | Giáo sư kế nhiệm Giáo sư Handa tại Khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo; am hiểu hình học và nghề mộc mỹ nghệ, người đề xuất ý tưởng Xích Gremlin. |

@@ -1,0 +1,116 @@
+{
+  "chapter": 61,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật, dã thú",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ (hoặc khi/nếu theo ngữ cảnh)",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "しかも",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, đồng thời",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "異変",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "hiện tượng khác thường, sự bất thường",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới, trên thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn, đúng chuẩn thiếu nữ",
+      "mandatory_plain_vietnamese": "kiểu, có vẻ, toát lên vẻ",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "久しぶりに奥多摩に遊びに来たオコジョがちょっとやつれていたので、俺は居間のテーブルに敷いたブランケットに小さな体を横たえ、櫛で優しくブラッシングした。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc 3 mệnh đề thuận chiều nguyên nhân - hành động 1 - hành động 2 của nguyên tác, không thêm từ nối thừa.",
+      "locked_vietnamese": "Vì con chồn tuyết lâu rồi mới ghé Okutama chơi trông hơi hốc hác, nên tôi đặt thân hình nhỏ bé của nó lên tấm chăn trải trên bàn phòng khách rồi nhẹ nhàng chải lông bằng lược."
+    },
+    {
+      "jp_sentence": "髪に血を吸わせてそうな戦歴してる癖に、日頃の丁寧なケアが窺える上品で艶やかな黒髪をしてやがりますね。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ đứng trước dài (nhánh trái) bổ nghĩa cho mái tóc đen; giữ thứ tự tiền đề trước và cụm danh từ chính sau cho thuận ngữ pháp tiếng Việt.",
+      "locked_vietnamese": "Rõ ràng mang chiến tích như từng để tóc thấm máu, vậy mà lại có mái tóc đen thanh lịch, bóng mượt cho thấy được chăm sóc kỹ lưỡng hằng ngày."
+    },
+    {
+      "jp_sentence": "ヤバすぎる。アメリカ滅びたな。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Độc thoại ngắn cụt lột tả nhận xét thẳng thừng, hóm hỉnh của Kenshi; giữ nhịp câu cụt gọn tương ứng 1:1.",
+      "locked_vietnamese": "Nguy quá. Nước Mỹ tiêu rồi."
+    },
+    {
+      "jp_sentence": "俺の最新作賢者の杖はウケが悪く、魔力定規製作はウケが良かったが退屈でダルい仕事だった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Khóa nguyên 3 mệnh đề đối xứng của câu gốc, dùng từ mộc mạc đời thường.",
+      "locked_vietnamese": "Tác phẩm mới nhất của tôi là Trượng Hiền Giả không được ưa chuộng lắm, còn việc làm thước đo ma lực tuy được đón nhận tốt nhưng lại là công việc nhàm chán và mệt mỏi."
+    },
+    {
+      "jp_sentence": "魔力を注ぐと力場が発生する。浮力についてはよく分からんが、注いだ魔力と発生効果の比から考えて、浮くのはオマケだ。魔力の力場が主要効果だな",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 3 câu thoại giải thích gãy gọn của Hiyori, không nối câu hay thêm thắt phó từ.",
+      "locked_vietnamese": "Rót ma lực vào thì trường lực sẽ sinh ra. Về lực nổi thì tôi không rõ lắm, nhưng xét theo tỷ lệ giữa ma lực truyền vào và hiệu quả tạo ra, việc nổi lên chỉ là phần phụ thôi. Trường ma lực mới là hiệu quả chính."
+    },
+    {
+      "jp_sentence": "クロスした二本の鎖の輪がキュアノスのコアを土星の輪のように囲み、魔法を圧縮。範囲を限定し、大きさを縮小し、貫通力を上げ、強度や射出速度を上昇させる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ đúng nhịp 2 câu và liệt kê các tác dụng kỹ thuật gãy gọn 1:1.",
+      "locked_vietnamese": "Hai vòng xích bắt chéo bao quanh lõi của Kyanos như vành đai sao Thổ, nén ma pháp lại. Giới hạn phạm vi, thu nhỏ kích thước, tăng lực xuyên thấu và nâng cao độ bền cũng như tốc độ phóng."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "頭から尻尾まで丁寧に梳いてやり、最後に顎を軽くくすぐってやると、オコジョは疲労感を吹き飛ばした血色の良い顔色でスヤスヤ深い眠りに入った。",
+      "zero_padding_check": "Không thêm thán từ hay từ đệm cảm xúc; giữ nguyên các hành động chải đầu tới đuôi và cù nhẹ dưới cằm.",
+      "plain_verb_check": "Dùng động từ đơn giản: chải kỹ, cù nhẹ, thổi bay mệt mỏi, chìm vào giấc ngủ say.",
+      "length_ceiling_target": "32 từ tiếng Việt, khớp sát dung lượng câu gốc.",
+      "locked_vietnamese": "Tôi chải kỹ từ đầu đến đuôi rồi cuối cùng cù nhẹ dưới cằm, thế là con chồn tuyết với sắc mặt hồng hào như vừa thổi bay hết mệt mỏi liền ngủ thiếp đi ngon lành."
+    },
+    {
+      "scene_block_id": 14,
+      "jp_sentence": "琵琶湖協定は元々タカ派とハト派で魔女・魔法使いの対立構造があったコミュニティだが、荒瀧組からの甲類魔物異変という波状攻撃の前には団結を強いられ、依然としてわだかまりは残るものの、軋轢は少なくなったようだ。",
+      "zero_padding_check": "Không giải nghĩa ngầm thêm chi tiết chính trị; giữ nguyên cấu trúc nhượng bộ cuối câu.",
+      "plain_verb_check": "Dùng từ trực diện: đối lập, buộc phải đoàn kết, khúc mắc, xích mích.",
+      "length_ceiling_target": "52 từ tiếng Việt, tương đương mật độ thông tin câu gốc.",
+      "locked_vietnamese": "Hiệp ước Hồ Biwa vốn là cộng đồng có sự đối lập giữa phe diều hâu và phe bồ câu trong giới phù thủy và pháp sư, nhưng trước những đợt tấn công liên tiếp từ Băng Arataki đến sự bất thường của ma vật hạng Giáp, họ buộc phải đoàn kết, nên dù vẫn còn khúc mắc nhưng xem ra xích mích đã giảm bớt."
+    },
+    {
+      "scene_block_id": 36,
+      "jp_sentence": "消費魔力は変わらないし、威力も、まあ、結果的には変わったが、込めた魔力が増幅された訳じゃない。ただ、小さく圧縮されて、圧縮された結果初速も上がっている。",
+      "zero_padding_check": "Giữ nguyên ngập ngừng 'ừm' tương ứng 'まあ', không thêm liên từ phân tích thừa.",
+      "plain_verb_check": "Dùng từ cơ bản: tiêu hao, thay đổi, khuếch đại, nén nhỏ, tăng lên.",
+      "length_ceiling_target": "42 từ tiếng Việt, sát hoàn toàn với cấu trúc 2 câu gốc.",
+      "locked_vietnamese": "Lượng ma lực tiêu hao không đổi, uy lực thì, ừm, xét về kết quả đúng là có thay đổi, nhưng không phải ma lực truyền vào được khuếch đại lên. Chỉ là nó bị nén nhỏ lại, và kết quả của việc bị nén là vận tốc ban đầu cũng tăng lên."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

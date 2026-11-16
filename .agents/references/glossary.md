@@ -142,6 +142,9 @@
 | Nyx Cane | **Nyx Cane** | Trượng phép | Cây trượng ma thạch lõi 5 tầng có cơ chế chống ma lực chảy ngược và bộ đo ma lực do Kenshi chế tác cho Dạ Phù Thủy. |
 | 具志堅ステークス | **Gushiken Stakes** | Trượng phép | Cây trượng ma thạch thử nghiệm vỏ cầu bọc lõi fractal thập nhị diện đều kèm lõi 2 tầng ở chuôi trượng do Kenshi chế tác cho Yên Thảo Phù Thủy, cho phép giữ ma pháp chờ và kích hoạt hai phép cùng lúc. |
 | 賢者の杖 (ワイズ・ワンド) | **Trượng Hiền Giả** | Trượng rèn luyện ma lực | Cây trượng gỗ rèn luyện ma lực mọi lúc mọi nơi do Kenshi sáng chế từ gỗ cứng của Fuyou, đầu trượng gắn u gỗ đính viên sapphire lớn cùng cơ cấu nam châm dây cót bên trong; được tặng cho Hiyori. |
+| クヴァント式魔法圧縮交叉円環 | **Vòng nén ma pháp đan xen kiểu Quant** | Cơ chế / Trang bị | Hệ thống hai vòng xích Gremlin đan xen bao quanh lõi trượng do Kenshi chế tạo, giúp nén phạm vi, tăng tốc độ phóng và lực xuyên thấu của ma pháp. |
+| グレムリン鎖 | **Xích Gremlin** | Vật phẩm gia công | Chuỗi xích liền khối không mối nối đẽo từ Gremlin lấy cảm hứng từ xích gỗ chạm khắc, tạo ra trường lực nén ma pháp khi nối thành vòng tròn. |
+| 魔力定規 | **Thước đo ma lực** | Dụng cụ | Dụng cụ đo lường ma lực do Kenshi chế tác sau Trượng Hiền Giả. |
 
 ---
 

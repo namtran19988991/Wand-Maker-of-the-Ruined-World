@@ -1,0 +1,103 @@
+{
+  "agent": "novel-editor",
+  "chapter": 61,
+  "summary": "Bản dịch Chương 61 có độ khớp nghĩa gốc tốt, sạch từ cấm và giữ đúng quy chuẩn niệm chú lẫn hậu tố danh xưng. Chỉ cần tinh giản một số chỗ còn bồi thêm từ đệm, dùng thành ngữ hoặc dịch thô sát chữ để câu văn gãy gọn 1:1 hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 65,
+      "current_text": "Lý do Giáo sư Ohinata mệt mỏi là vì phải tham dự liên tiếp các cuộc họp chuyên gia về việc mở rộng khu vực kinh tế. Thật sự vất vả cho cô bé quá. Nếu là tôi phải tham gia thì chắc đã bị loét dạ dày phải cấp cứu từ tận sáu tiếng trước giờ họp ngày đầu tiên rồi.",
+      "proposed_text": "Lý do Giáo sư Ohinata mệt mỏi là vì phải tham dự liên tiếp các cuộc họp chuyên gia về việc mở rộng khu vực kinh tế. Thật sự vất vả rồi. Nếu là tôi phải tham gia thì chắc đã bị loét dạ dày phải cấp cứu từ tận sáu tiếng trước giờ họp ngày đầu tiên rồi.",
+      "reason": "Câu gốc JP chỉ viết \"マジでご苦労様。\", không có cụm \"cho cô bé quá\". Cắt bỏ phần bồi thêm không có trong nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 101,
+      "current_text": "Và nhờ dữ liệu di chuyển về phía đông từ Hokkaido trải dài đến Kyushu được thu thập đầy đủ, điểm đến của ma vật hạng Giáp cũng đã lộ diện.",
+      "proposed_text": "Và nhờ thu thập được dữ liệu di chuyển về phía đông từ Hokkaido đến Kyushu, điểm đến của ma vật hạng Giáp cũng đã rõ.",
+      "reason": "Bản dịch tự thêm \"trải dài\", \"đầy đủ\" và nâng cấp \"判明した\" thành \"lộ diện\". Rút gọn lại và dùng từ mộc mạc \"đã rõ\" để khớp 1:1 với bản gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 175,
+      "current_text": "Sau đó, để không làm hai vị nữ giới đang nghỉ ngơi thức giấc, tôi cầm tập tài liệu nghiên cứu của Khoa Công nghệ Gremlin mà Giáo sư Ohinata mang sang làm quà rồi nhẹ bước đi vào xưởng.",
+      "proposed_text": "Sau đó, để không làm hai người đang nghỉ ngơi thức giấc, tôi cầm tập tài liệu nghiên cứu của Khoa Công nghệ Gremlin mà Giáo sư Ohinata mang sang làm quà rồi nhẹ bước đi vào xưởng.",
+      "reason": "Cụm \"hai vị nữ giới\" (dịch từ \"女性陣\") mang sắc thái sách vở, cứng nhắc kiểu Translationese; chuyển về \"hai người\" cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 195,
+      "current_text": "Tôi đọc lướt qua toàn bộ, và thứ thu hút ánh nhìn của tôi nhất là \"Xích Gremlin\", thứ thậm chí chưa thành lý thuyết mà mới chỉ là ghi chú ý tưởng chợt lóe lên.",
+      "proposed_text": "Tôi đọc lướt qua toàn bộ, và thứ khiến tôi chú ý nhất là \"Xích Gremlin\", thứ thậm chí chưa thành lý thuyết mà mới chỉ là ghi chú ý tưởng.",
+      "reason": "Dịch thô từng chữ \"目を惹かれた\" thành \"thu hút ánh nhìn của tôi\" và tự bồi thêm \"chợt lóe lên\" không có trong cụm \"思いつきメモ\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 213,
+      "current_text": "Tôi thấy ý đồ nói khéo kiểu \"chuyền cái ghi chú ý tưởng trường không thử được này qua cho Giáo sư Ohinata, biết đâu lọt vào mắt xanh của 0933 rồi anh ta tự làm thử luôn thì sao\". Nhưng tôi sẵn lòng mắc bẫy đấy. Tại nghe vui mà.",
+      "proposed_text": "Tôi thấy ý đồ nói khéo kiểu \"chuyền cái ghi chú ý tưởng trường không thử được này qua cho Giáo sư Ohinata, biết đâu được 0933 để mắt tới rồi anh ta tự làm thử luôn thì sao\". Nhưng tôi sẵn lòng mắc bẫy đấy. Tại nghe vui mà.",
+      "reason": "Bản gốc chỉ dùng cách nói trần thuật mộc mạc \"目に留まれば\", không dùng thành ngữ \"lọt vào mắt xanh\".",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 235,
+      "current_text": "Ngước nhìn lên trần nhà, sợi xích Gremlin vẫn mang ánh sáng trắng và dính chặt trên trần không rơi xuống.",
+      "proposed_text": "Ngước nhìn lên trần nhà, sợi xích Gremlin vẫn mang ánh sáng trắng và dính chặt trên trần.",
+      "reason": "Tự chèn thêm cụm \"không rơi xuống\" không có trong nguyên tác \"天井に張り付きっぱなしだ\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 255,
+      "current_text": "Không làm gì cả mà đứng quan sát một lúc, tầm khoảng năm phút thì nó mất lực nâng cùng ánh sáng rồi rơi xuống.",
+      "proposed_text": "Không làm gì cả mà đứng quan sát một lúc, khoảng năm phút thì nó mất lực nâng cùng ánh sáng rồi rơi xuống.",
+      "reason": "Cắt từ lặp thừa \"tầm\" trong cụm \"tầm khoảng\" để khớp gọn với \"５分前後で\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 281,
+      "current_text": "Hiyori dùng ngón tay vẽ hình xoắn ốc quanh sợi xích để minh họa, nhưng liền bỏ cuộc việc giải thích.",
+      "proposed_text": "Hiyori dùng ngón tay vẽ hình xoắn ốc quanh sợi xích để minh họa, nhưng liền từ bỏ việc giải thích.",
+      "reason": "Cách kết hợp \"bỏ cuộc việc giải thích\" bị gượng do dịch sát cấu trúc \"説明を諦めた\", sửa thành \"từ bỏ việc giải thích\" cho đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 9,
+      "line_approx": 305,
+      "current_text": "Hiyori một tay cầm sợi xích Gremlin đã nối thành vòng, hướng về phía cái cây mọc thẳng rồi niệm chú.",
+      "proposed_text": "Hiyori một tay cầm sợi xích Gremlin đã nối thành vòng, hướng về phía cái cây rồi niệm chú.",
+      "reason": "Dịch thô từng chữ \"立木\" thành \"cái cây mọc thẳng\" gây thừa chữ, không tự nhiên và thiếu nhất quán với \"cái cây\" ở đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 317,
+      "current_text": "Tôi giật mình, nhưng chính Hiyori cũng giật mình không kém.",
+      "proposed_text": "Tôi giật mình, nhưng Hiyori cũng giật mình.",
+      "reason": "Tự bồi thêm \"chính\" và \"không kém\" không có mặt chữ trong câu gốc \"俺はびっくりしたが、ヒヨリもびっくりしていた。\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 321,
+      "current_text": "\"Không, tôi cũng đoán sẽ ra kiểu như thế, nhưng không ngờ lại cực đoan đến mức này. Nói ngắn gọn thì vòng xích này đóng vai trò là thiết bị nén ma pháp.\"",
+      "proposed_text": "\"Không, tôi cũng đoán sẽ ra kiểu như thế, nhưng không ngờ lại cực đoan đến mức này. Nói ngắn gọn thì vòng xích này là thiết bị nén ma pháp.\"",
+      "reason": "Cắt bỏ cụm \"đóng vai trò\" tự bồi thêm để trả lại câu trực diện như \"この鎖の輪は魔法圧縮装置になっている\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 341,
+      "current_text": "\"Nếu là phù thủy hoặc pháp sư thì ít nhiều đều làm được chuyện tương tự. Tri Chu Phù Thủy cũng từng tập trung sương mù lạc lối rồi bọc quanh mồi nhử đấy sao? Về nguyên lý thì giống hệt cái đó. Tuy nhiên tỷ lệ nén của vòng xích này ở đẳng cấp khác. Lại còn không cần kiểm soát ma lực nữa. Hiện tại tôi đang rót ma lực vào sợi xích để bung trường lực, nhưng xem ra làm như Oori bằng cách niệm chú thẳng vào sợi xích cũng bung được trường lực...\"",
+      "proposed_text": "\"Nếu là phù thủy hoặc pháp sư thì ít nhiều đều làm được chuyện tương tự. Tri Chu Phù Thủy cũng từng tập trung sương mù lạc lối rồi bọc quanh mồi nhử đấy sao? Về nguyên lý thì giống hệt cái đó. Tuy nhiên tỷ lệ nén của vòng xích này khác hẳn. Lại còn không cần kiểm soát ma lực nữa. Hiện tại tôi đang rót ma lực vào sợi xích để bung trường lực, nhưng xem ra làm như Oori bằng cách niệm chú thẳng vào sợi xích cũng bung được trường lực...\"",
+      "reason": "Bản gốc chỉ nói \"圧縮率が違う\" (tỷ lệ nén khác hẳn), không có từ \"đẳng cấp\" mang tính phóng đại.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

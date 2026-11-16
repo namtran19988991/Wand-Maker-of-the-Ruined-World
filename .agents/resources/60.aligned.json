@@ -1,0 +1,261 @@
+{
+  "chapter": "60",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "海老名えびな昭典あきのりは、港区中央卸売市場に居を構える「魔法石エビナ」の店長である。\n\n港区は一度大怪獣侵攻によって焼野原になった。\n\nしかしそれは前向きに考えれば広大な面積の土地が空いたという事でもあった。\n\n一年と九カ月前の奪還作戦によって人類の手に戻った港区は、東京タワー監視塔から区内全域に飛ばされる呪殺魔法によって護られ、区画整備された都市開発が進んでいる。\n\nかつての港区管理者、吸血の魔法使いの薫陶を受けた識者によって政治経済は牽引され、新通貨発行と東北・北海道コミュニティとの交易開始によって更に発展は加速した。",
+      "vi_text": "Ebina Akinori là chủ tiệm \"Đá ma pháp Ebina\" nằm tại chợ đầu mối trung ương quận Minato.\n\nQuận Minato từng một lần hóa thành đống tro tàn do cuộc tấn công của đại quái thú.\n\nNhưng nếu nghĩ theo hướng tích cực, điều đó cũng đồng nghĩa là một diện tích đất rộng lớn đã trống ra.\n\nTrở về tay nhân loại nhờ chiến dịch tái chiếm một năm chín tháng trước, quận Minato được bảo vệ bởi ma pháp nguyền rủa phóng đi khắp quận từ chòi canh Tháp Tokyo, và việc quy hoạch phát triển đô thị đang tiến triển."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "港区竹芝に開かれている中央卸売市場は、壊滅した豊洲市場に代わる東京の一大交易拠点として賑わっている。総店舗数は80軒を超え、鮮魚店、飲食店、魔法石店、魔物素材店、魔法杖ワンド店、魔獣店、御守りアミュレット店などが所狭しと立ち並ぶ。\n\nほとんどの店舗はプレハブハウスやバラックであるが、順次木造建築への建て替えが進んでいる。海老名が経営する「魔法石エビナ」はグレムリン問屋の中では規模が大きい方で、コネのおかげもあり優先的に二階建て倉庫付きの立派な商店になっていた。\n\n文京区でも毎月末に市が開かれていて、かつては東京の交易の中心地だったが、今は違う。\n\n港区中央卸売市場は全店舗が年中無休で開いている。北海道魔獣農場や東北狩猟組合の交易船も整備管理された港区の港にやってくるため、商取引は非常に活発。商業中心地の座が文京区から港区へ移るのは自然な流れだった。\n\n海老名も港区に移住する前はしがないグレムリン拾いだった。雷雨のたびに雹の如く降ってくるグレムリンを拾い集めたり、電化製品をバラしてグレムリンを回収したりが主な仕事で、主な卸先は魔法杖工房だった。",
+      "vi_text": "Chính trị và kinh tế do những trí thức từng được Hấp Huyết Pháp Sư, người quản lý cũ của quận Minato, dìu dắt điều hành, và việc phát hành tiền tệ mới cùng giao thương với cộng đồng Tohoku và Hokkaido đã giúp sự phát triển càng tăng tốc.\n\nChợ đầu mối trung ương mở tại Takeshiba, quận Minato đang rất đông đúc với vai trò một đầu mối giao thương lớn của Tokyo thay thế cho chợ Toyosu đã bị hủy diệt. Tổng số cửa hàng vượt quá 80 tiệm, gồm tiệm cá tươi, quán ăn, tiệm đá ma pháp, tiệm nguyên liệu ma vật, tiệm trượng phép, tiệm ma thú, tiệm bùa hộ mệnh... nằm sát cạnh nhau.\n\nHầu hết các cửa hàng là nhà lắp ghép hoặc lán tạm, nhưng đang lần lượt được xây lại thành nhà gỗ. \"Đá ma pháp Ebina\" do Ebina điều hành thuộc dạng quy mô lớn trong số các đại lý bán buôn Gremlin, nhờ có quan hệ nên cũng được ưu tiên xây thành một cửa hàng khang trang kèm kho hai tầng.\n\nỞ quận Bunkyo cũng mở phiên chợ vào cuối mỗi tháng và từng là trung tâm giao thương của Tokyo, nhưng giờ đã khác.\n\nTất cả cửa hàng ở chợ đầu mối trung ương quận Minato đều mở cửa quanh năm không nghỉ. Tàu giao thương của Nông trại Ma thú Hokkaido và Hiệp hội Thợ săn Tohoku cũng cập vào cảng quận Minato đã được tu sửa và quản lý, nên việc buôn bán diễn ra rất sôi động. Việc vị trí trung tâm thương mại chuyển từ quận Bunkyo sang quận Minato là lẽ tự nhiên."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "しかし、港区移住に際して一念発起。グレムリン問屋「魔法石エビナ」を開くと、これが大当たりした。\n\n魔法杖の生産が活発になるにつれて、工房の職人たちは大量のグレムリンを必要とするようになった。個々人から大きさも量もバラバラのグレムリンを不定期にチマチマ買い上げていたのでは、製造の計画も立てにくいし、手間がかかる。\n\nそこでグレムリン問屋の出番だ。\n\nグレムリン拾いが拾ってきたグレムリンや、警備隊が倒した魔物から採取されたグレムリンを、一度問屋が買い集める。そして、工房の注文に応じて、決まった大きさ・色・量のグレムリンを一括で納めるのである。\n\n海老名はどこよりも高い買取価格をつけ、儲けより評判を取る赤字初期投資戦略を実施。目論見は上手く行き、「グレムリンを売り買いするなら魔法石エビナ」の評判の下で三カ月前から黒字に転じ、中央卸売市場の大店の一つに数え上げられている。",
+      "vi_text": "Trước khi chuyển tới quận Minato, Ebina cũng là một người nhặt Gremlin quèn. Công việc chính là nhặt gom Gremlin rơi xuống như mưa đá mỗi lần có giông sét, hoặc tháo rời đồ điện gia dụng để thu hồi Gremlin, còn mối giao hàng chính là các xưởng trượng phép.\n\nNhưng nhân lúc chuyển tới quận Minato, anh đã hạ quyết tâm. Khi anh mở đại lý bán buôn Gremlin \"Đá ma pháp Ebina\", cửa hàng đã trúng lớn.\n\nKhi việc sản xuất trượng phép trở nên sôi động, thợ thủ công ở các xưởng bắt đầu cần đến lượng lớn Gremlin. Nếu cứ mua lắt nhắt không định kỳ từ từng cá nhân đủ loại Gremlin kích cỡ lẫn số lượng không đồng đều, thì vừa khó lên kế hoạch sản xuất, vừa tốn công.\n\nĐó là lúc đại lý bán buôn Gremlin vào cuộc.\n\nNhững viên Gremlin do người nhặt Gremlin mang về hay thu được từ ma vật bị đội cảnh vệ tiêu diệt sẽ được đại lý mua gom lại một lượt. Sau đó, tùy theo đơn đặt hàng của xưởng, đại lý sẽ giao một lần đủ kích cỡ, màu sắc và số lượng Gremlin đúng yêu cầu."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "最近では高まった評判のおかげで近隣地区の魔女たち――――目玉の魔女や世田谷の魔女、未来視の魔法使いも討伐した甲類魔物のグレムリンを卸してくれるようになり、東京魔女集会御用達の名店としてハクもついた。\n\n魔法石エビナでは、粒径6mm以下のグレムリンは1kg単価250新円、7mm以上は一個単位の時価で買い取っている。\n\n現在の買取基準としては、丙類魔物から採取できるグレムリンの中でも最大級の10mmサイズ、それも発色が美しくほぼ球形の一級品が一個1000新円。\n\n変電所や高圧電流を扱う工場、乙２～３類クラスの15mmが5000新円。\n\n乙１類クラスの20mmが1万新円。",
+      "vi_text": "Ebina đưa ra mức giá thu mua cao hơn bất cứ đâu, thực hiện chiến lược chịu lỗ giai đoạn đầu để lấy uy tín thay vì lợi nhuận. Tính toán diễn ra thuận lợi, nhờ tiếng tăm \"mua bán Gremlin thì cứ đến Đá ma pháp Ebina\", tiệm đã có lãi từ ba tháng trước và được xếp vào hàng những cửa hàng lớn của chợ đầu mối trung ương.\n\nGần đây, nhờ uy tín tăng cao nên ngay cả các phù thủy ở khu vực lân cận như Mục Ngọc Phù Thủy, Phù Thủy Xứ Setagaya và cả Tiên Tri Pháp Sư cũng mang Gremlin từ ma vật hạng Giáp mà họ tiêu diệt tới giao bán, giúp tiệm thêm phần danh giá là cửa hàng quen thuộc của Hội Đồng Phù Thủy Tokyo.\n\nTại Đá ma pháp Ebina, Gremlin có đường kính hạt từ 6mm trở xuống được thu mua với đơn giá 250 yên mới mỗi kg, còn từ 7mm trở lên tính theo thời giá từng viên.\n\nTheo mức giá thu mua hiện tại, loại cỡ 10mm thuộc hàng lớn nhất trong số Gremlin thu từ ma vật hạng Bính, mà lại là hàng loại một có màu đẹp và gần như hình cầu, có giá 1.000 yên mới một viên.\n\nLoại 15mm từ trạm biến áp, nhà máy điện cao thế hoặc tầm hạng Ất 2 đến 3 có giá 5.000 yên mới."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "発電所や甲３類クラスの30mmが5万新円。\n\n甲２類クラスの40mmが18万新円だ。\n\n40mm以上は入手そのものが困難だし、主に強力な杖の素材として珍重され、1mm単位で価格が跳ね上がっていく。\n\n魔石の買取も受け付けてはいるが、希少品ゆえ、海老名が把握している限りでは一般市場に流れてきた事はない。\n\n闇ルートでは少量流通しているという話も聞くが、裏社会には関わらないのが安牌だ。",
+      "vi_text": "Loại 20mm tầm hạng Ất 1 có giá 10.000 yên mới.\n\nLoại 30mm từ nhà máy điện hoặc tầm hạng Giáp 3 có giá 50.000 yên mới.\n\nLoại 40mm tầm hạng Giáp 2 có giá 180.000 yên mới.\n\nLoại trên 40mm thì bản thân việc kiếm được đã rất khó, lại chủ yếu được săn đón làm nguyên liệu cho các cây trượng mạnh, nên giá cả cứ tăng vọt theo từng milimét.\n\nCửa tiệm cũng nhận thu mua ma thạch, nhưng vì là hàng hiếm nên theo những gì Ebina nắm được, thứ đó chưa từng xuất hiện trên thị trường đại chúng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "さて。\n\n月が変わって十月に突入し、肌寒くなってきたある朝の事。\n\n日の出前に起き出した海老名が店のシャッターを開け開店準備をしていると、白んだ空に異常な黒い雲を見つけた。\n\n雨雲にしてはあまりにも黒々としていて、遠目にもかなり巨大に見える。\n\n黒い雲は意思を持っているかのように蛇行しながら、西からやってきて東へ去っていった。更にそれを追いかけ、飛行機のような小さな点が三つほど後に続く。",
+      "vi_text": "Anh cũng nghe đồn nó có lưu thông số lượng ít qua đường dây chợ đen, nhưng không dính líu đến thế giới ngầm mới là nước đi an toàn.\n\nChà.\n\nVào một buổi sáng khi tháng mới đã sang tháng Mười và trời trở nên se lạnh.\n\nEbina thức dậy trước lúc mặt trời mọc, đang kéo cửa cuốn chuẩn bị mở hàng thì bắt gặp một đám mây đen bất thường trên bầu trời vừa hửng sáng.\n\nNếu là mây mưa thì nó đen kịt một cách thái quá, và nhìn từ xa cũng thấy khá to lớn."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "海老名が何事かとポカンと口を開け空を見上げていると、いつの間にか隣に立っていた寝間着姿の嫁が同じく空を見上げながら少し怖そうに言った。\n\n「アレがあれ、未来視様が言ってた奴なんじゃない？」\n\n「あー、『渡り』か。無害だって話だが……」\n\n「やだねぇ。落ちてきたら呪殺できるのかな」\n\n「まあ警備隊が無理でも魔女様がなんとかしてくれるだろ」",
+      "vi_text": "Đám mây đen uốn lượn như thể có ý thức, kéo đến từ hướng tây rồi đi về hướng đông. Theo sau đó còn có khoảng ba chấm nhỏ trông giống máy bay đuổi theo.\n\nKhi Ebina còn đang há hốc miệng ngước nhìn lên trời không hiểu chuyện gì, vợ anh mặc đồ ngủ đứng cạnh tự lúc nào cũng ngẩng nhìn theo rồi nói với vẻ hơi sợ hãi:\n\n\"Cái kia có phải là thứ mà Tiên Tri-sama từng nói tới không?\"\n\n\"À, 'di cư' hả. Nghe nói là vô hại nhưng...\"\n\n\"Ghê quá đi. Nếu nó rơi xuống thì liệu có nguyền rủa giết được không nhỉ?\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "不安なのは皆同じらしく、開店準備をしている他の店の店主たちも自分達と同じように落ち着かない様子で空を見上げていた。\n\n東京では先月末から今日にかけ、厳しい戦いがあちらこちらで起きていた。時間を操る力に目覚めた甲類魔物と魔女が激突し、ほとんど戦場状態だったとか。\n\n港区にも異常な速さで動く甲類魔物が出没し、世田谷の魔女に応援を要請するも拒否され、目玉の魔女も手一杯でそちらには行けないと断られ、結局しばらく経ってからすっ飛んできた青の魔女が鎧袖一触するという一幕があった。\n\n荒瀧組事件以降、活動圏を広げた青の魔女は八面六臂の働きをしている。他の魔女が手こずったり負傷を免れないような魔物が相手でも、青の魔女の手にかかれば瞬殺だ。\n\nただ、基本は文京区を中心に活動しているので、港区まではなかなか来てくれない。迅速な救援は厳しいものがある。",
+      "vi_text": "\"Thì kể cả đội cảnh vệ không lo được thì các Phù Thủy-sama cũng sẽ xoay xở giúp thôi.\"\n\nCó vẻ ai cũng mang nỗi bất an giống nhau, các chủ tiệm khác đang chuẩn bị mở hàng cũng ngước nhìn bầu trời với vẻ không yên giống hai vợ chồng anh.\n\nTại Tokyo từ cuối tháng trước cho đến hôm nay, những trận chiến ác liệt đã diễn ra khắp nơi. Nghe đâu các phù thủy đụng độ với đám ma vật hạng Giáp thức tỉnh sức mạnh thao túng thời gian, khiến nơi đây gần như biến thành chiến trường.\n\nỞ quận Minato cũng từng xuất hiện một con ma vật hạng Giáp di chuyển với tốc độ bất thường; quận đã yêu cầu Phù Thủy Xứ Setagaya chi viện nhưng bị từ chối, Mục Ngọc Phù Thủy cũng khước từ vì đang quá bận không qua được, cuối cùng một lúc sau Lam Phù Thủy mới lao tới hạ gục nhanh gọn.\n\nKể từ sau sự kiện Băng Arataki, Lam Phù Thủy đã mở rộng phạm vi hoạt động và làm việc năng nổ khắp mọi nơi. Ngay cả với những ma vật khiến phù thủy khác phải vất vả hoặc khó tránh khỏi thương tích, chỉ cần rơi vào tay Lam Phù Thủy là bị giết trong nháy mắt."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "魔女たちが異常な甲類魔物たちの対応で溺れそうになっている間、乙類以下の魔物の対処は各地の警備隊が引き受けている。\n\n魔力鍛錬法のおかげで、警備隊の魔術師たちの戦力は大幅に上がった。\n\n海老名も魔法に携わる商売をしている関係上、多少は魔法に関して知見があるのだが、魔術師の戦闘力基準の一つとして「凍る投げ槍」の魔法が使えるかどうか、というものがあるのだそうだ。\n\n青の魔女の魔法である「凍る投げ槍」は、詠唱の短さ、威力、射出速度、消費魔力などが全て高いレベルでまとまっている攻撃魔法だ。消費魔力15Kの魔法で、上手く当てれば乙３類魔物を一発で殺せる。\n\n魔力鍛錬法はその「凍る投げ槍」使用者を大量に増やした。",
+      "vi_text": "Chỉ có điều, cơ bản cô ấy hoạt động quanh khu vực quận Bunkyo nên rất ít khi ghé tới quận Minato. Việc tiếp ứng nhanh chóng là khá khó khăn.\n\nTrong lúc các phù thủy đang ngập đầu ứng phó với đám ma vật hạng Giáp bất thường, việc xử lý các ma vật từ hạng Ất trở xuống do đội cảnh vệ các địa phương đảm nhận.\n\nNhờ có phương pháp rèn luyện ma lực, chiến lực của các ma thuật sư trong đội cảnh vệ đã tăng lên đáng kể.\n\nDo làm công việc kinh doanh liên quan đến ma pháp nên Ebina cũng có đôi chút hiểu biết về ma pháp; nghe đâu một trong những thước đo sức chiến đấu của ma thuật sư là có dùng được ma pháp \"Thương băng\" hay không.\n\n\"Thương băng\", ma pháp của Lam Phù Thủy, là một ma pháp tấn công có câu niệm ngắn, uy lực, tốc độ phóng và lượng ma lực tiêu hao đều đạt mức cao toàn diện. Đó là ma pháp tiêu tốn 15K ma lực, nếu bắn trúng đích có thể giết chết một ma vật hạng Ất 3 chỉ bằng một phát."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "消費魔力１Kの「撃てア゛―」や２Kの「焔よジン・ガ」を使えるようになった者も爆発的に増えた。今までマトモに魔法を使えなかった大衆が魔法を使えるようになり、ある程度の自衛力が備わったのである。\n\nすると、丙類魔物討伐に労力を割いていた警備隊が、乙類魔物に注力できるようになる。\n\nすると、乙類魔物以下と戦う頻度が大きく下がった魔女が、異常を起こしている甲類魔物との戦いに集中できる。\n\nそして、東京全体の魔法レベル底上げによって杖を始めとする魔法道具の需要が高まり、魔法道具の素材であるグレムリンの需要も高まり、魔法石エビナは風が吹けば桶屋が儲かる式に大儲けする、という寸法だ。\n\n何が儲けに繋がるか分からないものだ。",
+      "vi_text": "Phương pháp rèn luyện ma lực đã giúp số người sử dụng được \"Thương băng\" tăng lên hàng loạt.\n\nSố người dùng được câu chú tiêu tốn 1K ma lực là \"Bắn đi (A-a-a)\" hay 2K ma lực là \"Hỡi ngọn lửa (Jin Ga)\" cũng tăng vọt. Đại chúng vốn trước nay không thể dùng ma pháp ra hồn nay đã sử dụng được ma pháp, nhờ đó có được phần nào năng lực tự vệ.\n\nNhờ vậy, đội cảnh vệ vốn phải chia sức đi diệt ma vật hạng Bính giờ có thể dồn lực cho ma vật hạng Ất.\n\nNhờ vậy, các phù thủy sau khi giảm hẳn tần suất phải đánh với ma vật từ hạng Ất trở xuống có thể tập trung chiến đấu với đám ma vật hạng Giáp đang phát sinh bất thường.\n\nVà rồi, trình độ ma pháp toàn Tokyo được nâng cao kéo theo nhu cầu về dụng cụ ma pháp như trượng phép tăng lên, nhu cầu về nguyên liệu làm dụng cụ ma pháp là Gremlin cũng tăng theo, thế là Đá ma pháp Ebina cứ theo kiểu \"gió thổi thợ đóng thùng kiếm bộn\" mà lãi lớn."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "しかし、いつまでも空を見上げてボーっとしていても一銭にもならない事は分かる。\n\n海老名は不安げな嫁を促して一緒に店を開け、開店前に通勤してきた店員と軽い打ち合わせをしてから、朝一でグレムリンを売りに来た客を迎えた。\n\n今日から「渡り」が始まり、甲類魔物異変のピークは過ぎる。連日連戦激戦で疲れ果てていた各地の魔女たちも、ようやく一息つけるだろう。\n\nニートで有名なさざれ石の魔女でさえ漫画喫茶から数年ぶりに出てきて外で甲類魔物に対処したという噂だから、どれほどの異常事態だったかよくわかる。\n\n渡りが始まったからには異常に強い甲類魔物たちは消えていき、危険度を増していた交易路は平和になる（比較的）。ここ数カ月危険手当で買い取り価格を上げていた東北・北海道産の大粒グレムリンも様子を見ながら値下げしていける。",
+      "vi_text": "Đúng là không thể biết trước thứ gì sẽ đem lại lợi nhuận.\n\nNhưng anh biết rõ dù có ngước nhìn trời ngẩn người mãi cũng không kiếm được đồng nào.\n\nEbina giục cô vợ vẫn còn vẻ lo lắng cùng mình mở tiệm, trao đổi nhanh với nhân viên vừa đi làm tới trước giờ mở cửa, rồi đón vị khách đầu tiên trong ngày mang Gremlin đến bán.\n\nTừ hôm nay đợt \"di cư\" bắt đầu, đỉnh điểm của biến động ma vật hạng Giáp sẽ qua đi. Các phù thủy khắp nơi đã kiệt sức vì chiến đấu liên miên cuối cùng cũng có thể nghỉ lấy hơi được rồi.\n\nNghe đồn ngay cả Tế Thạch Phù Thủy nổi tiếng là NEET cũng lần đầu tiên sau nhiều năm rời khỏi quán cà phê manga để ra ngoài xử lý ma vật hạng Giáp, đủ hiểu tình hình đã bất thường đến mức nào rồi."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "甲類魔物に襲われ船が沈む危険を冒して交易を行う北の住人達に出血大サービスで高い金を払った事により、普通は金で買えない信用を現金買いできた。この信用は今後の商売をしていく上で非常に大きな利益に結び付くだろう。\n\n信用への投資を怠らない海老名の魔法石エビナは、業界ナンバーワンの信用度を勝ち得ている。\n\n過去には魔女集会の重鎮、目玉の魔女が来店した事もある。\n\nだがこの日の夕方には、目玉の魔女を凌ぐ大物が店に訪れた。\n\n青の魔女である。",
+      "vi_text": "Một khi đợt di cư đã bắt đầu, đám ma vật hạng Giáp mạnh bất thường sẽ biến mất dần, và tuyến giao thương ngày càng nguy hiểm sẽ yên bình trở lại (tương đối thôi). Gremlin hạt lớn từ Tohoku và Hokkaido mà mấy tháng qua tiệm phải nâng giá thu mua kèm phụ cấp nguy hiểm cũng có thể vừa nghe ngóng tình hình vừa hạ giá xuống.\n\nNhờ trả giá cao hết mức chịu lỗ cho những người dân phương bắc dám liều mình trước nguy cơ bị ma vật hạng Giáp tấn công làm đắm tàu để giao thương, anh đã dùng tiền mặt mua được uy tín mà thông thường có tiền cũng không mua nổi. Uy tín này sẽ đem lại lợi nhuận rất lớn cho công việc làm ăn sau này.\n\nKhông lơ là việc đầu tư cho uy tín, tiệm Đá ma pháp Ebina của Ebina đã giành được mức độ tin cậy số một trong ngành.\n\nTrước đây từng có cả nhân vật trụ cột của Hội đồng Phù thủy là Mục Ngọc Phù Thủy ghé tiệm.\n\nThế nhưng vào chiều hôm nay, một nhân vật tầm cỡ vượt trội hơn cả Mục Ngọc Phù Thủy đã tới cửa hàng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "jp_text": "市場がざわついたので誰か有名人が来たのはすぐ分かったが、人混みを割って少し疲れた様子で歩いて来る青の魔女が自分の店の前で立ち止まった時は流石に驚いた。\n\n特に青の魔女の怒りを買うような事はしてないよな？　と一瞬不安になり顧みてから、まごつく店員を下げ、営業スマイルを作って応対に出る。\n\n「いらっしゃいませ、青の魔女様。店長の海老名えびな昭典あきのりでございます。本日はどのようなご用件でしょう？」\n\n海老名が尋ねると、青の魔女は仕立てのよい見るからに上質なローブの内ポケットからメモを取り出し読み上げた。\n\n「40mm以上のグレムリンを30個。それと緑系の色のグレムリン、こちらは大きさを問わないがあるだけ欲しい。融解再凝固でもいい。赤系のグレムリンも少し」",
+      "vi_text": "Chính là Lam Phù Thủy.\n\nChợ bỗng xôn xao nên anh biết ngay có nhân vật nổi tiếng nào đó tới, nhưng khi thấy Lam Phù Thủy rẽ đám đông bước đi với vẻ hơi mệt rồi dừng lại trước cửa tiệm mình thì anh không khỏi giật mình.\n\nThoáng lo âu tự hỏi (Mình đâu có làm gì chọc giận Lam Phù Thủy nhỉ?), anh bảo nhân viên đang đứng ngơ ra lui xuống rồi giữ nụ cười tiếp khách bước ra đón.\n\n\"Xin kính chào quý khách, Lam Phù Thủy-sama. Tôi là chủ tiệm Ebina Akinori. Hôm nay ngài có yêu cầu gì ạ?\"\n\nKhi Ebina hỏi vậy, Lam Phù Thủy rút một mảnh giấy ghi chú từ túi áo trong chiếc áo choàng may khéo nhìn là biết hàng cao cấp rồi đọc lên:"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "jp_text": "「かしこまりました。研磨剤もございますが、ご入用ですか？」\n\n「ん、それも買っていこう」\n\n「ありがとうございます。大粒のグレムリンは奥にありますので、こちらへどうぞ……」\n\n店内の応接室に青の魔女を通すと、ちょうど下がらせていた店員がお茶とお茶請けの用意を済ませ退室するところだった。海老名は指示もしていないのに良く気を利かせた店員を内心で褒め称える。これで青の魔女との取引が上手くまとまったら昇給モノだ。\n\n応接室で接客したところによると、青の魔女は名前は伏せていたがどうやら名工0933の遣いで買い付けに来たらしい。",
+      "vi_text": "\"30 viên Gremlin từ 40mm trở lên. Ngoài ra là Gremlin tông màu xanh lá, loại này không kể kích cỡ, có bao nhiêu lấy hết bấy nhiêu. Loại nung chảy tái đông đặc cũng được. Cả một ít Gremlin tông màu đỏ nữa.\"\n\n\"Tôi hiểu rồi ạ. Tiệm cũng có bột mài nữa, ngài có cần không ạ?\"\n\n\"Ừm, tôi cũng mua thứ đó luôn.\"\n\n\"Xin cảm ơn ngài. Gremlin hạt lớn để ở phía trong, xin mời ngài đi lối này...\"\n\nKhi đưa Lam Phù Thủy vào phòng tiếp khách trong tiệm, cậu nhân viên vừa được cho lui ban nãy cũng vừa chuẩn bị xong trà bánh và đang rời phòng. Ebina thầm khen ngợi nhân viên đã nhanh ý dù mình không hề dặn trước. Nếu giao dịch với Lam Phù Thủy lần này thành công tốt đẹp thì xứng đáng tăng lương luôn."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "jp_text": "青の魔女のご来店で、0933とのツテにもなると来れば、ここは儲けなど度外視だ。\n\nただしあまり極端に値下げし過ぎても大抵は相手に良い印象を与えないから、程よく割り引いて気持ちよい取引だったと思ってもらう必要がある。\n\n店の在庫をひっくり返して40mmグレムリン30個と指定色のグレムリンを用意すると、青の魔女は意外そうに言った。\n\n「30個出せるのか。もう何軒か店を回らないといけないかと思っていた」\n\n「青の魔女様の御用命とあれば。ありがたい事に、目玉の魔女様や未来視の魔法使い様にも御贔屓にして頂いております」",
+      "vi_text": "Theo lời trò chuyện khi tiếp khách trong phòng, tuy Lam Phù Thủy giấu tên nhưng có vẻ cô ấy đi mua hàng thay cho người thợ danh tiếng 0933.\n\nVừa có Lam Phù Thủy ghé tiệm, vừa có cơ hội kết nối với 0933, thì lần này lời lãi cứ gạt sang một bên.\n\nTuy nhiên, giảm giá quá mức thường không tạo ấn tượng tốt cho đối phương, nên cần chiết khấu vừa phải để đối phương thấy đây là một cuộc giao dịch dễ chịu.\n\nKhi anh lục tung kho của tiệm lên để chuẩn bị đủ 30 viên Gremlin 40mm và các viên Gremlin đúng màu chỉ định, Lam Phù Thủy cất tiếng với vẻ ngạc nhiên:\n\n\"Cung cấp đủ 30 viên cơ à. Tôi cứ nghĩ còn phải ghé thêm vài tiệm nữa.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "jp_text": "「ああ、目玉が言ってた店ってここなのか。品質は……まあ、確かめる意味も無いな。全部買おう。支払いは現金が良いか？　物々交換？」\n\n「どちらでも承っております。今回は初の御来店という事ですので、価格は勉強させて頂きます」\n\n青の魔女は少し考え、懐からキラキラ光る砂が入った小瓶を出し、テーブルに置いた。\n\n海老名は絶句した。\n\n魔法石を扱う者として、知識としてだけは知っていた。魔石には、得も言われぬ魔性の魅力があると。目を惹きつけられてやまない、不思議な輝きをしていると。",
+      "vi_text": "\"Chỉ cần là yêu cầu của Lam Phù Thủy-sama. Thật may mắn là tiệm cũng được cả Mục Ngọc Phù Thủy-sama và Tiên Tri Pháp Sư-sama tin tưởng ủng hộ ạ.\"\n\n\"À, cái tiệm mà Mục Ngọc nói là đây sao. Chất lượng thì... thôi, cũng không cần kiểm tra làm gì. Tôi mua hết. Trả bằng tiền mặt hay đổi hàng?\"\n\n\"Cách nào tiệm cũng nhận ạ. Lần này là lần đầu ngài ghé tiệm nên tôi xin phép tính giá ưu đãi ạ.\"\n\nLam Phù Thủy suy nghĩ một lát, rồi lấy từ trong ngực áo ra một lọ nhỏ đựng thứ cát lấp lánh ánh sáng đặt lên bàn.\n\nEbina lặng người không nói nên lời."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "jp_text": "テーブルに置かれた小瓶の砂には、間違いなくそれ、、があった。声が震える。\n\n「まさか。魔石ですか？」\n\n「分かるのか？　魔石研磨の時に出た削りカスだ。1mmか2mm程度の小粒も混ざっている。これを今回の支払いに充てたい」\n\n望外の支払い提案を受け、海老名は素早く脳内の算盤を弾いた。\n\nこれを断る手はない。魔石の商いなんてどれだけ望んでも普通はできない。",
+      "vi_text": "Là người buôn bán đá ma pháp, anh chỉ mới biết qua kiến thức. Rằng ma thạch mang một sức hút ma mị khó tả. Rằng nó tỏa ra thứ ánh sáng kỳ lạ khiến người ta không thể rời mắt.\n\nThứ cát trong chiếc lọ nhỏ đặt trên bàn chắc chắn mang thứ đó. Giọng anh run rẩy:\n\n\"Không lẽ... Đây là ma thạch sao ạ?\"\n\n\"Anh nhận ra à? Đây là vụn mài sinh ra lúc mài ma thạch đấy. Cũng có lẫn cả mấy hạt nhỏ cỡ 1mm hay 2mm. Tôi muốn dùng chỗ này để trả cho đơn hàng lần này.\"\n\nNhận được đề nghị thanh toán ngoài sức mong đợi, Ebina nhanh chóng tính nhẩm trong đầu."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "jp_text": "市場に全く流れない超希少品。売値は海老名の言い値になるだろう。客寄せとしてショーケースに展示しても良い。\n\n「こんな貴重品をよろしいのですか？」\n\n「在庫の一部だ。問題無いと言っていた。市場の素材価格で幾らになるのか興味があるそうだ。価格の見積もりはできるか？」\n\n「そ、そうですね。目方で、いえ、粒径で考えるとですね……あー、グレムリンの相場からすると……えー」\n\n「今回の支払いには足りるか？」",
+      "vi_text": "Không đời nào lại từ chối món này. Chuyện buôn bán ma thạch vốn có mong muốn thế nào bình thường cũng không có cơ hội.\n\nHàng siêu hiếm hoàn toàn không lưu thông ngoài thị trường. Giá bán sẽ do Ebina tự định đoạt. Trưng trong tủ kính để hút khách cũng được nữa.\n\n\"Thứ quý giá thế này có ổn không ạ?\"\n\n\"Một phần hàng tồn thôi. Người kia bảo không thành vấn đề. Nghe bảo cũng tò mò không biết theo giá nguyên liệu thị trường thì chỗ này đáng giá bao nhiêu. Anh ước lượng giá được không?\"\n\n\"V-vâng. Tính theo cân nặng, à không, theo đường kính hạt thì... à, nếu chiếu theo giá chung của Gremlin thì... ờ...\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "jp_text": "「！　失礼しました。支払いには十二分です。ただ、こんなに頂きますと価値のつり合いが取れませんので。大粒のグレムリンをもう少しつけさせていただければ」\n\n「いや、30個でいい。価値がつり合っていないなら、大粒のグレムリンをまた30個ぐらい取り置いておいてくれ。代金の余りは取り置き代にしてくれればいい。\n\nいつ頃になるか分からないが、また来店する。その時までにその魔石の見積もり価格を出しておいてくれ」\n\n「かしこまりました。お心遣いありがとうございます」\n\n青の魔女との商談は円滑で素晴らしい物に終わった。",
+      "vi_text": "\"Có đủ trả cho lần này không?\"\n\n\"Xin thất lễ! Đủ dư sức để thanh toán rồi ạ. Chỉ là nếu nhận nhiều thế này thì giá trị lại không cân xứng. Xin phép cho tôi gửi thêm một ít Gremlin hạt lớn nữa.\"\n\n\"Không, 30 viên là đủ rồi. Nếu giá trị không cân xứng thì cứ giữ riêng giúp tôi khoảng 30 viên Gremlin hạt lớn nữa. Phần tiền thừa cứ tính vào tiền đặt giữ hàng đó. Không rõ khi nào, nhưng tôi sẽ quay lại tiệm. Tới lúc đó hãy tính sẵn giá ước lượng của chỗ ma thạch này giúp tôi.\"\n\n\"Tôi hiểu rồi ạ. Cảm ơn tấm lòng của ngài.\"\n\nBuổi thương thảo với Lam Phù Thủy diễn ra thuận lợi và tốt đẹp."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "jp_text": "商品袋を手に帰る青の魔女を店員総出で見送り、姿が見えなくなってから頭を上げ、大物との大口取引に喜び合う。\n\n今回の取引は大きな利益になるが、それ以上に大きな評判と信用を生む。青の魔女は怒らせなければ最高の顧客だ。\n\n時刻は夜になり、店を閉めた嫁は片付けをしていた店員を祝いの酒席に誘う。嫁は当然海老名も来るものと考えていたようだったが、海老名は断った。\n\n嫁は機嫌を悪くして口を尖らせる。\n\n「アンタが来なくてどーすんの。店長でしょ」",
+      "vi_text": "Toàn thể nhân viên ra tiễn Lam Phù Thủy tay xách túi hàng ra về, đợi bóng dáng cô ấy khuất hẳn mới ngẩng đầu lên rồi vui mừng với nhau vì thương vụ lớn với nhân vật tầm cỡ.\n\nGiao dịch lần này mang lại lợi nhuận lớn, nhưng còn tạo ra danh tiếng và uy tín lớn hơn thế nữa. Chỉ cần không chọc giận Lam Phù Thủy, cô ấy là vị khách tuyệt vời nhất.\n\nTrời tối, sau khi đóng cửa tiệm, vợ anh rủ các nhân viên đang dọn dẹp đi uống mừng. Có vẻ cô ấy mặc nhiên nghĩ rằng Ebina cũng sẽ đi cùng, nhưng Ebina đã từ chối.\n\nVợ anh tỏ vẻ không vui rồi bĩu môi.\n\n\"Anh không đi thì sao được. Anh là chủ tiệm mà.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "jp_text": "「飲み代は出すよ。ただ、今日は姉ちゃんのとこに行く日だからな」\n\n「ああ……そうね、それならそっちかぁ。義姉さんによろしく言って。伝わるか分からないけど」\n\n「言っておく」\n\n海老名は夜の街に飲みに繰り出す嫁たちと別れ、一人で埠頭へ向かった。\n\n10月に入り、夜になると冷える。ジャケットの襟を立て、潮風にさらわれないよう帽子を抑えながら埠頭に着くと、そこには既に姉が待っていた。",
+      "vi_text": "\"Tiền nhậu anh trả. Chỉ là hôm nay là ngày anh qua chỗ chị rồi.\"\n\n\"À... đúng rồi nhỉ, nếu vậy thì phải qua bên đó thôi. Nhắn em gửi lời hỏi thăm chị nhé. Dù không biết chị có hiểu không.\"\n\n\"Ừ, để anh nói lại.\"\n\nEbina chia tay vợ và các nhân viên đang kéo nhau ra phố đêm đi nhậu rồi một mình hướng về phía cầu cảng.\n\nBước sang tháng Mười, về đêm trời trở lạnh. Dựng cổ áo khoác lên, vừa giữ chặt mũ để khỏi bị gió biển thổi bay vừa đi tới cầu cảng, anh thấy chị gái mình đã đợi sẵn ở đó rồi."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "jp_text": "歌声が聞こえる。\n\n人のものではない澄み切った美しい歌声が、月夜の水面に響く。\n\n停泊している交易船の縁に下半身の魚体を器用に使い腰かけ、星空に声を贈る歌姫は、人魚の魔女と呼ばれている。\n\n本名は海老名えびな汐梨しおり。海老名えびな昭典あきのりの実姉だ。\n\nグレムリン災害が起きたあの日以来、姉は全てが変わった。",
+      "vi_text": "Tiếng hát vọng lại.\n\nGiọng hát trong vắt tuyệt đẹp không giống của con người vang vọng trên mặt nước đêm trăng.\n\nNữ ca sĩ đang khéo léo dùng nửa thân dưới hình cá ngồi trên mạn con tàu buôn neo đậu, cất giọng hướng về bầu trời sao ấy được gọi là Nhân Ngư Phù Thủy.\n\nTên thật là Ebina Shiori. Là chị ruột của Ebina Akinori.\n\nKể từ ngày thảm họa Gremlin xảy ra hôm đó, mọi thứ ở chị anh đều đã thay đổi."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "jp_text": "45歳だったはずなのに、見た目が18歳ほどにまで若返っている。縮れた黒髪は艶やかな金髪になり、下半身は魚になった。ジャージを着ているか、さもなければダイビングスーツか、というチョイスだった服装は、今では貝殻のブラジャーと珊瑚の髪留めになっている。\n\n「こんにちは！」\n\n「ああ。こんにちは、姉ちゃん」\n\n人魚の魔女は、埠頭に立つ海老名を見つけると歌を止め、にこやかに手を振って挨拶してきた。海老名はやるせなくなる。\n\n「こんにちは？　こんにちは。こんにちはー！」",
+      "vi_text": "Đáng lẽ đã 45 tuổi rồi, vậy mà ngoại hình lại trẻ lại cỡ 18 tuổi. Mái tóc đen xoăn tít biến thành tóc vàng óng mượt, còn nửa thân dưới hóa thành cá. Trang phục trước kia vốn chỉ xoay quanh đồ thể thao hoặc không thì đồ lặn, giờ đây đã thành áo ngực vỏ sò và kẹp tóc san hô.\n\n\"Xin chào!\"\n\n\"Ừ. Xin chào, chị.\"\n\nNhân Ngư Phù Thủy vừa trông thấy Ebina đứng trên cầu cảng liền ngừng hát, mỉm cười vẫy tay chào. Ebina thấy chạnh lòng.\n\n\"Xin chào? Xin chào. Xin chào~!\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "jp_text": "「なあ、今日は青の魔女が店に来たんだ。魔石を買い取るなんて初めてでさ、緊張して失礼しちまったかも知れん。姉ちゃんならどうしたかな」\n\n「こんにちは」\n\n人魚の魔女は軽く跳ねて海老名の前に来ると、熱心に頷いて見せた。\n\n話を理解しているのか、していないのか。\n\n姉は水族館に勤めていた。電気ウナギの水槽の清掃中、運悪く変異を起こした姉は、同時に変異しはじめた電気ウナギと融合。",
+      "vi_text": "\"Này chị, hôm nay Lam Phù Thủy ghé tiệm đấy. Đây là lần đầu tiên em thu mua ma thạch nên căng thẳng quá, không biết có lỡ thất lễ chỗ nào không nữa. Nếu là chị thì chị sẽ làm thế nào nhỉ.\"\n\n\"Xin chào.\"\n\nNhân Ngư Phù Thủy nhảy nhẹ một cái tới trước mặt Ebina, rồi nhiệt tình gật đầu.\n\nKhông biết chị ấy có hiểu câu chuyện hay không.\n\nChị từng làm việc ở thủy cung. Trong lúc đang dọn bể lươn điện, không may chị bị biến dị, rồi dung hợp với con lươn điện cũng bắt đầu biến dị cùng lúc đó."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "jp_text": "異形化し、海中なら青の魔女に匹敵すると言われる絶大な力を手に入れた代わりに、人の言葉を喋れなくなった。\n\nいや、厳密には喋れはするのだが、語彙が一つしかなく、言語理解も不明瞭で、会話が成立しない。\n\n変異前、彼女はあまり良い姉では無かった。\n\n潮干狩りに行けばバケツ持ち係をやらされた。\n\n大型水槽を買うためにお年玉を全部持っていかれた。",
+      "vi_text": "Biến thành hình dạng kỳ dị, đổi lại cho sức mạnh to lớn được cho là sánh ngang Lam Phù Thủy nếu ở dưới biển, chị ấy không còn nói được tiếng người nữa.\n\nKhông, chính xác thì vẫn nói được, nhưng vốn từ chỉ có đúng một từ, khả năng hiểu ngôn ngữ cũng không rõ ràng nên không thể trò chuyện thành câu.\n\nTrước khi biến dị, chị ấy không phải một người chị tốt cho lắm.\n\nĐi bắt ngao ở bãi biển thì anh bị bắt làm chân xách xô.\n\nTiền lì xì của anh bị chị lấy sạch để mua bể cá cỡ lớn."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "jp_text": "パソコンをいつも占有して、順番を譲ってくれなかった。\n\nだが全ては幼い頃の思い出で、この歳になると良い面もあったと分かる。\n\n夏休みの自由研究で海の生き物について調べたいと言うと、自分の宿題そっちのけで全面協力してくれた。\n\n成人祝いに沖縄に連れて行ってくれ、本業ガイド顔負けのホエールウォッチングツアーをしてくれた。\n\n本当に小さい頃にポロッと一回言っただけの「海の生き物はクラゲが一番好き」という言葉をいつまでも覚えていて、誕生日ケーキのデコレーションやクリスマスのマフラーの模様はいつだってクラゲだった。",
+      "vi_text": "Máy tính thì lúc nào cũng chiếm giữ một mình, không chịu nhường lượt.\n\nNhưng tất cả chỉ là ký ức thuở nhỏ, đến tuổi này rồi anh mới hiểu chị cũng có những mặt tốt.\n\nHồi nghỉ hè, khi anh bảo muốn làm bài nghiên cứu tự chọn về sinh vật biển, chị đã gác hết bài tập của mình sang một bên để giúp đỡ toàn lực.\n\nNhân dịp lễ trưởng thành, chị đưa anh đi Okinawa và tổ chức hẳn chuyến ngắm cá voi đến mức hướng dẫn viên chuyên nghiệp cũng phải chào thua.\n\nCâu nói \"Trong các sinh vật biển em thích sứa nhất\" mà anh chỉ buột miệng nói đúng một lần hồi còn rất nhỏ, chị vẫn nhớ mãi không quên; từ hình trang trí trên bánh sinh nhật cho đến hoa văn khăn quàng Giáng sinh năm nào cũng đều là con sứa."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "jp_text": "姉は海の生き物が大好きだった。\n\n海を愛していた。\n\n今、姉は海と共に在る。\n\n「なあ姉ちゃん。今、幸せか」\n\n「こんにちは」",
+      "vi_text": "Chị rất thích các sinh vật biển.\n\nChị yêu biển.\n\nGiờ đây, chị ở cùng với biển.\n\n\"Này chị. Bây giờ chị có hạnh phúc không?\"\n\n\"Xin chào.\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "jp_text": "「海で暮らせたらいいのにって言ってた事もあったよな」\n\n「こんにちは～」\n\n「まともに喋れなくなっちまって、記憶も頭もぐちゃぐちゃでさ。こうやって話してても伝わってるのか伝わってないのか。こんなんになっちまっても、姉ちゃんは海で暮らせて幸せだって思えてるのか？」\n\n「こんにちは」\n\n「俺には、分かんねぇよ……」",
+      "vi_text": "\"Chị từng bảo ước gì được sống ở biển còn gì.\"\n\n\"Xin chào~\"\n\n\"Chị không nói chuyện đàng hoàng được nữa, ký ức lẫn đầu óc đều rối tung cả lên. Nói chuyện thế này cũng không biết có truyền đạt được hay không. Dù thành ra thế này, chị vẫn cảm thấy sống ở biển là hạnh phúc sao?\"\n\n\"Xin chào.\"\n\n\"Em không biết nữa...\""
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "jp_text": "人魚の魔女は海老名の言葉に一生懸命耳を傾け、うんうん頷いている。\n\n彼女の記憶や意思は全てが動物並に還ったわけではない。満月の夜には必ず弟である海老名を探し、沿岸をうろつき歌を歌う。\n\n家族を覚えているのだ。\n\n「こんにちは！」\n\n急に、人魚の魔女は嬉しそうに手を叩き、何かを思い出したように海中に飛び込んだ。",
+      "vi_text": "Nhân Ngư Phù Thủy chăm chú lắng nghe lời Ebina nói rồi gật đầu liên tục.\n\nKý ức và ý chí của chị ấy không phải đã thoái hóa hoàn toàn về mức động vật. Vào mỗi đêm trăng tròn, chị ấy nhất định sẽ đi tìm đứa em trai là Ebina, bơi quanh dọc bờ biển và cất tiếng hát.\n\nChị ấy vẫn nhớ gia đình mình.\n\n\"Xin chào!\"\n\nĐột nhiên, Nhân Ngư Phù Thủy vỗ tay đầy vui sướng, rồi như sực nhớ ra điều gì mà nhảy xuống biển."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "jp_text": "かと思えばすぐに出てきて、白っぽい半透明のグンニャリした物を海老名に差し出しニッコリ笑う。\n\n「こんにちは。こんにちは！」\n\nそれはクラゲだった。\n\n海老名が昔一度だけ海の生き物の中で一番好きだと言った、クラゲだった。\n\n感情がこみ上げ、海老名は泣いた。",
+      "vi_text": "Vừa thoáng chốc đã thấy chị ấy trồi lên, đưa một vật màu trắng đục bán trong suốt mềm nhũn về phía Ebina rồi cười tươi.\n\n\"Xin chào. Xin chào!\"\n\nĐó là một con sứa.\n\nLà con sứa mà ngày xưa Ebina từng một lần nói là thích nhất trong các loài sinh vật biển.\n\nCảm xúc trào lên, Ebina bật khóc."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "jp_text": "昔の面影などほとんどない、全てが変わってしまった姉だけれど。\n\n覚えている事だってある。\n\n確かに、彼女は姉だった。\n\n海老名の涙を見てオロオロし、海藻を持ってきて心配そうに涙を拭ってくれる人魚の魔女に海老名は涙を抑えて深呼吸してから言った。\n\n「いいんだ姉ちゃん。ありがとな」",
+      "vi_text": "Dù gần như không còn dáng vẻ xưa, mọi thứ ở chị đều đã đổi thay.\n\nNhưng vẫn có những điều chị còn nhớ.\n\nChắc chắn, chị ấy vẫn là chị gái của anh.\n\nThấy Ebina khóc, Nhân Ngư Phù Thủy cuống quýt lấy rong biển tới lau nước mắt cho anh với vẻ lo lắng. Ebina kìm nước mắt, hít một hơi thật sâu rồi nói:\n\n\"Không sao đâu chị. Cảm ơn chị nhé.\""
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "jp_text": "「こんにちは……？」\n\n「俺は大丈夫だ。姉ちゃんが元気そうで良かったよ。俺も元気にやってる。商売も順調で……ああ、そうだ。嫁さんがよろしくって言ってた。姉ちゃんが人魚になってから結婚したから覚えてないかも知れないけど、ほら、一度一緒に埠頭に来たろ」\n\n「こんにちは」\n\n「来年、子供が生まれるんだ。姉ちゃんに甥っ子か姪っ子ができるんだよ」\n\n「こんにちは！」",
+      "vi_text": "\"Xin chào...?\"\n\n\"Em ổn mà. Thấy chị vẫn khỏe là tốt rồi. Em cũng sống khỏe. Việc buôn bán cũng thuận lợi... À phải rồi. Vợ em gửi lời hỏi thăm chị đấy. Tụi em kết hôn sau khi chị biến thành nhân ngư nên chắc chị không nhớ đâu, nhưng kìa, có lần vợ em từng đi cùng ra cầu cảng rồi đấy.\"\n\n\"Xin chào.\"\n\n\"Sang năm bọn em sẽ sinh em bé. Chị sắp có cháu trai hoặc cháu gái rồi đấy.\"\n\n\"Xin chào!\""
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 321,
+      "vi_end_line": 329,
+      "jp_text": "「子供が生まれて、色々落ち着いたら、顔を見せるよ。じゃあ、また。体に気を付けてな」\n\n海老名が手を振り別れを告げると、人魚の魔女は察してちょっと悲しそうにした。\n\nそれから、名残惜しそうにぶんぶん手を振り、満月を映す夜の水面に身を躍らせ姿を消す。\n\n世の中には変わらないものもあれば、変わるものもある。\n\n姉にとって自身の身に起きた激変が幸福なものである事を、海老名は祈った。",
+      "vi_text": "\"Khi nào sinh em bé rồi mọi thứ ổn định, em sẽ đưa tới cho chị xem mặt. Vậy nhé, hẹn gặp lại. Chị nhớ giữ gìn sức khỏe đấy.\"\n\nKhi Ebina vẫy tay nói lời tạm biệt, Nhân Ngư Phù Thủy hiểu ra nên trông hơi buồn một chút.\n\nSau đó, chị ấy vẫy tay mạnh đầy lưu luyến, rồi phóng mình xuống mặt nước đêm phản chiếu ánh trăng tròn và biến mất.\n\nTrên đời này có những thứ không đổi, cũng có những thứ đổi thay.\n\nEbina cầu mong sự thay đổi lớn xảy ra với bản thân chị ấy sẽ là một điều hạnh phúc."
+    }
+  ]
+}

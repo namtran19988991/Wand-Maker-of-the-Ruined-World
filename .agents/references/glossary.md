@@ -187,6 +187,7 @@
 | 砲台鳳仙花 (Houdai Housenka) | Pháo Đài Phượng Tiên Hoa | Ma thú / Thực vật biến dị | Ma vật thực vật cây một năm, cao bằng người trưởng thành; bắn hạt tiêu diệt động vật/ma vật đến gần để hạt nảy mầm trong xác thối; chuyên gia phòng thủ cứ điểm (diệt Hạng Bính 1, chặn Hạng Ất 3). |
 | 山熊 (Yamakuma) | Sơn Hùng | Ma thú / Đại Ma Thú | Đại Ma Thú khổng lồ dài khoảng 40m tại Hokkaido; trên bụng có hoa văn mặt trời, hai cổ tay mang vòng sáng thiêng liêng như vị thần hộ mệnh Kamuy phương Bắc; biểu tượng trên đồng 100 yên mới. |
 | ダイダラボッチ (Daidarabotchi) | Daidarabotchi | Ma vật / Hạng Giáp 1 | Ma vật khổng lồ dài 100m hai chân khoác giáp đá tảng, chiếm cứ vùng hồ Inawashiro chia đôi đảo Honshu; có trí khôn tự tạo giáp và dùng nhiều ma pháp tiếng gầm. |
+| 渡り (Watari) | **Đợt di cư** | Hiện tượng ma vật | Hiện tượng các ma vật hạng Giáp phát sinh bất thường bay vượt biển về phía đông, đánh dấu việc kết thúc đỉnh điểm biến động. |
 
 ---
 
@@ -218,6 +219,7 @@
 | 赤水門工房 (Akasuimon Koubou) | **Xưởng Akasuimon** | Tổ chức | Xưởng sản xuất trượng phép cao cấp tại quận Kita có chất lượng xếp sau 0933, quy tụ nhiều cựu sinh viên Khoa Công nghệ Gremlin và cung cấp trượng cho đội cảnh vệ các quận. |
 | 浅草水車センター (Asakusa Suisha Center) | **Asakusa Suisha Center** | Tổ chức | Xưởng lớn dọc sông Sumida sử dụng động lực từ hệ thống guồng nước để sản xuất hàng loạt trượng phép bình dân và bột mài Gremlin. |
 | アトリエTODOROKI (Atelier TODOROKI) | **Atelier TODOROKI** | Tổ chức | Hãng ma cụ lớn nhất ngành bùa hộ mệnh với hơn 70% thị phần, nổi bật với dịch vụ lấy máu buổi sáng và giao hàng buổi chiều. |
+| 魔法石エビナ | **Đá ma pháp Ebina** | Cửa hàng / Đại lý | Đại lý bán buôn Gremlin quy mô lớn tại chợ đầu mối trung ương quận Minato do Ebina Akinori làm chủ. |
 
 ---
 
@@ -266,6 +268,7 @@
 | 石狩炭田 (Ishikari Tanden) | Mỏ than Ishikari | Địa danh / Khai khoáng | Khu mỏ than lớn tại Hokkaido khai thác than đá giá rẻ xuất khẩu về Tokyo. |
 | ベルーナドーム | **Sân vận động Belluna Dome** |  | Sân vận động bóng chày có mái vòm tại Tokorozawa, tỉnh Saitama; mái vòm đã bị sập hoàn toàn sau thảm họa. |
 | 古里 (Kori) | **Kori** | Ga tàu / Địa danh | Ga tàu trên tuyến Ome gần khu vực Okutama, cách Okutama hai ga. |
+| 港区中央卸売市場 (竹芝) | **Chợ đầu mối trung ương quận Minato** | Địa danh / Chợ | Đầu mối giao thương lớn của Tokyo mở tại Takeshiba, quận Minato thay thế cho chợ Toyosu đã bị hủy diệt. |
 
 ---
 

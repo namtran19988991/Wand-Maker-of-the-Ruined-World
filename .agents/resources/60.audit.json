@@ -1,0 +1,119 @@
+{
+  "agent": "novel-editor",
+  "chapter": 60,
+  "summary": "Bản dịch Chương 60 nhìn chung sát nghĩa, giữ đúng quy chuẩn kính ngữ (-sama), câu niệm chú ma pháp và giọng văn điềm tĩnh của nguyên tác. Cần gọt gọn một số chỗ bồi từ nhẹ, nâng cấp động từ/tính từ và khắc phục vài điểm dịch chữ hoặc thiếu động từ làm lệch quan hệ câu.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 29,
+      "current_text": "Những viên Gremlin do người nhặt Gremlin mang về hay thu được từ ma vật bị đội cảnh vệ tiêu diệt sẽ được đại lý mua gom lại một lượt. Sau đó, tùy theo đơn đặt hàng của xưởng, đại lý sẽ giao một lần đủ kích cỡ, màu sắc và số lượng Gremlin đúng yêu cầu.",
+      "proposed_text": "Những viên Gremlin do người nhặt Gremlin mang về hay thu được từ ma vật bị đội cảnh vệ tiêu diệt sẽ được đại lý mua gom lại một lượt. Sau đó, tùy theo đơn đặt hàng của xưởng, đại lý sẽ giao một lần Gremlin đúng kích cỡ, màu sắc và số lượng yêu cầu.",
+      "reason": "Cắt chữ 'đủ' thừa trong 'đủ kích cỡ... đúng yêu cầu' vì gốc JP '決まった大きさ・色・量' chỉ là kích cỡ, màu sắc và số lượng đã định theo đơn, tránh gây hiểu nhầm thành 'đủ mọi kích cỡ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 39,
+      "current_text": "Loại 15mm từ trạm biến áp, nhà máy điện cao thế hoặc tầm hạng Ất 2 đến 3 có giá 5.000 yên mới.",
+      "proposed_text": "Loại 15mm từ trạm biến áp, nhà máy dùng điện cao thế hoặc tầm hạng Ất 2 đến 3 có giá 5.000 yên mới.",
+      "reason": "Gốc JP '高圧電流を扱う工場' là nhà máy sử dụng dòng điện cao thế (phân biệt với '発電所' - nhà máy điện ở đoạn sau), không phải 'nhà máy điện cao thế'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 59,
+      "current_text": "Nếu là mây mưa thì nó đen kịt một cách thái quá, và nhìn từ xa cũng thấy khá to lớn.",
+      "proposed_text": "Nếu là mây mưa thì nó đen kịt quá mức, và nhìn từ xa cũng thấy khá to lớn.",
+      "reason": "Xóa cấu trúc dịch máy 'một cách + tính từ' rườm rà và hạ cấp từ Hán-Việt 'thái quá' về từ đời thường 'quá mức' khớp với 'あまりにも'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 69,
+      "current_text": "\"Ghê quá đi. Nếu nó rơi xuống thì liệu có nguyền rủa giết được không nhỉ?\"",
+      "proposed_text": "\"Ghê quá đi. Nếu nó rơi xuống thì liệu có nguyền chết được không nhỉ?\"",
+      "reason": "Lược bỏ lối ghép từ dịch chữ gượng gạo 'nguyền rủa giết' cho '呪殺', chuyển về 'nguyền chết' gọn và tự nhiên hơn trong khẩu ngữ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 119,
+      "current_text": "Thế nhưng vào chiều hôm nay, một nhân vật tầm cỡ vượt trội hơn cả Mục Ngọc Phù Thủy đã tới cửa hàng.",
+      "proposed_text": "Thế nhưng vào chiều hôm đó, một nhân vật tầm cỡ vượt trội hơn cả Mục Ngọc Phù Thủy đã tới cửa hàng.",
+      "reason": "Gốc JP dùng 'この日の夕方' trong mạch trần thuật quá khứ ('đã tới'), nên dịch là 'chiều hôm đó' thay vì 'chiều hôm nay' để khớp mốc thời gian nguyên tác.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 147,
+      "current_text": "Khi anh lục tung kho của tiệm lên để chuẩn bị đủ 30 viên Gremlin 40mm và các viên Gremlin đúng màu chỉ định, Lam Phù Thủy cất tiếng với vẻ ngạc nhiên:",
+      "proposed_text": "Khi anh lục tung kho của tiệm lên để chuẩn bị 30 viên Gremlin 40mm và các viên Gremlin đúng màu chỉ định, Lam Phù Thủy nói với vẻ ngạc nhiên:",
+      "reason": "Cắt từ bồi 'đủ' không có trong gốc '40mmグレムリン30個を用意すると' và hạ cấp động từ 'cất tiếng' về động từ mộc mạc 'nói' đúng 1:1 với '言った'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 7,
+      "line_approx": 157,
+      "current_text": "Lam Phù Thủy suy nghĩ một lát, rồi lấy từ trong ngực áo ra một lọ nhỏ đựng thứ cát lấp lánh ánh sáng đặt lên bàn.",
+      "proposed_text": "Lam Phù Thủy suy nghĩ một lát, rồi lấy từ trong ngực áo ra một lọ nhỏ đựng thứ cát sáng lấp lánh đặt lên bàn.",
+      "reason": "Cắt danh từ bồi 'ánh sáng' gây lặp ý trong 'lấp lánh ánh sáng', trả về cụm 'cát sáng lấp lánh' gọn sát nghĩa 'キラキラ光る砂'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 159,
+      "current_text": "Ebina lặng người không nói nên lời.",
+      "proposed_text": "Ebina không nói nên lời.",
+      "reason": "Cắt bỏ cụm tô vẽ cảm xúc 'lặng người' bồi thêm vào câu ngắn '海老名は絶句した。', giữ nguyên nhịp ngắt gọn của nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 171,
+      "current_text": "Không đời nào lại từ chối món này. Chuyện buôn bán ma thạch vốn có mong muốn thế nào bình thường cũng không có cơ hội.",
+      "proposed_text": "Không đời nào lại từ chối món này. Chuyện buôn bán ma thạch thì dù có mong muốn thế nào bình thường cũng không làm được.",
+      "reason": "Sửa lỗi từ nối 'vốn có' làm gãy ngữ pháp của vế nhượng bộ 'どれだけ望んでも' và trả 'không có cơ hội' về đúng nghĩa 'không làm được' của 'できない'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 213,
+      "current_text": "Giọng hát trong vắt tuyệt đẹp không giống của con người vang vọng trên mặt nước đêm trăng.",
+      "proposed_text": "Giọng hát trong vắt tuyệt đẹp không phải của con người vang vọng trên mặt nước đêm trăng.",
+      "reason": "Gốc JP là '人のものではない' ('không phải của con người'), giữ sát nghĩa đen thay vì đổi sang 'không giống của con người'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 11,
+      "line_approx": 219,
+      "current_text": "Kể từ ngày thảm họa Gremlin xảy ra hôm đó, mọi thứ ở chị anh đều đã đổi thay.",
+      "proposed_text": "Kể từ ngày xảy ra thảm họa Gremlin đó, mọi thứ ở chị anh đều đã thay đổi.",
+      "reason": "Khắc phục cấu trúc kẹp từ chỉ thời gian 'ngày ... hôm đó' do dịch theo trật tự định ngữ tiếng Nhật và trả 'đổi thay' về từ đời thường 'thay đổi' ('変わった').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 241,
+      "current_text": "Biến thành hình dạng kỳ dị, đổi lại cho sức mạnh to lớn được cho là sánh ngang Lam Phù Thủy nếu ở dưới biển, chị ấy không còn nói được tiếng người nữa.",
+      "proposed_text": "Biến thành hình dạng kỳ dị, có được sức mạnh to lớn được cho là sánh ngang Lam Phù Thủy nếu ở dưới biển, đổi lại chị ấy không còn nói được tiếng người nữa.",
+      "reason": "Bổ sung động từ bị bỏ sót '手に入れた' ('có được') và đặt 'đổi lại' đúng vị trí trước vế hệ quả mất tiếng nói để không làm ngược nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 13,
+      "line_approx": 289,
+      "current_text": "Đột nhiên, Nhân Ngư Phù Thủy vỗ tay đầy vui sướng, rồi như sực nhớ ra điều gì mà nhảy xuống biển.",
+      "proposed_text": "Đột nhiên, Nhân Ngư Phù Thủy vỗ tay vui vẻ, rồi như sực nhớ ra điều gì mà nhảy xuống biển.",
+      "reason": "Cắt phó từ bồi 'đầy' và hạ cấp tính từ 'vui sướng' về 'vui vẻ' đúng cấp độ mộc mạc của '嬉しそうに'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 14,
+      "line_approx": 313,
+      "current_text": "\"Em ổn mà. Thấy chị vẫn khỏe là tốt rồi. Em cũng sống khỏe. Việc buôn bán cũng thuận lợi... À phải rồi. Vợ em gửi lời hỏi thăm chị đấy. Tụi em kết hôn sau khi chị biến thành nhân ngư nên chắc chị không nhớ đâu, nhưng kìa, có lần vợ em từng đi cùng ra cầu cảng rồi đấy.\"",
+      "proposed_text": "\"Em ổn mà. Thấy chị vẫn khỏe là tốt rồi. Em cũng sống khỏe. Việc buôn bán cũng thuận lợi... À phải rồi. Vợ em gửi lời hỏi thăm chị đấy. Tụi em kết hôn sau khi chị biến thành nhân ngư nên chắc chị không nhớ đâu, nhưng có lần vợ em từng đi cùng ra cầu cảng rồi đấy.\"",
+      "reason": "Cắt chữ 'kìa' dịch thô theo tiểu từ khẩu ngữ gợi nhắc 'ほら' vì trong tiếng Việt 'kìa' dễ bị hiểu nhầm sang chỉ trỏ không gian.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

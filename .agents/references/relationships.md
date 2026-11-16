@@ -77,3 +77,8 @@
 | Tri Chu Phù Thủy | Lam Phù Thủy | **tôi** | **cô** | Nói chuyện nhẹ nhàng, gọi đối phương là Lam Phù Thủy hoặc cô; đứng ra giảng hòa cho Kenshi. |
 | Lam Phù Thủy | Tri Chu Phù Thủy | **tôi** | **cô** | Ban đầu cáu kỉnh khi đang mắng Kenshi, sau đó cảm ơn vì đã hộ tống Kenshi; thái độ thẳng thắn. |
 | Oori Kenshi (Tôi) | Tiên Tri Pháp Sư | **tôi** | **ông** | Trong lời dẫn truyện hoặc độc thoại khi nhắc đến Tiên Tri Pháp Sư luôn dùng đại từ 'ông ấy' (hoặc 'ông ta', 'ông chú Tiên Tri'). |
+| Ebina Akinori | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Tiếp đón trang trọng với tư cách chủ tiệm; trong suy nghĩ nội tâm gọi cô ấy hoặc Lam Phù Thủy. |
+| Lam Phù Thủy | Ebina Akinori | **tôi** | **anh** | Điềm tĩnh, ngắn gọn; tới mua Gremlin giúp 0933 và thanh toán bằng vụn ma thạch. |
+| Ebina Akinori | Ebina Shiori (Nhân Ngư Phù Thủy) | **em** | **chị** | Quan hệ chị em ruột; trong tự sự gọi là chị hoặc chị ấy. |
+| Ebina Akinori | Vợ của Ebina | **anh** | **em** | Vợ chồng thân mật, bình dân. |
+| Vợ của Ebina | Ebina Akinori | **em** | **anh** | Vợ chồng thân mật, bộc trực. |

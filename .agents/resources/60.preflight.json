@@ -1,0 +1,116 @@
+{
+  "chapter": 60,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn, chẳng đáng, chẳng ai",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không còn, không đáng, không ai",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân, Tiên Tri đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Phù Thủy-sama, Lam Phù Thủy-sama, Tiên Tri-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người đó, lũ ma vật, lũ chủ tiệm",
+      "mandatory_plain_vietnamese": "đám ma vật, các chủ tiệm, các phù thủy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "異変",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "biến động, sự bất thường, hiện tượng khác thường",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "彼女",
+      "ai_risk_escalation": "nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "cô ấy, chị ấy, cô ta",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "港区は一度大怪獣侵攻によって焼野原になった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật lịch sử ngắn 1 mệnh đề, giữ nguyên cấu trúc 1:1 gọn gàng, không thêm liên từ hay từ miêu tả.",
+      "locked_vietnamese": "Quận Minato từng một lần hóa thành đống tro tàn do cuộc tấn công của đại quái thú."
+    },
+    {
+      "jp_sentence": "かつての港区管理者、吸血の魔法使いの薫陶を受けた識者によって政治経済は牽引され、新通貨発行と東北・北海道コミュニティとの交易開始によって更に発展は加速した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép 2 mệnh đề nối tiếp nhau, giữ đúng 2 mệnh đề 1:1 và chuyển thể bị động sang diễn đạt tự nhiên, không chèn cặp liên từ phân tích.",
+      "locked_vietnamese": "Chính trị và kinh tế do những trí thức từng được Hấp Huyết Pháp Sư, người quản lý cũ của quận Minato, dìu dắt điều hành, và việc phát hành tiền tệ mới cùng giao thương với cộng đồng Tohoku và Hokkaido đã giúp sự phát triển càng tăng tốc."
+    },
+    {
+      "jp_sentence": "今回の取引は大きな利益になるが、それ以上に大きな評判と信用を生む。青の魔女は怒らせなければ最高の顧客だ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Cặp câu nhận định ngắn gọn của người buôn bán, khóa chặt 2 mệnh đề câu đầu và 1 câu ngắn dứt khoát ở câu sau, cấm thêm trạng từ cường điệu.",
+      "locked_vietnamese": "Giao dịch lần này mang lại lợi nhuận lớn, nhưng còn tạo ra danh tiếng và uy tín lớn hơn thế nữa. Chỉ cần không chọc giận Lam Phù Thủy, cô ấy là vị khách tuyệt vời nhất."
+    },
+    {
+      "jp_sentence": "姉は海の生き物が大好きだった。海を愛していた。今、姉は海と共に在る。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Chuỗi 3 câu đơn ngắn tách đoạn mang nhịp cảm xúc dứt khoát, giữ nguyên 3 câu tách biệt 1:1, tuyệt đối cấm gộp câu hay thêm liên từ.",
+      "locked_vietnamese": "Chị rất thích các sinh vật biển.\n\nChị yêu biển.\n\nGiờ đây, chị ở cùng với biển."
+    },
+    {
+      "jp_sentence": "世の中には変わらないものもあれば、変わるものもある。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật đối xứng 2 vế ngắn gọn cuối chương, giữ nguyên 1:1 cấu trúc mệnh đề tương phản, không thêm từ nối thừa.",
+      "locked_vietnamese": "Trên đời này có những thứ không đổi, cũng có những thứ đổi thay."
+    },
+    {
+      "jp_sentence": "海老名の涙を見てオロオロし、海藻を持ってきて心配そうに涙を拭ってくれる人魚の魔女に海老名は涙を抑えて深呼吸してから言った。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 (Mục 11 style-guide.md): Mệnh đề định ngữ nhánh trái dài đặt trước danh từ '人魚の魔女'. Tách cụm hành động của Nhân Ngư Phù Thủy lên thành câu đứng trước làm tiền đề, rồi nối bằng câu phản ứng của Ebina để câu tiếng Việt thuận tự nhiên.",
+      "locked_vietnamese": "Thấy Ebina khóc, Nhân Ngư Phù Thủy cuống quýt lấy rong biển tới lau nước mắt cho anh với vẻ lo lắng. Ebina kìm nước mắt, hít một hơi thật sâu rồi nói:"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 4,
+      "jp_sentence": "最近では高まった評判のおかげで近隣地区の魔女たち――――目玉の魔女や世田谷の魔女、未来視の魔法使いも討伐した甲類魔物のグレムリンを卸してくれるようになり、東京魔女集会御用達の名店としてハクもついた。",
+      "zero_padding_check": "Cắt bỏ các phó từ phóng đại và bỏ hẳn dấu gạch ngang dài (――――), thay bằng từ liệt kê tự nhiên 'như'.",
+      "plain_verb_check": "Dùng 'tiêu diệt' thay vì 'trảm sát/diệt trừ', dùng 'cửa hàng uy tín' thay vì từ Hán-Việt cổ 'danh điếm', tránh 'cõi lòng/đến nhường này'.",
+      "length_ceiling_target": "Khoảng 52 từ tiếng Việt, giữ gọn ngang bằng lượng thông tin của 95 ký tự JP.",
+      "locked_vietnamese": "Gần đây, nhờ uy tín tăng cao nên ngay cả các phù thủy ở khu vực lân cận như Mục Ngọc Phù Thủy, Phù Thủy Xứ Setagaya và cả Tiên Tri Pháp Sư cũng mang Gremlin từ ma vật hạng Giáp mà họ tiêu diệt tới giao bán, giúp tiệm thêm phần danh giá là cửa hàng quen thuộc của Hội Đồng Phù Thủy Tokyo."
+    },
+    {
+      "scene_block_id": 20,
+      "jp_sentence": "45歳だったはずなのに、見た目が18歳ほどにまで若返っている。縮れた黒髪は艶やかな金髪になり、下半身は魚になった。ジャージを着ているか、さもなければダイビングスーツか、というチョイスだった服装は、今では貝殻のブラジャーと珊瑚の髪留めになっている。",
+      "zero_padding_check": "Giữ đúng nhịp 3 câu trần thuật trực diện, không tự ý thêm từ đệm cảm thán hay nhận xét bi thương về sự thay đổi.",
+      "plain_verb_check": "Dùng từ miêu tả cụ thể đời thường (tóc đen xoăn tít, tóc vàng óng mượt, đồ thể thao, đồ lặn, áo ngực vỏ sò, kẹp tóc san hô), cấm tô vẽ hoa mỹ theo Mục 4 Ngoại truyện.",
+      "length_ceiling_target": "Khoảng 70 từ tiếng Việt tương ứng với 132 ký tự JP (3 câu).",
+      "locked_vietnamese": "Đáng lẽ đã 45 tuổi rồi, vậy mà ngoại hình lại trẻ lại cỡ 18 tuổi. Mái tóc đen xoăn tít biến thành tóc vàng óng mượt, còn nửa thân dưới hóa thành cá. Trang phục trước kia vốn chỉ xoay quanh đồ thể thao hoặc không thì đồ lặn, giờ đây đã thành áo ngực vỏ sò và kẹp tóc san hô."
+    },
+    {
+      "scene_block_id": 24,
+      "jp_sentence": "「まともに喋れなくなっちまって、記憶も頭もぐちゃぐちゃでさ。こうやって話してても伝わってるのか伝わってないのか。こんなんになっちまっても、姉ちゃんは海で暮らせて幸せだって思えてるのか？」",
+      "zero_padding_check": "Giữ nguyên khẩu ngữ mộc mạc của người em trai, chỉ dùng từ láy/biểu cảm 'rối tung' tương ứng với từ tượng hình 'ぐちゃぐちゃ', không thêm từ cảm thán sến súa.",
+      "plain_verb_check": "Dùng từ đời thường 'nói chuyện đàng hoàng', 'truyền đạt được', 'sống ở biển', xưng 'em - chị' đúng quan hệ chị em ruột.",
+      "length_ceiling_target": "Khoảng 48 từ tiếng Việt tương ứng với 93 ký tự JP.",
+      "locked_vietnamese": "\"Chị không nói chuyện đàng hoàng được nữa, ký ức lẫn đầu óc đều rối tung cả lên. Nói chuyện thế này cũng không biết có truyền đạt được hay không. Dù thành ra thế này, chị vẫn cảm thấy sống ở biển là hạnh phúc sao?\""
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

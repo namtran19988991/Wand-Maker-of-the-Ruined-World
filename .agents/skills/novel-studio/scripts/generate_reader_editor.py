@@ -682,7 +682,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
                 <div class="text-[10px] font-bold uppercase tracking-wider text-rose-400 mb-1 flex items-center gap-1">
                   <span>❌ Bản gốc:</span>
                 </div>
-                <div class="text-slate-300 leading-relaxed font-sans whitespace-pre-line">${{escapeHtml(p.current_text)}}</div>
+                <div class="text-slate-300 leading-relaxed font-sans whitespace-pre-line">${{escapeHtml(p.current_text || p.original_text || '')}}</div>
               </div>
 
               <div class="p-2.5 rounded-lg bg-emerald-950/25 border border-emerald-900/30">
@@ -920,10 +920,10 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       if (subTitle) subTitle.innerText = `Chi tiết soi chiếu đề xuất #${{p.id}} (Khối #${{p.block_idx}})`;
 
       const metaEl = document.getElementById('drawer-meta');
-      if (metaEl) metaEl.innerText = `Dòng tham chiếu: ~${{p.line_approx}} • Khối #${{p.block_idx}}`;
+      if (metaEl) metaEl.innerText = `Dòng tham chiếu: ~${{p.line_approx || p.line || ''}} • Khối #${{p.block_idx}}`;
 
       const currTextEl = document.getElementById('drawer-current-text');
-      if (currTextEl) currTextEl.innerText = p.current_text;
+      if (currTextEl) currTextEl.innerText = p.current_text || p.original_text || '';
 
       const propTextEl = document.getElementById('drawer-proposed-text');
       if (propTextEl) propTextEl.innerText = p.proposed_text;
@@ -1006,8 +1006,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
         // 2. Compute new proposed text
         let newText = currentBlockText;
-        if (p.current_text && currentBlockText.includes(p.current_text.trim())) {{
-          newText = currentBlockText.replace(p.current_text.trim(), p.proposed_text.trim());
+        const origSnippet = (p.original_text || p.current_text || '').trim();
+        if (origSnippet && currentBlockText.includes(origSnippet)) {{
+          newText = currentBlockText.replace(origSnippet, p.proposed_text.trim());
         }} else {{
           newText = p.proposed_text.trim();
         }}
@@ -1074,7 +1075,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       const textarea = document.getElementById(`textarea-${{blockIdx}}`);
       const prevText = state.preProposalTexts[proposalId] !== undefined
         ? state.preProposalTexts[proposalId]
-        : (state.originalTexts[blockIdx] || p.current_text || '');
+        : (state.originalTexts[blockIdx] || p.original_text || p.current_text || '');
 
       if (textarea) {{
         textarea.value = prevText;
@@ -2115,27 +2116,37 @@ def match_proposals_to_blocks(blocks, proposals):
 
     for p in proposals:
         p_id = p.get("id", 1)
-        curr = p.get("current_text", "").strip()
-        prop = p.get("proposed_text", "").strip()
-        line_approx = p.get("line_approx", 0)
+        curr = (p.get("original_text") or p.get("current_text") or "").strip()
+        prop = (p.get("proposed_text") or "").strip()
+        line_approx = p.get("line_approx") or p.get("line") or 0
 
         matched_idx = None
 
-        # 1. Exact match / containment
+        # 1. Exact match / containment (bắt buộc curr hoặc prop không được rỗng)
         for b in blocks:
             if b["type"] != "paragraph":
                 continue
             b_text = b["text"].strip()
-            if curr in b_text or b_text in curr:
+            if curr and curr in b_text:
                 matched_idx = b["idx"]
                 break
-            if prop in b_text or b_text in prop:
+            if prop and prop in b_text:
                 matched_idx = b["idx"]
                 break
 
+        # 1b. Đoạn văn nằm trọn trong bản gốc đề xuất (chỉ áp dụng khi độ dài đủ lớn >= 15 ký tự)
+        if matched_idx is None and curr:
+            for b in blocks:
+                if b["type"] != "paragraph":
+                    continue
+                b_text = b["text"].strip()
+                if len(b_text) >= 15 and b_text in curr:
+                    matched_idx = b["idx"]
+                    break
+
         # 2. Sentence snippet match (min 15 chars)
-        if matched_idx is None:
-            sentences = [s.strip() for s in curr.replace('\n', '. ').split('.') if len(s.strip()) > 15]
+        if matched_idx is None and curr:
+            sentences = [s.strip() for s in curr.replace('\n', '. ').split('.') if len(s.strip()) >= 15]
             for b in blocks:
                 if b["type"] != "paragraph":
                     continue
@@ -2146,8 +2157,8 @@ def match_proposals_to_blocks(blocks, proposals):
                 if matched_idx is not None:
                     break
 
-        # 3. Line proximity fallback
-        if matched_idx is None:
+        # 3. Line proximity fallback (chỉ khi có line hợp lệ > 0)
+        if matched_idx is None and line_approx > 0:
             best_dist = float('inf')
             for b in blocks:
                 if b["type"] != "paragraph":
@@ -2158,13 +2169,19 @@ def match_proposals_to_blocks(blocks, proposals):
                     best_dist = dist
                     matched_idx = b["idx"]
 
+        # Chuẩn hóa p_copy để tương thích cả frontend lẫn backend
+        p_copy = dict(p)
+        p_copy["current_text"] = curr
+        p_copy["original_text"] = curr
+        p_copy["line_approx"] = line_approx
+        p_copy["line"] = line_approx
+
         if matched_idx is not None:
-            blocks[matched_idx]["proposals"].append(p)
-            p_copy = dict(p)
+            blocks[matched_idx]["proposals"].append(p_copy)
             p_copy["block_idx"] = matched_idx
             mapped_proposals.append(p_copy)
         else:
-            mapped_proposals.append(p)
+            mapped_proposals.append(p_copy)
 
     return mapped_proposals
 

@@ -78,6 +78,7 @@
 | 調布の魔女 (Choufu no Majo) | **Phù Thủy Xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
+| 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
 
 ---
 
@@ -109,6 +110,7 @@
 | その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー | **Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)** | Thần chú ma pháp | Ma pháp tất sát hệ băng của Lam Phù Thủy, tạo ra cây đinh ba trắng tinh nén từ khí lạnh phóng đi với siêu tốc độ. |
 | 沸き立て×××我が××血潮デーニッ、我が××怒りギュナ。貴様のハトバト血をデーニッ一滴残らずダワータグ・絞り出しミミ゛ン、先祖へのラソテフ贖いと××リ×しようクワワ | **Sục sôi đi (×××) dòng máu (××) của ta (Denitt), cơn giận (××) của ta (Gyuna). Vắt kiệt (Mimin) máu (Denitt) của ngươi (Hatobato) không chừa một giọt (Dawatagu), đem làm (Kuwawa) vật chuộc tội (××ri×) trước tổ tiên (Rasotefu)** | Thần chú ma pháp | Ma pháp máu tầm gần cực mạnh của Lam Phù Thủy, rút cạn toàn bộ ma lực và máu của mục tiêu qua tiếp xúc trực tiếp. |
 | 我らはナウテッ城塞ドッド | **Chúng ta là (Nautet) pháo đài (Doddo)** | Thần chú ma pháp | Ma pháp phòng ngự tạo bức tường chắn bán trong suốt giữa không trung của phù thủy hộ vệ băng Arataki. |
+| 撃ち砕けダゥア゛ー | **Bắn nát đi (Dau-a-a)** | Thần chú ma pháp | Ma pháp tấn công sở trường của Phù Thủy Phương Bắc phóng ra quả cầu sáng màu trắng; câu chú ngắn hơn ma pháp thương băng, khi kết hợp với vòng nén ma pháp sẽ hóa thành viên đạn trắng sắc bén. |
 
 ---
 

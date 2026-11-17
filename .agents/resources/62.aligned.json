@@ -1,0 +1,296 @@
+{
+  "chapter": "62",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "「翔しょう。お前警備隊やめろ」\n\n「え」\n\n東京都北区、交番を改装した警備隊事務所の一室にて。\n\n幼馴染の修一しゅういちから冷たく言われたその言葉を、翔は理解できなかった。",
+      "vi_text": "\"Shou. Rời đội cảnh vệ đi.\"\n\n\"Hả?\"\n\nTại một căn phòng thuộc văn phòng đội cảnh vệ được cải tạo từ đồn cảnh sát ở quận Kita, Tokyo.\n\nShou không thể hiểu được lời nói lạnh lùng đó từ người bạn thuở nhỏ Shuuichi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "「な、なんで？　そりゃ最近は内勤ばっかだけど、ちゃんと働いてるぜ。ほんとだ、嘘じゃない！　なんで急にやめろなんて言うんだ」\n\n「内勤しかできてないだろ。仕事できてねぇんだよ。役に立ってない」\n\n無情に突き放された翔は愕然とした。\n\n修一にこんなに無下にされたのは初めての事だった。\n\n鶴弥つるや修一しゅういちと山上やまがみ翔しょうは自他共に認める大親友だ。",
+      "vi_text": "\"T-tại sao? Đúng là dạo này tao chủ yếu làm việc bàn giấy, nhưng tao vẫn đang cố gắng hết sức mà. Thật đấy, tao không nói dối đâu! Sao tự dưng mày lại bảo tao nghỉ?\"\n\n\"Mày chẳng làm được gì ngoài việc bàn giấy. Mày vô dụng. Mày không đóng góp được gì.\"\n\nBị hắt hủi một cách tàn nhẫn, Shou sững sờ.\n\nĐây là lần đầu tiên cậu bị Shuuichi đối xử phũ phàng như vậy.\n\nTsuruya Shuuichi và Yamagami Shou là đôi bạn thân thiết đến mức ai cũng biết."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "家が隣同士で、生まれた日は翔が修一の一日後。二人は同じ幼稚園で遊び、同じ小学校で学び、同じ中学の同じ部活で汗を流した。\n\n修一が上級生に殴られれば、翔が殴り返した。\n\n一緒にボコボコにされたが、肩を組んで笑いながら帰った。\n\n翔がクラスメイトに告白する時は、修一がお膳立てをした。\n\n告白は失敗しフラれたが、家の冷蔵庫からコッソリ親の酒を持ち出し、一緒に校舎の屋上で不味い酒を飲んで泣いた。酒に酔って、それ以上に自分達に酔った。",
+      "vi_text": "Nhà ở sát vách nhau, Shou sinh sau Shuuichi đúng một ngày. Hai người chơi tại cùng một trường mẫu giáo, học cùng một trường tiểu học, và cùng đổ mồ hôi trong một câu lạc bộ ở cùng trường cấp hai.\n\nShuuichi bị đàn anh đánh thì Shou đánh trả.\n\nCả hai cùng bị đánh cho bầm dập, nhưng vẫn khoác vai nhau vừa cười vừa đi về.\n\nKhi Shou tỏ tình định tỏ tình với một bạn cùng lớp, Shuuichi đã sắp xếp mọi thứ giúp cậu\n\nTỏ tình thất bại và bị từ chối, cả hai lén lấy rượu của bố mẹ trong tủ lạnh ở nhà mang ra, cùng uống thứ rượu dở tệ trên sân thượng trường rồi khóc. Họ say rượu, nhưng còn say chính bản thân mình hơn thế."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "良い事も悪い事も、全部一緒にやってきた。\n\n高校入学式の日に起きたグレムリン災害の後も、二人は足を揃えて北区の警備隊に志願し、鉄火場を潜り抜けてきた。二人ならなんだってできる気がした。\n\n確かに、最近の翔は修一の言う通り、戦線に出なくなっていた。\n\n警備隊に求められる水準についていけなくなったのだ。\n\n北区の警備隊は、北の魔女の実父が音頭を取って設立された対魔物戦闘部隊だ。",
+      "vi_text": "Dù là chuyện vui hay chuyện buồn, cả hai đều cùng nhau trải qua tất cả.\n\nNgay cả sau thảm họa Gremlin xảy ra vào ngày lễ nhập học cấp ba, hai người vẫn cùng nhau tình nguyện gia nhập Đội cảnh vệ quận Kita và vượt qua vô số chiến trường ác liệt. Cả hai đều cảm thấy rằng, chỉ cần đi cùng nhau thì chuyện gì cũng làm được.\n\nĐúng là dạo gần đây, như lời Shuuichi nói, Shou không còn ra tiền tuyến nữa.\n\nCậu không còn theo kịp tiêu chuẩn mà đội cảnh vệ đòi hỏi.\n\nĐội cảnh vệ quận Kita là đơn vị chiến đấu chống ma vật được thành lập dưới sự khởi xướng bởi cha ruột của Phù Thủy Phương Bắc."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "グレムリン災害発生時、魔女集会最年少の十二歳だった北の魔女は人々のために魔物と懸命に戦ったが、現実感を欠いていた。\n\n無理もない。北の魔女は当時まだ小学六年生だった。突然目覚めた力に舞い上がり、まるで魔法少女になったかのように浮かれ、テレビの中から飛び出した正義の使者のように振る舞った。\n\nその隙を入間の魔法使いにつけ込まれ、傀儡魔法で操られた。魔女集会の仲間を嬉々として攻撃してしまった記憶と、そんな自分を情け容赦なく殺そうとしてきた青の魔女への恐怖はしばらく北の魔女をトラウマで動けなくした。\n\n警備隊はそんな幼い魔女の負担を少しでも和らげるため死力を尽くしてきた。\n\n北の魔女は友達の支えもあり気丈にも一カ月ほどで戦線に復帰したのだが、魔女の負担を減らすため、警備隊はむしろより高い実力を求められるようになった。",
+      "vi_text": "Khi thảm họa Gremlin xảy ra, Phù Thủy Phương Bắc mới mười hai tuổi, là người nhỏ tuổi nhất Hội đồng Phù thủy, đã nỗ lực chiến đấu với ma vật vì mọi người nhưng lại thiếu cảm nhận thực tế.\n\nCũng phải thôi. Phù Thủy Phương Bắc hồi đó mới là học sinh lớp sáu. Cô bé phấn khích trước sức mạnh đột ngột thức tỉnh, vui sướng như thể mình đã trở thành thiếu nữ phép thuật, và cư xử giống như sứ giả công lý bước ra từ tivi.\n\nSơ hở đó bị Pháp sư vùng Iruma lợi dụng, khiến cô bé bị điều khiển bằng ma pháp khiển rối. Ký ức về việc vui vẻ tấn công các đồng đội trong Hội đồng Phù thủy, cùng nỗi sợ hãi trước Lam Phù Thủy đã không chút nương tay định giết chết mình khi ấy, đã gây sang chấn tâm lý khiến Phù Thủy Phương Bắc không thể hành động suốt một thời gian.\n\nĐội cảnh vệ đã dốc hết sức lực để giảm bớt phần nào gánh nặng cho cô bé phù thủy nhỏ tuổi ấy.\n\nNhờ có sự nâng đỡ của bạn bè, Phù Thủy Phương Bắc đã mạnh mẽ trở lại tiền tuyến sau khoảng một tháng, nhưng để giảm gánh nặng cho phù thủy, đội cảnh vệ lại càng bị đòi hỏi phải có thực lực cao hơn."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "最初は角材や自動車ドア盾で武装していた警備隊だが、やがてクロスボウや粗製の金属槍や剣に変わった。\n\n翔と修一は狙いエイムがよく、射手として頭角を現した。二人の息の合った交互撃ちは丙１類の魔物に完勝するほどだった。\n\nだが、魔法が広まり始めると、話が変わった。\n\n剣やクロスボウは廃れ、魔法杖ワンドがとってかわった。\n\n警備隊に求められるのは体力・筋力だけでなく、魔力量も必須事項に数え上げられるようになった。",
+      "vi_text": "Ban đầu đội cảnh vệ được trang bị gậy gỗ và khiên làm từ cửa xe hơi, nhưng dần dần đã chuyển sang nỏ cùng giáo và kiếm kim loại thô sơ.\n\nShou và Shuuichi ngắm bắn chuẩn nên đã sớm bộc lộ năng lực ở vị trí xạ thủ. Lối bắn luân phiên ăn ý của hai người đủ sức thắng áp đảo ma vật Hạng Bính 1.\n\nThế nhưng, khi ma pháp bắt đầu phổ biến, mọi chuyện đã khác.\n\nKiếm và nỏ trở nên lỗi thời, thay vào đó là trượng phép.\n\nThứ được đòi hỏi ở đội cảnh vệ không chỉ có thể lực và sức mạnh cơ bắp, mà lượng ma lực cũng được tính là điều kiện bắt buộc."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "修一は「撃てア゛ー」を24連射できるほど魔力量に恵まれていた。\n\nだが、翔は一発も撃てなかった。魔力が少なすぎたのだ。\n\n翔はみるみる警備隊の足手纏いになっていった。\n\n一般的に、戦闘部隊の能力は最も低レベルな者に合わせられると言われている。\n\n現代戦は整然とした連携が基礎基本であり、一人でも周囲についていけない者がいれば連携が崩れる。",
+      "vi_text": "Shuuichi có lượng ma lực dồi dào đến mức có thể bắn liên tiếp 24 phát \"Bắn đi (A-a-a)\".\n\nNhưng Shou không bắn nổi lấy một phát. Ma lực của cậu quá ít.\n\nShou nhanh chóng trở thành gánh nặng của đội cảnh vệ.\n\nThông thường, người ta nói năng lực của một đơn vị chiến đấu sẽ bị giới hạn bởi người có trình độ thấp nhất.\n\nChiến đấu hiện đại lấy sự phối hợp trật tự làm nền tảng cơ bản, chỉ cần có một người không theo kịp xung quanh là sự phối hợp sẽ sụp đổ."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "実際、翔は足を引っ張った。クロスボウは撃てば再装填がいる。魔法とは連射速度がまるで違い、周囲と連携が取れない。\n\n魔法を覚えた警備隊の同期は次々と乙類の討伐スコアを挙げているというのに、翔だけは丙類対処で限界だ。\n\nどれだけ詠唱を正確に発音できても、魔物知識を増やしても。\n\n魔力不足はどうしようもない。\n\n翔はやがて部隊の荷物持ちになり、しばらくすると後方に下げられ、警備隊の詰め所で書類仕事をするだけの毎日になっていった。",
+      "vi_text": "Thực tế, Shou đã kéo lùi cả đội. Nỏ bắn xong thì phải nạp lại tên. Tốc độ bắn hoàn toàn khác hẳn với ma pháp nên không thể phối hợp với những người xung quanh.\n\nCác đồng nghiệp cùng đợt trong đội cảnh vệ sau khi học được ma pháp đều lần lượt lập thành tích thảo phạt Hạng Ất, trong khi chỉ riêng Shou là đối phó với Hạng Bính đã tới giới hạn.\n\nDù có phát âm câu niệm chú chính xác đến đâu, dù có trau dồi thêm bao nhiêu kiến thức về ma vật đi nữa.\n\nViệc thiếu ma lực vẫn không sao khắc phục được.\n\nShou dần trở thành người khuân vác hành lý của đơn vị, một thời gian sau thì bị đẩy lùi về tuyến sau, mỗi ngày chỉ còn làm việc giấy tờ ở trạm trực của đội cảnh vệ."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "戦えない自分を誰よりも歯がゆく思ったのは翔だ。魔法が無理ならと筋トレを続け、クロスボウの射撃に更に磨きをかけた。区内の魔物出没連絡網をより洗練させる提案をしたり、迷子の子供を案内したり、夜勤を積極的に勤め、乙類魔物の出現に誰より早く駆けつけ、本隊到着まで区民を守ったりもした。\n\n翔なりに警備隊の一員として頑張っていたつもりだった。\n\nだが、自分を理解してくれていると思っていた幼馴染の修一に冷たい言葉を投げつけられ、ショックで頭が真っ白になる。\n\n仮眠室から玄米茶の湯飲みを手にやってきた警備隊長も、話を聞いて素っ気なく頷いた。\n\n「あ～、そうだな。山上がやってる事は誰にでもできる。ウチに事務専門職員は要らん。いい機会だ。山上、お前警備隊辞めろ。古株面していつまでもダラダラ居座られても迷惑だ」",
+      "vi_text": "Người thấy bức bối vì bản thân không thể chiến đấu hơn ai hết chính là Shou. Nếu không thể dùng ma pháp thì phải tìm cách khác, cậu tiếp tục tập thể hình và trau dồi thêm kỹ năng bắn nỏ. Cậu còn đề xuất cải thiện mạng lưới liên lạc báo cáo ma vật xuất hiện trong quận, chỉ đường cho trẻ đi lạc, tích cực nhận ca đêm, và khi có ma vật Hạng Ất xuất hiện thì chạy tới nhanh hơn bất kỳ ai để bảo vệ người dân trong quận cho đến khi đội chủ lực tới nơi.\n\nTheo cách riêng của mình, Shou vẫn nghĩ bản thân đã cố gắng với tư cách một thành viên của đội cảnh vệ.\n\nThế nhưng, khi bị người bạn thuở nhỏ Shuuichi mà cậu tưởng luôn thấu hiểu mình buông lời lạnh nhạt, cậu sốc đến mức đầu óc trống rỗng.\n\nĐội trưởng đội cảnh vệ cầm cốc trà gạo lứt bước ra từ phòng nghỉ trưa, nghe câu chuyện xong cũng lạnh nhạt gật đầu.\n\n\"À, đúng đấy. Việc Yamagami đang làm thì ai cũng làm được. Chỗ chúng ta không cần nhân viên chuyên làm văn phòng. Nhân dịp này luôn đi. Yamagami, Cậu nghỉ đội cảnh vệ đi. Cứ ngồi lì ở đây mãi rồi lại còn tỏ vẻ như mình là người kỳ cựu, thật phiền phức.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "「そ、そんなっ、古株面したつもりなんて一度も！　隊長！　俺っ、クロスボウの命中精度上がったんですよ！　巻き上げ装置も改造して装填速度だって上げて、」\n\n「何を言っても魔法使えないだろ山上は。警備隊に向いて無いんだよ。気合だけあっても迷惑でしかない。荷物纏めるぐらいの時間はやるから出てけ、出てけ。大人しく畑でも耕してろ」\n\n仲良くやってきたと思っていた隊長からも辛辣な言葉を突きつけられ、魂が抜けた山上は言われるがまま詰所に置いていた私物をまとめ、ふらふらと仕事場を後にした。\n\n落ちこぼれて戦いについて行けなくなってからも、自分なりに警備隊を支えてきたつもりだった。仲間だと思っていた。\n\n戦う場所や戦い方は違っても、仲間達と、幼馴染と、上手くやっていけると思っていた。",
+      "vi_text": "\"S-Sao lại thế, tôi chưa từng có ý ra vẻ kỳ cựu lần nào! Đội trưởng! Độ chính xác khi bắn nỏ của tôi đã tăng lên rồi! Tôi còn cải tiến cả bộ phận lên dây để tăng tốc độ nạp tên...\"\n\n\"Có nói gì thì Yamagami cũng đâu dùng được ma pháp. Cậu không hợp với đội cảnh vệ đâu. Chỉ có mỗi tinh thần thôi thì cũng chỉ gây phiền phức. Ta cho cậu chút thời gian thu dọn hành lý đấy, biến đi, biến đi. Ngoan ngoãn mà đi cày ruộng đi.\"\n\nBị cả người đội trưởng mà mình tưởng vẫn luôn hòa thuận buông lời cay nghiệt, Yamagami như người mất hồn, cứ thế làm theo lời bảo, thu dọn đồ đạc cá nhân để ở trạm trực rồi lảo đảo rời khỏi nơi làm việc.\n\nKể cả sau khi tụt lại phía sau và không còn theo kịp các trận chiến, cậu vẫn nghĩ mình đã hỗ trợ đội cảnh vệ theo cách riêng. Cậu vẫn nghĩ mọi người là đồng đội.\n\nDù vị trí chiến đấu hay cách thức chiến đấu có khác nhau, cậu vẫn nghĩ mình có thể gắn bó tốt đẹp với các đồng đội và với người bạn thuở nhỏ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "だが、そう思っていたのは自分だけらしかった。\n\nトボトボ行先も分からず歩きながら、涙だけは流すものかと唇を噛んでいた翔は、詰所の試射場に愛用のクロスボウを忘れてきた事を思い出した。\n\n突然出ていけと突き放され、どの面を下げて顔を出せるものかとも思ったが、それでもあのクロスボウは修羅場を共に駆け抜けてきた相棒だ。放ってはおけない。\n\n気まずい思いで翔が警備隊の詰め所にノロノロ戻ると、修一と隊長の話し声が聞こえてきた。漏れ聞こえる会話の中に自分の名前が出てきて、翔は思わず近くの茂みに隠れてしまった。\n\nいったいどれほどコキ下ろされているのかと思い、嫌な気持ちで二人が去るまで隠れていようとしたのだが、聞こえてきた内容は意外なものだった。",
+      "vi_text": "Thế nhưng, có vẻ chỉ một mình cậu nghĩ vậy.\n\nLững thững bước đi mà không biết phải về đâu, Shou vừa cắn môi cố không để rơi nước mắt thì chợt nhớ ra mình đã để quên cây nỏ quen dùng ở bãi bắn thử của trạm trực.\n\nBị đuổi cổ một cách đột ngột, cậu tự hỏi mình còn mặt mũi nào mà quay lại, nhưng cây nỏ đó vẫn là người bạn đồng hành đã cùng cậu vượt qua bao trận chiến sinh tử. Không thể bỏ mặc nó được.\n\nMang tâm trạng khó xử chậm chạp quay lại trạm trực của đội cảnh vệ, Shou nghe thấy tiếng nói chuyện của Shuuichi và Đội trưởng. Trong cuộc trò chuyện vọng ra có nhắc đến tên mình, nên Shou theo phản xạ nấp vào bụi cây gần đó.\n\nTự hỏi không biết mình còn bị chê bai thậm tệ đến mức nào nữa, cậu định cứ nấp ở đó với tâm trạng nặng nề cho đến khi hai người rời đi, nhưng nội dung nghe được lại rất bất ngờ."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "「もっと優しく言ってやった方が良かったんじゃないか？　山上の顔見たか？　あんな泣きそうな顔は初めて見たぞ」\n\n「翔は頑固なんで。隊長も知ってるでしょう？　アイツ、乙類に一人で突っ込んでったんですよ！　時間稼ぎをしただけって話は本当でしょうけど、そういう事する奴なんですよ。武器を握らせておいたら、走り出さずにはいられない良い奴なんです」\n\n「まあな。そういう所が心配になるのは俺もそうだ。後方に置いて事務やらせておいても、お前は戦うなと命令しても、戦いの訓練をやめない。お前がウチのエース張ってるから対抗心もあるんだろうな」\n\n「ずっと一緒だったんで。俺も逆の立場だったら翔の隣で胸張って肩並べるためになんだってしますよ。でも、こうでもして突き放してやらないと、アイツいつか死んじまいます。翔を追い出すのは俺だって嫌です。でも無茶して死ぬよりずっと良い」\n\n翔が盗み聞きをしていられたのはそこまでだった。感情が溢れ出し、とても続きを聞けなかった。",
+      "vi_text": "\"Liệu nói nhẹ nhàng hơn thì có tốt hơn không? Cậu có nhìn mặt Yamagami không? Lần đầu tiên ta thấy cậu ta trông như sắp khóc đến nơi vậy.\"\n\n\"Tại Shou cứng đầu lắm. Đội trưởng cũng biết mà? Cậu ta đã một mình lao vào con Hạng Ất đấy! Đúng là chỉ để câu giờ thôi, nhưng cậu ta là người dám làm chuyện như thế đấy. Là một người tốt bụng chỉ cần đặt vũ khí vào tay là không kìm được mà lao đi.\"\n\n\"Ừ thì cũng đúng. Chính cái tính đó của cậu ta làm ta cũng thấy lo. Dù có xếp ở tuyến sau cho làm việc văn phòng, hay ra lệnh cấm chiến đấu, cậu ta vẫn không chịu ngừng tập luyện chiến đấu. Có lẽ vì cậu đang giữ vị trí át chủ bài của đội chúng ta nên cậu ta mới có tâm lý ganh đua đấy.\"\n\n\"Tại chúng tôi lúc nào cũng đi cùng nhau mà. Nếu ở vị trí ngược lại thì tôi cũng sẽ làm mọi thứ để được ngẩng cao đầu sánh vai bên cạnh Shou thôi. Nhưng nếu không làm tới mức này để đẩy cậu ta ra, có ngày cậu ta sẽ mất mạng mất. Đuổi Shou đi thì chính tôi cũng đâu muốn. Nhưng thế còn tốt hơn nhiều so với việc cậu ta làm liều rồi chết.\"\n\nShou chỉ có thể nghe lén đến đó. Cảm xúc tràn ra khiến cậu không thể nghe tiếp được nữa."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "jp_text": "翔は走り出した。嬉しさと悔しさを叫びながら、夕暮れの街並みをただただ走った。すれ違う人々にはビックリされたが、口から叫び声と一緒に感情を吐き出さないとどうにかなってしまいそうだった。\n\n肺が引きつるぐらい叫び走った翔は、沈んでいく夕日に誓った。\n\n幼馴染に二度と辛い言葉を言わせずに済むように、隊長に気を遣わせずに済むように。\n\n栄誉ある北区警備隊に相応しい力を手に入れ、必ず戻ってくる！\n\n翔の決意を新たにした新生活が始まった。",
+      "vi_text": "Shou bắt đầu chạy. Vừa gào lên niềm vui lẫn sự cay đắng, cậu cứ thế chạy dọc những con phố lúc chiều tà. Những người đi ngang qua đều giật mình, nhưng nếu không gào lên để xả hết cảm xúc ra khỏi miệng thì cậu có cảm giác mình sẽ phát điên mất.\n\nVừa chạy vừa hét đến mức buốt cả phổi, Shou thề trước mặt trời chiều đang lặn dần.\n\nĐể người bạn thuở nhỏ không bao giờ phải nói ra những lời cay đắng nữa, để Đội trưởng không phải bận lòng lo lắng nữa.\n\nCậu sẽ đạt được sức mạnh xứng đáng với Đội cảnh vệ quận Kita đầy vinh dự, và nhất định sẽ quay trở về!\n\nCuộc sống mới với quyết tâm mới của Shou đã bắt đầu."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "jp_text": "事情はどうあれ、警備隊をクビになった翔は職を求めて港区に移住した（北区は割当労働制ではないので転職自由）。\n\n港区は一度焼野原になった土地であり、積極的に移住者を募集していた。翔の移住はすんなり許可され、最近始まったばかりの海路交易のための造船所建設の職を得た。\n\n翔には建築知識が無い。だが重機が動かない今の世界では、警備隊上がりでガタイの良い若い男というだけで労働力として重用される。\n\n仕事で肉体労働に勤しみつつ、翔は力を手に入れる手段を模索した。\n\n噂に語られる伝説的名工、0933の杖が手に入れば魔法を使えるようになるかと思い情報を集めたのだが、港区の儀式魔法の担い手の一人から話を聞いたところによると、いくら名工の杖でも魔力量の根本的不足は覆せないらしい。",
+      "vi_text": "Dù nội tình thế nào, Shou sau khi bị đuổi khỏi đội cảnh vệ đã chuyển đến quận Minato để tìm việc (quận Kita không áp dụng chế độ phân công lao động nên được tự do chuyển việc).\n\nQuận Minato là vùng đất từng một lần bị thiêu rụi thành bình địa nên đang tích cực tuyển người di cư tới. Việc chuyển nơi ở của Shou nhanh chóng được chấp thuận, và cậu kiếm được công việc xây dựng xưởng đóng tàu phục vụ hoạt động giao thương đường biển vừa mới bắt đầu gần đây.\n\nShou không có kiến thức xây dựng. Nhưng trong thế giới hiện tại khi máy móc hạng nặng không thể hoạt động, chỉ riêng việc là một thanh niên vạm vỡ xuất thân từ đội cảnh vệ cũng đủ để được trọng dụng làm sức lao động.\n\nVừa chăm chỉ lao động chân tay ở chỗ làm, Shou vừa tìm kiếm phương thức để có được sức mạnh.\n\nCậu nghĩ nếu có được cây trượng của 0933, người thợ huyền thoại trong lời đồn, thì biết đâu mình sẽ dùng được ma pháp nên đã thu thập thông tin, nhưng theo lời kể từ một trong những người đảm nhận nghi thức ma pháp ở quận Minato, dù có là trượng của thợ danh tiếng đến đâu cũng không thể lật ngược được sự thiếu hụt ma lực từ gốc rễ."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "jp_text": "翔はガッカリした。一応、翔ほどの低魔力者でも十三人集めて祭具を使えば「撃てア゛ー」ぐらい使えるだろう、という話は聞けたが、慰めにもならない。\n\n翔はただ魔法を使いたいのではない。警備隊として、親友ともう一度肩を並べ戦えるようになりたいのだ。\n\nもう一つ目を付けたのは、魔獣だ。\n\n港区で造船所建築をしていると、埠頭に入ってくる交易船を牽引する北海道魔獣農場の魔獣がよく目に入る。\n\n北海道でも数が少なくまだ東京に一頭もいない水棲魔獣は、岩の甲羅を背負ったネッシーのようで、体長は５ｍほど。魔物使いの指示をよく聞き、長い首を動かし荷を口で咥え運搬を手伝うぐらいの知能がある。",
+      "vi_text": "Shou rất thất vọng. Dù cũng nghe nói rằng ngay cả người có ma lực thấp cỡ Shou thì chỉ cần gom đủ mười ba người rồi dùng tế cụ là có thể thi triển được cỡ phép \"Bắn đi (A-a-a)\", nhưng chuyện đó cũng không an ủi được gì.\n\nShou không phải chỉ muốn dùng được ma pháp. Cậu muốn một lần nữa được sánh vai chiến đấu cùng người bạn thân với tư cách là thành viên đội cảnh vệ.\n\nMột hướng khác mà cậu để mắt tới là ma thú.\n\nTrong lúc làm việc xây dựng xưởng đóng tàu ở quận Minato, cậu thường xuyên nhìn thấy những con ma thú của Nông trại Ma thú Hokkaido kéo các tàu giao thương tiến vào cầu cảng.\n\nLoài ma thú thủy sinh vốn hiếm ngay cả ở Hokkaido và hiện chưa có lấy một con ở Tokyo này trông giống như quái vật hồ Loch Ness mang mai đá trên lưng, chiều dài cơ thể khoảng 5m. Chúng rất nghe lời chỉ thị của ma thú sư, có trí thông minh đủ để cử động cái cổ dài và dùng miệng ngoạm hàng hóa phụ giúp việc vận chuyển."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "jp_text": "鉄鋼羊やフクロスズメなども有名で、砲台鳳仙花を使役できれば防衛火力要員として活躍間違いなし。\n\nだがそこでも翔の魔力不足が足を引っ張った。\n\n調教された魔物は魔獣と呼ばれ、グレムリンを体に埋め込む事で仲間認定を受ける事ができる。\n\nしかし、グレムリンを埋め込むと魔力最大値の強制減少が起きる。\n\n魔力最大値がゼロになると、塵と化しこの世から消滅する。",
+      "vi_text": "Cừu Thép hay Chim sẻ túi cũng rất nổi tiếng, còn nếu sai khiến được Pháo Đài Phượng Tiên Hoa thì chắc chắn sẽ phát huy vai trò lớn ở vị trí nhân lực hỏa lực phòng vệ.\n\nThế nhưng ngay cả ở hướng đó, sự thiếu hụt ma lực của Shou cũng cản bước cậu.\n\nMa vật đã qua thuần dưỡng được gọi là ma thú, và con người có thể được chúng công nhận là đồng loại bằng cách cấy Gremlin vào cơ thể.\n\nThế nhưng, khi cấy Gremlin vào người thì lượng ma lực tối đa sẽ bị suy giảm cưỡng chế.\n\nKhi lượng ma lực tối đa về không, cơ thể sẽ hóa thành tro bụi và biến mất khỏi thế giới này."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "jp_text": "翔の魔力量では、最弱の魔獣フクロスズメのグレムリン埋め込みにすら耐えられない。\n\n翔は魔力が少なすぎて、魔術師にはなれない。魔物使いにもなれない。\n\n自然と残る希望は東北狩猟組合に託された。\n\n翔は造船所のツテで、東北狩猟組合の本拠地である仙台へ留学へ行かせてもらった。\n\n仙台では狩猟が盛んだという話を聞いたのだ。猟銃が流通していて、狩猟講習もやっている。",
+      "vi_text": "Với lượng ma lực của Shou, ngay cả việc cấy Gremlin của loài ma thú yếu nhất là Chim sẻ túi cậu cũng không chịu đựng nổi.\n\nShou có quá ít ma lực nên không thể trở thành ma thuật sư. Cũng không thể trở thành ma thú sư.\n\nMột cách tự nhiên, hy vọng còn lại được gửi gắm vào Hiệp hội Thợ săn Tohoku.\n\nNhờ mối quen biết ở xưởng đóng tàu, Shou được cử đi du học tại Sendai, căn cứ chính của Hiệp hội Thợ săn Tohoku.\n\nCậu nghe nói ở Sendai nghề săn bắn rất phát triển. Súng săn được lưu hành rộng rãi và ở đó cũng tổ chức các khóa huấn luyện săn bắn."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "jp_text": "どれほど魔力が少なかろうが純物理兵器である銃の扱いには関係ない。\n\n武器をクロスボウから猟銃に持ち替えられれば、戦闘力は飛躍的に向上する。\n\n翔は飲み込みがよく、体ができていたのと勉強熱心だった事もあり、たった三カ月の留学で狩猟免許を取得した。\n\nこの狩猟免許は前時代の免許とは別物である。狩猟免許取得のためには、火薬の製法や獲物追跡法、痕跡の消し方や風の読み方など狩猟知識技術の総合的習得が要求される。\n\n筋が良く素質抜群の若者を、留学中の面倒を見てくれた免許センターの教官は熱心に仙台に留め置こうと誘ってくれた。しかし翔はいずれ北区の警備隊に戻るつもりである。有り難い誘いだったが固辞し、惜しまれながら東京へ戻った。",
+      "vi_text": "Dù ma lực có ít đến đâu thì cũng không liên quan gì đến việc sử dụng súng, một thứ vũ khí vật lý thuần túy.\n\nNếu đổi được vũ khí từ nỏ sang súng săn, sức chiến đấu sẽ tăng lên vượt bậc.\n\nShou tiếp thu nhanh, cộng thêm nền tảng thể lực sẵn có và tinh thần ham học hỏi, nên chỉ sau ba tháng du học đã lấy được giấy phép săn bắn.\n\nGiấy phép săn bắn này khác hẳn với giấy phép của thời đại trước. Để lấy được giấy phép săn bắn, người học được yêu cầu phải nắm vững toàn diện cả kiến thức lẫn kỹ thuật săn bắn như cách chế tạo thuốc súng, phương pháp lần dấu con mồi, cách xóa dấu vết và cách đọc hướng gió.\n\nThấy cậu thanh niên có năng khiếu và tố chất xuất sắc, người huấn luyện viên ở trung tâm cấp phép từng tận tình chỉ dạy trong suốt thời gian du học đã nhiệt tình mời cậu ở lại Sendai. Tuy nhiên, Shou vốn định sớm muộn gì cũng quay về Đội cảnh vệ quận Kita. Dù rất cảm kích trước lời mời nhưng cậu vẫn kiên quyết từ chối, rồi trở về Tokyo trong sự tiếc nuối của mọi người."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "jp_text": "留学から帰った翔は、造船所で再び働きはじめる。留学帰りの見識を買われ、港区の工房で銃製造や火薬製造の相談を受けたりもした。\n\n造船所の仕事仲間は、翔が警備隊に戻りたがっているのを知っている。銃を使えるようになったし、いよいよ戻るのか？　と聞かれたが、翔は首を横に振った。\n\n乙類以上の等級には、幽霊など魔法攻撃しか効かない魔物や、スライムなど物理攻撃の効果が薄い魔物がいる。\n\n銃の扱いを覚え、確かに翔は強くなった。\n\nしかし、乙類魔物の壁を越えるためには、やはりどうしても魔法が必要だ。",
+      "vi_text": "Trở về sau chuyến du học, Shou bắt đầu làm việc lại ở xưởng đóng tàu. Nhờ vốn hiểu biết tích lũy được sau chuyến du học, cậu còn được các xưởng ở quận Minato tham khảo ý kiến về việc chế tạo súng và thuốc súng.\n\nCác đồng nghiệp ở xưởng đóng tàu đều biết Shou muốn quay lại đội cảnh vệ. Khi được hỏi giờ đã biết dùng súng rồi thì có định quay về luôn không, Shou chỉ lắc đầu.\n\nỞ cấp bậc từ Hạng Ất trở lên, có những ma vật chỉ đòn tấn công ma pháp mới có tác dụng như hồn ma, hoặc những ma vật mà đòn tấn công vật lý ít hiệu quả như Slime.\n\nHọc được cách dùng súng, đúng là Shou đã mạnh lên.\n\nThế nhưng, để vượt qua bức tường ma vật Hạng Ất thì dù thế nào vẫn cần đến ma pháp."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "jp_text": "銃の扱いを覚え、それを改めて思い知った。\n\n魔法を使うにはどうしても魔力が要る。その魔力が翔には無い。\n\n何をするにも魔力、魔力、魔力だ。\n\n年々魔法技術を開拓していく時代の潮流の中では、魔力が無ければ翼を持たない鳥も同然だった。\n\n八方塞がりの状況に一筋の光明が見えたのは、魔法大学が行った魔力保有量調査に引っかかったのが切っ掛けだった。",
+      "vi_text": "Chính nhờ học được cách dùng súng mà cậu lại càng thấm thía điều đó.\n\nMuốn dùng ma pháp thì bắt buộc phải có ma lực. Mà thứ ma lực đó Shou lại không có.\n\nLàm bất cứ việc gì cũng đòi hỏi ma lực, ma lực và ma lực.\n\nGiữa dòng chảy thời đại khi kỹ thuật ma pháp ngày càng được khai phá qua từng năm, không có ma lực thì cũng không khác gì con chim không có cánh.\n\nTình cảnh bế tắc tứ phía chỉ hé mở một tia hy vọng khi cậu tình cờ lọt vào đợt khảo sát lượng ma lực sở hữu do Đại Học Ma Pháp tiến hành."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "jp_text": "その日、偶然文京区に買い物に来ていた翔は街角で魔力保有量調査の協力を頼まれ、頷いた。そして検査の結果、翔は人類最弱である0.2Kの魔力の持ち主だと分かったのである。\n\n翔は余りにも弱すぎる自分にショックを受けた。\n\n人類最弱！　魔力量が少ないのは分かっていたが、まさかそれほどとは。\n\nしかし、検査をした大学の変異学科学生はワクワクを隠せない様子で、翔に是非研究に協力して欲しいと拝み倒す勢いで頼んできた。\n\n最初はバカにされているのかと拒否しようとしたが、話を聞いてみると、どうやら大真面目らしい。",
+      "vi_text": "Hôm đó, Shou tình cờ đến quận Bunkyo mua sắm thì được nhờ hỗ trợ khảo sát lượng ma lực sở hữu ở góc phố, nên cậu đã gật đầu đồng ý. Và kết quả kiểm tra cho thấy Shou là người sở hữu lượng ma lực 0.2K, mức yếu nhất nhân loại.\n\nShou bị sốc trước bản thân quá mức yếu ớt của mình.\n\nYếu nhất nhân loại! Cậu vốn biết lượng ma lực của mình ít, nhưng không ngờ lại đến mức đó.\n\nThế nhưng, sinh viên Khoa Biến dị của trường đại học làm nhiệm vụ kiểm tra lại không giấu nổi vẻ hào hứng, gần như chắp tay van nài mong Shou nhất định hãy hợp tác nghiên cứu.\n\nLúc đầu cậu còn tưởng mình bị đem ra làm trò đùa nên định từ chối, nhưng khi nghe thử câu chuyện thì có vẻ đối phương hoàn toàn nghiêm túc."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "jp_text": "人類最低の魔力保有者というのは、それだけで大学にとって恰好の研究対象だと言う。外れ値にこそ研究を進めるヒントがある云々と言っていたが、専門用語が多すぎてよく分からない。\n\n変異学科は普通の人間を魔女や魔法使いに変異させる研究をしているという話を聞いた翔は、最終的には研究協力に快諾した。\n\n翔は週に一度、東京魔法大学の変異学科研究室を訪ね、研究に協力するようになった。けっこうな協力費を貰い、同意書と遺書を書いた上で怪しげな磁力照射実験を受けた事もあった。\n\n結果は失神と数日間の歩行困難。翔は運よく後遺症も無く回復したが、変異学科の研究者には車椅子の教授や眼球が常に痙攣している人がいて、流石に二度目以降の実験は辞退させてもらった。\n\n勿論、強くはなりたい。そのために手を尽くす。しかし、マッドサイエンティスト達の研究に身を任せていては命がいくつあっても足りない。",
+      "vi_text": "Họ nói rằng người sở hữu lượng ma lực thấp nhất nhân loại chỉ riêng điều đó thôi đã là đối tượng nghiên cứu lý tưởng đối với trường đại học. Đối phương còn nói một tràng rằng chính ở những giá trị ngoại lệ mới có manh mối để thúc đẩy nghiên cứu, nhưng vì có quá nhiều thuật ngữ chuyên ngành nên cậu không hiểu rõ lắm.\n\nNghe nói Khoa Biến dị đang nghiên cứu việc làm biến dị người bình thường thành phù thủy hoặc pháp sư, Shou cuối cùng đã vui vẻ nhận lời hợp tác nghiên cứu.\n\nMỗi tuần một lần, Shou tìm đến phòng thí nghiệm Khoa Biến dị của Đại Học Ma Pháp Tokyo để hợp tác nghiên cứu. Cậu nhận được một khoản thù lao hợp tác khá hậu hĩnh, và từng có lần phải viết cả giấy cam kết lẫn di chúc trước khi tham gia thí nghiệm chiếu từ lực đáng ngờ.\n\nKết quả là ngất xỉu và đi lại khó khăn suốt mấy ngày. Shou may mắn hồi phục mà không để lại di chứng nào, nhưng trong số các nhà nghiên cứu của Khoa Biến dị có cả vị giáo sư phải ngồi xe lăn hay người mà nhãn cầu lúc nào cũng co giật, nên từ lần thí nghiệm thứ hai trở đi cậu đã xin phép từ chối.\n\nTất nhiên là cậu muốn trở nên mạnh hơn. Cậu sẽ làm mọi cách vì mục tiêu đó. Tuy nhiên, nếu cứ giao phó thân mình cho nghiên cứu của đám nhà khoa học điên này thì có bao nhiêu cái mạng cũng không đủ."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "jp_text": "翔は研究協力者として変異学科の研究について詳しくなった。専門用語が分かるようになり、学生と仲良くもなった。\n\nしかし新しい友人ができると、改めて修一を思い出した。何人友達ができても、やはり一番気が合うのは修一なのだと思い知らされる。\n\n北区に戻って頭を下げ頼み込めば、修一は不承不承ではあるが再び仲間に迎え入れてくれるだろう。\n\nだが、そんな温情をかけてもらうような情けない真似は死んでも御免だった。\n\n親友だからこそ対等でいたい。昔からずっとそうだった。今は対等でいられなくなってしまったが、必ず力を手に入れ、胸を張って警備隊に戻って見せる。",
+      "vi_text": "Với tư cách cộng tác viên nghiên cứu, Shou dần nắm rõ hơn về các nghiên cứu của Khoa Biến dị. Cậu bắt đầu hiểu được các thuật ngữ chuyên ngành và cũng trở nên thân thiết với đám sinh viên.\n\nThế nhưng khi có thêm những người bạn mới, cậu lại càng nhớ tới Shuuichi. Có kết thêm bao nhiêu người bạn đi nữa, cậu vẫn nhận ra người hợp tính với mình nhất suy cho cùng vẫn là Shuuichi.\n\nNếu quay về quận Kita rồi cúi đầu van nài, chắc Shuuichi dù miễn cưỡng nhưng vẫn sẽ nhận cậu làm đồng đội trở lại.\n\nNhưng có chết cậu cũng xin kiếu cái trò thảm hại để được bố thí lòng thương hại như thế.\n\nChính vì là bạn thân nhất nên cậu muốn đứng ở vị trí ngang hàng. Từ xưa đến nay vẫn luôn như vậy. Bây giờ tuy không còn đứng ngang hàng được nữa, nhưng cậu nhất định sẽ đạt được sức mạnh và ngẩng cao đầu quay trở lại đội cảnh vệ."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "jp_text": "なんならお願いだから戻ってきてくれと懇願されるぐらいで丁度いい。\n\n翔は大学で研究に協力し、知識を蓄え、そして、それは花開いた。\n\n五月に起きた荒瀧組襲撃事件は東京に大きな爪痕を残した。\n\nしかしおかげで変異学科は飛躍的に研究を進め、一つの集大成を見せた。\n\n魔力鍛錬法の発明である。",
+      "vi_text": "Thậm chí phải để bên kia cầu xin làm ơn hãy quay lại thì mới vừa tầm.\n\nShou hợp tác nghiên cứu ở trường đại học, tích lũy kiến thức, và rồi nỗ lực đó đã đơm hoa kết trái.\n\nVụ tập kích của Băng Arataki xảy ra vào tháng Năm đã để lại vết sẹo lớn cho Tokyo.\n\nThế nhưng nhờ đó mà Khoa Biến dị đã thúc đẩy nghiên cứu tiến triển vượt bậc và cho ra đời một thành tựu lớn.\n\nĐó là việc phát minh ra phương pháp rèn luyện ma lực."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "jp_text": "元々変異学科の協力者だった翔は、鍛錬法が公的に発表される前からその恩恵に与った。\n\n人類最低の0.2Kだった翔の魔力保有量は日毎に増大。\n\n他の被験者が1~2K伸ばした程度で魔法疾患を発症し鍛錬続行不能になっていく中で、翔は何のデメリットも発症せず快調に魔力を伸ばし続けた。\n\n0.2Kだった貧弱魔力は、人類の標準値である1.0Kになった。\n\n一カ月経つと、魔法大学入学足切り水準である5.0Kを超えた。",
+      "vi_text": "Vốn là cộng tác viên của Khoa Biến dị từ trước, Shou đã được hưởng lợi ích từ phương pháp rèn luyện này ngay trước khi nó được công bố chính thức.\n\nLượng ma lực sở hữu của Shou vốn ở mức 0.2K thấp nhất nhân loại đã tăng lên từng ngày.\n\nTrong khi những người thử nghiệm khác chỉ mới tăng được khoảng 1~2K đã phát chứng bệnh ma pháp và không thể tiếp tục rèn luyện, thì Shou vẫn tiếp tục tăng ma lực một cách thuận lợi mà không gặp bất kỳ tác dụng phụ nào.\n\nLượng ma lực ít ỏi 0.2K ban đầu đã chạm mức tiêu chuẩn của nhân loại là 1.0K.\n\nSau một tháng, con số đó vượt qua mốc 5.0K, mức điểm sàn đầu vào của Đại Học Ma Pháp."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "jp_text": "三カ月経つと18Kに達し、一流魔術師の代名詞である氷槍魔法を余裕をもって使えるようになった。\n\nそれでもまだ翔の成長は止まらない。成長限界を迎える気配は全く無い。\n\n変異学科の教授陣も驚きをもって翔の驚異的成長記録をつけた。\n\n人類最高の魔力の持ち主、継火の魔女の実妹である火継の魔女でさえ20K伸ばした時点で成長限界を迎えたというのに、翔は25Kもの魔力成長を見せてもなお伸び続ける。\n\nこれほどまでに安定して魔力を成長させているのは、東京広しと言えど山上翔をおいて他にいない（魔女や魔法使いは例外）。",
+      "vi_text": "Sau ba tháng, cậu đạt tới 18K và có thể dư sức sử dụng ma pháp thương băng, thước đo đại diện cho một ma thuật sư hạng nhất.\n\nVậy mà sự tăng trưởng của Shou vẫn chưa dừng lại. Hoàn toàn không có dấu hiệu nào cho thấy cậu chạm tới giới hạn tăng trưởng.\n\nĐội ngũ giáo sư Khoa Biến dị cũng đầy bất ngờ khi ghi chép lại kỷ lục tăng trưởng đáng kinh ngạc của Shou.\n\nNgay cả Truyền Hỏa Phù Thủy, em gái ruột của Kế Hỏa Phù Thủy và là người sở hữu lượng ma lực cao nhất nhân loại, cũng đã chạm giới hạn tăng trưởng ở thời điểm tăng thêm 20K, vậy mà Shou sau khi tăng tới 25K ma lực vẫn còn tiếp tục tăng thêm.\n\nNgười có thể phát triển ma lực ổn định đến mức này, khắp Tokyo rộng lớn ngoài Yamagami Shou ra không còn ai khác (ngoại trừ các phù thủy và pháp sư)."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "jp_text": "一体どこまで成長するのか？　それは翔本人にも分からない。\n\n変異学科の教授陣は、特異点的な魔力成長単独行を征く翔に興味津々だった。ある程度変異学に造詣がある事もあり、変異学科に入らないか、との誘いを受けたが、翔は悩んだ末、断った。\n\n変異学科の研究者になれば、今以上に強くなれるかもしれない。だが、研究者としての責任が生じる。簡単に抜けて警備隊に行くわけにはいかない。それに正直、変人奇人が多く、倫理観がちょっと変な変異学科に入るのは尻込みしてしまう面もあった。\n\n変異学科の誘いは、逆に翔に帰郷の決意を固めさせた。\n\n変異学科の教授陣が欲しがるぐらいの、一廉の人物になれたのだ。",
+      "vi_text": "Rốt cuộc cậu sẽ còn tăng trưởng đến mức nào? Điều đó ngay cả bản thân Shou cũng không biết.\n\nĐội ngũ giáo sư Khoa Biến dị vô cùng hứng thú với Shou, người đang một mình tiến bước trên con đường tăng trưởng ma lực mang tính điểm dị biệt. Cộng thêm việc cậu cũng có hiểu biết nhất định về biến dị học, họ đã ngỏ lời mời cậu gia nhập Khoa Biến dị, nhưng sau một hồi đắn đo, Shou đã từ chối.\n\nNếu trở thành nhà nghiên cứu của Khoa Biến dị, có lẽ cậu sẽ còn mạnh hơn cả bây giờ. Nhưng khi đó sẽ phát sinh trách nhiệm của một nhà nghiên cứu. Cậu sẽ không thể dễ dàng rút lui để quay về đội cảnh vệ. Hơn nữa nói thật lòng, việc gia nhập Khoa Biến dị vốn có nhiều kẻ lập dị và quan niệm đạo đức hơi kỳ quặc cũng khiến cậu có phần chùn bước.\n\nLời mời của Khoa Biến dị ngược lại càng giúp Shou củng cố quyết tâm trở về quê nhà.\n\nCậu đã trở thành một nhân vật có thực lực đến mức đội ngũ giáo sư Khoa Biến dị cũng muốn chiêu mộ."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "jp_text": "ようやく精鋭北区警備隊に相応しい力が手に入った。このままぬくぬく研究室で温室栽培されるのは性に合わない。\n\n翔が変異学科に警備隊に戻る旨を告げると、助教授以下は引き留めてきた。言葉をオブラートに包んでいたが、貴重な研究サンプルが戦闘で死んでしまったら困る、という意図が見え隠れしていて、翔は苦笑した。\n\n意外だったのは、教授が翔の旅立ちに賛成した事だ。\n\n車椅子の変異学科教授は、翔のこれまでの研究への多大な貢献に厚く謝辞を述べ、助教授以下の文句を封殺し、二つのプレゼントを贈ってくれた。\n\n一つは「賢者の杖」。",
+      "vi_text": "Cuối cùng cậu cũng có được sức mạnh xứng đáng với Đội cảnh vệ quận Kita tinh nhuệ. Cứ tiếp tục được bao bọc êm ấm như cây trồng trong nhà kính ở phòng thí nghiệm thế này không hợp với tính cách của cậu.\n\nKhi Shou báo với Khoa Biến dị về ý định quay lại đội cảnh vệ, từ phó giáo sư trở xuống đều tìm cách giữ cậu lại. Dù họ đã dùng lời lẽ khéo léo, nhưng ý đồ sợ mẫu nghiên cứu quý giá bỏ mạng trong chiến đấu vẫn lộ rõ ra ngoài khiến Shou chỉ biết cười khổ.\n\nĐiều bất ngờ là vị giáo sư lại tán thành việc Shou lên đường.\n\nVị Giáo sư Khoa Biến dị ngồi xe lăn đã gửi lời cảm ơn sâu sắc trước những đóng góp to lớn của Shou cho công trình nghiên cứu từ trước đến nay, gạt phăng mọi lời phàn nàn của cấp dưới từ phó giáo sư trở xuống, rồi tặng cho cậu hai món quà.\n\nMột món là \"Trượng Hiền Giả\"."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "jp_text": "現在世界に二本しかない、貴重な品だ。棺型の魔力鍛錬装置を小型化した物であり、賢者の杖さえあればいつでもどこでも魔力鍛錬ができる。\n\n教授は仕事に余裕があれば鍛錬を続け、年に一度でもいいから結果を報告して欲しいと頼んできた。翔は快諾した。翔としても魔力をもっと増やせるなら有り難い。\n\nもう一つは0933謹製の最新型魔法杖だ。\n\n新機構であるクヴァント式魔法圧縮円環を備えた新型杖は、西暦2030年の元旦に発表され、数本が各地の有名魔術師に販売された。\n\n変異学科教授は一本で家が建つと言われる0933の杖を手に入れるチャンスに恵まれた幸運な者の一人だった。",
+      "vi_text": "Đây là vật phẩm quý giá hiện chỉ có hai cây trên thế giới. Nó là phiên bản thu nhỏ của thiết bị rèn luyện ma lực hình quan tài, chỉ cần có Trượng Hiền Giả là có thể rèn luyện ma lực mọi lúc mọi nơi.\n\nVị giáo sư nhờ cậu nếu công việc có thời gian dư dả thì hãy tiếp tục rèn luyện, mỗi năm một lần thôi cũng được, hãy báo cáo kết quả cho ông. Shou vui vẻ nhận lời. Về phía Shou, nếu có thể tăng thêm ma lực thì cậu cũng rất lấy làm biết ơn.\n\nMón còn lại là cây trượng phép mẫu mới nhất do chính tay 0933 chế tác.\n\nMẫu trượng mới được trang bị cơ cấu mới là Vòng nén ma pháp kiểu Quant này vừa được công bố vào ngày đầu năm mới dương lịch 2030, và vài cây đã được bán cho các ma thuật sư nổi tiếng ở khắp nơi.\n\nGiáo sư Khoa Biến dị là một trong những người may mắn có cơ hội sở hữu cây trượng của 0933, thứ vốn được đồn là mỗi cây có giá trị ngang với việc xây cả một căn nhà."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "jp_text": "しかし、せっかく手に入れた杖を翔に譲ってくれるという。\n\n流石に恐縮する翔に、車椅子の教授はニヤニヤ笑って言った。\n\n「なあに、実験だよ、実験。私はこう、、だからね、なかなか杖を使って暴れるわけにもいかない。是非君が使って、実戦データを送ってくれたまえ」\n\n「……そういう話なら、受け取らせて貰います」\n\n翔は言葉の裏に隠された心遣いを感じ、深々と頭を下げ、二本の杖を受け取った。",
+      "vi_text": "Thế nhưng, ông lại nói sẽ nhượng lại cây trượng khó khăn lắm mới có được ấy cho Shou.\n\nTrước một Shou đang hết sức ngại ngùng, vị giáo sư ngồi xe lăn tủm tỉm cười nói.\n\n\"Có gì đâu, là thí nghiệm thôi, thí nghiệm ấy mà. Tôi lại như thế này... nên đâu thể cầm trượng đi tung hoành được. Cậu nhất định hãy dùng nó rồi gửi dữ liệu thực chiến về cho tôi nhé.\"\n\n\"...Nếu Giáo sư đã nói vậy thì tôi xin phép nhận lấy ạ.\"\n\nShou cảm nhận được sự quan tâm ẩn sau lời nói ấy, liền cúi đầu thật sâu rồi nhận lấy hai cây trượng."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "jp_text": "戦闘学科ならいざ知らず、変異学科にとって杖を使った戦闘データなんて何の役にも立たないはずだ。\n\n教授は翔が遠慮せず杖を受け取れるよう気を遣ってくれたのだ。\n\n警備隊に戻っても研究室と縁が切れるわけではない。それでも、いくらか疎遠にはなるだろう。翔は名残惜しそうな変異学科研究室の面々に手を振り、一時の別れを惜しんだ。\n\n港区造船所の上司に事情を説明し、社員寮を引き払った翔は、少ない荷物を背負って北区へ戻った。\n\n久しぶりの北区は、必ず戻ってくると誓ったあの日と変わっていなかった。沈みかけた夕日まであの日と同じだ。",
+      "vi_text": "Khoa Chiến đấu thì chưa nói, chứ đối với Khoa Biến dị thì dữ liệu chiến đấu khi sử dụng trượng vốn không có chút tác dụng nào.\n\nVị giáo sư đã khéo léo tìm cớ để Shou có thể nhận lấy cây trượng mà không phải khách sáo.\n\nDù có quay về đội cảnh vệ thì cũng không phải là cắt đứt hẳn mối liên hệ với phòng thí nghiệm. Dù vậy, ít nhiều chắc cũng sẽ ít qua lại hơn. Shou vẫy tay chào các thành viên đang tỏ vẻ lưu luyến của phòng thí nghiệm Khoa Biến dị, nói lời chia tay tạm thời.\n\nSau khi giải thích sự tình với cấp trên ở xưởng đóng tàu quận Minato và trả phòng ký túc xá nhân viên, Shou đeo số hành lý ít ỏi lên lưng rồi trở về quận Kita.\n\nQuận Kita sau bao ngày xa cách vẫn không hề thay đổi so với cái ngày cậu thề nhất định sẽ quay về. Đến cả ánh mặt trời chiều đang dần buông xuống cũng giống hệt như ngày hôm đó."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "jp_text": "通い慣れた道を歩き、警備隊の詰め所に到着する。詰所には誰もいなかったが、裏手から絶叫するビーバーのような叫び声が聞こえる。\n\n翔が裏手の射撃訓練場に入ると、そこでは修一が一人で杖を持って走り回りながら「撃てア゛ー」の射撃訓練に汗を流していた。\n\n悪戯心が湧いた翔は、小声で豊穣魔法を唱え、杖の魔力圧縮を起動。\n\n修一が撃ち抜こうとしていた的に杖先を向け、北の魔女お得意の魔法を唱えた。\n\n「撃ち砕けダゥア゛ー！」",
+      "vi_text": "Bước trên con đường quen thuộc, cậu đặt chân tới trạm trực của đội cảnh vệ. Trong trạm trực không có ai, nhưng từ phía sau vọng lại tiếng la hét giống như hải ly đang gào thét.\n\nKhi Shou bước vào bãi tập bắn ở phía sau, tại đó Shuuichi đang một mình cầm trượng vừa chạy quanh vừa đổ mồ hôi tập bắn phép \"Bắn đi (A-a-a)\".\n\nNổi hứng trêu chọc, Shou nhỏ giọng niệm ma pháp phì nhiêu để kích hoạt cơ chế nén ma pháp của cây trượng.\n\nChĩa đầu trượng về phía tấm bia mà Shuuichi đang định bắn xuyên qua, cậu niệm ma pháp sở trường của Phù Thủy Phương Bắc.\n\n\"Bắn nát đi (Dau-a-a)!\""
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 321,
+      "vi_end_line": 329,
+      "jp_text": "本来白い光弾が発射されるはずの魔法は、圧縮され白い弾丸になった。\n\n鋭く発射された魔法の弾丸が、的のど真ん中を撃ち抜き小気味よい音を立てる。\n\nこの魔法は氷槍魔法ドゥ・ヴァアラーより威力が低く、弾速が遅く、消費魔力が大きい。\n\n下位互換の魔法と言っていいシロモノだが、一つだけ利点があった。\n\n氷槍魔法より詠唱が短いのだ。",
+      "vi_text": "Ma pháp vốn dĩ sẽ phóng ra một quả cầu sáng màu trắng đã bị nén lại thành một viên đạn màu trắng.\n\nViên đạn ma pháp phóng đi sắc bén, bắn xuyên chính giữa tấm bia và phát ra tiếng động nghe rất đã tai.\n\nMa pháp này có uy lực thấp hơn, tốc độ đạn chậm hơn và tiêu hao nhiều ma lực hơn so với ma pháp thương băng (Du Vaara).\n\nNó là thứ có thể gọi là phiên bản cấp thấp hơn, nhưng lại có duy nhất một ưu điểm.\n\nCâu niệm chú của nó ngắn hơn ma pháp thương băng."
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 331,
+      "vi_end_line": 339,
+      "jp_text": "北の魔女は魔力コントロールで白い光弾の軌道を自在に操れるが、翔にそんな芸当はできない。代わりに圧縮し速度と密度を上げられる。充分、実戦で通用するだろう。\n\n一人で射撃訓練をしていた修一は、突然の横やりに驚いて振り返った。\n\n杖を肩に担いで手を振る翔を見ると、破顔して駆け寄ってくる。が、途中でハッとして気まずそうに足を止めた。\n\n「よう、修一。戻って来たぜ、魔術師になってな」\n\n「今の魔法はお前が……？」",
+      "vi_text": "Phù Thủy Phương Bắc có thể tự do điều khiển quỹ đạo của quả cầu sáng màu trắng nhờ khả năng kiểm soát ma lực, nhưng Shou không làm được trò khéo léo đó. Bù lại, cậu có thể nén nó lại để tăng tốc độ và mật độ. Như vậy là đủ dùng trong thực chiến rồi.\n\nShuuichi đang một mình tập bắn thì giật mình trước pha chen ngang đột ngột và ngoái đầu nhìn lại.\n\nVừa nhìn thấy Shou đang vác trượng trên vai và vẫy tay, cậu ta liền tươi cười chạy lại gần. Nhưng giữa chừng, cậu ta chợt khựng lại rồi dừng bước với vẻ khó xử.\n\n\"Yo, Shuuichi. Tao về rồi đây, sau khi đã trở thành ma thuật sư.\"\n\n\"Ma pháp vừa nãy là do mày...?\""
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 341,
+      "vi_end_line": 349,
+      "jp_text": "「ああ。魔力鍛錬知ってるだろ？　アレのおかげで、俺の魔力はお前を超えたんだよ」\n\n「何？　おいおい、ホントかよ！　それなら――――」\n\n「それなら？」\n\n言い淀んだ修一に先を促すと、修一は口を何度か開け閉めしてから、突然土下座した。\n\n「頼む！　警備隊に戻ってくれ！　あんな追い出し方をしておいて言えた話じゃないが、お前に戻ってきて欲しい。もう一度、警備隊に入ってくれないか。翔がいない警備隊は……つまんねぇんだよ。お前がいなきゃダメなんだ」",
+      "vi_text": "\"Ờ. Mày biết việc rèn luyện ma lực chứ? Nhờ cái đó mà ma lực của tao đã vượt qua mày rồi đấy.\"\n\n\"Cái gì? Này này, thật đấy à! Thế thì...\"\n\n\"Thế thì sao?\"\n\nKhi cậu thúc giục Shuuichi đang ấp úng nói tiếp, Shuuichi mở miệng rồi lại ngậm vào mấy lần, sau đó đột nhiên quỳ sụp xuống dập đầu sát đất.\n\n\"Xin mày đấy! Hãy quay lại đội cảnh vệ đi! Đuổi mày đi theo cái kiểu như thế xong thì tao không còn tư cách gì để mở miệng, nhưng tao muốn mày quay về. Mày có thể gia nhập đội cảnh vệ một lần nữa được không? Đội cảnh vệ không có Shou... chán lắm. Không có mày là không được đâu.\""
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 351,
+      "vi_end_line": 359,
+      "jp_text": "「立てよ修一。分かってる。実はな？　あの日俺を追い出した後、お前と隊長が話してるのを聞いたんだ」\n\n翔は修一の手を強く握り、引っ張って立たせた。\n\n固いマメだらけの手を握り、分かった。\n\n修一もまた、弛まぬ鍛錬を重ねてきたのだと。\n\n修一の顔を見て、自分の鍛錬の日々が伝わったのも分かった。",
+      "vi_text": "\"Đứng lên đi Shuuichi. Tao biết mà. Thật ra thì hôm đó sau khi bị đuổi đi, tao đã nghe thấy cuộc nói chuyện giữa mày và Đội trưởng rồi.\"\n\nShou nắm chặt lấy tay Shuuichi rồi kéo bạn đứng dậy.\n\nNắm lấy bàn tay đầy những vết chai cứng, cậu hiểu ra ngay.\n\nRằng Shuuichi cũng đã không ngừng rèn luyện suốt thời gian qua.\n\nNhìn gương mặt của Shuuichi, cậu cũng biết những tháng ngày khổ luyện của bản thân đã được truyền tải tới bạn mình."
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 361,
+      "vi_end_line": 369,
+      "jp_text": "心通わせ、二人は笑って拳をぶつけ合った。\n\n生まれた時からの大親友だ。言葉は要らなかった。\n\n修一は射撃訓練を切り上げ、私服に着替えた。勤務は終わりだ。\n\n翔は詰所の出勤ボードにまだ自分の木札があるのを見つけて感情がこみ上げたが、涙は流さなかった。\n\n「休暇中」にかかっていた自分の札を「退勤」にかけなおし、暗くなった夜道を二人で歩き出す。",
+      "vi_text": "Hiểu lòng nhau, cả hai bật cười rồi cụng nắm đấm vào nhau.\n\nHọ là đôi bạn thân chí cốt từ lúc mới chào đời. Không cần đến lời nói nữa.\n\nShuuichi kết thúc buổi tập bắn và thay sang thường phục. Ca trực đã hết.\n\nShou nhìn thấy trên bảng chấm công của trạm trực vẫn còn tấm thẻ gỗ mang tên mình thì cảm xúc lại trào lên, nhưng cậu đã không rơi nước mắt.\n\nCậu chuyển tấm thẻ của mình đang treo ở mục \"Đang nghỉ phép\" sang mục \"Đã tan ca\", rồi cả hai cùng bước đi trên con đường đêm đã tối hẳn."
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 371,
+      "vi_end_line": 379,
+      "jp_text": "二人並んで、肩で風を切って、堂々と。\n\n「なあ覚えてるか？　中坊の時、屋上で一緒にこっそり酒飲んだよな」\n\n「忘れるわけないだろ？　ハッ、今度はちゃんと成人してる。そんで、失恋の苦い酒じゃない。祝い酒だ」\n\n「おうよ。よく戻ってきてくれた！　朝まで飲み明かすぞ、親友！」\n\nそして翔と修一は仲良く肩を組み、笑い合いながら夜の街へ繰り出した。",
+      "vi_text": "Hai người sánh bước bên nhau, dáng đi đầy khí thế và đường hoàng.\n\n\"Này, mày còn nhớ không? Hồi cấp hai, tụi mình từng lén uống rượu cùng nhau trên sân thượng đấy nhỉ.\"\n\n\"Làm sao mà quên được chứ? Ha, lần này tụi mình đã thành niên đàng hoàng rồi. Với lại, đây không phải rượu đắng vì thất tình đâu. Mà là rượu mừng đấy.\"\n\n\"Ờ đúng rồi. Mừng mày đã quay trở về! Tụi mình uống tới sáng luôn đi, bạn thân!\"\n\nVà rồi Shou cùng Shuuichi thân thiết khoác vai nhau, vừa cười nói vừa tiến vào phố đêm."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "chapter": "62",
+  "total_proposals": 15,
+  "summary": "Bản dịch Chương 62 bám sát nguyên tác, truyền tải tốt mạch cảm xúc của tình bạn giữa Shou và Shuuichi cũng như quá trình nỗ lực rèn luyện ma lực của nhân vật chính. Các đề xuất chỉnh sửa tập trung vào việc cắt bỏ các cụm giải nghĩa ngầm, từ đệm cảm xúc tự bồi và hạ cấp một số từ Hán-Việt hoặc thành ngữ bóng bẩy (như 'thi triển', 'tung hoành', 'khổ luyện', 'hậu hĩnh', 'đơm hoa kết trái') về đúng cấp độ từ vựng đời thường của tác giả.",
+  "proposals": [
+    {
+      "id": 1,
+      "block_id": 2,
+      "line": 19,
+      "jp_text": "鶴弥つるや修一しゅういちと山上やまがみ翔しょうは自他共に認める大親友だ。",
+      "original_text": "Tsuruya Shuuichi và Yamagami Shou là đôi bạn thân chí cốt mà cả hai lẫn mọi người xung quanh đều công nhận.",
+      "proposed_text": "Tsuruya Shuuichi và Yamagami Shou là đôi bạn thân nhất mà cả hai lẫn mọi người đều công nhận.",
+      "reason": "Hạ cấp cụm từ ghép hoa mỹ 'bạn thân chí cốt' về từ đời thường 'bạn thân nhất' sát với '大親友', đồng thời cắt từ bồi 'xung quanh' không có trong '自他'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê; Trụ cột 4: Điều tiết thành ngữ"
+    },
+    {
+      "id": 2,
+      "block_id": 7,
+      "line": 61,
+      "jp_text": "修一は「撃てア゛ー」を24連射できるほど魔力量に恵まれていた。",
+      "original_text": "Shuuichi được trời phú cho lượng ma lực dồi dào đến mức có thể bắn liên tiếp 24 phát \"Bắn đi (A-a-a)\".",
+      "proposed_text": "Shuuichi có lượng ma lực dồi dào đến mức có thể bắn liên tiếp 24 phát \"Bắn đi (A-a-a)\".",
+      "reason": "Cắt bỏ cụm từ tô vẽ 'được trời phú cho' khi '魔力量に恵まれていた' đã được dịch đủ nghĩa bằng cụm 'có lượng ma lực dồi dào'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 3,
+      "block_id": 9,
+      "line": 81,
+      "jp_text": "戦えない自分を誰よりも歯がゆく思ったのは翔だ。魔法が無理ならと筋トレを続け、クロスボウの射撃に更に磨きをかけた。区内の魔物出没連絡網をより洗練させる提案をしたり、迷子の子供を案内したり、夜勤を積極的に勤め、乙類魔物の出現に誰より早く駆けつけ、本隊到着まで区民を守ったりもした。",
+      "original_text": "Người thấy bức bối vì bản thân không thể chiến đấu hơn ai hết chính là Shou. Nghĩ không dùng được ma pháp thì bù bằng cách khác, cậu tiếp tục tập thể hình và trau dồi thêm kỹ năng bắn nỏ. Cậu còn đề xuất cải thiện mạng lưới liên lạc báo cáo ma vật xuất hiện trong quận, chỉ đường cho trẻ đi lạc, tích cực nhận ca đêm, và khi có ma vật Hạng Ất xuất hiện thì chạy tới hiện trường nhanh hơn bất kỳ ai để bảo vệ người dân trong quận cho đến khi đội chủ lực tới nơi.",
+      "proposed_text": "Người thấy bức bối vì bản thân không thể chiến đấu hơn ai hết chính là Shou. Nghĩ không dùng được ma pháp, cậu tiếp tục tập thể hình và trau dồi thêm kỹ năng bắn nỏ. Cậu còn đề xuất cải thiện mạng lưới liên lạc báo cáo ma vật xuất hiện trong quận, chỉ đường cho trẻ đi lạc, tích cực nhận ca đêm, và khi có ma vật Hạng Ất xuất hiện thì chạy tới nhanh hơn bất kỳ ai để bảo vệ người dân trong quận cho đến khi đội chủ lực tới nơi.",
+      "reason": "Cắt bỏ vế giải nghĩa ngầm 'thì bù bằng cách khác' (nguyên tác chỉ tỉnh lược '魔法が無理ならと') và danh từ tự bồi 'hiện trường' sau '駆けつけ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 4,
+      "block_id": 12,
+      "line": 113,
+      "jp_text": "「翔は頑固なんで。隊長も知ってるでしょう？　アイツ、乙類に一人で突っ込んでったんですよ！　時間稼ぎをしただけって話は本当でしょうけど、そういう事する奴なんですよ。武器を握らせておいたら、走り出さずにはいられない良い奴なんです」",
+      "original_text": "\"Tại Shou cứng đầu lắm. Đội trưởng cũng biết mà? Thằng đó đã một mình lao vào con Hạng Ất đấy! Chuyện chỉ câu giờ chắc là thật, nhưng nó là cái đứa dám làm chuyện như thế đấy. Là một đứa tốt bụng mà cứ để cho cầm vũ khí thì không thể ngồi yên không lao ra được.\"",
+      "proposed_text": "\"Tại Shou cứng đầu lắm. Đội trưởng cũng biết mà? Thằng đó đã một mình lao vào con Hạng Ất đấy! Chuyện chỉ câu giờ chắc là thật, nhưng nó là cái đứa dám làm chuyện như thế đấy. Là một đứa tốt bụng mà cứ để cho cầm vũ khí thì không thể không lao ra được.\"",
+      "reason": "Cắt bỏ từ bồi 'ngồi yên' không có mặt chữ trong cấu trúc '走り出さずにはいられない' (không thể không lao ra).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 5,
+      "block_id": 15,
+      "line": 141,
+      "jp_text": "翔はガッカリした。一応、翔ほどの低魔力者でも十三人集めて祭具を使えば「撃てア゛ー」ぐらい使えるだろう、という話は聞けたが、慰めにもならない。",
+      "original_text": "Shou rất thất vọng. Dù cũng nghe nói rằng ngay cả người có ma lực thấp cỡ Shou thì chỉ cần gom đủ mười ba người rồi dùng tế cụ là có thể thi triển được cỡ phép \"Bắn đi (A-a-a)\", nhưng chuyện đó cũng không an ủi được gì.",
+      "proposed_text": "Shou thất vọng. Dù cũng nghe nói rằng ngay cả người có ma lực thấp cỡ Shou thì chỉ cần gom đủ mười ba người rồi dùng tế cụ là có thể dùng được cỡ phép \"Bắn đi (A-a-a)\", nhưng chuyện đó cũng không an ủi được gì.",
+      "reason": "Cắt phó từ mức độ tự bồi 'rất' trước 'ガッカリした' và hạ cấp động từ Hán-Việt 'thi triển' về từ đời thường 'dùng' tương ứng 1:1 với '使えるだろう'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê; Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 6,
+      "block_id": 18,
+      "line": 179,
+      "jp_text": "筋が良く素質抜群の若者を、留学中の面倒を見てくれた免許センターの教官は熱心に仙台に留め置こうと誘ってくれた。しかし翔はいずれ北区の警備隊に戻るつもりである。有り難い誘いだったが固辞し、惜しまれながら東京へ戻った。",
+      "original_text": "Thấy cậu thanh niên có năng khiếu và tố chất xuất sắc, người huấn luyện viên ở trung tâm cấp phép từng tận tình chỉ dạy trong suốt thời gian du học đã nhiệt tình mời cậu ở lại Sendai. Tuy nhiên, Shou vốn định sớm muộn gì cũng quay về Đội cảnh vệ quận Kita. Dù rất cảm kích trước lời mời nhưng cậu vẫn kiên quyết từ chối, rồi trở về Tokyo trong sự tiếc nuối của mọi người.",
+      "proposed_text": "Thấy cậu thanh niên có năng khiếu và tố chất xuất sắc, người huấn luyện viên ở trung tâm cấp phép đã giúp đỡ cậu trong thời gian du học nhiệt tình mời cậu ở lại Sendai. Tuy nhiên, Shou vốn định sớm muộn gì cũng quay về Đội cảnh vệ quận Kita. Dù rất cảm kích trước lời mời nhưng cậu vẫn kiên quyết từ chối, rồi trở về Tokyo trong sự tiếc nuối của mọi người.",
+      "reason": "Cắt bỏ các trạng từ bồi 'tận tình', 'suốt' không có trong cụm '留学中の面倒を見てくれた' (đã giúp đỡ cậu trong thời gian du học), tránh lặp ý với '熱心に' (nhiệt tình) ngay sau đó.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 7,
+      "block_id": 22,
+      "line": 215,
+      "jp_text": "翔は週に一度、東京魔法大学の変異学科研究室を訪ね、研究に協力するようになった。けっこうな協力費を貰い、同意書と遺書を書いた上で怪しげな磁力照射実験を受けた事もあった。",
+      "original_text": "Mỗi tuần một lần, Shou tìm đến phòng thí nghiệm Khoa Biến dị của Đại Học Ma Pháp Tokyo để hợp tác nghiên cứu. Cậu nhận được một khoản thù lao hợp tác khá hậu hĩnh, và từng có lần phải viết cả giấy cam kết lẫn di chúc trước khi tham gia thí nghiệm chiếu từ lực đáng ngờ.",
+      "proposed_text": "Mỗi tuần một lần, Shou tìm đến phòng thí nghiệm Khoa Biến dị của Đại Học Ma Pháp Tokyo để hợp tác nghiên cứu. Cậu nhận được một khoản tiền hợp tác kha khá, và từng có lần phải viết cả giấy cam kết lẫn di chúc trước khi tham gia thí nghiệm chiếu từ lực đáng ngờ.",
+      "reason": "Hạ cấp cụm từ Hán-Việt bóng bẩy 'thù lao hợp tác khá hậu hĩnh' về từ đời thường 'tiền hợp tác kha khá' đúng với cấp độ từ vựng của 'けっこうな協力費'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ (Plain Verb & Adjective Principle)"
+    },
+    {
+      "id": 8,
+      "block_id": 24,
+      "line": 233,
+      "jp_text": "翔は大学で研究に協力し、知識を蓄え、そして、それは花開いた。",
+      "original_text": "Shou hợp tác nghiên cứu ở trường đại học, tích lũy kiến thức, và rồi nỗ lực đó đã đơm hoa kết trái.",
+      "proposed_text": "Shou hợp tác nghiên cứu ở trường đại học, tích lũy kiến thức, và rồi điều đó đã nở hoa.",
+      "reason": "Trả đại từ 'それ' về 'điều đó' (thay vì tự giải nghĩa thành 'nỗ lực đó') và hạ cấp thành ngữ 4 chữ 'đơm hoa kết trái' về đúng động từ gốc '花開いた' (nở hoa).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê; Trụ cột 4: Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 9,
+      "block_id": 28,
+      "line": 271,
+      "jp_text": "ようやく精鋭北区警備隊に相応しい力が手に入った。このままぬくぬく研究室で温室栽培されるのは性に合わない。",
+      "original_text": "Cuối cùng cậu cũng có được sức mạnh xứng đáng với Đội cảnh vệ quận Kita tinh nhuệ. Cứ tiếp tục được bao bọc êm ấm như cây trồng trong nhà kính ở phòng thí nghiệm thế này không hợp với tính cách của cậu.",
+      "proposed_text": "Cuối cùng cậu cũng có được sức mạnh xứng đáng với Đội cảnh vệ quận Kita tinh nhuệ. Cứ tiếp tục được nuôi trồng êm ấm trong nhà kính ở phòng thí nghiệm thế này không hợp với tính cách của cậu.",
+      "reason": "Cắt bỏ phần tự giải nghĩa ẩn dụ 'bao bọc ... như cây', giữ đúng hình ảnh trực tiếp của nguyên tác 'ぬくぬく研究室で温室栽培される'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 10,
+      "block_id": 28,
+      "line": 277,
+      "jp_text": "車椅子の変異学科教授は、翔のこれまでの研究への多大な貢献に厚く謝辞を述べ、助教授以下の文句を封殺し、二つのプレゼントを贈ってくれた。",
+      "original_text": "Vị Giáo sư Khoa Biến dị ngồi xe lăn đã gửi lời cảm ơn sâu sắc trước những đóng góp to lớn của Shou cho công trình nghiên cứu từ trước đến nay, gạt phăng mọi lời phàn nàn của cấp dưới từ phó giáo sư trở xuống, rồi tặng cho cậu hai món quà.",
+      "proposed_text": "Vị Giáo sư Khoa Biến dị ngồi xe lăn đã gửi lời cảm ơn sâu sắc trước những đóng góp to lớn của Shou cho việc nghiên cứu từ trước đến nay, gạt phăng mọi lời phàn nàn từ phó giáo sư trở xuống, rồi tặng cho cậu hai món quà.",
+      "reason": "Cắt bỏ danh từ bồi 'công trình' trước '研究' và cụm giải nghĩa 'của cấp dưới' không có mặt chữ trong '助教授以下の文句'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 11,
+      "block_id": 29,
+      "line": 283,
+      "jp_text": "教授は仕事に余裕があれば鍛錬を続け、年に一度でもいいから結果を報告して欲しいと頼んできた。翔は快諾した。翔としても魔力をもっと増やせるなら有り難い。",
+      "original_text": "Vị giáo sư nhờ cậu nếu công việc có thời gian dư dả thì hãy tiếp tục rèn luyện, mỗi năm một lần thôi cũng được, hãy báo cáo kết quả cho ông. Shou vui vẻ nhận lời. Về phía Shou, nếu có thể tăng thêm ma lực thì cậu cũng rất lấy làm biết ơn.",
+      "proposed_text": "Vị giáo sư nhờ cậu nếu công việc có thời gian dư dả thì hãy tiếp tục rèn luyện, mỗi năm một lần thôi cũng được, hãy báo cáo kết quả cho ông. Shou vui vẻ nhận lời. Về phía Shou, nếu có thể tăng thêm ma lực thì cậu cũng biết ơn.",
+      "reason": "Cắt bỏ cụm phó từ/từ đệm khách sáo tự bồi 'rất lấy làm' trước '有り難い' (biết ơn).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 12,
+      "block_id": 30,
+      "line": 295,
+      "jp_text": "「なあに、実験だよ、実験。私はこう、、だからね、なかなか杖を使って暴れるわけにもいかない。是非君が使って、実戦データを送ってくれたまえ」",
+      "original_text": "\"Có gì đâu, là thí nghiệm thôi, thí nghiệm ấy mà. Tôi lại như thế này... nên đâu thể cầm trượng đi tung hoành được. Cậu nhất định hãy dùng nó rồi gửi dữ liệu thực chiến về cho tôi nhé.\"",
+      "proposed_text": "\"Có gì đâu, là thí nghiệm thôi, thí nghiệm ấy mà. Tôi lại như thế này... nên đâu thể cầm trượng đi quậy phá được. Cậu nhất định hãy dùng nó rồi gửi dữ liệu thực chiến về cho tôi nhé.\"",
+      "reason": "Hạ cấp từ Hán-Việt mang âm hưởng kiếm hiệp 'tung hoành' về từ đời thường 'quậy phá' đúng với nghĩa gốc của động từ '暴れる'.",
+      "reference": "Trụ cột 3: Bài trừ Kiếm hiệp/Cổ trang; Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 13,
+      "block_id": 35,
+      "line": 347,
+      "jp_text": "言い淀んだ修一に先を促すと、修一は口を何度か開け閉めしてから、突然土下座した。",
+      "original_text": "Khi cậu thúc giục Shuuichi đang ấp úng nói tiếp, Shuuichi mở miệng rồi lại ngậm vào mấy lần, sau đó đột nhiên quỳ sụp xuống dập đầu sát đất.",
+      "proposed_text": "Khi cậu thúc giục Shuuichi đang ấp úng nói tiếp, Shuuichi mở miệng rồi lại ngậm vào mấy lần, sau đó đột nhiên quỳ xuống dập đầu.",
+      "reason": "Cắt bỏ các từ miêu tả bồi thêm 'sụp' và 'sát đất', giữ câu gọn gàng tương ứng với động từ đơn '土下座した'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê (No Over-Embellishment)"
+    },
+    {
+      "id": 14,
+      "block_id": 36,
+      "line": 359,
+      "jp_text": "修一の顔を見て、自分の鍛錬の日々が伝わったのも分かった。",
+      "original_text": "Nhìn gương mặt của Shuuichi, cậu cũng biết những tháng ngày khổ luyện của bản thân đã được truyền tải tới bạn mình.",
+      "proposed_text": "Nhìn gương mặt của Shuuichi, cậu cũng biết những tháng ngày rèn luyện của bản thân đã được truyền tải.",
+      "reason": "Hạ cấp từ Hán-Việt phóng đại 'khổ luyện' về từ cơ bản 'rèn luyện' đúng mặt chữ '鍛錬' và cắt bỏ cụm tự bồi 'tới bạn mình'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê; Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 15,
+      "block_id": 37,
+      "line": 363,
+      "jp_text": "生まれた時からの大親友だ。言葉は要らなかった。",
+      "original_text": "Họ là đôi bạn thân chí cốt từ lúc mới chào đời. Không cần đến lời nói nữa.",
+      "proposed_text": "Họ là đôi bạn thân nhất từ lúc mới chào đời. Không cần đến lời nói nữa.",
+      "reason": "Hạ cấp cụm từ hoa mỹ 'bạn thân chí cốt' về từ đời thường 'bạn thân nhất' sát với '大親友', đồng bộ với câu ở dòng 19.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    }
+  ]
+}

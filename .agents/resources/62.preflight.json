@@ -1,0 +1,116 @@
+{
+  "chapter": 62,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật, dã thú",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "hai người, cả hai",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "仲間",
+      "ai_risk_escalation": "đạo hữu, chưởng môn, đệ tử",
+      "mandatory_plain_vietnamese": "đồng đội, bạn đồng hành",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "幼馴染",
+      "ai_risk_escalation": "thanh mai trúc mã",
+      "mandatory_plain_vietnamese": "bạn thuở nhỏ, bạn từ bé",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "これほど",
+      "ai_risk_escalation": "đến nhường này, khôn tả",
+      "mandatory_plain_vietnamese": "đến thế, đến mức này",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, và",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "修一が上級生に殴られれば、翔が殴り返した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép ngắn 2 mệnh đề đối xứng nhân quả trực tiếp. Bản dịch 1:1 hoàn toàn tự nhiên, cấm thêm từ nối rườm rà.",
+      "locked_vietnamese": "Shuuichi bị đàn anh đánh thì Shou đánh trả."
+    },
+    {
+      "jp_sentence": "良い事も悪い事も、全部一緒にやってきた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 vế ngắn gọn, mộc mạc. Giữ nguyên nhịp ngắt 1:1, không bồi thêm tính từ cảm xúc.",
+      "locked_vietnamese": "Chuyện tốt hay chuyện xấu, cả hai đều làm cùng nhau hết."
+    },
+    {
+      "jp_sentence": "剣やクロスボウは廃れ、魔法杖ワンドがとってかわった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 mệnh đề mô tả sự thay đổi vũ khí. Giữ nguyên 2 mệnh đề, không thêm liên từ phân tích.",
+      "locked_vietnamese": "Kiếm và nỏ trở nên lỗi thời, trượng phép thế chỗ."
+    },
+    {
+      "jp_sentence": "しかし、グレムリンを埋め込むと魔力最大値の強制減少が起きる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật giải thích cơ chế ngắn gọn. Giữ nguyên cấu trúc 1:1, không bôi chữ.",
+      "locked_vietnamese": "Thế nhưng, khi cấy Gremlin vào người thì lượng ma lực tối đa sẽ bị suy giảm cưỡng chế."
+    },
+    {
+      "jp_sentence": "魔力最大値がゼロになると、塵と化しこの世から消滅する。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hệ quả 2 vế trực diện. Giữ nguyên 1:1, cấm dùng từ sến ('cõi đời này').",
+      "locked_vietnamese": "Khi lượng ma lực tối đa về không, cơ thể sẽ hóa thành tro bụi và biến mất khỏi thế giới này."
+    },
+    {
+      "jp_sentence": "心通わせ、二人は笑って拳をぶつけ合った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động cảm xúc ngắn gọn 2 vế. Giữ nguyên nhịp câu 1:1, không tô vẽ thêm trạng từ.",
+      "locked_vietnamese": "Hiểu lòng nhau, cả hai bật cười rồi cụng nắm đấm vào nhau."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "無情に突き放された翔は愕然とした。",
+      "zero_padding_check": "Bản thô 1:1 đã rõ nghĩa, không chèn thêm thán từ, phó từ mức độ hay từ nối giải thích.",
+      "plain_verb_check": "Dùng động từ và tính từ cơ bản 'bị gạt phăng', 'sững sờ', không nâng cấp từ Hán-Việt.",
+      "length_ceiling_target": "9 từ VI / 16 ký tự JP (Ratio < 0.75, đạt chuẩn trần dung lượng)",
+      "locked_vietnamese": "Bị gạt phăng không chút tình cảm, Shou sững sờ."
+    },
+    {
+      "scene_block_id": 4,
+      "jp_sentence": "どれだけ詠唱を正確に発音できても、魔物知識を増やしても。",
+      "zero_padding_check": "Giữ nguyên cấu trúc 2 vế câu lửng của nguyên tác, không tự ý thêm từ đệm hay nối với câu sau.",
+      "plain_verb_check": "Dùng từ đời thường 'phát âm', 'câu niệm chú', 'kiến thức về ma vật', tránh dùng từ văn học cũ ('dẫu', 'biết bao').",
+      "length_ceiling_target": "20 từ VI / 28 ký tự JP (Ratio < 0.85, đạt chuẩn trần dung lượng)",
+      "locked_vietnamese": "Dù có phát âm câu niệm chú chính xác đến đâu, dù có trau dồi thêm bao nhiêu kiến thức về ma vật đi nữa."
+    },
+    {
+      "scene_block_id": 8,
+      "jp_sentence": "翔は魔力が少なすぎて、魔術師にはなれない。魔物使いにもなれない。",
+      "zero_padding_check": "Bảo toàn đúng 2 câu đơn ngắn gọn của tác giả, không thêm trạng từ nhấn mạnh.",
+      "plain_verb_check": "Dùng 'quá ít ma lực', 'không thể trở thành', tuyệt đối không dùng 'chẳng thể'.",
+      "length_ceiling_target": "20 từ VI / 31 ký tự JP (Ratio < 0.80, đạt chuẩn trần dung lượng)",
+      "locked_vietnamese": "Shou có quá ít ma lực nên không thể trở thành ma thuật sư. Cũng không thể trở thành ma thú sư."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -57,9 +57,9 @@ Khi viết câu văn đề xuất sửa đổi trong trường `proposed_text`, 
    - Nghiêm cấm thay thế một từ màu mè của Main Agent bằng một từ "khẩu ngữ/sắc sảo/từ láy" khác cũng không có trong nguyên tác.
 2. **Chốt chặn "Cấm sửa câu đã sát gốc" (No False-Positive Edits):**
    - Nếu câu `vi_text` của Main Agent đã dịch đúng nghĩa 1:1 với `jp_text`, đúng ngữ pháp tiếng Việt và không chứa từ cấm -> **TUYỆT ĐỐI GIỮ NGUYÊN (KHÔNG TẠO PROPOSAL)**, dù câu đó nghe mộc mạc hay ngắn gọn.
-3. **Tự kiểm duyệt từ cấm tuyệt đối (Zero-Tolerance for AI-isms):**
+3. **Tự kiểm duyệt từ cấm tuyệt đối (Zero-Tolerance for AI-isms) theo nguyên tắc Ghi File Trước — Kiểm Định Sau:**
    - Bản thân câu đề xuất `proposed_text` **tuyệt đối KHÔNG ĐƯỢC CHỨA BẤT KỲ TỪ CẤM NÀO trong `anti-ai-guide.md`** (Bảng 1, Bảng 2 và Bảng 3).
-   - Đề xuất đưa ra phải sạch 100% để khi chạy `linter.py --audit` đạt ngay 0 lỗi.
+   - Subagent tự rà soát trong `<thought>`, **ghi toàn bộ đề xuất ra file `.audit.json` trước**, sau đó mới chạy **1 lệnh duy nhất** `linter.py --audit .agents/resources/[số].audit.json` để kiểm tra toàn bộ đề xuất cùng lúc (tuyệt đối không gọi `linter.py -t` lẻ tẻ cho từng câu trước khi ghi file). Nếu có lỗi mới sửa trực tiếp trong `.audit.json` và chạy lại lệnh `--audit` cho đến khi đạt 0 lỗi.
 4. **Bảo tồn đúng mức độ và sắc thái nguyên tác:**
    - Không tự ý bịa thêm thành ngữ, tiếng lóng hay từ láy khi bản gốc không có từ tượng thanh tương đương.
 

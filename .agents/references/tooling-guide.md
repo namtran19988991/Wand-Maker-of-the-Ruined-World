@@ -37,13 +37,14 @@
 
 ## 2. Các Tiện Ích Cực Nhanh Cần Ghi Nhớ Khi Làm Việc
 
-### ⚡ Kiểm Tra Nhanh Một Từ Hoặc Câu Văn (Fast Negative Check)
-Khi đang dịch hoặc biên tập ở Pha 2 & Pha 3 mà phân vân một từ ngữ có bị cấm không (ví dụ: *"bất giác"*, *"sướng rơn"*, *"cho mà xem"*):
-👉 **TUYỆT ĐỐI KHÔNG dùng PowerShell `Select-String` hay mở đọc file `anti-ai-guide.md`**. Hãy chạy ngay:
+### ⚡ Quy Tắc Kiểm Tra Linter: Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once)
+Khi dịch thuật hoặc kiểm toán (Pha 1, Pha 3 và Audit), AI phải tự rà soát trong `<thought>` dựa trên bảng bẫy của `context_matcher.py` rồi **ghi hoàn chỉnh ra file đích trước** (`.preflight.json`, `[số].md`, `.audit.json`), sau đó mới chạy `linter.py` trên file đó để quét toàn bộ chỉ trong **1 lệnh duy nhất** (`[số].md`, `--preflight`, `--aligned`, `--audit`):
+👉 **TUYỆT ĐỐI KHÔNG dùng PowerShell `Select-String`, không mở đọc `anti-ai-guide.md`, và NGHIÊM CẤM gọi `linter.py -t` lặp đi lặp lại để test từng câu/đoạn nháp trước khi ghi file.**
+Chỉ dùng `-t` khi thật sự cần tra cứu đơn lẻ một từ nghi vấn cá biệt ngoài luồng kiểm định file:
 ```bash
 python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặc câu văn cần test"
 ```
-*Script sẽ nạp 209 quy tắc và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*
+*Script sẽ nạp toàn bộ quy tắc động từ `anti-ai-guide.md` và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa trong 0.1 giây.*
 💡 **Lưu ý trên Windows PowerShell:** Khi kiểm tra câu có chứa ký tự đặc biệt (`$`) hoặc dấu ngoặc kép lồng nhau, luôn bọc câu trong cặp dấu nháy đơn `'...'` hoặc nháy kép `"..."` để tránh bị hiểu nhầm thành biến shell: `python -B .../linter.py -t 'câu văn cần test'`.
 
 ### ⚡ Tra Cứu Nhanh Thực Thể Database (Fast Entity Search)

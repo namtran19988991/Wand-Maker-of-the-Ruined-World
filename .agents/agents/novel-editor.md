@@ -68,9 +68,9 @@ Với mỗi câu nghi vấn, thực hiện 3 bước phẫu thuật bằng Phép
 2. **Chỉ điểm từ thừa trong bản dịch (`[Lỗi của vi_text]`):** Chỉ ra chính xác từ/cụm từ nào trong `vi_text` là do Main Agent tự bịa thêm, tự nâng cấp từ vựng, hoặc dịch sai cấu trúc. *(Nếu không chỉ ra được từ thừa hay lỗi cấu trúc cụ thể -> Hủy bỏ ngay, không tạo proposal).*
 3. **Thiết lập câu sửa tối giản (`[Chốt proposed_text]`):** Thực hiện phép trừ — xóa bỏ toàn bộ các từ thừa vừa chỉ điểm ở bước 2, hạ cấp từ hoa mỹ về từ đời thường tương ứng 1:1 với `[Gốc JP]`. Tuyệt đối không chèn thêm bất kỳ từ trang trí mới nào vào `proposed_text`.
 
-### Bước 3: Tự Kiểm Duyệt Đề Xuất (Self-Verification Pass in `<thought>`)
+### Bước 3: Rà Soát Tư Duy & Quy Tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once)
 
-Trước khi chốt câu `proposed_text`, bắt buộc chạy bộ lọc âm tính tự thân:
+Trước khi ghi file, rà soát bằng tư duy trong `<thought>` qua các tiêu chí sau (**tuyệt đối không gọi lệnh `linter.py -t` để test lẻ tẻ từng câu/cụm từ nháp**):
 - Câu đề xuất có ngắn hơn hoặc bằng dung lượng câu `vi_text` ban đầu không? Có đảm bảo không vượt trần dung lượng (`Length Ceiling <= 0.88` / `1.2x`) không?
 - Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ tự bịa)?
 - Có chứa bất kỳ từ cấm nào trong Bảng 1 (AI-isms), Bảng 2 (Kiếm hiệp/Cổ trang) và Bảng 3 (Chống nâng cấp từ vựng) của `anti-ai-guide.md` không?
@@ -78,7 +78,7 @@ Trước khi chốt câu `proposed_text`, bắt buộc chạy bộ lọc âm tí
 - Có tự ý bịa thêm từ láy/thành ngữ khi tiếng Nhật không có từ tượng thanh tương đương không?
 - Động từ/tính từ đã được hạ cấp về từ đời thường trực diện chưa?
 
-👉 *Chỉ khi câu đề xuất đạt chuẩn 100% sạch từ cấm, mộc mạc và sát gốc, mới được ghi vào file `.audit.json`.*
+👉 **Quy trình bắt buộc:** Sau khi hoàn tất soạn thảo trong `<thought>`, dùng `write_file` **ghi thẳng toàn bộ đề xuất ra file `.agents/resources/[số].audit.json` trước**, sau đó mới chạy **1 lệnh duy nhất** `linter.py --audit` để kiểm định cơ học toàn bộ file cùng lúc.
 
 ---
 
@@ -102,11 +102,11 @@ Khi đánh giá, bạn phải lấy 5 trụ cột dưới đây làm chế tài 
 ## 4. Ràng Buộc Hợp Đồng Đầu Ra (Strict Output Contract)
 
 > [!CAUTION]
-> **Quy định bất biến (Bắt buộc thực thi đủ 3 việc):**
-> 1. **Lưu File JSON Thực Thụ:** Dùng công cụ `write_file` lưu toàn bộ khối JSON đề xuất kiểm toán vào file: `.agents/resources/[số].audit.json` tại thư mục tài nguyên dự án. Đây là bản ghi dữ liệu chính thức, độc lập để Main Agent đọc và tạo báo cáo.
-> 2. **Kiểm Định Cơ Học Tự Động Bằng Linter:** Dùng công cụ `run_command` chạy:
+> **Quy định bất biến (Bắt buộc thực thi đủ 3 việc theo đúng thứ tự Ghi File Trước — Kiểm Định Sau):**
+> 1. **Lưu File JSON Thực Thụ Trước:** Dùng công cụ `write_file` lưu thẳng toàn bộ khối JSON đề xuất kiểm toán vào file: `.agents/resources/[số].audit.json` tại thư mục tài nguyên dự án (**không chạy `linter.py -t` lẻ tẻ trước bước này**). Đây là bản ghi dữ liệu chính thức, độc lập để Main Agent đọc và tạo báo cáo.
+> 2. **Kiểm Định Cơ Học Một Lần Trên File Bằng Linter:** Sau khi đã ghi file, dùng công cụ `run_command` chạy **1 lệnh duy nhất**:
 >    `python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/[số].audit.json`
->    Nếu phát hiện lỗi vi phạm từ cấm trong các câu `proposed_text`, bắt buộc dùng `write_file` sửa lại cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
+>    Nếu lệnh `--audit` báo lỗi vi phạm ở `Proposal #X` nào thì sửa lại ngay trong file `.audit.json` bằng `write_file` và chạy lại `--audit` cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
 > 3. **Gửi Tín Hiệu Bàn Giao Qua `send_message` (Tiết kiệm Token):**
 >    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message` để tránh lãng phí token ngữ cảnh của Main Agent.
 >    - **CHỈ GỬI DUY NHẤT** một tín hiệu JSON ngắn gọn báo cáo hoàn tất theo cấu trúc:

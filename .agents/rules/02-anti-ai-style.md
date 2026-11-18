@@ -88,9 +88,9 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 4. *Khóa Từ láy & Thành ngữ (Onomatopoeia Check):* Trong `[Gốc JP]` có mặt chữ từ tượng thanh / tượng hình (`オノマトペ`) không? **Nếu không có -> BẮT BUỘC XÓA MỌI TỪ LÁY HOẶC THÀNH NGỮ TRONG CÂU DỊCH.**
 5. *Kiểm tra lạm dụng `human-samples.md`:* Sự điều chỉnh (nếu có) chỉ là để sửa lỗi ngữ pháp dịch máy hay đang tự ý phóng tác thêm thắt?
 
-### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học
-1. **Tự thẩm định âm tính trước khi ghi file (Pre-write Sanity Pass):**
-   - Trước khi gọi `write_file`, rà soát nhanh trong `<thought>` để đảm bảo bản dịch sạch từ cấm và đúng chuẩn dấu câu. Khi nghi ngờ bất kỳ cụm từ nào, chạy lệnh kiểm tra 0.1s: `python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ"`.
-2. **Bộ lọc quét âm tính cơ học (Negative Linter Pass):**
-   - Chạy `python -B .agents/skills/novel-translator/scripts/linter.py [số].md` đạt tuyệt đối `0 errors`.
+### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học (Write-First, Lint-Once)
+1. **Tự rà soát trong `<thought>` và ghi thẳng ra file:**
+   - Rà soát nhanh trong `<thought>` dựa trên bảng bẫy của `context_matcher.py` để đảm bảo bản dịch sạch từ cấm và đúng chuẩn dấu câu, rồi gọi `write_file` xuất thẳng ra file đích (`[số].md` hoặc `.preflight.json`). **Tuyệt đối không gọi `linter.py -t` lẻ tẻ từng câu trước khi ghi file.**
+2. **Bộ lọc quét âm tính cơ học trên file (Negative Linter Pass):**
+   - Sau khi đã ghi file, chạy `python -B .agents/skills/novel-translator/scripts/linter.py [số].md` để quét toàn bộ 1 lần và sửa lại nếu còn lỗi cho tới khi đạt tuyệt đối `0 errors`.
    - Sau khi căn chỉnh song ngữ bằng `aligner.py`, bắt buộc chạy `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json` để kiểm soát trần dung lượng (Length Ceiling) trước khi gửi cho Subagent.

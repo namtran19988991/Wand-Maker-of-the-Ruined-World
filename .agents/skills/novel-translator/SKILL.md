@@ -33,7 +33,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
    - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py` kèm Bảng chỉ mục 10 quy chuẩn. Khi cần tra cứu chi tiết bất kỳ mục nào (như Mục 8 Diction Policy, Mục 10 Tên nhân vật, Mục 9 Kính ngữ, Mục 3 Lời dẫn chuyện), AI chạy ngay lệnh CLI:
      `python -B .agents/skills/novel-translator/scripts/style_extractor.py [số mục]` (ví dụ: `style_extractor.py 8 10`) thay vì mở đọc toàn bộ file `style-guide.md` 150 dòng.
-   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi cần kiểm tra nhanh một từ/cụm từ bất kỳ, dùng lệnh CLI: `python -B .agents/skills/novel-translator/scripts/linter.py -t "<cụm từ>"`.
+   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi kiểm định bản dịch hoặc preflight, bắt buộc tuân thủ nguyên tắc **Ghi File Trước — Kiểm Định Sau**: viết hoàn chỉnh ra file (`.preflight.json`, `[số].md`, `.audit.json`) rồi chạy `linter.py` trên file đó để quét toàn bộ một lần; tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại trước khi ghi file.
    - **Cơ chế Fallback đọc tài liệu liên quan:** Chỉ mở đọc trực tiếp các tài liệu tham chiếu (`style-guide.md`, `anti-ai-guide.md`, `relationships.md`, `characters.md`, `glossary.md`) khi **không thể thực thi qua script** (script lỗi/crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương. Khi có phát sinh đọc tài liệu, bắt buộc phải báo cáo lý do ở Báo cáo hoàn tất (Pha 5).
    - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật tự động ở Pha 5 bằng `entity_recorder.py`.
@@ -98,12 +98,9 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
   - **Hạn chế cặp liên từ:** Ưu tiên bảo toàn mạch trần thuật tự nhiên; chỉ sử dụng cặp liên từ khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
   - Không lạm dụng kỹ thuật ngắt nhịp của `human-samples.md` để phá vỡ cấu trúc câu và sự liền mạch của nguyên tác.
 - **Kiểm soát từ láy & khẩu ngữ:** Rà soát toàn bộ các từ láy xuất hiện trong bản nháp. Nếu câu gốc tiếng Nhật tại vị trí đó không có từ tượng thanh/tượng hình (`オノマトペ`) -> **BẮT BUỘC XÓA TỪ LÁY, đổi về từ đơn**.
-- **Kiểm tra nhanh từ cấm trực tiếp (Fast Negative Check):**
-  - Khi nghi vấn bất kỳ từ/cụm từ nào, chạy lệnh CLI kiểm tra 0.1s:
-    ```bash
-    python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ cần kiểm tra"
-    ```
-- **Xuất file chương:** Dùng công cụ `write_file` lưu bản dịch hoàn thiện vào file `[số].md` tại thư mục gốc workspace.
+- **Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
+  - Tự rà soát từ cấm trong `<thought>` dựa trên bảng bẫy của `context_matcher.py`, **tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại trước khi ghi file**.
+- **Xuất file chương:** Dùng công cụ `write_file` lưu thẳng bản dịch hoàn thiện vào file `[số].md` tại thư mục gốc workspace trước khi chạy Linter.
   - Tiêu đề đầu file bắt buộc: `# Chương [số]: [Tên chương]` (chỉ viết hoa chữ cái đầu và danh từ riêng).
   - Giữa các đoạn văn cách nhau đúng 1 dòng trống.
 
@@ -111,12 +108,12 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ## PHA 4: Kiểm Định Cơ Học Hai Bước & Đối Chiếu Song Ngữ Độc Lập (QA & Bilingual Audit)
 
-1. **Kiểm tra tự động cơ học bằng Linter (Negative Linter Pass):**
-   - Main Agent chạy script kiểm tra:
+1. **Kiểm tra tự động cơ học bằng Linter trên toàn file (Negative Linter Pass):**
+   - Sau khi đã ghi file `[số].md`, Main Agent chạy **1 lệnh duy nhất** để quét toàn bộ file:
      ```bash
      python -B .agents/skills/novel-translator/scripts/linter.py [số].md
      ```
-   - **Chế tài xử lý vi phạm:** Nếu Linter báo lỗi (`❌ [FAILURE] Phát hiện vi phạm`), Main Agent dùng công cụ `edit_file` sửa triệt để các vị trí vi phạm trong `[số].md` và chạy lại Linter cho đến khi đạt `✅ [SUCCESS] 0 lỗi!`.
+   - **Chế tài xử lý vi phạm:** Nếu Linter báo lỗi (`❌ [FAILED] Phát hiện vi phạm`), Main Agent dùng công cụ `edit_file` sửa triệt để các vị trí vi phạm trong `[số].md` và chạy lại Linter cho đến khi đạt `✅ [SUCCESS] 0 lỗi!`.
 
 2. **Căn chỉnh song ngữ Scene Blocks & Khởi chạy Subagent BTV:**
    - **Phân chia khối dữ liệu song ngữ tự động:** Chạy script căn chỉnh:
@@ -138,7 +135,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      - Dữ liệu song ngữ đầu vào (nguồn duy nhất): .agents/resources/[số].aligned.json
      - File ghi nhận kết quả kiểm toán: .agents/resources/[số].audit.json
 
-     Hãy vận hành đúng theo kỹ năng `novel-style-audit`, tuân thủ nguyên tắc Phép Trừ (Subtractive Rule) và chốt chặn "No False-Positive Edits", bảo đảm toàn bộ câu đề xuất đạt 0 lỗi Linter và gửi tín hiệu ngắn hoàn tất qua send_message.
+     Hãy vận hành đúng theo kỹ năng `novel-style-audit`, tuân thủ nguyên tắc Phép Trừ (Subtractive Rule) và chốt chặn "No False-Positive Edits", ghi toàn bộ đề xuất ra file .audit.json trước rồi mới chạy 1 lệnh `linter.py --audit` để kiểm tra đạt 0 lỗi Linter và gửi tín hiệu ngắn hoàn tất qua send_message.
      ```
 
      > [!IMPORTANT]

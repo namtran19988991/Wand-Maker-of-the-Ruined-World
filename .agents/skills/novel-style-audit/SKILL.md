@@ -12,8 +12,8 @@ Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bư�
 ## 1. Cấu Trúc Tài Nguyên Kỹ Năng
 
 - **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu lưu tại file `[số].audit.json`.
-- **`references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi diễn đạt lê thê, tô vẽ quá đà, quy chuẩn đối chiếu `aligned.json` và quy chuẩn điền 5 Trụ cột tham chiếu.
-- **`references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection), công cụ tra cứu thực thể (`entity_recorder.py search`) và cơ chế Black-box của các script.
+- **`.agents/references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi diễn đạt lê thê, tô vẽ quá đà, quy chuẩn đối chiếu `aligned.json` và quy chuẩn điền 5 Trụ cột tham chiếu.
+- **`.agents/references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection), công cụ tra cứu thực thể (`entity_recorder.py search`) và cơ chế Black-box của các script.
 
 ---
 
@@ -75,23 +75,24 @@ flowchart TD
      * **Bước 1 (Soi gốc JP):** Đếm đúng số lượng mệnh đề và xác định cấp độ từ vựng gốc trong `jp_text`.
      * **Bước 2 (Chỉ điểm từ thừa trong VI):** Khoanh vùng chính xác các từ do Main Agent tự bồi thêm (thán từ, phó từ mức độ, từ nối, giải nghĩa ngầm, từ láy không có `オノマトペ`, động từ/tính từ bị nâng cấp Hán-Việt hoặc gán ghép tính cách tăng động/tiếng lóng không có trong gốc). **Nếu `vi_text` đã khớp sát nghĩa 1:1 và đúng ngữ pháp -> Bỏ qua ngay, không tạo proposal (Chốt chặn No False-Positive Edits).**
      * **Bước 3 (Tạo `proposed_text` bằng Phép Trừ):** Xóa bỏ các từ thừa/từ nâng cấp vừa tìm thấy ở Bước 2, trả câu văn về trạng thái mộc mạc, ngắn gọn và sát mặt chữ tiếng Nhật nhất.
-   - **Tự kiểm duyệt đề xuất (Self-Verification Pass):**
+   - **Rà soát trong `<thought>` theo Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
      * Câu `proposed_text` có ngắn hơn hoặc bằng câu `vi_text` ban đầu không? Có đảm bảo không vượt trần dung lượng (`Length Ceiling <= 0.88` / `1.2x`) không?
      * Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ, liên từ tự bịa)?
      * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2 và Bảng 3 - Chống nâng cấp từ vựng) không?
      * Có tuân thủ đúng quy chuẩn danh xưng, kính ngữ và tên nhân vật theo trường `style_nuances` của chương (và tra cứu `style_extractor.py 8 10` nếu cần) không?
      * Có chứa bất kỳ từ láy hay thành ngữ nào khi `jp_text` không có từ tượng thanh tương đương không?
      * Động từ/tính từ đã được hạ cấp về từ đời thường trực diện chưa?
+     * **Chốt chặn chống spam lệnh:** Tuyệt đối **KHÔNG gọi `linter.py -t` lặp đi lặp lại** để test từng câu/cụm từ đề xuất ở Bước 2; hãy ghi thẳng toàn bộ đề xuất vào file `.audit.json` ở Bước 3 rồi chạy `linter.py --audit` một lần duy nhất.
 
 2. **Quy chuẩn điền trường tham chiếu (`reference` & `reason`):**
    - `reason`: Chỉ rõ từ nào trong `vi_text` là từ thừa/từ nâng cấp không có trong `jp_text` cần phải cắt bỏ.
-   - `reference`: Điền đúng chỉ mục Trụ cột đánh giá (Trụ cột 1 đến Trụ cột 5) theo quy định tại `references/style-audit-rubric.md`.
+   - `reference`: Điền đúng chỉ mục Trụ cột đánh giá (Trụ cột 1 đến Trụ cột 5) theo quy định tại `.agents/references/style-audit-rubric.md`.
 
 3. **Quy mô đề xuất:** Tinh gọn, đúng mực, chỉ đưa ra các đề xuất thực sự cắt bỏ được sự rườm rà/tô vẽ để trả lại độ khớp gốc 1:1; tuyệt đối không ép số lượng đề xuất ảo khi bản dịch đã mộc mạc chuẩn xác.
 
 ---
 
-### Bước 3: Đóng Gói Payload JSON, Lưu File Audit & Gửi Tín Hiệu Bàn Giao
+### Bước 3: Đóng Gói Payload JSON, Lưu File Audit Trước & Chạy Linter Một Lần (Write-First, Lint-Once)
 
 1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.
 
@@ -99,13 +100,13 @@ flowchart TD
    - `reason`: Nêu rõ khuyết điểm cụ thể cần cắt bỏ hoặc từ vựng cần hạ cấp.
    - `reference`: Điền đúng chỉ mục Trụ cột 1 - 5 tương ứng.
 
-3. **Lưu file JSON thực thụ:** Gọi công cụ `write_file` lưu toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/34.audit.json`) tại thư mục tài nguyên dự án.
+3. **Lưu file JSON thực thụ trước:** Gọi công cụ `write_file` lưu thẳng toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/34.audit.json`) tại thư mục tài nguyên dự án trước khi chạy kiểm định.
 
-4. **Kiểm Định Cơ Học Bằng Linter:** Dùng công cụ `run_command` chạy script kiểm định:
+4. **Kiểm Định Cơ Học Một Lần Trên File Bằng Linter:** Sau khi đã ghi file, dùng công cụ `run_command` chạy **1 lệnh duy nhất**:
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
-   Nếu phát hiện lỗi vi phạm từ cấm trong các câu `proposed_text`, Subagent bắt buộc dùng `write_file` sửa lại cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
+   Nếu phát hiện lỗi vi phạm từ cấm ở `Proposal #X` nào trong các câu `proposed_text`, Subagent dùng `write_file` sửa lại ngay trong `.audit.json` và chạy lại `--audit` cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
 
 5. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
    - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.

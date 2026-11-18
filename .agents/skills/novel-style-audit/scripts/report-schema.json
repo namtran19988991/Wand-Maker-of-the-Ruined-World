@@ -57,7 +57,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Đầu mục tham chiếu theo style-audit-rubric.md (5 Trụ cột, bảng từ cấm trong anti-ai-guide.md; riêng khi tham khảo sample_extractor.py cần ghi rõ style-guide.md Mục 11[.1|.2|.3] và human-samples.md Mục <số>)."
+            "description": "Đầu mục tham chiếu theo style-audit-rubric.md (5 Trụ cột, bảng từ cấm trong anti-ai-guide.md; riêng với Trụ cột 1 hoặc khóa nhịp 1:1 tham khảo sample_extractor.py cần ghi rõ style-guide.md Mục 11[.1|.2|.3] và chỉ mục ví dụ đối chiếu cụ thể human-samples.md Mục X.Y / 15B.x / 17A.x kèm ví dụ đối chiếu)."
           }
         }
       }

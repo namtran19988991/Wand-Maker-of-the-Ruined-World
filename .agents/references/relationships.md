@@ -82,3 +82,5 @@
 | Ebina Akinori | Ebina Shiori (Nhân Ngư Phù Thủy) | **em** | **chị** | Quan hệ chị em ruột; trong tự sự gọi là chị hoặc chị ấy. |
 | Ebina Akinori | Vợ của Ebina | **anh** | **em** | Vợ chồng thân mật, bình dân. |
 | Vợ của Ebina | Ebina Akinori | **em** | **anh** | Vợ chồng thân mật, bộc trực. |
+| Conrad Williams | Lam Phù Thủy | **tôi** | **cô** | Thái độ lịch thiệp, ngoại giao, thoáng say đắm vẻ đẹp của Lam Phù Thủy khi mới gặp. |
+| Lam Phù Thủy | Conrad Williams | **tôi** | **anh** | Xã giao lịch sự theo nghi thức ngoại giao nhưng cảnh giác cao độ vì ngoại hình Elf giống Pháp sư vùng Iruma. |

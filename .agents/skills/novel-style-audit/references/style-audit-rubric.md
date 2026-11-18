@@ -56,14 +56,17 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 - **`reason`:** Nêu ngắn gọn, trực diện từ/cụm từ thừa hoặc lỗi cụ thể trong `vi_text` so với `jp_text` và hướng cắt/hạ cấp (ví dụ: *"Cụm '...' là giải nghĩa ngầm không có trong '...'; rút gọn thành '...'"*, *"Hạ cấp động từ Hán-Việt '...' về từ đời thường '...'"*).
 - **`reference`:**
   - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
-  - **Khi sửa Trụ cột 1 hoặc khóa nhịp 1:1 theo tham khảo `sample_extractor.py`:** Ghi nối chi tiết đầu mục áp dụng từ `style-guide.md Mục 11` (chỉ rõ 1 trong 3 đầu mục: `11.1 Chuỗi thể て quá dài`, `11.2 Mệnh đề bổ ngữ đứng trước quá dài`, `11.3 Độc thoại cụt`, hoặc `Khóa nhịp 1:1 mặc định`) **kèm** mục ví dụ tham khảo từ `human-samples.md` nhận qua `sample_extractor.py` (nếu có):
-    - *Ví dụ áp dụng Mục 11 + `human-samples.md`:*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B / Mục 1`
-    - *Ví dụ áp dụng Mục 11.1 hoặc 11.3:*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.1 (Chuỗi thể て quá dài) | human-samples.md Mục 15B / Mục 4`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.3 (Độc thoại cụt) | human-samples.md Mục 15B / Mục 12`
-    - *Ví dụ tham khảo mẫu `human-samples.md` khác (không thuộc 3 đầu mục Mục 11):*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3 (Thoát bẫy word-by-word)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A (Tách vế nhượng bộ ～だけで)`
+  - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc khóa nhịp 1:1 có đối chiếu `sample_extractor.py`):**
+    - Bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** (`Mục X.Y` / `15A` / `15B.x` / `17A.x` và trích dẫn ngắn ví dụ đối chiếu/kỹ thuật tương ứng) nhận được từ script `sample_extractor.py` (`--audit`, `-r`, `-s ... --syntax`), kết hợp với đầu mục `style-guide.md Mục 11` (`11.1 Chuỗi thể て quá dài`, `11.2 Mệnh đề bổ ngữ đứng trước quá dài`, `11.3 Độc thoại cụt`, hoặc `Khóa nhịp 1:1 mặc định`) hoặc `anti-ai-guide.md: Bảng 1` nếu có:
+    - *Ví dụ áp dụng Mục 11.2 + chỉ mục ví dụ đối chiếu trong `human-samples.md`:*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: "二年半かけて解凍しなきゃならん大氷河を..." - Đảo mệnh đề bổ ngữ đứng trước)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: "魔法医学科との取り合いの末に獲得した死刑囚を..." - Đưa định ngữ thời gian dài lên đầu)`
+    - *Ví dụ áp dụng Mục 11.1 hoặc 11.3 + chỉ mục ví dụ đối chiếu:*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.1 (Chuỗi thể て quá dài) | human-samples.md Mục 15B.1 & Mục 4.1 (Ví dụ: "社会人になってから...耐えられず..." - Tách chuỗi thể て)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.3 (Độc thoại cụt) | human-samples.md Mục 15B.3 & Mục 12.1 (Ví dụ: "白鴉からしてみれば至極当然、アホの極みである" - Ngắt câu cụt đanh thép)`
+    - *Ví dụ tham khảo các chỉ mục ví dụ đối chiếu khác trong `human-samples.md` (thoát word-by-word, tách vế nhượng bộ, tinh giản cấu trúc hành chính...):*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: "単純に強いが、強いばかりではない" - Thoát bẫy dịch word-by-word máy móc)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.1 (Ví dụ: "成果に繋がっていないだけで..." - Tách vế nhượng bộ ～だけで)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa "sự + động từ") | human-samples.md Mục 9.2 (Ví dụ: "khả năng bảo trì" - Tinh giản cấu trúc hành chính khô cứng)`
     - *Ví dụ khóa nhịp chống bồi liên từ (Trụ cột 2):*
-      `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Cấm bồi cặp liên từ)`
+      `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: "空中戦では竜の魔女に一日の長があった..." - Cấm bồi cặp liên từ)`

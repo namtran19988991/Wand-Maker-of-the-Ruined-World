@@ -70,7 +70,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
        * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới:* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
      - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
        Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)`.
-  2. **Bước B — Chuẩn hóa định dạng mẫu:**
+  2. **Bước B — Chuẩn hóa định dạng mẫu (kèm Chỉ mục ví dụ đối chiếu `[[Số thứ tự].Y]`):**
      ```markdown
      ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
 
@@ -83,7 +83,8 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
        > [Trích đoạn tiếng Việt chuẩn của người dùng]
 
      - **Điểm sáng người dịch cần học tập:**
-       - [Phân tích ngắn gọn 2-3 gạch đầu dòng về nghệ thuật chọn từ và ngắt câu]
+       - **[[Số thứ tự].1] [Tên kỹ thuật ngắn]:** [Phân tích kèm cụm JP đối chiếu (`...`) để `sample_extractor.py --audit/--syntax` trích xuất được chỉ mục ví dụ đối chiếu]
+       - **[[Số thứ tự].2] [Tên kỹ thuật ngắn]:** [Phân tích ngắn gọn nghệ thuật chọn từ và ngắt câu]
      ```
 - 🛡️ **Chốt chặn kiểm thử script bắt buộc (Post-Update Sample Extractor Verification):**
   Ngay sau khi cập nhật `human-samples.md`, AI bắt buộc chạy lệnh:
@@ -126,4 +127,3 @@ Sau khi cập nhật, AI báo cáo ngắn gọn, rõ ràng cho người dùng:
    - Đã thêm từ nào vào Bảng 1, Bảng 2 hay Bảng 3 trong `.agents/references/anti-ai-guide.md` (kèm từ JP và lý do).
    - Đã lưu phân cảnh mẫu nào vào `.agents/references/human-samples.md` (mục mấy).
    - Các thuật ngữ / xưng hô mới đã ghi nhận qua `entity_recorder.py` (nếu có).
-

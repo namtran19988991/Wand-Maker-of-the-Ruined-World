@@ -33,7 +33,7 @@
       "current_text": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng bẻ gãy tan nát tấm lòng của những người thợ lành nghề ở Nhật Bản định bắt chước. Dù có hiểu nguyên lý thì đằng nào cũng không sao chép được. Mà nói đúng hơn, nếu sao chép được thì đáng khen ngợi luôn ấy chứ.",
       "proposed_text": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng đánh gục tinh thần những người thợ lành nghề ở Nhật Bản định bắt chước. Dù có hiểu nguyên lý thì đằng nào cũng không sao chép được. Mà nói đúng hơn, nếu sao chép được thì đáng khen ngợi luôn ấy chứ.",
       "reason": "Dịch word-by-word thành ngữ '心をバキバキにへし折ってきた' thành 'bẻ gãy tan nát tấm lòng' bị sai nghĩa tiếng Việt và sến; sửa thành 'đánh gục tinh thần' cho đúng nghĩa và gọn hơn.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc) & Mục 14.3 (Ví dụ: 'スーッと血の気が引いた' - Tránh dịch đen/thành ngữ sến)"
     },
     {
       "id": 5,
@@ -41,7 +41,7 @@
       "current_text": "Ngay cả cơ chế chống ma lực chảy ngược vốn tương đối dễ bắt chước một khi hiểu được nguyên lý, nếu chỉ nhìn mỗi thành phẩm thôi thì cũng khó mà làm theo ngay được. Vì Gremlin nung chảy tái đông đặc nhìn bề ngoài không phân biệt được với Gremlin thông thường. Tuy nó không thể làm vật trung gian phát động ma pháp nên người ta sẽ nhận ra ngay là nó khác với Gremlin thường.",
       "proposed_text": "Ngay cả cơ chế chống ma lực chảy ngược vốn tương đối dễ bắt chước một khi hiểu được nguyên lý, nếu chỉ nhìn thành phẩm thôi thì cũng khó mà làm theo ngay được. Vì Gremlin nung chảy tái đông đặc nhìn bề ngoài không phân biệt được với Gremlin thông thường. Nhưng nó không thể làm vật trung gian phát động ma pháp nên người ta sẽ nhận ra ngay là nó khác với Gremlin thường.",
       "reason": "Bỏ từ 'mỗi' trùng lặp trong 'chỉ... mỗi... thôi' ('モノだけ見て') và sửa cặp quan hệ từ sai ngữ pháp 'Tuy... nên...' (do bám cấu trúc '...から、...けど' kiểu Nhật) thành 'Nhưng... nên...'.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.1 (Ví dụ: '成果に繋がっていないだけで...' - Xử lý vế nhượng bộ/tương phản tiếng Nhật không gây sai logic tiếng Việt)"
     },
     {
       "id": 6,
@@ -57,7 +57,7 @@
       "current_text": "Mà đúng là vậy thật. Nếu dùng đạn phong ấn, đừng nói là ma thuật sư, ngay cả người thường nếu may mắn cũng có cơ hội giết được phù thủy hoặc pháp sư. Chỉ cần bắn tỉa làm ngưng đọng thời gian rồi chất thuốc nổ dưới chân là có thể nổ tung giết chết họ được. Nguy hiểm thật sự.",
       "proposed_text": "Mà đúng là vậy thật. Nếu dùng đạn phong ấn, đừng nói là ma thuật sư, ngay cả người thường cũng có cơ hội giết được phù thủy hoặc pháp sư. Chỉ cần bắn tỉa làm ngưng đọng thời gian rồi chất thuốc nổ dưới chân là có thể cho nổ chết họ được. Nguy hiểm thật sự.",
       "reason": "Cắt cụm trùng ý 'nếu may mắn' khi đã có 'có cơ hội' cho 'ワンチャン', đồng thời sửa cụm 'nổ tung giết chết họ' bị vướng nội động từ thành 'cho nổ chết họ' ('爆殺できる') cho tự nhiên và gọn hơn.",
-      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc)"
     }
   ]
 }

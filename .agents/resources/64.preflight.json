@@ -1,0 +1,117 @@
+{
+  "chapter": 64,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "分からない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "hai người, hai cô, cô ấy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "異常",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "bất thường, sự bất thường",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm, toan giao",
+      "mandatory_plain_vietnamese": "định làm, định giao, muốn làm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "いざという時",
+      "ai_risk_escalation": "hữu sự, phòng khi hữu sự, lúc hữu sự",
+      "mandatory_plain_vietnamese": "khi có biến, lúc cần thiết",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "しつこく念押しをしてくる未来視の魔法使いに、青の魔女はうんざりして答えた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 vế ngắn gọn, giữ nguyên nhịp ngắt 1:1, không chèn thêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Trước Tiên Tri Pháp Sư cứ dai dẳng dặn đi dặn lại, Lam Phù Thủy ngán ngẩm trả lời."
+    },
+    {
+      "jp_sentence": "青の魔女は今すぐ本国へ叩き返してやりたくなったが、ぐっと堪える。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 mệnh đề nối bằng 'nhưng' (～が), dùng động từ cơ bản, không thêm thán từ.",
+      "locked_vietnamese": "Lam Phù Thủy chỉ muốn đánh đuổi hắn về nước ngay lập tức, nhưng cố nén lại."
+    },
+    {
+      "jp_sentence": "動物のように本能に従い行動するのではなく、人間並の高すぎる知性を見せ魔女と魔法使いを襲ったのである。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc 2 vế đối lập (～のではなく、～たのである) 1:1, không tách câu hay thêm từ đệm.",
+      "locked_vietnamese": "Nó không hành động theo bản năng như động vật, mà thể hiện trí thông minh quá cao ngang ngửa con người rồi tấn công các phù thủy và pháp sư."
+    },
+    {
+      "jp_sentence": "魔石を奪われ、超越者達を吸収され、アメリカの戦力が削られ、削られた分魔王が強くなっていく。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Bảo toàn nhịp câu 4 mệnh đề ngắn dồn dập của tác giả 1:1.",
+      "locked_vietnamese": "Bị cướp ma thạch, bị hấp thụ những người siêu việt, chiến lực của Mỹ bị bào mòn, và bào mòn bao nhiêu thì Ma Vương lại mạnh lên bấy nhiêu."
+    },
+    {
+      "jp_sentence": "絶望的な撤退戦を繰り返すアメリカを救ったのは、アラスカとカナダを経由し陸地伝いに北からやってきた日本の魔女だった。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ nhánh trái dài (アラスカとカナダを経由し陸地伝いに北からやってきた bổ nghĩa cho 日本の魔女). Đảo danh từ chính 'một phù thủy Nhật Bản' lên trước cụm định ngữ theo ngữ pháp tiếng Việt.",
+      "locked_vietnamese": "Người đã cứu nước Mỹ đang liên tục rút lui trong tuyệt vọng là một phù thủy Nhật Bản đi men theo đường bộ từ phía bắc qua Alaska và Canada tới."
+    },
+    {
+      "jp_sentence": "強大な魔物の軍勢を引きつれ再び姿を現した魔王は、瞬く間にアメリカの生存者コミュニティを破壊した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 vế câu trần thuật, không thêm trạng từ mức độ.",
+      "locked_vietnamese": "Ma Vương dẫn theo đội quân ma vật hùng mạnh xuất hiện trở lại, trong chớp mắt đã phá hủy cộng đồng người sống sót của Mỹ."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "目玉の魔女は流石に国家代表は自分には荷が重いと言い、未来視の魔法使いに代表を任せようとしたのだが、未来視の魔法使いに万が一があっては大事である。",
+      "zero_padding_check": "Không thêm từ đệm hay liên từ dư thừa, giữ đúng 3 mệnh đề gốc.",
+      "plain_verb_check": "Dùng từ đời thường: nói, quá sức, định giao, có bề gì, chuyện lớn.",
+      "length_ceiling_target": "41 từ VI / 74 ký tự JP (Ratio < 0.80, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Mục Ngọc Phù Thủy nói quả thực làm đại diện quốc gia thì quá sức với mình, và định giao việc đại diện cho Tiên Tri Pháp Sư, nhưng nhỡ Tiên Tri Pháp Sư có bề gì thì sẽ là chuyện lớn."
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "大日向教授とグレンは数分ひそひそ早口で話し合い、グレムリン災害後に新しくできた語彙についてすり合わせてから離れた。",
+      "zero_padding_check": "Giữ nguyên 2 mệnh đề, có từ tượng thanh ひそひそ nên dùng từ láy 'thì thầm' tương ứng.",
+      "plain_verb_check": "Dùng động từ cơ bản: trao đổi nhanh, thống nhất, tách ra.",
+      "length_ceiling_target": "30 từ VI / 56 ký tự JP (Ratio < 0.80, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Giáo sư Ohinata và Glenn thì thầm trao đổi nhanh với nhau vài phút, thống nhất về các từ vựng mới xuất hiện sau thảm họa Gremlin rồi mới tách ra."
+    },
+    {
+      "scene_block_id": 3,
+      "jp_sentence": "孤立した世界各地の生存者コミュニティを助けながら旅をしていた地獄の魔女は、各地の超越者たちから学んだ豊富な魔法を持っていた。",
+      "zero_padding_check": "Không thêm tính từ hay trạng từ ngoài mặt chữ gốc, đảo cụm định ngữ thành vị ngữ tự nhiên.",
+      "plain_verb_check": "Dùng động từ cơ bản: đi chu du, cứu giúp, sở hữu, học được.",
+      "length_ceiling_target": "39 từ VI / 58 ký tự JP (Ratio < 0.85, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Địa Ngục Phù Thủy vừa đi chu du vừa cứu giúp các cộng đồng người sống sót bị cô lập khắp thế giới nên sở hữu vốn ma pháp phong phú học được từ những người siêu việt ở khắp nơi."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}
+

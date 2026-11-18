@@ -79,6 +79,7 @@
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
+| 魔法文字 (Mahou Moji) | **Chữ viết ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích trượng liên hoàn Mobius Hariti. |
 
 ---
 
@@ -194,6 +195,7 @@
 | ダイダラボッチ (Daidarabotchi) | Daidarabotchi | Ma vật / Hạng Giáp 1 | Ma vật khổng lồ dài 100m hai chân khoác giáp đá tảng, chiếm cứ vùng hồ Inawashiro chia đôi đảo Honshu; có trí khôn tự tạo giáp và dùng nhiều ma pháp tiếng gầm. |
 | 渡り (Watari) | **Đợt di cư** | Hiện tượng ma vật | Hiện tượng các ma vật hạng Giáp phát sinh bất thường bay vượt biển về phía đông, đánh dấu việc kết thúc đỉnh điểm biến động. |
 | 黄金鷲 | **Đại Bàng Vàng** | Ma thú | Ma thú được Nông trại Ma thú Hokkaido chuẩn bị làm quà tặng ngoại giao cho phái đoàn tàu hơi nước từ Mỹ. |
+| 魔王 (Maou) | **Ma Vương** | Ma vật đặc dị | Cá thể ma vật cấp AA (hạng Giáp 1) đặc dị xuất hiện ở Mỹ, có trí thông minh như người, lây nhiễm Gremlin đen để chi phối ma vật khác và hấp thụ ma thạch cùng người siêu việt. |
 
 ---
 

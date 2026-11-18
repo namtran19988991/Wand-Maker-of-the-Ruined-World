@@ -1,0 +1,151 @@
+{
+  "agent": "novel-editor",
+  "chapter": 64,
+  "summary": "Bản dịch chương 64 bám sát mạch truyện, đúng danh xưng và kính ngữ, đạt 0 lỗi từ cấm cơ học. Tuy nhiên vẫn còn một số câu dịch word-by-word lủng củng ngữ pháp hoặc sai nghĩa ('tấn công cưỡng bức', 'bị hấp thụ những người siêu việt', 'Nhất định rất mong'), cấu trúc bị động/danh từ hóa dịch máy và một vài từ bồi ('chỉnh tề', 'quá mức xuất chúng', 'ngoài mặt') cần cắt gọt theo Nguyên tắc Phép Trừ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 21,
+      "current_text": "7 người còn lại là lính tiêu binh được tuyển chọn từ Đội cảnh vệ các nơi. Toàn bộ đều mặc lễ phục chỉnh tề, cầm trượng phép, đeo bùa hộ mệnh, khoác trên người bộ quân phục dệt từ tơ nhện và lông Cừu Thép.",
+      "proposed_text": "7 người còn lại là lính tiêu binh được tuyển chọn từ Đội cảnh vệ các nơi. Toàn bộ đều mặc lễ phục, cầm trượng phép, đeo bùa hộ mệnh, khoác quân phục dệt từ tơ nhện và lông Cừu Thép.",
+      "reason": "Bản gốc '全員正装で' chỉ là 'Toàn bộ đều mặc lễ phục', không có từ tượng hình nên cần lược bỏ từ láy tự bồi 'chỉnh tề' và rút gọn 'khoác trên người bộ quân phục' thành 'khoác quân phục'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 35,
+      "current_text": "Thế nhưng trong tương lai mà Tiên Tri nhìn thấy, giữa cuộc hội đàm diễn ra ôn hòa từ đầu đến cuối, Lam Phù Thủy đột ngột giết chết sứ giả. Một khi giết chết họ, toàn bộ phù thủy và pháp sư phía Mỹ đang chờ trên Tàu Đen sẽ kéo ra, và chiến tranh Nhật - Mỹ bùng nổ.",
+      "proposed_text": "Thế nhưng trong tương lai Tiên Tri nhìn thấy, giữa cuộc hội đàm diễn ra ôn hòa từ đầu đến cuối, hình như Lam Phù Thủy đột ngột giết sứ giả. Một khi giết họ, toàn bộ phù thủy và pháp sư phía Mỹ đang chờ trên Tàu Đen sẽ kéo ra, và chiến tranh Nhật - Mỹ bùng nổ.",
+      "reason": "Cắt từ đệm lặp 'chết' trong 'giết chết sứ giả. Một khi giết chết họ' ('殺す... 殺してしまうと') và khôi phục sắc thái phỏng đoán 'hình như' ('らしい') bị dịch sót.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 45,
+      "current_text": "Dù sát lúc cập cảng vẫn không có thông báo nào, nhưng Tàu Đen đã kéo còi hơi trước và sau khi tiến vào vịnh Tokyo. Không thấy có ý đồ tập kích bất ngờ hay tấn công cưỡng bức.",
+      "proposed_text": "Dù sát lúc cập cảng vẫn không có thông báo nào, nhưng Tàu Đen đã kéo còi hơi trước và sau khi tiến vào vịnh Tokyo. Không thấy có ý đồ tập kích hay đột kích.",
+      "reason": "Cắt từ thừa 'bất ngờ' sau 'tập kích' ('奇襲') và sửa lỗi dịch ghép chữ Hán sai nghĩa 'tấn công cưỡng bức' ('強襲') về thuật ngữ quân sự chuẩn 'đột kích'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 59,
+      "current_text": "Cuối cùng, Tiên Tri Pháp Sư lại dặn kỹ Lam Phù Thủy một lần nữa là \"tuyệt đối đừng giết\", rồi di chuyển sang điểm chờ cách nhà khách một con đường. Lam Phù Thủy gật đầu với Giáo sư Ohinata, động viên Mục Ngọc Phù Thủy đang ôm vùng bụng với sắc mặt kém tươi, rồi tiến ra bến cảng để đón phái đoàn Mỹ.",
+      "proposed_text": "Cuối cùng, Tiên Tri Pháp Sư dặn kỹ Lam Phù Thủy lần nữa là \"tuyệt đối đừng giết\", rồi di chuyển sang điểm chờ cách nhà khách một con đường. Lam Phù Thủy gật đầu với Giáo sư Ohinata, động viên Mục Ngọc Phù Thủy đang ôm bụng với sắc mặt tái nhợt, rồi tiến ra bến cảng đón phái đoàn Mỹ.",
+      "reason": "Rút gọn cụm lặp 'lại ... một lần nữa' ('再び') và sửa cụm dịch word-by-word 'ôm vùng bụng với sắc mặt kém tươi' ('胃のあたりをおさえて顔色を悪くしている') thành 'ôm bụng với sắc mặt tái nhợt'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc) & Mục 8.2 (Ví dụ: '木材を整える' - Câu chữ mộc mạc, gần gũi)"
+    },
+    {
+      "id": 5,
+      "line_approx": 65,
+      "current_text": "Người có ngoại hình giống hệt một con chuột sống động như thật to cỡ con người và đi thẳng đứng đang mặc một bộ vest chỉnh tề, đeo kính râm. Có vẻ là nam giới.",
+      "proposed_text": "Một người có ngoại hình như con chuột đứng thẳng cỡ người thật, trông rất sống động, đang mặc bộ vest chỉnh tề và đeo kính râm. Có vẻ là nam giới.",
+      "reason": "Bổ ngữ nhánh trái dài '生々しくリアルな人間サイズ直立歩行の鼠といった風貌の一人は' bị dồn toàn bộ vào cụm chủ ngữ khiến câu tiếng Việt lủng củng; tách nhẹ bổ ngữ và bỏ từ bồi 'giống hệt' ('といった風貌').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: '二年半かけて解凍しなきゃならん大氷河を...青の魔女は' - Đảo/tách mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 6,
+      "line_approx": 69,
+      "current_text": "Người đàn ông trông trạc hai mươi tuổi đó có gương mặt rất cân đối với mái tóc vàng và đôi mắt xanh. Đó là diện mạo như thể do thần sắc đẹp tạo ra, kiểu nếu hình dung về một chàng trai đẹp lý tưởng vừa ưa nhìn vừa dịu dàng của các cô gái thì sẽ ra đúng như vậy. Hơn nữa, đôi tai của hắn dài và nhọn, chính là cái gọi là tai Elf.",
+      "proposed_text": "Người đàn ông trông trạc hai mươi tuổi đó có gương mặt rất cân đối với mái tóc vàng và đôi mắt xanh. Đó là diện mạo như thể do thần sắc đẹp tạo ra, kiểu nếu hình dung về một chàng trai đẹp lý tưởng vừa ưa nhìn vừa dịu dàng của các cô gái thì sẽ ra đúng như vậy. Và đôi tai của hắn dài nhọn, hay còn gọi là tai Elf.",
+      "reason": "Hạ liên từ 'Hơn nữa' về đúng 'Và' ('そして'), đồng thời sửa cấu trúc dịch máy lặp từ 'chính là cái gọi là' ('いわゆる') thành 'hay còn gọi là'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc) & Mục 15A (Ví dụ: '空中戦では竜の魔女に...' - Không bồi liên từ phân tích)"
+    },
+    {
+      "id": 7,
+      "line_approx": 75,
+      "current_text": "Tính cách không được quyết định bởi chủng tộc. Tổ trưởng Băng Arataki cũng cùng tộc với cô, nhưng lại khác cô hoàn toàn. Nếu Tiên Tri đã nói \"Không sao đâu, đừng giết\" đến mức đó, thì hẳn hắn chỉ cùng chủng tộc với Iruma thôi chứ thực sự là một sứ giả hữu nghị.",
+      "proposed_text": "Chủng tộc không quyết định tính cách. Tổ trưởng Băng Arataki cũng cùng tộc với cô, nhưng lại khác cô hoàn toàn. Nếu Tiên Tri đã nói \"Không sao đâu, đừng giết\" đến mức đó, thì hẳn hắn chỉ cùng chủng tộc với Iruma thôi chứ thực sự là một sứ giả hữu nghị.",
+      "reason": "Loại bỏ cấu trúc bị động dịch máy 'không được quyết định bởi...' khi dịch nội động từ '種族で性格は決まらない', chuyển về câu chủ động tự nhiên 'Chủng tộc không quyết định tính cách'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh bị động hóa dịch máy 'được... bởi...') | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 97,
+      "current_text": "Trong lúc Lam Phù Thủy đang hiểu ra vấn đề khi tay vẫn bị nắm chặt không buông từ cú bắt tay, Giáo sư Ohinata dè dặt xen vào cuộc trò chuyện. Pháp sư tự xưng là Conrad buông tay ra rồi bắt tay nhẹ với Giáo sư Ohinata.",
+      "proposed_text": "Trong lúc Lam Phù Thủy hiểu ra chuyện đó mà bàn tay vẫn bị nắm mãi từ lúc bắt tay, Giáo sư Ohinata dè dặt xen vào cuộc trò chuyện. Pháp sư tự xưng là Conrad buông tay ra rồi bắt tay nhẹ với Giáo sư Ohinata.",
+      "reason": "Bản gốc '握手で手を握られっぱなしのまま' chỉ là bàn tay cứ bị nắm mãi từ lúc bắt tay; lược bỏ cụm từ tự bồi 'chặt không buông' và sửa 'khi tay ... từ cú bắt tay' cho hết lặp từ lủng củng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 99,
+      "current_text": "\"Rất hân hạnh được gặp mặt. Tôi là Ohinata Kei, thông dịch viên. Vị này là Lam Phù Thủy, người phụ trách hộ vệ và cảnh giới. Còn cô ấy là Mục Ngọc Phù Thủy, đại diện cộng đồng người sống sót của Nhật Bản.\" \"Mục Ngọc Phù Thủy-san, mời cô chào hỏi ạ.\"",
+      "proposed_text": "\"Rất hân hạnh được gặp mặt. Tôi là Ohinata Kei, thông dịch viên. Đây là Lam Phù Thủy, người phụ trách hộ vệ và cảnh giới. Còn cô ấy là Mục Ngọc Phù Thủy, đại diện cộng đồng người sống sót của Nhật Bản.\" \"Mục Ngọc Phù Thủy-san, mời cô chào hỏi ạ.\"",
+      "reason": "Trong câu giới thiệu người của phe mình ('こちらは青の魔女、護衛と警備を担当する者です'), hạ 'Vị này là' về 'Đây là' để tránh lạm dụng từ 'vị' mang màu sắc Translationese.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Không lạm dụng tiền tố 'vị') | human-samples.md Mục 2.2 (Xưng hô xã giao chuẩn mực, tự nhiên)"
+    },
+    {
+      "id": 10,
+      "line_approx": 105,
+      "current_text": "Conrad mỉm cười tươi tắn. Trong đội tiêu binh đang im lặng đứng nghiêm bất động, có hai cô gái không chịu nổi nhan sắc quá mức xuất chúng đó nên lỡ quay mặt đi chỗ khác, liền bị các lính tiêu binh đứng hai bên lén giẫm lên mũi chân.",
+      "proposed_text": "Conrad mỉm cười tươi tắn. Trong đội tiêu binh đang im lặng đứng nghiêm bất động, có hai cô gái không chịu nổi gương mặt quá đẹp đó mà nhìn đi chỗ khác, liền bị các lính tiêu binh đứng hai bên lén giẫm lên mũi chân.",
+      "reason": "Hạ cấp cụm từ nâng cấp Hán-Việt 'nhan sắc quá mức xuất chúng đó' ('高い顔面偏差値') về 'gương mặt quá đẹp đó', và sửa 'nên lỡ quay mặt đi chỗ khác' về đúng 'mà nhìn đi chỗ khác' ('目を逸らし').",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 11,
+      "line_approx": 123,
+      "current_text": "Vì công tác chuẩn bị thông dịch song song đã xong xuôi, cả đoàn đi theo sự dẫn đường của lính tiêu binh tiến về nhà khách.",
+      "proposed_text": "Vì đã chuẩn bị xong việc thông dịch đồng thời, cả đoàn theo lính tiêu binh dẫn đường tiến về nhà khách.",
+      "reason": "Sửa 'thông dịch song song' thành thuật ngữ đúng 'thông dịch đồng thời' ('同時通訳'), đồng thời lược bỏ từ bồi 'công tác', từ láy tự thêm 'xong xuôi' và cấu trúc danh từ hóa 'đi theo sự dẫn đường của'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa 'sự + động từ') | human-samples.md Mục 9.2 (Ví dụ: 'khả năng bảo trì' thay vì 'tính thuận tiện khi bảo trì' - Tinh giản từ ngữ hành chính khô cứng)"
+    },
+    {
+      "id": 12,
+      "line_approx": 133,
+      "current_text": "\"Tôi đã nghe Địa Ngục Phù Thủy kể về Hội Đồng Phù Thủy Tokyo. Nghe nói đây là một cộng đồng người sống sót quy mô lớn quy tụ những người có thực lực rất đáng gờm. Dù đã được nghe kể, nhưng thực sự đặt chân đến đây thế này tôi mới hiểu rõ nơi này còn vượt xa lời đồn. Nhất định rất mong được mượn sức của mọi người.\"",
+      "proposed_text": "\"Tôi đã nghe Địa Ngục Phù Thủy kể về Hội Đồng Phù Thủy Tokyo. Nghe nói đây là một cộng đồng người sống sót quy mô lớn quy tụ những người rất có thực lực. Dù đã nghe kể, nhưng thực sự đến thăm thế này tôi mới hiểu rõ nơi này còn vượt xa lời đồn. Rất mong được mượn sức của mọi người.\"",
+      "reason": "Lược bỏ từ 'Nhất định' ghép thừa trước 'rất mong' do dịch word-by-word '是非、...お借りしたい', hạ cấp 'đặt chân đến đây' ('訪れる') về 'đến thăm' và bỏ từ bồi 'đáng gờm' ('大変な実力者').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc) & Mục 16.1 (Ví dụ: 'Phó giáo sư Nanase, cô cứ yên tâm' - Không bồi từ đệm khách sáo dài dòng)"
+    },
+    {
+      "id": 13,
+      "line_approx": 141,
+      "current_text": "\"Có 5 tấn bạc. Và 2 tấn bạch kim. Chắc hẳn bên cô cũng có nhiều việc cần dùng đến. Xin hãy sử dụng cho hữu ích.\"",
+      "proposed_text": "\"Có 5 tấn bạc. 2 tấn bạch kim. Chắc hẳn bên cô cũng có nhiều việc cần dùng đến. Mong sẽ giúp ích cho bên cô.\"",
+      "reason": "Bỏ liên từ 'Và' tự chèn đầu câu thứ hai và sửa câu dịch đen 'Xin hãy sử dụng cho hữu ích' ('お役立て下さい') về cách nói lịch sự tự nhiên khi tặng quà 'Mong sẽ giúp ích cho bên cô'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc) & Mục 16.1 (Ví dụ: 'Mọi chuyện đã kết thúc êm đẹp' - Thoại xã giao tinh gọn, tự nhiên)"
+    },
+    {
+      "id": 14,
+      "line_approx": 151,
+      "current_text": "Phái đoàn Mỹ có vẻ đặc biệt hứng thú với cây trượng phép. Nhưng trước mắt hãy tạm gác việc trao đổi quà cáp sang một bên, phía Mỹ bắt đầu trình bày tình hình của họ.",
+      "proposed_text": "Phái đoàn Mỹ có vẻ đặc biệt hứng thú với cây trượng phép. Nhưng trước mắt tạm gác việc trao đổi quà tặng sang một bên, phía Mỹ bắt đầu trình bày tình hình của họ.",
+      "reason": "Xóa từ mệnh lệnh 'hãy' bị chèn nhầm vào câu trần thuật ngôi thứ ba ('ひとまず贈答品交換はおいておき').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 15,
+      "line_approx": 175,
+      "current_text": "Hơn nữa, khi đánh bại phù thủy hay pháp sư, nó hấp thụ họ và trở nên mạnh hơn. Nó còn bộc lộ tập tính thu thập ma thạch một cách tham lam, khiến con ma vật cấp AA vốn đã hùng mạnh lại càng đạt tới sức mạnh không thể đối phó nổi chỉ trong chớp mắt.",
+      "proposed_text": "Hơn nữa, khi đánh bại phù thủy hay pháp sư, nó hấp thụ họ và trở nên mạnh hơn. Nó còn bộc lộ tập tính tham lam thu thập ma thạch, con ma vật cấp AA vốn đã hùng mạnh chỉ trong chớp mắt đã mạnh đến mức không thể đối phó nổi.",
+      "reason": "Loại bỏ cấu trúc trạng từ hóa 'một cách tham lam' và rút gọn cụm 'khiến ... lại càng đạt tới sức mạnh' lủng củng ngữ pháp tiếng Việt về đúng nghĩa gốc 'あっという間に手に負えない強さになった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm trạng từ hóa 'một cách + tính từ') | human-samples.md Mục 15A (Ví dụ: '空中戦では竜の魔女に一日の長があった...' - Giữ nhịp trần thuật trực diện, không bồi liên từ)"
+    },
+    {
+      "id": 16,
+      "line_approx": 183,
+      "current_text": "Bị cướp ma thạch, bị hấp thụ những người siêu việt, chiến lực của Mỹ bị bào mòn, và bào mòn bao nhiêu thì Ma Vương lại mạnh lên bấy nhiêu.",
+      "proposed_text": "Ma thạch bị cướp, những người siêu việt bị hấp thụ, chiến lực của Mỹ bị bào mòn, và bào mòn bao nhiêu thì Ma Vương lại mạnh lên bấy nhiêu.",
+      "reason": "Sửa cấu trúc dịch máy bị động gián tiếp 'bị hấp thụ những người siêu việt' ('超越者達を吸収され') thành câu đúng ngữ pháp tiếng Việt 'những người siêu việt bị hấp thụ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Sửa lỗi cấu trúc bị động dịch máy) | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 17,
+      "line_approx": 245,
+      "current_text": "Thế nhưng, sự tưởng tượng tồi tệ nhất rằng \"thế giới có nguy cơ diệt vong\" đã bị điều chỉnh tăng lên mức tồi tệ nhất là \"thế giới sẽ diệt vong\".",
+      "proposed_text": "Thế nhưng, hình dung tồi tệ nhất rằng \"thế giới có nguy cơ diệt vong\" lại bị điều chỉnh tăng theo hướng tệ nhất thành \"thế giới sẽ diệt vong\".",
+      "reason": "Loại bỏ danh từ hóa 'sự tưởng tượng' ('想像') và sửa 'tăng lên mức tồi tệ nhất' ('最悪の上方修正を受けた') thành 'tăng theo hướng tệ nhất' để tránh mâu thuẫn logic với 'tồi tệ nhất' ở vế đầu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa 'sự + động từ') | human-samples.md Mục 3.1 (Ví dụ: '単純に強いが、強いばかりではない' - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 18,
+      "line_approx": 261,
+      "current_text": "Giáo sư Ohinata, người từ lúc nghe nhắc đến chữ viết ma pháp tuy ngoài mặt vẫn giả vờ bình tĩnh nhưng cái đuôi cứ vẫy lia lịa không ngừng, cũng nghiêm nghị gật đầu.",
+      "proposed_text": "Giáo sư Ohinata từ lúc nghe nhắc đến chữ viết ma pháp tuy vẫn giả vờ bình tĩnh nhưng cái đuôi cứ vẫy lia lịa suốt, cũng nghiêm nghị gật đầu.",
+      "reason": "Xóa đại từ quan hệ dịch máy ', người' ở mệnh đề bổ ngữ dài và cắt cụm từ tự bồi 'ngoài mặt' không có trong '平静を装いながら'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: '魔法医学科との取り合いの末に獲得した死刑囚を...' - Xử lý định ngữ thời gian/bổ ngữ nhánh trái dài) & Mục 15B.2"
+    }
+  ]
+}

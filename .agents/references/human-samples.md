@@ -36,13 +36,13 @@
   > Rồi tha hồ ra oai.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Khẩu ngữ sắc sảo, tự nhiên của Light Novel:** `どうなってんだよ` dịch là *"là cái quái gì thế"*, `ドヤる` dịch là *"ra oai"*, `な、なんかめちゃ怒ってるぅ！` dịch ngắn gọn, đắt giá: *"G-giận thật rồi!"* thay vì dịch lê thê kiểu văn học.
-  - **Kỹ thuật đảo trật tự mệnh đề bổ ngữ đứng trước (Left-branching Complex Clause):**
+  - **[1.1] Khẩu ngữ sắc sảo, tự nhiên của Light Novel:** `どうなってんだよ` dịch là *"là cái quái gì thế"*, `ドヤる` dịch là *"ra oai"*, `な、なんかめちゃ怒ってるぅ！` dịch ngắn gọn, đắt giá: *"G-giận thật rồi!"* thay vì dịch lê thê kiểu văn học.
+  - **[1.2] Kỹ thuật đảo trật tự mệnh đề bổ ngữ đứng trước (Left-branching Complex Clause):**
     - *Nguyên tác cú pháp JP:* `[二年半かけて解凍しなきゃならん大氷河を] [たった一発の魔法で創り出した] [青の魔女は]どうなってんだよ。` (Cụm bổ ngữ dài xếp chồng trước danh từ chính "Lam Phù Thủy").
     - *Nếu dịch giữ nguyên trật tự 1:1:* *"Cơ mà Lam Phù Thủy người đã tạo ra khối băng lớn cần hai năm rưỡi để rã đông chỉ bằng một phát bắn ma pháp là bị làm sao vậy."* $\rightarrow$ Câu rất tối nghĩa, nặng nề ở đuôi câu.
     - *Lý do thay đổi nhịp:* Đưa hành động phi lý (`tạo ra được cả một khối băng khổng lồ bắt người ta phải rã đông ròng rã suốt hai năm rưỡi chỉ bằng một phát bắn ma pháp duy nhất`) lên đầu câu làm tiền đề, rồi chốt hạ bằng câu cảm thán/hỏi vặn ở cuối câu (`Lam Phù Thủy là cái quái gì thế`). Nhịp điệu khẩu ngữ tiếng Việt trở nên đắt giá, thanh thoát và hóm hỉnh.
-  - **Không kịch tính hóa hay phóng đại tình tiết:** `咄嗟に` dịch đúng bản chất là *"theo phản xạ"*, không tự bôi vẽ thành *"trong cơn nguy cấp"*; `直撃する方向から冷凍光線が飛んできた` dịch là *"phóng thẳng về phía..."* thay vì *"phóng thẳng tắp"*.
-  - **Dùng từ hiện đại, giữ nguyên từ mượn quen thuộc:** Giữ `board game` thay vì dịch thô là "cờ bàn"; dùng `sâu sắc` thay vì "thâm sâu", `kháng lạnh` thay vì "kháng hàn".
+  - **[1.3] Không kịch tính hóa hay phóng đại tình tiết:** `咄嗟に` dịch đúng bản chất là *"theo phản xạ"*, không tự bôi vẽ thành *"trong cơn nguy cấp"*; `直撃する方向から冷凍光線が飛んできた` dịch là *"phóng thẳng về phía..."* thay vì *"phóng thẳng tắp"*.
+  - **[1.4] Dùng từ hiện đại, giữ nguyên từ mượn quen thuộc:** Giữ `board game` thay vì dịch thô là "cờ bàn"; dùng `sâu sắc` thay vì "thâm sâu", `kháng lạnh` thay vì "kháng hàn".
 
 ---
 
@@ -69,9 +69,9 @@
   > Ngay lập tức, chuyển động của con mắt sử ma khựng lại rõ rệt. Nó di chuyển chậm hơn cả rùa bò, giống như đang lóp ngóp bơi trong một lớp chất lỏng đặc quánh.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Rút gọn tên gọi nhân vật linh hoạt:** Chỉ dùng tên gọi ngắn gọn (*"Okyaku"*, *"Itazu"*) trong lời dẫn chuyện thay vì kéo lê thê cả danh hiệu Matagi (*"Đại Lang Okyaku"*, *"Đại Hùng Itazu"*), giúp nhịp câu thanh thoát, tự nhiên.
-  - **Xưng hô xã giao chuẩn mực:** Okyaku xưng *"tôi"*, gọi *"cô"* với Giáo sư Ohinata (thể hiện sự tôn trọng chức vụ học thuật đối với người đại diện, dù biết đối phương còn nhỏ tuổi), trong khi Kei xưng *"em"*, gọi *"anh / Ookami-san"*.
-  - **Bỏ từ ngữ sách vở & chi tiết bôi vẽ:** Dùng *"xem tác dụng"* thay vì từ Hán-Việt sách vở *"thị phạm tác dụng"*; cắt bỏ tính từ miêu tả thừa thãi (*"lớp chất lỏng đặc quánh"* thay vì bôi chữ *"vô cùng nhớt nhát"*).
+  - **[2.1] Rút gọn tên gọi nhân vật linh hoạt:** Chỉ dùng tên gọi ngắn gọn (*"Okyaku"*, *"Itazu"*) trong lời dẫn chuyện thay vì kéo lê thê cả danh hiệu Matagi (*"Đại Lang Okyaku"*, *"Đại Hùng Itazu"*), giúp nhịp câu thanh thoát, tự nhiên.
+  - **[2.2] Xưng hô xã giao chuẩn mực:** Okyaku xưng *"tôi"*, gọi *"cô"* với Giáo sư Ohinata (thể hiện sự tôn trọng chức vụ học thuật đối với người đại diện, dù biết đối phương còn nhỏ tuổi), trong khi Kei xưng *"em"*, gọi *"anh / Ookami-san"*.
+  - **[2.3] Bỏ từ ngữ sách vở & chi tiết bôi vẽ:** Dùng *"xem tác dụng"* thay vì từ Hán-Việt sách vở *"thị phạm tác dụng"*; cắt bỏ tính từ miêu tả thừa thãi (*"lớp chất lỏng đặc quánh"* thay vì bôi chữ *"vô cùng nhớt nhát"*).
 
 ---
 
@@ -92,9 +92,9 @@
   > ...một vòng tròn lớn ở giữa và ba vòng tròn nhỏ rủ xuống ở mỗi phía trái phải.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Thoát bẫy dịch word-by-word máy móc:** `単純に強いが、強いばかりではない` không dịch thô thành *"đơn thuần là mạnh nhưng không phải chỉ toàn là điểm mạnh"*, mà thoát ý tự nhiên, đanh thép: *"nghe có vẻ mạnh, nhưng không phải là không có nhược điểm"*.
-  - **Tránh bôi vẽ tính từ / thành ngữ sáo rỗng:** `色々送った...完璧な数値` dịch gãy gọn là *"gửi đi đủ thứ mẫu mã... cho ra con số hoàn hảo"*, không tự ý chèn thêm từ hoa mỹ làm dài câu (*"cơ man nào là"*, *"hoàn hảo không tì vết"*).
-  - **Thuần Việt hiện đại, bài trừ từ Hán-Việt cổ / kiếm hiệp:** `左右` dịch thuần Việt là *"trái phải"* thay vì dùng từ Hán-Việt cổ *"tả hữu"*.
+  - **[3.1] Thoát bẫy dịch word-by-word máy móc:** `単純に強いが、強いばかりではない` không dịch thô thành *"đơn thuần là mạnh nhưng không phải chỉ toàn là điểm mạnh"*, mà thoát ý tự nhiên, đanh thép: *"nghe có vẻ mạnh, nhưng không phải là không có nhược điểm"*.
+  - **[3.2] Tránh bôi vẽ tính từ / thành ngữ sáo rỗng:** `色々送った...完璧な数値` dịch gãy gọn là *"gửi đi đủ thứ mẫu mã... cho ra con số hoàn hảo"*, không tự ý chèn thêm từ hoa mỹ làm dài câu (*"cơ man nào là"*, *"hoàn hảo không tì vết"*).
+  - **[3.3] Thuần Việt hiện đại, bài trừ từ Hán-Việt cổ / kiếm hiệp:** `左右` dịch thuần Việt là *"trái phải"* thay vì dùng từ Hán-Việt cổ *"tả hữu"*.
 
 ---
 
@@ -115,14 +115,14 @@
   > Chỉ cần một mảnh vườn nhỏ, một cái giếng, dịch vụ giao hàng (chỉ cần để đồ trước cửa) và các trang đấu giá trực tuyến, tôi có thể sống cả năm trời mà chẳng cần gặp một bóng người.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Kỹ thuật tách chuỗi thể `て` dồn dập (Chained Te-form Splitting):**
+  - **[4.1] Kỹ thuật tách chuỗi thể `て` dồn dập (Chained Te-form Splitting):**
     - *Nguyên tác cú pháp JP:* `社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。` (Chuỗi 4 vế liên tiếp nối nhau bằng `て`/`ず`).
     - *Nếu ép dịch 1 câu duy nhất:* Câu sẽ rất dài dòng, ngột ngạt và lủng củng ngữ pháp tiếng Việt.
     - *Lý do thay đổi nhịp:* Tách làm 2 câu ở đúng ranh giới nguyên nhân lớn: *(1) Thất bại và chịu đựng ngoài xã hội* $\rightarrow$ *(2) Hậu quả sức khỏe suy sụp và quyết định lui về ở ẩn Okutama kiếm sống*. Lối ngắt này giúp câu văn mạch lạc, rõ ràng mà không làm mất bất kỳ một thông tin nào.
-  - `色々な職を転々とした` → Không dịch máy thô cứng (*"chuyển hết nghề này sang nghề khác"*), mà dùng cụm từ rất đời thường: `"nhảy đủ thứ việc"`.
-  - `引きこもり` → Chuyển ngữ tinh tế thành `"lui về ở ẩn"`.
-  - `配達サービス（置き配）` → Giải nghĩa gọn gàng: `"dịch vụ giao hàng (chỉ cần để đồ trước cửa)"`.
-  - `誰とも顔を合わせず` → Biến hóa linh hoạt từ `"không cần chạm mặt bất kỳ ai"` sang `"chẳng cần gặp một bóng người"`, tránh lặp từ đơn điệu.
+  - **[4.2]** `色々な職を転々とした` → Không dịch máy thô cứng (*"chuyển hết nghề này sang nghề khác"*), mà dùng cụm từ rất đời thường: `"nhảy đủ thứ việc"`.
+  - **[4.3]** `引きこもり` → Chuyển ngữ tinh tế thành `"lui về ở ẩn"`.
+  - **[4.4]** `配達サービス（置き配）` → Giải nghĩa gọn gàng: `"dịch vụ giao hàng (chỉ cần để đồ trước cửa)"`.
+  - **[4.5]** `誰とも顔を合わせず` → Biến hóa linh hoạt từ `"không cần chạm mặt bất kỳ ai"` sang `"chẳng cần gặp một bóng người"`, tránh lặp từ đơn điệu.
 
 ---
 
@@ -149,7 +149,7 @@
   > Tôi nhảy cẫng lên vì phấn khích, mải mê tạo dáng và bắn phép liên tục.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Lưu ý nguyên tắc áp dụng:** Các thán từ hóm hỉnh dưới đây **CHỈ ĐƯỢC DÙNG** khi nguyên tác tiếng Nhật thực sự có thán từ/từ tượng thanh bộc phát tương đương (`ええっ！？`, `マジじゃん！？`, `すげぇーッ！`, `ビリビリ`). Tuyệt đối không tự ý sao chép các thán từ này vào các câu trần thuật hay độc thoại thông thường:
+  - **[5.1] Lưu ý nguyên tắc áp dụng thán từ bộc phát:** Các thán từ hóm hỉnh dưới đây **CHỈ ĐƯỢC DÙNG** khi nguyên tác tiếng Nhật thực sự có thán từ/từ tượng thanh bộc phát tương đương (`ええっ！？`, `マジじゃん！？`, `すげぇーッ！`, `ビリビリ`). Tuyệt đối không tự ý sao chép các thán từ này vào các câu trần thuật hay độc thoại thông thường:
     - `「おー、ビリビリしてる...おもしれー！」` → `"Ố là la, nó rung rung nè... Vui ghê!"` (tự nhiên, không dịch máy kiểu *"Ồ, nó đang run rẩy, thú vị thật đấy"*).
     - `マジじゃん！？` → `"Thiệt luôn?!"` (ngắn gọn, đời thường).
     - `魔法が出ましたけど！？` → `"Ra chiêu được luôn nè?!"` (cực kỳ dí dỏm).
@@ -177,9 +177,9 @@
   > ...Nghĩ đến đó, Murakumo bỗng bật cười tự giễu rồi giơ tay làm tư thế giương cung và tra tên vào khoảng không vô định. Murakumo thích Usagi Itsuwara. Dù có vì bất kỳ lý do gì đi nữa, anh cũng chẳng bao giờ muốn nhìn thấy gương mặt đẫm lệ của cô.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Hình tượng hóa động từ giàu sức gợi:** `喉元まで出かかった言葉はいつも...引っ込んだ` được dịch thoát ý cực kỳ đắt giá thành *"những lời suýt bật ra khỏi miệng lại luôn bị nuốt ngược vào trong"*, lột tả trọn vẹn sự ngập ngừng, kìm nén của nhân vật thay vì dịch máy khô khan (*"lại thụt lùi vào"*).
-  - **Phân biệt chuẩn xác ngôi xưng đối thoại loại trừ:** Khi Usagi kể với Murakumo về hôn sự giữa cô và Okyaku, cô xưng *"chúng tôi / bọn tôi"* thay vì *"chúng mình / bọn mình"* (tránh gây ngộ nhận sang người đang lắng nghe).
-  - **Bài trừ từ ngữ Hán-Việt cổ / văn học sến:** Thay *"hứa hẹn chuyện trăm năm"* bằng *"hẹn ước kết hôn"*; thay *"bước lên vũ đài"* bằng *"bước lên võ đài"*; thay *"người phụ nữ mình yêu đem lòng yêu thương"* bằng *"người con gái anh yêu đem lòng say đắm"* để tránh lặp từ vụng về.
+  - **[6.1] Hình tượng hóa động từ giàu sức gợi:** `喉元まで出かかった言葉はいつも...引っ込んだ` được dịch thoát ý cực kỳ đắt giá thành *"những lời suýt bật ra khỏi miệng lại luôn bị nuốt ngược vào trong"*, lột tả trọn vẹn sự ngập ngừng, kìm nén của nhân vật thay vì dịch máy khô khan (*"lại thụt lùi vào"*).
+  - **[6.2] Phân biệt chuẩn xác ngôi xưng đối thoại loại trừ:** Khi Usagi kể với Murakumo về hôn sự giữa cô và Okyaku, cô xưng *"chúng tôi / bọn tôi"* thay vì *"chúng mình / bọn mình"* (tránh gây ngộ nhận sang người đang lắng nghe).
+  - **[6.3] Bài trừ từ ngữ Hán-Việt cổ / văn học sến:** Thay *"hứa hẹn chuyện trăm năm"* bằng *"hẹn ước kết hôn"*; thay *"bước lên vũ đài"* bằng *"bước lên võ đài"*; thay *"người phụ nữ mình yêu đem lòng yêu thương"* bằng *"người con gái anh yêu đem lòng say đắm"* để tránh lặp từ vụng về.
 
 ---
 
@@ -196,7 +196,7 @@
   > ...Những sản phẩm được gán mác "trường phái siêu thực" của tôi bán đắt như tôm tươi. Túi tiền của tôi rủng rỉnh hẳn lên, đủ để sắm sửa thêm dụng cụ, thoải mái chi trả tiền vật liệu và thậm chí còn có của ăn của để.
 
 - **Điểm sáng người dịch cần học tập:**
-  - Chuyển ngữ tự nhiên, chọn từ ngữ đời thường gãy gọn thay vì dịch máy thô cứng (Lưu ý: Chỉ học cách chọn từ tự nhiên, tuyệt đối không tự ý nhồi nhét thành ngữ/từ láy khi câu gốc là câu trần thuật mộc mạc):
+  - **[7.1] Chuyển ngữ tự nhiên, chọn từ ngữ đời thường gãy gọn thay vì dịch máy thô cứng** (Lưu ý: Chỉ học cách chọn từ tự nhiên, tuyệt đối không tự ý nhồi nhét thành ngữ/từ láy khi câu gốc là câu trần thuật mộc mạc):
     - `ギリギリ生きていける` → Dịch máy là *"kiếm được tiền vừa đủ để sống sót"* ❌; người dịch dùng: `"sống lay lắt qua ngày"` ✅.
     - `先に買われてしまう` → `"bị kẻ khác... hớt tay trên"` ✅.
     - `馬鹿ウケした` → Dịch máy là *"rất được đón nhận"* ❌; người dịch dùng: `"bán đắt như tôm tươi"` ✅.
@@ -226,10 +226,10 @@
   > Chừng nào chưa được gặp Thợ Chế Tác Trượng Phép thì tôi nhất quyết không rời khỏi đây đâu!!... Không đích thân cảm tạ ân nhân thì còn gì là đạo nghĩa nữa!!
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Khắc phục tật bôi vẽ của AI:** AI thường chèn các trạng từ, thành ngữ phóng đại (*"xả láng như nước chảy"*, *"thậm chí còn chưa từng mảy may nghĩ tới"*, *"bảo sao mà chẳng muốn chặn cuộc gọi"*). Người dịch dùng khẩu ngữ gãy gọn, sắc sảo: *"chỉ dùng phương pháp mài liên tục"*, *"tôi còn chẳng buồn nghĩ tới"*, *"Chặn là phải."*.
-  - **Câu chữ mộc mạc, gần gũi:** `木材を整える` dịch là *"làm phẳng một khúc gỗ gồ ghề"*, `いきなりヤスリがけ` là *"lại chỉ chà bằng giấy nhám"*; không dùng từ đao to búa lớn.
-  - **Dứt khoát trong suy nghĩ:** `何をやるにしても一人でやるのとは作業速度が違う` → Người dịch kết câu cực gọn: *"Làm gì cũng nhanh hơn hẳn một mình làm."*.
-  - **Thoát khỏi bẫy từ cổ trang/kiếm hiệp:** Không dùng *"diện kiến"* (chỉ dùng *"gặp"*), không dùng *"đạo nghĩa giang hồ"* (chỉ dùng *"đạo nghĩa"*).
+  - **[8.1] Khắc phục tật bôi vẽ của AI:** AI thường chèn các trạng từ, thành ngữ phóng đại (*"xả láng như nước chảy"*, *"thậm chí còn chưa từng mảy may nghĩ tới"*, *"bảo sao mà chẳng muốn chặn cuộc gọi"*). Người dịch dùng khẩu ngữ gãy gọn, sắc sảo: *"chỉ dùng phương pháp mài liên tục"*, *"tôi còn chẳng buồn nghĩ tới"*, *"Chặn là phải."*.
+  - **[8.2] Câu chữ mộc mạc, gần gũi:** `木材を整える` dịch là *"làm phẳng một khúc gỗ gồ ghề"*, `いきなりヤスリがけ` là *"lại chỉ chà bằng giấy nhám"*; không dùng từ đao to búa lớn.
+  - **[8.3] Dứt khoát trong suy nghĩ:** `何をやるにしても一人でやるのとは作業速度が違う` → Người dịch kết câu cực gọn: *"Làm gì cũng nhanh hơn hẳn một mình làm."*.
+  - **[8.4] Thoát khỏi bẫy từ cổ trang/kiếm hiệp:** Không dùng *"diện kiến"* (chỉ dùng *"gặp"*), không dùng *"đạo nghĩa giang hồ"* (chỉ dùng *"đạo nghĩa"*).
 
 ---
 
@@ -250,9 +250,9 @@
   > ...Daidarabotchi vốn được gọi là người khổng lồ chứ không phải cự thần, nhưng gắn chữ "Thần" vào thì ngầu hơn nên tôi chọn "Thần". Mấy chuyện này cứ tự phong là được. Dù sao thì trượng "Diệt Cự Thần" nghe cũng kêu hơn hẳn trượng "Diệt Người Khổng Lồ".
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Khẩu ngữ đanh gọn, không lạm dụng từ lóng mạng quá đà:** `クソ邪魔` được dịch mộc mạc và chuẩn xác tính chất cản trở giao thông là *"cực kỳ vướng víu"*, tránh lối dịch bỗ bã hoặc lạm dụng từ lóng mạng chợ búa (*"vướng mắt vãi chưởng"*).
-  - **Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng như *"tính thuận tiện khi bảo trì"*, *"thay đổi quy cách"*, người dịch dùng cách diễn đạt ngắn gọn: *"khả năng bảo trì"*, *"thay đổi đôi chút thông số"*; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
-  - **Nghệ thuật đặt tên vũ khí súc tích, thuần Việt:** `巨神殺し` được tinh giản thành *"Diệt Cự Thần"* (và so sánh với *"Diệt Người Khổng Lồ"*), loại bỏ chữ "Kẻ" dư thừa để tên trượng đanh thép, vang dội như tên một thần khí đích thực.
+  - **[9.1] Khẩu ngữ đanh gọn, không lạm dụng từ lóng mạng quá đà:** `クソ邪魔` được dịch mộc mạc và chuẩn xác tính chất cản trở giao thông là *"cực kỳ vướng víu"*, tránh lối dịch bỗ bã hoặc lạm dụng từ lóng mạng chợ búa (*"vướng mắt vãi chưởng"*).
+  - **[9.2] Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng như *"tính thuận tiện khi bảo trì"*, *"thay đổi quy cách"*, người dịch dùng cách diễn đạt ngắn gọn: *"khả năng bảo trì"*, *"thay đổi đôi chút thông số"*; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
+  - **[9.3] Nghệ thuật đặt tên vũ khí súc tích, thuần Việt:** `巨神殺し` được tinh giản thành *"Diệt Cự Thần"* (và so sánh với *"Diệt Người Khổng Lồ"*), loại bỏ chữ "Kẻ" dư thừa để tên trượng đanh thép, vang dội như tên một thần khí đích thực.
 
 ---
 
@@ -275,8 +275,8 @@
   > Máy cày và hệ thống tưới tiêu nông nghiệp ngừng hoạt động thì sản xuất lương thực cũng chịu thiệt hại nặng nề, tàu thuyền không ra khơi thì ngành thủy sản cũng điêu đứng. Máy bay chắc đã rơi. Nhà máy điện hạt nhân có lẽ đã phát nổ. Khi điện năng biến mất, mọi thứ cũng sẽ biến mất.
 
 - **Điểm sáng người dịch cần học tập:**
-  - Nhịp ngắt câu ngắn, tạo cảm giác dồn dập, căng thẳng, tăng tiến dần độ nghiêm trọng.
-  - Sử dụng các động từ / tính từ giàu hình tượng: `"xâm thực"`, `"lạnh toát"`, `"tê liệt"`, `"tắc nghẽn"`, `"điêu đứng"`.
+  - **[10.1]** Nhịp ngắt câu ngắn, tạo cảm giác dồn dập, căng thẳng, tăng tiến dần độ nghiêm trọng.
+  - **[10.2]** Sử dụng các động từ / tính từ giàu hình tượng: `"xâm thực"`, `"lạnh toát"`, `"tê liệt"`, `"tắc nghẽn"`, `"điêu đứng"`.
 
 ---
 
@@ -309,11 +309,11 @@
   > Trong lúc tôi còn đang ung dung ở ẩn, nền văn minh nhân loại đã sụp đổ tan tành.
 
 - **Điểm sáng người dịch cần học tập:**
-  - Giữ trọn vẹn kỹ thuật ngắt câu cụt định mệnh:
+  - **[11.1] Giữ trọn vẹn kỹ thuật ngắt câu cụt định mệnh:**
     - `静電気。` → `Tĩnh điện.`
     - `電気。` → `Điện.`
     - `もうおしまいだ。` → Không dịch dông dài (*"Đã kết thúc mất rồi"*), mà dứt khoát: `"Thế là hết."`.
-  - Câu chốt kết chương có sức nặng ngôn từ lớn: `人類文明は崩壊していた` → `"nền văn minh nhân loại đã sụp đổ tan tành"`.
+  - **[11.2] Câu chốt kết chương có sức nặng ngôn từ lớn:** `人類文明は崩壊していた` → `"nền văn minh nhân loại đã sụp đổ tan tành"`.
 
 ---
 
@@ -343,13 +343,13 @@
   > "Nhờ cô nhé."
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Kỹ thuật ngắt câu cụt đanh thép & Lột tả trọng tâm cảm xúc (Staccato Thought Fragments):**
+  - **[12.1] Kỹ thuật ngắt câu cụt đanh thép & Lột tả trọng tâm cảm xúc (Staccato Thought Fragments):**
     - *Nguyên tác cú pháp JP:* `白鴉からしてみれば至極当然、アホの極みである。`
     - *Nếu dịch bôi chữ máy móc:* *"Đứng từ góc nhìn của Shirokarasu mà xét thì điều này hoàn toàn là đương nhiên, là đỉnh cao của sự ngu ngốc."* $\rightarrow$ Dài dòng, mất sạch ngữ khí lạnh lùng.
     - *Lý do thay đổi nhịp:* Tách thành câu cụt 5 chữ dứt khoát: *"Ngu hết phần thiên hạ."* cùng các nhịp ngắn tiếp theo (*"Chọc vào thì chỉ có nước tan xác"*, *"Thế thôi đấy"*). Lối ngắt nhịp này lột tả trực diện phong thái lạnh lùng, lão luyện của một nữ trùm ngầm mà không cần bôi vẽ thêm từ ngữ miêu tả tâm lý.
-  - **Khẩu ngữ đời thường bộc trực, không văn vẻ sách vở:** Thay vì dịch máy khuôn sáo (*"hiệu quả so với tiêu hao ma lực là lớn vô lý"*), chuyển ngữ mộc mạc và gãy gọn: *"Một câu ma pháp như hạch vừa ngốn nhiều ma lực vừa duy trì chẳng nổi mười phút..."*.
-  - **Xưng hô sắc bén, chuẩn vị thế:** Thủ lĩnh ngầm xưng hô với cận vệ ruột bằng đại từ *"cô"* (*"Vất vả cho cô rồi"*, *"Nhờ cô nhé"*), thể hiện sự điềm tĩnh và quyền uy thay vì lối xưng hô "chị - em" thân mật ủy mị.
-  - **Bài trừ triệt để thành ngữ kiếm hiệp / cổ trang:** Thay *"chạm vào vảy ngược"* bằng *"chọc giận"*; thay *"nằm gai nếm mật"* bằng *"thắt lưng buộc bụng"*; thay *"gió tanh mưa máu"* bằng *"địa ngục trần gian khét tiếng hỗn loạn"*.
+  - **[12.2] Khẩu ngữ đời thường bộc trực, không văn vẻ sách vở:** Thay vì dịch máy khuôn sáo (*"hiệu quả so với tiêu hao ma lực là lớn vô lý"* cho `効果の割に魔力消費が理不尽に大きく`), chuyển ngữ mộc mạc và gãy gọn: *"Một câu ma pháp như hạch vừa ngốn nhiều ma lực vừa duy trì chẳng nổi mười phút..."*.
+  - **[12.3] Xưng hô sắc bén, chuẩn vị thế:** Thủ lĩnh ngầm xưng hô với cận vệ ruột bằng đại từ *"cô"* (*"Vất vả cho cô rồi"*, *"Nhờ cô nhé"*), thể hiện sự điềm tĩnh và quyền uy thay vì lối xưng hô "chị - em" thân mật ủy mị.
+  - **[12.4] Bài trừ triệt để thành ngữ kiếm hiệp / cổ trang:** Thay *"chạm vào vảy ngược"* bằng *"chọc giận"*; thay *"nằm gai nếm mật"* bằng *"thắt lưng buộc bụng"*; thay *"gió tanh mưa máu"* bằng *"địa ngục trần gian khét tiếng hỗn loạn"*.
 
 ---
 
@@ -374,10 +374,10 @@
   > ... "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?"
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Khẩu ngữ đời thường, gãy gọn trong tình huống cấp bách:** `薬で治るような様子じゃない` dịch mộc mạc: *"Trông không giống uống thuốc là sẽ khỏi đâu"*; `医者は質問が多いから嫌なんだ` dịch ngắn gọn, chân thật: *"Bác sĩ hay hỏi lắm..."* thay vì dịch dông dài sách vở.
-  - **Độc thoại nội tâm dí dỏm, bộc trực:** Dùng khẩu ngữ thanh niên mộc mạc: *"Uầy, khỏe vãi...!"* thay vì dùng từ cảm thán sáo rỗng (*"khỏe dã man"*); cách diễn đạt dứt khoát *"Tôi đã khóc. Đau quá. Đau không chịu nổi."*, *"Đúng là không có cửa thắng"*.
-  - **Chuẩn hóa cấu trúc thần chú:** Dịch trọn vẹn ngữ nghĩa từng vế tiếng Việt kèm phiên âm romaji đặt trong ngoặc đơn sau mỗi vế, không tự tiện chèn dấu gạch nối giữa các âm tiết.
-  - **Giữ từ ngữ thuần Việt, chính xác vị thế:** `最優先` dịch là *"ưu tiên hàng đầu"* thay vì *"ưu tiên cấp một"*; `蜂の巣をつついたような騒ぎ` dịch chuẩn thành ngữ *"nhốn nháo như ong vỡ tổ"*.
+  - **[13.1] Khẩu ngữ đời thường, gãy gọn trong tình huống cấp bách:** `薬で治るような様子じゃない` dịch mộc mạc: *"Trông không giống uống thuốc là sẽ khỏi đâu"*; `医者は質問が多いから嫌なんだ` dịch ngắn gọn, chân thật: *"Bác sĩ hay hỏi lắm..."* thay vì dịch dông dài sách vở.
+  - **[13.2] Độc thoại nội tâm dí dỏm, bộc trực:** Dùng khẩu ngữ thanh niên mộc mạc: *"Uầy, khỏe vãi...!"* thay vì dùng từ cảm thán sáo rỗng (*"khỏe dã man"*); cách diễn đạt dứt khoát *"Tôi đã khóc. Đau quá. Đau không chịu nổi."*, *"Đúng là không có cửa thắng"*.
+  - **[13.3] Chuẩn hóa cấu trúc thần chú:** Dịch trọn vẹn ngữ nghĩa từng vế tiếng Việt kèm phiên âm romaji đặt trong ngoặc đơn sau mỗi vế, không tự tiện chèn dấu gạch nối giữa các âm tiết.
+  - **[13.4] Giữ từ ngữ thuần Việt, chính xác vị thế:** `最優先` dịch là *"ưu tiên hàng đầu"* thay vì *"ưu tiên cấp một"*; `蜂の巣をつついたような騒ぎ` dịch chuẩn thành ngữ *"nhốn nháo như ong vỡ tổ"*.
 
 ---
 
@@ -410,11 +410,11 @@
   > "Ehehe."
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Khắc họa tính cách sinh vật mộc mạc, giàu sức gợi:** `態度がデカい` dịch là *"vênh váo nhất"* thay vì dịch sách vở *"trịch thượng"*; `好奇心旺盛` dịch gãy gọn là *"hiếu kỳ"*; `火を吹いて` dịch cực đắt là *"khè lửa"* thay vì "thổi lửa"; `のんびり屋` dịch là *"lề mề"*.
-  - **Xưng hô và ngữ khí trẻ con tự nhiên, đáng yêu:** Bé 1 tuổi xưng "con - chú", dùng từ cảm thán ngây thơ (`Ehehe`, `Uwa`, `Ể`) thay cho tiếng cười gượng gạo kiểu văn xuôi (`Hi hi`, `Ơ`); câu nhõng nhẽo mộc mạc *"nhớ chú lắm"* thay vì dịch phóng đại sáo rỗng (*"nhớ muốn chết luôn"*).
-  - **Bảo tồn trọn vẹn ngữ nghĩa gốc, tránh bôi chữ (Zero-Padding):** `スーッと血の気が引いた` dịch sát nghĩa chân thực là *"Máu trong người tôi lập tức lạnh ngắt"* thay vì lạm dụng thành ngữ sáo rỗng (*"Mặt cắt không còn một giọt máu"*); `確かな血の繋がりが見えた` dịch gãy gọn *"có thể nhìn thấy rõ mối liên hệ huyết thống"* thay vì bôi chữ (*"mối dây huyết thống không thể lẫn vào đâu được"*).
-  - **Bài trừ tiếng lóng mạng bỗ bã:** `爆速で` dịch là *"trong chớp mắt"*, tuyệt đối cấm dùng tiếng lóng thô (*"tốc độ bàn thờ"*); `鬼気迫る迫力は萎んだ` dịch mộc mạc *"khí thế dữ dội bỗng xẹp xuống"* thay vì tô vẽ (*"khí thế hừng hực bỗng chốc xẹp lép"*).
-  - **Giữ kính ngữ tinh tế & động từ cử chỉ mềm mại:** Lời dẫn chuyện của Kenshi chêm kính ngữ hóm hỉnh `Lam Phù Thủy-sama` (`青の魔女様`); động từ cử chỉ mềm mại, dịu dàng: *"duyên dáng nhún chào"* cho `挨拶カーテシー`, *"nhẹ nhàng gạt ra"* thay vì thô bạo *"gạt phắt"*.
+  - **[14.1] Khắc họa tính cách sinh vật mộc mạc, giàu sức gợi:** `態度がデカい` dịch là *"vênh váo nhất"* thay vì dịch sách vở *"trịch thượng"*; `好奇心旺盛` dịch gãy gọn là *"hiếu kỳ"*; `火を吹いて` dịch cực đắt là *"khè lửa"* thay vì "thổi lửa"; `のんびり屋` dịch là *"lề mề"*.
+  - **[14.2] Xưng hô và ngữ khí trẻ con tự nhiên, đáng yêu:** Bé 1 tuổi xưng "con - chú", dùng từ cảm thán ngây thơ (`Ehehe`, `Uwa`, `Ể`) thay cho tiếng cười gượng gạo kiểu văn xuôi (`Hi hi`, `Ơ`); câu nhõng nhẽo mộc mạc *"nhớ chú lắm"* thay vì dịch phóng đại sáo rỗng (*"nhớ muốn chết luôn"*).
+  - **[14.3] Bảo tồn trọn vẹn ngữ nghĩa gốc, tránh bôi chữ (Zero-Padding):** `スーッと血の気が引いた` dịch sát nghĩa chân thực là *"Máu trong người tôi lập tức lạnh ngắt"* thay vì lạm dụng thành ngữ sáo rỗng (*"Mặt cắt không còn một giọt máu"*); `確かな血の繋がりが見えた` dịch gãy gọn *"có thể nhìn thấy rõ mối liên hệ huyết thống"* thay vì bôi chữ (*"mối dây huyết thống không thể lẫn vào đâu được"*).
+  - **[14.4] Bài trừ tiếng lóng mạng bỗ bã:** `爆速で` dịch là *"trong chớp mắt"*, tuyệt đối cấm dùng tiếng lóng thô (*"tốc độ bàn thờ"*); `鬼気迫る迫力は萎んだ` dịch mộc mạc *"khí thế dữ dội bỗng xẹp xuống"* thay vì tô vẽ (*"khí thế hừng hực bỗng chốc xẹp lép"*).
+  - **[14.5] Giữ kính ngữ tinh tế & động từ cử chỉ mềm mại:** Lời dẫn chuyện của Kenshi chêm kính ngữ hóm hỉnh `Lam Phù Thủy-sama` (`青の魔女様`); động từ cử chỉ mềm mại, dịu dàng: *"duyên dáng nhún chào"* cho `挨拶カーテシー`, *"nhẹ nhàng gạt ra"* thay vì thô bạo *"gạt phắt"*.
 
 ---
 
@@ -424,7 +424,7 @@
 
 *Phân cảnh đối chiếu trực tiếp giữa trường hợp BẮT BUỘC KHÓA NHỊP 1:1 (câu trần thuật giao chiến) và 3 trường hợp ĐƯỢC PHÉP ĐIỀU CHỈNH NHỊP để thoát dịch máy.*
 
-### A. Trường hợp CẤM ĐỔI NHỊP (Khóa nhịp câu trần thuật hành động đơn giản)
+### A. [15A] Trường hợp CẤM ĐỔI NHỊP (Khóa nhịp câu trần thuật hành động đơn giản)
 
 - **Bản gốc (JP) - Chương 48 (L170 - L174):**
   > 空中戦では竜の魔女に一日の長があった。木和田は追いつけない上に、曲芸飛行のような軌道で飛び器用に背後に吐いてくるブレスを避けるために負担を強いられた。
@@ -445,15 +445,15 @@
 
 ---
 
-### B. Ba trường hợp ĐƯỢC PHÉP ĐIỀU CHỈNH NHỊP (Khi câu gốc thực sự khó diễn đạt tự nhiên)
+### B. [15B] Ba trường hợp ĐƯỢC PHÉP ĐIỀU CHỈNH NHỊP (Khi câu gốc thực sự khó diễn đạt tự nhiên)
 
-1. **Chuỗi thể `て` xâu chuỗi quá dài (Chained Te-form Splitting - Mục 4):**
+1. **[15B.1] Chuỗi thể `て` xâu chuỗi quá dài (Chained Te-form Splitting - Mục 4.1):**
    - *Gốc JP:* `社会人になってから...耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもり...`
    - *Lý do tách câu:* Câu ghép 4 vế nối nhau bằng thể `て` nếu dịch 1 câu tiếng Việt sẽ ngạt thở và lặp từ. Tách làm 2 câu ở ranh giới nguyên nhân lớn: *(1) Thất bại ngoài xã hội $\rightarrow$ (2) Hậu quả sức khỏe & về Okutama ở ẩn*.
-2. **Mệnh đề định ngữ đứng trước quá dài (Left-branching Complex Clause - Mục 1):**
+2. **[15B.2] Mệnh đề định ngữ đứng trước quá dài (Left-branching Complex Clause - Mục 1.2):**
    - *Gốc JP:* `二年半かけて解凍しなきゃならん大氷河をたった一発の魔法で創り出した青の魔女は...`
    - *Lý do đảo trật tự:* Tiếng Việt bổ ngữ đứng sau. Đưa tiền đề hành động phi lý (`tạo ra khối băng bắt rã đông hai năm rưỡi...`) lên đầu câu làm nền, rồi chốt hạ cảm thán (`Lam Phù Thủy là cái quái gì thế`) ở cuối câu.
-3. **Độc thoại cụt lột tả tính cách / Trọng tâm cảm xúc (Staccato Thought Fragments - Mục 11, 12):**
+3. **[15B.3] Độc thoại cụt lột tả tính cách / Trọng tâm cảm xúc (Staccato Thought Fragments - Mục 11.1, 12.1):**
    - *Gốc JP:* `白鴉からしてみれば至極当然、アホの極みである。`
    - *Lý do giữ câu cụt:* Tách thành câu cụt 5 chữ: *"Ngu hết phần thiên hạ."* Giữ trọn sự lạnh lùng, dứt khoát của nhân vật thay vì dịch bôi chữ thành câu đầy đủ chủ-vị.
 
@@ -487,8 +487,8 @@
   > "Kế hoạch lấy Kei làm mồi nhử rất hiệu quả. Nhưng cô bé mới có mười lăm tuổi thôi."
 
 ### Bài học rút ra
-1. **Khẩu ngữ phản biện đanh thép:** Thoại tranh luận phải dứt khoát, dùng từ ngữ trực diện đời thường (`ngài còn yên tâm cái gì vậy?`, `ngài vừa đi trên dây đấy`), không bồi thêm từ đệm khách sáo dài dòng.
-2. **Khóa chặt danh xưng theo bản chất tình huống:** Trong tình huống phê phán việc đẩy trẻ em vào nguy hiểm, việc dùng `cô bé` (`あの子はまだ１５歳の女の子です`) mang sức nặng đạo đức và tính phê phán mạnh hơn hẳn cách xưng hô thân mật chung chung.
+1. **[16.1] Khẩu ngữ phản biện đanh thép:** Thoại tranh luận phải dứt khoát, dùng từ ngữ trực diện đời thường (`ngài còn yên tâm cái gì vậy?`, `ngài vừa đi trên dây đấy` cho `危うい橋を渡っていました`), không bồi thêm từ đệm khách sáo dài dòng.
+2. **[16.2] Khóa chặt danh xưng theo bản chất tình huống:** Trong tình huống phê phán việc đẩy trẻ em vào nguy hiểm, việc dùng `cô bé` (`あの子はまだ１５歳の女の子です`) mang sức nặng đạo đức và tính phê phán mạnh hơn hẳn cách xưng hô thân mật chung chung.
 
 ---
 
@@ -496,7 +496,7 @@
 
 *Phân cảnh đối chiếu kỹ thuật xử lý văn phong giải thích lý thuyết và trần thuật nghiên cứu: phân biệt rõ các trường hợp ĐƯỢC PHÉP đổi nhịp/đảo vế để câu tiếng Việt tự nhiên và các trường hợp NÊN GIỮ NGUYÊN 1:1 theo nguyên tác.*
 
-### A. Trường hợp ĐƯỢC PHÉP đổi nhịp & đảo cấu trúc
+### A. [17A] Trường hợp ĐƯỢC PHÉP đổi nhịp & đảo cấu trúc
 
 - **Bản gốc (JP) - Chương 56:**
   > 変異学科は特別目立つ成果を上げていなかったが、成果に繋がっていないだけで、ずーっと地道にデータ蓄積をしていた。
@@ -509,11 +509,11 @@
   > Cũng chưa rõ liệu việc gia tăng ma lực có giới hạn tối đa hay không, tức là liệu có một ngưỡng trần mà tại đó sự phát triển sẽ dừng lại và không thể tăng thêm được nữa hay không.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Tách vế nhượng bộ kẹp giữa (`～だけで`) ra cuối câu:** Khi câu JP kẹp một vế nhượng bộ ở giữa (`nhưng chỉ là chưa dẫn tới kết quả thôi, chứ...`), tách vế đó thành một câu riêng ở cuối (`Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.`) giúp vế chính liền mạch và nhấn mạnh rõ sự kiên trì.
-  - **Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ:** Tách định ngữ nhánh trái (`Sau cuộc tranh chấp với Khoa Y học Ma pháp,`) lên đầu câu làm nền, đồng thời lặp lại chủ ngữ `tử tù` ở vế triệu chứng thay vì bỏ trống chủ ngữ.
-  - **Đưa động từ nhận định (`まだ分かっていない`) lên đầu câu giải thích dài:** Với câu dài có giải thích `つまり...`, đưa `Cũng chưa rõ liệu...` lên đầu câu giúp người đọc nắm ngay trọng tâm thay vì phải đợi đến cuối câu.
+  - **[17A.1] Tách vế nhượng bộ kẹp giữa (`成果に繋がっていないだけで...`) ra cuối câu:** Khi câu JP kẹp một vế nhượng bộ ở giữa (`nhưng chỉ là chưa dẫn tới kết quả thôi, chứ...`), tách vế đó thành một câu riêng ở cuối (`Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.`) giúp vế chính liền mạch và nhấn mạnh rõ sự kiên trì.
+  - **[17A.2] Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ (`魔法医学科との取り合いの末に獲得した死刑囚を...`):** Tách định ngữ nhánh trái (`Sau cuộc tranh chấp với Khoa Y học Ma pháp,`) lên đầu câu làm nền, đồng thời lặp lại chủ ngữ `tử tù` ở vế triệu chứng thay vì bỏ trống chủ ngữ.
+  - **[17A.3] Đưa động từ nhận định (`魔力の増大に上限があるかどうか...まだ分かっていない`) lên đầu câu giải thích dài:** Với câu dài có giải thích `つまり...`, đưa `Cũng chưa rõ liệu...` lên đầu câu giúp người đọc nắm ngay trọng tâm thay vì phải đợi đến cuối câu.
 
-### B. Trường hợp NÊN GIỮ NGUYÊN trật tự & nhịp 1:1
+### B. [17B] Trường hợp NÊN GIỮ NGUYÊN trật tự & nhịp 1:1
 
 - **Bản gốc (JP) - Chương 56:**
   > 瞑想講師として大学に招聘された高僧は一発で瞑想状態に入り、何一つ脳障害を負う事なく、ケロリとして魔力を増大させた。
@@ -524,7 +524,7 @@
   > Nghĩ đến thôi đã thấy phấn khích rồi.
 
 - **Điểm sáng người dịch cần học tập:**
-  - **Giữ đúng trật tự 3 vế đã thuận chiều thời gian:** Khi câu gốc liệt kê trình tự rõ ràng (*vào thiền ➔ không bị tổn thương não ➔ tăng ma lực*), tuyệt đối không tự ý đảo vế 3 lên trước vế 2 hoặc dùng khẩu ngữ suồng sã (`tỉnh bơ`) làm lệch sắc thái trang trọng của nhân vật.
-  - **Giữ nguyên nhịp câu cảm thán ngắn cuối đoạn:** `胸が熱くなる。` dịch gọn thành `Nghĩ đến thôi đã thấy phấn khích rồi.`, không tự ý thêm cụm `trong lòng` thừa thãi.
+  - **[17B.1] Giữ đúng trật tự 3 vế đã thuận chiều thời gian (`瞑想講師として大学に招聘された高僧は...`):** Khi câu gốc liệt kê trình tự rõ ràng (*vào thiền ➔ không bị tổn thương não ➔ tăng ma lực*), tuyệt đối không tự ý đảo vế 3 lên trước vế 2 hoặc dùng khẩu ngữ suồng sã (`tỉnh bơ`) làm lệch sắc thái trang trọng của nhân vật.
+  - **[17B.2] Giữ nguyên nhịp câu cảm thán ngắn cuối đoạn (`胸が熱くなる`):** Dịch gọn thành `Nghĩ đến thôi đã thấy phấn khích rồi.`, không tự ý thêm cụm `trong lòng` thừa thãi.
 
 ---

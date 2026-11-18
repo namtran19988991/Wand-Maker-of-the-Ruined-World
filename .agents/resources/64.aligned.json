@@ -1,0 +1,211 @@
+{
+  "chapter": "64",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "64　黒船来航",
+      "vi_text": "# Chương 64: Tàu Đen cập cảng"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "「いいか？　殺すなよ。絶対殺すなよ。フリじゃないぞ。何があっても殺すな」\n\n「分かった、分かった」\n\nしつこく念押しをしてくる未来視の魔法使いに、青の魔女はうんざりして答えた。\n\n黒船来航当日。港区の商館を急遽改造して作られた迎賓館で、東京魔女集会は最後の打ち合わせをしていた。\n\nアメリカ国旗を掲げる黒船は四隻やってくる。江戸末期、嘉永６年に来航した黒船と同程度の船だとすれば、乗組員は600～1000名。大多数は水夫で、実際に国交に携わる要人は2～10名程度と目される。",
+      "vi_text": "\"Nghe rõ chưa? Đừng có giết đấy. Tuyệt đối đừng có giết đấy. Không phải nói đùa đâu. Có chuyện gì xảy ra cũng đừng giết.\"\n\n\"Biết rồi, biết rồi.\"\n\nTrước Tiên Tri Pháp Sư cứ dai dẳng dặn đi dặn lại, Lam Phù Thủy ngán ngẩm trả lời.\n\nNgày Tàu Đen cập cảng. Tại nhà khách được gấp rút cải tạo từ một thương quán ở quận Minato, Hội Đồng Phù Thủy Tokyo đang họp bàn lần cuối.\n\nCó bốn chiếc Tàu Đen treo quốc kỳ Mỹ tiến tới. Nếu là tàu có quy mô tương đương với Tàu Đen từng cập cảng vào năm Kaei thứ 6 cuối thời Edo, thủy thủ đoàn sẽ khoảng 600 đến 1.000 người. Đại đa số là thủy thủ, còn nhân vật quan trọng thực sự phụ trách ngoại giao được cho là khoảng 2 đến 10 người."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "対して、日本は10名で出迎える（もちろん表に出ない料理人やホテルマンなどを入れればもっと多い）。\n\n魔女集会を代表して、目玉の魔女。\n\n通訳として、大日向慧。\n\n護衛として、青の魔女。\n\n残り７名は各地の警備隊から選抜された儀仗兵だ。全員正装で、魔法杖ワンドを持ち、御守りアミュレットをつけ、蜘蛛糸と鉄鋼羊ウールで織られた軍服に身を包んでいる。",
+      "vi_text": "Đổi lại, phía Nhật Bản ra đón với 10 người (tất nhiên nếu tính cả đầu bếp hay nhân viên khách sạn không lộ diện thì còn nhiều hơn).\n\nĐại diện cho Hội Đồng Phù Thủy là Mục Ngọc Phù Thủy.\n\nThông dịch viên là Ohinata Kei.\n\nHộ vệ là Lam Phù Thủy.\n\n7 người còn lại là lính tiêu binh được tuyển chọn từ Đội cảnh vệ các nơi. Toàn bộ đều mặc lễ phục chỉnh tề, cầm trượng phép, đeo bùa hộ mệnh, khoác trên người bộ quân phục dệt từ tơ nhện và lông Cừu Thép."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "目玉の魔女は流石に国家代表は自分には荷が重いと言い、未来視の魔法使いに代表を任せようとしたのだが、未来視の魔法使いに万が一があっては大事である。未来視の魔法使いが裏に控え、目玉の魔女が表に出る形が一番良い。\n\n目玉の魔女は吸血の魔法使いがいない事を心底惜しみながら、今は気休めの胃薬を飲み青い顔で迎賓館控室の隅の椅子に腰かけている。\n\n「大日向くん。頼むぞ、いざという時は青の魔女を止めてくれ。使節を殺したら酷い事になる」\n\n「大丈夫です。任せて下さい」\n\nオコジョ耳にオコジョ尻尾の少女がこの場の誰よりしっかりした様子で頷き、未来視の魔法使いは安堵する。自分より大日向教授が信頼されている様子なのを見て、青の魔女はモヤモヤした気持ちになった。",
+      "vi_text": "Mục Ngọc Phù Thủy nói quả thực làm đại diện quốc gia thì quá sức với mình, và định giao việc đại diện cho Tiên Tri Pháp Sư, nhưng nhỡ Tiên Tri Pháp Sư có bề gì thì sẽ là chuyện lớn. Cách tốt nhất là Tiên Tri Pháp Sư lui về hậu trường, còn Mục Ngọc Phù Thủy ra mặt.\n\nMục Ngọc Phù Thủy thật lòng tiếc nuối vì không còn Hấp Huyết Pháp Sư ở đây, hiện giờ đang uống thuốc đau dạ dày cho đỡ lo rồi ngồi trên chiếc ghế ở góc phòng chờ của nhà khách với gương mặt tái xanh.\n\n\"Ohinata-kun. Nhờ cháu đấy, khi có biến hãy cản Lam Phù Thủy lại giúp chú. Giết sứ giả là mọi chuyện sẽ tệ lắm đấy.\"\n\n\"Không sao đâu ạ. Chú cứ giao cho cháu.\"\n\nCô bé có đôi tai và chiếc đuôi chồn tuyết gật đầu với vẻ chững chạc hơn bất kỳ ai ở đây, khiến Tiên Tri Pháp Sư nhẹ nhõm. Thấy Giáo sư Ohinata còn được tin tưởng hơn cả mình, Lam Phù Thủy cảm thấy bứt rứt khó chịu."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "青の魔女は、もちろん必要とあれば殺しを厭わない。例え相手がアメリカ合衆国国家代表使節であってもだ。\n\nしかし未来視が視た未来では、終始和やかに進む会談の途中で、唐突に青の魔女が使節を殺すらしい。殺してしまうと、黒船で待機していたアメリカ側の魔女や魔法使いが全員出てきて、日米戦争が勃発する。\n\n不可解な未来だった。\n\n青の魔女は決して無差別殺人鬼ではない。人を殺める時は相応の理由がある。物腰柔らかだという友好使節が青の魔女に突然の殺人を決意させる何かをするとは考えにくい。\n\nだが、実際にそれは起こるのだ。",
+      "vi_text": "Lam Phù Thủy tất nhiên không ngại giết chóc nếu cần thiết. Dù đối phương có là sứ giả đại diện quốc gia của Hợp chủng quốc Hoa Kỳ đi nữa.\n\nThế nhưng trong tương lai mà Tiên Tri nhìn thấy, giữa cuộc hội đàm diễn ra ôn hòa từ đầu đến cuối, Lam Phù Thủy đột ngột giết chết sứ giả. Một khi giết chết họ, toàn bộ phù thủy và pháp sư phía Mỹ đang chờ trên Tàu Đen sẽ kéo ra, và chiến tranh Nhật - Mỹ bùng nổ.\n\nĐó là một tương lai khó hiểu.\n\nLam Phù Thủy tuyệt đối không phải kẻ sát nhân bừa bãi. Khi cô giết người đều có lý do tương xứng. Khó mà nghĩ được rằng một sứ giả hữu nghị có thái độ nhã nhặn lại làm điều gì đó khiến Lam Phù Thủy đột ngột quyết định giết người.\n\nThế nhưng, chuyện đó thực sự sẽ xảy ra."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "会談そのものを中止する案もあったが、青の魔女が殺しを即決する何かの正体を突き止めるためにも、決行する運びとなっている。\n\n来航直前になっても何の知らせも無いが、黒船は東京湾に入る前と入った後に汽笛を鳴らしている。奇襲・強襲の意図は見られない。\n\nここまで接近しているのに先ぶれが無いという事は、水面を走ったり、使い魔を飛ばしたり、自身が空を飛んだりできる魔女魔法使いはいないようだ。\n\n一同が迎賓館控室で最後の打ち合わせを続けていると、伝令が入室してきて敬礼し、緊張を滲ませ言った。\n\n「報告します。黒船からボートが降ろされ、あちらの伝令が船舶四隻の接岸許可を求めてきました。アメリカ合衆国の友好使節であるとの事です」",
+      "vi_text": "Cũng đã có phương án hủy bỏ luôn cuộc hội đàm, nhưng để làm rõ chân tướng thứ khiến Lam Phù Thủy lập tức quyết định giết người, họ vẫn quyết định tiến hành.\n\nDù sát lúc cập cảng vẫn không có thông báo nào, nhưng Tàu Đen đã kéo còi hơi trước và sau khi tiến vào vịnh Tokyo. Không thấy có ý đồ tập kích bất ngờ hay tấn công cưỡng bức.\n\nĐã tiếp cận đến mức này mà vẫn không có tin báo trước, nghĩa là bên đó có vẻ không có phù thủy hay pháp sư nào biết chạy trên mặt nước, thả sử ma bay đi, hay tự mình bay trên trời.\n\nKhi cả nhóm đang tiếp tục họp bàn lần cuối trong phòng chờ nhà khách, người truyền tin bước vào chào kiểu nhà binh rồi căng thẳng nói.\n\n\"Báo cáo. Tàu Đen đã hạ xuồng, người truyền tin của phía bên kia xin phép cho bốn chiếc tàu được cập bến. Họ nói mình là phái đoàn hữu nghị của Hợp chủng quốc Hoa Kỳ.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "「来たか。予定通り、第一から第四埠頭に案内してくれ」\n\n「了解」\n\n伝令は再び敬礼して去る。\n\n未来視の魔法使いは最後に再び青の魔女に「絶対に殺すな」と念押しし、迎賓館から通りを一つ挟んだ待機所に移動する。青の魔女は大日向教授に頷き、胃のあたりをおさえて顔色を悪くしている目玉の魔女を励まし、アメリカの使節を出迎えに埠頭に向かった。\n\n黒船からタラップで降りてきたのは、一人の男と一人の二足歩行巨大鼠だった。",
+      "vi_text": "\"Đến rồi à. Cứ theo kế hoạch, dẫn họ vào từ bến cảng số 1 đến số 4 đi.\"\n\n\"Rõ.\"\n\nNgười truyền tin chào lần nữa rồi rời đi.\n\nCuối cùng, Tiên Tri Pháp Sư lại dặn kỹ Lam Phù Thủy một lần nữa là \"tuyệt đối đừng giết\", rồi di chuyển sang điểm chờ cách nhà khách một con đường. Lam Phù Thủy gật đầu với Giáo sư Ohinata, động viên Mục Ngọc Phù Thủy đang ôm vùng bụng với sắc mặt kém tươi, rồi tiến ra bến cảng để đón phái đoàn Mỹ.\n\nBước xuống từ Tàu Đen qua cầu thang cập mạn là một người đàn ông và một con chuột khổng lồ đi bằng hai chân."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "二人とも人間ではあり得ない魔力量を隠そうともしていない。魔法使いだ。\n\n生々しくリアルな人間サイズ直立歩行の鼠といった風貌の一人はカッチリしたスーツを着ていて、サングラスをかけている。男性のようだ。\n\nもう一人の男は、一目見た瞬間に青の魔女の神経を酷く逆撫でした。隣で目玉の魔女も息を飲んだのが聞こえる。\n\n二十歳前後に見えるその男は、金髪碧眼の非常に整った顔立ちをしていた。顔が良く優しい女子の理想の美男子をイメージすればこうなる、という美の神が手掛けたが如き容貌だ。そして、耳は長く尖ったいわゆるエルフ耳だった。\n\n金髪碧眼のエルフ耳男には悪い思い出しかない。外見年齢は子供と大人の差があるが、顔立ちもどこか似ている。入間の魔法使いと同種族なのだろう。",
+      "vi_text": "Cả hai người đều không hề có ý định che giấu lượng ma lực không thể có ở con người. Họ là pháp sư.\n\nNgười có ngoại hình giống hệt một con chuột sống động như thật to cỡ con người và đi thẳng đứng đang mặc một bộ vest chỉnh tề, đeo kính râm. Có vẻ là nam giới.\n\nNgười đàn ông còn lại, ngay khoảnh khắc vừa nhìn thấy đã khiến Lam Phù Thủy gai mắt dữ dội. Cô cũng nghe thấy tiếng Mục Ngọc Phù Thủy ở bên cạnh nín thở.\n\nNgười đàn ông trông trạc hai mươi tuổi đó có gương mặt rất cân đối với mái tóc vàng và đôi mắt xanh. Đó là diện mạo như thể do thần sắc đẹp tạo ra, kiểu nếu hình dung về một chàng trai đẹp lý tưởng vừa ưa nhìn vừa dịu dàng của các cô gái thì sẽ ra đúng như vậy. Hơn nữa, đôi tai của hắn dài và nhọn, chính là cái gọi là tai Elf.\n\nVới gã đàn ông tóc vàng mắt xanh tai Elf, cô chỉ toàn ký ức tồi tệ. Tuổi tác bề ngoài tuy có sự khác biệt giữa trẻ con và người lớn, nhưng đường nét khuôn mặt cũng có nét giống nhau. Chắc là cùng chủng tộc với Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "青の魔女は今すぐ本国へ叩き返してやりたくなったが、ぐっと堪える。\n\n種族で性格は決まらない。荒瀧組の組長は自分と同族だったが、自分とまるで違った。未来視が「大丈夫だ、殺すな」とあれほど言うのなら、入間と同種族なだけで本当に友好的な使節なのだろう。\n\n未来視は友好を装っていた入間の魔法使いにまんまと騙された経歴があるので、完全には信じられないが。\n\n青の魔女は不審を隠しきれない目でエルフ男を見てしまったが、エルフ男の方は自分を初めて見る男がよくする目で見てきた。\n\nつまり、見惚れたのを隠し切れていなかった。",
+      "vi_text": "Lam Phù Thủy chỉ muốn đánh đuổi hắn về nước ngay lập tức, nhưng cố nén lại.\n\nTính cách không được quyết định bởi chủng tộc. Tổ trưởng Băng Arataki cũng cùng tộc với cô, nhưng lại khác cô hoàn toàn. Nếu Tiên Tri đã nói \"Không sao đâu, đừng giết\" đến mức đó, thì hẳn hắn chỉ cùng chủng tộc với Iruma thôi chứ thực sự là một sứ giả hữu nghị.\n\nCó điều Tiên Tri từng có chiến tích bị Pháp sư vùng Iruma giả vờ hữu nghị lừa dễ dàng, nên cũng không thể tin tưởng hoàn toàn được.\n\nLam Phù Thủy lỡ nhìn gã đàn ông Elf bằng ánh mắt không giấu nổi vẻ nghi ngờ, nhưng phía gã đàn ông Elf lại nhìn cô bằng ánh mắt mà đàn ông lần đầu gặp cô thường hay có.\n\nNói cách khác, hắn không giấu nổi vẻ nhìn cô say đắm."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "しかしエルフ男はすぐに我に返り、目玉の魔女と青の魔女を見比べた後、少し迷って青の魔女に手を差し伸べた。\n\n『初めまして。僕はアメリカ合衆国国防省魔王対策部隊総隊長、コンラッド・ウィリアムズ。お会いできて光栄です、青の魔女。貴女の話は地獄のWitch of魔女 Hellから聞いています』\n\n『お会いできて光栄です。青の魔女です』\n\n青の魔女は一部聞き取れない英語があったが、とりあえず練習してきた定型文で返答し、差し出された手を取り握手した。\n\n地獄の魔女、という単語が聞こえたので、青の魔女はアメリカの事情のいくらかを理解できた。",
+      "vi_text": "Nhưng gã đàn ông Elf nhanh chóng lấy lại tinh thần, sau khi nhìn so sánh giữa Mục Ngọc Phù Thủy và Lam Phù Thủy, hắn hơi phân vân một chút rồi đưa tay ra trước mặt Lam Phù Thủy.\n\n\"Rất hân hạnh được gặp mặt. Tôi là Tổng đội trưởng Đội đối phó Ma Vương thuộc Bộ Quốc phòng Hợp chủng quốc Hoa Kỳ, Conrad Williams. Thật vinh dự khi được gặp cô, Lam Phù Thủy. Tôi đã nghe Địa Ngục Phù Thủy (Witch of Hell) kể về cô.\"\n\n\"Rất vinh dự được gặp anh. Tôi là Lam Phù Thủy.\"\n\nLam Phù Thủy có một vài từ tiếng Anh không nghe rõ, nhưng trước mắt cứ đáp lại bằng câu mẫu đã luyện tập từ trước, rồi nắm lấy bàn tay đang chìa ra để bắt tay.\n\nVì nghe được cụm từ Địa Ngục Phù Thủy, nên Lam Phù Thủy đã hiểu được phần nào tình hình của phía Mỹ."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "地獄の魔女は苦難に喘ぐ人々を助けるために旅に出た。もう三年近く前になる。旅の果てにアメリカに流れ着き、彼らに東京魔女集会について語ったのだろう。\n\n奇縁ではあるが、地獄の魔女の情報があったのならば納得がいく。どこに生存者のコミュニティがあるのか分からなければ、遥々太平洋を越えピンポイントで東京に来るのはおかしい。前文明の首都だからといってそこに生存者がいる保証はどこにもない。\n\n握手で手を握られっぱなしのまま青の魔女が納得していると、大日向教授が控え目に話に入って来た。コンラッドと名乗った魔法使いは手を離し、大日向教授と軽く握手をする。\n\n『初めまして。私は大日向慧、通訳です。こちらは青の魔女、護衛と警備を担当する者です。そして彼女が目玉の魔女、日本の生存者コミュニティ代表です』「目玉の魔女さん、挨拶を」\n\n「え、ええ。えーっと……」『お会いできて光栄です。目玉の魔女です』",
+      "vi_text": "Địa Ngục Phù Thủy đã lên đường chu du để cứu giúp những người dân đang chịu cảnh khốn khó. Tính ra cũng đã gần ba năm trước. Hẳn là cuối chuyến hành trình, cô ta đã đặt chân tới Mỹ và kể cho họ nghe về Hội Đồng Phù Thủy Tokyo.\n\nTuy là mối duyên kỳ lạ, nhưng nếu có thông tin từ Địa Ngục Phù Thủy thì mọi chuyện đều hợp lý. Nếu không biết cộng đồng người sống sót nằm ở đâu, việc vượt Thái Bình Dương xa xôi rồi nhắm chuẩn xác vào Tokyo để tới là rất kỳ quặc. Dù có là thủ đô của nền văn minh trước thì cũng không có gì đảm bảo ở đó còn người sống sót.\n\nTrong lúc Lam Phù Thủy đang hiểu ra vấn đề khi tay vẫn bị nắm chặt không buông từ cú bắt tay, Giáo sư Ohinata dè dặt xen vào cuộc trò chuyện. Pháp sư tự xưng là Conrad buông tay ra rồi bắt tay nhẹ với Giáo sư Ohinata.\n\n\"Rất hân hạnh được gặp mặt. Tôi là Ohinata Kei, thông dịch viên. Vị này là Lam Phù Thủy, người phụ trách hộ vệ và cảnh giới. Còn cô ấy là Mục Ngọc Phù Thủy, đại diện cộng đồng người sống sót của Nhật Bản.\" \"Mục Ngọc Phù Thủy-san, mời cô chào hỏi ạ.\"\n\n\"À, ừm. Ờ thì...\" \"Rất vinh dự được gặp anh. Tôi là Mục Ngọc Phù Thủy.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "『はい。こちらこそお会いできて嬉しいです。アメリカ合衆国国防省魔王対策部隊総隊長、コンラッド・ウィリアムズです。皆さんとても英語がお上手ですね』\n\nコンラッドはにっこりと微笑んだ。黙って直立不動の姿勢を取っていた儀仗隊のうち女性二人が高い顔面偏差値に耐えきれず目を逸らし、両隣の儀仗兵にこっそり足先を踏まれた。\n\n『グレン、通訳の必要は無さそうだよ』\n\n「ヨカッタ。ワタシの日本語、上手でナイ。あなたに通訳オネガイしますでイイですか？」\n\nコンラッドに言われ、スーツにサングラスの鼠人間は大日向教授に伺いを立てる。外国鈍りがかなり出ているが意味が完璧に伝わる上手な日本語を聞き、大日向教授は笑顔で頷いた。",
+      "vi_text": "\"Vâng. Tôi cũng rất vui được gặp cô. Tôi là Tổng đội trưởng Đội đối phó Ma Vương thuộc Bộ Quốc phòng Hợp chủng quốc Hoa Kỳ, Conrad Williams. Mọi người đều nói tiếng Anh giỏi quá nhỉ.\"\n\nConrad mỉm cười tươi tắn. Trong đội tiêu binh đang im lặng đứng nghiêm bất động, có hai cô gái không chịu nổi nhan sắc quá mức xuất chúng đó nên lỡ quay mặt đi chỗ khác, liền bị các lính tiêu binh đứng hai bên lén giẫm lên mũi chân.\n\n\"Glenn, xem ra không cần thông dịch đâu.\"\n\n\"May quá. Tiếng Nhật của tôi, không được giỏi. Nhờ cô thông dịch giúp có được không?\"\n\nNghe Conrad nói vậy, người chuột mặc vest đeo kính râm quay sang hỏi ý Giáo sư Ohinata. Nghe thứ tiếng Nhật tuy nặng giọng nước ngoài nhưng truyền đạt hoàn hảo ý nghĩa và rất sành sỏi đó, Giáo sư Ohinata mỉm cười gật đầu."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "『大丈夫ですよ。お任せ下さい』\n\n『有り難う。私はグレン・グレイリング。国防省魔王対策部隊斥候隊長です。既にお察しと思われますが、変異者mutantです。お見知り置きを』\n\n『変異者mutantというのは元々静電気体質だった人という認識でよろしいですか？』\n\n『？　ああ、失礼しました。その通りです。こちらでは魔女witchと魔法使いsorcererでしたね。そちらに合わせて喋るようにします』\n\n大日向教授とグレンは数分ひそひそ早口で話し合い、グレムリン災害後に新しくできた語彙についてすり合わせてから離れた。",
+      "vi_text": "\"Không vấn đề gì đâu ạ. Cứ giao cho tôi.\"\n\n\"Cảm ơn cô. Tôi là Glenn Grayling. Đội trưởng Đội trinh sát thuộc Đội đối phó Ma Vương của Bộ Quốc phòng. Chắc mọi người cũng đoán ra rồi, tôi là người biến dị (mutant). Rất mong được làm quen.\"\n\n\"Người biến dị (mutant) ở đây hiểu là người vốn mang thể chất tĩnh điện có đúng không ạ?\"\n\n\"? À, tôi thất lễ rồi. Đúng như vậy. Bên này gọi là phù thủy (witch) và pháp sư (sorcerer) đúng không nhỉ. Tôi sẽ nói theo cách gọi của bên cô.\"\n\nGiáo sư Ohinata và Glenn thì thầm trao đổi nhanh với nhau vài phút, thống nhất về các từ vựng mới xuất hiện sau thảm họa Gremlin rồi mới tách ra."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "同時通訳の準備が整ったので、一行は儀仗兵の先導で迎賓館に向かう。\n\n歩道にはカラーコーンと紐で仕切りが作られ、押し合いへし合いしてアメリカの使節を見物しようとする野次馬達を警備隊が厳しく監視している。\n\nコンラッドとグレンは愛想よく民衆に手を振って応えた。コンラッドが手を振れば女性から黄色い声が上がり、グレンが手を振ると民衆の一部から熱狂的な声が上がる。\n\n一同は何事もなく迎賓館に到着し、防音性に優れた小会議室で早速会談を行う事になった。\n\nテーブルを挟んでアメリカ代表と日本代表が向かい合い、簡単な社交儀礼的挨拶のあと会談が始まる。",
+      "vi_text": "Vì công tác chuẩn bị thông dịch song song đã xong xuôi, cả đoàn đi theo sự dẫn đường của lính tiêu binh tiến về nhà khách.\n\nTrên vỉa hè được dựng rào chắn bằng cọc tiêu nhựa và dây thừng, Đội cảnh vệ đang giám sát nghiêm ngặt đám người hiếu kỳ chen lấn xô đẩy nhau để hóng xem phái đoàn Mỹ.\n\nConrad và Glenn niềm nở vẫy tay đáp lại người dân. Khi Conrad vẫy tay là các cô gái lại reo hò chói tai, còn khi Glenn vẫy tay thì một bộ phận người dân lại hò reo cuồng nhiệt.\n\nCả đoàn đến nhà khách mà không xảy ra sự cố gì, và lập tức tiến hành hội đàm tại một phòng họp nhỏ có khả năng cách âm tốt.\n\nĐại diện Mỹ và đại diện Nhật Bản ngồi đối diện nhau qua chiếc bàn, sau vài lời chào hỏi xã giao ngắn gọn, cuộc hội đàm bắt đầu."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "『地獄の魔女から東京魔女集会について聞いています。大変な実力者が揃っている大規模生存者コミュニティなのだそうですね。話には聞いていましたが、実際にこうして訪れると話以上だとよく分かりました。是非、皆さんのお力をお借りしたい』\n\n『コンラッド。話の前に……』\n\n『ああそうだった。我々の友好を示すため、贈り物を用意しました。手付というわけでは無いので遠慮なく受け取って下さい』\n\nコンラッドの言葉と共に、グレンの腹袋からにょきっと巨大な箱が出てきた。グレンは蓋を開け、中に詰まった銀色のインゴットを見せる。\n\n『銀が５トン。プラチナが２トンあります。何かと入用でしょうから。お役立て下さい』",
+      "vi_text": "\"Tôi đã nghe Địa Ngục Phù Thủy kể về Hội Đồng Phù Thủy Tokyo. Nghe nói đây là một cộng đồng người sống sót quy mô lớn quy tụ những người có thực lực rất đáng gờm. Dù đã được nghe kể, nhưng thực sự đặt chân đến đây thế này tôi mới hiểu rõ nơi này còn vượt xa lời đồn. Nhất định rất mong được mượn sức của mọi người.\"\n\n\"Conrad. Trước khi vào chuyện chính...\"\n\n\"À đúng rồi. Để thể hiện thiện chí hữu nghị của chúng tôi, chúng tôi có chuẩn bị quà tặng. Đây không phải tiền đặt cọc gì đâu nên xin cứ tự nhiên nhận lấy.\"\n\nCùng với lời nói của Conrad, một chiếc hộp khổng lồ bất ngờ nhô ra từ túi bụng của Glenn. Glenn mở nắp hộp, để lộ những thỏi kim loại màu bạc xếp chật cứng bên trong.\n\n\"Có 5 tấn bạc. Và 2 tấn bạch kim. Chắc hẳn bên cô cũng có nhiều việc cần dùng đến. Xin hãy sử dụng cho hữu ích.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "『？　はい。ありがとうございます』\n\n『…………？』\n\n目玉の魔女はまるで素晴らしい物であるかのように貴金属を贈られ困惑するが、礼儀として礼を言った。\n\nグレンも反応が薄い日本側に困惑したが、ひとまず贈呈は済んだ。日本からも魔法杖、黄金鷹入りのケージと埋め込み用グレムリン、ダイダラボッチの外皮で作られたコート、望む夢を見られる魔法の入眠剤が返される。\n\nアメリカ使節は特に魔法杖に大きな興味を示した様子だった。だが、ひとまず贈答品交換はおいておき、アメリカ側からの事情説明が行われた。",
+      "vi_text": "\"? Vâng. Xin cảm ơn.\"\n\n\"...?\"\n\nMục Ngọc Phù Thủy bối rối khi được tặng kim loại quý cứ như thể đó là món đồ tuyệt vời lắm, nhưng vẫn nói lời cảm ơn theo phép lịch sự.\n\nGlenn cũng bối rối trước phản ứng nhạt nhẽo của phía Nhật Bản, nhưng trước mắt việc trao quà đã xong. Phía Nhật Bản cũng đáp lễ bằng trượng phép, lồng nhốt Đại Bàng Vàng kèm Gremlin dùng để cấy ghép, áo khoác làm từ lớp vỏ ngoài của Daidarabotchi, và thuốc ngủ ma pháp giúp mơ thấy giấc mơ theo ý muốn.\n\nPhái đoàn Mỹ có vẻ đặc biệt hứng thú với cây trượng phép. Nhưng trước mắt hãy tạm gác việc trao đổi quà cáp sang một bên, phía Mỹ bắt đầu trình bày tình hình của họ."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "アメリカはグレムリン災害で大統領が生き残った。しかし、住宅都市開発長官を務めていた要人が魔法使いに覚醒していたため、そちらが新大統領に就任。強力なリーダーシップを発揮し、ニューヨークやワシントンDCを中心とした東海岸の生存者をアメリカ大陸中央のグレートプレーンズに移動させる民族大移動を主導した。\n\nグレートプレーンズはアメリカきっての巨大穀倉地帯であり、人口450万の巨大生存圏を維持できた。\n\n軍属の魔女が二人いて、そのうち一人が生身で高速飛行できる種族だったため、アメリカ全土に伝令が走った。合衆国大統領の名の下に88名もの魔女と魔法使いが集結し、安定した巨大生存者コミュニティが形成されるに至ったのである。\n\n特にグレートプレーンズの一画、テキサス州には油田もある。\n\n人類は電気を失ったが、石油資源の重要性は依然として高い。",
+      "vi_text": "Ở Mỹ, Tổng thống còn sống sót sau thảm họa Gremlin. Thế nhưng, vì một nhân vật quan trọng giữ chức Bộ trưởng Phát triển Đô thị và Nhà ở đã thức tỉnh thành pháp sư, nên người đó nhậm chức Tổng thống mới. Ông ta phát huy năng lực lãnh đạo mạnh mẽ, dẫn dắt cuộc đại di cư đưa những người sống sót ở bờ Đông lấy New York và Washington D.C. làm trung tâm di chuyển đến vùng Great Plains ở trung tâm lục địa Mỹ.\n\nGreat Plains là vùng vựa lúa khổng lồ bậc nhất nước Mỹ, nên có thể duy trì được một vùng sinh tồn khổng lồ với dân số 4,5 triệu người.\n\nTrong quân đội có hai phù thủy, một người trong số đó thuộc chủng tộc có thể tự bay tốc độ cao bằng cơ thể thật, nên tin tức đã được truyền đi khắp toàn bộ nước Mỹ. Dưới danh nghĩa Tổng thống Hợp chủng quốc, có tới 88 phù thủy và pháp sư đã tập hợp lại, hình thành nên một cộng đồng người sống sót khổng lồ và ổn định.\n\nĐặc biệt, tại một góc của Great Plains là bang Texas còn có cả mỏ dầu.\n\nNhân loại đã mất đi điện năng, nhưng tầm quan trọng của tài nguyên dầu mỏ vẫn cao như trước."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "電気を使わない古い技術の復興が急速に進み、造船所では蒸気船が作られ、線路には蒸気機関車が走った。\n\nいくつかの州は新政府に従うのを拒み独立したし、暴動も何度か起きたが、概ねアメリカは団結し、「グレートアメリカ・アゲイン」を標語に凄まじい勢いで崩壊した世界を立て直していっていた。\n\nそんな偉大なアメリカを破壊する災厄は、一年半前に現れた。\n\nそのAA級魔物――――日本でいう所の甲１類魔物は異常に強く、異常な行動を見せた。\n\n動物のように本能に従い行動するのではなく、人間並の高すぎる知性を見せ魔女と魔法使いを襲ったのである。",
+      "vi_text": "Việc khôi phục các công nghệ cũ không dùng điện tiến triển nhanh chóng, các xưởng đóng tàu chế tạo tàu hơi nước, và trên các tuyến đường sắt có đầu máy hơi nước chạy qua.\n\nMột số bang từ chối phục tùng chính phủ mới và tách ra độc lập, bạo động cũng nổ ra vài lần, nhưng nhìn chung nước Mỹ vẫn đoàn kết, lấy khẩu hiệu \"Great America Again\" để vực dậy thế giới sụp đổ với khí thế dữ dội.\n\nTai ương hủy diệt nước Mỹ vĩ đại đó đã xuất hiện vào một năm rưỡi trước.\n\nCon ma vật cấp AA đó, tức là ma vật hạng Giáp 1 theo cách gọi ở Nhật Bản, mạnh một cách bất thường và có những hành vi bất thường.\n\nNó không hành động theo bản năng như động vật, mà thể hiện trí thông minh quá cao ngang ngửa con người rồi tấn công các phù thủy và pháp sư."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "魔力を隠し潜伏してからの奇襲、他の魔物を使った陽動など「作戦」を使いこなす。\n\nしかも、魔女や魔法使いを打倒すると、彼らを吸収し強大化した。魔石も貪欲に収集する習性を見せ、ただでさえ強大なAA級魔物はあっという間に手に負えない強さになった。\n\n魔力量、耐久力、攻撃力、速度、どれか一つだけでも脅威であるのに、全てを兼ね備えてしまった怪物だ。\n\nアメリカ合衆国でも杖が開発されており、超越者たちはいつしか「魔王」と呼ばれるようになったAA級魔物特異個体を相手に杖を振るい果敢に戦った。しかし、戦線はじわじわと押されていく。\n\n魔王は、魔石・魔女魔法使いの吸収に執着を見せる。魔石を囮にした大規模軍事作戦で痛打を与えた事もあったが、魔王はたった数日で完全に復活した。",
+      "vi_text": "Nó sử dụng thành thạo các \"chiến thuật\" như giấu ma lực ẩn nấp rồi tập kích bất ngờ, hay dùng các ma vật khác để đánh lạc hướng.\n\nHơn nữa, khi đánh bại phù thủy hay pháp sư, nó hấp thụ họ và trở nên mạnh hơn. Nó còn bộc lộ tập tính thu thập ma thạch một cách tham lam, khiến con ma vật cấp AA vốn đã hùng mạnh lại càng đạt tới sức mạnh không thể đối phó nổi chỉ trong chớp mắt.\n\nLượng ma lực, sức chống chịu, sức tấn công, tốc độ, chỉ riêng một thứ thôi đã là mối đe dọa, vậy mà nó lại là một con quái vật hội tụ đủ tất cả.\n\nỞ Hợp chủng quốc Hoa Kỳ cũng đã phát triển trượng phép, những người siêu việt đã vung trượng quả cảm chiến đấu với cá thể ma vật cấp AA đặc dị được gọi là \"Ma Vương\" từ lúc nào không hay. Thế nhưng, chiến tuyến cứ bị đẩy lùi từng chút một.\n\nMa Vương thể hiện sự ám ảnh với việc hấp thụ ma thạch cùng các phù thủy và pháp sư. Họ từng dùng chiến dịch quân sự quy mô lớn lấy ma thạch làm mồi nhử để giáng cho nó một đòn nặng nề, nhưng Ma Vương đã hồi phục hoàn toàn chỉ sau vài ngày."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "魔石を奪われ、超越者達を吸収され、アメリカの戦力が削られ、削られた分魔王が強くなっていく。\n\n魔石と超越者が消えれば、アメリカは魔物に対抗する手段を失い滅亡する。\n\n魔王は魔石と超越者を執拗に狙う代わりに、普通の人間には興味を示さない。そこが救いと言えば救いではあったが、人間だけが生き残っても魔王以外の魔物にすり潰され、いずれにせよ滅びる。\n\n絶望的な撤退戦を繰り返すアメリカを救ったのは、アラスカとカナダを経由し陸地伝いに北からやってきた日本の魔女だった。\n\nつまり、地獄の魔女だ。",
+      "vi_text": "Bị cướp ma thạch, bị hấp thụ những người siêu việt, chiến lực của Mỹ bị bào mòn, và bào mòn bao nhiêu thì Ma Vương lại mạnh lên bấy nhiêu.\n\nNếu ma thạch và những người siêu việt biến mất, nước Mỹ sẽ mất đi phương thức chống lại ma vật và diệt vong.\n\nĐổi lại việc ráo riết nhắm vào ma thạch và những người siêu việt, Ma Vương không tỏ ra hứng thú với người bình thường. Điểm đó nói là may thì cũng là may, nhưng dù chỉ có con người sống sót thì cũng sẽ bị các ma vật khác ngoài Ma Vương nghiền nát, đằng nào cũng diệt vong.\n\nNgười đã cứu nước Mỹ đang liên tục rút lui trong tuyệt vọng là một phù thủy Nhật Bản đi men theo đường bộ từ phía bắc qua Alaska và Canada tới.\n\nNói cách khác, đó là Địa Ngục Phù Thủy."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "孤立した世界各地の生存者コミュニティを助けながら旅をしていた地獄の魔女は、各地の超越者たちから学んだ豊富な魔法を持っていた。三つの口で同時に唱えられる広域殲滅魔法は、相乗効果で絶大な破壊力を誇った。\n\n地獄の魔女は、魔王との戦いで一人で三人分以上の働きをした。\n\nしかし何より素晴らしかったのは、彼女が持つ杖「メビウス連環錫杖ハリティ」である。\n\nハリティのお陰で、アメリカも魔法文字の発見に至った。\n\nアメリカ軍は魔法文字の活用法を開発し、飛躍的に戦力を向上。魔王を逆に押し返し始める。魔石や超越者吸収を徹底回避する作戦を確立したのも大きい。",
+      "vi_text": "Địa Ngục Phù Thủy vừa đi chu du vừa cứu giúp các cộng đồng người sống sót bị cô lập khắp thế giới nên sở hữu vốn ma pháp phong phú học được từ những người siêu việt ở khắp nơi. Ma pháp hủy diệt diện rộng được niệm đồng thời bằng cả ba cái miệng nhờ hiệu ứng cộng hưởng đã mang lại sức công phá to lớn.\n\nTrong cuộc chiến với Ma Vương, một mình Địa Ngục Phù Thủy đã làm việc bằng hơn ba người cộng lại.\n\nThế nhưng thứ tuyệt vời hơn cả chính là cây trượng mà cô ta cầm, \"Tích trượng liên hoàn Mobius Hariti\".\n\nNhờ có Hariti, nước Mỹ cũng đã đi đến việc phát hiện ra chữ viết ma pháp.\n\nQuân đội Mỹ phát triển phương pháp ứng dụng chữ viết ma pháp, giúp nâng cao chiến lực vượt bậc. Họ bắt đầu đẩy lùi ngược lại Ma Vương. Việc thiết lập được chiến thuật triệt để tránh bị hấp thụ ma thạch và người siêu việt cũng đóng góp rất lớn."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "魔王は形勢不利を理解すると、ロッキー山脈に姿を消した。\n\nそしてその後に起きたのが、甲類魔物異常である。\n\n魔王はどうやってか、自分が持つ黒グレムリンを他の魔物に感染させる事ができた。体内に黒グレムリンを発生させた魔物は、魔王と同じ時間加速能力を得る。\n\nそして、黒グレムリンの大きさがその魔物が持っている本来のグレムリンの大きさを超えると、魔王に支配される。\n\n魔王は世界中の強大な魔物に黒グレムリンを感染させ、自分の居る場所に呼び寄せた。",
+      "vi_text": "Khi hiểu ra tình thế bất lợi, Ma Vương đã biến mất vào dãy núi Rocky.\n\nVà chuyện xảy ra sau đó chính là sự bất thường của ma vật hạng Giáp.\n\nBằng cách nào đó, Ma Vương có thể lây nhiễm Gremlin đen mà nó sở hữu sang các ma vật khác. Những ma vật sản sinh ra Gremlin đen trong cơ thể sẽ có được năng lực gia tốc thời gian giống như Ma Vương.\n\nVà khi kích thước của Gremlin đen vượt quá kích thước Gremlin vốn có của con ma vật đó, nó sẽ bị Ma Vương chi phối.\n\nMa Vương đã lây nhiễm Gremlin đen cho những ma vật hùng mạnh trên khắp thế giới rồi triệu tập chúng đến chỗ của nó."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "アメリカの終焉の時が来た。\n\n強大な魔物の軍勢を引きつれ再び姿を現した魔王は、瞬く間にアメリカの生存者コミュニティを破壊した。魔石を根こそぎ奪い、逃げ遅れた魔女と魔法使いを取り込んだ。\n\n生き残りは命からがら魔王から逃げ、キューバに亡命政府を置いている。\n\n現在、アメリカは魔王が支配する魔物の楽園だ。\n\n魔王は魔石と超越者の吸収に異常な執着を見せる。アメリカを平らげて収まる訳が無い。",
+      "vi_text": "Thời khắc kết thúc của nước Mỹ đã đến.\n\nMa Vương dẫn theo đội quân ma vật hùng mạnh xuất hiện trở lại, trong chớp mắt đã phá hủy cộng đồng người sống sót của Mỹ. Nó cướp sạch trơn ma thạch, và hấp thụ luôn những phù thủy cùng pháp sư không kịp chạy thoát.\n\nNhững người sống sót bán sống bán chết chạy trốn khỏi Ma Vương, và lập chính phủ lưu vong tại Cuba.\n\nHiện tại, nước Mỹ là thiên đường của ma vật do Ma Vương thống trị.\n\nMa Vương thể hiện sự ám ảnh bất thường với việc hấp thụ ma thạch và những người siêu việt. Không đời nào nó chịu dừng lại sau khi đã san phẳng nước Mỹ."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "jp_text": "座して待てばまだまだどんどん強大化していくだろう。\n\nこれはアメリカだけの危機ではない。\n\n世界の危機なのだ。\n\n亡命政府は地獄の魔女の話から、希望を日本に見出した。\n\n未来視の魔法。魔法杖。地獄の魔女より更に強いという、竜の魔女と青の魔女。",
+      "vi_text": "Nếu cứ ngồi yên chờ đợi thì nó sẽ còn ngày càng mạnh lên hơn nữa.\n\nĐây không phải là nguy cơ của riêng nước Mỹ.\n\nMà là nguy cơ của cả thế giới.\n\nTừ câu chuyện của Địa Ngục Phù Thủy, chính phủ lưu vong đã tìm thấy hy vọng ở Nhật Bản.\n\nMa pháp tiên tri. Trượng phép. Cùng Long Phù Thủy và Lam Phù Thủy nghe nói còn mạnh hơn cả Địa Ngục Phù Thủy."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "jp_text": "日本の協力が得られれば、まだ魔王討伐は有り得る。\n\n魔王を倒せなければ世界が終わるのだから、日本にとっても他人事ではない。\n\nだから何としてでもアメリカは日本の力を借りたい。\n\nそのために、アメリカは虎の子の蒸気船を出し、二度目の黒船来航を敢行したのだ。\n\nアメリカの事情を聞いた日本側の面々は絶句した。",
+      "vi_text": "Nếu nhận được sự hợp tác của Nhật Bản, việc thảo phạt Ma Vương vẫn còn khả thi.\n\nNếu không đánh bại được Ma Vương thì thế giới sẽ kết thúc, nên đối với Nhật Bản đây cũng không phải chuyện của người ngoài.\n\nVì vậy bằng mọi giá nước Mỹ muốn mượn sức mạnh của Nhật Bản.\n\nĐể làm được điều đó, nước Mỹ đã đưa những chiếc tàu hơi nước quý giá nhất của mình ra, quyết tâm thực hiện chuyến Tàu Đen cập cảng lần thứ hai.\n\nNghe xong tình hình của Mỹ, những người phía Nhật Bản đều không nói nên lời."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "jp_text": "甲類魔物の謎は解けた。\n\nしかし「世界が滅びかねない」という最悪の想像が「世界が滅びる」という最悪の上方修正を受けた。\n\nそれだけでもショックなのに、不安要素も不可解な要素も多すぎる。\n\n分かった以上に分からない事が増えた。\n\n会談は内容こそ不穏だが、態度は物腰柔らかで和やかだ。ここからどうすれば青の魔女が使者を殺す状況になるのか分からない。",
+      "vi_text": "Bí ẩn về ma vật hạng Giáp đã được giải đáp.\n\nThế nhưng, sự tưởng tượng tồi tệ nhất rằng \"thế giới có nguy cơ diệt vong\" đã bị điều chỉnh tăng lên mức tồi tệ nhất là \"thế giới sẽ diệt vong\".\n\nChỉ riêng chuyện đó thôi đã đủ sốc rồi, vậy mà những yếu tố bất an lẫn những yếu tố khó hiểu lại còn quá nhiều.\n\nNhững điều chưa hiểu còn tăng lên nhiều hơn cả những điều đã hiểu ra.\n\nCuộc hội đàm tuy có nội dung đáng ngại, nhưng thái độ đôi bên vẫn nhã nhặn và ôn hòa. Không biết từ đây phải diễn biến thế nào mới dẫn đến tình huống Lam Phù Thủy giết sứ giả được."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 263,
+      "jp_text": "贈り物の意図も分からない。銀とプラチナを何に役立てるというのか？\n\n「アメリカ『も』魔法文字の発見に至った」とはどういう意味なのか？　日本はまだ魔法文字を発見していない。日本でもアメリカでもない第三国が魔法文字を既に発見しているという事か？\n\n「……何から聞けばいいのかしら。聞きたい事が多すぎるわ」\n\n目玉の魔女の呟きに、青の魔女は頷く。\n\n魔法文字の話が出てから平静を装いながら尻尾をぶんぶん動かしっぱなしの大日向教授も、神妙に頷く。\n\nまだまだ会談は長引きそうだった。",
+      "vi_text": "Ý đồ của món quà tặng cũng không rõ. Bạc và bạch kim thì dùng vào việc gì có ích chứ?\n\nCâu \"nước Mỹ 'cũng' đã đi đến việc phát hiện ra chữ viết ma pháp\" có ý nghĩa là gì? Nhật Bản vẫn chưa phát hiện ra chữ viết ma pháp. Nghĩa là một nước thứ ba nào đó không phải Nhật Bản cũng không phải Mỹ đã phát hiện ra chữ viết ma pháp rồi sao?\n\n\"...Biết hỏi từ đâu bây giờ nhỉ. Có quá nhiều chuyện tôi muốn hỏi.\"\n\nTrước lời lẩm bẩm của Mục Ngọc Phù Thủy, Lam Phù Thủy gật đầu.\n\nGiáo sư Ohinata, người từ lúc nghe nhắc đến chữ viết ma pháp tuy ngoài mặt vẫn giả vờ bình tĩnh nhưng cái đuôi cứ vẫy lia lịa không ngừng, cũng nghiêm nghị gật đầu.\n\nXem chừng cuộc hội đàm sẽ còn kéo dài nữa."
+    }
+  ]
+}

@@ -54,4 +54,16 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 ## 3. Quy Chuẩn Điền Trường `reason` & `reference`
 
 - **`reason`:** Nêu ngắn gọn, trực diện từ/cụm từ thừa hoặc lỗi cụ thể trong `vi_text` so với `jp_text` và hướng cắt/hạ cấp (ví dụ: *"Cụm '...' là giải nghĩa ngầm không có trong '...'; rút gọn thành '...'"*, *"Hạ cấp động từ Hán-Việt '...' về từ đời thường '...'"*).
-- **`reference`:** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 1 - Bài trừ văn dịch máy`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
+- **`reference`:**
+  - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
+  - **Khi sửa Trụ cột 1 hoặc khóa nhịp 1:1 theo tham khảo `sample_extractor.py`:** Ghi nối chi tiết đầu mục áp dụng từ `style-guide.md Mục 11` (chỉ rõ 1 trong 3 đầu mục: `11.1 Chuỗi thể て quá dài`, `11.2 Mệnh đề bổ ngữ đứng trước quá dài`, `11.3 Độc thoại cụt`, hoặc `Khóa nhịp 1:1 mặc định`) **kèm** mục ví dụ tham khảo từ `human-samples.md` nhận qua `sample_extractor.py` (nếu có):
+    - *Ví dụ áp dụng Mục 11 + `human-samples.md`:*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B / Mục 1`
+    - *Ví dụ áp dụng Mục 11.1 hoặc 11.3:*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.1 (Chuỗi thể て quá dài) | human-samples.md Mục 15B / Mục 4`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.3 (Độc thoại cụt) | human-samples.md Mục 15B / Mục 12`
+    - *Ví dụ tham khảo mẫu `human-samples.md` khác (không thuộc 3 đầu mục Mục 11):*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3 (Thoát bẫy word-by-word)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A (Tách vế nhượng bộ ～だけで)`
+    - *Ví dụ khóa nhịp chống bồi liên từ (Trụ cột 2):*
+      `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Cấm bồi cặp liên từ)`

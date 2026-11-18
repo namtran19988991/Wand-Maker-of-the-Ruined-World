@@ -49,6 +49,7 @@
           },
           "proposed_text": {
             "type": "string",
+            "description": "Đoạn văn bản đã được cắt gọt tinh gọn, hạ cấp từ vựng sát bản gốc theo Nguyên tắc Phép Trừ"
           },
           "reason": {
             "type": "string",
@@ -56,6 +57,7 @@
           },
           "reference": {
             "type": "string",
+            "description": "Đầu mục tham chiếu theo style-audit-rubric.md (5 Trụ cột, bảng từ cấm trong anti-ai-guide.md; riêng khi tham khảo sample_extractor.py cần ghi rõ style-guide.md Mục 11[.1|.2|.3] và human-samples.md Mục <số>)."
           }
         }
       }

@@ -56,7 +56,7 @@ flowchart TD
      ```
    *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua `send_message`, không tự mở đọc tài liệu cấm).*
 
-4. **Đọc dữ liệu song ngữ:** Dùng `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu từng cặp `jp_text` và `vi_text` (bao gồm `block_id: 0` là tiêu đề chương và `block_id: 1..N` là thân bài), ưu tiên rà sâu các Scene Block bị Radar đánh dấu.
+4. **Đọc dữ liệu song ngữ:** Dùng `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block từ `block_id: 0` (tiêu đề chương) đến `block_id: N` (thân bài). Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).
 
 5. **Xử lý khi phát hiện lệch đoạn (`Paragraph Mismatch`):**
    Nếu trong một `block_id` thấy số đoạn `jp_text` và `vi_text` không khớp nhau (hoặc nghi ngờ trôi ranh giới đoạn), chạy lệnh soi cửa sổ hẹp:
@@ -87,7 +87,7 @@ flowchart TD
    - `proposed_text` ngắn hơn hoặc bằng `current_text` (Phép Trừ) và giữ đúng nghĩa gốc *(tỷ lệ `Length Ceiling <= 0.88` sẽ được `linter.py --audit` tự động đối chiếu ở Bước 3)*.
    - Đã loại sạch từ bồi, từ láy tự bịa (khi không có `オノマトペ`) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`.
+   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`. Riêng nếu có tham khảo `sample_extractor.py` (Trụ cột 1 hoặc khóa nhịp 1:1), phải ghi rõ đầu mục `style-guide.md Mục 11` áp dụng (`11.1`/`11.2`/`11.3` hoặc `Khóa nhịp 1:1`) kèm `human-samples.md Mục <số>` đã tham khảo vào trường `reference`.
 
 ---
 

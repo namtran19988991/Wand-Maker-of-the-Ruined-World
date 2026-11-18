@@ -1,0 +1,134 @@
+{
+  "chapter": "63",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "夜のうちに降った雪は辺り一面に積もっていて、俺は防寒着を着て裏庭に雪像を作っていたのだが、山の方からくしゃみが聞こえた。\n\n花の魔物でも風邪とか引くのか？　と思って、予備のマフラーを持ってコッソリ様子を見に行く。すると、フヨウの周りを三匹の火蜥蜴がぐるぐる円を描くように走り回って雪を溶かしていた。\n\n寒さを物ともしない火蜥蜴たちは、フヨウが根っこで捕まえようとしてくるたびにサッと避けミーミー笑う。フヨウは怒った声を上げていたが、顔は笑っていた。\n\n仲良くなってんじゃん。",
+      "vi_text": "Chuyện vào một ngày mùa đông khi ba ngày đầu năm mới đã qua.\n\nTuyết rơi trong đêm phủ kín khắp xung quanh, tôi mặc đồ giữ ấm làm tượng tuyết ở sân sau thì nghe thấy tiếng hắt xì từ phía ngọn núi.\n\nNghĩ bụng ma vật hoa mà cũng bị cảm lạnh sao, tôi cầm theo chiếc khăn quàng cổ dự phòng rồi lén đi xem tình hình. Tới nơi thì thấy ba con kỳ giông lửa đang chạy vòng quanh Fuyou thành hình tròn để làm tan tuyết.\n\nĐám kỳ giông lửa không hề sợ lạnh cứ mỗi lần Fuyou dùng rễ cây định bắt lấy là lại vụt né tránh rồi cười mí mí. Fuyou cất tiếng giận dữ, nhưng mặt thì đang cười.\n\nThân nhau rồi còn gì."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "いや仲良くなってるのか……？　まあじゃれ合うぐらいの仲にはなったのか。\n\n俺は子供たちの遊びの輪に割り込むような無粋はせず、マフラーを近くの木の低い枝に目立つように引っかけて退散した。仲良く喧嘩しな。\n\n白い息を吐きつつ裏庭に戻ると、ヒヨリが来ていた。\n\n俺が作った雪像をじろじろ見ていたのでちょっと恥ずかしくなる。\n\n「よー、ヒヨリ。それは参考資料無くてさあ。細部の作りは正直怪しい」",
+      "vi_text": "Không, có phải là thân nhau không nhỉ...? Mà thôi, chắc cũng thân đến mức đùa nghịch với nhau được rồi.\n\nTôi không làm chuyện kém duyên là chen vào cuộc chơi của bọn trẻ, chỉ vắt chiếc khăn quàng cổ lên cành cây thấp gần đó ở chỗ dễ thấy rồi rút lui. Cứ cãi nhau vui vẻ nhé.\n\nVừa thở ra hơi trắng vừa quay lại sân sau, tôi thấy Hiyori đã tới.\n\nCô ấy cứ nhìn chằm chằm bức tượng tuyết tôi làm nên tôi thấy hơi ngại.\n\n\"Chào, Hiyori. Cái đó không có tài liệu tham khảo đâu. Nói thật là phần chi tiết không chuẩn lắm.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "「いや分かる。牛だろ？　なんでこんなリアルな牛の雪像を作ろうと思ったんだ」\n\n「昨日の晩飯牛鍋だったから」\n\n正確には牛の魔物の肉だけど。\n\nグレムリン災害後に畜舎の多くは肉食魔物に襲われ、純正牛肉生産量は激減。未だ回復していない。外国からの輸入停止に合わせ、牛肉は貴重品だ。\n\n値段はもちろん高いし、そもそも流通量が少ないから買い逃すと金があっても食べられない。",
+      "vi_text": "\"Không, nhìn là nhận ra mà. Con bò chứ gì? Sao anh lại nghĩ ra chuyện đắp tượng tuyết con bò giống thật thế này?\"\n\n\"Tại bữa tối hôm qua là lẩu bò.\"\n\nChính xác thì là thịt ma vật bò.\n\nSau thảm họa Gremlin, phần lớn chuồng trại gia súc bị ma vật ăn thịt tấn công, sản lượng thịt bò thuần chủng giảm mạnh. Đến giờ vẫn chưa phục hồi. Cộng thêm việc ngừng nhập khẩu từ nước ngoài, thịt bò trở thành món hàng quý hiếm.\n\nGiá cả tất nhiên là đắt, mà vốn dĩ lượng lưu thông đã ít nên nếu lỡ mất dịp mua thì có tiền cũng không ăn được."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "でも魔物肉だって悪くない。秘伝のタレに漬けないと食べられないから、どうしても秘伝のタレの原料である胃液由来の酸っぱさがほんのり残ってしまうが、慣れれば気にならない。\n\nヒヨリがしゃがんで雪牛の足元に雪兎を作り始めたので、俺は牛の背中に雪オコジョを作る。どんなポーズに仕上げようか構図を考えていると、へたくそな雪兎を量産するヒヨリがふと手を止めていった。\n\n「言い忘れるところだった。ビッグニュースだ、大利。来月アメリカが来るらしいぞ」\n\n「ふーん……ん！？　アメリカが来る！？　何が！？」\n\n「黒船来航だ。未来視がアメリカ国旗を掲げた蒸気船が入港する未来を視たと言っていた」",
+      "vi_text": "Nhưng thịt ma vật cũng không tệ. Phải ngâm nước sốt bí truyền mới ăn được nên vị chua từ dịch dạ dày làm nguyên liệu cho nước sốt kiểu gì cũng hơi đọng lại, nhưng quen rồi thì không để ý nữa.\n\nHiyori ngồi xổm xuống bắt đầu nặn thỏ tuyết dưới chân con bò tuyết, nên tôi cũng nặn một con chồn tuyết trên lưng bò. Trong lúc tôi đang tính bố cục xem nên tạo dáng thế nào, Hiyori đang nặn hàng loạt những con thỏ tuyết xấu mù chợt dừng tay nói.\n\n\"Suýt thì quên nói. Tin lớn đây, Oori. Nghe nói tháng sau Mỹ sẽ đến đấy.\"\n\n\"Ừm... Hả!? Mỹ đến!? Cái gì đến cơ!?\"\n\n\"Tàu Đen cập cảng. Tiên Tri nói đã nhìn thấy tương lai một chiếc tàu hơi nước treo quốc kỳ Mỹ tiến vào cảng.\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "「大事件じゃねぇか！」\n\n「そうだな。まだ公式には発表されていない。口外するなよ」\n\nいや言いふらす相手なんてフヨウと火蜥蜴ぐらいしかいないから。\n\nというか、滅んで無かったのかアメリカ！　アメリカは甲類魔物の渡り先だ。とっくに更地にされたものとばかり。\n\n話を聞くと、少なくともアメリカによる日本侵略ではないらしい。蒸気船に乗ってやってくるアメリカ人と思われる人々は非常に友好的で、贈り物もあるとの事。",
+      "vi_text": "\"Chuyện lớn còn gì!\"\n\n\"Ừ. Vẫn chưa được công bố chính thức đâu. Đừng tiết lộ ra ngoài đấy.\"\n\nKhông, đối tượng để tôi đi kể ra ngoài cũng chỉ có mỗi Fuyou với đám kỳ giông lửa thôi.\n\nMà khoan, nước Mỹ chưa bị diệt vong sao! Mỹ là điểm đến trong đợt di cư của ma vật hạng Giáp. Tôi cứ tưởng bên đó đã bị san phẳng từ lâu rồi.\n\nNghe cô ấy kể thì ít nhất đây không phải là cuộc xâm lược Nhật Bản của Mỹ. Những người được cho là người Mỹ đi trên chiếc tàu hơi nước tới rất thân thiện, nghe nói còn mang theo cả quà tặng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "それ以上の詳細はもう少し来航の日時が近づかないと分からないが、魔女集会では概ね歓迎する方向で話が進んでいる。\n\n黒船来航と聞くと、日本の歴史的にあんまり良い印象はない。\n\n江戸時代には武力を背景に無理やり開国させられ、不平等条約を結ばされたからな。\n\nだが、前時代では日本とアメリカは同盟国だった。開国はむしろ大歓迎だし、どちらかというと日本が武力ヒヨリを背景に圧をかける側だろう。\n\n俺は指折り月日を数え、感心した。",
+      "vi_text": "Chi tiết cụ thể hơn thì phải đợi gần đến ngày tàu cập cảng mới rõ, nhưng tại Hội Đồng Phù Thủy, mọi chuyện nhìn chung đang được bàn bạc theo hướng hoan nghênh.\n\nNghe đến Tàu Đen cập cảng, xét theo lịch sử Nhật Bản thì không có ấn tượng tốt cho lắm.\n\nVì vào thời Edo, Nhật Bản đã bị ép phải mở cửa đất nước dưới sức ép vũ lực và bị bắt ký hiệp ước bất bình đẳng.\n\nNhưng ở thời đại trước, Nhật Bản và Mỹ là nước đồng minh. Việc mở cửa đất nước trái lại rất được hoan nghênh, mà nói đúng hơn thì Nhật Bản có lẽ mới là bên dựa vào vũ lực Hiyori để gây sức ép.\n\nTôi bấm ngón tay nhẩm tính ngày tháng mà thấy nể phục."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "「グレムリン災害から五年と八カ月だろ？　よく蒸気船建造して太平洋横断なんてできるよな。復興はえー」\n\n東京ではやっと造船所が落成したところで、船の建造はこれからだ。\n\n向こうもグレムリン災害で大打撃を受けただろうに、もう蒸気船を作れるほど産業を再生させたとは。アメリカの生産力には恐れ入る。流石USA、日本とは国力が違うぜ。\n\n「でもアメリカは甲類魔物の渡り先だろ？　まさか全部ぶっ倒してきたのか？　ヤバ過ぎだろ」\n\n「さあ、それは分からない。私は難民を乗せて逃げてきた船ではないかと思っているが」",
+      "vi_text": "\"Tính từ thảm họa Gremlin đến giờ là năm năm tám tháng rồi nhỉ? Họ đóng được cả tàu hơi nước để vượt Thái Bình Dương thì nể thật đấy. Phục hưng nhanh ghê.\"\n\nỞ Tokyo, xưởng đóng tàu mới vừa khánh thành, việc đóng tàu từ giờ mới bắt đầu.\n\nBên kia chắc cũng chịu thiệt hại nặng nề vì thảm họa Gremlin, vậy mà đã khôi phục ngành công nghiệp đến mức đóng được tàu hơi nước rồi. Đúng là phải nể năng lực sản xuất của Mỹ. Đúng là USA, quốc lực khác hẳn Nhật Bản.\n\n\"Nhưng Mỹ là điểm đến trong đợt di cư của ma vật hạng Giáp mà? Không lẽ họ hạ gục sạch rồi mới tới đây? Thế thì kinh quá rồi.\"\n\n\"Chuyện đó thì tôi không rõ. Nhưng tôi nghĩ đó là con tàu chở người tị nạn chạy trốn tới đây hơn.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "「ああ、そっちの方がありそう」\n\n魔物学科の推計によると、全世界からアメリカに甲類魔物が集結したとするならば、少なくとも50体以上の甲１類魔物が上陸しているはずだ。そこに甲２類と甲３類、乙１類の上澄み集団が数万から十数万体くっついてくる。\n\n勝てねぇよそんなん。\n\n仮に日本が集結地点だったとしたら、十回滅んでもまだお釣りがくる。現実的に対応するなら、どこかの離島に魔女と魔法使いをかき集めて立てこもり、細々と息を繋ぐぐらいしかないだろう。\n\n来月やってくる第二次黒船は、滅びから逃れてきたノアの箱舟か。",
+      "vi_text": "\"À, khả năng đó có vẻ hợp lý hơn.\"\n\nTheo ước tính của Khoa Ma vật, nếu ma vật hạng Giáp từ khắp thế giới tập kết về Mỹ, ít nhất phải có trên 50 con ma vật hạng Giáp 1 đã đổ bộ. Đi kèm theo đó là từ vài vạn đến hơn chục vạn con thuộc nhóm đầu bảng của hạng Giáp 2, hạng Giáp 3 và hạng Ất 1.\n\nThứ đó thì thắng thế nào được.\n\nGiả sử Nhật Bản là điểm tập kết thì có diệt vong mười lần vẫn còn dư. Nếu chọn cách đối phó thực tế thì chắc chỉ còn nước gom hết phù thủy và pháp sư ra một hòn đảo biệt lập nào đó cố thủ, cầm cự từng chút một để giữ mạng mà thôi.\n\nChuyến Tàu Đen lần thứ hai tới đây vào tháng sau sẽ là con tàu Noah chạy trốn khỏi cảnh diệt vong sao?"
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "それともまさかの大穴、甲類魔物の軍勢を撃滅してやってきた最強超大国アメリカの友好使節か。\n\n黒船が到着し、話を聞ければハッキリするだろう。\n\n「おい、言っておくが黒船を見に行きたいなら私に言えよ。護衛につく」\n\n「え、止めないんだ。黒船停泊中は奥多摩に引きこもってろ！　って言われるかと」\n\n「荒瀧組の時は……」",
+      "vi_text": "Hay là một cửa cược bất ngờ không tưởng, phái đoàn hữu nghị của siêu cường mạnh nhất nước Mỹ đã tiêu diệt sạch đội quân ma vật hạng Giáp rồi mới đến đây?\n\nĐợi Tàu Đen tới nơi, nghe họ nói chuyện là sẽ rõ thôi.\n\n\"Này, nói trước nhé, nếu muốn đi xem Tàu Đen thì phải báo cho tôi đấy. Tôi sẽ đi theo hộ vệ.\"\n\n\"Ơ, cô không cản à. Tôi cứ tưởng cô sẽ bảo là trong lúc Tàu Đen neo đậu thì cứ ở lì trong Okutama đi cơ!\"\n\n\"Hồi vụ Băng Arataki...\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "「あ。いやすまん悪かった」\n\nそうだった。\n\n俺、出るなよ絶対出るなよって念押しされたのに勝手に奥多摩を出た前科があった。\n\n勝手にフラフラ動かれるより、外出許可出して護衛についた方がまだマシだと思われたらしい。\n\n「リアル蒸気船はちょっと興味ある。けど、どーせ野次馬いっぱいだろ？　行かない」",
+      "vi_text": "\"À. Không, xin lỗi, là tôi sai.\"\n\nĐúng thế thật.\n\nTôi từng có tiền án tự ý rời khỏi Okutama dù đã bị dặn kỹ là đừng ra ngoài, tuyệt đối đừng có ra ngoài.\n\nCó vẻ cô ấy nghĩ thà cho phép tôi ra ngoài rồi đi theo hộ vệ còn đỡ hơn là để tôi tự ý lượn lờ khắp nơi.\n\n\"Tàu hơi nước ngoài đời thực thì tôi cũng hơi hứng thú đấy. Nhưng kiểu gì ở đó cũng đầy người hiếu kỳ đúng không? Tôi không đi đâu.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "「そうしてくれ。それでこの話を大利にした理由なんだが、お前贈呈品作らないか？」\n\n「贈呈品……贈り物？　アメリカに？」\n\n「そうだ。向こうは何か贈り物を用意してきているらしいからな。こちらとしても返礼品を用意しておきたい。北海道魔獣農場は黄金鷲の魔獣を来航までに準備すると言っている。東北狩猟組合はダイダラボッチの素材。琵琶湖協定はまだ見繕っているが、何かは準備する。東京魔女集会からはできれば大利に魔法杖を作ってもらいたい」\n\n「おおっ……！　やるやる！　超やる！」\n\n俺は感激した。",
+      "vi_text": "\"Vậy cứ thế đi. Mà lý do tôi kể chuyện này với Oori là, anh có muốn làm vật phẩm trao tặng không?\"\n\n\"Vật phẩm trao tặng... quà tặng á? Cho nước Mỹ?\"\n\n\"Đúng vậy. Nghe nói phía bên kia có chuẩn bị quà tặng gì đó mang tới. Phía chúng ta cũng muốn chuẩn bị sẵn quà đáp lễ. Nông trại Ma thú Hokkaido nói sẽ chuẩn bị ma thú Đại Bàng Vàng trước khi tàu cập cảng. Hiệp hội Thợ săn Tohoku thì góp nguyên liệu từ Daidarabotchi. Hiệp ước Hồ Biwa vẫn đang lựa chọn, nhưng chắc chắn sẽ chuẩn bị thứ gì đó. Về phía Hội Đồng Phù Thủy Tokyo, nếu được thì muốn nhờ Oori làm một cây trượng phép.\"\n\n\"Ồ...! Làm, tôi làm! Quá sẵn sàng luôn!\"\n\nTôi rất cảm kích."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "素晴らしい。\n\n奥多摩の杖職人から始まり。\n\n東京の杖職人になり。\n\n日本全域に知られる杖職人になり。\n\nそして今、俺の魔法杖は世界に羽ばたくのだ。",
+      "vi_text": "Tuyệt vời.\n\nBắt đầu từ một người thợ làm trượng ở Okutama.\n\nTrở thành người thợ làm trượng của Tokyo.\n\nTrở thành người thợ làm trượng được biết đến trên toàn Nhật Bản.\n\nVà giờ đây, trượng phép của tôi sắp tung cánh vươn ra thế giới."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "ネットオークションをやってた頃ですら海外に商品を発送した事はなかった。\n\n黒船でやってくるアメリカさんに魔法杖を気に入ってもらえれば、俺の魔法杖は世界的な地位を得る事だって夢じゃない。\n\n世界に刻め、魔法杖。\n\n俺は早速工房にこもり、外交贈答品用の魔法杖の設計製作に取り掛かった。\n\nヒヨリが言うには、技術流出を気にする必要は無いという話だ。",
+      "vi_text": "Ngay cả hồi còn làm đấu giá trên mạng, tôi cũng chưa từng gửi hàng ra nước ngoài lần nào.\n\nNếu những người Mỹ-san đi Tàu Đen tới mà ưng ý cây trượng phép này, chuyện trượng phép của tôi đạt được vị thế tầm cỡ thế giới cũng không phải là mơ.\n\nHãy khắc dấu ấn lên thế giới đi, trượng phép.\n\nTôi lập tức chui vào xưởng, bắt tay vào thiết kế và chế tác cây trượng phép dùng làm quà tặng ngoại giao.\n\nTheo lời Hiyori, tôi không cần phải bận tâm đến chuyện rò rỉ công nghệ."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "そもそも、俺の杖の「多層構造」「クヴァント式魔法圧縮円環」は模倣しようとした日本の腕利き職人たちの心をバキバキにへし折ってきたオーバーテクノロジー。原理が分かってもどうせコピーできない。というかコピーできたら賞賛モノです。\n\n原理さえ分かれば比較的簡単に真似できる魔力逆流防止機構でさえ、モノだけ見てすぐ真似するのは難しいだろう。融解再凝固グレムリンは見た目では普通のグレムリンと区別つかないからな。魔法の発動媒体にならないから、普通のグレムリンと違うのはすぐ分かるだろうけど。\n\nただ、一つだけ、オーバースペックにはするな、と釘を刺された。\n\n今回作るのはあくまでも贈答品。俺的には商品サンプルなのだ。\n\n当然品質は最高にするべきだが、キュアノス並の大量破壊兵器を贈ると色々困った事になる。友好の証に核兵器を贈るやつがあるか！　という話で。",
+      "vi_text": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng bẻ gãy tan nát tấm lòng của những người thợ lành nghề ở Nhật Bản định bắt chước. Dù có hiểu nguyên lý thì đằng nào cũng không sao chép được. Mà nói đúng hơn, nếu sao chép được thì đáng khen ngợi luôn ấy chứ.\n\nNgay cả cơ chế chống ma lực chảy ngược vốn tương đối dễ bắt chước một khi hiểu được nguyên lý, nếu chỉ nhìn mỗi thành phẩm thôi thì cũng khó mà làm theo ngay được. Vì Gremlin nung chảy tái đông đặc nhìn bề ngoài không phân biệt được với Gremlin thông thường. Tuy nó không thể làm vật trung gian phát động ma pháp nên người ta sẽ nhận ra ngay là nó khác với Gremlin thường.\n\nChỉ có một điều duy nhất cô ấy dặn kỹ là đừng làm thông số vượt mức cần thiết.\n\nThứ làm ra lần này suy cho cùng chỉ là quà biếu tặng. Còn theo góc nhìn của tôi thì là hàng mẫu chào hàng.\n\nTất nhiên chất lượng phải làm ở mức tốt nhất, nhưng nếu đem tặng một thứ vũ khí hủy diệt hàng loạt ngang ngửa Kyanos thì sẽ nảy sinh đủ thứ rắc rối. Làm gì có ai lại đi tặng vũ khí hạt nhân để làm bằng chứng hữu nghị chứ! Đại loại là vậy."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "もっとも過ぎる。\n\nアメリカといえば銃社会なので、俺は以前作った銃杖ガン・ワンド「巨神殺し」をベースに5.56mm口径の実弾射撃に対応した杖を設計した。\n\n試射用の実弾はヒヨリがブラックマーケットをあたって前時代の物を見つけてきた。\n\n俺としては封印弾をアメリカに見せびらかしたいところだが（絶対ウケる！）、外交担当青の魔女様の意見を窺うと却下された。封印弾はオーバースペックだから駄目、との事。\n\nまあそれはそう。封印弾を使えば、魔術師どころか一般人でもワンチャン魔女や魔法使いを殺し得る。狙撃で時間停滞かけて足元にダイナマイト積み上げれば爆殺できるしな。マジで危ない。",
+      "vi_text": "Hợp lý quá đi chứ.\n\nNhắc đến Mỹ là nhắc đến xã hội dùng súng, nên tôi đã dựa trên mẫu súng trượng \"Diệt Cự Thần\" từng chế tạo trước đây để thiết kế một cây trượng bắn được đạn thật cỡ nòng 5.56mm.\n\nĐạn thật dùng để bắn thử thì Hiyori đã dò hỏi chợ đen và tìm được đồ từ thời đại trước mang về.\n\nVề phần mình, tôi rất muốn đem đạn phong ấn ra khoe với phía Mỹ (chắc chắn họ sẽ thích mê!), nhưng khi hỏi ý kiến của Lam Phù Thủy-sama phụ trách ngoại giao thì bị bác bỏ ngay. Cô ấy bảo đạn phong ấn có thông số vượt mức cần thiết nên không được.\n\nMà đúng là vậy thật. Nếu dùng đạn phong ấn, đừng nói là ma thuật sư, ngay cả người thường nếu may mắn cũng có cơ hội giết được phù thủy hoặc pháp sư. Chỉ cần bắn tỉa làm ngưng đọng thời gian rồi chất thuốc nổ dưới chân là có thể nổ tung giết chết họ được. Nguy hiểm thật sự."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "結局、贈答用の銃杖ガン・ワンドはほどほどの性能にまとめた。\n\nコアはグレムリン製で三層。\n\nクヴァント式魔法圧縮円環はつけたが、二重の交叉タイプにはせず、一重の輪に留める。\n\n逆流防止機構はフルスペックでいい。\n\nそして杖モードと銃モードを切り替える変形機構付き。",
+      "vi_text": "Rốt cuộc, tôi gói gọn hiệu năng của cây súng trượng làm quà tặng ở mức vừa phải.\n\nPhần lõi làm bằng Gremlin ba tầng.\n\nTôi có gắn Vòng nén ma pháp kiểu Quant, nhưng không làm loại hai vòng đan xen mà chỉ dừng ở mức một vòng đơn.\n\nCơ chế chống ma lực chảy ngược thì cứ để thông số tối đa là được.\n\nVà kèm theo cơ cấu biến hình chuyển đổi giữa chế độ trượng và chế độ súng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "ちょっと遊んだのは杖の柄ぐらいだ。フヨウがずっと練習してくれていた木材生成の初実践として、杖の木製部分には全てフヨウが作った軽くて頑丈な木材を使った。たぶん青銅ぐらいの強度はある。それでいて重さは普通の木と変わらないのだから大したものだ。\n\n最後に完成した銃杖ガン・ワンドを贈答品に相応しい上質な桐箱に丁寧に収め、出荷。\n\nあとは結果を待つだけだ。\n\n黒船来航は近い。\n\n俺の魔法杖を見たアメリカの反応やいかに。",
+      "vi_text": "Chỗ duy nhất tôi hơi phá cách một chút là phần cán trượng. Để ứng dụng thực tế lần đầu kỹ năng tạo gỗ mà Fuyou vẫn luôn luyện tập giúp tôi, toàn bộ phần thân gỗ của cây trượng đều dùng loại gỗ nhẹ và bền chắc do Fuyou làm ra. Độ bền của nó có lẽ ngang ngửa đồng thanh. Vậy mà trọng lượng vẫn không khác gì gỗ thường nên thật sự rất đáng nể.\n\nCuối cùng, tôi cẩn thận đặt cây súng trượng đã hoàn thiện vào một chiếc hộp gỗ ngô đồng thượng hạng xứng tầm quà tặng, rồi xuất xưởng.\n\nGiờ chỉ còn việc chờ đợi kết quả thôi.\n\nNgày Tàu Đen cập cảng đã đến gần.\n\nPhản ứng của nước Mỹ khi nhìn thấy cây trượng phép của tôi sẽ ra sao đây."
+    }
+  ]
+}

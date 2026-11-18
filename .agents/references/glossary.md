@@ -193,6 +193,7 @@
 | 山熊 (Yamakuma) | Sơn Hùng | Ma thú / Đại Ma Thú | Đại Ma Thú khổng lồ dài khoảng 40m tại Hokkaido; trên bụng có hoa văn mặt trời, hai cổ tay mang vòng sáng thiêng liêng như vị thần hộ mệnh Kamuy phương Bắc; biểu tượng trên đồng 100 yên mới. |
 | ダイダラボッチ (Daidarabotchi) | Daidarabotchi | Ma vật / Hạng Giáp 1 | Ma vật khổng lồ dài 100m hai chân khoác giáp đá tảng, chiếm cứ vùng hồ Inawashiro chia đôi đảo Honshu; có trí khôn tự tạo giáp và dùng nhiều ma pháp tiếng gầm. |
 | 渡り (Watari) | **Đợt di cư** | Hiện tượng ma vật | Hiện tượng các ma vật hạng Giáp phát sinh bất thường bay vượt biển về phía đông, đánh dấu việc kết thúc đỉnh điểm biến động. |
+| 黄金鷲 | **Đại Bàng Vàng** | Ma thú | Ma thú được Nông trại Ma thú Hokkaido chuẩn bị làm quà tặng ngoại giao cho phái đoàn tàu hơi nước từ Mỹ. |
 
 ---
 

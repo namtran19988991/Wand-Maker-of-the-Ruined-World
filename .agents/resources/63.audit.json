@@ -1,0 +1,63 @@
+{
+  "agent": "novel-editor",
+  "chapter": 63,
+  "summary": "Bản dịch Chương 63 nhìn chung mộc mạc, giữ đúng giọng điệu thực dụng của Oori, tuân thủ tốt quy chuẩn hậu tố kính ngữ (-sama, -san) và hoàn toàn sạch từ cấm cơ học. Các đề xuất tập trung xử lý 1 lỗi dịch word-by-word sai nghĩa ('bẻ gãy tan nát tấm lòng'), 1 lỗi cặp quan hệ từ ('Tuy... nên...'), một số chỗ diễn đạt thừa hoặc lặp ý và chuẩn hóa lại ngữ pháp cho gọn sát bản gốc.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 67,
+      "current_text": "Bên kia chắc cũng chịu thiệt hại nặng nề vì thảm họa Gremlin, vậy mà đã khôi phục ngành công nghiệp đến mức đóng được tàu hơi nước rồi. Đúng là phải nể năng lực sản xuất của Mỹ. Đúng là USA, quốc lực khác hẳn Nhật Bản.",
+      "proposed_text": "Bên kia chắc cũng chịu thiệt hại nặng nề vì thảm họa Gremlin, vậy mà đã khôi phục ngành công nghiệp đến mức đóng được tàu hơi nước rồi. Phải nể năng lực sản xuất của Mỹ thật. Đúng là USA, quốc lực khác hẳn Nhật Bản.",
+      "reason": "Câu gốc 'アメリカの生産力には恐れ入る' không có từ đệm 'Đúng là'; lược bỏ cụm từ này giúp tránh lặp từ 'Đúng là' với câu 'Đúng là USA' ngay liền sau.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 79,
+      "current_text": "Giả sử Nhật Bản là điểm tập kết thì có diệt vong mười lần vẫn còn dư. Nếu chọn cách đối phó thực tế thì chắc chỉ còn nước gom hết phù thủy và pháp sư ra một hòn đảo biệt lập nào đó cố thủ, cầm cự từng chút một để giữ mạng mà thôi.",
+      "proposed_text": "Giả sử Nhật Bản là điểm tập kết thì có diệt vong mười lần vẫn còn dư. Nếu chọn cách đối phó thực tế thì chắc chỉ còn nước gom hết phù thủy và pháp sư ra một hòn đảo biệt lập nào đó cố thủ, cầm hơi giữ mạng mà thôi.",
+      "reason": "Cụm 'cầm cự từng chút một để giữ mạng' diễn đạt dài dòng và lệch sắc thái của '細々と息を繋ぐ' (sống lay lắt/cầm hơi chứ không phải 'từng chút một'); rút gọn thành 'cầm hơi giữ mạng'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 83,
+      "current_text": "Hay là một cửa cược bất ngờ không tưởng, phái đoàn hữu nghị của siêu cường mạnh nhất nước Mỹ đã tiêu diệt sạch đội quân ma vật hạng Giáp rồi mới đến đây?",
+      "proposed_text": "Hay là một cửa cược bất ngờ, phái đoàn hữu nghị của siêu cường mạnh nhất, nước Mỹ, đã tiêu diệt sạch đội quân ma vật hạng Giáp rồi mới đến đây?",
+      "reason": "Cắt từ bồi 'không tưởng' ở 'まさかの' và bổ sung dấu phẩy tách đồng vị ngữ ', nước Mỹ,' để tránh hiểu nhầm ngữ pháp thành 'siêu cường mạnh nhất ở nước Mỹ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 133,
+      "current_text": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng bẻ gãy tan nát tấm lòng của những người thợ lành nghề ở Nhật Bản định bắt chước. Dù có hiểu nguyên lý thì đằng nào cũng không sao chép được. Mà nói đúng hơn, nếu sao chép được thì đáng khen ngợi luôn ấy chứ.",
+      "proposed_text": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng đánh gục tinh thần những người thợ lành nghề ở Nhật Bản định bắt chước. Dù có hiểu nguyên lý thì đằng nào cũng không sao chép được. Mà nói đúng hơn, nếu sao chép được thì đáng khen ngợi luôn ấy chứ.",
+      "reason": "Dịch word-by-word thành ngữ '心をバキバキにへし折ってきた' thành 'bẻ gãy tan nát tấm lòng' bị sai nghĩa tiếng Việt và sến; sửa thành 'đánh gục tinh thần' cho đúng nghĩa và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 135,
+      "current_text": "Ngay cả cơ chế chống ma lực chảy ngược vốn tương đối dễ bắt chước một khi hiểu được nguyên lý, nếu chỉ nhìn mỗi thành phẩm thôi thì cũng khó mà làm theo ngay được. Vì Gremlin nung chảy tái đông đặc nhìn bề ngoài không phân biệt được với Gremlin thông thường. Tuy nó không thể làm vật trung gian phát động ma pháp nên người ta sẽ nhận ra ngay là nó khác với Gremlin thường.",
+      "proposed_text": "Ngay cả cơ chế chống ma lực chảy ngược vốn tương đối dễ bắt chước một khi hiểu được nguyên lý, nếu chỉ nhìn thành phẩm thôi thì cũng khó mà làm theo ngay được. Vì Gremlin nung chảy tái đông đặc nhìn bề ngoài không phân biệt được với Gremlin thông thường. Nhưng nó không thể làm vật trung gian phát động ma pháp nên người ta sẽ nhận ra ngay là nó khác với Gremlin thường.",
+      "reason": "Bỏ từ 'mỗi' trùng lặp trong 'chỉ... mỗi... thôi' ('モノだけ見て') và sửa cặp quan hệ từ sai ngữ pháp 'Tuy... nên...' (do bám cấu trúc '...から、...けど' kiểu Nhật) thành 'Nhưng... nên...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 139,
+      "current_text": "Thứ làm ra lần này suy cho cùng chỉ là quà biếu tặng. Còn theo góc nhìn của tôi thì là hàng mẫu chào hàng.",
+      "proposed_text": "Thứ làm ra lần này suy cho cùng chỉ là quà biếu tặng. Còn với tôi thì đó là hàng mẫu.",
+      "reason": "Cắt bỏ cụm bồi dài 'theo góc nhìn của tôi' ('俺的には') và từ thêm 'chào hàng' gây lặp 'hàng mẫu chào hàng' ('商品サンプル').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 151,
+      "current_text": "Mà đúng là vậy thật. Nếu dùng đạn phong ấn, đừng nói là ma thuật sư, ngay cả người thường nếu may mắn cũng có cơ hội giết được phù thủy hoặc pháp sư. Chỉ cần bắn tỉa làm ngưng đọng thời gian rồi chất thuốc nổ dưới chân là có thể nổ tung giết chết họ được. Nguy hiểm thật sự.",
+      "proposed_text": "Mà đúng là vậy thật. Nếu dùng đạn phong ấn, đừng nói là ma thuật sư, ngay cả người thường cũng có cơ hội giết được phù thủy hoặc pháp sư. Chỉ cần bắn tỉa làm ngưng đọng thời gian rồi chất thuốc nổ dưới chân là có thể cho nổ chết họ được. Nguy hiểm thật sự.",
+      "reason": "Cắt cụm trùng ý 'nếu may mắn' khi đã có 'có cơ hội' cho 'ワンチャン', đồng thời sửa cụm 'nổ tung giết chết họ' bị vướng nội động từ thành 'cho nổ chết họ' ('爆殺できる') cho tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

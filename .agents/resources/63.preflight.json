@@ -1,0 +1,92 @@
+{
+  "chapter": 63,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thấy, chẳng có, chẳng phân biệt nổi",
+      "mandatory_plain_vietnamese": "không thể, không có, không phân biệt được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ trẻ, lũ kỳ giông, lũ thợ",
+      "mandatory_plain_vietnamese": "bọn trẻ, đám kỳ giông lửa, những người thợ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "Lam Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Lam Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "寒さを物ともしない火蜥蜴たちは、フヨウが根っこで捕まえようとしてくるたびにサッと避けミーミー笑う。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 mệnh đề rõ ràng, giữ nguyên nhịp câu 1:1 và từ tượng thanh gốc (サッと, ミーミー), cấm thêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Đám kỳ giông lửa không hề sợ lạnh cứ mỗi lần Fuyou dùng rễ cây định bắt lấy là lại vụt né tránh rồi cười mí mí."
+    },
+    {
+      "jp_sentence": "値段はもちろん高いし、そもそも流通量が少ないから買い逃すと金があっても食べられない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép giải thích nguyên nhân - kết quả tự nhiên, giữ nguyên số mệnh đề 1:1, không tự ý tách câu hay bồi từ cảm xúc.",
+      "locked_vietnamese": "Giá cả tất nhiên là đắt, mà vốn dĩ lượng lưu thông đã ít nên nếu lỡ mất dịp mua thì có tiền cũng không ăn được."
+    },
+    {
+      "jp_sentence": "東京ではやっと造船所が落成したところで、船の建造はこれからだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 vế ngắn gọn, dịch thẳng 1:1, không chèn thêm cặp liên từ hay từ nối rườm rà.",
+      "locked_vietnamese": "Ở Tokyo, xưởng đóng tàu mới vừa khánh thành, việc đóng tàu từ giờ mới bắt đầu."
+    },
+    {
+      "jp_sentence": "そもそも、俺の杖の「多層構造」「クヴァント式魔法圧縮円環」は模倣しようとした日本の腕利き職人たちの心をバキバキにへし折ってきたオーバーテクノロジー。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ nhánh trái dài (模倣しようとした日本の腕利き職人たちの心をバキバキにへし折ってきた bổ nghĩa cho オーバーテクノロジー). Đảo danh từ chính 'công nghệ vượt thời đại' lên trước định ngữ theo ngữ pháp nhánh phải của tiếng Việt.",
+      "locked_vietnamese": "Vốn dĩ, \"cấu trúc đa tầng\" và \"Vòng nén ma pháp kiểu Quant\" trên trượng của tôi là công nghệ vượt thời đại từng bẻ gãy tan nát tấm lòng của những người thợ lành nghề ở Nhật Bản định bắt chước."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "夜のうちに降った雪は辺り一面に積もっていて、俺は防寒着を着て裏庭に雪像を作っていたのだが、山の方からくしゃみが聞こえた。",
+      "zero_padding_check": "Không thêm thán từ, phó từ mức độ hay từ nối dư thừa; giữ nguyên 3 mệnh đề gốc.",
+      "plain_verb_check": "Dùng động từ cơ bản: rơi, phủ kín, mặc đồ giữ ấm, làm tượng tuyết, nghe thấy tiếng hắt xì.",
+      "length_ceiling_target": "30 từ VI / 58 ký tự JP (Ratio < 0.80, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Tuyết rơi trong đêm phủ kín khắp xung quanh, tôi mặc đồ giữ ấm làm tượng tuyết ở sân sau thì nghe thấy tiếng hắt xì từ phía ngọn núi."
+    },
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "でも魔物肉だって悪くない。秘伝のタレに漬けないと食べられないから、どうしても秘伝のタレの原料である胃液由来の酸っぱさがほんのり残ってしまうが、慣れれば気にならない。",
+      "zero_padding_check": "Cắt bỏ các từ đệm rườm rà, đảo nhẹ cụm định ngữ 'dịch dạ dày làm nguyên liệu cho nước sốt' để câu gọn và sát nghĩa.",
+      "plain_verb_check": "Dùng từ đời thường: không tệ, ngâm, vị chua, hơi đọng lại, quen rồi thì không để ý nữa.",
+      "length_ceiling_target": "42 từ VI / 82 ký tự JP (Ratio < 0.80, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Nhưng thịt ma vật cũng không tệ. Phải ngâm nước sốt bí truyền mới ăn được nên vị chua từ dịch dạ dày làm nguyên liệu cho nước sốt kiểu gì cũng hơi đọng lại, nhưng quen rồi thì không để ý nữa."
+    },
+    {
+      "scene_block_id": 4,
+      "jp_sentence": "フヨウがずっと練習してくれていた木材生成の初実践として、杖の木製部分には全てフヨウが作った軽くて頑丈な木材を使った。",
+      "zero_padding_check": "Không thêm trạng từ chỉ mức độ ('vô cùng', 'cực kỳ'), bám sát cấu trúc 2 mệnh đề.",
+      "plain_verb_check": "Dùng từ mộc mạc: ứng dụng thực tế lần đầu, tạo gỗ, luyện tập, nhẹ và bền chắc.",
+      "length_ceiling_target": "33 từ VI / 60 ký tự JP (Ratio < 0.82, đạt chuẩn <= 0.88).",
+      "locked_vietnamese": "Để ứng dụng thực tế lần đầu kỹ năng tạo gỗ mà Fuyou vẫn luôn luyện tập giúp tôi, toàn bộ phần thân gỗ của cây trượng đều dùng loại gỗ nhẹ và bền chắc do Fuyou làm ra."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

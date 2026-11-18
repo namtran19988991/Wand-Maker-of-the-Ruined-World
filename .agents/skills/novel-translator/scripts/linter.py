@@ -294,10 +294,64 @@ def lint_file(file_path: Path, workspace_root: Path):
         return False
 
 
+LENGTH_CEILING_THRESHOLD = 0.88
+LENGTH_CEILING_MIN_JP_CHARS = 20
+
+
+def compute_length_ceiling(jp_text: str, vi_text: str, is_title: bool = False):
+    """Tính số ký tự JP (không khoảng trắng), số từ VI và tỷ lệ Length Ceiling."""
+    jp_clean = re.sub(r"^\d+[\s\u3000]+", "", jp_text.strip()) if is_title else jp_text.strip()
+    vi_clean = re.sub(r"^#\s*Chương\s+\d+:\s*", "", vi_text.strip()) if is_title else vi_text.strip()
+    jp_chars = len(re.sub(r'\s+', '', jp_clean))
+    vi_words = len(vi_clean.split())
+    ratio = (vi_words / jp_chars) if jp_chars > 0 else 0.0
+    return jp_chars, vi_words, ratio
+
+
+def _find_aligned_for_audit(audit_path: Path, workspace_root: Path, data: dict) -> Path | None:
+    """Tìm file .aligned.json cùng chương để kiểm tra Length Ceiling cho đề xuất audit."""
+    chapter = str(data.get("chapter", "")).strip()
+    candidates = []
+    if chapter:
+        candidates.append(audit_path.parent / f"{chapter}.aligned.json")
+        candidates.append(workspace_root / ".agents" / "resources" / f"{chapter}.aligned.json")
+    stem = audit_path.name.replace(".audit.example.json", "").replace(".audit.json", "")
+    if stem:
+        candidates.append(audit_path.parent / f"{stem}.aligned.json")
+        candidates.append(workspace_root / ".agents" / "resources" / f"{stem}.aligned.json")
+    for cand in candidates:
+        if cand.exists():
+            return cand
+    return None
+
+
+def _match_jp_for_proposal(curr: str, prop: str, scenes: list[dict]):
+    """Tìm đoạn JP tương ứng với current_text trong scenes để đo Length Ceiling."""
+    curr_s = curr.strip()
+    if not curr_s:
+        return None
+    for scene in scenes:
+        b_id = scene.get("block_id", 0)
+        jp_text = scene.get("jp_text", "").strip()
+        vi_text = scene.get("vi_text", "").strip()
+        jp_paras = [p.strip() for p in jp_text.split("\n\n") if p.strip()]
+        vi_paras = [p.strip() for p in vi_text.split("\n\n") if p.strip()]
+        if len(jp_paras) == len(vi_paras):
+            for p_idx, (jp_p, vi_p) in enumerate(zip(jp_paras, vi_paras), start=1):
+                if curr_s == vi_p or curr_s in vi_p:
+                    edited_vi = prop.strip() if curr_s == vi_p else vi_p.replace(curr_s, prop.strip(), 1)
+                    return b_id, p_idx, jp_p, edited_vi
+        if curr_s in vi_text:
+            edited_vi = vi_text.replace(curr_s, prop.strip(), 1)
+            return b_id, None, jp_text, edited_vi
+    return None
+
+
 def lint_audit_file(audit_path: Path, workspace_root: Path):
     """
-    Kiểm định tự động tất cả các câu proposed_text trong file audit JSON của Biên tập viên.
-    Bảo đảm các đề xuất của Subagent novel-editor sạch 100% từ cấm trước khi gửi.
+    Kiểm định tự động file audit JSON của Biên tập viên:
+    1. Quét từ cấm trên proposed_text.
+    2. Cảnh báo Phép Trừ (proposed_text > current_text) và Length Ceiling (> 0.88) khi đối chiếu được .aligned.json.
     """
     if not audit_path.exists():
         print(f"[ERROR] File audit không tồn tại: {audit_path}")
@@ -314,37 +368,84 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
 
     proposals = data.get("proposals", [])
     errors = []
-    preflight_ok = True
+    warnings = []
+
+    aligned_scenes = []
+    aligned_path = _find_aligned_for_audit(audit_path, workspace_root, data)
+    if aligned_path:
+        try:
+            al_data = json.loads(aligned_path.read_text(encoding="utf-8"))
+            aligned_scenes = al_data if isinstance(al_data, list) else al_data.get("scenes", [])
+        except Exception:
+            aligned_scenes = []
 
     for prop in proposals:
         prop_id = prop.get("id", "?")
         line_approx = prop.get("line_approx", 0)
+        current_text = prop.get("current_text", "") or prop.get("original_text", "")
         proposed_text = prop.get("proposed_text", "")
         if not proposed_text:
             continue
 
-        # Có thể proposed_text chứa nhiều dòng, duyệt từng dòng
+        # 1. Quét từ cấm trong proposed_text
         for sub_line in proposed_text.splitlines():
             line_violations = check_text_violations(sub_line, guide_rules)
             for reason, fix in line_violations:
                 errors.append((prop_id, line_approx, sub_line, reason, fix))
 
+        # 2. Kiểm tra Phép Trừ (độ dài proposed_text <= current_text)
+        curr_s = current_text.strip()
+        prop_s = proposed_text.strip()
+        if curr_s and len(prop_s) > len(curr_s):
+            warnings.append((
+                prop_id, line_approx,
+                f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
+                "Theo Nguyên tắc Phép Trừ, đề xuất phải ngắn hơn hoặc bằng bản gốc (chỉ ngoại lệ nếu sửa lỗi dịch thiếu ý/sai nghĩa nghiêm trọng)."
+            ))
+
+        # 3. Kiểm tra Length Ceiling trên đoạn sau khi áp dụng proposed_text
+        if aligned_scenes and curr_s:
+            matched = _match_jp_for_proposal(curr_s, prop_s, aligned_scenes)
+            if matched:
+                b_id, p_idx, jp_seg, edited_vi = matched
+                jp_chars, _, ratio = compute_length_ceiling(jp_seg, edited_vi, is_title=(b_id == 0))
+                if jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and ratio > LENGTH_CEILING_THRESHOLD:
+                    loc = f"Block {b_id}" + (f" - Đoạn {p_idx}" if p_idx else "")
+                    warnings.append((
+                        prop_id, line_approx,
+                        f"Length Ceiling sau đề xuất tại {loc} = {ratio:.2f} (vượt {LENGTH_CEILING_THRESHOLD:.2f})",
+                        "Câu sau khi sửa vẫn dài hơn trần dung lượng so với câu JP gốc; kiểm tra xem còn từ thừa cần cắt bỏ không."
+                    ))
+
     print("=" * 80)
     print(f"BÁO CÁO KIỂM ĐỊNH AUDIT LINTER TỰ ĐỘNG: {audit_path.name}")
-    print(f"Tổng số đề xuất kiểm tra: {len(proposals)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc)")
+    al_note = f" | Đối chiếu trần dung lượng: {aligned_path.name}" if aligned_scenes else ""
+    print(f"Tổng số đề xuất kiểm tra: {len(proposals)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc){al_note}")
     print("=" * 80)
 
-    if not errors:
-        print(f"✅ [SUCCESS] 0 lỗi! Toàn bộ đề xuất trong {audit_path.name} hoàn toàn sạch 100% từ cấm!")
-        print("=" * 80)
-        return True
-    else:
+    if errors:
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm trong các đề xuất của BTV:\n")
         for p_id, line_no, text, reason, suggestion in errors:
             snippet = text if len(text) <= 65 else text[:62] + "..."
             print(f"  • Proposal #{p_id} (Dòng ~{line_no}): {reason}")
             print(f"    Đề xuất     : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa : {suggestion}\n")
+
+    if warnings:
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} lưu ý về Phép Trừ / Trần dung lượng:\n")
+        for p_id, line_no, reason, suggestion in warnings:
+            print(f"  • Proposal #{p_id} (Dòng ~{line_no}): {reason}")
+            print(f"    💡 Lưu ý    : {suggestion}\n")
+
+    if not errors and not warnings:
+        print(f"✅ [SUCCESS] 0 lỗi! Toàn bộ đề xuất trong {audit_path.name} hoàn toàn sạch 100% từ cấm và đạt chuẩn dung lượng!")
+        print("=" * 80)
+        return True
+    elif not errors:
+        print(f"✅ [PASSED WITH WARNINGS] Sạch 100% từ cấm. Vui lòng rà soát các cảnh báo Phép Trừ / Length Ceiling ở trên.")
+        print("=" * 80)
+        return True
+    else:
         print("=" * 80)
         return False
 
@@ -394,6 +495,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     warnings = []
 
     for s_idx, scene in enumerate(scenes, start=1):
+        b_id = scene.get("block_id", s_idx)
         vi_text = scene.get("vi_text", "").strip()
         jp_text = scene.get("jp_text", "").strip()
         if not vi_text:
@@ -401,17 +503,37 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
         violations = check_text_violations(vi_text, guide_rules)
         for reason, fix in violations:
-            errors.append((s_idx, vi_text, reason, fix))
+            errors.append((f"Block {b_id:2d}", vi_text, reason, fix))
 
-        jp_chars = len(re.sub(r'\s+', '', jp_text))
-        vi_words = len(vi_text.split())
-        if jp_chars >= 20 and (vi_words / jp_chars) > 0.88:
-            ratio = vi_words / jp_chars
+        jp_paras = [p.strip() for p in jp_text.split("\n\n") if p.strip()]
+        vi_paras = [p.strip() for p in vi_text.split("\n\n") if p.strip()]
+
+        if b_id != 0 and len(jp_paras) != len(vi_paras):
             warnings.append((
-                s_idx, jp_text, vi_text,
-                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt ngưỡng 0.88)",
+                f"Block {b_id:2d}", jp_text, vi_text,
+                f"Lệch số đoạn trong block (JP: {len(jp_paras)} đoạn vs VI: {len(vi_paras)} đoạn)",
+                "Kiểm tra lại bằng `aligner.py --peek <số_chương> --block <id>` để phân biệt lỗi căn chỉnh và dịch thiếu/thừa."
+            ))
+
+        jp_chars, _, ratio = compute_length_ceiling(jp_text, vi_text, is_title=(b_id == 0))
+        block_warned = jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and ratio > LENGTH_CEILING_THRESHOLD
+        if block_warned:
+            warnings.append((
+                f"Block {b_id:2d}", jp_text, vi_text,
+                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt ngưỡng {LENGTH_CEILING_THRESHOLD:.2f})",
                 "Câu dịch tiếng Việt đang dài bất thường so với nguyên tác; hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không."
             ))
+
+        # Đo chi tiết từng cặp đoạn khi trong block khớp 1:1 số đoạn (tránh lọt lưới do trung bình cộng cả block)
+        if b_id != 0 and len(jp_paras) == len(vi_paras) and len(vi_paras) > 1:
+            for p_idx, (jp_p, vi_p) in enumerate(zip(jp_paras, vi_paras), start=1):
+                p_jp_chars, _, p_ratio = compute_length_ceiling(jp_p, vi_p)
+                if p_jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and p_ratio > LENGTH_CEILING_THRESHOLD:
+                    warnings.append((
+                        f"Block {b_id:2d} - Đoạn {p_idx}", jp_p, vi_p,
+                        f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (vượt ngưỡng {LENGTH_CEILING_THRESHOLD:.2f})",
+                        "Đoạn này dài hơn ngưỡng so với câu JP tương ứng; rà soát từ bồi hoặc giải nghĩa ngầm."
+                    ))
 
     nuances = data.get("style_nuances", []) if isinstance(data, dict) else []
 
@@ -430,18 +552,18 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
     if errors:
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm / dấu câu bắt buộc phải sửa:\n")
-        for s_no, text, reason, suggestion in errors:
+        for s_label, text, reason, suggestion in errors:
             snippet = text if len(text) <= 65 else text[:62] + "..."
-            print(f"  • Block {s_no:2d}: {reason}")
+            print(f"  • {s_label}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
 
     if warnings:
-        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} đoạn có dấu hiệu bồi chữ / vượt trần dung lượng (Length Ceiling):\n")
-        for s_no, jp, vi, reason, suggestion in warnings:
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo dung lượng (Length Ceiling) / lệch đoạn:\n")
+        for s_label, jp, vi, reason, suggestion in warnings:
             jp_snip = jp if len(jp) <= 50 else jp[:47] + "..."
             vi_snip = vi if len(vi) <= 65 else vi[:62] + "..."
-            print(f"  • Block {s_no:2d}: {reason}")
+            print(f"  • {s_label}: {reason}")
             print(f"    Gốc JP     : \"{jp_snip}\"")
             print(f"    Dịch VI    : \"{vi_snip}\"")
             print(f"    💡 Lưu ý   : {suggestion}\n")

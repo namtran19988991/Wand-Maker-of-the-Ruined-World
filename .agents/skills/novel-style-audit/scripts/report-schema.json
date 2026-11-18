@@ -2,11 +2,18 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "NovelEditorAuditReport",
   "type": "object",
-  "required": ["agent", "chapter", "summary", "proposals"],
+  "required": [
+    "agent",
+    "chapter",
+    "summary",
+    "proposals"
+  ],
   "properties": {
     "agent": {
       "type": "string",
-      "enum": ["novel-editor"]
+      "enum": [
+        "novel-editor"
+      ]
     },
     "chapter": {
       "type": "integer"
@@ -20,7 +27,14 @@
       "description": "Danh sách các đề xuất tinh gọn, sửa lỗi diễn đạt lê thê, tô vẽ quá đà hoặc vi phạm từ cấm so với bản gốc",
       "items": {
         "type": "object",
-        "required": ["id", "line_approx", "current_text", "proposed_text", "reason", "reference"],
+        "required": [
+          "id",
+          "line_approx",
+          "current_text",
+          "proposed_text",
+          "reason",
+          "reference"
+        ],
         "properties": {
           "id": {
             "type": "integer"
@@ -35,7 +49,6 @@
           },
           "proposed_text": {
             "type": "string",
-            "description": "Đoạn văn bản sau khi được Biên tập viên nâng tầm"
           },
           "reason": {
             "type": "string",
@@ -43,11 +56,9 @@
           },
           "reference": {
             "type": "string",
-            "description": "Đầu mục tham chiếu trong 4 Trụ Cột Văn Phong hoặc anti-ai-guide.md hoặc human-samples.md (ví dụ: 'Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê', 'anti-ai-guide.md: Bảng bài trừ văn dịch máy')."
           }
         }
       }
     }
   }
 }
-

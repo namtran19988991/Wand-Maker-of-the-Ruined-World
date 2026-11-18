@@ -996,8 +996,10 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
       const blockIdx = p.block_idx;
       if (blockIdx !== undefined && state.blocks[blockIdx]) {{
+        const isHeading = state.blocks[blockIdx].type === 'heading';
         const textarea = document.getElementById(`textarea-${{blockIdx}}`);
-        const currentBlockText = textarea ? textarea.value : state.blocks[blockIdx].text;
+        const rawCurrent = textarea ? textarea.value : state.blocks[blockIdx].text;
+        const currentBlockText = isHeading ? (rawCurrent || '').replace(/^#+\s*/, '').trim() : rawCurrent;
 
         // 1. Save pre-proposal text for reliable undo
         if (state.preProposalTexts[proposalId] === undefined) {{
@@ -1006,18 +1008,23 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
         // 2. Compute new proposed text
         let newText = currentBlockText;
-        const origSnippet = (p.original_text || p.current_text || '').trim();
+        let origSnippet = (p.original_text || p.current_text || '').trim();
+        let propText = (p.proposed_text || '').trim();
+        if (isHeading) {{
+          origSnippet = origSnippet.replace(/^#+\s*/, '').trim();
+          propText = propText.replace(/^#+\s*/, '').trim();
+        }}
         if (origSnippet && currentBlockText.includes(origSnippet)) {{
-          newText = currentBlockText.replace(origSnippet, p.proposed_text.trim());
+          newText = currentBlockText.replace(origSnippet, propText);
         }} else {{
-          newText = p.proposed_text.trim();
+          newText = propText;
         }}
 
         if (textarea) {{
           textarea.value = newText;
           autoResizeTextarea(textarea);
         }}
-        state.blocks[blockIdx].text = newText;
+        state.blocks[blockIdx].text = isHeading ? ('# ' + newText) : newText;
 
         // 3. Register modified & applied state
         state.appliedProposals.add(proposalId);
@@ -1072,16 +1079,18 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       const blockIdx = p.block_idx;
       if (blockIdx === undefined || !state.blocks[blockIdx]) return;
 
+      const isHeading = state.blocks[blockIdx].type === 'heading';
       const textarea = document.getElementById(`textarea-${{blockIdx}}`);
-      const prevText = state.preProposalTexts[proposalId] !== undefined
+      const rawPrevText = state.preProposalTexts[proposalId] !== undefined
         ? state.preProposalTexts[proposalId]
         : (state.originalTexts[blockIdx] || p.original_text || p.current_text || '');
+      const prevText = isHeading ? (rawPrevText || '').replace(/^#+\s*/, '').trim() : rawPrevText;
 
       if (textarea) {{
         textarea.value = prevText;
         autoResizeTextarea(textarea);
       }}
-      state.blocks[blockIdx].text = prevText;
+      state.blocks[blockIdx].text = isHeading ? ('# ' + prevText) : prevText;
       delete state.preProposalTexts[proposalId];
       state.appliedProposals.delete(proposalId);
 
@@ -1854,14 +1863,36 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       const article = document.getElementById('reader-article');
       if (!article) return;
 
+      function buildProposalPillsHtml(props) {{
+        let badgesHtml = '';
+        let actionsHtml = '';
+        (props || []).forEach(p => {{
+          const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+          const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+          badgesHtml += `
+            <button id="btn-proposal-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
+              <span>💡 Đề xuất #${{p.id}}</span>
+            </button>`;
+          actionsHtml += `
+            <button id="btn-action-prop-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
+              💡 Gợi ý #${{p.id}}
+            </button>`;
+        }});
+        return {{ badgesHtml, actionsHtml }};
+      }}
+
       let html = '';
       state.blocks.forEach(b => {{
         const idx = b.idx;
         const text = b.text || '';
         if (b.type === 'heading') {{
           const cleanTitle = text.replace(/^#+\s*/, '').trim();
+          const props = b.proposals || [];
+          const hasProp = props.length > 0;
+          const highlight = hasProp ? "border-indigo-500/30 bg-indigo-950/10" : "border-transparent hover:border-slate-700/80 hover:bg-slate-850/30";
+          const {{ badgesHtml, actionsHtml }} = buildProposalPillsHtml(props);
           html += `
-            <div id="block-${{idx}}" data-block-idx="${{idx}}" onclick="focusBlockTextarea(${{idx}}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/30 cursor-text">
+            <div id="block-${{idx}}" data-block-idx="${{idx}}" onclick="focusBlockTextarea(${{idx}}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border ${{highlight}} cursor-text">
               <div class="relative">
                 <textarea id="textarea-${{idx}}"
                   class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-white font-sans text-2xl md:text-3xl font-bold tracking-tight resize-none overflow-hidden"
@@ -1869,11 +1900,15 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
                   placeholder="Nhập tiêu đề chương..."
                   oninput="handleBlockInput(${{idx}})"
                   onkeydown="handleBlockKeydown(event, ${{idx}})">${{escapeHtml(cleanTitle)}}</textarea>
-                <div class="mt-2.5 flex items-center justify-between gap-2">
-                  <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
-                    ✏️ Đã sửa tiêu đề
-                  </span>
+                <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="edited-badge-${{idx}}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+                      ✏️ Đã sửa tiêu đề
+                    </span>
+                    ${{badgesHtml}}
+                  </div>
                   <div id="action-pill-${{idx}}" class="flex items-center gap-1.5 ml-auto">
+                    ${{actionsHtml}}
                     <button id="btn-revert-${{idx}}" onclick="revertBlockToOriginal(${{idx}})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục tiêu đề gốc">
                       ↺ Hoàn tác
                     </button>
@@ -1892,20 +1927,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
           const props = b.proposals || [];
           const hasProp = props.length > 0;
           const highlight = hasProp ? "border-indigo-500/30 bg-indigo-950/10" : "";
-          let badgesHtml = '';
-          let actionsHtml = '';
-          props.forEach(p => {{
-            const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
-            const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
-            badgesHtml += `
-              <button id="btn-proposal-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
-                <span>💡 Đề xuất #${{p.id}}</span>
-              </button>`;
-            actionsHtml += `
-              <button id="btn-action-prop-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
-                💡 Gợi ý #${{p.id}}
-              </button>`;
-          }});
+          const {{ badgesHtml, actionsHtml }} = buildProposalPillsHtml(props);
 
           html += `
             <div id="block-${{idx}}" data-block-idx="${{idx}}" onclick="focusBlockTextarea(${{idx}}, event)" class="group relative my-3 p-3.5 rounded-2xl transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/40 cursor-text ${{highlight}}">
@@ -2020,7 +2042,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 """
 
 BLOCK_HEADING_TEMPLATE = """
-  <div id="block-{idx}" data-block-idx="{idx}" onclick="focusBlockTextarea({idx}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border border-transparent hover:border-slate-700/80 hover:bg-slate-850/30 cursor-text">
+  <div id="block-{idx}" data-block-idx="{idx}" onclick="focusBlockTextarea({idx}, event)" class="group relative my-6 pt-2 pb-4 border-b border-slate-800 rounded-2xl p-4 transition duration-150 border {highlight_classes} cursor-text">
     <div class="relative">
       <textarea id="textarea-{idx}"
         class="block-text-content w-full bg-transparent border-0 outline-none focus:outline-none focus:ring-0 p-0 text-white font-sans text-2xl md:text-3xl font-bold tracking-tight resize-none overflow-hidden"
@@ -2028,11 +2050,15 @@ BLOCK_HEADING_TEMPLATE = """
         placeholder="Nhập tiêu đề chương..."
         oninput="handleBlockInput({idx})"
         onkeydown="handleBlockKeydown(event, {idx})">{clean_title}</textarea>
-      <div class="mt-2.5 flex items-center justify-between gap-2">
-        <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
-          ✏️ Đã sửa tiêu đề
-        </span>
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="edited-badge-{idx}" class="hidden text-xs px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
+            ✏️ Đã sửa tiêu đề
+          </span>
+          {proposals_badges_html}
+        </div>
         <div id="action-pill-{idx}" class="flex items-center gap-1.5 ml-auto">
+          {proposals_actions_html}
           <button id="btn-revert-{idx}" onclick="revertBlockToOriginal({idx})" class="hidden text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 border border-slate-700/80 font-medium transition shadow-sm" title="Khôi phục tiêu đề gốc">
             ↺ Hoàn tác
           </button>
@@ -2122,25 +2148,29 @@ def match_proposals_to_blocks(blocks, proposals):
 
         matched_idx = None
 
-        # 1. Exact match / containment (bắt buộc curr hoặc prop không được rỗng)
+        # 1. Exact match / containment (hỗ trợ cả paragraph và heading)
+        curr_clean = re.sub(r'^#+\s*', '', curr).strip()
+        prop_clean = re.sub(r'^#+\s*', '', prop).strip()
         for b in blocks:
-            if b["type"] != "paragraph":
+            if b["type"] not in ("paragraph", "heading"):
                 continue
             b_text = b["text"].strip()
-            if curr and curr in b_text:
+            b_clean = re.sub(r'^#+\s*', '', b_text).strip() if b["type"] == "heading" else b_text
+            if curr and (curr in b_text or (curr_clean and curr_clean in b_clean)):
                 matched_idx = b["idx"]
                 break
-            if prop and prop in b_text:
+            if prop and (prop in b_text or (prop_clean and prop_clean in b_clean)):
                 matched_idx = b["idx"]
                 break
 
         # 1b. Đoạn văn nằm trọn trong bản gốc đề xuất (chỉ áp dụng khi độ dài đủ lớn >= 15 ký tự)
         if matched_idx is None and curr:
             for b in blocks:
-                if b["type"] != "paragraph":
+                if b["type"] not in ("paragraph", "heading"):
                     continue
                 b_text = b["text"].strip()
-                if len(b_text) >= 15 and b_text in curr:
+                b_clean = re.sub(r'^#+\s*', '', b_text).strip() if b["type"] == "heading" else b_text
+                if (len(b_text) >= 15 and b_text in curr) or (len(b_clean) >= 15 and b_clean in curr_clean):
                     matched_idx = b["idx"]
                     break
 
@@ -2148,7 +2178,7 @@ def match_proposals_to_blocks(blocks, proposals):
         if matched_idx is None and curr:
             sentences = [s.strip() for s in curr.replace('\n', '. ').split('.') if len(s.strip()) >= 15]
             for b in blocks:
-                if b["type"] != "paragraph":
+                if b["type"] not in ("paragraph", "heading"):
                     continue
                 for s in sentences:
                     if s in b["text"]:
@@ -2161,7 +2191,7 @@ def match_proposals_to_blocks(blocks, proposals):
         if matched_idx is None and line_approx > 0:
             best_dist = float('inf')
             for b in blocks:
-                if b["type"] != "paragraph":
+                if b["type"] not in ("paragraph", "heading"):
                     continue
                 mid_line = (b["start_line"] + b["end_line"]) / 2
                 dist = abs(mid_line - line_approx)
@@ -2186,6 +2216,27 @@ def match_proposals_to_blocks(blocks, proposals):
     return mapped_proposals
 
 
+def build_proposal_pills_html(proposals):
+    """Tạo HTML cho badge và nút action của các đề xuất gắn vào block."""
+    badges = []
+    actions = []
+    for p in proposals:
+        p_id = p.get("id", 1)
+        is_human = "human-samples" in p.get("reference", "").lower()
+        badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
+        badges.append(f"""
+          <button id="btn-proposal-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-full {badge_style} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
+            <span>💡 Đề xuất #{p_id}</span>
+          </button>
+        """)
+        actions.append(f"""
+          <button id="btn-action-prop-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
+            💡 Gợi ý #{p_id}
+          </button>
+        """)
+    return "".join(badges), "".join(actions)
+
+
 def render_html_page(chapter_num, md_path: Path, audit_json_path: Path, output_html_path: Path, server_port: int = 3006):
     md_content = md_path.read_text(encoding="utf-8")
     audit_data = json.loads(audit_json_path.read_text(encoding="utf-8")) if audit_json_path.exists() else {}
@@ -2202,38 +2253,29 @@ def render_html_page(chapter_num, md_path: Path, audit_json_path: Path, output_h
 
         if b_type == "heading":
             clean_title = text.replace("#", "").strip()
-            rendered_blocks_html.append(BLOCK_HEADING_TEMPLATE.format(idx=idx, clean_title=html.escape(clean_title)))
+            has_prop = len(b["proposals"]) > 0
+            highlight = "border-indigo-500/30 bg-indigo-950/10" if has_prop else "border-transparent hover:border-slate-700/80 hover:bg-slate-850/30"
+            badges_html, actions_html = build_proposal_pills_html(b["proposals"])
+            rendered_blocks_html.append(BLOCK_HEADING_TEMPLATE.format(
+                idx=idx,
+                clean_title=html.escape(clean_title),
+                highlight_classes=highlight,
+                proposals_badges_html=badges_html,
+                proposals_actions_html=actions_html,
+            ))
         elif b_type == "separator":
             rendered_blocks_html.append(BLOCK_SEPARATOR_TEMPLATE.format(idx=idx))
         else:
             has_prop = len(b["proposals"]) > 0
             highlight = "border-indigo-500/30 bg-indigo-950/10" if has_prop else ""
-
-            # Proposals badge html
-            badges = []
-            actions = []
-            for p in b["proposals"]:
-                p_id = p.get("id", 1)
-                is_human = "human-samples" in p.get("reference", "").lower()
-                badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
-                
-                badges.append(f"""
-                  <button id="btn-proposal-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-full {badge_style} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
-                    <span>💡 Đề xuất #{p_id}</span>
-                  </button>
-                """)
-                actions.append(f"""
-                  <button id="btn-action-prop-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
-                    💡 Gợi ý #{p_id}
-                  </button>
-                """)
+            badges_html, actions_html = build_proposal_pills_html(b["proposals"])
 
             rendered_blocks_html.append(BLOCK_PARAGRAPH_TEMPLATE.format(
                 idx=idx,
                 escaped_text=html.escape(text),
                 highlight_classes=highlight,
-                proposals_badges_html="".join(badges),
-                proposals_actions_html="".join(actions)
+                proposals_badges_html=badges_html,
+                proposals_actions_html=actions_html
             ))
 
     rendered_html = HTML_PAGE_TEMPLATE.format(

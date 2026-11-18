@@ -5,119 +5,99 @@ description: Kỹ năng kiểm toán văn phong Light Novel độc lập, soi ch
 
 # Kỹ Năng Kiểm Toán Đối Chiếu Song Ngữ & Tinh Gọn (Bilingual Fidelity Audit Skill)
 
-Kỹ năng này cung cấp quy trình và hướng dẫn chi tiết từng bước cho Subagent `novel-editor` thực thi việc soi chiếu, đối chiếu song ngữ và đảm bảo bản dịch tiếng Việt **tinh gọn và khớp với bản gốc nhất có thể** theo nguyên tắc "Phép Trừ" (Subtractive Auditing) sau khi đã vượt qua Linter cơ học.
+Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `novel-editor` thực thi việc đối chiếu song ngữ từ `.aligned.json`, bắt lỗi diễn đạt theo **Nguyên tắc Phép Trừ** và xuất báo cáo kiểm toán `.audit.json` đạt chuẩn Linter.
 
 ---
 
-## 1. Cấu Trúc Tài Nguyên Kỹ Năng
+## 1. Tài Nguyên Kỹ Năng
 
-- **`scripts/report-schema.json`**: Schema JSON chuẩn ràng buộc cấu trúc dữ liệu lưu tại file `[số].audit.json`.
-- **`.agents/references/style-audit-rubric.md`**: Sổ tay nghiệp vụ hướng dẫn nhận diện lỗi diễn đạt lê thê, tô vẽ quá đà, quy chuẩn đối chiếu `aligned.json` và quy chuẩn điền 5 Trụ cột tham chiếu.
-- **`.agents/references/tooling-guide.md`**: Sổ tay tra cứu toàn bộ cú pháp lệnh CLI, các cờ tiện ích (`-al`, `-a`, `-s`, Smart Auto-Detection), công cụ tra cứu thực thể (`entity_recorder.py search`) và cơ chế Black-box của các script.
+- **`references/style-audit-rubric.md`**: Sổ tay tiêu chí bắt lỗi, bảng chỉ mục **5 Trụ cột** và quy chuẩn điền trường `reason`, `reference`.
+- **`scripts/report-schema.json`**: JSON Schema chuẩn ràng buộc cấu trúc file `.agents/resources/[số].audit.json`.
+- **`.agents/references/tooling-guide.md`**: Sổ tay tra cứu đầy đủ cờ mở rộng CLI, lưu ý Windows PowerShell và ma trận phân quyền thực thi (chỉ mở đọc khi cần tra cứu ngoài các lệnh chuẩn bên dưới).
 
 ---
 
-## 2. Quy Trình Thực Thi 3 Bước
+## 2. Quy Trình Triển Khai 3 Bước
 
 ```mermaid
 flowchart TD
-    S1["Bước 1: Tiếp Nhận & Chạy Radar Tiền Kiểm Song Ngữ (*.aligned.json)"] --> S2["Bước 2: Soi Chiếu Từng Cặp Đoạn Theo Phép Trừ (Chốt chặn No False-Positive)"]
-    S2 --> S3["Bước 3: Lưu File *.audit.json & Gửi Tín Hiệu Ngắn Qua send_message"]
+    S1["Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh (*.aligned.json)"] --> S2["Bước 2: Phẫu Thuật Phép Trừ Trong <thought>"]
+    S2 --> S3["Bước 3: Lưu *.audit.json, Chạy Linter --audit & Gửi Tín Hiệu"]
 ```
 
-### Bước 1: Tiếp Nhận & Đọc Dữ Liệu Song Ngữ Phân Đoạn
+### Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh
 
-> [!IMPORTANT]
-> **Ranh giới tài liệu & Tối ưu hóa Context (Strict Document Boundary):**
-> 1. Subagent **CHỈ ĐỌC DUY NHẤT** file dữ liệu song ngữ `.agents/resources/<file_vi>.aligned.json`. File này đã tích hợp đầy đủ 100% văn bản tiếng Nhật (`jp_text`), tiếng Việt (`vi_text`), số dòng tương ứng và trường `style_nuances` (cảnh báo quy chuẩn văn phong đặc thù của chương).
-> 2. Tuyệt đối **KHÔNG CẦN mở đọc file `anti-ai-guide.md` 200 dòng** vì toàn bộ 209 quy tắc đã được tích hợp tự động qua script Linter.
-> 3. TUYỆT ĐỐI KHÔNG đọc các file mã nguồn giao diện/tooling (`generate_reader_editor.py`, `serve_editor.py`...).
-> 4. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu tin nhắn từ Main Agent vô tình đề cập tới các file khác ngoài `.aligned.json` (như file `_jp.txt` hay `.md`), Subagent tự động bỏ qua và kiên quyết chỉ đọc duy nhất file `.aligned.json`.
+1. **Nạp tài liệu quy chuẩn nội bộ kỹ năng (nếu chưa đọc trong phiên):**
+   Dùng `read_file` đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu.
 
-1. **Khởi chạy Radar Tiền Kiểm Song Ngữ:**
-   Dùng công cụ `run_command` chạy ngay:
+2. **Khởi chạy Radar Tiền Kiểm Song Ngữ:**
+   Chạy lệnh sau bằng `run_command`:
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/<file_vi>.aligned.json
    ```
-   Radar sẽ lập tức chỉ điểm:
-   - Các quy chuẩn văn phong đặc thù cần tuân thủ trong chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2, kính ngữ tiếng Nhật Mục 9...).
-   - Danh sách các Scene Block dính cảnh báo bôi chữ / vượt trần dung lượng (`Length Ceiling > 0.88`).
-   - Danh sách các Scene Block dính từ cấm (nếu có).
+   Radar sẽ chỉ điểm:
+   - Quy chuẩn văn phong đặc thù của chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2, kính ngữ Mục 9...).
+   - Các Scene Block hoặc **từng đoạn cụ thể** (`Block X - Đoạn Y`) vượt trần dung lượng (`Length Ceiling > 0.88`), cùng cảnh báo lệch số đoạn nếu có.
+   - Các Scene Block còn sót từ cấm (nếu có).
 
-2. **Tra Cứu Nhanh Quy Chuẩn Văn Phong Bằng Script (On-Demand Style Extractor):**
-   Khi phát hiện các điểm chạm về quy chuẩn văn phong cần rà soát sâu (Mục 8 Diction Policy, Mục 9 Kính ngữ & Danh xưng, Mục 10 Tên nhân vật, Mục 3 Lời dẫn truyện...), Subagent dùng công cụ `run_command` tra cứu:
+3. **Tra cứu bổ sung on-demand qua CLI (chỉ chạy khi gặp nghi vấn):**
+   - **Quy chuẩn văn phong (`style-guide.md`):**
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
+     ```
+     *(Xem chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).*
+   - **Thực thể, quan hệ xưng hô & thuật ngữ:**
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
+     ```
+   - **Tiền lệ chuyển ngữ từ các chương trước (chỉ chạy khi `entity_recorder.py search` không có kết quả và nghi ngờ tên riêng/thuật ngữ dịch lệch chương trước):**
+     ```powershell
+     Select-String -Path "[0-9]*.md" -Pattern "<cụm từ>" -Context 1,1
+     ```
+   *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua `send_message`, không tự mở đọc tài liệu cấm).*
+
+4. **Đọc dữ liệu song ngữ:** Dùng `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu từng cặp `jp_text` và `vi_text` (bao gồm `block_id: 0` là tiêu đề chương và `block_id: 1..N` là thân bài), ưu tiên rà sâu các Scene Block bị Radar đánh dấu.
+
+5. **Xử lý khi phát hiện lệch đoạn (`Paragraph Mismatch`):**
+   Nếu trong một `block_id` thấy số đoạn `jp_text` và `vi_text` không khớp nhau (hoặc nghi ngờ trôi ranh giới đoạn), chạy lệnh soi cửa sổ hẹp:
    ```bash
-   python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
+   python -B .agents/skills/novel-translator/scripts/aligner.py --peek <số_chương> --block <block_id> --radius 3
    ```
-   *(Xem danh mục chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).* Tuyệt đối KHÔNG cần mở đọc toàn bộ file `style-guide.md` thủ công.
-
-3. **Tra Cứu Nhanh Thực Thể, Xưng Hô & Tiền Lệ Xuyên Chương (Entity & Precedent Lookup):**
-   Khi có nghi vấn về tên nhân vật, quan hệ xưng hô hoặc định danh thuật ngữ so với cơ sở dữ liệu dự án, Subagent dùng công cụ `run_command` tra cứu:
-   ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
-   ```
-   Khi cần tra cứu cách các chương trước chuyển ngữ một cụm từ đặc thù:
-   ```powershell
-   Select-String -Path "[0-9]*.md" -Pattern "<cụm từ>" -Context 1,1
-   ```
-
-4. **Đọc dữ liệu phân đoạn:** Dùng công cụ `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu trực tiếp `jp_text` và `vi_text`.
-
-5. **Nắm bắt trọng tâm audit:** Ưu tiên phẫu thuật sâu các Scene Block đã được Radar chỉ điểm dính cảnh báo Length Ceiling, quy chuẩn niệm chú ma pháp hoặc danh xưng/kính ngữ.
+   - **Nếu là lỗi căn chỉnh (`aligner.py`):** Câu đối xứng nằm ngay ngoài ranh giới block trong cửa sổ `--peek` ➔ giữ nguyên văn bản (không xóa oan), ghi chú cảnh báo lệch block vào `summary`.
+   - **Nếu là lỗi dịch thừa / dịch thiếu thật sự:** Vùng lân cận `_jp.txt` không có câu tương ứng (dịch bịa thêm) hoặc có câu JP bị bỏ sót trong `[số].md` ➔ tạo proposal cắt bỏ hoặc dịch bổ sung theo đúng hợp đồng Phép Trừ.
 
 ---
 
-### Bước 2: Soi Chiếu Nghiệp Vụ & Đề Xuất Sửa Đổi Theo Nguyên Tắc "Phép Trừ" (Subtractive Audit)
+### Bước 2: Phẫu Thuật Song Ngữ Theo Phép Trừ (3-Step Subtractive Drill)
 
-1. **Kích hoạt Giao thức Suy nghĩ sâu trong `<thought>` (Deep Reflection Protocol):**
-   - **Phân luồng Bối cảnh động & Trích xuất bài mẫu ở chế độ Kiểm chứng:** Dùng công cụ `run_command` chạy script `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách nhóm có trong chương]` (hoặc `--list`). Chỉ dùng bài mẫu để tham khảo cách gỡ câu bị lỗi dịch chữ đơ cứng hoặc ngữ pháp dịch máy (Translationese); **nghiêm cấm dùng bài mẫu để viết lại hoặc tô vẽ các câu vốn đã dịch sát gốc và đúng ngữ pháp**.
-   - **Phẫu thuật song ngữ 3 bước theo Phép Trừ (3-Step Subtractive Drill):**
-     * **Bước 1 (Soi gốc JP):** Đếm đúng số lượng mệnh đề và xác định cấp độ từ vựng gốc trong `jp_text`.
-     * **Bước 2 (Chỉ điểm từ thừa trong VI):** Khoanh vùng chính xác các từ do Main Agent tự bồi thêm (thán từ, phó từ mức độ, từ nối, giải nghĩa ngầm, từ láy không có `オノマトペ`, động từ/tính từ bị nâng cấp Hán-Việt hoặc gán ghép tính cách tăng động/tiếng lóng không có trong gốc). **Nếu `vi_text` đã khớp sát nghĩa 1:1 và đúng ngữ pháp -> Bỏ qua ngay, không tạo proposal (Chốt chặn No False-Positive Edits).**
-     * **Bước 3 (Tạo `proposed_text` bằng Phép Trừ):** Xóa bỏ các từ thừa/từ nâng cấp vừa tìm thấy ở Bước 2, trả câu văn về trạng thái mộc mạc, ngắn gọn và sát mặt chữ tiếng Nhật nhất.
-   - **Rà soát trong `<thought>` theo Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
-     * Câu `proposed_text` có ngắn hơn hoặc bằng câu `vi_text` ban đầu không? Có đảm bảo không vượt trần dung lượng (`Length Ceiling <= 0.88` / `1.2x`) không?
-     * Đã cắt sạch 100% các từ bồi (thán từ, phó từ mức độ, liên từ tự bịa)?
-     * Có sạch 100% từ cấm trong `anti-ai-guide.md` (Bảng 1, Bảng 2 và Bảng 3 - Chống nâng cấp từ vựng) không?
-     * Có tuân thủ đúng quy chuẩn danh xưng, kính ngữ và tên nhân vật theo trường `style_nuances` của chương (và tra cứu `style_extractor.py 8 10` nếu cần) không?
-     * Có chứa bất kỳ từ láy hay thành ngữ nào khi `jp_text` không có từ tượng thanh tương đương không?
-     * Động từ/tính từ đã được hạ cấp về từ đời thường trực diện chưa?
-     * **Chốt chặn chống spam lệnh:** Tuyệt đối **KHÔNG gọi `linter.py -t` lặp đi lặp lại** để test từng câu/cụm từ đề xuất ở Bước 2; hãy ghi thẳng toàn bộ đề xuất vào file `.audit.json` ở Bước 3 rồi chạy `linter.py --audit` một lần duy nhất.
+1. **Nạp bộ chuẩn cú pháp Audit (CHỈ chạy khi gặp câu nghi vấn):**
+   - **Điều kiện gọi:** Chỉ chạy khi gặp câu nghi ngờ vi phạm **Trụ cột 1** (*lủng củng ngữ pháp tiếng Việt, bổ ngữ nhánh trái dài, chuỗi `て`, word-by-word sai nghĩa*) hoặc nghi ngờ **bồi cặp liên từ làm lệch nhịp 1:1** (Trụ cột 2). Nếu chương không có các câu nghi vấn này ➔ **bỏ qua bước này**.
+   - **Lệnh gọi (chế độ Zero-Bleed):**
+     ```bash
+     python -B .agents/skills/novel-translator/scripts/sample_extractor.py --audit
+     ```
+     *(Hoặc chỉ xem nguyên tắc nhịp `-r` / một mục cụ thể `-s <số mục> --syntax`; tuyệt đối không nạp theo nhóm bối cảnh `1..4` và không chép từ lóng/thành ngữ từ ví dụ sang `proposed_text`).*
 
-2. **Quy chuẩn điền trường tham chiếu (`reference` & `reason`):**
-   - `reason`: Chỉ rõ từ nào trong `vi_text` là từ thừa/từ nâng cấp không có trong `jp_text` cần phải cắt bỏ.
-   - `reference`: Điền đúng chỉ mục Trụ cột đánh giá (Trụ cột 1 đến Trụ cột 5) theo quy định tại `.agents/references/style-audit-rubric.md`.
+2. **Thực hiện 3 bước đối chiếu trong `<thought>` cho từng đoạn nghi vấn:**
+   - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`):** Đếm số mệnh đề, xác định cấp độ từ vựng và sắc thái gốc.
+   - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`):** Đối chiếu theo **5 Trụ cột** và chốt chặn phân biệt *sát gốc 1:1 vs. word-by-word lỗi* tại `references/style-audit-rubric.md` để chỉ rõ từ thừa, giải nghĩa ngầm, từ nâng cấp Hán-Việt, từ láy/thành ngữ tự bịa hoặc lỗi cú pháp/sai nghĩa. Nếu không chỉ ra được lỗi cụ thể ➔ bỏ qua (`No False-Positive Edits`).
+   - **Bước 2.3 — Chốt `proposed_text` bằng Phép Trừ (`[Chốt proposed_text]`):** Cắt bỏ toàn bộ phần thừa / hạ cấp từ vựng về mức phổ thông tương ứng 1:1 với `jp_text`.
 
-3. **Quy mô đề xuất:** Tinh gọn, đúng mực, chỉ đưa ra các đề xuất thực sự cắt bỏ được sự rườm rà/tô vẽ để trả lại độ khớp gốc 1:1; tuyệt đối không ép số lượng đề xuất ảo khi bản dịch đã mộc mạc chuẩn xác.
+3. **Rà soát nhanh trong `<thought>` trước khi xuất JSON:**
+   - `proposed_text` ngắn hơn hoặc bằng `current_text` (Phép Trừ) và giữ đúng nghĩa gốc *(tỷ lệ `Length Ceiling <= 0.88` sẽ được `linter.py --audit` tự động đối chiếu ở Bước 3)*.
+   - Đã loại sạch từ bồi, từ láy tự bịa (khi không có `オノマトペ`) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
+   - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
+   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`.
 
 ---
 
-### Bước 3: Đóng Gói Payload JSON, Lưu File Audit Trước & Chạy Linter Một Lần (Write-First, Lint-Once)
+### Bước 3: Đóng Gói, Kiểm Định & Bàn Giao
 
-1. Chuẩn hóa danh sách đề xuất thành khối JSON theo schema tại `scripts/report-schema.json`.
-
-2. Thiết lập chính xác 2 trường quan trọng cho mỗi đề xuất:
-   - `reason`: Nêu rõ khuyết điểm cụ thể cần cắt bỏ hoặc từ vựng cần hạ cấp.
-   - `reference`: Điền đúng chỉ mục Trụ cột 1 - 5 tương ứng.
-
-3. **Lưu file JSON thực thụ trước:** Gọi công cụ `write_file` lưu thẳng toàn bộ khối JSON đầy đủ này vào file `.agents/resources/<file_vi>.audit.json` (ví dụ: `.agents/resources/34.audit.json`) tại thư mục tài nguyên dự án trước khi chạy kiểm định.
-
-4. **Kiểm Định Cơ Học Một Lần Trên File Bằng Linter:** Sau khi đã ghi file, dùng công cụ `run_command` chạy **1 lệnh duy nhất**:
+1. **Đóng gói JSON:** Tạo cấu trúc đề xuất theo `scripts/report-schema.json`.
+2. **Ghi file trước:** Dùng `write_file` lưu toàn bộ JSON vào `.agents/resources/<file_vi>.audit.json`.
+3. **Kiểm định 1 lần bằng Linter:**
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
-   Nếu phát hiện lỗi vi phạm từ cấm ở `Proposal #X` nào trong các câu `proposed_text`, Subagent dùng `write_file` sửa lại ngay trong `.audit.json` và chạy lại `--audit` cho tới khi đạt `✅ [SUCCESS] 0 lỗi!` trước khi gửi tín hiệu bàn giao.
-
-5. **Gửi tín hiệu ngắn bàn giao qua `send_message` (Tiết kiệm Token):**
-   - **TUYỆT ĐỐI KHÔNG** gửi lại toàn bộ mảng `proposals` qua `send_message`.
-   - **CHỈ GỬI** một khối JSON tín hiệu trạng thái ngắn gọn:
-     ```json
-     {
-       "agent": "novel-editor",
-       "chapter": 34,
-       "status": "COMPLETED",
-       "audit_file": ".agents/resources/34.audit.json",
-       "total_proposals": 12,
-       "summary": "Nhận xét tổng quan về độ khớp gốc và tinh gọn của chương (ngắn gọn 2 câu)"
-     }
-     ```
+   Nếu có `Proposal #X` vi phạm từ cấm hoặc cấu trúc, dùng `write_file` sửa lại trực tiếp trong `.audit.json` và chạy lại lệnh `--audit` cho tới khi đạt `✅ [SUCCESS] 0 lỗi!`.
+4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` theo đúng hợp đồng đầu ra tại `novel-editor.md`.

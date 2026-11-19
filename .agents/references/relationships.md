@@ -84,3 +84,7 @@
 | Vợ của Ebina | Ebina Akinori | **em** | **anh** | Vợ chồng thân mật, bộc trực. |
 | Conrad Williams | Lam Phù Thủy | **tôi** | **cô** | Thái độ lịch thiệp, ngoại giao, thoáng say đắm vẻ đẹp của Lam Phù Thủy khi mới gặp. |
 | Lam Phù Thủy | Conrad Williams | **tôi** | **anh** | Xã giao lịch sự theo nghi thức ngoại giao nhưng cảnh giác cao độ vì ngoại hình Elf giống Pháp sư vùng Iruma. |
+| Conrad Williams | Glenn Grayling | **tôi** | **cậu** | Bạn bè, chiến hữu thân thiết; Conrad tính tình điềm tĩnh, xoa dịu tính nóng nảy của Glenn. |
+| Glenn Grayling | Conrad Williams | **tôi** | **cậu** | Bạn bè, chiến hữu vào sinh ra tử; Glenn thẳng thắn, ngang hàng, xưng hô thân mật suồng sã (dùng お前 / gọi thẳng tên Conrad). |
+| Mục Ngọc Phù Thủy | Conrad Williams | **tôi** | **anh** | Đại diện phía Nhật Bản đối thoại ngoại giao lịch sự, hòa nhã. |
+| Conrad Williams | Mục Ngọc Phù Thủy | **tôi** | **cô** | Sứ giả Mỹ giao tiếp nhã nhặn, lịch thiệp và tôn trọng. |

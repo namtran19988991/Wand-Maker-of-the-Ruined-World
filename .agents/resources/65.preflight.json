@@ -1,0 +1,116 @@
+{
+  "chapter": 65,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "hai người, hai cô ấy, cô ấy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "nếu, cứ, khi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ người đó, lũ đại diện",
+      "mandatory_plain_vietnamese": "nhóm người, các đại diện, họ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "大変",
+      "ai_risk_escalation": "dã man, ghê gớm",
+      "mandatory_plain_vietnamese": "rất, vô cùng",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "最悪",
+      "ai_risk_escalation": "khôn cùng, tồi tệ khôn cùng",
+      "mandatory_plain_vietnamese": "tồi tệ nhất, rất tệ, tồi tệ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "アメリカからの事情説明は謎を明らかにしたが、深まる謎もある。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ đúng cấu trúc 2 mệnh đề đối lập song song nối bằng 'nhưng', không tự ý bồi cặp liên từ phân tích 'Tuy... nhưng...'.",
+      "locked_vietnamese": "Lời giải thích tình hình từ phía Mỹ đã làm sáng tỏ nhiều bí ẩn, nhưng cũng có những bí ẩn càng sâu thêm."
+    },
+    {
+      "jp_sentence": "ワケも分からずサングラスを受け取った目玉の魔女だが、単眼ではサイズが合わない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 2 mệnh đề 1:1 nối trực tiếp bằng 'nhưng', không chèn liên từ thừa hay giải thích ngầm.",
+      "locked_vietnamese": "Mục Ngọc Phù Thủy nhận lấy chiếc kính râm mà không hiểu chuyện gì, nhưng một mắt thì kích cỡ không vừa."
+    },
+    {
+      "jp_sentence": "だが誰もが魔石に目が行き、邪魔な付着物にも何か意味があるとは思いもしなかった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Bảo toàn cấu trúc trần thuật 2 vế nối tiếp trực tiếp của nguyên tác, không bồi cặp liên từ 'Vì... nên...'.",
+      "locked_vietnamese": "Thế nhưng ai cũng chỉ để mắt tới ma thạch, không hề nghĩ rằng lớp bám vướng víu kia cũng có ý nghĩa gì đó."
+    },
+    {
+      "jp_sentence": "反射で動いた目玉の魔女はハッとしてすぐ杖の切っ先を下げ詠唱を中断したが、青の魔女は止まらない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp hành động liên hoàn và vế tương phản trực diện ở cuối câu, không tách vụn hoặc thêm từ nối giải thích.",
+      "locked_vietnamese": "Mục Ngọc Phù Thủy hành động theo phản xạ liền giật mình hạ ngay đầu trượng xuống và ngắt niệm chú, nhưng Lam Phù Thủy không dừng lại."
+    },
+    {
+      "jp_sentence": "さて何から聞いていこうかと考えていた目玉の魔女は、キリッとした真面目な表情のまま尻尾の興奮を隠せていない大日向に苦笑し、まず魔法文字から聞く事にした。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 (Left-branching Complex Clause - Mục 11): Câu có 2 cụm định ngữ nhánh trái dài trước danh từ nhân vật. Đưa vế suy nghĩ lên đầu câu làm nền rồi dẫn ra hành động chính thuận dòng tiếng Việt.",
+      "locked_vietnamese": "Đang nghĩ xem nên hỏi từ chuyện gì trước, Mục Ngọc Phù Thủy bật cười gượng nhìn Ohinata đang giữ vẻ mặt nghiêm túc nhưng không giấu nổi cái đuôi phấn khích, rồi quyết định hỏi về ký tự ma pháp trước tiên."
+    },
+    {
+      "jp_sentence": "例えば騎乗能力を劇的に上げ人類の歴史すら変えたと言われる鐙あぶみも、単純かつ極めて有用な物であるにも関わらず、中国で発明され広まるまで騎乗文化があるどの地域でも知られていなかった。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 (Left-branching Complex Clause - Mục 11): Cụm bổ nghĩa rất dài đứng trước danh từ 'bàn đạp yên ngựa' kết hợp vế thời gian trước mệnh đề phủ định; chuyển sang cấu trúc giải thích nhánh phải mượt mà trong tiếng Việt.",
+      "locked_vietnamese": "Ví dụ như bàn đạp yên ngựa, thứ được cho là đã nâng cao đáng kể khả năng cưỡi ngựa và thay đổi cả lịch sử nhân loại, dù là vật đơn giản và cực kỳ hữu ích, nhưng trước khi được phát minh và lan rộng ở Trung Quốc thì không được biết đến ở bất kỳ vùng nào có văn hóa cưỡi ngựa."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 7,
+      "jp_sentence": "魔女や魔法使いは得手不得手はあれど、魔力コントロールによって同じ事ができる。しかし魔法文字が使えれば「文字通り」一般人でも疑似的な魔力コントロールが可能になるのだ。",
+      "zero_padding_check": "Không thêm phó từ nhấn mạnh hay từ đệm thừa thãi; giữ đúng cấu trúc 2 câu giải thích mạch lạc.",
+      "plain_verb_check": "Dùng 'có mặt mạnh mặt yếu' thay cho từ Hán-Việt sách vở 'sở trường sở đoản', dùng 'mô phỏng' thay cho từ khó hiểu.",
+      "length_ceiling_target": "79 ký tự JP -> khoảng 48 từ VI, sát lượng thông tin gốc và đảm bảo ngưỡng Length Ceiling <= 0.88.",
+      "locked_vietnamese": "Phù thủy và pháp sư tuy có mặt mạnh mặt yếu, nhưng đều làm được điều tương tự nhờ kiểm soát ma lực. Tuy nhiên, nếu dùng được ký tự ma pháp thì \"đúng theo nghĩa đen\", ngay cả người thường cũng có thể kiểm soát ma lực mô phỏng."
+    },
+    {
+      "scene_block_id": 12,
+      "jp_sentence": "『甘いぞコンラッド！　事情があったとしてもだ、外交の場でそれをこうまで表に出すとはどういう了見だ？　こちらが無償で物資を渡し、技術も渡しているというのに。せめて外面だけでも友好を作るのが礼儀というものではないのか』",
+      "zero_padding_check": "Loại bỏ các từ đệm sáo rỗng ('cơ chứ', 'sao lại có thể'); giữ nhịp thoại phản biện trực diện gãy gọn của Glenn.",
+      "plain_verb_check": "Dùng từ đời thường 'mềm mỏng', 'lộ hẳn ra mặt', 'có ý gì', 'giữ vẻ ngoài hữu nghị', không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "105 ký tự JP -> khoảng 59 từ VI, sát dung lượng gốc và không giải nghĩa ngầm.",
+      "locked_vietnamese": "\"Cậu mềm mỏng quá đấy, Conrad! Dù có hoàn cảnh riêng đi nữa, lộ hẳn ra mặt đến mức này trên bàn ngoại giao là có ý gì? Trong khi bên này đã tặng vật tư miễn phí, lại còn trao cả kỹ thuật. Ít nhất cũng phải giữ vẻ ngoài hữu nghị mới là phép lịch sự chứ?\""
+    },
+    {
+      "scene_block_id": 19,
+      "jp_sentence": "だがコンラッドはソレをされて、冷静だった。日本が見せた醜態を交渉カードに使ってくるどころか、謝罪すらしてきた。入間のような善人を取り繕っているだけの邪悪だったら有り得ない事だ。",
+      "zero_padding_check": "Giữ nguyên 3 câu đơn ngắn gọn, không ghép câu hay thêm thán từ cảm thán vào nội tâm của Lam Phù Thủy.",
+      "plain_verb_check": "Dùng 'cảnh mất mặt', 'kẻ xấu xa', 'chỉ giả vờ làm người tốt', tránh từ Hán-Việt bóng bẩy.",
+      "length_ceiling_target": "91 ký tự JP -> khoảng 51 từ VI, bảo toàn đúng nhịp sắc gọn của nguyên tác.",
+      "locked_vietnamese": "Thế nhưng bị đối xử như vậy, Conrad vẫn bình tĩnh. Không những không lấy cảnh mất mặt phía Nhật vừa phô bày làm quân bài đàm phán, anh ta thậm chí còn xin lỗi. Nếu là kẻ xấu xa chỉ giả vờ làm người tốt như Iruma thì chuyện đó không thể xảy ra."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

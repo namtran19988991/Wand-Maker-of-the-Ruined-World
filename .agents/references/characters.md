@@ -67,3 +67,4 @@
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù thủy 12 tuổi nhỏ tuổi nhất Hội đồng Phù thủy Tokyo, cai quản quận Kita; từng bị Pháp sư vùng Iruma điều khiển bằng ma pháp khiển rối thời kỳ đầu thảm họa, sở trường điều khiển quỹ đạo quả cầu sáng trắng của câu chú Bắn nát đi (Dau-a-a). |
 | コンラッド・ウィリアムズ (Conrad Williams) | **Conrad Williams** | Tổng đội trưởng Đội đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư chủng tộc Elf tóc vàng mắt xanh, dẫn đầu phái đoàn ngoại giao Tàu Đen. |
 | グレン・グレイリング (Glenn Grayling) | **Glenn Grayling** | Đội trưởng Đội trinh sát thuộc Đội đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư (mutant) có ngoại hình chuột khổng lồ đi bằng hai chân và có túi bụng. |
+| 安西 (Anzai) | **Anzai** | Một lính danh dự thuộc đoàn đón tiếp phái đoàn Mỹ của Nhật Bản, được Mục Ngọc Phù Thủy nhờ đi mượn tế cụ dải Mobius. |

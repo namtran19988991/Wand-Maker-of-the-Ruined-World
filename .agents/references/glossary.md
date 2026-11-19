@@ -79,7 +79,8 @@
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
-| 魔法文字 (Mahou Moji) | **Chữ viết ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích trượng liên hoàn Mobius Hariti. |
+| 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích trượng liên hoàn Mobius Hariti. |
+| 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
 
 ---
 
@@ -112,6 +113,8 @@
 | 沸き立て×××我が××血潮デーニッ、我が××怒りギュナ。貴様のハトバト血をデーニッ一滴残らずダワータグ・絞り出しミミ゛ン、先祖へのラソテフ贖いと××リ×しようクワワ | **Sục sôi đi (×××) dòng máu (××) của ta (Denitt), cơn giận (××) của ta (Gyuna). Vắt kiệt (Mimin) máu (Denitt) của ngươi (Hatobato) không chừa một giọt (Dawatagu), đem làm (Kuwawa) vật chuộc tội (××ri×) trước tổ tiên (Rasotefu)** | Thần chú ma pháp | Ma pháp máu tầm gần cực mạnh của Lam Phù Thủy, rút cạn toàn bộ ma lực và máu của mục tiêu qua tiếp xúc trực tiếp. |
 | 我らはナウテッ城塞ドッド | **Chúng ta là (Nautet) pháo đài (Doddo)** | Thần chú ma pháp | Ma pháp phòng ngự tạo bức tường chắn bán trong suốt giữa không trung của phù thủy hộ vệ băng Arataki. |
 | 撃ち砕けダゥア゛ー | **Bắn nát đi (Dau-a-a)** | Thần chú ma pháp | Ma pháp tấn công sở trường của Phù Thủy Phương Bắc phóng ra quả cầu sáng màu trắng; câu chú ngắn hơn ma pháp thương băng, khi kết hợp với vòng nén ma pháp sẽ hóa thành viên đạn trắng sắc bén. |
+| 共にトゥガ立ち向かおう・クムヂトオァ。命尽きるまで×××××××× | **Cùng nhau (Tuga) đương đầu (Kumujitooa). Cho đến khi mạng sống chấm dứt (××××××××)** | Thần chú cường hóa | Ma pháp cường hóa nhiều mục tiêu của Conrad dùng chung từ then chốt với ma pháp khiển rối của Pháp sư vùng Iruma. |
+| Youダル notタル grantedクェァ・ an× audience××ピヲパ | **Ngươi (Daru) không (Taru) được ban (Kuea) quyền (×) tiếp kiến (×× Piwopa)** | Thần chú phòng hộ | Câu chú tiếng Anh do Glenn Grayling niệm khi đứng chắn bảo vệ Conrad. |
 
 ---
 
@@ -322,6 +325,7 @@
 | 磁場逆再生機構 | **Cơ chế đảo ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
 | 魔力鍛錬棺 | **Quan tài rèn luyện ma lực** | Thiết bị ma pháp | Thiết bị dạng hộp đứng cỡ nhà vệ sinh di động gắn nam châm xung quanh và xoay bằng động cơ dây cót, sản xuất hàng loạt ở Tokyo để người dân rèn luyện ma lực. |
 | 新円 / 旧円 | **yên mới / yên cũ** | Tiền tệ | Hệ thống tiền tệ tái phát hành sau thảm họa Gremlin với tỷ giá 1 yên mới bằng 10 yên cũ. |
+| シローレーカー | **Shirorekha** | Ngôn ngữ học | Đường thẳng nằm ngang nối liền các ký tự trong câu của chữ Devanagari, cũng xuất hiện trong hệ ký tự ma pháp. |
 
 ---
 

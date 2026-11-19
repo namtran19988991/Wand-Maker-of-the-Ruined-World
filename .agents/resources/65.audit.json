@@ -1,0 +1,239 @@
+{
+  "agent": "novel-editor",
+  "chapter": 65,
+  "summary": "Bản dịch Chương 65 truyền tải đầy đủ nội dung, giữ vững thuật ngữ và quy chuẩn niệm chú, không dính từ cấm cơ học. Các điểm cần gọt tập trung vào một số cụm bị động dịch máy, bổ ngữ nhánh trái dài làm lủng củng cú pháp, vài chỗ lặp từ bồi và dịch lệch sắc thái ngữ cảnh.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Con chuột kéo tay áo của Conrad đang nghiêng đầu, rồi ghé tai nói nhỏ.",
+      "proposed_text": "Conrad đang nghiêng đầu, con chuột kéo tay áo anh rồi ghé tai nói nhỏ.",
+      "reason": "Cụm 'kéo tay áo của Conrad đang nghiêng đầu' bám nguyên bổ ngữ nhánh trái tiếng Nhật (首を傾げるコンラッドの袖), gây lủng củng và dễ nhầm quan hệ bổ nghĩa; đảo vế hành động của Conrad lên đầu câu cho thuận ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 2,
+      "line_approx": 33,
+      "current_text": "Nghe lời Mục Ngọc Phù Thủy, một lính danh dự giơ tay chào, bước nhanh nhưng không gây tiếng động và giữ đúng lễ nghi rời khỏi phòng.",
+      "proposed_text": "Nghe lời Mục Ngọc Phù Thủy, một lính danh dự giơ tay chào, bước nhanh rời phòng nhưng không gây tiếng động, giữ đúng lễ nghi.",
+      "reason": "Cụm 'và giữ đúng lễ nghi rời khỏi phòng' bám trật tự nhánh trái tiếng Nhật (礼儀を保ち退室する), làm cụm 'giữ đúng lễ nghi' dính trực tiếp vào 'rời khỏi phòng' gây lủng củng; đưa động từ 'rời phòng' lên sau 'bước nhanh' và ngắt rõ vế trạng thái.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 3,
+      "line_approx": 47,
+      "current_text": "Ví dụ như bàn đạp yên ngựa, thứ được cho là đã nâng cao đáng kể khả năng cưỡi ngựa và thay đổi cả lịch sử nhân loại, dù là vật đơn giản và cực kỳ hữu ích, nhưng trước khi được phát minh và lan rộng ở Trung Quốc thì không được biết đến ở bất kỳ vùng nào có văn hóa cưỡi ngựa.",
+      "proposed_text": "Ví dụ như bàn đạp yên ngựa, thứ được cho là đã nâng cao đáng kể khả năng cưỡi ngựa và thay đổi cả lịch sử nhân loại, dù đơn giản và cực kỳ hữu ích, trước khi được phát minh và lan rộng ở Trung Quốc vẫn chưa vùng nào có văn hóa cưỡi ngựa biết đến.",
+      "reason": "Dính cấu trúc bị động dịch máy 'không được biết đến ở bất kỳ vùng nào...' (lặp 'được' 3 lần trong cùng một câu) và chồng 3 từ nối 'dù ..., nhưng ... thì ...'; chuyển vế cuối sang chủ động và cắt từ thừa 'là vật', 'nhưng', 'thì', 'bất kỳ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh dịch bị động máy móc) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 51,
+      "current_text": "Người lính danh dự nhanh chóng mang tế cụ, tức Gremlin được gia công theo hình dải Mobius tới.",
+      "proposed_text": "Người lính danh dự nhanh chóng mang tới tế cụ, tức Gremlin gia công theo hình dải Mobius.",
+      "reason": "Giữ trật tự động từ cuối câu kiểu tiếng Nhật (...を持ってきた) khiến từ 'tới' bị tách xa khỏi 'mang' sau cụm giải thích dài, kèm chữ 'được' bị động thừa; gộp gọn 'mang tới' lên trước tân ngữ và lược 'được'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh dịch bị động máy móc) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 5,
+      "line_approx": 61,
+      "current_text": "Hiểu ra các chữ cái hiển thị đang lần lượt thay đổi tương ứng với phát âm, Giáo sư Ohinata muốn lập tức đóng cửa trong phòng nghiên cứu để tìm hiểu chi tiết, nhưng tình hình hiện tại không cho phép. Cô bé không thể bỏ ngang việc thông dịch được.",
+      "proposed_text": "Hiểu ra các chữ cái hiển thị đang lần lượt thay đổi tương ứng với phát âm, Giáo sư Ohinata muốn lập tức nhốt mình trong phòng nghiên cứu để tìm hiểu chi tiết, nhưng tình hình không cho phép. Cô bé không thể bỏ ngang việc thông dịch được.",
+      "reason": "Cụm 'đóng cửa trong phòng nghiên cứu' dịch chưa sát nghĩa '研究室にこもり' (dễ hiểu nhầm thành hành động đóng cánh cửa ở bên trong phòng), kèm từ thừa 'hiện tại' không có trong '状況が状況である'; sửa thành 'nhốt mình trong phòng nghiên cứu' và cắt 'hiện tại'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 71,
+      "current_text": "Nhờ các ký hiệu tu từ, có thể thêm ý nghĩa bổ sung cho câu văn hoặc giới hạn ý nghĩa của nó.",
+      "proposed_text": "Nhờ các ký hiệu tu từ, có thể bổ sung ý nghĩa cho câu văn hoặc giới hạn ý nghĩa của nó.",
+      "reason": "Cụm 'thêm ý nghĩa bổ sung' lặp nghĩa thừa giữa 'thêm' và 'bổ sung' cho một cụm gốc '追加の意味を持たせたり'; rút gọn thành 'bổ sung ý nghĩa'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 75,
+      "current_text": "Khi bổ nghĩa câu này bằng ký hiệu tu từ, ý định của câu văn sẽ thay đổi thành \"chém bằng kiếm lớn\", \"chém bằng kiếm nhỏ\", \"chém nông bằng kiếm\", \"chém sâu bằng kiếm\", từ đó có thể tùy chỉnh ma pháp theo sự thay đổi của câu văn.",
+      "proposed_text": "Khi bổ nghĩa cho câu này bằng ký hiệu tu từ, dụng ý của câu văn sẽ đổi thành \"chém bằng kiếm lớn\", \"chém bằng kiếm nhỏ\", \"chém nông bằng kiếm\", \"chém sâu bằng kiếm\", từ đó có thể tùy chỉnh ma pháp theo thay đổi của câu văn.",
+      "reason": "Thiếu giới từ 'cho' trong 'bổ nghĩa câu này', dịch máy '文章の意図するところ' thành 'ý định của câu văn' sai sắc thái (ý định dùng cho người, câu văn dùng 'dụng ý'), đồng thời lược bỏ danh từ hóa 'sự' trong 'theo sự thay đổi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"sự + động từ\") | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 89,
+      "current_text": "\"61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan, 0,9% Gremlin. Mưa sao băng chòm Shantak đã làm rơi ma thạch xuống, và bám trên những viên ma thạch đó có hỗn hợp đá và kim loại đúng không? Đó là thành phần giống hệt loại kim loại kia đấy.\"",
+      "proposed_text": "\"61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan, 0,9% Gremlin. Mưa sao băng chòm Shantak đã làm rơi ma thạch xuống, và bám trên những viên ma thạch đó có hỗn hợp đá và kim loại đúng không? Nó có thành phần giống hệt loại kim loại kia.\"",
+      "reason": "Câu cuối 'Đó là thành phần giống hệt loại kim loại kia đấy' lệch logic đối chiếu do dịch máy 'あの金属と同じ成分です' (so sánh 'thành phần' với 'loại kim loại') và thêm tiểu từ 'đấy' không có trong gốc; sửa thành 'Nó có thành phần giống hệt loại kim loại kia.'",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 9,
+      "line_approx": 93,
+      "current_text": "Giáo sư Ohinata đang ghi chép lại một lần nữa xìu xuống.",
+      "proposed_text": "Đang ghi chép, Giáo sư Ohinata lại xìu xuống.",
+      "reason": "Cụm 'lại một lần nữa' lặp nghĩa thừa cho một từ gốc '再び', lại đặt 'lại' sát sau 'ghi chép' dễ đọc nhầm thành 'ghi chép lại'; rút gọn và tách vế rõ ràng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 101,
+      "current_text": "Phần lớn ma thạch đều được bao phủ bởi hỗn hợp đá và kim loại.",
+      "proposed_text": "Phần lớn ma thạch đều bọc trong hỗn hợp đá và kim loại.",
+      "reason": "Cụm 'được bao phủ bởi' là cấu trúc bị động dịch máy từ 'に覆われていた' dùng với vật vô tri; đổi sang cách nói thuần Việt gọn hơn 'bọc trong'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh dịch bị động máy móc) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 11,
+      "line_approx": 111,
+      "current_text": "Ngay cả người thợ làm trượng phép huyền thoại niềm tự hào của Tokyo cũng không hề để tâm đến lớp bám trên ma thạch mà vứt đi.",
+      "proposed_text": "Ngay cả thợ làm trượng phép huyền thoại mà Tokyo tự hào cũng không hề để tâm đến lớp bám trên ma thạch mà vứt đi.",
+      "reason": "Hai cụm danh từ đồng vị 'người thợ làm trượng phép huyền thoại' và 'niềm tự hào của Tokyo' đặt liền nhau không ngắt nghỉ gây lủng củng; chuyển về định ngữ động từ sát gốc '東京が誇る' là 'mà Tokyo tự hào' và bỏ 'người' thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 12,
+      "line_approx": 113,
+      "current_text": "Conrad dịu dàng an ủi các đại diện Nhật Bản đang chán nản vì sự bỏ sót của bản thân.",
+      "proposed_text": "Conrad dịu dàng an ủi các đại diện Nhật Bản đang chán nản vì sơ suất của mình.",
+      "reason": "Cụm 'vì sự bỏ sót của bản thân' dính danh từ hóa hành chính 'sự + động từ' và dịch cứng đại từ '自分達の' thành 'của bản thân'; tinh giản thành 'vì sơ suất của mình'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"sự + động từ\") | human-samples.md Mục 9.2 (Ví dụ: \"khả năng bảo trì\" - Tinh giản cấu trúc hành chính khô cứng)"
+    },
+    {
+      "id": 13,
+      "line_approx": 119,
+      "current_text": "Trước những lời thân thiện của Conrad, Lam Phù Thủy vẫn giữ tâm thế nghi ngờ.",
+      "proposed_text": "Trước những lời thân thiện của Conrad, Lam Phù Thủy vẫn nghi ngờ.",
+      "reason": "Cụm từ Hán-Việt sách vở 'giữ tâm thế' tự bồi thêm không có trong '疑ってかかった'; cắt bỏ để trả câu về mức đời thường sát nghĩa gốc.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 14,
+      "line_approx": 123,
+      "current_text": "Lam Phù Thủy không giỏi che giấu thái độ ngoài mặt. Trong số hai sứ giả Mỹ đã nhận ra sự nghi ngờ đó, Glenn giật giật ria mép và nhăn mặt vẻ khó chịu, nhưng Conrad vẫn niềm nở đáp lời.",
+      "proposed_text": "Lam Phù Thủy không giỏi che giấu thái độ. Trong số hai sứ giả Mỹ đã nhận ra sự nghi ngờ đó, Glenn giật giật ria mép và nhăn mặt vẻ khó chịu, nhưng Conrad vẫn niềm nở đáp lời.",
+      "reason": "Cụm 'che giấu thái độ ngoài mặt' thừa từ 'ngoài mặt' và cấn logic ngữ nghĩa (đã lộ 'ngoài mặt' thì không đi cùng 'che giấu'); cắt bỏ 'ngoài mặt' cho gọn và chính xác nghĩa '腹芸が上手くない'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 15,
+      "line_approx": 175,
+      "current_text": "Mục Ngọc Phù Thủy bị nỗi sợ hãi thúc đẩy, còn Lam Phù Thủy là lòng căm thù, cả hai cùng lúc định niệm chú tấn công Conrad.",
+      "proposed_text": "Nỗi sợ thúc đẩy Mục Ngọc Phù Thủy, lòng căm thù thúc đẩy Lam Phù Thủy, cả hai cùng lúc định niệm chú tấn công Conrad.",
+      "reason": "Vế 1 dùng bị động ('bị nỗi sợ hãi thúc đẩy') nhưng vế 2 ghép 'còn Lam Phù Thủy là lòng căm thù' gây lệch cấu trúc song song tiếng Việt; chuyển sang chủ động đối xứng và lược từ thừa 'bị', 'hãi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh dịch bị động máy móc) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 16,
+      "line_approx": 179,
+      "current_text": "Sát ý tràn đầy, cô ấy cất tiếng niệm chú.",
+      "proposed_text": "Sát ý tràn đầy, cô ấy niệm chú.",
+      "reason": "Cụm 'cất tiếng' là từ bồi không có mặt chữ trong câu gốc ngắn gọn '殺意を漲らせ呪文を唱える'; cắt bỏ để giữ nhịp dứt khoát.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 17,
+      "line_approx": 183,
+      "current_text": "Giáo sư Ohinata vội lao từ phía sau tới bịt miệng Lam Phù Thủy đang kích hoạt cơ chế nén ma pháp của Kyanos với ma lực tuôn trào. Lời niệm chú bị cắt ngang.",
+      "proposed_text": "Khi Lam Phù Thủy kích hoạt cơ chế nén ma pháp của Kyanos, ma lực tuôn trào, Giáo sư Ohinata vội lao từ phía sau tới bịt miệng cô. Lời niệm chú bị cắt ngang.",
+      "reason": "Cụm bổ ngữ nhánh trái dài 'キュアノスの魔法圧縮を起動し、魔力を滾らせる青の魔女' dồn phía sau tân ngữ khiến câu nặng đuôi và dễ nhầm quan hệ bổ nghĩa của 'với ma lực tuôn trào'; đảo hành động nền của Lam Phù Thủy lên đầu câu cho rõ trình tự.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 18,
+      "line_approx": 189,
+      "current_text": "Lam Phù Thủy không thể mạnh tay hất Ohinata đang ôm lấy mình từ phía sau ra, vừa cố vùng ra vừa gào lên không giấu nổi cơn giận.",
+      "proposed_text": "Lam Phù Thủy không thể mạnh tay hất Ohinata đang ôm sau lưng ra, vừa cố giãy vừa gào lên không giấu nổi cơn giận.",
+      "reason": "Cụm bổ ngữ dài 'đang ôm lấy mình từ phía sau' tách chữ 'ra' quá xa khỏi 'hất' và lặp chữ 'ra' ở 'vùng ra'; rút gọn thành 'đang ôm sau lưng' và dùng 'giãy' cho 'もがきながら'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 19,
+      "line_approx": 205,
+      "current_text": "Lam Phù Thủy vẫn còn đang kích động ngồi xuống ghế trong khi được Giáo sư Ohinata trấn an.",
+      "proposed_text": "Vẫn đang kích động, Lam Phù Thủy vừa được Giáo sư Ohinata trấn an vừa ngồi xuống ghế.",
+      "reason": "Dồn 3 từ trạng thái thừa 'vẫn còn đang' cho 'まだ...している' và dịch máy bị động 'trong khi được ... trấn an' từ 'に宥められながら'; tách bổ ngữ lên đầu, cắt 'còn' thừa và dùng 'vừa... vừa...' sát nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 20,
+      "line_approx": 221,
+      "current_text": "Thế nhưng vì Lam Phù Thủy không có tim nên rơi đúng vào điều kiện tim ngừng đập, vô hiệu hóa được ma pháp khiển rối. Hóa ra lại là thiên địch của Iruma ngay vào phút chót, Lam Phù Thủy đã đánh bại tên pháp sư nguy hiểm nhất ấy sau một trận đấu tay đôi.",
+      "proposed_text": "Thế nhưng vì Lam Phù Thủy không có tim nên rơi đúng vào điều kiện tim ngừng đập, vô hiệu hóa được ma pháp khiển rối. Đến phút chót mới rõ là thiên địch của Iruma, Lam Phù Thủy đã đánh bại tên pháp sư nguy hiểm nhất sau trận đấu tay đôi.",
+      "reason": "Vế 'Hóa ra lại là thiên địch của Iruma ngay vào phút chót' làm lệch sắc thái của '土壇場で判明した' (đến phút chót mới lộ ra là thiên địch, chứ không phải mới trở thành) kèm các từ bồi 'lại', 'ngay', 'ấy', 'một'; chỉnh sát nghĩa gốc và cắt từ thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 21,
+      "line_approx": 225,
+      "current_text": "Anh ấy xoa dịu Glenn đang liên tục nói \"Không thể tin được\", \"Đàm phán đổ vỡ rồi\", \"Về nước thôi\", rồi tự mình ngồi xuống.",
+      "proposed_text": "Anh ấy xoa dịu Glenn đang liên tục nói \"Không thể tin được\", \"Đàm phán đổ vỡ rồi\", \"Về nước thôi\", rồi cũng ngồi xuống.",
+      "reason": "Dịch '自らも着席する' thành 'tự mình ngồi xuống' làm sai sắc thái trợ từ 'も' (cũng ngồi xuống theo sau Lam Phù Thủy, chứ không phải tự ngồi lấy không cần ai giúp); sửa thành 'rồi cũng ngồi xuống'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 22,
+      "line_approx": 229,
+      "current_text": "Conrad nở nụ cười tươi như thể không phải vừa suýt bị giết ngay trước đó, thậm chí còn tỏ vẻ quan tâm mà nói.",
+      "proposed_text": "Conrad nở nụ cười tươi chẳng giống người vừa suýt bị giết, thậm chí còn tỏ vẻ quan tâm mà nói.",
+      "reason": "Chuỗi hư từ dịch word-by-word 'như thể không phải vừa suýt bị giết' lủng củng và lặp thời gian thừa 'vừa ... ngay trước đó' cho một từ '今しがた'; rút gọn tự nhiên thành 'chẳng giống người vừa suýt bị giết'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 23,
+      "line_approx": 231,
+      "current_text": "\"Tôi không hiểu các cô vừa nói gì, nhưng tôi có nghe thấy từ Iruma. Tôi đã nghe Địa Ngục Phù Thủy kể về Pháp sư vùng Iruma. Có lẽ tôi cùng chủng tộc với hắn. Nghe nói đó là một pháp sư độc ác. Người cùng tộc với tôi đã thất lễ rồi.\"",
+      "proposed_text": "\"Tôi không hiểu các cô vừa nói gì, nhưng nghe thấy từ Iruma. Tôi đã nghe Địa Ngục Phù Thủy kể về Pháp sư vùng Iruma. Cả chuyện có lẽ tôi cùng chủng tộc với người đó. Nghe nói đó là pháp sư độc ác. Người cùng tộc đã thất lễ rồi.\"",
+      "reason": "Đại từ 'hắn' lệch phong thái ngoại giao lịch thiệp của Conrad (gốc JP lặp trang trọng '入間の魔法使い') và câu 3 thiếu sắc thái 'とも' (cũng nghe kể chuyện...); đổi sang 'người đó', bổ sung 'Cả chuyện' và lược từ thừa 'tôi có', 'một', 'với tôi'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 24,
+      "line_approx": 245,
+      "current_text": "Nhìn thái độ bình tĩnh, lịch sự nhận lỗi về mình dù gây bất lợi cho cuộc đàm phán của Conrad, Lam Phù Thủy rốt cuộc cũng tỉnh táo lại.",
+      "proposed_text": "Nhìn Conrad bình tĩnh, lịch sự nhận lỗi về mình dù gây bất lợi cho cuộc đàm phán, Lam Phù Thủy rốt cuộc cũng tỉnh táo lại.",
+      "reason": "Bổ ngữ nhánh trái dài đẩy 'của Conrad' xuống cuối vế gây nhầm thành 'cuộc đàm phán của Conrad'; đưa 'Conrad' lên ngay sau động từ 'Nhìn' cho rõ quan hệ bổ nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 25,
+      "line_approx": 247,
+      "current_text": "Giả sử. Giả sử bản thân cô ấy bị nạn nhân của Băng Arataki định giết vì lý do \"mày cùng tộc với Thủ lĩnh Băng Arataki\", chắc hẳn cô ấy sẽ nổi giận trước sự vô lý đó.",
+      "proposed_text": "Giả sử. Giả sử cô ấy bị nạn nhân của Băng Arataki định giết vì lý do \"mày cùng tộc với Thủ lĩnh Băng Arataki\", chắc hẳn sẽ nổi giận trước sự vô lý đó.",
+      "reason": "Cụm 'bản thân cô ấy' dịch thừa cho một từ gốc '自分', đồng thời lặp lại 'cô ấy' ở vế sau; lược bỏ 'bản thân' và đại từ lặp thừa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 26,
+      "line_approx": 253,
+      "current_text": "Lẽ ra cô ấy không nên có mặt ở buổi đàm phán này thì hơn. Chỉ làm xáo trộn hiện trường và khiến bầu không khí trở nên tồi tệ, không có ý nghĩa hộ vệ gì cả.",
+      "proposed_text": "Lẽ ra cô ấy không nên có mặt ở buổi đàm phán này. Chỉ làm rối loạn cuộc gặp và khiến bầu không khí tệ hết mức, không có ý nghĩa hộ vệ gì cả.",
+      "reason": "Chồng cấu trúc ngữ pháp thừa 'Lẽ ra ... không nên ... thì hơn', đồng thời dịch '場' thành 'hiện trường' sai ngữ cảnh buổi họp ngoại giao; bỏ 'thì hơn', đổi thành 'rối loạn cuộc gặp' và gọn hóa 'trở nên tồi tệ' thành 'tệ hết mức' sát '最悪'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 27,
+      "line_approx": 259,
+      "current_text": "\"Không đâu. Chính phía tôi mới là người thiếu chu đáo, thật xin lỗi.\"",
+      "proposed_text": "\"Không đâu. Chính phía tôi mới thiếu chu đáo, thật xin lỗi.\"",
+      "reason": "Bồi thừa 'là người' không có trong 'こちらこそ、配慮が行き届かず', đồng thời ghép 'phía tôi' với 'là người' bị cấn kết hợp từ; cắt bỏ 'là người'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 28,
+      "line_approx": 263,
+      "current_text": "\"Không không, cô đừng bận tâm. Cô là một người phụ nữ tuyệt vời, nhanh nhạy và quyết đoán. Lần này đúng là không tốt, nhưng khí chất đó của cô trên chiến trường chắc chắn sẽ phát huy thành chỗ dựa rất đáng tin cậy. Tôi thấy rất yên tâm.\"",
+      "proposed_text": "\"Không không, cô đừng bận tâm. Cô là một người phụ nữ tuyệt vời, nhanh nhạy và quyết đoán. Lần này đúng là không tốt, nhưng trên chiến trường, khí chất đó của cô chắc chắn sẽ trở thành chỗ dựa rất đáng tin cậy. Tôi thấy rất yên tâm.\"",
+      "reason": "Cụm 'phát huy thành chỗ dựa' là kết hợp từ dịch máy thiếu tự nhiên từ '頼れるものとして発揮される', đồng thời đặt 'trên chiến trường' sau 'khí chất đó của cô' dễ đọc dính nghĩa; đưa 'trên chiến trường' lên đầu vế và đổi thành 'trở thành chỗ dựa'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 29,
+      "line_approx": 273,
+      "current_text": "Vẫn để lại chút khúc mắc, nhưng tương lai tồi tệ nhất mà Tiên Tri Pháp Sư nhìn thấy đã được tránh khỏi.",
+      "proposed_text": "Vẫn để lại chút khúc mắc, nhưng đã tránh được tương lai tồi tệ nhất mà Tiên Tri Pháp Sư nhìn thấy.",
+      "reason": "Cụm 'đã được tránh khỏi' là cấu trúc bị động dịch máy từ '回避された', thiếu tự nhiên trong tiếng Việt; đảo sang 'đã tránh được tương lai tồi tệ nhất...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh dịch bị động máy móc) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    }
+  ]
+}

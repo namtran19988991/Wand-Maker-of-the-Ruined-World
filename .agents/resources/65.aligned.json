@@ -1,0 +1,233 @@
+{
+  "chapter": "65",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "65　魔法文字",
+      "vi_text": "# Chương 65: Ký tự ma pháp"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "アメリカからの事情説明は謎を明らかにしたが、深まる謎もある。\n\nさて何から聞いていこうかと考えていた目玉の魔女は、キリッとした真面目な表情のまま尻尾の興奮を隠せていない大日向に苦笑し、まず魔法文字から聞く事にした。\n\n『アメリカは魔法文字を発見したそうですね。それはどんなものですか？　どうやって発見を？』\n\n『日本のものと同じです。何か別の方法を使ったわけではありません』\n\n『何か誤解があるようです。日本は、魔法文字を発見していません』",
+      "vi_text": "Lời giải thích tình hình từ phía Mỹ đã làm sáng tỏ nhiều bí ẩn, nhưng cũng có những bí ẩn càng sâu thêm.\n\nĐang nghĩ xem nên hỏi từ chuyện gì trước, Mục Ngọc Phù Thủy bật cười gượng nhìn Ohinata đang giữ vẻ mặt nghiêm túc nhưng không giấu nổi cái đuôi phấn khích, rồi quyết định hỏi về ký tự ma pháp trước tiên.\n\n\"Nghe nói nước Mỹ đã phát hiện ra ký tự ma pháp. Đó là thứ như thế nào vậy? Các anh đã phát hiện ra bằng cách nào?\"\n\n\"Giống với thứ của Nhật Bản thôi. Không phải chúng tôi đã dùng phương pháp nào khác đâu.\"\n\n\"Hình như có sự hiểu lầm nào đó. Nhật Bản chưa từng phát hiện ra ký tự ma pháp.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "『え？　そんなまさか。ハリティを製造したのは日本の魔法杖wand職人makerですよね？　元々魔法文字のためのものだったのでは……？』\n\n首を傾げるコンラッドの袖を鼠が引き、耳打ちする。\n\nしかしコンラッドは首を横に振った。\n\n『いや、駆け引きは要らない。彼女達を信じよう。グレン、君のサングラスを彼女へ』\n\n『お前が言うなら……どうぞ、このサングラスを。遮光レンズになっています』",
+      "vi_text": "\"Hả? Không thể nào. Người chế tạo ra Hariti là thợ rèn trượng phép của Nhật Bản đúng không? Vốn dĩ nó được làm ra vì ký tự ma pháp mà...?\"\n\nConrad đang nghiêng đầu khó hiểu, con chuột kéo tay áo anh ta rồi ghé tai thì thầm.\n\nNhưng Conrad lắc đầu.\n\n\"Không, không cần tính toán thiệt hơn đâu. Hãy tin họ. Glenn, đưa kính râm của cậu cho cô ấy.\"\n\n\"Nếu cậu đã nói vậy... Xin mời, dùng chiếc kính râm này. Nó có tròng kính chắn sáng.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "ワケも分からずサングラスを受け取った目玉の魔女だが、単眼ではサイズが合わない。\n\n目玉の魔女とグレンの間に気まずい沈黙が降りたので、青の魔女が横から手を伸ばし、検分してから代わりにかけた。かなり強い遮光効果のあるサングラスで、視界が相当暗くなる。\n\n青の魔女は頷き、一度サングラスを外した。\n\n『魔法文字を見つけるために必要なのは遮光板ともう一つ。今、メビウス輪グレムリンはありますか？』\n\n『え、ええ。安西さん、祭具を一つ借りてきてもらえるかしら』",
+      "vi_text": "Mục Ngọc Phù Thủy nhận lấy chiếc kính râm mà không hiểu chuyện gì, nhưng một mắt thì kích cỡ không vừa.\n\nGiữa Mục Ngọc Phù Thủy và Glenn có một khoảng lặng ngượng ngùng, nên Lam Phù Thủy từ bên cạnh vươn tay cầm lấy, kiểm tra rồi đeo thay. Đó là chiếc kính râm có hiệu quả chắn sáng khá mạnh, khiến tầm nhìn tối đi đáng kể.\n\nLam Phù Thủy gật đầu, tạm tháo kính râm ra.\n\n\"Thứ cần thiết để tìm thấy ký tự ma pháp là tấm chắn sáng và một thứ nữa. Hiện giờ có Gremlin dải Mobius không?\"\n\n\"À, có chứ. Anzai-san, anh đi mượn giúp tôi một chiếc tế cụ được không?\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "目玉の魔女の言葉に儀仗兵の一人が敬礼し、足早にしかし音を立てず礼儀を保ち退室する。\n\n儀仗兵が必要な道具を取りに行っている間、コンラッドは秘密にしていたそうな渋面を作るグレンの肩を叩き、すらすらと説明した。\n\n『メビウスの輪の形に加工したグレムリンを使って呪文を唱えると、輪の中が黄金色に光るでしょう？　遮光板で光を遮れば、輪の中に呪文の書き文字が表示されているのが見えますよ。呪文の発音に合わせて一文字ずつ切り替わりながら表示されていきます』\n\n目玉の魔女と青の魔女は「なるほど、そんな方法が」と感心したが、大日向教授は頭を抱えてがっくり項垂れてしまった。耳がペタリと伏せられ、尻尾が萎れる。\n\n「そんなぁ。そんな簡単な……ちょっと考えれば思いついたはずなのに……なんで誰も……ううっ、これがコロンブスの卵……」",
+      "vi_text": "Nghe lời Mục Ngọc Phù Thủy, một lính danh dự giơ tay chào, bước nhanh nhưng không gây tiếng động và giữ đúng lễ nghi rời khỏi phòng.\n\nTrong lúc người lính danh dự đi lấy dụng cụ cần thiết, Conrad vỗ vai Glenn đang nhăn mặt như muốn giữ bí mật, rồi giải thích trôi chảy.\n\n\"Khi dùng Gremlin gia công theo hình dải Mobius để niệm chú, bên trong vòng sẽ phát sáng màu vàng kim đúng không? Nếu dùng tấm chắn sáng che ánh sáng đi, cô sẽ thấy chữ viết của câu chú hiện ra bên trong vòng. Từng chữ một sẽ liên tục thay đổi và hiển thị khớp theo phát âm của câu chú.\"\n\nMục Ngọc Phù Thủy và Lam Phù Thủy trầm trồ \"Ra là vậy, còn có cách đó nữa\", nhưng Giáo sư Ohinata lại ôm đầu cúi gục xuống chán nản. Đôi tai cụp sát xuống, còn chiếc đuôi thì xìu hẳn đi.\n\n\"Sao lại thế... Đơn giản như vậy mà... Chỉ cần nghĩ một chút là phải nghĩ ra rồi chứ... Sao không ai... Ư ư, đây đúng là quả trứng của Columbus...\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "大日向教授は目と鼻の先にあった魔法文字を三年近く見過ごしていた自分に自己嫌悪に陥っていた。\n\n人類史では稀に起こる話だった。簡潔明瞭で簡単に思える大発明に何百年もかかる事がある。簡単に発見できそうな事が、なかなか発見されない事がある。\n\n例えば騎乗能力を劇的に上げ人類の歴史すら変えたと言われる鐙あぶみも、単純かつ極めて有用な物であるにも関わらず、中国で発明され広まるまで騎乗文化があるどの地域でも知られていなかった。\n\n思考の穴とも呼ぶべき考え逃しは、いつの世もどこでもあるものだ。\n\n儀仗兵はすぐに祭具、つまりメビウスの輪の形に加工されたグレムリンを持ってきた。",
+      "vi_text": "Giáo sư Ohinata đang tự trách bản thân vì đã bỏ sót ký tự ma pháp nằm ngay trước mắt suốt gần ba năm.\n\nĐó là chuyện đôi khi vẫn xảy ra trong lịch sử nhân loại. Có những phát minh lớn tưởng chừng đơn giản, rõ ràng nhưng phải mất hàng trăm năm. Có những điều tưởng như dễ phát hiện nhưng mãi vẫn không ai tìm ra.\n\nVí dụ như bàn đạp yên ngựa, thứ được cho là đã nâng cao đáng kể khả năng cưỡi ngựa và thay đổi cả lịch sử nhân loại, dù là vật đơn giản và cực kỳ hữu ích, nhưng trước khi được phát minh và lan rộng ở Trung Quốc thì không được biết đến ở bất kỳ vùng nào có văn hóa cưỡi ngựa.\n\nNhững điều bị bỏ sót có thể gọi là lỗ hổng tư duy thì thời nào, ở đâu cũng có.\n\nNgười lính danh dự nhanh chóng mang tế cụ, tức Gremlin được gia công theo hình dải Mobius tới."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "大日向教授は気を取り直し、遮光サングラスをかけ豊穣魔法迂回詠唱を唱える。\n\nするとメビウスの輪の内側が黄金色に光った。\n\n大日向教授は見た。\n\n発光のせいで見えなかった、輪の内側に表示される魔法文字を。\n\n発音に対応し、次々と表示される文字が切り替わっているのを理解した大日向教授は今すぐ研究室にこもり詳細に調べたくなったが、状況が状況である。通訳を放り出すわけにもいかない。",
+      "vi_text": "Giáo sư Ohinata lấy lại tinh thần, đeo kính râm chắn sáng rồi đọc câu niệm chú đường vòng ma pháp phì nhiêu.\n\nThế rồi phía bên trong dải Mobius phát sáng màu vàng kim.\n\nGiáo sư Ohinata đã nhìn thấy.\n\nKý tự ma pháp hiển thị bên trong vòng mà trước đây không thấy được do ánh sáng phát ra.\n\nHiểu ra các chữ cái hiển thị đang lần lượt thay đổi tương ứng với phát âm, Giáo sư Ohinata muốn lập tức đóng cửa trong phòng nghiên cứu để tìm hiểu chi tiết, nhưng tình hình hiện tại không cho phép. Cô bé không thể bỏ ngang việc thông dịch được."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "名残惜しいがサングラスを外してメビウスの輪グレムリンをテーブルに置いた。\n\n「魔法文字を確認しました。間違いありません」\n\n『確認できましたか？　その魔法文字を特殊な金属合金で記し、書いた呪文と同じ呪文を唱える事でコントロールが可能になります。変異者……魔女や魔法使いが行っている魔力コントロールの疑似的な再現に近い』\n\nコンラッドは魔法文字には豊富な修辞記号があると語った。\n\n修辞記号によって文章に追加の意味を持たせたり、意味を限定したりできる。",
+      "vi_text": "Dù tiếc nuối, cô bé vẫn tháo kính râm ra và đặt Gremlin dải Mobius lên bàn.\n\n\"Em đã xác nhận được ký tự ma pháp rồi ạ. Không sai chút nào.\"\n\n\"Cô đã xác nhận được rồi chứ? Khi viết ký tự ma pháp đó bằng một loại hợp kim đặc biệt rồi niệm đúng câu chú đã viết, ta có thể kiểm soát được nó. Cách này gần giống với việc tái hiện mô phỏng kỹ thuật kiểm soát ma lực mà người biến dị... tức phù thủy và pháp sư vẫn làm.\"\n\nConrad nói rằng ký tự ma pháp có rất nhiều ký hiệu tu từ.\n\nNhờ các ký hiệu tu từ, có thể thêm ý nghĩa bổ sung cho câu văn hoặc giới hạn ý nghĩa của nó."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "例えば「剣で斬る」という呪文があるとする。剣を出し、相手を斬る魔法だ。\n\nこれを修辞記号で修飾すると「大剣で斬る」「小剣で斬る」「剣で浅く斬る」「剣で深く斬る」など文章の意図するところが変わり、文章変化に応じて魔法をカスタマイズできる。\n\nただ、修辞記号による修飾はあくまでも修飾に過ぎない。「剣で斬る」を「斧で叩き割る」に変えるような、本来の意味を全く変えてしまう変更はできない。変更が効くのは本来の意味を損なわない範囲のみ。\n\nアメリカではこの魔法文字を活用し、魔力追加消費による魔法の威力上昇や効果時間延長、効果範囲限定、対象指定などを行っている。\n\n魔女や魔法使いは得手不得手はあれど、魔力コントロールによって同じ事ができる。しかし魔法文字が使えれば「文字通り」一般人でも疑似的な魔力コントロールが可能になるのだ。",
+      "vi_text": "Ví dụ, giả sử có câu chú là \"chém bằng kiếm\". Đó là ma pháp tạo ra kiếm và chém đối phương.\n\nKhi bổ nghĩa câu này bằng ký hiệu tu từ, ý định của câu văn sẽ thay đổi thành \"chém bằng kiếm lớn\", \"chém bằng kiếm nhỏ\", \"chém nông bằng kiếm\", \"chém sâu bằng kiếm\", từ đó có thể tùy chỉnh ma pháp theo sự thay đổi của câu văn.\n\nChỉ có điều, việc bổ nghĩa bằng ký hiệu tu từ rốt cuộc cũng chỉ là bổ nghĩa. Không thể biến đổi hoàn toàn ý nghĩa vốn có, như đổi \"chém bằng kiếm\" thành \"bổ bằng rìu\". Hiệu lực chỉnh sửa chỉ giới hạn trong phạm vi không làm mất đi ý nghĩa gốc.\n\nỞ Mỹ, họ tận dụng ký tự ma pháp này để tăng uy lực ma pháp bằng cách tiêu hao thêm ma lực, kéo dài thời gian hiệu lực, giới hạn phạm vi tác dụng hay chỉ định mục tiêu.\n\nPhù thủy và pháp sư tuy có mặt mạnh mặt yếu, nhưng đều làm được điều tương tự nhờ kiểm soát ma lực. Tuy nhiên, nếu dùng được ký tự ma pháp thì \"đúng theo nghĩa đen\", ngay cả người thường cũng có thể kiểm soát ma lực mô phỏng."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "魔女や魔法使いであっても、魔法文字でコントロールできる部分は魔法文字でコントロールし、魔法文字でコントロールしきれない部分に魔力コントロールを集中する事ができるので、魔法文字の恩恵は極めて大きい。\n\n『魔法文字はただ書き記しても効果がありません。厳密に成分を配合した合金が必要です。つまり銀61%、白金23%、金10%、鉄2.6%、銅1.4%、チタン1.1%、グレムリン0.9%の合金ですね。この合金で文字を記す必要があります』\n\n『ま、待って下さい。今成分をメモします。もう一度……？』\n\n『銀61%、白金23%、金10%、鉄2.6%、銅1.4%、チタン1.1%、グレムリン0.9%。シャンタク座流星群が魔石を降らせた、そしてその魔石には岩石と金属の混合物が付着していたでしょう？　あの金属と同じ成分です』\n\n「…………」",
+      "vi_text": "Ngay cả với phù thủy và pháp sư, họ có thể giao những phần kiểm soát được cho ký tự ma pháp, rồi tập trung kiểm soát ma lực vào những phần ký tự ma pháp không xử lý hết, nên lợi ích của ký tự ma pháp là cực kỳ lớn.\n\n\"Ký tự ma pháp chỉ viết ra thôi thì không có tác dụng. Cần có loại hợp kim pha trộn thành phần nghiêm ngặt. Cụ thể là hợp kim gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin. Phải viết chữ bằng loại hợp kim này.\"\n\n\"Ch-Chờ một chút ạ. Tôi ghi lại thành phần ngay đây. Anh đọc lại một lần nữa được không...?\"\n\n\"61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan, 0,9% Gremlin. Mưa sao băng chòm Shantak đã làm rơi ma thạch xuống, và bám trên những viên ma thạch đó có hỗn hợp đá và kim loại đúng không? Đó là thành phần giống hệt loại kim loại kia đấy.\"\n\n\"...\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "メモを取っていた大日向教授が再び萎れた。\n\n今度は目玉の魔女と青の魔女も天を仰ぐ。\n\n何故そこに着目できなかったのか？\n\n全ての魔石はシャンタク座流星群によって地球に降り注いだ隕石である。\n\n多くの魔石は、岩石と金属の混合物に覆われていた。",
+      "vi_text": "Giáo sư Ohinata đang ghi chép lại một lần nữa xìu xuống.\n\nLần này cả Mục Ngọc Phù Thủy và Lam Phù Thủy cũng ngửa mặt lên trời.\n\nTại sao lại không chú ý đến điểm đó?\n\nTất cả ma thạch đều là thiên thạch rơi xuống Trái Đất qua Mưa sao băng chòm Shantak.\n\nPhần lớn ma thạch đều được bao phủ bởi hỗn hợp đá và kim loại."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "だが誰もが魔石に目が行き、邪魔な付着物にも何か意味があるとは思いもしなかった。\n\n魔法大学には魔石に付着していた岩石と金属の混合物が保管されている。\n\nしかし、これまで天文学的側面からの調査しか行われていなかった。\n\n魔女や魔法使いも、何の意味も効果も無い魔石原石にくっついている汚れ程度にしか思っていなかった。\n\n東京が誇る伝説的魔法杖職人でさえ、魔石付着物には何の注意も払わず捨てていた。",
+      "vi_text": "Thế nhưng ai cũng chỉ để mắt tới ma thạch, không hề nghĩ rằng lớp bám vướng víu kia cũng có ý nghĩa gì đó.\n\nTại Đại học Ma pháp có lưu giữ hỗn hợp đá và kim loại từng bám trên ma thạch.\n\nTuy nhiên, từ trước đến nay họ mới chỉ tiến hành khảo sát dưới góc độ thiên văn học.\n\nPhù thủy và pháp sư cũng chỉ coi đó như lớp bẩn không có ý nghĩa hay tác dụng gì bám trên ma thạch thô.\n\nNgay cả người thợ làm trượng phép huyền thoại niềm tự hào của Tokyo cũng không hề để tâm đến lớp bám trên ma thạch mà vứt đi."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "自分達の見落としに凹む日本代表たちを、コンラッドは優しく慰めた。\n\n『技術交流も今回の訪日の目的の一つですから。まだこちらから出せる技術はあります。でも、日本も大変素晴らしい技術をお持ちだ。是非学び合いたい』\n\n『魔法文字が実在するのは分かった。本当に今言った合金で特殊効果が発揮されるのか？』\n\n友好的なコンラッドの言葉を、青の魔女は疑ってかかった。\n\nまだ、友好的な外面と食いつきやすい餌をぶら下げて自分達を罠にかけようとしている可能性を捨てていない。",
+      "vi_text": "Conrad dịu dàng an ủi các đại diện Nhật Bản đang chán nản vì sự bỏ sót của bản thân.\n\n\"Giao lưu kỹ thuật cũng là một trong những mục đích của chuyến thăm Nhật Bản lần này. Phía chúng tôi vẫn còn những kỹ thuật có thể chia sẻ. Nhưng Nhật Bản cũng sở hữu những kỹ thuật rất tuyệt vời. Tôi rất mong đôi bên có thể cùng học hỏi lẫn nhau.\"\n\n\"Ký tự ma pháp có thật thì tôi đã rõ. Loại hợp kim anh vừa nói có thật sự phát huy được hiệu ứng đặc biệt không?\"\n\nTrước những lời thân thiện của Conrad, Lam Phù Thủy vẫn giữ tâm thế nghi ngờ.\n\nCô ấy vẫn chưa loại bỏ khả năng đối phương đang trưng ra vẻ ngoài thân thiện cùng miếng mồi dễ cắn câu để gài bẫy phía mình."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "青の魔女は腹芸が上手くない。疑心が伝わったアメリカ使節のうち、グレンはヒゲをピクピクさせて不愉快そうに顔を顰めたが、コンラッドは愛想よく答えた。\n\n『実際にここでお見せしましょうか？　ちょうど今、魔法文字を刻んだ腕甲をつけています』\n\n『室内で使える魔法か？　どんな魔法だ？』\n\n『強化魔法です。オーラを纏うので見て分かりやすい。本来一人を対象にする魔法ですが、魔法文字を使えば複数人に対象を拡大できます』\n\n『分かった、見せて欲しい。ただ、私達にはかけないでくれ。そちらの二人だけにかけてもらえるか』",
+      "vi_text": "Lam Phù Thủy không giỏi che giấu thái độ ngoài mặt. Trong số hai sứ giả Mỹ đã nhận ra sự nghi ngờ đó, Glenn giật giật ria mép và nhăn mặt vẻ khó chịu, nhưng Conrad vẫn niềm nở đáp lời.\n\n\"Để tôi cho các cô xem trực tiếp ngay tại đây nhé? Đúng lúc tôi đang đeo giáp cẳng tay có khắc ký tự ma pháp.\"\n\n\"Là ma pháp dùng trong phòng được sao? Ma pháp gì?\"\n\n\"Là ma pháp cường hóa. Nó tạo ra hào quang bao quanh nên nhìn là thấy rõ ngay. Vốn là ma pháp chỉ tác dụng lên một người, nhưng nếu dùng ký tự ma pháp thì có thể mở rộng mục tiêu sang nhiều người.\"\n\n\"Được rồi, cho xem đi. Nhưng đừng niệm lên chúng tôi. Anh chỉ dùng lên hai người bên đó thôi được không?\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 143,
+      "jp_text": "青の魔女は目玉の魔女と大日向教授を促して席を立たせ、壁際まで下がってアメリカ使節二人から距離を取る。\n\n露骨に自分達を信用せず警戒するその様子に、グレンは尻尾をピンと立てて怒った。\n\n『いくら何でも失礼ではないですか？　こちらが何か一つでも非礼を働きましたか？　なぜそれほど身構えるのですか？　まるで我々が襲い掛かるとでも思っているかのように見えます』\n\n『え、ええ。申し訳ありません。ただ我々は……その、お気を悪くさせるつもりは決して無いのです』\n\n目玉の魔女がしどろもどろに謝罪するが、グレンは不機嫌なままだ。\n\nコンラッドは納得していないネズミを宥めた。",
+      "vi_text": "Lam Phù Thủy giục Mục Ngọc Phù Thủy và Giáo sư Ohinata rời khỏi ghế, lùi về sát tường để giữ khoảng cách với hai sứ giả Mỹ.\n\nTrước thái độ công khai không tin tưởng và đề phòng mình như vậy, Glenn dựng thẳng đuôi lên tức giận.\n\n\"Dù sao đi nữa như vậy không phải quá thất lễ rồi sao? Phía chúng tôi đã có lấy một hành động vô lễ nào chưa? Tại sao các cô lại đề phòng đến mức đó? Trông cứ như các cô nghĩ chúng tôi sắp lao vào tấn công vậy.\"\n\n\"V-Vâng. Tôi rất xin lỗi. Chỉ là chúng tôi... ờ thì, chúng tôi tuyệt đối không có ý làm các anh phật lòng đâu.\"\n\nMục Ngọc Phù Thủy ấp úng xin lỗi, nhưng Glenn vẫn giữ vẻ bực bội.\n\nConrad xoa dịu con chuột vẫn chưa bằng lòng."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "jp_text": "『グレン、抑えて。彼女たちには彼女たちの文化と事情があるんだよ。我々は地獄の魔女の口伝にしか日本の事情を知らないだろう？』\n\n『甘いぞコンラッド！　事情があったとしてもだ、外交の場でそれをこうまで表に出すとはどういう了見だ？　こちらが無償で物資を渡し、技術も渡しているというのに。せめて外面だけでも友好を作るのが礼儀というものではないのか』\n\n目玉の魔女は大日向の同時通訳を聞いていて心が痛くなった。\n\n全くその通りだった。\n\n心から仲良くなろうとして、贈り物をして、親切にしているのに、身に覚えのない疑いをかけられ警戒されたら悲しい。仲良くする気も失せてしまう。",
+      "vi_text": "\"Glenn, kìm lại đi. Các cô ấy có văn hóa và hoàn cảnh riêng của mình. Chúng ta chỉ biết tình hình Nhật Bản qua lời kể của Địa Ngục Phù Thủy thôi mà, đúng không?\"\n\n\"Cậu mềm mỏng quá đấy, Conrad! Dù có hoàn cảnh riêng đi nữa, lộ hẳn ra mặt đến mức này trên bàn ngoại giao là có ý gì? Trong khi bên này đã tặng vật tư miễn phí, lại còn trao cả kỹ thuật. Ít nhất cũng phải giữ vẻ ngoài hữu nghị mới là phép lịch sự chứ?\"\n\nNghe lời thông dịch đồng thời của Ohinata, Mục Ngọc Phù Thủy thấy đau lòng.\n\nHoàn toàn đúng như vậy.\n\nThật lòng muốn kết giao, tặng quà và đối xử tử tế, vậy mà lại bị nghi ngờ vô cớ và đề phòng thì thật đáng buồn. Cũng mất hết ý định làm thân."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "jp_text": "目玉の魔女は謝って席に戻ろうとしたが、青の魔女に睨まれ、服を引っ張り壁際に戻された。\n\nコンラッドはグレンをなんとか説得し、自分達は日本の面々と反対サイドの壁際まで下がった。\n\nそして袖をまくって腕に嵌めた腕甲と、そこに刻まれた銀色の魔法文字を掲げて見せる。\n\n大日向教授はすぐにそれがシローレーカーを持つ文字だと分かった。\n\nシローレーカーはインドで使われている文字、デーヴァナーガリーが持つ特徴である。一連の文章を構成する文字を全て横の直線で繋げているのだ。",
+      "vi_text": "Mục Ngọc Phù Thủy định xin lỗi rồi quay về chỗ ngồi, nhưng bị Lam Phù Thủy lườm một cái, kéo áo lôi ngược về sát tường.\n\nConrad cuối cùng cũng thuyết phục được Glenn, rồi cả hai lùi về sát bức tường đối diện với phía Nhật Bản.\n\nRồi anh ấy xắn tay áo lên, giơ chiếc giáp cẳng tay đang đeo cùng dòng ký tự ma pháp màu bạc khắc trên đó cho mọi người xem.\n\nGiáo sư Ohinata nhận ra ngay đó là hệ chữ có nét Shirorekha.\n\nShirorekha là đặc trưng của chữ Devanagari được sử dụng ở Ấn Độ. Toàn bộ các ký tự cấu thành một câu văn đều được nối liền với nhau bằng một đường thẳng nằm ngang."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "jp_text": "しかし、似ているのはシローレーカーだけで、文字そのものはデーヴァナーガリーとは似ても似つかない。強いて言えば楔形文字に近いが、楔形文字と同じ文字は一つとしてない。地球の言語とは別物だ。\n\n『この文字が魔法文字です。今からこの文章と同じ文章の魔法を唱えます。発音に対応して文字が光っていきます。では、いいですか？　唱えますね。\n\n共にトゥガ立ち向かおう・クムヂトオァ。命尽きるまで××××××××――――』\n\nその雷鳴に似た発音不可音がコンラッドの口から発せられた瞬間、事態は目まぐるしく動いた。\n\nまず目玉の魔女と青の魔女が血相を変え、同時に杖を抜き放った。",
+      "vi_text": "Tuy nhiên, điểm giống nhau chỉ có nét Shirorekha, còn bản thân chữ viết thì không giống chữ Devanagari chút nào. Miễn cưỡng so sánh thì gần với chữ hình nêm, nhưng không có lấy một ký tự nào giống chữ hình nêm. Đó là thứ khác hẳn với ngôn ngữ của Trái Đất.\n\n\"Đây là ký tự ma pháp. Bây giờ tôi sẽ niệm ma pháp giống với câu văn này. Chữ sẽ sáng lên tương ứng với phát âm. Vậy, được rồi chứ? Tôi niệm nhé.\"\n\n\"Cùng nhau (Tuga) đương đầu (Kumujitooa). Cho đến khi mạng sống chấm dứt (××××××××)...\"\n\nNgay khoảnh khắc âm thanh không thể phát âm giống tiếng sấm đó thoát ra từ miệng Conrad, tình thế chuyển biến chóng mặt.\n\nĐầu tiên, Mục Ngọc Phù Thủy và Lam Phù Thủy biến sắc, đồng thời rút trượng ra."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "jp_text": "目玉の魔女は恐怖、青の魔女は憎悪に突き動かされ、同時にコンラッドに攻撃呪文を唱えようとする。\n\n反射で動いた目玉の魔女はハッとしてすぐ杖の切っ先を下げ詠唱を中断したが、青の魔女は止まらない。\n\n殺意を漲らせ呪文を唱える。\n\n「君よゼィ・、氷河にトリカ・――――」\n\nキュアノスの魔法圧縮を起動し、魔力を滾らせる青の魔女の口を、慌てて後ろから飛びついた大日向教授が止める。詠唱は中断された。",
+      "vi_text": "Mục Ngọc Phù Thủy bị nỗi sợ hãi thúc đẩy, còn Lam Phù Thủy là lòng căm thù, cả hai cùng lúc định niệm chú tấn công Conrad.\n\nMục Ngọc Phù Thủy hành động theo phản xạ liền giật mình hạ ngay đầu trượng xuống và ngắt niệm chú, nhưng Lam Phù Thủy không dừng lại.\n\nSát ý tràn đầy, cô ấy cất tiếng niệm chú.\n\n\"Hỡi người (Zey), vào dòng sông băng (Torika)...\"\n\nGiáo sư Ohinata vội lao từ phía sau tới bịt miệng Lam Phù Thủy đang kích hoạt cơ chế nén ma pháp của Kyanos với ma lực tuôn trào. Lời niệm chú bị cắt ngang."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "jp_text": "『Youダル notタル grantedクェァ・ an× audience××ピヲパ！』\n\n異常を見て素早くグレンがコンラッドの前に立ち呪文を唱える。見た目には何の変化も無かったが、グレンは後足でコンラッドを蹴って下がらせ、自分は両手を広げ仁王立ちして背後を庇う姿勢を取った。\n\n青の魔女は背後から組みつく大日向を乱暴に振り払えず、もがきながら憤怒も露わに叫ぶ。\n\n「止めるな、アレは入間の傀儡魔法だ！　同じ呪文だッ！　君よゼィ――――もがもが……目玉やれ！　早く！　早く！！　唱えさせるんじゃない！！！」\n\n「待って青さん、待って下さい！　基幹単語が同じなだけです！　落ち着いて！」",
+      "vi_text": "\"Ngươi (Daru) không (Taru) được ban (Kuea) quyền (×) tiếp kiến (×× Piwopa)!\"\n\nThấy tình hình bất thường, Glenn lập tức bước ra trước mặt Conrad và niệm chú. Bề ngoài không có thay đổi gì, nhưng Glenn dùng chân sau đá Conrad lùi lại, còn bản thân dang rộng hai tay đứng chắn ngang trong tư thế bảo vệ phía sau.\n\nLam Phù Thủy không thể mạnh tay hất Ohinata đang ôm lấy mình từ phía sau ra, vừa cố vùng ra vừa gào lên không giấu nổi cơn giận.\n\n\"Đừng cản, đó là ma pháp khiển rối của Iruma! Cùng một câu chú đấy! Hỡi người (Zey)... ưm ưm... Mục Ngọc ra tay đi! Mau lên! Mau lên!! Đừng để hắn niệm!!!\"\n\n\"Khoan đã chị Lam, xin chị chờ chút! Chỉ là giống từ then chốt thôi! Chị bình tĩnh lại đi ạ!\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "jp_text": "「慧ちゃんは離れて下がって！　早く！　君よゼィ――――もがもご……慧ちゃん手が邪魔！　何をやっている目玉！？　操られたいのか！？」\n\n「いいえ、きっと大丈夫。私は未来視を信じるわ」\n\n「傀儡魔法の詠唱文は私も知ってます、アレは別の呪文です！　大丈夫ですから落ち着いて！」\n\n青の魔女の抑えに目玉の魔女も加わったが、青の魔女の殺意が収まるまで数分かかった。\n\n儀仗兵が青の魔女に「攻撃しろ」と言われ、大日向教授と目玉の魔女からは「攻撃するな」と言われ、板挟みになって困る一幕も挟みつつ、なんとか混乱は収まる。",
+      "vi_text": "\"Kei-chan buông ra lùi lại đi! Mau lên! Hỡi người (Zey)... ưm ưm... Kei-chan, tay em vướng quá! Cô đang làm gì vậy Mục Ngọc!? Muốn bị thao túng à!?\"\n\n\"Không, chắc chắn không sao đâu. Tôi tin Tiên Tri.\"\n\n\"Câu niệm chú của ma pháp khiển rối em cũng biết mà, đó là câu chú khác đấy! Không sao đâu nên chị bình tĩnh lại đi ạ!\"\n\nMục Ngọc Phù Thủy cũng vào phụ giữ Lam Phù Thủy lại, nhưng phải mất vài phút sát ý của Lam Phù Thủy mới dịu xuống.\n\nSau cả một màn đội lính danh dự rơi vào thế kẹt khó xử khi bị Lam Phù Thủy bảo \"Tấn công đi\" còn Giáo sư Ohinata và Mục Ngọc Phù Thủy lại bảo \"Đừng tấn công\", sự hỗn loạn cuối cùng cũng lắng xuống."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "jp_text": "まだ興奮している青の魔女は、大日向教授に宥められながら着席した。\n\n「同系統の魔法の使い手なんだろう？　信用できない。せめて別の使者を立てさせるべきだ」\n\n「大丈夫ですよ。未来視さんを信じましょう。それにいざとなったら青さんが助けてくれるでしょう？　青さんは操られないんですから」\n\n「慧ちゃんが操られるのは見たくない。目玉も」\n\n目玉の魔女は自分も青の魔女の守護対象に入っている事にちょっと感動した。",
+      "vi_text": "Lam Phù Thủy vẫn còn đang kích động ngồi xuống ghế trong khi được Giáo sư Ohinata trấn an.\n\n\"Hắn là người dùng ma pháp cùng hệ đúng không? Không thể tin tưởng được. Ít nhất cũng phải yêu cầu cử sứ giả khác.\"\n\n\"Không sao đâu ạ. Chúng ta hãy tin bác Tiên Tri đi. Hơn nữa, nếu có chuyện gì thì chị Lam sẽ cứu mà đúng không? Chị Lam đâu có bị thao túng được.\"\n\n\"Chị không muốn thấy Kei-chan bị thao túng. Cả Mục Ngọc nữa.\"\n\nMục Ngọc Phù Thủy có chút cảm động khi biết mình cũng nằm trong đối tượng bảo vệ của Lam Phù Thủy."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "jp_text": "入間クーデター以降青梅市だけに執着していたあの青の魔女が、変わったものだ。昔の明るい頃に戻ってきている。\n\n過去の入間クーデターで、入間の傀儡魔法は猛威を振るった。\n\nしかし傀儡魔法は心停止した者には効かない。普通、心停止とは死を意味する。\n\nところが青の魔女は心臓を持たないため、心停止条件に該当し、傀儡魔法を無効化。入間の天敵である事が土壇場で判明した青の魔女は最凶の魔法使いを一騎打ちの末に破っている。\n\n日本サイドが見せた狂態を、コンラッドは両手を上げホールドアップして静かに見守っていた。",
+      "vi_text": "Lam Phù Thủy vốn chỉ cố chấp giữ mỗi thành phố Ome từ sau cuộc đảo chính Iruma nay đã thay đổi rồi. Cô ấy đang dần trở lại như khoảng thời gian tươi sáng trước đây.\n\nTrong cuộc đảo chính Iruma trước đây, ma pháp khiển rối của Iruma đã hoành hành dữ dội.\n\nThế nhưng ma pháp khiển rối không có tác dụng với người tim đã ngừng đập. Thông thường, tim ngừng đập đồng nghĩa với cái chết.\n\nThế nhưng vì Lam Phù Thủy không có tim nên rơi đúng vào điều kiện tim ngừng đập, vô hiệu hóa được ma pháp khiển rối. Hóa ra lại là thiên địch của Iruma ngay vào phút chót, Lam Phù Thủy đã đánh bại tên pháp sư nguy hiểm nhất ấy sau một trận đấu tay đôi.\n\nConrad giơ cả hai tay lên theo tư thế đầu hàng, im lặng theo dõi cảnh mất kiểm soát mà phía Nhật Bản vừa tạo ra."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "jp_text": "グレンが何度も『ありえない』『交渉決裂だ』『帰国しよう』と言うのを宥め、自らも着席する。\n\nグレンも頭が痛そうに首を横に振りながら、渋々着席した。\n\nコンラッドは今しがた殺されかかったとは思えないにこやかさで、気遣いすら見せ言う。\n\n『何を話されていたのかは分かりませんが、イルマ、という言葉は聞こえました。入間の魔法使いの話は地獄の魔女から聞いています。恐らく私が入間の魔法使いと同種族だとも。邪悪な魔法使いだったそうですね。同族が失礼しました』\n\n『おい……！』",
+      "vi_text": "Anh ấy xoa dịu Glenn đang liên tục nói \"Không thể tin được\", \"Đàm phán đổ vỡ rồi\", \"Về nước thôi\", rồi tự mình ngồi xuống.\n\nGlenn cũng lắc đầu vẻ đau đầu, rồi miễn cưỡng ngồi xuống.\n\nConrad nở nụ cười tươi như thể không phải vừa suýt bị giết ngay trước đó, thậm chí còn tỏ vẻ quan tâm mà nói.\n\n\"Tôi không hiểu các cô vừa nói gì, nhưng tôi có nghe thấy từ Iruma. Tôi đã nghe Địa Ngục Phù Thủy kể về Pháp sư vùng Iruma. Có lẽ tôi cùng chủng tộc với hắn. Nghe nói đó là một pháp sư độc ác. Người cùng tộc với tôi đã thất lễ rồi.\"\n\n\"Này...!\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "jp_text": "コンラッドが頭を下げ、グレンが慌てて下がった頭を上げさせる。\n\nアメリカは何一つ謝罪の必要などない。\n\nむしろ謝るべきは日本側だ。\n\nアメリカは、終始礼儀正しく丁寧だった。\n\n暴力などもっての外であるべき外交の場で殺されかかってもなお、弱腰とすら取られかねない丁寧な物腰を崩さない。",
+      "vi_text": "Conrad cúi đầu, còn Glenn vội kéo anh ấy ngẩng đầu lên.\n\nPhía Mỹ không cần phải xin lỗi bất cứ điều gì.\n\nBên đáng phải xin lỗi là phía Nhật Bản.\n\nPhía Mỹ từ đầu đến cuối đều lịch sự và nhã nhặn.\n\nDù suýt bị giết ngay trên bàn ngoại giao, nơi bạo lực là điều tuyệt đối không thể chấp nhận, họ vẫn không đánh mất thái độ lịch thiệp đến mức có thể bị coi là yếu thế."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "jp_text": "コンラッドの冷静かつ礼儀正しく罪を被り交渉を不利にする姿勢を見た青の魔女は、流石に頭が冷えた。\n\nもしも。もしも自分が荒瀧組の被害者から「お前は荒瀧組組長と同族だから」という理由で殺されそうになったら、理不尽さに怒るだろう。\n\nだがコンラッドはソレをされて、冷静だった。日本が見せた醜態を交渉カードに使ってくるどころか、謝罪すらしてきた。入間のような善人を取り繕っているだけの邪悪だったら有り得ない事だ。\n\nいたたまれなくなる。穴があったら入りたいぐらいだ。\n\n自分が交渉の場にいない方がきっと良かった。場をかき乱し雰囲気を最悪にしただけで、護衛の意味など無かった。",
+      "vi_text": "Nhìn thái độ bình tĩnh, lịch sự nhận lỗi về mình dù gây bất lợi cho cuộc đàm phán của Conrad, Lam Phù Thủy rốt cuộc cũng tỉnh táo lại.\n\nGiả sử. Giả sử bản thân cô ấy bị nạn nhân của Băng Arataki định giết vì lý do \"mày cùng tộc với Thủ lĩnh Băng Arataki\", chắc hẳn cô ấy sẽ nổi giận trước sự vô lý đó.\n\nThế nhưng bị đối xử như vậy, Conrad vẫn bình tĩnh. Không những không lấy cảnh mất mặt phía Nhật vừa phô bày làm quân bài đàm phán, anh ta thậm chí còn xin lỗi. Nếu là kẻ xấu xa chỉ giả vờ làm người tốt như Iruma thì chuyện đó không thể xảy ra.\n\nCô ấy thấy xấu hổ không chịu nổi. Chỉ muốn có cái lỗ nào để chui xuống.\n\nLẽ ra cô ấy không nên có mặt ở buổi đàm phán này thì hơn. Chỉ làm xáo trộn hiện trường và khiến bầu không khí trở nên tồi tệ, không có ý nghĩa hộ vệ gì cả."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "jp_text": "青の魔女は消え入るような声で謝罪した。\n\n『大変申し訳ありませんでした……』\n\n『いいえ。こちらこそ、配慮が行き届かず申し訳ない』\n\n『もう何もしません。誓って。喋りもしません。黙っています』\n\n『いえいえ、お気になさらず。貴女は迅速果断な素晴らしい女性です。今回は確かに良くなかった、しかし貴女のその気質は戦場ではおおいに頼れるものとして発揮されるに違いありません。心強く思います』",
+      "vi_text": "Lam Phù Thủy xin lỗi bằng giọng nhỏ như sắp tắt.\n\n\"Tôi vô cùng xin lỗi...\"\n\n\"Không đâu. Chính phía tôi mới là người thiếu chu đáo, thật xin lỗi.\"\n\n\"Tôi sẽ không làm gì nữa. Tôi thề đấy. Cũng sẽ không nói gì nữa. Tôi sẽ giữ im lặng.\"\n\n\"Không không, cô đừng bận tâm. Cô là một người phụ nữ tuyệt vời, nhanh nhạy và quyết đoán. Lần này đúng là không tốt, nhưng khí chất đó của cô trên chiến trường chắc chắn sẽ phát huy thành chỗ dựa rất đáng tin cậy. Tôi thấy rất yên tâm.\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 275,
+      "jp_text": "『は。恐縮です……』\n\n『大丈夫ですよ、私は気にしていません。リラックスして下さい』\n\nコンラッドはにこやかにウインクしてきた。\n\nそれがなんだか吸血の魔法使いに似ていて、気が抜ける。\n\nわだかまりはできたが、未来視の魔法使いが視た最悪の未来は回避された。\n\nそしてようやく日米の胸襟を開いた外交が始まった。",
+      "vi_text": "\"Vâng. Thật ngại quá...\"\n\n\"Không sao đâu, tôi không để bụng đâu. Cô cứ thả lỏng đi.\"\n\nConrad cười tươi rồi nháy mắt với cô ấy.\n\nĐiệu bộ đó có nét giống Hấp Huyết Pháp Sư, khiến cô ấy bớt hẳn căng thẳng.\n\nVẫn để lại chút khúc mắc, nhưng tương lai tồi tệ nhất mà Tiên Tri Pháp Sư nhìn thấy đã được tránh khỏi.\n\nVà cuối cùng, cuộc ngoại giao cởi mở giữa Nhật Bản và Mỹ đã bắt đầu."
+    }
+  ]
+}

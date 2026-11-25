@@ -1,0 +1,127 @@
+{
+  "agent": "novel-editor",
+  "chapter": 66,
+  "summary": "Bản dịch Chương 66 bám khá sát nguyên tác tiếng Nhật, bảo đảm chuẩn xác câu niệm chú ma pháp, hậu tố kính ngữ, hệ thống thuật ngữ và đạt 0 lỗi Linter. Vẫn còn 15 chỗ vướng lỗi dịch word-by-word gây lệch ngữ nghĩa/cú pháp, một từ ngữ cổ trang ('dưới trướng') và một số từ bồi thừa cần cắt gọn theo Phép Trừ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 17,
+      "current_text": "Tôi phát hoảng trước lời mở đầu đầy bất ổn của Hiyori trong lúc cô ấy đẩy lệch mặt nạ, nhấp ngụm trà rồi thở phào một hơi.",
+      "proposed_text": "Tôi phát hoảng trước lời mở đầu bất ổn của Hiyori sau khi cô ấy đẩy lệch mặt nạ, nhấp ngụm trà rồi thở phào.",
+      "reason": "Sửa 'trong lúc' thành 'sau khi' để đúng trình tự hành động của bổ ngữ nhánh trái trong nguyên tác (uống trà và thở phào rồi mới mở lời); đồng thời cắt chữ bồi 'đầy' và 'một hơi' không có trong '物騒な語り出し' và 'ホッと息を吐く'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Xử lý định ngữ dài tránh nhầm quan hệ thời gian) | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Nghe kể thì ngoại trừ việc giữa chừng suýt nổ ra chiến tranh Nhật - Mỹ một phen, cuộc nói chuyện tiến triển khá hòa bình. Hòa bình chỗ nào chứ? Suýt chút nữa thành Thế chiến thứ ba rồi còn gì. Sợ thật đấy.",
+      "proposed_text": "Nghe kể thì ngoại trừ việc giữa chừng suýt nổ ra chiến tranh Nhật - Mỹ, cuộc nói chuyện diễn ra hòa bình. Hòa bình chỗ nào chứ? Suýt chút nữa thành Thế chiến thứ ba rồi còn gì. Sợ thật đấy.",
+      "reason": "Cắt cụm bồi 'một phen' và phó từ mức độ 'khá' không có trong '途中でいったん日米戦争が始まりかけた' và '平和的に話が進んだらしい'; chuyển thành 'diễn ra hòa bình' cho tự nhiên.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 87,
+      "current_text": "Lam Phù Thủy đứng hình giữa hai luồng suy nghĩ muốn chiều theo lời xin của Giáo sư Ohinata và muốn cô bé ở nơi an toàn, thì Tiên Tri Pháp Sư đã đứng ra đảm bảo.",
+      "proposed_text": "Lam Phù Thủy đứng hình giữa việc muốn chiều theo lời xin của Giáo sư Ohinata và muốn cô bé ở nơi an toàn, nhưng Tiên Tri Pháp Sư đã đứng ra đảm bảo.",
+      "reason": "Sửa lỗi nối vế thiếu quan hệ chuyển ý ('..., thì...' gây lủng củng chủ-vị) về đúng 'nhưng' theo gốc '...だったが'; đồng thời rút gọn cụm bồi 'hai luồng suy nghĩ' thành 'việc'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Bảo toàn quan hệ chuyển ý của bản gốc) | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 89,
+      "current_text": "Tương lai của Giáo sư Ohinata rất tươi sáng. Ông ấy bảo chỉ nhìn thấy một tương lai là dưới trướng chính phủ lâm thời Mỹ, em ấy sẽ có vệ sĩ riêng bảo vệ nghiêm ngặt và được cưng chiều hết mức. Đổi lại thì tương lai của đội thảo phạt Ma Vương lại đang có nhiều khó khăn chờ đợi phía trước...",
+      "proposed_text": "Tương lai của Giáo sư Ohinata rất tươi sáng. Ông ấy bảo chỉ nhìn thấy một tương lai là dưới sự quản lý của chính phủ lâm thời Mỹ, em ấy sẽ có vệ sĩ riêng bảo vệ nghiêm ngặt và được cưng chiều hết mức. Đổi lại thì tương lai của đội thảo phạt Ma Vương lại có khó khăn chờ đợi...",
+      "reason": "Thay từ cổ trang/kiếm hiệp 'dưới trướng' dùng cho chính phủ hiện đại thành 'dưới sự quản lý của' (đồng nhất với Block 8); đồng thời cắt các từ bồi 'đang', 'nhiều', 'phía trước' không có trong '苦難が待ち受けている'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 91,
+      "current_text": "Dù vậy Lam Phù Thủy vẫn bất an, không có tư chất nhưng vẫn cố dùng ma pháp tiên tri tới mức ngất xỉu ngay sau một lần để tự mắt xác nhận tương lai.",
+      "proposed_text": "Dù vậy Lam Phù Thủy vẫn bất an, không có tư chất nhưng vẫn cố dùng ma pháp tiên tri tới mức ngất xỉu sau một lần để tận mắt xác nhận tương lai.",
+      "reason": "Sửa lỗi dịch word-by-word '己の眼で' thành 'tự mắt' sai kết hợp từ tiếng Việt về đúng 'tận mắt', đồng thời cắt từ bồi 'ngay' không có trong '一発で'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc) | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 105,
+      "current_text": "Cùng tộc với Lam Phù Thủy cũng có, cùng tộc với Iruma cũng có. Nếu ở Mỹ tìm được người cùng tộc với Tiên Tri vốn có sức chống chịu với ma pháp tiên tri, thì việc vận hành ma pháp tiên tri tại chỗ chắc cũng khả thi.",
+      "proposed_text": "Cùng tộc với Lam Phù Thủy cũng có, cùng tộc với Iruma cũng có. Nếu ở Mỹ tìm được người cùng tộc với Tiên Tri có sức chống chịu với ma pháp tiên tri, thì việc vận hành ma pháp tiên tri tại chỗ chắc cũng khả thi.",
+      "reason": "Cắt từ bồi 'vốn' không có trong '未来視魔法に耐性がある未来視の同族' để tránh suy diễn ngầm rằng cả chủng tộc này vốn có sẵn sức chống chịu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 139,
+      "current_text": "Thấy lạ nên tôi nghiêng đầu, thế là Hiyori nãy giờ trông có vẻ không hài lòng liền bật cười.",
+      "proposed_text": "Thấy lạ nên tôi nghiêng đầu, thế là Hiyori trông có vẻ không hài lòng liền bật cười.",
+      "reason": "Cắt trạng ngữ thời gian 'nãy giờ' tự suy diễn thêm, không có trong nguyên tác 'なんだか不満げだったヒヨリ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 141,
+      "current_text": "Giáo sư Ohinata đang luống cuống nhìn mặt tôi và Hiyori rồi cũng mỉm cười.",
+      "proposed_text": "Đang luống cuống, Giáo sư Ohinata nhìn mặt tôi và Hiyori cũng mỉm cười.",
+      "reason": "Đưa định ngữ trạng thái 'Đang luống cuống' ('おろおろしていた大日向教授も') lên đầu câu và tách bằng dấu phẩy để tránh hiểu nhầm thành 'luống cuống nhìn', đồng thời cắt từ nối 'rồi' thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 9,
+      "line_approx": 167,
+      "current_text": "Người trở về chỉ có thể là một mình bản thân, không thể dẫn ai đi cùng.",
+      "proposed_text": "Chỉ có thể trở về một mình, không thể dẫn ai đi cùng.",
+      "reason": "Cắt gọt lối dịch máy câu chữ 'Người trở về chỉ có thể là một mình bản thân' ('帰還できるのは自分一人だけで') gây lặp nghĩa thừa và khô cứng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 10,
+      "line_approx": 203,
+      "current_text": "Rồi thấy hai người cứ thế làm bộ mặt như vừa hoàn thành xong việc lớn mà ngồi uống trà thư thả, tôi lại phải giục.",
+      "proposed_text": "Rồi thấy hai người cứ thế làm bộ mặt như vừa xong việc mà ngồi uống trà thư thả, tôi lại giục.",
+      "reason": "Cắt cụm lặp nghĩa và phóng đại 'hoàn thành xong việc lớn' (gốc chỉ có '一仕事終えた顔') thành 'vừa xong việc', đồng thời bỏ chữ 'phải' thừa trong 'lại phải giục'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 261,
+      "current_text": "Hóa ra Mỹ đã phát hiện ra phương pháp gia công Gremlin độc đáo của riêng họ.",
+      "proposed_text": "Hóa ra Mỹ đã phát hiện ra phương pháp gia công Gremlin của riêng họ.",
+      "reason": "Cắt tính từ tô vẽ 'độc đáo' thừa nghĩa trước 'của riêng họ' khi nguyên tác chỉ có một từ '独自の'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 277,
+      "current_text": "Tôi sẽ được trao quyền dựa vào bảng giá trị đó để ưu tiên lựa chọn và nhận nguyên liệu trước tiên.",
+      "proposed_text": "Tôi sẽ được trao quyền dựa vào bảng giá trị đó để ưu tiên lựa chọn và nhận nguyên liệu.",
+      "reason": "Cắt từ 'trước tiên' lặp nghĩa thừa với 'ưu tiên' khi dịch cụm '最優先で'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 283,
+      "current_text": "...Nhưng mà. Đó là Gremlin Ma Vương cơ mà. Nghe giống nguồn gốc của loại Gremlin đen từng lây nhiễm cho ma vật hạng Giáp. Loại cứ chết đi một thời gian là tự biến mất ấy. Khéo Gremlin Ma Vương cũng biến mất theo luôn quá.",
+      "proposed_text": "...Nhưng mà. Đó là Gremlin Ma Vương cơ mà. Nghe giống nguồn gốc của loại Gremlin đen từng lây nhiễm cho ma vật hạng Giáp. Loại chết rồi qua một thời gian là biến mất ấy. Khéo Gremlin Ma Vương cũng biến mất luôn quá.",
+      "reason": "Sửa cụm 'cứ chết đi một thời gian' dịch sát gây tối nghĩa thành 'chết rồi qua một thời gian'; đồng thời cắt từ bồi 'tự' và 'theo' không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc) | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 14,
+      "line_approx": 285,
+      "current_text": "Cũng không biết chừng được, biết đâu Gremlin Ma Vương là nguồn lây nhiễm ước đoán lại không biến mất theo thời gian thì sao. Nói chung cũng không chắc, nhưng nghe hơi đáng ngờ đấy.",
+      "proposed_text": "Cũng không biết chừng được, biết đâu Gremlin Ma Vương, nguồn lây nhiễm phỏng đoán, lại không biến mất theo thời gian thì sao. Cũng không chắc, nhưng hơi đáng ngờ đấy.",
+      "reason": "Ngắt rõ cụm đồng vị 'nguồn lây nhiễm phỏng đoán' bằng dấu phẩy để tránh vấp hai động từ 'là ... lại không biến mất' và thay 'ước đoán' sang 'phỏng đoán' tự nhiên hơn; đồng thời cắt cụm bồi 'Nói chung' và 'nghe' không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Tách rõ cụm định ngữ tránh vấp chủ-vị) | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 15,
+      "line_approx": 301,
+      "current_text": "Đã mất công thì tôi khoanh tròn chọn quyền ưu tiên nhận nguyên liệu Ma Vương làm thù lao mong muốn.",
+      "proposed_text": "Đã có dịp thì tôi khoanh tròn chọn quyền ưu tiên nhận nguyên liệu Ma Vương làm thù lao mong muốn.",
+      "reason": "Sửa lỗi dịch sai sắc thái cụm 'せっかくなので' thành 'Đã mất công thì' về đúng 'Đã có dịp thì'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "chapter": 66,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không còn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "だし",
+      "ai_risk_escalation": "chứ bộ, lắm chứ bộ",
+      "mandatory_plain_vietnamese": "lắm đấy, thật đấy, mà",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, nàng ấy, nàng ta",
+      "mandatory_plain_vietnamese": "hai người, hai cô ấy, cô ấy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "trên thế giới, thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "それに",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, ngoài ra, với lại",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "疲れた様子の二人を居間に通し、茶を出して話を聞く。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động tuần tự rõ ràng, giữ nguyên 3 hành động theo đúng trật tự 1:1, không chèn liên từ phân tích và không dùng đại từ cổ trang.",
+      "locked_vietnamese": "Tôi mời hai người trông có vẻ mệt mỏi vào phòng khách, rót trà rồi nghe họ kể chuyện."
+    },
+    {
+      "jp_sentence": "魔王には生半可な魔女や魔法使いが立ち向かっても打ちのめされ吸収されてしまう。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc 2 mệnh đề nhượng bộ - kết quả của câu gốc, dùng động từ mộc mạc đời thường.",
+      "locked_vietnamese": "Dù phù thủy hay pháp sư tầm thường có đối đầu với Ma Vương cũng sẽ bị đánh gục và hấp thụ mất."
+    },
+    {
+      "jp_sentence": "魔王は魔石と超越者を執拗に狙い、放置するほど強くなる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu giải thích ngắn gọn gồm 2 mệnh đề nối tiếp tự nhiên, khóa nguyên số mệnh đề 1:1 và không tự chèn cặp liên từ giải thích.",
+      "locked_vietnamese": "Ma Vương dai dẳng nhắm vào ma thạch và người siêu việt, càng bỏ mặc thì nó càng mạnh lên."
+    },
+    {
+      "jp_sentence": "しかし青の魔女としては可愛い可愛いオコジョちゃんをアメリカに行かせるなんて気が気ではない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp câu trần thuật tâm trạng, cắt bỏ thành ngữ 4 chữ tự bịa (đứng ngồi không yên), dùng diễn đạt thuần Việt mộc mạc.",
+      "locked_vietnamese": "Thế nhưng với Lam Phù Thủy, việc để bé chồn tuyết đáng yêu sang Mỹ khiến cô ấy không thể nào yên lòng nổi."
+    },
+    {
+      "jp_sentence": "二月上旬に開かれた日米会談に出席したヒヨリは、三日後に大日向教授を連れ奥多摩に顔を出した。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mục 11.2 (Left-branching Complex Clause): Đưa mệnh đề định ngữ nhánh trái đứng trước Hiyori lên đầu câu làm tiền đề thời gian để câu tiếng Việt tự nhiên, không nặng chữ 'người đã'.",
+      "locked_vietnamese": "Sau khi tham dự cuộc hội đàm Nhật - Mỹ tổ chức vào đầu tháng Hai, ba ngày sau Hiyori dẫn Giáo sư Ohinata ghé qua Okutama."
+    },
+    {
+      "jp_sentence": "甲類魔物異常の原因であり、世界中の甲類魔物を呼び寄せ破滅的大軍勢を作り上げた魔王は現在アメリカ大陸にいる。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mục 11.2 (Left-branching Complex Clause): Định ngữ nhánh trái dài đứng trước danh từ Ma Vương; chuyển định ngữ lên đầu câu làm nền rồi chốt chủ ngữ Ma Vương và vị trí hiện tại ở cuối câu.",
+      "locked_vietnamese": "Là nguyên nhân gây ra sự bất thường của ma vật hạng Giáp, lại triệu tập ma vật hạng Giáp khắp thế giới tạo nên đội quân hủy diệt khổng lồ, Ma Vương hiện đang ở lục địa châu Mỹ."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 3,
+      "jp_sentence": "そんなの地獄の魔女の勝手だろ、と俺は思ったのだが、大日向教授が深々と頷いてヒヨリに同意していたので、平和的会談の途中で起きたアクシデントは相当ヤバかったようだ。",
+      "zero_padding_check": "Cắt bỏ 'đã', không chèn liên từ phân tích dư thừa, giữ đúng khẩu ngữ tự sự ngắn gọn của Kenshi.",
+      "plain_verb_check": "Giữ nguyên các động từ/tính từ cơ bản: nghĩ vậy, gật đầu thật sâu, đồng ý, xảy ra, căng thật; tránh nâng cấp từ Hán-Việt.",
+      "length_ceiling_target": "Khoảng 40 từ tiếng Việt so với 81 ký tự JP, bám sát tỷ lệ dung lượng gốc.",
+      "locked_vietnamese": "Chuyện đó tùy Địa Ngục Phù Thủy chứ, tôi nghĩ vậy, nhưng thấy Giáo sư Ohinata gật đầu thật sâu đồng ý với Hiyori, có vẻ sự cố xảy ra giữa cuộc hội đàm hòa bình đó căng thật."
+    },
+    {
+      "scene_block_id": 9,
+      "jp_sentence": "たった一度の未来視で魔女・魔法使いが一人昏倒し丸一日動けなくなる非効率さと脳への後遺症が残る危険性を許容すれば、最悪アメリカの超越者総数に物を言わせての未来視魔法運用もできなくもないし。",
+      "zero_padding_check": "Không thêm 'tệ hại khôn cùng' cho 最悪, không dùng 'chẳng', lược bỏ trợ từ nối nặng nề để câu gọn gàng.",
+      "plain_verb_check": "Dùng từ phổ thông trực diện: ngất xỉu, không cử động nổi cả ngày, di chứng lên não, vận hành ma pháp tiên tri.",
+      "length_ceiling_target": "Khoảng 48 từ tiếng Việt so với 99 ký tự JP, bảo toàn đủ thông tin và không vượt trần dung lượng.",
+      "locked_vietnamese": "Nếu chấp nhận việc chỉ một lần nhìn tương lai đã khiến một phù thủy hay pháp sư ngất xỉu không cử động nổi cả ngày, kèm nguy cơ để lại di chứng lên não, thì tệ nhất Mỹ vẫn có thể dựa vào tổng số người siêu việt để vận hành ma pháp tiên tri."
+    },
+    {
+      "scene_block_id": 19,
+      "jp_sentence": "俺はへき開面が見えなくても普通に加工できるから関係ない話だが、普通の職人にとっては死ぬほど有り難い技術だろう。",
+      "zero_padding_check": "Không bồi thán từ hay khẩu ngữ lóng thô, giữ mạch nhận xét điềm tĩnh của người thợ thủ công.",
+      "plain_verb_check": "Dùng thuật ngữ chuẩn mặt cát khai, động từ gia công bình thường, kỹ thuật vô cùng đáng quý.",
+      "length_ceiling_target": "Khoảng 33 từ tiếng Việt so với 57 ký tự JP, không mở rộng giải thích ngầm.",
+      "locked_vietnamese": "Tôi thì không nhìn thấy mặt cát khai vẫn gia công bình thường được nên chuyện này không liên quan, nhưng với thợ bình thường thì chắc đây là kỹ thuật vô cùng đáng quý."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

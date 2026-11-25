@@ -1,0 +1,247 @@
+{
+  "chapter": "66",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "66　リザルト",
+      "vi_text": "# Chương 66: Kết quả"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "二月上旬に開かれた日米会談に出席したヒヨリは、三日後に大日向教授を連れ奥多摩に顔を出した。\n\n疲れた様子の二人を居間に通し、茶を出して話を聞く。\n\n日米会談はどうなったんですか、お二人さん！\n\n具体的には俺の魔法杖への反応は？",
+      "vi_text": "Sau khi tham dự cuộc hội đàm Nhật - Mỹ tổ chức vào đầu tháng Hai, ba ngày sau, Hiyori dẫn Giáo sư Ohinata ghé qua Okutama.\n\nTôi mời hai người trông có vẻ mệt mỏi vào phòng khách, rót trà rồi nghe họ kể chuyện.\n\nCuộc hội đàm Nhật - Mỹ sao rồi!\n\nCụ thể là họ phản ứng với trượng phép của tôi thế nào?"
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "ウケた？　ウケない？　どうなんですか！\n\n「まず言っておくと、日米会談は無事終わった。死者や負傷者は誰も出なかった」\n\n「えっ」\n\n仮面をずらし茶を啜ってホッと息を吐くヒヨリの物騒な語り出しにビビる。\n\n何？　そんな物騒な感じだったんですか？　黒船は友好的だって話だったじゃん！",
+      "vi_text": "Họ có thích không? Hay không thích? Sao rồi hả!\n\n\"Trước tiên tôi nói luôn, cuộc hội đàm Nhật - Mỹ đã kết thúc an toàn. Không có ai chết hay bị thương cả.\"\n\n\"Hả?\"\n\nHiyori kéo lệch chiếc mặt nạ, nhấp một ngụm trà rồi thở phào. Cách mở đầu đầy đáng sợ ấy khiến tôi giật mình.\n\nCái gì? Chuyện nguy hiểm đến thế à? Tôi tưởng Tàu Đen là phe thân thiện cơ mà!"
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "話を聞くと、途中でいったん日米戦争が始まりかけた以外は平和的に話が進んだらしい。どこが平和的？　危うく第三次世界大戦じゃねーか。こわいよ。\n\nアメリカの訪日用件は魔王対策だったそうだ。\n\n甲類魔物異常の原因であり、世界中の甲類魔物を呼び寄せ破滅的大軍勢を作り上げた魔王は現在アメリカ大陸にいる。\n\n放置すれば間違いなく日本を含め世界を滅ぼす激ヤバ魔王くんをぶっ倒すために、アメリカは日本に協力を求めてきた。日本の情報については地獄の魔女から聞いていたらしい。\n\n地獄の魔女、アメリカまで行ってたのか。長旅どころじゃない。でも元気なようで何より。",
+      "vi_text": "Nghe kể thì ngoại trừ việc giữa chừng suýt nổ ra chiến tranh Nhật - Mỹ, cuộc nói chuyện diễn ra hòa bình. Hòa bình chỗ nào chứ? Suýt chút nữa thành Thế chiến thứ ba rồi còn gì. Sợ thật đấy.\n\nNghe nói mục đích Mỹ tới Nhật là để đối phó Ma Vương.\n\nMa Vương, nguyên nhân gây ra hiện tượng bất thường của ma vật Hạng Giáp đã triệu tập các ma vật Hạng Giáp từ khắp thế giới tạo thành một đạo quân thảm họa, hiện đang ở Bắc Mỹ.\n\nĐể đánh bại Ma Vương-kun siêu nguy hiểm mà nếu bỏ mặc chắc chắn sẽ hủy diệt cả thế giới bao gồm Nhật Bản, Mỹ đã đề nghị Nhật Bản hợp tác. Còn thông tin về Nhật Bản thì nghe nói họ biết qua Địa Ngục Phù Thủy.\n\nĐịa Ngục Phù Thủy đi tận sang Mỹ rồi sao. Đâu chỉ là chuyến đi dài nữa. Nhưng có vẻ vẫn khỏe là may rồi."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "なお地獄の魔女は日米会談に同行するよりもアメリカで人々を助ける道を選んだので、日本には戻ってきていない。まあそうね。彼女の性格的に、地元への帰省より衆生救済を優先しそう。\n\nヒヨリは地獄の魔女が同行していたらもっと話は簡単だったのにと愚痴った。そんなの地獄の魔女の勝手だろ、と俺は思ったのだが、大日向教授が深々と頷いてヒヨリに同意していたので、平和的会談の途中で起きたアクシデントは相当ヤバかったようだ。こええ。絶対同席したくないぞ。\n\n魔王には生半可な魔女や魔法使いが立ち向かっても打ちのめされ吸収されてしまう。だから、魔王に立ち向かうには超越者の中でも上澄みの強者が必要だ。\n\n日本における該当者は竜の魔女と青の魔女、後方支援として未来視の魔法使い。\n\nこのうち、竜の魔女は「宝石の州」の異名を持つアメリカ合衆国アイダホ州の主要宝石鉱山所有権と引き換えに協力を快諾した。",
+      "vi_text": "Ngoài ra, vì Địa Ngục Phù Thủy chọn con đường ở lại Mỹ giúp đỡ người dân thay vì đi theo tới cuộc hội đàm Nhật - Mỹ, nên cô ấy chưa quay về Nhật Bản. Ừ thì cũng phải. Với tính cách của cô ấy thì đúng là sẽ ưu tiên cứu giúp mọi người hơn là về thăm quê nhà.\n\nHiyori than phiền rằng nếu có Địa Ngục Phù Thủy đi cùng thì chuyện đã đơn giản hơn nhiều. Chuyện đó tùy Địa Ngục Phù Thủy chứ, tôi nghĩ vậy, nhưng thấy Giáo sư Ohinata gật đầu thật sâu đồng ý với Hiyori, có vẻ sự cố xảy ra giữa cuộc hội đàm hòa bình đó căng thật. Đáng sợ thật. Tuyệt đối không muốn ngồi chung đâu.\n\nDù phù thủy hay pháp sư tầm thường có đối đầu với Ma Vương cũng sẽ bị đánh gục và hấp thụ mất. Vì vậy, để đối đầu với Ma Vương, cần có những người mạnh hàng đầu trong số những người siêu việt.\n\nNhững người phù hợp ở Nhật Bản là Long Phù Thủy và Lam Phù Thủy, cùng với Tiên Tri Pháp Sư ở vị trí hỗ trợ tuyến sau.\n\nTrong số này, Long Phù Thủy đã đồng ý hợp tác ngay để đổi lấy quyền sở hữu các mỏ đá quý chính tại bang Idaho, Hợp chủng quốc Hoa Kỳ, nơi mang biệt danh \"Bang Đá Quý\"."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "竜の魔女は貴重な航空戦力でもある。今のご時世ではカスの役にも立たない宝石鉱山と引き換えに全面協力が取り付けられたので、アメリカもニッコリだ。\n\n魔王を倒しアメリカを奪還しない限り、アメリカの宝石鉱山で採掘などできないという事に気付いているかは謎。気前よく前払いで所有権を貰ったという話だが、事実上の後払いなんだよなあ。\n\n一方、青の魔女は協力を渋った。報酬の問題ではない。\n\n魔王は魔石と超越者を執拗に狙い、放置するほど強くなる。いずれは我が身なのだから、アメリカの討伐作戦に参加し早い内に叩くのが合理的だ。\n\n問題は魔王討伐隊に参加するという事は、渡米するという事。大日向教授と俺を守れなくなる。",
+      "vi_text": "Long Phù Thủy còn là lực lượng không chiến quý giá. Chỉ cần đổi lấy mấy mỏ đá quý hoàn toàn vô dụng trong thời buổi này là có được sự hợp tác toàn diện nên phía Mỹ cũng cười tươi.\n\nKhông rõ cô ta có nhận ra rằng chừng nào chưa hạ được Ma Vương và giành lại nước Mỹ thì không thể khai thác ở mỏ đá quý Mỹ được không. Nghe kể thì bảo là nhận trước quyền sở hữu rất hào phóng, nhưng thực tế lại là trả sau đấy chứ.\n\nTrong khi đó, Lam Phù Thủy lại ngần ngại chuyện hợp tác. Không phải vấn đề thù lao.\n\nMa Vương dai dẳng nhắm vào ma thạch và người siêu việt, càng bỏ mặc thì nó càng mạnh lên. Trước sau gì cũng tới lượt mình, nên tham gia chiến dịch thảo phạt của Mỹ để hạ sớm là hợp lý.\n\nVấn đề là tham gia đội thảo phạt Ma Vương đồng nghĩa với việc sang Mỹ. Cô ấy sẽ không thể bảo vệ Giáo sư Ohinata và tôi được nữa."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "ところがその大日向教授がアメリカ留学を希望したため、話が変わった。\n\nアメリカは魔法文字技術を持っている。\n\nしかし、日本も魔法文字技術を持っていると思い込んでいたので、一流の技術者と知識人は全員本国に置いてきてしまっている。\n\n黒船に乗船していた魔法文字習得者の一人が日本に残留し技術を伝える事になったものの、伝えられる技術には限りがある。\n\n大日向教授は魔法言語学者だ。魔法言語への好奇心と情熱は人一倍ある。",
+      "vi_text": "Thế nhưng chính Giáo sư Ohinata lại muốn đi du học Mỹ, nên mọi chuyện đã thay đổi.\n\nNước Mỹ nắm giữ kỹ thuật ký tự ma pháp.\n\nThế nhưng, vì đinh ninh Nhật Bản cũng có kỹ thuật ký tự ma pháp, nên họ đã để toàn bộ kỹ sư và học giả hàng đầu ở lại nước nhà.\n\nDù một người thông thạo ký tự ma pháp đi trên Tàu Đen sẽ ở lại Nhật Bản để truyền đạt kỹ thuật, nhưng những gì truyền đạt được đều có giới hạn.\n\nGiáo sư Ohinata là nhà ngôn ngữ học ma pháp. Sự tò mò và nhiệt huyết dành cho ma pháp ngữ lớn hơn người thường gấp bội."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "本格的にアメリカの魔法文字技術を学ぶため、アメリカ留学を希望するのは無理からぬ事だった。\n\n要人だから当然ストップがかかったが、大日向教授は実務面に問題が起きない事を示した。\n\n大日向教授は確かに第一線で活躍している魔法言語学者だが、魔法大学ではかなり人材が育っている。大日向教授は既に自分の知識を継承し終わり、自分がいなくてもなんとかなる体制を作っていたのだ。偉過ぎる。なんとかなるだけで、超優秀な研究者が消える事には変わりないのだが。\n\n一時的に日本からオコジョが消えても、アメリカから魔法文字を学び尽くし帰還すれば物凄い利益が見込まれる。アメリカ的にも、アメリカに存在しない迂回詠唱の第一人者が渡米してくれるのは非常に助かる。諸手を挙げて歓迎したい人材だ。英語ペラペラだし。\n\n人間関係の面では、大日向教授は自分の希望を伝えた上で青の魔女に判断を任せた。",
+      "vi_text": "Chuyện muốn sang Mỹ du học để học bài bản kỹ thuật ký tự ma pháp của Mỹ cũng là điều dễ hiểu.\n\nVì là nhân vật quan trọng nên dĩ nhiên bị ngăn lại, nhưng Giáo sư Ohinata đã chứng minh rằng sẽ không xảy ra vấn đề gì về mặt công việc thực tế.\n\nGiáo sư Ohinata đúng là nhà ngôn ngữ học ma pháp hoạt động ở tuyến đầu, nhưng tại Đại học Ma pháp cũng đã đào tạo được khá nhiều nhân lực. Giáo sư Ohinata đã truyền đạt xong kiến thức của mình, dựng sẵn hệ thống sao cho dù thiếu mình mọi việc vẫn chạy ổn. Quá giỏi. Dù nói là vẫn xoay xở được, chuyện một nhà nghiên cứu siêu xuất sắc vắng mặt vẫn không thay đổi.\n\nDù con chồn tuyết tạm thời rời khỏi Nhật Bản, nhưng nếu học hết được ký tự ma pháp từ Mỹ rồi mang về thì lợi ích thu được sẽ cực kỳ lớn. Về phía Mỹ, việc chuyên gia hàng đầu về niệm chú đường vòng, thứ vốn không có ở Mỹ, sang Mỹ cũng giúp ích rất nhiều. Đúng là nhân tài mà họ sẵn sàng giang hai tay chào đón. Lại còn nói tiếng Anh trôi chảy nữa đấy.\n\nVề mặt quan hệ cá nhân, sau khi trình bày nguyện vọng của mình, Giáo sư Ohinata giao quyền quyết định cho Lam Phù Thủy."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "大日向教授の身柄は青の魔女へのジョーカーになる。\n\n大日向教授は何もアメリカ本土の土を踏みに行くわけではなく、キューバに置かれた臨時政府の下で魔法文字と魔法言語学の技術交換をするだけだ。決して戦場には出ないし、戦いに巻き込まれる気配がしたら一目散に逃げる。\n\nしかし安全性の面では危なっかしい。悪漢に襲われでもしたら？　また青の魔女への人質にされたら？\n\nアメリカは友好的だ。しかしそれだけで大日向教授を安心して預けられるほどには信用できない。大日向教授の渡米可否は最終的には青の魔女の判断次第になる。\n\n大日向教授はどうしても魔法文字の本場アメリカに行き、魔法文字を学びたい。",
+      "vi_text": "Bản thân Giáo sư Ohinata có thể trở thành quân bài tẩy đối với Lam Phù Thủy.\n\nGiáo sư Ohinata hoàn toàn không đặt chân lên đất liền nước Mỹ, mà chỉ tới trao đổi kỹ thuật về ký tự ma pháp và ngôn ngữ học ma pháp dưới sự quản lý của chính phủ lâm thời đặt tại Cuba. Tuyệt đối không ra chiến trường, và cứ thấy dấu hiệu sắp bị cuốn vào trận chiến là lập tức chạy thoát thân ngay.\n\nThế nhưng về mặt an toàn thì vẫn đáng lo. Lỡ bị kẻ xấu tấn công thì sao? Hoặc lại bị bắt làm con tin uy hiếp Lam Phù Thủy thì sao?\n\nMỹ rất thân thiện. Nhưng chỉ chừng đó thì chưa đủ tin tưởng để yên tâm giao phó Giáo sư Ohinata. Việc Giáo sư Ohinata có sang Mỹ hay không cuối cùng vẫn tùy vào quyết định của Lam Phù Thủy.\n\nGiáo sư Ohinata rất muốn sang Mỹ, cái nôi của ký tự ma pháp, để học về ký tự ma pháp."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "自分がいなくなっても学術的には困らない体制を作ってある。\n\n滅多にワガママを言わない大日向教授の珍しいワガママだ。\n\nしかし青の魔女としては可愛い可愛いオコジョちゃんをアメリカに行かせるなんて気が気ではない。いくら戦場には出ないとはいえ、だ。\n\n大日向教授のおねだりを聞きたい気持ちと安全な場所にいて欲しい気持ちとの間でフリーズしてしまった青の魔女だったが、未来視の魔法使いが太鼓判を押した。\n\n大日向教授の未来は明るい。アメリカ臨時政府の下で専属ＳＰがつき厳重に保護され、猫可愛がりされる未来しか視えないという。代わりに魔王討伐隊の未来の方は苦難が待ち受けているという話だが……",
+      "vi_text": "Em ấy đã chuẩn bị sẵn hệ thống để dù mình vắng mặt cũng không ảnh hưởng về mặt học thuật.\n\nĐây là một đòi hỏi hiếm thấy từ Giáo sư Ohinata, người vốn hiếm khi đòi hỏi điều gì.\n\nThế nhưng với Lam Phù Thủy, việc để bé chồn tuyết đáng yêu sang Mỹ khiến cô ấy không thể nào yên lòng nổi. Cho dù có nói là không ra chiến trường đi nữa.\n\nLam Phù Thủy đứng hình giữa hai luồng suy nghĩ muốn chiều theo lời xin của Giáo sư Ohinata và muốn cô bé ở nơi an toàn, thì Tiên Tri Pháp Sư đã đứng ra đảm bảo.\n\nTương lai của Giáo sư Ohinata rất tươi sáng. Ông ấy bảo chỉ nhìn thấy một tương lai là dưới trướng chính phủ lâm thời Mỹ, em ấy sẽ có vệ sĩ riêng bảo vệ nghiêm ngặt và được cưng chiều hết mức. Đổi lại thì tương lai của đội thảo phạt Ma Vương lại đang có nhiều khó khăn chờ đợi phía trước..."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "青の魔女はそれでも不安がり、適性が無いのに無理して未来視魔法を使い一発で昏倒してまで己の眼で未来を確認した。\n\n結果は紛れもないシロ。\n\n青の魔女は悩みに悩んだ末、自分と共に大日向教授がアメリカに行くのを受け入れた。\n\nこれで、竜の魔女、青の魔女、大日向慧の三名が渡米する事になる。\n\nアメリカは未来視の魔法使いも招聘したがったが、流石に拒否。",
+      "vi_text": "Dù vậy Lam Phù Thủy vẫn bất an, không có tư chất nhưng vẫn cố dùng ma pháp tiên tri tới mức ngất xỉu ngay sau một lần để tự mắt xác nhận tương lai.\n\nKết quả rõ ràng là trong sạch.\n\nSau hồi suy nghĩ mãi, Lam Phù Thủy đành chấp nhận để Giáo sư Ohinata sang Mỹ cùng mình.\n\nThế là ba người gồm Long Phù Thủy, Lam Phù Thủy và Ohinata Kei sẽ sang Mỹ.\n\nMỹ cũng muốn mời cả Tiên Tri Pháp Sư sang, nhưng dĩ nhiên bị từ chối."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "東京魔女集会戦力ツートップが消え、魔法大学トップも消え、未来視まで消えたら東京はガラ空きだ。魔王を倒せて世界を救えても、東京が更地になっていました、ではシャレにならん。\n\n未来視魔法の詠唱は別に秘匿されていないし、そちらをアメリカに教える事で手が打たれた。\n\n青の魔女の同族はいた、入間の同族もいた。アメリカで未来視魔法に耐性がある未来視の同族が見つかれば、現地での未来視魔法運用も可能だろう。\n\nたった一度の未来視で魔女・魔法使いが一人昏倒し丸一日動けなくなる非効率さと脳への後遺症が残る危険性を許容すれば、最悪アメリカの超越者総数に物を言わせての未来視魔法運用もできなくもないし。\n\n伝説的魔法杖職人ワンドメーカー0933の招聘もあったが、これは青の魔女が断った。",
+      "vi_text": "Hai át chủ bài chiến lực của Hội Đồng Phù Thủy Tokyo vắng mặt, người đứng đầu Đại học Ma pháp cũng đi, giờ đến cả Tiên Tri cũng đi nữa thì Tokyo trống không mất. Cho dù có hạ được Ma Vương và cứu được thế giới, mà Tokyo biến thành bãi đất trống thì không đùa được đâu.\n\nCâu chú của ma pháp tiên tri vốn không phải bí mật gì, nên hai bên chốt phương án truyền lại câu chú đó cho Mỹ.\n\nCùng tộc với Lam Phù Thủy cũng có, cùng tộc với Iruma cũng có. Nếu ở Mỹ tìm được người cùng tộc với Tiên Tri vốn có sức chống chịu với ma pháp tiên tri, thì việc vận hành ma pháp tiên tri tại chỗ chắc cũng khả thi.\n\nNếu chấp nhận việc chỉ một lần nhìn tương lai đã khiến một phù thủy hay pháp sư ngất xỉu không cử động nổi cả ngày, kèm nguy cơ để lại di chứng lên não, thì tệ nhất Mỹ vẫn có thể dựa vào tổng số người siêu việt để vận hành ma pháp tiên tri.\n\nPhía Mỹ cũng có lời mời thợ làm trượng phép huyền thoại Wand Maker 0933, nhưng Lam Phù Thủy đã từ chối."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "拒否代行助かる。陽キャ大国（偏見）アメリカになんて行くわけねーだろ！　大人しい民族の国と言われる日本の中でさえ田舎でひっそり小さくなって暮らしてるんだぞ。アメリカに行ったら小さくなりすぎて消滅してしまう。\n\n魔王関連の事情と人事異動を一通り聞いた俺は頷いた。\n\n「じゃあ、二人はアメリカに行くのか。お土産期待してる」\n\n「もちろんです！」\n\n「いや、ええ……？　数カ月か一年か、もしかしたらそれ以上会えなくなるんだぞ。もうちょっとこう、寂しいとか無いのか」",
+      "vi_text": "May mà cô ấy từ chối giúp. Đời nào tôi lại đi tới cái cường quốc hướng ngoại (định kiến cá nhân) như Mỹ chứ! Ngay cả ở Nhật Bản vốn được gọi là đất nước của dân tộc hiền lành mà tôi còn sống thu mình lặng lẽ ở vùng quê cơ mà. Nếu sang Mỹ chắc tôi thu mình lại nhỏ đi quá mức đến tan biến mất luôn.\n\nNghe xong một lượt tình hình liên quan đến Ma Vương và chuyện điều động nhân sự, tôi gật đầu.\n\n\"Vậy là hai người sắp sang Mỹ à. Tôi hóng quà đấy.\"\n\n\"Tất nhiên rồi ạ!\"\n\n\"Khoan, hả...? Có khi mấy tháng, một năm, hoặc thậm chí lâu hơn nữa không gặp được nhau đấy. Không thấy buồn chút nào à?\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "jp_text": "「全然？　俺、一人でいるの好きだし」\n\n確かに最近、親友や友達と遊ぶ楽しさの味は覚えた。\n\nしかし一人で過ごす楽しさもまた格別だ。\n\n友達がいなくなったらつまらない。しかし寂しいとは全く思わない。\n\n一人万歳！　だ。",
+      "vi_text": "\"Không hề? Tôi thích ở một mình mà.\"\n\nĐúng là gần đây tôi có biết thêm niềm vui khi chơi cùng bạn thân và bạn bè.\n\nNhưng niềm vui khi ở một mình cũng đặc biệt không kém.\n\nKhông có bạn bè thì sẽ chán. Nhưng tôi hoàn toàn không thấy cô đơn.\n\nMột mình muôn năm!"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "jp_text": "「……私は寂しいが」\n\n「へえ。大変だなあ」\n\n「……心配とか無いのか。私が魔王に負けたらどうする？」\n\n「何言ってんだ？　お前世界最強だろ？　最強の魔女様が俺の杖持って戦うんだ。魔王なんかに負けるわけねぇだろ」\n\n不思議に思って首を傾げると、なんだか不満げだったヒヨリは笑った。",
+      "vi_text": "\"...Tôi thì thấy buồn đấy.\"\n\n\"Vậy à. Vất vả nhỉ.\"\n\n\"...Anh không lo chút nào sao? Nếu tôi thua Ma Vương thì sao?\"\n\n\"Nói gì thế? Cô là người mạnh nhất thế giới cơ mà? Phù Thủy-sama mạnh nhất cầm trượng của tôi ra trận đấy. Làm sao mà thua nổi Ma Vương chứ.\"\n\nThấy lạ nên tôi nghiêng đầu, thế là Hiyori nãy giờ trông có vẻ không hài lòng liền bật cười."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "jp_text": "おろおろしていた大日向教授も俺とヒヨリの顔を見てニコッと笑った。\n\n「ああ、そうだな。必ず慧ちゃんと一緒に生きて戻る。大利の杖で戦うんだ。負けるわけがない。\n\n留守の間の奥多摩の護りは蜘蛛の魔女に頼んでおいた。フヨウに言って精油を切ってもらってくれ。蜘蛛が死ぬ。\n\nそれと、帰還魔法の帰還地点をここに設置して良いか？」\n\n「あ、私もいいですか？　ここ安全ですし」",
+      "vi_text": "Giáo sư Ohinata đang luống cuống nhìn mặt tôi và Hiyori rồi cũng cười tươi.\n\n\"Ừ, đúng thế. Tôi nhất định sẽ cùng Kei-chan sống sót trở về. Tôi chiến đấu bằng trượng của Oori cơ mà. Không thể nào thua được.\"\n\n\"Việc bảo vệ Okutama trong thời gian tôi vắng mặt, tôi đã nhờ Tri Chu Phù Thủy rồi. Nhớ bảo Fuyou tạm ngưng rải tinh dầu đi nhé. Nhện sẽ chết đấy.\"\n\n\"Với lại, tôi đặt điểm trở về của ma pháp trở về ở đây được không?\"\n\n\"À, em cũng đặt được không ạ? Ở đây an toàn mà.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "jp_text": "「帰還魔法？」\n\nなんぞそれ。\n\n知らん魔法の名前を出されオウム返しに聞く。\n\n話によると、帰還魔法はアメリカ使節から学んだ魔法なのだそうだ。\n\n帰還地点設置魔法を唱え、場所をマーキング。",
+      "vi_text": "\"Ma pháp trở về?\"\n\nThứ gì thế.\n\nNghe nhắc tới tên một ma pháp không hề biết, tôi liền lặp lại nguyên câu mà hỏi.\n\nTheo lời kể, ma pháp trở về là ma pháp học được từ sứ giả Mỹ.\n\nNiệm ma pháp đặt điểm trở về để đánh dấu vị trí."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "jp_text": "それから帰還魔法を唱えると、いつでもどこからでもマーキング地点に一瞬で戻れる。大陸間移動すら可能だ。凄すぎる。\n\nバチクソ便利な魔法だが、制限もある。\n\nまず、マーキング可能なのは一カ所だけ。\n\n帰還できるのは自分一人だけで、誰かを連れて一緒に帰還する事はできない。\n\n片道一方通行なので、帰還してから元の場所へ戻る事はできない。",
+      "vi_text": "Sau đó cứ niệm ma pháp trở về là bất cứ lúc nào, từ bất kỳ đâu cũng quay lại ngay điểm đã đánh dấu trong chớp mắt. Thậm chí còn di chuyển được xuyên lục địa. Quá đỉnh.\n\nMa pháp tiện cực kỳ, nhưng cũng có giới hạn.\n\nĐầu tiên, chỉ đánh dấu được một chỗ duy nhất.\n\nNgười trở về chỉ có thể là một mình bản thân, không thể dẫn ai đi cùng.\n\nVì là đường một chiều nên sau khi trở về rồi thì không quay lại chỗ cũ được."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "jp_text": "魔力消費もデカく、140K。しかし火継の魔女なら使えるし、大日向教授も魔力鍛錬増加分込みでギリギリ届いている。今のところ日本の人類で使えるのは二人だけだ。\n\nふん。おもしれー魔法。\n\n帰還魔法見たさにOKを出すと、二人は裏庭に移動し、早速帰還地点設置魔法を唱えた。\n\n「若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン」\n\n呪文を唱えると、ヒヨリと大日向教授の足元に金色の輪が一瞬浮かび上がり消える。",
+      "vi_text": "Lượng ma lực tiêu hao cũng lớn, tới 140K. Nhưng Truyền Hỏa Phù Thủy thì dùng được, và Giáo sư Ohinata tính cả phần tăng thêm nhờ rèn luyện ma lực cũng vừa đủ chạm mức. Hiện tại trong số con người ở Nhật Bản chỉ có hai người dùng được.\n\nHừm. Ma pháp thú vị đấy.\n\nVì tò mò muốn xem ma pháp trở về nên tôi đồng ý, thế là hai người ra sân sau rồi niệm ngay ma pháp đặt điểm trở về.\n\n\"Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).\"\n\nVừa niệm chú xong, dưới chân Hiyori và Giáo sư Ohinata liền hiện lên một vòng tròn màu vàng kim rồi biến mất trong thoáng chốc."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "jp_text": "「よし。緊急時か、魔王討伐が終わった暁にはここに戻る」\n\n「ほー。戻るってどういう感じで？　シュッ！　って瞬間移動して現れるワケ？」\n\n「そうだな、一度見せておこうか。ちょっと目立つから初見だと驚くかも知れない……海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン」\n\nヒヨリが唱えると、ヒヨリの全身がたちまち金色の粒子に変わった。\n\n金色の粒子は空に立ち昇り地上と空を繋ぐ黄金の天の川を描き、残滓を残して消える。かと思えば黄金が落ちてきて、地上に降り注いだ粒子がヒヨリの姿を形作った。",
+      "vi_text": "\"Được rồi. Lúc khẩn cấp hoặc sau khi hạ xong Ma Vương, tôi sẽ quay về đây.\"\n\n\"Ồ. Mà quay về là theo kiểu gì thế? Kiểu 'vụt!' một cái dịch chuyển tức thời rồi hiện ra hả?\"\n\n\"Ừ nhỉ, để tôi làm thử một lần xem sao. Hơi nổi bật chút nên thấy lần đầu có thể giật mình đấy... Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).\"\n\nHiyori vừa dứt lời niệm, toàn thân cô ấy lập tức biến thành những hạt màu vàng kim.\n\nNhững hạt màu vàng kim bay lên trời, vẽ nên dải Ngân Hà vàng rực nối liền mặt đất với bầu trời, để lại chút tàn dư rồi biến mất. Nhưng ngay sau đó ánh vàng lại rơi xuống, và những hạt trút xuống mặt đất kia liền kết lại thành hình dáng của Hiyori."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "jp_text": "俺は拍手して出迎えた。おおー、綺麗じゃん？\n\n確かにコレは相当目立つ。夜中に使ったらもっと綺麗なんだろうな。\n\n「つまりアレだよな、行きは長いけど帰りはすぐってわけだ。予約制片道切符みたいな」\n\n「私は留学が終わるか、キューバが危なくなったら戻ります。青さんと別々で戻るかも」\n\n「承知。帰還地点に物は置かないようにする」",
+      "vi_text": "Tôi vỗ tay đón cô ấy. Ồ, đẹp phết nhỉ?\n\nCông nhận cái này nổi bật thật. Ban đêm mà dùng chắc còn đẹp hơn nữa.\n\n\"Tức là lúc đi thì dài nhưng lúc về thì ngay lập tức nhỉ. Giống vé một chiều đặt trước ấy.\"\n\n\"Em thì khi nào học xong hoặc nếu Cuba gặp nguy hiểm sẽ quay về ạ. Có thể em sẽ về riêng chứ không đi cùng chị Lam.\"\n\n\"Hiểu rồi. Tôi sẽ không đặt đồ đạc gì lên điểm trở về đâu.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "jp_text": "帰還地点の設定も終わったので、ドヤドヤと居間に戻る。\n\nそしてそのまま二人が一仕事終えた顔でまったり茶をしばき始めたので、また催促する。\n\n帰還魔法は面白かったけど、知りたいのはそこじゃないんだよな。\n\n「で、俺の魔法杖の反応は？　アメリカにウケた？　ウケなかった？」\n\n「あ、すみませんテーブルに置いたコレが注文書というか、アメリカの反応と0933、大利さんに作って欲しいモノを纏めた書類です。すごくウケてましたよ！",
+      "vi_text": "Thiết lập xong điểm trở về, cả bọn kéo nhau quay lại phòng khách.\n\nRồi thấy hai người cứ thế làm bộ mặt như vừa làm xong một việc mà ngồi uống trà thong thả, tôi lại giục.\n\nMa pháp trở về đúng là thú vị thật, nhưng thứ tôi muốn biết không phải chuyện đó.\n\n\"Thế phản ứng với trượng phép của tôi thì sao? Bên Mỹ có thích không? Hay không thích?\"\n\n\"À, em xin lỗi, tập giấy đặt trên bàn này kiểu như đơn đặt hàng, tổng hợp phản ứng của Mỹ cùng những món họ muốn nhờ 0933, Oori-san làm đấy ạ. Họ thích cực kỳ luôn!\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "jp_text": "優先順位が高い順に上から並べました。先方にはどれを作るかは職人が判断すると断ってあります。一つも作らなくても大丈夫ですし、全部作っても大丈夫です」\n\n「完璧ッ！　流石有能オコジョ！」\n\n「えへ」\n\nオコジョの頭を指で撫でて褒めてやり、書類に目を通す。\n\nアメリカ合衆国国防省魔王対策部隊総隊長の肩書でずらずら要望が書かれているが、筆頭はやはり魔法杖だった。",
+      "vi_text": "\"Em đã xếp theo thứ tự ưu tiên từ trên xuống dưới. Em cũng nói trước với bên kia là việc làm món nào sẽ do người thợ quyết định rồi. Anh không làm món nào cũng được, mà làm hết tất cả cũng được ạ.\"\n\n\"Hoàn hảo! Đúng là chồn tuyết tài giỏi!\"\n\n\"Ehe.\"\n\nTôi dùng ngón tay xoa đầu chú chồn tuyết khen ngợi, rồi đọc qua tập tài liệu.\n\nDưới chức danh Tổng chỉ huy Đơn vị Đối phó Ma Vương thuộc Bộ Quốc phòng Hoa Kỳ, cả một danh sách dài dằng dặc các yêu cầu được liệt kê ra, nhưng đứng đầu vẫn là trượng phép."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "jp_text": "七層構造、逆流防止機構、魔法圧縮交叉円環、魔力計測器のフルスペック魔石杖30本が一番上に書かれていたので、横線を引っ張って消す。馬鹿野郎通るかこんなもん！　そもそも素材がねぇよ。\n\nその下が現実的ラインで、三層構造、逆流防止機構、魔法圧縮円環、魔力計測器のグレムリン杖30本。横にオコジョのイラストが描かれていて、吹き出しで「大学納品用を出してもらってOKです！」と喋っている。\n\nふむ。まあこれなら。\n\n今年度の大学卒業生用のグレムリン杖はもう作ってある。大学学長が流用していいというならそれをそのままアメリカに流せる。\n\n魔法圧縮円環と魔力計測器はつけていないが、その二つを付け足せば要望通りのスペックだ。",
+      "vi_text": "Ngay trên đầu có ghi 30 cây trượng ma thạch đầy đủ cấu hình gồm cấu trúc bảy tầng, cơ chế chống ma lực chảy ngược, Vòng nén ma pháp đan xen và máy đo ma lực, nên tôi gạch ngang xóa luôn. Đồ ngốc, đòi hỏi thế này sao mà duyệt nổi! Vốn dĩ làm gì có nguyên liệu chứ.\n\nBên dưới là mức thực tế hơn, 30 cây trượng Gremlin cấu trúc ba tầng, có cơ chế chống ma lực chảy ngược, Vòng nén ma pháp và máy đo ma lực. Bên cạnh còn vẽ hình minh họa một con chồn tuyết kèm khung thoại ghi: \"Giao loại nộp cho trường đại học cũng được ạ!\"\n\nHừm. Nếu thế này thì cũng được.\n\nTrượng Gremlin cho sinh viên tốt nghiệp đại học năm nay tôi đã làm sẵn rồi. Nếu Hiệu trưởng trường đại học đồng ý cho điều chuyển thì cứ thế đưa thẳng sang Mỹ là được.\n\nTuy chưa gắn Vòng nén ma pháp và máy đo ma lực, nhưng chỉ cần lắp thêm hai thứ đó vào là đúng thông số yêu cầu."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "jp_text": "ただし、納期が黒船が出航する十四日後。\n\n魔力計測器は一個作るのに一日かかるから、十一日で30本分なんて到底作れない。それにそもそも作るのダルい。技術見せびらかしドヤのために１つだけ作っておこう。\n\nクヴァント式魔法圧縮円環はけっこう簡単で手癖で作れるから、30本分もそれほど苦にならない。こっちはOKだ。ちょこちょこ進めればすぐ終わる。\n\nベーシックな杖の次の要望は、儀式魔法十三祭具が４セット。\n\nうーん、言うだけタダの精神で突っ込んだ要求してきてるな。まあ作るか作らないか決めるの俺だし、別にいいんだけど。",
+      "vi_text": "Chỉ có điều, hạn giao hàng là mười bốn ngày nữa lúc Tàu Đen rời bến.\n\nMáy đo ma lực mỗi cái mất một ngày để làm, nên trong mười một ngày hoàn toàn không thể làm nổi phần cho 30 cây. Hơn nữa vốn dĩ làm thứ đó cũng ngán tận cổ. Để khoe tay nghề ra oai thì làm đúng 1 cái thôi vậy.\n\nVòng nén ma pháp kiểu Quant thì khá đơn giản, làm quen tay rồi nên 30 bộ cũng không tốn sức lắm. Món này thì OK. Cứ tranh thủ làm dần là xong ngay.\n\nYêu cầu tiếp theo sau mẫu trượng cơ bản là 4 bộ mười ba tế cụ nghi thức ma pháp.\n\nỪm, đúng kiểu nói không mất tiền mua nên cứ đòi tới bến đây mà. Thôi kệ, quyền quyết định làm hay không nằm ở tôi nên cũng không sao."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "jp_text": "十三祭具ならぬ三祭具なら六日で作れるから、これは三祭具１セットに仕様変更。\n\nその次に優先順位が高いのは、正十二面体フラクタル型魔法杖が10本。日本にも２本しか無いのに（大日向＆煙草の魔女）、10本とな。\n\n俺は10本のところのゼロに横線を引き、１本に変えた。一本作るのに超特急で三日、無理ないペースで五日かかるんだぞ。１本で我慢しなさい。\n\nその下が杖のコアや逆流防止機構、魔力計測器を製造するための工作機械マザーマシン。\n\nねぇよそんなもん。全部手作業でやらせて頂いているんでね。",
+      "vi_text": "Không phải mười ba tế cụ mà là ba tế cụ thì sáu ngày làm xong, nên chỗ này sửa lại thông số thành 1 bộ ba tế cụ.\n\nMón có độ ưu tiên cao tiếp theo là 10 cây trượng phép dạng fractal thập nhị diện đều. Cả Nhật Bản cũng chỉ có đúng 2 cây (của Ohinata và Yên Thảo Phù Thủy), thế mà đòi 10 cây cơ đấy.\n\nTôi gạch ngang số không ở chỗ 10 cây, sửa thành 1 cây. Làm một cây chạy hết tốc lực cũng mất ba ngày, còn làm theo nhịp độ bình thường phải mất năm ngày đấy. Chịu khó dùng tạm 1 cây đi.\n\nDưới đó là máy công cụ mother machine để sản xuất lõi trượng, cơ chế chống ma lực chảy ngược và máy đo ma lực.\n\nLàm gì có thứ đó chứ. Tất cả đều làm thủ công hết đấy nhé."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "jp_text": "例えゼロから工作機械を作れたとしても、黒船出航にはとても間に合わない。これは無しだ。\n\n最後の下二つ、マモノバサミと賢者の杖については既に横線を引いてあって「設計図引き渡し済」と注釈がついている。\n\nまあそのあたりはそうだな。俺が作る必要無いものだから。アミュレットも同じ。\n\n封印弾がリストに無いのはそもそも技術を隠したからか。まだ完全にはアメリカを信用できていないという証なのだろう。銃社会アメリカが封印弾を解析して量産し始めたら、魔王を倒した勢いに乗って第二の魔王と化しそう。\n\nメビウス輪グレムリンもリスト漏れしているのは意外だったが、別紙の資料を読んで納得した。",
+      "vi_text": "Cho dù có chế tạo được máy công cụ từ con số không thì cũng hoàn toàn không kịp ngày Tàu Đen xuất phát. Món này bỏ.\n\nHai món cuối cùng ở dưới là bẫy ma thú và Trượng Hiền Giả thì đã được gạch ngang sẵn kèm ghi chú \"Đã bàn giao bản vẽ thiết kế\".\n\nỪ thì mấy món đó đúng là vậy thật. Vì không cần tôi phải tự làm nữa. Bùa hộ mệnh cũng thế.\n\nViệc đạn phong ấn không có trong danh sách chắc là do ban đầu đã giấu kỹ thuật đi rồi. Hẳn là bằng chứng cho thấy họ vẫn chưa hoàn toàn tin tưởng Mỹ. Nếu xã hội dùng súng như Mỹ phân tích được đạn phong ấn rồi bắt đầu sản xuất hàng loạt, khéo thừa thắng sau khi hạ Ma Vương lại biến thành Ma Vương thứ hai mất.\n\nViệc Gremlin dải Mobius cũng vắng mặt trong danh sách làm tôi hơi bất ngờ, nhưng đọc tờ tài liệu đính kèm thì hiểu ra ngay."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "jp_text": "アメリカは独自のグレムリン加工法を発見していたのだ。\n\n図説によると、グレムリンは放射線暴露によって一時的に退色して透き通り、へき開面が可視化するらしい。つまり、どこにどう力を入れると割れるのかが非常に分かりやすくなる。\n\nなるほどね？　こんな方法があったなら、加工は相当楽になる。\n\n俺はへき開面が見えなくても普通に加工できるから関係ない話だが、普通の職人にとっては死ぬほど有り難い技術だろう。民間の加工精度爆上げ間違いなしだ。確かにコレができるならメビウス輪グレムリンを自力生産できそうだ。俺に頼む必要はない。\n\n一連の仕事の報酬は、魔王討伐時に得られるだろう素材の融通になっていた（融通の量や程度は引き受けた仕事量に応じる）。",
+      "vi_text": "Hóa ra Mỹ đã phát hiện ra phương pháp gia công Gremlin độc đáo của riêng họ.\n\nTheo hình minh họa, khi tiếp xúc với bức xạ, Gremlin sẽ tạm thời mất màu và trở nên trong suốt, làm lộ rõ các mặt cát khai. Nói cách khác, nhìn sẽ rất dễ biết phải tác động lực vào đâu và theo hướng nào để tách nó ra.\n\nRa vậy sao? Nếu có cách này thì việc gia công sẽ nhàn đi đáng kể.\n\nTôi thì không nhìn thấy mặt cát khai vẫn gia công bình thường được nên chuyện này không liên quan, nhưng với thợ bình thường thì chắc đây là kỹ thuật vô cùng đáng quý. Chắc chắn độ chính xác gia công ở dân gian sẽ tăng vọt. Đúng là làm được thế này thì họ tự sản xuất Gremlin dải Mobius cũng khả thi. Không cần nhờ đến tôi nữa.\n\nThù lao cho loạt công việc này được thỏa thuận là nhượng lại nguyên liệu có thể thu được khi tiêu diệt Ma Vương (số lượng và mức độ tùy thuộc vào khối lượng công việc tôi nhận)."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "jp_text": "魔王はAA級魔物、日本でいうところの甲１類魔物の特異個体だ。\n\n東北狩猟組合でもダイダラボッチ素材は重宝されている。ダイダラボッチを上回る魔王から剥ぎ取れる素材は素晴らしい物だろう。\n\n魔王が討伐された後、討伐に参加した人員あるいはその人員が代理人として指定した者が合議によって魔王から採取できた素材に評価値を設定する事になっている。\n\n俺はその評価値を参考に、最優先で素材を選択して得る権利が与えられる。\n\n要は魔王のドロップ品の中でも一番美味しいアイテムをゲットできるわけだ。",
+      "vi_text": "Ma Vương là ma vật cấp AA, tức cá thể đặc dị của ma vật hạng Giáp 1 theo cách gọi ở Nhật Bản.\n\nNgay cả ở Hiệp hội Thợ săn Tohoku, nguyên liệu từ Daidarabotchi cũng được trọng dụng. Nguyên liệu thu được từ Ma Vương vượt trội hơn cả Daidarabotchi hẳn phải là thứ tuyệt vời lắm.\n\nSau khi Ma Vương bị tiêu diệt, những người tham gia thảo phạt hoặc người đại diện do họ chỉ định sẽ cùng họp bàn để định giá trị cho các nguyên liệu thu thập được từ Ma Vương.\n\nTôi sẽ được trao quyền dựa vào bảng giá trị đó để ưu tiên lựa chọn và nhận nguyên liệu trước tiên.\n\nNói tóm lại là tôi sẽ lấy được món giá trị nhất trong số đồ rơi ra từ Ma Vương."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "jp_text": "魔物素材で一番魅力的なのはグレムリン。俺は魔王グレムリンが是非欲しい！　さぞ大きいに違いない。特殊能力とか備えてそう。\n\n……でもなあ。魔王グレムリンだもんな。甲類魔物が感染してた黒グレムリンの大元っぽい。死んだら時間経過で消えるやつ。魔王グレムリンも消えてしまいそう。\n\nいや分かんないけどね、推定感染源の魔王グレムリンは時間経過で消えないのかも知れないし。分かんないけどさ、ちょっと怪しいよな。\n\n正直、魔王素材にはグレムリン以外あまり興味をそそられない。そもそも論で言えば魔王を倒せなかったら全部絵に描いた餅だし。倒せたとしても、仮に討伐まで十年かかれば、報酬の支払いは十年後になる。長い。\n\nしかし、幸い魔王素材優先獲得権とは別の報酬も選択できるようになっていた。",
+      "vi_text": "Trong các nguyên liệu ma vật, thứ hấp dẫn nhất vẫn là Gremlin. Tôi rất muốn có Gremlin Ma Vương! Chắc chắn phải to lắm. Chắc còn mang theo năng lực đặc biệt gì đó nữa.\n\n...Nhưng mà. Đó là Gremlin Ma Vương cơ mà. Nghe giống nguồn gốc của loại Gremlin đen từng lây nhiễm cho ma vật hạng Giáp. Loại cứ chết đi một thời gian là tự biến mất ấy. Khéo Gremlin Ma Vương cũng biến mất theo luôn quá.\n\nCũng không biết chừng được, biết đâu Gremlin Ma Vương là nguồn lây nhiễm ước đoán lại không biến mất theo thời gian thì sao. Nói chung cũng không chắc, nhưng nghe hơi đáng ngờ đấy.\n\nThú thật, ngoài Gremlin ra tôi không hứng thú lắm với mấy nguyên liệu Ma Vương khác. Nói cho cùng thì nếu không đánh bại được Ma Vương, tất cả chỉ là bánh vẽ thôi. Mà cho dù có đánh bại được, giả sử phải mất mười năm mới diệt xong, thì tận mười năm sau mới trả thù lao. Lâu quá.\n\nThế nhưng, may mắn là vẫn có thể chọn một phương án thù lao khác ngoài quyền ưu tiên lấy nguyên liệu Ma Vương."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "jp_text": "貴金属払いだ。\n\n魔法文字の運用には貴金属が必須だという。こちらは間違いなく価値が保証されていて、確実な品質、確実な量が、確実に近日中に支払われる。\n\n魔王グレムリンが目玉の魔王素材優先獲得権。魅力的だが、不安定で支払日未定。\n\n貴金属払いで確実な報酬。魅力に欠けるが、品質・量ともに安定していて、支払いが早い。\n\n報酬の選択肢が二つある。",
+      "vi_text": "Trả bằng kim loại quý.\n\nNghe nói việc sử dụng ký tự ma pháp bắt buộc phải có kim loại quý. Phương án này đảm bảo chắc chắn về giá trị, chắc chắn về chất lượng, chắc chắn về số lượng, và chắc chắn được thanh toán trong vài ngày tới.\n\nQuyền ưu tiên nhận nguyên liệu Ma Vương với điểm nhấn là Gremlin Ma Vương. Hấp dẫn thật, nhưng không ổn định và chưa rõ ngày trả.\n\nThù lao chắc chắn bằng kim loại quý. Kém hấp dẫn hơn, nhưng cả chất lượng lẫn số lượng đều ổn định, lại trả sớm.\n\nCó hai lựa chọn thù lao."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "jp_text": "俺はせっかくなので魔王素材優先獲得権の方に丸をつけて報酬希望を出した。\n\n魔王グレムリンの魅力には勝てぬ。\n\nもし魔王グレムリンが消失してしまったとしても、他の魔王素材の美味しいところは貰えるし、俺の作品が世界を滅ぼす魔王の討伐に大貢献したという事実は残る。それが確定していれば充分。\n\nさて、注文の品は黒船出航までに納品しなければならない。時間にそこまで余裕があるわけでもないから、早速仕事に取り掛かろうじゃないか。\n\nプロとしてしっかり仕事を終わらせてから、厚い魔法文字の資料を読み込もう。絶対読みだしたら止まらないやつだから今は読めない。ワクワクするぜ！",
+      "vi_text": "Đã mất công thì tôi khoanh tròn chọn quyền ưu tiên nhận nguyên liệu Ma Vương làm thù lao mong muốn.\n\nKhông cưỡng lại nổi sức hấp dẫn của Gremlin Ma Vương.\n\nCho dù Gremlin Ma Vương có tan biến mất đi nữa, tôi vẫn lấy được những phần giá trị khác từ nguyên liệu Ma Vương, hơn nữa sự thật rằng tác phẩm của tôi đã đóng góp lớn vào việc tiêu diệt con Ma Vương hủy diệt thế giới vẫn còn đó. Chỉ cần chắc chắn được điều ấy là đủ rồi.\n\nNào, hàng đặt phải giao trước khi Tàu Đen khởi hành. Thời gian cũng không dư dả gì lắm, nên bắt tay vào việc ngay thôi.\n\nLà người làm nghề chuyên nghiệp, phải hoàn thành công việc tử tế rồi mới đọc kỹ tập tài liệu dày cộp về ký tự ma pháp. Thứ này mà đọc vào là chắc chắn không dừng lại được nên giờ chưa đọc được đâu. Háo hức ghê!"
+    }
+  ]
+}

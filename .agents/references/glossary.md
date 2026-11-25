@@ -81,6 +81,8 @@
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
 | 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích trượng liên hoàn Mobius Hariti. |
 | 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
+| 帰還魔法 | **Ma pháp trở về** | Ma pháp không gian | Ma pháp học từ phái đoàn Mỹ; cho phép cá nhân tức thì quay về điểm đã đánh dấu một chiều từ bất kỳ đâu, tiêu hao 140K ma lực. |
+| 帰還地点設置魔法 | **Ma pháp đặt điểm trở về** | Ma pháp hỗ trợ | Ma pháp đánh dấu vị trí cố định làm điểm đến duy nhất cho Ma pháp trở về. |
 
 ---
 
@@ -115,6 +117,8 @@
 | 撃ち砕けダゥア゛ー | **Bắn nát đi (Dau-a-a)** | Thần chú ma pháp | Ma pháp tấn công sở trường của Phù Thủy Phương Bắc phóng ra quả cầu sáng màu trắng; câu chú ngắn hơn ma pháp thương băng, khi kết hợp với vòng nén ma pháp sẽ hóa thành viên đạn trắng sắc bén. |
 | 共にトゥガ立ち向かおう・クムヂトオァ。命尽きるまで×××××××× | **Cùng nhau (Tuga) đương đầu (Kumujitooa). Cho đến khi mạng sống chấm dứt (××××××××)** | Thần chú cường hóa | Ma pháp cường hóa nhiều mục tiêu của Conrad dùng chung từ then chốt với ma pháp khiển rối của Pháp sư vùng Iruma. |
 | Youダル notタル grantedクェァ・ an× audience××ピヲパ | **Ngươi (Daru) không (Taru) được ban (Kuea) quyền (×) tiếp kiến (×× Piwopa)** | Thần chú phòng hộ | Câu chú tiếng Anh do Glenn Grayling niệm khi đứng chắn bảo vệ Conrad. |
+| 若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン | **Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).** | Ma pháp đặt điểm trở về | Lời niệm tạo vòng tròn vàng đánh dấu điểm trở về cố định. |
+| 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
 
 ---
 
@@ -151,6 +155,8 @@
 | クヴァント式魔法圧縮交叉円環 | **Vòng nén ma pháp đan xen kiểu Quant** | Cơ chế / Trang bị | Hệ thống hai vòng xích Gremlin đan xen bao quanh lõi trượng do Kenshi chế tạo, giúp nén phạm vi, tăng tốc độ phóng và lực xuyên thấu của ma pháp. |
 | グレムリン鎖 | **Xích Gremlin** | Vật phẩm gia công | Chuỗi xích liền khối không mối nối đẽo từ Gremlin lấy cảm hứng từ xích gỗ chạm khắc, tạo ra trường lực nén ma pháp khi nối thành vòng tròn. |
 | 魔力定規 | **Thước đo ma lực** | Dụng cụ | Dụng cụ đo lường ma lực do Kenshi chế tác sau Trượng Hiền Giả. |
+| クヴァント式魔法圧縮円環 | **Vòng nén ma pháp kiểu Quant** | Cấu trúc trượng phép | Phiên bản một vòng xích Gremlin quấn quanh lõi giúp nén và tăng uy lực ma pháp cho các cây trượng phổ thông. |
+| 魔力計測器 | **Máy đo ma lực** | Khí cụ đo lường | Thiết bị dùng Gremlin màu cấu trúc để hiển thị và đo định lượng lượng ma lực còn lại. |
 
 ---
 
@@ -171,6 +177,7 @@
 | 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
 | 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
 | 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
+| 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 
 ---
 
@@ -231,6 +238,8 @@
 | 浅草水車センター (Asakusa Suisha Center) | **Asakusa Suisha Center** | Tổ chức | Xưởng lớn dọc sông Sumida sử dụng động lực từ hệ thống guồng nước để sản xuất hàng loạt trượng phép bình dân và bột mài Gremlin. |
 | アトリエTODOROKI (Atelier TODOROKI) | **Atelier TODOROKI** | Tổ chức | Hãng ma cụ lớn nhất ngành bùa hộ mệnh với hơn 70% thị phần, nổi bật với dịch vụ lấy máu buổi sáng và giao hàng buổi chiều. |
 | 魔法石エビナ | **Đá ma pháp Ebina** | Cửa hàng / Đại lý | Đại lý bán buôn Gremlin quy mô lớn tại chợ đầu mối trung ương quận Minato do Ebina Akinori làm chủ. |
+| 黒船 | **Tàu Đen** | Tàu hơi nước / Phái đoàn | Những con tàu hơi nước của phái đoàn Mỹ vượt Thái Bình Dương cập cảng Nhật Bản. |
+| アメリカ臨時政府 | **Chính phủ lâm thời Mỹ** | Chính phủ lưu vong | Chính phủ lâm thời của người sống sót Mỹ đặt tại Cuba sau khi lục địa Mỹ bị Ma Vương chiếm đóng. |
 
 ---
 
@@ -280,6 +289,8 @@
 | ベルーナドーム | **Sân vận động Belluna Dome** |  | Sân vận động bóng chày có mái vòm tại Tokorozawa, tỉnh Saitama; mái vòm đã bị sập hoàn toàn sau thảm họa. |
 | 古里 (Kori) | **Kori** | Ga tàu / Địa danh | Ga tàu trên tuyến Ome gần khu vực Okutama, cách Okutama hai ga. |
 | 港区中央卸売市場 (竹芝) | **Chợ đầu mối trung ương quận Minato** | Địa danh / Chợ | Đầu mối giao thương lớn của Tokyo mở tại Takeshiba, quận Minato thay thế cho chợ Toyosu đã bị hủy diệt. |
+| アイダホ州 | **Bang Idaho** | Bang của Hoa Kỳ | Bang mang biệt danh Bang Đá Quý của Mỹ; quyền sở hữu các mỏ đá quý tại đây được dùng đổi lấy sự hợp tác của Long Phù Thủy. |
+| キューバ | **Cuba** | Quốc gia / Đảo | Nơi đặt chính phủ lâm thời Mỹ và là địa điểm Giáo sư Ohinata sang du học trao đổi kỹ thuật ký tự ma pháp. |
 
 ---
 

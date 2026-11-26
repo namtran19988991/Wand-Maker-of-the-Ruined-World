@@ -7,6 +7,8 @@ Chia văn bản gốc tiếng Nhật và bản dịch tiếng Việt thành các
 hỗ trợ trích xuất cửa sổ hẹp (--peek) để đối chiếu khi có lệch đoạn.
 """
 
+from __future__ import annotations
+
 import sys
 import os
 

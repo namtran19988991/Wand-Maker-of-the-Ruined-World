@@ -160,7 +160,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 > [!IMPORTANT]
 > **ĐIỀU HƯỚNG CỐT LÕI (CHỈ ÁP DỤNG CHO 3 CẤU TRÚC ĐẶC THÙ):**
-> Mặc định bản dịch bắt buộc phải **giữ nguyên 1:1 số lượng mệnh đề và nhịp ngắt câu của nguyên tác**. Tuyệt đối không tự ý ngắt xé nhỏ câu hoặc đảo lộn vế câu khi bản dịch 1:1 đã đúng ngữ pháp và tự nhiên.
+> Mặc định bản dịch bắt buộc phải **giữ nguyên 1:1 số lượng mệnh đề, nhịp ngắt câu và nhịp dấu phẩy của nguyên tác**. Tuyệt đối không tự ý ngắt xé nhỏ câu, đảo lộn vế câu, hoặc biến dấu phẩy `、` giữa hai vế (đặc biệt sau vế trình tự/điều kiện ngắn `～たら、...`) thành liên từ nối đơn (`thì`, `nên`, `rồi`) khi bản dịch giữ nguyên dấu phẩy 1:1 đã đúng ngữ pháp và tự nhiên (ví dụ: `呪文の書き文字改造ができたら、次は筆記する。` ➔ *"Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra."* thay vì tự chêm `"thì"`).
 > Bạn **CHỈ ĐƯỢC PHÉP** áp dụng kỹ thuật điều chỉnh nhịp câu (đảo trật tự vế hoặc tách câu) khi câu gốc rơi vào **3 cấu trúc đặc thù** dưới đây:
 
 ### 1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)

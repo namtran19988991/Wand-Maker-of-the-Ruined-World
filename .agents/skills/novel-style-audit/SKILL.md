@@ -84,7 +84,7 @@ flowchart TD
    - **Bước 2.3 — Chốt `proposed_text` bằng Phép Trừ (`[Chốt proposed_text]`):** Cắt bỏ toàn bộ phần thừa / hạ cấp từ vựng về mức phổ thông tương ứng 1:1 với `jp_text`.
 
 3. **Rà soát nhanh trong `<thought>` trước khi xuất JSON:**
-   - `proposed_text` ngắn hơn hoặc bằng `current_text` (Phép Trừ) và giữ đúng nghĩa gốc *(tỷ lệ `Length Ceiling <= 0.88` sẽ được `linter.py --audit` tự động đối chiếu ở Bước 3)*.
+   - `proposed_text` ngắn hơn hoặc bằng `current_text` theo Phép Trừ (ngoại lệ nếu sửa lỗi dịch thiếu ý, sai nghĩa, hoặc khôi phục thành phần ngữ pháp/sắc thái gốc bị gọt quá đà gây tối nghĩa) và giữ đúng nghĩa gốc *(tỷ lệ `Length Ceiling <= 0.88` là `số từ VI / số ký tự JP`, sẽ được `linter.py --audit` tự động đối chiếu ở Bước 3)*.
    - Đã loại sạch từ bồi, từ láy tự bịa (khi không có `オノマトペ`) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
    - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`. Riêng đối với **Trụ cột 1** (hoặc khóa nhịp 1:1) có đối chiếu `sample_extractor.py`, bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** (`human-samples.md Mục X.Y / 15B.x / 17A.x (Ví dụ: "..." - <tên kỹ thuật>)`) nhận được từ script, kết hợp với đầu mục `style-guide.md Mục 11` (`11.1`/`11.2`/`11.3` hoặc `Khóa nhịp 1:1`) hoặc `anti-ai-guide.md: Bảng 1` vào trường `reference`.

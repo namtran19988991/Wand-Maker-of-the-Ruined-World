@@ -56,7 +56,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      * **Chương ngắn (< 2.500 ký tự JP):** Tối thiểu 1–3 bẫy từ cấm thực tế, tối thiểu 2 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 2 câu phẫu thuật 5-Question Drill.
      * **Chương tiêu chuẩn (2.500 – 5.000 ký tự JP):** Tối thiểu 3–5 bẫy từ cấm thực tế, tối thiểu 4 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
      * **Chương dài (> 5.000 ký tự JP):** Tối thiểu 5–7 bẫy từ cấm thực tế, tối thiểu 6 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
-     * **Quy chuẩn danh mục Khóa Nhịp Cú Pháp (syntactic_rhythm_locks theo ngưỡng 2 - 4 - 6):** Bắt buộc có ít nhất 1 câu clause_parity_lock (khóa nguyên số lượng mệnh đề 1:1, cấm tự chèn cặp liên từ phân tích). Các câu thuộc 3 ngoại lệ (special_structure_exception theo Mục 11) chỉ khai báo khi chương thực tế có xuất hiện; nếu không có ngoại lệ nào, toàn bộ 2 - 4 - 6 câu đều là clause_parity_lock.
+     * **Quy chuẩn danh mục Khóa Nhịp Cú Pháp (syntactic_rhythm_locks theo ngưỡng 2 - 4 - 6):** Bắt buộc có ít nhất 1 câu clause_parity_lock (khóa nguyên số lượng mệnh đề 1:1, bảo toàn dấu phẩy ngắt vế, cấm tự chèn cặp liên từ phân tích hoặc liên từ đơn nối câu). Các câu thuộc 3 ngoại lệ (special_structure_exception theo Mục 11) chỉ khai báo khi chương thực tế có xuất hiện; nếu không có ngoại lệ nào, toàn bộ 2 - 4 - 6 câu đều là clause_parity_lock.
      * Danh sách bẫy bắt buộc phải khớp với các bẫy thực tế do `context_matcher.py` quét ra (Mục 4), cấm bịa từ ngoài bối cảnh; mỗi bẫy ghi rõ phương án dịch mộc mạc đã khóa (`mandatory_plain_vietnamese`).
      * Mỗi câu phẫu thuật ghi rõ phân tích 5 câu hỏi và câu dịch chốt (`locked_vietnamese`). **Quy tắc bắt buộc cho `locked_vietnamese`:** Phải được dẫn xuất trực tiếp từ `[Bản Thô 1:1]`. Nếu bản dịch thô sát nghĩa 1:1 đã đúng ngữ pháp tiếng Việt thì bắt buộc giữ nguyên làm `locked_vietnamese`; tuyệt đối không đưa câu văn đã qua "nhuận sắc/tô vẽ" vào `preflight.json`.
      * **Quy chuẩn trường `reference` (Dẫn chiếu mẫu & quy chuẩn tương tự `audit.json`):** Trong cả `syntactic_rhythm_locks` và `key_sentences_drill`, nếu câu văn có tham khảo quy chuẩn từ `style-guide.md` hoặc bài mẫu từ `human-samples.md` (đặc biệt bắt buộc với `special_structure_exception`), phải bổ sung trường `"reference"` ghi rõ nguồn tương tự `audit.json`: `style-guide.md Mục X.Y (...) | human-samples.md Mục X.Y (Ví dụ: "..." - <tên kỹ thuật>)`.
@@ -87,16 +87,16 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 ## PHA 3: Cắt Gọt Từ Bồi & Tự Thẩm Định Âm Tính (Zero-Padding Strip & Pre-write Pass)
 
 > [!IMPORTANT]
-> **PHA CỦA PHÉP TRỪ (SUBTRACTIVE EDITING):**
-> Pha này KHÔNG PHẢI là pha "nhuận sắc" hay "viết lại cho hay". Đây là pha **Phẫu thuật cắt bỏ từ thừa (Pruning Pass)** để đưa câu văn trở về trạng thái mộc mạc, gãy gọn và sát gốc nhất.
+> **PHA CỦA PHÉP TRỪ (SUBTRACTIVE EDITING — CHỐNG TÔ VẼ NHƯNG CẤM GỌT QUÁ ĐÀ):**
+> Pha này KHÔNG PHẢI là pha "nhuận sắc" hay "viết lại cho hay". Đây là pha **Phẫu thuật cắt bỏ từ thừa không có trong bản gốc (Pruning Pass)** để đưa câu văn trở về trạng thái mộc mạc, gãy gọn và sát gốc nhất — đồng thời phải giữ **Sàn bảo toàn thông tin (Zero-Omission)**: chỉ cắt từ bồi/từ đệm/từ lặp, tuyệt đối không nén chữ quá tay hay xóa bỏ thành phần ngữ pháp gốc khiến câu tối nghĩa.
 
 - **Tuân thủ nguyên tắc:** Áp dụng triệt để Giao thức Bảo toàn nguyên tác tại `.agents/rules/02-anti-ai-style.md`.
 - **Phẫu thuật cắt bỏ từ bồi (Zero-Padding Strip):**
-  - Quét và xóa 100% các thán từ đầu/cuối câu, các phó từ chỉ mức độ, các liên từ/trạng từ chuyển tiếp hoặc từ đệm cảm xúc (tuân thủ danh mục bài trừ tại Bảng 1 của `anti-ai-guide.md`) nếu câu tiếng Nhật tương ứng không có mặt chữ tương đương.
+  - Quét và xóa 100% các thán từ đầu/cuối câu, các phó từ chỉ mức độ, các liên từ/trạng từ chuyển tiếp hoặc từ đệm cảm xúc (tuân thủ danh mục bài trừ tại Bảng 1 của `anti-ai-guide.md`) nếu câu tiếng Nhật tương ứng không có mặt chữ tương đương. Ngược lại, không tự ý lược bỏ các từ thể hiện quan hệ điều kiện hoặc giả định vốn có mặt chữ trong nguyên tác (như cấu trúc điều kiện `～れば`) khiến câu bị mất sắc thái điều kiện.
   - Hạ cấp toàn bộ các động từ/tính từ Hán-Việt bóng bẩy về lại từ đời thường cơ bản nhất tương ứng 1:1 với từ gốc tiếng Nhật (tuân thủ Bảng 3 của `anti-ai-guide.md`).
 - **Bảo toàn cấu trúc mệnh đề & Khóa nhịp ngắt (Clause Mirroring Check):**
-  - Giữ nguyên nhịp ngắt câu của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả**.
-  - **Hạn chế cặp liên từ:** Ưu tiên bảo toàn mạch trần thuật tự nhiên; chỉ sử dụng cặp liên từ khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
+  - Giữ nguyên nhịp ngắt câu và nhịp dấu phẩy của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả hoặc thay dấu phẩy ngắt vế bằng liên từ nối đơn (`thì`, `nên`, `rồi`) khi giữ dấu phẩy vẫn rõ nghĩa**.
+  - **Hạn chế cặp liên từ & liên từ đơn tự chêm:** Ưu tiên bảo toàn mạch trần thuật và nhịp ngắt dấu phẩy tự nhiên; chỉ sử dụng liên từ nối khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
   - Không lạm dụng kỹ thuật ngắt nhịp của `human-samples.md` để phá vỡ cấu trúc câu và sự liền mạch của nguyên tác.
 - **Kiểm soát từ láy & khẩu ngữ:** Rà soát toàn bộ các từ láy xuất hiện trong bản nháp. Nếu câu gốc tiếng Nhật tại vị trí đó không có từ tượng thanh/tượng hình (`オノマトペ`) -> **BẮT BUỘC XÓA TỪ LÁY, đổi về từ đơn**.
 - **Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**

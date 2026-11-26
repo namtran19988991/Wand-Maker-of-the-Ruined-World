@@ -166,7 +166,7 @@
 | 魔力計測器 | **Máy đo ma lực** | Khí cụ đo lường | Thiết bị dùng Gremlin màu cấu trúc để hiển thị và đo định lượng lượng ma lực còn lại. |
 | 魔道具 | **ma cụ** | Khí cụ ma pháp | Vật phẩm, dụng cụ ứng dụng ma pháp (dùng gọn là 'ma cụ' thay cho 'ma đạo cụ'). |
 | 汎用杖 (Hanyou-zue) | **Trượng đa dụng** | Trượng phép | Loại trượng phép phổ thông đa năng do Oori Kenshi chế tác và cấp cho sinh viên tốt nghiệp Đại Học Ma Pháp. |
-| スクロール | **Scroll** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
+| スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 
 ---
 

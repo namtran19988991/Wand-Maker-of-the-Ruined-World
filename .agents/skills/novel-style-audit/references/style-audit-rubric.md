@@ -13,6 +13,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
   - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text` nhưng **đã đúng ngữ pháp tiếng Việt, rõ nghĩa, hợp ngữ cảnh với chủ thể câu và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm.
 - **Dấu hiệu bắt lỗi (chỉ bắt khi có bằng chứng cơ học sau):**
   - **Sai nghĩa / Dịch đen thành ngữ, từ ghép Hán-Nhật & từ đa nghĩa lạc ngữ cảnh:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc ngô nghê (ví dụ dịch đen thành ngữ, dịch nhầm `一度` thành `"một lần"` thay vì `"một khi"`, dịch thô từ ghép kiểu `"ma pháp chết ngay"`, `"hình minh họa đều có thể viết"`, hoặc lấy nghĩa đen hẹp/chỉ thái độ người của từ đa nghĩa hay từ ẩn dụ trong ngoặc `「」` áp gượng cho vật/cơ chế như `もったいぶって` ➔ `"làm bộ"` cho ma pháp thay vì `"từ tốn"`).
+  - **Gọt quá đà / Thiếu thành phần ngữ pháp gốc gây tối nghĩa:** Lược bỏ mất từ nối điều kiện/giả định/khả năng hoặc từ quan hệ sở hữu có mặt chữ ở câu gốc (như bỏ `"Nếu"` của `～れば`) hoặc nén động từ quá cụt khiến câu bị đơn giản hóa quá mức và tối nghĩa.
   - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, danh từ hóa nặng nề kiểu hành chính (`sự/việc + tính/động từ` như `"sự nhẹ chi phí"`, chuỗi chồng lớp `"lý do của độ khó trong việc..."`), lặp topic `は -> thì`, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
   - **Dính cấu trúc Translationese (Bảng 1 `anti-ai-guide.md`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
 - **Cách gọt (Syntax-Only Adjustment & Phép Trừ):** Chỉ đảo lại trật tự vế cho đúng ngữ pháp tiếng Việt, bỏ cấu trúc dịch máy hoặc sửa đúng từ nối/thành ngữ sai nghĩa; **cấm chèn thêm từ đệm, tính từ hoặc giải nghĩa ngầm** làm tăng dung lượng câu (không xâm phạm Trụ cột 2). Khi cần đối chiếu ranh giới giữa câu 1:1 đạt chuẩn và câu lủng củng được phép tách/đảo, tra cứu bộ chuẩn cú pháp bằng `sample_extractor.py --audit`.
@@ -20,8 +21,8 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 ### `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`
 - **Dấu hiệu bắt lỗi:**
   - **Bồi từ vô căn cứ (Unprompted Padding):** Tự ý chèn thán từ, phó từ mức độ, tính từ trang trí hoặc từ nhấn mạnh không có mặt chữ tương đương trong `jp_text`.
-  - **Giải nghĩa ngầm (Implicit Exposition):** Suy diễn câu ngắn gọn, hàm súc của tác giả thành câu giải thích dài dòng, làm câu vượt trần dung lượng (`Length Ceiling > 0.88` / `1.2x`).
-  - **Chẻ câu & Bồi liên từ:** Tự ý tách/nối mệnh đề kèm cặp liên từ phân tích dài dòng hoặc bôi vẽ triết lý/kịch tính hóa không có trong nguyên tác.
+  - **Giải nghĩa ngầm (Implicit Exposition):** Suy diễn câu ngắn gọn, hàm súc của tác giả thành câu giải thích dài dòng, làm câu vượt trần dung lượng (`Length Ceiling > 0.88`, tức tỷ lệ `số từ VI / số ký tự JP`).
+  - **Chẻ câu & Bồi liên từ (kể cả liên từ đơn thay dấu phẩy):** Tự ý tách/nối mệnh đề kèm cặp liên từ phân tích dài dòng, bôi vẽ triết lý/kịch tính hóa không có trong nguyên tác, hoặc tự ý biến dấu phẩy ngắt vế `、` của bản gốc (như sau vế trình tự/điều kiện ngắn `～たら、`) thành liên từ nối đơn (`thì`, `nên`, `rồi`) khi giữ nguyên dấu phẩy đã tự nhiên và không đổi nghĩa.
 - **Cách gọt (Phép Trừ):** Cắt bỏ 100% từ bồi và phần giải nghĩa thừa, giữ đúng số mệnh đề và dung lượng ý gọn ghẽ của tác giả.
 
 ### `Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang`
@@ -44,7 +45,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ## 2. Tiêu Chuẩn Nội Dung Đề Xuất (`proposed_text`)
 
-1. **Thuần Phép Trừ:** Chỉ cắt gọn từ thừa, sửa lỗi cú pháp dịch máy hoặc hạ cấp từ vựng; độ dài phải ngắn hơn hoặc bằng `vi_text` (trừ trường hợp sửa lỗi dịch thiếu ý hoặc sai nghĩa nghiêm trọng).
+1. **Thuần Phép Trừ & Đủ Nghĩa:** Chỉ cắt gọn từ thừa, sửa lỗi cú pháp dịch máy hoặc hạ cấp từ vựng; độ dài phải ngắn hơn hoặc bằng `vi_text` (trừ trường hợp sửa lỗi dịch thiếu ý, sai nghĩa, hoặc khôi phục thành phần ngữ pháp/sắc thái gốc bị gọt quá đà gây tối nghĩa).
 2. **Không thay thế bằng từ bồi mới:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`.
 3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể, tên nhân vật, thuật ngữ và quy chuẩn kính ngữ/xưng hô (`style_nuances`).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.

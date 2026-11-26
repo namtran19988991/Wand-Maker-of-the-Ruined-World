@@ -429,7 +429,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
             warnings.append((
                 prop_id, line_approx,
                 f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
-                "Theo Nguyên tắc Phép Trừ, đề xuất phải ngắn hơn hoặc bằng bản gốc (chỉ ngoại lệ nếu sửa lỗi dịch thiếu ý/sai nghĩa nghiêm trọng)."
+                "Theo Nguyên tắc Phép Trừ, đề xuất phải ngắn hơn hoặc bằng bản gốc (ngoại lệ nếu sửa lỗi dịch thiếu ý, sai nghĩa nghiêm trọng, hoặc khôi phục thành phần ngữ pháp gốc bị gọt quá đà gây tối nghĩa)."
             ))
 
         # 3. Kiểm tra Length Ceiling trên đoạn sau khi áp dụng proposed_text
@@ -550,7 +550,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt ngưỡng {LENGTH_CEILING_THRESHOLD:.2f})",
-                "Câu dịch tiếng Việt đang dài bất thường so với nguyên tác; hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không."
+                "Câu dịch tiếng Việt đang dài hơn ngưỡng (số từ VI / ký tự JP); hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không (không cắt bớt thành phần nghĩa/ngữ pháp có thật ở câu gốc để ép giảm tỷ lệ, nhất là câu nhiều chữ Hán)."
             ))
 
         # Đo chi tiết từng cặp đoạn khi trong block khớp 1:1 số đoạn (tránh lọt lưới do trung bình cộng cả block)

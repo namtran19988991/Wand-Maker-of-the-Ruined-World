@@ -98,7 +98,7 @@
 | `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn cấu trúc danh từ hóa ("thực hiện việc kiểm soát..."); dùng thẳng động từ ("có thể mô phỏng..."). |
 | `相手にしない` | *không coi là đối tượng* | *không có hứng thú với, không thèm chấp* | Dịch từng chữ cụm `相手にしない` rất đơ cứng; dùng khẩu ngữ đời thường tương ứng. |
 | `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
-| `快諾する` / `すぐ〜する` | *đồng ý ngay, thực hiện ngay* | *vui vẻ nhận lời, lập tức thực hiện* | Cấu trúc `... ngay` sau động từ (như "tôi đồng ý ngay", "tôi thực hiện ngay") là lối diễn đạt sáo rỗng rập khuôn của AI; cần đổi sang động từ giữ đúng sắc thái gốc như "vui vẻ nhận lời", "lập tức thực hiện". |
+| `快諾する` / `すぐ〜する` / `〜てすぐ分かる` | *đồng ý ngay, thực hiện ngay, thấy rõ ngay, hiểu ra ngay, nhìn thấy ngay, nhận ra ngay* | *vui vẻ nhận lời, lập tức thực hiện, có thể nhận thấy ngay lập tức, nhận thấy ngay lập tức, nhận thấy dễ dàng, lập tức hiểu ra, lập tức nhìn thấy, lập tức nhận ra, nhận ra dễ dàng, lập tức đồng ý, đồng ý dễ dàng, giải thích dễ dàng* | Cấu trúc `... ngay` sau động từ/tính từ (như "thấy rõ ngay", "tôi hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay", "đồng ý ngay", "thực hiện ngay") là lối diễn đạt sáo rỗng rập khuôn của AI; cần đổi sang cấu trúc tự nhiên như "lập tức ...", "có thể ... ngay lập tức", hoặc dùng "dễ dàng" (cách diễn đạt khác, sử dụng tùy trường hợp nếu bản gốc có từ tương đương hoặc cách dùng này tự nhiên hơn). Lưu ý phân biệt với cách dùng "ngay" tự nhiên trong tiếng Việt (như "biết ngay mà", "chạy ngay đi", "ngay lập tức", "ngay cả", "ngay khi", "ngay từ", "ngay tại"...). |
 
 ---
 

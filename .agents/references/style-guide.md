@@ -67,6 +67,8 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
    - Nếu câu chỉ nhắc đến đối tượng như một **bổ ngữ thông thường** trong câu trần thuật:
      - ❌ *Sai:* `Tôi và 『Phù Thủy Ome』cùng bước vào trong nhà.`
      - ✅ *Đúng:* `Tôi và Phù Thủy Ome cùng bước vào trong nhà.`
+3. **Ngoặc `「...」` nhấn mạnh hoặc ẩn dụ trong lời dẫn chuyện:**
+   - Khi nguyên tác đặt động từ, tính từ ẩn dụ hoặc nhân hóa vào ngoặc đơn `「」` trong lời trần thuật, bắt buộc dịch theo đúng **nét nghĩa phù hợp với chủ thể trong ngữ cảnh thực tế** rồi giữ dấu ngoặc kép `""` (ví dụ: `魔法が「もったいぶって」発動する` ➔ ma pháp kích hoạt một cách `"từ tốn"`), tuyệt đối không dịch chết theo nghĩa đen từ điển (`"làm bộ"`) làm tối nghĩa câu văn.
 
 ---
 

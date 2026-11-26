@@ -179,7 +179,29 @@ def check_text_violations(text: str, guide_rules: dict):
                 f"Thay bằng: {suggest_fix}"
             ))
 
-    # d) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
+    # d) Kiểm tra cấu trúc AI "... ngay" tổng quát (loại trừ các cách dùng "ngay" tự nhiên)
+    ngay_pattern = re.compile(
+        r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
+        r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+ngay)'
+        r'(?=\s*(?:[.,!?;:"”\'\)]|$|\s+(?:là|rằng|được|có|thì|nhưng|và|rồi|nên|vì|để|mọi|tất|những|các|một|cái|điều|chuyện|vấn\s+đề|sự|việc|nó|họ|anh|cô|em|ông|bà|tôi|ta|hắn|gã)))',
+        re.IGNORECASE
+    )
+    ngay_pre_exempt = {"thẳng", "ngay", "ở", "từ", "tại", "đến", "tới", "về", "bên", "trước", "sau", "trong", "ngoài", "trên", "dưới", "giữa"}
+    for m in ngay_pattern.finditer(text_clean):
+        phrase = m.group(1)
+        words = phrase.lower().split()
+        prev_word = words[-2] if len(words) >= 2 else ""
+        if prev_word in ngay_pre_exempt:
+            continue
+        # Tránh báo trùng nếu cụm từ đã được bắt ở mục (c)
+        if any(phrase.lower().endswith(bw) for bw in ("đồng ý ngay", "thực hiện ngay", "thấy rõ ngay", "hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay")):
+            continue
+        violations.append((
+            f"Cấu trúc AI '... ngay': '{phrase}'",
+            "Đổi sang 'lập tức [động từ]' hoặc 'có thể ... ngay lập tức' (giữ nguyên nếu là khẩu ngữ tự nhiên như 'biết ngay mà', 'chạy ngay đi')"
+        ))
+
+    # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
     if text_clean.startswith("- \"") or text_clean.startswith("— \""):
         violations.append((
             "Thoại trực tiếp có gạch đầu dòng thừa thãi",

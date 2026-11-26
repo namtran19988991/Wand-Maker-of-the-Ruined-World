@@ -1,0 +1,23 @@
+{
+  "agent": "novel-editor",
+  "chapter": 69,
+  "summary": "Bản dịch Chương 69 bám sát nguyên tác, giữ tốt giọng văn điềm tĩnh, thuần thục thuật ngữ ma pháp và đúng quy chuẩn niệm chú, hậu tố danh xưng. Chỉ phát hiện 2 chỗ bồi từ nối/cặp tương quan thừa cần cắt gọn cho sát nghĩa gốc.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 61,
+      "current_text": "Cháy chậm kéo dài thời gian bao nhiêu thì hỏa lực lại yếu hơn ma pháp nguyên bản bấy nhiêu. Cảm giác kiểu lửa nhỏ cháy từ từ vậy.",
+      "proposed_text": "Cháy chậm kéo dài thời gian nên hỏa lực yếu hơn ma pháp nguyên bản. Cảm giác kiểu lửa nhỏ cháy từ từ vậy.",
+      "reason": "Gốc JP dùng '～分' mang nghĩa bù trừ/nhân quả ('vì cháy chậm tốn thời gian nên hỏa lực yếu hơn'), không có cặp tương quan 'bao nhiêu... thì lại... bấy nhiêu'; cắt bỏ cặp từ nối thừa giúp câu gọn và đúng sắc thái gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định)"
+    },
+    {
+      "id": 2,
+      "line_approx": 99,
+      "current_text": "Khác với con mắt sử ma, nó không cắt giảm mức ma lực tối đa, tự biến mất theo thời gian, chịu sát thương kém, tầm hoạt động ngắn, không bay được, cũng không có chức năng điện thoại. Bù lại vì toàn thiếu đủ thứ nên chi phí nhẹ.",
+      "proposed_text": "Khác với con mắt sử ma, nó không cắt giảm mức ma lực tối đa, tự biến mất theo thời gian, chịu sát thương kém, tầm hoạt động ngắn, không bay được, cũng không có chức năng điện thoại. Vì toàn thiếu đủ thứ nên chi phí nhẹ.",
+      "reason": "Từ nối 'Bù lại' ở đầu câu thứ hai là từ bồi giải thích ngầm không có mặt chữ trong gốc JP ('無い無いだらけな分コストが軽い。'); cắt bỏ để giữ sát cấu trúc gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

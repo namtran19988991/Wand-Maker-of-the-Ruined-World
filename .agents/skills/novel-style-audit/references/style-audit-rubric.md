@@ -10,10 +10,10 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ### `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng`
 - **Chốt chặn phân biệt (Sát gốc 1:1 vs. Word-by-word lỗi):**
-  - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text` nhưng **đã đúng ngữ pháp tiếng Việt, rõ nghĩa và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm.
+  - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text` nhưng **đã đúng ngữ pháp tiếng Việt, rõ nghĩa, hợp ngữ cảnh với chủ thể câu và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm.
 - **Dấu hiệu bắt lỗi (chỉ bắt khi có bằng chứng cơ học sau):**
-  - **Sai nghĩa / Dịch đen thành ngữ:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc sến (ví dụ dịch đen thành ngữ/cụm cố định tiếng Nhật).
-  - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
+  - **Sai nghĩa / Dịch đen thành ngữ, từ ghép Hán-Nhật & từ đa nghĩa lạc ngữ cảnh:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc ngô nghê (ví dụ dịch đen thành ngữ, dịch nhầm `一度` thành `"một lần"` thay vì `"một khi"`, dịch thô từ ghép kiểu `"ma pháp chết ngay"`, `"hình minh họa đều có thể viết"`, hoặc lấy nghĩa đen hẹp/chỉ thái độ người của từ đa nghĩa hay từ ẩn dụ trong ngoặc `「」` áp gượng cho vật/cơ chế như `もったいぶって` ➔ `"làm bộ"` cho ma pháp thay vì `"từ tốn"`).
+  - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, danh từ hóa nặng nề kiểu hành chính (`sự/việc + tính/động từ` như `"sự nhẹ chi phí"`, chuỗi chồng lớp `"lý do của độ khó trong việc..."`), lặp topic `は -> thì`, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
   - **Dính cấu trúc Translationese (Bảng 1 `anti-ai-guide.md`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
 - **Cách gọt (Syntax-Only Adjustment & Phép Trừ):** Chỉ đảo lại trật tự vế cho đúng ngữ pháp tiếng Việt, bỏ cấu trúc dịch máy hoặc sửa đúng từ nối/thành ngữ sai nghĩa; **cấm chèn thêm từ đệm, tính từ hoặc giải nghĩa ngầm** làm tăng dung lượng câu (không xâm phạm Trụ cột 2). Khi cần đối chiếu ranh giới giữa câu 1:1 đạt chuẩn và câu lủng củng được phép tách/đảo, tra cứu bộ chuẩn cú pháp bằng `sample_extractor.py --audit`.
 

@@ -56,14 +56,16 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
    - Chạy lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`
    - Đối chiếu với nội dung chương tiếng Nhật (vừa quét ở `context_matcher.py`) để nhận diện các nhóm bối cảnh xuất hiện trong chương.
 2. **Bước 1.2: Trích xuất bài mẫu qua Script (Deterministic Sample Extraction):**
-   - Chạy lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm có trong chương]`
+   - Ưu tiên chạy ở chế độ tách kỹ thuật cú pháp `--syntax` để tiết kiệm ~45% token mẫu và tránh nhiễm từ lóng/văn mẫu:
+     `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm liên quan] --syntax`
+   - Có thể dùng `-r` (ngoại lệ nhịp) hoặc `-s [mục] --syntax` khi chỉ cần đối chiếu mục cụ thể; chỉ bỏ cờ `--syntax` khi thật sự cần xem đầy đủ 1–2 đoạn truyện mẫu.
 3. **Bước 1.3: Khóa Mục Đích Tham Khảo `human-samples.md` (Syntax & Diction Anchoring):**
    - **Ba kỹ thuật tinh hoa được phép học tập từ bài mẫu:**
      * **Thoát bẫy dịch từng chữ (De-literalization):** Chuyển đổi các cấu trúc tiếng Nhật khô cứng sang cách diễn đạt tương đương tự nhiên trong tiếng Việt mà không làm sai lệch ý gốc.
      * **Dùng từ đời thường, gãy gọn (Everyday Diction):** Học cách chọn từ vựng hiện đại, mộc mạc (chuyển từ dịch máy thô cứng sang khẩu ngữ tự nhiên), tránh dùng từ Hán-Việt cổ hay từ văn học cũ.
      * **Đảo trật tự cú pháp (Syntax Adjustment):** Sắp xếp lại trật tự vế câu cho thuận dòng chảy ngữ pháp tiếng Việt.
    - **Hai chốt chặn phòng vệ tuyệt đối (Non-Negotiable Guardrails):**
-     * **Nguyên tắc Giữ nguyên mặc định (Zero-Modification Rule):** Nếu câu gốc tiếng Nhật khi dịch sát nghĩa 1:1 sang tiếng Việt đã đúng ngữ pháp, tự nhiên và hiểu rõ nghĩa -> **BẮT BUỘC GIỮ NGUYÊN 1:1, TUYỆT ĐỐI CẤM DÙNG `human-samples.md` ĐỂ BIẾN TẤU HOẶC TÔ VẼ THÊM**.
+     * **Nguyên tắc Giữ nguyên mặc định (Zero-Modification Rule):** Nếu câu gốc tiếng Nhật khi dịch sát nghĩa 1:1 sang tiếng Việt đã đúng ngữ pháp, hợp ngữ cảnh với chủ thể câu, tự nhiên và hiểu rõ nghĩa -> **BẮT BUỘC GIỮ NGUYÊN 1:1, TUYỆT ĐỐI CẤM DÙNG `human-samples.md` ĐỂ BIẾN TẤU HOẶC TÔ VẼ THÊM**.
      * **Chốt chặn Cách ly biểu cảm (No Feature Bleed):** `human-samples.md` chỉ nhằm học tập **phương pháp tư duy gọt câu**. Tuyệt đối KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ bài mẫu áp vào các câu trần thuật hoặc bối cảnh khác khi nguyên tác không có yếu tố tương đương.
 
 ### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Khóa Nhịp Cú Pháp (Pre-flight Lexical & Syntactic Lock)
@@ -82,9 +84,9 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 > - **`[Bản Thô 1:1]`**: *(Dịch sát nghĩa đen từng từ với động từ/tính từ tiếng Việt cơ bản nhất, tuyệt đối chưa thêm bất kỳ từ trang trí hay liên từ nào).*
 > - **`[Kiểm toán 5 Câu Hỏi & Chốt]`**: *(Dùng 5 câu hỏi dưới đây để kiểm tra `[Bản Thô 1:1]`)*:
 
-1. *Kiểm tra Giữ nguyên (Zero-Modification Check):* Câu `[Bản Thô 1:1]` này người Việt đọc có hiểu đúng nghĩa và đúng ngữ pháp không? **Nếu ĐÃ ĐÚNG NGỮ PHÁP (dù ngắn gọn, mộc mạc) -> BẮT BUỘC CHỐT LUÔN `[Bản Thô 1:1]` LÀM KẾT QUẢ CUỐI CÙNG, DỪNG LẠI NGAY, CẤM SỬA ĐỔI.**
+1. *Kiểm tra Giữ nguyên & Hợp ngữ cảnh (Zero-Modification & Sense Check):* Câu `[Bản Thô 1:1]` này người Việt đọc có hiểu đúng nghĩa, đúng ngữ pháp, **hợp ngữ cảnh với chủ thể câu** (không dịch chết nghĩa đen hẹp của từ đa nghĩa, từ ẩn dụ/nhân hóa hoặc cụm trong ngoặc nhấn mạnh gây tối nghĩa hay lạc quẻ với đối tượng/hành động) và **không dính vết dịch máy** (danh từ hóa nặng `sự/việc + tính/động từ`, chuỗi `của... trong việc...`, định ngữ nhánh trái dài theo Mục 11.2, lặp topic `は -> thì`, hoặc dịch đen từ ghép Hán-Nhật) không? **Nếu ĐÃ TỰ NHIÊN, HỢP NGỮ CẢNH & SẠCH VẾT DỊCH MÁY (dù ngắn gọn, mộc mạc) -> BẮT BUỘC CHỐT LUÔN `[Bản Thô 1:1]` LÀM KẾT QUẢ CUỐI CÙNG, DỪNG LẠI NGAY, CẤM SỬA ĐỔI.** Ngược lại, nếu tối nghĩa theo ngữ cảnh hoặc dính các vết dịch máy trên -> chỉ chuyển đúng nét nghĩa ngữ cảnh hoặc chỉnh lại cú pháp/từ vựng cho tự nhiên mà không thêm ý mới.
 2. *Dung lượng & Cắt từ bồi (Zero-Padding & Length Ceiling):* Nếu phải đảo lại trật tự từ cho thuận ngữ pháp tiếng Việt, câu sau khi đảo có bị lén chèn thêm thán từ, phó từ mức độ, từ nối chuyển tiếp hay giải nghĩa ngầm không? Độ dài có vượt quá 1.2 lần câu gốc (`ratio > 0.88`) không? Nếu có -> **XÓA NGAY TỪ THỪA**.
-3. *Chống nâng cấp từ vựng & Triệt tiêu sến súa (De-escalation Check):* Động từ và tính từ trong câu chốt có giữ đúng cấp độ đời thường như `[Bản Thô 1:1]` không, hay vừa bị nâng cấp thành từ Hán-Việt bóng bẩy / văn học cũ / cải lương sến súa (tuân thủ Bảng 1, 2, 6)?
+3. *Chống nâng cấp từ vựng & Triệt tiêu sến súa (De-escalation Check):* Động từ và tính từ trong câu chốt có giữ đúng cấp độ đời thường như `[Bản Thô 1:1]` không, hay vừa bị nâng cấp thành từ Hán-Việt bóng bẩy / văn học cũ / cải lương sến súa (tuân thủ Bảng 1, 2, 3)? Lưu ý: việc thay một từ dịch nghĩa đen lạc ngữ cảnh bằng từ thuần Việt phổ thông tương đương dung lượng để khớp với chủ thể câu là hiệu chỉnh ngữ nghĩa bắt buộc, không bị tính là nâng cấp từ vựng.
 4. *Khóa Từ láy & Thành ngữ (Onomatopoeia Check):* Trong `[Gốc JP]` có mặt chữ từ tượng thanh / tượng hình (`オノマトペ`) không? **Nếu không có -> BẮT BUỘC XÓA MỌI TỪ LÁY HOẶC THÀNH NGỮ TRONG CÂU DỊCH.**
 5. *Kiểm tra lạm dụng `human-samples.md`:* Sự điều chỉnh (nếu có) chỉ là để sửa lỗi ngữ pháp dịch máy hay đang tự ý phóng tác thêm thắt?
 

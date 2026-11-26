@@ -43,10 +43,10 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
    - **Thực thi Giai đoạn 1 & 2 của Giao thức Suy nghĩ sâu trong `<thought>`:**
      * **Quét động Bảng Điều Hướng & Trích xuất bài mẫu qua Script:** 
         1. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -l` (hoặc `--list`) để nhận diện các nhóm bối cảnh trong chương.
-        2. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm]` (hoặc dùng cờ `-s` để nạp đích danh mục bài mẫu, ví dụ: `-s 1 12`) để trích xuất trực tiếp bài mẫu tương ứng vào context.
+        2. Ưu tiên gọi lệnh kèm cờ `--syntax` để trích xuất kỹ thuật gọt câu (tiết kiệm ~45% token mẫu và chống nhiễm từ lóng/văn mẫu): `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm liên quan] --syntax` (hoặc dùng `-r` / `-s 1 12 --syntax` cho mục cụ thể; chỉ bỏ `--syntax` khi thật sự cần xem đầy đủ 1–2 đoạn truyện mẫu).
         3. **Khóa mục đích tham khảo `human-samples.md` (Syntax & Diction Anchoring):**
            - *Kỹ thuật được học:* Thoát bẫy dịch từng chữ đơ cứng, chọn từ ngữ đời thường mộc mạc và đảo trật tự vế câu cho thuận tiếng Việt.
-           - *Chốt chặn Zero-Modification:* Nếu câu gốc dịch sát nghĩa 1:1 đã đúng ngữ pháp, tự nhiên và dễ hiểu -> **BẮT BUỘC GIỮ NGUYÊN 1:1, CẤM BIẾN TẤU**.
+           - *Chốt chặn Zero-Modification:* Nếu câu gốc dịch sát nghĩa 1:1 đã đúng ngữ pháp, hợp ngữ cảnh với chủ thể, tự nhiên và dễ hiểu -> **BẮT BUỘC GIỮ NGUYÊN 1:1, CẤM BIẾN TẤU**.
            - *Chốt chặn cách ly biểu cảm:* Tuyệt đối không sao chép các từ lóng cá biệt hay biểu cảm bột phát từ bài mẫu áp vào các câu trần thuật hoặc nhân vật khác khi nguyên tác không có yếu tố tương đương.
      * **Lập ma trận bẫy dịch máy & Chốt chặn từ cấm:** Dựa vào Mục 4 của `context_matcher.py`, liệt kê các từ/cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3); khóa trước phương án dịch mộc mạc đời thường.
 
@@ -79,7 +79,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      Đối với các câu thoại quan trọng, độc thoại và miêu tả chính, viết rõ 3 dòng mỏ neo:
      * `[Gốc JP]`: *(câu tiếng Nhật)*
      * `[Bản Thô 1:1]`: *(dịch thô sát nghĩa từng từ, không thêm thắt)*
-     * `[Kiểm toán & Chốt]`: Áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng. Nếu `[Bản Thô 1:1]` đã rõ nghĩa và đúng ngữ pháp tiếng Việt -> **CHỐT LUÔN BẢN THÔ 1:1, CẤM TÔ VẼ**.
+     * `[Kiểm toán & Chốt]`: Áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng. Nếu `[Bản Thô 1:1]` đã rõ nghĩa, hợp ngữ cảnh với chủ thể và đúng ngữ pháp tiếng Việt -> **CHỐT LUÔN BẢN THÔ 1:1, CẤM TÔ VẼ**. Nếu gặp từ đa nghĩa, ẩn dụ hoặc từ đặt trong ngoặc nhấn mạnh bị tối nghĩa theo nghĩa đen -> đổi sang từ thuần Việt khớp ngữ cảnh mà không thêm từ đệm.
    - **Áp dụng chính xác các câu đã khóa:** Bắt buộc áp dụng nguyên văn các câu `locked_vietnamese` từ `.agents/resources/[số].preflight.json` vào các vị trí tương ứng trong bản dịch.
 
 ---

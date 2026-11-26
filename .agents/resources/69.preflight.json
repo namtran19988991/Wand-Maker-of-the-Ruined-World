@@ -1,0 +1,116 @@
+{
+  "chapter": 69,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào, chẳng biết",
+      "mandatory_plain_vietnamese": "không thể, không biết",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しかも",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "非常に",
+      "ai_risk_escalation": "tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ kỳ giông lửa",
+      "mandatory_plain_vietnamese": "đám kỳ giông lửa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "低下",
+      "ai_risk_escalation": "sụt giảm thê thảm",
+      "mandatory_plain_vietnamese": "giảm uy lực",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "学ぶ",
+      "ai_risk_escalation": "lĩnh hội",
+      "mandatory_plain_vietnamese": "học",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "目玉の使い魔は魔法的には生物扱いで、マモノバサミに反応する。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật kỹ thuật gồm 2 vế nối tiếp bằng で; khóa nguyên 2 mệnh đề 1:1, không tự chèn cặp liên từ phân tích vì... nên...",
+      "locked_vietnamese": "Con mắt sử ma về mặt ma pháp được tính là sinh vật và có phản ứng với bẫy ma thú.",
+      "reference": "style-guide.md Mục 11 (Khóa nhịp câu 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"Trong không chiến, Long Phù Thủy chiếm ưu thế rõ rệt.\" - Khóa nhịp câu trần thuật)"
+    },
+    {
+      "jp_sentence": "焔魔法を唱えると魔法陣が呼応し文字が光る。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động ngắn nối tiếp trình tự thời gian; giữ nguyên cấu trúc mệnh đề 1:1, không tách vụn hay chèn từ nối chuyển tiếp thừa.",
+      "locked_vietnamese": "Khi niệm hỏa ma pháp, ma pháp trận hưởng ứng và dòng chữ phát sáng."
+    },
+    {
+      "jp_sentence": "まず、魔法文字で魔法陣を書く。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu mô tả quy trình đơn giản 1 mệnh đề; giữ nguyên 1:1 theo chốt chặn Zero-Modification, không diễn giải thêm.",
+      "locked_vietnamese": "Trước tiên, vẽ ma pháp trận bằng ký tự ma pháp."
+    },
+    {
+      "jp_sentence": "あまりにも効率が悪い。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu nhận xét ngắn gọn 1 mệnh đề; giữ đúng độ gọn 4 chữ, cấm bôi thêm phó từ phóng đại như 'quá đỗi'.",
+      "locked_vietnamese": "Hiệu suất quá kém."
+    },
+    {
+      "jp_sentence": "この魔法の発音不可音を迂回詠唱で回避して、一般人でも唱えられるようにする試みは何年も続けられてきた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cấu trúc định ngữ nhánh trái dài đứng trước danh từ 試み (Mục 11.2); đưa cụm bổ ngữ ra sau danh từ và đổi bị động sang 'đã kéo dài' cho thuận ngữ pháp tiếng Việt mà không thêm ý mới.",
+      "locked_vietnamese": "Nỗ lực dùng niệm chú đường vòng để né âm không thể phát âm của ma pháp này, giúp người thường cũng niệm được, đã kéo dài suốt nhiều năm.",
+      "reference": "style-guide.md Mục 11.2 (Mệnh đề bổ ngữ / định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: \"tạo ra được cả một khối băng khổng lồ...\" - Đảo trật tự mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "jp_sentence": "俺は魔法文字の基礎に習熟し、詠唱の中でも一際簡単な継火の魔法の基幹呪文「焔よジン・ガ」の改造に成功するに至った。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Định ngữ nhánh trái nhiều tầng đứng trước tên thần chú (Mục 11.2) kết hợp danh từ hóa '改造に成功する'; đưa động từ 'cải tạo thành công' lên trước tên thần chú rồi giải thích đồng vị phía sau cho mạch lạc.",
+      "locked_vietnamese": "Tôi đã nắm vững phần cơ bản của ký tự ma pháp và cải tạo thành công \"Hỡi ngọn lửa (Jin Ga)\", thần chú then chốt thuộc ma pháp Kế Hỏa vốn đặc biệt đơn giản trong các lời niệm chú.",
+      "reference": "style-guide.md Mục 11.2 (Mệnh đề bổ ngữ / định ngữ đứng trước quá dài) | human-samples.md Mục 18.1 (Ví dụ: \"có thể mô phỏng việc kiểm soát ma lực\" - Diệt bẫy danh từ hóa kỹ thuật)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "しかも修辞記号の使い方が高難易度で、今持っているアメリカ由来魔法文字資料を参照しても説明できない使われ方をしている。",
+      "zero_padding_check": "Không thêm thán từ hay từ đệm, giữ nguyên 2 vế câu và dùng 'Hơn nữa' thay cho 'vả lại'.",
+      "plain_verb_check": "Dùng 'rất khó', 'tra', 'không thể giải thích được' thay cho từ Hán-Việt nặng hoặc từ cấm 'chẳng thể'.",
+      "length_ceiling_target": "33 từ tiếng Việt / 58 ký tự JP (tỷ lệ ~0.57, dưới ngưỡng 0.88).",
+      "locked_vietnamese": "Hơn nữa, cách dùng ký hiệu tu từ rất khó, có những kiểu dùng mà ngay cả khi tra tài liệu ký tự ma pháp từ Mỹ tôi đang có cũng không thể giải thích được.",
+      "reference": "style-guide.md Mục 8.1 (Văn trần thuật thuần Việt đời thường)"
+    },
+    {
+      "scene_block_id": 18,
+      "jp_sentence": "俺がスクロールに描いた二重円の外円、マモノバサミを構成している円の一部をズラし円を壊すと、途端に止まっていた時が流れ出し炎が吹き上がった。",
+      "zero_padding_check": "Chỉ dùng một trạng từ 'ngay lập tức' cho 途端に, không bồi thêm 'bỗng' hay tính từ hoa mỹ cho ngọn lửa.",
+      "plain_verb_check": "Dùng động từ cơ bản 'đẩy lệch', 'phá vỡ', 'chảy tiếp', 'bùng lên' đúng cấp độ mộc mạc của bản gốc.",
+      "length_ceiling_target": "37 từ tiếng Việt / 69 ký tự JP (tỷ lệ ~0.54, dưới ngưỡng 0.88).",
+      "locked_vietnamese": "Tôi đẩy lệch một phần vòng ngoài của cặp vòng tròn vẽ trên scroll, chính là vòng bẫy ma thú, để phá vỡ nó; ngay lập tức thời gian đang dừng lại chảy tiếp và ngọn lửa bùng lên.",
+      "reference": "style-guide.md Mục 8.1 (Dùng động từ thuần Việt trực diện)"
+    },
+    {
+      "scene_block_id": 21,
+      "jp_sentence": "「うん。荒瀧組の魔女がもの凄く堅い防御魔法使ってた。アレを瞬間発動できたら便利だし、みんな喜ぶよ。確か大学で詠唱再現してたはず……ちょっとうろ覚えだから確認とっとくね……」",
+      "zero_padding_check": "Cắt sạch đuôi làm điệu 'chứ bộ' cho だし, không tự bịa từ láy 'mang máng' cho うろ覚え mà dùng 'nhớ không rõ lắm'.",
+      "plain_verb_check": "Dùng 'vui đấy' cho 喜ぶ (cấm 'sướng rơn'), dùng 'tiện lắm', 'kiểm tra lại' đúng khẩu ngữ đời thường.",
+      "length_ceiling_target": "52 từ tiếng Việt / 87 ký tự JP (tỷ lệ ~0.60, dưới ngưỡng 0.88).",
+      "locked_vietnamese": "\"Ừ. Phù thủy của Băng Arataki từng dùng một ma pháp phòng ngự cực kỳ kiên cố. Nếu kích hoạt tức thì được cái đó thì tiện lắm, mọi người cũng sẽ vui đấy. Hình như trường đại học đã tái hiện lại lời niệm chú rồi... Tôi nhớ không rõ lắm nên để tôi kiểm tra lại nhé...\"",
+      "reference": "human-samples.md Mục 3.2 (Khẩu ngữ tinh giản, tránh tô vẽ sáo rỗng)"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

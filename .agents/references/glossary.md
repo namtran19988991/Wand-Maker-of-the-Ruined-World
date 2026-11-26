@@ -88,6 +88,8 @@
 | 魔法杖職人 | **thợ rèn trượng phép** | Nghề nghiệp / Danh xưng | Nghề nghiệp chính của nhân vật chính Oori Kenshi, chuyên chế tác và gia công trượng phép. |
 | 魔法陣 (Mahoujin) | **Ma pháp trận** | Kỹ thuật ma pháp | Kỹ thuật phát triển từ ký tự ma pháp do Mỹ nghiên cứu và thực dụng hóa; viết ký tự trên đường tròn khiến ma lực xoay vòng kích hoạt lặp lại cùng một câu chú. |
 | 超越者 (Chouetsusha) | **Người siêu việt** | Chức vị / Nhóm đối tượng | Cách gọi chung các phù thủy và pháp sư sở hữu lượng ma lực và năng lực vượt trội người thường, nhất là tại Mỹ. |
+| 生文字 (生文字魔法) | **Chữ Sống (Ma pháp Chữ Sống)** | Ma pháp sử ma | Ma pháp sử ma nguồn gốc Mỹ tương đương con mắt sử ma (tiêu hao 4K ma lực); tụ mực đen ở đầu ngón tay để viết/vẽ ở mọi nơi, dùng hết mực thì thứ viết ra có ý chí và cử động như sinh vật, thường dùng thay bồ câu đưa thư. |
+| 自己強化魔法 | **Ma pháp tự cường hóa** | Ma pháp cường hóa | Ma pháp do Hấp Huyết Pháp Sư sáng tạo, có nhược điểm gây thiếu máu nhưng chỉ tốn 1K ma lực, rất được Hội Đồng Phù Thủy Tokyo ưa dùng. |
 
 ---
 
@@ -164,6 +166,7 @@
 | 魔力計測器 | **Máy đo ma lực** | Khí cụ đo lường | Thiết bị dùng Gremlin màu cấu trúc để hiển thị và đo định lượng lượng ma lực còn lại. |
 | 魔道具 | **ma cụ** | Khí cụ ma pháp | Vật phẩm, dụng cụ ứng dụng ma pháp (dùng gọn là 'ma cụ' thay cho 'ma đạo cụ'). |
 | 汎用杖 (Hanyou-zue) | **Trượng đa dụng** | Trượng phép | Loại trượng phép phổ thông đa năng do Oori Kenshi chế tác và cấp cho sinh viên tốt nghiệp Đại Học Ma Pháp. |
+| スクロール | **Scroll** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 
 ---
 
@@ -185,6 +188,7 @@
 | 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
 | 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
+| 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
 
 ---
 

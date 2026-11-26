@@ -202,6 +202,11 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         <span id="save-text">Lưu Vào File {chapter}.md</span>
       </button>
 
+      <button onclick="openLastLinterModal()" id="btn-linter-warnings" class="hidden px-3 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 text-xs font-semibold transition flex items-center gap-1.5" title="Xem chi tiết cảnh báo Linter từ lần lưu gần nhất">
+        <span>⚠️</span>
+        <span id="linter-warn-btn-text">Lỗi Linter</span>
+      </button>
+
       <button onclick="openDrawerWithTab('all')" class="px-3 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 text-xs font-semibold transition flex items-center gap-1.5" title="Mở danh sách toàn bộ đề xuất với tính năng chọn hàng loạt">
         <span>📋 Danh Sách Đề Xuất</span>
         <span id="footer-prop-count" class="px-1.5 py-0.2 rounded-full text-[10px] bg-indigo-500/30 text-indigo-200 font-bold">{total_proposals}</span>
@@ -325,6 +330,31 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
   </aside>
+
+  <!-- Toast Notification -->
+  <!-- Linter Warnings Modal -->
+  <div id="linter-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target === this) closeLinterModal()">
+    <div class="w-full max-w-2xl max-h-[85vh] bg-slate-900 border border-amber-500/40 rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-800 bg-amber-950/20 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="text-xl">⚠️</span>
+          <div>
+            <h3 id="linter-modal-title" class="text-sm md:text-base font-bold text-amber-300">Chi Tiết Cảnh Báo Linter</h3>
+            <p id="linter-modal-subtitle" class="text-xs text-slate-400">Đã lưu file nhưng Linter phát hiện một số vị trí cần kiểm tra lại.</p>
+          </div>
+        </div>
+        <button onclick="closeLinterModal()" class="h-8 w-8 rounded-lg bg-slate-800 hover:bg-rose-900/50 text-slate-400 hover:text-rose-300 flex items-center justify-center transition border border-slate-700" title="Đóng">
+          ✕
+        </button>
+      </div>
+      <div id="linter-modal-body" class="flex-1 overflow-y-auto p-5 space-y-3 text-xs md:text-sm"></div>
+      <div class="px-5 py-3 border-t border-slate-800 bg-slate-900/90 flex items-center justify-end gap-2">
+        <button onclick="closeLinterModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition">
+          Đóng để sửa tiếp
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed top-6 right-6 z-50 transform transition-all duration-300 opacity-0 translate-y-[-10px] pointer-events-none bg-emerald-500 text-slate-950 font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm max-w-md border border-emerald-400">
@@ -1723,11 +1753,20 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
           if (revertBtn) revertBtn.classList.add('hidden');
         }});
 
-        const linter = (resultData && resultData.linter) || {{ errors: 0 }};
+        const linter = (resultData && resultData.linter) || {{ errors: 0, output: '' }};
+        const warnBtn = document.getElementById('btn-linter-warnings');
+        const warnBtnText = document.getElementById('linter-warn-btn-text');
         if (linter.errors === 0) {{
+          state.lastLinter = null;
+          if (warnBtn) warnBtn.classList.add('hidden');
+          closeLinterModal();
           showToast(`✓ Đã lưu trực tiếp vào ${{CHAPTER}}.md trong dự án (Linter: 0 lỗi)!`, 'success');
         }} else {{
+          state.lastLinter = linter;
+          if (warnBtn) warnBtn.classList.remove('hidden');
+          if (warnBtnText) warnBtnText.innerText = `${{linter.errors}} cảnh báo Linter`;
           showToast(`⚠️ Đã lưu vào ${{CHAPTER}}.md nhưng Linter còn ${{linter.errors}} cảnh báo!`, 'warning');
+          showLinterModal(linter);
         }}
       }} else {{
         showToast(`❌ Không thể lưu vào file! Server chưa được khởi động.`, 'error');
@@ -1977,6 +2016,136 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       setTimeout(() => {{
         alert(`✅ ĐÃ LƯU HOÀN TẤT CHƯƠNG ${{CHAPTER}}!\n\nNội dung đã được cập nhật trực tiếp vào file ${{CHAPTER}}.md trong thư mục dự án.\n\nBạn có thể quay lại khung Chat và tiếp tục làm việc!`);
       }}, 400);
+    }}
+
+    function escapeHtmlLinter(str) {{
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }}
+
+    function parseLinterOutput(rawOutput) {{
+      const lines = String(rawOutput || '').split(/\\r?\\n/);
+      const issues = [];
+      let current = null;
+
+      for (const rawLine of lines) {{
+        const line = rawLine.trim();
+        const mHead = line.match(/^[•\\-*]\\s*Dòng\\s+(\\d+)\\s*:\\s*(.+)$/);
+        if (mHead) {{
+          if (current) issues.push(current);
+          current = {{ lineNum: parseInt(mHead[1], 10), title: mHead[2], snippet: '', suggestion: '' }};
+          continue;
+        }}
+        if (current) {{
+          const mSnip = line.match(/^Trích đoạn\\s*:\\s*"(.*)"$/);
+          if (mSnip) {{
+            current.snippet = mSnip[1];
+            continue;
+          }}
+          const mSug = line.match(/^(?:💡\\s*)?Gợi ý sửa\\s*:\\s*(.+)$/);
+          if (mSug) {{
+            current.suggestion = mSug[1];
+            continue;
+          }}
+        }}
+      }}
+      if (current) issues.push(current);
+      return issues;
+    }}
+
+    function openLastLinterModal() {{
+      if (state.lastLinter) showLinterModal(state.lastLinter);
+    }}
+
+    function closeLinterModal() {{
+      const modal = document.getElementById('linter-modal');
+      if (modal) modal.classList.add('hidden');
+    }}
+
+    function jumpToLinterIssue(issueIdx) {{
+      const item = (state.lastLinterIssues || [])[issueIdx];
+      if (!item) return;
+
+      const snippetRaw = String(item.snippet || '').replace(/\\.\\.\\.$/, '').replace(/^\\.\\.\\./, '').trim();
+      const titleRaw = String(item.title || '');
+      const mTerm = titleRaw.match(/'([^']+)'/);
+      const badTerm = mTerm ? mTerm[1] : '';
+
+      const getBlockText = (b, idx) => {{
+        const ta = document.getElementById(`textarea-${{idx}}`);
+        return ta ? ta.value : (b.text || '');
+      }};
+
+      let targetIdx = -1;
+      if (snippetRaw.length >= 6) {{
+        const probe = snippetRaw.slice(0, Math.min(24, snippetRaw.length));
+        targetIdx = state.blocks.findIndex((b, idx) => getBlockText(b, idx).includes(probe));
+      }}
+      if (targetIdx === -1 && badTerm) {{
+        targetIdx = state.blocks.findIndex((b, idx) => getBlockText(b, idx).toLowerCase().includes(badTerm.toLowerCase()));
+      }}
+
+      closeLinterModal();
+      if (targetIdx !== -1) {{
+        const el = document.getElementById(`block-${{targetIdx}}`);
+        if (el) {{
+          el.scrollIntoView({{ behavior: 'smooth', block: 'center' }});
+          el.classList.add('ring-2', 'ring-amber-400');
+          setTimeout(() => el.classList.remove('ring-2', 'ring-amber-400'), 2800);
+          focusBlockTextarea(targetIdx);
+          return;
+        }}
+      }}
+      showToast('Không định vị tự động được đoạn văn, vui lòng kiểm tra số dòng trong file .md.', 'warning');
+    }}
+
+    function showLinterModal(linter) {{
+      const modal = document.getElementById('linter-modal');
+      const titleEl = document.getElementById('linter-modal-title');
+      const subEl = document.getElementById('linter-modal-subtitle');
+      const bodyEl = document.getElementById('linter-modal-body');
+      if (!modal || !bodyEl) return;
+
+      const rawOutput = (linter && linter.output) ? linter.output : 'Không có chi tiết đầu ra từ Linter.';
+      const errorCount = (linter && typeof linter.errors === 'number') ? linter.errors : '?';
+      if (titleEl) titleEl.innerText = `Linter phát hiện ${{errorCount}} cảnh báo trong ${{CHAPTER}}.md`;
+      if (subEl) subEl.innerText = `File ${{CHAPTER}}.md đã được lưu. Hãy sửa các vị trí dưới đây rồi bấm Lưu lại.`;
+
+      const issues = parseLinterOutput(rawOutput);
+      state.lastLinterIssues = issues;
+      let html = '';
+      if (issues.length > 0) {{
+        html += issues.map((item, idx) => `
+            <div class="p-3.5 rounded-xl bg-slate-800/80 border border-amber-500/30 space-y-2">
+              <div class="flex items-start justify-between gap-2">
+                <div class="font-semibold text-amber-300">
+                  <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 font-mono text-[11px] mr-1.5">Dòng ${{item.lineNum}}</span>
+                  ${{escapeHtmlLinter(item.title)}}
+                </div>
+                <button onclick="jumpToLinterIssue(${{idx}})" class="shrink-0 px-2.5 py-1 rounded-lg bg-indigo-600/30 hover:bg-indigo-600/50 text-indigo-200 border border-indigo-500/40 text-[11px] font-semibold transition">
+                  🔍 Tới đoạn này
+                </button>
+              </div>
+              ${{item.snippet ? `<div class="text-xs text-slate-300 bg-slate-900/80 px-3 py-2 rounded-lg border border-slate-700/70 font-mono break-words">${{escapeHtmlLinter(item.snippet)}}</div>` : ''}}
+              ${{item.suggestion ? `<div class="text-xs text-emerald-300">💡 ${{escapeHtmlLinter(item.suggestion)}}</div>` : ''}}
+            </div>
+          `).join('');
+      }} else {{
+        html += `<pre class="p-3.5 rounded-xl bg-slate-950 text-amber-200 text-xs font-mono whitespace-pre-wrap border border-slate-800">${{escapeHtmlLinter(rawOutput)}}</pre>`;
+      }}
+
+      html += `
+        <details class="pt-2">
+          <summary class="cursor-pointer text-xs text-slate-400 hover:text-slate-200 select-none">Xem toàn bộ log thô từ Linter</summary>
+          <pre class="mt-2 p-3 rounded-xl bg-slate-950 text-slate-300 text-[11px] font-mono whitespace-pre-wrap border border-slate-800 max-h-60 overflow-y-auto">${{escapeHtmlLinter(rawOutput)}}</pre>
+        </details>
+      `;
+
+      bodyEl.innerHTML = html;
+      modal.classList.remove('hidden');
     }}
 
     function showToast(msg, type = "success") {{

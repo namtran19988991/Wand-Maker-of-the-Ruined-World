@@ -1,0 +1,184 @@
+{
+  "chapter": "67",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "67　おっきな蜘蛛さん着任",
+      "vi_text": "# Chương 67: Nhện-san to lớn nhận nhiệm vụ"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "アメリカ御注文の品を納品し、魔王素材優先獲得権利書を受け取った俺は、奥多摩で旅立つ二人に別れを告げた。\n\nヒヨリと教授を乗せて出航する黒船は、中国→インド→地中海ヨーロッパ経由の西ルートでアメリカに戻る。各地で生存者コミュニティを探し、戦力を募りながらの船旅となる。\n\n二人が大きくなって戻って来るのを期待したい。\n\nでも戻ってきてくれれば別に小さくなっても良い。元気で健やかなのが一番だ。",
+      "vi_text": "Sau khi giao các món hàng phía Mỹ đặt và nhận giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương, tôi nói lời tạm biệt tại Okutama với hai người sắp lên đường.\n\nTàu Đen chở Hiyori và giáo sư ra khơi sẽ quay về Mỹ theo tuyến đường phía tây đi qua Trung Quốc, Ấn Độ rồi vùng Địa Trung Hải châu Âu. Đó sẽ là một chuyến đi biển vừa tìm kiếm các cộng đồng người sống sót ở từng nơi, vừa chiêu mộ chiến lực.\n\nTôi rất mong chờ ngày hai người lớn hơn rồi quay trở về.\n\nNhưng chỉ cần chịu quay về thì có nhỏ đi cũng không sao. Vui khỏe, mạnh giỏi vẫn là tốt nhất."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "朝早くに二人とサヨナラをして一時間もしないうちに、奥多摩の迷いの霧の向こうから八本脚の巨大な影がやってきた。その内一本には俺が作った杖がホルダーに収まり装備されている。\n\n「蜘蛛の魔女さーん！　こっちこっち！」\n\n玄関前で手を振ると、蜘蛛の魔女は軽く脚を挙げて応え、俺の前まで這ってきてキィと鳴いた。\n\n「おはよう。大利、久しぶり。元気そうだね……」\n\n「蜘蛛の魔女さんも。相変わらずお美しい」",
+      "vi_text": "Chưa đầy một tiếng sau khi tạm biệt hai người vào sáng sớm, một cái bóng khổng lồ tám chân đã từ phía bên kia màn sương mù lạc lối của Okutama tiến tới. Trên một chân trong số đó được trang bị cây trượng do tôi làm nằm gọn trong giá đỡ.\n\n\"Tri Chu Phù Thủy-san ơi! Bên này, bên này!\"\n\nKhi tôi vẫy tay trước cửa nhà, Tri Chu Phù Thủy khẽ giơ chân lên đáp lại, bò đến trước mặt tôi rồi kêu khẽ một tiếng.\n\n\"Chào buổi sáng. Oori, lâu rồi không gặp. Trông anh khỏe nhỉ...\"\n\n\"Tri Chu Phù Thủy-san cũng vậy. Cô vẫn đẹp như mọi khi.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "前会った時と変わらない、惚れ惚れするフォルムだ。\n\n車サイズの黒い巨体の背には凶悪な大棘が生え、足には細かい毛がびっしり。\n\n七つの複眼は昆虫的な無機質さで、感情が読めない機械のようで安心感がある。\n\nこれで性格も良いんだから言う事が無い。彼女と知己を得られたのは俺の人生で指折りの幸運の一つだ。\n\n蜘蛛の魔女はキィと鳴き、腹のあたりから紐で縛って纏めた反物を差し出した。蜘蛛糸の布だ。",
+      "vi_text": "Vẫn không khác gì lần gặp trước, một hình dáng làm người ta mê mẩn.\n\nTrên lưng cơ thể to lớn màu đen cỡ chiếc ô tô mọc những chiếc gai lớn dữ tợn, còn trên chân thì phủ đầy lông nhỏ dày đặc.\n\nBảy con mắt kép mang nét vô hồn kiểu côn trùng, giống như cỗ máy không đọc được cảm xúc nên tạo cảm giác yên tâm.\n\nĐã thế tính tình còn tốt nữa nên không có gì để chê. Quen biết được cô ấy là một trong những may mắn bậc nhất đời tôi.\n\nTri Chu Phù Thủy kêu khẽ một tiếng, lấy từ chỗ bụng ra những cuộn vải buộc gọn bằng dây rồi đưa cho tôi. Là vải tơ nhện."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "「ありがとう。これ、つまらないものだけど挨拶代わりに。受け取って欲しい……」\n\n「あっすみません気を遣ってもらっちゃって。別にいいのにこんな、俺は護衛してもらう立場なんですから。しまったな、俺なんも用意してねぇや」\n\n「いいよ、気にしない。私が勝手に用意しただけ……」\n\n俺達は玄関前で軽く談笑した後、先住民への挨拶周りに向かった。\n\nまず火蜥蜴たちだが、先日脱皮したのをきっかけに住処が変わっている。",
+      "vi_text": "\"Cảm ơn anh. Cái này chỉ là chút quà mọn thay lời chào hỏi thôi. Mong anh nhận cho...\"\n\n\"A, xin lỗi đã để cô phải bận tâm. Đâu cần làm thế này đâu, tôi vốn ở vị thế nhờ cô hộ vệ mà. Chết dở, tôi lại không chuẩn bị thứ gì cả.\"\n\n\"Không sao đâu, tôi không để tâm đâu. Chỉ là tôi tự ý chuẩn bị thôi...\"\n\nSau khi trò chuyện đôi chút trước cửa nhà, chúng tôi đi chào hỏi một vòng các cư dân cũ.\n\nĐầu tiên là đám kỳ giông lửa, nhân dịp vừa lột xác hôm nọ mà chỗ ở của chúng đã thay đổi."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "一番体が大きく態度もデカいツバキが反射炉。\n\n一番人懐っこいモクタンが土間の竈。\n\n一番のんびり屋のセキタンが工房の小型炉。\n\nそれぞれ別々に金属材で巣を作り、そこで寝るようになった。体がデカくなってきて一つの巣では窮屈になったのだろう。\n\n生まれた時は8cmぐらいしかなかった火蜥蜴は体はグンと大きくなり12cmに。",
+      "vi_text": "Tsubaki to xác nhất và cũng hay ra oai nhất thì ở lò phản xạ.\n\nMokutan quấn người nhất thì ở bếp lò dưới nền đất.\n\nSekitan thong thả nhất thì ở chiếc lò nhỏ trong xưởng.\n\nMỗi đứa tự làm tổ riêng bằng vật liệu kim loại và bắt đầu ngủ ở đó. Chắc là do cơ thể đã to lên nên chung một tổ bị chật.\n\nĐám kỳ giông lửa lúc mới nở chỉ dài khoảng 8cm nay cơ thể đã lớn vọt lên thành 12cm."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "もうすぐ二歳になるとはいえまだまだ幼いが、フヨウのお下がりの知育用ブロックを前脚で積み上げて遊んだり、三匹で「誰が一番早く金属を溶かせるか競争」をしていたりする。物の構造を考え、ルールを決めて遊ぶ事ができているのだ。めちゃ賢い。\n\nそのうち喋り出しそうで、怖くもあり楽しみでもある。\n\n裏庭でボロボロの耐火煉瓦の上に三匹並んで寝そべりぐーたらしていた火蜥蜴たちは、蜘蛛の魔女が現れるとびっくり仰天して煉瓦から転がり落ち、ミーミー鳴いて口から火の粉を散らし威嚇した。\n\n「うう、ごめんね……怖いよね……」\n\n「す、すみませんウチの子が。まあ段々慣れてくと思うんで」",
+      "vi_text": "Tuy sắp được hai tuổi nhưng chúng vẫn còn nhỏ lắm, vậy mà đã biết dùng chân trước xếp chồng bộ khối phát triển trí tuệ cũ của Fuyou để chơi, hoặc cả ba đứa cùng chơi trò \"thi xem ai nung chảy kim loại nhanh nhất\". Chúng đã biết suy nghĩ về cấu trúc đồ vật và đặt ra luật để chơi. Cực kỳ thông minh.\n\nCó khi ít bữa nữa chúng lại bắt đầu biết nói cũng nên, vừa thấy sợ mà cũng vừa thấy mong chờ.\n\nĐám kỳ giông lửa đang nằm dài lười biếng cạnh nhau trên đống gạch chịu lửa sứt mẻ ở sân sau, vừa thấy Tri Chu Phù Thủy xuất hiện liền giật bắn mình lăn khỏi đống gạch, kêu mí mí rồi phun tàn lửa từ miệng ra đe dọa.\n\n\"Ưư, xin lỗi nhé... Đáng sợ lắm nhỉ...\"\n\n\"Xin, xin lỗi vì mấy đứa nhà tôi. Mà chắc dần dần tụi nó sẽ quen thôi.\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "蜘蛛の魔女がしょんぼりしてしまったので、面通しだけして裏山へ。\n\n火蜥蜴は初対面で蜘蛛の魔女に糸でグルグル巻きにされたから、そりゃまあ怖いだろう。\n\n第一印象が最悪なのは分かるが、良い魔女なので仲良くしてあげて欲しい。\n\n裏山の我が家を木々の隙間から見下ろせる位置に根を下ろしているフヨウは、蜘蛛の魔女を歓迎するために虫系や菌類系魔物を殺す精油散布をオフにしている。\n\n想像がついていた事ではあるが、フヨウは蜘蛛の魔女を見ると嬉しそうに蔦を伸ばし、脚を掴んで握手のような事をした。",
+      "vi_text": "Vì Tri Chu Phù Thủy ỉu xìu mất rồi, tôi chỉ cho gặp mặt sơ qua rồi dẫn cô ấy lên ngọn đồi sau nhà.\n\nĐám kỳ giông lửa ngay lần đầu gặp mặt đã bị Tri Chu Phù Thủy lấy tơ quấn chặt nhiều vòng nên sợ cũng phải thôi.\n\nTôi hiểu ấn tượng đầu tiên là tệ nhất rồi, nhưng cô ấy là một phù thủy tốt nên mong tụi nó hãy thân thiết với cô ấy.\n\nFuyou đang cắm rễ trên ngọn đồi sau nhà, ở vị trí có thể nhìn xuống nhà tôi qua kẽ cây, hiện đã tắt việc rải tinh dầu diệt ma vật hệ côn trùng và hệ nấm để chào đón Tri Chu Phù Thủy.\n\nDù đã đoán được từ trước, nhưng khi thấy Tri Chu Phù Thủy, Fuyou tỏ vẻ vui mừng vươn dây leo ra, nắm lấy chân cô ấy làm động tác giống như bắt tay."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "「こんにちは、クモさん！　仲良くしてね？」\n\n「え。うん、よろしく……君も怖がってない、ね……？」\n\n「あのねー、クモさんにはね、虫やっつけるの手伝ってほしいの！　遠くにのばした根っことかー、葉っぱとかー、虫にカジられちゃうの。クモさん虫食べるんでしょ？　私のおせわして。おねがい！」\n\nフヨウが蔦と腕をワチャワチャ動かし、一生懸命説明する。このへんは俺の入れ知恵だ。\n\nフヨウが蜘蛛の魔女を嫌ってしまったら、何かの拍子に癇癪を起こして精油を突然撒いて蜘蛛の魔女を殺しかねない。この二人には仲良くしてもらわないと困る。",
+      "vi_text": "\"Xin chào, Nhện-san! Thân thiết với con nhé?\"\n\n\"Ể. Ừm, làm bạn nhé... Con cũng không sợ cô, nhỉ...?\"\n\n\"À nè, con muốn nhờ Nhện-san giúp diệt sâu bọ cơ! Mấy cái rễ vươn ra xa, hay là lá cây nữa, cứ bị sâu bọ gặm mất thôi. Nhện-san ăn sâu bọ đúng không? Chăm sóc cho con đi. Làm ơn nhé!\"\n\nFuyou vừa khua dây leo và hai tay rối rít, vừa ra sức giải thích. Chỗ này là do tôi mớm lời trước.\n\nNếu Fuyou mà ghét Tri Chu Phù Thủy, nhỡ lúc nào đó con bé nổi cáu rồi bất ngờ rải tinh dầu thì có nguy cơ giết chết Tri Chu Phù Thủy. Hai người này mà không thân thiết với nhau thì kẹt lắm."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "だからフヨウには「蜘蛛は肉食で、植物につく害虫を食べてくれる」と事前に吹き込んでおいた。\n\nフヨウの精油は魔物にしか効かないから、地球原産の虫には無力だ。それでいちいち自分で害虫駆除をするのは面倒臭いらしい。花の魔女ママにはたびたび手紙でちゃんとお手入れしなさいと小言を言われているもののサボりがち。\n\nそこを蜘蛛の魔女が手伝ってくれる、という美味しい話を知り、フヨウは機嫌が良い。\n\n「フヨウちゃん、だったよね……？　ちゃんとお願いできて偉いね。でも、私はアブラムシとかバッタとかは食べないんだよ。ごめんね……」\n\n「えっ？　そうなの……？」",
+      "vi_text": "Vì vậy tôi đã rỉ tai Fuyou từ trước rằng \"nhện là loài ăn thịt, sẽ ăn giúp sâu hại bám trên cây cối\".\n\nTinh dầu của Fuyou chỉ có tác dụng với ma vật nên bất lực trước côn trùng bản địa của Trái Đất. Thành ra việc cứ phải tự mình đi diệt sâu hại có vẻ rất phiền. Dù hay bị mẹ Hoa Phù Thủy viết thư nhắc phải tự chăm sóc cho tốt, con bé vẫn thường trốn việc.\n\nNghe được chuyện hời là Tri Chu Phù Thủy sẽ giúp việc đó, tâm trạng Fuyou rất tốt.\n\n\"Là Fuyou-chan, đúng không nhỉ...? Biết nhờ lịch sự thế là giỏi lắm. Nhưng mà cô không ăn mấy con như rệp cây hay châu chấu đâu. Xin lỗi con nhé...\"\n\n\"Ể? Thế hả...?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "「でも、蜘蛛系の魔物はだいたい私の命令聞くから。地球産の蜘蛛は通じたり通じなかったりだけど。配下に害虫駆除させるって形でもいいかな……？」\n\n「んっと、つまり虫やっつけてくれるんだよね？　やったー！　ありがと、クモさん！」\n\nフヨウは文字通り花開くように笑い、喜んでお礼を言った。蜘蛛の魔女はキィと鳴く。\n\n蜘蛛の魔女は恐怖が視える。そして恐怖しているほど、美味しそうに見えるのだという。俺の入れ知恵のおかげもあり、フヨウは蜘蛛の魔女に好意的だ。そもそも植物にとって肉食性で害虫を食べる蜘蛛は味方なのだから、充分友好関係は成立する。\n\n蜘蛛の魔女は自分を全然怖がらない花の魔女の娘に嬉しそうだった。",
+      "vi_text": "\"Nhưng đám ma vật hệ nhện phần lớn đều nghe lệnh cô. Tuy nhện gốc Trái Đất thì lúc truyền đạt được lúc không. Để thuộc hạ của cô đi diệt sâu hại thay có được không...?\"\n\n\"Ừm, tức là vẫn diệt sâu bọ cho con đúng không? Hoan hô! Cảm ơn Nhện-san!\"\n\nFuyou cười tươi như hoa nở theo đúng nghĩa đen, vui mừng nói lời cảm ơn. Tri Chu Phù Thủy kêu khẽ một tiếng.\n\nTri Chu Phù Thủy nhìn thấy được nỗi sợ. Và nghe nói đối phương càng sợ hãi thì trông lại càng ngon miệng. Một phần nhờ tôi mớm lời trước nên Fuyou rất có thiện cảm với Tri Chu Phù Thủy. Vốn dĩ đối với thực vật, loài nhện ăn thịt chuyên bắt sâu hại đã là đồng minh rồi, nên hoàn toàn đủ cơ sở để thiết lập quan hệ thân thiện.\n\nTri Chu Phù Thủy trông có vẻ rất vui trước cô con gái của Hoa Phù Thủy vốn không hề sợ mình chút nào."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 107,
+      "jp_text": "「フヨウちゃんは良い子だね。大きくなったらお母さんみたいな美人さんになれるよ……」\n\n「ふっふっふー！　私はお母様より美人になるんだよ。おじさんが言ってた！」\n\n「そ、そう……大利、あんまり手当たり次第に口説くの良くないよ……」\n\n「いや口説いてないですけど。こんなガキンチョ相手にしませんよ」",
+      "vi_text": "\"Fuyou-chan là đứa trẻ ngoan nhỉ. Khi lớn lên con sẽ thành người đẹp giống mẹ cho xem...\"\n\n\"Fufufu! Con sẽ thành người đẹp hơn cả mẹ cơ. Chú đã nói thế đấy!\"\n\n\"V, vậy à... Oori, cứ gặp ai cũng tán tỉnh như thế là không tốt đâu...\"\n\n\"Không, tôi có tán tỉnh đâu. Nhóc con thế này tôi không coi là đối tượng đâu.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 109,
+      "vi_end_line": 117,
+      "jp_text": "二歳女児を口説くなんて頭おかしいぞ。しかも自分が助産師やった子を。不名誉な言いがかりはやめて下さい。\n\nというか今まで生きてきて誰かを口説いた事なんて一度も無いです。口説き方も知らんし。\n\n御機嫌なフヨウに脚を振って別れ、先住民との挨拶を済ませた蜘蛛の魔女を案内し、俺は生活圏をざっと歩いて回った。蜘蛛の魔女は近所の古寺を気に入り、ここを巣にしたいと言った。\n\nOKを出すと早速糸を吐き、巣作りを始める。俺は隅っこで体育座りして巨大蜘蛛の芸術的巣作り作業を鑑賞させてもらっていたのだが、\n\n「そんなに見られると恥ずかしい……」",
+      "vi_text": "Đi tán tỉnh bé gái hai tuổi thì đầu óc có vấn đề chắc. Lại còn là đứa trẻ do chính tay mình đỡ đẻ nữa. Xin hãy dẹp ngay lời vu oan mất danh dự đó đi.\n\nMà nói đúng hơn, sống từ trước đến giờ tôi chưa từng tán tỉnh ai lấy một lần. Đến cách tán tỉnh tôi còn không biết nữa là.\n\nSau khi vẫy chân tạm biệt Fuyou đang cao hứng và hoàn tất màn chào hỏi cư dân cũ, tôi dẫn đường đưa Tri Chu Phù Thủy đi bộ một vòng quanh khu vực sinh hoạt. Tri Chu Phù Thủy ưng ý ngôi chùa cổ gần đó và nói muốn làm tổ ở đây.\n\nKhi tôi đồng ý, cô ấy lập tức nhả tơ bắt đầu làm tổ. Tôi ngồi bó gối ở một góc thưởng thức màn làm tổ mang tính nghệ thuật của con nhện khổng lồ, thế nhưng...\n\n\"Anh nhìn như thế tôi ngại lắm...\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "jp_text": "と言われたので退散した。\n\n巣をかけ終わり、全てを整えるまでには二、三日かかると言うので、その間に俺は魔法文字の資料を読む事にした。\n\nアメリカの注文を捌くのに忙しくて、まだ読めていなかったやつだ。\n\nいやあ、楽しみだったんだよなコレ読むの！\n\n何年も前から大日向教授は「魔法語には文字がある」と言っていた。存在が予測されているだけで影も形もなかった魔法文字がいま目の前に！　テンション上がる。",
+      "vi_text": "Cô ấy nói vậy nên tôi đành rút lui.\n\nCô ấy bảo phải mất hai, ba ngày mới giăng xong mạng và sắp xếp xong mọi thứ, nên trong thời gian đó tôi quyết định đọc tập tài liệu về ký tự ma pháp.\n\nĐó là thứ tôi vẫn chưa đọc được vì bận giải quyết đơn đặt hàng của Mỹ.\n\nChà, tôi đã mong chờ được đọc cái này lắm đấy!\n\nTừ nhiều năm trước, Giáo sư Ohinata đã nói rằng \"ma pháp ngữ có chữ viết\". Thứ ký tự ma pháp trước nay chỉ mới được dự đoán là có tồn tại chứ chưa thấy bóng dáng đâu, giờ đang nằm ngay trước mắt! Hào hứng hẳn lên."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "jp_text": "俺はお茶とカゴに山盛りの自家製醤油煎餅を用意してコタツに潜り込み、長期戦の構えをとって厚い魔法文字資料のページを捲った。そこには値千金の情報が惜しげもなく記されていた。\n\nまず、魔法文字はメビウス輪グレムリンを使って見る事ができる。\n\nメビウス輪グレムリンを使って魔法を使うと、輪の中が金色に光る。\n\n遮光板を使って輪の中を見ると、輪の中に魔法文字が表示されるのが見えるらしい。\n\n実際にメビウス輪グレムリンを作り、サングラスをかけて豊穣魔法迂回詠唱を唱えてみると、確かに輪の中を未知の文字が高速で表示されていくのが見えた。",
+      "vi_text": "Tôi chuẩn bị trà cùng một rổ đầy bánh gạo nước tương tự làm rồi chui vào bàn sưởi kotatsu, xác định tâm thế chiến đấu dài hơi và lật mở tập tài liệu dày về ký tự ma pháp. Trong đó ghi lại không chút tiếc rẻ những thông tin đáng giá ngàn vàng.\n\nTrước hết, có thể nhìn thấy ký tự ma pháp bằng cách dùng Gremlin dải Mobius.\n\nKhi dùng ma pháp bằng Gremlin dải Mobius, bên trong vòng sẽ phát sáng màu vàng kim.\n\nNghe nói nếu dùng tấm chắn sáng nhìn vào bên trong vòng, ta sẽ thấy ký tự ma pháp hiển thị ở trong đó.\n\nKhi tôi thực sự chế tạo một Gremlin dải Mobius, đeo kính râm vào rồi thử đọc niệm chú đường vòng ma pháp phì nhiêu, đúng là tôi nhìn thấy những chữ cái chưa từng biết hiện lên với tốc độ cao bên trong vòng."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "jp_text": "面白い。どうやら発音した音に対応する文字が一文字ずつ切り替わりながら表示されていくようだ。\n\n言語学的な分析や仮説のページは専門用語が多すぎて分かりにくかったので、後でちゃんと読む事にして流し読み。魔法文字の実用についてのページを読み込む。\n\n魔法文字は文字だ。\n\n日本語を書き記しても何の特殊効果も無いように、魔法語もただ書いただけではただの文字に過ぎない。\n\n魔法文字に隠された能力を引き出すには特殊な合金で文字を記す必要がある。",
+      "vi_text": "Thú vị thật. Có vẻ chữ cái tương ứng với âm phát ra sẽ liên tục chuyển đổi và hiển thị từng chữ một.\n\nCác trang phân tích và giả thuyết ngôn ngữ học có quá nhiều thuật ngữ chuyên môn nên khó hiểu, tôi để dành đọc kỹ sau rồi chỉ đọc lướt qua. Tôi tập trung đọc kỹ các trang viết về ứng dụng thực tế của ký tự ma pháp.\n\nKý tự ma pháp là chữ viết.\n\nGiống như viết tiếng Nhật ra không có hiệu ứng đặc biệt nào, ma pháp ngữ nếu chỉ viết ra thì cũng chỉ là chữ viết mà thôi.\n\nĐể phát huy năng lực ẩn giấu trong ký tự ma pháp, cần viết chữ bằng một hợp kim đặc biệt."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "jp_text": "その合金の組成成分は銀61%、白金23%、金10%、鉄2.6%、銅1.4%、チタン1.1%、グレムリン0.9%。魔石原石にくっついていた付着金属と同じ成分だ。\n\nそこまで読んだ俺は資料を放り出しコタツから飛び出し、農業倉庫のスコップを引っ掴み裏山にダッシュした。\n\nなんだよもおおおおおお！！　その合金ならグレムリン災害初日の夜に見たわ！\n\nオクタメテオライトの原石にくっついてたアレだろ？　覚えてる。魔石に目が行きすぎて普通に裏山に捨ててしまった。\n\n畜生、大利賢師一生の不覚だ。",
+      "vi_text": "Thành phần cấu tạo của hợp kim đó gồm 61% bạc, 23% bạch kim, 10% vàng, 2.6% sắt, 1.4% đồng, 1.1% titan và 0.9% Gremlin. Đây là thành phần giống hệt lớp kim loại bám dính trên quặng ma thạch thô.\n\nĐọc đến đó, tôi quăng tập tài liệu sang bên rồi lao vọt ra khỏi bàn sưởi kotatsu, chộp lấy cây xẻng trong kho nông cụ và chạy thẳng lên ngọn đồi sau nhà.\n\nCái gì vậy trời!! Thứ hợp kim đó thì tôi đã thấy ngay đêm đầu tiên của thảm họa Gremlin rồi!\n\nLà cái thứ bám trên đá thô Oktameteorite chứ gì? Tôi nhớ mà. Hồi đó mải chú ý vào viên ma thạch quá nên tôi cứ thế vứt đại lên ngọn đồi sau nhà mất rồi.\n\nChết tiệt, đúng là sai lầm để đời của Oori Kenshi này."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "jp_text": "そうだよなぁ？　隕石鉱物だもんなあ？　魔石を覆っていた物質だもんなあ？　何か意味があると疑って当然だった。くっそー、ほんのちょっと頭柔らかくするだけで気付けた事なのに……！\n\n裏山の落ち葉に埋もれ土と混ざった鉱物を見つけ出し掘り返し、持ち帰る。\n\n資料によると、この金属で文字を書く事によって疑似的な魔力コントロールが可能になるのだそうだ。\n\n魔法文字には修辞記号と呼ばれる記号があり、文章に意味を付け加えたり限定したりできる。音楽における楽想記号のようなものだ。文章の意味を丸きり変える事はできないが、より情緒豊かに、深い意味を持たせる事ができる。\n\n資料には修辞記号一覧がズラリと記されていた。",
+      "vi_text": "Đúng thế còn gì? Nó là khoáng vật thiên thạch cơ mà? Lại còn là vật chất bao bọc quanh ma thạch cơ mà? Đáng lý phải nghi ngờ nó có ý nghĩa gì đó mới phải. Khốn thật, chỉ cần đầu óc linh hoạt hơn một chút thôi là đã nhận ra được rồi...!\n\nTôi tìm ra đám khoáng vật bị vùi dưới lớp lá rụng và lẫn với đất trên ngọn đồi sau nhà, đào lên rồi mang về.\n\nTheo tài liệu, nhờ viết chữ bằng kim loại này mà người ta có thể thực hiện việc kiểm soát ma lực giả lập.\n\nTrong ký tự ma pháp có những ký hiệu gọi là ký hiệu tu từ, có thể bổ sung hoặc giới hạn ý nghĩa cho câu văn. Nó giống như ký hiệu sắc thái trong âm nhạc vậy. Tuy không thể làm thay đổi hoàn toàn ý nghĩa câu văn, nhưng nó có thể giúp câu văn giàu cảm xúc hơn và mang ý nghĩa sâu hơn.\n\nTrong tài liệu liệt kê cả một danh sách dài dằng dặc các ký hiệu tu từ."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "jp_text": "かなり多い。全部で28種類ある。しかもまだ未発見の修辞記号があるだろう、という注釈まであった。\n\n修辞記号は記号というだけあって、形は簡単だ。日本語における句点と同じもの、読点と同じもの。英語のピリオドと同じものもある。点が二つ並んだチョンチョンとか、斜めに傾いたカギカッコみたいなものもある。書くのは簡単だ。\n\nだが使い方は全然簡単ではない。\n\n修辞記号はただ文章に書き加えれば良いというものではない。この文字やこの単語にはこの修辞記号が使えるが、この修辞記号は使えない、などといった文法があった。\n\n日本語の濁点や半濁点が特定の文字にしかつかないのと少し似ている。ガギグゲゴはあっても、ア゛イ゛ウ゛エ゛オ゛は無い。少なくとも常用ではない。",
+      "vi_text": "Khá là nhiều. Tổng cộng có 28 loại. Hơn nữa còn có cả chú thích rằng có lẽ vẫn còn những ký hiệu tu từ chưa được phát hiện.\n\nĐúng với tên gọi ký hiệu, hình dạng của ký hiệu tu từ rất đơn giản. Có cái giống dấu chấm câu trong tiếng Nhật, có cái giống dấu phẩy. Cũng có cái giống dấu chấm hết câu trong tiếng Anh. Lại có cái là hai chấm nhỏ đặt cạnh nhau, hay cái trông giống dấu ngoặc vuông nằm nghiêng. Viết ra thì đơn giản.\n\nNhưng cách dùng thì hoàn toàn không đơn giản chút nào.\n\nKý hiệu tu từ không phải cứ viết thêm vào câu văn là xong. Có cả ngữ pháp quy định như chữ cái này hay từ vựng này thì dùng được ký hiệu tu từ này, nhưng không dùng được ký hiệu tu từ kia.\n\nNó hơi giống việc dấu âm đục hay bán âm đục trong tiếng Nhật chỉ gắn vào một số chữ cái nhất định. Có \"ga, gi, gu, ge, go\" chứ không có \"a, i, u, e, o\" gắn dấu âm đục. Ít nhất là không dùng trong thông dụng."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "jp_text": "魔法文字は横一直線に引っ張った罫線上に繋げて書かれるのだが（ここだけ見ればサンスクリット語に似ている）、同じ修辞記号でも罫線を区切りと見た時の上に書くか下に書くかで意味が変わる。\n\n基本、罫線の上に書かれた修辞記号は「高貴、上品、丁寧」なニュアンスを持つ改まったものになるらしい。\n\n罫線の下に書かれた修辞記号は「子供っぽさ、下品、軽快」の気さくなニュアンスを持つ。\n\nふと思い立ち、メビウス輪グレムリンで「焔よジン・ガ」を唱えてみると、修辞記号が一つ残らず罫線の下についていた。\n\nやっぱりな。アイツの呪文、全部アホっぽいもん。",
+      "vi_text": "Ký tự ma pháp được viết nối liền trên một đường kẻ kéo thẳng ngang (chỉ xét điểm này thì giống tiếng Phạn), nhưng cùng một ký hiệu tu từ mà lấy đường kẻ làm ranh giới rồi viết ở phía trên hay phía dưới thì ý nghĩa cũng thay đổi.\n\nVề cơ bản, ký hiệu tu từ viết phía trên đường kẻ nghe nói sẽ mang sắc thái trang trọng như \"cao quý, thanh lịch, lễ phép\".\n\nKý hiệu tu từ viết phía dưới đường kẻ lại mang sắc thái bình dân như \"trẻ con, thô tục, vui tươi\".\n\nChợt nảy ra ý nghĩ, tôi thử dùng Gremlin dải Mobius niệm câu \"Hỡi ngọn lửa (Jin Ga)\", thì thấy toàn bộ ký hiệu tu từ không sót một cái nào đều nằm ở phía dưới đường kẻ.\n\nBiết ngay mà. Thần chú của cô bé đó, câu nào nghe cũng có vẻ ngốc mà."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "jp_text": "修辞記号に関する文法はそれだけではなく、かなりエグい入り組んだ規則が鬼のようにあった。全く同じ形と位置の修辞記号が文脈によって全然違う意味になったり、規則的な用法の修辞記号に例外処理があったり。\n\n地球には無い「存在記号」なる概念もあり、使い方以前に概念の理解からもう手こずる。\n\n読んでいるだけで脳みそがオーバーヒートしそうだ。\n\nこの資料に書かれているのは、黒船に乗っていた二線級の魔法文字習得者が書き記してくれたものだ。その人は魔法文字を記した魔道具のメンテナンスのために船に乗っていただけで、メンテナンスはできてもイチから書く事はできない。つまり魔法文字の専門家ではない。\n\n専門家じゃない人が書き記した情報ですらこの量、この難しさなのだから、専門家の知識はもっとヤバそうだ。そりゃあ大日向教授も本場で学びたがるわけだよ。",
+      "vi_text": "Ngữ pháp liên quan đến ký hiệu tu từ không chỉ có vậy, mà còn có cả đống quy tắc phức tạp đến phát ớn. Có những ký hiệu tu từ giống hệt nhau cả về hình dạng lẫn vị trí nhưng tùy ngữ cảnh lại mang ý nghĩa khác hẳn, hay những ký hiệu tu từ có cách dùng theo quy tắc nhưng lại kèm theo trường hợp ngoại lệ.\n\nLại còn có khái niệm gọi là \"ký hiệu tồn tại\" vốn không có trên Trái Đất, chưa nói đến cách dùng, riêng việc hiểu được khái niệm thôi đã làm khó tôi rồi.\n\nChỉ mới đọc thôi mà não tôi đã muốn quá nhiệt tới nơi rồi.\n\nNhững gì viết trong tài liệu này là do một người biết dùng ký tự ma pháp hạng hai đi trên Tàu Đen ghi lại cho. Người đó chỉ đi theo tàu để bảo trì các ma đạo cụ có khắc ký tự ma pháp, nên dù bảo trì được nhưng không thể tự viết mới từ con số không. Nói cách khác, người đó không phải chuyên gia về ký tự ma pháp.\n\nNgay cả thông tin do một người không phải chuyên gia ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia chắc còn kinh khủng hơn nữa. Hèn chi Giáo sư Ohinata lại muốn sang tận chính xứ để học."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "jp_text": "魔法文字は難しい。\n\nしかしこれを修得できれば、杖に魔法文字を刻み込める。\n\nオシャレ装飾としての意味ありげな文字ではなく、ちゃんと意味を持ち使い手の役に立ち、しかもカッコイイ魔法文字を刻めるのだ！\n\n非常に難しいが、学ぶ価値のある文字だ。\n\n魔法文字の基礎習得に数カ月かかるのを覚悟し、俺は小学校以来ご無沙汰だった書き取り用ノートを準備した。魔法杖職人としてのステップアップのためだ。コツコツ頑張るぜ。",
+      "vi_text": "Ký tự ma pháp rất khó.\n\nTuy nhiên, nếu học được thứ này, tôi có thể khắc ký tự ma pháp vào trượng.\n\nKhông phải thứ chữ ra vẻ có nghĩa để trang trí sành điệu, mà có thể khắc được ký tự ma pháp thực sự có ý nghĩa, có ích cho người dùng, hơn nữa lại còn ngầu!\n\nTuy cực kỳ khó, nhưng đây là loại chữ đáng để học.\n\nXác định tinh thần sẽ mất vài tháng để nắm được phần cơ bản của ký tự ma pháp, tôi chuẩn bị một cuốn vở tập viết vốn đã không đụng tới từ hồi tiểu học đến giờ. Tất cả là để tiến thêm một bước với tư cách thợ làm trượng phép. Cứ kiên trì cố gắng từng chút một thôi."
+    }
+  ]
+}

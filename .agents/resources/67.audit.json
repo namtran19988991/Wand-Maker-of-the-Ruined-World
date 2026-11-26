@@ -1,0 +1,183 @@
+{
+  "agent": "novel-editor",
+  "chapter": 67,
+  "summary": "Bản dịch Chương 67 bám sát mạch truyện, tuân thủ tốt thuật ngữ, xưng hô và quy chuẩn niệm chú, đạt chuẩn trần dung lượng tổng thể. Đã rà soát toàn diện 22 Scene Blocks và đề xuất 22 chỉnh sửa theo Nguyên tắc Phép Trừ nhằm khắc phục một số lỗi nhầm chủ ngữ ở mệnh đề bổ ngữ nhánh trái dài, câu cụt thiếu vế chính, danh từ hóa dịch máy và cắt tỉa các từ đệm/phó từ bồi thêm.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Sau khi giao các món hàng phía Mỹ đặt và nhận giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương, tôi nói lời tạm biệt tại Okutama với hai người sắp lên đường.",
+      "proposed_text": "Sau khi giao các món hàng phía Mỹ đặt và nhận giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương, tại Okutama, tôi chào tạm biệt hai người sắp lên đường.",
+      "reason": "Trạng ngữ nơi chốn 'tại Okutama' chèn giữa 'nói lời tạm biệt' và 'với hai người...' gây lủng củng cú pháp tiếng Việt; đưa 'tại Okutama' lên đầu mệnh đề chính và rút gọn 'nói lời tạm biệt với' thành 'chào tạm biệt'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Đưa định ngữ thời gian dài lên đầu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 7,
+      "current_text": "Tôi rất mong chờ ngày hai người lớn hơn rồi quay trở về.",
+      "proposed_text": "Tôi mong chờ hai người lớn hơn rồi quay trở về.",
+      "reason": "Nguyên tác '二人が大きくなって戻って来るのを期待したい' không có phó từ chỉ mức độ hay danh từ chỉ thời gian; cắt từ bồi 'rất' và 'ngày'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 11,
+      "current_text": "Chưa đầy một tiếng sau khi tạm biệt hai người vào sáng sớm, một cái bóng khổng lồ tám chân đã từ phía bên kia màn sương mù lạc lối của Okutama tiến tới. Trên một chân trong số đó được trang bị cây trượng do tôi làm nằm gọn trong giá đỡ.",
+      "proposed_text": "Chưa đầy một tiếng sau khi tạm biệt hai người vào sáng sớm, một cái bóng khổng lồ tám chân tiến tới từ phía bên kia màn sương mù lạc lối của Okutama. Một chân trong số đó có trang bị cây trượng tôi làm nằm gọn trong giá đỡ.",
+      "reason": "Câu đầu đặt cụm phương hướng 'đã từ phía bên kia... tiến tới' theo trật tự dịch máy; câu hai bị động hóa khuyết chủ ngữ ('Trên một chân... được trang bị cây trượng do tôi làm'). Chuyển về chủ động tự nhiên và thuận ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh bị động hóa dịch máy \"được/bị\") | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 23,
+      "current_text": "Trên lưng cơ thể to lớn màu đen cỡ chiếc ô tô mọc những chiếc gai lớn dữ tợn, còn trên chân thì phủ đầy lông nhỏ dày đặc.",
+      "proposed_text": "Trên lưng cơ thể to lớn màu đen cỡ chiếc ô tô mọc những chiếc gai lớn dữ tợn, trên chân phủ dày đặc lông nhỏ.",
+      "reason": "Nguyên tác chỉ có một từ 'びっしり' nhưng bản dịch bồi trùng nghĩa 'phủ đầy... dày đặc' kèm từ nối thừa 'còn... thì'; cắt gọn về 'trên chân phủ dày đặc lông nhỏ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 39,
+      "current_text": "Đầu tiên là đám kỳ giông lửa, nhân dịp vừa lột xác hôm nọ mà chỗ ở của chúng đã thay đổi.",
+      "proposed_text": "Đầu tiên là đám kỳ giông lửa, từ đợt lột xác hôm nọ, chỗ ở của chúng đã thay đổi.",
+      "reason": "Dịch '先日脱皮したのをきっかけに' thành 'nhân dịp vừa lột xác hôm nọ mà' bị lệch sắc thái tiếng Việt (không dùng 'nhân dịp' cho biến đổi sinh học khiến tổ chật) và thừa chữ 'vừa' đi kèm 'hôm nọ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 53,
+      "current_text": "Có khi ít bữa nữa chúng lại bắt đầu biết nói cũng nên, vừa thấy sợ mà cũng vừa thấy mong chờ.",
+      "proposed_text": "Có vẻ ít bữa nữa chúng sẽ bắt đầu biết nói, vừa sợ mà cũng vừa mong chờ.",
+      "reason": "Bồi ba lớp từ rào đón 'Có khi... lại... cũng nên' cho một hậu tố '～そうで' và lặp hai lần chữ 'thấy' không có trong '怖くもあり楽しみでもある'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 65,
+      "current_text": "Tôi hiểu ấn tượng đầu tiên là tệ nhất rồi, nhưng cô ấy là một phù thủy tốt nên mong tụi nó hãy thân thiết với cô ấy.",
+      "proposed_text": "Tôi hiểu ấn tượng đầu tiên quá tệ, nhưng cô ấy là phù thủy tốt nên mong tụi nó thân thiết với cô ấy.",
+      "reason": "Dịch đen '第一印象が最悪なのは分かるが' thành 'ấn tượng đầu tiên là tệ nhất rồi' dễ gây hiểu nhầm thành nhận định chung thay vì ấn tượng ban đầu về Tri Chu Phù Thủy quá tệ; đồng thời lược từ thừa 'một' và 'hãy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 91,
+      "current_text": "\"Nhưng đám ma vật hệ nhện phần lớn đều nghe lệnh cô. Tuy nhện gốc Trái Đất thì lúc truyền đạt được lúc không. Để thuộc hạ của cô đi diệt sâu hại thay có được không...?\"",
+      "proposed_text": "\"Nhưng ma vật hệ nhện phần lớn đều nghe lệnh cô. Có điều nhện gốc Trái Đất thì lúc truyền đạt được lúc không. Để thuộc hạ đi diệt sâu hại thay có được không...?\"",
+      "reason": "Dịch câu kết lửng '地球産の蜘蛛は通じたり通じなかったりだけど。' thành câu đơn mở đầu bằng 'Tuy...' không có mệnh đề chính gây cụt ngữ pháp tiếng Việt; đổi thành 'Có điều...' và lược từ thừa 'đám', 'của cô'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.1 (Ví dụ: \"成果に繋がっていないだけで...\" - Tách vế nhượng bộ ～だけで)"
+    },
+    {
+      "id": 9,
+      "line_approx": 97,
+      "current_text": "Tri Chu Phù Thủy nhìn thấy được nỗi sợ. Và nghe nói đối phương càng sợ hãi thì trông lại càng ngon miệng. Một phần nhờ tôi mớm lời trước nên Fuyou rất có thiện cảm với Tri Chu Phù Thủy. Vốn dĩ đối với thực vật, loài nhện ăn thịt chuyên bắt sâu hại đã là đồng minh rồi, nên hoàn toàn đủ cơ sở để thiết lập quan hệ thân thiện.",
+      "proposed_text": "Tri Chu Phù Thủy nhìn thấy được nỗi sợ. Và nghe nói đối phương càng sợ hãi thì trông càng ngon miệng. Một phần nhờ tôi mớm lời trước nên Fuyou có thiện cảm với Tri Chu Phù Thủy. Vốn dĩ với thực vật, loài nhện ăn thịt chuyên ăn sâu hại là đồng minh, nên đủ để hình thành quan hệ thân thiện.",
+      "reason": "Cắt phó từ bồi 'lại', 'rất', 'đã... rồi' và hạ cấp cụm hành chính dài dòng 'hoàn toàn đủ cơ sở để thiết lập' về đúng nghĩa gọn của '充分友好関係は成立する' ('đủ để hình thành').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 99,
+      "current_text": "Tri Chu Phù Thủy trông có vẻ rất vui trước cô con gái của Hoa Phù Thủy vốn không hề sợ mình chút nào.",
+      "proposed_text": "Tri Chu Phù Thủy có vẻ vui trước cô con gái không hề sợ mình của Hoa Phù Thủy.",
+      "reason": "Cắt phó từ bồi 'trông', 'rất' trong '嬉しそうだった', bỏ từ đệm dịch máy 'vốn' và phần bồi kép 'chút nào' trong '自分を全然怖がらない'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 113,
+      "current_text": "Sau khi vẫy chân tạm biệt Fuyou đang cao hứng và hoàn tất màn chào hỏi cư dân cũ, tôi dẫn đường đưa Tri Chu Phù Thủy đi bộ một vòng quanh khu vực sinh hoạt. Tri Chu Phù Thủy ưng ý ngôi chùa cổ gần đó và nói muốn làm tổ ở đây.",
+      "proposed_text": "Tri Chu Phù Thủy vẫy chân tạm biệt Fuyou đang cao hứng, hoàn tất màn chào hỏi cư dân cũ, rồi tôi dẫn cô ấy đi sơ một vòng quanh khu vực sinh hoạt. Tri Chu Phù Thủy ưng ý ngôi chùa cổ gần đó và nói muốn làm tổ ở đây.",
+      "reason": "Nhầm chủ ngữ do xử lý mệnh đề bổ ngữ nhánh trái '[御機嫌なフヨウに脚を振って別れ、先住民との挨拶を済ませた]蜘蛛の魔女': chủ thể 'vẫy chân' là Tri Chu Phù Thủy chứ không phải 'tôi'; đồng thời khôi phục 'ざっと' ('sơ') và bỏ cụm thừa 'dẫn đường đưa... đi bộ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 12,
+      "line_approx": 141,
+      "current_text": "Các trang phân tích và giả thuyết ngôn ngữ học có quá nhiều thuật ngữ chuyên môn nên khó hiểu, tôi để dành đọc kỹ sau rồi chỉ đọc lướt qua. Tôi tập trung đọc kỹ các trang viết về ứng dụng thực tế của ký tự ma pháp.",
+      "proposed_text": "Các trang phân tích và giả thuyết ngôn ngữ học có quá nhiều thuật ngữ chuyên môn nên khó hiểu, tôi để đọc cẩn thận sau và chỉ đọc lướt qua. Tôi đọc kỹ các trang về ứng dụng thực tế của ký tự ma pháp.",
+      "reason": "Tránh dùng 'rồi' gây ngược trình tự trong '後でちゃんと読む事にして流し読み', tránh lặp 'đọc kỹ' ở hai câu liên tiếp và cắt từ bồi 'tập trung', 'viết' ở câu hai.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 159,
+      "current_text": "Đúng thế còn gì? Nó là khoáng vật thiên thạch cơ mà? Lại còn là vật chất bao bọc quanh ma thạch cơ mà? Đáng lý phải nghi ngờ nó có ý nghĩa gì đó mới phải. Khốn thật, chỉ cần đầu óc linh hoạt hơn một chút thôi là đã nhận ra được rồi...!",
+      "proposed_text": "Đúng thế còn gì? Nó là khoáng vật thiên thạch cơ mà? Là vật chất bao bọc quanh ma thạch cơ mà? Đáng lý phải nghi ngờ nó có ý nghĩa gì đó. Khốn thật, chỉ cần đầu óc linh hoạt hơn một chút thôi là đã nhận ra được rồi...!",
+      "reason": "Cắt liên từ tự thêm 'Lại còn' để giữ nhịp điệp song song của '隕石鉱物だもんなあ？ 魔石を覆っていた物質だもんなあ？' và lược cụm lặp 'mới phải' sau 'Đáng lý phải'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 14,
+      "line_approx": 163,
+      "current_text": "Theo tài liệu, nhờ viết chữ bằng kim loại này mà người ta có thể thực hiện việc kiểm soát ma lực giả lập.",
+      "proposed_text": "Theo tài liệu, nhờ viết chữ bằng kim loại này, người ta có thể kiểm soát ma lực kiểu giả lập.",
+      "reason": "Lược cấu trúc danh từ hóa hành chính 'thực hiện việc kiểm soát' và làm rõ '疑似的な魔力コントロール' là kiểm soát ma lực theo kiểu giả lập chứ không phải 'ma lực giả lập'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"sự/việc + động từ\") | human-samples.md Mục 9.2 (Ví dụ: \"khả năng bảo trì\" - Tinh giản cấu trúc hành chính khô cứng)"
+    },
+    {
+      "id": 15,
+      "line_approx": 173,
+      "current_text": "Nhưng cách dùng thì hoàn toàn không đơn giản chút nào.",
+      "proposed_text": "Nhưng cách dùng thì hoàn toàn không đơn giản.",
+      "reason": "Cắt cụm bồi kép 'chút nào' (nguyên tác chỉ có '全然簡単ではない'), giữ nhịp kết câu đối xứng với 'Viết ra thì đơn giản.' ở đoạn trên.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 175,
+      "current_text": "Ký hiệu tu từ không phải cứ viết thêm vào câu văn là xong. Có cả ngữ pháp quy định như chữ cái này hay từ vựng này thì dùng được ký hiệu tu từ này, nhưng không dùng được ký hiệu tu từ kia.",
+      "proposed_text": "Ký hiệu tu từ không phải cứ viết thêm vào câu văn là xong. Có cả ngữ pháp kiểu như chữ cái này hay từ này thì dùng được ký hiệu tu từ này, nhưng không dùng được ký hiệu tu từ kia.",
+      "reason": "'この単語' chỉ một đơn vị từ cụ thể ('từ này') chứ không phải danh từ tập hợp 'từ vựng này'; đồng thời thay chữ tự thêm 'quy định như' bằng 'kiểu như' sát với 'などといった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 9.2 (Ví dụ: \"khả năng bảo trì\" - Tinh giản cấu trúc hành chính khô cứng)"
+    },
+    {
+      "id": 17,
+      "line_approx": 177,
+      "current_text": "Nó hơi giống việc dấu âm đục hay bán âm đục trong tiếng Nhật chỉ gắn vào một số chữ cái nhất định. Có \"ga, gi, gu, ge, go\" chứ không có \"a, i, u, e, o\" gắn dấu âm đục. Ít nhất là không dùng trong thông dụng.",
+      "proposed_text": "Nó hơi giống việc dấu âm đục hay bán âm đục trong tiếng Nhật chỉ gắn vào một số chữ cái nhất định. Có \"ga, gi, gu, ge, go\" chứ không có \"a, i, u, e, o\" gắn dấu âm đục. Ít nhất là không thông dụng.",
+      "reason": "Cụm 'không dùng trong thông dụng' sai ngữ pháp tiếng Việt (dùng tính từ 'thông dụng' sau giới từ 'trong') và thừa chữ so với '少なくとも常用ではない'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 18,
+      "line_approx": 179,
+      "current_text": "Ký tự ma pháp được viết nối liền trên một đường kẻ kéo thẳng ngang (chỉ xét điểm này thì giống tiếng Phạn), nhưng cùng một ký hiệu tu từ mà lấy đường kẻ làm ranh giới rồi viết ở phía trên hay phía dưới thì ý nghĩa cũng thay đổi.",
+      "proposed_text": "Ký tự ma pháp được viết nối liền trên một đường kẻ thẳng ngang (chỉ xét điểm này thì giống tiếng Phạn), nhưng cùng một ký hiệu tu từ, khi lấy đường kẻ làm ranh giới thì viết ở trên hay dưới sẽ làm thay đổi ý nghĩa.",
+      "reason": "Bỏ chữ 'kéo' dịch word-by-word từ cụm cố định '線を引っ張る' ('kẻ đường thẳng') và tinh giản chuỗi liên từ rối 'mà lấy... rồi viết... thì... cũng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 19,
+      "line_approx": 185,
+      "current_text": "Chợt nảy ra ý nghĩ, tôi thử dùng Gremlin dải Mobius niệm câu \"Hỡi ngọn lửa (Jin Ga)\", thì thấy toàn bộ ký hiệu tu từ không sót một cái nào đều nằm ở phía dưới đường kẻ.",
+      "proposed_text": "Chợt nảy ra ý nghĩ, tôi thử dùng Gremlin dải Mobius niệm câu \"Hỡi ngọn lửa (Jin Ga)\" thì thấy ký hiệu tu từ không sót một cái nào đều nằm ở phía dưới đường kẻ.",
+      "reason": "Nguyên tác chỉ có '修辞記号が一つ残らず' ('ký hiệu tu từ không sót một cái nào'); cắt lượng từ bồi trùng nghĩa 'toàn bộ' và dấu phẩy thừa trước 'thì'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 20,
+      "line_approx": 193,
+      "current_text": "Chỉ mới đọc thôi mà não tôi đã muốn quá nhiệt tới nơi rồi.",
+      "proposed_text": "Chỉ đọc thôi mà não đã sắp quá nhiệt rồi.",
+      "reason": "Cắt các từ đệm khẩu ngữ bồi thêm 'mới', 'tôi', 'muốn... tới nơi' để sát với câu ngắn '読んでいるだけで脳みそがオーバーヒートしそうだ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 21,
+      "line_approx": 197,
+      "current_text": "Ngay cả thông tin do một người không phải chuyên gia ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia chắc còn kinh khủng hơn nữa. Hèn chi Giáo sư Ohinata lại muốn sang tận chính xứ để học.",
+      "proposed_text": "Ngay cả thông tin do người không phải chuyên gia ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia chắc còn kinh khủng hơn. Hèn chi Giáo sư Ohinata lại muốn sang tận nơi chính gốc để học.",
+      "reason": "Thay từ ghép Hán-Việt không tự nhiên 'chính xứ' (dịch từ '本場') bằng cụm phổ thông 'nơi chính gốc', đồng thời lược từ thừa 'một' và 'nữa' theo Phép Trừ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.3 (Ví dụ: \"左右 -> trái phải\" - Thuần Việt hiện đại, bài trừ từ Hán-Việt cổ/tối nghĩa)"
+    },
+    {
+      "id": 22,
+      "line_approx": 207,
+      "current_text": "Xác định tinh thần sẽ mất vài tháng để nắm được phần cơ bản của ký tự ma pháp, tôi chuẩn bị một cuốn vở tập viết vốn đã không đụng tới từ hồi tiểu học đến giờ. Tất cả là để tiến thêm một bước với tư cách thợ làm trượng phép. Cứ kiên trì cố gắng từng chút một thôi.",
+      "proposed_text": "Xác định tinh thần sẽ mất vài tháng để nắm được phần cơ bản của ký tự ma pháp, tôi chuẩn bị cuốn vở tập viết đã không đụng tới từ hồi tiểu học. Là để tiến thêm một bước với tư cách thợ làm trượng phép. Cố gắng từng chút một nào.",
+      "reason": "Cắt từ đệm dịch máy 'một', 'vốn', 'đến giờ', bỏ cụm kịch tính hóa 'Tất cả' và lược phần bồi kép 'Cứ kiên trì... thôi' cho 'コツコツ頑張るぜ'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

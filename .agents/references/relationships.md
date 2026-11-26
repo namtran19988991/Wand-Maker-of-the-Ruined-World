@@ -88,3 +88,5 @@
 | Glenn Grayling | Conrad Williams | **tôi** | **cậu** | Bạn bè, chiến hữu vào sinh ra tử; Glenn thẳng thắn, ngang hàng, xưng hô thân mật suồng sã (dùng お前 / gọi thẳng tên Conrad). |
 | Mục Ngọc Phù Thủy | Conrad Williams | **tôi** | **anh** | Đại diện phía Nhật Bản đối thoại ngoại giao lịch sự, hòa nhã. |
 | Conrad Williams | Mục Ngọc Phù Thủy | **tôi** | **cô** | Sứ giả Mỹ giao tiếp nhã nhặn, lịch thiệp và tôn trọng. |
+| Fuyou (Mầm non của Hoa Phù Thủy) | Tri Chu Phù Thủy | **em** | **Nhện-san** | Thân thiện, vui mừng nhờ diệt sâu bọ hộ rễ và lá cây; gọi thân mật là Nhện-san. |
+| Tri Chu Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **chị** | **em** | Dịu dàng, giọng bé gái dễ thương, vui mừng vì con gái của Hoa Phù Thủy không hề sợ mình; gọi thân mật là Fuyou-chan. |

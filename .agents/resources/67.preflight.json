@@ -1,0 +1,128 @@
+{
+  "chapter": 67,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào, hoàn toàn chẳng thể",
+      "mandatory_plain_vietnamese": "không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, đôi bên",
+      "mandatory_plain_vietnamese": "hai người, cả hai",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn ngốc nghếch, đúng chuẩn trẻ con",
+      "mandatory_plain_vietnamese": "trông ngốc nghếch, nét trẻ con",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "もん",
+      "ai_risk_escalation": "chứ bộ, lắm chứ bộ",
+      "mandatory_plain_vietnamese": "mà, thật mà",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "しかも",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, lại còn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "nếu, khi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "修得",
+      "ai_risk_escalation": "lĩnh hội, lĩnh hội ma pháp",
+      "mandatory_plain_vietnamese": "học được, nắm được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "母",
+      "ai_risk_escalation": "mẫu thân, mẫu hậu",
+      "mandatory_plain_vietnamese": "mẹ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "俺達は玄関前で軽く談笑した後、先住民への挨拶周りに向かった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động 2 mệnh đề đơn giản theo trình tự thời gian, giữ nguyên 1:1 không chèn liên từ phân tích.",
+      "locked_vietnamese": "Sau khi trò chuyện đôi chút trước cửa nhà, chúng tôi đi chào hỏi một vòng các cư dân cũ."
+    },
+    {
+      "jp_sentence": "それぞれ別々に金属材で巣を作り、そこで寝るようになった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu ghép 2 vế ngắn nối tiếp trực diện, bảo toàn nguyên vẹn số lượng mệnh đề của tác giả.",
+      "locked_vietnamese": "Mỗi đứa tự làm tổ riêng bằng vật liệu kim loại và bắt đầu ngủ ở đó."
+    },
+    {
+      "jp_sentence": "メビウス輪グレムリンを使って魔法を使うと、輪の中が金色に光る。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu mô tả điều kiện - kết quả gồm 2 mệnh đề gọn gàng, giữ nguyên nhịp 1:1 và dùng động từ cơ bản 'dùng'.",
+      "locked_vietnamese": "Khi dùng ma pháp bằng Gremlin dải Mobius, bên trong vòng sẽ phát sáng màu vàng kim."
+    },
+    {
+      "jp_sentence": "日本語を書き記しても何の特殊効果も無いように、魔法語もただ書いただけではただの文字に過ぎない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu so sánh 2 mệnh đề đối xứng, giữ nguyên cấu trúc 1:1 không tách câu hay bồi từ nối thừa.",
+      "locked_vietnamese": "Giống như viết tiếng Nhật ra không có hiệu ứng đặc biệt nào, ma pháp ngữ nếu chỉ viết ra thì cũng chỉ là chữ viết mà thôi."
+    },
+    {
+      "jp_sentence": "魔法文字に隠された能力を引き出すには特殊な合金で文字を記す必要がある。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu giải thích kỹ thuật gồm vế mục đích và vế điều kiện cần, giữ nguyên 1 câu gọn không bôi chữ.",
+      "locked_vietnamese": "Để phát huy năng lực ẩn giấu trong ký tự ma pháp, cần viết chữ bằng một hợp kim đặc biệt."
+    },
+    {
+      "jp_sentence": "この資料に書かれているのは、黒船に乗っていた二線級の魔法文字習得者が書き記してくれたものだ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ 2 Mục 11 (Mệnh đề định ngữ nhánh trái dài): Đưa cụm hành động bổ nghĩa sang cấu trúc nhánh phải tự nhiên của tiếng Việt mà vẫn giữ đúng 1 câu.",
+      "locked_vietnamese": "Những gì viết trong tài liệu này là do một người biết dùng ký tự ma pháp hạng hai đi trên Tàu Đen ghi lại cho."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "彼女と知己を得られたのは俺の人生で指折りの幸運の一つだ。",
+      "zero_padding_check": "Không thêm thán từ cảm thán hay trạng từ cường điệu như 'thực sự', 'quả thực'.",
+      "plain_verb_check": "Dùng 'quen biết được' thay vì từ sách vở 'kết giao tri kỷ', dùng 'may mắn bậc nhất' ngắn gọn thay vì thành ngữ 4 chữ.",
+      "length_ceiling_target": "JP 29 ký tự -> VI 15 từ, đảm bảo dưới ngưỡng Length Ceiling 0.88.",
+      "locked_vietnamese": "Quen biết được cô ấy là một trong những may mắn bậc nhất đời tôi."
+    },
+    {
+      "scene_block_id": 6,
+      "jp_sentence": "言語学的な分析や仮説のページは専門用語が多すぎて分かりにくかったので、後でちゃんと読む事にして流し読み。",
+      "zero_padding_check": "Cắt bỏ liên từ lặp 'vì... cho nên là...', giữ đúng mạch nhân quả ngắn gọn của nguyên tác.",
+      "plain_verb_check": "Dùng các cụm động từ/tính từ đời thường: 'khó hiểu', 'đọc kỹ sau', 'đọc lướt qua'.",
+      "length_ceiling_target": "JP 51 ký tự -> VI 31 từ, gọn gàng và sát nghĩa 1:1.",
+      "locked_vietnamese": "Các trang phân tích và giả thuyết ngôn ngữ học có quá nhiều thuật ngữ chuyên môn nên khó hiểu, tôi để dành đọc kỹ sau rồi chỉ đọc lướt qua."
+    },
+    {
+      "scene_block_id": 8,
+      "jp_sentence": "オシャレ装飾としての意味ありげな文字ではなく、ちゃんと意味を持ち使い手の役に立ち、しかもカッコイイ魔法文字を刻めるのだ！",
+      "zero_padding_check": "Khóa bẫy 'しかも' thành 'hơn nữa', không thêm phó từ phóng đại hay từ đệm cuối câu.",
+      "plain_verb_check": "Giữ từ đời thường 'trang trí sành điệu', 'có ích', 'ngầu', 'khắc được' thay vì nâng cấp Hán-Việt.",
+      "length_ceiling_target": "JP 61 ký tự -> VI 37 từ, nằm trong trần dung lượng an toàn.",
+      "locked_vietnamese": "Không phải thứ chữ ra vẻ có nghĩa để trang trí sành điệu, mà có thể khắc được ký tự ma pháp thực sự có ý nghĩa, có ích cho người dùng, hơn nữa lại còn ngầu!"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

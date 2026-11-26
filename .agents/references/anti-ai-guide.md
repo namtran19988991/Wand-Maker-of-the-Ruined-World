@@ -98,6 +98,7 @@
 | `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn cấu trúc danh từ hóa ("thực hiện việc kiểm soát..."); dùng thẳng động từ ("có thể mô phỏng..."). |
 | `相手にしない` | *không coi là đối tượng* | *không có hứng thú với, không thèm chấp* | Dịch từng chữ cụm `相手にしない` rất đơ cứng; dùng khẩu ngữ đời thường tương ứng. |
 | `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
+| `快諾する` / `すぐ〜する` | *đồng ý ngay, thực hiện ngay* | *vui vẻ nhận lời, lập tức thực hiện* | Cấu trúc `... ngay` sau động từ (như "tôi đồng ý ngay", "tôi thực hiện ngay") là lối diễn đạt sáo rỗng rập khuôn của AI; cần đổi sang động từ giữ đúng sắc thái gốc như "vui vẻ nhận lời", "lập tức thực hiện". |
 
 ---
 

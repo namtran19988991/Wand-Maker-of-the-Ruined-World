@@ -15,7 +15,7 @@
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 2, 3, 13, 16 (Tránh kịch tính hóa; Tinh giản tên riêng; Thoát bẫy word-by-word; Thoại cấp cứu; Phản biện nảy lửa & Xưng hô chuẩn mực) |
 | **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
-| **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật) |
+| **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9, 18 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn trực diện thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
 | **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15, 17 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật; Chuẩn hóa cấu trúc giải thích) |
 
@@ -528,3 +528,24 @@
   - **[17B.2] Giữ nguyên nhịp câu cảm thán ngắn cuối đoạn (`胸が熱くなる`):** Dịch gọn thành `Nghĩ đến thôi đã thấy phấn khích rồi.`, không tự ý thêm cụm `trong lòng` thừa thãi.
 
 ---
+
+## 18. Tinh Giản Văn Nghiên Cứu, Thuật Ngữ Đời Sống & Khẩu Ngữ Tự Nhiên (Chương 67)
+
+*Phân cảnh Kenshi thử nghiệm Gremlin dải Mobius, đọc tài liệu ký tự ma pháp và bộc bạch suy nghĩ sau khi tiễn người quen.*
+
+- **Bản gốc (JP) - Chương 67:**
+  > 実際にメビウス輪グレムリンを作り、サングラスをかけて豊穣魔法迂回詠唱を唱えてみると、確かに輪の中を未知の文字が高速で表示されていくのが見えた。
+  > 資料によると、この金属で文字を書く事によって疑似的な魔力コントロールが可能になるのだそうだ。
+  > 専門家じゃない人が書き記した情報ですらこの量、この難しさなのだから、専門家の知識はもっとヤバそうだ。そりゃあ大日向教授も本場で学びたがるわけだよ。
+  > 魔法文字の基礎習得に数カ月かかるのを覚悟し、俺は小学校以来ご無沙汰だった書き取り用ノートを準備した。魔法杖職人としてのステップアップのためだ。コツコツ頑張るぜ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Khi tôi bắt tay vào chế tạo một Gremlin dải Mobius, đeo kính râm vào rồi thử đọc niệm chú đường vòng ma pháp phì nhiêu, đúng là tôi nhìn thấy những chữ cái chưa từng biết hiện lên với tốc độ cao bên trong vòng.
+  > Theo tài liệu, nhờ viết chữ bằng kim loại này, người ta có thể mô phỏng việc kiểm soát ma lực.
+  > Ngay cả thông tin do một người không phải chuyên gia ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia chắc còn kinh khủng hơn nữa. Bảo sao Giáo sư Ohinata lại muốn sang tận nơi để học.
+  > Xác định tinh thần sẽ mất vài tháng để nắm được phần cơ bản của ký tự ma pháp, tôi chuẩn bị cuốn vở tập viết đã không đụng tới từ hồi tiểu học. Tất cả là để tiến thêm một bước với tư cách thợ rèn trượng phép. Cố gắng từng chút một nào.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[18.1] Diệt bẫy danh từ hóa và dịch từng chữ kỹ thuật (`疑似的な魔力コントロールが可能になる` / `実際に...作り`):** Thay vì dịch cứng kiểu AI (*"có thể thực hiện việc kiểm soát ma lực giả lập"*), người dịch đưa về động từ trực diện *"có thể mô phỏng việc kiểm soát ma lực"*. Cụm `実際に` khi bắt đầu làm thực tế dịch thành *"bắt tay vào"* thay vì dịch máy thành *"thực sự"*.
+  - **[18.2] Thoát từ ngữ sáo rỗng, cổ cũ về khẩu ngữ tự nhiên (`本場で学びたがるわけだよ` / `コツコツ頑張るぜ`):** Dùng *"Bảo sao... lại muốn sang tận nơi để học"* thay vì từ gượng gạo (*"Hèn chi... sang tận chính xứ"*); câu kết giữ nhịp tự sự gọn nhẹ *"Cố gắng từng chút một nào."* thay vì bồi thêm phó từ (*"Cứ kiên trì cố gắng từng chút một thôi"*).
+  - **[18.3] Đồng bộ từ vựng đời sống & danh xưng nghề nghiệp (`魔法杖職人` / `醤油煎餅`):** Giữ nhất quán danh xưng *"thợ rèn trượng phép"* (khớp tên tác phẩm) và dịch món ăn quen thuộc *"bánh gạo nướng xì dầu"* thay cho *"bánh gạo nước tương"* khô cứng.

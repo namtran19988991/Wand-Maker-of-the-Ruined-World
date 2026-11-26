@@ -71,7 +71,7 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 2. **Khóa nhịp cú pháp (`syntactic_rhythm_locks`):** Khóa trước cấu trúc và nhịp ngắt cho các câu then chốt trong chương:
    - Bắt buộc có **ít nhất 1 câu khóa không đổi cú pháp** (`lock_type: "clause_parity_lock"`): Giữ nguyên số lượng mệnh đề 1:1, cấm tự ý chèn cặp liên từ phân tích hoặc từ nối giải thích khi nguyên tác không có.
    - Các câu thuộc ngoại lệ cấu trúc đặc thù (`lock_type: "special_structure_exception"`): Tra cứu dấu hiệu nhận diện và phương pháp xử lý tại Mục 11 của `style-guide.md` (qua `style_extractor.py 11` hoặc `sample_extractor.py -r`). Chỉ khai báo khi chương thực tế có câu thuộc ngoại lệ; không bắt buộc nếu chương không có ngoại lệ.
-3. Toàn bộ các khóa này được xuất ra file `.agents/resources/[số].preflight.json` và được kiểm định tự động qua `preflight_validator.py`.
+3. Toàn bộ các khóa này được xuất ra file `.agents/resources/[số].preflight.json` và được kiểm định tự động qua `preflight_validator.py`. Khi một mục trong `syntactic_rhythm_locks` hoặc `key_sentences_drill` có tham khảo quy chuẩn từ `style-guide.md` hoặc bài mẫu từ `human-samples.md` (đặc biệt là các câu `special_structure_exception`), bắt buộc phải bổ sung trường `reference` ghi rõ số mục và ví dụ đối chiếu tương tự trường `reference` của `audit.json`.
 
 ### Giai đoạn 3: Phễu Chuyển Ngữ 2 Bước & 5 Câu Hỏi Kiểm Toán (2-Step Draft-then-Verify Funnel)
 

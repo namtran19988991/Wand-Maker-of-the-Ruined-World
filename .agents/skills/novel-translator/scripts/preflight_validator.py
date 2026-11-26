@@ -153,10 +153,28 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                     errors.append(f"Khóa cú pháp #{idx}: Thiếu trường '{subf}' hoặc giá trị rỗng")
 
             l_type = str(sl.get("lock_type", "")).strip()
+            rationale = str(sl.get("syntax_rationale", ""))
+            ref = str(sl.get("reference", "")).strip()
+            mentions_ref = bool(re.search(r"human-samples|style-guide|mục\s*\d+", rationale, re.IGNORECASE))
+
+            missing_ref_reported = False
             if l_type == "clause_parity_lock":
                 clause_parity_count += 1
-            elif l_type != "special_structure_exception":
+            elif l_type == "special_structure_exception":
+                if not ref:
+                    errors.append(
+                        f"Khóa cú pháp #{idx} (special_structure_exception): Bắt buộc phải có trường 'reference' "
+                        f"dẫn chiếu rõ 'style-guide.md Mục 11.x' và/hoặc 'human-samples.md Mục X.Y' (tương tự audit.json)."
+                    )
+                    missing_ref_reported = True
+            else:
                 errors.append(f"Khóa cú pháp #{idx}: 'lock_type' phải là 'clause_parity_lock' hoặc 'special_structure_exception' (hiện là: '{l_type}')")
+
+            if mentions_ref and not ref and not missing_ref_reported:
+                errors.append(f"Khóa cú pháp #{idx}: 'syntax_rationale' có tham khảo style-guide/human-samples nhưng thiếu trường 'reference'.")
+            if ref and ("human-samples" in ref.lower() or "style-guide" in ref.lower()):
+                if not re.search(r"mục\s*\d+", ref, re.IGNORECASE):
+                    errors.append(f"Khóa cú pháp #{idx} (reference): Khi dẫn chiếu style-guide.md hoặc human-samples.md cần ghi rõ số Mục cụ thể (ví dụ: 'style-guide.md Mục 11.2 | human-samples.md Mục 17A.2').")
 
         if clause_parity_count < 1:
             errors.append("Trong danh sách 'syntactic_rhythm_locks' bắt buộc phải có ít nhất 1 câu khóa không đổi cú pháp ('clause_parity_lock' - giữ nguyên số mệnh đề 1:1, cấm chèn liên từ).")
@@ -169,6 +187,14 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             for subf in ["scene_block_id", "jp_sentence", "zero_padding_check", "plain_verb_check", "length_ceiling_target", "locked_vietnamese"]:
                 if subf not in d or not str(d[subf]).strip():
                     errors.append(f"Câu phẫu thuật #{idx}: Thiếu trường '{subf}' hoặc giá trị rỗng")
+
+            drill_notes = f"{d.get('zero_padding_check', '')} {d.get('plain_verb_check', '')}"
+            ref = str(d.get("reference", "")).strip()
+            if re.search(r"human-samples|style-guide|mục\s*\d+", drill_notes, re.IGNORECASE) and not ref:
+                errors.append(f"Câu phẫu thuật #{idx}: Có tham khảo style-guide/human-samples trong phần phân tích nhưng thiếu trường 'reference'.")
+            if ref and ("human-samples" in ref.lower() or "style-guide" in ref.lower()):
+                if not re.search(r"mục\s*\d+", ref, re.IGNORECASE):
+                    errors.append(f"Câu phẫu thuật #{idx} (reference): Khi dẫn chiếu style-guide.md hoặc human-samples.md cần ghi rõ số Mục cụ thể (ví dụ: 'human-samples.md Mục 8.1').")
 
     # 7. Kiểm tra các cam kết cấu trúc (structural_parity_commitments)
     if not isinstance(commitments, dict):

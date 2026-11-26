@@ -91,7 +91,8 @@
       "jp_sentence": "この資料に書かれているのは、黒船に乗っていた二線級の魔法文字習得者が書き記してくれたものだ。",
       "lock_type": "special_structure_exception",
       "syntax_rationale": "Ngoại lệ 2 Mục 11 (Mệnh đề định ngữ nhánh trái dài): Đưa cụm hành động bổ nghĩa sang cấu trúc nhánh phải tự nhiên của tiếng Việt mà vẫn giữ đúng 1 câu.",
-      "locked_vietnamese": "Những gì viết trong tài liệu này là do một người biết dùng ký tự ma pháp hạng hai đi trên Tàu Đen ghi lại cho."
+      "locked_vietnamese": "Những gì viết trong tài liệu này là do một người biết dùng ký tự ma pháp hạng hai đi trên Tàu Đen ghi lại cho.",
+      "reference": "style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Đưa định ngữ dài lên sau danh từ cho thuận cấu trúc tiếng Việt)"
     }
   ],
   "key_sentences_drill": [

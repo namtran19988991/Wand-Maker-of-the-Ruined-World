@@ -85,6 +85,7 @@
 | 帰還地点設置魔法 | **Ma pháp đặt điểm trở về** | Ma pháp hỗ trợ | Ma pháp đánh dấu vị trí cố định làm điểm đến duy nhất cho Ma pháp trở về. |
 | 存在記号 | **Ký hiệu tồn tại** | Ngữ pháp ma pháp | Khái niệm ký hiệu không tồn tại trên Trái Đất thuộc hệ thống ngữ pháp của ký tự ma pháp. |
 | 迷いの霧 | **Sương mù lạc lối** | Ma pháp | Ma pháp tạo màn sương diện rộng làm kẻ xâm nhập mất phương hướng, được giăng bao phủ quanh vùng Okutama. |
+| 魔法杖職人 | **thợ rèn trượng phép** | Nghề nghiệp / Danh xưng | Nghề nghiệp chính của nhân vật chính Oori Kenshi, chuyên chế tác và gia công trượng phép. |
 
 ---
 
@@ -159,6 +160,7 @@
 | 魔力定規 | **Thước đo ma lực** | Dụng cụ | Dụng cụ đo lường ma lực do Kenshi chế tác sau Trượng Hiền Giả. |
 | クヴァント式魔法圧縮円環 | **Vòng nén ma pháp kiểu Quant** | Cấu trúc trượng phép | Phiên bản một vòng xích Gremlin quấn quanh lõi giúp nén và tăng uy lực ma pháp cho các cây trượng phổ thông. |
 | 魔力計測器 | **Máy đo ma lực** | Khí cụ đo lường | Thiết bị dùng Gremlin màu cấu trúc để hiển thị và đo định lượng lượng ma lực còn lại. |
+| 魔道具 | **ma cụ** | Khí cụ ma pháp | Vật phẩm, dụng cụ ứng dụng ma pháp (dùng gọn là 'ma cụ' thay cho 'ma đạo cụ'). |
 
 ---
 

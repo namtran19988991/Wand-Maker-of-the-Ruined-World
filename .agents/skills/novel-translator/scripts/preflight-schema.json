@@ -79,6 +79,10 @@
           "locked_vietnamese": {
             "type": "string",
             "description": "Bản dịch tiếng Việt đã khóa nhịp chuẩn, áp dụng trực tiếp khi dịch"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Bắt buộc khi có tham khảo human-samples.md hoặc style-guide.md (và bắt buộc với special_structure_exception). Định dạng tương tự audit.json: 'style-guide.md Mục X (...) | human-samples.md Mục X.Y (Ví dụ: \"...\" - <tên kỹ thuật>)'"
           }
         }
       }
@@ -121,6 +125,10 @@
           "locked_vietnamese": {
             "type": "string",
             "description": "Bản dịch tiếng Việt chuẩn mực đã khóa, dùng trực tiếp khi viết file"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Bắt buộc khi câu phẫu thuật có tham khảo từ human-samples.md hoặc style-guide.md (tương tự trường reference của audit.json). Ghi rõ số mục và ví dụ đối chiếu nếu dùng human-samples.md."
           }
         }
       }

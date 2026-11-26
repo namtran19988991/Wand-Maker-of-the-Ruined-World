@@ -95,6 +95,9 @@
 | `ブチ込まれた` | *tống thẳng vào* | *ném thẳng vào tay họ, đưa thẳng vào* | Diễn đạt sinh động, đúng khẩu ngữ đời thường thay cho từ thô cứng. |
 | `困った / 窮地に陥る` | *lâm vào thế bí* | *gặp khó khăn, rơi vào thế khó* | Tránh ẩn dụ sáo rỗng, dùng trực tiếp nghĩa đen rõ ràng. |
 | `胸が熱くなる` | *phấn chấn trong lòng* | *thấy phấn khích rồi, thấy hào hứng* | Bỏ cụm "trong lòng" dư thừa ở câu cảm thán ngắn. |
+| `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn cấu trúc danh từ hóa ("thực hiện việc kiểm soát..."); dùng thẳng động từ ("có thể mô phỏng..."). |
+| `相手にしない` | *không coi là đối tượng* | *không có hứng thú với, không thèm chấp* | Dịch từng chữ cụm `相手にしない` rất đơ cứng; dùng khẩu ngữ đời thường tương ứng. |
+| `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
 
 ---
 
@@ -141,6 +144,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, hàng thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `異変` / `異常` | *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* | Hiện tượng bất thường, tránh từ ngữ huyền huyễn. |
 | `様` / `魔女様` | *đại nhân, Phù Thủy đại nhân* | *-sama, Phù Thủy-sama* | Tuân thủ Mục 9 style-guide.md: Giữ nguyên hậu tố kính ngữ tiếng Nhật -sama, cấm dịch thành "đại nhân" phong cách phim cổ trang Trung Quốc. |
+| `護衛` | *hộ vệ* | *bảo vệ, đi theo bảo vệ* | Trong hội thoại đời thường hiện đại, dùng "bảo vệ" mộc mạc thay vì từ Hán-Việt "hộ vệ" mang sắc thái cổ trang. |
 
 ---
 
@@ -170,4 +174,5 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `降伏勧告に応じ` | *đáp ứng lời kêu gọi đầu hàng* | **chấp nhận đầu hàng, chịu đầu hàng** | Động từ phản ứng hành chính/quân sự gọn gàng, tránh từ ngữ hành chính rườm rà. |
 | `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngây người, thẫn thờ** | Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
 | `部下` | *thuộc cấp* | **thuộc hạ, tay chân, cấp dưới** | Dùng từ đời thường tương ứng ngữ cảnh tổ chức/băng nhóm, tránh từ Hán-Việt hành chính khô cứng. |
+| `疑似的` | *giả lập* | **mô phỏng** | Trong ngữ cảnh nghiên cứu/ma pháp, dùng "mô phỏng" chuẩn xác và tự nhiên hơn "giả lập" (vốn thiên về phần mềm IT). |
 

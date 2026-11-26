@@ -95,7 +95,7 @@
       "zero_padding_check": "Chỉ dùng một trạng từ 'ngay lập tức' cho 途端に, không bồi thêm 'bỗng' hay tính từ hoa mỹ cho ngọn lửa.",
       "plain_verb_check": "Dùng động từ cơ bản 'đẩy lệch', 'phá vỡ', 'chảy tiếp', 'bùng lên' đúng cấp độ mộc mạc của bản gốc.",
       "length_ceiling_target": "37 từ tiếng Việt / 69 ký tự JP (tỷ lệ ~0.54, dưới ngưỡng 0.88).",
-      "locked_vietnamese": "Tôi đẩy lệch một phần vòng ngoài của cặp vòng tròn vẽ trên scroll, chính là vòng bẫy ma thú, để phá vỡ nó; ngay lập tức thời gian đang dừng lại chảy tiếp và ngọn lửa bùng lên.",
+      "locked_vietnamese": "Tôi đẩy lệch một phần vòng ngoài của cặp vòng tròn vẽ trên cuộn phép, chính là vòng bẫy ma thú, để phá vỡ nó; ngay lập tức thời gian đang dừng lại chảy tiếp và ngọn lửa bùng lên.",
       "reference": "style-guide.md Mục 8.1 (Dùng động từ thuần Việt trực diện)"
     },
     {

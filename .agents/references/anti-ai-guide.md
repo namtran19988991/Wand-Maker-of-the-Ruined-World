@@ -24,7 +24,7 @@
 | `会う` / `お目にかかる` | Dùng từ phong kiến: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
 | `ひれ伏す` / `倒れ込む` | Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
 | `世界` | *trên cõi đời này, cõi đời, cõi trần, chốn nhân gian* | *trên thế giới, trần thế* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời, cõi trần" làm văn bị cải lương, sến súa. |
-| `落ちる` / `低下する` / `減る` | *thê thảm, sụt giảm thê thảm* | *thấp hơn hẳn, giảm sút đáng kể, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
+| `落ちる` / `低下する` / `減る` | *thê thảm, sụt giảm thê thảm* | *thấp hơn hẳn, giảm sút đáng kể, giảm mạnh, sụt giảm mạnh, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
 | `わけだ` / `のも無理はない` | *Bảo sao mà chẳng muốn chặn cuộc gọi* | *Chặn là phải, hèn chi...* | Người thật ngắt câu dứt khoát; AI thường bôi chữ thành câu trần thuật lê thê. |
 | `私の...` / `私の...` | Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
 | `どれほど` / `だとしても` | Dùng từ văn học cũ: *thật... biết bao, dẫu, âu cũng là* | *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |

@@ -147,7 +147,7 @@ def print_taxonomy(groups, sections=None, special_title=None):
     print("=" * 95)
 
 
-AUDIT_STRUCTURE_SECTIONS = [3, 8, 15, 17]
+AUDIT_STRUCTURE_SECTIONS = [3, 8, 15, 17, 19]
 
 
 def extract_syntax_insights(sec_num: int, sec_body: str) -> str:

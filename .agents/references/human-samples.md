@@ -17,7 +17,7 @@
 | **Nhóm 2: Độc Thoại Nội Tâm & Hóm Hỉnh** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của Kenshi; tuyệt đối cấm sến hóa hoặc vẽ thêm trạng thái tâm lý. | Mục 4, 5, 6, 14 (Lối sống Hikikomori; Thán từ hóm hỉnh; Chọn lọc động từ; Khắc họa ma thú & Thoại trẻ em tự nhiên) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 7, 8, 9, 18 (Chuyển ngữ tự nhiên; Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Ngắt nhịp câu ngắn, dồn dập, ưu tiên dùng động từ đơn trực diện thay vì chuỗi tính từ mô tả. | Mục 10, 11, 12 (Cao trào kịch tính; Ngắt dòng tối giản; Khẩu ngữ thế giới ngầm) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15, 17 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật; Chuẩn hóa cấu trúc giải thích) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15, 17, 19 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật; Chuẩn hóa cấu trúc giải thích; Chuyển hóa cấu trúc tự sự & khẩu ngữ) |
 
 ---
 
@@ -508,10 +508,24 @@
   > Sau cuộc tranh chấp với Khoa Y học Ma pháp, Khoa Biến dị đã có được một tử tù làm vật thí nghiệm để thử nghiệm đảo ngược từ trường, và tử tù đã xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong.
   > Cũng chưa rõ liệu việc gia tăng ma lực có giới hạn tối đa hay không, tức là liệu có một ngưỡng trần mà tại đó sự phát triển sẽ dừng lại và không thể tăng thêm được nữa hay không.
 
+- **Bản gốc (JP) - Chương 68:**
+  > 副作用が厳しいが、魔力回復薬すら手に入れた。
+  > つまり日本人はお隣の韓国語や中国語は割と楽に学べる。しかし英語やフランス語は遠く離れた全然違う言語だから、難しい。
+  > 例え人型でも、金属剥き出しでいかにもロボロボしたロボットを人は不気味だと思わない。
+  > 中途半端に人間に似ているパターンだけガクッと好感度が下がる、この現象が不気味の谷。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Thậm chí cả thuốc hồi phục ma lực cũng đã có được, dù tác dụng phụ rất nặng.
+  > Chẳng hạn, người Nhật có thể học tiếng Hàn hoặc tiếng Trung khá dễ dàng, nhưng lại thấy tiếng Anh hay tiếng Pháp rất khó, vì đó là những ngôn ngữ hoàn toàn khác biệt và xa lạ.
+  > Chẳng hạn, một con robot dù có hình dạng con người nhưng lộ rõ kết cấu kim loại đặc trưng của robot, thì người ta lại không thấy đáng sợ.
+  > Chỉ có trường hợp giống con người một cách nửa vời mới khiến thiện cảm sụt giảm mạnh. Hiện tượng này chính là thung lũng kỳ lạ.
+
 - **Điểm sáng người dịch cần học tập:**
   - **[17A.1] Tách vế nhượng bộ kẹp giữa (`成果に繋がっていないだけで...`) ra cuối câu:** Khi câu JP kẹp một vế nhượng bộ ở giữa (`nhưng chỉ là chưa dẫn tới kết quả thôi, chứ...`), tách vế đó thành một câu riêng ở cuối (`Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.`) giúp vế chính liền mạch và nhấn mạnh rõ sự kiên trì.
   - **[17A.2] Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ (`魔法医学科との取り合いの末に獲得した死刑囚を...`):** Tách định ngữ nhánh trái (`Sau cuộc tranh chấp với Khoa Y học Ma pháp,`) lên đầu câu làm nền, đồng thời lặp lại chủ ngữ `tử tù` ở vế triệu chứng thay vì bỏ trống chủ ngữ.
   - **[17A.3] Đưa động từ nhận định (`魔力の増大に上限があるかどうか...まだ分かっていない`) lên đầu câu giải thích dài:** Với câu dài có giải thích `つまり...`, đưa `Cũng chưa rõ liệu...` lên đầu câu giúp người đọc nắm ngay trọng tâm thay vì phải đợi đến cuối câu.
+  - **[17A.4] Đẩy vế nhượng bộ ra cuối & Tách câu định nghĩa (`副作用が厳しいが...` / `中途半端に人間に似ているパターンだけ...`):** Đưa thành quả chính lên trước rồi mới rào đón nhược điểm (`...cũng đã có được, dù tác dụng phụ rất nặng`); tách câu ghép dấu phẩy (`...下がる、この現象が...`) thành 2 câu dứt khoát (nêu quy luật ➔ chốt định nghĩa).
+  - **[17A.5] Gộp câu song song & Đặt đối tượng làm chủ đề đầu câu (`つまり日本人は...` / `例え人型でも...ロボットを人は...`):** Gộp 2 câu giải thích đối lập thành 1 câu hoàn chỉnh đưa kết luận lên trước lý do (`vì đó là...`); đưa `một con robot` lên đầu câu nhượng bộ để tránh lặp chữ *"người"* ở đầu câu.
 
 ### B. [17B] Trường hợp NÊN GIỮ NGUYÊN trật tự & nhịp 1:1
 
@@ -545,7 +559,42 @@
   > Ngay cả thông tin do một người không phải chuyên gia ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia chắc còn kinh khủng hơn nữa. Bảo sao Giáo sư Ohinata lại muốn sang tận nơi để học.
   > Xác định tinh thần sẽ mất vài tháng để nắm được phần cơ bản của ký tự ma pháp, tôi chuẩn bị cuốn vở tập viết đã không đụng tới từ hồi tiểu học. Tất cả là để tiến thêm một bước với tư cách thợ rèn trượng phép. Cố gắng từng chút một nào.
 
+- **Bản gốc (JP) - Chương 68 (bổ sung):**
+  > しかし原理を知らずに使うと事故が怖い。
+  > では、その線を湾曲させ、ぐるりと一周させ円にしたらどうなるか？
+  > ザックリ言えば、魔法陣を使えば魔法を連射できるようになる。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Nhưng dùng mà không hiểu nguyên lý thì rất dễ xảy ra sự cố.
+  > Vậy, nếu ta uốn cong đường thẳng đó, nối lại thành một vòng tròn khép kín thì sao?
+  > Nói ngắn gọn, ma pháp trận cho phép người dùng thi triển ma pháp liên tục.
+
 - **Điểm sáng người dịch cần học tập:**
   - **[18.1] Diệt bẫy danh từ hóa và dịch từng chữ kỹ thuật (`疑似的な魔力コントロールが可能になる` / `実際に...作り`):** Thay vì dịch cứng kiểu AI (*"có thể thực hiện việc kiểm soát ma lực giả lập"*), người dịch đưa về động từ trực diện *"có thể mô phỏng việc kiểm soát ma lực"*. Cụm `実際に` khi bắt đầu làm thực tế dịch thành *"bắt tay vào"* thay vì dịch máy thành *"thực sự"*.
   - **[18.2] Thoát từ ngữ sáo rỗng, cổ cũ về khẩu ngữ tự nhiên (`本場で学びたがるわけだよ` / `コツコツ頑張るぜ`):** Dùng *"Bảo sao... lại muốn sang tận nơi để học"* thay vì từ gượng gạo (*"Hèn chi... sang tận chính xứ"*); câu kết giữ nhịp tự sự gọn nhẹ *"Cố gắng từng chút một nào."* thay vì bồi thêm phó từ (*"Cứ kiên trì cố gắng từng chút một thôi"*).
   - **[18.3] Đồng bộ từ vựng đời sống & danh xưng nghề nghiệp (`魔法杖職人` / `醤油煎餅`):** Giữ nhất quán danh xưng *"thợ rèn trượng phép"* (khớp tên tác phẩm) và dịch món ăn quen thuộc *"bánh gạo nướng xì dầu"* thay cho *"bánh gạo nước tương"* khô cứng.
+  - **[18.4] Thoát dịch từng chữ trong giải thích kỹ thuật (`事故が怖い` / `ぐるりと一周させ円にしたら` / `魔法陣を使えば魔法を連射できるようになる`):** Dịch `事故が怖い` thành `"rất dễ xảy ra sự cố"` (thoát dịch máy tâm lý `sợ xảy ra`); chuyển `ぐるりと一周させ円にしたら` thành `"nối lại thành một vòng tròn khép kín"` (tránh lặp từ *"vòng tròn... hình tròn"*); dùng cấu trúc định nghĩa chức năng gọn gàng `"ma pháp trận cho phép người dùng thi triển ma pháp liên tục"`.
+
+---
+
+## 19. Chuyển Hóa Cấu Trúc Tự Sự & Khẩu Ngữ Đời Thường (Chương 68)
+
+*Phân cảnh Kenshi suy nghĩ thực dụng khi tự học ký tự ma pháp, đánh giá sức mạnh ma pháp trận của Mỹ, việc tiếp quản công việc của Tri Chu Phù Thủy và tự nhận xét về nỗi sợ người sống của bản thân.*
+
+- **Bản gốc (JP) - Chương 68:**
+  > 杖に魔法文字を導入したとして、販売先から「魔法文字がおかしい」とクレームがあったら問題だ。まさか「原理分からないんで直せません」なんて言えるはずがない。職人の名が廃る。
+  > 俺の銃杖ガン・ワンドを持った東北狩猟組合のダイダラボッチ狩りと同じレベルの事を、魔法陣を使って実現できるのだ。
+  > 俺が魔法文字の基礎習得と可能性探求に夢中になっている間、ヒヨリがやってくれていた業務は蜘蛛の魔女が引き継いでくれている。蜘蛛の魔女は奥ゆかしいから、本人はいつも古寺にこもっている。
+  > 人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Giả sử tôi đưa ký tự ma pháp vào trượng, rồi khách hàng khiếu nại rằng "ký tự ma pháp có vấn đề" thì sao? Chẳng lẽ lại bảo "tôi không hiểu nguyên lý nên không sửa được" ư? Như vậy thì danh tiếng của người thợ coi như tiêu tan.
+  > Họ có thể dùng ma pháp trận để thực hiện những chiến tích tương đương với việc Hiệp hội Thợ săn Tohoku dùng Súng trượng của tôi để săn Daidarabotchi.
+  > Trong lúc tôi đang mải mê học những kiến thức căn bản và tìm hiểu tiềm năng của ký tự ma pháp, những công việc mà Hiyori trước đây đảm nhận đã được Tri Chu Phù Thủy tiếp quản. Vì bản tính kín đáo, Tri Chu Phù Thủy luôn ẩn mình trong ngôi chùa cổ.
+  > Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy con người biết cử động còn đáng sợ hơn.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[19.1] Đổi câu trần thuật giả định sang hỏi tu từ khẩu ngữ (`...クレームがあったら問題だ。まさか...言えるはずがない`):** Biến chuỗi phán đoán khô cứng thành cặp câu hỏi tu từ tự nhiên (`...thì sao? Chẳng lẽ lại bảo "..." ư?`) mà vẫn giữ nguyên nội dung, không tô vẽ.
+  - **[19.2] Tách cụm danh từ lồng ghép nhiều tầng thành mệnh đề chủ-vị (`...ダイダラボッチ狩りと同じレベルの事を...実現できるのだ`):** Tránh dịch nặng nề kiểu `màn săn X của Y bằng Z`, tách rõ thành `việc [Hiệp hội Thợ săn Tohoku] dùng [Súng trượng của tôi] để [săn Daidarabotchi]`.
+  - **[19.3] Đảo mệnh đề nhận thức lên đầu câu (`人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ`):** Với cấu trúc nhánh trái dài, đưa mệnh đề nhận thức chủ đạo (`Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy...`) lên đầu câu cho thuận ngữ pháp tiếng Việt.
+  - **[19.4] Đổi bị động giữ mạch chủ đề & Tinh giản cặp `vì... nên...` (`ヒヨリがやってくれていた業務は...` / `蜘蛛の魔女は奥ゆかしいから...`):** Chuyển sang bị động để giữ liền mạch *"công việc của Hiyori"*, đồng thời rút gọn `vì... nên...` thành cụm nguyên nhân đứng đầu (`Vì bản tính kín đáo, Tri Chu Phù Thủy...`).

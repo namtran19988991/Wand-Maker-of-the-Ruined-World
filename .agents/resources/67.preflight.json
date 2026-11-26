@@ -1,0 +1,124 @@
+{
+  "chapter": 67,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể, hoàn toàn không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "ai_risk_escalation": "hai nàng, đôi bên",
+      "mandatory_plain_vietnamese": "hai người, cả hai",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn trẻ con, đúng chuẩn ngốc nghếch",
+      "mandatory_plain_vietnamese": "trẻ con, ngốc",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "もん",
+      "ai_risk_escalation": "ngốc nghếch lắm chứ bộ",
+      "mandatory_plain_vietnamese": "câu nào nghe cũng ngốc mà",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "しかも",
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa, đã thế còn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "修得",
+      "ai_risk_escalation": "lĩnh hội, lĩnh hội ký tự ma pháp",
+      "mandatory_plain_vietnamese": "học được, nắm được",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "アメリカ御注文の品を納品し、魔王素材優先獲得権利書を受け取った俺は、奥多摩で旅立つ二人に別れを告げた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu mở đầu 2 vế hành động nối tiếp rõ ràng, giữ nguyên cấu trúc mệnh đề 1:1 của tác giả và không bồi liên từ giải thích.",
+      "locked_vietnamese": "Sau khi giao số hàng phía Mỹ đặt và nhận giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương, tôi nói lời chia tay với hai người sắp lên đường tại Okutama."
+    },
+    {
+      "jp_sentence": "俺達は玄関前で軽く談笑した後、先住民への挨拶周りに向かった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật chuyển cảnh ngắn gọn, giữ nguyên 2 mệnh đề thời gian 1:1, không xé câu hay thêm trạng từ thừa.",
+      "locked_vietnamese": "Sau khi trò chuyện đôi chút trước cửa nhà, chúng tôi đi chào hỏi một vòng các cư dân sống ở đây từ trước."
+    },
+    {
+      "jp_sentence": "実際にメビウス輪グレムリンを作り、サングラスをかけて豊穣魔法迂回詠唱を唱えてみると、確かに輪の中を未知の文字が高速で表示されていくのが見えた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên trật tự chuỗi thao tác thử nghiệm và kết quả quan sát trong một câu hoàn chỉnh đúng nhịp nguyên tác.",
+      "locked_vietnamese": "Khi thực tế làm một Gremlin dải Mobius, đeo kính râm vào rồi thử đọc niệm chú đường vòng ma pháp phì nhiêu, tôi đúng là nhìn thấy những ký tự lạ hiện lên ở tốc độ cao bên trong vòng."
+    },
+    {
+      "jp_sentence": "日本語を書き記しても何の特殊効果も無いように、魔法語もただ書いただけではただの文字に過ぎない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu so sánh tương đồng 2 mệnh đề cân xứng, dịch sát 1:1 đã tự nhiên và rõ nghĩa nên giữ nguyên tuyệt đối.",
+      "locked_vietnamese": "Giống như viết tiếng Nhật ra không tạo nên hiệu ứng đặc biệt nào, ma pháp ngữ nếu chỉ viết ra không thôi thì cũng chỉ là chữ viết bình thường."
+    },
+    {
+      "jp_sentence": "そこまで読んだ俺は資料を放り出しコタツから飛び出し、農業倉庫のスコップを引っ掴み裏山にダッシュした。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Chuỗi hành động ngắn dồn dập miêu tả phản ứng vội vã của Kenshi, giữ nguyên nhịp một câu liền mạch mà không tách nhỏ.",
+      "locked_vietnamese": "Đọc đến đó, tôi quăng tập tài liệu sang một bên, vọt ra khỏi bàn sưởi kotatsu, chộp lấy cái xẻng trong kho nông cụ rồi chạy thẳng lên đồi sau nhà."
+    },
+    {
+      "jp_sentence": "裏山の我が家を木々の隙間から見下ろせる位置に根を下ろしているフヨウは、蜘蛛の魔女を歓迎するために虫系や菌類系魔物を殺す精油散布をオフにしている。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Ngoại lệ Mục 11.2 (Định ngữ nhánh trái dài bổ nghĩa cho danh từ Fuyou): Đưa chủ ngữ Fuyou lên trước cụm định vị nơi cắm rễ theo trật tự nhánh phải của tiếng Việt để câu thanh thoát mà không đổi nghĩa.",
+      "locked_vietnamese": "Trên đồi sau nhà, Fuyou đang cắm rễ ở vị trí nhìn xuống được nhà tôi qua kẽ cây; để chào đón Tri Chu Phù Thủy, con bé đã tắt chế độ rải tinh dầu diệt ma vật hệ côn trùng và hệ nấm."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 3,
+      "jp_sentence": "七つの複眼は昆虫的な無機質さで、感情が読めない機械のようで安心感がある。",
+      "zero_padding_check": "Không thêm thán từ hay phó từ chỉ mức độ trước các tính từ, giữ nguyên 2 vế mô tả và cảm nhận của Kenshi.",
+      "plain_verb_check": "Dùng từ đời thường trực diện (mắt kép, vô hồn, cỗ máy, không đọc được cảm xúc, cảm giác an tâm), không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "25 từ tiếng Việt cho 36 ký tự tiếng Nhật (nằm gọn dưới ngưỡng Length Ceiling 0.88).",
+      "locked_vietnamese": "Bảy con mắt kép mang nét vô hồn của loài côn trùng, trông như cỗ máy không đọc được cảm xúc nên tạo cảm giác an tâm."
+    },
+    {
+      "scene_block_id": 7,
+      "jp_sentence": "フヨウが蜘蛛の魔女を嫌ってしまったら、何かの拍子に癇癪を起こして精油を突然撒いて蜘蛛の魔女を殺しかねない。",
+      "zero_padding_check": "Khóa bẫy たら bằng 'Nếu' (cấm dùng 'hễ'), không dùng từ 'chẳng', không thêm liên từ giải thích thừa.",
+      "plain_verb_check": "Hạ '癇癪を起こして' về từ đơn 'nổi cáu' (tránh thành ngữ 'nổi cơn tam bành'), giữ động từ mộc mạc 'ghét', 'bất ngờ rải', 'giết chết'.",
+      "length_ceiling_target": "29 từ tiếng Việt cho 53 ký tự tiếng Nhật (tỷ lệ tinh gọn ~0.55).",
+      "locked_vietnamese": "Nếu Fuyou ghét Tri Chu Phù Thủy, lỡ lúc nào đó con bé nổi cáu rồi bất ngờ rải tinh dầu thì có nguy cơ giết chết Tri Chu Phù Thủy."
+    },
+    {
+      "scene_block_id": 13,
+      "jp_sentence": "専門家じゃない人が書き記した情報ですらこの量、この難しさなのだから、専門家の知識はもっとヤバそうだ。",
+      "zero_padding_check": "Giữ nguyên 2 mệnh đề nhân quả, không chèn thêm phó từ cường điệu như 'cực kỳ', 'vô cùng'.",
+      "plain_verb_check": "Dịch '書き記した' là 'ghi lại', 'ヤバそうだ' là 'còn căng hơn nhiều' (tránh dùng từ láy 'kinh khủng', 'ghê gớm' khi gốc không có tượng thanh).",
+      "length_ceiling_target": "26 từ tiếng Việt cho 50 ký tự tiếng Nhật (tỷ lệ tinh gọn ~0.52).",
+      "locked_vietnamese": "Ngay cả thông tin do người không chuyên ghi lại mà đã nhiều và khó đến mức này, thì kiến thức của chuyên gia hẳn còn căng hơn nhiều."
+    },
+    {
+      "scene_block_id": 14,
+      "jp_sentence": "オシャレ装飾としての意味ありげな文字ではなく、ちゃんと意味を持ち使い手の役に立ち、しかもカッコイイ魔法文字を刻めるのだ！",
+      "zero_padding_check": "Khóa bẫy しかも bằng 'hơn nữa' (cấm dùng 'vả lại'), giữ đúng cấu trúc phủ định - khẳng định của câu gốc.",
+      "plain_verb_check": "Dùng từ đời thường hiện đại ('trang trí đẹp mắt', 'có ý nghĩa', 'giúp ích cho người dùng', 'ngầu'), không dùng từ hoa mỹ.",
+      "length_ceiling_target": "30 từ tiếng Việt cho 59 ký tự tiếng Nhật (tỷ lệ tinh gọn ~0.51).",
+      "locked_vietnamese": "Không phải kiểu chữ ra vẻ có ẩn ý chỉ để trang trí đẹp mắt, mà tôi có thể khắc những ký tự ma pháp thực sự có ý nghĩa, giúp ích cho người dùng, hơn nữa trông lại còn ngầu!"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

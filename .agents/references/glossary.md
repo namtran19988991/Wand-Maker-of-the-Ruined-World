@@ -83,6 +83,7 @@
 | 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
 | 帰還魔法 | **Ma pháp trở về** | Ma pháp không gian | Ma pháp học từ phái đoàn Mỹ; cho phép cá nhân tức thì quay về điểm đã đánh dấu một chiều từ bất kỳ đâu, tiêu hao 140K ma lực. |
 | 帰還地点設置魔法 | **Ma pháp đặt điểm trở về** | Ma pháp hỗ trợ | Ma pháp đánh dấu vị trí cố định làm điểm đến duy nhất cho Ma pháp trở về. |
+| 存在記号 | **Ký hiệu tồn tại** | Khái niệm ma pháp | Khái niệm ký hiệu đặc thù trong hệ thống ký tự ma pháp vốn không tồn tại trên Trái Đất, rất phức tạp ngay từ việc nắm bắt khái niệm. |
 
 ---
 
@@ -369,3 +370,4 @@
 | シャンタク座流星群 | Mưa sao băng chòm Shantak | Hiện tượng thiên văn | Mưa sao băng ngày 4/4 mang theo ma thạch gây ra thảm họa Gremlin. |
 | 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenshi và em gái Lam Phù Thủy yêu thích. |
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
+| 魔王素材優先獲得権利書 | **Giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương** | Vật phẩm | Văn bản chứng nhận thù lao phía Mỹ trao cho Kenshi sau khi giao hàng, cho phép ưu tiên lựa chọn chiến lợi phẩm thu được khi tiêu diệt Ma Vương. |

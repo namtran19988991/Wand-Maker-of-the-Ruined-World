@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 67,
+  "summary": "Bản dịch Chương 67 bám sát cấu trúc phân đoạn 1:1 (khớp đủ 22 Scene Blocks, không lệch đoạn), giữ chuẩn quy tắc niệm chú, kính ngữ và thuật ngữ liên chương. Có 10 vị trí cần gọt theo Phép Trừ để loại bỏ cụm danh từ hóa hành chính, sửa vài chỗ bám trật tự từ gây ngượng hoặc nhập nhằng bổ nghĩa, hạ cấp từ vựng nâng cấp và cắt từ đệm dư thừa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Chưa đầy một tiếng sau khi tạm biệt hai người vào sáng sớm, một cái bóng khổng lồ tám chân đã đi tới từ phía bên kia màn sương mù lạc lối của Okutama. Một trong tám cái chân đó có đeo giá đỡ cài sẵn cây trượng do tôi chế tác.",
+      "proposed_text": "Chưa đầy một tiếng sau khi tạm biệt hai người vào sáng sớm, một cái bóng khổng lồ tám chân đi tới từ phía bên kia màn sương mù lạc lối của Okutama. Một chân trong số đó đeo giá đỡ cài cây trượng tôi làm.",
+      "reason": "Hạ cấp cụm bị động Hán-Việt \"do tôi chế tác\" về từ đời thường \"tôi làm\" sát với \"俺が作った\"; lược bỏ các từ đệm không có trong gốc (\"đã\", \"tám cái\", \"có\", \"sẵn\").",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ | anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 2,
+      "line_approx": 51,
+      "current_text": "Dù sắp sang hai tuổi nhưng chúng vẫn còn non lắm, thế mà đã biết dùng chân trước xếp các khối đồ chơi trí tuệ cũ của Fuyou truyền lại, hoặc cả ba đứa cùng chơi trò \"thi xem ai nung chảy kim loại nhanh nhất\". Chúng đã biết tư duy về cấu trúc đồ vật và tự đặt luật để chơi với nhau. Khôn cực kỳ.",
+      "proposed_text": "Dù sắp sang hai tuổi nhưng chúng vẫn còn non lắm, thế mà đã biết dùng chân trước xếp các khối đồ chơi trí tuệ của Fuyou để lại, hoặc cả ba đứa cùng chơi trò \"thi xem ai nung chảy kim loại nhanh nhất\". Chúng biết nghĩ về cấu trúc đồ vật và đặt luật để chơi. Khôn cực kỳ.",
+      "reason": "Hạ cấp động từ học thuật \"tư duy\" về từ cơ bản \"nghĩ\" sát với \"考え\", đổi cụm lặp phóng đại \"cũ của Fuyou truyền lại\" (\"フヨウのお下がり\") thành \"của Fuyou để lại\" và cắt từ bồi \"tự\", \"với nhau\".",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 53,
+      "current_text": "Có khi ít lâu nữa chúng sẽ biết nói luôn không chừng, nghĩ mà vừa sợ lại vừa háo hức.",
+      "proposed_text": "Ít lâu nữa có vẻ chúng sẽ biết nói, vừa thấy sợ lại vừa mong chờ.",
+      "reason": "Câu gốc chỉ có 25 ký tự (\"そのうち喋り出しそうで、怖くもあり楽しみでもある\"); cắt bỏ cụm bồi kép \"Có khi ... luôn không chừng, nghĩ mà\" và dịch sát \"楽しみ\" là \"mong chờ\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 83,
+      "current_text": "Tinh dầu của Fuyou chỉ có tác dụng với ma vật nên bất lực trước sâu bọ có sẵn trên Trái Đất. Thành ra việc lần nào cũng phải tự mình bắt sâu hại có vẻ gây phiền phức cho con bé. Dù nhiều lần bị mẹ Hoa Phù Thủy viết thư nhắc nhở phải tự chăm sóc bản thân cho kỹ, con bé vẫn hay lười mà bỏ qua.",
+      "proposed_text": "Tinh dầu của Fuyou chỉ có tác dụng với ma vật nên bất lực trước sâu bọ bản địa Trái Đất. Thành ra lần nào cũng phải tự diệt sâu hại có vẻ rất phiền. Dù thường bị mẹ Hoa Phù Thủy viết thư nhắc phải chăm sóc cho kỹ, con bé vẫn hay trốn việc.",
+      "reason": "Chuẩn hóa \"地球原産の虫\" thành \"sâu bọ bản địa Trái Đất\", loại bỏ cấu trúc dịch máy \"việc ... gây phiền phức cho con bé\" (\"面倒臭いらしい\") và cắt phần bồi từ \"tự ... bản thân\", \"lười mà bỏ qua\" (\"サボりがち\" -> \"hay trốn việc\").",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"việc + động từ\") | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 5,
+      "line_approx": 109,
+      "current_text": "Đi tán tỉnh một bé gái hai tuổi thì đúng là đầu óc có vấn đề. Hơn nữa lại còn là đứa trẻ do chính tay mình đỡ đẻ. Xin đừng vu oan làm mang tiếng xấu cho tôi như vậy.",
+      "proposed_text": "Đi tán tỉnh một bé gái hai tuổi thì đúng là đầu óc có vấn đề. Hơn nữa còn là đứa trẻ chính mình đỡ đẻ. Xin đừng vu oan làm tôi mang tiếng xấu.",
+      "reason": "Sửa cụm lủng củng ngữ pháp tiếng Việt \"làm mang tiếng xấu cho tôi như vậy\" (\"不名誉な言いがかり\") thành \"làm tôi mang tiếng xấu\", đồng thời cắt từ bồi \"lại\", \"do ... tay\" không có trong \"自分が助産師やった子を\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 137,
+      "current_text": "Khi thực tế làm một Gremlin dải Mobius, đeo kính râm vào rồi thử đọc niệm chú đường vòng ma pháp phì nhiêu, tôi đúng là nhìn thấy những ký tự lạ hiện lên ở tốc độ cao bên trong vòng.",
+      "proposed_text": "Tôi làm thật một Gremlin dải Mobius, đeo kính râm vào rồi thử đọc niệm chú đường vòng ma pháp phì nhiêu, thì đúng là thấy những ký tự lạ hiện lên rất nhanh bên trong vòng.",
+      "reason": "Sửa lối dịch bám trật tự phó từ tiếng Nhật gây ngượng ngữ pháp \"Khi thực tế làm...\" (\"実際に...作り\"), \"tôi đúng là nhìn thấy ... ở tốc độ cao\" thành câu thuận tự nhiên \"Tôi làm thật..., thì đúng là thấy ... rất nhanh\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 7,
+      "line_approx": 163,
+      "current_text": "Theo tài liệu, việc dùng kim loại này để viết chữ sẽ giúp thực hiện khả năng kiểm soát ma lực giả lập.",
+      "proposed_text": "Theo tài liệu, dùng kim loại này viết chữ thì có thể kiểm soát ma lực giả lập.",
+      "reason": "Tinh giản cấu trúc danh từ hóa hành chính lê thê \"việc dùng ... để viết chữ sẽ giúp thực hiện khả năng kiểm soát\" (\"書く事によって...コントロールが可能になる\") thành \"dùng ... viết chữ thì có thể kiểm soát\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa) | human-samples.md Mục 9.2 (Ví dụ: \"khả năng bảo trì\" - Tinh giản cấu trúc hành chính khô cứng)"
+    },
+    {
+      "id": 8,
+      "line_approx": 187,
+      "current_text": "Biết ngay mà. Thần chú của con bé đó câu nào nghe cũng hơi ngốc mà.",
+      "proposed_text": "Biết ngay mà. Thần chú của con bé đó câu nào chẳng ngốc.",
+      "reason": "Cắt động từ \"nghe\" và phó từ \"hơi\" tự chêm không có trong \"アイツの呪文、全部アホっぽいもん\" (ngữ cảnh đang nhìn ký hiệu tu từ trên chữ viết), đồng thời bỏ từ \"mà\" bị lặp ở cuối hai câu liên tiếp.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 195,
+      "current_text": "Nội dung trong tài liệu này do một người biết dùng ký tự ma pháp hạng hai đi trên Tàu Đen ghi chép lại giúp. Người đó chỉ lên tàu để bảo trì các ma đạo cụ có khắc ký tự ma pháp, tuy làm công việc bảo trì được nhưng không thể tự viết mới từ con số không. Nói cách khác, người này không phải chuyên gia về ký tự ma pháp.",
+      "proposed_text": "Nội dung trong tài liệu này do một người trình độ hạng hai về ký tự ma pháp trên Tàu Đen ghi lại giúp. Người đó chỉ lên tàu để bảo trì ma đạo cụ có ghi ký tự ma pháp, tuy bảo trì được nhưng không thể viết từ đầu. Nói cách khác, người này không phải chuyên gia về ký tự ma pháp.",
+      "reason": "Đảo lại cụm định ngữ \"một người biết dùng ký tự ma pháp hạng hai\" (\"二線級の魔法文字習得者\") để tránh hiểu nhầm \"ký tự ma pháp hạng hai\"; cắt cụm thừa \"làm công việc\" và rút gọn \"tự viết mới từ con số không\" (\"イチから書く\") thành \"viết từ đầu\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "id": 10,
+      "line_approx": 207,
+      "current_text": "Xác định trước sẽ mất vài tháng để nắm được kiến thức cơ bản về ký tự ma pháp, tôi chuẩn bị một cuốn vở tập viết vốn không đụng tới kể từ thời tiểu học. Tất cả là để tiến thêm một bước với tư cách thợ làm trượng phép. Cứ kiên trì cố gắng từng chút một thôi.",
+      "proposed_text": "Xác định sẽ mất vài tháng để nắm được kiến thức cơ bản về ký tự ma pháp, tôi chuẩn bị cuốn vở tập viết vốn không đụng tới từ thời tiểu học. Là để tiến thêm một bước với tư cách thợ làm trượng phép. Cố gắng từng chút một nào.",
+      "reason": "Cắt từ bồi kịch tính hóa \"Tất cả\" đầu câu 2 (\"魔法杖職人としてのステップアップのためだ\") và rút gọn câu kết 8 chữ \"コツコツ頑張るぜ。\" từ \"Cứ kiên trì cố gắng từng chút một thôi.\" (nhân đôi ý \"コツコツ\" và lệch sắc thái cam chịu) thành \"Cố gắng từng chút một nào.\"",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

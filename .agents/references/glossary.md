@@ -86,6 +86,8 @@
 | 存在記号 | **Ký hiệu tồn tại** | Ngữ pháp ma pháp | Khái niệm ký hiệu không tồn tại trên Trái Đất thuộc hệ thống ngữ pháp của ký tự ma pháp. |
 | 迷いの霧 | **Sương mù lạc lối** | Ma pháp | Ma pháp tạo màn sương diện rộng làm kẻ xâm nhập mất phương hướng, được giăng bao phủ quanh vùng Okutama. |
 | 魔法杖職人 | **thợ rèn trượng phép** | Nghề nghiệp / Danh xưng | Nghề nghiệp chính của nhân vật chính Oori Kenshi, chuyên chế tác và gia công trượng phép. |
+| 魔法陣 (Mahoujin) | **Ma pháp trận** | Kỹ thuật ma pháp | Kỹ thuật phát triển từ ký tự ma pháp do Mỹ nghiên cứu và thực dụng hóa; viết ký tự trên đường tròn khiến ma lực xoay vòng kích hoạt lặp lại cùng một câu chú. |
+| 超越者 (Chouetsusha) | **Người siêu việt** | Chức vị / Nhóm đối tượng | Cách gọi chung các phù thủy và pháp sư sở hữu lượng ma lực và năng lực vượt trội người thường, nhất là tại Mỹ. |
 
 ---
 
@@ -161,6 +163,7 @@
 | クヴァント式魔法圧縮円環 | **Vòng nén ma pháp kiểu Quant** | Cấu trúc trượng phép | Phiên bản một vòng xích Gremlin quấn quanh lõi giúp nén và tăng uy lực ma pháp cho các cây trượng phổ thông. |
 | 魔力計測器 | **Máy đo ma lực** | Khí cụ đo lường | Thiết bị dùng Gremlin màu cấu trúc để hiển thị và đo định lượng lượng ma lực còn lại. |
 | 魔道具 | **ma cụ** | Khí cụ ma pháp | Vật phẩm, dụng cụ ứng dụng ma pháp (dùng gọn là 'ma cụ' thay cho 'ma đạo cụ'). |
+| 汎用杖 (Hanyou-zue) | **Trượng đa dụng** | Trượng phép | Loại trượng phép phổ thông đa năng do Oori Kenshi chế tác và cấp cho sinh viên tốt nghiệp Đại Học Ma Pháp. |
 
 ---
 
@@ -295,6 +298,8 @@
 | 港区中央卸売市場 (竹芝) | **Chợ đầu mối trung ương quận Minato** | Địa danh / Chợ | Đầu mối giao thương lớn của Tokyo mở tại Takeshiba, quận Minato thay thế cho chợ Toyosu đã bị hủy diệt. |
 | アイダホ州 | **Bang Idaho** | Bang của Hoa Kỳ | Bang mang biệt danh Bang Đá Quý của Mỹ; quyền sở hữu các mỏ đá quý tại đây được dùng đổi lấy sự hợp tác của Long Phù Thủy. |
 | キューバ | **Cuba** | Quốc gia / Đảo | Nơi đặt chính phủ lâm thời Mỹ và là địa điểm Giáo sư Ohinata sang du học trao đổi kỹ thuật ký tự ma pháp. |
+| 練馬 (Nerima) | **Quận Nerima** | Địa danh | Quận tại Tokyo thuộc địa bàn quản lý của Tri Chu Phù Thủy. |
+| 横田飛行場 (Yokota Hikoujou) | **Sân bay Yokota** | Địa danh | Sân bay nằm trong địa bàn của Yên Thảo Phù Thủy, được cải tạo thành trang trại bảo tồn và nuôi dưỡng ngựa đua. |
 
 ---
 
@@ -341,6 +346,7 @@
 | 魔力鍛錬棺 | **Quan tài rèn luyện ma lực** | Thiết bị ma pháp | Thiết bị dạng hộp đứng cỡ nhà vệ sinh di động gắn nam châm xung quanh và xoay bằng động cơ dây cót, sản xuất hàng loạt ở Tokyo để người dân rèn luyện ma lực. |
 | 新円 / 旧円 | **yên mới / yên cũ** | Tiền tệ | Hệ thống tiền tệ tái phát hành sau thảm họa Gremlin với tỷ giá 1 yên mới bằng 10 yên cũ. |
 | シローレーカー | **Shirorekha** | Ngôn ngữ học | Đường thẳng nằm ngang nối liền các ký tự trong câu của chữ Devanagari, cũng xuất hiện trong hệ ký tự ma pháp. |
+| 魔力回復薬 (Maryoku Kaifukuyaku) | **Thuốc hồi phục ma lực** | Dược phẩm | Loại thuốc giúp hồi phục ma lực tuy tác dụng phụ nặng nhưng Tokyo đã có được. |
 
 ---
 

@@ -1,0 +1,119 @@
+{
+  "chapter": 68,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, hoàn toàn không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn, đúng chuẩn con người",
+      "mandatory_plain_vietnamese": "giống người, có vẻ giống người",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới, nhất thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "落ちる",
+      "ai_risk_escalation": "sụt giảm thê thảm, tụt dốc thê thảm",
+      "mandatory_plain_vietnamese": "thất thủ, tụt mạnh, giảm mạnh",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "異変",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "biến dị, sự bất thường",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "古寺に巣をかけ終わった蜘蛛の魔女が言うところによると、東京は今領土奪還に動いているのだそうだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật mở đầu mộc mạc có 2 vế rõ ràng. Khóa nguyên số mệnh đề 1:1, không chèn liên từ giải thích thừa.",
+      "locked_vietnamese": "Theo lời Tri Chu Phù Thủy sau khi làm tổ xong ở ngôi chùa cổ, Tokyo hiện đang hành động để tái chiếm lãnh thổ."
+    },
+    {
+      "jp_sentence": "魔力鍛錬によって魔力量が増大し、全てが底上げされた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn 2 vế nêu tiến bộ sức mạnh, khóa 1:1 trực diện, cấm bồi cặp liên từ phân tích lê thê.",
+      "locked_vietnamese": "Nhờ rèn luyện ma lực, lượng ma lực tăng lên, mặt bằng chung đều được nâng cao."
+    },
+    {
+      "jp_sentence": "しかし原理を知らずに使うと事故が怖い。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật đơn ngắn gọn nêu lý do phải học nghiêm túc, giữ đúng 1 câu mộc mạc không giải nghĩa ngầm.",
+      "locked_vietnamese": "Nhưng dùng mà không hiểu nguyên lý thì sợ xảy ra sự cố."
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女の管理地である練馬と、竜の魔女の管理地である武蔵村山・東大和・東村山にかけての領地には、本来足立区と板橋区の奪還を行うはずだった魔術師部隊が着任し領土防衛を引き継いだ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc chứa cụm định ngữ nhánh trái rất dài xếp chồng trước danh từ địa bàn và đội quân ma thuật sư. Đưa chủ ngữ đội quân ma thuật sư lên đầu trước động từ tiếp quản phòng thủ rồi mới liệt kê địa bàn giúp câu tiếng Việt mạch lạc, bảo toàn 100% thông tin.",
+      "locked_vietnamese": "Đội quân ma thuật sư vốn dự kiến tái chiếm quận Adachi và quận Itabashi đã đến nhận nhiệm vụ tiếp quản phòng thủ địa bàn quận Nerima của Tri Chu Phù Thủy cùng khu vực Musashimurayama, Higashiyamato và Higashimurayama của Long Phù Thủy.",
+      "reference": "style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 (Ví dụ: \"二年半かけて解凍しなきゃならん...\" - Đảo trật tự mệnh đề định ngữ nhánh trái)"
+    },
+    {
+      "jp_sentence": "東北と北海道との繋がりを得て、パンデミックのダメージからようやく立ち直り、今度こそ領土奪還を、というところで今度は荒瀧組が攻めてきてまたもや出足を挫かれる。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Chuỗi 4 vế liên tiếp nối bằng thể て và liên dụng hình dài 77 ký tự. Tách làm 2 câu tại điểm ngoặt というところで giúp tách bạch nền chuẩn bị với biến cố Băng Arataki tấn công mà vẫn giữ trọn mạch chơi chữ chặn bước xuất phát.",
+      "locked_vietnamese": "Kết nối được với Tohoku và Hokkaido, vừa gượng dậy khỏi thiệt hại của đại dịch để lần này quyết tâm tái chiếm lãnh thổ. Đúng lúc đó, Băng Arataki lại kéo tới tấn công, một lần nữa chặn bước ngay lúc xuất phát.",
+      "reference": "style-guide.md Mục 11.1 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 15B.1 (Ví dụ: \"社会人になってから...\" - Tách chuỗi thể て dồn dập)"
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女は脚先でモジモジ古寺の床板を引っ掻きながら恥ずかしそうに言ったが、何も恥じる事は無い。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 vế rõ ràng mô tả cử chỉ ngại ngùng của Tri Chu Phù Thủy kèm nhận xét thẳng thắn của Kenshi. Giữ nguyên cấu trúc 1:1 và chỉ dùng từ tượng hình tương ứng với モジモジ.",
+      "locked_vietnamese": "Tri Chu Phù Thủy lúng túng dùng đầu chân cào lên ván sàn ngôi chùa cổ, ngại ngùng nói, nhưng có gì phải xấu hổ đâu."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 10,
+      "jp_sentence": "魔法陣を使って魔法を唱えると、円に沿って魔力が発光しながらグルグル回る。魔力が文字を通るたびに、文字が示す魔法が発動する。つまり、一回呪文を唱えるだけで同じ呪文が魔力が続く限りリピート発動するのだ。",
+      "zero_padding_check": "Giữ nguyên 3 câu giải thích cơ chế kỹ thuật, không bồi thêm cụm chuyển tiếp kiểu 'nói cách khác thì thật đáng kinh ngạc' hay trạng từ nhấn mạnh thừa.",
+      "plain_verb_check": "Dùng động từ đời thường 1:1: niệm ma pháp, phát sáng, xoay vòng vòng (ứng với グルグル), chạy qua ký tự, kích hoạt lặp lại; cấm nâng cấp thành 'tỏa sáng chói lọi' hay 'tuần hoàn bất tận'.",
+      "length_ceiling_target": "59 từ tiếng Việt trên 99 ký tự JP (tỷ lệ ~0.60 <= 0.88).",
+      "locked_vietnamese": "Khi dùng ma pháp trận để niệm ma pháp, ma lực sẽ vừa phát sáng vừa xoay vòng vòng dọc theo hình tròn. Mỗi lần ma lực chạy qua ký tự, ma pháp mà ký tự đó biểu thị sẽ kích hoạt. Tức là chỉ cần niệm chú một lần, cùng một câu chú sẽ kích hoạt lặp lại chừng nào còn ma lực."
+    },
+    {
+      "scene_block_id": 18,
+      "jp_sentence": "「あっそれは合ってます。俺の対人スキル死んでるんで。たぶん自覚無いだけで色々気付いてない事あると思います。でも蜘蛛の魔女さんの事なら分かりますよ。なんでも話して下さい。俺に助けられる事なら力になります」",
+      "zero_padding_check": "Giữ nguyên 6 câu thoại ngắn theo nhịp tự nhiên của Kenshi, chỉ giữ thán từ 'À' ứng với 'あっ', không thêm thán từ đệm hay giải thích tâm lý ngoài bản gốc.",
+      "plain_verb_check": "Dùng khẩu ngữ trực diện: 'chết rồi mà', 'không để ý thật', 'cứ nói ra đi', 'giúp được thì tôi sẽ giúp'; giữ hậu tố kính ngữ 'Tri Chu Phù Thủy-san'.",
+      "length_ceiling_target": "60 từ tiếng Việt trên 98 ký tự JP (tỷ lệ ~0.61 <= 0.88).",
+      "locked_vietnamese": "\"À, cái đó thì đúng đấy. Kỹ năng giao tiếp của tôi chết rồi mà. Chắc là tôi không tự nhận ra thôi chứ cũng có nhiều chuyện không để ý thật. Nhưng chuyện của Tri Chu Phù Thủy-san thì tôi biết đấy. Có gì cô cứ nói ra đi. Việc gì tôi giúp được thì tôi sẽ giúp.\"",
+      "reference": "style-guide.md Mục 9.2 (Giữ hậu tố kính ngữ -san cho danh hiệu Tri Chu Phù Thủy-san)"
+    },
+    {
+      "scene_block_id": 25,
+      "jp_sentence": "「無意識だったんだ。見せつけられてるのかと思った。じゃあ世界一の美少女って言われて無意識に青の魔女の姿に……？　ううっ、脳が焼けそう……」",
+      "zero_padding_check": "Giữ nguyên 4 câu thoại, không dùng tiếng lóng mạng thay cho 見せつけられてる và tránh bẫy 'cõi đời' cho từ 世界.",
+      "plain_verb_check": "Dùng diễn đạt sát gốc đời thường: 'vô thức', 'cố tình khoe cho tôi thấy', 'thiếu nữ đẹp nhất thế giới', 'não tôi sắp cháy mất'.",
+      "length_ceiling_target": "46 từ tiếng Việt trên 68 ký tự JP (tỷ lệ ~0.68 <= 0.88).",
+      "locked_vietnamese": "\"Hóa ra là vô thức à. Tôi cứ tưởng anh cố tình khoe cho tôi thấy chứ. Vậy nghe bảo làm thiếu nữ đẹp nhất thế giới, anh lại vô thức làm thành hình dáng của Lam Phù Thủy sao...? Ư ư, não tôi sắp cháy mất...\""
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

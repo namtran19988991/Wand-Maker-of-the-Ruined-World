@@ -46,7 +46,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 1. **Thuần Phép Trừ:** Chỉ cắt gọn từ thừa, sửa lỗi cú pháp dịch máy hoặc hạ cấp từ vựng; độ dài phải ngắn hơn hoặc bằng `vi_text` (trừ trường hợp sửa lỗi dịch thiếu ý hoặc sai nghĩa nghiêm trọng).
 2. **Không thay thế bằng từ bồi mới:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`.
-3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể, tên nhân vật, thuật ngữ và quy chuẩn kính ngữ/xưng hô (`style_nuances`).
+3. **Giữ nguyên ngôi kể & thực thể của chương:** Giữ nguyên ngôi kể, tên nhân vật, xưng hô và thuật ngữ đã có trong `vi_text` (không kiểm tra lại hay tự đổi theo ý riêng); chỉ rà định dạng đặc thù theo `style_nuances` (niệm chú, ngoặc 『』, ALL CAPS, hậu tố kính ngữ).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.
 
 ---

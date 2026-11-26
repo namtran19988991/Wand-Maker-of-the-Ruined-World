@@ -13,7 +13,7 @@
 | Vai trò | Lệnh được phép thực thi | Lệnh bị cấm tuyệt đối |
 |---|---|---|
 | **Main Agent** | Toàn bộ 11 script bên dưới và `Select-String -Context 1,1` theo đúng pha quy trình. | Không được mở đọc mã nguồn `.py` hoặc đọc toàn bộ file chương cũ. |
-| **Subagent `novel-editor`** | • `linter.py --aligned` (`-al`) & `--audit` (`-a`)<br>• `aligner.py --peek` (cửa sổ hẹp khi lệch đoạn)<br>• `style_extractor.py`<br>• `sample_extractor.py --audit` / `-r` / `-s ... --syntax`<br>• `entity_recorder.py search`<br>• `Select-String -Path "[0-9]*.md" -Context 1,1` | • Mọi script đọc `_jp.txt` hoặc `[số].md` (`context_matcher.py`, `trap_scanner.py`, `aligner.py <jp> <vi>`, `linter.py [số].md`, `preflight_validator.py`)<br>• `sample_extractor.py` theo nhóm bối cảnh `1..4` (tránh nhiễm mẫu)<br>• Các lệnh ghi database (`entity_recorder.py character/relationship/glossary`)<br>• Toàn bộ 3 script `novel-studio`<br>• `linter.py -t` (vi phạm Write-First, Lint-Once) |
+| **Subagent `novel-editor`** | • `linter.py --aligned` (`-al`) & `--audit` (`-a`)<br>• `aligner.py --peek` (cửa sổ hẹp khi lệch đoạn)<br>• `style_extractor.py`<br>• `sample_extractor.py --audit` / `-r` / `-s ... --syntax` | • Mọi script đọc `_jp.txt` hoặc `[số].md` (`context_matcher.py`, `trap_scanner.py`, `aligner.py <jp> <vi>`, `linter.py [số].md`, `preflight_validator.py`)<br>• `sample_extractor.py` theo nhóm bối cảnh `1..5` (tránh nhiễm mẫu)<br>• `entity_recorder.py` (kể cả `search`) & `Select-String` dò các chương `[0-9]*.md` (không kiểm tra lại glossary/relationships)<br>• Toàn bộ 3 script `novel-studio`<br>• `linter.py -t` (vi phạm Write-First, Lint-Once) |
 
 ---
 
@@ -30,7 +30,7 @@
 | **`trap_scanner.py`** | Main Agent | `python -B .agents/skills/novel-translator/scripts/trap_scanner.py .agents/resources/[số]_jp.txt` | Quét độc lập các bẫy từ cấm thực tế có trong văn bản JP (module lõi của Mục 4 `context_matcher`). | So khớp từ gốc JP với các quy tắc động trong `anti-ai-guide.md`. |
 | **`linter.py`** | Theo cờ *(xem Mục 1)* | • **Main Agent:** `[số].md`, `-p <preflight.json>`, `-f <file.txt>`, `-t "câu/từ"`<br>• **Dùng chung:** `-al <aligned.json>` (`--aligned`), `-a <audit.json>` (`--audit`)<br>• **Smart Auto-Detection:** Truyền thẳng file `.json`, script tự nhận diện `aligned`, `preflight` hay `audit`. | Kiểm định cơ học toàn bộ quy tắc động từ `anti-ai-guide.md`, kiểm tra format tiêu đề, dấu câu, trần dung lượng và in QA Checklist 7 tiêu chí. | Tự động phân loại định dạng file đầu vào, nạp regex động không cần bảo trì thủ công. |
 | **`aligner.py`** | Tạo file: Main Agent<br>`--peek`: Dùng chung | • **Tạo song ngữ Literal (Pha 2):** `python -B .../aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].literal.aligned.json`<br>• **Tạo song ngữ Audit (Pha 4):** `python -B .../aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].aligned.json`<br>• **Soi cửa sổ hẹp:** `python -B .../aligner.py --peek [số] --block <id> [--radius 3]` *(hoặc `--line <dòng_vi>`)* | Chia Scene Blocks song ngữ (`Block #0` là tiêu đề chương, `Block #1..N` là thân bài), nhúng `style_nuances` và cảnh báo block lệch đoạn; `--peek` trích xuất tối đa `±5` đoạn quanh vùng lệch để Subagent đối chiếu. | **Cơ chế tách tiêu đề & ngắt block:** Đưa tiêu đề đầu chương vào `Block #0` riêng biệt trước khi gom nhóm `\n\n` (3–5 đoạn/block), giữ nguyên chỉ số dòng gốc. |
-| **`entity_recorder.py`** | `search`: Dùng chung<br>Ghi: Main Agent | • **Tra cứu nhanh:** `.../entity_recorder.py search "<từ khóa>"`<br>• Nhân vật: `.../entity_recorder.py character "<jp>" "<vi>" "<mô tả>"`<br>• Xưng hô: `.../entity_recorder.py relationship "<A>" "<B>" "<xưng>" "<gọi>" "<ghi chú>"`<br>• Thuật ngữ: `.../entity_recorder.py glossary <1-11> "<jp>" "<vi>" "<mô tả>"` | Tra cứu hoặc tự động ghi nhận thực thể mới vào đúng bảng trong `characters.md`, `relationships.md`, `glossary.md`. | Tự động kiểm tra trùng lặp và **khóa cứng cấm dấu gạch chéo `/`** trong cột xưng hô đối thoại. |
+| **`entity_recorder.py`** | Main Agent | • **Tra cứu nhanh:** `.../entity_recorder.py search "<từ khóa>"`<br>• Nhân vật: `.../entity_recorder.py character "<jp>" "<vi>" "<mô tả>"`<br>• Xưng hô: `.../entity_recorder.py relationship "<A>" "<B>" "<xưng>" "<gọi>" "<ghi chú>"`<br>• Thuật ngữ: `.../entity_recorder.py glossary <1-11> "<jp>" "<vi>" "<mô tả>"` | Tra cứu hoặc tự động ghi nhận thực thể mới vào đúng bảng trong `characters.md`, `relationships.md`, `glossary.md`. | Tự động kiểm tra trùng lặp và **khóa cứng cấm dấu gạch chéo `/`** trong cột xưng hô đối thoại. |
 
 ---
 
@@ -57,7 +57,7 @@ python -B .agents/skills/novel-translator/scripts/linter.py -t "cụm từ hoặ
 *Script nạp toàn bộ quy tắc động từ `anti-ai-guide.md` và trả về kết quả `✅ [CLEAN]` hoặc `❌ Phát hiện vi phạm` kèm gợi ý sửa.*
 💡 **Lưu ý trên Windows PowerShell:** Khi kiểm tra câu hoặc truyền tham số có ký tự đặc biệt (`$`) hoặc dấu ngoặc kép lồng nhau, luôn bọc chuỗi cẩn thận trong `'...'` hoặc `"..."` để tránh lỗi shell.
 
-### ⚡ Tra Cứu Nhanh Thực Thể Database (Fast Entity Search — Dùng chung)
+### ⚡ Tra Cứu Nhanh Thực Thể Database (Fast Entity Search — Main Agent)
 Khi cần tra cứu nhanh nhân vật, quan hệ xưng hô hoặc thuật ngữ trong toàn bộ 3 database (`characters.md`, `relationships.md`, `glossary.md`) mà không mở đọc file gốc:
 ```bash
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "từ khóa JP hoặc VI"
@@ -90,7 +90,7 @@ Khi Main Agent cần kiểm tra đồng thời nhiều câu/cụm từ tiếng V
 python -B .agents/skills/novel-translator/scripts/linter.py -f danh_sach_cau.txt
 ```
 
-### ⚡ Tra Cứu Tiền Lệ Từ Các Chương Trước (Cross-Chapter Search — Dùng chung)
+### ⚡ Tra Cứu Tiền Lệ Từ Các Chương Trước (Cross-Chapter Search — Main Agent)
 Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước mà **tuyệt đối không đọc toàn bộ file chương**:
 ```powershell
 Select-String -Path "[0-9]*.md" -Pattern "cụm từ cần tra" -Context 1,1

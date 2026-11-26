@@ -11,7 +11,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 
 ---
 
-## PHA 1: Tra Cứu, Khóa Ngữ Cảnh & Kích Hoạt Tư Duy (Context, Style & Pre-flight Priming)
+## PHA 1: Tra Cứu Ngữ Cảnh, Tạo Bản Nghĩa Đen `.literal.md` & Copy Cơ Học Sang `[số].md`
 
 1. **Xác định nguồn nguyên tác & Trích xuất ngữ cảnh tự động (Pre-flight Context Matcher):**
    - Xác định số thứ tự chương đang dịch.
@@ -33,77 +33,67 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 2. **Khóa chính sách phong cách & Cẩm nang biên tập:**
    - Cẩm nang phong cách đặc thù đã được tích hợp tự động vào Mục 5 của `context_matcher.py` kèm Bảng chỉ mục 10 quy chuẩn. Khi cần tra cứu chi tiết bất kỳ mục nào (như Mục 8 Diction Policy, Mục 10 Tên nhân vật, Mục 9 Kính ngữ, Mục 3 Lời dẫn chuyện), AI chạy ngay lệnh CLI:
      `python -B .agents/skills/novel-translator/scripts/style_extractor.py [số mục]` (ví dụ: `style_extractor.py 8 10`) thay vì mở đọc toàn bộ file `style-guide.md` 150 dòng.
-   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi kiểm định bản dịch hoặc preflight, bắt buộc tuân thủ nguyên tắc **Ghi File Trước — Kiểm Định Sau**: viết hoàn chỉnh ra file (`.preflight.json`, `[số].md`, `.audit.json`) rồi chạy `linter.py` trên file đó để quét toàn bộ một lần; tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại trước khi ghi file.
+   - Danh sách bẫy từ cấm thực tế trong chương đã được `context_matcher.py` trích xuất tự động tại Mục 4 (từ cơ sở dữ liệu `.agents/references/anti-ai-guide.md`). Khi kiểm định bản dịch hoặc preflight, bắt buộc tuân thủ nguyên tắc **Literal-First, Ghi File Trước — Kiểm Định Sau**: xuất bản nghĩa đen 1:1 ra `.literal.md`, copy sang `[số].md`, chạy `aligner.py` & `linter.py --aligned` trước khi lập `.preflight.json`, rồi chỉ dùng `edit_file` sửa các điểm cần sửa trên `[số].md` và chạy `linter.py` một lần; tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại.
    - **Cơ chế Fallback đọc tài liệu liên quan:** Chỉ mở đọc trực tiếp các tài liệu tham chiếu (`style-guide.md`, `anti-ai-guide.md`, `relationships.md`, `characters.md`, `glossary.md`) khi **không thể thực thi qua script** (script lỗi/crash) hoặc khi phát hiện nghi vấn script bị sót thông tin/thực thể trong bối cảnh chương. Khi có phát sinh đọc tài liệu, bắt buộc phải báo cáo lý do ở Báo cáo hoàn tất (Pha 5).
    - **Cơ chế tìm kiếm nội dung liên quan từ các chương trước (Cross-Chapter Search):** Khi cần tra cứu tiền lệ, cách chuyển ngữ một cụm từ đặc thù hoặc kiểm tra xưng hô ở các chương trước, AI **được phép sử dụng lệnh tìm kiếm CLI** (ví dụ: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"` hoặc lệnh shell tìm kiếm có giới hạn ngữ cảnh như `Select-String -Path "[0-9]*.md" -Pattern "<từ khóa>" -Context 1,1`). Tuyệt đối **không mở đọc toàn bộ file chương** (tránh tràn context window và lãng phí token).
    - Nếu trong chương xuất hiện thực thể mới chưa có trong từ điển: Tạm ghi nhận để cập nhật tự động ở Pha 5 bằng `entity_recorder.py`.
 
-3. **Kích hoạt Giao thức Suy nghĩ sâu & Khóa mục tiêu khớp gốc (Deep Thinking Protocol in `<thought>`):**
-   - **Quy tắc bất biến (Default 1:1 Fidelity):** Luôn lấy việc bảo toàn chuẩn ngữ nghĩa và nhịp điệu câu của bản gốc làm ưu tiên số 1; chỉ biến tấu khi câu dịch sát nghĩa gây đơ cứng/translationese trong tiếng Việt; tuyệt đối không dùng `human-samples.md` để tô vẽ, phóng tác làm xa rời nguyên tác.
-   - **Thực thi Giai đoạn 1 & 2 của Giao thức Suy nghĩ sâu trong `<thought>`:**
-     * **Quét động Bảng Điều Hướng & Trích xuất bài mẫu qua Script:** 
-        1. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -l` (hoặc `--list`) để nhận diện các nhóm bối cảnh trong chương.
-        2. Gọi lệnh `python -B .agents/skills/novel-translator/scripts/sample_extractor.py [danh sách số nhóm]` (hoặc dùng cờ `-s` để nạp đích danh mục bài mẫu, ví dụ: `-s 1 12`) để trích xuất trực tiếp bài mẫu tương ứng vào context.
-        3. **Khóa mục đích tham khảo `human-samples.md` (Syntax & Diction Anchoring):**
-           - *Kỹ thuật được học:* Thoát bẫy dịch từng chữ đơ cứng, chọn từ ngữ đời thường mộc mạc và đảo trật tự vế câu cho thuận tiếng Việt.
-           - *Chốt chặn Zero-Modification:* Nếu câu gốc dịch sát nghĩa 1:1 đã đúng ngữ pháp, tự nhiên và dễ hiểu -> **BẮT BUỘC GIỮ NGUYÊN 1:1, CẤM BIẾN TẤU**.
-           - *Chốt chặn cách ly biểu cảm:* Tuyệt đối không sao chép các từ lóng cá biệt hay biểu cảm bột phát từ bài mẫu áp vào các câu trần thuật hoặc nhân vật khác khi nguyên tác không có yếu tố tương đương.
-     * **Lập ma trận bẫy dịch máy & Chốt chặn từ cấm:** Dựa vào Mục 4 của `context_matcher.py`, liệt kê các từ/cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3); khóa trước phương án dịch mộc mạc đời thường.
+3. **Xuất Bản Dịch Nghĩa Đen Tuyệt Đối (`.agents/resources/[số].literal.md`) & Copy Cơ Học Sang `[số].md`:**
+   - Gọi `sample_extractor.py -l` và ưu tiên `sample_extractor.py [nhóm] --syntax` (hoặc `-s ... --syntax`) để chỉ nạp phần phân tích kỹ thuật gọt câu, tiết kiệm token và tránh nhiễm mẫu (chỉ áp dụng khi câu 1:1 thực sự bị lỗi; cấm tô vẽ hay sao chép từ lóng/biểu cảm cá biệt).
+   - Dùng `write_file` xuất toàn bộ chương theo chuẩn **Nghĩa đen 1:1 tuyệt đối** vào `.agents/resources/[số].literal.md`:
+     * Dịch sát từng từ, giữ nguyên 100% số đoạn, số câu, số lượng mệnh đề và trật tự câu gốc (không đảo câu, không thêm từ nối, không tô vẽ, không dùng từ láy nếu gốc không có `オノマトペ`).
+     * Chỉ áp dụng đúng **tên riêng, thuật ngữ và bảng xưng hô chuẩn** từ `context_matcher.py`, quy chuẩn dấu câu (`""`, `()`, `...`, bỏ `『』` không định danh, chuyển cảnh `* * *`) và tiêu đề chuẩn `# Chương [số]: [Tên chương]`.
+   - Copy cơ học bản nghĩa đen sang `[số].md` (0 token):
+     ```powershell
+     Copy-Item .agents/resources/[số].literal.md [số].md -Force
+     ```
 
-4. **Tạo Cổng Tiền Kiểm Tư Duy Bắt Buộc (`.agents/resources/[số].preflight.json`) & Chạy Script Thẩm Định (Prerequisite Gate):**
-   - Để ngăn ngừa tuyệt đối việc bỏ sót hoặc làm lướt Giao thức Suy nghĩ sâu, Main Agent **bắt buộc phải xuất ra file `.agents/resources/[số].preflight.json`** tuân thủ schema `.agents/skills/novel-translator/scripts/preflight-schema.json`.
-   - File này ghi nhận cụ thể theo 3 cấp độ dung lượng chương:
-     * **Chương ngắn (< 2.500 ký tự JP):** Tối thiểu 1–3 bẫy từ cấm thực tế, tối thiểu 2 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 2 câu phẫu thuật 5-Question Drill.
-     * **Chương tiêu chuẩn (2.500 – 5.000 ký tự JP):** Tối thiểu 3–5 bẫy từ cấm thực tế, tối thiểu 4 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
-     * **Chương dài (> 5.000 ký tự JP):** Tối thiểu 5–7 bẫy từ cấm thực tế, tối thiểu 6 câu khóa nhịp cú pháp (syntactic_rhythm_locks) và 3 câu phẫu thuật 5-Question Drill.
-     * **Quy chuẩn danh mục Khóa Nhịp Cú Pháp (syntactic_rhythm_locks theo ngưỡng 2 - 4 - 6):** Bắt buộc có ít nhất 1 câu clause_parity_lock (khóa nguyên số lượng mệnh đề 1:1, cấm tự chèn cặp liên từ phân tích). Các câu thuộc 3 ngoại lệ (special_structure_exception theo Mục 11) chỉ khai báo khi chương thực tế có xuất hiện; nếu không có ngoại lệ nào, toàn bộ 2 - 4 - 6 câu đều là clause_parity_lock.
-     * Danh sách bẫy bắt buộc phải khớp với các bẫy thực tế do `context_matcher.py` quét ra (Mục 4), cấm bịa từ ngoài bối cảnh; mỗi bẫy ghi rõ phương án dịch mộc mạc đã khóa (`mandatory_plain_vietnamese`).
-     * Mỗi câu phẫu thuật ghi rõ phân tích 5 câu hỏi và câu dịch chốt (`locked_vietnamese`). **Quy tắc bắt buộc cho `locked_vietnamese`:** Phải được dẫn xuất trực tiếp từ `[Bản Thô 1:1]`. Nếu bản dịch thô sát nghĩa 1:1 đã đúng ngữ pháp tiếng Việt thì bắt buộc giữ nguyên làm `locked_vietnamese`; tuyệt đối không đưa câu văn đã qua "nhuận sắc/tô vẽ" vào `preflight.json`.
-     * **Quy chuẩn trường `reference` (Dẫn chiếu mẫu & quy chuẩn tương tự `audit.json`):** Trong cả `syntactic_rhythm_locks` và `key_sentences_drill`, nếu câu văn có tham khảo quy chuẩn từ `style-guide.md` hoặc bài mẫu từ `human-samples.md` (đặc biệt bắt buộc với `special_structure_exception`), phải bổ sung trường `"reference"` ghi rõ nguồn tương tự `audit.json`: `style-guide.md Mục X.Y (...) | human-samples.md Mục X.Y (Ví dụ: "..." - <tên kỹ thuật>)`.
-     * Cam kết tuân thủ trần dung lượng và nguyên tắc không nâng cấp động từ/tính từ.
-   - **Chốt chặn tiền kiểm cơ học (Prerequisite Gate):** Gọi lệnh kiểm định:
+---
+
+## PHA 2: Căn Chỉnh Song Ngữ Literal, Đối Chiếu Thinking & Xác Thực Cổng Tiền Kiểm (`.preflight.json`)
+
+1. **Tạo file song ngữ `JP – Literal` và quét Radar cơ học:**
+   Chạy `aligner.py` và `linter.py --aligned` ngay trên bản copy literal vừa tạo:
+   ```powershell
+   python -B .agents/skills/novel-translator/scripts/aligner.py .agents/resources/[số]_jp.txt [số].md .agents/resources/[số].literal.aligned.json
+   python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].literal.aligned.json
+   ```
+   - `aligner.py` ghép từng cặp `jp_text – vi_text` (literal) cạnh nhau theo từng Scene Block vào **1 file duy nhất** (`.literal.aligned.json`) và cảnh báo ngay nếu bị lệch số đoạn.
+   - `linter.py --aligned` chỉ điểm toàn bộ từ cấm, lỗi định dạng và các đoạn vượt trần dung lượng ngay trên bản literal.
+
+2. **Đọc 1 File Song Ngữ & Khóa Cổng Tiền Kiểm Tư Duy (`.agents/resources/[số].preflight.json`):**
+   - Trong `<thought>`, Main Agent **chỉ đọc duy nhất `.agents/resources/[số].literal.aligned.json`** để đối chiếu trực diện từng Scene Block (`jp_text` ngay trên `vi_text`), tránh hoàn toàn rủi ro lệch dòng giữa 2 file rời.
+   - Lập `.agents/resources/[số].preflight.json` tuân thủ schema `.agents/skills/novel-translator/scripts/preflight-schema.json` làm **cổng neo chuẩn tư duy** theo 3 cấp độ dung lượng chương:
+     * **Chương ngắn (< 2.500 ký tự JP):** Tối thiểu 1–3 bẫy từ cấm thực tế, 2 `syntactic_rhythm_locks` và 2 `key_sentences_drill`.
+     * **Chương tiêu chuẩn (2.500 – 5.000 ký tự JP):** Tối thiểu 3–5 bẫy từ cấm thực tế, 4 `syntactic_rhythm_locks` và 3 `key_sentences_drill`.
+     * **Chương dài (> 5.000 ký tự JP):** Tối thiểu 5–7 bẫy từ cấm thực tế, 6 `syntactic_rhythm_locks` và 3 `key_sentences_drill`.
+     * Trong `syntactic_rhythm_locks`: bắt buộc có ít nhất 1 `clause_parity_lock`; các `special_structure_exception` (theo Mục 11) chỉ khai báo khi chương thực tế có ngoại lệ.
+     * Danh sách bẫy phải khớp các bẫy thực tế từ `context_matcher.py` (Mục 4).
+     * Mỗi `key_sentences_drill` lấy `[Bản Nghĩa Đen]` trong `.literal.aligned.json` làm mỏ neo đối chiếu qua 5 Câu Hỏi Kiểm Toán để chốt `locked_vietnamese` (nếu bản literal đã đúng ngữ pháp và rõ nghĩa thì bắt buộc giữ nguyên làm `locked_vietnamese`; bổ sung `reference` khi tham khảo `style-guide.md` / `human-samples.md`).
+   - **Chốt chặn tiền kiểm cơ học (Prerequisite Gate):**
      ```bash
      python -B .agents/skills/novel-translator/scripts/preflight_validator.py .agents/resources/[số].preflight.json
      ```
-     Chỉ khi validator trả về `[SUCCESS] Báo cáo tiền kiểm hợp lệ!`, Main Agent mới được phép bước vào Pha 2.
+     Chỉ khi validator trả về `[SUCCESS] 0 lỗi!` thì Main Agent mới được phép bước vào Pha 3.
 
 ---
 
-## PHA 2: Chuyển Ngữ Tinh Gọn Sát Gốc 1:1 (Direct Drafting)
-
-1. **Nguyên tắc chuyển ngữ:**
-   - Dịch tuần tự từng đoạn, bảo toàn 100% cấu trúc đoạn văn của nguyên tác.
-   - Bám sát nhân vật, danh xưng, đại từ đã được khóa ở Pha 1.
-   - **Triệt tiêu thói quen tự ý thêm thắt:** Dịch thẳng, mộc mạc theo nghĩa đen trước. Tuyệt đối không thêm trạng từ nhấn mạnh, tính từ tu từ hay từ nối chuyển tiếp nếu tiếng Nhật không có từ loại tương đương.
-   - **Thực thi Phễu chuyển ngữ 2 bước trong `<thought>`:**
-     Đối với các câu thoại quan trọng, độc thoại và miêu tả chính, viết rõ 3 dòng mỏ neo:
-     * `[Gốc JP]`: *(câu tiếng Nhật)*
-     * `[Bản Thô 1:1]`: *(dịch thô sát nghĩa từng từ, không thêm thắt)*
-     * `[Kiểm toán & Chốt]`: Áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng. Nếu `[Bản Thô 1:1]` đã rõ nghĩa và đúng ngữ pháp tiếng Việt -> **CHỐT LUÔN BẢN THÔ 1:1, CẤM TÔ VẼ**.
-   - **Áp dụng chính xác các câu đã khóa:** Bắt buộc áp dụng nguyên văn các câu `locked_vietnamese` từ `.agents/resources/[số].preflight.json` vào các vị trí tương ứng trong bản dịch.
-
----
-
-## PHA 3: Cắt Gọt Từ Bồi & Tự Thẩm Định Âm Tính (Zero-Padding Strip & Pre-write Pass)
+## PHA 3: Chỉnh Sửa Có Chủ Đích Bằng `edit_file` & Cắt Gọt Phép Trừ (Targeted Edit Pass)
 
 > [!IMPORTANT]
-> **PHA CỦA PHÉP TRỪ (SUBTRACTIVE EDITING):**
-> Pha này KHÔNG PHẢI là pha "nhuận sắc" hay "viết lại cho hay". Đây là pha **Phẫu thuật cắt bỏ từ thừa (Pruning Pass)** để đưa câu văn trở về trạng thái mộc mạc, gãy gọn và sát gốc nhất.
+> **PHA CỦA CHỈNH SỬA CÓ CHỦ ĐÍCH (TARGETED `edit_file` ONLY — KHÔNG VIẾT LẠI TOÀN FILE):**
+> Tuyệt đối không dùng `write_file` viết lại toàn bộ `[số].md`. Các câu trong `.literal.md` đã đúng ngữ pháp, đủ nội dung và ngắn gọn bắt buộc phải được **giữ nguyên cơ học 100%**.
 
-- **Tuân thủ nguyên tắc:** Áp dụng triệt để Giao thức Bảo toàn nguyên tác tại `.agents/rules/02-anti-ai-style.md`.
-- **Phẫu thuật cắt bỏ từ bồi (Zero-Padding Strip):**
-  - Quét và xóa 100% các thán từ đầu/cuối câu, các phó từ chỉ mức độ, các liên từ/trạng từ chuyển tiếp hoặc từ đệm cảm xúc (tuân thủ danh mục bài trừ tại Bảng 1 của `anti-ai-guide.md`) nếu câu tiếng Nhật tương ứng không có mặt chữ tương đương.
-  - Hạ cấp toàn bộ các động từ/tính từ Hán-Việt bóng bẩy về lại từ đời thường cơ bản nhất tương ứng 1:1 với từ gốc tiếng Nhật (tuân thủ Bảng 3 của `anti-ai-guide.md`).
-- **Bảo toàn cấu trúc mệnh đề & Khóa nhịp ngắt (Clause Mirroring Check):**
-  - Giữ nguyên nhịp ngắt câu của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả**.
-  - **Hạn chế cặp liên từ:** Ưu tiên bảo toàn mạch trần thuật tự nhiên; chỉ sử dụng cặp liên từ khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua lệnh: `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
-  - Không lạm dụng kỹ thuật ngắt nhịp của `human-samples.md` để phá vỡ cấu trúc câu và sự liền mạch của nguyên tác.
-- **Kiểm soát từ láy & khẩu ngữ:** Rà soát toàn bộ các từ láy xuất hiện trong bản nháp. Nếu câu gốc tiếng Nhật tại vị trí đó không có từ tượng thanh/tượng hình (`オノマトペ`) -> **BẮT BUỘC XÓA TỪ LÁY, đổi về từ đơn**.
-- **Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
-  - Tự rà soát từ cấm trong `<thought>` dựa trên bảng bẫy của `context_matcher.py`, **tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại trước khi ghi file**.
-- **Xuất file chương:** Dùng công cụ `write_file` lưu thẳng bản dịch hoàn thiện vào file `[số].md` tại thư mục gốc workspace trước khi chạy Linter.
-  - Tiêu đề đầu file bắt buộc: `# Chương [số]: [Tên chương]` (chỉ viết hoa chữ cái đầu và danh từ riêng).
-  - Giữa các đoạn văn cách nhau đúng 1 dòng trống.
+- **Nguyên tắc sửa trực tiếp lên `[số].md` (Cách A):**
+  1. Đọc rà từng Scene Block trong `.agents/resources/[số].literal.aligned.json` trong `<thought>`, vận dụng Phễu 5 Câu Hỏi Kiểm Toán tại `.agents/rules/02-anti-ai-style.md`.
+  2. Chỉ dùng `edit_file` sửa trực tiếp vào `[số].md` (lấy trực tiếp `vi_text` từ `.literal.aligned.json` làm `Target`, tuyệt đối không `read_file` lại toàn bộ `[số].md`) cho **tất cả các câu thực sự cần sửa**, gồm 3 nhóm:
+     - **Nhóm 1 (Đã khóa trong preflight):** Áp dụng nguyên văn các câu `locked_vietnamese` từ `.agents/resources/[số].preflight.json` (nếu có thay đổi so với bản literal).
+     - **Nhóm 2 (Vi phạm cơ học):** Sửa triệt để mọi câu bị `linter.py --aligned` cảnh báo từ cấm, lỗi dấu câu hoặc vượt trần dung lượng (`Length Ceiling > 0.88`).
+     - **Nhóm 3 (Lỗi word-by-word ngoài preflight):** Sửa các câu ngoài `.preflight.json` nếu đối chiếu cặp `JP – Literal` thấy rõ đang sai ngữ pháp tiếng Việt, tối nghĩa, lặp từ vụng về hoặc khô cứng theo chuẩn `style-guide.md` Mục 11 & `human-samples.md` (Mục 17, 18, 19) — luôn bảo toàn 100% ý gốc, không tô vẽ.
+  3. **Kiểm soát Phép Trừ & Mạch đoạn:**
+     - Xóa 100% thán từ/phó từ/liên từ bồi thừa, hạ cấp từ Hán-Việt bóng bẩy về đời thường, xóa từ láy tự bịa khi JP không có `オノマトペ`.
+     - Kiểm tra lại cụm 3–5 đoạn quanh mỗi vị trí vừa `edit_file` để bảo đảm liền mạch tự nhiên; mọi câu literal đã đạt chuẩn 1:1 còn lại **tuyệt đối không đụng vào**.
+     - Không gọi `linter.py -t` lặp đi lặp lại trước khi hoàn tất sửa; sửa xong toàn bộ mới chạy `linter.py [số].md` ở Pha 4.
 
 ---
 

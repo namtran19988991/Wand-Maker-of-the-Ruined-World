@@ -48,7 +48,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     """Kiểm tra toàn diện file preflight JSON với cơ chế quét bẫy động (Hướng 2)."""
     if not preflight_path.exists():
         print(f"❌ [ERROR] Không tìm thấy file tiền kiểm tư duy: {preflight_path}")
-        print("💡 Main Agent bắt buộc phải tạo file .agents/resources/[số].preflight.json ở cuối Pha 1!")
+        print("💡 Main Agent bắt buộc phải tạo file .agents/resources/[số].preflight.json ở cuối Pha 2!")
         return False
 
     try:
@@ -250,7 +250,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         print(f"❌ [FAILED] File tiền kiểm tư duy CHƯA ĐẠT CHUẨN ({len(errors)} lỗi phát hiện):\n")
         for err in errors:
             print(f"  • {err}")
-        print("\n💡 Main Agent bắt buộc phải bổ sung và sửa toàn bộ lỗi trên trước khi bắt đầu Pha 2!")
+        print("\n💡 Main Agent bắt buộc phải bổ sung và sửa toàn bộ lỗi trên trước khi bắt đầu Pha 3 (Targeted Edit)!")
         print("=" * 80)
         return False
     else:
@@ -259,7 +259,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             for w in warnings:
                 print(f"  • {w}")
         print("✅ [SUCCESS] 0 lỗi! File tiền kiểm tư duy hoàn toàn hợp lệ và đạt chuẩn nghiêm ngặt!")
-        print("👉 Main Agent được phép tiến hành Pha 2 (Dịch bản thô theo các câu đã khóa).")
+        print("👉 Main Agent được phép tiến hành Pha 3 (Chỉnh sửa có chủ đích bằng edit_file lên [số].md).")
         print("=" * 80)
         return True
 

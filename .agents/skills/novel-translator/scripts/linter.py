@@ -14,6 +14,8 @@ import os
 # Ngan chan tao bytecode cache (.pyc va __pycache__)
 sys.dont_write_bytecode = True
 os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+import io
+import contextlib
 import json
 import re
 from pathlib import Path
@@ -235,13 +237,16 @@ def lint_file(file_path: Path, workspace_root: Path):
                 errors.append((
                     1, lines[0] if lines else "",
                     f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: Thiếu file tiền kiểm tư duy '{ch_num}.preflight.json'",
-                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi xuất bản dịch!"
+                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 3 (Targeted Edit)!"
                 ))
             else:
                 try:
                     from preflight_validator import validate_preflight
                     # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
-                    if not validate_preflight(preflight_file, workspace_root):
+                    buf = io.StringIO()
+                    with contextlib.redirect_stdout(buf):
+                        is_preflight_valid = validate_preflight(preflight_file, workspace_root)
+                    if not is_preflight_valid:
                         preflight_ok = False
                         errors.append((
                             1, lines[0] if lines else "",
@@ -543,12 +548,17 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     print("=" * 80)
 
     if nuances:
-        print("⚡ LƯU Ý QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (Subagent & Main Agent bắt buộc tuân thủ):")
-        for n_item in nuances:
-            print(f"  • {n_item.get('title', '')}:")
-            for r_line in n_item.get('rules', []):
-                print(f"    - {r_line}")
-        print("-" * 80)
+        if ".literal." in aligned_path.name.lower():
+            titles = ", ".join(n_item.get("title", "") for n_item in nuances if n_item.get("title"))
+            print(f"⚡ QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (rút gọn vì đã nạp ở Pha 1): {titles}")
+            print("-" * 80)
+        else:
+            print("⚡ LƯU Ý QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (Subagent & Main Agent bắt buộc tuân thủ):")
+            for n_item in nuances:
+                print(f"  • {n_item.get('title', '')}:")
+                for r_line in n_item.get('rules', []):
+                    print(f"    - {r_line}")
+            print("-" * 80)
 
     if errors:
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm / dấu câu bắt buộc phải sửa:\n")
@@ -652,7 +662,7 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm trong các câu khóa:\n")
         for err in errors:
             print(f"  • {err}")
-        print("\n💡 Hãy sửa các câu khóa trong preflight.json trước khi bước vào Pha 2!")
+        print("\n💡 Hãy sửa các câu khóa trong preflight.json trước khi bước vào Pha 3!")
         print("=" * 80)
         return False
     else:

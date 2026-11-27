@@ -78,7 +78,7 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
      Đối với các câu thoại quan trọng, độc thoại và miêu tả chính, viết rõ 3 dòng mỏ neo:
      * `[Gốc JP]`: *(câu tiếng Nhật)*
      * `[Bản Thô 1:1]`: *(dịch thô sát nghĩa từng từ, không thêm thắt)*
-     * `[Kiểm toán & Chốt]`: Áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng. Chỉ chốt luôn `[Bản Thô 1:1]` khi câu đã **đủ sắc thái gốc, đọc tự nhiên bằng tiếng Việt, hợp ngữ cảnh với chủ thể và sạch vết dịch máy**. Nếu cụm từ bị ghép gượng, thiếu từ nối ngữ pháp hoặc gặp từ đa nghĩa/quán dụng ngữ bị tối nghĩa theo nghĩa đen ➔ chuyển đúng nghĩa cụm từ tương đương bằng từ thuần Việt phổ thông mà không thêm chi tiết ngoài gốc.
+     * `[Định vị ngữ cảnh & Kiểm toán & Chốt]`: Quét nhanh 3 tín hiệu khách quan ngay trên câu gốc (mục đích phát ngôn của đoạn/câu, bằng chứng mặt chữ nguyên tác, chủ thể & quan hệ giao tiếp) để định vị đúng tầng từ vựng tương ứng 1:1 — không cố định cứng vài loại ngữ cảnh và tuyệt đối không mượn cớ ngữ cảnh để thêm từ tô vẽ. Sau đó áp dụng 5 câu hỏi kiểm toán để chốt câu cuối cùng: cân bằng 2 chiều (chống nâng cấp bóng bẩy và chống hạ cấp suồng sã quá đà ở ngữ cảnh trung tính/kỹ thuật), chỉ chốt luôn `[Bản Thô 1:1]` khi câu đã **đủ sắc thái gốc, đọc tự nhiên bằng tiếng Việt, hợp ngữ cảnh với chủ thể và sạch vết dịch máy**. Nếu cụm từ bị ghép gượng, thiếu từ nối ngữ pháp hoặc gặp từ đa nghĩa/quán dụng ngữ bị tối nghĩa theo nghĩa đen ➔ chuyển đúng nghĩa cụm từ tương đương bằng từ thuần Việt phổ thông đúng tầng sắc thái mà không thêm chi tiết ngoài gốc.
    - **Áp dụng chính xác các câu đã khóa:** Bắt buộc áp dụng nguyên văn các câu `locked_vietnamese` từ `.agents/resources/[số].preflight.json` vào các vị trí tương ứng trong bản dịch.
 
 ---
@@ -90,16 +90,19 @@ Mỗi khi người dùng gửi một chương truyện yêu cầu dịch hoặc 
 > Pha này KHÔNG PHẢI là pha "nhuận sắc" hay "ép nén ngắn nhất có thể". Đây là pha **kiểm tra song song hai đầu**: vừa cắt bỏ từ bồi không có đối ứng trong bản gốc, vừa bảo vệ **Sàn bảo toàn thông tin & Độ tự nhiên tiếng Việt** (tuyệt đối không nén chữ quá tay làm gãy nghĩa hoặc xóa từ chức năng bắt buộc).
 
 - **Tuân thủ nguyên tắc:** Áp dụng triệt để Giao thức Bảo toàn nguyên tác và Ranh giới Biến tấu Hợp lệ tại `.agents/rules/02-anti-ai-style.md`.
-- **Phẫu thuật cắt từ thừa đúng chuẩn:**
+- **Phẫu thuật cắt từ thừa & Cân bằng tầng từ vựng:**
   - Chỉ cắt bỏ các thán từ, phó từ phóng đại mức độ, liên từ chuyển tiếp hoặc giải thích ngầm (tuân thủ Bảng 1 của `anti-ai-guide.md`) khi không có đối ứng ngữ nghĩa trong gốc và việc bỏ đi không làm mất thông tin hay gãy ngữ pháp tiếng Việt. Tuyệt đối không lược bỏ các từ chức năng thể hiện quan hệ điều kiện, giả định, sở hữu hoặc từ nối bắt buộc giữa danh từ và mệnh đề bổ nghĩa.
-  - Hạ cấp toàn bộ các động từ/tính từ Hán-Việt bóng bẩy về lại từ đời thường cơ bản tương ứng với nguyên tác (tuân thủ Bảng 3 của `anti-ai-guide.md`).
+  - Cân bằng 2 chiều về từ vựng: hạ cấp toàn bộ các động từ/tính từ Hán-Việt bóng bẩy về lại từ phổ thông tương ứng với nguyên tác (tuân thủ Bảng 3 của `anti-ai-guide.md`), đồng thời chỉnh lại những chỗ tự ý hạ cấp thành tiếng lóng hay khẩu ngữ suồng sã quá đà trong các đoạn có sắc thái trung tính/kỹ thuật (tra cứu chi tiết qua `style_extractor.py 8`).
 - **Bảo toàn cấu trúc mệnh đề & Khóa nhịp ngắt (Clause Mirroring Check):**
   - Giữ nguyên nhịp ngắt câu và nhịp dấu phẩy của tác giả. Chỉ tách câu khi câu ghép tiếng Nhật quá dài gây sai ngữ pháp tiếng Việt; **tuyệt đối không tự ý thêm từ nối để gộp các câu đơn ngắn của tác giả hoặc thay dấu phẩy ngắt vế bằng liên từ nối đơn khi giữ dấu phẩy vẫn rõ nghĩa**.
   - **Hạn chế cặp liên từ & liên từ đơn tự chêm:** Ưu tiên bảo toàn mạch trần thuật và nhịp ngắt dấu phẩy tự nhiên; chỉ sử dụng liên từ nối khi câu gốc có cấu trúc đặc thù khó diễn đạt tự nhiên trong tiếng Việt (tra cứu nhanh qua `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r`). Tránh lạm dụng liên từ làm biến dạng nhịp kể chuyện trực diện sang văn phong phân tích hay nghị luận dài dòng.
   - Không lạm dụng kỹ thuật ngắt nhịp của `human-samples.md` để phá vỡ cấu trúc câu và sự liền mạch của nguyên tác.
-- **Kiểm soát từ láy & Đọc hiểu đơn ngữ tiếng Việt:**
-  - Phân biệt rõ theo Mục 6 `style-guide.md`: giữ nguyên **từ láy từ vựng phổ thông** mang đúng nghĩa từ điển của từ gốc; **xóa bỏ mọi từ láy tu từ hoặc từ tượng thanh tự bịa** khi bản gốc không có yếu tố tương đương.
-  - Đọc lại toàn bộ đoạn văn hoàn toàn bằng tiếng Việt sau khi rà soát để chắc chắn không còn cụm từ ghép gượng, vô nghĩa hoặc cụt ngữ pháp.
+- **Kiểm soát từ láy & Rà soát 3 nhóm lỗi thực tế hay lọt từ bản thô (trước khi ghi file):**
+  - Phân biệt rõ theo Mục 6 `style-guide.md`: giữ nguyên **từ láy từ vựng phổ thông** mang đúng nghĩa gốc; **xóa bỏ mọi từ láy tu từ hoặc từ tượng thanh tự bịa** khi bản gốc không có yếu tố tương đương.
+  - Đọc rà lại toàn bộ bản dịch tách biệt hoàn toàn bằng tiếng Việt (tạm tách khỏi mặt chữ gốc) để quét dứt điểm 3 nhóm lỗi dễ lọt từ bản thô 1:1:
+    1. *Dịch bám nghĩa đen cụm từ chức năng:* Kiểm tra các động từ ghép, quán dụng ngữ và từ chỉ điểm theo ngữ cảnh để bảo đảm dịch đúng đơn vị nghĩa, không giữ nghĩa đen vật lý làm lệch mạch ý.
+    2. *Gãy kết hợp từ tiếng Việt (Collocation):* Phát hiện các cặp danh–động–tính từ ghép gượng, sai trường nghĩa kết hợp hoặc giữ nghĩa từ điển lạc nhịp với sự vật/hành động trong câu.
+    3. *Nén cụt mất thành phần ngữ pháp & sai ranh giới ngắt câu:* Rà lại các tân ngữ bắt buộc sau ngoại động từ, chủ ngữ ở vế phụ khi đổi mạch ý, từ đánh dấu trạng thái/thời điểm giúp danh từ rõ nghĩa, và dấu chấm tách sai ranh giới khiến vế phụ thuộc bị treo đầu câu sau.
 - **Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
   - Tự rà soát từ cấm trong `<thought>` dựa trên bảng bẫy của `context_matcher.py`, **tuyệt đối không gọi `linter.py -t` lẻ tẻ lặp đi lặp lại trước khi ghi file**.
 - **Xuất file chương:** Dùng công cụ `write_file` lưu thẳng bản dịch hoàn thiện vào file `[số].md` tại thư mục gốc workspace trước khi chạy Linter.

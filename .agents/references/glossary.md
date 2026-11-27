@@ -94,6 +94,8 @@
 | 饗宴魔法 | **Ma pháp Yến Tiệc** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Yên Thảo Phù Thủy. |
 | 高位防御魔法 | **Ma pháp phòng ngự cao cấp** | Ma pháp phòng ngự | Ma pháp phòng ngự từng được pháp sư Băng Arataki sử dụng, chịu được tâm nổ đại ma pháp bạo phát; được Kenshi niêm phong vào phụ kiện gắn trượng. |
 | マモノバサミサンドイッチ技術 | **Kỹ thuật kẹp bẫy ma thú** | Kỹ thuật ma cụ | Kỹ thuật kẹp hai vòng bẫy ma thú từng dùng khi phong ấn Kế Hỏa, được Kenshi tái ứng dụng để tăng mạnh hiệu quả và kéo dài hạn dùng cho phụ kiện ma pháp phòng ngự. |
+| 自己作用系魔法 | **Ma pháp hệ tự tác động** | Hệ ma pháp | Ma pháp tác động trực tiếp lên bản thân người dùng như tự cường hóa, hóa rồng, tiên tri; khi niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
+| 未来視魔法 | **Ma pháp tiên tri** | Ma pháp cá nhân | Ma pháp hệ tự tác động lên đôi mắt của người dùng để nhìn thấy tương lai. |
 
 ---
 
@@ -223,6 +225,7 @@
 | 渡り (Watari) | **Đợt di cư** | Hiện tượng ma vật | Hiện tượng các ma vật hạng Giáp phát sinh bất thường bay vượt biển về phía đông, đánh dấu việc kết thúc đỉnh điểm biến động. |
 | 黄金鷲 | **Đại Bàng Vàng** | Ma thú | Ma thú được Nông trại Ma thú Hokkaido chuẩn bị làm quà tặng ngoại giao cho phái đoàn tàu hơi nước từ Mỹ. |
 | 魔王 (Maou) | **Ma Vương** | Ma vật đặc dị | Cá thể ma vật cấp AA (hạng Giáp 1) đặc dị xuất hiện ở Mỹ, có trí thông minh như người, lây nhiễm Gremlin đen để chi phối ma vật khác và hấp thụ ma thạch cùng người siêu việt. |
+| 丙類魔物 | **Ma vật hạng Bính** | Phân hạng ma vật | Phân hạng ma vật cấp thấp từ Bính 1 đến Bính 4 trong hệ thống phân loại Giáp - Ất - Bính. |
 
 ---
 
@@ -310,6 +313,7 @@
 | キューバ | **Cuba** | Quốc gia / Đảo | Nơi đặt chính phủ lâm thời Mỹ và là địa điểm Giáo sư Ohinata sang du học trao đổi kỹ thuật ký tự ma pháp. |
 | 練馬 (Nerima) | **Quận Nerima** | Địa danh | Quận tại Tokyo thuộc địa bàn quản lý của Tri Chu Phù Thủy. |
 | 横田飛行場 (Yokota Hikoujou) | **Sân bay Yokota** | Địa danh | Sân bay nằm trong địa bàn của Yên Thảo Phù Thủy, được cải tạo thành trang trại bảo tồn và nuôi dưỡng ngựa đua. |
+| 荒川 (Arakawa) | **Sông Arakawa** | Địa danh | Một trong các con sông chính của Tokyo, từng dâng nước gây ngập lụt lớn vào mùa mưa tháng Sáu. |
 
 ---
 

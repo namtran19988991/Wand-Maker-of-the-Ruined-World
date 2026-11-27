@@ -34,8 +34,9 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 ### `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ`
 - **Dấu hiệu bắt lỗi:**
   - **Biến dạng tính cách & ngữ khí thoại:** Gán ghép tính cách tăng động, bỗ bã, nhí nhảnh, chửi thề, tiếng lóng mạng hoặc làm sến lời thoại lệch với lứa tuổi và quan hệ nhân vật trong `jp_text`.
+  - **Hạ cấp suồng sã quá đà ở ngữ cảnh trung tính:** Tự ý đẩy các câu trần thuật, giải thích cơ chế hoặc mô tả khách quan vốn dùng từ trung tính trong `jp_text` sang tiếng lóng hay khẩu ngữ bỗ bã quá mức chỉ để tránh cảm giác dịch cứng *(chốt chặn: không sửa nếu `jp_text` thực sự dùng khẩu ngữ bông đùa/suồng sã)*.
   - **Tự bịa từ láy / thành ngữ:** Dùng từ láy khi `jp_text` không hề có từ tượng thanh / tượng hình (`オノマトペ`) hay ngữ khí tương đương; thay câu trần thuật bình thường bằng thành ngữ 4 chữ.
-- **Cách gọt (Phép Trừ):** Xóa từ láy, thành ngữ hoặc tiếng lóng tự bịa; trả thoại và lời dẫn về đúng chất giọng khách quan, chừng mực của tác giả.
+- **Cách gọt (Phép Trừ & Trả đúng tầng sắc thái):** Xóa từ láy, thành ngữ hoặc tiếng lóng tự bịa; trả thoại, văn giải thích và lời dẫn về đúng tầng từ vựng trung tính/khách quan hoặc khẩu khí chuẩn mực của tác giả.
 
 ### `Trụ cột 5: Cấm nâng cấp động từ & tính từ`
 - **Dấu hiệu bắt lỗi:**

@@ -18,9 +18,10 @@ Kích hoạt khi người dùng yêu cầu: *"so sánh bản tôi sửa", "học
 2. Bóc tách các kỹ thuật người dùng đã thực hiện:
    - Những từ ngữ sáo rỗng / dịch máy nào đã bị người dùng gạch bỏ?
    - Những động từ / tính từ nào bị AI nâng cấp đã được người dùng trả về từ mộc mạc đời thường?
-   - Những chỗ nào bị AI nén chữ quá đà thành cụm gãy nghĩa, thiếu từ nối ngữ pháp hoặc mất sắc thái gốc đã được người dùng khôi phục đầy đủ và rõ nghĩa?
-   - Những cách diễn đạt nào được thay thế bằng khẩu ngữ đời thường hiện đại?
-   - Cách người dùng ngắt nhịp câu ngắn, giữ dấu phẩy ngắt vế hoặc điều tiết cú pháp ra sao?
+   - Những chỗ nào bị AI **hạ cấp suồng sã quá đà** (dùng tiếng lóng, khẩu ngữ bỗ bã trong đoạn trần thuật/giải thích trung tính) đã được người dùng đưa về từ phổ thông chuẩn mực đúng tầng sắc thái gốc?
+   - Những chỗ nào bị AI nén chữ quá đà thành cụm gãy nghĩa, thiếu thành phần ngữ pháp tiếng Việt, sai kết hợp từ hoặc dịch bám nghĩa đen cụm từ chức năng đã được người dùng khôi phục đầy đủ và rõ nghĩa?
+   - Những cách diễn đạt nào được thay thế bằng khẩu ngữ đời thường hiện đại đúng ngữ cảnh?
+   - Cách người dùng ngắt nhịp câu ngắn, giữ dấu phẩy ngắt vế, chỉnh ranh giới dấu chấm hoặc điều tiết cú pháp ra sao?
 
 ---
 
@@ -42,7 +43,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   ```
   - **Cột 1 (Từ gốc / Cấu trúc JP):** Bắt buộc phải có từ hoặc ngữ pháp tiếng Nhật nguyên tác (ví dụ: `修得する`, `あいつ`, `魔物`, `落ちる`). Đây là nguồn để script `trap_scanner.py` quét tự động bẫy thực tế từ file tiếng Nhật!
   - **Cột 2 (CẤM DÙNG ❌):** Chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`.
-    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông hoặc từ đơn đa nghĩa thông dụng vào dạng từ cấm đơn lẻ đứng một mình nếu dễ gây bắt nhầm sang ngữ cảnh hợp lệ ở các chương khác (ưu tiên đặt cụm ngữ cảnh cụ thể hơn hoặc xử lý ở `style-audit-rubric.md`). Linter sẽ dựa vào đây để quét tự động 100%.
+    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông, từ đơn đa nghĩa thông dụng hoặc các từ khẩu ngữ thông thường (có thể hợp lệ trong thoại nói đùa) vào dạng từ cấm đơn lẻ đứng một mình trong `anti-ai-guide.md` chỉ vì AI dùng sai ở ngữ cảnh trần thuật trung tính — những trường hợp lệch tầng từ vựng phụ thuộc ngữ cảnh phải phân luồng sang Mục 8.4 của `style-guide.md` và `Trụ cột 4` của `style-audit-rubric.md`. Linter sẽ dựa vào bảng `anti-ai-guide.md` để quét tự động 100%.
   - **Cột 3 (BẮT BUỘC ✅):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế (in đậm hoặc in nghiêng rõ ràng).
   - **Cột 4 (Lý do & Sắc thái cốt lõi):** Giải thích ngắn gọn tại sao cấm và sắc thái cần truyền tải, làm nguồn tri thức để Main Agent lập phương án dịch trong Cổng Tiền Kiểm (Preflight Gate).
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không thêm/bớt cột của bảng, không để trống cột JP, không chèn các đoạn phân tích tình huống lê thê làm phình to bảng tra cứu nhanh.
@@ -122,8 +123,8 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
 
 ### 4. Cập nhật quy chuẩn nhận diện lỗi hoặc văn phong (Khi không phải từ cấm đơn lẻ)
 
-- **Nếu là lỗi hệ thống lặp lại khi đối chiếu song ngữ** (như AI nén chữ quá đà thành từ ghép vô nghĩa, thiếu từ nối ngữ pháp tiếng Việt, dịch đen quán dụng ngữ/từ đa nghĩa lạc ngữ cảnh): bổ sung dấu hiệu nhận diện và ví dụ đối chiếu vào Trụ cột 1 của `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
-- **Nếu là quy chuẩn văn phong hoặc phân loại từ vựng chung cho toàn bộ truyện** (không gắn với một từ cấm cố định): cập nhật vào mục tương ứng trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` để xác nhận trích xuất bình thường.
+- **Nếu là lỗi hệ thống lặp lại khi đối chiếu song ngữ** (nén chữ gãy nghĩa, thiếu thành phần ngữ pháp, dịch bám nghĩa đen cụm từ chức năng, sai kết hợp từ, hoặc hạ cấp suồng sã quá đà ở ngữ cảnh trung tính): bổ sung **dấu hiệu nhận diện khái quát** (hạn chế chèn ví dụ câu/từ cụ thể vào rubric để tránh tạo thiên kiến máy móc) vào `Trụ cột 1` hoặc `Trụ cột 4` của `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
+- **Nếu là quy chuẩn văn phong hoặc bảng đối chiếu tầng từ vựng phụ thuộc ngữ cảnh** (không thể đưa vào blacklist cứng `anti-ai-guide.md`): cập nhật vào mục tương ứng (như Mục 8.4) trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` cùng `style_extractor.py 8` để xác nhận trích xuất bình thường.
 
 ---
 

@@ -175,6 +175,7 @@
 | 汎用杖 (Hanyou-zue) | **Trượng đa dụng** | Trượng phép | Loại trượng phép phổ thông đa năng do Oori Kenshi chế tác và cấp cho sinh viên tốt nghiệp Đại Học Ma Pháp. |
 | スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 | 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
+| 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
 
 ---
 

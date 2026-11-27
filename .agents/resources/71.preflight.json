@@ -1,0 +1,121 @@
+{
+  "chapter": 71,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "やばい",
+      "ai_risk_escalation": "toang rồi, quả này toang, toang thật rồi, toang hẳn",
+      "mandatory_plain_vietnamese": "nguy rồi, không xong rồi, tệ rồi",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn, đúng chuẩn ma vật",
+      "mandatory_plain_vietnamese": "kiểu, mang nét, ra dáng",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "これほど",
+      "ai_risk_escalation": "đến nhường này, khôn tả, cõi lòng",
+      "mandatory_plain_vietnamese": "đến thế này, đến mức này",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "すっかり",
+      "ai_risk_escalation": "sạch sành sanh, hết sạch sành sanh",
+      "mandatory_plain_vietnamese": "rút hẳn, hoàn toàn, hẳn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu, khi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "人魚の魔女の手術は準備も何も無く始まり、行き当たりばったりに進んだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hai vế song song ngăn bằng dấu phẩy của tác giả; khóa nguyên cấu trúc hai mệnh đề 1:1 và nhịp dấu phẩy tự nhiên, không chèn cặp liên từ giải thích thừa.",
+      "locked_vietnamese": "Ca phẫu thuật cho Nhân Ngư Phù Thủy bắt đầu mà không có chút chuẩn bị nào, cứ thế làm đến đâu hay đến đó."
+    },
+    {
+      "jp_sentence": "顔色が良くなり、食欲も増し、真夜中に不思議な音色の鼻歌を歌うようになった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu liệt kê ba vế song song ngắn gọn mô tả tiến triển hồi phục; khóa 1:1 giữ nguyên nhịp ba vế ngăn bằng dấu phẩy, không gộp hay thêm liên từ giải thích.",
+      "locked_vietnamese": "Sắc mặt cô ấy khá lên, ăn uống cũng ngon miệng hơn, đến nửa đêm còn bắt đầu ngân nga một giai điệu kỳ lạ."
+    },
+    {
+      "jp_sentence": "肌はつやつやと潤い、鱗は生命力に満ち溢れ、朝日に照らされた長い金髪は黄金の束のように荘厳だ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu miêu tả ba vế đẳng lập ngắt bằng dấu phẩy; giữ nguyên cấu trúc ba mệnh đề song song, không thêm từ nối hay từ láy tu từ ngoài gốc.",
+      "locked_vietnamese": "Làn da cô ấy căng bóng ẩm mượt, vảy tràn đầy sức sống, mái tóc vàng dài dưới ánh nắng ban mai trang nghiêm như một bó vàng ròng."
+    },
+    {
+      "jp_sentence": "できる限りの事はした。あとは魔女の生命力に賭けるしかない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Hai câu đơn ngắn gọn mang giọng điệu điềm tĩnh, dứt khoát; khóa nguyên hai câu tách biệt, cấm gộp thành một câu ghép bằng liên từ nối.",
+      "locked_vietnamese": "Những gì làm được tôi đều đã làm rồi. Phần còn lại chỉ đành trông cậy vào sức sống của Phù Thủy thôi."
+    },
+    {
+      "jp_sentence": "鼻歌を歌いながら室内散歩をしていたセキタンが人魚の魔女を見つけてびっくりし、火を吹いて威嚇したので引き離して攻撃してはいけないと言い含める一幕もあったりしつつ、人魚の魔女の入院生活は幕を開けた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Thuộc ngoại lệ Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài - Left-branching Complex Clause): toàn bộ chuỗi hành động của Sekitan bổ nghĩa cho danh từ 一幕 ở cuối vế; chuyển sang trật tự hành động thuận tiếng Việt rồi mới chốt việc mở màn thời gian nằm viện, tránh dịch chồng chất định ngữ nặng nề.",
+      "locked_vietnamese": "Sekitan đang vừa ngân nga vừa đi dạo trong nhà thì bắt gặp Nhân Ngư Phù Thủy, giật mình phun lửa đe dọa nên tôi phải tách nó ra dặn kỹ là không được tấn công. Xen lẫn cảnh đó, chuỗi ngày nằm viện của Nhân Ngư Phù Thủy đã chính thức bắt đầu.",
+      "reference": "human-samples.md Mục 11.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài - Left-branching Complex Clause)"
+    },
+    {
+      "jp_sentence": "これほどのストレスは修学旅行で二泊三日の共同生活を強いられた時以来だ。悪夢再来である。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu sau thuộc ngoại lệ Mục 11.3 (Độc thoại ngắn cụt - Staccato Thought Fragments: 悪夢再来である); giữ nhịp câu cụt gọn đanh thép thay vì diễn giải dài dòng sách vở.",
+      "locked_vietnamese": "Mức độ căng thẳng đến thế này là lần đầu tiên kể từ hồi bị ép sống chung ba ngày hai đêm trong chuyến đi dã ngoại của trường. Cơn ác mộng quay lại rồi.",
+      "reference": "human-samples.md Mục 11.3 (Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc - Staccato Thought Fragments)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 2,
+      "jp_sentence": "一事が万事、めちゃくちゃ効率が悪く段取りも何もあったもんじゃない。",
+      "zero_padding_check": "Không thêm thán từ hay phó từ phóng đại; chuyển quán dụng ngữ 一事が万事 đúng đơn vị nghĩa thành 'Mọi chuyện đều như thế cả' thay vì dịch ghép chết từng chữ.",
+      "plain_verb_check": "Dùng từ đời thường 'hiệu suất cực kỳ kém', 'quy trình bài bản' thay cho từ Hán-Việt nặng nề hay tiếng lóng mạng.",
+      "length_ceiling_target": "20 từ VI / 33 ký tự JP ≈ 0.61 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Bảo toàn đủ sắc thái phàn nàn tự trào của cụm quán dụng ngữ 一事が万事 và あったもんじゃない, đủ liên kết ngữ pháp và đọc tự nhiên bằng tiếng Việt độc lập.",
+      "locked_vietnamese": "Mọi chuyện đều như thế cả, hiệu suất cực kỳ kém, không có chút quy trình bài bản gì hết."
+    },
+    {
+      "scene_block_id": 12,
+      "jp_sentence": "そもそもウチは病院じゃない。診療報酬も手術代も貰っていない。なんなら今すぐ叩き出したって文句を言われる筋合いはない。",
+      "zero_padding_check": "Giữ nguyên ba câu đơn tách biệt, không thêm liên từ gộp câu hay thán từ đầu câu; chuyển cụm 文句を言われる筋合いはない theo đúng đơn vị nghĩa đời thường.",
+      "plain_verb_check": "Dùng từ phổ thông 'tiền khám', 'tiền phẫu thuật', 'đuổi thẳng ra ngoài', 'phàn nàn' đúng giọng cằn nhằn của Kenshi, không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "36 từ VI / 59 ký tự JP ≈ 0.61 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Bảo toàn đầy đủ ba ý nối tiếp, giữ rõ chủ ngữ và sắc thái bực dọc có lý của なんなら...筋合いはない, câu đọc tách biệt tự nhiên đúng ngữ pháp tiếng Việt.",
+      "locked_vietnamese": "Vốn dĩ nhà tôi có phải bệnh viện đâu. Tiền khám lẫn tiền phẫu thuật tôi cũng không nhận đồng nào. Thậm chí bây giờ có đuổi thẳng ra ngoài cũng không có lý gì bị phàn nàn."
+    },
+    {
+      "scene_block_id": 22,
+      "jp_sentence": "俺は叱られてションボリしているフヨウの根本にふかふかの腐葉土をたっぷり盛ってやり、枝葉を丁寧に手入れして、恍惚としている花娘を置いて家に帰った。",
+      "zero_padding_check": "Giữ nguyên chuỗi ba hành động liên tiếp của Kenshi; các từ mô tả 'tơi xốp' (ふかふか) và 'ỉu xìu' (ションボリ) đều có từ tượng hình/tượng thái tương ứng trực tiếp trong nguyên tác.",
+      "plain_verb_check": "Dùng động từ đời thường 'đắp', 'tỉa tót', 'đi về nhà'; dịch 恍惚としている花娘 sát nghĩa là 'cô bé hoa đang mê mẩn', tránh sến súa hay Hán-Việt bóng bẩy.",
+      "length_ceiling_target": "42 từ VI / 74 ký tự JP ≈ 0.57 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Giữ đầy đủ mọi thành phần gốc từ việc Fuyou ỉu xìu vì bị mắng, đất mùn lá tơi xốp, tỉa tót cành lá đến việc để cô bé hoa đang mê mẩn ở lại, kết hợp từ chuẩn tiếng Việt.",
+      "locked_vietnamese": "Tôi đắp thật nhiều đất mùn lá tơi xốp quanh gốc cho Fuyou đang ỉu xìu vì bị mắng, tỉa tót cành lá cẩn thận, rồi để cô bé hoa đang mê mẩn ở lại mà đi về nhà."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

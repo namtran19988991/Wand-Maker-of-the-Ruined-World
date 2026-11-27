@@ -1,0 +1,183 @@
+{
+  "agent": "novel-editor",
+  "chapter": 71,
+  "summary": "Bản dịch Chương 71 nhìn chung sạch từ cấm, giữ tốt nhịp kể và sắc thái hài hước lẫn cảm xúc của nguyên tác; tuy nhiên vẫn còn một số lỗi cấu trúc ngữ pháp tiếng Việt (treo chủ ngữ, bị động hóa sai chủ thể, dịch bám chữ sai kết hợp từ như 'trang nghiêm' cho mái tóc hay 'khác hẳn một bậc'), một lỗi dịch sai nghĩa quán dụng ngữ ('せっかく飲まされて') và vài chỗ bồi từ đệm hoặc cặp liên từ thừa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Bỗng dưng một mạng sống đặt cả lên tay tôi, áp lực thì có thật, nhưng đôi bàn tay khéo léo mà tôi tự hào dù có dao động đến đâu vẫn cử động chính xác.",
+      "proposed_text": "Bỗng dưng một mạng sống đặt cả lên tay tôi, áp lực thì có thật, nhưng đôi tay mà tôi tự hào vẫn cử động chính xác dù tôi có mất bình tĩnh đến đâu.",
+      "reason": "Trong câu gốc (自慢の手先はどんなに動揺していても...), người bị dao động là 'tôi', không phải 'đôi bàn tay'. Cách ghép hiện tại làm người đọc hiểu nhầm là đôi bàn tay dao động; đồng thời bỏ chữ 'khéo léo' không có mặt chữ trong gốc và làm rõ chủ ngữ 'tôi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ chủ ngữ bị bỏ trống tránh nhầm đối tượng)"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "\"Oori, tôi gom máu chảy ra vào túi nilon rồi này. Tuy lo chuyện vệ sinh với không biết làm vậy có được không nữa...\"",
+      "proposed_text": "\"Oori, tôi gom máu chảy ra vào túi nilon rồi này. Lo chuyện vệ sinh với không biết làm vậy có được không nữa...\"",
+      "reason": "Chữ 'Tuy' mở đầu câu hai bị treo lơ lửng không có vế nhượng bộ theo sau do dịch máy đuôi kết lửng 'けど……'; cắt bỏ 'Tuy' giúp lời thoại tự nhiên và đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 3,
+      "line_approx": 31,
+      "current_text": "Chữa trị bằng được vết thương nặng ở đầu dù không muốn chạm vào chút nào nhưng không chạm cũng không xong.",
+      "proposed_text": "Xoay xở chữa trị vết thương nặng ở đầu mà tôi không muốn chạm vào nhưng không chạm cũng không xong.",
+      "reason": "'どうにかこうにか治し' mang nghĩa xoay xở chữa cho xong chứ không phải quyết tâm 'bằng được'; đồng thời cắt từ bồi 'chút nào' không có trong gốc và đổi 'dù' thành 'mà tôi' để rõ quan hệ bổ nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 69,
+      "current_text": "Tôi vội vàng nhấc cô ấy ra khỏi nước thì thân nhiệt lẫn mạch đập trở lại bình thường, sờ kiểm tra sơ bộ thì may là không bị vỡ mạch máu.",
+      "proposed_text": "Tôi vội nhấc cô ấy ra khỏi nước, thân nhiệt lẫn mạch đập trở lại bình thường, sờ kiểm tra thấy không bị vỡ mạch máu.",
+      "reason": "Cắt các từ bồi không có trong gốc ('sơ bộ', 'may là') và bỏ việc lặp hai liên từ 'thì' thay cho nhịp dấu phẩy tự nhiên.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Cấm bồi liên từ đơn thay dấu phẩy và từ đệm thừa)"
+    },
+    {
+      "id": 5,
+      "line_approx": 79,
+      "current_text": "Sekitan đang vừa ngân nga vừa đi dạo trong nhà thì bắt gặp Nhân Ngư Phù Thủy, giật mình phun lửa đe dọa nên tôi phải tách nó ra dặn kỹ là không được tấn công. Xen lẫn cảnh đó, chuỗi ngày nằm viện của Nhân Ngư Phù Thủy đã chính thức bắt đầu.",
+      "proposed_text": "Sekitan đang vừa ngân nga vừa đi dạo trong nhà thì bắt gặp Nhân Ngư Phù Thủy, giật mình phun lửa đe dọa nên tôi phải tách nó ra dặn kỹ là không được tấn công. Sau một phen như thế, chuỗi ngày nằm viện của Nhân Ngư Phù Thủy bắt đầu.",
+      "reason": "Cụm 'Xen lẫn cảnh đó' dịch word-by-word từ '一幕もあったりしつつ' bị sai kết hợp từ tiếng Việt, đồng thời cắt từ bồi 'chính thức' không có trong '幕を開けた'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 89,
+      "current_text": "Khi tôi vừa tránh giao tiếp bằng mắt vừa bưng cá tới, Nhân Ngư Phù Thủy im lặng nhận lấy rồi ăn chầm chậm. Tôi cảm thấy cô ấy định nói gì đó, nhưng trước khi lời kịp thốt ra tôi đã chuồn mất nên không biết cô ấy định nói gì.",
+      "proposed_text": "Khi tôi vừa tránh chạm mắt vừa bưng cá tới, Nhân Ngư Phù Thủy im lặng nhận lấy rồi ăn chầm chậm. Tôi cảm thấy cô ấy định nói gì đó, nhưng trước khi lời kịp thốt ra tôi đã chuồn mất nên không biết cô ấy định nói gì.",
+      "reason": "Cụm 'tránh giao tiếp bằng mắt' mang sắc thái sách vở/công sở, hạ cấp về cách nói đời thường 'tránh chạm mắt' sát với '目を合わせないように'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 7,
+      "line_approx": 95,
+      "current_text": "Vốn dĩ nhà tôi có phải bệnh viện đâu. Tiền khám lẫn tiền phẫu thuật tôi cũng không nhận đồng nào. Thậm chí bây giờ có đuổi thẳng ra ngoài cũng không có lý gì bị phàn nàn.",
+      "proposed_text": "Vốn dĩ nhà tôi có phải bệnh viện đâu. Tiền khám lẫn tiền phẫu thuật tôi cũng không nhận đồng nào. Thậm chí bây giờ có đuổi thẳng ra ngoài cũng không có lý gì để bị phàn nàn.",
+      "reason": "Cụm 'không có lý gì bị phàn nàn' bị cụt từ chức năng nối vế do bám sát '文句を言われる筋合いはない'; bổ sung chữ 'để' giúp câu thông suốt ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 109,
+      "current_text": "Mỗi sáng soi gương đều thấy sắc mặt tôi xanh xao hơn, ăn không thấy ngon, nửa đêm lại giật mình tỉnh giấc và bắt đầu xuất hiện triệu chứng mất ngủ. Cứ ăn đồ đặc là đầy bụng, ngoài cháo mơ muối ra tôi không nuốt nổi thứ gì khác.",
+      "proposed_text": "Mỗi sáng soi gương đều thấy sắc mặt tôi xanh xao hơn, ăn không thấy ngon, nửa đêm lại tỉnh giấc và bắt đầu xuất hiện triệu chứng mất ngủ. Cứ ăn đồ đặc là đầy bụng, ngoài cháo mơ muối ra tôi không nuốt nổi thứ gì khác.",
+      "reason": "Cắt từ bồi 'giật mình' vì câu gốc '真夜中に目が覚め' chỉ nêu việc nửa đêm tỉnh giấc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 117,
+      "current_text": "Tôi hạ quyết tâm sáng sớm mai sẽ đưa Nhân Ngư Phù Thủy về biển ngay lập tức.",
+      "proposed_text": "Tôi quyết tâm ngay sáng sớm mai sẽ đưa Nhân Ngư Phù Thủy về biển.",
+      "reason": "Đã dịch '朝一番で' thành 'sáng sớm mai' nên cụm 'ngay lập tức' ở cuối câu bị thừa ý và lệch thời điểm; rút gọn sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 127,
+      "current_text": "Thật sự quá đáng tiếc. Nếu bài hát này mà phát hành album thì tôi đã mua hai đĩa, một để nghe còn một để cất sưu tầm rồi. Sao trong bao nhiêu thứ lại là hát sống cơ chứ.",
+      "proposed_text": "Thật sự quá đáng tiếc. Nếu bài hát này mà phát hành album thì tôi đã mua hai đĩa, một để nghe còn một để cất sưu tầm rồi. Sao lại đúng là hát sống cơ chứ.",
+      "reason": "Cụm 'trong bao nhiêu thứ' dịch đen quán dụng ngữ 'よりにもよって', ghép với 'hát sống' bị gượng trường nghĩa trong tiếng Việt; rút gọn thành 'Sao lại đúng là hát sống cơ chứ.' tự nhiên và sát khẩu ngữ hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 11,
+      "line_approx": 133,
+      "current_text": "Lê tấm thân mệt mỏi đi tới chỗ Fuyou mọc trên ngọn núi sau nhà, con bé liền dùng dây leo quấn lấy eo tôi, không nói không rằng kéo tuột lại gần.",
+      "proposed_text": "Khi tôi loạng choạng lê cơ thể mệt mỏi tới chỗ Fuyou mọc trên ngọn núi sau nhà, con bé liền dùng dây leo quấn lấy eo tôi, không nói không rằng kéo tuột lại gần.",
+      "reason": "Vế đầu bỏ trống chủ ngữ trong khi vế sau lại bắt đầu bằng 'con bé' gây lỗi treo chủ ngữ sai ngữ pháp tiếng Việt; đồng thời khôi phục sắc thái 'よたよた' (loạng choạng) và hạ 'tấm thân' về 'cơ thể' đời thường.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ chủ ngữ tránh bỏ trống gây nhầm đối tượng)"
+    },
+    {
+      "id": 12,
+      "line_approx": 141,
+      "current_text": "Một sợi dây leo mảnh bị nhét vào cổ họng ép tôi nuốt xuống, nỗi sợ mấy năm trước liền ùa về.",
+      "proposed_text": "Tôi bị nhét một sợi dây leo mảnh vào cổ họng ép nuốt xuống, nỗi sợ mấy năm trước liền ùa về.",
+      "reason": "Bị động hóa sai chủ thể khiến 'một sợi dây leo mảnh' vừa chịu bị động ('bị nhét') vừa làm chủ ngữ chủ động ('ép tôi nuốt xuống'), gãy mạch ngữ pháp; trả đúng chủ thể 'Tôi' theo thể bị động gốc '差し込まれ...嚥下させられ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm bị động hóa sai chủ thể) | human-samples.md Mục 19.4 (Ví dụ: \"ヒヨリがやってくれていた業務は...\" - Xử lý thể bị động giữ đúng mạch chủ đề)"
+    },
+    {
+      "id": 13,
+      "line_approx": 153,
+      "current_text": "Được thả khỏi đám dây leo, tôi lập tức phản đối Fuyou. Hai mẹ con nhà mấy người quá đáng y hệt nhau.",
+      "proposed_text": "Được thả khỏi đám dây leo, tôi lên tiếng trách Fuyou. Hai mẹ con nhà mấy người quá đáng y hệt nhau.",
+      "reason": "'phản đối Fuyou' dịch bám chữ 'フヨウに抗議した' bị sai kết hợp từ tiếng Việt (không dùng 'phản đối' trực tiếp với tên người trong ngữ cảnh này), đồng thời cắt từ bồi 'lập tức' không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 14,
+      "line_approx": 161,
+      "current_text": "Thân cây cổ thụ bị trút giận lên liền khoét sâu một mảng, kêu răng rắc rồi từ từ đổ rầm xuống làm rung chuyển mặt đất.",
+      "proposed_text": "Thân cây cổ thụ hứng cơn trút giận bị khoét sâu một mảng, kêu răng rắc rồi từ từ đổ rầm xuống làm rung chuyển mặt đất.",
+      "reason": "Cụm 'Thân cây ... liền khoét sâu một mảng' dùng tha động từ chủ động sai với chủ ngữ 'Thân cây' (trong gốc là tự động từ '深く抉れ'); sửa thành thể bị động 'bị khoét sâu một mảng' cho đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 19.4 (Ví dụ: \"ヒヨリがやってくれていた業務は...\" - Chuyển thể chủ/bị động đúng mạch chủ ngữ)"
+    },
+    {
+      "id": 15,
+      "line_approx": 163,
+      "current_text": "F-Fuyou-san? Nhóc khỏe lên nhiều quá rồi đấy...? So với hồi mới tới Okutama thì mạnh lên khác hẳn một bậc rồi đấy.",
+      "proposed_text": "F-Fuyou-san? Nhóc mạnh lên nhiều quá rồi nhỉ...? So với hồi mới tới Okutama thì mạnh lên vượt bậc rồi đấy.",
+      "reason": "Cụm 'khác hẳn một bậc' dịch cứng từ '段違いに' gây mâu thuẫn kết hợp từ tiếng Việt; đồng thời chỉnh 'khỏe lên' về đúng nghĩa 'mạnh lên' của 'お強くなられましたね' và tránh lặp đuôi 'rồi đấy' ở hai câu liên tiếp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 16,
+      "line_approx": 171,
+      "current_text": "Hiểu ra lý do Fuyou khó ở xong, tôi cũng đâm ra bực mình theo. Khó khăn lắm mới uống thứ gì đó cho cơ thể khá lên được chút mà cảm giác lại sắp tệ đi nữa rồi.",
+      "proposed_text": "Hiểu ra lý do Fuyou khó ở xong, tôi cũng đâm ra bực mình theo. Vừa mới nhờ bị ép uống thứ gì đó mà sức khỏe khá lên được chút, cảm giác lại tệ đi mất rồi.",
+      "reason": "Dịch sai quán dụng ngữ 'せっかく' thành 'Khó khăn lắm mới' và bỏ sót thể bị động '飲まされて' (bị ép uống), làm sai ngữ cảnh nhân vật vừa bị Fuyou ép uống; đồng thời bỏ chữ 'sắp' thừa so với '悪化した気がする'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 17,
+      "line_approx": 173,
+      "current_text": "Tôi đã trốn về vùng quê sống ẩn dật để né mấy mối quan hệ rắc rối mệt mỏi rồi cơ mà. Phiền phức quá mức. Làm ơn dẹp mấy chuyện đó đi giùm cái. Muốn rắc rối chuyện quan hệ thì đi chỗ nào không liên quan đến tôi mà làm ấy.",
+      "proposed_text": "Tôi đã trốn về vùng quê ở ẩn để né mấy mối quan hệ rắc rối mệt mỏi rồi cơ mà. Phiền phức quá mức. Làm ơn dẹp mấy chuyện đó đi giùm cái. Muốn gây rắc rối chuyện quan hệ thì đi chỗ nào không liên quan đến tôi mà làm ấy.",
+      "reason": "Cụm 'Muốn rắc rối chuyện quan hệ' thiếu động từ làm tính từ 'rắc rối' đứng gượng sau 'Muốn'; bổ sung 'gây' cho đúng ngữ pháp tiếng Việt và rút 'sống ẩn dật' gọn thành 'ở ẩn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 18,
+      "line_approx": 175,
+      "current_text": "Trong lúc tôi đang ngao ngán, Fuyou đôi mắt lóe lên vẻ kỳ quái rồi thì thầm.",
+      "proposed_text": "Trong lúc tôi đang ngao ngán, đôi mắt Fuyou lóe lên vẻ kỳ quái rồi con bé thì thầm.",
+      "reason": "Cụm 'Fuyou đôi mắt lóe lên...' bám sát cấu trúc chủ đề 'フヨウは目を...' gây khựng ngữ pháp tiếng Việt; tách rõ chủ ngữ 'đôi mắt Fuyou' và 'con bé' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ chủ ngữ tránh cấu trúc lủng củng)"
+    },
+    {
+      "id": 19,
+      "line_approx": 215,
+      "current_text": "Làn da cô ấy căng bóng ẩm mượt, vảy tràn đầy sức sống, mái tóc vàng dài dưới ánh nắng ban mai trang nghiêm như một bó vàng ròng.",
+      "proposed_text": "Làn da cô ấy căng bóng ẩm mượt, vảy tràn đầy sức sống, mái tóc vàng dài dưới ánh nắng ban mai lộng lẫy như một bó vàng ròng.",
+      "reason": "Dịch bám âm Hán-Việt '荘厳だ' thành 'trang nghiêm' sai trường kết hợp từ khi miêu tả mái tóc dưới nắng; đổi sang 'lộng lẫy' sát sắc thái và tự nhiên tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 20,
+      "line_approx": 253,
+      "current_text": "Th-thôi kệ vậy. Dù để lại di chứng không ổn chút nào, nhưng điều trị thêm nữa thì tôi chịu thua. Tuy cũng áy náy nhưng phần còn lại chỉ đành giao cho bác sĩ chính quy thôi.",
+      "proposed_text": "Th-thôi kệ vậy. Để lại di chứng không ổn chút nào, nhưng điều trị thêm nữa thì tôi chịu thua. Lòng cũng áy náy, nhưng phần còn lại chỉ đành giao cho bác sĩ chính quy thôi.",
+      "reason": "Bồi liên tiếp hai cặp liên từ nhượng bộ 'Dù... nhưng...' và 'Tuy... nhưng...' trong khi bản gốc chỉ dùng nối đơn '～が、'; cắt bỏ 'Dù' và 'Tuy' để giữ nhịp trần thuật 1:1 gọn gàng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Cấm bồi cặp liên từ)"
+    },
+    {
+      "id": 21,
+      "line_approx": 265,
+      "current_text": "Gay go rồi, hay là vẫn cần nằm viện thêm nhỉ, tôi vừa định nghĩ lại thì nhìn thấy thứ Nhân Ngư Phù Thủy làm ra tôi liền hiểu ra.",
+      "proposed_text": "Gay go rồi, hay là vẫn cần nằm viện thêm nhỉ, tôi vừa định nghĩ lại, nhưng nhìn thấy thứ Nhân Ngư Phù Thủy làm thì hiểu ra.",
+      "reason": "Cắt lặp đại từ 'tôi' và lặp chữ 'ra' ('làm ra tôi liền hiểu ra'), đồng thời khôi phục đúng liên kết đối lập 'が' ('nhưng').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 22,
+      "line_approx": 295,
+      "current_text": "Cứ coi như đây là một sự cố không tệ đi vậy.",
+      "proposed_text": "Cứ coi như đây là một sự cố không tệ vậy.",
+      "reason": "Cắt chữ đệm thừa 'đi' trong cụm tiểu từ ghép 'đi vậy' ở cuối câu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

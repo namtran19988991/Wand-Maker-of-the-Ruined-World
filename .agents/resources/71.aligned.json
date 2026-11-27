@@ -1,0 +1,239 @@
+{
+  "chapter": "71",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "71　ありがとう",
+      "vi_text": "# Chương 71: Cảm ơn"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "人魚の魔女の手術は準備も何も無く始まり、行き当たりばったりに進んだ。それでも俺は必死にやった。人の生き死にがかかっているのだ。触りたくもないけど見殺しも嫌だ。\n\n突然命一つが俺の腕にかかり、プレッシャーはあったが、自慢の手先はどんなに動揺していても精密に動いてくれる。\n\nアルコール消毒と彫刻刀を持ってはじまった手術は、まず大量出血のせいで術野が見えず清潔な布を用意するために中断された。\n\n布で血をふき取り千切れた血管を見て縫合しようという段になって今度は縫合針が無い事に気づき、急いで裁縫箱をひっくり返すためにまた中断。\n\n一事が万事、めちゃくちゃ効率が悪く段取りも何もあったもんじゃない。",
+      "vi_text": "Ca phẫu thuật cho Nhân Ngư Phù Thủy bắt đầu mà không có chút chuẩn bị nào, cứ thế làm đến đâu hay đến đó. Dù vậy tôi vẫn làm hết sức mình. Chuyện này liên quan đến sống chết của một mạng người mà. Tôi không muốn chạm vào đâu, nhưng bỏ mặc cho chết thì cũng không đành.\n\nBỗng dưng một mạng sống đặt cả lên tay tôi, áp lực thì có thật, nhưng đôi bàn tay khéo léo mà tôi tự hào dù có dao động đến đâu vẫn cử động chính xác.\n\nCa phẫu thuật bắt đầu với cồn sát trùng và dao khắc, ngay bước đầu đã phải dừng lại để đi tìm vải sạch vì máu chảy quá nhiều làm khuất tầm nhìn vết mổ.\n\nLau máu bằng vải xong, thấy mạch máu bị đứt định khâu lại thì lần này mới phát hiện không có kim khâu, lại phải dừng tiếp để cuống cuồng lục tung hộp kim chỉ.\n\nMọi chuyện đều như thế cả, hiệu suất cực kỳ kém, không có chút quy trình bài bản gì hết."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "「よ、よし。デカい血管は全部つないだ。でも血が止まらん……動脈がここだろ？　なんか変だ……ああ！？　待て分かったぞ、これ開放血管系と閉鎖血管系が混ざってる！　この血管ここに繋いじゃだめだ！　やばいやばい！」\n\n時には意味不明な体の構造を朧げな知識を元にして対処し。\n\n「はーっ！？　血圧低下！　これショック症状ってやつか！？　やばい心臓止まる！　輸血できねぇ終わった！」\n\n「大利、出血した血をポリ袋に集めといたよ。衛生面心配だしやっていいのか分かんないけど……」\n\n「天才か！！？？　やりましょう自己血輸血！　どうせやらなきゃ死ぬんだ！」",
+      "vi_text": "\"Đ-được rồi. Mấy mạch máu lớn đã nối xong hết. Nhưng máu không cầm được... Động mạch ở đây đúng không? Có gì đó lạ lắm... Á!? Khoan, hiểu rồi, cơ thể này bị trộn lẫn cả hệ tuần hoàn hở lẫn hệ tuần hoàn kín! Không được nối mạch máu này vào đây! Nguy rồi, nguy rồi!\"\n\nLúc thì tôi phải dựa vào mớ kiến thức mơ hồ để xoay xở với cấu trúc cơ thể khó hiểu.\n\n\"Hả!? Tụt huyết áp rồi! Đây là triệu chứng sốc à!? Nguy rồi, tim sắp ngừng đập! Không truyền máu được, xong đời rồi!\"\n\n\"Oori, tôi gom máu chảy ra vào túi nilon rồi này. Tuy lo chuyện vệ sinh với không biết làm vậy có được không nữa...\"\n\n\"Thiên tài à!!?? Truyền máu tự thân luôn đi! Đằng nào không làm cũng chết!\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "時には蜘蛛の魔女の神カバーのおかげで窮地を脱し。\n\n「うおっ！　なんだこのクソデカ奇形グレムリン！　臓器と癒着してる……いや、電気ウナギと融合したって話だったか。そっち由来のやつか？　これは切除……いや下手に手を出さない方がいいか。でも心臓圧迫してるから位置だけ直して……」\n\n歪な臓器を整理し健康に回復できるようにして。\n\n「嘘だろ頭蓋骨に穴空いてる！　いやそもそも頭蓋骨の骨の形がおかしいな。負荷が一点に集中してそこが根本的に弱くなってるんだ。なんだこの骨の突起！？　脳に食い込んで傷口引き裂いて広げてる！　絶対これ疾患だろ！　切除……していいんだよな？　ここからとった骨を削って頭蓋骨の穴に形合わせて埋めて……ひーっ！　グロいグロい！」\n\n触りたくないけど触らないわけにもいかない頭部の重症をどうにかこうにか治し。",
+      "vi_text": "Lúc thì thoát hiểm nhờ pha hỗ trợ xuất thần của Tri Chu Phù Thủy.\n\n\"Ối! Cái quái gì đây, cục Gremlin dị dạng to tổ bố này! Nó dính liền vào nội tạng rồi... Không, nghe bảo cô ấy hợp nhất với lươn điện mà nhỉ. Thứ này bắt nguồn từ đó à? Cái này cắt bỏ... thôi, không nên động vào bừa bãi thì hơn. Nhưng nó đang chèn ép tim nên chỉnh lại vị trí thôi...\"\n\nSắp xếp lại mớ nội tạng méo mó để cô ấy có thể hồi phục khỏe mạnh.\n\n\"Đùa à, hộp sọ bị thủng một lỗ! Mà vốn dĩ hình dáng xương sọ cũng bất thường nữa. Áp lực dồn vào một điểm khiến chỗ đó yếu ngay từ cấu trúc rồi. Mấu xương gì thế này!? Nó đâm vào não làm vết thương bị xé rách rộng ra! Chắc chắn đây là bệnh lý rồi! Cắt bỏ... được đúng không? Gọt phần xương lấy từ đây cho khớp hình dáng lỗ thủng trên hộp sọ rồi lắp vào... Áa! Kinh quá, kinh quá!\"\n\nChữa trị bằng được vết thương nặng ở đầu dù không muốn chạm vào chút nào nhưng không chạm cũng không xong."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "本業のお医者さんが見たらブチ切れる行き当たりばったり素人手術だったと思う。\n\nしかし縫合速度だけは本業顔負けだったはずだ。おかげで出血は最低限。酷く切り裂かれていた傷口も、傷跡が残らないよう精密に縫い合わせられた。\n\n全ての手術を30分で済ませ、俺は居間にでっちあげた簡易手術台の横の椅子に座りこみ精魂尽き果て燃え尽きた。\n\n「もー無理。これ以上は無理。これでダメなら無理」\n\n「お疲れ、大利……」",
+      "vi_text": "Tôi nghĩ nếu bác sĩ chuyên nghiệp mà thấy cảnh này chắc nổi điên lên mất, đúng là ca phẫu thuật nghiệp dư làm đến đâu hay đến đó.\n\nNhưng riêng tốc độ khâu thì chắc chắn không hề thua kém bác sĩ thật. Nhờ vậy lượng máu mất được giữ ở mức tối thiểu. Những vết rách nặng nề cũng được tôi khâu lại tỉ mỉ để không để lại sẹo.\n\nXong xuôi toàn bộ ca phẫu thuật trong 30 phút, tôi ngồi phịch xuống chiếc ghế cạnh bàn mổ tạm bợ vừa dựng trong phòng khách, kiệt sức đến cạn sạch năng lượng.\n\n\"Hết chịu nổi rồi. Không làm thêm được nữa đâu. Thế này mà vẫn không xong thì tôi chịu.\"\n\n\"Anh vất vả rồi, Oori...\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "窓の外から蜘蛛の魔女が脚を伸ばしてタオルを俺の額に当て労ってくれる。\n\n蜘蛛の魔女さんもお疲れ様です。完璧な細さと強度の縫合糸を作ってくれたし、輸血補助もしてくれたし、お互いどちらが欠けても手術は成り立たなかった。\n\n一応、真っ青な顔の人魚の魔女は弱々しく胸を上下させまだ呼吸している。一時は激しく痙攣をおこし心臓が止まりかけたが、急場はしのいだ。たぶん。恐らくは。\n\nここから先、どう転ぶか全くわからない。\n\n切っちゃいけない何かを切ってしまった可能性はある。",
+      "vi_text": "Tri Chu Phù Thủy vươn chân từ ngoài cửa sổ vào, đặt chiếc khăn lên trán chăm sóc tôi.\n\nTri Chu Phù Thủy-san cũng vất vả rồi. Cô ấy vừa tạo ra chỉ khâu có độ mảnh và độ bền hoàn hảo, vừa hỗ trợ truyền máu, thiếu một trong hai người thì ca phẫu thuật này đã không thể thành công.\n\nTạm thời thì Nhân Ngư Phù Thủy với gương mặt trắng bệch vẫn đang thở, lồng ngực phập phồng yếu ớt. Có lúc cô ấy co giật dữ dội, tim suýt ngừng đập, nhưng đã qua cơn nguy kịch rồi. Chắc vậy. Có lẽ thế.\n\nTừ giờ trở đi chuyện sẽ diễn biến thế nào thì tôi hoàn toàn không biết.\n\nCó khả năng tôi đã cắt nhầm thứ gì đó không được phép cắt."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "繋いではいけないものを繋いでしまった可能性もある。\n\n合併症、二次感染、縫合不全、見逃した体内の負傷の悪化。\n\nどんな事だってあり得る。特に不十分な消毒と殺菌で手術を行ったから、細菌感染の類は心配で仕方ない。\n\nしかし、魔女は体が丈夫だ。\n\n北の魔女はかつてヒヨリに腹をぶち抜かれ生死の境を彷徨ってもなお復活を遂げ、今では元気に魔物と戦っているという。",
+      "vi_text": "Cũng có khả năng tôi đã nối nhầm thứ không được phép nối.\n\nBiến chứng, nhiễm trùng thứ phát, bung vết khâu, vết thương nội tạng bị bỏ sót trở nặng.\n\nChuyện gì cũng có thể xảy ra cả. Nhất là khi tôi phẫu thuật trong điều kiện khử trùng và diệt khuẩn sơ sài, nên mấy chuyện như nhiễm khuẩn thật sự đáng lo.\n\nTuy nhiên, cơ thể Phù Thủy rất khỏe.\n\nNghe nói Phù Thủy Phương Bắc từng bị Hiyori bắn thủng bụng, cận kề cửa tử mà vẫn hồi phục được, giờ còn đang khỏe mạnh đi đánh nhau với ma vật nữa kia."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "できる限りの事はした。あとは魔女の生命力に賭けるしかない。\n\n術後しばらく休憩した後、俺は人魚の魔女を風呂場に担いでいった。水中にいた方が調子が良いらしいから、水に沈めておいた方が回復が早いのではないかと思ったのだ。\n\nしかし、水を貯めた浴槽に人魚の魔女を入れた瞬間に急激に冷えていた体が温まり心拍数が上昇。人魚の魔女は苦しそうに呻いた。\n\n慌てて水から引き上げると体温と脈拍は正常に戻り、触診した限りでは血管破裂も無しで済んだ。\n\nあ、あぶねぇ。良かれと思って殺してしまうところだった。",
+      "vi_text": "Những gì làm được tôi đều đã làm rồi. Phần còn lại chỉ đành trông cậy vào sức sống của Phù Thủy thôi.\n\nNghỉ ngơi một lát sau ca mổ, tôi vác Nhân Ngư Phù Thủy vào phòng tắm. Nghe bảo ở dưới nước thể trạng cô ấy tốt hơn, nên tôi nghĩ ngâm cô ấy trong nước chắc sẽ hồi phục nhanh hơn.\n\nThế nhưng, ngay khoảnh khắc thả Nhân Ngư Phù Thủy vào bồn nước đầy, cơ thể đang lạnh ngắt của cô ấy đột ngột nóng lên và nhịp tim tăng vọt. Nhân Ngư Phù Thủy rên lên đầy đau đớn.\n\nTôi vội vàng nhấc cô ấy ra khỏi nước thì thân nhiệt lẫn mạch đập trở lại bình thường, sờ kiểm tra sơ bộ thì may là không bị vỡ mạch máu.\n\nN-nguy hiểm thật. Suýt chút nữa thì lòng tốt của mình hại chết người ta rồi."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "重症を負った人魚の魔女にとって、水中バフによる体の活性化はむしろ逆効果らしい。パワーアップが逆に体への負担になる。\n\n下手に動かしても傷口が開きそうだったので、人魚の魔女は居間のソファをベッド代わりに寝かせ、濡らした毛布をかけ安静にしてもらう事にした。\n\n「ミーミーミミミー……ミッ！？　ミミミッ！」\n\n鼻歌を歌いながら室内散歩をしていたセキタンが人魚の魔女を見つけてびっくりし、火を吹いて威嚇したので引き離して攻撃してはいけないと言い含める一幕もあったりしつつ、人魚の魔女の入院生活は幕を開けた。\n\n人魚の魔女は丸二日、意識不明の昏睡状態だった。",
+      "vi_text": "Với Nhân Ngư Phù Thủy đang bị thương nặng, việc cơ thể được kích hoạt nhờ hiệu ứng tăng cường dưới nước lại thành phản tác dụng. Tăng sức mạnh ngược lại còn gây gánh nặng cho cơ thể.\n\nDi chuyển bừa bãi có vẻ sẽ làm bục vết thương, nên tôi để Nhân Ngư Phù Thủy nằm trên ghế sofa phòng khách thay giường, đắp lên một tấm chăn ướt cho cô ấy nghỉ ngơi tĩnh dưỡng.\n\n\"Mii mii mimi mii... Mi!? Mimimi!\"\n\nSekitan đang vừa ngân nga vừa đi dạo trong nhà thì bắt gặp Nhân Ngư Phù Thủy, giật mình phun lửa đe dọa nên tôi phải tách nó ra dặn kỹ là không được tấn công. Xen lẫn cảnh đó, chuỗi ngày nằm viện của Nhân Ngư Phù Thủy đã chính thức bắt đầu.\n\nNhân Ngư Phù Thủy rơi vào trạng thái hôn mê bất tỉnh suốt hai ngày trời."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "しかし三日目になると目を開け、話しかけたり目の前で物を動かしたりすると反応するようになった。\n\n四日目には激しく咳き込んだが、大きな血痰を吐き出してからは咳も収まり、水を飲めるようになった。\n\n五日目には食事（魚）をとれるようになる。\n\n俺が目を合わせないようにしつつ魚を配膳すると、人魚の魔女は黙って飯を受け取り、もそもそ食べた。何か言いかける気配を感じたが、言葉が出てくる前に逃げたので何を言おうとしたのかは分からない。\n\n本当なら蜘蛛の魔女に看病してもらえたらそれが一番安心だし楽なのだが、人魚の魔女は蜘蛛が怖いらしい。蜘蛛の魔女の方も怖がられているせいで近づくと理性が揺さぶられるため、済まなさそうに看病はできないと謝られた。",
+      "vi_text": "Nhưng sang ngày thứ ba cô ấy đã mở mắt, bắt đầu có phản ứng khi tôi nói chuyện hay đưa đồ vật qua lại trước mặt.\n\nSang ngày thứ tư cô ấy ho dữ dội, nhưng sau khi khạc ra một cục đờm máu lớn thì cơn ho cũng dịu xuống và bắt đầu uống được nước.\n\nĐến ngày thứ năm cô ấy đã bắt đầu ăn uống (cá) được.\n\nKhi tôi vừa tránh giao tiếp bằng mắt vừa bưng cá tới, Nhân Ngư Phù Thủy im lặng nhận lấy rồi ăn chầm chậm. Tôi cảm thấy cô ấy định nói gì đó, nhưng trước khi lời kịp thốt ra tôi đã chuồn mất nên không biết cô ấy định nói gì.\n\nĐúng ra nhờ Tri Chu Phù Thủy chăm sóc thì vừa yên tâm vừa nhàn nhất, nhưng xem ra Nhân Ngư Phù Thủy sợ nhện. Phía Tri Chu Phù Thủy cũng vì bị sợ nên cứ lại gần là lý trí bị lung lay, đành áy náy xin lỗi rằng cô ấy không chăm bệnh được."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "いやいいんスよ全然。\n\nそもそもウチは病院じゃない。診療報酬も手術代も貰っていない。なんなら今すぐ叩き出したって文句を言われる筋合いはない。\n\n魔法杖職人が魔女の手術して入院生活の世話してるってわけわかんねーぞ。早く元気になって視界から消え失せて欲しい。\n\n人魚の魔女は日に日に元気になっていった。\n\n顔色が良くなり、食欲も増し、真夜中に不思議な音色の鼻歌を歌うようになった。",
+      "vi_text": "Không sao đâu, thật đấy.\n\nVốn dĩ nhà tôi có phải bệnh viện đâu. Tiền khám lẫn tiền phẫu thuật tôi cũng không nhận đồng nào. Thậm chí bây giờ có đuổi thẳng ra ngoài cũng không có lý gì bị phàn nàn.\n\nThợ rèn trượng phép mà đi phẫu thuật cho Phù Thủy rồi còn lo chăm sóc nằm viện nữa, thật khó hiểu hết sức. Mong cô ấy mau khỏe rồi biến khuất khỏi tầm mắt tôi đi cho rồi.\n\nNhân Ngư Phù Thủy ngày càng khỏe ra.\n\nSắc mặt cô ấy khá lên, ăn uống cũng ngon miệng hơn, đến nửa đêm còn bắt đầu ngân nga một giai điệu kỳ lạ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "病状の悪化や後遺症も特に見られず、六日目朝には抜糸。\n\n遠からず完全回復するだろう。\n\nだが一方で、俺の体調は日に日に悪化している。\n\n毎朝鏡を見るたび顔色が悪くなり、食欲が失せ、真夜中に目が覚め不眠の症状が出始めるようになった。固形物を食べると胃がもたれ、梅干し粥じゃないと食べられなくなった。\n\n家に知らん人がいるというだけでストレスが半端じゃない。",
+      "vi_text": "Không thấy bệnh tình trở nặng hay di chứng nào đáng kể, sáng ngày thứ sáu tôi cắt chỉ cho cô ấy.\n\nKhông bao lâu nữa cô ấy sẽ bình phục hoàn toàn thôi.\n\nThế nhưng ở chiều ngược lại, sức khỏe của tôi ngày càng tệ đi.\n\nMỗi sáng soi gương đều thấy sắc mặt tôi xanh xao hơn, ăn không thấy ngon, nửa đêm lại giật mình tỉnh giấc và bắt đầu xuất hiện triệu chứng mất ngủ. Cứ ăn đồ đặc là đầy bụng, ngoài cháo mơ muối ra tôi không nuốt nổi thứ gì khác.\n\nChỉ riêng chuyện có người lạ trong nhà thôi đã khiến tôi căng thẳng khủng khiếp rồi."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "入院六日目の夜、風呂に入ると髪の毛がごっそり抜けてゾッとした。\n\nこれほどのストレスは修学旅行で二泊三日の共同生活を強いられた時以来だ。悪夢再来である。\n\n俺は明日の朝一番で人魚の魔女を海に帰す事を決意した。\n\n彼女はまだ病み上がりだが、このままだと俺が病む。なんならもう病んでる。\n\n風呂上りに縁側で涼んでいると、居間から美しい歌声が聞こえてくる。",
+      "vi_text": "Tối ngày nằm viện thứ sáu, lúc đi tắm thấy tóc rụng cả nắm mà tôi rùng mình.\n\nMức độ căng thẳng đến thế này là lần đầu tiên kể từ hồi bị ép sống chung ba ngày hai đêm trong chuyến đi dã ngoại của trường. Cơn ác mộng quay lại rồi.\n\nTôi hạ quyết tâm sáng sớm mai sẽ đưa Nhân Ngư Phù Thủy về biển ngay lập tức.\n\nCô ấy vẫn mới ốm dậy, nhưng cứ thế này thì đến lượt tôi đổ bệnh mất. Thậm chí giờ tôi đã đổ bệnh sẵn rồi.\n\nTắm xong ra hiên nhà hóng mát, tôi nghe thấy giọng hát tuyệt đẹp vọng ra từ phòng khách."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "これだけ聞いてると素晴らしい歌い手なんだよなぁ。\n\n未知の言語なのか、それとも鳴き声なのかも判然とせず、歌の意味は分からない。しかし聞いていると悲しくも美しい深く雄大な海や、輝く星々と幽玄な月が想起される。\n\nつくづく惜しい。この歌のアルバムが発売されてたら観賞用と保存用で二つ買うのに。よりにもよってなぜ生歌なのか。\n\n縁側に腰かけぼんやり歌を聴いていると、地面から根っこが出てきて根招きしてきた。またもやフヨウが用事があるらしい。\n\n残念ながら蜘蛛の魔女が近くにいないので、渋々裏山に向かう。今度はなんだ？　まさかまた魔女が川辺に打ち上げられてるとかじゃないだろうな。",
+      "vi_text": "Chỉ nghe giọng hát thôi thì đúng là một ca sĩ xuất sắc đấy chứ.\n\nKhông rõ đó là một ngôn ngữ xa lạ hay chỉ là tiếng kêu, nên tôi không hiểu nghĩa bài hát. Nhưng khi nghe, trong đầu lại hiện lên vùng biển sâu hùng vĩ vừa buồn vừa đẹp, cùng những vì sao lấp lánh và vầng trăng huyền ảo.\n\nThật sự quá đáng tiếc. Nếu bài hát này mà phát hành album thì tôi đã mua hai đĩa, một để nghe còn một để cất sưu tầm rồi. Sao trong bao nhiêu thứ lại là hát sống cơ chứ.\n\nĐang ngồi ngoài hiên thẩn thờ nghe hát thì mấy cái rễ cây trồi lên từ mặt đất vẫy gọi tôi. Xem ra Fuyou lại có chuyện cần tìm rồi.\n\nTiếc là Tri Chu Phù Thủy không ở gần đây nên tôi đành miễn cưỡng đi về phía ngọn núi sau nhà. Lần này lại là chuyện gì đây? Đừng bảo lại có thêm Phù Thủy nào dạt vào bờ sông nữa nhé."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "調子の悪い体でよたよた裏山のフヨウが生えている場所まで行くと、フヨウは蔓で俺の腰を捕まえ、有無を言わさず引き寄せた。\n\n「は！？　何すんだおい！」\n\n「おじさん、口開けて？」\n\n何をされるか分からないので口をギュッと閉じる。するとちょっと怒っている様子のフヨウは俺の口を上に向かせてこじ開け、束ねた花びらの先端から分泌される黄金の液体を二滴垂らした。\n\n喉に細い蔦を差し込まれ無理やり嚥下させられ、数年前の恐怖がフラッシュバックする。",
+      "vi_text": "Lê tấm thân mệt mỏi đi tới chỗ Fuyou mọc trên ngọn núi sau nhà, con bé liền dùng dây leo quấn lấy eo tôi, không nói không rằng kéo tuột lại gần.\n\n\"Hả!? Làm cái gì thế này!\"\n\n\"Chú ơi, há miệng ra đi?\"\n\nKhông biết con bé định làm gì nên tôi mím chặt miệng lại. Thế là Fuyou có vẻ hơi bực mình, ngửa mặt tôi lên rồi cạy miệng ra, nhỏ hai giọt chất lỏng màu vàng kim tiết ra từ đầu chùm cánh hoa vào trong.\n\nMột sợi dây leo mảnh bị nhét vào cổ họng ép tôi nuốt xuống, nỗi sợ mấy năm trước liền ùa về."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 153,
+      "jp_text": "ま　た　こ　れ　か　！\n\nなんなんだよ！　花の魔女にも飲まされたけど、この液体なに？　何を飲まされてるんだ俺は。こえーよ！\n\nどうやらフヨウに飲まされた黄金の液体も花の魔女の物と同じらしく、甘く香り高く、自然の力が体に満ちるような心地よさがあった。\n\nダルかった体には力が漲り、重く感じていた胃腸も軽くなる。\n\n飲んだ感じ、悪い物ではなさそうなんだよな。でも花の魔女はこの液体を巡って人が死ぬかもみたいな事言ってたし、とにかく得体が知れなさ過ぎる。\n\n俺は蔓を解かれて解放され、フヨウに抗議した。お前ら母娘揃って酷いぞ。",
+      "vi_text": "Lại là thứ này nữa à!\n\nCái quái gì thế này! Trước cũng bị Hoa Phù Thủy ép uống rồi, nhưng chất lỏng này là gì vậy? Rốt cuộc tôi đang bị bắt uống cái gì thế. Đáng sợ quá!\n\nXem ra chất lỏng màu vàng kim Fuyou cho uống cũng giống hệt thứ của Hoa Phù Thủy, ngọt ngào thơm ngát, mang lại cảm giác dễ chịu như thể sức mạnh tự nhiên đang tràn đầy khắp cơ thể.\n\nCơ thể đang rệu rã bỗng tràn trề sinh lực, bụng dạ nãy giờ nặng nề cũng trở nên nhẹ nhõm.\n\nUống vào thấy có vẻ không phải thứ độc hại gì. Nhưng Hoa Phù Thủy từng nói mấy câu đại loại như sẽ có người chết vì tranh giành thứ chất lỏng này, tóm lại là quá kỳ quái, không biết rõ nó là gì.\n\nĐược thả khỏi đám dây leo, tôi lập tức phản đối Fuyou. Hai mẹ con nhà mấy người quá đáng y hệt nhau."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "jp_text": "「何を飲まされてるんだこれは。説明してくれたっていいだろ？」\n\n「おじさん、調子悪そうだったから。あの女のせいでしょ？　あの女がおじさんの家に居座ってるから、おじさん苦しいんでしょ？」\n\nフヨウは頬をぷくーっと膨らませお怒りだ。いかにもイラついた様子で、蔓を振り回し近くの巨木を殴る。\n\n八つ当たりを受けた巨木の幹は深く抉れ、ミシミシ音を立てながらゆっくり倒れ地響きを上げた。\n\nフ、フヨウさん？　だいぶお強くなられましたね……？　奥多摩に来たばかりの頃とは段違いに強くなってるぞ。",
+      "vi_text": "\"Nhóc vừa bắt ta uống thứ gì thế này. Giải thích một câu cũng được mà?\"\n\n\"Tại con thấy chú có vẻ không khỏe. Là tại cô ta đúng không? Tại cô ta cứ bám lì ở nhà chú nên chú mới khổ sở đúng không?\"\n\nFuyou phồng má lên giận dỗi. Trông con bé rõ là đang bực bội, vung dây leo quất thẳng vào thân cây cổ thụ gần đó.\n\nThân cây cổ thụ bị trút giận lên liền khoét sâu một mảng, kêu răng rắc rồi từ từ đổ rầm xuống làm rung chuyển mặt đất.\n\nF-Fuyou-san? Nhóc khỏe lên nhiều quá rồi đấy...? So với hồi mới tới Okutama thì mạnh lên khác hẳn một bậc rồi đấy."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "jp_text": "「まあそうだけど。ストレスの原因が100%人魚の魔女なのはその通りだけど、好き好んで家に上げてるわけじゃないからな？　死にそうだから助けただけで、明日には追い出すつもりだ」\n\n「ふーん。ふーーーーん？　私はお家に入れてくれなかったのに。あの人魚はお泊りさせるんだ。そんな苦しい思いをしてまで泊めてあげるんだ？」\n\n「ああ？　なんだぁ？　嫉妬かよ。だるっ！」\n\nフヨウが不機嫌な理由が分かり俺も不機嫌になる。せっかくなんか飲まされて上向いた体調が悪化した気がする。\n\n面倒で苦しい人間関係を避けて田舎に引きこもっているのに。ダル過ぎる。そういうのやめてくれマジで。人間関係のゴタゴタをやるなら俺と関係ないところでやってくれ。",
+      "vi_text": "\"Ừ thì đúng là vậy. Nguyên nhân gây căng thẳng 100% là do Nhân Ngư Phù Thủy thật, nhưng đâu phải ta thích thú gì mà cho cô ấy vào nhà đâu nhé? Chỉ vì thấy sắp chết nên mới cứu thôi, ngày mai ta tính đuổi đi rồi.\"\n\n\"Hừm. Hừmmmm? Vậy mà con thì chú không chịu cho vào nhà. Cô nhân ngư kia thì chú lại cho ngủ lại cơ đấy. Khổ sở đến thế mà chú vẫn cho cô ta ở nhờ à?\"\n\n\"Hả? Cái gì thế? Ghen tị à. Phiền quá đấy!\"\n\nHiểu ra lý do Fuyou khó ở xong, tôi cũng đâm ra bực mình theo. Khó khăn lắm mới uống thứ gì đó cho cơ thể khá lên được chút mà cảm giác lại sắp tệ đi nữa rồi.\n\nTôi đã trốn về vùng quê sống ẩn dật để né mấy mối quan hệ rắc rối mệt mỏi rồi cơ mà. Phiền phức quá mức. Làm ơn dẹp mấy chuyện đó đi giùm cái. Muốn rắc rối chuyện quan hệ thì đi chỗ nào không liên quan đến tôi mà làm ấy."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "jp_text": "げんなりしていると、フヨウは目を妖しく光らせ囁いた。\n\n「ねえ。あの女を殺して吸えば、すっごい良い栄養になるよ。私、もっともっと強くて綺麗になれる。蜘蛛さんは『魔女は殺しちゃダメ』って言ってたけど、おじさんを虐めてる女を生かす意味、分かんないもん。\n\nおじさんが良いって言ってくれれば、おじさんを困らせてる魔女を消してあげるよ？」\n\nフヨウはどうやら自分では蠱惑的だと思っているらしい甘い囁きで誘惑してくる。\n\nはん！　ガキが。なーにが「消してあげるよ」だ。",
+      "vi_text": "Trong lúc tôi đang ngao ngán, Fuyou đôi mắt lóe lên vẻ kỳ quái rồi thì thầm.\n\n\"Này chú. Nếu giết rồi hút cạn cô ta thì sẽ thành chất dinh dưỡng cực kỳ tốt đấy. Con sẽ trở nên mạnh hơn, xinh đẹp hơn nữa. Nhện-san có dặn 'Không được giết Phù Thủy', nhưng con không hiểu để một kẻ đang bắt nạt chú sống sót thì có ý nghĩa gì chứ.\n\nChỉ cần chú đồng ý, con sẽ trừ khử mụ Phù Thủy đang làm phiền chú cho nhé?\"\n\nFuyou thì thầm dụ dỗ bằng giọng ngọt ngào mà xem ra con bé tự nghĩ là đầy mê hoặc.\n\nHừ! Đồ con nít. Cái gì mà \"trừ khử cho nhé\" chứ."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "jp_text": "せっかく苦労して治した患者を消すとかそれこそ意味分かんないだろ。\n\n人魚の魔女は速やかに俺の目の前から消え去って、俺の知らないところで健やかに過ごしてくれればそれでいい。\n\n「お前がアホ言うせいでお前が俺を困らせる女ナンバーワンになってるんだが」\n\n「！？　ごっ、ごめんなさい……！　嫌いにならないで！」\n\n突き放して言うと、フヨウは途端に弱気になり涙目で縋りついてきた。",
+      "vi_text": "Vất vả lắm mới chữa khỏi bệnh nhân xong giờ lại đi thủ tiêu thì mới đúng là vô nghĩa ấy.\n\nNhân Ngư Phù Thủy chỉ cần nhanh chóng biến mất khỏi tầm mắt tôi, rồi sống khỏe mạnh ở chỗ nào tôi không biết là đủ rồi.\n\n\"Tại nhóc cứ nói mấy lời ngớ ngẩn nên chính nhóc mới đang là đứa con gái làm phiền ta số một đấy.\"\n\n\"!? X-xin lỗi chú...! Đừng ghét con mà!\"\n\nVừa bị tôi gạt phắt đi, Fuyou lập tức xìu xuống, mắt rơm rớm bám chặt lấy tôi."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "jp_text": "「じゃ、もう二度と客を殺すなんて言うな」\n\n「はい……」\n\n「そもそも人魚の魔女を殺して吸いたいならなんで最初に俺に通報したんだよ」\n\n「えっとね、最初はこのまま魔物に殺されてくれれば栄養にできるなーって思ったんだけど。お母様が魔女と魔法使いは上手く使いなさいって言ってたから、上手く使おうと思ったけど、使い方分かんなかったから、おじさんに使い道ある？　って聞こうと思って、でもせっかく助けてやったのにおじさんを虐めてるから、このー！　って思って、」\n\n「あー、だいたい分かった」",
+      "vi_text": "\"Vậy thì từ giờ đừng bao giờ nói chuyện giết khách nữa.\"\n\n\"Vâng ạ...\"\n\n\"Mà vốn dĩ nếu muốn giết rồi hút Nhân Ngư Phù Thủy thì ngay từ đầu nhóc báo cho ta làm gì.\"\n\n\"Ờm thì, ban đầu con nghĩ cứ để cô ta bị ma vật giết luôn thì sẽ làm chất dinh dưỡng được. Nhưng mẹ từng dặn Phù Thủy và Pháp Sư thì phải biết tận dụng cho khéo, con cũng muốn tận dụng nhưng không biết dùng thế nào, nên định hỏi chú xem có dùng vào việc gì được không, cơ mà mất công cứu xong cô ta lại bắt nạt chú nên con tức quá mới...\"\n\n\"À, ta hiểu đại khái rồi.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "jp_text": "魔物っぽい感性出てるな。\n\nこれだけ打算的な考えしてるのに理由はどうあれ一度は人魚の魔女を助けようとしたんだから、そこを評価してやるべきだったかも知れない。まだ子供だしな。\n\n俺は叱られてションボリしているフヨウの根本にふかふかの腐葉土をたっぷり盛ってやり、枝葉を丁寧に手入れして、恍惚としている花娘を置いて家に帰った。\n\nとりあえずフヨウは落ち着かせたが、放置しているとまた機嫌を悪くして人魚の魔女に手を出しかねない。俺のストレス限界を別にしても患者には退院してもらわないとな。\n\n明けて翌朝になると、人魚の魔女は勝手に裏庭に出て、生け簀に半身を突っ込み半身浴でもしているかのようにまったりしていた。",
+      "vi_text": "Lộ rõ suy nghĩ kiểu ma vật rồi đấy.\n\nTuy suy tính thực dụng như thế nhưng dù lý do là gì, con bé cũng từng có ý định cứu Nhân Ngư Phù Thủy, có lẽ tôi nên ghi nhận điểm đó. Dù sao cũng còn là trẻ con mà.\n\nTôi đắp thật nhiều đất mùn lá tơi xốp quanh gốc cho Fuyou đang ỉu xìu vì bị mắng, tỉa tót cành lá cẩn thận, rồi để cô bé hoa đang mê mẩn ở lại mà đi về nhà.\n\nTạm thời đã dỗ được Fuyou bình tĩnh lại, nhưng cứ bỏ mặc thì không chừng con bé lại khó ở rồi ra tay với Nhân Ngư Phù Thủy mất. Chưa kể sức chịu đựng căng thẳng của tôi cũng tới giới hạn rồi, phải cho bệnh nhân xuất viện thôi.\n\nSáng hôm sau, Nhân Ngư Phù Thủy đã tự ý ra sân sau, ngâm nửa thân dưới vào bể nuôi cá sống rồi thư thả nghỉ ngơi như đang tắm nửa người vậy."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "jp_text": "肌はつやつやと潤い、鱗は生命力に満ち溢れ、朝日に照らされた長い金髪は黄金の束のように荘厳だ。\n\nすっかり元気を取り戻した人魚の魔女は、俺を見ると笑顔で手を振り挨拶してくる。\n\n「こんにちは！」\n\n「えっ……こんに……おはよ……こん、こんにちは？」\n\n「こんにちはー」",
+      "vi_text": "Làn da cô ấy căng bóng ẩm mượt, vảy tràn đầy sức sống, mái tóc vàng dài dưới ánh nắng ban mai trang nghiêm như một bó vàng ròng.\n\nNhân Ngư Phù Thủy đã khỏe lại hoàn toàn, vừa thấy tôi liền mỉm cười vẫy tay chào.\n\n\"Xin chào!\"\n\n\"Ơ... xin ch... chào buổi s... x-xin chào?\"\n\n\"Xin chào~\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "jp_text": "今、朝ですけど。\n\n時間帯に関係なく「こんにちは」使う業種の人？\n\nいや、そういえばこの魔女の口から「こんにちは」以外聞いた事ねぇな。やたら挨拶だけ達者だなと思っていたが、もしかしてこれしか喋れない？\n\nヤバすぎだろ。頭を怪我しておかしくなってしまったようだ。\n\nだから素人手術は危ないとあれほど。ヤバ過ぎる後遺症を負わせてしまって申し訳ない。でも命は助けたんだから勘弁して欲しい。",
+      "vi_text": "Giờ đang là buổi sáng mà.\n\nKiểu người làm nghề bất kể giờ giấc nào cũng chào \"xin chào\" à?\n\nKhoan đã, nhắc mới nhớ, tôi chưa từng nghe Phù Thủy này nói câu nào khác ngoài \"xin chào\" cả. Tôi cứ tưởng cô ấy chỉ giỏi chào hỏi thôi, không lẽ cô ấy chỉ nói được mỗi câu này?\n\nGay go quá rồi. Có vẻ bị chấn thương đầu nên đầu óc có vấn đề mất rồi.\n\nĐã bảo phẫu thuật nghiệp dư nguy hiểm lắm mà. Để lại di chứng nghiêm trọng thế này tôi thật sự có lỗi. Nhưng tôi đã cứu mạng cô ấy rồi nên mong cô ấy bỏ qua cho."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "jp_text": "「あの……すみません、たぶん言語野？　か何かに障害残っちゃったみたいですけど、ホント申し訳ないんですけど俺にはどうしようもないというか」\n\n「こんにちは？」\n\n「うっ。あのー、療養途中で放り出すのは、あの、アレですけど、無責任かなとも思うんですけど、そのー、ちゃんとした病院で改めて診てもらった方がいいかなみたいな。あの、た、退院で大丈夫ですか？　大丈夫ですよね？」\n\n「こんにちは、こんにちは」\n\n「あの、大丈夫って事ですか？」",
+      "vi_text": "\"À... xin lỗi, hình như vùng ngôn ngữ? Hay chỗ nào đó bị di chứng rồi thì phải, tôi thật sự rất xin lỗi nhưng tôi cũng không biết phải làm sao nữa...\"\n\n\"Xin chào?\"\n\n\"Ư. Ờ thì, đuổi đi giữa chừng khi đang dưỡng bệnh thì, ừm, hơi ấy thật, tôi cũng thấy mình hơi vô trách nhiệm, nhưng mà, ờm, cô nên tới bệnh viện đàng hoàng khám lại thì hơn. À, x-xuất viện được không ạ? Được đúng không?\"\n\n\"Xin chào, xin chào.\"\n\n\"À, ý cô là được ạ?\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "jp_text": "「こんにちは」\n\n「どっちだ……！」\n\n語彙が一つしか無いので肯定か否定かも分からない。\n\nだが、熱心に頷いているし、俺が河原の方を指して「ご自宅に帰りましょう」と言って歩き出すとピチピチ跳ねてついてきた。\n\nま、まあ良いや。全然良くない後遺症を負ってしまっているが、これ以上の治療は俺には無理です。心が痛いが後は正式なお医者さんに任せる他ない。",
+      "vi_text": "\"Xin chào.\"\n\n\"Rốt cuộc là ý nào đây...!\"\n\nVốn từ chỉ có đúng một câu nên không biết là đồng ý hay từ chối nữa.\n\nNhưng cô ấy gật đầu lia lịa, lúc tôi chỉ tay về phía bãi sông bảo \"Về nhà thôi nào\" rồi bước đi thì cô ấy cũng nhảy tưng tưng đi theo sau.\n\nTh-thôi kệ vậy. Dù để lại di chứng không ổn chút nào, nhưng điều trị thêm nữa thì tôi chịu thua. Tuy cũng áy náy nhưng phần còn lại chỉ đành giao cho bác sĩ chính quy thôi."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "jp_text": "河原に降りると、多摩川の増水はすっかり収まっていた。まだ水が濁っていて河原に流木や岩が漂着しているものの、水位は戻り流れの速さも緩い。\n\nフヨウに言って人魚の魔女も迷いの霧の効果対象外にしてもらっているから、今度は迷わず川を下っていけるはずだ。\n\n俺が川を指さし「ではお大事に」と言うと、人魚の魔女は水面と俺の顔を見比べ少し考え込んだ。\n\nそれからおもむろに自分の鱗を一枚剥がし、長い金髪をひと房鱗の端で切り取ると、ガサゴソ工作を始めた。\n\n俺としては突然の自傷行為にドン引きである。",
+      "vi_text": "Xuống tới bãi sông, nước lũ trên Sông Tama đã rút hẳn. Tuy nước vẫn còn đục và trên bãi sông rải rác gỗ trôi cùng đá tảng dạt vào, nhưng mực nước đã hạ xuống và dòng chảy cũng êm đềm trở lại.\n\nTôi đã dặn Fuyou loại Nhân Ngư Phù Thủy khỏi phạm vi tác động của sương mù lạc lối rồi, nên lần này chắc cô ấy sẽ xuôi dòng mà không bị lạc nữa.\n\nKhi tôi chỉ tay ra sông bảo \"Vậy cô giữ gìn sức khỏe nhé\", Nhân Ngư Phù Thủy nhìn qua lại giữa mặt nước và mặt tôi rồi suy nghĩ một lúc.\n\nSau đó cô ấy thong thả bóc một chiếc vảy trên người mình, dùng cạnh vảy cắt lấy một lọn tóc vàng dài, rồi bắt đầu lúi húi làm thủ công.\n\nTôi thì chỉ thấy hãi trước hành vi tự làm hại bản thân đột ngột này."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "jp_text": "やべぇよこれ、やっぱまだ入院が必要なのでは、と考え直しかけたが、人魚の魔女が作った物を見て納得した。\n\n人魚の魔女は、自分の髪と鱗で首飾りを作っていた。気品のある黄金の紐に美しい群青色の鱗があしらわれた見事な首飾りだ。\n\n人魚の魔女は俺に首飾りを差し出しながら、口をぱくぱく動かした。\n\n「こ……こん……あ……う……」\n\n「？」",
+      "vi_text": "Gay go rồi, hay là vẫn cần nằm viện thêm nhỉ, tôi vừa định nghĩ lại thì nhìn thấy thứ Nhân Ngư Phù Thủy làm ra tôi liền hiểu ra.\n\nNhân Ngư Phù Thủy đã dùng tóc và vảy của mình để làm một sợi dây chuyền. Đó là một sợi dây chuyền tinh xảo, với sợi dây vàng kim trang nhã đính chiếc vảy xanh lam thẫm tuyệt đẹp.\n\nNhân Ngư Phù Thủy đưa sợi dây chuyền về phía tôi, miệng mấp máy.\n\n\"X... xin... c... ư...\"\n\n\"?\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "jp_text": "「……あり、ありがとう！」\n\n人魚の魔女はニッコリ笑って言うと、俺に手を振り水面に身を躍らせた。\n\n高い水しぶきを上げ多摩川に飛び込んだ人魚の魔女は、水面から顔を出しもう一度俺に手を振り、白波で川面を割りながら爆速で下流へ泳ぎ去った。\n\n受け取った人魚の首飾りを握り、俺はホッと一息吐く。\n\nなんだ、喋れるじゃないか。言語野の障害は一時的なものだったらしい。",
+      "vi_text": "\"...Cảm, cảm ơn!\"\n\nNhân Ngư Phù Thủy mỉm cười thật tươi nói xong liền vẫy tay với tôi rồi lao mình xuống mặt nước.\n\nNhảy ùm xuống Sông Tama làm bọt nước bắn lên cao, Nhân Ngư Phù Thủy thò đầu lên khỏi mặt nước vẫy tay với tôi thêm lần nữa, rồi rẽ sóng trắng lao vút về phía hạ lưu với tốc độ kinh người.\n\nNắm chặt sợi dây chuyền của nhân ngư vừa nhận trong tay, tôi thở phào một hơi.\n\nHóa ra vẫn nói được đấy chứ. Xem ra tổn thương ở vùng ngôn ngữ chỉ là tạm thời thôi."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 295,
+      "jp_text": "よくわからんが、「こんにちは」と「ありがとう」が言えるなら、他の言葉もだんだん喋れるようになっていくだろう。たぶん。知らんけど。\n\nはーまったく、とんだ闖入者だったぜ。\n\nこの一週間でだいぶ胃をやられた。\n\nで、素人緊急手術と入院のお代はこの首飾りか……\n\nまあ綺麗だし、魔女の贈り物ってそれだけでワクワクする。\n\n悪くないアクシデントだったと思っておこう。",
+      "vi_text": "Không rõ lắm, nhưng đã nói được \"xin chào\" với \"cảm ơn\" rồi thì mấy từ khác chắc cũng dần dần nói lại được thôi. Chắc vậy. Ai mà biết được.\n\nHaa, thật tình, đúng là một vị khách không mời rắc rối.\n\nMột tuần nay dạ dày tôi bị hành nặng rồi.\n\nRồi tiền công ca mổ khẩn cấp nghiệp dư với nằm viện là sợi dây chuyền này à...\n\nMà nó cũng đẹp, chỉ riêng việc là quà của Phù Thủy thôi đã đủ thấy háo hức rồi.\n\nCứ coi như đây là một sự cố không tệ đi vậy."
+    }
+  ]
+}

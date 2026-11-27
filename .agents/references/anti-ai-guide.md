@@ -24,7 +24,7 @@
 | `会う` / `お目にかかる` | Dùng từ phong kiến: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
 | `ひれ伏す` / `倒れ込む` | Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
 | `世界` | *trên cõi đời này, cõi đời, cõi trần, chốn nhân gian* | *trên thế giới, trần thế* | Bản gốc `世界` chỉ là "thế giới"; tự ý thêm "cõi đời, cõi trần" làm văn bị cải lương, sến súa. |
-| `落ちる` / `低下する` / `減る` | *thê thảm, sụt giảm thê thảm* | *thấp hơn hẳn, giảm sút đáng kể, giảm mạnh, sụt giảm mạnh, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
+| `落ちる` / `低下する` / `減る` | *sụt giảm thê thảm* | *thấp hơn hẳn, giảm sút đáng kể, giảm mạnh, sụt giảm mạnh, nặng nề* | AI có tật xấu thích phóng đại cảm xúc, làm mất đi tính chân thực của lời kể. |
 | `わけだ` / `のも無理はない` | *Bảo sao mà chẳng muốn chặn cuộc gọi* | *Chặn là phải, hèn chi...* | Người thật ngắt câu dứt khoát; AI thường bôi chữ thành câu trần thuật lê thê. |
 | `私の...` / `私の...` | Lặp từ sở hữu thừa: *Cha mẹ tôi, em gái tôi và bạn tôi* | *Cha mẹ, em gái và bạn tôi* | Tiếng Việt không lặp lại đại từ sở hữu ở mọi vế câu như tiếng Anh hay tiếng Nhật. |
 | `どれほど` / `だとしても` | Dùng từ văn học cũ: *thật... biết bao, dẫu, âu cũng là* | *vô cùng..., dù, chẳng qua cũng là* | Tránh các liên từ, thán từ mang giọng văn thơ cũ kỹ, sến súa làm mất chất khẩu ngữ hiện đại. |
@@ -81,7 +81,7 @@
 | `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `天下一` | *số một thiên hạ, vô địch thiên hạ* | *số một thế giới, giỏi nhất thế giới, đỉnh nhất* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
 | `統治` | *ách thống trị* | *sự cai trị, quyền cai quản, cách quản lý* | Dùng từ khách quan trung tính, tránh từ cải lương mang âm hưởng phong kiến cũ. |
-| `明け渡す` | *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* | Trao giao quyền quản lý hành chính, không phải thần dân dâng phẩm vật cho vua. |
+| `明け渡す` | *trao dâng, sẵn lòng dâng, dâng lên cho, dâng cho, đem dâng, dâng tặng, dâng nạp, dâng nộp, kính dâng, hiến dâng, xin dâng* | *trao lại, giao lại, nhường lại* | Trao giao quyền hành chính hoặc vật phẩm, không dùng lối cổ trang thần dân dâng phẩm vật cho vua. Phân biệt với nghĩa tự nhiên được phép như "nước đang dâng lên cao". |
 | `非道な` / `残酷な` | *táng tận lương tâm* | *quá tàn nhẫn* | Nói trực diện mức độ tàn nhẫn, tránh thành ngữ hoa mỹ. |
 | `苦難` | *khổ ải, nỗi khổ ải* | *những khó khăn, gian nan* | Tránh từ tôn giáo sến súa cho sự vất vả đời thường. |
 | `功績` | *công trạng lớn lao, công trạng* | *thành tích, kết quả, đóng góp* | Tránh từ xưng tụng phong kiến. |
@@ -140,7 +140,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `本拠地` / `併合` | *đại bản doanh, thôn tính* | *căn cứ, trụ sở, sáp nhập, chiếm đóng* | Từ ngữ tổ chức hiện đại. |
 | `修得` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* | Học kỹ năng/phép thuật đời thường, không phải lĩnh hội đạo pháp tu tiên. |
 | `統治` | *ách thống trị* | *sự cai trị, quyền cai quản* | Từ ngữ hành chính khách quan, không dùng từ cải lương phong kiến. |
-| `明け渡す` | *dâng, sẵn lòng dâng* | *trao lại, giao lại, nhường lại* | Bàn giao quyền hạn, không phải thần tử dâng nạp cho vua chúa. |
+| `明け渡す` | *trao dâng, sẵn lòng dâng, dâng lên cho, dâng cho, đem dâng, dâng tặng, dâng nạp, dâng nộp, kính dâng, hiến dâng, xin dâng* | *trao lại, giao lại, nhường lại* | Bàn giao quyền hạn hoặc vật phẩm, không dùng lối thần tử dâng nạp cho vua chúa. Phân biệt với nghĩa tự nhiên được phép như "nước đang dâng lên cao". |
 | `天下` / `天下一` | *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
 | `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, hàng thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `異変` / `異常` | *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* | Hiện tượng bất thường, tránh từ ngữ huyền huyễn. |
@@ -163,7 +163,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `恩恵` (từ trang bị) | *đặc ân, đặc ân từ kiệt tác* | **lợi ích, ưu thế, công dụng, tác dụng** | Trang bị mang lại lợi ích thực tế cho người dùng, không phải ban phát đặc ân tôn giáo. |
 | `特に` | *hơn bao giờ hết* | **đặc biệt, rất, vô cùng** | Gốc chỉ là trạng từ chỉ mức độ "đặc biệt", không có so sánh tuyệt đối với quá khứ. |
 | `統治` | *ách thống trị* | **sự cai trị, quyền cai quản, cách quản lý** | Dùng từ khách quan trung tính, tránh từ cải lương mang âm hưởng phong kiến cũ. |
-| `明け渡す` | *dâng, sẵn lòng dâng* | **trao lại, giao lại, nhường lại** | Trao giao quyền quản lý hành chính, không phải thần dân dâng phẩm vật cho vua. |
+| `明け渡す` | *trao dâng, sẵn lòng dâng, dâng lên cho, dâng cho, đem dâng, dâng tặng, dâng nạp, dâng nộp, kính dâng, hiến dâng, xin dâng* | **trao lại, giao lại, nhường lại** | Trao giao quyền hành chính hoặc vật phẩm, tránh nâng cấp cổ trang. Phân biệt với nghĩa tự nhiên được phép như "nước đang dâng lên cao". |
 | `負傷率` | *tỷ lệ thương vong* | **tỷ lệ bị thương** | `負傷` là bị thương; `死傷` hay `死` mới là chết/thương vong. Cấm phóng đại chết chóc. |
 | `揺れる` | *chao đảo, tầm nhìn chao đảo* | **rung lắc, đảo lộn, hoa mắt** | Gốc chỉ thị giác bị rung lắc cơ học do choáng váng. |
 | `気の抜けた息` | *hơi thở dài thườn thượt* | **thở hắt ra một hơi yếu ớt, thở hắt ra** | Hơi thở yếu ớt khi kiệt sức ngất xỉu, không phải thở dài ngao ngán. |

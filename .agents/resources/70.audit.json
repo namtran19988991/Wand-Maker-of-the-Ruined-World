@@ -1,0 +1,87 @@
+{
+  "agent": "novel-editor",
+  "chapter": 70,
+  "summary": "Bản dịch Chương 70 giữ tốt giọng kể đời thường của nhân vật chính, tuân thủ chuẩn niệm chú, hậu tố danh xưng và thuật ngữ từ điển, đồng thời sạch từ cấm AI. Cần điều chỉnh một số chỗ dịch word-by-word gây gãy kết hợp từ, thiếu chủ ngữ/tân ngữ, ngắt sai ranh giới câu hoặc thêm từ đệm rườm rà để đảm bảo chính xác và tự nhiên hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 19,
+      "current_text": "Khi đó, ma pháp hóa rồng niêm phong trong cuộn phép sẽ mang dạng \"ma pháp biến Oori Kenshi thành rồng\".",
+      "proposed_text": "Khi đó, ma pháp hóa rồng niêm phong trong cuộn phép sẽ thành \"ma pháp biến Oori Kenshi thành rồng\".",
+      "reason": "Từ 'mang dạng' là diễn đạt dư và hơi gượng so với 'になっている' trong bản gốc; rút gọn thành 'sẽ thành' để sát nghĩa và tự nhiên hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Vì vậy, giả sử Fuyou kích hoạt cuộn phép đó, kết quả sẽ thành \"Ở gần đây không có đối tượng biến thân là Oori Kenshi. Hiệu ứng ma pháp vô hiệu\".",
+      "proposed_text": "Vì vậy, cho dù là Fuyou chẳng hạn kích hoạt cuộn phép đó, kết quả cũng sẽ thành \"Ở gần đây không có đối tượng biến thân là Oori Kenshi. Hiệu ứng ma pháp vô hiệu\".",
+      "reason": "Khôi phục sắc thái ví dụ 'あたり' ('chẳng hạn') và quan hệ nhượng bộ '～たとしても' ('cho dù... cũng') bị lược đổi thành giả định 'giả sử' trong bản dịch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 3,
+      "line_approx": 41,
+      "current_text": "Do thu nhỏ kích thước, phụ kiện ma pháp phòng ngự gắn trượng này bị giảm mạnh hiệu quả của bẫy ma thú, nhưng chỗ đó tôi dùng kỹ thuật kẹp bẫy ma thú từng áp dụng lúc phong ấn Kế Hỏa để tăng cường đáng kể. Đảm bảo được hạn sử dụng khoảng 30 đến 35 ngày. Hạn sử dụng dài chừng này chắc đủ đáp ứng thực chiến rồi.",
+      "proposed_text": "Do thu nhỏ kích thước, phụ kiện ma pháp phòng ngự gắn trượng này bị giảm mạnh hiệu quả của bẫy ma thú, nhưng ở điểm đó, tôi dùng kỹ thuật kẹp bẫy ma thú từng áp dụng lúc phong ấn Kế Hỏa để tăng cường hiệu quả đáng kể. Đảm bảo được hạn sử dụng khoảng 30 đến 35 ngày. Hạn sử dụng dài chừng này chắc đủ đáp ứng thực chiến rồi.",
+      "reason": "Dịch word-by-word 'そこは' thành 'chỗ đó' dễ gây hiểu nhầm vị trí vật lý, đồng thời lược mất tân ngữ 'hiệu quả' ('効果を大幅に増強') khiến động từ 'tăng cường' ở cuối câu bị cụt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 43,
+      "current_text": "Sau khi nghe lời khuyên từ Tri Chu Phù Thủy để tổng hợp các lưu ý sử dụng cuộn phép và hoàn thiện thành sản phẩm đủ sức đưa ra chiến trường, tôi gửi phụ kiện ma pháp phòng ngự cho nhà ngoại giao người Mỹ đang đóng tại Tokyo.",
+      "proposed_text": "Vừa nhận lời khuyên từ Tri Chu Phù Thủy vừa tổng hợp các lưu ý sử dụng cuộn phép, hoàn thiện thành sản phẩm đủ sức đưa ra chiến trường, tôi gửi phụ kiện ma pháp phòng ngự cho nhà ngoại giao người Mỹ đang đóng tại Tokyo.",
+      "reason": "Cụm 'アドバイスを貰いながら...まとめ' mang nghĩa song hành ('vừa... vừa...'), dịch thành 'Sau khi nghe lời khuyên... để tổng hợp' làm lệch sang quan hệ mục đích.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Giữ chuẩn cấu trúc bổ ngữ hành động)"
+    },
+    {
+      "id": 5,
+      "line_approx": 53,
+      "current_text": "Không phải ở Nhật Bản xảy ra tình huống khẩn cấp. Nhưng nó có giá trị đủ để dùng đến ma pháp trở về quý giá dạng vé một chiều một lần duy nhất kia mà chuyển sang Mỹ.",
+      "proposed_text": "Không phải ở Nhật Bản xảy ra tình huống khẩn cấp. Nhưng nó đáng để dùng ma pháp trở về quý giá dạng vé một chiều một lần duy nhất mà chuyển sang Mỹ.",
+      "reason": "Cắt bỏ các từ thừa không có trong bản gốc ('có giá trị đủ... đến', 'kia') để câu gọn gàng và tự nhiên hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 87,
+      "current_text": "Đợt mưa kéo dài từ đầu tháng Sáu năm nay rất dữ dội. Đến mức Tiên Tri phải ban bố cảnh báo lũ lụt, trận mưa lớn liên miên nặng nhất sau thảm họa Gremlin làm mực nước các con sông chính của Tokyo là sông Arakawa, sông Sumida và sông Tama đồng loạt lên cao. Bánh xe nước ngừng chạy, ngập lụt cũng xảy ra, hơn 20.000 người buộc phải sống cảnh sơ tán.",
+      "proposed_text": "Đợt mưa kéo dài từ đầu tháng Sáu năm nay rất dữ dội, đến mức Tiên Tri phải ban bố cảnh báo lũ lụt. Trận mưa lớn liên miên nặng nhất sau thảm họa Gremlin làm mực nước các con sông chính của Tokyo là sông Arakawa, sông Sumida và sông Tama đồng loạt lên cao. Bánh xe nước ngừng chạy, ngập lụt cũng xảy ra, hơn 20.000 người buộc phải sống cảnh sơ tán.",
+      "reason": "Chấm câu trước 'Đến mức Tiên Tri phải ban bố cảnh báo lũ lụt' làm vế phụ bị tách khỏi câu 1 và treo lơ lửng đầu câu 2; điều chỉnh lại dấu ngắt câu tại đúng ranh giới 'ほどで、' cho đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 17A.4 (Ví dụ: \"...下がる、この現象が...\" - Chỉnh ranh giới ngắt câu đúng ngữ pháp tiếng Việt)"
+    },
+    {
+      "id": 7,
+      "line_approx": 89,
+      "current_text": "Chính tôi đây cũng chịu thiệt hại vì mưa lớn. Do mưa kéo dài mãi nên lo cho ruộng lúa, lúc ra xem tình hình tôi bị trượt chân rơi xuống con mương nước lên cao.",
+      "proposed_text": "Chính tôi đây cũng chịu thiệt hại vì mưa lớn. Do mưa kéo dài mãi nên tôi lo cho ruộng lúa, lúc ra xem tình hình, tôi bị trượt chân rơi xuống con mương nước đang lên cao.",
+      "reason": "Khôi phục chủ ngữ 'tôi' cho vế 'lo cho ruộng lúa' và bổ sung 'đang' vào cụm 'con mương nước lên cao' ('増水した用水路') thành 'con mương nước đang lên cao' để tránh hiểu nhầm nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ chủ ngữ) & Mục 19.2 (Tránh nén cụm danh từ gượng)"
+    },
+    {
+      "id": 8,
+      "line_approx": 97,
+      "current_text": "Những ngày trời âm u kéo dài suốt hai mươi ngày đã quang đãng trong trẻo, nhìn thấy cả nền trời xanh.",
+      "proposed_text": "Bầu trời âm u kéo dài suốt hai mươi ngày đã quang đãng trong trẻo, nhìn thấy cả nền trời xanh.",
+      "reason": "Từ '曇天' nghĩa là bầu trời âm u chứ không phải 'Những ngày trời âm u'; bản dịch hiện tại vừa lặp chữ 'ngày' vừa sai kết hợp từ ('Những ngày... đã quang đãng trong trẻo').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch lệch nghĩa)"
+    },
+    {
+      "id": 9,
+      "line_approx": 161,
+      "current_text": "\"À. Nhắc mới nhớ, Mục Ngọc Phù Thủy có kể là Nhân Ngư Phù Thủy đang đi vòng quanh cứu những người bị mắc kẹt trong khu vực ngập lụt.\"",
+      "proposed_text": "\"À. Nhắc mới nhớ, Mục Ngọc Phù Thủy có kể là Nhân Ngư Phù Thủy đang đi khắp nơi cứu những người bị mắc kẹt trong khu vực ngập lụt.\"",
+      "reason": "Dịch đen '助けて回ってる' thành 'đi vòng quanh cứu' dễ gây hiểu nhầm sang bơi lượn vòng tròn; đổi thành 'đi khắp nơi cứu' để đúng nghĩa cấu trúc '～て回る'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch đen cụm động từ)"
+    },
+    {
+      "id": 10,
+      "line_approx": 209,
+      "current_text": "Đã nhận chăm sóc thì không thể để cô ấy nằm chỗ thế này được. Ít nhất cũng phải sát trùng rồi khâu vết thương lại.",
+      "proposed_text": "Đã nhận chăm sóc thì không thể để cô ấy ở chỗ thế này được. Ít nhất cũng phải sát trùng rồi khâu vết thương lại.",
+      "reason": "Cụm 'nằm chỗ thế này' thiếu giới từ chỉ nơi chốn nên hơi cụt; đổi về đúng nghĩa '置いてはおけない' là 'ở chỗ thế này' cho tự nhiên và đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Sửa cụm từ thiếu chức năng ngữ pháp)"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "chapter": "70",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "70　人魚の魔女",
+      "vi_text": "# Chương 70: Nhân Ngư Phù Thủy"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "スクロール実証機一号は成功したが、喜び勇んですぐアメリカに送る愚を犯さず済んだのは慎重に事を運んだおかげだった。\n\n念のために行った追加試験により、スクロールは封入する魔法の種類によって不発したり、まともに機能しなかったりすると判明した。\n\n例えば、相手を攻撃する系の魔法は大抵封入できる。射撃魔法「撃てア゛ー」とか凍槍魔法「凍る投げ槍ドゥ・ヴァアラー」とか。\n\n威力や規模も封入可否に関係しない。攻撃性の無い魔法ももちろん封入でき、夜の魔女の「真夜中の魔法」とか煙草の魔女の「饗宴魔法」などの消費魔力が非常に大きい大魔法であっても封入可能だ。",
+      "vi_text": "Mẫu thử nghiệm cuộn phép số 1 đã thành công, nhưng nhờ làm việc thận trọng, tôi tránh được sai lầm ngớ ngẩn là mừng rỡ gửi ngay sang Mỹ.\n\nQua các bài thử nghiệm bổ sung để chắc ăn, tôi phát hiện ra rằng tùy theo loại ma pháp niêm phong, cuộn phép có thể bị xịt hoặc hoạt động không ra hồn.\n\nVí dụ, các ma pháp thuộc hệ tấn công đối phương phần lớn đều niêm phong được. Như ma pháp xạ kích \"Bắn đi (A-a-a)\" hay ma pháp thương băng \"Thương băng (Du Vaara)\" chẳng hạn.\n\nUy lực hay quy mô cũng không liên quan đến chuyện niêm phong được hay không. Ma pháp không có tính tấn công dĩ nhiên cũng niêm phong được, kể cả những đại ma pháp tiêu hao lượng ma lực rất lớn như \"Ma pháp Nửa Đêm\" của Dạ Phù Thủy hay \"Ma pháp Yến Tiệc\" của Yên Thảo Phù Thủy đều có thể niêm phong."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "封入する魔法の消費魔力が大きいほどマモノバサミの効果が弱まり、消費期限が短くなるデメリットはあるものの、理論上は何の力もない一般人がスクロールを使って大氷河魔法を発動する事さえ可能だ。コントロールが不十分で自爆になるだろうけど（蜘蛛の魔女談）。\n\n一方で、自分自身に作用する系は封入こそできるが不発する。自己強化魔法「沸き立て×××我が××血潮デーニッ」とか竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」とか。\n\nこれは魔法を封入する者と魔法を発動する者が別々の場合に起こる。自分自身をどうこうする魔法は、魔力をチャージした時点で魔法と効果対象が結びつくらしい。\n\n例えば俺が竜変身魔法をスクロールに封じたとしよう。\n\nすると、スクロールに封じられた竜変身魔法は「大利賢師をドラゴンに変身させる魔法」になっている。",
+      "vi_text": "Có nhược điểm là ma pháp niêm phong càng tốn nhiều ma lực, hiệu quả của bẫy ma thú càng yếu đi và hạn sử dụng càng ngắn lại, nhưng trên lý thuyết, ngay cả người thường không có chút sức mạnh nào cũng có thể dùng cuộn phép kích hoạt ma pháp Đại Băng Hà. Dù kiểm soát không đủ chắc sẽ tự nổ luôn thôi (theo lời Tri Chu Phù Thủy).\n\nNgược lại, hệ tác động lên chính mình niêm phong thì được nhưng lại bị xịt. Như ma pháp tự cường hóa \"Sục sôi đi (×××) dòng máu (××) của ta (Denitt)\" hay ma pháp hóa rồng \"Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)\" chẳng hạn.\n\nHiện tượng này xảy ra khi người niêm phong ma pháp và người kích hoạt ma pháp là hai người khác nhau. Có vẻ các ma pháp tác động lên chính mình sẽ gắn kết ma pháp với đối tượng chịu hiệu ứng ngay tại thời điểm nạp ma lực.\n\nVí dụ, giả sử tôi niêm phong ma pháp hóa rồng vào cuộn phép.\n\nKhi đó, ma pháp hóa rồng niêm phong trong cuộn phép sẽ mang dạng \"ma pháp biến Oori Kenshi thành rồng\"."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "だからそのスクロールをフヨウあたりが発動したとしても「近くに変身対象である大利賢師がいません。魔法効果は無効です」となる。\n\nまあフヨウが封じた自己強化魔法スクロールをフヨウが解放したら正常に強化が発動したから、自己作用系魔法であっても封入者本人が使う限りは問題なく発動するのは確かだ。\n\nこのへん、ちょっとややこしい。\n\nなお、未来視魔法も自分自身の瞳に作用する自己作用系魔法なので、スクロールに封入しても封入者本人にしか使えない。残念だ。一回未来を視るってどんな感じなのか体験してみたかったんだけどな。\n\nスクロールは思ったよりも制限の多い魔法道具だと判明したが、それでも非常に有用なのには変わりない。",
+      "vi_text": "Vì vậy, giả sử Fuyou kích hoạt cuộn phép đó, kết quả sẽ thành \"Ở gần đây không có đối tượng biến thân là Oori Kenshi. Hiệu ứng ma pháp vô hiệu\".\n\nÀ, khi Fuyou kích hoạt cuộn phép tự cường hóa do chính con bé niêm phong, hiệu ứng cường hóa vẫn hoạt động bình thường, nên chắc chắn là dù thuộc hệ tự tác động, chỉ cần chính người niêm phong dùng thì vẫn kích hoạt không vấn đề gì.\n\nĐoạn này hơi rắc rối chút.\n\nNgoài ra, ma pháp tiên tri cũng là ma pháp hệ tự tác động lên chính đôi mắt của người dùng, nên dù niêm phong vào cuộn phép cũng chỉ chính người niêm phong mới dùng được. Tiếc thật. Tôi cũng muốn thử trải nghiệm một lần xem cảm giác nhìn thấy tương lai như thế nào mà.\n\nHóa ra cuộn phép là một ma cụ có nhiều giới hạn hơn tôi tưởng, nhưng dù vậy nó vẫn rất hữu ích."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "素材に魔石を使うから民間への普及は難しいだろうけど、魔法大学から詠唱サンプルを取り寄せ、蜘蛛の魔女に協力を仰いだところ、荒瀧組の防御魔法使いが使っていた高位防御魔法は問題なく封入・発動できた。\n\nこの高位防御魔法は大魔法暴走の爆心地にいても無傷でいられるほど防御性能が高い。詠唱が長めで、消費魔力も大きいが、スクロールに封入すればどちらのデメリットも無くなり（魔力は封入時に消費されるため、発動時の消費はない）、スイッチポンで即時発動できる。\n\n高位防御魔法を瞬時に展開できるというただその一点だけでも、スクロール技術を開発した価値はあった。\n\n俺は高位防御魔法を封入するためのスクロール機構を小型化し、杖の握りの部分に装着する付属部品アタッチメントを制作した。\n\n杖の柄を腕に見立てた場合、腕甲をつけるような形になる円筒形アタッチメントだ。杖の使用者はアタッチメントを握りこむようにして杖を持ち、必要な時にスイッチを入れれば防御魔法を展開できる。",
+      "vi_text": "Vì dùng ma thạch làm nguyên liệu nên chắc khó phổ biến ra dân chúng, nhưng khi tôi xin mẫu niệm chú từ Đại Học Ma Pháp rồi nhờ Tri Chu Phù Thủy hỗ trợ, ma pháp phòng ngự cao cấp mà pháp sư phòng ngự của Băng Arataki từng dùng vẫn niêm phong và kích hoạt bình thường.\n\nMa pháp phòng ngự cao cấp này có khả năng phòng thủ cao đến mức đứng ngay tâm nổ đại ma pháp bạo phát vẫn không hề hấn gì. Lời niệm hơi dài, lượng ma lực tiêu hao cũng lớn, nhưng niêm phong vào cuộn phép thì cả hai nhược điểm đều biến mất (do ma lực tiêu hao lúc niêm phong nên khi kích hoạt sẽ không tốn), chỉ cần bấm công tắc là kích hoạt tức thì.\n\nChỉ riêng một điểm là có thể triển khai tức thì ma pháp phòng ngự cao cấp thôi, công nghệ cuộn phép đã đáng công phát triển rồi.\n\nTôi thu nhỏ cơ cấu cuộn phép dùng để niêm phong ma pháp phòng ngự cao cấp, chế tạo thành một phụ kiện gắn vào phần tay cầm của trượng.\n\nNếu ví cán trượng như cánh tay, đó là một phụ kiện hình trụ có hình dáng như đeo giáp tay. Người dùng trượng cầm trượng theo kiểu nắm chặt lấy phụ kiện, lúc cần chỉ việc bật công tắc là triển khai được ma pháp phòng ngự."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "この杖の防御魔法アタッチメントは小型化したせいでマモノバサミの効果が著しく低下してしまったが、そこは継火を封印した時に使ったマモノバサミサンドイッチ技術で効果を大幅に増強。30～35日程度の消費期限を確保できた。これだけ消費期限が長ければ十分実戦に耐えうるだろう。\n\n蜘蛛の魔女のアドバイスを貰いながらスクロール使用注意点をまとめ、戦場に投入できるだけの物に仕上げた俺は、防御魔法アタッチメントを東京に駐留しているアメリカ人外交官に送った。\n\n黒船は東京から青の魔女、竜の魔女、大日向教授の三人を連れて行ったが、代わりに何人か人を置いて行っている。\n\n魔法文字を教える臨時講師役や、日本の魔法道具技術を学ぶ役などの交流人員で、そのうちの一人に外交官兼緊急連絡役がいる。\n\n元はアメリカのテレビ局勤めだったその外交官は160Kもの魔力を持ち、日本で緊急事態が発生した際にアメリカに帰還魔法で戻り有事を伝える手はずになっている。",
+      "vi_text": "Do thu nhỏ kích thước, phụ kiện ma pháp phòng ngự gắn trượng này bị giảm mạnh hiệu quả của bẫy ma thú, nhưng chỗ đó tôi dùng kỹ thuật kẹp bẫy ma thú từng áp dụng lúc phong ấn Kế Hỏa để tăng cường đáng kể. Đảm bảo được hạn sử dụng khoảng 30 đến 35 ngày. Hạn sử dụng dài chừng này chắc đủ đáp ứng thực chiến rồi.\n\nSau khi nghe lời khuyên từ Tri Chu Phù Thủy để tổng hợp các lưu ý sử dụng cuộn phép và hoàn thiện thành sản phẩm đủ sức đưa ra chiến trường, tôi gửi phụ kiện ma pháp phòng ngự cho nhà ngoại giao người Mỹ đang đóng tại Tokyo.\n\nTàu Đen đưa ba người gồm Lam Phù Thủy, Long Phù Thủy và Giáo sư Ohinata rời khỏi Tokyo, nhưng đổi lại cũng để lại vài người.\n\nHọ là nhân sự giao lưu như giảng viên tạm thời dạy ký tự ma pháp hay người học kỹ thuật ma cụ của Nhật Bản, trong số đó có một người làm nhà ngoại giao kiêm liên lạc viên khẩn cấp.\n\nVốn từng làm việc ở đài truyền hình Mỹ, nhà ngoại giao đó sở hữu lượng ma lực tới 160K, được sắp xếp sẵn để khi Nhật Bản xảy ra tình huống khẩn cấp sẽ dùng ma pháp trở về quay lại Mỹ báo tin biến cố."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "俺が開発したスクロール技術とそれを使った防御魔法アタッチメントは、魔王戦の趨勢を変え得る。と、蜘蛛の魔女は言った。\n\n日本で緊急事態が起きたわけではない。しかし、片道切符一回限定の貴重な帰還魔法を切ってアメリカに届ける価値はある。\n\n蜘蛛の魔女は疑似餌を操り俺が作った魔道具を外交官に配達し、帰還の判断を委ねた。\n\n外交官は相当迷ったらしい。\n\n俺が作った魔道具の価値は外交官も正確に把握し、惜しみなく賞賛した。",
+      "vi_text": "Công nghệ cuộn phép tôi phát triển và phụ kiện ma pháp phòng ngự ứng dụng nó có thể xoay chuyển cục diện trận chiến với Ma Vương. Tri Chu Phù Thủy đã nói thế.\n\nKhông phải ở Nhật Bản xảy ra tình huống khẩn cấp. Nhưng nó có giá trị đủ để dùng đến ma pháp trở về quý giá dạng vé một chiều một lần duy nhất kia mà chuyển sang Mỹ.\n\nTri Chu Phù Thủy điều khiển mồi nhử mang ma cụ tôi chế tạo giao cho nhà ngoại giao, rồi giao quyền quyết định chuyện trở về cho anh ta.\n\nNghe nói nhà ngoại giao đã đắn đo rất nhiều.\n\nNhà ngoại giao cũng nắm bắt chính xác giá trị của ma cụ tôi làm ra và không tiếc lời khen ngợi."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "しかし、アメリカ便は一本限定片道切符。一度アメリカに戻ってしまえば、日本にトンボ帰りはできない。切るべきか切らざるべきか？\n\nもう少し待てば、アメリカ技術と日本技術の融合で更なる革新的魔道具が生まれるかもしれない。何しろ魔法文字伝来からたった二ヵ月半で応用新技術が誕生したのだから。\n\n帰還した後になってから日本で非常事態が発生し、それをアメリカに伝達できなくなる危険性も無視できない。日本は非常事態がよく起きるから。\n\nしかし今帰還すれば魔王戦でおおいに助けになるであろう魔道具を確実に持ち帰り、アメリカの魔石在庫を使って量産を進めたり、研究発展させたりできる。\n\nなかなか難しい判断だ。",
+      "vi_text": "Thế nhưng, chuyến về Mỹ chỉ là vé một chiều duy nhất một lượt. Một khi đã về Mỹ, anh ta không thể quay ngoắt trở lại Nhật Bản được. Nên dùng hay không nên dùng đây?\n\nNếu đợi thêm chút nữa, có thể sự kết hợp giữa công nghệ Mỹ và công nghệ Nhật sẽ cho ra đời thêm ma cụ mang tính đột phá hơn nữa. Dù sao từ lúc ký tự ma pháp truyền sang đến nay mới vỏn vẹn hai tháng rưỡi đã xuất hiện công nghệ ứng dụng mới rồi.\n\nCũng không thể bỏ qua nguy cơ sau khi anh ta trở về, ở Nhật Bản lại xảy ra tình trạng khẩn cấp và không thể báo cho Mỹ được nữa. Vì ở Nhật Bản tình trạng khẩn cấp rất hay xảy ra.\n\nThế nhưng nếu trở về ngay bây giờ, anh ta có thể chắc chắn mang về ma cụ giúp ích rất lớn cho trận chiến với Ma Vương, tận dụng kho dự trữ ma thạch của Mỹ để đẩy mạnh sản xuất hàng loạt hay nghiên cứu phát triển thêm.\n\nĐó là một quyết định khá khó khăn."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "散々迷った外交官だったが、最後には待機より行動を選び、スクロールと魔法防御アタッチメントを持ってアメリカに帰還した。\n\n外交官は大変だ。今回の帰還判断が後々裏目に出たらやいのやいの言われるんだろうな……いや、俺は良い判断だったと思うけどね。この先何が起きるかなんてわからないんだから、今わかってる情報を元に最善の判断を下せば文句言われる筋合い無いと思う。\n\nさて。\n\nそんなわけで、俺は一仕事を終えてのんびりモードに入った。\n\n海を隔てたヒヨリと教授のためにできる事はもう何もない。魔法文字の応用も、思いつきを試して上手くいったのは最初のスクロールだけ。",
+      "vi_text": "Sau hồi lâu đắn đo, cuối cùng nhà ngoại giao chọn hành động thay vì chờ đợi, mang theo cuộn phép và phụ kiện ma pháp phòng ngự trở về Mỹ.\n\nLàm nhà ngoại giao vất vả thật. Nếu sau này quyết định trở về lần này phản tác dụng, chắc anh ta sẽ bị người ta xúm vào chỉ trích đủ điều đây... Không, tôi thì thấy đó là quyết định đúng đắn đấy chứ. Sau này xảy ra chuyện gì ai mà biết được, nên dựa trên thông tin đang có lúc này để đưa ra quyết định tốt nhất rồi thì tôi thấy không có lý do gì để bị chê trách cả.\n\nNào.\n\nThế là xong một việc lớn, tôi chuyển sang chế độ thong thả.\n\nVới Hiyori và Giáo sư ở bên kia đại dương, tôi không còn làm được gì thêm nữa. Về phần ứng dụng ký tự ma pháp, trong những ý tưởng tôi nghĩ ra rồi thử nghiệm thì chỉ có cuộn phép đầu tiên là thành công."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "立体文字も糸文字も文字集合文字も崩し字も鏡文字もグレムリン文字も魔石刻字も、思いつく限りを試しはしたが全部これといった効果は無かった。\n\nまあ閃きが全てバカ当たりするはずもない。魔法文字を使って何かをしたければ地道に勉強を続け知見を深めないと難しそうだ。\n\n魔法文字の勉強をしながら晴耕雨読の生活をしていると、やがて雨読の割合が増える。六月に入り、梅雨入りしたのだ。\n\n今年の六月頭からの長雨は酷かった。未来視が洪水警報を発令するほどで、グレムリン災害後最大の連日の大雨により、東京の主要河川である荒川、墨田川、多摩川は揃って増水。水車は停止し、氾濫もおき、二万人を超える人々が避難生活を余儀なくされた。\n\nかくいう俺も大雨の被害を受けた。あまりにも雨が続くので田んぼが心配になって様子を見に行ったら、足を滑らせ増水した用水路に落ちたのだ。",
+      "vi_text": "Từ chữ lập thể, chữ tơ, chữ ghép từ chữ, chữ thảo, chữ soi gương, chữ Gremlin đến chữ khắc ma thạch, nghĩ ra được gì tôi đều thử hết, nhưng tất cả đều không có hiệu quả nào đáng kể.\n\nThì làm gì có chuyện ý tưởng nào lóe lên cũng trúng lớn hết được. Muốn dùng ký tự ma pháp làm ra thứ gì đó, nếu không kiên trì học tiếp để mở mang kiến thức thì xem ra hơi khó.\n\nVừa học ký tự ma pháp vừa sống cảnh nắng làm ruộng mưa đọc sách, không bao lâu tỷ lệ ngày mưa đọc sách tăng dần. Bước sang tháng Sáu, mùa mưa đã tới.\n\nĐợt mưa kéo dài từ đầu tháng Sáu năm nay rất dữ dội. Đến mức Tiên Tri phải ban bố cảnh báo lũ lụt, trận mưa lớn liên miên nặng nhất sau thảm họa Gremlin làm mực nước các con sông chính của Tokyo là sông Arakawa, sông Sumida và sông Tama đồng loạt lên cao. Bánh xe nước ngừng chạy, ngập lụt cũng xảy ra, hơn 20.000 người buộc phải sống cảnh sơ tán.\n\nChính tôi đây cũng chịu thiệt hại vì mưa lớn. Do mưa kéo dài mãi nên lo cho ruộng lúa, lúc ra xem tình hình tôi bị trượt chân rơi xuống con mương nước lên cao."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "幸いフヨウが根っこですぐに引っ張り上げ助けてくれたものの、ズブ濡れで帰宅した俺に蜘蛛の魔女は肝を冷やし、丁寧で口調は柔らかだが有無を言わせない説教を頂いてしまった。\n\nまさかよくニュースでやっていた「田んぼの様子を見に行って流される」をリアルで体験する事になろうとは。危ないかな～とは思ったが、田んぼが心配過ぎてついやってしまった。もう二度とやらないです。\n\n蜘蛛の魔女は俺に雨天外出禁止を言い渡し、反論もできなかったため、俺が外出を許されたのは長雨が止んだ後になっての事だった。\n\n二十日間の長きに渡り続いた曇天は晴れやかに澄み渡り、青空が見える。\n\n久々に外に出ると、家の前の側溝に茶色の濁流が流れていた。雨は止んだが、まだまだ水の流れは激しい。",
+      "vi_text": "May là Fuyou dùng rễ kéo lên cứu ngay lập tức, nhưng thấy tôi ướt sũng về nhà, Tri Chu Phù Thủy sợ đến hết hồn, rồi tôi lãnh một trận thuyết giáo lời lẽ lịch sự, giọng điệu nhẹ nhàng nhưng không cách nào cãi lại được.\n\nKhông ngờ tôi lại trải nghiệm ngoài đời thực cảnh \"đi xem ruộng rồi bị nước cuốn trôi\" hay chiếu trên bản tin. Cũng nghĩ có khi nguy hiểm đấy, nhưng lo cho ruộng quá nên lỡ làm bừa. Tôi không bao giờ làm thế nữa đâu ạ.\n\nTri Chu Phù Thủy ban lệnh cấm tôi ra ngoài khi trời mưa, tôi cũng không cãi lại được, nên mãi đến sau khi đợt mưa kéo dài tạnh hẳn tôi mới được phép ra ngoài.\n\nNhững ngày trời âm u kéo dài suốt hai mươi ngày đã quang đãng trong trẻo, nhìn thấy cả nền trời xanh.\n\nLâu lắm mới ra ngoài, tôi thấy dòng nước đục màu nâu đang chảy qua rãnh thoát nước trước nhà. Mưa đã tạnh nhưng dòng chảy vẫn còn rất xiết."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "家前の道路は泥と木の葉や木の枝でぬかるんでいて、一時は増水して冠水していたのが分かる。そしてグレムリンもジャラジャラ落ちていて、陽光を受け宝石の絨毯のように光っている。\n\n溜息が出る。グレムリン災害以来、雷の代わりに落ちてくるようになったグレムリンは畑仕事の大敵だ。\n\n雹や霰と違って溶けて消える事も無いから、土に小石がどっさり混ざるようなもので、作物の生育の邪魔になる。\n\nその上、屋根の瓦が傷んでボコボコになるし、ビニールハウスも潰される。\n\n俺が畑と田んぼからグレムリンを取り除く重労働を思って鬱になっていると、迷いの霧の向こうから蜘蛛の魔女がガサガサ這ってきて報告した。",
+      "vi_text": "Con đường trước nhà lầy lội bùn đất cùng lá cây và cành cây, nhìn là biết có lúc nước lên ngập cả mặt đường. Gremlin cũng nằm la liệt đầy mặt đất, đón ánh nắng lấp lánh như một tấm thảm đá quý.\n\nTôi thở dài. Từ sau thảm họa Gremlin, đám Gremlin rơi xuống thay cho sét là kẻ thù lớn của việc đồng áng.\n\nKhác với mưa đá hay mưa tuyết hạt, chúng không tan biến đi được, giống như cả đống sỏi trộn lẫn vào đất, làm cản trở sự phát triển của cây trồng.\n\nĐã thế, ngói trên mái nhà còn bị hư hại lồi lõm hết cả, nhà kính nilon cũng bị đè sập.\n\nTrong lúc tôi đang chán nản nghĩ đến công việc nặng nhọc là dọn sạch Gremlin khỏi vườn và ruộng, từ phía bên kia màn sương mù lạc lối, Tri Chu Phù Thủy bò sột soạt tới báo cáo."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "「大利、山際をざっと見てきたよ……何ヵ所か地盤が緩んでる場所があった。崖崩れが起きそうな場所は糸で補強しておいたけど、危ないから近づかないようにして。一応、看板立てたし、入っちゃいけない場所は見れば分かると思う……」\n\n「おお、ありがとうございます」\n\n蜘蛛の魔女さん有能過ぎません？　二次災害予防までしてくれるじゃないですか。\n\n「他に手伝う事ある……？」\n\n「いや特には。あっいや！　グレムリン！　グレムリン掃除手伝ってくれません？　畑と田んぼの。一人でやるの大変なんですよ」",
+      "vi_text": "\"Oori, tôi vừa đi kiểm tra qua chân núi về... Có vài chỗ nền đất bị nhão ra. Những chỗ có nguy cơ sạt lở tôi đã dùng tơ gia cố rồi, nhưng nguy hiểm lắm nên anh đừng lại gần nhé. Tôi cũng cắm biển báo tạm rồi, chỗ nào không được vào nhìn là biết ngay thôi...\"\n\n\"Ồ, cảm ơn cô nhiều lắm.\"\n\nTri Chu Phù Thủy-san tài giỏi quá mức rồi đấy? Cô ấy còn phòng ngừa cả thiên tai thứ phát giúp mình nữa chứ.\n\n\"Còn việc gì cần tôi giúp nữa không...?\"\n\n\"Không, đặc biệt thì không có. À không! Gremlin! Cô giúp tôi dọn Gremlin được không? Ở ngoài vườn với ruộng ấy. Làm một mình vất vả lắm.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "jp_text": "「分かった。ウチの区でグレムリン掃除してるの見たことあるけど、やった事無いな。やり方教えて……？」\n\n「そんなやり方ってほど大層な物は無いですけどね。要するにただの石拾いなんで。俺は目の細かい金網で表土をザッとすくって……ん？」\n\n説明の途中で足を何かに引っ張られ下を見ると、ズボンの裾が根っこに引っ張られていた。\n\n根っこは裏山の方に手招きならぬ根招きをしてくる。\n\nふむ？　フヨウがどうやら言いたい事があるらしい。なんだろう。",
+      "vi_text": "\"Được thôi. Tôi từng thấy người ta dọn Gremlin ở quận của tôi rồi, nhưng chưa từng tự làm bao giờ. Anh chỉ tôi cách làm nhé...?\"\n\n\"Cũng không có cách làm gì to tát đâu. Nói chung chỉ là nhặt đá thôi mà. Tôi hay dùng lưới sắt mắt nhỏ xúc qua lớp đất mặt... hửm?\"\n\nĐang giải thích dở thì thấy chân bị thứ gì đó kéo lại, nhìn xuống hóa ra gấu quần tôi đang bị một sợi rễ cây níu lấy.\n\nSợi rễ làm động tác ngoắc rễ thay vì ngoắc tay về phía ngọn núi sau nhà.\n\nHừm? Có vẻ Fuyou muốn nói chuyện gì đó. Chuyện gì nhỉ."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "jp_text": "「蜘蛛の魔女さん、お願いできます？」\n\n「いいけど……会ってあげないの……？」\n\n「前呼ばれて行ったら吸い殺してミイラになった魔物の死体見せられたんで」\n\n大物を仕留めたから誉めてもらいたかったようだが、普通にホラーで漏らしかけた。\n\n蜘蛛の魔女は俺の説明に納得し、ガサガサ裏山に入っていった。",
+      "vi_text": "\"Tri Chu Phù Thủy-san, tôi nhờ cô được không?\"\n\n\"Được thôi... nhưng anh không ra gặp con bé à...?\"\n\n\"Lần trước bị gọi ra, con bé khoe tôi cái xác ma vật bị hút cạn đến khô quắt thành xác ướp đấy.\"\n\nHình như con bé hạ được con mồi lớn nên muốn được khen, nhưng cảnh đó kinh dị thật sự làm tôi suýt vãi ra quần.\n\nTri Chu Phù Thủy nghe tôi giải thích xong cũng hiểu ra, rồi bò sột soạt vào ngọn núi sau nhà."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "jp_text": "そして木立の間に姿を消してそれほど間を置かず戻って来る。\n\n用件が何だったのか聞くと、蜘蛛の魔女は何度か首を傾げ、困惑しながら言った。\n\n「あのね。人魚が河原に打ち上げられてるみたい」\n\n「は？」\n\nなんで……？",
+      "vi_text": "Rồi sau khi khuất bóng giữa rặng cây không lâu, cô ấy quay trở lại.\n\nKhi tôi hỏi có chuyện gì, Tri Chu Phù Thủy nghiêng đầu mấy lần rồi nói với vẻ bối rối.\n\n\"Này nhé. Hình như có người cá bị dạt lên bãi sông.\"\n\n\"Hả?\"\n\nTại sao...?"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 157,
+      "jp_text": "意味が分からないので理由を聞くが、フヨウもよく分かっていないらしい。\n\n増水した多摩川に人魚が打ち上げられていて、どうしたらいいのか分からないので相談してきたのだ。\n\nいや、俺にも分からんが。\n\n野良人魚か？　いや、たぶん人魚の魔女だよな？",
+      "vi_text": "Không hiểu đầu đuôi ra sao nên tôi hỏi lý do, nhưng xem ra Fuyou cũng không rõ lắm.\n\nThấy có người cá bị dạt lên bên sông Tama nước đang lên cao, không biết xử lý thế nào nên con bé mới tới hỏi ý kiến.\n\nKhông, tôi cũng có biết đâu.\n\nNgười cá hoang à? Không, chắc là Nhân Ngư Phù Thủy nhỉ?"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "jp_text": "「まあ、東京湾と多摩川は繋がってるし。増水してるから川幅広くなって遡上しやすくはなってる、のか？」\n\n「あ。そういえば人魚の魔女が浸水地帯に取り残されてる人を助けて回ってるって目玉の魔女が言ってた」\n\n「なるほど？　その流れで多摩川を遡ってきたのか。でも迷いの霧が張ってあるはずじゃ？」\n\n「迷いの霧の悪いところが出たね……迷いの霧は侵入者を追い返す魔法じゃないから。方向感覚を狂わせて、自分がどこにいるか分からなくするの……人魚の魔女も、たぶん迷って帰れなくなっちゃったんじゃないかな……」\n\n迷いの霧って魔女ですら引っかかるのか。凶悪過ぎる。",
+      "vi_text": "\"Thì Vịnh Tokyo nối liền với sông Tama mà. Nước lên cao làm lòng sông rộng ra nên dễ bơi ngược dòng hơn, chắc vậy?\"\n\n\"À. Nhắc mới nhớ, Mục Ngọc Phù Thủy có kể là Nhân Ngư Phù Thủy đang đi vòng quanh cứu những người bị mắc kẹt trong khu vực ngập lụt.\"\n\n\"Ra thế à? Theo đà đó nên cô ấy bơi ngược dòng sông Tama lên đây sao. Nhưng quanh đây có giăng sương mù lạc lối cơ mà?\"\n\n\"Mặt trái của sương mù lạc lối lộ ra rồi đấy... Sương mù lạc lối đâu phải ma pháp xua đuổi kẻ xâm nhập. Nó làm rối loạn cảm giác phương hướng, khiến đối phương không biết mình đang ở đâu... Chắc Nhân Ngư Phù Thủy cũng bị lạc nên không tìm được đường về rồi...\"\n\nSương mù lạc lối mà ngay cả phù thủy cũng dính bẫy sao. Đáng sợ quá mức rồi."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "jp_text": "モロに不自然な霧が出るから一目で入ったらヤバいって分かる魔法だけど、人魚の魔女の知性が低下しているのは有名な話だ。不自然な霧の中に無警戒で突入するのはあり得る。\n\n家の前で話していても埒が明かないので、俺達はフヨウが人魚を発見したという河原に向かった。\n\n多摩川は増水して流木交じりの茶色い濁流が流れていた。人魚が河原に打ち上げられているという話だったが、正確には川横の道路にいた。\n\n長く美しい金髪は泥に汚れ、下半身の魚体は傷だらけで鱗が剝がれている。頭部からは血を流し、上半身も裂傷を負い、もう全身ボロボロだ。\n\nなぜそんなにボロボロかといえば理由は明白だった。緑の毛皮のバカでかい熊に襲われ、噛みつかれ、攻撃されているのだ。人魚の魔女は弱弱しく跳ね、手で押しのけようとしているが、ほとんど一方的にやられている。",
+      "vi_text": "Màn sương đó nhìn đã thấy rõ là bất thường, liếc qua một cái là biết ngay chui vào sẽ nguy hiểm, nhưng chuyện trí tuệ của Nhân Ngư Phù Thủy bị suy giảm vốn nổi tiếng ai cũng biết. Cô ấy lao thẳng vào màn sương bất thường mà không chút cảnh giác cũng hoàn toàn có khả năng.\n\nĐứng nói chuyện trước nhà cũng không giải quyết được gì, nên chúng tôi đi ra bãi sông nơi Fuyou phát hiện ra người cá.\n\nSông Tama nước lên cao, dòng nước đục màu nâu lẫn gỗ trôi chảy xiết. Nghe bảo người cá bị dạt lên bãi sông, nhưng chính xác thì cô ấy đang nằm trên con đường ven sông.\n\nMái tóc vàng dài và đẹp dính đầy bùn đất, phần thân cá nửa dưới đầy vết thương, vảy bong tróc. Đầu chảy máu, nửa thân trên cũng mang nhiều vết rách, cả người tả tơi.\n\nTại sao cô ấy lại tả tơi đến vậy thì lý do quá rõ ràng. Cô ấy đang bị một con gấu lông xanh to đùng tập kích, cắn xé và tấn công. Nhân Ngư Phù Thủy vùng vẫy yếu ớt, cố dùng tay đẩy nó ra, nhưng gần như chỉ biết chịu trận một chiều."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "jp_text": "「はーっ！？　なんで！？　魔女なのに丙類魔物にボコられてる！」\n\n「助ける！　人魚の魔女は水中だとすごく強いけど、陸上だとすごく弱いの……！」\n\n蜘蛛の魔女は人魚の魔女の窮地を見るや、糸を吐いて引っ張り寄せた。そして両足で立ち上がり吠えて威嚇してくる緑の熊に大跳躍してとびかかり、鋭い牙で首を食いちぎる。一瞬の早業だ。\n\n仕留めたついでに獲物をくるくる糸で巻いて保存した蜘蛛の魔女は、そーっと俺の方に戻ってきた。\n\n「こっ、こんにちは……！」",
+      "vi_text": "\"Hả?! Tại sao?! Là phù thủy mà lại bị ma vật hạng Bính đánh cho tơi tả thế kia!\"\n\n\"Tôi cứu đây! Nhân Ngư Phù Thủy ở dưới nước thì rất mạnh, nhưng lên trên cạn lại rất yếu...!\"\n\nVừa thấy tình cảnh nguy hiểm của Nhân Ngư Phù Thủy, Tri Chu Phù Thủy phun tơ kéo cô ấy lại. Rồi cô ấy nhảy vọt lên lao vào con gấu xanh đang đứng bằng hai chân gầm lên đe dọa, dùng nanh sắc cắn đứt cổ nó. Ra tay chỉ trong chớp mắt.\n\nTiện tay hạ xong con mồi, Tri Chu Phù Thủy quấn tơ vòng quanh nó để bảo quản, rồi rón rén quay lại chỗ tôi.\n\n\"X-xin chào...!\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "jp_text": "しかし、救助された人魚の魔女はなぜか挨拶しつつ怯え切った様子で蜘蛛の魔女から逃げようと後ずさる。\n\n蜘蛛の魔女は涎をだらだら垂らしながらじりじり後ろに下がった。\n\n「ごめん大利。すごく美味しそう……じゃない、すごく怖がられてる。食べたい……じゃない、近づきたくない。介抱お願いできる……？」\n\n「えっ！？　いや……う……わ、分かりました」\n\n「こんにちは～！」",
+      "vi_text": "Thế nhưng, Nhân Ngư Phù Thủy vừa được cứu không hiểu sao lại vừa chào vừa tỏ vẻ rất sợ hãi, cố lùi lại để tránh xa Tri Chu Phù Thủy.\n\nTri Chu Phù Thủy thì chảy nước dãi thành dòng, từng bước lùi dần về phía sau.\n\n\"Xin lỗi Oori. Trông ngon quá... không phải, cô ấy sợ tôi quá. Muốn ăn quá... không phải, tôi không muốn lại gần. Anh chăm sóc cô ấy giúp tôi được không...?\"\n\n\"Hả?! Không... ừm... t-tôi hiểu rồi.\"\n\n\"Xin chào~!\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "jp_text": "「おえっ？　こっ、こんにちは？」\n\n蜘蛛の魔女に怯える人魚の魔女はまたもや挨拶しながら半泣きで俺にしがみついてくる。\n\n怯えたいのはこっちだよ。俺に触るんじゃない！　しがみつくなッ！\n\nでも全身ズタボロの重傷者を突き放すのは良心が咎める。それでも蜘蛛の魔女にお願いされなかったら突き飛ばして距離を離しているが、お願いされてしまったからには仕方ない。\n\n人魚の魔女は全身傷だらけで、特に頭部の出血が酷く、腹部の裂傷は肉が見えるほど深い。",
+      "vi_text": "\"Ặc? X-xin chào?\"\n\nSợ Tri Chu Phù Thủy, Nhân Ngư Phù Thủy lại tiếp tục chào rồi vừa mếu máo sắp khóc vừa bám chặt lấy tôi.\n\nNgười muốn sợ là tôi đây này. Đừng có chạm vào tôi! Đừng bám vào tôi nữa!\n\nNhưng đẩy một người bị thương nặng tả tơi toàn thân ra thì lương tâm lại cắn rứt. Dù vậy, nếu không phải Tri Chu Phù Thủy nhờ vả thì tôi đã đẩy ra giữ khoảng cách rồi, nhưng đã được nhờ thì đành chịu thôi.\n\nNhân Ngư Phù Thủy đầy vết thương khắp người, đặc biệt vùng đầu chảy máu rất nhiều, vết rách ở bụng sâu đến mức lộ cả thịt."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "jp_text": "介抱するならこんなところに置いてはおけない。最低でも傷口を消毒して縫わないといけないだろう。\n\n俺は仕方なく人魚の魔女を担ぎ、家に急いだ。\n\n居間に人魚の魔女を担ぎ込み、テーブルの上に清潔なシーツを敷いて人魚の魔女を横たえる。鍋でぬるま湯を作って汚れを洗い流すと、負傷の深刻さが良くわかった。\n\n頭部の負傷は頭蓋骨が見えるほど深く、腹部の裂傷は内臓にまで届いている。\n\nどちらも太い血管が傷ついているようで、ずっと血が止まらない。",
+      "vi_text": "Đã nhận chăm sóc thì không thể để cô ấy nằm chỗ thế này được. Ít nhất cũng phải sát trùng rồi khâu vết thương lại.\n\nTôi đành vác Nhân Ngư Phù Thủy lên vai, vội vã quay về nhà.\n\nTôi vác Nhân Ngư Phù Thủy vào phòng khách, trải ga giường sạch lên bàn rồi đặt cô ấy nằm xuống. Nấu một nồi nước ấm để rửa trôi bụi bẩn, tôi mới thấy rõ mức độ nghiêm trọng của vết thương.\n\nVết thương ở đầu sâu đến mức thấy cả xương sọ, còn vết rách ở bụng chạm tận tới nội tạng.\n\nCả hai chỗ đều có vẻ bị tổn thương mạch máu lớn, máu cứ chảy mãi không ngừng."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "jp_text": "素人の応急処置でどうにかなる怪我じゃないぞ、これ！\n\n「蜘蛛の魔女さん、病院に運んでもらえます？　これ介抱してどうこうなる怪我じゃないです」\n\n「無理だよ。魔女は人間と体の構造が全然違う。病院に運んでもどうにもならない……」\n\n俺は匙を投げたが、窓の外に隠れて人魚の魔女を見ないようにしている蜘蛛の魔女は病院搬送を却下した。\n\nそうだった。半分人間に見えるが、全然人間じゃないんだこの人。",
+      "vi_text": "Đây đâu phải vết thương sơ cứu tay mơ là xử lý được đâu!\n\n\"Tri Chu Phù Thủy-san, cô đưa cô ấy tới bệnh viện giúp tôi được không? Đây không phải vết thương cứ chăm sóc bình thường là ổn đâu.\"\n\n\"Không được đâu. Cấu tạo cơ thể của phù thủy hoàn toàn khác con người. Có đưa tới bệnh viện cũng không làm gì được...\"\n\nTôi định bó tay rồi, nhưng Tri Chu Phù Thủy đang nấp ngoài cửa sổ cố không nhìn Nhân Ngư Phù Thủy lại bác bỏ phương án đưa đi bệnh viện.\n\nĐúng rồi. Trông nửa giống người vậy thôi, chứ cô ấy hoàn toàn không phải con người."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "jp_text": "100％人間にしか見えないヒヨリですら、心臓が無いし深部体温が氷点下という医学的に有り得ない体をしている。半分魚の人魚の魔女はもっと人間からかけ離れているだろう。人類の医学では対応が難しい。\n\n「じゃ、じゃあどうするんですか？　ほっといたら死ぬ怪我ですよこれ。魔女が丙類魔物に負けて死ぬ？　そんな事あります？」\n\n「あるんだよ。人魚の魔女は水中なら無敵だけど、陸に上がると本当に弱いの。迷いの霧のせいで間違えて陸に上がっちゃったんだと思う……人魚の魔女がこうなった責任の一端は私達にある。大利、治せない？」\n\n「いや無理無理！　手術要りますよこれ！」\n\n「こんに……ち……は……」",
+      "vi_text": "Ngay cả Hiyori trông giống hệt người 100% mà còn không có tim và thân nhiệt lõi dưới 0 độ, mang một cơ thể phi lý về mặt y học. Nhân Ngư Phù Thủy vốn mang nửa thân cá hẳn còn khác xa con người hơn nữa. Y học nhân loại khó mà xử lý được.\n\n\"Th-thế giờ phải làm sao đây? Vết thương này mà mặc kệ là chết đấy. Phù thủy thua ma vật hạng Bính rồi chết ư? Có chuyện như thế thật sao?\"\n\n\"Có đấy. Nhân Ngư Phù Thủy ở dưới nước thì vô địch, nhưng lên cạn lại yếu thật sự. Chắc vì sương mù lạc lối nên cô ấy mới đi nhầm lên bờ... Một phần trách nhiệm khiến Nhân Ngư Phù Thủy ra nông nỗi này thuộc về chúng ta. Oori, anh chữa được không?\"\n\n\"Không, chịu chịu! Ca này phải phẫu thuật đấy!\"\n\n\"Xin... chào...\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
+      "jp_text": "「え？　失神した！？　やばいやばい！」\n\n人魚の魔女の全身から血の気が失せている。\n\n早く対処しないとマジで死ぬ！\n\n天下の東京魔女集会の一角、人魚の魔女が！\n\n丙類魔物に負け！　頓死する！",
+      "vi_text": "\"Hả? Ngất xỉu rồi?! Nguy rồi, nguy rồi!\"\n\nToàn thân Nhân Ngư Phù Thủy đang mất dần sắc máu.\n\nKhông xử lý nhanh là chết thật đấy!\n\nMột thành viên của Hội Đồng Phù Thủy Tokyo lừng danh, Nhân Ngư Phù Thủy!\n\nThua ma vật hạng Bính! Rồi chết đột ngột!"
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
+      "jp_text": "アホみたいな話だがこのままだと死ぬ！　本当に死んでしまう！\n\nどーするんだよこれぇ！　助けてヒヨリ！\n\n「大利、落ち着いて。大丈夫。大利ならできるよ……」\n\n「何が！？」\n\n「手術が要るんだよね？　大利ならできるよ。器用だから……」",
+      "vi_text": "Nghe như chuyện đùa nhưng cứ thế này cô ấy chết mất! Chết thật luôn đấy!\n\nPhải làm sao bây giờ! Cứu tôi với, Hiyori!\n\n\"Oori, bình tĩnh nào. Không sao đâu. Là Oori thì làm được mà...\"\n\n\"Làm được cái gì cơ?!\"\n\n\"Cần phẫu thuật đúng không? Là Oori thì làm được mà. Vì anh khéo tay lắm...\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
+      "jp_text": "「いや無理無理無理無理！！　俺、魔法杖職人ワンドメーカー！　医者じゃない！」\n\nなんでも器用さでなんとかなると思わないで欲しい。医学なんて勉強した事ないです。無理！\n\n「でも、自分で自分にグレムリン移植手術したんでしょ……？」\n\n「したけど！　それとこれとは話が違うじゃないですか！」\n\n「ん……そうだよね……ごめん、無理言った。私が病院に連れて行ってなんとかしてみるよ……」",
+      "vi_text": "\"Không, chịu chịu chịu chịu!! Tôi là thợ rèn trượng phép (Wand Maker)! Không phải bác sĩ!\"\n\nĐừng nghĩ chuyện gì cứ khéo tay là giải quyết được chứ. Y học tôi chưa từng học qua bao giờ đâu. Chịu thôi!\n\n\"Nhưng anh từng tự phẫu thuật cấy ghép Gremlin cho chính mình còn gì...?\"\n\n\"Thì có làm thật! Nhưng chuyện đó với chuyện này khác nhau hoàn toàn mà!\"\n\n\"Ừm... đúng thế nhỉ... xin lỗi, tôi đã đòi hỏi quá đáng. Để tôi đưa cô ấy đến bệnh viện rồi tìm cách xoay xở xem sao...\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 269,
+      "vi_end_line": 277,
+      "jp_text": "そう言って窓から顔を覗かせ脚を伸ばす蜘蛛の魔女の口からは、ダラダラと涎が垂れていた。\n\nアカン。どっちもヤバい。\n\n俺が手術するのは無謀だ。\n\nかといって蜘蛛の魔女に病院に運んでもらっても、途中で食べられてしまう。蜘蛛の魔女が食欲を我慢できても、急速に弱っている人魚の魔女の体力が病院までもつかも分からない。\n\n躊躇したが、躊躇っている間にも人魚の魔女は弱っていく。",
+      "vi_text": "Nói rồi Tri Chu Phù Thủy thò mặt qua cửa sổ vươn chân ra, nhưng từ miệng cô ấy nước dãi đang chảy thành dòng.\n\nHỏng rồi. Đường nào cũng nguy.\n\nTôi mà phẫu thuật thì quá liều lĩnh.\n\nThế nhưng nếu nhờ Tri Chu Phù Thủy đưa tới bệnh viện, giữa đường sẽ bị cô ấy ăn mất. Kể cả Tri Chu Phù Thủy kìm được cơn thèm ăn, cũng không biết Nhân Ngư Phù Thủy đang yếu đi nhanh chóng có trụ nổi tới bệnh viện hay không.\n\nTôi do dự, nhưng ngay trong lúc do dự, Nhân Ngư Phù Thủy vẫn đang yếu dần đi."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 279,
+      "vi_end_line": 287,
+      "jp_text": "俺は覚悟を決めて手にアルコールを吹きかけ、彫刻刀を手に取った。\n\n大丈夫。やれる。俺は器用、俺は器用、俺は器用……！\n\n大昔は刃物の扱いが得意だからってだけの理由で床屋が手術してたんだ。\n\n俺は世界一刃物の扱いが上手い男だぞ。やってやれない事はない。\n\n大丈夫。いける。俺は器用、俺は器用、俺は器用……！",
+      "vi_text": "Tôi hạ quyết tâm, xịt cồn lên tay rồi cầm dao điêu khắc lên.\n\nỔn thôi. Làm được mà. Tôi khéo tay, tôi khéo tay, tôi khéo tay...!\n\nNgày xưa thợ cắt tóc còn đi làm phẫu thuật chỉ vì lý do duy nhất là dùng dao kéo thành thạo cơ mà.\n\nTôi là người đàn ông dùng dao giỏi nhất thế giới đấy. Không phải chuyện không thể làm được.\n\nỔn thôi. Được đấy. Tôi khéo tay, tôi khéo tay, tôi khéo tay...!"
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 289,
+      "vi_end_line": 297,
+      "jp_text": "俺がやらなきゃ誰がやる？\n\n「よよよよよよし。蜘蛛の魔女さん、縫合糸だけ作って下さい。それ以外は全部こっちでなんとかします」\n\n「え。じゃあ……」\n\n「人魚の魔女の手術オペを開始します」\n\nな、なんとかなれーっ！！！",
+      "vi_text": "Tôi không làm thì ai làm?\n\n\"Đ-đ-đ-đ-được rồi. Tri Chu Phù Thủy-san, cô chỉ cần làm chỉ khâu thôi. Còn lại bên này tôi sẽ tự xoay xở hết.\"\n\n\"Hả. Vậy thì...\"\n\n\"Bắt đầu ca phẫu thuật cho Nhân Ngư Phù Thủy.\"\n\nM-mong là ổn thỏa đi mà!!!"
+    }
+  ]
+}

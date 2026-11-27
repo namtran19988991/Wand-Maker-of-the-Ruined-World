@@ -1,0 +1,135 @@
+{
+  "chapter": 70,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết, chẳng có, chẳng mấy, chẳng còn, chẳng đáng, chẳng ai, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết, không có, không mấy, không còn, không đáng, không ai, hoàn toàn không thể",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "cứ, nếu, khi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "なぜ",
+      "ai_risk_escalation": "cớ sao, quá đỗi, mảy may",
+      "mandatory_plain_vietnamese": "tại sao, sao lại",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "低下",
+      "ai_risk_escalation": "thê thảm, sụt giảm thê thảm",
+      "mandatory_plain_vietnamese": "suy giảm, giảm mạnh, thấp hơn hẳn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "やばい",
+      "ai_risk_escalation": "toang rồi, quả này toang, toang thật rồi, toang hẳn",
+      "mandatory_plain_vietnamese": "nguy rồi, nguy hiểm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "非常に",
+      "ai_risk_escalation": "tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "スクロール実証機一号は成功したが、喜び勇んですぐアメリカに送る愚を犯さず済んだのは慎重に事を運んだおかげだった。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái dài đứng trước danh từ 愚 và cấu trúc nhấn mạnh ～のは～おかげだった dễ gây lặp 'là... là...' nếu dịch ép 1:1; đưa nguyên nhân 'nhờ làm việc thận trọng' lên trước vế hệ quả để thuận ngữ pháp tiếng Việt mà vẫn đủ sắc thái 喜び勇んで và 愚.",
+      "locked_vietnamese": "Mẫu thử nghiệm cuộn phép số 1 đã thành công, nhưng nhờ làm việc thận trọng, tôi tránh được sai lầm ngớ ngẩn là mừng rỡ gửi ngay sang Mỹ.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 2: Left-branching Complex Clause) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "jp_sentence": "まあフヨウが封じた自己強化魔法スクロールをフヨウが解放したら正常に強化が発動したから、自己作用系魔法であっても封入者本人が使う限りは問題なく発動するのは確かだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên mạch nguyên nhân - kết luận của câu gốc, giữ dấu phẩy sau vế 解放したら thay vì tự chêm 'thì' thừa và không bồi cặp liên từ 'vì... nên...'.",
+      "locked_vietnamese": "À, khi Fuyou kích hoạt cuộn phép tự cường hóa do chính con bé niêm phong, hiệu ứng cường hóa vẫn hoạt động bình thường, nên chắc chắn là dù thuộc hệ tự tác động, chỉ cần chính người niêm phong dùng thì vẫn kích hoạt không vấn đề gì.",
+      "reference": "style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định & bảo toàn nhịp dấu phẩy sau vế ～たら、)"
+    },
+    {
+      "jp_sentence": "詠唱が長めで、消費魔力も大きいが、スクロールに封入すればどちらのデメリットも無くなり（魔力は封入時に消費されるため、発動時の消費はない）、スイッチポンで即時発動できる。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu giải thích kỹ thuật trực diện; giữ đúng số mệnh đề và dấu phẩy nguyên tác, cấm tự chèn cặp liên từ phân tích 'tuy... nhưng...' hay 'chẳng những... mà còn...'.",
+      "locked_vietnamese": "Lời niệm hơi dài, lượng ma lực tiêu hao cũng lớn, nhưng niêm phong vào cuộn phép thì cả hai nhược điểm đều biến mất (do ma lực tiêu hao lúc niêm phong nên khi kích hoạt sẽ không tốn), chỉ cần bấm công tắc là kích hoạt tức thì.",
+      "reference": "style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"Trong không chiến, Long Phù Thủy chiếm ưu thế rõ rệt...\" - Cấm tự chèn cặp liên từ phân tích)"
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女のアドバイスを貰いながらスクロール使用注意点をまとめ、戦場に投入できるだけの物に仕上げた俺は、防御魔法アタッチメントを東京に駐留しているアメリカ人外交官に送った。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu chứa cụm định ngữ nhánh trái rất dài bổ nghĩa trực tiếp cho chủ ngữ 俺; đưa tiền đề hành động hoàn thiện sản phẩm lên đầu câu rồi mới tới chủ ngữ và hành động gửi đồ để tránh nặng nề kiểu 'Tôi, người đã...'.",
+      "locked_vietnamese": "Sau khi nghe lời khuyên từ Tri Chu Phù Thủy để tổng hợp các lưu ý sử dụng cuộn phép và hoàn thiện thành sản phẩm đủ sức đưa ra chiến trường, tôi gửi phụ kiện ma pháp phòng ngự cho nhà ngoại giao người Mỹ đang đóng tại Tokyo.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 2: Left-branching Complex Clause) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo tiền đề hành động lên đầu câu)"
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女は人魚の魔女の窮地を見るや、糸を吐いて引っ張り寄せた。そして両足で立ち上がり吠えて威嚇してくる緑の熊に大跳躍してとびかかり、鋭い牙で首を食いちぎる。一瞬の早業だ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật hành động chiến đấu trực diện, dồn dập; giữ đúng 3 câu, đúng số mệnh đề 1:1 và động từ đơn mộc mạc, không bồi liên từ phân tích hay từ láy tự bịa.",
+      "locked_vietnamese": "Vừa thấy tình cảnh nguy hiểm của Nhân Ngư Phù Thủy, Tri Chu Phù Thủy phun tơ kéo cô ấy lại. Rồi cô ấy nhảy vọt lên lao vào con gấu xanh đang đứng bằng hai chân gầm lên đe dọa, dùng nanh sắc cắn đứt cổ nó. Ra tay chỉ trong chớp mắt.",
+      "reference": "style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.\" - Khóa nhịp trần thuật hành động 1:1)"
+    },
+    {
+      "jp_sentence": "アカン。どっちもヤバい。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Độc thoại ngắn cụt dứt khoát lột tả sự cấp bách (Ngoại lệ 3); giữ nhịp 2 câu cụt gọn gàng, đồng thời tránh từ cấm 'toang' cho ヤバい.",
+      "locked_vietnamese": "Hỏng rồi. Đường nào cũng nguy.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 3: Staccato Thought Fragments) | human-samples.md Mục 12.1 (Ví dụ: \"Ngu hết chỗ nói.\" - Giữ nhịp câu cụt đanh gọn)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 1,
+      "jp_sentence": "封入する魔法の消費魔力が大きいほどマモノバサミの効果が弱まり、消費期限が短くなるデメリットはあるものの、理論上は何の力もない一般人がスクロールを使って大氷河魔法を発動する事さえ可能だ。",
+      "zero_padding_check": "Không thêm 'dù... nhưng...', không thêm 'thì' thừa sau 'trên lý thuyết,', không dùng 'chẳng có'.",
+      "plain_verb_check": "Dùng động từ/tính từ mộc mạc: tốn, yếu đi, ngắn lại, dùng, kích hoạt; không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "56 từ VI / 91 ký tự JP (~0.62, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Giữ đầy đủ quan hệ tỷ lệ càng... càng..., sắc thái nhượng bộ ものの và toàn bộ thuật ngữ chuẩn (bẫy ma thú, cuộn phép, ma pháp Đại Băng Hà); thoát danh từ hóa nhánh trái đọc tự nhiên tiếng Việt.",
+      "locked_vietnamese": "Có nhược điểm là ma pháp niêm phong càng tốn nhiều ma lực, hiệu quả của bẫy ma thú càng yếu đi và hạn sử dụng càng ngắn lại, nhưng trên lý thuyết, ngay cả người thường không có chút sức mạnh nào cũng có thể dùng cuộn phép kích hoạt ma pháp Đại Băng Hà.",
+      "reference": "human-samples.md Mục 18.1 (Ví dụ: \"có thể mô phỏng việc kiểm soát ma lực\" - Diệt bẫy danh từ hóa kỹ thuật)"
+    },
+    {
+      "scene_block_id": 10,
+      "jp_sentence": "幸いフヨウが根っこですぐに引っ張り上げ助けてくれたものの、ズブ濡れで帰宅した俺に蜘蛛の魔女は肝を冷やし、丁寧で口調は柔らかだが有無を言わせない説教を頂いてしまった。",
+      "zero_padding_check": "Không thêm cặp 'tuy... nhưng...', không thêm phó từ phóng đại hay giải thích ngầm.",
+      "plain_verb_check": "Chuyển quán dụng ngữ 肝を冷やす và 有無を言わせない sang khẩu ngữ đời thường: 'sợ đến hết hồn', 'lãnh một trận thuyết giáo', 'không cách nào cãi lại được'.",
+      "length_ceiling_target": "46 từ VI / 81 ký tự JP (~0.57, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Bảo toàn trọn vẹn 3 lớp sự kiện (Fuyou cứu -> Tri Chu Phù Thủy hoảng -> Kenshi bị thuyết giáo lịch sự nhưng cứng rắn), đọc trôi chảy tự nhiên bằng tiếng Việt.",
+      "locked_vietnamese": "May là Fuyou dùng rễ kéo lên cứu ngay lập tức, nhưng thấy tôi ướt sũng về nhà, Tri Chu Phù Thủy sợ đến hết hồn, rồi tôi lãnh một trận thuyết giáo lời lẽ lịch sự, giọng điệu nhẹ nhàng nhưng không cách nào cãi lại được."
+    },
+    {
+      "scene_block_id": 20,
+      "jp_sentence": "長く美しい金髪は泥に汚れ、下半身の魚体は傷だらけで鱗が剝がれている。頭部からは血を流し、上半身も裂傷を負い、もう全身ボロボロだ。",
+      "zero_padding_check": "Không thêm tính từ tô vẽ thảm thương hay trạng từ cường điệu; giữ 'tả tơi' là từ láy từ vựng tương ứng trực tiếp với ボロボロ.",
+      "plain_verb_check": "Dùng từ thuần Việt trực diện: dính đầy bùn đất, đầy vết thương, bong tróc, chảy máu, vết rách, tả tơi.",
+      "length_ceiling_target": "35 từ VI / 65 ký tự JP (~0.54, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Bảo toàn đầy đủ tình trạng thương tích ở tóc, thân cá, vảy, đầu, thân trên và tổng thể, giữ nhịp 2 câu như nguyên tác.",
+      "locked_vietnamese": "Mái tóc vàng dài và đẹp dính đầy bùn đất, phần thân cá nửa dưới đầy vết thương, vảy bong tróc. Đầu chảy máu, nửa thân trên cũng mang nhiều vết rách, cả người tả tơi."
+    },
+    {
+      "scene_block_id": 31,
+      "jp_sentence": "かといって蜘蛛の魔女に病院に運んでもらっても、途中で食べられてしまう。蜘蛛の魔女が食欲を我慢できても、急速に弱っている人魚の魔女の体力が病院までもつかも分からない。",
+      "zero_padding_check": "Không dùng 'chẳng biết', không bồi phó từ phóng đại hay liên từ nối thừa.",
+      "plain_verb_check": "Dùng động từ đời thường: đưa tới, ăn mất, kìm được, yếu đi nhanh chóng, trụ nổi.",
+      "length_ceiling_target": "48 từ VI / 81 ký tự JP (~0.59, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Giữ trọn hai rủi ro song song và xử lý gọn cụm định ngữ nhánh trái 急速に弱っている人魚の魔女の体力 để câu tiếng Việt mạch lạc, đủ nghĩa.",
+      "locked_vietnamese": "Thế nhưng nếu nhờ Tri Chu Phù Thủy đưa tới bệnh viện, giữa đường sẽ bị cô ấy ăn mất. Kể cả Tri Chu Phù Thủy kìm được cơn thèm ăn, cũng không biết Nhân Ngư Phù Thủy đang yếu đi nhanh chóng có trụ nổi tới bệnh viện hay không."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

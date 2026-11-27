@@ -184,7 +184,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         errors.append(f"Danh sách câu phẫu thuật (key_sentences_drill) phải có ít nhất {min_drills_required} câu (hiện có: {len(drills) if isinstance(drills, list) else 0})")
     else:
         for idx, d in enumerate(drills, start=1):
-            for subf in ["scene_block_id", "jp_sentence", "zero_padding_check", "plain_verb_check", "length_ceiling_target", "locked_vietnamese"]:
+            req_subfields = ["scene_block_id", "jp_sentence", "zero_padding_check", "plain_verb_check", "length_ceiling_target", "locked_vietnamese"]
+            if isinstance(chapter, int) and chapter >= 71:
+                req_subfields.append("semantic_completeness_check")
+            for subf in req_subfields:
                 if subf not in d or not str(d[subf]).strip():
                     errors.append(f"Câu phẫu thuật #{idx}: Thiếu trường '{subf}' hoặc giá trị rỗng")
 

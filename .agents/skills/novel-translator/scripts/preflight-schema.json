@@ -120,7 +120,11 @@
           },
           "length_ceiling_target": {
             "type": "string",
-            "description": "Khống chế trần dung lượng: Ước lượng số từ tiếng Việt so với độ dài câu gốc"
+            "description": "Khoảng neo dung lượng tham chiếu: Ước lượng tỷ lệ từ VI / ký tự JP trong khoảng chuẩn (0.50-0.85)"
+          },
+          "semantic_completeness_check": {
+            "type": "string",
+            "description": "Bắt buộc từ Chương 71+: Xác nhận câu khóa bảo toàn đủ sắc thái từ gốc, đủ từ nối ngữ pháp tiếng Việt và đọc tự nhiên khi đứng riêng (không nén chữ gãy nghĩa)"
           },
           "locked_vietnamese": {
             "type": "string",

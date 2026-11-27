@@ -72,18 +72,22 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
 
 ---
 
-## 6. Từ Tượng Thanh & Phiên Âm Biểu Cảm (Onomatopoeia)
+## 6. Từ Tượng Thanh, Từ Láy & Phiên Âm Biểu Cảm (Onomatopoeia & Reduplicatives)
 
 > [!IMPORTANT]
-> **Quy tắc cốt lõi: Chỉ sử dụng khẩu ngữ hoặc từ láy khi bản gốc tiếng Nhật thực sự có từ tượng thanh hoặc ngữ khí tương đương; tuyệt đối không tự bịa thêm.**
+> **Quy tắc cốt lõi: Phân tách rạch ròi giữa Từ láy từ vựng phổ thông (được dùng) và Từ láy tu từ / tượng thanh tự bịa (cấm tuyệt đối).**
 
-Khi bản gốc thực sự có từ tượng thanh hoặc biểu cảm:
-- Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
-  - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
-  - `おや / あら` → `Ara` (thay vì: *"kìa"*).
-  - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
-  - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
-- Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*). Tuyệt đối không tự ý chèn từ láy vào các câu trần thuật thông thường của tác giả.
+1. **Từ láy từ vựng phổ thông (ĐƯỢC PHÉP dùng bình thường):**
+   - Là các từ láy/từ ghép mang trực tiếp nghĩa từ điển của từ gốc tiếng Nhật trong giao tiếp hiện đại tiếng Việt, không phải từ tô vẽ (Ví dụ: `vội vàng` cho `慌てて / 急いで`, `ngớ ngẩn` cho `愚か / 馬鹿げた`, `rõ ràng` cho `明確`, `nhẹ nhàng` cho `柔らかい / 優しく`, `yên tĩnh` cho `静か`, `thẳng thắn` cho `素直 / 率直`). Tuyệt đối không tự né hoặc nén ghép thành từ vô nghĩa chỉ vì sợ dính nhãn "từ láy".
+2. **Từ tượng thanh, từ láy tu từ & phiên âm biểu cảm:**
+   - **Cấm tuyệt đối** tự ý chêm từ láy tu từ/miêu tả cảm xúc hoặc âm thanh khi bản gốc chỉ là động từ/tính từ trần thuật đơn thuần (ví dụ không tự bịa `bâng khuâng`, `lả lướt`, `rả rích`, `nao lòng`, `rưng rưng`).
+   - Khi bản gốc thực sự có từ tượng thanh hoặc biểu cảm:
+     - Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
+       - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
+       - `おや / あら` → `Ara` (thay vì: *"kìa"*).
+       - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
+       - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
+     - Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*).
 
 ---
 

@@ -90,6 +90,10 @@
 | 超越者 (Chouetsusha) | **Người siêu việt** | Chức vị / Nhóm đối tượng | Cách gọi chung các phù thủy và pháp sư sở hữu lượng ma lực và năng lực vượt trội người thường, nhất là tại Mỹ. |
 | 生文字 (生文字魔法) | **Chữ Sống (Ma pháp Chữ Sống)** | Ma pháp sử ma | Ma pháp sử ma nguồn gốc Mỹ tương đương con mắt sử ma (tiêu hao 4K ma lực); tụ mực đen ở đầu ngón tay để viết/vẽ ở mọi nơi, dùng hết mực thì thứ viết ra có ý chí và cử động như sinh vật, thường dùng thay bồ câu đưa thư. |
 | 自己強化魔法 | **Ma pháp tự cường hóa** | Ma pháp cường hóa | Ma pháp do Hấp Huyết Pháp Sư sáng tạo, có nhược điểm gây thiếu máu nhưng chỉ tốn 1K ma lực, rất được Hội Đồng Phù Thủy Tokyo ưa dùng. |
+| 真夜中の魔法 | **Ma pháp Nửa Đêm** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Dạ Phù Thủy. |
+| 饗宴魔法 | **Ma pháp Yến Tiệc** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Yên Thảo Phù Thủy. |
+| 高位防御魔法 | **Ma pháp phòng ngự cao cấp** | Ma pháp phòng ngự | Ma pháp phòng ngự từng được pháp sư Băng Arataki sử dụng, chịu được tâm nổ đại ma pháp bạo phát; được Kenshi niêm phong vào phụ kiện gắn trượng. |
+| マモノバサミサンドイッチ技術 | **Kỹ thuật kẹp bẫy ma thú** | Kỹ thuật ma cụ | Kỹ thuật kẹp hai vòng bẫy ma thú từng dùng khi phong ấn Kế Hỏa, được Kenshi tái ứng dụng để tăng mạnh hiệu quả và kéo dài hạn dùng cho phụ kiện ma pháp phòng ngự. |
 
 ---
 
@@ -126,6 +130,7 @@
 | Youダル notタル grantedクェァ・ an× audience××ピヲパ | **Ngươi (Daru) không (Taru) được ban (Kuea) quyền (×) tiếp kiến (×× Piwopa)** | Thần chú phòng hộ | Câu chú tiếng Anh do Glenn Grayling niệm khi đứng chắn bảo vệ Conrad. |
 | 若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン | **Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).** | Ma pháp đặt điểm trở về | Lời niệm tạo vòng tròn vàng đánh dấu điểm trở về cố định. |
 | 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
+| 竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」 | **Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)** | Thần chú biến hình | Ma pháp hóa rồng hệ tự tác động biến người dùng thành rồng; niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
 
 ---
 
@@ -167,6 +172,7 @@
 | 魔道具 | **ma cụ** | Khí cụ ma pháp | Vật phẩm, dụng cụ ứng dụng ma pháp (dùng gọn là 'ma cụ' thay cho 'ma đạo cụ'). |
 | 汎用杖 (Hanyou-zue) | **Trượng đa dụng** | Trượng phép | Loại trượng phép phổ thông đa năng do Oori Kenshi chế tác và cấp cho sinh viên tốt nghiệp Đại Học Ma Pháp. |
 | スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
+| 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
 
 ---
 

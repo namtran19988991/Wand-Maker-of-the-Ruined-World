@@ -325,6 +325,8 @@ def lint_file(file_path: Path, workspace_root: Path):
 
 LENGTH_CEILING_THRESHOLD = 0.88
 LENGTH_CEILING_MIN_JP_CHARS = 20
+LENGTH_FLOOR_THRESHOLD = 0.42
+LENGTH_FLOOR_MIN_JP_CHARS = 35
 
 
 def compute_length_ceiling(jp_text: str, vi_text: str, is_title: bool = False):
@@ -422,14 +424,16 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
             for reason, fix in line_violations:
                 errors.append((prop_id, line_approx, sub_line, reason, fix))
 
-        # 2. Kiểm tra Phép Trừ (độ dài proposed_text <= current_text)
+        # 2. Kiểm tra Độ dài 2 Nhánh (Phép Trừ cho Trụ cột 2-5; miễn cảnh báo tăng độ dài nếu sửa Trụ cột 1)
         curr_s = current_text.strip()
         prop_s = proposed_text.strip()
-        if curr_s and len(prop_s) > len(curr_s):
+        ref_text = str(prop.get("reference", ""))
+        is_pillar_1_fix = any(k in ref_text.lower() for k in ("trụ cột 1", "sai nghĩa", "gọt quá đà", "nén chữ"))
+        if curr_s and len(prop_s) > len(curr_s) and not is_pillar_1_fix:
             warnings.append((
                 prop_id, line_approx,
                 f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
-                "Theo Nguyên tắc Phép Trừ, đề xuất phải ngắn hơn hoặc bằng bản gốc (ngoại lệ nếu sửa lỗi dịch thiếu ý, sai nghĩa nghiêm trọng, hoặc khôi phục thành phần ngữ pháp gốc bị gọt quá đà gây tối nghĩa)."
+                "Theo Quy tắc Độ dài 2 Nhánh, đề xuất cho Trụ cột 2-5 phải ngắn hơn hoặc bằng bản gốc; chỉ được dài hơn khi sửa lỗi Trụ cột 1 (sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp)."
             ))
 
         # 3. Kiểm tra Length Ceiling trên đoạn sau khi áp dụng proposed_text
@@ -545,23 +549,34 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             ))
 
         jp_chars, _, ratio = compute_length_ceiling(jp_text, vi_text, is_title=(b_id == 0))
-        block_warned = jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and ratio > LENGTH_CEILING_THRESHOLD
-        if block_warned:
+        if b_id != 0 and jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(ratio, 2) > LENGTH_CEILING_THRESHOLD:
             warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
-                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt ngưỡng {LENGTH_CEILING_THRESHOLD:.2f})",
-                "Câu dịch tiếng Việt đang dài hơn ngưỡng (số từ VI / ký tự JP); hãy kiểm tra xem có đang bị bôi thêm trạng từ, tính từ hoặc giải nghĩa ngầm không (không cắt bớt thành phần nghĩa/ngữ pháp có thật ở câu gốc để ép giảm tỷ lệ, nhất là câu nhiều chữ Hán)."
+                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
+                "Cờ rà soát bôi chữ: kiểm tra xem có đang thêm trạng từ, tính từ hoặc giải nghĩa ngầm không (giữ nguyên nếu câu nhiều chữ Hán/thuật ngữ và không có từ đệm)."
+            ))
+        elif b_id != 0 and jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(ratio, 2) < LENGTH_FLOOR_THRESHOLD:
+            warnings.append((
+                f"Block {b_id:2d}", jp_text, vi_text,
+                f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (dưới sàn tham chiếu {LENGTH_FLOOR_THRESHOLD:.2f})",
+                "Cờ rà soát gọt quá đà: kiểm tra xem có bị nén cụt, lược sót sắc thái từ gốc hoặc thiếu từ nối ngữ pháp gây tối nghĩa không (giữ nguyên nếu câu đã đủ nghĩa và tự nhiên)."
             ))
 
         # Đo chi tiết từng cặp đoạn khi trong block khớp 1:1 số đoạn (tránh lọt lưới do trung bình cộng cả block)
         if b_id != 0 and len(jp_paras) == len(vi_paras) and len(vi_paras) > 1:
             for p_idx, (jp_p, vi_p) in enumerate(zip(jp_paras, vi_paras), start=1):
                 p_jp_chars, _, p_ratio = compute_length_ceiling(jp_p, vi_p)
-                if p_jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and p_ratio > LENGTH_CEILING_THRESHOLD:
+                if p_jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(p_ratio, 2) > LENGTH_CEILING_THRESHOLD:
                     warnings.append((
                         f"Block {b_id:2d} - Đoạn {p_idx}", jp_p, vi_p,
-                        f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (vượt ngưỡng {LENGTH_CEILING_THRESHOLD:.2f})",
-                        "Đoạn này dài hơn ngưỡng so với câu JP tương ứng; rà soát từ bồi hoặc giải nghĩa ngầm."
+                        f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
+                        "Đoạn này dài hơn trần tham chiếu so với câu JP tương ứng; rà soát từ bồi hoặc giải nghĩa ngầm."
+                    ))
+                elif p_jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(p_ratio, 2) < LENGTH_FLOOR_THRESHOLD:
+                    warnings.append((
+                        f"Block {b_id:2d} - Đoạn {p_idx}", jp_p, vi_p,
+                        f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (dưới sàn tham chiếu {LENGTH_FLOOR_THRESHOLD:.2f})",
+                        "Đoạn này rất ngắn so với câu JP tương ứng; rà soát nguy cơ gọt quá đà, nén chữ gãy nghĩa hoặc thiếu từ nối ngữ pháp."
                     ))
 
     nuances = data.get("style_nuances", []) if isinstance(data, dict) else []
@@ -593,7 +608,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
 
     if warnings:
-        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo dung lượng (Length Ceiling) / lệch đoạn:\n")
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo khoảng neo dung lượng (Trần trên / Sàn dưới) hoặc lệch đoạn:\n")
         for s_label, jp, vi, reason, suggestion in warnings:
             jp_snip = jp if len(jp) <= 50 else jp[:47] + "..."
             vi_snip = vi if len(vi) <= 65 else vi[:62] + "..."
@@ -603,11 +618,11 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"    💡 Lưu ý   : {suggestion}\n")
 
     if not errors and not warnings:
-        print("✅ [SUCCESS] 0 lỗi! Toàn bộ Scene Blocks hoàn toàn sạch từ cấm và đạt chuẩn dung lượng!")
+        print("✅ [SUCCESS] 0 lỗi! Toàn bộ Scene Blocks hoàn toàn sạch từ cấm và nằm gọn trong khoảng neo dung lượng!")
         print("=" * 80)
         return True
     elif not errors:
-        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo dung lượng.")
+        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo tham chiếu Trần/Sàn ở trên.")
         print("=" * 80)
         return True
     else:

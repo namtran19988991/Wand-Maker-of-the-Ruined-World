@@ -36,8 +36,8 @@ flowchart TD
    python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/<file_vi>.aligned.json
    ```
    Radar sẽ chỉ điểm:
-   - Quy chuẩn văn phong đặc thù của chương (`style_nuances`: niệm chú Mục 7, nói ngọng Mục 1, ALL CAPS Mục 2, kính ngữ Mục 9...).
-   - Các Scene Block hoặc **từng đoạn cụ thể** (`Block X - Đoạn Y`) vượt trần dung lượng (`Length Ceiling > 0.88`), cùng cảnh báo lệch số đoạn nếu có.
+   - Quy chuẩn văn phong đặc thù của chương (`style_nuances`).
+   - Các Scene Block hoặc **từng đoạn cụ thể** kích hoạt cảnh báo Trần trên (`> 0.88`, nghi bôi chữ) hoặc Sàn dưới (`< 0.42`, nghi gọt quá đà), cùng cảnh báo lệch số đoạn nếu có.
    - Các Scene Block còn sót từ cấm (nếu có).
 
 3. **Tra cứu bổ sung on-demand qua CLI (chỉ chạy khi gặp nghi vấn):**
@@ -68,7 +68,7 @@ flowchart TD
 
 ---
 
-### Bước 2: Phẫu Thuật Song Ngữ Theo Phép Trừ (3-Step Subtractive Drill)
+### Bước 2: Đọc Hiểu Đơn Ngữ & Phẫu Thuật Song Ngữ (2-Track Audit Drill)
 
 1. **Nạp bộ chuẩn cú pháp Audit (CHỈ chạy khi gặp câu nghi vấn):**
    - **Điều kiện gọi:** Chỉ chạy khi gặp câu nghi ngờ vi phạm **Trụ cột 1** (*lủng củng ngữ pháp tiếng Việt, bổ ngữ nhánh trái dài, chuỗi `て`, word-by-word sai nghĩa*) hoặc nghi ngờ **bồi cặp liên từ làm lệch nhịp 1:1** (Trụ cột 2). Nếu chương không có các câu nghi vấn này ➔ **bỏ qua bước này**.
@@ -78,16 +78,17 @@ flowchart TD
      ```
      *(Hoặc chỉ xem nguyên tắc nhịp `-r` / một mục cụ thể `-s <số mục> --syntax`; tuyệt đối không nạp theo nhóm bối cảnh `1..4` và không chép từ lóng/thành ngữ từ ví dụ sang `proposed_text`).*
 
-2. **Thực hiện 3 bước đối chiếu trong `<thought>` cho từng đoạn nghi vấn:**
-   - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`):** Đếm số mệnh đề, xác định cấp độ từ vựng và sắc thái gốc.
-   - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`):** Đối chiếu theo **5 Trụ cột** và chốt chặn phân biệt *sát gốc 1:1 vs. word-by-word lỗi* tại `references/style-audit-rubric.md` để chỉ rõ từ thừa, giải nghĩa ngầm, từ nâng cấp Hán-Việt, từ láy/thành ngữ tự bịa hoặc lỗi cú pháp/sai nghĩa. Nếu không chỉ ra được lỗi cụ thể ➔ bỏ qua (`No False-Positive Edits`).
-   - **Bước 2.3 — Chốt `proposed_text` bằng Phép Trừ (`[Chốt proposed_text]`):** Cắt bỏ toàn bộ phần thừa / hạ cấp từ vựng về mức phổ thông tương ứng 1:1 với `jp_text`.
+2. **Thực hiện quy trình đối chiếu trong `<thought>` cho từng đoạn nghi vấn:**
+   - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
+   - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`):** Đếm số mệnh đề, xác định đơn vị nghĩa cụm từ, cấp độ từ vựng và sắc thái gốc.
+   - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`):** Đối chiếu theo **5 Trụ cột** và chốt chặn phân biệt tại `references/style-audit-rubric.md` để chỉ rõ lỗi sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối, từ thừa, giải nghĩa ngầm, từ nâng cấp Hán-Việt, hoặc từ láy tu từ/thành ngữ tự bịa. Chỉ bỏ qua (`No False-Positive Edits`) khi câu vừa khớp nghĩa gốc vừa đọc tự nhiên hoàn toàn bằng tiếng Việt.
+   - **Bước 2.3 — Chốt `proposed_text` theo Quy tắc 2 Nhánh (`[Chốt proposed_text]`):** Với lỗi Trụ cột 2–5, cắt bỏ phần thừa và hạ cấp từ vựng về mức phổ thông; với lỗi Trụ cột 1, khôi phục trọn nghĩa, sắc thái gốc và từ chức năng tiếng Việt bắt buộc.
 
 3. **Rà soát nhanh trong `<thought>` trước khi xuất JSON:**
-   - `proposed_text` ngắn hơn hoặc bằng `current_text` theo Phép Trừ (ngoại lệ nếu sửa lỗi dịch thiếu ý, sai nghĩa, hoặc khôi phục thành phần ngữ pháp/sắc thái gốc bị gọt quá đà gây tối nghĩa) và giữ đúng nghĩa gốc *(tỷ lệ `Length Ceiling <= 0.88` là `số từ VI / số ký tự JP`, sẽ được `linter.py --audit` tự động đối chiếu ở Bước 3)*.
-   - Đã loại sạch từ bồi, từ láy tự bịa (khi không có `オノマトペ`) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
+   - Độ dài `proposed_text`: với Trụ cột 2–5 bắt buộc ngắn hơn hoặc bằng `current_text`; với Trụ cột 1 (sửa sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp) **được phép dài hơn `current_text`** trong khoảng dung lượng tự nhiên (`<= 0.88`, không chêm từ bồi).
+   - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`. Riêng đối với **Trụ cột 1** (hoặc khóa nhịp 1:1) có đối chiếu `sample_extractor.py`, bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** (`human-samples.md Mục X.Y / 15B.x / 17A.x (Ví dụ: "..." - <tên kỹ thuật>)`) nhận được từ script, kết hợp với đầu mục `style-guide.md Mục 11` (`11.1`/`11.2`/`11.3` hoặc `Khóa nhịp 1:1`) hoặc `anti-ai-guide.md: Bảng 1` vào trường `reference`.
+   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`. Riêng đối với **Trụ cột 1** (hoặc khóa nhịp 1:1) có đối chiếu `sample_extractor.py`, bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** nhận được từ script, kết hợp với đầu mục `style-guide.md Mục 11` hoặc `anti-ai-guide.md: Bảng 1` vào trường `reference`.
 
 ---
 

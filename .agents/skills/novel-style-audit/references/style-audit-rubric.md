@@ -9,10 +9,11 @@ Tài liệu tham khảo nghiệp vụ dành cho Subagent `novel-editor`: cung c�
 Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạo đề xuất sửa đổi khi chỉ ra được lỗi thuộc 1 trong 5 Trụ cột dưới đây (đồng thời là danh mục nhãn chuẩn cho trường `reference`):
 
 ### `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng`
-- **Chốt chặn phân biệt (Sát gốc 1:1 vs. Word-by-word lỗi):**
-  - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text` nhưng **đã đúng ngữ pháp tiếng Việt, rõ nghĩa, hợp ngữ cảnh với chủ thể câu và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm.
+- **Chốt chặn phân biệt (Sát gốc 1:1 vs. Lỗi dịch / Nén gãy nghĩa):**
+  - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text`, **đã đúng ngữ pháp tiếng Việt, đọc tự nhiên khi đứng riêng, hợp ngữ cảnh với chủ thể câu và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm. Ngược lại, **tuyệt đối không dùng `Zero-Modification` để bỏ qua câu tuy ngắn gọn, sạch từ cấm nhưng ghép từ gượng gạo hoặc tối nghĩa**.
 - **Dấu hiệu bắt lỗi (chỉ bắt khi có bằng chứng cơ học sau):**
   - **Sai nghĩa / Dịch đen thành ngữ, từ ghép Hán-Nhật & từ đa nghĩa lạc ngữ cảnh:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc ngô nghê (ví dụ dịch đen thành ngữ, dịch nhầm `一度` thành `"một lần"` thay vì `"một khi"`, dịch thô từ ghép kiểu `"ma pháp chết ngay"`, `"hình minh họa đều có thể viết"`, hoặc lấy nghĩa đen hẹp/chỉ thái độ người của từ đa nghĩa hay từ ẩn dụ trong ngoặc `「」` áp gượng cho vật/cơ chế như `もったいぶって` ➔ `"làm bộ"` cho ma pháp thay vì `"từ tốn"`).
+  - **Nén chữ quá đà / Tự chế từ ghép gãy nghĩa & Thiếu từ nối ngữ pháp:** Gộp hai thành phần nghĩa khác nhau thành một từ ghép lạ tai/vô nghĩa trong tiếng Việt, cắt mất sắc thái từ thực hoặc bỏ sót từ chức năng nối vế (`là`, `rằng`, `để`, `khi`, `nếu`) khiến câu tối nghĩa (ví dụ: `喜び勇んですぐアメリカに送る愚を犯さず済んだ` bị nén thành `"tránh được sai lầm vội mừng gửi ngay sang Mỹ"` — gộp `喜び勇んで + すぐ` thành từ vô nghĩa `"vội mừng"`, mất sắc thái `ngớ ngẩn/dại` của `愚` và thiếu từ nối `"là"`; chuẩn phải là `"tránh được sai lầm ngớ ngẩn là vội vàng gửi nó sang Mỹ"` hoặc `"tránh được chuyện dại dột là vội vàng gửi ngay sang Mỹ"`).
   - **Gọt quá đà / Thiếu thành phần ngữ pháp gốc gây tối nghĩa:** Lược bỏ mất từ nối điều kiện/giả định/khả năng hoặc từ quan hệ sở hữu có mặt chữ ở câu gốc (như bỏ `"Nếu"` của `～れば`) hoặc nén động từ quá cụt khiến câu bị đơn giản hóa quá mức và tối nghĩa.
   - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, danh từ hóa nặng nề kiểu hành chính (`sự/việc + tính/động từ` như `"sự nhẹ chi phí"`, chuỗi chồng lớp `"lý do của độ khó trong việc..."`), lặp topic `は -> thì`, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
   - **Dính cấu trúc Translationese (Bảng 1 `anti-ai-guide.md`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
@@ -45,7 +46,9 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ## 2. Tiêu Chuẩn Nội Dung Đề Xuất (`proposed_text`)
 
-1. **Thuần Phép Trừ & Đủ Nghĩa:** Chỉ cắt gọn từ thừa, sửa lỗi cú pháp dịch máy hoặc hạ cấp từ vựng; độ dài phải ngắn hơn hoặc bằng `vi_text` (trừ trường hợp sửa lỗi dịch thiếu ý, sai nghĩa, hoặc khôi phục thành phần ngữ pháp/sắc thái gốc bị gọt quá đà gây tối nghĩa).
+1. **Quy tắc Độ dài 2 Nhánh & Đủ Nghĩa:**
+   - **Lỗi Trụ cột 2–5** (bôi chữ, giải nghĩa ngầm, cổ trang, từ láy tu từ, nâng cấp từ): Chỉ cắt gọn từ thừa hoặc hạ cấp từ vựng; độ dài `proposed_text` bắt buộc ngắn hơn hoặc bằng `vi_text`.
+   - **Lỗi Trụ cột 1** (sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp, sai kết hợp từ): `proposed_text` **được phép dài hơn `vi_text`** để khôi phục trọn nghĩa, sắc thái gốc và độ tự nhiên tiếng Việt (miễn giữ `ratio <= 0.88` và không chêm từ bồi).
 2. **Không thay thế bằng từ bồi mới:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`.
 3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể, tên nhân vật, thuật ngữ và quy chuẩn kính ngữ/xưng hô (`style_nuances`).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.

@@ -68,3 +68,4 @@
 | コンラッド・ウィリアムズ (Conrad Williams) | **Conrad Williams** | Tổng đội trưởng Đội đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư chủng tộc Elf tóc vàng mắt xanh, dẫn đầu phái đoàn ngoại giao Tàu Đen. |
 | グレン・グレイリング (Glenn Grayling) | **Glenn Grayling** | Đội trưởng Đội trinh sát thuộc Đội đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư (mutant) có ngoại hình chuột khổng lồ đi bằng hai chân và có túi bụng. |
 | 安西 (Anzai) | **Anzai** | Một lính danh dự thuộc đoàn đón tiếp phái đoàn Mỹ của Nhật Bản, được Mục Ngọc Phù Thủy nhờ đi mượn tế cụ dải Mobius. |
+| 聖女ルーシェ / ルーシェ | **Thánh nữ Rushe / Rushe** | Phù thủy được mời từ Thành Vatican; mặc áo choàng vàng rộng, đeo tràng hạt thánh giá, tóc và mắt xanh thẳm; dùng gậy hành hương cải tạo thành trượng phép. |

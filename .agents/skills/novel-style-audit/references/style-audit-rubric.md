@@ -21,10 +21,10 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ### `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`
 - **Dấu hiệu bắt lỗi:**
-  - **Bồi từ vô căn cứ (Unprompted Padding):** Tự ý chèn thán từ, phó từ mức độ, tính từ trang trí hoặc từ nhấn mạnh không có mặt chữ tương đương trong `jp_text`.
+  - **Bồi từ vô căn cứ (Unprompted Padding):** Tự ý chèn thán từ phóng đại, phó từ tăng mức độ cảm xúc, tính từ trang trí hoặc từ nhấn mạnh không có cơ sở trong `jp_text` *(không bắt lỗi các từ chức năng ngữ pháp bắt buộc và tiểu từ tình thái nhẹ phản ánh trực tiếp sắc thái đuôi câu, trợ từ hoặc giọng điệu nhân vật trong bản gốc)*.
   - **Giải nghĩa ngầm (Implicit Exposition):** Suy diễn câu ngắn gọn, hàm súc của tác giả thành câu giải thích dài dòng, làm câu vượt trần dung lượng (`Length Ceiling > 0.88`, tức tỷ lệ `số từ VI / số ký tự JP`).
-  - **Chẻ câu & Bồi liên từ (kể cả liên từ đơn thay dấu phẩy):** Tự ý tách/nối mệnh đề kèm cặp liên từ phân tích dài dòng, bôi vẽ triết lý/kịch tính hóa không có trong nguyên tác, hoặc tự ý biến dấu phẩy ngắt vế `、` của bản gốc (như sau vế trình tự/điều kiện ngắn `～たら、`) thành liên từ nối đơn (`thì`, `nên`, `rồi`) khi giữ nguyên dấu phẩy đã tự nhiên và không đổi nghĩa.
-- **Cách gọt (Phép Trừ):** Cắt bỏ 100% từ bồi và phần giải nghĩa thừa, giữ đúng số mệnh đề và dung lượng ý gọn ghẽ của tác giả.
+  - **Chẻ câu & Bồi liên từ (áp dụng phân loại dấu phẩy 2 trường hợp):** Tự ý tách/nối mệnh đề kèm cặp liên từ phân tích/nghị luận dài dòng, lặp liên từ nối đơn trong cùng một câu, bôi vẽ triết lý/kịch tính hóa không có trong nguyên tác, hoặc phá nhịp dấu phẩy ở các câu liệt kê song song, miêu tả nối tiếp và hành động gấp gáp. *(Chốt chặn chống cắt khô: Không bắt lỗi khi câu dùng tối đa một liên từ nối đơn nhẹ thay cho dấu phẩy ở vế trình tự, điều kiện ngắn hoặc đối thoại tự nhiên để câu không bị cộc, miễn nằm trong khoảng dung lượng tự nhiên `<= 0.85`).*
+- **Cách gọt (Phép Trừ):** Cắt bỏ 100% từ bồi vô căn cứ, cặp liên từ nghị luận, liên từ lặp thừa và phần giải nghĩa ngầm, giữ đúng số mệnh đề và độ tự nhiên của câu mà không cắt cụt làm khô lời văn.
 
 ### `Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang`
 - **Dấu hiệu bắt lỗi:**
@@ -35,7 +35,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 - **Dấu hiệu bắt lỗi:**
   - **Biến dạng tính cách & ngữ khí thoại:** Gán ghép tính cách tăng động, bỗ bã, nhí nhảnh, chửi thề, tiếng lóng mạng hoặc làm sến lời thoại lệch với lứa tuổi và quan hệ nhân vật trong `jp_text`.
   - **Hạ cấp suồng sã quá đà ở ngữ cảnh trung tính:** Tự ý đẩy các câu trần thuật, giải thích cơ chế hoặc mô tả khách quan vốn dùng từ trung tính trong `jp_text` sang tiếng lóng hay khẩu ngữ bỗ bã quá mức chỉ để tránh cảm giác dịch cứng *(chốt chặn: không sửa nếu `jp_text` thực sự dùng khẩu ngữ bông đùa/suồng sã)*.
-  - **Tự bịa từ láy / thành ngữ:** Dùng từ láy khi `jp_text` không hề có từ tượng thanh / tượng hình (`オノマトペ`) hay ngữ khí tương đương; thay câu trần thuật bình thường bằng thành ngữ 4 chữ.
+  - **Tự bịa từ láy tu từ / thành ngữ hoa mỹ:** Dùng từ láy tu từ hoặc tượng thanh tự bịa khi `jp_text` không hề có từ tượng thanh/tượng hình (`オノマトペ`) hay sắc thái tương đương; thay câu trần thuật mộc mạc bằng thành ngữ hoa mỹ, cổ trang hoặc sáo rỗng *(không bắt lỗi từ láy từ vựng phổ thông và quán dụng ngữ thuần Việt đời thường khớp trực tiếp đơn vị nghĩa và sắc thái của cụm từ gốc)*.
 - **Cách gọt (Phép Trừ & Trả đúng tầng sắc thái):** Xóa từ láy, thành ngữ hoặc tiếng lóng tự bịa; trả thoại, văn giải thích và lời dẫn về đúng tầng từ vựng trung tính/khách quan hoặc khẩu khí chuẩn mực của tác giả.
 
 ### `Trụ cột 5: Cấm nâng cấp động từ & tính từ`

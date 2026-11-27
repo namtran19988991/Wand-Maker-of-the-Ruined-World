@@ -91,3 +91,4 @@
 | Fuyou (Mầm non của Hoa Phù Thủy) | Tri Chu Phù Thủy | **em** | **Nhện-san** | Thân thiện, vui mừng nhờ diệt sâu bọ hộ rễ và lá cây; gọi thân mật là Nhện-san. |
 | Tri Chu Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **chị** | **em** | Dịu dàng, giọng bé gái dễ thương, vui mừng vì con gái của Hoa Phù Thủy không hề sợ mình; gọi thân mật là Fuyou-chan. |
 | Oori Kenshi (Tôi) | Nhân Ngư Phù Thủy | **tôi** | **cô** | Kenshi làm phẫu thuật cấp cứu và cho tá túc 6 ngày dù căng thẳng; đối thoại lịch sự khách khí, trong độc thoại dẫn truyện gọi là cô ấy. |
+| Thánh nữ Rushe | Lam Phù Thủy | **tôi** | **Lam Phù Thủy** | Lịch sự, dịu dàng, an ủi và khích lệ đồng đội trước trận chiến. |

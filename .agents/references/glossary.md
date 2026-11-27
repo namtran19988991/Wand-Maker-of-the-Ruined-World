@@ -227,6 +227,7 @@
 | 黄金鷲 | **Đại Bàng Vàng** | Ma thú | Ma thú được Nông trại Ma thú Hokkaido chuẩn bị làm quà tặng ngoại giao cho phái đoàn tàu hơi nước từ Mỹ. |
 | 魔王 (Maou) | **Ma Vương** | Ma vật đặc dị | Cá thể ma vật cấp AA (hạng Giáp 1) đặc dị xuất hiện ở Mỹ, có trí thông minh như người, lây nhiễm Gremlin đen để chi phối ma vật khác và hấp thụ ma thạch cùng người siêu việt. |
 | 丙類魔物 | **Ma vật hạng Bính** | Phân hạng ma vật | Phân hạng ma vật cấp thấp từ Bính 1 đến Bính 4 trong hệ thống phân loại Giáp - Ất - Bính. |
+| 饕餮 (Toutetsu) | **Thao Thiết** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 xuất hiện tại Trung Quốc, đã ăn thịt phần lớn người siêu việt tại đây. |
 
 ---
 
@@ -315,6 +316,8 @@
 | 練馬 (Nerima) | **Quận Nerima** | Địa danh | Quận tại Tokyo thuộc địa bàn quản lý của Tri Chu Phù Thủy. |
 | 横田飛行場 (Yokota Hikoujou) | **Sân bay Yokota** | Địa danh | Sân bay nằm trong địa bàn của Yên Thảo Phù Thủy, được cải tạo thành trang trại bảo tồn và nuôi dưỡng ngựa đua. |
 | 荒川 (Arakawa) | **Sông Arakawa** | Địa danh | Một trong các con sông chính của Tokyo, từng dâng nước gây ngập lụt lớn vào mùa mưa tháng Sáu. |
+| バチカン市国 | **Thành Vatican** | Địa danh | Nơi mời Thánh nữ Rushe đến chi viện cho lực lượng đối phó Ma Vương. |
+| デンバー | **Denver** | Địa danh | Thủ phủ bang Colorado, phía nam dãy núi Rocky thuộc lục địa Mỹ; nơi diễn ra cuộc đụng độ với quân Ma Vương. |
 
 ---
 

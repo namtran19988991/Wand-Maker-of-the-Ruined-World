@@ -96,6 +96,8 @@
 | マモノバサミサンドイッチ技術 | **Kỹ thuật kẹp bẫy ma thú** | Kỹ thuật ma cụ | Kỹ thuật kẹp hai vòng bẫy ma thú từng dùng khi phong ấn Kế Hỏa, được Kenshi tái ứng dụng để tăng mạnh hiệu quả và kéo dài hạn dùng cho phụ kiện ma pháp phòng ngự. |
 | 自己作用系魔法 | **Ma pháp hệ tự tác động** | Hệ ma pháp | Ma pháp tác động trực tiếp lên bản thân người dùng như tự cường hóa, hóa rồng, tiên tri; khi niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
 | 未来視魔法 | **Ma pháp tiên tri** | Ma pháp cá nhân | Ma pháp hệ tự tác động lên đôi mắt của người dùng để nhìn thấy tương lai. |
+| 投影魔法 | **Ma pháp chiếu ảnh** | Ma pháp hỗ trợ | Ma pháp tạo ảo ảnh hoặc phóng chiếu hình ảnh quy mô lớn lên bầu trời (như lá cờ Hoa Kỳ trên mây). |
+| 凍結気流 (ダウンバースト) | **Luồng khí đóng băng Downburst** | Ma pháp băng | Ma pháp băng hội tụ bắn ngang của Lam Phù Thủy, đóng băng và thổi bay mọi thứ trên đường bắn. |
 
 ---
 
@@ -133,6 +135,7 @@
 | 若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン | **Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).** | Ma pháp đặt điểm trở về | Lời niệm tạo vòng tròn vàng đánh dấu điểm trở về cố định. |
 | 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
 | 竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」 | **Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)** | Thần chú biến hình | Ma pháp hóa rồng hệ tự tác động biến người dùng thành rồng; niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
+| It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ | **Đó là (Riio) sức mạnh (××) vượt trội (××) trên tất cả (Tnuu) khắp thế giới (Putorae). Sục sôi đi (×××) dòng máu (××) của ta (Denitt).** | Thần chú cường hóa | Câu thần chú tự cường hóa do Conrad Williams niệm trong trận đánh Thao Thiết tại Denver. |
 
 ---
 
@@ -227,6 +230,7 @@
 | 黄金鷲 | **Đại Bàng Vàng** | Ma thú | Ma thú được Nông trại Ma thú Hokkaido chuẩn bị làm quà tặng ngoại giao cho phái đoàn tàu hơi nước từ Mỹ. |
 | 魔王 (Maou) | **Ma Vương** | Ma vật đặc dị | Cá thể ma vật cấp AA (hạng Giáp 1) đặc dị xuất hiện ở Mỹ, có trí thông minh như người, lây nhiễm Gremlin đen để chi phối ma vật khác và hấp thụ ma thạch cùng người siêu việt. |
 | 丙類魔物 | **Ma vật hạng Bính** | Phân hạng ma vật | Phân hạng ma vật cấp thấp từ Bính 1 đến Bính 4 trong hệ thống phân loại Giáp - Ất - Bính. |
+| 饕餮 (トウテツ) | **Thao Thiết** | Ma vật hạng Giáp 1 | Ma vật vô định hình cấp AA (hạng Giáp 1) từng tàn phá Trung Quốc; mang dạng đám mây đen che giấu bản thể hổ dị dạng mặt người, đi xuyên vật vô tri và chỉ ăn sinh vật sống. |
 
 ---
 

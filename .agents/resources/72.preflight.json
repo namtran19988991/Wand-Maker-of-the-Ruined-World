@@ -1,0 +1,121 @@
+{
+  "chapter": 72,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thấy, chẳng biết, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể, không thấy, không biết",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ ma vật, lũ người đó",
+      "mandatory_plain_vietnamese": "đám ma vật, các người siêu việt, nhóm của Lam Phù Thủy",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "厄介",
+      "ai_risk_escalation": "truân chuyên",
+      "mandatory_plain_vietnamese": "rắc rối, phiền phức",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "ai_risk_escalation": "hễ",
+      "mandatory_plain_vietnamese": "nếu, khi, cứ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "混乱",
+      "ai_risk_escalation": "gió tanh mưa máu",
+      "mandatory_plain_vietnamese": "hỗn loạn",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "青の魔女が力強く頷くと、コンラッドは苦笑いした。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn 2 mệnh đề nối bằng dấu phẩy; giữ nguyên số lượng mệnh đề và nhịp dấu phẩy 1:1, không tự chèn từ nối hay tính từ tô vẽ.",
+      "locked_vietnamese": "Khi Lam Phù Thủy gật đầu dứt khoát, Conrad cười gượng."
+    },
+    {
+      "jp_sentence": "空気は絶え間なく震え、地鳴りが起こりっぱなしだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu miêu tả hai hiện tượng song song nối bằng dấu phẩy; khóa 1:1 hai mệnh đề và dấu phẩy ngắt vế, không chêm liên từ nối đơn hay từ láy tu từ.",
+      "locked_vietnamese": "Không khí rung lên không ngừng, tiếng đất gầm cứ nối tiếp nhau."
+    },
+    {
+      "jp_sentence": "中国から得られた物資や人員は皆無だ。日数を費やした分マイナスだったとすら言える。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Hai câu trần thuật trực diện tách biệt; bảo toàn ranh giới dấu chấm gốc, không nối thành câu nghị luận dài dòng.",
+      "locked_vietnamese": "Vật tư hay nhân lực thu được từ Trung Quốc hoàn toàn bằng không. Thậm chí có thể nói là lỗ vì đã tốn nhiều ngày."
+    },
+    {
+      "jp_sentence": "それを見た瞬間、グレンは舌打ちしてテントを飛び出していく。数拍遅れ、青の魔女も続いた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Nhịp hành động dồn dập gồm hai câu ngắn; giữ đúng ranh giới câu và nhịp dấu phẩy 1:1 như bản gốc.",
+      "locked_vietnamese": "Ngay khoảnh khắc nhìn thấy cảnh đó, Glenn tặc lưỡi rồi lao ra khỏi lều. Chậm vài nhịp, Lam Phù Thủy cũng chạy theo."
+    },
+    {
+      "jp_sentence": "人々の想いを汲み、世界に笑顔を増やし、見返りを求めず人を助けて回る非効率で優しい旅の果てが「余計な事をして消耗したせいで魔王は倒せなかった」だなんてあんまりだ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ nhánh trái quá dài xếp chồng 3 hành động trước danh từ chính (Ngoại lệ 2 Mục 11); cần đặt danh từ 'chuyến hành trình' lên trước phần bổ nghĩa để thuận ngữ pháp tiếng Việt mà vẫn giữ trọn 1 câu.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 2: Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự mệnh đề định ngữ nhánh trái)",
+      "locked_vietnamese": "Nếu kết cục của chuyến hành trình dịu dàng nhưng kém hiệu quả, đi khắp nơi thấu hiểu tâm tư mọi người, mang thêm nụ cười cho thế giới và giúp người không màng báo đáp ấy, lại là \"vì làm chuyện thừa thãi gây tiêu hao nên không hạ được Ma Vương\", thì thật quá bất công."
+    },
+    {
+      "jp_sentence": "途中で討ち漏らしの狂暴そうな六足獣を三つの拳で殴り飛ばし、墜落してきた怪鳥を蹴り潰しながら跳躍し、20kmをたった十分で踏破し最前線に躍り出る。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Chuỗi 4 hành động liên tiếp nối nhau bằng thể liên tiến/て dài 74 ký tự (Ngoại lệ 1 Mục 11); tách thành 2 câu tại ranh giới giữa đánh dẹp ma vật dọc đường và hoàn tất chặng 20km để tránh ngạt thở.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 1: Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから色々な職を転々としたが...\" - Tách chuỗi thể て dồn dập)",
+      "locked_vietnamese": "Trên đường đi, ba người dùng ba cú đấm đánh bay con thú sáu chân trông hung dữ bị đánh sót, vừa nhảy vọt vừa đạp nát con chim quái rơi xuống. Họ vượt qua 20km chỉ trong mười phút rồi lao thẳng ra tiền tuyến."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 8,
+      "jp_sentence": "だがグレンはどんなに不味い状況であろうと仲間を鼓舞するため平静を取り繕える男だ。そこが信用できるが故に信用ならない。",
+      "zero_padding_check": "Không thêm phó từ phóng đại hay từ giải thích thừa như 'hoàn toàn', 'quả thực', giữ cấu trúc nghịch lý gọn sắc ở vế sau.",
+      "plain_verb_check": "Dịch '平静を取り繕える' bằng từ phổ thông 'tỏ ra bình tĩnh', tránh Hán-Việt nặng nề như 'ngụy trang điềm tĩnh'.",
+      "length_ceiling_target": "34 từ VI / 56 ký tự JP ≈ 0.61 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Bảo toàn đủ sắc thái nhượng bộ 'dù tình huống tệ đến đâu', mục đích 'để khích lệ đồng đội' và cú đối lập 'đáng tin nên lại không đáng tin'; câu tiếng Việt đọc tách biệt rõ ràng và tự nhiên.",
+      "locked_vietnamese": "Nhưng Glenn là kiểu người dù tình huống tệ đến đâu vẫn có thể tỏ ra bình tĩnh để khích lệ đồng đội. Chính vì điểm đó đáng tin nên lại không đáng tin."
+    },
+    {
+      "scene_block_id": 15,
+      "jp_sentence": "戦線維持と露払いを務める超越者達は武装を固めてもなお相当の犠牲が出るはずで、その犠牲が出ていなかった時点でコンラッドの介入を疑うべきだった。",
+      "zero_padding_check": "Không thêm từ đệm hay liên từ giải thích thừa, giữ mạch dấu phẩy tự nhiên giữa giả định thương vong và suy luận thời điểm.",
+      "plain_verb_check": "Dùng 'đảm nhận giữ chiến tuyến và đánh tiên phong', 'trang bị đầy đủ', 'can thiệp' sát tầng từ vựng tường thuật chiến sự trung tính.",
+      "length_ceiling_target": "45 từ VI / 71 ký tự JP ≈ 0.63 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Giữ đủ các thành phần ngữ pháp tiếng Việt (chủ ngữ, nhượng bộ 'dù đã', thời điểm 'ngay khi thấy') và không nén cụt mất ý.",
+      "locked_vietnamese": "Những người siêu việt đảm nhận giữ chiến tuyến và đánh tiên phong dù đã trang bị đầy đủ vẫn sẽ phải chịu thương vong đáng kể, ngay khi thấy chưa có thương vong nào thì lẽ ra phải nghi ngờ Conrad đã can thiệp rồi."
+    },
+    {
+      "scene_block_id": 19,
+      "jp_sentence": "肉を切らせて骨を断っても、ルーシェは自己再生で肉を元通りにできるのだ。",
+      "zero_padding_check": "Không giải thích ngầm thêm tâm lý hay thêm trạng từ nhấn mạnh ngoài nguyên tác.",
+      "plain_verb_check": "Chuyển quán dụng ngữ '肉を切らせて骨を断つ' sang hình ảnh thuần Việt 'để bị rách da thịt để chặt gãy xương đối thủ' giữ nguyên phép lặp từ 'da thịt' ở vế sau.",
+      "length_ceiling_target": "26 từ VI / 35 ký tự JP ≈ 0.74 (trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Bảo toàn trọn vẹn cả quán dụng ngữ gốc lẫn chi tiết chơi chữ hồi phục da thịt nhờ tự tái sinh, đọc tự nhiên bằng tiếng Việt.",
+      "locked_vietnamese": "Dù có để bị rách da thịt để chặt gãy xương đối thủ, Luche vẫn có thể tự tái sinh cho da thịt lành lại như cũ."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -91,3 +91,7 @@
 | Fuyou (Mầm non của Hoa Phù Thủy) | Tri Chu Phù Thủy | **em** | **Nhện-san** | Thân thiện, vui mừng nhờ diệt sâu bọ hộ rễ và lá cây; gọi thân mật là Nhện-san. |
 | Tri Chu Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **chị** | **em** | Dịu dàng, giọng bé gái dễ thương, vui mừng vì con gái của Hoa Phù Thủy không hề sợ mình; gọi thân mật là Fuyou-chan. |
 | Oori Kenshi (Tôi) | Nhân Ngư Phù Thủy | **tôi** | **cô** | Kenshi làm phẫu thuật cấp cứu và cho tá túc 6 ngày dù căng thẳng; đối thoại lịch sự khách khí, trong độc thoại dẫn truyện gọi là cô ấy. |
+| Thánh nữ Rushe | Lam Phù Thủy | **tôi** | **Lam Phù Thủy** | Lịch sự, dễ gần, hay pha chút tinh nghịch; những câu nói mang màu sắc tôn giáo khiến Lam Phù Thủy không mấy hợp. |
+| Thánh nữ Rushe | Glenn Grayling | **tôi** | **Glenn** | Đồng đội trong đội thảo phạt Ma Vương, lịch sự và thân thiện. |
+| Tổng thống Hợp chủng quốc Hoa Kỳ | Long Phù Thủy | **tôi** | **Rồng-kun** | Gọi Long Phù Thủy là Rồng-kun với phong thái chính khách Mỹ, đồng ý giao quyền sở hữu mỏ vàng đổi lấy việc chở mình thả vũ khí hạt nhân. |
+| Long Phù Thủy | Tổng thống Hợp chủng quốc Hoa Kỳ | **ta** | **ngươi** | Ngang ngược đòi quyền sở hữu mỏ vàng sau khi bay siêu tốc, không hiểu tiếng Anh, đuôi câu mang sắc thái đấy/nhé (なの). |

@@ -1,0 +1,247 @@
+{
+  "agent": "novel-editor",
+  "chapter": 72,
+  "summary": "Bản dịch Chương 72 bám sát mạch truyện, giữ tốt ngữ khí hành động và sạch lỗi từ cấm cơ học; hai cảnh báo sàn dung lượng của Radar (Block 17, 25) gồm 1 câu tiếng Latinh giữ nguyên đạt chuẩn và 1 câu niệm chú cần chuẩn hóa lại theo Mục 7. Toàn chương đề xuất 30 điểm hiệu chỉnh tập trung xử lý lỗi ranh giới bổ ngữ, trật tự từ Hán-Nhật ngược, bị động hóa, sai kết hợp từ/ngữ cảnh, dịch nén tối nghĩa thành ngữ Nhật và cắt bỏ từ bồi thừa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Đơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Hoa Kỳ và quân đoàn Ma Vương bắt đầu tiến xuống phía nam đã đụng độ ở ngoại ô thủ phủ, làm bùng lên một cuộc chiến ác liệt. Lực lượng chủ lực gồm nhóm Lam Phù Thủy đang theo dõi diễn biến chiến sự bên trong chiếc lều dã chiến dựng vội tại City Park để giữ sức.",
+      "proposed_text": "Đơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Hoa Kỳ đã đụng độ với quân đoàn Ma Vương vừa bắt đầu tiến xuống phía nam ở ngoại ô thủ phủ, làm bùng lên một cuộc chiến ác liệt. Để giữ sức, lực lượng chủ lực gồm nhóm Lam Phù Thủy đang theo dõi diễn biến chiến sự bên trong chiếc lều dã chiến dựng vội tại City Park.",
+      "reason": "Ở câu 1, cụm 'quân đoàn Ma Vương bắt đầu tiến xuống phía nam đã đụng độ' bám bổ ngữ nhánh trái thiếu dấu hiệu định ngữ khiến dễ nhầm vị ngữ chính; ở câu 2, đặt 'để giữ sức' (温存のため) cuối câu dễ bị hiểu nhầm là dựng lều để giữ sức. Sắp xếp lại cho rõ ranh giới chủ-vị và đưa 'Để giữ sức,' lên đầu câu khớp vị trí gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Đưa định ngữ lên đầu & làm rõ quan hệ bổ nghĩa)"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "Những tia chớp mạnh có thể nhận thấy cả qua lớp vải lều dày liên tục lóe lên ở đằng xa, còn từng lớp tiếng gầm rợn người dội vào tai. Không khí rung chuyển không ngừng, tiếng đất gầm vang lên liên tục.",
+      "proposed_text": "Những tia chớp mạnh có thể nhận thấy cả qua lớp vải lều dày liên tục lóe lên ở đằng xa, còn từng lớp tiếng gầm rợn người dội vào tai. Không khí rung chuyển không ngừng, tiếng rền từ lòng đất vang lên liên tục.",
+      "reason": "Cụm 'tiếng đất gầm' dịch word-by-word từ 地鳴り gây gượng nghĩa tiếng Việt và lặp từ 'gầm' với câu ngay trước; đổi thành 'tiếng rền từ lòng đất' đúng nghĩa từ điển và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 3,
+      "line_approx": 25,
+      "current_text": "Nước Mỹ ghé qua nhiều nơi trên thế giới để tập hợp lực lượng cho cuộc chiến chống Ma Vương, nhưng toàn quyền đại sứ Conrad lại cứ thấy chuyện khó khăn ở địa phương nào là nhúng tay vào hết.",
+      "proposed_text": "Nước Mỹ ghé qua nhiều nơi trên thế giới để tập hợp lực lượng cho cuộc chiến chống Ma Vương, nhưng đại sứ toàn quyền Conrad lại cứ thấy chuyện khó khăn ở địa phương nào là nhúng tay vào hết.",
+      "reason": "Cụm 'toàn quyền đại sứ' bám ngược trật tự từ Hán-Nhật của 全権大使; đảo lại đúng chuẩn tiếng Việt là 'đại sứ toàn quyền'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 4,
+      "line_approx": 33,
+      "current_text": "Ở Ấn Độ, tình trạng hỗn loạn liên quan đến chế độ đẳng cấp Caste đang xảy ra.",
+      "proposed_text": "Ở Ấn Độ, hỗn loạn về chế độ đẳng cấp Caste đang xảy ra.",
+      "reason": "Cụm 'tình trạng ... liên quan đến' mang sắc thái hành chính dài dòng và bồi thêm từ không có trong 身分カースト制度の混乱が起きていた; rút gọn sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 39,
+      "current_text": "Sau bao chuyện quanh co, Conrad xông thẳng vào một lễ cưới giữa hai nhà quyền thế. Anh giúp cô dâu bỏ trốn cùng người đàn ông mà cô thật lòng yêu.",
+      "proposed_text": "Sau bao chuyện quanh co, Conrad xông thẳng vào một lễ cưới giữa hai nhà quyền thế. Anh giúp cô dâu bỏ trốn cùng người đàn ông mà cả hai yêu nhau.",
+      "reason": "好き合った男 mang nghĩa tương hỗ (hai người yêu nhau); dịch 'mà cô thật lòng yêu' vừa tự bồi chữ 'thật lòng' không có trong gốc vừa làm mất sắc thái '合う'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Sửa dịch lệch sắc thái từ gốc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 43,
+      "current_text": "Ở Ai Cập, Hy Lạp hay Anh Quốc, chuyện nào cũng diễn ra theo kiểu như vậy, cứ như Conrad không phải đi để tăng cường chiến lực mà đang thực hiện một chuyến du hành cứu giúp mọi người.",
+      "proposed_text": "Ở Ai Cập, Hy Lạp hay Anh Quốc, chuyện nào cũng diễn ra như vậy, cứ như Conrad không phải đang trong chuyến đi tăng cường chiến lực mà là chuyến đi cứu giúp mọi người.",
+      "reason": "Cụm 'đang thực hiện một chuyến du hành' vừa dính cấu trúc hành chính 'thực hiện một...' vừa nâng cấp 旅 (chuyến đi) thành 'du hành'; rút gọn và giữ đúng phép đối 'chuyến đi tăng cường chiến lực' vs 'chuyến đi cứu giúp mọi người' của bản gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh cấu trúc hành chính khô cứng) | human-samples.md Mục 8.2 (Ví dụ: \"木材を整える\" - Câu chữ mộc mạc, gần gũi)"
+    },
+    {
+      "id": 7,
+      "line_approx": 57,
+      "current_text": "Thánh nữ Rushe nhẹ nhàng xoa lưng động viên Lam Phù Thủy, người lúc này chỉ có thể ngồi chờ chiến thắng của trận tiền tiêu. Khi Lam Phù Thủy liếc sang phía bên kia, người chuột Glenn gật đầu như muốn tiếp thêm dũng khí. Nhưng Glenn là kiểu người dù tình huống có tệ đến đâu vẫn có thể giữ vẻ bình tĩnh để cổ vũ đồng đội. Chính vì điểm đó đáng tin nên lại không đáng tin.",
+      "proposed_text": "Thánh nữ Rushe nhẹ nhàng xoa lưng động viên Lam Phù Thủy, người lúc này chỉ có thể ngồi chờ chiến thắng của trận tiền tiêu. Khi Lam Phù Thủy liếc sang phía bên kia, người chuột Glenn gật đầu như muốn tiếp thêm dũng khí. Nhưng Glenn là kiểu người dù tình huống có tệ đến đâu vẫn có thể tỏ vẻ bình tĩnh để cổ vũ đồng đội. Chính vì đáng tin ở điểm đó nên lại không đáng tin.",
+      "reason": "Câu cuối 'Chính vì điểm đó đáng tin' dịch word-by-word từ そこが信用できる khiến gán sai vị ngữ cho 'điểm đó'; đổi thành 'Chính vì đáng tin ở điểm đó' và thay 'giữ vẻ' bằng 'tỏ vẻ' sát nghĩa 取り繕える hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 61,
+      "current_text": "Cô khoác chiếc áo choàng vàng rộng rãi, đeo chuỗi tràng hạt thánh giá trên cổ, mái tóc và đôi mắt xanh thẳm, trong trẻo như bầu trời xanh vô tận. Cây trượng đặt trên đầu gối là cây gậy hành hương được Cha xứ tặng khi cô mới chào đời, được cô nâng niu suốt hai mươi năm qua và cải tạo thành trượng phép.",
+      "proposed_text": "Cô khoác chiếc áo choàng vàng rộng rãi, đeo chuỗi tràng hạt thánh giá trên cổ, mái tóc và đôi mắt xanh thẳm, trong trẻo như bầu trời xanh vô tận. Cây trượng đặt trên đầu gối là cây gậy hành hương Cha xứ tặng khi cô chào đời, gắn bó với cô suốt hai mươi năm qua và được cải tạo thành trượng phép.",
+      "reason": "Câu 2 lặp cấu trúc bị động 'được... được...', dịch 愛用 (tin dùng/gắn bó sử dụng) thành 'nâng niu' lệch sắc thái và khiến vế 'và cải tạo thành trượng phép' dễ bị hiểu nhầm là chính cô cải tạo. Lược bỏ bị động thừa và làm rõ quan hệ câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm bị động hóa vô lý) | human-samples.md Mục 19.4 (Ví dụ: \"ヒヨリがやってくれていた業務は...\" - Xử lý bị động giữ đúng mạch chủ đề)"
+    },
+    {
+      "id": 9,
+      "line_approx": 67,
+      "current_text": "\"Đúng là ở khâu mở đường vẫn chưa có ai chết thì đã quá thuận lợi rồi, nhưng biết đâu chiến tuyến lại vỡ từ chỗ nào? Giá mà nó tiến xuống phía nam chậm thêm một ngày nữa thì ta đã có thể nghênh chiến trong trạng thái hoàn hảo rồi.\"",
+      "proposed_text": "\"Đúng là ở khâu mở đường vẫn chưa có ai chết thì đã quá thuận lợi rồi, nhưng đâu biết chiến tuyến sẽ vỡ từ chỗ nào? Giá mà nó tiến xuống phía nam chậm thêm một ngày nữa thì ta đã có thể đón đánh trong trạng thái hoàn hảo rồi.\"",
+      "reason": "Cụm 'biết đâu chiến tuyến lại vỡ từ chỗ nào?' sai kết hợp ngữ pháp tiếng Việt trong câu hỏi nghi vấn (gốc: どこから崩れるか分からないだろう？); đồng thời hạ cấp 'nghênh chiến' về 'đón đánh' cho đời thường và đồng bộ với đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 19.1 (Ví dụ: \"...クレームがあったら問題だ...\" - Chuyển hóa khẩu ngữ nghi vấn tự nhiên)"
+    },
+    {
+      "id": 10,
+      "line_approx": 83,
+      "current_text": "Thấy Lam Phù Thủy, một người vô thần, nhíu mày đầy nghi ngờ, Rushe vẫn giữ nụ cười đầy tinh nghịch.",
+      "proposed_text": "Thấy Lam Phù Thủy, một người vô thần, nhíu mày nghi ngờ, Rushe vẫn giữ nụ cười đầy tinh nghịch.",
+      "reason": "Từ 'đầy' bị lặp 2 lần trong cùng một câu ngắn và không có mặt chữ tương đương trong 胡散臭く思って; cắt bỏ chữ 'đầy' ở vế đầu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 85,
+      "current_text": "\"Nếu phải đối mặt với khó khăn không thể vượt qua, đó không phải thử thách của Chúa. Chỉ là tai ương thôi. Cả bọn cùng chạy nhé.\"",
+      "proposed_text": "\"Nếu phải đối mặt với khó khăn không thể vượt qua, đó không phải thử thách của Chúa. Chỉ là tai ương thôi. Cùng nhau chạy nhé.\"",
+      "reason": "Thánh nữ Rushe luôn nói chuyện nhã nhặn, dùng kính ngữ lịch sự (逃げましょう); dịch みんなで thành 'Cả bọn' bị hạ cấp suồng sã lệch tính cách nhân vật, đổi về 'Cùng nhau' sát gốc và giữ đúng khí chất.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 12,
+      "line_approx": 101,
+      "current_text": "Lam Phù Thủy thì ngán ngẩm, Rushe cười gượng, còn Glenn thì đang nổi điên.",
+      "proposed_text": "Lam Phù Thủy ngán ngẩm, Rushe cười gượng, còn Glenn thì đang nổi điên.",
+      "reason": "Chữ 'thì' ở vế đầu dính lỗi dịch rập khuôn trợ từ chủ đề は -> 'thì' gây bất đối xứng với vế giữa; cắt bỏ để 3 vế song song gọn gàng hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh lặp chủ đề は -> thì) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Giữ nhịp trần thuật gọn gàng)"
+    },
+    {
+      "id": 13,
+      "line_approx": 111,
+      "current_text": "Giữa đường, họ tung ba cú đấm đánh bay một con thú sáu chân trông hung dữ bị đánh sót, rồi nhảy bật lên vừa lúc đá nát một con quái điểu đang lao xuống. Chỉ trong mười phút, cả ba vượt qua 20km để lao ra tiền tuyến.",
+      "proposed_text": "Giữa đường, họ tung ba cú đấm đánh bay một con thú sáu chân trông hung dữ bị lọt lưới, vừa đá nát một con quái điểu đang lao xuống vừa nhảy bật lên. Chỉ trong mười phút, cả ba vượt qua 20km để lao ra tiền tuyến.",
+      "reason": "Lặp chữ 'đánh' ('đánh bay... bị đánh sót' cho 討ち漏らし) và cụm 'rồi nhảy bật lên vừa lúc đá nát' diễn đạt gượng, sai cấu trúc hành động đồng thời của 蹴り潰しながら跳躍し; sửa gọn thành 'bị lọt lưới' và 'vừa đá nát... vừa nhảy bật lên'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 14,
+      "line_approx": 117,
+      "current_text": "Những người siêu việt làm nhiệm vụ giữ chiến tuyến và mở đường lẽ ra dù được trang bị kỹ lưỡng vẫn phải chịu thương vong đáng kể, ngay từ lúc không có thương vong nào họ đã phải nghi ngờ Conrad nhúng tay vào rồi.",
+      "proposed_text": "Những người siêu việt làm nhiệm vụ giữ chiến tuyến và mở đường lẽ ra dù được trang bị kỹ lưỡng vẫn phải chịu thương vong đáng kể; ngay từ lúc không có thương vong nào, đáng lẽ đã phải nghi ngờ Conrad nhúng tay vào rồi.",
+      "reason": "Đại từ 'họ' ở vế sau bị quy chiếu sai sang chủ ngữ 'Những người siêu việt làm nhiệm vụ giữ chiến tuyến' ở đầu câu, trong khi người đáng lẽ phải nghi ngờ là nhóm Lam Phù Thủy (gốc JP lược chủ ngữ: 疑うべきだった). Bỏ 'họ' để hết sai quy chiếu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ quan hệ chủ ngữ giữa các vế)"
+    },
+    {
+      "id": 15,
+      "line_approx": 131,
+      "current_text": "\"Thôi, coi như bỏ qua cho anh đấy. Chắc chắn anh tự ý hành động là có tính toán phần thắng rồi chứ?\"",
+      "proposed_text": "\"Thôi, coi như bỏ qua cho anh đấy. Chắc hẳn anh tự ý hành động là có tính toán phần thắng rồi chứ?\"",
+      "reason": "Dịch 流石に...んだろうな？ thành 'Chắc chắn... rồi chứ?' gây gượng vì phó từ khẳng định tuyệt đối 'Chắc chắn' không khớp ngữ khí câu hỏi xác nhận; đổi sang 'Chắc hẳn' sát sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Chọn từ đúng sắc thái ngữ cảnh)"
+    },
+    {
+      "id": 16,
+      "line_approx": 143,
+      "current_text": "Con ma vật hạng Giáp 1 từng tàn phá Trung Quốc mang tên \"Thao Thiết\" là một con ma vật vô định hình hung ác, xuyên qua vật vô sinh và chỉ ăn tươi nuốt sống sinh vật.",
+      "proposed_text": "Con ma vật hạng Giáp 1 từng tàn phá Trung Quốc mang tên \"Thao Thiết\" là một con ma vật vô định hình hung ác, xuyên qua vật vô sinh và chỉ ăn ngấu nghiến sinh vật.",
+      "reason": "Dùng thành ngữ 4 chữ 'ăn tươi nuốt sống' thay cho 貪り食らう (ăn ngấu nghiến), đồng thời không hợp ngữ cảnh vì Thao Thiết nuốt chửng cả cây cối; hạ về 'ăn ngấu nghiến' gọn và sát gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 17,
+      "line_approx": 151,
+      "current_text": "Trong lúc Glenn vuốt ria mép, nheo mắt suy tính chiến thuật, Rushe đã lao ra tiền tuyến hòa vào cuộc chiến, tung những cú đấm đá thẳng tay vào đội quân ma vật. Dù bị cắn xé, chém trúng hay đánh ngã, cô vẫn không hề nao núng. Dù có chịu đổi thịt lấy xương, Rushe vẫn có thể dùng khả năng tự tái tạo để phục hồi da thịt lại như cũ.",
+      "proposed_text": "Trong lúc Glenn vuốt ria mép, nheo mắt suy tính chiến thuật, Rushe đã lao ra tiền tuyến hòa vào cuộc chiến, tung những cú đấm đá thẳng tay vào đội quân ma vật. Dù bị cắn xé, chém trúng hay đánh ngã, cô vẫn không hề nao núng. Dù có chấp nhận bị chém rách thịt để chặt gãy xương địch, Rushe vẫn có thể dùng khả năng tự tái tạo để phục hồi da thịt lại như cũ.",
+      "reason": "Cụm 'chịu đổi thịt lấy xương' dịch nén quá đà thành ngữ Nhật 肉を切らせて骨を断っても gây tối nghĩa khi đọc bằng tiếng Việt; khôi phục rõ ý chịu thương tích da thịt để chặt gãy xương địch, giữ liên kết mạch với vế sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch đen thành ngữ/cụm cố định)"
+    },
+    {
+      "id": 18,
+      "line_approx": 157,
+      "current_text": "\"Chết tiệt, ai nấy đều... Được rồi, làm thế này đi. Trước hết xử lý Thao Thiết. Nhìn tình hình thì chỉ riêng một con đó đã cầm chân mất mười lăm người bên ta. Nếu chúng ta hạ gục Thao Thiết thì tiền tuyến sẽ nhẹ gánh đi nhiều. Phải giữ sức, có dùng ma lực cũng chỉ tối đa 500K mỗi người thôi. Diệt xong Thao Thiết thì tạm rút về, chỉ quấy rối hỗ trợ ở những điểm chiến tuyến thật sự nguy hiểm để tránh tiêu hao. Rõ chưa? Phần còn lại thì cầu cho Tổng thống tới nhanh lên.\"",
+      "proposed_text": "\"Chết tiệt, ai nấy đều... Được rồi, làm thế này đi. Trước hết xử lý Thao Thiết. Nhìn tình hình thì chỉ riêng một con đó đã cầm chân mất mười lăm người bên ta. Nếu chúng ta hạ gục Thao Thiết thì tiền tuyến sẽ nhẹ gánh đi nhiều. Phải giữ ma lực, có dùng cũng chỉ tối đa 500K mỗi người thôi. Diệt xong Thao Thiết thì tạm rút về, chỉ đánh quấy rối ở những điểm chiến tuyến thật sự nguy hiểm để tránh tiêu hao. Rõ chưa? Phần còn lại thì cầu cho Tổng thống tới nhanh lên.\"",
+      "reason": "魔力は温存しろ là 'Phải giữ ma lực' chứ không phải 'giữ sức'; ngoài ra cụm 'quấy rối hỗ trợ' tự ghép hai động từ trái đối tượng gây gượng nghĩa (gốc チョッカイをかける chỉ có nghĩa đánh quấy rối/chọc phá nhẹ, không có 'hỗ trợ').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Tránh dịch lệch nghĩa và ghép từ gượng gạo)"
+    },
+    {
+      "id": 19,
+      "line_approx": 169,
+      "current_text": "\"Sức mạnh vượt trên toàn thế giới (Riio ×× ×× nu-puto rae). Sục sôi lên, dòng máu của ta (×××, ×× Deenit).\"",
+      "proposed_text": "\"Sức mạnh vượt trên (Riio ×× ××) toàn thế giới (tt Nuu Putorae). Sục sôi lên (×××), dòng máu của ta (×× Denitt).\"",
+      "reason": "Câu niệm chú bị dồn cục toàn bộ ma pháp ngữ ra cuối câu thay vì xen kẽ đúng cụm nghĩa theo Mục 7 style-guide.md, làm rơi sót ký tự ッ trong ofッ và phiên sai ranh giới/từ chuẩn đã có trong glossary ('Putorae', 'Denitt').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 7 (Quy chuẩn trình bày câu niệm chú ma pháp) | human-samples.md Mục 17B.1 (Ví dụ: \"瞑想講師として大学に招聘された高僧は...\" - Bảo toàn đầy đủ thành phần gốc không lược sót)"
+    },
+    {
+      "id": 20,
+      "line_approx": 171,
+      "current_text": "Ngay khi Conrad khoác lên mình ba loại ma pháp cường hóa mạnh đến mức người siêu việt tầm thường sẽ không chịu nổi áp lực mà vỡ tung cơ thể, Lam Phù Thủy lập tức bắn ngang ma pháp luồng khí đóng băng Downburst đã được hội tụ, đóng băng và thổi bay mọi thứ trên đường bắn.",
+      "proposed_text": "Ngay khi Conrad khoác lên mình ba loại ma pháp cường hóa mạnh đến mức người siêu việt tầm thường sẽ không chịu nổi áp lực mà vỡ tung cơ thể, Lam Phù Thủy lập tức bắn ngang ma pháp luồng khí đóng băng Downburst đã nén chặt, đóng băng và thổi bay mọi thứ trên đường bắn.",
+      "reason": "Cụm 'đã được hội tụ' (収束した) bị bị động hóa vô lý với 'được' và sai kết hợp từ với 'luồng khí'; đổi thành 'đã nén chặt' sát nghĩa gom tụ luồng khí bắn ngang và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm bị động hóa vô lý) | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Đúng kết hợp từ tiếng Việt)"
+    },
+    {
+      "id": 21,
+      "line_approx": 175,
+      "current_text": "Chỉ trong tích tắc, Conrad áp sát vào sát ngực Thao Thiết, vung thanh kiếm ánh sáng tới tấp, chém nát bản thể lộ ra của nó... một con hổ dị hình mang khuôn mặt người.",
+      "proposed_text": "Chỉ trong tích tắc, Conrad áp sát trước ngực Thao Thiết, vung thanh kiếm ánh sáng tới tấp, chém nát bản thể lộ ra của nó... một con hổ dị hình mang khuôn mặt người.",
+      "reason": "Lặp từ thừa 'sát' liền kề trong cụm 'áp sát vào sát ngực'; rút gọn thành 'áp sát trước ngực'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 22,
+      "line_approx": 179,
+      "current_text": "Thao Thiết vặn vẹo khuôn mặt giống người một cách gớm ghiếc rồi nhếch mép cười nhạo.",
+      "proposed_text": "Thao Thiết nhếch mép cười nhạo với khuôn mặt giống người vặn méo gớm ghiếc.",
+      "reason": "Dính cấu trúc trạng từ hóa Translationese 'một cách + tính từ' ('một cách gớm ghiếc'); rút gọn bỏ 'một cách' cho tự nhiên, súc tích hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm cấu trúc 'một cách + tính từ') | human-samples.md Mục 8.2 (Ví dụ: \"木材を整える\" - Diễn đạt gọn gàng tự nhiên)"
+    },
+    {
+      "id": 23,
+      "line_approx": 209,
+      "current_text": "Chiến tuyến tưởng như đã đẩy lên được sau khi Thao Thiết bị hạ không lâu sau lại bắt đầu bị ép ngược về.",
+      "proposed_text": "Chiến tuyến tưởng như đã đẩy lên được khi Thao Thiết bị hạ, chẳng bao lâu lại bắt đầu bị ép ngược về.",
+      "reason": "Thiếu dấu phẩy ngăn ranh giới chủ ngữ dài (gốc JP có dấu phẩy: 戦線は、やがて...) và lặp hai chữ 'sau' liền kề ('sau khi... bị hạ không lâu sau lại') gây đọc dính chữ; ngắt phẩy đúng nhịp gốc và bỏ lặp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp dấu phẩy 1:1) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Giữ đúng nhịp ngắt dấu phẩy gốc)"
+    },
+    {
+      "id": 24,
+      "line_approx": 227,
+      "current_text": "Dù cả bốn đều là những người tinh hoa nhất trong giới siêu việt, sức mạnh của Ma Vương vẫn vượt xa lẽ thường. Ngay cả khi sung sức toàn diện cũng còn bấp bênh, nếu đã tiêu hao lực lượng thì chắc chắn không thể thắng.",
+      "proposed_text": "Dù cả bốn đều là những người tinh hoa nhất trong giới siêu việt, sức mạnh của Ma Vương vẫn vượt xa lẽ thường. Ngay cả khi sung sức nhất cũng còn bấp bênh, nếu đã tiêu hao lực lượng thì chắc chắn không thể thắng.",
+      "reason": "Cụm 'sung sức toàn diện' (dịch từ 万全で) bị ghép từ gượng, sai kết hợp từ tiếng Việt; rút gọn thành 'sung sức nhất' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Sửa kết hợp từ gượng gạo)"
+    },
+    {
+      "id": 25,
+      "line_approx": 233,
+      "current_text": "Trong lúc cả bốn mỗi người tự cầu nguyện theo cách riêng của mình, đột nhiên một bản nhạc lạc quẻ bắt đầu vang vọng khắp chiến trường.",
+      "proposed_text": "Trong lúc bốn người mỗi người cầu nguyện một điều khác nhau, đột nhiên một bản nhạc lạc điệu bắt đầu vang vọng khắp chiến trường.",
+      "reason": "別のものに祈りを捧げる là cầu nguyện một thứ/điều khác nhau chứ không chỉ 'theo cách riêng của mình'; đồng thời đổi 'lạc quẻ' (hơi suồng sã trong câu trần thuật trung tính) sang 'lạc điệu' khớp sắc thái gốc 場違いな音楽.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17B.1 (Ví dụ: \"瞑想講師として大学に招聘された高僧は...\" - Giữ đúng tầng từ vựng trần thuật, tránh khẩu ngữ suồng sã)"
+    },
+    {
+      "id": 26,
+      "line_approx": 253,
+      "current_text": "\"Hỡi các bạn! Hỡi những công dân Mỹ dũng cảm! Và cả các bạn nước đồng minh nữa! Các bạn đã chiến đấu rất tốt, đã sống sót rất xuất sắc! Toàn quân... Á này! Đừng có vùng vẫy nữa, ta đang nói đến đoạn hay mà!\"",
+      "proposed_text": "\"Hỡi các bạn! Hỡi những công dân Mỹ dũng cảm! Và cả các bạn nước đồng minh nữa! Các bạn đã chiến đấu rất tốt, đã sống sót rất xuất sắc! Toàn quân... Á này! Đừng có làm loạn nữa, ta đang nói đến đoạn hay mà!\"",
+      "reason": "Động từ 暴れないでくれたまえ dùng cho con rồng đang bay trên trời lắc người định hất Tổng thống xuống; dịch 'vùng vẫy' bị lệch ngữ cảnh (chỉ trạng thái bị trói), đổi thành 'làm loạn' sát nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Chọn từ đúng ngữ cảnh)"
+    },
+    {
+      "id": 27,
+      "line_approx": 267,
+      "current_text": "Nghe lệnh rút lui, những người siêu việt đồng loạt niệm ma pháp trở về để rời khỏi hiện trường.",
+      "proposed_text": "Nghe lệnh rút lui, những người siêu việt đồng loạt niệm ma pháp trở về để rút khỏi chiến trường.",
+      "reason": "Cụm 'rời khỏi hiện trường' (離脱していく) sai trường nghĩa ngữ cảnh vì 'hiện trường' mang sắc thái điều tra/tai nạn; đổi thành 'rút khỏi chiến trường' khớp bối cảnh chiến trận.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Sửa từ sai trường nghĩa ngữ cảnh)"
+    },
+    {
+      "id": 28,
+      "line_approx": 273,
+      "current_text": "Cùng với tiếng hô đầu tiên của Tổng thống, con rồng bắt đầu thả xuống hàng loạt quả bom mà nó gom góp từ khắp nước Mỹ ra khỏi túi bụng.",
+      "proposed_text": "Cùng với tiếng hô đầu tiên của Tổng thống, con rồng bắt đầu thả từ túi bụng xuống hàng loạt quả bom gom góp từ khắp nước Mỹ.",
+      "reason": "Cụm 'thả xuống ... ra khỏi túi bụng' bị tách rời qua mệnh đề quan hệ dài và sai kết hợp động từ; đưa 'từ túi bụng xuống' lên ngay sau động từ 'thả' cho gọn và đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 19.2 (Ví dụ: \"...ダイダラボッチ狩りと同じレベルの事を...\" - Sắp xếp lại trật tự cụm bổ ngữ dài)"
+    },
+    {
+      "id": 29,
+      "line_approx": 281,
+      "current_text": "Thế nhưng đám ma vật không hề biết đến mối đe dọa của thứ đó. Thứ vốn không chứa lấy một mảnh ma lực ấy mang sức hủy diệt lớn đến nhường nào, chúng không hiểu. Không biết. Và không có cách nào biết được.",
+      "proposed_text": "Thế nhưng đám ma vật không hề biết đến mối đe dọa của thứ đó. Thứ vốn không chứa lấy một mảnh ma lực ấy mang sức hủy diệt lớn đến mức nào, chúng không hiểu. Không biết. Không có cách nào biết được.",
+      "reason": "Hạ cấp từ văn hoa 'nhường nào' về 'mức nào' (どれほどの), đồng thời bỏ liên từ 'Và' tự chêm ở câu cuối để giữ đúng nhịp 3 câu cụt dứt khoát 1:1 của nguyên tác (分からない。知らない。知りようがない。).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | style-guide.md Mục 11.3 (Độc thoại cụt) | human-samples.md Mục 15B.3 & Mục 12.1 (Ví dụ: \"白鴉からしてみれば至極当然、アホの極みである\" - Giữ nhịp câu cụt dứt khoát, không chêm liên từ thừa)"
+    },
+    {
+      "id": 30,
+      "line_approx": 293,
+      "current_text": "Sóng xung kích gào thét quét qua, những tòa nhà cao tầng bị cuốn bay lên không trung như lá cây.",
+      "proposed_text": "Sóng xung kích quét qua dữ dội, những tòa nhà cao tầng bị cuốn bay lên không trung như lá cây.",
+      "reason": "Cụm 'gào thét' là từ nhân hóa tô vẽ không có trong nguyên tác (衝撃波が吹き荒れ); đổi về 'quét qua dữ dội' sát nghĩa 吹き荒れ.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

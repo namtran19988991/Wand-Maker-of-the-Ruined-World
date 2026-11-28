@@ -1,0 +1,261 @@
+{
+  "chapter": "72",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "72　Great America Again！",
+      "vi_text": "# Chương 72: Great America Again!"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "『勝手に飛び出したら殺すぞ』\n\n『そんなに僕は信用できないかい？』\n\n『ああ』\n\n青の魔女が力強く頷くと、コンラッドは苦笑いした。\n\n場所はアメリカ大陸ロッキー山脈南部コロラド州州都デンバー。",
+      "vi_text": "\"Tự ý lao ra là tôi giết đấy.\"\n\n\"Cô không tin tôi đến vậy sao?\"\n\n\"Phải.\"\n\nLam Phù Thủy gật đầu dứt khoát, Conrad cười gượng.\n\nĐịa điểm là Denver, thủ phủ bang Colorado ở phía nam dãy núi Rocky thuộc lục địa Mỹ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "時は2030年6月末。\n\nアメリカ国防省魔王対策部隊と南進を始めた魔王軍は州都郊外で激突し、熾烈な戦争が勃発していた。青の魔女たち主力部隊は、温存のためシティ・パークに急造された仮設テントの中で戦況の推移を見守っている。\n\n仮設テントでは通信班が目玉の使い魔でひっきりなしに前線と通信を行い、指揮官が地図上で凸型の駒を動かしつつ早口の英語で指示を出している。\n\nテントの厚い布越しでも分かる強烈な閃光が何度も遠くで輝き、身の毛もよだつ幾重もの咆哮が耳朶をうつ。空気は絶え間なく震え、地鳴りが起こりっぱなしだ。\n\nコンラッドを隊長とした極めて強力な魔女と魔法使いの計四名は、魔王本体との闘いに備え前哨戦に参加していない。",
+      "vi_text": "Thời điểm là cuối tháng 6 năm 2030.\n\nĐơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Hoa Kỳ và quân đoàn Ma Vương bắt đầu tiến xuống phía nam đã đụng độ ở ngoại ô thủ phủ, làm bùng lên một cuộc chiến ác liệt. Lực lượng chủ lực gồm nhóm Lam Phù Thủy đang theo dõi diễn biến chiến sự bên trong chiếc lều dã chiến dựng vội tại City Park để giữ sức.\n\nTrong lều dã chiến, tổ liên lạc dùng những con mắt sử ma trao đổi không ngừng với tiền tuyến, còn chỉ huy vừa di chuyển các quân cờ dạng khối lồi trên bản đồ vừa ra lệnh dồn dập bằng tiếng Anh.\n\nNhững tia chớp mạnh có thể nhận thấy cả qua lớp vải lều dày liên tục lóe lên ở đằng xa, còn từng lớp tiếng gầm rợn người dội vào tai. Không khí rung chuyển không ngừng, tiếng đất gầm vang lên liên tục.\n\nNhóm bốn phù thủy và pháp sư cực kỳ mạnh mẽ do Conrad làm đội trưởng không tham gia trận tiền tiêu để chuẩn bị cho cuộc đối đầu với bản thể Ma Vương."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "アメリカ合衆国キューバ臨時亡命政府を出発した四隻の蒸気船は、西回り航路で地球を一周し、二週間前に母港に帰港していた。\n\n世界各地に寄港し、魔王との戦いに向け戦力を集めたアメリカだが、全権大使であるコンラッドは現地の困りごとに片端から首を突っ込んだ。\n\n中国は甲１類魔物、現地名「饕餮」によって超越者の大半が食い殺されており、護り手の無い人民が窮地にあった。\n\nコンラッドは山を崩し、掘り、積み上げ、乙類魔物であっても容易には攻略できない大規模な山中都市を七日七晩で建設。数千の無辜の民を救った。\n\n中国から得られた物資や人員は皆無だ。日数を費やした分マイナスだったとすら言える。しかし、生き残りの人々は深く深くアメリカとコンラッドに感謝した。",
+      "vi_text": "Bốn chiếc tàu hơi nước xuất phát từ chính phủ lưu vong lâm thời Hợp chủng quốc Hoa Kỳ tại Cuba đã đi vòng quanh trái đất theo tuyến đường biển hướng tây và trở về cảng nhà từ hai tuần trước.\n\nNước Mỹ ghé qua nhiều nơi trên thế giới để tập hợp lực lượng cho cuộc chiến chống Ma Vương, nhưng toàn quyền đại sứ Conrad lại cứ thấy chuyện khó khăn ở địa phương nào là nhúng tay vào hết.\n\nTại Trung Quốc, phần lớn người siêu việt đã bị một con ma vật hạng Giáp 1 có tên địa phương là \"Thao Thiết\" ăn thịt, đẩy người dân không còn ai bảo vệ vào cảnh khốn cùng.\n\nConrad san núi, đào đất, chất đá, chỉ trong bảy ngày bảy đêm đã dựng lên cả một thành phố lớn trong núi mà ngay cả ma vật hạng Ất cũng không dễ công phá. Anh cứu được hàng nghìn người dân vô tội.\n\nVật tư và nhân lực thu được từ Trung Quốc là con số không. Thậm chí có thể nói tính theo số ngày đã tiêu tốn thì còn là lỗ. Thế nhưng, những người sống sót đã biết ơn nước Mỹ và Conrad vô cùng sâu sắc."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "インドでは身分カースト制度の混乱が起きていた。\n\nインドの身分制度において下層民は人口が多く、上層民が人口が少ない。\n\n超越者は概ね人口比を反映し誕生するため、下層民出身の超越者が多く、上層民出身の超越者は少なくなる。抑圧されていた多くの被差別民が力を手に入れたため、インド社会は混乱していた。\n\nコンラッドは紆余曲折の末に権力者同士の結婚式に乱入。花嫁が好き合った男と駆け落ちするのを助けた。\n\nアメリカはインドの半分に恨まれ、もう半分からは多大な好意と支援を受けた。",
+      "vi_text": "Ở Ấn Độ, tình trạng hỗn loạn liên quan đến chế độ đẳng cấp Caste đang xảy ra.\n\nTrong chế độ đẳng cấp của Ấn Độ, tầng lớp hạ lưu có dân số đông, còn tầng lớp thượng lưu có dân số ít.\n\nVì người siêu việt nhìn chung xuất hiện theo tỷ lệ dân số, nên người siêu việt xuất thân từ tầng lớp hạ lưu rất nhiều, còn từ tầng lớp thượng lưu lại ít. Do đông đảo những người bị áp bức và phân biệt đối xử có được sức mạnh, xã hội Ấn Độ đã rơi vào hỗn loạn.\n\nSau bao chuyện quanh co, Conrad xông thẳng vào một lễ cưới giữa hai nhà quyền thế. Anh giúp cô dâu bỏ trốn cùng người đàn ông mà cô thật lòng yêu.\n\nNước Mỹ bị một nửa Ấn Độ căm ghét, nhưng lại nhận được thiện cảm và sự hỗ trợ to lớn từ nửa còn lại."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "エジプトでもギリシャでもイギリスでも、一事が万事そんな調子で、コンラッドはまるで戦力増強の旅ではなく、人助けの旅をしているかのようだった。\n\n東京は訪問時に平和だったため何も無かったが、事件の最中であればコンラッドは躊躇なく事態の解決のため力を尽くしただろう。\n\n世界各地からもっと大きな戦力や技術を引き出す事ができたであろう者は、アメリカに何人もいた。\n\nしかし、使節として適任だったのはコンラッドをおいて他に無い。それは不承不承ではあるが青の魔女も認めるところだ。\n\nあるいはそう信じたいのかも知れない。",
+      "vi_text": "Ở Ai Cập, Hy Lạp hay Anh Quốc, chuyện nào cũng diễn ra theo kiểu như vậy, cứ như Conrad không phải đi để tăng cường chiến lực mà đang thực hiện một chuyến du hành cứu giúp mọi người.\n\nLúc ghé thăm Tokyo thì nơi đó đang yên bình nên không có chuyện gì xảy ra, nhưng nếu rơi vào giữa lúc có biến cố, chắc hẳn Conrad cũng sẽ không chút do dự mà dốc sức giải quyết tình hình.\n\nỞ Mỹ có không ít người có thể khai thác được lực lượng và công nghệ lớn hơn nhiều từ khắp nơi trên thế giới.\n\nThế nhưng, không ai thích hợp làm sứ giả hơn Conrad. Dù miễn cưỡng, ngay cả Lam Phù Thủy cũng phải thừa nhận điều đó.\n\nHoặc có lẽ cô chỉ muốn tin là như vậy."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "人々の想いを汲み、世界に笑顔を増やし、見返りを求めず人を助けて回る非効率で優しい旅の果てが「余計な事をして消耗したせいで魔王は倒せなかった」だなんてあんまりだ。\n\n『大丈夫ですよ、青の魔女。できる限りの準備は整えたではないですか』\n\n前哨戦の勝利を座して待つことしかできない青の魔女の背を、聖女ルーシェが優しく撫で元気づける。青の魔女がルーシェの反対隣に目線を向けると、ネズミ人間グレンは勇気づけるように頷いた。だがグレンはどんなに不味い状況であろうと仲間を鼓舞するため平静を取り繕える男だ。そこが信用できるが故に信用ならない。\n\n聖女ルーシェはバチカン市国から招聘した魔女――――現地風に言うところの「聖女」だ。\n\nゆったりとした黄衣に身を包み、十字架ロザリオを首から下げ、髪と瞳は果ての無い蒼穹のように青く深く澄んでいる。膝に乗せた杖は彼女が生まれた時に神父様に贈られ、以来二十年間愛用している巡礼の杖であり、それに手を加えた魔法杖でもある。",
+      "vi_text": "Đi khắp nơi lắng nghe nỗi lòng của mọi người, mang thêm nụ cười cho thế giới, giúp đỡ người khác không màng báo đáp, nếu kết cục của chuyến hành trình kém hiệu quả mà dịu dàng ấy lại là \"vì làm chuyện thừa thãi mà kiệt sức nên không hạ nổi Ma Vương\" thì thật quá bất công.\n\n\"Không sao đâu, Lam Phù Thủy. Chúng ta đã chuẩn bị đầy đủ nhất có thể rồi mà.\"\n\nThánh nữ Rushe nhẹ nhàng xoa lưng động viên Lam Phù Thủy, người lúc này chỉ có thể ngồi chờ chiến thắng của trận tiền tiêu. Khi Lam Phù Thủy liếc sang phía bên kia, người chuột Glenn gật đầu như muốn tiếp thêm dũng khí. Nhưng Glenn là kiểu người dù tình huống có tệ đến đâu vẫn có thể giữ vẻ bình tĩnh để cổ vũ đồng đội. Chính vì điểm đó đáng tin nên lại không đáng tin.\n\nThánh nữ Rushe là một phù thủy được mời từ Thành quốc Vatican, hay theo cách gọi bản địa là \"Thánh nữ\".\n\nCô khoác chiếc áo choàng vàng rộng rãi, đeo chuỗi tràng hạt thánh giá trên cổ, mái tóc và đôi mắt xanh thẳm, trong trẻo như bầu trời xanh vô tận. Cây trượng đặt trên đầu gối là cây gậy hành hương được Cha xứ tặng khi cô mới chào đời, được cô nâng niu suốt hai mươi năm qua và cải tạo thành trượng phép."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "聖女ルーシェは全世界が渇望していた治癒魔法の卓越した使い手であり、高度な自己再生体質を持つ不死者でもあった。実力的には青の魔女以下、グレン以上というところで、魔王との直接対決を担う四人の中で回復役を担う。\n\n性格は人類愛に溢れ人当たりが良かったが、宗教的な言葉が鼻につき、青の魔女はルーシェが苦手だった。\n\n『確かに露払いでまだ誰も死んでいないのは出来過ぎているぐらいだが、どこから崩れるか分からないだろう？　南進があと一日遅ければ万全の迎撃ができたのに』\n\n魔王は倒した魔女や魔法使い、魔石を吸収し強くなる。半端な超越者をぶつけても餌になるだけなので、直接対決するのは超越者の中でも上澄み中の上澄み、即ちコンラッド・ウィリアムズ、グレン・グレイリング、青の魔女、聖女ルーシェの四名と決められている。\n\nその四名を万全の状態で魔王にぶつけるため、現在は魔王を守りまた手足となり動く甲類魔物の軍勢に総勢46名の超越者が束になってかかっているところだ。",
+      "vi_text": "Thánh nữ Rushe là bậc thầy xuất sắc về ma pháp trị liệu mà cả thế giới khao khát, đồng thời là người bất tử sở hữu thể chất tự tái tạo bậc cao. Xét về thực lực, cô đứng dưới Lam Phù Thủy nhưng trên Glenn, đảm nhận vai trò hồi phục trong nhóm bốn người trực tiếp đối đầu Ma Vương.\n\nTính tình cô tràn đầy lòng yêu thương nhân loại và rất dễ gần, nhưng những lời nói đậm màu tôn giáo lại hơi khó lọt tai, nên Lam Phù Thủy không mấy hợp với Rushe.\n\n\"Đúng là ở khâu mở đường vẫn chưa có ai chết thì đã quá thuận lợi rồi, nhưng biết đâu chiến tuyến lại vỡ từ chỗ nào? Giá mà nó tiến xuống phía nam chậm thêm một ngày nữa thì ta đã có thể nghênh chiến trong trạng thái hoàn hảo rồi.\"\n\nMa Vương mạnh lên bằng cách hấp thụ các phù thủy, pháp sư và ma thạch mà nó đánh bại. Tung những người siêu việt tầm trung ra cũng chỉ làm mồi cho nó, nên việc đối đầu trực diện được giao cho bốn người tinh hoa nhất trong số những người siêu việt, gồm Conrad Williams, Glenn Grayling, Lam Phù Thủy và Thánh nữ Rushe.\n\nĐể đưa bốn người đó vào trận đánh với Ma Vương trong tình trạng sung sức nhất, hiện tại tổng cộng 46 người siêu việt đang hợp sức chặn đánh đội quân ma vật hạng Giáp vốn đóng vai trò bảo vệ và làm tay chân cho Ma Vương."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "46名のうち、30名は日本の名工が手掛けた魔法杖を持っている。残り16名も緊急増産されたスクロールと魔法文字、アメリカ製魔法杖で武装しており、おびただしい数の甲類魔物を打ち砕く魔法の嵐を巻き起こしていた。\n\n『明日になっても９９％の準備が１００％になっただけだ。実質万全で迎え撃てている。前哨戦の心配より魔王戦の心配をする事だ』\n\n『君は心配症だな。心配要らない、全部きっと上手くいく。僕がいるからね。大統領だって間に合うさ』\n\n『大丈夫ですよ。神は人が超えられない試練をお与えになりません』\n\nグレンもコンラッドもルーシェも、口を揃えて大丈夫だと繰り返す。",
+      "vi_text": "Trong số 46 người, 30 người đang cầm trượng phép do bậc thầy chế tác người Nhật làm ra. 16 người còn lại cũng được trang bị cuộn phép sản xuất gấp, ký tự ma pháp và trượng phép do Mỹ chế tạo, đang tạo ra một cơn bão ma pháp nghiền nát vô số ma vật hạng Giáp.\n\n\"Dù có đợi đến ngày mai thì cũng chỉ là chuẩn bị từ 99% lên 100% thôi. Thực tế là ta đã đón đánh trong trạng thái gần như hoàn hảo rồi. Thay vì lo cho trận tiền tiêu thì hãy lo cho trận đánh với Ma Vương đi.\"\n\n\"Cô hay lo xa quá đấy. Đừng lo, mọi chuyện chắc chắn sẽ ổn thôi. Có tôi ở đây mà. Ngài Tổng thống cũng sẽ kịp tới thôi.\"\n\n\"Không sao đâu. Chúa không ban cho con người thử thách nào mà họ không thể vượt qua đâu.\"\n\nCả Glenn, Conrad lẫn Rushe đều đồng loạt lặp đi lặp lại rằng sẽ ổn cả thôi."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "無神論者の青の魔女が胡散臭く思って眉根を寄せると、ルーシェは茶目っけたっぷりに微笑み続けた。\n\n『もしも超えられない困難に直面したなら、それは神の試練ではありません。ただの災厄です。みんなで逃げましょう』\n\nルーシェが拳を突き出し、グレンの拳と合わせる。青の魔女も流れに乗って拳を合わせたが、不思議な事にまっさきに乗って来るはずのコンラッドは困り顔で拳を中空で迷わせていた。\n\n『どうした、コンラッド。何が――――！　お前っ！』\n\n途中で青の魔女が気付いてコップを投げると、コップは両手を挙げ降参のジェスチャーをするコンラッドの幻をすり抜けテントの床に転がった。",
+      "vi_text": "Thấy Lam Phù Thủy, một người vô thần, nhíu mày đầy nghi ngờ, Rushe vẫn giữ nụ cười đầy tinh nghịch.\n\n\"Nếu phải đối mặt với khó khăn không thể vượt qua, đó không phải thử thách của Chúa. Chỉ là tai ương thôi. Cả bọn cùng chạy nhé.\"\n\nRushe đưa nắm đấm ra cụng với nắm đấm của Glenn. Lam Phù Thủy cũng thuận theo mà đưa tay cụng cùng, nhưng lạ thay, Conrad vốn là người đáng lẽ phải hưởng ứng đầu tiên lại mang vẻ mặt khó xử, để nắm đấm lơ lửng ngập ngừng giữa không trung.\n\n\"Sao thế, Conrad. Chuyện gì...! Anh dám!\"\n\nLam Phù Thủy chợt nhận ra giữa chừng liền ném chiếc cốc tới, chiếc cốc xuyên thẳng qua hình chiếu của Conrad đang giơ hai tay làm điệu bộ đầu hàng rồi lăn trên sàn lều."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "それを見た瞬間、グレンは舌打ちしてテントを飛び出していく。数拍遅れ、青の魔女も続いた。\n\n『ごめんなさい、魔王討伐隊、出ます！　コンラッドが先走りました！』\n\nルーシェも何事かという顔をしている指揮官と通信班に頭を下げ、青の魔女の後ろを追いかけた。\n\n三人は足並みを揃え、市街地を全力で前線へ走る。\n\n青の魔女は呆れ、ルーシェは苦笑していたが、グレンはブチ切れていた。",
+      "vi_text": "Ngay khi thấy cảnh đó, Glenn tặc lưỡi rồi lao ra khỏi lều. Chậm hơn vài nhịp, Lam Phù Thủy cũng đuổi theo.\n\n\"Xin lỗi nhé, đội thảo phạt Ma Vương xuất kích đây! Conrad tự ý chạy trước mất rồi!\"\n\nRushe cúi đầu xin lỗi chỉ huy và tổ liên lạc đang ngơ ngác không hiểu chuyện gì, rồi chạy theo sau Lam Phù Thủy.\n\nBa người chạy đều bước, dốc hết sức băng qua khu đô thị hướng thẳng ra tiền tuyến.\n\nLam Phù Thủy thì ngán ngẩm, Rushe cười gượng, còn Glenn thì đang nổi điên."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "『あいつ投影魔法まで使いやがって！　前哨戦で死人が出るのは納得したはずだろ！？』\n\n『いいえ、グレン。彼は最後まで頷いてはいませんでしたよ。黙して語らなかっただけです』\n\n『二人とも、今は馬鹿野郎に合流するのが先決だ。飛ばすぞ』\n\n青の魔女の号令で三人は加速し、一陣の風になった。\n\n途中で討ち漏らしの狂暴そうな六足獣を三つの拳で殴り飛ばし、墜落してきた怪鳥を蹴り潰しながら跳躍し、20kmをたった十分で踏破し最前線に躍り出る。",
+      "vi_text": "\"Tên đó còn dùng cả ma pháp trình chiếu cơ đấy! Rõ ràng cậu ta đã đồng ý là trận tiền tiêu sẽ có người chết rồi mà!?\"\n\n\"Không đâu, Glenn. Đến phút cuối anh ấy vẫn chưa hề gật đầu mà. Anh ấy chỉ im lặng không nói gì thôi.\"\n\n\"Cả hai người, ưu tiên trước mắt là nhập bọn với tên ngốc đó đã. Tăng tốc thôi.\"\n\nTheo hiệu lệnh của Lam Phù Thủy, cả ba tăng tốc, hóa thành một cơn gió.\n\nGiữa đường, họ tung ba cú đấm đánh bay một con thú sáu chân trông hung dữ bị đánh sót, rồi nhảy bật lên vừa lúc đá nát một con quái điểu đang lao xuống. Chỉ trong mười phút, cả ba vượt qua 20km để lao ra tiền tuyến."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "長旅の中でコンラッドが散々厄介ごとに首を突っ込んで対処に追われたため、三人の連携は完璧に仕上がっていた。強化魔法すらかけない素の身体能力であっても、甲類魔物下位程度ならばものの数ではない。\n\nだが甲１類が多数混ざった魔王の軍勢になると話は別だ。\n\n戦線維持と露払いを務める超越者達は武装を固めてもなお相当の犠牲が出るはずで、その犠牲が出ていなかった時点でコンラッドの介入を疑うべきだった。\n\n案の定純白の魔法剣を手に縦横無尽に魔物の軍勢の間を飛び回っているコンラッドは、パーティーの到着に気づくと衝撃波を引き連れ音速で三人の元に現れた。\n\nバツが悪そうに頭をかくコンラッドに、代表して青の魔女が冷たく言う。",
+      "vi_text": "Suốt chuyến đi dài, vì liên tục phải chạy theo giải quyết những rắc rối mà Conrad nhúng tay vào, sự phối hợp của ba người đã đạt đến độ hoàn hảo. Ngay cả với thể chất thuần túy chưa dùng đến ma pháp cường hóa, cỡ ma vật hạng Giáp cấp thấp cũng không đáng để bận tâm.\n\nNhưng với đội quân của Ma Vương có lẫn rất nhiều ma vật hạng Giáp 1 thì lại là chuyện khác.\n\nNhững người siêu việt làm nhiệm vụ giữ chiến tuyến và mở đường lẽ ra dù được trang bị kỹ lưỡng vẫn phải chịu thương vong đáng kể, ngay từ lúc không có thương vong nào họ đã phải nghi ngờ Conrad nhúng tay vào rồi.\n\nQuả nhiên, Conrad đang cầm thanh kiếm ma pháp trắng muốt lao đi khắp nơi giữa đội quân ma vật, vừa nhận ra đồng đội tới liền kéo theo sóng xung kích đáp xuống trước mặt ba người với tốc độ âm thanh.\n\nNhìn Conrad gãi đầu vẻ lúng túng, Lam Phù Thủy đại diện cả nhóm lạnh lùng lên tiếng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "『勝手に飛び出したら殺すと言ったはずだが？』\n\n『いや、魔力は200Kぐらいしか使っていないよ。アミュレットで回復する分しか消耗していないから――――』\n\n最後まで言い訳をさせず、青の魔女はビンタを食らわせた。コンラッドは吹っ飛ばず、よろめき、涙目で頬を抑える。\n\n青の魔女は舌打ちし、すぐに建設的な話に移った。\n\n『まあ、これで許してやる。流石に勝算あっての独断行動なんだろうな？』",
+      "vi_text": "\"Tôi đã nói là nếu tự ý lao ra thì sẽ giết rồi mà?\"\n\n\"Không, tôi mới chỉ dùng khoảng 200K ma lực thôi. Chỉ tiêu hao đúng bằng lượng hồi phục từ bùa hộ mệnh nên...\"\n\nKhông để anh thanh minh hết câu, Lam Phù Thủy tát thẳng một cái. Conrad không bị đánh bay mà chỉ loạng choạng, mắt ngấn lệ đưa tay ôm má.\n\nLam Phù Thủy tặc lưỡi, rồi lập tức chuyển sang chuyện thực tế.\n\n\"Thôi, coi như bỏ qua cho anh đấy. Chắc chắn anh tự ý hành động là có tính toán phần thắng rồi chứ?\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "『勝算はグレンが考えてくれているさ』\n\n『……ハァ。説教は戦いの後だ、コンラッド。実際、魔力を消耗していないなら状況は悪くない。ここまで死者ゼロは大きい。全く考え無しに突っ込んだ訳ではないんだな。AA級はどの程度残っている？』\n\n『魔王の周りをがっちり固めているのが二十体。前線に出てきたのを十二体倒して、残っている中で厄介なのはトウテツだね。ほら、中国にいた奴。アレだ』\n\nコンラッドが郊外の山の中腹あたりを指さすと、そこには意志を持つ黒い雲のような巨大な魔物が渦巻いていた。黒い雲は絶え間なく形を変え、本体から一部が離れ奇怪な魔物の姿に変じ、超越者達を飲み込もうとする。\n\n黒い雲は岩や土には何一つ影響を与えていなかったが、飲み込まれた木々や逃げ遅れていた動物達は消滅していた。",
+      "vi_text": "\"Phần thắng thì Glenn đang tính giúp rồi mà.\"\n\n\"...Haa. Chuyện thuyết giáo để sau trận đánh nhé, Conrad. Thực tế nếu cậu không hao hụt ma lực thì tình hình cũng không tệ. Đến lúc này chưa có ai chết là lợi thế rất lớn. Hóa ra cậu cũng không phải cứ cắm đầu lao vào mà không suy nghĩ gì. Cấp AA còn lại bao nhiêu con?\"\n\n\"Có hai mươi con đang bám chặt bảo vệ quanh Ma Vương. Tôi đã hạ mười hai con lao ra tiền tuyến, trong số còn lại thì phiền phức nhất là Thao Thiết. Kìa, con từng ở Trung Quốc ấy. Chính là nó.\"\n\nTheo hướng ngón tay Conrad chỉ về phía lưng chừng ngọn núi ngoại ô, một con ma vật khổng lồ trông như đám mây đen có ý chí đang cuộn xoáy ở đó. Đám mây đen không ngừng biến đổi hình dạng, từng mảng tách ra khỏi bản thể, biến thành hình thù những con ma vật kỳ dị rồi lao tới định nuốt chửng những người siêu việt.\n\nĐám mây đen không hề gây ra bất kỳ tác động nào lên đất đá, nhưng cây cối bị nó nuốt vào và những con vật chạy không kịp đều biến mất không dấu vết."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "中国を壊滅させた甲１類魔物「饕餮」は、無生物をすり抜け生物のみを貪り食らう凶悪な不定形魔物だ。\n\n『ふむ。相当地形が変わっているな。あっちの空が赤くなっているのはなんだ？』\n\n『アレは地獄の魔女だね。AA級を一体、地獄に引きずり込んで一人で止めてくれている。あのあたりに入ると魔物も変異者も全員死ぬから立ち入り禁止区域だと思ってくれ』\n\n『なるほど。すると進行経路は限定されていて……魔力消費を考えると……』\n\nグレンが髭を撫で目を細め作戦を考えている間、ルーシェは前線に出て戦いに混ざり、魔物の軍勢に殴る蹴るの暴行を加えていた。噛みつかれ、斬られ、叩きのめされても、彼女は怯まない。肉を切らせて骨を断っても、ルーシェは自己再生で肉を元通りにできるのだ。",
+      "vi_text": "Con ma vật hạng Giáp 1 từng tàn phá Trung Quốc mang tên \"Thao Thiết\" là một con ma vật vô định hình hung ác, xuyên qua vật vô sinh và chỉ ăn tươi nuốt sống sinh vật.\n\n\"Ừm. Địa hình đã biến đổi khá nhiều rồi. Còn khoảng trời đỏ rực bên kia là gì thế?\"\n\n\"Đó là Địa Ngục Phù Thủy. Cô ấy kéo một con cấp AA vào địa ngục rồi một mình cầm chân nó giúp chúng ta. Cứ bước vào khu vực đó thì cả ma vật lẫn người biến dị đều chết hết, nên hãy coi đó là vùng cấm đi.\"\n\n\"Ra vậy. Thế thì hướng tiến quân đã bị giới hạn lại... Xét đến lượng ma lực tiêu hao thì...\"\n\nTrong lúc Glenn vuốt ria mép, nheo mắt suy tính chiến thuật, Rushe đã lao ra tiền tuyến hòa vào cuộc chiến, tung những cú đấm đá thẳng tay vào đội quân ma vật. Dù bị cắn xé, chém trúng hay đánh ngã, cô vẫn không hề nao núng. Dù có chịu đổi thịt lấy xương, Rushe vẫn có thể dùng khả năng tự tái tạo để phục hồi da thịt lại như cũ."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "我が身を顧みず、血しぶきを浴びながら微笑みを絶やさない聖女ルーシェの姿には助けられた味方の超越者達も引いていた。\n\n『おいグレン。早く作戦を言え。ルーシェが突っ込んでるしコンラッドもウズウズしてる』\n\n『くそっ、どいつもこいつも……よし、こうしよう。まずはトウテツを始末する。見たところ奴一体のせいで十五人は使わされてる。俺達でトウテツを潰せば前線は相当楽になるはずだ。魔力は温存しろ、使っても一人500Kまでだ。トウテツを潰したら一度引け、特に危険な戦線にチョッカイをかけるだけに留めて消耗を避けろ。いいな？　あとは大統領が早く来るのを祈れ』\n\n『コンラッド、お前はどうせ強化魔法しか使わないだろう？　私が800Kで道を作る。お前は200Kで自己強化して突っ込め』\n\n『了解。いいだろう、グレン？』",
+      "vi_text": "Trước dáng vẻ bất chấp thân mình, tắm trong máu tươi mà vẫn giữ nguyên nụ cười của Thánh nữ Rushe, ngay cả những người siêu việt phe ta được cô cứu cũng phải thấy ớn lạnh.\n\n\"Này Glenn. Nói nhanh kế hoạch đi. Rushe đã lao vào rồi, còn Conrad cũng đang ngứa ngáy chân tay lắm rồi đấy.\"\n\n\"Chết tiệt, ai nấy đều... Được rồi, làm thế này đi. Trước hết xử lý Thao Thiết. Nhìn tình hình thì chỉ riêng một con đó đã cầm chân mất mười lăm người bên ta. Nếu chúng ta hạ gục Thao Thiết thì tiền tuyến sẽ nhẹ gánh đi nhiều. Phải giữ sức, có dùng ma lực cũng chỉ tối đa 500K mỗi người thôi. Diệt xong Thao Thiết thì tạm rút về, chỉ quấy rối hỗ trợ ở những điểm chiến tuyến thật sự nguy hiểm để tránh tiêu hao. Rõ chưa? Phần còn lại thì cầu cho Tổng thống tới nhanh lên.\"\n\n\"Conrad, đằng nào anh cũng chỉ dùng ma pháp cường hóa thôi đúng không? Tôi sẽ dùng 800K để mở đường. Anh dùng 200K tự cường hóa rồi lao vào đi.\"\n\n\"Rõ. Được chứ, Glenn?\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "『分かった分かった、好きにしろ。GO！』\n\nグレンの合図で、青の魔女は何百という魔物の群れの中心にいる黒い雲にキュアノスの先端を向けた。交差した二重の円環が起動し、コアを取り巻きゆっくり回転を始める。\n\nグレンが魔物の首を引きちぎっているルーシェに伝言を伝えに行くと、ルーシェは頷き、コンラッドに感覚強化魔法をかけた。\n\n『It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ』\n\nコンラッドが並の超越者では負荷に耐えきれず体が破裂する三種類の強化魔法を身に纏ったと同時に、青の魔女は収束した凍結気流ダウンバースト魔法を横撃ちし、射線上の全ての物を凍り付かせ吹き飛ばした。",
+      "vi_text": "\"Biết rồi, biết rồi, tùy hai người đấy. GO!\"\n\nTheo hiệu lệnh của Glenn, Lam Phù Thủy chĩa đầu cây Kyanos về phía đám mây đen nằm giữa bầy hàng trăm ma vật. Hai vòng tròn giao nhau kích hoạt, bắt đầu xoay chậm rãi quanh phần lõi.\n\nGlenn chạy tới truyền đạt kế hoạch cho Rushe lúc đó đang xé đứt đầu một con ma vật, Rushe gật đầu rồi thi triển ma pháp cường hóa giác quan lên Conrad.\n\n\"Sức mạnh vượt trên toàn thế giới (Riio ×× ×× nu-puto rae). Sục sôi lên, dòng máu của ta (×××, ×× Deenit).\"\n\nNgay khi Conrad khoác lên mình ba loại ma pháp cường hóa mạnh đến mức người siêu việt tầm thường sẽ không chịu nổi áp lực mà vỡ tung cơ thể, Lam Phù Thủy lập tức bắn ngang ma pháp luồng khí đóng băng Downburst đã được hội tụ, đóng băng và thổi bay mọi thứ trên đường bắn."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "乱戦の戦場に突如できあがった一筋の白い道を、コンラッドは目にもとまらぬ速さで駆け抜ける。\n\n一息で饕餮の胸元に飛び込んだコンラッドは光の剣を縦横無尽閃かせ、剥き出しになった饕餮本体……人の顔をした異形の虎を切り刻む。\n\nところが、全身を八分割された饕餮は切り刻まれながらバラバラの体でコンラッドに掴みかかった。牙がコンラッドの首を突き破り、爪が腹を切り裂き、尾が脳天を叩き潰す。\n\n饕餮は人に似たその顔をニタリと醜悪に歪ませ哂った。\n\nが、直後、手ごたえのおかしさに気づく。",
+      "vi_text": "Trên con đường trắng xóa đột ngột hiện ra giữa chiến trường hỗn loạn, Conrad lao vút qua với tốc độ mắt thường không kịp thấy.\n\nChỉ trong tích tắc, Conrad áp sát vào sát ngực Thao Thiết, vung thanh kiếm ánh sáng tới tấp, chém nát bản thể lộ ra của nó... một con hổ dị hình mang khuôn mặt người.\n\nThế nhưng, dù cả thân thể bị chém làm tám khúc, Thao Thiết vẫn dùng những mảnh cơ thể rời rạc đó chộp lấy Conrad. Răng nanh đâm xuyên cổ Conrad, móng vuốt xé toạc bụng, còn chiếc đuôi đập nát đỉnh đầu anh.\n\nThao Thiết vặn vẹo khuôn mặt giống người một cách gớm ghiếc rồi nhếch mép cười nhạo.\n\nNhưng ngay sau đó, nó nhận ra cảm giác đòn đánh có gì đó bất thường."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "コンラッドは全身をバラバラの饕餮に組み付かれ切り裂かれ抉られながら、なんの痛痒も見せず更に光の剣を振るう。\n\n太陽のようなまばゆい光を放つ剣は饕餮を1024分割し、消滅させた。\n\n後方でコンラッドのダメージを引き受けたグレンが全身から血を吹き出し死にかけるが、即座にルーシェの高位治癒魔法で全快。\n\n作戦通り、四人は魔力消費を抑え甲１類魔物を屠ってみせた。\n\n最も厄介な魔物を片付けた四人は打ち合わせ通り後ろに下がった。",
+      "vi_text": "Dù bị thân xác đứt đoạn của Thao Thiết bám chặt, xé rách và khoét sâu vào người, Conrad vẫn không tỏ ra đau đớn chút nào mà tiếp tục vung kiếm ánh sáng.\n\nThanh kiếm tỏa ánh sáng chói lòa như mặt trời chém Thao Thiết thành 1024 mảnh, khiến nó tiêu tan hoàn toàn.\n\nỞ tuyến sau, Glenn, người gánh chịu toàn bộ sát thương thay cho Conrad, phun máu khắp người suýt mất mạng, nhưng lập tức được ma pháp trị liệu cao cấp của Rushe chữa khỏi hoàn toàn.\n\nĐúng như kế hoạch, bốn người giữ mức tiêu hao ma lực thấp và hạ gục một ma vật hạng Giáp 1.\n\nXử lý xong con ma vật phiền phức nhất, bốn người lùi lại phía sau đúng như đã bàn."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "難敵が消え、苦境に立たされていた46名の超越者達はにわかに盛り返した。\n\n色も規模も形も千差万別の大魔法が吹き荒れ、たちまち百の魔物を木っ端みじんに消し飛ばす。\n\nところが、魔王軍の総数は千を優に超える。\n\nほんのいっとき戦線に空いた穴は、後方から送り込まれる魔物によってたちまち埋められた。\n\n魔王軍は、無限に終わらない死の津波のようだった。",
+      "vi_text": "Khi kẻ địch khó nhằn biến mất, 46 người siêu việt đang rơi vào thế khó liền vùng lên phản công.\n\nNhững đại ma pháp đủ mọi màu sắc, quy mô và hình dạng quét qua, trong chốc lát thổi tan hàng trăm ma vật thành mảnh vụn.\n\nThế nhưng, tổng quân số của quân đoàn Ma Vương vượt xa con số một nghìn.\n\nLỗ hổng vừa mở ra thoáng chốc trên chiến tuyến lập tức bị đám ma vật từ phía sau tràn lên lấp kín.\n\nQuân đoàn Ma Vương trông như một cơn sóng thần chết chóc bất tận."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "どれだけ戦おうと、打ち払い消し飛ばし潰そうともキリが無い。後から後から湧いて出てくる。\n\nもちろん視界を埋め尽くす魔物の大軍勢にも限りはある。\n\nだが、前哨戦を引き受ける露払い部隊だけでは分が悪かった。\n\n饕餮が倒れ押し上げたかと思った戦線は、やがて押し返され始める。\n\n魔法杖で威力を増強し、スクロールを切ってなんとか膠着させていた戦線に穴が空き始める。いくら武装強化で水増ししようとも、根本的に物量が違った。",
+      "vi_text": "Dù có chiến đấu, đánh bật, thổi bay hay nghiền nát bao nhiêu cũng không có hồi kết. Hết đợt này đến đợt khác lại nối tiếp nhau tràn tới.\n\nTất nhiên, ngay cả đại quân ma vật phủ kín tầm mắt này cũng có giới hạn.\n\nNhưng chỉ riêng đội mở đường đảm nhận trận tiền tiêu thì vẫn ở thế bất lợi.\n\nChiến tuyến tưởng như đã đẩy lên được sau khi Thao Thiết bị hạ không lâu sau lại bắt đầu bị ép ngược về.\n\nChiến tuyến vốn được duy trì ở thế giằng co nhờ dùng trượng phép tăng uy lực và tung ra các cuộn phép bắt đầu xuất hiện lỗ hổng. Dù có cố bù đắp bằng cách tăng cường trang bị đến đâu, về căn bản chênh lệch về lực lượng vẫn quá lớn."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "『くそ、やはり厳しいな。コンラッド、そろそろ撤退も考えるぞ。魔力を使い果たせば撤退すら危うい。引くなら今のうちだ』\n\n『いや。僕たちはもう手札を晒した。スクロールも魔法杖も、こっちが使える魔法の種類も、ほとんど全部だ。ここで引けば魔王は学習して対策をするだろう？　ここで決め切らないと。大丈夫だ、きっと間に合う。大統領を信じよう』\n\n『あの男は信じられなくもないが……騎獣の方に不安があるんだが』\n\n『彼女も根は良い方ですよ？　少し強欲ですが』\n\n四人は言葉を交わしながら、じりじりと身を焦がされるような思いで戦況を見守る。",
+      "vi_text": "\"Chết tiệt, quả nhiên vẫn quá căng thẳng. Conrad, cũng đến lúc tính chuyện rút lui rồi đấy. Nếu dùng cạn ma lực thì ngay cả rút lui cũng nguy hiểm. Muốn rút thì phải rút ngay lúc này.\"\n\n\"Không. Chúng ta đã lộ hết bài rồi. Cả cuộn phép, trượng phép lẫn các loại ma pháp chúng ta có thể dùng, gần như lộ sạch cả. Nếu rút lúc này, Ma Vương sẽ học hỏi và tìm cách đối phó mất. Ta phải dứt điểm ở đây. Đừng lo, chắc chắn sẽ kịp. Hãy tin ngài Tổng thống.\"\n\n\"Người đàn ông đó thì tôi cũng có thể tin phần nào... nhưng tôi thấy bất an về phía con thú cưỡi kia hơn.\"\n\n\"Bản chất cô ấy cũng là người tốt mà? Dù hơi tham lam một chút.\"\n\nBốn người vừa trao đổi vừa theo dõi chiến sự trong tâm trạng sốt ruột như lửa đốt."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "jp_text": "四人が戦線に本格介入すれば、前哨戦は勝てるだろう。魔物の軍勢は全て排除できる。\n\nしかし、それをしてしまうと消耗しきった状態で魔王と戦う事になってしまう。\n\nいくら超越者の上澄み四人であろうとも、魔王の強さは常軌を逸する。万全で挑んでも危ういのだから、消耗していては絶対に勝てない。\n\n魔王に勝つのならば、四人の温存は必須だ。\n\n既に前線維持のために介入を行い、若干の消耗をしてしまっている。これ以上魔力を使う事はできない。",
+      "vi_text": "Nếu bốn người trực tiếp can thiệp toàn lực vào chiến tuyến, họ có thể thắng trận tiền tiêu. Toàn bộ đội quân ma vật đều có thể bị quét sạch.\n\nThế nhưng, nếu làm vậy, họ sẽ phải chiến đấu với Ma Vương trong tình trạng kiệt sức.\n\nDù cả bốn đều là những người tinh hoa nhất trong giới siêu việt, sức mạnh của Ma Vương vẫn vượt xa lẽ thường. Ngay cả khi sung sức toàn diện cũng còn bấp bênh, nếu đã tiêu hao lực lượng thì chắc chắn không thể thắng.\n\nMuốn đánh bại Ma Vương, việc giữ sức cho bốn người là điều bắt buộc.\n\nHọ đã can thiệp để giữ tiền tuyến và chịu hao hụt ít nhiều rồi. Không thể dùng thêm ma lực được nữa."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "jp_text": "四人それぞれが別のものに祈りを捧げる中、唐突に場違いな音楽が戦場に響き渡り始めた。\n\nアメリカ合衆国国歌「星条旗」だ。\n\n突如爆音で流れ出した合衆国国歌が、ただの歌が。雲に投影されたなびく星条旗が。戦場の空気を一変させた。\n\nグレンは呆気にとられた後、笑い出す。\n\nコンラッドは空の白い雲に投影された巨大な星条旗を見て、快哉を上げ拳を振り回した。",
+      "vi_text": "Trong lúc cả bốn mỗi người tự cầu nguyện theo cách riêng của mình, đột nhiên một bản nhạc lạc quẻ bắt đầu vang vọng khắp chiến trường.\n\nĐó là bài quốc ca \"Lá cờ ánh sao\" của Hợp chủng quốc Hoa Kỳ.\n\nBài quốc ca Hợp chủng quốc đột ngột vang lên ầm ĩ ấy, chỉ là một bài hát thôi. Lá cờ Hoa Kỳ phấp phới được chiếu lên tầng mây ấy. Tất cả đã làm thay đổi hoàn toàn bầu không khí chiến trường.\n\nGlenn sững người ra một lúc rồi bật cười.\n\nNhìn lá quốc kỳ Hoa Kỳ khổng lồ chiếu trên nền mây trắng, Conrad reo lên sảng khoái và vung nắm đấm."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "jp_text": "『Deus autem omnipotēns benedīcat tibi！』\n\n「は。全く！　アメリカは好きだな、こういうのが」\n\nルーシェは杖を大空に向けて振り、青の魔女も笑う。\n\n四人が見る大空の向こうから、ドラゴンに乗った精悍な中年の男が飛んできた。\n\n投影魔法と拡声魔法を使い、大芝居と共に現れたアメリカ合衆国大統領の声が戦場に轟く。",
+      "vi_text": "\"Deus autem omnipotēns benedīcat tibi!\"\n\n\"Ha. Thật tình! Người Mỹ thích mấy trò kiểu này ghê nhỉ.\"\n\nRushe vung cây trượng hướng lên bầu trời rộng lớn, Lam Phù Thủy cũng bật cười.\n\nTừ phía chân trời mà cả bốn đang hướng mắt nhìn, một người đàn ông trung niên trông rắn rỏi cưỡi trên lưng rồng bay tới.\n\nGiọng nói của Tổng thống Hợp chủng quốc Hoa Kỳ, người xuất hiện đầy phô trương bằng ma pháp trình chiếu và ma pháp khuếch đại âm thanh, vang dội khắp chiến trường."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "jp_text": "『諸君！　勇敢なるアメリカ国民諸君！　そして同盟国の皆さんも！　よく戦った、よく生き残った！　総員――――あっこら！　暴れないでくれたまえ、今いいところなんだから！』\n\n「まだ返事聞いてないの。超特急で無理してやったんだから、金山の権利も寄越すの！　さもなきゃお前をここで落っことしてやるの！」\n\n『いや失敬、ドラゴン君もご苦労！　君の奉仕を合衆国は永遠に忘れないだろう！』\n\n「だから英語わかんねーて言ってんの！　金山！　ゴールド！　オッケーなの！？」\n\n『ああ、契約の話かな？　もちろんOKだとも！』",
+      "vi_text": "\"Hỡi các bạn! Hỡi những công dân Mỹ dũng cảm! Và cả các bạn nước đồng minh nữa! Các bạn đã chiến đấu rất tốt, đã sống sót rất xuất sắc! Toàn quân... Á này! Đừng có vùng vẫy nữa, ta đang nói đến đoạn hay mà!\"\n\n\"Ta vẫn chưa nghe câu trả lời đâu đấy. Ta đã cố sức bay siêu tốc tới rồi, nên giao luôn quyền sở hữu mỏ vàng ra đây đi! Nếu không ta thả ngươi rơi ngay tại đây đấy!\"\n\n\"À thất lễ quá, Rồng-kun cũng vất vả rồi! Hợp chủng quốc sẽ mãi mãi không quên sự cống hiến của cậu!\"\n\n\"Ta đã bảo là không hiểu tiếng Anh rồi mà! Mỏ vàng! Gold! OK chưa đấy!?\"\n\n\"À, chuyện hợp đồng phải không? Đương nhiên là OK rồi!\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "jp_text": "「オッケー？　今オッケーって言ったの。よしきたの。総員退避！　退避ーッ！　世界最強兵器のお通りなの！」\n\n『総員退避！　はーっはっはっはっは！　刮目せよ魔物ども！　そして聞け！　これがアメリカの力だと知るがいい！』\n\n退避命令を聞き、超越者達が一斉に帰還魔法を唱え離脱していく。\n\nコンラッドも大空を飛ぶ大統領専用機ドラゴンに敬礼を送ってから、仲間を促し急いで距離をとる。\n\n『Great！』",
+      "vi_text": "\"OK? Ngươi vừa nói OK đấy nhé. Được lắm. Toàn quân rút lui! RÚT LUI ĐIII! Vũ khí mạnh nhất thế giới đang tới đây đấy!\"\n\n\"Toàn quân rút lui! Ha ha ha ha ha! Mở to mắt ra mà xem, đám ma vật kia! Và hãy lắng nghe! Hãy biết rằng đây chính là sức mạnh của nước Mỹ!\"\n\nNghe lệnh rút lui, những người siêu việt đồng loạt niệm ma pháp trở về để rời khỏi hiện trường.\n\nConrad cũng giơ tay chào theo kiểu quân đội về phía con rồng chuyên cơ Tổng thống đang bay trên bầu trời, rồi giục đồng đội nhanh chóng kéo giãn khoảng cách.\n\n\"Great!\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "jp_text": "大統領の最初の声と共に、ドラゴンはアメリカ各地からかき集めた爆弾を腹袋から大量に投下し始める。\n\n『America！！』\n\n甲類魔物達は知性を持っている。\n\n知性を持っているばかりに、戦場の異常な空気感を感じ取り、遥か上空から降り注ぐ投下物を見上げる。\n\nしかし魔物達はソレの脅威を知らなかった。魔力の欠片も無いソレがどれほどの破壊力を持つのか、魔物は分からない。知らない。知りようがない。",
+      "vi_text": "Cùng với tiếng hô đầu tiên của Tổng thống, con rồng bắt đầu thả xuống hàng loạt quả bom mà nó gom góp từ khắp nước Mỹ ra khỏi túi bụng.\n\n\"America!!\"\n\nĐám ma vật hạng Giáp có trí tuệ.\n\nChính vì có trí tuệ, chúng cảm nhận được bầu không khí bất thường của chiến trường, rồi ngước nhìn những vật thể đang trút xuống từ tít trên cao.\n\nThế nhưng đám ma vật không hề biết đến mối đe dọa của thứ đó. Thứ vốn không chứa lấy một mảnh ma lực ấy mang sức hủy diệt lớn đến nhường nào, chúng không hiểu. Không biết. Và không có cách nào biết được."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "jp_text": "『Again！！！』\n\n「人類の禁断パワーをナメんじゃねーの！！　みんなまとめてブッ飛ぶの！！！」\n\nそして1000発を超える核兵器が炸裂し、地上に太陽の力が顕現した。\n\n大地震が起き、眩い閃光は魔物の群れを容易く薙ぎ払った。\n\n巨大なキノコ雲が天を衝く。",
+      "vi_text": "\"Again!!!\"\n\n\"Đừng có coi thường sức mạnh cấm kỵ của nhân loại đấy!! Tất cả bay xác hết đi!!!\"\n\nVà rồi, hơn 1000 đầu đạn hạt nhân đồng loạt phát nổ, sức mạnh của mặt trời hiện hữu ngay trên mặt đất.\n\nMột trận động đất lớn xảy ra, tia chớp chói lòa dễ dàng quét sạch cả bầy ma vật.\n\nMột đám mây hình nấm khổng lồ vươn thẳng lên trời cao."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 293,
+      "vi_end_line": 301,
+      "jp_text": "衝撃波が吹き荒れ、ビル群が木の葉のように宙を舞う。\n\n途方もない爆熱は大地を焼き、赤熱させ泡立たせた。\n\n衝撃波に追われるように炸裂圏内から退避した四人は、熱を孕んだ大風に服と髪をたなびかせながら、手でひさしを作り爆心地を見る。\n\n『……やったか？』\n\n『あ。グレン、最近コミックで読んだんだけど、そういうのはフラグというそうだよ』",
+      "vi_text": "Sóng xung kích gào thét quét qua, những tòa nhà cao tầng bị cuốn bay lên không trung như lá cây.\n\nNhiệt lượng khủng khiếp của vụ nổ thiêu đốt mặt đất, nung nó đỏ rực lên và sủi bọt.\n\nBốn người vừa rút khỏi phạm vi vụ nổ như bị sóng xung kích đuổi sát phía sau, quần áo và mái tóc tung bay trong cơn gió lớn mang hơi nóng, cùng đưa tay che trán nhìn về phía tâm vụ nổ.\n\n\"...Xong rồi sao?\"\n\n\"À. Glenn, gần đây tôi đọc trong truyện tranh thấy bảo nói kiểu đó gọi là cắm cờ đấy.\""
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 303,
+      "vi_end_line": 311,
+      "jp_text": "『馬鹿を言うな。口に出す出さないで事実が変わるものか。あー……よし。取り巻きは一匹残らず吹き飛んでいるな』\n\n『さあ行きましょう。散々言いましたが、一時間以内に決着をつけますよ。それ以上は治癒魔法でも被曝の影響を取り払えません』\n\n『魔王に物理攻撃が効けばな。まあ、ここから先は私達の仕事だ。さっさと片付けて帰るぞ』\n\n炎と煙の中から、無傷で魔王が現れる。\n\n四人は杖を握りしめ、灼熱の中に立つ世界の敵に向け、空前絶後の戦いの火蓋を切った。",
+      "vi_text": "\"Đừng nói vớ vẩn. Chẳng lẽ nói ra hay không nói ra lại làm thay đổi sự thật được à? À... được rồi. Đám tay chân bị thổi bay không sót một con nào rồi.\"\n\n\"Nào, đi thôi. Tôi đã nhắc đi nhắc lại rồi đấy, phải giải quyết xong trong vòng một tiếng. Quá thời gian đó thì ngay cả ma pháp trị liệu cũng không loại bỏ hết được ảnh hưởng của phóng xạ đâu.\"\n\n\"Nếu đòn tấn công vật lý mà có tác dụng với Ma Vương thì tốt rồi. Thôi, từ đây trở đi là phần việc của chúng ta. Dọn dẹp nhanh rồi về thôi.\"\n\nTừ trong lửa và khói, Ma Vương bước ra không chút thương tích.\n\nBốn người nắm chặt cây trượng trong tay, hướng về phía kẻ thù của thế giới đang đứng giữa vùng đất nóng rực, mở màn cho trận chiến chưa từng có trong lịch sử."
+    }
+  ]
+}

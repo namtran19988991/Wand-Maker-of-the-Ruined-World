@@ -1,0 +1,197 @@
+{
+  "chapter": "73",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "73　My dear, Witch of Blue",
+      "vi_text": "# Chương 73: My dear, Witch of Blue"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "jp_text": "コンラッド・ウィリアムズはアメリカの貧しい家庭に生まれた。\n\nウィリアムズ家は生活こそ貧しかったが、心豊かな家庭だった。\n\n母はささやかな家庭菜園で採れた野菜と果物を洒落たスムージーに変え、ご近所の奥様方に配った。\n\n父は旅行へ行く隣家の夫婦のペットの世話を快く引き受け、夫婦が旅先から帰る頃には本物の飼い主より懐かれていた。",
+      "vi_text": "Conrad Williams sinh ra trong một gia đình nghèo khó ở Mỹ.\n\nNhà Williams tuy cuộc sống nghèo khó, nhưng là một gia đình giàu tình cảm.\n\nMẹ anh biến rau củ và trái cây hái từ khu vườn nhỏ ở nhà thành những ly sinh tố bắt mắt, đem chia cho các bà hàng xóm.\n\nCha anh vui vẻ nhận lời chăm sóc thú cưng cho cặp vợ chồng nhà bên đi du lịch, đến lúc hai vợ chồng trở về sau chuyến đi, con vật đã quấn ông hơn cả chủ thật."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "jp_text": "コンラッドは地元の札付きのワルに幼馴染を助けるため何度も果敢に挑み、理解を示し歩み寄って仲良くなり、麻薬の密売をやめさせボクシングの道へ転向させた。\n\nコンラッドは両親に恥じない息子であろうと心がけたし、両親もコンラッドの自慢の親であろうと心がけていた。それは負担ではなく、一家の誇りだった。\n\n成長したコンラッドはアメリカ陸軍に入隊した。幼馴染には自分の親の店で働くのはどうかと誘われたが、コンラッドは丁寧に固辞した。\n\nコンラッドの祖父は戦争経験者で、従軍先で祖母に出会ったという。勲章をもらうほどの活躍をし、心優しい妻まで得た祖父の武勇伝を聞くのが、コンラッドは大好きだった。\n\n陸軍に入隊してから約二年後、グレムリン災害が発生した。",
+      "vi_text": "Để giúp bạn thuở nhỏ, Conrad nhiều lần dũng cảm đối đầu với một tên côn đồ khét tiếng ở địa phương, rồi tỏ ra thấu hiểu, gần gũi làm thân, khiến hắn bỏ buôn lậu ma túy để chuyển sang con đường quyền anh.\n\nConrad luôn cố gắng làm một người con không khiến cha mẹ phải hổ thẹn, cha mẹ anh cũng luôn cố gắng trở thành niềm tự hào của Conrad. Đó không phải là gánh nặng, mà là niềm tự hào của cả gia đình.\n\nLớn lên, Conrad nhập ngũ vào Lục quân Mỹ. Bạn thuở nhỏ từng rủ anh vào làm ở cửa hàng của gia đình họ, nhưng Conrad đã lịch sự từ chối.\n\nÔng nội của Conrad là cựu chiến binh, nghe nói ông đã gặp bà nội tại nơi tham chiến. Conrad rất thích nghe những câu chuyện chiến công của ông nội, người đã lập công đến mức được trao huân chương, lại còn có được một người vợ tốt bụng.\n\nKhoảng hai năm sau khi nhập ngũ vào Lục quân, thảm họa Gremlin xảy ra."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "jp_text": "コンラッドは変異者ミュータントとして覚醒し、若年ながら軍属であり、素行が極めて良い事が評価され、大統領の護衛に大抜擢される。\n\n同じく護衛として配属された元CIA研修生グレン・グレイリングとはすぐに固い友情が結ばれた。\n\nコンラッドはグレンと共に動乱の時代を懸命に駆けた。\n\n新旧の大統領についてアメリカ全土を転戦し、華々しい戦果を数えきれないほど挙げたが、不思議と戦いの記憶はあまり印象に残っていない。\n\nそれよりも給水車から水をもらい家まで運ぶのに難儀していた老婆を助けた事や、小さな男の子が壊してしまったオモチャを修理し、泣き止んだ時に見せてくれた笑顔の方をよく覚えていた。",
+      "vi_text": "Conrad thức tỉnh thành người biến dị, dù còn trẻ nhưng là quân nhân, lại được đánh giá cao nhờ phẩm hạnh cực kỳ tốt nên được đặc cách chọn vào vị trí bảo vệ Tổng thống.\n\nAnh nhanh chóng xây dựng tình bạn bền chặt với Glenn Grayling, một cựu thực tập sinh CIA cũng được điều động làm nhiệm vụ bảo vệ.\n\nConrad đã cùng Glenn dốc sức xông pha suốt thời đại hỗn loạn.\n\nTheo chân cả Tổng thống cũ lẫn mới chinh chiến khắp nước Mỹ, anh lập nên nhiều chiến công rực rỡ không đếm xuể, nhưng kỳ lạ là ký ức về các trận đánh lại không đọng lại nhiều ấn tượng.\n\nThay vào đó, anh nhớ rõ hơn chuyện từng giúp một bà lão chật vật xách nước từ xe tiếp nước về nhà, hay nụ cười của một cậu bé khi nín khóc lúc anh sửa lại món đồ chơi cậu làm hỏng."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "jp_text": "グレンが何年も前に喧嘩別れしたきりだった兄との仲を取り持ち、その縁でグレンの兄の結婚式に列席させてもらったのは、人生で指折りの素晴らしい思い出だ。\n\nしかし新大統領によって力強く団結し、人の営みを紡ぎあげ強靭に織り上げ復興への道を進んでいたアメリカ合衆国にも暗い影が落ちる。\n\n魔王の出現である。\n\n魔王によってアメリカ軍は滅多打ちにされた。\n\n地獄の魔女の来訪をきっかけに一時は盛り返し追い詰めたが、すんでのところで取り逃がし、軍勢を引き連れ戻った魔王によって完膚なきまでに敗北する。",
+      "vi_text": "Việc hòa giải giữa Glenn với người anh trai đã cãi nhau rồi cắt đứt liên lạc từ nhiều năm trước, để rồi nhờ dịp đó được mời dự đám cưới anh trai Glenn, là một trong những kỷ niệm tuyệt vời nhất đời anh.\n\nTuy nhiên, một bóng đen cũng đổ xuống Hợp chủng quốc Hoa Kỳ, đất nước vốn đang đoàn kết mạnh mẽ dưới thời tân Tổng thống, dệt nên nhịp sống vững chắc cho người dân và tiến bước trên con đường phục hưng.\n\nĐó là sự xuất hiện của Ma Vương.\n\nQuân đội Mỹ bị Ma Vương đánh cho tơi tả.\n\nNhờ chuyến ghé thăm của Địa Ngục Phù Thủy, có lúc họ đã vực dậy và dồn ép được nó, nhưng lại để sổng trong gang tấc. Khi Ma Vương kéo theo đại quân quay lại, họ đã thất bại hoàn toàn."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "jp_text": "しまいには国土を放棄せざるを得ないところまで追い込まれ、アメリカは難民を引き連れキューバへ亡命した。\n\nもはやアメリカ一国だけでは魔王に太刀打ちできない。\n\nそこで救援を求め旅立ったコンラッドを全権大使とする四隻の蒸気船は、アメリカの希望だった。世界の希望でもあった。\n\n地獄の魔女によると、同盟国日本には素晴らしい変異者が何名もいる。素晴らしい技術がある。\n\n前時代の国家間の同盟関係がどこまで有効か分からない。しかし、誠心誠意助けを求めれば悪いようにはされないはずだ……",
+      "vi_text": "Cuối cùng, bị dồn đến bước buộc phải từ bỏ lãnh thổ, nước Mỹ đã dẫn theo người tị nạn lưu vong sang Cuba.\n\nMột mình nước Mỹ không còn đủ sức chống lại Ma Vương nữa.\n\nVì thế, bốn chiếc tàu hơi nước do đại sứ toàn quyền Conrad dẫn đầu lên đường cầu viện chính là niềm hy vọng của nước Mỹ. Cũng là niềm hy vọng của cả thế giới.\n\nTheo lời Địa Ngục Phù Thủy, ở nước đồng minh Nhật Bản có nhiều người biến dị xuất sắc. Có cả những công nghệ tuyệt vời.\n\nKhông rõ mối quan hệ đồng minh giữa các quốc gia từ thời đại trước còn hiệu lực đến đâu. Nhưng nếu chân thành cầu xin giúp đỡ, chắc họ sẽ không đối xử tệ bạc đâu..."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "jp_text": "その日、コンラッド・ウィリアムズは極東の島国で生まれて初めて女性に見惚れた。\n\n「お会いできて光栄です。青の魔女です」\n\nたどたどしい英語までもが堪らなく可愛らしく魅力的に聞こえ、握手を交わした手の柔らかな感触に魂が抜ける。\n\n青の魔女は美しかった。\n\n一流の詩人が言葉を尽くし美辞麗句を並べても陳腐になってしまうほどの、コンラッドの心を撃ち抜く清廉な美貌を持っていた。",
+      "vi_text": "Ngày hôm đó, tại quốc đảo vùng Viễn Đông, lần đầu tiên trong đời Conrad Williams đã ngẩn ngơ ngắm nhìn một người phụ nữ.\n\n\"Rất hân hạnh được gặp mặt. Tôi là Lam Phù Thủy.\"\n\nNgay cả thứ tiếng Anh ngập ngừng ấy cũng nghe đáng yêu và cuốn hút vô cùng, cảm giác mềm mại từ bàn tay lúc bắt tay nhau khiến anh như mất hồn.\n\nLam Phù Thủy thật đẹp.\n\nCô mang vẻ đẹp thanh khiết đánh thẳng vào trái tim Conrad, đến mức dù nhà thơ hàng đầu có dốc cạn lời văn hoa mỹ cũng trở nên tầm thường."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "jp_text": "一目惚れだった。\n\nたった一目青の魔女を見たその瞬間から、コンラッドの心は彼女に囚われた。\n\n青の魔女に突然殺されかけても、コンラッドは抵抗しようという気すら起きなかった。\n\n例えどんな理由でも、彼女が自分を見て、自分に気を向けてくれている。それだけの事で喜びが溢れ出し、アメリカ合衆国全権大使としての体裁を保つのに苦労した。\n\nまるで頭がおかしくなってしまったかのようで、事実、そうなのだろう。愛は人を狂わせる。自覚してもなお拒めないのが厄介で心地よい。",
+      "vi_text": "Đó là tình yêu từ cái nhìn đầu tiên.\n\nNgay từ khoảnh khắc nhìn thấy Lam Phù Thủy lần đầu tiên, trái tim Conrad đã bị cô ấy chiếm giữ.\n\nDù đột nhiên suýt bị Lam Phù Thủy giết chết, Conrad thậm chí còn không nảy sinh ý định chống trả.\n\nDù vì bất kỳ lý do gì, cô ấy đang nhìn mình, đang dành sự chú ý cho mình. Chỉ bấy nhiêu thôi cũng đủ khiến niềm vui trào dâng, làm anh chật vật mới giữ được thể diện của đại sứ toàn quyền Hợp chủng quốc Hoa Kỳ.\n\nCứ như thể đầu óc anh đã mất trí rồi vậy, mà thực tế có lẽ đúng là thế. Tình yêu khiến con người ta điên cuồng. Dù tự biết rõ mà vẫn không thể chối từ, điều đó vừa phiền phức lại vừa dễ chịu."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "jp_text": "なんとか平静を取り繕い日本との交渉を終えた後、迎賓館の客室に通されたコンラッドを親友が訪ねてきた。\n\nグレンは日本酒の瓶を投げて寄こしながら、訝し気に聞いてきた。\n\n「今日はどうした、コンラッド。変だぞお前。青の魔女は確かにお前並に強いように見えたが、あんなのに会うのは初めてじゃないだろう？　魔王の方がずっと危険だった」\n\n「グレン。君は運命の女性というものを信じるかい？」\n\n「ああ？　…………。おいおい、お前はとんでもない女に惚れたぞ。よりにもよってあんな、いつ暴発するか分からん核地雷みたいな女にか？」",
+      "vi_text": "Sau khi cố gắng giữ vẻ bình tĩnh hoàn tất cuộc đàm phán với Nhật Bản, Conrad được dẫn vào phòng nghỉ tại nhà khách, và người bạn thân của anh đã tìm tới.\n\nGlenn vừa ném chai rượu sake sang, vừa hỏi với vẻ ngờ vực.\n\n\"Hôm nay cậu bị sao thế, Conrad? Trông cậu lạ lắm đấy. Lam Phù Thủy đúng là có vẻ mạnh ngang ngửa cậu thật, nhưng cậu đâu phải lần đầu gặp kiểu người như vậy? Ma Vương còn nguy hiểm hơn nhiều.\"\n\n\"Glenn. Cậu có tin vào người phụ nữ định mệnh không?\"\n\n\"Hả? ... Này này, cậu đi phải lòng một người phụ nữ kinh khủng rồi đấy. Lại nhằm đúng một người như quả mìn hạt nhân không biết phát nổ lúc nào nữa chứ?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "jp_text": "グレンは心底呆れた様子だったが、怒りはしなかった。\n\n「なるほどな。それで交渉が甘かったのか」\n\n「自覚はあるよ。厳しく行ったつもりだったんだけどね」\n\n「厳しく行ってアレなら重症だな。で、どんなところに惚れたんだ？　聞かせろよ色男！」\n\nグレンは髭をぴくぴく動かしネズミっぽくチューチュー鳴いて笑う。",
+      "vi_text": "Glenn trông hết sức ngán ngẩm, nhưng không hề nổi giận.\n\n\"Ra là thế. Thảo nào lúc đàm phán cậu lại mềm mỏng như vậy.\"\n\n\"Tôi cũng tự biết mà. Định bụng sẽ cứng rắn đấy chứ.\"\n\n\"Cứng rắn mà ra nông nỗi đó thì nặng lắm rồi. Thế, cậu mê cô ta ở điểm nào? Kể nghe xem nào, anh chàng đào hoa!\"\n\nGlenn giật giật ria mép, kêu chít chít giống chuột rồi bật cười."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "jp_text": "二人は異国の酒を飲みながら夜通し語り明かし、祖国が誇る勇者コンラッドの心を射止めた魔性の女をなんとしてでもアメリカに連れていこうと決めた。\n\nそれがアメリカのためであり、世界のためであり、コンラッドのためでもあった。\n\nインドのムンバイで、手を取り合い結婚式場を飛び出した花嫁と下層階級民の男を追いかけようとした怒り狂う人々は、突如出現した氷の山脈に行く手を阻まれ唖然とした。\n\n愛の無い、政略結婚だった。花嫁と花婿のバックについている権力者は、愛は無くとも利はあると言った。\n\n事実その通りで、アメリカ全権大使として結婚を祝福し、インド全土のゆるやかな協力を得る手もあった。",
+      "vi_text": "Hai người vừa uống rượu xứ người vừa trò chuyện thâu đêm, quyết tâm bằng mọi giá phải đưa người phụ nữ đầy mê hoặc đã chinh phục trái tim của dũng sĩ Conrad, niềm tự hào của tổ quốc, về Mỹ.\n\nĐiều đó là vì nước Mỹ, vì thế giới, và cũng là vì chính Conrad.\n\nTại Mumbai, Ấn Độ, đám đông giận dữ định đuổi theo cô dâu và người đàn ông tầng lớp hạ lưu vừa nắm tay nhau chạy khỏi lễ đường đã phải sững sờ khi một dãy núi băng bất ngờ hiện ra chặn đứng lối đi.\n\nĐó là một cuộc hôn nhân chính trị không có tình yêu. Những kẻ quyền lực đứng sau cô dâu và chú rể nói rằng dù không có tình yêu nhưng vẫn có lợi ích.\n\nThực tế đúng là như vậy, anh cũng có thể lấy tư cách đại sứ toàn quyền Mỹ để chúc phúc cho cuộc hôn nhân này, đổi lấy sự hợp tác lỏng lẻo từ khắp Ấn Độ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "jp_text": "だが、コンラッドはインドの半分に嫌われ、もう半分と強く固く手を結ぶ方を選んだ。式を御破算にして駆け落ちした花嫁の幸せをただただ願う国民が、インドには半分もいる。それはとても素晴らしい事であるとコンラッドは思う。\n\nもちろん、花嫁を追いかけ連れ戻そうとする輩は何百人といる。最悪家屋を倒壊させ道を塞ごうと考えていたコンラッドは、自分より派手な手段をとった青の魔女に笑いかけた。\n\n「やるじゃないか。興味無いって顔をしていたのに、君は誰よりも情熱的だ」\n\n「黙れ、私は結婚式襲撃なんて反対だった。ただ……あの貧相な男が花嫁に捧げた指輪は手作りだった。金が無いなりに自分で想いを込めて作ったんだろうな」\n\n「へえ？　そういう目利きができるのか」",
+      "vi_text": "Nhưng Conrad chọn chịu ghét bỏ từ một nửa Ấn Độ, để bắt tay thật chặt với một nửa còn lại. Ở Ấn Độ có tới một nửa người dân chỉ đơn thuần cầu chúc hạnh phúc cho cô dâu đã phá vỡ hôn lễ để bỏ trốn cùng người mình yêu. Conrad thấy đó là một điều rất tuyệt vời.\n\nTất nhiên, những kẻ định đuổi theo bắt cô dâu về có tới hàng trăm người. Vốn định trường hợp xấu nhất sẽ đánh sập nhà cửa để chặn đường, Conrad mỉm cười với Lam Phù Thủy khi thấy cô ra tay rầm rộ hơn cả mình.\n\n\"Cừ thật đấy. Tỏ vẻ không quan tâm vậy thôi, chứ cô còn nhiệt huyết hơn bất kỳ ai.\"\n\n\"Im đi, tôi vốn phản đối chuyện tập kích đám cưới. Chỉ là... chiếc nhẫn người đàn ông trông nghèo nàn kia trao cho cô dâu là đồ làm thủ công. Dù không có tiền, chắc anh ta đã tự tay gửi gắm tình cảm vào để làm ra nó.\"\n\n\"Ồ? Cô biết thẩm định mấy thứ đó sao?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "jp_text": "「詳しくはない。だが、自然と覚えた。親友の仕事だからな」\n\nコンラッドはそこで初めて青の魔女の笑みを見た。\n\n旅の間一度たりともニコリともしなかった青の魔女が、実の姉妹のように仲の良い大日向教授の前ですら表情を緩める程度だった青の魔女が、誰かを思い描き笑っていた。\n\n薄々そうではないか、と思っていた。\n\nしかしようやく確信に至った。",
+      "vi_text": "\"Không rành lắm. Nhưng tự nhiên lại biết thôi. Vì đó là công việc của bạn thân tôi mà.\"\n\nỞ đó, lần đầu tiên Conrad được thấy nụ cười của Lam Phù Thủy.\n\nLam Phù Thủy, người chưa từng mỉm cười lấy một lần suốt chuyến đi, Lam Phù Thủy, người ngay cả trước mặt Giáo sư Ohinata thân thiết như chị em ruột cũng chỉ hơi giãn nét mặt, lúc này đang nghĩ về ai đó mà mỉm cười.\n\nAnh đã lờ mờ đoán có thể là như vậy.\n\nNhưng giờ anh cuối cùng đã chắc chắn."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 127,
+      "jp_text": "コンラッドの心を青の魔女が占拠しているように、青の魔女の心には既に誰かが居座っていた。\n\nコンラッドの心は千々に乱れたが、同時に顔も知らない誰かに感謝もした。\n\n他でもない青の魔女本人の口から、自身と同族である入間の魔法使いが彼女にどれほどの事をしたのか尋常ならざる憎悪を込め聞かされている。\n\n彼女の心は崩壊した世界の残酷さに晒され凍り付いていた。",
+      "vi_text": "Giống như cách Lam Phù Thủy chiếm trọn trái tim Conrad, trong trái tim Lam Phù Thủy cũng đã có sẵn một người rồi.\n\nLòng Conrad rối bời, nhưng đồng thời anh cũng thấy biết ơn một người mà mình còn chưa biết mặt.\n\nChính Lam Phù Thủy đã từng kể cho anh nghe với nỗi căm hận dữ dội về những gì Pháp sư vùng Iruma, kẻ cùng chủng tộc với anh, đã gây ra cho cô ấy.\n\nTrái tim cô ấy từng phơi trần trước sự tàn khốc của thế giới đổ nát mà đóng băng lại."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "jp_text": "凍った心を溶かし、青の魔女がこの世の良い物に目を向けられるようにしてくれたのは、きっとその誰かに違いない。\n\n顔も知らない誰かに感謝はするが、それはそれとして、コンラッドはライバル心を燃やした。今まで美しき魔女の傷ついた心を慰撫してきたのは、残念ながら自分ではなかった。\n\nしかしこれからはその役目を喜んで自分が負いたい。青の魔女のためなら魔王に単身で挑んだって構わない。\n\nコンラッドは青の魔女に愛される栄誉に浴する幸運な誰かの正体を探るべく、それとなく話を振った。\n\n「君の親友か。良い人なんだろうね」",
+      "vi_text": "Người đã làm tan chảy trái tim đóng băng đó, giúp Lam Phù Thủy có thể nhìn vào những điều tốt đẹp trên thế giới này, chắc chắn chính là người ấy.\n\nBiết ơn người chưa từng biết mặt thì có, nhưng chuyện nào ra chuyện nấy, Conrad vẫn thấy bùng lên tinh thần cạnh tranh. Người từ trước tới nay xoa dịu trái tim tổn thương của vị phù thủy xinh đẹp, đáng tiếc lại không phải là anh.\n\nNhưng từ giờ trở đi, anh sẵn lòng gánh vác vai trò đó. Nếu là vì Lam Phù Thủy, anh có một mình thách đấu Ma Vương cũng không sao.\n\nĐể dò hỏi danh tính người may mắn được hưởng vinh dự có tình yêu của Lam Phù Thủy, Conrad khéo léo gợi chuyện.\n\n\"Bạn thân của cô à. Chắc là người tốt lắm nhỉ.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "jp_text": "「いや、全然？　小さな子供に酷い言葉を平気で吐くし、偏屈で、能天気で、とんでもない奴だよ」\n\n青の魔女の口からは親友に対するものとは思えない言葉が次々と飛び出してくる。\n\nしかし、遠い東の空を見ながら喋るその横顔は見るからに恋しそうだった。\n\n親友の名前も居場所も伏せて語られるその話は、聞けば聞くほど棘が無くなり惚気になっていく。\n\nそれから一時間。コンラッドはそれまでの一ヵ月で聞いた青の魔女の言葉を全部合わせたより多い、長々とした愚痴の皮を被った惚気話をたっぷり聞かされた。",
+      "vi_text": "\"Không, không hề nhé? Thản nhiên nói lời quá đáng với trẻ con, lại lập dị, vô tư lự, một tên hết thuốc chữa đấy.\"\n\nTừ miệng Lam Phù Thủy liên tiếp tuôn ra những lời khó mà tin là dành cho bạn thân.\n\nThế nhưng, góc nghiêng khuôn mặt cô khi vừa nhìn về bầu trời phương đông xa xăm vừa nói chuyện lại trông rõ vẻ nhung nhớ.\n\nCâu chuyện được kể ra trong khi giấu kín cả tên lẫn chỗ ở của người bạn thân ấy, càng nghe càng mất đi vẻ gai góc, dần biến thành lời khoe người yêu.\n\nMột tiếng sau đó. Conrad phải nghe cả một tràng dài những lời khoe người yêu đội lốt phàn nàn, nhiều hơn cả tổng số lời anh từng nghe từ Lam Phù Thủy trong suốt một tháng trước đó."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "jp_text": "魔王との決戦は、アメリカの総力を、世界の総力を結集したものだった。\n\n人類史に残るたった一日の大戦争であり、前時代の遺産が最後の死の花を咲かせた凄惨なものでもあった。\n\nあわや、という場面は何度もあった。\n\nだが、人類は勝利した。\n\n四人の勇者パーティーによって魔王は討たれた。",
+      "vi_text": "Trận quyết chiến với Ma Vương đã tập hợp toàn bộ sức mạnh của nước Mỹ, toàn bộ sức mạnh của thế giới.\n\nĐó là cuộc đại chiến kéo dài chỉ một ngày nhưng đi vào lịch sử nhân loại, đồng thời cũng là trận chiến thảm khốc nơi di sản của thời đại trước nở rộ đóa hoa chết chóc cuối cùng.\n\nĐã nhiều lần xảy ra những tình huống tưởng chừng như suýt thất bại.\n\nNhưng nhân loại đã chiến thắng.\n\nMa Vương đã bị nhóm bốn dũng sĩ tiêu diệt."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "jp_text": "魔王の爪痕は深々とアメリカに残された。魔王の影響を受けた強大な魔物によって傷ついた国々は世界中にある。\n\nしかし、これからはようやく平和へ向けた復興へ歩みだせる。\n\n魔力欠乏で気絶した三人の仲間を背負い生還したコンラッドは、大歓声と共に迎えられ、そのまま祝勝会に雪崩れ込んだ。\n\n失神していた仲間たちも途中で目覚め、最初からクライマックスだったように思われた宴会のボルテージは上限を突破しめちゃくちゃな乱痴気騒ぎに突入した。\n\n宴会の中心でもみくちゃにされ笑っていたコンラッドは、人波の間をすり抜けこっそり抜け出す青の魔女の姿を視界の端に捉えた。",
+      "vi_text": "Vết sẹo do Ma Vương để lại vẫn hằn sâu trên đất Mỹ. Những quốc gia chịu tổn thất bởi đám ma vật hùng mạnh bị ảnh hưởng từ Ma Vương trải khắp thế giới.\n\nTuy nhiên, từ giờ trở đi cuối cùng mọi người cũng có thể bước vào công cuộc phục hưng hướng tới hòa bình.\n\nCõng theo ba người đồng đội đã ngất xỉu vì cạn kiệt ma lực trở về an toàn, Conrad được chào đón trong tiếng reo hò vang dội, rồi cứ thế nhập thẳng vào buổi tiệc mừng chiến thắng.\n\nNhững đồng đội bị ngất cũng tỉnh dậy giữa chừng, không khí bữa tiệc vốn tưởng đã lên tới cao trào ngay từ đầu phá vỡ mọi giới hạn, biến thành một cuộc tiệc tùng náo loạn hết cỡ.\n\nĐang cười tươi giữa vòng vây náo nhiệt ở trung tâm bữa tiệc, Conrad thoáng thấy qua khóe mắt bóng dáng Lam Phù Thủy đang luồn qua đám đông lén rút ra ngoài."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "jp_text": "酒杯を掲げ背を叩き握手を求め話をせがむ人々をグレンに押し付けて任せ、親友の罵声を背に青の魔女を追う。\n\n月夜の下、建物の影で大きく伸びをして体をほぐしていた青の魔女は、コンラッドに気づきバツが悪そうにした。\n\n「コンラッドか。気付くならグレンかと思った」\n\n「帰るのかい？　もう？」\n\n「ん。慧ちゃんに戦勝を伝えて、そのまま日本に戻るつもりだ」",
+      "vi_text": "Anh đẩy đám đông đang nâng ly, vỗ lưng, đòi bắt tay và nài nỉ nghe kể chuyện sang cho Glenn gánh vác, bỏ lại tiếng mắng mỏ của người bạn thân sau lưng rồi đuổi theo Lam Phù Thủy.\n\nDưới đêm trăng, bên bóng tòa nhà, Lam Phù Thủy đang vươn vai thật sâu để thả lỏng cơ thể, nhận ra Conrad liền tỏ vẻ ngượng nghịu.\n\n\"Conrad à. Tôi cứ tưởng nếu có ai nhận ra thì phải là Glenn chứ.\"\n\n\"Cô về rồi sao? Ngay bây giờ à?\"\n\n\"Ừ. Tôi định báo tin thắng trận cho Kei-chan, rồi về thẳng Nhật Bản luôn.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "jp_text": "「……そうか。寂しくなるな」\n\n「そんな顔をするな。グレンがいるじゃないか。ルーシェもしばらくいるだろう？」\n\n「でも、君はいなくなる」\n\n束の間、二人の視線は絡み合った。\n\n青の魔女はコンラッドの情熱的な視線を真っ向から受け止めた。",
+      "vi_text": "\"...Vậy sao. Sẽ buồn lắm đấy.\"\n\n\"Đừng làm vẻ mặt đó nữa. Vẫn còn Glenn mà. Rushe chắc cũng sẽ ở lại thêm một thời gian phải không?\"\n\n\"Nhưng cô sẽ không ở đây nữa.\"\n\nTrong chốc lát, ánh mắt hai người giao nhau.\n\nLam Phù Thủy đón nhận trực diện ánh nhìn nồng nhiệt của Conrad."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "jp_text": "そしてほんの少し微笑んで、首を横に振った。\n\nコンラッドは恋敗れ、しかしそれでも青の魔女が自分を友と思ってくれていると知った。\n\nならば止めまい。縋るまい。今はそれで充分だ。\n\nコンラッドが手を差し出すと、青の魔女はその手を取り握手をした。\n\n結ばれた手はすぐに離され、友としての絆だけが残る。",
+      "vi_text": "Rồi cô khẽ mỉm cười, lắc đầu.\n\nConrad đã thất tình, nhưng dù vậy anh vẫn biết Lam Phù Thủy coi mình là bạn.\n\nVậy thì anh sẽ không ngăn lại. Cũng không níu kéo. Hiện tại như vậy là đủ rồi.\n\nKhi Conrad đưa tay ra, Lam Phù Thủy nắm lấy bàn tay ấy và bắt tay anh.\n\nĐôi bàn tay vừa nắm lấy đã nhanh chóng buông ra, chỉ còn lại mối gắn kết giữa những người bạn."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "jp_text": "「じゃあ……また」\n\n「ああ。また」\n\n短い言葉を交わし、青の魔女は風のように走り去った。\n\n今生の別れではない。いつかまた会えるだろう。特別な関係にはなれなかったけれど、再会を望めるだけの関係にはなれたから。\n\n耳を澄ませ、遠ざかる足音を聞いていたコンラッドは、音も無く隣に現れた毛むくじゃらの友人に驚いて飛び上がった。",
+      "vi_text": "\"Vậy... hẹn gặp lại.\"\n\n\"Ừ. Hẹn gặp lại.\"\n\nTrao đổi vài lời ngắn ngủi, Lam Phù Thủy chạy đi như một cơn gió.\n\nĐây không phải cuộc chia ly mãi mãi. Rồi một ngày nào đó họ sẽ lại gặp nhau thôi. Dù không thể trở thành mối quan hệ đặc biệt, nhưng họ đã trở thành mối quan hệ đủ để mong chờ ngày gặp lại.\n\nĐang lắng tai nghe tiếng bước chân xa dần, Conrad giật mình nhảy dựng lên trước người bạn đầy lông lá xuất hiện bên cạnh không một tiếng động."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "jp_text": "「グレン！　よく抜け出してこれたね？」\n\n「聖女様が聖歌を歌っていらっしゃるからな。アレに聞き惚れないのは耳が聞こえない奴か、人間様の音楽の良さが分からんネズミかだ……で、告白はしたんだろうな？　どうだった？　ん？」\n\n脇腹を肘で小突かれコンラッドは苦笑する。\n\n長耳男の反応を見たネズミ男は、大統領の核爆撃作戦を聞いた時よりも驚愕した。\n\n「おいおい、コンラッド！　お前は世界一の大英雄、あの魔王を討ちとった天下の勇者コンラッド・ウィリアムズ様だぜ？　告白されて断る女がいるかよ！」",
+      "vi_text": "\"Glenn! Sao cậu lẻn ra được hay thế?\"\n\n\"Vì Thánh nữ-sama đang hát thánh ca mà. Người không mê mẩn nghe giọng hát đó thì chỉ có thể là người điếc, hoặc một con chuột không hiểu cái hay trong âm nhạc của loài người thôi... Thế, cậu tỏ tình rồi chứ? Sao rồi? Hửm?\"\n\nBị thúc khuỷu tay vào mạn sườn, Conrad cười khổ.\n\nThấy phản ứng của người đàn ông tai dài, người chuột còn sửng sốt hơn cả lúc nghe kế hoạch ném bom hạt nhân của Tổng thống.\n\n\"Này này, Conrad! Cậu là đại anh hùng số một thế giới, là dũng sĩ lừng danh Conrad Williams-sama từng hạ gục Ma Vương đấy nhé? Có người phụ nữ nào được cậu tỏ tình mà lại từ chối chứ!\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "jp_text": "「告白して青の魔女を困らせたくない。魔王には勝てたけど、彼女の心の中にいた誰かには勝てなかったよ」\n\n「なんだよ。俺はてっきり『魔王を倒して世界は平和になりました。勇者は愛する女と結ばれました。めでたしめでたし』って話かと思ってたのに」\n\n本気でそう信じていたらしい親友の口調に、コンラッドは笑った。\n\n「いいんだ。僕と彼女の寿命はどうやらとても長いらしいから。\n\nこれから50年か、100年か。彼女と共に在る幸福は幸運な誰かに預けるよ。",
+      "vi_text": "\"Tôi không muốn tỏ tình rồi làm khó Lam Phù Thủy. Tôi thắng được Ma Vương, nhưng lại không thắng nổi người đang ở trong trái tim cô ấy.\"\n\n\"Cái gì thế. Tôi cứ đinh ninh câu chuyện sẽ kiểu 'Đánh bại Ma Vương, thế giới trở lại hòa bình. Dũng sĩ nên duyên cùng người phụ nữ mình yêu. Hạnh phúc mãi về sau' cơ chứ.\"\n\nTrước giọng điệu như thật sự tin vào điều đó của người bạn thân, Conrad bật cười.\n\n\"Không sao đâu. Tuổi thọ của tôi và cô ấy xem ra đều rất dài mà.\n\n50 năm tới, hay 100 năm nữa. Hạnh phúc được ở bên cô ấy, tôi tạm gửi lại cho người may mắn kia vậy."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "jp_text": "僕は誰かの天寿が尽きたその後に、1000年を彼女と共に歩む事にした」\n\n「……気の長い話だ。ま、青の魔女とお前の結婚式には呼んでくれよ。俺が生きていればな」\n\n「その前にグレンの結婚式だろう？　地獄の魔女とかどうなんだい？　仲良さそうに見えたけど」\n\n「おい、なんでも色恋に結び付けるな！　彼女は俗世を捨てた求道者だ、そういう目で見るのは許さんぞ」\n\n憤慨する友の背を笑いながら叩き、勇者コンラッドは美しい讃美歌が染み渡る祝勝会に戻った。",
+      "vi_text": "Tôi đã quyết định rằng sau khi người đó đi hết tuổi trời, tôi sẽ cùng cô ấy bước đi suốt 1000 năm.\"\n\n\"...Tính đường dài thật đấy. Thôi được, đến đám cưới của cậu với Lam Phù Thủy nhớ mời tôi nhé. Nếu tôi còn sống.\"\n\n\"Trước đó phải là đám cưới của Glenn chứ? Địa Ngục Phù Thủy thì sao? Tôi thấy hai người có vẻ thân thiết lắm mà.\"\n\n\"Này, đừng có chuyện gì cũng gán ghép sang yêu đương thế! Cô ấy là người tu hành đã rũ bỏ thế tục rồi, tôi không cho phép cậu nhìn cô ấy bằng con mắt đó đâu.\"\n\nVừa cười vừa vỗ lưng người bạn đang bực bội, dũng sĩ Conrad quay trở lại buổi tiệc mừng chiến thắng, nơi tiếng thánh ca tuyệt đẹp đang lan tỏa."
+    }
+  ]
+}

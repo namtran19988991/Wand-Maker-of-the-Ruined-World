@@ -231,6 +231,7 @@
 | 魔王 (Maou) | **Ma Vương** | Ma vật đặc dị | Cá thể ma vật cấp AA (hạng Giáp 1) đặc dị xuất hiện ở Mỹ, có trí thông minh như người, lây nhiễm Gremlin đen để chi phối ma vật khác và hấp thụ ma thạch cùng người siêu việt. |
 | 丙類魔物 | **Ma vật hạng Bính** | Phân hạng ma vật | Phân hạng ma vật cấp thấp từ Bính 1 đến Bính 4 trong hệ thống phân loại Giáp - Ất - Bính. |
 | 饕餮 (トウテツ) | **Thao Thiết** | Ma vật hạng Giáp 1 | Ma vật vô định hình cấp AA (hạng Giáp 1) từng tàn phá Trung Quốc; mang dạng đám mây đen che giấu bản thể hổ dị dạng mặt người, đi xuyên vật vô tri và chỉ ăn sinh vật sống. |
+| 変異者 (ミュータント) | **người biến dị** | Chủng tộc / Năng lực | Cách gọi của Mỹ dành cho những người thức tỉnh ma lực và biến đổi cơ thể sau thảm họa Gremlin (tương đương phù thủy, pháp sư). |
 
 ---
 

@@ -1,0 +1,122 @@
+{
+  "chapter": 73,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng thấy, chẳng biết, chẳng còn",
+      "mandatory_plain_vietnamese": "không thể, không thấy, không biết, không còn",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "幼馴染",
+      "ai_risk_escalation": "thanh mai trúc mã",
+      "mandatory_plain_vietnamese": "bạn thuở nhỏ, bạn từ bé",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "護衛",
+      "ai_risk_escalation": "hộ vệ",
+      "mandatory_plain_vietnamese": "bảo vệ, đi theo bảo vệ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Thánh nữ đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Thánh nữ-sama, Conrad Williams-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "すぐ",
+      "ai_risk_escalation": "kết bạn ngay, buông ra ngay, nhận ra ngay",
+      "mandatory_plain_vietnamese": "nhanh chóng, lập tức",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "cõi đời, cõi trần, trên cõi đời này",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "父",
+      "ai_risk_escalation": "phụ thân",
+      "mandatory_plain_vietnamese": "cha",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "コンラッドは両親に恥じない息子であろうと心がけたし、両親もコンラッドの自慢の親であろうと心がけていた。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật song song 2 vế mộc mạc, giữ nguyên 2 mệnh đề nối bằng dấu phẩy 1:1, không tự ý chêm cặp liên từ phân tích.",
+      "locked_vietnamese": "Conrad luôn cố gắng làm một người con không khiến cha mẹ phải hổ thẹn, cha mẹ anh cũng luôn cố gắng trở thành niềm tự hào của Conrad."
+    },
+    {
+      "jp_sentence": "青の魔女に突然殺されかけても、コンラッドは抵抗しようという気すら起きなかった。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật ngắn 2 vế, bảo toàn nguyên cấu trúc nhượng bộ và nhịp dấu phẩy 1:1, không thêm từ nối hay giải thích thừa.",
+      "locked_vietnamese": "Dù đột nhiên suýt bị Lam Phù Thủy giết chết, Conrad thậm chí còn không nảy sinh ý định chống trả."
+    },
+    {
+      "jp_sentence": "結ばれた手はすぐに離され、友としての絆だけが残る。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu trần thuật 2 vế đối xứng trực diện, giữ nguyên dấu phẩy ngắt vế và tránh bẫy cấu trúc '... ngay' của すぐ.",
+      "locked_vietnamese": "Đôi bàn tay vừa nắm lấy đã nhanh chóng buông ra, chỉ còn lại mối gắn kết giữa những người bạn."
+    },
+    {
+      "jp_sentence": "コンラッドは恋敗れ、しかしそれでも青の魔女が自分を友と思ってくれていると知った。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Câu 2 vế tương phản trực diện theo nguyên tác (しかしそれでも), giữ nguyên nhịp và không tô vẽ cảm xúc sến súa.",
+      "locked_vietnamese": "Conrad đã thất tình, nhưng dù vậy anh vẫn biết Lam Phù Thủy coi mình là bạn."
+    },
+    {
+      "jp_sentence": "インドのムンバイで、手を取り合い結婚式場を飛び出した花嫁と下層階級民の男を追いかけようとした怒り狂う人々は、突如出現した氷の山脈に行く手を阻まれ唖然とした。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Thuộc Ngoại lệ 2 (Left-branching Complex Clause): Cụm định ngữ nhánh trái dài chồng chéo trước danh từ chính 人々. Đưa trạng ngữ địa điểm lên đầu, đặt cụm chủ ngữ gọn rồi triển khai động tác bị chặn đường ở vế sau để thuận cú pháp tiếng Việt.",
+      "locked_vietnamese": "Tại Mumbai, Ấn Độ, đám đông giận dữ định đuổi theo cô dâu và người đàn ông tầng lớp hạ lưu vừa nắm tay nhau chạy khỏi lễ đường đã phải sững sờ khi một dãy núi băng bất ngờ hiện ra chặn đứng lối đi.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 2: Mệnh đề bổ ngữ/định ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự mệnh đề định ngữ nhánh trái)"
+    },
+    {
+      "jp_sentence": "地獄の魔女の来訪をきっかけに一時は盛り返し追い詰めたが、すんでのところで取り逃がし、軍勢を引き連れ戻った魔王によって完膚なきまでに敗北する。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Thuộc Ngoại lệ 1 (Chained Te-form Splitting): Chuỗi 4 hành động liên tiếp kéo dài trên 70 ký tự tiếng Nhật. Tách làm 2 câu tại ranh giới chuyển ý lớn giữa việc để sổng Ma Vương và thất bại khi nó kéo đại quân quay lại.",
+      "locked_vietnamese": "Nhờ chuyến ghé thăm của Địa Ngục Phù Thủy, có lúc họ đã vực dậy và dồn ép được nó, nhưng lại để sổng trong gang tấc. Khi Ma Vương kéo theo đại quân quay lại, họ đã thất bại hoàn toàn.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 1: Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから...\" - Tách chuỗi hành động dài tại ranh giới chuyển ý lớn)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 10,
+      "jp_sentence": "一流の詩人が言葉を尽くし美辞麗句を並べても陳腐になってしまうほどの、コンラッドの心を撃ち抜く清廉な美貌を持っていた。",
+      "zero_padding_check": "Không thêm từ đệm hay giải thích thừa như 'để ca ngợi', 'quả thực', 'đến mức không ai có thể cưỡng lại'.",
+      "plain_verb_check": "Chuyển 持っていた từ dịch máy 'sở hữu' sang 'mang'; giữ đúng tầng sắc thái trang trọng sẵn có của 美辞麗句 và 清廉な美貌 mà không nâng cấp thêm từ cổ trang.",
+      "length_ceiling_target": "33 từ VI / 59 ký tự JP ≈ 0.56 (nằm trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Bảo toàn đủ sắc thái của 一流の詩人, 言葉を尽くし美辞麗句を並べても, 陳腐, 心を撃ち抜く và 清廉な美貌; câu tiếng Việt tự nhiên, rõ quan hệ ngữ pháp khi đọc độc lập.",
+      "locked_vietnamese": "Cô mang vẻ đẹp thanh khiết đánh thẳng vào trái tim Conrad, đến mức dù nhà thơ hàng đầu có dốc cạn lời văn hoa mỹ cũng trở nên tầm thường."
+    },
+    {
+      "scene_block_id": 24,
+      "jp_sentence": "コンラッドはそれまでの一ヵ月で聞いた青の魔女の言葉を全部合わせたより多い、長々とした愚痴の皮を被った惚気話をたっぷり聞かされた。",
+      "zero_padding_check": "Không thêm thán từ hay phó từ bình luận; gọn sạch quan hệ so sánh nhánh trái.",
+      "plain_verb_check": "Thoát dịch máy quán dụng ngữ 愚痴の皮を被った惚気話 thành 'những lời khoe người yêu đội lốt phàn nàn' và たっぷり聞かされた thành 'phải nghe cả một tràng dài' tự nhiên đời thường.",
+      "length_ceiling_target": "35 từ VI / 66 ký tự JP ≈ 0.53 (nằm trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Giữ trọn nội dung so sánh lượng lời nói trong một tháng trước đó, sắc thái bị động bất đắc dĩ của 聞かされた và tính chất dài dòng; đọc độc lập bằng tiếng Việt mạch lạc, không nén cụt.",
+      "locked_vietnamese": "Conrad phải nghe cả một tràng dài những lời khoe người yêu đội lốt phàn nàn, nhiều hơn cả tổng số lời anh từng nghe từ Lam Phù Thủy trong suốt một tháng trước đó.",
+      "reference": "style-guide.md Mục 11 (Ngoại lệ 2: Mệnh đề định ngữ nhánh trái quá dài) | human-samples.md Mục 15B.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Sắp xếp lại mệnh đề bổ ngữ nhánh trái dài)"
+    },
+    {
+      "scene_block_id": 28,
+      "jp_sentence": "失神していた仲間たちも途中で目覚め、最初からクライマックスだったように思われた宴会のボルテージは上限を突破しめちゃくちゃな乱痴気騒ぎに突入した。",
+      "zero_padding_check": "Không thêm từ nối thừa hay trạng từ cường điệu ngoài gốc.",
+      "plain_verb_check": "Chuyển cụm từ mượn ボルテージは上限を突破し thành 'không khí bữa tiệc... phá vỡ mọi giới hạn' và めちゃくちゃな乱痴気騒ぎ thành 'cuộc tiệc tùng náo loạn hết cỡ', tránh dịch bám nghĩa đen 'nhiệt độ/giới hạn trên'.",
+      "length_ceiling_target": "37 từ VI / 73 ký tự JP ≈ 0.51 (nằm trong khoảng chuẩn 0.50–0.85)",
+      "semantic_completeness_check": "Đảm bảo đủ cả 3 ý: đồng đội ngất tỉnh dậy giữa chừng, không khí bữa tiệc tưởng đã lên cao trào từ đầu lại vượt giới hạn, chuyển thành cuộc vui náo loạn; tự nhiên và đúng kết hợp từ tiếng Việt.",
+      "locked_vietnamese": "Những đồng đội bị ngất cũng tỉnh dậy giữa chừng, không khí bữa tiệc vốn tưởng đã lên tới cao trào ngay từ đầu phá vỡ mọi giới hạn, biến thành một cuộc tiệc tùng náo loạn hết cỡ."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

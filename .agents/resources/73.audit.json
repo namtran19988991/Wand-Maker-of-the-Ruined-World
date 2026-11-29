@@ -1,0 +1,183 @@
+{
+  "agent": "novel-editor",
+  "chapter": 73,
+  "summary": "Bản dịch Chương 73 giữ sát nguyên tác, bảo toàn tốt nhịp văn trầm ổn, kính ngữ và danh xưng nhất quán (cảnh báo tỷ lệ thấp 0.41 ở Block 10 đoạn 2 đã kiểm tra đạt đủ 100% ý gốc). Tuy nhiên vẫn còn 22 điểm lỗi cục bộ cần hiệu chỉnh, chủ yếu thuộc lỗi dịch sai sắc thái/ngữ nghĩa cụm từ (như dịch nhầm thời lượng 'それから一時間' thành 'Một tiếng sau đó', 'たどたどしい英語' thành 'ngập ngừng'), lỗi kết hợp từ gượng ('đầu óc mất trí', 'vươn vai thật sâu', 'trông nghèo nàn', 'tự tay gửi gắm tình cảm', 'họ trở thành mối quan hệ') và một số chỗ cấu trúc bị động/định ngữ dài gây lủng củng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Lớn lên, Conrad nhập ngũ vào Lục quân Mỹ. Bạn thuở nhỏ từng rủ anh vào làm ở cửa hàng của gia đình họ, nhưng Conrad đã lịch sự từ chối.",
+      "proposed_text": "Lớn lên, Conrad nhập ngũ vào Lục quân Mỹ. Bạn thuở nhỏ từng rủ anh vào làm ở cửa hàng nhà bạn ấy, nhưng Conrad đã lịch sự từ chối.",
+      "reason": "Chủ ngữ 'Bạn thuở nhỏ' ở số ít nhưng phía sau lại quy chiếu bằng đại từ số nhiều 'họ' ('gia đình họ') gây lệch số lượng trong tiếng Việt; sửa thành 'nhà bạn ấy' cho khớp '自分の親の店' và giữ trung tính giới tính.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 2,
+      "line_approx": 29,
+      "current_text": "Thay vào đó, anh nhớ rõ hơn chuyện từng giúp một bà lão chật vật xách nước từ xe tiếp nước về nhà, hay nụ cười của một cậu bé khi nín khóc lúc anh sửa lại món đồ chơi cậu làm hỏng.",
+      "proposed_text": "Thay vào đó, anh nhớ rõ hơn chuyện từng giúp một bà lão chật vật xách nước từ xe tiếp nước về nhà, hay nụ cười của một cậu bé lúc nín khóc sau khi anh sửa lại món đồ chơi cậu làm hỏng.",
+      "reason": "Cụm 'khi nín khóc lúc anh sửa lại' chồng hai từ chỉ thời gian liên tiếp và làm lệch trình tự thời gian gốc ('修理し、泣き止んだ時に' là sửa xong rồi cậu bé mới nín khóc); sửa thành 'lúc nín khóc sau khi anh sửa lại' để rõ quan hệ trước-sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 17B.1 (Ví dụ: \"瞑想講師として大学に招聘された高僧は...\" - Giữ đúng trình tự thời gian tự nhiên)"
+    },
+    {
+      "id": 3,
+      "line_approx": 31,
+      "current_text": "Việc hòa giải giữa Glenn với người anh trai đã cãi nhau rồi cắt đứt liên lạc từ nhiều năm trước, để rồi nhờ dịp đó được mời dự đám cưới anh trai Glenn, là một trong những kỷ niệm tuyệt vời nhất đời anh.",
+      "proposed_text": "Chuyện anh hòa giải cho Glenn với người anh trai từng cãi nhau rồi cắt đứt liên lạc từ nhiều năm trước, nhờ đó được mời dự đám cưới anh trai Glenn, là một trong những kỷ niệm tuyệt vời nhất đời anh.",
+      "reason": "Danh từ hóa 'Việc hòa giải giữa Glenn với...' làm mất chủ thể hành động là Conrad ('仲を取り持ち') và khiến vế 'được mời dự đám cưới' thiếu chủ ngữ rõ ràng; chuyển thành 'Chuyện anh hòa giải cho Glenn...' và lược gọn 'để rồi nhờ dịp đó' thành 'nhờ đó'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"sự/việc + động từ\") | human-samples.md Mục 19.2 (Ví dụ: \"...ダイダラボッチ狩りと同じレベルの事を...\" - Tách cụm danh từ lồng ghép thành mệnh đề chủ-vị)"
+    },
+    {
+      "id": 4,
+      "line_approx": 55,
+      "current_text": "Ngay cả thứ tiếng Anh ngập ngừng ấy cũng nghe đáng yêu và cuốn hút vô cùng, cảm giác mềm mại từ bàn tay lúc bắt tay nhau khiến anh như mất hồn.",
+      "proposed_text": "Ngay cả thứ tiếng Anh bập bẹ ấy cũng nghe đáng yêu và cuốn hút vô cùng, cảm giác mềm mại từ bàn tay lúc bắt tay nhau khiến anh như mất hồn.",
+      "reason": "'たどたどしい英語' chỉ cách nói ngoại ngữ chưa sõi, lắp bắp; dịch 'ngập ngừng' mang nghĩa do dự về tâm lý nên sai sắc thái, đổi về 'bập bẹ' sát nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 5,
+      "line_approx": 69,
+      "current_text": "Cứ như thể đầu óc anh đã mất trí rồi vậy, mà thực tế có lẽ đúng là thế. Tình yêu khiến con người ta điên cuồng. Dù tự biết rõ mà vẫn không thể chối từ, điều đó vừa phiền phức lại vừa dễ chịu.",
+      "proposed_text": "Cứ như thể anh đã mất trí rồi vậy, mà thực tế có lẽ đúng là thế. Tình yêu khiến con người ta điên cuồng. Dù tự biết rõ mà vẫn không thể chối từ, điều đó vừa phiền phức lại vừa dễ chịu.",
+      "reason": "Cụm 'đầu óc anh đã mất trí' ghép từ thừa và gượng vì 'mất trí' vốn đi với chủ thể là người chứ không đi cùng 'đầu óc'; lược bỏ 'đầu óc' thành 'anh đã mất trí' cho tự nhiên tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 6,
+      "line_approx": 91,
+      "current_text": "Hai người vừa uống rượu xứ người vừa trò chuyện thâu đêm, quyết tâm bằng mọi giá phải đưa người phụ nữ đầy mê hoặc đã chinh phục trái tim của dũng sĩ Conrad, niềm tự hào của tổ quốc, về Mỹ.",
+      "proposed_text": "Hai người vừa uống rượu xứ người vừa trò chuyện thâu đêm, quyết tâm bằng mọi giá phải đưa về Mỹ người phụ nữ đầy mê hoặc đã chinh phục trái tim dũng sĩ Conrad, niềm tự hào của tổ quốc.",
+      "reason": "Cụm bổ ngữ dài 17 chữ kẹp giữa 'đưa' và ', về Mỹ' kèm đồng vị ngữ khiến cụm ', về Mỹ' bị treo lỏng lẻo ở cuối câu; đưa 'đưa về Mỹ' lên trước cụm tân ngữ dài để câu mạch lạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự bổ ngữ dài)"
+    },
+    {
+      "id": 7,
+      "line_approx": 101,
+      "current_text": "Nhưng Conrad chọn chịu ghét bỏ từ một nửa Ấn Độ, để bắt tay thật chặt với một nửa còn lại. Ở Ấn Độ có tới một nửa người dân chỉ đơn thuần cầu chúc hạnh phúc cho cô dâu đã phá vỡ hôn lễ để bỏ trốn cùng người mình yêu. Conrad thấy đó là một điều rất tuyệt vời.",
+      "proposed_text": "Nhưng Conrad chọn bị một nửa Ấn Độ ghét bỏ, để bắt tay thật chặt với một nửa còn lại. Ở Ấn Độ có tới một nửa người dân chỉ đơn thuần cầu chúc hạnh phúc cho cô dâu đã phá vỡ hôn lễ để bỏ trốn cùng người mình yêu. Conrad thấy đó là một điều rất tuyệt vời.",
+      "reason": "Cụm 'chọn chịu ghét bỏ từ một nửa Ấn Độ' dịch cứng cấu trúc 'インドの半分に嫌われ', không tự nhiên trong tiếng Việt; đổi thành 'chọn bị một nửa Ấn Độ ghét bỏ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 8,
+      "line_approx": 103,
+      "current_text": "Tất nhiên, những kẻ định đuổi theo bắt cô dâu về có tới hàng trăm người. Vốn định trường hợp xấu nhất sẽ đánh sập nhà cửa để chặn đường, Conrad mỉm cười với Lam Phù Thủy khi thấy cô ra tay rầm rộ hơn cả mình.",
+      "proposed_text": "Tất nhiên, những kẻ định đuổi theo bắt cô dâu về có tới hàng trăm người. Vốn định trong trường hợp xấu nhất sẽ đánh sập nhà cửa để chặn đường, Conrad mỉm cười với Lam Phù Thủy khi thấy cô ra tay rầm rộ hơn cả mình.",
+      "reason": "Cụm 'Vốn định trường hợp xấu nhất sẽ...' thiếu giới từ 'trong' ngăn cách động từ 'định' với cụm danh từ 'trường hợp xấu nhất' gây gãy ngữ pháp; bổ sung từ chức năng 'trong'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 9,
+      "line_approx": 107,
+      "current_text": "\"Im đi, tôi vốn phản đối chuyện tập kích đám cưới. Chỉ là... chiếc nhẫn người đàn ông trông nghèo nàn kia trao cho cô dâu là đồ làm thủ công. Dù không có tiền, chắc anh ta đã tự tay gửi gắm tình cảm vào để làm ra nó.\"",
+      "proposed_text": "\"Im đi, tôi vốn phản đối chuyện tập kích đám cưới. Chỉ là... chiếc nhẫn người đàn ông trông nghèo khổ kia trao cho cô dâu là đồ làm thủ công. Dù không có tiền, chắc anh ta đã tự mình dồn tình cảm vào làm ra nó.\"",
+      "reason": "'Nghèo nàn' không dùng để tả ngoại hình con người ('貧相な男' ➔ 'trông nghèo khổ') và 'tự tay gửi gắm tình cảm' sai kết hợp từ ('tự tay' đi với hành động làm chứ không đi với 'gửi gắm tình cảm'); đổi thành 'tự mình dồn tình cảm vào làm ra nó' sát '自分で想いを込めて作った'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 10,
+      "line_approx": 113,
+      "current_text": "Ở đó, lần đầu tiên Conrad được thấy nụ cười của Lam Phù Thủy.",
+      "proposed_text": "Lúc đó, lần đầu tiên Conrad được thấy nụ cười của Lam Phù Thủy.",
+      "reason": "'そこで' ngay sau câu thoại mang nghĩa thời điểm ('Lúc đó'), dịch đen thành từ chỉ địa điểm 'Ở đó' khiến câu bị lệch mạch trần thuật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 11,
+      "line_approx": 127,
+      "current_text": "Trái tim cô ấy từng phơi trần trước sự tàn khốc của thế giới đổ nát mà đóng băng lại.",
+      "proposed_text": "Trái tim cô ấy từng hứng chịu sự tàn khốc của thế giới đổ nát mà đóng băng lại.",
+      "reason": "Dịch '晒され' thành 'phơi trần trước sự tàn khốc' bị lệch nghĩa từ vựng tiếng Việt ('phơi trần' thường mang nghĩa vạch trần sự thật/để lộ trần trụi); đổi thành 'hứng chịu' đúng ngữ cảnh và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 12,
+      "line_approx": 131,
+      "current_text": "Biết ơn người chưa từng biết mặt thì có, nhưng chuyện nào ra chuyện nấy, Conrad vẫn thấy bùng lên tinh thần cạnh tranh. Người từ trước tới nay xoa dịu trái tim tổn thương của vị phù thủy xinh đẹp, đáng tiếc lại không phải là anh.",
+      "proposed_text": "Biết ơn người chưa từng biết mặt thì có, nhưng chuyện nào ra chuyện nấy, Conrad vẫn thấy bùng lên tinh thần cạnh tranh. Người từ trước tới nay xoa dịu trái tim tổn thương của cô phù thủy xinh đẹp, đáng tiếc lại không phải là anh.",
+      "reason": "Tự ý thêm tiền tố Translationese 'vị' trước danh xưng ('vị phù thủy xinh đẹp') trong khi gốc '美しき魔女' không có kính ngữ; đổi thành 'cô phù thủy xinh đẹp'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm thêm tiền tố \"vị\" trước chức danh)"
+    },
+    {
+      "id": 13,
+      "line_approx": 135,
+      "current_text": "Để dò hỏi danh tính người may mắn được hưởng vinh dự có tình yêu của Lam Phù Thủy, Conrad khéo léo gợi chuyện.",
+      "proposed_text": "Để dò hỏi danh tính người may mắn hưởng vinh dự được Lam Phù Thủy yêu, Conrad khéo léo gợi chuyện.",
+      "reason": "Cụm 'được hưởng vinh dự có tình yêu của Lam Phù Thủy' diễn đạt gượng và rườm rà; rút gọn sát gốc '青の魔女に愛される栄誉に浴する' thành 'hưởng vinh dự được Lam Phù Thủy yêu'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 8.3 (Ví dụ: \"何をやるにしても一人でやるのとは作業速度が違う\" - Gọt câu gọn gàng, tự nhiên)"
+    },
+    {
+      "id": 14,
+      "line_approx": 139,
+      "current_text": "\"Không, không hề nhé? Thản nhiên nói lời quá đáng với trẻ con, lại lập dị, vô tư lự, một tên hết thuốc chữa đấy.\"",
+      "proposed_text": "\"Không, đâu có? Thản nhiên nói lời quá đáng với trẻ con, lại lập dị, vô tư lự, một tên hết thuốc chữa đấy.\"",
+      "reason": "Tiểu từ 'nhé?' trong '\"Không, không hề nhé?\"' mang sắc thái nhí nhảnh/nũng nịu, lệch với khẩu khí cộc lốc, thẳng thừng của Lam Phù Thủy trong gốc ('いや、全然？'); đổi gọn thành '\"Không, đâu có?\"'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 145,
+      "current_text": "Câu chuyện được kể ra trong khi giấu kín cả tên lẫn chỗ ở của người bạn thân ấy, càng nghe càng mất đi vẻ gai góc, dần biến thành lời khoe người yêu.",
+      "proposed_text": "Câu chuyện giấu kín cả tên lẫn chỗ ở của người bạn thân ấy, càng nghe càng mất đi vẻ gai góc, dần biến thành lời khoe người yêu.",
+      "reason": "Cấu trúc bị động rập khuôn 'được kể ra trong khi giấu kín' (dịch bám '伏せて語られる') rườm rà và khuyết chủ thể của 'giấu kín'; cắt bỏ 'được kể ra trong khi' để câu gọn và tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh bị động hóa vô lý) | human-samples.md Mục 8.3 (Ví dụ: \"何をやるにしても一人でやるのとは作業速度が違う\" - Tinh giản cấu trúc rườm rà)"
+    },
+    {
+      "id": 16,
+      "line_approx": 147,
+      "current_text": "Một tiếng sau đó. Conrad phải nghe cả một tràng dài những lời khoe người yêu đội lốt phàn nàn, nhiều hơn cả tổng số lời anh từng nghe từ Lam Phù Thủy trong suốt một tháng trước đó.",
+      "proposed_text": "Trong một tiếng sau đó. Conrad phải nghe cả một tràng dài những lời khoe người yêu đội lốt phàn nàn, nhiều hơn cả tổng số lời anh từng nghe từ Lam Phù Thủy trong suốt một tháng trước đó.",
+      "reason": "Sai nghĩa thời gian: 'それから一時間。' chỉ khoảng thời lượng kéo dài suốt một tiếng đồng hồ Conrad phải ngồi nghe, còn 'Một tiếng sau đó.' lại mang nghĩa mốc thời gian (một tiếng sau mới bắt đầu nghe); bổ sung 'Trong' để khôi phục đúng nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch sai nghĩa từ gốc)"
+    },
+    {
+      "id": 17,
+      "line_approx": 153,
+      "current_text": "Đã nhiều lần xảy ra những tình huống tưởng chừng như suýt thất bại.",
+      "proposed_text": "Đã nhiều lần xảy ra tình huống suýt thất bại.",
+      "reason": "Bồi từ lặp nghĩa 'tưởng chừng như' chồng lên 'suýt' cùng lượng từ 'những' làm câu kéo dài thừa thãi so với gốc rất gọn ('あわや、という場面は何度もあった。'); cắt bỏ từ thừa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 18,
+      "line_approx": 165,
+      "current_text": "Những đồng đội bị ngất cũng tỉnh dậy giữa chừng, không khí bữa tiệc vốn tưởng đã lên tới cao trào ngay từ đầu phá vỡ mọi giới hạn, biến thành một cuộc tiệc tùng náo loạn hết cỡ.",
+      "proposed_text": "Những đồng đội bị ngất cũng tỉnh dậy giữa chừng, không khí bữa tiệc vốn tưởng đã lên tới cao trào ngay từ đầu nay phá vỡ mọi giới hạn, chuyển thành cảnh náo loạn hết cỡ.",
+      "reason": "Cụm '...từ đầu phá vỡ mọi giới hạn' thiếu từ chuyển mạch sau định ngữ dài khiến ranh giới vị ngữ bị dính liền, đồng thời 'không khí bữa tiệc... biến thành một cuộc tiệc tùng' vừa lặp từ 'tiệc' vừa lệch quan hệ chủ-vị; thêm 'nay' và đổi thành 'chuyển thành cảnh náo loạn hết cỡ' sát '乱痴気騒ぎに突入した'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Làm rõ ranh giới định ngữ dài và vị ngữ)"
+    },
+    {
+      "id": 19,
+      "line_approx": 169,
+      "current_text": "Anh đẩy đám đông đang nâng ly, vỗ lưng, đòi bắt tay và nài nỉ nghe kể chuyện sang cho Glenn gánh vác, bỏ lại tiếng mắng mỏ của người bạn thân sau lưng rồi đuổi theo Lam Phù Thủy.",
+      "proposed_text": "Anh đẩy đám đông đang nâng ly, vỗ lưng, đòi bắt tay và nài nỉ nghe kể chuyện sang cho Glenn lo, bỏ lại tiếng mắng chửi của người bạn thân sau lưng rồi đuổi theo Lam Phù Thủy.",
+      "reason": "Động từ 'gánh vác' quá trang trọng/nặng nề khi đi với việc tiếp đám đông dự tiệc (gốc '押し付けて任せ' chỉ là đùn sang cho lo), và '罵声' là tiếng mắng chửi lớn tiếng chứ không phải 'mắng mỏ'; hạ cấp về 'lo' và chỉnh thành 'mắng chửi'.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ | anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 20,
+      "line_approx": 171,
+      "current_text": "Dưới đêm trăng, bên bóng tòa nhà, Lam Phù Thủy đang vươn vai thật sâu để thả lỏng cơ thể, nhận ra Conrad liền tỏ vẻ ngượng nghịu.",
+      "proposed_text": "Dưới đêm trăng, bên bóng tòa nhà, Lam Phù Thủy đang vươn vai hết cỡ để thả lỏng cơ thể, nhận ra Conrad liền tỏ vẻ ngượng nghịu.",
+      "reason": "Sai kết hợp từ tiếng Việt: 'thật sâu' đi với 'hít thở', không đi với 'vươn vai'; sửa thành 'vươn vai hết cỡ' đúng nghĩa '大きく伸びをして'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 21,
+      "line_approx": 205,
+      "current_text": "Đây không phải cuộc chia ly mãi mãi. Rồi một ngày nào đó họ sẽ lại gặp nhau thôi. Dù không thể trở thành mối quan hệ đặc biệt, nhưng họ đã trở thành mối quan hệ đủ để mong chờ ngày gặp lại.",
+      "proposed_text": "Đây không phải cuộc chia ly mãi mãi. Rồi một ngày nào đó họ sẽ lại gặp nhau thôi. Họ không thể có mối quan hệ đặc biệt, nhưng đã có được mối quan hệ đủ để mong chờ ngày gặp lại.",
+      "reason": "Dịch rập khuôn '関係にはなれなかった/なれた' thành 'họ đã trở thành mối quan hệ' gây sai kết hợp chủ-vị trong tiếng Việt (người không thể trở thành mối quan hệ), đồng thời tự chêm 'Dù' tạo cặp liên từ 'Dù... nhưng...' thừa so với gốc chỉ có 'けれど'; sửa thành 'Họ không thể có mối quan hệ..., nhưng đã có được mối quan hệ...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: \"空中戦では竜の魔女に一日の長があった...\" - Cấm bồi cặp liên từ)"
+    },
+    {
+      "id": 22,
+      "line_approx": 207,
+      "current_text": "Đang lắng tai nghe tiếng bước chân xa dần, Conrad giật mình nhảy dựng lên trước người bạn đầy lông lá xuất hiện bên cạnh không một tiếng động.",
+      "proposed_text": "Đang lắng tai nghe tiếng bước chân xa dần, Conrad giật mình nhảy dựng lên khi thấy người bạn đầy lông lá xuất hiện bên cạnh không một tiếng động.",
+      "reason": "Cụm 'nhảy dựng lên trước người bạn... xuất hiện' dịch sát '～に驚いて飛び上がった' nên thiếu động từ nối tự nhiên giữa 'nhảy dựng lên' và hành động xuất hiện bất ngờ; đổi 'trước' thành 'khi thấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    }
+  ]
+}

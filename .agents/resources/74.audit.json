@@ -1,0 +1,23 @@
+{
+  "agent": "novel-editor",
+  "chapter": 74,
+  "summary": "Bản dịch Chương 74 bám sát nguyên tác tiếng Nhật, giữ đúng văn phong mộc mạc, nhịp điệu tự nhiên và tuân thủ quy chuẩn kính ngữ (-sama). Chỉ có 2 điểm nhỏ ở mức ghép từ/lặp từ word-by-word cần chỉnh nhẹ để câu tiếng Việt tự nhiên hoàn toàn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Ma pháp được mang tới Trái Đất kể từ sau thảm họa Gremlin đều được kích hoạt bằng cách đọc ma pháp ngữ. Theo Giả thuyết Sử thi Vô danh, toàn bộ các câu thần chú cần thiết để kích hoạt ma pháp đều là đoạn trích từ một thiên sử thi dài lớn duy nhất.",
+      "proposed_text": "Ma pháp được mang tới Trái Đất kể từ sau thảm họa Gremlin đều được kích hoạt bằng cách đọc ma pháp ngữ. Theo Giả thuyết Sử thi Vô danh, toàn bộ các câu thần chú cần thiết để kích hoạt ma pháp đều là đoạn trích từ một thiên sử thi đồ sộ duy nhất.",
+      "reason": "Cụm 'dài lớn' ghép word-by-word từ '長大な' nghe gượng gạo; đổi sang 'đồ sộ' cho tự nhiên và đúng nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    },
+    {
+      "id": 2,
+      "line_approx": 63,
+      "current_text": "Vẫn đi nguyên dép lê chạy ra sân sau, tôi thấy Hiyori đang đứng đó, còn con chồn tuyết thì loạng choạng vì ma lực giảm đến mức suýt ngất do kiệt ma lực.",
+      "proposed_text": "Vẫn đi nguyên dép lê chạy ra sân sau, tôi thấy Hiyori đang đứng đó, còn con chồn tuyết thì loạng choạng vì giảm ma lực đến mức suýt ngất do cạn kiệt.",
+      "reason": "Cụm 'vì ma lực giảm đến mức suýt ngất do kiệt ma lực' dịch thô từ '欠乏失神寸前の魔力減少で' bị lặp từ 'ma lực' và lủng củng; sửa thành 'vì giảm ma lực đến mức suýt ngất do cạn kiệt' để rõ nghĩa và trôi chảy.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: \"単純に強いが、強いばかりではない\" - Thoát bẫy dịch word-by-word máy móc)"
+    }
+  ]
+}

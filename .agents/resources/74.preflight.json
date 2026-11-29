@@ -1,0 +1,99 @@
+{
+  "chapter": 74,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない",
+      "ai_risk_escalation": "chẳng thấy, chẳng thể, chẳng biết",
+      "mandatory_plain_vietnamese": "không thấy, không thể, không biết",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "様",
+      "ai_risk_escalation": "đại nhân, Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "-sama, Lam Phù Thủy-sama, Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn, đúng chuẩn thiếu nữ",
+      "mandatory_plain_vietnamese": "có vẻ, kiểu như, giống",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "trên cõi đời này, cõi đời, cõi trần",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "胸",
+      "ai_risk_escalation": "cõi lòng, đến nhường này, khôn tả",
+      "mandatory_plain_vietnamese": "ngực, trước ngực, trong ngực",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "文字が小さ過ぎると魔力が文字をなぞり流れる時に流れがおかしくなり、魔力消費が異常に増えたり、魔法が不発したり、魔法文字が歪んで使えなくなったり、という不具合が起きるのだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc liệt kê nguyên nhân - kết quả và các vế liệt kê '～たり' 1:1, dùng từ vựng kỹ thuật trung tính theo Mục 8.4.",
+      "locked_vietnamese": "Nếu chữ quá nhỏ, khi ma lực chạy dọc theo nét chữ sẽ xảy ra bất thường trong dòng chảy, gây ra các trục trặc như lượng tiêu hao ma lực tăng bất thường, ma pháp không kích hoạt được, hoặc ký tự ma pháp bị biến dạng không thể dùng được nữa.",
+      "reference": "style-guide.md Mục 8.4 (Định vị tầng từ vựng kỹ thuật: 不発 ➔ không kích hoạt được, 不具合 ➔ trục trặc)"
+    },
+    {
+      "jp_sentence": "無名叙事詩に使われている言語の発展過程を解析し、原理を完全に理解できれば、地球人の発音器官に適した地球版魔法言語をゼロから作り出すのも不可能ではないかも知れない。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên 2 vế điều kiện và kết luận 1:1, bảo toàn đầy đủ thành phần ngữ pháp tiếng Việt mà không chêm liên từ nghị luận thừa.",
+      "locked_vietnamese": "Nếu phân tích quá trình phát triển của ngôn ngữ dùng trong Sử thi Vô danh và hiểu hoàn toàn nguyên lý, có lẽ việc tạo ra từ con số không một phiên bản ngôn ngữ ma pháp Trái Đất phù hợp với cơ quan phát âm của người Trái Đất cũng không phải là không thể."
+    },
+    {
+      "jp_sentence": "ヒヨリはぎこちなく言葉を繰り返し、自分と瓜二つの疑似餌の姿を瞳にいっぱいに映し、殴りかかろうと拳を振りかぶった姿勢のままフリーズした。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên chuỗi 3 mệnh đề miêu tả nối tiếp bằng dấu phẩy 1:1, tránh chêm liên từ nối dài dòng.",
+      "locked_vietnamese": "Hiyori lặp lại câu nói một cách gượng gạo, đôi mắt phản chiếu trọn vẹn dáng vẻ mồi nhử giống hệt mình, đứng đơ ra nguyên trong tư thế vung nắm đấm định lao vào đánh."
+    },
+    {
+      "jp_sentence": "俺はローブを脱いで薄着になっているヒヨリを起こさないようそっと夏用布団をかけてやり、顔にかかっていた髪をよけ、部屋のランプを消して消灯し、居間のソファでゴロ寝した。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Chuỗi thể て dài với 4 hành động liên tiếp (>80 ký tự), tách đôi ở ranh giới chuyển ý giữa chăm sóc Hiyori trong phòng và tắt đèn ra phòng khách ngủ.",
+      "locked_vietnamese": "Để không làm Hiyori đang cởi áo choàng mặc đồ mỏng tỉnh giấc, tôi khẽ đắp chiếc chăn mùa hè lên cho cô ấy rồi gạt mấy lọn tóc vương trên mặt sang một bên. Sau đó tôi tắt đèn trong phòng rồi ra nằm ngủ luôn trên ghế sofa ngoài phòng khách.",
+      "reference": "style-guide.md Mục 11.1 (Chuỗi Thể て Xâu Chuỗi Quá Dài - Chained Te-form Splitting) | human-samples.md Mục 15B.1 (Ví dụ: \"大学を卒業して就職して...\" - tách câu tại ranh giới chuyển ý lớn)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "scene_block_id": 7,
+      "jp_sentence": "最近は蜘蛛の魔女が料理に掃除に洗濯にと甘やかしてくれるので、俺はすっかり上げ膳据え膳で毎日のんびり趣味に勤しんでいた。",
+      "zero_padding_check": "Không thêm thán từ hoặc phó từ cảm xúc ngoài gốc; giữ nguyên quán dụng ngữ tương đương cho 上げ膳据え膳 (cơm bưng nước rót).",
+      "plain_verb_check": "Dùng từ đời thường 'chiều', 'thong thả', 'miệt mài', không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "36 từ VI / 57 ký tự JP (~0.63, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Bảo toàn đủ 3 việc (nấu ăn, dọn dẹp, giặt giũ), quan hệ nguyên nhân-kết quả rõ ràng và đọc trôi chảy tự nhiên.",
+      "locked_vietnamese": "Gần đây Tri Chu Phù Thủy cứ chiều tôi từ nấu ăn, dọn dẹp cho đến giặt giũ, nên tôi thành ra được cơm bưng nước rót, ngày nào cũng thong thả miệt mài với sở thích."
+    },
+    {
+      "scene_block_id": 15,
+      "jp_sentence": "「わ、私の姿を使って大利に、大利に色目を、私が大変な思いをしている間に、お前っ！　ニャンついてたのか！　ふふふふふざけるなよ！　泥棒！　泥棒ーッ！！！」",
+      "zero_padding_check": "Giữ nguyên nhịp lắp bắp và cơn tức giận bùng nổ đúng mặt chữ gốc, không tự ý thêm từ chửi thề ngoài gốc.",
+      "plain_verb_check": "Dịch ニャンついてたのか thành 'dám mèo mỡ với anh ấy hả' sát sắc thái khẩu ngữ, dùng 'Đồ ăn trộm' tự nhiên.",
+      "length_ceiling_target": "44 từ VI / 79 ký tự JP (~0.56, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Giữ đầy đủ vế đối lập và đại từ xưng hô chuẩn 'tôi - cô', kết hợp ALL CAPS cho tiếng hét cuối câu.",
+      "locked_vietnamese": "\"C-cô dùng bộ dạng của tôi để... để liếc mắt đưa tình với Oori, trong lúc tôi phải chịu bao vất vả thì cô... cô dám mèo mỡ với anh ấy hả! Đ-đ-đ-đừng có đùa nhé! Đồ ăn trộm! ĐỒ ĂN TRỘM!!!\"",
+      "reference": "style-guide.md Mục 2 (Quy Tắc Viết Hoa Toàn Bộ ALL CAPS khi hét toáng)"
+    },
+    {
+      "scene_block_id": 23,
+      "jp_sentence": "まあせっかく青の魔女様が日ノ本に御帰還あそばされた事だし、飯でも食いながら魔王の話でも聞くか。",
+      "zero_padding_check": "Không thêm từ đệm sến súa; giữ sắc thái bông đùa nhẹ nhàng của cụm kính ngữ châm chọc nhẹ.",
+      "plain_verb_check": "Dùng 'đích thân trở về', 'ăn cơm', 'nghe kể chuyện', không dùng từ cổ trang.",
+      "length_ceiling_target": "26 từ VI / 48 ký tự JP (~0.54, trong khoảng chuẩn 0.50-0.85)",
+      "semantic_completeness_check": "Giữ đúng hậu tố -sama theo Mục 9.2 và đầy đủ ý hai vế.",
+      "locked_vietnamese": "Thôi thì cũng hiếm khi Lam Phù Thủy-sama đích thân trở về đất Nhật, vừa ăn cơm vừa nghe kể chuyện Ma Vương vậy.",
+      "reference": "style-guide.md Mục 9.2 (Quy Chuẩn Kính Ngữ & Hậu Tố Tiếng Nhật: 青の魔女様 ➔ Lam Phù Thủy-sama)"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

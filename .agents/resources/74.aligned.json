@@ -1,0 +1,170 @@
+{
+  "chapter": "74",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "74　魔女の帰還",
+      "vi_text": "# Chương 74: Phù thủy trở về"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "魔法文字の勉強は難しいが、教科書代わりの厚い資料の四隅が擦り切れボロボロになる頃には「それなり」レベルにはなれた。\n\n今や俺は魔法語で自作の詩を書ける。語彙が限られるし、簡単な文法しか分からないから、難解な言い回しや情緒豊かな表現は使えない。しかし小学一年生が書く拙い作文じみたシロモノだろうが、詩は詩だ。\n\nグレムリン災害以来地球にもたらされた魔法は、全て魔法語を唱える事によって発動する。無名叙事詩仮説によれば、魔法発動に必要な呪文は全て一つの長大な叙事詩からの抜粋だ。\n\n叙事詩の抜粋が魔法的な力を持つのなら、自作の詩にも幾らかの力が宿りそうなものである。しかし、そうはいかない。\n\n幾つかのオリジナル詩をしたため、朗読してみた事で身をもって知ったのだが、魔法語そのものには魔法的な力がない。唱えて何かしらの効果を発揮するのは、無名叙事詩から抜粋された詠唱文のみ（原文の同じ内容を別の単語で表現する迂回詠唱は表記揺れのようなものだ）。オリジナルポエムを朗読してもちょっと恥ずかしくなる効果しかない。",
+      "vi_text": "Việc học ký tự ma pháp rất khó, nhưng đến lúc bốn góc của tập tài liệu dày thay sách giáo khoa đã sờn rách tả tơi, tôi cũng đạt được tới mức \"tàm tạm\".\n\nGiờ đây tôi đã có thể tự viết thơ bằng ma pháp ngữ. Vì vốn từ vựng có hạn và chỉ biết ngữ pháp đơn giản nên tôi không thể dùng những cách diễn đạt khó hiểu hay giàu cảm xúc. Nhưng dù chỉ là thứ vụng về như bài tập làm văn của học sinh lớp một đi nữa, thơ thì vẫn là thơ.\n\nMa pháp được mang tới Trái Đất kể từ sau thảm họa Gremlin đều được kích hoạt bằng cách đọc ma pháp ngữ. Theo Giả thuyết Sử thi Vô danh, toàn bộ các câu thần chú cần thiết để kích hoạt ma pháp đều là đoạn trích từ một thiên sử thi dài lớn duy nhất.\n\nNếu đoạn trích từ sử thi mang sức mạnh ma pháp, thì bài thơ tự sáng tác lẽ ra cũng phải ẩn chứa chút sức mạnh nào đó. Thế nhưng mọi chuyện lại không như vậy.\n\nSau khi viết vài bài thơ tự sáng tác rồi thử đọc thành tiếng, tôi tự mình rút ra kết luận rằng bản thân ma pháp ngữ không hề có sức mạnh ma pháp. Thứ phát huy được hiệu quả khi niệm ra chỉ có các câu niệm trích từ Sử thi Vô danh (niệm chú đường vòng diễn đạt cùng một nội dung của bản gốc bằng từ ngữ khác cũng chỉ giống như biến thể cách viết mà thôi). Đọc thơ tự sáng tác chỉ có tác dụng làm bản thân thấy hơi xấu hổ một chút thôi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "大元の無名叙事詩に魔法的な力が宿っていて、叙事詩を抜粋する事によりその力を引き出すなり借り受けるなり呼び覚ますなり参照するなりしている、という解釈の方が真実に近そうだ。\n\nただし昔大日向教授だったかヒヨリだったかが語ったように、魔法語は魔法的意味を持つ音をベースに音に意味を当てはめる形式で構築されている言語である。\n\n魔物が魔法を使う時に発する鳴き声はまさにその「魔法的意味を持つ音」であり、魔物の鳴き声は最も原始的な魔法言語であると言える。\n\n無名叙事詩は魔物の鳴き声を基礎とし、体系だった言語として高度に発展させた言葉を使い紡がれている。\n\n無名叙事詩に使われている言語の発展過程を解析し、原理を完全に理解できれば、地球人の発音器官に適した地球版魔法言語をゼロから作り出すのも不可能ではないかも知れない。",
+      "vi_text": "Cách hiểu cho rằng sức mạnh ma pháp nằm ở bản gốc Sử thi Vô danh, và việc trích dẫn sử thi là để rút ra, mượn lấy, đánh thức hay tham chiếu nguồn sức mạnh đó xem ra gần với sự thật hơn.\n\nTuy nhiên, như Giáo sư Ohinata hay Hiyori từng kể trước đây, ma pháp ngữ là một ngôn ngữ được xây dựng trên nền tảng các âm thanh mang ý nghĩa ma pháp, theo hình thức gán ý nghĩa cho âm thanh.\n\nTiếng kêu mà ma vật phát ra khi dùng ma pháp chính là thứ \"âm thanh mang ý nghĩa ma pháp\" đó, và có thể nói tiếng kêu của ma vật là ngôn ngữ ma pháp nguyên thủy nhất.\n\nSử thi Vô danh được dệt nên dựa trên nền tảng tiếng kêu của ma vật, sử dụng thứ ngôn từ đã được phát triển ở trình độ cao thành một ngôn ngữ có hệ thống.\n\nNếu phân tích quá trình phát triển của ngôn ngữ dùng trong Sử thi Vô danh và hiểu hoàn toàn nguyên lý, có lẽ việc tạo ra từ con số không một phiên bản ngôn ngữ ma pháp Trái Đất phù hợp với cơ quan phát âm của người Trái Đất cũng không phải là không thể."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "まあ、そのへんの学術的なアレコレについては魔法大学が研究を進めるだろう。\n\n俺は学者畑ではなく技術者畑の人間だから、研究そのものより研究をどう作品に活かすかの方が興味がある。\n\nここ数日は魔法文字の文字サイズや文字フォントに凝っている。\n\n魔法文字の文字サイズは、かなり幅広くデザインできる。\n\n大きさの上限は不明で、アメリカの資料によると一文字あたりの大きさを4ヤードにしたクソデカ魔法文字であっても問題無かったそうだ。",
+      "vi_text": "Mà thôi, mấy chuyện học thuật tầm đó chắc chắn Đại Học Ma Pháp sẽ tiếp tục nghiên cứu.\n\nTôi thuộc giới kỹ thuật chứ không phải giới học giả, nên so với bản thân việc nghiên cứu thì tôi hứng thú với chuyện ứng dụng kết quả nghiên cứu vào tác phẩm như thế nào hơn.\n\nMấy ngày nay tôi đang say mê với kích cỡ chữ và phông chữ của ký tự ma pháp.\n\nKích cỡ của ký tự ma pháp có thể thiết kế trong phạm vi khá rộng.\n\nGiới hạn tối đa vẫn chưa rõ, theo tài liệu của Mỹ thì ngay cả ký tự ma pháp khổng lồ với kích thước mỗi chữ lên tới 4 yard cũng không có vấn đề gì."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "一方、下限はだいたい手紙に使うぐらいの文字サイズ。それ以上小さくすると支障がある。\n\n文字が小さ過ぎると魔力が文字をなぞり流れる時に流れがおかしくなり、魔力消費が異常に増えたり、魔法が不発したり、魔法文字が歪んで使えなくなったり、という不具合が起きるのだ。\n\n俺レベルでメビウスの輪に表示されるお手本文字を精密にコピーして縮尺調整し書ければ、文字サイズ2mmまではいける。しかしそれ以上は無理だった。一文字0.1mmサイズの魔法文字彫金は、蜘蛛の魔女にテストしてもらった途端に文字がグズグズに溶け歪んで意味を成さなくなってしまった。\n\n手応え的に筆記の正確さではなく、文字の大きさそのものによる原理的限界っぽい。\n\nまあ、杖に魔法文字を刻むとしても、ただの汚れにしか見えないぐらいの小文字で刻んでも風情が無い。やはり魔法文字は魔法文字と分かる大きさで書き記してこそカッコいい。",
+      "vi_text": "Ngược lại, giới hạn tối thiểu đại khái bằng cỡ chữ dùng để viết thư. Nếu làm nhỏ hơn nữa sẽ gặp trở ngại.\n\nNếu chữ quá nhỏ, khi ma lực chạy dọc theo nét chữ sẽ xảy ra bất thường trong dòng chảy, gây ra các trục trặc như lượng tiêu hao ma lực tăng bất thường, ma pháp không kích hoạt được, hoặc ký tự ma pháp bị biến dạng không thể dùng được nữa.\n\nỞ trình độ của tôi, nếu sao chép chính xác ký tự mẫu hiển thị trên Dải Mobius rồi điều chỉnh tỷ lệ để viết thì vẫn xuống được tới cỡ chữ 2mm. Nhưng nhỏ hơn nữa thì chịu. Khi tôi thử chạm khắc kim loại ký tự ma pháp cỡ 0.1mm mỗi chữ, vừa nhờ Tri Chu Phù Thủy kiểm tra thử thì chữ lập tức tan chảy biến dạng nhòe nhoẹt rồi mất hết ý nghĩa.\n\nTheo cảm nhận thì đây có vẻ là giới hạn về mặt nguyên lý do bản thân kích thước chữ quyết định, chứ không phải do độ chính xác khi viết.\n\nMà dù có khắc ký tự ma pháp lên trượng đi nữa, nếu khắc bằng cỡ chữ nhỏ xíu nhìn như vết bẩn thì cũng mất hết nét đẹp. Quả nhiên ký tự ma pháp phải viết ở kích thước đủ để nhận ra đó là ký tự ma pháp thì mới ngầu được."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "そうして魔法文字で遊びながら勉強を続けていたある日の晩の事だ。\n\n最近は蜘蛛の魔女が料理に掃除に洗濯にと甘やかしてくれるので、俺はすっかり上げ膳据え膳で毎日のんびり趣味に勤しんでいた。\n\n蜘蛛の魔女は惚れ惚れする立派で見事な体格をしているので、悲しい事に俺の家の中に入れない。\n\nだが、擬似餌は入れる。\n\n擬似餌は基本的に青梅市で0933や蜘蛛の魔女に用事がある人々への受付対応をしているのだが、早朝の出勤前と夜の退勤後にせっせと俺の世話をしてくれた。",
+      "vi_text": "Chuyện xảy ra vào buổi tối một ngày nọ khi tôi vẫn đang vừa nghịch vừa học ký tự ma pháp như thế.\n\nGần đây Tri Chu Phù Thủy cứ chiều tôi từ nấu ăn, dọn dẹp cho đến giặt giũ, nên tôi thành ra được cơm bưng nước rót, ngày nào cũng thong thả miệt mài với sở thích.\n\nTri Chu Phù Thủy sở hữu thân hình to lớn đầy uy lực đến mức phải ngắm nhìn, nên đáng tiếc là cô ấy không vào trong nhà tôi được.\n\nNhưng mồi nhử thì vào được.\n\nBình thường mồi nhử phụ trách tiếp nhận những người có việc tìm 0933 hay Tri Chu Phù Thủy tại thành phố Ome, nhưng sáng sớm trước giờ đi làm và tối sau khi tan ca đều cần mẫn qua chăm lo cho tôi."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "ヒヨリの髪色髪型違いの姿でエプロンをつけ台所に立ち味噌汁を作る擬似餌の後ろ姿を見ていると、まるで家政婦さんを雇ったような気分になる。\n\nグレムリン災害前に家事代行サービスが流行っていたわけだ。たかが家事のために赤の他人を家に入れるなんてゴキブリを入れるより理解できなかったが、なるほど気心の知れた友人に助けてもらう分には快適である。\n\n家の中に漂う焼き魚の良い匂いを嗅ぎながら魔法文字を組み込んだ試作魔法杖の柄を削っていると、真っ暗な窓の外に二条の黄金が降り落ちるのが見えた。\n\n「お？　……おお！？　ヒヨリと教授だ！」\n\n俺は削りかけの杖の柄を作業台に置き、裏庭に飛び出した。",
+      "vi_text": "Nhìn bóng lưng mồi nhử trong bộ dạng khác màu tóc và kiểu tóc của Hiyori, đeo tạp dề đứng trong bếp nấu súp miso, tôi có cảm giác cứ như mình vừa thuê được cô giúp việc vậy.\n\nThảo nào trước thảm họa Gremlin dịch vụ giúp việc gia đình lại thịnh hành đến thế. Hồi trước tôi thấy việc cho người xa lạ vào nhà chỉ để làm việc nhà còn khó hiểu hơn cả việc rước gián vào nhà, nhưng quả nhiên được người bạn hiểu ý giúp đỡ thì lại rất thoải mái.\n\nTrong lúc vừa ngửi mùi cá nướng thơm phức lan tỏa trong nhà vừa gọt cán cho cây trượng phép thử nghiệm có lồng ký tự ma pháp, tôi thấy bên ngoài khung cửa sổ tối om có hai vệt sáng vàng rực lao xuống.\n\n\"Ồ? ...Ồ!? Là Hiyori với Giáo sư kìa!\"\n\nTôi đặt cán trượng đang gọt dở xuống bàn làm việc rồi lao vội ra sân sau."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "スリッパのまま裏庭に出ると、そこにはヒヨリが立っていて、オコジョが欠乏失神寸前の魔力減少でフラフラしていた。\n\n俺が二人を見て何か一言言う前に、ヒヨリは満面の笑みで抱き着いてきた。\n\n「大利！！」\n\n「おあ？　おお。久しぶり、髪ちょっと伸びたなあ」\n\nかなりキツく抱きしめてきたが、なんだか痛いと文句を言う雰囲気でも無かったので、背中をポンポン叩いてやる。",
+      "vi_text": "Vẫn đi nguyên dép lê chạy ra sân sau, tôi thấy Hiyori đang đứng đó, còn con chồn tuyết thì loạng choạng vì ma lực giảm đến mức suýt ngất do kiệt ma lực.\n\nTrước khi tôi kịp nhìn hai người mà nói câu nào, Hiyori đã nở nụ cười rạng rỡ lao tới ôm chầm lấy tôi.\n\n\"Oori!!\"\n\n\"Oái? Ừ. Lâu rồi không gặp, tóc cô dài ra chút rồi nhỉ.\"\n\nCô ấy ôm chặt đến mức hơi đau, nhưng bầu không khí lúc này cũng không hợp để than vãn, nên tôi chỉ vỗ nhẹ lên lưng cô ấy."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "四カ月とか五カ月とか、それぐらい会わなかっただけで大袈裟過ぎる。感情をオーバーに表してくるのはアメリカ気質が移ったせいかも知れない。\n\nヒヨリの長い黒髪を手で梳いていると、ぐりぐり胸に顔を押しつけてきていたヒヨリがピタリと止まった。\n\n顔を離し、能面のような無表情で俺の胸元をじっと見る。\n\nえ？　なに？　どういう感情？　怖いんですけど。\n\n「ヒヨリ、仮面仮面。仮面被ってくれ。怖い」",
+      "vi_text": "Mới có bốn hay năm tháng không gặp mà đã làm quá lên thế rồi. Việc bộc lộ cảm xúc thái quá như vậy có khi là do lây tính cách kiểu Mỹ cũng nên.\n\nKhi tôi đang đưa tay vuốt mái tóc đen dài của Hiyori, cô ấy đang dụi mặt vào ngực tôi bỗng dưng khựng lại.\n\nCô ấy rời mặt ra, nhìn chằm chằm vào trước ngực tôi với vẻ mặt vô cảm như mặt nạ kịch Noh.\n\nƠ? Gì thế? Cảm xúc kiểu gì đây? Đáng sợ quá đấy.\n\n\"Hiyori, mặt nạ, mặt nạ. Đeo mặt nạ vào đi. Đáng sợ quá.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "「おい。この首飾りはどうした？　潮の香り、人魚の魔女の鱗、金髪の髪で編んだ紐……おいッ！　蜘蛛の魔女！　出てこい説明しろ！　これはどういう事だ！？」\n\nヒヨリが怒鳴り散らすと、家の中でガタガタッと食器を落としたような音がする。\n\nヒヨリは俺の手をガッチリ掴んでほとんど引きずりながらずんずん家に入っていき、エプロンを脱ぎコソコソ窓から逃げようとしている疑似餌を見つけた。\n\n「はあ？　大利がもう一人……？　じゃない！　疑似餌！？　私の顔の！？　はあ？　なん……はあああああ！？　おおおおおおおおまっ、お前っ！」\n\n「ま、待って青の魔女。説明させて。落ち着いて……」",
+      "vi_text": "\"Này. Sợi dây chuyền này là sao? Mùi nước biển, vảy của Nhân Ngư Phù Thủy, dây bện từ tóc vàng... Này! Tri Chu Phù Thủy! Ra đây giải thích đi! Chuyện này là thế nào?!\"\n\nHiyori vừa gào lên thì trong nhà vang ra tiếng lạch cạch như làm rơi bát đĩa.\n\nHiyori nắm chặt tay tôi gần như kéo xềnh xệch xông thẳng vào trong nhà, rồi bắt gặp mồi nhử đang cởi tạp dề lén lút định trèo qua cửa sổ trốn đi.\n\n\"Hả? Có thêm một Oori nữa...? Không phải! Mồi nhử?! Mang gương mặt của tôi?! Hả? Cái... HẢẢẢẢẢ?! C-c-cô!!\"\n\n\"Ch-chờ đã Lam Phù Thủy. Để tôi giải thích. Bình tĩnh lại nào...\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "「わ、私の姿を使って大利に、大利に色目を、私が大変な思いをしている間に、お前っ！　ニャンついてたのか！　ふふふふふざけるなよ！　泥棒！　泥棒ーッ！！！」\n\n錯乱したヒヨリは金切声を上げ疑似餌を殴りつける。鋼鉄以上の強度を誇る疑似餌に一発でヒビが入った。ヒェッ、馬鹿力！\n\n疑似餌は尻もちをつき、蜘蛛っぽい動きでカサカサ後ずさりしながら懇願する。\n\n「わー！　待って待って！　聞いて！　あの、私の頼み方も悪かったんだけどね？　理由があるの……！」\n\n「あ゛あ！？　言い訳があるのか！？　言ってみろ！　このふざけた疑似餌をぶち壊すのはその遺言を聞いてからにしてやる！！」",
+      "vi_text": "\"C-cô dùng bộ dạng của tôi để... để liếc mắt đưa tình với Oori, trong lúc tôi phải chịu bao vất vả thì cô... cô dám mèo mỡ với anh ấy hả! Đ-đ-đ-đừng có đùa nhé! Đồ ăn trộm! ĐỒ ĂN TRỘM!!!\"\n\nHiyori phát cuồng hét chói tai rồi đấm thẳng vào mồi nhử. Mồi nhử vốn cứng hơn cả thép thế mà chỉ một đấm đã nứt toác. Eo ôi, sức trâu thật!\n\nMồi nhử ngã phịch xuống sàn, vừa lùi lại sột soạt bằng dáng vẻ giống nhện vừa cầu xin.\n\n\"Á! Chờ đã chờ đã! Nghe tôi nói đã! Ờ thì, cách tôi nhờ vả cũng có phần không phải thật đấy, nhưng mà có lý do cả...!\"\n\n\"HẢ?! Cô còn có lý do để biện minh sao?! Nói thử xem nào! Tôi sẽ nghe nốt lời trối đó rồi mới đập nát cái mồi nhử láo toét này!!\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "「あのね、疑似餌の見た目が怖いから、大利に頼んだの……怖がられない見た目に彫刻して変えてって。そしたら大利は『任せろ世界一の美少女にする』って言ってくれてね？　こうなったの……」\n\n「よし遺言は――――遺言、は…………。ん？？？」\n\n「大利が考える、世界一の美少女の彫刻がコレなの。下心があってこうした訳じゃないんだよ。吸血に誓って……」\n\n「せかいいちの……びしょうじょ……？」\n\nヒヨリはぎこちなく言葉を繰り返し、自分と瓜二つの疑似餌の姿を瞳にいっぱいに映し、殴りかかろうと拳を振りかぶった姿勢のままフリーズした。凍結耐性あるのにな。",
+      "vi_text": "\"Là thế này, vì vẻ ngoài của mồi nhử trông đáng sợ quá nên tôi mới nhờ Oori... điêu khắc sửa lại thành dáng vẻ không bị người ta sợ nữa. Thế là Oori bảo tôi 'Cứ để tôi lo, tôi sẽ làm thành thiếu nữ đẹp nhất thế giới' đấy? Rồi thành ra thế này...\"\n\n\"Được rồi, lời trối là... lời trối, là... Ừm???\"\n\n\"Bức tượng thiếu nữ đẹp nhất thế giới trong mắt Oori chính là cái này đấy. Tôi không hề có ý đồ xấu xa nào khi làm thế đâu. Thề trên danh nghĩa Hấp Huyết luôn...\"\n\n\"Thiếu nữ... đẹp nhất thế giới...?\"\n\nHiyori lặp lại câu nói một cách gượng gạo, đôi mắt phản chiếu trọn vẹn dáng vẻ mồi nhử giống hệt mình, đứng đơ ra nguyên trong tư thế vung nắm đấm định lao vào đánh. Dù rõ ràng cô ấy có khả năng kháng đóng băng mà nhỉ."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "奥多摩に降臨した破壊神が鎮められたので、俺は手を掴んでいるヒヨリの指を一本一本ひっぺがし、疑似餌とヒヨリを横から眺める。\n\n顎に手を当てじっくり観察すると、やっぱり似ている。\n\nむむむ。\n\n昔から顔の良い女はみんな同じに見えて区別が付かなかったが、俺も美的センスが磨かれこのへんの見分けがついてきたという事か。職人として誇らしい。\n\n「えっと、青の魔女聞こえてる？　先月洪水の時に人魚の魔女が迷い込んできて、酷い怪我してたから大利が緊急手術したの……」",
+      "vi_text": "Thần hủy diệt giáng lâm xuống Okutama cuối cùng cũng dịu xuống, nên tôi gỡ từng ngón tay của Hiyori đang bấu chặt tay mình ra, rồi đứng từ bên cạnh ngắm nhìn mồi nhử và Hiyori.\n\nTôi đưa tay lên cằm quan sát kỹ càng, quả nhiên giống thật.\n\nHmm.\n\nTừ xưa đến nay tôi nhìn phụ nữ xinh đẹp đều thấy na ná nhau không phân biệt nổi, nhưng xem ra gu thẩm mỹ của tôi cũng được mài giũa để bắt đầu phân biệt được mấy nét này rồi đấy chứ. Với tư cách một người thợ, tôi thấy thật tự hào.\n\n\"Ờm, Lam Phù Thủy có nghe tôi nói không? Hồi lũ lụt tháng trước Nhân Ngư Phù Thủy bị lạc tới đây, vì cô ấy bị thương nặng nên Oori đã phẫu thuật cấp cứu cho cô ấy...\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "「…………」\n\n「首飾りはそのお礼に貰っただけで、他に何も無かったよ。これも吸血に誓って本当」\n\n「…………」\n\n「ねぇ、大丈夫……？　何か言って……？」\n\n「せかいいちのびしょうじょ」",
+      "vi_text": "\"...\"\n\n\"Sợi dây chuyền chỉ là quà cảm ơn nhận được từ chuyện đó thôi, ngoài ra không có gì khác đâu. Chuyện này cũng thề trên danh nghĩa Hấp Huyết là thật đấy.\"\n\n\"...\"\n\n\"Này, cô ổn không...? Nói gì đi chứ...?\"\n\n\"Thiếu nữ đẹp nhất thế giới.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "「ああ……青の魔女が壊れちゃった……」\n\n疑似餌がヒヨリの頬をつつくが、反応が無い。\n\n俺は腕組みして頷いた。そうなんだよな、ヒヨリは時々こうやって故障するのだ。変な女だよ。\n\n「なんかな、褒めると時々こうなるんだよな。褒めなくてもこうなるから法則性は不明だ」\n\n「嘘つき……褒めてるつもりなくても褒めてるんだよ、それは。私は疑似餌で裏庭でフラフラしてた大日向教授を街まで届けるから。二人はごゆっくり……」",
+      "vi_text": "\"Ôi... Lam Phù Thủy hỏng mất rồi...\"\n\nMồi nhử chọc chọc vào má Hiyori, nhưng không thấy phản ứng gì.\n\nTôi khoanh tay gật đầu. Đúng thế đấy, Hiyori thỉnh thoảng lại bị trục trặc kiểu này. Đúng là cô gái kỳ lạ.\n\n\"Kiểu như cứ khen là thỉnh thoảng cô ấy lại thành ra thế này đấy. Mà không khen cũng bị nên tôi cũng không rõ quy luật là gì nữa.\"\n\n\"Đồ nói dối... Dù anh không cố ý khen nhưng thực ra là đang khen đấy. Tôi sẽ dùng mồi nhử đưa Giáo sư Ohinata đang loạng choạng ngoài sân sau về lại thành phố. Hai người cứ tự nhiên nhé...\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "疑似餌はそっと裏口から出て行った。\n\nそれを見送り、首を捻る。ごゆっくりって言われてもなあ。\n\nまあせっかく青の魔女様が日ノ本に御帰還あそばされた事だし、飯でも食いながら魔王の話でも聞くか。勝って帰ってきたのは聞かなくても分かるが、どう勝ったのかまでは聞かないと分からないからな。\n\n「ヒヨリ、飯食ってくだろ？　おーい、ヒヨリ？」\n\n「ん……ああ、私は世界一の美少女ヒヨリだ。どうした？」",
+      "vi_text": "Mồi nhử khẽ đi ra ngoài qua cửa sau.\n\nTôi nhìn theo bóng lưng đó mà nghiêng đầu khó hiểu. Bảo cứ tự nhiên thì biết tự nhiên kiểu gì chứ.\n\nThôi thì cũng hiếm khi Lam Phù Thủy-sama đích thân trở về đất Nhật, vừa ăn cơm vừa nghe kể chuyện Ma Vương vậy. Dù không cần hỏi cũng biết cô ấy đã thắng rồi trở về, nhưng thắng bằng cách nào thì phải hỏi mới biết được.\n\n\"Hiyori, ăn cơm chứ? Này, Hiyori?\"\n\n\"Ừm... à, tôi là thiếu nữ đẹp nhất thế giới Hiyori đây. Có chuyện gì thế?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "「お、再起した。いやしてねぇなお前がどうした？　空は青いみたいな事言って」\n\n言語野イカれちまったのか？　嫌だぞ、ヒヨリの頭を手術するのは。\n\n俺はほぼ完成していた蜘蛛の魔女お手製の夕食に仕上げの味付けをして、久しぶりに二人で夕食を食べた。\n\nしかし、魔王についていくら話を振っても上の空で、妙にモジモジして落ち着かない様子だ。\n\n話にならないので、飯を食ってから休んでいるように言い、俺は一番風呂を浴びてタオルで髪を拭きながら戻る。",
+      "vi_text": "\"Ồ, khởi động lại rồi à. Không, chưa ổn đâu, cô bị làm sao thế? Lại còn nói mấy câu kiểu bầu trời màu xanh nữa.\"\n\nVùng ngôn ngữ bị hỏng rồi sao? Tôi không muốn phải phẫu thuật đầu cho Hiyori đâu nhé.\n\nTôi nêm nếm hoàn thiện nốt bữa tối do chính tay Tri Chu Phù Thủy làm vốn đã gần xong, rồi lâu lắm rồi hai chúng tôi mới ngồi ăn tối cùng nhau.\n\nThế nhưng, dù tôi có gợi chuyện về Ma Vương thế nào cô ấy cũng cứ ngẩn ngơ, lại còn cựa quậy lúng túng một cách kỳ lạ như không ngồi yên được.\n\nThấy không nói chuyện được gì, tôi bảo cô ấy ăn xong cứ nghỉ ngơi đi, còn mình thì đi tắm trước rồi vừa dùng khăn lau tóc vừa quay lại."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "そしてヒヨリに二番風呂許可を出そうとすると、お疲れの魔女様は俺のベッドを占領して眠ってしまっていた。\n\n「すぅすぅ」\n\n「…………？」\n\nなんだか寝息が変だ。規則正しすぎるというか、強張った感じがするというか。\n\nよく分からんが、寝ているところを叩き起こし風呂に入らせるのも忍びない。",
+      "vi_text": "Đến lúc định bảo Hiyori đi tắm lượt sau thì Phù Thủy-sama mệt mỏi đã chiếm trọn giường tôi mà ngủ thiếp đi mất rồi.\n\n\"Suu... suu...\"\n\n\"...\"\n\nNghe tiếng thở khi ngủ sao cứ là lạ. Phải nói là đều đặn quá mức, hay là có cảm giác gồng cứng thế nào ấy.\n\nCũng không rõ lắm, nhưng đánh thức người đang ngủ dậy bắt đi tắm thì cũng tội."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 183,
+      "jp_text": "きっと魔王をぶっ倒して疲れているのだろう。\n\n仕方ない、今日はベッドを譲って寝かせてやろう。俺は気を遣える男だからな。\n\n俺はローブを脱いで薄着になっているヒヨリを起こさないようそっと夏用布団をかけてやり、顔にかかっていた髪をよけ、部屋のランプを消して消灯し、居間のソファでゴロ寝した。\n\n数カ月会わなかったせいか、今までもヒヨリが泊まった事はあったはずなのに、なんだか胸がざわざわする。不思議とベッドで寝ているヒヨリの事が気にかかる。\n\n俺は目をキツく閉じ、もやもやしたよく分からないイメージを振り払った。\n\nおやすみ、ヒヨリ。明日は魔王の話を聞かせてくれよな。",
+      "vi_text": "Chắc là đánh bại Ma Vương xong nên mệt lử rồi.\n\nĐành chịu thôi, hôm nay nhường giường cho cô ấy ngủ vậy. Vì tôi là người đàn ông biết quan tâm mà.\n\nĐể không làm Hiyori đang cởi áo choàng mặc đồ mỏng tỉnh giấc, tôi khẽ đắp chiếc chăn mùa hè lên cho cô ấy rồi gạt mấy lọn tóc vương trên mặt sang một bên. Sau đó tôi tắt đèn trong phòng rồi ra nằm ngủ luôn trên ghế sofa ngoài phòng khách.\n\nKhông biết có phải do mấy tháng không gặp nhau hay không, rõ ràng trước đây Hiyori cũng từng ngủ lại rồi mà sao trong ngực cứ thấy xôn xao lạ lùng. Thật kỳ lạ là tôi cứ bận tâm mãi về Hiyori đang ngủ trên giường.\n\nTôi nhắm chặt mắt lại, gạt bỏ những hình ảnh mông lung khó hiểu đó ra khỏi đầu.\n\nChúc ngủ ngon, Hiyori. Ngày mai nhớ kể cho tôi nghe chuyện về Ma Vương đấy nhé."
+    }
+  ]
+}

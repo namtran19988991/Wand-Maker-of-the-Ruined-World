@@ -49,7 +49,7 @@
     },
     "syntactic_rhythm_locks": {
       "type": "array",
-      "description": "Danh sách các câu văn khóa nhịp cú pháp (ngưỡng 2 - 4 - 6) nhằm triệt tiêu việc tự ý chèn cặp liên từ và kiểm soát 3 ngoại lệ cấu trúc đặc thù",
+      "description": "Danh sách câu khóa nhịp cú pháp (ngưỡng 2 - 4 - 6), gồm câu giữ nhịp gốc và câu cần đổi cú pháp theo Mục 11",
       "minItems": 1,
       "items": {
         "type": "object",
@@ -62,7 +62,7 @@
         "properties": {
           "jp_sentence": {
             "type": "string",
-            "description": "Câu văn tiếng Nhật gốc cần khóa nhịp cú pháp"
+            "description": "Câu tiếng Nhật gốc cần khóa nhịp hoặc các câu gốc liên tiếp nếu bản dịch gộp câu"
           },
           "lock_type": {
             "type": "string",
@@ -70,11 +70,11 @@
               "clause_parity_lock",
               "special_structure_exception"
             ],
-            "description": "Loại khóa: 'clause_parity_lock' (khóa nguyên số mệnh đề 1:1, cấm bồi liên từ) hoặc 'special_structure_exception' (3 ngoại lệ Mục 11)"
+            "description": "'clause_parity_lock' nếu giữ nhịp gốc, 'special_structure_exception' nếu cần đổi cú pháp theo Mục 11"
           },
           "syntax_rationale": {
             "type": "string",
-            "description": "Giải thích lý do cú pháp: Vì sao khóa 1:1 (câu trần thuật mộc mạc) hoặc lý do được phép đổi nhịp/tách câu theo Mục 11"
+            "description": "Nêu lý do giữ nhịp gốc hoặc chỉ ra chỗ vướng trong bản Việt và cách điều chỉnh theo Mục 11"
           },
           "locked_vietnamese": {
             "type": "string",
@@ -108,7 +108,7 @@
           },
           "jp_sentence": {
             "type": "string",
-            "description": "Câu văn tiếng Nhật gốc cần phẫu thuật"
+            "description": "Câu Nhật cần đối chiếu kỹ hoặc các câu gốc liền nhau nếu bản dịch gộp câu"
           },
           "zero_padding_check": {
             "type": "string",
@@ -120,11 +120,11 @@
           },
           "length_ceiling_target": {
             "type": "string",
-            "description": "Khoảng neo dung lượng tham chiếu: Ước lượng tỷ lệ từ VI / ký tự JP trong khoảng chuẩn (0.50-0.85)"
+            "description": "Ước lượng tỷ lệ từ Việt trên ký tự Nhật để đối chiếu. Khoảng tham chiếu 0.50–0.85."
           },
           "semantic_completeness_check": {
             "type": "string",
-            "description": "Bắt buộc từ Chương 71+: Xác nhận câu khóa bảo toàn đủ sắc thái từ gốc, đủ từ nối ngữ pháp tiếng Việt và đọc tự nhiên khi đứng riêng (không nén chữ gãy nghĩa)"
+            "description": "Bắt buộc từ chương 71. Xác nhận câu khóa đủ nghĩa, đúng sắc thái và đọc tự nhiên trong cả đoạn, với những thành phần ngữ pháp tiếng Việt cần thiết."
           },
           "locked_vietnamese": {
             "type": "string",

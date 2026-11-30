@@ -164,7 +164,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                 if not ref:
                     errors.append(
                         f"Khóa cú pháp #{idx} (special_structure_exception): Bắt buộc phải có trường 'reference' "
-                        f"dẫn chiếu rõ 'style-guide.md Mục 11.x' và/hoặc 'human-samples.md Mục X.Y' (tương tự audit.json)."
+                        f"dẫn chiếu 'style-guide.md Mục 11' hoặc mục cụ thể đã dùng trong cẩm nang hoặc bài mẫu."
                     )
                     missing_ref_reported = True
             else:

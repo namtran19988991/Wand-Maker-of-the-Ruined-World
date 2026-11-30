@@ -433,7 +433,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
             warnings.append((
                 prop_id, line_approx,
                 f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
-                "Theo Quy tắc Độ dài 2 Nhánh, đề xuất cho Trụ cột 2-5 phải ngắn hơn hoặc bằng bản gốc; chỉ được dài hơn khi sửa lỗi Trụ cột 1 (sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp)."
+                "Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng bản Việt hiện tại. Đề xuất sửa nghĩa hoặc cú pháp thuộc Trụ cột 1 có thể dài hơn khi cần."
             ))
 
         # 3. Kiểm tra Length Ceiling trên đoạn sau khi áp dụng proposed_text
@@ -447,7 +447,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
                     warnings.append((
                         prop_id, line_approx,
                         f"Length Ceiling sau đề xuất tại {loc} = {ratio:.2f} (vượt {LENGTH_CEILING_THRESHOLD:.2f})",
-                        "Câu sau khi sửa vẫn dài hơn trần dung lượng so với câu JP gốc; kiểm tra xem còn từ thừa cần cắt bỏ không."
+                        "Đối chiếu với bản Nhật để rà từ thừa hoặc phần giải nghĩa thêm. Giữ cách diễn đạt đã đủ nghĩa và tự nhiên."
                     ))
 
     print("=" * 80)
@@ -553,7 +553,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
-                "Cờ rà soát bôi chữ: kiểm tra xem có đang thêm trạng từ, tính từ hoặc giải nghĩa ngầm không (giữ nguyên nếu câu nhiều chữ Hán/thuật ngữ và không có từ đệm)."
+                "Đối chiếu với bản Nhật để rà từ bồi hoặc phần giải nghĩa thêm. Giữ cách diễn đạt đã đủ nghĩa và tự nhiên."
             ))
         elif b_id != 0 and jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(ratio, 2) < LENGTH_FLOOR_THRESHOLD:
             warnings.append((

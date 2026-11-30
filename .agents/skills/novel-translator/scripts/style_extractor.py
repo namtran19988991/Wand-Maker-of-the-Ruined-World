@@ -4,7 +4,7 @@
 Style Extractor Script - Novel Translator
 Công cụ tra cứu và trích xuất chi tiết các mục quy chuẩn văn phong từ style-guide.md.
 Hỗ trợ:
-- Xem danh mục Bảng Chỉ Mục 10 Quy Chuẩn Văn Phong (--list / -l)
+- Xem bảng chỉ mục quy chuẩn văn phong (--list / -l)
 - Trích xuất chi tiết theo số hiệu Mục (ví dụ: python style_extractor.py 8 10 hoặc -s 8 10)
 """
 
@@ -40,7 +40,7 @@ STYLE_SUMMARIES = {
     8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'.",
     10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
-    11: "Khóa nhịp câu 1:1 mặc định; chỉ cho phép đổi nhịp/tách câu ở 3 cấu trúc đặc thù (chuỗi Te, mệnh đề bổ ngữ dài, câu cụt đanh thép)."
+    11: "Giữ nhịp gốc khi bản Việt đã thuận. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi bám cú pháp Nhật làm câu gượng hay mơ hồ."
 }
 
 
@@ -77,7 +77,7 @@ def parse_style_sections(content: str):
 
 def print_style_index(sections: dict):
     print("=" * 95)
-    print("📋 BẢNG CHỈ MỤC 10 QUY CHUẨN VĂN PHONG CHI TIẾT (STYLE GUIDE INDEX)")
+    print("📋 BẢNG CHỈ MỤC QUY CHUẨN VĂN PHONG CHI TIẾT (STYLE GUIDE INDEX)")
     print("=" * 95)
     for num, sec in sorted(sections.items()):
         print(f"\n🏷️  {sec['title']}")

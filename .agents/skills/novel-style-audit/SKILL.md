@@ -71,7 +71,7 @@ flowchart TD
 ### Bước 2: Đọc Hiểu Đơn Ngữ & Phẫu Thuật Song Ngữ (2-Track Audit Drill)
 
 1. **Nạp bộ chuẩn cú pháp Audit (CHỈ chạy khi gặp câu nghi vấn):**
-   - **Điều kiện gọi:** Chỉ chạy khi gặp câu nghi ngờ vi phạm **Trụ cột 1** (*lủng củng ngữ pháp tiếng Việt, bổ ngữ nhánh trái dài, chuỗi `て`, word-by-word sai nghĩa*) hoặc nghi ngờ **bồi cặp liên từ làm lệch nhịp 1:1** (Trụ cột 2). Nếu chương không có các câu nghi vấn này ➔ **bỏ qua bước này**.
+   - Chạy khi bản Việt có câu gượng, mơ hồ, sai điểm ngắt hoặc lệch giọng vì bồi liên từ. Dùng tiêu chí ở Mục 11 cho cả cấu trúc ngoài ví dụ.
    - **Lệnh gọi (chế độ Zero-Bleed):**
      ```bash
      python -B .agents/skills/novel-translator/scripts/sample_extractor.py --audit
@@ -80,15 +80,15 @@ flowchart TD
 
 2. **Thực hiện quy trình đối chiếu trong `<thought>` cho từng đoạn nghi vấn:**
    - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
-   - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`):** Đếm số mệnh đề, xác định đơn vị nghĩa cụm từ, cấp độ từ vựng và sắc thái gốc.
-   - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`):** Đối chiếu theo **5 Trụ cột** và chốt chặn phân biệt tại `references/style-audit-rubric.md` để chỉ rõ lỗi sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối, từ thừa, giải nghĩa ngầm, từ nâng cấp Hán-Việt, hoặc từ láy tu từ/thành ngữ tự bịa. Chỉ bỏ qua (`No False-Positive Edits`) khi câu vừa khớp nghĩa gốc vừa đọc tự nhiên hoàn toàn bằng tiếng Việt.
-   - **Bước 2.3 — Chốt `proposed_text` theo Quy tắc 2 Nhánh (`[Chốt proposed_text]`):** Với lỗi Trụ cột 2–5, cắt bỏ phần thừa và hạ cấp từ vựng về mức phổ thông; với lỗi Trụ cột 1, khôi phục trọn nghĩa, sắc thái gốc và từ chức năng tiếng Việt bắt buộc.
+   - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`)** xác định từng ý, chủ thể, quan hệ giữa các vế, điểm nhấn và sắc thái. Đối chiếu đủ các câu gốc liên quan nếu đề xuất gộp hoặc tách câu.
+   - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`)** theo 5 Trụ cột tại `references/style-audit-rubric.md`. Xét cả câu và các câu liền kề trong đoạn. Giữ bản Việt đã đúng nghĩa và tự nhiên trong mạch. Nếu câu đứng riêng đã ổn nhưng làm đoạn lặp hoặc ngắt mạch, chỉ ra chỗ vướng trước khi đề xuất sửa.
+   - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Với lỗi cú pháp thuộc Trụ cột 1, có thể tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Nêu chỗ vướng cụ thể và kiểm lại nghĩa, giọng và quan hệ giữa các vế.
 
 3. **Rà soát nhanh trong `<thought>` trước khi xuất JSON:**
-   - Độ dài `proposed_text`: với Trụ cột 2–5 bắt buộc ngắn hơn hoặc bằng `current_text`; với Trụ cột 1 (sửa sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp) **được phép dài hơn `current_text`** trong khoảng dung lượng tự nhiên (`<= 0.88`, không chêm từ bồi).
+   - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
    - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` đúng quy chuẩn tại `references/style-audit-rubric.md`. Riêng đối với **Trụ cột 1** (hoặc khóa nhịp 1:1) có đối chiếu `sample_extractor.py`, bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** nhận được từ script, kết hợp với đầu mục `style-guide.md Mục 11` hoặc `anti-ai-guide.md: Bảng 1` vào trường `reference`.
+   - Điền `reason` và `reference` theo rubric. Dẫn Mục 11 khi sửa cú pháp và ghi chỉ mục ví dụ nếu đã dùng bài mẫu cụ thể.
 
 ---
 
@@ -100,5 +100,5 @@ flowchart TD
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
-   Nếu có `Proposal #X` vi phạm từ cấm hoặc cấu trúc, dùng `write_file` sửa lại trực tiếp trong `.audit.json` và chạy lại lệnh `--audit` cho tới khi đạt `✅ [SUCCESS] 0 lỗi!`.
+   Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt. Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
 4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` theo đúng hợp đồng đầu ra tại `novel-editor.md`.

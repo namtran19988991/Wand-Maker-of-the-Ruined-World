@@ -16,8 +16,8 @@
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực) |
 | **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
-| **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp câu trần thuật trực diện 1:1, ưu tiên động từ đơn rõ nghĩa và câu cụt dứt khoát. | Mục 12, 15 (Ngắt câu cụt đanh thép; Chốt chặn khóa nhịp trần thuật & Ngoại lệ) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Nhận diện 3 cấu trúc đặc thù được phép đổi nhịp và chốt chặn CẤM ĐỔI NHỊP ở câu trần thuật hành động. | Mục 1, 4, 12, 15, 17, 19 (Đảo mệnh đề; Tách chuỗi thể Te; Ngắt câu cụt; Chốt chặn khóa nhịp; Chuẩn hóa cấu trúc giải thích; Chuyển hóa cấu trúc tự sự) |
+| **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 11 khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích và tự sự) |
 
 ---
 
@@ -169,11 +169,11 @@
 
 ---
 
-## 15. Chuẩn Hóa Cấu Trúc, Nhận Diện 3 Ngoại Lệ & Chốt Chặn Khóa Nhịp Trần Thuật (Chương 48)
+## 15. Giữ nhịp trần thuật và điều chỉnh cú pháp (Chương 48)
 
-*Phân cảnh đối chiếu trực tiếp giữa trường hợp BẮT BUỘC KHÓA NHỊP 1:1 (câu trần thuật giao chiến) và 3 trường hợp ĐƯỢC PHÉP ĐIỀU CHỈNH NHỊP để thoát dịch máy.*
+*Mục 15A minh họa câu giao chiến đã tự nhiên trong đoạn khi giữ nhịp gốc. Mục 15B minh họa ba cách sửa khi bản Việt bị vướng cú pháp. Với các dạng câu khác, áp dụng tiêu chí chung của `style-guide.md` Mục 11.*
 
-### A. [15A] Trường hợp CẤM ĐỔI NHỊP (Khóa nhịp câu trần thuật hành động đơn giản)
+### A. [15A] Giữ nhịp khi câu trần thuật hành động đã rõ và tự nhiên
 
 - **Bản gốc (JP) - Chương 48 (L170 - L174):**
   > 空中戦では竜の魔女に一日の長があった。木和田は追いつけない上に、曲芸飛行のような軌道で飛び器用に背後に吐いてくるブレスを避けるために負担を強いられた。
@@ -182,19 +182,19 @@
 
 - **Bản dịch bôi chữ / đổi nhịp sai lầm (CẤM ❌):**
   > *"Về khoản không chiến thì Long Phù Thủy vẫn vượt trội hơn hẳn một bậc. Kiwada chẳng những không đuổi kịp mà còn phải gồng mình né tránh những luồng hơi thở lửa do đối phương lượn vòng như nhào lộn xiếc khéo léo phun ngược về sau. Dù đạp mạnh lên mây lao tới nhằm thu hẹp cự ly, khoảng cách vẫn chẳng hề suy giảm. Kiwada nhíu chặt mày tra kiếm vào bao, rồi hướng cả hai tay về phía Long Phù Thủy."*
-  > $\rightarrow$ **Sai lầm cần tránh:** Tự ý chèn các cặp liên từ phân tích (`về khoản... thì...`, `chẳng những... mà còn`, `dù... vẫn...`, `rồi`) làm biến dạng nhịp kể chuyện trực diện, dồn dập sang giọng văn bình luận, phân tích lê thê.
+  > Các cụm `về khoản... thì...`, `chẳng những... mà còn` và `dù... vẫn...` dồn dập làm đoạn giao chiến mang giọng bình luận. Ở câu cuối, đặt dấu phẩy sau `nhíu chặt mày` để tách hành động đầu. Dùng `rồi` để nối hai hành động sau theo đúng trình tự.
 
-- **Bản dịch chuẩn người dịch - Khóa nhịp 1:1 (BẮT BUỘC ✅):**
+- **Bản dịch giữ nhịp trần thuật và trình tự hành động**
   > Trong không chiến, Long Phù Thủy chiếm ưu thế rõ rệt. Kiwada không đuổi kịp, lại còn phải chịu nhiều áp lực để né luồng hơi thở lửa mà đối phương vừa lượn bay lắt léo vừa khéo léo phun ngược về sau.
   > Cô ta đạp mạnh lên mây lao tới hòng thu hẹp khoảng cách, nhưng cách biệt vẫn không hề rút ngắn.
   > Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.
 
 - **Nguyên tắc cốt lõi cần nhớ:**
-  - Nếu câu gốc là câu trần thuật hành động mộc mạc, gãy gọn $\rightarrow$ **CẤM ĐỔI NHỊP, CẤM CHÈN CẶP LIÊN TỪ**. Câu gốc có bao nhiêu mệnh đề thì câu dịch giữ nguyên bấy nhiêu mệnh đề.
+  - Giữ số mệnh đề và nhịp gốc khi câu trần thuật bám gốc đã rõ, gọn và tự nhiên. Dùng liên từ theo quan hệ thực tế giữa các vế.
 
 ---
 
-### B. [15B] Ba trường hợp ĐƯỢC PHÉP ĐIỀU CHỈNH NHỊP (Khi câu gốc thực sự khó diễn đạt tự nhiên)
+### B. [15B] Ba ví dụ điều chỉnh cú pháp theo Mục 11
 
 1. **[15B.1] Chuỗi thể `て` xâu chuỗi quá dài (Chained Te-form Splitting - Mục 4.1):**
    - *Gốc JP:* `社会人になってから...耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもり...`

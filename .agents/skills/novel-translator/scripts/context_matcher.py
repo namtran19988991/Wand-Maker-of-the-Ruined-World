@@ -383,8 +383,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append("*Văn phong trần thuật tiêu chuẩn, không có cấu trúc dị biệt.*")
         out.append("")
 
-    # Bảng chỉ mục 10 mục của style-guide.md
-    out.append("### 5.2. Bảng Chỉ Mục 10 Quy Chuẩn Văn Phong (`style-guide.md`)")
+    out.append("### 5.2. Bảng Chỉ Mục Quy Chuẩn Văn Phong (`style-guide.md`)")
     out.append("| Mục | Tên quy chuẩn | Tóm lược cốt lõi |")
     out.append("|---|---|---|")
     style_index_rows = [
@@ -397,7 +396,8 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         ("Mục 7", "Quy Chuẩn Niệm Chú Ma Pháp", "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...)."),
         ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa."),
         ("Mục 9", "Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật", "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'."),
-        ("Mục 10", "Quy Chuẩn Tên Nhân Vật (Naming Policy)", "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.")
+        ("Mục 10", "Quy Chuẩn Tên Nhân Vật (Naming Policy)", "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji."),
+        ("Mục 11", "Cú pháp và nhịp câu", "Giữ nhịp gốc khi câu đã thuận tiếng Việt. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi cú pháp bám gốc gây vướng."),
     ]
     for m, name, desc in style_index_rows:
         out.append(f"| **{m}** | {name} | {desc} |")
@@ -405,7 +405,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
     out.append("> 💡 **CƠ CHẾ TRA CỨU NHANH BẰNG SCRIPT (Style Extractor API):**")
     out.append("> Khi gặp bất kỳ phân cảnh hoặc câu văn nào cần đối chiếu sâu quy chuẩn chi tiết (ví dụ: cần tra cứu Mục 8 Diction Policy, Mục 10 Tên nhân vật, hay Mục 3 Lời dẫn truyện), AI **chạy ngay lệnh CLI sau** thay vì mở đọc toàn bộ file `style-guide.md`:")
     out.append("> ```bash")
-    out.append("> python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục 1-10]")
+    out.append("> python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục 1-11]")
     out.append("> ```")
     out.append("> *(Ví dụ: `python -B .agents/skills/novel-translator/scripts/style_extractor.py 8 10` để trích xuất 100% chi tiết Mục 8 và Mục 10)*")
     out.append("")

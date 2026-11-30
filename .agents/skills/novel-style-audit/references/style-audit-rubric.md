@@ -10,21 +10,21 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ### `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng`
 - **Chốt chặn phân biệt (Sát gốc 1:1 vs. Lỗi dịch / Nén gãy nghĩa):**
-  - Nếu câu `vi_text` bám sát mặt chữ/trật tự `jp_text`, **đã đúng ngữ pháp tiếng Việt, đọc tự nhiên khi đứng riêng, hợp ngữ cảnh với chủ thể câu và sạch từ cấm** ➔ đó là **dịch sát gốc đạt chuẩn (`Zero-Modification`)**, **TUYỆT ĐỐI GIỮ NGUYÊN**, không được gán nhãn "word-by-word đơ cứng" để viết lại hay làm mượt thêm. Ngược lại, **tuyệt đối không dùng `Zero-Modification` để bỏ qua câu tuy ngắn gọn, sạch từ cấm nhưng ghép từ gượng gạo hoặc tối nghĩa**.
+  - Giữ bản Việt đã đúng nghĩa, đúng ngữ pháp, sạch từ cấm và đọc tự nhiên trong cả đoạn (`Zero-Modification`). Xét các câu bên cạnh để nhận ra chỗ lặp chủ thể, mơ hồ hoặc ngắt đứt mạch dù từng câu đứng riêng đọc ổn.
 - **Dấu hiệu bắt lỗi (chỉ bắt khi có bằng chứng cơ học sau):**
   - **Sai nghĩa / Dịch đen thành ngữ, từ ghép Hán-Nhật & từ đa nghĩa lạc ngữ cảnh:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc ngô nghê (ví dụ dịch đen thành ngữ, dịch nhầm `一度` thành `"một lần"` thay vì `"một khi"`, dịch thô từ ghép kiểu `"ma pháp chết ngay"`, `"hình minh họa đều có thể viết"`, hoặc lấy nghĩa đen hẹp/chỉ thái độ người của từ đa nghĩa hay từ ẩn dụ trong ngoặc `「」` áp gượng cho vật/cơ chế như `もったいぶって` ➔ `"làm bộ"` cho ma pháp thay vì `"từ tốn"`).
   - **Nén chữ quá đà / Tự chế từ ghép gãy nghĩa & Thiếu từ nối ngữ pháp:** Gộp hai thành phần nghĩa khác nhau thành một từ ghép lạ tai/vô nghĩa trong tiếng Việt, cắt mất sắc thái từ thực hoặc bỏ sót từ chức năng nối vế (`là`, `rằng`, `để`, `khi`, `nếu`) khiến câu tối nghĩa (ví dụ: `喜び勇んですぐアメリカに送る愚を犯さず済んだ` bị nén thành `"tránh được sai lầm vội mừng gửi ngay sang Mỹ"` — gộp `喜び勇んで + すぐ` thành từ vô nghĩa `"vội mừng"`, mất sắc thái `ngớ ngẩn/dại` của `愚` và thiếu từ nối `"là"`; chuẩn phải là `"tránh được sai lầm ngớ ngẩn là vội vàng gửi nó sang Mỹ"` hoặc `"tránh được chuyện dại dột là vội vàng gửi ngay sang Mỹ"`).
   - **Gọt quá đà / Thiếu thành phần ngữ pháp gốc gây tối nghĩa:** Lược bỏ mất từ nối điều kiện/giả định/khả năng hoặc từ quan hệ sở hữu có mặt chữ ở câu gốc (như bỏ `"Nếu"` của `～れば`) hoặc nén động từ quá cụt khiến câu bị đơn giản hóa quá mức và tối nghĩa.
   - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, danh từ hóa nặng nề kiểu hành chính (`sự/việc + tính/động từ` như `"sự nhẹ chi phí"`, chuỗi chồng lớp `"lý do của độ khó trong việc..."`), lặp topic `は -> thì`, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
   - **Dính cấu trúc Translationese (Bảng 1 `anti-ai-guide.md`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
-- **Cách gọt (Syntax-Only Adjustment & Phép Trừ):** Chỉ đảo lại trật tự vế cho đúng ngữ pháp tiếng Việt, bỏ cấu trúc dịch máy hoặc sửa đúng từ nối/thành ngữ sai nghĩa; **cấm chèn thêm từ đệm, tính từ hoặc giải nghĩa ngầm** làm tăng dung lượng câu (không xâm phạm Trụ cột 2). Khi cần đối chiếu ranh giới giữa câu 1:1 đạt chuẩn và câu lủng củng được phép tách/đảo, tra cứu bộ chuẩn cú pháp bằng `sample_extractor.py --audit`.
+- **Cách sửa cú pháp.** Chỉ ra chỗ câu Việt gượng, mơ hồ hoặc sai điểm ngắt. Chọn cách sửa vừa đủ theo Mục 11, gồm tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Kiểm lại từng ý, chủ thể, quan hệ giữa các vế và điểm nhấn. Dùng `sample_extractor.py --audit` khi cần tra nguyên tắc và ví dụ.
 
 ### `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`
 - **Dấu hiệu bắt lỗi:**
   - **Bồi từ vô căn cứ (Unprompted Padding):** Tự ý chèn thán từ, phó từ mức độ, tính từ trang trí hoặc từ nhấn mạnh không có mặt chữ tương đương trong `jp_text`.
-  - **Giải nghĩa ngầm (Implicit Exposition):** Suy diễn câu ngắn gọn, hàm súc của tác giả thành câu giải thích dài dòng, làm câu vượt trần dung lượng (`Length Ceiling > 0.88`, tức tỷ lệ `số từ VI / số ký tự JP`).
-  - **Chẻ câu & Bồi liên từ (kể cả liên từ đơn thay dấu phẩy):** Tự ý tách/nối mệnh đề kèm cặp liên từ phân tích dài dòng, bôi vẽ triết lý/kịch tính hóa không có trong nguyên tác, hoặc tự ý biến dấu phẩy ngắt vế `、` của bản gốc (như sau vế trình tự/điều kiện ngắn `～たら、`) thành liên từ nối đơn (`thì`, `nên`, `rồi`) khi giữ nguyên dấu phẩy đã tự nhiên và không đổi nghĩa.
-- **Cách gọt (Phép Trừ):** Cắt bỏ 100% từ bồi và phần giải nghĩa thừa, giữ đúng số mệnh đề và dung lượng ý gọn ghẽ của tác giả.
+  - **Giải nghĩa ngầm (Implicit Exposition).** Chỉ ra phần giải thích hoặc suy diễn thêm so với nguyên tác. Tỷ lệ dung lượng là dấu hiệu để tìm đoạn cần đọc lại. Xác định lỗi bằng đối chiếu nghĩa.
+  - **Đổi nhịp làm lệch giọng hoặc lệch quan hệ giữa các vế.** Chẳng hạn gắn thêm từ nối khiến hai hành động liên tiếp thành quan hệ nhân quả, hoặc gộp câu làm mất khoảng dừng có chủ ý.
+- **Cách gọt.** Bỏ từ bồi và phần giải nghĩa thừa. Khôi phục quan hệ giữa các vế và nhịp cần thiết để giữ giọng gốc.
 
 ### `Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang`
 - **Dấu hiệu bắt lỗi:**
@@ -49,7 +49,8 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 1. **Quy tắc Độ dài 2 Nhánh & Đủ Nghĩa:**
    - **Lỗi Trụ cột 2–5** (bôi chữ, giải nghĩa ngầm, cổ trang, từ láy tu từ, nâng cấp từ): Chỉ cắt gọn từ thừa hoặc hạ cấp từ vựng; độ dài `proposed_text` bắt buộc ngắn hơn hoặc bằng `vi_text`.
-   - **Lỗi Trụ cột 1** (sai nghĩa, nén chữ gãy nghĩa, thiếu từ nối ngữ pháp, sai kết hợp từ): `proposed_text` **được phép dài hơn `vi_text`** để khôi phục trọn nghĩa, sắc thái gốc và độ tự nhiên tiếng Việt (miễn giữ `ratio <= 0.88` và không chêm từ bồi).
+   - Với lỗi Trụ cột 1, `proposed_text` có thể dài hơn `vi_text` khi cần sửa cú pháp hoặc khôi phục nghĩa và sắc thái gốc.
+   - Dùng các mốc `> 0.88` và `< 0.42` của tỷ lệ từ Việt trên ký tự Nhật để rà phần thừa hoặc thiếu ý. Sau khi đối chiếu, giữ đề xuất sửa cú pháp có đủ nghĩa và đúng giọng, kể cả khi vượt mốc vì cần nhắc lại chủ thể hoặc dùng từ chức năng.
 2. **Không thay thế bằng từ bồi mới:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`.
 3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể, tên nhân vật, thuật ngữ và quy chuẩn kính ngữ/xưng hô (`style_nuances`).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.
@@ -58,11 +59,11 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ## 3. Quy Chuẩn Điền Trường `reason` & `reference`
 
-- **`reason`:** Nêu ngắn gọn, trực diện từ/cụm từ thừa hoặc lỗi cụ thể trong `vi_text` so với `jp_text` và hướng cắt/hạ cấp (ví dụ: *"Cụm '...' là giải nghĩa ngầm không có trong '...'; rút gọn thành '...'"*, *"Hạ cấp động từ Hán-Việt '...' về từ đời thường '...'"*).
+- Trong **`reason`**, nêu chỗ vướng cụ thể và cách sửa. Ví dụ *“Đưa nhận định ‘chưa rõ’ lên đầu để người đọc nhận ra ngay toàn bộ phần sau là điều chưa được xác định.”*
 - **`reference`:**
   - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
   - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc khóa nhịp 1:1 có đối chiếu `sample_extractor.py`):**
-    - Bắt buộc ghi rõ **Số Mục kèm Chỉ mục ví dụ đối chiếu cụ thể** (`Mục X.Y` / `15A` / `15B.x` / `17A.x` và trích dẫn ngắn ví dụ đối chiếu/kỹ thuật tương ứng) nhận được từ script `sample_extractor.py` (`--audit`, `-r`, `-s ... --syntax`), kết hợp với đầu mục `style-guide.md Mục 11` (`11.1 Chuỗi thể て quá dài`, `11.2 Mệnh đề bổ ngữ đứng trước quá dài`, `11.3 Độc thoại cụt`, hoặc `Khóa nhịp 1:1 mặc định`) hoặc `anti-ai-guide.md: Bảng 1` nếu có:
+    - Dẫn `style-guide.md Mục 11` khi sửa cú pháp, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Ghi mục con hoặc chỉ mục ví dụ nếu đã dùng. Khi áp dụng tiêu chí chung, dùng Mục 11 và ghi lý do cụ thể trong `reason`.
     - *Ví dụ áp dụng Mục 11.2 + chỉ mục ví dụ đối chiếu trong `human-samples.md`:*
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: "二年半かけて解凍しなきゃならん大氷河を..." - Đảo mệnh đề bổ ngữ đứng trước)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: "魔法医学科との取り合いの末に獲得した死刑囚を..." - Đưa định ngữ thời gian dài lên đầu)`

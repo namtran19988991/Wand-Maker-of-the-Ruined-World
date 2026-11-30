@@ -1,0 +1,102 @@
+{
+  "chapter": 75,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng biết, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể, không biết",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "非常に",
+      "ai_risk_escalation": "tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "異常",
+      "ai_risk_escalation": "dị tượng",
+      "mandatory_plain_vietnamese": "sự bất thường",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_start_line": 12,
+      "jp_sentence": "　ムスっとしたヒヨリは、俺が片手で顔を覆うジェスチャーをすると、腰にひっかけていた仮面を渋々装着し隣に立ち作りかけの朝食を覗き込んでくる。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc xâu chuỗi nhiều hành động nối tiếp (xị mặt, thấy ra hiệu, đeo mặt nạ, đứng cạnh, ngó vào). Tách làm 2 câu ở ranh giới đeo mặt nạ và hành động đứng cạnh ngó vào để câu tiếng Việt gãy gọn, không dồn ứ.",
+      "locked_vietnamese": "Hiyori đang xị mặt, thấy tôi đưa một tay che mặt ra hiệu thì miễn cưỡng đeo chiếc mặt nạ móc bên hông lên. Sau đó cô ấy đứng sang bên cạnh, ngó vào bữa sáng đang làm dở.",
+      "reference": "style-guide.md Mục 11 (Chuỗi thể て/hành động liên tiếp) | human-samples.md Mục 15B.1 (Ví dụ: Tách đôi chuỗi hành động - Tách câu ở ranh giới chuyển ý)"
+    },
+    {
+      "jp_start_line": 70,
+      "jp_sentence": "　アレルギーの無い人に埋め込む→摘出して改めてアレルギーのある人に埋め込む、という手順を踏む事で埋め込み時のアレルギーを低減する手法や、体表ではなく体内の臓器に埋め込む事でより深く魔物との繋がりを得る手法などがあった。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc dùng hai cụm định ngữ nhánh trái rất dài đứng trước danh từ '手法'. Đảo sang cấu trúc nhánh phải tiếng Việt, đưa danh từ 'kỹ thuật' lên trước từng nội dung để người đọc nắm ngay ý chính.",
+      "locked_vietnamese": "Có những kỹ thuật như giảm dị ứng khi cấy bằng cách cấy vào người không bị dị ứng trước rồi lấy ra cấy lại vào người bị dị ứng, hay cấy vào nội tạng bên trong thay vì ngoài bề mặt cơ thể để liên kết sâu hơn với ma vật.",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: Đảo trật tự mệnh đề bổ ngữ đứng trước - Nhánh phải hóa)"
+    },
+    {
+      "jp_start_line": 152,
+      "jp_sentence": "　最上級治癒魔法になると消費は4200Kとなり、文句なしの大魔法だ。死んでさえいなければだいたい何でも即座に治せる法外な治癒魔法だから絶大な消費も妥当。だが、絶大な魔力を誇るヒヨリですら二連続が限界で、連続三回は使えないぐらい魔力消費が激しい。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 3 câu rõ ràng của nguyên tác: nêu mức tiêu hao đại ma pháp, giải thích sự hợp lý của mức tiêu hao đó, rồi chốt giới hạn của ngay cả Hiyori.",
+      "locked_vietnamese": "Đến ma pháp trị liệu cấp cao nhất thì mức tiêu hao lên tới 4200K, đích thực là một đại ma pháp khỏi bàn cãi. Vì là thứ ma pháp trị liệu phi lý miễn chưa chết thì gần như thứ gì cũng chữa khỏi ngay lập tức, nên mức tiêu hao khổng lồ ấy cũng hợp lý thôi. Thế nhưng, ngay cả Hiyori vốn sở hữu lượng ma lực khổng lồ cũng chỉ dùng hai lần liên tiếp là giới hạn, mức tiêu hao ma lực nặng đến độ không thể dùng ba lần liền."
+    },
+    {
+      "jp_start_line": 228,
+      "jp_sentence": "「いや、すまない。私は倒した時に気絶していたから分からないんだ。ただコンラッド……あー、勇者パーティーのリーダーが言うには、死んだ時に今まで吸収した魔女、魔法使い、魔石を全て吐き出したそうだ。しかも砕けたはずの魔石は元通りにくっついていたし、損傷が激しかったはずの魔女の死体も綺麗に直されていた。理由は分からない。魔王に吸収されたモノが消化されず無事である場合も想定されていたが、修復が行われているのは誰も想像していなかった」",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Chuyển các cụm định ngữ đứng trước (những phù thủy, ma thạch từng hấp thụ; ma thạch đáng lẽ đã vỡ; thi thể đáng lẽ tổn thương nặng) sang nhánh phải tiếng Việt và dịch 'しかも' thành 'hơn nữa' để giữ giọng thoại tự nhiên của Hiyori.",
+      "locked_vietnamese": "\"Không, xin lỗi anh. Lúc hạ được nó tôi đã ngất đi nên không rõ. Chỉ là theo lời Conrad... à, đội trưởng nhóm dũng sĩ nói thì lúc chết nó đã nôn ra toàn bộ phù thủy, pháp sư và ma thạch mà nó từng hấp thụ trước giờ. Hơn nữa, những viên ma thạch đáng lẽ đã vỡ nát lại gắn liền về như cũ, còn thi thể phù thủy đáng lẽ bị tổn thương nặng cũng được phục hồi lại nguyên vẹn. Lý do thì không rõ. Trường hợp những thứ bị Ma Vương hấp thụ không bị tiêu hóa mà vẫn còn nguyên cũng đã được dự tính trước, nhưng chuyện chúng được phục hồi lại thì không ai tưởng tượng nổi.\"",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 17A.3 (Ví dụ: Chuẩn hóa cấu trúc giải thích - Nhánh phải hóa)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_start_line": 60,
+      "jp_sentence": "　例えば、インドでは東北狩猟組合のやつと同じ原理の秘伝のタレが広まっていた。ただしちょっと味や組成が違う。「魔物の肉を漬けこむと食べられるようになる、魔物の胃液の混合液」というのは変わらないのだが、インドではこれに特定の種類の魔物から採れる特別な胆汁を添加。酸味のあるタレはまろやかになり、仄かな甘みが加わって漬けた肉が美味しく食べやすくなる。",
+      "zero_padding_check": "Không thêm từ đệm, giải thích ngầm hay liên từ thừa; giữ nguyên trình tự thông tin từ công thức cơ bản đến phần thêm mật và kết quả hương vị.",
+      "plain_verb_check": "Dùng động từ, tính từ phổ thông (phổ biến, thêm vào, dịu lại, dễ ăn hơn), không dùng từ Hán-Việt cầu kỳ.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ ý về nguyên lý giống Hiệp hội Thợ săn Tohoku, khác vị và thành phần, thành phần cơ bản là hỗn hợp dịch dạ dày ma vật, thêm mật đặc biệt từ một loài ma vật nhất định giúp dịu vị chua và thêm vị ngọt nhẹ.",
+      "locked_vietnamese": "Chẳng hạn như ở Ấn Độ, một loại nước sốt bí truyền có cùng nguyên lý với loại của Hiệp hội Thợ săn Tohoku đang được phổ biến rộng rãi. Tuy nhiên vị và thành phần hơi khác một chút. Việc nó là \"hỗn hợp dịch dạ dày ma vật giúp thịt ma vật ngâm vào là ăn được\" thì vẫn không đổi, nhưng ở Ấn Độ người ta còn thêm vào đó loại mật đặc biệt lấy từ một loài ma vật nhất định. Thứ nước sốt vốn có vị chua nhờ vậy trở nên dịu lại, thêm chút vị ngọt nhẹ giúp phần thịt ngâm trở nên ngon và dễ ăn hơn."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "　それはそう。魔力消費がクソ軽くて、一般人でも唱えられて（迂回詠唱）、使用時に注意点はあるものの手軽に農産物収穫量を二倍強に増やせる。バグかチートかという超絶有能魔法だ。",
+      "zero_padding_check": "Không thêm thán từ thừa; giữ đúng chất giọng bình luận đời thường của Kenshi và cụm ngoặc đơn (Niệm Chú Đường Vòng).",
+      "plain_verb_check": "Tránh 'chẳng' trong bảng bẫy; dùng cách nói đời thường 'nhẹ đến mức khó tin', 'cứ như bug hay cheat vậy' khớp tiền lệ dự án.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đủ ý về mức tiêu hao nhẹ, người thường niệm được qua Niệm Chú Đường Vòng, có điểm cần lưu ý khi dùng, dễ dàng tăng sản lượng nông sản hơn gấp đôi và đánh giá mức độ hữu dụng.",
+      "locked_vietnamese": "Cũng phải thôi. Mức tiêu hao ma lực nhẹ đến mức khó tin, người thường cũng niệm được (Niệm Chú Đường Vòng), dù lúc dùng có vài điểm cần lưu ý nhưng vẫn dễ dàng tăng sản lượng nông sản lên hơn gấp đôi. Đúng là thứ ma pháp siêu hữu dụng cứ như bug hay cheat vậy."
+    },
+    {
+      "jp_start_line": 192,
+      "jp_sentence": "　ヒヨリたち勇者パーティーが魔王とドンパチしてる間、俺は田舎でぬくぬく魔法文字の勉強をしたり、人魚の手術をしたりしていただけだ。",
+      "zero_padding_check": "Không chêm thêm trạng từ tâm lý hay giải thích thừa ngoài khung đối chiếu giữa chiến tuyến và cuộc sống ở quê của Kenshi.",
+      "plain_verb_check": "Dùng từ đời thường 'đánh nhau ầm ĩ', 'êm ấm', 'phẫu thuật cho nhân ngư' đúng giọng tự trào của Kenshi.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ chủ thể nhóm dũng sĩ của Hiyori và bản thân nhân vật tôi, đối chiếu đúng thời điểm và hai việc học ký tự ma pháp với phẫu thuật cho nhân ngư.",
+      "locked_vietnamese": "Trong lúc nhóm dũng sĩ của Hiyori đang đánh nhau ầm ĩ với Ma Vương, tôi chỉ ở vùng quê êm ấm học ký tự ma pháp rồi làm phẫu thuật cho nhân ngư thôi."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

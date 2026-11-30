@@ -98,6 +98,7 @@
 | 未来視魔法 | **Ma pháp tiên tri** | Ma pháp cá nhân | Ma pháp hệ tự tác động lên đôi mắt của người dùng để nhìn thấy tương lai. |
 | 投影魔法 | **Ma pháp chiếu ảnh** | Ma pháp hỗ trợ | Ma pháp tạo ảo ảnh hoặc phóng chiếu hình ảnh quy mô lớn lên bầu trời (như lá cờ Hoa Kỳ trên mây). |
 | 凍結気流 (ダウンバースト) | **Luồng khí đóng băng Downburst** | Ma pháp băng | Ma pháp băng hội tụ bắn ngang của Lam Phù Thủy, đóng băng và thổi bay mọi thứ trên đường bắn. |
+| 治癒魔法 | **Ma pháp trị liệu** | Ma pháp hồi phục | Ma pháp hồi phục của Thánh nữ Rushe đến từ Thành quốc Vatican; tiêu hao ma lực lớn (17K/80K/4200K) và chứa âm không thể phát âm, bậc thấp nhất đã được Ohinata Kei phát triển Niệm Chú Đường Vòng. |
 
 ---
 
@@ -400,3 +401,4 @@
 | 魔法少女ロジカル☆アインシュタイン | Thiếu Nữ Phép Thuật Logical☆Einstein | Văn hóa đại chúng / Anime | Bộ anime nổi tiếng mà Kenshi và em gái Lam Phù Thủy yêu thích. |
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
 | 魔王素材優先獲得権利書 | **Giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương** | Vật phẩm - Khế ước | Chứng nhận do phía Mỹ trao cho Kenshi sau khi giao đơn hàng để được ưu tiên chọn nguyên liệu thu hoạch từ Ma Vương. |
+| 甲類魔物異常 | **Sự bất thường của ma vật hạng Giáp** | Biến cố / Hiện tượng | Hiện tượng ma vật hạng Giáp gia tăng sức mạnh và di cư hàng loạt do ảnh hưởng của Gremlin đen trước khi Ma Vương bị tiêu diệt. |

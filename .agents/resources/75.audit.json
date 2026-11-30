@@ -1,0 +1,128 @@
+{
+  "agent": "novel-editor",
+  "chapter": 75,
+  "aligned_sha256": "df2ec8d17e7b286162652ed69792c782f719076385687c3b2d1432f329646b07",
+  "summary": "Bản dịch Chương 75 bám sát nguyên tác, giữ đúng hệ thống danh xưng, thuật ngữ và giọng văn đời thường. Cần chỉnh sửa một số lỗi cục bộ về dịch sai quán dụng ngữ (ピンと来ない, 地味に凄い), đặt sai vị trí định ngữ/trạng ngữ, sai kết hợp từ, danh từ hóa và bồi từ đệm thừa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Hiyori đang xị mặt, thấy tôi đưa một tay che mặt ra hiệu thì miễn cưỡng đeo chiếc mặt nạ móc bên hông lên. Sau đó cô ấy đứng sang bên cạnh, ngó vào bữa sáng đang làm dở.",
+      "proposed_text": "Hiyori đang xị mặt, thấy tôi đưa một tay che mặt ra hiệu thì miễn cưỡng đeo chiếc mặt nạ móc bên hông lên, rồi đứng bên cạnh ngó vào bữa sáng đang làm dở.",
+      "reason": "Sửa cụm \"đứng sang bên cạnh\" (dễ hiểu nhầm là né ra) thành \"đứng bên cạnh\" cho đúng nghĩa 隣に立ち, đồng thời bỏ cụm tách câu thừa \"Sau đó cô ấy\" để giữ liền mạch chuỗi hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khóa nhịp và diễn đạt lại cho đúng nghĩa cụm từ)"
+    },
+    {
+      "id": 2,
+      "line_approx": 27,
+      "current_text": "Nấu ăn thì điều chỉnh lửa và nêm muối là quan trọng nhất. Vì tôi có thể cắt nguyên liệu chuẩn xác sao cho kích thước đồng đều nhau, nên nhiệt thấm đều và món ăn ra lò rất đồng đều. Đong gia vị cũng chuẩn xác tuyệt đối luôn! Chuyện nấu nướng cứ giao cho tôi.",
+      "proposed_text": "Nấu ăn thì điều chỉnh lửa và nêm muối là quan trọng nhất. Vì tôi có thể cắt nguyên liệu chuẩn xác cho kích thước đều nhau, nên nhiệt thấm đều và thành phẩm không bị chênh lệch. Đong gia vị cũng chuẩn xác tuyệt đối! Chuyện nấu nướng cứ giao cho tôi.",
+      "reason": "Tránh lặp từ \"đồng đều\" trong cùng một câu, thay \"món ăn ra lò\" (lệch ngữ cảnh nấu canh/trứng/đồ muối chua) bằng \"thành phẩm không bị chênh lệch\" sát với バラつきの無い仕上がり, và bỏ từ bồi \"luôn\" ở cuối câu cảm thán.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Diễn đạt lại tránh lặp từ và lệch ngữ cảnh)"
+    },
+    {
+      "id": 3,
+      "line_approx": 43,
+      "current_text": "Việc nó là \"hỗn hợp dịch dạ dày ma vật giúp thịt ma vật ngâm vào là ăn được\" thì vẫn không đổi, nhưng ở Ấn Độ người ta còn thêm vào đó loại mật đặc biệt lấy từ một loài ma vật nhất định.",
+      "proposed_text": "Nó vẫn là \"hỗn hợp dịch dạ dày ma vật giúp thịt ma vật ngâm vào là ăn được\" như cũ, nhưng ở Ấn Độ người ta thêm vào đó loại mật đặc biệt lấy từ một loài ma vật nhất định.",
+      "reason": "Khắc phục lối danh từ hóa nặng nề \"Việc nó là ... thì vẫn không đổi\" do bám cấu trúc というのは変わらないのだが.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa \"việc + mệnh đề\") | human-samples.md Mục 9.2 (Ví dụ: \"khả năng bảo trì\" - Tinh giản cấu trúc hành chính khô cứng)"
+    },
+    {
+      "id": 4,
+      "line_approx": 45,
+      "current_text": "Ở Ấn Độ, bò được xem là loài vật thiêng liêng, nên dường như vẫn có những cuộc tranh cãi không dứt dẫn tới xung đột xoay quanh việc ma vật biến dị từ bò có phải bò hay không, rồi thịt nó có được phép ăn không, nhưng theo lời Hiyori thì nước sốt của Ấn Độ ngâm với thịt ma vật bò là ngon nhất. Nghe ngon thật.",
+      "proposed_text": "Ở Ấn Độ, bò được xem là loài vật thiêng liêng, nên dường như chuyện ma vật biến dị từ bò có phải bò hay không, thịt nó có được ăn hay không cứ tranh cãi mãi thành nguồn cơn xung đột. Dù vậy, theo lời Hiyori thì nước sốt Ấn Độ ngâm với thịt ma vật bò là ngon nhất. Nghe ngon thật.",
+      "reason": "Tách đôi câu dài bám cấu trúc nhiều tầng tại ranh giới chuyển ý ようだが và tinh giản cụm danh từ hóa \"xoay quanh việc...\" để làm nổi bật vế kết luận của Hiyori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.1 (Ví dụ: \"成果に繋がっていないだけで...\" - Tách câu tại ranh giới chuyển ý)"
+    },
+    {
+      "id": 5,
+      "line_approx": 65,
+      "current_text": "Có nước vượt qua biên giới đoàn kết để sinh tồn, có nước tan rã vì nội chiến, có cụm dân cư không đáng gọi là làng chỉ gồm vài người siêu việt tụ họp sinh sống, lại có ngôi làng chỉ toàn con người sống lay lắt ngay dưới chân một bầy ma vật mạnh không có hứng thú với con người để dựa hơi, đủ cả.",
+      "proposed_text": "Có nước vượt qua biên giới đoàn kết để sinh tồn, có nước tan rã vì nội chiến, có cụm dân cư không đáng gọi là làng chỉ gồm vài người siêu việt tụ họp sinh sống, lại có ngôi làng chỉ toàn con người dựa hơi một bầy ma vật mạnh không có hứng thú với con người để sống lay lắt ngay sát bên, đủ cả.",
+      "reason": "Đưa cụm \"dựa hơi\" (虎の威を借り) lên gắn với \"ngôi làng chỉ toàn con người\" thay vì để treo cuối câu sau \"không có hứng thú với con người\", đồng thời đổi \"ngay dưới chân\" thành \"ngay sát bên\" cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự bổ ngữ cho thuận tiếng Việt)"
+    },
+    {
+      "id": 6,
+      "line_approx": 79,
+      "current_text": "Ma pháp gây phát tình ở địa phương vốn được dùng để thúc đẩy sinh sản cho gia súc và sinh vật phù du sản xuất dầu mỏ.",
+      "proposed_text": "Ma pháp gây phát tình vốn được dùng ở địa phương để thúc đẩy sinh sản cho gia súc và sinh vật phù du sản xuất dầu mỏ.",
+      "reason": "Chuyển trạng ngữ nơi chốn \"ở địa phương\" (現地では) ra sau động từ \"vốn được dùng\" để tránh hiểu nhầm thành định ngữ của \"Ma pháp gây phát tình\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Đặt đúng vị trí trạng ngữ nơi chốn)"
+    },
+    {
+      "id": 7,
+      "line_approx": 91,
+      "current_text": "Phép màu của Thánh nữ chữa lành thương tích, phục hồi thể trạng, và ở những câu chú bậc cao còn chữa được cả tổn thương do nhiễm phóng xạ lẫn tái tạo lại bộ phận cơ thể đã mất.",
+      "proposed_text": "Phép màu của Thánh nữ chữa lành thương tích, phục hồi thể trạng, và ở những câu chú bậc cao còn chữa được tổn thương do nhiễm phóng xạ, thậm chí tái tạo lại cả bộ phận cơ thể đã mất.",
+      "reason": "Sửa lỗi kết hợp từ do dùng \"lẫn\" nối cụm danh từ với cụm động từ sau cùng động từ \"chữa được cả\", trả \"cả\" (すら) về đúng vị trí với \"bộ phận cơ thể đã mất\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa lỗi kết hợp từ và chọn từ nối đúng chức năng)"
+    },
+    {
+      "id": 8,
+      "line_approx": 93,
+      "current_text": "Số sinh mạng mất đi chỉ vì y tế không đáp ứng đủ trong khi lẽ ra đã cứu được nhiều không kể xiết.",
+      "proposed_text": "Có không biết bao nhiêu sinh mạng lẽ ra đã được cứu nếu nền y tế còn duy trì, vậy mà lại mất đi vì y tế không đáp ứng đủ.",
+      "reason": "Diễn đạt lại câu có chuỗi định ngữ nhánh trái dài không dấu ngắt gây hiểu nhầm \"cứu được nhiều\", đồng thời khôi phục đầy đủ điều kiện \"nếu nền y tế còn duy trì\" (医療さえ維持されていれば) và bỏ chữ \"chỉ\" tự thêm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.3 (Ví dụ: \"魔力の増大に上限があるかどうか...\" - Đưa nhận định chính lên đầu câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 109,
+      "current_text": "Vì là thứ ma pháp trị liệu phi lý miễn chưa chết thì gần như thứ gì cũng chữa khỏi ngay lập tức, nên mức tiêu hao khổng lồ ấy cũng hợp lý thôi.",
+      "proposed_text": "Vì là thứ ma pháp trị liệu phi lý đến mức miễn chưa chết thì gần như thứ gì cũng chữa khỏi ngay lập tức, nên mức tiêu hao khổng lồ ấy cũng hợp lý thôi.",
+      "reason": "Bổ sung từ chức năng \"đến mức\" giữa \"phi lý\" và \"miễn chưa chết\" để nối hai thành phần định ngữ đang bị đứt gãy ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khôi phục từ chức năng nối mệnh đề định ngữ)"
+    },
+    {
+      "id": 10,
+      "line_approx": 119,
+      "current_text": "Thật sự đấy, vị Giáo sư Chồn Tuyết kia xứng đáng được ghi vào lịch sử nhân loại luôn rồi. Việc giúp nhân loại dùng được cả ma pháp phì nhiêu lẫn ma pháp trị liệu quá đỉnh.",
+      "proposed_text": "Thật sự đấy, Giáo sư Chồn Tuyết kia xứng đáng được ghi vào lịch sử nhân loại rồi. Việc giúp nhân loại dùng được cả ma pháp phì nhiêu lẫn ma pháp trị liệu quá đỉnh.",
+      "reason": "Bỏ tiền tố \"vị\" thừa trước chức danh (lỗi Translationese cho あのオコジョ教授) và bỏ từ bồi \"luôn\" không có trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Cấm thêm tiền tố \"vị\" trước chức danh)"
+    },
+    {
+      "id": 11,
+      "line_approx": 129,
+      "current_text": "\"Cuộn phép của Oori tính khiêm tốn nhất cũng đã cứu sống ít nhất 10 người biến dị của Mỹ rồi. Tính cả trượng phép nữa thì nói anh đã cứu mạng toàn bộ bọn họ cũng không quá lời đâu. Tự hào đi Oori, anh đã cứu thế giới đấy.\"",
+      "proposed_text": "\"Cuộn phép của Oori tính khiêm tốn cũng đã cứu sống 10 người biến dị của Mỹ rồi. Tính cả trượng phép nữa thì nói anh đã cứu mạng toàn bộ bọn họ cũng không quá lời đâu. Tự hào đi Oori, anh đã cứu thế giới đấy.\"",
+      "reason": "Cắt bỏ chữ \"nhất\" và \"ít nhất\" lặp thừa vì nghĩa của 少なく見積もっても đã nằm ở \"tính khiêm tốn\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 131,
+      "current_text": "Hiyori vừa nói vừa trông vui mừng như thể chuyện của chính mình vậy.",
+      "proposed_text": "Nói thế, Hiyori trông vui mừng như thể chuyện của chính mình vậy.",
+      "reason": "Sửa lỗi kết hợp từ \"vừa nói vừa trông\" sang \"Nói thế, Hiyori trông...\" cho đúng cấu trúc định ngữ そう語るヒヨリは.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa lỗi kết hợp từ do bám cấu trúc định ngữ)"
+    },
+    {
+      "id": 13,
+      "line_approx": 141,
+      "current_text": "Thế nên bảo \"nhờ anh mà thế giới được cứu\" thì tôi nghe không lọt tai nổi. Người tôi cứu chỉ có mỗi nhân ngư thôi đấy. Bảo là cả thế giới thì hơi, nhỉ?",
+      "proposed_text": "Thế nên bảo \"nhờ anh mà thế giới được cứu\" thì tôi chẳng cảm nhận được chút nào. Người tôi cứu chỉ có mỗi nhân ngư thôi đấy. Bảo là cả thế giới thì... nhỉ?",
+      "reason": "Sửa lỗi dịch sai nghĩa quán dụng ngữ 全くピンと来ない (không cảm nhận được / không hình dung nổi) thành \"nghe không lọt tai nổi\", đồng thời bỏ chữ \"hơi\" cụt lủn ở câu cuối.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa lỗi dịch sai quán dụng ngữ JP)"
+    },
+    {
+      "id": 14,
+      "line_approx": 165,
+      "current_text": "\"Hửm...? Ma thạch vỡ mà liền lại như cũ thì tôi còn hiểu được, mà khoan, chuyện đó âm thầm lợi hại lắm đấy nhé, nhưng đến cả thi thể cũng được phục hồi lại luôn sao...? Tại sao vậy?\"",
+      "proposed_text": "\"Hửm...? Ma thạch vỡ mà liền lại như cũ thì tôi còn hiểu được, mà khoan, làm được vậy cũng ghê lắm đấy nhé, nhưng đến cả thi thể cũng được phục hồi lại sao...? Tại sao vậy?\"",
+      "reason": "Thoát dịch word-by-word khẩu ngữ 地味に凄い (từ \"âm thầm lợi hại\" tối nghĩa sang \"làm được vậy cũng ghê\") và bỏ từ bồi \"luôn\" thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Thoát dịch word-by-word khẩu ngữ)"
+    },
+    {
+      "id": 15,
+      "line_approx": 169,
+      "current_text": "\"Sau khi Long Phù Thủy đi xem xong các khu mỏ giành được quyền lợi ở Mỹ, cô ta sẽ mang danh sách tổng hợp nguyên liệu thu từ Ma Vương cùng giá trị của chúng về nước. Thi thể các phù thủy và pháp sư thì dĩ nhiên nên trả lại cho Mỹ vẫn hơn, nhưng ít nhất cũng sẽ có vài viên ma thạch về tay đấy. Cứ chờ mà xem.\"",
+      "proposed_text": "\"Sau khi Long Phù Thủy đi xem xong các khu mỏ giành được quyền lợi ở Mỹ, cô ta sẽ mang danh sách tổng hợp nguyên liệu thu từ Ma Vương cùng giá trị của chúng về nước. Thi thể các phù thủy và pháp sư thì dĩ nhiên trả lại cho Mỹ vẫn hơn, nhưng ít nhất cũng sẽ có vài viên ma thạch về tay đấy. Cứ chờ mà xem.\"",
+      "reason": "Bỏ chữ \"nên\" đang bị chập với \"vẫn hơn\" trong cụm \"nên trả lại cho Mỹ vẫn hơn\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khắc phục lỗi chập cấu trúc ngữ pháp)"
+    }
+  ]
+}

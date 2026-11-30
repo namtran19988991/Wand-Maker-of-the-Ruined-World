@@ -320,7 +320,7 @@ def is_character_relevant(speaker_name: str, found_set: set) -> bool:
 def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances) -> str:
     out = []
     out.append(f"# BẢNG NGỮ CẢNH TRÍCH XUẤT TỰ ĐỘNG CHO CHƯƠNG: {chapter_name}")
-    out.append("> *Dữ liệu được lọc tự động qua so khớp cơ học chính xác 100% với nguyên tác tiếng Nhật.*")
+    out.append("> *Kết quả so khớp chuỗi để tra cứu. Kiểm tra danh xưng, người nói và nghĩa của cụm trong câu JP.*")
     out.append("")
 
     # 1. Nhân vật
@@ -359,15 +359,15 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
 
     # 4. Bẫy từ cấm thực tế phát hiện trong chương (kèm cột Lý do & Sắc thái)
     out.append(f"## 4. Bẫy Dịch Máy & Nâng Cấp Từ Vựng Phát Hiện Trong Chương ({len(traps)} bẫy)")
-    out.append("> 🚨 **Main Agent BẮT BUỘC** phải đưa các bẫy thực tế dưới đây vào file `.preflight.json` để khóa trước phương án dịch mộc mạc!")
+    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm của chương. Các bản dịch trong bảng là gợi ý theo ngữ cảnh. Dùng trap_scanner.py nếu cần xem toàn bộ kết quả.")
     if traps:
-        out.append("| Từ gốc (JP) | Xuất hiện | AI thường tự nâng cấp (CẤM ❌) | Dịch mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
+        out.append("| Từ gốc (JP) | Xuất hiện | Lối dịch cần rà | Gợi ý tiếng Việt | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
         out.append("|---|---|---|---|---|---|")
         for t in traps[:12]:  # Hiển thị tối đa top 12
             note_display = t['note'] if t['note'] else "Bảo toàn câu chữ mộc mạc theo cẩm nang."
             out.append(f"| `{t['primary_jp']}` | {t['occurrences']} lần | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
     else:
-        out.append("*Chương ngắn hoặc không phát hiện bẫy từ cấm cố định từ cẩm nang (AI tự nhận diện bối cảnh tổng quát).*")
+        out.append("*Không có kết quả scanner. Có thể để danh sách bẫy trong tiền kiểm rỗng.*")
     out.append("")
 
         # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts & Taxonomy)
@@ -394,7 +394,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         ("Mục 5", "Quy Chuẩn Xử Lý Định Danh & Ngoặc 『』", "Đổi 『』 thành ngoặc kép khi định danh chính thức; BẮT BUỘC BỎ HẲN khi là bổ ngữ trần thuật thông thường."),
         ("Mục 6", "Từ Tượng Thanh & Phiên Âm Biểu Cảm", "Chỉ dùng khi bản gốc thực sự có từ tượng thanh; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...)."),
         ("Mục 7", "Quy Chuẩn Niệm Chú Ma Pháp", "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...)."),
-        ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa."),
+        ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chọn từ đúng tầng sắc thái, dùng thuật ngữ thông dụng khi chính xác và tránh Hán-Việt cổ hoặc tối nghĩa."),
         ("Mục 9", "Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật", "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'."),
         ("Mục 10", "Quy Chuẩn Tên Nhân Vật (Naming Policy)", "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji."),
         ("Mục 11", "Cú pháp và nhịp câu", "Giữ nhịp gốc khi câu đã thuận tiếng Việt. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi cú pháp bám gốc gây vướng."),
@@ -430,7 +430,7 @@ def main():
             break
         workspace = workspace.parent
 
-    jp_text = jp_path.read_text(encoding="utf-8")
+    jp_text = jp_path.read_text(encoding="utf-8-sig")
     chars, rels, terms, traps, nuances = match_context(jp_text, workspace)
     report = format_markdown_report(jp_path.name, chars, rels, terms, traps, nuances)
 

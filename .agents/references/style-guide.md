@@ -157,7 +157,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Taro, mau nấp ra sau tôi!"` thay vì `"Anh Taro, mau nấp..."`).
 4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
    - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.
-   - Mỗi nhân vật khi đối thoại trực tiếp **chỉ dùng duy nhất MỘT đại từ cố định** (Ví dụ: chỉ ghi `anh`, tuyệt đối không ghi `anh / cậu`).
+   - Ghi **một đại từ mặc định cho mỗi chiều đối thoại**, ví dụ `anh`. Khi nguyên tác gọi đích danh, dùng tên hoặc họ theo câu JP và ghi biến thể vào cột ghi chú.
    - Nếu nhân vật có cách gọi khác khi độc thoại nội tâm hoặc dẫn chuyện (như `cô ấy`, `cậu ta`), bắt buộc ghi chú riêng ở cột **"Ghi chú & Thái độ / Tính cách"**, không được chèn vào cột đại từ đối thoại.
 
 ---

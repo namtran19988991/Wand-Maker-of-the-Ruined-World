@@ -2408,7 +2408,7 @@ def build_proposal_pills_html(proposals):
 
 def render_html_page(chapter_num, md_path: Path, audit_json_path: Path, output_html_path: Path, server_port: int = 3006):
     md_content = md_path.read_text(encoding="utf-8")
-    audit_data = json.loads(audit_json_path.read_text(encoding="utf-8")) if audit_json_path.exists() else {}
+    audit_data = json.loads(audit_json_path.read_text(encoding="utf-8-sig")) if audit_json_path.exists() else {}
     proposals = audit_data.get("proposals", [])
 
     blocks = parse_markdown_blocks(md_content)

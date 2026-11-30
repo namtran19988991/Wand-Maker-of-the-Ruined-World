@@ -184,7 +184,7 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     insert_idx = -1
     for i in range(header_idx + 1, len(lines)):
         line_str = lines[i].strip()
-        if line_str.startswith("## ") and not "Hệ Thống" in line_str:
+        if line_str.startswith("## "):
             break
         if line_str.startswith("|"):
             insert_idx = i

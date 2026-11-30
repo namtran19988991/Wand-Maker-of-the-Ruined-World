@@ -13,7 +13,7 @@
 
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
-| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực) |
+| **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16, 20 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực; Tinh giản đuôi đệm & Lược quy chiếu thừa) |
 | **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
@@ -347,3 +347,21 @@
   - **[19.2] Tách cụm danh từ lồng ghép nhiều tầng thành mệnh đề chủ-vị (`...ダイダラボッチ狩りと同じレベルの事を...実現できるのだ`):** Tránh dịch nặng nề kiểu `màn săn X của Y bằng Z`, tách rõ thành `việc [Hiệp hội Thợ săn Tohoku] dùng [Súng trượng của tôi] để [săn Daidarabotchi]`.
   - **[19.3] Đảo mệnh đề nhận thức lên đầu câu (`人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ`):** Với cấu trúc nhánh trái dài, đưa mệnh đề nhận thức chủ đạo (`Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy...`) lên đầu câu cho thuận ngữ pháp tiếng Việt.
   - **[19.4] Đổi bị động giữ mạch chủ đề & Tinh giản cặp `vì... nên...` (`ヒヨリがやってくれていた業務は...` / `蜘蛛の魔女は奥ゆかしいから...`):** Chuyển sang bị động để giữ liền mạch *"công việc của Hiyori"*, đồng thời rút gọn `vì... nên...` thành cụm nguyên nhân đứng đầu (`Vì bản tính kín đáo, Tri Chu Phù Thủy...`).
+
+---
+
+## 20. Tinh Giản Đuôi Đệm & Lược Quy Chiếu Thừa Trong Thoại (Chương 75)
+
+*Phân cảnh Kenshi và Hiyori trao đổi ngắn về hiện tượng thi thể và ma thạch được phục hồi sau khi Ma Vương bị tiêu diệt.*
+
+- **Bản gốc (JP):**
+  > 「んん……？　砕けた魔石が元通りに直るのはまあ分かるけど、っていうか地味に凄い事してるけど、死体まで修復されてた……？　なんで？」
+  > 「さあ。私には分からない。そのあたりはアメリカが原因を探っていくだろうさ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > "Hửm...? Ma thạch vỡ mà liền lại như cũ thì tôi còn hiểu được, dù cũng khá ghê gớm đấy, nhưng đến cả thi thể cũng được phục hồi lại sao...? Tại sao vậy?"
+  > "Ai biết. Tôi cũng không rõ. Chắc phía Mỹ sẽ tìm hiểu nguyên nhân thôi."
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[20.1] Cắt đuôi đệm nâng tầm cảm xúc (`地味に凄い事してるけど`):** Không bồi thêm đuôi cảm thán dư thừa kiểu AI (*"âm thầm lợi hại lắm đấy nhé"*), giữ khẩu khí thoại gọn gàng, tự nhiên (*"dù cũng khá ghê gớm đấy"*).
+  - **[20.2] Lược bỏ cụm quy chiếu lặp lại theo ngữ cảnh (`そのあたりはアメリカが原因を探っていくだろうさ`):** Khi câu trước đã hỏi *"Tại sao vậy?"*, lược bỏ *"khoản đó"* (`そのあたりは`) để lời thoại súc tích (*"Chắc phía Mỹ sẽ tìm hiểu nguyên nhân thôi."*) mà vẫn giữ đủ nghĩa.

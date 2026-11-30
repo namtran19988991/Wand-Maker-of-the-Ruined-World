@@ -8,7 +8,7 @@
 
 ## 1. Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist - Bảng 1)
 
-**Tuyệt đối** cấm sử dụng các cấu trúc rập khuôn bên cột trái, bắt buộc chuyển hóa sang lối hành văn tự nhiên bên cột phải:
+**Tuyệt đối** cấm cấu trúc rập khuôn ở các dòng cấm cứng. Dòng ghi **[Rà theo ngữ cảnh]** là cảnh báo để đối chiếu nguyên tác. Các cách dịch gợi ý phải phù hợp với nghĩa và giọng của câu.
 
 | Từ gốc / Cấu trúc (JP) | Lối dịch AI sáo rỗng / Cấm dùng (❌) | Chuyển ngữ mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 | `...だし` / `...もん` | Thêm đuôi làm điệu: *chứ bộ, lắm chứ bộ* | Ngữ khí vừa đủ: *...lắm đấy, ...thật đấy* | Cụm *"chứ bộ"* là cách nói làm điệu không cần thiết, làm mất vẻ tự nhiên. |
 | `喜ぶ` / `浮かれる` | *sướng rơn, sướng rơn cả người, mũi phổng, mũi phổng cả lên* | *vui sướng, hãnh diện, mừng rỡ* | Cường điệu hóa cảm xúc nhân vật quá đà, làm sai lệch phong cách tác giả. |
 | `っぽい` / `らしい` | Lạm dụng từ *"đúng chuẩn"*: *đúng chuẩn, đúng chuẩn thiếu nữ* | *đậm nét thiếu nữ, toát lên vẻ...* | Sáo ngữ máy móc, khiến văn phong bị cứng nhắc như tiêu chuẩn kỹ thuật. |
-| `〜できない` / `見えない` / `分からない` / `ない` | *chẳng thấy, chẳng thể, chẳng biết, chẳng mấy, chẳng còn, chẳng đáng, chẳng ai, chẳng thể nào, hoàn toàn chẳng thể nào* | *không thấy, không thể, không biết, không mấy, không còn, không đáng, không ai, hoàn toàn không thể* | Thay toàn bộ từ "chẳng" bằng "không" cho văn phong đơn giản, mộc mạc đời thường; từ "chẳng" mang hơi hướng nhấn mạnh cảm xúc, sến sẩm và làm điệu. |
+| `〜できない` / `見えない` / `分からない` / `ない` | *chẳng thể, chẳng mấy, chẳng còn, chẳng đáng, chẳng thể nào, hoàn toàn chẳng thể nào* | *không thể, không mấy, không còn, không đáng, hoàn toàn không thể* | Thay toàn bộ từ "chẳng" bằng "không" cho văn phong đơn giản, mộc mạc đời thường; từ "chẳng" mang hơi hướng nhấn mạnh cảm xúc, sến sẩm và làm điệu. |
 | `それに` / `しかも` / `また` | *vả lại* | *hơn nữa, ngoài ra, và, đồng thời* | "Vả lại" là cấu trúc văn học cũ, ít dùng trong cách nói hiện đại; thay bằng liên từ hiện đại, tự nhiên. |
 | `会う` / `お目にかかる` | Dùng từ phong kiến: *diện kiến, diện kiến ai đó* | Từ đời thường: *gặp ai đó, gặp* | Từ *"diện kiến"* chỉ dùng cho vua chúa, kệch cỡm trong Light Novel hiện đại. |
 | `ひれ伏す` / `倒れ込む` | Dùng từ Hán-Việt nặng nề: *phủ phục, phủ phục xuống đất* | *bò rạp ra đất, quỳ rạp xuống đất, quỳ rạp* | Giúp câu văn sống động, gần gũi và đúng sắc thái hành động hơn. |
@@ -54,7 +54,7 @@
 | `連名で` / `代筆した` | *liên danh, chữ ký liên danh, chấp bút thay, chấp bút* | *chữ ký của toàn bộ..., thay mặt soạn...* | Tránh dùng từ Hán-Việt sách vở, hành chính cũ cho hành động đời thường. |
 | `医師` / `院長` | *vị bác sĩ, vị viện trưởng* | *bác sĩ, viện trưởng* | Thói quen thêm tiền tố "vị" trịnh trọng hóa danh xưng nghề nghiệp vô lối, gây cảm giác xa cách, cứng đờ. |
 | `至れり尽くせり` | *tận chân răng, tới tận chân răng, phục vụ tới tận chân răng* | *chăm sóc tận tình, phục vụ chu đáo* | Thành ngữ tự chế bôi vẽ phóng đại của AI; dùng từ ngữ đúng mực cho `至れり尽くせり`. |
-| `すごい` / `大変` | *dã man, ghê gớm, khỏe dã man, tiện lợi dã man, tự hào ghê gớm* | *rất, vô cùng, quá (hoặc lược bỏ phó từ phóng đại)* | Tật xấu tự bồi thêm các phó từ phóng đại khi câu gốc không có từ chỉ mức độ tương đương. |
+| `すごい` / `大変` | *dã man, khỏe dã man, tiện lợi dã man, tự hào ghê gớm* | *rất, vô cùng, quá (hoặc lược bỏ phó từ phóng đại)* | Tật xấu tự bồi thêm các phó từ phóng đại khi câu gốc không có từ chỉ mức độ tương đương. |
 | `〜ねぇ` / `しぶとい` | *gớm nhỉ, dai dẳng gớm nhỉ, mạnh miệng gớm nhỉ* | *lì lợm thật, cứng đầu quá, cứng đầu thế, cứng đầu quá đấy, mạnh miệng nhỉ* | Cấm cấu trúc nhấn mạnh đệm đuôi 'gớm nhỉ' gây cảm giác đay nghiến, kịch tính hóa giả tạo; tùy ngữ cảnh dùng cách diễn đạt đời thường gãy gọn (lì lợm thật, cứng đầu quá/thế/quá đấy). |
 | `やばい` / `まずい` | *toang rồi, quả này toang, toang thật rồi, toang hẳn* | *nguy rồi, không xong rồi* | Lạm dụng từ lóng mạng sáo rỗng của AI; dùng từ đời thường tự nhiên, đúng mực. |
 | `爆速で` | *tốc độ bàn thờ* | *trong chớp mắt, phóng như bay, cực nhanh* | Tiếng lóng mạng bỗ bã, không phù hợp văn phong Light Novel (dịch cho `爆速で`). |
@@ -98,7 +98,8 @@
 | `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn cấu trúc danh từ hóa ("thực hiện việc kiểm soát..."); dùng thẳng động từ ("có thể mô phỏng..."). |
 | `相手にしない` | *không coi là đối tượng* | *không có hứng thú với, không thèm chấp* | Dịch từng chữ cụm `相手にしない` rất đơ cứng; dùng khẩu ngữ đời thường tương ứng. |
 | `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
-| `快諾する` / `すぐ〜する` / `〜てすぐ分かる` | *đồng ý ngay, thực hiện ngay, thấy rõ ngay, hiểu ra ngay, nhìn thấy ngay, nhận ra ngay* | *vui vẻ nhận lời, lập tức thực hiện, có thể nhận thấy ngay lập tức, nhận thấy ngay lập tức, nhận thấy dễ dàng, lập tức hiểu ra, lập tức nhìn thấy, lập tức nhận ra, nhận ra dễ dàng, lập tức đồng ý, đồng ý dễ dàng, giải thích dễ dàng* | Cấu trúc `... ngay` sau động từ/tính từ (như "thấy rõ ngay", "tôi hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay", "đồng ý ngay", "thực hiện ngay") là lối diễn đạt sáo rỗng rập khuôn của AI; cần đổi sang cấu trúc tự nhiên như "lập tức ...", "có thể ... ngay lập tức", hoặc dùng "dễ dàng" (cách diễn đạt khác, sử dụng tùy trường hợp nếu bản gốc có từ tương đương hoặc cách dùng này tự nhiên hơn). Lưu ý phân biệt với cách dùng "ngay" tự nhiên trong tiếng Việt (như "biết ngay mà", "chạy ngay đi", "ngay lập tức", "ngay cả", "ngay khi", "ngay từ", "ngay tại"...). |
+| `...けど` / `...よ` / `...ね` | *lắm đấy nhé, đấy nhé* | *...đấy, ...nhỉ, ...thật* | Cụm *"lắm đấy nhé / đấy nhé"* là đuôi đệm nâng tầm cảm xúc không cần thiết của AI; giữ ngữ khí vừa đủ hoặc lược bỏ. |
+| `快諾する` / `すぐ〜する` / `〜てすぐ分かる` | *đồng ý ngay, thực hiện ngay, thấy rõ ngay, hiểu ra ngay, nhìn thấy ngay, nhận ra ngay* | *vui vẻ nhận lời, lập tức thực hiện, có thể nhận thấy ngay lập tức, nhận thấy ngay lập tức, nhận thấy dễ dàng, lập tức hiểu ra, lập tức nhìn thấy, lập tức nhận ra, nhận ra dễ dàng, lập tức đồng ý, đồng ý dễ dàng, giải thích dễ dàng* | [Rà theo ngữ cảnh] Cấu trúc `... ngay` sau động từ/tính từ (như "thấy rõ ngay", "tôi hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay", "đồng ý ngay", "thực hiện ngay") cần đối chiếu thời điểm và giọng của câu JP. Giữ cách nói tự nhiên nếu nguyên tác có nghĩa tức thì. Khi câu Việt gượng hoặc có từ bồi, cân nhắc "lập tức ...", "có thể ... ngay lập tức", hoặc dùng "dễ dàng" (cách diễn đạt khác, sử dụng tùy trường hợp nếu bản gốc có từ tương đương hoặc cách dùng này tự nhiên hơn). Lưu ý phân biệt với cách dùng "ngay" tự nhiên trong tiếng Việt (như "biết ngay mà", "chạy ngay đi", "ngay lập tức", "ngay cả", "ngay khi", "ngay từ", "ngay tại"...). |
 
 ---
 

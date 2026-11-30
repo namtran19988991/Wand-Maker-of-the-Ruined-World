@@ -22,6 +22,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 ### `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`
 - **Dấu hiệu bắt lỗi:**
   - **Bồi từ vô căn cứ (Unprompted Padding):** Tự ý chèn thán từ, phó từ mức độ, tính từ trang trí hoặc từ nhấn mạnh không có mặt chữ tương đương trong `jp_text`.
+  - **Lặp lại đối tượng ngữ cảnh không cần thiết:** Giữ nguyên các cụm quy chiếu mơ hồ chỉ định lại chủ đề vừa nhắc ở câu liền trước khi lược bỏ đi câu tiếng Việt vẫn rõ nghĩa, tự nhiên hơn.
   - **Giải nghĩa ngầm (Implicit Exposition).** Chỉ ra phần giải thích hoặc suy diễn thêm so với nguyên tác. Tỷ lệ dung lượng là dấu hiệu để tìm đoạn cần đọc lại. Xác định lỗi bằng đối chiếu nghĩa.
   - **Đổi nhịp làm lệch giọng hoặc lệch quan hệ giữa các vế.** Chẳng hạn gắn thêm từ nối khiến hai hành động liên tiếp thành quan hệ nhân quả, hoặc gộp câu làm mất khoảng dừng có chủ ý.
 - **Cách gọt.** Bỏ từ bồi và phần giải nghĩa thừa. Khôi phục quan hệ giữa các vế và nhịp cần thiết để giữ giọng gốc.
@@ -63,7 +64,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 - **`reference`:**
   - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
   - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc khóa nhịp 1:1 có đối chiếu `sample_extractor.py`):**
-    - Dẫn `style-guide.md Mục 11` khi sửa cú pháp, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Ghi mục con hoặc chỉ mục ví dụ nếu đã dùng. Khi áp dụng tiêu chí chung, dùng Mục 11 và ghi lý do cụ thể trong `reason`.
+    - Ghi nhãn `Trụ cột 1`, rồi dẫn `style-guide.md Mục 11` khi sửa cú pháp, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Ghi mục con hoặc chỉ mục ví dụ nếu đã dùng. Khi áp dụng tiêu chí chung, dùng Mục 11 và ghi lý do cụ thể trong `reason`.
     - *Ví dụ áp dụng Mục 11.2 + chỉ mục ví dụ đối chiếu trong `human-samples.md`:*
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: "二年半かけて解凍しなきゃならん大氷河を..." - Đảo mệnh đề bổ ngữ đứng trước)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: "魔法医学科との取り合いの末に獲得した死刑囚を..." - Đưa định ngữ thời gian dài lên đầu)`

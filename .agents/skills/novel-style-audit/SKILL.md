@@ -21,17 +21,17 @@ Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `
 
 ```mermaid
 flowchart TD
-    S1["Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh (*.aligned.json)"] --> S2["Bước 2: Phẫu Thuật Phép Trừ Trong <thought>"]
+    S1["Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh (*.aligned.json)"] --> S2["Bước 2: Đối Chiếu Việt và Nhật"]
     S2 --> S3["Bước 3: Lưu *.audit.json, Chạy Linter --audit & Gửi Tín Hiệu"]
 ```
 
 ### Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh
 
 1. **Nạp tài liệu quy chuẩn nội bộ kỹ năng (nếu chưa đọc trong phiên):**
-   Dùng `read_file` đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu.
+   Đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu.
 
 2. **Khởi chạy Radar Tiền Kiểm Song Ngữ:**
-   Chạy lệnh sau bằng `run_command`:
+   Chạy lệnh từ gốc workspace:
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/<file_vi>.aligned.json
    ```
@@ -52,11 +52,11 @@ flowchart TD
      ```
    - **Tiền lệ chuyển ngữ từ các chương trước (chỉ chạy khi `entity_recorder.py search` không có kết quả và nghi ngờ tên riêng/thuật ngữ dịch lệch chương trước):**
      ```powershell
-     Select-String -Path "[0-9]*.md" -Pattern "<cụm từ>" -Context 1,1
+     Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern "<cụm từ>" -Context 1,1
      ```
-   *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua `send_message`, không tự mở đọc tài liệu cấm).*
+   *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua công cụ trao đổi của môi trường, không tự mở đọc tài liệu cấm).*
 
-4. **Đọc dữ liệu song ngữ:** Dùng `read_file` đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block từ `block_id: 0` (tiêu đề chương) đến `block_id: N` (thân bài). Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).
+4. **Đọc dữ liệu song ngữ:** Đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block hiện có, gồm Block #0 khi có tiêu đề đối chiếu. Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).
 
 5. **Xử lý khi phát hiện lệch đoạn (`Paragraph Mismatch`):**
    Nếu trong một `block_id` thấy số đoạn `jp_text` và `vi_text` không khớp nhau (hoặc nghi ngờ trôi ranh giới đoạn), chạy lệnh soi cửa sổ hẹp:
@@ -76,15 +76,15 @@ flowchart TD
      ```bash
      python -B .agents/skills/novel-translator/scripts/sample_extractor.py --audit
      ```
-     *(Hoặc chỉ xem nguyên tắc nhịp `-r` / một mục cụ thể `-s <số mục> --syntax`; tuyệt đối không nạp theo nhóm bối cảnh `1..4` và không chép từ lóng/thành ngữ từ ví dụ sang `proposed_text`).*
+     *(Hoặc chỉ xem nguyên tắc nhịp `-r` / một mục cụ thể `-s <số mục> --syntax`; chỉ tra mục liên quan và không chép từ lóng/thành ngữ từ ví dụ sang `proposed_text`).*
 
-2. **Thực hiện quy trình đối chiếu trong `<thought>` cho từng đoạn nghi vấn:**
+2. **Thực hiện quy trình đối chiếu cho từng đoạn nghi vấn:**
    - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
    - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`)** xác định từng ý, chủ thể, quan hệ giữa các vế, điểm nhấn và sắc thái. Đối chiếu đủ các câu gốc liên quan nếu đề xuất gộp hoặc tách câu.
    - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`)** theo 5 Trụ cột tại `references/style-audit-rubric.md`. Xét cả câu và các câu liền kề trong đoạn. Giữ bản Việt đã đúng nghĩa và tự nhiên trong mạch. Nếu câu đứng riêng đã ổn nhưng làm đoạn lặp hoặc ngắt mạch, chỉ ra chỗ vướng trước khi đề xuất sửa.
    - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Với lỗi cú pháp thuộc Trụ cột 1, có thể tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Nêu chỗ vướng cụ thể và kiểm lại nghĩa, giọng và quan hệ giữa các vế.
 
-3. **Rà soát nhanh trong `<thought>` trước khi xuất JSON:**
+3. **Rà soát nhanh trước khi xuất JSON:**
    - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
    - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
@@ -94,11 +94,11 @@ flowchart TD
 
 ### Bước 3: Đóng Gói, Kiểm Định & Bàn Giao
 
-1. **Đóng gói JSON:** Tạo cấu trúc đề xuất theo `scripts/report-schema.json`.
-2. **Ghi file trước:** Dùng `write_file` lưu toàn bộ JSON vào `.agents/resources/<file_vi>.audit.json`.
+1. **Đóng gói JSON:** Dùng [schema audit](scripts/report-schema.json). Ghi `aligned_sha256` từ đúng file căn chỉnh lúc bắt đầu đối chiếu, ví dụ `(Get-FileHash -Algorithm SHA256 -LiteralPath .agents/resources/[số].aligned.json).Hash.ToLowerInvariant()` trong PowerShell. Khi không có đề xuất, ghi `"proposals": []` và tóm tắt mục đã rà. Nếu file căn chỉnh đổi trong lúc làm, đọc và audit lại bản hiện tại.
+2. **Ghi file trước:** Lưu toàn bộ JSON vào `.agents/resources/<file_vi>.audit.json`.
 3. **Kiểm định 1 lần bằng Linter:**
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
    Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt. Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
-4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua `send_message` theo đúng hợp đồng đầu ra tại `novel-editor.md`.
+4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua công cụ trao đổi của môi trường theo đúng hợp đồng đầu ra tại `novel-editor.md`.

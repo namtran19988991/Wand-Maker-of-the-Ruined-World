@@ -2,32 +2,98 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "BilingualAlignedBlocksContract",
   "description": "Hợp đồng dữ liệu phân đoạn song ngữ chuẩn giữa Main Agent và Subagent novel-editor",
-  "type": "array",
-  "items": {
-    "type": "object",
-    "required": ["block_id", "vi_start_line", "vi_end_line", "jp_text", "vi_text"],
-    "properties": {
-      "block_id": {
-        "type": "integer",
-        "description": "Số thứ tự phân đoạn (Scene Block ID)"
-      },
-      "vi_start_line": {
-        "type": "integer",
-        "description": "Số dòng bắt đầu của phân đoạn trong file .md tiếng Việt"
-      },
-      "vi_end_line": {
-        "type": "integer",
-        "description": "Số dòng kết thúc của phân đoạn trong file .md tiếng Việt"
-      },
-      "jp_text": {
-        "type": "string",
-        "description": "Toàn văn đoạn văn bản tiếng Nhật gốc"
-      },
-      "vi_text": {
-        "type": "string",
-        "description": "Toàn văn đoạn bản dịch tiếng Việt tương ứng"
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "chapter",
+        "style_nuances",
+        "scenes"
+      ],
+      "properties": {
+        "chapter": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "style_nuances": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "scenes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "block_id",
+              "vi_start_line",
+              "vi_end_line",
+              "jp_text",
+              "vi_text"
+            ],
+            "properties": {
+              "block_id": {
+                "type": "integer",
+                "description": "Số thứ tự phân đoạn (Scene Block ID)"
+              },
+              "vi_start_line": {
+                "type": "integer",
+                "description": "Số dòng bắt đầu của phân đoạn trong file .md tiếng Việt"
+              },
+              "vi_end_line": {
+                "type": "integer",
+                "description": "Số dòng kết thúc của phân đoạn trong file .md tiếng Việt"
+              },
+              "jp_text": {
+                "type": "string",
+                "description": "Toàn văn đoạn văn bản tiếng Nhật gốc"
+              },
+              "vi_text": {
+                "type": "string",
+                "description": "Toàn văn đoạn bản dịch tiếng Việt tương ứng"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "block_id",
+          "vi_start_line",
+          "vi_end_line",
+          "jp_text",
+          "vi_text"
+        ],
+        "properties": {
+          "block_id": {
+            "type": "integer",
+            "description": "Số thứ tự phân đoạn (Scene Block ID)"
+          },
+          "vi_start_line": {
+            "type": "integer",
+            "description": "Số dòng bắt đầu của phân đoạn trong file .md tiếng Việt"
+          },
+          "vi_end_line": {
+            "type": "integer",
+            "description": "Số dòng kết thúc của phân đoạn trong file .md tiếng Việt"
+          },
+          "jp_text": {
+            "type": "string",
+            "description": "Toàn văn đoạn văn bản tiếng Nhật gốc"
+          },
+          "vi_text": {
+            "type": "string",
+            "description": "Toàn văn đoạn bản dịch tiếng Việt tương ứng"
+          }
+        }
       }
     }
-  }
+  ]
 }
-

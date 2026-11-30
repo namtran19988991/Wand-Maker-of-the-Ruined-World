@@ -18,7 +18,6 @@
     "anti_ai_traps_identified": {
       "type": "array",
       "description": "Danh sách các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy hoặc nâng cấp từ vựng",
-      "minItems": 1,
       "items": {
         "type": "object",
         "required": [
@@ -30,7 +29,7 @@
         "properties": {
           "jp_phrase": {
             "type": "string",
-            "description": "Từ hoặc cụm từ tiếng Nhật gốc có nguy cơ"
+            "description": "Dùng đúng một cụm JP từ kết quả quét của chương."
           },
           "ai_risk_escalation": {
             "type": "string",
@@ -83,6 +82,11 @@
           "reference": {
             "type": "string",
             "description": "Bắt buộc khi có tham khảo human-samples.md hoặc style-guide.md (và bắt buộc với special_structure_exception). Định dạng tương tự audit.json: 'style-guide.md Mục X (...) | human-samples.md Mục X.Y (Ví dụ: \"...\" - <tên kỹ thuật>)'"
+          },
+          "jp_start_line": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
           }
         }
       }
@@ -94,7 +98,6 @@
       "items": {
         "type": "object",
         "required": [
-          "scene_block_id",
           "jp_sentence",
           "zero_padding_check",
           "plain_verb_check",
@@ -104,7 +107,7 @@
         "properties": {
           "scene_block_id": {
             "type": "integer",
-            "description": "ID hoặc số thứ tự đoạn / Scene Block chứa câu này"
+            "description": "Tương thích file cũ. Với file mới dùng jp_start_line."
           },
           "jp_sentence": {
             "type": "string",
@@ -120,7 +123,7 @@
           },
           "length_ceiling_target": {
             "type": "string",
-            "description": "Ước lượng tỷ lệ từ Việt trên ký tự Nhật để đối chiếu. Khoảng tham chiếu 0.50–0.85."
+            "description": "Ghi 'tham chiếu ở hậu kiểm', hoặc ghi tỷ lệ nếu đã tính. Tỷ lệ không dùng để ép ngắn câu."
           },
           "semantic_completeness_check": {
             "type": "string",
@@ -133,8 +136,26 @@
           "reference": {
             "type": "string",
             "description": "Bắt buộc khi câu phẫu thuật có tham khảo từ human-samples.md hoặc style-guide.md (tương tự trường reference của audit.json). Ghi rõ số mục và ví dụ đối chiếu nếu dùng human-samples.md."
+          },
+          "jp_start_line": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
           }
-        }
+        },
+        "anyOf": [
+          {
+            "required": [
+              "jp_start_line",
+              "semantic_completeness_check"
+            ]
+          },
+          {
+            "required": [
+              "scene_block_id"
+            ]
+          }
+        ]
       }
     },
     "structural_parity_commitments": {

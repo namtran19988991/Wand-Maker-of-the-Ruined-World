@@ -17,6 +17,7 @@ import os
 sys.dont_write_bytecode = True
 os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 import io
+import hashlib
 import contextlib
 import json
 import re
@@ -76,7 +77,7 @@ def clean_phrase(text: str) -> str:
     return text.strip()
 
 
-def load_rules_from_guide(guide_path: Path):
+def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
     """
     Trích xuất toàn bộ từ cấm và gợi ý thay thế trực tiếp từ Mục 1 và Mục 2 của anti-ai-guide.md.
     """
@@ -124,6 +125,12 @@ def load_rules_from_guide(guide_path: Path):
                 if candidate and len(candidate) <= 35:
                     matches = [candidate]
 
+            target = rules
+            if len(cols) >= 4 and "[Rà theo ngữ cảnh]" in cols[3]:
+                if context_rules is None:
+                    continue
+                target = context_rules
+
             for m in matches:
                 parts = re.split(r'[,/]', m)
                 for p in parts:
@@ -136,14 +143,16 @@ def load_rules_from_guide(guide_path: Path):
                     if p_lower in ["lũ", "toan"]:
                         continue
 
-                    rules[p_lower] = clean_sugg
+                    target[p_lower] = clean_sugg
     except Exception as e:
         print(f"[WARN] Lỗi khi đọc anti-ai-guide.md: {e}")
 
     return rules
 
 
-def check_text_violations(text: str, guide_rules: dict):
+def check_text_violations(
+    text: str, guide_rules: dict, warnings: list | None = None, context_rules: dict | None = None
+):
     """
     Hàm lõi kiểm tra một đoạn văn bản xem có vi phạm dấu câu, regex đặc thù hay từ cấm không.
     Trả về danh sách tuple: (reason, suggestion)
@@ -166,7 +175,10 @@ def check_text_violations(text: str, guide_rules: dict):
 
     # c) Kiểm tra từ cấm lấy động trực tiếp từ anti-ai-guide.md
     text_lower = text_clean.lower()
-    for banned_word, suggest_fix in guide_rules.items():
+    rules = [(phrase, fix, False) for phrase, fix in guide_rules.items()]
+    if warnings is not None and context_rules:
+        rules.extend((phrase, fix, True) for phrase, fix in context_rules.items())
+    for banned_word, suggest_fix, needs_context in rules:
         if "..." in banned_word or "…" in banned_word:
             escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
             word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
@@ -174,6 +186,12 @@ def check_text_violations(text: str, guide_rules: dict):
             word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
 
         if re.search(word_pattern, text_lower):
+            if needs_context:
+                warnings.append((
+                    f"Cụm cần rà theo ngữ cảnh: '{banned_word}'",
+                    "Đối chiếu câu JP và giữ nếu đúng nghĩa, đúng giọng. Có thể cân nhắc: " + suggest_fix,
+                ))
+                continue
             violations.append((
                 f"Từ cấm trong anti-ai-guide.md: '{banned_word}'",
                 f"Thay bằng: {suggest_fix}"
@@ -187,19 +205,17 @@ def check_text_violations(text: str, guide_rules: dict):
         re.IGNORECASE
     )
     ngay_pre_exempt = {"thẳng", "ngay", "ở", "từ", "tại", "đến", "tới", "về", "bên", "trước", "sau", "trong", "ngoài", "trên", "dưới", "giữa"}
-    for m in ngay_pattern.finditer(text_clean):
-        phrase = m.group(1)
-        words = phrase.lower().split()
-        prev_word = words[-2] if len(words) >= 2 else ""
-        if prev_word in ngay_pre_exempt:
-            continue
-        # Tránh báo trùng nếu cụm từ đã được bắt ở mục (c)
-        if any(phrase.lower().endswith(bw) for bw in ("đồng ý ngay", "thực hiện ngay", "thấy rõ ngay", "hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay")):
-            continue
-        violations.append((
-            f"Cấu trúc AI '... ngay': '{phrase}'",
-            "Đổi sang 'lập tức [động từ]' hoặc 'có thể ... ngay lập tức' (giữ nguyên nếu là khẩu ngữ tự nhiên như 'biết ngay mà', 'chạy ngay đi')"
-        ))
+    if warnings is not None:
+        for match in ngay_pattern.finditer(text_clean):
+            phrase = match.group(1)
+            if phrase.lower().split()[-2] in ngay_pre_exempt:
+                continue
+            if any(phrase.lower().endswith(term) for term in (context_rules or {})):
+                continue
+            warnings.append((
+                f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
+                "Kiểm tra nguyên tác có chỉ thời điểm tức thì hay không. Giữ cách nói tự nhiên nếu đúng nghĩa.",
+            ))
 
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
     if text_clean.startswith("- \"") or text_clean.startswith("— \""):
@@ -215,12 +231,9 @@ def print_qa_summary_checklist(file_path: Path, is_success: bool, preflight_ok: 
     print("-" * 80)
     print("📋 BẢNG TỔNG KẾT QA CHECKLIST 7 TIÊU CHÍ (Pre-delivery Checklist):")
     print("-" * 80)
-    c1 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
-    c2 = "✅ ĐẠT" if (is_success and preflight_ok) else "❌ CHƯA ĐẠT"
-    c3 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
-    c4 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
-    c5 = "✅ ĐẠT" if is_success else "⚠️ CẦN SỬA"
-    c6 = "ℹ️ SẴN SÀNG"
+    c1 = c3 = c4 = c6 = "ℹ️ TỰ ĐỐI CHIẾU"
+    c2 = "✅ CƠ HỌC" if (is_success and preflight_ok) else "❌ CHƯA ĐẠT"
+    c5 = "✅ CƠ HỌC" if is_success else "⚠️ CẦN SỬA"
     c7 = "✅ ĐẠT" if re.match(r"^\d+\.md$", file_path.name) else "⚠️ CẦN SỬA"
 
     checklist_items = [
@@ -245,10 +258,15 @@ def lint_file(file_path: Path, workspace_root: Path):
         return False
 
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
-    lines = file_path.read_text(encoding="utf-8").splitlines()
+    lines = file_path.read_text(encoding="utf-8-sig").splitlines()
     errors = []
+    warnings = []
     preflight_ok = True
 
     # 0. Chốt chặn cơ học: Kiểm tra Cổng Tiền Kiểm Tư Duy (.preflight.json)
@@ -277,18 +295,18 @@ def lint_file(file_path: Path, workspace_root: Path):
                             f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: File tiền kiểm '{ch_num}.preflight.json' chưa đạt chuẩn",
                             "Vui lòng chạy lại preflight_validator.py và sửa hết lỗi trong file preflight trước khi linter file md!"
                         ))
-                except Exception:
-                    pass
+                except (ImportError, OSError, ValueError) as error:
+                    preflight_ok = False
+                    errors.append((1, "", f"Không kiểm tra được tiền kiểm: {error}", "Chạy lại validator để xem chi tiết."))
 
     # 1. Kiểm tra tiêu đề chương đầu file
-    if len(lines) > 0:
-        first_line = lines[0].strip()
-        if not re.match(r"^#\s*Chương\s+\d+:\s*.+", first_line):
-            errors.append((
-                1, first_line,
-                "Tiêu đề đầu file sai format chuẩn",
-                "Đổi thành format: `# Chương [số]: [Tên chương]` (chỉ viết hoa đầu câu/tên riêng)"
-            ))
+    first_line = lines[0].strip() if lines else ""
+    header = re.fullmatch(r"#\s*Chương\s+(\d+):\s*(\S.*)", first_line)
+    if not header or (file_path.stem.isdecimal() and int(header[1]) != int(file_path.stem)):
+        errors.append((1, first_line, "Thiếu tiêu đề hoặc số chương sai",
+                       "Dùng # Chương [số]: [Tên chương] và ghi cùng số với tên file."))
+    if not any(line.strip() for line in lines[1:]):
+        errors.append((2, "", "Thiếu nội dung chương", "Điền thân bài trước khi kiểm định."))
 
     # 2. Duyệt từng dòng trong file
     for idx, line in enumerate(lines, start=1):
@@ -296,9 +314,11 @@ def lint_file(file_path: Path, workspace_root: Path):
         if not line_clean:
             continue
 
-        line_violations = check_text_violations(line_clean, guide_rules)
-        for reason, fix in line_violations:
+        context_warnings = []
+        for reason, fix in check_text_violations(line_clean, guide_rules, context_warnings, context_rules):
             errors.append((idx, line_clean, reason, fix))
+        for reason, note in context_warnings:
+            warnings.append((idx, reason, note))
 
     # In kết quả kiểm định
     print("=" * 80)
@@ -306,8 +326,11 @@ def lint_file(file_path: Path, workspace_root: Path):
     print(f"Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc động được nạp)")
     print("=" * 80)
 
+    for line_no, reason, note in warnings:
+        print(f"⚠️ [WARNING] Dòng {line_no}: {reason} ➔ {note}")
     if not errors:
-        print(f"✅ [SUCCESS] 0 lỗi! File {file_path.name} hoàn toàn vượt qua bài kiểm tra!")
+        status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
+        print(f"✅ [{status}] 0 lỗi cơ học trong {file_path.name}.")
         print_qa_summary_checklist(file_path, True, preflight_ok)
         print("=" * 80)
         return True
@@ -389,30 +412,84 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
         return False
 
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
     try:
-        data = json.loads(audit_path.read_text(encoding="utf-8"))
+        data = json.loads(audit_path.read_text(encoding="utf-8-sig"))
     except Exception as e:
         print(f"[ERROR] Không thể đọc JSON từ {audit_path}: {e}")
         return False
 
-    proposals = data.get("proposals", [])
+    if not isinstance(data, dict):
+        print("❌ [FAILED] Audit phải là một đối tượng JSON.")
+        return False
+    chapter = data.get("chapter")
+    proposals = data.get("proposals")
+    legacy = (
+        "agent" not in data and isinstance(chapter, str) and chapter.isdecimal()
+        and type(data.get("total_proposals")) is int
+        and isinstance(proposals, list) and data["total_proposals"] == len(proposals)
+    )
+    valid_agent = data.get("agent") == "novel-editor" and type(chapter) is int and chapter > 0
+    filename_chapter = re.match(r"^(\d+)\.audit(?:\.|$)", audit_path.name)
+    if (
+        not (valid_agent or legacy) or not isinstance(proposals, list)
+        or not isinstance(data.get("summary"), str) or not data["summary"].strip()
+        or (filename_chapter and int(filename_chapter[1]) != int(chapter))
+    ):
+        print("❌ [FAILED] Audit cần agent, chapter, summary và danh sách proposals (có thể rỗng).")
+        return False
+
+    ids = set()
+    line_key, current_key = ("line", "original_text") if legacy else ("line_approx", "current_text")
+    for index, proposal in enumerate(proposals, start=1):
+        if (
+            not isinstance(proposal, dict)
+            or type(proposal.get("id")) is not int or proposal["id"] < 1 or proposal["id"] in ids
+            or type(proposal.get(line_key)) is not int or proposal[line_key] < 1
+            or any(not isinstance(proposal.get(field), str) or not proposal[field].strip()
+                   for field in (current_key, "reason", "reference"))
+            or not isinstance(proposal.get("proposed_text"), str)
+        ):
+            print(f"❌ [FAILED] Đề xuất #{index} thiếu hoặc sai trường theo schema audit.")
+            return False
+        ids.add(proposal["id"])
     errors = []
     warnings = []
 
     aligned_scenes = []
     aligned_path = _find_aligned_for_audit(audit_path, workspace_root, data)
+    digest = data.get("aligned_sha256")
+    if "aligned_sha256" in data and (
+        not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest) or not aligned_path
+    ):
+        print("❌ [FAILED] Không xác minh được aligned_sha256 của audit.")
+        return False
     if aligned_path:
         try:
-            al_data = json.loads(aligned_path.read_text(encoding="utf-8"))
+            aligned_bytes = aligned_path.read_bytes()
+            if digest is not None and hashlib.sha256(aligned_bytes).hexdigest() != digest:
+                print("❌ [FAILED] Audit thuộc file căn chỉnh khác. Cần audit lại.")
+                return False
+            al_data = json.loads(aligned_bytes)
             aligned_scenes = al_data if isinstance(al_data, list) else al_data.get("scenes", [])
-        except Exception:
+            if not isinstance(aligned_scenes, list) or not all(isinstance(item, dict) for item in aligned_scenes):
+                raise ValueError("Scene Blocks sai định dạng.")
+            if digest is not None and not aligned_scenes:
+                raise ValueError("Thiếu Scene Blocks.")
+        except (OSError, ValueError, AttributeError) as error:
             aligned_scenes = []
+            if digest is not None:
+                print(f"❌ [FAILED] Không đọc được file căn chỉnh của audit: {error}")
+                return False
 
     for prop in proposals:
         prop_id = prop.get("id", "?")
-        line_approx = prop.get("line_approx", 0)
+        line_approx = prop[line_key]
         current_text = prop.get("current_text", "") or prop.get("original_text", "")
         proposed_text = prop.get("proposed_text", "")
         if not proposed_text:
@@ -420,9 +497,11 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
 
         # 1. Quét từ cấm trong proposed_text
         for sub_line in proposed_text.splitlines():
-            line_violations = check_text_violations(sub_line, guide_rules)
-            for reason, fix in line_violations:
+            context_warnings = []
+            for reason, fix in check_text_violations(sub_line, guide_rules, context_warnings, context_rules):
                 errors.append((prop_id, line_approx, sub_line, reason, fix))
+            for reason, note in context_warnings:
+                warnings.append((prop_id, line_approx, reason, note))
 
         # 2. Kiểm tra Độ dài 2 Nhánh (Phép Trừ cho Trụ cột 2-5; miễn cảnh báo tăng độ dài nếu sửa Trụ cột 1)
         curr_s = current_text.strip()
@@ -465,7 +544,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
             print(f"    💡 Gợi ý sửa : {suggestion}\n")
 
     if warnings:
-        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} lưu ý về Phép Trừ / Trần dung lượng:\n")
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo về ngữ cảnh, độ dài hoặc tỷ lệ:\n")
         for p_id, line_no, reason, suggestion in warnings:
             print(f"  • Proposal #{p_id} (Dòng ~{line_no}): {reason}")
             print(f"    💡 Lưu ý    : {suggestion}\n")
@@ -475,7 +554,7 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
         print("=" * 80)
         return True
     elif not errors:
-        print(f"✅ [PASSED WITH WARNINGS] Sạch 100% từ cấm. Vui lòng rà soát các cảnh báo Phép Trừ / Length Ceiling ở trên.")
+        print(f"✅ [PASSED WITH WARNINGS] Sạch 100% từ cấm. Vui lòng rà soát các cảnh báo ở trên.")
         print("=" * 80)
         return True
     else:
@@ -486,15 +565,23 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
 def lint_text_string(text: str, workspace_root: Path):
     """Kiểm tra nhanh một chuỗi văn bản đơn lẻ."""
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
-    violations = check_text_violations(text, guide_rules)
+    warnings = []
+    violations = check_text_violations(text, guide_rules, warnings, context_rules)
     print("=" * 80)
     print(f"KIỂM TRA VĂN BẢN TRỰC TIẾP")
     print(f"Đoạn kiểm tra: \"{text}\"")
     print("=" * 80)
+    for reason, note in warnings:
+        print(f"⚠️ [WARNING] {reason} ➔ {note}")
     if not violations:
-        print("✅ [CLEAN] Đoạn văn bản hoàn toàn sạch từ cấm!")
+        status = "PASSED WITH WARNINGS" if warnings else "CLEAN"
+        print(f"✅ [{status}] 0 lỗi cơ học.")
         return True
     else:
         print(f"❌ Phát hiện {len(violations)} vi phạm:")
@@ -514,17 +601,46 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         return False
 
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
     try:
-        data = json.loads(aligned_path.read_text(encoding="utf-8"))
+        data = json.loads(aligned_path.read_text(encoding="utf-8-sig"))
     except Exception as e:
         print(f"[ERROR] Không thể đọc JSON từ {aligned_path}: {e}")
         return False
 
-    scenes = data if isinstance(data, list) else data.get("scenes", [])
+    scenes = data.get("scenes") if isinstance(data, dict) else data
+    if not isinstance(scenes, list) or not scenes:
+        print("❌ [FAILED] File căn chỉnh phải có danh sách Scene Block.")
+        return False
+    nuances = data.get("style_nuances", []) if isinstance(data, dict) else []
+    if not isinstance(nuances, list) or any(not isinstance(item, dict) for item in nuances):
+        print("❌ [FAILED] 'style_nuances' phải là danh sách đối tượng.")
+        return False
+
+    previous_id = -1
+    previous_line = 0
+    for index, scene in enumerate(scenes, start=1):
+        if (
+            not isinstance(scene, dict)
+            or any(type(scene.get(field)) is not int for field in ("block_id", "vi_start_line", "vi_end_line"))
+            or any(not isinstance(scene.get(field), str) or not scene[field].strip() for field in ("jp_text", "vi_text"))
+            or scene["block_id"] <= previous_id or scene["vi_start_line"] <= previous_line
+            or scene["vi_end_line"] < scene["vi_start_line"]
+        ):
+            print(f"❌ [FAILED] Scene Block #{index} thiếu nội dung hoặc sai chỉ mục.")
+            return False
+        previous_id = scene["block_id"]
+        previous_line = scene["vi_end_line"]
+    if previous_id < 1:
+        print("❌ [FAILED] File căn chỉnh chỉ có tiêu đề, thiếu thân bài.")
+        return False
+
     errors = []
-    preflight_ok = True
     warnings = []
 
     for s_idx, scene in enumerate(scenes, start=1):
@@ -534,9 +650,11 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         if not vi_text:
             continue
 
-        violations = check_text_violations(vi_text, guide_rules)
-        for reason, fix in violations:
+        context_warnings = []
+        for reason, fix in check_text_violations(vi_text, guide_rules, context_warnings, context_rules):
             errors.append((f"Block {b_id:2d}", vi_text, reason, fix))
+        for reason, note in context_warnings:
+            warnings.append((f"Block {b_id:2d}", jp_text, vi_text, reason, note))
 
         jp_paras = [p.strip() for p in jp_text.split("\n\n") if p.strip()]
         vi_paras = [p.strip() for p in vi_text.split("\n\n") if p.strip()]
@@ -579,8 +697,6 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
                         "Đoạn này rất ngắn so với câu JP tương ứng; rà soát nguy cơ gọt quá đà, nén chữ gãy nghĩa hoặc thiếu từ nối ngữ pháp."
                     ))
 
-    nuances = data.get("style_nuances", []) if isinstance(data, dict) else []
-
     print("=" * 80)
     print(f"BÁO CÁO KIỂM ĐỊNH SONG NGỮ ALIGNED LINTER (Radar Chỉ Điểm): {aligned_path.name}")
     print(f"Tổng số Scene Blocks: {len(scenes)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc động)")
@@ -608,7 +724,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
 
     if warnings:
-        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo khoảng neo dung lượng (Trần trên / Sàn dưới) hoặc lệch đoạn:\n")
+        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo ngữ cảnh, dung lượng hoặc lệch đoạn:\n")
         for s_label, jp, vi, reason, suggestion in warnings:
             jp_snip = jp if len(jp) <= 50 else jp[:47] + "..."
             vi_snip = vi if len(vi) <= 65 else vi[:62] + "..."
@@ -622,7 +738,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         print("=" * 80)
         return True
     elif not errors:
-        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo tham chiếu Trần/Sàn ở trên.")
+        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo ở trên.")
         print("=" * 80)
         return True
     else:
@@ -643,54 +759,44 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
         return False
 
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
     try:
-        data = json.loads(preflight_path.read_text(encoding="utf-8"))
+        data = json.loads(preflight_path.read_text(encoding="utf-8-sig"))
     except Exception as e:
         print(f"❌ [ERROR] Không thể đọc JSON từ {preflight_path}: {e}")
         return False
 
-    chapter = data.get("chapter", "?")
-    traps = data.get("anti_ai_traps_identified", [])
-    syntax_locks = data.get("syntactic_rhythm_locks", [])
-    drills = data.get("key_sentences_drill", [])
+    if not isinstance(data, dict):
+        print("❌ [FAILED] Tiền kiểm phải là một đối tượng JSON.")
+        return False
 
+    chapter = data.get("chapter", "?")
     errors = []
     total_checked = 0
-
-    # 1. Quét mandatory_plain_vietnamese
-    if isinstance(traps, list):
-        for idx, t in enumerate(traps, start=1):
-            text = str(t.get("mandatory_plain_vietnamese", "")).strip()
+    for label, key, field in (
+        ("Bẫy", "anti_ai_traps_identified", "mandatory_plain_vietnamese"),
+        ("Khóa cú pháp", "syntactic_rhythm_locks", "locked_vietnamese"),
+        ("Câu đối chiếu", "key_sentences_drill", "locked_vietnamese"),
+    ):
+        entries = data.get(key)
+        if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):
+            errors.append(f"{label}: cần danh sách đối tượng.")
+            continue
+        for idx, entry in enumerate(entries, start=1):
+            text = str(entry.get(field, "")).strip()
             if not text:
                 continue
             total_checked += 1
-            v_list = check_text_violations(text, guide_rules)
-            for reason, fix in v_list:
-                errors.append(f"Bẫy #{idx} (mandatory_plain_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
-
-    # 2. Quét syntactic_rhythm_locks
-    if isinstance(syntax_locks, list):
-        for idx, sl in enumerate(syntax_locks, start=1):
-            text = str(sl.get("locked_vietnamese", "")).strip()
-            if not text:
-                continue
-            total_checked += 1
-            v_list = check_text_violations(text, guide_rules)
-            for reason, fix in v_list:
-                errors.append(f"Khóa cú pháp #{idx} (locked_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
-
-    # 3. Quét key_sentences_drill
-    if isinstance(drills, list):
-        for idx, d in enumerate(drills, start=1):
-            text = str(d.get("locked_vietnamese", "")).strip()
-            if not text:
-                continue
-            total_checked += 1
-            v_list = check_text_violations(text, guide_rules)
-            for reason, fix in v_list:
-                errors.append(f"Câu phẫu thuật #{idx} (locked_vietnamese: \"{text}\"): {reason} ➔ Gợi ý: {fix}")
+            context_warnings = []
+            for reason, fix in check_text_violations(text, guide_rules, context_warnings, context_rules):
+                errors.append(f"{label} #{idx} ({field}): {reason} ➔ {fix}")
+            for reason, note in context_warnings:
+                print(f"⚠️ [WARNING] {label} #{idx} ({field}): {reason} ➔ {note}")
 
     print("=" * 80)
     print(f"BÁO CÁO KIỂM ĐỊNH LINTER TIỀN KIỂM (PRE-FLIGHT): {preflight_path.name}")
@@ -720,7 +826,11 @@ def lint_file_lines(file_path: Path, workspace_root: Path):
         return False
 
     guide_path = workspace_root / ".agents" / "references" / "anti-ai-guide.md"
-    guide_rules = load_rules_from_guide(guide_path)
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    if not guide_rules:
+        print("❌ [FAILED] Không nạp được danh sách từ cấm.")
+        return False
 
     lines = [line.strip() for line in file_path.read_text(encoding="utf-8").splitlines() if line.strip()]
     errors = []
@@ -731,9 +841,11 @@ def lint_file_lines(file_path: Path, workspace_root: Path):
     print("=" * 80)
 
     for idx, line in enumerate(lines, start=1):
-        v_list = check_text_violations(line, guide_rules)
-        for reason, fix in v_list:
-            errors.append(f"Dòng {idx} (\"{line}\"): {reason} ➔ Gợi ý: {fix}")
+        context_warnings = []
+        for reason, fix in check_text_violations(line, guide_rules, context_warnings, context_rules):
+            errors.append(f'Dòng {idx} ("{line}"): {reason} ➔ {fix}')
+        for reason, note in context_warnings:
+            print(f"⚠️ [WARNING] Dòng {idx}: {reason} ➔ {note}")
 
     if errors:
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm:\n")

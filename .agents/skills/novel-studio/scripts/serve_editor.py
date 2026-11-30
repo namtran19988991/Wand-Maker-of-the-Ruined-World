@@ -15,13 +15,15 @@ os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 
 import re
 import json
-import socket
+import errno
 import argparse
 import subprocess
 from pathlib import Path
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 import threading
+from urllib.error import URLError
+from urllib.request import Request, urlopen
 import time
 
 def get_workspace_root() -> Path:
@@ -132,58 +134,22 @@ def scan_project_chapters(workspace_root: Path):
 
     return chapters
 
-def kill_existing_servers(port=3006):
-    """
-    Tự động quét và giải phóng cổng mạng, đồng thời đóng triệt để mọi tiến trình cũ đang chiếm cổng
-    trước khi khởi động server mới, ngăn chặn hoàn toàn việc xung đột hoặc tranh chấp cổng.
-    """
-    current_pid = os.getpid()
-    killed = set()
-
-    # 1. Thử gửi yêu cầu shutdown duyên dáng qua endpoint /api/shutdown trước
+def stop_server(port: int = 3006) -> bool:
+    """Dừng Studio của workspace này sau khi xác nhận danh tính dịch vụ."""
+    base_url = f"http://127.0.0.1:{port}"
     try:
-        import urllib.request
-        req = urllib.request.Request(f"http://127.0.0.1:{port}/api/shutdown", data=b"", method="POST")
-        urllib.request.urlopen(req, timeout=1.0)
-        time.sleep(0.5)
-    except Exception:
-        pass
-
-    # 2. Dùng netstat để quét tìm dứt điểm bất kỳ tiến trình nào đang chiếm cổng port
-    if sys.platform == 'win32':
-        try:
-            res = subprocess.run(['netstat', '-ano'], capture_output=True, text=True)
-            for line in res.stdout.splitlines():
-                if f':{port}' in line and 'LISTENING' in line:
-                    parts = line.strip().split()
-                    if parts:
-                        try:
-                            pid = int(parts[-1])
-                            if pid > 0 and pid != current_pid:
-                                subprocess.run(['taskkill', '/F', '/PID', str(pid)], capture_output=True)
-                                killed.add(pid)
-                        except ValueError:
-                            pass
-        except Exception:
-            pass
-    else:
-        # Linux / macOS
-        try:
-            subprocess.run(['fuser', '-k', f'{port}/tcp'], capture_output=True)
-        except Exception:
-            pass
-
-    if killed:
-        print(f"🧹 Đã đóng {len(killed)} tiến trình cũ đang chiếm cổng {port} (PIDs: {list(killed)})")
-        time.sleep(0.5)
-
-
-def find_available_port(start_port=3006, max_tries=50):
-    for port in range(start_port, start_port + max_tries):
-        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
-            if s.connect_ex(('127.0.0.1', port)) != 0:
-                return port
-    return start_port
+        with urlopen(f"{base_url}/api/status", timeout=2) as response:
+            status = json.load(response)
+        if not isinstance(status, dict) or status.get("service") != "novel-studio" or status.get("workspace") != str(WORKSPACE_ROOT):
+            raise ValueError("Dịch vụ ở cổng này không phải Studio của workspace hiện tại.")
+        request = Request(f"{base_url}/api/shutdown", data=b"", method="POST")
+        with urlopen(request, timeout=2) as response:
+            response.read()
+    except (URLError, OSError, ValueError) as error:
+        print(f"Không dừng Studio ở cổng {port}: {error}", file=sys.stderr)
+        return False
+    print(f"Đã gửi yêu cầu dừng Studio ở cổng {port}.")
+    return True
 
 
 class EditorRequestHandler(BaseHTTPRequestHandler):
@@ -235,6 +201,8 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
 
         elif parsed_path == '/api/status':
             status_data = {
+                "service": "novel-studio",
+                "workspace": str(WORKSPACE_ROOT),
                 "status": "online",
                 "chapter": str(self.chapter_num),
                 "md_file": str(self.md_file_path),
@@ -293,7 +261,7 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
                 proposals = []
                 if audit_file.exists():
                     try:
-                        audit_data = json.loads(audit_file.read_text(encoding='utf-8'))
+                        audit_data = json.loads(audit_file.read_text(encoding='utf-8-sig'))
                         proposals = audit_data.get("proposals", [])
                     except Exception:
                         pass
@@ -370,7 +338,7 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
 
                 # Chạy linter tự động
                 linter_script = WORKSPACE_ROOT / ".agents" / "skills" / "novel-translator" / "scripts" / "linter.py"
-                linter_result = {"errors": 0, "output": "Linter not found"}
+                linter_result = {"errors": -1, "output": "Không tìm thấy linter."}
 
                 if linter_script.exists():
                     try:
@@ -432,12 +400,8 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
 
 
 def run_server(chapter=None, port=None, html_path=None):
-    target_port = port if port is not None else 3006
-    # Luôn tự động dọn sạch các tiến trình cũ đang chiếm cổng trước khi bind
-    kill_existing_servers(target_port)
-
     if port is None:
-        port = target_port
+        port = 3006
 
     if not chapter:
         chapters = scan_project_chapters(WORKSPACE_ROOT)
@@ -460,7 +424,13 @@ def run_server(chapter=None, port=None, html_path=None):
 
     # Trên Windows tắt reuse_address để tránh tình trạng nhiều tiến trình cùng bind vào 1 cổng
     HTTPServer.allow_reuse_address = (sys.platform != 'win32')
-    server = HTTPServer(('127.0.0.1', port), EditorRequestHandler)
+    try:
+        server = HTTPServer(('127.0.0.1', port), EditorRequestHandler)
+    except OSError as error:
+        if error.errno == errno.EADDRINUSE or getattr(error, "winerror", None) == 10048:
+            print(f"Cổng {port} đang bận. Dùng lại Studio nếu đúng workspace, hoặc chọn cổng khác.", file=sys.stderr)
+            return 1
+        raise
     actual_port = server.server_address[1]
 
     # Đồng bộ khởi tạo: render lại HTML với đúng port thực tế của server
@@ -495,6 +465,7 @@ def run_server(chapter=None, port=None, html_path=None):
             time.sleep(0.5)
     server.server_close()
     print("Server đã đóng an toàn.")
+    return 0
 
 
 def main():
@@ -502,16 +473,13 @@ def main():
     parser.add_argument("chapter", nargs="?", default=None, help="Số thứ tự chương (vd: 32). Mặc định tự chọn chương mới nhất")
     parser.add_argument("--port", type=int, default=3006, help="Cổng chạy server (mặc định cố định 3006)")
     parser.add_argument("--html-path", default=None, help="Đường dẫn file HTML giao diện")
-    parser.add_argument("--stop", action="store_true", help="Dừng toàn bộ các tiến trình serve_editor đang chạy và giải phóng cổng 3006")
+    parser.add_argument("--stop", action="store_true", help="Dừng Studio của workspace này ở cổng chỉ định")
     args = parser.parse_args()
 
     if args.stop:
-        kill_existing_servers(args.port)
-        print(f"✅ Đã giải phóng hoàn toàn cổng {args.port}!")
-        return
-
-    run_server(args.chapter, args.port, args.html_path)
+        return 0 if stop_server(args.port) else 1
+    return run_server(args.chapter, args.port, args.html_path)
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

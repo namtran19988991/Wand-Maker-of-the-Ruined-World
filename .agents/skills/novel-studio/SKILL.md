@@ -1,55 +1,19 @@
 ---
 name: novel-studio
-description: Khởi tạo Studio Đọc & Biên Tập Trực Quan (Interactive Light Novel Reader & Studio) và Micro Server cục bộ cố định ở cổng 3006, hỗ trợ đọc toàn bộ chương, chuyển đổi chương động, chỉnh sửa trực tiếp tại chỗ (inline editing), mở Drawer gợi ý biên tập tinh gọn sát gốc từ BTV và tự động lưu 100% vào file [số].md.
+description: Mở Studio cục bộ để đọc bản dịch, xem đề xuất BTV, chuyển chương và lưu hiệu đính vào Markdown. Cổng mặc định là 3006.
 ---
 
-# Kỹ Năng Studio Đọc & Biên Tập Trực Quan (Novel Studio Skill)
+# Mở Studio đọc và biên tập
 
-Kỹ năng này chuyên trách tầng hiển thị (Presentation & Tooling Layer) cho dự án dịch tiểu thuyết: biến file bản dịch Markdown `[số].md` và file thẩm định `.agents/resources/[số].audit.json` thành một ứng dụng Web Studio đọc và chỉnh sửa tương tác trực tiếp chạy trên cổng cục bộ `http://localhost:3006`.
+Dùng khi có file chương `[số].md` và audit hợp lệ khớp bản dịch. Studio hiển thị đề xuất cho người dùng tự quyết định và chạy linter khi họ lưu. Các lệnh chạy từ gốc workspace với Python như trong [sổ tay CLI](../../references/tooling-guide.md).
 
----
+1. Chọn đường dẫn HTML trong thư mục làm việc có quyền ghi. **Ưu tiên lưu vào thư mục Artifacts của phiên chat Antigravity** (`<artifactDir>/reader_chapter_[số].html`, ví dụ `<appDataDir>\brain\<conversation-id>\reader_chapter_[số].html`) để tránh làm bẩn thư mục tài nguyên và repository dự án. Nếu không có thư mục artifact thì dùng `.agents/resources/reader_chapter_[số].html`.
+2. Kiểm tra `http://127.0.0.1:3006/api/status`. Nếu là `novel-studio` của workspace này, dùng lại và mở chương với `/?chapter=[số]` hoặc bộ chọn chương. Nếu cổng rảnh, chạy lệnh dưới. Nếu cổng bận do dịch vụ khác, chọn cổng loopback còn trống và dùng cùng cổng trong cả hai lệnh.
+3. Sinh HTML và khởi chạy server ở chế độ nền hoặc trong phiên lệnh có thể theo dõi. Dùng cơ chế của môi trường. Ví dụ trên Windows, nếu dùng `Start-Process` thì khởi chạy ẩn. Chỉ báo URL sau khi `/api/status` xác nhận đúng dịch vụ, workspace và chương.
 
-## 1. Kiến Trúc Hoạt Động (Architecture)
+```powershell
+python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json <đường_dẫn_html> 3006
+python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path <đường_dẫn_html>
+```
 
-Quy trình sử dụng bộ đôi công cụ:
-1. **`generate_reader_editor.py`**:
-   - Đọc file `[số].md` và `.agents/resources/[số].audit.json`.
-   - Phân tích thành các khối đoạn văn (Paragraph Blocks) với typography chuẩn Web Novel (chỉnh được font Serif/Sans, cỡ chữ, độ rộng trang).
-   - Tự động ánh xạ từng đề xuất của Subagent vào đúng đoạn văn bản tương ứng (`💡 Đề xuất #X`).
-   - Hỗ trợ gõ phím trực tiếp vào đoạn văn để sửa tại chỗ (Direct Inline Editing), hiển thị viền xanh `border-emerald` và nút `↺ Hoàn tác`.
-   - Tích hợp **Drawer trượt cố định từ cạnh phải màn hình** hiển thị chi tiết gợi ý của Subagent (So sánh trước/sau, lý do, tham chiếu) kèm nút `⚡ Áp Dụng Ngay`, `✍️ Áp Dụng & Sửa Thêm` và hoàn tác độc lập.
-   - Hỗ trợ đổi chương động trực tiếp trên Header: quét thời gian thực toàn bộ danh sách chương trong dự án mỗi khi mở menu.
-2. **`serve_editor.py`**:
-   - Micro HTTP Server cục bộ (chỉ dùng thư viện chuẩn Python, không cần cài đặt thêm).
-   - Cố định cổng mạng ở `http://localhost:3006`.
-   - **Cơ chế tự động dọn sạch tiến trình cũ:** Tự động quét và đóng toàn bộ các tiến trình cũ đang chiếm cổng 3006 trước khi bind cổng mới, ngăn chặn 100% tình trạng tranh chấp cổng hoặc cache ngầm.
-   - Hỗ trợ cờ `--stop` để dừng toàn bộ server bất kỳ lúc nào: `python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop`.
-   - Tự động nhận diện thư mục gốc dự án động (dynamic root detection), không đặt cứng đường dẫn, bảo đảm di chuyển giữa các dự án hoạt động ngay.
-   - Endpoint `GET /api/chapters`: Quét động và nạp lại toàn bộ danh sách chương truyện có trong dự án theo thời gian thực (tự động kiểm tra file `.audit.json` trong `.agents/resources/`).
-   - Endpoint `GET /api/content?chapter=[số]`: Nạp nội dung, phân đoạn và gợi ý của bất kỳ chương nào được chọn.
-   - Endpoint `POST /api/save`: Ghi đè trực tiếp vào file `[số].md` tương ứng trên ổ đĩa và tự động kích hoạt `linter.py [số].md` kiểm tra đạt 0 lỗi.
-   - Endpoint `POST /api/shutdown`: Đóng server an toàn khi hoàn tất.
-3. **`stop_editor.py`**:
-   - Kịch bản độc lập một chạm để dừng và giải phóng hoàn toàn cổng 3006:
-     ```bash
-     python -B .agents/skills/novel-studio/scripts/stop_editor.py
-     ```
-
----
-
-## 2. Quy Trình Vận Hành Của Main Agent (Workflow)
-
-Sau khi Subagent `novel-editor` hoàn tất kiểm toán và tạo file `.agents/resources/[số].audit.json`:
-
-1. **Bước 1 — Sinh file giao diện HTML:**
-   ```bash
-   python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json "<artifactDir>/reader_chapter_[số].html" 3006
-   ```
-2. **Bước 2 — Khởi chạy Micro Local Server trên cổng 3006 (Chạy ngầm):**
-   - Main Agent dùng `run_command` với tham số `IsDaemon: true`:
-   ```bash
-   python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path "<artifactDir>/reader_chapter_[số].html"
-   ```
-3. **Bước 3 — Xuất báo cáo hoàn tất tổng hợp:**
-   - Đưa link `http://localhost:3006` vào báo cáo hoàn tất chương để người dùng trực tiếp trải nghiệm và hiệu đính theo ý muốn.
-
+Lúc cần dừng, dùng `python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop --port 3006` (hoặc `stop_editor.py 3006`). Lệnh chỉ yêu cầu dừng Studio của workspace hiện tại. Khi không chạy hoặc không truy cập được server, bàn giao Markdown và audit. Nếu HTML đã sinh, có thể gửi thêm file đó để đọc. Chức năng lưu trực tiếp cần server hoạt động.

@@ -43,7 +43,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   ```
   - **Cột 1 (Từ gốc / Cấu trúc JP):** Bắt buộc phải có từ hoặc ngữ pháp tiếng Nhật nguyên tác (ví dụ: `修得する`, `あいつ`, `魔物`, `落ちる`). Đây là nguồn để script `trap_scanner.py` quét tự động bẫy thực tế từ file tiếng Nhật!
   - **Cột 2 (CẤM DÙNG ❌):** Chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`.
-    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông, từ đơn đa nghĩa thông dụng hoặc các từ khẩu ngữ thông thường (có thể hợp lệ trong thoại nói đùa) vào dạng từ cấm đơn lẻ đứng một mình trong `anti-ai-guide.md` chỉ vì AI dùng sai ở ngữ cảnh trần thuật trung tính — những trường hợp lệch tầng từ vựng phụ thuộc ngữ cảnh phải phân luồng sang Mục 8.4 của `style-guide.md` và `Trụ cột 4` của `style-audit-rubric.md`. Linter sẽ dựa vào bảng `anti-ai-guide.md` để quét tự động 100%.
+    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông, từ đơn đa nghĩa thông dụng hoặc các từ khẩu ngữ thông thường (có thể hợp lệ trong thoại nói đùa) vào dạng từ cấm đơn lẻ đứng một mình trong `anti-ai-guide.md` chỉ vì AI dùng sai ở ngữ cảnh trần thuật trung tính — những trường hợp lệch tầng từ vựng phụ thuộc ngữ cảnh phải phân luồng sang Mục 8.4 của `style-guide.md` và `Trụ cột 4` của `style-audit-rubric.md`. Nếu cần máy chỉ điểm mẫu phụ thuộc ngữ cảnh, ghi **[Rà theo ngữ cảnh]** ở cột 4 để linter phát cảnh báo. Dùng lỗi cứng cho trường hợp luôn phải sửa.
   - **Cột 3 (BẮT BUỘC ✅):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế (in đậm hoặc in nghiêng rõ ràng).
   - **Cột 4 (Lý do & Sắc thái cốt lõi):** Giải thích ngắn gọn tại sao cấm và sắc thái cần truyền tải, làm nguồn tri thức để Main Agent lập phương án dịch trong Cổng Tiền Kiểm (Preflight Gate).
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không thêm/bớt cột của bảng, không để trống cột JP, không chèn các đoạn phân tích tình huống lê thê làm phình to bảng tra cứu nhanh.
@@ -67,8 +67,8 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   1. **Bước A — Thẩm định & Định vị nhóm bối cảnh:**
      - Xác định phân cảnh mới thuộc Nhóm Bối Cảnh nào trong **Bảng Điều Hướng Phân Nhóm Bối Cảnh** ở đầu file `human-samples.md`.
      - **Cơ chế thay thế / tinh lọc tự động:**
-       * *Trường hợp nhóm đó chưa đủ 3-4 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
-       * *Trường hợp nhóm đó đã đủ 3-4 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ ít điển hình nhất** trong nhóm đó, **tuyệt đối không nối thêm làm phình to file**.
+       * *Trường hợp nhóm đó chưa đủ 2–3 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
+       * *Trường hợp nhóm đó đã đủ 2–3 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ ít điển hình nhất** trong nhóm đó, **tuyệt đối không nối thêm làm phình to file**.
        * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới:* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
      - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
        Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)`.
@@ -105,11 +105,11 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
 
 1. **Nếu phát sinh nhân vật mới:**
    ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py character "<tên JP>" "<tên VI>" "<vai trò/đặc điểm>"
+   python -B .agents/skills/novel-translator/scripts/entity_recorder.py character --jp "<tên JP>" --vi "<tên VI>" --role "<vai trò/đặc điểm>"
    ```
 2. **Nếu phát sinh cặp quan hệ xưng hô mới:**
    ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship "<A>" "<B>" "<A xưng>" "<A gọi B>" "<ghi chú>"
+   python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship --a "<A>" --b "<B>" --self-a "<A xưng>" --call-b "<A gọi B>" --note "<ghi chú>"
    ```
    *(Script sẽ tự động chặn cứng nếu phát hiện dấu gạch chéo `/` ở cột đại từ đối thoại).*
 3. **Nếu phát sinh thuật ngữ mới hoặc câu thần chú mới (thuộc 1 trong 11 phân mục của `glossary.md`):**

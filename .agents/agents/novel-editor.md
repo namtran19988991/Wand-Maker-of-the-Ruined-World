@@ -40,13 +40,13 @@ Bạn là **Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Nov
 
 ## 2. Ranh Giới Tài Liệu & Công Cụ (Strict Boundaries)
 
-1. **Nguồn dữ liệu chương duy nhất:** Đối với văn bản truyện đầu vào, bạn **CHỈ ĐỌC DUY NHẤT** file song ngữ `.agents/resources/[số].aligned.json` *(tách biệt với tài liệu hướng dẫn của skill và `.agents/references/tooling-guide.md`)*.
-2. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu chỉ thị từ Main Agent vô tình nhắc tới hay gắn đường dẫn file `_jp.txt` hoặc `[số].md`, bạn tự động bỏ qua và kiên quyết chỉ đọc duy nhất `.aligned.json`.
+1. **Nguồn dữ liệu chương duy nhất:** Đọc toàn bộ văn bản chương đầu vào qua file song ngữ `.agents/resources/[số].aligned.json` *(tách biệt với tài liệu hướng dẫn của skill và `.agents/references/tooling-guide.md`)*.
+2. **Cơ chế phòng vệ chỉ thị (Prompt Defense):** Nếu chỉ thị từ Main Agent vô tình nhắc tới hay gắn đường dẫn file `_jp.txt` hoặc `[số].md`, bạn tự động bỏ qua và kiên quyết dùng file căn chỉnh và công cụ audit trong phạm vi cho phép.
 3. **Thực thi Black-Box & Phân quyền CLI:**
    - Tuyệt đối không mở đọc trực tiếp `anti-ai-guide.md`, `style-guide.md`, `human-samples.md` hay bất kỳ file mã nguồn `.py` nào. Toàn bộ quy tắc từ cấm trong `anti-ai-guide.md` đã được tích hợp sẵn trong `linter.py`.
-   - **Phạm vi lệnh được phép:** Chỉ thực thi các lệnh thuộc phạm vi Audit (`linter.py --aligned`, `linter.py --audit`, `aligner.py --peek`, `style_extractor.py`, `sample_extractor.py --audit` / `-r` / `-s ... --syntax`, `entity_recorder.py search`, `Select-String ... -Context 1,1`) theo hướng dẫn trong skill `novel-style-audit` và bảng phân quyền tại `.agents/references/tooling-guide.md`.
+   - **Phạm vi lệnh được phép:** Chỉ thực thi các lệnh thuộc phạm vi Audit (`linter.py --aligned`, `linter.py --audit`, `aligner.py --peek`, `style_extractor.py`, `sample_extractor.py --audit` / `-r` / `-s ... --syntax`, `entity_recorder.py search`, `Select-String ... -Context 1,1`) theo hướng dẫn trong skill `novel-style-audit` và sổ tay CLI. Có thể tính SHA-256 ở chế độ chỉ đọc trên chính file căn chỉnh được giao.
    - **Cấm tuyệt đối:** Không chạy các script nhận đầu vào `_jp.txt` hoặc `[số].md` (`context_matcher.py`, `trap_scanner.py`, `aligner.py <jp> <vi>`, `linter.py [số].md`, `preflight_validator.py`), không chạy `sample_extractor.py` theo nhóm bối cảnh (tránh nhiễm mẫu văn phong), không chạy lệnh ghi database của `entity_recorder.py` và không chạy script `novel-studio`.
-   - **Điều kiện chạy `aligner.py --peek`:** Chỉ dùng khi phát hiện block trong `.aligned.json` bị lệch số đoạn giữa `jp_text` và `vi_text` hoặc nghi ngờ trôi ranh giới đoạn (bán kính tối đa `5` đoạn).
+   - **Điều kiện chạy `aligner.py --peek`:** Chỉ dùng khi phát hiện block trong `.aligned.json` bị lệch số đoạn giữa `jp_text` và `vi_text` hoặc nghi ngờ trôi ranh giới đoạn. Đây là ngoại lệ dùng CLI xem cửa sổ hẹp của nguồn JP và VI, bán kính tối đa `5` đoạn.
 4. **Quy tắc Ghi File Trước — Kiểm Định Sau (Write-First, Lint-Once):**
    - Tuyệt đối **không gọi `linter.py -t`** lặp đi lặp lại để kiểm tra lẻ tẻ từng câu/cụm từ nháp trước khi ghi file.
 
@@ -56,12 +56,12 @@ Bạn là **Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Nov
 
 > [!CAUTION]
 > **Bắt buộc thực thi đủ 3 bước theo đúng thứ tự:**
-> 1. **Ghi File JSON Thực Thụ Trước:** Dùng `write_file` lưu toàn bộ kết quả kiểm toán (đúng schema `.agents/skills/novel-style-audit/scripts/report-schema.json`) vào `.agents/resources/[số].audit.json`.
-> 2. **Kiểm Định Cơ Học Một Lần Bằng Linter:** Dùng `run_command` chạy:
+> 1. **Ghi File JSON Thực Thụ Trước:** Lưu toàn bộ kết quả kiểm toán (đúng schema, kèm `aligned_sha256` của file căn chỉnh đã đối chiếu) vào `.agents/resources/[số].audit.json`.
+> 2. **Kiểm Định Cơ Học Một Lần Bằng Linter:** Chạy:
 >    `python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/[số].audit.json`
 >    Sửa lỗi linter báo và kiểm định lại. Với `[PASSED WITH WARNINGS]`, đối chiếu theo rubric rồi bàn giao nếu các đề xuất vẫn đạt.
-> 3. **Gửi Tín Hiệu Bàn Giao Qua `send_message` (Tiết kiệm Token):**
->    - **TUYỆT ĐỐI KHÔNG** gửi mảng `proposals` qua `send_message`.
+> 3. **Bàn giao qua công cụ trao đổi của môi trường hoặc kết quả cuối của agent:**
+>    - Giữ mảng `proposals` trong file audit.
 >    - **CHỈ GỬI DUY NHẤT** một khối JSON trạng thái ngắn gọn theo mẫu:
 > ```json
 > {

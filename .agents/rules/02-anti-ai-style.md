@@ -27,7 +27,7 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 ## 2. Năm Trụ Cột Văn Phong Bất Biến & Ranh Giới Chuyển Ngữ
 
 1. **Cấm Translationese & Cấu trúc sáo rỗng:**
-   - Cấm các lối dịch thụ động rập khuôn, trạng từ hóa nhấn mạnh thừa thãi và toàn bộ cấu trúc Translationese theo danh mục quy định tại Bảng 1 của `anti-ai-guide.md`.
+   - Cấm các lối dịch thụ động rập khuôn, trạng từ hóa nhấn mạnh thừa thãi và toàn bộ cấu trúc Translationese theo danh mục tại Bảng 1 của `anti-ai-guide.md`. Các dòng ghi **[Rà theo ngữ cảnh]** cần đối chiếu câu JP để quyết định.
 2. **Cấm bôi vẽ, phóng tác & Ranh giới Biến tấu Hợp lệ (Semantic & Syntactic Equivalence):**
    - Triệt để tuân thủ nguyên tắc Tương đương cấu trúc và Khoảng neo dung lượng tại `01-translation-core.md`: Tuyệt đối không chèn thêm thán từ đầu/cuối câu, phó từ phóng đại mức độ, từ nối chuyển tiếp hoặc giải thích ngầm khi câu gốc không có tương đương.
    - **Ranh giới chuyển ngữ**
@@ -55,11 +55,11 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 
 ---
 
-## 3. Giao Thức Kiểm Duyệt Sâu Bắt Buộc Trong `<thought>` (Mandatory CoT Audit Protocol)
+## 3. Đối chiếu câu dịch và tự rà soát
 
 > [!IMPORTANT]
 > **NGHIÊM CẤM SUY NGHĨ HÌNH THỨC HOẶC TỰ DO CẢM THỤ VĂN HỌC:**
-> Trong thẻ `<thought>`, Main Agent tuyệt đối không phân tích tâm lý để "làm đẹp/nhuận sắc" câu văn. Toàn bộ dung lượng `<thought>` phải dùng để thực thi **Quy trình Kiểm toán 4 Giai đoạn** dưới đây:
+> Thực hiện các bước đối chiếu dưới đây và ghi bằng chứng cần thiết trong tiền kiểm hoặc audit.
 
 ### Giai đoạn 1: Quét Động Bảng Điều Hướng & Trích Xuất Mẫu Ở Chế Độ "Cách Ly Cú Pháp"
 1. **Bước 1.1: Quét động Bảng Điều Hướng (Dynamic Taxonomy Lookup):**
@@ -81,7 +81,7 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 ### Giai đoạn 2: Lập Ma Trận Bẫy Dịch Máy & Khóa Nhịp Cú Pháp (Pre-flight Lexical & Syntactic Lock)
 1. **Khóa từ vựng mộc mạc (`anti_ai_traps_identified`):** Dựa trên kết quả quét bẫy thực tế từ `context_matcher.py` (Mục 4), liệt kê các cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3). Khóa phương án dịch mộc mạc đời thường tương ứng trước khi tiến hành dịch.
 2. **Khóa nhịp cú pháp (`syntactic_rhythm_locks`):** Khóa trước cấu trúc và nhịp ngắt cho các câu then chốt trong chương:
-   - Bắt buộc có **ít nhất 1 câu khóa không đổi cú pháp** (`lock_type: "clause_parity_lock"`): Giữ nguyên số lượng mệnh đề 1:1, cấm tự ý chèn cặp liên từ phân tích hoặc từ nối giải thích khi nguyên tác không có.
+   - Dùng **câu khóa giữ nhịp** (`lock_type: "clause_parity_lock"`) khi câu Việt đã thuận và giữ đúng quan hệ giữa các vế.
    - Với câu cần đổi cú pháp (`lock_type: "special_structure_exception"`), ghi chỗ bản Việt bám gốc bị vướng và cách xử lý đã chọn. Ghi cả các câu JP liên quan nếu cách xử lý là gộp câu.
 3. Ghi các khóa vào `.agents/resources/[số].preflight.json` và chạy `preflight_validator.py`. Với `special_structure_exception`, dẫn `style-guide.md Mục 11` trong `reference`. Ghi thêm số mục và ví dụ đối chiếu nếu đã dùng một mục con hoặc bài mẫu cụ thể. Các câu khóa hoặc câu phẫu thuật tham khảo tài liệu cũng ghi số mục đã dùng.
 
@@ -89,7 +89,7 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 
 > [!CAUTION]
 > **MỎ NEO NGHĨA ĐEN BẮT BUỘC (MANDATORY LITERAL ANCHOR):**
-> Để ngăn chặn việc AI vô thức thêm từ màu mè, khi xử lý các câu phẫu thuật trong `preflight.json` và các câu thoại, độc thoại, miêu tả phức tạp trong chương, Main Agent **BẮT BUỘC phải viết rõ cấu trúc đối chiếu 3 dòng sau vào trong `<thought>`**:
+> Với câu trong tiền kiểm và câu khó, đối chiếu câu JP, bản thô và bản chốt theo năm câu hỏi dưới đây. Ghi kết quả cần thiết trong file tiền kiểm.
 > - **`[Gốc JP]`**: *(Trích câu tiếng Nhật)*
 > - **`[Bản Thô 1:1]`** dùng để đối chiếu từng ý và quan hệ giữa các vế trước khi chốt câu tiếng Việt.
 > - **`[Định vị ngữ cảnh & Kiểm toán 5 Câu Hỏi & Chốt]`**: *(Trước khi chốt từ, quét nhanh 3 tín hiệu khách quan ngay trên câu gốc: (a) Mục đích phát ngôn của câu/đoạn trong mạch văn; (b) Bằng chứng mặt chữ nguyên tác — từ trung tính/kỹ thuật, đời thường mộc mạc, khẩu ngữ/rút gọn/cảm thán hay trang trọng; (c) Chủ thể & quan hệ giao tiếp hiện thời để giữ đúng thanh điệu nhân vật, không để khẩu khí của cảnh bông đùa tràn sang đoạn giải thích trung tính và tuyệt đối không mượn cớ ngữ cảnh để thêm từ tô vẽ. Sau đó dùng 5 câu hỏi dưới đây để kiểm tra `[Bản Thô 1:1]`)*:
@@ -101,8 +101,8 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 5. *Kiểm tra lạm dụng `human-samples.md`:* Sự điều chỉnh (nếu có) chỉ là để xử lý cấu trúc dịch máy hoặc đảm bảo tự nhiên ngữ pháp tiếng Việt, tuyệt đối không sao chép từ lóng hay phóng tác thêm chi tiết từ bài mẫu.
 
 ### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học (Write-First, Lint-Once)
-1. **Tự rà soát trong `<thought>` và ghi thẳng ra file:**
-   - Rà soát nhanh trong `<thought>` dựa trên bảng bẫy của `context_matcher.py` để đảm bảo bản dịch sạch từ cấm và đúng chuẩn dấu câu, rồi gọi `write_file` xuất thẳng ra file đích (`[số].md` hoặc `.preflight.json`). **Tuyệt đối không gọi `linter.py -t` lẻ tẻ từng câu trước khi ghi file.**
+1. **Tự rà soát và ghi thẳng ra file:**
+   - Rà soát nhanh dựa trên bảng bẫy của `context_matcher.py` để đảm bảo bản dịch sạch từ cấm và đúng chuẩn dấu câu, rồi ghi ra file đích (`[số].md` hoặc `.preflight.json`). **Tuyệt đối không gọi `linter.py -t` lẻ tẻ từng câu trước khi ghi file.**
 2. **Bộ lọc quét âm tính cơ học trên file (Negative Linter Pass):**
    - Sau khi đã ghi file, chạy `python -B .agents/skills/novel-translator/scripts/linter.py [số].md` để quét toàn bộ 1 lần và sửa lại nếu còn lỗi cho tới khi đạt tuyệt đối `0 errors`.
    - Sau khi căn chỉnh song ngữ bằng `aligner.py`, bắt buộc chạy `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json` để kiểm soát trần dung lượng (Length Ceiling) trước khi gửi cho Subagent.

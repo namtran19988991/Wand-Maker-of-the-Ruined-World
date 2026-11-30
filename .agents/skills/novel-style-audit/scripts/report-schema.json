@@ -37,11 +37,13 @@
         ],
         "properties": {
           "id": {
-            "type": "integer"
+            "type": "integer",
+            "minimum": 1
           },
           "line_approx": {
             "type": "integer",
-            "description": "Vị trí số dòng tương đối trong file .md"
+            "description": "Vị trí số dòng tương đối trong file .md",
+            "minimum": 1
           },
           "current_text": {
             "type": "string",
@@ -49,7 +51,7 @@
           },
           "proposed_text": {
             "type": "string",
-            "description": "Đoạn văn bản đã được cắt gọt tinh gọn, hạ cấp từ vựng sát bản gốc theo Nguyên tắc Phép Trừ"
+            "description": "Đoạn thay thế đã kiểm với JP. Chuỗi rỗng khi đề xuất xóa toàn bộ phần thừa."
           },
           "reason": {
             "type": "string",
@@ -61,6 +63,11 @@
           }
         }
       }
+    },
+    "aligned_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 của đúng file aligned.json đã dùng. Bắt buộc cho lượt audit mới, tương thích file cũ."
     }
   }
 }

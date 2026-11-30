@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
 | Oori Kenshi (Tôi) | Lam Phù Thủy | tôi | cô | Kenshi vụng giao tiếp, nói chuyện ngang hàng thoải mái; khi đùa có thể gọi là "cô giáo"; từ chương 37 nâng cấp lên "bạn thân" (best friend) và bắt đầu gọi bằng tên "Hiyori"; trong độc thoại dẫn chuyện ưu tiên gọi "cô ấy", tránh lạm dụng "cô ta". |
-| Lam Phù Thủy | Oori Kenshi | tôi (私) | anh / Oori | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa; đối thoại trực tiếp luôn xưng "tôi" và gọi "anh" (hoặc gọi theo họ "Oori"); trong độc thoại dẫn chuyện gọi là "cậu" hoặc "cậu ta". |
+| Lam Phù Thủy | Oori Kenshi | tôi (私) | anh | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa; đối thoại trực tiếp luôn xưng "tôi" và gọi "anh" (hoặc gọi theo họ "Oori"); trong độc thoại dẫn chuyện gọi là "cậu" hoặc "cậu ta". |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô | Vô tư lự, hòa nhã; lúc thân mật gọi là "Ao-chan"; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |
 | Lam Phù Thủy | Tiên Tri Pháp Sư | tôi (私) | ông | Cứng rắn, dứt khoát; gọi "ông" hoặc "Tiên Tri"; không ưa trò hề chính trị nhưng tôn trọng đạo đức đối phương. |

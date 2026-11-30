@@ -35,4 +35,16 @@ Nếu cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chư�
 
 ## Studio
 
-Các lệnh và việc chọn cổng nằm trong [novel-studio](../skills/novel-studio/SKILL.md). Nếu không xác nhận được dịch vụ cục bộ, bàn giao file chương và audit hợp lệ qua liên kết file.
+Các lệnh chi tiết nằm trong [novel-studio](../skills/novel-studio/SKILL.md). Các lệnh cơ bản:
+- **Tạo giao diện HTML và chạy server (mặc định cổng 3006):**
+  ```powershell
+  python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json <đường_dẫn_html> 3006
+  python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path <đường_dẫn_html>
+  ```
+- **Dừng server và giải phóng cổng 3006:**
+  ```powershell
+  python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop --port 3006
+  # Hoặc dùng script dừng nhanh:
+  python -B .agents/skills/novel-studio/scripts/stop_editor.py 3006
+  ```
+Nếu không xác nhận được dịch vụ cục bộ, bàn giao file chương và audit hợp lệ qua liên kết file.

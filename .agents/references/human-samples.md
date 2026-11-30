@@ -14,10 +14,10 @@
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16, 20 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực; Tinh giản đuôi đệm & Lược quy chiếu thừa) |
-| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 11 khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích và tự sự) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 11 khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự và vị trí trạng ngữ thời gian) |
 
 ---
 
@@ -365,3 +365,41 @@
 - **Điểm sáng người dịch cần học tập:**
   - **[20.1] Cắt đuôi đệm nâng tầm cảm xúc (`地味に凄い事してるけど`):** Không bồi thêm đuôi cảm thán dư thừa kiểu AI (*"âm thầm lợi hại lắm đấy nhé"*), giữ khẩu khí thoại gọn gàng, tự nhiên (*"dù cũng khá ghê gớm đấy"*).
   - **[20.2] Lược bỏ cụm quy chiếu lặp lại theo ngữ cảnh (`そのあたりはアメリカが原因を探っていくだろうさ`):** Khi câu trước đã hỏi *"Tại sao vậy?"*, lược bỏ *"khoản đó"* (`そのあたりは`) để lời thoại súc tích (*"Chắc phía Mỹ sẽ tìm hiểu nguyên nhân thôi."*) mà vẫn giữ đủ nghĩa.
+
+---
+
+## 21. Giữ Sắc Thái Trần Thuật Khách Quan, Không Cảm Thán Hóa (Chương 76)
+
+*Phân cảnh Kenshi mở đầu chương, tường thuật lại bối cảnh tình hình Tokyo song song với tin tức chuyến đi của nhóm dũng sĩ.*
+
+- **Bản gốc (JP):**
+  > 世界一周の旅と魔王討伐はドラマチックでダイナミックなものだったというが、東京でもそこそこの事件は起きた。
+  > 魔王討伐後のアメリカ国民本土帰還や、亡命政府を置かせてもらい世話になったキューバとの折衝、産業や生活基盤の再構築などのゴタゴタが済んだらアメリカは日本との蒸気船定期便を運航する予定だという話なので、これからの技術交流や交易も期待される。
+  > 本来の持ち主であるヒヨリ以外が使おうとすると凍結ダメージを強いられるようにしたい。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Nghe nói chuyến đi vòng quanh thế giới và cuộc tiêu diệt Ma Vương là những sự kiện đầy kịch tính và sôi động, nhưng ở Tokyo cũng xảy ra kha khá chuyện.
+  > Nghe nói sau khi giải quyết xong hàng loạt vấn đề như đưa công dân Mỹ hồi hương sau khi tiêu diệt Ma Vương, đàm phán với Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong, hay tái thiết lại nền công nghiệp và cơ sở hạ tầng đời sống, phía Mỹ dự định sẽ mở tuyến tàu hơi nước định kỳ với Nhật Bản, nên hoạt động giao lưu kỹ thuật và giao thương sắp tới cũng rất đáng mong đợi.
+  > Tôi muốn thiết kế sao cho bất kì ai khác ngoài chủ nhân thật sự là Hiyori định sử dụng thì sẽ phải chịu sát thương đóng băng.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[21.1] Giữ sắc thái trần thuật khách quan, loại bỏ từ cảm thán `"lắm"` (`ドラマチックでダイナミックなものだったというが`):** Thay vì dịch thành vị ngữ cảm thán kiểu AI (*"kịch tính và hoành tráng lắm"*), người dịch dùng cấu trúc định danh trung tính (*"là những sự kiện đầy kịch tính và sôi động"*), giữ đúng chất giọng kể lại khách quan của một câu trần thuật gián tiếp (`〜ものだったというが`), không áp đặt cảm xúc chủ quan.
+  - **[21.2] Chọn từ đánh giá khớp sắc thái trung tính (`ダイナミック`):** Chuyển `ダイナミック` sang `"sôi động"` phù hợp với mô tả một chuỗi sự kiện/hành trình được nghe kể lại.
+  - **[21.3] Thay từ mang sắc thái cảm xúc bằng từ trung tính (`ゴタゴタ`):** Tránh dùng từ gợi tâm trạng kiểu *"những bộn bề"*, chuyển sang *"hàng loạt vấn đề"* cho khớp văn phong tường thuật tình hình tái thiết.
+  - **[21.4] Bỏ từ nối `"vốn"`, ngắt nhịp và dùng từ quy chiếu (`キューバとの折衝`):** Thay vì nối định ngữ bằng `"vốn"` (*"Cuba vốn đã cưu mang..."*) vốn dễ tạo giọng hồi tưởng cảm xúc, người dịch ngắt bằng dấu phẩy và nhắc lại quy chiếu (*"Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong,"*).
+  - **[21.5] Tránh từ nhấn mạnh khẩu ngữ `"cứ"` trong câu trần thuật cơ chế (`本来の持ち主であるヒヨリ以外が使おうとすると`):** Thay `"sao cho cứ ai khác..."` bằng `"sao cho bất kì ai khác..."` để giữ giọng mô tả cơ chế trung tính, không thêm sắc thái nhấn mạnh khẩu ngữ.
+
+---
+
+## 22. Đặt Đúng Vị Trí Trạng Ngữ Thời Gian Bổ Nghĩa (Chương 76)
+
+*Phân cảnh tường thuật mốc thời gian sau đợt di cư của ma vật hạng Giáp và tình hình xuất hiện ma vật mới tại Tokyo.*
+
+- **Bản gốc (JP):**
+  > 最近は甲類魔物の「渡り」が終わって九ヵ月が経過し、新しい甲類魔物の出現情報が増えてきている。これからの数ヵ月は、人類が奪還した領土を維持できるかの試金石となるだろう。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Đã chín tháng trôi qua kể từ khi "Đợt di cư" của ma vật hạng Giáp kết thúc, và gần đây, thông tin về sự xuất hiện của những con ma vật hạng Giáp mới đang tăng lên. Vài tháng sắp tới hẳn sẽ là phép thử xem nhân loại có duy trì được vùng lãnh thổ vừa tái chiếm hay không.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[22.1] Chuyển vị trí trạng ngữ thời gian `"gần đây"` về đúng vế được bổ nghĩa (`最近は...九ヵ月が経過し、新しい甲類魔物の出現情報が増えてきている`):** Trong câu JP, `最近は` đứng đầu câu làm chủ đề thời gian nhưng thực chất chỉ bổ nghĩa cho việc thông tin xuất hiện ma vật mới đang tăng lên ở vế sau, không bổ nghĩa cho khoảng thời gian 9 tháng đã trôi qua. Người dịch tách `gần đây` khỏi vế nền (*"Đã chín tháng trôi qua..."*) và gắn trực tiếp vào vế sự việc (*"và gần đây, thông tin về sự xuất hiện của những con ma vật hạng Giáp mới đang tăng lên"*), tránh lối dịch máy phi logic kiểu *"Gần đây đã qua chín tháng..."*.

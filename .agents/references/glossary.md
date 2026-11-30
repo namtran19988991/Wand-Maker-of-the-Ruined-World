@@ -137,6 +137,7 @@
 | 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
 | 竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」 | **Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)** | Thần chú biến hình | Ma pháp hóa rồng hệ tự tác động biến người dùng thành rồng; niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
 | It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ | **Đó là (Riio) sức mạnh (××) vượt trội (××) trên tất cả (Tnuu) khắp thế giới (Putorae). Sục sôi đi (×××) dòng máu (××) của ta (Denitt).** | Thần chú cường hóa | Câu thần chú tự cường hóa do Conrad Williams niệm trong trận đánh Thao Thiết tại Denver. |
+| 凍れヴァアラー | **Đóng băng đi (Vaara)** | Thần chú hệ băng | Câu thần chú cơ bản hệ Vaara, được Kenshi đưa vào ma pháp trận nguyền rủa chống trộm cho Kyanos. |
 
 ---
 

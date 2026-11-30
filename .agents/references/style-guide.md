@@ -202,3 +202,41 @@ Xem thêm `human-samples.md` Mục 17A–17B để đối chiếu những trư�
 - **Cách xử lý:** Dùng câu cụt vừa đủ nghĩa để giữ điểm nhấn khẩu ngữ và phong thái nhân vật. Độ dài tùy lượng ý và nhịp của câu gốc.
 - **Xem ví dụ thực tế:** Tra cứu Mục 12 trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 12`.
 
+### 4. Trạng Ngữ Thời Gian / Bối Cảnh Đứng Đầu Câu Nhánh Trái (`〜は〜し、〜ている`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu ghép tiếng Nhật đặt trạng ngữ thời gian chủ đề ở đầu câu (như `最近は〜が終わって九ヵ月が経過し、〜が増えてきている`), trong đó vế đầu chỉ nêu mốc thời gian/nền đã trôi qua, còn trạng ngữ đầu câu thực chất chỉ bổ nghĩa cho hành động/sự việc đang diễn ra ở vế sau.
+- **Vấn đề nếu bám trật tự 1:1:** Dịch máy đặt `"Gần đây..."` ngay trước vế mốc thời gian (*"Gần đây đã qua chín tháng..."*), làm trạng ngữ gắn sai vào khoảng thời gian đã trôi qua và gây câu văn phi logic.
+- **Cách xử lý:** Xác định đúng vế được trạng ngữ bổ nghĩa, đưa vế nền thời gian lên trước hoặc dời trạng ngữ thời gian sang gắn trực tiếp với vế sự việc tương ứng (*"Đã chín tháng trôi qua kể từ khi..., và gần đây, thông tin về... đang tăng lên"*).
+- **Xem ví dụ thực tế:** Tra cứu Mục 22 trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 22`.
+
+---
+
+## 12. Giữ Sắc Thái Trần Thuật Khách Quan & Không Cảm Thán Hóa Câu Tường Thuật
+
+> [!IMPORTANT]
+> **Nguyên tắc cốt lõi:** Khi nguyên tác là câu trần thuật, kể lại gián tiếp hoặc đánh giá khách quan (`〜だったというが`, `〜という`, `〜らしい`, `〜そうだ`), tuyệt đối giữ giọng văn tường thuật trung tính. Không tự ý cảm thán hóa câu kể, không dùng từ gợi tâm trạng/cảm xúc cho sự việc hành chính–khách quan và hạn chế từ nối mang sắc thái hồi tưởng như `"vốn"`.
+
+### 1. Không Cảm Thán Hóa Câu Tường Thuật Gián Tiếp Bằng Từ "Lắm" (`〜だったというが`, `〜という`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật kết thúc bằng mẫu tường thuật gián tiếp hoặc danh từ hóa tính chất (`～なものだったというが`, `～だったそうだ`, `～という`), dùng các từ đánh giá mang tính mô tả khách quan (như `ドラマチックでダイナミックなもの`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay chuyển cụm tính từ đánh giá thành vị ngữ cảm thán bằng cách gắn thêm từ `"lắm"` ở cuối vế (ví dụ: *"...kịch tính và hoành tráng lắm"*), vô tình biến một câu kể khách quan thành câu cảm thán mang sắc thái cảm xúc chủ quan của người kể.
+- **Cách xử lý chuẩn:** Chuyển sang cấu trúc **định danh / tường thuật trung tính** (ví dụ: `"là những sự kiện đầy kịch tính và sôi động"` thay cho `"kịch tính và hoành tráng lắm"`). Chỉ dùng từ cảm thán `"lắm"` khi câu gốc là **lời thoại nhân vật** hoặc **độc thoại cảm thán thực sự** có từ chỉ mức độ/cảm xúc tương ứng (`とても`, `すごく`, `〜だなぁ`).
+- **Xem ví dụ thực tế:** Tra cứu Mục 21 (`[21.1]`) trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 21`.
+
+### 2. Tránh Từ Gợi Tâm Trạng / Cảm Xúc Trong Tường Thuật Sự Việc (`ゴタゴタ`)
+- **Dấu hiệu nhận diện trong câu JP:** Danh từ hoặc cụm từ mô tả chuỗi công việc, rắc rối thực tế hoặc tái thiết hành chính trong câu tường thuật (như `再構築などのゴタゴタが済んだら`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay chọn từ giàu sắc thái tâm trạng/cảm xúc (ví dụ: *"sau khi giải quyết xong những bộn bề"*), làm lệch giọng kể khách quan sang giọng tự sự nặng tâm tư.
+- **Cách xử lý chuẩn:** Dùng từ ngữ trung tính, khách quan khớp với tính chất sự việc (ví dụ: `"sau khi giải quyết xong hàng loạt vấn đề"`).
+- **Xem ví dụ thực tế:** Tra cứu Mục 21 (`[21.3]`) trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 21`.
+
+### 3. Hạn Chế Từ Nối "Vốn" Trong Mệnh Đề Định Ngữ Trần Thuật (`〜した（名詞）`)
+- **Dấu hiệu nhận diện trong câu JP:** Mệnh đề định ngữ giải thích bổ sung thông tin cho danh từ địa danh/đối tượng trong câu tường thuật (như `亡命政府を置かせてもらい世話になったキューバとの折衝`), khi nguyên tác không dùng phó từ `"vốn dĩ"` (`元々`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI thường chêm từ nối `"vốn"` / `"vốn đã"` (*"đàm phán với Cuba vốn đã cưu mang cho đặt chính phủ lưu vong"*), vừa mang sắc thái cảm xúc/hồi tưởng, vừa làm câu dài dính liền thiếu điểm ngắt.
+- **Cách xử lý chuẩn:** Ngắt nhịp bằng dấu phẩy và nhắc lại chủ thể hoặc dùng từ quy chiếu trực tiếp như `"nơi đã..."`, `"người đã..."` (ví dụ: `"đàm phán với Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong,"`). Chỉ dùng `"vốn"` khi ngữ cảnh thực sự mang nghĩa `"vốn dĩ"` (`元々`) hoặc thể hiện cảm xúc phù hợp.
+- **Xem ví dụ thực tế:** Tra cứu Mục 21 (`[21.4]`) trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 21`.
+
+### 4. Tránh Từ Nhấn Mạnh Khẩu Ngữ "Cứ" Trong Câu Trần Thuật Điều Kiện (`〜以外が〜とすると`, `〜たら`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật mô tả cơ chế, điều kiện hoặc quy tắc chung (như `本来の持ち主であるヒヨリ以外が使おうとすると...`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay dùng từ `"cứ"` (ví dụ: *"sao cho cứ ai khác ngoài chủ nhân..."*) mang sắc thái nhấn mạnh khẩu ngữ thay vì mô tả khách quan.
+- **Cách xử lý chuẩn:** Dùng từ chỉ định phổ thông, trung tính như `"bất kỳ"` / `"bất kì"` (*"sao cho bất kỳ ai khác ngoài chủ nhân..."*). Chỉ dùng `"cứ"` trong lời thoại hoặc câu tự sự mang sắc thái khẩu ngữ nhấn mạnh rõ rệt.
+- **Xem ví dụ thực tế:** Tra cứu Mục 21 (`[21.5]`) trong `human-samples.md` bằng lệnh `python -B sample_extractor.py -s 21`.
+
+

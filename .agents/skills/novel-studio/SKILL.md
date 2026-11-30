@@ -16,4 +16,12 @@ python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [
 python -B .agents/skills/novel-studio/scripts/serve_editor.py [số] --port 3006 --html-path <đường_dẫn_html>
 ```
 
-Lúc cần dừng, dùng `python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop --port 3006` (hoặc `stop_editor.py 3006`). Lệnh chỉ yêu cầu dừng Studio của workspace hiện tại. Khi không chạy hoặc không truy cập được server, bàn giao Markdown và audit. Nếu HTML đã sinh, có thể gửi thêm file đó để đọc. Chức năng lưu trực tiếp cần server hoạt động.
+Lúc cần dừng, dùng:
+```powershell
+python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop --port 3006
+# Hoặc dùng kịch bản dừng nhanh:
+python -B .agents/skills/novel-studio/scripts/stop_editor.py 3006
+# Nếu cổng bị tiến trình khác chiếm hoặc muốn cưỡng chế giải phóng:
+python -B .agents/skills/novel-studio/scripts/serve_editor.py --stop --port 3006 --force
+```
+Lệnh sẽ gửi yêu cầu tắt an toàn qua `/api/shutdown` hoặc tự động giải phóng cổng 3006 nếu bị tiến trình cũ/bên ngoài chiếm giữ. Khi không chạy hoặc không truy cập được server, bàn giao Markdown và audit. Nếu HTML đã sinh, có thể gửi thêm file đó để đọc. Chức năng lưu trực tiếp cần server hoạt động.

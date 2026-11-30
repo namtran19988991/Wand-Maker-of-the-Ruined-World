@@ -21,10 +21,14 @@ from serve_editor import stop_server
 
 def main():
     port = 3006
-    if len(sys.argv) > 1 and sys.argv[1].isdigit():
-        port = int(sys.argv[1])
+    force = False
+    for arg in sys.argv[1:]:
+        if arg.isdigit():
+            port = int(arg)
+        elif arg in ['--force', '-f']:
+            force = True
 
-    return 0 if stop_server(port) else 1
+    return 0 if stop_server(port, force=force) else 1
 
 if __name__ == '__main__':
     sys.exit(main())

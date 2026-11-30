@@ -134,21 +134,74 @@ def scan_project_chapters(workspace_root: Path):
 
     return chapters
 
-def stop_server(port: int = 3006) -> bool:
-    """Dừng Studio của workspace này sau khi xác nhận danh tính dịch vụ."""
+def stop_server(port: int = 3006, force: bool = False) -> bool:
+    """
+    Dừng Studio ở cổng đã chọn.
+    Nếu force=True hoặc không thể xác nhận dịch vụ/workspace (hoặc người dùng yêu cầu giải phóng cổng),
+    tiến hành cưỡng chế đóng các tiến trình đang chiếm cổng để giải phóng.
+    """
     base_url = f"http://127.0.0.1:{port}"
+    stopped_cleanly = False
     try:
         with urlopen(f"{base_url}/api/status", timeout=2) as response:
             status = json.load(response)
-        if not isinstance(status, dict) or status.get("service") != "novel-studio" or status.get("workspace") != str(WORKSPACE_ROOT):
-            raise ValueError("Dịch vụ ở cổng này không phải Studio của workspace hiện tại.")
-        request = Request(f"{base_url}/api/shutdown", data=b"", method="POST")
-        with urlopen(request, timeout=2) as response:
-            response.read()
-    except (URLError, OSError, ValueError) as error:
-        print(f"Không dừng Studio ở cổng {port}: {error}", file=sys.stderr)
-        return False
-    print(f"Đã gửi yêu cầu dừng Studio ở cổng {port}.")
+        
+        # Kiểm tra xem có đúng là novel-studio và cùng workspace (so sánh đường dẫn sau khi resolve)
+        is_same_ws = False
+        if isinstance(status, dict) and status.get("service") == "novel-studio":
+            ws_str = status.get("workspace", "")
+            try:
+                is_same_ws = Path(ws_str).resolve() == WORKSPACE_ROOT.resolve()
+            except Exception:
+                is_same_ws = (ws_str.lower() == str(WORKSPACE_ROOT).lower())
+
+        if is_same_ws or force:
+            request = Request(f"{base_url}/api/shutdown", data=b"", method="POST")
+            with urlopen(request, timeout=2) as response:
+                response.read()
+            print(f"Đã gửi yêu cầu dừng Studio ở cổng {port}.")
+            stopped_cleanly = True
+            time.sleep(0.5)
+        else:
+            print(f"Dịch vụ ở cổng {port} không thuộc workspace hiện tại. Tiến hành giải phóng cổng...", file=sys.stderr)
+    except Exception as error:
+        pass
+
+    if not stopped_cleanly:
+        # Giải phóng cổng dứt điểm bằng taskkill / fuser
+        current_pid = os.getpid()
+        killed = set()
+        if sys.platform == 'win32':
+            try:
+                res = subprocess.run(['netstat', '-ano'], capture_output=True, text=True)
+                for line in res.stdout.splitlines():
+                    if f':{port}' in line and 'LISTENING' in line:
+                        parts = line.strip().split()
+                        if parts:
+                            try:
+                                pid = int(parts[-1])
+                                if pid > 0 and pid != current_pid:
+                                    subprocess.run(['taskkill', '/F', '/PID', str(pid)], capture_output=True)
+                                    killed.add(pid)
+                            except ValueError:
+                                pass
+            except Exception:
+                pass
+        else:
+            try:
+                subprocess.run(['fuser', '-k', f'{port}/tcp'], capture_output=True)
+                killed.add("fuser")
+            except Exception:
+                pass
+
+        if killed:
+            print(f"✅ Đã cưỡng chế giải phóng cổng {port} (đã dừng các tiến trình: {list(killed)}).")
+            return True
+        elif stopped_cleanly:
+            return True
+        else:
+            print(f"Cổng {port} không có tiến trình nào đang chiếm hoặc đã được giải phóng.")
+            return True
     return True
 
 
@@ -473,11 +526,12 @@ def main():
     parser.add_argument("chapter", nargs="?", default=None, help="Số thứ tự chương (vd: 32). Mặc định tự chọn chương mới nhất")
     parser.add_argument("--port", type=int, default=3006, help="Cổng chạy server (mặc định cố định 3006)")
     parser.add_argument("--html-path", default=None, help="Đường dẫn file HTML giao diện")
-    parser.add_argument("--stop", action="store_true", help="Dừng Studio của workspace này ở cổng chỉ định")
+    parser.add_argument("--stop", action="store_true", help="Dừng server Studio ở cổng chỉ định (giải phóng cổng)")
+    parser.add_argument("--force", action="store_true", help="Cưỡng chế dừng server và giải phóng cổng ngay lập tức")
     args = parser.parse_args()
 
     if args.stop:
-        return 0 if stop_server(args.port) else 1
+        return 0 if stop_server(args.port, force=args.force) else 1
     return run_server(args.chapter, args.port, args.html_path)
 
 

@@ -40,7 +40,8 @@ STYLE_SUMMARIES = {
     8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'.",
     10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
-    11: "Giữ nhịp gốc khi bản Việt đã thuận. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi bám cú pháp Nhật làm câu gượng hay mơ hồ."
+    11: "Giữ nhịp gốc khi bản Việt đã thuận. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi bám cú pháp Nhật làm câu gượng hay mơ hồ.",
+    12: "Giữ giọng trần thuật khách quan cho câu tường thuật gián tiếp; không tự ý chêm từ cảm thán 'lắm' khi gốc không có sắc thái cảm thán."
 }
 
 

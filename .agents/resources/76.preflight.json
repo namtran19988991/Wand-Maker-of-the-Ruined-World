@@ -1,0 +1,128 @@
+{
+  "chapter": 76,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "ない",
+      "ai_risk_escalation": "chẳng thể, chẳng mấy, chẳng còn, chẳng đáng",
+      "mandatory_plain_vietnamese": "không thể, không mấy, không còn, không đáng",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "けど",
+      "ai_risk_escalation": "lắm đấy nhé, đấy nhé",
+      "mandatory_plain_vietnamese": "nhưng, ...đấy, ...nhỉ (hoặc lược bỏ)",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たち",
+      "ai_risk_escalation": "lũ",
+      "mandatory_plain_vietnamese": "những, các, đám",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "爆速で",
+      "ai_risk_escalation": "tốc độ bàn thờ",
+      "mandatory_plain_vietnamese": "cực nhanh",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "修得",
+      "ai_risk_escalation": "lĩnh hội",
+      "mandatory_plain_vietnamese": "nắm vững, học được",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm",
+      "mandatory_plain_vietnamese": "định làm, cố gắng, thử làm",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_start_line": 12,
+      "jp_sentence": "　東京を流れる河川流域の堤防やダムの修理はかなりのマンパワーが必要になると計算されていて、重機代わりの用途として教授が持ち帰った自己強化魔法の迂回詠唱研究が期待されている。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Định ngữ nhánh trái '教授が持ち帰った自己強化魔法の迂回詠唱研究' đứng trước động từ kỳ vọng. Chuyển sang cấu trúc nhánh phải tiếng Việt và làm rõ chủ thể người mang về là giáo sư để câu văn mạch lạc, tự nhiên.",
+      "locked_vietnamese": "Việc sửa chữa đê điều và đập nước dọc lưu vực các con sông chảy qua Tokyo được tính toán là sẽ cần rất nhiều nhân lực, nên nghiên cứu về Niệm Chú Đường Vòng cho ma pháp tự cường hóa mà giáo sư mang về đang được kỳ vọng dùng để thay thế cho máy móc hạng nặng.",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: Đảo trật tự mệnh đề bổ ngữ đứng trước - Nhánh phải hóa) | human-samples.md Mục 17A.3 (Chuẩn hóa cấu trúc giải thích)"
+    },
+    {
+      "jp_start_line": 38,
+      "jp_sentence": "　大日向教授は元々発話方面の魔法言語に堪能だったから、筆記についても非常に理解が早かったらしい。船上で魔法文字の基礎を網羅し、キューバに到着後にアメリカの魔法言語学研究員たちに教えを乞い応用に手をつけ、爆速で魔法文字を修得した。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 2 câu thuận chiều thời gian của nguyên tác: nêu nền tảng giỏi ma pháp ngữ phát âm nên hiểu rất nhanh phần chữ viết, rồi liệt kê trình tự nắm cơ bản trên tàu, học hỏi chuyên gia Mỹ ở Cuba và nắm vững ký tự ma pháp cực nhanh.",
+      "locked_vietnamese": "Giáo sư Ohinata vốn thông thạo ma pháp ngữ ở mảng phát âm, nên có vẻ phần chữ viết cũng hiểu rất nhanh. Em ấy nắm trọn kiến thức cơ bản về ký tự ma pháp ngay trên tàu, sau khi đến Cuba thì tìm các nghiên cứu viên ma pháp ngữ học của Mỹ để học hỏi rồi bắt tay vào phần ứng dụng, nắm vững ký tự ma pháp cực nhanh."
+    },
+    {
+      "jp_start_line": 52,
+      "jp_sentence": "　魔王討伐後のアメリカ国民本土帰還や、亡命政府を置かせてもらい世話になったキューバとの折衝、産業や生活基盤の再構築などのゴタゴタが済んだらアメリカは日本との蒸気船定期便を運航する予定だという話なので、これからの技術交流や交易も期待される。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc dồn 3 cụm định ngữ nhánh trái dài trước 'ゴタゴタが済んだら'. Chuyển các cụm liệt kê công việc sau chữ 'như' sang nhánh phải tiếng Việt và ngắt nhịp bằng dấu phẩy để mạch giải thích thông thoáng.",
+      "locked_vietnamese": "Nghe nói sau khi giải quyết xong hàng loạt vấn đề như đưa công dân Mỹ hồi hương sau khi tiêu diệt Ma Vương, đàm phán với Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong, hay tái thiết lại nền công nghiệp và cơ sở hạ tầng đời sống, phía Mỹ dự định sẽ mở tuyến tàu hơi nước định kỳ với Nhật Bản, nên hoạt động giao lưu kỹ thuật và giao thương sắp tới cũng rất đáng mong đợi.",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Nhánh phải hóa) | human-samples.md Mục 17A.2 (Đưa định ngữ thời gian dài lên đầu)"
+    },
+    {
+      "jp_start_line": 116,
+      "jp_sentence": "　でももっと良いものにするために手を入れさせてもらうならですね、まずここの罫線をぐーっと伸ばしちゃいます。文頭の太線の直後の文字が細い縦線だった場合、間にこうやってスペースを追加して三つまで修辞記号を入れられるんですよ。ここのスペースに書き込んだ修辞記号は、全て文章全体にかかります。魔法ループ発動の低速化効果を最大化するなら、えっと、三つ別々の修辞記号を使うより、一つの修辞記号を二つの修辞記号で挟み込む二重強調表現がいいと思います。AをBで挟んでBABと書くイメージです。使う修辞記号は……」",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Đoạn thoại giải thích kỹ thuật ký tự ma pháp dài, có các cụm định ngữ nhánh trái ('ここのスペースに書き込んだ修辞記号', '一つの修辞記号を二つの修辞記号で挟み込む二重強調表現'). Nhánh phải hóa các cụm định ngữ, giữ đúng khẩu khí lễ phép và học thuật của Ohinata Kei.",
+      "locked_vietnamese": "\"Nhưng nếu để em chỉnh sửa cho tốt hơn nữa nhé, trước tiên em sẽ kéo dài đường kẻ ở đây ra một chút. Nếu ký tự ngay sau nét đậm đầu câu là một nét dọc mảnh, mình có thể chèn thêm khoảng trống ở giữa như thế này để đặt tối đa ba ký hiệu tu từ vào đấy. Mọi ký hiệu tu từ viết vào khoảng trống này đều sẽ tác động lên toàn bộ câu. Nếu muốn tối đa hóa hiệu quả làm chậm vòng lặp kích hoạt ma pháp thì, à, thay vì dùng ba ký hiệu tu từ khác nhau, em nghĩ dùng cách nhấn mạnh kép bằng cách kẹp một ký hiệu tu từ vào giữa hai ký hiệu tu từ sẽ tốt hơn. Kiểu như kẹp A giữa B để viết thành BAB vậy. Còn những ký hiệu tu từ nên dùng là...\"",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 17A.3 (Chuẩn hóa cấu trúc giải thích)"
+    },
+    {
+      "jp_start_line": 148,
+      "jp_sentence": "　呪い機構は盗難防止のための装置だから、簡単に取り外されてしまうと困る。だから杖の機能が集約されている部分にガッチリ絡み合うように組み込み、下手に取り外そうとすると壊してはいけない機能まで壊れてしまうようにするのだ。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp 2 câu giải thích mục đích thiết kế cơ chế nguyền rủa: câu 1 nêu lý do không thể để tháo dễ dàng, câu 2 nêu giải pháp gắn chặt vào phần tập trung chức năng của trượng.",
+      "locked_vietnamese": "Vì cơ chế nguyền rủa là thiết bị chống trộm nên để bị tháo ra dễ dàng thì phiền lắm. Thế nên tôi mới lắp nó đan chặt vào phần tập trung các chức năng của cây trượng, để nếu táy máy định tháo ra thì mấy chức năng không được phép hỏng cũng hỏng theo luôn."
+    },
+    {
+      "jp_start_line": 194,
+      "jp_sentence": "　コアと柄の接合部あたり、逆流防止機構があるところにガッチリ嚙み合わせ呪い機構を追加。下手に除去しようとすると逆流防止機構が壊れ、不器用な奴が手を出せば魔石にもキズがつくようにする。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp 2 câu mô tả thao tác chế tác ngắn gọn, dùng đúng thuật ngữ cơ chế chống ma lực chảy ngược và ma thạch.",
+      "locked_vietnamese": "Tôi lắp thêm cơ chế nguyền rủa ăn khớp thật chặt vào chỗ có cơ chế chống ma lực chảy ngược, quanh phần khớp nối giữa lõi và cán trượng. Nếu táy máy định gỡ bỏ thì cơ chế chống ma lực chảy ngược sẽ hỏng, còn kẻ nào vụng về động vào thì cả viên ma thạch cũng bị xước luôn."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_start_line": 28,
+      "jp_sentence": "　港区という前例があるし、上手くいくとは考えられているが、港区は近隣の魔女と魔法使いの厚い支援があり、臨海部が人魚の魔女に守られている好立地。呪殺魔法による広域監視も効いている。墨田区と八王子市よりかなり条件が良い。",
+      "zero_padding_check": "Không thêm từ đệm hay giải thích ngoài văn bản gốc; giữ đúng 3 câu và trình tự các yếu tố so sánh.",
+      "plain_verb_check": "Dùng từ phổ thông rõ nghĩa (hỗ trợ dồi dào, bảo vệ, giám sát diện rộng, điều kiện tốt hơn hẳn), tránh nâng cấp Hán-Việt sáo rỗng.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ ý tiền lệ Quận Minato, dự đoán sẽ ổn, ba lợi thế của Quận Minato (sự hỗ trợ dày đặc từ phù thủy và pháp sư lân cận, vùng ven biển được Nhân Ngư Phù Thủy bảo vệ, giám sát diện rộng bằng ma pháp nguyền rủa) và kết luận điều kiện tốt hơn hẳn Quận Sumida và thành phố Hachioji.",
+      "locked_vietnamese": "Vì đã có tiền lệ ở Quận Minato nên mọi người cũng nghĩ mọi chuyện sẽ ổn thôi, nhưng Quận Minato có vị trí thuận lợi với sự hỗ trợ dồi dào từ phù thủy và pháp sư lân cận, lại có vùng ven biển được Nhân Ngư Phù Thủy bảo vệ. Việc giám sát diện rộng bằng ma pháp nguyền rủa cũng phát huy hiệu quả. Điều kiện tốt hơn hẳn so với Quận Sumida và thành phố Hachioji."
+    },
+    {
+      "jp_start_line": 132,
+      "jp_sentence": "「する。ちょっとでも太すぎたり長すぎたりハネの角度がズレたりすると機能しなくなるギリギリのライン突いてるから、真似しない方がいい。オシャレ以外の意味無いし」",
+      "zero_padding_check": "Giữ đúng câu đáp cụt 'Có.' ở đầu lượt lời và không chêm thán từ thừa; tránh dùng 'chẳng' trong bảng bẫy.",
+      "plain_verb_check": "Dùng ngôn ngữ thợ thủ công mộc mạc (hơi quá dày, quá dài, lệch góc móc, ranh giới mong manh, ngoài làm đẹp ra thì không có ý nghĩa gì).",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đủ ý xác nhận vẫn hoạt động, cảnh báo chỉ cần nét hơi dày, hơi dài hoặc lệch góc móc là hỏng ngay vì đang chạm sát ranh giới giới hạn, khuyên không nên bắt chước và lý do ngoài đẹp ra không có tác dụng gì khác.",
+      "locked_vietnamese": "\"Có. Vì tôi đang chạm đúng ranh giới sát nút, chỉ cần hơi dày quá, dài quá hay lệch góc móc một chút thôi là không hoạt động được nữa, nên đừng bắt chước thì hơn. Ngoài làm đẹp ra thì cũng không có ý nghĩa gì đâu.\""
+    },
+    {
+      "jp_start_line": 162,
+      "jp_sentence": "　ようやく帰国したかと思えば「アメリカから預かった荷物は嵐に遭って全部海に落っことしちゃったの。悲しい事故だったの」とホザいた竜の魔女をシバき倒しに行ったのだ。",
+      "zero_padding_check": "Không thêm từ giải thích ngầm; giữ nguyên cấu trúc kể lại câu nói trơ tráo của Long Phù Thủy và hành động của Hiyori.",
+      "plain_verb_check": "Giữ sắc thái khẩu ngữ trẻ con/ngang ngược trong trích dẫn của Long Phù Thủy ('rơi hết xuống biển mất rồi đấy', 'tai nạn đáng buồn lắm đấy') và giọng bực bội của Kenshi ('ba hoa', 'đánh cho một trận nhừ tử').",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ ý vừa mới về nước thì Long Phù Thủy giở giọng nói dối về việc gặp bão làm rơi toàn bộ đồ nhận gửi từ Mỹ xuống biển, nên Hiyori đã đi đánh cô ta một trận.",
+      "locked_vietnamese": "Chuyện là vừa mới thấy về nước, Long Phù Thủy đã ba hoa rằng \"Đống hàng nhận gửi từ bên Mỹ gặp bão nên rơi hết xuống biển mất rồi đấy. Đúng là tai nạn đáng buồn lắm đấy\", thế nên cô ấy mới đi đánh cho cô ta một trận nhừ tử."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

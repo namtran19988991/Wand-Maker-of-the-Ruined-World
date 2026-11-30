@@ -1,0 +1,56 @@
+{
+  "agent": "novel-editor",
+  "chapter": 76,
+  "aligned_sha256": "ca06d0d9096ec6225dd79df670879dfb92f70d9521f644cf60f225accb1fea8b",
+  "summary": "Bản dịch chương 76 đạt độ trung thành cao, giữ đúng giọng văn, xưng hô và quy chuẩn niệm chú; cảnh báo dung lượng ở Block 15 đã được đối chiếu xác nhận đủ nghĩa do từ Katakana gốc dài. Chỉ cần điều chỉnh 6 vị trí nhỏ liên quan đến bồi tính từ, từ Hán-Việt mang sắc thái kiếm hiệp ('hàn khí') và dịch sát nghĩa cụm từ ('妥協案', 'お洒落フォント').",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 43,
+      "current_text": "Giáo sư Ohinata vốn tất bật với đủ thứ công việc như vậy mãi đến tháng Tám, lúc giữa hè rực nắng mới rảnh tay được.",
+      "proposed_text": "Giáo sư Ohinata vốn tất bật với đủ thứ công việc như vậy mãi đến tháng Tám, lúc giữa hè mới rảnh tay được.",
+      "reason": "Cắt bỏ cụm tính từ bồi 'rực nắng' vì nguyên tác '夏真っ盛り' chỉ mang nghĩa giữa hè / cao điểm mùa hè.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 51,
+      "current_text": "\"Với Kyanos thì người dùng là Hiyori, nên sẽ dùng 'Đóng băng đi (Vaara)' nhé. Ma pháp trận đóng băng tích hợp trong trượng sẽ luôn kích hoạt, khiến cây trượng lúc nào cũng tỏa ra hàn khí mạnh. Hiyori có kháng lạnh nên dùng bình thường được, còn kẻ không có kháng tính thì chỉ cần cầm vào thôi là cóng người rồi. Ngón tay cũng bị bỏng lạnh ngay thôi.\"",
+      "proposed_text": "\"Với Kyanos thì người dùng là Hiyori, nên sẽ dùng 'Đóng băng đi (Vaara)' nhé. Ma pháp trận đóng băng tích hợp trong trượng sẽ luôn kích hoạt, khiến cây trượng lúc nào cũng tỏa ra khí lạnh mạnh. Hiyori có kháng lạnh nên dùng bình thường được, còn kẻ không có kháng tính thì chỉ cần cầm vào thôi là cóng người rồi. Ngón tay cũng bị bỏng lạnh ngay thôi.\"",
+      "reason": "Hạ cấp từ Hán-Việt mang màu kiếm hiệp 'hàn khí' (冷気) về từ phổ thông 'khí lạnh' để đồng bộ với giọng nói đời thường và các từ 'kháng lạnh', 'bỏng lạnh' trong cùng lời thoại.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 3,
+      "line_approx": 65,
+      "current_text": "Vì vậy mới chọn phương án dung hòa là biến nó thành trang bị bị nguyền rủa.",
+      "proposed_text": "Vì vậy mới chọn phương án thỏa hiệp là biến nó thành trang bị bị nguyền rủa.",
+      "reason": "Sửa lỗi dùng từ chưa sát nghĩa: '妥協案' là phương án thỏa hiệp (chấp nhận giải pháp thay thế khi không làm được phương án lý tưởng), không phải 'dung hòa'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 4,
+      "line_approx": 69,
+      "current_text": "Hiyori tất nhiên có kháng lạnh, nên gắn lời nguyền hàn khí lên trượng.",
+      "proposed_text": "Hiyori tất nhiên có kháng lạnh, nên gắn lời nguyền khí lạnh lên trượng.",
+      "reason": "Hạ cấp 'hàn khí' (冷気) về 'khí lạnh' cho đồng bộ với 'kháng lạnh' và giọng văn mộc mạc của nhân vật.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 5,
+      "line_approx": 91,
+      "current_text": "\"Xong rồi ạ. Em nghĩ đây là phương án tốt nhất rồi... À, còn một chuyện em muốn hỏi nữa là, cái nét ký tự ma pháp này do Oori-san viết, kiểu như thế này là thói quen viết tay của anh ạ? Tổng thể chữ chỗ mảnh chỗ đậm, nói sao nhỉ, nhìn giống kiểu phông chữ thời trang ấy.\"",
+      "proposed_text": "\"Xong rồi ạ. Em nghĩ đây là phương án tốt nhất rồi... À, còn một chuyện em muốn hỏi nữa là, cái nét ký tự ma pháp này do Oori-san viết, kiểu như thế này là thói quen viết tay của anh ạ? Tổng thể chữ chỗ mảnh chỗ đậm, nói sao nhỉ, nhìn giống kiểu phông chữ kiểu cách ấy.\"",
+      "reason": "Tránh dịch đen từ đa nghĩa 'お洒落' thành 'thời trang' trong cụm 'phông chữ thời trang'; đổi sang 'phông chữ kiểu cách' để đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 157,
+      "current_text": "Trong lúc ngấu nghiến bánh quy để thưởng thức hương vị mẹ nấu, tôi đưa Kyanos sang, lập tức ma lực được truyền vào cơ chế nguyền rủa và Kyanos tỏa ra một làn hàn khí trắng xóa.",
+      "proposed_text": "Trong lúc ngấu nghiến bánh quy để thưởng thức hương vị mẹ nấu, tôi đưa Kyanos sang, lập tức ma lực được truyền vào cơ chế nguyền rủa và Kyanos tỏa ra một làn khí lạnh trắng xóa.",
+      "reason": "Hạ cấp 'hàn khí' (冷気) về từ phổ thông 'khí lạnh' để giữ sự đồng nhất và giọng văn hiện đại.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    }
+  ]
+}

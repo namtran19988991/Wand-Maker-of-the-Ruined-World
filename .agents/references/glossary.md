@@ -204,6 +204,9 @@
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 | 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
 | 竜炉グレムリン | **Gremlin Lò Rồng (Dragon Reactor)** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |
+| 弾力グレムリン | **Gremlin đàn hồi** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, vẫn dùng làm vật dẫn kích hoạt ma pháp được nhưng mềm dẻo như cao su. |
+| 磁性反応グレムリン | **Gremlin phản ứng từ tính** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, thoạt nhìn giống Gremlin thường nhưng mất chức năng làm vật kích hoạt ma pháp khi đưa nam châm lại gần. |
+| 高強度グレムリン | **Gremlin độ bền cao** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương có độ cứng giảm đi nhưng bù lại độ bền tăng lên; cảm giác điêu khắc khá gần với mồi nhử của Tri Chu Phù Thủy. |
 
 ---
 
@@ -270,6 +273,8 @@
 | 黒船 | **Tàu Đen** | Tàu hơi nước / Phái đoàn | Những con tàu hơi nước của phái đoàn Mỹ vượt Thái Bình Dương cập cảng Nhật Bản. |
 | アメリカ臨時政府 | **Chính phủ lâm thời Mỹ** | Chính phủ lưu vong | Chính phủ lâm thời của người sống sót Mỹ đặt tại Cuba sau khi lục địa Mỹ bị Ma Vương chiếm đóng. |
 | 勇者パーティー | **Nhóm dũng giả** | Đội ngũ chiến đấu | Đội bốn người siêu việt do Conrad Williams làm đội trưởng gồm Conrad, Glenn, Thánh nữ Rushe và Lam Phù Thủy đã trực tiếp tiêu diệt Ma Vương. |
+| 魔物学科 | **Khoa Ma vật** | Khoa học thuật | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên nghiên cứu sinh thái, phân loại và điều khiển ma vật. |
+| 変異学科 | **Khoa Biến dị** | Khoa học thuật | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên nghiên cứu sự biến dị của ma vật và con người. |
 
 ---
 

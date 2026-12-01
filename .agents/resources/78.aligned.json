@@ -1,0 +1,300 @@
+{
+  "chapter": "78",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "78　進捗１％",
+      "vi_text": "# Chương 78: Tiến độ 1%"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "魔王グレムリンを構成するパーツは、一個0.4～2.2mmの大きさだった。部品の種類によってバラつきがある。だいたい砂粒サイズで、工房に見学に来たヒヨリは吐息で作業机にキチンと並べておいた部品を飛ばしてしまったので（後で苦労して全部回収した）、分解作業中は出禁にしている。\n\n三日かけて6000個のパーツを本体から取り外し、進捗はようやく1%。長くても半年で全て分解し終えるだろうという見込みは甘く、一年ぐらいかかりそうだった。\n\nこれは俺の記憶力の問題だ。\n\n分解点数が800個を超えたあたりで、脳内立体設計図がこんがらがりはじめたのだ。",
+      "vi_text": "Các linh kiện cấu thành Gremlin Ma Vương có kích thước từ 0.4 đến 2.2mm mỗi chiếc. Kích cỡ khác nhau tùy theo từng loại linh kiện. Chúng chỉ to cỡ hạt cát. Khi Hiyori ghé xưởng tham quan, cô ấy thở một hơi đã thổi bay mất đám linh kiện tôi xếp ngay ngắn trên bàn làm việc (sau đó tôi phải vất vả gom lại toàn bộ), nên trong lúc tháo rời tôi cấm cô ấy vào.\n\nMất ba ngày để tháo 6000 linh kiện ra khỏi khối chính, tiến độ mới đạt được 1%. Dự tính rằng lâu nhất nửa năm sẽ tháo xong toàn bộ đã quá lạc quan, có vẻ phải mất khoảng một năm.\n\nĐây là vấn đề ở trí nhớ của tôi.\n\nKhoảng lúc số linh kiện tháo ra vượt quá 800 chiếc, bản thiết kế 3D trong đầu tôi bắt đầu bị rối lên."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "ただ分解するだけでいいなら倍速でいける。\n\nしかし、どの部品がどの部品とどう組み合わさっているのかを記憶しながら、つまり分解した物を元通りに組み立てられるように記憶しながら、となると速度が落ちる。\n\n機械構造を立体的に記憶する能力には自信があった。しかし総部品数約60万個になると流石に暗記だけでは手に負えない。\n\n分解した部品を元通りにできるよう、メモを取りながら作業するようにしたせいで、分解完了予定日は大きく後ろにズレ込んだ。\n\n全体の１％しか分解していないので、まだ学べた事は少ない。分かった事より、分からなくなった事の方が多いまである。",
+      "vi_text": "Nếu chỉ cần tháo ra thôi thì tôi làm nhanh gấp đôi cũng được.\n\nThế nhưng, nếu phải vừa làm vừa nhớ linh kiện nào ghép với linh kiện nào ra sao, tức là nhớ để có thể lắp lại mọi thứ về đúng như cũ, thì tốc độ sẽ giảm xuống.\n\nTôi từng tự tin vào khả năng ghi nhớ cấu trúc cơ khí theo không gian ba chiều. Thế nhưng khi tổng số linh kiện lên tới khoảng 600 nghìn chiếc, đúng là chỉ nhớ trong đầu thôi thì không kham nổi.\n\nVì phải chuyển sang vừa làm vừa ghi chép để có thể lắp lại các linh kiện đã tháo về như cũ, ngày dự kiến hoàn thành việc tháo rời bị lùi lại khá xa.\n\nVì mới tháo được có 1% tổng thể nên những điều học hỏi được vẫn còn ít. Thậm chí những điều khiến tôi không hiểu nổi còn nhiều hơn cả những điều đã hiểu."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "分かった事の代表例としては、同種部品がいっぱいある事だ。\n\n60万個の部品には共通した規格のパーツも多い。極めて精密に加工された、俺の眼でも全く見分けがつかない双子グレムリンパーツとでも呼ぶべき部品が何十個も、下手をすれば何百個も使われている。\n\nほんの僅かな狂いも無い、凄まじい精度だ。\n\n俺では真似できないとまでは言わないが、60万個ものパーツを全てこの精度で彫り出そうとしたら完成前に寿命が来てしまう。\n\nこの精度一つをとっても、魔王グレムリンを作った（？）何者かの高度な技術文明レベルが窺える。前文明最盛期である2024年地球科学文明の最先端加工技術に匹敵するかそれを上回っている。",
+      "vi_text": "Ví dụ tiêu biểu cho điều đã hiểu ra là có rất nhiều linh kiện cùng loại.\n\nTrong 600 nghìn linh kiện có rất nhiều bộ phận theo chung quy chuẩn. Có đến hàng chục, không khéo cả hàng trăm chi tiết đáng gọi là linh kiện Gremlin song sinh, được gia công cực kỳ chính xác đến mức ngay cả mắt tôi cũng hoàn toàn không phân biệt nổi.\n\nĐộ chính xác thật khủng khiếp, không có lấy một chút sai lệch.\n\nTôi không nói đến mức mình không làm theo được, nhưng nếu phải chạm khắc toàn bộ 600 nghìn linh kiện ở độ chính xác này thì trước khi hoàn thành tôi đã hết tuổi thọ mất rồi.\n\nChỉ riêng độ chính xác này thôi cũng đủ cho thấy trình độ văn minh kỹ thuật cao của ai đó đã tạo ra (?) Gremlin Ma Vương. Nó sánh ngang hoặc vượt qua công nghệ gia công tiên tiến nhất của nền văn minh khoa học Trái Đất năm 2024, thời kỳ đỉnh cao của nền văn minh trước."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "これが加工機械によるものなのか、それとも俺のような天才職人の手によるものなのかは不明。そもそも魔王が生命の進化の果てとしてこういう生体部品を獲得しただけという可能性も全くないとは言えないし。\n\n逆に分かった事によって分からなくなった事の代表例は、グレムリンのバリエーションだ。\n\n魔王グレムリンを構成する全てのパーツはグレムリンなのだが、部品によって性質が違う。\n\n普通のグレムリン、これは分かる。\n\n融解再凝固グレムリン、これも分かる。",
+      "vi_text": "Chưa rõ thứ này được làm bằng máy gia công hay qua bàn tay của một thợ thủ công thiên tài như tôi. Ngay từ đầu, cũng không thể nói hoàn toàn không có khả năng Ma Vương chỉ đơn thuần có được các bộ phận sinh học kiểu này ở bước cuối quá trình tiến hóa sự sống.\n\nNgược lại, ví dụ tiêu biểu cho điều biết thêm rồi lại thấy không hiểu chính là các biến thể của Gremlin.\n\nTất cả linh kiện cấu thành Gremlin Ma Vương đều là Gremlin, nhưng tính chất lại khác nhau tùy từng bộ phận.\n\nGremlin thường, loại này tôi hiểu.\n\nGremlin nung chảy tái đông đặc, loại này tôi cũng hiểu."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "しかし、ぷにぷにした弾力性を持つ弾力グレムリン。これはワケが分からない。魔法の発動媒体としては使えるし、機能的に普通のグレムリンと違わないのだが、ゴムのようにぷにぷにしている。\n\n一見して普通のグレムリンのようだが、磁石を近づけると魔法発動体としての機能を失うグレムリンもある。\n\n硬度が低下する代わりに強度が上がっているグレムリンもある。\n\n驚くべきはこれだけ様々な性質のグレムリンを包含する魔王グレムリンが、全体として一つの普通のグレムリンのように機能している事だ。\n\n砂糖、塩、酢、唐辛子が全部混ざった調味料なのに、砂糖の味しかしないような奇跡。もはや技術を超え、芸術の域に達している。",
+      "vi_text": "Thế nhưng, loại Gremlin đàn hồi có độ mềm dẻo. Thứ này tôi không hiểu nổi. Nó vẫn dùng làm vật dẫn kích hoạt ma pháp được và về chức năng không khác gì Gremlin thường, thế nhưng lại mềm dẻo như cao su.\n\nCũng có loại Gremlin thoạt nhìn giống Gremlin thường, nhưng khi đưa nam châm lại gần sẽ mất chức năng làm vật kích hoạt ma pháp.\n\nLại có loại Gremlin có độ cứng giảm đi nhưng bù lại độ bền tăng lên.\n\nĐiều đáng kinh ngạc là dù bao gồm nhiều loại Gremlin có tính chất khác nhau đến vậy, xét tổng thể Gremlin Ma Vương vẫn hoạt động như một viên Gremlin thường.\n\nMột phép màu giống như thứ gia vị trộn lẫn đường, muối, giấm và ớt nhưng chỉ có mỗi vị đường. Thứ này đã vượt qua kỹ thuật để đạt tới tầm nghệ thuật rồi."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "恐らく多種多様なグレムリンは全て普通のグレムリンを何かしらの方法で加工・変質・精製する事によって作られるものだと考えられる。\n\n明確な根拠がある訳では無い。世界の誰よりもグレムリン精密加工に卓越した職人としてのカンだ。しかし的外れではないと思う。\n\n魔王グレムリンを構成する部品素材の一つ、融解再凝固グレムリンに関しては魔法を知ってから十年も経っていない地球文明でも製法が分かっている。これから研究が進んでいけば弾力グレムリンや磁性反応グレムリン、高強度グレムリンなどの製法も分かるようになるに違いない。\n\n魔王グレムリンを通して魔法技術・魔法文明の先にあるモノが垣間見えると、地球の魔法文明は未だヨチヨチ歩きの初歩段階なのだと思い知らされる。\n\n研究と研鑽あるのみだ。ヨボヨボの爺ちゃんになって死ぬ前には、無名叙事詩で謳われる魔法文明の文明レベルを超えるクラスの超次元的魔法杖を作って伝説を残したいな。",
+      "vi_text": "Có lẽ tất cả những loại Gremlin đa dạng đó đều được tạo ra bằng cách gia công, biến đổi tính chất hoặc tinh chế từ Gremlin thường bằng phương pháp nào đó.\n\nKhông phải tôi có căn cứ rõ ràng gì đâu. Chỉ là trực giác của người thợ giỏi gia công tinh xảo Gremlin hơn bất kỳ ai trên thế giới thôi. Nhưng tôi nghĩ mình không đoán trật đâu.\n\nRiêng với Gremlin nung chảy tái đông đặc, một trong những vật liệu linh kiện cấu thành Gremlin Ma Vương, ngay cả nền văn minh Trái Đất mới biết đến ma pháp chưa đầy mười năm cũng đã nắm được cách chế tạo. Từ giờ trở đi, nếu việc nghiên cứu tiến triển thêm, chắc chắn cũng sẽ tìm ra cách tạo nên các loại như Gremlin đàn hồi, Gremlin phản ứng từ tính hay Gremlin độ bền cao.\n\nKhi thoáng thấy được những gì nằm ở chặng tiếp theo của kỹ thuật và nền văn minh ma pháp thông qua Gremlin Ma Vương, tôi nhận ra rõ ràng rằng nền văn minh ma pháp trên Trái Đất vẫn chỉ đang ở giai đoạn sơ khai chập chững tập đi.\n\nChỉ còn cách nghiên cứu và trau dồi thôi. Trước khi thành ông già lụ khụ rồi chết đi, tôi muốn chế tạo một cây trượng phép siêu thứ nguyên tầm vượt qua trình độ nền văn minh ma pháp được ca ngợi trong Sử thi Vô danh, tạo nên một truyền thuyết."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "さて。\n\n俺は作業に夢中になり過ぎると過集中状態になる事がある。睡眠も食事も忘れ、食べたばかりなのに妙に腹が減ると思って時計を見たら10時間経っていた、というような事がよくある。\n\n魔王グレムリン分解も面白い作業で、俺はついつい過集中状態に入ってしまいそうになるのだが、一年近くかかると見込まれている作業を飲まず食わずでやっていたら死ぬ。\n\nこれは一気に終わらせられる仕事ではない。ロングスパンの根気強い仕事になる。ゆえに、しっかりたっぷり休みを取りながら腰を据えて取り組まなければならない……と、ヒヨリは主張した。\n\nもっともな意見だ。",
+      "vi_text": "Nào.\n\nKhi quá say mê công việc, tôi đôi lúc rơi vào trạng thái siêu tập trung. Quên cả ăn lẫn ngủ, thấy lạ sao mới ăn xong đã đói bụng rồi nhìn đồng hồ thì đã qua 10 tiếng, chuyện kiểu đó xảy ra rất thường xuyên.\n\nViệc tháo rời Gremlin Ma Vương cũng thú vị nên tôi rất dễ sa vào trạng thái siêu tập trung, nhưng một công việc dự kiến mất gần một năm mà không ăn không uống để làm thì chết mất.\n\nĐây không phải công việc có thể làm một lèo cho xong. Nó sẽ là một công việc dài hơi đòi hỏi sự kiên trì. Vì thế, phải nghỉ ngơi thật đầy đủ và bền bỉ theo đuổi lâu dài... Hiyori đã khẳng định như vậy.\n\nÝ kiến rất có lý."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "でも、それとその水着姿には何の関係が？\n\n「去年、来年も川遊びをしようと約束しただろう」\n\n「したっけ……？」\n\n「一週間前にも言ったぞ。来週川遊びをすると」\n\n「言ったっけ……？」",
+      "vi_text": "Nhưng chuyện đó thì liên quan gì đến bộ đồ bơi kia?\n\n\"Năm ngoái anh đã hứa là năm sau sẽ lại đi chơi sông còn gì.\"\n\n\"Tôi có hứa à...?\"\n\n\"Một tuần trước tôi cũng nói rồi đấy. Là tuần sau sẽ đi chơi sông.\"\n\n\"Cô có nói à...?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「昨日も言った」\n\n「それはなんか言われた気がする……？」\n\n首を傾げていると、ヒヨリは膨らませたシャチの浮き輪の鼻先で俺をつついてきた。\n\n「お前危ないぞ。本当に。脳のリソースを趣味に割き過ぎだ。日常生活が怪しくなってる。ちゃんと息抜きしろ」\n\n「ああ、まあ。じゃあ今日は川行くか。あっ！　そうか、それで玄関にビーチパラソル置いてあったのか？　なんか置いてあるなとは思ったんだよな」",
+      "vi_text": "\"Hôm qua tôi cũng nói rồi.\"\n\n\"Cái đó thì hình như có nghe nói thật...?\"\n\nTrong lúc tôi đang nghiêng đầu, Hiyori lấy đầu mũi chiếc phao cá voi sát thủ đã bơm căng chọc vào người tôi.\n\n\"Anh nguy thật đấy. Thật sự đấy. Anh dồn quá nhiều tài nguyên não bộ cho sở thích rồi. Sinh hoạt thường ngày cũng bắt đầu có vấn đề rồi kia. Nghỉ ngơi xả hơi cho đàng hoàng đi.\"\n\n\"À, ừ. Vậy hôm nay ra sông chơi nhé. Ơ! Hóa ra vì thế nên ngoài cửa mới có cây dù đi biển đặt sẵn à? Tôi đã thấy có thứ gì đó để ở đấy rồi mà.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「今気づいたのか！？　全く……他に何か気付かないか？　言いたい事とかは？」\n\nそう言ってヒヨリは腰に手を当て胸を張った。\n\n去年と同じ黒のビキニ、と思いきや、なんかちょっとデザインが違う。あと、俺が去年入れたクレームを覚えていてくれたのか、腰に薄いスカートみたいなひらひらしたヤツを巻いて下半身を隠し、露出する肌面積を抑えてくれていた。優しい。\n\n「水着が変わったな」\n\n「ああ、今日のために新調した。感想は？」",
+      "vi_text": "\"Giờ anh mới nhận ra à!? Thật tình... Thế ngoài ra anh không nhận ra gì khác nữa sao? Có muốn nói gì không?\"\n\nNói rồi, Hiyori chống tay lên hông và ưỡn ngực.\n\nTưởng là bộ bikini đen giống năm ngoái, hóa ra thiết kế hơi khác một chút. Ngoài ra, có lẽ vẫn nhớ lời phàn nàn của tôi năm ngoái nên cô ấy quấn thêm thứ gì đó mỏng xòe giống chân váy quanh hông để che nửa thân dưới, giảm bớt diện tích da lộ ra. Tốt bụng thật.\n\n\"Cô đổi đồ bơi rồi nhỉ.\"\n\n\"Ừ, tôi mua bộ mới dành riêng cho hôm nay đấy. Anh thấy sao?\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 107,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107
+      ],
+      "jp_text": "「水着の？　いや、特には。去年のカスタマイズ版だろ」\n\n「…………はぁ」\n\n大きく溜息を吐いたヒヨリを上から下までじっと見ていると、俺は妙な事に気が付いた。\n\n体型は去年と変わっていない。肌艶にも変化はない。永遠の美少女18歳って感じだ。",
+      "vi_text": "\"Đồ bơi á? Không, không có gì đặc biệt. Bản tùy chỉnh từ bộ năm ngoái thôi mà.\"\n\n\"...Haa.\"\n\nThấy Hiyori thở dài một hơi lớn, tôi liền nhìn kỹ cô ấy từ trên xuống dưới rồi nhận ra một điều kỳ lạ.\n\nDáng người không khác năm ngoái. Làn da cũng không thay đổi. Có cảm giác như thiếu nữ xinh đẹp mãi mãi tuổi 18 vậy."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 109,
+      "vi_end_line": 117,
+      "vi_paragraph_start_lines": [
+        109,
+        111,
+        113,
+        115,
+        117
+      ],
+      "jp_text": "しかし、肉体的変化が無いにも関わらず、印象が変わっている。\n\n妙だぞコレは。\n\n「なあ、今何か魔法使ってる？」\n\n「いや？　今度は何を言い出すつもりだ？」\n\n「本当に？　発情魔法とか、幻惑魔法的なやつとか」",
+      "vi_text": "Thế nhưng, dù không hề có thay đổi nào về mặt thể chất, ấn tượng lại khác đi.\n\nChuyện này lạ đấy.\n\n\"Này, giờ cô có đang dùng ma pháp gì không?\"\n\n\"Không? Lần này anh định nói cái gì nữa đây?\"\n\n\"Thật không đấy? Kiểu như ma pháp kích dục hay ma pháp mê hoặc gì đó ấy.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "vi_paragraph_start_lines": [
+        119,
+        121,
+        123,
+        125,
+        127
+      ],
+      "jp_text": "「使う訳がないだろう！　精神操作系は大嫌いだ。入間を思い出す」\n\n声を大きくしてキッパリ否定され、ますます謎は深まる。\n\n「なら変だな。去年と見た目変わってないのに、去年より美人に見える」\n\n「！？」\n\n「去年より可愛いし、去年より見ててドキドキする」",
+      "vi_text": "\"Làm gì có chuyện tôi dùng! Tôi cực kỳ ghét hệ thao túng tinh thần. Làm nhớ tới tên Iruma.\"\n\nCô ấy lớn tiếng phủ nhận dứt khoát, khiến bí ẩn lại càng lớn thêm.\n\n\"Thế thì lạ thật. Ngoại hình không khác gì năm ngoái, vậy mà trông lại đẹp hơn năm ngoái.\"\n\n\"!?\"\n\n\"Dễ thương hơn năm ngoái, nhìn vào cũng thấy tim đập thình thịch hơn năm ngoái nữa.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "vi_paragraph_start_lines": [
+        129,
+        131,
+        133,
+        135,
+        137
+      ],
+      "jp_text": "「はへ……」\n\n「おっかしいなぁ。お前の種族って寿命長いっぽいけど、加齢はしてるんだろ？　たぶん。年とって綺麗になるなんて事あるかあ？　ただでさえ世界一の美少女なのにまだ磨きがかかってるぞ」\n\n「あぅ……」\n\n「ヒヨリお前、大丈夫なのか？　人のいない青梅に住んでた頃はよかったけどさあ、今は大学に氷の塔建てて住んでるわけだろ？　男子学生とかに口説かれまくってるんじゃないか？　お前の顔見てるとなんか悪い男に誑かされたらどうしようって心配になる」\n\n「へぅ……」",
+      "vi_text": "\"Hahe...\"\n\n\"Lạ thật đấy. Chủng tộc của cô hình như sống lâu, nhưng vẫn có tuổi đi chứ nhỉ? Chắc vậy. Có chuyện già đi mà lại đẹp ra nữa sao? Bình thường đã là thiếu nữ xinh đẹp nhất thế giới rồi, thế mà vẫn còn đẹp lên được nữa đấy.\"\n\n\"Au...\"\n\n\"Hiyori, cô có ổn không đấy? Hồi sống ở Ome vắng người thì không sao, chứ giờ cô dựng tháp băng ở trường đại học rồi sống trên đó còn gì? Không khéo bị mấy cậu nam sinh tán tỉnh tới tấp rồi ấy chứ? Nhìn mặt cô làm tôi cứ lo nhỡ cô bị gã đàn ông xấu nào dụ dỗ mất thì sao đây.\"\n\n\"Heu...\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        139,
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "整った顔を見つめながら心配すると、ヒヨリは顔を真っ赤にして下を向いてしまった。\n\nそしていくら話しかけても反応しなくなってしまう。\n\nあーあー、まーた壊れちゃったよ。真面目に会話してくれねーかなあ？　真面目な話してるんだから。\n\n自覚ないだろうけど、お前は一度悪い女（継火の魔女）に誑かされて子持ちにされてるんだぞ？　前科があるんだからな。俺はまたどこぞの誰かに誑かされないか心配だよ。\n\n蜘蛛の魔女大先生が言うには、ヒヨリが故障する時は俺が褒めた時らしい。褒めていない時も壊れるが、それは俺が無自覚なだけで褒めてしまっていると言う。",
+      "vi_text": "Trong lúc tôi nhìn gương mặt thanh tú của cô ấy mà lo lắng, Hiyori đã đỏ bừng mặt rồi cúi xuống.\n\nVà sau đó, tôi có bắt chuyện thế nào cô ấy cũng không phản ứng nữa.\n\nÔi dào, lại hỏng mất rồi. Cô không nói chuyện nghiêm túc được à? Tôi đang nói chuyện nghiêm túc cơ mà.\n\nChắc cô không tự nhận ra đâu, nhưng cô từng một lần bị người phụ nữ xấu (Kế Hỏa Phù Thủy) dụ dỗ đến mức thành người có con rồi đấy? Cô đã có tiền án rồi mà. Tôi chỉ lo cô lại bị ai đó dụ dỗ thêm lần nữa thôi.\n\nTheo lời bậc thầy Tri Chu Phù Thủy, lúc Hiyori bị trục trặc hình như là khi tôi khen cô ấy. Dù có lúc tôi không khen mà Hiyori vẫn hỏng, nhưng Tri Chu Phù Thủy bảo đó chỉ là do tôi đã vô thức khen mà không tự nhận ra."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "vi_paragraph_start_lines": [
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "jp_text": "ふーむ？　ヒヨリは赤面しているから、照れている。\n\n照れていて故障したなら、俺の言葉の何かしらが意図せずして誉め言葉になっていたのだろう。\n\n事実を言って心配しただけで褒めた事になるのか……？　対人コミュニケーション難し過ぎでは。世の中の人々はよくこんな高難易度ミッションを日常的にこなせるよな。\n\n壊れたヒヨリが再起動するまでかなり時間がかかったが、俺達は今年も抜けるような青空の下で多摩川へ水遊びに繰り出した。\n\n最初はロボットみたいなぎこちない動きでギクシャクしていたヒヨリも、昼休憩を挟んで川にでっかい石を積み上げダムを作りはじめた頃には普通に戻った。石の隙間から余裕で水が漏れるが、ダムの上流と下流でちゃんと数センチ水位が変わるからオモロい。",
+      "vi_text": "Hừm? Hiyori đang đỏ mặt, nghĩa là đang ngại.\n\nNếu cô ấy ngại đến mức trục trặc, chắc hẳn có câu nào đó tôi nói đã vô tình trở thành lời khen rồi.\n\nChỉ nói sự thật rồi lo lắng thôi mà cũng tính là khen sao...? Giao tiếp giữa người với người khó quá mức rồi đấy. Mọi người ngoài kia hay thật, sao có thể xử lý nhiệm vụ độ khó cao thế này hằng ngày được chứ.\n\nPhải mất khá nhiều thời gian Hiyori đang bị hỏng mới khởi động lại được, nhưng năm nay chúng tôi vẫn ra sông Tama chơi nước dưới bầu trời xanh trong vắt.\n\nLúc đầu Hiyori còn cử động cứng đờ gượng gạo như robot, nhưng sau giờ nghỉ trưa, đến lúc bắt đầu xếp những tảng đá to để đắp đập trên sông thì cô ấy đã trở lại bình thường. Nước vẫn chảy lọt qua khe đá dễ dàng, nhưng mực nước phía thượng lưu và hạ lưu con đập vẫn chênh nhau rõ mấy centimet nên thú vị phết."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "vi_paragraph_start_lines": [
+        159,
+        161,
+        163,
+        165,
+        167
+      ],
+      "jp_text": "そうしてたっぷり一日川遊びをして、最後にバーベキューをして解散。\n\n今年も楽しかった。\n\nでも蜘蛛の魔女と教授がいればもっと楽しかったのにな……\n\nヒヨリはどうして川遊びに俺しか誘わないのだろう？　ちょっと不思議だ。\n\n慧ちゃん大好き青の魔女がオコジョを誘わないのは謎だ。",
+      "vi_text": "Thế rồi chúng tôi chơi sông thỏa thích cả ngày, cuối cùng nướng BBQ rồi giải tán.\n\nNăm nay cũng vui thật.\n\nNhưng giá mà có cả Tri Chu Phù Thủy với Giáo sư nữa thì hẳn còn vui hơn...\n\nTại sao Hiyori lại chỉ rủ mỗi mình tôi đi chơi sông nhỉ? Hơi lạ thật.\n\nLam Phù Thủy cực kỳ thích Kei-chan mà lại không rủ Chồn tuyết thì đúng là bí ẩn."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        169,
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "別に水が苦手って事はないはずだが。\n\n蜘蛛の魔女を誘わないのは……いや、まあ妥当か。\n\nヒヨリは蜘蛛の魔女の疑似餌が気に食わないらしいからな。\n\n分かるぞ。自分のドッペルゲンガーがいたら誰だって不気味に思うよな。\n\n蜘蛛の魔女も疑似餌を破壊しようとしてきた青の魔女には腰が低い。まあ、疑似餌は蜘蛛の魔女のお腹のところにある窪みに格納しておけば砕けても再生されるから、破壊されて困る事はない。治癒魔法でも修復できるみたいだし。",
+      "vi_text": "Đâu có chuyện cô bé sợ nước đâu nhỉ.\n\nCòn chuyện không rủ Tri Chu Phù Thủy thì... à thôi, cũng hợp lý mà.\n\nVì hình như Hiyori không ưa mồi nhử của Tri Chu Phù Thủy mà.\n\nTôi hiểu chứ. Nếu có Doppelganger của chính mình thì ai mà không thấy rợn người cho được.\n\nTri Chu Phù Thủy cũng tỏ ra nhún nhường trước Lam Phù Thủy, người từng định phá hủy mồi nhử của cô ấy. Mà dù sao, chỉ cần cất mồi nhử vào chỗ lõm ở bụng Tri Chu Phù Thủy thì kể cả bị đập vỡ cũng tái tạo lại được, nên có bị phá cũng không sao. Có vẻ dùng ma pháp trị liệu cũng sửa lại được nữa."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "vi_paragraph_start_lines": [
+        179,
+        181,
+        183,
+        185,
+        187
+      ],
+      "jp_text": "でもそれはどうせ元通りに伸びるから髪の毛を丸坊主にしてもいいよね？　というような話だ。疑似餌を壊されても痛みは無いし、元に戻るが、嫌に決まっている。\n\nそういえば疑似餌で思い出したが、疑似餌を彫刻した時の感触と魔王グレムリンのパーツに使われていた高強度グレムリンの感触が近かった気がする。同じでは無いと思うが、かなり似ている。\n\nふーむ？\n\n魔王グレムリンは自然界（？）の仕組みを参考にしている可能性があるな。\n\n地球にも鮫肌を参考にしたスイムスーツとか、蜂の巣を参考にしたハニカム構造などがある。自然界の中でも特に優れた物を工学に取り入れるというのはよくある話。",
+      "vi_text": "Nhưng chuyện đó cũng giống như nói đằng nào tóc cũng mọc lại như cũ nên cạo trọc đầu cũng được đúng không? Dù mồi nhử bị phá không hề đau và cũng hồi phục lại được, nhưng tất nhiên là không thích rồi.\n\nNhắc tới mồi nhử mới nhớ, cảm giác lúc tôi điêu khắc mồi nhử hình như khá gần với cảm giác của loại Gremlin độ bền cao được dùng trong linh kiện của Gremlin Ma Vương. Tôi không nghĩ chúng giống hệt nhau, nhưng rất giống.\n\nHừm?\n\nCó khả năng Gremlin Ma Vương đã tham khảo cơ chế trong tự nhiên (?) đấy.\n\nTrên Trái Đất cũng có những thứ như đồ bơi tham khảo từ da cá mập hay cấu trúc honeycomb tham khảo từ tổ ong. Việc đưa những thứ đặc biệt xuất sắc trong tự nhiên vào kỹ thuật là chuyện rất thường thấy."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "vi_paragraph_start_lines": [
+        189,
+        191,
+        193,
+        195,
+        197
+      ],
+      "jp_text": "竜炉グレムリンのような天然多層構造グレムリンの例もある。魔王グレムリンの構造や部品についても、魔女や魔法使い、魔物の身体構造を調べれば似た物があるのかも知れない。\n\nある程度魔王グレムリンの分解作業が進み特徴を掴めたら、魔法大学の魔物学科とか変異学科あたりに近い構造を持つ魔物や超越者がいないか調査してもらうのも良さそうだ。\n\nそのためにも分解解析を進めていかないといけない。\n\nこれは俺にしかできない仕事だし、最初の想定より遥かに奥深くて楽しい。\n\n楽しい上に新技術獲得まで見込めるなんて最高だぜ！",
+      "vi_text": "Cũng đã có ví dụ về Gremlin cấu trúc đa tầng tự nhiên như Gremlin Lò Rồng. Về cấu trúc và linh kiện của Gremlin Ma Vương, nếu nghiên cứu cấu trúc cơ thể của phù thủy, pháp sư và ma vật, biết đâu sẽ tìm thấy thứ tương tự.\n\nKhi việc tháo rời Gremlin Ma Vương tiến triển đến mức nhất định và nắm bắt được đặc điểm của nó, nhờ bên Khoa Ma vật hay Khoa Biến dị của Đại Học Ma Pháp điều tra xem có ma vật hay người siêu việt nào mang cấu trúc tương tự không cũng là ý hay.\n\nVì vậy, tôi phải tiếp tục tiến hành việc tháo rời và phân tích.\n\nĐây là công việc chỉ mình tôi mới làm được, hơn nữa lại sâu sắc và thú vị hơn hẳn dự tính ban đầu.\n\nVừa vui lại còn có triển vọng nắm được công nghệ mới thì quá tuyệt rồi!"
+    }
+  ]
+}

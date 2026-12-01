@@ -1,0 +1,140 @@
+{
+  "chapter": 78,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 32,
+      "ai_risk_escalation": "chẳng thể bắt chước, không sao mô phỏng nổi",
+      "mandatory_plain_vietnamese": "không làm theo được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "落ちる",
+      "jp_start_line": 14,
+      "ai_risk_escalation": "tốc độ sụt giảm thê thảm",
+      "mandatory_plain_vietnamese": "tốc độ sẽ giảm xuống",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "クラス",
+      "jp_start_line": 74,
+      "ai_risk_escalation": "thuộc phân lớp vượt qua trình độ văn minh",
+      "mandatory_plain_vietnamese": "tầm vượt qua trình độ nền văn minh",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "死ぬ",
+      "jp_start_line": 84,
+      "ai_risk_escalation": "ngủ luôn ngàn thu, chết mất xác",
+      "mandatory_plain_vietnamese": "chết mất",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "しようと",
+      "jp_start_line": 230,
+      "ai_risk_escalation": "toan phá hủy mồi nhử",
+      "mandatory_plain_vietnamese": "định phá hủy mồi nhử",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 246,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "特に",
+      "jp_start_line": 244,
+      "ai_risk_escalation": "ưu việt hơn bao giờ hết",
+      "mandatory_plain_vietnamese": "đặc biệt xuất sắc",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "だいたい砂粒サイズで、工房に見学に来たヒヨリは吐息で作業机にキチンと並べておいた部品を飛ばしてしまったので（後で苦労して全部回収した）、分解作業中は出禁にしている。",
+      "jp_start_line": 2,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc có chuỗi định ngữ nhánh trái dài trước danh từ 'ヒヨリ' và '部品' nối tiếp mệnh đề nguyên nhân kèm chú thích ngoặc đơn. Tách vế kích thước 'Chúng chỉ to cỡ hạt cát.' thành câu riêng rồi sắp xếp lại theo trình tự thời gian–hệ quả tự nhiên của tiếng Việt, giữ nguyên chú thích ngoặc đơn.",
+      "locked_vietnamese": "Chúng chỉ to cỡ hạt cát. Khi Hiyori ghé xưởng tham quan, cô ấy thở một hơi đã thổi bay mất đám linh kiện tôi xếp ngay ngắn trên bàn làm việc (sau đó tôi phải vất vả gom lại toàn bộ), nên trong lúc tháo rời tôi cấm cô ấy vào.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài) | human-samples.md Mục 17A.2 (Ví dụ: \"Sau cuộc tranh chấp với Khoa Y học Ma pháp,\" - Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ)"
+    },
+    {
+      "jp_sentence": "しかし、どの部品がどの部品とどう組み合わさっているのかを記憶しながら、つまり分解した物を元通りに組み立てられるように記憶しながら、となると速度が落ちる。",
+      "jp_start_line": 14,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp dấu phẩy và cấu trúc hai vế giải thích song song nối bằng 'tức là' dẫn tới hệ quả 'thì tốc độ sẽ giảm xuống', bám sát nhịp lập luận gốc mà vẫn rõ nghĩa trong tiếng Việt.",
+      "locked_vietnamese": "Thế nhưng, nếu phải vừa làm vừa nhớ linh kiện nào ghép với linh kiện nào ra sao, tức là nhớ để có thể lắp lại mọi thứ về đúng như cũ, thì tốc độ sẽ giảm xuống.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "jp_sentence": "極めて精密に加工された、俺の眼でも全く見分けがつかない双子グレムリンパーツとでも呼ぶべき部品が何十個も、下手をすれば何百個も使われている。",
+      "jp_start_line": 28,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc xếp chồng nhiều lớp định ngữ nhánh trái trước danh từ '部品'. Đưa số lượng và danh từ chính lên trước rồi đặt cụm mô tả độ chính xác phía sau theo cú pháp nhánh phải của tiếng Việt.",
+      "locked_vietnamese": "Có đến hàng chục, không khéo cả hàng trăm chi tiết đáng gọi là linh kiện Gremlin song sinh, được gia công cực kỳ chính xác đến mức ngay cả mắt tôi cũng hoàn toàn không phân biệt nổi.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài) | human-samples.md Mục 1.2 (Ví dụ: \"Lam Phù Thủy là cái quái gì thế\" - Kỹ thuật đảo trật tự mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "jp_sentence": "驚くべきはこれだけ様々な性質のグレムリンを包含する魔王グレムリンが、全体として一つの普通のグレムリンのように機能している事だ。",
+      "jp_start_line": 58,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái 'これだけ様々な性質のグレムリンを包含する' đứng trước chủ ngữ '魔王グレムリン' sẽ rất nặng nếu giữ nguyên trật tự. Chuyển định ngữ thành vế nhượng bộ 'dù bao gồm...' đặt trước chủ ngữ chính để làm rõ tương phản.",
+      "locked_vietnamese": "Điều đáng kinh ngạc là dù bao gồm nhiều loại Gremlin có tính chất khác nhau đến vậy, xét tổng thể Gremlin Ma Vương vẫn hoạt động như một viên Gremlin thường.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài)"
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女大先生が言うには、ヒヨリが故障する時は俺が褒めた時らしい。褒めていない時も壊れるが、それは俺が無自覚なだけで褒めてしまっていると言う。",
+      "jp_start_line": 190,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ cấu trúc hai câu trần thuật gián tiếp cùng dấu hiệu suy đoán và dẫn nguồn ('らしい', 'と言う'), đồng thời nhắc rõ tên 'Hiyori' và 'Tri Chu Phù Thủy' ở câu thứ hai để tránh mơ hồ đại từ 'cô ấy'.",
+      "locked_vietnamese": "Theo lời bậc thầy Tri Chu Phù Thủy, lúc Hiyori bị trục trặc hình như là khi tôi khen cô ấy. Dù có lúc tôi không khen mà Hiyori vẫn hỏng, nhưng Tri Chu Phù Thủy bảo đó chỉ là do tôi đã vô thức khen mà không tự nhận ra.",
+      "reference": "expression-guide.md Mục 2 (Sắc thái trần thuật)"
+    },
+    {
+      "jp_sentence": "蜘蛛の魔女も疑似餌を破壊しようとしてきた青の魔女には腰が低い。",
+      "jp_start_line": 230,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ '疑似餌を破壊しようとしてきた' đứng trước '青の魔女'. Ngắt nhịp bằng dấu phẩy và dùng từ quy chiếu 'người từng định...' thay vì chêm từ nối 'vốn', giữ mạch kể khách quan và tự nhiên.",
+      "locked_vietnamese": "Tri Chu Phù Thủy cũng tỏ ra nhún nhường trước Lam Phù Thủy, người từng định phá hủy mồi nhử của cô ấy.",
+      "reference": "expression-guide.md Mục 2.3 (Hạn Chế Từ Nối \"Vốn\" Trong Mệnh Đề Định Ngữ Trần Thuật) | human-samples.md Mục 21.4 (Ví dụ: \"Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong,\" - Bỏ từ nối \"vốn\", ngắt nhịp và dùng từ quy chiếu)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "一見して普通のグレムリンのようだが、磁石を近づけると魔法発動体としての機能を失うグレムリンもある。",
+      "jp_start_line": 52,
+      "semantic_completeness_check": "Giữ đủ hai vế đối chiếu ngoại hình và đặc tính khi gặp từ trường, dùng đúng thuật ngữ 'vật kích hoạt ma pháp', câu đọc tự nhiên theo giọng giải thích kỹ thuật.",
+      "zero_padding_check": "Bỏ từ nhấn mạnh khẩu ngữ 'cứ... là' trong câu trần thuật điều kiện (expression-guide.md Mục 2.4), dùng liên từ trung tính 'khi... sẽ'.",
+      "plain_verb_check": "Dùng từ thuần Việt đơn giản 'thoạt nhìn giống', 'đưa nam châm lại gần', 'mất chức năng', không nâng cấp Hán-Việt.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Cũng có loại Gremlin thoạt nhìn giống Gremlin thường, nhưng khi đưa nam châm lại gần sẽ mất chức năng làm vật kích hoạt ma pháp.",
+      "reference": "expression-guide.md Mục 2.4 (Tránh Từ Nhấn Mạnh Khẩu Ngữ \"Cứ\" Trong Câu Trần Thuật Điều Kiện)"
+    },
+    {
+      "jp_sentence": "自覚ないだろうけど、お前は一度悪い女（継火の魔女）に誑かされて子持ちにされてるんだぞ？　前科があるんだからな。俺はまたどこぞの誰かに誑かされないか心配だよ。",
+      "jp_start_line": 186,
+      "semantic_completeness_check": "Giữ nguyên ba câu độc thoại hướng về Hiyori cùng chú thích '(Kế Hỏa Phù Thủy)', thống nhất đại từ 'tôi'–'cô', đúng sắc thái lo lắng pha hài hước của Kenshi.",
+      "zero_padding_check": "Loại bỏ hoàn toàn đuôi đệm 'đấy nhé' (bẫy 'けど') và từ nối cổ 'vả lại' (bẫy 'また'), không thêm thán từ ngoài nguyên tác.",
+      "plain_verb_check": "Dùng động từ đời thường 'tự nhận ra', 'dụ dỗ', 'có tiền án', không tô vẽ.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Chắc cô không tự nhận ra đâu, nhưng cô từng một lần bị người phụ nữ xấu (Kế Hỏa Phù Thủy) dụ dỗ đến mức thành người có con rồi đấy? Cô đã có tiền án rồi mà. Tôi chỉ lo cô lại bị ai đó dụ dỗ thêm lần nữa thôi."
+    },
+    {
+      "jp_sentence": "最初はロボットみたいなぎこちない動きでギクシャクしていたヒヨリも、昼休憩を挟んで川にでっかい石を積み上げダムを作りはじめた頃には普通に戻った。石の隙間から余裕で水が漏れるが、ダムの上流と下流でちゃんと数センチ水位が変わるからオモロい。",
+      "jp_start_line": 202,
+      "semantic_completeness_check": "Bảo toàn đủ mốc thời gian, hoạt động đắp đập và chi tiết chênh lệch mực nước, giữ đúng sắc thái khẩu ngữ cuối câu ('オモロい' -> 'thú vị phết').",
+      "zero_padding_check": "Đảo định ngữ dài trước 'ヒヨリ' theo cú pháp tiếng Việt; 'cứng đờ gượng gạo' tương ứng trực tiếp với 'ぎこちない動きでギクシャク', không tự bịa từ láy hay từ bồi.",
+      "plain_verb_check": "Dùng động từ phổ thông 'xếp những tảng đá to', 'đắp đập', 'chảy lọt qua khe đá', 'chênh nhau rõ'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Lúc đầu Hiyori còn cử động cứng đờ gượng gạo như robot, nhưng sau giờ nghỉ trưa, đến lúc bắt đầu xếp những tảng đá to để đắp đập trên sông thì cô ấy đã trở lại bình thường. Nước vẫn chảy lọt qua khe đá dễ dàng, nhưng mực nước phía thượng lưu và hạ lưu con đập vẫn chênh nhau rõ mấy centimet nên thú vị phết.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài)"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

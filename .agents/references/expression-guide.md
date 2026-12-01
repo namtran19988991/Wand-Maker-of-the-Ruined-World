@@ -1,0 +1,86 @@
+# Kỹ thuật diễn đạt tiếng Việt
+
+Mục 1 hướng dẫn lựa chọn cú pháp và nhịp câu. Mục 2 hướng dẫn giữ sắc thái khi kể lại, mô tả hoặc giải thích. Ví dụ JP–VI nằm trong [human-samples.md](human-samples.md).
+
+Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` hoặc `2.1`. Dòng `**Mẫu đối chiếu:**` chứa mã mẫu đặt trong backtick. Dòng `**Mẫu nạp theo pha:**` của mỗi mục chọn ví dụ ngắn được in ở đầu lượt dịch và audit. Giữ mã đã dùng khi bổ sung kỹ thuật hoặc thay mẫu.
+
+## 1. Cú pháp và nhịp câu
+
+> [!IMPORTANT]
+> **Giữ nghĩa, giọng và điểm nhấn của nguyên tác. Dùng cú pháp tự nhiên của tiếng Việt.** Giữ nhịp gốc khi câu Việt đã đúng nghĩa, rõ và thuận trong cả đoạn. Đọc từng câu rồi đọc xuôi cả đoạn để phát hiện chỗ gượng, lặp chủ thể, khó hiểu quan hệ giữa các vế hoặc ngắt đứt mạch. Chỉnh ở mức vừa đủ để giải quyết chỗ vướng. Các dạng dưới đây là ví dụ. Tiêu chí này cũng áp dụng cho các cấu trúc khác.
+
+- **Tách câu** ở ranh giới chuyển ý rõ, chẳng hạn từ hành động sang hệ quả hoặc từ giải thích sang kết luận. Đặt vế phụ với vế nó bổ nghĩa. Nêu lại chủ thể khi cần để người đọc biết ai đang làm gì.
+- **Đảo vế hoặc cụm từ** để người đọc nắm được chủ thể, nhận định chính hoặc quan hệ bổ nghĩa đúng lúc. Giữ trình tự sự kiện, phạm vi phủ định và điều kiện, cùng điểm rơi của câu thoại.
+- **Gộp các câu liền nhau** trong cùng đoạn khi chúng cùng triển khai một ý và câu ghép đọc tự nhiên hơn. Với hội thoại, chỉ gộp trong cùng một lượt lời. Tôn trọng những chỗ nguyên tác ngắt riêng để tạo khoảng dừng, đổi chủ thể hoặc nhấn mạnh.
+- **Chọn dấu ngắt theo chức năng trong tiếng Việt.** Dùng dấu phẩy khi vế sau vẫn gắn với vế trước. Dùng dấu chấm khi ý đã khép hoặc chuyển sang một ý đủ đứng riêng. Dùng từ nối nếu cần làm rõ quan hệ vốn đã có trong nguyên tác. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` có thể giữ nhịp phẩy trong *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
+- **Diễn đạt lại theo nghĩa của cụm hoặc vế.** Có thể dùng động từ trực tiếp thay cho danh từ hóa, lược chủ đề lặp khi chủ thể vẫn rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương. Đối chiếu lại từng ý, các quan hệ thời gian, nguyên nhân, nhượng bộ, điều kiện và sắc thái. Giữ độ hàm súc của nguyên tác.
+
+**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`.
+**Mẫu nạp theo pha:** `15A.1`.
+
+### 1.1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)
+- **Dấu hiệu nhận diện trong câu JP:** Câu ghép chứa từ 3 đến 4 hành động/trạng thái liên tiếp nối nhau bằng thể `て` (`～て、～て、～て...`) hoặc thể liên tiến `ず`, tạo thành một chuỗi mệnh đề dài trên 40–50 ký tự.
+- **Vấn đề nếu dịch 1:1 ép vào 1 câu:** Tiếng Việt sẽ bị ngạt thở, dồn ứ các từ nối ("rồi", "và") hoặc gây lủng củng, tối nghĩa quan hệ nguyên nhân - kết quả.
+- **Kỹ thuật xử lý chuẩn:** Tách đôi câu tại **ranh giới chuyển ý lớn nhất** (ranh giới giữa *nguyên nhân lớn* và *chuỗi hành động hệ quả*).
+- **Mẫu đối chiếu:** `4.1`.
+
+### 1.2. Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài (Left-branching Complex Clause)
+- **Dấu hiệu nhận diện trong câu JP:** Cụm động từ/tính từ dài đóng vai trò bổ nghĩa cho một danh từ đứng sau (cấu trúc ngữ pháp nhánh trái của tiếng Nhật: `[Cụm hành động cực dài] + Danh từ`).
+- **Vấn đề nếu dịch 1:1 ép trật tự từ:** Tiếng Việt là ngôn ngữ nhánh phải (danh từ đứng trước, bổ ngữ đứng sau). Nếu dịch rập khuôn: `"Danh từ [người/kẻ mà đã làm hàng loạt hành động dài dòng] là..."`, câu sẽ rất nặng nề, lủng củng và làm mất đi điểm rơi ngữ khí của câu thoại/câu trần thuật.
+- **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó. Nếu cụm vẫn nặng, có thể đưa hành động hoặc tiền đề lên trước, hoặc chuyển định ngữ thành một vế riêng. Giữ đúng điểm nhấn của lời thoại hoặc lời kể.
+- **Mẫu đối chiếu:** `1.2`, `15B.2`, `17A.2`.
+
+### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
+- **Dấu hiệu nhận diện trong câu JP:** Tác giả kết thúc câu bằng các danh từ trơ trọi, tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `～のだ`, `～決まっている`).
+- **Vấn đề nếu dịch dài dòng:** Nếu AI cố bôi chữ thành câu trần thuật đầy đủ chủ-vị sách vở (*"Đứng từ góc nhìn của nhân vật thì chuyện đó là đỉnh cao của sự ngu ngốc"*), tính cách lạnh lùng, lão luyện của nhân vật sẽ bị biến mất.
+- **Cách xử lý:** Dùng câu cụt vừa đủ nghĩa để giữ điểm nhấn khẩu ngữ và phong thái nhân vật. Độ dài tùy lượng ý và nhịp của câu gốc.
+- **Mẫu đối chiếu:** `12.1`, `15B.3`.
+
+### 1.4. Trạng Ngữ Thời Gian / Bối Cảnh Đứng Đầu Câu Nhánh Trái (`〜は〜し、〜ている`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu ghép tiếng Nhật đặt trạng ngữ thời gian chủ đề ở đầu câu (như `最近は〜が終わって九ヵ月が経過し、〜が増えてきている`), trong đó vế đầu chỉ nêu mốc thời gian/nền đã trôi qua, còn trạng ngữ đầu câu thực chất chỉ bổ nghĩa cho hành động/sự việc đang diễn ra ở vế sau.
+- **Vấn đề nếu bám trật tự 1:1:** Dịch máy đặt `"Gần đây..."` ngay trước vế mốc thời gian (*"Gần đây đã qua chín tháng..."*), làm trạng ngữ gắn sai vào khoảng thời gian đã trôi qua và gây câu văn phi logic.
+- **Cách xử lý:** Xác định đúng vế được trạng ngữ bổ nghĩa, đưa vế nền thời gian lên trước hoặc dời trạng ngữ thời gian sang gắn trực tiếp với vế sự việc tương ứng (*"Đã chín tháng trôi qua kể từ khi..., và gần đây, thông tin về... đang tăng lên"*).
+- **Mẫu đối chiếu:** `22.1`.
+
+### 1.5. Giữ Nhịp Dấu Phẩy Giữa Vế Liệt Kê Nội Dung Và Vế Mô Tả Cách Ghi / Trạng Thái
+- **Dấu hiệu nhận diện trong câu JP:** Câu gồm 2 vế ngăn cách bởi dấu phẩy, trong đó vế 1 nêu vật chứa và phần đầu nội dung liệt kê (như `渡された荷物リストには魔王から採れた素材とその詳細`), còn vế 2 chứa mục liệt kê tiếp theo gắn với vị ngữ mô tả cách ghi hoặc trạng thái chung (`価値評価が長々と何ページにも渡り記されていた`).
+- **Vấn đề nếu gộp bỏ dấu phẩy:** Kéo vị ngữ ở vế 2 lên đầu câu để gộp thành một mạch không dấu phẩy làm mất nhịp ngắt 1:1 tự nhiên của nguyên tác.
+- **Cách giữ nhịp 1:1 chuẩn:** Khi ngữ cảnh tiếng Việt đã đủ rõ và tự nhiên mà không cần đổi cấu trúc gộp câu hay bỏ dấu phẩy, chuyển phần nội dung liên quan (`định giá`) về chung vế 1 và giữ dấu phẩy cùng vế 2 làm phần mô tả cách ghi/trạng thái của danh sách.
+- **Mẫu đối chiếu:** `23.1`.
+
+---
+
+## 2. Sắc thái trần thuật
+
+> [!IMPORTANT]
+> **Nguyên tắc cốt lõi:** Khi ngữ cảnh là lời kể gián tiếp hoặc đánh giá khách quan, giữ giọng tường thuật trung tính. Các mẫu `〜だったというが`, `〜という`, `〜らしい`, `〜そうだ` là dấu hiệu để đọc lại ngữ cảnh và xác định giọng. Không tự ý cảm thán hóa câu kể, không dùng từ gợi tâm trạng/cảm xúc cho sự việc hành chính–khách quan và hạn chế từ nối mang sắc thái hồi tưởng như `"vốn"`.
+
+- Giữ dấu hiệu nghe kể, suy đoán hoặc dẫn nguồn ở mức nguyên tác thể hiện.
+- Rà từ chỉ mức độ, từ gợi tâm trạng và từ đệm trong lời kể hoặc câu giải thích cơ chế. Giữ sắc thái khẩu ngữ hay cảm thán khi câu gốc có bằng chứng tương ứng.
+
+**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`.
+**Mẫu nạp theo pha:** `21.1`.
+
+### 2.1. Không Cảm Thán Hóa Câu Tường Thuật Gián Tiếp Bằng Từ "Lắm" (`〜だったというが`, `〜という`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật kết thúc bằng mẫu tường thuật gián tiếp hoặc danh từ hóa tính chất (`～なものだったというが`, `～だったそうだ`, `～という`), dùng các từ đánh giá mang tính mô tả khách quan (như `ドラマチックでダイナミックなもの`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay chuyển cụm tính từ đánh giá thành vị ngữ cảm thán bằng cách gắn thêm từ `"lắm"` ở cuối vế (ví dụ: *"...kịch tính và hoành tráng lắm"*), vô tình biến một câu kể khách quan thành câu cảm thán mang sắc thái cảm xúc chủ quan của người kể.
+- **Cách xử lý chuẩn:** Chuyển sang cấu trúc **định danh / tường thuật trung tính** (ví dụ: `"là những sự kiện đầy kịch tính và sôi động"` thay cho `"kịch tính và hoành tráng lắm"`). Chỉ dùng từ cảm thán `"lắm"` khi câu gốc là **lời thoại nhân vật** hoặc **độc thoại cảm thán thực sự** có từ chỉ mức độ/cảm xúc tương ứng (`とても`, `すごく`, `〜だなぁ`).
+- **Mẫu đối chiếu:** `21.1`.
+
+### 2.2. Tránh Từ Gợi Tâm Trạng / Cảm Xúc Trong Tường Thuật Sự Việc (`ゴタゴタ`)
+- **Dấu hiệu nhận diện trong câu JP:** Danh từ hoặc cụm từ mô tả chuỗi công việc, rắc rối thực tế hoặc tái thiết hành chính trong câu tường thuật (như `再構築などのゴタゴタが済んだら`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay chọn từ giàu sắc thái tâm trạng/cảm xúc (ví dụ: *"sau khi giải quyết xong những bộn bề"*), làm lệch giọng kể khách quan sang giọng tự sự nặng tâm tư.
+- **Cách xử lý chuẩn:** Dùng từ ngữ trung tính, khách quan khớp với tính chất sự việc (ví dụ: `"sau khi giải quyết xong hàng loạt vấn đề"`).
+- **Mẫu đối chiếu:** `21.3`.
+
+### 2.3. Hạn Chế Từ Nối "Vốn" Trong Mệnh Đề Định Ngữ Trần Thuật (`〜した（名詞）`)
+- **Dấu hiệu nhận diện trong câu JP:** Mệnh đề định ngữ giải thích bổ sung thông tin cho danh từ địa danh/đối tượng trong câu tường thuật (như `亡命政府を置かせてもらい世話になったキューバとの折衝`), khi nguyên tác không dùng phó từ `"vốn dĩ"` (`元々`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI thường chêm từ nối `"vốn"` / `"vốn đã"` (*"đàm phán với Cuba vốn đã cưu mang cho đặt chính phủ lưu vong"*), vừa mang sắc thái cảm xúc/hồi tưởng, vừa làm câu dài dính liền thiếu điểm ngắt.
+- **Cách xử lý chuẩn:** Ngắt nhịp bằng dấu phẩy và nhắc lại chủ thể hoặc dùng từ quy chiếu trực tiếp như `"nơi đã..."`, `"người đã..."` (ví dụ: `"đàm phán với Cuba, nơi đã cưu mang cho đặt chính phủ lưu vong,"`). Chỉ dùng `"vốn"` khi ngữ cảnh thực sự mang nghĩa `"vốn dĩ"` (`元々`) hoặc thể hiện cảm xúc phù hợp.
+- **Mẫu đối chiếu:** `21.4`.
+
+### 2.4. Tránh Từ Nhấn Mạnh Khẩu Ngữ "Cứ" Trong Câu Trần Thuật Điều Kiện (`〜以外が〜とすると`, `〜たら`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật mô tả cơ chế, điều kiện hoặc quy tắc chung (như `本来の持ち主であるヒヨリ以外が使おうとすると...`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay dùng từ `"cứ"` (ví dụ: *"sao cho cứ ai khác ngoài chủ nhân..."*) mang sắc thái nhấn mạnh khẩu ngữ thay vì mô tả khách quan.
+- **Cách xử lý chuẩn:** Dùng từ chỉ định phổ thông, trung tính như `"bất kỳ"` / `"bất kì"` (*"sao cho bất kỳ ai khác ngoài chủ nhân..."*). Chỉ dùng `"cứ"` trong lời thoại hoặc câu tự sự mang sắc thái khẩu ngữ nhấn mạnh rõ rệt.
+- **Mẫu đối chiếu:** `21.5`.

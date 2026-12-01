@@ -11,7 +11,11 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 
 1. Xác định số chương và dùng `.agents/resources/[số]_jp.txt` làm nguồn cho các bước sau. Nếu không có nguồn cục bộ, lưu nguyên văn toàn bộ nguyên tác người dùng dán hoặc lấy từ link được chỉ định, gồm tiêu đề và ngắt đoạn. Nếu chỉ có tên/số chương mà không tìm được nguồn khớp, hoặc link không cho lấy đủ chương, yêu cầu nguyên tác. Nếu người dùng chỉ rõ bản mới thay thế bản cũ, lưu bản mới và lập lại tiền kiểm, căn chỉnh, audit. Khi hai bản khác nhau và chưa rõ bản nào cần dùng, giữ cả hai nguồn gốc và hỏi người dùng chọn. Nếu đã có `[số].md`, tiếp tục từ bản đó khi người dùng yêu cầu rà hoặc tiếp tục. Chỉ thay thế toàn chương khi yêu cầu là dịch lại.
 2. Chạy `context_matcher.py .agents/resources/[số]_jp.txt` và tự đọc nguyên tác. Matcher gợi ý nhân vật, xưng hô, thuật ngữ, bẫy và quy chuẩn văn phong theo chuỗi khớp. Xác định người nói, người nghe và nghĩa thực tế trong đoạn trước khi áp dụng. Dùng `entity_recorder.py search` hoặc tra tiền lệ trong phạm vi hẹp khi kết quả thiếu, trùng hoặc xung đột. Chỉ mở phần liên quan của tài liệu tham chiếu khi CLI lỗi hoặc chưa đủ thông tin. Ghi rõ tệp và lý do tra trực tiếp khi bàn giao.
-3. Tra Mục 11 bằng `style_extractor.py 11` trước khi khóa câu. Tra các mục khác theo dấu hiệu của chương, như Mục 5–7 cho định danh, tượng thanh và niệm chú, Mục 8–10 cho từ vựng, xưng hô và tên riêng. Dùng `sample_extractor.py -s [số mục] --syntax` hoặc `-l` để tìm mẫu khi gặp cấu trúc khó. Áp dụng kỹ thuật xử lý câu phù hợp với đoạn và giữ khẩu khí của nguyên tác.
+3. Nạp hướng dẫn diễn đạt sau khi đọc nguyên tác và trước khi chọn hoặc khóa câu.
+   ```powershell
+   python -B .agents/skills/novel-translator/scripts/style_extractor.py --phase preflight
+   ```
+   Đọc nguyên tắc về cú pháp, nhịp và sắc thái tường thuật cùng mẫu JP–VI. Nhận diện các đoạn cần giữ nhịp, đổi cách đặt vế hoặc giữ giọng trung tính. Dùng `style_extractor.py --technique 1.2 2.1` với mã kỹ thuật phù hợp để tra hướng dẫn và mẫu đi kèm. Khi chỉ cần một mẫu, dùng `sample_extractor.py -s 17A.2 --syntax` với mã mẫu tương ứng. Tra các mục 1–10 của cẩm nang theo đặc điểm chương. Nếu CLI lỗi, đọc phần liên quan trong [hướng dẫn diễn đạt](../../references/expression-guide.md) và mẫu được dẫn, rồi ghi lại lý do tra trực tiếp khi bàn giao.
 4. Ghi `.agents/resources/[số].preflight.json` theo [schema tiền kiểm](scripts/preflight-schema.json). Với từng câu chọn mẫu, ghi số dòng bắt đầu của câu JP vào `jp_start_line`. Hai danh sách khóa nhịp và câu đối chiếu có thể dùng chung một câu. Trong từng danh sách, chọn các vị trí khác nhau nếu nguồn đủ câu.
 
    | Dung lượng nguồn JP | Số bẫy cần ghi, tối đa theo scanner | Mục tiêu khóa nhịp | Mục tiêu câu đối chiếu |
@@ -21,18 +25,18 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    | Trên 5.000 ký tự | 7 | 6 | 3 |
 
    - Khi scanner trả ít bẫy hơn mốc, dùng số bẫy thực tế, kể cả `[]`. Mỗi `jp_phrase` khớp đúng một cụm từ scanner báo. Chọn cách dịch theo nghĩa trong đoạn, nhất là với dòng **[Rà theo ngữ cảnh]**.
-   - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên. Dùng `special_structure_exception` khi cần điều chỉnh theo Mục 11 và ghi lý do, ví dụ đã dùng nếu có. Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
+   - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên. Dùng `special_structure_exception` khi cần điều chỉnh cú pháp và ghi rõ chỗ vướng. Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu. Với câu khóa hoặc câu đối chiếu áp dụng hướng dẫn, ghi mã mục trong `reference` (ví dụ `expression-guide.md Mục 2.1`). Thêm mã `human-samples.md Mục 21.1` khi đã dùng mẫu đó.
    - Dùng năm câu hỏi trong quy tắc văn phong để kiểm các câu khó. Ghi những điểm đã kiểm vào `semantic_completeness_check` và bản chốt vào `locked_vietnamese`. Trong `length_ceiling_target` có thể ghi “tham chiếu ở hậu kiểm” nếu chưa tính tỷ lệ.
 5. Chạy `preflight_validator.py` trên file đã ghi. Xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi dịch bản đầy đủ. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
 
 ## Pha 2. Dịch tuần tự
 
-- Giữ ngôi kể, ranh giới đoạn và lượt thoại. Đối chiếu từng đơn vị nghĩa, chủ thể, thời điểm, quan hệ giữa các vế và sắc thái. Giữ nhịp gốc khi câu Việt đã thuận trong cả đoạn. Khi cần, tách, đảo hoặc gộp câu trong cùng đoạn và cùng lượt lời theo Mục 11.
+- Giữ ngôi kể, ranh giới đoạn và lượt thoại. Đối chiếu từng đơn vị nghĩa, chủ thể, thời điểm, quan hệ giữa các vế và sắc thái. Giữ nhịp gốc khi câu Việt đã thuận trong cả đoạn. Khi cần, tách, đảo hoặc gộp câu trong cùng đoạn và cùng lượt lời theo hướng dẫn về cú pháp và nhịp. Xác định câu nào là lời kể lại, suy đoán, giải thích cơ chế hoặc lời thoại để giữ nguồn thông tin và mức độ biểu cảm của câu JP.
 - Dùng câu `locked_vietnamese` ở đúng vị trí đã ghi. Nếu khi đọc cả đoạn thấy cần sửa, đồng bộ cả hai danh sách tiền kiểm nơi câu xuất hiện và giữ đúng vị trí JP. Với câu mới cần tách hoặc gộp, cập nhật phạm vi JP và lý do cho phù hợp.
 
 ## Pha 3. Rà bản Việt và kiểm định cơ học
 
-- Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm.
+- Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm. Rà lại chỗ ngắt hoặc đặt vế dễ làm đổi nghĩa, cùng các từ chỉ mức độ và từ đệm trong lời kể gián tiếp hoặc giải thích khách quan. Tra đúng kỹ thuật và ví dụ khi cần.
 - Xuất `[số].md` ở gốc workspace với tiêu đề `# Chương [số]: [Tên chương]`, cách đoạn một dòng trống và chuẩn dấu câu theo rules. Chạy `linter.py [số].md` trên file đã ghi. Sau mỗi lần sửa, chạy lại trên toàn file. Rà cảnh báo theo tiếng Nhật và giữ cách diễn đạt đã đúng nghĩa, đúng giọng.
 - Sau lần sửa cuối, xác nhận các câu khóa khớp bản Việt ở đúng vị trí. Chạy lại validator nếu đã sửa tiền kiểm. Dùng [checklist](checklist.md) để kiểm phần nghiệp vụ, gồm cả những mục linter không đo được.
 

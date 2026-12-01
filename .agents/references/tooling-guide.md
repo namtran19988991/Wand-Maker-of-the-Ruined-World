@@ -9,13 +9,17 @@ Thay `[số]` bằng số chương. Đường dẫn gốc của các công cụ 
 | Công cụ | Đối số thường dùng | Ai dùng |
 |---|---|---|
 | `context_matcher.py` | `.agents/resources/[số]_jp.txt` | Người dịch |
-| `style_extractor.py` | `--list`, `5 8 9 11` | Người dịch và BTV |
-| `sample_extractor.py` | `--list`, nhóm như `1 5 --syntax`, `-s 4 17 --syntax`, `-r`, `--audit` | BTV dùng `--audit`, `-r` hoặc `-s ... --syntax` |
+| `style_extractor.py` | `--phase preflight`, `--phase audit`, `--technique 1.2 2.1`, `--list`, `5 8 9` | Người dịch và BTV |
+| `sample_extractor.py` | `--list`, nhóm như `1 5 --syntax`, `-s 4 17A.2 21.1 --syntax`, `-r`, `--audit` | BTV dùng `--audit`, `-r` hoặc `-s ... --syntax` |
 | `trap_scanner.py` | `.agents/resources/[số]_jp.txt` | Người dịch |
 | `preflight_validator.py` | `.agents/resources/[số].preflight.json` | Người dịch |
 | `aligner.py` | `.agents/resources/[số]_jp.txt [số].md [đường dẫn xuất JSON]`. Thêm `--check` để đối chiếu file đã có với hai đầu vào. | Người dịch |
 | `aligner.py --peek` | `[số] --block <id> --radius 3` hoặc `[số] --line <dòng VI>`. Bán kính tối đa 5. | Người dịch và BTV khi nghi lệch đoạn. CLI chỉ trả cửa sổ hẹp của nguồn JP và VI. |
 | `linter.py` | `[số].md`, `--preflight <file.json>`, `--aligned <file.json>`, `--audit <file.json>`, `--file <file.txt>`, `--text '<cụm>'` | BTV dùng `--aligned` và `--audit` |
+
+Dùng `style_extractor.py --phase preflight` trước khi chọn câu khóa, và `--phase audit` khi bắt đầu kiểm toán. Lệnh đọc nguyên tắc và mẫu ngắn từ `expression-guide.md` và `human-samples.md`. Dùng `--technique <mã>` để mở một kỹ thuật và mẫu trong `expression-guide.md`. Lệnh `--list` và các số mục 1–10 dùng để tra `style-guide.md`.
+
+**Tra cứu dẫn chiếu cũ.** Mục 11 và 12 từng nằm trong `style-guide.md` và dùng cùng số trong bản đầu của `expression-guide.md`. Hiện Mục 11 tương ứng Mục 1 (cú pháp và nhịp câu), còn Mục 12 tương ứng Mục 2 (sắc thái trần thuật). Số sau dấu chấm giữ nguyên. Ví dụ `11.2` thành `1.2`, `12.1` thành `2.1`. CLI vẫn nhận `style_extractor.py 11 12` để mở đầy đủ hai mục và `--technique 11.2 12.1` để tra kỹ thuật theo mã cũ. Dùng số mục mới và tên file khi ghi dẫn chiếu mới. Mã mẫu trong `human-samples.md` dùng hệ đánh số riêng.
 
 Ghi file hoàn chỉnh trước và quét toàn file. Khi sửa, chạy lại trên bản đã sửa. `[FAILED]` chỉ lỗi cần xử lý. Với `[PASSED WITH WARNINGS]` hoặc lỗi cơ học bằng 0 kèm cảnh báo, đối chiếu với nguyên tác. Các dòng **[Rà theo ngữ cảnh]** và mốc dung lượng chỉ để rà lại. `linter.py --preflight` quét câu Việt. Cổng tiền kiểm dùng `preflight_validator.py` để kiểm thêm nguồn JP, bẫy và cấu trúc. Có thể dùng `--text` để xác minh đơn lẻ ở ngoài lượt kiểm định toàn file.
 

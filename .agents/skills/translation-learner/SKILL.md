@@ -124,6 +124,7 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
 ### 4. Cập nhật quy chuẩn nhận diện lỗi hoặc văn phong (Khi không phải từ cấm đơn lẻ)
 
 - **Nếu là lỗi hệ thống lặp lại khi đối chiếu song ngữ** (nén chữ gãy nghĩa, thiếu thành phần ngữ pháp, dịch bám nghĩa đen cụm từ chức năng, sai kết hợp từ, hoặc hạ cấp suồng sã quá đà ở ngữ cảnh trung tính): bổ sung **dấu hiệu nhận diện khái quát** (hạn chế chèn ví dụ câu/từ cụ thể vào rubric để tránh tạo thiên kiến máy móc) vào `Trụ cột 1` hoặc `Trụ cột 4` của `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
+- **Nếu là cách diễn đạt có thể áp dụng lại** (chọn cú pháp, ngắt câu, giữ sắc thái tường thuật): cập nhật `expression-guide.md`. Ghi mã kỹ thuật và liên kết tới mã đã có hoặc mới thêm trong `human-samples.md` ở dòng `**Mẫu đối chiếu:**`. Giữ mã khi chỉnh nội dung. Chạy `style_extractor.py --phase preflight` để kiểm mã mẫu, rồi chạy `--technique <mã>` để kiểm phần vừa cập nhật.
 - **Nếu là quy chuẩn văn phong hoặc bảng đối chiếu tầng từ vựng phụ thuộc ngữ cảnh** (không thể đưa vào blacklist cứng `anti-ai-guide.md`): cập nhật vào mục tương ứng (như Mục 8.4) trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` cùng `style_extractor.py 8` để xác nhận trích xuất bình thường.
 
 ---
@@ -135,5 +136,5 @@ Sau khi cập nhật, AI báo cáo ngắn gọn, rõ ràng cho người dùng:
 2. **Báo cáo vị trí cập nhật cụ thể:**
    - Đã thêm từ nào vào Bảng 1, Bảng 2 hay Bảng 3 trong `.agents/references/anti-ai-guide.md` (kèm từ JP và lý do).
    - Đã lưu phân cảnh mẫu nào vào `.agents/references/human-samples.md` (mục mấy).
-   - Đã cập nhật dấu hiệu kiểm toán / văn phong nào vào `style-audit-rubric.md` hoặc `style-guide.md` (nếu có).
+   - Đã cập nhật dấu hiệu kiểm toán / văn phong nào vào `style-audit-rubric.md`, `expression-guide.md` hoặc `style-guide.md` (nếu có).
    - Các thuật ngữ / xưng hô mới đã ghi nhận qua `entity_recorder.py` (nếu có).

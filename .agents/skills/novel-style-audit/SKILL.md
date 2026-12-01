@@ -28,7 +28,10 @@ flowchart TD
 ### Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh
 
 1. **Nạp tài liệu quy chuẩn nội bộ kỹ năng (nếu chưa đọc trong phiên):**
-   Đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu.
+   Đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu. Nạp nguyên tắc về cú pháp, nhịp và giọng tường thuật cùng mẫu đối chiếu.
+   ```powershell
+   python -B .agents/skills/novel-translator/scripts/style_extractor.py --phase audit
+   ```
 
 2. **Khởi chạy Radar Tiền Kiểm Song Ngữ:**
    Chạy lệnh từ gốc workspace:
@@ -70,13 +73,7 @@ flowchart TD
 
 ### Bước 2: Đọc Hiểu Đơn Ngữ & Phẫu Thuật Song Ngữ (2-Track Audit Drill)
 
-1. **Nạp bộ chuẩn cú pháp Audit (CHỈ chạy khi gặp câu nghi vấn):**
-   - Chạy khi bản Việt có câu gượng, mơ hồ, sai điểm ngắt hoặc lệch giọng vì bồi liên từ. Dùng tiêu chí ở Mục 11 cho cả cấu trúc ngoài ví dụ.
-   - **Lệnh gọi (chế độ Zero-Bleed):**
-     ```bash
-     python -B .agents/skills/novel-translator/scripts/sample_extractor.py --audit
-     ```
-     *(Hoặc chỉ xem nguyên tắc nhịp `-r` / một mục cụ thể `-s <số mục> --syntax`; chỉ tra mục liên quan và không chép từ lóng/thành ngữ từ ví dụ sang `proposed_text`).*
+1. **Tra kỹ thuật khi có chỗ nghi vấn.** Dùng `style_extractor.py --technique 1.2 2.1` với mã liên quan để xem cách sửa và ví dụ. Dùng `sample_extractor.py -s 17A.2 21.1 --syntax` để xem các ví dụ được chỉ định, hoặc `sample_extractor.py --audit` khi cần đối chiếu nhiều kỹ thuật. Kiểm tra bằng chứng về nhịp và giọng ngay trong JP trước khi sửa.
 
 2. **Thực hiện quy trình đối chiếu cho từng đoạn nghi vấn:**
    - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
@@ -88,7 +85,7 @@ flowchart TD
    - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
    - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` theo rubric. Dẫn Mục 11 khi sửa cú pháp và ghi chỉ mục ví dụ nếu đã dùng bài mẫu cụ thể.
+   - Điền `reason` và `reference` theo rubric. Dẫn mã kỹ thuật trong `expression-guide.md` khi áp dụng hướng dẫn về cú pháp, nhịp hoặc sắc thái. Ghi mã mẫu nếu đã dùng ví dụ cụ thể.
 
 ---
 

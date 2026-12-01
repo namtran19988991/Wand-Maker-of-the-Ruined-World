@@ -78,33 +78,42 @@ def parse_sections(content):
     return sections
 
 
-def extract_special_guide(content):
-    """
-    Trích xuất phần nguyên tắc nhịp ngắt đặc thù.
-    Ưu tiên đọc Mục 11 từ style-guide.md.
-    """
-    style_guide_path = PROJECT_ROOT / ".agents" / "references" / "style-guide.md"
-    if style_guide_path.exists():
-        try:
-            with open(style_guide_path, "r", encoding="utf-8") as f:
-                sg_text = f.read()
-            m = re.search(r"(##\s*11\.\s*Nguyên Tắc Nhận Diện Cấu Trúc Đặc Thù.*?\n)(.*?)(?=(?:\n##\s*\d+\.|\Z))", sg_text, re.DOTALL)
-            if m:
-                title = m.group(1).strip().lstrip("#").strip()
-                body = m.group(2).strip()
-                body = re.sub(r"(\n---)+\Z", "", body).strip()
-                return title, body
-        except Exception:
-            pass
+SAMPLE_ID = r"\d+[A-Z]?(?:\.\d+)?"
+SAMPLE_ANCHOR = re.compile(
+    rf"^(?:###\s+[^\n]*?\[(?P<heading>{SAMPLE_ID})\]|"
+    rf"(?P<indent>[ \t]*)(?:[-*+]|\d+\.)\s+\*\*\[(?P<point>{SAMPLE_ID})\])",
+    re.IGNORECASE,
+)
+LIST_ITEM = re.compile(r"^([ \t]*)(?:[-*+]|\d+\.)\s+")
 
-    # Fallback nếu đọc trực tiếp trong human-samples.md
-    m = re.search(r"(##\s*NGUYÊN TẮC NHẬN DIỆN CẤU TRÚC ĐẶC THÙ.*?\n)(.*?)(?=\n##\s*\d+\.|\Z)", content, re.DOTALL)
-    if m:
-        title = m.group(1).strip().lstrip("#").strip()
-        body = m.group(2).strip()
-        body = re.sub(r"(\n---)+\Z", "", body).strip()
-        return title, body
-    return None, None
+
+def index_sample_examples(sections, syntax_only=False):
+    """Lập chỉ mục các phân mục như 17A và điểm phân tích như 17A.2."""
+    examples = {}
+    for section in sections.values():
+        lines = section["body"].splitlines()
+        for start, line in enumerate(lines):
+            anchor = SAMPLE_ANCHOR.match(line)
+            if not anchor:
+                continue
+            code = (anchor["heading"] or anchor["point"]).upper()
+            indent = anchor["indent"]
+            end = start + 1
+            while end < len(lines):
+                following = lines[end]
+                if following.startswith("### ") or following.strip() == "---":
+                    break
+                sibling = LIST_ITEM.match(following)
+                if indent is not None and sibling and len(sibling[1]) <= len(indent):
+                    break
+                end += 1
+            if code in examples:
+                sys.exit(f"Mã mẫu bị trùng trong human-samples.md: {code}")
+            body = "\n".join(lines[start:end]).strip()
+            if syntax_only and indent is None:
+                body = extract_syntax_insights(section["num"], body)
+            examples[code] = body
+    return examples
 
 
 def print_special_guide(title, body):
@@ -142,12 +151,12 @@ def print_taxonomy(groups, sections=None, special_title=None):
     print("💡 CÁCH SỬ DỤNG DÀNH CHO MAIN AGENT & SUBAGENT:")
     print("  1. Tra cứu nhóm (Main):   python -B sample_extractor.py --list / 1 2")
     print("  2. Xem quy tắc nhịp:      python -B sample_extractor.py --rhythm (hoặc -r)")
-    print("  3. Lấy mẫu theo mục:      python -B sample_extractor.py -s 4 7 [--syntax]")
+    print("  3. Lấy mẫu theo mục:      python -B sample_extractor.py -s 4 17A.2 21.1 [--syntax]")
     print("  4. Bộ chuẩn Audit (Sub):  python -B sample_extractor.py --audit")
     print("=" * 95)
 
 
-AUDIT_STRUCTURE_SECTIONS = [3, 8, 15, 17, 19]
+AUDIT_SAMPLE_SECTIONS = [3, 8, 15, 17, 19, 21]
 
 
 def extract_syntax_insights(sec_num: int, sec_body: str) -> str:
@@ -181,20 +190,18 @@ def extract_syntax_insights(sec_num: int, sec_body: str) -> str:
     return "\n\n".join(blocks).strip() if blocks else sec_body
 
 
-def print_audit_pack(sections, special_title, special_body, target_secs=None):
-    """Xuất bộ chuẩn cú pháp & chống bôi liên từ dành riêng cho Subagent novel-editor."""
-    chosen = target_secs if target_secs else AUDIT_STRUCTURE_SECTIONS
+def print_audit_pack(sections, expression_sections):
+    """Xuất hướng dẫn diễn đạt và các mẫu đối chiếu cho BTV."""
     print("=" * 95)
-    print("🛡️ BỘ CHUẨN CÚ PHÁP & CHỐNG BÔI LIÊN TỪ CHO AUDIT (ZERO-BLEED MODE)")
-    print("👉 CHỈ dùng để phân biệt câu 1:1 đạt chuẩn vs. lỗi cú pháp Trụ cột 1 / bồi liên từ.")
+    print("🛡️ HƯỚNG DẪN CÚ PHÁP, NHỊP CÂU VÀ SẮC THÁI CHO AUDIT")
+    print("👉 Đối chiếu cách đặt vế, ngắt câu và mức độ biểu cảm với đoạn JP đang rà.")
     print("👉 TUYỆT ĐỐI KHÔNG sao chép từ lóng, thành ngữ hay khẩu ngữ cá biệt sang proposed_text.")
     print("=" * 95)
 
-    if not target_secs and special_body:
-        print()
-        print_special_guide(special_title, special_body)
+    for guide_section in expression_sections.values():
+        print_special_guide(guide_section["title"].lstrip("# "), guide_section["body"])
 
-    for s_num in chosen:
+    for s_num in AUDIT_SAMPLE_SECTIONS:
         if s_num not in sections:
             continue
         sec = sections[s_num]
@@ -234,35 +241,43 @@ def main():
     content = load_human_samples()
     groups = parse_taxonomy(content)
     sections = parse_sections(content)
-    special_title, special_body = extract_special_guide(content)
-
     args = sys.argv[1:]
     syntax_only = "--syntax" in args
 
-    # Cờ xem nguyên tắc nhận diện nhịp ngắt đặc thù: --rhythm / -r
-    if "--rhythm" in args or "-r" in args:
-        print_special_guide(special_title, special_body)
+    if not args or any(flag in args for flag in ("--rhythm", "-r", "--audit", "--list", "-l")):
+        from style_extractor import load_expression_sections
+
+        expression_sections = load_expression_sections()
+        rhythm = expression_sections[1]
+        rhythm_title = rhythm["title"].lstrip("# ")
+        if "--rhythm" in args or "-r" in args:
+            print_special_guide(rhythm_title, rhythm["body"])
+        elif "--audit" in args:
+            print_audit_pack(sections, expression_sections)
+        else:
+            print_taxonomy(groups, sections, rhythm_title)
         return
 
-    # Cờ xuất bộ chuẩn cú pháp dành cho Subagent novel-editor: --audit
-    if "--audit" in args:
-        print_audit_pack(sections, special_title, special_body)
-        return
-
-    if not args or "--list" in args or "-l" in args:
-        print_taxonomy(groups, sections, special_title)
-        return
-
-    # Kiểm tra cờ --sections / -s
     if "--sections" in args or "-s" in args:
-        sec_args = []
-        for arg in args:
-            if arg in ("--sections", "-s", "--syntax"):
-                continue
-            for part in arg.replace(",", " ").split():
-                if part.isdigit():
-                    sec_args.append(int(part))
-        print_sections(sec_args, sections, groups, syntax_only=syntax_only)
+        ids = [
+            part.upper()
+            for arg in args if arg not in ("--sections", "-s", "--syntax")
+            for part in arg.replace(",", " ").split()
+        ]
+        if not ids:
+            sys.exit("Cần chỉ định mục hoặc mã ví dụ, chẳng hạn -s 17 21.1 --syntax.")
+        if all(code.isdigit() for code in ids):
+            print_sections([int(code) for code in ids], sections, groups, syntax_only=syntax_only)
+            return
+
+        examples = index_sample_examples(sections, syntax_only=syntax_only)
+        for code in ids:
+            if code.isdigit() and int(code) in sections:
+                print_sections([int(code)], sections, groups, syntax_only=syntax_only)
+            elif code in examples:
+                print(f"\n📌 human-samples.md Mục {code}\n{examples[code]}")
+            else:
+                sys.exit(f"Không tìm thấy mã mẫu {code} trong human-samples.md.")
         return
 
     # Mặc định: nhận các số nhóm (ví dụ: 1 2 hoặc 1,2 hoặc Nhóm 2)

@@ -17,7 +17,7 @@
 | **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 11 khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự và vị trí trạng ngữ thời gian) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự và vị trí trạng ngữ thời gian và nhịp phẩy khi liệt kê) |
 
 ---
 
@@ -171,7 +171,7 @@
 
 ## 15. Giữ nhịp trần thuật và điều chỉnh cú pháp (Chương 48)
 
-*Mục 15A minh họa câu giao chiến đã tự nhiên trong đoạn khi giữ nhịp gốc. Mục 15B minh họa ba cách sửa khi bản Việt bị vướng cú pháp. Với các dạng câu khác, áp dụng tiêu chí chung của `style-guide.md` Mục 11.*
+*Mục 15A minh họa câu giao chiến đã tự nhiên trong đoạn khi giữ nhịp gốc. Mục 15B minh họa ba cách sửa khi bản Việt bị vướng cú pháp. Với các dạng câu khác, áp dụng tiêu chí chung của `expression-guide.md` Mục 1.*
 
 ### A. [15A] Giữ nhịp khi câu trần thuật hành động đã rõ và tự nhiên
 
@@ -190,19 +190,21 @@
   > Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.
 
 - **Nguyên tắc cốt lõi cần nhớ:**
-  - Giữ số mệnh đề và nhịp gốc khi câu trần thuật bám gốc đã rõ, gọn và tự nhiên. Dùng liên từ theo quan hệ thực tế giữa các vế.
+  - **[15A.1] Giữ trình tự hành động và ngắt phẩy theo nhịp câu:** Giữ số mệnh đề và nhịp gốc khi câu đã rõ và tự nhiên. Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” để nối hai hành động tiếp theo.
+    - JP: `木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。`
+    - VI: “Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.”
 
 ---
 
-### B. [15B] Ba ví dụ điều chỉnh cú pháp theo Mục 11
+### B. [15B] Ba ví dụ điều chỉnh cú pháp theo Mục 1 của expression-guide.md
 
-1. **[15B.1] Chuỗi thể `て` xâu chuỗi quá dài (Chained Te-form Splitting - Mục 4.1):**
+1. **[15B.1] Chuỗi thể `て` xâu chuỗi quá dài (Chained Te-form Splitting, mẫu 4.1):**
    - *Gốc JP:* `社会人になってから...耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもり...`
    - *Lý do tách câu:* Câu ghép 4 vế nối nhau bằng thể `て` nếu dịch 1 câu tiếng Việt sẽ ngạt thở và lặp từ. Tách làm 2 câu ở ranh giới nguyên nhân lớn: *(1) Thất bại ngoài xã hội $\rightarrow$ (2) Hậu quả sức khỏe & về Okutama ở ẩn*.
-2. **[15B.2] Mệnh đề định ngữ đứng trước quá dài (Left-branching Complex Clause - Mục 1.2):**
+2. **[15B.2] Mệnh đề định ngữ đứng trước quá dài (Left-branching Complex Clause, mẫu 1.2):**
    - *Gốc JP:* `二年半かけて解凍しなきゃならん大氷河をたった一発の魔法で創り出した青の魔女は...`
    - *Lý do đảo trật tự:* Tiếng Việt bổ ngữ đứng sau. Đưa tiền đề hành động phi lý (`tạo ra khối băng bắt rã đông hai năm rưỡi...`) lên đầu câu làm nền, rồi chốt hạ cảm thán (`Lam Phù Thủy là cái quái gì thế`) ở cuối câu.
-3. **[15B.3] Độc thoại cụt lột tả tính cách / Trọng tâm cảm xúc (Staccato Thought Fragments - Mục 12.1):**
+3. **[15B.3] Độc thoại cụt lột tả tính cách / Trọng tâm cảm xúc (Staccato Thought Fragments, mẫu 12.1):**
    - *Gốc JP:* `白鴉からしてみれば至極当然、アホの極みである。`
    - *Lý do giữ câu cụt:* Tách thành câu cụt 4 chữ: *"Ngu hết chỗ nói."* Giữ trọn sự lạnh lùng, dứt khoát của nhân vật thay vì dịch bôi chữ thành câu đầy đủ chủ-vị.
 
@@ -403,3 +405,14 @@
 
 - **Điểm sáng người dịch cần học tập:**
   - **[22.1] Chuyển vị trí trạng ngữ thời gian `"gần đây"` về đúng vế được bổ nghĩa (`最近は...九ヵ月が経過し、新しい甲類魔物の出現情報が増えてきている`):** Trong câu JP, `最近は` đứng đầu câu làm chủ đề thời gian nhưng thực chất chỉ bổ nghĩa cho việc thông tin xuất hiện ma vật mới đang tăng lên ở vế sau, không bổ nghĩa cho khoảng thời gian 9 tháng đã trôi qua. Người dịch tách `gần đây` khỏi vế nền (*"Đã chín tháng trôi qua..."*) và gắn trực tiếp vào vế sự việc (*"và gần đây, thông tin về sự xuất hiện của những con ma vật hạng Giáp mới đang tăng lên"*), tránh lối dịch máy phi logic kiểu *"Gần đây đã qua chín tháng..."*.
+
+---
+
+## 23. Giữ nhịp phẩy trong câu liệt kê (Chương 77)
+
+*Mẫu câu Chương 77 minh họa Mục 1.5 của `expression-guide.md`.*
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[23.1] Đưa “định giá” về cụm liệt kê trước dấu phẩy:** `価値評価` thuộc nội dung trong danh sách. Vế sau dấu phẩy cho biết các nội dung được ghi ra sao. Đọc cả hai vế để xác nhận chủ thể của phần mô tả rõ trong tiếng Việt.
+    - JP: `渡された荷物リストには魔王から採れた素材とその詳細、価値評価が長々と何ページにも渡り記されていた。`
+    - VI: “Trong danh sách hàng hóa được đưa gồm các nguyên liệu thu được từ Ma Vương cùng chi tiết và định giá của chúng, được ghi dài dòng qua nhiều trang.”

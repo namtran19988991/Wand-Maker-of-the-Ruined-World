@@ -25,6 +25,10 @@ if sys.platform == "win32":
     except Exception:
         pass
 
+STYLE_REFERENCE = re.compile(r"human-samples|style-guide|expression-guide", re.IGNORECASE)
+SECTION_REFERENCE = re.compile(r"mục\s*\d+", re.IGNORECASE)
+
+
 # Nạp module trap_scanner cùng thư mục
 try:
     from trap_scanner import scan_chapter_traps
@@ -176,24 +180,23 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             l_type = str(sl.get("lock_type", "")).strip()
             rationale = str(sl.get("syntax_rationale", ""))
             ref = str(sl.get("reference", "")).strip()
-            mentions_ref = bool(re.search(r"human-samples|style-guide|mục\s*\d+", rationale, re.IGNORECASE))
+            mentions_ref = STYLE_REFERENCE.search(rationale) or SECTION_REFERENCE.search(rationale)
 
             missing_ref_reported = False
             if l_type == "special_structure_exception":
                 if not ref:
                     errors.append(
                         f"Khóa cú pháp #{idx} (special_structure_exception): Bắt buộc phải có trường 'reference' "
-                        f"dẫn chiếu 'style-guide.md Mục 11' hoặc mục cụ thể đã dùng trong cẩm nang hoặc bài mẫu."
+                        f"dẫn chiếu 'expression-guide.md Mục 1' hoặc mục cụ thể đã dùng trong cẩm nang hoặc bài mẫu."
                     )
                     missing_ref_reported = True
             elif l_type != "clause_parity_lock":
                 errors.append(f"Khóa cú pháp #{idx}: 'lock_type' phải là 'clause_parity_lock' hoặc 'special_structure_exception' (hiện là: '{l_type}')")
 
             if mentions_ref and not ref and not missing_ref_reported:
-                errors.append(f"Khóa cú pháp #{idx}: 'syntax_rationale' có tham khảo style-guide/human-samples nhưng thiếu trường 'reference'.")
-            if ref and ("human-samples" in ref.lower() or "style-guide" in ref.lower()):
-                if not re.search(r"mục\s*\d+", ref, re.IGNORECASE):
-                    errors.append(f"Khóa cú pháp #{idx} (reference): Khi dẫn chiếu style-guide.md hoặc human-samples.md cần ghi rõ số Mục cụ thể (ví dụ: 'style-guide.md Mục 11.2 | human-samples.md Mục 17A.2').")
+                errors.append(f"Khóa cú pháp #{idx}: 'syntax_rationale' có tham khảo hướng dẫn hoặc mẫu nhưng thiếu trường 'reference'.")
+            if STYLE_REFERENCE.search(ref) and not SECTION_REFERENCE.search(ref):
+                errors.append(f"Khóa cú pháp #{idx} (reference): Khi dẫn chiếu hướng dẫn hoặc mẫu cần ghi rõ số Mục cụ thể (ví dụ: 'expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2').")
 
     # 6. Kiểm tra số lượng câu phẫu thuật then chốt (Key Sentences Drill)
     if not isinstance(drills, list) or len(drills) < min_drills_required:
@@ -211,11 +214,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
 
             drill_notes = f"{d.get('zero_padding_check', '')} {d.get('plain_verb_check', '')}"
             ref = str(d.get("reference", "")).strip()
-            if re.search(r"human-samples|style-guide|mục\s*\d+", drill_notes, re.IGNORECASE) and not ref:
-                errors.append(f"Câu phẫu thuật #{idx}: Có tham khảo style-guide/human-samples trong phần phân tích nhưng thiếu trường 'reference'.")
-            if ref and ("human-samples" in ref.lower() or "style-guide" in ref.lower()):
-                if not re.search(r"mục\s*\d+", ref, re.IGNORECASE):
-                    errors.append(f"Câu phẫu thuật #{idx} (reference): Khi dẫn chiếu style-guide.md hoặc human-samples.md cần ghi rõ số Mục cụ thể (ví dụ: 'human-samples.md Mục 8.1').")
+            if (STYLE_REFERENCE.search(drill_notes) or SECTION_REFERENCE.search(drill_notes)) and not ref:
+                errors.append(f"Câu phẫu thuật #{idx}: Có tham khảo hướng dẫn hoặc mẫu trong phần phân tích nhưng thiếu trường 'reference'.")
+            if STYLE_REFERENCE.search(ref) and not SECTION_REFERENCE.search(ref):
+                errors.append(f"Câu phẫu thuật #{idx} (reference): Khi dẫn chiếu hướng dẫn hoặc mẫu cần ghi rõ số Mục cụ thể (ví dụ: 'human-samples.md Mục 8.1').")
 
     # 7. Kiểm tra các cam kết cấu trúc (structural_parity_commitments)
     if not isinstance(commitments, dict):

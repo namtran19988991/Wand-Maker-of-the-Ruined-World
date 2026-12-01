@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Style Extractor Script - Novel Translator
-Công cụ tra cứu và trích xuất chi tiết các mục quy chuẩn văn phong từ style-guide.md.
+Công cụ tra cứu và trích xuất chi tiết các mục quy chuẩn văn phong từ style-guide.md và expression-guide.md.
 Hỗ trợ:
 - Xem bảng chỉ mục quy chuẩn văn phong (--list / -l)
 - Trích xuất chi tiết theo số hiệu Mục (ví dụ: python style_extractor.py 8 10 hoặc -s 8 10)
@@ -27,7 +27,10 @@ if sys.platform == "win32":
         pass
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
-STYLE_GUIDE_PATH = PROJECT_ROOT / ".agents" / "references" / "style-guide.md"
+REFERENCES = PROJECT_ROOT / ".agents" / "references"
+STYLE_GUIDE_PATH = REFERENCES / "style-guide.md"
+EXPRESSION_GUIDE_PATH = REFERENCES / "expression-guide.md"
+LEGACY_EXPRESSION_SECTIONS = {"11": 1, "12": 2}
 
 STYLE_SUMMARIES = {
     1: "Cấm dấu gạch nối chia cắt từ; dùng biến âm ngọt ngào tự nhiên khi bản gốc thực sự ngọng.",
@@ -40,21 +43,19 @@ STYLE_SUMMARIES = {
     8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'.",
     10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
-    11: "Giữ nhịp gốc khi bản Việt đã thuận. Tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại khi bám cú pháp Nhật làm câu gượng hay mơ hồ.",
-    12: "Giữ giọng trần thuật khách quan cho câu tường thuật gián tiếp; không tự ý chêm từ cảm thán 'lắm' khi gốc không có sắc thái cảm thán."
 }
 
 
-def load_style_guide():
-    if not STYLE_GUIDE_PATH.exists():
-        print(f"❌ [ERROR] Không tìm thấy file: {STYLE_GUIDE_PATH}", file=sys.stderr)
-        sys.exit(1)
-    return STYLE_GUIDE_PATH.read_text(encoding="utf-8")
+def read_guide(path):
+    try:
+        return path.read_text(encoding="utf-8")
+    except OSError as exc:
+        sys.exit(f"Không đọc được {path}: {exc}")
 
 
-def parse_style_sections(content: str):
+def parse_style_sections(content: str, source: str):
     """
-    Trích xuất từng mục `## <số>. <Tiêu đề>...` trong style-guide.md.
+    Trích xuất từng mục `## <số>. <Tiêu đề>...` trong tài liệu tham chiếu.
     Trả về dict: { sec_num: { 'num': int, 'title': str, 'body': str } }
     """
     sections = {}
@@ -69,11 +70,96 @@ def parse_style_sections(content: str):
         sec_body = re.sub(r"(\n---)+\Z", "", sec_body).strip()
         sections[sec_num] = {
             "num": sec_num,
+            "source": source,
             "title": f"## {sec_num}. {sec_title}",
             "body": sec_body,
-            "summary": STYLE_SUMMARIES.get(sec_num, "")
+            "summary": STYLE_SUMMARIES.get(sec_num, "") if source == STYLE_GUIDE_PATH.name else ""
         }
     return sections
+
+
+def load_expression_sections():
+    sections = parse_style_sections(read_guide(EXPRESSION_GUIDE_PATH), EXPRESSION_GUIDE_PATH.name)
+    if not {1, 2}.issubset(sections):
+        sys.exit(f"Thiếu Mục 1 hoặc Mục 2 trong {EXPRESSION_GUIDE_PATH.name}.")
+    return sections
+
+
+TECHNIQUE_HEADING = re.compile(r"^###\s+(\d+\.\d+)\. (.+)$", re.MULTILINE)
+SAMPLE_LINKS = re.compile(r"^(?:- )?\*\*Mẫu (đối chiếu|nạp theo pha):\*\*\s+(.+)$", re.MULTILINE)
+
+
+def linked_ids(body, kind):
+    return [
+        code.upper()
+        for label, value in SAMPLE_LINKS.findall(body)
+        if label == kind
+        for code in re.findall(r"\x60([^\x60]+)\x60", value)
+    ]
+
+
+def expression_items(sections):
+    """Lấy phần nguyên tắc của từng mục và nội dung từng kỹ thuật con."""
+    items = {}
+    for section in sections.values():
+        parts = TECHNIQUE_HEADING.split(section["body"])
+        items[str(section["num"])] = f"{section['title']}\n\n{parts[0].strip()}"
+        for code, title, body in zip(parts[1::3], parts[2::3], parts[3::3]):
+            if code in items:
+                sys.exit(f"Mã kỹ thuật bị trùng trong {EXPRESSION_GUIDE_PATH.name}: {code}")
+            items[code] = f"### {code}. {title}\n{body.strip()}"
+    return items
+
+
+def resolve_technique_code(code):
+    section, dot, subcode = code.partition(".")
+    return f"{LEGACY_EXPRESSION_SECTIONS.get(section, section)}{dot}{subcode}"
+
+
+def print_expression_pack(sections, phase, selected):
+    from sample_extractor import index_sample_examples, load_human_samples, parse_sections
+
+    examples = index_sample_examples(parse_sections(load_human_samples()), syntax_only=True)
+    items = expression_items(sections)
+    mappings = {}
+    for code, body in items.items():
+        ids = linked_ids(body, "đối chiếu")
+        phase_ids = linked_ids(body, "nạp theo pha")
+        if not ids:
+            sys.exit(f"{EXPRESSION_GUIDE_PATH.name} Mục {code} thiếu mã mẫu đối chiếu.")
+        if "." not in code and not phase_ids:
+            sys.exit(f"Mục {code} thiếu mã mẫu nạp theo pha.")
+        if not set(phase_ids).issubset(ids):
+            sys.exit(f"Mẫu nạp theo pha phải có trong dòng mẫu đối chiếu của Mục {code}.")
+        for sample in ids:
+            if sample not in examples:
+                sys.exit(f"{EXPRESSION_GUIDE_PATH.name} Mục {code} dẫn tới mẫu chưa có: {sample}.")
+        mappings[code] = ids
+
+    if phase:
+        print(f"# Hướng dẫn diễn đạt — {'Tiền kiểm' if phase == 'preflight' else 'Audit'}")
+    print(f"Nguồn hướng dẫn: {EXPRESSION_GUIDE_PATH.name}. Nguồn mẫu: human-samples.md.")
+    if phase:
+        if phase == "preflight":
+            print("Đọc nguyên tắc và mẫu trước khi chọn câu khóa. Học cách xử lý trong mẫu, giữ giọng của đoạn đang dịch.")
+        else:
+            print("Đối chiếu từng đề xuất với JP và cả đoạn VI. Tra chi tiết khi cách ngắt hoặc mức độ biểu cảm còn nghi vấn.")
+        selected = [str(num) for num in sections]
+
+    for code in dict.fromkeys(map(resolve_technique_code, selected)):
+        if code not in items:
+            sys.exit(f"Không tìm thấy mã kỹ thuật {code} trong {EXPRESSION_GUIDE_PATH.name}.")
+        print(f"\n{items[code]}")
+        ids = linked_ids(items[code], "nạp theo pha") if phase else mappings[code]
+        for sample in ids:
+            print(f"\n📌 human-samples.md Mục {sample}\n{examples[sample]}")
+
+    if phase:
+        print("\n## Các kỹ thuật tra thêm bằng --technique")
+        for code, body in items.items():
+            if "." in code:
+                title = body.splitlines()[0].removeprefix("### ")
+                print(f"- {title} · Mẫu {', '.join(mappings[code])}")
 
 
 def print_style_index(sections: dict):
@@ -89,6 +175,8 @@ def print_style_index(sections: dict):
     print("  1. Xem danh mục chỉ mục:      python -B style_extractor.py --list")
     print("  2. Trích xuất chi tiết mục:   python -B style_extractor.py 8 10       (Trích xuất Mục 8 và Mục 10)")
     print("  3. Trích xuất với cờ -s:      python -B style_extractor.py -s 9        (Trích xuất Mục 9 Kính ngữ)")
+    print("  4. Nạp hướng dẫn theo pha:  python -B style_extractor.py --phase preflight")
+    print("  5. Tra kỹ thuật và mẫu:     python -B style_extractor.py --technique 1.2 2.1")
     print("=" * 95)
 
 
@@ -102,7 +190,7 @@ def extract_sections(sections: dict, target_nums: list):
             not_found.append(num)
 
     if not_found:
-        print(f"⚠️  [CẢNH BÁO] Không tìm thấy Mục: {not_found}. Các mục hợp lệ từ 1 đến {len(sections)}.", file=sys.stderr)
+        print(f"⚠️  [CẢNH BÁO] Không tìm thấy Mục: {not_found}. Xem các mục của style-guide.md bằng --list.", file=sys.stderr)
 
     if not found:
         print("❌ Không có mục nào được trích xuất.", file=sys.stderr)
@@ -114,7 +202,7 @@ def extract_sections(sections: dict, target_nums: list):
 
     for sec in found:
         print(f"\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
-        print(f"📌 {sec['title']}")
+        print(f"📌 {sec['title']} ({sec['source']})")
         if sec.get("summary"):
             print(f"💡 Tóm lược: {sec['summary']}")
         print(f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n")
@@ -124,7 +212,7 @@ def extract_sections(sections: dict, target_nums: list):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Công cụ trích xuất quy chuẩn văn phong từ style-guide.md"
+        description="Công cụ trích xuất quy chuẩn văn phong và mẫu diễn đạt"
     )
     parser.add_argument(
         "sections",
@@ -142,12 +230,21 @@ def main():
     parser.add_argument(
         "-l", "--list",
         action="store_true",
-        help="Xem toàn bộ bảng chỉ mục 10 quy chuẩn văn phong"
+        help="Xem bảng chỉ mục quy chuẩn văn phong"
     )
 
+    expression_options = parser.add_mutually_exclusive_group()
+    expression_options.add_argument("--phase", choices=("preflight", "audit"), help="Nạp nguyên tắc và mẫu theo pha")
+    expression_options.add_argument("--technique", nargs="+", help="Tra mã kỹ thuật kèm mẫu, ví dụ 1.2 2.1")
+
     args = parser.parse_args()
-    content = load_style_guide()
-    sections = parse_style_sections(content)
+    if args.phase or args.technique:
+        if args.sections or args.flag_sections or args.list:
+            parser.error("--phase hoặc --technique dùng riêng với số mục và --list")
+        print_expression_pack(load_expression_sections(), args.phase, args.technique)
+        return
+
+    sections = parse_style_sections(read_guide(STYLE_GUIDE_PATH), STYLE_GUIDE_PATH.name)
 
     if args.list or (not args.sections and not args.flag_sections):
         print_style_index(sections)
@@ -161,6 +258,13 @@ def main():
 
     # Loại bỏ trùng lặp giữ nguyên thứ tự
     target_nums = list(dict.fromkeys(target_nums))
+    legacy_sections = {
+        num: LEGACY_EXPRESSION_SECTIONS[str(num)]
+        for num in target_nums if str(num) in LEGACY_EXPRESSION_SECTIONS
+    }
+    if legacy_sections:
+        expression_sections = load_expression_sections()
+        sections.update({old: expression_sections[new] for old, new in legacy_sections.items()})
     extract_sections(sections, target_nums)
 
 

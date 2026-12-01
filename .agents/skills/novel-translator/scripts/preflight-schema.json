@@ -48,7 +48,7 @@
     },
     "syntactic_rhythm_locks": {
       "type": "array",
-      "description": "Danh sách câu khóa nhịp cú pháp (ngưỡng 2 - 4 - 6), gồm câu giữ nhịp gốc và câu cần đổi cú pháp theo Mục 11",
+      "description": "Danh sách câu khóa nhịp cú pháp (ngưỡng 2 - 4 - 6), gồm câu giữ nhịp gốc và câu cần đổi cú pháp theo hướng dẫn cú pháp và nhịp trong expression-guide.md",
       "minItems": 1,
       "items": {
         "type": "object",
@@ -69,11 +69,11 @@
               "clause_parity_lock",
               "special_structure_exception"
             ],
-            "description": "'clause_parity_lock' nếu giữ nhịp gốc, 'special_structure_exception' nếu cần đổi cú pháp theo Mục 11"
+            "description": "'clause_parity_lock' nếu giữ nhịp gốc, 'special_structure_exception' nếu cần đổi cú pháp theo hướng dẫn cú pháp và nhịp trong expression-guide.md"
           },
           "syntax_rationale": {
             "type": "string",
-            "description": "Nêu lý do giữ nhịp gốc hoặc chỉ ra chỗ vướng trong bản Việt và cách điều chỉnh theo Mục 11"
+            "description": "Nêu lý do giữ nhịp gốc hoặc chỉ ra chỗ vướng trong bản Việt và cách điều chỉnh theo hướng dẫn cú pháp và nhịp trong expression-guide.md"
           },
           "locked_vietnamese": {
             "type": "string",
@@ -81,7 +81,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Bắt buộc khi có tham khảo human-samples.md hoặc style-guide.md (và bắt buộc với special_structure_exception). Định dạng tương tự audit.json: 'style-guide.md Mục X (...) | human-samples.md Mục X.Y (Ví dụ: \"...\" - <tên kỹ thuật>)'"
+            "description": "Bắt buộc khi có tham khảo human-samples.md, expression-guide.md hoặc style-guide.md (và bắt buộc với special_structure_exception). Định dạng tương tự audit.json: 'expression-guide.md Mục X (...) | human-samples.md Mục X.Y (Ví dụ: \"...\" - <tên kỹ thuật>)'"
           },
           "jp_start_line": {
             "type": "integer",
@@ -135,7 +135,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Bắt buộc khi câu phẫu thuật có tham khảo từ human-samples.md hoặc style-guide.md (tương tự trường reference của audit.json). Ghi rõ số mục và ví dụ đối chiếu nếu dùng human-samples.md."
+            "description": "Bắt buộc khi câu phẫu thuật có tham khảo từ human-samples.md, expression-guide.md hoặc style-guide.md (tương tự trường reference của audit.json). Ghi rõ số mục và ví dụ đối chiếu nếu dùng human-samples.md."
           },
           "jp_start_line": {
             "type": "integer",

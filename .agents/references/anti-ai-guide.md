@@ -66,7 +66,6 @@
 | `極度の` / `非常に` | *tột độ, quẫn bách tột độ, cực độ* | *rất, đau đớn, quẫn bách (hoặc lược bỏ phó từ phóng đại)* | Tật xấu bồi từ "tột độ, cực độ" làm câu văn bị cường điệu hóa cảm xúc. |
 | `脂汗を流し` | *ròng ròng, túa ra ròng ròng* | *chảy ròng ròng, toát mồ hôi, chảy mồ hôi hột* | Bôi vẽ từ láy/tính từ phóng đại hành vi nhân vật khi gốc `脂汗を流し` chỉ là toát mồ hôi hột. |
 | `最悪` | *khôn cùng, tồi tệ khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
-| `気の抜けた息` | *dài thườn thượt, hơi thở dài thườn thượt* | *thở dài, thở hắt ra một hơi yếu ớt, thở hắt ra* | Dịch sai sắc thái và bôi chữ: `気の抜けた息` là hơi thở yếu ớt vì kiệt sức, không phải thở dài thườn thượt. |
 | `ボロボロ泣いて` | *khóc như mưa* | *khóc nức nở, bật khóc, rơm rớm nước mắt* | Thành ngữ sáo rỗng phóng đại cảm xúc khi gốc `ボロボロ泣いて` chỉ là khóc nức nở / rơi nước mắt. |
 | `誰も知らない` | *chẳng ai hay* | *không ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
 | `音信不通` | *bặt vô âm tín, không tăm hơi và bặt vô âm tín, không tăm hơi* | *cắt đứt liên lạc, biến mất, không liên lạc được* | Bôi thành ngữ 4 chữ sáo rỗng khi gốc `音信不通` chỉ là cắt đứt liên lạc / mất liên lạc. |

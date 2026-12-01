@@ -1,0 +1,405 @@
+{
+  "chapter": "79",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "79　喋った！？",
+      "vi_text": "# Chương 79: Biết nói rồi!?"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "一カ月かけ、俺は魔王グレムリンの分解を８％進めた。\n\nまだまだ先は長い。しかし得られた知見は多い。\n\n48000個のパーツをバラした事により確信できたのだが、魔王グレムリンは魔法文明における幾何学と生体工学の極致だ。\n\n例えば「高強度グレムリン」は蜘蛛の魔女の疑似餌材質の高純度版だった。",
+      "vi_text": "Suốt một tháng, tôi đã tháo rời được 8% Gremlin Ma Vương.\n\nChặng đường phía trước vẫn còn dài. Nhưng những hiểu biết thu được cũng rất nhiều.\n\nNhờ tháo rời 48.000 linh kiện, tôi có thể chắc chắn rằng Gremlin Ma Vương là đỉnh cao của hình học và kỹ thuật sinh học trong nền văn minh ma pháp.\n\nVí dụ như \"Gremlin độ bền cao\" là phiên bản độ tinh khiết cao của chất liệu mồi nhử của Tri Chu Phù Thủy."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "蜘蛛の魔女の疑似餌を彫った時に出た削りクズと魔王グレムリンの高強度グレムリンを比較したところ、偶然ではあり得ないほど性質が似通っていた。\n\nしかし、魔王グレムリンの方がより均質で、安定性が高い。不純物が無いとも言い換えられる。天然物にありがちな不純物の混入や不均一さの一切を排し、人工的に合成・精製された物なのだ。\n\n「不可視グレムリン」もそうだ。\n\n幽霊タイプの魔物は物理攻撃を完全に無効化する。そういった魔物が持つグレムリンは目に見えない。しかし、魔物が死亡すると目に見えるようになる。\n\n魔王グレムリンの構成パーツにも目に見えない不可視グレムリンが使われていたが、間違いなく魔王が死亡しているにも関わらず、不可視のままだ。",
+      "vi_text": "Khi so sánh vụn bào lúc điêu khắc mồi nhử của Tri Chu Phù Thủy với Gremlin độ bền cao của Gremlin Ma Vương, tính chất của chúng giống nhau đến mức không thể là ngẫu nhiên.\n\nTuy nhiên, Gremlin Ma Vương đồng nhất hơn và có độ ổn định cao hơn. Cũng có thể nói là không có tạp chất. Nó đã loại bỏ hoàn toàn sự lẫn tạp chất hay tính không đồng nhất thường thấy ở vật tự nhiên, là thứ được tổng hợp và tinh chế nhân tạo.\n\n\"Gremlin vô hình\" cũng vậy.\n\nMa vật dạng hồn ma vô hiệu hóa hoàn toàn đòn tấn công vật lý. Gremlin mà loại ma vật đó sở hữu thì mắt thường không nhìn thấy được. Tuy nhiên, khi ma vật chết đi thì nó sẽ trở nên nhìn thấy được.\n\nTrong các linh kiện cấu thành Gremlin Ma Vương cũng có dùng Gremlin vô hình không thể nhìn thấy bằng mắt thường, nhưng dù Ma Vương chắc chắn đã chết, nó vẫn giữ nguyên trạng thái vô hình."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "魔王は物理攻撃を完全に無効化したというから、幽霊タイプの魔物と同じ特徴を持っている。にも関わらず、死亡しても不可視を保っているグレムリンパーツがある。\n\n幽霊が持つ不可視グレムリンの完全上位互換だ。\n\n「多層構造」もそう。\n\n野良ドラゴンの竜炉グレムリンをグレムリン問屋に依頼して取り寄せて貰い比較したのだが、やはり類似する特徴を持ちつつ、工夫というか、洗練というか、より高度に進歩した構造である事が分かる。\n\nそういった魔物由来の生体構造を昇華した部品や美しい整合性を持つ幾何学構造が、回路のように、あるいは心臓に集約される血管のように、意図とまとまりを持ち配置されている。",
+      "vi_text": "Nghe nói Ma Vương vô hiệu hóa hoàn toàn đòn tấn công vật lý, nên nó mang đặc điểm giống ma vật dạng hồn ma. Thế nhưng, dù đã chết, vẫn có những linh kiện Gremlin giữ nguyên trạng thái vô hình.\n\nNó là phiên bản nâng cấp vượt trội hoàn toàn so với Gremlin vô hình mà hồn ma sở hữu.\n\n\"Cấu trúc đa tầng\" cũng thế.\n\nTôi đã nhờ đại lý bán sỉ Gremlin đặt mua Gremlin Lò Phản Ứng Rồng của rồng hoang về so sánh. Quả nhiên, dù mang những đặc điểm tương tự, nhưng phải gọi là có thêm cải tiến hay được trau chuốt hơn nhỉ, có thể thấy đây là một cấu trúc phát triển ở trình độ cao hơn.\n\nNhững linh kiện nâng tầm cấu trúc sinh học bắt nguồn từ ma vật cùng các cấu trúc hình học có sự ăn khớp đẹp mắt ấy được bố trí có chủ đích và thống nhất như một bảng mạch, hoặc như các mạch máu quy tụ về tim."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "それは非常に芸術的で、複数の幾何学立体図形パーツが集まり大きな幾何学図形を構成している事だってザラにある。\n\n魔王グレムリンをこのまま分解する事は順調にできる。８％まで分解を進めた時点で一度も分解ミスをしていないし、最後までしない自信もある。\n\nしかし、仕組みの解析は困難を極めるだろう。\n\n間違いなく、魔王グレムリンは超絶高度な魔法理論に基づいて構築されている。\n\n肌感だが、現在の地球の魔法学レベルを幼児の積み木ブロック遊びだとすると、魔王グレムリンは宇宙ステーションぐらいある。",
+      "vi_text": "Điều đó rất mang tính nghệ thuật, và chuyện nhiều linh kiện hình khối hình học hợp lại tạo thành một hình khối hình học lớn hơn cũng diễn ra thường xuyên.\n\nViệc tiếp tục tháo rời Gremlin Ma Vương như thế này có thể tiến hành thuận lợi. Tính đến thời điểm tháo được 8%, tôi chưa mắc một lỗi tháo rời nào, và cũng tự tin sẽ không mắc lỗi cho đến khi xong.\n\nTuy nhiên, việc phân tích cơ chế chắc chắn sẽ vô cùng khó khăn.\n\nChắc chắn Gremlin Ma Vương được xây dựng dựa trên lý thuyết ma pháp siêu cấp tinh vi.\n\nTheo cảm nhận của tôi, nếu ví trình độ ma pháp học hiện nay của Trái Đất như trò chơi xếp khối gỗ của trẻ nhỏ, thì Gremlin Ma Vương phải cỡ trạm vũ trụ."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "魔王グレムリンでは全く同一にしか見えない部品が、明確に使い分けられていたりする。俺には区別が付かないが、恐らく何かしらの違いがあるのだろう。判別不能だ。\n\n「蜘蛛の魔女の疑似餌に近い材質だろう」とか「竜炉グレムリンを元にしている構造だ」などと、理解の取っ掛かりが得られるパーツは圧倒的な少数派で、全体の99％は全く理解が及ばない。\n\n一桁の足し算がやっとで、繰り上がりの足し算ができて喜んでいるレベルの雑魚が、超一流大学の数学教授が提唱する高等数学理論を理解できるだろうか？　無理だ。\n\nしかしそれをなんとかするのがリバースエンジニアリングの醍醐味だ。\n\n何しろ、魔王グレムリンは推定総パーツ数60万点。構築理論は分からずとも、構築結果のサンプルは莫大な数に上る。",
+      "vi_text": "Trong Gremlin Ma Vương, những linh kiện nhìn qua hoàn toàn giống hệt nhau lại được phân biệt sử dụng một cách rõ ràng. Tôi không phân biệt nổi, nhưng hẳn là có sự khác biệt nào đó. Không tài nào nhận biết được.\n\nNhững linh kiện có thể tìm thấy manh mối để hiểu như \"chắc là chất liệu gần giống mồi nhử của Tri Chu Phù Thủy\" hay \"là cấu trúc dựa trên Gremlin Lò Phản Ứng Rồng\" chỉ chiếm thiểu số áp đảo, còn 99% tổng thể thì tôi hoàn toàn không hiểu nổi.\n\nMột tay mơ trình độ mới chật vật với phép cộng một chữ số, làm được phép cộng có nhớ đã mừng rỡ thì liệu có hiểu nổi lý thuyết toán học cao cấp do giáo sư toán của trường đại học tầm cỡ hàng đầu đề xướng không? Không thể nào.\n\nThế nhưng, tìm cách xoay xở giải mã được điều đó mới là cái thú của kỹ thuật đảo ngược.\n\nDù sao thì Gremlin Ma Vương cũng có tổng số linh kiện ước tính lên tới 600.000 chi tiết. Dù không hiểu lý thuyết xây dựng, số lượng mẫu kết quả xây dựng lại nhiều khổng lồ."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "言葉を知らない赤子が、日本語の文法が分からずとも、ただ莫大な日本語を浴びるように聞き覚え言葉を話しだすように。\n\nハリウッド映画を字幕無しで観て、キャラクターの表情やシーンの流れから台詞の意味を推測するように。\n\n理屈が分からずとも、莫大なサンプルから理屈を逆算する事は可能だ。\n\n魔王グレムリンが謎に満ち、理解からほど遠い存在であるほど、理解できた時のリターンは大きい。すぐに解析完了する程度のモノから得られる知見なんてたかが知れている。\n\n魔王グレムリンから抽出できるであろう高等技術を想像するだけで、やる気がみなぎる。このまま何百日でも分解解析を続けられる気がする。",
+      "vi_text": "Giống như đứa trẻ sơ sinh chưa biết ngôn ngữ, dù không hiểu ngữ pháp tiếng Nhật nhưng chỉ cần nghe tắm mình trong lượng tiếng Nhật khổng lồ là sẽ nhớ và bắt đầu nói được.\n\nGiống như xem phim Hollywood không phụ đề rồi suy đoán ý nghĩa lời thoại từ biểu cảm nhân vật và diễn biến cảnh phim.\n\nDù không biết nguyên lý, từ lượng mẫu khổng lồ vẫn có thể suy ngược ra nguyên lý được.\n\nGremlin Ma Vương càng đầy bí ẩn và vượt xa tầm hiểu biết bao nhiêu, thì thành quả thu về khi hiểu được nó càng lớn bấy nhiêu. Những hiểu biết thu được từ thứ có thể nhanh chóng phân tích xong thì không đáng là bao.\n\nChỉ cần tưởng tượng đến kỹ thuật cao cấp có thể rút ra từ Gremlin Ma Vương thôi là động lực đã dâng trào. Tôi có cảm giác mình có thể tiếp tục tháo rời và phân tích thế này suốt hàng trăm ngày cũng được."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "だが俺は魔法使いではないので体力は人並みだ。これは長い長い作業になる。やる気にスタミナがついてこない。\n\n一カ月間分解作業に没頭した俺は、いったん休みの日をとった。ヒヨリとの川遊び以来の全休日だ。\n\n遊びに来たヒヨリに今日は休みにしたと言うと、嬉しそうに散歩にでも行かないかと誘われた。悪くない提案だったので頷く。\n\n電気が生きていればネットでアニメ映画でも観ながらのんびりするところだが、電気が死んでいると室内での娯楽は激減してしまう。ここ一カ月田んぼの世話以外で外に出なかったから、久しぶりに奥多摩を歩いて回るのも悪くない。\n\n俺が玄関で靴を履いていると、外出の気配を聞きつけたモクタンが廊下に顔を出し、ミーミー鳴きながらいそいそ足元にやってきた。散歩のお供をしたいらしい。かわいいの権化かお前は？",
+      "vi_text": "Nhưng vì tôi không phải pháp sư nên thể lực chỉ ở mức người bình thường. Đây sẽ là một công việc rất dài hơi. Sức bền không theo kịp được tinh thần hăng hái.\n\nSau một tháng vùi đầu vào việc tháo rời, tôi quyết định nghỉ một ngày. Đây là ngày nghỉ trọn vẹn đầu tiên kể từ chuyến đi chơi sông với Hiyori.\n\nKhi nói với Hiyori vừa ghé chơi rằng hôm nay tôi nghỉ làm, cô ấy vui vẻ rủ hay là đi dạo đâu đó. Vì là đề xuất không tệ nên tôi gật đầu.\n\nNếu còn điện thì tôi đã nằm thảnh thơi xem phim hoạt hình trên mạng rồi, nhưng khi không có điện thì thú vui giải trí trong nhà giảm đi thê thảm. Suốt một tháng qua ngoài chăm sóc ruộng lúa ra tôi không hề bước chân ra ngoài, nên lâu rồi đi bộ dạo quanh Okutama một vòng cũng không tệ.\n\nKhi tôi đang xỏ giày ở lối vào, Mokutan đánh hơi thấy dấu hiệu sắp ra ngoài liền thò đầu ra hành lang, vừa kêu mii mii vừa tất tả chạy lại bên chân tôi. Có vẻ nó muốn đi dạo cùng. Nhóc là hiện thân của sự đáng yêu đấy à?"
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "「ミー」\n\n「よーしよし、良い子だな。ヒヨリも散歩についてくるけど大丈夫か？」\n\n「ミー！」\n\n俺がしゃがんでモクタンの頭を指先で撫でてやると、モクタンは青の魔女を見上げ尻尾を揺らし元気に鳴いた。別に嬉しそうではないが、嫌がってもいないな。「許可する」って感じだ。\n\n「ほらモクタン、餌をやろう」",
+      "vi_text": "\"Mii.\"\n\n\"Ngoan nào ngoan nào, giỏi lắm. Hiyori cũng đi dạo cùng đấy, không sao chứ?\"\n\n\"Mii!\"\n\nTôi ngồi xuống lấy đầu ngón tay xoa đầu Mokutan, nó ngước nhìn Lam Phù Thủy, vẫy đuôi rồi kêu lên đầy sức sống. Trông không hẳn là vui mừng, nhưng cũng không tỏ ra ghét bỏ gì. Cảm giác cứ như kiểu \"Ta cho phép\" vậy.\n\n\"Nào Mokutan, cho ăn này.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「ミ」\n\nヒヨリがしゃがみ、ローブのポケットから木炭を出して手のひらに乗せ差し出すと、モクタンはそろそろ近づき、サッと木炭を咥えて離れた。\n\nヒヨリもだいぶウチの火蜥蜴と打ち解けたな。特にモクタンは三匹の中でも人懐っこいから、手から餌を取るぐらいにはなっている。まあ週４とか週５でウチに来てるし、それだけ顔を合わせていれば嫌でも慣れる。\n\n二人と一匹で散歩に出かけると、空は薄曇りで良い感じに太陽が隠れ過ごしやすかった。薄く迷いの霧が広がる奥多摩をぶらぶら歩く。\n\n季節はすっかり秋めいて、山際の風通しの良い日陰に生えているカツラの木は落葉が始まり、地面に広がった黄色と茶色の落ち葉からカラメルのような甘い香りを漂わせていた。",
+      "vi_text": "\"Mi.\"\n\nHiyori ngồi xuống, lấy một mẩu than củi từ túi áo choàng đặt lên lòng bàn tay chìa ra, Mokutan rón rén lại gần rồi ngoạm phắt lấy mẩu than lùi ra.\n\nHiyori cũng đã thân thiết với đám kỳ giông lửa nhà tôi hơn nhiều rồi nhỉ. Đặc biệt Mokutan lại quấn người nhất trong ba đứa nên đã chịu ăn từ tay cô ấy luôn rồi. Mà tuần nào cô ấy cũng ghé nhà tôi 4 hay 5 buổi, gặp mặt nhiều thế thì có không muốn cũng phải quen thôi.\n\nHai người và một con vật cùng ra ngoài đi dạo, bầu trời có mây mỏng che bớt nắng khá vừa vặn nên thời tiết rất dễ chịu. Chúng tôi tản bộ thong thả qua vùng Okutama phủ làn sương mù lạc lối mỏng manh.\n\nTiết trời đã hoàn toàn sang thu, những cây katsura mọc ở chỗ râm mát thoáng gió ven sườn núi cũng bắt đầu rụng lá. Lớp lá rụng màu vàng và nâu trải rộng trên mặt đất tỏa ra mùi thơm ngọt như caramel."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「お、キンモクセイ咲いてる。あれは……カボチャか？　そういや去年か一昨年あの辺に種捨てた気がする」\n\n「自然は逞しいな。いくつか持っていくか？　そろそろハロウィンだし」\n\n「マジで？　もうそんな？　一年はえー！　去年の今頃は、えーと、甲類魔物の渡りがあった頃だろ」\n\n去年は元気いっぱい暴れ散らかし世界を恐怖のズンドコに陥れていた魔王くんも、今じゃあコアをバラバラにされる辱めを受けている始末。世の中の移り変わりは激しい。\n\nモクタンは散歩を続けたそうな顔でそわそわ足踏みしたが、俺とヒヨリは小振りなカボチャを何個か収穫する事にした。",
+      "vi_text": "\"Ồ, hoa mộc tê nở rồi kìa. Kia là... bí ngô à? Nghĩ lại thì hình như năm ngoái hay năm kia tôi có vứt hạt ở quanh chỗ đó.\"\n\n\"Thiên nhiên thật kiên cường nhỉ. Có mang vài quả về không? Cũng sắp đến Halloween rồi.\"\n\n\"Thật á? Đã đến lúc đó rồi sao? Một năm trôi nhanh thật! Tầm này năm ngoái là, ờm, hồi diễn ra đợt di cư của ma vật hạng Giáp nhỉ.\"\n\nNgay cả Ma Vương-kun, kẻ năm ngoái còn sung sức quậy tưng bừng đẩy thế giới vào vực sâu kinh hoàng, giờ đây cũng rơi vào cảnh bị phanh thây từng mảnh lõi. Thế sự đổi thay nhanh thật đấy.\n\nMokutan dậm chân bồn chồn với vẻ mặt muốn đi dạo tiếp, nhưng tôi và Hiyori vẫn quyết định hái vài quả bí ngô cỡ nhỏ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "カボチャの頑丈そうな太い蔓を素手でまとめて引き千切りながら、ヒヨリが話を振って来る。\n\n「大利はハロウィンに興味無いのか？」\n\n「無くも無い。教授が毎年くれるハロウィンのお菓子は楽しみにしてる」\n\n「いやお前はお菓子をあげる側だろ。大人なんだから」\n\n「いいだろ別に、くれるんだから貰っても。そういうヒヨリはどうなんだ？」",
+      "vi_text": "Vừa dùng tay không túm gọn rồi giật đứt những dây bí ngô to dày có vẻ chắc chắn, Hiyori vừa gợi chuyện.\n\n\"Oori không có hứng thú với Halloween à?\"\n\n\"Cũng không hẳn là không có. Tôi vẫn mong chờ chỗ bánh kẹo Halloween mà Giáo sư tặng hằng năm đấy.\"\n\n\"Khoan, anh là bên phải đi phát kẹo chứ. Người lớn rồi mà.\"\n\n\"Có sao đâu chứ, người ta cho thì cứ nhận thôi. Thế còn Hiyori thì sao?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "「私は……私もグレムリン災害の後は慧ちゃんに付き合うぐらいだな。そうだ、今年は街で私のコスプレ衣装が売れているらしい」\n\n「え、なんで？」\n\n「なんでも何も、私は魔女だから。ハロウィンは魔女や吸血鬼に仮装するイベントだろう？」\n\n言われて深く納得する。\n\n確かに～！",
+      "vi_text": "\"Tôi thì... tôi cũng chỉ hùa theo Kei-chan chút thôi kể từ sau thảm họa Gremlin. À phải rồi, nghe nói năm nay ở ngoài phố đang bán trang phục cosplay của tôi đấy.\"\n\n\"Hả, sao lại thế?\"\n\n\"Sao với trăng gì, vì tôi là phù thủy mà. Halloween là dịp hóa trang thành phù thủy hay ma cà rồng còn gì?\"\n\nNghe cô ấy nói vậy, tôi gật gù tâm đắc.\n\nĐúng thật ha!"
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "そうか、架空の怪物に仮装するイベントが本物のコスプレイベントになってるのか。そりゃそうだよな。\n\n青の魔女にコスプレして「お菓子くれなきゃ悪戯しちゃうぞ」はなかなか怖いな。悪戯（家丸ごと氷漬け）って事ですか？　リアル魔女はおっかねぇぜ。\n\n「ミー。ミミッ」\n\n「待て待てモクタン、靴紐引っ張るな。あっちの虫が食ってないカボチャ収穫したら散歩に戻るからな～。ヒヨリ的にはどうなんだ？　自分のコスプレイヤーが街を闊歩するのを見る事になるわけだろ。恥ずかしくないのか？」\n\n「いや？　私の前職を忘れていないか？　モデルだぞ」",
+      "vi_text": "Ra vậy, lễ hội hóa trang thành quái vật hư cấu giờ biến thành sự kiện cosplay đồ thật luôn rồi à. Kể ra cũng phải.\n\nCosplay thành Lam Phù Thủy rồi nói \"Không cho kẹo là tôi quậy đấy\" nghe cũng rợn phết. Quậy (đóng băng nguyên cả căn nhà) luôn hả trời? Phù thủy hàng thật đáng sợ quá đi mất.\n\n\"Mii. Mimi!\"\n\n\"Khoan khoan Mokutan, đừng kéo dây giày nữa. Hái xong mấy quả bí không bị sâu ăn đằng kia là quay lại đi dạo ngay đây. Về phía Hiyori thì sao? Cô sẽ phải nhìn thấy mấy người cosplay mình đi nghênh ngang ngoài phố đấy. Không thấy ngại à?\"\n\n\"Không? Anh quên nghề cũ của tôi rồi à? Tôi từng là người mẫu đấy.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 137,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137
+      ],
+      "jp_text": "「ああー、服着て広告塔になってコスプレしてもらう職業だもんな。そりゃ羞恥心なんてとっくに捨ててるか」\n\n「なんか言い方嫌だな……だがまあ、そういう事だ。大利、向こうのカボチャはどうだ。良い色してる」\n\n俺達は手持無沙汰なモクタンを待たせカボチャの収穫に勤しんでいたのだが、カボチャの色味だのサイズだのを気にしてあれこれしている内に、小さな火蜥蜴は痺れを切らし、盛んに鳴き始めた。\n\n「ミー！　ミミッ、ミミミ！　ミ……ミーミ……オーリ！」",
+      "vi_text": "\"À ừ, đó là nghề mặc đồ làm biển quảng cáo để người khác cosplay theo mà nhỉ. Thảo nào mấy thứ như xấu hổ chắc vứt đi từ lâu rồi.\"\n\n\"Nghe cách anh nói khó chịu ghê... Nhưng mà thôi, đúng là thế đấy. Oori, mấy quả bí đằng kia thế nào? Màu đẹp đấy.\"\n\nChúng tôi để Mokutan đứng không chờ đợi rồi mải mê hái bí ngô, nhưng trong lúc còn đang săm soi màu sắc với kích cỡ từng quả, chú kỳ giông lửa nhỏ đã mất kiên nhẫn và bắt đầu kêu lên liên hồi.\n\n\"Mii! Mimi, mimimi! Mi... miimi... Oori!\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        139,
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "「！？」\n\n鳴き声に紛れ、突然幼い女の子の声音で発せられた俺の名に、二人揃って耳を疑いカボチャを取り落とした。\n\n「しゃ、喋った……！？」\n\n「ヒヨリも聞こえたか！？　ちょ、モクタン、もう一度。もう一度言ってみ？」\n\n「ミミ？」",
+      "vi_text": "\"!?\"\n\nLẫn trong tiếng kêu, tên tôi đột ngột vang lên bằng giọng một bé gái nhỏ khiến cả hai cùng không tin vào tai mình mà đồng loạt đánh rơi bí ngô.\n\n\"N-nó, nó nói được rồi...!?\"\n\n\"Hiyori cũng nghe thấy rồi đúng không!? Khoan, Mokutan, nói lại lần nữa. Thử nói lại lần nữa xem nào?\"\n\n\"Mimi?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "vi_paragraph_start_lines": [
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "jp_text": "「ミミ、じゃなくて。今『大利』って言っただろ？　ほらもう一度。大利！」\n\n「ミーミ」\n\n「惜しい。大利！」\n\n「オーリ」\n\n「うおおおおおおお、喋ったーッ！　よーしよしよしよし！　偉いぞモクタン！」",
+      "vi_text": "\"Không phải 'mimi'. Lúc nãy nhóc vừa nói 'Oori' đúng không? Nào, thêm lần nữa. Oori!\"\n\n\"Miimi.\"\n\n\"Suýt được rồi. Oori!\"\n\n\"Oori.\"\n\n\"Uooooooo, NÓI ĐƯỢC RỒI! Ngoan lắm ngoan lắm ngoan lắm! Giỏi quá Mokutan!\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "vi_paragraph_start_lines": [
+        159,
+        161,
+        163,
+        165,
+        167
+      ],
+      "jp_text": "「オーリ！」\n\n頭をナデナデしてやると、モクタンは嬉しそうに鳴いた。\n\nうーむ、飼い始めた頃は人間みたいに喋り出したらどうしよう？　と不安だったが、いざ喋り出すと感動が勝る。まるで飼っていたオウムが初めて人の言葉を話してくれたみたいだ。\n\nよーし、よーし。モクタンは賢いなぁ！　この分だとツバキとセキタンも喋り出しそうだ。なんなら俺が知らないだけで、もう喋っているかも知れない。\n\n俺は感激して指先でモクタンをあやしていたのだが、ヒヨリはめちゃくちゃ不審そうで、むしろ距離をとって警戒心を露わにした。",
+      "vi_text": "\"Oori!\"\n\nTôi xoa xoa đầu cho nó, Mokutan liền kêu lên đầy vui vẻ.\n\nHừm, hồi mới bắt đầu nuôi tôi từng bất an không biết lỡ nó nói chuyện như người thì phải làm sao, nhưng đến lúc nó cất tiếng nói thật thì cảm giác xúc động lại lấn át hết. Cứ như con vẹt mình nuôi lần đầu tiên nói được tiếng người vậy.\n\nGiỏi lắm, giỏi lắm. Mokutan thông minh quá đi mất! Với đà này thì Tsubaki với Sekitan chắc cũng sắp biết nói rồi. Không khéo chỉ tại tôi không biết chứ tụi nó đã nói được từ bao giờ rồi cũng nên.\n\nTrong lúc tôi còn đang xúc động lấy đầu ngón tay nựng Mokutan, Hiyori lại tỏ ra cực kỳ nghi ngờ, thậm chí còn lùi ra giữ khoảng cách và lộ rõ vẻ cảnh giác."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        169,
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "「おい。何も疑問に思わないのか？　喋ったんだぞ」\n\n「そうだろ。賢いだろ」\n\n「違う。魔物は喋らない。そいつは魔女だ」\n\n「お……」\n\n言われて、固まる。",
+      "vi_text": "\"Này. Anh không thấy có gì đáng thắc mắc sao? Nó vừa nói tiếng người đấy.\"\n\n\"Đúng thế còn gì. Thông minh nhỉ.\"\n\n\"Không phải. Ma vật không biết nói. Con đó là phù thủy.\"\n\n\"Ơ...\"\n\nNghe cô ấy nói thế, tôi cứng đờ người."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "vi_paragraph_start_lines": [
+        179,
+        181,
+        183,
+        185,
+        187
+      ],
+      "jp_text": "脇のあたりに冷や汗が流れるのを感じた。\n\nやっべぇ。そうだった。ヒヨリは今まで火蜥蜴が普通の魔物だと思っていたが、喋るとなると話は変わる。\n\n複雑な親子関係が芋づる式にバレかねんぞこれ。\n\nどどどどどどうしよう？\n\n「い、いやぁ？　賢いだけで魔物なんじゃないか？　ほら、見てみろよこれ。お腹のここ、グレムリン持ってるだろ？　魔女ならグレムリン持ってないだろ」",
+      "vi_text": "Tôi cảm thấy mồ hôi lạnh chảy dọc bên sườn.\n\nNguy to rồi. Đúng là thế thật. Từ trước đến nay Hiyori vẫn nghĩ kỳ giông lửa chỉ là ma vật bình thường, nhưng một khi đã biết nói thì câu chuyện lại khác hẳn.\n\nMối quan hệ cha mẹ con cái phức tạp này không khéo bị khui ra hàng loạt mất thôi.\n\nL-làm, làm sao bây giờ?\n\n\"K-không đâu nhỉ? Chắc nó chỉ thông minh thôi chứ vẫn là ma vật mà? Này, nhìn đây xem. Chỗ bụng này có mang Gremlin đúng không? Đã là phù thủy thì làm gì có Gremlin chứ.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "vi_paragraph_start_lines": [
+        189,
+        191,
+        193,
+        195,
+        197
+      ],
+      "jp_text": "「む。確かに……いや待てよ？　フヨウはグレムリンを持っていたよな。花の魔女の娘、魔女の子供ならグレムリンを持ち、かつ、喋る。火蜥蜴も魔女の子供なのか？」\n\n「どっ、どうかなあ？」\n\n「オーリ」\n\nヒヨリは俺に仰向けに転がされくてーっとリラックスしているモクタンを見下ろし、顎に手を当て考え込む。\n\n名探偵ヒヨリ、それ以上はやめるんだ！　推理を進めると下手な昼ドラよりドロドロした家族関係が分かってしまうぞ！",
+      "vi_text": "\"Hừm. Đúng thật... Khoan đã nào? Fuyou cũng có Gremlin mà nhỉ. Con gái của Hoa Phù Thủy, nếu là con của phù thủy thì vừa có Gremlin, lại vừa biết nói. Kỳ giông lửa cũng là con của phù thủy à?\"\n\n\"A-ai mà biết được?\"\n\n\"Oori.\"\n\nHiyori nhìn xuống Mokutan đang bị tôi lật ngửa bụng, nằm ườn ra thư giãn thoải mái, rồi đặt tay lên cằm trầm ngâm suy nghĩ.\n\nThám tử lừng danh Hiyori ơi, dừng lại ngay đi! Cô mà suy luận tiếp là sẽ lòi ra mối quan hệ gia đình rối rắm còn hơn cả phim truyền hình buổi trưa đấy!"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "vi_paragraph_start_lines": [
+        199,
+        201,
+        203,
+        205,
+        207
+      ],
+      "jp_text": "「フヨウと同じで魔女の子が親に似るとするならだ。火蜥蜴の魔女なんていたか……？　竜の魔女……？　いや違うな。あいつは変身してドラゴンになっているだけで、素は人間と見分けがつかないはず」\n\n「ま、まあ、ヒヨリが知らない魔女もいるだろ。魔法使いの子かも知れないし」\n\n「そうだな。火といえば継火か？　違うな、あいつは人型だ。真面目で勤勉だし、隠し子を作る性格でもない。むしろ神奈川の火の鳥の魔女か？　とっくの昔に死んだが……うーん？　鳥と蜥蜴は違い過ぎるな」\n\nヒヨリは不可解そうだ。\n\nセーフ！　まあ、継火の百合放火ックスの変態性癖を知らなければ分かるわけないよな。",
+      "vi_text": "\"Nếu giống như Fuyou, con của phù thủy sẽ giống cha mẹ, thì có phù thủy kỳ giông lửa nào không nhỉ...? Long Phù Thủy...? Không, không phải. Cô ta chỉ biến hình thành rồng thôi, chứ bản chất bề ngoài hẳn không khác gì con người.\"\n\n\"Ờ, ờ thì, chắc cũng có những phù thủy mà Hiyori không biết chứ. Biết đâu là con của pháp sư cũng nên.\"\n\n\"Cũng phải. Nhắc đến lửa thì là Kế Hỏa à? Không phải, em ấy có dạng người mà. Lại còn nghiêm túc chăm chỉ nữa, không phải kiểu người đi có con riêng đâu. Hay là Hỏa Điểu Phù Thủy ở Kanagawa? Dù cô ta chết từ lâu lắm rồi... Hừm? Chim với thằn lằn thì khác nhau quá.\"\n\nHiyori có vẻ khó hiểu.\n\nThoát nạn! Mà đúng rồi, nếu không biết sở thích biến thái kiểu mây mưa phóng hỏa bách hợp của Kế Hỏa thì có nghĩ nát óc cũng không thể đoán ra được."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "vi_paragraph_start_lines": [
+        209,
+        211,
+        213,
+        215,
+        217
+      ],
+      "jp_text": "性癖をひた隠しにして、生真面目な継火の魔女で通していたって言ってたし。\n\nヒヨリも継火の魔女の子供説は思いついても、自分と継火の子供説は全く思考の埒外と見える。当たり前だ分かってたまるか。\n\n……いや。\n\nこれを機にいっそ明かしてしまうか？　もしも俺の予想が正しく、火蜥蜴がいつか芋虫が蛹を経て蝶になるように人型になるのなら、いずれ火蜥蜴の親はバレる。たぶん、人型になれば親に顔似てるし。\n\n「オーリ、オーリ。ミミミ、オーリ！」",
+      "vi_text": "Cô ấy cũng từng bảo là đã giấu nhẹm sở thích đó đi, cứ giữ hình tượng một Kế Hỏa Phù Thủy nghiêm túc chuẩn mực mà.\n\nXem ra Hiyori dù có nghĩ tới giả thuyết con của Kế Hỏa Phù Thủy, thì giả thuyết con chung giữa mình và Kế Hỏa vẫn hoàn toàn nằm ngoài tầm suy nghĩ. Đương nhiên rồi, biết thế quái nào được.\n\n...Không.\n\nNhân dịp này hay là nói toẹt ra luôn nhỉ? Nếu dự đoán của tôi là đúng, và một ngày nào đó kỳ giông lửa cũng hóa thành dạng người giống như sâu bướm qua kén hóa thành bướm, thì sớm muộn gì cha mẹ của chúng cũng bị lộ thôi. Chắc chắn khi thành dạng người thì mặt mũi cũng giống cha mẹ mà.\n\n\"Oori, Oori. Mimimi, Oori!\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "jp_text": "しかし俺の指を甘噛みして甘えてくる火蜥蜴を見ていると、ここで真相を告げてヒヨリ爆弾を炸裂させる必要も無い気がしてくる。\n\nモクタンもセキタンもツバキも俺の子だ。いたずらに親権問題を勃発させる事もあるまい。\n\nよし。ここは話を逸らして誤魔化そう。\n\nモクタン、お前は何も心配しなくていいからな～。お前は大利家の一員。魔法杖工房の従業員だ。ヒヨリにも継火にも渡さんぞ。\n\n「グレムリン災害直後に頓死した、表に出てきた事のない魔女の子って事なんじゃないか？　孤児だよ、孤児」",
+      "vi_text": "Thế nhưng, nhìn chú kỳ giông lửa đang gặm nhẹ ngón tay tôi làm nũng, tôi lại thấy không cần thiết phải nói ra sự thật ngay lúc này để kích nổ quả bom mang tên Hiyori.\n\nCả Mokutan, Sekitan lẫn Tsubaki đều là con của tôi. Không việc gì phải vô cớ châm ngòi tranh chấp quyền nuôi con cả.\n\nĐược rồi. Chỗ này đánh trống lảng cho qua thôi.\n\nMokutan, nhóc không cần phải lo lắng gì hết nhé. Nhóc là thành viên nhà Oori. Là nhân viên của xưởng chế tác trượng phép. Tôi sẽ không giao cho Hiyori hay Kế Hỏa đâu.\n\n\"Không phải đó là con của một phù thủy chết đột ngột ngay sau thảm họa Gremlin, người chưa từng lộ diện trước công chúng sao? Trẻ mồ côi đấy, trẻ mồ côi.\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "vi_paragraph_start_lines": [
+        229,
+        231,
+        233,
+        235,
+        237
+      ],
+      "jp_text": "「そうか……？　ふーむ。火蜥蜴が奥多摩に現れた時期と初めて会った時の体躯から考えると、生まれた時期は……」\n\n「な、なあヒヨリ！　魔女は子供作れるらしいけど、魔法使いも子供作れるのかな！？」\n\n「ん？　ああ、作れる。入間がそういう人体実験をしていた」\n\nヒヨリは自分で言いながら一気に機嫌を悪くした。魔力が漏れだし、空気が重く冷たくなる。やべ、地雷を回避したら別の地雷踏んだ感あるな。\n\n「いやあのクズの話はやめよう。吐き気がしてくる。そうだ、良い例もあったな。東北の兎と狼の間には去年長女が生まれたと聞く。両親の特徴を受け継いだ子で、グレムリン持ちだそうだ。東京魔女集会の連名で祝いの品を送った」",
+      "vi_text": "\"Vậy à...? Hừm. Nếu xét từ thời điểm kỳ giông lửa xuất hiện ở Okutama và kích thước cơ thể lúc mới gặp lần đầu, thì thời điểm sinh ra là...\"\n\n\"N-này Hiyori! Nghe nói phù thủy có thể sinh con, thế pháp sư có sinh con được không nhỉ!?\"\n\n\"Hử? Ừ, làm được. Iruma từng tiến hành thí nghiệm trên cơ thể người về chuyện đó đấy.\"\n\nVừa tự nói ra, tâm trạng của Hiyori lập tức xấu hẳn đi. Ma lực rò rỉ ra ngoài, khiến không khí trở nên nặng nề và lạnh lẽo. Chết dở, cảm giác như vừa né được một quả mìn thì lại giẫm trúng quả mìn khác rồi.\n\n\"Thôi bỏ chuyện tên rác rưởi đó đi. Nghĩ tới là buồn nôn rồi. À phải, cũng có một ví dụ tốt đấy. Nghe bảo năm ngoái Thỏ và Sói ở Tohoku vừa sinh con gái đầu lòng. Đứa bé thừa hưởng đặc điểm của cả cha lẫn mẹ, và nghe nói có mang Gremlin. Hội Đồng Phù Thủy Tokyo đã gửi quà mừng dưới danh nghĩa chung.\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
+      "vi_paragraph_start_lines": [
+        239,
+        241,
+        243,
+        245,
+        247
+      ],
+      "jp_text": "「へぇ。なんか家族がいる超越者って珍しいよな」\n\n「そんな事も無いだろう。まあ、グレムリン災害後に家族になったり子供が生まれたりしたのは珍しいが。\n\n夜の魔女は娘が二人いるし、旦那さんもご健在だ。あそこは羨ましいぐらい家族仲がいい。目玉の魔女も息子が二人いる。一人は成人しているはず……あとは人魚の魔女も兄だったか弟だったかがいた記憶がある。北の魔女も父親がご存命だな」\n\n「めっちゃいるじゃん」\n\n思ったより家族持ち多かったわ。",
+      "vi_text": "\"Ồ. Kể ra người siêu việt có gia đình cũng hiếm thật nhỉ.\"\n\n\"Cũng không hẳn thế đâu. Dù sao thì việc thành lập gia đình hay sinh con sau thảm họa Gremlin đúng là hiếm thật.\n\nDạ Phù Thủy có hai cô con gái, chồng cô ấy cũng vẫn khỏe mạnh. Gia đình bên đó hòa thuận đến mức đáng ghen tị luôn ấy. Mục Ngọc Phù Thủy cũng có hai cậu con trai. Một người chắc đã trưởng thành rồi... Ngoài ra tôi nhớ Nhân Ngư Phù Thủy hình như cũng có anh trai hay em trai gì đó. Cha của Phù Thủy Phương Bắc cũng vẫn còn sống đấy.\"\n\n\"Nhiều thế cơ à.\"\n\nSố người có gia đình nhiều hơn tôi tưởng đấy chứ."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
+      "vi_paragraph_start_lines": [
+        249,
+        251,
+        253,
+        255,
+        257
+      ],
+      "jp_text": "グレムリン災害は、生存者数が図抜けて多い東京近郊ですら８割以上の人口を削り落とした。両親に子供二人の四人家族なら、一人生き残るかどうかだ。家族の中で一人だけ生き残った、という人はたくさんいるだろう。\n\n一方で、身内に超越者がいれば生き残りやすいのも確かだ。ヒヨリみたいに災害で人生狂わされて家庭崩壊する家族もあるから、魔女の家族だからといって必ず生き残れるわけでもあるまいが。\n\n俺はヒヨリが火蜥蜴に注意を戻す前に、カボチャを押しつけ急かして散歩に戻った。モクタンもミーミー鳴きながら御機嫌で後ろについてくる。ヒヨリは良い感じにモクタンの出自についての疑問を棚上げにしたらしく、北の魔女が自分を避けているようだ、という悩みについてぺちゃくちゃとお悩み相談をし始めた。\n\n子の成長は著しい。災害から六年以上が経ち、前時代を全く知らない世代がもう小学一年生になっていると思うとちょっと信じられない。\n\n俺も歳をとるわけだよ。あんま歳とってる気はしないけど。",
+      "vi_text": "Ngay cả ở vùng ven Tokyo, nơi có số người sống sót cao vượt trội, thảm họa Gremlin cũng cướp đi hơn 80% dân số. Nếu là một gia đình bốn người gồm cha mẹ và hai con, không chắc có nổi một người sống sót hay không. Hẳn có rất nhiều người là thành viên duy nhất còn sống trong gia đình mình.\n\nMặt khác, nếu trong nhà có người siêu việt thì đúng là dễ sống sót hơn thật. Dù cũng có những gia đình bị thảm họa làm đảo lộn cuộc đời rồi tan vỡ như trường hợp của Hiyori, nên không phải cứ là gia đình của phù thủy thì chắc chắn sống sót được.\n\nTrước khi Hiyori kịp dồn sự chú ý trở lại vào con kỳ giông lửa, tôi vội dúi đống bí ngô cho cô ấy rồi giục quay lại đi dạo. Mokutan cũng vừa kêu mii mii vừa vui vẻ lẽo đẽo theo sau. Hiyori có vẻ đã gác thắc mắc về xuất thân của Mokutan sang một bên khá êm đẹp, rồi bắt đầu tâm sự luyên thuyên về nỗi phiền lòng rằng Phù Thủy Phương Bắc hình như đang tránh mặt mình.\n\nTrẻ con lớn nhanh thật. Đã hơn sáu năm trôi qua kể từ thảm họa, nghĩ đến việc thế hệ hoàn toàn không biết gì về thời đại trước giờ đã vào lớp một rồi khiến tôi thấy hơi khó tin.\n\nThảo nào tôi cũng già đi theo. Dù bản thân không thấy mình già đi mấy."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
+      "vi_paragraph_start_lines": [
+        259,
+        261,
+        263,
+        265,
+        267
+      ],
+      "jp_text": "魔王が倒され、未来視の危険予知も無く、クソみたいな大事件の連続もようやく収まった感がある。\n\nこれからは平和な時代。魔法杖の活躍の場も減りそうだ。\n\nそれを残念とは思うまい。人がいる限り、魔法杖の需要は無くならない。第二第三の魔王登場！　とかアニメだと定番だしな。漫画の引き延ばし展開でよくあるやつ。\n\nまあ、もしいつか魔王が復活しても、今度は魔王グレムリンのリバースエンジニアリング技術で超強化したキュアノスVer.100ぐらいの最強杖を持ったヒヨリが成敗する事だろう。\n\nそんな日が来る場合に備えるためにも、地道に分解を進めていかないとな。",
+      "vi_text": "Ma Vương đã bị đánh bại, Tiên Tri cũng không còn dự báo nguy hiểm nào, chuỗi đại sự kiện khốn kiếp liên tiếp dường như cuối cùng cũng đã lắng xuống.\n\nTừ giờ trở đi là thời đại hòa bình. Đất diễn của trượng phép có lẽ cũng sẽ ít dần.\n\nTôi không thấy chuyện đó đáng tiếc đâu. Chỉ cần còn con người thì nhu cầu về trượng phép sẽ không mất đi. Mấy kiểu như Ma Vương thứ hai, thứ ba xuất hiện! trong anime cũng là mô-típ kinh điển mà. Toàn mấy chiêu câu kéo cốt truyện hay gặp trong manga ấy.\n\nMà thôi, giả sử một ngày nào đó Ma Vương có hồi sinh, thì lần này hẳn sẽ có Hiyori cầm cây trượng mạnh nhất cỡ Kyanos Ver.100 được siêu cường hóa nhờ kỹ thuật đảo ngược từ Gremlin Ma Vương ra tay hạ gục nó thôi.\n\nĐể phòng bị cho trường hợp ngày đó ập đến, tôi cũng phải kiên trì tiếp tục công việc tháo rời này mới được."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "agent": "novel-editor",
+  "chapter": 79,
+  "aligned_sha256": "443c1cff97f49eed6dbe3eaf03f41e571a26aaf256943046ad5e90fcae95d4f5",
+  "summary": "Bản dịch Chương 79 bám sát nguyên tác, giữ đúng quy chuẩn danh xưng, hậu tố và ngoặc định danh. Toàn chương chỉ có 3 điểm nhỏ cần sửa: 1 chỗ dính cấu trúc Translationese ('trở nên nhìn thấy được'), 1 chỗ sai kết hợp từ ('nghe tắm mình') và 1 chỗ bồi từ không có trong gốc ('có nghĩ nát óc').",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 17,
+      "current_text": "Ma vật dạng hồn ma vô hiệu hóa hoàn toàn đòn tấn công vật lý. Gremlin mà loại ma vật đó sở hữu thì mắt thường không nhìn thấy được. Tuy nhiên, khi ma vật chết đi thì nó sẽ trở nên nhìn thấy được.",
+      "proposed_text": "Ma vật dạng hồn ma vô hiệu hóa hoàn toàn đòn tấn công vật lý. Gremlin mà loại ma vật đó sở hữu thì mắt thường không nhìn thấy được. Tuy nhiên, khi ma vật chết đi thì sẽ nhìn thấy được nó.",
+      "reason": "Sửa cụm \"trở nên nhìn thấy được\" do dịch bám cấu trúc \"目に見えるようになる\" thành cách nói tự nhiên hơn trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Diễn đạt lại theo nghĩa của cụm hoặc vế)"
+    },
+    {
+      "id": 2,
+      "line_approx": 51,
+      "current_text": "Giống như đứa trẻ sơ sinh chưa biết ngôn ngữ, dù không hiểu ngữ pháp tiếng Nhật nhưng chỉ cần nghe tắm mình trong lượng tiếng Nhật khổng lồ là sẽ nhớ và bắt đầu nói được.",
+      "proposed_text": "Giống như đứa trẻ sơ sinh chưa biết ngôn ngữ, dù không hiểu ngữ pháp tiếng Nhật nhưng chỉ cần tắm mình trong lượng tiếng Nhật khổng lồ là sẽ nghe nhớ và bắt đầu nói được.",
+      "reason": "Tách cụm ghép gượng \"nghe tắm mình\" (bám mặt chữ \"浴びるように聞き覚え\") để đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Diễn đạt lại theo nghĩa của cụm hoặc vế)"
+    },
+    {
+      "id": 3,
+      "line_approx": 207,
+      "current_text": "Thoát nạn! Mà đúng rồi, nếu không biết sở thích biến thái kiểu mây mưa phóng hỏa bách hợp của Kế Hỏa thì có nghĩ nát óc cũng không thể đoán ra được.",
+      "proposed_text": "Thoát nạn! Mà đúng rồi, nếu không biết sở thích biến thái kiểu mây mưa phóng hỏa bách hợp của Kế Hỏa thì không thể nào đoán ra được.",
+      "reason": "Lược bỏ cụm bồi thêm \"có nghĩ nát óc cũng\" không có trong nguyên tác \"分かるわけないよな\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

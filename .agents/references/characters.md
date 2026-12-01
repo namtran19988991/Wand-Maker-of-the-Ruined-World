@@ -70,3 +70,4 @@
 | 安西 (Anzai) | **Anzai** | Một lính danh dự thuộc đoàn đón tiếp phái đoàn Mỹ của Nhật Bản, được Mục Ngọc Phù Thủy nhờ đi mượn tế cụ dải Mobius. |
 | 聖女ルーシェ (Seijo Rushe / Saint Rushe) | **Thánh nữ Rushe** | Phù thủy được mời từ Thành quốc Vatican (cách gọi bản địa là Thánh nữ); mặc áo choàng vàng, đeo chuỗi tràng hạt thánh giá, tóc và mắt xanh; bậc thầy ma pháp trị liệu và người bất tử sở hữu thể chất tự tái tạo bậc cao; giữ vai trò hồi phục trong đội bốn người đối đầu Ma Vương, mang gậy hành hương cải tạo thành trượng phép. |
 | アメリカ合衆国大統領 | **Tổng thống Hợp chủng quốc Hoa Kỳ** | Tổng thống đương nhiệm của Mỹ (người đàn ông trung niên rắn rỏi); cựu Bộ trưởng Phát triển Đô thị và Nhà ở thức tỉnh thành pháp sư; cưỡi Long Phù Thủy thả hơn 1.000 vũ khí hạt nhân quét sạch quân đoàn Ma Vương. |
+| 火の鳥の魔女 (Hi no Tori no Majo) | **Hỏa Điểu Phù Thủy** | Cố phù thủy từng ở Kanagawa, đã qua đời từ lâu; được Lam Phù Thủy nhắc đến khi suy đoán xuất thân của kỳ giông lửa. |

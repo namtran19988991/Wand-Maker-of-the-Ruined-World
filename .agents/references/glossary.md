@@ -203,10 +203,11 @@
 | 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 | 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
-| 竜炉グレムリン | **Gremlin Lò Rồng (Dragon Reactor)** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |
+| 竜炉グレムリン | **Gremlin Lò Phản Ứng Rồng** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |
 | 弾力グレムリン | **Gremlin đàn hồi** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, vẫn dùng làm vật dẫn kích hoạt ma pháp được nhưng mềm dẻo như cao su. |
 | 磁性反応グレムリン | **Gremlin phản ứng từ tính** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, thoạt nhìn giống Gremlin thường nhưng mất chức năng làm vật kích hoạt ma pháp khi đưa nam châm lại gần. |
 | 高強度グレムリン | **Gremlin độ bền cao** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương có độ cứng giảm đi nhưng bù lại độ bền tăng lên; cảm giác điêu khắc khá gần với mồi nhử của Tri Chu Phù Thủy. |
+| 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 
 ---
 

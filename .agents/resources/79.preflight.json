@@ -1,0 +1,141 @@
+{
+  "chapter": 79,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない",
+      "jp_start_line": 22,
+      "ai_risk_escalation": "chẳng thể nhìn thấy, chẳng thấy được",
+      "mandatory_plain_vietnamese": "không nhìn thấy được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 22,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "非常に",
+      "jp_start_line": 40,
+      "ai_risk_escalation": "nghệ thuật tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "一流",
+      "jp_start_line": 60,
+      "ai_risk_escalation": "nhất đẳng, thuộc hàng nhất đẳng",
+      "mandatory_plain_vietnamese": "hàng đầu",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "すぐ",
+      "jp_start_line": 76,
+      "ai_risk_escalation": "phân tích xong ngay (dùng 'ngay' rập khuôn sau động từ)",
+      "mandatory_plain_vietnamese": "nhanh chóng phân tích xong",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "不審",
+      "jp_start_line": 226,
+      "ai_risk_escalation": "khả nghi",
+      "mandatory_plain_vietnamese": "cực kỳ nghi ngờ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "連名で",
+      "jp_start_line": 324,
+      "ai_risk_escalation": "liên danh, chữ ký liên danh",
+      "mandatory_plain_vietnamese": "dưới danh nghĩa chung",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "野良ドラゴンの竜炉グレムリンをグレムリン問屋に依頼して取り寄せて貰い比較したのだが、やはり類似する特徴を持ちつつ、工夫というか、洗練というか、より高度に進歩した構造である事が分かる。",
+      "jp_start_line": 34,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu ghép chuỗi thể て dài (97 ký tự) gồm hành động đặt mua-so sánh và kết luận phân tích; tách thành hai câu ở ranh giới chuyển ý '比較したのだが、' để mạch tiếng Việt rõ ràng mà vẫn giữ nhịp suy ngẫm của người kể.",
+      "locked_vietnamese": "Tôi đã nhờ đại lý bán sỉ Gremlin đặt mua Gremlin Lò Phản Ứng Rồng của rồng hoang về so sánh. Quả nhiên, dù mang những đặc điểm tương tự, nhưng phải gọi là có thêm cải tiến hay được trau chuốt hơn nhỉ, có thể thấy đây là một cấu trúc phát triển ở trình độ cao hơn.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから...\" - Tách chuỗi thể て dồn dập ở ranh giới chuyển ý)"
+    },
+    {
+      "jp_sentence": "「蜘蛛の魔女の疑似餌に近い材質だろう」とか「竜炉グレムリンを元にしている構造だ」などと、理解の取っ掛かりが得られるパーツは圧倒的な少数派で、全体の99％は全く理解が及ばない。",
+      "jp_start_line": 58,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái dài gồm hai trích dẫn ví dụ đứng trước danh từ chính 'パーツ'; đảo sang trật tự nhánh phải tiếng Việt bằng cách đặt 'Những linh kiện...' lên trước hai ví dụ để giữ điểm rơi đối lập với vế '99%'.",
+      "locked_vietnamese": "Những linh kiện có thể tìm thấy manh mối để hiểu như \"chắc là chất liệu gần giống mồi nhử của Tri Chu Phù Thủy\" hay \"là cấu trúc dựa trên Gremlin Lò Phản Ứng Rồng\" chỉ chiếm thiểu số áp đảo, còn 99% tổng thể thì tôi hoàn toàn không hiểu nổi.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ/định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự định ngữ nhánh trái cho thuận tiếng Việt)"
+    },
+    {
+      "jp_sentence": "一桁の足し算がやっとで、繰り上がりの足し算ができて喜んでいるレベルの雑魚が、超一流大学の数学教授が提唱する高等数学理論を理解できるだろうか？　無理だ。",
+      "jp_start_line": 60,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc câu hỏi tu từ nối tiếp câu chốt ngắn cụt '無理だ。' nhằm bảo toàn giọng tự trào dứt khoát của nhân vật chính.",
+      "locked_vietnamese": "Một tay mơ trình độ mới chật vật với phép cộng một chữ số, làm được phép cộng có nhớ đã mừng rỡ thì liệu có hiểu nổi lý thuyết toán học cao cấp do giáo sư toán của trường đại học tầm cỡ hàng đầu đề xướng không? Không thể nào.",
+      "reference": "expression-guide.md Mục 1.3 (Độc thoại ngắn cụt lột tả tính cách) | human-samples.md Mục 12.1 (Ví dụ: \"白鴉からしてみれば至極当然、アホの極みである。\" - Giữ câu chốt ngắn cụt dứt khoát)"
+    },
+    {
+      "jp_sentence": "季節はすっかり秋めいて、山際の風通しの良い日陰に生えているカツラの木は落葉が始まり、地面に広がった黄色と茶色の落ち葉からカラメルのような甘い香りを漂わせていた。",
+      "jp_start_line": 124,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu mô tả dài gồm ba vế liên tiếp (83 ký tự); tách thành hai câu ở ranh giới giữa cảnh cây rụng lá và mùi hương từ lớp lá trên mặt đất để tránh dồn ứ mệnh đề và không thêm từ láy tô vẽ.",
+      "locked_vietnamese": "Tiết trời đã hoàn toàn sang thu, những cây katsura mọc ở chỗ râm mát thoáng gió ven sườn núi cũng bắt đầu rụng lá. Lớp lá rụng màu vàng và nâu trải rộng trên mặt đất tỏa ra mùi thơm ngọt như caramel.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから...\" - Tách câu dài thành hai câu ở ranh giới chuyển ý)"
+    },
+    {
+      "jp_sentence": "鳴き声に紛れ、突然幼い女の子の声音で発せられた俺の名に、二人揃って耳を疑いカボチャを取り落とした。",
+      "jp_start_line": 194,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái dài bổ nghĩa cho '俺の名に'; chuyển sang cấu trúc thuận tiếng Việt để giữ nhịp bất ngờ khi tên nhân vật vang lên rồi dẫn thẳng sang phản ứng đánh rơi bí ngô.",
+      "locked_vietnamese": "Lẫn trong tiếng kêu, tên tôi đột ngột vang lên bằng giọng một bé gái nhỏ khiến cả hai cùng không tin vào tai mình mà đồng loạt đánh rơi bí ngô.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ/định ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Chuyển cụm định ngữ nhánh trái sang cấu trúc thuận tiếng Việt)"
+    },
+    {
+      "jp_sentence": "ヒヨリは良い感じにモクタンの出自についての疑問を棚上げにしたらしく、北の魔女が自分を避けているようだ、という悩みについてぺちゃくちゃとお悩み相談をし始めた。",
+      "jp_start_line": 344,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc hai vế nối nhau và giọng trần thuật gián tiếp trung tính ('〜らしく', '〜ようだ、という'), chuyển từ tượng hình 'ぺちゃくちゃと' sang 'luyên thuyên' đúng nghĩa gốc.",
+      "locked_vietnamese": "Hiyori có vẻ đã gác thắc mắc về xuất thân của Mokutan sang một bên khá êm đẹp, rồi bắt đầu tâm sự luyên thuyên về nỗi phiền lòng rằng Phù Thủy Phương Bắc hình như đang tránh mặt mình.",
+      "reference": "expression-guide.md Mục 2 (Sắc thái trần thuật) | human-samples.md Mục 15A.1 (Ví dụ: \"木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。\" - Giữ nhịp dấu phẩy và nối vế thuận tiếng Việt)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "魔王は物理攻撃を完全に無効化したというから、幽霊タイプの魔物と同じ特徴を持っている。にも関わらず、死亡しても不可視を保っているグレムリンパーツがある。",
+      "jp_start_line": 26,
+      "semantic_completeness_check": "Đủ ý nghe kể lại ('というから'), quan hệ nhân quả và nhượng bộ ('にも関わらず'), chủ thể 'Ma Vương' và 'linh kiện Gremlin' rõ ràng; đọc tự nhiên bằng tiếng Việt, đúng tầng từ vựng giải thích kỹ thuật.",
+      "zero_padding_check": "Không thêm 'lắm' cảm thán ở câu tường thuật gián tiếp, không thêm từ đệm hay giải thích ngầm.",
+      "plain_verb_check": "Dùng 'vô hiệu hóa', 'ma vật dạng hồn ma', 'vô hình'; tránh 'yêu thú' và 'bất khả thị'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Nghe nói Ma Vương vô hiệu hóa hoàn toàn đòn tấn công vật lý, nên nó mang đặc điểm giống ma vật dạng hồn ma. Thế nhưng, dù đã chết, vẫn có những linh kiện Gremlin giữ nguyên trạng thái vô hình.",
+      "reference": "expression-guide.md Mục 2.1 (Không cảm thán hóa câu tường thuật gián tiếp) | style-guide.md Mục 8 (Định vị tầng từ vựng giải thích kỹ thuật)"
+    },
+    {
+      "jp_sentence": "そういった魔物由来の生体構造を昇華した部品や美しい整合性を持つ幾何学構造が、回路のように、あるいは心臓に集約される血管のように、意図とまとまりを持ち配置されている。",
+      "jp_start_line": 38,
+      "semantic_completeness_check": "Chuyển đủ hai nhóm chủ ngữ (linh kiện nâng tầm cấu trúc sinh học từ ma vật và cấu trúc hình học ăn khớp đẹp mắt), hai phép so sánh (bảng mạch, mạch máu quy tụ về tim) và trạng thái bố trí có chủ đích, thống nhất; câu tiếng Việt rõ và đúng kết hợp từ.",
+      "zero_padding_check": "Không bồi thêm tính từ hoa mỹ hay từ láy tu từ cho '美しい整合性', giữ đúng nhịp liệt kê hai vế so sánh.",
+      "plain_verb_check": "Dùng 'nâng tầm', 'sự ăn khớp đẹp mắt', 'bố trí có chủ đích và thống nhất', tránh nâng cấp sang Hán-Việt sáo rỗng.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Những linh kiện nâng tầm cấu trúc sinh học bắt nguồn từ ma vật cùng các cấu trúc hình học có sự ăn khớp đẹp mắt ấy được bố trí có chủ đích và thống nhất như một bảng mạch, hoặc như các mạch máu quy tụ về tim.",
+      "reference": "style-guide.md Mục 8 (Định vị tầng từ vựng giải thích kỹ thuật) | expression-guide.md Mục 1.2 (Chuyển cụm định ngữ dài sang nhánh phải tiếng Việt)"
+    },
+    {
+      "jp_sentence": "グレムリン災害は、生存者数が図抜けて多い東京近郊ですら８割以上の人口を削り落とした。両親に子供二人の四人家族なら、一人生き残るかどうかだ。家族の中で一人だけ生き残った、という人はたくさんいるだろう。",
+      "jp_start_line": 338,
+      "semantic_completeness_check": "Đủ ba ý nối tiếp (tỷ lệ tử vong >80% ở vùng ven Tokyo, ví dụ gia đình bốn người, nhận định số người sống sót duy nhất trong gia đình); dùng từ quy chiếu 'nơi có...' thay vì 'vốn', giữ giọng khách quan.",
+      "zero_padding_check": "Không thêm 'lắm', 'vốn', không kịch tính hóa thảm họa; bỏ hết từ đệm cảm thán.",
+      "plain_verb_check": "Dùng 'cao vượt trội', 'cướp đi hơn 80% dân số', 'cha mẹ và hai con'; tránh 'tột độ', 'hai nàng', 'phụ thân'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Ngay cả ở vùng ven Tokyo, nơi có số người sống sót cao vượt trội, thảm họa Gremlin cũng cướp đi hơn 80% dân số. Nếu là một gia đình bốn người gồm cha mẹ và hai con, không chắc có nổi một người sống sót hay không. Hẳn có rất nhiều người là thành viên duy nhất còn sống trong gia đình mình.",
+      "reference": "expression-guide.md Mục 2.3 (Hạn chế từ nối 'vốn' trong mệnh đề định ngữ trần thuật) | human-samples.md Mục 21.4 (Ví dụ: \"キューバとの折衝\" - Ngắt nhịp bằng dấu phẩy và dùng từ quy chiếu 'nơi...')"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

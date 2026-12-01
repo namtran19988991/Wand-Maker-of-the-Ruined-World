@@ -1,0 +1,129 @@
+{
+  "chapter": 77,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "ai_risk_escalation": "chẳng thể, chẳng mấy, chẳng còn, chẳng đáng, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể, không mấy, không còn, không đáng, hoàn toàn không thể",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "っぽい",
+      "ai_risk_escalation": "đúng chuẩn, chuẩn vị, chuẩn chất",
+      "mandatory_plain_vietnamese": "giống như, có vẻ, đậm chất, mang dáng vẻ",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật, quái vật",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "という",
+      "ai_risk_escalation": "lắm (chêm vào cuối câu tường thuật gián tiếp)",
+      "mandatory_plain_vietnamese": "rằng, được cho là, gọi là (giữ trung tính, không thêm từ cảm thán)",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "やばい",
+      "ai_risk_escalation": "toang rồi, toang thật rồi, toang hẳn",
+      "mandatory_plain_vietnamese": "nguy rồi, nguy hiểm quá, chết dở",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "世界",
+      "ai_risk_escalation": "cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới, trên thế giới",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しようと",
+      "ai_risk_escalation": "toan làm",
+      "mandatory_plain_vietnamese": "định làm, tính làm, thử làm, cố làm",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "　俺は風呂に入り身を清め、前日にたっぷり寝て頭をシャッキリさせ、作務衣さむえを着て、作業手袋をつけ、オクタメテオライトに祈祷を捧げ、工房の床に正座して魔王素材の到着を出迎えた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc nối liền 6 hành động bằng chuỗi thể て và liên dụng. Tách nhẹ thành 2 câu tại ranh giới chuẩn bị bản thân/trang phục và nghi thức cầu nguyện đón nguyên liệu để tránh dồn ứ quá nhiều vế trong một câu.",
+      "locked_vietnamese": "Tôi tắm rửa sạch sẽ, hôm trước đã ngủ một giấc thật đẫy cho đầu óc tỉnh táo, rồi mặc bộ samue, đeo găng tay làm việc. Sau khi dâng lời cầu nguyện lên Oktameteorite, tôi ngồi ngay ngắn kiểu quỳ seiza trên sàn xưởng để nghênh đón nguyên liệu Ma Vương tới.",
+      "reference": "style-guide.md Mục 11 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4"
+    },
+    {
+      "jp_start_line": 18,
+      "jp_sentence": "　と喜んだのも束の間、俺は三箱目にバッチリデカデカと蛍光色の放射能標識が描いてあるのを見て全力で部屋の端まで退避して壁に張り付いた。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc chứa cụm định ngữ bổ nghĩa dài cho điều nhìn thấy trên chiếc thùng thứ ba dẫn tới phản ứng tháo chạy. Tách thành nhịp rõ ràng từ tâm trạng vui mừng hụt sang hành động nhìn thấy biểu tượng phóng xạ rồi lùi thẳng ra sát tường.",
+      "locked_vietnamese": "Vừa mới mừng rỡ chưa được bao lâu, ngay khi thấy trên chiếc thùng thứ ba có vẽ chình ình biểu tượng phóng xạ màu huỳnh quang rõ mồn một, tôi liền chạy hết tốc lực ra tận góc phòng và ép sát lưng vào tường.",
+      "reference": "style-guide.md Mục 11 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 1.2"
+    },
+    {
+      "jp_start_line": 44,
+      "jp_sentence": "　リストには注釈があり、「取り決め通り0933は魔王から得られる全てのモノに対し優先獲得権を持ち死体も例外ではない。しかしどうかアメリカのために身を捧げた英雄達は祖国に眠らせて欲しい」と書かれていた。これを承認すれば、魔王素材の総獲得量に色をつけてくれるらしい。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 2 câu rõ ràng của nguyên tác: câu 1 nêu phần chú thích trích dẫn nguyên văn thỏa thuận và lời thỉnh cầu phía Mỹ, câu 2 nêu quyền lợi cộng thêm tổng lượng nguyên liệu nếu chấp thuận.",
+      "locked_vietnamese": "Trong danh sách có ghi chú thích rằng: \"Theo đúng thỏa thuận, 0933 có quyền ưu tiên sở hữu đối với mọi thứ thu được từ Ma Vương và các thi thể cũng không ngoại lệ. Tuy nhiên, xin hãy để những anh hùng đã hy sinh thân mình cho nước Mỹ được yên nghỉ nơi quê nhà\". Nếu tôi chấp thuận điều này, họ sẽ cộng thêm phần ưu đãi vào tổng lượng nguyên liệu Ma Vương tôi được nhận."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "　魔王の頭に生えていた湾曲した二本角はムチャクチャ強度が高い。堅すぎて加工は現実的ではないらしい。勇者コンラッドの魔法剣でも跡をつけるのがやっとだ、と俺にはピンとこない表現で桁外れの強度が強調されていた。加工不能って訳じゃないけど、加工しようとすると現実的じゃない労力がかかる感じだ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu 3 có mệnh đề trích dẫn xen giữa câu cùng cụm định ngữ dài '俺にはピンとこない表現で'. Đưa nhận định chủ quan về cách diễn đạt khó hình dung ra mạch nhánh phải tự nhiên, giữ nguyên nhịp 4 câu của đoạn.",
+      "locked_vietnamese": "Cặp sừng cong mọc trên đầu Ma Vương có độ bền cao kinh khủng. Nghe nói chúng cứng đến mức việc gia công gần như không thực tế. Tài liệu còn nhấn mạnh độ cứng phi thường đó bằng câu 'ngay cả ma kiếm của dũng giả Conrad cũng chỉ đủ sức để lại vết xước', một cách diễn đạt mà tôi không hình dung ra nổi. Không hẳn là không thể gia công, nhưng có cảm giác muốn đụng vào sẽ tốn công sức đến mức phi thực tế.",
+      "reference": "style-guide.md Mục 11 (Đảo vế và nhánh phải hóa) | human-samples.md Mục 17A.3"
+    },
+    {
+      "jp_start_line": 180,
+      "jp_sentence": "　可視化されたへき開面が、幾何学的で整然とした、何かしらの法則に基づいて走っていたのだ。それは全く生物的ではない。むしろ工学的だ。それも極めて高度な。",
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 4 câu ngắn dồn dập cuối đoạn của nguyên tác để nhấn mạnh đặc tính phi sinh học và trình độ kỹ thuật cực cao của mặt cát khai.",
+      "locked_vietnamese": "Những mặt cát khai hiện rõ ra lại chạy dọc theo một quy luật nào đó đầy tính hình học và ngay ngắn. Chúng hoàn toàn không mang tính sinh học. Đúng hơn là mang tính kỹ thuật. Mà lại ở trình độ cực kỳ cao."
+    },
+    {
+      "jp_start_line": 222,
+      "jp_sentence": "　理由もなく、ただ殺すためだけに熱心に人類を殺す魔物は、グレムリン災害後から今に至るまで確認されていない。魔物は自らが生存し繁栄するために、結果的に人類と敵対する事が多いが、悪意ある侵略生物兵器か？　と言われると首を傾げるところだ。",
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu 1 đặt cụm định ngữ dài '理由もなく、ただ殺すためだけに熱心に人類を殺す' trước danh từ '魔物'. Chuyển sang cấu trúc nhánh phải tiếng Việt sau danh từ 'ma vật' để câu luận giải mạch lạc, đúng ngữ pháp.",
+      "locked_vietnamese": "Từ sau thảm họa Gremlin cho đến tận bây giờ, chưa từng ghi nhận loài ma vật nào không có lý do mà chỉ miệt mài giết người đơn thuần để giết. Để sinh tồn và phát triển giống loài, kết quả là ma vật thường rơi vào thế đối địch với nhân loại, nhưng bảo chúng là vũ khí sinh học xâm lược mang ác ý ư? Nghe vậy thì đúng là phải nghiêng đầu thắc mắc.",
+      "reference": "style-guide.md Mục 11 (Mệnh đề định ngữ đứng trước quá dài) | human-samples.md Mục 1.2"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_start_line": 26,
+      "jp_sentence": "「グレムリンのへき開面観察用の放射性物質だそうだ。えーと、主成分はセシウム137とストロンチウム90。使用済み核燃料の廃液をガラスと混ぜ合わせたガラス固化体で……？　あー……鉛とコンクリートで密閉されているから害は無いらしい。ほら荷物リストだ。自分で読め」",
+      "zero_padding_check": "Giữ nguyên ngữ khí vừa đọc vừa giải thích ngập ngừng ('Ừm...', 'À...') và câu chốt ngắn cộc lốc đặc trưng của Hiyori; không chêm thêm từ giải thích hay từ nối thừa.",
+      "plain_verb_check": "Dùng thuật ngữ khoa học phổ thông chính xác (vật liệu phóng xạ, mặt cát khai, Cesium-137, Strontium-90, khối thủy tinh hóa, bịt kín bằng chì và bê tông), tránh từ Hán-Việt tối nghĩa.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ công dụng quan sát mặt cát khai của Gremlin, thành phần chính, quy trình trộn dung dịch thải nhiên liệu hạt nhân đã qua sử dụng với thủy tinh thành khối thủy tinh hóa, lớp bọc chì và bê tông nên vô hại, và đưa danh sách hàng hóa bảo Kenshi tự đọc.",
+      "locked_vietnamese": "\"Nghe nói là vật liệu phóng xạ dùng để quan sát mặt cát khai của Gremlin. Ừm, thành phần chính là Cesium-137 và Strontium-90. Nó là khối thủy tinh hóa làm từ dung dịch thải của nhiên liệu hạt nhân đã qua sử dụng trộn lẫn với thủy tinh thì phải...? À... Vì được bịt kín bằng chì và bê tông nên nghe bảo là vô hại. Này, danh sách hàng hóa đây. Tự đọc đi.\""
+    },
+    {
+      "jp_start_line": 164,
+      "jp_sentence": "　グレムリンや魔石の多層構造加工は俺の得意技だ。しかし、魔物の中にはこの多層構造グレムリンを生まれつき持っている種族がいる。有名なのはドラゴン（野良）で、アメリカでは天然の多層構造グレムリンは竜Dragon炉Reactorグレムリンと呼ばれ珍重されている。",
+      "zero_padding_check": "Không thêm từ đệm hay giải thích dài dòng cho chi tiết '(野良)'; giữ nguyên cấu trúc 3 câu rõ ràng.",
+      "plain_verb_check": "Dùng từ mộc mạc ('tuyệt chiêu sở trường', 'có sẵn từ khi sinh ra', 'được quý trọng'), giữ đúng thuật ngữ 'Gremlin Lò Rồng (Dragon Reactor)' và 'rồng (hoang)'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đầy đủ ý gia công cấu trúc đa tầng là sở trường của tôi, có giống ma vật bẩm sinh đã mang Gremlin cấu trúc đa tầng, nổi tiếng nhất là rồng (hoang), và tại Mỹ dạng tự nhiên đó được gọi là Gremlin Lò Rồng (Dragon Reactor) và rất được quý trọng.",
+      "locked_vietnamese": "Gia công cấu trúc đa tầng cho Gremlin hay ma thạch vốn là sở trường của tôi. Tuy nhiên, trong số các loài ma vật có những giống loài bẩm sinh đã mang sẵn loại Gremlin cấu trúc đa tầng này. Nổi tiếng nhất là rồng (hoang), và ở Mỹ, Gremlin cấu trúc đa tầng tự nhiên được gọi là Gremlin Lò Rồng (Dragon Reactor) và rất được quý trọng."
+    },
+    {
+      "jp_start_line": 286,
+      "jp_sentence": "「ヒヨリの目じゃ細かい部分見えないだろ。顕微鏡使えば分かる……いや待てよこれ内部に正十二面体フラクタル構造あるな？　ここのとこそうだよな？　そうなってるよな？　構造の一つとして？　部品なのか……？」",
+      "zero_padding_check": "Giữ nguyên các câu hỏi dồn dập, ngắt quãng đúng khẩu khí sững sờ khi quan sát chi tiết kỹ thuật của Kenshi; không thêm thán từ sáo rỗng.",
+      "plain_verb_check": "Dùng khẩu ngữ mộc mạc tự nhiên của Kenshi khi nói với Hiyori ('mắt cô không thấy được đâu', 'khoan đã', 'chỗ này đúng thế mà', 'linh kiện à...?'), khóa đúng thuật ngữ 'cấu trúc fractal thập nhị diện đều'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "semantic_completeness_check": "Đủ ý mắt Hiyori không nhìn thấy phần chi tiết nhỏ, dùng kính hiển vi sẽ thấy, bất ngờ phát hiện bên trong có cấu trúc fractal thập nhị diện đều, tự hỏi xác nhận vị trí cấu trúc và liệu nó có phải một bộ phận linh kiện hay không.",
+      "locked_vietnamese": "\"Mắt Hiyori làm sao nhìn thấy mấy chỗ chi tiết nhỏ được. Dùng kính hiển vi là thấy... khoan đã, cái này bên trong có cấu trúc fractal thập nhị diện đều đúng không? Chỗ này đúng thế mà nhỉ? Đúng là nó xếp như thế mà nhỉ? Như một phần của cấu trúc ấy? Là linh kiện à...?\""
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

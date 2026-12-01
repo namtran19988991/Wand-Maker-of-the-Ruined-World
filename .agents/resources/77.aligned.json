@@ -1,0 +1,212 @@
+{
+  "chapter": "77",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "77　魔王グレムリン",
+      "vi_text": "# Chương 77: Gremlin Ma Vương"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "jp_text": "俺は風呂に入り身を清め、前日にたっぷり寝て頭をシャッキリさせ、作務衣さむえを着て、作業手袋をつけ、オクタメテオライトに祈祷を捧げ、工房の床に正座して魔王素材の到着を出迎えた。\n\nアメリカの国章が入ったでっけぇ箱を担いで入ってきたヒヨリがびくっとして、ちょっと引いた声を出す。\n\n「ど、どうしたお前……」\n\n「礼を尽くしてる」\n\n「そ、そうか。あと二箱ある。持ってくる」",
+      "vi_text": "Tôi tắm rửa sạch sẽ, hôm trước đã ngủ một giấc thật đẫy cho đầu óc tỉnh táo, rồi mặc bộ samue, đeo găng tay làm việc. Sau khi dâng lời cầu nguyện lên Oktameteorite, tôi ngồi ngay ngắn kiểu quỳ seiza trên sàn xưởng để nghênh đón nguyên liệu Ma Vương tới.\n\nHiyori vác một cái thùng to đùng có in quốc huy Mỹ bước vào, thấy vậy liền giật mình và lên tiếng với giọng hơi e dè.\n\n\"A-anh bị sao thế...\"\n\n\"Tôi đang tỏ lòng thành kính.\"\n\n\"V-vậy à. Còn hai thùng nữa. Tôi đi lấy nốt.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "jp_text": "合計三箱ってことですか！？　やったー！　魔王素材いっぱいだ！\n\nと喜んだのも束の間、俺は三箱目にバッチリデカデカと蛍光色の放射能標識が描いてあるのを見て全力で部屋の端まで退避して壁に張り付いた。\n\nおおおおおいッ！！　ヤベーもん家に運び込んでくるんじゃねーよ！\n\n「やばいやばいやばいって！　なんで核！？」\n\n「グレムリンのへき開面観察用の放射性物質だそうだ。えーと、主成分はセシウム137とストロンチウム90。使用済み核燃料の廃液をガラスと混ぜ合わせたガラス固化体で……？　あー……鉛とコンクリートで密閉されているから害は無いらしい。ほら荷物リストだ。自分で読め」",
+      "vi_text": "Nghĩa là tổng cộng có ba thùng luôn sao?! Tuyệt quá! Nhiều nguyên liệu Ma Vương thế!\n\nVừa mới mừng rỡ chưa được bao lâu, ngay khi thấy trên chiếc thùng thứ ba có vẽ chình ình biểu tượng phóng xạ màu huỳnh quang rõ mồn một, tôi liền chạy hết tốc lực ra tận góc phòng và ép sát lưng vào tường.\n\nNàààày!! Đừng có vác thứ nguy hiểm thế vào nhà tôi chứ!\n\n\"Nguy hiểm quá đi mất! Sao lại có đồ hạt nhân thế này?!\"\n\n\"Nghe nói là vật liệu phóng xạ dùng để quan sát mặt cát khai của Gremlin. Ừm, thành phần chính là Cesium-137 và Strontium-90. Nó là khối thủy tinh hóa làm từ dung dịch thải của nhiên liệu hạt nhân đã qua sử dụng trộn lẫn với thủy tinh thì phải...? À... Vì được bịt kín bằng chì và bê tông nên nghe bảo là vô hại. Này, danh sách hàng hóa đây. Tự đọc đi.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "jp_text": "「ええ？　ほんとに大丈夫なのか？」\n\n「いざとなったら治癒魔法で治してやる」\n\n荷物リストを俺に渡しながらサラッと言うヒヨリが無限に頼もしくて安心する。\n\n被曝すら治せる治癒魔法強すぎる。世界最強呪文かな？\n\n渡された荷物リストには魔王から採れた素材とその詳細、価値評価が長々と何ページにも渡り記されていた。原文は英語だが、ちゃんと同じ内容の日本語訳もついていて分かりやすい。",
+      "vi_text": "\"Hả? Thật sự không sao chứ?\"\n\n\"Nếu có chuyện gì thì tôi dùng ma pháp trị liệu chữa cho.\"\n\nVừa đưa danh sách hàng hóa cho tôi, Hiyori vừa nói tỉnh bơ như thế khiến tôi thấy cô ấy đáng tin cậy vô cùng và yên tâm hẳn.\n\nMa pháp trị liệu chữa được cả nhiễm phóng xạ mạnh quá vậy. Có khi là câu chú mạnh nhất thế giới không chừng?\n\nTrong danh sách hàng hóa được đưa có ghi dài dòng suốt nhiều trang về các nguyên liệu thu được từ Ma Vương cùng chi tiết và định giá của chúng. Bản gốc viết bằng tiếng Anh, nhưng có đính kèm đầy đủ bản dịch tiếng Nhật cùng nội dung nên rất dễ hiểu."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "jp_text": "リストでは例外的に「魔王に吸収されていた変異者ミュータントの死体」には価値評価がついていない。三箱の荷物にも死体は入っていなかった。\n\nリストには注釈があり、「取り決め通り0933は魔王から得られる全てのモノに対し優先獲得権を持ち死体も例外ではない。しかしどうかアメリカのために身を捧げた英雄達は祖国に眠らせて欲しい」と書かれていた。これを承認すれば、魔王素材の総獲得量に色をつけてくれるらしい。\n\nもちろんOKだ。アメリカの取り越し苦労で儲けてしまった。\n\n超越者は特異体質の人が多いから、倫理を無視すれば死体は非常に研究しがいのある素材なのだろう。理屈は分かる。\n\nでも要らないです。人体解剖とか怖いよ。",
+      "vi_text": "Trong danh sách, có một mục ngoại lệ là \"thi thể các người biến dị đã bị Ma Vương hấp thụ\" không được gắn mức định giá. Trong ba thùng hàng cũng không có thi thể nào.\n\nTrong danh sách có ghi chú thích rằng: \"Theo đúng thỏa thuận, 0933 có quyền ưu tiên sở hữu đối với mọi thứ thu được từ Ma Vương và các thi thể cũng không ngoại lệ. Tuy nhiên, xin hãy để những anh hùng đã hy sinh thân mình cho nước Mỹ được yên nghỉ nơi quê nhà\". Nếu tôi chấp thuận điều này, họ sẽ cộng thêm phần ưu đãi vào tổng lượng nguyên liệu Ma Vương tôi được nhận.\n\nTất nhiên là OK rồi. Nhờ phía Mỹ lo xa mà tôi lại hời thêm được một khoản.\n\nNgười siêu việt có nhiều người mang thể chất đặc biệt, nên nếu bỏ qua vấn đề đạo đức thì thi thể hẳn là loại nguyên liệu rất đáng để nghiên cứu. Về lý thì tôi hiểu.\n\nNhưng tôi không cần đâu. Giải phẫu thi thể người nghe sợ chết khiếp."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "jp_text": "俺が魔法杖職人じゃなくて魔法医とかだったら医学解剖？　みたいなヤツをしたのかも知れませんがね、職種が違うんで。\n\n魔王素材は全て核爆撃で被曝していたが、放射性物質による汚染は全て聖女の魔法によって完全に清められているので、そのあたりの心配は要らないらしい。\n\n魔王はダイダラボッチや大怪獣並の巨体で、全ての素材を日本に送るのは効率が悪い。だから今回送られてきた三箱の荷物は全体の一部に過ぎない。俺がどの素材が欲しいか実際に目で見て触り決めるためのサンプルだ。\n\n早速箱を開けて戦利品チェックに入る。待ちわびたぞこの時を。\n\n魔王から一番たくさん採れた素材は血液だった。",
+      "vi_text": "Nếu tôi là bác sĩ ma pháp chứ không phải thợ rèn trượng phép thì có lẽ cũng làm mấy chuyện kiểu giải phẫu y học? gì đó rồi, cơ mà khác nghề nên thôi.\n\nToàn bộ nguyên liệu Ma Vương đều đã nhiễm bức xạ từ vụ ném bom hạt nhân, nhưng nghe nói mọi ô nhiễm do chất phóng xạ đều đã được ma pháp của Thánh nữ thanh tẩy hoàn toàn rồi nên không cần lo lắng về khoản đó.\n\nMa Vương có thân xác khổng lồ ngang tầm Daidarabotchi hay đại quái thú, nên việc gửi toàn bộ nguyên liệu sang Nhật là không hiệu quả. Vì vậy, ba thùng hàng gửi tới lần này chỉ là một phần nhỏ trong tổng thể. Đó là mẫu thử để tôi tận mắt nhìn và chạm tay vào rồi quyết định xem mình muốn lấy nguyên liệu nào.\n\nTôi liền mở thùng ra và bắt đầu kiểm tra chiến lợi phẩm. Tôi đã mong chờ khoảnh khắc này lâu lắm rồi.\n\nNguyên liệu thu được nhiều nhất từ Ma Vương là máu."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "jp_text": "これはアンプルに封入され、氷と凍結魔法陣で冷やした見本がある。いかにも人外らしいドロリとした紫の血で、資料によれば80％が水分。18％が地球由来の固形成分で、2%がグレムリンとの事。\n\n魔王はドラゴンと同じように、体内の炉で融かしたグレムリンを血中に巡らせパワーアップしていたらしい。強い。\n\n血液にはあまり惹かれないが、記念としてアンプルをいくつか貰っておきたいな。\n\n血液の次に多く採れたのは骨で、こちらは地球の生き物と同様にカルシウムが主成分なのだが、未知の金属が混ざっている。アメリカの調査によれば、既知のいかなる金属とも一致しない新金属との事。\n\n骨に含有されているこの未知の金属はごく微量で、アメリカもまだ発見しただけで性質について全然分かっていない。",
+      "vi_text": "Món này có mẫu đựng trong ống ampoule, được làm lạnh bằng đá và ma pháp trận đóng băng. Đó là thứ máu màu tím sệt đặc trông rất phi nhân, theo tài liệu thì 80% là nước, 18% là thành phần chất rắn có nguồn gốc Trái Đất, và 2% là Gremlin.\n\nNghe nói Ma Vương cũng giống như rồng, làm tan chảy Gremlin trong lò bên trong cơ thể rồi dẫn đi khắp mạch máu để tăng sức mạnh. Mạnh thật.\n\nTôi không mấy hứng thú với máu, nhưng cũng muốn xin vài ống ampoule về làm kỷ niệm.\n\nLoại thu được nhiều thứ hai sau máu là xương, thành phần chính cũng là canxi giống sinh vật trên Trái Đất, nhưng lại có lẫn một kim loại chưa biết. Theo điều tra của phía Mỹ, đó là một kim loại mới không trùng khớp với bất kỳ kim loại nào đã biết.\n\nHàm lượng kim loại chưa biết chứa trong xương này cực kỳ nhỏ, phía Mỹ cũng chỉ mới phát hiện ra chứ chưa hiểu gì về tính chất của nó cả."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "jp_text": "これはとても興味ありますねぇ！　いっぱい欲しいぞ。\n\n魔王の骨を削り出して作った魔法杖とか、いかにもなファンタジー装備って感じでワクワクする。ガチ呪いの装備にもなりそうだけど。\n\n未知の金属成分も面白そうだ。魔法文字に使う合金とはまた別物らしい。何か特別な性質があるに違いない。魔法杖作りに使えそう。\n\n骨の次に多く採れたのは表皮。\n\nこちらは勇者パーティーがズタボロにしたので、保存状態が良い表皮はあまり無いとの事。",
+      "vi_text": "Cái này thú vị thật đấy! Tôi muốn lấy thật nhiều.\n\nNghe đến trượng phép gọt từ xương Ma Vương là đã thấy đậm chất trang bị fantasy rồi, phấn khích thật. Cơ mà cũng dễ thành trang bị bị nguyền rủa thứ thiệt lắm.\n\nThành phần kim loại chưa biết kia cũng có vẻ hay ho. Nghe bảo nó lại khác với loại hợp kim dùng cho ký tự ma pháp. Chắc chắn phải có tính chất đặc biệt nào đó. Có vẻ dùng để làm trượng phép được.\n\nLoại thu được nhiều tiếp theo sau xương là lớp biểu bì.\n\nThứ này bị nhóm dũng giả đánh cho tả tơi nên nghe nói số biểu bì còn giữ được tình trạng tốt không nhiều."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "jp_text": "ヒヨリの言った通りウネウネした黒い触手が絡まり合ったような感じで、手袋越しに触ってもヌラリとしていて気色悪い。キモいよこれ。えんがちょ！\n\nこのキモ表皮には魔法耐性があるらしい。ヒヨリ曰く、生きている時より段違いに耐性が落ちているが、それでも氷槍魔法ドゥ・ヴァアラー程度なら散らしてしまうぐらい防御性能が高いそうだ。簡単に切ったり潰したりできそうなブニブニ感触なのに物理強度もかなりのもの。\n\nでもキモいしな……\n\n見た目を気にしなければ強い防具を作れそうだけど、キモいから要らん。俺、防具職人じゃないし。\n\n血、骨、皮ときて、あと剥ぎ取り品は数量限定のレアドロップになる。",
+      "vi_text": "Đúng như Hiyori đã nói, trông nó cứ như đám xúc tu đen ngòm uốn éo quấn lấy nhau, chạm qua lớp găng tay vẫn thấy nhớt nháp đến phát ớn. Ghê quá đi mất. Tránh xui đi!\n\nNghe nói lớp biểu bì ghê rợn này có khả năng kháng ma pháp. Theo lời Hiyori thì sức kháng đã giảm sút hơn hẳn so với lúc nó còn sống, nhưng khả năng phòng ngự vẫn cao đến mức có thể làm tan tác được ma pháp cỡ Thương băng (Du Vaara). Cảm giác chạm vào bầy nhầy cứ như cắt hay bóp nát dễ ợt mà độ bền vật lý lại đáng nể ra phết.\n\nNhưng mà ghê quá...\n\nNếu không bận tâm đến ngoại hình thì có vẻ làm được giáp phòng ngự mạnh đấy, nhưng ghê quá nên tôi không lấy. Với lại tôi đâu phải thợ rèn giáp.\n\nSau máu, xương, da, phần nguyên liệu thu thập còn lại đều là đồ hiếm giới hạn số lượng."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "jp_text": "つまり、角、臓器、魔石、グレムリンだ。\n\n魔王の頭に生えていた湾曲した二本角はムチャクチャ強度が高い。堅すぎて加工は現実的ではないらしい。勇者コンラッドの魔法剣でも跡をつけるのがやっとだ、と俺にはピンとこない表現で桁外れの強度が強調されていた。加工不能って訳じゃないけど、加工しようとすると現実的じゃない労力がかかる感じだ。\n\n面白そうな素材ではある。でも実質加工できないんじゃなあ。\n\n新素材の加工法を探すのも職人の楽しみだが、二本しか採れなかった角は価値評価がバカ高く、角を手に入れると他の物が手に入らなくなる。\n\nまあ、魔王の角を加工したり強度の秘密を解き明かしたりすれば、凄まじい武具を作れる。戦闘関連だけではなく、工業、農業、あらゆる分野に役立ちそう。高評価の理由も分かる。",
+      "vi_text": "Cụ thể là sừng, nội tạng, ma thạch và Gremlin.\n\nCặp sừng cong mọc trên đầu Ma Vương có độ bền cao kinh khủng. Nghe nói chúng cứng đến mức việc gia công gần như không thực tế. Tài liệu còn nhấn mạnh độ cứng phi thường đó bằng câu 'ngay cả ma kiếm của dũng giả Conrad cũng chỉ đủ sức để lại vết xước', một cách diễn đạt mà tôi không hình dung ra nổi. Không hẳn là không thể gia công, nhưng có cảm giác muốn đụng vào sẽ tốn công sức đến mức phi thực tế.\n\nCũng là nguyên liệu có vẻ thú vị đấy. Nhưng thực tế mà không gia công được thì chịu rồi.\n\nTìm cách gia công nguyên liệu mới cũng là thú vui của người thợ, nhưng cặp sừng chỉ thu được có hai chiếc nên mức định giá cao ngất ngưởng, lấy sừng rồi là khỏi lấy được mấy thứ khác luôn.\n\nChà, nếu gia công được sừng Ma Vương hay giải mã được bí mật về độ cứng của nó thì sẽ tạo ra được vũ khí trang bị khủng khiếp. Không chỉ mảng chiến đấu, mà cả công nghiệp, nông nghiệp, mọi lĩnh vực đều có thể tận dụng được. Tôi cũng hiểu lý do nó được định giá cao."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "jp_text": "興味は惹かれるけど、素材優先入手権の多くを費やしてまで手に入れたいかと言われればそうでもない。もうちょっとお買い得な価値評価なら欲しかったけど、割に合わないな。\n\n臓器についてはごちゃごちゃっとしている。\n\n地球上の生物が持っていない臓器だらけで、何が何やら分からない。生物的役割が分かっているのはドラゴンが持っているのと似たグレムリン融解臓器ぐらいらしい。\n\n研究価値は高いが、俺はあんまり惹かれない。臓器の素材研究と活用は生物学とか医学畑の人に任せよう。\n\n魔石についてはバーゲンセール状態だった。",
+      "vi_text": "Thấy tò mò thật đấy, nhưng bảo có muốn tiêu phần lớn quyền ưu tiên nhận nguyên liệu chỉ để lấy nó không thì cũng không hẳn. Giá mà mức định giá hời hơn một chút thì tôi đã lấy rồi, nhưng thế này thì không bõ.\n\nVề phần nội tạng thì khá lộn xộn phức tạp.\n\nToàn là những cơ quan mà sinh vật trên Trái Đất không có, thành ra không hiểu cái nào vào cái nào. Nghe nói thứ duy nhất đã biết rõ vai trò sinh học chỉ có cơ quan làm tan chảy Gremlin giống với thứ mà rồng sở hữu.\n\nGiá trị nghiên cứu cao thật, nhưng tôi không mấy hứng thú. Chuyện nghiên cứu và ứng dụng nguyên liệu nội tạng cứ giao cho dân bên ngành sinh học hay y học vậy.\n\nCòn về ma thạch thì đúng là trạng thái bán hạ giá tràn lan luôn."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "jp_text": "なんと、魔王は88個もの魔石を吐き出したのである。\n\n魔石が貴重だという話はどこへ？\n\nアメリカが奪われた魔石は19個だったのだが、魔王は人類が発見していなかった魔石をアメリカ全土から収集していたらしい。\n\n魔石は全て未加工品で、大きさも色合いも輝きも多種多様。サンプルとして送られてきた20個の魔石と残り68個のカラーイラストを見ているだけでウキウキしてしまう。\n\n魔石で魔法杖作りてぇ～！　贅沢に一本の杖に三つぐらい魔石使えたりしちゃうぞ。",
+      "vi_text": "Không ngờ, Ma Vương đã nôn ra tới tận 88 viên ma thạch.\n\nChuyện bảo ma thạch quý hiếm bay đi đâu mất rồi?\n\nSố ma thạch nước Mỹ bị cướp chỉ là 19 viên, nhưng có vẻ Ma Vương đã thu thập cả những viên ma thạch mà nhân loại chưa phát hiện ra từ khắp nước Mỹ.\n\nTất cả ma thạch đều là hàng thô chưa gia công, kích thước, màu sắc lẫn độ lấp lánh đều đủ kiểu đa dạng. Chỉ cần nhìn 20 viên ma thạch gửi làm mẫu cùng hình minh họa màu của 68 viên còn lại thôi là lòng đã thấy háo hức rồi.\n\nMuốn làm trượng phép bằng ma thạch quá đi~! Còn có thể chơi sang dùng hẳn khoảng ba viên ma thạch cho một cây trượng luôn đấy."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "jp_text": "青い綺麗な魔石をヒヨリフィギュアに加工してもいいな。最高の無駄遣いだ。\n\nしかしその大量の魔石ですら、魔王レアドロップの目玉商品には負ける。\n\n嬉しい事に、魔王のグレムリンは消滅せず残ってくれた。\n\n魔王グレムリンの素材価値評価は文句無しの全素材トップ。\n\n色合いは甲類魔物異常の時に見た物と同じ漆黒。大きさは直径122mmの球体で、世界最大サイズを更新。しかも天然の二層構造になっている。",
+      "vi_text": "Đem viên ma thạch xanh đẹp mắt gia công thành mô hình Hiyori cũng hay đấy chứ. Đúng là sự lãng phí đỉnh cao.\n\nThế nhưng ngay cả đống ma thạch khổng lồ đó cũng phải chịu thua món hàng đinh trong loạt đồ hiếm của Ma Vương.\n\nThật đáng mừng là Gremlin của Ma Vương đã không tan biến mà còn nguyên vẹn.\n\nMức định giá nguyên liệu của Gremlin Ma Vương đứng đầu tuyệt đối trong tất cả các loại nguyên liệu.\n\nMàu sắc giống hệt loại đen tuyền từng thấy hồi xảy ra sự bất thường của ma vật hạng Giáp. Kích thước là hình cầu đường kính 122mm, phá kỷ lục kích thước lớn nhất thế giới. Hơn nữa nó lại có cấu trúc hai tầng tự nhiên."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "jp_text": "グレムリンや魔石の多層構造加工は俺の得意技だ。しかし、魔物の中にはこの多層構造グレムリンを生まれつき持っている種族がいる。有名なのはドラゴン（野良）で、アメリカでは天然の多層構造グレムリンは竜Dragon炉Reactorグレムリンと呼ばれ珍重されている。\n\n丙類魔物にも天然多層構造グレムリン持ち種族がいるから、グレムリンが多層構造であれば強大な魔物というわけではない。しかし、間違いなく使う魔法は強力になっている。\n\n世界最大グレムリンであり、天然の多層構造というだけでも凄いのに、魔王グレムリンにはまだ特異な特徴がある。\n\nへき開面がおかしいのだ。\n\nへき開面は結晶構造に見られる「割れやすい面」だ。グレムリンのへき開面は通常視認できないが、放射線に曝露させる事で退色しへき開面が一時的に可視化される。",
+      "vi_text": "Gia công cấu trúc đa tầng cho Gremlin hay ma thạch vốn là sở trường của tôi. Tuy nhiên, trong số các loài ma vật có những giống loài bẩm sinh đã mang sẵn loại Gremlin cấu trúc đa tầng này. Nổi tiếng nhất là rồng (hoang), và ở Mỹ, Gremlin cấu trúc đa tầng tự nhiên được gọi là Gremlin Lò Rồng (Dragon Reactor) và rất được quý trọng.\n\nNgay cả ma vật hạng Bính cũng có giống loài sở hữu Gremlin cấu trúc đa tầng tự nhiên, nên không phải cứ có Gremlin cấu trúc đa tầng là sẽ thành ma vật hùng mạnh. Tuy nhiên, chắc chắn ma pháp chúng sử dụng sẽ trở nên uy lực hơn.\n\nĐã là Gremlin lớn nhất thế giới lại còn mang cấu trúc đa tầng tự nhiên vốn đã ghê gớm rồi, vậy mà Gremlin Ma Vương vẫn còn một đặc điểm dị biệt nữa.\n\nMặt cát khai của nó rất kỳ lạ.\n\nMặt cát khai là \"mặt phẳng dễ vỡ\" thường thấy ở cấu trúc tinh thể. Bình thường không thể nhìn thấy mặt cát khai của Gremlin bằng mắt thường, nhưng khi cho phơi nhiễm phóng xạ, nó sẽ nhạt màu đi và làm các mặt cát khai hiện rõ tạm thời."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "jp_text": "魔王グレムリンに対しこのへき開面可視化処理を行ったところ、他のグレムリンや魔石では見られない特徴が判明した。\n\n可視化されたへき開面が、幾何学的で整然とした、何かしらの法則に基づいて走っていたのだ。それは全く生物的ではない。むしろ工学的だ。それも極めて高度な。\n\nアメリカはこれを根拠に、魔王グレムリンは知的生命体による人工物であると考えた。\n\n極論すれば侵略兵器だ。\n\n元々、グレムリンが侵略生物兵器であるという考えはあった。",
+      "vi_text": "Khi thực hiện xử lý hiện hình mặt cát khai này lên Gremlin Ma Vương, một đặc trưng chưa từng thấy ở các Gremlin hay ma thạch khác đã lộ diện.\n\nNhững mặt cát khai hiện rõ ra lại chạy dọc theo một quy luật nào đó đầy tính hình học và ngay ngắn. Chúng hoàn toàn không mang tính sinh học. Đúng hơn là mang tính kỹ thuật. Mà lại ở trình độ cực kỳ cao.\n\nDựa trên căn cứ này, phía Mỹ nhận định Gremlin Ma Vương là tạo vật nhân tạo do một sinh thể có trí tuệ chế tạo ra.\n\nNói thẳng ra thì là vũ khí xâm lược.\n\nVốn dĩ trước đây cũng từng có giả thuyết cho rằng Gremlin là vũ khí sinh học xâm lược."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "jp_text": "日本にあった考えだし、アメリカにもあった。たぶん、世界中のどこでも提唱された説だろう。\n\n人類はグレムリン災害によって電気を失い、溢れ出す魔物によって壊滅的被害を被った。\n\nこれを災害ではなく侵略だと捉える考え方は、おおいに説得力がある。\n\nシャンタク座流星群が地球に降らせた魔石が生物兵器による侵略の第一波であり、胞子の種となってグレムリンを拡散。人類の電気技術を破壊し尽くす。\n\n魔物によって更に人類に追い打ちをかけた後、侵略の最終段階として魔王が魔石を回収し、超越者たちを取り込み、人類の抵抗手段を奪いトドメを刺す……まあ、概ね筋は通っているように聞こえる。",
+      "vi_text": "Ở Nhật cũng có suy nghĩ này, và ở Mỹ cũng thế. Có lẽ ở bất kỳ đâu trên thế giới cũng đều từng có người nêu ra giả thuyết đó.\n\nNhân loại đã đánh mất điện năng do thảm họa Gremlin, và phải gánh chịu thiệt hại mang tính hủy diệt bởi đám ma vật tràn lan.\n\nCách nhìn nhận đây là một cuộc xâm lược chứ không phải thiên tai nghe rất có sức thuyết phục.\n\nNhững viên ma thạch do Mưa sao băng chòm Shantak trút xuống Trái Đất là đợt tấn công đầu tiên của cuộc xâm lược bằng vũ khí sinh học, trở thành hạt giống bào tử phát tán Gremlin. Chúng phá hủy sạch sẽ công nghệ điện khí của nhân loại.\n\nSau khi dùng ma vật dồn ép nhân loại thêm bước nữa, ở giai đoạn cuối của cuộc xâm lược, Ma Vương sẽ thu hồi các ma thạch, hấp thụ những người siêu việt, tước đoạt phương tiện phản kháng của nhân loại rồi tung đòn kết liễu... ừm, nghe đại khái cũng có vẻ hợp lý đấy."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "jp_text": "しかし、グレムリンや魔王が侵略軍の生物兵器だというなら、しっくりこない面も多い。\n\nまず、魔物が人類に敵対的ではない。\n\nもちろん、縄張りから人類を追い出そうとする事はある。\n\n腹が減って人類を食べる事もある。\n\n人類に病気をバラ撒く事もある。",
+      "vi_text": "Thế nhưng, nếu bảo Gremlin và Ma Vương là vũ khí sinh học của quân xâm lược thì lại có rất nhiều điểm không khớp.\n\nTrước hết, ma vật không hề mang tính thù địch với nhân loại.\n\nTất nhiên, cũng có lúc chúng tìm cách đuổi con người ra khỏi lãnh địa của mình.\n\nCũng có lúc chúng đói bụng nên ăn thịt con người.\n\nCũng có lúc chúng phát tán dịch bệnh cho con người."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "jp_text": "人類を好んで食べる魔物だっている。\n\nしかし、それは地球の動物だって同じ事だ。何も魔物だけが特別人類に害を成しているわけではない。\n\n理由もなく、ただ殺すためだけに熱心に人類を殺す魔物は、グレムリン災害後から今に至るまで確認されていない。魔物は自らが生存し繁栄するために、結果的に人類と敵対する事が多いが、悪意ある侵略生物兵器か？　と言われると首を傾げるところだ。\n\n人類に敵対的な知的侵略者がいたとして、だ。\n\n本当に人類を皆殺しにしてお掃除したいなら、キノコパンデミックの原因になったキノコの魔物のような、致命的能力を持つ魔物をしこたま湧かせるだけでいい。キノコパンデミッククラスのバイオハザードが世界規模で三、四回連続して起これば、充分人類は死滅する。",
+      "vi_text": "Thậm chí có cả những loài ma vật thích ăn thịt người.\n\nThế nhưng, động vật trên Trái Đất cũng có khác gì đâu. Không phải chỉ riêng ma vật mới đặc biệt gây hại cho con người.\n\nTừ sau thảm họa Gremlin cho đến tận bây giờ, chưa từng ghi nhận loài ma vật nào không có lý do mà chỉ miệt mài giết người đơn thuần để giết. Để sinh tồn và phát triển giống loài, kết quả là ma vật thường rơi vào thế đối địch với nhân loại, nhưng bảo chúng là vũ khí sinh học xâm lược mang ác ý ư? Nghe vậy thì đúng là phải nghiêng đầu thắc mắc.\n\nGiả sử có một kẻ xâm lược có trí tuệ mang thù địch với nhân loại đi nữa.\n\nNếu thật sự muốn giết sạch để quét dọn nhân loại, chỉ cần cho sinh sôi hàng loạt loài ma vật mang năng lực chí mạng như con ma vật nấm từng gây ra đại dịch nấm là xong. Nếu thảm họa sinh học tầm cỡ đại dịch nấm xảy ra liên tiếp ba bốn lần trên quy mô toàn cầu thì nhân loại dư sức tuyệt chủng."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "jp_text": "でもそうはなっていない。\n\nできなかったのか、やらなかったのか、やるつもりがないのか。\n\nグレムリンにしても、電気技術を破壊し人類の文明を150年は後退させたが、逆に魔法技術を授けるプロメテウスにもなった。文明を滅ぼす生物破壊兵器としては効果が一貫していない。\n\n魔王だってそうだ。\n\n魔王が執拗に執着したのは魔石と超越者の吸収だ。普通の人間には見向きもしなかった。破壊のための破壊、殺戮のための殺戮も無かった。",
+      "vi_text": "Nhưng chuyện đó lại không xảy ra.\n\nLà không làm được, không làm, hay không có ý định làm đây.\n\nKể cả Gremlin cũng vậy, tuy đã phá hủy công nghệ điện khí khiến nền văn minh nhân loại thụt lùi 150 năm, nhưng ngược lại nó cũng trở thành vị Prometheus ban phát kỹ thuật ma pháp. Nếu là vũ khí sinh học hủy diệt dùng để tiêu diệt nền văn minh thì hiệu quả lại không nhất quán.\n\nNgay cả Ma Vương cũng thế.\n\nThứ mà Ma Vương bám riết không buông chỉ là hấp thụ ma thạch và người siêu việt. Nó không thèm liếc mắt tới người bình thường. Cũng không có chuyện phá hủy chỉ để phá hủy, hay tàn sát chỉ để tàn sát."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "jp_text": "魔石と超越者を失えば人類は途轍もなく厳しい状況になるから、結果的には人類を滅ぼす脅威には違いない。\n\nしかし、魔王は人類を滅ぼすのが目的だったのか？　と言われると、これも首を傾げてしまう。\n\n人類の反撃の鍵に成り得る魔石と超越者を全て潰しきってから改めて人類滅亡に邁進する予定だったのだ、という説もあるし、人類の敵だという論も理解はできるけれど。\n\n魔法生物の生態や体内構造はワケが分からない。\n\n魔王グレムリンの規則的幾何学へき開面も、人類目線で人工的に見えているだけで、単にそういう構造を持つように進化した（？）普通の生物という可能性だってある。",
+      "vi_text": "Nếu đánh mất ma thạch và người siêu việt, nhân loại sẽ rơi vào tình cảnh vô cùng ngặt nghèo, nên xét về kết quả thì chắc chắn nó là mối đe dọa hủy diệt nhân loại.\n\nThế nhưng, khi được hỏi liệu mục đích của Ma Vương có phải là tiêu diệt nhân loại hay không, thì câu này tôi cũng thấy ngờ ngợ.\n\nTuy cũng có giả thuyết cho rằng nó dự định xóa sạch toàn bộ ma thạch và người siêu việt vốn có thể trở thành chìa khóa phản công của nhân loại rồi mới dốc toàn lực tiêu diệt loài người, và tôi cũng hiểu được lập luận coi nó là kẻ thù của nhân loại.\n\nHệ sinh thái và cấu trúc cơ thể của sinh vật ma pháp đúng là không hiểu nổi.\n\nCả những mặt cát khai hình học đều đặn của Gremlin Ma Vương cũng vậy, biết đâu chỉ là dưới góc nhìn của con người thì thấy giống đồ nhân tạo, chứ thực chất nó cũng có khả năng chỉ là một sinh vật bình thường tiến hóa (?) để có cấu trúc như thế thôi."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "jp_text": "アメリカとしては、グレムリン災害や魔王は魔法文明による侵略だと考える派閥の声が強い。\n\n実際、魔王によって国土を散々に荒されたのだから恨み骨髄なのも無理はない。\n\nしかし諸々の奇妙な点があるため「魔法文明は侵略者である」との断定は避けられている。\n\n魔王グレムリンに添えられていたアメリカの資料には、長々と魔王グレムリンの価値や研究意義について書かれていたが、まとめると「魔王グレムリンは、魔法文明とは何なのかを突き止める手がかりに成り得る」という話だった。\n\n従って魔王グレムリンの素材評価値はエゲつなく高い。",
+      "vi_text": "Về phía Mỹ, tiếng nói của phe cho rằng thảm họa Gremlin và Ma Vương là cuộc xâm lược từ nền văn minh ma pháp đang chiếm ưu thế.\n\nThực tế thì lãnh thổ bị Ma Vương tàn phá tan hoang như thế, nên họ căm thù thấu xương cũng phải thôi.\n\nTuy nhiên, vì vẫn còn nhiều điểm kỳ lạ nên họ vẫn tránh khẳng định chắc nịch rằng \"nền văn minh ma pháp là kẻ xâm lược\".\n\nTrong tài liệu của Mỹ đính kèm theo Gremlin Ma Vương có viết dài dòng về giá trị cũng như ý nghĩa nghiên cứu của nó, nhưng tóm lại thì xoay quanh chuyện \"Gremlin Ma Vương có thể trở thành manh mối để tìm ra bản chất của nền văn minh ma pháp\".\n\nDo đó, điểm định giá nguyên liệu của Gremlin Ma Vương cao một cách kinh khủng."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "jp_text": "グレムリンとしての評価以上に、研究価値が高すぎるのだ。\n\n俺はアメリカがつけてくれたグレムリンへき開面可視化装置を使い、実際に自分の目で魔王グレムリンをチェックしてみた。\n\nすると、漆黒の色が透明に変わり、幾何学的に内外に細かく走るへき開面が露わになる。\n\n「ほー。これは確かに……人工物っぽいよな。人工的にコレが作られたとしたら……うーん……」\n\n「そんなに人工物っぽいか？　ヒビだらけのようにしか見えないが」",
+      "vi_text": "Vượt trên cả giá trị của một viên Gremlin, giá trị nghiên cứu của nó quá cao.\n\nTôi dùng thiết bị hiện hình mặt cát khai Gremlin mà phía Mỹ gửi kèm, tự mình tận mắt kiểm tra thử Gremlin Ma Vương.\n\nNgay lập tức, màu đen tuyền chuyển thành trong suốt, làm lộ ra những mặt cát khai chạy chằng chịt đầy tính hình học cả bên trong lẫn bên ngoài.\n\n\"Hồ. Cái này đúng là... giống đồ nhân tạo thật đấy nhỉ. Nếu thứ này được tạo ra một cách nhân tạo thì... ừm...\"\n\n\"Trông giống đồ nhân tạo đến thế cơ à? Tôi chỉ thấy như toàn vết nứt thôi mà.\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "jp_text": "「ヒヨリの目じゃ細かい部分見えないだろ。顕微鏡使えば分かる……いや待てよこれ内部に正十二面体フラクタル構造あるな？　ここのとこそうだよな？　そうなってるよな？　構造の一つとして？　部品なのか……？」\n\n魔王グレムリンを色々な角度から覗き込んで観察すると、見れば見るほど面白い。\n\nへき開面可視化効果は一時間ほどで切れ、色が戻り元の黒色になってしまったが、俺の決断を固めるには充分な時間だった。\n\n俺はもう一度魔王素材リストを確認し、「魔王グレムリン」に大きくマルをつけた。\n\nそれだけで獲得権のほぼ全てを使ってしまったので、余りで血液アンプル三本と骨一本を貰って終了だ。",
+      "vi_text": "\"Mắt Hiyori làm sao nhìn thấy mấy chỗ chi tiết nhỏ được. Dùng kính hiển vi là thấy... khoan đã, cái này bên trong có cấu trúc fractal thập nhị diện đều đúng không? Chỗ này đúng thế mà nhỉ? Đúng là nó xếp như thế mà nhỉ? Như một phần của cấu trúc ấy? Là linh kiện à...?\"\n\nNgó nghiêng quan sát Gremlin Ma Vương từ đủ mọi góc độ, càng nhìn lại càng thấy thú vị.\n\nHiệu ứng hiện hình mặt cát khai hết tác dụng sau khoảng một tiếng, màu sắc trở lại thành màu đen như ban đầu, nhưng chừng đó thời gian đã quá đủ để tôi chốt hạ quyết định của mình.\n\nTôi xem lại danh sách nguyên liệu Ma Vương thêm một lần nữa, rồi khoanh tròn thật to vào mục \"Gremlin Ma Vương\".\n\nChỉ riêng món đó đã ngốn gần hết sạch quyền ưu tiên rồi, nên phần dư ra tôi lấy thêm ba ống ampoule máu với một khúc xương là xong xuôi."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "jp_text": "魔石は魅力的だ。骨ももっと欲しい。欲を言えば角だって欲しい。\n\nしかし、魔王グレムリンが欲しすぎる。他の全てを投げうっても手に入れる価値が、魔王グレムリンにはある。\n\nアメリカは魔法文明の謎に迫る側面から大きな価値を見出しているようだが、俺目線だと魔法杖製造に応用するための価値だって抜群だ。\n\n魔王グレムリンを分解解析すれば、魔法的意味を持つ幾何学構造が大量に新発見できるだろう。へき開面が正十二面体フラクタル構造を成していたのはどう考えても偶然ではあり得ない。俺が今見て分かったのがフラクタルだけで、他にももっと幾何学構造が隠れていると考えるのが妥当だ。\n\n魔王グレムリンの構造には、間違いなく全て魔法的意味がある。魔法杖製造に転用できるであろう技術や理論の宝庫だ。",
+      "vi_text": "Ma thạch đúng là hấp dẫn thật. Xương tôi cũng muốn lấy thêm. Nếu được đòi hỏi thì sừng tôi cũng muốn có.\n\nThế nhưng, tôi quá muốn có Gremlin Ma Vương. Gremlin Ma Vương đáng giá đến mức bỏ hết mọi thứ khác để đổi lấy.\n\nPhía Mỹ dường như nhìn nhận giá trị to lớn ở khía cạnh tiếp cận bí ẩn của nền văn minh ma pháp, nhưng dưới góc nhìn của tôi thì giá trị để ứng dụng vào việc chế tạo trượng phép cũng xuất sắc không kém.\n\nNếu tháo tách và phân tích Gremlin Ma Vương, hẳn sẽ phát hiện mới được hàng loạt cấu trúc hình học mang ý nghĩa ma pháp. Việc mặt cát khai tạo thành cấu trúc fractal thập nhị diện đều nghĩ kiểu gì cũng không thể là ngẫu nhiên được. Thứ tôi vừa nhìn thấy và nhận ra mới chỉ là cấu trúc fractal thôi, nghĩ rằng bên trong vẫn còn ẩn giấu nhiều cấu trúc hình học khác nữa là hoàn toàn hợp lý.\n\nMọi cấu trúc của Gremlin Ma Vương chắc chắn đều mang ý nghĩa ma pháp. Đó là cả một kho tàng công nghệ và lý thuyết có thể chuyển dụng vào việc chế tạo trượng phép."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "jp_text": "「よーし。ヒヨリ、マルつけた素材以外は全部アメリカに返してくれ」\n\n「もう？　もっと吟味した方がいいんじゃないか」\n\n「何日悩んだって結論変わんねぇよ」\n\n作業机に置いた魔王グレムリンを前に腕が鳴る。\n\nまずはじっくり観察して、スケッチして、非破壊検査で採れるだけのデータを取ろう。",
+      "vi_text": "\"Được rồi. Hiyori, trừ mấy thứ đã khoanh tròn ra thì gửi trả hết cho phía Mỹ giúp tôi nhé.\"\n\n\"Nhanh vậy à? Anh không nên cân nhắc kỹ thêm chút nữa sao?\"\n\n\"Có đắn đo mấy ngày đi nữa thì kết luận cũng không đổi đâu.\"\n\nĐứng trước Gremlin Ma Vương đặt trên bàn làm việc, tay chân tôi rạo rực muốn bắt tay vào làm.\n\nTrước tiên cứ quan sát thật kỹ, vẽ phác thảo, rồi thu thập tối đa dữ liệu có thể lấy bằng phương pháp kiểm tra không phá hủy."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 253,
+      "jp_text": "そうしたらへき開面に沿って魔王グレムリンを幾何学パーツ毎に分解する。\n\n恐らく、総部品点数は50万～100万点といったところだろう。\n\nパーツを壊さず全てバラすには半年はかかりそうだ。\n\nしかし、その価値がある。間違いなくある。\n\nこれは言わばリバースエンジニアリング。\n\n魔王グレムリンが魔法文明の人工物だというのならば、分解し、解析し、その素晴らしい技術を我が物としてくれよう……！",
+      "vi_text": "Sau đó sẽ tách rời Gremlin Ma Vương theo từng linh kiện hình học dọc theo các mặt cát khai.\n\nCó lẽ tổng số linh kiện rơi vào khoảng 500 nghìn đến 1 triệu chiếc.\n\nĐể tháo rời toàn bộ mà không làm hỏng linh kiện nào chắc phải mất tới nửa năm.\n\nThế nhưng, chuyện đó rất đáng. Chắc chắn là đáng.\n\nNói một cách ví von thì đây chính là kỹ thuật đảo ngược.\n\nNếu Gremlin Ma Vương là tạo vật nhân tạo của nền văn minh ma pháp, thì tôi sẽ tháo rời, phân tích và biến thứ công nghệ tuyệt vời đó thành của riêng mình...!"
+    }
+  ]
+}

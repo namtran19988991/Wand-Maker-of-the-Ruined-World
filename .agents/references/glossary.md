@@ -203,6 +203,7 @@
 | 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 | 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
+| 竜炉グレムリン | **Gremlin Lò Rồng (Dragon Reactor)** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |
 
 ---
 
@@ -268,6 +269,7 @@
 | 魔法石エビナ | **Đá ma pháp Ebina** | Cửa hàng / Đại lý | Đại lý bán buôn Gremlin quy mô lớn tại chợ đầu mối trung ương quận Minato do Ebina Akinori làm chủ. |
 | 黒船 | **Tàu Đen** | Tàu hơi nước / Phái đoàn | Những con tàu hơi nước của phái đoàn Mỹ vượt Thái Bình Dương cập cảng Nhật Bản. |
 | アメリカ臨時政府 | **Chính phủ lâm thời Mỹ** | Chính phủ lưu vong | Chính phủ lâm thời của người sống sót Mỹ đặt tại Cuba sau khi lục địa Mỹ bị Ma Vương chiếm đóng. |
+| 勇者パーティー | **Nhóm dũng giả** | Đội ngũ chiến đấu | Đội bốn người siêu việt do Conrad Williams làm đội trưởng gồm Conrad, Glenn, Thánh nữ Rushe và Lam Phù Thủy đã trực tiếp tiêu diệt Ma Vương. |
 
 ---
 

@@ -1,0 +1,168 @@
+{
+  "agent": "novel-editor",
+  "chapter": 77,
+  "aligned_sha256": "49cd9e0d24938e9ca78d1dd99e92a9c2afa6902c4706938aec45ab8349e5de26",
+  "summary": "Bản dịch Chương 77 bám sát nội dung và ngữ khí nguyên tác, giữ chuẩn thuật ngữ và danh xưng; tuy nhiên còn một số lỗi kết hợp từ gượng, dịch bám cấu trúc danh từ hóa/định ngữ dài tiếng Nhật, lặp liên từ gãy logic ('Tuy..., và...') và vài chỗ bồi từ làm tăng dung lượng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 29,
+      "current_text": "Ma pháp trị liệu chữa được cả nhiễm phóng xạ mạnh quá vậy. Có khi là câu chú mạnh nhất thế giới không chừng?",
+      "proposed_text": "Ma pháp trị liệu chữa được cả nhiễm phóng xạ thì mạnh quá rồi. Là câu chú mạnh nhất thế giới chăng?",
+      "reason": "Lược bỏ cấu trúc phỏng đoán kép 'Có khi... không chừng' vốn chỉ tương ứng một đuôi '～かな？' trong bản gốc và thêm từ nối 'thì' để câu đầu không bị đè nặng bởi cụm định ngữ dài.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 65,
+      "current_text": "Nghe đến trượng phép gọt từ xương Ma Vương là đã thấy đậm chất trang bị fantasy rồi, phấn khích thật. Cơ mà cũng dễ thành trang bị bị nguyền rủa thứ thiệt lắm.",
+      "proposed_text": "Trượng phép gọt từ xương Ma Vương đúng kiểu trang bị fantasy luôn, phấn khích thật. Cơ mà cũng dễ thành trang bị nguyền rủa thứ thiệt lắm.",
+      "reason": "Sửa lỗi lặp liền hai chữ 'bị bị' trong 'trang bị bị nguyền rủa' và lược cụm 'Nghe đến' không có trong bản gốc để câu giữ đúng nhịp liên tưởng trực tiếp của '～とか'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 75,
+      "current_text": "Cảm giác chạm vào bầy nhầy cứ như cắt hay bóp nát dễ ợt mà độ bền vật lý lại đáng nể ra phết.",
+      "proposed_text": "Cảm giác chạm vào mềm nhũn tưởng như có thể cắt hay bóp nát dễ ợt, vậy mà độ bền vật lý lại đáng nể ra phết.",
+      "reason": "Từ tượng hình 'ブニブニ' chỉ độ mềm nhũn đàn hồi chứ không phải 'bầy nhầy' (lặp ý 'nhớt nháp' ở đoạn trước), đồng thời khôi phục thành phần khả năng 'có thể' của 'できそうな' bị lược sót gây thiếu hụt ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Khôi phục thành phần khả năng và chỉnh nghĩa từ)"
+    },
+    {
+      "id": 4,
+      "line_approx": 89,
+      "current_text": "Tìm cách gia công nguyên liệu mới cũng là thú vui của người thợ, nhưng cặp sừng chỉ thu được có hai chiếc nên mức định giá cao ngất ngưởng, lấy sừng rồi là khỏi lấy được mấy thứ khác luôn.",
+      "proposed_text": "Tìm cách gia công nguyên liệu mới cũng là thú vui của người thợ, nhưng sừng chỉ thu được có hai chiếc nên mức định giá cao ngất ngưởng, lấy sừng rồi là khỏi lấy được mấy thứ khác luôn.",
+      "reason": "Bỏ chữ 'cặp' trong 'cặp sừng chỉ thu được có hai chiếc' để tránh lặp ý thừa với 'chỉ thu được có hai chiếc' và khớp đúng cụm gốc '二本しか採れなかった角'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 101,
+      "current_text": "Còn về ma thạch thì đúng là trạng thái bán hạ giá tràn lan luôn.",
+      "proposed_text": "Còn về ma thạch thì đúng kiểu đại hạ giá luôn.",
+      "reason": "Thoát lối dịch word-by-word '状態' thành 'trạng thái' gây khô cứng và cắt chữ 'tràn lan' tự thêm không có trong 'バーゲンセール状態だった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Thoát dịch word-by-word cụm danh từ hóa 'trạng thái')"
+    },
+    {
+      "id": 6,
+      "line_approx": 109,
+      "current_text": "Tất cả ma thạch đều là hàng thô chưa gia công, kích thước, màu sắc lẫn độ lấp lánh đều đủ kiểu đa dạng. Chỉ cần nhìn 20 viên ma thạch gửi làm mẫu cùng hình minh họa màu của 68 viên còn lại thôi là lòng đã thấy háo hức rồi.",
+      "proposed_text": "Tất cả ma thạch đều là hàng thô chưa gia công, kích thước, màu sắc lẫn độ lấp lánh đều đa dạng. Chỉ cần nhìn 20 viên ma thạch gửi làm mẫu cùng hình minh họa màu của 68 viên còn lại thôi là đã thấy háo hức rồi.",
+      "reason": "Gọt cụm lặp nghĩa 'đủ kiểu đa dạng' thành 'đa dạng' (ứng với '多種多様') và cắt chữ 'lòng' tự thêm không có trong câu gốc 'ウキウキしてしまう'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | human-samples.md Mục 17B.2 (Ví dụ: \"胸が熱くなる\" - Cắt chữ \"lòng\" tự thêm)"
+    },
+    {
+      "id": 7,
+      "line_approx": 115,
+      "current_text": "Thế nhưng ngay cả đống ma thạch khổng lồ đó cũng phải chịu thua món hàng đinh trong loạt đồ hiếm của Ma Vương.",
+      "proposed_text": "Thế nhưng ngay cả đống ma thạch nhiều như vậy cũng phải chịu thua món hàng đinh trong loạt đồ hiếm của Ma Vương.",
+      "reason": "Cụm '大量の魔石' nói về số lượng lớn (88 viên) chứ không phải kích thước lớn; đổi 'khổng lồ' thành 'nhiều như vậy' để tránh gây hiểu nhầm về cỡ viên ma thạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa lỗi dịch sai nghĩa số lượng thành kích thước)"
+    },
+    {
+      "id": 8,
+      "line_approx": 127,
+      "current_text": "Đã là Gremlin lớn nhất thế giới lại còn mang cấu trúc đa tầng tự nhiên vốn đã ghê gớm rồi, vậy mà Gremlin Ma Vương vẫn còn một đặc điểm dị biệt nữa.",
+      "proposed_text": "Chỉ riêng việc là Gremlin lớn nhất thế giới và mang cấu trúc đa tầng tự nhiên đã ghê gớm rồi, vậy mà Gremlin Ma Vương vẫn còn một đặc điểm dị biệt nữa.",
+      "reason": "Khắc phục lỗi trùng chữ 'đã' và thiếu danh từ hóa mệnh đề khiến 'vốn đã ghê gớm rồi' bị gắn nhầm vào 'cấu trúc đa tầng tự nhiên' thay vì cả sự việc ('というだけでも'), đồng thời bỏ chữ 'vốn' thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Làm rõ chủ ngữ mệnh đề và bỏ chữ 'vốn' thừa)"
+    },
+    {
+      "id": 9,
+      "line_approx": 135,
+      "current_text": "Những mặt cát khai hiện rõ ra lại chạy dọc theo một quy luật nào đó đầy tính hình học và ngay ngắn. Chúng hoàn toàn không mang tính sinh học. Đúng hơn là mang tính kỹ thuật. Mà lại ở trình độ cực kỳ cao.",
+      "proposed_text": "Những mặt cát khai hiện rõ lại chạy ngay ngắn theo một quy luật nào đó mang tính hình học. Chúng hoàn toàn không mang tính sinh học. Đúng hơn là mang tính kỹ thuật. Mà lại ở trình độ cực kỳ cao.",
+      "reason": "Sửa lỗi kết hợp từ gượng 'chạy dọc theo một quy luật' và 'quy luật... ngay ngắn' bằng cách đưa 'ngay ngắn' lên bổ nghĩa cho 'chạy' và thay 'dọc theo' bằng 'theo', đồng thời bỏ chữ 'ra' thừa sau 'hiện rõ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Chỉnh kết hợp từ 'chạy dọc theo quy luật')"
+    },
+    {
+      "id": 10,
+      "line_approx": 145,
+      "current_text": "Nhân loại đã đánh mất điện năng do thảm họa Gremlin, và phải gánh chịu thiệt hại mang tính hủy diệt bởi đám ma vật tràn lan.",
+      "proposed_text": "Nhân loại đã đánh mất điện năng do thảm họa Gremlin, và phải chịu thiệt hại thảm khốc vì đám ma vật tràn lan.",
+      "reason": "Tinh giản lối dịch máy 'mang tính hủy diệt bởi...' thành cụm từ trực tiếp tự nhiên hơn là 'thiệt hại thảm khốc vì...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Tinh giản cấu trúc 'mang tính...' và bị động thừa)"
+    },
+    {
+      "id": 11,
+      "line_approx": 155,
+      "current_text": "Trước hết, ma vật không hề mang tính thù địch với nhân loại.",
+      "proposed_text": "Trước hết, ma vật không hề thù địch với nhân loại.",
+      "reason": "Bỏ cấu trúc dịch máy 'mang tính + tính từ' ('敵対的ではない') để câu văn trần thuật gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh cấu trúc 'mang tính...')"
+    },
+    {
+      "id": 12,
+      "line_approx": 169,
+      "current_text": "Giả sử có một kẻ xâm lược có trí tuệ mang thù địch với nhân loại đi nữa.",
+      "proposed_text": "Cứ cho là có một kẻ xâm lược có trí tuệ thù địch với nhân loại đi.",
+      "reason": "Sửa lỗi kết hợp từ sai 'mang thù địch' thành 'thù địch' và thay 'Giả sử... đi nữa' (bị bỏ lửng vế chính) bằng 'Cứ cho là... đi' để giữ đúng nhịp đặt giả thiết dẫn sang đoạn sau của '～いたとして、だ。'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa kết hợp từ sai 'mang thù địch' và chỉnh nhịp câu giả thiết)"
+    },
+    {
+      "id": 13,
+      "line_approx": 177,
+      "current_text": "Kể cả Gremlin cũng vậy, tuy đã phá hủy công nghệ điện khí khiến nền văn minh nhân loại thụt lùi 150 năm, nhưng ngược lại nó cũng trở thành vị Prometheus ban phát kỹ thuật ma pháp. Nếu là vũ khí sinh học hủy diệt dùng để tiêu diệt nền văn minh thì hiệu quả lại không nhất quán.",
+      "proposed_text": "Kể cả Gremlin cũng vậy, tuy đã phá hủy công nghệ điện khí khiến nền văn minh nhân loại thụt lùi 150 năm, nhưng ngược lại nó cũng trở thành Prometheus ban phát kỹ thuật ma pháp. Nếu là vũ khí sinh học hủy diệt dùng để tiêu diệt nền văn minh thì hiệu quả lại không nhất quán.",
+      "reason": "Loại bỏ tiền tố 'vị' thêm thừa trước tên riêng 'Prometheus' ('プロメテウスにもなった').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh thêm tiền tố 'vị' thừa)"
+    },
+    {
+      "id": 14,
+      "line_approx": 187,
+      "current_text": "Tuy cũng có giả thuyết cho rằng nó dự định xóa sạch toàn bộ ma thạch và người siêu việt vốn có thể trở thành chìa khóa phản công của nhân loại rồi mới dốc toàn lực tiêu diệt loài người, và tôi cũng hiểu được lập luận coi nó là kẻ thù của nhân loại.",
+      "proposed_text": "Đúng là cũng có giả thuyết cho rằng nó dự định xóa sạch toàn bộ ma thạch và người siêu việt có thể trở thành chìa khóa phản công của nhân loại rồi mới dốc toàn lực tiêu diệt loài người, và tôi cũng hiểu được lập luận coi nó là kẻ thù của nhân loại đấy.",
+      "reason": "Sửa cặp liên từ sai ngữ pháp 'Tuy..., và...' (vốn do bám đuôi '～もあるし、～も…けれど') bằng cấu trúc 'Đúng là..., và... đấy', đồng thời bỏ chữ 'vốn' tự thêm trước 'có thể trở thành'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Sửa cặp liên từ sai logic 'Tuy..., và...' và bỏ 'vốn' thừa)"
+    },
+    {
+      "id": 15,
+      "line_approx": 193,
+      "current_text": "Về phía Mỹ, tiếng nói của phe cho rằng thảm họa Gremlin và Ma Vương là cuộc xâm lược từ nền văn minh ma pháp đang chiếm ưu thế.",
+      "proposed_text": "Về phía Mỹ, tiếng nói đang chiếm ưu thế thuộc về phe cho rằng thảm họa Gremlin và Ma Vương là cuộc xâm lược từ nền văn minh ma pháp.",
+      "reason": "Đưa vị ngữ 'đang chiếm ưu thế' lên ngay sau 'tiếng nói' để tránh bị hiểu nhầm là bổ nghĩa cho 'nền văn minh ma pháp' ở cuối câu do mệnh đề định ngữ đứng trước quá dài.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đưa vị ngữ chính lên trước mệnh đề định ngữ dài)"
+    },
+    {
+      "id": 16,
+      "line_approx": 207,
+      "current_text": "Ngay lập tức, màu đen tuyền chuyển thành trong suốt, làm lộ ra những mặt cát khai chạy chằng chịt đầy tính hình học cả bên trong lẫn bên ngoài.",
+      "proposed_text": "Thế rồi, màu đen tuyền chuyển thành trong suốt, làm lộ ra những mặt cát khai chạy dày đặc đầy tính hình học cả bên trong lẫn bên ngoài.",
+      "reason": "Đổi 'chạy chằng chịt' (mang nghĩa rối rắm, lộn xộn) thành 'chạy dày đặc' để khớp với '細かく走る' và tính hình học trật tự của các mặt cát khai, đồng thời trả từ nối 'すると' về 'Thế rồi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Chỉnh nghĩa từ 'chằng chịt' và từ nối 'すると')"
+    },
+    {
+      "id": 17,
+      "line_approx": 229,
+      "current_text": "Nếu tháo tách và phân tích Gremlin Ma Vương, hẳn sẽ phát hiện mới được hàng loạt cấu trúc hình học mang ý nghĩa ma pháp. Việc mặt cát khai tạo thành cấu trúc fractal thập nhị diện đều nghĩ kiểu gì cũng không thể là ngẫu nhiên được. Thứ tôi vừa nhìn thấy và nhận ra mới chỉ là cấu trúc fractal thôi, nghĩ rằng bên trong vẫn còn ẩn giấu nhiều cấu trúc hình học khác nữa là hoàn toàn hợp lý.",
+      "proposed_text": "Nếu tháo tách và phân tích Gremlin Ma Vương, hẳn sẽ phát hiện ra hàng loạt cấu trúc hình học mới mang ý nghĩa ma pháp. Việc mặt cát khai tạo thành cấu trúc fractal thập nhị diện đều nghĩ kiểu gì cũng không thể là ngẫu nhiên được. Thứ tôi vừa nhìn thấy và nhận ra mới chỉ là cấu trúc fractal thôi, nên hoàn toàn có cơ sở để cho rằng bên trong vẫn còn ẩn giấu nhiều cấu trúc hình học khác nữa.",
+      "reason": "Sửa cụm dịch bám '新発見できる' thành 'phát hiện ra... mới' tự nhiên trong tiếng Việt, đồng thời gỡ thế lơ lửng của vế danh từ hóa nhánh trái '...と考えるのが妥当だ' ở câu cuối.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 19.3 (Ví dụ: \"人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ\" - Thoát dịch word-by-word và nối mạch mệnh đề nhận thức)"
+    },
+    {
+      "id": 18,
+      "line_approx": 231,
+      "current_text": "Mọi cấu trúc của Gremlin Ma Vương chắc chắn đều mang ý nghĩa ma pháp. Đó là cả một kho tàng công nghệ và lý thuyết có thể chuyển dụng vào việc chế tạo trượng phép.",
+      "proposed_text": "Mọi cấu trúc của Gremlin Ma Vương chắc chắn đều mang ý nghĩa ma pháp. Đó là cả một kho tàng công nghệ và lý thuyết có thể ứng dụng vào việc chế tạo trượng phép.",
+      "reason": "Thay từ ghép Hán-Nhật lạ tai 'chuyển dụng' ('転用') bằng từ phổ thông 'ứng dụng' đúng ngữ cảnh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Tránh dùng từ ghép Hán-Nhật 'chuyển dụng')"
+    },
+    {
+      "id": 19,
+      "line_approx": 239,
+      "current_text": "Đứng trước Gremlin Ma Vương đặt trên bàn làm việc, tay chân tôi rạo rực muốn bắt tay vào làm.",
+      "proposed_text": "Đứng trước Gremlin Ma Vương đặt trên bàn làm việc, hai tay tôi đã ngứa nghề rồi.",
+      "reason": "Bỏ chữ 'chân' thừa ('腕' chỉ là tay) và phần giải nghĩa 'muốn bắt tay vào làm' làm tỷ lệ dung lượng đoạn vượt trần 0.88; dùng 'hai tay tôi đã ngứa nghề rồi' gọn sát thành ngữ '腕が鳴る'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 20,
+      "line_approx": 243,
+      "current_text": "Sau đó sẽ tách rời Gremlin Ma Vương theo từng linh kiện hình học dọc theo các mặt cát khai.",
+      "proposed_text": "Sau đó tôi sẽ tháo rời Gremlin Ma Vương thành từng linh kiện hình học dọc theo các mặt cát khai.",
+      "reason": "Tránh lặp giới từ 'theo... dọc theo...' ('theo từng linh kiện... dọc theo các mặt cát khai') và bổ sung chủ ngữ 'tôi' cho rõ mạch tự sự nối tiếp từ đoạn trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | style-guide.md Mục 11 (Tránh lặp giới từ 'theo... dọc theo...' và bổ sung chủ ngữ rõ ràng)"
+    }
+  ]
+}

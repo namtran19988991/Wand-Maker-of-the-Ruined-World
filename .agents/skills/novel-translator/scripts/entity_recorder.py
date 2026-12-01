@@ -339,7 +339,7 @@ def main():
 
     # 4. Search parser
     search_parser = subparsers.add_parser("search", help="Tra cứu nhanh thực thể trong database (characters, relationships, glossary)")
-    search_parser.add_argument("query", help="Từ khóa tiếng Nhật hoặc tiếng Việt cần tra cứu")
+    search_parser.add_argument("queries", nargs="+", help="Một hoặc nhiều từ khóa tiếng Nhật hoặc tiếng Việt cần tra cứu")
 
     args = parser.parse_args()
     if not args.command:
@@ -362,7 +362,8 @@ def main():
                 sys.exit(1)
             success = add_glossary(workspace, args.cat, args.jp, args.vi, args.type, args.desc)
     elif args.command == "search":
-        success = search_entities(workspace, args.query)
+        results = [search_entities(workspace, q) for q in args.queries]
+        success = any(results)
     else:
         success = False
 

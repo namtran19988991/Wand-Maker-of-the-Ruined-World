@@ -1,6 +1,6 @@
 # Sổ tay công cụ dịch và biên tập
 
-Chạy lệnh từ gốc workspace. Dùng Python 3.10 trở lên và thư viện chuẩn. Lưu văn bản bằng UTF-8, ưu tiên không BOM. Các ví dụ dùng `python -B`. Kiểm tra bằng `python --version`, hoặc `py -3 --version` trên Windows. Nếu lệnh trỏ tới Windows Store hoặc không chạy, dùng một Python đã cài và xác nhận phiên bản. Trong PowerShell, gọi đường dẫn đầy đủ bằng `& 'C:/…/python.exe' -B ...`. Trong Codex, có thể tìm runtime cục bộ dưới `$env:USERPROFILE/.cache/codex-runtimes/` nếu thư mục có sẵn. Cần quyền ghi vào `.agents/resources/` và gốc workspace để hoàn tất dịch. Nếu quyền hoặc runtime thiếu, dùng cơ chế cấp quyền của môi trường hoặc báo đúng bước chưa chạy được.
+Chạy lệnh từ gốc workspace. Dùng Python 3.9 trở lên và thư viện chuẩn. Lưu văn bản bằng UTF-8, ưu tiên không BOM. Các ví dụ dùng `python -B`. Kiểm tra bằng `python --version`, hoặc `py -3 --version` trên Windows. Nếu lệnh trỏ tới Windows Store hoặc không chạy, dùng một Python đã cài và xác nhận phiên bản. Trong PowerShell, gọi đường dẫn đầy đủ bằng `& 'C:/…/python.exe' -B ...`. Cần quyền ghi vào `.agents/resources/` và gốc workspace để hoàn tất dịch. Nếu quyền hoặc runtime thiếu, dùng cơ chế cấp quyền của môi trường hoặc báo đúng bước chưa chạy được.
 
 ## Dịch và tra cứu
 
@@ -8,10 +8,10 @@ Thay `[số]` bằng số chương. Đường dẫn gốc của các công cụ 
 
 | Công cụ | Đối số thường dùng | Ai dùng |
 |---|---|---|
-| `context_matcher.py` | `.agents/resources/[số]_jp.txt` | Người dịch |
+| `context_matcher.py` | `.agents/resources/[số]_jp.txt`. Hiện nhân vật, xưng hô, thuật ngữ và toàn bộ nhóm bẫy khớp (tối đa 3 dòng JP đầu/mục). | Người dịch |
 | `style_extractor.py` | `--phase preflight`, `--phase audit`, `--technique 1.2 2.1`, `--list`, `5 8 9` | Người dịch và BTV |
 | `sample_extractor.py` | `--list`, nhóm như `1 5 --syntax`, `-s 4 17A.2 21.1 --syntax`, `-r`, `--audit` | BTV dùng `--audit`, `-r` hoặc `-s ... --syntax` |
-| `trap_scanner.py` | `.agents/resources/[số]_jp.txt`. Hiện các dòng JP khớp cho từng nhóm bẫy. | Người dịch |
+| `trap_scanner.py` | `.agents/resources/[số]_jp.txt`. Hiện toàn bộ dòng JP khớp (trích đoạn ngắn; thêm `--phrase <cụm...>` để lọc bẫy, `--full` để xem cả dòng). | Người dịch |
 | `preflight_validator.py` | `.agents/resources/[số].preflight.json`. Thêm `--legacy` để đọc hồ sơ cũ chưa ghi dòng JP. | Người dịch |
 | `aligner.py` | `.agents/resources/[số]_jp.txt [số].md [đường dẫn xuất JSON]`. Thêm `--check` để đối chiếu file đã có với hai đầu vào. | Người dịch |
 | `aligner.py --peek` | `[số] --block <id> --radius 3` hoặc `[số] --line <dòng VI>`. Bán kính tối đa 5. | Người dịch và BTV khi nghi lệch đoạn. CLI chỉ trả cửa sổ hẹp của nguồn JP và VI. |
@@ -35,7 +35,7 @@ python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --
 
 `search` dùng chung. Chỉ người dịch cập nhật thực thể. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú.
 
-Nếu cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. BTV chỉ dùng tra cứu này khi nghi thuật ngữ hoặc tên riêng lệch tiền lệ và `entity_recorder.py search` chưa đủ. Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
+Nếu cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Khi `glossary.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ theo tiền lệ của các chương gần nhất, không tự ý sửa mục cũ trong `glossary.md`, và thông báo rõ khi bàn giao kèm đề xuất cập nhật `glossary.md` để người dùng quyết định. BTV chỉ dùng tra cứu tiền lệ khi nghi thuật ngữ hoặc tên riêng lệch tiền lệ và `entity_recorder.py search` chưa đủ (hoặc khi nghi ngờ mục trong `glossary.md` khác với tiền lệ chương gần nhất). Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
 
 ## Studio
 

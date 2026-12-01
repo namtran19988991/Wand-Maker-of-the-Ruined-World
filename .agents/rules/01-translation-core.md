@@ -32,11 +32,11 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 ## 2. Quy Chuẩn Dấu Câu & Ký Tự
 
-- **Hội thoại trực tiếp**: Bắt buộc đặt trong dấu ngoặc kép chuẩn `""`. **Tuyệt đối không dùng** dấu ngoặc vuông/ngoặc kép kiểu Nhật (`「」`).
+- **Hội thoại trực tiếp**: Bắt buộc đặt trong dấu ngoặc kép chuẩn `""`. **Tuyệt đối không dùng** dấu ngoặc vuông/ngoặc kép kiểu Nhật (`「」`). Nếu một lượt thoại kéo dài qua nhiều đoạn văn (đoạn đầu mở `「` nhưng chưa đóng `」`, đoạn sau nối tiếp và đóng `」`), chỉ mở `"` từ đầu đoạn thoại đầu tiên và đóng `"` ở cuối đoạn khi lời thoại kết thúc (không đóng/mở lại ở các đoạn trung gian; chi tiết xem `style-guide.md` Mục 5).
 - **Dấu ba chấm**: Chuyển đổi toàn bộ `……` kiểu Nhật thành `...` chuẩn tiếng Việt.
 - **Dấu gạch ngang**. Dùng dấu phẩy, dấu chấm hoặc chấm lửng để thể hiện nhịp và chỗ ngắt của nguyên tác. Các ký tự “—”, “―”, “–” trong file chương là lỗi định dạng.
 - **Suy nghĩ hoặc độc thoại nội tâm**: Bắt buộc đặt trong dấu ngoặc đơn `()` (không lồng dấu ngoặc kép bên trong).
-- **Dấu `『』` định danh & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `.agents/references/style-guide.md`.
+- **Dấu `『』` định danh, thoại nhiều đoạn & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `.agents/references/style-guide.md`.
 
 ---
 
@@ -45,5 +45,5 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - Quy trình thực hiện theo [novel-translator](../skills/novel-translator/SKILL.md). Bản chương lưu ở gốc workspace dưới tên `[số].md` với tiêu đề `# Chương [số]: [Tên chương]`. Nguyên tác và các file tiền kiểm, căn chỉnh, audit lưu tại `.agents/resources/`.
 - Ghi file trước khi chạy kiểm định. Sửa lỗi cơ học và kiểm tra lại toàn file. Đối chiếu cảnh báo ngữ cảnh hoặc dung lượng với nguyên tác. Kết quả linter chỉ xác nhận các kiểm tra cơ học của lệnh đã chạy. Dùng [checklist](../skills/novel-translator/checklist.md) để xác nhận những mục cần đọc và đối chiếu.
 - BTV độc lập nhận file căn chỉnh hiện tại và ghi audit riêng. Chỉ dùng cửa sổ hẹp `aligner.py --peek` khi nghi lệch đoạn. Quyền áp dụng đề xuất thuộc về người dùng. Nếu chưa thực hiện được kiểm toán độc lập hoặc chưa mở được Studio, báo rõ trạng thái thực tế khi bàn giao.
-- Dùng các công cụ trong [sổ tay CLI](../references/tooling-guide.md) để tra cứu theo phạm vi cần thiết. Bảng kết quả của matcher hỗ trợ tra cứu. Đối chiếu nguyên tác và tiền lệ khi có trùng, thiếu hoặc xung đột. Trong công việc dịch và audit, chỉ đọc trực tiếp phần tham chiếu liên quan khi lệnh tra cứu gặp lỗi hoặc thiếu dữ liệu. Có thể đọc sổ tay công cụ, schema và rubric để thực hiện quy trình. Công việc bảo trì quy trình được kiểm tra mã và tài liệu liên quan.
+- Dùng các công cụ trong [sổ tay CLI](../references/tooling-guide.md) để tra cứu theo phạm vi cần thiết. Bảng kết quả của matcher hỗ trợ tra cứu. Đối chiếu nguyên tác và tiền lệ khi có trùng, thiếu hoặc xung đột. Nếu `glossary.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ theo tiền lệ của các chương gần nhất (không tự ý sửa đè mục cũ trong `glossary.md`), rồi thông báo rõ xung đột khi bàn giao kèm đề xuất cập nhật `glossary.md` để người dùng quyết định. Trong công việc dịch và audit, chỉ đọc trực tiếp phần tham chiếu liên quan khi lệnh tra cứu gặp lỗi hoặc thiếu dữ liệu. Có thể đọc sổ tay công cụ, schema và rubric để thực hiện quy trình. Công việc bảo trì quy trình được kiểm tra mã và tài liệu liên quan.
 - Bàn giao bằng liên kết đến bản dịch và đến audit hoặc Studio khi khả dụng. Báo kết quả kiểm định, các mục còn thiếu và lý do nếu phải tra tài liệu trực tiếp. Giữ nguyên văn chương và danh sách đề xuất đầy đủ trong các file tương ứng.

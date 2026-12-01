@@ -53,10 +53,11 @@ flowchart TD
      ```bash
      python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
      ```
-   - **Tiền lệ chuyển ngữ từ các chương trước (chỉ chạy khi `entity_recorder.py search` không có kết quả và nghi ngờ tên riêng/thuật ngữ dịch lệch chương trước):**
+   - **Tiền lệ chuyển ngữ từ các chương trước (chạy khi `entity_recorder.py search` không có kết quả, nghi ngờ tên riêng/thuật ngữ dịch lệch chương trước, hoặc nghi ngờ bản ghi trong `glossary.md` khác với tiền lệ các chương gần nhất):**
      ```powershell
      Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern "<cụm từ>" -Context 1,1
      ```
+     *(Nếu bản dịch đang áp dụng đúng tiền lệ các chương gần nhất nhưng khác `glossary.md`, giữ nguyên cách dùng theo các chương gần nhất, không ép sửa ngược về `glossary.md`, và có thể ghi chú ngắn trong `summary`).*
    *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua công cụ trao đổi của môi trường, không tự mở đọc tài liệu cấm).*
 
 4. **Đọc dữ liệu song ngữ:** Đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block hiện có, gồm Block #0 khi có tiêu đề đối chiếu. Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).

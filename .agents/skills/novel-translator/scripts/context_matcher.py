@@ -19,11 +19,11 @@ from pathlib import Path
 
 # Nạp module trap_scanner cùng thư mục
 try:
-    from trap_scanner import matching_source_lines, scan_chapter_traps
+    from trap_scanner import matching_source_lines, scan_chapter_traps, snippet_around_phrase
 except ImportError:
     script_dir = Path(__file__).resolve().parent
     sys.path.insert(0, str(script_dir))
-    from trap_scanner import matching_source_lines, scan_chapter_traps
+    from trap_scanner import matching_source_lines, scan_chapter_traps, snippet_around_phrase
 
 
 # Các từ chung chung, danh từ chung tránh bắt nhầm khi cắt ngắn
@@ -35,18 +35,27 @@ GENERIC_STOPWORDS = {
 
 PREFIX_CLEAN = r'^(?:故・|元・|大・|小・|第[0-9一二三四五六七八九十]+)'
 SUFFIX_CLEAN = r'(?:助教|教授|先生|組長|隊長|三曹|二曹|一曹|曹長|士長|閣下)$'
+HONORIFIC_SUFFIXES = ("ちゃん", "くん", "さん", "様", "さま", "先生", "教授", "どの", "殿", "先輩")
+TITLE_LIKE_KANJI = ("魔女", "魔法", "教授", "助教", "先生", "三曹", "大統領")
 
 
 def declared_names(name_cell: str) -> list[str]:
     return [
-        name for entry in re.split(r'[/()（）【】\[\]「」『』,，;；]', name_cell)
+        name for entry in re.split(r'[/()（）【】\[\]「」『』,，、;；]', name_cell)
         if (name := entry.strip(" *"))
     ]
 
 
+def bold_cell(value: str) -> str:
+    text = value.strip()
+    if len(text) >= 4 and text.startswith("**") and text.endswith("**"):
+        return text
+    return f"**{text}**"
+
+
 def source_cell(matches) -> str:
     return "<br>".join(
-        f"Dòng {line_no} `{phrase}` — {line.replace('|', '&#124;')}"
+        f"Dòng {line_no} `{phrase}` — {snippet_around_phrase(line, phrase).replace('|', '&#124;')}"
         for line_no, phrase, line in matches
     )
 
@@ -54,10 +63,10 @@ def source_cell(matches) -> str:
 def generate_hierarchical_variants(raw_entry: str) -> list:
     """
     Tự động sinh các biến thể tìm kiếm theo nguyên tắc Longest-to-Shortest Window
-    dựa trên các phân cách tự nhiên (dấu ngoặc, slash, dấu chấm giữa, trợ từ の, khoảng trắng)
+    dựa trên các phân cách tự nhiên (dấu ngoặc, slash, dấu phẩy, dấu chấm giữa, trợ từ の, khoảng trắng)
     mà không cần hardcode từ khóa theo bất kỳ bộ truyện hay thể loại nào.
     """
-    tokens = [p.strip() for p in re.split(r'[/()（）【】\[\]「」『』,，;；・]', raw_entry) if p.strip()]
+    tokens = [p.strip() for p in re.split(r'[/()（）【】\[\]「」『』,，、;；・]', raw_entry) if p.strip()]
     variants = []
     seen = set()
 
@@ -163,6 +172,21 @@ def detect_style_nuances(jp_text: str):
             ]
         })
 
+    # 3b. Phát hiện hội thoại kéo dài qua nhiều đoạn văn (Mục 5.4)
+    has_multiparagraph_dialogue = any(
+        line.strip().startswith("「") and line.strip().count("「") > line.strip().count("」")
+        for line in jp_text.splitlines()
+        if line.strip()
+    )
+    if has_multiparagraph_dialogue:
+        nuances.append({
+            "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+            "rules": [
+                "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+                "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+            ]
+        })
+
     # 4. Phát hiện tiếng thét / Gầm rú (ALL CAPS Policy - Mục 2)
     shout_patterns = [r'雄叫び', r'絶叫', r'叫んだ', r'[！!]{2,}']
     if any(re.search(p, jp_text) for p in shout_patterns):
@@ -188,6 +212,68 @@ def detect_style_nuances(jp_text: str):
         })
 
     return nuances
+
+def character_short_fallback_patterns(name_cell: str) -> list[tuple[str, re.Pattern]]:
+    """
+    Sinh các mẫu tìm kiếm dự phòng chỉ dùng cho nhân vật khi khớp chuẩn và biến thể dài thất bại:
+    - Tên riêng 1 chữ Kanji (tách bởi khoảng trắng) đi kèm hậu tố kính ngữ (vd: 慧ちゃん).
+    - Họ/tên tách từ chuỗi Kanji viết liền 3–5 chữ đi ngay trước Romaji 2 từ (vd: 海老名昭典 (Ebina Akinori)).
+    Luôn yêu cầu ranh giới trái không phải chữ Kanji để tránh khớp cắt ngang giữa từ khác.
+    """
+    cands = []
+    seen = set()
+
+    def add(phrase: str):
+        if not phrase or phrase in seen or phrase.lower() in GENERIC_STOPWORDS:
+            return
+        seen.add(phrase)
+        cands.append((phrase, re.compile(r'(?<![\u4e00-\u9fff])' + re.escape(phrase))))
+
+    for entry in declared_names(name_cell):
+        parts = entry.split()
+        if len(parts) >= 2:
+            for part in parts:
+                if len(part) == 1 and '\u4e00' <= part <= '\u9fff':
+                    for suf in HONORIFIC_SUFFIXES:
+                        add(part + suf)
+
+    for seg in re.split(r'[/、,，;；]', name_cell):
+        seg = seg.strip(" *")
+        m = re.fullmatch(r'([\u4e00-\u9fff]{3,5})\s*[（(]([A-Za-z\-]+\s+[A-Za-z\-]+)[）)]', seg)
+        if not m:
+            continue
+        k = m.group(1)
+        if any(x in k for x in TITLE_LIKE_KANJI):
+            continue
+        if len(k) == 3:
+            add(k[:2])
+            add(k[1:])
+            for suf in HONORIFIC_SUFFIXES:
+                add(k[2:] + suf)
+                add(k[:1] + suf)
+        elif len(k) == 4:
+            add(k[:2])
+            add(k[2:])
+        elif len(k) == 5:
+            add(k[:3])
+            add(k[2:])
+            add(k[:2])
+            add(k[3:])
+
+    cands.sort(key=lambda item: len(item[0]), reverse=True)
+    return cands
+
+
+def matching_character_patterns(lines: list[str], patterns: list[tuple[str, re.Pattern]], limit: int = 3):
+    matches = []
+    for line_no, line in enumerate(lines, start=1):
+        hit = next((phrase for phrase, pat in patterns if pat.search(line)), None)
+        if hit is not None:
+            matches.append((line_no, hit, line.strip()))
+            if len(matches) == limit:
+                break
+    return matches
+
 
 def match_context(jp_text: str, workspace_root: Path):
     ref_dir = workspace_root / ".agents" / "references"
@@ -220,6 +306,10 @@ def match_context(jp_text: str, workspace_root: Path):
                 if name not in exact_variants
             ]
             matches = matching_source_lines(jp_lines, fragments, limit=3)
+        if not matches:
+            short_patterns = character_short_fallback_patterns(cols[0])
+            if short_patterns:
+                matches = matching_character_patterns(jp_lines, short_patterns, limit=3)
         if not matches:
             continue
 
@@ -319,10 +409,40 @@ def is_character_relevant(speaker_name: str, found_set: set) -> bool:
     return any(name.casefold() in found_set for name in declared_names(speaker_name))
 
 
-def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances) -> str:
+def jp_preflight_summary(jp_text: str, trap_count: int) -> str:
+    """Tính dung lượng nguồn, ngưỡng tiền kiểm và số đoạn thân bài khớp với validator và aligner."""
+    try:
+        from aligner import clean_paragraphs
+    except ImportError:
+        script_dir = Path(__file__).resolve().parent
+        if str(script_dir) not in sys.path:
+            sys.path.insert(0, str(script_dir))
+        from aligner import clean_paragraphs
+
+    char_count = len(jp_text)
+    if char_count < 2500:
+        level, trap_cap, syntax_target, drill_target = "Ngắn (<2.5k)", 3, 2, 2
+    elif char_count <= 5000:
+        level, trap_cap, syntax_target, drill_target = "Tiêu chuẩn (2.5k-5k)", 5, 4, 3
+    else:
+        level, trap_cap, syntax_target, drill_target = "Dài (>5k)", 7, 6, 3
+
+    min_traps = min(trap_count, trap_cap)
+    body_paras = len(clean_paragraphs(jp_text, is_jp=True))
+    return (
+        f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
+        f"**Ngưỡng tiền kiểm:** `{min_traps}` bẫy (scanner có `{trap_count}`), "
+        f"`{syntax_target}` khóa nhịp, `{drill_target}` câu đối chiếu | "
+        f"**Thân bài:** `{body_paras}` đoạn"
+    )
+
+
+def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances, jp_summary: str = "") -> str:
     out = []
     out.append(f"# BẢNG NGỮ CẢNH TRÍCH XUẤT TỰ ĐỘNG CHO CHƯƠNG: {chapter_name}")
     out.append("> *Kết quả so khớp chuỗi để tra cứu. Kiểm tra danh xưng, người nói và nghĩa của cụm trong câu JP.*")
+    if jp_summary:
+        out.append(jp_summary)
     out.append("")
 
     # 1. Nhân vật
@@ -332,7 +452,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append("|---|---|---|---|---|")
         for c in sorted(chars, key=lambda char: char["needs_review"]):
             status = "Khớp một phần, cần rà" if c["needs_review"] else "Tên hoặc bí danh đã ghi"
-            out.append(f"| {c['jp_raw']} | **{c['vi_name']}** | {status} | {c['source']} | {c['role']} |")
+            out.append(f"| {c['jp_raw']} | {bold_cell(c['vi_name'])} | {status} | {c['source']} | {c['role']} |")
     else:
         out.append("*Không tìm thấy tên hoặc cụm khớp trong danh mục nhân vật.*")
     out.append("")
@@ -344,7 +464,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
         out.append("|---|---|---|---|---|")
         for r in rels:
-            out.append(f"| {r['speaker_a']} | {r['speaker_b']} | **{r['pronoun_a']}** | **{r['pronoun_b']}** | {r['note']} |")
+            out.append(f"| {r['speaker_a']} | {r['speaker_b']} | {bold_cell(r['pronoun_a'])} | {bold_cell(r['pronoun_b'])} | {r['note']} |")
     else:
         out.append("*Không có tương tác đối thoại đặc thù giữa các nhân vật.*")
     out.append("")
@@ -356,18 +476,18 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append("|---|---|---|---|")
         for t in terms:
             cat_label = t['category'] if t['category'] else t['type']
-            out.append(f"| {cat_label} | {t['jp']} | **{t['vi']}** | {t['desc']} |")
+            out.append(f"| {cat_label} | {t['jp']} | {bold_cell(t['vi'])} | {t['desc']} |")
     else:
         out.append("*Không phát hiện thuật ngữ đặc thù.*")
     out.append("")
 
     # 4. Bẫy từ cấm thực tế phát hiện trong chương (kèm cột Lý do & Sắc thái)
     out.append(f"## 4. Bẫy Dịch Máy & Nâng Cấp Từ Vựng Phát Hiện Trong Chương ({len(traps)} bẫy)")
-    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm. Mỗi hàng gộp các cụm khớp theo chuỗi và hiện tối đa ba dòng JP. Chọn cách dịch cho vị trí đang xét. Dùng trap_scanner.py để xem tất cả các dòng khớp.")
+    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm. Bảng liệt kê toàn bộ nhóm bẫy phát hiện trong chương và tối đa ba trích đoạn JP ngắn quanh cụm khớp. Chọn cách dịch cho vị trí đang xét. Chạy `trap_scanner.py` để xem toàn bộ các dòng JP khớp đầy đủ.")
     if traps:
         out.append("| Từ gốc (JP) | Lượt khớp | Dòng nguồn | Lối dịch cần rà | Gợi ý tiếng Việt | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
         out.append("|---|---|---|---|---|---|---|")
-        for t in traps[:12]:  # Hiển thị tối đa top 12
+        for t in traps:
             note_display = t['note'] if t['note'] else "Bảo toàn câu chữ mộc mạc theo cẩm nang."
             out.append(f"| `{t['primary_jp']}` | {t['occurrences']} | {t['source']} | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
     else:
@@ -405,7 +525,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         ("Mục 2", "Quy Tắc Viết Hoa Toàn Bộ (ALL CAPS)", "Chỉ dùng chữ in hoa toàn bộ khi hét toáng, gầm rú (雄叫び) hoặc phấn khích tột độ bùng nổ âm lượng."),
         ("Mục 3", "Quy tắc khi nhắc đến nhân vật trong lời dẫn truyện", "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'."),
         ("Mục 4", "Miêu Tả Cảm Xúc & Ngoại Truyện", "Bám sát sự mộc mạc nguyên tác; tuyệt đối không tự thêm tính từ hoa mỹ, đao to búa lớn hay trạng từ tâm lý."),
-        ("Mục 5", "Quy Chuẩn Xử Lý Định Danh & Ngoặc 『』", "Đổi 『』 thành ngoặc kép khi định danh chính thức; BẮT BUỘC BỎ HẲN khi là bổ ngữ trần thuật thông thường."),
+        ("Mục 5", "Quy Chuẩn Định Danh, Ngoặc 『』, 「」 & Thoại Nhiều Đoạn", "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ khi là bổ ngữ thường); thoại nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn cuối."),
         ("Mục 6", "Từ Tượng Thanh & Phiên Âm Biểu Cảm", "Chỉ dùng khi bản gốc thực sự có từ tượng thanh; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...)."),
         ("Mục 7", "Quy Chuẩn Niệm Chú Ma Pháp", "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...)."),
         ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chọn từ đúng tầng sắc thái, dùng thuật ngữ thông dụng khi chính xác và tránh Hán-Việt cổ hoặc tối nghĩa."),
@@ -445,7 +565,8 @@ def main():
 
     jp_text = jp_path.read_text(encoding="utf-8-sig")
     chars, rels, terms, traps, nuances = match_context(jp_text, workspace)
-    report = format_markdown_report(jp_path.name, chars, rels, terms, traps, nuances)
+    jp_summary = jp_preflight_summary(jp_text, len(traps))
+    report = format_markdown_report(jp_path.name, chars, rels, terms, traps, nuances, jp_summary)
 
     print(report)
 

@@ -8,6 +8,7 @@ Cả 3 bảng (Bảng 1, Bảng 2, Bảng 3) đều được chuẩn hóa 4 cộ
 [0]: Từ gốc JP | [1]: AI Risk (Cấm) | [2]: Dịch mộc mạc (Bắt buộc) | [3]: Lý do & Sắc thái
 """
 
+import argparse
 import sys
 import os
 import re
@@ -111,6 +112,18 @@ def load_traps_knowledge_base(guide_path: Path):
     return traps
 
 
+def snippet_around_phrase(line: str, phrase: str, radius: int = 20) -> str:
+    """Trích đoạn ngắn quanh cụm khớp để giữ ngữ cảnh tại chỗ mà không lặp cả đoạn JP dài."""
+    idx = line.find(phrase)
+    if idx == -1:
+        return line if len(line) <= radius * 2 + len(phrase) else line[: radius * 2] + "..."
+    start = max(0, idx - radius)
+    end = min(len(line), idx + len(phrase) + radius)
+    prefix = "..." if start > 0 else ""
+    suffix = "..." if end < len(line) else ""
+    return f"{prefix}{line[start:end]}{suffix}"
+
+
 def matching_source_lines(lines, phrases, limit=None):
     """Trả vị trí và câu JP của các dòng khớp, theo thứ tự xuất hiện."""
     matches = []
@@ -165,11 +178,27 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Sử dụng: python trap_scanner.py <file_jp.txt>")
+    parser = argparse.ArgumentParser(
+        description="Quét toàn bộ các nhóm bẫy và vị trí dòng JP khớp trong nguyên tác."
+    )
+    parser.add_argument("jp_file", help="Đường dẫn tới file nguyên tác *_jp.txt")
+    parser.add_argument(
+        "-p", "--phrase",
+        nargs="+",
+        help="Lọc chỉ hiện các nhóm bẫy khớp cụm JP chỉ định (ví dụ: --phrase という たら)"
+    )
+    parser.add_argument(
+        "--full",
+        action="store_true",
+        help="In nguyên văn cả dòng JP thay vì trích đoạn ngắn quanh cụm khớp"
+    )
+    args = parser.parse_args()
+
+    jp_file = Path(args.jp_file).resolve()
+    if not jp_file.exists():
+        print(f"[ERROR] Không tìm thấy file nguyên tác: {jp_file}")
         sys.exit(1)
 
-    jp_file = Path(sys.argv[1]).resolve()
     workspace = jp_file.parent
     while workspace.parent != workspace:
         if (workspace / ".agents").exists():
@@ -179,13 +208,23 @@ if __name__ == "__main__":
     guide = workspace / ".agents" / "references" / "anti-ai-guide.md"
     text = jp_file.read_text(encoding="utf-8-sig")
     results = scan_chapter_traps(text, guide)
-    lines = text.splitlines()
+    if args.phrase:
+        filters = [p.strip() for p in args.phrase if p.strip()]
+        results = [
+            r for r in results
+            if any(
+                f in r["primary_jp"] or any(f in v for v in r["matched_variants"])
+                for f in filters
+            )
+        ]
 
-    print(f"Phát hiện {len(results)} bẫy từ cấm thực tế trong {jp_file.name}:")
+    lines = text.splitlines()
+    print(f"Phát hiện {len(results)} bẫy từ cấm phù hợp trong {jp_file.name}:")
     for r in results:
         print(f"• [{r['primary_jp']}] ({r['occurrences']} lần) | {r['section']}")
         print(f"  ❌ AI Risk: {r['ai_risk']}")
         print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
         print(f"  💡 Lý do: {r['note']}")
         for line_no, phrase, line in matching_source_lines(lines, r["matched_variants"]):
-            print(f"  Dòng {line_no} [{phrase}]: {line}")
+            display_line = line if args.full else snippet_around_phrase(line, phrase)
+            print(f"  Dòng {line_no} [{phrase}]: {display_line}")

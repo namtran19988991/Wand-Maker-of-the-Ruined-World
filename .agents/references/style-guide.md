@@ -55,9 +55,9 @@ Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật:
 
 ---
 
-## 5. Quy Chuẩn Xử Lý Định Danh & Dấu Ngoặc Vuông Kép `『』`
+## 5. Quy Chuẩn Định Danh, Ngoặc `『』`, `「」` & Hội Thoại Nhiều Đoạn
 
-Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyển sang tiếng Việt, AI bắt buộc phải phân loại chính xác:
+Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật có quy chuẩn riêng. Khi chuyển sang tiếng Việt, AI bắt buộc phải phân loại và giữ nguyên cấu trúc:
 
 1. **Khi nào dấu `『』` cần được THAY THẾ:**
    - Chỉ giữ khi câu mang ý nghĩa **định danh / diễn giải chính thức danh hiệu, tên riêng đặc thù** của đối tượng đó dấu `『』` sẽ được thay thế thành `""` hoặc `''` nếu trong đoạn hội thoại:
@@ -69,6 +69,16 @@ Dấu `『』` trong tiếng Nhật thường dùng rất tràn lan. Khi chuyể
      - ✅ *Đúng:* `Tôi và Phù Thủy Ome cùng bước vào trong nhà.`
 3. **Ngoặc `「...」` nhấn mạnh hoặc ẩn dụ trong lời dẫn chuyện:**
    - Khi nguyên tác đặt động từ, tính từ ẩn dụ hoặc nhân hóa vào ngoặc đơn `「」` trong lời trần thuật, bắt buộc dịch theo đúng **nét nghĩa phù hợp với chủ thể trong ngữ cảnh thực tế** rồi giữ dấu ngoặc kép `""` (ví dụ: `魔法が「もったいぶって」発動する` ➔ ma pháp kích hoạt một cách `"từ tốn"`), tuyệt đối không dịch chết theo nghĩa đen từ điển (`"làm bộ"`) làm tối nghĩa câu văn.
+4. **Hội thoại trực tiếp kéo dài qua nhiều đoạn văn (`「...` / `...」`):**
+   - Khi một lượt hội thoại trong nguyên tác được tách thành nhiều đoạn văn liên tiếp (đoạn đầu mở `「` nhưng chưa đóng `」`, các đoạn tiếp theo nối mạch nói và chỉ đoạn kết thúc mới đóng bằng `」`):
+   - Bắt buộc **mở dấu `"` ở đầu đoạn thoại đầu tiên và chỉ đóng dấu `"` ở cuối đoạn kết thúc lượt thoại**, tương ứng 1:1 với vị trí `「` và `」` trong nguyên tác.
+   - Giữ nguyên phân tách đoạn bằng một dòng trống ở giữa; **tuyệt đối không** tự ý đóng `"` ở cuối các đoạn trước khi lời thoại kết thúc hoặc mở `"` lại ở đầu các đoạn nối tiếp.
+   - *Ví dụ đúng:*
+     ```text
+     "Cũng không hẳn thế đâu. Dù sao thì việc thành lập gia đình hay sinh con sau thảm họa Gremlin đúng là hiếm thật.
+
+     Dạ Phù Thủy có hai cô con gái, chồng cô ấy cũng vẫn khỏe mạnh. ... Cha của Phù Thủy Phương Bắc cũng vẫn còn sống đấy."
+     ```
 
 ---
 

@@ -37,7 +37,7 @@ STYLE_SUMMARIES = {
     2: "Chỉ dùng chữ in hoa toàn bộ khi hét toáng, gầm rú (雄叫び) hoặc phấn khích tột độ bùng nổ âm lượng.",
     3: "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'.",
     4: "Bám sát sự mộc mạc nguyên tác; tuyệt đối không tự thêm tính từ hoa mỹ, đao to búa lớn hay trạng từ tâm lý.",
-    5: "Đổi 『』 thành ngoặc kép khi định danh chính thức; BẮT BUỘC BỎ HẲN khi là bổ ngữ trần thuật thông thường.",
+    5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
     6: "Giữ từ láy từ điển thông dụng đúng nghĩa gốc; cấm từ láy tu từ/tượng thanh tự bịa; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...).",
     7: "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...).",
     8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",

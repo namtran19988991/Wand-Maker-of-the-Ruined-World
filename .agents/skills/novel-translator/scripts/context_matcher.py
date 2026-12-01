@@ -19,11 +19,11 @@ from pathlib import Path
 
 # Nạp module trap_scanner cùng thư mục
 try:
-    from trap_scanner import scan_chapter_traps
+    from trap_scanner import matching_source_lines, scan_chapter_traps
 except ImportError:
     script_dir = Path(__file__).resolve().parent
     sys.path.insert(0, str(script_dir))
-    from trap_scanner import scan_chapter_traps
+    from trap_scanner import matching_source_lines, scan_chapter_traps
 
 
 # Các từ chung chung, danh từ chung tránh bắt nhầm khi cắt ngắn
@@ -35,6 +35,20 @@ GENERIC_STOPWORDS = {
 
 PREFIX_CLEAN = r'^(?:故・|元・|大・|小・|第[0-9一二三四五六七八九十]+)'
 SUFFIX_CLEAN = r'(?:助教|教授|先生|組長|隊長|三曹|二曹|一曹|曹長|士長|閣下)$'
+
+
+def declared_names(name_cell: str) -> list[str]:
+    return [
+        name for entry in re.split(r'[/()（）【】\[\]「」『』,，;；]', name_cell)
+        if (name := entry.strip(" *"))
+    ]
+
+
+def source_cell(matches) -> str:
+    return "<br>".join(
+        f"Dòng {line_no} `{phrase}` — {line.replace('|', '&#124;')}"
+        for line_no, phrase, line in matches
+    )
 
 
 def generate_hierarchical_variants(raw_entry: str) -> list:
@@ -186,35 +200,38 @@ def match_context(jp_text: str, workspace_root: Path):
     char_rows = parse_markdown_table(chars_file)
     found_chars = []
     found_char_names = set()
+    jp_lines = jp_text.splitlines()
 
     for item in char_rows:
         cols = item["cols"]
         if len(cols) < 2:
             continue
-        jp_names_raw = cols[0]
-        # Sinh danh sách biến thể theo nguyên tắc Longest-to-Shortest Window
-        search_variants = generate_hierarchical_variants(jp_names_raw)
 
-        matched = False
-        for var in search_variants:
-            if len(var) >= 2 and var in jp_text:
-                matched = True
-                break
+        names = declared_names(cols[0])
+        exact_variants = sorted(
+            {variant for name in names for variant in (name, "".join(name.split()))},
+            key=lambda name: (-len(name), name),
+        )
+        matches = matching_source_lines(jp_lines, exact_variants, limit=3)
+        needs_review = not matches
+        if needs_review:
+            fragments = [
+                name for name in generate_hierarchical_variants(cols[0])
+                if name not in exact_variants
+            ]
+            matches = matching_source_lines(jp_lines, fragments, limit=3)
+        if not matches:
+            continue
 
-        if matched:
-            found_chars.append({
-                "jp_raw": cols[0],
-                "vi_name": cols[1],
-                "role": cols[2] if len(cols) > 2 else ""
-            })
-            for var in search_variants:
-                found_char_names.add(var.lower())
-            vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
-            for v in vi_variants:
-                found_char_names.add(v)
-                for part in v.split():
-                    if len(part) >= 2:
-                        found_char_names.add(part)
+        found_chars.append({
+            "jp_raw": cols[0],
+            "vi_name": cols[1],
+            "role": cols[2] if len(cols) > 2 else "",
+            "needs_review": needs_review,
+            "source": source_cell(matches),
+        })
+        if not needs_review:
+            found_char_names.update(name.casefold() for name in names + declared_names(cols[1]))
 
     # Tự động nạp MC
     if char_rows:
@@ -229,16 +246,10 @@ def match_context(jp_text: str, workspace_root: Path):
 
         cols = mc_item.get("cols", [])
         if len(cols) >= 2:
-            jp_names_raw = cols[0]
-            jp_names = [clean_name(p) for p in re.split(r'[/()]', jp_names_raw) if clean_name(p)]
-            for n in jp_names:
-                found_char_names.add(n.lower())
-            vi_variants = [p.strip().lower() for p in re.split(r'[/()]', cols[1]) if p.strip()]
-            for v in vi_variants:
-                found_char_names.add(v)
-            found_char_names.add("俺")
-            found_char_names.add("私")
-            found_char_names.add("tôi")
+            found_char_names.update(
+                name.casefold() for name in declared_names(cols[0]) + declared_names(cols[1])
+            )
+            found_char_names.update(("俺", "私", "tôi"))
 
     # 2. Quét ma trận xưng hô (Relationships)
     rel_rows = parse_markdown_table(rels_file)
@@ -290,14 +301,14 @@ def match_context(jp_text: str, workspace_root: Path):
 
     # 4. Quét bẫy từ cấm thực tế có trong chương (Anti-AI Traps)
     found_traps = scan_chapter_traps(jp_text, guide_file)
+    for trap in found_traps:
+        matches = matching_source_lines(jp_lines, trap["matched_variants"])
+        # Ưu tiên vị trí của cụm ghi ở đầu hàng khi rút gọn các biến thể.
+        matches.sort(key=lambda match: match[1] != trap["primary_jp"])
+        trap["source"] = source_cell(matches[:3])
 
     nuances = detect_style_nuances(jp_text)
     return found_chars, found_rels, found_terms, found_traps, nuances
-
-
-def clean_name(text: str) -> str:
-    text = text.strip()
-    return re.sub(r'^[A-Za-z\s]+$', '', text) if not any(ord(c) > 127 for c in text) else text
 
 
 def clean_term(text: str) -> str:
@@ -305,16 +316,7 @@ def clean_term(text: str) -> str:
 
 
 def is_character_relevant(speaker_name: str, found_set: set) -> bool:
-    s_lower = speaker_name.lower()
-    for token in found_set:
-        if len(token) >= 2:
-            if token in s_lower or s_lower in token:
-                return True
-    s_tokens = [p.strip().lower() for p in re.split(r'[/()\s,]+', speaker_name) if len(p.strip()) >= 2]
-    for st in s_tokens:
-        if st in found_set:
-            return True
-    return False
+    return any(name.casefold() in found_set for name in declared_names(speaker_name))
 
 
 def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances) -> str:
@@ -324,18 +326,20 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
     out.append("")
 
     # 1. Nhân vật
-    out.append(f"## 1. Nhân Vật Xuất Hiện Trong Chương ({len(chars)} nhân vật)")
+    out.append("## 1. Đối Chiếu Nhân Vật")
     if chars:
-        out.append("| Tên gốc (JP) | Tên chuẩn (VI) | Vai trò / Đặc điểm |")
-        out.append("|---|---|---|")
-        for c in chars:
-            out.append(f"| {c['jp_raw']} | **{c['vi_name']}** | {c['role']} |")
+        out.append("| Tên gốc (JP) | Tên chuẩn (VI) | Kiểu khớp | Dòng nguồn | Vai trò / Đặc điểm |")
+        out.append("|---|---|---|---|---|")
+        for c in sorted(chars, key=lambda char: char["needs_review"]):
+            status = "Khớp một phần, cần rà" if c["needs_review"] else "Tên hoặc bí danh đã ghi"
+            out.append(f"| {c['jp_raw']} | **{c['vi_name']}** | {status} | {c['source']} | {c['role']} |")
     else:
-        out.append("*Không phát hiện nhân vật cụ thể nào trong từ điển (chương độc thoại cá nhân).*")
+        out.append("*Không tìm thấy tên hoặc cụm khớp trong danh mục nhân vật.*")
     out.append("")
 
     # 2. Xưng hô
     out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(rels)} cặp quan hệ)")
+    out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn rồi tra riêng quan hệ nếu cần.")
     if rels:
         out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
         out.append("|---|---|---|---|---|")
@@ -359,19 +363,25 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
 
     # 4. Bẫy từ cấm thực tế phát hiện trong chương (kèm cột Lý do & Sắc thái)
     out.append(f"## 4. Bẫy Dịch Máy & Nâng Cấp Từ Vựng Phát Hiện Trong Chương ({len(traps)} bẫy)")
-    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm của chương. Các bản dịch trong bảng là gợi ý theo ngữ cảnh. Dùng trap_scanner.py nếu cần xem toàn bộ kết quả.")
+    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm. Mỗi hàng gộp các cụm khớp theo chuỗi và hiện tối đa ba dòng JP. Chọn cách dịch cho vị trí đang xét. Dùng trap_scanner.py để xem tất cả các dòng khớp.")
     if traps:
-        out.append("| Từ gốc (JP) | Xuất hiện | Lối dịch cần rà | Gợi ý tiếng Việt | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
-        out.append("|---|---|---|---|---|---|")
+        out.append("| Từ gốc (JP) | Lượt khớp | Dòng nguồn | Lối dịch cần rà | Gợi ý tiếng Việt | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
+        out.append("|---|---|---|---|---|---|---|")
         for t in traps[:12]:  # Hiển thị tối đa top 12
             note_display = t['note'] if t['note'] else "Bảo toàn câu chữ mộc mạc theo cẩm nang."
-            out.append(f"| `{t['primary_jp']}` | {t['occurrences']} lần | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
+            out.append(f"| `{t['primary_jp']}` | {t['occurrences']} | {t['source']} | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
     else:
         out.append("*Không có kết quả scanner. Có thể để danh sách bẫy trong tiền kiểm rỗng.*")
     out.append("")
 
         # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts & Taxonomy)
-    out.append(f"## 5. Quy Chuẩn Văn Phong Đặc Thù & Bảng Chỉ Mục Cẩm Nang (Style Nuances & Taxonomy)")
+    out.append("## 5. Quy Chuẩn Văn Phong Đặc Thù & Bảng Chỉ Mục Cẩm Nang (Style Nuances & Taxonomy)")
+    out.append("")
+    out.append(
+        "> Khi đọc nguyên tác, đối chiếu các dấu hiệu trong chương với bảng chỉ mục 5.3. "
+        "Tra và áp dụng theo ngữ cảnh mọi mục có dấu hiệu tương ứng, kể cả khi mục đó vắng trong 5.1."
+    )
+    out.append("")
     if nuances:
         out.append(f"### 5.1. Các Cảnh Báo Văn Phong Tự Động Nhận Diện Trong Chương ({len(nuances)} cảnh báo)")
         for idx, nu in enumerate(nuances, start=1):
@@ -380,7 +390,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
                 out.append(f"- {r}")
             out.append("")
     else:
-        out.append("*Văn phong trần thuật tiêu chuẩn, không có cấu trúc dị biệt.*")
+        out.append("*Chưa có cảnh báo văn phong nào khớp mẫu quét tự động.*")
         out.append("")
 
     out.append("### 5.2. Hướng dẫn diễn đạt trước khi khóa câu")
@@ -406,7 +416,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         out.append(f"| **{m}** | {name} | {desc} |")
     out.append("")
     out.append("> 💡 **CƠ CHẾ TRA CỨU NHANH BẰNG SCRIPT (Style Extractor API):**")
-    out.append("> Khi gặp bất kỳ phân cảnh hoặc câu văn nào cần đối chiếu sâu quy chuẩn chi tiết (ví dụ: cần tra cứu Mục 8 Diction Policy, Mục 10 Tên nhân vật, hay Mục 3 Lời dẫn truyện), AI **chạy ngay lệnh CLI sau** thay vì mở đọc toàn bộ file `style-guide.md`:")
+    out.append("> Chạy lệnh sau với số các mục cần tra.")
     out.append("> ```bash")
     out.append("> python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục 1-10]")
     out.append("> ```")

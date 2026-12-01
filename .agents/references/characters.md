@@ -6,7 +6,7 @@
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
 | 大利 賢師 (Oori Kenshi) / 俺 | Oori Kenshi / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
-| 青梅の魔女 / 青の魔女 / 青山ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
+| 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |

@@ -127,7 +127,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `深い` / `耐寒` / `余り` | *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* | Dùng từ thuần Việt đời thường thay vì từ Hán-Việt nặng nề. |
 | `書斎` / `幼い頃` | *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* | Bối cảnh hiện đại dùng phòng làm việc, lúc nhỏ. |
 | `狡猾` / `沈む月` | *giảo hoạt, trăng tà* | *gian xảo, trăng lặn* | Tránh từ văn học cổ trang cho hiện tượng tự nhiên và tính cách. |
-| `〜と` / `〜たら` | *hễ* | *cứ* | Khẩu ngữ tự nhiên dùng "cứ", từ "hễ" mang giọng văn cũ. |
+| `〜と` / `〜たら` | *hễ* | *nếu, khi, đến lúc, cứ* | Chọn theo quan hệ trong câu. Ví dụ `雨が降ったら` → “nếu trời mưa”, `時間になったら` → “đến giờ thì…”. Dùng “cứ” khi phù hợp sắc thái khẩu ngữ. |
 | `怪しい` / `不審` | *khả nghi* | *đáng ngờ* | "Đáng ngờ" thuần Việt, tự nhiên hơn "khả nghi". |
 | `アジト` / `拠点` / `聖域` | *sào huyệt, thánh vực* | *căn cứ, thánh địa* | Căn cứ quân sự/ma pháp, không phải sào huyệt yêu ma. |
 | `一流` / `トップクラス` | *nhất đẳng, thuộc hàng nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* | Tránh dùng từ phân hạng phong kiến Trung Hoa. |

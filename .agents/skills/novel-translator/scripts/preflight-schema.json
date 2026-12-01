@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PreflightThinkingReport",
-  "description": "Schema bắt buộc cho file tiền kiểm tư duy Deep Thinking trước khi dịch",
+  "description": "Schema cho hồ sơ tiền kiểm mới trước khi dịch. Validator có chế độ riêng cho hồ sơ cũ chưa ghi vị trí dòng JP.",
   "type": "object",
   "required": [
     "chapter",
@@ -31,13 +31,18 @@
             "type": "string",
             "description": "Dùng đúng một cụm JP từ kết quả quét của chương."
           },
+          "jp_start_line": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Dòng JP chứa lần xuất hiện được chọn cho phương án dịch này, đếm từ 1."
+          },
           "ai_risk_escalation": {
             "type": "string",
             "description": "Cách dịch AI thường tự nâng cấp / bôi chữ / sến súa (CẤM DÙNG)"
           },
           "mandatory_plain_vietnamese": {
             "type": "string",
-            "description": "Phương án dịch mộc mạc đời thường khóa trước (BẮT BUỘC)"
+            "description": "Phương án dịch theo nghĩa và giọng ở lần xuất hiện đã chọn."
           },
           "rule_reference": {
             "type": "string",
@@ -54,6 +59,7 @@
         "type": "object",
         "required": [
           "jp_sentence",
+          "jp_start_line",
           "lock_type",
           "syntax_rationale",
           "locked_vietnamese"
@@ -99,6 +105,8 @@
         "type": "object",
         "required": [
           "jp_sentence",
+          "jp_start_line",
+          "semantic_completeness_check",
           "zero_padding_check",
           "plain_verb_check",
           "length_ceiling_target",
@@ -127,7 +135,7 @@
           },
           "semantic_completeness_check": {
             "type": "string",
-            "description": "Bắt buộc từ chương 71. Xác nhận câu khóa đủ nghĩa, đúng sắc thái và đọc tự nhiên trong cả đoạn, với những thành phần ngữ pháp tiếng Việt cần thiết."
+            "description": "Bắt buộc với hồ sơ mới. Xác nhận câu khóa đủ nghĩa, đúng sắc thái và đọc tự nhiên trong cả đoạn, với những thành phần ngữ pháp tiếng Việt cần thiết."
           },
           "locked_vietnamese": {
             "type": "string",
@@ -142,20 +150,7 @@
             "minimum": 1,
             "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
           }
-        },
-        "anyOf": [
-          {
-            "required": [
-              "jp_start_line",
-              "semantic_completeness_check"
-            ]
-          },
-          {
-            "required": [
-              "scene_block_id"
-            ]
-          }
-        ]
+        }
       }
     },
     "structural_parity_commitments": {

@@ -7,6 +7,7 @@ Kiểm tra cấu trúc, vị trí câu và bẫy đã khai báo so với nguồn
 Tích hợp Trap Scanner (Hướng 2): Quét bẫy thực tế trong nguyên tác và bắt buộc AI giải trình.
 """
 
+import argparse
 import sys
 import os
 import re
@@ -48,7 +49,7 @@ def find_workspace_root() -> Path:
     return current
 
 
-def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
+def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_legacy: bool = False) -> bool:
     """Kiểm tra toàn diện file preflight JSON với cơ chế quét bẫy động (Hướng 2)."""
     if not preflight_path.exists():
         print(f"❌ [ERROR] Không tìm thấy file tiền kiểm tư duy: {preflight_path}")
@@ -130,7 +131,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             matches_by_phrase.setdefault(variant, trap["primary_jp"])
     matches_by_phrase.update((trap["primary_jp"], trap["primary_jp"]) for trap in detected_real_traps)
 
-    legacy_positions = all("jp_start_line" not in entry for entry in syntax_locks + drills)
+    legacy_positions = allow_legacy and all("jp_start_line" not in entry for entry in syntax_locks + drills)
     matched_traps = set()
     for idx, trap in enumerate(traps, start=1):
         for field in ("jp_phrase", "ai_risk_escalation", "mandatory_plain_vietnamese", "rule_reference"):
@@ -139,6 +140,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         phrase = str(trap.get("jp_phrase", "")).strip()
         if legacy_positions:
             phrase = re.sub(r"\s*\([^()]*\)$", "", phrase)
+        if "jp_start_line" in trap:
+            line = trap["jp_start_line"]
+            if type(line) is not int or not 1 <= line <= len(jp_lines) or phrase not in jp_lines[line - 1]:
+                errors.append(f"Bẫy #{idx}: 'jp_phrase' không khớp dòng JP tại 'jp_start_line'.")
         primary = matches_by_phrase.get(phrase)
         if primary is None and legacy_positions and phrase and phrase in jp_text:
             warnings.append(f"Bẫy cũ #{idx}: {phrase!r} có trong nguồn nhưng không còn trong kết quả scanner.")
@@ -153,9 +158,13 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         examples = ", ".join(trap["primary_jp"] for trap in detected_real_traps[:8])
         errors.append(f"Chỉ khớp {len(matched_traps)}/{min_traps_required} bẫy thực tế. Có thể chọn: {examples}.")
 
+    locked_by_source = {}
     for label, entries in (("Khóa cú pháp", syntax_locks), ("Câu đối chiếu", drills)):
+        seen_positions = set()
         for idx, entry in enumerate(entries, start=1):
             if "jp_start_line" not in entry:
+                if not legacy_positions:
+                    errors.append(f"{label} #{idx}: Thiếu 'jp_start_line'.")
                 continue
             line = entry["jp_start_line"]
             if type(line) is not int or not 1 <= line <= len(jp_lines):
@@ -167,6 +176,17 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             # Giới hạn vị trí bắt đầu vào dòng đã ghi, kể cả khi cụm xuất hiện lặp lại.
             if not phrase or remaining.find(phrase, 0, len(first_line) + len(phrase) - 1) == -1:
                 errors.append(f"{label} #{idx}: 'jp_sentence' không bắt đầu tại dòng JP đã ghi.")
+                continue
+
+            position = (line, phrase)
+            if position in seen_positions:
+                errors.append(f"{label} #{idx}: Trùng câu JP tại dòng {line} trong cùng danh sách.")
+                continue
+            seen_positions.add(position)
+            locked_vietnamese = str(entry.get("locked_vietnamese", "")).strip()
+            previous = locked_by_source.setdefault(position, locked_vietnamese)
+            if previous != locked_vietnamese:
+                errors.append(f"{label} #{idx}: 'locked_vietnamese' khác giữa hai danh sách cho cùng câu JP tại dòng {line}.")
 
     # 5. Kiểm tra danh mục khóa nhịp cú pháp (syntactic_rhythm_locks - ngưỡng 2 - 4 - 6)
     if not isinstance(syntax_locks, list) or len(syntax_locks) < min_syntax_locks_required:
@@ -204,7 +224,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     else:
         for idx, d in enumerate(drills, start=1):
             req_subfields = ["jp_sentence", "zero_padding_check", "plain_verb_check", "length_ceiling_target", "locked_vietnamese"]
-            if "jp_start_line" not in d and (type(d.get("scene_block_id")) is not int or d["scene_block_id"] < 0):
+            if legacy_positions and (type(d.get("scene_block_id")) is not int or d["scene_block_id"] < 0):
                 errors.append(f"Câu đối chiếu #{idx}: Thiếu 'jp_start_line' hoặc chỉ mục 'scene_block_id' của tiền kiểm cũ.")
             if chapter >= 71 or "jp_start_line" in d:
                 req_subfields.append("semantic_completeness_check")
@@ -273,11 +293,11 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Sử dụng: python preflight_validator.py <file.preflight.json>")
-        sys.exit(1)
+    parser = argparse.ArgumentParser(description="Kiểm định tiền kiểm trước khi dịch.")
+    parser.add_argument("preflight", type=Path, help="File .preflight.json")
+    parser.add_argument("--legacy", action="store_true", help="Cho phép hồ sơ cũ chưa ghi vị trí dòng JP.")
+    args = parser.parse_args()
 
     workspace = find_workspace_root()
-    target_path = Path(sys.argv[1]).resolve()
-    success = validate_preflight(target_path, workspace)
+    success = validate_preflight(args.preflight.resolve(), workspace, allow_legacy=args.legacy)
     sys.exit(0 if success else 1)

@@ -16,7 +16,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    python -B .agents/skills/novel-translator/scripts/style_extractor.py --phase preflight
    ```
    Đọc nguyên tắc về cú pháp, nhịp và sắc thái tường thuật cùng mẫu JP–VI. Nhận diện các đoạn cần giữ nhịp, đổi cách đặt vế hoặc giữ giọng trung tính. Dùng `style_extractor.py --technique 1.2 2.1` với mã kỹ thuật phù hợp để tra hướng dẫn và mẫu đi kèm. Khi chỉ cần một mẫu, dùng `sample_extractor.py -s 17A.2 --syntax` với mã mẫu tương ứng. Tra các mục 1–10 của cẩm nang theo đặc điểm chương. Nếu CLI lỗi, đọc phần liên quan trong [hướng dẫn diễn đạt](../../references/expression-guide.md) và mẫu được dẫn, rồi ghi lại lý do tra trực tiếp khi bàn giao.
-4. Ghi `.agents/resources/[số].preflight.json` theo [schema tiền kiểm](scripts/preflight-schema.json). Với từng câu chọn mẫu, ghi số dòng bắt đầu của câu JP vào `jp_start_line`. Hai danh sách khóa nhịp và câu đối chiếu có thể dùng chung một câu. Trong từng danh sách, chọn các vị trí khác nhau nếu nguồn đủ câu.
+4. Ghi `.agents/resources/[số].preflight.json` theo [schema tiền kiểm](scripts/preflight-schema.json). Với từng câu chọn mẫu, ghi số dòng bắt đầu của câu JP vào `jp_start_line`. Hai danh sách khóa nhịp và câu đối chiếu có thể dùng chung một câu JP nếu `locked_vietnamese` giống nhau. Trong mỗi danh sách, chọn mỗi câu tại một vị trí nguồn riêng.
 
    | Dung lượng nguồn JP | Số bẫy cần ghi, tối đa theo scanner | Mục tiêu khóa nhịp | Mục tiêu câu đối chiếu |
    |---|---:|---:|---:|
@@ -24,10 +24,10 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    | Từ 2.500 đến 5.000 ký tự | 5 | 4 | 3 |
    | Trên 5.000 ký tự | 7 | 6 | 3 |
 
-   - Khi scanner trả ít bẫy hơn mốc, dùng số bẫy thực tế, kể cả `[]`. Mỗi `jp_phrase` khớp đúng một cụm từ scanner báo. Chọn cách dịch theo nghĩa trong đoạn, nhất là với dòng **[Rà theo ngữ cảnh]**.
+   - Khi scanner trả ít bẫy hơn mốc, dùng số bẫy thực tế, kể cả `[]`. Mỗi `jp_phrase` khớp đúng một cụm từ scanner báo. Ghi `jp_start_line` của lần xuất hiện được chọn và chốt cách dịch theo nghĩa ở dòng đó, nhất là với mục **[Rà theo ngữ cảnh]**.
    - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên. Dùng `special_structure_exception` khi cần điều chỉnh cú pháp và ghi rõ chỗ vướng. Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu. Với câu khóa hoặc câu đối chiếu áp dụng hướng dẫn, ghi mã mục trong `reference` (ví dụ `expression-guide.md Mục 2.1`). Thêm mã `human-samples.md Mục 21.1` khi đã dùng mẫu đó.
    - Dùng năm câu hỏi trong quy tắc văn phong để kiểm các câu khó. Ghi những điểm đã kiểm vào `semantic_completeness_check` và bản chốt vào `locked_vietnamese`. Trong `length_ceiling_target` có thể ghi “tham chiếu ở hậu kiểm” nếu chưa tính tỷ lệ.
-5. Chạy `preflight_validator.py` trên file đã ghi. Xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi dịch bản đầy đủ. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
+5. Chạy `preflight_validator.py` trên file đã ghi. Dùng `--legacy` khi chỉ kiểm lại hồ sơ cũ chưa ghi dòng JP. Xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi dịch bản đầy đủ. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
 
 ## Pha 2. Dịch tuần tự
 

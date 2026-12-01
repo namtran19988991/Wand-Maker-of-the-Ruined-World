@@ -227,27 +227,19 @@ def check_text_violations(
     return violations
 
 
-def print_qa_summary_checklist(file_path: Path, is_success: bool, preflight_ok: bool):
+def print_qa_summary_checklist(file_path: Path, preflight_ok: bool | None, title_ok: bool):
     print("-" * 80)
-    print("📋 BẢNG TỔNG KẾT QA CHECKLIST 7 TIÊU CHÍ (Pre-delivery Checklist):")
-    print("-" * 80)
-    c1 = c3 = c4 = c6 = "ℹ️ TỰ ĐỐI CHIẾU"
-    c2 = "✅ CƠ HỌC" if (is_success and preflight_ok) else "❌ CHƯA ĐẠT"
-    c5 = "✅ CƠ HỌC" if is_success else "⚠️ CẦN SỬA"
-    c7 = "✅ ĐẠT" if re.match(r"^\d+\.md$", file_path.name) else "⚠️ CẦN SỬA"
-
-    checklist_items = [
-        (c1, "1. Độ trung thực & Khớp gốc tối đa", "Đúng ngôi kể, không tóm tắt, không bôi vẽ/phóng tác"),
-        (c2, "2. Triệt tiêu mùi AI & Kiểm định 2 tầng", "Cổng Tiền Kiểm đạt chuẩn, sạch 100% từ cấm, Subagent audit sẵn sàng"),
-        (c3, "3. Phong cách đặc thù", "Tuân thủ niệm chú, ALL CAPS, biến âm ngọng, ngoặc định danh"),
-        (c4, "4. Nhất quán danh xưng", "Chuẩn xưng hô context_matcher, hậu tố kính ngữ -san/-sama"),
-        (c5, "5. Dấu câu & Định dạng", "Thoại \"\", nội tâm (), ba chấm ..., không gạch ngang — tùy tiện"),
-        (c6, "6. Tự động cập nhật thực thể", "Đã có entity_recorder.py hỗ trợ (không dùng / trong xưng hô)"),
-        (c7, "7. Tên file & Tiêu đề", f"File '{file_path.name}' với format # Chương [số]: [Tên chương]")
-    ]
-
-    for status, name, desc in checklist_items:
-        print(f"  [{status}] {name:<38} : {desc}")
+    print("📋 BẢNG TỔNG KẾT KIỂM ĐỊNH FILE CHƯƠNG")
+    if preflight_ok is None:
+        print("  Tiền kiểm: chốt cơ học áp dụng từ chương 47.")
+    else:
+        status = "đạt" if preflight_ok else "cần sửa"
+        print(f"  Tiền kiểm: {status} theo validator.")
+    status = "đạt" if title_ok and re.fullmatch(r"\d+\.md", file_path.name) else "cần rà"
+    print(f"  Tên file và tiêu đề: {status} ({file_path.name}).")
+    print('  Đã quét: từ cấm, ký tự cấm, gạch đầu dòng thoại và dòng trống giữa các đoạn.')
+    print('  Tự đối chiếu: độ đủ nghĩa, nhịp, ranh giới đoạn, nội tâm, xưng hô và cập nhật thực thể.')
+    print('  Dùng --aligned để rà dấu ngoặc thoại theo cặp JP–VI. Audit có lượt kiểm riêng.')
     print("-" * 80)
 
 
@@ -267,7 +259,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     lines = file_path.read_text(encoding="utf-8-sig").splitlines()
     errors = []
     warnings = []
-    preflight_ok = True
+    preflight_ok = None
 
     # 0. Chốt chặn cơ học: Kiểm tra Cổng Tiền Kiểm Tư Duy (.preflight.json)
     chapter_match = re.search(r"(\d+)", file_path.stem)
@@ -275,6 +267,7 @@ def lint_file(file_path: Path, workspace_root: Path):
         ch_num = int(chapter_match.group(1))
         if ch_num >= 47:
             preflight_file = workspace_root / ".agents" / "resources" / f"{ch_num}.preflight.json"
+            preflight_ok = False
             if not preflight_file.exists():
                 errors.append((
                     1, lines[0] if lines else "",
@@ -287,9 +280,8 @@ def lint_file(file_path: Path, workspace_root: Path):
                     # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
                     buf = io.StringIO()
                     with contextlib.redirect_stdout(buf):
-                        is_preflight_valid = validate_preflight(preflight_file, workspace_root)
-                    if not is_preflight_valid:
-                        preflight_ok = False
+                        preflight_ok = validate_preflight(preflight_file, workspace_root, allow_legacy=True)
+                    if not preflight_ok:
                         errors.append((
                             1, lines[0] if lines else "",
                             f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: File tiền kiểm '{ch_num}.preflight.json' chưa đạt chuẩn",
@@ -302,17 +294,25 @@ def lint_file(file_path: Path, workspace_root: Path):
     # 1. Kiểm tra tiêu đề chương đầu file
     first_line = lines[0].strip() if lines else ""
     header = re.fullmatch(r"#\s*Chương\s+(\d+):\s*(\S.*)", first_line)
-    if not header or (file_path.stem.isdecimal() and int(header[1]) != int(file_path.stem)):
+    title_ok = bool(header and (not file_path.stem.isdecimal() or int(header[1]) == int(file_path.stem)))
+    if not title_ok:
         errors.append((1, first_line, "Thiếu tiêu đề hoặc số chương sai",
                        "Dùng # Chương [số]: [Tên chương] và ghi cùng số với tên file."))
     if not any(line.strip() for line in lines[1:]):
         errors.append((2, "", "Thiếu nội dung chương", "Điền thân bài trước khi kiểm định."))
 
     # 2. Duyệt từng dòng trong file
+    last_content_line = 0
     for idx, line in enumerate(lines, start=1):
         line_clean = line.strip()
         if not line_clean:
             continue
+        if last_content_line and idx - last_content_line > 2:
+            errors.append((
+                last_content_line + 1, "", "Thừa dòng trống giữa hai đoạn",
+                "Giữ đúng một dòng trống giữa hai đoạn."
+            ))
+        last_content_line = idx
 
         context_warnings = []
         for reason, fix in check_text_violations(line_clean, guide_rules, context_warnings, context_rules):
@@ -331,7 +331,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     if not errors:
         status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
         print(f"✅ [{status}] 0 lỗi cơ học trong {file_path.name}.")
-        print_qa_summary_checklist(file_path, True, preflight_ok)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok)
         print("=" * 80)
         return True
     else:
@@ -341,7 +341,7 @@ def lint_file(file_path: Path, workspace_root: Path):
             print(f"  • Dòng {line_no:4d}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
-        print_qa_summary_checklist(file_path, False, preflight_ok)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok)
         print("=" * 80)
         return False
 
@@ -590,11 +590,30 @@ def lint_text_string(text: str, workspace_root: Path):
         return False
 
 
+def aligned_paragraph_lines(scene, count):
+    start, end = scene["vi_start_line"], scene["vi_end_line"]
+    if "vi_paragraph_start_lines" in scene:
+        lines = scene["vi_paragraph_start_lines"]
+        if (
+            isinstance(lines, list) and len(lines) == count
+            and all(type(line) is int and start <= line <= end for line in lines)
+            and lines and lines[0] == start and sorted(set(lines)) == lines
+        ):
+            return lines
+        raise ValueError("Sai vị trí dòng bắt đầu các đoạn Việt.")
+    if count == 1:
+        return [start]
+    # Bản căn chỉnh cũ chỉ lưu phạm vi cả block. Độ dài tối thiểu xác định chính xác từng dòng.
+    if end - start == 2 * (count - 1):
+        return list(range(start, end + 1, 2))
+    return [start] + [None] * (count - 1)
+
+
 def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     """
     Kiểm định tự động toàn diện file aligned Scene Blocks song ngữ:
     1. Quét sạch từ cấm trong toàn bộ các câu vi_text.
-    2. Cảnh báo trần dung lượng (Length Ceiling): bắt các câu tiếng Việt dài bất thường so với câu gốc JP (> 0.88 từ VI / ký tự JP khi câu có độ dài đáng kể).
+    2. Rà ngoặc thoại và tỷ lệ dung lượng khi số đoạn JP–VI khớp ở từng block.
     """
     if not aligned_path.exists():
         print(f"[ERROR] File aligned không tồn tại: {aligned_path}")
@@ -642,38 +661,70 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
     errors = []
     warnings = []
+    paragraph_pairs = [
+        ([p.strip() for p in scene["jp_text"].split("\n\n") if p.strip()],
+         [p.strip() for p in scene["vi_text"].split("\n\n") if p.strip()])
+        for scene in scenes
+    ]
+    mismatched_blocks = [
+        (scene["block_id"], len(jp), len(vi))
+        for scene, (jp, vi) in zip(scenes, paragraph_pairs)
+        if scene["block_id"] != 0 and len(jp) != len(vi)
+    ]
+    if mismatched_blocks:
+        jp_total = sum(len(jp) for scene, (jp, _) in zip(scenes, paragraph_pairs) if scene["block_id"] != 0)
+        vi_total = sum(len(vi) for scene, (_, vi) in zip(scenes, paragraph_pairs) if scene["block_id"] != 0)
+        locations = ", ".join(f"Block {b_id} (JP {jp}, VI {vi})" for b_id, jp, vi in mismatched_blocks)
+        first_block = mismatched_blocks[0][0]
+        warnings.append((
+            "Căn chỉnh", "", "",
+            f"Lệch số đoạn theo block. Toàn chương: JP {jp_total}, VI {vi_total}. {locations}.",
+            f"Tạm dừng rà tỷ lệ và ngoặc thoại theo cặp. "
+            f"Dùng `aligner.py --peek <số_chương> --block {first_block}` để soi vị trí lệch đầu tiên."
+        ))
 
-    for s_idx, scene in enumerate(scenes, start=1):
-        b_id = scene.get("block_id", s_idx)
-        vi_text = scene.get("vi_text", "").strip()
-        jp_text = scene.get("jp_text", "").strip()
-        if not vi_text:
+    for scene, (jp_paras, vi_paras) in zip(scenes, paragraph_pairs):
+        b_id = scene["block_id"]
+        vi_text = scene["vi_text"].strip()
+        jp_text = scene["jp_text"].strip()
+        try:
+            vi_lines = aligned_paragraph_lines(scene, len(vi_paras))
+        except ValueError as error:
+            print(f"❌ [FAILED] Block {b_id}: {error}")
+            return False
+
+        paired = b_id == 0 or not mismatched_blocks
+        for index, (vi_p, vi_line) in enumerate(zip(vi_paras, vi_lines)):
+            label = f"Block {b_id:2d} - Đoạn {index + 1}"
+            if vi_line is not None:
+                label += f" (bắt đầu dòng VI {vi_line})"
+            jp_p = jp_paras[index] if paired and index < len(jp_paras) else ""
+            context_warnings = []
+            for reason, fix in check_text_violations(vi_p, guide_rules, context_warnings, context_rules):
+                errors.append((label, vi_p, reason, fix))
+            for reason, note in context_warnings:
+                warnings.append((label, jp_p, vi_p, reason, note))
+            if (
+                b_id != 0 and jp_p.startswith("「") and jp_p.endswith("」")
+                and jp_p.count("「") == jp_p.count("」") == 1
+                and not (vi_p.startswith('"') and vi_p.endswith('"'))
+            ):
+                warnings.append((
+                    label, jp_p, vi_p, "Lượt thoại JP cần rà ngoặc kép ở đoạn Việt",
+                    'Nếu đoạn Việt là lượt thoại tương ứng, đặt cả lượt trong dấu ngoặc kép "".'
+                ))
+
+        if b_id == 0 or mismatched_blocks:
             continue
 
-        context_warnings = []
-        for reason, fix in check_text_violations(vi_text, guide_rules, context_warnings, context_rules):
-            errors.append((f"Block {b_id:2d}", vi_text, reason, fix))
-        for reason, note in context_warnings:
-            warnings.append((f"Block {b_id:2d}", jp_text, vi_text, reason, note))
-
-        jp_paras = [p.strip() for p in jp_text.split("\n\n") if p.strip()]
-        vi_paras = [p.strip() for p in vi_text.split("\n\n") if p.strip()]
-
-        if b_id != 0 and len(jp_paras) != len(vi_paras):
-            warnings.append((
-                f"Block {b_id:2d}", jp_text, vi_text,
-                f"Lệch số đoạn trong block (JP: {len(jp_paras)} đoạn vs VI: {len(vi_paras)} đoạn)",
-                "Kiểm tra lại bằng `aligner.py --peek <số_chương> --block <id>` để phân biệt lỗi căn chỉnh và dịch thiếu/thừa."
-            ))
-
-        jp_chars, _, ratio = compute_length_ceiling(jp_text, vi_text, is_title=(b_id == 0))
-        if b_id != 0 and jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(ratio, 2) > LENGTH_CEILING_THRESHOLD:
+        jp_chars, _, ratio = compute_length_ceiling(jp_text, vi_text)
+        if jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(ratio, 2) > LENGTH_CEILING_THRESHOLD:
             warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
                 "Đối chiếu với bản Nhật để rà từ bồi hoặc phần giải nghĩa thêm. Giữ cách diễn đạt đã đủ nghĩa và tự nhiên."
             ))
-        elif b_id != 0 and jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(ratio, 2) < LENGTH_FLOOR_THRESHOLD:
+        elif jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(ratio, 2) < LENGTH_FLOOR_THRESHOLD:
             warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (dưới sàn tham chiếu {LENGTH_FLOOR_THRESHOLD:.2f})",
@@ -681,7 +732,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             ))
 
         # Đo chi tiết từng cặp đoạn khi trong block khớp 1:1 số đoạn (tránh lọt lưới do trung bình cộng cả block)
-        if b_id != 0 and len(jp_paras) == len(vi_paras) and len(vi_paras) > 1:
+        if len(vi_paras) > 1:
             for p_idx, (jp_p, vi_p) in enumerate(zip(jp_paras, vi_paras), start=1):
                 p_jp_chars, _, p_ratio = compute_length_ceiling(jp_p, vi_p)
                 if p_jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(p_ratio, 2) > LENGTH_CEILING_THRESHOLD:
@@ -726,19 +777,22 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     if warnings:
         print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo ngữ cảnh, dung lượng hoặc lệch đoạn:\n")
         for s_label, jp, vi, reason, suggestion in warnings:
-            jp_snip = jp if len(jp) <= 50 else jp[:47] + "..."
-            vi_snip = vi if len(vi) <= 65 else vi[:62] + "..."
+            if " - Đoạn " not in s_label:
+                jp = jp if len(jp) <= 50 else jp[:47] + "..."
+                vi = vi if len(vi) <= 65 else vi[:62] + "..."
             print(f"  • {s_label}: {reason}")
-            print(f"    Gốc JP     : \"{jp_snip}\"")
-            print(f"    Dịch VI    : \"{vi_snip}\"")
+            if jp:
+                print(f"    Gốc JP     : \"{jp}\"")
+            if vi:
+                print(f"    Dịch VI    : \"{vi}\"")
             print(f"    💡 Lưu ý   : {suggestion}\n")
 
     if not errors and not warnings:
-        print("✅ [SUCCESS] 0 lỗi! Toàn bộ Scene Blocks hoàn toàn sạch từ cấm và nằm gọn trong khoảng neo dung lượng!")
+        print("✅ [SUCCESS] 0 lỗi cơ học, 0 cảnh báo song ngữ.")
         print("=" * 80)
         return True
     elif not errors:
-        print("✅ [PASSED WITH WARNINGS] Không có vi phạm từ cấm nghiêm trọng. Vui lòng rà soát các cảnh báo ở trên.")
+        print("✅ [PASSED WITH WARNINGS] 0 lỗi cơ học. Rà các cảnh báo ở trên.")
         print("=" * 80)
         return True
     else:

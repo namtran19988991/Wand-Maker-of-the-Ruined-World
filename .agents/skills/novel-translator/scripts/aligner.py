@@ -165,6 +165,7 @@ def align_blocks(jp_text: str, vi_text: str, max_paras_per_block: int = 5):
             "block_id": i + 1,
             "vi_start_line": vi_start_line,
             "vi_end_line": vi_end_line,
+            "vi_paragraph_start_lines": [p["start_line"] for p in vi_chunk_paras],
             "jp_text": jp_chunk_text,
             "vi_text": vi_chunk_text
         })
@@ -368,6 +369,11 @@ def main():
             saved = json.loads(output_path.read_text(encoding="utf-8-sig"))
         except (OSError, ValueError) as error:
             parser.error(f"Không đọc được {output_path.name}: {error}")
+        if isinstance(saved, dict) and isinstance(saved.get("scenes"), list):
+            # Giữ khả năng kiểm tra các file căn chỉnh cũ chưa lưu vị trí từng đoạn.
+            for saved_block, block in zip(saved["scenes"], blocks):
+                if isinstance(saved_block, dict) and "vi_paragraph_start_lines" not in saved_block:
+                    block.pop("vi_paragraph_start_lines", None)
         if saved != payload:
             parser.error(f"{output_path.name} không khớp với đầu vào hiện tại. Tạo lại file căn chỉnh và audit.")
         print(f"✅ {output_path.name} khớp với hai file đầu vào hiện tại.")

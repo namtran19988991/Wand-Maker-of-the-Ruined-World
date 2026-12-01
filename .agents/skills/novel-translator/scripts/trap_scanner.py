@@ -111,6 +111,18 @@ def load_traps_knowledge_base(guide_path: Path):
     return traps
 
 
+def matching_source_lines(lines, phrases, limit=None):
+    """Trả vị trí và câu JP của các dòng khớp, theo thứ tự xuất hiện."""
+    matches = []
+    for line_no, line in enumerate(lines, start=1):
+        phrase = next((phrase for phrase in phrases if phrase in line), None)
+        if phrase is not None:
+            matches.append((line_no, phrase, line.strip()))
+            if len(matches) == limit:
+                break
+    return matches
+
+
 def scan_chapter_traps(jp_text: str, guide_path: Path):
     """
     Quét toàn bộ văn bản tiếng Nhật của chương và phát hiện tất cả các bẫy thực tế có trong chương.
@@ -165,12 +177,15 @@ if __name__ == "__main__":
         workspace = workspace.parent
 
     guide = workspace / ".agents" / "references" / "anti-ai-guide.md"
-    text = jp_file.read_text(encoding="utf-8")
+    text = jp_file.read_text(encoding="utf-8-sig")
     results = scan_chapter_traps(text, guide)
+    lines = text.splitlines()
 
     print(f"Phát hiện {len(results)} bẫy từ cấm thực tế trong {jp_file.name}:")
     for r in results:
         print(f"• [{r['primary_jp']}] ({r['occurrences']} lần) | {r['section']}")
         print(f"  ❌ AI Risk: {r['ai_risk']}")
-        print(f"  ✅ Khóa mộc mạc: {r['mandatory_vi']}")
+        print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
         print(f"  💡 Lý do: {r['note']}")
+        for line_no, phrase, line in matching_source_lines(lines, r["matched_variants"]):
+            print(f"  Dòng {line_no} [{phrase}]: {line}")

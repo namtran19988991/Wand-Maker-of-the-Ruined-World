@@ -137,29 +137,33 @@ def print_expression_pack(sections, phase, selected):
         mappings[code] = ids
 
     if phase:
-        print(f"# Hướng dẫn diễn đạt — {'Tiền kiểm' if phase == 'preflight' else 'Audit'}")
+        label = "Chuẩn bị & Dịch chương" if phase == "preflight" else "Audit"
+        print(f"# Hướng dẫn diễn đạt — {label}")
     print(f"Nguồn hướng dẫn: {EXPRESSION_GUIDE_PATH.name}. Nguồn mẫu: human-samples.md.")
     if phase:
         if phase == "preflight":
-            print("Đọc nguyên tắc và mẫu trước khi chọn câu khóa. Học cách xử lý trong mẫu, giữ giọng của đoạn đang dịch.")
+            print("Học và áp dụng xuyên suốt quá trình tiền kiểm, dịch toàn chương (Pha 2) và rà bản Việt (Pha 3), kể cả với các câu không khóa. Tự chọn mã mẫu phù hợp để xem ví dụ JP-VI bằng sample_extractor.py -s <mã> --syntax.")
         else:
-            print("Đối chiếu từng đề xuất với JP và cả đoạn VI. Tra chi tiết khi cách ngắt hoặc mức độ biểu cảm còn nghi vấn.")
-        selected = [str(num) for num in sections]
+            print("Đối chiếu từng đề xuất với JP và cả đoạn VI. Tự chọn mã mẫu phù hợp để xem ví dụ JP-VI bằng sample_extractor.py -s <mã> --syntax khi cách ngắt hoặc mức độ biểu cảm còn nghi vấn.")
+        for num in sections:
+            sec_key = str(num)
+            print(f"\n{items[sec_key]}")
+            for sample in linked_ids(items[sec_key], "nạp theo pha"):
+                print(f"\n📌 human-samples.md Mục {sample}\n{examples[sample]}")
+            for code, body in items.items():
+                if code.startswith(f"{sec_key}."):
+                    print(f"\n{body}")
+        print("\n## Tra ví dụ chi tiết từ human-samples.md")
+        print("- Dùng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s <mã_mẫu> --syntax` để xem ví dụ JP-VI cho các kỹ thuật khớp với chương.")
+        print("- Hoặc dùng `python -B .agents/skills/novel-translator/scripts/style_extractor.py --technique <mã>` để xem gộp kỹ thuật và toàn bộ mẫu đối chiếu.")
+        return
 
     for code in dict.fromkeys(map(resolve_technique_code, selected)):
         if code not in items:
             sys.exit(f"Không tìm thấy mã kỹ thuật {code} trong {EXPRESSION_GUIDE_PATH.name}.")
         print(f"\n{items[code]}")
-        ids = linked_ids(items[code], "nạp theo pha") if phase else mappings[code]
-        for sample in ids:
+        for sample in mappings[code]:
             print(f"\n📌 human-samples.md Mục {sample}\n{examples[sample]}")
-
-    if phase:
-        print("\n## Các kỹ thuật tra thêm bằng --technique")
-        for code, body in items.items():
-            if "." in code:
-                title = body.splitlines()[0].removeprefix("### ")
-                print(f"- {title} · Mẫu {', '.join(mappings[code])}")
 
 
 def print_style_index(sections: dict):

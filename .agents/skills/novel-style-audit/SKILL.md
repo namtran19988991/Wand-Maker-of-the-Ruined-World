@@ -28,7 +28,7 @@ flowchart TD
 ### Bước 1: Tiền Kiểm Song Ngữ & Nạp Ngữ Cảnh
 
 1. **Nạp tài liệu quy chuẩn nội bộ kỹ năng (nếu chưa đọc trong phiên):**
-   Đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu. Nạp nguyên tắc về cú pháp, nhịp và giọng tường thuật cùng mẫu đối chiếu.
+   Đọc `references/style-audit-rubric.md` (5 Trụ cột & tiêu chí bắt lỗi) và `scripts/report-schema.json` (cấu trúc JSON đầu ra) trước khi bắt đầu soi chiếu. Nạp toàn bộ nguyên tắc chung, các kỹ thuật diễn đạt về cú pháp, nhịp và giọng tường thuật cùng mẫu đại diện:
    ```powershell
    python -B .agents/skills/novel-translator/scripts/style_extractor.py --phase audit
    ```

@@ -17,7 +17,7 @@ Thay `[số]` bằng số chương. Đường dẫn gốc của các công cụ 
 | `aligner.py --peek` | `[số] --block <id> --radius 3` hoặc `[số] --line <dòng VI>`. Bán kính tối đa 5. | Người dịch và BTV khi nghi lệch đoạn. CLI chỉ trả cửa sổ hẹp của nguồn JP và VI. |
 | `linter.py` | `[số].md`, `--preflight <file.json>`, `--aligned <file.json>`, `--audit <file.json>`, `--file <file.txt>`, `--text '<cụm>'` | BTV dùng `--aligned` và `--audit` |
 
-Dùng `style_extractor.py --phase preflight` trước khi chọn câu khóa, và `--phase audit` khi bắt đầu kiểm toán. Lệnh đọc nguyên tắc và mẫu ngắn từ `expression-guide.md` và `human-samples.md`. Dùng `--technique <mã>` để mở một kỹ thuật và mẫu trong `expression-guide.md`. Lệnh `--list` và các số mục 1–10 dùng để tra `style-guide.md`.
+Dùng `style_extractor.py --phase preflight` trước khi chọn câu khóa, và `--phase audit` khi bắt đầu kiểm toán. Lệnh nạp toàn bộ hướng dẫn chung và các kỹ thuật từ `expression-guide.md` kèm mẫu đại diện ngắn từ `human-samples.md`. Dựa vào dấu hiệu của từng kỹ thuật, AI tự chọn mã mẫu để tra ví dụ bằng `sample_extractor.py -s <mã> --syntax`, hoặc dùng `--technique <mã>` để mở gộp kỹ thuật và toàn bộ mẫu đi kèm. Lệnh `--list` và các số mục 1–10 dùng để tra `style-guide.md`.
 
 **Tra cứu dẫn chiếu cũ.** Mục 11 và 12 từng nằm trong `style-guide.md` và dùng cùng số trong bản đầu của `expression-guide.md`. Hiện Mục 11 tương ứng Mục 1 (cú pháp và nhịp câu), còn Mục 12 tương ứng Mục 2 (sắc thái trần thuật). Số sau dấu chấm giữ nguyên. Ví dụ `11.2` thành `1.2`, `12.1` thành `2.1`. CLI vẫn nhận `style_extractor.py 11 12` để mở đầy đủ hai mục và `--technique 11.2 12.1` để tra kỹ thuật theo mã cũ. Dùng số mục mới và tên file khi ghi dẫn chiếu mới. Mã mẫu trong `human-samples.md` dùng hệ đánh số riêng.
 

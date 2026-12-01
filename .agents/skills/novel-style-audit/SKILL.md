@@ -43,21 +43,13 @@ flowchart TD
    - Các Scene Block hoặc **từng đoạn cụ thể** kích hoạt cảnh báo Trần trên (`> 0.88`, nghi bôi chữ) hoặc Sàn dưới (`< 0.42`, nghi gọt quá đà), cùng cảnh báo lệch số đoạn nếu có.
    - Các Scene Block còn sót từ cấm (nếu có).
 
-3. **Tra cứu bổ sung on-demand qua CLI (chỉ chạy khi gặp nghi vấn):**
+3. **Tra cứu bổ sung on-demand qua CLI (chỉ chạy khi gặp nghi vấn về văn phong):**
    - **Quy chuẩn văn phong (`style-guide.md`):**
      ```bash
      python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
      ```
      *(Xem chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).*
-   - **Thực thể, quan hệ xưng hô & thuật ngữ:**
-     ```bash
-     python -B .agents/skills/novel-translator/scripts/entity_recorder.py search "<từ khóa>"
-     ```
-   - **Tiền lệ chuyển ngữ từ các chương trước (chạy khi `entity_recorder.py search` không có kết quả, nghi ngờ tên riêng/thuật ngữ dịch lệch chương trước, hoặc nghi ngờ bản ghi trong `glossary.md` khác với tiền lệ các chương gần nhất):**
-     ```powershell
-     Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern "<cụm từ>" -Context 1,1
-     ```
-     *(Nếu bản dịch đang áp dụng đúng tiền lệ các chương gần nhất nhưng khác `glossary.md`, giữ nguyên cách dùng theo các chương gần nhất, không ép sửa ngược về `glossary.md`, và có thể ghi chú ngắn trong `summary`).*
+   - **Phạm vi tên riêng & thuật ngữ:** BTV mặc định giữ nguyên tên nhân vật và thuật ngữ mà Main Agent đã sử dụng nhất quán; không chạy tra cứu cơ sở dữ liệu thực thể (`entity_recorder.py`) hay tiền lệ chương trước (`Select-String`) để dồn toàn bộ tập trung vào đối chiếu nghĩa, cú pháp, nhịp câu và chống tô vẽ trên cặp JP–VI.
    *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua công cụ trao đổi của môi trường, không tự mở đọc tài liệu cấm).*
 
 4. **Đọc dữ liệu song ngữ:** Đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block hiện có, gồm Block #0 khi có tiêu đề đối chiếu. Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).
@@ -85,7 +77,7 @@ flowchart TD
 3. **Rà soát nhanh trước khi xuất JSON:**
    - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
    - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
-   - Khớp đúng `style_nuances` (danh xưng, kính ngữ, quy chuẩn định danh); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
+   - Giữ nguyên tên nhân vật và thuật ngữ bản dịch đang dùng nhất quán; chỉ sửa xưng hô, hậu tố kính ngữ hoặc dấu câu đặc thù khi thấy lệch rõ rệt ngay trên ngữ cảnh JP–VI và `style_nuances` (như nhầm vai nói làm ngược đại từ, dịch `様` thành 'đại nhân'); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
    - Điền `reason` và `reference` theo rubric. Dẫn mã kỹ thuật trong `expression-guide.md` khi áp dụng hướng dẫn về cú pháp, nhịp hoặc sắc thái. Ghi mã mẫu nếu đã dùng ví dụ cụ thể.
 
 ---

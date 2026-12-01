@@ -26,16 +26,16 @@ Ghi file hoàn chỉnh trước và quét toàn file. Khi sửa, chạy lại tr
 ## Thực thể và tiền lệ
 
 ```powershell
-python -B .agents/skills/novel-translator/scripts/entity_recorder.py search '<từ khóa JP hoặc VI>'
+python -B .agents/skills/novel-translator/scripts/entity_recorder.py search '<từ khóa JP hoặc VI>' ['<từ khóa 2>' ...]
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py character --jp '<tên JP>' --vi '<tên VI>' --role '<vai trò>'
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship --a '<A>' --b '<B>' --self-a '<A tự xưng>' --call-b '<A gọi B>' --note '<khi nào gọi bằng tên, biến thể>'
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --list
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --cat 3 --jp '<câu chú JP>' --vi '<dịch VI>' --type '<loại>' --desc '<ngữ cảnh>'
 ```
 
-`search` dùng chung. Chỉ người dịch cập nhật thực thể. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú.
+Các lệnh trên do người dịch thực hiện. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú.
 
-Nếu cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Khi `glossary.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ theo tiền lệ của các chương gần nhất, không tự ý sửa mục cũ trong `glossary.md`, và thông báo rõ khi bàn giao kèm đề xuất cập nhật `glossary.md` để người dùng quyết định. BTV chỉ dùng tra cứu tiền lệ khi nghi thuật ngữ hoặc tên riêng lệch tiền lệ và `entity_recorder.py search` chưa đủ (hoặc khi nghi ngờ mục trong `glossary.md` khác với tiền lệ chương gần nhất). Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
+Nếu người dịch cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Khi `glossary.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ theo tiền lệ của các chương gần nhất, không tự ý sửa mục cũ trong `glossary.md`, và thông báo rõ khi bàn giao kèm đề xuất cập nhật `glossary.md` để người dùng quyết định. Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV mặc định giữ nguyên tên riêng/thuật ngữ của người dịch (không tra cứu thực thể hay tiền lệ chương trước), và báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
 
 ## Studio
 

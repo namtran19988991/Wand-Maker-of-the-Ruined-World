@@ -15,7 +15,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Chọn dấu ngắt theo chức năng trong tiếng Việt.** Dùng dấu phẩy khi vế sau vẫn gắn với vế trước. Dùng dấu chấm khi ý đã khép hoặc chuyển sang một ý đủ đứng riêng. Dùng từ nối nếu cần làm rõ quan hệ vốn đã có trong nguyên tác. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` có thể giữ nhịp phẩy trong *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
 - **Diễn đạt lại theo nghĩa của cụm hoặc vế.** Có thể dùng động từ trực tiếp thay cho danh từ hóa, lược chủ đề lặp khi chủ thể vẫn rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương. Đối chiếu lại từng ý, các quan hệ thời gian, nguyên nhân, nhượng bộ, điều kiện và sắc thái. Giữ độ hàm súc của nguyên tác.
 
-**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`.
+**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`.
 **Mẫu nạp theo pha:** `15A.1`.
 
 ### 1.1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)
@@ -48,6 +48,12 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Cách giữ nhịp 1:1 chuẩn:** Khi ngữ cảnh tiếng Việt đã đủ rõ và tự nhiên mà không cần đổi cấu trúc gộp câu hay bỏ dấu phẩy, chuyển phần nội dung liên quan (`định giá`) về chung vế 1 và giữ dấu phẩy cùng vế 2 làm phần mô tả cách ghi/trạng thái của danh sách.
 - **Mẫu đối chiếu:** `23.1`.
 
+### 1.6. Tách Bạch Trạng Thái Nền Với Hành Động Chính & Tránh Gắn Nhầm Cụm Bổ Nghĩa (`〜のまま〜する`, `Danh từ + Động từ`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật mô tả chủ thể đang ở trong một trạng thái nền (`パジャマのまま眼鏡をかけ`) rồi thực hiện một hành động tiếp theo, hoặc danh từ đi liền cụm hành động (`園芸書` — sách về làm vườn).
+- **Vấn đề nếu dịch ghép sát không có từ nối/giới từ:** Nếu đặt liền nhau (`"ông vẫn mặc nguyên đồ ngủ đeo kính lên"` hoặc `"đọc sách làm vườn"`), động từ/cụm hành động dễ bị gắn nhầm vào danh từ đứng ngay trước (`đồ ngủ` đeo kính, `sách` đang làm vườn), làm mờ chủ thể hoặc sai nghĩa.
+- **Cách xử lý chuẩn (tránh hiểu máy móc):** Chỉ bổ sung **từ nối hoặc từ chức năng ở mức giới hạn trong nội bộ câu** tại đúng chỗ dễ gắn nhầm (ví dụ: `"mặc nguyên đồ ngủ rồi đeo kính lên"`, `"sách về làm vườn"`). **Không** chèn từ nối máy móc ở đầu câu mới sau dấu chấm (như thêm `"Và"` trước `"Trong lúc đợi hâm nóng,"`) khi câu sau đã mở đầu cho một hành động mới rõ ràng.
+- **Mẫu đối chiếu:** `25.3`.
+
 ---
 
 ## 2. Sắc thái trần thuật
@@ -58,7 +64,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - Giữ dấu hiệu nghe kể, suy đoán hoặc dẫn nguồn ở mức nguyên tác thể hiện.
 - Rà từ chỉ mức độ, từ gợi tâm trạng và từ đệm trong lời kể hoặc câu giải thích cơ chế. Giữ sắc thái khẩu ngữ hay cảm thán khi câu gốc có bằng chứng tương ứng.
 
-**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`.
+**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`.
 **Mẫu nạp theo pha:** `21.1`.
 
 ### 2.1. Không Cảm Thán Hóa Câu Tường Thuật Gián Tiếp Bằng Từ "Lắm" (`〜だったというが`, `〜という`)
@@ -84,6 +90,12 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Vấn đề nếu dịch theo thói quen AI:** AI hay dùng từ `"cứ"` (ví dụ: *"sao cho cứ ai khác ngoài chủ nhân..."*) mang sắc thái nhấn mạnh khẩu ngữ thay vì mô tả khách quan.
 - **Cách xử lý chuẩn:** Dùng từ chỉ định phổ thông, trung tính như `"bất kỳ"` / `"bất kì"` (*"sao cho bất kỳ ai khác ngoài chủ nhân..."*). Chỉ dùng `"cứ"` trong lời thoại hoặc câu tự sự mang sắc thái khẩu ngữ nhấn mạnh rõ rệt.
 - **Mẫu đối chiếu:** `21.5`.
+
+### 2.5. Phân Biệt Trần Thuật Nguyên Nhân (`vì quá... nên...`) Với Cảm Thán (`... quá`) Và Khớp Mốc Thời Gian (`Kể từ lần...`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật nêu mốc thời gian khởi điểm dẫn tới trạng thái hiện tại (`以前...〜てから、〜ている`) kèm cấu trúc nguyên nhân – kết quả (`〜過ぎて〜`).
+- **Vấn đề nếu dịch nén cụt hoặc dùng sai tầng sắc thái:** AI hay dịch nén thành `"Sau lần trước bận quá quên..."`, vừa làm mờ mốc thời gian khởi điểm kéo dài tới hiện tại, vừa dùng dạng cảm thán `[tính từ] + quá` (kiểu *"tôi bận quá không làm được đâu"*) trong câu trần thuật và bỏ mất liên kết nhân quả rõ ràng.
+- **Cách xử lý chuẩn:** Bổ sung từ chức năng thể hiện rõ **mốc thời gian nào, nguyên nhân vì sao và dẫn tới kết quả gì**, đồng thời dùng cấu trúc trần thuật **`quá + [tính từ]`** (`"Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô,"`). Chỉ dùng `[tính từ] + quá` khi đúng là lời thoại hoặc câu cảm thán.
+- **Mẫu đối chiếu:** `25.1`.
 
 ---
 

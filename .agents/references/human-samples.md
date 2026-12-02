@@ -14,7 +14,7 @@
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16, 20 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực; Tinh giản đuôi đệm & Lược quy chiếu thừa) |
-| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21, 24 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan; Chọn cách diễn đạt tự nhiên theo ngữ cảnh) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
 | **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự và vị trí trạng ngữ thời gian và nhịp phẩy khi liệt kê) |
@@ -416,3 +416,14 @@
   - **[23.1] Đưa “định giá” về cụm liệt kê trước dấu phẩy:** `価値評価` thuộc nội dung trong danh sách. Vế sau dấu phẩy cho biết các nội dung được ghi ra sao. Đọc cả hai vế để xác nhận chủ thể của phần mô tả rõ trong tiếng Việt.
     - JP: `渡された荷物リストには魔王から採れた素材とその詳細、価値評価が長々と何ページにも渡り記されていた。`
     - VI: “Trong danh sách hàng hóa được đưa gồm các nguyên liệu thu được từ Ma Vương cùng chi tiết và định giá của chúng, được ghi dài dòng qua nhiều trang.”
+
+---
+
+## 24. Chọn Cách Diễn Đạt Tự Nhiên Theo Ngữ Cảnh (Chương 79)
+
+*Mẫu câu Chương 79 minh họa Mục 3.1 của `expression-guide.md`.*
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[24.1] Thay cấu trúc thô `"không hiểu nổi"` bằng diễn đạt tự nhiên khớp ngữ cảnh (`全体の99％は全く理解が及ばない`):** Trong lời tự sự đánh giá kỹ thuật, tránh dùng `"không hiểu nổi"` vốn mang sắc thái văn nói khá thô. Dựa vào ngữ cảnh, có thể dịch thoát ý nhưng vẫn khớp nội dung gốc (*"còn 99% tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi"*) hoặc chọn cách sát nghĩa, gọn gàng (*"99% tổng thể thì tôi hoàn toàn không thể hiểu được"*).
+    - JP: `「蜘蛛の魔女の疑似餌に近い材質だろう」とか「竜炉グレムリンを元にしている構造だ」などと、理解の取っ掛かりが得られるパーツは圧倒的な少数派で、全体の99％は全く理解が及ばない。`
+    - VI: “Những linh kiện có thể tìm thấy manh mối để hiểu như "chắc là chất liệu gần giống mồi nhử của Tri Chu Phù Thủy" hay "là cấu trúc dựa trên Gremlin Lò Phản Ứng Rồng" chỉ chiếm thiểu số áp đảo, còn 99% tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi.”

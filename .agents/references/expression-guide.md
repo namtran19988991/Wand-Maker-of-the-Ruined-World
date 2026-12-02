@@ -1,6 +1,6 @@
 # Kỹ thuật diễn đạt tiếng Việt
 
-Mục 1 hướng dẫn lựa chọn cú pháp và nhịp câu. Mục 2 hướng dẫn giữ sắc thái khi kể lại, mô tả hoặc giải thích. Ví dụ JP–VI nằm trong [human-samples.md](human-samples.md).
+Mục 1 hướng dẫn lựa chọn cú pháp và nhịp câu. Mục 2 hướng dẫn giữ sắc thái khi kể lại, mô tả hoặc giải thích. Mục 3 hướng dẫn cách dùng từ và diễn đạt tự nhiên theo ngữ cảnh. Ví dụ JP–VI nằm trong [human-samples.md](human-samples.md).
 
 Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` hoặc `2.1`. Dòng `**Mẫu đối chiếu:**` chứa mã mẫu đặt trong backtick. Dòng `**Mẫu nạp theo pha:**` của mỗi mục chọn ví dụ ngắn được in ở đầu lượt dịch và audit. Giữ mã đã dùng khi bổ sung kỹ thuật hoặc thay mẫu.
 
@@ -84,3 +84,21 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Vấn đề nếu dịch theo thói quen AI:** AI hay dùng từ `"cứ"` (ví dụ: *"sao cho cứ ai khác ngoài chủ nhân..."*) mang sắc thái nhấn mạnh khẩu ngữ thay vì mô tả khách quan.
 - **Cách xử lý chuẩn:** Dùng từ chỉ định phổ thông, trung tính như `"bất kỳ"` / `"bất kì"` (*"sao cho bất kỳ ai khác ngoài chủ nhân..."*). Chỉ dùng `"cứ"` trong lời thoại hoặc câu tự sự mang sắc thái khẩu ngữ nhấn mạnh rõ rệt.
 - **Mẫu đối chiếu:** `21.5`.
+
+---
+
+## 3. Cách dùng từ và diễn đạt tự nhiên
+
+> [!IMPORTANT]
+> **Nguyên tắc cốt lõi:** Chọn từ ngữ và cấu trúc diễn đạt tự nhiên theo ngữ cảnh của câu, giữ trọn nội dung và sắc thái nguyên tác. Tránh dùng những cụm văn nói có cảm giác thô, gượng hoặc nặng nề trong ngữ cảnh trần thuật, độc thoại bình tĩnh hay giải thích. Khi cần, có thể chọn giữa cách dịch sát nghĩa gọn gàng và cách dịch thoát ý tự nhiên nhưng vẫn khớp hoàn toàn nội dung gốc.
+
+**Mẫu đối chiếu:** `24.1`.
+**Mẫu nạp theo pha:** `24.1`.
+
+### 3.1. Tránh Cách Dùng Từ Thô "Không ... Nổi" Trong Ngữ Cảnh Trần Thuật / Tự Sự (`〜が及ばない`, `〜できない`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật, tự sự hoặc giải thích diễn đạt giới hạn nhận thức hoặc khả năng bằng lối nói trung tính, khách quan (như `理解が及ばない`, `判別できない`).
+- **Vấn đề nếu dịch theo thói quen AI:** AI hay dùng cấu trúc `"không ... nổi"` (ví dụ: `"tôi hoàn toàn không hiểu nổi"`, `"không phân biệt nổi"`), vốn là lối nói khá thô trong văn nói tiếng Việt và làm câu tự sự bị nặng nề khi nguyên tác không mang sắc thái bức xúc hay gắng gượng.
+- **Cách xử lý chuẩn:** Dựa vào ngữ cảnh của câu để chọn một trong hai hướng phù hợp mà vẫn khớp nội dung gốc:
+  - *Thoát ý tự nhiên:* Dùng cụm diễn đạt trôi chảy, đúng tầng sắc thái của đoạn (ví dụ: `"tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi."`).
+  - *Sát nghĩa, phổ thông:* Dùng cấu trúc trung tính `"không thể..."` hoặc `"không ... được"` (ví dụ: `"99% tổng thể thì tôi hoàn toàn không thể hiểu được"`).
+- **Mẫu đối chiếu:** `24.1`.

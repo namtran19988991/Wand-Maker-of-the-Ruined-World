@@ -95,3 +95,8 @@
 | Thánh nữ Rushe | Glenn Grayling | **tôi** | **Glenn** | Đồng đội trong đội thảo phạt Ma Vương, lịch sự và thân thiện. |
 | Tổng thống Hợp chủng quốc Hoa Kỳ | Long Phù Thủy | **tôi** | **Rồng-kun** | Gọi Long Phù Thủy là Rồng-kun với phong thái chính khách Mỹ, đồng ý giao quyền sở hữu mỏ vàng đổi lấy việc chở mình thả vũ khí hạt nhân. |
 | Long Phù Thủy | Tổng thống Hợp chủng quốc Hoa Kỳ | **ta** | **ngươi** | Ngang ngược đòi quyền sở hữu mỏ vàng sau khi bay siêu tốc, không hiểu tiếng Anh, đuôi câu mang sắc thái đấy/nhé (なの). |
+| Tiên Tri Pháp Sư | Izumi | **tôi** | **cô** | Thường gọi trực tiếp là Izumi-kun; xưng hô cấp trên - cấp dưới lịch sự nhưng rất tin cậy và thân thiết. |
+| Izumi | Tiên Tri Pháp Sư | **tôi** | **ngài** | Thường gọi trực tiếp là Tiên Tri-sama kèm kính ngữ lễ phép (vâng, ạ); thầm yêu mến và luôn hết lòng chăm lo cho ông. |
+| Tiên Tri Pháp Sư | Long Phù Thủy | **tôi** | **cô** | Thái độ mệt mỏi, thẳng thắn trách mắng khi cô gây rắc rối (có thể gọi là 'Con thằn lằn ngốc này'); trong dẫn truyện gọi là 'cô ta' hoặc 'Long Phù Thủy'. |
+| Long Phù Thủy | Tiên Tri Pháp Sư | **ta** | **ông** | Thường gọi trực tiếp là 'Tiên Tri'; giữ giọng tùy hứng, trẻ con với đuôi câu 'đấy / nè / đó' (なの). |
+| Long Phù Thủy | Jemmy | **ta** | **ngươi** | Gọi trực tiếp là 'Jemmy' và khi nói với người khác gọi là 'con nhóc này'; rất cưng chiều vì thích mái tóc và Gremlin lấp lánh của bé. |

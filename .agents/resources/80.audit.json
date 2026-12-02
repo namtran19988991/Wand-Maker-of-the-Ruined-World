@@ -1,0 +1,72 @@
+{
+  "agent": "novel-editor",
+  "chapter": 80,
+  "aligned_sha256": "9856394cdfdaa114d689d4c5fd195fbdbad19921c904c80f5a6c57df59bd0a69",
+  "summary": "Bản dịch Chương 80 bám sát nguyên tác, giữ đúng giọng điệu điềm tĩnh và xử lý tốt các quy chuẩn kính ngữ, hội thoại nhiều đoạn. Cần tinh gọn một vài chỗ bồi từ/cổ trang nhẹ và chỉnh lại chủ thể, trật tự cụm từ ở 3 câu để rõ nghĩa hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Đáng tiếc là dạo gần đây, Tiên Tri Pháp Sư đã không thể rời bỏ cặp kính lão được nữa.",
+      "proposed_text": "Đáng tiếc là dạo gần đây, Tiên Tri Pháp Sư đã không thể thiếu cặp kính lão được nữa.",
+      "reason": "Sửa lỗi kết hợp từ do dịch sát mặt chữ `手放せない` thành `rời bỏ` (vốn dùng cho người/nơi chốn) sang `thiếu` để tự nhiên và đúng trường nghĩa với đồ vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 23,
+      "current_text": "Nơi làm việc của ông là Tòa thị chính quận Bunkyo, cách nhà chỉ một phút đi bộ. Nhìn lá rụng từ hàng cây trong công viên dọc đường, ông cảm nhận được hơi thở mùa thu. Mấy cụ già đi dạo trong công viên cúi đầu vái chào, Tiên Tri Pháp Sư liền gật đầu đáp lễ nhẹ nhàng.",
+      "proposed_text": "Nơi làm việc của ông là Tòa thị chính quận Bunkyo, cách nhà chỉ một phút đi bộ. Nhìn lá rụng từ hàng cây trong công viên dọc đường, ông cảm nhận được mùa thu. Mấy cụ già đi dạo trong công viên cúi đầu vái chào, Tiên Tri Pháp Sư liền gật đầu đáp lễ nhẹ nhàng.",
+      "reason": "Bỏ cụm `hơi thở` không có trong câu gốc `秋を感じる`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 45,
+      "current_text": "Ông dẫn cô thư ký đi ra phía sau tòa thị chính, thấy ngay một con rồng khổng lồ phủ vảy đỏ đang ở đó.",
+      "proposed_text": "Ông dẫn cô thư ký đi ra phía sau tòa thị chính, ở đó có một con rồng khổng lồ phủ vảy đỏ.",
+      "reason": "Bỏ từ bồi `ngay` trong `thấy ngay` vì nguyên tác `そこには赤い鱗の巨大なドラゴンがいた` không nhấn mạnh thời điểm tức thì.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 67,
+      "current_text": "Vừa mới bị Lam Phù Thủy đánh cho một trận tơi bời vì định cuỗm nguyên liệu Ma Vương, ông đã chủ quan nghĩ rằng ít lâu nữa cô ta sẽ ngoan ngoãn hơn. Ai ngờ lại gây ra hẳn vụ bắt cóc xuyên biên giới thế này.",
+      "proposed_text": "Vì cô ta vừa mới bị Lam Phù Thủy đánh cho một trận tơi bời do định cuỗm nguyên liệu Ma Vương, ông đã chủ quan nghĩ rằng ít lâu nữa hẳn sẽ ngoan ngoãn hơn. Ai ngờ lại gây ra hẳn vụ bắt cóc xuyên biên giới thế này.",
+      "reason": "Bổ sung chủ thể `cô ta` ở đầu vế thứ nhất để tránh gây hiểu nhầm `ông` là người bị Lam Phù Thủy đánh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Nêu lại chủ thể tránh mơ hồ)"
+    },
+    {
+      "id": 5,
+      "line_approx": 109,
+      "current_text": "Nghe rõ chưa? Trước hết hãy sang Mỹ trả con bé về đi. Rồi nói với cơ quan có thẩm quyền chuyện Jemmy-chan bị ép chịu chế độ giáo dục quá khắc nghiệt gần như ngược đãi. À phải rồi, nói thẳng với Tổng thống cũng được. Cô có quen biết Tổng thống mà phải không? Đây là chuyện con gái của một pháp sư, tức là nhân vật quan trọng, nên Tổng thống hẳn cũng sẽ lắng nghe. Hãy đưa lý do rằng thấy con bé tội nghiệp quá không đành lòng nhìn nên mới ra tay lên hàng đầu...\"",
+      "proposed_text": "Nghe rõ chưa? Trước hết hãy sang Mỹ trả con bé về đi. Rồi nói với cơ quan có thẩm quyền chuyện Jemmy-chan bị ép chịu chế độ giáo dục quá khắc nghiệt gần như ngược đãi. À phải rồi, nói thẳng với Tổng thống cũng được. Cô có quen biết Tổng thống mà phải không? Đây là chuyện con gái của một pháp sư, tức là nhân vật quan trọng, nên Tổng thống hẳn cũng sẽ lắng nghe. Hãy đưa lên hàng đầu cái cớ là thấy con bé tội nghiệp quá không đành lòng nhìn...\"",
+      "reason": "Đưa cụm `lên hàng đầu` về ngay sau `đưa` để không bị tách rời quá xa khỏi tân ngữ `cái cớ` (`建前を前面に押し出して`), đồng thời bỏ cụm thêm `nên mới ra tay`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Đảo cụm từ tránh tách rời động từ và bổ ngữ)"
+    },
+    {
+      "id": 6,
+      "line_approx": 139,
+      "current_text": "Bàn giao phần việc còn lại cho nhân viên phụ trách ngoại giao ở quận Minato xong, Tiên Tri Pháp Sư vừa trải qua một phen lao tâm khổ tứ đến muốn rụng cả tóc liền lê thân xác rã rời quay về tòa thị chính quận.",
+      "proposed_text": "Bàn giao phần việc còn lại cho nhân viên phụ trách ngoại giao ở quận Minato xong, Tiên Tri Pháp Sư vừa trải qua một phen lao tâm khổ tứ đến muốn rụng cả tóc liền rã rời quay về tòa thị chính quận.",
+      "reason": "Cắt bỏ cụm `lê thân xác` bôi thêm so với `へとへとになって区役所に戻った`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 175,
+      "current_text": "Ông còn phải tiếp tục làm việc quá tải thế này tới bao giờ? Và còn trụ được tới bao giờ?",
+      "proposed_text": "Phải tiếp tục làm việc quá tải thế này tới bao giờ? Còn trụ được tới bao giờ?",
+      "reason": "Cắt chủ ngữ `Ông` và liên từ `Và` không có trong câu gốc `いつまでこんな過剰労働を続ける？　続けられる？`, giữ đúng nhịp độc thoại nội tâm dồn dập.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 241,
+      "current_text": "\"Nếu Tiên Tri-sama chuyển về quê sống, tôi cũng muốn được theo hầu ngài. Dù là ở đâu, đến bao giờ, tôi cũng muốn được ở bên nâng đỡ Tiên Tri-sama.\"",
+      "proposed_text": "\"Nếu Tiên Tri-sama chuyển về quê sống, tôi cũng muốn được đi cùng ngài. Dù là ở đâu, đến bao giờ, tôi cũng muốn được ở bên nâng đỡ Tiên Tri-sama.\"",
+      "reason": "Thay `theo hầu` mang sắc thái cổ trang bằng `đi cùng` khớp với `お供させて頂きたい` trong bối cảnh hiện đại.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    }
+  ]
+}

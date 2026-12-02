@@ -1,0 +1,430 @@
+{
+  "chapter": "80",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "👶 QUY CHUẨN NÓI NGỌNG & BIẾN ÂM (Mục 1 style-guide.md)",
+      "rules": [
+        "TUYỆT ĐỐI CẤM dùng dấu gạch nối chia cắt từ (như `cẩ-n thậ-n`, `chà-o`, `mừ-ng`).",
+        "Dùng biến âm phụ âm/vần ngọt ngào và tự nhiên: \"H-hông... sao?\", \"Mừn dề nà ạ!\", \"Nủ ngon ạ!\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "80　夢のセカンドライフ",
+      "vi_text": "# Chương 80: Cuộc sống thứ hai trong mơ"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "朝、自宅で目覚めた未来視の魔法使いは、サボテンに霧吹きで水をやってから洗面所で歯磨きをした。以前忙し過ぎて世話を忘れ観葉植物を枯らしてしまってから、手のかからないサボテンしか置いていない。\n\n歯磨きをしたらパジャマのまま眼鏡をかけ、タッパーに入れていた食事を耐熱皿に移し火魔法で温める。そして加熱している間、園芸書を黙々と読む。\n\n未来視の魔法使いは、最近残念ながら老眼鏡が手放せなくなっていた。\n\nグレムリン災害当時、三十代後半に差し掛かったばかりだった未来視の魔法使いは四十代になっている。\n\n数え上げるのも億劫な大事件、難事件の数々に血反吐を吐きながら対処し駆けずり回り、無理に無理を重ねて過労死一直線の過剰労働を続けてきた結果、四十代の未来視の魔法使いは六十代にしか見えないほど老け込んでいた。",
+      "vi_text": "Sáng thức dậy ở nhà riêng, Tiên Tri Pháp Sư xịt nước cho cây xương rồng rồi vào phòng rửa mặt đánh răng. Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô, ông chỉ đặt mỗi xương rồng không tốn công chăm chút.\n\nĐánh răng xong, ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên, chuyển phần cơm để trong hộp nhựa sang đĩa chịu nhiệt và dùng hỏa ma pháp hâm nóng. Trong lúc đợi hâm nóng, ông lặng lẽ đọc sách về làm vườn.\n\nĐáng tiếc là dạo gần đây, Tiên Tri Pháp Sư đã không thể rời bỏ cặp kính lão được nữa.\n\nThời điểm thảm họa Gremlin xảy ra, Tiên Tri Pháp Sư mới bước sang cuối độ tuổi ba mươi, nay đã ngoài bốn mươi rồi.\n\nÔng phải chạy ngược chạy xuôi đến mức như muốn hộc máu để xử lý hàng loạt vụ việc lớn và nan giải nhiều tới mức ngại cả đếm, lại cố quá sức hết lần này đến lần khác, làm việc quá tải trên đà lao thẳng tới chết vì kiệt sức. Kết quả là mới tuổi bốn mươi mà Tiên Tri Pháp Sư đã trông già nua như thể đã bước sang tuổi sáu mươi"
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "味覚は鈍り、腰は痛む。肩こりも激しい。最近は警備隊が装備と魔力の充実で力をつけてきてくれているのもあり、前線に出る機会はめっきり減った。\n\n特に先月甲３類を討伐する際に腰をやってからは、秘書に涙ながらに説き伏せられ、余程の事がない限り戦わない事を誓わされてしまった。ここ一カ月は警備隊の魔法スクロールやマモノバサミに魔力を充填するだけで、戦いに出ていない。\n\nトイレが近くなったのも悩みの一つで、嫌でも老いを実感させられる。\n\n会社員時代の同期はまだまだ働き盛りで、息子や娘の進学や就職について悩んでいると聞く。しかし、未来視の魔法使いは過労と心労で老いが早い。もう高齢者に見られてもおかしくない有様だった。\n\n朝食を終えた未来視の魔法使いはスーツに着替え、鞄と魔法杖を持ち出勤する。",
+      "vi_text": "Vị giác cùn đi, lưng thì đau nhức. Vai cũng cứng đờ. Dạo gần đây, nhờ đội cảnh vệ đã có thêm trang bị và ma lực dồi dào nên mạnh lên nhiều, cơ hội ông phải ra tiền tuyến cũng giảm hẳn.\n\nĐặc biệt là từ sau lần bị đau lưng khi đi tiêu diệt ma vật hạng Giáp 3 vào tháng trước, ông bị cô thư ký vừa khóc vừa thuyết phục, bắt phải thề rằng sẽ không tham chiến trừ khi có chuyện bất đắc dĩ. Suốt một tháng nay, ông chỉ nạp ma lực vào cuộn phép và bẫy ma thú cho đội cảnh vệ chứ không ra trận lần nào.\n\nChuyện đi vệ sinh thường xuyên hơn cũng là một nỗi phiền muộn, muốn lờ đi cũng không được mà buộc phải nhận ra mình đang già đi.\n\nNghe nói những đồng nghiệp cùng khóa thời còn làm nhân viên công ty vẫn đang ở độ tuổi sung sức, còn đang bận tâm chuyện thi cử và xin việc của con trai con gái. Thế nhưng Tiên Tri Pháp Sư lại già nhanh vì làm việc quá sức và áp lực tinh thần. Bộ dạng hiện giờ có bị người ta nhìn thành người cao tuổi cũng không có gì lạ.\n\nĂn sáng xong, Tiên Tri Pháp Sư thay sang bộ vest, cầm cặp táp và trượng phép đi làm."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "職場である文京区役所は自宅から徒歩１分。通り道にある公園の木々の落葉に秋を感じる。公園を散歩する老人たちに拝むように頭を下げられ、未来視の魔法使いは軽く会釈を返した。\n\n現金なもので、それだけで少し気分が良くなる。敬われるのは心地よい。\n\n街の人々から「未来視様」「お大臣様」「救世主様」とヨイショされるとついつい気持ちよくなってしまい、激務をしていて良かった～、と思うのだ。\n\n未来視の魔法使いは老若男女から大人気で、老人には拝まれるし、若い女性にはモテるし、小学生は「みえるみえる、未来がみえる！　ぜんぶお見通しだぞ！」と未来視ゴッコをする。これにはブラック労働超越者もニッコリだ。身を粉にして働いているのだから、それぐらいの賞賛を浴びないとやっていられない。贔屓のうどん屋の気難しいオヤジさんも、未来視が注文すると黙って旬の美味しい天ぷらを二つもサービスしてくれる。役得だ。\n\n未来視が文京区役所入口の衛兵に軽く頷いて中に入ると、職員たちは一斉に「おはようございます」と唱和して挨拶をしてくれる。鷹揚に応えて挨拶を返すと、早速秘書が書類を持ってきた。",
+      "vi_text": "Nơi làm việc của ông là Tòa thị chính quận Bunkyo, cách nhà chỉ một phút đi bộ. Nhìn lá rụng từ hàng cây trong công viên dọc đường, ông cảm nhận được mùa thu đã đến. Mấy cụ già đi dạo trong công viên cúi đầu vái chào, Tiên Tri Pháp Sư liền gật đầu đáp lễ nhẹ nhàng.\n\nCon người cũng thật thực tế, chỉ bấy nhiêu thôi cũng khiến tâm trạng ông khá lên đôi chút. Được kính trọng mang lại cảm giác rất dễ chịu.\n\nMỗi lần được người dân trong phố tung hô bằng những cái tên như \"Tiên Tri-sama\", \"Bộ trưởng-sama\", \"Đấng Cứu Thế-sama\", ông lại cảm thấy lâng lâng, rồi thầm nghĩ làm việc cật lực kể cũng đáng.\n\nTiên Tri Pháp Sư rất được lòng đủ mọi tầng lớp từ già trẻ gái trai: người già thì vái lạy, phụ nữ trẻ thì ái mộ, còn học sinh tiểu học thì chơi trò đóng giả Tiên Tri, hô vang \"Thấy rồi thấy rồi, thấy tương lai rồi! Ta nhìn thấu hết rồi đấy!\". Ngay cả người siêu việt làm việc cật lực đến kiệt sức như ông cũng phải mỉm cười trước cảnh đó. Ông đang dốc hết sức mình ra làm việc, nếu không được khen ngợi chừng ấy thì khó mà trụ nổi. Ngay cả ông chủ khó tính ở quán udon quen thuộc mỗi lần thấy Tiên Tri gọi món cũng lặng lẽ tặng thêm hai phần tempura ngon lành đúng mùa. Đúng là đặc quyền nghề nghiệp.\n\nKhi Tiên Tri khẽ gật đầu với lính gác ở cổng Tòa thị chính quận Bunkyo rồi bước vào trong, các nhân viên đồng loạt hô vang \"Chào buổi sáng\" để chào ông. Ông điềm đạm gật đầu đáp lại, ngay lập tức, cô thư ký đã mang tài liệu tới."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "鞄を預かる秘書の顔色を見て、ほんのり気分の良かった未来視の魔法使いは真顔になる。\n\n問題の無い日の方が珍しいとはいえ、朝っぱらから問題があるとテンションは下がる。\n\n「おはようございます、未来視様。裏に竜の魔女様がいらっしゃっています」\n\n「ああ……そうだったな。あの女、国際問題起こしやがって……」\n\n「御心痛、お察しします。私が話をつけましょうか？」",
+      "vi_text": "Nhìn sắc mặt của cô thư ký khi đón lấy chiếc cặp táp, Tiên Tri Pháp Sư vừa mới thấy vui vẻ đôi chút liền nghiêm mặt lại.\n\nDù những ngày không có rắc rối gì mới là chuyện hiếm, nhưng mới sáng sớm đã có chuyện thì tinh thần cũng tụt xuống hẳn.\n\n\"Chào buổi sáng, Tiên Tri-sama. Phía sau có Long Phù Thủy-sama đang đợi ạ.\"\n\n\"À... đúng rồi nhỉ. Con nhỏ đó, dám gây ra vấn đề quốc tế...\"\n\n\"Tôi hiểu nỗi bận tâm của ngài. Để tôi ra nói chuyện với cô ấy nhé?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「いや、和泉いずみくんではナメられる。俺が出よう」\n\n秘書を連れて役所の裏手に行くと、そこには赤い鱗の巨大なドラゴンがいた。\n\nそしてそのドラゴンの背中で、三歳ほどの虹色の髪の幼女が楽しそうにジャンプしている。極彩色の長い髪は日の光を受けて宝石のように輝き、服の胸元から見える大きなグレムリンはオパールのように複雑な煌めきを発していた。\n\nいかにも竜の魔女が好みそうなキラキラピカピカの見た目である。\n\n「Drago,  zoooom!  Vroom, vroom!!」",
+      "vi_text": "\"Không, để Izumi-kun ra mặt thì sẽ bị coi thường mất. Để tôi ra.\"\n\nÔng dẫn cô thư ký đi ra phía sau tòa thị chính, ở đó có một con rồng khổng lồ phủ vảy đỏ.\n\nVà trên lưng con rồng ấy, một bé gái chừng ba tuổi có mái tóc màu cầu vồng đang nhảy nhót vui vẻ. Mái tóc dài sặc sỡ ánh lên rực rỡ như đá quý dưới nắng, còn viên Gremlin lớn lộ ra nơi cổ áo trước ngực thì tỏa thứ ánh sáng lấp lánh nhiều sắc độ như đá opal.\n\nMột vẻ ngoài lấp lánh rực rỡ đúng kiểu Long Phù Thủy thích.\n\n\"Drago, zoooom! Vroom, vroom!!\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "幼女は竜の背中でぴょんぴょん飛び、どうやら竜の魔女に遊覧飛行を催促しているようだった。\n\nアメリカから誘拐されてきた子供のはずだが、全く怯えた様子がなく、むしろワクワクが爆発しそうだ。なかなか図太い。\n\n「あ、未来視来たの。こいつ、ジェミーって名前なの。昨日ウチの美髪担当官に任命したの。移住手続き任せたの」\n\n「ふざけるな」\n\n未来視の魔法使いは頭痛を覚え、額を指で揉んだ。",
+      "vi_text": "Cô bé nhảy tưng tưng trên lưng rồng, có vẻ đang nài nỉ Long Phù Thủy cho bay dạo một vòng.\n\nRõ ràng là đứa trẻ bị bắt cóc từ Mỹ về, thế nhưng cô bé lại không hề tỏ ra sợ hãi, thậm chí trông còn sắp bùng nổ vì phấn khích. Gan dạ thật đấy.\n\n\"À, Tiên Tri tới rồi à. Con nhóc này tên là Jemmy đấy. Hôm qua ta vừa bổ nhiệm nó làm quan phụ trách chăm sóc tóc đẹp bên chỗ ta rồi đấy. Thủ tục nhập cư giao cho ông đấy.\"\n\n\"Đừng có đùa.\"\n\nTiên Tri Pháp Sư thấy đau đầu, đưa tay day trán."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "砲台鳳仙花の種をアメリカの鉱山に輸送していた竜の魔女は、帰るついでにアメリカの子供を誘拐してきた。\n\nどうやら親が超越者らしく、グレムリン持ちの子供だ。舌足らずなせいで魔法は唱えられない。しかし、魔力が多いし、コントロールもできているようだ。\n\n魔王素材をくすねようとして青の魔女にボコボコにされたばかりなので、当分は大人しいだろうと油断していた。まさか国境を超えた拉致問題を引き起こすとはやってくれる。\n\n竜の魔女の副官の財前からの秘密裏の通報が無ければ、相当発覚が遅れていただろう。\n\n「この馬鹿トカゲ。国際問題だぞ。返してこい！」",
+      "vi_text": "Trong lúc vận chuyển hạt giống Pháo Đài Phượng Tiên Hoa tới khu mỏ ở Mỹ, Long Phù Thủy tiện đường về đã bắt cóc luôn một đứa trẻ người Mỹ mang theo.\n\nXem ra cha mẹ cô bé là người siêu việt, nên đứa trẻ này cũng có Gremlin. Vì còn nói ngọng nên chưa niệm được ma pháp. Tuy nhiên, lượng ma lực của cô bé rất dồi dào và có vẻ cũng kiểm soát được rồi.\n\nVừa mới bị Lam Phù Thủy đánh cho một trận tơi bời vì định cuỗm nguyên liệu Ma Vương, ông đã chủ quan nghĩ rằng ít lâu nữa cô ta sẽ ngoan ngoãn hơn. Ai ngờ lại gây ra hẳn vụ bắt cóc xuyên biên giới thế này.\n\nNếu không có tin báo mật từ Zaizen, phụ tá của Long Phù Thủy, chắc hẳn phải lâu lắm chuyện này mới bị phát hiện.\n\n\"Con thằn lằn ngốc này. Đây là vấn đề quốc tế đấy. Mau đem trả lại đi!\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「嫌なの、私は助けてやっただけなの。こいつ親に虐待されてたの。これは善意の保護なの！」\n\n「嘘つけ」\n\n「Drago～！」\n\n「はいはい、遊んでやるから黙ってるの。いま大人のお話してるの」\n\nジェミーは竜の魔女の尻尾で空中に放り投げられると大歓声を上げてはしゃぎ、30mは投げ上げられていそうな高い高いを何度もねだった。",
+      "vi_text": "\"Không chịu đâu, ta chỉ cứu nó thôi đấy. Con nhóc này bị cha mẹ ngược đãi đấy. Đây là bảo hộ xuất phát từ lòng tốt đấy!\"\n\n\"Nói dối.\"\n\n\"Drago~!\"\n\n\"Rồi rồi, lát ta chơi cùng, giờ im lặng chút nào. Người lớn đang nói chuyện đấy.\"\n\nJemmy được đuôi của Long Phù Thủy hất tung lên không trung liền reo hò thích thú, liên tục đòi được tung cao tới chừng 30m thêm nhiều lần nữa."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "それを見ていた未来視は竜の魔女を疑いつつも、少し考えた。\n\n誘拐されてきたという話だし、それは間違いなさそうだが、攫われたはずの幼女に恐怖が無さ過ぎる。親から引き離されるだけで大泣きする年頃のはずだが。\n\n一抹の疑問を覚えた未来視の魔法使いは、幼女ジェミーの未来を視た。\n\nもし、万が一、本当に虐待されていた子供なのだとしたら、竜の魔女にこのまま返させるのは問題がある。無論虐待されたからといって誘拐するのにも問題があるのだが。\n\n三回未来視魔法を唱えてジェミーの未来を確かめた未来視の魔法使いは判断に困り、口元に手を当て唸った。",
+      "vi_text": "Tiên Tri nhìn cảnh đó, tuy vẫn nghi ngờ Long Phù Thủy nhưng cũng thoáng suy nghĩ.\n\nNghe nói là bị bắt cóc thật, chuyện đó chắc chắn không sai, nhưng một bé gái bị bắt cóc mà lại không hề có chút sợ hãi nào thì quá lạ. Đáng lẽ đây phải là độ tuổi chỉ cần bị tách khỏi cha mẹ là đã khóc ầm lên rồi.\n\nNảy sinh chút nghi vấn, Tiên Tri Pháp Sư liền nhìn thử tương lai của bé gái Jemmy.\n\nNếu lỡ như đây thực sự là một đứa trẻ bị ngược đãi, để Long Phù Thủy cứ thế trả về sẽ nảy sinh vấn đề. Đương nhiên, dù có bị ngược đãi thì việc bắt cóc cũng vẫn là sai.\n\nNiệm ma pháp tiên tri ba lần để xác nhận tương lai của Jemmy xong, Tiên Tri Pháp Sư khó xử ra mặt, đưa tay lên miệng khẽ rên."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "ジェミーをこのまま親元に返した場合、父親の魔法使いによる厳しい教育が再開する。やっている事は勉強と運動なのだが、ジェミーはずっと半べそで、嫌がって逃げ出そうとしては連れ戻され、折檻を受けている。\n\n三歳と言えば遊びたい盛りだ。詰め込み教育は逆効果というのが常識。\n\n視た限りでは、虐待といえば虐待だし、厳格な英才教育といえばそうにも思える……という微妙なラインだった。躾は厳しいが、ちゃんと眠れるようだし、食べれてもいる。むしろ食事は大変良い物に視えた。\n\n幼女が泣いていると、親が酷い事をしているように見えてしまう。しかし「物を盗ってはいけない」とか「友達を叩いてはいけない」といった必須教育のために厳しく叱っても、子供は泣く。子供が泣いているから親が悪いとは限らない。\n\n「これは……うーむ……」",
+      "vi_text": "Nếu cứ thế trả Jemmy về với gia đình, quá trình giáo dục hà khắc của người cha pháp sư sẽ tiếp diễn. Nội dung chỉ là học hành và vận động, nhưng Jemmy lúc nào cũng mếu máo, mỗi lần không chịu nổi định chạy trốn lại bị lôi về đánh phạt.\n\nBa tuổi là độ tuổi thích chơi đùa. Nhồi nhét ép buộc chỉ phản tác dụng, đó là lẽ thường.\n\nTheo những gì ông nhìn thấy, bảo là ngược đãi cũng đúng mà bảo là giáo dục tài năng nghiêm khắc cũng có lý... ranh giới rất mong manh. Kỷ luật rất nghiêm, nhưng cô bé vẫn được ngủ đủ, ăn uống đầy đủ. Thậm chí bữa ăn trông còn rất tốt nữa là đằng khác.\n\nThấy một bé gái khóc thì dễ nghĩ rằng cha mẹ đang làm chuyện tàn nhẫn. Thế nhưng ngay cả khi nghiêm khắc mắng mỏ để dạy những điều bắt buộc như \"không được lấy trộm đồ\" hay \"không được đánh bạn\", trẻ con vẫn khóc. Không thể chỉ vì thấy trẻ con khóc mà kết luận cha mẹ xấu được.\n\n\"Chuyện này... ừm...\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「未来視たの？　じゃ、私の言う事正しいって分かったの。こいつは私の巣に住むのが大正解なの」\n\n「Wooooooo!  Yeahhhhhhhhhhhhhhh!」\n\n「確かにお前と一緒の方が楽しそうではあるな。だがお前はジェミーちゃんの事を考えているわけではないだろう。その子が欲しいだけだ。\n\nいいか？　まずアメリカに返しにいけ。で、ジェミーちゃんが虐待に近いかなりハードな教育を強制させられているという話を然るべき部署に言え。ああそうだ、大統領でもいいな。お前大統領と知り合いだろう？　魔法使いの、つまり要人の娘の問題なんだから、大統領も耳を傾けるだろう。その子が可哀そうで見ていられなかったという建前を前面に押し出してだな……」\n\n「ヤなの。お前も言ってやるの、ジェミー。お前は私のとこにいたいの。ドラゴンがラブなの」",
+      "vi_text": "\"Ông nhìn tương lai rồi à? Vậy thì ông hiểu lời ta nói là đúng rồi đấy. Con nhóc này sống ở tổ của ta là chuẩn nhất rồi đấy.\"\n\n\"Wooooooo! Yeahhhhhhhhhhhhhhh!\"\n\n\"Đúng là ở cùng cô trông có vẻ vui hơn thật. Nhưng cô đâu phải thật sự nghĩ cho Jemmy-chan. Cô chỉ muốn có con bé thôi chứ gì.\n\nNghe rõ chưa? Trước hết hãy sang Mỹ trả con bé về đi. Rồi nói với cơ quan có thẩm quyền chuyện Jemmy-chan bị ép chịu chế độ giáo dục quá khắc nghiệt gần như ngược đãi. À phải rồi, nói thẳng với Tổng thống cũng được. Cô có quen biết Tổng thống mà phải không? Đây là chuyện con gái của một pháp sư, tức là nhân vật quan trọng, nên Tổng thống hẳn cũng sẽ lắng nghe. Hãy đưa lý do rằng thấy con bé tội nghiệp quá không đành lòng nhìn nên mới ra tay lên hàng đầu...\"\n\n\"Không thích đấy. Ngươi cũng nói phụ ta đi, Jemmy. Ngươi muốn ở chỗ ta cơ mà. Ngươi thích rồng lắm cơ mà.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「Yeah! Love Drago～！」\n\n虹色の髪の幼女はドラゴンの首にしがみついて頬ずりをし、嬉しそうに言う。\n\n未来視は「いいからまず返せ」「その子を助けるならちゃんと手続きを踏め」「俺に尻ぬぐいをさせるな」という数々の言葉をグッと飲み込んだ。大人の都合で幼い子供を翻弄するのは道義にもとる。\n\n未来視は再び三度未来を視て、戦争や国際関係悪化の引き金にならない事だけを確認してから、竜の魔女を帰らせた。\n\n突風と共に飛び立ち、楽しそうな幼女の笑い声と共に遠ざかるドラゴンを見送ってから、未来視の魔法使いは秘書から目薬を受け取り目にさした。",
+      "vi_text": "\"Yeah! Love Drago~!\"\n\nBé gái tóc cầu vồng ôm chặt lấy cổ con rồng rồi dụi má vào, vui vẻ nói.\n\nTiên Tri nuốt ngược hàng loạt câu nói như \"Không nói nhiều, mau trả về ngay\", \"Muốn cứu đứa trẻ đó thì phải làm đúng thủ tục\", \"Đừng bắt tôi đi dọn hậu quả cho cô\" vào trong. Lôi kéo một đứa trẻ nhỏ tuổi vào chuyện của người lớn là trái với đạo lý.\n\nTiên Tri nhìn tương lai thêm ba lần nữa, chỉ để xác nhận rằng chuyện này sẽ không châm ngòi cho chiến tranh hay làm xấu đi quan hệ quốc tế, rồi mới cho Long Phù Thủy quay về.\n\nTiễn con rồng vỗ cánh bay lên cùng luồng gió mạnh và khuất dần theo tiếng cười vui vẻ của bé gái, Tiên Tri Pháp Sư nhận lấy lọ thuốc nhỏ mắt từ cô thư ký rồi nhỏ vào mắt."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "以前は脳へのダメージばかりが気になっていた未来視魔法だが、老眼のケが出てきた頃から精度が微妙に落ちはじめ、目が疲れるようになってきた。\n\n治癒魔法でいっとき疲労を癒したところで、今までに積もり積もってきた過労による体のガタまでは治らない。治癒魔法は若返りの魔法ではないのだ。\n\n「ふーっ……和泉くん、午前の予定を変更する。港区の駐日アメリカ大使に会いに行く。直接会って、事情を話して、虐待されていた子供を保護したと説明しよう。理由はどうあれ結果だけ見れば間違ってもいない。その線で押せば……」\n\n「未来視様、前時代の話になりますが、アメリカには児童虐待防止法があります。児童虐待が疑われる家に警察の部隊が突入し、親を取り押さえ、子供を保護した事例もあります。法や価値観が変わっていないのなら、拉致の罪を虐待児童保護の功である程度は相殺できるかと。アメリカの現行法は分かりませんが……」\n\n「いや良い情報だ。そうだな、そういう前例があるなら……待てよ、青の魔女に頼んで駐日大使に説明をしてもらった方がいいか？　青からコンラッドに繋げて、コンラッドから大統領に話を通すのが一番印象がいい？　いや青の魔女はそういう政治的駆け引きが嫌いだ。むしろ逆効果か？」",
+      "vi_text": "Trước kia ông chỉ bận tâm tới tổn thương não bộ do ma pháp tiên tri gây ra, nhưng từ dạo bắt đầu có dấu hiệu viễn thị, độ chính xác cũng giảm nhẹ đi và mắt ông bắt đầu thấy mỏi.\n\nDù có dùng ma pháp trị liệu xoa dịu cơn mệt mỏi nhất thời, những hư hao cơ thể tích tụ suốt thời gian dài làm việc quá sức cũng không thể khỏi hẳn được. Ma pháp trị liệu không phải ma pháp giúp trẻ lại.\n\n\"Phù... Izumi-kun, đổi lịch trình buổi sáng đi. Chúng ta tới gặp Đại sứ Mỹ tại Nhật ở quận Minato. Gặp trực tiếp nói rõ đầu đuôi, giải thích rằng ta đã bảo hộ một đứa trẻ bị ngược đãi. Dù lý do ban đầu là gì thì chỉ xét kết quả cũng không hẳn là sai. Cứ theo hướng đó mà trình bày...\"\n\n\"Tiên Tri-sama, tuy là chuyện từ thời kỳ trước, nhưng ở Mỹ có Đạo luật Phòng chống Ngược đãi Trẻ em đấy ạ. Từng có tiền lệ lực lượng cảnh sát xông vào nhà bị nghi ngược đãi trẻ em, khống chế cha mẹ để bảo hộ đứa trẻ. Nếu luật pháp và giá trị quan bên đó vẫn chưa thay đổi, tôi nghĩ công lao bảo hộ trẻ em bị ngược đãi phần nào có thể bù đắp cho tội danh bắt cóc. Dù tôi không rõ luật hiện hành của Mỹ thế nào...\"\n\n\"Không, thông tin hay đấy. Đúng vậy, nếu có tiền lệ như thế thì... khoan đã, hay là nhờ Lam Phù Thủy giải thích với Đại sứ tại Nhật thì tốt hơn nhỉ? Từ Lam nối qua Conrad, rồi Conrad chuyển lời lên Tổng thống thì ấn tượng sẽ tốt nhất chăng? Không, Lam Phù Thủy ghét mấy trò toan tính chính trị kiểu đó. Có khi lại phản tác dụng.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "それから未来視の魔法使いは秘書と相談し、結局午前中いっぱいを使い駐日大使を訪ね、事情を説明し頭を下げた。\n\n幸い、駐日大使はジェミーへの同情と日本側の判断への理解を示してくれ、事態を重く見て帰還魔法使いの外交官を本土へ飛ばしてくれた。要人の家族の無事と家庭問題について、すぐに大統領に知らされるだろう。\n\n念のため一カ月先まで視たが、ジェミーの身柄についての問題は穏やかに対話が進むようだ。\n\n後の仕事を港区の外交担当者に引き継ぎ、禿げ上がりそうな心労に晒された未来視の魔法使いは、へとへとになって区役所に戻った。\n\n昼食を食べに出かける気力も無く、執務室の椅子にドッカリ身を預けぼんやり天井を見上げていると、秘書がお茶と温かい軽食を持ってきてくれる。",
+      "vi_text": "Sau đó Tiên Tri Pháp Sư bàn bạc cùng cô thư ký, kết quả là mất trọn cả buổi sáng để tới thăm Đại sứ tại Nhật, giải thích đầu đuôi sự việc và cúi đầu xin lỗi.\n\nMay mắn là Đại sứ tại Nhật tỏ ra cảm thông với Jemmy và thấu hiểu cho phán đoán của phía Nhật Bản, coi trọng sự việc nên đã cho một nhà ngoại giao sử dụng ma pháp trở về bay thẳng về bản quốc. Chuyện thành viên gia đình nhân vật quan trọng vẫn bình an và vấn đề trong gia đình đó hẳn sẽ sớm được báo lên Tổng thống.\n\nĐể chắc ăn, ông nhìn trước tới một tháng sau thì thấy vấn đề quyền nuôi dưỡng Jemmy có vẻ sẽ được trao đổi một cách ôn hòa.\n\nBàn giao phần việc còn lại cho nhân viên phụ trách ngoại giao ở quận Minato xong, Tiên Tri Pháp Sư vừa trải qua một phen lao tâm khổ tứ đến muốn rụng cả tóc liền lê thân xác rã rời quay về tòa thị chính quận.\n\nKhông còn chút sức lực nào để ra ngoài ăn trưa, ông ngả người ngồi phịch xuống ghế trong phòng làm việc, thẫn thờ ngước nhìn trần nhà thì cô thư ký mang trà và bữa ăn nhẹ còn ấm tới."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「ああ……ありがとう。和泉くんも休憩をとってくれ」\n\n「はい。私もお昼をここでご一緒してよろしいですか？」\n\n未来視の魔法使いが頷くと、秘書はにっこり笑い、可愛らしい弁当箱を広げ隣で食べ始めた。\n\n未来視の魔法使いも、秘書の手作りらしい昼食に箸をつける。野菜に魚に米にと、バランスが取れ食べやすく味付けも好みな完璧なランチだ。\n\nぼんやりと二人で静かに食事をしていた未来視の魔法使いは、ふと箸を持つ手の皺に気付いた。今まで気にした事も無かったが、肌はすっかりハリを失い、老境に差し掛かった事を示す皺ができはじめていた。",
+      "vi_text": "\"À... cảm ơn cô. Izumi-kun cũng nghỉ ngơi chút đi.\"\n\n\"Vâng. Tôi ăn trưa cùng ngài ở đây luôn được không ạ?\"\n\nThấy Tiên Tri Pháp Sư gật đầu, cô thư ký mỉm cười tươi tắn, mở hộp cơm xinh xắn ra và ngồi ăn bên cạnh.\n\nTiên Tri Pháp Sư cũng cầm đũa gắp phần cơm trưa có vẻ do chính tay cô thư ký làm. Rau củ, cá và cơm, một bữa trưa hoàn hảo vừa cân bằng dinh dưỡng, dễ ăn lại hợp khẩu vị của ông.\n\nNgồi thẫn thờ lặng lẽ ăn cơm cùng cô, Tiên Tri Pháp Sư bất chợt chú ý tới những nếp nhăn trên bàn tay đang cầm đũa. Trước giờ ông chưa từng để ý, nhưng làn da đã hoàn toàn mất đi độ căng mịn, bắt đầu xuất hiện những nếp nhăn báo hiệu tuổi già đang tới gần."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "自らの身体に積み重ねられた「老い」の事実が、前々から頭の片隅にあった考えをムクムクと肥大化させていく。\n\n荒瀧組は片付いた。\n\n魔王も片付いた。\n\n都民の技術、文化、戦力レベルは毎月上がっている。この一カ月などは未来視の魔法使いが一度も前線に出ないまま治安が守られている。\n\n外交官の育成も進んでいる。",
+      "vi_text": "Thực tế về \"tuổi già\" đã tích tụ trên chính cơ thể mình khiến một suy nghĩ nằm ở góc tâm trí ông từ lâu bỗng lớn dần lên không ngừng.\n\nBăng Arataki đã dẹp xong.\n\nMa Vương cũng đã dẹp xong.\n\nTrình độ kỹ thuật, văn hóa và chiến lực của người dân Tokyo đều tăng lên từng tháng. Suốt một tháng qua, an ninh vẫn được giữ vững mà Tiên Tri Pháp Sư không cần ra tiền tuyến dù chỉ một lần.\n\nCông tác đào tạo nhà ngoại giao cũng đang tiến triển tốt."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "未来視の魔法使いの夢は早期退職からの田舎スローライフだ。\n\nしかしグレムリン災害で夢は砕け散り、がむしゃらに働いてきた。\n\n働いた甲斐あり、日々の問題は起これど東京は概ね平和だ。未来に暗い影も視えない。少なくとも、今まであった大事件クラスのものは。\n\n未来視の魔法使いは思った。\n\nもう、いいのではないか？",
+      "vi_text": "Ước mơ của Tiên Tri Pháp Sư là nghỉ hưu sớm rồi về quê sống chậm rãi.\n\nThế nhưng thảm họa Gremlin đã đập tan giấc mơ ấy, khiến ông phải lao vào làm việc bán mạng suốt bấy lâu.\n\nBù lại cho công sức đã bỏ ra, dù chuyện phát sinh hằng ngày vẫn có, nhưng Tokyo nhìn chung đã yên bình. Tương lai cũng không còn thấy bóng đen ảm đạm nào nữa. Ít nhất là những sự việc tầm cỡ đại sự kiện như trước đây thì không còn.\n\nTiên Tri Pháp Sư nghĩ thầm.\n\nCó lẽ, dừng lại được rồi chăng?"
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "自分は十分やったのではないか？\n\nいつまでこんな過剰労働を続ける？　続けられる？\n\nいい加減に自分の事を考えても許されるのではないか？\n\nもう十分過ぎるほど働いたはずだ。\n\nこのまま老いが進んで、畑仕事もままならなくなり、釣りの仕方を忘れ、植え付けの時期が分からなくなった後に引退してスローライフを始めても遅いのだ。",
+      "vi_text": "Chẳng phải bản thân đã làm quá đủ rồi sao?\n\nÔng còn phải tiếp tục làm việc quá tải thế này tới bao giờ? Và còn trụ được tới bao giờ?\n\nĐã đến lúc ông được phép nghĩ cho bản thân mình rồi chứ?\n\nÔng hẳn đã làm việc quá đủ rồi.\n\nNếu cứ để tuổi già kéo tới thêm nữa, đến lúc làm ruộng không xong, quên cả cách câu cá, không nhớ nổi mùa gieo trồng mới nghỉ hưu để bắt đầu cuộc sống chậm rãi thì đã muộn rồi."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "まだ体が元気なうちに悠々自適のセカンドライフを始めたい。\n\n昔は都会でバリバリ働いていた、今はのんびり晴耕雨読の暮らしをしている、田舎の元気なお爺ちゃんになりたい。\n\nいったん考えが膨らむと、それは抗いがたい魅力をもって未来視の魔法使いの思考を一杯にした。\n\n刹那的な欲求ではない。会社員時代からずーっと計画し、夢に見てきたものだ。\n\n未来視の魔法使いは目を閉じ、もう一度よくよく考えた。",
+      "vi_text": "Ông muốn bắt đầu cuộc sống thứ hai ung dung tự tại khi cơ thể vẫn còn khỏe mạnh.\n\nÔng muốn trở thành một ông lão khỏe mạnh ở miền quê, xưa từng làm việc hăng say nơi thành phố, nay sống ung dung ngày nắng làm ruộng, ngày mưa đọc sách.\n\nMột khi ý nghĩ đó đã nảy nở, nó mang theo sức hút khó cưỡng, lấp đầy toàn bộ tâm trí của Tiên Tri Pháp Sư.\n\nĐó không phải ham muốn nhất thời. Đó là điều ông đã lên kế hoạch và mơ ước từ suốt thời còn làm nhân viên công ty.\n\nTiên Tri Pháp Sư nhắm mắt lại, suy nghĩ thật kỹ thêm một lần nữa."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "本当に大丈夫だろうか？\n\n自分がいなくなって田舎に引っ込んでも、東京は大丈夫か？\n\n……答えは「大丈夫ではない」だ。\n\n恐らく、今までずっと自分が事前に処理してきた様々な問題が現れるだろう。未知の問題への対処も遅れるだろう。\n\nだがしかし。東京は大きくなった。数々の苦難を乗り越え強くなった。",
+      "vi_text": "Liệu có thật sự ổn không?\n\nNếu mình rút lui về quê ở ẩn, Tokyo có ổn không?\n\n...Câu trả lời là \"không ổn\".\n\nCó lẽ hàng loạt vấn đề mà trước nay vẫn luôn do chính ông xử lý từ sớm sẽ bắt đầu lộ diện. Việc ứng phó với những vấn đề chưa từng biết tới cũng sẽ chậm trễ hơn.\n\nThế nhưng. Tokyo đã trưởng thành rồi. Đã vượt qua biết bao khó khăn và trở nên mạnh mẽ hơn rồi."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "日本が大丈夫だった事など、建国以来ただの一度も無い。常に問題だらけだ。それでも「大丈夫ではない」を抱え込みながらずっと国体を保ってきた。\n\n日本に限らずどこの国もそういうものだ。\n\n自分が消えれば、東京に問題は増える。\n\nしかし、絶対に無くならない問題に永遠に対処し続け、夢に手が届かないまま老いさらばえて死ぬ未来は御免被りたい。\n\n人々の賞賛の声は心地いい。しかし死ぬまで民衆に奉仕を続けるのも違う。",
+      "vi_text": "Từ ngày lập quốc tới nay, nước Nhật chưa từng có lấy một lần thật sự ổn thỏa. Lúc nào cũng đầy rẫy vấn đề. Dù vậy, đất nước vẫn ôm theo cái \"không ổn\" ấy mà duy trì vận mệnh tới tận bây giờ.\n\nKhông riêng gì Nhật Bản, quốc gia nào cũng thế cả thôi.\n\nNếu ông biến mất, Tokyo sẽ phát sinh thêm nhiều vấn đề.\n\nThế nhưng, ông xin kiếu viễn cảnh phải mãi mãi xử lý những vấn đề không bao giờ hết, rồi già nua chết đi khi chưa chạm tới ước mơ.\n\nNhững lời ca tụng của người dân nghe rất êm tai. Nhưng việc phục vụ dân chúng tới tận lúc chết cũng không phải con đường đúng đắn."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "大きな問題が片付き、平和が訪れた今こそがきっと潮時なのだ。\n\n未来視の魔法使いは決意を固め、目を開け、秘書に言った。\n\n「和泉くん」\n\n「はい、未来視様」\n\n「君は反対するかも知れないが……」",
+      "vi_text": "Chính lúc này, khi các vấn đề lớn đã được giải quyết và hòa bình đã tới, hẳn là thời điểm thích hợp để rút lui rồi.\n\nTiên Tri Pháp Sư hạ quyết tâm, mở mắt ra và nói với cô thư ký.\n\n\"Izumi-kun.\"\n\n\"Vâng, Tiên Tri-sama.\"\n\n\"Có thể cô sẽ phản đối, nhưng...\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "「？」\n\n「……俺は仕事を引退しようと思う。つまり、田舎に引っ込もうと思う」\n\n「未来視様、それは」\n\n「いや！　もちろん今すぐという話ではない。仕事の引継ぎはきっちり終わらせる。そうだな、年が明けて来年、新年度に合わせて四月にしようか。来年の四月に、俺は退職して田舎に引っ込む」\n\n果たして信頼する秘書からどんな言葉が返ってくるか、と未来視の魔法使いが身構えていると、秘書は恐る恐る聞いてきた。",
+      "vi_text": "\"?\"\n\n\"...Tôi định nghỉ việc. Tức là, tôi định về quê sống.\"\n\n\"Tiên Tri-sama, chuyện đó...\"\n\n\"Không! Đương nhiên không phải nói là nghỉ ngay lập tức. Tôi sẽ bàn giao công việc thật chu toàn. Để xem, qua năm mới sang năm, chọn tháng Tư trùng với năm tài chính mới nhé. Tháng Tư năm sau, tôi sẽ nghỉ việc để về quê.\"\n\nTrong lúc Tiên Tri Pháp Sư chuẩn bị tinh thần đón nhận xem cô thư ký đáng tin cậy sẽ đáp lại lời nào, cô ấy lại rụt rè hỏi lại."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "「……あの、未来視様」\n\n「ああ」\n\n「私も御一緒してよろしいでしょうか？」\n\n「……んん？」\n\n「未来視様が田舎に引っ越されるなら、私もお供させて頂きたいのです。どこまでも、いつまでも、未来視様をお支えしたいんです」",
+      "vi_text": "\"...À, Tiên Tri-sama.\"\n\n\"Ừ.\"\n\n\"Tôi đi cùng ngài có được không ạ?\"\n\n\"...Hửm?\"\n\n\"Nếu Tiên Tri-sama chuyển về quê sống, tôi cũng muốn được theo hầu ngài. Dù là ở đâu, đến bao giờ, tôi cũng muốn được ở bên nâng đỡ Tiên Tri-sama.\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "秘書は頬をほんのり赤く染めて言った。\n\n未来視の魔法使いは頬を掻いた。\n\n秘書は未来視の魔法使いの15歳も年下だ。田舎に引っ込んでセカンドライフを始めるには早すぎる。\n\nしかし、そういう話ではない事ぐらい、分かっている。\n\n秘書としてそばに置いたその日から、彼女の想いは常に明白だった。",
+      "vi_text": "Cô thư ký hơi đỏ mặt nói.\n\nTiên Tri Pháp Sư gãi má.\n\nCô thư ký kém Tiên Tri Pháp Sư tới 15 tuổi. Còn quá trẻ để rút về quê bắt đầu cuộc sống thứ hai.\n\nThế nhưng, chuyện cô ấy nói không phải theo nghĩa đó, ông thừa hiểu.\n\nNgay từ ngày đầu ông giữ cô ấy ở bên làm thư ký, tình cảm của cô ấy đã luôn rõ ràng rồi."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "今までは「一番大切にしてやれないから」と断ってきた。東京と一人の女性を天秤にかけた時、東京を取るべき責務があったからだ。\n\nしかし、仕事を辞めるのなら話は変わる。彼女はきっと、歳の差を物ともしない。\n\n未来視は微笑み、秘書の手を取り、その手の甲に口づけを落として言った。\n\n「和泉くん。二人で住める田舎の家を見繕ってくれるか」\n\n「！！！　はいっ、未来視様！　ずっとずっと、こんな日が来るのを待ち望んでいました！」",
+      "vi_text": "Trước đây ông vẫn từ chối với lý do \"không thể đặt cô ấy lên hàng đầu được\". Bởi khi đặt Tokyo và một người phụ nữ lên bàn cân, ông mang trọng trách phải chọn Tokyo.\n\nNhưng nếu ông nghỉ việc thì câu chuyện đã khác. Cô ấy chắc chắn sẽ không bận tâm tới khoảng cách tuổi tác đâu.\n\nTiên Tri mỉm cười, nắm lấy tay cô thư ký, đặt một nụ hôn lên mu bàn tay cô rồi nói.\n\n\"Izumi-kun. Cô tìm giúp tôi một ngôi nhà ở quê đủ cho hai người sống nhé.\"\n\n\"!!! Vâng ạ, Tiên Tri-sama! Em đã mong chờ ngày này từ rất lâu rồi!\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "「ああ。一人より二人で暮らす方がずっと良い」\n\n「実は引退先はもう考えてあるんです。前々から目をつけている場所があってですね、実は、青の魔女様が毎年の避暑地として奥多摩を確保しているんですよ。迷いの霧が張ってありますし、きっと都会の喧騒から離れてゆっくり暮らせます」\n\n「奥多摩か。悪くないな」\n\n「ですよねっ！　まだ青の魔女様に話は持っていっていませんが、未来視様の隠居先ですから。きっと彼女も頷いてくれるはずです」\n\nそれから、二人は時間を忘れ、昼休みが終わっても、日がくれるまで二人の将来について語り合った。\n\n田舎で二人で過ごす第二の人生は、きっと素晴らしいものになるに違いない。",
+      "vi_text": "\"Ừ. Sống hai người vẫn tốt hơn sống một mình nhiều.\"\n\n\"Thực ra em đã nghĩ sẵn nơi nghỉ hưu rồi đấy ạ. Từ lâu em đã để ý một chỗ rồi, thật ra Lam Phù Thủy-sama có giữ vùng Okutama làm nơi nghỉ mát hằng năm đấy ạ. Ở đó có giăng sẵn Sương mù lạc lối nên chắc chắn có thể tách biệt khỏi sự ồn ào của thành phố để sống thảnh thơi.\"\n\n\"Okutama à. Cũng không tệ đâu.\"\n\n\"Đúng không ạ! Em chưa đem chuyện này thưa với Lam Phù Thủy-sama, nhưng đó là nơi nghỉ hưu của Tiên Tri-sama mà. Chắc chắn cô ấy cũng sẽ gật đầu đồng ý thôi.\"\n\nSau đó, hai người quên cả thời gian, hết giờ nghỉ trưa rồi vẫn tiếp tục trò chuyện về tương lai của cả hai cho tới tận khi trời tối.\n\nCuộc sống thứ hai ở miền quê của hai người chắc chắn sẽ trở thành quãng thời gian tuyệt vời."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "chapter": 80,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "見えない",
+      "jp_start_line": 14,
+      "ai_risk_escalation": "chẳng thể, chẳng thấy, chẳng khác nào",
+      "mandatory_plain_vietnamese": "trông chỉ như (dùng 'không', không dùng 'chẳng')",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "様",
+      "jp_start_line": 52,
+      "ai_risk_escalation": "Tiên Tri đại nhân, Long Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Tiên Tri-sama, Long Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "副官",
+      "jp_start_line": 96,
+      "ai_risk_escalation": "viên phó",
+      "mandatory_plain_vietnamese": "phụ tá",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "父",
+      "jp_start_line": 128,
+      "ai_risk_escalation": "phụ thân",
+      "mandatory_plain_vietnamese": "cha",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "大変",
+      "jp_start_line": 134,
+      "ai_risk_escalation": "tốt dã man, ngon dã man",
+      "mandatory_plain_vietnamese": "rất tốt",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "クラス",
+      "jp_start_line": 228,
+      "ai_risk_escalation": "thuộc phân lớp đại sự kiện",
+      "mandatory_plain_vietnamese": "tầm cỡ đại sự kiện",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "苦難",
+      "jp_start_line": 274,
+      "ai_risk_escalation": "nỗi khổ ải",
+      "mandatory_plain_vietnamese": "khó khăn",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "数え上げるのも億劫な大事件、難事件の数々に血反吐を吐きながら対処し駆けずり回り、無理に無理を重ねて過労死一直線の過剰労働を続けてきた結果、四十代の未来視の魔法使いは六十代にしか見えないほど老け込んでいた。",
+      "jp_start_line": 14,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu JP xâu chuỗi nhiều định ngữ và thể て kéo dài trên 90 ký tự; tách thành hai câu tại ranh giới nguyên nhân-kết quả (過剰労働を続けてきた結果) để giữ rõ chuỗi quá tải trước khi chốt hệ quả già sọm.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi Thể て Xâu Chuỗi Quá Dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから...\" - Tách chuỗi thể て dồn dập)",
+      "locked_vietnamese": "Ông phải chạy ngược chạy xuôi đến mức như muốn hộc máu để xử lý hàng loạt vụ việc lớn và nan giải nhiều tới mức ngại cả đếm, lại cố quá sức hết lần này đến lần khác, làm việc quá tải trên đà lao thẳng tới chết vì kiệt sức. Kết quả là mới tuổi bốn mươi mà Tiên Tri Pháp Sư đã già sọm đi đến mức trông chỉ như người ngoài sáu mươi."
+    },
+    {
+      "jp_sentence": "極彩色の長い髪は日の光を受けて宝石のように輝き、服の胸元から見える大きなグレムリンはオパールのように複雑な煌めきを発していた。",
+      "jp_start_line": 64,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ đúng nhịp hai vế song song ngăn cách bởi dấu phẩy: vế 1 tả mái tóc dưới nắng, vế 2 tả viên Gremlin nơi cổ áo trước ngực.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu) | human-samples.md Mục 15A.1 (Ví dụ: \"木和田は眉根を寄せて...\" - Giữ trình tự hành động và ngắt phẩy theo nhịp câu)",
+      "locked_vietnamese": "Mái tóc dài sặc sỡ ánh lên rực rỡ như đá quý dưới nắng, còn viên Gremlin lớn lộ ra nơi cổ áo trước ngực thì tỏa thứ ánh sáng lấp lánh nhiều sắc độ như đá opal."
+    },
+    {
+      "jp_sentence": "視た限りでは、虐待といえば虐待だし、厳格な英才教育といえばそうにも思える……という微妙なラインだった。",
+      "jp_start_line": 134,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp đánh giá khách quan hai chiều trong câu trần thuật, loại bỏ từ cảm thán 'lắm' hoặc 'chứ bộ' ở đuôi câu.",
+      "reference": "expression-guide.md Mục 2.1 (Không Cảm Thán Hóa Câu Tường Thuật Gián Tiếp) | human-samples.md Mục 21.1 (Ví dụ: \"ドラマチックでダイナミックなものだったというが\" - Giữ sắc thái trần thuật khách quan)",
+      "locked_vietnamese": "Theo những gì ông nhìn thấy, bảo là ngược đãi cũng đúng mà bảo là giáo dục tài năng nghiêm khắc cũng có lý... ranh giới rất mong manh."
+    },
+    {
+      "jp_sentence": "今まで気にした事も無かったが、肌はすっかりハリを失い、老境に差し掛かった事を示す皺ができはじめていた。",
+      "jp_start_line": 208,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên trật tự và nhịp phẩy giữa ba vế trong câu trần thuật tự nhiên, thay từ đệm/từ láy bôi vẽ bằng 'hoàn toàn mất đi độ căng mịn'.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu) | human-samples.md Mục 15A.1 (Ví dụ: \"木和田は眉根を寄せて...\" - Giữ trình tự và ngắt phẩy theo nhịp câu)",
+      "locked_vietnamese": "Trước giờ ông chưa từng để ý, nhưng làn da đã hoàn toàn mất đi độ căng mịn, bắt đầu xuất hiện những nếp nhăn báo hiệu tuổi già đang tới gần."
+    },
+    {
+      "jp_sentence": "昔は都会でバリバリ働いていた、今はのんびり晴耕雨読の暮らしをしている、田舎の元気なお爺ちゃんになりたい。",
+      "jp_start_line": 252,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề bổ ngữ dài xếp chồng đứng trước danh từ chính 'お爺ちゃん'; đưa danh từ chính ('một ông lão khỏe mạnh ở miền quê') lên trước rồi nối hai vế bổ ngữ quá khứ và hiện tại theo cú pháp nhánh phải tiếng Việt.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự mệnh đề bổ ngữ đứng trước)",
+      "locked_vietnamese": "Ông muốn trở thành một ông lão khỏe mạnh ở miền quê, xưa từng làm việc hăng say nơi thành phố, nay sống ung dung ngày nắng làm ruộng, ngày mưa đọc sách."
+    },
+    {
+      "jp_sentence": "しかし、絶対に無くならない問題に永遠に対処し続け、夢に手が届かないまま老いさらばえて死ぬ未来は御免被りたい。",
+      "jp_start_line": 284,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Định ngữ dài đứng trước danh từ '未来' (tương lai/viễn cảnh); đảo 'viễn cảnh' lên trước phần bổ nghĩa để câu tiếng Việt mạch lạc, giữ đúng thái độ dứt khoát của '御免被りたい'.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài) | human-samples.md Mục 17A.2 (Ví dụ: \"魔法医学科との取り合いの末に獲得した死刑囚を...\" - Đưa định ngữ dài sang cấu trúc tự nhiên)",
+      "locked_vietnamese": "Thế nhưng, ông xin kiếu viễn cảnh phải mãi mãi xử lý những vấn đề không bao giờ hết, rồi già nua chết đi khi chưa chạm tới ước mơ."
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "数え上げるのも億劫な大事件、難事件の数々に血反吐を吐きながら対処し駆けずり回り、無理に無理を重ねて過労死一直線の過剰労働を続けてきた結果、四十代の未来視の魔法使いは六十代にしか見えないほど老け込んでいた。",
+      "jp_start_line": 14,
+      "semantic_completeness_check": "Đủ 100% ý: chạy ngược chạy xuôi muốn hộc máu, xử lý đại sự kiện/nan giải nhiều ngại đếm, cố quá sức, làm việc quá tải lao tới chết vì kiệt sức, tuổi 40 mà trông như ngoài 60.",
+      "zero_padding_check": "Không thêm thán từ hay giải nghĩa ngầm; dùng 'trông chỉ như' thay vì 'chẳng khác nào'.",
+      "plain_verb_check": "Dùng từ mộc mạc đời thường (chạy ngược chạy xuôi, hộc máu, già sọm), không dùng từ Hán-Việt sáo rỗng.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi Thể て Xâu Chuỗi Quá Dài) | human-samples.md Mục 4.1 (Ví dụ: \"社会人になってから...\" - Tách chuỗi thể て dồn dập)",
+      "locked_vietnamese": "Ông phải chạy ngược chạy xuôi đến mức như muốn hộc máu để xử lý hàng loạt vụ việc lớn và nan giải nhiều tới mức ngại cả đếm, lại cố quá sức hết lần này đến lần khác, làm việc quá tải trên đà lao thẳng tới chết vì kiệt sức. Kết quả là mới tuổi bốn mươi mà Tiên Tri Pháp Sư đã già sọm đi đến mức trông chỉ như người ngoài sáu mươi."
+    },
+    {
+      "jp_sentence": "ジェミーをこのまま親元に返した場合、父親の魔法使いによる厳しい教育が再開する。やっている事は勉強と運動なのだが、ジェミーはずっと半べそで、嫌がって逃げ出そうとしては連れ戻され、折檻を受けている。",
+      "jp_start_line": 128,
+      "semantic_completeness_check": "Giữ đủ điều kiện trả về gia đình, người cha pháp sư giáo dục hà khắc, nội dung học và vận động, Jemmy mếu máo định chạy trốn lại bị lôi về đánh phạt.",
+      "zero_padding_check": "Không dùng 'hễ' hay từ nhấn mạnh khẩu ngữ 'cứ' thừa; dùng 'mỗi lần' tự nhiên cho quan hệ lặp lại 〜ては.",
+      "plain_verb_check": "Dùng 'cha' thay vì 'phụ thân', 'đánh phạt' thay vì từ cổ trang.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "reference": "expression-guide.md Mục 2.4 (Tránh Từ Nhấn Mạnh Khẩu Ngữ 'Cứ' Trong Câu Trần Thuật Điều Kiện) | human-samples.md Mục 21.5 (Ví dụ: \"本来の持ち主であるヒヨリ以外が使おうとすると...\" - Dùng cấu trúc khách quan thay từ khẩu ngữ 'cứ')",
+      "locked_vietnamese": "Nếu cứ thế trả Jemmy về với gia đình, quá trình giáo dục hà khắc của người cha pháp sư sẽ tiếp diễn. Nội dung chỉ là học hành và vận động, nhưng Jemmy lúc nào cũng mếu máo, mỗi lần không chịu nổi định chạy trốn lại bị lôi về đánh phạt."
+    },
+    {
+      "jp_sentence": "昔は都会でバリバリ働いていた、今はのんびり晴耕雨読の暮らしをしている、田舎の元気なお爺ちゃんになりたい。",
+      "jp_start_line": 252,
+      "semantic_completeness_check": "Đủ 3 ý: từng làm việc hăng say ở thành phố, nay sống ung dung ngày nắng làm ruộng ngày mưa đọc sách, trở thành ông lão khỏe mạnh ở miền quê.",
+      "zero_padding_check": "Giữ đúng nhịp ngắn gọn, không chêm từ nối thừa hoặc nâng cấp từ thành 'thôn dã'.",
+      "plain_verb_check": "Dùng 'miền quê', 'ông lão khỏe mạnh', diễn giải mộc mạc '晴耕雨読' sát nghĩa.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo trật tự mệnh đề bổ ngữ đứng trước)",
+      "locked_vietnamese": "Ông muốn trở thành một ông lão khỏe mạnh ở miền quê, xưa từng làm việc hăng say nơi thành phố, nay sống ung dung ngày nắng làm ruộng, ngày mưa đọc sách."
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

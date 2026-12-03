@@ -6,6 +6,8 @@
       "rules": [
         "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
         "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
         "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
       ]
     },
@@ -28,7 +30,15 @@
       "rules": [
         "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
         "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
-        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (01-translation-core.md & Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Ngữ khí kéo dài (`〜`/`～`): đổi sang dấu `~` ASCII (`À~`, `Ồ~`). Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
       ]
     }
   ],
@@ -205,7 +215,7 @@
         119
       ],
       "jp_text": "ヒヨリが呪文を唱えたが、声が虚しく響くだけで何も起きない。\n\n「…………。次だ。千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ」\n\n別の呪文を唱えるが、またもや何も起きない。\n\n「うーん、何も起きませんね」\n\n「起きないな。なんか起きるはずだったのか？」",
-      "vi_text": "Hiyori niệm câu chú, nhưng chỉ có giọng nói vang lên trống rỗng chứ không có gì xảy ra.\n\n\"... Tiếp theo. Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)\"\n\nCô ấy niệm một câu chú khác, nhưng một lần nữa vẫn không có gì xảy ra.\n\n\"Ừm, không có chuyện gì xảy ra nhỉ.\"\n\n\"Không xảy ra thật. Đáng lẽ phải có chuyện gì xảy ra à?\""
+      "vi_text": "Hiyori niệm câu chú, nhưng chỉ có giọng nói vang lên trống rỗng chứ không có gì xảy ra.\n\n\"...... Tiếp theo. Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)\"\n\nCô ấy niệm một câu chú khác, nhưng một lần nữa vẫn không có gì xảy ra.\n\n\"Ừm, không có chuyện gì xảy ra nhỉ.\"\n\n\"Không xảy ra thật. Đáng lẽ phải có chuyện gì xảy ra à?\""
     },
     {
       "block_id": 13,
@@ -289,7 +299,7 @@
         179
       ],
       "jp_text": "ドンロウルは間違いなく一般的な王を指す名詞なんですけど、タルクェァの方はどうやら人名に近い使われ方をしているようなんですよ。もしかしたら、タルクェァはただ単に王という意味なのではなく、タルクェァ王、という個人名を含む尊称なのかも知れません」\n\n「あ～、ありそうありそう。超ありそう！」\n\n「確かにありそうな話だが。そんなにガクガク頷くほどか？」\n\n「だってさぁ、ヒヨリは無名叙事詩に人の名前が登場するの聞いた事あるか？」\n\n「…………ないな。そういえば」",
-      "vi_text": "Donrouru chắc chắn là danh từ chỉ vị vua nói chung, nhưng từ Tarukwea lại có vẻ được dùng gần giống tên người hơn. Biết đâu Tarukwea không đơn thuần chỉ mang nghĩa là vua, mà là danh hiệu tôn kính bao hàm tên riêng, kiểu như Vua Tarukwea cũng nên ạ.\"\n\n\"À~, nghe có lý có lý. Cực kỳ có lý luôn!\"\n\n\"Đúng là chuyện hoàn toàn có thể xảy ra. Nhưng có cần gật đầu lia lịa tới mức đó không?\"\n\n\"Tại vì nha, Hiyori từng nghe thấy tên người xuất hiện trong Sử thi Vô danh lần nào chưa?\"\n\n\"...Chưa nhỉ. Nghĩ kỹ thì đúng là chưa.\""
+      "vi_text": "Donrouru chắc chắn là danh từ chỉ vị vua nói chung, nhưng từ Tarukwea lại có vẻ được dùng gần giống tên người hơn. Biết đâu Tarukwea không đơn thuần chỉ mang nghĩa là vua, mà là danh hiệu tôn kính bao hàm tên riêng, kiểu như Vua Tarukwea cũng nên ạ.\"\n\n\"À~, nghe có lý có lý. Cực kỳ có lý luôn!\"\n\n\"Đúng là chuyện hoàn toàn có thể xảy ra. Nhưng có cần gật đầu lia lịa tới mức đó không?\"\n\n\"Tại vì nha, Hiyori từng nghe thấy tên người xuất hiện trong Sử thi Vô danh lần nào chưa?\"\n\n\"......Chưa nhỉ. Nghĩ kỹ thì đúng là chưa.\""
     },
     {
       "block_id": 19,

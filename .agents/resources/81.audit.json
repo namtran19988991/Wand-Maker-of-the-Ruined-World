@@ -1,0 +1,7 @@
+{
+  "agent": "novel-editor",
+  "chapter": 81,
+  "aligned_sha256": "55d520d78cbed400063b58a17adbda07b067ddecd47e33003e20968b32f8a51e",
+  "summary": "Đã đối chiếu toàn bộ 29 blocks (0–28) của Chương 81 giữa bản dịch tiếng Việt và nguyên tác tiếng Nhật, đồng thời rà soát 12 cảnh báo từ aligned linter (từ ngữ ngữ cảnh, dung lượng >0.88 và <0.42). Bản dịch bám sát nghĩa gốc, giữ đúng giọng điệu nhân vật, sạch từ cấm và đọc tự nhiên nên không cần đề xuất chỉnh sửa.",
+  "proposals": []
+}

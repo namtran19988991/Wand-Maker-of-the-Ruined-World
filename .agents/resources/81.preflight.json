@@ -1,0 +1,139 @@
+{
+  "chapter": 81,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "様",
+      "jp_start_line": 4,
+      "ai_risk_escalation": "Lam Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Lam Phù Thủy-sama",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "と言って",
+      "jp_start_line": 6,
+      "ai_risk_escalation": "nói đoạn",
+      "mandatory_plain_vietnamese": "nói có chuyện cần bàn rồi",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "田舎",
+      "jp_start_line": 40,
+      "ai_risk_escalation": "thôn dã",
+      "mandatory_plain_vietnamese": "vùng quê / thôn quê",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 42,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 174,
+      "ai_risk_escalation": "chẳng thể hiểu nổi",
+      "mandatory_plain_vietnamese": "không hiểu được",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "非常に",
+      "jp_start_line": 212,
+      "ai_risk_escalation": "tột độ / cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "二人",
+      "jp_start_line": 294,
+      "ai_risk_escalation": "hai nàng phù thủy",
+      "mandatory_plain_vietnamese": "hai phù thủy",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "今度は部品を息で飛ばして無くさないように厳命して工房に通そうとしたのだが、ヒヨリは話があると言って待ったをかけた。",
+      "jp_start_line": 6,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên trật tự vế và quan hệ đối lập nhưng-rồi của nguyên tác, giúp câu trần thuật mạch lạc, rõ chủ thể.",
+      "locked_vietnamese": "Lần này tôi nghiêm khắc dặn cô ấy đừng thở làm bay mất linh kiện rồi mới định dẫn vào xưởng, nhưng Hiyori nói có chuyện cần bàn rồi ngăn tôi lại.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu) | human-samples.md Mục 15A.1 (Giữ trình tự hành động và ngắt phẩy theo nhịp câu)"
+    },
+    {
+      "jp_sentence": "一方で俺も入手したデータが何を意味しているのか理解できない事が多々あったので、東京魔法大学グレムリン工学科のクヴァント教授に何度も質問書を送り付けた。",
+      "jp_start_line": 174,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp nhân-quả của nguyên tác, dùng cụm 'không hiểu được' trung tính thay cho cách nói thô 'không hiểu nổi'.",
+      "locked_vietnamese": "Mặt khác, bản thân tôi cũng nhiều khi không hiểu được dữ liệu thu được mang ý nghĩa gì, nên đã nhiều lần gửi thư hỏi Giáo sư Quant thuộc Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo.",
+      "reference": "expression-guide.md Mục 3.1 (Tránh cách dùng từ thô \"không ... nổi\") | human-samples.md Mục 24.1 (Thay cấu trúc thô \"không hiểu nổi\" bằng diễn đạt tự nhiên khớp ngữ cảnh)"
+    },
+    {
+      "jp_sentence": "俺が工房の製図台に齧りつき新型杖の図面を引いていると、ヒヨリが入ってきて分解パーツが息で飛ぶ場所に置かれていないのを念入りに確認してから図面を覗き込んできた。",
+      "jp_start_line": 190,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu gốc có nhiều hành động nối tiếp dài; tách làm 2 câu tại ranh giới Hiyori bước vào rồi kiểm tra để tránh dồn ứ từ nối và giữ rõ chủ thể.",
+      "locked_vietnamese": "Lúc tôi đang cắm cúi bên bàn vẽ trong xưởng để vẽ bản thiết kế cây trượng mới, Hiyori bước vào. Cô ấy kiểm tra thật kỹ xem có linh kiện tháo rời nào đặt ở chỗ dễ bị hơi thở thổi bay không, rồi mới ghé nhìn bản vẽ.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1 (Kỹ thuật tách chuỗi thể て dồn dập)"
+    },
+    {
+      "jp_sentence": "まるで宇宙ステーションを分解して取り出した部品を使って鉱石ラジオを作っているが如き所業だ。",
+      "jp_start_line": 234,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc so sánh ví von mộc mạc của câu gốc, không thêm thán từ hay từ Hán-Việt nặng nề.",
+      "locked_vietnamese": "Làm thế này cứ như tháo rời trạm vũ trụ lấy linh kiện để chế một chiếc đài radio tinh thể vậy.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "jp_sentence": "一見して一つの塊から削り出されたように見える直径50mmの乳白色球体コアは、実際には255個の部品が精密に組み合わせられている。",
+      "jp_start_line": 278,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Đảo định ngữ nhánh trái dài đứng trước danh từ 'lõi hình cầu' sang phía sau danh từ theo trật tự nhánh phải của tiếng Việt.",
+      "locked_vietnamese": "Lõi hình cầu màu trắng sữa đường kính 50mm này thoạt nhìn cứ như được đẽo gọt từ một khối liền duy nhất, nhưng thực tế lại được ghép nối tinh xảo từ 255 linh kiện.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ / định ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Kỹ thuật đảo trật tự mệnh đề bổ ngữ đứng trước)"
+    },
+    {
+      "jp_sentence": "正十二面体フラクタル、メビウスの輪など、今まで発見してきた魔法的幾何学構造を余すところなく利用し、魔王グレムリンから得た技術と合わせて出来上がったこの試作プロト魔王サタン杖ワンドレフィクルは、俺の魔法杖職人としての集大成であり、新時代の幕開けを飾る試作機でもある。",
+      "jp_start_line": 282,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Định ngữ nhánh trái quá dài trước tên cây trượng; tách thành 2 câu để đưa chủ thể lên đầu câu 1 và giữ hai vế khẳng định ở câu 2.",
+      "locked_vietnamese": "Cây Trượng Ma Vương Thử Nghiệm Reficul này được tạo ra bằng cách vận dụng triệt để mọi cấu trúc hình học ma pháp tôi từng khám phá như fractal thập nhị diện đều hay dải Mobius, kết hợp cùng công nghệ rút ra từ Gremlin Ma Vương. Nó là thành quả tổng hợp toàn bộ tay nghề thợ rèn trượng phép của tôi, đồng thời cũng là mẫu thử nghiệm mở màn cho một thời đại mới.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ / định ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Đưa định ngữ thời gian dài lên đầu & làm rõ chủ ngữ)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "鉛筆程度の太さの黒いビーム魔法は的のド真ん中に命中し、軽くデコピンでもしたように小さく揺れる。",
+      "jp_start_line": 314,
+      "semantic_completeness_check": "Giữ đủ ý tia ma pháp đen dày cỡ bút chì, bắn trúng chính giữa tấm bia và làm rõ chủ thể tấm bia rung nhẹ.",
+      "zero_padding_check": "Không thêm phó từ phóng đại hay từ cảm thán; giữ so sánh mộc mạc như vừa bị búng trán khẽ một cái.",
+      "plain_verb_check": "Dùng 'rung nhẹ' thay cho từ nâng cấp 'chao đảo'.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Tia ma pháp màu đen dày cỡ cây bút chì bắn trúng ngay chính giữa tấm bia, khiến tấm bia rung nhẹ như vừa bị búng trán khẽ một cái."
+    },
+    {
+      "jp_sentence": "感極まったオコジョが地面を駆けてきて足をよじ登り、俺の胸元をテシテシ前脚で叩いて大興奮を伝えてくれる。",
+      "jp_start_line": 326,
+      "semantic_completeness_check": "Đủ chuỗi hành động chạy qua mặt đất, trèo lên chân, lấy chân trước vỗ vào ngực bày tỏ sự phấn khích.",
+      "zero_padding_check": "Không dùng từ cấm 'tột độ'; giữ tượng thanh 'テシテシ' thành 'bộp bộp' đúng sắc thái gốc.",
+      "plain_verb_check": "Dùng 'xúc động', 'chạy băng qua', 'vỗ bộp bộp' tự nhiên, không hoa mỹ.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Chú chồn tuyết xúc động chạy băng qua mặt đất, trèo lên chân tôi rồi lấy chân trước vỗ bộp bộp vào ngực để bày tỏ vẻ cực kỳ phấn khích."
+    },
+    {
+      "jp_sentence": "魔力が認識できない俺や教授よりも、魔力が認識できる魔女の方が実際に何が起きたか目で見える分、驚きが大きいのかも知れない。",
+      "jp_start_line": 350,
+      "semantic_completeness_check": "Giữ đủ hai vế so sánh, giữ sắc thái suy đoán 'có lẽ' ở cuối câu.",
+      "zero_padding_check": "Không chêm từ 'vốn' hay 'chẳng thể', dùng từ nối nhân-quả 'nên' khớp mạch so sánh.",
+      "plain_verb_check": "Dùng 'nhận biết được', 'thấy tận mắt', 'sự kinh ngạc' đúng tầng từ vựng trung tính.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "So với tôi và giáo sư không thể nhận biết ma lực, các phù thủy nhận biết được ma lực có thể thấy tận mắt chuyện gì thực sự vừa xảy ra, nên có lẽ sự kinh ngạc của họ cũng lớn hơn.",
+      "reference": "expression-guide.md Mục 2.3 (Hạn chế từ nối \"vốn\") | expression-guide.md Mục 3.1 (Tránh cách dùng từ thô \"không ... nổi\")"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

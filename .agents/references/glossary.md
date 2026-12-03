@@ -44,7 +44,7 @@
 
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
-| 魔法語 | Ma pháp ngữ | Khái niệm ngôn ngữ ma pháp | Ngôn ngữ ma pháp có ngữ pháp riêng; chứa âm tiết chỉ vòm họng biến dị mới phát âm được. |
+| 魔法語 / 魔法言語 | Ma pháp ngữ | Khái niệm ngôn ngữ ma pháp | Ngôn ngữ ma pháp có ngữ pháp riêng; chứa âm tiết chỉ vòm họng biến dị mới phát âm được. |
 | 基幹単語 | Từ then chốt | Khái niệm ma pháp ngữ | Thần chú gốc bắt buộc phải có trong mỗi hệ ma pháp khi niệm chú. |
 | 安全音 | Âm an toàn | Ngữ âm học ma pháp | Âm xát ngắn chèn đầu câu khi nói ma pháp ngữ để ngăn kích hoạt nổ ma pháp ngoài ý muốn. |
 | 迂回詠唱 | Niệm Chú Đường Vòng (Vòng Niệm) | Kỹ thuật ma pháp | Kỹ thuật tái cấu trúc câu chú ma pháp né âm không thể phát âm, giúp người thường dùng được phép. |
@@ -100,6 +100,10 @@
 | 凍結気流 (ダウンバースト) | **Luồng khí đóng băng Downburst** | Ma pháp băng | Ma pháp băng hội tụ bắn ngang của Lam Phù Thủy, đóng băng và thổi bay mọi thứ trên đường bắn. |
 | 治癒魔法 | **Ma pháp trị liệu** | Ma pháp hồi phục | Ma pháp hồi phục của Thánh nữ Rushe đến từ Thành quốc Vatican; tiêu hao ma lực lớn (17K/80K/4200K) và chứa âm không thể phát âm, bậc thấp nhất đã được Ohinata Kei phát triển Niệm Chú Đường Vòng. |
 | 無詠唱魔法 | **Ma pháp không cần niệm chú** | Hệ thống ma pháp | Ma pháp kích hoạt trực tiếp qua mạch ma lực mà không cần đọc lời niệm chú, lần đầu tiên người bình thường thi triển được nhờ Trượng Ma Vương Thử Nghiệm Reficul. |
+| 空振り魔法 | **Ma pháp hụt** | Khái niệm ma pháp | Ma pháp dù niệm ra và tiêu hao ma lực nhưng không phát huy hiệu quả nào do chưa đáp ứng đủ điều kiện. |
+| ドンロウル | **Donrouru** | Ma pháp ngữ | Danh từ ma pháp ngữ chỉ vị vua nói chung, phân biệt với Tarukwea. |
+| タルクェァ | **Tarukwea** | Ma pháp ngữ | Từ ma pháp ngữ thường dịch là 'vua', được Giáo sư Ohinata nghi ngờ là danh hiệu tôn kính bao hàm tên riêng (Vua Tarukwea). |
+| 氷河の魔法 | **Ma pháp băng hà** | Ma pháp băng | Ma pháp hệ băng của Lam Phù Thủy (phân biệt với đại ma pháp 大氷河魔法 - Ma pháp Đại Băng Hà). |
 
 ---
 
@@ -139,6 +143,8 @@
 | 竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」 | **Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)** | Thần chú biến hình | Ma pháp hóa rồng hệ tự tác động biến người dùng thành rồng; niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
 | It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ | **Đó là (Riio) sức mạnh (××) vượt trội (××) trên tất cả (Tnuu) khắp thế giới (Putorae). Sục sôi đi (×××) dòng máu (××) của ta (Denitt).** | Thần chú cường hóa | Câu thần chú tự cường hóa do Conrad Williams niệm trong trận đánh Thao Thiết tại Denver. |
 | 凍れヴァアラー | **Đóng băng đi (Vaara)** | Thần chú hệ băng | Câu thần chú cơ bản hệ Vaara, được Kenshi đưa vào ma pháp trận nguyền rủa chống trộm cho Kyanos. |
+| かくしてミャオン泉はェトロヴ守り人のカー××味をエツァァト覚えたーッノ | **Thế rồi (Myaon), con suối (Etorovu) đã nhớ lấy (-tno) mùi vị (Etsaato) của người canh giữ (Kaa ××)** | Thần chú về suối | Lời niệm ma pháp hụt liên quan tới suối do Hiyori đọc thử tại Chương 82. |
+| 千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ | **Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)** | Thần chú về suối | Lời niệm thứ hai về suối không phát huy hiệu quả (ma pháp hụt) do Hiyori đọc thử tại Chương 82. |
 
 ---
 
@@ -381,6 +387,7 @@
 | シローレーカー | **Shirorekha** | Ngôn ngữ học | Đường thẳng nằm ngang nối liền các ký tự trong câu của chữ Devanagari, cũng xuất hiện trong hệ ký tự ma pháp. |
 | 魔力回復薬 (Maryoku Kaifukuyaku) | **Thuốc hồi phục ma lực** | Dược phẩm | Loại thuốc giúp hồi phục ma lực tuy tác dụng phụ nặng nhưng Tokyo đã có được. |
 | リバースエンジニアリング | **Kỹ thuật đảo ngược** | Kỹ thuật | Quá trình tháo rời và phân tích Gremlin Ma Vương để rút ra nguyên lý, công nghệ áp dụng vào chế tác trượng phép. |
+| 魔法言語学 / 魔法言語学科 | **Ngôn ngữ học ma pháp / Khoa Ngôn ngữ học Ma pháp** | Học thuật / Tổ chức | Bộ môn nghiên cứu cấu trúc phát âm, chữ viết và cội nguồn của ma pháp ngữ tại Đại Học Ma Pháp Tokyo do Ohinata Kei đứng đầu. |
 
 ---
 

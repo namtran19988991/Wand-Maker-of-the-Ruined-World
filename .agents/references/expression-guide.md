@@ -18,6 +18,10 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 **Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`.
 **Mẫu nạp theo pha:** `15A.1`.
 
+> **Ví dụ mẫu (`human-samples.md` Mục 15A.1) — Giữ trình tự hành động và ngắt phẩy theo nhịp câu:** Giữ số mệnh đề và nhịp gốc khi câu đã rõ và tự nhiên. Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” để nối hai hành động tiếp theo.
+> - JP: `木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。`
+> - VI: “Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.”
+
 ### 1.1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)
 - **Dấu hiệu nhận diện trong câu JP:** Câu ghép chứa từ 3 đến 4 hành động/trạng thái liên tiếp nối nhau bằng thể `て` (`～て、～て、～て...`) hoặc thể liên tiến `ず`, tạo thành một chuỗi mệnh đề dài trên 40–50 ký tự.
 - **Vấn đề nếu dịch 1:1 ép vào 1 câu:** Tiếng Việt sẽ bị ngạt thở, dồn ứ các từ nối ("rồi", "và") hoặc gây lủng củng, tối nghĩa quan hệ nguyên nhân - kết quả.
@@ -67,6 +71,8 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 **Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`.
 **Mẫu nạp theo pha:** `21.1`.
 
+> **Ví dụ mẫu (`human-samples.md` Mục 21.1) — Giữ sắc thái trần thuật khách quan, loại bỏ từ cảm thán `"lắm"` (`ドラマチックでダイナミックなものだったというが`):** Thay vì dịch thành vị ngữ cảm thán kiểu AI (*"kịch tính và hoành tráng lắm"*), người dịch dùng cấu trúc định danh trung tính (*"là những sự kiện đầy kịch tính và sôi động"*), giữ đúng chất giọng kể lại khách quan của một câu trần thuật gián tiếp (`〜ものだったというが`), không áp đặt cảm xúc chủ quan.
+
 ### 2.1. Không Cảm Thán Hóa Câu Tường Thuật Gián Tiếp Bằng Từ "Lắm" (`〜だったというが`, `〜という`)
 - **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật kết thúc bằng mẫu tường thuật gián tiếp hoặc danh từ hóa tính chất (`～なものだったというが`, `～だったそうだ`, `～という`), dùng các từ đánh giá mang tính mô tả khách quan (như `ドラマチックでダイナミックなもの`).
 - **Vấn đề nếu dịch theo thói quen AI:** AI hay chuyển cụm tính từ đánh giá thành vị ngữ cảm thán bằng cách gắn thêm từ `"lắm"` ở cuối vế (ví dụ: *"...kịch tính và hoành tráng lắm"*), vô tình biến một câu kể khách quan thành câu cảm thán mang sắc thái cảm xúc chủ quan của người kể.
@@ -106,6 +112,10 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 
 **Mẫu đối chiếu:** `24.1`.
 **Mẫu nạp theo pha:** `24.1`.
+
+> **Ví dụ mẫu (`human-samples.md` Mục 24.1) — Thay cấu trúc thô `"không hiểu nổi"` bằng diễn đạt tự nhiên khớp ngữ cảnh (`全体の99％は全く理解が及ばない`):** Trong lời tự sự đánh giá kỹ thuật, tránh dùng `"không hiểu nổi"` vốn mang sắc thái văn nói khá thô. Dựa vào ngữ cảnh, có thể dịch thoát ý nhưng vẫn khớp nội dung gốc (*"còn 99% tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi"*) hoặc chọn cách sát nghĩa, gọn gàng (*"99% tổng thể thì tôi hoàn toàn không thể hiểu được"*).
+> - JP: `「蜘蛛の魔女の疑似餌に近い材質だろう」とか「竜炉グレムリンを元にしている構造だ」などと、理解の取っ掛かりが得られるパーツは圧倒的な少数派で、全体の99％は全く理解が及ばない。`
+> - VI: “Những linh kiện có thể tìm thấy manh mối để hiểu như "chắc là chất liệu gần giống mồi nhử của Tri Chu Phù Thủy" hay "là cấu trúc dựa trên Gremlin Lò Phản Ứng Rồng" chỉ chiếm thiểu số áp đảo, còn 99% tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi.”
 
 ### 3.1. Tránh Cách Dùng Từ Thô "Không ... Nổi" Trong Ngữ Cảnh Trần Thuật / Tự Sự (`〜が及ばない`, `〜できない`)
 - **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật, tự sự hoặc giải thích diễn đạt giới hạn nhận thức hoặc khả năng bằng lối nói trung tính, khách quan (như `理解が及ばない`, `判別できない`).

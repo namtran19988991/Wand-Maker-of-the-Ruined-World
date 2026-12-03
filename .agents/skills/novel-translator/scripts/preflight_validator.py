@@ -140,7 +140,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
         phrase = str(trap.get("jp_phrase", "")).strip()
         if legacy_positions:
             phrase = re.sub(r"\s*\([^()]*\)$", "", phrase)
-        if "jp_start_line" in trap:
+        if "jp_start_line" not in trap:
+            if not allow_legacy:
+                errors.append(f"Bẫy #{idx}: Thiếu 'jp_start_line'.")
+        elif "jp_start_line" in trap:
             line = trap["jp_start_line"]
             if type(line) is not int or not 1 <= line <= len(jp_lines):
                 errors.append(f"Bẫy #{idx}: 'jp_start_line' ({line}) không hợp lệ.")

@@ -41,12 +41,12 @@ BANNED_PUNCTUATION = [
     ("」", "Dấu ngoặc kép đóng tiếng Nhật (phải đổi thành \"\")", "\""),
     ("『", "Dấu ngoặc kép đôi tiếng Nhật 『 (phải bỏ hoặc đổi thành \"\" theo style-guide)", "\" hoặc bỏ"),
     ("』", "Dấu ngoặc kép đôi tiếng Nhật 』 (phải bỏ hoặc đổi thành \"\" theo style-guide)", "\" hoặc bỏ"),
-    ("……", "Dấu ba chấm tiếng Nhật …… (phải đổi thành ... tiếng Việt)", "..."),
+    ("…", "Dấu ba chấm tiếng Nhật … (đổi …… thành ...; chuỗi từ 3 ký tự … trở lên dùng tối đa 6 dấu ...... và bỏ 。 đi kèm)", "..."),
     ("—", "Dấu gạch ngang dài em-dash — (cấm dùng bừa bãi theo rule 01)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
     ("―", "Dấu gạch ngang dài horizontal bar ― (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
     ("–", "Dấu gạch ngang en-dash – (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
-    ("〜", "Dấu sóng wave dash tiếng Nhật 〜 (cấm để sót)", "bỏ hoặc dùng dấu ..."),
-    ("～", "Dấu sóng fullwidth tilde tiếng Nhật ～ (cấm để sót)", "bỏ hoặc dùng dấu ..."),
+    ("〜", "Dấu sóng wave dash tiếng Nhật 〜 (cấm để sót)", "đổi thành dấu ~ ASCII (như À~, Ồ~) nếu kéo dài ngữ khí, hoặc bỏ"),
+    ("～", "Dấu sóng fullwidth tilde tiếng Nhật ～ (cấm để sót)", "đổi thành dấu ~ ASCII (như À~, Ồ~) nếu kéo dài ngữ khí, hoặc bỏ"),
     ("\u3000", "Khoảng trắng thụt đầu dòng kiểu Nhật toàn giác (cấm để sót)", "xóa khoảng trắng thụt dòng")
 ]
 

@@ -81,7 +81,7 @@
 | `飽和` | *chạm ngưỡng quá tải* | *quá tải, chạm giới hạn* | Bồi từ sáo rỗng "chạm ngưỡng" khi gốc `飽和` chỉ là quá tải / bão hòa. |
 | `恩恵` | *đặc ân, đặc ân từ kiệt tác* | *lợi ích, ưu thế, tác dụng* | Tránh dùng từ tôn giáo / thần thoại cho `恩恵` (lợi ích mang lại từ trang bị). |
 | `修得する` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | *học được, nắm được, sử dụng được* | Học kỹ năng/ma pháp đời thường, không phải lĩnh hội đạo pháp tu tiên. |
-| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `特注品` | *kiệt tác đặt làm riêng* | *đồ đặt làm riêng, hàng đặt riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `天下一` | *số một thiên hạ, vô địch thiên hạ* | *số một thế giới, giỏi nhất thế giới, đỉnh nhất* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
 | `統治` | *ách thống trị* | *sự cai trị, quyền cai quản, cách quản lý* | Dùng từ khách quan trung tính, tránh từ cải lương mang âm hưởng phong kiến cũ. |
 | `明け渡す` | *trao dâng, sẵn lòng dâng, dâng lên cho, dâng cho, đem dâng, dâng tặng, dâng nạp, dâng nộp, kính dâng, hiến dâng, xin dâng* | *trao lại, giao lại, nhường lại* | Trao giao quyền hành chính hoặc vật phẩm, không dùng lối cổ trang thần dân dâng phẩm vật cho vua. Phân biệt với nghĩa tự nhiên được phép như "nước đang dâng lên cao". |
@@ -153,7 +153,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `統治` | *ách thống trị* | *sự cai trị, quyền cai quản* | Từ ngữ hành chính khách quan, không dùng từ cải lương phong kiến. |
 | `明け渡す` | *trao dâng, sẵn lòng dâng, dâng lên cho, dâng cho, đem dâng, dâng tặng, dâng nạp, dâng nộp, kính dâng, hiến dâng, xin dâng* | *trao lại, giao lại, nhường lại* | Bàn giao quyền hạn hoặc vật phẩm, không dùng lối thần tử dâng nạp cho vua chúa. Phân biệt với nghĩa tự nhiên được phép như "nước đang dâng lên cao". |
 | `天下` / `天下一` | *thiên hạ, số một thiên hạ* | *thế giới, số một thế giới, hàng đầu* | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
-| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | *món đồ đặt làm riêng, hàng thửa riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `特注品` | *kiệt tác đặt làm riêng* | *món đồ đặt làm riêng* | Hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
 | `異変` / `異常` | *dị tượng* | *biến dị kỳ lạ, hiện tượng khác thường, sự bất thường* | Hiện tượng bất thường, tránh từ ngữ huyền huyễn. |
 | `様` / `魔女様` | *đại nhân, Phù Thủy đại nhân* | *-sama, Phù Thủy-sama* | Tuân thủ Mục 9 style-guide.md: Giữ nguyên hậu tố kính ngữ tiếng Nhật -sama, cấm dịch thành "đại nhân" phong cách phim cổ trang Trung Quốc. |
 | `護衛` | *hộ vệ* | *bảo vệ, đi theo bảo vệ* | Trong hội thoại đời thường hiện đại, dùng "bảo vệ" mộc mạc thay vì từ Hán-Việt "hộ vệ" mang sắc thái cổ trang. |
@@ -169,7 +169,8 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | Từ gốc / Cấu trúc (JP) | AI thường tự nâng cấp (CẤM ❌) | Dịch mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
 | `修得する` / `学ぶ` | *lĩnh hội, lĩnh hội ma pháp* | **học được, nắm được, sử dụng được** | Học được kỹ năng/ma pháp đời thường, không phải lĩnh hội đạo pháp. |
-| `特注品` | *kiệt tác, kiệt tác đặt làm riêng* | **đồ đặt làm riêng, hàng đặt riêng, đồ thửa riêng** | Là hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `特注品` | *kiệt tác đặt làm riêng* | **đồ đặt làm riêng, hàng đặt riêng** | Là hàng custom-made công nghiệp/thủ công, không phải bảo vật truyền thuyết. |
+| `特注品` (ngữ cảnh đồ thủ công) | *kiệt tác* | **đồ đặt làm riêng, hàng đặt riêng** | [Rà theo ngữ cảnh] Cấm dùng "kiệt tác" khi gốc là `特注品` (hàng đặt làm riêng); giữ bình thường nếu gốc chỉ tác phẩm nghệ thuật/văn học kinh điển (`名作`, `傑作`, `超名作`). |
 | `天下一` | *số một thiên hạ, vô địch thiên hạ* | **số một thế giới, giỏi nhất thế giới, đỉnh nhất** | Tiếng Nhật hiện đại chỉ mức độ giỏi nhất thế giới, cấm dịch thành "thiên hạ". |
 | `恩恵` (từ trang bị) | *đặc ân, đặc ân từ kiệt tác* | **lợi ích, ưu thế, công dụng, tác dụng** | Trang bị mang lại lợi ích thực tế cho người dùng, không phải ban phát đặc ân tôn giáo. |
 | `特に` | *hơn bao giờ hết* | **đặc biệt, rất, vô cùng** | Gốc chỉ là trạng từ chỉ mức độ "đặc biệt", không có so sánh tuyệt đối với quá khứ. |

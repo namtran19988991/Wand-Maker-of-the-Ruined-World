@@ -50,6 +50,25 @@ GLOSSARY_CATEGORIES = {
 }
 
 
+def _declared_jp_variants(col_jp: str, *, split_parens: bool = True) -> set[str]:
+    """Tách các biến thể khai báo chuẩn hóa trong cột JP để tránh khớp chuỗi con nhầm vào câu chú dài."""
+    variants = set()
+    norm = lambda s: re.sub(r'\s+', '', s.strip()).lower()
+    raw_norm = norm(col_jp)
+    if raw_norm:
+        variants.add(raw_norm)
+    parts = re.split(r'[/,，、;；]' if not split_parens else r'[/()（）【】\[\]「」『』,，、;；]', col_jp)
+    for part in parts:
+        cleaned = norm(part.strip(" *"))
+        if cleaned:
+            variants.add(cleaned)
+        if not split_parens:
+            no_paren = norm(re.sub(r'[（(][^()（）]*[）)]', '', part))
+            if no_paren:
+                variants.add(no_paren)
+    return variants
+
+
 def add_character(workspace: Path, jp: str, vi: str, role: str) -> bool:
     chars_file = workspace / ".agents" / "references" / "characters.md"
     if not chars_file.exists():
@@ -59,14 +78,19 @@ def add_character(workspace: Path, jp: str, vi: str, role: str) -> bool:
     content = chars_file.read_text(encoding="utf-8")
     lines = content.splitlines()
 
-    # Kiểm tra trùng lặp
+    # Kiểm tra trùng lặp theo biến thể khai báo chuẩn hóa (không dùng substring bừa bãi)
+    jp_variants = _declared_jp_variants(jp, split_parens=True)
+    vi_norm = vi.strip().lower()
     for line in lines:
         if line.startswith("|") and not line.startswith("|---") and not "Tên gốc" in line:
             cols = [c.strip() for c in line.split("|")[1:-1]]
-            if cols and (jp.strip() in cols[0] or vi.strip().lower() == cols[1].strip().lower()):
-                print(f"⚠️ [WARN] Nhân vật '{jp} / {vi}' đã tồn tại trong bảng!")
-                print(f"   👉 Đã có: {line.strip()}")
-                return True
+            if len(cols) >= 2:
+                existing_jp = _declared_jp_variants(cols[0], split_parens=True)
+                existing_vi = _declared_jp_variants(cols[1].replace("*", ""), split_parens=True)
+                if (jp_variants & existing_jp) or vi_norm in existing_vi or vi_norm == cols[1].strip().lower():
+                    print(f"⚠️ [WARN] Nhân vật '{jp} / {vi}' đã tồn tại trong bảng!")
+                    print(f"   👉 Đã có: {line.strip()}")
+                    return True
 
     # Tìm vị trí kết thúc bảng nhân vật (dòng '|' cuối cùng)
     last_table_idx = -1
@@ -163,14 +187,19 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     content = gloss_file.read_text(encoding="utf-8")
     lines = content.splitlines()
 
-    # Kiểm tra trùng lặp trên toàn bộ file
+    # Kiểm tra trùng lặp theo từng biến thể khai báo độc lập (không khớp chuỗi con vào giữa câu thần chú dài)
+    jp_norm = re.sub(r'\s+', '', jp.strip()).lower()
+    vi_norm = vi.strip().lower()
     for line in lines:
         if line.startswith("|") and not line.startswith("|---") and not "Tên gốc" in line:
             cols = [c.strip() for c in line.split("|")[1:-1]]
-            if cols and (jp.strip() in cols[0] or vi.strip().lower() == cols[1].strip().lower().replace("*", "")):
-                print(f"⚠️ [WARN] Thuật ngữ '{jp} / {vi}' đã tồn tại trong glossary!")
-                print(f"   👉 Đã có: {line.strip()}")
-                return True
+            if len(cols) >= 2:
+                existing_jp = _declared_jp_variants(cols[0], split_parens=False)
+                existing_vi = cols[1].strip().lower().replace("*", "")
+                if jp_norm in existing_jp or vi_norm == existing_vi:
+                    print(f"⚠️ [WARN] Thuật ngữ '{jp} / {vi}' đã tồn tại trong glossary!")
+                    print(f"   👉 Đã có: {line.strip()}")
+                    return True
 
     # Tìm vị trí của target_header và bảng tương ứng
     header_idx = -1
@@ -202,6 +231,102 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     gloss_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"✅ [SUCCESS] Đã thêm thuật ngữ mới vào {target_header}:")
     print(f"   👉 {new_row}")
+    return True
+
+
+def add_alias(
+    workspace: Path,
+    target: str,
+    match_query: str,
+    add_jp: str = "",
+    add_vi: str = "",
+) -> bool:
+    """Bổ sung cách gọi / bí danh mới (JP hoặc VI) vào dòng nhân vật hoặc thuật ngữ đã có."""
+    if not add_jp.strip() and not add_vi.strip():
+        print("❌ [ERROR] Cần truyền ít nhất --add-jp hoặc --add-vi.")
+        return False
+
+    ref_dir = workspace / ".agents" / "references"
+    if target == "character":
+        target_file = ref_dir / "characters.md"
+        header_skip = "Tên gốc"
+        split_parens = True
+    elif target == "glossary":
+        target_file = ref_dir / "glossary.md"
+        header_skip = "Tên gốc"
+        split_parens = False
+    else:
+        print(f"❌ [ERROR] Target không hợp lệ: {target}")
+        return False
+
+    if not target_file.exists():
+        print(f"❌ [ERROR] Không tìm thấy: {target_file}")
+        return False
+
+    lines = target_file.read_text(encoding="utf-8").splitlines()
+    q_norm = re.sub(r'\s+', '', match_query.strip()).lower()
+    q_lower = match_query.strip().lower()
+
+    exact_hits = []
+    partial_hits = []
+    for idx, line in enumerate(lines):
+        s = line.strip()
+        if not s.startswith("|") or s.startswith("|---") or header_skip in s:
+            continue
+        cols = [c.strip() for c in s.split("|")[1:-1]]
+        if len(cols) < 2:
+            continue
+        jp_vars = _declared_jp_variants(cols[0], split_parens=split_parens)
+        vi_clean = cols[1].replace("*", "").strip()
+        vi_vars = _declared_jp_variants(vi_clean, split_parens=True)
+        if q_norm in jp_vars or q_norm in vi_vars or q_lower == vi_clean.lower():
+            exact_hits.append((idx, cols))
+        elif q_lower in cols[0].lower() or q_lower in vi_clean.lower():
+            partial_hits.append((idx, cols))
+
+    candidates = exact_hits if exact_hits else partial_hits
+    if not candidates:
+        print(f"❌ [ERROR] Không tìm thấy mục '{match_query}' trong {target_file.name}.")
+        return False
+    if len(candidates) > 1:
+        print(f"❌ [ERROR] Có {len(candidates)} mục khớp '{match_query}' trong {target_file.name}; hãy chỉ định từ khóa chính xác hơn:")
+        for _, cols in candidates[:5]:
+            print(f"   • {cols[0]} ➔ {cols[1]}")
+        return False
+
+    row_idx, cols = candidates[0]
+    changed = False
+
+    if add_jp.strip():
+        new_jp = add_jp.strip()
+        new_jp_norm = re.sub(r'\s+', '', new_jp).lower()
+        existing_jp_vars = _declared_jp_variants(cols[0], split_parens=split_parens)
+        if new_jp_norm in existing_jp_vars:
+            print(f"⚠️ [WARN] Cách gọi JP '{new_jp}' đã có sẵn trong: {cols[0]}")
+        else:
+            cols[0] = f"{cols[0]} / {new_jp}"
+            changed = True
+
+    if add_vi.strip():
+        new_vi = add_vi.strip()
+        raw_vi = cols[1].strip()
+        is_bold = len(raw_vi) >= 4 and raw_vi.startswith("**") and raw_vi.endswith("**")
+        inner_vi = raw_vi[2:-2].strip() if is_bold else raw_vi
+        existing_vi_vars = _declared_jp_variants(inner_vi, split_parens=True)
+        if re.sub(r'\s+', '', new_vi).lower() in existing_vi_vars:
+            print(f"⚠️ [WARN] Cách gọi VI '{new_vi}' đã có sẵn trong: {inner_vi}")
+        else:
+            updated_vi = f"{inner_vi} / {new_vi}"
+            cols[1] = f"**{updated_vi}**" if is_bold else updated_vi
+            changed = True
+
+    if not changed:
+        return True
+
+    lines[row_idx] = "| " + " | ".join(cols) + " |"
+    target_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"✅ [SUCCESS] Đã bổ sung cách gọi mới vào {target_file.name}:")
+    print(f"   👉 {lines[row_idx]}")
     return True
 
 
@@ -365,6 +490,13 @@ def main():
     search_parser = subparsers.add_parser("search", help="Tra cứu nhanh thực thể trong database (characters, relationships, glossary)")
     search_parser.add_argument("queries", nargs="+", help="Một hoặc nhiều từ khóa tiếng Nhật hoặc tiếng Việt cần tra cứu")
 
+    # 5. Alias parser
+    alias_parser = subparsers.add_parser("alias", help="Bổ sung cách gọi / bí danh mới cho nhân vật hoặc thuật ngữ đã tồn tại")
+    alias_parser.add_argument("--target", required=True, choices=("character", "glossary"), help="Bảng cần bổ sung: character hoặc glossary")
+    alias_parser.add_argument("--match", required=True, help="Tên gốc JP hoặc tên chuẩn VI hiện có để định vị đúng 1 dòng")
+    alias_parser.add_argument("--add-jp", default="", help="Cách gọi tiếng Nhật mới cần nối thêm")
+    alias_parser.add_argument("--add-vi", default="", help="Cách gọi tiếng Việt mới cần nối thêm (nếu có)")
+
     args = parser.parse_args()
     if not args.command:
         parser.print_help()
@@ -388,6 +520,8 @@ def main():
     elif args.command == "search":
         results = [search_entities(workspace, q) for q in args.queries]
         success = any(results)
+    elif args.command == "alias":
+        success = add_alias(workspace, args.target, args.match, args.add_jp, args.add_vi)
     else:
         success = False
 

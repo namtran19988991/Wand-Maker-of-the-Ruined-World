@@ -5,7 +5,7 @@
 
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
-| 大利 賢師 (Oori Kenshi) / 俺 | Oori Kenshi / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
+| 大利 賢師 (Oori Kenshi) / 0933 / 大利 / 俺 | Oori Kenshi / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
 | 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
@@ -16,14 +16,14 @@
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù Thủy Xứ Edogawa | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại để đoạt ma thạch. |
-| 大日向 慧 (Ohinata Kei) / オコジョ教授 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
+| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |
 | 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Phù thủy Tokyo bị suy giảm trí tuệ do hợp nhất với lươn điện, phụ trách khôi phục thủy sản Vịnh Tokyo. |
 | 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenshi về tổ. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển cơ thể người chết não). |
-| 財前 金太郎 (Zaizen Kintarou) | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |
+| 財前 金太郎 (Zaizen Kintarou) / 財前 | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |
 | 半田 作之助 (Handa Sakunosuke) | Handa Sakunosuke | Cựu thợ sửa ống nước ở Saitama, sinh viên khoa Ngôn ngữ học; người nảy ra ý tưởng van Tesla và trở thành Giáo sư khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo. |
 | 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Phù thủy cai quản quận Adachi; thân hình hộ pháp cao trên 1m9, có hai sừng, mặc áo tokkoufuku kiểu nữ quái xế; bị ma lực bạo phát suốt hai năm rưỡi và được giải thoát nhờ trượng phép do Kenshi chế tác; bị đồn là phù thủy ăn thịt người. |
 | 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
@@ -61,11 +61,11 @@
 | 荒瀧虎次郎 (Arataki Kojirou) | **Arataki Kojirou** | Thủ lĩnh đời thứ ba của Băng Arataki, em trai của Kotarou và là nhân tình của Kiwada Youko; pháp sư thức tỉnh ma pháp khế ước và thể chất cường tráng; tử trận tại Đại Học Ma Pháp Tokyo dưới tay Lam Phù Thủy. |
 | 海老名昭典 (Ebina Akinori) | **Ebina Akinori** | Chủ tiệm bán buôn Gremlin 'Đá ma pháp Ebina' tại chợ đầu mối trung ương quận Minato; em trai ruột của Ebina Shiori (Nhân Ngư Phù Thủy). |
 | 海老名汐梨 (Ebina Shiori) | **Ebina Shiori** | Tên thật của Nhân Ngư Phù Thủy, chị gái ruột của Ebina Akinori; nguyên nhân viên thủy cung, dung hợp với lươn điện trong thảm họa Gremlin. |
-| ワルディフリード・クヴァント (Waldifried Quant) | **Waldifried Quant (Giáo sư Quant)** | Giáo sư kế nhiệm Giáo sư Handa tại Khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo; am hiểu hình học và nghề mộc mỹ nghệ, người đề xuất ý tưởng Xích Gremlin. |
+| ワルディフリード・クヴァント (Waldifried Quant) / クヴァント教授 / クヴァント | **Waldifried Quant (Giáo sư Quant)** | Giáo sư kế nhiệm Giáo sư Handa tại Khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo; am hiểu hình học và nghề mộc mỹ nghệ, người đề xuất ý tưởng Xích Gremlin. |
 | 山上翔 (Yamagami Shou) | **Yamagami Shou** | Thành viên Đội cảnh vệ quận Kita; người giữ kỷ lục ma lực ban đầu thấp nhất nhân loại (0.2K), sau khi hợp tác với Khoa Biến dị đã rèn luyện ma lực vượt mốc 25K và nhận được Trượng Hiền Giả cùng trượng phép 0933 có Vòng nén ma pháp kiểu Quant. |
 | 鶴弥修一 (Tsuruya Shuuichi) | **Tsuruya Shuuichi** | Bạn thuở nhỏ và bạn thân chí cốt của Yamagami Shou; át chủ bài của Đội cảnh vệ quận Kita, có thể bắn liên tiếp 24 phát Bắn đi (A-a-a). |
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù thủy 12 tuổi nhỏ tuổi nhất Hội đồng Phù thủy Tokyo, cai quản quận Kita; từng bị Pháp sư vùng Iruma điều khiển bằng ma pháp khiển rối thời kỳ đầu thảm họa, sở trường điều khiển quỹ đạo quả cầu sáng trắng của câu chú Bắn nát đi (Dau-a-a). |
-| コンラッド・ウィリアムズ (Conrad Williams) | **Conrad Williams** | Tổng đội trưởng Đơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư chủng tộc Elf tóc vàng mắt xanh, dẫn đầu phái đoàn ngoại giao Tàu Đen. |
+| コンラッド・ウィリアムズ (Conrad Williams) / コンラッド | **Conrad Williams** | Tổng đội trưởng Đơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư chủng tộc Elf tóc vàng mắt xanh, dẫn đầu phái đoàn ngoại giao Tàu Đen. |
 | グレン・グレイリング (Glenn Grayling) | **Glenn Grayling** | Đội trưởng Đội trinh sát thuộc Đơn vị đối phó Ma Vương thuộc Bộ Quốc phòng Mỹ; pháp sư (mutant) có ngoại hình chuột khổng lồ đi bằng hai chân và có túi bụng. |
 | 安西 (Anzai) | **Anzai** | Một lính danh dự thuộc đoàn đón tiếp phái đoàn Mỹ của Nhật Bản, được Mục Ngọc Phù Thủy nhờ đi mượn tế cụ dải Mobius. |
 | 聖女ルーシェ (Seijo Rushe / Saint Rushe) | **Thánh nữ Rushe** | Phù thủy được mời từ Thành quốc Vatican (cách gọi bản địa là Thánh nữ); mặc áo choàng vàng, đeo chuỗi tràng hạt thánh giá, tóc và mắt xanh; bậc thầy ma pháp trị liệu và người bất tử sở hữu thể chất tự tái tạo bậc cao; giữ vai trò hồi phục trong đội bốn người đối đầu Ma Vương, mang gậy hành hương cải tạo thành trượng phép. |

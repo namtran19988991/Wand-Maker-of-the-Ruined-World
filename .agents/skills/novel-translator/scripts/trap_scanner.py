@@ -8,6 +8,8 @@ Cả 3 bảng (Bảng 1, Bảng 2, Bảng 3) đều được chuẩn hóa 4 cộ
 [0]: Từ gốc JP | [1]: AI Risk (Cấm) | [2]: Dịch mộc mạc (Bắt buộc) | [3]: Lý do & Sắc thái
 """
 
+from __future__ import annotations
+
 import argparse
 import sys
 import os
@@ -107,6 +109,7 @@ def load_traps_knowledge_base(guide_path: Path):
         if jp_candidates:
             unique_jp = list(dict.fromkeys(jp_candidates))
             traps.append({
+                "raw_jp": clean_text(raw_col0),
                 "jp_phrases": unique_jp,
                 "primary_jp": unique_jp[0],
                 "ai_risk": ai_risk,
@@ -148,15 +151,66 @@ def find_phrase_positions(text: str, phrase: str) -> list[int]:
                     if not valid:
                         break
         elif phrase == "だし":
-            if idx >= 1 and text[idx - 1] == "た":
+            after = text[idx + 2 : idx + 5]
+            prev_1 = text[idx - 1] if idx >= 1 else ""
+            prev_2 = text[idx - 2 : idx] if idx >= 2 else ""
+            if prev_1 == "た":
                 before_ta = text[idx - 2] if idx >= 2 else ""
                 if idx == 1 or before_ta in "。、！？!?「『（( \t\n\r\u3000":
                     valid = False
+            elif after.startswith(("た", "て", "ま", "な")):
+                valid = False
+            elif prev_2 in (
+                "漏れ", "飛び", "駆け", "走り", "取り", "切り", "生み", "踏み",
+                "逃げ", "思い", "引き", "呼び", "噴き", "溢れ", "流れ",
+            ) and not after.startswith(("な", "よ", "ね")):
+                valid = False
         elif phrase == "たら":
             after = text[idx + 2 : idx + 5]
             if after.startswith(("しい", "しく", "しか", "ふく")):
                 valid = False
             elif idx >= 1 and text[idx - 1] == "で" and after.startswith("め"):
+                valid = False
+            elif idx >= 4 and text[idx - 4 : idx + 2] == "もしかしたら":
+                valid = False
+            elif idx >= 2 and text[idx - 2 : idx + 2] == "ほったら":
+                valid = False
+            elif idx >= 1 and text[idx - 1 : idx + 3] == "あたらし":
+                valid = False
+            elif idx >= 1 and text[idx - 1 : idx + 2] == "はたら":
+                valid = False
+        elif phrase == "やつ":
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            after_ch = text[idx + 2] if idx + 2 < len(text) else ""
+            if prev_ch == "お" or after_ch in ("れ", "し", "す", "さ", "て"):
+                valid = False
+        elif phrase == "ねぇ":
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            if prev_ch in "んけゃてでかくられえめべせげぜね":
+                valid = False
+        elif phrase == "それに":
+            after_ch = text[idx + 3] if idx + 3 < len(text) else ""
+            if after_ch in "対およしつ限匹見比伴合関至従反基加付も応":
+                valid = False
+        elif phrase == "また":
+            after_1 = text[idx + 2 : idx + 3]
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            # Liên từ 'また' (vả lại/hơn nữa) đứng đầu câu/vế và theo sau bởi dấu phẩy; tránh phó từ 'lại' (また歩かせて, これまた, またもや)
+            if after_1 not in ("、", ",") or prev_ch not in ("", "\n", "\r", "　", " ", "。", "！", "？", "!", "?", "「", "『", "（", "、"):
+                valid = False
+        elif phrase == "父":
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            after_ch = text[idx + 1] if idx + 1 < len(text) else ""
+            if prev_ch in ("祖", "叔", "伯", "神", "親", "義", "養", "継", "実", "厳", "慈", "亡", "先", "教") or after_ch in ("兄", "母", "子", "方"):
+                valid = False
+        elif phrase == "母":
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            after_ch = text[idx + 1] if idx + 1 < len(text) else ""
+            if prev_ch in ("祖", "叔", "伯", "義", "養", "継", "実", "酵", "字", "分", "音") or after_ch in ("校", "体", "国", "語", "子", "親", "性"):
+                valid = False
+        elif phrase == "死ぬ":
+            after = text[idx + 2 : idx + 4]
+            if after.startswith(("ほど", "気", "まで")):
                 valid = False
         elif phrase == "不安":
             after_ch = text[idx + 2] if idx + 2 < len(text) else ""
@@ -173,7 +227,7 @@ def find_phrase_positions(text: str, phrase: str) -> list[int]:
     return positions
 
 
-def snippet_around_phrase(line: str, phrase: str, radius: int = 20, use_trap_filter: bool = False) -> str:
+def snippet_around_phrase(line: str, phrase: str, radius: int = 14, use_trap_filter: bool = False) -> str:
     """Trích đoạn ngắn quanh cụm khớp để giữ ngữ cảnh tại chỗ mà không lặp cả đoạn JP dài."""
     if use_trap_filter:
         pos_list = find_phrase_positions(line, phrase)
@@ -262,34 +316,103 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
     return detected
 
 
+def find_workspace_from(path_hint: Path | None = None) -> Path:
+    start = path_hint.resolve().parent if path_hint else Path(__file__).resolve().parent
+    workspace = start
+    while workspace.parent != workspace:
+        if (workspace / ".agents").exists():
+            return workspace
+        workspace = workspace.parent
+    return Path.cwd()
+
+
+def search_traps_in_guide(guide_path: Path, queries: list[str]) -> int:
+    """Tra cứu trực tiếp các quy tắc bẫy trong anti-ai-guide.md theo từ khóa JP hoặc tiếng Việt."""
+    traps_db = load_traps_knowledge_base(guide_path)
+    terms = [q.strip() for q in queries if q.strip()]
+    if not terms:
+        print("❌ [ERROR] Cần nhập ít nhất một từ khóa JP hoặc tiếng Việt để tra cứu.")
+        return 1
+
+    matched = []
+    for item in traps_db:
+        haystack = " ".join([
+            item.get("raw_jp", ""),
+            " ".join(item["jp_phrases"]),
+            item["ai_risk"],
+            item["mandatory_vi"],
+            item["note"],
+        ]).lower()
+        if any(t.lower() in haystack for t in terms):
+            matched.append(item)
+
+    print(f"🔎 Kết quả tra cứu trong {guide_path.name} cho {terms}: {len(matched)} quy tắc khớp")
+    if not matched:
+        print("Không tìm thấy quy tắc bẫy nào khớp từ khóa đã nhập.")
+        return 0
+
+    for item in matched:
+        raw_jp = item.get("raw_jp") or item["primary_jp"]
+        print(f"• {raw_jp} | {item['section']}")
+        print(f"  ❌ Cấm / Cần rà: {item['ai_risk']}")
+        print(f"  ✅ Gợi ý chuẩn : {item['mandatory_vi']}")
+        if item["note"]:
+            print(f"  💡 Lý do       : {item['note']}")
+    return 0
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Quét toàn bộ các nhóm bẫy và vị trí dòng JP khớp trong nguyên tác."
+        description="Tra cứu bẫy từ vựng theo cụm JP trong chương (--phrase), tìm quy tắc trong anti-ai-guide.md (--search), hoặc quét chương."
     )
-    parser.add_argument("jp_file", help="Đường dẫn tới file nguyên tác *_jp.txt")
+    parser.add_argument("jp_file", nargs="?", help="Đường dẫn tới file nguyên tác *_jp.txt (không bắt buộc khi dùng --search)")
     parser.add_argument(
         "-p", "--phrase",
         nargs="+",
-        help="Lọc chỉ hiện các nhóm bẫy khớp cụm JP chỉ định (ví dụ: --phrase という たら)"
+        help="Lọc và hiện mọi dòng khớp cho các cụm JP chỉ định (ví dụ: --phrase という たら)"
+    )
+    parser.add_argument(
+        "-s", "--search",
+        nargs="+",
+        help="Tra cứu quy tắc bẫy trong anti-ai-guide.md theo từ khóa JP hoặc tiếng Việt (không cần quét lại cả chương)"
     )
     parser.add_argument(
         "--full",
         action="store_true",
         help="In nguyên văn cả dòng JP thay vì trích đoạn ngắn quanh cụm khớp"
     )
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="In toàn bộ mọi dòng JP khớp của tất cả bẫy trong chương (bỏ giới hạn tóm tắt mặc định)"
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="Giới hạn số dòng JP in ra cho mỗi bẫy (0 = tất cả khi có --phrase/--all)"
+    )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help="Chỉ in danh sách bẫy tóm tắt kèm dòng khớp đầu tiên"
+    )
     args = parser.parse_args()
+
+    if args.search:
+        workspace = find_workspace_from(Path(args.jp_file) if args.jp_file else None)
+        guide = workspace / ".agents" / "references" / "anti-ai-guide.md"
+        sys.exit(search_traps_in_guide(guide, args.search))
+
+    if not args.jp_file:
+        parser.error("Cần truyền đường dẫn file *_jp.txt (hoặc dùng --search <từ khóa>).")
 
     jp_file = Path(args.jp_file).resolve()
     if not jp_file.exists():
         print(f"[ERROR] Không tìm thấy file nguyên tác: {jp_file}")
         sys.exit(1)
 
-    workspace = jp_file.parent
-    while workspace.parent != workspace:
-        if (workspace / ".agents").exists():
-            break
-        workspace = workspace.parent
-
+    workspace = find_workspace_from(jp_file)
     guide = workspace / ".agents" / "references" / "anti-ai-guide.md"
     text = jp_file.read_text(encoding="utf-8-sig")
     results = scan_chapter_traps(text, guide)
@@ -304,14 +427,22 @@ if __name__ == "__main__":
         ]
 
     lines = text.splitlines()
+    summary_mode = args.summary or (not args.phrase and not args.all and args.limit == 0)
     print(f"Phát hiện {len(results)} bẫy từ cấm phù hợp trong {jp_file.name}:")
     print("> Ghi preflight.json: điền đúng cụm nằm trong ngoặc [...] cạnh dòng JP đã chọn vào 'jp_phrase' cùng số dòng tương ứng vào 'jp_start_line'.")
+    if summary_mode and not args.phrase:
+        print("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` để xem mọi dòng của bẫy cụ thể, `--search <từ JP/VI>` để tra quy tắc, hoặc `--all` để in toàn chương.")
     for r in results:
         variants_note = f" | biến thể khớp: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
         print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
         print(f"  ❌ AI Risk: {r['ai_risk']}")
         print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
         print(f"  💡 Lý do: {r['note']}")
-        for line_no, phrase, line in matching_source_lines(lines, r["matched_variants"], use_trap_filter=True):
+        matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
+        if summary_mode:
+            matched_lines = matched_lines[:1]
+        elif args.limit > 0:
+            matched_lines = matched_lines[:args.limit]
+        for line_no, phrase, line in matched_lines:
             display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
             print(f"  Dòng {line_no} [{phrase}]: {display_line}")

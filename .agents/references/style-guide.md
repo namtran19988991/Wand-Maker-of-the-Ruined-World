@@ -98,6 +98,9 @@ Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật 
        - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
        - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
      - Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*).
+3. **Kéo dài ngữ khí (`〜` / `～`) & Kéo dài nguyên âm:**
+   - **Dấu sóng kéo dài ngữ khí (`〜`, `～`):** Khi nguyên tác dùng `〜` hoặc `～` ở thán từ, tiếng gọi hay cuối câu (như `あ～`, `へぇ～`, `Drago～!`), thống nhất chuyển sang dấu `~` ASCII (`"À~"`, `"Ồ~"`, `"Drago~!"`), tuyệt đối không để sót ký tự `〜` / `～` toàn giác tiếng Nhật.
+   - **Từ / tiếng hô kéo dài nguyên âm:** Thống nhất dùng cách kéo dài ký tự chữ cái tương ứng mức độ trong nguyên tác (ví dụ `うおおおおおおお` → `Uooooooo`, tiếng hét `すごい` → `ĐỈNH QUÁÁÁ`). Riêng dấu `ー` bên trong ngoặc ma pháp ngữ `(...)` vẫn chuyển thành gạch nối `-` theo Mục 7.
 
 ---
 
@@ -108,6 +111,10 @@ Trong thế giới của tác phẩm, các câu thần chú ma pháp thường �
 - **Nguyên tắc phân định trong câu niệm chú:**
   - **Phần phát âm thông thường (Nghĩa tiếng Việt):** Dịch nghĩa trọn vẹn và đặt ở **bên ngoài** dấu ngoặc đơn.
   - **Phần phát âm không thông thường (Ma pháp ngữ cổ / Ký tự `×`):** Bắt buộc đặt **bên trong** dấu ngoặc đơn `(...)`.
+  - **Dấu kéo dài âm `ー` trong Katakana ma pháp ngữ:** Chuyển thành dấu gạch nối `-`, kể cả khi `ー` đứng ngay đầu mảnh nối âm sau động từ hoặc danh từ gốc (áp dụng thống nhất theo tiền lệ đã có).
+    - *Ví dụ:* `覚えたーッノ` → `đã nhớ lấy (-tno)`; `ケーヤァブ・ト` → `Keyaabu-to`; `クンヌム・ワーア` → `Kunnumu Wa-a`; `ダゥア゛ー` → `Dau-a-a`; `グーラッグ` → `gu-raggu`.
+  - **Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)`:** Thống nhất thay `・` giữa các từ/âm tiết bên trong cùng cụm ngoặc đơn `(...)` thành một **khoảng trắng** ` ` (áp dụng cho toàn bộ câu chú mới; không cần sửa hồi tố các chương hoặc mục cũ trước đó). Nếu `・` nằm **bên ngoài** ngoặc đơn để ngăn cách các vế nghĩa tiếng Việt (như `"Ánh trăng tà (××)・làn gió mát (×× Fifi)..."`), giữ nguyên theo mạch gốc.
+    - *Ví dụ:* `ェトロヴ・カ` → `(Etorovu Ka)`; `ジン・ガ` → `(Jin Ga)`; `ドゥ・ヴァアラー` → `(Du Vaara)`.
 - **Ví dụ chuẩn mực:**
   - `Đi săn (×××) hay bị săn (Pora ××××).`
   - `"Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya). Vũ khí (Garuga), quyết tâm (×o×), và lời tiễn đưa của người vợ (Roro Raa)."`
@@ -170,7 +177,7 @@ Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) v�
 ## 9. Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật (Pronouns & Honorifics Policy)
 
 1. **Xưng hô phải chuẩn quan hệ:** Trước khi dịch hội thoại, luôn xác định rõ ai đang nói với ai (tuổi tác, bối cảnh, thân sơ, thứ bậc).
-2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`).
+2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`). **Ngoại lệ thân mật theo `relationships.md`:** Nếu quan hệ nhân vật đã chốt cách gọi thân mật đặc biệt (ví dụ Ohinata Kei gọi Lam Phù Thủy là "chị Lam" cho cả `青さん` trong hội thoại trực tiếp lẫn viết thư để thể hiện sự gần gũi), ưu tiên giữ đúng cách gọi thân mật đó thay vì ép chuyển sang hậu tố `-san`.
 3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Taro, mau nấp ra sau tôi!"` thay vì `"Anh Taro, mau nấp..."`).
 4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
    - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.

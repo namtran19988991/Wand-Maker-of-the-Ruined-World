@@ -22,6 +22,7 @@
         "type": "object",
         "required": [
           "jp_phrase",
+          "jp_start_line",
           "ai_risk_escalation",
           "mandatory_plain_vietnamese",
           "rule_reference"

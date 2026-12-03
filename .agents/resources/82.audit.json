@@ -1,0 +1,56 @@
+{
+  "agent": "novel-editor",
+  "chapter": 82,
+  "aligned_sha256": "8d62d5c709cde76cbf96b31d043ddb87f8c809723098f43bff7d00108aabaa2c",
+  "summary": "Bản dịch Chương 82 nhìn chung sát nghĩa, giữ tốt giọng văn khách quan pha hài hước và tuân thủ đúng quy chuẩn niệm chú, thoại nhiều đoạn cùng hầu hết hậu tố danh xưng. Chỉ còn 6 lỗi nhỏ gồm một câu bị treo vị ngữ do bám cấu trúc nhánh trái, một chỗ dùng thành ngữ tự bịa kèm lặp âm, một câu lặp liên từ, một chỗ thiếu hậu tố -san, một chỗ lệch thì động từ và một chỗ dịch thừa từ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 37,
+      "current_text": "Khả năng bất ngờ của chim sẻ túi đã xoa dịu nỗi bất an của người dân từ bản tuyên bố tĩnh dưỡng của Tiên Tri Pháp Sư được công bố chính thức vài ngày trước. Một cảm giác yên tâm rằng dù Tiên Tri có rời Tokyo thì mọi chuyện vẫn ổn đã nảy sinh.",
+      "proposed_text": "Khả năng bất ngờ của chim sẻ túi đã xoa dịu nỗi bất an của người dân từ bản tuyên bố tĩnh dưỡng của Tiên Tri Pháp Sư được công bố chính thức vài ngày trước. Một cảm giác yên tâm đã nảy sinh rằng dù Tiên Tri có rời Tokyo thì mọi chuyện vẫn ổn.",
+      "reason": "Bám cấu trúc định ngữ nhánh trái của nguyên tác khiến vị ngữ \"đã nảy sinh\" bị đẩy xuống cuối câu, gây gượng. Đưa \"đã nảy sinh\" lên ngay sau \"Một cảm giác yên tâm\" giúp câu tiếng Việt xuôi mạch mà vẫn giữ đủ nghĩa và giọng trần thuật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 2,
+      "line_approx": 57,
+      "current_text": "Có lẽ vì đã mong chờ bữa tiệc Giáng Sinh cùng tôi đến vậy, sau khi Giáng Sinh tan thành mây khói vì vụ náo động động đất, Hiyori ủ rũ suốt một thời gian.",
+      "proposed_text": "Có lẽ vì đã mong chờ bữa tiệc Giáng Sinh cùng tôi đến vậy, sau khi Giáng Sinh bị hủy vì vụ động đất, Hiyori ủ rũ suốt một thời gian.",
+      "reason": "Thay cụm thành ngữ tự bịa \"tan thành mây khói\" (nguyên tác chỉ dùng \"お流れになった\" mang nghĩa bị hủy/đổ bể) bằng \"bị hủy\", đồng thời bỏ \"náo động\" để tránh lặp âm \"náo động động đất\" gượng gạo.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 3,
+      "line_approx": 79,
+      "current_text": "Tôi gật đầu. Nhưng cho phép thì có cho phép, song tôi muốn nghe lý do.",
+      "proposed_text": "Tôi gật đầu. Cho phép thì có cho phép, nhưng tôi muốn nghe lý do.",
+      "reason": "Loại bỏ liên từ trùng lặp \"Nhưng... song...\" trong cùng một câu ngắn, giữ đúng một liên từ nghịch \"nhưng\" theo nhịp gốc \"が、許可はするが理由を聞きたい。\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 107,
+      "current_text": "\"Chị Lam, nhờ chị ạ. Hai ma pháp về suối ạ.\"",
+      "proposed_text": "\"Lam-san, nhờ chị ạ. Hai ma pháp về suối ạ.\"",
+      "reason": "Nguyên tác dùng \"青さん\", cần giữ nguyên hậu tố danh xưng \"-san\" theo quy chuẩn văn phong của chương và đồng bộ với cách giữ \"-san\" ở các đoạn trước.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 151,
+      "current_text": "Tôi định bắt bẻ với khí thế \"Lấy đâu ra!\", nhưng thấy giáo sư gật đầu nghiêm túc ngoài dự đoán nên hơi chùn lại. Thật không đấy giáo sư.",
+      "proposed_text": "Tôi vặn lại với khí thế \"Lấy đâu ra!\", nhưng thấy giáo sư gật đầu nghiêm túc ngoài dự đoán nên hơi chùn lại. Thật không đấy giáo sư.",
+      "reason": "Nguyên tác dùng thì hoàn thành \"突っ込みを入れたのだが\" (chỉ câu hỏi vặn vừa nói ở lời thoại trước), dịch là \"định bắt bẻ\" làm sai nghĩa thành chưa kịp nói.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 181,
+      "current_text": "Hiyori dường như lục lại ký ức, rồi lắc đầu sang ngang. Tôi cũng chưa từng nghe.",
+      "proposed_text": "Hiyori dường như lục lại ký ức, rồi lắc đầu. Tôi cũng chưa từng nghe.",
+      "reason": "Cắt bỏ cụm từ dư thừa \"sang ngang\" do dịch word-by-word từ \"首を横に振った\", vì \"lắc đầu\" trong tiếng Việt đã bao hàm nghĩa lắc sang ngang.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "chapter": "82",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "82　空振りチェック",
+      "vi_text": "# Chương 82: Kiểm tra ma pháp hụt"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "世の中には「よりにもよって」というタイミングがある。\n\n傘を忘れた時に限って雨が降ってきたり。\n\n腹を下した時に限って近くにトイレがなかったり。\n\n12月25日に東京を襲った震度５強の地震は、正にその「よりにもよって」だった。",
+      "vi_text": "Trên đời có những thời điểm kiểu \"sao lại đúng lúc này\".\n\nĐúng hôm quên mang ô thì trời lại đổ mưa.\n\nĐúng lúc đau bụng thì quanh đó lại không có nhà vệ sinh.\n\nTrận động đất cấp 5 mạnh ập xuống Tokyo vào ngày 25 tháng 12 chính là một tình huống \"sao lại đúng lúc này\" như thế."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "よりにもよってクリスマス。\n\nクリスマスムードに浮かれる人々は突然の災害に怯え惑い……とはならない。\n\nこれはもちろん未来視が事前に震度５強の地震が12月25日の昼頃に来るという警告を出していたからなのだが、面白い事に東京で飼われているフクロスズメ達も地震を予知した。\n\nフクロスズメは重量や体積を無視できるカンガルーのような収納袋を持つ訓練された魔物、つまり魔獣だ。\n\nその特殊能力と飼いやすさ、繁殖の容易さから日本全国で飼育されていて、運送業の柱として大活躍している。飼い主への極めて高い忠誠心と太っちょ体型の愛くるしさから、その利便性と無関係に飼う人も多いらしい。",
+      "vi_text": "Sao lại nhằm đúng ngày Giáng Sinh.\n\nNhững người dân đang rộn ràng trong không khí Giáng Sinh kinh hãi hoảng loạn trước thiên tai bất ngờ... thì không có chuyện đó.\n\nChuyện này tất nhiên là vì Tiên Tri đã đưa ra cảnh báo từ trước rằng sẽ có một trận động đất cấp 5 mạnh xảy ra vào khoảng trưa ngày 25 tháng 12, nhưng điều thú vị là những con chim sẻ túi được nuôi ở Tokyo cũng dự báo được trận động đất.\n\nChim sẻ túi là loài ma vật đã được thuần hóa sở hữu chiếc túi chứa đồ giống kangaroo có thể bỏ qua trọng lượng và thể tích, tức là một loài ma thú.\n\nNhờ năng lực đặc biệt đó cùng việc dễ nuôi, dễ sinh sản, chúng được nuôi khắp Nhật Bản và hoạt động rất tích cực với vai trò trụ cột của ngành vận tải. Nghe nói nhờ lòng trung thành cực cao với chủ nhân cùng thân hình mũm mĩm đáng yêu, cũng có nhiều người nuôi chúng mà không liên quan đến tính tiện lợi."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "そんな訳で東京では至る所でフクロスズメが飼育されているのだが、彼らは地震発生当日の朝から落ち着きを無くし、巣の建材として使っていた岩や倒木、鉄材をせっせと腹袋にしまい込んで片付け始めた。\n\nそして午前中いっぱいを落ち着きなくソワソワと過ごした後、地震発生。で、地震が収まった後に安心した様子で腹袋の建材を出し、巣を再建築した。\n\nこの新たに判明されたフクロスズメの地震予知能力は、ますますフクロスズメの愛好家を増やしたそうだ。\n\n魔物学科の見解によれば、フクロスズメの地震予知能力は建築能力と結びついたものだという。\n\nフクロスズメは飛ぶのが遅く鈍くさく、普通のスズメより弱い魔物だ。本体が弱い代わりに重く大きく頑丈な巣材を腹袋に入れて集め、頑強な巣を作る。",
+      "vi_text": "Vì vậy ở Tokyo đâu đâu cũng nuôi chim sẻ túi, và ngay từ sáng ngày xảy ra động đất chúng đã mất bình tĩnh, rồi cần mẫn cất dọn đá, cây đổ và vật liệu sắt dùng làm vật liệu xây tổ vào túi bụng.\n\nSau đó chúng trải qua suốt cả buổi sáng trong trạng thái bồn chồn không yên, rồi động đất xảy ra. Rồi sau khi động đất lắng xuống, chúng lại có vẻ yên tâm lấy vật liệu xây dựng trong túi bụng ra để xây lại tổ.\n\nNăng lực dự báo động đất mới được phát hiện này của chim sẻ túi nghe nói đã làm tăng thêm số người yêu thích chim sẻ túi.\n\nTheo nhận định của Khoa Ma vật, năng lực dự báo động đất của chim sẻ túi gắn liền với năng lực xây dựng của chúng.\n\nChim sẻ túi bay chậm, vụng về và là loài ma vật yếu hơn chim sẻ bình thường. Bù lại cho bản thể yếu ớt, chúng nhét những vật liệu làm tổ nặng, to và chắc chắn vào túi bụng để gom về xây nên chiếc tổ kiên cố."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "しかし、建材が重く巨大なだけに、地震が来て倒壊してしまうと中にいるスズメや雛、卵が下敷きになって潰れてしまう。\n\nゆえに地震予知能力を獲得し、地震が来る前に巣を一時撤去し被害を回避する習性をもっているのだろう……という話だ。\n\nあくまでも仮説・推測なので本当にそうなのかは分からないが、本当っぽい説得力がある。\n\nフクロスズメの思わぬ能力は、数日前に公式発表された未来視の魔法使いの静養宣言による民衆の不安を和らげた。未来視が東京を去ってもなんとかなるという安心感が生まれたのだ。\n\n未来視の魔法使いは引退して田舎に引っ込むのだが、表向きは体調不良による期間未定の静養という扱いになった。",
+      "vi_text": "Tuy nhiên, chính vì vật liệu xây dựng vừa nặng vừa khổng lồ nên khi động đất xảy ra làm tổ sập xuống, chim sẻ, chim non và trứng ở bên trong sẽ bị đè bẹp.\n\nVì thế chúng có lẽ đã hình thành khả năng dự báo động đất, mang tập tính tạm dỡ tổ trước khi động đất xảy ra để tránh thiệt hại... nghe nói là vậy.\n\nDù sao đó cũng chỉ là giả thuyết và suy đoán nên không rõ thực hư ra sao, nhưng nghe có vẻ rất có sức thuyết phục.\n\nKhả năng bất ngờ của chim sẻ túi đã xoa dịu nỗi bất an của người dân từ bản tuyên bố tĩnh dưỡng của Tiên Tri Pháp Sư được công bố chính thức vài ngày trước. Một cảm giác yên tâm rằng dù Tiên Tri có rời Tokyo thì mọi chuyện vẫn ổn đã nảy sinh.\n\nTiên Tri Pháp Sư sẽ giải nghệ về vùng quê ở ẩn, nhưng bề ngoài được xử lý dưới danh nghĩa tĩnh dưỡng không xác định thời hạn vì sức khỏe không tốt."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "これは東京に潜むワルい奴らへの対策だ。\n\n東京には未来視の魔法使いが睨みを利かせているお陰で大人しくしているワルがいっぱいいる。引退宣言してしまうと、そいつらが暴れ出す。\n\nだから表向きは一時的な静養という事にして、いつ帰って来るか分からない圧を残すのだ。\n\n未来視の魔法使いのやつれっぷりは有名だったから、静養の必要性は誰も疑わない。\n\nそして今まで大事件のたびに何度もブッ倒れながらも必ず復帰してきた男なので、静養は一時的なものだろうという論が大勢を占める。",
+      "vi_text": "Đây là biện pháp đối phó với những kẻ xấu đang ẩn náu ở Tokyo.\n\nỞ Tokyo có rất nhiều kẻ xấu đang ngoan ngoãn nhờ Tiên Tri Pháp Sư để mắt tới. Nếu tuyên bố giải nghệ, đám đó sẽ nổi loạn mất.\n\nVì vậy bề ngoài cứ coi như chỉ là tạm thời tĩnh dưỡng, để lại áp lực khiến chúng không biết bao giờ ông ấy sẽ quay lại.\n\nBộ dạng tiều tụy của Tiên Tri Pháp Sư rất nổi tiếng, nên không ai nghi ngờ sự cần thiết của việc tĩnh dưỡng.\n\nVà từ trước tới nay mỗi lần có đại sự kiện ông đều ngã quỵ hết lần này đến lần khác nhưng lần nào cũng quay lại, nên dư luận phần lớn cho rằng đợt tĩnh dưỡng này chỉ là tạm thời."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "良い感じに悪い奴らへの圧を残しつつ引退できそうだった。\n\nまあそれでもヤンチャする奴は出てくるだろうが、流石に東京は未来視に全ておんぶに抱っこされないとヘコたれるほど弱くない。今まで何度壊滅の危機を乗り越えてきたのかという話だ。\n\nヘコたれたのは東京でも未来視でもなく、青の魔女だった。\n\n俺とのクリスマスパーティーをよっぽど楽しみにしてくれていたのか、地震騒ぎでクリスマスがお流れになったヒヨリはしばらくの間ドンヨリになっていた。\n\n俺としても残念だった。生まれて初めてただの12月25日ではなく、クリスマスを過ごせそうだと思ったのに。",
+      "vi_text": "Có vẻ ông ấy sắp giải nghệ êm đẹp trong khi vẫn giữ được áp lực lên đám người xấu.\n\nMà dù vậy thì vẫn sẽ có kẻ quậy phá xuất hiện thôi, nhưng dù sao Tokyo cũng không yếu đến mức thiếu Tiên Tri bao bọc hoàn toàn là suy sụp. Thử nghĩ xem từ trước đến nay thành phố này đã vượt qua bao nhiêu lần nguy cơ hủy diệt rồi chứ.\n\nNgười suy sụp không phải Tokyo hay Tiên Tri, mà là Lam Phù Thủy.\n\nCó lẽ vì đã mong chờ bữa tiệc Giáng Sinh cùng tôi đến vậy, sau khi Giáng Sinh tan thành mây khói vì vụ náo động động đất, Hiyori ủ rũ suốt một thời gian.\n\nVề phía tôi thì cũng thấy tiếc. Lần đầu tiên trong đời cứ tưởng sắp được đón một ngày Giáng Sinh đúng nghĩa chứ không chỉ là ngày 25 tháng 12 bình thường."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "しかしクリスマスは毎年やってくる。俺はションボリしたヒヨリと来年の約束をして、地震でめちゃくちゃになった工房の片付けと耐震工事に勤しんだ。\n\n何年も前に竜の魔女に工房を破壊された時、修繕ついでに壁には鉄板を仕込んでいた。もし魔物に襲われた時に少しでも防衛に役立てば、という意図だったのだが、今回の地震ではそれが裏目に出るところだった。耐震設計が甘く、鉄板が崩れた壁から俺の方へ倒れ込みそうになったのだ。\n\nあと少しでペシャンコになるところだった。下敷きになるぐらいならすぐにフヨウが根っこで助けてくれるが、運悪く頭か心臓あたりの重要臓器が潰され即死したらどうしようもない。\n\n家に常備している最高位治癒魔法スクロールも、万が一未知の症状によって死にかけた時のために置いているマモノバサミも、どちらも即死には無力なのだ。人類は未だ蘇生魔法を発見していないのだから。\n\n工房の片付けと耐震工事を終わらせ、落ちて割れた屋根瓦を廃墟の屋根瓦の無事なやつと交換して直し、倒れて破損した水車を修理し、地震被害から復旧した時にはもう一月末になっていた。",
+      "vi_text": "Nhưng Giáng Sinh thì năm nào cũng có. Tôi hẹn năm sau với Hiyori đang ỉu xìu, rồi dồn sức dọn dẹp và gia cố chống động đất cho căn xưởng bị trận động đất làm cho tan hoang.\n\nNhiều năm trước lúc xưởng bị Long Phù Thủy phá hủy, nhân tiện sửa chữa tôi đã lót thêm tấm sắt vào tường. Ý định là phòng trường hợp bị ma vật tấn công thì có thể giúp ích đôi chút cho việc phòng thủ, nhưng trong trận động đất lần này chuyện đó suýt nữa đã phản tác dụng. Thiết kế chống động đất quá sơ sài khiến tấm sắt từ bức tường đổ sập suýt ngã đè về phía tôi.\n\nChỉ thiếu chút nữa là tôi bị đè bẹp dí rồi. Nếu chỉ bị đè bên dưới thì Fuyou sẽ lập tức dùng rễ cây cứu giúp, nhưng nếu không may bị đè nát các cơ quan quan trọng như đầu hay tim dẫn đến chết ngay lập tức thì có làm thế nào cũng vô phương.\n\nCuộn phép ma pháp trị liệu cấp cao nhất luôn trữ sẵn ở nhà, hay bẫy ma thú đặt phòng trường hợp suýt chết do triệu chứng chưa rõ, cả hai thứ đó đều bất lực trước cái chết tức thì. Bởi loài người vẫn chưa tìm ra ma pháp hồi sinh mà.\n\nTôi dọn dẹp xưởng và làm xong việc gia cố chống động đất, thay những viên ngói rơi vỡ bằng ngói còn nguyên lấy từ các căn nhà bỏ hoang rồi sửa lại chiếc guồng nước bị đổ hỏng. Đến khi khắc phục xong thiệt hại do trận động đất thì đã sang cuối tháng Một rồi."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "タイミングが悪いのが地震なら、タイミングを見計らってくれるのが大日向教授だ。\n\n愛くるしいオコジョは俺が面倒事を片付けるまで奥ゆかしくお仕事の依頼を控えてくれていた。\n\n地震からの復旧が終わり、さて魔王グレムリンのリバースエンジニアリングに戻ろうか、と考えた時に丁度やってきた教授は、魔王グレムリンと奥多摩の温泉や泉を使わせて欲しいと言い出した。\n\nヒヨリを詠唱係にして、魔法を試したいらしい。\n\n俺は頷いた。が、許可はするが理由を聞きたい。",
+      "vi_text": "Nếu động đất là thứ đến không đúng lúc thì người biết canh đúng lúc lại chính là Giáo sư Ohinata.\n\nChú chồn tuyết đáng yêu đã ý tứ tạm gác lại lời nhờ vả công việc cho đến khi tôi giải quyết xong mớ rắc rối.\n\nĐúng lúc tôi vừa khắc phục xong hậu quả động đất và đang nghĩ hay quay lại với việc áp dụng kỹ thuật đảo ngược lên Gremlin Ma Vương, giáo sư liền ghé tới và đề nghị cho dùng Gremlin Ma Vương cùng các suối nước nóng hay dòng suối ở Okutama.\n\nHình như em ấy muốn nhờ Hiyori làm người niệm chú để thử nghiệm ma pháp.\n\nTôi gật đầu. Nhưng cho phép thì có cho phép, song tôi muốn nghe lý do."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "とりあえず三人で奥多摩駅のあたりにある温泉宿の廃墟に向かって歩きながら事情を聞く。ヒヨリの肩に乗ったオコジョは最近の魔法言語学研究について説明してくれた。\n\n「今回やりたいのはいわゆる『空振り魔法』の条件チェックです。\n\n前々から『効果を発揮しない』魔法は確認されていたんですよ。唱えても魔力を消費するだけで何も起きない魔法です。例えば、さざれ石の魔女さんの魔法は近くにグレムリンが無いと何も起きません。条件が満たされていないので、魔法が空振りするんです」\n\n「あー、豊穣魔法が石に効かないとか、治癒魔法は死体に効かないみたいな？」\n\n「そうです。煙草の魔女さんは魔法を元々二つしか持っていないのに、どちらも莫大な魔力を消費するだけで何の効果も発揮されず、大変苦労されたという話です。今もどんな効果の魔法なのか分かっていません」",
+      "vi_text": "Trước hết cả ba người cùng đi bộ về phía khu nhà trọ suối nước nóng bỏ hoang quanh khu vực ga Okutama, vừa đi tôi vừa hỏi thăm tình hình. Chú chồn tuyết ngồi trên vai Hiyori giải thích cho tôi về nghiên cứu ngôn ngữ học ma pháp gần đây.\n\n\"Việc em muốn làm lần này là kiểm tra điều kiện của thứ gọi là 'ma pháp hụt' ạ.\n\nTừ lâu người ta đã xác nhận sự tồn tại của các ma pháp 'không phát huy hiệu quả' rồi. Đó là những ma pháp dù niệm ra cũng chỉ tiêu hao ma lực chứ không có gì xảy ra cả. Ví dụ như ma pháp của Tế Thạch Phù Thủy-san sẽ không có chuyện gì xảy ra nếu không có Gremlin ở gần. Vì không đáp ứng đủ điều kiện nên ma pháp bị hụt đấy ạ.\"\n\n\"À, kiểu như ma pháp phì nhiêu không có tác dụng lên đá, hay ma pháp trị liệu không có tác dụng lên xác chết ấy hả?\"\n\n\"Đúng vậy ạ. Nghe kể Yên Thảo Phù Thủy-san vốn chỉ có hai ma pháp thôi, nhưng cả hai đều chỉ tiêu hao lượng lớn ma lực chứ không phát huy bất kỳ hiệu quả nào nên cô ấy đã rất vất vả. Đến bây giờ người ta vẫn chưa biết đó là ma pháp có hiệu quả gì.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「そりゃ大変そうだ」\n\nスキルツリーが封じられているようなもんだろ？　エグいぜ。\n\nでも効果さえ分かれば唯一無二の特別性能してそう。ロマンあるよな、と言えるのは当事者ではないからだろうが。グレムリン災害最初期の動乱を魔法無しの腕っぷしだけで乗り切るのはけっこうなハンデだっただろう。よく生き残れたもんだ。\n\n「世界一周を通して、私たち魔法言語学者は大量の呪文サンプルを手に入れました。同時に空振り魔法のサンプルも増えた。\n\nだから今日は一つでも空振り魔法の効果発揮条件を見つけられればと思って」",
+      "vi_text": "\"Nghe vất vả thật đấy.\"\n\nKhác gì bị phong ấn cả cây kỹ năng đâu chứ? Khắc nghiệt thật.\n\nNhưng chỉ cần biết hiệu quả thôi thì nghe có vẻ sẽ là tính năng đặc biệt có một không hai. Nói nghe có chất lãng mạn cũng chỉ tại mình không phải người trong cuộc thôi. Vượt qua thời kỳ hỗn loạn buổi đầu thảm họa Gremlin chỉ bằng sức lực tay chân không có ma pháp hẳn là một bất lợi không nhỏ. Sống sót được đến giờ cũng tài thật.\n\n\"Qua chuyến vòng quanh thế giới, các nhà ngôn ngữ học ma pháp chúng tôi đã thu thập được lượng lớn mẫu câu chú. Đồng thời mẫu ma pháp hụt cũng tăng lên.\n\nVì vậy hôm nay em muốn thử xem liệu có tìm ra được điều kiện phát huy hiệu quả của dù chỉ một ma pháp hụt hay không ạ.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「なるほど。あ、ここだここだ。あーあー、看板落ちてる。地震ってやつは全く」\n\n俺達は温泉旅館の裏手に回り、半壊した屋内を通るのを避け、割れた窓から浴場にお邪魔した。\n\n葉っぱや泥、崩落した天井の板材で排水溝が詰まった温泉はそれでもこんこんと湯を湧き出させている。\n\n「青さん、お願いします。泉の魔法を二つです」\n\n「ああ。かくしてミャオン泉はェトロヴ守り人のカー××味をエツァァト覚えたーッノ」",
+      "vi_text": "\"Ra vậy. À, đây rồi đây rồi. Ôi chao, bảng hiệu rơi xuống rồi. Cái thứ động đất này đúng là thật tình.\"\n\nChúng tôi vòng ra phía sau nhà trọ suối nước nóng, tránh đi qua phần nhà bên trong đã sập một nửa mà leo qua ô cửa sổ vỡ để bước vào khu nhà tắm.\n\nSuối nước nóng có đường thoát nước bị lá cây, bùn đất và ván trần sập xuống làm tắc nghẽn vẫn đang tuôn ra dòng nước ấm đều đặn.\n\n\"Chị Lam, nhờ chị ạ. Hai ma pháp về suối ạ.\"\n\n\"Ừ. Thế rồi (Myaon), con suối (Etorovu) đã nhớ lấy (-tno) mùi vị (Etsaato) của người canh giữ (Kaa ××)\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "ヒヨリが呪文を唱えたが、声が虚しく響くだけで何も起きない。\n\n「…………。次だ。千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ」\n\n別の呪文を唱えるが、またもや何も起きない。\n\n「うーん、何も起きませんね」\n\n「起きないな。なんか起きるはずだったのか？」",
+      "vi_text": "Hiyori niệm câu chú, nhưng chỉ có giọng nói vang lên trống rỗng chứ không có gì xảy ra.\n\n\"... Tiếp theo. Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)\"\n\nCô ấy niệm một câu chú khác, nhưng một lần nữa vẫn không có gì xảy ra.\n\n\"Ừm, không có chuyện gì xảy ra nhỉ.\"\n\n\"Không xảy ra thật. Đáng lẽ phải có chuyện gì xảy ra à?\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「いえ。もう他の泉で試しましたし、望み薄でした。ただ奥多摩は魔物が妙に少ない特別な土地ですし、この土地の泉ならもしかしたらと思って。温泉だとダメなのかも知れません。人の手が入っていない冷泉の場所って分かりますか？」\n\n「人の手が全く入って無いのは分かんねぇな。いったん整備された後、何十年もほったらかしにされてるような泉なら」\n\n「それで大丈夫です。また歩かせてしまって申し訳ないんですけど、もう少しだけ案内をお願いできますか？」\n\n教授のお願いに従い、俺達はゾロゾロと奥多摩の泉を回った。\n\nが、ダメ！",
+      "vi_text": "\"Không ạ. Em cũng đã thử ở các con suối khác rồi nên cũng không hy vọng nhiều. Chỉ là Okutama là vùng đất đặc biệt có ma vật ít một cách kỳ lạ, nên em nghĩ biết đâu suối ở vùng này lại được. Có thể là dùng suối nước nóng thì không được chăng. Anh có biết chỗ nào có suối nước lạnh chưa qua tay con người không ạ?\"\n\n\"Chỗ hoàn toàn chưa qua tay con người thì tôi chịu. Còn kiểu suối từng được chỉnh trang rồi bị bỏ mặc suốt mấy chục năm thì có đấy.\"\n\n\"Như vậy là được rồi ạ. Xin lỗi vì lại bắt mọi người đi bộ thêm, nhưng anh dẫn đường thêm một chút nữa được không ạ?\"\n\nTheo lời nhờ của giáo sư, chúng tôi nối đuôi nhau đi vòng quanh các con suối ở Okutama.\n\nNhưng vô ích!"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "全て空振りで、空振り魔法が何か特別な効果を発揮する事は無かった。\n\n家に戻って魔王グレムリンの各種分解パーツに泉がナンチャラという魔法とは別の魔法を唱えるが、これまた空振り。何も起きない。\n\n全てが無駄足に終わり、何の成果も得られないという成果を得た教授は、居間で休憩しながらちょっと残念そうに小皿に盛った焼き煎餅をカジカジした。\n\n「どんまい教授。めっちゃ泉に関係しそうな呪文だったのにな」\n\n「呪文の文言と効果は必ずしも一致しないだろう。私も氷河の魔法を覚えているが、別に場所を問わずどこでも使える」",
+      "vi_text": "Tất cả đều hụt, ma pháp hụt hoàn toàn không phát huy được hiệu quả đặc biệt nào.\n\nQuay về nhà thử niệm một ma pháp khác với ma pháp suối siếc gì đó hướng vào các linh kiện tháo rời của Gremlin Ma Vương, nhưng lần này cũng hụt nốt. Không có gì xảy ra.\n\nMọi chuyến đi đều uổng công. Thu về thành quả là không đạt được thành quả nào, giáo sư ngồi nghỉ trong phòng khách, gặm rôm rốp mấy chiếc bánh gạo nướng bày trên đĩa nhỏ với vẻ hơi tiếc nuối.\n\n\"Đừng buồn giáo sư. Câu chú rõ ràng nghe rất liên quan đến suối mà nhỉ.\"\n\n\"Câu chữ của lời niệm với hiệu quả đâu nhất thiết phải khớp nhau. Tôi cũng biết ma pháp băng hà đấy thôi, nhưng đâu cần chọn chỗ, dùng ở đâu cũng được.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「それはそう」\n\nヒヨリの言葉に頷く。魔法言語の詠唱文ってちょっとよく分かんないもんな。だいたい詩的だけど、継火の呪文みたいな脳みそフワフワしてるやつもあるし。\n\n「うーん。泉というのは人名か何かなのかも知れませんね」\n\n「は？　そんな事ある？」\n\n「あります」",
+      "vi_text": "\"Đúng là vậy.\"\n\nTôi gật đầu trước lời của Hiyori. Câu niệm của ma pháp ngữ đúng là hơi khó hiểu thật. Phần lớn đều mang tính thơ ca, nhưng cũng có những câu đầu óc bay bổng như câu chú của Kế Hỏa.\n\n\"Ừm. Có khi chữ 'suối' đó lại là tên người hay gì đó không chừng ạ.\"\n\n\"Hả? Có chuyện đó sao?\"\n\n\"Có chứ ạ.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "まっさかあ！　というテンションで突っ込みを入れたのだが、思いのほか教授が真面目そうに頷いたので怯む。嘘だろ教授。\n\n「例えば、そうですね。サハラ砂漠は分かりますよね？　砂漠の名前です。でもサハラというのはアラビア語で『砂漠』という意味ですから、サハラ砂漠は直訳で砂漠砂漠になるんですよ」\n\n「へぇ～」\n\n俺とヒヨリは教授の面白豆知識を揃って頷きながら受講する。\n\n「他にもキリスト教やユダヤ教における唯一神の名前は、現代では固有名詞のように扱われますが、元々の語源は『在りて在るもの』『存在そのもの』といった意味の単語だとされています。ただの通称や定義の言葉が、外国語に翻訳される過程で固有名詞に変じるのはよくある事です」",
+      "vi_text": "Tôi định bắt bẻ với khí thế \"Lấy đâu ra!\", nhưng thấy giáo sư gật đầu nghiêm túc ngoài dự đoán nên hơi chùn lại. Thật không đấy giáo sư.\n\n\"Ví dụ nhé. Anh biết sa mạc Sahara đúng không ạ? Đó là tên của một sa mạc. Nhưng từ Sahara trong tiếng Ả Rập lại có nghĩa là 'sa mạc', nên dịch thẳng ra thì sa mạc Sahara thành 'sa mạc Sa Mạc' đấy ạ.\"\n\n\"Ồ~\"\n\nTôi và Hiyori cùng gật gù lắng nghe bài giảng về kiến thức thú vị của giáo sư.\n\n\"Ngoài ra tên vị thần duy nhất trong Kitô giáo và Do Thái giáo ngày nay được coi như danh từ riêng, nhưng theo nguồn gốc ban đầu thì được cho là bắt nguồn từ những từ mang nghĩa 'Đấng hiện hữu' hay 'bản thân sự tồn tại'. Chuyện một danh xưng hay từ định nghĩa thông thường biến thành danh từ riêng trong quá trình dịch sang ngoại ngữ là điều rất thường gặp ạ.\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「私のキュアノスが元を辿ればギリシャ語の『青』だ、みたいな話？」\n\n「とても的確な実例ですね。御明察です！」\n\nオコジョはヒヨリにちょこんと一礼した。\n\n講義の最中でもいちいち可愛い生き物だ。魔法言語学の学生はよく授業に集中できるよな。いやできていない説もあるか。\n\n「魔法言語においてもそういった翻訳時に起きる誤解や変化の観点で見て怪しい単語がいくつかあります。例を挙げるとですね、『王』と訳される単語が二つ確認されています。タルクェァとドンロウルです。",
+      "vi_text": "\"Kiểu như cây Kyanos của chị nếu truy ngược gốc thì là từ 'xanh lam' trong tiếng Hy Lạp ấy hả?\"\n\n\"Ví dụ rất chính xác đấy ạ. Chị tinh ý thật!\"\n\nChú chồn tuyết khẽ cúi chào Hiyori một cái gọn gàng.\n\nNgay cả lúc đang giảng bài mà vẫn đáng yêu từng chút một thế này. Không hiểu sinh viên ngành ngôn ngữ học ma pháp làm sao tập trung nghe giảng nổi nhỉ. Hoặc có giả thuyết là không tập trung nổi thật.\n\n\"Trong ma pháp ngữ cũng có một số từ đáng ngờ khi xét dưới góc độ hiểu nhầm hoặc biến đổi lúc dịch như vậy. Lấy ví dụ nhé, người ta đã xác nhận có hai từ được dịch là 'vua'. Đó là Tarukwea và Donrouru."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "ドンロウルは間違いなく一般的な王を指す名詞なんですけど、タルクェァの方はどうやら人名に近い使われ方をしているようなんですよ。もしかしたら、タルクェァはただ単に王という意味なのではなく、タルクェァ王、という個人名を含む尊称なのかも知れません」\n\n「あ～、ありそうありそう。超ありそう！」\n\n「確かにありそうな話だが。そんなにガクガク頷くほどか？」\n\n「だってさぁ、ヒヨリは無名叙事詩に人の名前が登場するの聞いた事あるか？」\n\n「…………ないな。そういえば」",
+      "vi_text": "Donrouru chắc chắn là danh từ chỉ vị vua nói chung, nhưng từ Tarukwea lại có vẻ được dùng gần giống tên người hơn. Biết đâu Tarukwea không đơn thuần chỉ mang nghĩa là vua, mà là danh hiệu tôn kính bao hàm tên riêng, kiểu như Vua Tarukwea cũng nên ạ.\"\n\n\"À~, nghe có lý có lý. Cực kỳ có lý luôn!\"\n\n\"Đúng là chuyện hoàn toàn có thể xảy ra. Nhưng có cần gật đầu lia lịa tới mức đó không?\"\n\n\"Tại vì nha, Hiyori từng nghe thấy tên người xuất hiện trong Sử thi Vô danh lần nào chưa?\"\n\n\"...Chưa nhỉ. Nghĩ kỹ thì đúng là chưa.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "ヒヨリは記憶を掘り起こしたようだが、首を横に振った。俺も無い。\n\nこれはおかしな話だ。叙事詩に人名が登場しないなんて事があるか？\n\n人類最古の物語「ギルガメシュ叙事詩」にはギルガメシュやフワワ、エンキドゥ、他にも神々の名前がどっさり登場する。\n\n古代ギリシアの超名作「イーリアス」はアキレスやヘクトール、アポロンといった叙事詩に詳しくない一般人でも名前ぐらいは聞いた事がある名前が目白押し。\n\n他にも「ニーベルンゲンの歌」「マハーバーラタ」「ユーカラ」など、世界に叙事詩は数あれど、人名をわざわざ念入りに避けて語られているものなどただの一つもありはしない。",
+      "vi_text": "Hiyori dường như lục lại ký ức, rồi lắc đầu sang ngang. Tôi cũng chưa từng nghe.\n\nĐây là một chuyện rất kỳ lạ. Làm gì có chuyện sử thi mà lại không có tên người xuất hiện chứ?\n\nTrong câu chuyện cổ nhất của nhân loại là \"Sử thi Gilgamesh\" có hàng loạt tên gọi xuất hiện như Gilgamesh, Huwawa, Enkidu cùng nhiều vị thần khác.\n\nTác phẩm kinh điển lừng danh của Hy Lạp cổ đại là \"Iliad\" thì dày đặc những cái tên mà ngay cả người bình thường không rành về sử thi cũng từng nghe qua ít nhất một lần như Achilles, Hector hay Apollo.\n\nNgoài ra còn có \"Bài ca Nibelungen\", \"Mahabharata\", \"Yukar\" vân vân, trên thế giới có biết bao nhiêu bộ sử thi, nhưng hoàn toàn không có bộ nào lại cố tình né tránh việc nhắc đến tên người như vậy cả."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "「無名叙事詩に人名が全く使われてないって考えるより、実は人名じゃなさそうなどれかが人名なんだって考えた方がそれっぽいだろ」\n\n「確かに」\n\n「魔法文明の風習で叙事詩に固有名詞を使っていないだけかも知れないですけどね」\n\n「……それも確かに。結局どうなんだ？」\n\n「分かりません。無名叙事詩には主人公のような立ち位置の登場人物がいるみたいなんですけど、物語の途中で明らかに何度か立場や所属が変わって、それに応じて呼ばれ方も変わってるんですよね。そのせいで同一人物について言及しているのかハッキリしない詠唱も多くて」",
+      "vi_text": "\"Thay vì nghĩ Sử thi Vô danh hoàn toàn không dùng tên người, nghĩ rằng một trong những từ trông không giống tên người đó thực ra lại là tên người nghe hợp lý hơn nhiều đúng không?\"\n\n\"Đúng thật.\"\n\n\"Nhưng cũng có thể đó chỉ là tập quán của nền văn minh ma pháp không dùng danh từ riêng trong sử thi thôi ạ.\"\n\n\"...Nghe cũng có lý. Vậy rốt cuộc là thế nào?\"\n\n\"Em không biết ạ. Trong Sử thi Vô danh có vẻ xuất hiện một nhân vật đứng ở vị trí giống như nhân vật chính, nhưng giữa câu chuyện người đó rõ ràng đã đổi lập trường và phe phái mấy lần, kéo theo cách gọi cũng thay đổi tương ứng. Vì thế nên có rất nhiều câu niệm không rõ là có đang nhắc đến cùng một người hay không ạ.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "「ややこしいな。まあ私達も0933と大利で同じ人間を別の名前で呼んでるし……」\n\n「俺かよ。でもそういう感じなのかもな」\n\n無名叙事詩は洒落た言い回しが多い。地球人に分かりやすく叙事詩の内容を説明するための文章になっているわけでもない。分かりにくくて当たり前だ。\n\n俺が魔王グレムリンを通して魔法文明の超技術に迫っている間に、大日向教授率いる言語学研究者たちも、詠唱文を通して一歩一歩魔法文明の文化や歴史の真実に迫っているようだ。\n\n魔法の全ての謎をこの手で解き明かしてやるなんて息巻くほど自惚れちゃいないが、寿命が尽きるまでに真相の輪郭ぐらいは知りたい。そのためにも頑張らないとな。ほどほどに。",
+      "vi_text": "\"Rắc rối thật. Mà bọn tôi cũng gọi cùng một người bằng hai cái tên khác nhau là 0933 với Oori đấy thôi...\"\n\n\"Là tôi đấy à. Nhưng biết đâu lại đúng kiểu như thế thật.\"\n\nSử thi Vô danh có nhiều cách diễn đạt bóng bẩy. Nó cũng đâu phải văn bản được viết ra để giải thích nội dung sử thi một cách dễ hiểu cho người Trái Đất. Khó hiểu là chuyện đương nhiên.\n\nTrong lúc tôi đang thông qua Gremlin Ma Vương để tiến gần hơn tới siêu công nghệ của nền văn minh ma pháp, các nhà nghiên cứu ngôn ngữ học do Giáo sư Ohinata dẫn đầu dường như cũng đang từng bước tiếp cận sự thật về văn hóa và lịch sử của nền văn minh ma pháp thông qua các câu niệm chú.\n\nTôi không tự phụ đến mức hùng hổ đòi tự tay giải mã mọi bí ẩn của ma pháp, nhưng trước khi hết tuổi thọ thì cũng muốn biết được đại khái đường nét của sự thật. Để làm được điều đó thì phải cố gắng thôi. Ở mức vừa phải."
+    }
+  ]
+}

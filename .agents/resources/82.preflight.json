@@ -1,0 +1,141 @@
+{
+  "chapter": 82,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "分からない",
+      "jp_start_line": 46,
+      "ai_risk_escalation": "chẳng thể biết, chẳng rõ",
+      "mandatory_plain_vietnamese": "không biết được",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "という",
+      "jp_start_line": 36,
+      "ai_risk_escalation": "gắn liền lắm",
+      "mandatory_plain_vietnamese": "được cho là có liên hệ với",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 22,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "浮かれる",
+      "jp_start_line": 16,
+      "ai_risk_escalation": "sướng rơn, mũi phổng lên",
+      "mandatory_plain_vietnamese": "rộn ràng, nô nức",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "田舎",
+      "jp_start_line": 52,
+      "ai_risk_escalation": "thôn dã",
+      "mandatory_plain_vietnamese": "vùng quê",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "私たち",
+      "jp_start_line": 134,
+      "ai_risk_escalation": "chúng mình, bọn mình",
+      "mandatory_plain_vietnamese": "chúng tôi",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "怪しい",
+      "jp_start_line": 242,
+      "ai_risk_escalation": "khả nghi",
+      "mandatory_plain_vietnamese": "đáng ngờ",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "これはもちろん未来視が事前に震度５強の地震が12月25日の昼頃に来るという警告を出していたからなのだが、面白い事に東京で飼われているフクロスズメ達も地震を予知した。",
+      "jp_start_line": 18,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ nhánh trái đứng trước danh từ 警告 và フクロスズメ達 khá dài; tách rõ vế nguyên nhân từ cảnh báo của Tiên Tri và chuyển vế sau sang cụm bổ nghĩa nhánh phải tự nhiên, đồng thời giữ giọng kể khách quan.",
+      "locked_vietnamese": "Chuyện này tất nhiên là vì Tiên Tri đã đưa ra cảnh báo từ trước rằng sẽ có một trận động đất cấp 5 mạnh xảy ra vào khoảng trưa ngày 25 tháng 12, nhưng điều thú vị là những con chim sẻ túi được nuôi ở Tokyo cũng dự báo được trận động đất.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề định ngữ đứng trước quá dài) & Mục 2.1 (Sắc thái trần thuật khách quan) | human-samples.md Mục 17A.2 & 21.1"
+    },
+    {
+      "jp_sentence": "ゆえに地震予知能力を獲得し、地震が来る前に巣を一時撤去し被害を回避する習性をもっているのだろう……という話だ。",
+      "jp_start_line": 42,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp các vế từ nguyên nhân đến tập tính và kết thúc bằng sắc thái nghe kể gián tiếp khách quan.",
+      "locked_vietnamese": "Vì thế chúng có lẽ đã hình thành khả năng dự báo động đất, mang tập tính tạm dỡ tổ trước khi động đất xảy ra để tránh thiệt hại... nghe nói là vậy.",
+      "reference": "expression-guide.md Mục 2.1 (Giữ sắc thái tường thuật gián tiếp khách quan) | human-samples.md Mục 21.1"
+    },
+    {
+      "jp_sentence": "フクロスズメの思わぬ能力は、数日前に公式発表された未来視の魔法使いの静養宣言による民衆の不安を和らげた。",
+      "jp_start_line": 50,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái trước 民衆の不安 dài; đảo thành cấu trúc nhánh phải tiếng Việt và dùng dấu giới từ/quan hệ trực tiếp thay vì chêm 'vốn'.",
+      "locked_vietnamese": "Khả năng bất ngờ của chim sẻ túi đã xoa dịu nỗi bất an của người dân từ bản tuyên bố tĩnh dưỡng của Tiên Tri Pháp Sư được công bố chính thức vài ngày trước.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề định ngữ đứng trước quá dài) & Mục 2.3 (Hạn chế từ nối 'vốn') | human-samples.md Mục 17A.2 & 21.4"
+    },
+    {
+      "jp_sentence": "工房の片付けと耐震工事を終わらせ、落ちて割れた屋根瓦を廃墟の屋根瓦の無事なやつと交換して直し、倒れて破損した水車を修理し、地震被害から復旧した時にはもう一月末になっていた。",
+      "jp_start_line": 96,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Chuỗi thể て liệt kê nhiều công việc sửa chữa trước khi chuyển sang mốc thời gian kết quả; tách thành 2 câu tại ranh giới chuyển từ chuỗi hành động sang mốc thời gian hoàn tất.",
+      "locked_vietnamese": "Tôi dọn dẹp xưởng và làm xong việc gia cố chống động đất, thay những viên ngói rơi vỡ bằng ngói còn nguyên lấy từ các căn nhà bỏ hoang rồi sửa lại chiếc guồng nước bị đổ hỏng. Đến khi khắc phục xong thiệt hại do trận động đất thì đã sang cuối tháng Một rồi.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi thể て xâu chuỗi quá dài) | human-samples.md Mục 4.1"
+    },
+    {
+      "jp_sentence": "全てが無駄足に終わり、何の成果も得られないという成果を得た教授は、居間で休憩しながらちょっと残念そうに小皿に盛った焼き煎餅をカジカジした。",
+      "jp_start_line": 190,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Mệnh đề định ngữ trước 教授 dài và có trạng thái nền 休憩しながら đi kèm hành động ăn bánh; tách phần nhận định mở đầu, đảo cụm định ngữ và tách bạch hành động nghỉ ngơi với hành động gặm bánh.",
+      "locked_vietnamese": "Mọi chuyến đi đều uổng công. Thu về thành quả là không đạt được thành quả nào, giáo sư ngồi nghỉ trong phòng khách, gặm rôm rốp mấy chiếc bánh gạo nướng bày trên đĩa nhỏ với vẻ hơi tiếc nuối.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề định ngữ đứng trước quá dài) & Mục 1.6 (Tách bạch trạng thái nền với hành động chính) | human-samples.md Mục 17A.2 & 25.3"
+    },
+    {
+      "jp_sentence": "俺が魔王グレムリンを通して魔法文明の超技術に迫っている間に、大日向教授率いる言語学研究者たちも、詠唱文を通して一歩一歩魔法文明の文化や歴史の真実に迫っているようだ。",
+      "jp_start_line": 288,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nhịp song song hai vế đối xứng giữa 'tôi' và nhóm nghiên cứu của Giáo sư Ohinata khi bản Việt đã thuận và rõ quan hệ.",
+      "locked_vietnamese": "Trong lúc tôi đang thông qua Gremlin Ma Vương để tiến gần hơn tới siêu công nghệ của nền văn minh ma pháp, các nhà nghiên cứu ngôn ngữ học do Giáo sư Ohinata dẫn đầu dường như cũng đang từng bước tiếp cận sự thật về văn hóa và lịch sử của nền văn minh ma pháp thông qua các câu niệm chú.",
+      "reference": "expression-guide.md Mục 1 (Giữ nhịp gốc khi câu Việt đã thuận) | human-samples.md Mục 15A.1"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "まあそれでもヤンチャする奴は出てくるだろうが、流石に東京は未来視に全ておんぶに抱っこされないとヘコたれるほど弱くない。今まで何度壊滅の危機を乗り越えてきたのかという話だ。",
+      "jp_start_line": 72,
+      "semantic_completeness_check": "Giữ đủ 2 ý: thừa nhận vẫn có kẻ quậy phá nhưng Tokyo không yếu tới mức thiếu Tiên Tri bao bọc là suy sụp, kèm câu chốt nhắc lại lịch sử vượt qua nguy cơ hủy diệt; không thêm từ nhấn mạnh khẩu ngữ thừa.",
+      "zero_padding_check": "Không thêm 'lắm', 'cứ', 'chắc chắn' hay từ đệm cảm thán ngoài sắc thái vốn có của câu gốc.",
+      "plain_verb_check": "Dùng 'quậy phá', 'bao bọc', 'suy sụp', 'vượt qua' phổ thông, tránh từ Hán-Việt nặng nề.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Mà dù vậy thì vẫn sẽ có kẻ quậy phá xuất hiện thôi, nhưng dù sao Tokyo cũng không yếu đến mức thiếu Tiên Tri bao bọc hoàn toàn là suy sụp. Thử nghĩ xem từ trước đến nay thành phố này đã vượt qua bao nhiêu lần nguy cơ hủy diệt rồi chứ.",
+      "reference": "expression-guide.md Mục 2.1 (Sắc thái trần thuật) & Mục 2.4 (Tránh 'cứ' khẩu ngữ thừa) | human-samples.md Mục 21.1 & 21.5"
+    },
+    {
+      "jp_sentence": "でも効果さえ分かれば唯一無二の特別性能してそう。ロマンあるよな、と言えるのは当事者ではないからだろうが。グレムリン災害最初期の動乱を魔法無しの腕っぷしだけで乗り切るのはけっこうなハンデだっただろう。よく生き残れたもんだ。",
+      "jp_start_line": 130,
+      "semantic_completeness_check": "Đủ 4 ý độc thoại nối tiếp nhau: tính năng đặc biệt, góc nhìn người ngoài cuộc, bất lợi thời đầu thảm họa khi không có ma pháp và sự thán phục vì sống sót được.",
+      "zero_padding_check": "Không thêm 'chứ bộ' cho もんだ hay phó từ phóng đại cho けっこうな.",
+      "plain_verb_check": "Dùng 'hỗn loạn', 'sức lực tay chân', 'bất lợi', 'sống sót' sát sắc thái tự sự đời thường.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Nhưng chỉ cần biết hiệu quả thôi thì nghe có vẻ sẽ là tính năng đặc biệt có một không hai. Nói nghe có chất lãng mạn cũng chỉ tại mình không phải người trong cuộc thôi. Vượt qua thời kỳ hỗn loạn buổi đầu thảm họa Gremlin chỉ bằng sức lực tay chân không có ma pháp hẳn là một bất lợi không nhỏ. Sống sót được đến giờ cũng tài thật.",
+      "reference": "expression-guide.md Mục 1.3 (Độc thoại ngắn gọn giữ giọng nhân vật) | human-samples.md Mục 12.1"
+    },
+    {
+      "jp_sentence": "魔法の全ての謎をこの手で解き明かしてやるなんて息巻くほど自惚れちゃいないが、寿命が尽きるまでに真相の輪郭ぐらいは知りたい。そのためにも頑張らないとな。ほどほどに。",
+      "jp_start_line": 290,
+      "semantic_completeness_check": "Giữ trọn sự khiêm tốn thực tế của nhân vật chính và nhịp hạ câu ngắn cụt 'Ở mức vừa phải.' ở cuối chương.",
+      "zero_padding_check": "Không kéo dài câu chốt 'ほどほどに。' thành một mệnh đề giải thích dài dòng.",
+      "plain_verb_check": "Dùng 'tự phụ', 'hùng hổ', 'giải mã', 'cố gắng' mộc mạc đúng giọng Kenshi.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Tôi không tự phụ đến mức hùng hổ đòi tự tay giải mã mọi bí ẩn của ma pháp, nhưng trước khi hết tuổi thọ thì cũng muốn biết được đại khái đường nét của sự thật. Để làm được điều đó thì phải cố gắng thôi. Ở mức vừa phải.",
+      "reference": "expression-guide.md Mục 1.3 (Độc thoại ngắn cụt giữ điểm rơi) | human-samples.md Mục 12.1"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

@@ -40,7 +40,7 @@ STYLE_SUMMARIES = {
     5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
     6: "Giữ từ láy từ điển thông dụng đúng nghĩa gốc; cấm từ láy tu từ/tượng thanh tự bịa; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...).",
     7: "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...).",
-    8: "Chỉ dùng Hán-Việt cho thuật ngữ Fantasy cố định; văn trần thuật dùng thuần Việt 100%; tránh Hán-Việt cổ/tối nghĩa.",
+    8: "Chọn từ đúng tầng sắc thái; chỉ dùng Hán-Việt thông dụng cho thuật ngữ Fantasy; bỏ ruby/furigana lặp trong văn xuôi; tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'.",
     10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
 }

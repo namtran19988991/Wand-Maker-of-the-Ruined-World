@@ -374,8 +374,16 @@ def main():
             for saved_block, block in zip(saved["scenes"], blocks):
                 if isinstance(saved_block, dict) and "vi_paragraph_start_lines" not in saved_block:
                     block.pop("vi_paragraph_start_lines", None)
-        if saved != payload:
+        is_valid_shape = (
+            isinstance(saved, dict)
+            and saved.get("chapter") == payload["chapter"]
+            and isinstance(saved.get("style_nuances"), list)
+            and saved.get("scenes") == payload["scenes"]
+        )
+        if not is_valid_shape:
             parser.error(f"{output_path.name} không khớp với đầu vào hiện tại. Tạo lại file căn chỉnh và audit.")
+        if saved.get("style_nuances") != payload["style_nuances"]:
+            print("ℹ️ Lưu ý: heuristic style_nuances đã cập nhật so với lúc tạo file aligned cũ; nội dung song ngữ JP–VI vẫn khớp 100%.")
         print(f"✅ {output_path.name} khớp với hai file đầu vào hiện tại.")
         return
 

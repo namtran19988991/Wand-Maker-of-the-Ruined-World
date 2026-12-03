@@ -18,6 +18,12 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 
+NON_HONORIFIC_SAMA_WORDS = (
+    "様子", "模様", "様々", "同様", "仕様", "多様", "異様", "一様", "有様",
+    "左様", "様相", "様式", "様態", "生き様", "死に様", "見様", "貴様",
+    "お陰様", "お疲れ様", "ご苦労様", "ご馳走様",
+)
+
 
 def clean_text(text: str) -> str:
     """Xóa bỏ các ký tự định dạng markdown như backticks, in nghiêng, in đậm."""
@@ -112,9 +118,68 @@ def load_traps_knowledge_base(guide_path: Path):
     return traps
 
 
-def snippet_around_phrase(line: str, phrase: str, radius: int = 20) -> str:
+def find_phrase_positions(text: str, phrase: str) -> list[int]:
+    """Tìm các vị trí khớp hợp lệ của cụm bẫy, lọc bỏ khớp chuỗi con sai ngữ nghĩa."""
+    if not phrase or not text:
+        return []
+    positions = []
+    start = 0
+    step = len(phrase)
+    while True:
+        idx = text.find(phrase, start)
+        if idx == -1:
+            break
+        valid = True
+        if phrase == "様":
+            prev_ch = text[idx - 1] if idx > 0 else ""
+            if not prev_ch or not re.match(r"[\u4e00-\u9fff\u3040-\u30ffA-Za-z]", prev_ch):
+                valid = False
+            else:
+                for w in NON_HONORIFIC_SAMA_WORDS:
+                    w_pos = -1
+                    while True:
+                        w_pos = w.find("様", w_pos + 1)
+                        if w_pos == -1:
+                            break
+                        cand_start = idx - w_pos
+                        if cand_start >= 0 and text[cand_start : cand_start + len(w)] == w:
+                            valid = False
+                            break
+                    if not valid:
+                        break
+        elif phrase == "だし":
+            if idx >= 1 and text[idx - 1] == "た":
+                before_ta = text[idx - 2] if idx >= 2 else ""
+                if idx == 1 or before_ta in "。、！？!?「『（( \t\n\r\u3000":
+                    valid = False
+        elif phrase == "たら":
+            after = text[idx + 2 : idx + 5]
+            if after.startswith(("しい", "しく", "しか", "ふく")):
+                valid = False
+            elif idx >= 1 and text[idx - 1] == "で" and after.startswith("め"):
+                valid = False
+        elif phrase == "不安":
+            after_ch = text[idx + 2] if idx + 2 < len(text) else ""
+            if after_ch == "定":
+                valid = False
+        elif phrase == "胸":
+            after_ch = text[idx + 1] if idx + 1 < len(text) else ""
+            if after_ch in ("元", "部", "囲", "板", "ポ"):
+                valid = False
+
+        if valid:
+            positions.append(idx)
+        start = idx + max(1, step)
+    return positions
+
+
+def snippet_around_phrase(line: str, phrase: str, radius: int = 20, use_trap_filter: bool = False) -> str:
     """Trích đoạn ngắn quanh cụm khớp để giữ ngữ cảnh tại chỗ mà không lặp cả đoạn JP dài."""
-    idx = line.find(phrase)
+    if use_trap_filter:
+        pos_list = find_phrase_positions(line, phrase)
+        idx = pos_list[0] if pos_list else -1
+    else:
+        idx = line.find(phrase)
     if idx == -1:
         return line if len(line) <= radius * 2 + len(phrase) else line[: radius * 2] + "..."
     start = max(0, idx - radius)
@@ -124,11 +189,15 @@ def snippet_around_phrase(line: str, phrase: str, radius: int = 20) -> str:
     return f"{prefix}{line[start:end]}{suffix}"
 
 
-def matching_source_lines(lines, phrases, limit=None):
+def matching_source_lines(lines, phrases, limit=None, use_trap_filter: bool = False):
     """Trả vị trí và câu JP của các dòng khớp, theo thứ tự xuất hiện."""
+    check_phrases = sorted(phrases, key=len, reverse=True) if use_trap_filter else phrases
     matches = []
     for line_no, line in enumerate(lines, start=1):
-        phrase = next((phrase for phrase in phrases if phrase in line), None)
+        if use_trap_filter:
+            phrase = next((p for p in check_phrases if find_phrase_positions(line, p)), None)
+        else:
+            phrase = next((p for p in check_phrases if p in line), None)
         if phrase is not None:
             matches.append((line_no, phrase, line.strip()))
             if len(matches) == limit:
@@ -147,17 +216,33 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
     seen_primary = set()
 
     for item in traps_db:
-        matched_in_text = []
-        occurrences = 0
+        valid_positions_by_jp = {}
         for jp in item["jp_phrases"]:
             is_valid_len = len(jp) >= 2 or (len(jp) == 1 and 0x4e00 <= ord(jp) <= 0x9fff)
-            if is_valid_len and jp in jp_text:
-                count = jp_text.count(jp)
-                occurrences += count
-                matched_in_text.append(jp)
+            if is_valid_len:
+                pos_list = find_phrase_positions(jp_text, jp)
+                if pos_list:
+                    valid_positions_by_jp[jp] = pos_list
 
-        if matched_in_text:
-            primary = matched_in_text[0]
+        if valid_positions_by_jp:
+            covered = set()
+            occurrences = 0
+            matched_in_text = []
+            for jp in sorted(valid_positions_by_jp.keys(), key=len, reverse=True):
+                pos_list = valid_positions_by_jp[jp]
+                uncovered_count = 0
+                for pos in pos_list:
+                    span = range(pos, pos + len(jp))
+                    if not any(i in covered for i in span):
+                        uncovered_count += 1
+                        covered.update(span)
+                if uncovered_count > 0:
+                    occurrences += uncovered_count
+                    matched_in_text.append(jp)
+                elif jp not in matched_in_text:
+                    matched_in_text.append(jp)
+
+            primary = next(jp for jp in item["jp_phrases"] if jp in valid_positions_by_jp)
             if primary in seen_primary:
                 continue
             seen_primary.add(primary)
@@ -220,11 +305,13 @@ if __name__ == "__main__":
 
     lines = text.splitlines()
     print(f"Phát hiện {len(results)} bẫy từ cấm phù hợp trong {jp_file.name}:")
+    print("> Ghi preflight.json: điền đúng cụm nằm trong ngoặc [...] cạnh dòng JP đã chọn vào 'jp_phrase' cùng số dòng tương ứng vào 'jp_start_line'.")
     for r in results:
-        print(f"• [{r['primary_jp']}] ({r['occurrences']} lần) | {r['section']}")
+        variants_note = f" | biến thể khớp: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
+        print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
         print(f"  ❌ AI Risk: {r['ai_risk']}")
         print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
         print(f"  💡 Lý do: {r['note']}")
-        for line_no, phrase, line in matching_source_lines(lines, r["matched_variants"]):
-            display_line = line if args.full else snippet_around_phrase(line, phrase)
+        for line_no, phrase, line in matching_source_lines(lines, r["matched_variants"], use_trap_filter=True):
+            display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
             print(f"  Dòng {line_no} [{phrase}]: {display_line}")

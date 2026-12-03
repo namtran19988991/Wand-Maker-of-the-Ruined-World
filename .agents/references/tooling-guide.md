@@ -8,7 +8,7 @@ Thay `[số]` bằng số chương. Đường dẫn gốc của các công cụ 
 
 | Công cụ | Đối số thường dùng | Ai dùng |
 |---|---|---|
-| `context_matcher.py` | `.agents/resources/[số]_jp.txt`. Hiện nhân vật, xưng hô, thuật ngữ và toàn bộ nhóm bẫy khớp (tối đa 3 dòng JP đầu/mục). | Người dịch |
+| `context_matcher.py` | `.agents/resources/[số]_jp.txt`. Hiện nhân vật, xưng hô (gồm Mục 2.1 gợi ý từ nhân vật khớp một phần), thuật ngữ và toàn bộ nhóm bẫy khớp kèm biến thể (tối đa 3 dòng JP đầu/mục). | Người dịch |
 | `style_extractor.py` | `--phase preflight`, `--phase audit`, `--technique 1.2 2.1`, `--list`, `5 8 9` | Người dịch và BTV |
 | `sample_extractor.py` | `--list`, nhóm như `1 5 --syntax`, `-s 4 17A.2 21.1 --syntax`, `-r`, `--audit` | BTV dùng `--audit`, `-r` hoặc `-s ... --syntax` |
 | `trap_scanner.py` | `.agents/resources/[số]_jp.txt`. Hiện toàn bộ dòng JP khớp (trích đoạn ngắn; thêm `--phrase <cụm...>` để lọc bẫy, `--full` để xem cả dòng). | Người dịch |
@@ -21,7 +21,7 @@ Dùng `style_extractor.py --phase preflight` trước khi chọn câu khóa, và
 
 **Tra cứu dẫn chiếu cũ.** Mục 11 và 12 từng nằm trong `style-guide.md` và dùng cùng số trong bản đầu của `expression-guide.md`. Hiện Mục 11 tương ứng Mục 1 (cú pháp và nhịp câu), còn Mục 12 tương ứng Mục 2 (sắc thái trần thuật). Số sau dấu chấm giữ nguyên. Ví dụ `11.2` thành `1.2`, `12.1` thành `2.1`. CLI vẫn nhận `style_extractor.py 11 12` để mở đầy đủ hai mục và `--technique 11.2 12.1` để tra kỹ thuật theo mã cũ. Dùng số mục mới và tên file khi ghi dẫn chiếu mới. Mã mẫu trong `human-samples.md` dùng hệ đánh số riêng.
 
-Ghi file hoàn chỉnh trước và quét toàn file. Khi sửa, chạy lại trên bản đã sửa. `[FAILED]` chỉ lỗi cần xử lý. Với `[PASSED WITH WARNINGS]` hoặc lỗi cơ học bằng 0 kèm cảnh báo, đối chiếu với nguyên tác. Các dòng **[Rà theo ngữ cảnh]** và mốc dung lượng chỉ để rà lại. `linter.py --preflight` quét câu Việt. Cổng tiền kiểm dùng `preflight_validator.py` để kiểm thêm nguồn JP, bẫy và cấu trúc. Bản quét Markdown kiểm dòng trống và các mẫu cơ học. Lệnh `--aligned` chỉ điểm đoạn cần rà. Khi số đoạn JP–VI lệch ở bất kỳ block nào, báo cáo nêu vị trí lệch trước và tạm dừng rà tỷ lệ, ngoặc thoại theo cặp. Các kiểm tra trên bản Việt vẫn chạy. Dùng `aligner.py --peek` để soi chỗ lệch, rồi chạy lại sau khi căn chỉnh. Người dịch tự đối chiếu nội tâm, ranh giới đoạn và độ đủ nghĩa theo checklist. Có thể dùng `--text` để xác minh đơn lẻ ở ngoài lượt kiểm định toàn file.
+Ghi file hoàn chỉnh trước và quét toàn file. Khi sửa, chạy lại trên bản đã sửa. `[FAILED]` chỉ lỗi cần xử lý. Với `[PASSED WITH WARNINGS]` hoặc lỗi cơ học bằng 0 kèm cảnh báo, đối chiếu với nguyên tác. Các dòng **[Rà theo ngữ cảnh]** và mốc dung lượng chỉ để rà lại. `linter.py --preflight` quét câu Việt. Cổng tiền kiểm dùng `preflight_validator.py` để kiểm thêm nguồn JP, bẫy và cấu trúc. Bản quét Markdown kiểm dòng trống và các mẫu cơ học. Lệnh `--aligned` chỉ điểm đoạn cần rà. Khi số đoạn JP–VI lệch ở bất kỳ block nào, báo cáo nêu vị trí lệch trước và tạm dừng rà tỷ lệ, ngoặc thoại theo cặp. Các kiểm tra trên bản Việt vẫn chạy. Dùng `aligner.py --peek` để soi chỗ lệch, rồi chạy lại sau khi căn chỉnh. Người dịch tự đối chiếu nội tâm, ranh giới đoạn và độ đủ nghĩa theo checklist. Cờ `--text` (`-t`) chỉ dùng để kiểm thử đơn lẻ ngoài quy trình dịch/audit (như xác minh quy tắc hoặc mẫu mới trong `translation-learner`); tuyệt đối không gọi lẻ tẻ từng câu nháp trước khi ghi `[số].md`, `.preflight.json` hay `.audit.json`.
 
 ## Thực thể và tiền lệ
 
@@ -33,7 +33,7 @@ python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --
 python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --cat 3 --jp '<câu chú JP>' --vi '<dịch VI>' --type '<loại>' --desc '<ngữ cảnh>'
 ```
 
-Các lệnh trên do người dịch thực hiện. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú.
+Các lệnh trên do người dịch thực hiện. `entity_recorder.py search` tự liên kết tên chuẩn từ `characters.md` sang `relationships.md` khi tra bằng tên JP. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú.
 
 Nếu người dịch cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Khi `glossary.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ theo tiền lệ của các chương gần nhất, không tự ý sửa mục cũ trong `glossary.md`, và thông báo rõ khi bàn giao kèm đề xuất cập nhật `glossary.md` để người dùng quyết định. Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV mặc định giữ nguyên tên riêng/thuật ngữ của người dịch (không tra cứu thực thể hay tiền lệ chương trước), và báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
 

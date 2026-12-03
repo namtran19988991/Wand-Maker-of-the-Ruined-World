@@ -2,7 +2,7 @@
 
 > [!TIP]
 > **Cơ sở dữ liệu quy chuẩn từ vựng & bẫy dịch máy (Lexicon Database):**
-> File này đóng vai trò là cơ sở dữ liệu gốc cung cấp quy tắc cho các công cụ tự động hóa (`context_matcher.py`, `trap_scanner.py`, `linter.py`). AI áp dụng trực tiếp các bẫy thực tế do script trích xuất vào `<thought>` và dùng lệnh CLI `python -B .agents/skills/novel-translator/scripts/linter.py -t "<cụm từ>"` để kiểm tra nhanh tức thì (chỉ mở đọc trực tiếp toàn bộ file này khi xảy ra trường hợp Fallback hoặc khi đúc rút tri thức tại kỹ năng `translation-learner`).
+> File này đóng vai trò là cơ sở dữ liệu gốc cung cấp quy tắc cho các công cụ tự động hóa (`context_matcher.py`, `trap_scanner.py`, `linter.py`). AI áp dụng trực tiếp các bẫy thực tế do script trích xuất vào `<thought>` và quét toàn bộ file sau khi ghi bằng `linter.py [số].md` / `linter.py --audit` (chỉ dùng `linter.py --text` để kiểm thử quy tắc hoặc mẫu đơn lẻ tại `translation-learner`, không gọi lẻ từng câu trước khi ghi file; chỉ mở đọc trực tiếp toàn bộ file này khi xảy ra trường hợp Fallback hoặc khi đúc rút tri thức tại kỹ năng `translation-learner`).
 
 ---
 
@@ -37,7 +37,9 @@
 | `こわぁ` | *rợn cả tóc gáy, rợn tóc gáy* | *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
 | `ツバを飛ばし` | *phì phì, bắn nước bọt phì phì* | *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
 | `すっかり` / `残らず` | *sạch sành sanh, lột sạch sành sanh* | *lột sạch rồi, hết sạch* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
-| `これほど` / `不安` / `胸` | *đến nhường này, khôn tả, cõi lòng, khôn nguôi, nơi chốn thân thương* | *đến thế, bất an, trái tim, không dứt, chốn quen thuộc* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
+| `これほど` | *đến nhường này, khôn tả* | *đến thế, rất khó tả* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |
+| `不安` | *khôn nguôi* | *bất an, không dứt* | Tránh các từ ngữ cải lương, ủy mị khi diễn tả sự bất an đời thường. |
+| `胸の内` / `胸の中` / `故郷` | *cõi lòng, nơi chốn thân thương* | *trong lòng, trái tim, chốn quen thuộc* | Tránh từ ngữ cải lương, sến súa khi chỉ tâm trạng hoặc quê nhà. |
 | `外す` / `飲み込む` / `倒れる` | *cái rụp, nuốt ực, nuốt ực xuống, quỳ rạp bốn chân* | *nhanh chóng gỡ tung..., nuốt xuống, quỳ rạp ra đất* | AI có tật xấu vẽ thêm từ láy và tượng thanh làm câu văn lê thê, cường điệu hóa hành động. |
 | `...だよね` / `かもしれない` | *mà lị, chứ lị, khéo lại* | *...mà, ...nhất, có khi...* | AI hay thêm từ làm điệu sến sẩm và cấu trúc suy đoán dài dòng làm mất vẻ tự nhiên. |
 | `手本` / `衣装` | *thị phạm, xiêm y* | *xem thử, làm mẫu, quần áo* | Tránh dùng từ ngữ sách vở hay từ cổ phong kiến làm mất vẻ tự nhiên của Light Novel. |
@@ -45,7 +47,9 @@
 | `二人` / `彼女` | *hai nàng, nàng ấy, nàng ta* | *hai cô, cô ấy, cô ta, người đó* | Tránh dùng đại từ mang phong vị cổ trang, tiểu thuyết cũ; ưu tiên dùng "hai cô", "cô ấy" cho tự nhiên, gần gũi. |
 | `焼き尽くす` / `どうにもならない` | *ngã rạp như ngả rạ, lực bất tòng tâm* | *thiêu rụi liên tiếp, muốn làm cũng chẳng được* | AI có tật tự ý chèn thêm thành ngữ khoa trương làm sai lệch sự mộc mạc của nguyên tác. |
 | `大赤字` / `苦労した` | *sặc gạch, lỗ sặc gạch, trầy vi tróc vẩy* | *lỗ nặng, rất vất vả* | Tránh dùng từ lóng sến súa hoặc thành ngữ bôi vẽ làm câu văn bị cường điệu hóa quá mức. |
-| `裏で` / `体面` / `複雑な` | *bức màn nhung, đằng sau bức màn nhung, bôi tro trát trấu, ngổn ngang trăm mối* | *trong bóng tối, còn gì là thể diện, trở nên thật khó tả* | Bỏ các thành ngữ cải lương, hoa mỹ rập khuôn làm sai lệch cảm xúc mộc mạc của nhân vật. |
+| `裏で` | *bức màn nhung, đằng sau bức màn nhung* | *trong bóng tối, đứng sau* | Bỏ cách ví von cải lương rập khuôn khi chỉ việc đứng sau hậu trường. |
+| `体面` | *bôi tro trát trấu* | *còn gì là thể diện, mất mặt* | Bỏ thành ngữ hoa mỹ rập khuôn làm sai lệch sắc thái mộc mạc của nhân vật. |
+| `複雑な心境` / `複雑な気持ち` | *ngổn ngang trăm mối* | *trở nên thật khó tả, tâm trạng phức tạp* | Bỏ thành ngữ cải lương rập khuôn khi diễn tả cảm xúc phức tạp. |
 | `忙しい` / `かっこいい` / `感動` | *tối mắt tối mũi, bận tối mắt tối mũi, bá cháy, ngầu bá cháy, ấm lòng ghê* | *rất bận, ngầu thật, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `クラス` | *thuộc phân lớp...* | *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
 | `かかるはずだった...` | *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
@@ -99,10 +103,10 @@
 | `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
 | `...けど` / `...よ` / `...ね` | *lắm đấy nhé, đấy nhé* | *...đấy, ...nhỉ, ...thật* | Cụm *"lắm đấy nhé / đấy nhé"* là đuôi đệm nâng tầm cảm xúc không cần thiết của AI; giữ ngữ khí vừa đủ hoặc lược bỏ. |
 | `快諾する` / `すぐ〜する` / `〜てすぐ分かる` | *đồng ý ngay, thực hiện ngay, thấy rõ ngay, hiểu ra ngay, nhìn thấy ngay, nhận ra ngay* | *vui vẻ nhận lời, lập tức thực hiện, có thể nhận thấy ngay lập tức, nhận thấy ngay lập tức, nhận thấy dễ dàng, lập tức hiểu ra, lập tức nhìn thấy, lập tức nhận ra, nhận ra dễ dàng, lập tức đồng ý, đồng ý dễ dàng, giải thích dễ dàng* | [Rà theo ngữ cảnh] Cấu trúc `... ngay` sau động từ/tính từ (như "thấy rõ ngay", "tôi hiểu ra ngay", "nhìn thấy ngay", "nhận ra ngay", "đồng ý ngay", "thực hiện ngay") cần đối chiếu thời điểm và giọng của câu JP. Giữ cách nói tự nhiên nếu nguyên tác có nghĩa tức thì. Khi câu Việt gượng hoặc có từ bồi, cân nhắc "lập tức ...", "có thể ... ngay lập tức", hoặc dùng "dễ dàng" (cách diễn đạt khác, sử dụng tùy trường hợp nếu bản gốc có từ tương đương hoặc cách dùng này tự nhiên hơn). Lưu ý phân biệt với cách dùng "ngay" tự nhiên trong tiếng Việt (như "biết ngay mà", "chạy ngay đi", "ngay lập tức", "ngay cả", "ngay khi", "ngay từ", "ngay tại"...). |
-| `〜だったというが` / `〜という` | *lắm* | *là những sự kiện..., được cho là..., có vẻ... (lược bỏ từ cảm thán)* | [Rà theo ngữ cảnh] Tránh tự ý thêm từ cảm thán/mức độ "lắm" vào cuối câu trần thuật khách quan khi nguyên tác chỉ tường thuật hoặc đánh giá gián tiếp (như `〜だったというが`). Chỉ giữ "lắm" khi là lời thoại hoặc câu cảm thán thực sự của nguyên tác. |
+| `〜だったというが` / `〜という` | *lắm* | *là những sự kiện..., được cho là..., có vẻ... (lược bỏ từ cảm thán)* | [Rà theo ngữ cảnh] Tránh tự đệm "lắm" vào câu trần thuật khách quan hoặc lời thoại trung tính; chỉ giữ khi nguyên tác thực sự có từ chỉ mức độ/cảm thán tương ứng (`とても`, `すごく`, `かなり`, `よっぽど`, `よく`...). Nếu dư thừa, lược bỏ hoặc chuyển sang cách diễn đạt trung tính. |
 | `網羅する` / `〜を網羅し` | *nắm trọn, hiểu trọn* | *nắm vững, nắm rõ, hiểu rõ, có hiểu biết, biết rõ* | [Rà theo ngữ cảnh] Trong ngữ cảnh học tập, nghiên cứu hoặc tiếp thu kiến thức, tránh lối dịch cường điệu "nắm trọn / hiểu trọn"; ưu tiên dùng "nắm vững", "nắm rõ", "hiểu rõ", "có hiểu biết" hoặc "biết rõ" tùy mức độ của câu gốc. |
 | `ゴタゴタ` | *những bộn bề, bộn bề* | *hàng loạt vấn đề, những rắc rối* | Tránh dùng từ mang sắc thái cảm xúc/tâm trạng ("những bộn bề") trong đoạn tường thuật công việc hành chính, tái thiết; giữ giọng khách quan với "hàng loạt vấn đề". |
-| `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Trong ngữ cảnh trần thuật trung tính, hạn chế dùng "vốn" làm từ nối định ngữ (dễ tạo sắc thái cảm xúc/hồi tưởng); ưu tiên ngắt nhịp phẩy và dùng từ quy chiếu ("nơi", "người") hoặc giữ khi nguyên tác thực sự có nghĩa "vốn dĩ" (`元々`). |
+| `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Hạn chế chêm "vốn" làm từ nối định ngữ hoặc lạm dụng "vốn dĩ" trong trần thuật/lời thoại; chỉ giữ khi nguyên tác thực sự có căn cứ nghĩa tương đương (`元々`, `そもそも`, `本来`, `元来`, `元が`). Khi bỏ, ngắt nhịp bằng dấu phẩy hoặc dùng từ quy chiếu phù hợp. |
 | `〜以外が〜とすると` | *cứ ai* | *bất kỳ ai, bất kì ai* | [Rà theo ngữ cảnh] Trong câu trần thuật mô tả cơ chế/điều kiện, tránh dùng từ nhấn mạnh khẩu ngữ "cứ ai..." khi nguyên tác không có sắc thái nhấn mạnh; dùng "bất kỳ ai..." cho khách quan. |
 
 ---
@@ -136,7 +140,9 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `修羅場` / `混乱` | *gió tanh mưa máu* | *địa ngục trần gian, khét tiếng hỗn loạn* | Cấm từ phóng đại chiến trường kiếm hiệp. |
 | `非道な` / `残酷な` | *táng tận lương tâm* | *quá tàn nhẫn* | Nói trực diện mức độ tàn nhẫn, tránh thành ngữ hoa mỹ. |
 | `俺とあいつら` / `世界` | *ta - các ngươi, cõi đời, thế gian* | *anh đây - mấy đứa/mấy nhóc, thế giới* | Xưng hô giới trẻ hiện đại, cấm khẩu khí cao ngạo tu tiên. |
-| `全体` / `名声` / `殿` | *toàn cõi, vang danh thiên hạ, xưng ngài* | *khắp, làm rạng danh tên tuổi, gọi ông / bác / tên* | Cấm từ ngữ xưng tụng thiên hạ phong kiến. |
+| `国全体` / `世界全体` | *toàn cõi* | *khắp cả nước, khắp thế giới* | Cấm từ ngữ xưng tụng thiên hạ phong kiến. |
+| `名声` | *vang danh thiên hạ* | *làm rạng danh tên tuổi, nổi tiếng* | Cấm từ ngữ xưng tụng thiên hạ phong kiến. |
+| `殿` | *xưng ngài* | *gọi ông / bác / tên* | Cấm lối xưng tụng phong kiến. |
 | `結婚の約束` / `舞台` | *chuyện trăm năm, hẹn ước chuyện trăm năm, vũ đài* | *hẹn ước kết hôn, hứa cưới, võ đài / sàn đấu* | Hẹn ước hôn nhân hiện đại, tránh từ cải lương sến súa. |
 | `至宝` / `宝物` | *chí bảo* | *bảo vật, đồ quý* | Đồ quý giá đời thường, không phải chí bảo tu chân. |
 | `逸品` / `見事な` | *nhất phẩm* | *tác phẩm ra trò, đồ thượng hạng, tác phẩm xuất sắc* | Tránh từ phẩm cấp đan dược tu tiên. |

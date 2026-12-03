@@ -142,8 +142,23 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
             phrase = re.sub(r"\s*\([^()]*\)$", "", phrase)
         if "jp_start_line" in trap:
             line = trap["jp_start_line"]
-            if type(line) is not int or not 1 <= line <= len(jp_lines) or phrase not in jp_lines[line - 1]:
-                errors.append(f"Bẫy #{idx}: 'jp_phrase' không khớp dòng JP tại 'jp_start_line'.")
+            if type(line) is not int or not 1 <= line <= len(jp_lines):
+                errors.append(f"Bẫy #{idx}: 'jp_start_line' ({line}) không hợp lệ.")
+            elif phrase not in jp_lines[line - 1]:
+                primary_guess = matches_by_phrase.get(phrase)
+                alts = []
+                if primary_guess:
+                    for t in detected_real_traps:
+                        if t["primary_jp"] == primary_guess:
+                            alts = [v for v in t["matched_variants"] if v in jp_lines[line - 1]]
+                            break
+                if alts:
+                    errors.append(
+                        f"Bẫy #{idx}: 'jp_phrase' ({phrase!r}) không xuất hiện nguyên văn tại dòng {line}. "
+                        f"Dòng này khớp biến thể: {', '.join(repr(a) for a in alts)} — hãy điền đúng cụm khớp trên dòng đó."
+                    )
+                else:
+                    errors.append(f"Bẫy #{idx}: 'jp_phrase' không khớp dòng JP tại 'jp_start_line'.")
         primary = matches_by_phrase.get(phrase)
         if primary is None and legacy_positions and phrase and phrase in jp_text:
             warnings.append(f"Bẫy cũ #{idx}: {phrase!r} có trong nguồn nhưng không còn trong kết quả scanner.")

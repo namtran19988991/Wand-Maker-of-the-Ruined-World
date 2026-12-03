@@ -126,10 +126,14 @@ def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
                     matches = [candidate]
 
             target = rules
+            rule_value = clean_sugg
             if len(cols) >= 4 and "[Rà theo ngữ cảnh]" in cols[3]:
                 if context_rules is None:
                     continue
                 target = context_rules
+                context_note = re.sub(r'^\[Rà theo ngữ cảnh\]\s*', '', cols[3]).strip()
+                if context_note:
+                    rule_value = context_note
 
             for m in matches:
                 parts = re.split(r'[,/]', m)
@@ -143,7 +147,7 @@ def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
                     if p_lower in ["lũ", "toan"]:
                         continue
 
-                    target[p_lower] = clean_sugg
+                    target[p_lower] = rule_value
     except Exception as e:
         print(f"[WARN] Lỗi khi đọc anti-ai-guide.md: {e}")
 
@@ -175,10 +179,7 @@ def check_text_violations(
 
     # c) Kiểm tra từ cấm lấy động trực tiếp từ anti-ai-guide.md
     text_lower = text_clean.lower()
-    rules = [(phrase, fix, False) for phrase, fix in guide_rules.items()]
-    if warnings is not None and context_rules:
-        rules.extend((phrase, fix, True) for phrase, fix in context_rules.items())
-    for banned_word, suggest_fix, needs_context in rules:
+    for banned_word, suggest_fix in guide_rules.items():
         if "..." in banned_word or "…" in banned_word:
             escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
             word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
@@ -186,16 +187,32 @@ def check_text_violations(
             word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
 
         if re.search(word_pattern, text_lower):
-            if needs_context:
-                warnings.append((
-                    f"Cụm cần rà theo ngữ cảnh: '{banned_word}'",
-                    "Đối chiếu câu JP và giữ nếu đúng nghĩa, đúng giọng. Có thể cân nhắc: " + suggest_fix,
-                ))
-                continue
             violations.append((
                 f"Từ cấm trong anti-ai-guide.md: '{banned_word}'",
                 f"Thay bằng: {suggest_fix}"
             ))
+
+    if warnings is not None and context_rules:
+        covered_context_spans = set()
+        for banned_word, context_note in sorted(context_rules.items(), key=lambda kv: len(kv[0]), reverse=True):
+            if "..." in banned_word or "…" in banned_word:
+                escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
+                word_pattern = r'(?<!\w)' + r'\s+.*?\s+'.join(escaped_parts) + r'(?!\w)'
+            else:
+                word_pattern = r'(?<!\w)' + re.escape(banned_word) + r'(?!\w)'
+
+            matches = list(re.finditer(word_pattern, text_lower))
+            has_uncovered = False
+            for m in matches:
+                span = range(m.start(), m.end())
+                if not any(i in covered_context_spans for i in span):
+                    has_uncovered = True
+                covered_context_spans.update(span)
+            if has_uncovered:
+                warnings.append((
+                    f"Cụm cần rà theo ngữ cảnh: '{banned_word}'",
+                    context_note,
+                ))
 
     # d) Kiểm tra cấu trúc AI "... ngay" tổng quát (loại trừ các cách dùng "ngay" tự nhiên)
     ngay_pattern = re.compile(
@@ -609,6 +626,53 @@ def aligned_paragraph_lines(scene, count):
     return [start] + [None] * (count - 1)
 
 
+CONTEXT_JP_SIGNAL_RULES = {
+    "vốn": (
+        ("元々", "そもそも", "本来", "元来", "元が", "もとから", "もともと"),
+        "JP chưa thấy từ gốc '元々/そもそも/本来' — rà kỹ nguy cơ chêm thừa",
+    ),
+    "vốn đã": (
+        ("元々", "そもそも", "本来", "元来", "元が", "もとから", "もともと"),
+        "JP chưa thấy từ gốc '元々/そもそも/本来' — rà kỹ nguy cơ chêm thừa",
+    ),
+    "lắm": (
+        ("とても", "すごく", "すごい", "凄", "かなり", "よっぽど", "よほど", "よく", "大変", "非常に", "本当に", "めっちゃ", "めちゃくちゃ", "すぎ", "過ぎ", "だなあ", "だなぁ", "なあ", "なぁ", "ばかり"),
+        "JP chưa thấy từ chỉ mức độ/cảm thán rõ — rà kỹ nguy cơ tự đệm",
+    ),
+    "cứ ai": (
+        ("誰でも", "いつも", "決まって"),
+        "JP chưa thấy sắc thái nhấn mạnh lặp lại — rà xem có nên đổi sang 'bất kỳ ai'",
+    ),
+}
+NGAY_JP_SIGNALS = ("すぐ", "直ちに", "即座", "即", "早速", "瞬時", "たちまち", "一瞬", "途端")
+
+
+def _context_group_key(matched_term: str) -> str:
+    if matched_term in ("vốn", "vốn đã"):
+        return "'vốn' / 'vốn đã'"
+    if matched_term.endswith(" ngay"):
+        return "Cấu trúc '... ngay'"
+    return f"'{matched_term}'"
+
+
+def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
+    mode_tag = "Thoại" if (jp_p.startswith("「") or vi_p.startswith('"')) else "Trần thuật"
+    if not jp_p:
+        return f"[{mode_tag}]"
+    if matched_term in CONTEXT_JP_SIGNAL_RULES:
+        signals, miss_note = CONTEXT_JP_SIGNAL_RULES[matched_term]
+        hits = [sig for sig in signals if sig in jp_p]
+        if hits:
+            return f"[{mode_tag} | JP có: {', '.join(hits[:3])}]"
+        return f"[{mode_tag} | {miss_note}]"
+    if matched_term.endswith(" ngay"):
+        hits = [sig for sig in NGAY_JP_SIGNALS if sig in jp_p]
+        if hits:
+            return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — rà độ tự nhiên]"
+        return f"[{mode_tag} | JP chưa thấy 'すぐ/直ちに/即座' — rà kỹ nguy cơ tự thêm 'ngay']"
+    return f"[{mode_tag}]"
+
+
 def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     """
     Kiểm định tự động toàn diện file aligned Scene Blocks song ngữ:
@@ -660,7 +724,8 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         return False
 
     errors = []
-    warnings = []
+    priority_warnings = []
+    context_groups = {}
     paragraph_pairs = [
         ([p.strip() for p in scene["jp_text"].split("\n\n") if p.strip()],
          [p.strip() for p in scene["vi_text"].split("\n\n") if p.strip()])
@@ -676,7 +741,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
         vi_total = sum(len(vi) for scene, (_, vi) in zip(scenes, paragraph_pairs) if scene["block_id"] != 0)
         locations = ", ".join(f"Block {b_id} (JP {jp}, VI {vi})" for b_id, jp, vi in mismatched_blocks)
         first_block = mismatched_blocks[0][0]
-        warnings.append((
+        priority_warnings.append((
             "Căn chỉnh", "", "",
             f"Lệch số đoạn theo block. Toàn chương: JP {jp_total}, VI {vi_total}. {locations}.",
             f"Tạm dừng rà tỷ lệ và ngoặc thoại theo cặp. "
@@ -703,13 +768,18 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             for reason, fix in check_text_violations(vi_p, guide_rules, context_warnings, context_rules):
                 errors.append((label, vi_p, reason, fix))
             for reason, note in context_warnings:
-                warnings.append((label, jp_p, vi_p, reason, note))
+                m_term = re.search(r"'([^']+)'$", reason)
+                matched_term = m_term.group(1) if m_term else reason
+                g_key = _context_group_key(matched_term)
+                hint = _context_jp_hint(matched_term, jp_p, vi_p)
+                group = context_groups.setdefault(g_key, {"criterion": note, "items": []})
+                group["items"].append((label, matched_term, hint, jp_p, vi_p))
             if (
                 b_id != 0 and jp_p.startswith("「") and jp_p.endswith("」")
                 and jp_p.count("「") == jp_p.count("」") == 1
                 and not (vi_p.startswith('"') and vi_p.endswith('"'))
             ):
-                warnings.append((
+                priority_warnings.append((
                     label, jp_p, vi_p, "Lượt thoại JP cần rà ngoặc kép ở đoạn Việt",
                     'Nếu đoạn Việt là lượt thoại tương ứng, đặt cả lượt trong dấu ngoặc kép "".'
                 ))
@@ -719,13 +789,13 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
         jp_chars, _, ratio = compute_length_ceiling(jp_text, vi_text)
         if jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(ratio, 2) > LENGTH_CEILING_THRESHOLD:
-            warnings.append((
+            priority_warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
                 "Đối chiếu với bản Nhật để rà từ bồi hoặc phần giải nghĩa thêm. Giữ cách diễn đạt đã đủ nghĩa và tự nhiên."
             ))
         elif jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(ratio, 2) < LENGTH_FLOOR_THRESHOLD:
-            warnings.append((
+            priority_warnings.append((
                 f"Block {b_id:2d}", jp_text, vi_text,
                 f"Tỷ lệ từ VI / ký tự JP = {ratio:.2f} (dưới sàn tham chiếu {LENGTH_FLOOR_THRESHOLD:.2f})",
                 "Cờ rà soát gọt quá đà: kiểm tra xem có bị nén cụt, lược sót sắc thái từ gốc hoặc thiếu từ nối ngữ pháp gây tối nghĩa không (giữ nguyên nếu câu đã đủ nghĩa và tự nhiên)."
@@ -736,13 +806,13 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             for p_idx, (jp_p, vi_p) in enumerate(zip(jp_paras, vi_paras), start=1):
                 p_jp_chars, _, p_ratio = compute_length_ceiling(jp_p, vi_p)
                 if p_jp_chars >= LENGTH_CEILING_MIN_JP_CHARS and round(p_ratio, 2) > LENGTH_CEILING_THRESHOLD:
-                    warnings.append((
+                    priority_warnings.append((
                         f"Block {b_id:2d} - Đoạn {p_idx}", jp_p, vi_p,
                         f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (vượt trần tham chiếu {LENGTH_CEILING_THRESHOLD:.2f})",
                         "Đoạn này dài hơn trần tham chiếu so với câu JP tương ứng; rà soát từ bồi hoặc giải nghĩa ngầm."
                     ))
                 elif p_jp_chars >= LENGTH_FLOOR_MIN_JP_CHARS and round(p_ratio, 2) < LENGTH_FLOOR_THRESHOLD:
-                    warnings.append((
+                    priority_warnings.append((
                         f"Block {b_id:2d} - Đoạn {p_idx}", jp_p, vi_p,
                         f"Tỷ lệ đoạn VI / ký tự JP = {p_ratio:.2f} (dưới sàn tham chiếu {LENGTH_FLOOR_THRESHOLD:.2f})",
                         "Đoạn này rất ngắn so với câu JP tương ứng; rà soát nguy cơ gọt quá đà, nén chữ gãy nghĩa hoặc thiếu từ nối ngữ pháp."
@@ -774,9 +844,9 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
 
-    if warnings:
-        print(f"⚠️ [WARNING] Phát hiện {len(warnings)} cảnh báo ngữ cảnh, dung lượng hoặc lệch đoạn:\n")
-        for s_label, jp, vi, reason, suggestion in warnings:
+    if priority_warnings:
+        print(f"⚠️ [WARNING - ƯU TIÊN] Phát hiện {len(priority_warnings)} cảnh báo cấu trúc, ngoặc thoại hoặc dung lượng:\n")
+        for s_label, jp, vi, reason, suggestion in priority_warnings:
             if " - Đoạn " not in s_label:
                 jp = jp if len(jp) <= 50 else jp[:47] + "..."
                 vi = vi if len(vi) <= 65 else vi[:62] + "..."
@@ -787,7 +857,24 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
                 print(f"    Dịch VI    : \"{vi}\"")
             print(f"    💡 Lưu ý   : {suggestion}\n")
 
-    if not errors and not warnings:
+    if context_groups:
+        total_ctx = sum(len(g["items"]) for g in context_groups.values())
+        print(f"🔎 [RÀ NGỮ CẢNH] Phát hiện {total_ctx} vị trí cần rà ({len(context_groups)} nhóm — bao gồm cả lời thoại & trần thuật):\n")
+        for g_key, g_data in context_groups.items():
+            items = g_data["items"]
+            print(f"  ▸ Nhóm {g_key} ({len(items)} vị trí)")
+            print(f"    💡 Tiêu chí: {g_data['criterion']}")
+            for label, matched_term, hint, jp_p, vi_p in items:
+                term_note = f" | khớp '{matched_term}'" if g_key == "Cấu trúc '... ngay'" else ""
+                print(f"    - {label}{term_note} {hint}")
+                if jp_p:
+                    print(f"      Gốc JP  : \"{jp_p}\"")
+                if vi_p:
+                    print(f"      Dịch VI : \"{vi_p}\"")
+            print()
+
+    has_any_warning = bool(priority_warnings or context_groups)
+    if not errors and not has_any_warning:
         print("✅ [SUCCESS] 0 lỗi cơ học, 0 cảnh báo song ngữ.")
         print("=" * 80)
         return True

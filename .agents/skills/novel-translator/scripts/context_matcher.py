@@ -19,11 +19,11 @@ from pathlib import Path
 
 # Nạp module trap_scanner cùng thư mục
 try:
-    from trap_scanner import matching_source_lines, scan_chapter_traps, snippet_around_phrase
+    from trap_scanner import find_phrase_positions, matching_source_lines, scan_chapter_traps, snippet_around_phrase
 except ImportError:
     script_dir = Path(__file__).resolve().parent
     sys.path.insert(0, str(script_dir))
-    from trap_scanner import matching_source_lines, scan_chapter_traps, snippet_around_phrase
+    from trap_scanner import find_phrase_positions, matching_source_lines, scan_chapter_traps, snippet_around_phrase
 
 
 # Các từ chung chung, danh từ chung tránh bắt nhầm khi cắt ngắn
@@ -53,9 +53,9 @@ def bold_cell(value: str) -> str:
     return f"**{text}**"
 
 
-def source_cell(matches) -> str:
+def source_cell(matches, use_trap_filter: bool = False) -> str:
     return "<br>".join(
-        f"Dòng {line_no} `{phrase}` — {snippet_around_phrase(line, phrase).replace('|', '&#124;')}"
+        f"Dòng {line_no} `{phrase}` — {snippet_around_phrase(line, phrase, use_trap_filter=use_trap_filter).replace('|', '&#124;')}"
         for line_no, phrase, line in matches
     )
 
@@ -138,7 +138,14 @@ def detect_style_nuances(jp_text: str):
     nuances = []
 
     # 1. Phát hiện câu niệm chú ma pháp (Mục 7)
-    chant_patterns = [r'[x✕✖×]', r'[A-Za-z]{3,}\s+[A-Za-z]{3,}', r'詠唱', r'呪文', r'Vaara', r'Retoe', r'Torika']
+    chant_patterns = [
+        r'[✕✖×]{2,}(?!ちゃん|さん|くん)',
+        r'[✕✖×][\u30a0-\u30ffA-Za-z0-9][✕✖×]',
+        r'[アイウエオァィゥェォ]゛',
+        r'(?:火よ|凍れ|凍る投げ槍|撃て|沸き立て|君よ)[\u30a0-\u30ff・゛×]+',
+        r'[A-Za-z]{2,}[\u30a0-\u30ff]{2,}\s+[A-Za-z]{2,}',
+        r'ヴァア?ラー|ジン・?ガ|ガルー?ガ|デーニッ|レトェ|Vaara|Jin Ga|Retoe|Torika|Garuga',
+    ]
     has_chant = any(re.search(p, jp_text) for p in chant_patterns)
     if has_chant:
         nuances.append({
@@ -199,8 +206,9 @@ def detect_style_nuances(jp_text: str):
         })
 
     # 5. Phát hiện kính ngữ & hậu tố danh xưng tiếng Nhật (Mục 9.2 style-guide.md)
-    honorific_patterns = [r'魔女様', r'青の魔女さん', r'[\u4e00-\u9faf\u3040-\u30ff]+(?:様|さん|ちゃん|くん|先生|どの)']
-    has_honorifics = any(re.search(p, jp_text) for p in honorific_patterns)
+    has_honorifics = bool(find_phrase_positions(jp_text, "様")) or bool(
+        re.search(r'[\u4e00-\u9faf\u3040-\u30ff]+(?:さん|ちゃん|くん|先生|どの)', jp_text)
+    )
     if has_honorifics:
         nuances.append({
             "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
@@ -286,6 +294,7 @@ def match_context(jp_text: str, workspace_root: Path):
     char_rows = parse_markdown_table(chars_file)
     found_chars = []
     found_char_names = set()
+    partial_char_names = set()
     jp_lines = jp_text.splitlines()
 
     for item in char_rows:
@@ -322,6 +331,8 @@ def match_context(jp_text: str, workspace_root: Path):
         })
         if not needs_review:
             found_char_names.update(name.casefold() for name in names + declared_names(cols[1]))
+        else:
+            partial_char_names.update(name.casefold() for name in names + declared_names(cols[1]))
 
     # Tự động nạp MC
     if char_rows:
@@ -344,6 +355,7 @@ def match_context(jp_text: str, workspace_root: Path):
     # 2. Quét ma trận xưng hô (Relationships)
     rel_rows = parse_markdown_table(rels_file)
     found_rels = []
+    all_char_names = found_char_names | partial_char_names
 
     for item in rel_rows:
         cols = item["cols"]
@@ -352,11 +364,9 @@ def match_context(jp_text: str, workspace_root: Path):
         speaker_a = cols[0]
         speaker_b = cols[1]
 
+        is_narration = "tự thuật" in speaker_b.lower() or "độc giả" in speaker_b.lower()
         a_match = is_character_relevant(speaker_a, found_char_names)
-        b_match = is_character_relevant(speaker_b, found_char_names)
-
-        if "tự thuật" in speaker_b.lower() or "độc giả" in speaker_b.lower():
-            b_match = True
+        b_match = is_narration or is_character_relevant(speaker_b, found_char_names)
 
         if a_match and b_match:
             found_rels.append({
@@ -364,8 +374,21 @@ def match_context(jp_text: str, workspace_root: Path):
                 "speaker_b": cols[1],
                 "pronoun_a": cols[2],
                 "pronoun_b": cols[3],
-                "note": cols[4] if len(cols) > 4 else ""
+                "note": cols[4] if len(cols) > 4 else "",
+                "needs_review": False,
             })
+        elif partial_char_names:
+            a_any = is_character_relevant(speaker_a, all_char_names)
+            b_any = is_narration or is_character_relevant(speaker_b, all_char_names)
+            if a_any and b_any:
+                found_rels.append({
+                    "speaker_a": cols[0],
+                    "speaker_b": cols[1],
+                    "pronoun_a": cols[2],
+                    "pronoun_b": cols[3],
+                    "note": cols[4] if len(cols) > 4 else "",
+                    "needs_review": True,
+                })
 
     # 3. Quét thuật ngữ (Glossary)
     gloss_rows = parse_markdown_table(gloss_file)
@@ -392,10 +415,10 @@ def match_context(jp_text: str, workspace_root: Path):
     # 4. Quét bẫy từ cấm thực tế có trong chương (Anti-AI Traps)
     found_traps = scan_chapter_traps(jp_text, guide_file)
     for trap in found_traps:
-        matches = matching_source_lines(jp_lines, trap["matched_variants"])
+        matches = matching_source_lines(jp_lines, trap["matched_variants"], use_trap_filter=True)
         # Ưu tiên vị trí của cụm ghi ở đầu hàng khi rút gọn các biến thể.
         matches.sort(key=lambda match: match[1] != trap["primary_jp"])
-        trap["source"] = source_cell(matches[:3])
+        trap["source"] = source_cell(matches[:3], use_trap_filter=True)
 
     nuances = detect_style_nuances(jp_text)
     return found_chars, found_rels, found_terms, found_traps, nuances
@@ -458,15 +481,24 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
     out.append("")
 
     # 2. Xưng hô
-    out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(rels)} cặp quan hệ)")
-    out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn rồi tra riêng quan hệ nếu cần.")
-    if rels:
+    confirmed_rels = [r for r in rels if not r.get("needs_review")]
+    partial_rels = [r for r in rels if r.get("needs_review")]
+    out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(confirmed_rels)} cặp quan hệ)")
+    out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn trước khi dùng bảng 2.1 bên dưới.")
+    if confirmed_rels:
         out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
         out.append("|---|---|---|---|---|")
-        for r in rels:
+        for r in confirmed_rels:
             out.append(f"| {r['speaker_a']} | {r['speaker_b']} | {bold_cell(r['pronoun_a'])} | {bold_cell(r['pronoun_b'])} | {r['note']} |")
     else:
-        out.append("*Không có tương tác đối thoại đặc thù giữa các nhân vật.*")
+        out.append("*Không có tương tác đối thoại đặc thù giữa các nhân vật khớp chính xác.*")
+    if partial_rels:
+        out.append("")
+        out.append(f"### 2.1. Quan Hệ Gợi Ý Từ Nhân Vật Khớp Một Phần ({len(partial_rels)} cặp — cần rà)")
+        out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
+        out.append("|---|---|---|---|---|")
+        for r in partial_rels:
+            out.append(f"| {r['speaker_a']} | {r['speaker_b']} | {bold_cell(r['pronoun_a'])} | {bold_cell(r['pronoun_b'])} | {r['note']} |")
     out.append("")
 
     # 3. Thuật ngữ
@@ -483,13 +515,15 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
 
     # 4. Bẫy từ cấm thực tế phát hiện trong chương (kèm cột Lý do & Sắc thái)
     out.append(f"## 4. Bẫy Dịch Máy & Nâng Cấp Từ Vựng Phát Hiện Trong Chương ({len(traps)} bẫy)")
-    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm. Bảng liệt kê toàn bộ nhóm bẫy phát hiện trong chương và tối đa ba trích đoạn JP ngắn quanh cụm khớp. Chọn cách dịch cho vị trí đang xét. Chạy `trap_scanner.py` để xem toàn bộ các dòng JP khớp đầy đủ.")
+    out.append("> Chọn số bẫy theo ngưỡng tiền kiểm. Khi điền `preflight.json`, dùng đúng cụm khớp ghi cạnh `Dòng <số>` (hoặc biến thể có mặt nguyên văn trên dòng đó) cho `jp_phrase` và số dòng cho `jp_start_line`. Chạy `trap_scanner.py` để xem toàn bộ các dòng JP khớp đầy đủ.")
     if traps:
         out.append("| Từ gốc (JP) | Lượt khớp | Dòng nguồn | Lối dịch cần rà | Gợi ý tiếng Việt | Lý do & Sắc thái cốt lõi | Nguồn tham chiếu |")
         out.append("|---|---|---|---|---|---|---|")
         for t in traps:
             note_display = t['note'] if t['note'] else "Bảo toàn câu chữ mộc mạc theo cẩm nang."
-            out.append(f"| `{t['primary_jp']}` | {t['occurrences']} | {t['source']} | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
+            variants = t.get("matched_variants") or [t["primary_jp"]]
+            jp_col = " / ".join(f"`{v}`" for v in variants) if len(variants) > 1 else f"`{t['primary_jp']}`"
+            out.append(f"| {jp_col} | {t['occurrences']} | {t['source']} | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
     else:
         out.append("*Không có kết quả scanner. Có thể để danh sách bẫy trong tiền kiểm rỗng.*")
     out.append("")
@@ -528,7 +562,7 @@ def format_markdown_report(chapter_name: str, chars, rels, terms, traps, nuances
         ("Mục 5", "Quy Chuẩn Định Danh, Ngoặc 『』, 「」 & Thoại Nhiều Đoạn", "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ khi là bổ ngữ thường); thoại nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn cuối."),
         ("Mục 6", "Từ Tượng Thanh & Phiên Âm Biểu Cảm", "Chỉ dùng khi bản gốc thực sự có từ tượng thanh; giữ phiên âm biểu cảm quen thuộc (Chậc, Ara, Kukuh...)."),
         ("Mục 7", "Quy Chuẩn Niệm Chú Ma Pháp", "Nghĩa tiếng Việt đặt ở BÊN NGOÀI; ma pháp ngữ cổ / Katakana / ký tự niệm chú đặt BÊN TRONG ngoặc đơn (...)."),
-        ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chọn từ đúng tầng sắc thái, dùng thuật ngữ thông dụng khi chính xác và tránh Hán-Việt cổ hoặc tối nghĩa."),
+        ("Mục 8", "Chính Sách Chuyển Ngữ Thuật Ngữ (Diction Policy)", "Chọn từ đúng tầng sắc thái; chỉ dùng Hán-Việt thông dụng cho thuật ngữ Fantasy; bỏ ruby/furigana lặp trong văn xuôi; tránh Hán-Việt cổ/tối nghĩa."),
         ("Mục 9", "Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật", "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei cho cả tên và danh hiệu; cấm dịch '様' thành 'đại nhân'."),
         ("Mục 10", "Quy Chuẩn Tên Nhân Vật (Naming Policy)", "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji."),
     ]

@@ -99,6 +99,7 @@
 | 投影魔法 | **Ma pháp chiếu ảnh** | Ma pháp hỗ trợ | Ma pháp tạo ảo ảnh hoặc phóng chiếu hình ảnh quy mô lớn lên bầu trời (như lá cờ Hoa Kỳ trên mây). |
 | 凍結気流 (ダウンバースト) | **Luồng khí đóng băng Downburst** | Ma pháp băng | Ma pháp băng hội tụ bắn ngang của Lam Phù Thủy, đóng băng và thổi bay mọi thứ trên đường bắn. |
 | 治癒魔法 | **Ma pháp trị liệu** | Ma pháp hồi phục | Ma pháp hồi phục của Thánh nữ Rushe đến từ Thành quốc Vatican; tiêu hao ma lực lớn (17K/80K/4200K) và chứa âm không thể phát âm, bậc thấp nhất đã được Ohinata Kei phát triển Niệm Chú Đường Vòng. |
+| 無詠唱魔法 | **Ma pháp không cần niệm chú** | Hệ thống ma pháp | Ma pháp kích hoạt trực tiếp qua mạch ma lực mà không cần đọc lời niệm chú, lần đầu tiên người bình thường thi triển được nhờ Trượng Ma Vương Thử Nghiệm Reficul. |
 
 ---
 
@@ -181,6 +182,7 @@
 | スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 | 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
+| 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 
 ---
 
@@ -204,10 +206,11 @@
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 | 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
 | 竜炉グレムリン | **Gremlin Lò Phản Ứng Rồng** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |
-| 弾力グレムリン | **Gremlin đàn hồi** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, vẫn dùng làm vật dẫn kích hoạt ma pháp được nhưng mềm dẻo như cao su. |
+| 弾力グレムリン / 弾力性グレムリン | **Gremlin đàn hồi** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, vẫn dùng làm vật dẫn kích hoạt ma pháp được nhưng mềm dẻo như cao su. |
 | 磁性反応グレムリン | **Gremlin phản ứng từ tính** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, thoạt nhìn giống Gremlin thường nhưng mất chức năng làm vật kích hoạt ma pháp khi đưa nam châm lại gần. |
 | 高強度グレムリン | **Gremlin độ bền cao** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương có độ cứng giảm đi nhưng bù lại độ bền tăng lên; cảm giác điêu khắc khá gần với mồi nhử của Tri Chu Phù Thủy. |
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
+| 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 
 ---
 
@@ -377,6 +380,7 @@
 | 新円 / 旧円 | **yên mới / yên cũ** | Tiền tệ | Hệ thống tiền tệ tái phát hành sau thảm họa Gremlin với tỷ giá 1 yên mới bằng 10 yên cũ. |
 | シローレーカー | **Shirorekha** | Ngôn ngữ học | Đường thẳng nằm ngang nối liền các ký tự trong câu của chữ Devanagari, cũng xuất hiện trong hệ ký tự ma pháp. |
 | 魔力回復薬 (Maryoku Kaifukuyaku) | **Thuốc hồi phục ma lực** | Dược phẩm | Loại thuốc giúp hồi phục ma lực tuy tác dụng phụ nặng nhưng Tokyo đã có được. |
+| リバースエンジニアリング | **Kỹ thuật đảo ngược** | Kỹ thuật | Quá trình tháo rời và phân tích Gremlin Ma Vương để rút ra nguyên lý, công nghệ áp dụng vào chế tác trượng phép. |
 
 ---
 

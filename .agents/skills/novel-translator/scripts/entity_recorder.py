@@ -65,6 +65,7 @@ def add_character(workspace: Path, jp: str, vi: str, role: str) -> bool:
             cols = [c.strip() for c in line.split("|")[1:-1]]
             if cols and (jp.strip() in cols[0] or vi.strip().lower() == cols[1].strip().lower()):
                 print(f"⚠️ [WARN] Nhân vật '{jp} / {vi}' đã tồn tại trong bảng!")
+                print(f"   👉 Đã có: {line.strip()}")
                 return True
 
     # Tìm vị trí kết thúc bảng nhân vật (dòng '|' cuối cùng)
@@ -107,6 +108,7 @@ def add_relationship(workspace: Path, speaker_a: str, speaker_b: str, pronoun_a:
             cols = [c.strip() for c in line.split("|")[1:-1]]
             if len(cols) >= 2 and speaker_a.strip().lower() == cols[0].lower() and speaker_b.strip().lower() == cols[1].lower():
                 print(f"⚠️ [WARN] Quan hệ giữa '{speaker_a}' và '{speaker_b}' đã tồn tại trong bảng!")
+                print(f"   👉 Đã có: {line.strip()}")
                 return True
 
     # Tìm vị trí kết thúc bảng quan hệ
@@ -167,6 +169,7 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
             cols = [c.strip() for c in line.split("|")[1:-1]]
             if cols and (jp.strip() in cols[0] or vi.strip().lower() == cols[1].strip().lower().replace("*", "")):
                 print(f"⚠️ [WARN] Thuật ngữ '{jp} / {vi}' đã tồn tại trong glossary!")
+                print(f"   👉 Đã có: {line.strip()}")
                 return True
 
     # Tìm vị trí của target_header và bảng tương ứng
@@ -202,6 +205,18 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     return True
 
 
+def _extract_character_aliases(cols: list[str]) -> set[str]:
+    """Tách các tên/bí danh chuẩn từ một dòng trong characters.md để liên kết sang relationships.md."""
+    aliases = set()
+    generic_skip = {"tôi", "nhân vật chính", "俺", "私", "nhân vật"}
+    for col in cols[:2]:
+        for part in re.split(r'[/()（）【】\[\]「」『』,，、;；]', col):
+            cleaned = part.strip(" *").lower()
+            if len(cleaned) >= 2 and cleaned not in generic_skip:
+                aliases.add(cleaned)
+    return aliases
+
+
 def search_entities(workspace: Path, query: str) -> bool:
     """
     Tra cứu nhanh một từ khóa (tiếng Nhật hoặc tiếng Việt) trên cả 3 cơ sở dữ liệu:
@@ -215,6 +230,7 @@ def search_entities(workspace: Path, query: str) -> bool:
     q_lower = query_str.lower()
     ref_dir = workspace / ".agents" / "references"
     total_found = 0
+    linked_aliases = set()
 
     print("=" * 80)
     print(f"🔍 KẾT QUẢ TRA CỨU CƠ SỞ DỮ LIỆU THỰC THỂ: '{query_str}'")
@@ -232,6 +248,7 @@ def search_entities(workspace: Path, query: str) -> bool:
                     vi = cols[1] if len(cols) > 1 else ""
                     role = cols[2] if len(cols) > 2 else ""
                     char_matches.append(f"  • {jp:<20} ➔ {vi:<30} | {role}")
+                    linked_aliases.update(_extract_character_aliases(cols))
 
         if char_matches:
             print(f"\n👤 [NHÂN VẬT - characters.md] ({len(char_matches)} kết quả):")
@@ -239,14 +256,20 @@ def search_entities(workspace: Path, query: str) -> bool:
                 print(m)
             total_found += len(char_matches)
 
-    # 2. Tìm trong relationships.md
+    # 2. Tìm trong relationships.md (trực tiếp hoặc qua liên kết tên chuẩn từ characters.md)
     rels_file = ref_dir / "relationships.md"
     if rels_file.exists():
         rel_matches = []
+        used_linked = set()
         for line in rels_file.read_text(encoding="utf-8").splitlines():
             if line.strip().startswith("|") and not line.strip().startswith("|---") and not "Người nói" in line:
                 cols = [c.strip() for c in line.split("|")[1:-1]]
-                if any(q_lower in c.lower() for c in cols):
+                direct_hit = any(q_lower in c.lower() for c in cols)
+                speaker_pair = " ".join(cols[:2]).lower()
+                alias_hits = [al for al in linked_aliases if al in speaker_pair]
+                if direct_hit or alias_hits:
+                    if not direct_hit:
+                        used_linked.update(alias_hits)
                     spk_a = cols[0] if len(cols) > 0 else ""
                     spk_b = cols[1] if len(cols) > 1 else ""
                     p_a = cols[2] if len(cols) > 2 else ""
@@ -255,7 +278,8 @@ def search_entities(workspace: Path, query: str) -> bool:
                     rel_matches.append(f"  • {spk_a} ➔ {spk_b}: xưng {p_a}, gọi {p_b} | {note}")
 
         if rel_matches:
-            print(f"\n🤝 [XƯNG HÔ - relationships.md] ({len(rel_matches)} kết quả):")
+            link_note = f" (kèm liên kết tên chuẩn từ characters.md: {', '.join(sorted(used_linked))})" if used_linked else ""
+            print(f"\n🤝 [XƯNG HÔ - relationships.md] ({len(rel_matches)} kết quả){link_note}:")
             for m in rel_matches:
                 print(m)
             total_found += len(rel_matches)

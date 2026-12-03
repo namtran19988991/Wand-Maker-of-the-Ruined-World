@@ -158,6 +158,13 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 | `故障` / `不具合` | *toang, hỏng bét, tịt* | **trục trặc, hỏng hóc, lỗi** | Giữ đúng sắc thái khách quan của mô tả thiết bị/cơ chế. |
 | `非常に` / `大変` (trong trần thuật/giải thích) | *cực gắt, vãi, hết nước chấm* | **rất, đáng kể** | Tuyệt đối tránh lạm dụng tiếng lóng mạng khi gốc chỉ là phó từ mức độ trung tính. |
 
+### 5. Xử Lý Furigana / Ruby Ghép Liền Trong Nguồn Web Novel
+Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) vào sau Kanji hoặc từ ngoại lai (ví dụ: `銃杖ガン・ワンド`, `賢者の杖ワイズ・ワンド`, `試作プロト魔王サタン杖ワンドレフィクル`, `魔法杖職人ワンドメーカー`, `ルシファーLucifer`, `巨神きょじん殺し`).
+- **Trong văn xuôi và hội thoại:** Bỏ phần chú âm lặp lại và chỉ dịch nghĩa/tên chính nhất quán theo tiền lệ dự án (`súng trượng`, `Trượng Hiền Giả`, `Trượng Ma Vương Thử Nghiệm Reficul`, `thợ rèn trượng phép`, `Lucifer`, `Diệt Cự Thần`); không dịch lặp cả hai vế hay ghép nguyên chuỗi chú âm vào tên tiếng Việt.
+- **Ngoại lệ ẩn ý/chơi chữ:** Nếu ruby mang nghĩa khác hẳn Kanji để tạo sắc thái chơi chữ có tác động trực tiếp đến mạch hiểu, chọn nghĩa phù hợp ngữ cảnh nhất (tránh tự chèn chú thích dài dòng).
+- **Phân biệt với câu niệm chú ma pháp (Mục 7):** Không áp dụng quy tắc bỏ ruby cho câu niệm chú có ma pháp ngữ cổ (vẫn giữ định dạng `Nghĩa (Ma pháp ngữ)` theo Mục 7).
+- **Trong `glossary.md`:** Có thể ghi kèm ruby trong ngoặc đơn ở cột tên gốc JP để hỗ trợ tra cứu (như `賢者の杖 (ワイズ・ワンド)`), còn cột dịch chuẩn VI vẫn ghi tên gọn dùng trong chương (`Trượng Hiền Giả`).
+
 ---
 
 ## 9. Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật (Pronouns & Honorifics Policy)

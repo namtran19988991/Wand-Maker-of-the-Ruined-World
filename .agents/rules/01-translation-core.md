@@ -25,7 +25,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Giữ nguyên ngôi kể**: Giữ chính xác ngôi kể (ngôi thứ nhất, ngôi thứ ba, điểm nhìn trần thuật) như bản gốc.
 - **Giữ nguyên cấu trúc văn bản**:
   - Giữ nguyên sự phân chia đoạn văn. Các đoạn văn bản cách nhau **một dòng trống**.
-  - Các đoạn chuyển cảnh, đổi bối cảnh hoặc dấu ngắt mang ý nghĩa phân cách trong nguyên tác được quy chuẩn hóa bằng: `* * *`
+  - Chỉ chuẩn hóa bằng `* * *` khi nguyên tác có **dấu ký hiệu phân cách hiển minh** (như `***`, `―――`, `◇`, `◆`, `＊　＊　＊`...). Khi nguyên tác chỉ dùng nhiều dòng trống liên tiếp (ví dụ 2–3 dòng trống trong web novel) để ngắt nhịp hoặc chuyển cảnh mà không có ký hiệu, giữ phân đoạn bằng **một dòng trống** thông thường và **không** tự chèn `* * *` để tránh lệch số đoạn khi căn chỉnh bằng `aligner.py`.
 - **Không chèn giải thích/bình luận**: Tuyệt đối không tự ý thêm các lời bình, chú thích của AI hay lời giải thích vào trong mạch truyện.
 
 ---
@@ -37,6 +37,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Dấu gạch ngang**. Dùng dấu phẩy, dấu chấm hoặc chấm lửng để thể hiện nhịp và chỗ ngắt của nguyên tác. Các ký tự “—”, “―”, “–” trong file chương là lỗi định dạng.
 - **Suy nghĩ hoặc độc thoại nội tâm**: Bắt buộc đặt trong dấu ngoặc đơn `()` (không lồng dấu ngoặc kép bên trong).
 - **Dấu `『』` định danh, thoại nhiều đoạn & Từ tượng thanh**: Tuân thủ nghiêm ngặt cẩm nang tại `.agents/references/style-guide.md`.
+- **Furigana / Ruby ghép liền trong nguồn web novel:** Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi và chỉ dịch tên/nghĩa chính nhất quán (phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn; chi tiết xem `style-guide.md` Mục 8.5).
 
 ---
 

@@ -1,0 +1,450 @@
+{
+  "chapter": "83",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (01-translation-core.md & Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Ngữ khí kéo dài (`〜`/`～`): đổi sang dấu `~` ASCII (`À~`, `Ồ~`). Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "83　想いを噛みしめる",
+      "vi_text": "# Chương 83: Ngẫm Nghĩ Về Tấm Lòng"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "これは自慢なのだが、俺は器用だ。\n\nそしてこれは自慢じゃないが、俺は鈍い。\n\n俺は自分の器用さを誇りに思っているし、人生で人付き合いを徹底的に避けてきたがゆえの小学生並の社交能力だって恥じてはいない。\n\n会話の中ですれ違いを起こした事に数日経ってから気付き、しまったやってしまった！　と思う事はあれど、別に頑張って改善しようとも思わない。昔親に荒療治として無理やり社交ダンス教室に入れさせられ、三日でストレスのあまり倒れて痙攣を起こし病院に入る事になったりしたし。\n\n俺は俺のままでいるのが俺にとって一番良いのだ。",
+      "vi_text": "Đây là chuyện đáng tự hào, tôi rất khéo tay.\n\nVà đây là chuyện không đáng tự hào, tôi rất chậm hiểu.\n\nTôi tự hào về sự khéo tay của mình, và cũng không thấy xấu hổ gì về khả năng giao tiếp ngang học sinh tiểu học do suốt đời triệt để né tránh chuyện giao du với người khác.\n\nDù thỉnh thoảng phải vài ngày sau tôi mới nhận ra mình vừa nói trật nhịp trong cuộc trò chuyện rồi thầm kêu \"Chết dở, hỏng rồi!\", nhưng tôi cũng không cố gắng sửa làm gì. Hồi xưa bố mẹ từng áp dụng liệu pháp sốc, ép tôi đi học lớp khiêu vũ giao tiếp, kết quả là mới được ba ngày tôi đã căng thẳng quá độ đến mức ngất xỉu, co giật rồi phải nhập viện.\n\nTôi cứ sống đúng với con người mình là tốt nhất cho bản thân rồi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "しかし、今年のバレンタインデーにヒヨリから手作りチョコレートを受け取った時、俺はカスみたいな己の社交能力を振り絞ってチョコレートの意味を深く考えた。考えざるをえなかった。\n\nだって、これはおかしい。\n\nヒヨリは親友だ。世界が崩壊する前だったら、俺だってバレンタインデーに友チョコぐらい贈った。チョコ美味しいし。スーパーやコンビニの棚にズラリと並んでいればついつい買いたくもなる。\n\nだが、今は世界が崩れ去った後だ。前時代に製造されたチョコレートはとっくの昔に消費し尽くされた。\n\n今チョコを手に入れようと思ったら、アメリカの蒸気船頼りのか細い海外交易路を頼り、目ン玉飛び出るような金と、個人的な趣味の頼みを聞いてくれるような強く太いツテを使って、原料のカカオを入手する必要がある。",
+      "vi_text": "Tuy nhiên, vào ngày Lễ Tình Nhân năm nay, khi nhận được socola tự làm từ tay Hiyori, tôi đã vắt kiệt chút khả năng giao tiếp như rác của mình để suy nghĩ thật sâu về ý nghĩa của món socola đó. Không thể không suy nghĩ được.\n\nBởi vì chuyện này bất thường quá.\n\nHiyori là bạn thân. Nếu là trước khi thế giới sụp đổ, ngay cả tôi cũng từng tặng socola bạn bè vào ngày Lễ Tình Nhân. Socola ngon mà. Thấy bày hàng loạt trên kệ siêu thị hay cửa hàng tiện lợi là tự nhiên cũng muốn mua.\n\nNhưng bây giờ là thời kỳ sau khi thế giới đã sụp đổ. Socola sản xuất từ thời đại trước đã bị tiêu thụ sạch sẽ từ lâu rồi.\n\nBây giờ mà muốn có socola, thì phải nhờ vào tuyến giao thương hải ngoại mong manh phụ thuộc tàu hơi nước của Mỹ, bỏ ra số tiền đắt lòi mắt cùng một mối quan hệ cực kỳ vững chắc chịu nghe lời nhờ vả mang tính sở thích cá nhân để kiếm cho được nguyên liệu cacao."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "チョコレートは高級品の中の高級品。簡単に手に入るシロモノではない。\n\n現に東京ではチョコレートを贈る文化が死滅し、代わりにクッキーや色付き団子を贈るようになっているという。時流に適応した当然の変遷だ。\n\nところが、ヒヨリはチョコレートを贈ってきた。\n\nアホみたいな金と時間と労力を使い、俺のためにハート形のチョコレートを作ってくれた。\n\nいくらなんでもこれが友チョコや義理チョコというのは有り得ない。たかが季節行事の贈り物に力が入り過ぎだ。",
+      "vi_text": "Socola là thứ xa xỉ phẩm của xa xỉ phẩm. Không phải món đồ có thể dễ dàng kiếm được.\n\nThực tế là ở Tokyo, văn hóa tặng socola đã mai một, nghe nói đã chuyển sang tặng bánh quy và bánh dango màu thay thế. Một sự chuyển biến tất nhiên để thích nghi với thời thế.\n\nẤy thế mà, Hiyori lại tặng socola.\n\nCô ấy bỏ ra số tiền, thời gian và công sức điên rồ, làm ra món socola hình trái tim cho tôi.\n\nDù có nghĩ thế nào thì đây cũng không thể là socola bạn bè hay socola nghĩa vụ được. Dồn quá nhiều tâm huyết cho một món quà dịp lễ theo mùa rồi."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "これはおかしい。俺の壊滅したコミュ力でも読み取れる、明白な事実だった。\n\nでは、ヒヨリのチョコレートは何を意味しているのか？\n\n俺は漫画や小説のバレンタインイベントシーンを読み込み、事例を分析し、チョコレートの意味を読み解いた。\n\n結果分かったのは、どうやら「告白」を意味しているらしい、という事だった。\n\nもちろん、漫画も小説もフィクションだ。フィクションと現実を混同するほど俺の頭は変じゃない。",
+      "vi_text": "Chuyện này bất thường. Đó là sự thật hiển nhiên mà ngay cả khả năng giao tiếp thảm hại của tôi cũng đọc ra được.\n\nVậy thì, socola của Hiyori có ý nghĩa gì?\n\nTôi đọc ngấu nghiến các cảnh sự kiện Lễ Tình Nhân trong manga và tiểu thuyết, phân tích các trường hợp, rồi giải mã ý nghĩa của socola.\n\nKết quả tìm ra là, dường như nó mang ý nghĩa \"tỏ tình\".\n\nTất nhiên, manga hay tiểu thuyết đều là hư cấu. Đầu óc tôi chưa đến mức lẫn lộn giữa hư cấu với thực tế."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "昔テレビで時々みたバレンタインカップル特集も疑わしい。テレビが真実の一部を切り取り捻じ曲げて報道する事が多々ある事ぐらい知っている。\n\nだが数多の情報が全て口を揃えて「それ、告白だよ」と言っている。\n\n俺は判断に困り、俺の一億倍のコミュニケーション能力を持つ光の陽キャ代表スーパーガール、大日向慧教授を自宅にお招きし、チョコレートを見せ、事情を説明し、御意見を窺った。\n\n「――――という訳で、俺はこれが告白なんじゃないかと疑ってる。教授はどう思う？」\n\n質問すると、ニッコニコで話を聞いていたオコジョはウキウキした様子で言った。",
+      "vi_text": "Mấy chuyên mục cặp đôi Lễ Tình Nhân thỉnh thoảng thấy trên tivi hồi xưa cũng đáng ngờ. Tôi thừa biết tivi hay cắt ghép một phần sự thật rồi bóp méo đi để đưa tin mà.\n\nNhưng vô số nguồn thông tin đều đồng thanh nói \"Cái đó là tỏ tình đấy\".\n\nTôi lúng túng không biết phân xử thế nào, bèn mời người đại diện cho phe hướng quang siêu đẳng sở hữu khả năng giao tiếp gấp một trăm triệu lần tôi, Giáo sư Ohinata Kei, tới nhà chơi, cho em ấy xem socola, giải thích đầu đuôi sự tình rồi xin ý kiến.\n\n\"...Tình hình là như thế đấy, nên tôi đang nghi ngờ không biết đây có phải là tỏ tình không. Giáo sư thấy sao?\"\n\nVừa dứt câu hỏi, chú chồn tuyết nãy giờ vẫn cười tươi rói lắng nghe liền hớn hở cất tiếng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「お答えする前に、大利さんの気持ちを聞かせて下さい。チョコレートを貰ってどう思いました？」\n\n「嬉しかった」\n\n「それはチョコレートだからですか？　青さんから貰ったからですか？」\n\n「え。うーん……両方……？」\n\n話が見えない。しかしたぶんこれは問診のようなものだろう。",
+      "vi_text": "\"Trước khi trả lời, xin hãy cho em biết cảm xúc của Oori-san đã. Anh thấy thế nào khi nhận được socola?\"\n\n\"Tôi thấy vui.\"\n\n\"Là vì đó là socola ạ? Hay vì nhận được từ chị Lam ạ?\"\n\n\"Hở. Ừm... cả hai...?\"\n\nKhông hiểu mạch câu chuyện đi đâu. Nhưng chắc đây giống như kiểu hỏi thăm khám bệnh vậy."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "姿勢を正し問われるがまま答えると、オコジョは少し考えて言った。\n\n「ふむ。ちょっとそのチョコレートを貸して下さい。いいですか？　ありがとうございます。\n\nいきなりですけど、今日がバレンタインデーだと思って下さい。はい、私がチョコレートを持ってここに来ました。どうぞ、大利さん。バレンタインチョコです」\n\n「おー、ありがとう」\n\n「どういたしまして。はい、ここで今の気持ちと、青さんから貰った時の気持ちを思い出して比べてみて下さい」",
+      "vi_text": "Tôi chỉnh lại tư thế, hỏi gì đáp nấy, chú chồn tuyết suy nghĩ một chút rồi nói.\n\n\"Hừm. Cho em mượn chỗ socola đó một lát nhé. Được không ạ? Em cảm ơn.\n\nHơi đột ngột một chút, nhưng hãy coi như hôm nay là ngày Lễ Tình Nhân đi ạ. Vâng, em cầm socola tới đây. Xin mời Oori-san. Socola Lễ Tình Nhân đây ạ.\"\n\n\"Ồ, cảm ơn em.\"\n\n\"Không có gì ạ. Nào, bây giờ anh hãy thử nhớ lại và so sánh cảm giác lúc này với cảm giác lúc nhận từ chị Lam xem.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「…………ん？　なんか……ん？　同じ物貰ったんだよなあ。でもなんか……こう、ヒヨリに貰った時は胸のこのあたりがソワッてした記憶がある。教授のは普通に嬉しい」\n\n俺が答えると、教授はますますニッコリした。\n\nそれから教授は実例を交えつつ、一時間もかけて俺に一般的な人間の感性やコミュニケーション、特定の条件下でのやりとりが持つ意味について懇切丁寧なレクチャーをしてくれた。\n\n分かりやすいが濃密な講義を終えた教授は、授業の締めくくりとして俺に最終問題を出した。\n\n「では大利さん。以上の事を踏まえて考えてみてください。青さんから貰ったチョコレートの意味は？」",
+      "vi_text": "\"......Hửm? Sao thấy... hửm? Cùng là nhận một món đồ giống nhau mà nhỉ. Nhưng mà sao ta... kiểu như, lúc nhận từ Hiyori thì tôi nhớ chỗ ngực này có cảm giác xao xuyến lạ. Còn của Giáo sư thì thấy vui bình thường.\"\n\nNghe tôi trả lời, Giáo sư càng cười tươi hơn nữa.\n\nSau đó, Giáo sư vừa lồng ghép ví dụ thực tế, vừa dành hẳn một tiếng đồng hồ để giảng giải tận tình cặn kẽ cho tôi về cảm nhận thông thường của con người, cách giao tiếp, và ý nghĩa của việc trao đổi qua lại trong những điều kiện nhất định.\n\nKết thúc bài giảng dễ hiểu nhưng cô đọng, Giáo sư đưa ra cho tôi câu hỏi cuối cùng để tổng kết buổi học.\n\n\"Vậy Oori-san. Dựa trên những điều vừa rồi, anh hãy thử suy nghĩ xem. Ý nghĩa của món socola nhận từ chị Lam là gì?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「こ、告白……？」\n\n大日向教授は俺の答えに夢中で前脚をてしてし叩き、拍手喝采を送ってくれた。\n\nやったぜ。でもその拍手って正解って意味？　拍手だけじゃ分かんねぇよ。\n\n「いや、どうなんだよ結局。告白なのか？　違うのか？　正解教えてくれ」\n\n「いいえ、教えられません。正解を知っているのは青さんだけです。正解を本人に直接聞きたいですか？」",
+      "vi_text": "\"Tỏ, tỏ tình...?\"\n\nNghe câu trả lời của tôi, Giáo sư Ohinata hào hứng đập hai chân trước lẹp bẹp, vỗ tay tán thưởng nhiệt liệt.\n\nTuyệt vời. Nhưng tràng pháo tay đó nghĩa là trả lời đúng à? Chỉ vỗ tay không thì sao tôi biết được chứ.\n\n\"Khoan đã, rốt cuộc là sao? Là tỏ tình? Hay không phải? Nói cho tôi biết đáp án đúng đi.\"\n\n\"Không, em không nói được đâu ạ. Người biết đáp án đúng chỉ có mỗi chị Lam thôi. Anh có muốn hỏi thẳng đáp án từ chính người trong cuộc không?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「いやっ、それは……！　なんかダメだ。恥ずかしい」\n\n「そうですよね？　そうなるんですよ。それが恋愛感情というものなんです。これが告白だと思ったのなら、物でも言葉でも大丈夫ですから、何か気持ちを返してあげて下さい。そうしなければならないからではなく、そうしたいと思ったなら」\n\n「うーん……」\n\n腕組みをして悩む。プレゼント返しか。そうだよなぁ。\n\n「『これは告白なのか？』と聞くのも大利さんなら仕方ないと思いますが、ちょっとオススメできないです。キャッチボールでいうと、相手が投げてくれたボールを掴んで、歩いて近づいて手渡しして返すようなものです。あんまりスマートじゃないですよね」",
+      "vi_text": "\"Á, chuyện đó thì...! Nghe sao sao ấy. Xấu hổ lắm.\"\n\n\"Đúng không ạ? Sẽ thành ra thế đấy. Cái đó gọi là tình cảm nam nữ đấy ạ. Nếu anh đã nghĩ đây là lời tỏ tình, thì đồ vật hay lời nói đều được, hãy đáp lại tình cảm cho chị ấy đi. Không phải vì bắt buộc phải làm thế, mà là nếu anh muốn làm thế.\"\n\n\"Ừm...\"\n\nTôi khoanh tay đăm chiêu suy nghĩ. Tặng quà đáp lễ à. Đúng rồi nhỉ.\n\n\"Nếu là Oori-san thì chuyện hỏi thẳng 'Đây có phải lời tỏ tình không?' cũng dễ hiểu thôi, nhưng em không khuyên làm thế đâu. Ví như chơi ném bóng vậy, giống như bắt lấy quả bóng đối phương ném tới rồi đi bộ lại gần đưa tận tay trả lại. Không được khéo léo cho lắm nhỉ.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「ああ、なんか空気読めよって感じだよな」\n\n「！？　分かりますか？　素晴らしい成長です！　もう言う事はありません。こういうのはですね、私がああしろこうしろと言うのはダメなんです。アドバイスはしますけど、最後は大利さんが自分で考えて、自分の気持ちで行動しないと。頑張って下さいね」\n\nオコジョは悩む俺の肩を叩いて激励し、軽やかな足取りで帰って行った。\n\n本当に質問に答えるためだけに来てくれたオコジョに大感謝。\n\nしかし、うーん。困った事になった。もしこれで告白じゃなかったら、告白だと思い込んで返事する俺はピエロだぞ。",
+      "vi_text": "\"À, kiểu như vô duyên không biết đọc bầu không khí ấy hả.\"\n\n\"!? Anh hiểu được rồi ạ? Tiến bộ vượt bậc luôn! Em không còn gì để nói nữa rồi. Chuyện này ấy mà, em không thể bảo anh phải làm thế này thế kia được. Em có thể đưa ra lời khuyên, nhưng cuối cùng Oori-san vẫn phải tự mình suy nghĩ và hành động theo cảm xúc của bản thân. Anh cố lên nhé.\"\n\nChú chồn tuyết vỗ vai khích lệ tôi đang ngồi vò đầu bứt tai, rồi nhẹ bước ra về.\n\nThật sự cảm ơn chú chồn tuyết hết lòng vì đã lặn lội tới đây chỉ để giải đáp thắc mắc cho tôi.\n\nNhưng mà, ừm. Rắc rối to rồi đây. Nếu lỡ đây không phải tỏ tình, thì cái thằng tưởng bở là tỏ tình rồi đi đáp lễ như tôi đúng là tên hề luôn đấy."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "……いや、そうか。だから世の恋愛漫画の主人公たちは告白だの付き合うだのなんだので一生モジモジしてるのか。相手の気持ち分かんないもんな。なるほどね。\n\n大日向教授に介護してもらってやっと恋愛Lv1になった（と思う）俺に、ヒヨリのバレンタインチョコへのお返しは難問だ。\n\nこれ「気持ちは受け取った、付き合おう」とか答えたら男女交際始まるのか？　未知の領域過ぎる。小舟の乗り方を覚えていきなりバミューダトライアングルに突っ込んだら遭難しちゃうだろ！\n\nとりあえず、俺はヒヨリのチョコは告白なんだと思う。\n\n告白されて嬉しい。知らん人に好きと言われても鳥肌が立つし、蜘蛛の魔女や教授に好きと言われてもまあまあ、って感じだが、ヒヨリに好きだと言われたと思うとあったかフワフワした気持ちになって嬉しい。",
+      "vi_text": "...À không, ra là thế. Thảo nào các nhân vật chính trong manga tình cảm trên đời suốt ngày cứ lúng ta lúng túng chuyện tỏ tình với hẹn hò. Tại có biết lòng dạ đối phương thế nào đâu. Ra vậy.\n\nVới một kẻ vừa được Giáo sư Ohinata dìu dắt mới lên nổi Tình Yêu Lv1 (chắc thế) như tôi, việc đáp lễ món socola Lễ Tình Nhân của Hiyori quả là một bài toán khó.\n\nKiểu này mà trả lời \"Tôi đã nhận tấm lòng của cô, mình hẹn hò đi\" thì thành ra bắt đầu yêu đương nam nữ luôn à? Đúng là vùng đất quá xa lạ. Mới học được cách chèo xuồng mà lao thẳng vào Tam giác Bermuda thì đắm tàu chắc luôn!\n\nTạm thời, tôi cho rằng socola của Hiyori là lời tỏ tình.\n\nĐược tỏ tình nên tôi thấy vui. Nếu bị người lạ nói thích thì tôi nổi cả da gà, còn nếu Tri Chu Phù Thủy hay Giáo sư nói thích thì cũng thấy bình thường thôi, nhưng cứ nghĩ đến chuyện được Hiyori nói thích là lòng tôi lại ấm áp bồng bềnh thấy vui."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "……なんか小学生の恋愛みたいだな。我ながら。でも浮気だの不倫だの二股だのをするのが大人の恋愛なら、俺は一生小学生でいいや。\n\n教授は「気持ちを返してあげて下さい」と言った。\n\nチョコで返すのは物理的に相当厳しいので、俺にできる返し方をしよう。\n\nつまり、魔法杖だ。俺にできる最高の返し方は杖だから。\n\nいつものキュアノスのアップグレードは、いったん回収して、機能向上させて突き返すだけだった。",
+      "vi_text": "...Cảm giác cứ như tình yêu học sinh tiểu học ấy nhỉ. Tự tôi cũng thấy thế. Nhưng nếu ngoại tình, bất chính hay bắt cá hai tay mới là tình yêu của người lớn, thì tôi thà làm học sinh tiểu học suốt đời còn hơn.\n\nGiáo sư đã bảo \"hãy đáp lại tình cảm cho chị ấy đi\".\n\nĐáp lễ bằng socola thì xét về mặt vật lý là bất khả thi, nên tôi sẽ đáp lễ theo cách mà mình làm được.\n\nTức là trượng ma pháp. Bởi cách đáp lễ tuyệt vời nhất tôi có thể làm chính là cây trượng.\n\nNhững lần nâng cấp Kyanos thông thường, tôi chỉ thu hồi lại, cải thiện tính năng rồi trả lại thôi."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "今度は気持ちを込めて返そう。\n\n告白の先について考えていると内臓がぞわぞわして頭がおかしくなりそうになる。とりあえず杖作って気持ちを返す！　これでヒヨリの告白の件に関してはひとまずヨシとしよう。\n\nそうと決まれば善は急げ。俺は早速キュアノス改良のための図面を引きにかかった。\n\n今回のアップグレードでは試作魔王杖レフィクルによって得られた知見を元に、無詠唱機構を拡張。魔力コントロールによる魔力回路の自由デザイン空間を確保する。今まで樹脂を充填していた多層構造の隙間空間を無詠唱機構で埋める設計思想だ。\n\nこれはもちろん理論に基づいているのだが、どちらかというと幾何学パズルに近い。限られた種類と数の幾何学パーツを使い、一つの大きな立体幾何学図形を作りなさい、という問題をやっているようなものだ。理論が完璧には理解できないので、幾何学方面からの推論で理論の虫食いを埋めて解決している。",
+      "vi_text": "Lần này hãy gửi gắm tấm lòng vào đó rồi trao lại cho cô ấy.\n\nCứ nghĩ đến chuyện sau khi tỏ tình là lục phủ ngũ tạng tôi lại nôn nao như sắp phát điên lên được. Trước mắt cứ làm trượng để đáp lại tấm lòng đã! Coi như chuyện Hiyori tỏ tình tạm thời chốt thế là ổn.\n\nĐã quyết thì phải làm ngay kẻo nguội. Tôi lập tức bắt tay vào vẽ bản thiết kế để cải tiến Kyanos.\n\nTrong lần nâng cấp này, dựa trên những hiểu biết thu được từ Trượng Ma Vương Thử Nghiệm Reficul, tôi mở rộng cơ cấu không cần niệm chú. Đảm bảo không gian thiết kế tự do cho mạch ma lực thông qua việc kiểm soát ma lực. Ý tưởng thiết kế là lấp đầy phần khoảng trống trong cấu trúc nhiều tầng trước nay vẫn đổ nhựa bằng cơ cấu không cần niệm chú.\n\nTất nhiên việc này vẫn dựa trên lý thuyết, nhưng nói đúng hơn thì nó giống trò ghép hình học. Cứ như đang giải bài toán: hãy dùng số lượng và chủng loại linh kiện hình học có hạn để tạo thành một hình khối không gian lớn vậy. Vì không thể hiểu hoàn toàn lý thuyết, nên tôi đành dùng suy luận từ góc độ hình học để lấp vào những chỗ khuyết của lý thuyết mà giải quyết."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "この無詠唱魔法拡張機構が正常に作動すれば、ヒヨリは魔力コントロールによってキュアノスのコアの回路を逐次組み替え、多様なオリジナル無詠唱魔法をその場その場で構築発動できるようになるはずだ。\n\n魔王杖の無詠唱機構性能が「１＋１ができるよ！」だとするなら、キュアノスは「二桁までの四則計算ができるよ！」ぐらいの違いがある。\n\nもちろん、相当複雑な魔力操作を要求されるはずだから、慣れるまでに苦労するだろう。\n\n望む効果の魔法を発動できるようになるまで、途方もない試行錯誤が必要だろう。\n\nだが魔力操作がズバ抜けて上手いヒヨリならきっと使いこなせる。",
+      "vi_text": "Nếu cơ cấu mở rộng ma pháp không cần niệm chú này hoạt động bình thường, Hiyori hẳn sẽ có thể dùng khả năng kiểm soát ma lực để tái cấu trúc từng bước mạch của lõi Kyanos, từ đó tự tạo và kích hoạt đủ loại ma pháp không cần niệm chú nguyên bản ngay tại chỗ.\n\nNếu ví hiệu năng cơ cấu không cần niệm chú của Trượng Ma Vương là \"làm được phép tính 1 + 1!\", thì Kyanos phải ở tầm \"làm được bốn phép tính cộng trừ nhân chia đến hai chữ số!\".\n\nTất nhiên nó đòi hỏi thao tác ma lực phức tạp hơn nhiều, nên chắc chắn sẽ vất vả mới quen được.\n\nĐể kích hoạt được ma pháp mang hiệu quả như mong muốn, hẳn sẽ phải trải qua vô số lần thử nghiệm và sai sót.\n\nNhưng nếu là Hiyori, người có khả năng kiểm soát ma lực xuất sắc vượt trội, thì nhất định cô ấy sẽ làm chủ được."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "キュアノスはヒヨリにしか使いこなせない、ヒヨリのためのヒヨリ専用の杖だ。\n\n俺が六年も昔から改良を繰り返している我が子のような杖なのだから、ヒヨリ以外に使われるのは嫌だ。常に最強の杖であって欲しいし、ヒヨリに持っていて欲しい。\n\n図面を引いたら何度も見返し、不備が無いか確認する。\n\n本当ならダブルチェックやトリプルチェックをしたいところだが、現状、俺以外に魔法杖の無詠唱魔法機構を理解できている人がいない。\n\n一応クヴァント教授にはメモ書きや分解パーツの現品を渡しているのだが、メモ書きはそもそも俺が自分にだけ分かるように書いた物なので、解読に難儀しているらしい。大日向教授を通じて送られてきた質問状がどっさり溜まっている。すまんね。",
+      "vi_text": "Kyanos là cây trượng chỉ có Hiyori mới dùng thành thạo nổi, cây trượng của Hiyori và dành riêng cho Hiyori.\n\nNó giống như đứa con mà tôi đã lặp đi lặp lại việc cải tiến suốt sáu năm nay, nên tôi không muốn nó bị bất kỳ ai ngoài Hiyori sử dụng. Tôi muốn nó mãi là cây trượng mạnh nhất, và muốn Hiyori luôn giữ nó bên mình.\n\nVẽ xong bản thiết kế, tôi xem đi xem lại nhiều lần để kiểm tra xem có sai sót gì không.\n\nĐúng ra là muốn kiểm tra chéo hai lần, ba lần cho chắc, nhưng hiện tại ngoài tôi ra không có ai hiểu được cơ cấu ma pháp không cần niệm chú của trượng ma pháp cả.\n\nTôi cũng có gửi giấy ghi chú cùng hiện vật linh kiện tháo rời cho Giáo sư Quant rồi, nhưng đống ghi chú đó ngay từ đầu vốn là tôi viết cho mỗi mình tôi hiểu, nên hình như ông ấy rất chật vật trong việc giải mã. Thư hỏi thăm gửi qua Giáo sư Ohinata đã chất thành một chồng dày cộp rồi. Xin lỗi nhé."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "でも俺としてはクヴァント教授にレクチャーするために手紙の返信をする時間があったら、キュアノス改良や分解に労力を費やしたい。\n\n何しろ分解解析をしている俺本人も魔王グレムリンの全貌が分かっていない。質問状には「そんなの俺が知りたいよ」という内容も多い。\n\nキュアノスを改良し。\n\n分解を終わらせ。\n\nクヴァント教授への質問に答え。",
+      "vi_text": "Nhưng với tôi, nếu có thời gian viết thư trả lời để giảng bài cho Giáo sư Quant thì tôi thà dồn công sức vào việc cải tiến Kyanos và tháo rời tiếp còn hơn.\n\nNói gì thì nói, ngay cả bản thân tôi, người đang trực tiếp tháo rời phân tích, cũng chưa nắm rõ toàn bộ về Gremlin Ma Vương. Trong đống thư hỏi cũng có nhiều câu mà chính tôi còn muốn kêu \"Mấy cái đó tôi mới là người muốn biết ấy\".\n\nCải tiến Kyanos.\n\nHoàn tất việc tháo rời.\n\nTrả lời câu hỏi cho Giáo sư Quant."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "技術再現や原理究明に取り掛かる。\n\nこういう順番で進めていきたい。\n\n俺は図面に基づき必要な全てのパーツを用意してから、ヒヨリを呼んでキュアノスを預かった。\n\nそしてコア内部の隙間に充填していた樹脂を取り除き、代わりに曲がり針と専用の極細ピンセットを使いパーツを入れ、内部で組み立てていく。さながらボトルシップLv100だ。\n\nしかし部品の大きさが１～３mmと大きいので、特に手こずる事もなくサクサク組み立てていく。部品数が多いので時間がかかったが、アップグレード作業は全て合わせて半日で終わった。",
+      "vi_text": "Bắt tay vào tái hiện công nghệ và nghiên cứu nguyên lý.\n\nTôi muốn tiến hành theo đúng trình tự như thế.\n\nSau khi chuẩn bị đầy đủ mọi linh kiện cần thiết dựa trên bản thiết kế, tôi gọi Hiyori sang để nhận giữ Kyanos.\n\nRồi tôi loại bỏ lớp nhựa đổ trong các khe hở bên trong lõi, thay vào đó dùng kim cong và nhíp siêu mảnh chuyên dụng để đưa từng linh kiện vào lắp ráp bên trong. Chẳng khác nào làm mô hình thuyền trong chai Lv100.\n\nTuy nhiên kích thước linh kiện khá lớn, tầm 1 đến 3mm, nên tôi không gặp khó khăn gì mà cứ thế lắp ráp thoăn thoắt. Vì số lượng linh kiện nhiều nên hơi tốn thời gian, nhưng toàn bộ công đoạn nâng cấp tính chung cũng chỉ mất nửa ngày là xong."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "工房の作業台に置いた何度目かの改良を済ませ鎮座するキュアノスを前に考える。\n\nフム。あとはこれに気持ちを込めて、ヒヨリに返せばいい。\n\n俺はしばらく考えた後、自分の胸に手をあて、気持ちを込め、スッとキュアノスにあてて気持ちを封入した。\n\nよし。たぶんこれで気持ちこもったはず。\n\nヒヨリの手料理を食べたり、プレゼントをもらったり、肩くっつけられたりする時に感じるあのフワフワ感と同じものをキュアノスに込めた。",
+      "vi_text": "Tôi nhìn Kyanos sau khi hoàn tất lần cải tiến thứ bao nhiêu không rõ đang nằm ngay ngắn trên bàn làm việc trong xưởng, vừa nhìn vừa nghĩ.\n\nHừm. Giờ chỉ cần gửi gắm tấm lòng vào đây rồi trả lại cho Hiyori là xong.\n\nTôi suy nghĩ một lúc, rồi đặt tay lên ngực mình, dồn tấm lòng vào đó, sau đó áp nhẹ lên Kyanos để phong ấn tấm lòng vào bên trong.\n\nĐược rồi. Chắc thế này là tấm lòng đã được gửi gắm rồi đấy.\n\nTôi đã truyền vào Kyanos đúng cái cảm giác lâng lâng bồng bềnh mà tôi vẫn thấy mỗi khi ăn món Hiyori tự tay nấu, nhận quà từ cô ấy hay được cô ấy tựa vai vào."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "これで合ってるんだよな……？　「気持ちのこもったプレゼント」とか「愛情のこもった料理」という格言があるぐらいだ。「気持ち」はエンチャント可能な概念のはず。\n\n俺はスキルが未熟すぎて気持ちをちゃんと込められたか判別する能力が無いが、ヒヨリは俺に気持ちを伝えられるハイレベルな使い手だし、俺がキュアノスに込めた気持ちは苦も無く判別してくれるだろう。\n\n名付けて「竜炉彫七層型青魔杖キュアノス　～大利賢師の気持ちを添えて～」だ。\n\nヒヨリが気に入ってくれると良いのだが。\n\n居間で仮面を布で磨きながら手持無沙汰に待っていたヒヨリは、俺がキュアノスを持っていくとサッと仮面をつけ立ち上がった。",
+      "vi_text": "Làm thế này đúng rồi nhỉ...? Trên đời chẳng có câu \"món quà chứa đựng tấm lòng\" hay \"món ăn chứa đựng tình yêu thương\" đó sao. \"Tấm lòng\" chắc chắn là một khái niệm có thể cường hóa vào đồ vật được.\n\nKỹ năng của tôi còn quá non kém nên không có khả năng phân biệt xem mình đã dồn tấm lòng vào đàng hoàng hay chưa, nhưng Hiyori là người sử dụng trình độ cao từng truyền đạt được tấm lòng tới tôi, nên chắc chắn cô ấy sẽ dễ dàng nhận ra tấm lòng tôi gửi gắm vào Kyanos thôi.\n\nĐặt tên cho nó là \"Lam Ma Trượng Kyanos Kiểu Bảy Tầng Khắc Lò Rồng ~Kèm theo tấm lòng của Oori Kenshi~\".\n\nMong là Hiyori sẽ thích.\n\nHiyori đang ngồi ngoài phòng khách lấy khăn lau mặt nạ chờ đợi trong lúc rảnh tay, vừa thấy tôi mang Kyanos ra liền đeo phắt mặt nạ lên rồi đứng dậy."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "「できたか」\n\n「ああ。持ってみてくれ。コアを中心に柄も少し弄ったけど、全体のバランスに変化はないはず」\n\nキュアノスを受け取ったヒヨリは軽く振り回して旋風を起こし、頷いた。\n\n「良い感じだ。これは何が変わったんだ？　コアの部分に魔力の……なんというか……なんだこれは？　魔力の吹き込み口のようなモノを感じるが」\n\n「あ、そんなとこまで分かるのか。じゃあ話早いな。今まで通りの詠唱魔法もそのまま使えるけど、無詠唱魔法を使う時はそこから魔力を注いでくれ。",
+      "vi_text": "\"Xong rồi à.\"\n\n\"Ừ. Cô cầm thử xem. Tôi có chỉnh sửa một chút ở cán trượng lấy lõi làm trung tâm, nhưng độ cân bằng tổng thể hẳn là không thay đổi đâu.\"\n\nNhận lấy Kyanos, Hiyori vung nhẹ một đường tạo ra luồng gió xoáy, rồi gật đầu.\n\n\"Cảm giác rất tốt. Có gì thay đổi thế? Ở phần lõi tôi cảm nhận được thứ gì đó như... nói sao nhỉ... cái gì đây? Cảm giác như có một miệng tiếp nhận để thổi ma lực vào vậy.\"\n\n\"À, cô cảm nhận được tới mức đó luôn à. Vậy thì dễ nói rồi. Cô vẫn có thể dùng ma pháp niệm chú như trước nay, nhưng khi dùng ma pháp không cần niệm chú thì hãy rót ma lực vào từ chỗ đó."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "今回は前に見せた俺の試作魔王杖レフィクルの無詠唱機構の発展システムを組み込んだ。\n\n要するにだな、これは電卓みたいなもんだ。電卓だけじゃ意味がない。でもヒヨリが数字を適切に入力すれば、適切な答えを返してくれる。魔力コントロールでコアに適切に魔力を注いで入力すれば、適切な魔法を出力できるんだ」\n\n「ほう……」\n\n「デフォルトの回路配置は一番単純な黒いビームにしてある。説明するより試した方が分かりやすいと思う」\n\n俺とヒヨリは連れ立って裏庭に出た。",
+      "vi_text": "Lần này tôi đã tích hợp hệ thống phát triển từ cơ cấu không cần niệm chú của cây Trượng Ma Vương Thử Nghiệm Reficul lần trước cho cô xem đấy.\n\nNói ngắn gọn thì nó giống cái máy tính bỏ túi vậy. Chỉ có mỗi cái máy tính thì không có ý nghĩa gì. Nhưng nếu Hiyori nhập các con số phù hợp, nó sẽ trả về đáp án phù hợp. Nếu cô kiểm soát ma lực để rót và nhập ma lực vào lõi một cách phù hợp, nó sẽ xuất ra được ma pháp phù hợp.\"\n\n\"Ồ...\"\n\n\"Cấu hình mạch mặc định tôi để sẵn là tia sáng màu đen đơn giản nhất. Thử trực tiếp chắc dễ hiểu hơn là ngồi giải thích đấy.\"\n\nTôi và Hiyori cùng nhau đi ra sân sau."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "火蜥蜴たちが遊びっぱなしで散らかした焦げた鉄製オモチャが転がっていたので片付け、俺は過保護にもヒヨリが唱えた防御魔法の中に囲われ万が一にも流れ弾ならぬ流れ魔法が飛ばないように護られつつ試運転を見学した。\n\nまず、構えられたキュアノスから無言のまま黒いビームが飛び出した。俺が試作魔法杖で撃ったよりも遥かに強い威力で木の枝にぶら下げた的を真っ二つにする。\n\nそれから今度は標的をフヨウが生成した高強度樹皮鎧を被せた案山子に替え、凄まじい連射速度でボコボコにし始めた。\n\nや、やべぇ。黒いビームが秒間10発ぐらい出てる。まるでちょっとした機関銃だ。\n\n数百発のビームを吐き出し案山子をボロボロにしたヒヨリは、撃つのをやめてしばらく動きを止める。",
+      "vi_text": "Thấy đám đồ chơi bằng sắt cháy xém mà bọn kỳ giông lửa chơi xong vứt bừa bãi đang lăn lóc trên sân, tôi bèn dọn dẹp gọn gàng. Xong xuôi, tôi được bao bọc trong ma pháp phòng hộ do Hiyori quá mức bảo bọc niệm sẵn để đề phòng nhỡ có luồng ma pháp lạc nào bay tới, vừa được bảo vệ vừa đứng xem buổi bắn thử.\n\nĐầu tiên, từ cây Kyanos đang giơ ra, một tia sáng màu đen không lời niệm chú phóng vút đi. Nó chém đôi tấm bia treo trên cành cây với uy lực mạnh hơn hẳn hồi tôi bắn bằng cây trượng ma pháp thử nghiệm.\n\nTiếp đó, cô ấy đổi mục tiêu sang con bù nhìn được bọc lớp giáp vỏ cây cường độ cao do Fuyou tạo ra, rồi bắt đầu nã đạn liên thanh với tốc độ kinh hoàng làm nó tơi bời.\n\nÁ, nguy hiểm thật. Tia sáng màu đen phóng ra tầm 10 phát mỗi giây. Trông cứ như một khẩu súng máy cỡ nhỏ vậy.\n\nSau khi bắn ra hàng trăm tia sáng khiến con bù nhìn rách bươm, Hiyori ngừng bắn và đứng bất động một lát."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "たっぷり三分は静止したヒヨリは、キュアノスから白く重そうな煙を垂れ流し地面に霜を立たせてから首を横に振り試運転を終了した。\n\n防御魔法が解かれ、拍手を送る。\n\n「すげぇな、もう使いこなしてんじゃん。魔法陣並の連射できてるし、なんかオリジナル魔法使ったろ」\n\n「いや、連射はこの杖を持った魔女か魔法使いなら誰でもできるだろう。北の魔女の射撃魔法基幹呪文より操作性が悪いし、消費が重いのに威力も低い。無言で連射できるのは強みだが……あと、冷気の煙は魔力を垂れ流しているのとほぼ変わらない。使いこなすまでにはかなりかかりそうだ」\n\n「ふーん。そんなもんか。で、どうだった」",
+      "vi_text": "Đứng yên đúng ba phút đồng hồ, Hiyori để làn khói trắng trông có vẻ nặng nề rủ xuống từ Kyanos làm mặt đất đóng một lớp sương giá rồi lắc đầu kết thúc buổi bắn thử.\n\nMa pháp phòng hộ được giải trừ, tôi vỗ tay tán thưởng.\n\n\"Đỉnh thật đấy, mới đó mà cô đã dùng thành thạo rồi kìa. Bắn liên thanh ngang ngửa ma pháp trận luôn, hình như còn dùng cả ma pháp nguyên bản nào đó nữa đúng không?\"\n\n\"Không, chỉ cần là phù thủy hay pháp sư cầm cây trượng này thì ai cũng bắn liên thanh được thôi. Khả năng điều khiển kém hơn Thần chú then chốt của ma pháp xạ kích của Phù Thủy Phương Bắc, tiêu hao lại nặng mà uy lực cũng thấp. Việc bắn liên thanh không cần niệm chú đúng là điểm mạnh nhưng... ngoài ra, làn khói lạnh kia gần như không khác nào để rò rỉ ma lực cả. Xem ra phải mất khá nhiều thời gian mới dùng thành thạo được.\"\n\n\"Hừm. Vậy à. Thế, thấy thế nào?\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "「良い性能だ。気に入った」\n\nヒヨリは率直に褒めてくれたが、なんか違う気がする。\n\nうーん？　聞き方間違えたか？\n\n「今回は気持ち込めて作ったんだけど。どうだ」\n\n「ああ。丁寧な仕上がりだと思う。いつもありがとう。嬉しいよ」",
+      "vi_text": "\"Hiệu năng tốt đấy. Tôi rất thích.\"\n\nHiyori thẳng thắn khen ngợi, nhưng tôi cứ thấy thiếu thiếu gì đó.\n\nỪm? Mình hỏi sai cách rồi à?\n\n\"Lần này tôi có dồn tấm lòng vào khi chế tạo đấy. Cô thấy sao?\"\n\n\"Ừ. Tôi thấy được hoàn thiện rất tỉ mỉ. Cảm ơn anh như mọi khi nhé. Tôi rất vui.\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "礼を言われてほんわかした気持ちになる。\n\n俺がエンチャントした気持ちが伝わってるのかよく分からんが、まあこれでいいや。\n\nヒヨリの告白は受け取ったし、返事も返した。ヨシ！\n\nお付き合いはもうちょい人間関係の機微を理解してからという事で一つよろしく。\n\n「いいって事よ。ヒヨリにはいつも世話になってるしこれぐらいはな。あと六周年記念って事で」",
+      "vi_text": "Được cảm ơn khiến lòng tôi thấy ấm áp nhẹ nhàng.\n\nDù không rõ tấm lòng tôi cường hóa vào đó có truyền tới cô ấy không, nhưng thôi thế cũng được.\n\nTôi đã nhận lời tỏ tình của Hiyori, và cũng gửi lời đáp lại rồi. Tốt!\n\nCòn chuyện hẹn hò thì xin khất đến khi tôi hiểu thêm chút ít về sự tinh tế trong các mối quan hệ giữa người với người đã nhé.\n\n\"Không có gì đâu. Tôi lúc nào cũng được Hiyori giúp đỡ mà, chừng này có đáng gì. Với cả coi như kỷ niệm sáu năm luôn.\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "「……ん？　何がだ？　グレムリン災害からは七年だし、もう一週間ぐらい過ぎているが」\n\n「は？　お前何言ってんの？　俺が初めてヒヨリと会ったのが六年前の今日だろ」\n\nわざわざ記念日に合わせて完成させたのに、ヒヨリは気付いていなかったらしい。\n\n俺が勘違いを訂正すると、ヒヨリは一瞬言葉を理解できなかったかのように固まり、それから大袈裟にのけぞり仮面越しでも伝わってくるぐらい驚愕した。\n\n「大利お前、記念日の概念を……！？　どうした急に。びっくりしたぞ、まるで普通の感性の人間みたいな事を言い出すじゃないか。というか日付を覚えていたのか」",
+      "vi_text": "\"...Hửm? Kỷ niệm gì cơ? Từ thảm họa Gremlin tới giờ là bảy năm rồi, mà cũng qua một tuần rồi còn gì.\"\n\n\"Hả? Cô nói gì thế? Ngày tôi gặp Hiyori lần đầu tiên chẳng phải là đúng ngày hôm nay sáu năm trước sao.\"\n\nRõ ràng tôi đã cố tình căn đúng ngày kỷ niệm để hoàn thành, thế mà hình như Hiyori không hề nhận ra.\n\nKhi tôi đính chính lại sự nhầm lẫn đó, Hiyori sững người lại một thoáng như chưa kịp hiểu lời tôi nói, rồi ngả người ra sau một cách khoa trương, kinh ngạc đến mức dù qua lớp mặt nạ vẫn thấy rõ.\n\n\"Oori, anh... biết tới khái niệm ngày kỷ niệm luôn à!? Sao đột nhiên lại thế. Làm tôi giật cả mình, tự dưng nói ra những lời như người có cảm xúc bình thường thế chứ. Mà anh nhớ cả ngày tháng luôn sao?\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "「そりゃ覚えてるだろ。殺されかかったんだから。もう気にしてないけど」\n\n「う゛あ゛っ！　そ、そのー、あの頃は私もピリピリしていて……」\n\nびっくりしたり萎れたり忙しいヒヨリに笑ってしまう。\n\nお互い出会って六年で様変わりしたもんだ。六年前の俺に「今殺そうとしてきた女と一緒に過ごすのが楽しくなる」と言っても信じなかっただろう。ヒヨリも「青梅を離れ、オコジョを溺愛して、今殺そうとした男にバレンタインチョコを贈る」と言っても信じなかったに違いない。\n\n六年でこの変わりようなのだから、もう六年経てばどうなるのか想像もつかない。",
+      "vi_text": "\"Thì đương nhiên phải nhớ chứ. Suýt bị giết mà lại. Dù giờ tôi không để bụng nữa rồi.\"\n\n\"Ư á! Ch, chuyện đó thì... hồi đó tôi cũng đang căng thẳng quá...\"\n\nThấy Hiyori hết giật mình lại ỉu xìu bận rộn đủ kiểu, tôi không nhịn được mà bật cười.\n\nGặp nhau sáu năm mà cả hai đứa thay đổi hẳn. Nếu nói với tôi của sáu năm trước rằng \"Rồi cậu sẽ thấy vui khi ở bên người phụ nữ vừa định giết mình\", chắc chắn tôi không đời nào tin. Hiyori cũng vậy, nếu bảo cô ấy rằng \"Sau này cô sẽ rời Ome, cưng chiều một con chồn tuyết hết mực và tặng socola Valentine cho gã đàn ông mình vừa định giết\", hẳn cô ấy cũng không thể tin nổi.\n\nChỉ sáu năm mà đã thay đổi đến mức này, không biết thêm sáu năm nữa thì sẽ ra sao đây, thật không tưởng tượng nổi."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291
+      ],
+      "jp_text": "もしかしたら……もしかしたら、六年後にはヒヨリとキスぐらいはしてしまうのかも知れない！\n\nヒエーッ！　想像しただけで照れるぜ。\n\n俺はキスの想像だけでパニックを起こしそうになるのに、世の中のカップルや夫婦はチューよりもっとすんごい事をしているんだから恐れ入る。繁殖活動ってスゲー。俺には真似できる気がしない。\n\nま、でも真似する必要なんて無いし。俺は俺のペースでヒヨリともっと仲良くなっていこう。\n\nとりあえず今は俺の得意な料理ではなく、ヒヨリの好きな料理を食わせてやりたい気分だ。食の好みを聞くところからかな。",
+      "vi_text": "Biết đâu chừng... biết đâu chừng, sáu năm sau tôi với Hiyori lại hôn nhau cũng nên!\n\nÁi chà! Mới nghĩ thôi mà đã thấy ngượng chín mặt rồi.\n\nTôi chỉ mới tưởng tượng chuyện hôn thôi mà đã sắp hoảng loạn tới nơi, thế mà các cặp đôi hay vợ chồng ngoài đời còn làm những chuyện ghê gớm hơn cả hôn nữa, thật đáng nể. Hoạt động sinh sản đỉnh thật. Tôi không nghĩ mình bắt chước được đâu.\n\nMà thôi, cũng đâu cần thiết phải bắt chước. Tôi cứ đi theo nhịp độ của riêng mình mà thân thiết với Hiyori hơn nữa là được.\n\nTrước mắt thì lúc này tôi đang muốn làm cho cô ấy ăn món cô ấy thích, thay vì mấy món sở trường của tôi. Chắc phải bắt đầu từ việc hỏi xem khẩu vị của cô ấy thế nào nhỉ."
+    }
+  ]
+}

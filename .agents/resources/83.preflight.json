@@ -1,0 +1,141 @@
+{
+  "chapter": 83,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 140,
+      "ai_risk_escalation": "chẳng thể khuyến khích",
+      "mandatory_plain_vietnamese": "không thể khuyến khích (hoặc: không khuyên làm thế)",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "という",
+      "jp_start_line": 32,
+      "ai_risk_escalation": "thay đổi mạnh lắm / tặng nhiều lắm",
+      "mandatory_plain_vietnamese": "nghe nói đã chuyển sang tặng bánh quy và bánh dango màu (câu trần thuật khách quan, không thêm từ cảm thán)",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "だし",
+      "jp_start_line": 268,
+      "ai_risk_escalation": "bậc cao lắm chứ bộ",
+      "mandatory_plain_vietnamese": "nên / lại là người sử dụng trình độ cao nữa, nên...",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "たら",
+      "jp_start_line": 22,
+      "ai_risk_escalation": "hễ trước khi thế giới sụp đổ",
+      "mandatory_plain_vietnamese": "nếu là trước khi thế giới sụp đổ",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "らしい",
+      "jp_start_line": 50,
+      "ai_risk_escalation": "đúng chuẩn lời tỏ tình",
+      "mandatory_plain_vietnamese": "có vẻ như mang nghĩa \"tỏ tình\"",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "と言って",
+      "jp_start_line": 58,
+      "ai_risk_escalation": "nói đoạn",
+      "mandatory_plain_vietnamese": "đều đồng thanh nói rằng",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "たち",
+      "jp_start_line": 156,
+      "ai_risk_escalation": "lũ nhân vật chính",
+      "mandatory_plain_vietnamese": "các nhân vật chính",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "syntactic_rhythm_locks": [
+    {
+      "jp_sentence": "会話の中ですれ違いを起こした事に数日経ってから気付き、しまったやってしまった！　と思う事はあれど、別に頑張って改善しようとも思わない。昔親に荒療治として無理やり社交ダンス教室に入れさせられ、三日でストレスのあまり倒れて痙攣を起こし病院に入る事になったりしたし。",
+      "jp_start_line": 10,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu JP có cụm định ngữ dài trước 事 và hai câu nối tiếp liệt kê trải nghiệm quá khứ. Chuyển danh từ hóa thành mệnh đề trực tiếp và giữ ngắt phẩy rõ ràng để không bị nặng nề kiểu nhánh trái.",
+      "locked_vietnamese": "Dù thỉnh thoảng phải vài ngày sau tôi mới nhận ra mình vừa nói trật nhịp trong cuộc trò chuyện rồi thầm kêu \"Chết dở, hỏng rồi!\", nhưng tôi cũng không cố gắng sửa làm gì. Hồi xưa bố mẹ từng áp dụng liệu pháp sốc, ép tôi đi học lớp khiêu vũ giao tiếp, kết quả là mới được ba ngày tôi đã căng thẳng quá độ đến mức ngất xỉu, co giật rồi phải nhập viện.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "jp_sentence": "今チョコを手に入れようと思ったら、アメリカの蒸気船頼りのか細い海外交易路を頼り、目ン玉飛び出るような金と、個人的な趣味の頼みを聞いてくれるような強く太いツテを使って、原料のカカオを入手する必要がある。",
+      "jp_start_line": 26,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Cụm định ngữ nhánh trái dài trước danh từ 交易路, 金, ツテ. Đảo danh từ lên trước phần bổ nghĩa để câu tiếng Việt xuôi tự nhiên mà vẫn giữ đủ cả 3 điều kiện (tuyến giao thương, tiền bạc, mối quan hệ).",
+      "locked_vietnamese": "Bây giờ mà muốn có socola, thì phải nhờ vào tuyến giao thương hải ngoại mong manh phụ thuộc tàu hơi nước của Mỹ, bỏ ra số tiền đắt lòi mắt cùng một mối quan hệ cực kỳ vững chắc chịu nghe lời nhờ vả mang tính sở thích cá nhân để kiếm cho được nguyên liệu cacao.",
+      "reference": "expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "jp_sentence": "「『これは告白なのか？』と聞くのも大利さんなら仕方ないと思いますが、ちょっとオススメできないです。キャッチボールでいうと、相手が投げてくれたボールを掴んで、歩いて近づいて手渡しして返すようなものです。あんまりスマートじゃないですよね」",
+      "jp_start_line": 140,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Nhịp câu JP rõ ràng, giữ nguyên cấu trúc nhận xét mở đầu, phép ví von ném bóng và câu hỏi chốt nhẹ nhàng của Giáo sư Ohinata.",
+      "locked_vietnamese": "\"Nếu là Oori-san thì chuyện hỏi thẳng 'Đây có phải lời tỏ tình không?' cũng dễ hiểu thôi, nhưng em không khuyên làm thế đâu. Ví như chơi ném bóng vậy, giống như bắt lấy quả bóng đối phương ném tới rồi đi bộ lại gần đưa tận tay trả lại. Không được khéo léo cho lắm nhỉ.\"",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "jp_sentence": "今回のアップグレードでは試作魔王杖レフィクルによって得られた知見を元に、無詠唱機構を拡張。魔力コントロールによる魔力回路の自由デザイン空間を確保する。今まで樹脂を充填していた多層構造の隙間空間を無詠唱機構で埋める設計思想だ。",
+      "jp_start_line": 194,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên cấu trúc 3 câu kỹ thuật ngắn gọn, tách bạch mục đích thiết kế và nguyên lý lấp đầy khoảng trống bằng cơ cấu không cần niệm chú.",
+      "locked_vietnamese": "Trong lần nâng cấp này, dựa trên những hiểu biết thu được từ Trượng Ma Vương Thử Nghiệm Reficul, tôi mở rộng cơ cấu không cần niệm chú. Đảm bảo không gian thiết kế tự do cho mạch ma lực thông qua việc kiểm soát ma lực. Ý tưởng thiết kế là lấp đầy phần khoảng trống trong cấu trúc nhiều tầng trước nay vẫn đổ nhựa bằng cơ cấu không cần niệm chú.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "jp_sentence": "火蜥蜴たちが遊びっぱなしで散らかした焦げた鉄製オモチャが転がっていたので片付け、俺は過保護にもヒヨリが唱えた防御魔法の中に囲われ万が一にも流れ弾ならぬ流れ魔法が飛ばないように護られつつ試運転を見学した。",
+      "jp_start_line": 308,
+      "lock_type": "special_structure_exception",
+      "syntax_rationale": "Câu JP nối dài bằng thể て và có cụm định ngữ bổ nghĩa dài cho 鉄製オモチャ và 防御魔法. Tách thành hai câu ở ranh giới giữa hành động dọn đồ chơi và việc đứng trong ma pháp phòng hộ xem bắn thử.",
+      "locked_vietnamese": "Thấy đám đồ chơi bằng sắt cháy xém mà bọn kỳ giông lửa chơi xong vứt bừa bãi đang lăn lóc trên sân, tôi bèn dọn dẹp gọn gàng. Xong xuôi, tôi được bao bọc trong ma pháp phòng hộ do Hiyori quá mức bảo bọc niệm sẵn để đề phòng nhỡ có luồng ma pháp lạc nào bay tới, vừa được bảo vệ vừa đứng xem buổi bắn thử.",
+      "reference": "expression-guide.md Mục 1.1 (Chuỗi thể て xâu chuỗi quá dài) & Mục 1.2"
+    },
+    {
+      "jp_sentence": "お互い出会って六年で様変わりしたもんだ。六年前の俺に「今殺そうとしてきた女と一緒に過ごすのが楽しくなる」と言っても信じなかっただろう。ヒヨリも「青梅を離れ、オコジョを溺愛して、今殺そうとした男にバレンタインチョコを贈る」と言っても信じなかったに違いない。",
+      "jp_start_line": 384,
+      "lock_type": "clause_parity_lock",
+      "syntax_rationale": "Giữ nguyên nhịp 3 câu đối xứng so sánh sự thay đổi của cả hai nhân vật sau 6 năm.",
+      "locked_vietnamese": "Gặp nhau sáu năm mà cả hai đứa thay đổi hẳn. Nếu nói với tôi của sáu năm trước rằng \"Rồi cậu sẽ thấy vui khi ở bên người phụ nữ vừa định giết mình\", chắc chắn tôi không đời nào tin. Hiyori cũng vậy, nếu bảo cô ấy rằng \"Sau này cô sẽ rời Ome, cưng chiều một con chồn tuyết hết mực và tặng socola Valentine cho gã đàn ông mình vừa định giết\", hẳn cô ấy cũng không thể tin nổi.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    }
+  ],
+  "key_sentences_drill": [
+    {
+      "jp_sentence": "会話の中ですれ違いを起こした事に数日経ってから気付き、しまったやってしまった！　と思う事はあれど、別に頑張って改善しようとも思わない。昔親に荒療治として無理やり社交ダンス教室に入れさせられ、三日でストレスのあまり倒れて痙攣を起こし病院に入る事になったりしたし。",
+      "jp_start_line": 10,
+      "semantic_completeness_check": "Đủ 100% ý: nhận ra sự trật nhịp sau vài ngày, tự nhủ hỏng rồi nhưng không cố sửa, kèm lý do quá khứ bị bố mẹ ép học khiêu vũ giao tiếp và nhập viện sau 3 ngày.",
+      "zero_padding_check": "Không thêm từ đệm hay giải thích ngoài ý gốc; giữ sắc thái tự sự bình thản.",
+      "plain_verb_check": "Dùng từ phổ thông (nhận ra, nói trật nhịp, liệu pháp sốc, ngất xỉu, co giật, nhập viện), tránh Hán-Việt nặng nề.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Dù thỉnh thoảng phải vài ngày sau tôi mới nhận ra mình vừa nói trật nhịp trong cuộc trò chuyện rồi thầm kêu \"Chết dở, hỏng rồi!\", nhưng tôi cũng không cố gắng sửa làm gì. Hồi xưa bố mẹ từng áp dụng liệu pháp sốc, ép tôi đi học lớp khiêu vũ giao tiếp, kết quả là mới được ba ngày tôi đã căng thẳng quá độ đến mức ngất xỉu, co giật rồi phải nhập viện.",
+      "reference": "expression-guide.md Mục 1.2"
+    },
+    {
+      "jp_sentence": "これはもちろん理論に基づいているのだが、どちらかというと幾何学パズルに近い。限られた種類と数の幾何学パーツを使い、一つの大きな立体幾何学図形を作りなさい、という問題をやっているようなものだ。理論が完璧には理解できないので、幾何学方面からの推論で理論の虫食いを埋めて解決している。",
+      "jp_start_line": 196,
+      "semantic_completeness_check": "Giữ trọn vẹn phép so sánh với bài toán xếp hình học không gian và cách Kenshi dùng suy luận hình học để bù đắp chỗ khuyết trong lý thuyết.",
+      "zero_padding_check": "Không thêm thán từ hay từ phóng đại; giữ nguyên câu hỏi bài toán trong văn kể.",
+      "plain_verb_check": "Dùng 'xếp hình học', 'lấp chỗ khuyết của lý thuyết', đúng tầng từ vựng giải thích kỹ thuật.",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "Tất nhiên việc này vẫn dựa trên lý thuyết, nhưng nói đúng hơn thì nó giống trò ghép hình học. Cứ như đang giải bài toán: hãy dùng số lượng và chủng loại linh kiện hình học có hạn để tạo thành một hình khối không gian lớn vậy. Vì không thể hiểu hoàn toàn lý thuyết, nên tôi đành dùng suy luận từ góc độ hình học để lấp vào những chỗ khuyết của lý thuyết mà giải quyết.",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "jp_sentence": "「いや、連射はこの杖を持った魔女か魔法使いなら誰でもできるだろう。北の魔女の射撃魔法基幹呪文より操作性が悪いし、消費が重いのに威力も低い。無言で連射できるのは強みだが……あと、冷気の煙は魔力を垂れ流しているのとほぼ変わらない。使いこなすまでにはかなりかかりそうだ」",
+      "jp_start_line": 330,
+      "semantic_completeness_check": "Giữ đủ các ý đánh giá chuyên môn của Hiyori: ai cầm trượng cũng bắn liên thanh được, độ cơ động thua thần chú của Phù Thủy Phương Bắc, hao ma lực mà uy lực thấp, ưu điểm là bắn không cần niệm chú, khói lạnh là do rò rỉ ma lực, cần thời gian mới làm chủ được.",
+      "zero_padding_check": "Không thêm từ cảm thán; giữ giọng nhận xét thẳng thắn, điềm tĩnh của Hiyori.",
+      "plain_verb_check": "Dùng đúng thuật ngữ dự án (Phù Thủy Phương Bắc, thần chú then chốt của ma pháp xạ kích) và động từ mộc mạc (bắn liên thanh, rò rỉ ma lực, làm chủ).",
+      "length_ceiling_target": "tham chiếu ở hậu kiểm",
+      "locked_vietnamese": "\"Không, chỉ cần là phù thủy hay pháp sư cầm cây trượng này thì ai cũng bắn liên thanh được thôi. Khả năng điều khiển kém hơn Thần chú then chốt của ma pháp xạ kích của Phù Thủy Phương Bắc, tiêu hao lại nặng mà uy lực cũng thấp. Việc bắn liên thanh không cần niệm chú đúng là điểm mạnh nhưng... ngoài ra, làn khói lạnh kia gần như không khác nào để rò rỉ ma lực cả. Xem ra phải mất khá nhiều thời gian mới dùng thành thạo được.\"",
+      "reference": "expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    }
+  ],
+  "structural_parity_commitments": {
+    "no_implicit_exposition": true,
+    "no_melodrama": true,
+    "no_onomatopoeia_invention": true
+  }
+}

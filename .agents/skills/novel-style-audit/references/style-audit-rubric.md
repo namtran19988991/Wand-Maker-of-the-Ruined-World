@@ -69,7 +69,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
     - *Ví dụ áp dụng Mục 1.2 + chỉ mục ví dụ đối chiếu trong `human-samples.md`:*
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: "二年半かけて解凍しなきゃならん大氷河を..." - Đảo mệnh đề bổ ngữ đứng trước)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: "魔法医学科との取り合いの末に獲得した死刑囚を..." - Đưa định ngữ thời gian dài lên đầu)`
-    - *Ví dụ áp dụng Mục 1.1 hoặc 11.3 + chỉ mục ví dụ đối chiếu:*
+    - *Ví dụ áp dụng Mục 1.1 hoặc 1.3 + chỉ mục ví dụ đối chiếu:*
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Chuỗi thể て quá dài) | human-samples.md Mục 15B.1 & Mục 4.1 (Ví dụ: "社会人になってから...耐えられず..." - Tách chuỗi thể て)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Độc thoại cụt) | human-samples.md Mục 15B.3 & Mục 12.1 (Ví dụ: "白鴉からしてみれば至極当然、アホの極みである" - Ngắt câu cụt đanh thép)`
     - *Ví dụ tham khảo các chỉ mục ví dụ đối chiếu khác trong `human-samples.md` (thoát word-by-word, tách vế nhượng bộ, tinh giản cấu trúc hành chính...):*

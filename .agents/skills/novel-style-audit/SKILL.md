@@ -63,7 +63,11 @@ flowchart TD
 
 ### Bước 2: Đọc Hiểu Đơn Ngữ & Phẫu Thuật Song Ngữ (2-Track Audit Drill)
 
-1. **Tra kỹ thuật khi có chỗ nghi vấn.** Dùng `style_extractor.py --technique 1.2 2.1` với mã liên quan để xem cách sửa và ví dụ. Dùng `sample_extractor.py -s 17A.2 21.1 --syntax` để xem các ví dụ được chỉ định, hoặc `sample_extractor.py --audit` khi cần đối chiếu nhiều kỹ thuật. Kiểm tra bằng chứng về nhịp và giọng ngay trong JP trước khi sửa.
+1. **Tra kỹ thuật và mẫu đối chiếu khi có chỗ nghi vấn.**
+   - *Lỗi cú pháp/sắc thái theo `expression-guide.md` (`Mục 1.1–3.1`):* **bắt buộc** gọi `sample_extractor.py -s <mã mẫu tương ứng> --syntax` hoặc `style_extractor.py --technique <mã>` để đối chiếu ví dụ JP–VI trước khi chốt `proposed_text`.
+   - *Lỗi Trụ cột 1, 2, 4 ngoài `expression-guide.md` nhưng có mẫu chuẩn* (thoát word-by-word `3.1`, chống bôi vẽ `8`, tinh giản hành chính/danh từ hóa `9.2`, khóa nhịp chống bồi liên từ `15A`, tách vế nhượng bộ `17A.1`, lược đuôi đệm & quy chiếu thừa trong thoại `20`): gọi `sample_extractor.py -s <mã> --syntax` để đối chiếu trước khi chốt `proposed_text` (hoặc `sample_extractor.py --audit` khi cần rà nhiều kỹ thuật cùng lúc).
+   - *Các lỗi sai nghĩa thuần túy, từ cấm cơ học (Trụ cột 3, 5) hoặc dấu câu/kính ngữ (`style-guide.md`):* không cần tra `human-samples.md`. Kiểm tra bằng chứng về nhịp và giọng ngay trong JP trước khi sửa.
+   - *Chốt chặn cách ly biểu cảm:* Chỉ học nguyên lý nhận diện lỗi và cách gọt/đặt vế từ ví dụ mẫu; tuyệt đối không sao chép từ lóng hay khẩu khí đặc thù của bài mẫu sang bối cảnh khác.
 
 2. **Thực hiện quy trình đối chiếu cho từng đoạn nghi vấn:**
    - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
@@ -75,7 +79,7 @@ flowchart TD
    - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
    - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
    - Giữ nguyên tên nhân vật và thuật ngữ bản dịch đang dùng nhất quán; chỉ sửa xưng hô, hậu tố kính ngữ hoặc dấu câu đặc thù khi thấy lệch rõ rệt ngay trên ngữ cảnh JP–VI và `style_nuances` (như nhầm vai nói làm ngược đại từ, dịch `様` thành 'đại nhân'); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` theo rubric. Dẫn mã kỹ thuật trong `expression-guide.md` khi áp dụng hướng dẫn về cú pháp, nhịp hoặc sắc thái. Ghi mã mẫu nếu đã dùng ví dụ cụ thể.
+   - Điền `reason` và `reference` theo rubric. Dẫn mã kỹ thuật trong `expression-guide.md` khi áp dụng hướng dẫn về cú pháp, nhịp hoặc sắc thái; với mọi đề xuất đã đối chiếu mẫu ở Bước 2.1 (thuộc `Mục 1.1–3.1` hoặc các mẫu chuẩn Trụ cột 1, 2, 4), ghi kèm mã `human-samples.md Mục <mã>` vào `reference`.
 
 ---
 

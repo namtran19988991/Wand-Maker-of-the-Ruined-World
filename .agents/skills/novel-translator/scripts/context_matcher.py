@@ -616,7 +616,7 @@ def jp_preflight_summary(jp_text: str, trap_count: int) -> str:
     body_paras = len(clean_paragraphs(jp_text, is_jp=True))
     return (
         f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
-        f"**Ngưỡng tiền kiểm:** `{min_traps}` bẫy (scanner có `{trap_count}`), "
+        f"**Ngưỡng tiền kiểm:** `{min_traps}` bẫy (phát hiện `{trap_count}` bẫy), "
         f"`{syntax_target}` khóa nhịp, `{drill_target}` câu đối chiếu | "
         f"**Thân bài:** `{body_paras}` đoạn"
     )
@@ -708,7 +708,7 @@ def format_markdown_report(
                 source_col = t['source'].split("<br>")[0]
                 out.append(f"| {jp_col} | {t['occurrences']} | {source_col} | {t['ai_risk']} | **{t['mandatory_vi']}** | {note_display} | {t['section']} |")
         else:
-            out.append("*Không có kết quả scanner. Có thể để danh sách bẫy trong tiền kiểm rỗng.*")
+            out.append("*Không phát hiện bẫy khớp chuỗi. Có thể để danh sách bẫy trong tiền kiểm rỗng (dùng `trap_scanner.py --search` nếu nghi ngờ có bẫy chưa khớp chuỗi).*")
         out.append("")
 
     # 5. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts & Taxonomy)
@@ -731,9 +731,11 @@ def format_markdown_report(
             out.append("*Chưa có cảnh báo văn phong nào khớp mẫu quét tự động.*")
             out.append("")
 
-        out.append("### 5.2. Hướng dẫn diễn đạt & tra `style-guide.md`")
-        out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md` (tra thêm mẫu chi tiết bằng `sample_extractor.py -s <mã> --syntax` hoặc `style_extractor.py --technique <mã>`).")
+        out.append("### 5.2. Hướng dẫn diễn đạt, mẫu JP–VI (`human-samples.md`) & tra `style-guide.md`")
+        out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md`.")
+        out.append("- Mẫu JP–VI (`human-samples.md`): Xem danh mục đầy đủ bằng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`, rồi chạy `sample_extractor.py <nhóm> --syntax` hoặc `sample_extractor.py -s <mã mẫu> --syntax` để học chi tiết trước khi khóa câu và khi dịch.")
         if not compact:
+            out.append("  `1` Thoại đối đáp đời thường | `2` Độc thoại & tự sự mộc mạc | `3` Chế tác & đời sống | `4` Hành động & kịch tính | `5` Chuẩn hóa cấu trúc & giữ nhịp 1:1")
             out.append("- Tra `style-guide.md` (chỉ truyền các số mục chưa có ở 5.1 khi chương có dấu hiệu tương ứng): `python -B .agents/skills/novel-translator/scripts/style_extractor.py <số mục>`")
             out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Tả cảm xúc mộc mạc | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
         out.append("")

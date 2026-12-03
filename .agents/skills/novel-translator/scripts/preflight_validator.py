@@ -28,6 +28,8 @@ if sys.platform == "win32":
 
 STYLE_REFERENCE = re.compile(r"human-samples|style-guide|expression-guide", re.IGNORECASE)
 SECTION_REFERENCE = re.compile(r"mục\s*\d+", re.IGNORECASE)
+HUMAN_SAMPLE_NAME = re.compile(r"human-samples(?:\.md)?", re.IGNORECASE)
+HUMAN_SAMPLE_SECTION = re.compile(r"human-samples(?:\.md)?[^\n|;]*?mục\s*\d+(?:[a-z])?(?:\.\d+)?", re.IGNORECASE)
 
 
 # Nạp module trap_scanner cùng thư mục
@@ -164,10 +166,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
                     errors.append(f"Bẫy #{idx}: 'jp_phrase' không khớp dòng JP tại 'jp_start_line'.")
         primary = matches_by_phrase.get(phrase)
         if primary is None and legacy_positions and phrase and phrase in jp_text:
-            warnings.append(f"Bẫy cũ #{idx}: {phrase!r} có trong nguồn nhưng không còn trong kết quả scanner.")
+            warnings.append(f"Bẫy cũ #{idx}: {phrase!r} có trong nguồn nhưng không còn trong bảng bẫy của chương (Mục 4 của context_matcher.py).")
             continue
         if primary is None:
-            errors.append(f"Bẫy #{idx}: {phrase!r} không khớp với kết quả scanner của chương.")
+            errors.append(f"Bẫy #{idx}: {phrase!r} không khớp với bảng bẫy của chương (Mục 4 của context_matcher.py).")
         elif primary in matched_traps:
             errors.append(f"Bẫy #{idx}: Trùng bẫy {primary!r}.")
         else:
@@ -206,6 +208,8 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
             if previous != locked_vietnamese:
                 errors.append(f"{label} #{idx}: 'locked_vietnamese' khác giữa hai danh sách cho cùng câu JP tại dòng {line}.")
 
+    human_sample_refs_count = 0
+
     # 5. Kiểm tra danh mục khóa nhịp cú pháp (syntactic_rhythm_locks - ngưỡng 2 - 4 - 6)
     if not isinstance(syntax_locks, list) or len(syntax_locks) < min_syntax_locks_required:
         errors.append(f"Danh sách khóa nhịp cú pháp (syntactic_rhythm_locks) phải có ít nhất {min_syntax_locks_required} câu (hiện có: {len(syntax_locks) if isinstance(syntax_locks, list) else 0})")
@@ -235,6 +239,11 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
                 errors.append(f"Khóa cú pháp #{idx}: 'syntax_rationale' có tham khảo hướng dẫn hoặc mẫu nhưng thiếu trường 'reference'.")
             if STYLE_REFERENCE.search(ref) and not SECTION_REFERENCE.search(ref):
                 errors.append(f"Khóa cú pháp #{idx} (reference): Khi dẫn chiếu hướng dẫn hoặc mẫu cần ghi rõ số Mục cụ thể (ví dụ: 'expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2').")
+            if HUMAN_SAMPLE_NAME.search(ref):
+                if HUMAN_SAMPLE_SECTION.search(ref):
+                    human_sample_refs_count += 1
+                else:
+                    errors.append(f"Khóa cú pháp #{idx} (reference): Đã nhắc tới 'human-samples.md' nhưng thiếu mã Mục cụ thể (ví dụ: 'human-samples.md Mục 17A.2').")
 
     # 6. Kiểm tra số lượng câu phẫu thuật then chốt (Key Sentences Drill)
     if not isinstance(drills, list) or len(drills) < min_drills_required:
@@ -256,6 +265,18 @@ def validate_preflight(preflight_path: Path, workspace_root: Path, *, allow_lega
                 errors.append(f"Câu phẫu thuật #{idx}: Có tham khảo hướng dẫn hoặc mẫu trong phần phân tích nhưng thiếu trường 'reference'.")
             if STYLE_REFERENCE.search(ref) and not SECTION_REFERENCE.search(ref):
                 errors.append(f"Câu phẫu thuật #{idx} (reference): Khi dẫn chiếu hướng dẫn hoặc mẫu cần ghi rõ số Mục cụ thể (ví dụ: 'human-samples.md Mục 8.1').")
+            if HUMAN_SAMPLE_NAME.search(ref):
+                if HUMAN_SAMPLE_SECTION.search(ref):
+                    human_sample_refs_count += 1
+                else:
+                    errors.append(f"Câu phẫu thuật #{idx} (reference): Đã nhắc tới 'human-samples.md' nhưng thiếu mã Mục cụ thể (ví dụ: 'human-samples.md Mục 8.1').")
+
+    if not allow_legacy and human_sample_refs_count == 0:
+        errors.append(
+            "Hồ sơ tiền kiểm mới bắt buộc có ít nhất 1 dẫn chiếu mã mẫu cụ thể từ human-samples.md "
+            "(ví dụ: 'human-samples.md Mục 17A.2') trong trường 'reference' của 'syntactic_rhythm_locks' "
+            "hoặc 'key_sentences_drill' sau khi tra cứu qua sample_extractor.py."
+        )
 
     # 7. Kiểm tra các cam kết cấu trúc (structural_parity_commitments)
     if not isinstance(commitments, dict):

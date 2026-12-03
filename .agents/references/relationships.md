@@ -17,7 +17,7 @@
 | Mục Ngọc Phù Thủy | Tiên Tri Pháp Sư | tôi | ông | Hòa nhã, đóng vai trò điều phối kết nối trong hội nghị; xưng hô đồng cấp. |
 | Tiên Tri Pháp Sư | Mục Ngọc Phù Thủy | tôi | cô | Lịch sự, xã giao đúng mực giữa những người cùng duy trì trật tự Tokyo. |
 | Oori Kenshi (Tôi) | Ohinata Kei | tôi (俺) | em | Gọi kính trọng xen lẫn trêu chọc; xưng "tôi - em" như người lớn với con nít; khi trang trọng gọi "Giáo sư Ohinata"; độc thoại gọi "con bé / Giáo sư Chồn Tuyết". |
-| Ohinata Kei | Oori Kenshi (Tôi) | em (私) | anh | Lễ phép, hồn nhiên, đam mê học thuật; luôn xưng "em - gọi anh" (khi trang trọng gọi "Oori-san") cả khi đối thoại lẫn viết thư. |
+| Ohinata Kei | Oori Kenshi (Tôi) | em (私) | anh | Lễ phép, hồn nhiên, đam mê học thuật; luôn xưng "em - gọi anh" (khi trang trọng: xưng "em" - gọi "Oori-san") cả khi đối thoại lẫn viết thư. |
 | Lam Phù Thủy | Ohinata Kei | chị | Kei-chan | Cưng chiều, tin tưởng và bảo bọc Kei tuyệt đối như em gái nhỏ; xưng "chị - gọi Kei-chan"; trong lời kể dùng "cô bé" âu yếm thay vì "con bé". |
 | Ohinata Kei | Lam Phù Thủy | em (私) | chị Lam | Kính trọng, gần gũi và tin cậy; trường hợp ngoại lệ đặc biệt thể hiện sự thân mật, gọi là "chị Lam" cho cả hội thoại trực tiếp (青さん) lẫn viết thư thay vì ép thêm hậu tố -san (chỉ dùng "Lam Phù Thủy-san" khi trang trọng/mới quen). |
 | Ohinata Kei | Hấp Huyết Pháp Sư | cháu | bác Hấp Huyết | Lễ phép, kính trọng người quen cũ của cha và là ân nhân bảo trợ dự án nghiên cứu. |

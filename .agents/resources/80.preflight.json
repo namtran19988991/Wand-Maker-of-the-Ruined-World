@@ -39,8 +39,8 @@
     {
       "jp_phrase": "クラス",
       "jp_start_line": 228,
-      "ai_risk_escalation": "thuộc phân lớp đại sự kiện",
-      "mandatory_plain_vietnamese": "tầm cỡ đại sự kiện",
+      "ai_risk_escalation": "thuộc phân lớp sự kiện lớn",
+      "mandatory_plain_vietnamese": "tầm cỡ sự kiện lớn",
       "rule_reference": "Table 1"
     },
     {
@@ -105,7 +105,7 @@
     {
       "jp_sentence": "数え上げるのも億劫な大事件、難事件の数々に血反吐を吐きながら対処し駆けずり回り、無理に無理を重ねて過労死一直線の過剰労働を続けてきた結果、四十代の未来視の魔法使いは六十代にしか見えないほど老け込んでいた。",
       "jp_start_line": 14,
-      "semantic_completeness_check": "Đủ 100% ý: chạy ngược chạy xuôi muốn hộc máu, xử lý đại sự kiện/nan giải nhiều ngại đếm, cố quá sức, làm việc quá tải lao tới chết vì kiệt sức, tuổi 40 mà trông như ngoài 60.",
+      "semantic_completeness_check": "Đủ 100% ý: chạy ngược chạy xuôi muốn hộc máu, xử lý sự kiện lớn/nan giải nhiều ngại đếm, cố quá sức, làm việc quá tải lao tới chết vì kiệt sức, tuổi 40 mà trông như ngoài 60.",
       "zero_padding_check": "Không thêm thán từ hay giải nghĩa ngầm; dùng 'trông chỉ như' thay vì 'chẳng khác nào'.",
       "plain_verb_check": "Dùng từ mộc mạc đời thường (chạy ngược chạy xuôi, hộc máu, già sọm), không dùng từ Hán-Việt sáo rỗng.",
       "length_ceiling_target": "tham chiếu ở hậu kiểm",

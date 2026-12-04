@@ -43,10 +43,10 @@ BANNED_PUNCTUATION = [
     ("』", "Dấu ngoặc kép đôi tiếng Nhật 』 (phải bỏ hoặc đổi thành \"\" theo style-guide)", "\" hoặc bỏ"),
     ("…", "Dấu ba chấm tiếng Nhật … (đổi …… thành ...; chuỗi từ 3 ký tự … trở lên dùng tối đa 6 dấu ...... và bỏ 。 đi kèm)", "..."),
     ("—", "Dấu gạch ngang dài em-dash — (cấm dùng bừa bãi theo rule 01)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
-    ("―", "Dấu gạch ngang dài horizontal bar ― (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
+    ("―", "Dấu gạch ngang dài horizontal bar ― (cấm dùng bừa bãi)", "ngắt câu tự nhiên, dùng dấu phẩy/chấm lửng, hoặc chuyển ―― đầu thoại thành ... (tối đa ......)"),
     ("–", "Dấu gạch ngang en-dash – (cấm dùng bừa bãi)", "ngắt câu tự nhiên hoặc dùng dấu phẩy/chấm lửng"),
-    ("〜", "Dấu sóng wave dash tiếng Nhật 〜 (cấm để sót)", "đổi thành dấu ~ ASCII (như À~, Ồ~) nếu kéo dài ngữ khí, hoặc bỏ"),
-    ("～", "Dấu sóng fullwidth tilde tiếng Nhật ～ (cấm để sót)", "đổi thành dấu ~ ASCII (như À~, Ồ~) nếu kéo dài ngữ khí, hoặc bỏ"),
+    ("〜", "Dấu sóng wave dash tiếng Nhật 〜 (cấm để sót)", "đổi thành ~ ASCII (À~, ~...~) hoặc khoảng số (1 - 3 mm / từ 1 đến 3mm / xấp xỉ 3 mm)"),
+    ("～", "Dấu sóng fullwidth tilde tiếng Nhật ～ (cấm để sót)", "đổi thành ~ ASCII (À~, ~...~) hoặc khoảng số (1 - 3 mm / từ 1 đến 3mm / xấp xỉ 3 mm)"),
     ("\u3000", "Khoảng trắng thụt đầu dòng kiểu Nhật toàn giác (cấm để sót)", "xóa khoảng trắng thụt dòng")
 ]
 
@@ -248,7 +248,7 @@ def print_qa_summary_checklist(file_path: Path, preflight_ok: bool | None, title
     print("-" * 80)
     print("📋 BẢNG TỔNG KẾT KIỂM ĐỊNH FILE CHƯƠNG")
     if preflight_ok is None:
-        print("  Tiền kiểm: chốt cơ học áp dụng từ chương 47.")
+        print("  Tiền kiểm: chốt cơ học Schema v2 áp dụng từ chương 84.")
     else:
         status = "đạt" if preflight_ok else "cần sửa"
         print(f"  Tiền kiểm: {status} theo validator.")
@@ -282,7 +282,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     chapter_match = re.search(r"(\d+)", file_path.stem)
     if chapter_match:
         ch_num = int(chapter_match.group(1))
-        if ch_num >= 47:
+        if ch_num >= 84:
             preflight_file = workspace_root / ".agents" / "resources" / f"{ch_num}.preflight.json"
             preflight_ok = False
             if not preflight_file.exists():
@@ -297,7 +297,7 @@ def lint_file(file_path: Path, workspace_root: Path):
                     # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
                     buf = io.StringIO()
                     with contextlib.redirect_stdout(buf):
-                        preflight_ok = validate_preflight(preflight_file, workspace_root, allow_legacy=True)
+                        preflight_ok = validate_preflight(preflight_file, workspace_root)
                     if not preflight_ok:
                         errors.append((
                             1, lines[0] if lines else "",
@@ -921,8 +921,7 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
     total_checked = 0
     for label, key, field in (
         ("Bẫy", "anti_ai_traps_identified", "mandatory_plain_vietnamese"),
-        ("Khóa cú pháp", "syntactic_rhythm_locks", "locked_vietnamese"),
-        ("Câu đối chiếu", "key_sentences_drill", "locked_vietnamese"),
+        ("Câu khóa", "locked_sentences", "locked_vietnamese"),
     ):
         entries = data.get(key)
         if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):

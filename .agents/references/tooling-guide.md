@@ -8,11 +8,11 @@ Thay `[số]` bằng số chương. Đường dẫn gốc của các công cụ 
 
 | Công cụ | Đối số thường dùng | Ai dùng |
 |---|---|---|
-| `context_matcher.py` | `.agents/resources/[số]_jp.txt` (tùy chọn `--section 1..5` xem lẻ, hoặc `-o .agents/resources/[số].context.md` để người dùng tự xuất file đọc khi cần). Hiện nhân vật, xưng hô (gồm Mục 2.1), thuật ngữ và bẫy (1 dòng JP đầu/bẫy). | Người dịch |
+| `context_matcher.py` | `.agents/resources/[số]_jp.txt` (tùy chọn `--section 1..5` xem lẻ, `--all-relationships` hiện đủ mọi cặp quan hệ, hoặc `-o .agents/resources/[số].context.md` để người dùng tự xuất file đọc khi cần). Hiện nhân vật, xưng hô (gồm Mục 2.1), thuật ngữ và bẫy (1 dòng JP đầu/bẫy). | Người dịch |
 | `style_extractor.py` | `--technique 1.2 2.1`, `--list`, `6 8` (tra mục cần thiết), `--phase preflight` (kiểm tra liên kết mẫu khi bảo trì) | Người dịch và BTV |
 | `sample_extractor.py` | `--list` (mục lục tiểu mục), `-s 1.2 4.1 18.1 20.1 --syntax`, `-r`, `--audit` | Người dịch (dùng `--list`, `-s ... --syntax`) và BTV (dùng `--list`, `-s ... --syntax`, `-r`, `--audit`) |
 | `trap_scanner.py` | Tra cứu bẫy có mục tiêu: `--phrase <cụm...>` xem mọi dòng khớp trong `[số]_jp.txt`; `--search <từ JP/VI>` tra thẳng quy tắc trong `anti-ai-guide.md` (thêm `--full` xem cả dòng, `--all` nếu cần quét hết). | Người dịch |
-| `preflight_validator.py` | `.agents/resources/[số].preflight.json`. Thêm `--legacy` để đọc hồ sơ cũ chưa ghi dòng JP. | Người dịch |
+| `preflight_validator.py` | `.agents/resources/[số].preflight.json` (Schema v2: bẫy + `locked_sentences`). | Người dịch |
 | `aligner.py` | `.agents/resources/[số]_jp.txt [số].md [đường dẫn xuất JSON]`. Thêm `--check` để đối chiếu file đã có với hai đầu vào. | Người dịch |
 | `aligner.py --peek` | `[số] --block <id> --radius 3` hoặc `[số] --line <dòng VI>`. Bán kính tối đa 5. | Người dịch và BTV khi nghi lệch đoạn. CLI chỉ trả cửa sổ hẹp của nguồn JP và VI. |
 | `linter.py` | `[số].md`, `--preflight <file.json>`, `--aligned <file.json>`, `--audit <file.json>`, `--file <file.txt>`, `--text '<cụm>'` | BTV dùng `--aligned` và `--audit` |
@@ -36,7 +36,7 @@ python -B .agents/skills/novel-translator/scripts/entity_recorder.py alias --tar
 
 Các lệnh trên do người dịch thực hiện. `entity_recorder.py search` tự liên kết tên chuẩn từ `characters.md` sang `relationships.md` khi tra bằng tên JP. Điền số mục theo `--list`. Câu thần chú và lời niệm luôn thuộc Mục 3. Hai cột đại từ ghi cách xưng hô mặc định. Ghi cách gọi bằng tên, họ hoặc biến thể trong nội tâm ở cột ghi chú. Khi nhân vật hoặc thuật ngữ đã có xuất hiện dưới một cách gọi khác chưa được ghi nhận (như gọi tắt, mã hiệu hoặc biến thể từ JP mới), dùng `entity_recorder.py alias` để nối thêm cách gọi mới vào đúng dòng đã tồn tại nhằm giúp `context_matcher.py` nhận diện ở các chương sau (chỉ nối thêm biến thể mới; không dùng để sửa đè cách dịch cũ khi có xung đột).
 
-Nếu người dịch cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Khi `glossary.md`, `relationships.md` hoặc `characters.md` xung đột với tiền lệ ở các chương gần nhất, ưu tiên dùng từ/danh xưng theo tiền lệ của các chương gần nhất, không tự ý sửa mục cũ trong các tệp tham chiếu đó, và thông báo rõ khi bàn giao kèm đề xuất cập nhật tệp liên quan để người dùng quyết định. Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV mặc định giữ nguyên tên riêng/thuật ngữ của người dịch (không tra cứu thực thể hay tiền lệ chương trước), và báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
+Nếu người dịch cần tìm tiền lệ, dùng `Select-String -LiteralPath <các file chương trước> -SimpleMatch -Pattern '<cụm>' -Context 1,1` hoặc `rg -F -C 1` trên danh sách file chương trước có liên quan. Quy tắc xử lý xung đột tiền lệ và bổ sung biến thể thực hiện theo [SKILL.md](../skills/novel-translator/SKILL.md). Khi CLI gặp lỗi hoặc thiếu dữ liệu, người dịch có thể đọc phần tham chiếu liên quan và báo lý do. BTV mặc định giữ nguyên tên riêng/thuật ngữ của người dịch (không tra cứu thực thể hay tiền lệ chương trước), và báo vướng mắc cho người dịch nếu cần truy cập ngoài dữ liệu và công cụ audit được phép.
 
 ## Studio
 

@@ -215,12 +215,15 @@ def detect_style_nuances(jp_text: str):
 
     # 3. Phát hiện dấu ngoặc vuông kép 『』 (Mục 5)
     if "『" in jp_text or "』" in jp_text:
+        rules = [
+            "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+            "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+        ]
+        if re.search(r'「[^」]*『[^』]*』', jp_text):
+            rules.insert(1, "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).")
         nuances.append({
             "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
-            "rules": [
-                "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
-                "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
-            ]
+            "rules": rules
         })
 
     # 3b. Phát hiện hội thoại kéo dài qua nhiều đoạn văn (Mục 5.4)
@@ -264,18 +267,43 @@ def detect_style_nuances(jp_text: str):
             ]
         })
 
-    # 6. Phát hiện ba chấm kéo dài nhiều nhịp & ký tự ngân dài (rule 01 & Mục 6 style-guide.md)
+    # 6. Phát hiện ba chấm kéo dài nhiều nhịp, chuỗi ―― đầu thoại & ký tự ngân dài (Mục 6 style-guide.md)
     has_long_ellipsis = bool(re.search(r'…{3,}', jp_text))
-    has_prolonged = bool(re.search(r'[〜～]|([あいうえおアイウエオ])\1{3,}', jp_text))
-    if has_long_ellipsis or has_prolonged:
+    has_dash_dialogue = bool(re.search(r'「[―—]{2,}', jp_text))
+    numeric_range_pat = r'[0-9０-９]\s*[〜～]\s*[0-9０-９]'
+    has_numeric_range = bool(re.search(numeric_range_pat, jp_text))
+    text_no_numeric_tilde = re.sub(numeric_range_pat, '', jp_text)
+    has_non_numeric_tilde = bool(re.search(r'[〜～]', text_no_numeric_tilde))
+    has_vowel_stretch = bool(re.search(r'([あいうえおアイウエオ])\1{3,}', jp_text))
+    if has_long_ellipsis or has_dash_dialogue or has_numeric_range or has_non_numeric_tilde or has_vowel_stretch:
         rules = []
         if has_long_ellipsis:
             rules.append("Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.")
-        if has_prolonged:
-            rules.append("Ngữ khí kéo dài (`〜`/`～`): đổi sang dấu `~` ASCII (`À~`, `Ồ~`). Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`).")
+        if has_dash_dialogue:
+            rules.append("Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`).")
+        if has_numeric_range:
+            rules.append("Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).")
+        if has_non_numeric_tilde:
+            rules.append("Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII.")
+        if has_vowel_stretch:
+            rules.append("Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`).")
         nuances.append({
-            "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (01-translation-core.md & Mục 6 style-guide.md)",
+            "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
             "rules": rules
+        })
+
+    # 7. Phát hiện furigana / ruby ghép liền trong văn bản web novel (Mục 8.5 style-guide.md)
+    has_inline_ruby = bool(re.search(
+        r'[\u4e00-\u9faf]{1,4}[\u30a1-\u30f6ー]+・[\u30a1-\u30f6ー]+|(?:[\u4e00-\u9faf]{1,3}[\u30a1-\u30f6ー]{2,}){3,}',
+        jp_text
+    ))
+    if has_inline_ruby:
+        nuances.append({
+            "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+            "rules": [
+                "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `試作プロト魔王サタン杖ワンドレフィクル` → `Trượng Ma Vương Thử Nghiệm Reficul`).",
+                "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+            ]
         })
 
     return nuances
@@ -485,6 +513,7 @@ def match_context(jp_text: str, workspace_root: Path):
             "needs_review": needs_review,
             "source": source_cell(matches) if needs_review else "",
             "names": names,
+            "exact_variants": exact_variants,
             "matched_hits": matched_hits,
             "family_tokens": {
                 entry.split()[0]
@@ -499,8 +528,12 @@ def match_context(jp_text: str, workspace_root: Path):
         if not c["needs_review"] or not c["matched_hits"].issubset(shared_families):
             stronger_families.update(c["family_tokens"])
 
+    non_empty_paras = [line.strip() for line in jp_lines if line.strip()]
+    dialogue_paras = {idx for idx, para in enumerate(non_empty_paras) if "「" in para or "」" in para}
+
     found_chars = []
     found_char_names = set()
+    active_char_names = set()
     partial_char_names = set()
     for c in raw_found_chars:
         if c["needs_review"] and c["matched_hits"] and c["matched_hits"].issubset(shared_families):
@@ -514,7 +547,36 @@ def match_context(jp_text: str, workspace_root: Path):
             "source": c["source"],
         })
         if not c["needs_review"]:
-            found_char_names.update(name.casefold() for name in c["names"] + declared_names(c["vi_name"]))
+            char_keys = [name.casefold() for name in c["names"] + declared_names(c["vi_name"])]
+            found_char_names.update(char_keys)
+            is_mc = "nhân vật chính" in f"{c['jp_raw']} {c['vi_name']} {c['role']}".lower()
+            if is_mc:
+                is_active = True
+            else:
+                hit_paras = [
+                    idx for idx, para in enumerate(non_empty_paras)
+                    if any(v in para for v in c["exact_variants"])
+                ]
+                if len(hit_paras) >= 2:
+                    is_active = any(any(abs(h - d) <= 4 for d in dialogue_paras) for h in hit_paras)
+                elif len(hit_paras) == 1:
+                    h = hit_paras[0]
+                    if any(abs(h - d) <= 1 for d in dialogue_paras):
+                        if h in dialogue_paras:
+                            para = non_empty_paras[h]
+                            is_active = any(
+                                re.search(re.escape(v) + r"(?!の)", para)
+                                for v in c["exact_variants"]
+                                if v in para
+                            )
+                        else:
+                            is_active = True
+                    else:
+                        is_active = False
+                else:
+                    is_active = False
+            if is_active:
+                active_char_names.update(char_keys)
         else:
             partial_char_names.update(name.casefold() for name in c["names"] + declared_names(c["vi_name"]))
 
@@ -531,10 +593,11 @@ def match_context(jp_text: str, workspace_root: Path):
 
         cols = mc_item.get("cols", [])
         if len(cols) >= 2:
-            found_char_names.update(
-                name.casefold() for name in declared_names(cols[0]) + declared_names(cols[1])
-            )
+            mc_keys = [name.casefold() for name in declared_names(cols[0]) + declared_names(cols[1])]
+            found_char_names.update(mc_keys)
             found_char_names.update(("俺", "私", "tôi"))
+            active_char_names.update(mc_keys)
+            active_char_names.update(("俺", "私", "tôi"))
 
     # 2. Quét ma trận xưng hô (Relationships)
     rel_rows = parse_markdown_table(rels_file)
@@ -553,6 +616,8 @@ def match_context(jp_text: str, workspace_root: Path):
         b_match = is_narration or is_character_relevant(speaker_b, found_char_names)
 
         if a_match and b_match:
+            a_active = is_character_relevant(speaker_a, active_char_names)
+            b_active = is_narration or is_character_relevant(speaker_b, active_char_names)
             found_rels.append({
                 "speaker_a": cols[0],
                 "speaker_b": cols[1],
@@ -560,6 +625,10 @@ def match_context(jp_text: str, workspace_root: Path):
                 "pronoun_b": cols[3],
                 "note": cols[4] if len(cols) > 4 else "",
                 "needs_review": False,
+                "mentioned_only": not (a_active and b_active),
+                "inactive_speakers": [
+                    name for name, active in ((cols[0], a_active), (cols[1], b_active)) if not active
+                ],
             })
         elif partial_char_names:
             a_any = is_character_relevant(speaker_a, all_char_names)
@@ -606,18 +675,19 @@ def jp_preflight_summary(jp_text: str, trap_count: int) -> str:
 
     char_count = len(jp_text)
     if char_count < 2500:
-        level, trap_cap, syntax_target, drill_target = "Ngắn (<2.5k)", 3, 2, 2
+        level, trap_cap, lock_target = "Ngắn (<2.5k)", 3, 2
     elif char_count <= 5000:
-        level, trap_cap, syntax_target, drill_target = "Tiêu chuẩn (2.5k-5k)", 5, 4, 3
+        level, trap_cap, lock_target = "Tiêu chuẩn (2.5k-5k)", 5, 4
     else:
-        level, trap_cap, syntax_target, drill_target = "Dài (>5k)", 7, 6, 3
+        level, trap_cap, lock_target = "Dài (>5k)", 7, 5
 
     min_traps = min(trap_count, trap_cap)
+    trap_note = f"phát hiện `{trap_count}` bẫy, tối thiểu `{min_traps}`" if trap_count < trap_cap else f"phát hiện `{trap_count}` bẫy"
     body_paras = len(clean_paragraphs(jp_text, is_jp=True))
     return (
         f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
-        f"**Ngưỡng tiền kiểm:** `{min_traps}` bẫy (phát hiện `{trap_count}` bẫy), "
-        f"`{syntax_target}` khóa nhịp, `{drill_target}` câu đối chiếu | "
+        f"**Ngưỡng tiền kiểm:** `{min_traps}` bẫy ({trap_note}), "
+        f"`{lock_target}` câu khóa | "
         f"**Thân bài:** `{body_paras}` đoạn"
     )
 
@@ -632,6 +702,7 @@ def format_markdown_report(
     jp_summary: str = "",
     sections: set[int] | None = None,
     compact: bool = False,
+    all_relationships: bool = False,
 ) -> str:
     wanted = sections if sections else {1, 2, 3, 4, 5}
     out = []
@@ -659,16 +730,31 @@ def format_markdown_report(
     if 2 in wanted:
         confirmed_rels = [r for r in rels if not r.get("needs_review")]
         partial_rels = [r for r in rels if r.get("needs_review")]
-        out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(confirmed_rels)} cặp quan hệ)")
+        if all_relationships:
+            visible_rels = confirmed_rels
+            hidden_rels = []
+        else:
+            visible_rels = [r for r in confirmed_rels if not r.get("mentioned_only")]
+            hidden_rels = [r for r in confirmed_rels if r.get("mentioned_only")]
+        out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(visible_rels)} cặp quan hệ)")
         out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn trước khi dùng bảng 2.1 bên dưới.")
-        if confirmed_rels:
+        if visible_rels:
             out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
             out.append("|---|---|---|---|---|")
-            for r in confirmed_rels:
+            for r in visible_rels:
                 note = shorten_cell(r['note'], 110) if compact else r['note']
                 out.append(f"| {r['speaker_a']} | {r['speaker_b']} | {bold_cell(r['pronoun_a'])} | {bold_cell(r['pronoun_b'])} | {note} |")
         else:
             out.append("*Không có tương tác đối thoại đặc thù giữa các nhân vật khớp chính xác.*")
+        if hidden_rels:
+            transient_names = list(dict.fromkeys(
+                name for r in hidden_rels for name in r.get("inactive_speakers", [])
+            ))
+            names_note = ", ".join(transient_names) if transient_names else "nhân vật phụ"
+            out.append(
+                f"> *Đã ẩn {len(hidden_rels)} cặp quan hệ của nhân vật chỉ nhắc thoáng qua trong dẫn chuyện ({names_note}). "
+                f"Dùng `--all-relationships` để xem đủ toàn bộ {len(confirmed_rels)} cặp.*"
+            )
         if partial_rels:
             out.append("")
             out.append(f"### 2.1. Quan Hệ Gợi Ý Từ Nhân Vật Khớp Một Phần ({len(partial_rels)} cặp — cần rà)")
@@ -748,6 +834,7 @@ def main():
     parser.add_argument("jp_file", help="Đường dẫn tới file nguyên tác *_jp.txt")
     parser.add_argument("--section", nargs="+", type=int, choices=[1, 2, 3, 4, 5], help="Chỉ xuất các mục chỉ định (1..5)")
     parser.add_argument("--compact", action="store_true", help="Rút gọn mô tả dài và bỏ chỉ mục phụ để giảm kích thước")
+    parser.add_argument("--all-relationships", action="store_true", help="Hiển thị toàn bộ các cặp quan hệ kể cả nhân vật chỉ nhắc thoáng qua")
     parser.add_argument("-o", "--out", help="Ghi toàn bộ kết quả ra tệp Markdown để đọc bằng công cụ đọc file")
     args = parser.parse_args()
 
@@ -776,6 +863,7 @@ def main():
         jp_summary,
         sections=set(args.section) if args.section else None,
         compact=args.compact,
+        all_relationships=args.all_relationships,
     )
 
     if args.out:

@@ -57,49 +57,19 @@ description: "Nguyên tắc cốt lõi: Dịch sát nguyên tác 1:1, bảo tồ
 
 ## 3. Đối chiếu câu dịch và tự rà soát
 
-> [!IMPORTANT]
-> **NGHIÊM CẤM SUY NGHĨ HÌNH THỨC HOẶC TỰ DO CẢM THỤ VĂN HỌC:**
-> Thực hiện các bước đối chiếu dưới đây và ghi bằng chứng cần thiết trong tiền kiểm hoặc audit.
+### Giai đoạn 1. Học từ `expression-guide.md` và `human-samples.md`
+Nạp hướng dẫn diễn đạt và mẫu JP–VI theo Pha 1 của [novel-translator](../skills/novel-translator/SKILL.md).
+- **Ba kỹ thuật học tập từ bài mẫu:** Thoát bẫy dịch từng chữ (De-literalization); Dùng từ đời thường gãy gọn (Everyday Diction); Đảo trật tự cú pháp (Syntax Adjustment).
+- **Hai chốt chặn phòng vệ:**
+  1. **Giữ nguyên khi bản sát gốc đã đạt (Zero-Modification):** Giữ câu dịch khi đúng nghĩa, đúng ngữ pháp và thuận trong cả đoạn; chỉ sửa ở chỗ vướng mạch.
+  2. **Cách ly biểu cảm (No Feature Bleed):** Chỉ học phương pháp gọt câu; tuyệt đối không sao chép từ lóng hay biểu cảm bột phát từ bài mẫu sang bối cảnh không tương đương.
 
-### Giai đoạn 1. Đọc hướng dẫn diễn đạt và mẫu đối chiếu
-Nạp hướng dẫn cú pháp, nhịp và sắc thái tường thuật cùng mẫu JP–VI theo Pha 1 của skill dịch. Dựa vào nội dung chương để chọn kỹ thuật cần tra sâu.
+### Giai đoạn 2. Phễu Chuyển Ngữ 2 Bước & 5 Câu Hỏi Kiểm Toán
+Khi tiền kiểm câu khó (`locked_sentences`) ở Pha 1 và khi xử lý câu phức tạp ở Pha 2, đối chiếu `[Gốc JP]` và `[Bản Thô 1:1]` theo 5 câu hỏi sau trước khi chốt câu tiếng Việt:
+1. *Đủ nghĩa, Kết hợp từ & Tự nhiên Đơn ngữ Tiếng Việt:* Đọc tách biệt bản Việt xem đã đúng ngữ pháp, đủ sắc thái gốc, hợp chủ thể, đúng kết hợp từ danh–động–tính và sạch vết dịch máy (danh từ hóa, định ngữ nhánh trái nặng, lặp chủ đề, bám nghĩa đen vật lý) chưa.
+2. *Dấu ngắt, từ nối và lượng ý:* Cách ngắt hoặc từ nối có giúp câu rõ hơn mà vẫn giữ đúng quan hệ gốc không; có thiếu chủ thể, tân ngữ hay chỉ dấu thời điểm không.
+3. *Cân bằng Tầng Từ Vựng 2 Chiều:* Không nâng cấp từ đơn giản thành Hán-Việt bóng bẩy/cổ trang (Bảng 1, 2, 3), đồng thời không hạ cấp từ trung tính/kỹ thuật sang tiếng lóng suồng sã quá đà (xem `style-guide.md` Mục 8.4).
+4. *Phân định Từ láy & Thành ngữ:* Chỉ giữ từ láy từ vựng phổ thông đúng nghĩa gốc hoặc tương ứng tượng thanh/tượng hình JP; xóa bỏ từ láy tu từ tự bịa và thành ngữ thay câu trần thuật mộc mạc.
+5. *Kiểm tra vận dụng `human-samples.md`:* Kỹ thuật học từ mẫu có giúp câu Việt rõ nghĩa, thuận nhịp và giữ đúng mức độ biểu cảm của nguyên tác không.
 
-**Cách học từ `human-samples.md`**
-   - **Ba kỹ thuật tinh hoa được phép học tập từ bài mẫu:**
-     * **Thoát bẫy dịch từng chữ (De-literalization):** Chuyển đổi các cấu trúc tiếng Nhật khô cứng sang cách diễn đạt tương đương tự nhiên trong tiếng Việt mà không làm sai lệch ý gốc.
-     * **Dùng từ đời thường, gãy gọn (Everyday Diction):** Học cách chọn từ vựng hiện đại, mộc mạc (chuyển từ dịch máy thô cứng sang khẩu ngữ tự nhiên), tránh dùng từ Hán-Việt cổ hay từ văn học cũ.
-     * **Đảo trật tự cú pháp (Syntax Adjustment):** Sắp xếp lại trật tự vế câu cho thuận dòng chảy ngữ pháp tiếng Việt.
-   - **Hai chốt chặn phòng vệ tuyệt đối (Non-Negotiable Guardrails):**
-     * **Giữ nguyên khi bản sát gốc đã đạt (Zero-Modification).** Giữ câu dịch khi đúng nghĩa, đúng ngữ pháp và đọc tự nhiên trong cả đoạn. Nếu câu đứng riêng đã ổn nhưng đặt cạnh các câu xung quanh gây lặp, mơ hồ hoặc đứt mạch, sửa ở chỗ vướng và kiểm lại mạch cả đoạn.
-     * **Chốt chặn Cách ly biểu cảm (No Feature Bleed):** `human-samples.md` chỉ nhằm học tập **phương pháp tư duy gọt câu**. Tuyệt đối KHÔNG sao chép các từ lóng cá biệt hay biểu cảm bột phát từ bài mẫu áp vào các câu trần thuật hoặc bối cảnh khác khi nguyên tác không có yếu tố tương đương.
-
-### Giai đoạn 2. Chọn bẫy dịch máy và câu cần khóa nhịp
-
-1. **Khóa từ vựng mộc mạc (`anti_ai_traps_identified`):** Dựa trên kết quả quét bẫy thực tế từ `context_matcher.py` (Mục 4), liệt kê các cụm từ tiếng Nhật trong chương có nguy cơ dính Translationese (Bảng 1), Kiếm hiệp/Cổ trang (Bảng 2) và Nâng cấp từ vựng (Bảng 3). Khóa phương án dịch mộc mạc đời thường tương ứng trước khi tiến hành dịch.
-2. **Chọn câu khóa nhịp (`syntactic_rhythm_locks`).** Xác định cách đặt vế và ngắt nhịp dự kiến cho các câu then chốt. Đối chiếu theo Giai đoạn 3 trước khi chốt bản Việt.
-   - Dùng **câu khóa giữ nhịp** (`lock_type: "clause_parity_lock"`) khi câu Việt đã thuận và giữ đúng quan hệ giữa các vế.
-   - Với câu cần đổi cú pháp (`lock_type: "special_structure_exception"`), ghi chỗ bản Việt bám gốc bị vướng và cách xử lý đã chọn. Ghi cả các câu JP liên quan nếu cách xử lý là gộp câu.
-
-### Giai đoạn 3: Phễu Chuyển Ngữ 2 Bước & 5 Câu Hỏi Kiểm Toán (2-Step Draft-then-Verify Funnel)
-
-> [!CAUTION]
-> **MỎ NEO NGHĨA ĐEN BẮT BUỘC (MANDATORY LITERAL ANCHOR):**
-> Trong Pha 1, đối chiếu câu JP và bản thô theo năm câu hỏi dưới đây trước khi chốt các câu tiền kiểm. Sang Pha 2, dùng lại năm câu hỏi cho các câu khó mới gặp. Nếu sửa câu đã khóa, đồng bộ tiền kiểm theo skill dịch.
-> - **`[Gốc JP]`**: *(Trích câu tiếng Nhật)*
-> - **`[Bản Thô 1:1]`** dùng để đối chiếu từng ý và quan hệ giữa các vế trước khi chốt câu tiếng Việt.
-> - **`[Định vị ngữ cảnh & Kiểm toán 5 Câu Hỏi & Chốt]`**: *(Trước khi chốt từ, quét nhanh 3 tín hiệu khách quan ngay trên câu gốc: (a) Mục đích phát ngôn của câu/đoạn trong mạch văn; (b) Bằng chứng mặt chữ nguyên tác — từ trung tính/kỹ thuật, đời thường mộc mạc, khẩu ngữ/rút gọn/cảm thán hay trang trọng; (c) Chủ thể & quan hệ giao tiếp hiện thời để giữ đúng thanh điệu nhân vật, không để khẩu khí của cảnh bông đùa tràn sang đoạn giải thích trung tính và tuyệt đối không mượn cớ ngữ cảnh để thêm từ tô vẽ. Sau đó dùng 5 câu hỏi dưới đây để kiểm tra `[Bản Thô 1:1]`)*:
-
-1. *Kiểm tra Đủ nghĩa, Kết hợp từ & Tự nhiên Đơn ngữ Tiếng Việt:* Đọc tách biệt `[Bản Thô 1:1]` hoàn toàn bằng tiếng Việt (tạm rời mặt chữ gốc) để kiểm tra xem câu đã đúng ngữ pháp, **đủ sắc thái từ gốc**, **hợp ngữ cảnh với chủ thể câu**, **đúng kết hợp từ danh–động–tính tự nhiên** (không ghép gượng/sai trường nghĩa), và **không dính vết dịch máy** (danh từ hóa hành chính, chuỗi định ngữ nhánh trái nặng nề, lặp chủ đề thừa, hay dịch bám nghĩa đen vật lý các động từ ghép/quán dụng ngữ/phó từ chỉ điểm) chưa. **Chỉ chốt luôn `[Bản Thô 1:1]` khi đã thỏa toàn bộ các điều kiện này.** Nếu câu bị tối nghĩa, gãy kết hợp từ, thiếu từ chức năng bắt buộc hoặc dính vết dịch máy ➔ hiệu chỉnh bằng nghĩa cụm từ tương đương hoặc điều chỉnh vị trí từ/vế cho tự nhiên tiếng Việt mà không thêm ý mới.
-2. *Kiểm dấu ngắt, từ nối và lượng ý.* Dấu ngắt hoặc từ nối có giúp đoạn Việt rõ hơn và giữ đúng quan hệ gốc không? Giữ cách ngắt đạt cả hai điều kiện. Sửa khi cách ngắt làm treo vế phụ, khi từ nối thêm quan hệ lạ, hoặc khi bản dịch thiếu chủ thể, tân ngữ, chỉ dấu thời điểm hay thành phần nghĩa cần thiết. Dùng cảnh báo dung lượng để rà chỗ có thể thừa hoặc thiếu ý.
-3. *Cân bằng Tầng Từ Vựng 2 Chiều (Chống nâng cấp bóng bẩy & Chống hạ cấp suồng sã):* Động từ, tính từ và cách diễn đạt trong câu chốt có đứng đúng tầng từ vựng tương xứng với bằng chứng mặt chữ nguyên tác và mục đích phát ngôn hiện thời không? Kiểm tra cả hai chiều: (a) Không nâng cấp từ đơn giản thành Hán-Việt bóng bẩy / văn học cũ / cải lương sến súa (Bảng 1, 2, 3); và (b) Không tự ý hạ cấp từ ngữ trung tính/kỹ thuật sang tiếng lóng hay khẩu ngữ suồng sã quá đà chỉ vì sợ cảm giác "dịch cứng" (chi tiết ranh giới ngữ cảnh tra cứu qua `style_extractor.py 8`). Lưu ý: việc chọn từ/cụm từ thuần Việt phổ thông chuẩn mực khớp ngữ cảnh thay cho nghĩa đen lạc ngữ cảnh hoặc ghép chữ gượng gạo là hiệu chỉnh ngữ nghĩa bắt buộc, không bị tính là nâng cấp từ vựng.
-4. *Phân định Từ láy & Thành ngữ:* Các từ láy trong câu chốt có phải là từ láy từ vựng phổ thông mang trực tiếp nghĩa từ điển của từ gốc hoặc tương ứng với từ tượng thanh/tượng hình trong nguyên tác không? Nếu là từ láy tu từ/tượng thanh tự bịa hoặc thành ngữ thay thế câu trần thuật mộc mạc ➔ **XÓA BỎ**.
-5. *Kiểm tra cách vận dụng `human-samples.md`.* Kỹ thuật học từ mẫu có giúp câu Việt rõ nghĩa, thuận nhịp hoặc giữ đúng sắc thái của nguyên tác không? Chẳng hạn, nếu câu JP chỉ kể lại một sự việc, giữ mức độ biểu cảm của lời kể. Chọn từ theo câu JP và mạch đoạn đang dịch. Chỉ dùng từ lóng, từ nhấn mạnh hoặc cách nói đặc thù khi nguyên tác có căn cứ tương ứng.
-
-**Chốt tiền kiểm ở Pha 1.** Sau khi đối chiếu theo năm câu hỏi, ghi bản chốt và kết quả cần thiết vào `.agents/resources/[số].preflight.json`, rồi chạy `preflight_validator.py`. Với `special_structure_exception`, ghi mục hướng dẫn về cú pháp đã dùng trong `reference`. Với các câu khóa hoặc câu đối chiếu có tham khảo tài liệu, ghi đúng mã hướng dẫn và mã mẫu đã dùng theo skill dịch.
-
-### Giai đoạn 4: Bộ Lọc Tự Thẩm Định Âm Tính & Chốt Chặn Cơ Học (Write-First, Lint-Once)
-1. **Tự rà soát và ghi thẳng ra file:**
-   - Rà soát nhanh dựa trên bảng bẫy của `context_matcher.py` để đảm bảo bản dịch sạch từ cấm và đúng chuẩn dấu câu, rồi ghi ra file đích (`[số].md` hoặc `.preflight.json`). **Tuyệt đối không gọi `linter.py -t` lẻ tẻ từng câu trước khi ghi file.**
-2. **Bộ lọc quét âm tính cơ học trên file (Negative Linter Pass):**
-   - Sau khi đã ghi file, chạy `python -B .agents/skills/novel-translator/scripts/linter.py [số].md` để quét toàn bộ 1 lần và sửa lại nếu còn lỗi cho tới khi đạt tuyệt đối `0 errors`.
-   - Sau khi căn chỉnh song ngữ bằng `aligner.py`, bắt buộc chạy `python -B .agents/skills/novel-translator/scripts/linter.py --aligned .agents/resources/[số].aligned.json` để kiểm soát trần dung lượng (Length Ceiling) trước khi gửi cho Subagent.
+Thao tác xuất hồ sơ tiền kiểm và lệnh kiểm định cơ học thực hiện theo [SKILL.md](../skills/novel-translator/SKILL.md) và [tooling-guide.md](../references/tooling-guide.md) (ghi file hoàn chỉnh trước khi chạy `linter.py`, không gọi `linter.py --text` lẻ tẻ từng câu).

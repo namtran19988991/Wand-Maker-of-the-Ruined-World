@@ -89,11 +89,150 @@ SAMPLE_ANCHOR = re.compile(
 LIST_ITEM = re.compile(r"^([ \t]*)(?:[-*+]|\d+\.)\s+")
 
 
+def extract_jp_vi_pairs(block_text: str) -> list[tuple[str, str]]:
+    """Trích các cặp (JP gốc, VI chuẩn) từ các dòng blockquote trong một khối mẫu."""
+    jp_lines: list[str] = []
+    vi_lines: list[str] = []
+    mode: str | None = None
+    for line in block_text.splitlines():
+        stripped = line.strip()
+        if re.match(r"^-\s+\*\*Bản gốc \(JP\)", stripped, re.IGNORECASE):
+            mode = "jp"
+            continue
+        if re.match(r"^-\s+\*\*Bản dịch chuẩn người dịch \(VI\)", stripped, re.IGNORECASE):
+            mode = "vi"
+            continue
+        if stripped.startswith("- **") or stripped.startswith("### "):
+            mode = None
+            continue
+        if mode and stripped.startswith(">"):
+            quote = stripped.lstrip(">").strip()
+            if quote:
+                if mode == "jp":
+                    jp_lines.append(quote)
+                else:
+                    vi_lines.append(quote)
+    return list(zip(jp_lines, vi_lines))
+
+
+def _match_jp_phrase(phrase: str, jp_sentence: str) -> bool:
+    clean = re.sub(r"[\[\]\s\u3000]+", "", phrase).strip()
+    parts = [p.strip() for p in re.split(r"\.{2,}|…", clean) if p.strip()]
+    if not parts:
+        return False
+    pattern = ".*?".join(re.escape(p) for p in parts)
+    if re.search(pattern, jp_sentence):
+        return True
+    longest = max(parts, key=len)
+    return len(longest) >= 4 and longest in jp_sentence
+
+
+def match_pairs_for_point(
+    point_body: str,
+    pairs: list[tuple[str, str]],
+    block_point_count: int,
+    point_idx: int,
+) -> list[tuple[str, str]]:
+    """Ghép đúng cặp (JP, VI) tương ứng cho một tiểu mục dựa trên cụm JP trong backticks."""
+    if not pairs:
+        return []
+    raw_bt = re.findall(r"`([^`]+)`", point_body)
+    jp_phrases = []
+    for bt in raw_bt:
+        for sub in bt.split("/"):
+            sub_clean = re.sub(r"[\[\]\s\u3000…\.]+", "", sub).strip()
+            if len(sub_clean) >= 2 and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", sub_clean):
+                jp_phrases.append(sub.strip())
+
+    matched_indices: list[int] = []
+    for phrase in jp_phrases:
+        for idx, (jp, _) in enumerate(pairs):
+            if _match_jp_phrase(phrase, jp) and idx not in matched_indices:
+                matched_indices.append(idx)
+
+    if matched_indices:
+        return [pairs[i] for i in sorted(matched_indices)]
+    if len(pairs) == 1:
+        return pairs
+    if len(pairs) == block_point_count and 0 <= point_idx < len(pairs):
+        return [pairs[point_idx]]
+    return []
+
+
+def format_unified_point(raw_body: str, matched_pairs: list[tuple[str, str]]) -> str:
+    """Chuẩn hóa hiển thị tiểu mục theo khung đồng nhất: Kỹ thuật / JP gốc / VI chuẩn / Phân tích."""
+    lines = raw_body.splitlines()
+    first = lines[0].strip()
+    m = re.match(
+        rf"^(?:[-*+]|\d+\.)\s+\*\*\[{SAMPLE_ID}\]\s*(?P<title>.+?)\*\*(?P<tail>.*)$",
+        first,
+        re.IGNORECASE,
+    )
+    if not m:
+        return raw_body
+
+    title = m.group("title").strip().rstrip(":：").strip()
+    tail = m.group("tail").strip().lstrip(":：").strip()
+
+    sub_lines: list[str] = []
+    for line in lines[1:]:
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if matched_pairs and re.match(r"^[-*+]?\s*\*Nguyên tác cú pháp JP:\*", stripped, re.IGNORECASE):
+            continue
+        sub_lines.append(stripped)
+
+    out = [f"  • Kỹ thuật  : {title}"]
+    for jp, vi in matched_pairs:
+        out.append(f"  • JP gốc    : {jp}")
+        out.append(f"  • VI chuẩn  : {vi}")
+
+    if tail and not sub_lines:
+        out.append(f"  • Phân tích : {tail}")
+    elif tail and sub_lines:
+        out.append(f"  • Phân tích : {tail}")
+        for sl in sub_lines:
+            out.append(f"    {sl}")
+    elif sub_lines:
+        if len(sub_lines) == 1:
+            out.append(f"  • Phân tích : {sub_lines[0].lstrip('-* ').strip()}")
+        else:
+            out.append("  • Phân tích :")
+            for sl in sub_lines:
+                out.append(f"    {sl}")
+
+    return "\n".join(out)
+
+
 def index_sample_examples(sections, syntax_only=False):
-    """Lập chỉ mục các phân mục như 17A và điểm phân tích như 17A.2."""
+    """Lập chỉ mục các phân mục như 17A và điểm phân tích như 17A.2 (chuẩn hóa khung JP/VI/Phân tích)."""
     examples = {}
     for section in sections.values():
         lines = section["body"].splitlines()
+        # Tách các khối (theo ### nếu có, hoặc toàn bộ mục lớn) để trích cặp JP-VI chính xác theo phân mục
+        block_ranges: list[tuple[int, int]] = []
+        sub_starts = [i for i, l in enumerate(lines) if l.strip().startswith("### ") and not l.strip().startswith("### Bài học")]
+        if sub_starts:
+            for idx, s in enumerate(sub_starts):
+                e = sub_starts[idx + 1] if idx + 1 < len(sub_starts) else len(lines)
+                block_ranges.append((s, e))
+        else:
+            block_ranges.append((0, len(lines)))
+
+        # Đếm số tiểu mục trong mỗi khối và trích cặp JP-VI của khối
+        line_to_block: dict[int, tuple[list[tuple[str, str]], int, int]] = {}
+        for b_start, b_end in block_ranges:
+            b_text = "\n".join(lines[b_start:b_end])
+            pairs = extract_jp_vi_pairs(b_text)
+            point_lines = []
+            for i in range(b_start, b_end):
+                anc = SAMPLE_ANCHOR.match(lines[i])
+                if anc and anc["indent"] is not None:
+                    point_lines.append(i)
+            for p_idx, p_line in enumerate(point_lines):
+                line_to_block[p_line] = (pairs, len(point_lines), p_idx)
+
         for start, line in enumerate(lines):
             anchor = SAMPLE_ANCHOR.match(line)
             if not anchor:
@@ -112,7 +251,11 @@ def index_sample_examples(sections, syntax_only=False):
             if code in examples:
                 sys.exit(f"Mã mẫu bị trùng trong human-samples.md: {code}")
             body = "\n".join(lines[start:end]).strip()
-            if syntax_only and indent is None:
+            if indent is not None:
+                pairs, pt_count, pt_idx = line_to_block.get(start, ([], 0, 0))
+                matched_pairs = match_pairs_for_point(body, pairs, pt_count, pt_idx)
+                body = format_unified_point(body, matched_pairs)
+            elif syntax_only:
                 body = extract_syntax_insights(section["num"], body)
             examples[code] = body
     return examples

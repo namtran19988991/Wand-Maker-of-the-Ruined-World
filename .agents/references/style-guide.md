@@ -63,6 +63,7 @@ Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật 
    - Chỉ giữ khi câu mang ý nghĩa **định danh / diễn giải chính thức danh hiệu, tên riêng đặc thù** của đối tượng đó dấu `『』` sẽ được thay thế thành `""` hoặc `''` nếu trong đoạn hội thoại:
      - *Ví dụ:* `cô gái ấy được gọi là "Phù Thủy Ome"`
      - *Ví dụ:* `"có thể anh chưa biết, người ta gọi tôi là 'Phù Thủy Ome'"`
+   - **Ngoặc lồng trong thoại (`「...『...』...」`):** Khi nguyên tác dùng `『...』` lồng bên trong lời thoại `「...」` (dù là trích dẫn câu nói, suy nghĩ giả định hay danh hiệu), đổi thành nháy đơn `'...'` bên trong ngoặc kép `"...'...'..."` (ví dụ: `"Nếu hỏi thẳng 'Đây có phải là tỏ tình không?' thì..."`).
 2. **Khi nào BẮT BUỘC BỎ dấu `『』`:**
    - Nếu câu chỉ nhắc đến đối tượng như một **bổ ngữ thông thường** trong câu trần thuật:
      - ❌ *Sai:* `Tôi và 『Phù Thủy Ome』cùng bước vào trong nhà.`
@@ -98,8 +99,13 @@ Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật 
        - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
        - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
      - Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*).
-3. **Kéo dài ngữ khí (`〜` / `～`) & Kéo dài nguyên âm:**
-   - **Dấu sóng kéo dài ngữ khí (`〜`, `～`):** Khi nguyên tác dùng `〜` hoặc `～` ở thán từ, tiếng gọi hay cuối câu (như `あ～`, `へぇ～`, `Drago～!`), thống nhất chuyển sang dấu `~` ASCII (`"À~"`, `"Ồ~"`, `"Drago~!"`), tuyệt đối không để sót ký tự `〜` / `～` toàn giác tiếng Nhật.
+3. **Dấu ba chấm, kéo dài ngữ khí (`〜` / `～`), khoảng số, chuỗi `――` đầu thoại & kéo dài nguyên âm:**
+   - **Dấu ba chấm (`…`):** Chuyển `……` (2 ký tự `…`) thành `...`. Với chuỗi từ 3 ký tự `…` trở lên (`…………`), dùng tối đa 6 dấu `......` và bỏ dấu `。` đi kèm ngay sau nếu có (`…………。` → `......`, giữ khoảng trắng ngăn câu nếu phía sau bắt đầu câu mới).
+   - **Dấu sóng (`〜`, `～`):**
+     - Kéo dài ngữ khí ở thán từ, tiếng gọi, cuối câu (`あ～`, `へぇ～`, `Drago～!`) hoặc phụ đề/trang trí (`～大利賢師の気持ちを添えて～`): thống nhất chuyển sang dấu `~` ASCII (`"À~"`, `"Ồ~"`, `"Drago~!"`, `~Kèm theo tấm lòng của Oori Kenshi~`).
+     - Khoảng số (`１～３mm`): đổi thành `-` (`1 - 3 mm`) hoặc dịch `từ 1 đến 3mm` đều được; trường hợp mang ý xấp xỉ thì dịch thành `xấp xỉ 3 mm`.
+     - Mọi trường hợp `〜`/`～` khác chưa rõ cách xử lý: mặc định chuyển sang dấu `~` ASCII, tuyệt đối không để sót ký tự `〜`/`～` toàn giác tiếng Nhật.
+   - **Chuỗi gạch ngang đầu thoại (`――` / `――――`):** Chuyển thành dấu ba chấm `...` tùy theo độ dài `――` (thông thường `――` tương ứng `...`, tối đa 6 dấu `......`; ví dụ `「――――という訳で...」` → `"......Tóm lại là như vậy đấy..."`).
    - **Từ / tiếng hô kéo dài nguyên âm:** Thống nhất dùng cách kéo dài ký tự chữ cái tương ứng mức độ trong nguyên tác (ví dụ `うおおおおおおお` → `Uooooooo`, tiếng hét `すごい` → `ĐỈNH QUÁÁÁ`). Riêng dấu `ー` bên trong ngoặc ma pháp ngữ `(...)` vẫn chuyển thành gạch nối `-` theo Mục 7.
 
 ---

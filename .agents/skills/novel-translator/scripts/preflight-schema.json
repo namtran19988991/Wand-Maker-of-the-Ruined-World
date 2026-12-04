@@ -1,23 +1,23 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "PreflightThinkingReport",
-  "description": "Schema cho hồ sơ tiền kiểm mới trước khi dịch. Validator có chế độ riêng cho hồ sơ cũ chưa ghi vị trí dòng JP.",
+  "title": "PreflightThinkingReportV2",
+  "description": "Schema tiền kiểm gọn (v2) áp dụng cho chương mới: khóa bẫy thực tế và danh sách câu khóa tổng hợp.",
   "type": "object",
   "required": [
     "chapter",
     "anti_ai_traps_identified",
-    "syntactic_rhythm_locks",
-    "key_sentences_drill",
-    "structural_parity_commitments"
+    "locked_sentences"
   ],
+  "additionalProperties": false,
   "properties": {
     "chapter": {
       "type": "integer",
+      "minimum": 1,
       "description": "Số thứ tự chương đang dịch"
     },
     "anti_ai_traps_identified": {
       "type": "array",
-      "description": "Danh sách các từ/cụm từ tiếng Nhật trong chương có nguy cơ cao bị dịch máy hoặc nâng cấp từ vựng",
+      "description": "Danh sách các từ/cụm JP trong chương có nguy cơ bị dịch máy hoặc nâng cấp từ vựng (tối đa 3 - 5 - 7 theo dung lượng)",
       "items": {
         "type": "object",
         "required": [
@@ -43,7 +43,7 @@
           },
           "mandatory_plain_vietnamese": {
             "type": "string",
-            "description": "Phương án dịch theo nghĩa và giọng ở lần xuất hiện đã chọn."
+            "description": "Phương án dịch mộc mạc theo nghĩa và giọng ở lần xuất hiện đã chọn."
           },
           "rule_reference": {
             "type": "string",
@@ -52,23 +52,28 @@
         }
       }
     },
-    "syntactic_rhythm_locks": {
+    "locked_sentences": {
       "type": "array",
-      "description": "Danh sách câu khóa nhịp cú pháp (ngưỡng 2 - 4 - 6), gồm câu giữ nhịp gốc và câu cần đổi cú pháp theo hướng dẫn cú pháp và nhịp trong expression-guide.md",
+      "description": "Danh sách câu khó cần đối chiếu và khóa bản dịch mẫu trước khi dịch (ngưỡng 2 - 4 - 5 theo dung lượng chương)",
       "minItems": 1,
       "items": {
         "type": "object",
         "required": [
-          "jp_sentence",
           "jp_start_line",
+          "jp_sentence",
           "lock_type",
-          "syntax_rationale",
-          "locked_vietnamese"
+          "locked_vietnamese",
+          "note"
         ],
         "properties": {
+          "jp_start_line": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
+          },
           "jp_sentence": {
             "type": "string",
-            "description": "Câu tiếng Nhật gốc cần khóa nhịp hoặc các câu gốc liên tiếp nếu bản dịch gộp câu"
+            "description": "Câu tiếng Nhật gốc (hoặc các câu gốc liên tiếp nếu bản dịch gộp câu)."
           },
           "lock_type": {
             "type": "string",
@@ -76,104 +81,20 @@
               "clause_parity_lock",
               "special_structure_exception"
             ],
-            "description": "'clause_parity_lock' nếu giữ nhịp gốc, 'special_structure_exception' nếu cần đổi cú pháp theo hướng dẫn cú pháp và nhịp trong expression-guide.md"
-          },
-          "syntax_rationale": {
-            "type": "string",
-            "description": "Nêu lý do giữ nhịp gốc hoặc chỉ ra chỗ vướng trong bản Việt và cách điều chỉnh theo hướng dẫn cú pháp và nhịp trong expression-guide.md"
+            "description": "'clause_parity_lock' nếu giữ nhịp gốc, 'special_structure_exception' nếu cần điều chỉnh cú pháp theo expression-guide.md."
           },
           "locked_vietnamese": {
             "type": "string",
-            "description": "Bản dịch tiếng Việt đã khóa nhịp chuẩn, áp dụng trực tiếp khi dịch"
+            "description": "Bản dịch tiếng Việt đã đối chiếu 5 câu hỏi kiểm toán, áp dụng trực tiếp ở Pha 2."
           },
           "reference": {
             "type": "string",
-            "description": "Bắt buộc khi có tham khảo human-samples.md, expression-guide.md hoặc style-guide.md (và bắt buộc với special_structure_exception). Hồ sơ mới bắt buộc có ít nhất 1 dẫn chiếu mã mẫu cụ thể 'human-samples.md Mục <mã>' trong syntactic_rhythm_locks hoặc key_sentences_drill. Định dạng tương tự audit.json: 'expression-guide.md Mục X (...) | human-samples.md Mục X.Y (Ví dụ: \"...\" - <tên kỹ thuật>)'"
+            "description": "Bắt buộc với special_structure_exception và khi có tham khảo tài liệu. Toàn hồ sơ bắt buộc có ít nhất 1 dẫn chiếu mã mẫu cụ thể 'human-samples.md Mục <mã>'."
           },
-          "jp_start_line": {
-            "type": "integer",
-            "minimum": 1,
-            "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
+          "note": {
+            "type": "string",
+            "description": "Ghi chú 1 dòng ngắn về lý do giữ/đổi nhịp và điểm cần chú ý (đủ ý, từ mộc mạc, tầng từ vựng)."
           }
-        }
-      }
-    },
-    "key_sentences_drill": {
-      "type": "array",
-      "description": "Phẫu thuật tự vấn 5 câu hỏi cho các câu then chốt / phức tạp trong chương",
-      "minItems": 1,
-      "items": {
-        "type": "object",
-        "required": [
-          "jp_sentence",
-          "jp_start_line",
-          "semantic_completeness_check",
-          "zero_padding_check",
-          "plain_verb_check",
-          "length_ceiling_target",
-          "locked_vietnamese"
-        ],
-        "properties": {
-          "scene_block_id": {
-            "type": "integer",
-            "description": "Tương thích file cũ. Với file mới dùng jp_start_line."
-          },
-          "jp_sentence": {
-            "type": "string",
-            "description": "Câu Nhật cần đối chiếu kỹ hoặc các câu gốc liền nhau nếu bản dịch gộp câu"
-          },
-          "zero_padding_check": {
-            "type": "string",
-            "description": "Kiểm tra Zero-Padding: Đã cắt bỏ những thán từ, phó từ mức độ, liên từ thừa thãi nào?"
-          },
-          "plain_verb_check": {
-            "type": "string",
-            "description": "Kiểm tra động từ/tính từ mộc mạc: Đã triệt tiêu từ Hán-Việt bóng bẩy nào?"
-          },
-          "length_ceiling_target": {
-            "type": "string",
-            "description": "Ghi 'tham chiếu ở hậu kiểm', hoặc ghi tỷ lệ nếu đã tính. Tỷ lệ không dùng để ép ngắn câu."
-          },
-          "semantic_completeness_check": {
-            "type": "string",
-            "description": "Bắt buộc với hồ sơ mới. Xác nhận câu khóa đủ nghĩa, đúng sắc thái và đọc tự nhiên trong cả đoạn, với những thành phần ngữ pháp tiếng Việt cần thiết."
-          },
-          "locked_vietnamese": {
-            "type": "string",
-            "description": "Bản dịch tiếng Việt chuẩn mực đã khóa, dùng trực tiếp khi viết file"
-          },
-          "reference": {
-            "type": "string",
-            "description": "Bắt buộc khi câu phẫu thuật có tham khảo từ human-samples.md, expression-guide.md hoặc style-guide.md (tương tự trường reference của audit.json). Hồ sơ mới bắt buộc có ít nhất 1 dẫn chiếu mã mẫu cụ thể 'human-samples.md Mục <mã>' trong syntactic_rhythm_locks hoặc key_sentences_drill. Ghi rõ số mục và ví dụ đối chiếu nếu dùng human-samples.md."
-          },
-          "jp_start_line": {
-            "type": "integer",
-            "minimum": 1,
-            "description": "Số dòng bắt đầu câu gốc trong [số]_jp.txt, đếm từ 1."
-          }
-        }
-      }
-    },
-    "structural_parity_commitments": {
-      "type": "object",
-      "description": "Cam kết các nguyên tắc cấu trúc bất biến cho chương này",
-      "required": [
-        "no_implicit_exposition",
-        "no_melodrama",
-        "no_onomatopoeia_invention"
-      ],
-      "properties": {
-        "no_implicit_exposition": {
-          "type": "boolean",
-          "description": "Cam kết không tự ý giải nghĩa ngầm làm dài câu"
-        },
-        "no_melodrama": {
-          "type": "boolean",
-          "description": "Cam kết triệt tiêu cảm xúc sến súa, cải lương, kịch tính hóa"
-        },
-        "no_onomatopoeia_invention": {
-          "type": "boolean",
-          "description": "Cam kết không tự bịa thêm từ láy khi bản gốc không có từ tượng thanh"
         }
       }
     }

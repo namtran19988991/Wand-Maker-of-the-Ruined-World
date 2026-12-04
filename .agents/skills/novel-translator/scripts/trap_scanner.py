@@ -22,9 +22,19 @@ os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 
 NON_HONORIFIC_SAMA_WORDS = (
     "様子", "模様", "様々", "同様", "仕様", "多様", "異様", "一様", "有様",
-    "左様", "様相", "様式", "様態", "生き様", "死に様", "見様", "貴様",
+    "左様", "様相", "様式", "様態", "様変わり", "態様", "文様", "様付け",
+    "生き様", "死に様", "見様", "貴様",
     "お陰様", "お疲れ様", "ご苦労様", "ご馳走様",
 )
+
+NON_TRAP_RASHII_WORDS = (
+    "素晴らしい", "すばらしい", "珍しい", "めずらしい", "可愛らしい", "かわいらしい",
+    "愛らしい", "馬鹿らしい", "ばからしい", "アホらしい", "あほらしい",
+    "わざとらしい", "いやらしい", "嫌らしい", "みすぼらしい", "誇らしい",
+    "しおらしい", "新らしい", "あたらしい",
+)
+
+SENTENCE_END_CHARS = ("。", "！", "!", "？", "?", "」", "』", "…", "〜", "～", "\n", "\r")
 
 
 def clean_text(text: str) -> str:
@@ -151,19 +161,66 @@ def find_phrase_positions(text: str, phrase: str) -> list[int]:
                     if not valid:
                         break
         elif phrase == "だし":
-            after = text[idx + 2 : idx + 5]
+            after_1 = text[idx + 2 : idx + 3]
+            if after_1 and after_1 not in SENTENCE_END_CHARS:
+                valid = False
+            else:
+                prev_1 = text[idx - 1] if idx >= 1 else ""
+                prev_2 = text[idx - 2 : idx] if idx >= 2 else ""
+                if prev_1 == "た":
+                    before_ta = text[idx - 2] if idx >= 2 else ""
+                    if idx == 1 or before_ta in "。、！？!?「『（( \t\n\r\u3000":
+                        valid = False
+                elif prev_2 in (
+                    "漏れ", "飛び", "駆け", "走り", "取り", "切り", "生み", "踏み",
+                    "逃げ", "思い", "引き", "呼び", "噴き", "溢れ", "流れ",
+                ):
+                    valid = False
+        elif phrase == "もん":
+            after_1 = text[idx + 2 : idx + 3]
             prev_1 = text[idx - 1] if idx >= 1 else ""
             prev_2 = text[idx - 2 : idx] if idx >= 2 else ""
-            if prev_1 == "た":
-                before_ta = text[idx - 2] if idx >= 2 else ""
-                if idx == 1 or before_ta in "。、！？!?「『（( \t\n\r\u3000":
-                    valid = False
-            elif after.startswith(("た", "て", "ま", "な")):
+            prev_3 = text[idx - 3 : idx] if idx >= 3 else ""
+            prev_4 = text[idx - 4 : idx] if idx >= 4 else ""
+            if after_1 and after_1 not in SENTENCE_END_CHARS:
                 valid = False
-            elif prev_2 in (
-                "漏れ", "飛び", "駆け", "走り", "取り", "切り", "生み", "踏み",
-                "逃げ", "思い", "引き", "呼び", "噴き", "溢れ", "流れ",
-            ) and not after.startswith(("な", "よ", "ね")):
+            elif prev_1 in ("そ", "こ", "あ", "ど", "な") and (prev_2 in ("そん", "こん", "あん", "どん") or prev_4 == "みたい"):
+                valid = False
+            elif prev_3 in ("みたい", "食いも"[0:2], "飲みも"[0:2], "生きも"[0:2], "化けも"[0:2]):
+                valid = False
+            elif prev_2 in ("食い", "飲み", "生き", "化け", "いい", "よい"):
+                valid = False
+        elif phrase == "けど":
+            after_1 = text[idx + 2 : idx + 3]
+            if after_1 and after_1 not in SENTENCE_END_CHARS:
+                valid = False
+        elif phrase == "らしい":
+            prev_2 = text[idx - 2 : idx] if idx >= 2 else ""
+            prev_1 = text[idx - 1] if idx >= 1 else ""
+            for w in NON_TRAP_RASHII_WORDS:
+                w_pos = w.find("らしい")
+                if w_pos != -1:
+                    cand_start = idx - w_pos
+                    if cand_start >= 0 and text[cand_start : cand_start + len(w)] == w:
+                        valid = False
+                        break
+            if valid and (
+                prev_2 in ("いる", "いた", "てる", "てた", "ある", "った", "ない", "れる", "れた", "せる", "せた", "する", "した", "くる", "きた", "なる", "だっ")
+                or prev_1 in ("る", "た", "い")
+            ):
+                valid = False
+        elif phrase == "と言って":
+            after = text[idx + 4 : idx + 8]
+            if after.startswith(("いる", "いた", "る", "た", "も", "は", "いい", "よい", "過言", "差し支え")):
+                valid = False
+        elif phrase == "特に":
+            clause_tail = re.split(r"[。、！？!?「」\n\r]", text[idx + 2 : idx + 22], maxsplit=1)[0]
+            if any(neg in clause_tail for neg in ("なく", "ない", "なかっ", "ず", "ません", "ねぇ", "ねえ")):
+                valid = False
+        elif phrase == "という":
+            after_1 = text[idx + 3 : idx + 4]
+            prev_5 = text[max(0, idx - 5) : idx]
+            if (after_1 and after_1 not in ("。", "が", "、", "\n", "\r")) or prev_5.endswith(("どちらか", "なん")):
                 valid = False
         elif phrase == "たら":
             after = text[idx + 2 : idx + 5]
@@ -445,4 +502,6 @@ if __name__ == "__main__":
             matched_lines = matched_lines[:args.limit]
         for line_no, phrase, line in matched_lines:
             display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
-            print(f"  Dòng {line_no} [{phrase}]: {display_line}")
+            line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
+            hit_note = f" (x{line_hits})" if line_hits > 1 else ""
+            print(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")

@@ -73,25 +73,30 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
      - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
        Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)`.
   2. **Bước B — Chuẩn hóa định dạng mẫu (kèm Chỉ mục ví dụ đối chiếu `[[Số thứ tự].Y]`):**
+     - Các dòng blockquote `>` trong `- **Bản gốc (JP):**` và `- **Bản dịch chuẩn người dịch (VI):**` bắt buộc viết **khớp 1:1 từng dòng** (dòng `>` thứ `i` ở JP tương ứng đúng dòng `>` thứ `i` ở VI).
+     - Mỗi tiểu mục `- **[[Số thứ tự].Y] [Tên kỹ thuật ngắn]:**` bắt buộc trích ít nhất 1 cụm JP nguyên văn trong backticks (`` `...` ``) xuất hiện trong dòng `Bản gốc (JP)` tương ứng để `sample_extractor.py -s <mã> --syntax` tự động ghép đúng cặp `JP gốc` + `VI chuẩn` theo khung đồng nhất (không cần lặp lại nguyên câu JP bằng dòng con riêng).
      ```markdown
      ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
 
      *Mô tả ngắn bối cảnh phân cảnh.*
 
      - **Bản gốc (JP):**
-       > [Trích đoạn tiếng Nhật]
+       > [Câu/đoạn tiếng Nhật 1]
+       > [Câu/đoạn tiếng Nhật 2]
 
      - **Bản dịch chuẩn người dịch (VI):**
-       > [Trích đoạn tiếng Việt chuẩn của người dùng]
+       > [Câu/đoạn tiếng Việt chuẩn 1 tương ứng dòng JP 1]
+       > [Câu/đoạn tiếng Việt chuẩn 2 tương ứng dòng JP 2]
 
      - **Điểm sáng người dịch cần học tập:**
-       - **[[Số thứ tự].1] [Tên kỹ thuật ngắn]:** [Phân tích kèm cụm JP đối chiếu (`...`) để `sample_extractor.py --audit/--syntax` trích xuất được chỉ mục ví dụ đối chiếu]
-       - **[[Số thứ tự].2] [Tên kỹ thuật ngắn]:** [Phân tích ngắn gọn nghệ thuật chọn từ và ngắt câu]
+       - **[[Số thứ tự].1] [Tên kỹ thuật ngắn] (`cụm JP trích nguyên văn`):** [Phân tích kỹ thuật chọn từ, ngắt nhịp hoặc xử lý cú pháp]
+       - **[[Số thứ tự].2] [Tên kỹ thuật ngắn] (`cụm JP trích nguyên văn`):** [Phân tích ngắn gọn nghệ thuật chọn từ và ngắt câu]
      ```
 - 🛡️ **Chốt chặn kiểm thử script bắt buộc (Post-Update Sample Extractor & Linter Verification):**
-  Ngay sau khi cập nhật `human-samples.md`, AI bắt buộc chạy 2 lệnh:
+  Ngay sau khi cập nhật `human-samples.md`, AI bắt buộc chạy 3 lệnh:
   1. `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list` ➔ Xác nhận script phân tích cú pháp bảng điều hướng và mục mới thành công 100%, không bị lỗi định dạng.
-  2. `python -B .agents/skills/novel-translator/scripts/linter.py --text "<đoạn bản dịch mẫu vừa thêm>"` ➔ Xác nhận mẫu mới sạch 100% từ cấm Linter (`✅ [CLEAN]`).
+  2. `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s <mã tiểu mục vừa thêm> --syntax` ➔ Xác nhận tiểu mục mới hiển thị đầy đủ khung đồng nhất gồm `Kỹ thuật`, `JP gốc`, `VI chuẩn` và `Phân tích`.
+  3. `python -B .agents/skills/novel-translator/scripts/linter.py --text "<đoạn bản dịch mẫu vừa thêm>"` ➔ Xác nhận mẫu mới sạch 100% từ cấm Linter (`✅ [CLEAN]`).
 
 ---
 

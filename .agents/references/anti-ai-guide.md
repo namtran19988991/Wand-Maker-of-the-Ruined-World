@@ -12,7 +12,7 @@
 
 | Từ gốc / Cấu trúc (JP) | Lối dịch AI sáo rỗng / Cấm dùng (❌) | Chuyển ngữ mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
-| `...てみせる` / `...てたまらない` / `...なれるよ` | *cho xem, cho mà xem, chết đi được* | *...đấy, ...vậy, ...thật là phiền phức* | Đuôi câu "...cho xem / ...cho mà xem" và cụm nhấn mạnh sáo rỗng là lối dịch thường thấy của AI, làm giảm giá trị văn bản. |
+| `...てみせる` / `...てたまらない` / `...なれるよ` | *cho xem, cho mà xem, chết đi được* | *...đấy, ...thật đấy, ...vậy, ...thật là phiền phức* | Đuôi câu "...cho xem / ...cho mà xem" và cụm nhấn mạnh "chết đi được" là lối dịch phóng đại sáo rỗng của AI, cấm tuyệt đối cả trong lời thoại trực tiếp (vd: "Ngại chết đi được" ➔ "Ngại thật đấy"). |
 | `たち` / `ら` | Lạm dụng từ *"lũ"*: *lũ người đó, lũ trẻ, lũ ma vật...* | Dùng từ tự nhiên: *đám người đó, bọn trẻ, đám ma vật...* | Dịch máy rập khuôn `たち, ら` thành *"lũ"* gây sắc thái hằn học gượng gạo. |
 | `いざという時` | *hữu sự, phòng khi hữu sự, lúc hữu sự* | *khi có biến, phòng khi có biến* | Từ *"hữu sự"* quá cổ kính, gây lạc quẻ với bối cảnh đời thường hiện đại. |
 | `〜しようとする` | *toan làm (toan nói, toan bước)* | *định làm, tính làm, thử làm, chuẩn bị làm* | Từ *"toan"* tạo cảm giác sến súa, sách vở; cần ưu tiên khẩu ngữ linh hoạt. |
@@ -50,7 +50,9 @@
 | `裏で` | *bức màn nhung, đằng sau bức màn nhung* | *trong bóng tối, đứng sau* | Bỏ cách ví von cải lương rập khuôn khi chỉ việc đứng sau hậu trường. |
 | `体面` | *bôi tro trát trấu* | *còn gì là thể diện, mất mặt* | Bỏ thành ngữ hoa mỹ rập khuôn làm sai lệch sắc thái mộc mạc của nhân vật. |
 | `複雑な心境` / `複雑な気持ち` | *ngổn ngang trăm mối* | *trở nên thật khó tả, tâm trạng phức tạp* | Bỏ thành ngữ cải lương rập khuôn khi diễn tả cảm xúc phức tạp. |
-| `忙しい` / `かっこいい` / `感動` | *tối mắt tối mũi, bận tối mắt tối mũi, bá cháy, ngầu bá cháy, ấm lòng ghê* | *rất bận, ngầu thật, có chút rung động* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
+| `忙しい` | *tối mắt tối mũi, bận tối mắt tối mũi* | *rất bận* | AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
+| `かっこいい` | *bá cháy, ngầu bá cháy* | *ngầu thật* | AI thích dùng từ lóng phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
+| `感動` | *ấm lòng ghê* | *có chút rung động, cảm động* | AI thích dùng từ cảm thán phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `クラス` | *thuộc phân lớp...* | *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
 | `かかるはずだった...` | *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | *vốn tưởng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
 | `心構え` | *sự chuẩn bị tâm lý* | *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |

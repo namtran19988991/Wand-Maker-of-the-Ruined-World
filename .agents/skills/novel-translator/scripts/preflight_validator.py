@@ -159,12 +159,12 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             elif phrase in matches_by_phrase and not find_phrase_positions(jp_lines[line - 1], phrase):
                 errors.append(
                     f"Bẫy #{idx}: Cụm {phrase!r} tại dòng {line} đã bị bộ lọc ngữ cảnh loại trừ (dương tính giả/bán giả); "
-                    "hãy chọn dòng khớp hợp lệ từ context_matcher.py hoặc trap_scanner.py."
+                    "hãy chọn dòng khớp hợp lệ từ trap_scanner.py."
                 )
 
         primary = matches_by_phrase.get(phrase)
         if primary is None:
-            errors.append(f"Bẫy #{idx}: {phrase!r} không khớp với bảng bẫy của chương (Mục 4 của context_matcher.py).")
+            errors.append(f"Bẫy #{idx}: {phrase!r} không khớp với bảng bẫy của chương (trap_scanner.py).")
         elif primary in matched_traps:
             errors.append(f"Bẫy #{idx}: Trùng bẫy {primary!r}.")
         else:

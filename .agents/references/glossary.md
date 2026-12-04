@@ -21,9 +21,9 @@
 | 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Adachi, hộ pháp cao trên 1m9 có hai sừng, từng bị ma lực bạo phát suốt hai năm rưỡi. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Danh xưng / Thân phận | Cố pháp sư Tokyo giỏi chính trị, sử dụng ma pháp máu hệ Daenikh; đã hy sinh. |
 | 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Danh xưng / Thân phận | Phù thủy Tokyo sở hữu ma pháp lửa hùng mạnh (Jin Ga). |
-| 八王子の魔女 (Hachioji no Majo) | Phù Thủy Xứ Hachioji | Danh xưng / Thân phận | Phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc. |
-| 世田谷の魔女 (Setagaya no Majo) | Phù Thủy Xứ Setagaya | Danh xưng / Thân phận | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
-| 江戸川の魔女 (Edogawa no Majo) | Phù Thủy Xứ Edogawa | Danh xưng / Thân phận | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại đoạt ma thạch. |
+| 八王子の魔女 (Hachioji no Majo) | Phù thủy xứ Hachioji | Danh xưng / Thân phận | Phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc. |
+| 世田谷の魔女 (Setagaya no Majo) | Phù thủy xứ Setagaya | Danh xưng / Thân phận | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
+| 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Danh xưng / Thân phận | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại đoạt ma thạch. |
 | 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Danh xưng / Thân phận | Phù thủy hợp nhất lươn điện khôi phục thủy sản Vịnh Tokyo. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển người chết não). |
 | 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản Hamura, từng đòi quyền sở hữu xác Đại Quái Thú. |
@@ -31,8 +31,8 @@
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
 | 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
-| 板橋の魔女 (Itabashi no Majo) | Phù Thủy Xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
-| 小金井の魔女 (Koganei no Majo) | Phù Thủy Xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
+| 板橋の魔女 (Itabashi no Majo) | Phù thủy xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
+| 小金井の魔女 (Koganei no Majo) | Phù thủy xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
 | さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Suginami; bản tính NEET ru rú trong phòng, tạo Golem người đá để thay mình diệt ma vật; thích đọc manga. |
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
@@ -64,7 +64,7 @@
 | 不可逆の死 / 大いなる死 | Cái chết không thể đảo ngược (Cái chết bất khả nghịch / Đại tử) | Khái niệm ma pháp ngữ | Khái niệm 'cái chết ma pháp' chỉ trạng thái mất sạch ma lực vĩnh viễn hóa thành tro bụi không thể cứu chữa. |
 | 儀式魔法 (Ritual magic) | Nghi thức ma pháp | Kỹ thuật ma pháp | Phương pháp hiệp lực niệm chú giữa nhiều người qua Gremlin song sinh để chia nhỏ lượng ma lực tiêu hao. |
 | 幽界捕食者 | Loài săn mồi cõi U Giới | Khái niệm ma pháp ngữ | Cụm từ ma pháp ngữ bí ẩn trong câu chú phì nhiêu gốc của Hoa Phù Thủy. |
-| 呪殺魔法 | Ma pháp nguyền rủa | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù Thủy Xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền rủa kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
+| 呪殺魔法 | Ma pháp nguyền rủa | Ma pháp công kích / Nguyền rủa | Ma pháp nguyền rủa nguyên bản của Phù thủy xứ Koganei; tiêu tốn lượng ma lực lớn nhưng có thể nguyền rủa kẻ địch trong tầm mắt nếu ma lực đối phương nhỏ hơn ma lực tiêu hao. |
 | 魔法反射魔法 | Ma pháp phản xạ ma pháp (Ma pháp phản xạ) | Ma pháp phòng thủ / Phản xạ | Ma pháp phản xạ lại các đòn ma pháp (với câu chú 'Trước hết hãy yêu thương lấy chính mình...'). |
 | 無名叙事詩 | Sử thi Vô danh | Khái niệm ma pháp ngữ | Thiên sử thi tráng lệ cổ xưa chưa rõ tiêu đề, được cho là cội nguồn trích dẫn của toàn bộ các câu niệm chú ma pháp. |
 | 無名叙事詩仮説 | Giả thuyết Sử thi Vô danh | Học thuyết ma pháp ngữ | Giả thuyết chủ lưu tại Khoa Ngôn ngữ Ma pháp cho rằng tất cả các câu niệm chú ma pháp đều là những đoạn trích từ một thiên sử thi duy nhất. |
@@ -75,7 +75,7 @@
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
 | 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
-| 調布の魔女 (Choufu no Majo) | **Phù Thủy Xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
+| 調布の魔女 (Choufu no Majo) | **Phù thủy xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
@@ -105,6 +105,10 @@
 | タルクェァ | **Tarukwea** | Ma pháp ngữ | Từ ma pháp ngữ thường dịch là 'vua', được Giáo sư Ohinata nghi ngờ là danh hiệu tôn kính bao hàm tên riêng (Vua Tarukwea). |
 | 氷河の魔法 | **Ma pháp băng hà** | Ma pháp băng | Ma pháp hệ băng của Lam Phù Thủy (phân biệt với đại ma pháp 大氷河魔法 - Ma pháp Đại Băng Hà). |
 | 無詠唱機構 | **Cơ cấu không cần niệm chú** | Cơ cấu | Cơ cấu trong trượng phép cho phép kích hoạt ma pháp không cần niệm chú qua kiểm soát ma lực (Reficul, Kyanos nâng cấp ở chương 83). |
+| 魔法的死 | **Cái chết ma pháp** | Khái niệm ma pháp | Trạng thái cạn kiệt ma lực tối đa khiến cơ thể hóa thành tro bụi và biến mất vĩnh viễn. |
+| 蘇生魔法 | **Ma pháp hồi sinh** | Ma pháp | Ma pháp hồi sinh người chết được dự đoán có tồn tại nhưng nhân loại chưa tìm thấy. |
+| 暗視魔法 | **Ma pháp nhìn đêm** | Ma pháp | Ma pháp nhìn trong bóng tối của Mục Ngọc Phù Thủy. |
+| 魔法解除魔法 | **Ma pháp giải trừ ma pháp** | Ma pháp | Ma pháp giải trừ hiệu ứng ma pháp mà Phù thủy xứ Edogawa từng sở hữu và Pháp sư vùng Iruma cũng học được. |
 
 ---
 
@@ -146,6 +150,9 @@
 | 凍れヴァアラー | **Đóng băng đi (Vaara)** | Thần chú hệ băng | Câu thần chú cơ bản hệ Vaara, được Kenshi đưa vào ma pháp trận nguyền rủa chống trộm cho Kyanos. |
 | かくしてミャオン泉はェトロヴ守り人のカー××味をエツァァト覚えたーッノ | **Thế rồi (Myaon), con suối (Etorovu) đã nhớ lấy (-tno) mùi vị (Etsaato) của người canh giữ (Kaa ××)** | Thần chú về suối | Lời niệm ma pháp thất bại liên quan tới suối do Hiyori đọc thử tại Chương 82. |
 | 千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ | **Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)** | Thần chú về suối | Lời niệm thứ hai về suối không phát huy hiệu quả (ma pháp thất bại) do Hiyori đọc thử tại Chương 82. |
+| 貴方がハトバト全てをラル棄て×××前へ進むならダウァワロフヤャ、私はィァ全てをラル拾いヒキジギ後にヒブン続くジャッ | **Nếu ngươi (Hatobato) vứt bỏ (×××) tất cả (Raru) để tiến về phía trước (Dauawarofuyaya), ta (Ia) sẽ nhặt lấy (Hikijigi) tất cả (Raru) mà tiếp bước (Jatt) theo sau (Hibun)** | Ma pháp lắp ghép hài cốt | Ma pháp của Cương Thi Phù Thủy tạo xúc tu tím từ mặt đất để thu gom và lắp ghép lại các mảnh xương rời rạc (Chương 84). |
+| 貴方がハトバト積み上げた×××屍の山×××・××××さえッロゥ連れてゴイレル行くシチヂ | **Ngay cả (Rrou) núi xác (××× ××××) mà ngươi (Hatobato) đã chất chồng (×××), Ta cũng sẽ mang (Goireru) tất cả theo cùng (Shichiji)** | Ma pháp biến thành zombie bậc cao | Ma pháp biến thành zombie mạnh nhất và tiêu hao nhiều ma lực nhất của Cương Thi Phù Thủy, giữ nguyên nhân cách và tư duy lúc còn sống nhưng vẫn lệ thuộc (Chương 84). |
+| ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
 
 ---
 
@@ -263,7 +270,7 @@
 | 文京区 (未来視の魔法使いの統治領域) | Khu vực quản lý của Tiên Tri Pháp Sư | Địa bàn thế lực | Quận Bunkyo, khu vực an toàn nhất Tokyo; phụ trách cứu tế chống nạn đói và bảo tồn an ninh. |
 | 荒川・台東区 (花の魔女の統治領域) | Địa bàn cai quản của Hoa Phù Thủy | Địa bàn thế lực | Quận Arakawa và Taito do Hoa Phù Thủy cai quản; trung tâm nông nghiệp ma pháp cung cấp lương thực. |
 | 足立区 (地獄の魔女の統治領域) | Địa bàn cai quản của Địa Ngục Phù Thủy | Địa bàn thế lực | Quận Adachi do Địa Ngục Phù Thủy cai quản; từng chìm trong thảm họa vì ma lực bạo phát suốt hai năm rưỡi. |
-| 八王子の統治領域 | Địa bàn cai quản của Phù Thủy Xứ Hachioji | Địa bàn thế lực | Thành phố Hachioji phía tây Tokyo, do Phù Thủy Xứ Hachioji quản lý bằng xích phong ấn. |
+| 八王子の統治領域 | Địa bàn cai quản của Phù thủy xứ Hachioji | Địa bàn thế lực | Thành phố Hachioji phía tây Tokyo, do Phù thủy xứ Hachioji quản lý bằng xích phong ấn. |
 | 回収班 (Kaishuu-han) | Đội thu gom | Tổ chức / Dân sự | Lực lượng chuyên thu hồi kim loại quý, đá quý và vật tư y tế trong phế tích đô thị dưới sự bảo hộ của Long Phù Thủy. |
 | 魔法語研究班 | Nhóm nghiên cứu ma pháp ngữ | Tổ chức / Học thuật | Nhóm nghiên cứu do cố Giáo sư Ohinata Souichi thành lập dưới sự bảo trợ của Hấp Huyết Pháp Sư, tiền thân của Đại Học Ma Pháp Tokyo. |
 | 魔女集会 / 魔女の集会 | Hội đồng Phù thủy | Tổ chức / Chính trị / Sự kiện | Cuộc họp định kỳ giữa các phù thủy/pháp sư tại Tokyo và phụ cận; cũng chỉ tổ chức quyền lực tối cao quản lý Tokyo. |
@@ -299,8 +306,8 @@
 | 東京都 (Tokyo-to) | Tokyo | Địa danh | Thủ đô Nhật Bản. |
 | 入間 (Iruma) | Iruma | Địa danh | Thành phố thuộc tỉnh Saitama giáp ranh Tokyo. |
 | 港区 (Minato-ku) | Quận Minato | Địa danh | Quận ven biển vịnh Tokyo, nơi quái thú khổng lồ từng đổ bộ. |
-| 八王子 (Hachioji) | Hachioji | Địa danh | Thành phố phía tây Tokyo, địa bàn Phù Thủy Xứ Hachioji. |
-| 世田谷 (Setagaya) | Setagaya | Địa danh | Quận phía tây nam Tokyo, địa bàn Phù Thủy Xứ Setagaya. |
+| 八王子 (Hachioji) | Hachioji | Địa danh | Thành phố phía tây Tokyo, địa bàn Phù thủy xứ Hachioji. |
+| 世田谷 (Setagaya) | Setagaya | Địa danh | Quận phía tây nam Tokyo, địa bàn Phù thủy xứ Setagaya. |
 | 東京スカイツリー (Tokyo Skytree) | Tháp Tokyo Skytree | Công trình kiến trúc | Tháp truyền hình nổi tiếng của Tokyo, bị quái thú nhổ làm vũ khí. |
 | 羽村市 (Hamura-shi) | Thành phố Hamura | Địa danh | Thành phố giáp Ome, bị đóng băng toàn bộ sau đòn Kyanos của Lam Phù Thủy. |
 | あきる野市 (Akiruno-shi) | Thành phố Akiruno | Địa danh | Nơi tổ chức buổi họp mặt bất thường của Hội Đồng Phù Thủy Tokyo. |
@@ -324,7 +331,7 @@
 | 東京文化会館 (Tokyo Bunka Kaikan) | Trung tâm Văn hóa Tokyo / Tàn tích Trung tâm Văn hóa Tokyo | Công trình kiến trúc / Địa danh | Tòa nhà tại quận Taito bị đại thụ khổng lồ đâm xuyên mái vươn lên trời, trở thành thánh địa thực vật và căn cứ của Hoa Phù Thủy. |
 | 文京区役所 (Bunkyo Kuyakusho) | Tòa thị chính quận Bunkyo | Cơ quan hành chính / Địa danh | Trụ sở hành chính quận Bunkyo, nơi đặt căn cứ của Tiên Tri Pháp Sư và Ban Y tế. |
 | 品川区 (Shinagawa-ku) | Quận Shinagawa | Địa danh | Quận phía nam Tokyo, nơi bị ma vật tấn công ác liệt gây thương vong lớn trong đại dịch nấm. |
-| 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù Thủy Xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
+| 墨田区 (Sumida-ku) | Quận Sumida | Địa danh | Quận ở Tokyo từng do Phù thủy xứ Sumida cai quản trước khi cô qua đời vì dịch bệnh nấm. |
 | 仙台東照宮 (Sendai Toushouguu) | Đền Sendai Toshogu | Địa danh / Công trình kiến trúc | Ngôi đền tại Sendai, nơi đặt trung khu hành chính của Hiệp hội Thợ săn Tohoku; hình ảnh trên đồng 10 yên mới. |
 | 仙台市 (Sendai-shi) | Thành phố Sendai | Địa danh / Đô thị | Thành phố lớn tại tỉnh Miyagi, trung tâm hoạt động và căn cứ của Hiệp hội Thợ săn Tohoku. |
 | 西吾妻山 (Nishi-Azuma-yama) | Núi Nishi-Azuma | Địa danh / Núi non | Ngọn núi giáp ranh tỉnh Yamagata và Fukushima, nơi Hiệp hội Thợ săn Tohoku đặt đài quan sát theo dõi Daidarabotchi. |

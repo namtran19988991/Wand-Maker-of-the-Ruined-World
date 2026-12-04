@@ -373,6 +373,76 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
     return detected
 
 
+def trap_preflight_summary(jp_text: str, trap_count: int) -> str:
+    """Tính dung lượng nguồn và ngưỡng bẫy tiền kiểm khớp với preflight_validator.py."""
+    char_count = len(jp_text)
+    if char_count < 2500:
+        level, trap_cap = "Ngắn (<2.5k)", 3
+    elif char_count <= 5000:
+        level, trap_cap = "Tiêu chuẩn (2.5k-5k)", 5
+    else:
+        level, trap_cap = "Dài (>5k)", 7
+    min_traps = min(trap_count, trap_cap)
+    return (
+        f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
+        f"**Ngưỡng bẫy tiền kiểm:** `{min_traps}` bẫy (phát hiện `{trap_count}` bẫy; trần `{trap_cap}`)"
+    )
+
+
+def collect_variant_occurrences(
+    lines: list[str],
+    variants: list[str],
+    use_trap_filter: bool = True,
+) -> list[dict]:
+    """
+    Gom các dòng khớp theo từng biến thể thực sự khớp độc lập (ưu tiên biến thể dài phủ trước
+    để tránh biến thể ngắn như 'ない' đếm trùng bên trong 'できない').
+    """
+    ordered_by_len = sorted(variants, key=len, reverse=True)
+    by_variant: dict[str, list[tuple[int, str, int]]] = {v: [] for v in variants}
+
+    for line_no, line in enumerate(lines, start=1):
+        covered: set[int] = set()
+        for v in ordered_by_len:
+            if use_trap_filter:
+                pos_list = find_phrase_positions(line, v)
+            else:
+                pos_list = []
+                start = 0
+                while True:
+                    idx = line.find(v, start)
+                    if idx == -1:
+                        break
+                    pos_list.append(idx)
+                    start = idx + max(1, len(v))
+
+            uncovered = [p for p in pos_list if not any(i in covered for i in range(p, p + len(v)))]
+            if uncovered:
+                for p in uncovered:
+                    covered.update(range(p, p + len(v)))
+                by_variant[v].append((line_no, line.strip(), len(uncovered)))
+
+    entries = [{"variant": v, "hits": by_variant[v]} for v in variants if by_variant[v]]
+    if entries:
+        return entries
+
+    # Dự phòng an toàn nếu không gom được theo biến thể
+    fallback: dict[str, list[tuple[int, str, int]]] = {}
+    for line_no, phrase, line in matching_source_lines(lines, variants, use_trap_filter=use_trap_filter):
+        fallback.setdefault(phrase, []).append((line_no, line, 1))
+    return [{"variant": phrase, "hits": hits} for phrase, hits in fallback.items()]
+
+
+def format_other_lines(extra_hits: list[tuple[int, str, int]], max_listed: int = 8) -> str:
+    """Định dạng danh sách gọn các số dòng còn lại của cùng một biến thể."""
+    if not extra_hits:
+        return ""
+    items = [f"{ln} (x{cnt})" if cnt > 1 else f"{ln}" for ln, _, cnt in extra_hits]
+    if len(extra_hits) <= max_listed:
+        return f" (+{len(extra_hits)} dòng: {', '.join(items)})"
+    return f" (+{len(extra_hits)} dòng: {', '.join(items[:max_listed])}, ...)"
+
+
 def find_workspace_from(path_hint: Path | None = None) -> Path:
     start = path_hint.resolve().parent if path_hint else Path(__file__).resolve().parent
     workspace = start
@@ -420,7 +490,7 @@ def search_traps_in_guide(guide_path: Path, queries: list[str]) -> int:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Tra cứu bẫy từ vựng theo cụm JP trong chương (--phrase), tìm quy tắc trong anti-ai-guide.md (--search), hoặc quét chương."
+        description="Quét bẫy từ vựng theo chương (mặc định 1 dòng đầu cho mỗi biến thể khớp + danh sách số dòng còn lại), lọc theo cụm (--phrase), hoặc tra quy tắc (--search)."
     )
     parser.add_argument("jp_file", nargs="?", help="Đường dẫn tới file nguyên tác *_jp.txt (không bắt buộc khi dùng --search)")
     parser.add_argument(
@@ -452,7 +522,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--summary",
         action="store_true",
-        help="Chỉ in danh sách bẫy tóm tắt kèm dòng khớp đầu tiên"
+        help="Chỉ in danh sách bẫy tóm tắt kèm dòng khớp đầu tiên (1 dòng/bẫy)"
     )
     args = parser.parse_args()
 
@@ -484,24 +554,43 @@ if __name__ == "__main__":
         ]
 
     lines = text.splitlines()
-    summary_mode = args.summary or (not args.phrase and not args.all and args.limit == 0)
+    detailed_mode = bool(args.phrase or args.all or args.limit > 0)
+    summary_mode = bool(args.summary)
+    variant_mode = not summary_mode and not detailed_mode
+
     print(f"Phát hiện {len(results)} bẫy từ cấm phù hợp trong {jp_file.name}:")
+    if not args.phrase:
+        print(trap_preflight_summary(text, len(results)))
     print("> Ghi preflight.json: điền đúng cụm nằm trong ngoặc [...] cạnh dòng JP đã chọn vào 'jp_phrase' cùng số dòng tương ứng vào 'jp_start_line'.")
-    if summary_mode and not args.phrase:
+    if variant_mode:
+        print("> Chế độ chuẩn (1 dòng đầu/biến thể khớp + danh sách số dòng còn lại): dùng `--phrase <cụm...>` để xem mọi dòng của bẫy cụ thể, `--search <từ JP/VI>` để tra quy tắc, hoặc `--all` để in toàn chương.")
+    elif summary_mode:
         print("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` để xem mọi dòng của bẫy cụ thể, `--search <từ JP/VI>` để tra quy tắc, hoặc `--all` để in toàn chương.")
+
     for r in results:
         variants_note = f" | biến thể khớp: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
         print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
         print(f"  ❌ AI Risk: {r['ai_risk']}")
         print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
         print(f"  💡 Lý do: {r['note']}")
-        matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
-        if summary_mode:
-            matched_lines = matched_lines[:1]
-        elif args.limit > 0:
-            matched_lines = matched_lines[:args.limit]
-        for line_no, phrase, line in matched_lines:
-            display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
-            line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
-            hit_note = f" (x{line_hits})" if line_hits > 1 else ""
-            print(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")
+        if variant_mode:
+            variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
+            for entry in variant_entries:
+                v = entry["variant"]
+                hits = entry["hits"]
+                first_line_no, first_line_text, first_cnt = hits[0]
+                display_line = first_line_text if args.full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
+                hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
+                more_note = format_other_lines(hits[1:], max_listed=8)
+                print(f"  Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
+        else:
+            matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
+            if summary_mode:
+                matched_lines = matched_lines[:1]
+            elif args.limit > 0:
+                matched_lines = matched_lines[:args.limit]
+            for line_no, phrase, line in matched_lines:
+                display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
+                line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
+                hit_note = f" (x{line_hits})" if line_hits > 1 else ""
+                print(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")

@@ -35,7 +35,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 - **Hội thoại & Nội tâm:** Hội thoại trực tiếp đặt trong dấu ngoặc kép chuẩn `""` (**tuyệt đối không** dùng `「」`). Suy nghĩ hoặc độc thoại nội tâm đặt trong dấu ngoặc đơn `()` (không lồng dấu ngoặc kép bên trong).
 - **Dấu ba chấm:** Dùng `...` chuẩn tiếng Việt; tuyệt đối không để sót ký tự `…` tiếng Nhật.
 - **Ký tự cấm:** Tuyệt đối không để sót các ký tự `—`, `―`, `–`, `「`, `」`, `『`, `』`, `〜`, `～` và khoảng trắng toàn giác `　` trong file chương.
-- **Trường hợp đặc thù:** Các quy chuẩn chi tiết cho thoại kéo dài nhiều đoạn, ngoặc `『』` / ngoặc lồng `「...『...』...」`, chuỗi `…` dài, `――` đầu thoại, dấu `〜`/`～` (ngữ khí, khoảng số, phụ đề), từ tượng thanh và furigana/ruby ghép liền thực hiện theo `.agents/references/style-guide.md` và cảnh báo tự động tại Mục 5.1 của `context_matcher.py`.
+- **Trường hợp đặc thù:** Các quy chuẩn chi tiết cho thoại kéo dài nhiều đoạn, ngoặc `『』` / ngoặc lồng `「...『...』...」`, chuỗi `…` dài, `――` đầu thoại, dấu `〜`/`～` (ngữ khí, khoảng số, phụ đề), từ tượng thanh và furigana/ruby ghép liền thực hiện theo `.agents/references/style-guide.md` và cảnh báo tự động tại Mục 4.1 của `context_matcher.py`.
 
 ---
 

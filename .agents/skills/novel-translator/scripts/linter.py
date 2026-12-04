@@ -289,7 +289,7 @@ def lint_file(file_path: Path, workspace_root: Path):
                 errors.append((
                     1, lines[0] if lines else "",
                     f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: Thiếu file tiền kiểm tư duy '{ch_num}.preflight.json'",
-                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 3 (Targeted Edit)!"
+                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 2 (Dịch tuần tự)!"
                 ))
             else:
                 try:
@@ -948,7 +948,7 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
         print(f"❌ [FAILED] Phát hiện {len(errors)} vi phạm từ cấm trong các câu khóa:\n")
         for err in errors:
             print(f"  • {err}")
-        print("\n💡 Hãy sửa các câu khóa trong preflight.json trước khi bước vào Pha 3!")
+        print("\n💡 Hãy sửa các câu khóa trong preflight.json trước khi bước vào Pha 2!")
         print("=" * 80)
         return False
     else:

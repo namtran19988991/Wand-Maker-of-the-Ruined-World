@@ -65,7 +65,7 @@ flowchart TD
 
 1. **Tra kỹ thuật và mẫu đối chiếu khi có chỗ nghi vấn.**
    - *Lỗi cú pháp/sắc thái theo `expression-guide.md` (`Mục 1.1–3.1`):* **bắt buộc** gọi `sample_extractor.py -s <mã mẫu tương ứng> --syntax` hoặc `style_extractor.py --technique <mã>` để đối chiếu ví dụ JP–VI trước khi chốt `proposed_text`.
-   - *Lỗi Trụ cột 1, 2, 4 ngoài `expression-guide.md` nhưng có mẫu chuẩn* (thoát word-by-word `3.1`, chống bôi vẽ `8`, tinh giản hành chính/danh từ hóa `9.2`, khóa nhịp chống bồi liên từ `15A`, tách vế nhượng bộ `17A.1`, lược đuôi đệm & quy chiếu thừa trong thoại `20`): gọi `sample_extractor.py -s <mã> --syntax` để đối chiếu trước khi chốt `proposed_text` (hoặc `sample_extractor.py --audit` khi cần rà nhiều kỹ thuật cùng lúc).
+   - *Lỗi Trụ cột 1, 2, 4 ngoài `expression-guide.md` nhưng có mẫu chuẩn* (thoát word-by-word `3.1`, chống bôi vẽ `8`, tinh giản hành chính/danh từ hóa `9.2`, khóa nhịp chống bồi liên từ `15A`, tách vế nhượng bộ `17A.1`, lược đuôi đệm & quy chiếu thừa trong thoại `20`): có thể chạy `sample_extractor.py --list` để tra mục lục tiểu mục khi cần tìm mã mẫu khớp, rồi gọi `sample_extractor.py -s <mã tiểu mục> --syntax` để đối chiếu trước khi chốt `proposed_text` (hoặc `sample_extractor.py --audit` khi cần rà nhiều kỹ thuật cùng lúc).
    - *Các lỗi sai nghĩa thuần túy, từ cấm cơ học (Trụ cột 3, 5) hoặc dấu câu/kính ngữ (`style-guide.md`):* không cần tra `human-samples.md`. Kiểm tra bằng chứng về nhịp và giọng ngay trong JP trước khi sửa.
    - *Chốt chặn cách ly biểu cảm:* Chỉ học nguyên lý nhận diện lỗi và cách gọt/đặt vế từ ví dụ mẫu; tuyệt đối không sao chép từ lóng hay khẩu khí đặc thù của bài mẫu sang bối cảnh khác.
 

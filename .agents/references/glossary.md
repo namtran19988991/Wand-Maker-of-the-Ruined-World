@@ -104,6 +104,7 @@
 | ドンロウル | **Donrouru** | Ma pháp ngữ | Danh từ ma pháp ngữ chỉ vị vua nói chung, phân biệt với Tarukwea. |
 | タルクェァ | **Tarukwea** | Ma pháp ngữ | Từ ma pháp ngữ thường dịch là 'vua', được Giáo sư Ohinata nghi ngờ là danh hiệu tôn kính bao hàm tên riêng (Vua Tarukwea). |
 | 氷河の魔法 | **Ma pháp băng hà** | Ma pháp băng | Ma pháp hệ băng của Lam Phù Thủy (phân biệt với đại ma pháp 大氷河魔法 - Ma pháp Đại Băng Hà). |
+| 無詠唱機構 | **Cơ cấu không cần niệm chú** | Cơ cấu | Cơ cấu trong trượng phép cho phép kích hoạt ma pháp không cần niệm chú qua kiểm soát ma lực (Reficul, Kyanos nâng cấp ở chương 83). |
 
 ---
 
@@ -153,7 +154,7 @@
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
 | ヘンデンショー | Hendensho | Trượng phép | Trượng phép đại trà hai lớp cầu do Kenshi chế tác từ tinh thể trạm biến áp. |
-| キュアノス | Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenshi chế tác riêng cho Lam Phù Thủy. |
+| キュアノス / 竜炉彫七層型青魔杖キュアノス | Kyanos / Lam Ma Trượng Bảy Tầng Khắc Lò Phản Ứng Rồng Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenshi chế tác riêng cho Lam Phù Thủy. |
 | 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenshi làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
 | メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenshi chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
@@ -422,3 +423,4 @@
 | 石 (Goku) | Thạch (koku) | Đơn vị đo cổ | Đơn vị đo thể tích truyền thống của Nhật Bản (khoảng 180 lít gạo, đủ 1 người ăn 1 năm). |
 | 魔王素材優先獲得権利書 | **Giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương** | Vật phẩm - Khế ước | Chứng nhận do phía Mỹ trao cho Kenshi sau khi giao đơn hàng để được ưu tiên chọn nguyên liệu thu hoạch từ Ma Vương. |
 | 甲類魔物異常 | **Sự bất thường của ma vật hạng Giáp** | Biến cố / Hiện tượng | Hiện tượng ma vật hạng Giáp gia tăng sức mạnh và di cư hàng loạt do ảnh hưởng của Gremlin đen trước khi Ma Vương bị tiêu diệt. |
+| グレムリン災害 | **Thảm họa Gremlin** | Sự kiện | Thảm họa toàn cầu do Gremlin gây ra, đánh dấu sự sụp đổ của thế giới cũ; chương 83 nhắc là đã bảy năm. |

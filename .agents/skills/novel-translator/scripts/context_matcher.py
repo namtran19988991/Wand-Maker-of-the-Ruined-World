@@ -733,9 +733,8 @@ def format_markdown_report(
 
         out.append("### 5.2. Hướng dẫn diễn đạt, mẫu JP–VI (`human-samples.md`) & tra `style-guide.md`")
         out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md`.")
-        out.append("- Mẫu JP–VI (`human-samples.md`): Xem danh mục đầy đủ bằng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`, rồi chạy `sample_extractor.py <nhóm> --syntax` hoặc `sample_extractor.py -s <mã mẫu> --syntax` để học chi tiết trước khi khóa câu và khi dịch.")
+        out.append("- Mẫu JP–VI (`human-samples.md`): Xem mục lục tiểu mục bằng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`, rồi chọn các mã tiểu mục khớp với chỗ khó của chương và gọi `sample_extractor.py -s <mã> --syntax`.")
         if not compact:
-            out.append("  `1` Thoại đối đáp đời thường | `2` Độc thoại & tự sự mộc mạc | `3` Chế tác & đời sống | `4` Hành động & kịch tính | `5` Chuẩn hóa cấu trúc & giữ nhịp 1:1")
             out.append("- Tra `style-guide.md` (chỉ truyền các số mục chưa có ở 5.1 khi chương có dấu hiệu tương ứng): `python -B .agents/skills/novel-translator/scripts/style_extractor.py <số mục>`")
             out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Tả cảm xúc mộc mạc | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
         out.append("")

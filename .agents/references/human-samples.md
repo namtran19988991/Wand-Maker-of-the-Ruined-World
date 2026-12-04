@@ -85,10 +85,10 @@
     - *Nguyên tác cú pháp JP:* `社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。` (Chuỗi 4 vế liên tiếp nối nhau bằng `て`/`ず`).
     - *Nếu ép dịch 1 câu duy nhất:* Câu sẽ rất dài dòng, ngột ngạt và lủng củng ngữ pháp tiếng Việt.
     - *Lý do thay đổi nhịp:* Tách làm 2 câu ở đúng ranh giới nguyên nhân lớn: *(1) Thất bại và chịu đựng ngoài xã hội* $\rightarrow$ *(2) Hậu quả sức khỏe suy sụp và quyết định lui về ở ẩn Okutama kiếm sống*. Lối ngắt này giúp câu văn mạch lạc, rõ ràng mà không làm mất bất kỳ một thông tin nào.
-  - **[4.2]** `色々な職を転々とした` → Không dịch máy thô cứng (*"chuyển hết nghề này sang nghề khác"*), mà dùng cụm từ rất đời thường: `"nhảy đủ thứ việc"`.
-  - **[4.3]** `引きこもり` → Chuyển ngữ tinh tế thành `"lui về ở ẩn"`.
-  - **[4.4]** `配達サービス（置き配）` → Giải nghĩa gọn gàng: `"dịch vụ giao hàng (chỉ cần để đồ trước cửa)"`.
-  - **[4.5]** `誰とも顔を合わせず` → Biến hóa linh hoạt từ `"không cần chạm mặt bất kỳ ai"` sang `"không cần gặp một bóng người"`, tránh lặp từ đơn điệu.
+  - **[4.2] Dùng từ đời thường thay dịch máy (`色々な職を転々とした`):** Không dịch máy thô cứng (*"chuyển hết nghề này sang nghề khác"*), mà dùng cụm từ rất đời thường: `"nhảy đủ thứ việc"`.
+  - **[4.3] Chuyển ngữ tinh tế cụm lối sống (`引きこもり`):** Chuyển ngữ tinh tế thành `"lui về ở ẩn"`.
+  - **[4.4] Giải nghĩa gọn thuật ngữ đời sống (`配達サービス（置き配）`):** Giải nghĩa gọn gàng: `"dịch vụ giao hàng (chỉ cần để đồ trước cửa)"`.
+  - **[4.5] Biến hóa linh hoạt tránh lặp từ (`誰とも顔を合わせず`):** Biến hóa linh hoạt từ `"không cần chạm mặt bất kỳ ai"` sang `"không cần gặp một bóng người"`, tránh lặp từ đơn điệu.
 
 ---
 

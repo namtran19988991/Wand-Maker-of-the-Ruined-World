@@ -128,33 +128,71 @@ def print_special_guide(title, body):
     print("\n" + "=" * 95)
 
 
-def print_taxonomy(groups, sections=None, special_title=None):
+def shorten_label(text: str, limit: int = 105) -> str:
+    text = re.sub(r"\s+", " ", text).strip().rstrip(":：")
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rstrip() + "…"
+
+
+def collect_expression_covered_codes(expression_sections) -> set[str]:
+    """Xác định các mã tiểu mục đã có ví dụ minh họa trực tiếp trong expression-guide.md."""
+    covered: set[str] = set()
+    jp_span = re.compile(r"[ぁ-んァ-ン一-龯々〜～]{10,}")
+    technique_heading = re.compile(r"^###\s+(\d+\.\d+)\.\s+[^\n]+$", re.MULTILINE)
+    sample_links = re.compile(r"^(?:- )?\*\*Mẫu (đối chiếu|nạp theo pha):\*\*\s+(.+)$", re.MULTILINE)
+
+    for section in expression_sections.values():
+        body = section["body"]
+        for label, value in sample_links.findall(body):
+            if label == "nạp theo pha":
+                covered.update(c.upper() for c in re.findall(r"`([^`]+)`", value))
+
+        parts = technique_heading.split(body)
+        for code, tech_body in zip(parts[1::2], parts[3::2] if False else parts[2::2]):
+            # Có ví dụ JP đủ dài hoặc ví dụ đối chiếu cụ thể trong thân tiểu mục
+            has_jp_example = bool(jp_span.search(tech_body))
+            if has_jp_example:
+                for label, value in sample_links.findall(tech_body):
+                    if label == "đối chiếu":
+                        covered.update(c.upper() for c in re.findall(r"`([^`]+)`", value))
+    return covered
+
+
+def print_sample_index(sections, expression_sections, special_title=None):
+    """In mục lục 2 tầng gọn nhẹ toàn bộ mục và tiểu mục trong human-samples.md."""
+    covered_codes = collect_expression_covered_codes(expression_sections)
+    sub_pattern = re.compile(
+        r"^(?:[ \t]*)(?:[-*+]|\d+\.)\s+\*\*\[(?P<code>\d+[A-Z]?\.\d+)\]\s*(?P<title>[^*\n]+?)\*\*",
+        re.IGNORECASE,
+    )
+
     print("=" * 95)
-    print("📋 BẢNG ĐIỀU HƯỚNG PHÂN NHÓM BỐI CẢNH (SCENE TAXONOMY & INDEX)")
+    print("📋 MỤC LỤC TIỂU MỤC MẪU JP–VI (human-samples.md)")
     print("=" * 95)
-    for g_num, g in sorted(groups.items()):
-        print(f"\n🏷️  {g['name'].upper()}")
-        print(f"   Trọng tâm : {g['desc']}")
-        sec_details = []
-        for s in g["sections"]:
-            if sections and s in sections:
-                # Lấy tên ngắn gọn từ title: "## 4. Dẫn Nhập & Khắc Họa Lối Sống..." -> "Dẫn Nhập & Khắc Họa Lối Sống..."
-                clean_title = re.sub(r"^##\s*\d+\.\s*", "", sections[s]["title"]).split("(")[0].strip()
-                sec_details.append(f"Mục {s} ({clean_title})")
-            else:
-                sec_details.append(f"Mục {s}")
-        print(f"   Các mẫu   : {' | '.join(sec_details)}")
+
+    for s_num in sorted(sections):
+        sec = sections[s_num]
+        clean_title = re.sub(r"^##\s*\d+\.\s*", "", sec["title"]).strip()
+        clean_title = re.sub(r"\s*\([^)]*Chương[^)]*\)\s*$", "", clean_title, flags=re.IGNORECASE).strip()
+        print(f"\n📌 Mục {s_num}: {clean_title}")
+        for line in sec["body"].splitlines():
+            m = sub_pattern.match(line)
+            if not m:
+                continue
+            code = m.group("code").upper()
+            title = shorten_label(m.group("title"))
+            tag = " [đã có ở expression-guide]" if code in covered_codes else ""
+            print(f"  - [{code}] {title}{tag}")
 
     if special_title:
-        print(f"\n🧭 HƯỚNG DẪN ĐẶC THÙ: {special_title}")
-        print("   (Xem chi tiết bằng lệnh: python -B sample_extractor.py --rhythm hoặc -r)")
+        print(f"\n🧭 HƯỚNG DẪN ĐẶC THÙ: {special_title} (xem bằng: -r)")
 
     print("\n" + "=" * 95)
-    print("💡 CÁCH SỬ DỤNG DÀNH CHO MAIN AGENT & SUBAGENT:")
-    print("  1. Tra cứu nhóm (Main):   python -B sample_extractor.py --list / 1 2")
-    print("  2. Xem quy tắc nhịp:      python -B sample_extractor.py --rhythm (hoặc -r)")
-    print("  3. Lấy mẫu theo mục:      python -B sample_extractor.py -s 4 17A.2 21.1 [--syntax]")
-    print("  4. Bộ chuẩn Audit (Sub):  python -B sample_extractor.py --audit")
+    print("💡 CÁCH SỬ DỤNG:")
+    print("  1. Tra tiểu mục khớp chương: python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s 1.2 4.1 18.1 --syntax")
+    print("  2. Xem quy tắc nhịp:         python -B .agents/skills/novel-translator/scripts/sample_extractor.py -r")
+    print("  3. Bộ chuẩn Audit (BTV):     python -B .agents/skills/novel-translator/scripts/sample_extractor.py --audit")
     print("=" * 95)
 
 
@@ -173,6 +211,17 @@ def extract_syntax_insights(sec_num: int, sec_body: str) -> str:
     while i < len(lines):
         line = lines[i]
         stripped = line.strip()
+        if stripped.startswith("### Bài học rút ra"):
+            captured = [line]
+            i += 1
+            while i < len(lines):
+                nxt = lines[i].strip()
+                if nxt.startswith("### ") or nxt == "---":
+                    break
+                captured.append(lines[i])
+                i += 1
+            blocks.append("\n".join(x for x in captured if x is not None).strip())
+            continue
         if stripped.startswith("### "):
             current_heading = stripped
         elif stripped.startswith("- **Điểm sáng"):
@@ -257,7 +306,7 @@ def main():
         elif "--audit" in args:
             print_audit_pack(sections, expression_sections)
         else:
-            print_taxonomy(groups, sections, rhythm_title)
+            print_sample_index(sections, expression_sections, rhythm_title)
         return
 
     if "--sections" in args or "-s" in args:

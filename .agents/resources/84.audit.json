@@ -1,0 +1,24 @@
+{
+  "agent": "novel-editor",
+  "chapter": 84,
+  "aligned_sha256": "2c0e40d63d0a3904acbe949e38732610fc3ac16a4a75415419df260f553f8052",
+  "summary": "Bản dịch Chương 84 nhìn chung sát nguyên tác, giọng kể khách quan ổn định, sạch từ cấm và tuân thủ đúng quy chuẩn niệm chú ma pháp. Chỉ phát hiện 2 lỗi nhỏ về trật tự bổ nghĩa và sắc thái động từ gây hiểu nhầm hoặc gượng nhẹ ở cấp độ câu.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 131,
+      "current_text": "Suốt hơn sáu năm nín thở ẩn mình để không bị nghi ngờ, giả vờ vô hại, cuối cùng cũng chờ được lúc đối phương lơ là, đó là chiến thắng của sự kiên trì từ Cương Thi Phù Thủy.",
+      "proposed_text": "Suốt hơn sáu năm nín thở ẩn mình để không bị nghi ngờ, giả vờ vô hại, cuối cùng cũng khiến đối phương lơ là, đó là chiến thắng nhờ sự kiên trì của Cương Thi Phù Thủy.",
+      "reason": "Sửa cụm \"chiến thắng của sự kiên trì từ Cương Thi Phù Thủy\" mang vết dịch máy và khôi phục sắc thái chủ động của \"気の緩みを引き出した\" (khiến đối phương lơ là) thay vì \"chờ được lúc\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 1.2"
+    },
+    {
+      "id": 2,
+      "line_approx": 163,
+      "current_text": "Cương Thi Phù Thủy mê mẩn nhìn bộ xương trắng không mảnh vải che thân đang cử động như muốn liếm láp từng chỗ.",
+      "proposed_text": "Cương Thi Phù Thủy mê mẩn, nhìn như muốn liếm láp từng chỗ trên bộ xương trắng không mảnh vải che thân đang cử động.",
+      "reason": "Đưa cụm trạng ngữ \"như muốn liếm láp từng chỗ\" lên gắn trực tiếp với động từ \"nhìn\" của Cương Thi Phù Thủy, tránh hiểu nhầm rằng bộ xương đang cử động như muốn liếm láp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Đảo cụm từ tránh gắn nhầm bổ nghĩa)"
+    }
+  ]
+}

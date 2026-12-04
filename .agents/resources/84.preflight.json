@@ -1,0 +1,96 @@
+{
+  "chapter": 84,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "功績",
+      "jp_start_line": 12,
+      "ai_risk_escalation": "công trạng lớn lao, công trạng",
+      "mandatory_plain_vietnamese": "có công",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 18,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "大変",
+      "jp_start_line": 26,
+      "ai_risk_escalation": "mê trai dã man, cực gắt",
+      "mandatory_plain_vietnamese": "cực kỳ",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 118,
+      "ai_risk_escalation": "chẳng thể sống lại, hoàn toàn chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể sống lại",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "低下",
+      "jp_start_line": 132,
+      "ai_risk_escalation": "trí tuệ sụt giảm thê thảm",
+      "mandatory_plain_vietnamese": "trí tuệ bị suy giảm",
+      "rule_reference": "Table 1 (Translationese)"
+    },
+    {
+      "jp_phrase": "聖域",
+      "jp_start_line": 186,
+      "ai_risk_escalation": "sào huyệt, thánh vực",
+      "mandatory_plain_vietnamese": "thánh địa",
+      "rule_reference": "Table 2 (Kiếm hiệp / Cổ trang)"
+    },
+    {
+      "jp_phrase": "修得する",
+      "jp_start_line": 304,
+      "ai_risk_escalation": "lĩnh hội",
+      "mandatory_plain_vietnamese": "học được",
+      "rule_reference": "Table 1 (Translationese)"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 12,
+      "jp_sentence": "ゾンビの魔女は、府中市・国立市・国分寺市にまたがる領地を管理する東京魔女集会の魔女である。グレムリン災害最初期に人口密集地東京で生まれた夥しい数の死体をゾンビに変えて回収して回り、東京を腐乱死体による疫病発生の災禍から救った功績を持つ。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Cương Thi Phù Thủy là một phù thủy của Hội Đồng Phù Thủy Tokyo, cai quản lãnh thổ trải rộng trên ba thành phố Fuchu, Kunitachi và Kokubunji. Vào giai đoạn đầu tiên của thảm họa Gremlin, cô ta đã đi khắp nơi biến vô số xác chết xuất hiện ở khu vực đông dân cư Tokyo thành zombie để thu gom lại, có công cứu Tokyo khỏi thảm họa dịch bệnh do xác chết thối rữa gây ra.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Đảo định ngữ nhánh trái gọn mạch, dùng từ trung tính 'có công' thay 'công trạng lớn lao' và giữ giọng tường thuật khách quan."
+    },
+    {
+      "jp_start_line": 118,
+      "jp_sentence": "入間の魔法使いは氷漬けで殺された後、溶かし、燃やされ、存在が予測されている蘇生魔法がもし見つかっても絶対に復活できないよう、念入りに砕いて海に撒かれた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Sau khi bị đóng băng đến chết, Pháp sư vùng Iruma bị làm tan băng, đem thiêu, rồi nghiền nát cẩn thận và rải xuống biển để dù có ai tìm thấy ma pháp hồi sinh được dự đoán là tồn tại, hắn cũng tuyệt đối không thể sống lại.",
+      "reference": "expression-guide.md Mục 1.1, 2.3 | human-samples.md Mục 4.1",
+      "note": "Xử lý chuỗi động từ liên tiếp và định ngữ nhánh trái mượt mạch, tránh 'vốn' và 'chẳng thể', giữ đủ sắc thái bị động."
+    },
+    {
+      "jp_start_line": 146,
+      "jp_sentence": "ゾンビ化の際に魔力最大値の減少が起きるのだが、生き物は死後徐々に魔力最大値を減らしていく。これは無機物と同じ微かな魔力量にまで均される、とも表現できる。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Khi biến thành zombie, giới hạn ma lực tối đa sẽ giảm xuống, trong khi bản thân sinh vật sau khi chết cũng dần suy giảm ma lực tối đa. Điều này cũng có thể diễn đạt là lượng ma lực bị san bằng về mức ít ỏi ngang với vật vô cơ.",
+      "reference": "human-samples.md Mục 18.1",
+      "note": "Giữ cấu trúc 2 câu giải thích cơ chế, chuyển danh từ hóa sang động từ trực tiếp và giữ tầng từ kỹ thuật trung tính."
+    },
+    {
+      "jp_start_line": 178,
+      "jp_sentence": "所詮は力を得た凡人に過ぎない。いくら力を尽くし必死に働いていようと、「本物」とは器量が違うのだ。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Suy cho cùng cũng chỉ là một kẻ tầm thường có được sức mạnh. Dù có dốc hết sức, liều mạng làm việc đến đâu thì tầm cỡ vẫn khác xa \"kẻ thực thụ\".",
+      "reference": "expression-guide.md Mục 1.3 | human-samples.md Mục 12.1",
+      "note": "Giữ nhịp ngắn gọn sắc lạnh của suy nghĩ khinh miệt, giữ ngoặc kép cho ẩn dụ 'kẻ thực thụ' và tránh từ kiếm hiệp."
+    },
+    {
+      "jp_start_line": 334,
+      "jp_sentence": "しかし、ゾンビ化効果を維持したまま従属支配だけを解除する小器用な魔法が存在するとまでは想像もしていなかった。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Thế nhưng, cô ta chưa từng tưởng tượng lại tồn tại một ma pháp khéo léo đến mức vẫn giữ nguyên hiệu ứng biến thành zombie mà chỉ giải trừ riêng sự chi phối nô dịch.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "note": "Đảo định ngữ nhánh trái dài ra sau danh từ 'ma pháp', tách mạch giữ hiệu ứng và giải trừ nô dịch rõ ràng."
+    }
+  ]
+}

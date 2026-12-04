@@ -1,0 +1,384 @@
+{
+  "chapter": "84",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "84　ゾンビの魔女",
+      "vi_text": "# Chương 84: Cương Thi Phù Thủy"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "それは謀たばかり事に相応しい、新月の真夜中だった。\n\n眠らない街東京はかつての煌びやかなネオンライトを失ったが、代わりに魔法火の柔らかな光がぽつぽつと現れ、夜が息を吹き返し始めている。\n\nしかしゾンビの魔女の領地は、灯り一つ無い死んだような真っ暗闇だった。\n\nゾンビの魔女は、府中市・国立市・国分寺市にまたがる領地を管理する東京魔女集会の魔女である。グレムリン災害最初期に人口密集地東京で生まれた夥しい数の死体をゾンビに変えて回収して回り、東京を腐乱死体による疫病発生の災禍から救った功績を持つ。\n\n回収したゾンビの数は実に900万体を超える。",
+      "vi_text": "Đó là nửa đêm trăng non, thời điểm thích hợp cho chuyện mưu tính.\n\nThành phố không ngủ Tokyo đã đánh mất ánh đèn neon rực rỡ trước kia, nhưng thay vào đó, ánh sáng dịu nhẹ từ những ngọn lửa ma pháp đã bắt đầu xuất hiện rải rác, khiến màn đêm dần có lại sức sống.\n\nThế nhưng, lãnh thổ của Cương Thi Phù Thủy lại chìm trong bóng tối đen kịt như đã chết, không có lấy một ánh đèn.\n\nCương Thi Phù Thủy là một phù thủy của Hội Đồng Phù Thủy Tokyo, cai quản lãnh thổ trải rộng trên ba thành phố Fuchu, Kunitachi và Kokubunji. Vào giai đoạn đầu tiên của thảm họa Gremlin, cô ta đã đi khắp nơi biến vô số xác chết xuất hiện ở khu vực đông dân cư Tokyo thành zombie để thu gom lại, có công cứu Tokyo khỏi thảm họa dịch bệnh do xác chết thối rữa gây ra.\n\nSố zombie thu gom được thực tế vượt quá 9 triệu xác."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "そのうちの約半数は災害から七年が経つ間に主に魔物との戦闘によって砕け、崩壊し、魔法的死を迎えて塵になり消失したが、それでも400万体以上は残っている。\n\nゾンビの魔女の領地には生者より死者の方が遥かに多い。生きている者は死者への奉仕を義務付けられ、死後はゾンビの列に加えられる。腐臭の漂う街で死者に傅く日々に堪え兼ね、よほどの事情がある者でもなければ別の領地への移住を願う。\n\n転出希望者に対し、ゾンビの魔女は面接を行う。そして顔が悪ければ許し、顔が良ければ許さない。\n\nゾンビの魔女は大変な面食いだった。\n\nそして美形を好むが故に、美の神が手掛けたが如き美しき超越者、入間の魔法使いと密約を結んでいた。",
+      "vi_text": "Trong suốt bảy năm kể từ sau thảm họa, khoảng một nửa trong số đó đã bị vỡ nát, tan rã chủ yếu qua các trận chiến với ma vật, rồi rơi vào cái chết ma pháp, hóa thành tro bụi và biến mất, nhưng vẫn còn lại hơn 4 triệu xác.\n\nTrong lãnh thổ của Cương Thi Phù Thủy, người chết đông hơn người sống rất nhiều. Người còn sống bị bắt buộc phải phục vụ người chết, còn sau khi chết thì bị đưa vào hàng ngũ zombie. Không chịu nổi chuỗi ngày phải hầu hạ người chết trong thành phố nồng nặc mùi thối rữa, trừ phi có lý do đặc biệt, hầu hết mọi người đều mong muốn chuyển sang lãnh thổ khác sinh sống.\n\nVới những người muốn chuyển đi, Cương Thi Phù Thủy sẽ tiến hành phỏng vấn. Nếu ngoại hình xấu thì cô ta cho phép, còn đẹp thì không.\n\nCương Thi Phù Thủy cực kỳ coi trọng nhan sắc.\n\nVà vì yêu thích vẻ đẹp, cô ta đã lập mật ước với Pháp sư vùng Iruma, người siêu việt đẹp tựa như được thần sắc đẹp tạo nên."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "入間の魔法使いのクーデター計画の大筋は、東京の魔女たちを全て傀儡にし、自分と魔女の交配によって高性能の子供を量産し軍隊を作り上げる、というものだった。\n\n魔法使いは基本的に皆殺しだが、未来視の魔法使いだけは例外的に捕獲し操り未来視魔法に適性のある子どもを魔女との間に作らせるはずだった。\n\n入間の魔法使いの最終目的は世界征服である。\n\nまるで子供の夢のようだったが、ゾンビの魔女の目線では入間の魔法使いは極めて現実的な計画を立てているように思われたし、入間ならできるに違いない、と信じられるだけの知性と力があった。\n\n入間と魔女たちの間に大量の子供ができるのは、ゾンビの魔女としても大歓迎だった。",
+      "vi_text": "Đại khái kế hoạch đảo chính của Pháp sư vùng Iruma là biến toàn bộ các phù thủy ở Tokyo thành con rối, rồi lai giống giữa bản thân với các phù thủy để sản xuất hàng loạt những đứa trẻ có năng lực cao và lập nên một đội quân.\n\nCác pháp sư về cơ bản sẽ bị giết sạch, nhưng riêng Tiên Tri Pháp Sư là ngoại lệ: theo kế hoạch, ông ta sẽ bị bắt sống và thao túng để cùng các phù thủy sinh ra những đứa trẻ có tư chất với ma pháp tiên tri.\n\nMục đích cuối cùng của Pháp sư vùng Iruma là chinh phục thế giới.\n\nNghe như giấc mơ của trẻ con, nhưng dưới góc nhìn của Cương Thi Phù Thủy, Pháp sư vùng Iruma dường như đã vạch ra một kế hoạch hết sức thực tế, và hắn cũng có đủ trí tuệ lẫn sức mạnh để cô ta tin chắc rằng nếu là Iruma thì nhất định làm được.\n\nViệc Iruma và các phù thủy sinh ra hàng loạt con cái cũng là điều Cương Thi Phù Thủy vô cùng hoan nghênh."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "美形の入間の魔法使いの子なら、さぞ顔が良くスタイルが良いに違いない。\n\n特に入間の魔法使いと青の魔女の子供は美形同士の掛け算で大変大きな期待が持てた。\n\nしかし、入間の魔法使いがクーデターを起こそうとしている相手は大人数で、吸血の魔法使い、未来視の魔法使い、青の魔女、竜の魔女など錚々たる面子が揃っている。\n\n入間のクーデターが十中八九成功すると睨んでいたゾンビの魔女だが、万が一を考えクーデターの際に潜伏を選んだ。\n\nクーデター時にゾンビの魔女は入間の魔法使いに手を貸さない。",
+      "vi_text": "Đã là con của một người đẹp như Pháp sư vùng Iruma, chắc hẳn khuôn mặt lẫn vóc dáng đều rất đẹp.\n\nĐặc biệt, con của Pháp sư vùng Iruma và Lam Phù Thủy là sự kết hợp giữa hai người đẹp nên càng rất đáng kỳ vọng.\n\nThế nhưng, đối thủ mà Pháp sư vùng Iruma định lật đổ lại đông đảo, quy tụ toàn những cái tên tầm cỡ như Hấp Huyết Pháp Sư, Tiên Tri Pháp Sư, Lam Phù Thủy, Long Phù Thủy.\n\nDù đánh giá cuộc đảo chính của Iruma mười phần có đến tám chín phần thành công, Cương Thi Phù Thủy vẫn tính đến trường hợp bất trắc và chọn ẩn mình khi cuộc đảo chính diễn ra.\n\nKhi đảo chính nổ ra, Cương Thi Phù Thủy sẽ không giúp sức cho Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "しかし、抵抗もしない。\n\n日和見をして勝った方につくコウモリになったのだ。\n\n入間の魔法使いが目指す世界が理想だが、吸血の魔法使いが率いる世界だって悪くない。\n\n入間の魔法使いはゾンビの魔女の日和見発言を鷹揚に許した。\n\n入間の魔法使いは成功を確信してクーデターに踏み切ったが、さりとてセカンドプランを用意しない馬鹿でも無かった。",
+      "vi_text": "Nhưng cũng không chống cự.\n\nCô ta chọn thái độ chờ thời, làm con dơi ngả theo phe chiến thắng.\n\nThế giới mà Pháp sư vùng Iruma hướng tới là lý tưởng nhất, nhưng thế giới do Hấp Huyết Pháp Sư dẫn dắt cũng không tệ.\n\nPháp sư vùng Iruma đã rộng lượng bỏ qua lời tuyên bố chờ thời ấy của Cương Thi Phù Thủy.\n\nDù tin chắc sẽ thành công khi phát động đảo chính, Pháp sư vùng Iruma cũng không ngốc đến mức không chuẩn bị phương án dự phòng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "予測不能の何かが起きてクーデターが失敗した場合に備え、ゾンビの魔女を伏せ札にする事に同意した。\n\n結果的には、二人の密約は功を奏した。\n\n入間の魔法使いの計画は青の魔女によって破壊され、死亡。\n\n黙って日和見を決め込んでいたゾンビの魔女は、入間の魔法使いとの連座で処刑される未来を回避した。危機一髪だった。\n\nだが、政治の世界でコウモリは嫌われる。",
+      "vi_text": "Để phòng trường hợp xảy ra biến cố không lường trước khiến cuộc đảo chính thất bại, hắn đồng ý giữ Cương Thi Phù Thủy làm lá bài úp.\n\nKết quả là mật ước giữa hai người đã phát huy tác dụng.\n\nKế hoạch của Pháp sư vùng Iruma bị Lam Phù Thủy phá tan, còn bản thân hắn thì chết.\n\nCương Thi Phù Thủy, nhờ im lặng đứng ngoài chờ thời, đã tránh được tương lai bị liên đới xử tử cùng Pháp sư vùng Iruma. Đúng là chỉ trong gang tấc.\n\nNhưng trong giới chính trị, kiểu con dơi luôn bị ghét."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "対入間戦に参戦せず沈黙を選んだゾンビの魔女は相応に怪しまれる事になった。\n\n入間の魔法使いを全く助けようとしなかったため、悪とまでは見なされなかったが、信用は失った。\n\nゾンビの魔女は、吸血の魔法使いと未来視の魔法使いに睨まれ動けなくなった。\n\nしかし完全に潜伏し指先一つ動かすのにも神経を張り巡らせていたのは数ヵ月で、そこからは闇に乗じてコソコソ動き出した。\n\n大怪獣侵攻で吸血の魔法使いがまさかの急死を遂げたからだ。",
+      "vi_text": "Cương Thi Phù Thủy không tham chiến chống Iruma mà chọn giữ im lặng nên cũng bị nghi ngờ đáng kể.\n\nVì cô ta hoàn toàn không hề có ý định giúp Pháp sư vùng Iruma nên không bị coi là kẻ xấu, nhưng đã đánh mất lòng tin.\n\nCương Thi Phù Thủy bị Hấp Huyết Pháp Sư và Tiên Tri Pháp Sư để mắt tới, không thể nhúc nhích được.\n\nTuy nhiên, quãng thời gian cô ta hoàn toàn ẩn mình, đến cử động một đầu ngón tay cũng phải căng thẳng dè chừng chỉ kéo dài vài tháng; từ sau đó, cô ta bắt đầu lợi dụng bóng tối mà lén lút hành động.\n\nBởi Hấp Huyết Pháp Sư đã đột tử ngoài dự kiến trong cuộc tấn công của Đại Quái Thú."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "監視の目が未来視の魔法使い一人だけなら、動き難いが動ける。\n\n入間の魔法使いから聞かされていた未来視魔法の弱点の一つに、暗闇がある。\n\n未来視魔法は、未来の光景を視る魔法である。暗闇を見通す魔法ではない。従って、何も見えない真っ暗闇の中で何かが起きていても、未来視の魔法使いは分からない。\n\n世界が崩壊し電気が失われ、東京はかつてと比べ闇が増えた。\n\nゾンビの魔女は月明かりすら消える新月の夜にだけゾンビを密かに動かし、入間の魔法使いの遺骸を集めた。",
+      "vi_text": "Nếu con mắt giám sát chỉ còn lại một mình Tiên Tri Pháp Sư, thì tuy khó hành động nhưng vẫn làm được.\n\nMột trong những điểm yếu của ma pháp tiên tri mà Pháp sư vùng Iruma từng kể cho cô ta nghe chính là bóng tối.\n\nMa pháp tiên tri là ma pháp nhìn thấy khung cảnh tương lai. Nó không phải ma pháp nhìn xuyên bóng tối. Do đó, nếu có chuyện gì xảy ra trong bóng tối đen kịt không nhìn thấy gì, Tiên Tri Pháp Sư sẽ không biết được.\n\nThế giới sụp đổ, nguồn điện biến mất, Tokyo có nhiều bóng tối hơn hẳn trước kia.\n\nCương Thi Phù Thủy chỉ lén điều động zombie vào những đêm trăng non khi ngay cả ánh trăng cũng tắt hẳn, để thu thập di hài của Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "入間の魔法使いは氷漬けで殺された後、溶かし、燃やされ、存在が予測されている蘇生魔法がもし見つかっても絶対に復活できないよう、念入りに砕いて海に撒かれた。\n\nゾンビの魔女にとって幸いだったのは、遺骨の全てが海に撒かれた事だった。\n\n骨が一本でも所在を明確にし厳重管理されていれば遺骨の完全収集は不可能になったが、そうはならなかった。\n\n竜の魔女が財宝への嗅覚を持つように、ゾンビの魔女も死体への嗅覚を持つ。誰にも口外していない秘密の力だ。\n\nゾンビの魔女はかぐわしく匂い立つ入間の魔法使いの小さな遺骨の欠片を、毎月の新月の夜にだけゾンビを動かし、少しずつ、ほんの少しずつ回収していった。",
+      "vi_text": "Sau khi bị đóng băng đến chết, Pháp sư vùng Iruma bị làm tan băng, đem thiêu, rồi nghiền nát cẩn thận và rải xuống biển để dù có ai tìm thấy ma pháp hồi sinh được dự đoán là tồn tại, hắn cũng tuyệt đối không thể sống lại.\n\nĐiều may mắn đối với Cương Thi Phù Thủy là toàn bộ hài cốt đều bị rải xuống biển.\n\nChỉ cần một chiếc xương được xác định rõ vị trí và quản lý nghiêm ngặt thì việc thu thập trọn vẹn hài cốt đã trở nên bất khả thi, nhưng chuyện đó không xảy ra.\n\nCũng như Long Phù Thủy có khứu giác đối với báu vật, Cương Thi Phù Thủy có khứu giác đối với xác chết. Đó là năng lực bí mật mà cô ta chưa từng tiết lộ cho bất kỳ ai.\n\nChỉ vào đêm trăng non mỗi tháng, Cương Thi Phù Thủy mới điều động zombie, từng chút, thật từng chút một thu gom lại những mảnh xương nhỏ bé tỏa mùi thơm ngát của Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "ゾンビの魔女が所有するゾンビの総数はあまりにも膨大で、数百体がいなくなっても誰も気付かない。ゾンビたちが東京湾海底に散り、暗い海の底で遺骨を回収していても、誰も気付かない。\n\n厳密には人魚の魔女が気付いていたが、幸い人魚の魔女は知能が低下している。海底を死体が歩いて骨を拾っていても疑問に思わない。歩く死体より、家族に贈る綺麗なクラゲを探す方に注意を向けていた。\n\n入間の遺骨回収そのものは、魔王を討伐した青の魔女が東京に帰還した頃に終わっていた。\n\nだが、遺骨のゾンビ化は控えていた。\n\nまだ、今ではない。まだ、未来視が睨みを利かせている。",
+      "vi_text": "Tổng số zombie mà Cương Thi Phù Thủy sở hữu quá lớn, nên dù có thiếu đi vài trăm con cũng không ai nhận ra. Dù đám zombie có tản ra đáy Vịnh Tokyo, thu gom hài cốt dưới đáy biển tối tăm, cũng không ai nhận ra.\n\nNói chính xác thì Nhân Ngư Phù Thủy có phát hiện ra, nhưng may mắn là trí tuệ của Nhân Ngư Phù Thủy bị suy giảm. Thấy xác chết đi lại nhặt xương dưới đáy biển, cô ấy cũng không thấy thắc mắc. So với xác chết biết đi, cô ấy chú tâm vào việc tìm những con sứa đẹp để tặng gia đình hơn.\n\nBản thân việc thu gom hài cốt của Iruma đã hoàn tất vào khoảng thời gian Lam Phù Thủy trở về Tokyo sau khi tiêu diệt Ma Vương.\n\nNhưng cô ta vẫn chưa vội biến hài cốt thành zombie.\n\nChưa, chưa phải lúc này. Tiên Tri vẫn còn đang để mắt tới."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "ゾンビの魔女のゾンビ化魔法には一定の制限があり、あまりにも死後時間が経ち過ぎた死体はゾンビにできない。\n\nゾンビ化の際に魔力最大値の減少が起きるのだが、生き物は死後徐々に魔力最大値を減らしていく。これは無機物と同じ微かな魔力量にまで均される、とも表現できる。\n\n死後時が経ち、魔力最大値が減り過ぎた死体はゾンビ化しても魔法的死を起こし塵になってしまう。\n\nその点、入間の魔法使いは青の魔女を上回る莫大な魔力の持ち主だ。ゾンビ化できないほど魔力が減るまでには相当の猶予がある。\n\n早死に一直線の過剰労働をしている未来視の魔法使いの死まで、復活を待つだけの時間的余裕があった。",
+      "vi_text": "Ma pháp biến thành zombie của Cương Thi Phù Thủy có giới hạn nhất định: những xác chết đã chết quá lâu không thể biến thành zombie được.\n\nKhi biến thành zombie, giới hạn ma lực tối đa sẽ giảm xuống, trong khi bản thân sinh vật sau khi chết cũng dần suy giảm ma lực tối đa. Điều này cũng có thể diễn đạt là lượng ma lực bị san bằng về mức ít ỏi ngang với vật vô cơ.\n\nNhững xác chết để lâu đến mức ma lực tối đa giảm quá thấp thì dù biến thành zombie cũng sẽ rơi vào cái chết ma pháp và tan thành bụi.\n\nVề điểm đó, Pháp sư vùng Iruma sở hữu lượng ma lực khổng lồ vượt cả Lam Phù Thủy. Còn rất nhiều thời gian cho đến khi ma lực giảm xuống mức không thể biến thành zombie.\n\nCô ta có thừa thời gian để chờ hồi sinh hắn cho tới khi Tiên Tri Pháp Sư, người đang lao lực quá độ trên con đường dẫn thẳng đến cái chết sớm, qua đời."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "そして2031年4月。\n\n未来視の魔法使いはかねてからの宣言通り静養に入った。\n\n東京を一時去り、北海道の長閑な牧場へ居を移した。\n\nゾンビの魔女は、未来視の魔法使いは東京を去ったフリをしているだけで密かに舞い戻っているのではないか？　と疑い、二週間ほど慎重に探りを入れた。\n\nしかし、本当に北海道へ行っていると確信する。",
+      "vi_text": "Và rồi, tháng 4 năm 2031.\n\nTiên Tri Pháp Sư bước vào kỳ nghỉ dưỡng sức đúng như tuyên bố từ trước.\n\nÔng tạm rời Tokyo, chuyển tới sống tại một trang trại thanh bình ở Hokkaido.\n\nCương Thi Phù Thủy nghi ngờ không biết Tiên Tri Pháp Sư có đang giả vờ rời Tokyo rồi lén quay trở lại hay không, nên đã thận trọng dò la suốt khoảng hai tuần.\n\nTuy nhiên, cô ta đã chắc chắn ông ta thực sự tới Hokkaido."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "ゾンビの魔女はほくそ笑んだ。\n\n吸血の魔法使いなら、決してこんな油断はしなかっただろう。自分から決して目を離さなかった。警戒を解かなかった。\n\n未来視の魔法使いの限界だった。\n\n所詮は力を得た凡人に過ぎない。いくら力を尽くし必死に働いていようと、「本物」とは器量が違うのだ。\n\n怪しまれないよう六年以上息を潜め続け、無害を装い、ついに気の緩みを引き出したゾンビの魔女の粘り勝ちだった。",
+      "vi_text": "Cương Thi Phù Thủy cười thầm đắc ý.\n\nNếu là Hấp Huyết Pháp Sư, hẳn đã tuyệt đối không chủ quan thế này. Ông ta chưa từng rời mắt khỏi cô ta. Cũng chưa từng buông lỏng cảnh giác.\n\nĐó chính là giới hạn của Tiên Tri Pháp Sư.\n\nSuy cho cùng cũng chỉ là một kẻ tầm thường có được sức mạnh. Dù có dốc hết sức, liều mạng làm việc đến đâu thì tầm cỡ vẫn khác xa \"kẻ thực thụ\".\n\nSuốt hơn sáu năm nín thở ẩn mình để không bị nghi ngờ, giả vờ vô hại, cuối cùng cũng chờ được lúc đối phương lơ là, đó là chiến thắng của sự kiên trì từ Cương Thi Phù Thủy."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "無数のゾンビが声もなく犇めく国立病院の地下に掘られた空洞は、ゾンビの魔女の聖域だ。\n\n特に顔とスタイルが良く性能の良い若い男のゾンビだけを集めた、彼女一人だけのための素晴らしき死体愛好ネクロフィリア逆ハーレム。\n\nその耽美なる聖域の片隅に、一際濃い暗闇があった。\n\n目玉の魔女の暗視魔法を唱えているゾンビの魔女の目には、暗闇に積み上げられた白く美しい骨の山が見える。\n\nゾンビの魔女はズラリと並んだ美男子の死体たちに傅かれながら、ヴェールの下に薄ら笑いを浮かべ、魔石を掲げて魔法を紡いだ。",
+      "vi_text": "Khoảng không đào sâu dưới lòng đất của bệnh viện quốc lập, nơi vô số zombie đang chen chúc không một tiếng động, chính là thánh địa của Cương Thi Phù Thủy.\n\nMột dàn harem ngược ái tử thi tuyệt vời dành riêng cho một mình cô ta, quy tụ toàn những zombie nam trẻ tuổi đặc biệt đẹp trai, dáng chuẩn và chất lượng cao.\n\nỞ một góc của thánh địa duy mỹ ấy, có một mảng bóng tối đậm đặc hơn hẳn.\n\nTrong mắt Cương Thi Phù Thủy đang niệm ma pháp nhìn đêm của Mục Ngọc Phù Thủy, hiện ra một núi xương trắng đẹp chất chồng trong bóng tối.\n\nGiữa những xác chết mỹ nam xếp hàng dài hầu hạ, Cương Thi Phù Thủy nở nụ cười nhạt sau lớp mạng che mặt, giơ ma thạch lên rồi niệm ma pháp."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「貴方がハトバト全てをラル棄て×××前へ進むならダウァワロフヤャ、私はィァ全てをラル拾いヒキジギ後にヒブン続くジャッ」\n\n地面から紫の細い触手の群れがイトミミズのように湧き出し、バラバラだった骨片を拾い集め組み立てていく。\n\n間もなく出来上がった十歳前後の少年の継ぎ接ぎ骨格標本は、涎が出るほど美麗だった。\n\nああ、入間の魔法使いは骨になってすらこんなにも美しい。\n\n傅く美男子ゾンビたちは虚ろな目で興奮する主を見つめる。",
+      "vi_text": "\"Nếu người (Hatobato) vứt bỏ (×××) tất cả (Raru) để tiến về phía trước (Dauawarofuyaya), ta (Ia) sẽ nhặt lấy (Hikijigi) tất cả (Raru) mà tiếp bước (Jatt) theo sau (Hibun)\"\n\nTừ mặt đất, từng chùm xúc tu mảnh màu tím trồi lên như giun chỉ, nhặt nhạnh những mảnh xương rời rạc rồi lắp ghép lại với nhau.\n\nKhông bao lâu sau, mẫu xương chắp vá của một thiếu niên khoảng mười tuổi đã hoàn thành, đẹp đến mức muốn chảy nước dãi.\n\nÔi, Pháp sư vùng Iruma đến khi chỉ còn lại bộ xương mà vẫn đẹp đến thế này.\n\nĐám zombie mỹ nam đang hầu hạ dùng ánh mắt trống rỗng dõi theo chủ nhân đang phấn khích."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "ゾンビの魔女は修復された人体骨格に向け、鼻息荒く最も強力なゾンビ化魔法を魔石で増幅し唱えた。\n\n「貴方がハトバト積み上げた×××屍の山×××・××××さえッロゥ連れてゴイレル行くシチヂ」\n\n羽虫の群れのようなザラついた黒い煙が指先から噴き出し、骨に絡みつき、染み込んでいく。\n\n全ての骨に煙が吸い込まれると、骸骨はピクリと指を動かし、滑らかな動きで立ち上がった。\n\n「おはよう、入間。ウフフフフ……！」",
+      "vi_text": "Cương Thi Phù Thủy thở hổn hển, hướng về phía bộ xương người đã được phục dựng, dùng ma thạch khuếch đại ma pháp biến thành zombie mạnh nhất rồi niệm chú.\n\n\"Ngay cả (Rrou) núi xác (××× ××××) mà người (Hatobato) đã chất chồng (×××) cũng mang theo (Goireru) bước đi (Shichiji)\"\n\nLàn khói đen lợn cợn như một bầy bọ có cánh phụt ra từ đầu ngón tay, quấn quanh rồi thấm dần vào bộ xương.\n\nKhi toàn bộ xương hút hết làn khói, bộ xương khẽ giật ngón tay một cái rồi đứng dậy bằng động tác trơn tru.\n\n\"Chào buổi sáng, Iruma. Ufufufu...!\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "ゾンビの魔女は一糸纏わぬ動く白骨死体をうっとりと舐め回すように見た。\n\n最も魔力消費の大きい強力なゾンビ化魔法を使ったため、入間の魔法使いの動く死体は生前と同じ人格と思考能力を宿している。\n\nそれでいて、ゾンビの魔女に従属し、命令に従う。\n\nゾンビの魔女には入間ほどの野望は無い。ただ、美しきを集め愛でたいだけだ。世界全てがどうなろうが、己の楽園が充実すればそれで良い。\n\n入間の動く死体はそのための駒として最高級だった。愛でて良し、自分の手足にしても良し、である。",
+      "vi_text": "Cương Thi Phù Thủy mê mẩn nhìn bộ xương trắng không mảnh vải che thân đang cử động như muốn liếm láp từng chỗ.\n\nVì đã sử dụng ma pháp biến thành zombie mạnh nhất tiêu tốn nhiều ma lực nhất, xác chết biết đi của Pháp sư vùng Iruma mang trong mình nhân cách và khả năng tư duy y hệt lúc còn sống.\n\nThế nhưng vẫn lệ thuộc Cương Thi Phù Thủy và phải nghe lệnh.\n\nCương Thi Phù Thủy không có tham vọng lớn như Iruma. Cô ta chỉ muốn gom nhặt và ngắm nghía những thứ xinh đẹp mà thôi. Cả thế giới này có ra sao cũng mặc, chỉ cần thiên đường của riêng mình đủ đầy là được.\n\nXác chết biết đi của Iruma là quân cờ hạng nhất cho mục đích đó. Dùng để ngắm nghía cũng tốt, làm tay chân cho mình cũng hay."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "入間との密約では、蘇生魔法を発見したら入間にそれをかける、という約束だった。\n\nしかし死者との約束を律儀に守ってやる必要など無い。\n\nかつて東京を支配する寸前まで行った最悪の魔法使いは、これからゾンビの魔女の可愛い可愛いペットとなり動くのだ。知的な筆談相手としても楽しめるだろう。\n\n早速、ゾンビの魔女は入間の動死体に命じ、自分に奉仕させようとした。\n\nしかしその前に、入間の白骨死体は片手の人差し指を一本だけ立て、自らの口元に当てた。",
+      "vi_text": "Trong mật ước với Iruma, hai bên đã giao kèo rằng nếu tìm ra ma pháp hồi sinh thì sẽ dùng nó lên Iruma.\n\nNhưng không cần thiết phải giữ lời hứa với người chết một cách nghiêm túc.\n\nTên pháp sư tồi tệ nhất từng suýt thống trị cả Tokyo, từ nay sẽ trở thành thú cưng cực kỳ đáng yêu của Cương Thi Phù Thủy mà hoạt động. Hắn hẳn cũng sẽ là một người bạn bút đàm thông minh thú vị.\n\nNgay lập tức, Cương Thi Phù Thủy định ra lệnh cho xác sống của Iruma hầu hạ mình.\n\nThế nhưng trước đó, bộ xương trắng của Iruma giơ một ngón trỏ lên, đặt trước miệng mình."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "意味は明白。「静かに」だ。\n\nゾンビの魔女は興味を惹かれ、命令を取りやめた。\n\n蘇って早々、何か邪よこしまな企みがあるらしい。\n\n白骨死体では魔法の詠唱もできない。人間より頑丈で、膂力が高く、知恵が回るとはいえ、今できる事などたかが知れているはずだが。\n\n一体何をするつもりなのか？",
+      "vi_text": "Ý nghĩa quá rõ ràng. Là \"Im lặng\".\n\nCương Thi Phù Thủy thấy hứng thú nên rút lại mệnh lệnh.\n\nVừa mới sống lại mà xem ra đã có toan tính xấu xa gì đó.\n\nChỉ là bộ xương trắng thì ngay cả niệm ma pháp cũng không thể. Tuy cứng cáp hơn con người, sức lực lớn và đầu óc nhanh nhạy, nhưng chuyện hắn làm được lúc này hẳn cũng không đáng là bao.\n\nRốt cuộc hắn định làm gì đây?"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "ゾンビの魔女が指先を軽く振り自由にさせると、入間は手近な美男子ゾンビの首を掴み、へし折った。\n\n特に気に入っていたゾンビの一体をいきなり破壊されゾンビの魔女は気色ばむが、入間はもう一度静かに見ているようジェスチャーをした。\n\n入間は次々とゾンビたちの首を折り、口を引き裂いていった。\n\nそうして七体のゾンビを破壊すると、肉の部品を引きずり出し、自分の骨に組み込み始めた。\n\n唇、舌、頬、喉、肺。",
+      "vi_text": "Vừa thấy Cương Thi Phù Thủy khẽ phẩy đầu ngón tay cho phép tự do hành động, Iruma lập tức túm lấy cổ một con zombie mỹ nam ở ngay gần đó rồi bẻ gãy.\n\nBị phá hủy bất ngờ một trong những con zombie đặc biệt ưng ý, Cương Thi Phù Thủy sa sầm mặt, nhưng Iruma lại ra hiệu một lần nữa bảo cô ta im lặng quan sát.\n\nIruma lần lượt bẻ cổ đám zombie rồi xé toạc miệng chúng ra.\n\nSau khi phá hủy bảy con zombie như vậy, hắn lôi các bộ phận thịt ra và bắt đầu lắp ghép lên bộ xương của chính mình.\n\nMôi, lưỡi, má, cổ họng, phổi."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "時に細かく切れ込みを入れたり、髪の毛を千切り肉を縛り上げ形を調節したりしながら、みるみる入間は自分で自分を肉付けしていく。\n\nゾンビの魔女は、入間が己の管理地の人間と青梅の人間を消費し行った人体実験を思い出した。\n\n具体的にどんな実験をしていたのかは知らない。\n\nしかし、入間が今こうして行っている自己改造を見ていると、朧気に実験内容の一部は分かった。\n\n入間は普通の人間と超越者の発声器官の構造の差異を、大量の被験者を解剖・改造する事で突き止めていたのだ。",
+      "vi_text": "Lúc thì rạch những vết cắt nhỏ, lúc lại giật tóc buộc các mảnh thịt để chỉnh hình dáng, Iruma nhanh chóng tự đắp thịt lên chính mình.\n\nCương Thi Phù Thủy nhớ lại thí nghiệm trên cơ thể người mà Iruma từng tiến hành bằng cách tiêu tốn cư dân ở khu vực quản lý của hắn và người dân Ome.\n\nCô ta không biết cụ thể hắn đã làm thí nghiệm gì.\n\nNhưng nhìn cảnh tự cải tạo mà Iruma đang thực hiện lúc này, cô ta mơ hồ hiểu ra một phần nội dung thí nghiệm đó.\n\nIruma đã tìm ra sự khác biệt về cấu trúc cơ quan phát âm giữa người thường và người siêu việt thông qua việc giải phẫu và cải tạo hàng loạt đối tượng thí nghiệm."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "人間の発声器官をどう改造すれば超越者の発声器官を再現できるのか、入間は知っている。\n\nこれ、、を修得するため、入間は一体何百何千人の人間を消費したのだろう？\n\nゾンビの魔女は驚嘆と共に入間の自己改造を見守った。\n\n如何なる知識と手技によるものなのか、前時代の医学常識では決してあり得ない事が起きている。世界に超越者多しと言えど、こんな離れ業ができるのはあらゆる意味で入間の魔法使いぐらいだろう。\n\nしかし、ゾンビの魔女の驚嘆は更なる驚きで塗りつぶされる事になる。",
+      "vi_text": "Iruma biết phải cải tạo cơ quan phát âm của con người như thế nào để tái hiện cơ quan phát âm của người siêu việt.\n\nĐể học được kỹ thuật này, rốt cuộc Iruma đã tiêu tốn bao nhiêu trăm, bao nhiêu ngàn con người đây?\n\nCương Thi Phù Thủy dõi theo màn tự cải tạo của Iruma với sự kinh ngạc và thán phục.\n\nKhông rõ dựa vào kiến thức và kỹ thuật nào, nhưng điều tuyệt đối không thể xảy ra theo lẽ thường y học thời đại trước đang diễn ra. Dù trên thế giới có nhiều người siêu việt, kẻ làm được chuyện khó tin thế này xét về mọi mặt có lẽ chỉ có Pháp sư vùng Iruma.\n\nThế nhưng, niềm thán phục của Cương Thi Phù Thủy sắp bị một nỗi kinh ngạc còn lớn hơn lấn át."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "手慣れた手際で己の肉付けを済ませた入間の魔法使いは、一つの呪文を唱えた。\n\n「××××禁止をナブゥ゛・禁ずるナブヴ」\n\n不可視の何かが入間を中心に広がり、ガラスが砕けるような音がした。\n\n同時に己と入間の間に繋がっていた魔法的接続が切れるのを感じ、ゾンビの魔女は愕然とした。\n\nそれは恐らく、遺失したとされる江戸川の魔女の魔法だった。",
+      "vi_text": "Hoàn tất việc đắp thịt cho bản thân bằng thao tác thành thạo, Pháp sư vùng Iruma cất lời niệm một câu thần chú.\n\n\"(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)\"\n\nMột thứ gì đó vô hình lan tỏa ra lấy Iruma làm tâm điểm, kèm theo âm thanh như tiếng kính vỡ.\n\nCùng lúc đó, cảm nhận được mối liên kết ma pháp nối giữa mình và Iruma bị cắt đứt, Cương Thi Phù Thủy sững sờ.\n\nĐó có lẽ là ma pháp được cho là đã thất truyền của Phù Thủy Xứ Edogawa."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "江戸川の魔女が魔法解除魔法を使うのは知っていた。入間の魔法使いは魔法解除魔法を習得しているだろうとも思っていた。\n\nしかし、ゾンビ化効果を維持したまま従属支配だけを解除する小器用な魔法が存在するとまでは想像もしていなかった。\n\n入間の魔法使いは動く死体として蘇った。\n\n肉を取り戻し、声を取り戻した。\n\n自由すらも取り戻した。",
+      "vi_text": "Cô ta biết Phù Thủy Xứ Edogawa sử dụng ma pháp giải trừ ma pháp. Cô ta cũng từng nghĩ Pháp sư vùng Iruma hẳn đã học được ma pháp giải trừ ma pháp rồi.\n\nThế nhưng, cô ta chưa từng tưởng tượng lại tồn tại một ma pháp khéo léo đến mức vẫn giữ nguyên hiệu ứng biến thành zombie mà chỉ giải trừ riêng sự chi phối nô dịch.\n\nPháp sư vùng Iruma đã sống lại dưới dạng một xác chết biết đi.\n\nHắn đã lấy lại thịt da, lấy lại giọng nói.\n\nVà lấy lại cả tự do."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "少し切っ掛けを与えただけで、全ての問題を解決してしまった。\n\n畏怖と共に、凡そ六年ぶりにゾンビの魔女は思い出した。\n\n入間の魔法使いの底知れなさを。\n\nそして。\n\n暗闇の奥から、爽やかで優しげな、幼い少年の美声が聞こえた。\n\n「おはよう、ゾンビの魔女。僕のいない東京は生温かっただろう？」",
+      "vi_text": "Chỉ mới cho hắn một chút cơ hội, vậy mà hắn đã giải quyết sạch toàn bộ vấn đề.\n\nCùng với nỗi khiếp sợ, sau khoảng sáu năm, Cương Thi Phù Thủy mới nhớ lại.\n\nSự khó lường không đáy của Pháp sư vùng Iruma.\n\nVà rồi.\n\nTừ sâu trong bóng tối, vọng ra giọng nói trong trẻo, dịu dàng và êm tai của một cậu bé nhỏ tuổi.\n\n\"Chào buổi sáng, Cương Thi Phù Thủy. Tokyo không có tôi chắc êm ả quá rồi nhỉ?\""
+    }
+  ]
+}

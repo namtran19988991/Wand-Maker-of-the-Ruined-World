@@ -2,7 +2,7 @@
 
 > [!TIP]
 > **Cơ sở dữ liệu quy chuẩn từ vựng & bẫy dịch máy (Lexicon Database):**
-> File này đóng vai trò là cơ sở dữ liệu gốc cung cấp quy tắc cho các công cụ tự động hóa (`context_matcher.py`, `trap_scanner.py`, `linter.py`). AI áp dụng trực tiếp các bẫy thực tế do script trích xuất vào `<thought>` và quét toàn bộ file sau khi ghi bằng `linter.py [số].md` / `linter.py --audit` (chỉ dùng `linter.py --text` để kiểm thử quy tắc hoặc mẫu đơn lẻ tại `translation-learner`, không gọi lẻ từng câu trước khi ghi file; chỉ mở đọc trực tiếp toàn bộ file này khi xảy ra trường hợp Fallback hoặc khi đúc rút tri thức tại kỹ năng `translation-learner`).
+> File này đóng vai trò là cơ sở dữ liệu gốc cung cấp quy tắc cho các công cụ tự động hóa (`trap_scanner.py`, `linter.py`). AI áp dụng trực tiếp các bẫy thực tế do script trích xuất vào `<thought>` và quét toàn bộ file sau khi ghi bằng `linter.py [số].md` / `linter.py --audit` (chỉ dùng `linter.py --text` để kiểm thử quy tắc hoặc mẫu đơn lẻ tại `translation-learner`, không gọi lẻ từng câu trước khi ghi file; chỉ mở đọc trực tiếp toàn bộ file này khi xảy ra trường hợp Fallback hoặc khi đúc rút tri thức tại kỹ năng `translation-learner`).
 
 ---
 

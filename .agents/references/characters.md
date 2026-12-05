@@ -24,7 +24,7 @@
 | 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenshi về tổ. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển cơ thể người chết não). |
 | 財前 金太郎 (Zaizen Kintarou) / 財前 | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |
-| 半田 作之助 (Handa Sakunosuke) | Handa Sakunosuke | Cựu thợ sửa ống nước ở Saitama, sinh viên khoa Ngôn ngữ học; người nảy ra ý tưởng van Tesla và trở thành Giáo sư khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo. |
+| 半田 作之助 (Handa Sakunosuke) / 半田教授 | Handa Sakunosuke / Giáo sư Handa | Cựu thợ sửa ống nước ở Saitama, sinh viên khoa Ngôn ngữ học; người nảy ra ý tưởng van Tesla và trở thành Giáo sư khoa Công nghệ Gremlin của Đại Học Ma Pháp Tokyo. |
 | 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Phù thủy cai quản quận Adachi; thân hình hộ pháp cao trên 1m9, có hai sừng, mặc áo tokkoufuku kiểu nữ quái xế; bị ma lực bạo phát suốt hai năm rưỡi và được giải thoát nhờ trượng phép do Kenshi chế tác; bị đồn là phù thủy ăn thịt người. |
 | 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |

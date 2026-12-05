@@ -1,0 +1,40 @@
+{
+  "agent": "novel-editor",
+  "chapter": 85,
+  "aligned_sha256": "27beb36de0c396723febb545630439d7d01aa3c1542969e62212b5450dc41683",
+  "summary": "Bản dịch bám sát gốc, đủ ý, nhìn chung sạch từ cấm và nhịp ổn; số đoạn JP–VI khớp ở mọi block. Chỉ có vài chỗ nhỏ: từ nhấn mạnh kép, cụm 'nước rút' sai nghĩa và cách nói 'không gì hơn được nữa' gượng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 21,
+      "current_text": "Ta chỉ đơn thuần điều khiển thứ nấm đó làm chiến lực thôi, hoàn toàn không hề có ý định gây ra đại dịch.",
+      "proposed_text": "Ta chỉ đơn thuần điều khiển thứ nấm đó làm chiến lực thôi, hoàn toàn không có ý định gây ra đại dịch.",
+      "reason": "JP chỉ có 全く無かった (hoàn toàn không có); 'hoàn toàn không hề' là hai lớp nhấn mạnh chồng nhau, bỏ 'hề'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 57,
+      "current_text": "Đoán chừng tầm lúc Lam Phù Thủy được thả ra là hắn đã chọn nước rút chạy rồi.",
+      "proposed_text": "Đoán chừng tầm lúc Lam Phù Thủy được thả ra là hắn đã chọn nước chạy trốn rồi.",
+      "reason": "逃げの一手を打った nghĩa là chọn cách/nước đi là bỏ chạy; 'nước rút' trong tiếng Việt là đoạn chạy nước rút, gây hiểu sai và lủng củng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 3,
+      "line_approx": 75,
+      "current_text": "Diện mạo giống hệt khi còn sống đang bị căm ghét đến mức không gì hơn được nữa.",
+      "proposed_text": "Diện mạo giống hệt khi còn sống đang bị căm ghét hết mức.",
+      "reason": "これ以上ないほど bị dịch đen thành 'đến mức không gì hơn được nữa', gượng và dễ nhầm với nghĩa 'không thể hơn' theo hướng tích cực; chuyển thành 'hết mức' giữ đủ ý, gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Thoát bẫy dịch word-by-word)"
+    },
+    {
+      "id": 4,
+      "line_approx": 135,
+      "current_text": "Ta thật sự rất vui vì 0933 đã phát minh ra bùa hộ mệnh.",
+      "proposed_text": "Ta thật sự vui vì 0933 đã phát minh ra bùa hộ mệnh.",
+      "reason": "JP chỉ có 本当に嬉しい; 'thật sự rất' xếp hai phó từ mức độ, 'rất' không có đối ứng trong gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

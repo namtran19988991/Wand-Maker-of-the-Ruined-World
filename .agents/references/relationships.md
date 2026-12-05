@@ -100,4 +100,5 @@
 | Tiên Tri Pháp Sư | Long Phù Thủy | **tôi** | **cô** | Thái độ mệt mỏi, thẳng thắn trách mắng khi cô gây rắc rối (có thể gọi là 'Con thằn lằn ngốc này'); trong dẫn truyện gọi là 'cô ta' hoặc 'Long Phù Thủy'. |
 | Long Phù Thủy | Tiên Tri Pháp Sư | **ta** | **ông** | Thường gọi trực tiếp là 'Tiên Tri'; giữ giọng tùy hứng, trẻ con với đuôi câu 'đấy / nè / đó' (なの). |
 | Long Phù Thủy | Jemmy | **ta** | **ngươi** | Gọi trực tiếp là 'Jemmy' và khi nói với người khác gọi là 'con nhóc này'; rất cưng chiều vì thích mái tóc và Gremlin lấp lánh của bé. |
-| Pháp sư vùng Iruma | Cương Thi Phù Thủy | **tôi** | **—** | Gọi thẳng bằng danh hiệu 'Cương Thi Phù Thủy', tự xưng 'tôi' (僕) với giọng thiếu niên nhẹ nhàng, từ tốn nhưng mang sắc thái bề trên (Chương 84). |
+| Pháp sư vùng Iruma | Cương Thi Phù Thủy | **ta** | **cô** | Tự xưng 'ta' (僕), gọi 'cô' (君) hoặc gọi thẳng bằng danh hiệu 'Cương Thi Phù Thủy' (Chương 84, 85). |
+| Cương Thi Phù Thủy | Pháp sư vùng Iruma | **tôi** | **anh** | Gọi thẳng bằng tên 'Iruma' (chương 85); khi gọi trực tiếp (あなた) dùng 'anh'; tôn sùng tài năng và tham vọng của hắn. |

@@ -1,0 +1,74 @@
+{
+  "chapter": 85,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "世界",
+      "jp_start_line": 40,
+      "ai_risk_escalation": "cõi đời, cõi trần, chốn nhân gian",
+      "mandatory_plain_vietnamese": "thế giới",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 52,
+      "ai_risk_escalation": "yêu thú nấm",
+      "mandatory_plain_vietnamese": "ma vật nấm",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "本拠地",
+      "jp_start_line": 84,
+      "ai_risk_escalation": "đại bản doanh tại Kyushu",
+      "mandatory_plain_vietnamese": "căn cứ tại Kyushu",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "しようとする",
+      "jp_start_line": 122,
+      "ai_risk_escalation": "toan thuyết giảng",
+      "mandatory_plain_vietnamese": "định thuyết giảng",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "怪しい",
+      "jp_start_line": 126,
+      "ai_risk_escalation": "khả nghi",
+      "mandatory_plain_vietnamese": "đáng ngờ",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 24,
+      "jp_sentence": "差し当たって、入間の魔法使いは自分が死んでいた六年間についてゾンビの魔女から話を聞きつつ、ゾンビの魔女が持っていた複数の未知の魔道具の検分に取り掛かった。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Trước mắt, Pháp sư vùng Iruma vừa nghe Cương Thi Phù Thủy kể về sáu năm hắn đã chết, vừa bắt tay vào kiểm tra nhiều món ma cụ chưa từng biết mà cô ta đang giữ.",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 15A.1",
+      "note": "Giữ nhịp hai vế song song (vừa... vừa...), thay lần lặp thứ hai bằng 'cô ta' cho tự nhiên và dùng động từ mộc mạc 'kiểm tra'."
+    },
+    {
+      "jp_start_line": 52,
+      "jp_sentence": "「それはアミュレットね。例のキノコの魔物のグレムリンを参考にして魔法杖職人0933が発明し、魔法大学の半田教授が性能を向上させた、魔力回復速度促進魔道具よ」",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "\"Đó là bùa hộ mệnh. Là ma cụ thúc đẩy tốc độ hồi phục ma lực, do thợ rèn trượng phép 0933 phát minh dựa trên Gremlin của con ma vật nấm kia và được Giáo sư Handa ở Đại Học Ma Pháp nâng cao hiệu năng đấy.\"",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2 | human-samples.md Mục 18.3",
+      "note": "Đưa danh từ chính lên trước cụm định ngữ nhánh trái dài, giữ nhất quán 'thợ rèn trượng phép' và 'ma vật nấm'."
+    },
+    {
+      "jp_start_line": 68,
+      "jp_sentence": "パンデミックを切っ掛けに東京魔女集会と交流を持つようになった旧五大生存圏の残り四つ、東北狩猟組合、北海道魔獣農場、琵琶湖協定、荒瀧組について聞いた入間は終始楽しそうだったが、荒瀧組侵攻の話には不愉快そうにした。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Khi nghe kể về bốn thế lực còn lại trong năm vùng sinh tồn lớn trước kia bắt đầu giao lưu với Hội Đồng Phù Thủy Tokyo từ sau đại dịch, gồm Hiệp hội Thợ săn Tohoku, Nông trại Ma thú Hokkaido, Hiệp ước Hồ Biwa và Băng Arataki, Iruma suốt buổi đều tỏ ra thích thú, nhưng đến chuyện cuộc tấn công của Băng Arataki thì hắn lại lộ vẻ khó chịu.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Đưa vế nền thời gian/nghe kể lên đầu câu để gỡ định ngữ nhánh trái dài trước chủ ngữ 'Iruma', tránh dùng 'vốn' và giữ đúng tên 4 thế lực."
+    },
+    {
+      "jp_start_line": 106,
+      "jp_sentence": "荒瀧組侵攻の後に起きた主な事件や技術革新について話していくと、黒船来航の後のスクロール発明に触れた辺りでずっと手を止めずアミュレットを弄り回していた入間の魔法使いが待ったをかけた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Khi cô ta kể tiếp về các sự kiện chính và những đột phá công nghệ xảy ra sau cuộc tấn công của Băng Arataki, vừa chạm đến chuyện phát minh cuộn phép sau sự kiện Tàu Đen cập cảng thì Pháp sư vùng Iruma, nãy giờ vẫn không ngừng tay mày mò mấy chiếc bùa hộ mệnh, liền ra hiệu dừng lại.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Tách định ngữ dài của Iruma thành cụm giải thích ngắn giữa hai dấu phẩy, giữ nhất quán tiền lệ 'Tàu Đen cập cảng' và 'cuộn phép'."
+    }
+  ]
+}

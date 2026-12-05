@@ -109,6 +109,7 @@
 | 蘇生魔法 | **Ma pháp hồi sinh** | Ma pháp | Ma pháp hồi sinh người chết được dự đoán có tồn tại nhưng nhân loại chưa tìm thấy. |
 | 暗視魔法 | **Ma pháp nhìn đêm** | Ma pháp | Ma pháp nhìn trong bóng tối của Mục Ngọc Phù Thủy. |
 | 魔法解除魔法 | **Ma pháp giải trừ ma pháp** | Ma pháp | Ma pháp giải trừ hiệu ứng ma pháp mà Phù thủy xứ Edogawa từng sở hữu và Pháp sư vùng Iruma cũng học được. |
+| 不可知魔法臓器 | **Cơ quan ma pháp ẩn** | Khái niệm ma pháp | Cơ quan ma pháp ở phần đầu mà trường lực của bùa hộ mệnh được cho là tác động vào (chương 85). |
 
 ---
 
@@ -197,6 +198,7 @@
 | 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
 | 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
+| 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
 
 ---
 
@@ -293,6 +295,8 @@
 | 勇者パーティー | **Nhóm dũng giả** | Đội ngũ chiến đấu | Đội bốn người siêu việt do Conrad Williams làm đội trưởng gồm Conrad, Glenn, Thánh nữ Rushe và Lam Phù Thủy đã trực tiếp tiêu diệt Ma Vương. |
 | 魔物学科 | **Khoa Ma vật** | Khoa học thuật | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên nghiên cứu sinh thái, phân loại và điều khiển ma vật. |
 | 変異学科 | **Khoa Biến dị** | Khoa học thuật | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên nghiên cứu sự biến dị của ma vật và con người. |
+| 魔王戦役 | **Chiến dịch Ma Vương** | Chiến dịch | Chiến dịch tiêu diệt Ma Vương ở Mỹ (chương 75, 85). |
+| 旧五大生存圏 | **Năm vùng sinh tồn lớn trước kia** | Khu vực | Năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 
 ---
 

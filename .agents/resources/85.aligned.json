@@ -1,0 +1,232 @@
+{
+  "chapter": "85",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "85　学び、適応する",
+      "vi_text": "# Chương 85: Học hỏi, thích nghi"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "入間の魔法使いは、ゾンビの魔女が蘇生ではなくゾンビ化によって自分を起こした事を咎めなかった。既に起きた事を咎めても無意味であると判断したからだ。\n\nゾンビ化は弱体化が大きい復活法だ。\n\nまず、魔法解除魔法がカスっただけでゾンビ化が解け即死するようになる。\n\n加えて体を大きく損傷すると魔法的死を引き起こし、塵になる。そうなってしまえば二度と復活できない。\n\nゾンビの魔女が試したところによると、治癒魔法も効かない。吸血の自己強化も使えない。",
+      "vi_text": "Pháp sư vùng Iruma không trách Cương Thi Phù Thủy chuyện cô ta đánh thức hắn bằng cách biến thành zombie thay vì hồi sinh. Bởi hắn đánh giá rằng có trách móc chuyện đã xảy ra cũng vô nghĩa.\n\nBiến thành zombie là phương pháp hồi sinh gây suy yếu lớn.\n\nTrước hết, chỉ cần một chút tác động từ ma pháp giải trừ là trạng thái zombie sẽ tan biến, dẫn đến cái chết tức thì.\n\nThêm vào đó, nếu cơ thể bị tổn thương nặng sẽ dẫn đến cái chết ma pháp và hóa thành tro bụi. Một khi đã như vậy thì không thể hồi sinh lại lần nào nữa.\n\nTheo những gì Cương Thi Phù Thủy đã thử, ma pháp trị liệu cũng không có tác dụng. Ma pháp tự cường hóa của Hấp Huyết cũng không dùng được."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "魔力の自然回復も無い。\n\n入間の魔法使いは生前より遥かに死にやすく、制限の多い状態になっていた。\n\n文句を言う暇があれば、少しでも制限を取り払い力を取り戻す事に労力を割くべきだ。\n\n差し当たって、入間の魔法使いは自分が死んでいた六年間についてゾンビの魔女から話を聞きつつ、ゾンビの魔女が持っていた複数の未知の魔道具の検分に取り掛かった。\n\n「なるほど。それは僕も知らなかったよ。あの茸は単純に戦力として操っていただけで、パンデミックを起こすつもりなんて全く無かった」",
+      "vi_text": "Ma lực cũng không tự hồi phục.\n\nPháp sư vùng Iruma đang ở trong trạng thái dễ chết hơn hẳn và chịu nhiều hạn chế hơn so với lúc còn sống.\n\nNếu có thời gian phàn nàn, nên dồn công sức để gỡ bỏ bớt hạn chế và lấy lại sức mạnh dù chỉ một chút.\n\nTrước mắt, Pháp sư vùng Iruma vừa nghe Cương Thi Phù Thủy kể về sáu năm sau khi hắn chết, vừa bắt tay vào kiểm tra nhiều món ma cụ chưa từng biết mà cô ta đang giữ.\n\n\"Ra là vậy. Chuyện đó ta cũng không biết. Ta chỉ đơn thuần điều khiển thứ nấm đó làm chiến lực thôi, hoàn toàn không có ý định gây ra đại dịch.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "「すっごく恨まれてるわよ？　入間が残した時限爆弾だーって」\n\n「分かっていないね。僕は支配者であって殺戮者じゃない。支配のためにならない無駄な殺しなんてしないよ。何十万人もの命が無駄になったなんて……もったいないな」\n\n入間の魔法使いは心から悲しそうに言い、量産型魔法杖を置いてアミュレットを手に取り調べ始めた。\n\nゾンビの魔女にとって、入間が目指す世界こそが理想郷だ。\n\n入間が世界を侵略していき、ゾンビの魔女はエキゾチックな異国の美男美女を集める。",
+      "vi_text": "\"Người ta hận anh lắm đấy? Họ bảo đó là quả bom hẹn giờ do Iruma để lại mà.\"\n\n\"Chúng không hiểu gì cả. Ta là kẻ thống trị chứ không phải kẻ tàn sát. Ta không giết chóc vô ích nếu chuyện đó không phục vụ cho việc thống trị đâu. Hàng trăm nghìn sinh mạng mất đi vô ích như vậy... thật uổng phí.\"\n\nPháp sư vùng Iruma buồn bã nói, đặt cây trượng phép sản xuất hàng loạt xuống rồi cầm chiếc bùa hộ mệnh lên bắt đầu kiểm tra.\n\nĐối với Cương Thi Phù Thủy, thế giới mà Iruma hướng tới chính là vùng đất lý tưởng.\n\nIruma xâm lược thế giới, còn Cương Thi Phù Thủy thu thập những mỹ nam mỹ nữ ngoại quốc mang vẻ đẹp lạ mắt."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "入間が生者を傀儡にして操り、入間が操れない死者はゾンビの魔女が操る。\n\nそうして全てを手中にするのだ。\n\n再び入間を躍進させるために、ゾンビの魔女は知る限りの知識を伝え、持っている道具の全てを与えていく。そうすれば必ず投資以上の物が返ってくると知っている。\n\n「それはアミュレットね。例のキノコの魔物のグレムリンを参考にして魔法杖職人0933が発明し、魔法大学の半田教授が性能を向上させた、魔力回復速度促進魔道具よ」\n\n「ふぅん……この力場が頭部の不可知魔法臓器に干渉するのかな。一つ一つ力場が微妙に違うね？」",
+      "vi_text": "Iruma biến người sống thành con rối để điều khiển, còn người chết mà Iruma không điều khiển được thì do Cương Thi Phù Thủy điều khiển.\n\nNhư vậy, cả hai sẽ nắm tất cả trong tay.\n\nĐể giúp Iruma một lần nữa vươn lên, Cương Thi Phù Thủy truyền đạt toàn bộ kiến thức mình biết và trao hết mọi dụng cụ đang có. Cô ta biết rằng làm vậy thì thứ nhận lại nhất định sẽ vượt trên cả những gì đã bỏ ra.\n\n\"Đó là bùa hộ mệnh. Là ma cụ thúc đẩy tốc độ hồi phục ma lực, do thợ rèn trượng phép 0933 phát minh dựa trên Gremlin của con ma vật nấm kia và được Giáo sư Handa ở Đại Học Ma Pháp nâng cao hiệu năng đấy.\"\n\n\"Hừm... Trường lực này can thiệp vào cơ quan ma pháp ẩn ở phần đầu sao? Từng chiếc một có trường lực hơi khác nhau nhỉ?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「自分の血を混ぜて製造した自分専用のアミュレットじゃないと回復効果が無いみたい」\n\n「なるほど。とても興味深い」\n\n言いながら、入間の魔法使いは美男子ゾンビたちをディスプレイしていた机や椅子をもってきて自分の周りに置き、複数のアミュレットを色々な配置で置いたり動かしたりし始めた。\n\n何をしようとしているのか、ゾンビの魔女には分からない。だが話をやめろとは言われていないので、ゾンビの魔女は話を続けた。\n\nパンデミックを切っ掛けに東京魔女集会と交流を持つようになった旧五大生存圏の残り四つ、東北狩猟組合、北海道魔獣農場、琵琶湖協定、荒瀧組について聞いた入間は終始楽しそうだったが、荒瀧組侵攻の話には不愉快そうにした。",
+      "vi_text": "\"Hình như nếu không phải bùa hộ mệnh dành riêng cho bản thân, có pha máu của chính mình lúc chế tạo, thì không có hiệu quả hồi phục.\"\n\n\"Ra là vậy. Rất thú vị.\"\n\nVừa nói, Pháp sư vùng Iruma vừa mang những chiếc bàn ghế đang dùng để trưng bày đám zombie mỹ nam tới đặt xung quanh mình, rồi bắt đầu đặt nhiều chiếc bùa hộ mệnh theo nhiều cách bố trí khác nhau và di chuyển chúng qua lại.\n\nCương Thi Phù Thủy không biết hắn đang định làm gì. Nhưng vì hắn không bảo cô ta ngừng nói nên Cương Thi Phù Thủy vẫn tiếp tục câu chuyện.\n\nKhi nghe kể về bốn thế lực còn lại trong năm vùng sinh tồn lớn trước kia bắt đầu giao lưu với Hội Đồng Phù Thủy Tokyo từ sau đại dịch, gồm Hiệp hội Thợ săn Tohoku, Nông trại Ma thú Hokkaido, Hiệp ước Hồ Biwa và Băng Arataki, Iruma suốt buổi đều tỏ ra thích thú, nhưng đến chuyện cuộc tấn công của Băng Arataki thì hắn lại lộ vẻ khó chịu."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「バカなのか？　僕の魔法の劣化版があるなら端から切り崩していけばいいだろう。僕の魔法と違って魔法にかけられているのか判別する方法が無いなら、十年でも二十年でもかけてゆっくり末端から浸透作戦を仕掛ければ良かったんだ。それなのに無駄に犠牲を出して、貴重な人材をいたずらに殺し。愚かの極みだよ」\n\n「そうかしら？　私は未来視を多方面作戦で潰すのは良いアイデアだと思ったけど」\n\n「そうだね、そこはその通りだ。君の話を聞く限り、荒瀧組の行動はどうもチグハグだ。実動班と別に優秀なブレインがいたんだろう。そいつは現場に出ず安全な場所で状況を見ているタイプだ。察するに、青の魔女が解き放たれたあたりで逃げの一手を打ったね」\n\n入間の魔法使いは椅子と机を積み上げ、高い位置にアミュレットを置き、足元に置いたアミュレットの力場と重なった部分の重複力場の変化を観察しながら思慮深げに考察する。\n\n「荒瀧組組長が死亡すれば琵琶湖と九州本拠地の洗脳は解ける。ブレイン役は悪知恵が働くようだから、怒り心頭の勢力が血眼で荒瀧組残党を探すであろう南方には逃げない。逃げるなら北だ。",
+      "vi_text": "\"Bọn chúng bị ngu à? Nếu đã có phiên bản hạ cấp từ ma pháp của ta thì cứ lần lượt đánh rã từng phần một là được rồi chứ. Khác với ma pháp của ta, nếu không có cách nào nhận biết ai đang bị trúng phép thì cứ bỏ ra mười năm hay hai mươi năm, thong thả triển khai chiến dịch thâm nhập từ cấp dưới lên là xong rồi. Thế mà lại gây ra thương vong vô ích, giết hại bừa bãi những nhân tài quý giá. Thật ngu xuẩn hết chỗ nói.\"\n\n\"Vậy sao? Tôi lại thấy dùng chiến dịch đa hướng để hạ Tiên Tri là một ý tưởng hay mà.\"\n\n\"Đúng vậy, điểm đó thì chính xác. Nghe theo lời cô kể, hành động của Băng Arataki cứ thiếu ăn khớp kiểu gì ấy. Hẳn là ngoài đội hành động trực tiếp còn có một bộ não xuất sắc nữa. Kẻ đó thuộc kiểu không ra hiện trường mà ngồi ở nơi an toàn quan sát tình hình. Đoán chừng tầm lúc Lam Phù Thủy được thả ra là hắn đã chọn nước rút chạy rồi.\"\n\nPháp sư vùng Iruma xếp chồng bàn ghế lên nhau để đặt bùa hộ mệnh ở vị trí cao, vừa quan sát sự biến đổi của trường lực chồng lấp ở phần giao với trường lực từ chiếc bùa hộ mệnh đặt dưới chân, vừa trầm ngâm phân tích.\n\n\"Nếu thủ lĩnh Băng Arataki chết, ma pháp tẩy não ở Hồ Biwa và căn cứ tại Kyushu sẽ được giải trừ. Kẻ đóng vai trò bộ não có vẻ rất ranh ma, nên sẽ không trốn về phía nam, nơi các thế lực đang vô cùng tức giận hẳn sẽ ráo riết lùng sục tàn dư Băng Arataki. Nếu trốn thì sẽ đi về phía bắc."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "小コミュニティに隠れる事はないね。力をひけらかしたい性質のようだから、必ず再起を志し大規模コミュニティに潜伏する。\n\n東北狩猟組合は話を聞く限り、人口総数や立地から想定される事件発生数が少なすぎる。間違いなく優秀な秘密警察がいるか、防諜組織のようなものがあるね。荒瀧組のブレインを捕まえたら流石に公表するだろうから、ブレインは上手く東北を抜けて北海道に逃れたのだと思うよ」\n\n「入間がそう考えるのならそうなんでしょうね」\n\n「はぁ……そういうところが君の欠点だよ。君は頭の出来は悪くないし、他人の計画に乗っかるのは得意だ。でも自分で考えるのは少し苦手だね。僕の推測が全て正しいなんて、僕自身も思っていないさ。君も思わない事だよ」\n\n「あらお説教？　継ぎ接ぎ美形ショタに窘められるのも悪くないわね」",
+      "vi_text": "Kẻ đó sẽ không ẩn náu trong các cộng đồng nhỏ đâu. Có vẻ bản tính hắn thích phô trương sức mạnh, nên chắc chắn sẽ nuôi ý định vực dậy và ẩn mình trong một cộng đồng quy mô lớn.\n\nNghe theo những gì cô kể về Hiệp hội Thợ săn Tohoku, số vụ việc phát sinh quá ít so với mức dự đoán từ tổng dân số và vị trí địa lý. Chắc chắn ở đó có cảnh sát mật xuất sắc hoặc một tổ chức kiểu như cơ quan phản gián. Nếu bắt được bộ não của Băng Arataki thì chắc hẳn họ đã công bố rồi, nên ta nghĩ kẻ đó đã khéo léo vượt qua Tohoku để trốn sang Hokkaido.\"\n\n\"Nếu Iruma đã nghĩ vậy thì hẳn là đúng thế rồi nhỉ.\"\n\n\"Haa... Chỗ đó chính là khuyết điểm của cô đấy. Đầu óc cô không tệ, lại giỏi nương theo kế hoạch của người khác. Nhưng cô lại hơi kém khoản tự mình suy nghĩ nhỉ. Ngay cả bản thân ta cũng không cho rằng mọi suy đoán của mình đều đúng đâu. Cô cũng đừng nghĩ vậy.\"\n\n\"Ara, thuyết giáo đấy à? Bị một shota mỹ nam chắp vá răn dạy cũng không tệ nhỉ.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "ぞくぞくするゾンビの魔女に、入間は苦笑した。\n\n入間の継ぎ接ぎの肉体は、生前とは容姿が変わっている。当然だ。生前と同じ容姿はこれ以上ないほど憎悪されている。せっかく作り直す容姿をわざわざ不利な物にする必要はない。\n\nそれでも、生前とはまた違った美しさがあり、ゾンビの魔女は新しい入間を気に入っていた。\n\n荒瀧組侵攻の後に起きた主な事件や技術革新について話していくと、黒船来航の後のスクロール発明に触れた辺りでずっと手を止めずアミュレットを弄り回していた入間の魔法使いが待ったをかけた。\n\n「さっきから聞いていると0933ばかりだね？　グレムリンの球状仕上げ、多層構造加工、フラクタル加工、メビウス加工、儀式魔法祭具。このアミュレットもそうだし、マモノバサミ改良、封印弾、魔力鍛錬棺の小型化、クヴァント式魔法圧縮円環も実質0933だろう。挙句の果てにスクロールも0933だ。何者だい？」",
+      "vi_text": "Trước bộ dạng rùng mình thích thú của Cương Thi Phù Thủy, Iruma cười gượng.\n\nCơ thể chắp vá của Iruma có diện mạo khác với lúc còn sống. Đương nhiên rồi. Diện mạo giống hệt khi còn sống đang bị căm ghét đến mức không gì hơn được nữa. Đã mất công tạo lại ngoại hình thì không cần thiết phải cố tình làm thành bộ dạng bất lợi.\n\nDù vậy, hắn vẫn có một vẻ đẹp khác với lúc còn sống, nên Cương Thi Phù Thủy rất thích Iruma mới này.\n\nKhi cô ta kể tiếp về các sự kiện chính và những đột phá công nghệ xảy ra sau cuộc tấn công của Băng Arataki, vừa chạm đến chuyện phát minh cuộn phép sau sự kiện Tàu Đen cập cảng thì Pháp sư vùng Iruma, nãy giờ vẫn không ngừng tay mày mò mấy chiếc bùa hộ mệnh, liền ra hiệu dừng lại.\n\n\"Từ nãy giờ nghe kể thì toàn thấy 0933 nhỉ? Hoàn thiện Gremlin hình cầu, gia công cấu trúc đa tầng, gia công fractal, gia công Mobius, tế cụ nghi thức ma pháp. Chiếc bùa hộ mệnh này cũng thế, rồi cải tiến bẫy ma thú, đạn phong ấn, thu nhỏ quan tài rèn luyện ma lực, đến Vòng nén ma pháp kiểu Quant thực chất cũng là của 0933 chứ gì. Đến cuối cùng ngay cả cuộn phép cũng là 0933. Đó là ai vậy?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「さあ……？　青の魔女が後生大事に隠してるから、全然情報が出回っていないのよ」\n\n「ふーん……？」\n\n「私は青梅にグレムリン災害の難を逃れた電子工作機械があると睨んでいるわ。そうでも無ければこんなの有り得ないもの。根拠は――――」\n\n「違うね」\n\nゾンビの魔女が0933の謎について自信満々に自説を講釈しようとすると、入間は言葉を遮りキッパリと否定した。",
+      "vi_text": "\"Ai biết được...? Lam Phù Thủy ra sức giấu kỹ nên hoàn toàn không có chút thông tin nào lọt ra ngoài cả.\"\n\n\"Hừm...?\"\n\n\"Tôi nghi là ở Ome có máy công cụ điện tử thoát khỏi thảm họa Gremlin đấy. Nếu không thì chuyện này đâu thể nào xảy ra được. Căn cứ là...\"\n\n\"Sai rồi.\"\n\nKhi Cương Thi Phù Thủy vừa định tự tin thuyết giảng giả thuyết của mình về bí ẩn xoay quanh 0933, Iruma liền ngắt lời và phủ nhận dứt khoát."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「青梅に特別な何かなんて無いよ。傀儡にした青梅の人間全員に自己申告させて確認をとったから間違いない。それより怪しいのは青の魔女が避暑地に使っている奥多摩だ。青梅と奥多摩の二カ所に迷いの霧が張られていて、青梅が違うのなら、秘密は奥多摩にある。\n\nそして、その秘密の正体は人か超越者だ。\n\n青の魔女は感情で動く女だ。地元でもない場所にある工作機械を守るために労力を費やす事はしない。奥多摩に居を構えるグレムリン加工に卓越した職人集団のうちの一人と青の魔女の仲が良いか、さもなければ21世紀最先端の電子制御加工技術に相当する魔法か体質的器用さを獲得した超越者個人と深い親交がある。\n\nその青の魔女と仲の良い職人は、非常に没交渉だ。たぶん、元々奥多摩に住んでいて、グレムリン災害後もそのままそこにいるという形なのではないかな。個人にせよ集団にせよ、名誉欲のようなものは窺える。杖に銘を刻んだり、ロゴを入れたり、有力者に売り込んだり、名声を高めようとしている。\n\n自身の名誉には興味がなく、自分の作品に強いこだわりを持つ芸術家肌だ。女性……いや、男性？　性別は分からないな。しかしとても意欲的に新作に取り組み続けている。年齢は十代後半から四十代の間だろう。グレムリン災害前も芸術系の部活か趣味、仕事をしていた。突然ゼロから魔法杖職人業をこれほどのレベルで始めたとは考えられないから。",
+      "vi_text": "\"Ở Ome không có thứ gì đặc biệt đâu. Ta đã bắt toàn bộ người dân Ome bị biến thành con rối tự khai báo để xác nhận rồi nên không sai được. Đáng ngờ hơn là Okutama, nơi Lam Phù Thủy dùng làm chỗ tránh nóng. Sương mù lạc lối được giăng ở hai nơi là Ome và Okutama, nếu không phải Ome thì bí mật nằm ở Okutama.\n\nVà chân tướng của bí mật đó là con người hoặc người siêu việt.\n\nLam Phù Thủy là kiểu phụ nữ hành động theo cảm tính. Cô ta sẽ không tốn công bảo vệ một cỗ máy công cụ ở nơi không phải quê nhà mình. Hoặc Lam Phù Thủy thân thiết với một người trong nhóm thợ thủ công xuất sắc về gia công Gremlin đang sinh sống ở Okutama, hoặc cô ta có mối giao tình sâu sắc với một cá nhân người siêu việt sở hữu ma pháp hay sự khéo léo bẩm sinh tương đương công nghệ gia công điều khiển điện tử tiên tiến nhất thế kỷ 21.\n\nNgười thợ thân với Lam Phù Thủy đó rất ít giao thiệp với bên ngoài. Có lẽ người đó vốn sống ở Okutama từ trước, rồi sau thảm họa Gremlin vẫn ở nguyên tại đó chăng. Dù là cá nhân hay tập thể thì vẫn thấy có chút ham muốn danh dự. Khắc tên lên trượng, thêm logo, chào hàng cho những nhân vật có thế lực để nâng cao danh tiếng.\n\nKhông hứng thú với danh dự của bản thân, mà mang khí chất nghệ sĩ có yêu cầu rất cao với tác phẩm của mình. Nữ... không, nam? Giới tính thì không rõ. Tuy nhiên, người đó vẫn luôn rất hăng hái bắt tay vào các tác phẩm mới. Tuổi tác chắc trong khoảng từ cuối tuổi thiếu niên đến bốn mươi. Trước thảm họa Gremlin cũng từng tham gia câu lạc bộ, có sở thích hoặc làm công việc liên quan đến nghệ thuật. Bởi không thể nào đột nhiên bắt đầu nghề thợ rèn trượng phép từ con số không mà đã đạt đến trình độ này được."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "同好の士が集まった内輪で固まる仲良し集団か、人嫌いで偏屈な個人か……\n\n奥多摩市の住民台帳が手に入れば候補者を50人ぐらいに絞り込めると思うよ」\n\nさらさらと流れるように語った入間はそう結び、楽しそうに笑った。\n\n「人物はいるものだね。下手な超越者20人より、0933の方が価値があるよ。半田教授とセットで是非欲しいな」\n\n「あ、ごめんなさい言っていなかった？　半田教授は荒瀧組侵攻で死んでるの。バラバラ死体だし、魔力が多い人でも無かったようだから、もうゾンビ化も不可能よ」",
+      "vi_text": "Là một nhóm bạn thân cùng chí hướng chỉ quây quần trong nội bộ, hay một cá nhân ghét người và lập dị đây...\n\nNếu có được sổ đăng ký dân cư của thành phố Okutama, ta nghĩ có thể thu hẹp danh sách ứng viên xuống còn khoảng 50 người đấy.\"\n\nSau khi trình bày một mạch trôi chảy, Iruma kết lại như vậy rồi cười thích thú.\n\n\"Đúng là vẫn có nhân tài thật nhỉ. 0933 còn có giá trị hơn cả 20 người siêu việt tầm thường. Ta nhất định muốn có trọn bộ cùng với Giáo sư Handa.\"\n\n\"À, xin lỗi, tôi chưa kể à? Giáo sư Handa đã chết trong cuộc tấn công của Băng Arataki rồi. Thi thể bị xé thành từng mảnh, mà có vẻ ông ta cũng không phải người nhiều ma lực, nên giờ không thể biến thành zombie được nữa đâu.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「…………。つくづく惜しいな。僕がいればそんな悲しい結末にはさせなかった。悲劇を防ぎ、荒瀧組も東京魔法大学の優秀な人材も全員操り人形にできたのに」\n\n「そうねぇ。可愛いオコジョちゃんが死んでいればきっと墓を暴いてゾンビにできたのに」\n\n二人はしばし、荒瀧組侵攻の悲劇的決着を想い、悲しんだ。\n\nそれから魔王戦役の結末について聞き、現在時間軸までの情報を概ね知った入間の魔法使いは、複数のアミュレットを立体的に配置する事で構築された波打つ幾何学的力場の中に立ち、沈思黙考した。\n\n長い長い六年間の話をしているうちに、朝が近づいてきていた。",
+      "vi_text": "\"...... Thật sự đáng tiếc quá. Nếu có ta ở đó thì đã không để xảy ra kết cục đau buồn như thế. Ta đã có thể ngăn chặn bi kịch, rồi biến cả Băng Arataki lẫn những nhân tài xuất sắc của Đại Học Ma Pháp Tokyo thành con rối hết rồi.\"\n\n\"Đúng thế nhỉ. Nếu Chồn Tuyết-chan đáng yêu mà chết thì chắc tôi đã đào mộ lên biến thành zombie được rồi.\"\n\nHai người suy nghĩ về kết cục bi thảm trong cuộc tấn công của Băng Arataki và buồn bã một lúc.\n\nSau đó, nghe tiếp về kết cục của Chiến dịch Ma Vương và nắm được đại khái thông tin cho đến thời điểm hiện tại, Pháp sư vùng Iruma đứng giữa trường lực hình học đang gợn sóng được tạo thành bằng cách bố trí nhiều chiếc bùa hộ mệnh trong không gian ba chiều, rồi trầm ngâm suy nghĩ.\n\nTrong lúc kể về quãng thời gian sáu năm dài đằng đẵng, trời đã dần gần sáng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "ゾンビの魔女はそわそわと入間の魔法使いに尋ねた。\n\n「ねぇ、これからどうするつもり？　世界征服計画は続行するのでしょう？」\n\n「ん、それはもちろんだよ。六年前とはもう状況が全く違うから、大きく計画を変更する必要がありそうだ。君の主観を通して語られた情報を鵜呑みにして動くわけにはいかないから、しばらく情報の裏取りをして……その後に、まずは0933を獲りに行こうか？」\n\nそういう入間の魔法使いの継ぎ接ぎの身体から溢れる魔力は、復活直後よりも少し増えていた。\n\nそれに気づいたゾンビの魔女は唖然とする。",
+      "vi_text": "Cương Thi Phù Thủy bồn chồn hỏi Pháp sư vùng Iruma.\n\n\"Này, sắp tới anh định làm thế nào? Kế hoạch chinh phục thế giới vẫn tiếp tục chứ?\"\n\n\"Ừ, chuyện đó dĩ nhiên rồi. Tình hình bây giờ đã khác hẳn sáu năm trước, nên xem ra phải thay đổi lớn trong kế hoạch. Ta không thể cứ tin nguyên xi thông tin được kể qua góc nhìn chủ quan của cô rồi hành động được, nên sẽ dành một thời gian xác minh thông tin... sau đó, trước hết chúng ta đi bắt 0933 nhé?\"\n\nLượng ma lực tràn ra từ cơ thể chắp vá của Pháp sư vùng Iruma khi nói câu đó đã tăng lên một chút so với ngay lúc mới hồi sinh.\n\nNhận ra điều đó, Cương Thi Phù Thủy sững sờ."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「ちょっと待って？　あなた、魔力が回復してない？　ゾンビは魔力回復しないはずよ？」\n\n「ああ、偉大なりし0933！　アミュレットを発明してくれて僕は本当に嬉しい。0933の作品はどれもこれも最高だ！　どんな職人なんだろうね？　今から操るのが楽しみで仕方ないよ」\n\n嗤う入間を見て、復活後の一晩で技術革新を起こしてみせた入間を見て、ゾンビの魔女は確信した。\n\nたとえどれだけ弱体化しようと、やはり入間は最強の魔法使いだ。全てを学び血肉に変え、全ての上に立つ王たる器。\n\nきっと世界全てを手中に収め、素晴らしき世の中を作ってくれるに違いない。",
+      "vi_text": "\"Khoan đã? Anh, ma lực của anh đang hồi phục đấy à? Zombie đâu có hồi phục ma lực được chứ?\"\n\n\"Ôi, 0933 vĩ đại! Ta thật sự rất vui vì 0933 đã phát minh ra bùa hộ mệnh. Tác phẩm nào của 0933 cũng đều tuyệt vời cả! Không biết là người thợ như thế nào nhỉ? Ngay từ bây giờ ta đã nóng lòng muốn điều khiển người đó lắm rồi.\"\n\nNhìn Iruma đang cười khẩy, nhìn Iruma đã tạo ra đột phá công nghệ chỉ sau một đêm hồi sinh, Cương Thi Phù Thủy tin chắc.\n\nDù có suy yếu đến đâu đi nữa, Iruma quả nhiên vẫn là pháp sư mạnh nhất. Học hỏi tất cả rồi biến thành máu thịt của mình, đó là tầm vóc của vị vua đứng trên tất cả.\n\nChắc chắn hắn sẽ nắm toàn bộ thế giới trong tay và tạo ra một xã hội tuyệt vời."
+    }
+  ]
+}

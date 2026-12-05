@@ -1,0 +1,112 @@
+{
+  "agent": "novel-editor",
+  "chapter": 86,
+  "aligned_sha256": "237de5bc0761972ea2a9485c28ab1b52c94a7ae6fa52c05ca664973b94671a1e",
+  "summary": "Bản dịch Chương 86 bám sát nguyên tác, giữ đúng quy chuẩn niệm chú, kính ngữ và loại bỏ chú âm ruby. Tuy nhiên vẫn còn một số lỗi nhỏ về diễn đạt word-by-word, từ bồi/thành ngữ không có trong gốc, lặp từ nối và cụm định ngữ nhánh trái gây mơ hồ chủ thể.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 39,
+      "current_text": "Mặt khác, bộ đôi bất quy tắc giữa 0933 và Lam Phù Thủy sẽ giảm mạnh mức độ đe dọa nếu khống chế được một trong hai người.",
+      "proposed_text": "Mặt khác, sự kết hợp phi lý giữa 0933 và Lam Phù Thủy sẽ giảm mạnh mức độ đe dọa nếu khống chế được một trong hai người.",
+      "reason": "Cụm '無法な組み合わせ' bị dịch ghép thành 'bộ đôi bất quy tắc' nghe gượng và sai sắc thái (bất quy tắc thường dùng cho ngữ pháp/luật lệ). Đổi thành 'sự kết hợp phi lý' cho đúng nghĩa gốc và tự nhiên trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Diễn đạt lại theo nghĩa của cụm hoặc vế)"
+    },
+    {
+      "id": 2,
+      "line_approx": 47,
+      "current_text": "Thế nhưng, một khi nổi điên lên, cô ta sẽ kéo cả đồng đội lẫn con tin vào mà hủy diệt tất cả. Sự thay đổi đột ngột đó cùng sự tàn nhẫn đến mức khiến ngay cả Pháp sư vùng Iruma cũng phải thấy đáng sợ, hắn đã hiểu rõ \"đến mức chết đi sống lại\".",
+      "proposed_text": "Thế nhưng, một khi nổi điên lên, cô ta sẽ kéo cả đồng đội lẫn con tin vào mà hủy diệt tất cả. Sự thay đổi đột ngột đó cùng sự tàn nhẫn đến mức khiến ngay cả Pháp sư vùng Iruma cũng phải thấy đáng sợ, hắn đã hiểu rõ \"đến chết\".",
+      "reason": "Trong JP là 「死ぬほど」分かっている (chơi chữ việc hắn từng bị giết thật ở đoạn sau), không phải thành ngữ 'chết đi sống lại'. Sửa thành '\"đến chết\"' để khớp chính xác nghĩa và ý chơi chữ nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 77,
+      "current_text": "Hiện tại, Cương Thi Phù Thủy đang rải 4 triệu con zombie ra khắp toàn bộ Tokyo, điều động chúng đi bắt giữ các nhân vật yếu nhân của phe con người, chiếm giữ xưởng sản xuất thuốc nổ, cướp đoạt ma cụ và khống chế các trường đại học.",
+      "proposed_text": "Hiện tại, Cương Thi Phù Thủy đang rải 4 triệu con zombie ra khắp Tokyo, điều động chúng đi bắt giữ các yếu nhân của phe con người, chiếm giữ xưởng sản xuất thuốc nổ, cướp đoạt ma cụ và khống chế các trường đại học.",
+      "reason": "Cắt bỏ từ trùng lặp 'toàn bộ' trong 'khắp toàn bộ Tokyo' và 'nhân vật' trong 'nhân vật yếu nhân' (vì 'yếu nhân' đã mang nghĩa nhân vật quan trọng).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 99,
+      "current_text": "Để bắt giữ 0933, Pháp sư vùng Iruma đã chọn Tri Chu Phù Thủy làm con rối đầu tiên quý giá có thể đánh úp hoàn toàn để hạ phép khiển rối mà không bị nghi ngờ. Quyết định đó đã mang lại lợi ích vượt ngoài dự tính.",
+      "proposed_text": "Để bắt giữ 0933, Pháp sư vùng Iruma đã chọn Tri Chu Phù Thủy làm con rối đầu tiên quý giá, người mà hắn có thể đánh úp hoàn toàn để hạ phép khiển rối mà không bị nghi ngờ. Quyết định đó đã mang lại lợi ích vượt ngoài dự tính.",
+      "reason": "Bám định ngữ nhánh trái JP khiến cụm 'con rối... có thể đánh úp hoàn toàn' dễ gây hiểu nhầm con rối là chủ thể đi đánh úp. Ngắt phẩy và bổ sung 'người mà hắn' để làm rõ chủ thể hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 1.2 & Mục 15B.2"
+    },
+    {
+      "id": 5,
+      "line_approx": 183,
+      "current_text": "Tiếng kêu cứu tuyệt vọng trong lúc phun lửa bị tơ nhện bịt kín một cách vô vọng, con kỳ giông lửa bị tơ quấn chặt cứng không nhúc nhích nổi, lăn lóc trên mặt đất như một con sâu bướm.",
+      "proposed_text": "Tiếng kêu cứu tuyệt vọng trong lúc phun lửa bị tơ nhện bịt kín vô ích, con kỳ giông lửa bị tơ quấn chặt cứng không nhúc nhích nổi, lăn lóc trên mặt đất như một con sâu bướm.",
+      "reason": "Tránh lặp chữ 'vọng' ('tuyệt vọng... một cách vô vọng') và bỏ cấu trúc translationese 'một cách + tính từ', đổi 'một cách vô vọng' (虚しく) thành 'vô ích' cho gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 191,
+      "current_text": "Nếu chúng thực sự là con của Lam Phù Thủy, biết đâu thông qua việc giải phẫu để phân tích cấu trúc bên trong, hắn sẽ tìm ra cách hạ ma pháp khiển rối lên người mẹ là Lam Phù Thủy. Đây là mẫu vật quý giá. Giết bỏ chỉ vì thế thì quá lãng phí.",
+      "proposed_text": "Nếu chúng thực sự là con của Lam Phù Thủy, biết đâu thông qua việc giải phẫu để phân tích cấu trúc bên trong, hắn sẽ tìm ra cách hạ ma pháp khiển rối lên người mẹ là Lam Phù Thủy. Đây là mẫu vật quý giá. Chỉ giết bỏ thôi thì quá lãng phí.",
+      "reason": "Câu gốc JP là 'ただ殺すのはもったいない' (Chỉ giết đi thì phí), không có ý 'chỉ vì thế'. Sửa lại cho khớp đúng sắc thái gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 205,
+      "current_text": "Khi Pháp sư vùng Iruma niệm ma pháp khiển rối, nhân vật quan trọng hàng đầu thế giới lập tức trúng phép một cách dễ dàng. Hắn lay nhẹ vai, anh ta ngái ngủ ngồi dậy.",
+      "proposed_text": "Khi Pháp sư vùng Iruma niệm ma pháp khiển rối, nhân vật quan trọng hàng đầu thế giới dễ dàng trúng phép. Hắn lay nhẹ vai, anh ta ngái ngủ ngồi dậy.",
+      "reason": "Cắt từ bồi 'lập tức' không có trong JP (アッサリと魔法にかかった) và bỏ cụm 'một cách' thừa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | human-samples.md Mục 8.1"
+    },
+    {
+      "id": 8,
+      "line_approx": 215,
+      "current_text": "Dù lẽ ra đã bị cấy thiện cảm nhờ ma pháp khiển rối nhưng Oori vẫn run rẩy sợ hãi, tuy nhiên sau khi được chỉ thị nhận định là bạn thân thì anh ta ngoan ngoãn hẳn lại.",
+      "proposed_text": "Dù lẽ ra đã được cấy thiện cảm bằng ma pháp khiển rối nhưng Oori vẫn run rẩy sợ hãi, song khi được ra lệnh coi hắn là bạn thân thì anh ta ngoan ngoãn hẳn lại.",
+      "reason": "Tránh chồng liên từ tương phản ('Dù... nhưng... tuy nhiên...') và đổi cụm cứng 'chỉ thị nhận định là bạn thân' (親友認定を指示すると) thành 'ra lệnh coi hắn là bạn thân' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Chọn dấu ngắt và từ nối theo chức năng trong tiếng Việt)"
+    },
+    {
+      "id": 9,
+      "line_approx": 291,
+      "current_text": "Toàn thân Pháp sư vùng Iruma mất sạch sức lực, cảm giác tê dại dần đi như bị điện giật.",
+      "proposed_text": "Toàn thân Pháp sư vùng Iruma mất sạch sức lực, cảm giác mờ dần đi như bị tê dại.",
+      "reason": "Câu gốc JP là '痺れたように感覚が鈍る' (cảm giác đờ đi như bị tê), không hề có chi tiết 'như bị điện giật'. Cắt bỏ chi tiết tự bịa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 293,
+      "current_text": "Một số cây trượng và cuộn phép trong xưởng nơi làn sóng ánh sáng đi qua bốc khói nghi ngút, toàn bộ ký tự ma pháp đều chảy nhão ra và chuyển sang màu đen xỉn.",
+      "proposed_text": "Một số cây trượng và cuộn phép trong xưởng nơi làn sóng ánh sáng đi qua bốc khói, toàn bộ ký tự ma pháp đều chảy nhão ra và chuyển sang màu đen xỉn.",
+      "reason": "Câu gốc JP chỉ viết '煙が上がり' (khói bốc lên), không có từ tượng hình hay sắc thái tăng cấp 'nghi ngút'. Cắt từ láy tô vẽ.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 11,
+      "line_approx": 311,
+      "current_text": "Pháp sư vùng Iruma nghe thấy ảo thính.",
+      "proposed_text": "Pháp sư vùng Iruma nghe thấy ảo thanh.",
+      "reason": "Từ 'ảo thính' là lối dịch ghép Hán-Nhật cứng từ '幻聴'; trong tiếng Việt phổ thông dùng 'ảo thanh'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 333,
+      "current_text": "Phải phá hủy ngay viên Oktameteorite lập tức.",
+      "proposed_text": "Phải phá hủy viên Oktameteorite ngay lập tức.",
+      "reason": "Cắt từ 'ngay' lặp thừa trong cụm tách rời 'ngay ... lập tức' (今すぐに).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 337,
+      "current_text": "Rõ ràng không có não, thế mà đầu lại đau như búa bổ.",
+      "proposed_text": "Rõ ràng không có não, thế mà đầu lại đau.",
+      "reason": "Câu gốc JP chỉ là '頭痛がする' (đau đầu), không có thành ngữ phóng đại 'như búa bổ'. Trả về diễn đạt mộc mạc sát gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | human-samples.md Mục 8.1"
+    }
+  ]
+}

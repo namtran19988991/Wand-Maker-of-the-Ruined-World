@@ -102,3 +102,9 @@
 | Long Phù Thủy | Jemmy | **ta** | **ngươi** | Gọi trực tiếp là 'Jemmy' và khi nói với người khác gọi là 'con nhóc này'; rất cưng chiều vì thích mái tóc và Gremlin lấp lánh của bé. |
 | Pháp sư vùng Iruma | Cương Thi Phù Thủy | **ta** | **cô** | Tự xưng 'ta' (僕), gọi 'cô' (君) hoặc gọi thẳng bằng danh hiệu 'Cương Thi Phù Thủy' (Chương 84, 85). |
 | Cương Thi Phù Thủy | Pháp sư vùng Iruma | **tôi** | **anh** | Gọi thẳng bằng tên 'Iruma' (chương 85); khi gọi trực tiếp (あなた) dùng 'anh'; tôn sùng tài năng và tham vọng của hắn. |
+| Pháp sư vùng Iruma | Tri Chu Phù Thủy | **ta** | **cô** | Gọi thẳng bằng danh hiệu Tri Chu Phù Thủy hoặc cô; điều khiển cô ta bằng ma pháp khiển rối (Chương 86). |
+| Tri Chu Phù Thủy | Pháp sư vùng Iruma | **tôi** | **anh** | Gọi thẳng bằng tên Iruma trong hội thoại; bị ma pháp khiển rối chi phối nên nói năng nhẹ nhàng, thân cận (Chương 86). |
+| Pháp sư vùng Iruma | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **nhóc** | Nói giọng bề trên dỗ dành và ra lệnh sau khi hạ ma pháp khiển rối; gọi chung tộc Hoa là các cô (Chương 86). |
+| Fuyou (Mầm non của Hoa Phù Thủy) | Pháp sư vùng Iruma | **mình** | **cậu** | Nhìn nhận đối phương như một cậu bé (男の子), sau khi trúng ma pháp khiển rối nói chuyện thân thiện ngang hàng (Chương 86). |
+| Pháp sư vùng Iruma | Oori Kenshi (Tôi) | **tôi** | **cậu** | Giả làm bạn thân (親友) để trấn an và sai khiến sau khi hạ ma pháp khiển rối; gọi thẳng theo họ Oori (Chương 86). |
+| Oori Kenshi (Tôi) | Pháp sư vùng Iruma | **tôi** | **cậu** | Bị ma pháp khiển rối chi phối và tin đối phương là bạn thân (Chương 86). |

@@ -1,0 +1,96 @@
+{
+  "chapter": 86,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 56,
+      "ai_risk_escalation": "chẳng thể biến thành con rối, cũng chẳng thể dụ dỗ",
+      "mandatory_plain_vietnamese": "không thể biến thành con rối, cũng không thể lôi kéo được",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "という",
+      "jp_start_line": 58,
+      "ai_risk_escalation": "nghe nói kiềm chế được tốt lắm",
+      "mandatory_plain_vietnamese": "nghe nói đã kiềm chế được (giữ giọng tường thuật khách quan, bỏ từ cảm thán 'lắm')",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "盾に",
+      "jp_start_line": 64,
+      "ai_risk_escalation": "dùng con tin làm bia đỡ đạn",
+      "mandatory_plain_vietnamese": "lấy con tin làm lá chắn",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "護衛",
+      "jp_start_line": 266,
+      "ai_risk_escalation": "toàn bộ hộ vệ",
+      "mandatory_plain_vietnamese": "toàn bộ lực lượng bảo vệ",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "まずい",
+      "jp_start_line": 504,
+      "ai_risk_escalation": "Toang rồi",
+      "mandatory_plain_vietnamese": "Nguy rồi đây",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "最悪",
+      "jp_start_line": 510,
+      "ai_risk_escalation": "tình huống tồi tệ khôn cùng",
+      "mandatory_plain_vietnamese": "tình huống tồi tệ nhất",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "手本",
+      "jp_start_line": 528,
+      "ai_risk_escalation": "màn thị phạm ma pháp",
+      "mandatory_plain_vietnamese": "hình mẫu ma pháp",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 30,
+      "jp_sentence": "生前とは別人の顔になっている事を利用し、継ぎ接ぎを化粧で隠し、魔力を隠し無害な子供のフリをした入間の魔法使いは素知らぬ顔で昼日中の東京を闊歩し、六年間の変化をその目で見て確かめた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tận dụng việc mang khuôn mặt khác hẳn lúc còn sống, Pháp sư vùng Iruma dùng lớp trang điểm che đi các vết chắp vá, giấu kín ma lực rồi giả làm một đứa trẻ vô hại. Hắn làm bộ như không có chuyện gì, hiên ngang đi lại giữa Tokyo vào ban ngày và tận mắt kiểm chứng những thay đổi trong suốt sáu năm qua.",
+      "reference": "expression-guide.md Mục 1.1, 1.2 | human-samples.md Mục 4.1, 17A.2",
+      "note": "Tách chuỗi thể て và định ngữ nhánh trái dài thành 2 câu ở ranh giới chuẩn bị cải trang -> đi lại kiểm chứng; nêu rõ chủ ngữ."
+    },
+    {
+      "jp_start_line": 58,
+      "jp_sentence": "荒瀧組強襲では青の魔女が溺愛する大日向教授を人質にとる事で牽制できていたというが、入間の魔法使いは人質の効果を疑わしいと考えている。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Trong cuộc tấn công của Băng Arataki, nghe nói họ đã kiềm chế được Lam Phù Thủy bằng cách bắt Giáo sư Ohinata mà cô ta hết mực yêu quý làm con tin, nhưng Pháp sư vùng Iruma lại nghi ngờ hiệu quả của việc bắt con tin.",
+      "reference": "expression-guide.md Mục 2.1 | human-samples.md Mục 21.1",
+      "note": "Giữ nhịp 2 vế và giọng tường thuật gián tiếp khách quan (というが), không chèn từ cảm thán 'lắm' hay 'vốn'."
+    },
+    {
+      "jp_start_line": 126,
+      "jp_sentence": "0933確保のために、完全な不意打ちにより怪しまれず傀儡にする事ができる貴重な一人目の操り人形として蜘蛛の魔女を選んだ入間の魔法使いの判断は、想定以上の利益をもたらした。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Để bắt giữ 0933, Pháp sư vùng Iruma đã chọn Tri Chu Phù Thủy làm con rối đầu tiên quý giá có thể đánh úp hoàn toàn để hạ phép khiển rối mà không bị nghi ngờ. Quyết định đó đã mang lại lợi ích vượt ngoài dự tính.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Đảo định ngữ nhánh trái quá dài trước 判断 thành câu hành động rõ chủ ngữ, rồi chốt hệ quả ở câu hai."
+    },
+    {
+      "jp_start_line": 350,
+      "jp_sentence": "蜘蛛の魔女によって拘束され転がされているはずのモクタンの姿を探し工房を見回した入間の魔法使いは、壁にかけられ祀られていたオクタメテオライトと目、が、合、っ、た、。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Pháp sư vùng Iruma đảo mắt nhìn quanh xưởng để tìm bóng dáng Mokutan lẽ ra đã bị Tri Chu Phù Thủy trói lại vứt lăn lóc, rồi \"chạm mắt\" với viên Oktameteorite đang được treo thờ trên tường.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2, 17A.2",
+      "note": "Đưa chủ ngữ lên đầu thoát nhánh trái, giữ điểm rơi 'chạm mắt' (chuyển nhấn mạnh 目、が、合、っ、た、 thành ngoặc kép) và tránh từ nối 'vốn'."
+    },
+    {
+      "jp_start_line": 544,
+      "jp_sentence": "大利の助けを借り、魔王グレムリンの使い方を逆算理解できれば、二種類の魔法による不調を解除し歩けるだけの力を取り戻し、最大を上回る最高の収穫をもって奥多摩を脱出できる。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Nếu mượn sức của Oori để suy ngược lại và hiểu được cách dùng Gremlin Ma Vương, hắn có thể hóa giải tình trạng bất ổn do hai loại ma pháp gây ra, lấy lại đủ sức để bước đi, rồi thoát khỏi Okutama với thành quả tuyệt vời vượt trên cả mức tối đa.",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 17B.1",
+      "note": "Giữ nguyên trình tự 3 chặng thuận chiều logic (suy ngược -> hóa giải & hồi sức -> thoát khỏi Okutama) bằng nhịp phẩy rõ ràng."
+    }
+  ]
+}

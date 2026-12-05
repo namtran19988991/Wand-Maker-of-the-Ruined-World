@@ -1,0 +1,604 @@
+{
+  "chapter": "86",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`)."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "86　瓦礫の魔女",
+      "vi_text": "# Chương 86: Phù Thủy Đống Đổ Nát"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "復活から一カ月が経ち、更に次の新月を待つのは無駄と判断した入間の魔法使いは、霧深い奥多摩の暗い夜道を蜘蛛の魔女に騎乗して進んでいた。\n\n奥多摩に張られている迷いの霧の魔法は、迷いの霧魔法の本来の使い手である蜘蛛の魔女には効かない。\n\n背に入間の魔法使いを乗せ、できるだけ揺らさないよう静々と歩く蜘蛛の魔女は、キチキチと顎を鳴らし控え目に提言した。\n\n「ねぇ入間、急がなくて大丈夫なの？　都心の陽動もそう長くはもたないでしょ……？　早くこっちの決着をつけた方が良いんじゃないかな……」",
+      "vi_text": "Đã một tháng trôi qua kể từ khi sống lại, Pháp sư vùng Iruma nhận định việc chờ đợi thêm một kỳ trăng non nữa là vô ích nên đang cưỡi trên lưng Tri Chu Phù Thủy, tiến bước trên con đường đêm tối mịt của vùng Okutama sương mù dày đặc.\n\nMa pháp Sương mù lạc lối giăng khắp Okutama không có tác dụng với Tri Chu Phù Thủy, người vốn là chủ nhân đích thực của ma pháp Sương mù lạc lối.\n\nChở Pháp sư vùng Iruma trên lưng, Tri Chu Phù Thủy bước đi nhẹ nhàng hết mức để tránh xóc nảy, gõ hai hàm răng kêu ken két rồi dè dặt đề xuất.\n\n\"Này Iruma, không cần vội có ổn không? Màn đánh lạc hướng ở trung tâm thành phố cũng không cầm cự được lâu đâu...? Không phải giải quyết dứt điểm chuyện bên này sớm một chút sẽ tốt hơn sao...\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "「大丈夫だよ。これでいい。急ぎたいけど、君が急ぐと足取りの早さでフヨウが不審に思う可能性がある」\n\n「そっか。じゃあペースを維持して少し歩幅を広くするぐらいにしておくね……」\n\n「君は本当に気が利くね、蜘蛛の魔女。助かるよ」\n\n入間の魔法使いが甲殻を撫でてやると、蜘蛛の魔女は嬉しそうにキィと鳴いた。\n\n一カ月間の水面下の策謀により、入間の魔法使いは集められる限りの情報を集めた。",
+      "vi_text": "\"Không sao đâu. Cứ thế này là được. Ta cũng muốn đi nhanh, nhưng nếu cô chạy vội, tốc độ bước chân nhanh bất thường có thể khiến Fuyou sinh nghi.\"\n\n\"Ra vậy. Thế thì tôi giữ nguyên nhịp này, chỉ sải bước rộng ra một chút thôi nhé...\"\n\n\"Cô thật sự rất tinh ý đấy, Tri Chu Phù Thủy. Giúp ta được nhiều đấy.\"\n\nKhi Pháp sư vùng Iruma đưa tay vuốt nhẹ lớp vỏ giáp, Tri Chu Phù Thủy phát ra một tiếng rít vui vẻ.\n\nNhờ âm thầm bày mưu suốt một tháng qua, Pháp sư vùng Iruma đã thu thập được nhiều thông tin nhất có thể."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "ゾンビの魔女が密かに東京各地の地下に送り込んでいたゾンビは昨年の長雨の影響で起きた崩落や水没に巻き込まれ半数以上使い物にならなくなっていたが、それでも相当の情報収集が叶った。\n\nゾンビだけで集めきれなかった情報の穴抜けは入間の魔法使い本人が補った。生前とは別人の顔になっている事を利用し、継ぎ接ぎを化粧で隠し、魔力を隠し無害な子供のフリをした入間の魔法使いは素知らぬ顔で昼日中の東京を闊歩し、六年間の変化をその目で見て確かめた。\n\n潜伏や擬態は入間の魔法使いの得意技だ。例え魔法を使っていなくとも、魔力コントロールと演技力だけで目玉の魔女の目すら欺ける。\n\n情報を集めれば集めるほど、奥多摩の幻の魔法杖職人0933の重要性は色濃く浮彫になった。そして青の魔女との深く面倒な繋がりも分かった。\n\n0933は、露骨に青の魔女が持つ竜炉彫七層型青魔杖キュアノスを依怙贔屓していた。",
+      "vi_text": "Số zombie mà Cương Thi Phù Thủy bí mật cài cắm xuống lòng đất khắp Tokyo đã bị cuốn vào các vụ sạt lở và ngập úng do trận mưa kéo dài năm ngoái, khiến hơn một nửa trở nên vô dụng, nhưng bấy nhiêu vẫn đủ để thu thập được lượng thông tin đáng kể.\n\nNhững lỗ hổng thông tin mà chỉ riêng zombie không thể thu thập hết đã được chính Pháp sư vùng Iruma tự mình bổ sung. Tận dụng việc mang khuôn mặt khác hẳn lúc còn sống, Pháp sư vùng Iruma dùng lớp trang điểm che đi các vết chắp vá, giấu kín ma lực rồi giả làm một đứa trẻ vô hại. Hắn làm bộ như không có chuyện gì, hiên ngang đi lại giữa Tokyo vào ban ngày và tận mắt kiểm chứng những thay đổi trong suốt sáu năm qua.\n\nẨn mình và ngụy trang là sở trường của Pháp sư vùng Iruma. Ngay cả khi không sử dụng ma pháp, chỉ riêng khả năng kiểm soát ma lực và diễn xuất cũng đủ để qua mặt cả đôi mắt của Mục Ngọc Phù Thủy.\n\nCàng thu thập thêm thông tin, tầm quan trọng của người thợ rèn trượng phép bí ẩn tại Okutama mang bí danh 0933 càng hiện lên rõ nét. Đồng thời, mối liên kết sâu sắc và phiền phức giữa người này với Lam Phù Thủy cũng lộ rõ.\n\n0933 đã thiên vị một cách lộ liễu cây Lam Ma Trượng Bảy Tầng Khắc Lò Phản Ứng Rồng Kyanos mà Lam Phù Thủy sở hữu."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "キュアノスは常に最新型にアップグレードされ、専用カスタマイズが施され、これでもかと性能が盛られている。それは他の魔女のために製造された魔石杖と比べても隔絶していた。\n\n意図的なパワーバランスの調整が窺えた。0933と青の魔女のどちらの意向なのかは不明だが、繰り返される技術革新の中、一貫して例え東京の全てを敵に回しても青の魔女が状況をひっくり返し得る力関係が保たれている。\n\nゆえに、裏で蠢き東京を末端から切り崩し、時間をかけて侵食していく手段は非効率的だった。青の魔女と0933以外の全てを掌握しても、圧倒的暴力によってひっくり返されかねない。\n\n実際に前回のクーデターでは、身内が死ぬたびメソメソしていた精神的に脆い青の魔女が、追い詰められ豹変し冷酷な殺戮機械キリングマシーンに羽化した。そのせいで入間の魔法使いの計画は食い千切られている。\n\n一方で、0933と青の魔女の無法な組み合わせは、どちらか片方を押さえられれば脅威度が激減する。",
+      "vi_text": "Kyanos liên tục được nâng cấp lên mẫu mới nhất, tùy chỉnh riêng biệt và nhồi nhét hiệu năng đến mức tối đa. Thứ đó vượt xa hoàn toàn so với những cây trượng ma thạch được chế tạo cho các phù thủy khác.\n\nCó thể thấy rõ sự điều chỉnh cán cân sức mạnh một cách có chủ đích. Dù không rõ đó là ý định của 0933 hay của Lam Phù Thủy, nhưng xuyên suốt những lần cải tiến kỹ thuật liên tiếp, một tương quan lực lượng vẫn luôn được duy trì: ngay cả khi biến toàn bộ Tokyo thành kẻ địch, Lam Phù Thủy vẫn có khả năng lật ngược tình thế.\n\nVì vậy, phương án âm thầm hoạt động trong bóng tối để gặm nhấm Tokyo từ cấp cơ sở, tốn thời gian xâm thực dần dần là thiếu hiệu quả. Ngay cả khi nắm gọn mọi thứ ngoại trừ Lam Phù Thủy và 0933, cục diện vẫn có thể bị lật nhào bởi sức mạnh áp đảo.\n\nThực tế, trong cuộc đảo chính lần trước, Lam Phù Thủy, người có tinh thần mong manh và cứ mỗi lần người thân chết lại sụt sùi khóc lóc, khi bị dồn vào đường cùng đã đột biến, lột xác thành một cỗ máy giết chóc tàn nhẫn. Chính vì thế mà kế hoạch của Pháp sư vùng Iruma đã bị xé nát.\n\nMặt khác, bộ đôi bất quy tắc giữa 0933 và Lam Phù Thủy sẽ giảm mạnh mức độ đe dọa nếu khống chế được một trong hai người."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "青の魔女の方は傀儡にできないし、篭絡もできない。\n\n荒瀧組強襲では青の魔女が溺愛する大日向教授を人質にとる事で牽制できていたというが、入間の魔法使いは人質の効果を疑わしいと考えている。\n\n青の魔女は己の大切な者を世界より重く見る感情的な女だ。\n\nしかし、キレると仲間も人質も巻き込み全てを破壊する。その豹変ぶりと、入間の魔法使いをして恐ろしいと思わされた冷酷無比さは「死ぬほど」分かっている。\n\n本当に追い詰められた青の魔女は、人質を盾にしたところで、人質ごと入間の魔法使いを殺す。",
+      "vi_text": "Về phía Lam Phù Thủy thì không thể biến thành con rối, cũng không thể lôi kéo được.\n\nTrong cuộc tấn công của Băng Arataki, nghe nói họ đã kiềm chế được Lam Phù Thủy bằng cách bắt Giáo sư Ohinata mà cô ta hết mực yêu quý làm con tin, nhưng Pháp sư vùng Iruma lại nghi ngờ hiệu quả của việc bắt con tin.\n\nLam Phù Thủy là kiểu phụ nữ sống theo cảm tính, xem người quan trọng của bản thân nặng hơn cả thế giới.\n\nThế nhưng, một khi nổi điên lên, cô ta sẽ kéo cả đồng đội lẫn con tin vào mà hủy diệt tất cả. Sự thay đổi đột ngột đó cùng sự tàn nhẫn đến mức khiến ngay cả Pháp sư vùng Iruma cũng phải thấy đáng sợ, hắn đã hiểu rõ \"đến mức chết đi sống lại\".\n\nMột khi thực sự bị dồn đến bước đường cùng, cho dù có lấy con tin làm lá chắn, Lam Phù Thủy vẫn sẽ giết cả Pháp sư vùng Iruma lẫn con tin."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "実際にそうして殺された経験があるのだから間違いない。\n\nゆえにまずは0933を押さえる。\n\n0933を押さえれば、キュアノスに匹敵するか凌駕する超高性能魔法杖を作らせる事ができる。そうすれば、青の魔女も殺せる。\n\n青の魔女を殺せば、東京は入間の魔法使いのものだ。傀儡魔法が効かない青の魔女も、一度殺して脳死状態にしてやればゾンビ化魔法が効く。\n\n六年の間に東京で育まれた多くの優れた人材、優れた技術、生産能力。そして0933と青の魔女のゾンビを揃えれば、他国の介入の前に日本が手に入る。",
+      "vi_text": "Vì bản thân hắn từng bị giết theo cách đó rồi nên không thể sai được.\n\nDo đó, trước tiên phải bắt giữ 0933.\n\nChỉ cần khống chế được 0933, hắn có thể ép người này chế tạo ra cây trượng phép siêu việt ngang ngửa hoặc vượt qua cả Kyanos. Làm được như vậy thì cũng có thể giết được Lam Phù Thủy.\n\nMột khi giết được Lam Phù Thủy, Tokyo sẽ nằm trong tay Pháp sư vùng Iruma. Ngay cả Lam Phù Thủy, người mà ma pháp khiển rối không có tác dụng, chỉ cần giết chết một lần để đưa vào trạng thái chết não thì ma pháp biến thành zombie sẽ phát huy hiệu quả.\n\nRất nhiều nhân tài xuất sắc, kỹ thuật tiên tiến và năng lực sản xuất được nuôi dưỡng tại Tokyo suốt sáu năm qua. Cộng thêm cả 0933 lẫn zombie của Lam Phù Thủy, hắn sẽ có được Nhật Bản trước khi các quốc gia khác kịp can thiệp."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "日本を手に入れれば、アメリカの勇者コンラッド・ウィリアムズと、グレン・グレイリング、聖女ルーシェとも戦える。\n\nそうしてアメリカを下せば、日本とアメリカに次ぐ生存圏インドも落ちる。\n\nあとは世界制覇まで一直線だ。\n\n当然、全てが上手く行くはずもない。\n\n先ばかり見ていると足元をすくわれる。",
+      "vi_text": "Có được Nhật Bản, hắn đủ sức đối đầu với dũng giả Conrad Williams, Glenn Grayling và Thánh nữ Rushe của nước Mỹ.\n\nHạ gục được Mỹ, vùng sinh tồn lớn tiếp theo sau Nhật Bản và Mỹ là Ấn Độ cũng sẽ thất thủ.\n\nPhần còn lại chỉ là con đường thẳng tiến tới thống trị thế giới.\n\nĐương nhiên, mọi chuyện không thể nào diễn ra suôn sẻ hết được.\n\nNếu chỉ mải nhìn về phía trước, rất dễ bị hẫng chân ngay dưới gót."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "だからまずは0933の確保に入間の魔法使いは全力を投じた。\n\n入間の魔法使いは、ゾンビの魔女に新月の夜に乗じた武装蜂起を指示した。\n\nゾンビの魔女は今回も勝った方につく日和見コウモリムーブをしたがったが、流石に二度はどの陣営にも許されない。第一、ゾンビの魔女は既に一度勝ち馬につく行動をとったせいで怪しまれている。旗幟を鮮明にする時が来たのだ。\n\n現在、ゾンビの魔女は400万体のゾンビを東京全域に広げ、人間の要人の捕縛、ダイナマイト製造所の確保、魔道具の強奪、大学制圧などに動かしている。\n\n夜闇に乗じた侵略であるが、400万体のゾンビは所詮知性の無い動く死体だ。膂力は普通で頭は鈍い。特別な力があるわけでもない。遠からず魔女たちと魔術師たちによって殲滅されるだろう。",
+      "vi_text": "Vì thế, trước mắt Pháp sư vùng Iruma dồn toàn lực vào việc bắt giữ 0933.\n\nPháp sư vùng Iruma đã chỉ thị cho Cương Thi Phù Thủy phát động cuộc nổi dậy vũ trang nhân đêm trăng non.\n\nCương Thi Phù Thủy lần này vẫn muốn chơi trò chờ thời, phe nào thắng thì ngả theo phe đó, nhưng quả thực không phe nào chấp nhận cho cô ta làm vậy lần thứ hai. Hơn nữa, Cương Thi Phù Thủy đã từng hành động theo kiểu chọn phe thắng một lần nên đang bị nghi ngờ sẵn rồi. Đã đến lúc phải bày tỏ lập trường rõ ràng.\n\nHiện tại, Cương Thi Phù Thủy đang rải 4 triệu con zombie ra khắp toàn bộ Tokyo, điều động chúng đi bắt giữ các nhân vật yếu nhân của phe con người, chiếm giữ xưởng sản xuất thuốc nổ, cướp đoạt ma cụ và khống chế các trường đại học.\n\nTuy là cuộc xâm lăng lợi dụng màn đêm, nhưng 4 triệu con zombie suy cho cùng vẫn chỉ là những cái xác biết đi không có trí tuệ. Sức vóc bình thường, đầu óc chậm chạp. Cũng không sở hữu năng lực đặc biệt nào. Chẳng bao lâu nữa chúng sẽ bị các phù thủy và pháp sư tiêu diệt sạch thôi."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "しかし数が数である。ゾンビ騒動はどんなに短く見積もっても一晩は確実に続く。\n\n陽動だと分かったところで無視できるような戦力でもない。対応が甘ければ、そのままゾンビの数の暴力で東京を制圧するまでの話だ。\n\n今回の保険セカンドプランとしては世田谷の魔女を起用した。\n\n思春期特有の万能感をそのままに魔女になり、自らの努力ではなくただ運によって力を得たにも関わらず己を選ばれし者と信じて疑わない愚かな女は、唆しやすかった。\n\n世田谷の魔女は愚かなだけありセカンドプランとしては相応に弱い。",
+      "vi_text": "Tuy nhiên, số lượng đó quá lớn. Cho dù ước tính ngắn nhất, vụ náo loạn zombie chắc chắn cũng sẽ kéo dài suốt một đêm.\n\nNgay cả khi nhận ra đây chỉ là đòn đánh lạc hướng, đó cũng không phải lực lượng có thể làm ngơ. Nếu đối phó lơ là, cứ thế dùng biển người zombie đè bẹp để chiếm luôn Tokyo cũng là chuyện hoàn toàn có thể xảy ra.\n\nVới phương án dự phòng lần này, hắn đã chọn Phù thủy xứ Setagaya.\n\nẢ đàn bà ngu xuẩn đó mang nguyên cái ảo tưởng toàn năng đặc trưng của tuổi dậy thì mà trở thành phù thủy, dù có được sức mạnh chỉ nhờ may mắn chứ không phải nỗ lực của bản thân nhưng vẫn tin chắc mình là kẻ được chọn, nên rất dễ xúi giục.\n\nPhù thủy xứ Setagaya đúng như sự ngu dốt của ả, xét về vai trò phương án dự phòng thì thực lực cũng yếu ớt tương xứng."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "世界征服の正当性と、入間の魔法使いにこそ従うべきだという思想を傀儡魔法ではなく言葉でもって信じ込ませる事には成功したが、世田谷の魔女はゾンビの魔女ほど我慢強くない。いささか軽率で、強きにおもねる性質もある。\n\n入間の魔法使いが敗北した場合の保険として働いてくれるかは怪しいものだ。それでも保険をかけないよりはずっと良い。\n\n奥多摩に張られた迷いの霧への対策として、入間の魔法使いはまず蜘蛛の魔女を操った。\n\n入間の魔法使いの傀儡魔法にかけられた者は、人間には識別不能だが、魔力コントロールができる者にとっては心臓付近に絡みつく魔法の印によって何かしらの魔法の影響下にある事が一目瞭然である。傀儡魔法にかけた者を使って超越者を欺く事はできない。\n\n0933確保のために、完全な不意打ちにより怪しまれず傀儡にする事ができる貴重な一人目の操り人形として蜘蛛の魔女を選んだ入間の魔法使いの判断は、想定以上の利益をもたらした。",
+      "vi_text": "Dù đã thành công trong việc dùng lời lẽ chứ không phải ma pháp khiển rối để khiến ả tin vào tính chính đáng của việc chinh phục thế giới và tư tưởng phải phục tùng Pháp sư vùng Iruma, nhưng Phù thủy xứ Setagaya không đủ kiên nhẫn như Cương Thi Phù Thủy. Ả có phần khinh suất và mang bản tính hay nịnh bợ kẻ mạnh.\n\nKhả năng ả chịu đứng ra làm quân bài dự phòng nếu Pháp sư vùng Iruma thất bại vẫn rất đáng ngờ. Dù vậy, có bảo hiểm vẫn tốt hơn nhiều so với việc không có gì.\n\nĐể đối phó với Sương mù lạc lối giăng quanh Okutama, Pháp sư vùng Iruma trước tiên đã điều khiển Tri Chu Phù Thủy.\n\nNhững người bị dính ma pháp khiển rối của Pháp sư vùng Iruma tuy người thường không thể nhận ra, nhưng đối với những ai biết kiểm soát ma lực, chỉ cần nhìn dấu ấn ma pháp quấn quanh vùng tim là thấy rõ ngay họ đang chịu ảnh hưởng của một ma pháp nào đó. Không thể dùng người đã bị hạ ma pháp khiển rối để đánh lừa người siêu việt.\n\nĐể bắt giữ 0933, Pháp sư vùng Iruma đã chọn Tri Chu Phù Thủy làm con rối đầu tiên quý giá có thể đánh úp hoàn toàn để hạ phép khiển rối mà không bị nghi ngờ. Quyết định đó đã mang lại lợi ích vượt ngoài dự tính."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "蜘蛛の魔女は、0933の正体を知っている上に懇意にしていたのだ。\n\n蜘蛛の魔女は頻繁に0933に会っているわけではないが、0933の本名や正体のみならず、奥多摩の防衛体制の詳細や、公式未発表の0933新技術「無詠唱機構」について知っていた。\n\n0933――――大利賢師と、その守護者であり花の魔女の娘でもあるフヨウに好かれているのも大きい。突然訪ねても全く怪しまれないだけの関係値がある。\n\n入間の魔法使いは堂々と蜘蛛の魔女の背に乗り、奥多摩の某所にある大利宅の前までやってきた。大利宅の灯りは落ち、寝静まっている。静かなものだ。\n\nフヨウは奥多摩一帯に張り巡らせた根によって地面の振動を感知し、侵入者を見つけ殺す。殺せないなら、青の魔女に通報を行う。通報があれば帰還魔法で即座に青の魔女が駆けつける。合理的な防犯体制だ。",
+      "vi_text": "Tri Chu Phù Thủy không chỉ biết thân phận thật của 0933 mà còn có mối quan hệ thân thiết với người đó.\n\nTri Chu Phù Thủy tuy không thường xuyên gặp mặt 0933, nhưng cô ta không chỉ biết tên thật và thân phận của 0933, mà còn nắm rõ chi tiết hệ thống phòng thủ của Okutama cũng như kỹ thuật mới chưa công bố chính thức của 0933 là \"cơ cấu vô niệm\".\n\nViệc cô ta được 0933, tức Oori Kenshi, cùng người bảo vệ là Fuyou, con gái của Hoa Phù Thủy, yêu quý cũng là một lợi thế lớn. Mối quan hệ giữa họ thân thiết đến mức dù có đột ngột đến thăm cũng hoàn toàn không bị nghi ngờ.\n\nPháp sư vùng Iruma hiên ngang ngồi trên lưng Tri Chu Phù Thủy, tiến thẳng tới trước nhà Oori nằm tại một nơi ở Okutama. Đèn trong nhà Oori đã tắt, mọi người đều đang say giấc. Khung cảnh thật yên tĩnh.\n\nFuyou dùng hệ thống rễ cây giăng khắp vùng Okutama để cảm nhận rung động mặt đất, tìm ra kẻ xâm nhập và giết chết. Nếu không giết được, con bé sẽ báo tin cho Lam Phù Thủy. Nhận được tin báo, Lam Phù Thủy sẽ lập tức dùng ma pháp trở về để chạy tới ứng cứu. Một hệ thống phòng chống xâm nhập rất hợp lý."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "入間の魔法使いが必然として蜘蛛の魔女を傀儡にし、蜘蛛の魔女が偶然にも大利と懇意にしていなければ、迷いの霧とフヨウの警戒を怪しまれず突破するのは相当手こずらされただろう。\n\n「フヨウから落とすのが良いと思う。青の魔女直通の目玉の使い魔を持ってるし……大利も持ってるけど、危機感無いから露骨に危ない事しない限り使わない……」\n\n「うん。フヨウから行こうか。案内をお願いできるかい？」\n\n「任せて。裏山に根を張ってる……」\n\n自分で適切に考え動き、提言し、確認もとってくれる優秀な乗り物は八本足で急勾配を登って行った。",
+      "vi_text": "Nếu Pháp sư vùng Iruma không tất yếu chọn Tri Chu Phù Thủy làm con rối, và Tri Chu Phù Thủy lại không tình cờ thân thiết với Oori, hẳn hắn đã phải khá vất vả mới vượt qua được Sương mù lạc lối cùng sự cảnh giác của Fuyou mà không bị nghi ngờ.\n\n\"Tôi nghĩ nên hạ Fuyou trước. Con bé có con mắt sử ma nối thẳng tới chỗ Lam Phù Thủy... Oori cũng có, nhưng anh ta không có ý thức đề phòng nên trừ phi làm chuyện gì nguy hiểm lộ liễu thì mới dùng...\"\n\n\"Ừ. Vậy xử lý Fuyou trước nhé. Nhờ cô dẫn đường được chứ?\"\n\n\"Để tôi lo. Con bé cắm rễ ở ngọn núi phía sau...\"\n\nPhương tiện di chuyển xuất sắc biết tự suy nghĩ, hành động phù hợp, đưa ra đề xuất và xác nhận lại cẩn thận đó sải tám chân leo lên con dốc đứng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "時刻は草木も眠る丑三つ時。フヨウも眠っていれば話は簡単だったのだが、残念ながら起きていた。\n\nフヨウは自分を訪ねてきた蜘蛛の魔女を、蔦を振って機嫌よく迎えた。\n\n「こんばんは、蜘蛛さん！　ゾンビ蜂起の話は聞いてるよ。今のところ奥多摩にゾンビは……待って。背中に乗ってる男の子誰？　それにお腹のところに何か……変な魔力の印みたいなのが？」\n\n幼くも賢い子供だとは聞かされていたが、フヨウは親しい相手だろうとすぐさま不審に気付き疑う知性を持っていた。力が強いだけの馬鹿より遥かに面倒だ。\n\n入間の魔法使いは疑惑を深められる前にすぐさま魔法を唱えた。",
+      "vi_text": "Thời điểm hiện tại là nửa đêm về sáng, lúc cây cỏ cũng say ngủ. Nếu Fuyou cũng đang ngủ thì mọi chuyện đã đơn giản, nhưng đáng tiếc là con bé lại đang thức.\n\nThấy Tri Chu Phù Thủy đến thăm mình, Fuyou vẫy dây leo vui vẻ chào đón.\n\n\"Chào buổi tối, Nhện-san! Em có nghe chuyện nổi dậy zombie rồi đấy. Hiện tại ở Okutama thì chưa thấy con zombie nào... Khoan đã. Cậu bé ngồi trên lưng chị là ai thế? Với lại chỗ bụng chị có cái gì... trông như dấu ấn ma lực kỳ lạ vậy?\"\n\nDù đã được nghe kể rằng đây là một đứa trẻ còn nhỏ nhưng thông minh, Fuyou vẫn sở hữu trí tuệ đủ để lập tức nhận ra điểm đáng ngờ và sinh nghi ngay cả với người thân quen. Phiền phức hơn hẳn những kẻ ngốc chỉ biết dựa vào sức mạnh.\n\nTrước khi con bé kịp đào sâu thêm nghi ngờ, Pháp sư vùng Iruma lập tức niệm chú."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "「慈悲深いウェウェンタだろうクワフケ？　命尽きれば××××××××――――」\n\n「！？　凍る投げ槍ドゥ・ヴァアラーッ！」\n\n花の魔女から傀儡魔法の呪文を聞かされていたのだろう。\n\nフヨウが驚いたのは一瞬で、太い根を入間の魔法使いに伸ばしつつ、素晴らしい判断速度で充分な練度の速射魔法を撃ってきた。\n\nが、本家本元の青の魔女の凍槍魔法と比べると生温い。蜘蛛の魔女は伸ばされた根を脚で弾いた代わりに凍槍魔法をすり抜けさせてしまったが、入間の魔法使いは容易く回避し呪文を完成させた。",
+      "vi_text": "\"Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××)......\"\n\n\"!? Thương băng (Du Vaara)!\"\n\nHẳn là con bé đã được Hoa Phù Thủy kể cho nghe về câu thần chú của ma pháp khiển rối.\n\nFuyou chỉ giật mình trong thoáng chốc, rồi vừa vươn những chiếc rễ to lớn về phía Pháp sư vùng Iruma, vừa phản xạ nhanh nhạy đến đáng kinh ngạc để bắn ra ma pháp tốc xạ có độ thành thục cao.\n\nTuy nhiên, nếu so với ma pháp thương băng của chính chủ Lam Phù Thủy thì vẫn còn non tay. Tri Chu Phù Thủy dùng chân gạt phăng những chiếc rễ vươn tới nhưng lại để lọt đòn thương băng, song Pháp sư vùng Iruma dễ dàng né tránh và hoàn tất câu chú."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「――――解放される××ラァ×のだからエスァケ」\n\n不可視の魔力が放たれ、フヨウの心臓に絡みつき締め付ける。\n\nフヨウの魔力コントロールでは一瞬の抵抗すらできず、心臓に禍々しい魔法の印が浮かび上がった。\n\n花の魔女の娘から、敵意と焦燥が綺麗さっぱり抜け落ちる。\n\n臨戦態勢に入ろうとしていた蔦と根っこを引っ込めたフヨウは、おずおずと入間の魔法使いを気遣った。",
+      "vi_text": "\"......sẽ được giải thoát (××raa×) mà (Esuake)\"\n\nLuồng ma lực vô hình được phóng ra, quấn lấy và siết chặt trái tim Fuyou.\n\nVới trình độ kiểm soát ma lực của Fuyou thì ngay cả một giây kháng cự cũng không làm nổi, một dấu ấn ma pháp quái dị hiện lên ngay trên tim con bé.\n\nVẻ thù địch và sự căng thẳng biến mất sạch khỏi người con gái của Hoa Phù Thủy.\n\nThu lại đám dây leo và rễ cây đang chuẩn bị vào thế chiến đấu, Fuyou rụt rè hỏi thăm Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「ごめんね。大丈夫？　苦しくない？」\n\n「何がかな？」\n\n「さっき魔法唱えながら人体に有害な毒を撒いたの。今はもう散布止めたけど、喉痛くない？」\n\n「……なるほど。無味無臭の毒ガスで詠唱妨害か。僕が生きていたら効いただろうね」\n\n入間の魔法使いは感心した。つくづく優秀な種族だった。魔法無しでの性能が非常に高い。自らの能力を上手く使うだけの知性もある。",
+      "vi_text": "\"Xin lỗi nhé. Cậu có sao không? Có thấy khó chịu không?\"\n\n\"Sao cơ?\"\n\n\"Lúc nãy vừa niệm ma pháp, mình có rải chất độc có hại cho cơ thể người. Bây giờ mình ngừng rải rồi, nhưng cổ họng cậu có đau không?\"\n\n\"...Ra vậy. Dùng khí độc không mùi không vị để cản trở niệm chú à. Nếu ta còn sống thì chắc đã dính đòn rồi đấy.\"\n\nPháp sư vùng Iruma thầm thán phục. Quả là một chủng tộc ưu tú. Ngay cả khi không dùng ma pháp, năng lực cơ bản cũng rất cao. Lại còn đủ trí thông minh để sử dụng khéo léo năng lực của mình."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "何かしらの弱点もあってそれがまだ発覚していないだけなのか、花の魔女が上手く隠しているのか。\n\n「母親の教育かな？　それとも種族として知能が高いのかな。君たち花の一族には是非とも増殖して欲しいね」\n\n「えへ♡」\n\n「もし青の魔女が来たら、最初は会話で、会話が無理なら戦って、足止めをしなさい」\n\n「分かった！」",
+      "vi_text": "Không biết là chúng cũng có điểm yếu nào đó nhưng chưa bị phát hiện, hay là Hoa Phù Thủy đã khéo léo che giấu đi.\n\n\"Là do sự giáo dục của người mẹ sao? Hay do chủng tộc các cô có trí thông minh cao sẵn rồi? Ta rất mong tộc Hoa của các cô có thể sinh sôi thật nhiều đấy.\"\n\n\"Ehe♡\"\n\n\"Nếu Lam Phù Thủy có tới, ban đầu cứ nói chuyện với cô ta, nếu nói chuyện không xong thì đánh, cố gắng câu giờ nhé.\"\n\n\"Mình hiểu rồi!\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "「良い子だ。火蜥蜴はどこにいる？」\n\n反射炉を根城にしている火蜥蜴のツバキは灰に潜り込んで眠っていた。\n\nが、傀儡魔法をかけると覚えのある空振りの感触がして、無効化される。邪悪な魔法をかけられた事により飛び起きたツバキは侵入者へ文字通り火を吹いた。\n\n「ミーッ！　オーリ、オーリ！　ミミミ！」\n\n「ふむ。蜘蛛の魔女、拘束を」",
+      "vi_text": "\"Ngoan đấy. Thế mấy con kỳ giông lửa đang ở đâu?\"\n\nLấy lò phản xạ làm hang ổ, con kỳ giông lửa Tsubaki đang chui mình trong đống tro ngủ say.\n\nThế nhưng, khi hắn thi triển ma pháp khiển rối lên nó, cảm giác hụt tay quen thuộc truyền tới, ma pháp bị vô hiệu hóa. Bị đánh thức bởi luồng ma pháp tà ác vừa phóng tới, Tsubaki bật dậy và phun lửa đúng nghĩa đen về phía kẻ xâm nhập.\n\n\"Mii! Oori, Oori! Mimimi!\"\n\n\"Hừm. Tri Chu Phù Thủy, trói nó lại.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「ん……」\n\n火炎放射をしながら必死に助けを呼ぶ声は虚しく蜘蛛糸に封じられ、糸に巻かれ雁字搦めにされた火蜥蜴は芋虫のように地を転がる。\n\n「面白い魔物だね。魔女の子かな？　三匹とも同じ性質なら、後で一、二匹解剖してみようか」\n\n「ここで殺しておかなくていいの？　糸で巻いたけど、傀儡にできないならもし脱出されたら面倒かも……」\n\n「どうやら幼体のようだからね。もう少し脅威度が高ければ殺したさ。でもこれぐらいの力なら持ち帰るメリットの方が大きい」",
+      "vi_text": "\"Ừm...\"\n\nTiếng kêu cứu tuyệt vọng trong lúc phun lửa bị tơ nhện bịt kín một cách vô vọng, con kỳ giông lửa bị tơ quấn chặt cứng không nhúc nhích nổi, lăn lóc trên mặt đất như một con sâu bướm.\n\n\"Ma vật thú vị nhỉ. Là con của phù thủy sao? Nếu cả ba con đều có tính chất giống nhau, lát nữa thử giải phẫu một, hai con xem thế nào.\"\n\n\"Không giết luôn ở đây có sao không? Tuy tôi đã quấn tơ rồi, nhưng nếu không khiển rối được mà lỡ để nó thoát ra thì có khi phiền phức đấy...\"\n\n\"Có vẻ chúng vẫn đang ở giai đoạn ấu thể mà. Nếu mức độ nguy hiểm cao hơn chút nữa thì ta đã giết rồi. Nhưng với sức mạnh tầm này thì lợi ích của việc mang về lớn hơn.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "もしも青の魔女の子なのだとしたら、解剖して内部構造を分析する事で青の魔女ははおやに傀儡魔法をかけられるようになるかも知れない。貴重なサンプルだ。ただ殺すのはもったいない。\n\n続いて仲間の声が聞こえたのかやってきたセキタンをフヨウに捕獲させ、工房のモクタンも蜘蛛の魔女が外の小窓から吐きつけた蜘蛛糸で拘束する。\n\n護衛を全員無力化した入間の魔法使いは早足に大利宅へ足を踏み入れた。\n\nここまで非常に上手く行ったが、青の魔女が陽動に感づいて帰還魔法を唱えるだけで危険性が跳ね上がる。大利賢師に傀儡魔法をかけ、奥多摩からの撤収を完了するまで全く油断ならない。\n\n暗い廊下を渡り寝室を覗くと、大利賢師は全く呑気に眠っていた。ベッド脇のサイドテーブルにはゾンビ物の漫画が置かれている。",
+      "vi_text": "Nếu chúng thực sự là con của Lam Phù Thủy, biết đâu thông qua việc giải phẫu để phân tích cấu trúc bên trong, hắn sẽ tìm ra cách hạ ma pháp khiển rối lên người mẹ là Lam Phù Thủy. Đây là mẫu vật quý giá. Giết bỏ chỉ vì thế thì quá lãng phí.\n\nTiếp đó, thấy Sekitan dường như nghe tiếng đồng loại nên chạy tới, hắn sai Fuyou bắt gọn, còn Mokutan ở trong xưởng cũng bị Tri Chu Phù Thủy từ cửa sổ nhỏ bên ngoài phun tơ nhện trói chặt.\n\nVô hiệu hóa xong toàn bộ lực lượng bảo vệ, Pháp sư vùng Iruma rảo bước nhanh tiến vào nhà Oori.\n\nCho đến đây mọi việc đều diễn ra vô cùng thuận lợi, nhưng chỉ cần Lam Phù Thủy nhận ra đòn đánh lạc hướng và niệm ma pháp trở về, mức độ nguy hiểm sẽ tăng vọt ngay lập tức. Cho đến khi hạ được ma pháp khiển rối lên Oori Kenshi và rút lui hoàn toàn khỏi Okutama, tuyệt đối không được phép lơ là.\n\nBăng qua hành lang tối om rồi ngó vào phòng ngủ, thấy Oori Kenshi vẫn đang ngủ say sưa vô tư lự. Trên chiếc bàn nhỏ đầu giường đặt một cuốn truyện tranh về zombie."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 207,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207
+      ],
+      "jp_text": "どうやらゾンビ蜂起を聞いて一度起きたが、また眠ったようだ。\n\n「慈悲深いウェウェンタだろうクワフケ？　命尽きれば××××××××解放される××ラァ×のだからエスァケ」\n\n入間の魔法使いが傀儡魔法を唱えると、世界指折りの要人はアッサリと魔法にかかった。肩を軽く揺すってやると、眠そうに起き上がる。\n\n不思議そうに目を細めて暗闇を見通そうとする大利に、入間の魔法使いは暗視魔法をかけてやった。",
+      "vi_text": "Xem ra anh ta từng tỉnh giấc một lần khi nghe tin zombie nổi dậy, rồi lại lăn ra ngủ tiếp.\n\n\"Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) sẽ được giải thoát (××raa×) mà (Esuake)\"\n\nKhi Pháp sư vùng Iruma niệm ma pháp khiển rối, nhân vật quan trọng hàng đầu thế giới lập tức trúng phép một cách dễ dàng. Hắn lay nhẹ vai, anh ta ngái ngủ ngồi dậy.\n\nThấy Oori nheo mắt đầy vẻ khó hiểu cố nhìn xuyên qua bóng tối, Pháp sư vùng Iruma liền niệm cho anh ta ma pháp nhìn đêm."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "vi_paragraph_start_lines": [
+        209,
+        211,
+        213,
+        215,
+        217
+      ],
+      "jp_text": "「あ、なんか見えるように……ヒッ！」\n\n「僕は入間の魔法使い。君の親友だ。安心していいよ」\n\n「なんだ親友か。安心した」\n\n傀儡魔法で好意が刷り込まれたはずなのに怯え震えた大利だったが、親友認定を指示すると大人しくなった。\n\n「よし。大利、君は今から僕と一緒に奥多摩を離れ、セーフティーハウスに向かう。君は移動先で最高品質の魔法杖を作るんだけど、必要な物は？」",
+      "vi_text": "\"À, tự dưng nhìn thấy rồi... Hí!\"\n\n\"Tôi là Pháp sư vùng Iruma. Là bạn thân của cậu đấy. Cứ yên tâm đi.\"\n\n\"Ồ, bạn thân à. Làm hết hồn.\"\n\nDù lẽ ra đã bị cấy thiện cảm nhờ ma pháp khiển rối nhưng Oori vẫn run rẩy sợ hãi, tuy nhiên sau khi được chỉ thị nhận định là bạn thân thì anh ta ngoan ngoãn hẳn lại.\n\n\"Được rồi. Oori, ngay bây giờ cậu sẽ cùng tôi rời khỏi Okutama để tới nhà an toàn. Đến nơi rồi cậu sẽ chế tạo cây trượng phép chất lượng cao nhất, cậu cần mang theo những gì?\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "jp_text": "「え。そうだな、工具一式と、部品取り出し用に魔王グレムリンと。魔石コアにするならオクタメテオライトもかな？　あと火蜥蜴連れて行きたい。それからヒヨリに出かけるって連絡して、」\n\n「青の魔女は君の敵だよ」\n\n「なんだ敵か。じゃあ連絡しない」\n\n大利賢師は人類の進化先とでも呼ぶべき身体機能を持っているが、魔法的な特異体質は皆無だった。これほど操りやすく、使い道の多い人材は他にない。\n\n彼の能力は遺伝による体質的なものらしいので、子供を量産させれば能力が遺伝した個体が複数得られるだろう。そこまでいけば大利賢師は唯一無二の人材では無くなるから、解剖して器用さの秘密の解析に回せる。",
+      "vi_text": "\"Hả. Để xem nào, một bộ dụng cụ đầy đủ, rồi Gremlin Ma Vương để tháo lấy linh kiện. Nếu làm lõi ma thạch thì chắc cần cả Oktameteorite nữa nhỉ? Với lại tôi muốn mang theo mấy con kỳ giông lửa. Xong rồi nhắn cho Hiyori một tiếng là mình đi ra ngoài...\"\n\n\"Lam Phù Thủy là kẻ địch của cậu đấy.\"\n\n\"Ồ, kẻ địch à. Vậy thì khỏi nhắn.\"\n\nOori Kenshi sở hữu chức năng cơ thể có thể gọi là bước tiến hóa tiếp theo của nhân loại, nhưng về mặt ma pháp thì hoàn toàn không có thể chất đặc dị nào. Không còn nhân tài nào dễ điều khiển và nhiều công dụng đến thế nữa.\n\nNghe nói năng lực của anh ta là dạng thể chất do di truyền, nên nếu cho sinh sản hàng loạt con cái thì chắc chắn sẽ thu được nhiều cá thể thừa hưởng năng lực này. Đến lúc đó, Oori Kenshi sẽ không còn là nhân tài độc nhất vô nhị nữa, lúc ấy có thể đưa đi giải phẫu để phân tích bí mật của sự khéo léo kia."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "vi_paragraph_start_lines": [
+        229,
+        231,
+        233,
+        235,
+        237
+      ],
+      "jp_text": "二十年ほど順調に進めば、大利賢師と同等の魔法杖職人の量産体制に入れるだろう。\n\n無事大利賢師を確保した入間の魔法使いは、最速で事が進んだため偽装工作の猶予があると判断した。\n\n痕跡を残さず大利が消えた場合、傀儡魔法による誘拐だと気付かれる可能性がある。\n\n戦闘が発生し無理やり誘拐されたのだと思わせるため、入間は魔法をいくつか使い大利宅の一部を破壊した。\n\nマモノバサミは適当な場所に配置し、発動させ魔力を空にする。",
+      "vi_text": "Nếu mọi việc tiến triển thuận lợi trong khoảng hai mươi năm, hắn sẽ có thể thiết lập dây chuyền sản xuất hàng loạt những thợ rèn trượng phép ngang tầm Oori Kenshi.\n\nSau khi bắt giữ thành công Oori Kenshi, Pháp sư vùng Iruma nhận định tiến độ diễn ra nhanh nhất có thể nên vẫn còn dư thời gian để dàn dựng hiện trường giả.\n\nNếu Oori biến mất mà không để lại dấu vết, đối phương có thể nhận ra đây là vụ bắt cóc bằng ma pháp khiển rối.\n\nĐể tạo cảm giác đã xảy ra giao tranh và anh ta bị bắt cóc cưỡng ép, Iruma dùng vài ma pháp phá hủy một phần ngôi nhà của Oori.\n\nBẫy ma thú được hắn đặt đại vào một chỗ thích hợp rồi kích hoạt cho cạn sạch ma lực."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
+      "vi_paragraph_start_lines": [
+        239,
+        241,
+        243,
+        245,
+        247
+      ],
+      "jp_text": "治癒スクロールもツバキの腹を割いて血をつけた後使用し、あたかも大利を守ろうとしたツバキのために使用されたかのように偽装した。\n\nあとは去り際に火蜥蜴を一匹潰して撒けばそれらしくなる。\n\nフヨウも、引き抜いて持っていけないなら伐採する。もったいないが、激しい戦闘の説得力は増すだろう。\n\n花の魔女の子は、後々母を確保すればいくらでも再生産できる。問題ない。\n\n仮想誘拐犯がどのように奥多摩を襲撃し、大利賢師を誘拐してのけたかシミュレートし、シミュレートに基づいて現場を荒らした入間の魔法使いは、仕上げにばら撒くモクタンを受け取るために工房に顔を出した。",
+      "vi_text": "Cuộn phép trị liệu cũng được đem ra dùng sau khi rạch bụng Tsubaki để thấm máu lên, ngụy trang như thể đã được sử dụng để cứu Tsubaki khi nó cố bảo vệ Oori.\n\nCuối cùng lúc rời đi chỉ cần bóp nát một con kỳ giông lửa rồi rải ra là trông sẽ rất giống thật.\n\nFuyou nếu không nhổ gốc mang đi được thì chặt bỏ. Tuy hơi phí, nhưng sẽ tăng sức thuyết phục cho một trận chiến ác liệt.\n\nCon của Hoa Phù Thủy thì sau này chỉ cần tóm được người mẹ là muốn nhân bản bao nhiêu cũng được. Không thành vấn đề.\n\nTự mô phỏng xem một kẻ bắt cóc giả định sẽ tập kích Okutama và bắt cóc Oori Kenshi như thế nào, rồi tàn phá hiện trường dựa trên kịch bản đó xong xuôi, Pháp sư vùng Iruma ghé vào xưởng để lấy Mokutan đem đi rải làm bước hoàn tất."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
+      "vi_paragraph_start_lines": [
+        249,
+        251,
+        253,
+        255,
+        257
+      ],
+      "jp_text": "工具鞄に道具を詰め込み、グレムリン部品を入れた小箱を棚から出していた大利が振り返る。\n\nそして。\n\n蜘蛛の魔女によって拘束され転がされているはずのモクタンの姿を探し工房を見回した入間の魔法使いは、壁にかけられ祀られていたオクタメテオライトと目、が、合、っ、た、。\n\n突然、凄まじい感情の津波が入間の魔法使いを襲った。\n\nこれまでの人生で感じた事がないほどの、尽きせぬ敵意。",
+      "vi_text": "Oori, người đang nhét đồ nghề vào túi dụng cụ và lấy chiếc hộp nhỏ đựng linh kiện Gremlin từ trên kệ xuống, quay đầu lại.\n\nVà rồi.\n\nPháp sư vùng Iruma đảo mắt nhìn quanh xưởng để tìm bóng dáng Mokutan lẽ ra đã bị Tri Chu Phù Thủy trói lại vứt lăn lóc, rồi \"chạm mắt\" với viên Oktameteorite đang được treo thờ trên tường.\n\nĐột nhiên, một cơn sóng thần cảm xúc kinh khủng ập vào Pháp sư vùng Iruma.\n\nMối địch ý bất tận chưa từng cảm nhận bao giờ trong suốt cuộc đời cho đến nay."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
+      "vi_paragraph_start_lines": [
+        259,
+        261,
+        263,
+        265,
+        267
+      ],
+      "jp_text": "底無しの侮蔑。\n\n腸が煮えくり返るが如き憎悪。\n\n拭い去れぬ警戒。\n\n無から湧き出したその感情は、脳を占拠するその感覚は、魔法使いに変異する時の脳に呪文が刻まれる不快感を思い出させた。\n\n「が、あ……！」",
+      "vi_text": "Sự khinh miệt không đáy.\n\nNỗi căm thù như sôi sục gan ruột.\n\nSự cảnh giác không thể gạt bỏ.\n\nThứ cảm xúc trào ra từ hư vô ấy, cái cảm giác chiếm đóng toàn bộ đại não ấy gợi cho hắn nhớ lại sự khó chịu khi câu thần chú khắc vào não lúc biến dị thành pháp sư.\n\n\"Gah, a...!\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 269,
+      "vi_end_line": 277,
+      "vi_paragraph_start_lines": [
+        269,
+        271,
+        273,
+        275,
+        277
+      ],
+      "jp_text": "入間の魔法使いは己のものではない激情を振り払おうと呻く。\n\n感情が叫ぶ。\n\n不倶戴天の敵を潰せと吠え猛る。\n\nしかし入間の魔法使いは理性で感情を抑えつけようとした。\n\n魔石は貴重な戦略資源だ。感情に流され破壊するなんてどうかしている。",
+      "vi_text": "Pháp sư vùng Iruma rên rỉ cố gạt phăng cơn kích động không thuộc về mình.\n\nCảm xúc gào thét.\n\nNó gầm rú đòi nghiền nát kẻ thù không đội trời chung kia.\n\nThế nhưng Pháp sư vùng Iruma vẫn cố dùng lý trí để đè nén cảm xúc lại.\n\nMa thạch là tài nguyên chiến lược quý giá. Để cảm xúc cuốn đi rồi phá hủy nó thì thật điên rồ."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 279,
+      "vi_end_line": 287,
+      "vi_paragraph_start_lines": [
+        279,
+        281,
+        283,
+        285,
+        287
+      ],
+      "jp_text": "これは興味深い現象だ。壊してはいけない。感情を制御し、未知の反応を見せたあの魔石を回収するのだ……\n\n理性と感情のせめぎ合いで苦しむ入間の魔法使いを前にしたオクタメテオライトは、ひとりでに湧き上がらせた魔力を作業机に置かれていた魔王グレムリンへ伸ばした。\n\n魔王グレムリンに芸術的なまでの精密さで複雑に魔力が注がれる。\n\n内部回路が超高速で走る。\n\n分解された欠失部から紫電を散らしながら、オクタメテオライトによる魔力入力を受けた魔王グレムリンは未知の魔法を入間の魔法使いに放った。",
+      "vi_text": "Đây là một hiện tượng rất đáng chú ý. Không được phá hỏng. Phải kiểm soát cảm xúc và thu hồi viên ma thạch vừa có phản ứng chưa từng thấy kia...\n\nTrước mặt Pháp sư vùng Iruma đang vật lộn trong cuộc giằng xé giữa lý trí và cảm xúc, viên Oktameteorite tự mình dâng trào ma lực rồi vươn về phía Gremlin Ma Vương đang đặt trên bàn làm việc.\n\nMa lực được rót vào Gremlin Ma Vương một cách phức tạp với độ chính xác đạt đến mức nghệ thuật.\n\nMạch ma lực bên trong vận hành với tốc độ siêu cao.\n\nTrong lúc bắn ra những tia điện tím từ phần khuyết thiếu đã bị tháo rời, Gremlin Ma Vương sau khi nhận dòng ma lực từ Oktameteorite liền phóng ra một ma pháp chưa từng biết về phía Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 289,
+      "vi_end_line": 297,
+      "vi_paragraph_start_lines": [
+        289,
+        291,
+        293,
+        295,
+        297
+      ],
+      "jp_text": "美しい黄金の光の波動が球状に膨らみ、入間の魔法使いの身体を通り抜ける。\n\n入間の魔法使いの全身から力が抜け、痺れたように感覚が鈍る。\n\n光の波が通り抜けた工房の杖の一部とスクロールから煙が上がり、全ての魔法文字がグズグズに溶け黒ずんだ。\n\n大利の悲しげな悲鳴が上がったが、相手にしている余裕はない。\n\n壊したくはないが、オクタメテオライトは入間の魔法使いに剥き出しの敵意を向けた。",
+      "vi_text": "Một làn sóng ánh sáng màu vàng kim tuyệt đẹp phồng lên thành hình cầu, xuyên thẳng qua cơ thể Pháp sư vùng Iruma.\n\nToàn thân Pháp sư vùng Iruma mất sạch sức lực, cảm giác tê dại dần đi như bị điện giật.\n\nMột số cây trượng và cuộn phép trong xưởng nơi làn sóng ánh sáng đi qua bốc khói nghi ngút, toàn bộ ký tự ma pháp đều chảy nhão ra và chuyển sang màu đen xỉn.\n\nTiếng hét buồn bã của Oori vang lên, nhưng hắn không còn tâm trí đâu mà để ý.\n\nTuy không muốn phá hủy, nhưng Oktameteorite đã chĩa thẳng luồng địch ý trần trụi về phía Pháp sư vùng Iruma."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 299,
+      "vi_end_line": 307,
+      "vi_paragraph_start_lines": [
+        299,
+        301,
+        303,
+        305,
+        307
+      ],
+      "jp_text": "脅威度判定を跳ね上げる。とても確保できるような代物ではない。\n\n残念だが破壊するしかない。\n\n「撃ち砕けダゥア゛―！」\n\n近づくと何が起きるか分からない。入間の魔法使いはオクタメテオライト破壊のために呪文を唱えたが、驚くべき事に魔力が動かなかった。\n\n全身の脱力、魔法文字の崩壊、呪文の不発により、入間の魔法使いは己の詠唱魔法が封じられた事を悟る。",
+      "vi_text": "Mức độ nguy hiểm bị đẩy lên cao vọt. Đây hoàn toàn không phải thứ có thể thu giữ được.\n\nĐáng tiếc thật, nhưng chỉ còn cách phá hủy nó thôi.\n\n\"Bắn nát đi (Dau-a-a)!\"\n\nKhông biết chuyện gì sẽ xảy ra nếu lại gần. Pháp sư vùng Iruma niệm chú để phá hủy Oktameteorite, nhưng đáng kinh ngạc là ma lực không hề nhúc nhích.\n\nCơ thể mất hết sức lực, ký tự ma pháp sụp đổ, thần chú không kích hoạt được, Pháp sư vùng Iruma nhận ra ma pháp niệm chú của bản thân đã bị phong ấn."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 309,
+      "vi_end_line": 317,
+      "vi_paragraph_start_lines": [
+        309,
+        311,
+        313,
+        315,
+        317
+      ],
+      "jp_text": "オクタメテオライトは再び魔力を魔王グレムリンに伸ばし、魔力を複雑に入力し何かをし始める。\n\n入間の魔法使いは幻聴を聞いた。\n\nそれは魔法語で、意味は分からなかったが、憤怒と意図は理解できた。\n\n誰かが「お前を決して許さない」と叫んでいる。\n\n「入間？　何が起きてるの？　緊急事態？　壁壊すよ……！」",
+      "vi_text": "Oktameteorite lại vươn ma lực về phía Gremlin Ma Vương, bắt đầu truyền ma lực phức tạp vào đó để làm gì đó.\n\nPháp sư vùng Iruma nghe thấy ảo thính.\n\nĐó là ma pháp ngữ, hắn không hiểu nghĩa, nhưng có thể hiểu được cơn phẫn nộ và ý đồ trong đó.\n\nCó ai đó đang gào lên: \"Ta tuyệt đối không tha thứ cho ngươi\".\n\n\"Iruma? Có chuyện gì thế? Tình huống khẩn cấp à? Tôi phá tường vào nhé...!\""
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 319,
+      "vi_end_line": 327,
+      "vi_paragraph_start_lines": [
+        319,
+        321,
+        323,
+        325,
+        327
+      ],
+      "jp_text": "外で待機していた蜘蛛の魔女が小窓から室内を覗き込み焦る。工房の壁を破壊し突入しようとする。\n\nしかし、分厚い鉄板で補強された壁は簡単には壊れない。\n\n続けて球状に膨らんだ幻想的な銀の光の波動が入間の魔法使いを巻き込み広がる。\n\n重い物が倒れる音がして、壁を破壊しようとしていた蜘蛛の魔女は静かになった。\n\n工房の床に転がっていた火蜥蜴が泡を吹いてひっくり返り、入間の魔法使いも激しい立ち眩みに襲われ倒れそうになる。",
+      "vi_text": "Tri Chu Phù Thủy đang chờ bên ngoài ghé mắt qua cửa sổ nhỏ nhìn vào trong đầy sốt ruột. Cô ta định phá hủy bức tường của xưởng để xông vào.\n\nTuy nhiên, bức tường được gia cố bằng những tấm sắt dày dặn không dễ gì phá nổi.\n\nNgay sau đó, một làn sóng ánh sáng màu bạc huyền ảo lại phồng lên thành hình cầu, lan rộng ra nuốt trọn Pháp sư vùng Iruma.\n\nMột tiếng động nặng nề của vật thể đổ sập vang lên, và Tri Chu Phù Thủy đang định phá tường bỗng im bặt.\n\nNhững con kỳ giông lửa đang lăn lóc trên sàn xưởng sùi bọt mép ngã ngửa ra bất tỉnh, ngay cả Pháp sư vùng Iruma cũng bị cơn chóng mặt dữ dội ập tới suýt ngã quỵ."
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 329,
+      "vi_end_line": 337,
+      "vi_paragraph_start_lines": [
+        329,
+        331,
+        333,
+        335,
+        337
+      ],
+      "jp_text": "咄嗟に魔力コントロールで抵抗しなければ、入間の魔法使いも失神していただろう。\n\n冷静に状況に対処しようとするが、手足が痙攣する。\n\n今すぐにオクタメテオライトを破壊しなければならない。\n\n三度目の無詠唱魔法は破滅的なものになるだろう。\n\n脳が無いはずなのに、頭痛がする。",
+      "vi_text": "Nếu không lập tức dùng khả năng kiểm soát ma lực để kháng cự, Pháp sư vùng Iruma hẳn cũng đã ngất lịm đi rồi.\n\nHắn cố giữ bình tĩnh để xử lý tình huống, nhưng tay chân cứ co giật liên hồi.\n\nPhải phá hủy ngay viên Oktameteorite lập tức.\n\nNếu để nó tung ra ma pháp vô niệm lần thứ ba, hậu quả sẽ mang tính hủy diệt.\n\nRõ ràng không có não, thế mà đầu lại đau như búa bổ."
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 339,
+      "vi_end_line": 347,
+      "vi_paragraph_start_lines": [
+        339,
+        341,
+        343,
+        345,
+        347
+      ],
+      "jp_text": "内臓が動いていないはずなのに、吐き気がする。\n\nフラつく入間の魔法使いは、作業机に置かれていたハンマーを掴み、憎悪の叫びを上げながらオクタメテオライトを殴りつけた。\n\n「消えろ、瓦礫のュラウト魔女クナス！」\n\nハンマーに打たれたオクタメテオライトは、いとも簡単に砕け散った。\n\n魔力を迸らせていたオクタメテオライトは全てが幻だったかのように鎮まり、沈黙する。",
+      "vi_text": "Rõ ràng nội tạng không hoạt động, thế mà cảm giác buồn nôn lại trào lên.\n\nLoạng choạng đứng không vững, Pháp sư vùng Iruma chộp lấy chiếc búa đặt trên bàn làm việc, vừa gào lên tiếng thét đầy căm hận vừa giáng thẳng xuống viên Oktameteorite.\n\n\"Biến đi, Phù Thủy Đống Đổ Nát (Yurauto Kunasu)!\"\n\nBị chiếc búa giáng trúng, Oktameteorite vỡ vụn một cách dễ dàng đến lạ.\n\nViên Oktameteorite vừa tuôn trào ma lực bỗng lắng dịu lại như thể mọi thứ chỉ là ảo giác, rồi chìm vào im lặng."
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 349,
+      "vi_end_line": 357,
+      "vi_paragraph_start_lines": [
+        349,
+        351,
+        353,
+        355,
+        357
+      ],
+      "jp_text": "入間の魔法使いはまるで長年戦い続けてきた仇敵を始末したかのような、爽やかな充足感に満ち足りた。\n\nその満足感も瞬く間に引き波のように過ぎ去り、入間の魔法使いの精神にはいつもの平静が戻る。\n\nしかし、全てが戻ったわけではない。\n\n詠唱しても魔法は発動しなかった。\n\n脱力と痙攣も続いている。",
+      "vi_text": "Pháp sư vùng Iruma tràn ngập cảm giác thỏa mãn sảng khoái như vừa thanh toán xong kẻ thù truyền kiếp đã giao chiến suốt nhiều năm.\n\nCảm giác mãn nguyện ấy cũng nhanh chóng rút đi như thủy triều, trả lại sự bình tĩnh thường ngày trong tâm trí Pháp sư vùng Iruma.\n\nThế nhưng, không phải mọi thứ đều trở lại như cũ.\n\nDù có niệm chú, ma pháp cũng không kích hoạt.\n\nTình trạng mất sức và co giật vẫn tiếp diễn."
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 359,
+      "vi_end_line": 367,
+      "vi_paragraph_start_lines": [
+        359,
+        361,
+        363,
+        365,
+        367
+      ],
+      "jp_text": "目を丸くし腰を抜かしている大利に荷造りを続けるよう指示しながら、入間の魔法使いはずるずると壁に背をもたせかけ床に座り込み、呟いた。\n\n「まずいな」\n\n魔力コントロールはまだできる。しかし、詠唱魔法が使えない。危険な状況だった。\n\n特に帰還魔法が封じられたのが致命的だ。最悪の事態が起きた場合の緊急脱出ができない。\n\n入間の魔法使いが考えていた計画のアソビ、不測の事態に対処するための余裕を全て削り取る想定外だった。",
+      "vi_text": "Vừa ra lệnh cho Oori đang trợn tròn mắt, rụng rời chân tay tiếp tục thu dọn hành lý, Pháp sư vùng Iruma trượt người tựa lưng vào tường ngồi bệt xuống sàn, khẽ lẩm bẩm.\n\n\"Nguy rồi đây.\"\n\nVẫn còn kiểm soát được ma lực. Tuy nhiên, không thể dùng ma pháp niệm chú được nữa. Tình thế đang rất nguy hiểm.\n\nĐặc biệt, việc ma pháp trở về bị phong ấn là đòn chí mạng. Nếu xảy ra tình huống tồi tệ nhất, hắn sẽ không thể thoát thân khẩn cấp được.\n\nĐây là sự cố ngoài dự tính đã gọt sạch toàn bộ độ dư dả trong kế hoạch cũng như khoảng trống ứng phó trước các tình huống bất ngờ mà Pháp sư vùng Iruma từng tính toán."
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 369,
+      "vi_end_line": 377,
+      "vi_paragraph_start_lines": [
+        369,
+        371,
+        373,
+        375,
+        377
+      ],
+      "jp_text": "不幸中の幸いなのは、オクタメテオライトがゾンビ化した入間の魔法使いにとっての絶対死攻撃になる魔法解除魔法を使わなかった事。\n\nそして明らかに魔王グレムリンが欠失によって魔法を万全に発動できていなかった事だ。\n\n魔王グレムリンが完全だったなら、二度目の魔法で入間の魔法使いは確実に意識を奪われていただろう。\n\n詠唱封印は極めて重い。\n\nしかし打ち込まれた楔の重さを上回る収穫もあった。",
+      "vi_text": "Điều may mắn trong cái rủi là Oktameteorite đã không sử dụng ma pháp giải trừ ma pháp, thứ sẽ trở thành đòn tấn công tất sát đối với Pháp sư vùng Iruma đang ở trạng thái zombie.\n\nVà rõ ràng là Gremlin Ma Vương do bị khuyết thiếu nên đã không thể kích hoạt ma pháp một cách trọn vẹn nhất.\n\nNếu Gremlin Ma Vương còn nguyên vẹn, chắc chắn Pháp sư vùng Iruma đã bị tước mất ý thức ngay ở ma pháp thứ hai rồi.\n\nTổn thất do bị phong ấn niệm chú là vô cùng nặng nề.\n\nThế nhưng, thu hoạch nhận được còn vượt qua cả sức nặng của cái nêm vừa đóng xuống người hắn."
+    },
+    {
+      "block_id": 39,
+      "vi_start_line": 379,
+      "vi_end_line": 387,
+      "vi_paragraph_start_lines": [
+        379,
+        381,
+        383,
+        385,
+        387
+      ],
+      "jp_text": "先進魔法文明の卓越した魔法のお手本を、二度も見る事ができた。\n\nオクタメテオライトが魔王グレムリンを通して二度行使した無詠唱魔法は、混乱の最中にあってもなお入間の魔法使いに強く焼き付いている。\n\n現行人類の魔法技術の遥か先を行く、極めて高度な魔法だ。\n\n入間の魔法使いは笑った。\n\n不測の事態によって酷く弱らされたが、同時にそのお陰で弱体化を補って余りある先進技能を見覚える事ができた。",
+      "vi_text": "Hắn đã được tận mắt chứng kiến hình mẫu ma pháp trác tuyệt của nền văn minh ma pháp tiên tiến tới hai lần.\n\nMa pháp vô niệm mà Oktameteorite thi triển hai lần thông qua Gremlin Ma Vương vẫn in hằn sâu sắc trong tâm trí Pháp sư vùng Iruma ngay cả giữa cơn hỗn loạn.\n\nĐó là thứ ma pháp cực kỳ cao cấp, vượt xa kỹ thuật ma pháp của nhân loại hiện tại.\n\nPháp sư vùng Iruma bật cười.\n\nTuy bị suy yếu thảm hại bởi sự cố ngoài ý muốn, nhưng đồng thời nhờ đó mà hắn cũng học lỏm được kỹ năng tiên tiến đủ sức bù đắp dư dả cho sự suy yếu này."
+    },
+    {
+      "block_id": 40,
+      "vi_start_line": 389,
+      "vi_end_line": 397,
+      "vi_paragraph_start_lines": [
+        389,
+        391,
+        393,
+        395,
+        397
+      ],
+      "jp_text": "大利の助けを借り、魔王グレムリンの使い方を逆算理解できれば、二種類の魔法による不調を解除し歩けるだけの力を取り戻し、最大を上回る最高の収穫をもって奥多摩を脱出できる。\n\n問題は青の魔女が帰還するであろう明け方までに魔法の逆算が間に合うかどうか、だ。\n\n入間の魔法使いは荷造りを終えた大利を呼びつけ、早速知恵と手を借り、魔王グレムリンと砕け散ったオクタメテオライトの解析に取り掛かった。\n\n完全解析は不可能、しかし力を取り戻すために必要な一部だけなら、可能性は十分ある。\n\n長い夜になりそうだった。",
+      "vi_text": "Nếu mượn sức của Oori để suy ngược lại và hiểu được cách dùng Gremlin Ma Vương, hắn có thể hóa giải tình trạng bất ổn do hai loại ma pháp gây ra, lấy lại đủ sức để bước đi, rồi thoát khỏi Okutama với thành quả tuyệt vời vượt trên cả mức tối đa.\n\nVấn đề là liệu việc giải ngược ma pháp có kịp hoàn tất trước bình minh, thời điểm Lam Phù Thủy nhiều khả năng sẽ quay về hay không.\n\nPháp sư vùng Iruma gọi giật Oori vừa thu dọn xong hành lý lại, lập tức mượn trí tuệ và đôi tay của anh ta để bắt tay vào phân tích Gremlin Ma Vương cùng những mảnh vỡ của Oktameteorite.\n\nPhân tích hoàn toàn là bất khả thi, nhưng nếu chỉ là một phần cần thiết để lấy lại sức mạnh thì khả năng thành công là rất cao.\n\nXem ra đây sẽ là một đêm dài."
+    }
+  ]
+}

@@ -37,6 +37,7 @@
 | 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
 | 魔法医 | Bác sĩ ma pháp | Chức vị / Y tế | Bác sĩ được đào tạo ứng dụng ma pháp và Niệm Chú Đường Vòng trong chẩn đoán và điều trị y tế tại các bệnh viện. |
+| 瓦礫の魔女 | **Phù Thủy Đống Đổ Nát** | Danh hiệu phù thủy | Danh hiệu xuất hiện ở tiêu đề Chương 86 và lời gào bằng ma pháp ngữ của Iruma trước Oktameteorite; đánh dấu cần người dùng duyệt. |
 
 ---
 
@@ -99,12 +100,12 @@
 | 投影魔法 | **Ma pháp chiếu ảnh** | Ma pháp hỗ trợ | Ma pháp tạo ảo ảnh hoặc phóng chiếu hình ảnh quy mô lớn lên bầu trời (như lá cờ Hoa Kỳ trên mây). |
 | 凍結気流 (ダウンバースト) | **Luồng khí đóng băng Downburst** | Ma pháp băng | Ma pháp băng hội tụ bắn ngang của Lam Phù Thủy, đóng băng và thổi bay mọi thứ trên đường bắn. |
 | 治癒魔法 | **Ma pháp trị liệu** | Ma pháp hồi phục | Ma pháp hồi phục của Thánh nữ Rushe đến từ Thành quốc Vatican; tiêu hao ma lực lớn (17K/80K/4200K) và chứa âm không thể phát âm, bậc thấp nhất đã được Ohinata Kei phát triển Niệm Chú Đường Vòng. |
-| 無詠唱魔法 | **Ma pháp không cần niệm chú** | Hệ thống ma pháp | Ma pháp kích hoạt trực tiếp qua mạch ma lực mà không cần đọc lời niệm chú, lần đầu tiên người bình thường thi triển được nhờ Trượng Ma Vương Thử Nghiệm Reficul. |
+| 無詠唱魔法 | **Ma pháp vô niệm** | Hệ thống ma pháp | Ma pháp kích hoạt trực tiếp qua mạch ma lực mà không cần đọc lời niệm chú, lần đầu tiên người bình thường thi triển được nhờ Trượng Ma Vương Thử Nghiệm Reficul. |
 | 空振り魔法 | **ma pháp thất bại** | Khái niệm ma pháp | Ma pháp dù niệm ra và tiêu hao ma lực nhưng không phát huy hiệu quả nào do chưa đáp ứng đủ điều kiện. |
 | ドンロウル | **Donrouru** | Ma pháp ngữ | Danh từ ma pháp ngữ chỉ vị vua nói chung, phân biệt với Tarukwea. |
 | タルクェァ | **Tarukwea** | Ma pháp ngữ | Từ ma pháp ngữ thường dịch là 'vua', được Giáo sư Ohinata nghi ngờ là danh hiệu tôn kính bao hàm tên riêng (Vua Tarukwea). |
 | 氷河の魔法 | **Ma pháp băng hà** | Ma pháp băng | Ma pháp hệ băng của Lam Phù Thủy (phân biệt với đại ma pháp 大氷河魔法 - Ma pháp Đại Băng Hà). |
-| 無詠唱機構 | **Cơ cấu không cần niệm chú** | Cơ cấu | Cơ cấu trong trượng phép cho phép kích hoạt ma pháp không cần niệm chú qua kiểm soát ma lực (Reficul, Kyanos nâng cấp ở chương 83). |
+| 無詠唱機構 | **Cơ cấu vô niệm** | Cơ cấu | Cơ cấu trong trượng phép cho phép kích hoạt ma pháp không cần niệm chú qua kiểm soát ma lực (Reficul, Kyanos nâng cấp ở chương 83). |
 | 魔法的死 | **Cái chết ma pháp** | Khái niệm ma pháp | Trạng thái cạn kiệt ma lực tối đa khiến cơ thể hóa thành tro bụi và biến mất vĩnh viễn. |
 | 蘇生魔法 | **Ma pháp hồi sinh** | Ma pháp | Ma pháp hồi sinh người chết được dự đoán có tồn tại nhưng nhân loại chưa tìm thấy. |
 | 暗視魔法 | **Ma pháp nhìn đêm** | Ma pháp | Ma pháp nhìn trong bóng tối của Mục Ngọc Phù Thủy. |
@@ -154,6 +155,8 @@
 | 貴方がハトバト全てをラル棄て×××前へ進むならダウァワロフヤャ、私はィァ全てをラル拾いヒキジギ後にヒブン続くジャッ | **Nếu ngươi (Hatobato) vứt bỏ (×××) tất cả (Raru) để tiến về phía trước (Dauawarofuyaya), ta (Ia) sẽ nhặt lấy (Hikijigi) tất cả (Raru) mà tiếp bước (Jatt) theo sau (Hibun)** | Ma pháp lắp ghép hài cốt | Ma pháp của Cương Thi Phù Thủy tạo xúc tu tím từ mặt đất để thu gom và lắp ghép lại các mảnh xương rời rạc (Chương 84). |
 | 貴方がハトバト積み上げた×××屍の山×××・××××さえッロゥ連れてゴイレル行くシチヂ | **Ngay cả (Rrou) núi xác (××× ××××) mà ngươi (Hatobato) đã chất chồng (×××), Ta cũng sẽ mang (Goireru) tất cả theo cùng (Shichiji)** | Ma pháp biến thành zombie bậc cao | Ma pháp biến thành zombie mạnh nhất và tiêu hao nhiều ma lực nhất của Cương Thi Phù Thủy, giữ nguyên nhân cách và tư duy lúc còn sống nhưng vẫn lệ thuộc (Chương 84). |
 | ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
+| 慈悲深いウェウェンタだろうクワフケ？ 命尽きれば××××××××解放される××ラァ×のだからエスァケ | **Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) sẽ được giải thoát (××raa×) mà (Esuake)** | Câu thần chú | Câu niệm chú ma pháp khiển rối của Pháp sư vùng Iruma (Chương 86); đánh dấu cần người dùng duyệt phiên âm. |
+| 瓦礫のュラウト魔女クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
 
 ---
 
@@ -199,6 +202,7 @@
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
 | 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
+| 治癒スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 
 ---
 

@@ -63,12 +63,12 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 ## 2. Sắc thái trần thuật
 
 > [!IMPORTANT]
-> **Nguyên tắc cốt lõi:** Khi ngữ cảnh là lời kể gián tiếp hoặc đánh giá khách quan, giữ giọng tường thuật trung tính. Các mẫu `〜だったというが`, `〜という`, `〜らしい`, `〜そうだ` là dấu hiệu để đọc lại ngữ cảnh và xác định giọng. Không tự ý cảm thán hóa câu kể, không dùng từ gợi tâm trạng/cảm xúc cho sự việc hành chính–khách quan và hạn chế từ nối mang sắc thái hồi tưởng như `"vốn"`.
+> **Nguyên tắc cốt lõi:** Khi ngữ cảnh là lời kể gián tiếp, đánh giá khách quan hoặc lời dẫn truyện ngôi thứ ba không đứng dưới góc nhìn của một nhân vật cụ thể nào, bắt buộc giữ giọng tường thuật trung tính. Các mẫu `〜だったというが`, `〜という`, `〜らしい`, `〜そうだ`, `といっても〜だ` là dấu hiệu để đọc lại ngữ cảnh cả đoạn và xác định điểm nhìn. Không tự ý cảm thán hóa câu kể, không dùng cách diễn đạt khẩu ngữ như mượn lời một nhân vật để bộc lộ cảm xúc/thái độ chủ quan, không dùng từ gợi tâm trạng cho sự việc hành chính–khách quan và hạn chế từ nối mang sắc thái hồi tưởng như `"vốn"`.
 
 - Giữ dấu hiệu nghe kể, suy đoán hoặc dẫn nguồn ở mức nguyên tác thể hiện.
-- Rà từ chỉ mức độ, từ gợi tâm trạng và từ đệm trong lời kể hoặc câu giải thích cơ chế. Giữ sắc thái khẩu ngữ hay cảm thán khi câu gốc có bằng chứng tương ứng.
+- Rà từ chỉ mức độ, từ gợi tâm trạng và từ đệm trong lời kể hoặc câu giải thích cơ chế. Giữ sắc thái khẩu ngữ hay cảm thán khi câu gốc có bằng chứng tương ứng và đúng điểm nhìn nhân vật.
 
-**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`.
+**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`, `26.2`.
 **Mẫu nạp theo pha:** `21.1`.
 
 > **Ví dụ mẫu (`human-samples.md` Mục 21.1) — Giữ sắc thái trần thuật khách quan, loại bỏ từ cảm thán `"lắm"` (`ドラマチックでダイナミックなものだったというが`):** Thay vì dịch thành vị ngữ cảm thán kiểu AI (*"kịch tính và hoành tráng lắm"*), người dịch dùng cấu trúc định danh trung tính (*"là những sự kiện đầy kịch tính và sôi động"*), giữ đúng chất giọng kể lại khách quan của một câu trần thuật gián tiếp (`〜ものだったというが`), không áp đặt cảm xúc chủ quan.
@@ -103,14 +103,20 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Cách xử lý chuẩn:** Bổ sung từ chức năng thể hiện rõ **mốc thời gian nào, nguyên nhân vì sao và dẫn tới kết quả gì**, đồng thời dùng cấu trúc trần thuật **`quá + [tính từ]`** (`"Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô,"`). Chỉ dùng `[tính từ] + quá` khi đúng là lời thoại hoặc câu cảm thán.
 - **Mẫu đối chiếu:** `25.1`.
 
+### 2.6. Giữ Giọng Trung Tính Trong Lời Dẫn Truyện Khách Quan Không Gắn Góc Nhìn Nhân Vật (`といっても〜だ`)
+- **Dấu hiệu nhận diện trong câu JP:** Đoạn văn là lời dẫn truyện ngôi thứ ba toàn tri/khách quan mô tả bối cảnh, diễn biến hay tình hình chung — **không đứng dưới góc nhìn (POV) của một nhân vật cụ thể nào** (ví dụ: `といってもやっている事は単純だ。`).
+- **Vấn đề nếu dịch theo thói quen khẩu ngữ hóa:** AI dễ dùng lối nói chuyện đời thường của một chủ thể cụ thể như `"Nói vậy nhưng cách làm cũng đơn giản thôi."`. Cách diễn đạt này gợi cảm giác có một nhân vật đang trực tiếp cất lời bày tỏ cảm xúc chủ quan (xem việc đó nhẹ nhàng, dễ dàng), làm lệch điểm nhìn và phá vỡ tính khách quan của đoạn dẫn truyện.
+- **Cách xử lý chuẩn:** Luôn đọc ngữ cảnh toàn đoạn để xác định câu đang thuộc điểm nhìn nhân vật hay lời dẫn truyện khách quan. Với lời dẫn truyện không gắn góc nhìn nhân vật, dùng liên từ và cấu trúc trần thuật trung tính, bỏ đuôi khẩu ngữ bộc lộ thái độ chủ quan (ví dụ: `"Tuy vậy, cách làm cũng rất đơn giản."`).
+- **Mẫu đối chiếu:** `26.2`.
+
 ---
 
 ## 3. Cách dùng từ và diễn đạt tự nhiên
 
 > [!IMPORTANT]
-> **Nguyên tắc cốt lõi:** Chọn từ ngữ và cấu trúc diễn đạt tự nhiên theo ngữ cảnh của câu, giữ trọn nội dung và sắc thái nguyên tác. Tránh dùng những cụm văn nói có cảm giác thô, gượng hoặc nặng nề trong ngữ cảnh trần thuật, độc thoại bình tĩnh hay giải thích. Khi cần, có thể chọn giữa cách dịch sát nghĩa gọn gàng và cách dịch thoát ý tự nhiên nhưng vẫn khớp hoàn toàn nội dung gốc.
+> **Nguyên tắc cốt lõi:** Chọn từ ngữ và cấu trúc diễn đạt tự nhiên theo ngữ cảnh của câu, giữ trọn nội dung và sắc thái nguyên tác. Khi quyết định dùng một từ, bắt buộc đặt từ đó vào ngữ cảnh của toàn bộ câu tiếng Việt để xác định tính phù hợp về trường nghĩa, chủ thể và kết hợp từ (tránh dịch tách từ khiến từ lạc loại thực thể so với động từ chính). Tránh dùng những cụm văn nói có cảm giác thô, gượng hoặc nặng nề trong ngữ cảnh trần thuật, độc thoại bình tĩnh hay giải thích. Khi cần, có thể chọn giữa cách dịch sát nghĩa gọn gàng và cách dịch thoát ý tự nhiên nhưng vẫn khớp hoàn toàn nội dung gốc.
 
-**Mẫu đối chiếu:** `24.1`.
+**Mẫu đối chiếu:** `24.1`, `26.1`.
 **Mẫu nạp theo pha:** `24.1`.
 
 > **Ví dụ mẫu (`human-samples.md` Mục 24.1) — Thay cấu trúc thô `"không hiểu nổi"` bằng diễn đạt tự nhiên khớp ngữ cảnh (`全体の99％は全く理解が及ばない`):** Trong lời tự sự đánh giá kỹ thuật, tránh dùng `"không hiểu nổi"` vốn mang sắc thái văn nói khá thô. Dựa vào ngữ cảnh, có thể dịch thoát ý nhưng vẫn khớp nội dung gốc (*"còn 99% tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi"*) hoặc chọn cách sát nghĩa, gọn gàng (*"99% tổng thể thì tôi hoàn toàn không thể hiểu được"*).
@@ -124,3 +130,10 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - *Thoát ý tự nhiên:* Dùng cụm diễn đạt trôi chảy, đúng tầng sắc thái của đoạn (ví dụ: `"tổng thể thì hoàn toàn nằm ngoài phạm vi hiểu biết của tôi."`).
   - *Sát nghĩa, phổ thông:* Dùng cấu trúc trung tính `"không thể..."` hoặc `"không ... được"` (ví dụ: `"99% tổng thể thì tôi hoàn toàn không thể hiểu được"`).
 - **Mẫu đối chiếu:** `24.1`.
+
+
+### 3.2. Đặt Từ Vào Ngữ Cảnh Cả Câu Để Kiểm Tra Tính Phù Hợp (Tránh Dịch Chết Nghĩa Từ Đơn / Từ Vay Mượn)
+- **Dấu hiệu nhận diện trong câu JP:** Từ đơn đa nghĩa hoặc từ ngoại lai/vay mượn trong tiếng Nhật (`パニック`, `トラブル`...) được dùng để gọi tên một sự kiện, biến cố, tình huống khách quan hoặc đối tượng của hành động cụ thể (như `ゾンビパニックに対し堅牢な守りを敷いていた`).
+- **Vấn đề nếu dịch tách từ máy móc:** AI dễ bám nghĩa từ điển hẹp hoặc nghĩa chỉ trạng thái tâm lý của con người (dịch `パニック` thành `"hoảng loạn"` → `"lập một tuyến phòng thủ kiên cố trước cơn hoảng loạn zombie"`). Khi đọc trọn câu, từ `"hoảng loạn"` (chỉ cảm xúc của người) trở nên lệch trường nghĩa và không phù hợp làm đối tượng của hành động phòng thủ hay đối phó.
+- **Cách xử lý chuẩn:** Trước khi chốt một từ, luôn đặt từ đó vào **ngữ cảnh của cả câu tiếng Việt** để kiểm tra xem nó có hợp loại thực thể, chủ thể và động từ chính hay không. Nếu không phù hợp, chuyển sang từ tương đương khớp đúng bản chất sự kiện/đối tượng của câu (ví dụ `"cuộc khủng hoảng zombie"` thay cho `"cơn hoảng loạn zombie"`).
+- **Mẫu đối chiếu:** `26.1`.

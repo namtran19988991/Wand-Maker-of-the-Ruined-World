@@ -14,7 +14,7 @@
 | Nhóm Bối Cảnh | Trọng Tâm Kỹ Thuật Gọt Câu Của Người Dịch | Các Mục Mẫu Tương Ứng |
 |---|---|:---:|
 | **Nhóm 1: Thoại Đối Đáp Đời Thường** | Tinh giản đối thoại, dùng khẩu ngữ hiện đại, đúng ngữ khí nhân vật, bài trừ sáo rỗng. | Mục 1, 3, 16, 20 (Khẩu ngữ đời thường & Đảo mệnh đề; Thoát bẫy word-by-word; Phản biện nảy lửa & Xưng hô chuẩn mực; Tinh giản đuôi đệm & Lược quy chiếu thừa) |
-| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21, 24, 25 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan; Chọn cách diễn đạt tự nhiên theo ngữ cảnh; Diễn giải mốc thời gian & nguyên nhân – kết quả) |
+| **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21, 24, 25, 26 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan; Chọn cách diễn đạt tự nhiên theo ngữ cảnh; Diễn giải mốc thời gian & nguyên nhân – kết quả; Kiểm tra tính phù hợp của từ trong ngữ cảnh cả câu & Giọng dẫn truyện trung tính) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
 | **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23, 25 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự, vị trí trạng ngữ thời gian, nhịp phẩy khi liệt kê và diễn giải mốc thời gian – nhân quả) |
@@ -446,3 +446,22 @@
   - **[25.1] Thể hiện rõ mốc thời gian và chuỗi nguyên nhân – kết quả (`以前忙し過ぎて世話を忘れ観葉植物を枯らしてしまってから`):** Thay vì dịch nén cụt kiểu AI (*"Sau lần trước bận quá quên chăm sóc làm cây cảnh chết khô"*), người dịch bổ sung các từ chức năng chỉ mốc thời gian kéo dài tới hiện tại (`Kể từ lần...`) và quan hệ nhân quả (`vì ... nên ...`), giúp câu văn thể hiện trọn vẹn mốc thời gian nào, nguyên nhân vì sao và dẫn tới kết quả gì.
   - **[25.2] Phân biệt trần thuật (`quá + tính từ`) với cảm thán (`tính từ + quá`):** Tránh dùng `"bận quá"` vốn mang sắc thái cảm thán khẩu ngữ (như *"tôi bận quá không làm được đâu"*) trong câu trần thuật khách quan; chuyển sang `"vì quá bận"` để giữ đúng giọng kể tự nhiên.
   - **[25.3] Tách bạch trạng thái nền và hành động của chủ thể (`パジャマのまま眼鏡をかけ`):** Khi chủ thể thực hiện hành động trong một trạng thái nền, tránh ghép dính trực tiếp (*"ông vẫn mặc nguyên đồ ngủ đeo kính lên"*) khiến động từ dễ bị hiểu nhầm là gắn với danh từ trạng thái (`đồ ngủ`). Cần dùng từ nối hoặc từ chức năng hợp lý trong giới hạn rules (như `rồi`, `mà`, `trong lúc vẫn...`, cụ thể ở đây là `"ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên"`) để làm rõ chủ thể (`ông`) đang làm gì trong trạng thái nào.
+
+
+---
+
+## 26. Kiểm Tra Tính Phù Hợp Của Từ & Giọng Dẫn Truyện Trung Tính (Chương 87)
+
+*Đoạn mở đầu Chương 87 tường thuật khách quan (không đứng dưới góc nhìn nhân vật nào) về công tác phòng thủ của Đại Học Ma Pháp Tokyo trước sự kiện zombie tràn vào thành phố.*
+
+- **Bản gốc (JP):**
+  > 東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。
+  > といってもやっている事は単純だ。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.
+  > Tuy vậy, cách làm cũng rất đơn giản.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[26.1] Đặt từ vào ngữ cảnh cả câu để kiểm tra tính phù hợp (`ゾンビパニックに対し堅牢な守りを敷いていた`):** Không dịch tách từ `パニック` thành `"cơn hoảng loạn"` vì `"hoảng loạn"` là từ chỉ cảm xúc của con người, không khớp trường nghĩa khi đứng sau hành động `"thiết lập một tuyến phòng thủ kiên cố trước..."`. Khi đọc trọn câu, chuyển sang `"cuộc khủng hoảng zombie"` để khớp bản chất sự kiện của nguyên tác và tự nhiên trong tiếng Việt.
+  - **[26.2] Giữ giọng dẫn truyện khách quan khi không gắn góc nhìn nhân vật (`といってもやっている事は単純だ`):** Đoạn văn là lời dẫn truyện ngôi thứ ba khách quan, không đứng dưới góc nhìn của một nhân vật cụ thể nào. Không dùng lối diễn đạt khẩu ngữ như có người đang bộc lộ cảm xúc/thái độ chủ quan (*"Nói vậy nhưng cách làm cũng đơn giản thôi."*), mà giữ cách diễn đạt trung tính (*"Tuy vậy, cách làm cũng rất đơn giản."*).

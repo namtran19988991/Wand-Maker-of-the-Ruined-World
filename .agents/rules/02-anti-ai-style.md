@@ -66,9 +66,9 @@ Nạp hướng dẫn diễn đạt và mẫu JP–VI theo Pha 1 của [novel-tra
 
 ### Giai đoạn 2. Phễu Chuyển Ngữ 2 Bước & 5 Câu Hỏi Kiểm Toán
 Khi tiền kiểm câu khó (`locked_sentences`) ở Pha 1 và khi xử lý câu phức tạp ở Pha 2, đối chiếu `[Gốc JP]` và `[Bản Thô 1:1]` theo 5 câu hỏi sau trước khi chốt câu tiếng Việt:
-1. *Đủ nghĩa, Kết hợp từ & Tự nhiên Đơn ngữ Tiếng Việt:* Đọc tách biệt bản Việt xem đã đúng ngữ pháp, đủ sắc thái gốc, hợp chủ thể, đúng kết hợp từ danh–động–tính và sạch vết dịch máy (danh từ hóa, định ngữ nhánh trái nặng, lặp chủ đề, bám nghĩa đen vật lý) chưa.
+1. *Đủ nghĩa, Kết hợp từ & Tự nhiên Đơn ngữ Tiếng Việt:* Đọc tách biệt bản Việt xem đã đúng ngữ pháp, đủ sắc thái gốc, hợp chủ thể, đúng kết hợp từ danh–động–tính, **đặt từng từ được chọn vào ngữ cảnh của cả câu để xác định tính phù hợp về trường nghĩa** (không dùng từ chỉ cảm xúc của người cho sự kiện/đối tượng không tương ứng) và sạch vết dịch máy (danh từ hóa, định ngữ nhánh trái nặng, lặp chủ đề, bám nghĩa đen vật lý) chưa.
 2. *Dấu ngắt, từ nối và lượng ý:* Cách ngắt hoặc từ nối có giúp câu rõ hơn mà vẫn giữ đúng quan hệ gốc không; có thiếu chủ thể, tân ngữ hay chỉ dấu thời điểm không.
-3. *Cân bằng Tầng Từ Vựng 2 Chiều:* Không nâng cấp từ đơn giản thành Hán-Việt bóng bẩy/cổ trang (Bảng 1, 2, 3), đồng thời không hạ cấp từ trung tính/kỹ thuật sang tiếng lóng suồng sã quá đà (xem `style-guide.md` Mục 8.4).
+3. *Cân bằng Tầng Từ Vựng 2 Chiều & Điểm Nhìn Trần Thuật:* Không nâng cấp từ đơn giản thành Hán-Việt bóng bẩy/cổ trang (Bảng 1, 2, 3), đồng thời không hạ cấp từ trung tính/kỹ thuật sang tiếng lóng suồng sã quá đà (xem `style-guide.md` Mục 8.4). Với lời dẫn truyện ngôi thứ ba khách quan không gắn góc nhìn nhân vật, giữ giọng trung tính, tránh cách diễn đạt khẩu ngữ bộc lộ cảm xúc chủ quan như lời nhân vật (xem `expression-guide.md` Mục 2.6).
 4. *Phân định Từ láy & Thành ngữ:* Chỉ giữ từ láy từ vựng phổ thông đúng nghĩa gốc hoặc tương ứng tượng thanh/tượng hình JP; xóa bỏ từ láy tu từ tự bịa và thành ngữ thay câu trần thuật mộc mạc.
 5. *Kiểm tra vận dụng `human-samples.md`:* Kỹ thuật học từ mẫu có giúp câu Việt rõ nghĩa, thuận nhịp và giữ đúng mức độ biểu cảm của nguyên tác không.
 

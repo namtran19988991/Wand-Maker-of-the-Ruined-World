@@ -38,6 +38,7 @@
 | 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
 | 魔法医 | Bác sĩ ma pháp | Chức vị / Y tế | Bác sĩ được đào tạo ứng dụng ma pháp và Niệm Chú Đường Vòng trong chẩn đoán và điều trị y tế tại các bệnh viện. |
 | 瓦礫の魔女 | **Phù Thủy Đống Đổ Nát** | Danh hiệu phù thủy | Danh hiệu xuất hiện ở tiêu đề Chương 86 và lời gào bằng ma pháp ngữ của Iruma trước Oktameteorite; đánh dấu cần người dùng duyệt. |
+| 三鷹の魔女 (Mitaka no Majo) | **Phù thủy xứ Mitaka** | Danh hiệu | Phù thủy cai quản thành phố Mitaka thuộc Hội đồng Phù thủy, từng một mình đánh bại Phù thủy xứ Setagaya. |
 
 ---
 
@@ -157,6 +158,7 @@
 | ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
 | 慈悲深いウェウェンタだろうクワフケ？ 命尽きれば××××××××解放される××ラァ×のだからエスァケ | **Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) thì sẽ được giải thoát (××raa× Esuake)** | Câu thần chú | Câu niệm chú ma pháp khiển rối của Pháp sư vùng Iruma (Chương 86); đánh dấu cần người dùng duyệt phiên âm. |
 | 瓦礫のュラウト魔女クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
+| 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka)... Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)** | Thần chú | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển, đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
 
 ---
 
@@ -301,6 +303,8 @@
 | 変異学科 | **Khoa Biến dị** | Khoa học thuật | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên nghiên cứu sự biến dị của ma vật và con người. |
 | 魔王戦役 | **Chiến dịch Ma Vương** | Chiến dịch | Chiến dịch tiêu diệt Ma Vương ở Mỹ (chương 75, 85). |
 | 旧五大生存圏 | **Năm vùng sinh tồn lớn trước kia** | Khu vực | Năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
+| 戦闘学科 | **Khoa Chiến đấu** | Tổ chức | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên đào tạo chiến đấu thực chiến cho các Ma Thuật Sư. |
+| ゾンビパニック | **Cuộc khủng hoảng zombie** | Sự kiện | Biến cố hàng triệu zombie do Cương Thi Phù Thủy điều khiển bất ngờ tràn vào tấn công Tokyo trong đêm trăng non. |
 
 ---
 
@@ -355,6 +359,8 @@
 | 練馬 (Nerima) | **Quận Nerima** | Địa danh | Quận tại Tokyo thuộc địa bàn quản lý của Tri Chu Phù Thủy. |
 | 横田飛行場 (Yokota Hikoujou) | **Sân bay Yokota** | Địa danh | Sân bay nằm trong địa bàn của Yên Thảo Phù Thủy, được cải tạo thành trang trại bảo tồn và nuôi dưỡng ngựa đua. |
 | 荒川 (Arakawa) | **Sông Arakawa** | Địa danh | Một trong các con sông chính của Tokyo, từng dâng nước gây ngập lụt lớn vào mùa mưa tháng Sáu. |
+| 三鷹市 (Mitaka-shi) | **Thành phố Mitaka** | Địa danh | Thành phố thuộc Tokyo do Phù thủy xứ Mitaka cai quản. |
+| 国立市 (Kunitachi-shi) | **Thành phố Kunitachi** | Địa danh | Thành phố thuộc Tokyo nằm trong địa bàn quản lý của Cương Thi Phù Thủy. |
 
 ---
 

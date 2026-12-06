@@ -108,3 +108,8 @@
 | Fuyou (Mầm non của Hoa Phù Thủy) | Pháp sư vùng Iruma | **mình** | **cậu** | Nhìn nhận đối phương như một cậu bé (男の子), sau khi trúng ma pháp khiển rối nói chuyện thân thiện ngang hàng (Chương 86). |
 | Pháp sư vùng Iruma | Oori Kenshi (Tôi) | **tôi** | **cậu** | Giả làm bạn thân (親友) để trấn an và sai khiến sau khi hạ ma pháp khiển rối; gọi thẳng theo họ Oori (Chương 86). |
 | Oori Kenshi (Tôi) | Pháp sư vùng Iruma | **tôi** | **cậu** | Bị ma pháp khiển rối chi phối và tin đối phương là bạn thân (Chương 86). |
+| Pháp sư vùng Iruma | Lam Phù Thủy | **ta** | **cô** | Gọi thẳng bằng danh hiệu Lam Phù Thủy với giọng điềm đạm, thân thiện giả tạo nhưng giễu cợt (Chương 87). |
+| Giáo sư Inui | Giáo sư Tsukumozawa | **tôi** | **cô** | Giáo sư lớn tuổi nói chuyện với nữ đồng nghiệp trẻ; thường gọi trực tiếp là Giáo sư Tsukumozawa (Chương 87). |
+| Giáo sư Tsukumozawa | Giáo sư Inui | **tôi** | **giáo sư** | Nữ giáo sư trẻ lễ phép, hơi ngại ngùng khi ngồi giữa hai vị giáo sư lớn tuổi có uy tín (Chương 87). |
+| Giáo sư Sendo | Giáo sư Tsukumozawa | **tôi** | **cô** | Lịch sự với nữ đồng nghiệp trẻ, gọi trực tiếp là Giáo sư Tsukumozawa (Chương 87). |
+| Giáo sư Inui | Lam Phù Thủy | **tôi** | **ngài** | Kính trọng, gọi bằng Lam Phù Thủy-sama (Chương 87). |

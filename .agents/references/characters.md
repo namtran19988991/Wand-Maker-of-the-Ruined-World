@@ -56,7 +56,7 @@
 | フヨウ / 花の魔女の子株 (Fuyou / Hana no Majo no Kokabu) | Fuyou / Mầm non của Hoa Phù Thủy | Con gái thứ hai của Hoa Phù Thủy; tên đặt theo hoa phù dung (芙蓉); mang hình hài bé gái với nửa thân trên là người, nửa thân dưới là lá và cánh hoa; tóc xanh dài cài hoa đỏ; được mẹ gửi đến Okutama để cắm rễ và sống cùng Kenshi. |
 | 清水 (Shimizu) | Shimizu | Nhân viên thuộc tổ truyền tin của Tiên Tri Pháp Sư tại Tòa thị chính quận Bunkyo. |
 | 木和田 | **Kiwada** | Nữ phù thủy nửa người nửa ngựa của Băng Arataki, khoảng 40 tuổi, cầm ma thạch dùng đao và không hành ma pháp |
-| 七瀬 七海 (Nanase Nanami) | **Nanase Nanami** | Phó giáo sư Khoa Ngôn ngữ Ma pháp, Đại Học Ma Pháp Tokyo; dùng ma pháp giả chết ẩn nấp thu thập tin tức khi trường bị tấn công và thẳng thắn thức tỉnh Lam Phù Thủy. |
+| 七瀬 七海 (Nanase Nanami) / 七瀬助教授 | **Nanase Nanami / Phó giáo sư Nanase** | Phó giáo sư Khoa Ngôn ngữ Ma pháp, Đại Học Ma Pháp Tokyo; dùng ma pháp giả chết ẩn nấp thu thập tin tức khi trường bị tấn công và thẳng thắn thức tỉnh Lam Phù Thủy. |
 | 荒瀧虎太郎 (Arataki Kotarou) | **Arataki Kotarou** | Thủ lĩnh đời thứ hai và Cố vấn của Băng Arataki, anh trai của Kojirou; người vạch mưu lược thâu tóm Hiệp ước Hồ Biwa và tấn công Tokyo; bị Murakumo Kariya bẻ cổ tiêu diệt trên đường trốn chạy về phía bắc. |
 | 荒瀧虎次郎 (Arataki Kojirou) | **Arataki Kojirou** | Thủ lĩnh đời thứ ba của Băng Arataki, em trai của Kotarou và là nhân tình của Kiwada Youko; pháp sư thức tỉnh ma pháp khế ước và thể chất cường tráng; tử trận tại Đại Học Ma Pháp Tokyo dưới tay Lam Phù Thủy. |
 | 海老名昭典 (Ebina Akinori) | **Ebina Akinori** | Chủ tiệm bán buôn Gremlin 'Đá ma pháp Ebina' tại chợ đầu mối trung ương quận Minato; em trai ruột của Ebina Shiori (Nhân Ngư Phù Thủy). |
@@ -73,3 +73,7 @@
 | 火の鳥の魔女 (Hi no Tori no Majo) | **Hỏa Điểu Phù Thủy** | Cố phù thủy từng ở Kanagawa, đã qua đời từ lâu; được Lam Phù Thủy nhắc đến khi suy đoán xuất thân của kỳ giông lửa. |
 | 和泉 (Izumi) | **Izumi** | Nữ thư ký trung thành của Tiên Tri Pháp Sư tại Tòa thị chính quận Bunkyo, kém ông 15 tuổi; luôn hỗ trợ ông trong công việc và quyết định theo ông về quê sống sau khi ông nghỉ hưu. |
 | ジェミー (Jemmy) | **Jemmy** | Bé gái người Mỹ khoảng ba tuổi có mái tóc dài màu cầu vồng và viên Gremlin lớn lấp lánh như đá opal trước ngực; con của người siêu việt, có lượng ma lực lớn; bị Long Phù Thủy bắt cóc mang về Nhật và bổ nhiệm làm 'quan phụ trách tóc đẹp'. |
+| 三鷹の魔女 (Mitaka no Majo) | **Phù thủy xứ Mitaka** | Phù thủy cai quản thành phố Mitaka thuộc Hội đồng Phù thủy; một mình đánh bại Phù thủy xứ Setagaya trong vụ nổi dậy của zombie. |
+| 仙堂教授 (Sendo-kyouju) | **Giáo sư Sendo** | Giáo sư Khoa Ma vật, Đại Học Ma Pháp Tokyo; giáo sư lớn tuổi có uy tín, đeo kính, tổng hợp tình hình trên bản đồ tại sở chỉ huy. |
+| 乾教授 (Inui-kyouju) | **Giáo sư Inui** | Giáo sư Khoa Biến dị, Đại Học Ma Pháp Tokyo; giáo sư lớn tuổi có uy tín, phụ trách giải phẫu bệnh lý đám zombie. |
+| 九十九沢教授 (Tsukumozawa-kyouju) | **Giáo sư Tsukumozawa** | Nữ giáo sư trẻ mới vào trường phụ trách bộ môn giáo dục đại cương (chuyên ngành lịch sử và thiên văn), Đại Học Ma Pháp Tokyo; người nhận ra cơn hoảng loạn zombie là đòn nghi binh. |

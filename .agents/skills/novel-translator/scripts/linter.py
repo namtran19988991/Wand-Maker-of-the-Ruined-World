@@ -231,7 +231,68 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Kiểm tra nguyên tác có chỉ thời điểm tức thì hay không. Giữ cách nói tự nhiên nếu đúng nghĩa.",
+                "Kiểm tra nguyên tác có chỉ thời điểm tức thì hay không. Hạn chế '... ngay' nếu gượng, cân nhắc 'lập tức ...' (vd: 'lập tức biến mất').",
+            ))
+
+    # d2) Kiểm tra cấu trúc AI "... sạch" tổng quát (loại trừ từ ghép/phó từ đứng trước tự nhiên)
+    sach_pattern = re.compile(
+        r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
+        r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+sạch)'
+        r'(?=\s|[.,!?;:"”\'\)]|$)',
+        re.IGNORECASE
+    )
+    sach_pre_exempt = {
+        "trong", "tinh", "rất", "khá", "hơi", "quá", "thật", "cực", "siêu",
+        "càng", "vẫn", "còn", "giữ", "làm", "nên", "mà", "thì", "và", "nhưng",
+        "không", "chưa", "phải", "chẳng", "để", "cho", "sạch",
+        "nước", "đồ", "ăn", "mặc", "nhà", "cửa", "phòng", "tay", "mặt", "người",
+        "căn", "bàn", "ghế", "sàn", "đường", "áo", "quần", "xe", "nền", "chỗ", "nơi", "góc",
+        "xóa", "xoá", "quên", "hết",
+    }
+    if warnings is not None:
+        for match in sach_pattern.finditer(text_clean):
+            phrase = match.group(1)
+            if phrase.lower().split()[-2] in sach_pre_exempt:
+                continue
+            if any(phrase.lower().endswith(term) for term in (context_rules or {})):
+                continue
+            warnings.append((
+                f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
+                "Hạn chế cấu trúc '... sạch' (như 'biến mất sạch'); đối chiếu nguyên tác và cân nhắc thay bằng 'hoàn toàn ...' (vd: 'hoàn toàn biến mất').",
+            ))
+
+    # d3) Kiểm tra cấu trúc AI "... nổi" tổng quát (loại trừ từ ghép "nổi tiếng", "nổi bật", "nổi dậy", "trôi nổi"...)
+    noi_pattern = re.compile(
+        r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
+        r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+nổi)'
+        r'(?!\s+(?:tiếng|bật|trội|lên|dậy|giận|cáu|điên|khùng|nóng|loạn|sóng|bão|gió|cơn|da|gà|mẩn|mụn|bọt|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh)\b)'
+        r'(?=\s|[.,!?;:"”\'\)]|$)',
+        re.IGNORECASE
+    )
+    noi_pre_exempt = {
+        "nổi", "trôi", "bồng", "bềnh", "phồng", "sôi", "cộm", "rõ", "lên", "bật",
+        "vọt", "trồi", "chìm", "bơi", "đá", "tảng", "hòn", "bọt", "mụn", "ban",
+        "mẩn", "da", "gân", "bệnh", "tiếng", "danh", "tên", "cơn", "gió", "sóng",
+        "bão", "lửa", "mây", "khói", "bụi", "màu", "đường", "chữ", "hình", "ảnh",
+        "khối", "vật", "hạt", "lớp", "mảng", "mặt", "tầng", "vùng", "nước", "trên",
+        "dưới", "giữa", "ngoài", "trong", "cũng", "sẽ", "đang", "đã", "rất", "khá",
+        "thật", "quá", "nếu", "vì", "khi", "mà", "thì", "là", "và", "nhưng", "hay",
+        "hoặc", "còn", "chỉ", "vẫn", "bị", "được", "cho", "làm", "không", "chẳng", "chưa",
+    }
+    if warnings is not None:
+        for match in noi_pattern.finditer(text_clean):
+            phrase = match.group(1)
+            p_low = phrase.lower()
+            if p_low.split()[-2] in noi_pre_exempt:
+                continue
+            span = set(range(match.start(1), match.end(1)))
+            if span & covered_context_spans:
+                continue
+            if any(p_low.endswith(term) or term.endswith(p_low) for term in (context_rules or {})):
+                continue
+            warnings.append((
+                f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
+                "Cấu trúc '... nổi' mang tính cảm thán/cảm xúc; đối chiếu nguyên tác và cân nhắc thay bằng 'không thể ...' (vd: 'không thể nhúc nhích').",
             ))
 
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
@@ -645,6 +706,8 @@ CONTEXT_JP_SIGNAL_RULES = {
     ),
 }
 NGAY_JP_SIGNALS = ("すぐ", "直ちに", "即座", "即", "早速", "瞬時", "たちまち", "一瞬", "途端")
+SACH_JP_SIGNALS = ("綺麗さっぱり", "さっぱり", "すっぱり", "完全", "全て", "丸ごと", "消え去", "切り", "切っ", "尽く")
+NOI_JP_SIGNALS = ("できない", "られない", "及ばない", "無理", "耐えられ")
 
 
 def _context_group_key(matched_term: str) -> str:
@@ -652,6 +715,10 @@ def _context_group_key(matched_term: str) -> str:
         return "'vốn' / 'vốn đã'"
     if matched_term.endswith(" ngay"):
         return "Cấu trúc '... ngay'"
+    if matched_term.endswith(" sạch"):
+        return "Cấu trúc '... sạch'"
+    if matched_term.endswith(" nổi"):
+        return "Cấu trúc '... nổi'"
     return f"'{matched_term}'"
 
 
@@ -670,6 +737,16 @@ def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
         if hits:
             return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — rà độ tự nhiên]"
         return f"[{mode_tag} | JP chưa thấy 'すぐ/直ちに/即座' — rà kỹ nguy cơ tự thêm 'ngay']"
+    if matched_term.endswith(" sạch"):
+        hits = [sig for sig in SACH_JP_SIGNALS if sig in jp_p]
+        if hits:
+            return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — cân nhắc thay 'hoàn toàn ...']"
+        return f"[{mode_tag} | rà cấu trúc '... sạch' — cân nhắc thay 'hoàn toàn ...']"
+    if matched_term.endswith(" nổi"):
+        hits = [sig for sig in NOI_JP_SIGNALS if sig in jp_p]
+        if hits:
+            return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — cân nhắc thay 'không thể ...']"
+        return f"[{mode_tag} | rà cấu trúc '... nổi' — cân nhắc thay 'không thể ...']"
     return f"[{mode_tag}]"
 
 
@@ -865,7 +942,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"  ▸ Nhóm {g_key} ({len(items)} vị trí)")
             print(f"    💡 Tiêu chí: {g_data['criterion']}")
             for label, matched_term, hint, jp_p, vi_p in items:
-                term_note = f" | khớp '{matched_term}'" if g_key == "Cấu trúc '... ngay'" else ""
+                term_note = f" | khớp '{matched_term}'" if g_key in ("Cấu trúc '... ngay'", "Cấu trúc '... sạch'", "Cấu trúc '... nổi'") else ""
                 print(f"    - {label}{term_note} {hint}")
                 if jp_p:
                     print(f"      Gốc JP  : \"{jp_p}\"")

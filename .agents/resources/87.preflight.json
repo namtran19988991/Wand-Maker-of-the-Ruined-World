@@ -1,0 +1,96 @@
+{
+  "chapter": 87,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "あまりに",
+      "jp_start_line": 12,
+      "ai_risk_escalation": "quá đỗi nhiều",
+      "mandatory_plain_vietnamese": "quá nhiều",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "狡猾",
+      "jp_start_line": 72,
+      "ai_risk_escalation": "giảo hoạt",
+      "mandatory_plain_vietnamese": "gian xảo",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "見えない",
+      "jp_start_line": 74,
+      "ai_risk_escalation": "chẳng thấy đâu",
+      "mandatory_plain_vietnamese": "không nhìn ra",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔女様",
+      "jp_start_line": 94,
+      "ai_risk_escalation": "Lam Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Lam Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "盾に",
+      "jp_start_line": 302,
+      "ai_risk_escalation": "làm bia đỡ đạn",
+      "mandatory_plain_vietnamese": "làm lá chắn",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "要人",
+      "jp_start_line": 304,
+      "ai_risk_escalation": "nhân vật yếu nhân",
+      "mandatory_plain_vietnamese": "nhân vật quan trọng",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "低下",
+      "jp_start_line": 404,
+      "ai_risk_escalation": "sụt giảm thê thảm",
+      "mandatory_plain_vietnamese": "giảm sút đáng kể",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 3.2 | human-samples.md Mục 26.1",
+      "locked_vietnamese": "Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.",
+      "note": "Giữ nhịp gốc, đặt từ vào ngữ cảnh cả câu chọn 'cuộc khủng hoảng zombie' thay vì 'cơn hoảng loạn'."
+    },
+    {
+      "jp_start_line": 32,
+      "jp_sentence": "昨年の長雨で寸断崩落した地下道が使えない事を踏まえると、地下道が完全に塞がっていて国立市からの直通地下ルートが遮断されている品川にゾンビの数が少ないのも説明がつきます。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "locked_vietnamese": "Xét đến việc các đường hầm bị đứt gãy, sụp đổ do đợt mưa dài năm ngoái không thể sử dụng được nữa, điều đó cũng lý giải vì sao Shinagawa lại có ít zombie, bởi đường hầm đã bị bịt kín hoàn toàn và tuyến ngầm đi thẳng từ Thành phố Kunitachi đã bị cắt đứt.",
+      "note": "Đưa kết luận 'lý giải vì sao Shinagawa lại có ít zombie' lên trước cụm định ngữ dài để thuận cú pháp nhánh phải."
+    },
+    {
+      "jp_start_line": 124,
+      "jp_sentence": "黄金の粒子から形を成し、大利宅裏庭に帰還した青の魔女が目を開けた途端、身の丈ほどもある巨大な銀色の光の拳が眼前に迫っていた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "locked_vietnamese": "Kết tụ hình hài từ những hạt ánh sáng vàng kim để trở về sân sau nhà Oori, ngay khoảnh khắc Lam Phù Thủy mở mắt ra, một nắm đấm ánh sáng màu bạc khổng lồ cao ngang người đã lao thẳng tới trước mặt.",
+      "note": "Đưa chuỗi hành động tiền đề lên trước, giữ điểm nhấn bất ngờ ở nắm đấm bạc và tránh tô vẽ."
+    },
+    {
+      "jp_start_line": 304,
+      "jp_sentence": "最初から大利を人質として戦場に立たせなかった事、そして入間の魔法使いの効率主義から考えるに、入間の魔法使いは弱く脆く替えの利かない重要人物である大利を可能な限り殺さないだろう。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "locked_vietnamese": "Xét từ việc không đưa Oori ra chiến trường làm con tin ngay từ đầu, cộng với chủ nghĩa hiệu quả của Pháp sư vùng Iruma, có thể thấy hắn sẽ cố không giết Oori, một nhân vật quan trọng yếu ớt, mong manh và không thể thay thế.",
+      "note": "Chuyển định ngữ dài ra sau 'Oori' theo cú pháp tiếng Việt, dùng 'nhân vật quan trọng' tránh bẫy 'yếu nhân'."
+    },
+    {
+      "jp_start_line": 480,
+      "jp_sentence": "しかし、大氷河魔法によって殺され氷に閉じ込められた大怪獣は、肉体と魔力の全てをどれほど時間が経っても完璧に保っていた。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 17B.1",
+      "locked_vietnamese": "Thế nhưng, Đại Quái Thú bị giết và giam trong băng bởi ma pháp Đại Băng Hà lại giữ nguyên hoàn hảo cả cơ thể lẫn toàn bộ ma lực, dù thời gian có trôi qua bao lâu đi nữa.",
+      "note": "Giữ giọng trần thuật trung tính và mạch ý gốc, dùng 'dù' thay từ cổ 'dẫu' cho どれほど."
+    }
+  ]
+}

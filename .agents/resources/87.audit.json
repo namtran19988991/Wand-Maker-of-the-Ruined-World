@@ -1,0 +1,48 @@
+{
+  "agent": "novel-editor",
+  "chapter": 87,
+  "aligned_sha256": "a6bac570ead132d447f4185226a6cd1ec7e64bb715687ed1b8fcbc096b2fc82b",
+  "summary": "Bản dịch Chương 87 giữ nghĩa sát nguyên tác, xử lý tốt các đoạn niệm chú ma pháp, thoại nhiều đoạn và giọng tường thuật trung tính. Chỉ phát hiện 5 lỗi nhỏ về ghép cấu trúc đầu câu, đệm chữ 'ánh sáng' không có trong '銀の奔流', vị trí cụm định ngữ cuối câu và cấu trúc khẩu ngữ 'không ... nổi' trong trần thuật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Tại sở chỉ huy dựng trên sân thượng tòa nhà học là nơi tập trung các giáo sư bị cuốn vào cuộc khủng hoảng zombie vì ở lại phòng nghiên cứu tới tối.",
+      "proposed_text": "Sở chỉ huy dựng trên sân thượng tòa nhà học là nơi tập trung các giáo sư bị cuốn vào cuộc khủng hoảng zombie vì ở lại phòng nghiên cứu tới tối.",
+      "reason": "Lược bỏ từ 'Tại' thừa ở đầu câu để khắc phục lỗi ghép sai cấu trúc 'Tại [địa điểm] là nơi tập trung...', giúp câu đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 2,
+      "line_approx": 83,
+      "current_text": "Dòng lũ ánh sáng bạc, tiếng nổ vang dội và cơn rung chuyển mặt đất qua đi, cô quay đầu nhìn lại.",
+      "proposed_text": "Dòng lũ bạc, tiếng nổ vang dội và cơn rung chuyển mặt đất qua đi, cô quay đầu nhìn lại.",
+      "reason": "Cắt từ 'ánh sáng' không có trong nguyên tác '銀の奔流' (dòng lũ bạc), giảm bôi chữ ở đoạn vượt trần dung lượng 1.10.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 155,
+      "current_text": "Chuyện đó hẳn không thể không liên quan đến Tri Chu Phù Thủy đang nằm ngửa co giật ngay bên ngoài nhà Oori, lọt vào khóe mắt cô.",
+      "proposed_text": "Chuyện đó hẳn không thể không liên quan đến Tri Chu Phù Thủy mà cô vừa thoáng thấy ở khóe mắt, đang nằm ngửa co giật ngay bên ngoài nhà Oori.",
+      "reason": "Đưa cụm bổ ngữ 'lọt vào khóe mắt cô' (視界の端に見えた) lên gắn trực tiếp sau danh từ 'Tri Chu Phù Thủy' để tránh tách rời sau cụm địa điểm cuối câu gây lủng củng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 1.2"
+    },
+    {
+      "id": 4,
+      "line_approx": 187,
+      "current_text": "còn dòng lũ ánh sáng bạc xuyên qua đó giáng mạnh vào Lam Phù Thủy khi cô định lùi bước kéo giãn khoảng cách.",
+      "proposed_text": "còn dòng lũ bạc xuyên qua đó giáng mạnh vào Lam Phù Thủy khi cô định lùi bước kéo giãn khoảng cách.",
+      "reason": "Cắt từ 'ánh sáng' không có trong nguyên tác '銀の奔流' (dòng lũ bạc) để giữ sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 223,
+      "current_text": "Không chịu nổi nỗi đau, cô đấm mạnh xuống tảng đá bên bờ sông.",
+      "proposed_text": "Không thể chịu nỗi đau, cô đấm mạnh xuống tảng đá bên bờ sông.",
+      "reason": "Thay cấu trúc khẩu ngữ 'không ... nổi' ('Không chịu nổi nỗi đau' vừa mang sắc thái văn nói vừa lặp âm 'nổi nỗi') bằng 'Không thể chịu nỗi đau' để giữ giọng trần thuật trung tính.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.1 | human-samples.md Mục 24.1"
+    }
+  ]
+}

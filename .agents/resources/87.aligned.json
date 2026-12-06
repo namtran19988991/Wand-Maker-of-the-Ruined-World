@@ -1,0 +1,553 @@
+{
+  "chapter": "87",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`).",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "87　入間の魔法使い",
+      "vi_text": "# Chương 87: Pháp sư vùng Iruma"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。\n\nといってもやっている事は単純だ。防御魔法を大学の外周に張りゾンビの侵入を防ぎつつ、学舎や氷塔などの高所から矢弾と魔法を撃ちおろして迎撃しているだけ。\n\n偽りの生を与えられたゾンビに対し大きな損傷を与えると、体が崩壊し魔法的死を迎え塵に還る。そうでもなければ大学の周辺にはゾンビの死体の山ができていただろう。\n\nゾンビたちは特別な能力も何もない単なる動く死体で、魔法を使ってこないし、火をつければボロボロの衣服に引火して燃える。堅く高い防御魔法の壁を越える事もできず、壁を引っ掻いたり、押し込もうとしたりが精々。\n\n青の魔女が大学の外に出てフィジカルで押せば魔法も要らないぐらいだったが、何しろ数があまりにも多い。加えて、青の魔女は荒瀧組強襲の反省を生かし大日向教授にぴったりついて離れない事を選んでいた。",
+      "vi_text": "Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.\n\nTuy vậy, cách làm cũng rất đơn giản. Họ chỉ giăng ma pháp phòng ngự quanh chu vi trường đại học để ngăn zombie xâm nhập, đồng thời từ những vị trí cao như tòa nhà học và tháp băng bắn tên đạn cùng ma pháp xuống để đánh chặn.\n\nKhi gây tổn thương lớn cho những con zombie được ban cho sự sống giả tạo, cơ thể chúng sẽ sụp đổ, đón nhận cái chết ma pháp rồi tan thành bụi. Nếu không như vậy, xung quanh trường đại học chắc đã chất thành núi xác zombie rồi.\n\nĐám zombie chỉ là những cái xác biết đi đơn thuần không có năng lực đặc biệt nào, chúng không biết dùng ma pháp, và nếu châm lửa thì quần áo rách rưới trên người sẽ bắt lửa mà cháy. Chúng cũng không thể vượt qua bức tường ma pháp phòng ngự cao và kiên cố, giỏi lắm chỉ cào cấu hoặc cố đẩy vào tường.\n\nChỉ cần Lam Phù Thủy ra ngoài trường dùng sức mạnh thể chất để áp đảo thì đến ma pháp cũng không cần, nhưng dù sao số lượng vẫn quá nhiều. Thêm vào đó, rút kinh nghiệm từ vụ tập kích của Băng Arataki, Lam Phù Thủy đã chọn cách bám sát không rời bên Giáo sư Ohinata."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "学舎の屋上に設けられた指揮所には、夜まで研究室にいたせいでゾンビパニックに巻き込まれた教授陣が集まっている。指揮所にいない教授と不運な居残り学生は迎撃中だ。\n\n魔法火で灯りを確保し、テーブルに広げた地図を囲んで討論しているのは魔物学科の仙堂せんどう教授と変異学科の乾いぬい教授、そして一般教養科目教授の九十九沢つくもざわ教授である。\n\n仙堂教授は目玉の使い魔の連絡に耳を傾け、頷き、地図上の三鷹市に新しく数字を書き込んだ。\n\nそれから地図全体を俯瞰し、眼鏡を人差し指で押し上げ結論を出す。\n\n「ゾンビ側についていた世田谷の魔女は三鷹の魔女が倒したそうです。",
+      "vi_text": "Tại sở chỉ huy dựng trên sân thượng tòa nhà học là nơi tập trung các giáo sư bị cuốn vào cuộc khủng hoảng zombie vì ở lại phòng nghiên cứu tới tối. Những giáo sư không có mặt ở sở chỉ huy cùng các sinh viên xui xẻo ở lại muộn thì đang đánh chặn.\n\nLấy ánh sáng từ ngọn lửa ma pháp, những người đang quây quanh tấm bản đồ trải trên bàn để thảo luận là Giáo sư Sendo thuộc Khoa Ma vật, Giáo sư Inui thuộc Khoa Biến dị và Giáo sư Tsukumozawa phụ trách các môn giáo dục đại cương.\n\nGiáo sư Sendo lắng nghe báo cáo từ con mắt sử ma, gật đầu rồi ghi thêm con số mới lên khu vực Thành phố Mitaka trên bản đồ.\n\nSau đó, ông nhìn bao quát toàn bộ tấm bản đồ, dùng ngón trỏ đẩy gọng kính lên rồi đưa ra kết luận.\n\n\"Nghe nói Phù thủy xứ Setagaya đứng về phía zombie đã bị Phù thủy xứ Mitaka đánh bại rồi."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "ゾンビの分布と密度の偏りから考えるに、発生源はやはりゾンビの魔女の管理地で間違いないですね。文京区に湧いて出たのは地下道を使ったからでしょう。人間には使えなくても、ゾンビなら水没箇所を呼吸無しで抜けられますからね。埼玉からもかなりの数が来ているようですが、厳密には違います。\n\n昨年の長雨で寸断崩落した地下道が使えない事を踏まえると、地下道が完全に塞がっていて国立市からの直通地下ルートが遮断されている品川にゾンビの数が少ないのも説明がつきます。逆に埼玉とはまだ地下道が繋がっている。ゾンビの魔女とは別口の発生源があると考えるより、ゾンビの魔女のゾンビが地下道を通って埼玉に移動集合していて、改めて地上から東京侵攻をしていると考えた方が合理的でしょう」\n\n続けて、変異学科の乾教授が解剖図をひらひら振りながら所見を述べる。\n\n「ウチの学科で合わせて十体のゾンビを病理解剖したがね、身体構造には変異が見られなかった。間違いなく人間だったよ。身体の大きな欠損による魔力的死も、魔物や超越者ではあり得ない事だ。グレムリンも持っていない。連中は全てゾンビの魔女の魔法によって作られたゾンビだ。\n\n七瀬助教授の見解と合わせて思うに、これで濡れ衣説は完全に消えたね。世田谷の魔女はゾンビの魔女と組んでいたと考えていいだろう」",
+      "vi_text": "Xét theo sự phân bố và mật độ chênh lệch của đám zombie, nguồn phát sinh chắc chắn vẫn là khu vực quản lý của Cương Thi Phù Thủy. Việc chúng ùa ra ở Quận Bunkyo hẳn là do đã đi qua các đường hầm ngầm. Dù con người không dùng được, nhưng zombie có thể vượt qua những đoạn ngập nước mà không cần thở. Có vẻ một số lượng khá lớn cũng kéo sang từ Saitama, nhưng nói chính xác thì không phải vậy.\n\nXét đến việc các đường hầm bị đứt gãy, sụp đổ do đợt mưa dài năm ngoái không thể sử dụng được nữa, điều đó cũng lý giải vì sao Shinagawa lại có ít zombie, bởi đường hầm đã bị bịt kín hoàn toàn và tuyến ngầm đi thẳng từ Thành phố Kunitachi đã bị cắt đứt. Ngược lại, đường hầm nối với Saitama vẫn còn thông. Thay vì cho rằng có một nguồn phát sinh khác ngoài Cương Thi Phù Thủy, nghĩ rằng zombie của Cương Thi Phù Thủy đã đi qua đường hầm sang Saitama tập kết, rồi mới quay lại tấn công Tokyo từ mặt đất thì hợp lý hơn.\"\n\nTiếp đó, Giáo sư Inui của Khoa Biến dị vừa phe phẩy bản vẽ giải phẫu vừa trình bày nhận định.\n\n\"Khoa tôi đã giải phẫu bệnh lý tổng cộng mười con zombie, nhưng không thấy biến dị nào trong cấu trúc cơ thể. Chắc chắn chúng từng là con người. Cái chết ma lực do cơ thể bị khuyết tổn lớn cũng là chuyện không thể xảy ra ở ma vật hay người siêu việt. Chúng cũng không có Gremlin. Tất cả bọn chúng đều là zombie do ma pháp của Cương Thi Phù Thủy tạo ra.\n\nKết hợp với nhận định của Phó giáo sư Nanase, đến đây giả thuyết bị vu oan đã hoàn toàn bị loại bỏ rồi nhỉ. Có thể coi là Phù thủy xứ Setagaya đã cấu kết với Cương Thi Phù Thủy.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「……あのー、私がここにいる意味あります？」\n\n一般教養科目の九十九沢教授が軽く挙手して不貞腐れた風に言う。\n\n「私が出せる意見なんてもう無いですよ。私の専門、歴史と天文ですよ？　クロスボウ持ってゾンビ狩りに参加した方がまだ役に立つのでは」\n\n「そうは言うがね、九十九沢教授。戦闘学科の倉庫から古いクロスボウを引っ張り出してきて使うアイデアを出したのは君だろう？　知恵者は何人いても困らない」\n\n「七瀬助教授はさっさと迎撃部隊に合流したじゃないですか……」",
+      "vi_text": "\"...À này, việc tôi ở đây có ý nghĩa gì không ạ?\"\n\nGiáo sư Tsukumozawa phụ trách giáo dục đại cương giơ nhẹ tay lên, nói với vẻ hờn dỗi.\n\n\"Tôi không còn ý kiến nào để đóng góp nữa đâu ạ. Chuyên ngành của tôi là lịch sử và thiên văn cơ mà? Cầm nỏ đi săn zombie không phải còn có ích hơn sao?\"\n\n\"Cô nói thế thôi, Giáo sư Tsukumozawa. Ý tưởng lôi mấy cây nỏ cũ từ kho của Khoa Chiến đấu ra dùng không phải do cô nghĩ ra sao? Người có đầu óc thì có bao nhiêu cũng không thừa đâu.\"\n\n\"Phó giáo sư Nanase cũng nhanh chóng gia nhập đội đánh chặn rồi còn gì...\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「七瀬助教授は戦闘訓練を積んでいますから。三人寄れば文殊の知恵と言いますし、九十九沢教授はクロスボウの練習の御経験が無いんでしょう？　矢だって有限なんですから、こちらにいてくださいよ」\n\n仙堂教授に頼まれ、九十九沢教授は不承不承頷いた。権威ある年配の教授二人に挟まれ、比較的新参の若い女性教授は居心地が悪そうだった。\n\nゾンビパニックに対抗する戦力は足りている。問題は、何が問題なのかを突き止める事だった。教授陣は事件の根本原因や全貌について額を突き合わせ討論を重ねる。\n\n九十九沢教授は専ら聞き役で、時々ちょっとした質問をする程度だったが、しばらくすると討論内容をメモした紙を最初から見返し、軽く挙手して自分でも疑いながら言った。\n\n「一つ考えたんですけど。このゾンビ騒動は陽動なのでは？」",
+      "vi_text": "\"Vì Phó giáo sư Nanase đã qua huấn luyện chiến đấu rồi mà. Người ta vẫn nói ba người chụm lại có trí tuệ của Văn Thù, hơn nữa Giáo sư Tsukumozawa cũng chưa có kinh nghiệm tập bắn nỏ đúng không? Tên nỏ cũng có hạn, nên cô cứ ở lại đây đi.\"\n\nĐược Giáo sư Sendo nhờ như vậy, Giáo sư Tsukumozawa miễn cưỡng gật đầu. Bị kẹp giữa hai vị giáo sư lớn tuổi có uy tín, nữ giáo sư trẻ tương đối mới vào trường trông có vẻ không được thoải mái.\n\nLực lượng để đối phó với cuộc khủng hoảng zombie là đủ. Vấn đề nằm ở chỗ phải tìm ra rốt cuộc đâu mới là vấn đề. Các giáo sư chụm đầu lại, liên tục thảo luận về nguyên nhân gốc rễ và toàn cảnh sự việc.\n\nGiáo sư Tsukumozawa chủ yếu ngồi nghe, thỉnh thoảng chỉ đặt vài câu hỏi nhỏ, nhưng một lát sau cô xem lại tờ giấy ghi chép nội dung thảo luận từ đầu, giơ nhẹ tay lên rồi nói với vẻ chính mình cũng còn nghi hoặc.\n\n\"Tôi vừa nghĩ ra một chuyện. Vụ náo loạn zombie này có khi nào là đòn đánh lạc hướng không ạ?\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「陽動？　400万体近いゾンビを投入してかい？　どう考えても総力をあげた面制圧作戦だろう。地下道を使えるだけ使って密かにゾンビを浸透させ、新月の夜闇に乗じ地上からの侵攻と合わせ一気に東京全域に広がる。計画的で狡猾だ」\n\n「でも、最終目的が見えないと思いませんか？　そりゃあ、侵攻は手際よかったですよ。未来視さんが北海道に行っている間に案の定こういう事件が起きたかとも思いました。\n\nでも、でもですよ？　ゾンビのスペックがどうしても低い。特別強いゾンビとかもいなかった。魔術師は数の暴力で潰せるでしょうけど、超越者には敵いません。根本的な火力が足りないですから。これじゃあ魔女さんたちに三日経たずに一掃されて終わりです。世田谷と組んでいたようですが、魔女集会全員を相手にするには不足も不足です。実際、世田谷は三鷹の魔女さん一人に負けましたし。\n\nこの武装蜂起には着地地点が無い。ずっと大人しかったゾンビの魔女が突然破壊衝動に目覚めたというのはしっくりこない……」\n\n「ふむ、確かに。魔法道具店や貿易市場、ダイナマイト生産所を襲って制圧しているという話だが、言われてみればそれだけが目的でこれだけの事を起こした、というのは理由として弱いねぇ。仮に一時制圧できても後が無い。何か別に目的があるというのは有り得るよ」",
+      "vi_text": "\"Đòn đánh lạc hướng à? Tung ra gần 4 triệu con zombie thế này sao? Nghĩ thế nào cũng là chiến dịch tổng lực áp chế diện rộng chứ. Tận dụng hết các đường hầm còn dùng được để bí mật đưa zombie xâm nhập, nhân lúc đêm trăng non tối mịt phối hợp với mũi tiến công trên mặt đất mà lan rộng khắp toàn bộ Tokyo trong một lượt. Rất có kế hoạch và gian xảo.\"\n\n\"Nhưng mà, hai giáo sư không thấy là không nhìn ra được mục đích cuối cùng sao ạ? Đúng là cuộc tiến công rất gọn gàng. Tôi cũng đã nghĩ quả nhiên lúc Tiên Tri-san đi Hokkaido thì lại xảy ra chuyện kiểu này.\n\nNhưng mà, nhưng mà nhé? Năng lực của đám zombie kiểu gì cũng quá thấp. Cũng không có con zombie nào mạnh đặc biệt cả. Ma thuật sư thì có thể bị sức mạnh số đông đè bẹp, nhưng với người siêu việt thì chúng không địch lại được. Vì thiếu hỏa lực căn bản mà. Kiểu này chưa tới ba ngày đã bị các Phù thủy-san quét sạch là hết chuyện. Hình như có cấu kết với Setagaya, nhưng đối đầu với cả Hội đồng Phù thủy thì thiếu lực lượng quá trầm trọng. Thực tế là Setagaya cũng thua trước một mình Phù thủy xứ Mitaka-san rồi đấy thôi.\n\nCuộc nổi dậy vũ trang này không có điểm kết thúc. Bảo rằng Cương Thi Phù Thủy xưa nay vẫn luôn im ắng bỗng dưng thức tỉnh xung động phá hoại thì thấy không hợp lý chút nào...\"\n\n\"Ừm, đúng thật. Nghe nói chúng tấn công và chiếm giữ cửa hàng ma cụ, chợ giao thương và xưởng sản xuất thuốc nổ, nhưng nghe cô nói mới thấy, chỉ vì từng đó mục đích mà gây ra chuyện lớn thế này thì lý do hơi yếu thật. Giả sử có tạm thời chiếm được thì cũng không có bước tiếp theo. Có khả năng đằng sau còn một mục đích khác đấy.\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "九十九沢教授の説明を聞き、乾教授は納得して同意した。仙堂教授も頷く。\n\n三人は東京に跋扈するゾンビが陽動だとするなら本命は何なのか話し合ったが、見当もつかない。\n\n文殊の知恵ではこれ以上分からないと判断した乾教授は、魔女の意見を聞く事にした。\n\n少し離れた場所で大日向教授を傍に置き、アミュレットによる自然回復の範囲内で魔法を飛ばしていた青の魔女を大声を上げて呼ぶ。\n\n「青の魔女様！　少しよろしいですか？　今回のゾンビ武装蜂起は陽動なのではないかという意見が出ていまして――――」",
+      "vi_text": "Nghe lời giải thích của Giáo sư Tsukumozawa, Giáo sư Inui tỏ ra thuyết phục và đồng tình. Giáo sư Sendo cũng gật đầu.\n\nBa người cùng bàn bạc xem nếu đám zombie đang hoành hành ở Tokyo là đòn đánh lạc hướng thì mục tiêu chính là gì, nhưng vẫn không đoán ra được.\n\nNhận định rằng trí tuệ của cả ba người cũng không thể suy ra thêm được nữa, Giáo sư Inui quyết định hỏi ý kiến của phù thủy.\n\nÔng lớn tiếng gọi Lam Phù Thủy, người đang đứng cách đó một đoạn với Giáo sư Ohinata bên cạnh và bắn ma pháp trong phạm vi hồi phục tự nhiên của bùa hộ mệnh.\n\n\"Lam Phù Thủy-sama! Ngài có rảnh một chút không ạ? Đang có ý kiến cho rằng cuộc nổi dậy vũ trang của zombie lần này có thể là đòn đánh lạc hướng...\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "日の出の一時間前。世界はまだ暗い。\n\nゾンビパニックが大規模な陽動である可能性を聞いた青の魔女は、大日向教授を大学地下の秘密の部屋に連れていって安全に隠した後、帰還魔法を唱え急ぎ奥多摩に飛んだ。\n\n「！？」\n\n黄金の粒子から形を成し、大利宅裏庭に帰還した青の魔女が目を開けた途端、身の丈ほどもある巨大な銀色の光の拳が眼前に迫っていた。\n\n青の魔女は人外の反射神経で杖の緊急防御魔法機構を起動し、強固な防御魔法を展開。銀色の拳は防御魔法に衝突し、奔流のような光の津波になり逸らされ地面を吹き飛ばした。",
+      "vi_text": "Một tiếng trước bình minh. Thế giới vẫn còn tối mịt.\n\nNghe khả năng cuộc khủng hoảng zombie là một đòn đánh lạc hướng quy mô lớn, Lam Phù Thủy đưa Giáo sư Ohinata xuống căn phòng bí mật dưới tầng hầm trường đại học để giấu vào nơi an toàn, sau đó niệm ma pháp trở về, gấp rút dịch chuyển về Okutama.\n\n\"!?\"\n\nKết tụ hình hài từ những hạt ánh sáng vàng kim để trở về sân sau nhà Oori, ngay khoảnh khắc Lam Phù Thủy mở mắt ra, một nắm đấm ánh sáng màu bạc khổng lồ cao ngang người đã lao thẳng tới trước mặt.\n\nBằng phản xạ vượt xa người thường, Lam Phù Thủy kích hoạt cơ cấu ma pháp phòng ngự khẩn cấp trên cây trượng, triển khai một ma pháp phòng ngự kiên cố. Nắm đấm màu bạc va vào ma pháp phòng ngự, bị làm lệch hướng thành một cơn sóng thần ánh sáng như dòng lũ rồi thổi bay mặt đất."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "銀の奔流と轟音、地響きが過ぎ、振り返る。\n\n惨状を見た青の魔女はゾッとした。防御魔法を起点にミサイルでも爆発したかのように扇状に地面が深く抉れ煙を上げている。緊急防御魔法起動の判断が一瞬遅れていたら死んでいた。\n\n大利が仕込んだ一度きりの完全防御は、間違いなく青の魔女の命を救った。\n\n強力な代わりに維持時間が短い魔法が切れ、青の魔女は最大限に警戒し銀の拳が飛んできた方向を睨む。\n\n魔法大学教授陣の推測は正しかった。ゾンビの軍勢は陽動だった。",
+      "vi_text": "Dòng lũ ánh sáng bạc, tiếng nổ vang dội và cơn rung chuyển mặt đất qua đi, cô quay đầu nhìn lại.\n\nNhìn khung cảnh tan hoang đó, Lam Phù Thủy rùng mình ớn lạnh. Lấy điểm triển khai ma pháp phòng ngự làm gốc, mặt đất bị khoét sâu thành hình quạt và bốc khói như thể vừa có tên lửa phát nổ. Nếu quyết định kích hoạt ma pháp phòng ngự khẩn cấp chậm đi chỉ một tích tắc, cô đã chết rồi.\n\nLớp phòng ngự hoàn toàn chỉ dùng được một lần mà Oori cài sẵn chắc chắn đã cứu mạng Lam Phù Thủy.\n\nMa pháp mạnh mẽ nhưng thời gian duy trì ngắn ngủi vừa tắt, Lam Phù Thủy nâng cảnh giác lên mức tối đa, trừng mắt nhìn về hướng nắm đấm bạc vừa bay tới.\n\nSuy đoán của các giáo sư Đại Học Ma Pháp đã đúng. Đội quân zombie là đòn đánh lạc hướng."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "奥多摩に、敵が来ている。\n\n薄い煙と銀の残滓が晴れたその先に立っていたのは一人の少年だった。\n\n年の頃は十歳ほど。金色の髪に、濁った黒い瞳。全身継ぎ接ぎで縫い目だらけの不気味な少年は、手に魔王グレムリンを持ち微笑んでいる。\n\n容姿には全く見覚えが無い。知らない顔だ。\n\n「遅かったね、青の魔女――――」",
+      "vi_text": "Kẻ địch đã tới Okutama.\n\nPhía sau làn khói mỏng và tàn dư ánh sáng bạc đang tan đi, người đứng đó là một cậu bé.\n\nTuổi chừng mười tuổi. Mái tóc vàng cùng đôi mắt đen đục ngầu. Cậu bé kỳ dị với cơ thể chắp vá đầy vết khâu chằng chịt ấy đang cầm Gremlin Ma Vương trên tay và mỉm cười.\n\nNgoại hình hoàn toàn không có chút quen thuộc nào. Là một khuôn mặt xa lạ.\n\n\"Cô đến muộn rồi đấy, Lam Phù Thủy...\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "しかし少年が発した優しげで親切そうな、耳に心地よい声を聞いた瞬間、青の魔女は目の前の敵が何者であるか理解した。\n\n「！！　凍る投げ槍ドゥ・ヴァアラー！」\n\n「―――残念ながら。もう手遅れだよ」\n\n仇敵、入間の魔法使いの言葉に青の魔女は答えない。凍槍魔法を半身で避けた入間の魔法使いに無詠唱射撃魔法で追撃する。が、入間の魔法使いもまた無詠唱で銀色の盾を出し、崩れた体勢のまま射撃魔法を防ぎきった。\n\nトラウマが蘇る。かつての怒りが、憎悪が噴き上がる。",
+      "vi_text": "Thế nhưng ngay khoảnh khắc nghe thấy chất giọng êm tai, nghe có vẻ dịu dàng và tử tế phát ra từ cậu bé, Lam Phù Thủy hiểu ra kẻ địch trước mắt là ai.\n\n\"!! Thương băng (Du Vaara)!\"\n\n\"...Tiếc thật đấy. Quá muộn rồi.\"\n\nLam Phù Thủy không đáp lại lời kẻ thù truyền kiếp là Pháp sư vùng Iruma. Cô tung ma pháp xạ kích vô niệm truy kích khi Pháp sư vùng Iruma nghiêng nửa người né đòn thương băng. Thế nhưng, Pháp sư vùng Iruma cũng dựng lên một tấm khiên màu bạc bằng ma pháp vô niệm, giữ nguyên tư thế loạng choạng mà chặn đứng hoàn toàn đòn xạ kích.\n\nNỗi ám ảnh ùa về. Cơn giận dữ và lòng căm thù thuở trước trào dâng."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "しかし同時に、冷徹に研ぎ澄まされた殺意も呼び起こされた。\n\n「実によく洗練された無詠唱魔法だ。でも、僕もなかなか捨てたものではないだろう？」\n\n「沸き立て×××、我が××血潮デーニッ！」\n\n大量の金色の花びらのようなものが入間の魔法使いを中心に噴き出し、青の魔女に殺到する。青の魔女が強化魔法を唱え全力疾走するその後ろに着弾した金の花びらは、突き立った地面を黄金に変えていく。\n\n疾走しながら撃った無詠唱の黒い光線の嵐は、全方位展開した銀色のドームに全て阻まれた。",
+      "vi_text": "Nhưng đồng thời, sát ý sắc bén và lạnh lẽo cũng bị đánh thức.\n\n\"Ma pháp vô niệm thật sự rất tinh tế. Nhưng ta cũng đâu có tệ lắm, đúng không?\"\n\n\"Sục sôi đi (×××) dòng máu (××) của ta (Denitt)!\"\n\nVô số thứ trông như cánh hoa màu vàng kim phun trào ra từ chỗ Pháp sư vùng Iruma rồi lao ồ ạt về phía Lam Phù Thủy. Lam Phù Thủy niệm ma pháp cường hóa rồi chạy hết tốc lực, còn những cánh hoa vàng kim rơi xuống ngay phía sau thì biến phần mặt đất chúng cắm vào thành vàng ròng.\n\nCơn bão tia sáng đen vô niệm cô vừa chạy vừa bắn ra đều bị mái vòm màu bạc triển khai toàn phương hướng chặn lại toàn bộ."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「話し合いはしないのかい？　君がそのつもりなら、僕は対話で解決する用意がある」\n\n「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n青の魔女の三叉矛魔法による返答を、入間の魔法使いは黄金の触手に自分を掴ませ放り投げさせる事で回避した。\n\n青の魔女は入間の魔法使いの言葉に答えない。話さない。\n\n一言でも喋る余裕があるなら、魔法を一発撃った方がマシだ。",
+      "vi_text": "\"Cô không định nói chuyện sao? Nếu cô có ý đó, ta sẵn sàng giải quyết bằng đối thoại.\"\n\n\"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nTrước câu trả lời bằng ma pháp đinh ba của Lam Phù Thủy, Pháp sư vùng Iruma để xúc tu vàng kim tóm lấy chính mình rồi quăng đi để né tránh.\n\nLam Phù Thủy không đáp lời Pháp sư vùng Iruma. Không nói một lời.\n\nNếu có dư thời gian để nói dù chỉ một câu, thà bắn thêm một phát ma pháp còn hơn."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "入間の魔法使いとの対話が全く無意味だという事は六年前にもう分かっている。\n\nなぜ入間の魔法使いが蘇っているのか？\n\nどうやって奥多摩の護りを突破したのか？\n\n何を企んでいるのか？\n\n全て些末な事だ。",
+      "vi_text": "Chuyện đối thoại với Pháp sư vùng Iruma hoàn toàn vô nghĩa, cô đã hiểu rõ từ sáu năm trước rồi.\n\nTại sao Pháp sư vùng Iruma lại sống lại?\n\nHắn đã vượt qua lớp bảo vệ của Okutama bằng cách nào?\n\nHắn đang mưu tính điều gì?\n\nTất cả đều là chuyện nhỏ nhặt."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "入間の魔法使いは今ここで必ず殺さなければならない、それだけが唯一はっきりしていた。\n\n青梅市民を犠牲にして行った、入間の魔法使いの凄惨な人体実験跡の光景がフラッシュバックし、吐き気がする。\n\n逃したら最後、どんな地獄を作るか想像するのも恐ろしい。\n\n少し戦っただけで分かったが、入間の魔法使いは今なぜか弱っている。\n\n未知の無詠唱魔法を次々と放っているが、代わりに詠唱魔法が使えていない。",
+      "vi_text": "Pháp sư vùng Iruma nhất định phải bị giết ngay tại đây, đó là điều duy nhất rõ ràng.\n\nCảnh tượng hiện trường cuộc thí nghiệm trên cơ thể người thảm khốc mà Pháp sư vùng Iruma thực hiện bằng cách hy sinh người dân Ome hiện lên trong đầu, khiến cô buồn nôn.\n\nNếu để hắn trốn thoát, chỉ tưởng tượng xem hắn sẽ tạo ra địa ngục thế nào thôi cũng đủ đáng sợ rồi.\n\nChỉ giao đấu một chút là đủ nhận ra, không hiểu tại sao hiện giờ Pháp sư vùng Iruma đang bị suy yếu.\n\nHắn liên tục tung ra những ma pháp vô niệm chưa từng biết, nhưng bù lại không thể dùng ma pháp niệm chú."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "魔法の避け方と防ぎ方から、運動能力を著しく損なっている事も明らかだ。\n\nそれは視界の端に見えた、大利宅のすぐ外で仰向けに倒れ痙攣している蜘蛛の魔女と無関係ではないだろう。\n\n奥多摩の護りは破られたが、入間の魔法使いも無事では済まなかった。\n\n狡猾な入間の魔法使いを仕留める千載一遇の好機だ。\n\n「そのマムギ魔物が×××吐いた・×××純白はヴァアラー世界をプトラェ――――」",
+      "vi_text": "Nhìn cách hắn né và chặn ma pháp, rõ ràng khả năng vận động cũng đã suy giảm nghiêm trọng.\n\nChuyện đó hẳn không thể không liên quan đến Tri Chu Phù Thủy đang nằm ngửa co giật ngay bên ngoài nhà Oori, lọt vào khóe mắt cô.\n\nLớp bảo vệ của Okutama đã bị phá vỡ, nhưng Pháp sư vùng Iruma cũng không thể bình an vô sự.\n\nĐây là cơ hội ngàn năm có một để kết liễu tên Pháp sư vùng Iruma gian xảo.\n\n\"Con ma vật ấy nhả ra (Mamugi ××× ×××), sắc trắng tinh khôi (Vaara), thế giới (Putorae)...\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "「彼の言葉なら聞いてくれるかな。大利！」\n\n入間の魔法使いの声と共に、魔法の余波で半壊した雑貨屋の陰から大利が姿を現した。\n\n大利が生きていた事に心底安堵し、大利の心臓に刻まれた禍々しい魔法の印に憤激する。\n\nこれ以上は有り得ないと思っていた入間の魔法使いへの殺意がさらに溢れる。\n\nしかし、大利が無防備な小走りで魔法の射線上に入った事で、青の魔女の殺意と魔力を込めた魔法は立ち消えた。",
+      "vi_text": "\"Không biết lời của cậu ấy thì cô có chịu nghe không nhỉ. Oori!\"\n\nCùng với tiếng gọi của Pháp sư vùng Iruma, Oori bước ra từ phía sau tiệm tạp hóa bị dư chấn ma pháp làm hư hại một nửa.\n\nCô nhẹ nhõm từ tận đáy lòng khi thấy Oori còn sống, rồi lập tức phẫn nộ trước dấu ấn ma pháp đáng sợ khắc trên tim Oori.\n\nSát ý hướng về Pháp sư vùng Iruma mà cô cứ ngỡ không thể lớn hơn được nữa nay lại càng dâng trào.\n\nThế nhưng, khi Oori chạy bước nhỏ đầy sơ hở đi thẳng vào đường bắn của ma pháp, sát ý lẫn phép thuật dồn đầy ma lực của Lam Phù Thủy liền tan biến."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "入間の魔法使いは霧散した魔力を見て、目を丸くしたあと、感動した風に拍手した。\n\n「愛だね、青の魔女！　素晴らしい。やはり愛こそが世界で一番尊く素晴らしく、強力だ。まさか本当に人質が効くとは、人は変わるものだ」\n\n「なあヒヨリ、悪いけど殺されてくれるか？　死んでゾンビになってくれたら嬉しいんだけど」\n\n「入間ぁああああああああ！！！」\n\n大利が本当にそう望んでいるかのように言った言葉を聞き、堪え切れず青の魔女は憎悪の絶叫を上げた。\n\n入間の魔法使いは楽しそうに笑い、隙を突いて編み上げた巨大な銀の拳を放つ。",
+      "vi_text": "Nhìn luồng ma lực vừa tan biến, Pháp sư vùng Iruma trợn tròn mắt rồi vỗ tay ra vẻ cảm động.\n\n\"Là tình yêu đấy, Lam Phù Thủy! Tuyệt vời thật. Quả nhiên tình yêu mới là thứ cao quý, tuyệt vời và mạnh mẽ nhất thế giới. Không ngờ con tin lại thực sự có tác dụng, con người đúng là biết thay đổi.\"\n\n\"Này Hiyori, ngại quá nhưng cô để bị giết được không? Nếu cô chịu chết rồi biến thành zombie thì tôi sẽ vui lắm đấy.\"\n\n\"IRUMAAAAAAAAA!!!\"\n\nNghe những lời Oori thốt ra như thể thực sự mong muốn điều đó, không kìm nén được nữa, Lam Phù Thủy bật lên tiếng thét đầy căm hận.\n\nPháp sư vùng Iruma bật cười đầy thích thú, nhân lúc cô sơ hở liền tung ra nắm đấm bạc khổng lồ vừa kết thành."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「我らはナウテッ城塞ドッド！」\n\n青の魔女はキュアノスの圧縮円環を起動し、魔法の城壁を作る基礎防御魔法を圧縮収束する。城壁を盾一つぶんにまで凝縮強化された防御魔法は、しかし銀の拳に砕かれ、突き抜けてきた銀の奔流はバックステップで距離をとろうとした青の魔女を激しく殴りつけた。\n\n「頑張れ、青の魔女。彼を傷付けてはいけないよ？　ほら、僕だけ狙うんだ！」\n\n入間の魔法使いは笑いながら大利を金の触手で掴み、青の魔女への絶対防御として振り回す。\n\n一縷の望みをかけ大利を縋るように見つめるが、大利は大人しく無抵抗で、嫌がる素振りすら無かった。",
+      "vi_text": "\"Chúng ta là (Nautet) pháo đài (Doddo)!\"\n\nLam Phù Thủy kích hoạt vòng nén của Kyanos, nén tụ ma pháp phòng ngự cơ bản tạo thành tường thành ma pháp. Tuy đã được cô đặc và cường hóa từ cả bức tường thành xuống cỡ một tấm khiên, ma pháp phòng ngự vẫn bị nắm đấm bạc đánh vỡ, còn dòng lũ ánh sáng bạc xuyên qua đó giáng mạnh vào Lam Phù Thủy khi cô định lùi bước kéo giãn khoảng cách.\n\n\"Cố lên nào, Lam Phù Thủy. Không được làm cậu ấy bị thương đâu đấy? Nào, chỉ nhắm vào mình ta thôi!\"\n\nPháp sư vùng Iruma vừa cười vừa dùng xúc tu vàng kim tóm lấy Oori, vung qua lại làm lớp phòng ngự tuyệt đối trước Lam Phù Thủy.\n\nCô ôm lấy một tia hy vọng mỏng manh, nhìn Oori đầy cầu khẩn, nhưng Oori vẫn ngoan ngoãn không hề phản kháng, thậm chí không có chút biểu hiện khó chịu nào."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "形勢は青の魔女の圧倒的不利となった。\n\nまともに攻撃できなくなった青の魔女を、高笑いする入間の魔法使いの金と銀の魔法が嬲る。\n\n幸いなのは、どうやら入間の魔法使いもまた大利を危険に晒したくないらしい、という事だった。\n\n盾には使っている。しかし、怪我はさせても命は取らないよう、ある程度の配慮をもって振り回していた。\n\n最初から大利を人質として戦場に立たせなかった事、そして入間の魔法使いの効率主義から考えるに、入間の魔法使いは弱く脆く替えの利かない重要人物である大利を可能な限り殺さないだろう。無傷で手に入れたいと考えている事が分かる。",
+      "vi_text": "Cục diện chuyển sang bất lợi áp đảo cho Lam Phù Thủy.\n\nMa pháp vàng và bạc của Pháp sư vùng Iruma đang cười lớn cứ thế hành hạ Lam Phù Thủy khi cô không còn có thể tấn công đàng hoàng được nữa.\n\nĐiều may mắn là có vẻ bản thân Pháp sư vùng Iruma cũng không muốn đẩy Oori vào chỗ nguy hiểm.\n\nHắn đúng là đang dùng Oori làm lá chắn. Thế nhưng, hắn vẫn chừng mực ở một mức độ nhất định khi vung qua lại, sao cho cùng lắm chỉ bị thương chứ không mất mạng.\n\nXét từ việc không đưa Oori ra chiến trường làm con tin ngay từ đầu, cộng với chủ nghĩa hiệu quả của Pháp sư vùng Iruma, có thể thấy hắn sẽ cố không giết Oori, một nhân vật quan trọng yếu ớt, mong manh và không thể thay thế. Rõ ràng hắn muốn bắt sống Oori trong tình trạng lành lặn."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "しかし、己の身に危険が迫れば容赦なく大利の命と引き換えに自分を守るのもまた明確だ。\n\n忌々しい事に、入間の魔法使いは損得の天秤を決して間違えない。\n\n「君に心臓は無いけれど。心はあった。喜ばしい事だね」\n\n「が……！」\n\n二度目の銀の拳は、打点こそズラしたものの直撃した。錐揉み回転して吹き飛んだ青の魔女は、河原に落ち水車にぶつかり止まる。",
+      "vi_text": "Thế nhưng, cũng rõ ràng không kém rằng nếu nguy hiểm cận kề bản thân, hắn sẽ không chút nương tay đem mạng sống của Oori ra đánh đổi để tự vệ.\n\nĐáng căm hận ở chỗ, Pháp sư vùng Iruma không bao giờ tính sai cán cân thiệt hơn.\n\n\"Cô không có trái tim. Nhưng cô lại có tấm lòng. Thật là chuyện đáng mừng đấy.\"\n\n\"Gah...!\"\n\nNắm đấm bạc thứ hai tuy đã bị lệch điểm đánh nhưng vẫn trúng trực diện. Bị hất văng xoay tròn trên không, Lam Phù Thủy rơi xuống bãi sông rồi đập vào guồng nước mới dừng lại."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "金の触手に自分を握らせ、大利と共に河原に降りてくる入間の魔法使いは、鼻歌でも歌いそうな機嫌の良さだった。\n\n青の魔女は血を吐いた。\n\n内臓がやられ、骨が何本も折れている。左腕が動かない。\n\n青の魔女は絶望のあまり涙した。\n\n苦痛に耐えかね、河原の石を殴りつけた。",
+      "vi_text": "Để xúc tu vàng kim nắm lấy mình rồi hạ xuống bãi sông cùng Oori, Pháp sư vùng Iruma trông vui vẻ như sắp ngân nga hát đến nơi.\n\nLam Phù Thủy nôn ra máu.\n\nNội tạng bị tổn thương, gãy mất mấy cái xương. Cánh tay trái không cử động được.\n\nLam Phù Thủy bật khóc vì quá tuyệt vọng.\n\nKhông chịu nổi nỗi đau, cô đấm mạnh xuống tảng đá bên bờ sông."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "入間の魔法使いは絶対にここで殺さなければならない。\n\nしかし、そのためには大利を殺さなければならない。\n\nその道しか選べない事を、青の魔女は散々に痛めつけられようやく受け入れた。\n\n一定の距離をとり、入間の魔法使いが警戒を解かず遠巻きに観察してくる。\n\n吐血と出血から負傷度合いを測られている。",
+      "vi_text": "Nhất định phải giết Pháp sư vùng Iruma ngay tại đây.\n\nThế nhưng, để làm được điều đó thì phải giết cả Oori.\n\nSau khi bị đánh cho tơi tả, Lam Phù Thủy cuối cùng cũng chấp nhận rằng mình không còn con đường nào khác để chọn.\n\nGiữ một khoảng cách nhất định, Pháp sư vùng Iruma vẫn không hạ cảnh giác mà đứng từ xa quan sát.\n\nHắn đang đánh giá mức độ bị thương qua lượng máu cô nôn ra và vết chảy máu."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "青の魔女は、金の触手で宙づりにされている大利に心から願い、言った。\n\n「大利。お願いだ、私を信じていると言ってくれないか」\n\n青の魔女の言葉に入間の魔法使いが口を挟む前に、大利は屈託のない笑顔で即答した。\n\n「もちろん！　俺はヒヨリを世界で一番信じてる」\n\nその言葉で、頬を伝う涙は止まった。",
+      "vi_text": "Lam Phù Thủy thành tâm cầu mong, hướng về phía Oori đang bị xúc tu vàng kim treo lơ lửng mà nói.\n\n\"Oori. Xin anh đấy, anh có thể nói là anh tin tôi được không?\"\n\nTrước khi Pháp sư vùng Iruma kịp xen vào lời Lam Phù Thủy, Oori đã nở nụ cười vô tư và lập tức đáp lại.\n\n\"Tất nhiên rồi! Tôi tin Hiyori nhất trên thế giới này.\"\n\nNghe câu nói đó, những giọt nước mắt lăn trên má cô liền ngừng chảy."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "口元の血を拭い、決然として、二本の足で立ち上がりキュアノスを構えた青の魔女を見て、入間の魔法使いは溜息を吐いた。\n\n「大利、敵を信じてはいけないよ」\n\n「え？　あ、そう？　じゃあ信じない！」\n\n入間の魔法使いが飛ばしてきた無詠唱の銀の矢を、同じく無詠唱の盾で防ぐ。\n\nそれから、青の魔女は大魔法のための魔力を練り上げ始めた。",
+      "vi_text": "Nhìn Lam Phù Thủy quệt máu nơi khóe miệng, dứt khoát đứng dậy bằng hai chân rồi vào thế cầm Kyanos, Pháp sư vùng Iruma thở dài.\n\n\"Oori, cậu không được tin kẻ địch đâu đấy.\"\n\n\"Hả? À, thế à? Vậy thì không tin nữa!\"\n\nCô dùng tấm khiên vô niệm chặn lại mũi tên bạc vô niệm mà Pháp sư vùng Iruma bắn tới.\n\nSau đó, Lam Phù Thủy bắt đầu tích tụ ma lực cho đại ma pháp."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "かつてと比べ青の魔女の魔力コントロールは飛躍的に向上した。\n\n杖の機能も向上した。\n\nそれでも、この魔法は御しきれない。大利を避けて入間の魔法使いだけに当てるなど到底不可能だ。\n\n青の魔女の足元から冷気が広がり、川面が凍り付いていく。\n\n大魔法の予兆を見た入間の魔法使いは後ずさった。",
+      "vi_text": "So với trước đây, khả năng kiểm soát ma lực của Lam Phù Thủy đã tiến bộ vượt bậc.\n\nTính năng của cây trượng cũng đã được nâng cao.\n\nDù vậy, cô vẫn không thể kiểm soát hoàn toàn ma pháp này. Chuyện tránh Oori ra để chỉ đánh trúng mỗi Pháp sư vùng Iruma là hoàn toàn bất khả thi.\n\nHơi lạnh lan rộng từ dưới chân Lam Phù Thủy, khiến mặt sông dần đóng băng.\n\nThấy dấu hiệu của đại ma pháp, Pháp sư vùng Iruma bước lùi lại."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "「おっと……本気かい？」\n\n大利を盾にした入間の魔法使いが距離をとろうとする。\n\nしかし、その足は無詠唱で並列発動された氷の枷によって捕らえられる。\n\n氷の枷の強度は非常に弱かった。子供でも大した妨害にはならない程度の脆い拘束は、運動能力が大幅に低下している入間の魔法使いにとっては致命的だった。\n\n足を取られ入間の魔法使いは転倒し、体を強く打ちつけ、金の触手が消失した。",
+      "vi_text": "\"Ồ... cô định làm thật sao?\"\n\nPháp sư vùng Iruma đưa Oori ra làm lá chắn, định kéo giãn khoảng cách.\n\nThế nhưng, chân hắn lại bị chiếc gông băng kích hoạt song song bằng ma pháp vô niệm giữ chặt.\n\nĐộ bền của chiếc gông băng rất yếu. Thứ trói buộc mong manh đến mức ngay cả trẻ con cũng không gặp mấy trở ngại đó lại trở thành đòn chí mạng đối với Pháp sư vùng Iruma, người đang có khả năng vận động giảm sút đáng kể.\n\nBị vướng chân, Pháp sư vùng Iruma ngã nhào, đập mạnh cơ thể xuống đất khiến xúc tu vàng kim biến mất."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "vi_paragraph_start_lines": [
+        275,
+        277,
+        279,
+        281,
+        283
+      ],
+      "jp_text": "「君よゼィ、氷河にトリカ・沈めトールカ――――」\n\n冷気の波が広がる。河原の木々が白く染まっていく。\n\n入間の魔法使いは自分を大利に担がせようとしたが、大利は「命さえ無事ならいい」という乱暴な扱いをされた事により、足を負傷し引きずっていた。\n\n苦し紛れに放たれた銀色の矢の連射は、入間の魔法使いの銀の盾を劣化模倣した半透明の盾によって完璧に防がれる。\n\n悪足掻きが通じないと知った入間の魔法使いは、長い長い末期の溜息を吐き、両手を上げて降参を示した。",
+      "vi_text": "\"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka)...\"\n\nLàn sóng khí lạnh lan rộng. Cây cối bên bãi sông dần hóa trắng xóa.\n\nPháp sư vùng Iruma định bắt Oori vác mình lên, nhưng do bị đối xử thô bạo theo kiểu \"chỉ cần giữ mạng là được\", Oori đã bị thương ở chân và phải đi tập tễnh.\n\nLoạt mũi tên bạc hắn bắn liên tiếp trong cơn cùng quẫn bị tấm khiên bán trong suốt mô phỏng kém hơn tấm khiên bạc của chính Pháp sư vùng Iruma chặn lại hoàn toàn.\n\nBiết vùng vẫy vô ích, Pháp sư vùng Iruma thở ra một tiếng thở dài thật dài cuối cùng trước lúc chết, rồi giơ cả hai tay lên tỏ ý đầu hàng."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "そして魔法が完成する。\n\n「――――永久凍土に眠れエ・ナシェカ・ヴァアラー！」\n\n「不運を祈るよ、青の魔女。僕を二度も殺すんだ。せめて残りの長い人生を苦しんで生きてくれ」\n\n魔法杖キュアノスから蒼褪めた波動が放たれる。\n\nその波動は入間の魔法使いが張った三重の銀色の盾をまるで存在しないかのように突き破り、一瞬にして全てを凍らせた。",
+      "vi_text": "Và rồi ma pháp hoàn tất.\n\n\"...Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!\"\n\n\"Chúc cô gặp bất hạnh nhé, Lam Phù Thủy. Cô giết ta tới tận hai lần đấy. Ít nhất hãy sống phần đời dài còn lại trong đau khổ đi.\"\n\nMột làn sóng xanh nhợt phóng ra từ cây ma trượng Kyanos.\n\nLàn sóng đó xuyên qua ba lớp khiên bạc do Pháp sư vùng Iruma dựng lên như thể chúng không hề tồn tại, đóng băng mọi thứ chỉ trong chớp mắt."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 303,
+      "vi_paragraph_start_lines": [
+        295,
+        297,
+        299,
+        301,
+        303
+      ],
+      "jp_text": "冷たい風が吹きすさび、ダイヤモンドダストを舞い散らせる。\n\n白く美しい細氷が舞う中、大利と入間の魔法使いは氷山の中に閉じ込められ、死んだ。\n\n偽りの生に再び死を与えられた入間の魔法使いの死体が氷の中で塵になり、魔法的死によって二度と戻れない虚空へ消える。\n\n氷山の中に一人残された大利の姿は、まるで眠っているようだった。\n\n一人、勝者として残った青の魔女は氷山に手を当て俯いた。",
+      "vi_text": "Cơn gió lạnh thổi rít qua, cuốn bay những hạt bụi kim cương.\n\nGiữa làn bụi băng trắng đẹp đang bay lượn, Oori và Pháp sư vùng Iruma bị giam trong núi băng, rồi chết.\n\nXác của Pháp sư vùng Iruma, với sự sống giả tạo một lần nữa bị ban cho cái chết, hóa thành bụi ngay trong lớp băng rồi biến mất vào khoảng không vĩnh viễn không thể quay lại bởi cái chết ma pháp.\n\nDáng vẻ của Oori ở lại một mình trong núi băng trông hệt như đang ngủ.\n\nỞ lại một mình với tư cách người chiến thắng, Lam Phù Thủy đặt tay lên núi băng rồi cúi đầu."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 305,
+      "vi_end_line": 313,
+      "vi_paragraph_start_lines": [
+        305,
+        307,
+        309,
+        311,
+        313
+      ],
+      "jp_text": "大利賢師は、青の魔女を、青山ヒヨリを信じると言った。\n\n傀儡魔法をかけられてもなお、信じると言ってくれた。\n\nならば泣いている場合ではない。信頼には応えなければならない。\n\n長い長い、大利のいない、苦しみの旅が始まるだろう。\n\nかつて継火の魔女は言った。",
+      "vi_text": "Oori Kenshi đã nói rằng anh tin Lam Phù Thủy, tin Aoyama Hiyori.\n\nNgay cả khi bị trúng ma pháp khiển rối, anh vẫn nói là tin cô.\n\nVậy thì đây không phải lúc để khóc. Cô phải đáp lại sự tin tưởng đó.\n\nMột chuyến hành trình dài thật dài, đau khổ và không có Oori hẳn sẽ bắt đầu.\n\nTrước đây, Kế Hỏa Phù Thủy từng nói."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 315,
+      "vi_end_line": 323,
+      "vi_paragraph_start_lines": [
+        315,
+        317,
+        319,
+        321,
+        323
+      ],
+      "jp_text": "私を大氷河魔法で殺して、封じて欲しいと。\n\n結局別の手段での封印が成されたので実行されなかったが、継火の魔女は大氷河魔法の本質を知っていた。\n\n東京を火の海に変えた大怪獣は、大氷河魔法によって殺された。\n\n大怪獣の溶けない氷の解凍作業にあたった継火の魔女は奇妙な事に気付いた。\n\n生きとし生けるものが持つ魔力は、死亡によって徐々に減少していく。これに例外はないはずだ。",
+      "vi_text": "Rằng hãy giết em bằng ma pháp Đại Băng Hà rồi phong ấn lại.\n\nCuối cùng vì đã phong ấn bằng cách khác nên điều đó không được thực hiện, nhưng Kế Hỏa Phù Thủy biết bản chất của ma pháp Đại Băng Hà.\n\nĐại Quái Thú từng biến Tokyo thành biển lửa đã bị giết bởi ma pháp Đại Băng Hà.\n\nKhi phụ trách công việc làm tan lớp băng không tan chảy của Đại Quái Thú, Kế Hỏa Phù Thủy đã nhận ra một chuyện kỳ lạ.\n\nMa lực mà mọi sinh vật sống sở hữu sẽ giảm dần sau khi chết. Đáng lẽ chuyện này không có ngoại lệ."
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 325,
+      "vi_end_line": 333,
+      "vi_paragraph_start_lines": [
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "jp_text": "しかし、大氷河魔法によって殺され氷に閉じ込められた大怪獣は、肉体と魔力の全てをどれほど時間が経っても完璧に保っていた。\n\n魔法的にも物理的にも一切の劣化を起こさず、まるで眠りについているかのように。\n\n解凍し空気に触れ劣化が始まるまで、大怪獣は死んだまま時を止めていた。\n\n魔法文明にとって、肉体的死は死ではない。\n\n蘇る事ができる。",
+      "vi_text": "Thế nhưng, Đại Quái Thú bị giết và giam trong băng bởi ma pháp Đại Băng Hà lại giữ nguyên hoàn hảo cả cơ thể lẫn toàn bộ ma lực, dù thời gian có trôi qua bao lâu đi nữa.\n\nKhông hề xảy ra bất kỳ sự suy thoái nào cả về mặt ma pháp lẫn vật lý, hệt như đang ngủ say.\n\nCho đến khi được rã đông, tiếp xúc với không khí và bắt đầu suy thoái, Đại Quái Thú vẫn giữ nguyên trạng thái đã chết mà ngưng đọng thời gian.\n\nĐối với nền văn minh ma pháp, cái chết về thể xác không phải là cái chết.\n\nVẫn có thể sống lại."
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 335,
+      "vi_end_line": 343,
+      "vi_paragraph_start_lines": [
+        335,
+        337,
+        339,
+        341,
+        343
+      ],
+      "jp_text": "大氷河魔法は、いつかきっと蘇るその時まで眠らせる魔法なのだ。\n\n奥多摩に山の向こうから朝日が昇り、光が指す。\n\n蘇生魔法は実在する。\n\n未だ人類はそれを知らないけれど。\n\n世界のどこかに蘇生魔法を知っている者が必ずいる。",
+      "vi_text": "Ma pháp Đại Băng Hà là ma pháp giúp ngủ yên cho đến một ngày nào đó nhất định sẽ sống lại.\n\nÁnh bình minh nhô lên từ phía sau dãy núi Okutama, rọi ánh sáng xuống.\n\nMa pháp hồi sinh có tồn tại.\n\nDù nhân loại vẫn chưa biết đến nó.\n\nỞ đâu đó trên thế giới nhất định có người biết ma pháp hồi sinh."
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 345,
+      "vi_end_line": 355,
+      "vi_paragraph_start_lines": [
+        345,
+        347,
+        349,
+        351,
+        353,
+        355
+      ],
+      "jp_text": "ならば探そう。\n\nなんとしてでも。\n\n何十年、何百年、何千年かかろうと。\n\n信じると言ってくれた愛する者のために、必ず蘇生魔法を見つけてみせよう。\n\n青の魔女は名残惜しさに後ろ髪をひかれながら、何度も何度も振り返り、氷の中で眠る大利の姿を目に焼き付けながら、歩き出す。\n\n青の魔女の長い長い旅が始まった。",
+      "vi_text": "Vậy thì hãy đi tìm.\n\nBằng bất cứ giá nào.\n\nDù có mất mấy chục năm, mấy trăm năm hay mấy nghìn năm.\n\nVì người yêu thương đã nói tin mình, nhất định sẽ tìm cho ra ma pháp hồi sinh.\n\nLòng đầy lưu luyến không nỡ rời đi, Lam Phù Thủy hết lần này tới lần khác ngoái đầu nhìn lại, khắc sâu hình ảnh Oori đang ngủ trong lớp băng vào mắt rồi cất bước lên đường.\n\nChuyến hành trình dài thật dài của Lam Phù Thủy đã bắt đầu."
+    }
+  ]
+}

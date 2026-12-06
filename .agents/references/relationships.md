@@ -113,3 +113,4 @@
 | Giáo sư Tsukumozawa | Giáo sư Inui | **tôi** | **giáo sư** | Nữ giáo sư trẻ lễ phép, hơi ngại ngùng khi ngồi giữa hai vị giáo sư lớn tuổi có uy tín (Chương 87). |
 | Giáo sư Sendo | Giáo sư Tsukumozawa | **tôi** | **cô** | Lịch sự với nữ đồng nghiệp trẻ, gọi trực tiếp là Giáo sư Tsukumozawa (Chương 87). |
 | Giáo sư Inui | Lam Phù Thủy | **tôi** | **ngài** | Kính trọng, gọi bằng Lam Phù Thủy-sama (Chương 87). |
+| Giáo sư Tsukumozawa | Giáo sư Sendo | **tôi** | **giáo sư** | Nữ giáo sư trẻ lễ phép, hơi ngại ngùng khi ngồi giữa hai vị giáo sư lớn tuổi có uy tín (Chương 87). |

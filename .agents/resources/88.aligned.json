@@ -1,0 +1,1609 @@
+{
+  "chapter": "88",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "👶 QUY CHUẨN NÓI NGỌNG & BIẾN ÂM (Mục 1 style-guide.md)",
+      "rules": [
+        "TUYỆT ĐỐI CẤM dùng dấu gạch nối chia cắt từ (như `cẩ-n thậ-n`, `chà-o`, `mừ-ng`).",
+        "Dùng biến âm phụ âm/vần ngọt ngào và tự nhiên: \"H-hông... sao?\", \"Mừn dề nà ạ!\", \"Nủ ngon ạ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "88　ここまでのまとめ】",
+      "vi_text": "# Chương 88: Tổng kết đến hiện tại"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "――――――――――【年表】――――――――――\n\n2024　4/4　シャンタク座流星群\n\n同日～グレムリン災害\n\n葛飾区壊滅\n\n魔女集会発足",
+      "vi_text": "----------【Dòng thời gian】----------\n\n2024 4/4: Mưa sao băng chòm Shantak\n\nCùng ngày: thảm họa Gremlin xảy ra\n\nQuận Katsushika bị hủy diệt\n\nHội Đồng Phù Thủy được thành lập"
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "吸血の魔法使い加入\n\n入間の魔法使いのクーデター\n\n青の魔女が入間を殺害しクーデター終結\n\n青の魔女が引きこもるようになる\n\n2025　4/13　大利、奥多摩から初外出。青梅で青の魔女と出会う",
+      "vi_text": "Hấp Huyết Pháp Sư gia nhập\n\nCuộc đảo chính của Pháp sư vùng Iruma\n\nLam Phù Thủy giết chết Iruma, chấm dứt cuộc đảo chính\n\nLam Phù Thủy bắt đầu sống khép kín\n\n2025 13/4: Oori lần đầu rời khỏi Okutama. Gặp Lam Phù Thủy tại Ome"
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "4/20　青魔杖キュアノス完成＆引き渡し\n\n4/25　巨大怪獣出現。羽村市凍結\n\n4/26　大利と青の魔女の製造-宣伝契約締結\n\n8/1　青の魔女による大利への魔法語教練\n\n8/5　魔女集会開催。青の魔女と未来視の「食料危機—魔法語資料」契約。",
+      "vi_text": "20/4: Hoàn thành và bàn giao Lam Ma Trượng Kyanos\n\n25/4: Quái thú khổng lồ xuất hiện. Thành phố Hamura bị đóng băng\n\n26/4: Oori và Lam Phù Thủy ký kết hợp đồng chế tạo - quảng bá\n\n1/8: Lam Phù Thủy huấn luyện ma pháp ngữ cho Oori\n\n5/8: Tổ chức Hội đồng Phù thủy. Lam Phù Thủy và Tiên Tri ký kết hợp đồng \"Khủng hoảng lương thực - Tài liệu ma pháp ngữ\"."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "8/6　大日向教授、大利と出会う。技術交換。\n\n8/9　フラクタル杖アレイスターの完成\n\n8/10　大日向教授が人型へ戻る。豊穣魔法迂回詠唱の完成。\n\n8/11　大利が豊穣魔法迂回詠唱を修得\n\n8/12　未来視が豊穣魔法研究完了の報告を受ける",
+      "vi_text": "6/8: Giáo sư Ohinata gặp Oori. Trao đổi kỹ thuật.\n\n9/8: Hoàn thành trượng fractal Aleister\n\n10/8: Giáo sư Ohinata trở lại hình dạng con người. Hoàn thành niệm chú đường vòng ma pháp phì nhiêu.\n\n11/8: Oori học được niệm chú đường vòng ma pháp phì nhiêu\n\n12/8: Tiên Tri nhận được báo cáo hoàn tất nghiên cứu ma pháp phì nhiêu"
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "8/20　東京魔法大学設立。大日向慧、初代学長＆主任教授に就任。\n\n9/11　魔法大学開校＆一期生募集＆受験日の告知開始\n\n9/25　魔法大学入学試験実施。\n\n9/26　一期生合格者発表（区外合格者の通学・下宿先手配はじまる）\n\n10/3　一期生入学式＆授業開始。",
+      "vi_text": "20/8: Thành lập Đại Học Ma Pháp Tokyo. Ohinata Kei nhậm chức Hiệu trưởng đầu tiên kiêm Giáo sư chủ nhiệm.\n\n11/9: Khai giảng Đại học Ma pháp, bắt đầu tuyển sinh khóa 1 và thông báo ngày thi\n\n25/9: Tổ chức kỳ thi tuyển sinh Đại học Ma pháp.\n\n26/9: Công bố danh sách trúng tuyển khóa 1 (bắt đầu sắp xếp việc đi học và chỗ ở cho học viên trúng tuyển ngoài khu vực)\n\n3/10: Lễ khai giảng khóa 1 và bắt đầu giảng dạy."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "10/10　一期生卒業試験\n\n10/12　追試\n\n10/15　卒業式、一期卒業生配属先の通達\n\n10/18　一期卒業生の配属開始\n\n10/20　大利が竜の魔女に誘拐される",
+      "vi_text": "10/10: Kỳ thi tốt nghiệp khóa 1\n\n12/10: Kỳ thi bổ sung\n\n15/10: Lễ tốt nghiệp, thông báo phân công công việc cho học viên tốt nghiệp khóa 1\n\n18/10: Bắt đầu phân công học viên tốt nghiệp khóa 1\n\n20/10: Oori bị Long Phù Thủy bắt cóc"
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "10/21　大利が救出され、竜の魔女は青の魔女によって片足をもがれる\n\n2026　10/1　奥多摩反射炉初稼働。グレムリン融解実験。\n\n11/6　グレムリン着色実験終了。融解再凝固グレムリンの消費魔力倍化特徴把握。\n\n11/12　大日向教授からの魔力逆流防止依頼\n\n11/13　魔力逆流防止達成報告",
+      "vi_text": "21/10: Oori được giải cứu, Long Phù Thủy bị Lam Phù Thủy cắt mất một chân\n\n2026 1/10: Lò phản xạ Okutama vận hành lần đầu. Thí nghiệm nung chảy Gremlin.\n\n6/11: Kết thúc thí nghiệm tạo màu Gremlin. Nắm bắt được đặc tính tiêu hao ma lực tăng gấp đôi của Gremlin nung chảy tái đông đặc.\n\n12/11: Yêu cầu ngăn chặn ma lực chảy ngược từ Giáo sư Ohinata\n\n13/11: Báo cáo đạt được mục tiêu ngăn chặn ma lực chảy ngược"
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "11/14頃　魔法大学にて使用されていた杖のリコール回収騒ぎ\n\n11/20　魔法大学に改良魔法杖が返送される\n\n11/21　半田作之助、グレムリン工学教授に内定\n\n2027    4/4　半田教授、グレムリン工学教授に就任。\n\n一般魔法杖製造全工程研究の完成",
+      "vi_text": "Khoảng 14/11: Sự kiện thu hồi sửa chữa hàng loạt trượng phép đang được sử dụng tại Đại học Ma pháp\n\n20/11: Trượng phép cải tiến được gửi trả về Đại học Ma pháp\n\n21/11: Handa Sakunosuke được chọn làm Giáo sư Công nghệ Gremlin\n\n2027 4/4: Giáo sư Handa nhậm chức Giáo sư Công nghệ Gremlin.\n\nHoàn thành nghiên cứu toàn bộ quy trình chế tạo trượng phép phổ thông"
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "一般魔法杖の生産始まる。以後、増産\n\n地獄の魔女の封印が解かれる\n\n9/8　地獄の魔女と大利が遭遇。魔石魔法杖を贈る事を約束する\n\n9/23　メビウス連環錫杖ハリティ完成。地獄の魔女へ贈る。魔女は旅立つ。\n\n10/10　大怪獣解凍完了。羽村市完全開放。",
+      "vi_text": "Bắt đầu sản xuất trượng phép phổ thông. Về sau, tăng sản lượng\n\nPhong ấn của Địa Ngục Phù Thủy được giải trừ\n\n8/9: Địa Ngục Phù Thủy và Oori chạm mặt. Hứa sẽ tặng một cây trượng ma thạch\n\n23/9: Hoàn thành Tích Trượng Liên Hoàn Mobius Hariti. Tặng cho Địa Ngục Phù Thủy. Phù thủy lên đường du hành.\n\n10/10: Hoàn tất rã đông đại quái thú. Thành phố Hamura được giải phóng hoàn toàn."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "10/12　巨大グレムリンが大利に渡される\n\n11/5　儀式魔法十三祭具の完成。\n\n12/20　港区奪還作戦開始\n\n12/25　クリスマス。港区壊滅から二年と八カ月後、奪還成功。\n\n2028　1/5　未来視による感染症流行警告",
+      "vi_text": "12/10: Gremlin khổng lồ được giao cho Oori\n\n5/11: Hoàn thành Mười ba tế cụ nghi thức ma pháp.\n\n20/12: Bắt đầu chiến dịch tái chiếm quận Minato\n\n25/12: Giáng sinh. Sau hai năm tám tháng kể từ khi quận Minato bị hủy diệt, tái chiếm thành công.\n\n2028 5/1: Cảnh báo dịch bệnh truyền nhiễm bùng phát từ Tiên Tri"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "2/5～2/7　キノコパンデミック隆盛\n\n2/8　朝、大利が花の魔女の元へ向かう。\n\n夕、大利が特効薬を文京区役所へ届ける\n\n夜、青梅で看病開始\n\n2/16　青の魔女完治（走り回れるようになる）",
+      "vi_text": "5/2 - 7/2: Đại dịch nấm bùng phát mạnh\n\n8/2: Sáng, Oori lên đường đến chỗ Hoa Phù Thủy.\n\nChiều, Oori mang thuốc đặc trị đến Tòa thị chính quận Bunkyo\n\nTối, bắt đầu chăm bệnh ở Ome\n\n16/2: Lam Phù Thủy khỏi hẳn (đã có thể chạy nhảy khắp nơi)"
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "2/17　目玉の魔女の顛末報告を、青の魔女を通して大利が聞く。\n\n3/20　アミュレットの個人研究完了。大学への研究引継ぎ。\n\n大利は星型、青の魔女は六花結晶型のアミュレットを装備。\n\n4/4　グレムリン災害から４年\n\n4/5　東北狩猟組合から東京へ大狼が災害派遣されてくる。",
+      "vi_text": "17/2: Oori nghe báo cáo đầu đuôi về Mục Ngọc Phù Thủy thông qua Lam Phù Thủy.\n\n20/3: Hoàn thành nghiên cứu cá nhân về bùa hộ mệnh. Chuyển giao nghiên cứu cho trường đại học.\n\nOori trang bị bùa hộ mệnh hình ngôi sao, còn Lam Phù Thủy trang bị loại tinh thể tuyết sáu cánh.\n\n4/4: 4 năm kể từ thảm họa Gremlin\n\n5/4: Okyaku được phái từ Hiệp hội Thợ săn Tohoku đến Tokyo để hỗ trợ khắc phục thảm họa."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "4/9　火守乃杖完成、継火の魔女封印\n\n4/23　火継の魔女から大利への手紙\n\n5/1　閑話「闇商人、0933を語る」時間軸。火継魔女杖の盗難・返却。\n\n5/7　田植えと火蜥蜴の発見\n\n6/5　北海道魔獣農場の災害復興支援到着",
+      "vi_text": "9/4: Hoàn thành Hỏa Thủ Nãi Trượng, phong ấn Kế Hỏa Phù Thủy\n\n23/4: Thư của Truyền Hỏa Phù Thủy gửi cho Oori\n\n1/5: Mốc thời gian của ngoại truyện \"Thương nhân chợ đen kể về 0933\". Trộm cắp và trả lại trượng của Truyền Hỏa Phù Thủy.\n\n7/5: Cấy lúa và phát hiện kỳ giông lửa\n\n5/6: Hỗ trợ phục hồi thảm họa từ Nông trại Ma thú Hokkaido được chuyển đến"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "6/9　大利の手元に魔獣飼育手引書が届く\n\n6/12　大利が左手甲に火蜥蜴グレムリンを埋め込む。魔力保有量減少開始\n\n6/19　大利に火蜥蜴グレムリンが定着。魔力保有量減少終了\n\n8/22　火蜥蜴調教完了。三匹の火蜥蜴は反射炉に住んでいる。\n\n9/1　オコジョ―人間変身を安定させた大日向教授が奥多摩を訪問。",
+      "vi_text": "9/6: Sổ tay chăn nuôi ma thú đến tay Oori\n\n12/6: Oori cấy Gremlin kỳ giông lửa vào mu bàn tay trái. Lượng ma lực sở hữu bắt đầu giảm\n\n19/6: Gremlin kỳ giông lửa bám rễ ổn định trên người Oori. Lượng ma lực sở hữu ngừng giảm\n\n22/8: Hoàn tất thuần hóa kỳ giông lửa. Ba con kỳ giông lửa sống trong lò phản xạ.\n\n1/9: Giáo sư Ohinata, người đã ổn định việc biến hình giữa chồn tuyết và người, đến thăm Okutama."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "無名叙事詩仮説について大利が知る。\n\n9/28　新通貨原型製作\n\n10/12　銃杖「巨神殺し」製造、発送\n\n11/20　ダイダラボッチ討伐戦\n\n11/23　大利の元にダイダラボッチのグレムリンが届く",
+      "vi_text": "Oori biết đến giả thuyết Sử thi Vô danh.\n\n28/9: Chế tạo nguyên mẫu tiền tệ mới\n\n12/10: Chế tạo và gửi đi súng trượng \"Diệt Cự Thần\"\n\n20/11: Trận chiến thảo phạt Daidarabotchi\n\n23/11: Gremlin của Daidarabotchi được gửi đến chỗ Oori"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "管楽儀式魔法七祭具＆火蜥蜴ランプインテリア作成\n\n12/2　構造色グレムリン１号製作\n\n2029    1/25 　200,300,400,500nmの20cm長融解再凝固構造色グレムリン完成\n\n2/1　400nm構造色グレムリン1mmの魔力を１賢視＝１Kと定められる。\n\n3/3　大利、盲腸で緊急手術",
+      "vi_text": "Chế tạo bảy tế cụ nghi thức ma pháp nhạc khí và đèn trang trí kỳ giông lửa\n\n2/12: Chế tạo Gremlin màu cấu trúc số 1\n\n2029 25/1: Hoàn thành các thanh Gremlin màu cấu trúc nung chảy tái đông đặc dài 20cm với các bước sóng 200, 300, 400, 500nm\n\n1/2: Lượng ma lực làm đổi màu 1mm trên Gremlin màu cấu trúc 400nm được quy định là 1 Kenshi = 1K.\n\n3/3: Oori phẫu thuật khẩn cấp vì viêm ruột thừa"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "3/8　退院。大利は自宅療養のため面会謝絶を宣言\n\n4/4　６年制の小学校教育を義務教育として再開\n\n4/20　花の魔女の子株、フヨウが奥多摩にやってくる\n\n5/11　フヨウが山葵、椎茸、山菜などの栽培採取を任される\n\n5/15　キュアノス盗難警告。10月頃からの甲類魔物「渡り」を予知",
+      "vi_text": "8/3: Xuất viện. Oori tuyên bố từ chối tiếp khách để dưỡng bệnh tại nhà\n\n4/4: Khôi phục chương trình giáo dục tiểu học hệ 6 năm như giáo dục bắt buộc\n\n20/4: Mầm non của Hoa Phù Thủy, Fuyou, đến Okutama\n\n11/5: Fuyou được giao nhiệm vụ trồng trọt và thu hái mù tạt wasabi, nấm hương, rau rừng, v.v.\n\n15/5: Cảnh báo trộm Kyanos. Dự báo trước \"đợt di cư\" của ma vật hạng Giáp từ khoảng tháng 10"
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "5/20　朝、非常事態宣言発令。\n\n荒瀧組襲撃。\n\n文京区役所、魔法大学、調布陥落。\n\n蜘蛛の魔女と大利が出会う。\n\n日没前、荒瀧組全滅",
+      "vi_text": "20/5: Sáng, ban bố tình trạng khẩn cấp.\n\nBăng Arataki tập kích.\n\nTòa thị chính quận Bunkyo, Đại học Ma pháp, Chofu thất thủ.\n\nTri Chu Phù Thủy và Oori gặp nhau.\n\nTrước khi mặt trời lặn, Băng Arataki bị tiêu diệt hoàn toàn"
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "5/24　大利のもとに七つの魔石が届く\n\n6/24　琵琶湖協定へ４層・逆流防止・魔力測定の杖を三本発送\n\n青の魔女が魔法大学に300ｍの氷の塔を建て、移住\n\n7/20　目玉、未来視、夜、煙草の杖を全て製作完了\n\n7/28　変異学科が魔力鍛錬法を発見、発表",
+      "vi_text": "24/5: Bảy viên ma thạch được gửi đến chỗ Oori\n\n24/6: Gửi đi ba cây trượng 4 tầng, chống ma lực chảy ngược và đo ma lực đến Hiệp ước Hồ Biwa\n\nLam Phù Thủy dựng một tòa tháp băng cao 300m tại Đại học Ma pháp và chuyển đến ở tại đó\n\n20/7: Chế tạo hoàn tất toàn bộ các cây trượng của Mục Ngọc, Tiên Tri, Dạ và Yên Thảo phù thủy\n\n28/7: Khoa Biến dị phát hiện và công bố phương pháp rèn luyện ma lực"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "8/14　大利が賢者の杖を青の魔女に贈る\n\n8/15　大利と青の魔女の奥多摩水遊び\n\n9/23　大利による黒グレムリン鑑定\n\n10/2　魔物の「渡り」が始まる。饕餮が中国大陸から日本上空を通過し東へ\n\n10/30　「渡り」終了。クヴァント式魔法圧縮円環プロトタイプが作られる",
+      "vi_text": "14/8: Oori tặng Trượng Hiền Giả cho Lam Phù Thủy\n\n15/8: Buổi chơi sông ở Okutama của Oori và Lam Phù Thủy\n\n23/9: Oori giám định Gremlin đen\n\n2/10: \"Đợt di cư\" của ma vật bắt đầu. Thao Thiết từ lục địa Trung Quốc bay qua không phận Nhật Bản về hướng đông\n\n30/10: \"Đợt di cư\" kết thúc. Tạo ra nguyên mẫu vòng nén ma pháp kiểu Quant"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "11/16　キュアノスのアップグレード\n\n2030　1/1　クヴァント式魔法圧縮円環の正式発表、販売。\n\n1/6　閑話「最弱魔力」最終シーン時間軸\n\n2/6　黒船来航\n\n2/9　日米会談を終えたヒヨリ＆オコジョの奥多摩訪問報告",
+      "vi_text": "16/11: Nâng cấp Kyanos\n\n2030 1/1: Chính thức công bố và mở bán vòng nén ma pháp kiểu Quant.\n\n6/1: Mốc thời gian của phân cảnh cuối cùng trong ngoại truyện \"Ma lực yếu nhất\"\n\n6/2: Tàu Đen cập cảng\n\n9/2: Báo cáo chuyến thăm Okutama của Hiyori và Chồn Tuyết sau khi kết thúc hội đàm Nhật - Mỹ"
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "2/21　ツバキ反射炉、モクタン釜戸、セキタン小型炉へ住み分け\n\n2/23　アメリカ発注品納品、黒船出航。蜘蛛の魔女が奥多摩に到着。\n\n3/17　蜘蛛の魔女の疑似餌を青の魔女の姿に彫刻\n\n4/17　スクロールの発明\n\n6/20　人魚の魔女が奥多摩に打ち上げられる",
+      "vi_text": "21/2: Phân chia chỗ ở: Tsubaki ở lò phản xạ, Mokutan ở bếp lò, Sekitan ở lò nhỏ\n\n23/2: Bàn giao đơn hàng của Mỹ, Tàu Đen nhổ neo. Tri Chu Phù Thủy đến Okutama.\n\n17/3: Điêu khắc mồi nhử của Tri Chu Phù Thủy theo hình dáng Lam Phù Thủy\n\n17/4: Phát minh ra cuộn phép\n\n20/6: Nhân Ngư Phù Thủy dạt vào Okutama"
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "6/29　魔王討伐終了\n\n7/2　青の魔女とオコジョが奥多摩に帰還\n\n8/8　大日向教授の意見をもらい、キュアノスにセキュリティを追加。\n\n8/9　魔王素材搬入。魔王グレムリンのリバースエンジニアリング開始\n\n8/12　魔王グレムリン分解進捗1%",
+      "vi_text": "29/6: Kết thúc thảo phạt Ma Vương\n\n2/7: Lam Phù Thủy và Chồn Tuyết trở về Okutama\n\n8/8: Nhận ý kiến từ Giáo sư Ohinata và bổ sung cơ chế bảo mật cho Kyanos.\n\n9/8: Nhận nguyên liệu Ma Vương. Bắt đầu áp dụng kỹ thuật đảo ngược lên Gremlin Ma Vương\n\n12/8: Tiến độ tháo dỡ Gremlin Ma Vương đạt 1%"
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "9/15　魔王グレムリン分解進捗8％。モクタンが喋る\n\n10/10　未来視が引退を決意する\n\n10/11　魔王グレムリン分解進捗17%。未来視の奥多摩移住打診＆却下\n\n10/18　魔王グレムリン16000パーツ試験完了\n\n12/22　試作魔法杖レフィクル御披露目",
+      "vi_text": "15/9: Tiến độ tháo dỡ Gremlin Ma Vương đạt 8%. Mokutan biết nói\n\n10/10: Tiên Tri quyết định nghỉ hưu\n\n11/10: Tiến độ tháo dỡ Gremlin Ma Vương đạt 17%. Đề xuất và bác bỏ việc Tiên Tri chuyển đến Okutama sinh sống\n\n18/10: Hoàn thành thử nghiệm 16.000 linh kiện của Gremlin Ma Vương\n\n22/12: Ra mắt Trượng Ma Vương Thử Nghiệm Reficul"
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "12/25　東京降誕祭クリスマス地震\n\n2031　1/30　奥多摩復旧完了。泉守魔法の空振りチェック\n\n2/20　大利の恋愛相談\n\n4/8　未来視引退\n\n4/13　キュアノス改良。大利＆青の六周年記念日。",
+      "vi_text": "25/12: Trận động đất tại Lễ Giáng sinh Tokyo\n\n2031 30/1: Hoàn tất phục hồi Okutama. Kiểm tra các ma pháp về suối không có tác dụng\n\n20/2: Tư vấn tình cảm của Oori\n\n8/4: Tiên Tri nghỉ hưu\n\n13/4: Cải tiến Kyanos. Kỷ niệm 6 năm ngày gặp gỡ của Oori và Lam."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "4/22　新月。入間復活\n\n5/21　新月。ゾンビパニック。入間完全消滅。大利死亡。\n\n――――――――――【勢力：生存圏】――――――――――\n\n【東京魔女集会（日本）】\n\n東京都内のうち、ある程度の区域を統治する日本最大の生存者コミュニティ。",
+      "vi_text": "22/4: Trăng non. Iruma hồi sinh\n\n21/5: Trăng non. Cuộc khủng hoảng zombie. Iruma bị tiêu diệt hoàn toàn. Oori tử vong.\n\n----------【Thế lực: Vùng sinh tồn】----------\n\n【Hội Đồng Phù Thủy Tokyo (Nhật Bản)】\n\nCộng đồng người sống sót lớn nhất Nhật Bản, cai quản một phần khu vực trong nội đô Tokyo."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "人口220万人。魔法杖を中心とする魔法技術が特徴。\n\n挿絵(IMG add on after)\n\n構成員は以下。\n\n入間の魔法使い（入間、完全消滅）傀儡魔法\n\n吸血の魔法使い（港区、死亡）吸血魔法",
+      "vi_text": "Dân số 2,2 triệu người. Đặc trưng là kỹ thuật ma pháp lấy trượng phép làm trung tâm.\n\n(Note: hình minh họa thêm vào sau)\n\nCác thành viên như sau.\n\nPháp sư vùng Iruma (Iruma, đã bị tiêu diệt hoàn toàn) Ma pháp khiển rối\n\nHấp Huyết Pháp Sư (Quận Minato, tử vong) Ma pháp hút máu"
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "鴉の魔法使い（立川、死亡）召喚魔法\n\n流星の魔法使い（渋谷、死亡）\n\n板橋の魔女（板橋、死亡）\n\n江戸川の魔女（江戸川、死亡）賢者魔法\n\n墨田の魔女（墨田、死亡）封印魔法",
+      "vi_text": "Quạ Pháp Sư (Tachikawa, tử vong) Ma pháp triệu hồi\n\nLưu Tinh Pháp Sư (Shibuya, tử vong)\n\nPhù thủy xứ Itabashi (Itabashi, tử vong)\n\nPhù thủy xứ Edogawa (Edogawa, tử vong) Ma pháp Hiền Giả\n\nPhù thủy xứ Sumida (Sumida, tử vong) Ma pháp phong ấn"
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291
+      ],
+      "jp_text": "八王子の魔女（八王子東部、死亡）鎖魔法\n\n世田谷の魔女（世田谷・狛江、死亡）\n\nゾンビの魔女（府中・国立・国分寺、死亡）ゾンビ魔法\n\n荒川の魔法使い（荒川、地元へ戻った）魔剣魔法\n\n未来視の魔法使い（文京、引退）未来視魔法",
+      "vi_text": "Phù thủy xứ Hachioji (Phía đông Hachioji, tử vong) Ma pháp xiềng xích\n\nPhù thủy xứ Setagaya (Setagaya - Komae, tử vong)\n\nCương Thi Phù Thủy (Fuchu - Kunitachi - Kokubunji, tử vong) Ma pháp zombie\n\nPháp sư vùng Arakawa (Arakawa, đã trở về quê nhà) Ma pháp ma kiếm\n\nTiên Tri Pháp Sư (Bunkyo, nghỉ hưu) Ma pháp tiên tri"
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 293,
+      "vi_end_line": 301,
+      "vi_paragraph_start_lines": [
+        293,
+        295,
+        297,
+        299,
+        301
+      ],
+      "jp_text": "地獄の魔女（足立、放浪中）地獄魔法\n\n継火の魔女（品川、封印中）焔魔法\n\n火継の魔女（品川）\n\n青の魔女（奥多摩、青梅、文京）凍結魔法\n\n蜘蛛の魔女（練馬）蜘蛛魔法（仮）",
+      "vi_text": "Địa Ngục Phù Thủy (Adachi, đang lang thang) Ma pháp địa ngục\n\nKế Hỏa Phù Thủy (Shinagawa, đang bị phong ấn) Hỏa diễm ma pháp\n\nTruyền Hỏa Phù Thủy (Shinagawa)\n\nLam Phù Thủy (Okutama, Ome, Bunkyo) Ma pháp đóng băng\n\nTri Chu Phù Thủy (Nerima) Ma pháp nhện (tạm gọi)"
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 303,
+      "vi_end_line": 311,
+      "vi_paragraph_start_lines": [
+        303,
+        305,
+        307,
+        309,
+        311
+      ],
+      "jp_text": "北の魔女（北）射撃魔法\n\n人魚の魔女（江東・中央）\n\n花の魔女（荒川・台東）植物魔法\n\n目玉の魔女（豊島、中野、目黒、渋谷、新宿、千代田）目玉魔法\n\nさざれ石の魔女（杉並）さざれ石魔法",
+      "vi_text": "Phù Thủy Phương Bắc (Kita) Ma pháp xạ kích\n\nNhân Ngư Phù Thủy (Koto - Chuo)\n\nHoa Phù Thủy (Arakawa - Taito) Ma pháp thực vật\n\nMục Ngọc Phù Thủy (Toshima, Nakano, Meguro, Shibuya, Shinjuku, Chiyoda) Ma pháp nhãn cầu\n\nTế Thạch Phù Thủy (Suginami) Ma pháp đá"
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 313,
+      "vi_end_line": 321,
+      "vi_paragraph_start_lines": [
+        313,
+        315,
+        317,
+        319,
+        321
+      ],
+      "jp_text": "竜の魔女（武蔵村山・東大和・東村山）変身魔法\n\n夜の魔女（清瀬・東久留米）夜魔法\n\n調布の魔女（調布）\n\n三鷹の魔女（小金井・三鷹・武蔵野）\n\n煙草の魔女（瑞穂・羽村）館主魔法",
+      "vi_text": "Long Phù Thủy (Musashimurayama - Higashiyamato - Higashimurayama) Ma pháp biến hình\n\nDạ Phù Thủy (Kiyose - Higashikurume) Ma pháp màn đêm\n\nPhù thủy xứ Chofu (Chofu)\n\nPhù thủy xứ Mitaka (Koganei - Mitaka - Musashino)\n\nYên Thảo Phù Thủy (Mizuho - Hamura) Ma pháp kiểm soát"
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 323,
+      "vi_end_line": 331,
+      "vi_paragraph_start_lines": [
+        323,
+        325,
+        327,
+        329,
+        331
+      ],
+      "jp_text": "非加盟\n\n小金井の魔女（小金井、死亡）悪魔魔法\n\n葛飾の魔法使い（葛飾、死亡）\n\n【北海道魔獣農場（日本）】\n\n札幌都市部から石狩湾岸、石狩平野にかけてを統治する生存者コミュニティ。",
+      "vi_text": "Không gia nhập\n\nPhù thủy xứ Koganei (Koganei, tử vong) Ma pháp ác ma\n\nPháp sư vùng Katsushika (Katsushika, tử vong)\n\n【Nông trại Ma thú Hokkaido (Nhật Bản)】\n\nCộng đồng người sống sót cai quản từ khu đô thị Sapporo đến bờ vịnh Ishikari và đồng bằng Ishikari."
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 333,
+      "vi_end_line": 341,
+      "vi_paragraph_start_lines": [
+        333,
+        335,
+        337,
+        339,
+        341
+      ],
+      "jp_text": "人口40万人。魔獣技術が特徴。\n\n魔法使い三名以上と、魔女一名以上が所属。\n\n山熊（甲２類魔物）が使役されており、生存圏防衛におおいに役立っている。\n\n【東北狩猟組合（日本）】\n\n仙台市を拠点とする生存者コミュニティ。",
+      "vi_text": "Dân số 400.000 người. Đặc trưng là kỹ thuật ma thú.\n\nCó từ ba pháp sư trở lên và từ một phù thủy trở lên trực thuộc.\n\nSơn Hùng (ma vật hạng Giáp 2) được sai khiến và đóng góp rất lớn vào việc phòng vệ vùng sinh tồn.\n\n【Hiệp hội Thợ săn Tohoku (Nhật Bản)】\n\nCộng đồng người sống sót đặt căn cứ tại thành phố Sendai."
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 343,
+      "vi_end_line": 351,
+      "vi_paragraph_start_lines": [
+        343,
+        345,
+        347,
+        349,
+        351
+      ],
+      "jp_text": "人口20万人。狩猟技術が特徴。\n\n構成員は以下。\n\n大狼オキャク、狼魔法\n\n大熊イタズ、神鳴魔法\n\n氈鹿アオケラ、風魔法",
+      "vi_text": "Dân số 200.000 người. Đặc trưng là kỹ thuật săn bắn.\n\nCác thành viên như sau.\n\nOkyaku, Ma pháp sói\n\nItazu, Ma pháp sấm sét\n\nKamoshika Aokera, Ma pháp gió"
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 353,
+      "vi_end_line": 361,
+      "vi_paragraph_start_lines": [
+        353,
+        355,
+        357,
+        359,
+        361
+      ],
+      "jp_text": "？？？、光魔法\n\n兎イツワラ、補助魔法\n\n（独立）村雲雁弥、狩人魔法\n\n【琵琶湖協定（日本）】\n\n琵琶湖沿岸を統治する生存者コミュニティ。",
+      "vi_text": "???, Ma pháp ánh sáng\n\nUsagi Itsuwara, Ma pháp hỗ trợ\n\n(Độc lập) Murakumo Kariya, Ma pháp thợ săn\n\n【Hiệp ước Hồ Biwa (Nhật Bản)】\n\nCộng đồng người sống sót cai quản vùng ven hồ Biwa."
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 363,
+      "vi_end_line": 371,
+      "vi_paragraph_start_lines": [
+        363,
+        365,
+        367,
+        369,
+        371
+      ],
+      "jp_text": "タカ派とハト派の対立構造がある。魔法植物由来の製薬が特徴。\n\n【福岡（日本）】\n\n福岡市の生存者コミュニティ。\n\n旧・荒瀧組支配領域。人口４万人（全盛期40万人）。\n\n沖縄出身魔女一名、魔法使い二名の合計三名が統治している。",
+      "vi_text": "Có cấu trúc đối lập giữa phe diều hâu và phe bồ câu. Đặc trưng là bào chế dược phẩm có nguồn gốc từ thực vật ma pháp.\n\n【Fukuoka (Nhật Bản)】\n\nCộng đồng người sống sót tại thành phố Fukuoka.\n\nĐịa bàn cai quản cũ của Băng Arataki. Dân số 40.000 người (thời kỳ đỉnh cao là 400.000 người).\n\nDo tổng cộng ba người gồm một phù thủy xuất thân từ Okinawa và hai pháp sư cai quản."
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 373,
+      "vi_end_line": 381,
+      "vi_paragraph_start_lines": [
+        373,
+        375,
+        377,
+        379,
+        381
+      ],
+      "jp_text": "【日本の小コミュニティ】\n\n人口100～１万程度の小コミュニティが点在する。超越者は各０～２名程度。大抵は最寄りの大規模生存者コミュニティと緩やかな繋がりがある。\n\n地形的に防衛が比較的容易、人間が縄張り内にいても気にしない強力な魔物のお膝元、食料生産の制約上土地を離れられない、などの理由により大規模コミュニティへの合流をしていない。\n\n【アメリカ合衆国】\n\nアメリカ大陸中央部、グレート・プレーンズからヒューストン（メキシコ湾岸）にかけてを中心に統治する生存者コミュニティ。統治者は大統領。",
+      "vi_text": "【Các cộng đồng nhỏ của Nhật Bản】\n\nCác cộng đồng nhỏ với dân số khoảng 100 - 10.000 người nằm rải rác. Mỗi nơi có khoảng 0 - 2 người siêu việt. Phần lớn đều có mối liên kết lỏng lẻo với cộng đồng người sống sót quy mô lớn gần nhất.\n\nNhững nơi này không sáp nhập vào các cộng đồng quy mô lớn vì nhiều lý do như: địa hình tương đối dễ phòng thủ, nằm ngay sát bên một ma vật hùng mạnh không bận tâm dù con người sống trong lãnh địa của nó, hoặc bị ràng buộc về sản xuất lương thực nên không thể rời bỏ đất đai.\n\n【Hợp chủng quốc Hoa Kỳ】\n\nCộng đồng người sống sót cai quản khu vực trung tâm lục địa Bắc Mỹ, tập trung từ đồng bằng Great Plains đến Houston (bờ vịnh Mexico). Người đứng đầu là Tổng thống."
+    },
+    {
+      "block_id": 39,
+      "vi_start_line": 383,
+      "vi_end_line": 391,
+      "vi_paragraph_start_lines": [
+        383,
+        385,
+        387,
+        389,
+        391
+      ],
+      "jp_text": "勇者コンラッド・ウィリアムズ、グレン・グレイリングが所属。\n\n人口350万人（全盛期450万人）、超越者30名（全盛期88名）\n\n【キューバ】\n\nキューバの生存者コミュニティ。\n\n人口40万人。超越者は６名以上。",
+      "vi_text": "Có dũng giả Conrad Williams và Glenn Grayling trực thuộc.\n\nDân số 3,5 triệu người (thời kỳ đỉnh cao 4,5 triệu người), có 30 người siêu việt (thời kỳ đỉnh cao 88 người)\n\n【Cuba】\n\nCộng đồng người sống sót tại Cuba.\n\nDân số 400.000 người. Có từ 6 người siêu việt trở lên."
+    },
+    {
+      "block_id": 40,
+      "vi_start_line": 393,
+      "vi_end_line": 401,
+      "vi_paragraph_start_lines": [
+        393,
+        395,
+        397,
+        399,
+        401
+      ],
+      "jp_text": "【寧波石窟群】\n\n中国浙江省にある人口8000人の山中都市。超越者は含まないが、饕餮蔓延の中の生き残りであり、保有魔力量平均値が高く、ほぼ全員魔法を習得していて、戦闘が可能。親米。\n\n【ムンバイ（インド）】\n\nインドのムンバイにある生存者コミュニティ。旧体制派と新体制派がある。\n\n人口150万人。超越者は20名以上。魔物食文化が発展している。新体制派は親米。",
+      "vi_text": "【Quần thể hang đá Ninh Ba】\n\nThành phố trong núi có dân số 8.000 người nằm ở tỉnh Chiết Giang, Trung Quốc. Không có người siêu việt, nhưng là những người sống sót giữa lúc Thao Thiết hoành hành, lượng ma lực sở hữu trung bình cao, hầu như toàn bộ đều đã học được ma pháp và có khả năng chiến đấu. Thân Mỹ.\n\n【Mumbai (Ấn Độ)】\n\nCộng đồng người sống sót tại Mumbai, Ấn Độ. Có phe chế độ cũ và phe chế độ mới.\n\nDân số 1,5 triệu người. Có từ 20 người siêu việt trở lên. Văn hóa ẩm thực thịt ma vật rất phát triển. Phe chế độ mới thân Mỹ."
+    },
+    {
+      "block_id": 41,
+      "vi_start_line": 403,
+      "vi_end_line": 411,
+      "vi_paragraph_start_lines": [
+        403,
+        405,
+        407,
+        409,
+        411
+      ],
+      "jp_text": "【エジプト】\n\n甲類魔物異常による大被害を受けた。再建中。\n\n【ギリシャ】\n\n甲類魔物異常以前にかなり多くの人が暮らしていた形跡がある。\n\n現在は無人。",
+      "vi_text": "【Ai Cập】\n\nChịu thiệt hại nặng nề do sự bất thường của ma vật hạng Giáp. Đang tái thiết.\n\n【Hy Lạp】\n\nCó dấu tích cho thấy từng có rất nhiều người sinh sống trước khi xảy ra sự bất thường của ma vật hạng Giáp.\n\nHiện tại không có người."
+    },
+    {
+      "block_id": 42,
+      "vi_start_line": 413,
+      "vi_end_line": 421,
+      "vi_paragraph_start_lines": [
+        413,
+        415,
+        417,
+        419,
+        421
+      ],
+      "jp_text": "【イギリス（アイルランド連合）】\n\nイギリス本土は壊滅。イギリス領北アイルランドとアイルランドが合併し、アイルランド島に生存者コミュニティを形成している。\n\n人口50万人、超越者８名以上。\n\n【バルセロナ】\n\nスペインの生存者コミュニティ。甲類魔物異常により壊滅的被害を受けた。",
+      "vi_text": "【Anh (Liên hiệp Ireland)】\n\nLục địa nước Anh đã bị tàn phá. Bắc Ireland thuộc Anh và Ireland sáp nhập với nhau, hình thành cộng đồng người sống sót trên đảo Ireland.\n\nDân số 500.000 người, có từ 8 người siêu việt trở lên.\n\n【Barcelona】\n\nCộng đồng người sống sót tại Tây Ban Nha. Chịu thiệt hại mang tính hủy diệt do sự bất thường của ma vật hạng Giáp."
+    },
+    {
+      "block_id": 43,
+      "vi_start_line": 423,
+      "vi_end_line": 431,
+      "vi_paragraph_start_lines": [
+        423,
+        425,
+        427,
+        429,
+        431
+      ],
+      "jp_text": "人口1000人（全盛期25万人）、超越者１名（全盛期６名）。\n\n魔獣使役が盛ん。\n\n【バチカン市国】\n\nバチカン市国を中心としたイタリアの生存者コミュニティ。統治者はローマ教皇。\n\n人口30万人、超越者五名以上。グレムリン災害最初期から治癒魔法があったため、他の地域では生存不可能だった人が非常に多く生き残っている。",
+      "vi_text": "Dân số 1.000 người (thời kỳ đỉnh cao 250.000 người), có 1 người siêu việt (thời kỳ đỉnh cao 6 người).\n\nViệc sai khiến ma thú rất thịnh hành.\n\n【Thành quốc Vatican】\n\nCộng đồng người sống sót tại Ý lấy Thành quốc Vatican làm trung tâm. Người đứng đầu là Giáo hoàng La Mã.\n\nDân số 300.000 người, có từ năm người siêu việt trở lên. Do có ma pháp trị liệu ngay từ thời kỳ đầu của thảm họa Gremlin, rất nhiều người đáng lẽ không thể sống sót ở các khu vực khác đã giữ được mạng sống."
+    },
+    {
+      "block_id": 44,
+      "vi_start_line": 433,
+      "vi_end_line": 441,
+      "vi_paragraph_start_lines": [
+        433,
+        435,
+        437,
+        439,
+        441
+      ],
+      "jp_text": "治癒魔法の使い手、聖女ルーシェが所属する。\n\n【ロシア、カナダ、アラスカの小コミュニティ】\n\n地獄の魔女の訪問を受けた人口100～1万程度の小コミュニティが点在する。\n\n全てのコミュニティで共通して豊穣魔法迂回詠唱、焔魔法基幹呪文、凍結魔法基幹呪文、射撃魔法基幹呪文が知られている。\n\n――――――――――【勢力：東京魔法大学】――――――――――",
+      "vi_text": "Có người sử dụng ma pháp trị liệu là Thánh nữ Rushe trực thuộc.\n\n【Các cộng đồng nhỏ ở Nga, Canada, Alaska】\n\nCác cộng đồng nhỏ với dân số khoảng 100 - 10.000 người từng được Địa Ngục Phù Thủy ghé thăm nằm rải rác.\n\nTất cả các cộng đồng đều biết chung các phép niệm chú đường vòng ma pháp phì nhiêu, thần chú then chốt của hỏa diễm ma pháp, thần chú then chốt của ma pháp đóng băng và thần chú then chốt của ma pháp xạ kích.\n\n----------【Thế lực: Đại Học Ma Pháp Tokyo】----------"
+    },
+    {
+      "block_id": 45,
+      "vi_start_line": 443,
+      "vi_end_line": 451,
+      "vi_paragraph_start_lines": [
+        443,
+        445,
+        447,
+        449,
+        451
+      ],
+      "jp_text": "学科名、教授名、必修科目、選択科目\n\n「研究」は科目として成立していないが研究が行われている内容\n\n・魔法言語学科（大日向慧教授、七瀬七海助教授）\n\n「魔法言語基礎学（必修）」\n\n「応用魔法言語学」",
+      "vi_text": "Tên khoa, tên giáo sư, môn bắt buộc, môn tự chọn\n\n\"Nghiên cứu\" là những nội dung không được xếp thành một môn học chính thức, nhưng đang được tiến hành nghiên cứu\n\n- Khoa Ngôn ngữ Ma pháp (Giáo sư Ohinata Kei, Phó giáo sư Nanase Nanami)\n\n\"Ngôn ngữ học ma pháp cơ sở (bắt buộc)\"\n\n\"Ngôn ngữ học ma pháp ứng dụng\""
+    },
+    {
+      "block_id": 46,
+      "vi_start_line": 453,
+      "vi_end_line": 461,
+      "vi_paragraph_start_lines": [
+        453,
+        455,
+        457,
+        459,
+        461
+      ],
+      "jp_text": "「魔法文字」\n\n「無名叙事詩」\n\n「魔物鳴声」\n\n「迂回詠唱」\n\n「儀式詠唱」",
+      "vi_text": "\"Ký tự ma pháp\"\n\n\"Sử thi Vô danh\"\n\n\"Tiếng kêu ma vật\"\n\n\"Niệm chú đường vòng\"\n\n\"Niệm chú nghi thức\""
+    },
+    {
+      "block_id": 47,
+      "vi_start_line": 463,
+      "vi_end_line": 471,
+      "vi_paragraph_start_lines": [
+        463,
+        465,
+        467,
+        469,
+        471
+      ],
+      "jp_text": "「研究（魔法言語文化など）」\n\n・グレムリン工学科（クヴァント教授、助教授不明）\n\n「グレムリン基礎学（必修）」\n\n「魔法杖加工」\n\n「融解再凝固」",
+      "vi_text": "\"Nghiên cứu (văn hóa ma pháp ngữ, v.v.)\"\n\n- Khoa Công nghệ Gremlin (Giáo sư Quant, chưa rõ phó giáo sư)\n\n\"Gremlin học cơ sở (bắt buộc)\"\n\n\"Gia công trượng phép\"\n\n\"Nung chảy tái đông đặc\""
+    },
+    {
+      "block_id": 48,
+      "vi_start_line": 473,
+      "vi_end_line": 481,
+      "vi_paragraph_start_lines": [
+        473,
+        475,
+        477,
+        479,
+        481
+      ],
+      "jp_text": "「アミュレット」\n\n「魔石」\n\n「材料工学（研磨剤、グレムリン刃工具など）」\n\n「先進技術（魔王グレムリン）」\n\n「研究（グレムリン回路、グレムリン動力、電気抽出、グレムリン遮断空間など）」",
+      "vi_text": "\"Bùa hộ mệnh\"\n\n\"Ma thạch\"\n\n\"Kỹ thuật vật liệu (bột mài, dụng cụ lưỡi cắt Gremlin, v.v.)\"\n\n\"Công nghệ tiên tiến (Gremlin Ma Vương)\"\n\n\"Nghiên cứu (mạch Gremlin, năng lượng Gremlin, chiết xuất điện, không gian cách ly Gremlin, v.v.)\""
+    },
+    {
+      "block_id": 49,
+      "vi_start_line": 483,
+      "vi_end_line": 491,
+      "vi_paragraph_start_lines": [
+        483,
+        485,
+        487,
+        489,
+        491
+      ],
+      "jp_text": "・魔物学科（仙堂教授、助教授不明）\n\n「魔物学基礎（必修）」\n\n「魔物分類（必修）」\n\n「分布生態調査」\n\n「解剖学」",
+      "vi_text": "- Khoa Ma vật (Giáo sư Sendo, chưa rõ phó giáo sư)\n\n\"Ma vật học cơ sở (bắt buộc)\"\n\n\"Phân loại ma vật (bắt buộc)\"\n\n\"Điều tra phân bố sinh thái\"\n\n\"Giải phẫu học\""
+    },
+    {
+      "block_id": 50,
+      "vi_start_line": 493,
+      "vi_end_line": 501,
+      "vi_paragraph_start_lines": [
+        493,
+        495,
+        497,
+        499,
+        501
+      ],
+      "jp_text": "「魔物素材」\n\n「飼育学」\n\n「研究（交雑種、資源利用など）」\n\n・変異学科（乾教授、助教授不明）\n\n「変異学基礎（必修）」",
+      "vi_text": "\"Nguyên liệu ma vật\"\n\n\"Chăn nuôi học\"\n\n\"Nghiên cứu (giống lai, tận dụng tài nguyên, v.v.)\"\n\n- Khoa Biến dị (Giáo sư Inui, chưa rõ phó giáo sư)\n\n\"Biến dị học cơ sở (bắt buộc)\""
+    },
+    {
+      "block_id": 51,
+      "vi_start_line": 503,
+      "vi_end_line": 511,
+      "vi_paragraph_start_lines": [
+        503,
+        505,
+        507,
+        509,
+        511
+      ],
+      "jp_text": "「超越者変異」\n\n「魔物変異」\n\n「融合変異」\n\n「魔力鍛錬法」\n\n「研究（無生物変異、部分変異、可逆的魔法変異（変身魔法）、魔力コントロールなど）」",
+      "vi_text": "\"Biến dị người siêu việt\"\n\n\"Biến dị ma vật\"\n\n\"Biến dị dung hợp\"\n\n\"Phương pháp rèn luyện ma lực\"\n\n\"Nghiên cứu (biến dị phi sinh vật, biến dị bộ phận, biến dị ma pháp có thể đảo ngược (ma pháp biến hình), kiểm soát ma lực, v.v.)\""
+    },
+    {
+      "block_id": 52,
+      "vi_start_line": 513,
+      "vi_end_line": 521,
+      "vi_paragraph_start_lines": [
+        513,
+        515,
+        517,
+        519,
+        521
+      ],
+      "jp_text": "・戦闘学科（教授不明）\n\n「魔法戦闘基礎（必修）」\n\n「集団戦（必修）」\n\n「特殊魔法具取扱」\n\n「前時代兵器運用」",
+      "vi_text": "- Khoa Chiến đấu (chưa rõ giáo sư)\n\n\"Chiến đấu ma pháp cơ sở (bắt buộc)\"\n\n\"Tác chiến tập thể (bắt buộc)\"\n\n\"Sử dụng ma cụ đặc thù\"\n\n\"Vận dụng vũ khí thời đại trước\""
+    },
+    {
+      "block_id": 53,
+      "vi_start_line": 523,
+      "vi_end_line": 531,
+      "vi_paragraph_start_lines": [
+        523,
+        525,
+        527,
+        529,
+        531
+      ],
+      "jp_text": "「隠密行動」\n\n「対人戦闘」\n\n「対魔物戦闘」\n\n「戦史」\n\n研究発展は主に戦史から各科目へフィードバックされる形で行われる。",
+      "vi_text": "\"Hành động ẩn mật\"\n\n\"Chiến đấu với người\"\n\n\"Chiến đấu với ma vật\"\n\n\"Lịch sử chiến tranh\"\n\nViệc phát triển nghiên cứu chủ yếu được thực hiện dưới hình thức phản hồi kinh nghiệm từ lịch sử chiến đấu về từng môn học."
+    },
+    {
+      "block_id": 54,
+      "vi_start_line": 533,
+      "vi_end_line": 541,
+      "vi_paragraph_start_lines": [
+        533,
+        535,
+        537,
+        539,
+        541
+      ],
+      "jp_text": "・魔法医学科（教授不明）\n\n「魔法医学基礎（必修）」\n\n「魔法疾患」\n\n「伝染病」\n\n「魔法薬学」",
+      "vi_text": "- Khoa Y học Ma pháp (chưa rõ giáo sư)\n\n\"Y học ma pháp cơ sở (bắt buộc)\"\n\n\"Bệnh lý ma pháp\"\n\n\"Bệnh truyền nhiễm\"\n\n\"Dược học ma pháp\""
+    },
+    {
+      "block_id": 55,
+      "vi_start_line": 543,
+      "vi_end_line": 551,
+      "vi_paragraph_start_lines": [
+        543,
+        545,
+        547,
+        549,
+        551
+      ],
+      "jp_text": "「研究（魔法的免疫など）」\n\n・一般教養科目（九十九沢教授、助教授不明）\n\n「新歴史（グレムリン災害後の歴史）」\n\n「シャンタク座流星群」\n\n「日本四大生存圏」",
+      "vi_text": "\"Nghiên cứu (miễn dịch ma pháp, v.v.)\"\n\n- Môn giáo dục đại cương (Giáo sư Tsukumozawa, chưa rõ phó giáo sư)\n\n\"Lịch sử mới (lịch sử sau Thảm họa Gremlin)\"\n\n\"Mưa sao băng chòm Shantak\"\n\n\"Bốn vùng sinh tồn chính Nhật Bản\""
+    },
+    {
+      "block_id": 56,
+      "vi_start_line": 553,
+      "vi_end_line": 561,
+      "vi_paragraph_start_lines": [
+        553,
+        555,
+        557,
+        559,
+        561
+      ],
+      "jp_text": "「世界生存圏」\n\n「瞑想」\n\n・他\n\n購買部、食堂、事務局がある。\n\n――――――――――【勢力：東京の組織】――――――――――",
+      "vi_text": "\"Vùng sinh tồn thế giới\"\n\n\"Thiền định\"\n\n- Khác\n\nCó căng-tin, nhà ăn và văn phòng hành chính.\n\n----------【Thế lực: Các tổ chức tại Tokyo】----------"
+    },
+    {
+      "block_id": 57,
+      "vi_start_line": 563,
+      "vi_end_line": 571,
+      "vi_paragraph_start_lines": [
+        563,
+        565,
+        567,
+        569,
+        571
+      ],
+      "jp_text": "・奥多摩\n\n伝説的魔法杖職人、大利賢師……大氷河魔法により封印中。\n\n花の魔女の娘、フヨウ……迷いの霧と根による領土防衛中。\n\n火蜥蜴、ツバキ・モクタン・セキタン……大利が封印され寂しがっている。\n\n・品川金属加工工場",
+      "vi_text": "- Okutama\n\nThợ rèn trượng phép huyền thoại, Oori Kenshi... Đang bị phong ấn bởi ma pháp Đại Băng Hà.\n\nCon gái của Hoa Phù Thủy, Fuyou... Đang phòng vệ lãnh thổ bằng sương mù lạc lối và rễ cây.\n\nKỳ giông lửa, Tsubaki, Mokutan, Sekitan... Đang cảm thấy cô đơn vì Oori bị phong ấn.\n\n- Nhà máy gia công kim loại Shinagawa"
+    },
+    {
+      "block_id": 58,
+      "vi_start_line": 573,
+      "vi_end_line": 581,
+      "vi_paragraph_start_lines": [
+        573,
+        575,
+        577,
+        579,
+        581
+      ],
+      "jp_text": "0933をオーナーとし、潤沢な投資により日本一の設備と人員を備えている。\n\n通常の金属加工の他、魔法文字用の合金精製も行っている。\n\n金属を用いる魔法道具店の多くと提携している。\n\n・渡鴉\n\n女首領「白鴉」をトップに置き、杉並区に拠点を置く闇取引組織。東京最大のブラックマーケットの元締め。孤児院を経営している。任侠マフィア。",
+      "vi_text": "Do 0933 làm chủ sở hữu, nhờ nguồn đầu tư dồi dào nên có trang thiết bị và nhân sự đứng đầu Nhật Bản.\n\nNgoài gia công kim loại thông thường, nơi đây còn tinh luyện hợp kim dùng cho ký tự ma pháp.\n\nCó liên kết với nhiều cửa hàng ma cụ sử dụng kim loại.\n\n- Băng Watarikarasu\n\nTổ chức buôn lậu đặt căn cứ tại quận Suginami, đứng đầu là nữ thủ lĩnh \"Shirokarasu\". Đầu mối của khu chợ đen lớn nhất Tokyo. Đang điều hành một trại trẻ mồ côi. Là băng đảng mafia theo kiểu nghĩa hiệp."
+    },
+    {
+      "block_id": 59,
+      "vi_start_line": 583,
+      "vi_end_line": 591,
+      "vi_paragraph_start_lines": [
+        583,
+        585,
+        587,
+        589,
+        591
+      ],
+      "jp_text": "・東京魔法医院\n\n千代田区の大病院。東京において最も先進的な医療を行っている。\n\n・港区中央卸売市場\n\n鮮魚店、飲食店、魔法石店、魔物素材店、魔法杖店、魔獣店、アミュレット店などが軒を連ねる東京最大の交易市場。グレムリン問屋の「魔法石エビナ」がある。\n\n・魔法道具工房",
+      "vi_text": "- Bệnh viện Ma pháp Tokyo\n\nBệnh viện lớn tại quận Chiyoda. Đang thực hiện nền y tế tiên tiến nhất tại Tokyo.\n\n- Chợ đầu mối trung ương quận Minato\n\nKhu chợ giao thương lớn nhất Tokyo với hàng loạt tiệm cá tươi, quán ăn, tiệm ma thạch, tiệm nguyên liệu ma vật, tiệm trượng phép, tiệm ma thú, tiệm bùa hộ mệnh, v.v. san sát nhau. Có đại lý bán buôn Gremlin là \"Đá ma pháp Ebina\".\n\n- Xưởng ma cụ"
+    },
+    {
+      "block_id": 60,
+      "vi_start_line": 593,
+      "vi_end_line": 601,
+      "vi_paragraph_start_lines": [
+        593,
+        595,
+        597,
+        599,
+        601
+      ],
+      "jp_text": "赤水門工房……高級魔法杖メーカー\n\n浅草水車センター……量産魔法杖メーカー\n\nアトリエTODOROKI……アミュレットシェアNo1\n\n・北区警備隊\n\nマモノバサミや魔石杖などの特殊魔道具を使わない魔術師部隊の中では最大の戦闘力を誇る、東京屈指の警備隊。北区の魔女を強力にサポートする。",
+      "vi_text": "Xưởng Akasuimon... Hãng sản xuất trượng phép cao cấp\n\nAsakusa Suisha Center... Hãng sản xuất trượng phép đại trà\n\nAtelier TODOROKI... Thị phần bùa hộ mệnh số 1\n\n- Đội cảnh vệ quận Kita\n\nĐội cảnh vệ hàng đầu Tokyo, tự hào có sức chiến đấu lớn nhất trong số các đơn vị ma thuật sư không dùng ma cụ đặc thù như bẫy ma thú hay trượng ma thạch. Hỗ trợ đắc lực cho Phù Thủy Phương Bắc."
+    },
+    {
+      "block_id": 61,
+      "vi_start_line": 603,
+      "vi_end_line": 611,
+      "vi_paragraph_start_lines": [
+        603,
+        605,
+        607,
+        609,
+        611
+      ],
+      "jp_text": "・港区警備隊\n\n儀式魔法十三祭具を使い、東京タワーを起点に区内全域に呪殺魔法を飛ばす。\n\nまた、血杖ヴァンピール所持者が警邏を行う。\n\n――――――――――【魔力量】――――――――――\n\n１K……射撃魔法基幹呪文「撃てア゛―」",
+      "vi_text": "- Đội cảnh vệ quận Minato\n\nSử dụng mười ba tế cụ nghi thức ma pháp, lấy Tháp Tokyo làm điểm phát động để phóng ma pháp nguyền rủa ra toàn bộ phạm vi trong quận.\n\nNgoài ra, người sở hữu Huyết Trượng Vampir cũng tham gia thực hiện công tác tuần tra.\n\n----------【Lượng ma lực】----------\n\n1K... thần chú then chốt của ma pháp xạ kích \"Bắn đi (A-a-a)\""
+    },
+    {
+      "block_id": 62,
+      "vi_start_line": 613,
+      "vi_end_line": 621,
+      "vi_paragraph_start_lines": [
+        613,
+        615,
+        617,
+        619,
+        621
+      ],
+      "jp_text": "１K……一般人の保有魔力中央値\n\n１K……吸血の自己強化魔法\n\n１K……「豊穣魔法」\n\n2K……火魔法基幹呪文「焔よジン・ガ」\n\n4K……凍結魔法基幹呪文「凍れヴァアラー」",
+      "vi_text": "1K... Giá trị trung bình lượng ma lực sở hữu của người thường\n\n1K... Ma pháp tự cường hóa của Hấp Huyết\n\n1K... \"Ma pháp phì nhiêu\"\n\n2K... thần chú then chốt của hỏa ma pháp \"Hỡi ngọn lửa (Jin Ga)\"\n\n4K... thần chú then chốt của ma pháp đóng băng \"Đóng băng đi (Vaara)\""
+    },
+    {
+      "block_id": 63,
+      "vi_start_line": 623,
+      "vi_end_line": 631,
+      "vi_paragraph_start_lines": [
+        623,
+        625,
+        627,
+        629,
+        631
+      ],
+      "jp_text": "5K……東京魔法大学入学足切り基準\n\n7K……３拍動未来視魔法\n\n15K……氷槍魔法「凍る投げ槍ドゥ・ヴァアラー」\n\n17K……初歩治癒魔法\n\n50K……大利の魔力量（デフォルト値）",
+      "vi_text": "5K... Mức điểm sàn đầu vào Đại Học Ma Pháp Tokyo\n\n7K... Ma pháp tiên tri ba giây\n\n15K... Ma pháp thương băng \"Thương băng (Du Vaara)\"\n\n17K... Ma pháp trị liệu sơ cấp\n\n50K... Lượng ma lực của Oori (giá trị mặc định)"
+    },
+    {
+      "block_id": 64,
+      "vi_start_line": 633,
+      "vi_end_line": 641,
+      "vi_paragraph_start_lines": [
+        633,
+        635,
+        637,
+        639,
+        641
+      ],
+      "jp_text": "60K……「低位死者従属魔法」\n\n60K……「傀儡魔法」\n\n70K……「一日未来視魔法」\n\n80K……「人間変身魔法」\n\n80K……軽度治癒魔法。",
+      "vi_text": "60K... \"Ma pháp điều khiển xác chết bậc thấp\"\n\n60K... \"Ma pháp khiển rối\"\n\n70K... \"Ma pháp tiên tri một ngày\"\n\n80K... \"Ma pháp biến hình người\"\n\n80K... Ma pháp trị liệu mức độ nhẹ."
+    },
+    {
+      "block_id": 65,
+      "vi_start_line": 643,
+      "vi_end_line": 651,
+      "vi_paragraph_start_lines": [
+        643,
+        645,
+        647,
+        649,
+        651
+      ],
+      "jp_text": "85K……「欠陥オコジョ変身魔法（仮）」事故によるもの。再現性無し\n\n90K……「オコジョ変身魔法（仮）」\n\n100K……「竜変身魔法」\n\n120K……錬氷魔法\n\n120K……大日向教授の魔力量（デフォルト）",
+      "vi_text": "85K... \"Ma pháp biến hình chồn tuyết lỗi (tạm gọi)\" Do tai nạn mà có. Không có tính tái lập\n\n90K... \"Ma pháp biến hình chồn tuyết (tạm gọi)\"\n\n100K... \"Ma pháp hóa rồng\"\n\n120K... Ma pháp luyện băng\n\n120K... Lượng ma lực của Giáo sư Ohinata (mặc định)"
+    },
+    {
+      "block_id": 66,
+      "vi_start_line": 653,
+      "vi_end_line": 661,
+      "vi_paragraph_start_lines": [
+        653,
+        655,
+        657,
+        659,
+        661
+      ],
+      "jp_text": "200K……人類最高峰魔力量。大日向教授（父）、火継の魔女。\n\n700K……月齢未来視魔法\n\n800K……「ダウンバースト魔法」\n\n4000K……自己縮小変身魔法\n\n4200K……万能級治癒魔法",
+      "vi_text": "200K... Lượng ma lực đỉnh cao nhất nhân loại. Giáo sư Ohinata (cha), Truyền Hỏa Phù Thủy.\n\n700K... Ma pháp tiên tri một tháng\n\n800K... \"Ma pháp bùng nổ\"\n\n4000K... Ma pháp tự thu nhỏ\n\n4200K... Ma pháp trị liệu cấp vạn năng"
+    },
+    {
+      "block_id": 67,
+      "vi_start_line": 663,
+      "vi_end_line": 671,
+      "vi_paragraph_start_lines": [
+        663,
+        665,
+        667,
+        669,
+        671
+      ],
+      "jp_text": "4500K……三公転周期未来視魔法\n\n5100K……未来視の魔法使いの魔力量\n\n5800K……目玉の魔女の魔力量\n\n6000K……魔女・魔法使いの平均魔力量\n\n7000K……大氷河魔法",
+      "vi_text": "4500K... Ma pháp tiên tri ba chu kỳ quỹ đạo (3 năm)\n\n5100K... Lượng ma lực của Tiên Tri Pháp Sư\n\n5800K... Lượng ma lực của Mục Ngọc Phù Thủy\n\n6000K... Lượng ma lực trung bình của phù thủy và pháp sư\n\n7000K... Ma pháp Đại Băng Hà"
+    },
+    {
+      "block_id": 68,
+      "vi_start_line": 673,
+      "vi_end_line": 681,
+      "vi_paragraph_start_lines": [
+        673,
+        675,
+        677,
+        679,
+        681
+      ],
+      "jp_text": "9000K……竜の魔女の魔力量\n\n9000K……吸血の魔法使いの魔力量\n\n11000K……青の魔女の魔力量（鍛錬前）\n\n11500K……入間の魔法使いの魔力量（全盛期）\n\n――――――――――【魔法詠唱】――――――――――",
+      "vi_text": "9000K... Lượng ma lực của Long Phù Thủy\n\n9000K... Lượng ma lực của Hấp Huyết Pháp Sư\n\n11000K... Lượng ma lực của Lam Phù Thủy (trước khi rèn luyện)\n\n11500K... Lượng ma lực của Pháp sư vùng Iruma (thời kỳ đỉnh cao)\n\n----------【Niệm chú ma pháp】----------"
+    },
+    {
+      "block_id": 69,
+      "vi_start_line": 683,
+      "vi_end_line": 691,
+      "vi_paragraph_start_lines": [
+        683,
+        685,
+        687,
+        689,
+        691
+      ],
+      "jp_text": "不明、？、魔法語発音未記載あります。一部本編未出含む。\n\n凍結系・基幹魔法「凍れヴァアラー」\n\n凍結系・氷槍魔法「凍る投げ槍ドゥ・ヴァアラー」\n\n凍結系・三叉矛魔法「その槍はドゥ・×××氷とヴァアラー雪とヅァアラー悲哀でクンネィできていたシセルー」\n\n凍結系・錬氷術魔法「月影も××・涼風も全て××フィフィ・氷になればいいイィヴァアラー」",
+      "vi_text": "Những phần chưa rõ, dấu ?,  cách phát âm chưa được ghi nhận trong ma pháp ngữ. Bao gồm một phần chưa xuất hiện trong mạch chính.\n\nHệ đóng băng - Ma pháp then chốt \"Đóng băng đi (Vaara)\"\n\nHệ đóng băng - Ma pháp thương băng \"Thương băng (Du Vaara)\"\n\nHệ đóng băng - Ma pháp đinh ba \"Ngọn thương ấy (Du ×××) được tạo nên (Shiseru) từ băng (Vaara), tuyết (Dzaara) và nỗi bi ai (Kunnei)\"\n\nHệ đóng băng - Ma pháp luyện băng thuật \"Ánh trăng (××) lẫn gió mát (×× Fifi), tất cả hãy hóa thành băng (Iivaara)\""
+    },
+    {
+      "block_id": 70,
+      "vi_start_line": 693,
+      "vi_end_line": 701,
+      "vi_paragraph_start_lines": [
+        693,
+        695,
+        697,
+        699,
+        701
+      ],
+      "jp_text": "凍結系・ダウンバースト魔法「その魔物がマムギ×××吐いた・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァプ・ト、季節がマタ・一つ増えたギッタガィダ」\n\n凍結系・大氷河魔法「君よゼィ・、氷河にトリカ・沈めトールカ。永久凍土に眠れエ・ナシェカ・ヴァアラー」\n\n射撃系・基幹魔法「撃てア゛―」\n\n射撃系・光弾魔法「撃ち砕けダゥア゛―」\n\n未来視系・拍動予知魔法「不明」",
+      "vi_text": "Hệ đóng băng - Ma pháp bùng nổ \"Con ma vật ấy nhả ra (Mamugi ××× ×××), sắc trắng tinh khôi (Vaara) bao trùm khắp thế giới (Putorae Keyaabu-to), một mùa mới lại tăng thêm (Mata Gittagaida)\"\n\nHệ đóng băng - Ma pháp Đại Băng Hà \"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!\"\n\nHệ xạ kích - Ma pháp then chốt \"Bắn đi (A-a-a)\"\n\nHệ xạ kích - Ma pháp đạn sáng \"Bắn nát đi (Dau-a-a)\"\n\nHệ tiên tri - Ma pháp tiên tri một giây \"Chưa rõ\""
+    },
+    {
+      "block_id": 71,
+      "vi_start_line": 703,
+      "vi_end_line": 711,
+      "vi_paragraph_start_lines": [
+        703,
+        705,
+        707,
+        709,
+        711
+      ],
+      "jp_text": "未来視系・一日予知魔法「俺のザガァ゛今日はヌヲゥ終わるプオ。お前のンーロ明日にイュッン道標を×××クナック」\n\n未来視系・月齢予知魔法「教えてくれ×××クナック、来月もスパスハス・満月かトシャーチァ？」\n\n未来視系・公転周期予知魔法「不明」\n\n吸血系・自己強化魔法「沸き立て×××我が血潮××デーニッ」\n\n吸血系・復讐魔法「沸き立て×××我が血潮××デーニッ、我が怒り××ギュナ。貴様のハトバト血をデーニッ一滴残らずダワータグ絞り出し・ミミ゛ン、先祖へのラソテフ贖いと××リ×しようクワワ」",
+      "vi_text": "Hệ tiên tri - Ma pháp tiên tri một ngày \"Ngày hôm nay (Nuwo) Của ta (Zagaa) khép lại (Puo). Cho ngày mai (Iyun) của ngươi (Nro) một chỉ dẫn (××× Knack)\"\n\nHệ tiên tri - Ma pháp tiên tri một tháng \"Hãy chỉ cho ta (××× Kunak), liệu trăng tháng sau có tròn (Subasuhasu Toshaachia)?\"\n\nHệ tiên tri - Ma pháp tiên tri một năm \"Chưa rõ\"\n\nHệ hút máu - Ma pháp tự cường hóa \"Sục sôi đi (×××) dòng máu (××) của ta (Denitt)\"\n\nHệ hút máu - Ma pháp báo thù \"Sục sôi đi (×××) dòng máu (××) của ta (Denitt), cơn giận (××) của ta (Gyuna). Vắt kiệt (Mimin) máu (Denitt) của ngươi (Hatobato) không chừa một giọt (Dawatagu), đem làm (Kuwawa) vật chuộc tội (××ri×) trước tổ tiên (Rasotefu)\""
+    },
+    {
+      "block_id": 72,
+      "vi_start_line": 713,
+      "vi_end_line": 721,
+      "vi_paragraph_start_lines": [
+        713,
+        715,
+        717,
+        719,
+        721
+      ],
+      "jp_text": "植物系・豊穣魔法「結晶の季節グリスタ・が巡るヒァーズィ。幽界捕食者の×××××恵みあれウェウェント」\n\n変身系・人変身魔法「人カーマイならざるカパジャこの身なれどエンィエンシュォア・ウー、せめて×××・体だけでも×ダガド・人らしくミェ・カーマイ」\n\n変身系・竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア」\n\n変身系・自己縮小魔法「火山も×××××その星灯りにキァキヤ耐え兼ねてロヲウォリ、身を縮めエンィエンシュォアペギ大地に・チッーテ隠れたッピカ」\n\n目玉系・目玉の使い魔魔法「息子のヨモホ無事がロゲジュヤ分かるならタケタテェエ、この目をクンヌム・抉ってもいいワーア」",
+      "vi_text": "Hệ thực vật - Ma pháp phì nhiêu \"Mùa kết tinh luân chuyển (Grysta Hiazi). Nguyện ban ân huệ từ loài săn mồi cõi U Giới (××××× Wewento)\"\n\nHệ biến hình - Ma pháp biến hình người \"Dù thân xác này không phải con người (Kamai-Kapaja), nhưng ít nhất (En-en-shuoa U), dù chỉ là cơ thể này thôi (× Dagado), cũng xin được tựa như một con người (Mye-kamai).\"\n\nHệ biến hình - Ma pháp hóa rồng \"Bay trên trời (×××× ××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)\"\n\nHệ biến hình - Ma pháp tự thu nhỏ \"Cả núi lửa cũng (×××××) không chịu nổi ánh sao đó (Kyakya rowowori), co mình lại (Enyenshuoabegi) và trốn vào lòng đất (Chitte ppika).\"\n\nHệ mắt - Ma pháp con mắt sử ma \"Chỉ cần biết con trai bình an (Yomohoro), ta nguyện móc đi đôi mắt này (Gejuya Taketateee, Kunnumu Wa-a).\""
+    },
+    {
+      "block_id": 73,
+      "vi_start_line": 723,
+      "vi_end_line": 731,
+      "vi_paragraph_start_lines": [
+        723,
+        725,
+        727,
+        729,
+        731
+      ],
+      "jp_text": "目玉系・透視魔法「両目を潰せば真実が見えなくなるとでも？」\n\n目玉系・暗視魔法「不明」\n\n目玉系・石化魔法「不明」\n\n蜘蛛系・迷いの霧魔法「迷いカナン惑えジエロ、狩人×××」\n\n蜘蛛系・仮死魔法「不明」",
+      "vi_text": "Hệ mắt - Ma pháp thấu thị \"Nếu phá hủy cả hai mắt (Yayakunnumu gu-raggu), thì chẳng phải sự thật (×××) sẽ không còn nhìn thấy nữa sao (Risonnumu kaka)?\"\n\nHệ mắt - Ma pháp nhìn đêm \"Chưa rõ\"\n\nHệ mắt - Ma pháp hóa đá \"Chưa rõ\"\n\nHệ nhện - Ma pháp sương mù lạc lối \"Hãy lạc lối (Kanan) và hoang mang đi (Jiero), hỡi thợ săn (×××)\"\n\nHệ nhện - Ma pháp giả chết \"Chưa rõ\""
+    },
+    {
+      "block_id": 74,
+      "vi_start_line": 733,
+      "vi_end_line": 741,
+      "vi_paragraph_start_lines": [
+        733,
+        735,
+        737,
+        739,
+        741
+      ],
+      "jp_text": "焔系・基幹魔法「焔よジン・ガ」\n\n焔系・火柱魔法「大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ」\n\n悪魔系・呪殺魔法「君を愛しているナトゥ・ヤウェ。でもデンニェ僕はクララ悪魔だからバァィエン、これがフクシッワ僕のクララ愛の形なんだよフィフィ・ヤウェ」\n\nさざれ石系・小石操作魔法「小石にもッププ悩み事ぐらいヴィビィディあるさオーオ」\n\nさざれ石系・ガーゴイル魔法「その×××石像はププポ世界のプトラエ終わりまでトッ・カヒフス墓を××守るだろうヂジミグ」",
+      "vi_text": "Hệ hỏa diễm - Ma pháp then chốt \"Hỡi ngọn lửa (Jin Ga)\"\n\nHệ hỏa diễm - Ma pháp cột lửa \"Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) hình như là (Naashinka) đang cháy (Tsushinga) đó!\"\n\nHệ ác ma - Ma pháp nguyền rủa \"Ta yêu em (Natu Yawe). Nhưng (Dennye) ta (Kurara) là ác ma (Baa-ien), nên đây chính là (Fukushiiwa) cách yêu (Fifi Yawe) của ta (Kurara).\"\n\nHệ tế thạch - Ma pháp điều khiển đá \"Đến cả sỏi đá (Ppupu) cũng có muộn phiền (Vibiidi O-o)\"\n\nHệ tế thạch - Ma pháp Gargoyle \"Tượng đá (Pupupo) đó (×××) sẽ canh giữ (Jijimigu) ngôi mộ (××) cho đến ngày tàn (To-Karifusu) của thế giới (Putorae).\""
+    },
+    {
+      "block_id": 75,
+      "vi_start_line": 743,
+      "vi_end_line": 751,
+      "vi_paragraph_start_lines": [
+        743,
+        745,
+        747,
+        749,
+        751
+      ],
+      "jp_text": "聖女系・魔法反射魔法「誰よりもンシュォンまずウータッ自分を×××愛しなさいヤーウェ」\n\n狩人系・霊弓魔法「狩りには×××キキ三つレトェあれば良いウェス・ァィヤ。武器とガルガ、心構えと×ヲ×、妻の見送りだロロ・ラァ」\n\n狩人系・不可知魔法「忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ」\n\n狩人系・狩猟魔法「狩るか×××・狩られるかポラ・××××」\n\n剣聖系・武器生成魔法「岩鋼の鍛え方は祖父に習った」",
+      "vi_text": "Hệ thánh nữ - Ma pháp phản xạ ma pháp \"Trước hết (Uutak) hãy yêu thương lấy (Nshon) bản thân mình (×××) hơn bất kỳ ai (Yaawe).\"\n\nHệ thợ săn - Ma pháp cung tên linh hồn \"Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya). Vũ khí (Garuga), quyết tâm (×wo×), và lời tiễn đưa của người vợ (Roro Raa)\"\n\nHệ thợ săn - Ma pháp bất vô hình \"Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu)\"\n\nHệ thợ săn - Ma pháp săn bắn \"Đi săn (×××) hay bị săn (Pora ××××)\"\n\nHệ kiếm thánh - Ma pháp tạo vũ khí \"Cách rèn đá thép đã học từ ông nội\""
+    },
+    {
+      "block_id": 76,
+      "vi_start_line": 753,
+      "vi_end_line": 761,
+      "vi_paragraph_start_lines": [
+        753,
+        755,
+        757,
+        759,
+        761
+      ],
+      "jp_text": "剣聖系・武器強化魔法「風のケテネレ斬り方はゥラッスー岩鋼に××××習ったジェジュ」\n\n剣聖系・空歩魔法「虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ」\n\n剣聖系・対空魔法「鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ」\n\n剣聖系・鍛錬効率化魔法「子の育て方は鳥に習った」\n\n剣聖系・好意伝達魔法「生きる喜びは子に習った」",
+      "vi_text": "Hệ kiếm thánh - Ma pháp cường hóa vũ khí \"Cách chém (Urassuu) của gió (Ketenere) đã học (Jeju) từ đá thép (××××)\"\n\nHệ kiếm thánh - Ma pháp bước đi trên không \"Cách chạy (Utashi'a) của cầu vồng (Gyodo) đã học (Jeju) từ gió (Ketenere)\"\n\nHệ kiếm thánh - Ma pháp đối kháng trên không \"Cách hạ (Ukoiro) loài chim (Nyankya) đã học (Jeju) từ cầu vồng (Gyodo)\"\n\nHệ kiếm thánh - Ma pháp tối ưu hóa rèn luyện \"Cách nuôi dạy con đã học từ loài chim\"\n\nHệ kiếm thánh - Ma pháp truyền đạt thiện cảm \"Niềm vui được sống đã học từ đứa con\""
+    },
+    {
+      "block_id": 77,
+      "vi_start_line": 763,
+      "vi_end_line": 771,
+      "vi_paragraph_start_lines": [
+        763,
+        765,
+        767,
+        769,
+        771
+      ],
+      "jp_text": "領主系・騎士叙任魔法「汝をシスゥ我が××騎士にトオィンク任ずるサァオ。二心××あればオーオ魔力で××××応えよデェナェイ」\n\n防御系・防壁魔法「我らはナウテッ城塞ドッド」\n\n大地系・不明魔法「大地のプーラプ大穴よりギャガ来たりてボヲロォ（以下不明）」\n\n指揮官系・総員強化魔法「共にトゥガ立ち向かおう・クムヂトオァ。命尽きるまで××××××××（以下不明）」\n\n従者系・身代わり魔法「Youダル notタル grantedクェァ・ an× audience××ピヲパ」「拝謁叶うと思うな」",
+      "vi_text": "Hệ kiểm soát - Ma pháp phong tước hiệp sĩ \"Bổ nhiệm ngươi (Sisuu) làm kỵ sĩ của ta (Toonku saao). Nếu có hai lòng (××), hãy lấy ma lực (Oo) mà đáp lại (×××× denaee)\"\n\nHệ phòng ngự - Ma pháp tường chắn \"Chúng ta là (Nautet) pháo đài (Doddo)\"\n\nHệ đất - Ma pháp chưa rõ \"Từ vực sâu (Gyaga) của lòng đất (Purapu), hãy đến đây (Boworoo) (phần sau chưa rõ)\"\n\nHệ chỉ huy - Ma pháp cường hóa toàn quân \"Cùng nhau (Tuga) đương đầu (Kumujitooa). Cho đến khi mạng sống chấm dứt (××××××××) (phần sau chưa rõ)\"\n\nHệ tùy tùng - Ma pháp thế thân \"You (Daru) not (Taru) granted (Kuea) an (×) audience (×× Piwopa)\" \"Ngươi không được ban quyền diện kiến\""
+    },
+    {
+      "block_id": 78,
+      "vi_start_line": 773,
+      "vi_end_line": 781,
+      "vi_paragraph_start_lines": [
+        773,
+        775,
+        777,
+        779,
+        781
+      ],
+      "jp_text": "従者系・帰還地点設定魔法「若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン」\n\n従者系・帰還魔法「海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン」\n\n演劇系・投影魔法「不明」\n\n演劇系・拡声魔法「不明」\n\n？？系・自己強化魔法「It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ」「世界にこの力は重すぎる」",
+      "vi_text": "Hệ tùy tùng - Ma pháp thiết lập điểm trở về \"Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).\"\n\nHệ tùy tùng - Ma pháp trở về \"Biển cả (Nerika), núi non (Purika), hãy mở đường (Vuei Yoyo). Hãy cúi đầu (Zankumu) đón chào (Royora) sự khải hoàn (Dyujen) của nhà vua (Tarukwea).\"\n\nHệ sân khấu - Ma pháp chiếu ảnh \"Chưa rõ\"\n\nHệ sân khấu - Ma pháp khuếch thanh \"Chưa rõ\"\n\nHệ ?? - Ma pháp tự cường hóa \"It's over power of all over the world (Riio ×× ×× nu-puto rae)\" \"Sức mạnh này quá nặng nề đối với thế giới\""
+    },
+    {
+      "block_id": 79,
+      "vi_start_line": 783,
+      "vi_end_line": 791,
+      "vi_paragraph_start_lines": [
+        783,
+        785,
+        787,
+        789,
+        791
+      ],
+      "jp_text": "淫魔系・発情魔法「不明」\n\n炎系・基幹魔法「不明」\n\n医師系・初歩治癒魔法「千年かけてようやく運命を躓かせた」\n\n医師系・軽度治療魔法「不明」\n\n医師系・中度治療魔法「不明」",
+      "vi_text": "Hệ dâm ma - Ma pháp kích dục \"Chưa rõ\"\n\nHệ lửa - Ma pháp then chốt \"Chưa rõ\"\n\nHệ trị liệu - Ma pháp trị liệu sơ cấp \"Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã\"\n\nHệ trị liệu - Ma pháp trị liệu mức độ nhẹ \"Chưa rõ\"\n\nHệ trị liệu - Ma pháp trị liệu mức độ trung bình \"Chưa rõ\""
+    },
+    {
+      "block_id": 80,
+      "vi_start_line": 793,
+      "vi_end_line": 801,
+      "vi_paragraph_start_lines": [
+        793,
+        795,
+        797,
+        799,
+        801
+      ],
+      "jp_text": "医師系・高度治療魔法「不明」\n\n医師系・万能治療魔法「不明」\n\n泉守系・リスポーン登録魔法「かくしてミャオン泉はェトロヴ守り人のカー××味をエツァァト覚えたーッノ」作中で効果発揮される事はない\n\n泉守系・リスポーン魔法「千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ」作中で効果発揮される事はない\n\n館主系・饗宴魔法「不明」",
+      "vi_text": "Hệ trị liệu - Ma pháp trị liệu mức độ cao \"Chưa rõ\"\n\nHệ trị liệu - Ma pháp trị liệu vạn năng \"Chưa rõ\"\n\nHệ hộ mệnh suối nguồn - Ma pháp đăng ký hồi sinh \"Thế rồi (Myaon), con suối (Etorovu) đã nhớ lấy (-tno) mùi vị (Etsaato) của người canh giữ (Kaa ××)\" (Không từng phát huy hiệu quả trong truyện)\n\nHệ hộ mệnh suối nguồn - Ma pháp hồi sinh \"Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)\" (Không từng phát huy hiệu quả trong truyện)\n\nHệ chủ nhân - Ma pháp Yến Tiệc \"Chưa rõ\""
+    },
+    {
+      "block_id": 81,
+      "vi_start_line": 803,
+      "vi_end_line": 811,
+      "vi_paragraph_start_lines": [
+        803,
+        805,
+        807,
+        809,
+        811
+      ],
+      "jp_text": "館主系・召使魔法「不明」\n\nゾンビ系・低位死者従属魔法「不明」\n\nゾンビ系・死体修復魔法「貴方がハトバト全てをラル棄て×××前へ進むならダウァワロフヤャ、私はィァ全てをラル拾いヒキジギ後にヒブン続くジャッ」\n\nゾンビ系・最高位死者従属魔法「貴方がハトバト積み上げた×××屍の山×××・××××さえッロゥ連れてゴイレル行くシチヂ」\n\n賢者系・解放魔法「××××禁止をナブゥ゛・禁ずるナブヴ」",
+      "vi_text": "Hệ chủ nhân - Ma pháp Người hầu \"Chưa rõ\"\n\nHệ zombie - ma pháp điều khiển xác chết bậc thấp \"Chưa rõ\"\n\nHệ zombie - Ma pháp sửa chữa thi thể \"Nếu ngươi (Hatobato) vứt bỏ (×××) tất cả (Raru) để tiến về phía trước (Dauawarofuyaya), ta (Ia) sẽ nhặt lấy (Hikijigi) tất cả (Raru) mà tiếp bước (Jatt) theo sau (Hibun)\"\n\nHệ zombie - ma pháp điều khiển xác chết bậc cao nhất \"Ngay cả (Rrou) núi xác (××× ××××) mà ngươi (Hatobato) đã chất chồng (×××), Ta cũng sẽ mang (Goireru) tất cả theo cùng (Shichiji)\"\n\nHệ hiền giả - Ma pháp giải phóng \"(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)\""
+    },
+    {
+      "block_id": 82,
+      "vi_start_line": 813,
+      "vi_end_line": 821,
+      "vi_paragraph_start_lines": [
+        813,
+        815,
+        817,
+        819,
+        821
+      ],
+      "jp_text": "賢者系・魔法解除魔法「言葉にできないものにこそ価値がある、と賢者は言った」\n\n傀儡系・傀儡魔法「慈悲深いウェウェンタだろうクワフケ？　命尽きれば××××××××解放される××ラァ×のだからエスァケ」\n\n――――――――――【魔法道具】――――――――――\n\n・オクタメテオライト\n\n黒い巨大な魔石を球体に磨き上げ、コアとした魔法杖。",
+      "vi_text": "Hệ hiền giả - Ma pháp giải trừ ma pháp \"Thứ không thể diễn đạt bằng lời mới có giá trị, nhà hiền giả đã nói vậy\"\n\nHệ khiển rối - Ma pháp khiển rối \"Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) thì sẽ được giải thoát (××raa× Esuake)\"\n\n----------【Ma cụ】----------\n\n- Oktameteorite\n\nCây trượng phép lấy viên ma thạch đen khổng lồ mài bóng thành hình cầu làm lõi."
+    },
+    {
+      "block_id": 83,
+      "vi_start_line": 823,
+      "vi_end_line": 831,
+      "vi_paragraph_start_lines": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "jp_text": "多層構造加工などは行わず、シンプルに球体にしただけで、長年工房に祀られていた。\n\n入間の魔法使いとの遭遇時に敵対的異常反応を示した。\n\n現在は砕かれ、沈黙している。\n\n・ヘンデンショー\n\n大利賢師の愛杖。",
+      "vi_text": "Không hề thực hiện gia công cấu trúc đa tầng, chỉ đơn giản là mài thành hình cầu và được thờ cúng trong xưởng suốt nhiều năm.\n\nĐã bộc lộ phản ứng bất thường mang tính thù địch khi chạm mặt Pháp sư vùng Iruma.\n\nHiện tại đã bị đập vỡ và không hoạt động.\n\n- Hendensho\n\nCây trượng ưa dùng của Oori Kenshi."
+    },
+    {
+      "block_id": 84,
+      "vi_start_line": 833,
+      "vi_end_line": 841,
+      "vi_paragraph_start_lines": [
+        833,
+        835,
+        837,
+        839,
+        841
+      ],
+      "jp_text": "変電所で採取したグレムリンを二層加工したコアを持つ、シンプルな汎用量産型魔法杖。\n\n逆流防止機構を組み込むアップグレードが行われた。\n\n荒瀧組事件の際、蜘蛛の魔女専用魔法杖の素材にするため分解され、喪失。\n\n・竜炉彫七層型青魔杖キュアノス\n\n青の魔女の愛杖。",
+      "vi_text": "Là cây trượng phép phổ thông sản xuất hàng loạt đơn giản, có phần lõi làm từ Gremlin thu thập tại trạm biến áp và gia công hai tầng.\n\nĐã được nâng cấp để tích hợp cơ chế chống ma lực chảy ngược.\n\nTrong sự kiện Băng Arataki, cây trượng bị tháo rời để làm nguyên liệu chế tạo trượng phép chuyên dụng cho Tri Chu Phù Thủy và mất đi.\n\n- Lam Ma Trượng Bảy Tầng Khắc Lò Phản Ứng Rồng Kyanos\n\nCây trượng ưa dùng của Lam Phù Thủy."
+    },
+    {
+      "block_id": 85,
+      "vi_start_line": 843,
+      "vi_end_line": 851,
+      "vi_paragraph_start_lines": [
+        843,
+        845,
+        847,
+        849,
+        851
+      ],
+      "jp_text": "元は江戸川の魔女の物であり、入間の魔法使いに奪われ、青の魔女が入間を倒し手に入れた青い魔石をコアにしている。時代の進行と共にアップグレードが重ねられた、最強のオーバーテクノロジー。\n\n①七層加工\n\n②逆流防止機構\n\n③魔力計測器（魔女用目盛）\n\n④クヴァント式魔法圧縮交叉円環",
+      "vi_text": "Vốn là vật của Phù thủy xứ Edogawa, bị Pháp sư vùng Iruma cướp mất, rồi Lam Phù Thủy đánh bại Iruma và lấy viên ma thạch xanh làm lõi. Đây là công nghệ vượt thời đại mạnh nhất được nâng cấp nhiều lần theo tiến trình thời đại.\n\n1. Gia công 7 tầng\n\n2. Cơ chế chống ma lực chảy ngược\n\n3. Máy đo ma lực (vạch chia dành cho phù thủy)\n\n4. Vòng nén ma pháp đan xen kiểu Quant"
+    },
+    {
+      "block_id": 86,
+      "vi_start_line": 853,
+      "vi_end_line": 861,
+      "vi_paragraph_start_lines": [
+        853,
+        855,
+        857,
+        859,
+        861
+      ],
+      "jp_text": "⑤緊急防御機構\n\n⑥呪い機構\n\n⑦無詠唱機構\n\n・正十二面体フラクタル型魔法杖アレイスター（魔法杖）\n\n大日向慧の愛杖。",
+      "vi_text": "5. Cơ chế phòng ngự khẩn cấp\n\n6. Cơ chế nguyền rủa\n\n7. Cơ cấu vô niệm\n\n- Trượng Phép Fractal Thập Nhị Diện Đều Aleister (trượng phép)\n\nCây trượng ưa dùng của Ohinata Kei."
+    },
+    {
+      "block_id": 87,
+      "vi_start_line": 863,
+      "vi_end_line": 871,
+      "vi_paragraph_start_lines": [
+        863,
+        865,
+        867,
+        869,
+        871
+      ],
+      "jp_text": "正十二面体フラクタル加工を施し樹脂で保護したグレムリンのコアを持つ。\n\n唱えた魔法を待機状態にして封じ、もう一度唱える事で威力を1/100にして発動できる。\n\n・鎖の杖\n\n八王子の魔女の杖。漆黒の大型グレムリンをコアにした。鎖を意匠に取り入れている。\n\n所有者の死亡により、現在は魔女集会預かりとなっている。",
+      "vi_text": "Có phần lõi làm từ Gremlin được gia công fractal thập nhị diện đều và bảo vệ bằng nhựa thông.\n\nCó thể phong ấn ma pháp đã niệm ở trạng thái chờ và phát động với uy lực còn 1/100 khi niệm lại một lần nữa.\n\n- Trượng Xiềng Xích\n\nCây trượng của Phù thủy xứ Hachioji. Lấy Gremlin cỡ lớn đen tuyền làm lõi. Đưa họa tiết dây xích vào thiết kế.\n\nDo chủ nhân đã tử vong nên hiện tại đang được Hội đồng Phù thủy giữ hộ."
+    },
+    {
+      "block_id": 88,
+      "vi_start_line": 873,
+      "vi_end_line": 881,
+      "vi_paragraph_start_lines": [
+        873,
+        875,
+        877,
+        879,
+        881
+      ],
+      "jp_text": "・目玉の杖\n\n目玉の魔女の杖。銘はWitch of Gaze。\n\n目玉の意匠を取り入れている。それ以外は一般的なグレムリンコアの杖。\n\n・継火の魔女の杖\n\n頑丈。柄は金属製。銘はWitch of Flame。",
+      "vi_text": "- Trượng Con Mắt\n\nCây trượng của Mục Ngọc Phù Thủy. Tên khắc là Witch of Gaze.\n\nĐưa họa tiết con mắt vào thiết kế. Còn lại chỉ là cây trượng lõi Gremlin thông thường.\n\n- Trượng của Kế Hỏa Phù Thủy\n\nCứng cáp. Cán làm bằng kim loại. Tên khắc là Witch of Flame."
+    },
+    {
+      "block_id": 89,
+      "vi_start_line": 883,
+      "vi_end_line": 891,
+      "vi_paragraph_start_lines": [
+        883,
+        885,
+        887,
+        889,
+        891
+      ],
+      "jp_text": "一度盗難されたが、返却された。現在は火継の魔女の家に厳重に保管されている。\n\n・地獄の魔女の杖\n\n地獄の魔女を魔法暴走抑制から解放するために使われた杖。\n\n現在は魔女集会預かりとなっている。\n\n・未来視の杖",
+      "vi_text": "Từng bị đánh cắp một lần nhưng đã được trả lại. Hiện tại đang được cất giữ cẩn mật tại nhà của Truyền Hỏa Phù Thủy.\n\n- Trượng của Địa Ngục Phù Thủy\n\nCây trượng từng được sử dụng để giải thoát Địa Ngục Phù Thủy khỏi việc kiềm chế bạo phát ma lực.\n\nHiện tại đang được Hội đồng Phù thủy giữ hộ.\n\n- Trượng Tiên Tri"
+    },
+    {
+      "block_id": 90,
+      "vi_start_line": 893,
+      "vi_end_line": 901,
+      "vi_paragraph_start_lines": [
+        893,
+        895,
+        897,
+        899,
+        901
+      ],
+      "jp_text": "未来視の魔法使いの杖。極限まで高性能な魔力逆流防止機構を備える。\n\n・メビウス連環錫杖ハリティ\n\n地獄の魔女の愛杖。\n\n地獄の魔女が地元の交番のお巡りさんから譲り渡された（元は隕石を拾い困った区民が交番に提出し、持て余していたもの）琥珀色の魔石をコアとしている。\n\n大円環の左右に三つずつ小円環を下げており、全ての輪はメビウスの輪の形状になっている。同時詠唱をしても異常震動を起こさず壊れない。魔法増幅効果は等倍。",
+      "vi_text": "Cây trượng của Tiên Tri Pháp Sư. Trang bị cơ chế chống ma lực chảy ngược hiệu năng cao đến cực hạn.\n\n- Tích Trượng Liên Hoàn Mobius Hariti\n\nCây trượng ưa dùng của Địa Ngục Phù Thủy.\n\nCó phần lõi làm từ ma thạch màu hổ phách được một cảnh sát tại đồn cảnh sát địa phương nhượng lại cho Địa Ngục Phù Thủy (vốn là thứ một người dân nhặt được thiên thạch đem nộp lên đồn cảnh sát vì thấy phiền phức, rồi ở đó cũng không biết xử lý thế nào).\n\nHai bên vòng tròn lớn treo mỗi bên ba vòng tròn nhỏ, tất cả các vòng đều mang hình dạng dải Mobius. Dù niệm chú đồng thời cũng không gây ra rung chấn bất thường và không bị vỡ. Hệ số khuếch đại ma pháp là 1 lần."
+    },
+    {
+      "block_id": 91,
+      "vi_start_line": 903,
+      "vi_end_line": 911,
+      "vi_paragraph_start_lines": [
+        903,
+        905,
+        907,
+        909,
+        911
+      ],
+      "jp_text": "・儀式魔法十三祭具\n\n一塊の大怪獣グレムリンから全く同じ形状に削り出された12個のメビウスの輪と、一回り大きな1個のメビウスの輪からなる儀式魔法祭具。\n\n大輪を発動起点とし、魔力消費を十三分割して魔法を発動できる。\n\n現在は港区防衛の要となっている。\n\n・血杖ヴァンピール",
+      "vi_text": "- Mười ba tế cụ nghi thức ma pháp\n\nBộ tế cụ nghi thức ma pháp gồm 12 dải Mobius được đẽo gọt có hình dạng giống hệt nhau và 1 dải Mobius lớn hơn một cỡ từ một khối Gremlin Đại Quái Thú.\n\nLấy vòng lớn làm điểm khởi phát động, có thể chia nhỏ lượng tiêu hao ma lực thành mười ba phần để phát động ma pháp.\n\nHiện tại đang là trụ cột phòng vệ quận Minato.\n\n- Huyết Trượng Vampir"
+    },
+    {
+      "block_id": 92,
+      "vi_start_line": 913,
+      "vi_end_line": 921,
+      "vi_paragraph_start_lines": [
+        913,
+        915,
+        917,
+        919,
+        921
+      ],
+      "jp_text": "元は吸血の魔法使いのものであり、竜の魔女が窃盗し、回収された赤い魔石をコアにした魔石杖。魔法大学が魔法杖技術の発展を願いかなり拡張性を持たせ製造した。\n\n現在は港区防衛に使用されている。\n\n・火守乃杖\n\n火継の魔女一族の杖。\n\n小型マモノバサミをカンテラの上部と下部に仕込んだ機構をコアとする、封印杖。",
+      "vi_text": "Cây trượng ma thạch có phần lõi làm từ ma thạch đỏ vốn thuộc về Hấp Huyết Pháp Sư, bị Long Phù Thủy đánh cắp rồi được thu hồi lại. Đại học Ma pháp đã chế tạo với khả năng mở rộng rất cao vì mong muốn phát triển công nghệ trượng phép.\n\nHiện tại đang được sử dụng để phòng vệ quận Minato.\n\n- Hỏa Thủ Nãi Trượng\n\nCây trượng của gia tộc Truyền Hỏa Phù Thủy.\n\nCây trượng phong ấn có phần lõi là cơ cấu gài bẫy ma thú cỡ nhỏ ở phần trên và phần dưới của đèn bão."
+    },
+    {
+      "block_id": 93,
+      "vi_start_line": 923,
+      "vi_end_line": 931,
+      "vi_paragraph_start_lines": [
+        923,
+        925,
+        927,
+        929,
+        931
+      ],
+      "jp_text": "中に封印されている継火の魔女の種族特性を、同じ血筋のものだけが引き出して使う事ができる。\n\n・銃杖「巨神殺し」\n\n東北狩猟組合の超越者たちの愛杖。\n\n分割した魔石を用いた三層構造のコアと逆流防止機構を持つ。\n\n通常の杖モードと、ギミックを展開した銃モードを使い分ける事ができる。",
+      "vi_text": "Chỉ những người cùng huyết thống mới có thể rút ra và sử dụng đặc tính chủng tộc của Kế Hỏa Phù Thủy đang bị phong ấn bên trong.\n\n- Súng trượng \"Diệt Cự Thần\"\n\nCây trượng ưa dùng của những người siêu việt thuộc Hiệp hội Thợ săn Tohoku.\n\nCó phần lõi cấu trúc 3 tầng sử dụng ma thạch đã phân tách và cơ chế chống ma lực chảy ngược.\n\nCó thể thay đổi sử dụng giữa chế độ trượng thông thường và chế độ súng khi chuyển đổi cơ cấu."
+    },
+    {
+      "block_id": 94,
+      "vi_start_line": 933,
+      "vi_end_line": 941,
+      "vi_paragraph_start_lines": [
+        933,
+        935,
+        937,
+        939,
+        941
+      ],
+      "jp_text": "封印弾の使用を前提に設計されている。\n\n・管楽儀式魔法七祭具\n\n一塊のダイダラボッチグレムリンから全く同じ形状に削り出された七つのハーモニカ。\n\n発音不可音を発音する実験のために使われている。\n\n現在は東京魔法大学魔法言語学科に保管されている。",
+      "vi_text": "Được thiết kế với tiền đề là sử dụng đạn phong ấn.\n\n- Bảy tế cụ nghi thức ma pháp nhạc khí\n\nBảy chiếc kèn harmonica được đẽo gọt có hình dạng giống hệt nhau từ một khối Gremlin Daidarabotchi.\n\nĐang được sử dụng cho các thí nghiệm phát âm những âm không thể phát âm.\n\nHiện tại đang được bảo quản tại Khoa Ngôn ngữ Ma pháp của Đại Học Ma Pháp Tokyo."
+    },
+    {
+      "block_id": 95,
+      "vi_start_line": 943,
+      "vi_end_line": 951,
+      "vi_paragraph_start_lines": [
+        943,
+        945,
+        947,
+        949,
+        951
+      ],
+      "jp_text": "・0933製汎用魔法杖\n\n魔法大学卒業生に渡される、二層構造グレムリン杖。\n\n大利封印後は供給が途絶えた。\n\n・蜘蛛の魔女の杖\n\n元々琵琶湖協定のものだった魔石が荒瀧組に渡り、荒瀧組から蜘蛛の魔女が回収した。紫色の魔石を使った魔石杖。",
+      "vi_text": "- Trượng phép phổ thông do 0933 chế tạo\n\nCây trượng Gremlin cấu trúc hai tầng được trao cho học viên tốt nghiệp Đại học Ma pháp.\n\nSau khi Oori bị phong ấn, nguồn cung đã bị gián đoạn.\n\n- Trượng của Tri Chu Phù Thủy\n\nViên ma thạch vốn thuộc về Hiệp ước Hồ Biwa đã rơi vào tay Băng Arataki, rồi được Tri Chu Phù Thủy thu hồi từ Băng Arataki. Là cây trượng ma thạch sử dụng ma thạch màu tím."
+    },
+    {
+      "block_id": 96,
+      "vi_start_line": 953,
+      "vi_end_line": 961,
+      "vi_paragraph_start_lines": [
+        953,
+        955,
+        957,
+        959,
+        961
+      ],
+      "jp_text": "所有者は蜘蛛の魔女で、造りが粗い。脚のホルスターに固定できるようになっている。銘はWitch of Arachne。\n\n・琵琶湖協定の魔石杖\n\n四層構造、逆流防止機構、魔力測定器つきのものが三本。\n\n・目玉の魔女の杖（二代目）\n\n所有者は目玉の魔女。この魔石杖を手に入れた後は、以前使っていたグレムリン杖は息子に贈った。銘はWitch of Gaze。五層構造に魔力逆流防止機構、魔力測定器付。",
+      "vi_text": "Chủ sở hữu là Tri Chu Phù Thủy, chế tác khá thô sơ. Được thiết kế để có thể cố định vào bao đeo ở chân. Tên khắc là Witch of Arachne.\n\n- Trượng ma thạch của Hiệp ước Hồ Biwa\n\nCó ba cây loại cấu trúc bốn tầng, có cơ chế chống ma lực chảy ngược và máy đo ma lực.\n\n- Trượng của Mục Ngọc Phù Thủy (đời thứ hai)\n\nChủ sở hữu là Mục Ngọc Phù Thủy. Sau khi có được cây trượng ma thạch này, cô đã tặng cây trượng Gremlin dùng trước đó cho con trai. Tên khắc là Witch of Gaze. Cấu trúc năm tầng kèm cơ chế chống ma lực chảy ngược và máy đo ma lực."
+    },
+    {
+      "block_id": 97,
+      "vi_start_line": 963,
+      "vi_end_line": 971,
+      "vi_paragraph_start_lines": [
+        963,
+        965,
+        967,
+        969,
+        971
+      ],
+      "jp_text": "・夜の魔女の魔石杖\n\n所有者は夜の魔女。銘はNyx Cane。五層構造に魔力逆流防止機構、魔力測定器付。\n\n・未来視の杖（二代目）\n\n所有者は未来視の魔法使い。三層構造、最高性能の魔力逆流防止機構。銘は無い。\n\nこの魔石杖を手に入れた後、以前使っていたグレムリン杖は予備として持っている。",
+      "vi_text": "- Trượng ma thạch của Dạ Phù Thủy\n\nChủ sở hữu là Dạ Phù Thủy. Tên khắc là Nyx Cane. Cấu trúc năm tầng kèm cơ chế chống ma lực chảy ngược và máy đo ma lực.\n\n- Trượng Tiên Tri (đời thứ hai)\n\nChủ sở hữu là Tiên Tri Pháp Sư. Cấu trúc ba tầng, cơ chế chống ma lực chảy ngược hiệu năng cao nhất. Không có tên khắc.\n\nSau khi có được cây trượng ma thạch này, ông vẫn giữ cây trượng Gremlin dùng trước đó làm đồ dự phòng."
+    },
+    {
+      "block_id": 98,
+      "vi_start_line": 973,
+      "vi_end_line": 981,
+      "vi_paragraph_start_lines": [
+        973,
+        975,
+        977,
+        979,
+        981
+      ],
+      "jp_text": "・煙草の魔女の魔石杖\n\n所有者は煙草の魔女。\n\n正十二面体フラクタル構造を球体核で覆った魔石杖。疑似的な二種類の魔法の同時発動が可能なトリッキー性能。\n\n銘は「具志堅ステークス」。具志堅は煙草の魔女の苗字。\n\n・賢者の杖ワイズ・ワンド",
+      "vi_text": "- Trượng ma thạch của Yên Thảo Phù Thủy\n\nChủ sở hữu là Yên Thảo Phù Thủy.\n\nCây trượng ma thạch có phần lõi cấu trúc fractal thập nhị diện đều được bọc bằng lớp nhân hình cầu. Sở hữu tính năng khá tinh xảo là có thể mô phỏng việc kích hoạt cùng lúc hai loại ma pháp.\n\nTên khắc là \"Gushiken Stakes\". Gushiken là họ của Yên Thảo Phù Thủy.\n\n- Trượng Hiền Giả"
+    },
+    {
+      "block_id": 99,
+      "vi_start_line": 983,
+      "vi_end_line": 991,
+      "vi_paragraph_start_lines": [
+        983,
+        985,
+        987,
+        989,
+        991
+      ],
+      "jp_text": "所有者は青の魔女（大利製）と山上翔（魔法大学製）。\n\n棺型瞑想室を小型化し、機能を一本の杖に集約したもの。先端部を額に当て、ゼンマイ式で内部機構を回転させながら瞑想する事で、いつでもどこでも魔力鍛錬を行う事ができる。\n\n・試作魔王杖プロトサタンワンドレフィクル\n\n大利の二番目の愛杖。\n\n魔王グレムリンのリバースエンジニアリングによって作成された、極めて単純な無詠唱機構を備えた試作品。コアは255個の幾何学パーツを組み合わせる事で作られた球形であり、バラけないよう細い銀色の線で締め付け固定してある。",
+      "vi_text": "Chủ sở hữu là Lam Phù Thủy (do Oori chế tạo) và Yamagami Shou (do Đại học Ma pháp chế tạo).\n\nBản thu nhỏ của phòng thiền định dạng quan tài và dồn chức năng vào một cây trượng. Bằng cách đặt phần đầu trượng lên trán và thiền định trong khi xoay cơ cấu bên trong bằng dây cót, người dùng có thể rèn luyện ma lực ở bất cứ đâu, bất cứ lúc nào.\n\n- Trượng Ma Vương Thử Nghiệm Reficul\n\nCây trượng ưa dùng thứ hai của Oori.\n\nLà sản phẩm thử nghiệm được chế tạo bằng kỹ thuật đảo ngược Gremlin Ma Vương, trang bị cơ cấu vô niệm cực kỳ đơn giản. Phần lõi là hình cầu được tạo thành bằng cách lắp ghép 255 linh kiện hình học và được siết cố định bằng sợi dây màu bạc mảnh để không bị bung rời."
+    },
+    {
+      "block_id": 100,
+      "vi_start_line": 993,
+      "vi_end_line": 1001,
+      "vi_paragraph_start_lines": [
+        993,
+        995,
+        997,
+        999,
+        1001
+      ],
+      "jp_text": "無詠唱の黒光線魔法を発動できる他、詠唱魔法を等倍発動できる。\n\n現在は大利と共に氷漬け。\n\n・御守りアミュレット\n\n電気由来のグレムリンと、自分の血を混ぜた融解再凝固グレムリンをマーブル状に混ぜ固める事で作る事ができるアミュレット。魔法的な力場を発しており、魔力回復速度を促進する。\n\n初期の促進効果は最大5%だったが、改良が繰り返され、9％の回復速度促進効果を持つようになっている。",
+      "vi_text": "Ngoài việc có thể phát động ma pháp tia sáng đen không cần niệm chú, cây trượng còn có thể phát động ma pháp niệm chú với hệ số 1 lần.\n\nHiện tại đang bị đóng băng cùng với Oori.\n\n- Bùa hộ mệnh\n\nMón bùa hộ mệnh có thể chế tạo bằng cách trộn lẫn Gremlin có nguồn gốc từ điện và Gremlin nung chảy tái đông đặc có pha máu của bản thân theo dạng vân đá cẩm thạch rồi làm đông cứng. Có thể phát ra trường lực ma pháp và thúc đẩy tốc độ hồi phục ma lực.\n\nHiệu quả thúc đẩy ban đầu tối đa là 5%, nhưng sau nhiều lần cải tiến liên tục, hiện đã đạt được hiệu quả thúc đẩy tốc độ hồi phục lên tới 9%."
+    },
+    {
+      "block_id": 101,
+      "vi_start_line": 1003,
+      "vi_end_line": 1011,
+      "vi_paragraph_start_lines": [
+        1003,
+        1005,
+        1007,
+        1009,
+        1011
+      ],
+      "jp_text": "・マモノバサミ\n\n東北狩猟組合由来の魔道具。\n\n複数種類の魔石片を交互に組み合わせ、輪を作る。その輪に魔力を充填すると、輪の中に生物（or使い魔）が入った途端に時間遅延効果を発動する。\n\n・封印弾\n\nマモノバサミの機構を小型化し、弾丸に組み込んだもの。生物（or使い魔）に撃ち込むと、撃ち込んだ対象の時間を遅くする。",
+      "vi_text": "- Bẫy ma thú\n\nMa cụ có nguồn gốc từ Hiệp hội Thợ săn Tohoku.\n\nKết hợp xen kẽ nhiều loại mảnh ma thạch khác nhau để tạo thành một vòng tròn. Khi nạp ma lực vào vòng tròn đó, ngay khoảnh khắc sinh vật (hoặc sử ma) bước vào bên trong vòng, hiệu ứng làm chậm thời gian sẽ kích hoạt.\n\n- Đạn phong ấn\n\nBản thu nhỏ cơ cấu của bẫy ma thú và tích hợp vào trong viên đạn. Khi bắn trúng vào sinh vật (hoặc sử ma), nó sẽ làm chậm thời gian của đối tượng bị bắn trúng."
+    },
+    {
+      "block_id": 102,
+      "vi_start_line": 1013,
+      "vi_end_line": 1021,
+      "vi_paragraph_start_lines": [
+        1013,
+        1015,
+        1017,
+        1019,
+        1021
+      ],
+      "jp_text": "・秘伝のタレ\n\n東北狩猟組合由来の魔道具。\n\n原料は複数種類の魔物の胃液。魔物の胃液をつぎ足す事で量を増やせる。\n\n魔物の肉は、人間が食べると腹を壊す。\n\nしかし、このタレに漬けこむ事で、食べられるようになる。漬け込んだ肉はちょっと酸っぱくなる。",
+      "vi_text": "- Nước sốt bí truyền\n\nMa cụ có nguồn gốc từ Hiệp hội Thợ săn Tohoku.\n\nNguyên liệu là dịch dạ dày của nhiều loài ma vật. Có thể tăng số lượng bằng cách châm thêm dịch dạ dày ma vật.\n\nThịt của ma vật nếu con người ăn vào sẽ bị đau bụng.\n\nTuy nhiên, bằng cách ngâm vào loại nước sốt này, con người có thể ăn được. Thịt sau khi ngâm sẽ có vị hơi chua một chút."
+    },
+    {
+      "block_id": 103,
+      "vi_start_line": 1023,
+      "vi_end_line": 1031,
+      "vi_paragraph_start_lines": [
+        1023,
+        1025,
+        1027,
+        1029,
+        1031
+      ],
+      "jp_text": "・秘伝のタレ（インド）\n\n日本の秘伝のタレと同原理のものに、特定の種類の魔物から採れる胆汁を添加したもの。タレの酸味がまろやかになり、仄かな甘みが加わって食べやすくなる。\n\n・魔力計測器\n\nグレムリンに対し、構造色を作るようにして溝を刻んだ物。触れた者の保有魔力量に応じ、まるで目盛りに魔力残量が表示されるように変色する。大利はこれを１ｃｍぶん作るのに１日かかる。\n\n200nm……目盛り1mmで100K。超越者の杖のオプションに使われる。",
+      "vi_text": "- Nước sốt bí truyền (Ấn Độ)\n\nCó cùng nguyên lý với nước sốt bí truyền của Nhật Bản, được bổ sung thêm dịch mật lấy từ một số loài ma vật nhất định. Vị chua của nước sốt trở nên dịu nhẹ hơn, thêm vào vị ngọt thoang thoảng nên dễ ăn hơn.\n\n- Máy đo ma lực\n\nĐược chế tạo bằng cách khắc rãnh lên Gremlin để tạo ra màu cấu trúc. Tùy theo lượng ma lực sở hữu của người chạm vào, nó sẽ đổi màu hệt như lượng ma lực còn lại được hiển thị trên vạch chia. Oori mất 1 ngày để làm ra được 1cm thiết bị này.\n\n200nm... 1mm trên vạch chia tương ứng 100K. Được dùng làm tùy chọn cho trượng của người siêu việt."
+    },
+    {
+      "block_id": 104,
+      "vi_start_line": 1033,
+      "vi_end_line": 1041,
+      "vi_paragraph_start_lines": [
+        1033,
+        1035,
+        1037,
+        1039,
+        1041
+      ],
+      "jp_text": "300nm……目盛り1mmで10Ｋ\n\n400nm……目盛り1mmで１Ｋ。最も制作数が多い。\n\n500nm……目盛り1mmで0.1K。精密測定用。\n\n・魔力回復薬\n\n琵琶湖協定ハト派が隠していた魔力回復薬。その副作用から魔力ドラッグとも呼ばれる。",
+      "vi_text": "300nm... 1mm trên vạch chia tương ứng 10K\n\n400nm... 1mm trên vạch chia tương ứng 1K. Số lượng chế tạo nhiều nhất.\n\n500nm... 1mm trên vạch chia tương ứng 0,1K. Dùng để đo chính xác.\n\n- Thuốc hồi phục ma lực\n\nLoại thuốc hồi phục ma lực mà phe bồ câu của Hiệp ước Hồ Biwa đã che giấu. Do tác dụng phụ của nó, thứ này còn được gọi là ma túy ma lực."
+    },
+    {
+      "block_id": 105,
+      "vi_start_line": 1043,
+      "vi_end_line": 1051,
+      "vi_paragraph_start_lines": [
+        1043,
+        1045,
+        1047,
+        1049,
+        1051
+      ],
+      "jp_text": "服用すると魔力を保有上限すら超えて回復させる。\n\n一服10K回復で、その代償は0.2Kの魔力最大値減少。\n\n魔力保有量が少ないほど依存性と常習性が高まる。超越者クラスの魔力を持っていれば依存性と常習性は皆無。一般人平均程度の魔力ならば、一度の使用で破滅する。\n\n樹老人トレントと呼ばれる魔物の樹液を精製する事で作られる。\n\n・棺型瞑想室",
+      "vi_text": "Khi uống vào, nó sẽ hồi phục ma lực vượt qua cả giới hạn tối đa sở hữu.\n\nMỗi liều hồi phục 10K, và cái giá phải trả là giảm 0,2K giá trị ma lực tối đa.\n\nLượng ma lực sở hữu càng ít thì tính lệ thuộc và tính gây nghiện càng cao. Nếu sở hữu lượng ma lực tầm cỡ người siêu việt thì hoàn toàn không có tính lệ thuộc và tính gây nghiện. Nếu lượng ma lực chỉ ngang mức trung bình của người thường, chỉ một lần sử dụng là tự hủy hoại bản thân.\n\nĐược chế tạo bằng cách tinh luyện nhựa cây của ma vật được gọi là Treant.\n\n- Phòng thiền định dạng quan tài"
+    },
+    {
+      "block_id": 106,
+      "vi_start_line": 1053,
+      "vi_end_line": 1061,
+      "vi_paragraph_start_lines": [
+        1053,
+        1055,
+        1057,
+        1059,
+        1061
+      ],
+      "jp_text": "東京魔法大学変異学科が開発した魔力鍛錬装置。\n\n瞑想室に入り瞑想する事で、一日0.2Ｋの魔力保有量向上が見込める。\n\n魔力コントロールが上手いほど（その素質があるほど）、鍛錬上限は高い。\n\n現在の鍛錬総量最高記録は北区警備隊所属、山上翔の125Ｋであり、まだ成長を続けている。\n\n・クヴァント式魔法圧縮円環",
+      "vi_text": "Thiết bị rèn luyện ma lực do Khoa Biến dị Đại Học Ma Pháp Tokyo phát triển.\n\nBằng cách vào trong phòng thiền định và ngồi thiền, có thể kỳ vọng lượng ma lực sở hữu tăng lên 0,2K mỗi ngày.\n\nKhả năng kiểm soát ma lực càng giỏi (càng có tố chất), giới hạn rèn luyện càng cao.\n\nKỷ lục tổng lượng rèn luyện cao nhất hiện tại là 125K của Yamagami Shou thuộc Đội cảnh vệ quận Kita, và vẫn đang tiếp tục tăng trưởng.\n\n- Vòng nén ma pháp kiểu Quant"
+    },
+    {
+      "block_id": 107,
+      "vi_start_line": 1063,
+      "vi_end_line": 1071,
+      "vi_paragraph_start_lines": [
+        1063,
+        1065,
+        1067,
+        1069,
+        1071
+      ],
+      "jp_text": "一塊のグレムリンから継ぎ目の無い鎖の輪を削り出した物。この円環に魔力を通すと、自重を消し軽く浮かび上がる程度の浮力を生じる。\n\n魔力を通し起動状態にした上で輪の中に魔法を通すと、圧縮される。\n\n・魔法合金\n\n銀61%、白金23%、金10%、鉄2.6%、銅1.4%、チタン1.1%、グレムリン0.9%の配合で作られた合金。この合金で魔法文字を書き、魔法文字を通して魔法を唱える事で、魔法の効果を本来の効果を損なわない範囲で多様に改造できる。\n\n・魔法陣",
+      "vi_text": "Được đẽo gọt thành một vòng xích không mối nối từ một khối Gremlin. Khi dẫn ma lực qua vòng tròn này, nó sẽ triệt tiêu trọng lượng bản thân và sinh ra lực nâng đủ để nổi nhẹ lên.\n\nSau khi dẫn ma lực đưa về trạng thái kích hoạt rồi cho ma pháp đi qua bên trong vòng, ma pháp sẽ bị nén lại.\n\n- Hợp kim ma pháp\n\nLoại hợp kim được tạo ra với tỷ lệ phối trộn 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin. Bằng cách viết ký tự ma pháp bằng hợp kim này và niệm chú thông qua ký tự ma pháp, hiệu quả của ma pháp có thể được cải tạo đa dạng trong phạm vi không làm tổn hại đến hiệu quả vốn có.\n\n- Ma pháp trận"
+    },
+    {
+      "block_id": 108,
+      "vi_start_line": 1073,
+      "vi_end_line": 1081,
+      "vi_paragraph_start_lines": [
+        1073,
+        1075,
+        1077,
+        1079,
+        1081
+      ],
+      "jp_text": "魔法合金で書き記した魔法文字を円環を作るように繋げたもの。魔力を込め一度魔法を唱えると、魔力が続く限り連続発動する。\n\n・スクロール\n\nマモノバサミの外円の中に、魔法陣と生文字魔法の使い魔を閉じ込めたもの。マモノバサミの構造をスイッチを押すように崩すと、時間停滞効果が切れ、魔法陣の魔法が瞬時に発動する。疑似的な即発動無詠唱魔法といえる。\n\n・緊急防御アタッチメント\n\nスクロールを小型化し、最強の防御魔法を込めたアタッチメント。大利製の杖全てと互換性があり装着可能。",
+      "vi_text": "Các ký tự ma pháp được viết bằng hợp kim ma pháp sao cho tạo thành một vòng tròn. Khi truyền ma lực vào và niệm ma pháp một lần, ma pháp sẽ phát động liên tục chừng nào ma lực còn duy trì.\n\n- Cuộn phép\n\nLà vật chứa ma pháp trận và sử ma của ma pháp chữ sống vào bên trong vòng ngoài của bẫy ma thú. Khi phá vỡ cấu trúc của bẫy ma thú giống như bấm công tắc, hiệu ứng ngừng trệ thời gian bị ngắt và ma pháp của ma pháp trận sẽ phát động tức thì. Có thể gọi đây là ma pháp vô niệm phát động tức thì dạng mô phỏng.\n\n- Phụ kiện phòng ngự khẩn cấp\n\nMột phụ kiện được thu nhỏ từ cuộn phép và nạp sẵn ma pháp phòng ngự mạnh nhất. Có tính tương thích và gắn được lên toàn bộ các cây trượng do Oori chế tạo."
+    },
+    {
+      "block_id": 109,
+      "vi_start_line": 1083,
+      "vi_end_line": 1091,
+      "vi_paragraph_start_lines": [
+        1083,
+        1085,
+        1087,
+        1089,
+        1091
+      ],
+      "jp_text": "・魔王グレムリン\n\n魔王がもっていた黒いグレムリン。\n\n極めて高度な先進魔法技術の塊であり、60万点のグレムリン部品から成る。\n\n使用されているグレムリンの種類は普通のグレムリン、融解再凝固グレムリン、弾力性グレムリン、磁気反応グレムリン、高強度グレムリン、不可視グレムリンなど。人類は素材の製法すら分かっていない。\n\n大利曰く「現在の地球の魔法学レベルを幼児の積み木ブロック遊びだとすると、魔王グレムリンは宇宙ステーションぐらいある」。",
+      "vi_text": "- Gremlin Ma Vương\n\nViên Gremlin màu đen mà Ma Vương từng mang theo.\n\nLà khối kết tinh công nghệ ma pháp tiên tiến ở trình độ cực kỳ cao, cấu thành từ 600.000 linh kiện Gremlin.\n\nCác loại Gremlin được sử dụng gồm Gremlin thông thường, Gremlin nung chảy tái đông đặc, Gremlin đàn hồi, Gremlin phản ứng từ tính, Gremlin độ bền cao, Gremlin vô hình, v.v. Nhân loại thậm chí còn chưa biết cách chế tạo nguyên liệu.\n\nTheo lời Oori, \"nếu ví trình độ ma pháp học hiện tại của Trái Đất như trò chơi xếp khối gỗ của trẻ nhỏ, thì Gremlin Ma Vương phải tầm cỡ một trạm vũ trụ\"."
+    },
+    {
+      "block_id": 110,
+      "vi_start_line": 1093,
+      "vi_end_line": 1101,
+      "vi_paragraph_start_lines": [
+        1093,
+        1095,
+        1097,
+        1099,
+        1101
+      ],
+      "jp_text": "大利によって総体の20％が分解され、今は大利の隣で大氷河魔法の氷の中に封じられている。\n\n・立体魔力回復力場\n\n入間が開発した魔力回復促進空間。複数のアミュレットを立体的に配置し、アミュレットの力場を立体的に組み合わせる事で、本来魔力を回復できないはずのゾンビの魔力を回復させる事ができる。\n\n入間の消滅によってこの技術は喪失した。\n\n・アルラウネの秘蜜",
+      "vi_text": "Đã được Oori tháo dỡ 20% tổng thể, và hiện tại đang bị phong ấn bên trong lớp băng của ma pháp Đại Băng Hà ngay cạnh Oori.\n\n- Trường lực hồi phục ma lực ba chiều\n\nKhông gian thúc đẩy hồi phục ma lực do Iruma phát triển. Bằng cách bố trí nhiều bùa hộ mệnh theo không gian ba chiều và kết hợp các trường lực của bùa hộ mệnh lại với nhau theo ba chiều, có thể giúp hồi phục ma lực cho zombie, thứ vốn dĩ không thể hồi phục ma lực.\n\nDo Iruma đã bị tiêu diệt nên công nghệ này cũng thất truyền.\n\n- Mật ngọt bí mật của Alraune"
+    },
+    {
+      "block_id": 111,
+      "vi_start_line": 1103,
+      "vi_end_line": 1113,
+      "vi_paragraph_start_lines": [
+        1103,
+        1105,
+        1107,
+        1109,
+        1111,
+        1113
+      ],
+      "jp_text": "飲んだ者の若さを保ち、寿命を延ばす大自然の秘薬。\n\nこの秘蜜は一年に一滴しか作られないが、アルラウネが死亡し枯れる時には大桶一杯分を溢れ出させる。量を確保すれば永遠の命を得られるも同然だ。\n\n・人魚の首飾り\n\n人魚は海を愛し、海は人魚を愛する。\n\n首飾りは、人魚からの感謝の証である。\n\n海が首飾りを持つ者に危害を加える事は決してない。",
+      "vi_text": "Bí dược của đại tự nhiên giúp giữ gìn tuổi trẻ và kéo dài tuổi thọ cho người uống.\n\nThứ mật ngọt bí mật này mỗi năm chỉ tạo ra được một giọt, nhưng khi Alraune chết và khô héo, nó sẽ trào ra đầy một thùng lớn. Chỉ cần gom đủ số lượng thì chẳng khác nào có được cuộc sống bất tử.\n\n- Sợi dây chuyền của nhân ngư\n\nNhân ngư yêu biển cả, và biển cả yêu nhân ngư.\n\nSợi dây chuyền là minh chứng cho lòng biết ơn từ nhân ngư.\n\nBiển cả sẽ tuyệt đối không bao giờ gây hại cho người mang theo sợi dây chuyền."
+    }
+  ]
+}

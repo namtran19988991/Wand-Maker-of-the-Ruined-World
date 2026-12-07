@@ -844,6 +844,7 @@ def format_markdown_report(
     # 3. Thuật ngữ
     if 3 in wanted:
         out.append(f"## 3. Thuật Ngữ & Khái Niệm Xuất Hiện Trong Chương ({len(terms)} thuật ngữ)")
+        out.append("> *Quy ước viết hoa: Thuật ngữ không phải tên riêng thì không viết hoa chữ đầu khi đứng giữa câu (vd: `Vòng nén ma pháp kiểu Quant` -> `vòng nén ma pháp kiểu Quant`).*")
         if terms:
             out.append("| Phân loại | Tên gốc (JP) | Dịch chuẩn (VI) | Ghi chú / Đặc tính |")
             out.append("|---|---|---|---|")

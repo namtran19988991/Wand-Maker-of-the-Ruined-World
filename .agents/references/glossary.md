@@ -81,7 +81,7 @@
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 | 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
-| 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích trượng liên hoàn Mobius Hariti. |
+| 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích Trượng Liên Hoàn Mobius Hariti. |
 | 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
 | 帰還魔法 | **Ma pháp trở về** | Ma pháp không gian | Ma pháp học từ phái đoàn Mỹ; cho phép cá nhân tức thì quay về điểm đã đánh dấu một chiều từ bất kỳ đâu, tiêu hao 140K ma lực. |
 | 帰還地点設置魔法 | **Ma pháp đặt điểm trở về** | Ma pháp hỗ trợ | Ma pháp đánh dấu vị trí cố định làm điểm đến duy nhất cho Ma pháp trở về. |
@@ -112,6 +112,48 @@
 | 暗視魔法 | **Ma pháp nhìn đêm** | Ma pháp | Ma pháp nhìn trong bóng tối của Mục Ngọc Phù Thủy. |
 | 魔法解除魔法 | **Ma pháp giải trừ ma pháp** | Ma pháp | Ma pháp giải trừ hiệu ứng ma pháp mà Phù thủy xứ Edogawa từng sở hữu và Pháp sư vùng Iruma cũng học được. |
 | 不可知魔法臓器 | **Cơ quan ma pháp ẩn** | Khái niệm ma pháp | Cơ quan ma pháp ở phần đầu mà trường lực của bùa hộ mệnh được cho là tác động vào (chương 85). |
+| 立体魔力回復力場 | **Trường lực hồi phục ma lực ba chiều** | Kỹ thuật ma pháp | Không gian thúc đẩy hồi phục ma lực do Iruma phát triển bằng cách bố trí nhiều bùa hộ mệnh theo không gian ba chiều, giúp zombie hồi phục ma lực (chương 88). |
+| 凍結系 | **Hệ đóng băng** | Hệ ma pháp | Hệ ma pháp băng tuyết của Lam Phù Thủy. |
+| 射撃系 | **Hệ xạ kích** | Hệ ma pháp | Hệ ma pháp bắn đạn năng lượng/ma lực. |
+| 未来視系 | **Hệ tiên tri** | Hệ ma pháp | Hệ ma pháp nhìn trước tương lai của Tiên Tri Pháp Sư. |
+| 吸血系 | **Hệ hút máu** | Hệ ma pháp | Hệ ma pháp máu của Hấp Huyết Pháp Sư. |
+| 植物系 | **Hệ thực vật** | Hệ ma pháp | Hệ ma pháp điều khiển và thúc đẩy sinh trưởng thực vật của Hoa Phù Thủy. |
+| 変身系 | **Hệ biến hình** | Hệ ma pháp | Hệ ma pháp biến đổi hình dạng cơ thể. |
+| 目玉系 | **Hệ mắt** | Hệ ma pháp | Hệ ma pháp mắt của Mục Ngọc Phù Thủy. |
+| 蜘蛛系 | **Hệ nhện** | Hệ ma pháp | Hệ ma pháp của Tri Chu Phù Thủy. |
+| 焔系 | **Hệ hỏa diễm** | Hệ ma pháp | Hệ ma pháp lửa của Kế Hỏa Phù Thủy (từ khóa Jin Ga). |
+| 悪魔系 | **Hệ ác ma** | Hệ ma pháp | Hệ ma pháp nguyền rủa của Phù thủy xứ Koganei. |
+| さざれ石系 | **Hệ tế thạch** | Hệ ma pháp | Hệ ma pháp điều khiển đất đá của Tế Thạch Phù Thủy. |
+| 聖女系 | **Hệ thánh nữ** | Hệ ma pháp | Hệ ma pháp phản xạ/bảo hộ của Thánh nữ. |
+| 狩人系 | **Hệ thợ săn** | Hệ ma pháp | Hệ ma pháp săn bắn của Murakumo Kariya. |
+| 剣聖系 | **Hệ kiếm thánh** | Hệ ma pháp | Hệ ma pháp kiếm thuật và thân pháp của Kiwada. |
+| 領主系 | **Hệ kiểm soát** | Hệ ma pháp | Hệ ma pháp phong tước và kiểm soát hiệp sĩ của Băng Arataki. |
+| 防御系 | **Hệ phòng ngự** | Hệ ma pháp | Hệ ma pháp phòng thủ tạo tường chắn. |
+| 大地系 | **Hệ đất** | Hệ ma pháp | Hệ ma pháp thao túng đất đá lòng đất. |
+| 指揮官系 | **Hệ chỉ huy** | Hệ ma pháp | Hệ ma pháp cường hóa toàn quân của Conrad Williams. |
+| 従者系 | **Hệ tùy tùng** | Hệ ma pháp | Hệ ma pháp thế thân và trở về. |
+| 演劇系 | **Hệ sân khấu** | Hệ ma pháp | Hệ ma pháp chiếu ảnh và khuếch đại âm thanh. |
+| 淫魔系 | **Hệ dâm ma** | Hệ ma pháp | Hệ ma pháp kích dục. |
+| 炎系 | **Hệ lửa** | Hệ ma pháp | Hệ ma pháp lửa (khác với Hệ hỏa diễm). |
+| 医師系 | **Hệ trị liệu** | Hệ ma pháp | Hệ ma pháp trị liệu của Thánh nữ Rushe. |
+| 泉守系 | **Hệ hộ mệnh suối nguồn** | Hệ ma pháp | Hệ ma pháp hồi sinh liên quan đến người canh suối. |
+| 館主系 | **Hệ chủ nhân** | Hệ ma pháp | Hệ ma pháp của Yên Thảo Phù Thủy. |
+| ゾンビ系 | **Hệ zombie** | Hệ ma pháp | Hệ ma pháp điều khiển và sửa chữa xác chết của Cương Thi Phù Thủy. |
+| 賢者系 | **Hệ hiền giả** | Hệ ma pháp | Hệ ma pháp giải phóng và giải trừ của Phù thủy xứ Edogawa. |
+| 傀儡系 | **Hệ khiển rối** | Hệ ma pháp | Hệ ma pháp điều khiển con rối của Pháp sư vùng Iruma. |
+| 霊弓魔法 | **Ma pháp cung tên linh hồn** | Ma pháp thợ săn | Ma pháp bước 1 tạo cung tên hoàng kim của Murakumo Kariya (chương 88). |
+| 不可知魔法 | **Ma pháp bất vô hình** | Ma pháp thợ săn | Ma pháp bước 2 ẩn thân và dẫn đường tên của Murakumo Kariya (chương 88). |
+| 空歩魔法 | **Ma pháp bước đi trên không** | Ma pháp kiếm thánh | Ma pháp đạp không khí phóng lên trời của Kiwada (chương 48, 88). |
+| 対空魔法 | **Ma pháp đối kháng trên không** | Ma pháp kiếm thánh | Ma pháp tầm xa phóng sóng xung kích hạ mục tiêu trên không của Kiwada (chương 48, 88). |
+| 拡声魔法 | **Ma pháp khuếch đại âm thanh** | Ma pháp sân khấu | Ma pháp hệ sân khấu khuếch đại âm thanh (chương 88). |
+| 拍動予知魔法 | **Ma pháp tiên tri một giây** | Ma pháp tiên tri | Ma pháp tiên tri tương lai trước 3 nhịp đập / một giây (chương 88). |
+| 一日予知魔法 | **Ma pháp tiên tri một ngày** | Ma pháp tiên tri | Ma pháp tiên tri tương lai trong một ngày (chương 88). |
+| 月齢予知魔法 | **Ma pháp tiên tri một tháng** | Ma pháp tiên tri | Ma pháp tiên tri theo tuần trăng / một tháng (chương 88). |
+| 公転周期予知魔法 | **Ma pháp tiên tri một năm** | Ma pháp tiên tri | Ma pháp tiên tri theo chu kỳ quỹ đạo / một năm (chương 88). |
+| 錬氷術魔法 | **Ma pháp luyện băng thuật** | Ma pháp băng | Ma pháp tạo băng hệ đóng băng (chương 17, 88). |
+| ダウンバースト魔法 | **Ma pháp bùng nổ** | Ma pháp băng | Ma pháp đóng băng thổi bay trên diện rộng của Lam Phù Thủy (chương 88). |
+| 館主魔法 | **Ma pháp Chủ quán** | Ma pháp | Hệ thống ma pháp của Yên Thảo Phù Thủy (chương 88). |
+| 召使魔法 | **Ma pháp Người hầu** | Ma pháp Chủ quán | Ma pháp triệu hồi/sai khiến người hầu của Yên Thảo Phù Thủy (chương 88). |
 
 ---
 
@@ -122,19 +164,19 @@
 | 射撃魔法基幹呪文『撃てア゛―』 | Thần chú then chốt của ma pháp xạ kích "Bắn đi (A-a-a)" | Thần chú sơ cấp | Câu chú xạ kích tốn ít ma lực nhất, nhưng người thường niệm một lần là ngất xỉu vì cạn kiệt ma lực. |
 | 凍る投げ槍ドゥ・ヴァアラー | Thương băng (Du Vaara) | Thần chú tấn công | Ma pháp tấn công hệ băng phóng ngọn thương băng hất văng mục tiêu hoặc đục thủng cửa ô tô. |
 | 焔よジン・ガ | "Hỡi ngọn lửa (Jin Ga)" | Thần chú then chốt | Thần chú then chốt của hỏa ma pháp do Kế Hỏa Phù Thủy sáng tạo; tốn ít ma lực nhưng dễ gây ma lực chảy ngược. |
-| 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | "Chỉ cần biết con trai bình an, móc mắt này ra cũng được" (Yomohorogejya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
-| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | Con ma vật ấy nhả ra (Mamugi ×××・×××), sắc trắng tinh khôi (Vaara) bao trùm khắp thế giới (Putorae Keyaabu-to), một mùa lại tăng thêm (Mata Gittagaida) | Đại ma pháp băng tuyết | Ma pháp bão tuyết diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
-| 狩りには×××キキ三つレトェあれば良いウェス・ァィヤ | Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya) | Thần chú khởi tạo cung tên ma pháp | Thần chú bước 1 của Murakumo tạo cung tên hoàng kim. |
-| 忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ | Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu) | Thần chú ẩn thân & quỹ đạo tên | Thần chú bước 2 của Murakumo che giấu sự hiện diện và dẫn đường tên từ tầng đối lưu. |
+| 息子の無事が分かるなら、この目を抉ってもいい (ヨモホロゲジュヤ・タケタテェエ、クンヌム・ワーア) | Chỉ cần biết con trai bình an (Yomohoro), ta nguyện móc đi đôi mắt này (Gejuya Taketateee, Kunnumu Wa-a) | Thần chú triệu hồi | Câu niệm chú triệu hồi con mắt sử ma của Mục Ngọc Phù Thủy. |
+| その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | **Con ma vật ấy nhả ra (Mamugi ××× ×××), sắc trắng tinh khôi (Vaara) bao trùm khắp thế giới (Putorae Keyaabu-to), một mùa mới lại tăng thêm (Mata Gittagaida)** | Đại ma pháp băng tuyết | Ma pháp bùng nổ (Downburst) diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
+| 狩りには×××キキ三つレトェあれば良いウェス・ァィヤ | Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya) | Ma pháp cung tên linh hồn | Thần chú bước 1 của Murakumo tạo cung tên hoàng kim. |
+| 忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ | Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu) | Ma pháp bất vô hình | Thần chú bước 2 của Murakumo che giấu sự hiện diện và dẫn đường tên từ tầng đối lưu. |
 | 狩るか×××・狩られるかポラ・×××× | Đi săn (×××) hay bị săn (Pora ××××) | Thần chú cường hóa sát thương cực hạn | Thần chú bước 3 tăng uy lực kinh thiên động địa nhưng nếu trượt sẽ phản phệ giết chết người dùng. |
 | 沸き立て×××我が××血潮デーニッ | Sục sôi đi (×××) dòng máu (××) của ta (Denitt) | Thần chú cường hóa thể chất | Thần chú cường hóa tốc độ và thể lực hệ Daenikh của Hiyori (học lại từ Hấp Huyết Pháp Sư). |
 | 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
 | 両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka） | "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?" | Thần chú thấu thị (Y tế / Chụp X-quang) | Câu thần chú thấu thị của Mục Ngọc Phù Thủy được bác sĩ ma pháp Ishiya dùng qua kỹ thuật Niệm Chú Đường Vòng với 3 cấp độ công suất để chụp X-quang chẩn đoán viêm ruột thừa cho Kenshi. |
-| 俺のザガァ゛今日はヌヲゥ終わるプオ。お前のンーロ明日にイュッン道標を×××クナック | "Của ta (Zagaa), ngày hôm nay (Nuwo) khép lại (Puo). Của ngươi (Nro), vào ngày mai (Iyun), vạch lối chỉ đường (××× Knack)..." | Thần chú tiên tri | Câu niệm chú nhìn trước tương lai của Tiên Tri Pháp Sư; thi triển nhiều lần liên tục sẽ gây ma lực chảy ngược làm tổn thương não bộ và thoái lui nhận thức về trạng thái trẻ con. |
+| 俺のザガァ゛今日はヌヲゥ終わるプオ。お前のンーロ明日にイュッン道標を×××クナック | **"Ngày hôm nay (Nuwo) Của ta (Zagaa) khép lại (Puo). Cho ngày mai (Iyun) của ngươi (Nro) một chỉ dẫn (××× Knack)"** | Thần chú tiên tri | Câu niệm chú nhìn trước tương lai của Tiên Tri Pháp Sư (Chương 47, 88); thi triển nhiều lần liên tục sẽ gây ma lực chảy ngược làm tổn thương não bộ và thoái lui nhận thức về trạng thái trẻ con. |
 | 風のケテネレ斬り方はゥラッスー岩鋼に××××習ったジェジュ | **Cách chém (Urassuu) của gió (Ketenere) đã học (Jeju) từ đá thép (××××)** | Ma pháp trảm kích | Ma pháp kiếm thuật phong hệ của Kiwada; chém ra đao phong sắc bén được ma thạch khuếch đại. |
 | その×××石像はププポ世界のプトラエ終わりまでトッ・カリフス墓を××守るだろうヂジミグ | **Tượng đá (Pupupo) đó (×××) sẽ canh giữ (Jijimigu) ngôi mộ (××) cho đến ngày tàn (To-Karifusu) của thế giới (Putorae)** | Thần chú Sazareishi | Thần chú tạo tượng đá hộ vệ (Gargoyle) có cánh từ Gremlin của Long Phù Thủy. |
-| 虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ | **Cách chạy (Utashi'a) của cầu vồng (Gyodo) đã học (Jeju) từ gió (Ketenere)** | Không hành ma pháp | Ma pháp không bộ (bước đi trên không) của Kiwada, giúp đạp không khí phi vút lên trời. |
-| 鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ | **Cách hạ (Ukoiro) loài chim (Nyankya) đã học (Jeju) từ cầu vồng (Gyodo)** | Ma pháp xung kích rơi rụng | Ma pháp tầm xa của Kiwada, phóng ra sóng xung kích vô hình đè nặng ép mục tiêu trên không rơi xuống. |
+| 虹のギョド駆け方はゥタシッァ風にケテネレ習ったジェジュ | **Cách chạy (Utashi'a) của cầu vồng (Gyodo) đã học (Jeju) từ gió (Ketenere)** | Ma pháp bước đi trên không | Ma pháp bước đi trên không của Kiwada, giúp đạp không khí phi vút lên trời. |
+| 鳥のニャンキャ落とし方はゥコィロ虹にギョド習ったジェジュ | **Cách hạ (Ukoiro) loài chim (Nyankya) đã học (Jeju) từ cầu vồng (Gyodo)** | Ma pháp đối kháng trên không | Ma pháp đối kháng trên không (tầm xa) của Kiwada, phóng ra sóng xung kích vô hình đè nặng ép mục tiêu trên không rơi xuống. |
 | 大発見××××！　焔ってジン・ガ燃えてるツシンガらしいよナァシンカ | **Phát hiện lớn (××××)! Ngọn lửa (Jin Ga) hình như là (Naashinka) đang cháy (Tsushinga) đó!** | Hỏa ma pháp cường hóa | Câu chú hỏa diễm của Long Phù Thủy bọc thêm vào hơi thở Breath của rồng sau khi nuốt Gremlin. |
 | 火山も×××××その星灯りにキァキヤ耐え兼ねてロヲウォリ、身を縮めエンィエンシュォアベギ大地に・チッーテ隠れたッピカ | **Núi lửa cũng (×××××) không chịu nổi ánh sao đó (Kyakya rowowori), co mình (Enyenshuoabegi) trốn vào lòng đất (Chitte ppika)** | Câu Thần Chú | Thần chú thu nhỏ kích thước của Tri Chu Phù Thủy tác dụng lên mồi nhử |
 | 汝をシスゥ我が××騎士にトオィンク任ずるサァオ。二心××あればオーオ魔力で××××応えよデェナェイ | **Bổ nhiệm ngươi (Sisuu) làm kỵ sĩ của ta (Toonku saao). Nếu có hai lòng (××), hãy lấy ma lực (Oo) mà đáp lại (×××× denaee)** | Câu Thần Chú | Thần chú khế ước cưỡng chế phục tùng của Băng Arataki |
@@ -145,11 +187,11 @@
 | 我らはナウテッ城塞ドッド | **Chúng ta là (Nautet) pháo đài (Doddo)** | Thần chú ma pháp | Ma pháp phòng ngự tạo bức tường chắn bán trong suốt giữa không trung của phù thủy hộ vệ băng Arataki. |
 | 撃ち砕けダゥア゛ー | **Bắn nát đi (Dau-a-a)** | Thần chú ma pháp | Ma pháp tấn công sở trường của Phù Thủy Phương Bắc phóng ra quả cầu sáng màu trắng; câu chú ngắn hơn ma pháp thương băng, khi kết hợp với vòng nén ma pháp sẽ hóa thành viên đạn trắng sắc bén. |
 | 共にトゥガ立ち向かおう・クムヂトオァ。命尽きるまで×××××××× | **Cùng nhau (Tuga) đương đầu (Kumujitooa). Cho đến khi mạng sống chấm dứt (××××××××)** | Thần chú cường hóa | Ma pháp cường hóa nhiều mục tiêu của Conrad dùng chung từ then chốt với ma pháp khiển rối của Pháp sư vùng Iruma. |
-| Youダル notタル grantedクェァ・ an× audience××ピヲパ | **Ngươi (Daru) không (Taru) được ban (Kuea) quyền (×) tiếp kiến (×× Piwopa)** | Thần chú phòng hộ | Câu chú tiếng Anh do Glenn Grayling niệm khi đứng chắn bảo vệ Conrad. |
+| Youダル notタル grantedクェァ・ an× audience××ピヲパ | **You (Daru) not (Taru) granted (Kuea) an (×) audience (×× Piwopa)** | Thần chú phòng hộ | Câu chú tiếng Anh do Glenn Grayling niệm khi đứng chắn bảo vệ Conrad. |
 | 若木のンウェンド一葉ノミナまでもがッロー王のタルクェァ帰還をヅュフェン信じたニュフェン | **Đến cả (Rroo) một chiếc lá (Nomina) của cây non (Nwendo) cũng tin vào (Nyufen) sự trở về (Dyufen) của đức vua (Tarukwea).** | Ma pháp đặt điểm trở về | Lời niệm tạo vòng tròn vàng đánh dấu điểm trở về cố định. |
-| 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Hỡi biển cả (Nerika)・hỡi núi non (Purika), con đường (Vuei) hãy mở ra (Yoyo). Đầu (Zankumu) hãy cúi xuống (Royora), đức vua (Tarukwea) khải hoàn (Dyujen).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
+| 海よネリカ・山よプーリカ、道をヴエイ開けよヨョ。頭をザンクム垂れよロヨラ、王のタルクェァ凱旋だヅュジェン | **Biển cả (Nerika), núi non (Purika), hãy mở đường (Vuei Yoyo). Hãy cúi đầu (Zankumu) đón chào (Royora) sự khải hoàn (Dyujen) của nhà vua (Tarukwea).** | Ma pháp trở về | Lời niệm đưa cá nhân biến thành hạt vàng kim quay về điểm đã đánh dấu. |
 | 竜変身魔法「空を飛び××××・××、火を吐けばニーテッテッタテ、蜥蜴も竜ナグ・ナズグ・エンィエンシュォア」 | **Bay trên trời (××××・××), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nag Nazg Enienshoa)** | Thần chú biến hình | Ma pháp hóa rồng hệ tự tác động biến người dùng thành rồng; niêm phong vào cuộn phép chỉ chính người niêm phong mới kích hoạt được. |
-| It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ | **Đó là (Riio) sức mạnh (××) vượt trội (××) trên tất cả (Tnuu) khắp thế giới (Putorae). Sục sôi đi (×××) dòng máu (××) của ta (Denitt).** | Thần chú cường hóa | Câu thần chú tự cường hóa do Conrad Williams niệm trong trận đánh Thao Thiết tại Denver. |
+| It'sリィオ over×× power×× ofッ allヌ overー theプト worldラエ.Fervor×××, my×× bloodデーニッ | **It's over power of all over the world (Riio ×× ×× nu-puto rae). Fervor, my blood (×××, ×× Deenit).** | Thần chú cường hóa | Câu thần chú tự cường hóa do Conrad Williams niệm trong trận đánh Thao Thiết tại Denver. |
 | 凍れヴァアラー | **Đóng băng đi (Vaara)** | Thần chú hệ băng | Câu thần chú cơ bản hệ Vaara, được Kenshi đưa vào ma pháp trận nguyền rủa chống trộm cho Kyanos. |
 | かくしてミャオン泉はェトロヴ守り人のカー××味をエツァァト覚えたーッノ | **Thế rồi (Myaon), con suối (Etorovu) đã nhớ lấy (-tno) mùi vị (Etsaato) của người canh giữ (Kaa ××)** | Thần chú về suối | Lời niệm ma pháp thất bại liên quan tới suối do Hiyori đọc thử tại Chương 82. |
 | 千年ギギッタ××ぶりのトゥルドトォー再会に××××、泉守はェトロヴ・カようやくケッネス笑ったリリリ | **Trước cuộc hội ngộ (××××) sau (Turudotoo) ngàn năm (Gigitta ××), người canh suối (Etorovu Ka) cuối cùng cũng (Kennesu) đã cười (Ririri)** | Thần chú về suối | Lời niệm thứ hai về suối không phát huy hiệu quả (ma pháp thất bại) do Hiyori đọc thử tại Chương 82. |
@@ -158,7 +200,20 @@
 | ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
 | 慈悲深いウェウェンタだろうクワフケ？ 命尽きれば××××××××解放される××ラァ×のだからエスァケ | **Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) thì sẽ được giải thoát (××raa× Esuake)** | Câu thần chú | Câu niệm chú ma pháp khiển rối của Pháp sư vùng Iruma (Chương 86); đánh dấu cần người dùng duyệt phiên âm. |
 | 瓦礫のュラウト魔女クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
-| 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka)... Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)** | Thần chú | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển, đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
+| 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!** | Thần chú băng | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển (Chương 5, 87, 88), đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
+| 月影も××・涼風も全て××フィフィ・氷になればいいイィヴァアラー | **Ánh trăng (××) lẫn gió mát (×× Fifi), tất cả hãy hóa thành băng (Iivaara)** | Thần chú băng | Ma pháp luyện băng thuật hệ đóng băng (chương 17, 88). |
+| 教えてくれ×××クナック、来月もスパスハス・満月かトシャーチァ？ | **Hãy chỉ cho ta (××× Kunak), liệu trăng tháng sau có tròn (Subasuhasu Toshaachia)?** | Thần chú tiên tri | Ma pháp tiên tri một tháng của Tiên Tri Pháp Sư (chương 7, 88). |
+| 君を愛しているナトゥ・ヤウェ。でもデンニェ僕はクララ悪魔だからバァィエン、これがフクシッワ僕のクララ愛の形なんだよフィフィ・ヤウェ | **Ta yêu em (Natu Yawe). Nhưng (Dennye) ta (Kurara) là ác ma (Baa-ien), nên đây chính là (Fukushiiwa) cách yêu (Fifi Yawe) của ta (Kurara).** | Thần chú ác ma | Ma pháp nguyền rủa hệ ác ma (chương 23, 37, 88). |
+| 小石にもッププ悩み事ぐらいヴィビィディあるさオーオ | **Đến cả sỏi đá (Ppupu) cũng có muộn phiền (Vibiidi O-o)** | Thần chú tế thạch | Ma pháp điều khiển đá của Tế Thạch Phù Thủy (chương 33, 88). |
+| 誰よりもンシュォンまずウータッ自分を×××愛しなさいヤーウェ | **Trước hết (Uutak) hãy yêu thương lấy (Nshon) bản thân mình (×××) hơn bất kỳ ai (Yaawe).** | Thần chú thánh nữ | Ma pháp phản xạ ma pháp của Thánh nữ Rushe (chương 37, 88). |
+| 結晶の季節グリスタ・が巡るヒァーズィ。幽界捕食者の×××××恵みあれウェウェント | **Mùa kết tinh luân chuyển (Grysta Hiazi). Nguyện ban ân huệ từ loài săn mồi cõi U Giới (××××× Wewento)** | Thần chú thực vật | Ma pháp phì nhiêu gốc của Hoa Phù Thủy (chương 10, 88). |
+| 人カーマイならざるカパジャこの身なれどエンィエンシュォア・ウー、せめて×××・体だけでも×ダガド・人らしくミェ・カーマイ | **Dù thân xác này không phải con người (Kamai-Kapaja), nhưng ít nhất (En-en-shuoa U), dù chỉ là cơ thể này thôi (× Dagado), cũng xin được tựa như một con người (Mye-kamai).** | Thần chú biến hình | Ma pháp biến hình người (chương 13, 88). |
+| 大地のプーラプ大穴よりギャガ来たりてボヲロォ | **Từ vực sâu (Gyaga) của lòng đất (Purapu), hãy đến đây (Boworoo)** | Thần chú đất | Ma pháp hệ đất (chương 52, 88). |
+| 岩鋼の鍛え方は祖父に習った | **Cách rèn đá thép đã học từ ông nội** | Thần chú kiếm thánh | Ma pháp tạo vũ khí hệ kiếm thánh (chương 88). |
+| 子の育て方は鳥に習った | **Cách nuôi dạy con đã học từ loài chim** | Thần chú kiếm thánh | Ma pháp tối ưu hóa rèn luyện hệ kiếm thánh (chương 88). |
+| 生きる喜びは子に習った | **Niềm vui được sống đã học từ đứa con** | Thần chú kiếm thánh | Ma pháp truyền đạt thiện cảm hệ kiếm thánh (chương 88). |
+| 千年かけてようやく運命を躓かせた | **Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã được một lần** | Thần chú trị liệu | Ma pháp trị liệu sơ cấp hệ trị liệu (chương 88). |
+| 言葉にできないものにこそ価値がある、と賢者は言った | **Thứ không thể diễn đạt bằng lời mới có giá trị, nhà hiền giả đã nói vậy** | Thần chú hiền giả | Ma pháp giải trừ ma pháp hệ hiền giả (chương 88). |
 
 ---
 
@@ -170,7 +225,7 @@
 | キュアノス / 竜炉彫七層型青魔杖キュアノス | Kyanos / Lam Ma Trượng Bảy Tầng Khắc Lò Phản Ứng Rồng Kyanos | Trượng phép | Trượng băng chuyên dụng 7 tầng kết cấu Kenshi chế tác riêng cho Lam Phù Thủy. |
 | 正十二面体フラクタル型魔法杖アレイスター | Trượng Phép Fractal Thập Nhị Diện Đều Aleister (Aleister) | Trượng phép nghiên cứu | Trượng phép nghiên cứu Kenshi làm riêng cho Giáo sư Ohinata, có cơ chế an toàn triệt giảm uy lực. |
 | 魔力逆流防止魔法杖 | Trượng phép ngăn ma lực chảy ngược | Trượng phép | Ý tưởng trượng phép mới do Giáo sư Ohinata đề xuất giúp ngăn dòng ma lực chảy ngược. |
-| メビウス連環錫杖ハリティ | Tích trượng liên hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenshi chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
+| メビウス連環錫杖ハリティ | Tích Trượng Liên Hoàn Mobius Hariti | Trượng phép | Trượng phép chuyên dụng Kenshi chế tác riêng cho Địa Ngục Phù Thủy từ ma thạch hổ phách; gồm 7 vòng Mobius liền khối và cán gỗ bồ đề. |
 | 十三祭具 | Mười ba tế cụ | Bộ khí cụ ma pháp | Bộ 13 dải Mobius gồm 12 vòng nhỏ chia sẻ ma lực và 1 vòng lớn làm tiêu điểm phóng xuất ma pháp, chế tác từ Gremlin 80mm của Đại Quái Thú. |
 | 血杖ヴァンピール | Huyết Trượng Vampir | Trượng phép | Trượng ma thạch đầu tiên do Đại Học Ma Pháp Tokyo chế tạo từ ma thạch Blood Moon, Kyogoku Yamato sử dụng làm tiên phong trong chiến dịch tái chiếm quận Minato. |
 | 焦点杖 | Trượng tiêu điểm | Khí cụ ma pháp | Cây trượng chỉ huy trong bộ Mười ba tế cụ nghi thức ma pháp, dùng để định vị mục tiêu và phóng xuất ma pháp tập hợp. |
@@ -205,6 +260,7 @@
 | 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
 | 治癒スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
+| 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
 
 ---
 
@@ -305,6 +361,8 @@
 | 旧五大生存圏 | **Năm vùng sinh tồn lớn trước kia** | Khu vực | Năm cộng đồng người sống sót quy mô lớn tại Nhật Bản sau thảm họa Gremlin. |
 | 戦闘学科 | **Khoa Chiến đấu** | Tổ chức | Khoa thuộc Đại Học Ma Pháp Tokyo chuyên đào tạo chiến đấu thực chiến cho các Ma Thuật Sư. |
 | ゾンビパニック | **Cuộc khủng hoảng zombie** | Sự kiện | Biến cố hàng triệu zombie do Cương Thi Phù Thủy điều khiển bất ngờ tràn vào tấn công Tokyo trong đêm trăng non. |
+| 東京魔法医院 | **Bệnh viện Ma pháp Tokyo** | Tổ chức y tế | Bệnh viện lớn tại quận Chiyoda thực hiện nền y tế tiên tiến nhất tại Tokyo (chương 88). |
+| 品川金属加工工場 | **Nhà máy gia công kim loại Shinagawa** | Cơ sở công nghiệp | Nhà máy gia công kim loại và tinh luyện hợp kim ký tự ma pháp hàng đầu Nhật Bản tại Shinagawa do 0933 làm chủ sở hữu (chương 88). |
 
 ---
 
@@ -410,6 +468,9 @@
 | 魔力回復薬 (Maryoku Kaifukuyaku) | **Thuốc hồi phục ma lực** | Dược phẩm | Loại thuốc giúp hồi phục ma lực tuy tác dụng phụ nặng nhưng Tokyo đã có được. |
 | リバースエンジニアリング | **Kỹ thuật đảo ngược** | Kỹ thuật | Quá trình tháo rời và phân tích Gremlin Ma Vương để rút ra nguyên lý, công nghệ áp dụng vào chế tác trượng phép. |
 | 魔法言語学 / 魔法言語学科 | **Ngôn ngữ học ma pháp / Khoa Ngôn ngữ học Ma pháp** | Học thuật / Tổ chức | Bộ môn nghiên cứu cấu trúc phát âm, chữ viết và cội nguồn của ma pháp ngữ tại Đại Học Ma Pháp Tokyo do Ohinata Kei đứng đầu. |
+| アルラウネの秘蜜 | **mật ngọt bí mật của Alraune** | Dược phẩm tự nhiên | Bí dược giữ gìn tuổi trẻ và kéo dài tuổi thọ do Alraune tạo ra mỗi năm một giọt, trào ra đầy thùng khi Alraune chết (chương 88). |
+| グレムリン動力 | **năng lượng Gremlin** | Kỹ thuật Gremlin | Lĩnh vực nghiên cứu tại Khoa Công nghệ Gremlin về việc tạo nguồn động lực/năng lượng từ Gremlin (chương 88). |
+| グレムリン遮断空間 | **không gian cách ly Gremlin** | Kỹ thuật Gremlin | Lĩnh vực nghiên cứu tại Khoa Công nghệ Gremlin về không gian ngăn cách/cách ly ảnh hưởng của Gremlin (chương 88). |
 
 ---
 

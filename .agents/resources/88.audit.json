@@ -1,0 +1,40 @@
+{
+  "agent": "novel-editor",
+  "chapter": 88,
+  "aligned_sha256": "6f2ff60b5d2110eef8a0ca5f390d915f21b886d0922519b4ee93a969f444d3a1",
+  "summary": "Bản dịch Chương 88 bám sát nguyên tác, giữ tốt cấu trúc niên biểu, hệ thống thuật ngữ ma cụ và quy chuẩn niệm chú ma pháp. Chỉ cần tinh chỉnh 4 điểm nhỏ gồm lược tiền tố 'Vị', sửa cách dịch 'お膝元' ('dưới trướng'), bỏ cụm bồi thừa và chỉnh cụm dịch bám chữ 'dùng phân biệt'.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 89,
+      "current_text": "23/9: Hoàn thành Tích Trượng Liên Hoàn Mobius Hariti. Tặng cho Địa Ngục Phù Thủy. Vị phù thủy lên đường du hành.",
+      "proposed_text": "23/9: Hoàn thành Tích Trượng Liên Hoàn Mobius Hariti. Tặng cho Địa Ngục Phù Thủy. Phù thủy lên đường du hành.",
+      "reason": "Loại bỏ tiền tố Translationese 'Vị' trước danh từ chỉ vai trò/chức danh ('魔女は旅立つ。').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1"
+    },
+    {
+      "id": 2,
+      "line_approx": 377,
+      "current_text": "Những nơi này không sáp nhập vào các cộng đồng quy mô lớn vì nhiều lý do như: địa hình tương đối dễ phòng thủ, nằm dưới trướng của một ma vật hùng mạnh không bận tâm dù con người sống trong lãnh địa của nó, hoặc bị ràng buộc về sản xuất lương thực nên không thể rời bỏ đất đai.",
+      "proposed_text": "Những nơi này không sáp nhập vào các cộng đồng quy mô lớn vì nhiều lý do như: địa hình tương đối dễ phòng thủ, nằm ngay sát bên một ma vật hùng mạnh không bận tâm dù con người sống trong lãnh địa của nó, hoặc bị ràng buộc về sản xuất lương thực nên không thể rời bỏ đất đai.",
+      "reason": "Từ 'お膝元' nghĩa là ngay sát bên hoặc dưới bóng, không phải 'dưới trướng' (mang sắc thái thuộc hạ phục tùng, lệch nghĩa với ý ma vật chỉ không bận tâm dù con người sống trong lãnh địa của nó).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 3,
+      "line_approx": 787,
+      "current_text": "Hệ bác sĩ - Ma pháp trị liệu sơ cấp \"Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã được một lần\"",
+      "proposed_text": "Hệ bác sĩ - Ma pháp trị liệu sơ cấp \"Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã\"",
+      "reason": "Lược bỏ cụm bồi thừa 'được một lần' không có trong nguyên tác ('千年かけてようやく運命を躓かせた'), giúp câu gọn và khớp dung lượng gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 931,
+      "current_text": "Có thể dùng phân biệt giữa chế độ trượng thông thường và chế độ súng khi bung cơ cấu.",
+      "proposed_text": "Có thể chuyển đổi sử dụng giữa chế độ trượng thông thường và chế độ súng khi bung cơ cấu.",
+      "reason": "Thay cụm dịch bám chữ 'dùng phân biệt' ('使い分ける') bằng 'chuyển đổi sử dụng' để câu tiếng Việt tự nhiên và rõ nghĩa hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    }
+  ]
+}

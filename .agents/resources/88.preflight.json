@@ -1,0 +1,93 @@
+{
+  "chapter": 88,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "疑似的",
+      "jp_start_line": 1124,
+      "ai_risk_escalation": "giả lập",
+      "mandatory_plain_vietnamese": "mô phỏng",
+      "rule_reference": "Table 3"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 172,
+      "ai_risk_escalation": "yêu thú",
+      "mandatory_plain_vietnamese": "ma vật",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 912,
+      "ai_risk_escalation": "chẳng thể, chẳng thể nào",
+      "mandatory_plain_vietnamese": "không thể",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "統治",
+      "jp_start_line": 268,
+      "ai_risk_escalation": "ách thống trị",
+      "mandatory_plain_vietnamese": "cai quản",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "非常に",
+      "jp_start_line": 482,
+      "ai_risk_escalation": "tột độ, cực độ",
+      "mandatory_plain_vietnamese": "rất",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "修得",
+      "jp_start_line": 40,
+      "ai_risk_escalation": "lĩnh hội",
+      "mandatory_plain_vietnamese": "học được",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "左右",
+      "jp_start_line": 1024,
+      "ai_risk_escalation": "tả hữu",
+      "mandatory_plain_vietnamese": "hai bên",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 408,
+      "jp_sentence": "地形的に防衛が比較的容易、人間が縄張り内にいても気にしない強力な魔物のお膝元、食料生産の制約上土地を離れられない、などの理由により大規模コミュニティへの合流をしていない。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Những nơi này không sáp nhập vào các cộng đồng quy mô lớn vì nhiều lý do như: địa hình tương đối dễ phòng thủ, nằm dưới trướng của một ma vật hùng mạnh không bận tâm dù con người sống trong lãnh địa của nó, hoặc bị ràng buộc về sản xuất lương thực nên không thể rời bỏ đất đai.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "note": "Đưa động từ chính lên đầu để tách rõ phần liệt kê lý do, tránh câu nhánh trái nặng nề; dùng từ khách quan."
+    },
+    {
+      "jp_start_line": 482,
+      "jp_sentence": "グレムリン災害最初期から治癒魔法があったため、他の地域では生存不可能だった人が非常に多く生き残っている。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Do có ma pháp trị liệu ngay từ thời kỳ đầu của thảm họa Gremlin, rất nhiều người đáng lẽ không thể sống sót ở các khu vực khác đã giữ được mạng sống.",
+      "note": "Giữ nguyên nhịp nhân-quả 2 vế, dịch '非常に多く' mộc mạc là 'rất nhiều', không phóng đại."
+    },
+    {
+      "jp_start_line": 1024,
+      "jp_sentence": "大円環の左右に三つずつ小円環を下げており、全ての輪はメビウスの輪の形状になっている。同時詠唱をしても異常震動を起こさず壊れない。魔法増幅効果は等倍。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Hai bên vòng tròn lớn treo mỗi bên ba vòng tròn nhỏ, tất cả các vòng đều mang hình dạng dải Mobius. Dù niệm chú đồng thời cũng không gây ra rung chấn bất thường và không bị vỡ. Hệ số khuếch đại ma pháp là 1 lần.",
+      "note": "Giữ nhịp 3 câu gãy gọn; thay '左右' bằng 'Hai bên' thuần Việt, dịch kỹ thuật chính xác."
+    },
+    {
+      "jp_start_line": 1124,
+      "jp_sentence": "正十二面体フラクタル構造を球体核で覆った魔石杖。疑似的な二種類の魔法の同時発動が可能なトリッキー性能。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Cây trượng ma thạch có phần lõi cấu trúc fractal thập nhị diện đều được bọc bằng lớp nhân hình cầu. Sở hữu tính năng khá lắt léo là có thể mô phỏng việc kích hoạt cùng lúc hai loại ma pháp.",
+      "reference": "human-samples.md Mục 18.1",
+      "note": "Diệt bẫy danh từ hóa và từ cấm 'giả lập', chuyển sang 'có thể mô phỏng việc kích hoạt' theo mẫu 18.1."
+    },
+    {
+      "jp_start_line": 1270,
+      "jp_sentence": "大利曰く「現在の地球の魔法学レベルを幼児の積み木ブロック遊びだとすると、魔王グレムリンは宇宙ステーションぐらいある」。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Theo lời Oori, \"nếu ví trình độ ma pháp học hiện tại của Trái Đất như trò chơi xếp khối gỗ của trẻ nhỏ, thì Gremlin Ma Vương phải tầm cỡ một trạm vũ trụ\".",
+      "note": "Giữ nguyên phép so sánh mộc mạc, chuyển '曰く' thành 'Theo lời Oori' tự nhiên."
+    }
+  ]
+}

@@ -132,7 +132,7 @@
 
 - **Điểm sáng người dịch cần học tập:**
   - **[9.1] Khẩu ngữ đanh gọn, không lạm dụng từ lóng bỗ bã:** `クソ邪魔` được dịch mộc mạc và đúng tính chất cản trở giao thông, tránh lạm dụng tiếng lóng chợ búa.
-  - **[9.2] Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng như *"tính thuận tiện khi bảo trì"*, *"thay đổi quy cách"*, người dịch dùng cách diễn đạt ngắn gọn: *"khả năng bảo trì"*, *"thay đổi đôi chút thông số"*; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
+  - **[9.2] Diễn đạt kỹ thuật gãy gọn, tinh tế:** Thay vì dùng những từ ngữ hành chính/kỹ thuật khô cứng, người dịch dùng cách diễn đạt trực tiếp, gãy gọn; miêu tả cấu trúc vỡ rã tự nhiên *"khi hỏng, nó không bị cong hay biến dạng mà sẽ vỡ thành từng mảnh"*.
 
 ---
 
@@ -150,8 +150,7 @@
   > 「お願いね」
 
 - **Bản dịch chuẩn người dịch (VI):**
-  > Với Shirokarasu, chuyện đó là lẽ đương nhiên. Ngu hết chỗ nói. Phù Thủy Ome là một ả điên khăng khăng bám trụ bảo vệ một thành phố không một bóng người. Đâu chỉ có vấn đề về đầu óc, cô ta còn là kẻ mạnh nhất vượt trội, một quả bom hạt nhân sống giữa tập thể những kẻ siêu việt. Chọc vào thì chỉ có nước tan xác.
-  > Tốt nhất là tránh xa phù thủy ra cho lành.
+  > Với Shirokarasu, chuyện đó là lẽ đương nhiên. Ngu hết chỗ nói. Phù Thủy Ome là một ả điên khăng khăng bám trụ bảo vệ một thành phố không một bóng người. Đâu chỉ có vấn đề về đầu óc, cô ta còn là kẻ mạnh nhất vượt trội, một quả bom hạt nhân sống giữa tập thể những kẻ siêu việt. Chọc vào thì chỉ có nước tan xác. Tốt nhất là tránh xa phù thủy ra cho lành.
   > Chính vì thế, trượng mẫu năm 25 cực kỳ khó kiếm, ngay cả Watarikarasu cũng mới chỉ giao dịch thành công đúng một cây duy nhất. Thế thôi đấy.
   > ...Ma pháp đó vừa ngốn ma lực vô lý so với hiệu quả vừa duy trì không nổi mười phút, uy lực cũng chỉ làm nứt xương nhưng được cái đánh lén tốt nên vẫn rất được cô ưa chuộng.
   > ..."Thưa Boss, xong rồi ạ."
@@ -436,16 +435,16 @@
 
 - **Bản gốc (JP):**
   > 以前忙し過ぎて世話を忘れ観葉植物を枯らしてしまってから、手のかからないサボテンしか置いていない。
-  > 歯磨きをしたらパジャマのまま眼鏡をかけ、タッパーに入れていた食事を耐熱皿に移し火魔法で温める。
+  > 歯磨きをしたらパジャマのまま眼鏡をかけ、タッパーに入れていた食事を耐熱皿に移し火魔法で温める。そして加熱している間、園芸書を黙々と読む。
 
 - **Bản dịch chuẩn người dịch (VI):**
   > Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô, ông chỉ đặt mỗi xương rồng không tốn công chăm chút.
-  > Đánh răng xong, ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên, chuyển phần cơm để trong hộp nhựa sang đĩa chịu nhiệt và dùng hỏa ma pháp hâm nóng.
+  > Đánh răng xong, ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên, chuyển phần cơm để trong hộp nhựa sang đĩa chịu nhiệt và dùng hỏa ma pháp hâm nóng. Trong lúc đợi hâm nóng, ông lặng lẽ đọc sách về làm vườn.
 
 - **Điểm sáng người dịch cần học tập:**
   - **[25.1] Thể hiện rõ mốc thời gian và chuỗi nguyên nhân – kết quả (`以前忙し過ぎて世話を忘れ観葉植物を枯らしてしまってから`):** Thay vì dịch nén cụt kiểu AI (*"Sau lần trước bận quá quên chăm sóc làm cây cảnh chết khô"*), người dịch bổ sung các từ chức năng chỉ mốc thời gian kéo dài tới hiện tại (`Kể từ lần...`) và quan hệ nhân quả (`vì ... nên ...`), giúp câu văn thể hiện trọn vẹn mốc thời gian nào, nguyên nhân vì sao và dẫn tới kết quả gì.
   - **[25.2] Phân biệt trần thuật (`quá + tính từ`) với cảm thán (`tính từ + quá`):** Tránh dùng `"bận quá"` vốn mang sắc thái cảm thán khẩu ngữ (như *"tôi bận quá không làm được đâu"*) trong câu trần thuật khách quan; chuyển sang `"vì quá bận"` để giữ đúng giọng kể tự nhiên.
-  - **[25.3] Tách bạch trạng thái nền và hành động của chủ thể (`パジャマのまま眼鏡をかけ`):** Khi chủ thể thực hiện hành động trong một trạng thái nền, tránh ghép dính trực tiếp (*"ông vẫn mặc nguyên đồ ngủ đeo kính lên"*) khiến động từ dễ bị hiểu nhầm là gắn với danh từ trạng thái (`đồ ngủ`). Cần dùng từ nối hoặc từ chức năng hợp lý trong giới hạn rules (như `rồi`, `mà`, `trong lúc vẫn...`, cụ thể ở đây là `"ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên"`) để làm rõ chủ thể (`ông`) đang làm gì trong trạng thái nào.
+  - **[25.3] Tách bạch trạng thái nền và hành động của chủ thể (`パジャマのまま眼鏡をかけ`):** Khi chủ thể thực hiện hành động trong một trạng thái nền, tránh ghép dính trực tiếp (*"ông vẫn mặc nguyên đồ ngủ đeo kính lên"*) khiến động từ dễ bị hiểu nhầm là gắn với danh từ trạng thái (`đồ ngủ`). Cần dùng từ nối hoặc từ chức năng hợp lý trong giới hạn rules (như `rồi`, `mà`, `trong lúc vẫn...`, cụ thể ở đây là `"ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên"`) để làm rõ chủ thể (`ông`) đang làm gì trong trạng thái nào. Tương tự, `園芸書` được dịch là `"sách về làm vườn"` (thêm giới từ `"về"` tránh ghép `"đọc sách làm vườn"`), đồng thời lược `そして` ở đầu câu kế tiếp (`"Trong lúc đợi hâm nóng,"`, không dịch máy thành `"Và trong lúc đợi hâm nóng,"`).
 
 
 ---

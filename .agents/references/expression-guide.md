@@ -55,10 +55,10 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Cách giữ nhịp 1:1 chuẩn:** Khi ngữ cảnh tiếng Việt đã đủ rõ và tự nhiên mà không cần đổi cấu trúc gộp câu hay bỏ dấu phẩy, chuyển phần nội dung liên quan (`định giá`) về chung vế 1 và giữ dấu phẩy cùng vế 2 làm phần mô tả cách ghi/trạng thái của danh sách.
 - **Mẫu đối chiếu:** `23.1`.
 
-### 1.6. Tách Bạch Trạng Thái Nền Với Hành Động Chính & Tránh Gắn Nhầm Cụm Bổ Nghĩa (`〜のまま〜する`, `Danh từ + Động từ`)
-- **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật mô tả chủ thể đang ở trong một trạng thái nền (`パジャマのまま眼鏡をかけ`) rồi thực hiện một hành động tiếp theo, hoặc danh từ đi liền cụm hành động (`園芸書` — sách về làm vườn).
-- **Vấn đề nếu dịch ghép sát không có từ nối/giới từ:** Nếu đặt liền nhau (`"ông vẫn mặc nguyên đồ ngủ đeo kính lên"` hoặc `"đọc sách làm vườn"`), động từ/cụm hành động dễ bị gắn nhầm vào danh từ đứng ngay trước (`đồ ngủ` đeo kính, `sách` đang làm vườn), làm mờ chủ thể hoặc sai nghĩa.
-- **Cách xử lý chuẩn (tránh hiểu máy móc):** Chỉ bổ sung **từ nối hoặc từ chức năng ở mức giới hạn trong nội bộ câu** tại đúng chỗ dễ gắn nhầm (ví dụ: `"mặc nguyên đồ ngủ rồi đeo kính lên"`, `"sách về làm vườn"`). **Không** chèn từ nối máy móc ở đầu câu mới sau dấu chấm (như thêm `"Và"` trước `"Trong lúc đợi hâm nóng,"`) khi câu sau đã mở đầu cho một hành động mới rõ ràng.
+### 1.6. Tách Bạch Trạng Thái Nền Với Hành Động Chính & Tránh Gắn Nhầm Cụm Bổ Nghĩa (`〜のまま〜する`, danh từ ghép chủ đề)
+- **Dấu hiệu nhận diện:** Câu trần thuật mô tả chủ thể đang ở trong một trạng thái nền rồi làm hành động tiếp theo (`パジャマのまま眼鏡をかけ` — *mặc nguyên đồ ngủ rồi đeo kính lên*), hoặc danh từ ghép chủ đề khi dịch sang tiếng Việt dễ rơi vào dạng `Danh từ + Hành động` (`園芸書` — *sách về làm vườn*).
+- **Vấn đề nếu dịch ghép sát không có từ nối/giới từ:** Đặt liền nhau (*"ông vẫn mặc nguyên đồ ngủ đeo kính lên"* hoặc *"ông lặng lẽ đọc sách làm vườn"*) khiến cụm hành động phía sau dễ bị gắn nhầm vào danh từ đứng ngay trước (`đồ ngủ` đeo kính, `sách` đang làm vườn), làm mờ chủ thể hoặc tối nghĩa.
+- **Cách xử lý chuẩn (tránh hiểu máy móc):** Chỉ bổ sung **từ nối hoặc giới từ tối thiểu trong nội bộ câu** tại đúng chỗ dễ gắn nhầm (*"mặc nguyên đồ ngủ rồi đeo kính lên"*, *"đọc sách về làm vườn"*). Ngược lại, **không** dịch máy liên từ đầu câu như `そして` *(và)* thành `"Và"` ở câu kế tiếp (ví dụ `そして加熱している間、...` → `"Trong lúc đợi hâm nóng, ông lặng lẽ đọc sách về làm vườn."`) khi câu sau đã có trạng ngữ mở mạch rõ ràng.
 - **Mẫu đối chiếu:** `25.3`.
 
 ### 1.7. Chuyển Vế Đưa Hành Động Lên Sát Chủ Thể Để Tránh Ngắt Mạch (`Chủ thể + Hành động, Bổ trợ giải thích`)
@@ -89,7 +89,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - Giữ dấu hiệu nghe kể, suy đoán hoặc dẫn nguồn ở mức nguyên tác thể hiện.
 - Rà từ chỉ mức độ, từ gợi tâm trạng và từ đệm trong lời kể hoặc câu giải thích cơ chế. Giữ sắc thái khẩu ngữ hay cảm thán khi câu gốc có bằng chứng tương ứng và đúng điểm nhìn nhân vật.
 
-**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`, `26.2`.
+**Mẫu đối chiếu:** `21.1`, `21.3`, `21.4`, `21.5`, `25.1`, `25.2`, `26.2`.
 **Mẫu nạp theo pha:** `21.1`.
 
 > **Ví dụ mẫu (`human-samples.md` Mục 21.1) — Giữ sắc thái trần thuật khách quan, loại bỏ từ cảm thán `"lắm"` (`ドラマチックでダイナミックなものだったというが`):** Thay vì dịch thành vị ngữ cảm thán kiểu AI (*"kịch tính và hoành tráng lắm"*), người dịch dùng cấu trúc định danh trung tính (*"là những sự kiện đầy kịch tính và sôi động"*), giữ đúng chất giọng kể lại khách quan của một câu trần thuật gián tiếp (`〜ものだったというが`), không áp đặt cảm xúc chủ quan.
@@ -122,7 +122,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Dấu hiệu nhận diện trong câu JP:** Câu trần thuật nêu mốc thời gian khởi điểm dẫn tới trạng thái hiện tại (`以前...〜てから、〜ている`) kèm cấu trúc nguyên nhân – kết quả (`〜過ぎて〜`).
 - **Vấn đề nếu dịch nén cụt hoặc dùng sai tầng sắc thái:** AI hay dịch nén thành `"Sau lần trước bận quá quên..."`, vừa làm mờ mốc thời gian khởi điểm kéo dài tới hiện tại, vừa dùng dạng cảm thán `[tính từ] + quá` (kiểu *"tôi bận quá không làm được đâu"*) trong câu trần thuật và bỏ mất liên kết nhân quả rõ ràng.
 - **Cách xử lý chuẩn:** Bổ sung từ chức năng thể hiện rõ **mốc thời gian nào, nguyên nhân vì sao và dẫn tới kết quả gì**, đồng thời dùng cấu trúc trần thuật **`quá + [tính từ]`** (`"Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô,"`). Chỉ dùng `[tính từ] + quá` khi đúng là lời thoại hoặc câu cảm thán.
-- **Mẫu đối chiếu:** `25.1`.
+- **Mẫu đối chiếu:** `25.1`, `25.2`.
 
 ### 2.6. Giữ Giọng Trung Tính Trong Lời Dẫn Truyện Khách Quan Không Gắn Góc Nhìn Nhân Vật (`といっても〜だ`)
 - **Dấu hiệu nhận diện trong câu JP:** Đoạn văn là lời dẫn truyện ngôi thứ ba toàn tri/khách quan mô tả bối cảnh, diễn biến hay tình hình chung — **không đứng dưới góc nhìn (POV) của một nhân vật cụ thể nào** (ví dụ: `といってもやっている事は単純だ。`).

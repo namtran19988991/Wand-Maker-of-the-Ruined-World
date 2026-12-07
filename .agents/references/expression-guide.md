@@ -15,7 +15,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Chọn dấu ngắt theo chức năng trong tiếng Việt.** Dùng dấu phẩy khi vế sau vẫn gắn với vế trước. Dùng dấu chấm khi ý đã khép hoặc chuyển sang một ý đủ đứng riêng. Dùng từ nối nếu cần làm rõ quan hệ vốn đã có trong nguyên tác. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` có thể giữ nhịp phẩy trong *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
 - **Diễn đạt lại theo nghĩa của cụm hoặc vế.** Có thể dùng động từ trực tiếp thay cho danh từ hóa, lược chủ đề lặp khi chủ thể vẫn rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương. Đối chiếu lại từng ý, các quan hệ thời gian, nguyên nhân, nhượng bộ, điều kiện và sắc thái. Giữ độ hàm súc của nguyên tác.
 
-**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`.
+**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`, `27.1`.
 **Mẫu nạp theo pha:** `15A.1`.
 
 > **Ví dụ mẫu (`human-samples.md` Mục 15A.1) — Giữ trình tự hành động và ngắt phẩy theo nhịp câu:** Giữ số mệnh đề và nhịp gốc khi câu đã rõ và tự nhiên. Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” để nối hai hành động tiếp theo.
@@ -57,6 +57,14 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Vấn đề nếu dịch ghép sát không có từ nối/giới từ:** Nếu đặt liền nhau (`"ông vẫn mặc nguyên đồ ngủ đeo kính lên"` hoặc `"đọc sách làm vườn"`), động từ/cụm hành động dễ bị gắn nhầm vào danh từ đứng ngay trước (`đồ ngủ` đeo kính, `sách` đang làm vườn), làm mờ chủ thể hoặc sai nghĩa.
 - **Cách xử lý chuẩn (tránh hiểu máy móc):** Chỉ bổ sung **từ nối hoặc từ chức năng ở mức giới hạn trong nội bộ câu** tại đúng chỗ dễ gắn nhầm (ví dụ: `"mặc nguyên đồ ngủ rồi đeo kính lên"`, `"sách về làm vườn"`). **Không** chèn từ nối máy móc ở đầu câu mới sau dấu chấm (như thêm `"Và"` trước `"Trong lúc đợi hâm nóng,"`) khi câu sau đã mở đầu cho một hành động mới rõ ràng.
 - **Mẫu đối chiếu:** `25.3`.
+
+### 1.7. Chuyển Vế Đưa Hành Động Lên Sát Chủ Thể Để Tránh Ngắt Mạch (`Chủ thể + Hành động, Bổ trợ giải thích`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu ghép có cụm bổ nghĩa / giải thích dài gắn cho đối tượng đi kèm nằm xen giữa chủ thể và động từ chính (như `ヒヨリは[質問したい事だらけで混乱する]俺と一緒に椅子に座り、体をぴったりくっつけて...説明してくれた`), phía sau tiếp nối bằng một hoặc nhiều hành động liên tiếp của chủ thể ban đầu.
+- **Vấn đề nếu giữ cấu trúc chêm giữa (`Chủ thể, bổ trợ giải thích, hành động`):** Khi dịch bám trật tự rồi kẹp cụm giải thích vào giữa câu (*"Hiyori cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu, ngồi xuống ghế, áp sát người vào tôi rồi..."*), vế giải thích cắt ngang chủ thể với hành động chính khiến mạch câu bị đứt gãy. Ngoài ra, ở nửa sau khi nối sang chuỗi hành động tiếp theo, chủ thể thực hiện dễ bị mờ do vừa đi qua vế bổ trợ nói về đối tượng khác.
+- **Cách xử lý chuẩn:**
+  1. **Gắn trực tiếp hành động chính vào chủ thể** theo cấu trúc **`Chủ thể + hành động, bổ trợ giải thích`** — đẩy phần giải thích bổ trợ ra sau cụm `Chủ thể + hành động` để giữ mạch câu liền lạc (ví dụ: *"Hiyori ngồi xuống ghế cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu,"*).
+  2. **Bổ sung chủ ngữ phụ trợ ở nửa sau theo mạch ngữ cảnh nếu cần thiết** để nối lại rõ ràng chủ thể cho chuỗi hành động tiếp theo sau vế giải thích (ví dụ: *"...cô ấy áp sát người vào tôi rồi nắm lấy tay tôi và giải thích chuyện gì đã xảy ra."*).
+- **Mẫu đối chiếu:** `27.1`.
 
 ---
 

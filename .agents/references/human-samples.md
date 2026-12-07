@@ -17,7 +17,7 @@
 | **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21, 24, 25, 26 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan; Chọn cách diễn đạt tự nhiên theo ngữ cảnh; Diễn giải mốc thời gian & nguyên nhân – kết quả; Kiểm tra tính phù hợp của từ trong ngữ cảnh cả câu & Giọng dẫn truyện trung tính) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23, 25 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự, vị trí trạng ngữ thời gian, nhịp phẩy khi liệt kê và diễn giải mốc thời gian – nhân quả) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23, 25, 27 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự, vị trí trạng ngữ thời gian, nhịp phẩy khi liệt kê, diễn giải mốc thời gian – nhân quả và chuyển vế gắn hành động với chủ thể) |
 
 ---
 
@@ -465,3 +465,18 @@
 - **Điểm sáng người dịch cần học tập:**
   - **[26.1] Đặt từ vào ngữ cảnh cả câu để kiểm tra tính phù hợp (`ゾンビパニックに対し堅牢な守りを敷いていた`):** Không dịch tách từ `パニック` thành `"cơn hoảng loạn"` vì `"hoảng loạn"` là từ chỉ cảm xúc của con người, không khớp trường nghĩa khi đứng sau hành động `"thiết lập một tuyến phòng thủ kiên cố trước..."`. Khi đọc trọn câu, chuyển sang `"cuộc khủng hoảng zombie"` để khớp bản chất sự kiện của nguyên tác và tự nhiên trong tiếng Việt.
   - **[26.2] Giữ giọng dẫn truyện khách quan khi không gắn góc nhìn nhân vật (`といってもやっている事は単純だ`):** Đoạn văn là lời dẫn truyện ngôi thứ ba khách quan, không đứng dưới góc nhìn của một nhân vật cụ thể nào. Không dùng lối diễn đạt khẩu ngữ như có người đang bộc lộ cảm xúc/thái độ chủ quan (*"Nói vậy nhưng cách làm cũng đơn giản thôi."*), mà giữ cách diễn đạt trung tính (*"Tuy vậy, cách làm cũng rất đơn giản."*).
+
+---
+
+## 27. Chuyển Vế Gắn Hành Động Với Chủ Thể & Bổ Sung Chủ Ngữ Phụ Trợ (Chương 89)
+
+*Phân cảnh Hiyori cùng Oori ngồi xuống chiếc ghế dài rồi giải thích chuyện đã xảy ra trong suốt 80 năm qua.*
+
+- **Bản gốc (JP):**
+  > ヒヨリは質問したい事だらけで混乱する俺と一緒に椅子に座り、体をぴったりくっつけて俺の手を握りながら何が起きたのか説明してくれた。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Hiyori ngồi xuống ghế cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu, cô ấy áp sát người vào tôi rồi nắm lấy tay tôi và giải thích chuyện gì đã xảy ra.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[27.1] Chuyển từ `Chủ thể, bổ trợ, hành động` sang `Chủ thể + hành động, bổ trợ` và nhắc lại chủ ngữ ở vế sau (`ヒヨリは質問したい事だらけで混乱する俺と一緒に椅子に座り`):** Tránh kẹp cụm giải thích (*"người đang bối rối với hàng tá câu hỏi trong đầu"*) vào giữa chủ thể và động từ chính gây ngắt mạch câu. Gắn thẳng hành động chính vào chủ thể (*"Hiyori ngồi xuống ghế cùng tôi"*), đưa vế bổ trợ giải thích ra sau, rồi bổ sung chủ ngữ phụ trợ (`"cô ấy"`) ở nửa sau để mạch câu trôi chảy và rõ chủ thể cho chuỗi hành động tiếp theo.

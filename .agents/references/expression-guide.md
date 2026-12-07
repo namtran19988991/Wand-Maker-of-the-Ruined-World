@@ -15,7 +15,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Chọn dấu ngắt theo chức năng trong tiếng Việt.** Dùng dấu phẩy khi vế sau vẫn gắn với vế trước. Dùng dấu chấm khi ý đã khép hoặc chuyển sang một ý đủ đứng riêng. Dùng từ nối nếu cần làm rõ quan hệ vốn đã có trong nguyên tác. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` có thể giữ nhịp phẩy trong *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
 - **Diễn đạt lại theo nghĩa của cụm hoặc vế.** Có thể dùng động từ trực tiếp thay cho danh từ hóa, lược chủ đề lặp khi chủ thể vẫn rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương. Đối chiếu lại từng ý, các quan hệ thời gian, nguyên nhân, nhượng bộ, điều kiện và sắc thái. Giữ độ hàm súc của nguyên tác.
 
-**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`, `27.1`.
+**Mẫu đối chiếu:** `15A.1`, `17A`, `17B`, `25.3`, `27.1`, `28.1`.
 **Mẫu nạp theo pha:** `15A.1`.
 
 > **Ví dụ mẫu (`human-samples.md` Mục 15A.1) — Giữ trình tự hành động và ngắt phẩy theo nhịp câu:** Giữ số mệnh đề và nhịp gốc khi câu đã rõ và tự nhiên. Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” để nối hai hành động tiếp theo.
@@ -32,6 +32,9 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Dấu hiệu nhận diện trong câu JP:** Cụm động từ/tính từ dài đóng vai trò bổ nghĩa cho một danh từ đứng sau (cấu trúc ngữ pháp nhánh trái của tiếng Nhật: `[Cụm hành động cực dài] + Danh từ`).
 - **Vấn đề nếu dịch 1:1 ép trật tự từ:** Tiếng Việt là ngôn ngữ nhánh phải (danh từ đứng trước, bổ ngữ đứng sau). Nếu dịch rập khuôn: `"Danh từ [người/kẻ mà đã làm hàng loạt hành động dài dòng] là..."`, câu sẽ rất nặng nề, lủng củng và làm mất đi điểm rơi ngữ khí của câu thoại/câu trần thuật.
 - **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó. Nếu cụm vẫn nặng, có thể đưa hành động hoặc tiền đề lên trước, hoặc chuyển định ngữ thành một vế riêng. Giữ đúng điểm nhấn của lời thoại hoặc lời kể.
+- **Phân biệt khi phía sau có vế kẹp giữa chủ thể và động từ cuối:** Sau khi tách định ngữ đầu câu lên làm tiền đề, cần xét bản chất vế nằm giữa chủ thể và động từ chính:
+  - Nếu vế giữa chỉ là **bổ trợ / mô tả trạng thái tĩnh** → có thể kéo `Chủ thể + Hành động` lên trước theo **Mục 1.7**.
+  - Nếu vế giữa là **sự kiện mới làm nguyên nhân trực tiếp kích hoạt phản ứng cuối câu (`A → B → C`)** → **không** kéo phản ứng lên trước nguyên nhân; giữ thuận chiều sự kiện và chốt bằng kết cấu gây khiến theo **Mục 1.8**.
 - **Mẫu đối chiếu:** `1.2`, `15B.2`, `17A.2`.
 
 ### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
@@ -64,7 +67,17 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Cách xử lý chuẩn:**
   1. **Gắn trực tiếp hành động chính vào chủ thể** theo cấu trúc **`Chủ thể + hành động, bổ trợ giải thích`** — đẩy phần giải thích bổ trợ ra sau cụm `Chủ thể + hành động` để giữ mạch câu liền lạc (ví dụ: *"Hiyori ngồi xuống ghế cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu,"*).
   2. **Bổ sung chủ ngữ phụ trợ ở nửa sau theo mạch ngữ cảnh nếu cần thiết** để nối lại rõ ràng chủ thể cho chuỗi hành động tiếp theo sau vế giải thích (ví dụ: *"...cô ấy áp sát người vào tôi rồi nắm lấy tay tôi và giải thích chuyện gì đã xảy ra."*).
+- **Phân biệt với Mục 1.8:** Chỉ kéo động từ chính lên sát chủ thể khi vế xen giữa là **bổ trợ / giải thích tĩnh**. Nếu vế xen giữa là **sự kiện nguyên nhân kích hoạt phản ứng cuối câu**, áp dụng **Mục 1.8** để không đảo ngược nhân – quả.
 - **Mẫu đối chiếu:** `27.1`.
+
+### 1.8. Giữ Chiều Nhân – Quả & Chốt Bằng "Khiến / Làm" Khi Vế Giữa Là Sự Kiện Kích Hoạt (`[A của X]は、[B của Y]が〜て[C của X]`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu mở bằng bối cảnh/hành động vừa xong gắn với chủ đề `X` (`謎の液体の疑問を棚上げした俺は` — *vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ*), tiếp nối bằng một **sự kiện xen vào có chủ ngữ mới `Y`** đóng vai trò nguyên nhân (`火蜥蜴問題が勝手に棚から下りてきて` — *vấn đề kỳ giông lửa tự ý tụt xuống*), rồi chốt bằng **phản ứng / kết quả `C`** của chủ thể `X` ở cuối câu (`身構えた` — *đề phòng*).
+- **Vấn đề nếu kéo động từ `C` lên sát chủ thể `X` (áp dụng nhầm Mục 1.2 / 1.7):** Đẩy kết quả lên trước nguyên nhân (*"Vừa đặt... lên kệ, tôi lập tức đề phòng khi đúng lúc đó, vấn đề... lại tụt xuống"*) sẽ làm **đảo ngược trình tự sự kiện (`A → C vì B`)**, ép câu phải chêm cụm nối gượng (*"khi đúng lúc đó,"*) và đánh mất điểm rơi bất ngờ ở cuối câu.
+- **Cách xử lý chuẩn:**
+  1. **Giữ đúng thứ tự sự kiện thuận chiều `A → B → C`:** Đặt vế nền `A` ở đầu câu, tiếp theo là sự kiện xen vào `B` với chủ ngữ mới `Y` (*"Vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã được gác lại liền tự động tụt xuống,"*).
+  2. **Khóa lại chủ thể `X` ở cuối câu bằng cấu trúc gây khiến (`khiến` / `làm`):** Dùng `khiến [X] [C]` (*"...khiến tôi lập tức đề phòng."*) để nối mượt từ chủ ngữ `Y` sang phản ứng của `X` mà không cần đảo vế.
+  3. **Tránh lặp chữ khi nguyên tác chơi chữ/lặp ẩn dụ:** Nếu vế A và vế B lặp cùng một hình ảnh (`棚上げ` — *gác lên kệ*), linh hoạt biến đổi cách diễn đạt ở vế sau (*"đặt ... lên kệ"* → *"tưởng đã được gác lại"*) để câu giữ được ẩn dụ mà không bị lặp từ nặng nề.
+- **Mẫu đối chiếu:** `28.1`.
 
 ---
 

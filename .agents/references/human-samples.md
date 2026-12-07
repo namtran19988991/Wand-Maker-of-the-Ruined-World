@@ -17,7 +17,7 @@
 | **Nhóm 2: Độc Thoại Nội Tâm & Tự Sự Mộc Mạc** | Giữ giọng điệu mộc mạc, thực dụng, điềm tĩnh của nhân vật; không sến hóa hoặc bôi vẽ tâm lý. | Mục 4, 12, 19, 21, 24, 25, 26 (Lối sống Hikikomori & Tách chuỗi thể Te; Ngắt câu cụt; Chuyển hóa cấu trúc tự sự; Giữ sắc thái trần thuật khách quan; Chọn cách diễn đạt tự nhiên theo ngữ cảnh; Diễn giải mốc thời gian & nguyên nhân – kết quả; Kiểm tra tính phù hợp của từ trong ngữ cảnh cả câu & Giọng dẫn truyện trung tính) |
 | **Nhóm 3: Chế Tác & Thực Tế Đời Sống** | Tinh giản kỹ thuật, dùng ngôn ngữ người thợ thủ công mộc mạc, tránh dịch từng chữ thô cứng. | Mục 8, 9, 18 (Chống bôi vẽ; Tinh giản cấu trúc kỹ thuật; Văn nghiên cứu & Khẩu ngữ đời sống) |
 | **Nhóm 4: Hành Động & Kịch Tính** | Giữ nhịp trần thuật trực diện khi bản Việt đã thuận trong đoạn. Ưu tiên động từ rõ nghĩa và câu cụt khi nguyên tác cần nhấn. | Mục 12, 15 (Ngắt câu cụt, giữ nhịp và điều chỉnh cú pháp) |
-| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23, 25, 27 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự, vị trí trạng ngữ thời gian, nhịp phẩy khi liệt kê, diễn giải mốc thời gian – nhân quả và chuyển vế gắn hành động với chủ thể) |
+| **Nhóm 5: Chuẩn Hóa Cấu Trúc & Giữ Nhịp 1:1** | Giữ nhịp khi câu Việt đã thuận. Tham khảo kỹ thuật đổi cú pháp theo Mục 1 của `expression-guide.md` khi câu bị gượng, mơ hồ hoặc sai điểm ngắt. | Mục 1, 4, 12, 15, 17, 19, 22, 23, 25, 27, 28 (Đảo mệnh đề, tách chuỗi thể Te, ngắt câu cụt, giữ nhịp, xử lý câu giải thích, tự sự, vị trí trạng ngữ thời gian, nhịp phẩy khi liệt kê, diễn giải mốc thời gian – nhân quả, chuyển vế gắn hành động với chủ thể và giữ chiều nhân – quả với kết cấu gây khiến) |
 
 ---
 
@@ -480,3 +480,18 @@
 
 - **Điểm sáng người dịch cần học tập:**
   - **[27.1] Chuyển từ `Chủ thể, bổ trợ, hành động` sang `Chủ thể + hành động, bổ trợ` và nhắc lại chủ ngữ ở vế sau (`ヒヨリは質問したい事だらけで混乱する俺と一緒に椅子に座り`):** Tránh kẹp cụm giải thích (*"người đang bối rối với hàng tá câu hỏi trong đầu"*) vào giữa chủ thể và động từ chính gây ngắt mạch câu. Gắn thẳng hành động chính vào chủ thể (*"Hiyori ngồi xuống ghế cùng tôi"*), đưa vế bổ trợ giải thích ra sau, rồi bổ sung chủ ngữ phụ trợ (`"cô ấy"`) ở nửa sau để mạch câu trôi chảy và rõ chủ thể cho chuỗi hành động tiếp theo.
+
+---
+
+## 28. Giữ Chiều Nhân – Quả & Chốt Bằng Kết Cấu Gây Khiến Khi Đổi Chủ Ngữ Ở Vế Giữa (Chương 90)
+
+*Phân cảnh Oori vừa tạm gác thắc mắc về thứ chất lỏng bí ẩn của Fuyou thì Fuyou lập tức nhắc tới Tsubaki và Sekitan.*
+
+- **Bản gốc (JP):**
+  > 謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。
+
+- **Bản dịch chuẩn người dịch (VI):**
+  > Vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã được gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.
+
+- **Điểm sáng người dịch cần học tập:**
+  - **[28.1] Giữ trình tự `A → B → C` và chốt bằng `"khiến tôi..."` thay vì đảo kết quả lên trước (`入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた`):** Khi giữa chủ đề `tôi` và phản ứng cuối câu (`身構えた` — *đề phòng*) có một sự kiện mới làm nguyên nhân trực tiếp (`火蜥蜴問題が...下りてきて` — *vấn đề... tụt xuống*), **không** kéo `"tôi lập tức đề phòng"` lên trước như dạng bổ trợ tĩnh ở Mục 27.1 (vì sẽ đảo ngược nhân – quả và phải chêm nối gượng `"khi đúng lúc đó,"`). Giữ nguyên trình tự sự kiện thuận chiều, dùng `"khiến tôi lập tức đề phòng"` ở cuối để nối mượt từ chủ ngữ mới về phản ứng của nhân vật chính, đồng thời đổi vế lặp từ `"gác lên kệ"` thành `"đã được gác lại"` để giữ trọn ẩn dụ mà không lặp chữ.

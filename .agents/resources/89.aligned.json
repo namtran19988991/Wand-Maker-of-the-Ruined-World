@@ -1,0 +1,425 @@
+{
+  "chapter": "89",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "89　起きたら80年経ってた",
+      "vi_text": "# Chương 89: Tỉnh dậy đã trôi qua 80 năm"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "「太陽と×××・月に×××背いても・スティグ、貴方のユーディ・愛にはヤウェハ・背けないタルスティグ」\n\nぼんやり目覚めた俺は、余韻のように残るその詠唱を聞いた気がした。\n\n瞬きしてフラつくのも一瞬で、すぐに治癒魔法の暖かさに全身が包まれシャッキリする。\n\n「入間……いや、ヒヨリ、あ？　何が？」\n\n「大利ッ！」",
+      "vi_text": "\"Dù có quay lưng (Sutigu) với mặt trời (×××) và mặt trăng (×××), cũng không thể quay lưng (Tarusutigu) với tình yêu (Yaweha) của người (Yu-di)\"\n\nTôi lơ mơ tỉnh dậy, cảm giác như vừa nghe thấy câu niệm chú đó còn vương lại như dư âm.\n\nChớp mắt choáng váng chỉ trong thoáng chốc, ngay lập tức hơi ấm của ma pháp trị liệu bao bọc lấy toàn thân khiến tôi tỉnh táo hẳn.\n\n\"Iruma... không, Hiyori, hả? Chuyện gì thế?\"\n\n\"Oori!\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "頭はハッキリしているのに、色々な事がありすぎて状況が呑み込めない。混乱する俺の体を、ヒヨリが強く抱きしめてきた。\n\nボロボロ、ボロボロと、大粒の涙をこぼす。\n\nヒヨリは今まで見た事が無いぐらい嬉しそうに笑いながら、今まで見た事が無いぐらい大泣きしていた。すげぇ、お手本みたいな泣き笑いだ。\n\n顔をぐりぐりと擦りつけられ、胸元を涙でべっしょべしょにしてくるヒヨリの背中を叩いてあやしながら、一体何が起きているのか記憶を辿る。\n\nえーと？",
+      "vi_text": "Đầu óc đã tỉnh táo rồi, nhưng có quá nhiều chuyện xảy ra cùng lúc nên tôi chưa thể tiếp thu hết tình hình. Hiyori ôm chặt lấy cơ thể đang bối rối của tôi.\n\nNhững giọt nước mắt to tướng cứ thế rơi xuống lã chã.\n\nHiyori vừa cười rạng rỡ như chưa từng vui đến thế, vừa khóc lớn như chưa từng khóc đến thế. Ghê thật, đúng kiểu vừa khóc vừa cười mẫu mực.\n\nHiyori cứ dụi mặt lia lịa khiến trước ngực tôi ướt đẫm nước mắt, còn tôi thì vừa vỗ lưng dỗ dành cô ấy vừa lần lại ký ức xem rốt cuộc đã xảy ra chuyện gì.\n\nÀ thì?"
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "真夜中に街の方でゾンビパニックが起きたって話をヒヨリの目玉の使い魔で聞いて。\n\n急いでゾンビ漫画引っ張り出してゾンビについて復習したけど、やっぱ眠かったから寝た。\n\nで、起きたらなんか目の前に……\n\n…………！？\n\n…………。",
+      "vi_text": "Nửa đêm tôi nghe tin có cuộc khủng hoảng zombie xảy ra ngoài thành phố qua con mắt sử ma của Hiyori.\n\nTôi vội lôi truyện tranh về zombie ra ôn lại kiến thức về zombie, nhưng dù sao cũng buồn ngủ nên lại đi ngủ.\n\nRồi khi tỉnh dậy thì thấy ngay trước mặt...\n\n......!?\n\n......"
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "……なるほどね？\n\nそりゃあ入間の魔法使いがゴミクズカスの最悪最強魔法使いだって言われるわけだ。\n\n全部覚えている。\n\n操り人形にされていた間の事は、一つ残らず覚えている。\n\n好意を植え付けられ、なんの違和感も無く入間を親友だと思わされた事も、覚えている。",
+      "vi_text": "...Ra vậy nhỉ?\n\nBảo sao Pháp sư vùng Iruma lại bị gọi là tên pháp sư rác rưởi tồi tệ nhất và mạnh nhất.\n\nTôi nhớ hết.\n\nChuyện trong lúc bị biến thành con rối, tôi nhớ không sót một chi tiết nào.\n\nChuyện bị cấy cảm tình tốt đẹp rồi bị khiến cho coi Iruma là bạn thân mà không thấy chút kỳ lạ nào, tôi cũng nhớ."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "俺の家を偽装工作だとか言って壊しやがった事も。しかも火蜥蜴たちを虐めてた。\n\n全身に怖気が走った。\n\nあああああああああ気持ち悪い気持ち悪い気持ち悪いッ！　鳥肌がたつ。\n\nあいつキショ過ぎだろ！　顔も継ぎ接ぎでキモいし、なんかすっごい爽やかショタみたいな優しい声で喋りやがってそれも生理的に無理。\n\n信じらんねぇあのゴミ野郎ッ！　キモい！　大っ嫌いだ！",
+      "vi_text": "Cả chuyện hắn nói gì mà dàn dựng hiện trường giả rồi phá nhà tôi. Hơn nữa còn bắt nạt đám kỳ giông lửa nữa.\n\nMột cơn rùng mình chạy dọc khắp cơ thể.\n\nAaaaaaaaa ghê tởm quá ghê tởm quá ghê tởm quá! Nổi hết cả da gà.\n\nTên đó kinh tởm quá đi mất! Mặt mũi thì chắp vá trông gớm ghiếc, lại còn mở miệng nói bằng cái giọng dịu dàng kiểu như cậu nhóc sảng khoái nữa chứ, về mặt sinh lý là không thể chấp nhận được.\n\nKhông thể tin được tên khốn rác rưởi đó! Kinh tởm! Ghét muốn chết!"
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「お、大利……？　私に触るのは嫌だったか……？」\n\n「あ、すまんコレは入間思い出して鳥肌たっただけだ」\n\nまだ泣いているヒヨリが震える声で聞いてきて、慌てて首を横に振る。\n\n大丈夫大丈夫、ヒヨリはあったかいよ。激寒なのは入間だけ。\n\nなんか色々エグい目にあったしエグい台詞喋らされたりしたけど、入間はキッチリ大氷河魔法で死んだから少しは溜飲が下がる。",
+      "vi_text": "\"O, Oori...? Anh thấy ghét khi tôi chạm vào sao...?\"\n\n\"À, xin lỗi, cái này chỉ là tôi nhớ tới Iruma nên nổi da gà thôi.\"\n\nHiyori vẫn đang khóc hỏi lại bằng giọng run run, tôi vội lắc đầu.\n\nKhông sao không sao, Hiyori ấm áp mà. Chỉ có Iruma mới lạnh toát rợn người thôi.\n\nTuy cũng gặp đủ chuyện kinh khủng và bị bắt nói mấy câu thoại ghê rợn, nhưng vì Iruma đã bị ma pháp Đại Băng Hà giết chết gọn gàng nên tôi cũng phần nào nguôi giận."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "ざまあねぇぜ！　二度と俺の前に顔見せんなカスッ！\n\nしかし、ここまで思い出してもちょっと記憶と現状が繋がらない。\n\n俺はヒヨリの必殺魔法の巻き添えで死んだはず。\n\nそれはまあ、しゃーないと思う。俺が逆の立場だったとしても……逆の立場だったとしたら……\n\n……いや、ちょっと分かんないけど。あの状況でヒヨリに殺されて人生に幕を下ろすなら、不思議な納得感がある。グッバイヒヨリ！　幸せにな！　って感じだ。",
+      "vi_text": "Đáng đời mày! Cút xéo đừng bao giờ vác mặt ra trước mặt tao nữa, đồ rác rưởi!\n\nTuy nhiên, nhớ lại tới đây rồi mà ký ức với tình hình hiện tại vẫn hơi không ăn khớp với nhau.\n\nĐáng lẽ tôi phải chết vì bị vạ lây bởi ma pháp tất sát của Hiyori rồi chứ.\n\nChuyện đó thì, ừm, cũng đành chịu thôi. Kể cả nếu tôi ở vào vị trí ngược lại... nếu ở vào vị trí ngược lại thì sao nhỉ...\n\n...Không, cũng không rõ nữa nhưng mà. Nếu bị Hiyori giết trong tình huống đó để hạ màn cuộc đời, tôi lại thấy có một sự chấp nhận kỳ lạ. Vĩnh biệt Hiyori! Hãy sống hạnh phúc nhé! Kiểu vậy đó."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "でも、なんか幕降りてなくね？\n\n絶対死んだと思ったのに。幕上がりっぱなしですけど。\n\n冷静になって見回すと、色々おかしい。\n\nヒヨリは普通そうだが、よくよく見るとローブがボロくなっている。\n\nそりゃあ、入間とドンパチやったんだからボロボロにもなるだろうが、なんというか、傷んでいるというより、年季が入っているような感じだ。ローブくん、君色落ちしてない？",
+      "vi_text": "Nhưng mà, hình như màn vẫn chưa hạ xuống nhỉ?\n\nRõ ràng cứ nghĩ chắc chắn đã chết rồi cơ mà. Màn vẫn đang mở toang đây này.\n\nBình tĩnh lại nhìn xung quanh, tôi thấy có nhiều chỗ rất lạ.\n\nHiyori trông vẫn bình thường, nhưng nhìn kỹ lại thì chiếc áo choàng đã rách nát.\n\nCũng phải thôi, vừa đánh một trận tưng bừng với Iruma nên rách nát cũng dễ hiểu, nhưng nói thế nào nhỉ, thay vì bị hư hại thì trông giống kiểu đã cũ kỹ theo năm tháng hơn. Áo choàng-kun, cậu bị phai màu rồi phải không?"
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "河原も変だ。反対岸に生えていたでっかいヤナギの木が無くなっている。全体的に下草も木も様変わりしている。\n\nツバキのお気に入りでよくてっぺんに陣取って昼寝していた一番大きな河原の岩も、見当たらない。なんなら川の形がちょっと変わってる気がする。こっちの岸辺、ちょっと狭くなってない？\n\n水車無いし。橋も消えてるし。ここから見えるはずの雑貨屋も無い。つーか、家が全部なくなってたり、林に変わってたりする。\n\n俺は嫌な予感がして、泣きながら無限に抱擁を続ける構えに入ったらしいヒヨリに聞いた。\n\n「なあヒヨリ」",
+      "vi_text": "Bãi sông cũng lạ nữa. Cây liễu to mọc ở bờ bên kia đã biến mất rồi. Nhìn chung cả bụi cỏ thấp lẫn cây cối đều thay đổi hẳn diện mạo.\n\nNgay cả tảng đá lớn nhất ngoài bãi sông, chỗ Tsubaki rất thích và hay chiếm lấy trên đỉnh để ngủ trưa, cũng không thấy đâu nữa. Mà khoan, hình như hình dáng con sông cũng hơi thay đổi thì phải. Bờ bên này có phải hơi hẹp lại rồi không?\n\nCối xay nước không thấy đâu. Cây cầu cũng biến mất rồi. Tiệm tạp hóa đáng lẽ phải nhìn thấy từ đây cũng không còn. Nói đúng hơn là toàn bộ nhà cửa đều biến mất hết, hoặc biến thành rừng cây cả rồi.\n\nTôi có linh cảm không lành, bèn hỏi Hiyori, người có vẻ đã vào tư thế tiếp tục ôm tôi vô tận trong lúc vẫn khóc.\n\n\"Này Hiyori.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「ん」\n\n「今は西暦何年だ？」\n\nまさかこんなタイムトラベラーみたいな台詞を真面目に吐く事になろうとは思いもしなかった。人生何があるか分からんな。\n\n「西暦2111年の、四月八日だ」\n\n「あ、なんだそんなもん？　てっきり西暦3000年とかかと……いや待て世紀変わってる！　22世紀になってる！　80年？　それ80年経ってないか？　はあ！？」",
+      "vi_text": "\"Ừm.\"\n\n\"Bây giờ là năm mấy Công lịch vậy?\"\n\nKhông ngờ lại có ngày mình phải thốt ra câu thoại như người du hành thời gian một cách nghiêm túc thế này. Cuộc đời đúng là không biết trước được chuyện gì.\n\n\"Ngày tám tháng tư, năm 2111 Công lịch.\"\n\n\"À, tưởng gì, chỉ thế thôi à? Tôi cứ tưởng phải năm 3000 Công lịch chứ... ủa khoan, sang thế kỷ mới rồi! Sang thế kỷ 22 rồi! 80 năm? Không phải đã trôi qua 80 năm rồi sao? Hả?!\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "一瞬ホッとしたが、冷静になって驚愕する。\n\n馬鹿野郎なげぇよ！　80年はなげぇよ！\n\n「おいやばいって！　火蜥蜴の餌やり80年してねえ！　フヨウの教育80年ほったらかし！　糠床ダメになってる！　田んぼも潰れてるだろ！　あっ大学の杖納品80年遅れだ！　やばいやばい！　そうだ大学！　教授！　80年だろ、寿命で死んでないか！？」\n\n「慧ちゃんは半獣になった影響で加齢が遅くなっている。生きているよ。心配するな、と言いたいところだが。そうだな、色々聞きたい事はあるだろう。座って話そうか？」\n\n「蜘蛛の魔女は？　蜘蛛も生きてる？」",
+      "vi_text": "Tôi thở phào được đúng một giây, rồi bình tĩnh lại mới kinh ngạc.\n\nĐồ ngốc, lâu quá đấy! 80 năm là quá lâu rồi!\n\n\"Này nguy rồi đấy! Tôi chưa cho đám kỳ giông lửa ăn suốt 80 năm rồi! Việc dạy dỗ Fuyou bỏ bê suốt 80 năm! Hũ cám muối dưa hỏng bét rồi! Ruộng lúa chắc cũng tiêu luôn rồi! Á, đơn giao trượng phép cho trường đại học trễ 80 năm rồi! Nguy rồi nguy rồi! À đúng rồi, trường đại học! Giáo sư! 80 năm rồi đấy, em ấy có chết vì hết tuổi thọ không?!\"\n\n\"Kei-chan vì ảnh hưởng của việc trở thành bán thú nên quá trình lão hóa bị chậm lại. Em ấy vẫn còn sống. Tôi cũng muốn bảo anh đừng lo, nhưng mà... Đúng rồi, hẳn anh có rất nhiều chuyện muốn hỏi. Ngồi xuống nói chuyện nhé?\"\n\n\"Còn Tri Chu Phù Thủy thì sao? Nhện cũng còn sống chứ?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「生きてる生きてる。ほら座ろう、生き返ったばかりなんだ、無理はするな」\n\n「生き返ったァ！！！？？？？」\n\nヒヨリが金色のインゴットをローブのポケットから出して投げると、それはたちまちフカフカで座り心地の良さそうな長椅子に変わった。\n\nおいッ！　質問したい事を増やすなッ！　なんだその魔法見た事ないぞ！\n\nヒヨリは質問したい事だらけで混乱する俺と一緒に椅子に座り、体をぴったりくっつけて俺の手を握りながら何が起きたのか説明してくれた。",
+      "vi_text": "\"Còn sống, còn sống. Nào ngồi xuống đi, anh vừa mới sống lại đấy, đừng cố quá sức.\"\n\n\"SỐNG LẠI ÁAAA!!!????\"\n\nHiyori lấy một thỏi kim loại màu vàng kim từ trong túi áo choàng ném ra, thứ đó lập tức biến thành một chiếc ghế dài trông êm ái và ngồi rất thoải mái.\n\nNày! Đừng có làm tăng thêm những chuyện tôi muốn hỏi nữa! Ma pháp gì thế kia, tôi chưa từng thấy bao giờ!\n\nHiyori cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu, ngồi xuống ghế, áp sát người vào tôi rồi nắm lấy tay tôi vừa giải thích chuyện gì đã xảy ra."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "ヒヨリは大氷河魔法で俺ごと入間の魔法使いをブチ殺した後、蘇生魔法探求の旅に出たらしい。\n\n魔法言語学上、蘇生魔法は存在するとされていた。しかし未発見だった。ヒヨリは死んだ俺のために、蘇生魔法を探しに行ってくれたそうだ。大氷河魔法はコールドスリープ効果があるらしく、俺は80年間新鮮なまま死んでいられたっぽい。\n\nヒヨリは80年かけて蘇生魔法を発見し、使い手の魔女に対価の支払いを約束し、学んで、奥多摩に帰還。コールドスリープしていた俺を解凍し、蘇生してくれた……という流れだ。\n\nドラゴンに攫われたりだの、氷の中の眠り姫になったりだの。\n\nもしかして俺はお姫様だった？",
+      "vi_text": "Nghe nói sau khi Hiyori dùng ma pháp Đại Băng Hà giết chết Pháp sư vùng Iruma cùng với tôi, cô ấy đã lên đường đi tìm ma pháp hồi sinh.\n\nTrên phương diện ngôn ngữ học ma pháp, ma pháp hồi sinh được cho là có tồn tại. Tuy nhiên nó vẫn chưa được phát hiện. Hiyori đã đi tìm ma pháp hồi sinh vì tôi, người đã chết. Hình như ma pháp Đại Băng Hà có hiệu quả ngủ đông nhân tạo, nên có vẻ tôi vẫn giữ được trạng thái tươi nguyên khi chết suốt 80 năm.\n\nHiyori đã mất 80 năm để tìm ra ma pháp hồi sinh, hứa trả thù lao cho phù thủy sử dụng nó, học lấy rồi trở về Okutama. Sau đó rã đông cho tôi đang ngủ đông nhân tạo rồi hồi sinh tôi... Đại khái trình tự là như vậy.\n\nNào là bị rồng bắt cóc, nào là trở thành công chúa ngủ trong băng.\n\nLẽ nào tôi từng là công chúa sao?"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「だいたい分かった。蘇生感謝。ありがとな」\n\n「か、軽いな」\n\n「いやほんとに感謝してる。なんかして欲しい事ある？　お礼になんでもするぜ」\n\n俺が本心から言うと、ヒヨリは頭を俺の肩に預け、目を閉じてそっと答えた。\n\n「私は80年、大利と離れていたんだ。これからの80年は一緒にいてくれ」",
+      "vi_text": "\"Đại khái tôi hiểu rồi. Cảm ơn vì đã hồi sinh tôi. Cảm ơn nhé.\"\n\n\"N-nhẹ nhàng thế à.\"\n\n\"Không, tôi cảm ơn thật lòng đấy. Cô có muốn tôi làm gì cho không? Để tạ ơn thì việc gì tôi cũng làm.\"\n\nKhi tôi nói thật lòng, Hiyori tựa đầu lên vai tôi, nhắm mắt lại rồi khẽ đáp.\n\n\"Tôi đã xa Oori 80 năm rồi. 80 năm tới đây, hãy ở bên tôi nhé.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「お……？　おお。ん……？」\n\n今－80だからこれから＋80で差し引き０。素晴らしく明瞭簡潔な算数だ。\n\nでもなんか変じゃね？\n\n俺はヒヨリの柔らかで温かな手をニギニギしながら沈思黙考し、反対の手を顎に当て思考の海に沈んだ。\n\n80年経ったら俺はヨボヨボのジジイだぞ。というか、十中八九寿命で死んでる。",
+      "vi_text": "\"Ồ...? Ồ. Ừm...?\"\n\nHiện tại là -80 nên từ giờ +80 thì bù trừ bằng 0. Một phép toán cực kỳ rõ ràng và ngắn gọn.\n\nNhưng mà sao cứ thấy có gì đó lạ lạ nhỉ?\n\nTôi vừa bóp nhẹ bàn tay mềm mại ấm áp của Hiyori vừa trầm ngâm suy nghĩ, tay còn lại chống lên cằm chìm vào biển suy tư.\n\n80 năm nữa thì tôi đã thành một ông lão lụ khụ rồi đấy. Hay đúng hơn, mười phần thì chín phần là đã chết vì hết tuổi thọ rồi."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "つまり「これからの80年は一緒にいてくれ」＝「死ぬまで一緒にいてくれ」という等式が成り立つ。\n\nこの等式に大日向慧恋愛学名誉教授に教わった理論を適用すると、「死ぬまで一緒にいてくれ」＝プロポーズ、という事が分かる。\n\n以上から、三段論法により、「ヒヨリは俺にプロポーズをした」という結論が導き出せる。Q.E.D.証明終了。\n\n…………え、じゃあ今、プロポーズされた！？\n\nそんな事あるか？",
+      "vi_text": "Tức là đẳng thức \"80 năm tới đây, hãy ở bên tôi nhé\" = \"Hãy ở bên tôi cho đến chết\" được thành lập.\n\nÁp dụng lý thuyết được học từ Giáo sư Danh dự môn Tình yêu học Ohinata Kei vào đẳng thức này, có thể suy ra \"Hãy ở bên tôi cho đến chết\" = cầu hôn.\n\nTừ những điều trên, theo tam đoạn luận, có thể rút ra kết luận \"Hiyori vừa cầu hôn tôi\". Q.E.D. Chứng minh hoàn tất.\n\n......Ủa, thế vừa nãy tôi được cầu hôn à!?\n\nCó chuyện đó thật sao?"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "やっぱり変じゃね？\n\nいや変じゃないな？\n\nヒヨリは80年前にもう俺の事が好きだったんだもんな？　たぶん。\n\nなんかドキドキしてきた。\n\n肩に頭を預け、信頼しきった安らかな顔をしたヒヨリからは、全てを俺に預けているかのような温かな重みを感じる。",
+      "vi_text": "Quả nhiên vẫn thấy lạ nhỉ?\n\nKhông, cũng không lạ nhỉ?\n\nTừ 80 năm trước Hiyori đã thích tôi rồi mà nhỉ? Chắc thế.\n\nTự dưng thấy tim đập thình thịch.\n\nTừ Hiyori đang tựa đầu lên vai tôi với gương mặt bình yên đầy tin tưởng, tôi cảm nhận được một sức nặng ấm áp như thể cô ấy đã phó thác tất cả cho mình."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "重くね？\n\nヒヨリは軽いけど、想いが重い。\n\n冷静に考えると、80年間ずっと俺のために蘇生魔法を探し続けるってだいぶ凄い事をしている。ヒヨリだからまだまだ生きていられるけど、普通の人間なら生まれてから死ぬまでの一生を全て費やした事になる。\n\nダルいからもうやーめた！　とか、そろそろ大利の顔も思い出せなくなってきたしもっと他にやりたい事できた！　とか、ありそうなもんなのに。\n\nそれなのに80年ずーーーーーーっと一途に蘇生魔法を探し続けてくれたわけで。",
+      "vi_text": "Nặng quá nhỉ?\n\nNgười Hiyori thì nhẹ, nhưng tình cảm thì nặng quá.\n\nBình tĩnh nghĩ lại thì việc suốt 80 năm trời liên tục tìm kiếm ma pháp hồi sinh vì tôi đúng là chuyện rất đáng nể. Vì là Hiyori nên cô ấy vẫn còn sống khỏe, chứ nếu là người bình thường thì coi như đã dốc toàn bộ cả cuộc đời từ lúc sinh ra đến lúc chết đi rồi.\n\nChán quá nên thôi nghỉ! Hoặc kiểu, sắp không nhớ nổi mặt Oori nữa rồi, lại tìm thấy việc khác muốn làm hơn rồi! Đáng lẽ rất dễ xảy ra mấy chuyện như thế chứ.\n\nẤy vậy mà suốt 80 năm ròng rã cô ấy vẫn một lòng một dạ đi tìm ma pháp hồi sinh cho tôi."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "あの。\n\nすみません、ちょっとその80年の重さに返せる想いが俺には無いです……\n\n人の心は変わるものだ。\n\nヒヨリは俺のために80年の旅をして、心が決して変わらない事を証明した。\n\nでも俺は、正直自信がない。",
+      "vi_text": "À ừm.\n\nXin lỗi, hiện tại tôi vẫn chưa có thứ tình cảm nào đủ để đáp lại sức nặng của 80 năm đó...\n\nLòng người là thứ dễ đổi thay.\n\nHiyori đã thực hiện chuyến hành trình 80 năm vì tôi, chứng minh rằng lòng cô ấy tuyệt đối không bao giờ thay đổi.\n\nNhưng mà thú thật, tôi không có tự tin."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "そりゃあ今でこそヒヨリを世界一信じてるし、世界で一番の美少女だと思ってるし、世界で一番大切だと思う。\n\nでも80年後は？\n\nヨボヨボの枯れ木みたいなジジイになった時、まだ同じ事を言えるか？\n\nずっと若い姿のままでいるだろうヒヨリに嫉妬してしまったりしないだろうか？\n\nもっと信じられる別の人が現れて、ヒヨリが二番目になってしまったりしないだろうか？",
+      "vi_text": "Đúng là ngay lúc này đây, tôi tin tưởng Hiyori nhất thế giới, coi cô ấy là thiếu nữ xinh đẹp nhất thế giới, và nghĩ cô ấy là người quan trọng nhất thế giới.\n\nNhưng 80 năm sau thì sao?\n\nKhi tôi trở thành một ông lão lụ khụ như cành cây khô, liệu tôi có còn nói được những lời như thế nữa không?\n\nLiệu tôi có nảy sinh lòng ghen tị với Hiyori, người có lẽ sẽ mãi giữ nguyên dáng vẻ trẻ trung hay không?\n\nLiệu có một người khác đáng tin hơn xuất hiện, khiến Hiyori bị tụt xuống vị trí thứ hai hay không?"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "俺の想像もつかない美人さんがコロッと出てきて、ヒヨリを世界で二番目の美少女に格下げしてしまったりしないだろうか？\n\n俺は自分の社交性のダメさをよーく知っている。\n\n自分自身の器用さを信用できるのと同じぐらい、自分自身のこういう所は信用できない。\n\nヒヨリの80年の想いに返せるだけの確たるものが、俺にはない。\n\nむむむ。困った。",
+      "vi_text": "Liệu có một mỹ nữ ngoài sức tưởng tượng của tôi bất ngờ xuất hiện, khiến tôi giáng cấp Hiyori xuống làm thiếu nữ xinh đẹp thứ hai thế giới hay không?\n\nTôi hiểu rất rõ khả năng giao tiếp tệ hại của bản thân.\n\nTôi tin tưởng sự khéo tay của bản thân bao nhiêu, thì lại không thể tin tưởng mặt này của mình bấy nhiêu.\n\nTôi không có thứ gì đủ chắc chắn để đáp lại tình cảm suốt 80 năm của Hiyori.\n\nHừm... Khó xử thật."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "でも、俺ヒヨリの事好きだしな……\n\nちゃんと想いを返しなさいってオコジョ先生も言ってた。\n\n俺はしばらく悩み、そして結論を出した。\n\n本当にあと80年ぐらいぴったりくっつきっぱなしなのでは？　というぐらいしっかり身を寄せているヒヨリに、俺が恋愛スキルLv1をフル稼働させて出した答えを伝える。\n\n「80年ずっと一緒は保証できない。とりあえず、一緒にいたいと思う限りは一緒にいる、ってところで手を打てないか？」",
+      "vi_text": "Nhưng mà, tôi cũng thích Hiyori mà nhỉ...\n\nChồn Tuyết-sensei cũng từng dặn phải đáp lại tình cảm một cách đàng hoàng cơ mà.\n\nTôi suy nghĩ một lúc, rồi đưa ra kết luận.\n\nHướng về phía Hiyori, người đang nép sát vào tôi đến mức khiến tôi nghĩ hay là cô ấy định dính chặt thế này suốt 80 năm tới thật, tôi nói ra câu trả lời mà mình đã vận dụng tối đa kỹ năng tình yêu Lv1 để nghĩ ra.\n\n\"Tôi không thể đảm bảo sẽ ở bên nhau suốt 80 năm. Tạm thời, chừng nào còn muốn ở bên nhau thì cứ ở bên nhau, chúng ta chốt ở mức đó được không?\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "「それは……！　大利、もしかして私の言った意味が分かったのか？」\n\n「たぶん」\n\n俺が頷くと、ヒヨリは少し身を離し俺の顔をまっすぐ見て、それからニッコリ笑った。\n\n「そうしよう。きっと私達は、そういう速さで一緒に歩くのがいいんだ。大利が一緒にいたいと思う限り、私は大利の傍を離れない」\n\nそういう事になった。",
+      "vi_text": "\"Câu đó...! Oori, lẽ nào anh đã hiểu ý nghĩa lời tôi nói rồi sao?\"\n\n\"Chắc vậy.\"\n\nKhi tôi gật đầu, Hiyori hơi tách người ra một chút, nhìn thẳng vào mặt tôi, rồi mỉm cười thật tươi.\n\n\"Vậy làm thế đi. Chắc chắn hai chúng ta cứ đi cùng nhau ở tốc độ như vậy là tốt nhất. Chừng nào Oori còn muốn ở bên tôi, tôi sẽ không rời khỏi bên cạnh Oori đâu.\"\n\nThế là chốt như vậy."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "ヒヨリは言わなかったし、俺もなんか恥ずかしくて聞けないが、ワンチャンこれはあの都市伝説概念「恋人関係」になったのかも知れないな。\n\nオコジョ教授はまだご存命らしいし、また今度「こいびとってなあに？」を教えてもらいにいこう。\n\nなんかウキウキソワソワモジモジしはじめたヒヨリに話を聞くと、ヒヨリが旅に出ている間に奥多摩はフヨウと火蜥蜴たちが守ってくれていたらしい。\n\n入間襲撃後になぜか奥多摩には他の地域と同じように強い魔物が湧くようになったため、蜘蛛の魔女も自分の管理地の管理を引き継いでから奥多摩防衛に参陣してくれた。\n\nありがたい話だ。強い魔物に氷山を砕かれたり溶かされたりしたら、俺は死んでた（？）からな。",
+      "vi_text": "Hiyori không nói ra, mà tôi cũng thấy hơi ngại nên không hỏi được, nhưng khéo đây chính là cái khái niệm truyền thuyết đô thị \"mối quan hệ người yêu\" rồi cũng nên.\n\nNghe nói Giáo sư Chồn Tuyết vẫn còn sống khỏe, hôm nào lại đi hỏi em ấy \"người yêu là cái gì thế?\" mới được.\n\nHỏi chuyện Hiyori khi cô ấy bắt đầu có vẻ phấn khởi, bồn chồn và ngượng ngùng, tôi nghe nói trong thời gian Hiyori lên đường đi xa, vùng Okutama đã được Fuyou và đám kỳ giông lửa bảo vệ giúp.\n\nSau vụ tập kích của Iruma, không hiểu sao ở Okutama cũng bắt đầu xuất hiện những ma vật mạnh giống như các khu vực khác, nên Tri Chu Phù Thủy sau khi bàn giao việc quản lý khu vực của mình cũng đã tham gia vào việc phòng vệ Okutama.\n\nThật đáng biết ơn. Bởi nếu tảng băng bị ma vật mạnh đập vỡ hay làm tan chảy thì tôi đã chết (?) rồi còn gì."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "「俺が死んでる間、みんなどんな感じだった？」\n\n「あー、私も旅から戻ったばかりだから、留守中の事はよく知らない。とりあえず蜘蛛の魔女は今「大利に合わせる顔が無い」とか言ってどこかに消えてる。フヨウは裏山にいるよ、かなり成長したが性格は変わっていない」\n\n「…………？」\n\nフヨウは分かったが、蜘蛛の魔女は謎だな。\n\nもしかしたら80年経って疑似餌に彫り込んだ顔がブサイクな感じに崩れたとかかも知れない。後で手直しさせてもらおう。俺はあの疑似餌を美少女にすると約束したのだ。",
+      "vi_text": "\"Trong lúc tôi chết, mọi người thế nào rồi?\"\n\n\"À, tôi cũng vừa mới từ chuyến đi trở về thôi nên không rõ lắm chuyện lúc vắng nhà. Tạm thời thì Tri Chu Phù Thủy bây giờ đang nói kiểu 'không còn mặt mũi nào gặp Oori' rồi biến đi đâu mất rồi. Fuyou thì đang ở ngọn núi phía sau đấy, con bé lớn lên khá nhiều nhưng tính cách thì vẫn không thay đổi.\"\n\n\"......?\"\n\nChuyện của Fuyou thì tôi hiểu, nhưng Tri Chu Phù Thủy thì khó hiểu thật.\n\nBiết đâu sau 80 năm, gương mặt tôi chạm khắc trên con mồi nhử đã bị xuống cấp thành ra xấu xí rồi cũng nên. Lát nữa tôi sẽ sửa lại giúp cô ấy. Tôi đã hứa sẽ biến con mồi nhử đó thành thiếu nữ xinh đẹp mà."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "「それと私が直接見て確認したわけではないが、ツバキとセキタンは先月と先々月に羽化して自分の縄張りを探しに出て行ったとフヨウが言っていた。お前には残念な事だろうが、人型になったそうだ。モクタンもそろそろ羽化する頃だろう」\n\n「！！！」\n\n俺は恐らくヒヨリが考えているのとは別の理由で蒼褪めた。\n\nやっばーい！\n\n火蜥蜴たち、やっぱり育つと人型になるやつじゃん！",
+      "vi_text": "\"Ngoài ra, tuy tôi chưa tận mắt nhìn thấy để xác nhận, nhưng Fuyou bảo Tsubaki và Sekitan đã vũ hóa vào tháng trước và tháng trước nữa rồi bỏ đi tìm lãnh địa riêng của chúng rồi. Có lẽ đó là chuyện đáng tiếc với anh, nhưng nghe nói chúng đã biến thành dạng người đấy. Mokutan chắc cũng sắp đến lúc vũ hóa rồi.\"\n\n\"!!!\"\n\nTôi tái mặt đi vì một lý do có lẽ khác hẳn với điều Hiyori đang nghĩ.\n\nNguy to rồiiii!\n\nĐám kỳ giông lửa quả nhiên lớn lên là biến thành dạng người mà!"
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "絶対にママ似じゃん！　どっちのママに似ていても一発でヒヨリにモクタンの親が誰なのかバレるぞ！\n\nうわあああッ！\n\nこちとら生き返ったばかりなのに！\n\nいきなりド級の修羅場が始まる！\n\nお前のせいだぞ継火ッ！",
+      "vi_text": "Chắc chắn là giống mẹ như đúc mà! Dù giống bà mẹ nào đi nữa thì ngay lập tức Hiyori sẽ biết bố mẹ của Mokutan là ai mất!\n\nUwaaaa!\n\nThằng này vừa mới sống lại thôi mà!\n\nĐột nhiên cảnh hỗn loạn siêu cấp sắp bắt đầu đến nơi rồi!\n\nTất cả là tại cô đấy, Kế Hỏa!"
+    }
+  ]
+}

@@ -214,6 +214,7 @@
 | 生きる喜びは子に習った | **Niềm vui được sống đã học từ đứa con** | Thần chú kiếm thánh | Ma pháp truyền đạt thiện cảm hệ kiếm thánh (chương 88). |
 | 千年かけてようやく運命を躓かせた | **Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã được một lần** | Thần chú trị liệu | Ma pháp trị liệu sơ cấp hệ trị liệu (chương 88). |
 | 言葉にできないものにこそ価値がある、と賢者は言った | **Thứ không thể diễn đạt bằng lời mới có giá trị, nhà hiền giả đã nói vậy** | Thần chú hiền giả | Ma pháp giải trừ ma pháp hệ hiền giả (chương 88). |
+| 太陽と×××・月に×××背いても・スティグ、貴方のユーディ・愛にはヤウェハ・背けないタルスティグ | **Dù có quay lưng (Sutigu) với mặt trời (×××) và mặt trăng (×××), cũng không thể quay lưng (Tarusutigu) với tình yêu (Yaweha) của người (Yu-di)** | Thần chú hồi sinh | Câu niệm chú của ma pháp hồi sinh mà Lam Phù Thủy đã mất 80 năm tìm kiếm và học được để hồi sinh Oori Kenshi (Chương 89). |
 
 ---
 

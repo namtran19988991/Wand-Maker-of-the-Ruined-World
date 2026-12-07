@@ -10,13 +10,13 @@
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
-| 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy / Kế Hỏa | Phù thủy cai quản quận Shinagawa, biến dị thành tiểu tiên lửa nhỏ cỡ lòng bàn tay; sáng tạo câu chú then chốt Jin Ga; tính cách hiểu chuyện, am hiểu sâu sắc hóa học. |
+| 継火の魔女 (Tsugibi no Majo) / 継火 | Kế Hỏa Phù Thủy / Kế Hỏa | Phù thủy cai quản quận Shinagawa, biến dị thành tiểu tiên lửa nhỏ cỡ lòng bàn tay; sáng tạo câu chú then chốt Jin Ga; tính cách hiểu chuyện, am hiểu sâu sắc hóa học. |
 | 八王子の魔女 (Hachioji no Majo) | Phù thủy xứ Hachioji | Cố phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc; qua đời vì bệnh nấm trong đại dịch. |
 | 世田谷の魔女 (Setagaya no Majo) | Phù thủy xứ Setagaya | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại để đoạt ma thạch. |
-| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
+| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |

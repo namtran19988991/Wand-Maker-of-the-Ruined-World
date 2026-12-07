@@ -1,0 +1,96 @@
+{
+  "chapter": 89,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "残らず",
+      "jp_start_line": 50,
+      "ai_risk_escalation": "nhớ sạch sành sanh",
+      "mandatory_plain_vietnamese": "nhớ không sót một chi tiết nào",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しかも",
+      "jp_start_line": 54,
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "やばい",
+      "jp_start_line": 148,
+      "ai_risk_escalation": "toang rồi, toang hẳn",
+      "mandatory_plain_vietnamese": "nguy rồi",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "世界",
+      "jp_start_line": 266,
+      "ai_risk_escalation": "trên cõi đời này, chốn nhân gian",
+      "mandatory_plain_vietnamese": "nhất thế giới",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "できない",
+      "jp_start_line": 284,
+      "ai_risk_escalation": "chẳng thể tin tưởng",
+      "mandatory_plain_vietnamese": "không thể tin tưởng",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔物",
+      "jp_start_line": 330,
+      "ai_risk_escalation": "yêu thú mạnh",
+      "mandatory_plain_vietnamese": "ma vật mạnh",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "修羅場",
+      "jp_start_line": 372,
+      "ai_risk_escalation": "gió tanh mưa máu",
+      "mandatory_plain_vietnamese": "cảnh hỗn loạn siêu cấp",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 28,
+      "jp_sentence": "顔をぐりぐりと擦りつけられ、胸元を涙でべっしょべしょにしてくるヒヨリの背中を叩いてあやしながら、一体何が起きているのか記憶を辿る。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "locked_vietnamese": "Hiyori cứ dụi mặt lia lịa khiến trước ngực tôi ướt đẫm nước mắt, còn tôi thì vừa vỗ lưng dỗ dành cô ấy vừa lần lại ký ức xem rốt cuộc đã xảy ra chuyện gì.",
+      "note": "Tách định ngữ nhánh trái dài trước tên Hiyori thành vế hành động đứng trước để thuận cú pháp tiếng Việt."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "ツバキのお気に入りでよくてっぺんに陣取って昼寝していた一番大きな河原の岩も、見当たらない。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "locked_vietnamese": "Ngay cả tảng đá lớn nhất ngoài bãi sông, chỗ Tsubaki rất thích và hay chiếm lấy trên đỉnh để ngủ trưa, cũng không thấy đâu nữa.",
+      "note": "Đưa danh từ chính lên trước phần bổ nghĩa dài để tránh nặng đuôi câu, giữ giọng quan sát mộc mạc."
+    },
+    {
+      "jp_start_line": 234,
+      "jp_sentence": "肩に頭を預け、信頼しきった安らかな顔をしたヒヨリからは、全てを俺に預けているかのような温かな重みを感じる。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "locked_vietnamese": "Từ Hiyori đang tựa đầu lên vai tôi với gương mặt bình yên đầy tin tưởng, tôi cảm nhận được một sức nặng ấm áp như thể cô ấy đã phó thác tất cả cho mình.",
+      "note": "Đưa cụm mô tả ra sau tên Hiyori theo cú pháp nhánh phải, giữ sự mộc mạc không tô vẽ cảm xúc."
+    },
+    {
+      "jp_start_line": 284,
+      "jp_sentence": "自分自身の器用さを信用できるのと同じぐらい、自分自身のこういう所は信用できない。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 3.1 | human-samples.md Mục 24.1",
+      "locked_vietnamese": "Tôi tin tưởng sự khéo tay của bản thân bao nhiêu, thì lại không thể tin tưởng mặt này của mình bấy nhiêu.",
+      "note": "Giữ nhịp đối sánh hai vế, dùng 'không thể' thay vì 'chẳng thể' hay 'không ... nổi'."
+    },
+    {
+      "jp_start_line": 300,
+      "jp_sentence": "本当にあと80年ぐらいぴったりくっつきっぱなしなのでは？　というぐらいしっかり身を寄せているヒヨリに、俺が恋愛スキルLv1をフル稼働させて出した答えを伝える。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 19.3",
+      "locked_vietnamese": "Hướng về phía Hiyori, người đang nép sát vào tôi đến mức khiến tôi nghĩ hay là cô ấy định dính chặt thế này suốt 80 năm tới thật, tôi nói ra câu trả lời mà mình đã vận dụng tối đa kỹ năng tình yêu Lv1 để nghĩ ra.",
+      "note": "Đặt phần bổ nghĩa dài sau danh từ Hiyori và sau 'câu trả lời', giữ giọng tự sự hóm hỉnh đúng nguyên tác."
+    }
+  ]
+}

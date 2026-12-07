@@ -1,0 +1,64 @@
+{
+  "agent": "novel-editor",
+  "chapter": 89,
+  "aligned_sha256": "f917ff49ad62890964e40f356d0a519f6b4010e7359dd23b8bc39410759c2fd3",
+  "summary": "Bản dịch Chương 89 bám sát nguyên tác, giữ tốt giọng kể hài hước và khẩu khí nhân vật cũng như các quy chuẩn niệm chú, kính ngữ và dấu câu. Còn một số câu dính cấu trúc bị động hoặc mệnh đề quan hệ ', người...' nặng nề từ tiếng Nhật và một chỗ lặp từ đệm nhỏ cần tinh giản.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Hiyori ôm chặt lấy cơ thể đang bối rối của tôi.",
+      "proposed_text": "Hiyori ôm chặt lấy tôi đang bối rối.",
+      "reason": "Dịch bám nghĩa đen '混乱する俺の体' thành 'cơ thể đang bối rối của tôi' gây sai kết hợp từ ('cơ thể' không mang trạng thái bối rối). Sửa lại để gắn đúng trạng thái bối rối cho chủ thể 'tôi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 61,
+      "current_text": "Tuy cũng gặp đủ chuyện kinh khủng và bị bắt nói mấy câu thoại ghê rợn, nhưng vì Iruma đã bị ma pháp Đại Băng Hà giết chết gọn gàng nên tôi cũng phần nào nguôi giận.",
+      "proposed_text": "Tuy cũng gặp đủ chuyện kinh khủng và bị bắt nói mấy câu thoại ghê rợn, nhưng Iruma đã chết gọn bởi ma pháp Đại Băng Hà rồi nên tôi cũng phần nào nguôi giận.",
+      "reason": "Chuyển bị động hóa không cần thiết ('đã bị ma pháp Đại Băng Hà giết chết') về đúng nội động từ 'chết' như nguyên tác '大氷河魔法で死んだ', tránh dùng 'bị' cho sự việc khiến nhân vật chính hả giận.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1"
+    },
+    {
+      "id": 3,
+      "line_approx": 67,
+      "current_text": "Đáng lẽ tôi phải chết vì bị vạ lây bởi ma pháp tất sát của Hiyori rồi chứ.",
+      "proposed_text": "Đáng lẽ tôi phải chết vì vạ lây từ ma pháp tất sát của Hiyori rồi chứ.",
+      "reason": "Loại bỏ cấu trúc bị động Translationese 'bị ... bởi' trong cụm 'bị vạ lây bởi' để câu tiếng Việt tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1"
+    },
+    {
+      "id": 4,
+      "line_approx": 121,
+      "current_text": "Hiyori cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu, ngồi xuống ghế, áp sát người vào tôi rồi nắm lấy tay tôi vừa giải thích chuyện gì đã xảy ra.",
+      "proposed_text": "Trong lúc tôi còn đang bối rối với hàng tá câu hỏi trong đầu, Hiyori ngồi xuống ghế cùng tôi, áp sát người vào rồi vừa nắm tay tôi vừa giải thích chuyện gì đã xảy ra.",
+      "reason": "Đưa định ngữ nhánh trái dài lên đầu làm nền thời gian thay cho mệnh đề quan hệ ', người đang...' chen giữa chủ-vị, đồng thời bổ sung cặp 'vừa... vừa...' để sửa lỗi gãy ngữ pháp ở cụm 'rồi nắm lấy tay tôi vừa giải thích'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 | human-samples.md Mục 1.2 & Mục 17A.2"
+    },
+    {
+      "id": 5,
+      "line_approx": 125,
+      "current_text": "Hiyori đã đi tìm ma pháp hồi sinh vì tôi, người đã chết.",
+      "proposed_text": "Vì tôi lúc đó đã chết, Hiyori đã đi tìm ma pháp hồi sinh.",
+      "reason": "Đưa vế nguyên nhân/định ngữ '死んだ俺のために' lên trước thay vì bám cấu trúc mệnh đề quan hệ sáo rỗng ', người đã chết' ở cuối câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 | human-samples.md Mục 1.2"
+    },
+    {
+      "id": 6,
+      "line_approx": 177,
+      "current_text": "Vì là Hiyori nên cô ấy vẫn còn sống khỏe, chứ nếu là người bình thường thì coi như đã dốc toàn bộ cả cuộc đời từ lúc sinh ra đến lúc chết đi rồi.",
+      "proposed_text": "Vì là Hiyori nên cô ấy vẫn còn sống khỏe, chứ nếu là người bình thường thì coi như đã dốc toàn bộ cuộc đời từ lúc sinh ra đến lúc chết đi rồi.",
+      "reason": "Lược bỏ từ 'cả' bị lặp nghĩa với 'toàn bộ' trong cụm 'dốc toàn bộ cả cuộc đời'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 219,
+      "current_text": "Hướng về phía Hiyori, người đang nép sát vào tôi đến mức khiến tôi nghĩ hay là cô ấy định dính chặt thế này suốt 80 năm tới thật, tôi nói ra câu trả lời mà mình đã vận dụng tối đa kỹ năng tình yêu Lv1 để nghĩ ra.",
+      "proposed_text": "Hiyori đang nép sát vào tôi đến mức khiến tôi nghĩ hay là cô ấy định dính chặt thế này suốt 80 năm tới thật; tôi bèn nói với cô ấy câu trả lời mà mình đã vận dụng tối đa kỹ năng tình yêu Lv1 để nghĩ ra.",
+      "reason": "Tách định ngữ nhánh trái dài thành vế đầu câu thay cho cụm 'Hướng về phía Hiyori, người đang...' vừa nặng nề vừa lệch logic không gian (Hiyori đang nép sát vào nhân vật chính).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 | human-samples.md Mục 1.2 & Mục 17A.2"
+    }
+  ]
+}

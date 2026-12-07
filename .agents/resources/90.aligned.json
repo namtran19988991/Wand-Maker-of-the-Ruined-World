@@ -1,0 +1,521 @@
+{
+  "chapter": "90",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "90　過去よ燃え上がれ",
+      "vi_text": "# Chương 90: Quá khứ hãy bùng cháy lên"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "80年越しに爆発する地雷を前に蒼褪める俺を、ヒヨリは案の定「可愛がっていた火蜥蜴が人型になってしまうのが嫌」なのだと勘違いした。\n\n「私が間に立とうか？　それとも伝言役になろうか？」\n\n「いやっ、そうじゃない、そうじゃないんだ……大丈夫。会う。いや大丈夫じゃないけど、いや、でも……とっ、とりあえず蜘蛛の魔女に会いに行かないか？」\n\n「蜘蛛の魔女は今どこにいるか分からない。さっきも言ったが合わせる顔が無いそうだ」",
+      "vi_text": "Thấy tôi tái mặt trước quả mìn nổ sau 80 năm, Hiyori quả nhiên hiểu lầm rằng tôi \"không muốn đám kỳ giông lửa mình cưng chiều biến thành dạng người\".\n\n\"Để tôi đứng ra làm trung gian nhé? Hay là để tôi chuyển lời giúp?\"\n\n\"Không, không phải, không phải thế... Không sao đâu. Tôi sẽ gặp. À không, cũng không ổn lắm nhưng mà, ừm... T-tạm thời chúng ta đi gặp Tri Chu Phù Thủy trước được không?\"\n\n\"Tôi không biết Tri Chu Phù Thủy hiện giờ đang ở đâu. Như lúc nãy tôi đã nói, cô ấy bảo không còn mặt mũi nào gặp anh.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "「じゃあフヨウに会おう」\n\n俺は説明に困り、問題を一時棚上げにして他の奥多摩わくわく動物園の愉快な仲間達に会いに行く事にした。\n\nくっそー、なんでいないんだ蜘蛛さん！　貴女の仲裁能力で修羅場を収めて下さいよぉーッ！\n\n蜘蛛の魔女が奥多摩の巣にしている古寺を訪ねたが、ヒヨリの言う通り残念ながら蜘蛛の魔女はいなかった。真新しい魔物の食べかけ生肉が手水所のところにゴロンと放り出されているので、本当に俺と顔を合わせられなくて慌てて姿を消したらしい。\n\n俺は会いたいけど、蜘蛛の魔女が嫌なら仕方ない。",
+      "vi_text": "\"Vậy thì đi gặp Fuyou đi.\"\n\nLúng túng không biết giải thích thế nào, tôi đành tạm gác vấn đề lại rồi quyết định đi gặp những người bạn vui nhộn khác trong Vườn thú sôi động Okutama.\n\nChết tiệt, sao cô lại không có ở đây hả Nhện-san! Xin hãy dùng khả năng hòa giải của cô để dập tắt cảnh hỗn loạn này đi mà!\n\nChúng tôi ghé qua ngôi chùa cổ nơi Tri Chu Phù Thủy làm tổ ở Okutama, nhưng đúng như Hiyori nói, đáng tiếc là cô ấy không có ở đó. Ngay cạnh bồn nước rửa tay có miếng thịt sống ăn dở còn tươi rói của ma vật bị vứt lăn lóc, xem ra đúng là cô ấy không dám đối mặt với tôi nên mới vội vàng lánh đi thật.\n\nTôi thì muốn gặp đấy, nhưng nếu Tri Chu Phù Thủy không muốn thì đành chịu thôi."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "自宅に行くと、80年経っている割には立派なものだった。\n\n流石に瓦は全て真新しく変わっているが（雷雨ならぬ晶雨が降るたび、瓦は急激に傷んでいくのだ）、塀は修繕の跡があるだけで、ペンキも同じ色に塗り直されている。\n\n入間が偽装工作だとかほざいてぶっ壊した一画も元通りになっている。\n\n裏庭も丁寧に下草が刈られ、生け簀は中に魚こそいないが綺麗な水をたたえ、井戸さえもちゃんと残っている（割れた木製釣瓶はボロボロになったロープと共に井戸横に置かれていた）。\n\n時代の流れは確かに刻まれている。",
+      "vi_text": "Khi quay về nhà, so với việc đã trôi qua 80 năm thì căn nhà vẫn còn khang trang chán.\n\nDĩ nhiên toàn bộ ngói đều đã được thay mới hoàn toàn (cứ mỗi lần không phải mưa giông mà là mưa tinh thể rơi xuống, mái ngói lại hư hại rất nhanh), còn tường rào thì chỉ có vết sửa chữa, sơn cũng được quét lại đúng màu cũ.\n\nCả góc nhà mà Iruma từng phá nát với cái cớ dàn dựng hiện trường giả cũng đã được khôi phục nguyên vẹn.\n\nSân sau cũng được phát quang cỏ dại gọn gàng, bể nuôi cá tuy không có cá nhưng vẫn đầy nước trong sạch, ngay cả giếng nước cũng còn nguyên vẹn (chiếc gàu gỗ bị vỡ nằm cạnh giếng cùng sợi dây thừng đã sờn rách).\n\nDòng chảy thời gian quả thực đã để lại dấu vết."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "しかし、みんなが一生懸命俺が帰る家を守り維持していた事が伝わってきて、嬉しくなった。みんな超～律儀だぜ。\n\n俺だったら死んでる友達の家を80年も守らないぞ。普通に放置して朽ちるに任せる。で、生き返ったら「新しい家が見つかるまでウチに泊まるか？」って聞く。無人の家を守り続けるよりそっちの方が断然楽だ。\n\n裏庭に面した斜面を登ると、フヨウは変わらずそこにいた。\n\nただし、予想通りすっごい美人さんになっている。生命力に満ち溢れた色鮮やかな真紅の大輪は美しく、自然の壮大さと繊細さをギュッと詰め込んだような不思議な魅力を放っている。\n\nその大輪の中心に生える人型も……少なくとも、緑色の髪の発色は大変すばらしい。",
+      "vi_text": "Thế nhưng, cảm nhận được mọi người đã dốc sức giữ gìn và chăm sóc ngôi nhà chờ tôi trở về, tôi thấy rất vui. Mọi người siêu~ tận tâm luôn đấy.\n\nNếu là tôi thì tôi không giữ nhà của đứa bạn đã chết suốt 80 năm đâu. Cứ bỏ mặc cho nó mục nát luôn. Rồi khi nó sống lại thì hỏi \"Ở tạm nhà tôi đến khi tìm được nhà mới không?\". So với việc cứ giữ mãi một căn nhà không người ở thì cách đó khỏe hơn hẳn.\n\nLeo lên con dốc sát sân sau, Fuyou vẫn ở nguyên chỗ cũ.\n\nChỉ có điều, đúng như dự đoán, con bé đã trở thành một người cực kỳ xinh đẹp. Đóa hoa lớn màu đỏ thẫm rực rỡ tràn đầy sức sống trông thật đẹp, tỏa ra sức hút kỳ lạ như thể nén chặt cả sự hùng vĩ lẫn nét tinh tế của tự nhiên vào trong đó.\n\nPhần thân người mọc ở giữa đóa hoa lớn ấy cũng... ít nhất thì sắc màu của mái tóc xanh lục quả thực rất tuyệt."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "ヒヨリ以外の顔の良い女は全部同じに見えるから断定はできないが、たぶん美人の中でもハイレベルな方だ。\n\nそして80年前とは見違えるような美人に育ったフヨウの背後には、花の魔女の聖域に生えていたのと同じ、めっちゃ太い雪のように白い葉を茂らせる謎の木がそびえ立っていた。\n\n俺が姿を見せると、フヨウ（おとなのすがた）は蔦と根をスルスル伸ばしてきて俺の頬や足や腰をべたべた触りニッコリ笑った。\n\n「お帰りなさい、叔父さん！」\n\n「おー。ただいま」",
+      "vi_text": "Ngoài Hiyori ra thì mặt phụ nữ xinh đẹp nào tôi cũng thấy giống nhau hết nên không thể khẳng định chắc chắn, nhưng có lẽ con bé cũng thuộc hàng nổi bật trong số những người đẹp.\n\nVà phía sau Fuyou, người đã lớn thành mỹ nhân khác hẳn 80 năm trước, là một cái cây kỳ lạ thân cực kỳ to, tán lá trắng như tuyết mọc um tùm sừng sững đứng đó, giống hệt cái cây từng mọc trong thánh địa của Hoa Phù Thủy.\n\nVừa thấy tôi xuất hiện, Fuyou (dạng trưởng thành) liền vươn dài dây leo và rễ cây sờ soạng khắp má, chân và eo tôi rồi mỉm cười thật tươi.\n\n\"Mừng chú đã về!\"\n\n\"Ừ. Ta về rồi đây.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "「80年前はごめんなさいね？　私が入間を殺せていれば、叔父さんも死ななかったのに」\n\n「いや無理だっただろ。あいつマジでヤバかったぞ」\n\n無理があり過ぎるIFの話をされて即否定する。\n\nあいつは化け物だよ。\n\n無詠唱魔法縛りの正面戦闘でヒヨリと渡り合っていたし、魔王グレムリンの分析力もエグかった。俺の説明を１聞いて10理解して100生み出してたぞ。",
+      "vi_text": "\"Chuyện 80 năm trước cho con xin lỗi nhé? Giá mà con giết được Iruma thì chú đã không phải chết rồi.\"\n\n\"Không, đời nào làm được chứ. Tên đó đáng sợ thật sự đấy.\"\n\nBị đưa ra một giả thuyết quá sức vô lý nên tôi phủ nhận ngay lập tức.\n\nTên đó là quái vật đấy.\n\nHắn đánh ngang ngửa với Hiyori trong trận trực diện dù bị hạn chế chỉ dùng ma pháp vô niệm, mà khả năng phân tích Gremlin Ma Vương cũng kinh khủng không kém. Nghe tôi giải thích 1 là hắn hiểu 10 rồi tạo ra 100 đấy."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "で、その100を俺にめっちゃ分かりやすく説明して、俺が説明を元に魔王グレムリンから更に１の情報を引き出すと、またもや10を理解して100を生み出して……というループ。脳内に東大生を100人住まわせてるんじゃないかってぐらいヤバかった。\n\nまっとうな研究の道を志していればグレムリン災害後世界を代表する偉大な学者になれただろうに。しかしそんな仮定は「大利賢師が陽キャだったら今頃」というぐらい無意味なものだ。\n\nアイツはヤバいカスだった。それが真実。フヨウが傀儡にされたのはフヨウの責任じゃない。100％入間のせいだ。\n\n「ね、叔父さん。私、美人になったでしょう？」\n\n俺が入間との強制共同研究の記憶を思い出していると、フヨウは妖しく笑い、見せつけるように大きく育った胸を張りしなを作った。",
+      "vi_text": "Rồi hắn giải thích 100 thứ đó cho tôi cực kỳ dễ hiểu, khi tôi dựa vào lời giải thích ấy khai thác thêm 1 thông tin từ Gremlin Ma Vương thì hắn lại hiểu thêm 10 và tạo ra 100... cứ thế thành một vòng lặp. Đáng sợ đến mức cứ như trong não hắn có 100 sinh viên Đại học Tokyo sống trong đó vậy.\n\nGiá mà đi theo con đường nghiên cứu đàng hoàng thì hắn đã có thể trở thành học giả vĩ đại hàng đầu thế giới hậu thảm họa Gremlin rồi. Thế nhưng giả định đó cũng vô nghĩa không khác gì câu \"nếu Oori Kenshi là dân hướng ngoại thì giờ này...\" vậy.\n\nTên đó là một thằng rác rưởi đáng sợ. Đó là sự thật. Fuyou bị biến thành con rối không phải lỗi của con bé. 100% là tại Iruma.\n\n\"Này, chú ơi. Con đã trở thành người đẹp rồi đúng không?\"\n\nTrong lúc tôi đang nhớ lại ký ức bị ép nghiên cứu chung với Iruma, Fuyou cười đầy mê hoặc, ưỡn bộ ngực đã nảy nở lên làm dáng như muốn khoe ra."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "一瞬なにを言い出すのかと思ったが、そうだったな。\n\nかつて、フヨウは花の魔女より美人になると太鼓判を押した事がある。それも一度や二度じゃない。三回顔を合わせれば一回はフヨウは俺に「フヨウは美人だ」と言わせようとしていた。\n\n改めて、フヨウを上から下までじーっくり観察する。\n\nふむ……\n\n「……大利？　あんまりジロジロ見てやるな」",
+      "vi_text": "Thoáng chốc tôi không hiểu con bé định nói gì, nhưng đúng là có chuyện đó thật.\n\nTrước đây tôi từng khẳng định chắc nịch rằng Fuyou sẽ còn xinh đẹp hơn cả Hoa Phù Thủy. Mà không chỉ một hay hai lần đâu. Cứ ba lần gặp mặt thì phải có một lần Fuyou cố bắt tôi nói câu \"Fuyou là người đẹp\".\n\nTôi nhìn kỹ lại Fuyou từ trên xuống dưới một lượt.\n\nHừm...\n\n\"...Oori? Đừng có nhìn con bé chằm chằm quá thế.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「は？　ちゃんと見ないと美人か分かんないだろ。えー、ツラの良さは花の魔女と同点に見える。でも色が好みだから、フヨウの勝ちで」\n\n「ふふふー♡」\n\n「誇れ、お前は世界で二番目に美人だ」\n\n俺が心から褒め称えると、凄く嬉しそうに蔦を躍らせていたフヨウは一瞬で真顔になった。\n\n「…………。ねえ青の魔女。もしかして見せつけに来たの？　喧嘩売りに来た？　買うわよ？」",
+      "vi_text": "\"Hả? Không nhìn kỹ thì làm sao biết có phải người đẹp hay không chứ. À thì, xét về nhan sắc thì trông ngang điểm với Hoa Phù Thủy. Nhưng màu sắc hợp gu tôi hơn nên phần thắng thuộc về Fuyou.\"\n\n\"Fufufu~♡\"\n\n\"Hãy tự hào đi, nhóc là người đẹp thứ hai thế giới đấy.\"\n\nKhi tôi khen ngợi thật lòng, Fuyou đang vung vẩy đám dây leo đầy vui sướng liền nghiêm mặt lại ngay lập tức.\n\n\"...... Này Lam Phù Thủy. Lẽ nào cô đến đây để khoe khoang à? Đến gây sự hả? Tôi chiều đấy?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「す、すまん。ダシにするつもりは無かった、本当だ」\n\n「嬉しそうに言っても説得力無いな。キレそう」\n\n言葉通りに怒った顔をしていたフヨウだったが、俺を見ているうちに仕方なさそうに荒ぶる蔓を下ろし、代わりに俺を蔓と根っこで強く抱き寄せた。\n\n「な、なにす……あっ！？　またか！　またアレか！　やめろーッ！　助けてくれヒヨリ！」\n\n戸惑い一瞬。何をされるか察知して助けを求めると、微笑ましそうに見ていたヒヨリは驚き、素早く俺を蔓と根から引き剥がし解放してくれた。",
+      "vi_text": "\"X-xin lỗi. Tôi không có ý lôi Fuyou ra làm nền đâu, thật đấy.\"\n\n\"Nói với cái vẻ vui sướng thế kia thì không có sức thuyết phục đâu. Sắp nổi điên rồi đấy.\"\n\nFuyou lộ rõ vẻ giận dữ đúng như lời nói, nhưng nhìn tôi một lúc thì có vẻ đành chịu, hạ đám dây leo đang quẫy mạnh xuống, rồi thay vào đó dùng dây leo và rễ cây ôm chặt tôi lại.\n\n\"L-làm cái... Á!? Lại nữa à! Lại là thứ đó à! Dừng lại đi! Cứu tôi với Hiyori!\"\n\nBối rối trong tích tắc. Khi tôi nhận ra mình sắp bị làm gì và kêu cứu, Hiyori đang mỉm cười nhìn theo giật mình, nhanh chóng gỡ tôi thoát khỏi đám dây leo và rễ cây."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "そのまま震える俺を頼もし過ぎる背中に庇い、フヨウを睨みつける。\n\n「どういうつもりだ？　何をしようとしたんだ？」\n\n「教えない。叔父さんをこっちに寄こして？　大丈夫、きっと青の魔女にとっても良い事だから」\n\n「ヒヨリ、俺もう二回も変な液体飲まされてるんだよ。花の魔女もフヨウも俺に何飲ませたか教えてくれない。なんか命に関わる？　みたいな事言ってたし、もう飲みたくない」\n\n「なんだと……！　フヨウ、今すぐ白状しろ。大利に何をした？　答えによっては許さんぞ」",
+      "vi_text": "Cô ấy cứ thế che chắn cho tôi đang run rẩy phía sau tấm lưng vô cùng đáng tin cậy của mình, rồi trừng mắt nhìn Fuyou.\n\n\"Có ý đồ gì đây? Định làm gì thế hả?\"\n\n\"Không nói đâu. Giao chú qua đây đi? Yên tâm, chắc chắn cũng là chuyện tốt cho Lam Phù Thủy đấy.\"\n\n\"Hiyori, tôi đã bị ép uống thứ chất lỏng kỳ lạ hai lần rồi đấy. Cả Hoa Phù Thủy lẫn Fuyou đều không chịu nói cho tôi biết họ bắt tôi uống thứ gì. Còn nói mấy câu đại loại như liên quan đến tính mạng hay sao ấy, tôi không muốn uống nữa đâu.\"\n\n\"Cái gì cơ...! Fuyou, khai ra ngay lập tức. Đã làm gì Oori rồi? Tùy vào câu trả lời mà tôi không tha đâu đấy.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "ヒヨリはキュアノスを構え、凛として洗練された戦闘態勢に入る。\n\nいいぞヒヨリ、圧迫しろ！　謎の液体の正体を吐かせてくれ！\n\nヒヨリの圧を受けたフヨウは怯んだようだったが、少し考え、俺をチラ見してからヒヨリに提案した。\n\n「青の魔女にだけなら教えてあげる。貴女、叔父さんをこれからずっと護り抜くんでしょう？」\n\n「当然だ。大利が望む限り」",
+      "vi_text": "Hiyori giơ Kyanos lên, bước vào tư thế chiến đấu nghiêm nghị và thuần thục.\n\nTốt lắm Hiyori, gây áp lực đi! Bắt con bé khai ra thứ chất lỏng bí ẩn đó là cái gì đi!\n\nChịu áp lực từ Hiyori, Fuyou có vẻ hơi chùn bước, nhưng nghĩ một lát, con bé liếc nhìn tôi rồi đưa ra đề nghị với Hiyori.\n\n\"Nếu chỉ nói cho riêng Lam Phù Thủy biết thì được. Cô sẽ bảo vệ chú mãi về sau đúng không?\"\n\n\"Đương nhiên rồi. Chừng nào Oori còn muốn.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「ちょっと待て、なんでヒヨリだけ？　俺は？」\n\n「叔父さんが秘密にしてくれようとするのは信じてるわ。でも、ちょっと脅迫されたらぶるぶる震えて喋っちゃいそうだから。ちょっと向こう行ってて？」\n\n「ズルだ！　俺にも教えろよ！」\n\n抗議も虚しく、俺は蔦に手を掴まれ、話し声が聞こえない距離まで引き離されてしまった。\n\nそれからほんの二、三分、二人は俺をのけ者にしてひそひそ話をした。",
+      "vi_text": "\"Khoan đã, sao lại chỉ có Hiyori? Còn tôi thì sao?\"\n\n\"Con tin là chú sẽ cố giữ bí mật. Nhưng mà, chỉ cần bị đe dọa một chút là chú sẽ run lẩy bẩy rồi kể hết ra ngay thôi. Chú lánh ra đằng kia một lát nhé?\"\n\n\"Chơi xấu thế! Nói cho tôi biết với chứ!\"\n\nLời phản đối cũng vô ích, tôi bị dây leo nắm lấy tay kéo ra xa đến khoảng cách không thể nghe thấy tiếng nói chuyện.\n\nSau đó chỉ chừng hai, ba phút, hai cô ấy cho tôi ra rìa rồi thì thầm to nhỏ với nhau."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "途中、ヒヨリの物凄い嬉しそうな声がしただけで、会話の内容はサッパリ分からない。\n\nOKが出て再び蔓に手を引かれ戻ると、ヒヨリは浮かれ過ぎて空に浮かんで飛んでいってしまいそうな浮かれっぷりで聞いてきた。\n\n「なあ大利。『一緒にいたいと思う限りは一緒にいる』と言ったよな？　二言は無いな？」\n\n「え？　無いけど」\n\n「80年過ぎてもまだ一緒にいたいと思っていれば、一緒にいてくれるんだな？」",
+      "vi_text": "Giữa chừng chỉ nghe thấy giọng nói cực kỳ vui sướng của Hiyori, còn nội dung cuộc trò chuyện thì tôi hoàn toàn không biết gì.\n\nKhi có tín hiệu xong xuôi và được dây leo dắt tay quay lại, Hiyori hỏi tôi với vẻ hớn hở đến mức trông như sắp lơ lửng bay lên trời luôn vậy.\n\n\"Này Oori. Anh đã nói 'chừng nào còn muốn ở bên nhau thì cứ ở bên nhau' đúng không? Không đổi ý đâu chứ?\"\n\n\"Hả? Không có đâu.\"\n\n\"Vậy nếu qua 80 năm nữa mà anh vẫn muốn ở bên tôi, anh vẫn sẽ ở bên tôi chứ?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「ええ……？　まあ、理論上は？　80年経ったら俺余裕で100歳超えるぜ？　もし生きててまだ頭がシャンとしてればそういう事も無くはないだろうけど」\n\n80年後の自分がどうなっているかなんて想像もつかない。俺が慎重に答えると、俺の手を掴み、後ろ手にガッチリ拘束し、ニッコリ笑ってフヨウに差し出した。\n\n「フヨウ、頼む」\n\n「はーい、お口開けてね～♡」\n\n「や、やめろーッ！」",
+      "vi_text": "\"Hả...? Ờ thì, về mặt lý thuyết là vậy? Qua 80 năm nữa là tôi dư sức hơn 100 tuổi rồi đấy? Nếu vẫn còn sống mà đầu óc vẫn minh mẫn thì cũng không phải là không có khả năng đó.\"\n\nTôi hoàn toàn không thể tưởng tượng được bản thân 80 năm sau sẽ ra sao. Khi tôi cẩn trọng trả lời như vậy, Hiyori nắm lấy tay tôi, khóa chặt hai tay tôi ra sau lưng, rồi mỉm cười thật tươi giao tôi cho Fuyou.\n\n\"Fuyou, nhờ cả đấy.\"\n\n\"Nào~, há miệng ra đi nhé~♡\"\n\n\"D-dừng lại điii!\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "結局、俺はまたもや得体の知れない黄金の液体を飲まされた。しかも今度は数滴ポタポタではなく、スプーン一杯分ぐらい一気にいかれた。\n\nいつものように無理やり嚥下させられてから解放され、咳き込む。\n\nだーからなんなんだよこの液体はさぁ！　教えてくれたっていいだろ！\n\n「げほがほ……う゛う゛んッ！　なあヒヨリ、フヨウはなんて言ってたんだ？」\n\n「大利は知らない方がいい。誰かに話すと危ないからな」",
+      "vi_text": "Cuối cùng, tôi lại một lần nữa bị ép uống thứ chất lỏng màu vàng kim không rõ nguồn gốc. Hơn nữa lần này không phải chỉ nhỏ vài giọt mà bị đổ thẳng một lượt cỡ cả thìa đầy.\n\nNhư mọi lần, sau khi bị ép nuốt xuống rồi mới được thả ra, tôi ho sặc sụa.\n\nĐã bảo thứ chất lỏng này rốt cuộc là cái quái gì cơ chứ! Nói cho tôi biết cũng có sao đâu!\n\n\"Khụ khụ... ựm! Này Hiyori, Fuyou đã nói gì với cô thế?\"\n\n\"Oori không biết thì tốt hơn. Lỡ nói cho ai biết thì nguy hiểm lắm.\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「言わない言わない！　秘密にする。誰にも言わないから教えてくれ」\n\n「ウッカリ口を滑らせるとは思ってないさ。だがな。見ず知らずの陽キャに肩組まれて、なぁ話せよ、って圧かけられたら言うだろ」\n\n「それは言う」\n\n納得してしまった。確かに拷問にかけられたら白状するわ。拷問が残酷すぎて喋る事すらできなくなるかも知れないけど。\n\n知っているだけで拷問にかけられるほどの秘密なのか……花の魔女も知ってるだけでヤバいみたいな事言ってたし、ヒヨリも秘密を知った上で知らない方が良いと言っているし、気にはなるが知らない方が良さそうだ。",
+      "vi_text": "\"Không nói, tôi không nói đâu! Tôi sẽ giữ bí mật. Không nói với ai hết nên nói cho tôi biết đi.\"\n\n\"Tôi không nghĩ anh sẽ lỡ miệng đâu. Nhưng mà nhé. Nếu bị một tay dân hướng ngoại xa lạ nào đó khoác vai rồi gây áp lực bảo 'nào, kể đi', anh sẽ khai ra đúng không?\"\n\n\"Cái đó thì tôi khai thật.\"\n\nTôi đành chấp nhận luôn. Đúng là bị tra tấn kiểu đó thì tôi khai thật. Dù có khi màn tra tấn tàn khốc quá mức khiến tôi còn không nói được thành lời ấy chứ.\n\nLà bí mật đến mức chỉ cần biết thôi cũng đủ bị lôi đi tra tấn sao... Hoa Phù Thủy cũng từng nói mấy câu đại loại như chỉ cần biết thôi là đã nguy hiểm rồi, Hiyori sau khi biết bí mật cũng bảo tôi không nên biết, tuy tò mò thật nhưng xem ra không biết thì vẫn hơn."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "ヒヨリが嬉しそうにしているところから察するに、悪い話というわけでもなさそうだし。\n\n釈然としないが、納得する事にする。まあいつかそのうち話してくれる事もあるだろう。\n\n「あ、叔父さん。ツバキとセキタンだけど」\n\n「おっと……」\n\n謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。",
+      "vi_text": "Nhìn bộ dạng vui vẻ của Hiyori thì đoán chắc cũng không phải chuyện gì xấu đâu.\n\nDù vẫn chưa thấy thỏa đáng lắm, nhưng tôi quyết định chấp nhận vậy. Chắc rồi cũng sẽ có lúc họ kể cho tôi nghe thôi.\n\n\"À, chú ơi. Chuyện của Tsubaki với Sekitan ấy.\"\n\n\"Ấy chà...\"\n\nVừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, tôi lập tức đề phòng khi đúng lúc đó, vấn đề kỳ giông lửa lẽ ra đã gác lên kệ lại tự ý tụt xuống."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「？　いやそんなビクってしなくていいよ、別に不幸があったって話じゃないから。青の魔女からもう聞いたかもしれないけど、二人は自分の縄張り探しに行ったわ。ツバキはけっこう遠くまで行くみたいな事言ってたけど、セキタンはまだ東京にいると思う。のんびり屋さんだし。それでね、モクタンもそろそろ羽化するはずだから、これ飲ませてあげて。青の魔女が持ってた方がいいかな？」\n\nフヨウは言いながら栓をした小瓶をヒヨリに渡した。中には例の黄金の液体がちょびっとだけ入っている。\n\n壊れ物でも扱うようにそっと受け取ったヒヨリは首を傾げる。\n\n「いいのか？　貴重な物だろう」\n\n「友達だから。特別」",
+      "vi_text": "\"? Chú không cần giật mình thế đâu, đâu phải chuyện không may gì đâu mà. Có lẽ chú đã nghe Lam Phù Thủy nói rồi, nhưng hai đứa nó đã đi tìm lãnh địa riêng rồi. Tsubaki bảo sẽ đi khá xa đấy, còn Sekitan thì con nghĩ vẫn đang ở Tokyo thôi. Nó tính thong thả mà. Với lại, Mokutan cũng sắp lột xác rồi nên hãy cho nó uống thứ này nhé. Để Lam Phù Thủy giữ thì tốt hơn nhỉ?\"\n\nVừa nói, Fuyou vừa đưa một chiếc lọ nhỏ đã đóng nút cho Hiyori. Bên trong chỉ chứa một chút xíu thứ chất lỏng màu vàng kim kia.\n\nHiyori nhẹ nhàng đón lấy như thể đang nâng niu đồ dễ vỡ rồi nghiêng đầu.\n\n\"Có được không đấy? Thứ này quý giá lắm mà.\"\n\n\"Vì là bạn mà. Đặc biệt đấy.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "「友達……ふむ。フヨウ、１滴だけで良い。知り合いに飲ませてやってもいいか？」\n\n「は？　ダメ」\n\n「炎系の魔女がいるんだ。きっと火蜥蜴たちを教え導いてくれる。性格も真面目で、信用できる」\n\n「ん～…………魔女かあ…………ツバキたちの助けに…………うん。いいけど、口外禁止。口外したら一族全員敵に回ると思って。それと１つ貸しね？」\n\n「ああ、分かった。助かるよ」",
+      "vi_text": "\"Bạn bè... hừm. Fuyou, chỉ một giọt thôi cũng được. Cho người quen của tôi uống có được không?\"\n\n\"Hả? Không được.\"\n\n\"Có một phù thủy hệ lửa. Chắc chắn cô ấy sẽ chỉ dạy và dẫn dắt đám kỳ giông lửa. Tính tình cũng nghiêm túc, đáng tin cậy lắm.\"\n\n\"Ừm~...... Phù thủy à...... Giúp ích cho đám Tsubaki...... Ừ. Được thôi, nhưng cấm tiết lộ ra ngoài. Nếu để lộ ra thì cứ xác định cả tộc tôi sẽ biến thành kẻ thù đấy. Với lại cô nợ tôi một lần nhé?\"\n\n\"Ừ, hiểu rồi. Cảm ơn nhiều.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "ヒヨリはホッとした様子で、俺の頭越しに話をまとめた。\n\nなんかさあ。話を聞いてるとさあ。ますます状況がややこしくなってきた気がするぞ？　気のせいか？\n\n色々あったがフヨウとの再会は終わり、手を振って別れ、いよいよ我が家に戻る。\n\n体感では半日ぶり、実時間では80年ぶりになる我が家は時が止まったようだった……と言いたいところだが、居間に置いてあるハト時計が故障して止まっている。時が止まったせいで時が止まって無かった事がよく分かるぜ。\n\nポケットに入っていた工具を使ってハト時計をささっと整備して、ネジを巻き再起動してやる。他に壊れている場所は無かった。",
+      "vi_text": "Hiyori tỏ vẻ nhẹ nhõm, bỏ qua tôi mà tự chốt xong chuyện.\n\nSao ấy nhỉ. Nghe chuyện này xong. Tôi có cảm giác tình hình càng lúc càng rối rắm thêm rồi đấy? Hay do tôi tưởng tượng nhỉ?\n\nTuy có đủ thứ chuyện xảy ra, nhưng cuộc tái ngộ với Fuyou cũng kết thúc, chúng tôi vẫy tay tạm biệt rồi cuối cùng cũng trở về nhà.\n\nTheo cảm nhận thì mới nửa ngày, còn thực tế đã 80 năm trôi qua, ngôi nhà của tôi trông cứ như thời gian đã ngừng lại... tôi định nói thế, nhưng chiếc đồng hồ chim cu đặt trong phòng khách đã hỏng và ngừng chạy. Chính vì thời gian đã ngừng lại nên tôi mới thấy rõ rằng thời gian không hề ngừng trôi đấy.\n\nTôi lấy dụng cụ trong túi ra sửa nhanh chiếc đồng hồ chim cu, lên dây cót cho nó chạy lại. Ngoài ra không còn chỗ nào bị hỏng nữa."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "埃は積もっていないし、全体的に年季が増して床板も一部交換されている。たぶん、蜘蛛の魔女がやってくれたのかな。ありがたい。\n\n感謝しつつ現実逃避していた俺は、工房に入り現実に引き戻された。\n\n工房の小型炉の前に、でっかい繭がドドンと鎮座していた。\n\n蚕の繭を人が一人入れるぐらいのサイズに拡大して、灰色の石灰岩に変えたような感じだ。\n\nしかもヒビが入ってる……！　羽化直前じゃねぇか！　早いよおい！",
+      "vi_text": "Bụi không hề bám dày, tổng thể tuy đã cũ đi theo năm tháng nhưng một phần ván sàn cũng được thay mới. Chắc là Tri Chu Phù Thủy đã làm giúp rồi. Thật đáng cảm ơn.\n\nĐang thầm cảm ơn để trốn tránh thực tại, tôi bước vào xưởng và lập tức bị kéo về với thực tế.\n\nTrước chiếc lò nhỏ trong xưởng, một cái kén to đùng đang nằm chễm chệ ngay đó.\n\nTrông cứ như phóng to một cái kén tằm lên cỡ đủ một người chui vừa rồi biến nó thành đá vôi màu xám vậy.\n\nHơn nữa trên đó còn có vết nứt rồi...! Sắp lột xác đến nơi rồi còn gì! Này, nhanh quá đấy!"
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "「そろそろって言ったじゃん！　なんで今なんだよ！　はえーよ、まだ心の準備が……！」\n\n「いや、朝見た時とヒビの大きさが変わっていない。出てくるまでに二、三日はかかるんじゃないか」\n\n俺の焦りに反比例するように、ヒヨリは冷静だった。\n\nそ、そっか、良かった。\n\n爆弾炸裂まで二、三日あるならまだ大丈夫だ。",
+      "vi_text": "\"Rõ ràng vừa bảo là sắp rồi mà! Sao lại đúng lúc này chứ! Nhanh quá, tôi còn chưa chuẩn bị tâm lý...!\"\n\n\"Không, kích thước vết nứt vẫn không khác gì lúc tôi xem hồi sáng. Chắc phải mất hai, ba ngày nữa mới chui ra được.\"\n\nTrái ngược hoàn toàn với sự cuống cuồng của tôi, Hiyori vẫn rất bình tĩnh.\n\nV-vậy à, may quá.\n\nNếu còn hai, ba ngày nữa bom mới nổ thì vẫn ổn."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "蜘蛛の魔女を探し出して仲裁をお願いするか、大日向教授に知恵を借りにいくかすれば、目前に迫った爆弾を解体し、事態を軟着陸させるチャンスはまだある。\n\n「二、三日あるなら急がなくていいか。いったんメシにしようぜ、腹が――――」\n\n「……オーリ？　オーリの声！」\n\n「！？」\n\nみんなの無事も確認し、家も見て回った。一息つこうとした俺は繭の中から聞こえた女の子の声に飛び上がった。",
+      "vi_text": "Nếu đi tìm Tri Chu Phù Thủy nhờ hòa giải, hoặc qua hỏi mượn kế sách từ Giáo sư Ohinata, vẫn còn cơ hội tháo gỡ quả bom đang kề cận trước mắt và giúp tình hình hạ cánh êm đẹp.\n\n\"Nếu còn hai, ba ngày thì không cần vội đâu nhỉ. Tạm thời đi ăn cơm đã, bụng tôi...\"\n\n\"...Oori? Giọng của Oori!\"\n\n\"!?\"\n\nĐã xác nhận mọi người đều bình an, nhà cửa cũng đã xem qua một lượt. Đúng lúc tôi định thở phào một hơi thì giọng một cô bé vang lên từ bên trong cái kén làm tôi giật bắn người."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "な、なんかちょっと聞き覚えある声だ！　面影がある！　モクタンの声だこれ！\n\n「モクタン？　お前聞こえてるのか？」\n\n「やっぱりオーリ！　オーリ、オーリ！　会いたい！　ううううっ……ミ゛ーッ！！」\n\n俺が声をかけると、繭がガタガタ震え、亀裂から紅蓮の炎を吹き出した。\n\nそして気合一声と共に硬そうな繭は爆散して粉々に砕け散り、中からバンザイして元気に羽化したモクタンが姿を現す。",
+      "vi_text": "G-giọng này nghe quen quen thế nào ấy! Có nét quen thuộc! Giọng của Mokutan đây mà!\n\n\"Mokutan? Nhóc nghe thấy à?\"\n\n\"Đúng là Oori rồi! Oori, Oori! Muốn gặp quá! Ưưưư... MIII!!\"\n\nTôi vừa lên tiếng, cái kén liền rung lên bần bật, từ vết nứt phụt ra ngọn lửa đỏ rực.\n\nVà cùng một tiếng hô lấy sức, lớp kén trông có vẻ cứng cáp nổ tung vỡ vụn, từ bên trong hiện ra dáng vẻ Mokutan vừa lột xác đầy khỏe khoắn, hai tay giơ cao ăn mừng."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "俺は祈った。\n\n両親のどちらとも似るな、と。\n\nなんでもいいから誰の子供か分からない感じであれ、と。\n\nしかし祈りを聞き届けてくれるオクタメテオライトは邪悪な魔法使いによって破壊されている。\n\nモクタンは、元気いっぱいでヒヨリと瓜二つな顔を俺達に見せつけ産声を上げた。",
+      "vi_text": "Tôi cầu nguyện.\n\nĐừng giống bất kỳ ai trong hai vị phụ huynh cả.\n\nSao cũng được, miễn là trông không biết con của ai là được.\n\nThế nhưng viên Oktameteorite có thể lắng nghe lời cầu nguyện đã bị tên pháp sư tà ác phá hủy mất rồi.\n\nMokutan tràn đầy sức sống, hướng gương mặt giống Hiyori như đúc về phía chúng tôi mà cất tiếng chào đời."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "vi_paragraph_start_lines": [
+        261,
+        263,
+        265,
+        267,
+        269
+      ],
+      "jp_text": "「は……？」\n\nヒヨリは絶句し、キュアノスを取り落とした。\n\nずーっと大切に持ち歩いていたキュアノスを落としてしまうぐらい、衝撃は大きかった。\n\n展開が、展開が早い。胃がキリキリ痛む。\n\n俺、生き返ったばっかりなんだって。ちょっとは休ませてくれよ！",
+      "vi_text": "\"Hả...?\"\n\nHiyori cứng họng, làm rơi cả Kyanos xuống đất.\n\nCú sốc lớn đến mức khiến cô ấy đánh rơi cả cây Kyanos mà mình luôn nâng niu mang theo bên người.\n\nDiễn biến, diễn biến nhanh quá. Dạ dày tôi đau quặn lên.\n\nTôi mới sống lại thôi mà. Cho tôi nghỉ ngơi một chút đi chứ!"
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "vi_paragraph_start_lines": [
+        271,
+        273,
+        275,
+        277,
+        279
+      ],
+      "jp_text": "「まっずい……！　モクタン、こっちに。ヒヨリが爆発するかも知れん」\n\n「オーリ！」\n\n「あっつい！？　お前体温高いな！？　すまんちょっと離れてくれ！」\n\n嬉しそうに俺に駆け寄ろうとしたモクタンは、伸ばした手を引っ込め悲しそうにちょっと距離をとった。す、すまん。\n\nモクタンはヒヨリの身長を中学生ぐらいにして、継火の種族にしたような見た目をしていた。赤く煌々と燃える炎でできた長い髪を持ち、燃え散る輪郭の焔を服のようにまとっている。胸元には、ヒヨリの血で作った固有色グレムリンと全く同じ色彩の青い大粒グレムリンが埋まっている。",
+      "vi_text": "\"Nguy rồi...! Mokutan, lại đây. Hiyori có khi sắp phát nổ mất.\"\n\n\"Oori!\"\n\n\"Nóng quá!? Nhiệt độ cơ thể nhóc cao thế!? Xin lỗi, tránh ra một chút đi!\"\n\nMokutan đang định vui vẻ chạy bổ vào tôi liền rụt tay lại, buồn bã lùi ra xa một chút. X-xin lỗi nhé.\n\nNgoại hình của Mokutan trông như thể thu nhỏ chiều cao của Hiyori xuống cỡ học sinh cấp hai rồi chuyển sang chủng tộc của Kế Hỏa vậy. Con bé có mái tóc dài kết từ ngọn lửa đỏ cháy rực sáng, khoác trên người lớp lửa có đường viền cháy lan ra xung quanh như quần áo. Ngay trước ngực là một viên Gremlin lớn màu xanh lam gắn chìm vào, có sắc màu giống hệt viên Gremlin màu đặc trưng tạo từ máu của Hiyori."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "vi_paragraph_start_lines": [
+        281,
+        283,
+        285,
+        287,
+        289
+      ],
+      "jp_text": "両親の特徴を完璧に受け継いでしまった。\n\nダメだこれ。言い逃れできない。\n\n「私の顔……？　火蜥蜴……人型……？　……あ！？　あ、あああああああああの女ーッ！　わたっ、私に何をした！？　知らない知らない知らないッ！　聞いてないこんなのッ！」\n\nそして、やはり名探偵青の魔女は真相に気付いてしまった。\n\nお、落ち着けヒヨリ！　おさえて、おさえて！　子供の前だぞ！　いや子供の前だからなんだけど！",
+      "vi_text": "Thừa hưởng hoàn hảo đặc điểm của cả hai vị phụ huynh mất rồi.\n\nHỏng rồi. Không thể chối cãi được nữa.\n\n\"Mặt của tôi...? Kỳ giông lửa... dạng người...? ...Á!? C-cái ả kiaaaaaaa! Cô ta đã làm gì tôi thế này!? Không biết, không biết, không biết đâu! Tôi chưa từng nghe chuyện thế này bao giờ!\"\n\nVà rồi, quả nhiên thám tử lừng danh Lam Phù Thủy đã nhận ra sự thật.\n\nB-bình tĩnh nào Hiyori! Kiềm chế, kiềm chế lại đi! Trước mặt trẻ con đấy! À không, cũng tại đúng trước mặt con bé nên mới thành ra thế này!"
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "vi_paragraph_start_lines": [
+        291,
+        293,
+        295,
+        297,
+        299
+      ],
+      "jp_text": "「ヒ、ヒヨリ。落ち着け」\n\n「継火、信じてたのに！　私に、私とっ、この子を……！？　うわああああっ！　こ、こんな物ーッ！」\n\n「うわー！　待て待て待てヒヨリ、大切な物なんだろ！？　壊すな壊すな！」\n\n錯乱したヒヨリがフヨウから貰った小瓶を床に叩きつけようとしたので、腕に縋りついて制止する。\n\n落ち着けヒヨリ。鎮まれ、鎮まりたまえ。",
+      "vi_text": "\"H-Hiyori. Bình tĩnh nào.\"\n\n\"Kế Hỏa, tôi đã tin tưởng Kế Hỏa thế mà! Với tôi, lại cùng tôi... đứa bé này...!? UWAAAAA! C-cái thứ nàyyyy!\"\n\n\"Uwaaa! Khoan, khoan, khoan đã Hiyori, đó là thứ quý giá mà!? Đừng đập vỡ, đừng đập vỡ!\"\n\nThấy Hiyori hoảng loạn định đập chiếc lọ nhỏ Fuyou đưa xuống sàn, tôi vội bám chặt lấy cánh tay cô ấy ngăn lại.\n\nBình tĩnh nào Hiyori. Nguôi giận đi, xin hãy nguôi giận đi."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "vi_paragraph_start_lines": [
+        301,
+        303,
+        305,
+        307,
+        309
+      ],
+      "jp_text": "「そうだヒヨリ、冷静に考えてみろ。女同士で子供ができるわけないだろ？」\n\n「いやできる。超越者なら有り得る！　実際にアメリカでスライム系の魔法使いが同族間で……あーっ！？　そうだ、分かったぞ！　大利、お前さては気付いていたな！？　昔、この話になった時に話を逸らして誤魔化しただろう！」\n\n「やべ」\n\nそんな大昔の話をよく覚えてるな！？\n\n「はぁ、はぁ……！　こ、この子が、モクタンが……？　私の……！？　あ、頭がおかしくなりそうだ……！　いつだ？　そ、そんな事をした記憶なんて……！」",
+      "vi_text": "\"Đúng rồi Hiyori, bình tĩnh nghĩ lại xem. Con gái với nhau làm sao mà có con được chứ?\"\n\n\"Không, có được đấy. Nếu là người siêu việt thì hoàn toàn có khả năng! Thực tế ở Mỹ từng có pháp sư hệ slime cùng chủng tộc với nhau... Á!? Đúng rồi, tôi hiểu ra rồi! Oori, hóa ra anh đã nhận ra từ trước rồi đúng không!? Hồi xưa lúc nhắc đến chuyện này anh đã đánh trống lảng để lấp liếm còn gì!\"\n\n\"Thôi chết.\"\n\nChuyện xa lắc xa lơ thế mà cô ấy cũng nhớ kỹ thật đấy!?\n\n\"Hộc, hộc...! Đ-đứa bé này, Mokutan là...? Con của tôi...!? Đ-đầu tôi sắp phát điên mất...! Lúc nào chứ? T-tôi làm gì có ký ức đã làm chuyện như thế...!\""
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "vi_paragraph_start_lines": [
+        311,
+        313,
+        315,
+        317,
+        319
+      ],
+      "jp_text": "頭を搔きむしり、髪を振り乱し取り乱す。\n\nだが、青の魔女は歴戦の魔女だ。冷静さを取り戻すのにそう長くはかからなかった。\n\n工房の壁に背中を張り付け固唾を呑んで事態を見守る俺とモクタンの前で、ヒヨリはキュアノスを拾い上げ、石突で床を強く叩き吠えた。\n\n「殴り込みに行くぞ、大利！　継火の魔女の封印を叩き割ってやる！」\n\nに、逃げろ継火ー！　粉砕されるぞお前ッ！",
+      "vi_text": "Cô ấy cào đầu, tóc tai rối tung lên đầy hoảng loạn.\n\nThế nhưng, Lam Phù Thủy là một phù thủy dày dạn chiến trận. Cô ấy không mất nhiều thời gian để lấy lại bình tĩnh.\n\nTôi và Mokutan ép sát lưng vào tường xưởng, nín thở dõi theo tình hình. Trước mặt cả hai, Hiyori nhặt Kyanos lên, nện mạnh đuôi trượng xuống sàn rồi gầm lên.\n\n\"Đi tới tận nơi tính sổ thôi, Oori! Tôi sẽ đập nát phong ấn của Kế Hỏa Phù Thủy!\"\n\nCh-chạy đi Kế Hỏa! Cô sắp bị nghiền nát rồi đấy!"
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 321,
+      "vi_end_line": 329,
+      "vi_paragraph_start_lines": [
+        321,
+        323,
+        325,
+        327,
+        329
+      ],
+      "jp_text": "お前は悪くない、性欲があっただけで悪気が無かったのは知ってる。\n\nちょっとヒヨリを騙して無知シチュ百合放火ックスしただけで……\n\n…………。\n\nいや、十分悪いな？\n\n俺の彼女に何してくれたんだ継火ーッ！　粉砕されろ！",
+      "vi_text": "Cô không có lỗi, tôi biết cô chỉ vì ham muốn chứ không có ác ý gì cả.\n\nChỉ là lừa Hiyori một chút để làm màn mây mưa phóng hỏa bách hợp kiểu thiếu hiểu biết thôi mà...\n\n......\n\nKhông, thế là quá có lỗi rồi nhỉ?\n\nCô đã làm cái quái gì bạn gái tôi thế hả Kế Hỏa! Bị nghiền nát đi!"
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 331,
+      "vi_end_line": 339,
+      "vi_paragraph_start_lines": [
+        331,
+        333,
+        335,
+        337,
+        339
+      ],
+      "jp_text": "「オーリ？　どうしたの？　青の魔女はなんで怒ってる？」\n\n「すまんモクタン。今からお前のママがお前のママをシバき倒す」\n\n「？？？」\n\nたぶん、これはハナから軟着陸なんてできない修羅場だった。\n\nいけ、青の魔女！　継火の魔女を土下座させろ！",
+      "vi_text": "\"Oori? Có chuyện gì thế? Sao Lam Phù Thủy lại giận vậy?\"\n\n\"Xin lỗi nhé Mokutan. Từ giờ mẹ nhóc sẽ đi dần cho mẹ nhóc một trận tơi bời đấy.\"\n\n\"???\"\n\nCó lẽ ngay từ đầu đây đã là một cảnh hỗn loạn không thể nào hạ cánh êm đẹp được rồi.\n\nTiến lên, Lam Phù Thủy! Bắt Kế Hỏa Phù Thủy phải dập đầu tạ tội đi!"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
-| 大利 賢師 (Oori Kenshi) / 0933 / 大利 / 俺 | Oori Kenshi / Tôi (Nhân vật chính) | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
+| 大利 賢師 (Oori Kenshi) / 0933 / 大利 / 俺 / オーリ | Oori Kenshi / Tôi (Nhân vật chính) / Oori | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
 | 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
@@ -45,7 +45,7 @@
 | 火継の魔女 (Hitsugi no Majo) / 日森 | Truyền Hỏa Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Nãi Trượng để bảo hộ địa bàn. |
 | 白鴉 (Shirokarasu) | Shirokarasu | Nữ thủ lĩnh của đường dây buôn bán chợ đen Watarikarasu tại quận Suginami; cựu tiếp viên phục vụ đêm tại Shinjuku; mưu mô, sắc sảo nhưng rất biết lượng sức mình trước các thực thể siêu việt; người bảo trợ trại trẻ mồ côi. |
 | さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Phù thủy cai quản quận Suginami; bản tính NEET chính hiệu từ trước thảm họa, suốt ngày cắm chốt trong quán net truyện tranh; dùng ma pháp tạo ra các Golem người đá để thay mình tiêu diệt ma vật; cực ghét bị ai lên lớp dạy đời. |
-| 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
+| 蜘蛛の魔女 (Kumo no Majo) / 蜘蛛さん | Tri Chu Phù Thủy / Nhện-san | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
 | モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |
 | モクタン、セキタン、ツバキ (Mokutan, Sekitan, Tsubaki) | Mokutan, Sekitan, Tsubaki | Ba chú kỳ giông lửa do Kế Hỏa và Lam Phù Thủy sinh ra; được Kenshi cấy Gremlin thuần dưỡng và đặt tên theo món khoái khẩu (Than củi, Than đá, Dầu hoa trà); nuôi trong lò phản xạ làm thợ rèn. |

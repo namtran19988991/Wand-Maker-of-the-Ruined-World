@@ -1,0 +1,56 @@
+{
+  "agent": "novel-editor",
+  "chapter": 90,
+  "aligned_sha256": "8bbb2e47c201d6b8fdbc3826da8ca6baa1629a906b471d427f3f2e52e46a2384",
+  "summary": "Chương 90 được dịch sát nghĩa, mượt mà và giữ đúng nhịp điệu hài hước pha nghiêm túc của nguyên tác; không có lỗi cấu trúc nặng hay từ cấm. Chỉ cần chỉnh nhẹ một chỗ kết hợp từ, một sắc thái tình thái trong lời thoại và lược bỏ 4 từ đệm 'lắm' dư thừa để giữ đúng giọng văn điềm tĩnh.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 27,
+      "current_text": "Sân sau cũng được phát quang cỏ dại gọn gàng, bể nuôi cá tuy không có cá nhưng vẫn đầy nước trong sạch, ngay cả giếng nước cũng còn nguyên vẹn (chiếc gàu gỗ bị vỡ nằm cạnh giếng cùng sợi dây thừng đã sờn rách).",
+      "proposed_text": "Sân sau cũng được phát quang cỏ dại gọn gàng, bể nuôi cá tuy không có cá nhưng vẫn đầy nước trong, ngay cả giếng nước cũng còn nguyên vẹn (chiếc gàu gỗ bị vỡ nằm cạnh giếng cùng sợi dây thừng đã sờn rách).",
+      "reason": "Cụm 'nước trong sạch' lệch trường nghĩa khi dùng cho bể nuôi cá ('trong sạch' thường dùng cho phẩm chất, môi trường); đổi về 'nước trong' cho tự nhiên và khớp với '綺麗な水'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Kiểm tra kết hợp từ và trường nghĩa)"
+    },
+    {
+      "id": 2,
+      "line_approx": 135,
+      "current_text": "\"Này Oori. Anh đã nói 'chừng nào còn muốn ở bên nhau thì cứ ở bên nhau' đúng không? Không đổi ý đâu chứ?\"",
+      "proposed_text": "\"Này Oori. Anh đã nói 'chừng nào còn muốn ở bên nhau thì sẽ ở bên nhau' đúng không? Không đổi ý đâu chứ?\"",
+      "reason": "Vế '一緒にいる' là lời cam kết ở tương lai ('sẽ ở bên nhau'), không phải lời khuyên hay cho phép ('cứ ở bên nhau'); sửa lại để khớp đúng tình thái câu gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 159,
+      "current_text": "\"Oori không biết thì tốt hơn. Lỡ nói cho ai biết thì nguy hiểm lắm.\"",
+      "proposed_text": "\"Oori không biết thì tốt hơn. Lỡ nói cho ai là nguy hiểm đấy.\"",
+      "reason": "Câu gốc '誰かに話すと危ないからな' không có phó từ chỉ mức độ cho 'lắm'; lược 'lắm' và đổi sang 'đấy' để giữ giọng cảnh báo điềm tĩnh của Hiyori, đồng thời tránh lặp từ 'biết'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 173,
+      "current_text": "Dù vẫn chưa thấy thỏa đáng lắm, nhưng tôi quyết định chấp nhận vậy. Chắc rồi cũng sẽ có lúc họ kể cho tôi nghe thôi.",
+      "proposed_text": "Vẫn chưa thấy thỏa đáng, nhưng tôi quyết định chấp nhận vậy. Chắc rồi cũng sẽ có lúc họ kể cho tôi nghe thôi.",
+      "reason": "Lược 'Dù' và từ đệm 'lắm' không có đối ứng trong '釈然としないが', giúp câu trần thuật gọn và sát nhịp gốc hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 187,
+      "current_text": "\"Có được không đấy? Thứ này quý giá lắm mà.\"",
+      "proposed_text": "\"Có được không đấy? Thứ này quý giá mà.\"",
+      "reason": "Câu gốc '貴重な物だろう' không có từ chỉ mức độ; bỏ 'lắm' để giữ ngữ khí ngắn gọn của Hiyori.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 195,
+      "current_text": "\"Có một phù thủy hệ lửa. Chắc chắn cô ấy sẽ chỉ dạy và dẫn dắt đám kỳ giông lửa. Tính tình cũng nghiêm túc, đáng tin cậy lắm.\"",
+      "proposed_text": "\"Có một phù thủy hệ lửa. Chắc chắn cô ấy sẽ chỉ dạy và dẫn dắt đám kỳ giông lửa. Tính tình cũng nghiêm túc, đáng tin cậy.\"",
+      "reason": "Câu gốc '性格も真面目で、信用できる' không có phó từ mức độ; bỏ 'lắm' để giữ giọng đánh giá khách quan, nghiêm túc của Hiyori.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

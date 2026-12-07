@@ -290,6 +290,7 @@
 | 高強度グレムリン | **Gremlin độ bền cao** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương có độ cứng giảm đi nhưng bù lại độ bền tăng lên; cảm giác điêu khắc khá gần với mồi nhử của Tri Chu Phù Thủy. |
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
+| 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
 
 ---
 
@@ -507,3 +508,4 @@
 | 魔王素材優先獲得権利書 | **Giấy chứng nhận quyền ưu tiên nhận nguyên liệu Ma Vương** | Vật phẩm - Khế ước | Chứng nhận do phía Mỹ trao cho Kenshi sau khi giao đơn hàng để được ưu tiên chọn nguyên liệu thu hoạch từ Ma Vương. |
 | 甲類魔物異常 | **Sự bất thường của ma vật hạng Giáp** | Biến cố / Hiện tượng | Hiện tượng ma vật hạng Giáp gia tăng sức mạnh và di cư hàng loạt do ảnh hưởng của Gremlin đen trước khi Ma Vương bị tiêu diệt. |
 | グレムリン災害 | **Thảm họa Gremlin** | Sự kiện | Thảm họa toàn cầu do Gremlin gây ra, đánh dấu sự sụp đổ của thế giới cũ; chương 83 nhắc là đã bảy năm. |
+| 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |

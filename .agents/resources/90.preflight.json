@@ -1,0 +1,96 @@
+{
+  "chapter": 90,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "分からない",
+      "jp_start_line": 10,
+      "ai_risk_escalation": "chẳng biết, chẳng thể nào biết được",
+      "mandatory_plain_vietnamese": "không biết",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "修羅場",
+      "jp_start_line": 18,
+      "ai_risk_escalation": "cảnh gió tanh mưa máu",
+      "mandatory_plain_vietnamese": "cảnh hỗn loạn",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "大変",
+      "jp_start_line": 50,
+      "ai_risk_escalation": "đẹp dã man, cực kỳ tuyệt mỹ ghê gớm",
+      "mandatory_plain_vietnamese": "rất tuyệt",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "あいつ",
+      "jp_start_line": 68,
+      "ai_risk_escalation": "gia hỏa đó",
+      "mandatory_plain_vietnamese": "tên đó",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "しようと",
+      "jp_start_line": 142,
+      "ai_risk_escalation": "toan làm gì",
+      "mandatory_plain_vietnamese": "định làm gì",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "しかも",
+      "jp_start_line": 206,
+      "ai_risk_escalation": "vả lại",
+      "mandatory_plain_vietnamese": "hơn nữa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "たち",
+      "jp_start_line": 266,
+      "ai_risk_escalation": "lũ kỳ giông lửa",
+      "mandatory_plain_vietnamese": "đám kỳ giông lửa",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "80年越しに爆発する地雷を前に蒼褪める俺を、ヒヨリは案の定「可愛がっていた火蜥蜴が人型になってしまうのが嫌」なのだと勘違いした。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Thấy tôi tái mặt trước quả mìn nổ sau 80 năm, Hiyori quả nhiên hiểu lầm rằng tôi \"không muốn đám kỳ giông lửa mình cưng chiều biến thành dạng người\".",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "note": "Đảo cụm định ngữ nhánh trái lên làm vế nền đầu câu cho thuận mạch Việt, giữ đúng ngoặc trích dẫn và từ mộc mạc."
+    },
+    {
+      "jp_start_line": 78,
+      "jp_sentence": "で、その100を俺にめっちゃ分かりやすく説明して、俺が説明を元に魔王グレムリンから更に１の情報を引き出すと、またもや10を理解して100を生み出して……というループ。脳内に東大生を100人住まわせてるんじゃないかってぐらいヤバかった。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Rồi hắn giải thích 100 thứ đó cho tôi cực kỳ dễ hiểu, khi tôi dựa vào lời giải thích ấy khai thác thêm 1 thông tin từ Gremlin Ma Vương thì hắn lại hiểu thêm 10 và tạo ra 100... cứ thế thành một vòng lặp. Đáng sợ đến mức cứ như trong não hắn có 100 sinh viên Đại học Tokyo sống trong đó vậy.",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 15A.1",
+      "note": "Giữ nguyên chuỗi vòng lặp theo trật tự gốc và khẩu khí mộc mạc, dùng đúng tiền lệ Đại học Tokyo."
+    },
+    {
+      "jp_start_line": 136,
+      "jp_sentence": "戸惑い一瞬。何をされるか察知して助けを求めると、微笑ましそうに見ていたヒヨリは驚き、素早く俺を蔓と根から引き剥がし解放してくれた。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Bối rối trong tích tắc. Khi tôi nhận ra mình sắp bị làm gì và kêu cứu, Hiyori đang mỉm cười nhìn theo giật mình, nhanh chóng gỡ tôi thoát khỏi đám dây leo và rễ cây.",
+      "reference": "expression-guide.md Mục 1.3 | human-samples.md Mục 12.1",
+      "note": "Giữ nhịp cụt ở câu đầu, bám đúng trình tự mệnh đề và tránh từ nối 'vốn' hay tô vẽ tâm lý."
+    },
+    {
+      "jp_start_line": 244,
+      "jp_sentence": "謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, tôi lập tức đề phòng khi đúng lúc đó, vấn đề kỳ giông lửa lẽ ra đã gác lên kệ lại tự ý tụt xuống.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Đưa hành động chính của chủ thể 'tôi' lên sát vế đầu tránh ngắt mạch, giữ trọn ẩn dụ gác lên kệ / tụt xuống."
+    },
+    {
+      "jp_start_line": 436,
+      "jp_sentence": "工房の壁に背中を張り付け固唾を呑んで事態を見守る俺とモクタンの前で、ヒヨリはキュアノスを拾い上げ、石突で床を強く叩き吠えた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tôi và Mokutan ép sát lưng vào tường xưởng, nín thở dõi theo tình hình. Trước mặt cả hai, Hiyori nhặt Kyanos lên, nện mạnh đuôi trượng xuống sàn rồi gầm lên.",
+      "reference": "expression-guide.md Mục 1.1 | human-samples.md Mục 4.1",
+      "note": "Tách định ngữ nhánh trái dài thành câu nền rồi sang chuỗi hành động của Hiyori để tránh chồng nhiều dấu phẩy."
+    }
+  ]
+}

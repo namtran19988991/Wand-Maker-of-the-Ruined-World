@@ -65,8 +65,10 @@
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
 | Fuyou (Mầm non của Hoa Phù Thủy) | Oori Kenshi (Tôi) | con | chú | Tính tình ngây thơ, quấn quýt và quý mến Kenshi; gọi Kenshi là "chú" (おじさん), xưng "con" (hoặc tự xưng "người ta"); chuyển tới cắm rễ tại Okutama. |
 | Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | ta | nhóc | Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama; độc thoại gọi là "con bé", "con bé mầm non". |
-| Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | con | Phù Thủy Lam | Lễ phép chào hỏi curtsy kiểu tiểu thư; gọi là "Phù Thủy Lam" (アオのまじょ), tự xưng "con". |
-| Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | ta | con | Ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
+| Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | **con** | **cô** | Giai đoạn nhỏ: lễ phép chào hỏi curtsy kiểu tiểu thư; tự xưng "con", gọi đối phương là "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy" (アオのまじょ). |
+| Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **con** | Giai đoạn nhỏ: ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
+| Fuyou (khi trưởng thành) | Lam Phù Thủy | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy". |
+| Lam Phù Thủy | Fuyou (khi trưởng thành) | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng tên "Fuyou". |
 | Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp với cả đám xưng "anh" (hoặc "anh đây"), gọi "mấy đứa"; khi gọi riêng lẻ từng đứa, nếu không gọi trực tiếp tên thì dùng cách xưng hô "ta - nhóc"; khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa". |
 | Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |

@@ -45,578 +45,588 @@
     {
       "block_id": 1,
       "vi_start_line": 3,
-      "vi_end_line": 11,
+      "vi_end_line": 9,
       "vi_paragraph_start_lines": [
         3,
         5,
         7,
-        9,
-        11
+        9
       ],
-      "jp_text": "火継の魔女の鶴の一声で、庭にいた使用人たちはドヤドヤと捕り物に出て行った。\n\n続いて何が起きているか分かっていない様子の使用人が屋敷の中からゾロゾロ出てきて、火継の魔女の前に集まりブリーフィングを受ける。\n\n「おい、何をボケっとしている？　私達も行くぞ！」\n\n「お？　ああ。俺もか。なんか人を探す魔法とか無いのか？」\n\n「無い。マーキングしたモノを追跡する魔法ならあるが、継火には印をつけていない。ほら早く」",
-      "vi_text": "Trước một câu lệnh dứt khoát của Truyền Hỏa Phù Thủy, đám gia nhân ngoài sân liền kéo nhau rầm rập đi truy bắt.\n\nTiếp đó, những người làm vẫn còn chưa hiểu chuyện gì đang xảy ra nối đuôi nhau bước ra từ trong dinh thự, tập trung trước mặt Truyền Hỏa Phù Thủy để nghe phổ biến tình hình.\n\n\"Này, đứng ngây ra đó làm gì? Chúng ta cũng đi thôi!\"\n\n\"Hả? À. Cả tôi nữa à? Không có ma pháp tìm người hay gì đó sao?\"\n\n\"Không có. Ma pháp truy dấu thứ đã đánh dấu thì có, nhưng tôi đâu có đánh dấu lên Kế Hỏa. Nào, nhanh lên.\""
+      "jp_text": "火継の魔女の鶴の一声で、庭にいた使用人たちはドヤドヤと捕り物に出て行った。\n\n続いて何が起きているか分かっていない様子の使用人が屋敷の中からゾロゾロ出てきて、火継の魔女の前に集まりブリーフィングを受ける。\n\n「おい、何をボケっとしている？　私達も行くぞ！」\n\n「お？　ああ。俺もか。なんか人を探す魔法とか無いのか？」",
+      "vi_text": "Trước một câu lệnh dứt khoát của Truyền Hỏa Phù Thủy, những gia nhân ngoài sân liền vội vã kéo nhau đi truy bắt.\n\nTiếp đó, những người khác vẫn còn chưa hiểu chuyện gì đang xảy ra nối đuôi nhau bước ra từ trong dinh thự, tập trung trước mặt Truyền Hỏa Phù Thủy để nghe phổ biến tình hình.\n\n\"Này, đứng ngây ra đó làm gì? Chúng ta cũng đi thôi!\"\n\n\"Hả? À. Cả tôi nữa à? Không có ma pháp tìm người hay gì đó sao?\""
     },
     {
       "block_id": 2,
-      "vi_start_line": 13,
-      "vi_end_line": 21,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
       "vi_paragraph_start_lines": [
+        11,
         13,
         15,
         17,
-        19,
-        21
+        19
       ],
-      "jp_text": "ヒヨリにせっつかれ、俺は自己強化魔法をかけヒヨリと共に火継邸を飛び出した。大通りを端から端まで見渡すが、フィギュアサイズの火の妖精の姿はどこにもなかった。\n\n「影も形もねぇな。あんなちっこい奴、どう探す？　燃えてるから夜になれば目立つだろうけど、昼は目立たんぞ」\n\n「……継火にとっては80年後の世界だ。街は変わった。ほとんど全て知らない景色だろう。知ってる建物を見つければそちらに行くはず」\n\n「古い建物探せって事か？」\n\nヒヨリは頷き、俺達は品川を駆け回り始めた。",
-      "vi_text": "Bị Hiyori giục, tôi thi triển ma pháp tự cường hóa rồi cùng cô ấy lao ra khỏi dinh thự Truyền Hỏa. Tôi đảo mắt nhìn từ đầu đến cuối đại lộ, nhưng không hề thấy bóng dáng cô tiểu tiên lửa nhỏ cỡ tượng mô hình đâu cả.\n\n\"Không thấy bóng dáng đâu cả. Nhỏ xíu thế kia thì tìm kiểu gì? Cô ta đang bốc cháy nên đến tối chắc sẽ nổi bật đấy, nhưng ban ngày thì không nổi bật đâu.\"\n\n\"...Với Kế Hỏa thì đây là thế giới của 80 năm sau. Đường phố đã thay đổi rồi. Hầu như tất cả đều là cảnh vật xa lạ với cô ta. Nếu thấy tòa nhà nào quen thuộc, chắc chắn cô ta sẽ tìm đến đó.\"\n\n\"Ý cô là đi tìm mấy tòa nhà cũ à?\"\n\nHiyori gật đầu, rồi hai đứa tôi bắt đầu chạy khắp Shinagawa."
+      "jp_text": "「無い。マーキングしたモノを追跡する魔法ならあるが、継火には印をつけていない。ほら早く」\n\nヒヨリにせっつかれ、俺は自己強化魔法をかけヒヨリと共に火継邸を飛び出した。大通りを端から端まで見渡すが、フィギュアサイズの火の妖精の姿はどこにもなかった。\n\n「影も形もねぇな。あんなちっこい奴、どう探す？　燃えてるから夜になれば目立つだろうけど、昼は目立たんぞ」\n\n「……継火にとっては80年後の世界だ。街は変わった。ほとんど全て知らない景色だろう。知ってる建物を見つければそちらに行くはず」\n\n「古い建物探せって事か？」",
+      "vi_text": "\"Không có. Ma pháp truy vết vật đã đánh dấu thì có, nhưng tôi chưa đánh dấu lên Kế Hỏa. Nào, nhanh lên.\"\n\nBị Hiyori giục, tôi thi triển ma pháp tự cường hóa rồi cùng cô ấy lao ra khỏi dinh thự Truyền Hỏa. Tôi đảo mắt nhìn từ đầu đến cuối đại lộ, nhưng không hề thấy bóng dáng cô tiểu tiên lửa nhỏ bằng tượng mô hình đâu cả.\n\n\"Không thấy bóng dáng đâu cả. Bé xíu thế thì tìm kiểu gì?  Vì đang cháy nên nếu là ban đêm thì còn dễ thấy, chứ ban ngày thì khó lắm.\"\n\n\"...Với Kế Hỏa thì đây là thế giới của 80 năm sau. Đường phố đã thay đổi rồi. Hầu như tất cả đều là cảnh vật xa lạ với cô ta. Nếu thấy tòa nhà nào quen thuộc, chắc chắn cô ta sẽ tìm đến đó.\"\n\n\"Ý cô là đi tìm mấy tòa nhà cũ à?\""
     },
     {
       "block_id": 3,
-      "vi_start_line": 23,
-      "vi_end_line": 31,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
       "vi_paragraph_start_lines": [
+        21,
         23,
         25,
         27,
-        29,
-        31
+        29
       ],
-      "jp_text": "そもそも俺は奥多摩で引き篭もり生活をしていたから、品川がどんな場所だったかほぼ記憶に無い。それでも、景色が様変わりしているだろうというのは分かった。\n\n令和日本は、こんなに煉瓦建築ばかりじゃなかった。\n\nガス灯なんて無かった。\n\n郵便局の窓際で突っ張り棒に留まったツバメとスズメの群れが、おしくらまんじゅうしながら囀っているなんて有り得ない光景だ。\n\nペットショップは「動物」「魔獣」で入口が分かれているファンタジーさなのに、入口の案内板が日本語で書かれているチグハグさ。ここが日本なのか異世界なのか分からなくなってくる。",
-      "vi_text": "Ngay từ đầu tôi sống ẩn dật ở Okutama nên hầu như không nhớ Shinagawa trước kia là nơi thế nào. Dù vậy, tôi vẫn nhận ra cảnh vật hẳn đã thay đổi hoàn toàn rồi.\n\nNhật Bản thời Reiwa đâu có toàn công trình xây bằng gạch thế này.\n\nCũng đâu có đèn khí gas.\n\nCảnh tượng đàn chim én và chim sẻ đậu trên thanh treo gắn bên cửa sổ bưu điện, chen chúc xô đẩy nhau mà hót ríu rít thế kia đúng là không thể nào có được.\n\nTiệm thú cưng chia riêng lối vào cho \"Động vật\" và \"Ma thú\" đậm chất fantasy, vậy mà tấm bảng chỉ dẫn ở cửa lại viết bằng tiếng Nhật nên trông thật lệch pha. Tôi sắp không phân biệt được đây là Nhật Bản hay dị giới nữa rồi."
+      "jp_text": "ヒヨリは頷き、俺達は品川を駆け回り始めた。\n\nそもそも俺は奥多摩で引き篭もり生活をしていたから、品川がどんな場所だったかほぼ記憶に無い。それでも、景色が様変わりしているだろうというのは分かった。\n\n令和日本は、こんなに煉瓦建築ばかりじゃなかった。\n\nガス灯なんて無かった。\n\n郵便局の窓際で突っ張り棒に留まったツバメとスズメの群れが、おしくらまんじゅうしながら囀っているなんて有り得ない光景だ。",
+      "vi_text": "Hiyori gật đầu, rồi hai đứa tôi bắt đầu chạy khắp Shinagawa.\n\nNgay từ đầu tôi sống ẩn dật ở Okutama nên hầu như không nhớ Shinagawa trước kia là nơi thế nào. Dù vậy, tôi vẫn nhận ra cảnh vật đã thay đổi hoàn toàn rồi.\n\nNhật Bản thời Reiwa đâu có đầy rẫy công trình xây bằng gạch thế này.\n\nCũng đâu có đèn khí gas.\n\nCảnh tượng đàn chim én và chim sẻ đậu trên thanh treo gắn bên cửa sổ bưu điện, chen chúc nhau hót ríu rít thế kia đúng là không thể nào có được."
     },
     {
       "block_id": 4,
-      "vi_start_line": 33,
-      "vi_end_line": 41,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
       "vi_paragraph_start_lines": [
+        31,
         33,
         35,
         37,
-        39,
-        41
+        39
       ],
-      "jp_text": "焼肉屋の立て看板のくるぶしぐらいの高さに焦げ跡を見つけ、店のトラブルで焦げたのか継火が焦がしたのか検証しているヒヨリに言う。\n\n「これ効率悪いだろ。別れて探した方がいいんじゃないか？」\n\n「捨て台詞を聞いただろう？　男は嫌だとかなんとか。大利が一人でいると何をされるか分からない」\n\n「ええ……？」\n\n逆恨みで股間蹴られるかもみたいな話？　痛そう。それは嫌だな。",
-      "vi_text": "Hiyori phát hiện vết cháy xém ở tầm cao ngang mắt cá chân trên tấm biển đứng của quán thịt nướng và đang kiểm tra xem đó là do sự cố của quán hay do Kế Hỏa đốt. Tôi liền nói với cô ấy.\n\n\"Làm thế này kém hiệu quả quá. Mình chia nhau ra tìm không tốt hơn sao?\"\n\n\"Anh cũng nghe câu nói trước lúc bỏ chạy của cô ta rồi còn gì? Gì mà ghét đàn ông hay đại loại thế. Nếu Oori đi một mình thì không biết sẽ bị cô ta làm gì đâu.\"\n\n\"Hả...?\"\n\nÝ là có khi bị cô ta ôm hận vô cớ rồi đá vào chỗ hiểm à? Nghe đau đấy. Thế thì tôi không muốn đâu."
+      "jp_text": "ペットショップは「動物」「魔獣」で入口が分かれているファンタジーさなのに、入口の案内板が日本語で書かれているチグハグさ。ここが日本なのか異世界なのか分からなくなってくる。\n\n焼肉屋の立て看板のくるぶしぐらいの高さに焦げ跡を見つけ、店のトラブルで焦げたのか継火が焦がしたのか検証しているヒヨリに言う。\n\n「これ効率悪いだろ。別れて探した方がいいんじゃないか？」\n\n「捨て台詞を聞いただろう？　男は嫌だとかなんとか。大利が一人でいると何をされるか分からない」\n\n「ええ……？」",
+      "vi_text": "Tiệm thú cưng chia riêng lối vào cho \"Động vật\" và \"Ma thú\" đậm chất fantasy, vậy mà tấm bảng chỉ dẫn ở cửa lại viết bằng tiếng Nhật nên trông thật lệch pha. Tôi sắp không phân biệt được đây là Nhật Bản hay dị giới nữa rồi.\n\nHiyori phát hiện vết cháy xém ở độ cao ngang mắt cá chân, trên tấm biển quảng cáo trước một quán thịt nướng và đang kiểm tra xem đó là do sự cố của quán hay do Kế Hỏa đốt. Tôi liền nói với cô ấy.\n\n\"Làm thế này kém hiệu quả quá. Hay là chia nhau ra tìm?\"\n\n\"Anh nghe lời cuối cùng cô ta nói rồi còn gì? Gì mà ghét đàn ông hay đại loại thế. Nếu Oori đi một mình thì không biết sẽ bị cô ta làm gì đâu.\"\n\n\"Hả...?\""
     },
     {
       "block_id": 5,
-      "vi_start_line": 43,
-      "vi_end_line": 51,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
       "vi_paragraph_start_lines": [
+        41,
         43,
         45,
         47,
-        49,
-        51
+        49
       ],
-      "jp_text": "時間が経つにつれ、俺達と同じように探しものをしている人が増えてくる。道端で腹這いで座り込み額に「駐禁」の紙を貼られションボリしている虎の魔獣の腹下を覗き込んだり、側溝の板を剥がして水路整備をしている作業員さん達に似顔絵を見せ聞き込みをしていたり。\n\n火継一族はかなりの人数を人探しに動員できる権力と組織を持っているらしい。そこに二人加わったところで、できる事はたかが知れている。\n\n俺達は相談し、昔の金属加工工場があった地域に足を向けた。かつて継火の魔女が産業振興のため力を入れた、奴にとって馴染み深いはずの場所だ。\n\n実家が敵陣と化している継火にとって、逃げ込める場所はもうそこぐらいしか無いだろう、という推定だ。\n\nヒヨリの案内で金属加工工場があったあたりに行くと、そこには超大型工場が広大な土地を占領し、何本もの太く高い煙突からもうもうと煙を上げていた。重機械が稼働する重厚な音と振動が工場外の道にまで聞こえてくる。",
-      "vi_text": "Thời gian trôi qua, số người đi tìm kiếm giống chúng tôi ngày càng đông. Có người cúi xuống ngó dưới bụng một con ma thú hổ đang nằm sấp bên lề đường, ỉu xìu với tờ giấy \"Cấm đỗ xe\" dán trên trán, lại có người đưa tranh vẽ chân dung ra hỏi thăm mấy anh công nhân đang lật tấm đan cống để bảo trì đường nước.\n\nXem ra gia tộc Truyền Hỏa sở hữu quyền lực và bộ máy đủ để huy động một lượng lớn người đi tìm kiếm. Thêm hai đứa tôi vào đó thì việc làm được cũng không thấm vào đâu.\n\nHai đứa tôi bàn bạc rồi hướng về khu vực trước đây từng có nhà máy gia công kim loại. Đó là nơi Kế Hỏa Phù Thủy từng dốc sức phát triển công nghiệp, hẳn phải rất quen thuộc với cô ta.\n\nChúng tôi phán đoán rằng khi nhà đẻ đã hóa thành lãnh địa địch thì nơi Kế Hỏa có thể trốn vào chắc chỉ còn chỗ đó thôi.\n\nTheo chân Hiyori tới khu vực từng có nhà máy gia công kim loại, trước mắt chúng tôi là một nhà máy cỡ siêu lớn chiếm trọn khu đất mênh mông, nhả khói nghi ngút từ hàng loạt ống khói to và cao. Tiếng vận hành trầm nặng cùng độ rung của máy móc hạng nặng vọng ra tận con đường bên ngoài nhà máy."
+      "jp_text": "逆恨みで股間蹴られるかもみたいな話？　痛そう。それは嫌だな。\n\n時間が経つにつれ、俺達と同じように探しものをしている人が増えてくる。道端で腹這いで座り込み額に「駐禁」の紙を貼られションボリしている虎の魔獣の腹下を覗き込んだり、側溝の板を剥がして水路整備をしている作業員さん達に似顔絵を見せ聞き込みをしていたり。\n\n火継一族はかなりの人数を人探しに動員できる権力と組織を持っているらしい。そこに二人加わったところで、できる事はたかが知れている。\n\n俺達は相談し、昔の金属加工工場があった地域に足を向けた。かつて継火の魔女が産業振興のため力を入れた、奴にとって馴染み深いはずの場所だ。\n\n実家が敵陣と化している継火にとって、逃げ込める場所はもうそこぐらいしか無いだろう、という推定だ。",
+      "vi_text": "Ý là có khi bị cô ta ôm hận vô cớ rồi đá vào chỗ hiểm à? Nghe đau đấy. Thế thì tôi không muốn đâu.\n\nThời gian trôi qua, số người đi tìm kiếm giống chúng tôi ngày càng đông. Có người cúi xuống ngó dưới bụng một con ma thú hổ đang nằm ủ rũ bên lề đường, với tờ giấy \"Cấm đỗ xe\" dán trên trán, lại có người đưa tranh vẽ chân dung ra hỏi thăm mấy anh công nhân đang lật nắp cống để bảo trì đường nước.\n\nXem ra gia tộc Truyền Hỏa sở hữu quyền lực và bộ máy đủ để huy động một lượng lớn người đi tìm kiếm. Với quy mô đó, sự góp mặt của hai người chúng tôi cũng chẳng thay đổi được gì nhiều.\n\nHai đứa tôi bàn bạc rồi hướng về khu vực trước đây từng có nhà máy gia công kim loại. Đó là nơi Kế Hỏa Phù Thủy từng dốc sức phát triển công nghiệp, chắc chắn phải rất quen thuộc với cô ta.\n\nChúng tôi phán đoán rằng khi nhà riêng đã hóa thành lãnh địa địch thì nơi Kế Hỏa có thể trốn vào chắc chỉ còn chỗ đó thôi."
     },
     {
       "block_id": 6,
-      "vi_start_line": 53,
-      "vi_end_line": 61,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
       "vi_paragraph_start_lines": [
+        51,
         53,
         55,
         57,
-        59,
-        61
+        59
       ],
-      "jp_text": "工場の正門には立派な看板が掲げられていて、「品川マテリアル第一工場」と記されていた。\n\nしめた！\n\n俺はこっちをジロジロ見てくる正門の守衛と目を合わせないようにしながら、ヒヨリにコソコソ囁いた。\n\n「おい、この工場俺のだ」\n\n「はぁ？」",
-      "vi_text": "Trên cổng chính nhà máy có treo một tấm biển khang trang, đề dòng chữ \"Nhà máy số 1 Shinagawa Material\".\n\nHay rồi đây!\n\nTôi tránh ánh mắt của người bảo vệ cổng chính đang nhìn chằm chằm về phía này, rồi ghé sát thì thầm với Hiyori.\n\n\"Này, nhà máy này là của tôi đấy.\"\n\n\"Hả?\""
+      "jp_text": "ヒヨリの案内で金属加工工場があったあたりに行くと、そこには超大型工場が広大な土地を占領し、何本もの太く高い煙突からもうもうと煙を上げていた。重機械が稼働する重厚な音と振動が工場外の道にまで聞こえてくる。\n\n工場の正門には立派な看板が掲げられていて、「品川マテリアル第一工場」と記されていた。\n\nしめた！\n\n俺はこっちをジロジロ見てくる正門の守衛と目を合わせないようにしながら、ヒヨリにコソコソ囁いた。\n\n「おい、この工場俺のだ」",
+      "vi_text": "Theo chân Hiyori tới khu vực từng có nhà máy gia công kim loại, trước mắt chúng tôi là một nhà máy khổng lồ chiếm trọn khu đất mênh mông, nhả khói nghi ngút từ hàng loạt ống khói to và cao. Tiếng vận hành trầm đục cùng độ rung của máy móc hạng nặng vọng ra tận con đường bên ngoài nhà máy.\n\nTrên cổng chính nhà máy có treo một tấm biển khang trang, đề dòng chữ \"Nhà máy số 1 Shinagawa Material\".\n\nHay rồi đây!\n\nTôi tránh ánh mắt của người bảo vệ cổng chính đang nhìn chằm chằm về phía này, rồi ghé sát thì thầm với Hiyori.\n\n\"Này, nhà máy này là của tôi đấy.\""
     },
     {
       "block_id": 7,
-      "vi_start_line": 63,
-      "vi_end_line": 71,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
       "vi_paragraph_start_lines": [
+        61,
         63,
         65,
         67,
-        69,
-        71
+        69
       ],
-      "jp_text": "「品川マテリアル。継火封印の時に権利書貰った工場だよ。俺のオーナー権限で継火探しに人を出してもらおうぜ」\n\n「ああ、あったな。でもお前一応死亡扱いになっていたから権利がまだあるか分からんぞ。そのあたりは現金資産と併せて蜘蛛の魔女が管理していたはずだ」\n\n「く、蜘蛛さん……！」\n\n俺はジーンとしてしまった。\n\nそうだよな。フヨウは子供、火蜥蜴は幼児、ヒヨリは旅に出ていたんだから、そのあたりの管理ができるのは彼女しかいない。ありがてぇ〜。会ったら大感謝を伝えよう。",
-      "vi_text": "\"Shinagawa Material đấy. Là cái nhà máy tôi nhận giấy chứng nhận quyền sở hữu lúc phong ấn Kế Hỏa mà. Dùng quyền chủ sở hữu của tôi để bảo họ điều người đi tìm Kế Hỏa đi.\"\n\n\"À, đúng là có chuyện đó. Nhưng anh tạm thời bị tính là đã chết rồi nên không biết quyền sở hữu còn hiệu lực không đâu. Mấy thứ đó cùng với tài sản tiền mặt hình như do Tri Chu Phù Thủy quản lý giúp đấy.\"\n\n\"N-Nhện-san...!\"\n\nTôi xúc động thật sự.\n\nĐúng rồi nhỉ. Fuyou còn là trẻ con, đám kỳ giông lửa thì mới chỉ như trẻ sơ sinh, còn Hiyori lại đi du hành, nên người có thể quản lý mấy việc đó chỉ có mỗi cô ấy. Biết ơn quá~. Khi nào gặp phải cảm ơn cô ấy thật lớn mới được."
+      "jp_text": "「はぁ？」\n\n「品川マテリアル。継火封印の時に権利書貰った工場だよ。俺のオーナー権限で継火探しに人を出してもらおうぜ」\n\n「ああ、あったな。でもお前一応死亡扱いになっていたから権利がまだあるか分からんぞ。そのあたりは現金資産と併せて蜘蛛の魔女が管理していたはずだ」\n\n「く、蜘蛛さん……！」\n\n俺はジーンとしてしまった。",
+      "vi_text": "\"Hả?\"\n\n\"Shinagawa Material đấy. Là cái nhà máy tôi nhận giấy chứng nhận quyền sở hữu lúc phong ấn Kế Hỏa ấy. Dùng quyền chủ sở hữu của tôi để bảo họ điều người đi tìm Kế Hỏa đi.\"\n\n\"À, đúng là có chuyện đó. Nhưng anh tạm thời bị tính là đã chết rồi nên không chắc quyền sở hữu có còn hiệu lực không. Mấy thứ đó cùng với tài sản tiền mặt hình như do Tri Chu Phù Thủy quản lý giúp đấy.\"\n\n\"N-Nhện-san...!\"\n\nTôi vô cùng xúc động."
     },
     {
       "block_id": 8,
-      "vi_start_line": 73,
-      "vi_end_line": 81,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
       "vi_paragraph_start_lines": [
+        71,
         73,
         75,
         77,
-        79,
-        81
+        79
       ],
-      "jp_text": "しかし死後80年は確かに著作権も余裕で切れる長い歳月。ヒヨリが守衛にオーナーの名前を聞くと全然別人の名前になっていたので、例の銀色のカードを見せて工場の併設事務棟の応接室に通してもらった。\n\nそのカード強くね？　どこでもフリーパスじゃん。\n\nヒヨリはふかふかのソファに座り、俺は応接室の隅の木彫りの山熊に興味を持ったフリをして隅っこに陣取る。俺、通りすがりの一般芸術鑑賞者だから。話は全部ヒヨリに任せた。\n\nそうして数分待つと、応接室に杖をついたヨボヨボのお爺ちゃんが入ってきた。髪は白髪を通り過ぎ禿げ上がり、全身シミと皺だらけ。足腰が弱っているのか一歩一歩が短く遅い。\n\nそれでも、背筋はシャンと伸び、部屋の隅っこで木彫り山熊の象嵌細工に過剰に気を取られ我関せずを装う怪しい男に何も言わないだけの度量もあった。",
-      "vi_text": "Tuy nhiên, 80 năm sau khi chết đúng là quãng thời gian dài đủ để hết sạch cả bản quyền. Khi Hiyori hỏi bảo vệ tên chủ sở hữu thì đó đã là một cái tên hoàn toàn khác, nên cô ấy liền đưa tấm thẻ màu bạc hôm trước ra để được dẫn vào phòng tiếp khách ở khu văn phòng liền kề nhà máy.\n\nTấm thẻ đó bá đạo thế? Đi đâu cũng thông hành tự do hết luôn à.\n\nHiyori ngồi xuống chiếc ghế sofa êm ái, còn tôi thì giả vờ có hứng thú với bức tượng Sơn Hùng chạm gỗ ở góc phòng tiếp khách rồi đứng lì luôn ở góc đó. Tôi chỉ là một người thưởng thức nghệ thuật bình thường tình cờ đi ngang qua thôi. Chuyện trao đổi cứ giao hết cho Hiyori.\n\nĐợi vài phút như vậy, một ông cụ chống gậy đi đứng run rẩy bước vào phòng tiếp khách. Tóc ông đã qua giai đoạn bạc trắng mà rụng hói gần hết, khắp người đầy đồi mồi và nếp nhăn. Có lẽ chân cẳng đã yếu nên từng bước đi đều ngắn và chậm chạp.\n\nDù vậy, lưng ông vẫn thẳng tắp, lại còn đủ độ lượng để không nói lời nào trước gã đàn ông đáng ngờ đang đứng ở góc phòng, giả vờ không liên quan bằng cách tỏ ra chăm chú quá mức vào họa tiết khảm trên bức tượng Sơn Hùng chạm gỗ."
+      "jp_text": "そうだよな。フヨウは子供、火蜥蜴は幼児、ヒヨリは旅に出ていたんだから、そのあたりの管理ができるのは彼女しかいない。ありがてぇ〜。会ったら大感謝を伝えよう。\n\nしかし死後80年は確かに著作権も余裕で切れる長い歳月。ヒヨリが守衛にオーナーの名前を聞くと全然別人の名前になっていたので、例の銀色のカードを見せて工場の併設事務棟の応接室に通してもらった。\n\nそのカード強くね？　どこでもフリーパスじゃん。\n\nヒヨリはふかふかのソファに座り、俺は応接室の隅の木彫りの山熊に興味を持ったフリをして隅っこに陣取る。俺、通りすがりの一般芸術鑑賞者だから。話は全部ヒヨリに任せた。\n\nそうして数分待つと、応接室に杖をついたヨボヨボのお爺ちゃんが入ってきた。髪は白髪を通り過ぎ禿げ上がり、全身シミと皺だらけ。足腰が弱っているのか一歩一歩が短く遅い。",
+      "vi_text": "Đúng rồi nhỉ. Fuyou còn là trẻ con, đám kỳ giông lửa thì mới chỉ như trẻ sơ sinh, còn Hiyori lại đi du hành, nên người có thể quản lý mấy việc đó chỉ có mỗi cô ấy. Biết ơn quá~. Khi nào gặp phải cảm ơn cô ấy thật nhiều mới được.\n\nTuy nhiên, 80 năm sau khi chết đúng là quãng thời gian dài đủ để bản quyền cũng hết hạn. Khi Hiyori hỏi bảo vệ tên của chủ sở hữu thì đó đã là một cái tên hoàn toàn khác, nên cô ấy liền đưa tấm thẻ màu bạc lúc trước ra để được dẫn vào phòng tiếp khách ở khu văn phòng liền kề nhà máy.\n\nTấm thẻ đó bá đạo thế? Đi đâu cũng được thông hành tự do à.\n\nHiyori ngồi xuống chiếc ghế sofa êm ái, còn tôi thì giả vờ có hứng thú với bức tượng Sơn Hùng chạm gỗ ở góc phòng tiếp khách rồi đứng lì luôn ở góc đó. Tôi chỉ là một người thưởng thức nghệ thuật bình thường tình cờ đi ngang qua thôi. Chuyện trao đổi cứ giao hết cho Hiyori.\n\nĐợi vài phút như vậy, một ông lão già nua chống gậy run rẩy bước vào phòng tiếp khách. Mái tóc đã bạc trắng và rụng gần hết, khắp người đầy những đốm đồi mồi và nếp nhăn. Có lẽ chân tay đã yếu nên từng bước đi đều ngắn và chậm chạp."
     },
     {
       "block_id": 9,
-      "vi_start_line": 83,
-      "vi_end_line": 91,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
       "vi_paragraph_start_lines": [
+        81,
         83,
         85,
         87,
-        89,
-        91
+        89
       ],
-      "jp_text": "この爺さん、できる……！\n\n腰に気を遣いながらゆっくりソファに座ったお爺さんは、かくしゃくとした声で言った。\n\n「お久しぶりです、青の魔女様。品川マテリアル四代目オーナーを務めさせて頂いております、鉄井てつい 悠真ゆうまと申します」\n\n「あー……すまない、前に会ったか？」\n\n気まずそうに頬をかく青の魔女に、鉄井さんは皺くちゃの顔をもっと皺くちゃにして微笑んだ。",
-      "vi_text": "Ông cụ này không phải dạng vừa đâu...!\n\nVừa đỡ lưng vừa từ từ ngồi xuống ghế sofa, ông cụ cất giọng sang sảng.\n\n\"Đã lâu không gặp, Lam Phù Thủy-sama. Tôi tên là Tetsui Yuuma, hiện đang đảm nhiệm vị trí chủ sở hữu đời thứ tư của Shinagawa Material.\"\n\n\"À... xin lỗi, trước đây chúng ta từng gặp nhau rồi sao?\"\n\nTrước dáng vẻ gãi má đầy ngại ngùng của Lam Phù Thủy, Tetsui-san mỉm cười khiến khuôn mặt nhăn nheo càng thêm nhiều nếp nhăn."
+      "jp_text": "それでも、背筋はシャンと伸び、部屋の隅っこで木彫り山熊の象嵌細工に過剰に気を取られ我関せずを装う怪しい男に何も言わないだけの度量もあった。\n\nこの爺さん、できる……！\n\n腰に気を遣いながらゆっくりソファに座ったお爺さんは、かくしゃくとした声で言った。\n\n「お久しぶりです、青の魔女様。品川マテリアル四代目オーナーを務めさせて頂いております、鉄井てつい 悠真ゆうまと申します」\n\n「あー……すまない、前に会ったか？」",
+      "vi_text": "Dù vậy, lưng ông vẫn thẳng tắp, lại còn đủ độ lượng để không nói lời nào trước gã đàn ông đáng ngờ đang đứng ở góc phòng, giả vờ không liên quan bằng cách tỏ ra chăm chú quá mức vào họa tiết khảm trên bức tượng Sơn Hùng chạm gỗ.\n\nÔng cụ này không phải dạng vừa đâu...!\n\nVừa đỡ lấy lưng vừa từ từ ngồi xuống ghế sofa, ông cụ cất giọng nói vẫn còn rất minh mẫn.\n\n\"Đã lâu không gặp, Lam Phù Thủy-sama. Tôi tên là Tetsui Yuuma, hiện đang đảm nhiệm vị trí chủ sở hữu đời thứ tư của Shinagawa Material.\"\n\n\"À... xin lỗi, trước đây chúng ta từng gặp nhau sao?\""
     },
     {
       "block_id": 10,
-      "vi_start_line": 93,
-      "vi_end_line": 101,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
       "vi_paragraph_start_lines": [
+        91,
         93,
         95,
         97,
-        99,
-        101
+        99
       ],
-      "jp_text": "「無理もありません。目玉の魔女様の葬儀の折にご挨拶に伺った有象無象の一人でしたからね」\n\n「ああ、あの時の。仔細は覚えていないが、あまり良い対応はしなかった記憶がある」\n\n「昔の話です。本日はどのようなご用件で？」\n\n話の枕を短く切り上げ、鉄井さんはヒヨリに水を向けた。\n\nヒヨリは軽く頷き、話し出す。",
-      "vi_text": "\"Ngài không nhớ cũng phải thôi. Tôi chỉ là một trong vô số người đến chào hỏi vào dịp tang lễ của Mục Ngọc Phù Thủy-sama mà.\"\n\n\"À, lần đó. Tôi không nhớ chi tiết, nhưng mang máng là hồi ấy mình đã không tiếp đón tử tế cho lắm.\"\n\n\"Chuyện cũ rồi ạ. Hôm nay ngài đến có việc gì vậy?\"\n\nCắt ngắn phần chào hỏi mở đầu, Tetsui-san gợi lời cho Hiyori vào thẳng vấn đề.\n\nHiyori khẽ gật đầu rồi bắt đầu nói."
+      "jp_text": "気まずそうに頬をかく青の魔女に、鉄井さんは皺くちゃの顔をもっと皺くちゃにして微笑んだ。\n\n「無理もありません。目玉の魔女様の葬儀の折にご挨拶に伺った有象無象の一人でしたからね」\n\n「ああ、あの時の。仔細は覚えていないが、あまり良い対応はしなかった記憶がある」\n\n「昔の話です。本日はどのようなご用件で？」\n\n話の枕を短く切り上げ、鉄井さんはヒヨリに水を向けた。",
+      "vi_text": "Trước dáng vẻ gãi má đầy ngại ngùng của Lam Phù Thủy, Tetsui-san mỉm cười khiến khuôn mặt nhăn nheo càng thêm nhiều nếp nhăn.\n\n\"Ngài không nhớ cũng phải thôi. Tôi chỉ là một trong vô số người đến chào hỏi ngài trong tang lễ của Mục Ngọc Phù Thủy-sama mà.\"\n\n\"À, lần đó. Tôi không nhớ chi tiết, nhưng hình như tôi đã không tiếp đón ông được tử tế cho lắm.\"\n\n\"Chuyện đã cũ rồi. Hôm nay ngài đến có việc gì vậy?\"\n\nCắt ngắn phần xã giao mở đầu, Tetsui-san mời Hiyori đi vào thẳng vấn đề."
     },
     {
       "block_id": 11,
-      "vi_start_line": 103,
-      "vi_end_line": 111,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
       "vi_paragraph_start_lines": [
+        101,
         103,
         105,
         107,
-        109,
-        111
+        109
       ],
-      "jp_text": "「これは内密の話で頼む。二時間ほど前に火継の屋敷で継火の魔女の封印を解いたんだが、奴は錯乱し、逃走した。このあたりの工場に逃げ込んだ可能性がある。私の権限外の頼みだが、敷地内を調べ、可能なら人を出し捜索に参加してもらいたい」\n\n「継火の魔女様ですか……」\n\n「ああ、見た目が分からないか。何か書く物あるか？　似顔絵を描こう」\n\n「いいえ、初代オーナーのお顔は存じております。直接お会いした事もあります」\n\nそう言って鉄井さんはヒヨリの背後、部屋の壁の上の方に目をやった。視線を追うと、壁には歴代オーナーの肖像画がかけられていた。",
-      "vi_text": "\"Mong ông giữ kín chuyện này. Khoảng hai tiếng trước, tôi đã giải phong ấn cho Kế Hỏa Phù Thủy tại dinh thự Truyền Hỏa, nhưng cô ta bị kích động rối trí rồi bỏ trốn. Có khả năng cô ta đã chạy vào các nhà máy quanh khu này. Đây là lời nhờ vả nằm ngoài thẩm quyền của tôi, nhưng mong ông cho kiểm tra trong khuôn viên nhà máy, và nếu được thì cử người tham gia tìm kiếm giúp.\"\n\n\"Kế Hỏa Phù Thủy-sama sao ạ...\"\n\n\"À, ông không biết ngoại hình cô ta nhỉ? Có gì để viết không? Để tôi vẽ chân dung cho.\"\n\n\"Không cần đâu ạ, tôi biết rõ gương mặt của chủ sở hữu đời đầu. Tôi cũng từng gặp trực tiếp ngài ấy rồi.\"\n\nNói rồi, Tetsui-san hướng mắt về phía trên bức tường sau lưng Hiyori. Nhìn theo ánh mắt ông, trên tường có treo chân dung các đời chủ sở hữu."
+      "jp_text": "ヒヨリは軽く頷き、話し出す。\n\n「これは内密の話で頼む。二時間ほど前に火継の屋敷で継火の魔女の封印を解いたんだが、奴は錯乱し、逃走した。このあたりの工場に逃げ込んだ可能性がある。私の権限外の頼みだが、敷地内を調べ、可能なら人を出し捜索に参加してもらいたい」\n\n「継火の魔女様ですか……」\n\n「ああ、見た目が分からないか。何か書く物あるか？　似顔絵を描こう」\n\n「いいえ、初代オーナーのお顔は存じております。直接お会いした事もあります」",
+      "vi_text": "Hiyori khẽ gật đầu rồi bắt đầu nói.\n\n\"Mong ông giữ kín chuyện này. Khoảng hai tiếng trước, tôi đã giải phong ấn cho Kế Hỏa Phù Thủy tại dinh thự Truyền Hỏa, nhưng cô ta bị kích động rồi bỏ trốn. Có khả năng cô ta đã chạy vào các nhà máy quanh khu này. Đây là lời nhờ vả nằm ngoài thẩm quyền của tôi, nhưng mong ông cho kiểm tra trong khuôn viên nhà máy, và nếu được thì cử người tham gia tìm kiếm giúp.\"\n\n\"Kế Hỏa Phù Thủy-sama sao...\"\n\n\"À, ông không biết ngoại hình cô ta nhỉ? Có giấy bút gì không? Để tôi vẽ chân dung cho.\"\n\n\"Không cần đâu, tôi biết rõ gương mặt của chủ sở hữu đời đầu. Tôi cũng từng gặp trực tiếp ngài ấy rồi.\""
     },
     {
       "block_id": 12,
-      "vi_start_line": 113,
-      "vi_end_line": 121,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
       "vi_paragraph_start_lines": [
+        111,
         113,
         115,
         117,
-        119,
-        121
+        119
       ],
-      "jp_text": "初代は中学生ぐらいの背格好の継火の魔女。\n\n二代目は「0933」という数字だけが書かれている。\n\n三代目が火守乃杖を持っているからたぶん火継一族の誰か。\n\nそして四代目が鉄井さんだ。\n\n継火に会った事があるという事は90代か、もしかしたら100歳の大台に乗っているかも知れない。ヨボヨボなわけだ。いや逆に歳の割に相当元気な方か。",
-      "vi_text": "Đời đầu là Kế Hỏa Phù Thủy với vóc dáng cỡ học sinh cấp hai.\n\nĐời thứ hai chỉ viết mỗi dãy số \"0933\".\n\nĐời thứ ba cầm trên tay Hỏa Thủ Nãi Trượng nên chắc là người nào đó thuộc gia tộc Truyền Hỏa.\n\nVà đời thứ tư là Tetsui-san.\n\nTừng gặp Kế Hỏa nghĩa là ông ấy phải ngoài 90, thậm chí có khi đã chạm ngưỡng 100 tuổi rồi cũng nên. Thảo nào đi đứng run rẩy thế. À không, ngược lại, so với tuổi tác thì phải gọi là còn khỏe chán ấy chứ."
+      "jp_text": "そう言って鉄井さんはヒヨリの背後、部屋の壁の上の方に目をやった。視線を追うと、壁には歴代オーナーの肖像画がかけられていた。\n\n初代は中学生ぐらいの背格好の継火の魔女。\n\n二代目は「0933」という数字だけが書かれている。\n\n三代目が火守乃杖を持っているからたぶん火継一族の誰か。\n\nそして四代目が鉄井さんだ。",
+      "vi_text": "Nói rồi, Tetsui-san hướng mắt về phía trên bức tường sau lưng Hiyori. Nhìn theo ánh mắt ông, trên tường có treo chân dung các đời chủ sở hữu.\n\nĐời đầu là Kế Hỏa Phù Thủy với vóc dáng như học sinh cấp hai.\n\nĐời thứ hai chỉ viết mỗi dãy số \"0933\".\n\nĐời thứ ba cầm trên tay Hỏa Thủ Nãi Trượng nên chắc là người nào đó thuộc gia tộc Truyền Hỏa.\n\nVà đời thứ tư là Tetsui-san."
     },
     {
       "block_id": 13,
-      "vi_start_line": 123,
-      "vi_end_line": 131,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
       "vi_paragraph_start_lines": [
+        121,
         123,
         125,
         127,
-        129,
-        131
+        129
       ],
-      "jp_text": "あの時代を生きていた若者の多くが鬼籍に入り、生きていても大お爺ちゃん。そりゃあ全てが変わるわけだよ。\n\n「継火の魔女様には個人的に大変お世話になりました。私を雇って下さったのはあの方ですからね。すぐに社員に探させましょう……発見しても悪いようにはなさいませんね？」\n\n「…………。そう……だな。まあ。殺しはしない。するべき事をさせるだけだ」\n\n「貴女を信じましょう。誰か！」\n\n鉄井さんは応接室の外に声をかけ人を呼び、伝言を伝え下がらせた。",
-      "vi_text": "Phần lớn thanh niên sống ở thời đại đó nay đã qua đời, người còn sống cũng thành cụ ông cả rồi. Bảo sao mọi thứ thay đổi hết cả.\n\n\"Về mặt cá nhân, tôi đã chịu ơn Kế Hỏa Phù Thủy-sama rất nhiều. Chính ngài ấy là người đã thuê tôi vào làm mà. Tôi sẽ lập tức cho nhân viên đi tìm... Dù tìm thấy thì ngài cũng không làm gì tệ với ngài ấy chứ ạ?\"\n\n\"...... Phải... đấy nhỉ. Ừm. Tôi sẽ không giết cô ta. Chỉ bắt làm việc cần làm thôi.\"\n\n\"Tôi xin tin tưởng ngài. Có ai ở ngoài không!\"\n\nTetsui-san gọi người ngoài phòng tiếp khách vào, căn dặn chỉ thị rồi cho lui ra."
+      "jp_text": "継火に会った事があるという事は90代か、もしかしたら100歳の大台に乗っているかも知れない。ヨボヨボなわけだ。いや逆に歳の割に相当元気な方か。\n\nあの時代を生きていた若者の多くが鬼籍に入り、生きていても大お爺ちゃん。そりゃあ全てが変わるわけだよ。\n\n「継火の魔女様には個人的に大変お世話になりました。私を雇って下さったのはあの方ですからね。すぐに社員に探させましょう……発見しても悪いようにはなさいませんね？」\n\n「…………。そう……だな。まあ。殺しはしない。するべき事をさせるだけだ」\n\n「貴女を信じましょう。誰か！」",
+      "vi_text": "Từng gặp Kế Hỏa nghĩa là ông ấy phải ngoài 90, thậm chí có khi đã chạm ngưỡng 100 tuổi rồi cũng nên. Thảo nào đi đứng run rẩy thế. À không, ngược lại, so với tuổi tác thì phải gọi là còn khỏe chán ấy chứ.\n\nPhần lớn thanh niên sống ở thời đại đó nay đã qua đời, người còn sống cũng thành cụ ông cả rồi. Bảo sao mọi thứ thay đổi hết cả.\n\n\"Về mặt cá nhân, tôi đã chịu ơn Kế Hỏa Phù Thủy-sama rất nhiều. Chính ngài ấy là người đã thuê tôi vào làm mà. Tôi sẽ lập tức cho nhân viên đi tìm... nhưng mà, khi tìm thấy, ngài cũng không làm điều gì quá đáng chứ?\"\n\n\"...... Phải... đấy nhỉ. Ừm. Tôi sẽ không giết cô ta. Chỉ bắt làm việc cần làm thôi.\"\n\n\"Tôi tin ngài. Có ai ở ngoài không!\""
     },
     {
       "block_id": 14,
-      "vi_start_line": 133,
-      "vi_end_line": 141,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
       "vi_paragraph_start_lines": [
+        131,
         133,
         135,
         137,
-        139,
-        141
+        139
       ],
-      "jp_text": "話はすぐに済んだ。居座る理由も無いし俺達は退室しようとしたのだが、鉄井さんは俺に声をかけてきた。\n\n「もし、そこの方」\n\n「ヴェッ……！？　は、は、はい……」\n\n無関係の一般通過者を装うのには失敗していたらしい。\n\n俺が足元の柔らかい高級そうなカーペットとしっかり目を合わせ精一杯の小声で答えると、鉄井さんはカーペットよりもっと柔らかな声で聞いてきた。",
-      "vi_text": "Cuộc trao đổi nhanh chóng kết thúc. Không có lý do gì để nán lại nên chúng tôi định rời khỏi phòng, nhưng Tetsui-san lại gọi tôi lại.\n\n\"Xin hỏi, vị đằng kia.\"\n\n\"Uệ...!? V-v-vâng...\"\n\nXem ra màn giả làm người bình thường tình cờ đi ngang qua không liên quan đã thất bại rồi.\n\nTôi dán chặt mắt vào tấm thảm mềm mại trông có vẻ đắt tiền dưới chân rồi đáp bằng giọng nhỏ hết mức có thể, và Tetsui-san hỏi lại bằng chất giọng còn mềm mỏng hơn cả tấm thảm."
+      "jp_text": "鉄井さんは応接室の外に声をかけ人を呼び、伝言を伝え下がらせた。\n\n話はすぐに済んだ。居座る理由も無いし俺達は退室しようとしたのだが、鉄井さんは俺に声をかけてきた。\n\n「もし、そこの方」\n\n「ヴェッ……！？　は、は、はい……」\n\n無関係の一般通過者を装うのには失敗していたらしい。",
+      "vi_text": "Tetsui-san gọi người ngoài phòng tiếp khách vào, truyền đạt chỉ thị rồi cho lui ra.\n\nCuộc trao đổi nhanh chóng kết thúc. Không có lý do gì để nán lại nên chúng tôi định rời khỏi phòng, nhưng Tetsui-san lại gọi tôi lại.\n\n\"Xin hỏi, vị đằng kia.\"\n\n\"A...!? V-v-vâng...\"\n\nCó vẻ như nỗ lực đóng vai một người qua đường chẳng liên quan gì đến chuyện này của tôi đã thất bại."
     },
     {
       "block_id": 15,
-      "vi_start_line": 143,
-      "vi_end_line": 151,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
       "vi_paragraph_start_lines": [
+        141,
         143,
         145,
         147,
-        149,
-        151
+        149
       ],
-      "jp_text": "「守衛から聞きました。オーナーはまだ0933か？　と尋ねられたと。貴方が0933なのですか？　何かの魔法でこの世に戻られた？」\n\n「そ……あ……い、いえ……あの……違います。俺、わた、自分は大利と言いまして……です……」\n\n「では、お知り合いですか？」\n\n俺がちょっと顔を上げてヒヨリの顔色を伺うと、ヒヨリは小さく首を横に振った。\n\n黙っておいた方がいいか。そうだよな。",
-      "vi_text": "\"Tôi nghe bảo vệ kể lại rằng có người hỏi 'Chủ sở hữu vẫn là 0933 à?'. Ngài chính là 0933 sao? Ngài đã dùng ma pháp nào đó để quay về thế giới này à?\"\n\n\"À... ơ... kh-không... ừm... không phải đâu ạ. Tôi, t-tôi, bản thân tôi tên là Oori... ạ...\"\n\n\"Vậy anh là người quen của ngài ấy sao?\"\n\nTôi hơi ngẩng mặt lên dò xét sắc mặt Hiyori, thì cô ấy khẽ lắc đầu.\n\nGiữ im lặng thì hơn nhỉ. Cũng đúng thôi."
+      "jp_text": "俺が足元の柔らかい高級そうなカーペットとしっかり目を合わせ精一杯の小声で答えると、鉄井さんはカーペットよりもっと柔らかな声で聞いてきた。\n\n「守衛から聞きました。オーナーはまだ0933か？　と尋ねられたと。貴方が0933なのですか？　何かの魔法でこの世に戻られた？」\n\n「そ……あ……い、いえ……あの……違います。俺、わた、自分は大利と言いまして……です……」\n\n「では、お知り合いですか？」",
+      "vi_text": "Tôi dán chặt mắt vào tấm thảm mềm mại trông có vẻ đắt tiền dưới chân rồi đáp bằng giọng nhỏ hết mức có thể, và Tetsui-san hỏi lại bằng chất giọng còn mềm mỏng hơn cả tấm thảm.\n\n\"Tôi nghe bảo vệ kể lại rằng có người đã hỏi 'Chủ sở hữu vẫn là 0933 à?'. Ngài chính là 0933 sao? Ngài đã dùng ma pháp nào đó để quay về thế giới này à?\"\n\n\"À... ừm... kh-không... ừm... không phải. Tôi, t-tôi, tôi tên là Oori...\"\n\n\"Vậy anh là người quen của ngài ấy sao?\"\n\nTôi ngước lên nhìn biểu cảm của Hiyori, và cô ấy khẽ lắc đầu."
     },
     {
       "block_id": 16,
-      "vi_start_line": 153,
-      "vi_end_line": 161,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
       "vi_paragraph_start_lines": [
+        151,
         153,
         155,
         157,
-        159,
-        161
+        159
       ],
-      "jp_text": "でも意見聞いた意味ないけど、俺が死んだ後の0933の評価は気になる。\n\n時代と共に忘れ去られた過去の遺物と化したのだろうか？\n\nそれとも教科書に載ってる歴史的な偉人？\n\nはたまた杖産業に関わっていれば名前ぐらいは耳にするけど、一般人とは無縁ぐらいのホドホドな立ち位置？\n\n俺は勇気を出し、鉄井さん評を聞くために頷いた。",
-      "vi_text": "Thế nhưng dù việc hỏi ý kiến thành ra vô nghĩa, tôi vẫn tò mò về đánh giá dành cho 0933 sau khi tôi chết.\n\nLiệu có phải đã hóa thành di vật quá khứ bị lãng quên theo dòng thời gian rồi không?\n\nHay là vĩ nhân lịch sử được ghi trong sách giáo khoa?\n\nHoặc là một vị trí vừa tầm kiểu ai làm trong ngành trượng phép thì cũng từng nghe qua cái tên, nhưng với người thường thì hoàn toàn xa lạ?\n\nTôi lấy hết can đảm gật đầu để nghe đánh giá từ Tetsui-san."
+      "jp_text": "俺がちょっと顔を上げてヒヨリの顔色を伺うと、ヒヨリは小さく首を横に振った。\n\n黙っておいた方がいいか。そうだよな。\n\nでも意見聞いた意味ないけど、俺が死んだ後の0933の評価は気になる。\n\n時代と共に忘れ去られた過去の遺物と化したのだろうか？\n\nそれとも教科書に載ってる歴史的な偉人？",
+      "vi_text": "Giữ im lặng thì hơn nhỉ. Cũng đúng thôi.\n\nThế nhưng dù việc hỏi ý kiến cô ấy trở nên vô nghĩa, tôi vẫn tò mò về đánh giá dành cho 0933 sau khi tôi chết.\n\nLiệu có phải đã hóa thành di vật quá khứ bị lãng quên theo dòng thời gian rồi không?\n\nHay là vĩ nhân lịch sử được ghi trong sách giáo khoa?\n\nHoặc là một vị trí vừa tầm, ai làm trong ngành trượng phép thì cũng từng nghe qua cái tên, nhưng với người thường thì hoàn toàn xa lạ?"
     },
     {
       "block_id": 17,
-      "vi_start_line": 163,
-      "vi_end_line": 171,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
       "vi_paragraph_start_lines": [
+        161,
         163,
         165,
         167,
-        169,
-        171
+        169
       ],
-      "jp_text": "「知り合い、のようなものです。鉄井さんから見て、その……だいたいでいいんですが。0933はどういう……？」\n\n「恩人です」\n\n鉄井さんは簡潔に答えた。\n\n恩人？　知らねぇよ？　なんのこっちゃ。\n\n身に覚えのない恩を着られ困惑していると、鉄井さんは真摯に続けた。",
-      "vi_text": "\"Cũng gọi là... người quen ạ. Dưới góc nhìn của Tetsui-san thì, ừm... đại khái thôi cũng được. 0933 là người như thế nào ạ...?\"\n\n\"Là ân nhân của tôi.\"\n\nTetsui-san đáp ngắn gọn.\n\nÂn nhân? Tôi có biết gì đâu? Chuyện quái gì thế.\n\nTrong lúc tôi đang bối rối vì tự dưng được nhận một mối ơn không rõ từ đâu ra, Tetsui-san chân thành nói tiếp."
+      "jp_text": "はたまた杖産業に関わっていれば名前ぐらいは耳にするけど、一般人とは無縁ぐらいのホドホドな立ち位置？\n\n俺は勇気を出し、鉄井さん評を聞くために頷いた。\n\n「知り合い、のようなものです。鉄井さんから見て、その……だいたいでいいんですが。0933はどういう……？」\n\n「恩人です」\n\n鉄井さんは簡潔に答えた。",
+      "vi_text": "Tôi lấy hết can đảm gật đầu để nghe đánh giá từ Tetsui-san.\n\n\"Cũng gọi là... người quen. Dưới góc nhìn của Tetsui-san thì, ừm... đại khái thôi cũng được. 0933 là người như thế nào...?\"\n\n\"Là ân nhân của tôi.\"\n\nTetsui-san đáp ngắn gọn.\n\nÂn nhân? Tôi có biết gì đâu? Chuyện quái gì thế."
     },
     {
       "block_id": 18,
-      "vi_start_line": 173,
-      "vi_end_line": 181,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
       "vi_paragraph_start_lines": [
+        171,
         173,
         175,
         177,
-        179,
-        181
+        179
       ],
-      "jp_text": "「本人にお伝えする機会があれば、本人へ。墓前に参る機会があるのなら、墓前へ。伝言をお願いできますか？　鉄井悠真が深く感謝していたと。何度も何度も、下働きの小僧にまで、惜しみなく多額の支援金を下さった。貴方のお陰で、素晴らしい人生であったと。どうか伝言をお願い致します」\n\n「あっはい」\n\n身に覚えあったわ。\n\n思いっきりあった。\n\nどうせ使い道が無いからと、杖の販売で儲けた金は八割か九割ぐらいこの工場にブチ込んでたわ。",
-      "vi_text": "\"Nếu có dịp nhắn lại với chính ngài ấy thì xin gửi tới ngài ấy. Nếu có dịp đi viếng mộ thì xin gửi trước phần mộ ngài ấy. Anh có thể chuyển lời giúp tôi được không? Rằng Tetsui Yuuma vô cùng biết ơn. Hết lần này đến lần khác, ngài ấy đã không tiếc tay gửi khoản tiền hỗ trợ lớn cho cả một cậu nhóc làm việc vặt như tôi. Nhờ có ngài, tôi đã có một cuộc đời tuyệt vời. Xin anh hãy chuyển lời giúp tôi.\"\n\n\"À vâng.\"\n\nNhớ ra rồi đấy.\n\nNhớ rõ mồn một luôn.\n\nTại đằng nào cũng không có chỗ tiêu nên tầm tám, chín phần tiền kiếm được từ bán trượng phép tôi đều đổ hết vào nhà máy này mà."
+      "jp_text": "恩人？　知らねぇよ？　なんのこっちゃ。\n\n身に覚えのない恩を着られ困惑していると、鉄井さんは真摯に続けた。\n\n「本人にお伝えする機会があれば、本人へ。墓前に参る機会があるのなら、墓前へ。伝言をお願いできますか？　鉄井悠真が深く感謝していたと。何度も何度も、下働きの小僧にまで、惜しみなく多額の支援金を下さった。貴方のお陰で、素晴らしい人生であったと。どうか伝言をお願い致します」\n\n「あっはい」\n\n身に覚えあったわ。",
+      "vi_text": "Trong lúc tôi đang bối rối vì tự dưng nhận được một món nợ ân tình không rõ từ đâu ra, Tetsui-san chân thành nói tiếp.\n\n\"Nếu có dịp nhắn lại với ngài ấy. hoặc nếu có cơ hội ghé thăm mộ phần của ngài ấy. Thì hãy chuyển lời giúp tôi được không? Rằng Tetsui Yuuma vô cùng biết ơn. Hết lần này đến lần khác, ngài ấy đã không tiếc tay gửi những khoản tiền hỗ trợ lớn, ngay cả cho một cậu nhóc làm việc vặt như tôi. Nhờ có ngài, tôi đã có một cuộc đời tuyệt vời. Xin anh hãy chuyển lời giúp tôi.\"\n\n\"À vâng.\"\n\nTôi nhớ ra rồi.\n\nNhớ ra rõ ràng luôn."
     },
     {
       "block_id": 19,
-      "vi_start_line": 183,
-      "vi_end_line": 191,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
       "vi_paragraph_start_lines": [
+        181,
         183,
         185,
         187,
-        189,
-        191
+        189
       ],
-      "jp_text": "ボーナス貰ったらみんな嬉しいだろ！　絶対顔出しに行かないけど俺の知らないところで元気に働け！　ぐらいのつもりで気軽にやった札束ビンタをまさか80年経っても覚えているとは。\n\nお爺ちゃん、けっこう記憶力いいね？　俺もたぶんネットオークション時代に運営からサービスクーポンとか貰った事あるけど、どんなんだったか全然覚えてないぞ。\n\n「ああ、それと」\n\n満足そうな訳知り顔でウンウン頷いているヒヨリに、鉄井さんは更に言った。\n\n「継火の魔女様をお探しなら、先月ウチで拾った火の魔人が何か知っているかも知れません。継火の魔女様の同族のように見受けられました。",
-      "vi_text": "Cứ nghĩ kiểu \"nhận được thưởng chắc ai cũng vui nhỉ! Tuy tôi tuyệt đối không thèm lộ mặt tới đâu nhưng cứ làm việc khỏe mạnh ở nơi tôi không biết đi!\" rồi vung xấp tiền phát thưởng một cách tùy hứng, nào ngờ sau tận 80 năm người ta vẫn còn nhớ.\n\nÔng cụ trí nhớ tốt ghê đấy chứ? Hồi còn chơi đấu giá trên mạng chắc tôi cũng từng được ban quản trị tặng phiếu giảm giá dịch vụ hay gì đó, mà có nhớ nó ra sao đâu.\n\n\"À, còn một việc nữa.\"\n\nTetsui-san nói thêm với Hiyori, người đang gật gù với vẻ mặt hài lòng như đã hiểu hết mọi chuyện.\n\n\"Nếu ngài đang tìm Kế Hỏa Phù Thủy-sama, có lẽ ma nhân lửa mà bên tôi nhặt về hồi tháng trước biết điều gì đó đấy. Trông cô bé ấy giống như cùng chủng tộc với Kế Hỏa Phù Thủy-sama."
+      "jp_text": "思いっきりあった。\n\nどうせ使い道が無いからと、杖の販売で儲けた金は八割か九割ぐらいこの工場にブチ込んでたわ。\n\nボーナス貰ったらみんな嬉しいだろ！　絶対顔出しに行かないけど俺の知らないところで元気に働け！　ぐらいのつもりで気軽にやった札束ビンタをまさか80年経っても覚えているとは。\n\nお爺ちゃん、けっこう記憶力いいね？　俺もたぶんネットオークション時代に運営からサービスクーポンとか貰った事あるけど、どんなんだったか全然覚えてないぞ。\n\n「ああ、それと」",
+      "vi_text": "Vì đằng nào cũng không có chỗ tiêu nên tầm tám, chín phần tiền kiếm được từ bán trượng phép tôi đều đổ hết vào nhà máy này mà.\n\nTôi chỉ nghĩ rằng \"Ai mà chẳng vui khi nhận được tiền thưởng chứ! Tuy tôi tuyệt đối không lộ mặt tới đâu nhưng cứ làm việc khỏe mạnh ở nơi tôi không biết đi!\" rồi vung tiền phát thưởng một cách tùy hứng, nào ngờ sau tận 80 năm người ta vẫn còn nhớ.\n\nÔng cụ này trí nhớ tốt thật đấy nhỉ? Thời kỳ còn đấu giá trên mạng, tôi cũng từng được ban quản trị tặng phiếu giảm giá dịch vụ hay gì đó, nhưng giờ chẳng nhớ được chúng trông như thế nào nữa\n\n\"À, còn một việc nữa.\"\n\nTetsui-san nói thêm với Hiyori, người đang gật gù với vẻ mặt hài lòng như đã hiểu hết mọi chuyện."
     },
     {
       "block_id": 20,
-      "vi_start_line": 193,
-      "vi_end_line": 201,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
       "vi_paragraph_start_lines": [
+        191,
         193,
         195,
         197,
-        199,
-        201
+        199
       ],
-      "jp_text": "本人は親のいない野良の魔物だと言っていましたが、言葉を話したので、魔人の孤児かと。\n\n彼女は『セキタン』と名乗っていました」\n\n大工場では重機械が重々しい音をたてあちこちでフル稼働していた。作業服を着た社員がわらわらとウロつき、鎖で吊り上げた溶けた金属が入った大坩堝を下げ傾けて型金に注いだり、はたまた業者が納品してきた鉱石の検品をしていたり、忙しなく働いている。\n\nセキタンは溶けてドロドロになった金色の金属が流れる太い樋の中で、のほほんと半身浴をしていた。時々、片手をちょいちょいと動かしては強烈な魔法火を炉の中に燃え盛らせている。セキタンと同じように火仕事をしている魔物はちょこちょこ工場内にいた。燃えてる鳥とか。燃えてるイノシシとか。\n\n顔を見ればヒヨリか継火の血筋だと分かるだろ！　と思ったのだが、実際に会ってみると分からないのも無理はないと納得した。",
-      "vi_text": "Bản thân cô bé tự nhận mình là ma vật hoang không cha không mẹ, nhưng vì biết nói tiếng người nên tôi đoán là trẻ mồ côi của ma nhân.\n\nCô bé ấy tự xưng là 'Sekitan'.\"\n\nBên trong nhà máy lớn, máy móc hạng nặng phát ra tiếng ầm ì nặng nề và vận hành hết công suất ở khắp nơi. Nhân viên mặc đồ bảo hộ đi lại tấp nập, người thì hạ rồi nghiêng chiếc nồi nấu kim loại khổng lồ treo trên xích để rót kim loại nóng chảy vào khuôn đúc, người lại kiểm tra chất lượng quặng do nhà cung cấp giao tới, tất cả đều làm việc tất bật.\n\nSekitan đang thảnh thơi ngâm mình nửa người trong một chiếc máng lớn có dòng kim loại màu vàng kim nóng chảy sền sệt chạy qua. Thỉnh thoảng, con bé lại khẽ vẫy một tay để ngọn lửa ma pháp dữ dội bùng cháy trong lò. Trong nhà máy cũng lác đác có vài ma vật làm công việc liên quan đến lửa giống Sekitan. Kiểu như chim đang cháy. Hay lợn rừng đang cháy.\n\nTôi cứ nghĩ nhìn mặt là sẽ biết ngay mang dòng máu của Hiyori hay Kế Hỏa, nhưng đến khi gặp tận mặt rồi mới hiểu ra người ta không nhận ra cũng phải thôi."
+      "jp_text": "満足そうな訳知り顔でウンウン頷いているヒヨリに、鉄井さんは更に言った。\n\n「継火の魔女様をお探しなら、先月ウチで拾った火の魔人が何か知っているかも知れません。継火の魔女様の同族のように見受けられました。\n\n本人は親のいない野良の魔物だと言っていましたが、言葉を話したので、魔人の孤児かと。\n\n彼女は『セキタン』と名乗っていました」\n\n大工場では重機械が重々しい音をたてあちこちでフル稼働していた。作業服を着た社員がわらわらとウロつき、鎖で吊り上げた溶けた金属が入った大坩堝を下げ傾けて型金に注いだり、はたまた業者が納品してきた鉱石の検品をしていたり、忙しなく働いている。",
+      "vi_text": "\"Nếu ngài đang tìm Kế Hỏa Phù Thủy-sama, có lẽ ma nhân lửa mà bên tôi nhặt về hồi tháng trước biết điều gì đó đấy. Trông cô bé ấy giống như cùng chủng tộc với Kế Hỏa Phù Thủy-sama.\n\nCô bé nói mình là ma vật hoang dã không cha không mẹ, nhưng vì biết nói tiếng người nên tôi đoán là trẻ mồ côi của ma nhân.\n\nCô bé ấy tự xưng là 'Sekitan'.\"\n\n* * *\n\nBên trong nhà máy lớn, máy móc hạng nặng phát ra những tiếng trầm đục nặng nề và vận hành hết công suất ở khắp nơi. Nhân viên mặc đồ bảo hộ đi lại tấp nập, người thì hạ rồi nghiêng chiếc nồi nấu kim loại khổng lồ treo trên xích để rót kim loại nóng chảy vào khuôn đúc, người lại kiểm tra chất lượng quặng do nhà cung cấp giao tới, tất cả đều làm việc tất bật."
     },
     {
       "block_id": 21,
-      "vi_start_line": 203,
-      "vi_end_line": 213,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
       "vi_paragraph_start_lines": [
+        201,
         203,
         205,
         207,
-        209,
-        211,
-        213
+        209
       ],
-      "jp_text": "セキタンの顔立ちは、両親のどちらとも全然似ていなかった。\n\n「あー、セキタンは祖父似だな。私の父親に似ている」\n\n「なるほど？　そういう感じね」\n\nそりゃそうか。そういう事もある。子が親のどちらかに似ているとは限らない。当然といえば当然だ。\n\nデカイ炉の火の調整係をやっているセキタンは眠そうに舟をこいでいたが、俺達に気づくと目をぱちくりさせて覚醒した。\n\n「あ、オーリだ。おはようオーリ、眠りすぎ。お寝坊さん」",
-      "vi_text": "Nét mặt của Sekitan hoàn toàn không giống bất kỳ ai trong hai vị phụ huynh cả.\n\n\"À, Sekitan giống ông ngoại đấy. Giống cha tôi.\"\n\n\"Ra vậy? Kiểu thế à.\"\n\nCũng đúng nhỉ. Chuyện đó cũng có thể xảy ra. Đâu phải lúc nào con cái cũng giống bố hoặc mẹ. Nghĩ kỹ thì cũng là chuyện đương nhiên thôi.\n\nĐang làm nhiệm vụ điều chỉnh lửa cho chiếc lò khổng lồ, Sekitan cứ gật gà gật gù buồn ngủ, nhưng vừa nhận ra chúng tôi liền chớp chớp mắt tỉnh táo hẳn lại.\n\n\"À, Oori kìa. Chào buổi sáng Oori, ngủ nhiều quá đấy. Đồ ham ngủ.\""
+      "jp_text": "セキタンは溶けてドロドロになった金色の金属が流れる太い樋の中で、のほほんと半身浴をしていた。時々、片手をちょいちょいと動かしては強烈な魔法火を炉の中に燃え盛らせている。セキタンと同じように火仕事をしている魔物はちょこちょこ工場内にいた。燃えてる鳥とか。燃えてるイノシシとか。\n\n顔を見ればヒヨリか継火の血筋だと分かるだろ！　と思ったのだが、実際に会ってみると分からないのも無理はないと納得した。\n\nセキタンの顔立ちは、両親のどちらとも全然似ていなかった。\n\n「あー、セキタンは祖父似だな。私の父親に似ている」\n\n「なるほど？　そういう感じね」",
+      "vi_text": "Sekitan đang thảnh thơi ngâm mình nửa người trong một máng dẫn lớn có dòng kim loại màu vàng kim nóng chảy sền sệt chạy qua. Thỉnh thoảng, con bé lại khẽ vẫy một tay khiến ngọn lửa ma pháp dữ dội bùng cháy trong lò. Trong nhà máy cũng lác đác có vài ma vật làm công việc liên quan đến lửa giống Sekitan. Chẳng hạn như chim đang cháy. Hay lợn rừng đang cháy.\n\nTôi cứ nghĩ rằng chỉ cần nhìn mặt là sẽ nhận ra cô bé mang dòng máu của Hiyori hay Kế Hỏa, nhưng đến khi gặp tận mặt rồi mới hiểu tại sao người ta lại không nhận ra.\n\nNét mặt của Sekitan hoàn toàn không giống bất kỳ ai trong hai vị phụ huynh cả.\n\n\"À, Sekitan giống ông ngoại đấy. Giống cha tôi.\"\n\n\"Ra vậy? Là thế à.\""
     },
     {
       "block_id": 22,
-      "vi_start_line": 215,
-      "vi_end_line": 223,
+      "vi_start_line": 211,
+      "vi_end_line": 217,
       "vi_paragraph_start_lines": [
+        211,
+        213,
         215,
-        217,
-        219,
-        221,
-        223
+        217
       ],
-      "jp_text": "「すまんすまん。セキタンは元気でやってたか？」\n\n「おー。オーリ、喋ってる。なつかしー。ね、オーリ、また鱗磨いて？　……鱗無かった」\n\nセキタンは熱々の融解金属が流れる樋の中から立ち上がろうとしたが、人型になっている事を思い出ししょぼんと座り込んだ。\n\nうーん、人型になっても可愛い。\n\nでも顔がアレだとなんかちょっと……なんかだな。",
-      "vi_text": "\"Xin lỗi, xin lỗi. Sekitan vẫn sống khỏe chứ?\"\n\n\"Ồ~. Oori đang nói chuyện kìa. Nhớ quá đi~. Này, Oori, đánh bóng vảy nữa đi? ...À, không còn vảy nữa rồi.\"\n\nSekitan định đứng dậy từ trong máng dẫn kim loại nóng chảy sôi sục, nhưng sực nhớ ra mình đã thành dạng người nên lại ỉu xìu ngồi xuống.\n\nỪm, biến thành dạng người rồi vẫn đáng yêu thật.\n\nNhưng khuôn mặt trông thế kia thì hơi... sao sao ấy nhỉ."
+      "jp_text": "そりゃそうか。そういう事もある。子が親のどちらかに似ているとは限らない。当然といえば当然だ。\n\nデカイ炉の火の調整係をやっているセキタンは眠そうに舟をこいでいたが、俺達に気づくと目をぱちくりさせて覚醒した。\n\n「あ、オーリだ。おはようオーリ、眠りすぎ。お寝坊さん」\n\n「すまんすまん。セキタンは元気でやってたか？」\n\n「おー。オーリ、喋ってる。なつかしー。ね、オーリ、また鱗磨いて？　……鱗無かった」",
+      "vi_text": "Cũng đúng nhỉ. Chuyện đó cũng có thể xảy ra. Đâu phải lúc nào con cái cũng giống bố hoặc mẹ. Nghĩ kỹ thì cũng là chuyện đương nhiên thôi.\n\nĐang làm nhiệm vụ điều chỉnh lửa cho chiếc lò khổng lồ, Sekitan gật gà gật gù vì buồn ngủ, nhưng vừa nhận ra chúng tôi liền chớp chớp mắt tỉnh táo hẳn lại.\n\n\"A, Oori kìa. Chào buổi sáng Oori, Ngủ lâu quá đấy. Đồ ngủ nướng.\"\n\n\"Xin lỗi, xin lỗi. Sekitan vẫn sống khỏe chứ?\""
     },
     {
       "block_id": 23,
-      "vi_start_line": 225,
-      "vi_end_line": 233,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
       "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
         225,
-        227,
-        229,
-        231,
-        233
+        227
       ],
-      "jp_text": "無論、セキタンはどんな姿になっても可愛い可愛い大利家の一員だ。しかしヒヨリ似のモクタンと違い、見知らぬ顔立ちに変わってしまった。今度耐熱性の高い仮面を作って送ろう。仮面を被ってもらえれば思いっきりヨシヨシしてやれるはず。\n\n「お前はここで働いてるのか。ご飯ちゃんと貰ってるか？」\n\n「うん。アメリカ直送のねぇ、コークスねぇ、毎日いっぱい。私、ここずっと住む。みんな優しーし、やる気メラメラする」\n\nそう言って、セキタンは胸を張った。\n\n言葉尻をとらえた感があるが、少し不安になる。",
-      "vi_text": "Dĩ nhiên, dù mang hình dáng nào thì Sekitan vẫn là thành viên cực kỳ đáng yêu của nhà Oori. Thế nhưng khác với Mokutan giống Hiyori, con bé lại đổi sang một khuôn mặt xa lạ. Lần tới phải làm một chiếc mặt nạ chịu nhiệt cao gửi cho con bé mới được. Chỉ cần con bé đeo mặt nạ vào là tôi có thể tha hồ xoa đầu nựng nịu rồi.\n\n\"Nhóc đang làm việc ở đây à? Có được cho ăn uống đàng hoàng không?\"\n\n\"Ừ. Than cốc gửi thẳng từ Mỹ ấy nhé, ngày nào cũng có đầy luôn. Con sẽ sống ở đây mãi. Mọi người ai cũng tốt bụng cả~, làm con thấy tinh thần rực cháy hừng hực luôn.\"\n\nNói vậy xong, Sekitan ưỡn ngực lên.\n\nCảm giác hơi bắt bẻ câu chữ một chút, nhưng tôi bắt đầu thấy hơi bất an."
+      "jp_text": "セキタンは熱々の融解金属が流れる樋の中から立ち上がろうとしたが、人型になっている事を思い出ししょぼんと座り込んだ。\n\nうーん、人型になっても可愛い。\n\nでも顔がアレだとなんかちょっと……なんかだな。\n\n無論、セキタンはどんな姿になっても可愛い可愛い大利家の一員だ。しかしヒヨリ似のモクタンと違い、見知らぬ顔立ちに変わってしまった。今度耐熱性の高い仮面を作って送ろう。仮面を被ってもらえれば思いっきりヨシヨシしてやれるはず。\n\n「お前はここで働いてるのか。ご飯ちゃんと貰ってるか？」",
+      "vi_text": "\"A~. Oori đang nói chuyện kìa. Nhớ quá đi~. Này, Oori, đánh bóng vảy nữa đi? ...À, không còn vảy nữa rồi.\"\n\nSekitan định đứng dậy từ trong máng dẫn kim loại nóng chảy sôi sục, nhưng sực nhớ ra mình đã thành dạng người nên lại buồn bã ngồi xuống.\n\nỪm, biến thành dạng người rồi vẫn đáng yêu thật.\n\nNhưng khuôn mặt đó thì có chút... sao sao ấy nhỉ.\n\nDĩ nhiên, dù mang hình dáng nào thì Sekitan vẫn là thành viên cực kỳ đáng yêu của nhà Oori. Thế nhưng khác với Mokutan giống Hiyori, con bé lại đổi sang một khuôn mặt xa lạ. Lần tới phải làm một chiếc mặt nạ chịu nhiệt cao gửi cho con bé mới được. Chỉ cần con bé đeo mặt nạ vào là tôi có thể tha hồ xoa đầu chiều chuộng rồi."
     },
     {
       "block_id": 24,
-      "vi_start_line": 235,
-      "vi_end_line": 243,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
       "vi_paragraph_start_lines": [
+        229,
+        231,
+        233,
         235,
-        237,
-        239,
-        241,
-        243
+        237
       ],
-      "jp_text": "メラメラする？　それ、継火のムラムラみたいなやつではないんだよな？\n\nママの悪い性癖受け継いで放火ックスに走ったりしないよな？\n\n朝起きたらこの工場が全焼して100匹ぐらい火蜥蜴が生まれてるとかないよな？\n\n俺と同じ事を考えたらしく、ヒヨリがひそひそ耳打ちしてくる。\n\n「大丈夫だ、大利。基本的に超越者に孫世代は生まれない」",
-      "vi_text": "Hừng hực á? Cái đó không phải kiểu rạo rực giống của Kế Hỏa đâu nhỉ?\n\nCon bé không thừa hưởng sở thích xấu xa của mẹ rồi lao vào mây mưa phóng hỏa đâu đấy chứ?\n\nKhông có chuyện sáng ngủ dậy thấy nhà máy này cháy rụi rồi có tầm 100 con kỳ giông lửa mới chào đời đâu nhỉ?\n\nCó vẻ cũng đang nghĩ giống tôi, Hiyori ghé tai thì thầm.\n\n\"Không sao đâu, Oori. Về cơ bản, người siêu việt không sinh được đời cháu.\""
+      "jp_text": "「うん。アメリカ直送のねぇ、コークスねぇ、毎日いっぱい。私、ここずっと住む。みんな優しーし、やる気メラメラする」\n\nそう言って、セキタンは胸を張った。\n\n言葉尻をとらえた感があるが、少し不安になる。\n\nメラメラする？　それ、継火のムラムラみたいなやつではないんだよな？\n\nママの悪い性癖受け継いで放火ックスに走ったりしないよな？",
+      "vi_text": "\"Nhóc đang làm việc ở đây à? Có được cho ăn uống đàng hoàng không?\"\n\n\"Có. Than đá gửi thẳng từ Mỹ ấy nhé, ngày nào cũng có đầy luôn. Em sẽ sống ở đây mãi. Mọi người ai cũng tốt bụng cả~, em cũng thấy hừng hực nhiệt huyết.\"\n\nNói vậy xong, Sekitan ưỡn ngực lên.\n\nTôi có cảm giác mình đang bắt bẻ cách dùng từ của cô bé, nhưng vẫn hơi thấy bất an.\n\nHừng hực à? Cái đó không phải kiểu rạo rực giống của Kế Hỏa đâu nhỉ?"
     },
     {
       "block_id": 25,
-      "vi_start_line": 245,
-      "vi_end_line": 253,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
       "vi_paragraph_start_lines": [
+        239,
+        241,
+        243,
         245,
-        247,
-        249,
-        251,
-        253
+        247
       ],
-      "jp_text": "「え。そうなのか？」\n\n「遺伝学的雑種というやつだ。私もそんなに詳しいわけではないが、ほら、馬とロバの間に生まれるラバという奴がいるだろう？　ラバは生殖能力を持たない。変異学科の見解によればそれと同じ原理らしい」\n\n「ふーん……？」\n\n別々の種族の間に生まれた子供は遺伝的にバグってるから、遺伝子が密接に関係する繁殖はバグのせいでＮＧって事か。たぶん。\n\n「じゃ鉄井さんが言ってた魔人ってのは超越者の子供って意味か」",
-      "vi_text": "\"Hả. Thật vậy sao?\"\n\n\"Gọi là con lai di truyền đấy. Tôi cũng không rành lắm, nhưng anh biết con la sinh ra giữa ngựa và lừa đúng không? Con la không có khả năng sinh sản. Theo nhận định của Khoa Biến dị thì đây cũng hoạt động theo nguyên lý tương tự.\"\n\n\"Ồ...?\"\n\nNghĩa là đứa con sinh ra giữa hai chủng tộc khác nhau bị lỗi về mặt di truyền, nên chuyện sinh sản liên quan mật thiết tới gen cũng vì lỗi đó mà không thực hiện được à? Chắc vậy.\n\n\"Vậy ma nhân mà Tetsui-san nhắc tới là chỉ con của người siêu việt à?\""
+      "jp_text": "朝起きたらこの工場が全焼して100匹ぐらい火蜥蜴が生まれてるとかないよな？\n\n俺と同じ事を考えたらしく、ヒヨリがひそひそ耳打ちしてくる。\n\n「大丈夫だ、大利。基本的に超越者に孫世代は生まれない」\n\n「え。そうなのか？」\n\n「遺伝学的雑種というやつだ。私もそんなに詳しいわけではないが、ほら、馬とロバの間に生まれるラバという奴がいるだろう？　ラバは生殖能力を持たない。変異学科の見解によればそれと同じ原理らしい」",
+      "vi_text": "Con bé không thừa hưởng sở thích xấu xa của mẹ rồi lao vào mây mưa phóng hỏa đâu đấy chứ?\n\nKhông có chuyện sáng ngủ dậy thấy nhà máy này cháy rụi rồi có tầm 100 con kỳ giông lửa mới chào đời đâu nhỉ?\n\nCó vẻ cũng đang nghĩ giống tôi, Hiyori ghé tai thì thầm.\n\n\"Không sao đâu, Oori. Về cơ bản, người siêu việt không sinh được đời cháu.\"\n\n\"Hả. Thật vậy sao?\""
     },
     {
       "block_id": 26,
-      "vi_start_line": 255,
-      "vi_end_line": 263,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
       "vi_paragraph_start_lines": [
+        249,
+        251,
+        253,
         255,
-        257,
-        259,
-        261,
-        263
+        257
       ],
-      "jp_text": "「あー、大体？　魔人は、魔力コントロールができて、生まれつきグレムリンを持っていて、人間の血統の流れを汲む者……だったかな。定義的には」\n\n「オーリ、ご用事なあに？　お散歩？　日向ぼっこ？」\n\nのんびり屋のセキタンは80年経って羽化してもマイペースで、俺の劇的蘇生を気にした様子がない。なんなら昨日会ったばかりなのではないかというぐらい普通に接してくる。\n\n顔色はいいし、ストレスを受けている様子でもない。独り立ちして上手くやっているなら、それが幸せなのだろう。\n\nうむ、セキタンにはここで達者で暮らして欲しい。",
-      "vi_text": "\"À, đại khái là vậy? Theo định nghĩa thì ma nhân là những người có thể kiểm soát ma lực, bẩm sinh đã mang Gremlin và mang dòng máu con người... hình như thế.\"\n\n\"Oori, đến có việc gì thế? Đi dạo à? Hay phơi nắng?\"\n\nSekitan tính tình thong thả, dù qua 80 năm và đã lột xác vẫn giữ nguyên nhịp sống của mình, không hề để tâm đến màn hồi sinh kịch tính của tôi. Thậm chí con bé còn cư xử bình thường đến mức cứ như hai đứa mới gặp nhau hôm qua vậy.\n\nSắc mặt con bé rất tốt, cũng không có vẻ gì là bị áp lực. Nếu đã tự lập và sống ổn thế này thì hẳn đó là hạnh phúc rồi.\n\nỪm, mong là Sekitan cứ sống khỏe mạnh ở đây."
+      "jp_text": "「ふーん……？」\n\n別々の種族の間に生まれた子供は遺伝的にバグってるから、遺伝子が密接に関係する繁殖はバグのせいでＮＧって事か。たぶん。\n\n「じゃ鉄井さんが言ってた魔人ってのは超越者の子供って意味か」\n\n「あー、大体？　魔人は、魔力コントロールができて、生まれつきグレムリンを持っていて、人間の血統の流れを汲む者……だったかな。定義的には」\n\n「オーリ、ご用事なあに？　お散歩？　日向ぼっこ？」",
+      "vi_text": "\"Gọi là con lai di truyền đấy. Tôi cũng không rành lắm, nhưng anh biết con la sinh ra giữa ngựa và lừa đúng không? Con la không có khả năng sinh sản. Theo nhận định của Khoa Biến dị thì nguyên lý hoạt động cũng tương tự như vậy.\"\n\n\"Ồ...?\"\n\nNghĩa là đứa con sinh ra giữa hai chủng tộc khác nhau sẽ có những lỗi về mặt di truyền, nên chuyện sinh sản liên quan mật thiết tới gen cũng vì lỗi đó mà không thực hiện được à? Chắc vậy.\n\n\"Vậy ma nhân mà Tetsui-san nhắc tới nghĩa là con của người siêu việt à?\"\n\n\"À, đại khái là vậy? Theo định nghĩa thì ma nhân là những người có thể kiểm soát ma lực, bẩm sinh đã mang Gremlin và mang dòng máu con người... hình như thế.\""
     },
     {
       "block_id": 27,
-      "vi_start_line": 265,
-      "vi_end_line": 273,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
       "vi_paragraph_start_lines": [
+        259,
+        261,
+        263,
         265,
-        267,
-        269,
-        271,
-        273
+        267
       ],
-      "jp_text": "「用件の一つはお前に会う事だ。もう一つなんだが、実は継火の魔女を探している。知らないか？　お前のミニサイズみたいな、これぐらいの奴なんだが」\n\n俺がダメ元で用件を言うと、セキタンはあっさり頷いた。\n\n「知ってる」\n\nそしてセキタンは溶けた金属の川に手を突っ込み、小さな火の妖精を引っ張り出した。\n\nジタバタ暴れる継火の魔女は、首根っこをセキタンに掴まれて恐れおののき、こめかみに青筋を立てるヒヨリを見て逃げ出そうとする。",
-      "vi_text": "\"Một việc là đến gặp nhóc. Còn việc nữa là thật ra ta đang tìm Kế Hỏa Phù Thủy. Nhóc có biết không? Một người giống phiên bản thu nhỏ của nhóc, cỡ chừng này này.\"\n\nTôi cứ thử nói ra mục đích xem sao, không ngờ Sekitan lại dễ dàng gật đầu.\n\n\"Biết chứ.\"\n\nRồi Sekitan thọc tay vào dòng kim loại nóng chảy, lôi ra một bé tiểu tiên lửa nhỏ xíu.\n\nKế Hỏa Phù Thủy vùng vẫy loạn xạ, bị Sekitan tóm gáy nên sợ hãi run rẩy, vừa thấy Hiyori đang nổi gân xanh trên thái dương liền định bỏ chạy."
+      "jp_text": "のんびり屋のセキタンは80年経って羽化してもマイペースで、俺の劇的蘇生を気にした様子がない。なんなら昨日会ったばかりなのではないかというぐらい普通に接してくる。\n\n顔色はいいし、ストレスを受けている様子でもない。独り立ちして上手くやっているなら、それが幸せなのだろう。\n\nうむ、セキタンにはここで達者で暮らして欲しい。\n\n「用件の一つはお前に会う事だ。もう一つなんだが、実は継火の魔女を探している。知らないか？　お前のミニサイズみたいな、これぐらいの奴なんだが」\n\n俺がダメ元で用件を言うと、セキタンはあっさり頷いた。",
+      "vi_text": "\"Oori, đến có việc gì thế? Đi dạo à? Hay phơi nắng?\"\n\nSekitan tính tình thong thả, dù qua 80 năm và đã lột xác vẫn giữ nguyên nhịp sống của mình, không hề để tâm đến màn hồi sinh kịch tính của tôi. Thậm chí con bé còn cư xử bình thường đến mức cứ như chúng tôi mới gặp nhau hôm qua vậy.\n\nSắc mặt con bé rất tốt, cũng không có vẻ gì là bị áp lực. Nếu đã tự lập và sống ổn thế này thì hẳn đó là hạnh phúc rồi.\n\nỪm, mong là Sekitan cứ sống khỏe mạnh ở đây.\n\n\"Một việc là đến gặp nhóc. Còn một việc nữa, thật ra ta đang tìm Kế Hỏa Phù Thủy. Nhóc có biết không? Một người giống phiên bản thu nhỏ của nhóc, cỡ chừng này này.\""
     },
     {
       "block_id": 28,
-      "vi_start_line": 275,
-      "vi_end_line": 283,
+      "vi_start_line": 269,
+      "vi_end_line": 277,
       "vi_paragraph_start_lines": [
+        269,
+        271,
+        273,
         275,
-        277,
-        279,
-        281,
-        283
+        277
       ],
-      "jp_text": "出たな、変態！　そんなところに潜んでいたならそりゃ見つからないわけだ。\n\n「ちょっ、ナイショだって言ったじゃないですか！」\n\n「言った。でも、オーリが探してるーて言った。はい、あげる」\n\n「やだやだ、いやあーっ！」\n\n軽く投げられた火妖精を、ヒヨリは無詠唱で出した氷の鎖でぐるぐる巻きにして確保した。",
-      "vi_text": "Lộ mặt rồi nhé, đồ biến thái! Trốn ở chỗ như thế thì bảo sao không tìm thấy.\n\n\"Khoan đã, đã bảo là giữ bí mật rồi mà!\"\n\n\"Bảo rồi. Nhưng mà Oori nói đang tìm mà~. Này, cho đấy.\"\n\n\"Không chịu, không chịu đâu, không muốnnn!\"\n\nKhi bé tiên lửa bị ném nhẹ sang, Hiyori liền dùng dây xích băng tạo ra bằng ma pháp vô niệm trói chặt vòng quanh để bắt gọn."
+      "jp_text": "「知ってる」\n\nそしてセキタンは溶けた金属の川に手を突っ込み、小さな火の妖精を引っ張り出した。\n\nジタバタ暴れる継火の魔女は、首根っこをセキタンに掴まれて恐れおののき、こめかみに青筋を立てるヒヨリを見て逃げ出そうとする。\n\n出たな、変態！　そんなところに潜んでいたならそりゃ見つからないわけだ。\n\n「ちょっ、ナイショだって言ったじゃないですか！」",
+      "vi_text": "Tôi cứ thử nói ra mục đích xem sao, không ngờ Sekitan lại dễ dàng gật đầu.\n\n\"Biết chứ.\"\n\nRồi Sekitan thọc tay vào dòng kim loại nóng chảy, lôi ra một bé tiểu tiên lửa nhỏ xíu.\n\nKế Hỏa Phù Thủy vùng vẫy loạn xạ, bị Sekitan tóm gáy nên sợ hãi run rẩy, vừa thấy Hiyori đang nổi gân xanh trên thái dương liền định bỏ chạy.\n\nRa rồi, đồ biến thái! Thì ra cô trốn ở chỗ này. Bảo sao không tìm thấy!"
     },
     {
       "block_id": 29,
-      "vi_start_line": 285,
-      "vi_end_line": 293,
+      "vi_start_line": 279,
+      "vi_end_line": 287,
       "vi_paragraph_start_lines": [
+        279,
+        281,
+        283,
         285,
-        287,
-        289,
-        291,
-        293
+        287
       ],
-      "jp_text": "もともと弱って低熱になっているせいもあり、氷の鎖は溶けないし壊れない。継火はすぐに諦め顔で大人しくなった。\n\n本人は知らない事とはいえ、子供の前で親の修羅場を繰り広げるわけにはいかない。俺はヒヨリに外に出ようと合図したのだが、ヒヨリは立ち去る前に振り返った。\n\n「あー、セキタン？」\n\n「なーに？」\n\n「コイツから何か聞いたか？」",
-      "vi_text": "Một phần cũng vì đang suy yếu và nhiệt lượng thấp nên dây xích băng không bị tan chảy hay đứt gãy. Kế Hỏa lập tức tỏ vẻ cam chịu rồi nằm im thin thít.\n\nDù bản thân con bé không biết chuyện, chúng tôi cũng không thể bày ra cảnh hỗn loạn của phụ huynh trước mặt trẻ con được. Tôi ra hiệu cho Hiyori đi ra ngoài, nhưng trước lúc rời đi, cô ấy lại ngoảnh đầu nhìn lại.\n\n\"À, Sekitan này?\"\n\n\"Gì thế~?\"\n\n\"Có nghe cô ta nói gì không?\""
+      "jp_text": "「言った。でも、オーリが探してるーて言った。はい、あげる」\n\n「やだやだ、いやあーっ！」\n\n軽く投げられた火妖精を、ヒヨリは無詠唱で出した氷の鎖でぐるぐる巻きにして確保した。\n\nもともと弱って低熱になっているせいもあり、氷の鎖は溶けないし壊れない。継火はすぐに諦め顔で大人しくなった。",
+      "vi_text": "\"Khoan đã, đã bảo là giữ bí mật rồi mà!\"\n\n\"Bảo rồi. Nhưng mà Oori nói đang tìm mà~. Này, cho đấy.\"\n\n\"Không chịu, không chịu đâu, không muốnnn!\"\n\nKhi bé tiên lửa bị ném nhẹ sang, Hiyori liền dùng dây xích băng tạo ra bằng ma pháp vô niệm trói chặt vòng quanh để bắt giữ.\n\nVì Kế Hỏa đang suy yếu và nhiệt lượng thấp nên dây xích băng không bị tan chảy hay đứt gãy. Kế Hỏa nhanh chóng từ bỏ ý định chống cự và ngoan ngoãn nằm im."
     },
     {
       "block_id": 30,
-      "vi_start_line": 295,
-      "vi_end_line": 303,
+      "vi_start_line": 289,
+      "vi_end_line": 297,
       "vi_paragraph_start_lines": [
+        289,
+        291,
+        293,
         295,
-        297,
-        299,
-        301,
-        303
+        297
       ],
-      "jp_text": "「んー、急にごめんねーて言われた。私、分かんないけどいいよー答えたよ。それからねぇ、何かして欲しい事あるかー聞かれたから、一緒にお風呂しよーよ、した。それでね、ちっこいの、ココいるのナイショね、言ってかくれんぼしたよ」\n\n「……そうか。セキタンは偉いな」\n\n「うん。私エラい。ほんとは私の名前、セキタン・エライゾ。これナイショね」\n\n「やっべ……」\n\n変な覚え方してるぅ！　「セキタン、偉いぞ～」って言いまくってたせいだ。フルネームだと思っちゃってるよ。",
-      "vi_text": "\"Ừm~, tự dưng cô ấy bảo xin lỗi nhé. Con không hiểu lắm nhưng vẫn bảo không sao đâu. Sau đó nhé, cô ấy hỏi con có muốn làm gì không, nên con rủ đi tắm chung đi, thế là tắm chung. Rồi nhé, bé tí hon đó bảo giữ bí mật chuyện ở đây nhé, rồi chơi trốn tìm đấy.\"\n\n\"...Ra vậy. Sekitan giỏi lắm.\"\n\n\"Ừ. Con giỏi mà. Thật ra tên của con là Sekitan Giỏi Lắm. Chuyện này giữ bí mật nhé.\"\n\n\"Chết dở...\"\n\nNhớ sai kiểu gì thế này! Tại tôi cứ nói \"Sekitan, giỏi lắm~\" suốt ngày đấy mà. Con bé tưởng đó là họ tên đầy đủ mất rồi."
+      "jp_text": "本人は知らない事とはいえ、子供の前で親の修羅場を繰り広げるわけにはいかない。俺はヒヨリに外に出ようと合図したのだが、ヒヨリは立ち去る前に振り返った。\n\n「あー、セキタン？」\n\n「なーに？」\n\n「コイツから何か聞いたか？」\n\n「んー、急にごめんねーて言われた。私、分かんないけどいいよー答えたよ。それからねぇ、何かして欲しい事あるかー聞かれたから、一緒にお風呂しよーよ、した。それでね、ちっこいの、ココいるのナイショね、言ってかくれんぼしたよ」",
+      "vi_text": "Dù bản thân con bé không biết chuyện, chúng tôi cũng không thể bày ra cảnh hỗn loạn của phụ huynh trước mặt trẻ con được. Tôi ra hiệu cho Hiyori đi ra ngoài, nhưng trước lúc rời đi, cô ấy lại ngoảnh đầu nhìn lại.\n\n\"À, Sekitan này?\"\n\n\"Gì thế~?\"\n\n\"Có nghe cô ta nói gì không?\"\n\n\"Ừm~, tự dưng cô ấy bảo xin lỗi nhé. Em không hiểu lắm nhưng vẫn bảo không sao đâu. Sau đó nhé, cô ấy hỏi em có muốn làm gì không, nên em rủ đi tắm chung đi, thế là tắm chung. Rồi nhé, bé tí hon bảo đừng nói cho ai biết là mình ở đây, rồi rủ em chơi trốn tìm.\""
     },
     {
       "block_id": 31,
-      "vi_start_line": 305,
-      "vi_end_line": 313,
+      "vi_start_line": 299,
+      "vi_end_line": 307,
       "vi_paragraph_start_lines": [
+        299,
+        301,
+        303,
         305,
-        307,
-        309,
-        311,
-        313
+        307
       ],
-      "jp_text": "本人が誇らしげなので訂正するのも忍びなく、俺は口をつぐみ手を振って別れた。\n\n帰路は殊勝なもので、氷の鎖でぐるぐる巻きにされた継火は大人しかった。郷土の偉人を鎖で縛り歩かせて連行する羞恥プレイは品川区民の心臓に悪かろうという事で慈悲をかけられ、ヒヨリは例の深淵金アビスゴールドを変形させて作った箱に継火を入れ、秘密裏に火継邸に戻った。\n\n変態御先祖様が無事戻ったのを知った当代火継の魔女はこの数時間で一気にやつれていて、どうやら騒ぎが品川区全域に広まらずに済みそうだと分かり心底ホッとした様子だった。\n\n醜聞を爆発させた継火を庇う気力も無いらしく、屋敷の書斎を自由に使って良いという許可だけだし、自分は椅子に座り込みぐったりとした。\n\nお、お疲れさんです。すみませんね、なんか修羅場の飛び火ですっごい騒動起こしちゃって。",
-      "vi_text": "Thấy con bé đang rất tự hào nên tôi cũng không nỡ đính chính, đành ngậm miệng lại rồi vẫy tay tạm biệt.\n\nTrên đường về, Kế Hỏa bị dây xích băng trói chặt trông khá ngoan ngoãn, không hề làm loạn. Nghĩ cảnh trói vị vĩ nhân địa phương bằng dây xích rồi dắt đi diễu phố đầy xấu hổ thế kia chắc không tốt cho tim mạch của cư dân quận Shinagawa nên Hiyori cũng rủ lòng thương, biến khối Abyss Gold hôm trước thành một chiếc hộp nhốt Kế Hỏa vào trong rồi bí mật quay lại dinh thự Truyền Hỏa.\n\nTruyền Hỏa Phù Thủy đương nhiệm chỉ sau vài tiếng đã tiều tụy hẳn đi. Khi biết vị tổ tiên biến thái đã trở về bình an và vụ ồn ào có vẻ không bị lan ra khắp quận Shinagawa, cô ấy trông nhẹ nhõm thật sự.\n\nCó vẻ cũng không còn sức lực đâu mà bênh vực Kế Hỏa sau vụ bê bối ầm ĩ vừa rồi, cô ấy chỉ cho phép chúng tôi tự do sử dụng phòng làm việc trong dinh thự rồi tự mình ngồi phịch xuống ghế, rũ rượi cả người.\n\nC-cô vất vả rồi. Xin lỗi nhé, tự dưng vụ hỗn loạn của chúng tôi lại vạ lây gây ra chuyện ầm ĩ thế này."
+      "jp_text": "「……そうか。セキタンは偉いな」\n\n「うん。私エラい。ほんとは私の名前、セキタン・エライゾ。これナイショね」\n\n「やっべ……」\n\n変な覚え方してるぅ！　「セキタン、偉いぞ～」って言いまくってたせいだ。フルネームだと思っちゃってるよ。\n\n本人が誇らしげなので訂正するのも忍びなく、俺は口をつぐみ手を振って別れた。",
+      "vi_text": "\"...Ra vậy. Sekitan giỏi lắm.\"\n\n\"Ừ. Em giỏi mà. Thật ra tên của em là Sekitan Giỏi Lắm. Giữ bí mật nhé.\"\n\n\"Chết dở...\"\n\nHiểu nhầm kiểu gì thế này! Tại tôi cứ nói \"Sekitan, giỏi lắm~\" suốt ngày đấy mà. Con bé tưởng đó là họ tên đầy đủ mất rồi.\n\nThấy con bé đang rất tự hào nên tôi cũng không nỡ đính chính, đành ngậm miệng lại rồi vẫy tay tạm biệt."
     },
     {
       "block_id": 32,
-      "vi_start_line": 315,
-      "vi_end_line": 323,
+      "vi_start_line": 309,
+      "vi_end_line": 317,
       "vi_paragraph_start_lines": [
+        309,
+        311,
+        313,
         315,
-        317,
-        319,
-        321,
-        323
+        317
       ],
-      "jp_text": "気遣いをありがたく受け取り、俺達は書斎を借り、しっかりカーテンとドアを閉め裁判を開始した。\n\n被告人、継火の魔女。何か申し開きはあるか？\n\n箱から出され椅子にちょこんと置かれた継火の魔女は、しなしなになってヒヨリに謝った。\n\n「ごめんなさい、青ちゃんさん。頭がカーッてなって酷い事を……」\n\n「…………」",
-      "vi_text": "Cảm kích đón nhận sự chu đáo ấy, chúng tôi mượn phòng làm việc, kéo kín rèm và đóng chặt cửa rồi bắt đầu phiên tòa.\n\nBị cáo Kế Hỏa Phù Thủy. Có lời nào để bào chữa không?\n\nĐược lấy ra khỏi hộp rồi đặt gọn lên ghế, Kế Hỏa Phù Thủy ỉu xìu rũ xuống, lên tiếng xin lỗi Hiyori.\n\n\"Em xin lỗi, chị Ao-chan-san. Đầu óc em nóng bừng lên nên đã nói những lời quá đáng...\"\n\n\"......\""
+      "jp_text": "帰路は殊勝なもので、氷の鎖でぐるぐる巻きにされた継火は大人しかった。郷土の偉人を鎖で縛り歩かせて連行する羞恥プレイは品川区民の心臓に悪かろうという事で慈悲をかけられ、ヒヨリは例の深淵金アビスゴールドを変形させて作った箱に継火を入れ、秘密裏に火継邸に戻った。\n\n変態御先祖様が無事戻ったのを知った当代火継の魔女はこの数時間で一気にやつれていて、どうやら騒ぎが品川区全域に広まらずに済みそうだと分かり心底ホッとした様子だった。\n\n醜聞を爆発させた継火を庇う気力も無いらしく、屋敷の書斎を自由に使って良いという許可だけだし、自分は椅子に座り込みぐったりとした。\n\nお、お疲れさんです。すみませんね、なんか修羅場の飛び火ですっごい騒動起こしちゃって。\n\n気遣いをありがたく受け取り、俺達は書斎を借り、しっかりカーテンとドアを閉め裁判を開始した。",
+      "vi_text": "Trên đường về, Kế Hỏa bị dây xích băng trói chặt trông khá ngoan ngoãn, không hề làm loạn. Nghĩ rằng việc trói một vĩ nhân của quê hương bằng dây xích rồi dắt đi diễu phố đầy xấu hổ thế kia sẽ gây tổn hại đến trái tim của người dân quận Shinagawa, nên Hiyori cũng rủ lòng thương, biến khối Abyss Gold hôm trước thành một chiếc hộp nhốt Kế Hỏa vào trong rồi bí mật quay lại dinh thự Truyền Hỏa.\n\nTruyền Hỏa Phù Thủy đương nhiệm chỉ sau vài tiếng đã tiều tụy hẳn đi. Khi biết vị tổ tiên biến thái đã trở về bình an và vụ ồn ào có vẻ không bị lan ra khắp quận Shinagawa, cô ấy trông nhẹ nhõm hẳn ra.\n\nCó vẻ cũng không còn sức lực đâu mà bênh vực Kế Hỏa sau vụ bê bối ầm ĩ vừa rồi, cô ấy chỉ cho phép chúng tôi tự do sử dụng phòng làm việc trong dinh thự rồi tự mình ngồi phịch xuống ghế, kiệt quệ hoàn toàn.\n\nC-cô vất vả rồi. Xin lỗi nhé, tự dưng vụ hỗn loạn của chúng tôi lại gây ra chuyện ầm ĩ thế này.\n\nCảm kích đón nhận sự chu đáo ấy, chúng tôi mượn phòng làm việc, kéo kín rèm và đóng chặt cửa rồi bắt đầu phiên tòa."
     },
     {
       "block_id": 33,
-      "vi_start_line": 325,
-      "vi_end_line": 333,
+      "vi_start_line": 319,
+      "vi_end_line": 327,
       "vi_paragraph_start_lines": [
+        319,
+        321,
+        323,
         325,
-        327,
-        329,
-        331,
-        333
+        327
       ],
-      "jp_text": "「もう消えます。消えてしまいたいです。青ちゃんさんに嫌われたら、私もう生きていけない……」\n\n「…………」\n\n「青ちゃんさんの、しっ、しっ、幸せを……うううっ、祈っています……職人さんも、ぐぅううう、お幸せに……うぇ、えええええん……！」\n\n泣いちゃったよ。\n\nヒヨリと俺が付き合ってるの、だいぶ不満そうだな？　相当無理して言葉を絞り出した感がある。",
-      "vi_text": "\"Em sẽ biến mất đây. Em chỉ muốn biến mất luôn cho xong. Nếu bị chị Ao-chan-san ghét, em không thể sống tiếp được nữa...\"\n\n\"......\"\n\n\"Em cầu chúc, h-h-hạnh phúc cho chị Ao-chan-san... ưưư... Anh thợ cũng, hứccc, hãy hạnh phúc nhé... hu, huuuuuu...!\"\n\nKhóc mất tiêu rồi.\n\nXem ra cô ấy bất mãn chuyện tôi với Hiyori hẹn hò lắm đấy nhỉ? Có cảm giác phải gồng mình lắm mới rặn ra được câu vừa rồi."
+      "jp_text": "被告人、継火の魔女。何か申し開きはあるか？\n\n箱から出され椅子にちょこんと置かれた継火の魔女は、しなしなになってヒヨリに謝った。\n\n「ごめんなさい、青ちゃんさん。頭がカーッてなって酷い事を……」\n\n「…………」\n\n「もう消えます。消えてしまいたいです。青ちゃんさんに嫌われたら、私もう生きていけない……」",
+      "vi_text": "Bị cáo Kế Hỏa Phù Thủy. Có lời nào để bào chữa không?\n\nĐược lấy ra khỏi hộp rồi đặt gọn lên ghế, Kế Hỏa Phù Thủy ủ rũ rũ xuống, lên tiếng xin lỗi Hiyori.\n\n\"Em xin lỗi, Ao-chan-san. Lúc đó đầu óc em nóng bừng lên nên đã nói những lời quá đáng...\"\n\n\"......\"\n\n\"Em sẽ biến mất đây. Em chỉ muốn biến mất thôi.. Nếu bị Ao-chan-san ghét, em không thể sống tiếp được nữa...\""
     },
     {
       "block_id": 34,
-      "vi_start_line": 335,
-      "vi_end_line": 343,
+      "vi_start_line": 329,
+      "vi_end_line": 337,
       "vi_paragraph_start_lines": [
+        329,
+        331,
+        333,
         335,
-        337,
-        339,
-        341,
-        343
+        337
       ],
-      "jp_text": "俺はまあ、許してもいい。火蜥蜴たちとの暮らしはなんやかや楽しかった。可愛いマジカルペットと過ごす経験は得難いものだった。\n\nしかし俺は許してもヒヨリが許すかな？　問題はそこだ。\n\n地獄の沙汰もヒヨリ次第。\n\n俺が裁判長の顔色を窺うと、裁判長は長い長い溜息を吐き、懐から小瓶を出し、中身を無抵抗の継火に飲ませた。\n\n途端にしおしおと縮んで風前の灯になっていた継火の火勢が強まり、あやふやだった輪郭がハッキリし、温風がぶわりと書斎に吹き荒れる。",
-      "vi_text": "Về phần tôi thì tha thứ cũng được. Cuộc sống cùng đám kỳ giông lửa dù sao cũng rất vui. Trải nghiệm chung sống với những thú cưng ma pháp đáng yêu như thế là điều hiếm có khó tìm.\n\nNhưng tôi có tha thứ thì liệu Hiyori có tha thứ không? Vấn đề nằm ở chỗ đó.\n\nPhán quyết địa ngục cũng tùy vào Hiyori.\n\nKhi tôi dò xét sắc mặt vị chánh án, vị chánh án liền thở ra một hơi thật dài, rút chiếc lọ nhỏ từ trong áo ra rồi đổ thứ bên trong cho Kế Hỏa đang không hề phản kháng uống.\n\nNgay lập tức, ngọn lửa đang teo tóp yếu ớt như đèn trước gió của Kế Hỏa liền bùng mạnh trở lại, đường nét từng mập mờ trở nên rõ ràng, còn luồng gió ấm thì thổi ào khắp phòng làm việc."
+      "jp_text": "「…………」\n\n「青ちゃんさんの、しっ、しっ、幸せを……うううっ、祈っています……職人さんも、ぐぅううう、お幸せに……うぇ、えええええん……！」\n\n泣いちゃったよ。\n\nヒヨリと俺が付き合ってるの、だいぶ不満そうだな？　相当無理して言葉を絞り出した感がある。\n\n俺はまあ、許してもいい。火蜥蜴たちとの暮らしはなんやかや楽しかった。可愛いマジカルペットと過ごす経験は得難いものだった。",
+      "vi_text": "\"......\"\n\n\"Em cầu chúc, h-h-hạnh phúc cho chị Ao-chan-san... ưưư... Anh thợ cũng, hứccc, hãy hạnh phúc nhé... hu, huuuuuu...!\"\n\nKhóc mất tiêu rồi.\n\nXem ra cô ấy khá bất mãn với chuyện tôi và Hiyori đang hẹn hò nhỉ? Có cảm giác phải gồng mình lắm mới rặn ra được câu vừa rồi.\n\nVề phần tôi thì tha thứ cũng được. Cuộc sống cùng đám kỳ giông lửa dù sao cũng rất vui. Trải nghiệm chung sống với những thú cưng ma pháp đáng yêu như thế thật khó có được."
     },
     {
       "block_id": 35,
-      "vi_start_line": 345,
-      "vi_end_line": 353,
+      "vi_start_line": 339,
+      "vi_end_line": 347,
       "vi_paragraph_start_lines": [
+        339,
+        341,
+        343,
         345,
-        347,
-        349,
-        351,
-        353
+        347
       ],
-      "jp_text": "継火の魔女は驚いてヒヨリを見上げた。\n\n「あ、青ちゃんさん！？」\n\n「お前はセキタンに自分が親だと言わなかった。子の重荷になる真実を自己満足で告げる事をせず、ただ、気遣った。お前には理性が無い時があるが、ほとんどの場合は、理性的で、思いやり深い」\n\n「青ちゃんさん……！」\n\n「生きて償え。これからは娘たちのために生きるんだな」",
-      "vi_text": "Kế Hỏa Phù Thủy ngạc nhiên ngước nhìn Hiyori.\n\n\"C-chị Ao-chan-san!?\"\n\n\"Cô đã không nói với Sekitan rằng mình là mẹ của con bé. Cô không vì thỏa mãn bản thân mà nói ra sự thật sẽ trở thành gánh nặng cho con, chỉ lặng lẽ quan tâm nó. Đôi lúc cô đúng là mất lý trí thật, nhưng phần lớn thời gian cô vẫn là người lý trí và biết nghĩ cho người khác.\"\n\n\"Chị Ao-chan-san...!\"\n\n\"Hãy sống để chuộc lỗi. Từ giờ trở đi, hãy sống vì các con gái của cô đi.\""
+      "jp_text": "しかし俺は許してもヒヨリが許すかな？　問題はそこだ。\n\n地獄の沙汰もヒヨリ次第。\n\n俺が裁判長の顔色を窺うと、裁判長は長い長い溜息を吐き、懐から小瓶を出し、中身を無抵抗の継火に飲ませた。\n\n途端にしおしおと縮んで風前の灯になっていた継火の火勢が強まり、あやふやだった輪郭がハッキリし、温風がぶわりと書斎に吹き荒れる。\n\n継火の魔女は驚いてヒヨリを見上げた。",
+      "vi_text": "Nhưng tôi có tha thứ thì liệu Hiyori có tha thứ không? Vấn đề nằm ở chỗ đó.\n\nPhán quyết địa ngục tùy thuộc vào Hiyori.\n\nKhi tôi dò xét sắc mặt vị thẩm phán, cô ấy liền thở ra một hơi thật dài, rút chiếc lọ nhỏ từ trong áo ra cho Kế Hỏa đang không hề phản kháng uống thứ bên trong.\n\nNgay lập tức, ngọn lửa yếu ớt như đèn trước gió của Kế Hỏa liền bùng mạnh trở lại, đường nét từng mập mờ trở nên rõ ràng, còn luồng gió ấm thì lan tỏa khắp phòng làm việc.\n\nKế Hỏa Phù Thủy ngạc nhiên ngước nhìn Hiyori."
     },
     {
       "block_id": 36,
-      "vi_start_line": 355,
-      "vi_end_line": 363,
+      "vi_start_line": 349,
+      "vi_end_line": 357,
       "vi_paragraph_start_lines": [
+        349,
+        351,
+        353,
         355,
-        357,
-        359,
-        361,
-        363
+        357
       ],
-      "jp_text": "継火の魔女は今度は感激の涙を流し始めた。\n\nうーん。\n\n感動的な雰囲気だけど一個いいか？\n\n継火は寿命間近だったんだろ。\n\nで、フヨウの蜜で寿命復活してるみたいだ。",
-      "vi_text": "Lần này, Kế Hỏa Phù Thủy lại bắt đầu rơi nước mắt vì cảm kích.\n\nỪm.\n\nBầu không khí đang cảm động thật đấy, nhưng cho tôi hỏi một câu được không?\n\nKế Hỏa đã sắp hết tuổi thọ rồi đúng không?\n\nVà hình như nhờ mật của Fuyou mà tuổi thọ của cô ấy đã hồi phục lại."
+      "jp_text": "「あ、青ちゃんさん！？」\n\n「お前はセキタンに自分が親だと言わなかった。子の重荷になる真実を自己満足で告げる事をせず、ただ、気遣った。お前には理性が無い時があるが、ほとんどの場合は、理性的で、思いやり深い」\n\n「青ちゃんさん……！」\n\n「生きて償え。これからは娘たちのために生きるんだな」\n\n継火の魔女は今度は感激の涙を流し始めた。",
+      "vi_text": "\"C-chị Ao-chan-san!?\"\n\n\"Cô đã không nói với Sekitan rằng mình là mẹ của con bé. Cô không vì thỏa mãn bản thân mà nói ra sự thật sẽ trở thành gánh nặng cho con, chỉ quan tâm tới nó. Đôi lúc cô đúng là mất lý trí thật, nhưng phần lớn thời gian cô vẫn là người lý trí và biết nghĩ cho người khác.\"\n\n\"Chị Ao-chan-san...!\"\n\n\"Hãy sống để chuộc lỗi. Từ giờ trở đi, hãy sống vì các con gái của cô đi.\"\n\nLần này, Kế Hỏa Phù Thủy lại bắt đầu rơi nước mắt vì cảm kích."
     },
     {
       "block_id": 37,
-      "vi_start_line": 365,
-      "vi_end_line": 373,
+      "vi_start_line": 359,
+      "vi_end_line": 367,
       "vi_paragraph_start_lines": [
+        359,
+        361,
+        363,
         365,
-        367,
-        369,
-        371,
-        373
+        367
       ],
-      "jp_text": "という事は、同じ蜜を飲まされた俺、寿命伸びてない？\n\nコレってそういう事だよな？\n\nなるほどな、こいつぁ厄ネタだ。\n\n寿命を延ばす薬なんて300％血で血を洗う大騒動の元になる。\n\nヒヨリさん、俺に隠すなら隠し切ってもらえます？",
-      "vi_text": "Nghĩa là tôi, người cũng bị ép uống cùng thứ mật đó, đã được kéo dài tuổi thọ rồi phải không?\n\nChuyện này đúng là như thế rồi còn gì?\n\nRa là thế, thứ này đúng là mầm họa lớn rồi.\n\nThuốc kéo dài tuổi thọ thì 300% sẽ trở thành ngòi nổ cho cuộc tranh giành đẫm máu.\n\nHiyori-san, đã định giấu tôi thì làm ơn giấu cho trót được không?"
+      "jp_text": "うーん。\n\n感動的な雰囲気だけど一個いいか？\n\n継火は寿命間近だったんだろ。\n\nで、フヨウの蜜で寿命復活してるみたいだ。\n\nという事は、同じ蜜を飲まされた俺、寿命伸びてない？",
+      "vi_text": "Ừm.\n\nKhông khí cảm động thật đấy, nhưng cho tôi hỏi một câu được không?\n\nKế Hỏa đã sắp hết tuổi thọ rồi đúng không?\n\nVà hình như nhờ mật của Fuyou mà tuổi thọ của cô ấy đã hồi phục lại.\n\nNghĩa là tôi, người cũng bị ép uống cùng thứ mật đó, đã được kéo dài tuổi thọ rồi phải không?"
     },
     {
       "block_id": 38,
-      "vi_start_line": 375,
-      "vi_end_line": 383,
+      "vi_start_line": 369,
+      "vi_end_line": 377,
       "vi_paragraph_start_lines": [
+        369,
+        371,
+        373,
         375,
-        377,
-        379,
-        381,
-        383
+        377
       ],
-      "jp_text": "流石の俺の壊滅的コミュ読解力でもこんな目の前でこんなんやられたら察するって！\n\nお前、俺を舐めすぎ。目の前で何やっても鈍すぎてバレないと思ってるだろ？　そんな事ないからな！\n\n……たぶん！\n\n「できれば青ちゃんさんのためにも生きたいです。もう二度と、こんな事はしないと誓いますから。どうか償いの機会を頂けませんか？」\n\n継火の魔女は継火の魔女なりに真摯に頭を下げたが、ヒヨリの答えは冷たかった。",
-      "vi_text": "Ngay cả với khả năng đọc hiểu giao tiếp thảm hại của tôi, cứ làm chuyện này ngay trước mắt thế kia thì tôi cũng tự đoán ra được chứ!\n\nCô coi thường tôi quá rồi đấy. Cô nghĩ cứ làm gì ngay trước mặt thì vì tôi chậm tiêu quá nên sẽ không lộ chắc? Không có chuyện đó đâu nhé!\n\n...Chắc thế!\n\n\"Nếu được thì em cũng muốn sống vì chị Ao-chan-san nữa. Em xin thề sẽ không bao giờ làm chuyện như thế này thêm lần nào nữa. Xin chị hãy cho em một cơ hội để chuộc lỗi được không ạ?\"\n\nKế Hỏa Phù Thủy cúi đầu chân thành theo cách riêng của cô ấy, nhưng câu trả lời của Hiyori lại rất lạnh lùng."
+      "jp_text": "コレってそういう事だよな？\n\nなるほどな、こいつぁ厄ネタだ。\n\n寿命を延ばす薬なんて300％血で血を洗う大騒動の元になる。\n\nヒヨリさん、俺に隠すなら隠し切ってもらえます？\n\n流石の俺の壊滅的コミュ読解力でもこんな目の前でこんなんやられたら察するって！",
+      "vi_text": "Chuyện là thế, phải không nhỉ?\n\nRa là vậy, thứ này đúng là rắc rối lớn rồi.\n\nThuốc kéo dài tuổi thọ thì 300% sẽ trở thành ngòi nổ cho cuộc tranh giành đẫm máu.\n\nHiyori-san, đã định giấu tôi thì làm ơn giấu cho trót được không?\n\nNgay cả với khả năng đọc hiểu tình huống thảm hại của tôi, thì khi mọi chuyện diễn ra ngay trước mắt thế này, tôi cũng tự đoán ra được chứ!"
     },
     {
       "block_id": 39,
-      "vi_start_line": 385,
-      "vi_end_line": 393,
+      "vi_start_line": 379,
+      "vi_end_line": 387,
       "vi_paragraph_start_lines": [
+        379,
+        381,
+        383,
         385,
-        387,
-        389,
-        391,
-        393
+        387
       ],
-      "jp_text": "「お前が私につけた汚れは、お前には消せない。汚れの上塗りになるだけだ」\n\n「そうですか……ごめんなさい……」\n\n「だから大利。お前に上書きして欲しい」\n\n「おあ？　俺？　なんで俺？」\n\n二人の会話だったはずが、突然ヒヨリは俺に矛先を向けてきた。",
-      "vi_text": "\"Vết nhơ cô gây ra cho tôi, bản thân cô không xóa được đâu. Chỉ khiến nó càng thêm bẩn thôi.\"\n\n\"Vậy sao ạ... em xin lỗi...\"\n\n\"Vì thế, Oori. Tôi muốn anh ghi đè lên nó.\"\n\n\"Ớ? Tôi á? Sao lại là tôi?\"\n\nĐang là cuộc nói chuyện giữa hai người họ, vậy mà Hiyori đột ngột chĩa mũi dùi sang tôi."
+      "jp_text": "お前、俺を舐めすぎ。目の前で何やっても鈍すぎてバレないと思ってるだろ？　そんな事ないからな！\n\n……たぶん！\n\n「できれば青ちゃんさんのためにも生きたいです。もう二度と、こんな事はしないと誓いますから。どうか償いの機会を頂けませんか？」\n\n継火の魔女は継火の魔女なりに真摯に頭を下げたが、ヒヨリの答えは冷たかった。\n\n「お前が私につけた汚れは、お前には消せない。汚れの上塗りになるだけだ」",
+      "vi_text": "Cô coi thường tôi quá rồi đấy. Cô nghĩ rằng dù có làm gì ngay trước mắt tôi thì tôi cũng chậm hiểu đến mức không phát hiện ra chắc? Không có chuyện đó đâu nhé!\n\n...Chắc thế!\n\n\"Nếu được thì em cũng muốn sống vì chị Ao-chan-san nữa. Em xin thề sẽ không bao giờ làm chuyện như thế này thêm lần nào nữa. Xin chị hãy cho em một cơ hội để chuộc lỗi được không ạ?\"\n\nKế Hỏa Phù Thủy cúi đầu chân thành theo cách riêng của cô ấy, nhưng câu trả lời của Hiyori lại rất lạnh lùng.\n\n\"Vết nhơ cô gây ra cho tôi, bản thân cô không xóa được đâu. Chỉ khiến nó càng thêm bẩn thôi.\""
     },
     {
       "block_id": 40,
-      "vi_start_line": 395,
-      "vi_end_line": 403,
+      "vi_start_line": 389,
+      "vi_end_line": 397,
       "vi_paragraph_start_lines": [
+        389,
+        391,
+        393,
         395,
-        397,
-        399,
-        401,
-        403
+        397
       ],
-      "jp_text": "なんだ？　上書き？　なんの話？\n\nヒヨリは時々変になるが、今回はいつにもまして変だ。\n\n一体何を言い出すのかと訝しんで目を見つめると、ヒヨリはさっと目線を外した。\n\n「こいつにつけられた忌々しい記憶をお前に上書きして欲しいんだ。つまりだな」\n\nそして、咳払いをしたヒヨリは、恥ずかしそうに赤面して言った。",
-      "vi_text": "Gì cơ? Ghi đè? Đang nói chuyện gì thế?\n\nThỉnh thoảng Hiyori vẫn hay kỳ lạ, nhưng lần này còn kỳ lạ hơn mọi khi nữa.\n\nTôi nghi hoặc nhìn thẳng vào mắt cô ấy xem rốt cuộc cô ấy định nói gì, thì Hiyori vội né ánh mắt đi.\n\n\"Tôi muốn anh ghi đè lên ký ức đáng ghét mà cô ta để lại cho tôi. Nói cách khác là...\"\n\nRồi Hiyori hắng giọng một cái, đỏ mặt đầy ngại ngùng mà nói."
+      "jp_text": "「そうですか……ごめんなさい……」\n\n「だから大利。お前に上書きして欲しい」\n\n「おあ？　俺？　なんで俺？」\n\n二人の会話だったはずが、突然ヒヨリは俺に矛先を向けてきた。\n\nなんだ？　上書き？　なんの話？",
+      "vi_text": "\"Vậy sao ạ... em xin lỗi...\"\n\n\"Vì thế, Oori. Tôi muốn anh ghi đè lên nó.\"\n\n\"Ớ? Tôi á? Sao lại là tôi?\"\n\nĐang là cuộc nói chuyện giữa hai người họ, vậy mà Hiyori đột ngột chĩa mũi dùi sang tôi.\n\nGì cơ? Ghi đè? Đang nói chuyện gì thế?"
     },
     {
       "block_id": 41,
-      "vi_start_line": 405,
-      "vi_end_line": 415,
+      "vi_start_line": 399,
+      "vi_end_line": 407,
       "vi_paragraph_start_lines": [
+        399,
+        401,
+        403,
         405,
-        407,
+        407
+      ],
+      "jp_text": "ヒヨリは時々変になるが、今回はいつにもまして変だ。\n\n一体何を言い出すのかと訝しんで目を見つめると、ヒヨリはさっと目線を外した。\n\n「こいつにつけられた忌々しい記憶をお前に上書きして欲しいんだ。つまりだな」\n\nそして、咳払いをしたヒヨリは、恥ずかしそうに赤面して言った。\n\n「大利。私と一緒に放火してくれないか？」",
+      "vi_text": "Thỉnh thoảng Hiyori vẫn hay kỳ lạ, nhưng lần này còn kỳ lạ hơn mọi khi nữa.\n\nTôi nghi hoặc nhìn thẳng vào mắt cô ấy xem rốt cuộc cô ấy định nói gì, thì Hiyori vội né ánh mắt đi.\n\n\"Tôi muốn anh ghi đè lên ký ức đáng ghét mà cô ta để lại cho tôi. Nói cách khác là...\"\n\nRồi Hiyori hắng giọng một cái, đỏ mặt đầy ngại ngùng mà nói.\n\n\"Oori. Anh cùng tôi phóng hỏa được không?\""
+    },
+    {
+      "block_id": 42,
+      "vi_start_line": 409,
+      "vi_end_line": 417,
+      "vi_paragraph_start_lines": [
         409,
         411,
         413,
-        415
+        415,
+        417
       ],
-      "jp_text": "「大利。私と一緒に放火してくれないか？」\n\n「あ、青ちゃんさん！？」\n\n「ヒ、ヒヨリ！？」\n\n俺と継火は破廉恥極まる大胆な言葉に揃って驚愕した。\n\nあまりにもえっち過ぎる！\n\nどうした！？　そんなドスケベ発言をしていいのは継火だけだぞ！",
-      "vi_text": "\"Oori. Anh cùng tôi phóng hỏa được không?\"\n\n\"C-chị Ao-chan-san!?\"\n\n\"H-Hiyori!?\"\n\nTôi và Kế Hỏa đồng loạt sửng sốt trước câu nói táo bạo đầy đồi bại đó.\n\nQuá sức hư hỏng rồi!\n\nSao thế này!? Người duy nhất được phép phát ngôn dâm đãng kiểu đó chỉ có Kế Hỏa thôi đấy!"
+      "jp_text": "「あ、青ちゃんさん！？」\n\n「ヒ、ヒヨリ！？」\n\n俺と継火は破廉恥極まる大胆な言葉に揃って驚愕した。\n\nあまりにもえっち過ぎる！\n\nどうした！？　そんなドスケベ発言をしていいのは継火だけだぞ！",
+      "vi_text": "\"C-chị Ao-chan-san!?\"\n\n\"H-Hiyori!?\"\n\nTôi và Kế Hỏa đồng loạt sửng sốt trước câu nói táo bạo đầy đồi bại đó.\n\nQuá sức hư hỏng rồi!\n\nSao thế này!? Người duy nhất được phép phát ngôn dâm đãng như thế chỉ có Kế Hỏa thôi đấy!"
     }
   ]
 }

@@ -122,4 +122,4 @@
 | Lam Phù Thủy | Tetsui Yuuma | **tôi** | **ông** | Lịch sự, thẳng thắn với chủ sở hữu cao tuổi của Shinagawa Material (Chương 92). |
 | Tetsui Yuuma | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, nhã nhặn; lúc nghi ngờ là 0933 thì gọi là 'ngài', khi nghe tự nhận là người quen thì gọi là 'anh' (Chương 92). |
 | Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | Lễ phép nhưng lúng túng do ngại giao tiếp; trong độc thoại dẫn truyện gọi là 'Tetsui-san' hoặc 'ông cụ' (Chương 92). |
-| Sekitan | Oori Kenshi (Tôi) | **con** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |
+| Sekitan | Oori Kenshi (Tôi) | **em** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |

@@ -76,10 +76,10 @@ def has_meaningful_chars(token: str, min_count: int = 2) -> bool:
 
 
 def strip_descriptive_parens(raw_entry: str) -> str:
-    """Loại bỏ chú giải mô tả trong ngoặc đơn (vd: '(未来視の魔法使いの統治領域)') khi quét glossary."""
+    """Loại bỏ chú giải mô tả trong ngoặc đơn (vd: '(電波/電気を喰う結晶)') khi quét glossary."""
     def repl(match):
         inner = match.group(1)
-        if "の" in inner or len(re.findall(r'[\u3040-\u30ff\u4e00-\u9fff]', inner)) >= 10:
+        if any(p in inner for p in ("の", "を", "が", "に", "で", "と", "は")) or len(re.findall(r'[\u3040-\u30ff\u4e00-\u9fff]', inner)) >= 8:
             return " "
         return match.group(0)
     return re.sub(r'[（(]([^()（）]+)[）)]', repl, raw_entry)
@@ -643,24 +643,19 @@ def match_context(jp_text: str, workspace_root: Path):
                     idx for idx, para in enumerate(non_empty_paras)
                     if any(v in para for v in c["exact_variants"])
                 ]
-                if len(hit_paras) >= 2:
-                    is_active = any(any(abs(h - d) <= 4 for d in dialogue_paras) for h in hit_paras)
-                elif len(hit_paras) == 1:
-                    h = hit_paras[0]
-                    if any(abs(h - d) <= 1 for d in dialogue_paras):
-                        if h in dialogue_paras:
-                            para = non_empty_paras[h]
-                            is_active = any(
-                                re.search(re.escape(v) + r"(?!の)", para)
-                                for v in c["exact_variants"]
-                                if v in para
-                            )
-                        else:
-                            is_active = True
-                    else:
-                        is_active = False
-                else:
-                    is_active = False
+                in_dialogue = any(
+                    h in dialogue_paras and (
+                        len(hit_paras) > 1 or any(
+                            re.search(re.escape(v) + r"(?!の)", non_empty_paras[h])
+                            for v in c["exact_variants"]
+                            if v in non_empty_paras[h]
+                        )
+                    )
+                    for h in hit_paras
+                )
+                near_dialogue = any(any(abs(h - d) == 1 for d in dialogue_paras) for h in hit_paras)
+                frequent_near = sum(1 for h in hit_paras if any(abs(h - d) <= 2 for d in dialogue_paras)) >= 3
+                is_active = in_dialogue or near_dialogue or frequent_near
             if is_active:
                 active_char_names.update(char_keys)
         else:
@@ -729,7 +724,23 @@ def match_context(jp_text: str, workspace_root: Path):
                     "needs_review": True,
                 })
 
-    # 3. Thuật ngữ (đã quét ở trên) -> 4. Quy chuẩn văn phong đặc thù
+    # 3. Loại trùng lặp nhân vật đã xuất hiện ở Mục 1 khỏi Mục 3 (nhóm 1. Phù Thủy, Pháp Sư & Chức Vị)
+    char_exact_keys = {
+        key.casefold()
+        for c in found_chars if not c["needs_review"]
+        for key in declared_names(c["jp_raw"]) + declared_names(c["vi_name"])
+    }
+    if char_exact_keys:
+        filtered_terms = []
+        for t in found_terms:
+            if t["category"].startswith("1."):
+                term_keys = {k.casefold() for k in declared_names(t["jp"]) + declared_names(t["vi"])}
+                if term_keys & char_exact_keys:
+                    continue
+            filtered_terms.append(t)
+        found_terms = filtered_terms
+
+    # 4. Quy chuẩn văn phong đặc thù
     nuances = detect_style_nuances(jp_text)
     return found_chars, found_rels, found_terms, nuances
 
@@ -779,6 +790,7 @@ def format_markdown_report(
     sections: set[int] | None = None,
     compact: bool = False,
     all_relationships: bool = False,
+    verbose: bool = False,
 ) -> str:
     wanted = sections if sections else {1, 2, 3, 4}
     out = []
@@ -795,8 +807,8 @@ def format_markdown_report(
             out.append("| Tên gốc (JP) | Tên chuẩn (VI) | Kiểu khớp | Vai trò / Đặc điểm |")
             out.append("|---|---|---|---|")
             for c in sorted(chars, key=lambda char: char["needs_review"]):
-                status = f"Khớp một phần, cần rà: {c['source']}" if c["needs_review"] else "Tên hoặc bí danh đã ghi"
-                role = shorten_cell(c['role'], 100) if compact else c['role']
+                status = f"Khớp một phần, cần rà: {c['source']}" if c["needs_review"] else ("Tên hoặc bí danh đã ghi" if verbose else "Khớp chính xác")
+                role = c['role'] if verbose else shorten_cell(c['role'], 75)
                 out.append(f"| {c['jp_raw']} | {bold_cell(c['vi_name'])} | {status} | {role} |")
         else:
             out.append("*Không tìm thấy tên hoặc cụm khớp trong danh mục nhân vật.*")
@@ -850,7 +862,18 @@ def format_markdown_report(
             out.append("|---|---|---|---|")
             for t in terms:
                 cat_label = t['category'] if t['category'] else t['type']
-                desc = shorten_cell(t['desc'], 110) if compact else t['desc']
+                if verbose:
+                    desc = t['desc']
+                else:
+                    raw_desc = t['desc']
+                    pending_note = ""
+                    m_pending = re.search(r'\([^)]*chờ duyệt[^)]*\)', raw_desc, re.IGNORECASE)
+                    if m_pending:
+                        pending_note = m_pending.group(0)
+                    short_limit = 110 if compact else 80
+                    desc = shorten_cell(raw_desc, short_limit)
+                    if pending_note and pending_note not in desc:
+                        desc = f"{shorten_cell(raw_desc, max(30, short_limit - len(pending_note) - 1))} {pending_note}"
                 out.append(f"| {cat_label} | {t['jp']} | {bold_cell(t['vi'])} | {desc} |")
         else:
             out.append("*Không phát hiện thuật ngữ đặc thù.*")
@@ -876,9 +899,8 @@ def format_markdown_report(
             out.append("*Chưa có cảnh báo văn phong nào khớp mẫu quét tự động.*")
             out.append("")
 
-        out.append("### 4.2. Hướng dẫn diễn đạt, mẫu JP–VI (`human-samples.md`) & tra `style-guide.md`")
-        out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md`.")
-        out.append("- Mẫu JP–VI (`human-samples.md`): Xem mục lục tiểu mục bằng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list`, rồi chọn các mã tiểu mục khớp với chỗ khó của chương và gọi `sample_extractor.py -s <mã> --syntax`.")
+        out.append("### 4.2. Hướng dẫn diễn đạt & tra `style-guide.md`")
+        out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md` (đã tích hợp sẵn ví dụ JP–VI cho từng kỹ thuật).")
         if not compact:
             out.append("- Tra `style-guide.md` (chỉ truyền các số mục chưa có ở 4.1 khi chương có dấu hiệu tương ứng): `python -B .agents/skills/novel-translator/scripts/style_extractor.py <số mục>`")
             out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Tả cảm xúc mộc mạc | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
@@ -892,7 +914,8 @@ def main():
     parser = argparse.ArgumentParser(description="Trích xuất ngữ cảnh chương từ database nhân vật, xưng hô, thuật ngữ và quy chuẩn văn phong.")
     parser.add_argument("jp_file", help="Đường dẫn tới file nguyên tác *_jp.txt")
     parser.add_argument("--section", nargs="+", type=int, choices=[1, 2, 3, 4], help="Chỉ xuất các mục chỉ định (1..4)")
-    parser.add_argument("--compact", action="store_true", help="Rút gọn mô tả dài và bỏ chỉ mục phụ để giảm kích thước")
+    parser.add_argument("--compact", action="store_true", help="Rút gọn thêm cột ghi chú xưng hô và bỏ chỉ mục phụ")
+    parser.add_argument("--verbose", action="store_true", help="Hiển thị đầy đủ toàn bộ mô tả dài của nhân vật và thuật ngữ")
     parser.add_argument("--all-relationships", action="store_true", help="Hiển thị toàn bộ các cặp quan hệ kể cả nhân vật chỉ nhắc thoáng qua")
     parser.add_argument("-o", "--out", help="Ghi toàn bộ kết quả ra tệp Markdown để đọc bằng công cụ đọc file")
     args = parser.parse_args()
@@ -922,6 +945,7 @@ def main():
         sections=set(args.section) if args.section else None,
         compact=args.compact,
         all_relationships=args.all_relationships,
+        verbose=args.verbose,
     )
 
     if args.out:

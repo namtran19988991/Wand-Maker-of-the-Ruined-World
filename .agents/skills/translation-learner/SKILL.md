@@ -1,6 +1,6 @@
 ---
 name: translation-learner
-description: Quy trình đối chiếu bản dịch người dùng đã hiệu đính, trích xuất điểm sáng văn phong và cập nhật chuẩn kiến trúc vào anti-ai-guide, human-samples và từ điển.
+description: Quy trình đối chiếu bản dịch người dùng đã hiệu đính, trích xuất điểm sáng văn phong và cập nhật chuẩn kiến trúc vào anti-ai-guide, expression-guide và từ điển.
 ---
 
 # Quy Trình Học Tập Từ Bản Hiệu Đính Của Dịch Giả (Post-Edit Learning Workflow)
@@ -54,49 +54,25 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 
 ---
 
-### 2. Cập nhật vào `.agents/references/human-samples.md` (Chính Sách Thư Viện Tinh Hoa)
+### 2. Cập nhật vào `.agents/references/expression-guide.md` (Kỹ Thuật Diễn Đạt & Ví Dụ JP–VI)
 
 > [!IMPORTANT]
-> **Tôn chỉ "Thư Viện Tinh Hoa" (Curated Gold-Standard Benchmark):**
-> - `human-samples.md` là thư viện Few-Shot tinh hoa, tuyệt đối **không phải bãi chứa không giới hạn** mọi phân đoạn dịch.
-> - **Hạn ngạch dung lượng nội bộ nhóm:** Mỗi nhóm bối cảnh duy trì **tối đa 3 – 4 mẫu kinh điển nhất**. Khi nhóm đã đạt mốc này, mẫu mới xuất sắc sẽ được dùng để thay thế mẫu cũ ít điển hình hơn nhằm tránh trùng lặp phong cách.
-> - **Chính sách mở rộng nhóm mới:** Khi phát sinh thể loại cảnh hoàn toàn mới chưa có tiền lệ, `translation-learner` **hoàn toàn tự do bổ sung Nhóm Bối Cảnh mới** (Nhóm 5, Nhóm 6...) vào Bảng Điều Hướng. Toàn bộ file được kiểm soát an toàn dưới **700 – 800 dòng**, bảo đảm script `sample_extractor.py` trích xuất nhanh chóng, không bị loãng chú ý.
+> **Nguyên tắc tinh gọn:** `expression-guide.md` chỉ lưu các kỹ thuật cú pháp, nhịp câu, sắc thái trần thuật và cách dùng từ có tính tái sử dụng cao (kèm đúng 1–2 ví dụ `JP → VI` ngắn sạch Linter cho mỗi mục), không biến thành kho chứa câu dịch đặc thù của từng cảnh cũ.
 
-- **Tiêu chí tiếp nhận:** Một câu văn trọn vẹn, một đoạn đối thoại hoặc độc thoại xuất sắc thể hiện rõ kỹ thuật thoát dịch máy, giữ đúng nghĩa và cấu trúc tự nhiên tiếng Việt của dịch giả con người. **Bắt buộc kiểm tra loại trừ xung đột:** đoạn bản dịch đưa vào `human-samples.md` phải sạch 100% từ cấm trong `anti-ai-guide.md`, không chứa thành ngữ thay thế câu trần thuật mộc mạc, từ láy tu từ tự bịa hoặc tiếng lóng bỗ bã trái với `02-anti-ai-style.md`.
-- **Quy trình thẩm định & nâng cấp 2 bước:**
-  1. **Bước A — Thẩm định & Định vị nhóm bối cảnh:**
-     - Xác định phân cảnh mới thuộc Nhóm Bối Cảnh nào trong **Bảng Điều Hướng Phân Nhóm Bối Cảnh** ở đầu file `human-samples.md`.
-     - **Cơ chế thay thế / tinh lọc tự động:**
-       * *Trường hợp nhóm đó chưa đủ 2–3 mẫu:* Bổ sung mẫu mới vào cuối file, đánh số thứ tự tiếp theo và cập nhật số mục vào bảng điều hướng.
-       * *Trường hợp nhóm đó đã đủ 2–3 mẫu:* Đối chiếu điểm sáng của mẫu mới với các mẫu hiện có. Nếu mẫu mới có tính điển hình hoặc kỹ thuật thoát nghĩa vượt trội hơn, **tiến hành thay thế vị trí mẫu cũ ít điển hình nhất** trong nhóm đó, **tuyệt đối không nối thêm làm phình to file**.
-       * *Trường hợp phát sinh thể loại phân cảnh hoàn toàn mới:* Tạo một dòng Nhóm mới trong Bảng Điều Hướng ở đầu file và bổ sung mẫu đầu tiên của nhóm đó.
-     - **Quy chuẩn định dạng Bảng Điều Hướng cho Script (`sample_extractor.py`):**
-       Khi thêm hoặc sửa mục trong Bảng Điều Hướng, bắt buộc tuân thủ đúng định dạng: `Mục [số] (Tên chủ đề ngắn gọn)`.
-  2. **Bước B — Chuẩn hóa định dạng mẫu (kèm Chỉ mục ví dụ đối chiếu `[[Số thứ tự].Y]`):**
-     - Các dòng blockquote `>` trong `- **Bản gốc (JP):**` và `- **Bản dịch chuẩn người dịch (VI):**` bắt buộc viết **khớp 1:1 từng dòng** (dòng `>` thứ `i` ở JP tương ứng đúng dòng `>` thứ `i` ở VI).
-     - Mỗi tiểu mục `- **[[Số thứ tự].Y] [Tên kỹ thuật ngắn]:**` bắt buộc trích ít nhất 1 cụm JP nguyên văn trong backticks (`` `...` ``) xuất hiện trong dòng `Bản gốc (JP)` tương ứng để `sample_extractor.py -s <mã> --syntax` tự động ghép đúng cặp `JP gốc` + `VI chuẩn` theo khung đồng nhất (không cần lặp lại nguyên câu JP bằng dòng con riêng).
-     ```markdown
-     ## [Số thứ tự]. [Tên chủ đề / Phân cảnh mẫu] (Chương [số])
-
-     *Mô tả ngắn bối cảnh phân cảnh.*
-
-     - **Bản gốc (JP):**
-       > [Câu/đoạn tiếng Nhật 1]
-       > [Câu/đoạn tiếng Nhật 2]
-
-     - **Bản dịch chuẩn người dịch (VI):**
-       > [Câu/đoạn tiếng Việt chuẩn 1 tương ứng dòng JP 1]
-       > [Câu/đoạn tiếng Việt chuẩn 2 tương ứng dòng JP 2]
-
-     - **Điểm sáng người dịch cần học tập:**
-       - **[[Số thứ tự].1] [Tên kỹ thuật ngắn] (`cụm JP trích nguyên văn`):** [Phân tích kỹ thuật chọn từ, ngắt nhịp hoặc xử lý cú pháp]
-       - **[[Số thứ tự].2] [Tên kỹ thuật ngắn] (`cụm JP trích nguyên văn`):** [Phân tích ngắn gọn nghệ thuật chọn từ và ngắt câu]
-     ```
-- 🛡️ **Chốt chặn kiểm thử script bắt buộc (Post-Update Sample Extractor & Linter Verification):**
-  Ngay sau khi cập nhật `human-samples.md`, AI bắt buộc chạy 3 lệnh:
-  1. `python -B .agents/skills/novel-translator/scripts/sample_extractor.py --list` ➔ Xác nhận script phân tích cú pháp bảng điều hướng và mục mới thành công 100%, không bị lỗi định dạng.
-  2. `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s <mã tiểu mục vừa thêm> --syntax` ➔ Xác nhận tiểu mục mới hiển thị đầy đủ khung đồng nhất gồm `Kỹ thuật`, `JP gốc`, `VI chuẩn` và `Phân tích`.
-  3. `python -B .agents/skills/novel-translator/scripts/linter.py --text "<đoạn bản dịch mẫu vừa thêm>"` ➔ Xác nhận mẫu mới sạch 100% từ cấm Linter (`✅ [CLEAN]`).
+- **Khi bổ sung hoặc cập nhật ví dụ cho kỹ thuật đã có:** Giữ nguyên mã tiêu đề cấp ba (`### X.Y. ...`), chỉ thêm hoặc thay thế cặp ví dụ trong mục `- **Ví dụ JP–VI:**` bằng câu sạch 100% từ cấm Linter, không chứa thành ngữ thay thế câu trần thuật mộc mạc hoặc từ láy tu từ tự bịa.
+- **Khi phát sinh kỹ thuật mới có tính tổng quát cao:** Thêm tiểu mục mới vào cuối nhóm tương ứng (Mục `1` Cú pháp & nhịp câu, Mục `2` Sắc thái trần thuật, Mục `3` Dùng từ & diễn đạt tự nhiên) với đủ 4 phần:
+  ```markdown
+  ### [X.Y]. [Tên kỹ thuật ngắn]
+  - **Dấu hiệu nhận diện trong câu JP:** [Mô tả cấu trúc JP]
+  - **Vấn đề nếu dịch bám máy:** [Lỗi thường gặp]
+  - **Cách xử lý:** [Quy tắc gọn, trực tiếp]
+  - **Ví dụ JP–VI:**
+    - JP: `[Câu tiếng Nhật gốc]`
+    - VI: *“[Câu tiếng Việt chuẩn sạch Linter]”*
+  ```
+- 🛡️ **Chốt chặn kiểm thử bắt buộc:**
+  1. `python -B .agents/skills/novel-translator/scripts/style_extractor.py --technique <X.Y>` ➔ Xác nhận kỹ thuật mới trích xuất đúng định dạng.
+  2. `python -B .agents/skills/novel-translator/scripts/linter.py --text "<câu VI ví dụ vừa thêm>"` ➔ Xác nhận ví dụ mới sạch 100% từ cấm Linter (`✅ [CLEAN]`).
 
 ---
 
@@ -129,7 +105,6 @@ AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c
 ### 4. Cập nhật quy chuẩn nhận diện lỗi hoặc văn phong (Khi không phải từ cấm đơn lẻ)
 
 - **Nếu là lỗi hệ thống lặp lại khi đối chiếu song ngữ** (nén chữ gãy nghĩa, thiếu thành phần ngữ pháp, dịch bám nghĩa đen cụm từ chức năng, sai kết hợp từ, hoặc hạ cấp suồng sã quá đà ở ngữ cảnh trung tính): bổ sung **dấu hiệu nhận diện khái quát** (hạn chế chèn ví dụ câu/từ cụ thể vào rubric để tránh tạo thiên kiến máy móc) vào `Trụ cột 1` hoặc `Trụ cột 4` của `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
-- **Nếu là cách diễn đạt có thể áp dụng lại** (chọn cú pháp, ngắt câu, giữ sắc thái tường thuật): cập nhật `expression-guide.md`. Ghi mã kỹ thuật và liên kết tới mã đã có hoặc mới thêm trong `human-samples.md` ở dòng `**Mẫu đối chiếu:**`. Giữ mã khi chỉnh nội dung. Chạy `style_extractor.py --phase preflight` để kiểm mã mẫu, rồi chạy `--technique <mã>` để kiểm phần vừa cập nhật.
 - **Nếu là quy chuẩn văn phong hoặc bảng đối chiếu tầng từ vựng phụ thuộc ngữ cảnh** (không thể đưa vào blacklist cứng `anti-ai-guide.md`): cập nhật vào mục tương ứng (như Mục 8.4) trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` cùng `style_extractor.py 8` để xác nhận trích xuất bình thường.
 
 ---
@@ -140,6 +115,6 @@ Sau khi cập nhật, AI báo cáo ngắn gọn, rõ ràng cho người dùng:
 1. **Tóm tắt điểm sáng cốt lõi:** Những quy tắc vàng và phong cách hành văn đã học được từ bản chỉnh sửa của người dùng.
 2. **Báo cáo vị trí cập nhật cụ thể:**
    - Đã thêm từ nào vào Bảng 1, Bảng 2 hay Bảng 3 trong `.agents/references/anti-ai-guide.md` (kèm từ JP và lý do).
-   - Đã lưu phân cảnh mẫu nào vào `.agents/references/human-samples.md` (mục mấy).
-   - Đã cập nhật dấu hiệu kiểm toán / văn phong nào vào `style-audit-rubric.md`, `expression-guide.md` hoặc `style-guide.md` (nếu có).
+   - Đã cập nhật kỹ thuật/ví dụ nào vào `.agents/references/expression-guide.md` (mục mấy).
+   - Đã cập nhật dấu hiệu kiểm toán / văn phong nào vào `style-audit-rubric.md` hoặc `style-guide.md` (nếu có).
    - Các thuật ngữ / xưng hô mới đã ghi nhận qua `entity_recorder.py` (nếu có).

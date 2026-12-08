@@ -56,7 +56,7 @@
 | Oori Kenshi (Tôi) | Kế Hỏa Phù Thủy | tôi (俺) | cô | Ban đầu cảnh giác sợ bị lừa, sau nể sự hiểu biết hóa học và đồng cảm tính hướng nội; độc thoại gọi là "cô ấy", "cô bé", "Kế Hỏa". |
 | Kế Hỏa Phù Thủy | Oori Kenshi (Tôi) | em (私) | anh thợ | Lễ phép, ngại ngùng; luôn xưng "em", gọi "anh thợ" (職人さん). |
 | Kế Hỏa Phù Thủy | Lam Phù Thủy | em (私) | chị Ao-chan-san | Fan cuồng từ thời Lam Phù Thủy làm người mẫu học sinh; cực kỳ sùng bái và gắn bó; gọi "chị Ao-chan-san" (青ちゃんさん). |
-| Lam Phù Thủy | Kế Hỏa Phù Thủy | tôi (私) | Kế Hỏa | Coi như em gái nhỏ ngoan ngoãn trong Hội Đồng Phù Thủy, quan tâm bảo bọc, gọi thẳng tên "Kế Hỏa"; khi nhắc gián tiếp hoặc nổi giận gọi là "em ấy" hoặc "con bé" (Chương 31, 79, 90). |
+| Lam Phù Thủy | Kế Hỏa Phù Thủy | tôi (私) | Kế Hỏa | Coi như em gái nhỏ ngoan ngoãn trong Hội Đồng Phù Thủy, quan tâm bảo bọc, gọi thẳng tên "Kế Hỏa". Khi thân thiết (trước đây/bình thường), xưng hô hoặc nhắc đến bằng "em", "em ấy", "cô bé", "con bé" (Chương 31, 79, 90). Khi đang giận dữ về hành vi sai trái của Kế Hỏa (như vụ "mây mưa phóng hỏa"), tự xưng "tôi", gọi trực tiếp là "cô" (hoặc "Kế Hỏa") và nhắc đến gián tiếp là "cô ta" (Chương 91–93). |
 | Shirokarasu | Mobu | tôi | anh | Đứng đầu thế giới ngầm, giữ thái độ điềm tĩnh, lạnh lùng, cảnh cáo kẻ to xác ngu ngốc; độc thoại gọi là "gã này", "thằng đần". |
 | Mobu | Shirokarasu | tao | mày | Tên cơ bắp ngông cuồng, thô bạo, coi thường đàn bà; xưng "tao", gọi "mày", đôi khi gọi mỉa mai là "bà chị Shirokarasu" hoặc "con mụ Shirokarasu". |
 | Shirokarasu | Moeka | tôi | cô | Nữ thủ lĩnh chỉ đạo cận vệ đắc lực kiêm tay đao phủ số một của tổ chức; giữ phong thái bề trên điềm tĩnh, dứt khoát; trong khẩu lệnh bí mật xưng "ta". |

@@ -59,7 +59,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Đầu mục tham chiếu theo style-audit-rubric.md (5 Trụ cột, bảng từ cấm trong anti-ai-guide.md; khi áp dụng hướng dẫn diễn đạt, ghi rõ mã mục trong expression-guide.md, ví dụ Mục 1.2 hoặc Mục 2.1. Ghi thêm mã trong human-samples.md nếu đã dùng mẫu đối chiếu)."
+            "description": "Đầu mục tham chiếu theo style-audit-rubric.md (5 Trụ cột, bảng từ cấm trong anti-ai-guide.md; khi áp dụng hướng dẫn diễn đạt, ghi rõ mã mục trong expression-guide.md, ví dụ Mục 1.2 hoặc Mục 2.1)."
           }
         }
       }

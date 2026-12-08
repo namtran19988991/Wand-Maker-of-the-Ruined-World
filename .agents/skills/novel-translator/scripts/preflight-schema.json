@@ -1,11 +1,10 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PreflightThinkingReportV2",
-  "description": "Schema tiền kiểm gọn (v2) áp dụng cho chương mới: khóa bẫy thực tế và danh sách câu khóa tổng hợp.",
+  "description": "Schema tiền kiểm gọn (v2) áp dụng cho chương mới: danh sách câu khóa tổng hợp (locked_sentences).",
   "type": "object",
   "required": [
     "chapter",
-    "anti_ai_traps_identified",
     "locked_sentences"
   ],
   "additionalProperties": false,
@@ -17,7 +16,7 @@
     },
     "anti_ai_traps_identified": {
       "type": "array",
-      "description": "Danh sách các từ/cụm JP trong chương có nguy cơ bị dịch máy hoặc nâng cấp từ vựng (tối đa 3 - 5 - 7 theo dung lượng)",
+      "description": "Tùy chọn (giữ tương thích ngược với các chương 84–93). Chương mới không bắt buộc trường này.",
       "items": {
         "type": "object",
         "required": [
@@ -89,7 +88,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Bắt buộc với special_structure_exception và khi có tham khảo tài liệu. Toàn hồ sơ bắt buộc có ít nhất 1 dẫn chiếu mã mẫu cụ thể 'human-samples.md Mục <mã>'."
+            "description": "Bắt buộc với special_structure_exception và khi có tham khảo tài liệu (ví dụ: 'expression-guide.md Mục 1.2')."
           },
           "note": {
             "type": "string",

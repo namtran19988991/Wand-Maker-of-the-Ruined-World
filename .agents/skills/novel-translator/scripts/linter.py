@@ -194,6 +194,8 @@ def check_text_violations(
 
     if warnings is not None and context_rules:
         covered_context_spans = set()
+        cu_pre_exempt = {"căn", "chứng", "chiếm"}
+        cu_post_exempt = {"liệu", "điểm", "địa"}
         for banned_word, context_note in sorted(context_rules.items(), key=lambda kv: len(kv[0]), reverse=True):
             if "..." in banned_word or "…" in banned_word:
                 escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
@@ -204,6 +206,11 @@ def check_text_violations(
             matches = list(re.finditer(word_pattern, text_lower))
             has_uncovered = False
             for m in matches:
+                if banned_word == "cứ":
+                    prev_words = re.findall(r'\w+', text_lower[:m.start()])
+                    next_words = re.findall(r'\w+', text_lower[m.end():])
+                    if (prev_words and prev_words[-1] in cu_pre_exempt) or (next_words and next_words[0] in cu_post_exempt):
+                        continue
                 span = range(m.start(), m.end())
                 if not any(i in covered_context_spans for i in span):
                     has_uncovered = True
@@ -713,6 +720,10 @@ NOI_JP_SIGNALS = ("できない", "られない", "及ばない", "無理", "耐
 def _context_group_key(matched_term: str) -> str:
     if matched_term in ("vốn", "vốn đã"):
         return "'vốn' / 'vốn đã'"
+    if matched_term in ("cứ", "cứ ai"):
+        return "'cứ' / 'cứ ai'"
+    if matched_term == "chẳng" or matched_term.startswith("chẳng "):
+        return "'chẳng'"
     if matched_term.endswith(" ngay"):
         return "Cấu trúc '... ngay'"
     if matched_term.endswith(" sạch"):
@@ -997,10 +1008,12 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
     errors = []
     total_checked = 0
     for label, key, field in (
-        ("Bẫy", "anti_ai_traps_identified", "mandatory_plain_vietnamese"),
         ("Câu khóa", "locked_sentences", "locked_vietnamese"),
+        ("Bẫy", "anti_ai_traps_identified", "mandatory_plain_vietnamese"),
     ):
         entries = data.get(key)
+        if entries is None and key == "anti_ai_traps_identified":
+            continue
         if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):
             errors.append(f"{label}: cần danh sách đối tượng.")
             continue

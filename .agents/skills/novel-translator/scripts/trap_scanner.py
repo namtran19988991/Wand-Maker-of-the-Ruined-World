@@ -23,7 +23,7 @@ os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 NON_HONORIFIC_SAMA_WORDS = (
     "様子", "模様", "様々", "同様", "仕様", "多様", "異様", "一様", "有様",
     "左様", "様相", "様式", "様態", "様変わり", "態様", "文様", "様付け",
-    "生き様", "死に様", "見様", "貴様",
+    "生き様", "死に様", "見様", "貴様", "先祖様",
     "お陰様", "お疲れ様", "ご苦労様", "ご馳走様",
 )
 
@@ -524,6 +524,11 @@ if __name__ == "__main__":
         action="store_true",
         help="Chỉ in danh sách bẫy tóm tắt kèm dòng khớp đầu tiên (1 dòng/bẫy)"
     )
+    parser.add_argument(
+        "-v", "--verbose",
+        action="store_true",
+        help="In đầy đủ dòng giải thích 💡 Lý do cho toàn bộ mọi bẫy"
+    )
     args = parser.parse_args()
 
     if args.search:
@@ -558,21 +563,30 @@ if __name__ == "__main__":
     summary_mode = bool(args.summary)
     variant_mode = not summary_mode and not detailed_mode
 
-    print(f"Phát hiện {len(results)} bẫy từ cấm phù hợp trong {jp_file.name}:")
-    if not args.phrase:
-        print(trap_preflight_summary(text, len(results)))
-    print("> Ghi preflight.json: điền đúng cụm nằm trong ngoặc [...] cạnh dòng JP đã chọn vào 'jp_phrase' cùng số dòng tương ứng vào 'jp_start_line'.")
-    if variant_mode:
-        print("> Chế độ chuẩn (1 dòng đầu/biến thể khớp + danh sách số dòng còn lại): dùng `--phrase <cụm...>` để xem mọi dòng của bẫy cụ thể, `--search <từ JP/VI>` để tra quy tắc, hoặc `--all` để in toàn chương.")
+    print(f"Phát hiện {len(results)} bẫy từ cấm trong {jp_file.name} ({len(text):,} ký tự):")
+    if variant_mode and not args.verbose:
+        print("> Chế độ gọn (dùng `--verbose` xem đủ lý do, `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc).")
     elif summary_mode:
-        print("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` để xem mọi dòng của bẫy cụ thể, `--search <từ JP/VI>` để tra quy tắc, hoặc `--all` để in toàn chương.")
+        print("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc, hoặc `--all` in toàn chương.")
 
     for r in results:
-        variants_note = f" | biến thể khớp: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
-        print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
-        print(f"  ❌ AI Risk: {r['ai_risk']}")
-        print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
-        print(f"  💡 Lý do: {r['note']}")
+        variants_note = f" | biến thể: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
+        is_context_trap = "[Rà theo ngữ cảnh]" in r["note"]
+        ctx_tag = " [Rà theo ngữ cảnh]" if is_context_trap and not args.verbose else ""
+        if variant_mode and not args.verbose:
+            print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần, {r['section']}){ctx_tag}")
+            print(f"  ❌ {r['ai_risk']} ➔ ✅ {r['mandatory_vi']}")
+            if is_context_trap and r["note"]:
+                note_text = r["note"]
+                if len(note_text) > 165:
+                    note_text = note_text[:162].rstrip() + "..."
+                print(f"  💡 {note_text}")
+        else:
+            print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
+            print(f"  ❌ AI Risk: {r['ai_risk']}")
+            print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
+            print(f"  💡 Lý do: {r['note']}")
+
         if variant_mode:
             variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
             for entry in variant_entries:
@@ -581,8 +595,9 @@ if __name__ == "__main__":
                 first_line_no, first_line_text, first_cnt = hits[0]
                 display_line = first_line_text if args.full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
                 hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
-                more_note = format_other_lines(hits[1:], max_listed=8)
-                print(f"  Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
+                more_note = format_other_lines(hits[1:], max_listed=5 if not args.verbose else 8)
+                prefix_arrow = "  ↳ " if not args.verbose else "  "
+                print(f"{prefix_arrow}Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
         else:
             matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
             if summary_mode:

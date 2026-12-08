@@ -9,7 +9,7 @@ Tài liệu tham khảo nghiệp vụ dành cho Subagent `novel-editor`: cung c�
 Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạo đề xuất sửa đổi khi chỉ ra được lỗi thuộc 1 trong 5 Trụ cột dưới đây (đồng thời là danh mục nhãn chuẩn cho trường `reference`):
 
 ### `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng`
-- **Chốt chặn phân biệt (Sát gốc 1:1 vs. Lỗi dịch / Nén gãy nghĩa):**
+- **Chốt chặn phân biệt (Đạt chuẩn sát gốc vs. Lỗi dịch / Nén gãy nghĩa):**
   - Giữ bản Việt đã đúng nghĩa, đúng ngữ pháp, sạch từ cấm và đọc tự nhiên trong cả đoạn (`Zero-Modification`). Xét các câu bên cạnh để nhận ra chỗ lặp chủ thể, mơ hồ hoặc ngắt đứt mạch dù từng câu đứng riêng đọc ổn.
 - **Dấu hiệu bắt lỗi (chỉ bắt khi có bằng chứng cơ học sau):**
   - **Sai nghĩa / Dịch đen thành ngữ, từ ghép Hán-Nhật & từ đa nghĩa lạc ngữ cảnh:** Dịch từng chữ khiến nghĩa tiếng Việt bị sai, vô nghĩa hoặc ngô nghê (ví dụ dịch đen thành ngữ, dịch nhầm `一度` thành `"một lần"` thay vì `"một khi"`, dịch thô từ ghép kiểu `"ma pháp chết ngay"`, `"hình minh họa đều có thể viết"`, hoặc lấy nghĩa đen hẹp/chỉ thái độ, cảm xúc của người áp gượng cho vật, cơ chế hay sự kiện/đối tượng của hành động cụ thể làm lệch trường nghĩa khi đọc cả câu — như `もったいぶって` ➔ `"làm bộ"` cho ma pháp thay vì `"từ tốn"`, hoặc dùng từ chỉ cảm xúc của người cho một sự kiện bị phòng thủ/đối phó).
@@ -43,7 +43,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 ### `Trụ cột 5: Cấm nâng cấp động từ & tính từ`
 - **Dấu hiệu bắt lỗi:**
   - Tự ý biến động từ/tính từ mộc mạc đời thường trong `jp_text` thành từ Hán-Việt bóng bẩy, từ văn học cũ hoặc từ phóng đại mức độ (đối chiếu Bảng 3 của `anti-ai-guide.md`).
-- **Cách gọt (Phép Trừ):** Hạ cấp về động từ/tính từ tiếng Việt phổ thông tương ứng 1:1 với nguyên tác.
+- **Cách gọt (Phép Trừ):** Hạ cấp về động từ/tính từ tiếng Việt phổ thông tương xứng với nguyên tác.
 
 ---
 
@@ -64,18 +64,15 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 - Trong **`reason`**, nêu chỗ vướng cụ thể và cách sửa. Ví dụ *“Đưa nhận định ‘chưa rõ’ lên đầu để người đọc nhận ra ngay toàn bộ phần sau là điều chưa được xác định.”*
 - **`reference`:**
   - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
-  - **Khi sửa sắc thái tường thuật theo Trụ cột 2 hoặc 4.** Sau nhãn trụ cột, dẫn mục đã dùng, chẳng hạn `expression-guide.md Mục 2.1 | human-samples.md Mục 21.1`. Ghi rõ sắc thái JP trong `reason`.
-  - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc khóa nhịp 1:1 có đối chiếu `sample_extractor.py`):**
-    - Ghi nhãn `Trụ cột 1`, rồi dẫn `expression-guide.md Mục 1` khi sửa cú pháp, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Ghi mục con hoặc chỉ mục ví dụ nếu đã dùng. Khi áp dụng tiêu chí chung, dùng Mục 1 và ghi lý do cụ thể trong `reason`.
-    - *Ví dụ áp dụng Mục 1.2 + chỉ mục ví dụ đối chiếu trong `human-samples.md`:*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 15B.2 & Mục 1.2 (Ví dụ: "二年半かけて解凍しなきゃならん大氷河を..." - Đảo mệnh đề bổ ngữ đứng trước)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 17A.2 (Ví dụ: "魔法医学科との取り合いの末に獲得した死刑囚を..." - Đưa định ngữ thời gian dài lên đầu)`
-    - *Ví dụ áp dụng Mục 1.1 hoặc 1.3 + chỉ mục ví dụ đối chiếu:*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Chuỗi thể て quá dài) | human-samples.md Mục 15B.1 & Mục 4.1 (Ví dụ: "社会人になってから...耐えられず..." - Tách chuỗi thể て)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Độc thoại cụt) | human-samples.md Mục 15B.3 & Mục 12.1 (Ví dụ: "白鴉からしてみれば至極当然、アホの極みである" - Ngắt câu cụt đanh thép)`
-    - *Ví dụ tham khảo các chỉ mục ví dụ đối chiếu khác trong `human-samples.md` (thoát word-by-word, tách vế nhượng bộ, tinh giản cấu trúc hành chính...):*
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 3.1 (Ví dụ: "単純に強いが、強いばかりではない" - Thoát bẫy dịch word-by-word máy móc)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | human-samples.md Mục 17A.1 (Ví dụ: "成果に繋がっていないだけで..." - Tách vế nhượng bộ ～だけで)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Tránh danh từ hóa "sự + động từ") | human-samples.md Mục 9.2 (Ví dụ: "khả năng bảo trì" - Tinh giản cấu trúc hành chính khô cứng)`
-    - *Ví dụ khóa nhịp chống bồi liên từ (Trụ cột 2):*
-      `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 1 (Khóa nhịp 1:1 mặc định) | human-samples.md Mục 15A (Ví dụ: "空中戦では竜の魔女に一日の長があった..." - Cấm bồi cặp liên từ)`
+  - **Khi sửa sắc thái tường thuật theo Trụ cột 2 hoặc 4.** Sau nhãn trụ cột, dẫn mục đã dùng, chẳng hạn `expression-guide.md Mục 2.1`. Ghi rõ sắc thái JP trong `reason`.
+  - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc chỉnh nhịp câu):**
+    - Ghi nhãn `Trụ cột 1`, rồi dẫn `expression-guide.md Mục 1` (hoặc mục con `1.1`–`1.11`, `3.1`–`3.3`) khi sửa cú pháp/diễn đạt, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Khi áp dụng tiêu chí chung, dùng Mục 1 và ghi lý do cụ thể trong `reason`.
+    - *Ví dụ áp dụng `expression-guide.md`:*
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Chuỗi thể て quá dài)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Độc thoại cụt)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.9 (Tách vế nhượng bộ kẹp giữa)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tránh danh từ hóa cứng trong văn kỹ thuật)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Không thêm tiền tố 'vị' trước chức danh)`
+    - *Ví dụ giữ nhịp gốc khi bản Việt đã thuận (Trụ cột 2):*
+      `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 1 (Giữ nhịp gốc khi bản Việt đã thuận)`

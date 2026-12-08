@@ -88,16 +88,6 @@ def load_expression_sections():
 
 
 TECHNIQUE_HEADING = re.compile(r"^###\s+(\d+\.\d+)\. (.+)$", re.MULTILINE)
-SAMPLE_LINKS = re.compile(r"^(?:- )?\*\*Mẫu (đối chiếu|nạp theo pha):\*\*\s+(.+)$", re.MULTILINE)
-
-
-def linked_ids(body, kind):
-    return [
-        code.upper()
-        for label, value in SAMPLE_LINKS.findall(body)
-        if label == kind
-        for code in re.findall(r"\x60([^\x60]+)\x60", value)
-    ]
 
 
 def expression_items(sections):
@@ -119,67 +109,41 @@ def resolve_technique_code(code):
 
 
 def _compact_technique_body(body: str) -> str:
-    """Rút gọn phần phân tích dài của kỹ thuật, giữ tiêu đề, dấu hiệu, cách xử lý và mã mẫu."""
+    """Rút gọn phần phân tích dài của kỹ thuật, giữ tiêu đề, dấu hiệu và cách xử lý."""
     out = []
     for line in body.splitlines():
         s = line.strip()
         if s.startswith("### ") or any(
-            k in s for k in ("Dấu hiệu nhận diện", "Cách xử lý", "Kỹ thuật xử lý", "Mẫu đối chiếu")
+            k in s for k in ("Dấu hiệu nhận diện", "Cách xử lý", "Kỹ thuật xử lý", "Cách giữ nhịp")
         ):
             out.append(line)
     return "\n".join(out)
 
 
 def print_expression_pack(sections, phase, selected, *, compact: bool = False):
-    from sample_extractor import index_sample_examples, load_human_samples, parse_sections
-
-    examples = index_sample_examples(parse_sections(load_human_samples()), syntax_only=True)
     items = expression_items(sections)
-    mappings = {}
-    for code, body in items.items():
-        ids = linked_ids(body, "đối chiếu")
-        phase_ids = linked_ids(body, "nạp theo pha")
-        if not ids:
-            sys.exit(f"{EXPRESSION_GUIDE_PATH.name} Mục {code} thiếu mã mẫu đối chiếu.")
-        if "." not in code and not phase_ids:
-            sys.exit(f"Mục {code} thiếu mã mẫu nạp theo pha.")
-        if not set(phase_ids).issubset(ids):
-            sys.exit(f"Mẫu nạp theo pha phải có trong dòng mẫu đối chiếu của Mục {code}.")
-        for sample in ids:
-            if sample not in examples:
-                sys.exit(f"{EXPRESSION_GUIDE_PATH.name} Mục {code} dẫn tới mẫu chưa có: {sample}.")
-        mappings[code] = ids
 
     if phase:
         label = "Chuẩn bị & Dịch chương" if phase == "preflight" else "Audit"
         print(f"# Hướng dẫn diễn đạt — {label}")
-    print(f"Nguồn hướng dẫn: {EXPRESSION_GUIDE_PATH.name}. Nguồn mẫu: human-samples.md.")
+    print(f"Nguồn hướng dẫn: {EXPRESSION_GUIDE_PATH.name} (đã tích hợp ví dụ JP–VI).")
     if phase:
         if phase == "preflight":
-            print("Học và áp dụng xuyên suốt quá trình tiền kiểm, dịch toàn chương (Pha 2) và rà bản Việt (Pha 3), kể cả với các câu không khóa. Tự chọn mã mẫu phù hợp để xem ví dụ JP-VI bằng sample_extractor.py -s <mã> --syntax.")
+            print("Học và áp dụng xuyên suốt quá trình tiền kiểm, dịch toàn chương (Pha 2) và rà bản Việt (Pha 3), kể cả với các câu không khóa.")
         else:
-            print("Đối chiếu từng đề xuất với JP và cả đoạn VI. Tự chọn mã mẫu phù hợp để xem ví dụ JP-VI bằng sample_extractor.py -s <mã> --syntax khi cách ngắt hoặc mức độ biểu cảm còn nghi vấn.")
+            print("Đối chiếu từng đề xuất với JP và cả đoạn VI khi cách ngắt hoặc mức độ biểu cảm còn nghi vấn.")
         for num in sections:
             sec_key = str(num)
             print(f"\n{items[sec_key]}")
-            if not compact:
-                for sample in linked_ids(items[sec_key], "nạp theo pha"):
-                    print(f"\n📌 human-samples.md Mục {sample}\n{examples[sample]}")
             for code, body in items.items():
                 if code.startswith(f"{sec_key}."):
                     print(f"\n{_compact_technique_body(body) if compact else body}")
-        print("\n## Tra ví dụ chi tiết từ human-samples.md")
-        print("- Dùng `python -B .agents/skills/novel-translator/scripts/sample_extractor.py -s <mã_mẫu> --syntax` để xem ví dụ JP-VI cho các kỹ thuật khớp với chương.")
-        print("- Hoặc dùng `python -B .agents/skills/novel-translator/scripts/style_extractor.py --technique <mã>` để xem gộp kỹ thuật và toàn bộ mẫu đối chiếu.")
         return
 
     for code in dict.fromkeys(map(resolve_technique_code, selected)):
         if code not in items:
             sys.exit(f"Không tìm thấy mã kỹ thuật {code} trong {EXPRESSION_GUIDE_PATH.name}.")
         print(f"\n{_compact_technique_body(items[code]) if compact else items[code]}")
-        if not compact:
-            for sample in mappings[code]:
-                print(f"\n📌 human-samples.md Mục {sample}\n{examples[sample]}")
 
 
 def print_style_index(sections: dict):
@@ -196,7 +160,7 @@ def print_style_index(sections: dict):
     print("  2. Trích xuất chi tiết mục:   python -B style_extractor.py 8 10       (Trích xuất Mục 8 và Mục 10)")
     print("  3. Trích xuất với cờ -s:      python -B style_extractor.py -s 9        (Trích xuất Mục 9 Kính ngữ)")
     print("  4. Nạp hướng dẫn theo pha:  python -B style_extractor.py --phase preflight")
-    print("  5. Tra kỹ thuật và mẫu:     python -B style_extractor.py --technique 1.2 2.1")
+    print("  5. Tra kỹ thuật diễn đạt:   python -B style_extractor.py --technique 1.2 2.1")
     print("=" * 95)
 
 
@@ -298,8 +262,6 @@ def main():
         extract_sections(sections, target_nums, compact=args.compact)
 
     if args.out:
-        if args.phase or args.technique:
-            import sample_extractor  # noqa: F401
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             run_output()

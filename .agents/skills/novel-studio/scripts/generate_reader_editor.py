@@ -676,9 +676,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         const isApplied = state.appliedProposals.has(p.id);
         const isSelected = state.selectedProposalsForBatch.has(p.id);
         const isExpanded = state.expandedAccordionIds.has(p.id);
-        const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
-        const refBadge = isHuman
-          ? '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Mẫu Vàng</span>'
+        const isExpr = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
+        const refBadge = isExpr
+          ? '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Diễn đạt</span>'
           : '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 Anti-AI</span>';
 
         const cardBorderClass = isApplied
@@ -964,9 +964,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       const refEl = document.getElementById('drawer-reference');
       if (refEl) refEl.innerText = p.reference;
 
-      const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
-      let badgeHtml = isHuman
-        ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Mẫu Vàng human-samples</span>'
+      const isExpr = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
+      let badgeHtml = isExpr
+        ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Hướng dẫn diễn đạt</span>'
         : '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 4 Trụ Cột / Anti-AI</span>';
 
       if (state.appliedProposals.has(proposalId)) {{
@@ -1153,7 +1153,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       }}
 
       // Restore proposal button styling
-      const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
+      const isHuman = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
       const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
       const btnProposal = document.getElementById(`btn-proposal-${{proposalId}}`);
       if (btnProposal) {{
@@ -2391,7 +2391,7 @@ def build_proposal_pills_html(proposals):
     actions = []
     for p in proposals:
         p_id = p.get("id", 1)
-        is_human = "human-samples" in p.get("reference", "").lower()
+        is_human = any(k in p.get("reference", "").lower() for k in ("expression-guide", "human-samples"))
         badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
         badges.append(f"""
           <button id="btn-proposal-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-full {badge_style} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">

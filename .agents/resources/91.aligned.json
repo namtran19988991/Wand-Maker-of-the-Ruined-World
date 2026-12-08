@@ -1,0 +1,424 @@
+{
+  "chapter": "91",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "91　修羅場",
+      "vi_text": "# Chương 91: Cảnh hỗn loạn"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "子供に親のドロドロした修羅場なんて見せるもんじゃない。\n\n俺は寂しがってついてこようとするモクタンの燃える髪を鉄鋼羊耐火手袋を使って撫で、梳かし、落ち着かせてから、お留守番を言いつけた。そして玄関で噴火しているヒヨリに合流する。\n\nお前のカーチャンをシバいたらすぐ戻るから。今度は80年も留守にしたりはしない。安心してくれ。\n\n「来たか。さっさと品川に……背負っていくか？　一緒に走るか？」\n\n「おんぶ一択だろ。お前チーターより速いじゃん」",
+      "vi_text": "Không nên cho trẻ con xem cảnh hỗn loạn lằng nhằng của phụ huynh.\n\nMokutan thấy cô đơn nên định đi theo. Tôi dùng găng tay chống cháy Cừu Thép vuốt ve, chải mái tóc đang cháy cho con bé bình tĩnh lại rồi dặn ở nhà trông nhà. Sau đó tôi ra chỗ Hiyori đang bùng nổ ở cửa trước.\n\nĐánh cho mẹ nhóc một trận xong là về ngay thôi. Lần này sẽ không đi vắng tận 80 năm nữa đâu. Cứ yên tâm đi.\n\n\"Anh ra rồi à. Đi Shinagawa nhanh thôi... Để tôi cõng anh nhé? Hay chạy cùng nhau?\"\n\n\"Chỉ có nước cõng thôi chứ còn gì nữa. Cô chạy còn nhanh hơn cả báo săn mà.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "時速100kmとか120kmとか、それぐらいの速度を素で出す女に俺の足でついていける訳がない。首を横に振ると、ヒヨリは怒りを抑え込もうとしてイライラしながらも教えてくれた。\n\n「いや、吸血の自己強化魔法の迂回詠唱が70年前に完成している。大利でも自己強化をかければ馬ぐらいの速度は出せる」\n\n「マジか。詠唱教えてくれ」\n\n吸血の自己強化魔法は、たった１Kの魔力消費に釣り合わない壊れ性能魔法の一つだ。\n\n発音不可音が混ざっている事と、血液を消費するため貧血リスクがあり乱用できないのがネックだが、それを差し引いても強い。超越者御用達の基本魔法である。",
+      "vi_text": "Một người phụ nữ cứ chạy bình thường thôi cũng đạt vận tốc cỡ 100 hay 120 km/h thì đôi chân tôi làm sao mà theo kịp được. Thấy tôi lắc đầu, Hiyori tuy đang bực bội cố nén giận nhưng vẫn giải thích cho tôi nghe.\n\n\"Không, niệm chú đường vòng cho ma pháp tự cường hóa của Hấp Huyết đã hoàn thành từ 70 năm trước rồi. Kể cả Oori nếu tự cường hóa thì cũng chạy được tốc độ cỡ con ngựa đấy.\"\n\n\"Thật á? Dạy tôi câu niệm chú đi.\"\n\nMa pháp tự cường hóa của Hấp Huyết là một trong những ma pháp có hiệu năng bá đạo không tương xứng với lượng ma lực tiêu hao vỏn vẹn 1K.\n\nNhược điểm của nó là có lẫn âm không thể phát âm và do tiêu hao máu nên có nguy cơ thiếu máu, không thể lạm dụng được, nhưng bỏ qua chuyện đó thì vẫn rất mạnh. Đây là ma pháp cơ bản được những người siêu việt ưa dùng."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "しかし、昔から散々利便性が高いと言われてきたにも関わらず、俺が生きている間にはついぞ迂回詠唱が完成しなかった。\n\n俺が死んだ後さらに10年もかかったあたり、迂回詠唱開発は相当難航したとみえる。\n\n実質近未来にワープした気分だ。この感じだと相当色々技術が発達してそう。\n\n吸血の自己強化魔法は原文を知っていたし散々聞いた事もあったので、少しレクチャーを受けるだけで迂回詠唱もすぐに覚えられた。\n\n俺は早速自己強化魔法を唱え、ヒヨリは唱えず、走り出す。",
+      "vi_text": "Thế nhưng, dù từ xưa đã được ca ngợi hết lời là vô cùng tiện lợi, suốt thời gian tôi còn sống, niệm chú đường vòng cho nó vẫn không thể hoàn thành.\n\nNhìn việc sau khi tôi chết còn mất thêm tận 10 năm nữa thì xem ra quá trình phát triển niệm chú đường vòng đã gặp trở ngại không nhỏ.\n\nCảm giác như tôi vừa dịch chuyển thẳng tới tương lai gần vậy. Tình hình này thì chắc đủ thứ công nghệ đã phát triển mạnh rồi.\n\nTôi đã biết bản gốc của ma pháp tự cường hóa của Hấp Huyết lại từng nghe qua vô số lần rồi, nên chỉ cần được hướng dẫn sơ qua một chút là tôi đã nhanh chóng thuộc được câu niệm chú đường vòng.\n\nTôi lập tức niệm ma pháp tự cường hóa, còn Hiyori thì không cần niệm, rồi cả hai bắt đầu chạy."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「うっおわ！？　はやっ、速い！」\n\n「いきなり全力疾走しようとするな。段々速度を上げて慣らしていけ、それとカーブは速度を落とせ」\n\n走り出してすぐに足が絡まって転びそうになった俺を、ヒヨリは並走して支えアドバイスをくれる。\n\nまるで超人になったようだった。軽く脚に力を込めるだけでグングン前に進む。全力を出せば時速60kmぐらいか？　でも、いきなりそんな速さで走ったらスッ転ぶ事は目に見えているので、アドバイス通り時速40kmぐらいにおさえて慣らしていく。\n\n「すっげぇ。風！　俺は風になってる！」",
+      "vi_text": "\"U-uoa!? Nhanh, nhanh quá!\"\n\n\"Đừng có đột ngột chạy hết tốc lực ngay như thế. Tăng tốc từ từ để làm quen đã, với lại vào cua thì nhớ giảm tốc độ đi.\"\n\nVừa chạy ra đã líu chân suýt ngã, tôi được Hiyori chạy song song bên cạnh đỡ lấy rồi chỉ dẫn thêm.\n\nCảm giác cứ như biến thành siêu nhân vậy. Chỉ cần dồn chút sức vào chân là người đã lao vùn vụt về phía trước. Nếu chạy hết sức chắc lên được tầm 60 km/h nhỉ? Nhưng mà đột ngột chạy nhanh cỡ đó thì chắc chắn sẽ ngã chổng vó mất, nên tôi nghe theo lời khuyên, giữ ở mức khoảng 40 km/h để làm quen dần.\n\n\"Đỉnh thật đấy. Gió kìa! Tôi đang hóa thành gió luôn rồi!\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "片手を横に伸ばし手のひらを広げ風を感じていると、ヒヨリは微笑ましそうに笑った。\n\nこうして横を走ってみるとヒヨリがめちゃくちゃ力を抜いて俺に速度を合わせてくれているのがよく分かった。小学生にあわせて走るオリンピック陸上選手のような感覚に違いない。なんかちょっと悔しい。\n\n「街道を通って品川まで走るぞ。途中で自己強化が切れたら私に言え。治癒魔法で失血を治せば何度でも魔法をかけなおせる」\n\n「あ、そのコンボできるんだ？　街道ってのは？」\n\n「だいたい旧鉄道沿いにある幹線道路だ。こんな速度で走る人間が狭い道を走ったら危ないだろう？」",
+      "vi_text": "Thấy tôi dang một tay sang ngang, xòe lòng bàn tay cảm nhận luồng gió, Hiyori bật cười vẻ thích thú.\n\nChạy bên cạnh thế này tôi mới nhận ra rõ là Hiyori đang thả lỏng hết cỡ để chỉnh tốc độ cho khớp với tôi. Cảm giác chắc y hệt vận động viên điền kinh Olympic chạy theo học sinh tiểu học vậy. Thấy hơi ấm ức một chút.\n\n\"Chúng ta sẽ chạy dọc theo đại lộ tới Shinagawa. Giữa đường mà ma pháp tự cường hóa hết tác dụng thì báo tôi. Chỉ cần dùng ma pháp trị liệu chữa mất máu là niệm lại bao nhiêu lần cũng được.\"\n\n\"Ồ, dùng được combo đó luôn à? Mà đại lộ là gì thế?\"\n\n\"Đại khái là tuyến đường trục chính chạy dọc theo đường sắt cũ. Người chạy ở tốc độ này mà đi đường hẹp thì nguy hiểm đúng không?\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「確かに」\n\n話しながら少しずつ速度を上げていく。奥多摩を出て青梅市に入ると、すっかり景色が変わっていた。年々少しずつ老朽化していっていた建物群は消え、濃霧の漂う森になっている。深い森の香りがもはや俺の知っている青梅とは別世界になった事を教えてくれる。\n\nそれでも倒壊し苔むした塀の残骸とか、蔦の巻き付いた崩れかけの電柱がちらほら見えて、文明社会の名残を感じさせた。\n\nチラリと顔色を窺うが、ヒヨリは特に何かを感じた様子は無い。かなりピキっているから感慨に浸るどころではないだけかも知れないけど、80年経てば全ては過去の思い出なのだろう。\n\n霧深い森林地帯と化した青梅を抜け、ヒヨリの指示で街道に入ると、しっかりした造りの石畳の道路がまっすぐ伸びていた。",
+      "vi_text": "\"Công nhận.\"\n\nVừa nói chuyện, tôi vừa tăng tốc dần lên. Ra khỏi Okutama tiến vào thành phố Ome, cảnh vật đã thay đổi hoàn toàn. Những dãy nhà ngày một xuống cấp theo từng năm tháng nay đã biến mất, nhường chỗ cho một khu rừng sương mù dày đặc. Mùi hương của khu rừng sâu cho tôi biết nơi này đã trở thành một thế giới khác hẳn với Ome mà tôi từng biết.\n\nDù vậy, đây đó vẫn thấp thoáng vài mảnh tường rào đổ nát phủ đầy rêu xanh hay những cột điện sắp sập bị dây leo quấn quanh, gợi lại dấu tích của xã hội văn minh xưa.\n\nTôi liếc nhìn sắc mặt, nhưng Hiyori không có vẻ gì là đặc biệt xúc động. Cũng có thể vì đang cáu tiết lắm nên cô ấy không còn tâm trí đâu mà hoài niệm, nhưng đã qua 80 năm rồi thì hẳn mọi thứ cũng chỉ còn là kỷ niệm quá khứ thôi.\n\nThoát khỏi Ome nay đã hóa thành vùng rừng sương mù dày đặc, tôi làm theo chỉ dẫn của Hiyori rẽ vào đại lộ, thấy một con đường lát đá xây dựng chắc chắn trải dài thẳng tắp."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "街道の両脇には煉瓦や石でできた三、四階建てのアパートや店が立ち並び、煙突から煙を出している。\n\n焼きたてパンの旨そうな匂いやカレーのものらしき香辛料の香りが通りまで漂っていて、今が昼時である事を思い出させた。\n\nほー、今の市街地ってこんな感じなのか。もう全然ポストアポカリプスって感じじゃないな。蒸気機関の時代。スチームパンクあたりの時代感を感じる。\n\n……と、思って空を見上げると、小型ドラゴンがツバメを数羽引きつれ編隊を組んで飛んでいくのが見えた。\n\n地上に目を下ろせば、交番に立っている武装したでっかい人型ゴーレムが、連れ立って走る俺達をグレムリン製らしき単眼モノアイでじーっと目で追ってくる。",
+      "vi_text": "Dọc hai bên đại lộ là những khu chung cư và cửa tiệm ba, bốn tầng xây bằng gạch hoặc đá đứng san sát nhau, khói bốc lên từ các ống khói.\n\nMùi bánh mì mới nướng thơm ngon cùng hương gia vị giống mùi cà ri lan tỏa ra tận ngoài đường, nhắc tôi nhớ ra bây giờ đang là giờ ăn trưa.\n\nỒ, khu đô thị bây giờ trông như thế này à. Không còn chút cảm giác hậu tận thế nào nữa rồi. Thời đại động cơ hơi nước. Cho cảm giác giống tầm thời đại Steampunk vậy.\n\n...Đang nghĩ thế thì ngước lên trời, tôi thấy một con rồng cỡ nhỏ dẫn theo vài con chim én bay thành đội hình lướt qua.\n\nHạ mắt xuống mặt đất, một con Golem hình người to đùng mang vũ trang đứng ở chốt cảnh sát đang dùng con mắt đơn trông như làm từ Gremlin dõi theo chằm chằm hai đứa tôi đang chạy cùng nhau."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "スチームパンクではないな？\n\nマジックパンクって感じだ。\n\n真昼間に街道を爆走しているのは俺とヒヨリだけでなく、他にもチラホラと走ってる人がいたし、額にグレムリンを持っているでっけぇ虎（魔獣か？）に乗っている騎手ライダーさんも多い。\n\nだが、キュアノスを持っている青の魔女は少し浮いていた。こっちを見てヒソヒソ話す市民もいて、居心地が悪い。\n\nこっち見んな。気にしないでくれ、俺の事は道端の石か雑草とでも思ってくれねぇかな？　意識を向けられるとストレス溜まる。",
+      "vi_text": "Không phải Steampunk rồi nhỉ?\n\nTrông giống Magicpunk hơn.\n\nGiữa ban ngày ban mặt, người chạy băng băng trên đại lộ không chỉ có tôi với Hiyori, mà lác đác cũng có những người khác đang chạy, lại còn có rất nhiều người cưỡi những con hổ to đùng (ma thú à?) có gắn Gremlin trên trán nữa.\n\nThế nhưng, Lam Phù Thủy cầm theo Kyanos trông vẫn hơi lạc quẻ. Thậm chí có vài người dân nhìn sang phía này rồi thì thầm to nhỏ, khiến tôi thấy không thoải mái chút nào.\n\nĐừng nhìn qua đây. Đừng để ý đến tôi, cứ coi tôi là cục đá hay ngọn cỏ ven đường đi được không? Bị người ta chú ý là tôi căng thẳng đấy."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "これだから街中を昼間に出歩くのは嫌なんだ。\n\nしかし、継火がしでかした放火ックスについては俺も無関係ではない。\n\n火蜥蜴たちの親権を確実に獲るためにも、修羅場に同席する必要がある。\n\n「なあ、近道しないか？　建物の上ぴょんぴょん飛べば一直線で品川まで行けるんじゃないか」\n\n「できるが、禁止されている。前時代にドローン飛行規制があっただろう？　アレと同じだ」",
+      "vi_text": "Bởi thế nên tôi mới ghét ra phố giữa ban ngày.\n\nThế nhưng, về vụ mây mưa phóng hỏa mà Kế Hỏa gây ra thì tôi cũng không phải hoàn toàn vô can.\n\nĐể giành chắc quyền nuôi dưỡng đám kỳ giông lửa, tôi cũng cần phải có mặt ở cảnh hỗn loạn này.\n\n\"Này, mình đi đường tắt đi? Cứ nhảy phóc qua nóc mấy tòa nhà là đi một đường thẳng tới Shinagawa được còn gì?\"\n\n\"Làm thì được, nhưng bị cấm rồi. Thời đại trước cũng có quy định hạn chế bay drone đúng không? Y hệt cái đó đấy.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「あー、確かに」\n\n一人、二人ならいざ知らず。何千何万という人々が屋上ルートを走ると確かに困りそうだ。\n\n衝突事故やら落下事故やら、凄い事になるのは間違いない。あと自分の家の屋根の上をバタバタ人が跳んでいくのも迷惑そう。通行人に瓦を踏み割られたら弁償させるの大変じゃね？　って話でもある。\n\n時代が進み、技術が進み、法整備や規制も進む。80年後の世界に馴染むまで苦労しそうだ……いや、80年前の世界でも全然馴染まず浮きまくってたし、今更か。\n\nやがて強化魔法が切れ失速し、ヒヨリに治癒魔法で失った血を増やしてもらう。",
+      "vi_text": "\"À, công nhận.\"\n\nMột, hai người thì còn đỡ. Chứ hàng nghìn hàng vạn người mà chạy theo tuyến mái nhà thì đúng là rắc rối thật.\n\nChắc chắn sẽ xảy ra đủ thứ tai nạn va chạm với rơi ngã kinh khủng lắm. Với lại có người cứ chạy rầm rập nhảy qua mái nhà mình cũng phiền phức nữa. Chưa kể nếu bị người qua đường dẫm vỡ ngói thì bắt họ đền bù cũng vất vả chứ đùa à?\n\nThời đại tiến lên, công nghệ tiến lên, luật pháp và quy định cũng phát triển theo. Có vẻ sẽ chật vật mới hòa nhập được với thế giới 80 năm sau đây... À không, ngay ở thế giới 80 năm trước tôi cũng có hòa nhập được đâu, lạc lõng suốt ấy chứ, giờ mới lo thì muộn rồi.\n\nKhông lâu sau, ma pháp cường hóa hết hiệu lực khiến tôi giảm tốc, nên tôi nhờ Hiyori dùng ma pháp trị liệu hồi phục lại lượng máu đã mất."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "温かな光に癒されている間に、俺はまたもや面白そうなものを見つけてしまう。\n\nフクロスズメの近縁種っぽいツバメが、アパートの郵便受けに腹袋からドバドバ出した手紙を嘴で咥えては突っ込んでいた。足につけられた金の足輪の輝きは、ヒヨリが椅子に変身させる時に使っていた金属とそっくりだ。\n\n「なあ、あのツバメの足についてる金の足輪。アレってなんだ？」\n\n「識別用の足輪だ。それとあれは金じゃない。深淵金アビスゴールドだな」\n\n「ほう……！」",
+      "vi_text": "Trong lúc đang được ánh sáng ấm áp chữa lành, tôi lại vô tình trông thấy một thứ trông rất thú vị.\n\nMột con chim én trông giống họ hàng gần của chim sẻ túi đang lôi ào ào từng xấp thư từ túi bụng ra, rồi dùng mỏ ngậm nhét vào hòm thư của khu chung cư. Ánh sáng lấp lánh trên chiếc vòng chân màu vàng gắn ở chân nó trông giống hệt thứ kim loại Hiyori đã dùng lúc biến ra chiếc ghế.\n\n\"Này, cái vòng màu vàng đeo ở chân con chim én kia. Cái đó là gì thế?\"\n\n\"Vòng chân dùng để nhận diện đấy. Với lại cái đó không phải vàng đâu. Là Abyss Gold đấy.\"\n\n\"Ồ...!\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "魅惑的なカッコイイ単語に全身がソワッとする。\n\nむむむ、どうやらこれ以上目移りしたり質問したりしない方が良さそうだな。継火の問題そっちのけで80年後の新技術に夢中になってしまいそうだ。\n\n何度か強化魔法かけなおし休憩を挟みつつ、俺達は小一時間で品川区の火継邸に到着した。\n\n火継邸は都心の真ん中にドドンと建っている豪勢なお屋敷だった。広い敷地はぐるりと高い鉄柵で囲まれ、高い植え込みで中を覗けないようになっている。\n\n品川区はもうもうと煙を立ち昇らせる排煙塔が何本も立ち並び、唸りを上げる工場が林立する工業地帯に変わっていたが、そんな中で火継邸は交通の便が良さそうな場所にバカ広い土地を使って建っている。金持ちだ。儲けてるねぇ、火継一族！",
+      "vi_text": "Nghe cái từ vừa cuốn hút vừa ngầu ấy mà cả người tôi cứ rần rần phấn khích.\n\nHừm, xem ra không nên mải nhìn ngang nhìn dọc hay hỏi thêm nữa thì hơn. Không khéo tôi lại bỏ mặc chuyện của Kế Hỏa mà mê mẩn mấy công nghệ mới sau 80 năm mất.\n\nVừa đi vừa dừng lại vài lần để niệm lại ma pháp cường hóa, khoảng gần một tiếng sau, chúng tôi đã tới dinh thự Truyền Hỏa ở quận Shinagawa.\n\nDinh thự Truyền Hỏa là một căn biệt thự bề thế nằm sừng sững ngay giữa trung tâm thành phố. Khuôn viên rộng lớn được bao quanh bởi hàng rào sắt cao, cùng hàng cây bụi cắt tỉa cao vút để bên ngoài không thể nhìn trộm vào trong.\n\nQuận Shinagawa đã biến thành khu công nghiệp với những tháp xả khói nghi ngút và nhà máy chạy ầm ầm mọc san sát, vậy mà giữa nơi đó, dinh thự Truyền Hỏa lại xây trên một khu đất rộng kinh khủng ngay vị trí trông rất thuận tiện đi lại. Giàu thật. Kiếm bộn quá nhỉ, gia tộc Truyền Hỏa!"
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "俺が火継邸の門扉のお洒落デザインを観察して自分ならどうデザインするか考えている内に、ヒヨリは門の守衛に話を通した。\n\n懐から何やら銀色のカードを出して見せ、カードをチェックした守衛に何事か言づける。守衛は慌てて門を開け、伝言を伝えに急いでお屋敷の中に入っていった。\n\nちょっとちょっと、今のはなんですか？　面白そうな事してなかった？　免許証見せたわけじゃないだろ？　銀色のカードだったけど、見た事もない材質だったぞ。\n\n「今のは？　なあ今のは？　身分証っぽいのは分かるけど絶対普通の材質じゃないんだろ？」\n\n「真空銀ホロウシルバーだよ。後でいくらでも説明してやる。興味を惹かれるのは分かるが、今は継火に集中させてくれないか？」",
+      "vi_text": "Trong lúc tôi đang quan sát thiết kế thời thượng của cánh cổng dinh thự Truyền Hỏa rồi nghĩ xem nếu là mình thì sẽ thiết kế thế nào, Hiyori đã trao đổi xong với người gác cổng.\n\nCô ấy rút từ trong áo ra một tấm thẻ màu bạc gì đó đưa ra, rồi nhắn nhủ điều gì đó với người gác cổng sau khi anh ta kiểm tra xong tấm thẻ. Người gác cổng vội vàng mở cổng rồi chạy nhanh vào trong dinh thự để chuyển lời.\n\nKhoan đã nào, cái vừa rồi là gì thế? Trông cứ như vừa làm chuyện gì thú vị ấy nhỉ? Đâu phải đưa bằng lái xe ra xem đâu đúng không? Tấm thẻ màu bạc kia làm bằng thứ chất liệu mà tôi chưa từng thấy bao giờ đấy.\n\n\"Cái vừa rồi là gì thế? Này, cái vừa rồi ấy? Tôi biết trông nó giống thẻ căn cước, nhưng chắc chắn không phải chất liệu bình thường đúng không?\"\n\n\"Là Hollow Silver đấy. Lát nữa tôi giải thích bao nhiêu cũng được. Tôi biết anh thấy hứng thú, nhưng bây giờ để tôi tập trung vào chuyện của Kế Hỏa được không?\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "言いながら、ヒヨリは見事に手入れされた広い中庭を横切り、慌ただしく玄関から出てきた若い女性と相対する。\n\n二十代ぐらいのその女性は黒髪黒眼の純日本人だったが、どことなく継火の魔女の面影があった。手に継火を封じた火守乃杖を持っている事から察するに、当代の火継の魔女に違いない。\n\n俺はそっとヒヨリの背中に隠れ、気配を消した。\n\nヒヨリ、交渉とかは全部任せた！　やっちまってくれ。\n\n俺は継火がボコられるのを見て、火蜥蜴全員分の親権が保証されればそれでいいから。\n\n「ようこそ当家へ、青の魔女様。大至急の御用と伺いましたが……？」",
+      "vi_text": "Vừa nói, Hiyori vừa băng qua khu sân trong rộng lớn được chăm chút gọn gàng, đứng đối diện với một cô gái trẻ đang vội vã từ cửa chính bước ra.\n\nCô gái tầm ngoài hai mươi tuổi ấy có mái tóc đen, đôi mắt đen thuần chất Nhật Bản, nhưng thấp thoáng vẫn có nét giống Kế Hỏa Phù Thủy. Nhìn cây Hỏa Thủ Nãi Trượng phong ấn Kế Hỏa trên tay cô ấy thì chắc chắn đây là Truyền Hỏa Phù Thủy đương nhiệm rồi.\n\nTôi lặng lẽ nấp ra sau lưng Hiyori, cố giấu nhẹm sự hiện diện của mình.\n\nHiyori, chuyện đàm phán gì đó giao hết cho cô đấy! Cứ làm tới đi.\n\nTôi chỉ cần đứng xem Kế Hỏa bị đánh tơi bời rồi được đảm bảo quyền nuôi dưỡng tất cả đám kỳ giông lửa là đủ rồi.\n\n\"Hoan nghênh Lam Phù Thủy-sama đến với nhà chúng tôi. Nghe báo ngài có việc hết sức khẩn cấp...?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "「家庭の問題だ。継火の魔女と私の間に生まれた隠し子が見つかった。事情を問い詰めるから、火守乃杖の封印を解いて継火を出してくれ」\n\n「…………。はい？」\n\n火継の魔女は神妙にヒヨリの言葉を聞き、意味を咀嚼しようとして失敗し聞き返した。\n\nそれはそう。\n\n「あ、あの。失礼ですが、御先祖様は魔女、女性であったと言い伝えられています。青の魔女様も女性でいらっしゃいますよね？　お二人の間の隠し子とはどういう……？」",
+      "vi_text": "\"Là chuyện gia đình. Tôi vừa phát hiện ra đứa con riêng giữa Kế Hỏa Phù Thủy và tôi. Tôi muốn gặng hỏi cho ra lẽ nên hãy giải phong ấn Hỏa Thủ Nãi Trượng để Kế Hỏa ra ngoài đi.\"\n\n\"...... Dạ?\"\n\nTruyền Hỏa Phù Thủy nghiêm túc lắng nghe lời Hiyori, cố tiêu hóa ý nghĩa nhưng không được rồi hỏi lại.\n\nCũng phải thôi.\n\n\"À, ừm. Xin thất lễ, nhưng theo lời truyền lại thì vị tổ tiên của chúng tôi là phù thủy, tức là nữ giới. Lam Phù Thủy-sama cũng là nữ giới phải không ạ? Đứa con riêng giữa hai vị nghĩa là sao ạ...?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "「それが分からないから事情を説明させに来たんだ。私だって知りたい。だが、継火がどういう方法でか私を……ヤッたのは間違いない。80年も昔の先祖の性的醜聞なんて聞きたくないだろうが、継火には説明義務がある。継火の封印を解いてくれ」\n\n「は、はあ……？　そちらの男性は？」\n\n「継火の娘の養父だ。今回の件に立ち会ってもらう」\n\n紹介され、俺はヒヨリの背中に隠れ小さくなった。\n\nどうも、養父です。",
+      "vi_text": "\"Chính vì không biết nên tôi mới tới đây bắt cô ta giải thích cho rõ. Bản thân tôi cũng muốn biết đây. Nhưng chắc chắn là Kế Hỏa đã dùng cách nào đó để... làm chuyện đó với tôi. Chắc cô cũng không muốn nghe bê bối tình dục từ tận 80 năm trước của tổ tiên mình đâu, nhưng Kế Hỏa có nghĩa vụ phải giải thích. Mở phong ấn cho Kế Hỏa đi.\"\n\n\"V-vâng...? Còn người đàn ông đi cùng ngài là?\"\n\n\"Cha nuôi của con gái Kế Hỏa. Anh ấy sẽ làm chứng cho vụ này.\"\n\nĐược giới thiệu xong, tôi càng thu mình lại nấp sau lưng Hiyori.\n\nXin chào, tôi là cha nuôi đây."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "事情は大体知ってますが、継火の口から全部白状させるのがスジだと思ってます。\n\n「事情は呑み込みきれませんが、一族の掟でして、この杖の封印は御先祖様が抱える身体的問題の解決手段が見つかった時にのみ解く事になっております。\n\nその手段をお持ちなのですか？　そうでないなら、四代目火継の魔女として、例え青の魔女様の御要望であっても応えかねます」\n\n「問題ない。継火を癒す手段は用意した。封印が解けた後どうなるかは継火次第だが」\n\nゴキゴキ指を鳴らし、額に青筋を浮かべながら言うヒヨリはとても「問題ない」ようには見えなかった。",
+      "vi_text": "Đầu đuôi chuyện tôi cũng biết đại khái rồi, nhưng tôi nghĩ để chính miệng Kế Hỏa khai hết ra mới đúng lẽ.\n\n\"Tuy tôi vẫn chưa thể hiểu hết đầu đuôi, nhưng gia quy của gia tộc quy định rằng chỉ được giải phong ấn cây trượng này khi đã tìm ra cách giải quyết vấn đề thể chất của vị tổ tiên.\n\nNgài đã có phương pháp đó chưa ạ? Nếu chưa thì với tư cách là Truyền Hỏa Phù Thủy đời thứ tư, dù là yêu cầu của Lam Phù Thủy-sama, tôi cũng không thể đáp ứng được.\"\n\n\"Không vấn đề gì. Tôi đã chuẩn bị cách chữa cho Kế Hỏa rồi. Còn sau khi giải phong ấn sẽ ra sao thì tùy vào bản thân Kế Hỏa thôi.\"\n\nHiyori vừa bẻ khớp ngón tay kêu rắc rắc, trên trán nổi gân xanh vừa nói câu đó, trông không hề có vẻ gì là \"không vấn đề gì\" cả."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "しかし「家庭の事情だ」「継火の魔女の実子に関係する問題なんだぞ」とまくし立てゴリ押す青の魔女に折れる形で、当代火継は封印解除を受け入れた。\n\nそして、80年以上固く閉ざされていた火守乃杖の封印が解かれる。\n\n二重のマモノバサミによる極限時間停滞空間から吐き出された継火の魔女は、封印された時と何も変わっていなかった。\n\nその姿は手のひらサイズの可愛らしい火の妖精のようで、突然外に出され玄関前の石段に降り立って目をパチクリさせている。\n\n「え？　あれ？　青ちゃんさん？」",
+      "vi_text": "Thế nhưng, trước thái độ nói dồn dập và ép tới cùng của Lam Phù Thủy bằng những câu \"đây là chuyện gia đình\", \"đây là vấn đề liên quan đến con ruột của Kế Hỏa Phù Thủy đấy\", Truyền Hỏa đương nhiệm đành nhượng bộ chấp nhận giải phong ấn.\n\nVà rồi, phong ấn của Hỏa Thủ Nãi Trượng bị đóng chặt suốt hơn 80 năm đã được mở ra.\n\nĐược thả ra khỏi không gian ngưng đọng thời gian cực hạn tạo bởi hai lớp bẫy ma thú, Kế Hỏa Phù Thủy không có gì thay đổi so với lúc bị phong ấn.\n\nDáng vẻ cô ấy vẫn giống hệt một bé tiểu tiên lửa đáng yêu cỡ lòng bàn tay, đột nhiên bị đưa ra ngoài nên đang đứng trên bậc thềm đá trước cửa chính mà chớp chớp mắt.\n\n\"Ơ? Ủa? Chị Ao-chan-san?\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「継火。申し開きはあるか？」\n\n「え゛」\n\n継火は目の前の最推しを見て驚きつつも嬉しそうにしたが、絶対零度でありながら燃え上がるという矛盾を体現した憤怒の化身を前に凍り付いた。\n\nメルヘンチックな継火の姿を見た火継の魔女が「かわいい……」と呟いているのが一周回って哀れまである。そいつ、そんなマスコットみたいな見てくれでエグい性癖持ってるんですよ。\n\n「も、申し開き？　…………！　な、なんの事か私にはさっぱり。っていうか、封印されてからどれぐらい経ちました？　私の寿命、なんとかできそうになったんですか？」",
+      "vi_text": "\"Kế Hỏa. Cô có lời nào để biện minh không?\"\n\n\"Ế\"\n\nKế Hỏa vừa bất ngờ vừa mừng rỡ khi thấy thần tượng số một ngay trước mắt, nhưng đông cứng lại trước hiện thân của cơn giận dữ mang nghịch lý vừa ở độ không tuyệt đối vừa bốc cháy.\n\nThấy dáng vẻ như bước ra từ truyện cổ tích của Kế Hỏa, Truyền Hỏa Phù Thủy khẽ lẩm bẩm \"Dễ thương quá...\", nhìn mà quay đi quay lại lại thấy tội nghiệp cho cô ấy. Cái đứa đó trông như linh vật thế thôi chứ mang sở thích tình dục ghê gớm lắm đấy.\n\n\"B-biện minh ạ? ......! E-em hoàn toàn không hiểu chị đang nói gì cả. Mà khoan, từ lúc em bị phong ấn đến giờ đã qua bao lâu rồi ạ? Tuổi thọ của em có cách giải quyết rồi sao ạ?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "明らかに何かに思い当たった様子の継火の魔女だったが、全力でしらばっくれようと首を横に振る。そして話を逸らそうとする継火を、ヒヨリはキュアノスの石突で脅すようにつついて圧をかけた。\n\n「シラを切るつもりか？　証拠は挙がっているんだ。お前が封印された直後に見つかった火蜥蜴の魔物が、80年後の今日、羽化して人型になった。全盛期のお前と同じ背丈の、炎人間になった。その上、顔は私そっくりだ」\n\n「うぇへっ！？　と、という事は青ちゃんさんと私の……！？　やったッ！　女の子同士でも一緒に放火すれば赤ちゃんがああああああごめんなさいごめんなさい、「やったッ！」は嘘ですごめんなさい喜んでないですごめんなさい！」\n\n口を滑らせた継火はキュアノスで抑えつけられ、潰されそうになって悲鳴を上げる。\n\nそうだヒヨリ、もっとやってやれ！　俺の彼女に手ェ出しやがって！　俺の彼女が許さんぞ！",
+      "vi_text": "Rõ ràng Kế Hỏa Phù Thủy đã nghĩ ra chuyện gì đó rồi, nhưng cô ấy vẫn lắc đầu nguầy nguậy cố hết sức giả ngây. Rồi thấy Kế Hỏa định đánh trống lảng, Hiyori liền lấy đuôi trượng Kyanos chọc chọc đầy đe dọa để gây áp lực.\n\n\"Cô định chối bay chối biến à? Bằng chứng rành rành ra rồi đấy. Con ma vật kỳ giông lửa được tìm thấy ngay sau khi cô bị phong ấn, sau 80 năm, hôm nay đã lột xác thành dạng người rồi. Thành một người lửa có chiều cao y hệt cô thời đỉnh cao. Đã thế khuôn mặt còn giống hệt tôi nữa.\"\n\n\"Uê hê!? N-nghĩa là giữa chị Ao-chan-san với em...!? Tuyệt vời! Hóa ra con gái với nhau chỉ cần cùng phóng hỏa cũng sinh được em bé áaaaaaa xin lỗi em xin lỗi, 'Tuyệt vời!' là em nói dối đấy xin lỗi em không có vui đâu xin lỗi chị!\"\n\nVừa lỡ miệng xong, Kế Hỏa liền bị Kyanos đè xuống, sắp bị ép bẹp nên hét toáng lên.\n\nĐúng rồi đấy Hiyori, làm mạnh tay thêm đi! Dám động vào bạn gái tôi này! Bạn gái tôi không tha đâu nhé!"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "いや、当時は俺も「どうせ女同士じゃ子供できないし」と思って軽く流してたけどね？　それはそれとして、全部継火が悪い。\n\n「このまま潰れたくなければ説明しろ。私に何をした？　あ゛ぁ？」\n\n「あ、あのぅ、その。つい、出来心で。わ、悪気は無かったんです。青ちゃんさんを傷付けようなんてつもりは決して無くて。本当です。あったのは性欲だけで……」\n\n継火は最悪の出だしでオドオドと事件の全貌をゲロり始めた。\n\n痛めつけられている御先祖様を助けようか迷っている様子だった火継の魔女も驚愕し、ドン引きして距離を取る。",
+      "vi_text": "À thì hồi đó chính tôi cũng nghĩ \"đằng nào con gái với nhau cũng đâu có sinh con được\" nên mới cho qua nhẹ nhàng đấy thôi? Nhưng chuyện nào ra chuyện nấy, tất cả đều tại Kế Hỏa hết.\n\n\"Nếu không muốn bị nghiền nát ngay bây giờ thì giải thích đi. Cô đã làm gì tôi? Hảa?\"\n\n\"À, ừm, cái đó. Chỉ là nhất thời bốc đồng thôi ạ. E-em không hề có ác ý đâu. Tuyệt đối không có ý làm tổn thương chị Ao-chan-san đâu ạ. Thật đấy. Em chỉ có ham muốn tình dục thôi...\"\n\nKế Hỏa mở đầu một cách tệ hại nhất rồi run rẩy khai hết toàn bộ đầu đuôi sự việc.\n\nTruyền Hỏa Phù Thủy nãy giờ còn đang phân vân xem có nên cứu vị tổ tiên bị hành hạ hay không cũng kinh ngạc, ghê sợ lùi lại giữ khoảng cách."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "さもあらん。ヒヨリもあんまりな話を聞いて理解不能の変態を見るように後ずさった。\n\n「お、お前ッ！　私の無知につけこんで、お、女同士で、子供ができるような事をさせたのか……！？　真面目なフリをして、死にそうだからと同情を誘って、騙したのか！」\n\n「ご、ごめんなさぃいいいい！　青ちゃんさんの事、ずっと好きで！　魔女になる前からずっと大好きで！　青ちゃんさんのモデルデビュー雑誌を一目見た時からずっとずっと好きだったんです！　だからっ、死ぬ前に思い出をと思って、出来心で！　まさか本当に子供ができるなんて思わなくて！　ごめんなさい！」\n\n土下座し平身低頭で謝る継火に、ヒヨリは全身に鳥肌を立たせ悲鳴に近い声で叫んだ。\n\n「ずっと私にそういう事をする妄想をしていたのか！？　へ、変態！　変態、変態変態ッ！！！」",
+      "vi_text": "Cũng dễ hiểu thôi. Hiyori nghe câu chuyện quá sức tưởng tượng ấy cũng phải lùi lại như đang nhìn một kẻ biến thái không thể hiểu được.\n\n\"C-cô...! Lợi dụng sự thiếu hiểu biết của tôi để bắt tôi làm chuyện khiến con gái với nhau cũng có con được sao...!? Cô giả vờ nghiêm túc, lấy chuyện sắp chết ra gợi lòng thương hại để lừa tôi sao!\"\n\n\"X-xin lỗiiiiiii! Em thích chị Ao-chan-san từ lâu lắm rồi! Từ trước khi trở thành phù thủy em đã cực kỳ thích chị rồi! Ngay từ lần đầu nhìn thấy cuốn tạp chí ra mắt người mẫu của chị Ao-chan-san em đã luôn luôn thích chị rồi ạ! Cho nên, trước khi chết em mới nghĩ muốn tạo một kỷ niệm, chỉ là nhất thời bốc đồng thôi! Em nào ngờ lại thật sự có con đâu! Em xin lỗi!\"\n\nTrước cảnh Kế Hỏa quỳ rạp dập đầu tạ tội, Hiyori nổi hết cả da gà khắp người, hét lên một tiếng gần như thét.\n\n\"Cô luôn mơ tưởng chuyện làm mấy trò đó với tôi suốt bấy lâu nay sao!? Đ-đồ biến thái! Biến thái, biến thái, biến thái!!!\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "玄関前で起きた大騒ぎに、庭で仕事をしていた庭師や厩舎の世話人たちがなんだなんだと集まってくる。野次馬たちは、気まずいと言うレベルを突き抜け今すぐ穴に飛び込んで消えたそうな顔をした火継の魔女に手を振って追い払われ、不思議そうに仕事に戻っていく。\n\n屋敷の敷地が広くて良かったな。これが狭いアパートの一室で起きた修羅場だったら、アパートの全室に継火の痴態が響き渡るところだ。\n\nどうやら継火の魔女にMっ気は無いらしく、ドン引きのヒヨリに罵倒されてド凹みした。しょんぼりして火勢も衰え、体の輪郭を形作る火も頼りなく瞬く。\n\n「あぅううう……本当にごめんなさい。申し開きのしようもございません……」\n\n「この、どうしようもない、ド変態が……！　どう責任を取るつもりなんだ？　あ゛ぁ？　私を、私に、私が、あああ、この変態魔女！　全部お前が悪い！」",
+      "vi_text": "Nghe tiếng ồn ào trước cửa chính, đám người làm vườn và người chăm ngựa đang làm việc ngoài sân liền kéo tới xem có chuyện gì. Vẻ mặt Truyền Hỏa Phù Thủy đã vượt quá mức ngượng ngùng, trông như chỉ muốn nhảy ngay xuống hố để biến mất. Cô ấy vẫy tay xua đám người hiếu kỳ đi, khiến họ vừa khó hiểu vừa quay lại làm việc.\n\nMay mà khuôn viên dinh thự rộng rãi. Nếu cảnh hỗn loạn này mà xảy ra trong một căn phòng chung cư chật hẹp thì trò lố của Kế Hỏa chắc đã vang vọng khắp tất cả các phòng rồi.\n\nXem ra Kế Hỏa Phù Thủy không có máu M, bị Hiyori kinh hãi mắng nhiếc một trận nên suy sụp hẳn. Cô ấy ủ rũ đến mức ngọn lửa cũng yếu đi, ánh lửa tạo nên đường nét cơ thể cứ lập lòe yếu ớt.\n\n\"Auuuuu... em thật sự xin lỗi. Em không còn lời nào để biện minh nữa...\"\n\n\"Cái đồ đại biến thái hết thuốc chữa này...! Cô định chịu trách nhiệm thế nào đây? Hảa? Tôi, với tôi, tôi bị... aaaa, đồ phù thủy biến thái này! Tất cả là tại cô hết!\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "「ごめんなさぁい！　責任、責任取ります！」\n\n「どうやってだ！？　もう火蜥蜴たちは成人したんだぞ！　お前はヤるだけヤって気持ちよかっただろうなあ！？　どれだけの事があったと思っているんだ！　ぶっ殺すぞ変態！」\n\n「責任とって結婚します！　青ちゃんさんと！　結婚して夫婦になって、一生かけて償います！」\n\nそのキックは同時に出た。\n\n玄関先の石段にちょこんと土下座する継火の魔女は、ヒヨリの蹴りと俺の蹴りに挟まれギュムリと潰れ目を回す。",
+      "vi_text": "\"Em xin lỗiii! Em sẽ, em sẽ chịu trách nhiệm ạ!\"\n\n\"Bằng cách nào hả!? Đám kỳ giông lửa đã trưởng thành hết cả rồi đấy! Cô cứ làm cho đã rồi sướng thân lắm nhỉ!? Cô có biết đã xảy ra bao nhiêu chuyện rồi không hả! Tôi giết chết cô đấy, đồ biến thái!\"\n\n\"Em sẽ chịu trách nhiệm bằng cách kết hôn ạ! Với chị Ao-chan-san! Chúng ta kết hôn thành vợ chồng rồi em sẽ dùng cả đời để đền bù cho chị!\"\n\nCú đá ấy tung ra cùng một lúc.\n\nKế Hỏa Phù Thủy đang quỳ rạp nhỏ xíu trên bậc thềm đá trước cửa chính liền bị kẹp giữa cú đá của Hiyori và cú đá của tôi, ép bẹp dí rồi quay cuồng hoa mắt."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "俺はヒヨリの横に立ち、反省の仕方を間違えているけしからん放火ックス犯を叱責した。\n\n「何が償うだ。お前がヒヨリと結婚したいだけだろ！」\n\n「大利の言う通りだ。ふざけるのも大概にしろよ継火。私にはもう彼氏がいるんだ」\n\nヒヨリが俺の手を握ってきたので、俺も握り返す。\n\nキックの挟み撃ちを喰らってフラついていた継火は、俺達の言葉を聞いてピタリと止まった。",
+      "vi_text": "Tôi đứng cạnh Hiyori, mắng tên tội phạm mây mưa phóng hỏa đáng trách kia vì hối lỗi sai cách.\n\n\"Đền bù cái gì chứ. Chỉ là cô muốn kết hôn với Hiyori thôi chứ gì!\"\n\n\"Oori nói đúng đấy. Đùa cũng vừa phải thôi, Kế Hỏa. Tôi đã có bạn trai rồi.\"\n\nHiyori đưa tay nắm lấy tay tôi, nên tôi cũng nắm lại.\n\nĐang loạng choạng vì ăn cú đá gọng kìm từ hai phía, Kế Hỏa nghe lời chúng tôi nói liền khựng hẳn lại."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "俺とヒヨリが繋いだ手を穴が開くほど見て、ヒヨリの顔を見て、俺の顔を見る。\n\n「え？　青ちゃんさん？　職人さん……？」\n\nじわじわと継火の表情に理解が生まれ、血の気が引いていく。\n\n瞬く間に顔面蒼白になった継火の魔女は、絶望しワッと泣き出した。\n\n「嘘だーッ！　嘘だ嘘だ嘘だ、青ちゃんさんは男と結婚しないぃいいいいいいい！」",
+      "vi_text": "Cô ấy nhìn chằm chằm như muốn khoét lỗ vào đôi bàn tay đang nắm chặt của tôi với Hiyori, nhìn mặt Hiyori, rồi nhìn sang mặt tôi.\n\n\"Ơ? Chị Ao-chan-san? Anh thợ...?\"\n\nSắc mặt Kế Hỏa dần lộ vẻ đã hiểu ra mọi chuyện rồi tái mét đi.\n\nTrong chớp mắt, Kế Hỏa Phù Thủy tái nhợt cả mặt, tuyệt vọng rồi òa lên khóc nức nở.\n\n\"Nói dốiii! Nói dối, nói dối, nói dối, chị Ao-chan-san không cưới đàn ông đâuuuuuuuuu!\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 275,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273,
+        275
+      ],
+      "jp_text": "泣きながら突然駆けだした小さな火の妖精は、俺達の足元をすり抜けあっという間に門の外に姿を消した。\n\n呆気にとられたヒヨリは少し間を置いて我に返り、叫ぶ。\n\n「あ、あいつ！　逃げやがった！」\n\n「す、すぐ人を出します！　一族の恥部を広めるわけには……！」\n\n火継の魔女が慌てて人を呼び、玄関先で起きていた騒動は屋敷全体へ広がっていく。\n\n変態が逃げたぞ！　大変だ！　追えーッ！",
+      "vi_text": "Vừa khóc vừa bất ngờ cắm đầu chạy, bé tiểu tiên lửa nhỏ xíu lách qua chân chúng tôi rồi thoáng chốc đã mất hút ra ngoài cổng.\n\nNgơ ngác mất một nhịp, Hiyori hoàn hồn rồi hét lên.\n\n\"C-con bé đó! Dám bỏ chạy rồi!\"\n\n\"T-tôi sẽ cho người đuổi theo ngay lập tức! Không thể để chuyện xấu hổ của gia tộc lan ra ngoài được...!\"\n\nTruyền Hỏa Phù Thủy vội vàng gọi người, và vụ náo loạn xảy ra trước cửa chính bắt đầu lan ra khắp cả dinh thự.\n\nĐồ biến thái chạy mất rồi! Nguy to rồi! Đuổi theo mauuu!"
+    }
+  ]
+}

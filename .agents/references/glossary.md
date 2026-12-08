@@ -291,6 +291,8 @@
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
+| 深淵金 (アビスゴールド) | **Abyss Gold** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
+| 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
 
 ---
 
@@ -365,6 +367,7 @@
 | ゾンビパニック | **Cuộc khủng hoảng zombie** | Sự kiện | Biến cố hàng triệu zombie do Cương Thi Phù Thủy điều khiển bất ngờ tràn vào tấn công Tokyo trong đêm trăng non. |
 | 東京魔法医院 | **Bệnh viện Ma pháp Tokyo** | Tổ chức y tế | Bệnh viện lớn tại quận Chiyoda thực hiện nền y tế tiên tiến nhất tại Tokyo (chương 88). |
 | 品川金属加工工場 | **Nhà máy gia công kim loại Shinagawa** | Cơ sở công nghiệp | Nhà máy gia công kim loại và tinh luyện hợp kim ký tự ma pháp hàng đầu Nhật Bản tại Shinagawa do 0933 làm chủ sở hữu (chương 88). |
+| 火継一族 | **Gia tộc Truyền Hỏa** | Gia tộc | Gia tộc kế thừa danh hiệu Truyền Hỏa Phù Thủy và Hỏa Thủ Nãi Trượng tại quận Shinagawa (chương 91). |
 
 ---
 
@@ -421,6 +424,7 @@
 | 荒川 (Arakawa) | **Sông Arakawa** | Địa danh | Một trong các con sông chính của Tokyo, từng dâng nước gây ngập lụt lớn vào mùa mưa tháng Sáu. |
 | 三鷹市 (Mitaka-shi) | **Thành phố Mitaka** | Địa danh | Thành phố thuộc Tokyo do Phù thủy xứ Mitaka cai quản. |
 | 国立市 (Kunitachi-shi) | **Thành phố Kunitachi** | Địa danh | Thành phố thuộc Tokyo nằm trong địa bàn quản lý của Cương Thi Phù Thủy. |
+| 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
 
 ---
 
@@ -495,6 +499,7 @@
 | 暴対法 | **Luật phòng chống Tội phạm** | Đạo luật (viết tắt) | Tên gọi tắt của Luật phòng chống Tội phạm có tổ chức (暴力団対策法). |
 | フラワーコーラ | **Flower Cola** | Đặc sản / Đồ uống | Thức uống giả cola chế biến từ thành phần thực vật, đặc sản mới của quận Taito ra mắt sau khi phát hành tiền tệ mới. |
 | 賽の河原 (Sai no Kawara) | **Sai no Kawara** | Điển tích văn hóa | Bờ sông nơi vong linh trẻ nhỏ xếp tháp đá trong tín ngưỡng dân gian Nhật Bản; trò xếp đá bên sông (Sai no Kawara). |
+| 放火ックス | **Mây mưa phóng hỏa** | Tiếng lóng / Khái niệm | Cách gọi hài hước chỉ hành vi sinh sản bằng cách cùng phóng hỏa của Kế Hỏa Phù Thủy (chương 34, 90, 91). |
 
 ---
 

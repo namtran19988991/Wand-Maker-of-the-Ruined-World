@@ -1,0 +1,40 @@
+{
+  "agent": "novel-editor",
+  "chapter": 91,
+  "aligned_sha256": "58ba974bf1230a68eae883f7161b345743d8c26c1c1f680587a2828163db45b7",
+  "summary": "Bản dịch chương 91 nhìn chung sát nghĩa, giữ tốt nhịp điệu và khẩu khí đối thoại hài hước của nguyên tác, sạch lỗi từ cấm cơ học. Chỉ cần chỉnh sửa 4 chỗ gồm lỗi tự bồi chi tiết không có trong gốc JP, lặp từ gây vướng mạch và một chỗ dịch đen thành ngữ Nhật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 103,
+      "current_text": "Trong lúc đang được ánh sáng ấm áp chữa lành, tôi lại vô tình trông thấy một thứ trông rất thú vị.",
+      "proposed_text": "Trong lúc đang được ánh sáng ấm áp chữa lành, tôi lại vô tình trông thấy một thứ rất thú vị.",
+      "reason": "Lược bỏ từ 'trông' lặp lại thừa thãi ở cuối câu ('trông thấy' ... 'trông rất thú vị') giúp câu gọn và tự nhiên hơn mà vẫn giữ đủ nghĩa gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 119,
+      "current_text": "Khuôn viên rộng lớn được bao quanh bởi hàng rào sắt cao, cùng hàng cây bụi cắt tỉa cao vút để bên ngoài không thể nhìn trộm vào trong.",
+      "proposed_text": "Khuôn viên rộng lớn được bao quanh bởi hàng rào sắt cao, cùng hàng cây bụi cao để bên ngoài không thể nhìn trộm vào trong.",
+      "reason": "Nguyên tác JP chỉ ghi '高い植え込み' (hàng cây bụi cao), không có chi tiết 'cắt tỉa' hay phó từ phóng đại 'vút'. Cắt bỏ phần tự bồi để giữ đúng sắc thái gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 191,
+      "current_text": "Thấy dáng vẻ như bước ra từ truyện cổ tích của Kế Hỏa, Truyền Hỏa Phù Thủy khẽ lẩm bẩm \"Dễ thương quá...\", nhìn mà quay đi quay lại lại thấy tội nghiệp cho cô ấy. Cái đứa đó trông như linh vật thế thôi chứ mang sở thích tình dục ghê gớm lắm đấy.",
+      "proposed_text": "Thấy dáng vẻ như bước ra từ truyện cổ tích của Kế Hỏa, Truyền Hỏa Phù Thủy khẽ lẩm bẩm \"Dễ thương quá...\", trông mà đến mức thấy tội nghiệp thay cho cô ấy. Cái đứa đó trông như linh vật thế thôi chứ có sở thích tình dục ghê gớm đấy.",
+      "reason": "Thoát lối dịch đen cụm '一周回って' thành 'quay đi quay lại' gây tối nghĩa trong tiếng Việt; sửa kết hợp từ 'mang sở thích' thành 'có sở thích' và bỏ từ đệm 'lắm' không có trong 'エグい性癖持ってるんですよ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 221,
+      "current_text": "Trước cảnh Kế Hỏa quỳ rạp dập đầu tạ tội, Hiyori nổi hết cả da gà khắp người, hét lên một tiếng gần như thét.",
+      "proposed_text": "Trước cảnh Kế Hỏa quỳ rạp dập đầu tạ tội, Hiyori nổi hết cả da gà khắp người, kêu lên bằng giọng gần như tiếng thét.",
+      "reason": "Sửa cụm lặp từ gượng 'hét lên một tiếng gần như thét' thành 'kêu lên bằng giọng gần như tiếng thét' để khớp chính xác với '悲鳴に近い声で叫んだ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

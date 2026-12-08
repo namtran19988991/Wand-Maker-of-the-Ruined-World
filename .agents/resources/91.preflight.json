@@ -1,0 +1,96 @@
+{
+  "chapter": 91,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "修羅場",
+      "jp_start_line": 1,
+      "ai_risk_escalation": "gió tanh mưa máu",
+      "mandatory_plain_vietnamese": "cảnh hỗn loạn",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "たち",
+      "jp_start_line": 120,
+      "ai_risk_escalation": "lũ kỳ giông lửa",
+      "mandatory_plain_vietnamese": "đám kỳ giông lửa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "魔女様",
+      "jp_start_line": 204,
+      "ai_risk_escalation": "Lam Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Lam Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "しようと",
+      "jp_start_line": 212,
+      "ai_risk_escalation": "toan tiêu hóa, toan nghiền ngẫm",
+      "mandatory_plain_vietnamese": "cố tiêu hóa",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "分からない",
+      "jp_start_line": 220,
+      "ai_risk_escalation": "chẳng biết, chẳng thể nào hiểu",
+      "mandatory_plain_vietnamese": "không biết",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "最悪",
+      "jp_start_line": 300,
+      "ai_risk_escalation": "tồi tệ khôn cùng",
+      "mandatory_plain_vietnamese": "tệ hại nhất",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "あいつ",
+      "jp_start_line": 388,
+      "ai_risk_escalation": "gia hỏa đó",
+      "mandatory_plain_vietnamese": "con bé đó",
+      "rule_reference": "Table 2"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 4,
+      "jp_sentence": "俺は寂しがってついてこようとするモクタンの燃える髪を鉄鋼羊耐火手袋を使って撫で、梳かし、落ち着かせてから、お留守番を言いつけた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Mokutan thấy cô đơn nên định đi theo. Tôi dùng găng tay chống cháy Cừu Thép vuốt ve, chải mái tóc đang cháy cho con bé bình tĩnh lại rồi dặn ở nhà trông nhà.",
+      "reference": "expression-guide.md Mục 1.1 | expression-guide.md Mục 1.2 | human-samples.md Mục 4.1",
+      "note": "Tách cụm định ngữ nhánh trái dài về Mokutan thành câu mở đầu rồi giữ chuỗi hành động mạch lạc, từ mộc mạc."
+    },
+    {
+      "jp_start_line": 168,
+      "jp_sentence": "品川区はもうもうと煙を立ち昇らせる排煙塔が何本も立ち並び、唸りを上げる工場が林立する工業地帯に変わっていたが、そんな中で火継邸は交通の便が良さそうな場所にバカ広い土地を使って建っている。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Quận Shinagawa đã biến thành khu công nghiệp với những tháp xả khói nghi ngút và nhà máy chạy ầm ầm mọc san sát, vậy mà giữa nơi đó, dinh thự Truyền Hỏa lại xây trên một khu đất rộng kinh khủng ngay vị trí trông rất thuận tiện đi lại.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Chuyển cụm định ngữ nhánh trái dài ra sau danh từ chính 'khu công nghiệp' cho thuận cú pháp Việt, giữ sắc thái tự sự."
+    },
+    {
+      "jp_start_line": 212,
+      "jp_sentence": "火継の魔女は神妙にヒヨリの言葉を聞き、意味を咀嚼しようとして失敗し聞き返した。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Truyền Hỏa Phù Thủy nghiêm túc lắng nghe lời Hiyori, cố tiêu hóa ý nghĩa nhưng không được rồi hỏi lại.",
+      "reference": "expression-guide.md Mục 1 | expression-guide.md Mục 3.1 | human-samples.md Mục 15A.1",
+      "note": "Giữ đúng nhịp 3 vế hành động gốc, tránh 'toan' và tránh cấu trúc thô 'không... nổi'."
+    },
+    {
+      "jp_start_line": 266,
+      "jp_sentence": "継火は目の前の最推しを見て驚きつつも嬉しそうにしたが、絶対零度でありながら燃え上がるという矛盾を体現した憤怒の化身を前に凍り付いた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Kế Hỏa vừa bất ngờ vừa mừng rỡ khi thấy thần tượng số một ngay trước mắt, nhưng đông cứng lại trước hiện thân của cơn giận dữ mang nghịch lý vừa ở độ không tuyệt đối vừa bốc cháy.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "note": "Chuyển định ngữ nhánh trái dài ra sau danh từ 'hiện thân của cơn giận dữ', giữ trọn tương phản hài hước không bồi chữ."
+    },
+    {
+      "jp_start_line": 322,
+      "jp_sentence": "野次馬たちは、気まずいと言うレベルを突き抜け今すぐ穴に飛び込んで消えたそうな顔をした火継の魔女に手を振って追い払われ、不思議そうに仕事に戻っていく。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Vẻ mặt Truyền Hỏa Phù Thủy đã vượt quá mức ngượng ngùng, trông như chỉ muốn nhảy ngay xuống hố để biến mất. Cô ấy vẫy tay xua đám người hiếu kỳ đi, khiến họ vừa khó hiểu vừa quay lại làm việc.",
+      "reference": "expression-guide.md Mục 1.2 | expression-guide.md Mục 1.7 | human-samples.md Mục 19.4",
+      "note": "Tách định ngữ dài mô tả vẻ mặt ra câu mở đầu và đổi bị động sang chủ động rõ chủ ngữ, tránh 'lũ'."
+    }
+  ]
+}

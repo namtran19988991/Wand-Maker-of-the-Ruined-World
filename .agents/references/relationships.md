@@ -116,3 +116,5 @@
 | Giáo sư Sendo | Giáo sư Tsukumozawa | **tôi** | **cô** | Lịch sự với nữ đồng nghiệp trẻ, gọi trực tiếp là Giáo sư Tsukumozawa (Chương 87). |
 | Giáo sư Inui | Lam Phù Thủy | **tôi** | **ngài** | Kính trọng, gọi bằng Lam Phù Thủy-sama (Chương 87). |
 | Giáo sư Tsukumozawa | Giáo sư Sendo | **tôi** | **giáo sư** | Nữ giáo sư trẻ lễ phép, hơi ngại ngùng khi ngồi giữa hai vị giáo sư lớn tuổi có uy tín (Chương 87). |
+| Truyền Hỏa Phù Thủy đời thứ tư | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính cẩn, dùng kính ngữ trang trọng; đại từ thay thế trong câu gọi là 'ngài'. |
+| Lam Phù Thủy | Truyền Hỏa Phù Thủy đời thứ tư | **tôi** | **cô** | Thái độ trực diện của bậc tiền bối khi đến đòi giải phong ấn Kế Hỏa. |

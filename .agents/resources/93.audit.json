@@ -1,0 +1,16 @@
+{
+  "agent": "novel-editor",
+  "chapter": 93,
+  "aligned_sha256": "38dd219e6faa1e63020e4f2a923647c1e147dbf7ec66dba82f715fc73dae02a6",
+  "summary": "Bản dịch Chương 93 sát nghĩa nguyên tác, giọng văn tự nhiên và tuân thủ tốt quy chuẩn dấu câu, kính ngữ; chỉ phát hiện 1 lỗi thừa tiền tố 'Vị' trước danh hiệu ở đoạn 141.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 141,
+      "current_text": "Vị Kế Hỏa Phù Thủy lỡ mất cơ hội làm vĩ nhân thanh liêm ấy đã tuyên bố ủy thác toàn quyền cho Truyền Hỏa Phù Thủy đời thứ tư.",
+      "proposed_text": "Kế Hỏa Phù Thủy lỡ mất cơ hội làm vĩ nhân thanh liêm ấy đã tuyên bố ủy thác toàn quyền cho Truyền Hỏa Phù Thủy đời thứ tư.",
+      "reason": "Bỏ tiền tố 'Vị' thừa trước danh hiệu (nguyên tác chỉ dùng 'その' tương ứng với 'ấy' ở cuối cụm).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Không thêm tiền tố 'vị' trước chức danh)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "chapter": 93,
+  "locked_sentences": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "公共の電波に乗せられないレベルのドスケベ発言をかまされ、なんと言えば良いのか分からず絶句していると、ハッと気付いたヒヨリから慌てて修正が入った。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Hứng chịu một phát ngôn dâm đãng đến mức không thể phát lên sóng công cộng, tôi đang cứng họng không biết phải nói gì thì Hiyori chợt nhận ra và vội vàng đính chính.",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.3",
+      "note": "Chuyển cụm danh từ hóa thụ động và định ngữ nhánh trái cuối câu thành mạch chủ động thuận chiều, giữ giọng khẩu ngữ mộc mạc."
+    },
+    {
+      "jp_start_line": 92,
+      "jp_sentence": "ヒヨリに頭をグリグリ押し付けられほんわかフワフワした気持ちになっていると、継火がまるで12ラウンドかけて丹念に全身ボコボコにされて負けたボクサーのように燃え尽きた灰と化していた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Được Hiyori dụi đầu cọ cọ vào người, tôi đang cảm thấy ấm áp lâng lâng thì Kế Hỏa đã cháy rụi thành tro, hệt như một võ sĩ quyền Anh thua trận sau 12 hiệp bị đánh bầm dập kỹ lưỡng khắp người.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa danh từ võ sĩ quyền Anh lên trước định ngữ nhánh trái dài, giữ nhịp hài hước và tượng hình đúng sắc thái gốc."
+    },
+    {
+      "jp_start_line": 154,
+      "jp_sentence": "近年では琵琶湖で行われている石油生産プランクトンプラントで技術革新があり、石油産出量が増加した事により、蒸気機関の運用ハードルが低下。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Những năm gần đây, nhà máy sinh vật phù du sản xuất dầu mỏ tại hồ Biwa có đột phá công nghệ làm tăng sản lượng dầu, nhờ đó rào cản vận hành động cơ hơi nước đã giảm xuống.",
+      "note": "Giữ nhịp 3 vế nhân quả và tầng từ vựng tường thuật kinh tế trung tính, dùng 'giảm xuống' cho 低下."
+    },
+    {
+      "jp_start_line": 168,
+      "jp_sentence": "もちろん、尊敬していた先祖がしでかしていた放火ックスに胃を痛め失望したショックも大きかっただろうが、何万人もの系列社員を危うく路頭に迷わせるところだったという心痛は察するに余りある。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tất nhiên, cú sốc khiến cô ấy đau dạ dày và thất vọng trước vụ mây mưa phóng hỏa mà vị tổ tiên hằng kính trọng từng gây ra hẳn cũng rất lớn, nhưng cũng đủ hiểu nỗi khổ tâm khi suýt nữa khiến hàng chục nghìn nhân viên các công ty trực thuộc mất kế sinh nhai.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa danh từ chính lên trước hai cụm định ngữ nhánh trái dài và chuyển 察するに余りある mộc mạc, giữ giọng cảm thông của Kenshi."
+    },
+    {
+      "jp_start_line": 200,
+      "jp_sentence": "グレムリン災害後の動乱を切り抜け産業の基盤を作ってみせた経歴は本物で、継火は俺には理解できない細々とした取り決めを火継と交していった。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Kinh nghiệm từng vượt qua thời kỳ hỗn loạn sau thảm họa Gremlin để xây dựng nền tảng công nghiệp của cô ấy đúng là hàng thật. Kế Hỏa lần lượt trao đổi với Truyền Hỏa đủ thứ thỏa thuận chi li mà tôi không thể hiểu được.",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.1",
+      "note": "Tách hai vế tại ranh giới nhận định sang hành động và dùng 'không thể hiểu được' tránh lối thô 'không hiểu nổi' và bẫy 'chẳng'."
+    }
+  ]
+}

@@ -324,6 +324,7 @@
 | 丙類魔物 | **Ma vật hạng Bính** | Phân hạng ma vật | Phân hạng ma vật cấp thấp từ Bính 1 đến Bính 4 trong hệ thống phân loại Giáp - Ất - Bính. |
 | 饕餮 (トウテツ) | **Thao Thiết** | Ma vật hạng Giáp 1 | Ma vật vô định hình cấp AA (hạng Giáp 1) từng tàn phá Trung Quốc; mang dạng đám mây đen che giấu bản thể hổ dị dạng mặt người, đi xuyên vật vô tri và chỉ ăn sinh vật sống. |
 | 変異者 (ミュータント) | **người biến dị** | Chủng tộc / Năng lực | Cách gọi của Mỹ dành cho những người thức tỉnh ma lực và biến đổi cơ thể sau thảm họa Gremlin (tương đương phù thủy, pháp sư). |
+| 魔人 (Majin) | **Ma nhân** | Chủng tộc | Theo định nghĩa, là những người có thể kiểm soát ma lực, bẩm sinh mang Gremlin và mang dòng máu con người; thường dùng để chỉ con của người siêu việt (Chương 92). |
 
 ---
 
@@ -368,6 +369,7 @@
 | 東京魔法医院 | **Bệnh viện Ma pháp Tokyo** | Tổ chức y tế | Bệnh viện lớn tại quận Chiyoda thực hiện nền y tế tiên tiến nhất tại Tokyo (chương 88). |
 | 品川金属加工工場 | **Nhà máy gia công kim loại Shinagawa** | Cơ sở công nghiệp | Nhà máy gia công kim loại và tinh luyện hợp kim ký tự ma pháp hàng đầu Nhật Bản tại Shinagawa do 0933 làm chủ sở hữu (chương 88). |
 | 火継一族 | **Gia tộc Truyền Hỏa** | Gia tộc | Gia tộc kế thừa danh hiệu Truyền Hỏa Phù Thủy và Hỏa Thủ Nãi Trượng tại quận Shinagawa (chương 91). |
+| 品川マテリアル | **Shinagawa Material** | Tổ chức | Công ty công nghiệp kim loại cỡ siêu lớn tại quận Shinagawa phát triển từ nhà máy gia công kim loại do Kế Hỏa Phù Thủy sáng lập và 0933 từng sở hữu; đời thứ tư do Tetsui Yuuma làm chủ (Chương 92). |
 
 ---
 

@@ -77,4 +77,5 @@
 | 仙堂教授 (Sendo-kyouju) | **Giáo sư Sendo** | Giáo sư Khoa Ma vật, Đại Học Ma Pháp Tokyo; giáo sư lớn tuổi có uy tín, đeo kính, tổng hợp tình hình trên bản đồ tại sở chỉ huy. |
 | 乾教授 (Inui-kyouju) | **Giáo sư Inui** | Giáo sư Khoa Biến dị, Đại Học Ma Pháp Tokyo; giáo sư lớn tuổi có uy tín, phụ trách giải phẫu bệnh lý đám zombie. |
 | 九十九沢教授 (Tsukumozawa-kyouju) | **Giáo sư Tsukumozawa** | Nữ giáo sư trẻ mới vào trường phụ trách bộ môn giáo dục đại cương (chuyên ngành lịch sử và thiên văn), Đại Học Ma Pháp Tokyo; người nhận ra cơn hoảng loạn zombie là đòn nghi binh. |
-| 四代目火継の魔女 / 当代の火継の魔女 | **Truyền Hỏa Phù Thủy đời thứ tư** | Hậu duệ nhà Truyền Hỏa khoảng ngoài 20 tuổi, tóc đen mắt đen có nét giống Kế Hỏa Phù Thủy; người kế thừa Hỏa Thủ Nãi Trượng quản lý quận Shinagawa sau 80 năm. |
+| 四代目火継の魔女 / 当代の火継の魔女 / 当代火継の魔女 | **Truyền Hỏa Phù Thủy đời thứ tư** | Hậu duệ nhà Truyền Hỏa khoảng ngoài 20 tuổi, tóc đen mắt đen có nét giống Kế Hỏa Phù Thủy; người kế thừa Hỏa Thủ Nãi Trượng quản lý quận Shinagawa sau 80 năm. |
+| 鉄井 悠真 (Tetsui Yuuma) / 鉄井さん | **Tetsui Yuuma / Tetsui-san** | Chủ sở hữu đời thứ tư của Shinagawa Material; ông cụ ngoài 90 tuổi từng được Kế Hỏa Phù Thủy tuyển dụng lúc còn trẻ và chịu ơn sâu sắc các khoản tiền hỗ trợ từ 0933. |

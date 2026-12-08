@@ -118,3 +118,8 @@
 | Giáo sư Tsukumozawa | Giáo sư Sendo | **tôi** | **giáo sư** | Nữ giáo sư trẻ lễ phép, hơi ngại ngùng khi ngồi giữa hai vị giáo sư lớn tuổi có uy tín (Chương 87). |
 | Truyền Hỏa Phù Thủy đời thứ tư | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính cẩn, dùng kính ngữ trang trọng; đại từ thay thế trong câu gọi là 'ngài'. |
 | Lam Phù Thủy | Truyền Hỏa Phù Thủy đời thứ tư | **tôi** | **cô** | Thái độ trực diện của bậc tiền bối khi đến đòi giải phong ấn Kế Hỏa. |
+| Tetsui Yuuma | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính cẩn, dùng kính ngữ trang trọng; đại từ thay thế trong câu gọi là 'ngài' (Chương 92). |
+| Lam Phù Thủy | Tetsui Yuuma | **tôi** | **ông** | Lịch sự, thẳng thắn với chủ sở hữu cao tuổi của Shinagawa Material (Chương 92). |
+| Tetsui Yuuma | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, nhã nhặn; lúc nghi ngờ là 0933 thì gọi là 'ngài', khi nghe tự nhận là người quen thì gọi là 'anh' (Chương 92). |
+| Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | Lễ phép nhưng lúng túng do ngại giao tiếp; trong độc thoại dẫn truyện gọi là 'Tetsui-san' hoặc 'ông cụ' (Chương 92). |
+| Sekitan | Oori Kenshi (Tôi) | **con** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |

@@ -1,0 +1,96 @@
+{
+  "chapter": 92,
+  "anti_ai_traps_identified": [
+    {
+      "jp_phrase": "魔女様",
+      "jp_start_line": 122,
+      "ai_risk_escalation": "Lam Phù Thủy đại nhân",
+      "mandatory_plain_vietnamese": "Lam Phù Thủy-sama",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "怪しい",
+      "jp_start_line": 112,
+      "ai_risk_escalation": "gã đàn ông khả nghi",
+      "mandatory_plain_vietnamese": "gã đàn ông đáng ngờ",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "しようと",
+      "jp_start_line": 184,
+      "ai_risk_escalation": "toan rời khỏi phòng",
+      "mandatory_plain_vietnamese": "định rời khỏi phòng",
+      "rule_reference": "Table 1"
+    },
+    {
+      "jp_phrase": "小僧",
+      "jp_start_line": 242,
+      "ai_risk_escalation": "tiểu tử làm việc vặt",
+      "mandatory_plain_vietnamese": "cậu nhóc làm việc vặt",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "修羅場",
+      "jp_start_line": 422,
+      "ai_risk_escalation": "gió tanh mưa máu",
+      "mandatory_plain_vietnamese": "cảnh hỗn loạn",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "書斎",
+      "jp_start_line": 454,
+      "ai_risk_escalation": "thư phòng của dinh thự",
+      "mandatory_plain_vietnamese": "phòng làm việc trong dinh thự",
+      "rule_reference": "Table 2"
+    },
+    {
+      "jp_phrase": "あまりに",
+      "jp_start_line": 592,
+      "ai_risk_escalation": "quá đỗi hư hỏng",
+      "mandatory_plain_vietnamese": "quá sức hư hỏng",
+      "rule_reference": "Table 1"
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 44,
+      "jp_sentence": "焼肉屋の立て看板のくるぶしぐらいの高さに焦げ跡を見つけ、店のトラブルで焦げたのか継火が焦がしたのか検証しているヒヨリに言う。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Hiyori phát hiện vết cháy xém ở tầm cao ngang mắt cá chân trên tấm biển đứng của quán thịt nướng và đang kiểm tra xem đó là do sự cố của quán hay do Kế Hỏa đốt. Tôi liền nói với cô ấy.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 1.2",
+      "note": "Tách định ngữ nhánh trái dài mô tả hành động của Hiyori lên thành câu nền rồi nối sang hành động nói cho thuận mạch Việt."
+    },
+    {
+      "jp_start_line": 112,
+      "jp_sentence": "それでも、背筋はシャンと伸び、部屋の隅っこで木彫り山熊の象嵌細工に過剰に気を取られ我関せずを装う怪しい男に何も言わないだけの度量もあった。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Dù vậy, lưng ông vẫn thẳng tắp, lại còn đủ độ lượng để không nói lời nào trước gã đàn ông đáng ngờ đang đứng ở góc phòng, giả vờ không liên quan bằng cách tỏ ra chăm chú quá mức vào họa tiết khảm trên bức tượng Sơn Hùng chạm gỗ.",
+      "reference": "expression-guide.md Mục 1.2 | human-samples.md Mục 17A.2",
+      "note": "Đẩy cụm định ngữ dài mô tả nhân vật chính ra sau danh từ chính, tránh từ 'khả nghi'."
+    },
+    {
+      "jp_start_line": 296,
+      "jp_sentence": "顔を見ればヒヨリか継火の血筋だと分かるだろ！　と思ったのだが、実際に会ってみると分からないのも無理はないと納得した。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tôi cứ nghĩ nhìn mặt là sẽ biết ngay mang dòng máu của Hiyori hay Kế Hỏa, nhưng đến khi gặp tận mặt rồi mới hiểu ra người ta không nhận ra cũng phải thôi.",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 8.1",
+      "note": "Chuyển cấu trúc nghĩ thầm và 'のも無理はない' sang lối tự sự gọn gàng, dùng 'dòng máu' mộc mạc."
+    },
+    {
+      "jp_start_line": 402,
+      "jp_sentence": "ジタバタ暴れる継火の魔女は、首根っこをセキタンに掴まれて恐れおののき、こめかみに青筋を立てるヒヨリを見て逃げ出そうとする。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Kế Hỏa Phù Thủy vùng vẫy loạn xạ, bị Sekitan tóm gáy nên sợ hãi run rẩy, vừa thấy Hiyori đang nổi gân xanh trên thái dương liền định bỏ chạy.",
+      "reference": "expression-guide.md Mục 1 | human-samples.md Mục 15A.1",
+      "note": "Giữ nguyên trình tự 3 vế hành động gốc bằng dấu phẩy gọn nhịp, từ ngữ đời thường không nâng cấp."
+    },
+    {
+      "jp_start_line": 496,
+      "jp_sentence": "途端にしおしおと縮んで風前の灯になっていた継火の火勢が強まり、あやふやだった輪郭がハッキリし、温風がぶわりと書斎に吹き荒れる。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Ngay lập tức, ngọn lửa đang teo tóp yếu ớt như đèn trước gió của Kế Hỏa liền bùng mạnh trở lại, đường nét từng mập mờ trở nên rõ ràng, còn luồng gió ấm thì thổi ào khắp phòng làm việc.",
+      "reference": "expression-guide.md Mục 1.2 | expression-guide.md Mục 2.3 | human-samples.md Mục 17A.2",
+      "note": "Chuyển cụm định ngữ dài ra sau danh từ 'ngọn lửa', tránh dùng 'vốn' trong trần thuật và dùng 'phòng làm việc' thay 'thư phòng'."
+    }
+  ]
+}

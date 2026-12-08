@@ -1,0 +1,40 @@
+{
+  "agent": "novel-editor",
+  "chapter": 92,
+  "aligned_sha256": "73466f91e3156247d18fe96c6f30fd3e7427982d849a852803f19081b84d9900",
+  "summary": "Bản dịch Chương 92 bám sát nguyên tác, giữ tốt giọng điệu hài hước của nhân vật chính và tuân thủ chuẩn ngoặc thoại, hậu tố danh xưng. Chỉ còn vài điểm nhỏ về dùng tiền tố trang trọng thừa, thành ngữ 4 chữ, từ bồi và một câu độc thoại giữ cấu trúc bổ ngữ chêm.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 203,
+      "current_text": "Nét mặt của Sekitan hoàn toàn không giống bất kỳ ai trong hai vị phụ huynh cả.",
+      "proposed_text": "Nét mặt của Sekitan hoàn toàn không giống bố hay mẹ chút nào cả.",
+      "reason": "Từ \"hai vị phụ huynh\" vừa thêm tiền tố \"vị\" thừa vừa nâng cấp cách gọi \"両親\" (bố mẹ) lên tầng trang trọng, lệch với giọng kể đời thường của nhân vật chính (đoạn sau cũng dùng \"bố hoặc mẹ\"). Hạ cấp về từ đời thường \"bố hay mẹ\" cho tự nhiên và nhất quán.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ | anti-ai-guide.md: Bảng 1 (Tránh tiền tố \"vị\" thừa)"
+    },
+    {
+      "id": 2,
+      "line_approx": 335,
+      "current_text": "Về phần tôi thì tha thứ cũng được. Cuộc sống cùng đám kỳ giông lửa dù sao cũng rất vui. Trải nghiệm chung sống với những thú cưng ma pháp đáng yêu như thế là điều hiếm có khó tìm.",
+      "proposed_text": "Về phần tôi thì tha thứ cũng được. Cuộc sống cùng đám kỳ giông lửa dù sao cũng rất vui. Trải nghiệm chung sống với những thú cưng ma pháp đáng yêu như thế thật khó có được.",
+      "reason": "Nguyên tác dùng cách nói mộc mạc \"得難いものだった\" (điều khó có được), bản dịch lại dùng thành ngữ 4 chữ \"hiếm có khó tìm\". Đổi về cách diễn đạt mộc mạc \"thật khó có được\" để giữ đúng văn phong gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 3,
+      "line_approx": 349,
+      "current_text": "\"Cô đã không nói với Sekitan rằng mình là mẹ của con bé. Cô không vì thỏa mãn bản thân mà nói ra sự thật sẽ trở thành gánh nặng cho con, chỉ lặng lẽ quan tâm nó. Đôi lúc cô đúng là mất lý trí thật, nhưng phần lớn thời gian cô vẫn là người lý trí và biết nghĩ cho người khác.\"",
+      "proposed_text": "\"Cô đã không nói với Sekitan rằng mình là mẹ của con bé. Cô không vì thỏa mãn bản thân mà nói ra sự thật sẽ trở thành gánh nặng cho con, chỉ quan tâm tới nó. Đôi lúc cô đúng là mất lý trí thật, nhưng phần lớn thời gian cô vẫn là người lý trí và biết nghĩ cho người khác.\"",
+      "reason": "Cắt từ bồi \"lặng lẽ\" vì nguyên tác (\"ただ、気遣った\") chỉ có nghĩa là \"chỉ quan tâm thôi\", không có phó từ mô tả trạng thái \"lặng lẽ\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 365,
+      "current_text": "Nghĩa là tôi, người cũng bị ép uống cùng thứ mật đó, đã được kéo dài tuổi thọ rồi phải không?",
+      "proposed_text": "Nghĩa là cũng bị ép uống cùng thứ mật đó, tuổi thọ của tôi cũng kéo dài ra rồi phải không?",
+      "reason": "Bỏ cấu trúc bổ ngữ nhánh trái chêm giữa chủ ngữ và vị ngữ (\"tôi, người cũng bị ép uống...\") kèm lối bị động hóa (\"được kéo dài tuổi thọ\"). Đưa phần bổ ngữ lên đầu làm tiền đề rồi nối thẳng vào vế hỏi về tuổi thọ để giữ giọng độc thoại tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài) | human-samples.md Mục 1.2 (Ví dụ: \"二年半かけて解凍しなきゃならん大氷河を...\" - Đảo mệnh đề bổ ngữ đứng trước)"
+    }
+  ]
+}

@@ -90,15 +90,16 @@ Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật 
 
 1. **Từ láy từ vựng phổ thông (ĐƯỢC PHÉP dùng bình thường):**
    - Là các từ láy/từ ghép mang trực tiếp nghĩa từ điển của từ gốc tiếng Nhật trong giao tiếp hiện đại tiếng Việt, không phải từ tô vẽ (Ví dụ: `vội vàng` cho `慌てて / 急いで`, `ngớ ngẩn` cho `愚か / 馬鹿げた`, `rõ ràng` cho `明確`, `nhẹ nhàng` cho `柔らかい / 優しく`, `yên tĩnh` cho `静か`, `thẳng thắn` cho `素直 / 率直`). Tuyệt đối không tự né hoặc nén ghép thành từ vô nghĩa chỉ vì sợ dính nhãn "từ láy".
-2. **Từ tượng thanh, từ láy tu từ & phiên âm biểu cảm:**
-   - **Cấm tuyệt đối** tự ý chêm từ láy tu từ/miêu tả cảm xúc hoặc âm thanh khi bản gốc chỉ là động từ/tính từ trần thuật đơn thuần (ví dụ không tự bịa `bâng khuâng`, `lả lướt`, `rả rích`, `nao lòng`, `rưng rưng`).
-   - Khi bản gốc thực sự có từ tượng thanh hoặc biểu cảm:
-     - Ưu tiên giữ dạng tượng thanh phiên âm tự nhiên, quen thuộc thay vì dịch thành câu giải thích khô khan:
-       - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
-       - `おや / あら` → `Ara` (thay vì: *"kìa"*).
-       - `くくッ` → `Kukuh...` (thay vì: *"cười thầm"*).
-       - `ふふん` → `Fufun...` (thay vì: *"hừ một cái"*).
-     - Kết hợp linh hoạt với hệ thống từ láy tượng thanh tiếng Việt khi bản gốc có từ tượng thanh tương ứng (ví dụ: `ビリビリ` → *"rung tê tê"*, `パラパラ` → *"rơi lả tả"*).
+2. **Phiên âm tự nhiên cho từ tượng thanh, tiếng thở, tiếng cười & biểu cảm:**
+   - Khi bản gốc có tiếng thở, tiếng cười, từ tượng thanh hoặc thán từ biểu cảm, ưu tiên chuyển sang dạng **phiên âm tự nhiên, quen thuộc** thay vì dịch cứng sang chữ tiếng Việt thô/nặng (như *"Hộc, hộc"*, *"Hà hà"*) hay câu giải thích khô khan (*"cười thầm"*, *"hừ một cái"*):
+     - `はぁっ、はぁっ` / `はぁ、はぁ` / `ハァ、ハァ` → `Hah, hah...` (thay vì: *"Hộc, hộc"*).
+     - `はぁ…` / `ハァ` → `Haa...` (hoặc `Haizz...` khi mang sắc thái ngao ngán khẩu ngữ).
+     - `はは` / `ハハ` / `あはは` → `Haha` / `Ahaha` (thay vì: *"Hà hà"*).
+     - `くくッ` / `ククッ` → `Kukuh...` (thay vì: *"cười thầm"*).
+     - `ふふん` / `フフン` → `Fufun...` (thay vì: *"hừ một cái"*).
+     - `おや / あら` → `Ara` (thay vì: *"kìa"*).
+   - **Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên:**
+     - `チッ` → `Chậc` (thay vì: *"chậc một tiếng"*).
 3. **Dấu ba chấm, kéo dài ngữ khí (`〜` / `～`), khoảng số, chuỗi `――` đầu thoại & kéo dài nguyên âm:**
    - **Dấu ba chấm (`…`):** Chuyển `……` (2 ký tự `…`) thành `...`. Với chuỗi từ 3 ký tự `…` trở lên (`…………`), dùng tối đa 6 dấu `......` và bỏ dấu `。` đi kèm ngay sau nếu có (`…………。` → `......`, giữ khoảng trắng ngăn câu nếu phía sau bắt đầu câu mới).
    - **Dấu sóng (`〜`, `～`):**

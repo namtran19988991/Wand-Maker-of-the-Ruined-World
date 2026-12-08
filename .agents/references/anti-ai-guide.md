@@ -31,7 +31,7 @@
 | `ピンチ` / `苦難` / `功績` | Phóng đại kịch tính: *nguy cấp, trong cơn nguy cấp, nỗi khổ ải, khổ ải, công trạng lớn lao, công trạng* | *theo phản xạ, những khó khăn, việc...* | AI hay tự vẽ thêm các cụm từ tăng kịch tính sáo rỗng làm sai lệch sự mộc mạc của nguyên tác. |
 | `空前` | *vô tiền khoáng hậu* | *chưa từng có* | Tránh dùng thành ngữ Hán-Việt khoa trương, làm mất không khí Light Novel hiện đại. |
 | `なぜ` / `あまりに` / `少しも` | *cớ sao, quá đỗi, mảy may* | *tại sao, quá / vô cùng, chút* | Cắt bỏ các từ làm điệu sáo rỗng khiến câu văn bị lê thê, mất vẻ tự nhiên. |
-| `横取り` | *nẫng tay trên, hút trọn, hút trọn vào bên trong* | *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
+| `横取り` | *nẫng tay trên* | *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
 | `雲泥の差` / `大違い` | *một trời một vực, khác nhau một trời một vực* | *khác nhau giữa một bên là... còn bên kia...* | AI hay dùng thành ngữ sáo rỗng; cần diễn đạt giản dị, trung thực với dung lượng câu chữ. |
 | `玄関先` | *huyền quan* | *ở cửa, trước cửa, lối ra vào* | Tránh dùng từ Hán-Việt cổ kính gây lạc quẻ với bối cảnh nhà ở hiện đại. |
 | `こわぁ` | *rợn cả tóc gáy, rợn tóc gáy* | *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
@@ -54,7 +54,7 @@
 | `かっこいい` | *bá cháy, ngầu bá cháy* | *ngầu thật* | AI thích dùng từ lóng phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `感動` | *ấm lòng ghê* | *có chút rung động, cảm động* | AI thích dùng từ cảm thán phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `クラス` | *thuộc phân lớp...* | *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
-| `かかるはずだった...` | *vốn ngỡ phải mất trọn..., rốt cuộc chỉ vỏn vẹn...* | *tưởng rằng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
+| `かかるはずだった...` | *vốn ngỡ phải mất..., rốt cuộc chỉ vỏn vẹn...* | *tưởng rằng sẽ mất cả..., vậy mà chỉ mất đúng...* | Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
 | `心構え` | *sự chuẩn bị tâm lý* | *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
 | `私たち` | *bọn mình / chúng mình (khi kể việc riêng)* | *chúng tôi, bọn tôi* | Tránh gây hiểu lầm bao hàm cả người đang lắng nghe đối thoại. |
 | `連名で` / `代筆した` | *liên danh, chữ ký liên danh, chấp bút thay, chấp bút* | *chữ ký của toàn bộ..., thay mặt soạn...* | Tránh dùng từ Hán-Việt sách vở, hành chính cũ cho hành động đời thường. |
@@ -94,7 +94,7 @@
 | `急かす` | *giục giã* | *thúc giục* | "Giục giã" mang âm điệu thúc hối cũ kỹ; "thúc giục" tự nhiên và đời thường hơn. |
 | `胸がチクチク痛む` | *day dứt trong nỗi đau nhói lồng ngực* | *trong lòng nhói lên đau đớn, thấy nhói lòng* | Cảm xúc nhói lòng mộc mạc, cấm bôi vẽ dài dòng sến súa. |
 | `血の気が引く` | *mặt mày cắt không còn giọt máu* | *tái mặt, mặt cắt không còn hạt máu, mặt tái mét* | Phản ứng sợ hãi tái mét, tránh dùng thành ngữ phóng tác hoa mỹ lê thê. |
-| `一網打尽` | *tóm gọn trong một mẻ lưới* | *quét sạch, bắt trọn một mẻ, tóm gọn* | Ngữ cảnh trấn áp/truy quét tội phạm, dùng từ trực diện gãy gọn. |
+| `一網打尽` | *tóm gọn trong một mẻ lưới* | *quét sạch, bắt gọn một mẻ, tóm gọn* | Ngữ cảnh trấn áp/truy quét tội phạm, dùng từ trực diện gãy gọn. |
 | `盾に` | *làm bia đỡ đạn* | *làm lá chắn, che chắn* | Gốc chỉ là lá chắn (`盾`), không phóng tác thành bia đỡ đạn. |
 | `こんがらがって` | *rối như tơ vò* | *rối tung, rối bời* | Cảm xúc rối bời mộc mạc, tránh lạm dụng thành ngữ 4 chữ sáo rỗng. |
 | `ブチ込まれた` | *tống thẳng vào* | *ném thẳng vào tay họ, đưa thẳng vào* | Diễn đạt sinh động, đúng khẩu ngữ đời thường thay cho từ thô cứng. |
@@ -109,7 +109,7 @@
 | `文字通り` | *đúng nghĩa đen* | *(lược bỏ hoặc diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Cụm "đúng nghĩa đen" thường không cần thiết, làm câu văn bị nặng nề kiểu dịch máy; có thể lược bỏ hoặc diễn đạt lại nếu ngữ cảnh đã rõ (ví dụ "phun lửa đúng nghĩa đen về phía kẻ xâm nhập" → "phun lửa về phía kẻ xâm nhập"). |
 | `〜できない` / `〜が及ばない` / `〜られない` | *không nhúc nhích nổi, không hiểu nổi, không chịu nổi, không làm nổi, không giữ nổi* | *không thể nhúc nhích, không thể hiểu được, không thể chịu được, không thể làm được, không thể giữ được* | [Rà theo ngữ cảnh] Cấu trúc `... nổi` (như "không nhúc nhích nổi", "không hiểu nổi", "không làm nổi") mang tính cảm thán và thể hiện cảm xúc bức xúc/gắng gượng. Hạn chế dùng trong trần thuật khách quan khi nguyên tác trung tính; ưu tiên thay bằng "không thể ..." (như "không thể nhúc nhích") hoặc "... không được" tùy ngữ cảnh. |
 | `〜だったというが` / `〜という` | *lắm* | *là những sự kiện..., được cho là..., có vẻ... (lược bỏ từ cảm thán)* | [Rà theo ngữ cảnh] Tránh tự đệm "lắm" vào câu trần thuật khách quan hoặc lời thoại trung tính; chỉ giữ khi nguyên tác thực sự có từ chỉ mức độ/cảm thán tương ứng (`とても`, `すごく`, `かなり`, `よっぽど`, `よく`, `あんまり`/`あまり`...). Nếu dư thừa, lược bỏ hoặc chuyển sang cách diễn đạt trung tính. |
-| `網羅する` / `〜を網羅し` | *nắm trọn, hiểu trọn* | *nắm vững, nắm rõ, hiểu rõ, có hiểu biết, biết rõ* | [Rà theo ngữ cảnh] Trong ngữ cảnh học tập, nghiên cứu hoặc tiếp thu kiến thức, tránh lối dịch cường điệu "nắm trọn / hiểu trọn"; ưu tiên dùng "nắm vững", "nắm rõ", "hiểu rõ", "có hiểu biết" hoặc "biết rõ" tùy mức độ của câu gốc. |
+| `網羅する` / `〜を網羅し` / `〜切る` / `丸ごと` / `かまされ` | *nhận trọn, hứng trọn, nuốt trọn, dành trọn, ôm trọn, nắm trọn, hiểu trọn, mất trọn, hút trọn* | *hứng chịu, nuốt hết, dành cả..., ôm hết, nắm vững, hiểu rõ, mất cả..., cướp đi (tùy ngữ cảnh)* | [Rà theo ngữ cảnh] Cấu trúc `... trọn` sau động từ (như "nhận trọn", "nuốt trọn", "dành trọn", "ôm trọn", "nắm trọn"...) khá thô và dễ tạo cảm giác cường điệu; tùy ngữ cảnh nên dịch thoát ý tự nhiên theo `expression-guide.md` Mục 3.4. Phân biệt với từ ghép tự nhiên như "trọn vẹn". |
 | `ゴタゴタ` | *những bộn bề, bộn bề* | *hàng loạt vấn đề, những rắc rối* | Tránh dùng từ mang sắc thái cảm xúc/tâm trạng ("những bộn bề") trong đoạn tường thuật công việc hành chính, tái thiết; giữ giọng khách quan với "hàng loạt vấn đề". |
 | `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Hạn chế chêm "vốn" làm từ nối định ngữ hoặc lạm dụng "vốn dĩ" trong trần thuật/lời thoại; chỉ giữ khi nguyên tác thực sự có căn cứ nghĩa tương đương (`元々`, `そもそも`, `本来`, `元来`, `元が`). Khi bỏ, ngắt nhịp bằng dấu phẩy hoặc dùng từ quy chiếu phù hợp. |
 | `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế dùng từ nhấn mạnh khẩu ngữ "cứ" (nhất là trong câu trần thuật, mô tả cơ chế/điều kiện — ưu tiên "bất kỳ ai...", "nếu...", "mỗi khi..." hoặc lược bỏ). Có thể sử dụng trong lời thoại hoặc tự sự khẩu ngữ khi thật sự tự nhiên nhưng không khuyến khích lạm dụng. |

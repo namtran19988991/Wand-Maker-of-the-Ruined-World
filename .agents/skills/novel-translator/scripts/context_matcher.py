@@ -368,6 +368,25 @@ def detect_style_nuances(jp_text: str):
             "rules": rules
         })
 
+    # 6b. Phát hiện tiếng thở, tiếng cười, từ tượng thanh & biểu cảm (Mục 6.2 style-guide.md)
+    vocal_expr_pattern = re.compile(
+        r'(?:^|[「『、。！？!?\s　…])'
+        r'(?:はぁ+っ?|ハァ+ッ?|ぜぇ+っ?|ゼェ+ッ?'
+        r'|くくっ?|ククッ?|ふふっ?|フフッ?|ふふん|フフン|うふふ|ウフフ'
+        r'|あはは|アハハ|ははは|ハハハ|ははっ|ハハッ|へへっ?|ヘヘッ?|うへへ|ウヘヘ|にひひ|ニヒヒ|ぷっ|プッ'
+        r'|チッ|ちっ|あら|おや)'
+        r'(?=[、。！？!?\s　…っッ」』〜～])'
+    )
+    if vocal_expr_pattern.search(jp_text):
+        nuances.append({
+            "title": "🗣️ QUY CHUẨN PHIÊN ÂM TƯỢNG THANH, TIẾNG THỞ & BIỂU CẢM (Mục 6.2 style-guide.md)",
+            "rules": [
+                "Ưu tiên chuyển tiếng thở, tiếng cười, từ tượng thanh hoặc biểu cảm sang dạng phiên âm tự nhiên thay vì dịch cứng sang tiếng Việt thô/nặng (như 'Hộc, hộc', 'Hà hà') hoặc câu giải thích khô khan.",
+                "Ví dụ chuẩn: `はぁっ、はぁっ` / `はぁ、はぁ` → `Hah, hah...`; `はぁ…` / `ハァ` → `Haa...`; `はは` / `あはは` → `Haha` / `Ahaha`; `くくッ` → `Kukuh...`; `ふふん` → `Fufun...`; `おや / あら` → `Ara`.",
+                "Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên: `チッ` → `Chậc` (không dịch 'chậc một tiếng')."
+            ]
+        })
+
     # 7. Phát hiện furigana / ruby ghép liền & dấu nhấn bouten (Mục 8.5 style-guide.md)
     has_inline_ruby, has_bouten = _detect_ruby_and_bouten(jp_text)
     if has_inline_ruby or has_bouten:

@@ -212,3 +212,13 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Theo tài liệu, nhờ viết chữ bằng kim loại này, người ta có thể mô phỏng việc kiểm soát ma lực.”*
   - JP: `しかし原理を知らずに使うと事故が怖い。`
   - VI: *“Nhưng dùng mà không hiểu nguyên lý thì rất dễ xảy ra sự cố.”*
+
+### 3.4. Tránh Cách Dùng Từ Thô "... Trọn" (Diễn Đạt Tự Nhiên Theo Ngữ Cảnh)
+- **Dấu hiệu nhận diện:** Cách dịch tiếng Việt ghép `... trọn` sau động từ (`nhận trọn`, `hứng trọn`, `nuốt trọn`, `dành trọn`, `ôm trọn`, `nắm trọn`, `hiểu trọn`, `mất trọn`, `hút trọn`...) khi chuyển ngữ các động từ nhấn mạnh, động từ mức độ hoặc cụm chỉ thời lượng/trọn khối trong tiếng Nhật (`〜切る`, `丸ごと`, `網羅する`, `めいっぱい`, `かまされ`...).
+- **Vấn đề nếu dịch theo thói quen AI:** Cấu trúc `... trọn` thường gây cảm giác thô, cường điệu hoặc nặng vết dịch máy trong văn xuôi tiếng Việt hiện đại.
+- **Cách xử lý chuẩn:** Tùy ngữ cảnh của câu mà chọn động từ hoặc từ chỉ mức độ/thời lượng tự nhiên hơn để không dùng `... trọn` (vẫn giữ nguyên các từ ghép tự nhiên của tiếng Việt như `"trọn vẹn"` khi đúng ngữ cảnh).
+- **Ví dụ minh họa (Tránh ➔ Nên dùng):**
+  - *Nhận trọn một phát ngôn dâm đãng* ➔ **Hứng chịu một phát ngôn dâm đãng** *(JP: `公共の電波に乗せられないレベルのドスケベ発言をかまされ`)*
+  - *Kiểm tra xem tôi đã nuốt trọn chất lỏng màu vàng* ➔ **Kiểm tra xem tôi đã nuốt hết chất lỏng màu vàng**
+  - *Chúng tôi dành trọn một ngày* ➔ **Chúng tôi dành cả ngày** *(tương tự Ch 37: `午前中をめいっぱい...遊んだ` ➔ `"dành cả buổi sáng..."`)*
+  - *Ôm trọn niềm tự hào trong tim* ➔ **Ôm hết niềm tự hào trong tim** *(hoặc `"Mang niềm tự hào đó trong lòng"`, JP: `その誇りを胸に`)*

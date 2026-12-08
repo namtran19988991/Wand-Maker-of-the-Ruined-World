@@ -368,7 +368,7 @@
 | ゾンビパニック | **Cuộc khủng hoảng zombie** | Sự kiện | Biến cố hàng triệu zombie do Cương Thi Phù Thủy điều khiển bất ngờ tràn vào tấn công Tokyo trong đêm trăng non. |
 | 東京魔法医院 | **Bệnh viện Ma pháp Tokyo** | Tổ chức y tế | Bệnh viện lớn tại quận Chiyoda thực hiện nền y tế tiên tiến nhất tại Tokyo (chương 88). |
 | 品川金属加工工場 | **Nhà máy gia công kim loại Shinagawa** | Cơ sở công nghiệp | Nhà máy gia công kim loại và tinh luyện hợp kim ký tự ma pháp hàng đầu Nhật Bản tại Shinagawa do 0933 làm chủ sở hữu (chương 88). |
-| 火継一族 | **Gia tộc Truyền Hỏa** | Gia tộc | Gia tộc kế thừa danh hiệu Truyền Hỏa Phù Thủy và Hỏa Thủ Nãi Trượng tại quận Shinagawa (chương 91). |
+| 火継一族 / 日森家 | **Gia tộc Truyền Hỏa / nhà Himori** | Gia tộc | Gia tộc kế thừa danh hiệu Truyền Hỏa Phù Thủy và Hỏa Thủ Nãi Trượng tại quận Shinagawa (chương 91). |
 | 品川マテリアル | **Shinagawa Material** | Tổ chức | Công ty công nghiệp kim loại cỡ siêu lớn tại quận Shinagawa phát triển từ nhà máy gia công kim loại do Kế Hỏa Phù Thủy sáng lập và 0933 từng sở hữu; đời thứ tư do Tetsui Yuuma làm chủ (Chương 92). |
 | 魔人支援協会 | **Hiệp hội Hỗ trợ Ma nhân** | Tổ chức | Tổ chức do gia tộc Truyền Hỏa thành lập mới để hỗ trợ cuộc sống cho Tsubaki, Sekitan và Mokutan thay cho việc từ bỏ quyền lợi gia tộc (Chương 93). |
 

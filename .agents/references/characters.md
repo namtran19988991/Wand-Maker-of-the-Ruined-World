@@ -10,7 +10,7 @@
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
-| 継火の魔女 (Tsugibi no Majo) / 継火 | Kế Hỏa Phù Thủy / Kế Hỏa | Phù thủy cai quản quận Shinagawa, biến dị thành tiểu tiên lửa nhỏ cỡ lòng bàn tay; sáng tạo câu chú then chốt Jin Ga; tính cách hiểu chuyện, am hiểu sâu sắc hóa học. |
+| 継火の魔女 (Tsugibi no Majo) / 継火 / 卑猥の魔女 | Kế Hỏa Phù Thủy / Kế Hỏa / Phù Thủy Đồi Bại | Phù thủy cai quản quận Shinagawa, biến dị thành tiểu tiên lửa nhỏ cỡ lòng bàn tay; sáng tạo câu chú then chốt Jin Ga; tính cách hiểu chuyện, am hiểu sâu sắc hóa học. |
 | 八王子の魔女 (Hachioji no Majo) | Phù thủy xứ Hachioji | Cố phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc; qua đời vì bệnh nấm trong đại dịch. |
 | 世田谷の魔女 (Setagaya no Majo) | Phù thủy xứ Setagaya | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |

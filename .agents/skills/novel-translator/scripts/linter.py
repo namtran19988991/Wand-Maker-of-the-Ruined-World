@@ -302,6 +302,35 @@ def check_text_violations(
                 "Cấu trúc '... nổi' mang tính cảm thán/cảm xúc; đối chiếu nguyên tác và cân nhắc thay bằng 'không thể ...' (vd: 'không thể nhúc nhích').",
             ))
 
+    # d4) Kiểm tra cấu trúc AI "... trọn" tổng quát (loại trừ từ ghép tự nhiên như "trọn vẹn", "trọn đời"...)
+    tron_pattern = re.compile(
+        r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
+        r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+trọn)'
+        r'(?!\s+(?:vẹn|đời|kiếp|gói|bộ|tình|nghĩa|niềm)\b)'
+        r'(?=\s|[.,!?;:"”\'\)]|$)',
+        re.IGNORECASE
+    )
+    tron_pre_exempt = {
+        "rất", "khá", "quá", "thật", "hoàn", "toàn", "vẹn", "trọn",
+        "và", "nhưng", "mà", "thì", "là", "còn", "vẫn", "được", "bị",
+        "không", "chẳng", "chưa", "phải", "từ", "đến", "tới", "trong", "ngoài",
+    }
+    if warnings is not None:
+        for match in tron_pattern.finditer(text_clean):
+            phrase = match.group(1)
+            p_low = phrase.lower()
+            if p_low.split()[-2] in tron_pre_exempt:
+                continue
+            span = set(range(match.start(1), match.end(1)))
+            if span & covered_context_spans:
+                continue
+            if any(p_low.endswith(term) or term.endswith(p_low) for term in (context_rules or {})):
+                continue
+            warnings.append((
+                f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
+                "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.4, vd: 'hứng chịu', 'nuốt hết', 'dành cả...').",
+            ))
+
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
     if text_clean.startswith("- \"") or text_clean.startswith("— \""):
         violations.append((
@@ -730,6 +759,8 @@ def _context_group_key(matched_term: str) -> str:
         return "Cấu trúc '... sạch'"
     if matched_term.endswith(" nổi"):
         return "Cấu trúc '... nổi'"
+    if matched_term.endswith(" trọn"):
+        return "Cấu trúc '... trọn'"
     return f"'{matched_term}'"
 
 
@@ -758,6 +789,8 @@ def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
         if hits:
             return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — cân nhắc thay 'không thể ...']"
         return f"[{mode_tag} | rà cấu trúc '... nổi' — cân nhắc thay 'không thể ...']"
+    if matched_term.endswith(" trọn"):
+        return f"[{mode_tag} | rà cấu trúc '... trọn' — dịch thoát ý tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.4)]"
     return f"[{mode_tag}]"
 
 
@@ -953,7 +986,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             print(f"  ▸ Nhóm {g_key} ({len(items)} vị trí)")
             print(f"    💡 Tiêu chí: {g_data['criterion']}")
             for label, matched_term, hint, jp_p, vi_p in items:
-                term_note = f" | khớp '{matched_term}'" if g_key in ("Cấu trúc '... ngay'", "Cấu trúc '... sạch'", "Cấu trúc '... nổi'") else ""
+                term_note = f" | khớp '{matched_term}'" if g_key in ("Cấu trúc '... ngay'", "Cấu trúc '... sạch'", "Cấu trúc '... nổi'", "Cấu trúc '... trọn'") else ""
                 print(f"    - {label}{term_note} {hint}")
                 if jp_p:
                     print(f"      Gốc JP  : \"{jp_p}\"")

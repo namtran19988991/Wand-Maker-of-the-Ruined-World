@@ -371,6 +371,7 @@
 | 火継一族 / 日森家 | **Gia tộc Truyền Hỏa / nhà Himori** | Gia tộc | Gia tộc kế thừa danh hiệu Truyền Hỏa Phù Thủy và Hỏa Thủ Nãi Trượng tại quận Shinagawa (chương 91). |
 | 品川マテリアル | **Shinagawa Material** | Tổ chức | Công ty công nghiệp kim loại cỡ siêu lớn tại quận Shinagawa phát triển từ nhà máy gia công kim loại do Kế Hỏa Phù Thủy sáng lập và 0933 từng sở hữu; đời thứ tư do Tetsui Yuuma làm chủ (Chương 92). |
 | 魔人支援協会 | **Hiệp hội Hỗ trợ Ma nhân** | Tổ chức | Tổ chức do gia tộc Truyền Hỏa thành lập mới để hỗ trợ cuộc sống cho Tsubaki, Sekitan và Mokutan thay cho việc từ bỏ quyền lợi gia tộc (Chương 93). |
+| 防衛省 | **Bộ Quốc phòng** | Tổ chức | Cơ quan kế nhiệm Đội cảnh vệ thời kỳ hậu thảm họa; nhiều vị trí quan trọng do người của gia tộc Yamagami nắm giữ. |
 
 ---
 
@@ -480,6 +481,9 @@
 | アルラウネの秘蜜 | **mật ngọt bí mật của Alraune** | Dược phẩm tự nhiên | Bí dược giữ gìn tuổi trẻ và kéo dài tuổi thọ do Alraune tạo ra mỗi năm một giọt, trào ra đầy thùng khi Alraune chết (chương 88). |
 | グレムリン動力 | **năng lượng Gremlin** | Kỹ thuật Gremlin | Lĩnh vực nghiên cứu tại Khoa Công nghệ Gremlin về việc tạo nguồn động lực/năng lượng từ Gremlin (chương 88). |
 | グレムリン遮断空間 | **không gian cách ly Gremlin** | Kỹ thuật Gremlin | Lĩnh vực nghiên cứu tại Khoa Công nghệ Gremlin về không gian ngăn cách/cách ly ảnh hưởng của Gremlin (chương 88). |
+| 正十二面体フラクタル | **Fractal thập nhị diện đều** | Linh kiện ma pháp | Linh kiện lõi dạng hình học fractal thất truyền, đóng vai trò tụ ma lực giúp Gremlin tổ hợp hình học đạt công suất đầu ra ổn định. |
+| 幾何学集合グレムリン | **Gremlin tổ hợp hình học** | Kỹ thuật ma pháp | Ngành học và loại Gremlin tạo từ việc lắp ghép chính xác nhiều Gremlin có hình dạng, tính chất khác nhau; vận hành nhờ tụ ma lực là fractal thập nhị diện đều. |
+| 蓄魔器 (コンデンサ) | **Tụ ma lực** | Linh kiện ma pháp | Bộ phận tích trữ ma lực đóng vai trò như tụ điện trong cơ cấu Gremlin tổ hợp hình học. |
 
 ---
 

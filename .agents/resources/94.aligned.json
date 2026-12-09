@@ -1,0 +1,590 @@
+{
+  "chapter": "94",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "94　落ちこぼれ魔法大生の逆転論文",
+      "vi_text": "# Chương 94: Luận văn lội ngược dòng của sinh viên hạng bét Đại học Ma pháp"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "一族の落ちこぼれ、山上やまがみ翔真しょうまを可愛がってくれたのは曽祖父である山上やまがみ翔しょうだけだった。\n\n東京都北区の名門、山上家は代々武門で鳴らしている。\n\n山上家は一族の血筋として、生まれつきの魔力保有量が非常に低い。開祖山上翔は0.2Kであったし、その子孫も0.2K～0.6K程度と、魔法が全く使えない最弱魔力で人生のスタートを切らされる。\n\nしかしその代わりに、山上家は魔力鍛錬上限が非常に高い。鍛錬すればするほど魔力が伸び、200Kに達する事もザラ。山上翔は404Kに至り、人間としては世界最高の魔力保有量を記録しその記録は未だに破られていない。\n\n防衛省の要職には山上の苗字が散見され、魔法大学戦闘学科の教授も一族の親類で、開拓隊に参加すれば諸手を挙げて歓迎され華々しい成果を上げる。",
+      "vi_text": "Trong gia tộc, người duy nhất yêu thương Yamagami Shouma, kẻ bị xem là đồ bỏ đi, chỉ có cụ cố của cậu là Yamagami Shou.\n\nLà gia tộc danh giá ở quận Kita, Tokyo, nhà Yamagami nhiều đời nổi danh là gia tộc võ nghiệp.\n\nTheo huyết thống của gia tộc, nhà Yamagami có lượng ma lực bẩm sinh rất thấp. Người sáng lập Yamagami Shou chỉ có 0.2K, còn con cháu đời sau cũng chỉ ở mức từ 0.2K đến 0.6K,  Họ phải bắt đầu cuộc đời với lượng ma lực yếu kém, hoàn toàn không dùng được ma pháp.\n\nThế nhưng bù lại, nhà Yamagami có giới hạn rèn luyện ma lực rất cao. Càng rèn luyện thì ma lực càng tăng, chuyện đạt tới 200K cũng không hiếm. Yamagami Shou đã vươn tới mức 404K, lập kỷ lục lượng ma lực sở hữu cao nhất thế giới đối với con người, và kỷ lục đó đến nay vẫn chưa bị phá vỡ.\n\nTrong những vị trí trọng yếu của Bộ Quốc phòng, có thể dễ dàng bắt gặp những người mang họ Yamagami, giáo sư Khoa Chiến đấu của Đại Học Ma Pháp cũng là người thân trong tộc, và khi tham gia đội khai phá, họ được chào đón nhiệt liệt và lập nên những thành tích rực rỡ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "東京における優秀な魔術師の代名詞とすら言える一族だ。\n\nその偉大な一族の始祖、山上翔は若かりし頃に大変な苦労をしたという。\n\n魔力が少ないばかりに職を辞めなければならなくなり、落ちこぼれ、再起には多大な労力と多くの人の支えが必要だった。\n\n酒の席では決まって警備隊時代の苦労話（警備隊は防衛省の前身組織である）が長々と語られるのが定番で、曾孫である翔真はよく曾祖父の膝に乗せられジュースを飲みながら話を聞いていた。\n\n翔真の魔力保有量は0.8Kである。",
+      "vi_text": "Có thể nói đây là gia tộc đại diện cho những ma thuật sư ưu tú ở Tokyo.\n\nNghe nói người sáng lập vĩ đại của gia tộc ấy, Yamagami Shou, hồi trẻ đã phải chịu rất nhiều vất vả.\n\nChỉ vì ma lực ít ỏi mà ông từng phải nghỉ việc, trở thành kẻ thất bại, và để vực dậy được, ông đã cần đến rất nhiều công sức cùng sự nâng đỡ của nhiều người.\n\nTrên bàn rượu, những câu chuyện gian khổ thời còn ở Đội cảnh vệ (tổ chức tiền thân của Bộ Quốc phòng) luôn là đề tài quen thuộc được kể đi kể lại, còn đứa chắt là Shouma thì hay được cụ cố bế lên đùi, vừa uống nước trái cây vừa nghe chuyện.\n\nLượng ma lực sở hữu của Shouma là 0.8K."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "0.2Kの初期魔力から0.6Kしか伸びなかった。\n\n並外れた魔力鍛錬限界を持つ一族の中の落ちこぼれ。魔法を一つも使えない、魔術師名門の名折れだ。\n\n翔真の資質の低さを知った両親の失望は深いものだった。\n\n兄たちは魔力の少なさを面白がってからかってきたし、妹にもナメられ、祖父母ですら言葉には出さなかったが無関心が態度に出ていた。\n\n実家の鍛錬場ではいつも端っこで息を潜める事になった。家族が魔法を撃ち、武芸を磨いているのを羨みながら黙々と基礎的な筋力トレーニングだけをやらされる日々は辛かった。どうして自分だけ、と枕を涙で濡らした日は両手の指では数えきれない。",
+      "vi_text": "Từ mức ma lực ban đầu 0.2K, cậu chỉ tăng thêm được 0.6K.\n\nMột kẻ thất bại giữa một gia tộc có giới hạn rèn luyện ma lực phi thường. Không thể sử dụng dù chỉ một ma pháp, cậu là nỗi hổ thẹn của gia tộc ma thuật sư danh giá.\n\nKhi biết tư chất của Shouma thấp kém, cha mẹ cậu đã vô cùng thất vọng.\n\nCác anh trai thích thú trêu chọc cậu vì lượng ma lực ít ỏi, em gái cũng coi thường cậu, ngay cả ông bà tuy không nói thành lời nhưng sự thờ ơ lại lộ rõ qua thái độ.\n\nỞ bãi tập của nhà, cậu luôn phải nép mình vào một góc. Những ngày tháng chỉ biết lặng lẽ thực hiện các bài tập thể lực cơ bản, rồi ghen tị nhìn người nhà bắn ma pháp và trau dồi võ nghệ thật sự cay đắng. Số ngày cậu khóc ướt gối tự hỏi tại sao chỉ có mỗi mình như vậy, đếm trên hai bàn tay cũng không xuể."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "曾祖父の温かな応援が無ければ、きっといじけて腐ってしまっていただろう。\n\n一族の中で曾祖父だけは、翔真を信じてくれた。\n\nいつかきっと、花開くと。\n\n得意な事が見つかると。\n\n例え今がどれほど辛くとも、諦めず進み続ければ答えは見つかると。",
+      "vi_text": "Nếu không có sự cổ vũ ấm áp của cụ cố, có lẽ cậu đã sinh ra mặc cảm rồi buông xuôi tất cả.\n\nTrong cả gia tộc, chỉ có duy nhất cụ cố là tin tưởng Shouma.\n\nRằng một ngày nào đó, cậu nhất định sẽ nở hoa.\n\nRằng cậu sẽ tìm thấy điều mình giỏi.\n\nRằng dù hiện tại có khổ sở đến đâu, chỉ cần không bỏ cuộc mà tiếp tục bước tiếp thì sẽ tìm thấy câu trả lời."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "会えば必ずお菓子をくれ、子供の遊びにニコニコ付き合ってくれ、年季の入った賢者の杖に触らせてくれたりもした。\n\n可愛がってくれた曾祖父は、翔真の魔法大学への推薦状を書いてくれた翌月に亡くなった。\n\nもう翔真を庇護してくれる曾祖父はいない。\n\n自分の足で道を切り拓いて行くしかない。\n\n曾祖父がそうしたように。",
+      "vi_text": "Mỗi lần gặp mặt, cụ cố luôn cho cậu bánh kẹo, vui vẻ chiều theo những trò chơi trẻ con, thậm chí còn cho cậu chạm vào cây Trượng Hiền Giả đã nhuốm màu năm tháng.\n\nCụ cố yêu thương cậu đã qua đời vào tháng tiếp theo sau khi viết thư giới thiệu cho Shouma vào Đại Học Ma Pháp.\n\nKhông còn cụ cố che chở cho Shouma nữa.\n\nCậu chỉ còn cách tự bước đi và mở đường bằng chính đôi chân của mình.\n\nGiống như cụ cố từng làm."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "魔法大学は入学の足切りラインとして魔力保有量5.0Kが設定されている。\n\n翔真の保有魔力量は0.8Kであり、通常ならば門前払いされる。しかし、曾祖父の推薦状と小論文の提出によって特別選抜枠で滑り込む事ができた。\n\n翔真は小中学生の間に散々魔力不足に苦しみなんとかしようとしたが、己の限界を受け入れ、技術方面の勉強と研鑽に打ち込んでいた。一族の全員が東京魔法大学戦闘学科に進学する中、翔真だけはグレムリン工学科に進学した。\n\n翔真は電化製品ロストテクノロジーに着想を得たユニークなアイデアを論文に起こし、それを提出する事で魔力保有量の足切りを免除された。\n\n曾祖父は前時代を知る老人にありがちな電化製品ロストテクノロジー所有癖があり、「スマートホン」や「パソコン」などの遺物コレクションを翔真に見せては、在りし日にそれらがどういう物として使われていたのか教えてくれた。",
+      "vi_text": "Đại Học Ma Pháp đặt ngưỡng sàn đầu vào là lượng ma lực sở hữu 5.0K.\n\nLượng ma lực sở hữu của Shouma là 0.8K, theo quy định thông thường, cậu sẽ bị từ chối ngay từ vòng xét tuyển. Nhưng nhờ có thư giới thiệu của cụ cố cùng bài tiểu luận nộp kèm, cậu đã lách qua được suất tuyển chọn đặc biệt.\n\nSuốt những năm tiểu học và trung học cơ sở, Shouma luôn khổ sở vì thiếu ma lực và phải tìm cách xoay xở, nhưng rồi cậu chấp nhận giới hạn của bản thân và dồn sức vào việc học tập, trau dồi về mảng kỹ thuật. Trong khi tất cả mọi người trong gia tộc đều vào Khoa Chiến đấu của Đại Học Ma Pháp Tokyo, chỉ có mình Shouma thi vào Khoa Công nghệ Gremlin.\n\nShouma đã viết một bài luận về ý tưởng độc đáo lấy cảm hứng từ thiết bị điện, và nhờ nộp bài luận đó mà cậu được miễn ngưỡng sàn lượng ma lực sở hữu.\n\nCụ cố có sở thích sưu tầm thiết bị điện giống như nhiều người lớn tuổi biết về thời đại trước; mỗi lần mang bộ sưu tập di vật như \"điện thoại thông minh\" hay \"máy tính\" ra cho Shouma xem, cụ lại kể cho cậu nghe ngày xưa chúng được sử dụng như thế nào."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "翔真の論文は曽祖父の影響を多分に受けたものであり、拙いながらも発展性が見込めるという評価を受け、入学直後からグレムリン工学科教授に目をかけてもらう事ができた。\n\nが、「未来視にも分からない事はある」とはよく言ったもので、そこからの燻り方は予想外のものだった。\n\n翔真の授業の成績は良かった。\n\nしかし、取り組んだ研究の進捗は散々だった。実験を繰り返しても思うようなデータが採れず、加工は失敗の連続。理論の構想を練れば教授に全てにおいて穴だらけである事を指摘され何十回も突き返される。\n\nグレムリン工学科の中でさえ、翔真は落ちこぼれになった。",
+      "vi_text": "Bài luận của Shouma chịu ảnh hưởng sâu sắc từ cụ cố, dù còn vụng về nhưng được đánh giá là có triển vọng phát triển, nên ngay sau khi nhập học, cậu đã được giáo sư Khoa Công nghệ Gremlin để mắt tới.\n\nThế nhưng, người ta vẫn thường nói \"ngay cả Tiên Tri cũng có những điều không biết\", sự chật vật sau đó của cậu lại diễn ra theo cách không ai ngờ tới.\n\nThành tích các môn học trên lớp của Shouma rất tốt.\n\nTuy nhiên, tiến độ nghiên cứu cậu theo đuổi lại tệ hại vô cùng. Dù lặp đi lặp lại thí nghiệm vẫn không thu được dữ liệu như ý, việc gia công thì thất bại liên tiếp. Mỗi khi vạch ra khung lý thuyết, cậu đều bị giáo sư chỉ ra rằng mọi khía cạnh đều đầy lỗ hổng, và bị trả về hàng chục lần.\n\nNgay cả trong Khoa Công nghệ Gremlin, Shouma cũng trở thành sinh viên hạng bét."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "魔法大学は四年制である。\n\n一年目で基礎を学び、二年目で応用を学びつつ専門の方向性を定め、三年目で研究室に配属。そして四年目に卒業論文を書くのが通例だ。\n\nしかし翔真は留年した。\n\n卒業論文の提出が間に合わなかったのである。\n\n大学には期限厳守の習わしがある。「期限に遅れるけどもう少し待って」は通用しない。",
+      "vi_text": "Đại Học Ma Pháp học theo hệ bốn năm.\n\nThông lệ là năm nhất học kiến thức cơ bản, năm hai học ứng dụng đồng thời xác định hướng chuyên môn, năm ba được phân về phòng thí nghiệm. Và đến năm tư thì viết luận văn tốt nghiệp.\n\nNhưng Shouma đã phải lưu ban.\n\nBởi vì cậu không kịp nộp luận văn tốt nghiệp đúng hạn.\n\nTrường đại học có quy định nghiêm ngặt về thời hạn. Việc \"em bị trễ hạn một chút nhưng xin hãy đợi thêm\" hoàn toàn không được chấp nhận."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "提出期限に間に合うよう全ての計画を組む事を含めての卒業論文発表なのだから、間に合いませんでした、は通らない。\n\n幸いなのは、グレムリン工学科の教授が翔真を見捨てなかった事だ。\n\n大学生活を通してずーーーーーっと翔真の実験に散々難癖をつけ、虐めのように理論不備をネチネチ指摘してきた教授は、しかし新学期最初の教授会議で特別に研究発表の時間を設けると約束してくれた。\n\n鳴り物入りで入学してきた新入生がどうしてもと頼んできたので、将来有望な新入生に発表の場を与えるついでに将来が危ぶまれる留年生にもチャンスを、という流れになったらしい。\n\n教授の情けで与えられたチャンスだ。このチャンスは逃せない。",
+      "vi_text": "Buổi bảo vệ luận văn tốt nghiệp bao gồm cả việc lập mọi kế hoạch sao cho kịp thời hạn nộp, nên lý do \"em làm không kịp\" sẽ không bao giờ thông qua.\n\nĐiều may mắn là vị giáo sư Khoa Công nghệ Gremlin đã không bỏ rơi Shouma.\n\nSuốt quãng đời đại học, ông luôn tìm đủ mọi lỗi trong thí nghiệm của Shouma, thậm chí soi mói những khiếm khuyết lý thuyết một cách khắt khe như thể đang cố tình gây khó dễ, nhưng trong cuộc họp giáo sư đầu học kỳ mới, ông đã hứa sẽ dành riêng một khoảng thời gian để Shouma trình bày nghiên cứu của mình.\n\nCó vẻ như vì một tân sinh viên đầy triển vọng đã nằng nặc xin được thuyết trình, nên nhân tiện tạo cơ hội cho tân sinh viên ấy, nhà trường cũng mở luôn một suất cho sinh viên lưu ban có tương lai bấp bênh.\n\nĐây là cơ hội có được nhờ lòng nhân từ của giáo sư. Cậu không thể để tuột mất cơ hội này."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "実家は翔真の情けない現状に見切りをつけていて、一族系列の武具店の雑用係として就職させようとしている。何の実績もないままこれ以上大学で恥を晒すのは如何なものか、という論調で、翔真としても言い返せない。\n\n両親に留年の許可を貰いに行った時の針の筵と、兄たちの呆れ果てた顔がまだ忘れられない。月例教授会で行う研究発表の感触が悪ければ、学期の途中であっても大学を辞めさせられ、閑職に押し込められてしまうだろう。\n\n追い詰められた翔真は、放課後に迫った研究発表に向け、中庭の端の倉庫で台車に載せた幾何学集合グレムリンの最終チェックをしていた。\n\n発表練習は嫌というほどした。質疑応答にも備えた。あとは四年かけて作った汗と涙の結晶が正常に動作してくれれば上手くいく。\n\nはずである。",
+      "vi_text": "Gia đình đã sớm buông xuôi trước tình cảnh thảm hại hiện tại của Shouma và định đưa cậu về làm chân chạy vặt ở tiệm vũ khí trực thuộc gia tộc. Họ lập luận rằng việc tiếp tục ở lại đại học mà không đạt được bất kỳ thành tựu nào thì chỉ tự chuốc lấy sự xấu hổ, và bản thân Shouma cũng không thể cãi lại được.\n\nCậu vẫn chưa thể quên được cảm giác như ngồi trên đống lửa khi đi xin phép cha mẹ cho lưu ban, cùng gương mặt ngán ngẩm cùng cực của các anh trai. Nếu buổi thuyết trình nghiên cứu tại hội đồng giáo sư hàng tháng không đem lại ấn tượng tốt, cậu sẽ bị buộc thôi học ngay giữa kỳ và bị đẩy vào một vị trí nhàn rỗi vô vị nào đó.\n\nBị dồn vào đường cùng, Shouma đang kiểm tra lần cuối mẫu Gremlin tổ hợp hình học đặt trên xe đẩy trong nhà kho ở góc sân trong, chuẩn bị cho buổi thuyết trình nghiên cứu sắp diễn ra vào giờ tan học.\n\nTập thuyết trình thì cậu đã tập đến phát ngán rồi. Phần hỏi đáp cũng đã chuẩn bị sẵn. Việc còn lại chỉ là cầu cho thành quả kết tinh từ mồ hôi và nước mắt suốt bốn năm trời hoạt động bình thường thì mọi chuyện sẽ suôn sẻ.\n\nĐáng lẽ là vậy."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "翔真が倉庫の中で神経質に五枚目のチェックリストにレ点をつけていると、友人が訪ねてきた。\n\n「こんにちは、翔真くん。調子はどう？」\n\n「あれ？　麻椰って今日の午前は講義入ってるんじゃなかったか」\n\n意外な顔に、翔真は驚いた。\n\n日森ひもり麻椰まやは四代目火継の魔女の妹だ。翔真と同じ名門一族であり、幼い頃から会う機会が多く気心が知れている。",
+      "vi_text": "Đang lúc Shouma căng thẳng đánh dấu vào tờ danh sách kiểm tra thứ năm trong nhà kho, một người bạn tìm đến thăm cậu.\n\n\"Chào buổi trưa, Shouma-kun. Tình hình sao rồi?\"\n\n\"Ủa? Sáng nay Maya có tiết học mà nhỉ?\"\n\nThấy gương mặt bất ngờ xuất hiện, Shouma ngạc nhiên hỏi.\n\nHimori Maya là em gái của Truyền Hỏa Phù Thủy đời thứ tư. Cô ấy cũng xuất thân từ danh gia vọng tộc như Shouma, từ nhỏ hai người đã có nhiều dịp gặp gỡ nên rất hiểu tính nhau."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "日森家らしく性格は真面目で誠実。更に美人で魔力が豊富。翔真の一学年下として主席入学し、教授陣の覚えもめでたい同世代の傑物だ。\n\n変人の巣窟、変異学科在籍という部分すら愛嬌に変えてしまう圧倒的性根の明るさは透明感すら帯びていて、もしミスコンに出れば覇権確実と言われている大学のマドンナである。\n\n高嶺の花と気後れされがちだという麻椰だが、翔真は距離感を感じた事が無い。落ちこぼれに対する蔑みや失望、気遣いといった物を、麻椰からは一度も感じた事が無い。\n\n昔からの付き合いで、よく一緒に遊ぶ、妹のようなものだ。\n\n今の時間帯は講義に出席しているはずの幼馴染に首を傾げると、麻椰は手に持ったトランクを掲げて見せた。",
+      "vi_text": "Đúng chất nhà Himori, tính cách cô ấy nghiêm túc và chân thành. Lại còn xinh đẹp và có lượng ma lực dồi dào. Cô ấy nhập học dưới Shouma một khóa với tư cách thủ khoa và là nhân vật xuất chúng cùng thế hệ rất được các giáo sư quý mến.\n\nSự tươi sáng áp đảo từ trong tính cách của cô ấy khiến ngay cả việc đang theo học tại Khoa Biến dị, hang ổ của những người lập dị, thành một nét duyên, thậm chí còn mang vẻ trong trẻo, đến mức người ta bảo rằng nếu cô ấy thi hoa khôi thì chắc chắn sẽ vô địch. Cô ấy chính là hoa khôi của trường đại học.\n\nMaya thường bị mọi người e dè vì được xem như đóa hoa trên đỉnh núi cao, nhưng Shouma chưa từng thấy có khoảng cách nào với cô ấy. Cậu chưa từng một lần cảm nhận thấy sự khinh miệt, thất vọng hay thương hại dành cho một người hạng bét từ Maya.\n\nVì quen biết từ lâu và hay chơi cùng nhau nên với cậu, cô ấy giống như một cô em gái vậy.\n\nThấy cậu nghiêng đầu thắc mắc vì giờ này đáng lẽ cô bạn thuở nhỏ phải đang ngồi nghe giảng, Maya giơ chiếc vali đang cầm trên tay lên cho cậu xem."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「実家の頼みで、大日向学長にお届け物してるの」\n\n「ああ、継火の魔女が復活したとか、新聞で読んだな。その関係か」\n\n「そうなの。最近バタバタしてて色々大変。お姉ちゃんは継火様に変に冷たいし……」\n\nそう言ってため息を吐く麻椰のトランクがガタガタッと揺れ、翔真は目を瞬いた。\n\n「麻椰？　そのトランクの中身ってなんだ？」",
+      "vi_text": "\"Theo nhờ vả của gia đình, em đang đi giao đồ cho Hiệu trưởng Ohinata.\"\n\n\"À, anh có đọc trên báo chuyện Kế Hỏa Phù Thủy hồi sinh gì đó. Liên quan đến vụ đó à?\"\n\n\"Đúng rồi đấy. Dạo này bận rộn đủ thứ chuyện mệt lắm. Chị gái em lại còn tỏ thái độ lạnh nhạt kỳ lạ với Kế Hỏa-sama nữa...\"\n\nĐúng lúc Maya vừa nói vừa thở dài, chiếc vali trên tay cô ấy rung lên lạch cạch khiến Shouma chớp mắt nhìn.\n\n\"Maya? Bên trong cái vali đó là gì thế?\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「……ちょっと言えない。ごめん。ただ、これから大日向学長と復活した継火の魔女様が会談する予定があるみたい」\n\n「へ、へぇ。いいのかこんな所で油売ってて」\n\nトランクの中に誰がいるか察した翔真は声を引きつらせた。\n\n事実上の要人護送任務中の幼馴染を邪魔したくない。\n\nしかし麻椰は微笑み、翔真の脇腹を軽く指でつついた。",
+      "vi_text": "\"...Chuyện này em không nói được. Xin lỗi nhé. Chỉ là lát nữa hình như Hiệu trưởng Ohinata và Kế Hỏa Phù Thủy-sama vừa hồi sinh có lịch hội đàm.\"\n\n\"H-hả. Em đứng tán gẫu ở chỗ như thế này có ổn không đấy?\"\n\nĐoán ra được ai đang ở trong chiếc vali, giọng Shouma cứng lại.\n\nCậu không muốn làm phiền cô bạn thuở nhỏ đang thực hiện nhiệm vụ hộ tống nhân vật quan trọng trên thực tế.\n\nThế nhưng Maya chỉ mỉm cười, dùng ngón tay chọc nhẹ vào hông Shouma."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「心配しないで、今行ったら早過ぎるぐらいなんだから。継火様も私の予定を優先していいって仰って下さってたし」\n\n「そうか？　それならいいんだけど」\n\n「翔真くんはどう？　発表、午後だったよね？　手応えは？」\n\n「どうかな。一応、万全にしたつもりだ。理論は完璧だし、組み立ても上手くいった。でも時間無くて試運転回数が足りてないから、本番でもし誤作動起こしたらと思うと気が気じゃない」\n\n「新式の幾何学集合グレムリン……だっけ？」",
+      "vi_text": "\"Đừng lo, giờ mà qua đó thì còn sớm quá ấy chứ. Kế Hỏa-sama cũng bảo em cứ ưu tiên lịch trình của mình trước mà.\"\n\n\"Vậy à? Nếu thế thì tốt rồi.\"\n\n\"Còn Shouma-kun thì sao? Buổi thuyết trình vào buổi chiều đúng không? Anh thấy tự tin không?\"\n\n\"Không biết nữa. Đại khái là anh đã chuẩn bị chu toàn hết mức có thể rồi. Lý thuyết thì hoàn hảo, lắp ráp cũng suôn sẻ. Nhưng vì không có thời gian nên số lần chạy thử chưa đủ, cứ nghĩ đến cảnh lỡ vào lúc thật mà nó trục trặc thì anh đứng ngồi không yên.\"\n\n\"Là Gremlin tổ hợp hình học kiểu mới... đúng không nhỉ?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "興味深そうに実験試作機を見る麻椰に、翔真は頷き、発表練習も兼ねて解説をした。\n\n幾何学集合グレムリンは歴史の長い分野だが、ロストテクノロジーがボトルネックになり、理論研究ばかりが先行している。\n\n幾何学集合グレムリンとは、多様な形状と性質のグレムリンを精密に組み合わせる事で一塊の意味あるグレムリンを作り出す学問と、その学問によって作り出されたグレムリンそのものを指す。\n\n魔王戦役によって人類が発見した魔王グレムリンの解析によってもたらされたこの研究分野は、極まれば人工知能や人工魔法生物に至るとされている。\n\n地球人類の遥か先を行く先進魔法文明の技術であり、解析と再現は人類の魔法を飛躍的に進める。",
+      "vi_text": "Nhìn Maya đang tò mò quan sát mẫu thử nghiệm, Shouma gật đầu rồi vừa coi như tập dượt thuyết trình vừa giải thích cho cô ấy nghe.\n\nGremlin tổ hợp hình học là một lĩnh vực có lịch sử lâu đời, nhưng vì công nghệ thất truyền trở thành điểm nghẽn nên chỉ có nghiên cứu lý thuyết là đi trước.\n\nGremlin tổ hợp hình học dùng để chỉ ngành học tạo ra một khối Gremlin có ý nghĩa bằng cách lắp ghép chính xác các Gremlin có hình dạng và tính chất đa dạng, đồng thời cũng chỉ chính bản thân loại Gremlin được tạo ra từ ngành học đó.\n\nĐược mở ra từ việc phân tích Gremlin Ma Vương mà nhân loại tìm thấy trong Chiến dịch Ma Vương, lĩnh vực nghiên cứu này được cho là nếu đạt đến đỉnh cao sẽ chạm tới trí tuệ nhân tạo hoặc sinh vật ma pháp nhân tạo.\n\nĐây là kỹ thuật của nền văn minh ma pháp tiên tiến vượt xa nhân loại Trái Đất, nên việc phân tích và tái hiện lại nó sẽ thúc đẩy ma pháp của nhân loại tiến một bước nhảy vọt."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "しかし、幾何学集合グレムリンのコアパーツの一つである正十二面体フラクタルがロストテクノロジー化した事で、研究は大幅な制約を受けていた。\n\n幾何学集合グレムリンは、正十二面体フラクタルを蓄魔器コンデンサにして動く。\n\n正十二面体フラクタルを用いない幾何学集合グレムリンは、その出力に致命的な欠陥を抱える事になる。\n\n例えば、十年前に実現した最新の幾何学集合グレムリン通信装置には、アメリカが所有していたフラクタルと具志堅記念競馬の優勝トロフィーとして使われていた魔法杖ワンドから得られたフラクタルが使われている。\n\n家一軒ほどの大きさのこの二個一組のグレムリン通信装置は、アメリカと東京の間をリアルタイム音声通信で繋いでいる。",
+      "vi_text": "Tuy nhiên, vì một trong những linh kiện cốt lõi của Gremlin tổ hợp hình học là fractal thập nhị diện đều đã trở thành công nghệ thất truyền, nên việc nghiên cứu bị hạn chế rất nhiều.\n\nGremlin tổ hợp hình học vận hành bằng cách dùng fractal thập nhị diện đều làm tụ ma lực.\n\nNhững Gremlin tổ hợp hình học không sử dụng fractal thập nhị diện đều sẽ mắc phải khuyết điểm chí mạng về công suất đầu ra.\n\nVí dụ, thiết bị liên lạc Gremlin tổ hợp hình học mới nhất ra đời mười năm trước sử dụng một fractal do Mỹ sở hữu cùng một fractal thu được từ cây trượng phép từng làm cúp vô địch Giải đua ngựa Tưởng niệm Gushiken.\n\nCặp thiết bị liên lạc Gremlin gồm hai chiếc to cỡ một ngôi nhà này kết nối liên lạc thoại theo thời gian thực giữa Mỹ và Tokyo."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "人類は電化製品ロストテクノロジーの一つ「電話」を復活させたのだ。\n\nところがコアパーツとなる正十二面体フラクタルには新規生産が無い。\n\n魔王グレムリンからの分解と、伝説の職人0933の加工によってしか手に入らないのに、どちらも80年前のゾンビパニックによって失われてしまった。\n\nゆえにグレムリン通信機は量産できず、現存する一組に小さな改良が繰り返されるのみとなっている。\n\n正十二面体フラクタル無しでは出力が低すぎ、通信限界距離は１ｍにも満たない。",
+      "vi_text": "Nhân loại đã hồi sinh được \"điện thoại\", một trong những thiết bị điện từng biến mất.\n\nThế nhưng linh kiện lõi là fractal thập nhị diện đều lại không thể sản xuất mới.\n\nThứ đó chỉ có thể có được thông qua việc tháo rời từ Gremlin Ma Vương hoặc gia công bởi nghệ nhân huyền thoại 0933, nhưng cả hai nguồn ấy đều đã mất đi trong cuộc khủng hoảng zombie 80 năm trước.\n\nVì thế, máy liên lạc Gremlin không thể sản xuất hàng loạt mà chỉ có thể liên tục cải tiến nhỏ trên một cặp máy hiện có.\n\nKhông có fractal thập nhị diện đều thì công suất quá thấp, khoảng cách liên lạc tối đa còn chưa tới 1m."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "正十二面体フラクタルを使わない幾何学集合グレムリン構築は非常に難しい。\n\n幾何学グレムリンには最適体積というものがある。全体の大きさが一定の体積を超えると、増幅率や伝導率が指数関数的に減少するのだ。\n\nこの最適体積は1400㎤なのだが、現在の人類の加工技術ではこの大きさに機構を収める事ができない。\n\n人間の脳みそサイズに小型化しなければならないのに、どうしても牛サイズを超えてしまう。\n\n現行の幾何学集合グレムリンではどうしても最適体積をオーバーし、全体の機能が大幅に低下する上、コアパーツが使えない。",
+      "vi_text": "Việc xây dựng Gremlin tổ hợp hình học không dùng fractal thập nhị diện đều rất khó khăn.\n\nGremlin hình học có thứ gọi là thể tích tối ưu. Nếu kích thước tổng thể vượt quá một thể tích nhất định, tỷ lệ khuếch đại và độ dẫn truyền sẽ giảm theo cấp số nhân.\n\nThể tích tối ưu này là 1400 cm³, nhưng với kỹ thuật gia công hiện tại của nhân loại, không thể gói gọn cơ cấu vào kích thước đó được.\n\nĐáng lẽ phải thu nhỏ xuống bằng kích thước bộ não người, nhưng kiểu gì cũng vượt quá kích thước một con bò.\n\nVới Gremlin tổ hợp hình học hiện hành, kiểu gì cũng bị vượt quá thể tích tối ưu, khiến chức năng tổng thể giảm mạnh, lại thêm việc không dùng được linh kiện lõi."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "この二重苦により、幾何学集合グレムリンの実用化は大変大きな制約を受け、80年間で形になったのは通信機一組のみとなっている。\n\n翔真の研究は独自の新理論に基づき、幾何学集合グレムリンが抱える数々の制約を上手く回避したものだ。\n\n牛サイズの全体構造を、仔馬サイズにまで小型化。\n\n正四面体と正八面体を組み合わせた立体図形敷き詰め繰り返し構造によって、正十二面体フラクタルに似た効果を劣化再現。\n\n研究室にある0933が遺した覚書から丹念に意図を汲み取り、魔王グレムリンの分解部品と照らし合わせ、実験方法構築レベルから実験を地道に繰り返し続けた集大成だ。",
+      "vi_text": "Do gánh chịu hai bất lợi kép này, việc đưa Gremlin tổ hợp hình học vào thực tiễn bị hạn chế vô cùng lớn, suốt 80 năm qua thứ thành hình được chỉ có duy nhất một cặp máy liên lạc.\n\nNghiên cứu của Shouma dựa trên một lý thuyết mới do cậu tự xây dựng, khéo léo né tránh được hàng loạt hạn chế mà Gremlin tổ hợp hình học đang vướng phải.\n\nCậu thu nhỏ toàn bộ cấu trúc từ cỡ con bò xuống chỉ còn bằng một con ngựa non.\n\nBằng cấu trúc lặp lại dạng lát kín các hình khối không gian kết hợp từ tứ diện đều và bát diện đều, cậu tái hiện được ở mức suy giảm một hiệu ứng tương tự với fractal thập nhị diện đều.\n\nĐây là thành quả kết tinh từ việc tỉ mỉ đọc hiểu ý đồ trong tập ghi chép mà 0933 để lại tại phòng thí nghiệm, đối chiếu với các linh kiện tháo rời của Gremlin Ma Vương, rồi kiên trì lặp đi lặp lại thí nghiệm từ tận khâu xây dựng phương pháp thử nghiệm."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "翔真の解説を熱心に相槌を打ちながら聞いていた麻椰は、生真面目に挙手して質問した。\n\n「この研究にはどれほどの時間をかけられたのですか？」\n\n「大学入学前の基礎理論構想段階を含めれば、五年です」\n\n「ありがとうございます。素晴らしい研究だと思います」\n\n「恐縮です……なあ麻椰、教授たちはそんな甘っちょろい質問しないだろ」",
+      "vi_text": "Vừa chăm chú gật gù lắng nghe lời giải thích của Shouma, Maya vừa giơ tay lên với vẻ nghiêm túc đặt câu hỏi.\n\n\"Xin hỏi nghiên cứu này đã mất bao nhiêu thời gian thực hiện ạ?\"\n\n\"Nếu tính cả giai đoạn hình thành lý thuyết cơ sở trước khi vào đại học thì là năm năm ạ.\"\n\n\"Cảm ơn. Tôi thấy đây là một nghiên cứu rất tuyệt vời.\"\n\n\"Rất cảm ơn ạ... Này Maya, các giáo sư sẽ không hỏi mấy câu nhẹ nhàng thế đâu.\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "「いいのいいの。教授の質問じゃなくて、私の質問なんだから。大丈夫、ちゃんとしてたよ！　ずっと翔真くんを見てた私が言うんだから間違いない。翔真くんならいける！」\n\n「そうか？　でも百々どど教授は全然良い顔しなかったぞ」\n\n自分の研究に頻繁に顔を出してはネットリ指導して去っていくグレムリン工学科の陰険教授の顔を思い浮かべながら、翔真は渋面を作る。\n\nが、麻椰は朗らかに太鼓判を押した。\n\n「大丈夫だよ。翔真くんは百々どど教授のお気に入りだから」",
+      "vi_text": "\"Không sao, không sao. Đấy có phải câu hỏi của giáo sư đâu, là câu hỏi của em mà. Yên tâm đi, bài anh làm rất chỉn chu rồi! Chính em là người luôn dõi theo Shouma-kun nói ra thì không sai được đâu. Là Shouma-kun thì chắc chắn làm được!\"\n\n\"Thế à? Nhưng Giáo sư Dodo có tỏ ra hài lòng chút nào đâu.\"\n\nNhớ lại gương mặt của vị giáo sư thâm hiểm thuộc Khoa Công nghệ Gremlin hay ghé qua chỗ mình nghiên cứu, săm soi chỉ bảo dai dẳng rồi bỏ đi, Shouma nhăn mặt.\n\nThế nhưng Maya lại tươi tỉnh khẳng định chắc nịch.\n\n\"Không sao đâu. Tại Shouma-kun là học trò cưng của Giáo sư Dodo mà.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "「どこが！？　あの人いっつもネチネチネチネチ俺の研究の粗探ししてくるんだぜ？　重箱の隅をつつくような細かいところをネチネチネチネチさあ」\n\n「気に入ってるからだよ。百々教授はお忙しいのに、翔真くんの研究を逐一確認して、不備を探して指摘してくれるって凄い事だよ？　研究生全員にそんな時間をかけるほど教授はお暇じゃない。絶対、百々教授は翔真くんを特別扱いしてる。期待されてるんだよ。だから絶対絶対大丈夫！」\n\n麻椰は胸の前でグッと拳を握りしめ「ファイト！」と応援し、トランクケースを持って大学構内に消えていった。\n\n麻椰の応援で、緊張はかなり解れた。\n\nそうだ。五年もかけた研究なのだ。百々教授に死ぬほど叩きのめされ直しに直され進めた研究なのだ。失敗するはずがない。",
+      "vi_text": "\"Cưng chỗ nào chứ!? Ông ấy lúc nào cũng lèm bèm bới lông tìm vết nghiên cứu của anh đấy biết không? Toàn soi mấy chi tiết nhỏ nhặt như bới móc từng góc hộp rồi cằn nhằn mãi thôi.\"\n\n\"Là vì thầy ấy quý anh đấy. Giáo sư Dodo bận như thế mà vẫn kiểm tra từng chút một nghiên cứu của Shouma-kun, tìm ra chỗ thiếu sót rồi chỉ cho anh, chuyện đó đáng nể lắm đấy? Thầy ấy đâu có rảnh đến mức dành từng ấy thời gian cho tất cả nghiên cứu sinh đâu. Chắc chắn Giáo sư Dodo đang ưu ái Shouma-kun đấy. Thầy ấy kỳ vọng vào anh mà. Nên nhất định sẽ ổn thôi!\"\n\nMaya nắm chặt nắm đấm trước ngực, cổ vũ một tiếng \"Cố lên!\" rồi xách chiếc vali biến mất vào trong khuôn viên trường đại học.\n\nNhờ lời cổ vũ của Maya, sự căng thẳng của cậu đã vơi đi đáng kể.\n\nĐúng vậy. Đây là nghiên cứu cậu đã bỏ ra tận năm năm trời. Là nghiên cứu cậu đã tiến hành sau khi bị Giáo sư Dodo vùi dập đến mức muốn chết và sửa đi sửa lại không biết bao nhiêu lần. Không thể nào thất bại được."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "きっと、もっと自信を持った方がいい。積み上げてきた事実は、蓄えてきた知識は、決して裏切らないから。\n\n午前を点検に費やし、昼休みを挟み、研究発表を行う会議室に台車で試作機と機材を搬入する。\n\n午後の講義の時間帯を最後のリハーサルに費やした翔真は、放課後になりいよいよ研究発表の時間を迎えた。\n\n研究発表は、私立名門一貫高出身の一年生、磯部と共に行われる。発表時間は一人15分で、発表後に５分間の質疑応答時間が設けられる。\n\n手応えがあれば、研究者として身を立てられる。",
+      "vi_text": "Chắc hẳn cậu nên tự tin hơn nữa. Bởi vì những sự thật đã tích lũy và kiến thức đã gom góp sẽ không bao giờ phản bội cậu.\n\nDành cả buổi sáng để kiểm tra, qua giờ nghỉ trưa, cậu dùng xe đẩy chuyển mẫu thử nghiệm và thiết bị vào phòng họp nơi tổ chức buổi thuyết trình nghiên cứu.\n\nDành khoảng thời gian tiết học buổi chiều để tổng duyệt lần cuối, cuối cùng khi tan học, giờ thuyết trình nghiên cứu của Shouma cũng đã điểm.\n\nBuổi thuyết trình nghiên cứu được tổ chức cùng với Isobe, một sinh viên năm nhất xuất thân từ trường tư thục liên cấp danh tiếng. Thời gian thuyết trình cho mỗi người là 15 phút, và sau khi thuyết trình sẽ có 5 phút hỏi đáp.\n\nNếu tạo được ấn tượng tốt, cậu có thể đứng vững với tư cách một nhà nghiên cứu."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "手応えがなければ、実家に連れ戻され冷や飯食い。\n\nこれからの２０分間で翔真の身の振り方が決まるのだ。\n\n講義終わりの教授陣が三々五々会議室に集まってくる。グレムリン工学科の百々教授も入室してきて、ニヤニヤしながら翔真に寄って来て耳元で囁いた。\n\n「おい。今日の研究発表は青の魔女も傍聴するぞ」\n\n「え……え゛！？　き、聞いてないですよ！」",
+      "vi_text": "Nếu không có kết quả khả quan, cậu sẽ bị lôi về nhà sống kiếp ăn nhờ ở đậu.\n\n20 phút sắp tới đây sẽ quyết định con đường tương lai của Shouma.\n\nCác giáo sư vừa dạy xong tiết học lục tục kéo nhau vào phòng họp. Giáo sư Dodo của Khoa Công nghệ Gremlin cũng bước vào phòng, cười nhếch mép tiến lại gần Shouma rồi thì thầm vào tai cậu.\n\n\"Này. Buổi thuyết trình hôm nay có cả Lam Phù Thủy dự thính đấy.\"\n\n\"Hả... hảa!? Em, em có nghe nói gì đâu ạ!\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "「飛び入りだ。連れ合いがお前の研究に興味を持ったんだと。別室で投影魔法越しに発表を聞くそうだ」\n\n「なんでそれを俺に言うんですかっ！　伏せといてくださいよ！　ただでさえ緊張してるのに、青の魔女が傍聴？　そんなっ、いや光栄ですけどね！？　教授、学生を緊張させて楽しんでます？」\n\n「いやいやまさか。自信を持て。誇りを持て。お前は青の魔女が話を聞きたがるぐらいの研究を完成させたんだ。いやはや、目をかけてやった甲斐があった」\n\n百々教授は薄ら笑いを浮かべながら自分の席に行ってしまい、翔真の抗議は無視された。\n\nせっかく麻椰に解してもらった緊張は一気に臨界点を突破し、一周回って高まり過ぎた緊張が破裂して壊れる。",
+      "vi_text": "\"Là khách vào ngang. Nghe bảo bạn đời của cô ấy có hứng thú với nghiên cứu của cậu. Hình như cô ấy sẽ nghe thuyết trình từ phòng riêng qua ma pháp chiếu ảnh.\"\n\n\"Sao thầy lại nói chuyện đó với em chứ ạ! Giấu đi giúp em với! Bình thường em đã căng thẳng lắm rồi, đằng này lại còn Lam Phù Thủy dự thính? Thế thì, à không, vinh dự thì vinh dự thật đấy nhưng mà!? Giáo sư, thầy thấy sinh viên căng thẳng là thầy thấy vui à?\"\n\n\"Không không, làm gì có. Hãy tự tin lên. Hãy tự hào lên. Cậu đã hoàn thành một nghiên cứu đến mức Lam Phù Thủy cũng muốn nghe cơ mà. Chà, công tôi để mắt tới cậu cũng không uổng phí chút nào.\"\n\nGiáo sư Dodo nở nụ cười mỉm nhạt rồi đi về chỗ ngồi của mình, mặc kệ lời phản đối của Shouma.\n\nCơn căng thẳng mà Maya vừa mất công giúp cậu xoa dịu lập tức vượt qua điểm tới hạn, rồi vì dâng lên quá mức nên đi hết một vòng, nổ tung và vỡ tan."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "こうなったらヤケだ。失礼があったらどうしようとか、言葉を間違えたらどうしようとか、そんなの些細な問題だ。思いっきりやるしかない。\n\nやる事は変わらない。\n\n栄転か没落か。その落差が大きくなっただけの事。\n\nそして時間になり、翔真は深呼吸して、居並ぶ早々たる教授陣を前に口火を切った。\n\n簡単な自己紹介と前口上を短くまとめ、早速本論に入る。",
+      "vi_text": "Đã đến nước này thì liều luôn vậy. Nào là lỡ thất lễ thì sao, lỡ nói nhịu thì sao, mấy chuyện đó toàn là vấn đề nhỏ nhặt. Chỉ còn cách dốc hết sức mà làm thôi.\n\nViệc phải làm không hề thay đổi.\n\nThăng tiến hay sa sút. Chỉ là độ chênh lệch giữa hai ngả đã trở nên lớn hơn mà thôi.\n\nVà rồi khi đến giờ, Shouma hít sâu một hơi, mở lời trước hàng ngũ các giáo sư danh tiếng đang ngồi kín bên dưới.\n\nCậu tóm tắt ngắn gọn phần tự giới thiệu và lời mở đầu, rồi đi thẳng vào nội dung chính."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "「私が開発したこの装置は――――」\n\n翔真は目を閉じ、もう一度深呼吸する。\n\nそして目を開け、堂々と自らの研究の集大成を発表した。\n\n「――――１＋１を計算できます。つまり、魔力式の計算機です」\n\n会議室が、どよめいた。",
+      "vi_text": "\"Thiết bị mà tôi phát triển này......\"\n\nShouma nhắm mắt lại, hít sâu thêm một lần nữa.\n\nRồi cậu mở mắt ra, đường hoàng công bố thành quả kết tinh nghiên cứu của bản thân.\n\n\"......có thể tính được 1+1. Nói cách khác, đây là một chiếc máy tính chạy bằng ma lực.\"\n\nCả phòng họp bỗng ồ lên xôn xao."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291
+      ],
+      "jp_text": "ざわつく教授陣を前に、翔真は滑らかに新式の幾何学集合グレムリン機構について説明を行った。何十回も練習した説明は意識しなくても勝手に口から出る。\n\n原理を説明し、実際に１＋１の計算を行ってみせる。\n\nボタンを押すと、魔力コントロールができない翔真には知覚できない事だが、幾何学集合グレムリンの中を魔力が走る。\n\nそして、「２」の数字が書かれた旗が上がった。\n\nざわめきが一層大きくなる。",
+      "vi_text": "Trước các giáo sư đang bàn tán xôn xao, Shouma trôi chảy giải thích về cơ cấu Gremlin tổ hợp hình học kiểu mới. Phần giải thích đã tập đi tập lại hàng chục lần tự động tuôn ra khỏi miệng mà cậu không cần phải để tâm.\n\nCậu giải thích nguyên lý rồi thực hiện phép tính 1+1 ngay tại chỗ.\n\nKhi nhấn nút, ma lực liền chạy qua bên trong khối Gremlin tổ hợp hình học, dù một người không thể kiểm soát ma lực như Shouma không thể nào cảm nhận được điều đó.\n\nVà rồi, lá cờ có ghi con số \"2\" bật lên.\n\nTiếng xôn xao càng lúc càng lớn hơn."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 293,
+      "vi_end_line": 301,
+      "vi_paragraph_start_lines": [
+        293,
+        295,
+        297,
+        299,
+        301
+      ],
+      "jp_text": "「ご清聴ありがとうございました。質疑応答に入ります。質問がある方はいらっしゃいますか？」\n\n翔真が一礼して尋ねると、会議室の教授陣の手がほぼ全て挙げられた。\n\n手を挙げていないのは、腕組みしてご満悦の百々教授だけだ。\n\n予想を遥かに超える反応に面食らった翔真だったが、少しまごつきながら最前列の教授を指名する。\n\n「では……えーと、石矢教授。どうぞ」",
+      "vi_text": "\"Xin cảm ơn quý vị đã lắng nghe. Bây giờ xin phép bước vào phần hỏi đáp. Có vị nào muốn đặt câu hỏi không ạ?\"\n\nKhi Shouma cúi chào một lượt rồi hỏi, gần như toàn bộ các giáo sư trong phòng họp đều giơ tay.\n\nNgười duy nhất không giơ tay chỉ có Giáo sư Dodo đang khoanh tay ngồi đó với vẻ mặt vô cùng mãn nguyện.\n\nDù bị choáng ngợp trước phản ứng vượt xa dự đoán, Shouma vẫn hơi lúng túng chỉ định vị giáo sư ngồi ở hàng ghế đầu.\n\n\"Vậy... xin mời Giáo sư Ishiya ạ.\""
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 303,
+      "vi_end_line": 311,
+      "vi_paragraph_start_lines": [
+        303,
+        305,
+        307,
+        309,
+        311
+      ],
+      "jp_text": "「魔法医学科の石矢です。\n\n魔力入力の問題はどう解決したのか伺っても？　正十二面体フラクタルを使っていないとしても、同じくロストテクノロジーである魔力定規を使った入力方式では新規生産できないかと思うのですが。新規生産を見越した場合、結局魔人か超越者がいなければ運用できないのではないでしょうか？」\n\n「御質問ありがとうございます。それに関しましては資料の12ページをご覧ください。右下のアミュレット複合機構図ですが、その機構が魔力入力の役割を担っています。魔力定規を使用した場合と比べ充填速度が約1/120となっていますが、入力に魔力コントロールを用いる必要はございません。原理的には更に機構を複雑化しても、手動による回路切り替えに対応できます。この説明でよろしいでしょうか？」\n\n「回答ありがとうございます。理解しました」\n\n石矢教授が満足そうに頷くと、間髪入れずまた一斉に手が上がる。",
+      "vi_text": "\"Tôi là Ishiya thuộc Khoa Y học Ma pháp.\n\nCậu có thể cho biết vấn đề nạp ma lực được giải quyết như thế nào không? Dù không dùng fractal thập nhị diện đều, nhưng nếu dùng phương thức nạp bằng thước đo ma lực, một công nghệ thất truyền khác, thì tôi e là không thể sản xuất mới được. Nếu tính đến việc sản xuất mới, rốt cuộc không có ma nhân hay người siêu việt thì sẽ không vận hành được, đúng không?\"\n\n\"Cảm ơn câu hỏi của giáo sư. Về vấn đề đó, xin mời xem trang 12 của tài liệu ạ. Ở góc dưới bên phải có sơ đồ cơ cấu phức hợp bùa hộ mệnh, chính cơ cấu đó đảm nhận vai trò nạp ma lực. Tuy tốc độ nạp chỉ bằng khoảng 1/120 so với khi dùng thước đo ma lực, nhưng việc nạp không cần sử dụng đến kiểm soát ma lực. Về mặt nguyên lý, ngay cả khi làm cơ cấu phức tạp hơn nữa, thiết bị vẫn có thể đáp ứng bằng cách chuyển mạch thủ công. Giải thích như vậy đã rõ chưa ạ?\"\n\n\"Cảm ơn câu trả lời. Tôi đã hiểu rồi.\"\n\nThấy Giáo sư Ishiya gật đầu hài lòng, ngay lập tức hàng loạt cánh tay lại giơ lên đồng loạt."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 313,
+      "vi_end_line": 321,
+      "vi_paragraph_start_lines": [
+        313,
+        315,
+        317,
+        319,
+        321
+      ],
+      "jp_text": "翔真は教授陣の質疑応答を的確に捌いたが、５分間の質疑応答では到底全員の質問に答える時間が無かった。\n\nまだまだ質問は多かったが発表時間は終了となり、翔真は万雷の拍手の中、無事降壇した。\n\nホッとして体から力が抜け、手が震える。\n\n完璧にやりきった温かな多幸感に包まれながら、翔真は続く期待の一年生の発表を聞くために会議室に並べられた椅子の末席に腰を下ろした。\n\n研究発表二人目にしてラストバッター、魔物学科一年生磯部いそべの発表は、正直言って目も当てられなかった。",
+      "vi_text": "Shouma ứng đáp chính xác các câu hỏi của hội đồng giáo sư, nhưng chỉ với 5 phút hỏi đáp thì hoàn toàn không đủ thời gian để trả lời hết câu hỏi của tất cả mọi người.\n\nDù vẫn còn rất nhiều câu hỏi, thời gian thuyết trình đã kết thúc, và Shouma bước xuống bục trong tràng pháo tay vang dội như sấm.\n\nThở phào nhẹ nhõm khiến cơ thể cậu rã rời, hai tay run rẩy.\n\nĐắm mình trong cảm giác hạnh phúc ấm áp vì đã hoàn thành xuất sắc, Shouma ngồi xuống chiếc ghế cuối hàng dành sẵn trong phòng họp để nghe phần thuyết trình tiếp theo của cậu sinh viên năm nhất đầy kỳ vọng.\n\nPhần thuyết trình của người thứ hai và cũng là người chốt sổ, Isobe sinh viên năm nhất Khoa Ma vật, nói thẳng ra là không nỡ nhìn."
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 323,
+      "vi_end_line": 331,
+      "vi_paragraph_start_lines": [
+        323,
+        325,
+        327,
+        329,
+        331
+      ],
+      "jp_text": "恐らく、順番が悪かったのもある。\n\n凄まじい大好評だった翔真の発表の後であり、磯部は可哀そうに泣きそうなほど緊張し、口が回っていなかった。\n\n発表内容も門外漢目線かも知れないが大した物には思えない。一年にしてはよくやっている、程度のものに感じられた。\n\nそう思ったのは翔真だけでは無かったようで、磯部は質疑応答の時間にズタボロにされてしまった。\n\n「素人質問で恐縮ですが」",
+      "vi_text": "Có lẽ một phần cũng vì thứ tự không may.\n\nNgay sau bài thuyết trình được khen ngợi nồng nhiệt của Shouma, Isobe tội nghiệp căng thẳng đến mức sắp khóc, nói năng không trôi chảy.\n\nNội dung thuyết trình tuy có thể là dưới góc nhìn của người ngoài ngành, nhưng cậu cũng không thấy có gì ghê gớm. Cảm giác chỉ ở mức làm khá tốt so với một sinh viên năm nhất mà thôi.\n\nCó vẻ không chỉ mình Shouma nghĩ vậy, nên Isobe đã bị đánh tơi bời trong phần hỏi đáp.\n\n\"Xin lỗi vì hỏi một câu nghiệp dư, nhưng\""
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 333,
+      "vi_end_line": 341,
+      "vi_paragraph_start_lines": [
+        333,
+        335,
+        337,
+        339,
+        341
+      ],
+      "jp_text": "「この分野に関しては不見識なのですが」\n\n「その引用論文を書いたのは私なのですが」\n\nの枕言葉から繰り出される痛烈な論文不備指摘の嵐にすり潰され、磯部は冷や汗をだらだら流し、胸のあたりを苦しそうに押さえながらフラフラと降壇した。\n\n哀れな一年生を見た翔真は心底肝が冷えた。\n\n百々教授のネチネチが無ければ、きっと翔真もああなっていただろう。",
+      "vi_text": "\"Về lĩnh vực này tôi không có nhiều hiểu biết, nhưng\"\n\n\"Người viết bài luận văn cậu vừa trích dẫn chính là tôi, nhưng\"\n\nTừ những câu rào đón ấy, cơn bão chỉ trích gay gắt nhắm vào các lỗ hổng luận văn tung ra khiến Isobe bị nghiền nát. Cậu toát mồ hôi lạnh đầm đìa, vừa ôm ngực vẻ khổ sở vừa loạng choạng bước xuống bục.\n\nNhìn cậu sinh viên năm nhất tội nghiệp, Shouma lạnh hết cả sống lưng.\n\nNếu không có sự soi mói dai dẳng của Giáo sư Dodo, chắc chắn Shouma cũng sẽ thành ra như thế rồi."
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 343,
+      "vi_end_line": 351,
+      "vi_paragraph_start_lines": [
+        343,
+        345,
+        347,
+        349,
+        351
+      ],
+      "jp_text": "東京魔法大学の教授会は魔境だった。恐ろし過ぎる。\n\n磯部の降壇をもって研究発表は終わった。\n\n教授陣は引き続き月例会議に入るため、翔真は退室する。\n\n喜びと安堵が入り混じる気持ちで会議室を出ると、真横に黒髪の女性が立っていて心臓が止まりそうになった。\n\n歴史の教科書の挿絵で嫌というほど見てきたその顔。",
+      "vi_text": "Hội đồng giáo sư của Đại Học Ma Pháp Tokyo đúng là chốn ma quái. Đáng sợ quá mức.\n\nVới việc Isobe bước xuống bục, buổi thuyết trình nghiên cứu đã kết thúc.\n\nVì các giáo sư sẽ tiếp tục bước vào cuộc họp hàng tháng, Shouma xin phép rời phòng.\n\nMang theo tâm trạng vừa vui mừng vừa nhẹ nhõm bước ra khỏi phòng họp, cậu suýt đứng tim khi thấy một người phụ nữ tóc đen đang đứng ngay bên cạnh.\n\nGương mặt mà cậu đã nhìn thấy đến phát ngán trong tranh minh họa sách giáo khoa lịch sử."
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 353,
+      "vi_end_line": 361,
+      "vi_paragraph_start_lines": [
+        353,
+        355,
+        357,
+        359,
+        361
+      ],
+      "jp_text": "手に持つオーバーテクノロジー魔法杖「キュアノス」。\n\n間違いなく、青の魔女その人がそこにいた。\n\n青の魔女は頭が真っ白になった翔真に微笑み、言った。\n\n「良い発表だった。不躾だが、論文のコピーを一部貰えるか？　実験の生データがあればそれも欲しい」\n\n「はっ、はいっ！　どどどどどうぞ……！」",
+      "vi_text": "Cây trượng phép công nghệ vượt thời đại \"Kyanos\" đang cầm trên tay.\n\nKhông sai vào đâu được, chính Lam Phù Thủy đang đứng ngay tại đó.\n\nLam Phù Thủy mỉm cười với Shouma lúc này đầu óc đang trống rỗng, rồi cất tiếng nói.\n\n\"Bài thuyết trình rất tốt. Xin lỗi vì hơi đường đột, nhưng tôi có thể xin một bản sao luận văn được không? Nếu có dữ liệu thô của thí nghiệm thì tôi cũng muốn xem.\"\n\n\"V-vâng ạ! X-x-x-xin mời ạ...!\""
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 363,
+      "vi_end_line": 371,
+      "vi_paragraph_start_lines": [
+        363,
+        365,
+        367,
+        369,
+        371
+      ],
+      "jp_text": "翔真は発表に使った資料と、念のために持ってきていたデータをまとめた書類ファイルをまとめて青の魔女に献上した。\n\n手が震えすぎて酷い事になっていたが、青の魔女は気にした様子もなく、丁寧に礼を言って受け取った。\n\n「それと、伝言だ。「やるじゃん」と言っていた」\n\n「あ、ありがとうございます……？」\n\n誰からの伝言なのかは分からないが、褒められるのは嬉しかった。特にそれがあの青の魔女の口から出た言葉なら。",
+      "vi_text": "Shouma gom tập tài liệu dùng để thuyết trình cùng tệp hồ sơ tổng hợp dữ liệu đã mang theo phòng hờ, hai tay trao lại cho Lam Phù Thủy.\n\nDù tay cậu run lẩy bẩy đến mức thảm hại, Lam Phù Thủy vẫn không hề tỏ vẻ bận tâm, cô ấy lịch sự cảm ơn rồi nhận lấy.\n\n\"Với lại, có lời nhắn. Có người bảo là 'Khá đấy'.\"\n\n\"C-cảm ơn ạ...?\"\n\nDù không biết đó là lời nhắn của ai, được khen vẫn khiến cậu rất vui. Đặc biệt là khi lời đó thốt ra từ miệng của chính Lam Phù Thủy."
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 373,
+      "vi_end_line": 381,
+      "vi_paragraph_start_lines": [
+        373,
+        375,
+        377,
+        379,
+        381
+      ],
+      "jp_text": "用件を済ませた青の魔女は、あっさり立ち去った。\n\n研究の集大成を評価するものとして、最上の結果だった。\n\n名だたる教授各位から拍手喝采を受けたに留まらず、生きる伝説からお褒めの言葉すら頂いてしまった。\n\nもう、翔真は武門山上一族の落ちこぼれではなかった。\n\nグレムリン工学研究者の山上翔真だ。",
+      "vi_text": "Xong việc, Lam Phù Thủy liền nhẹ nhàng rời đi.\n\nĐây là kết quả tốt đẹp nhất để đánh giá cho thành quả kết tinh của nghiên cứu.\n\nKhông chỉ nhận được tràng pháo tay vang dội từ các vị giáo sư danh tiếng, cậu còn nhận được cả lời khen từ một huyền thoại sống nữa.\n\nGiờ đây, Shouma không còn là người hạng bét của gia tộc võ nghiệp Yamagami nữa.\n\nCậu là Yamagami Shouma, nhà nghiên cứu Công nghệ Gremlin."
+    },
+    {
+      "block_id": 39,
+      "vi_start_line": 383,
+      "vi_end_line": 391,
+      "vi_paragraph_start_lines": [
+        383,
+        385,
+        387,
+        389,
+        391
+      ],
+      "jp_text": "翔真は眦に浮かぶ涙を袖で拭い、明るく開けた未来を全身で感じた。\n\nそして歩き出す。\n\n自分を信じてくれた曾祖父の墓前に報告をするために。\n\n応援してくれた幼馴染に良い報告をするために。\n\n辛く苦しい日々を乗り越えた、山上翔真の新たなライフステージが幕を明けた。",
+      "vi_text": "Shouma lấy tay áo lau giọt nước mắt đọng nơi khóe mi, cảm nhận bằng cả cơ thể tương lai tươi sáng đang mở ra trước mắt.\n\nVà rồi cậu cất bước.\n\nĐể báo tin trước mộ phần của cụ cố, người đã luôn tin tưởng cậu.\n\nĐể báo tin vui cho cô bạn thuở nhỏ đã luôn cổ vũ cậu.\n\nVượt qua những ngày tháng cay đắng khổ cực, chặng đường mới của Yamagami Shouma đã chính thức mở màn."
+    }
+  ]
+}

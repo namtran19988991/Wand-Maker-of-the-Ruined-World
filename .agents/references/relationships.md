@@ -123,3 +123,9 @@
 | Tetsui Yuuma | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, nhã nhặn; lúc nghi ngờ là 0933 thì gọi là 'ngài', khi nghe tự nhận là người quen thì gọi là 'anh' (Chương 92). |
 | Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | Lễ phép nhưng lúng túng do ngại giao tiếp; trong độc thoại dẫn truyện gọi là 'Tetsui-san' hoặc 'ông cụ' (Chương 92). |
 | Sekitan | Oori Kenshi (Tôi) | **em** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |
+| Himori Maya | Yamagami Shouma | **em** | **anh** | Bạn thuở nhỏ, học dưới một khóa; gọi trực tiếp là 'Shouma-kun', thân mật và luôn động viên. |
+| Yamagami Shouma | Himori Maya | **anh** | **em** | Bạn thuở nhỏ, coi như em gái; gọi trực tiếp 'Maya' không kính ngữ, dẫn chuyện gọi 'Maya' hoặc 'cô ấy'. |
+| Giáo sư Dodo | Yamagami Shouma | **tôi** | **cậu** | Giáo sư hướng dẫn (gọi 'お前'); hay bắt bẻ và trêu chọc nhưng kỳ vọng vào Shouma. |
+| Yamagami Shouma | Giáo sư Dodo | **em** | **Giáo sư** | Sinh viên với giáo sư hướng dẫn; kính trọng nhưng hay than phiền vì bị soi mói. |
+| Lam Phù Thủy | Yamagami Shouma | **tôi** | **cậu** | Điềm tĩnh, đánh giá cao bài thuyết trình và lịch sự xin bản sao luận văn cùng dữ liệu thí nghiệm. |
+| Yamagami Shouma | Lam Phù Thủy | **tôi** | **ngài** | Kính sợ trước huyền thoại sống, lúng túng lễ phép; dẫn chuyện gọi 'Lam Phù Thủy' hoặc 'cô ấy'. |

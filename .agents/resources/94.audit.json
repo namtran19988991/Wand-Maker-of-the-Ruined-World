@@ -1,0 +1,72 @@
+{
+  "agent": "novel-editor",
+  "chapter": 94,
+  "aligned_sha256": "80caad8802484457fa5d0f068805c651069b166c892cb5118ec0146a0ddaa2b3",
+  "summary": "Bản dịch Chương 94 bám sát nguyên tác, giữ tốt mạch trần thuật kỹ thuật và ngữ khí đối thoại của từng nhân vật. Chỉ cần chỉnh sửa một vài lỗi nhỏ gồm từ đệm thừa ('Thế nhưng', 'hỏi', 'lắm', 'hai'), lặp từ ('hàng loạt... đồng loạt'), sai kết hợp từ ('tiết giảng', 'tham gia hoa khôi') và một chỗ dịch đen thành ngữ Nhật ('bới móc từng góc hộp').",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 45,
+      "current_text": "Thế nhưng cụ cố thương yêu cậu ấy đã qua đời vào tháng sau khi viết thư giới thiệu cho Shouma vào Đại Học Ma Pháp.",
+      "proposed_text": "Cụ cố yêu thương cậu đã qua đời vào tháng tiếp theo sau khi viết thư giới thiệu cho Shouma vào Đại Học Ma Pháp.",
+      "reason": "Cắt bỏ 'Thế nhưng' không có trong nguyên tác, sửa đại từ 'cậu ấy' về 'cậu' để đồng nhất ngôi kể và chỉnh 'tháng sau khi' thành 'tháng tiếp theo sau khi' cho tự nhiên, đúng nghĩa 翌月.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 107,
+      "current_text": "\"Ủa? Sáng nay Maya có tiết giảng mà nhỉ?\"",
+      "proposed_text": "\"Ủa? Sáng nay Maya có tiết học mà nhỉ?\"",
+      "reason": "Maya là sinh viên nên dùng 'có tiết học' thay cho 'có tiết giảng' (dành cho giảng viên).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 109,
+      "current_text": "Thấy gương mặt bất ngờ xuất hiện, Shouma ngạc nhiên hỏi.",
+      "proposed_text": "Thấy gương mặt bất ngờ xuất hiện, Shouma ngạc nhiên.",
+      "reason": "Nguyên tác chỉ mô tả Shouma ngạc nhiên trước sự xuất hiện bất ngờ, không có động từ 'hỏi'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 115,
+      "current_text": "Sự tươi sáng áp đảo từ trong cốt cách của cô ấy biến ngay cả việc đang theo học tại Khoa Biến dị, hang ổ của những người lập dị, thành một nét duyên, thậm chí còn mang vẻ trong trẻo, đến mức người ta bảo nếu cô ấy tham gia hoa khôi thì chắc chắn sẽ vô địch. Cô ấy chính là hoa khôi của trường đại học.",
+      "proposed_text": "Sự tươi sáng áp đảo từ trong cốt cách của cô ấy biến ngay cả việc đang theo học tại Khoa Biến dị, hang ổ của những người lập dị, thành một nét duyên, thậm chí còn mang vẻ trong trẻo, đến mức người ta bảo nếu cô ấy thi hoa khôi thì chắc chắn sẽ vô địch. Cô ấy chính là hoa khôi của trường đại học.",
+      "reason": "Sửa cụm 'tham gia hoa khôi' thiếu danh từ thành 'thi hoa khôi' cho đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 193,
+      "current_text": "Do gánh chịu hai bất lợi kép này, việc đưa Gremlin tổ hợp hình học vào thực tiễn bị hạn chế vô cùng lớn, suốt 80 năm qua thứ thành hình được chỉ có duy nhất một cặp máy liên lạc.",
+      "proposed_text": "Do bất lợi kép này, việc đưa Gremlin tổ hợp hình học vào thực tiễn bị hạn chế vô cùng lớn, suốt 80 năm qua thứ thành hình được chỉ có duy nhất một cặp máy liên lạc.",
+      "reason": "Cắt bỏ từ thừa 'gánh chịu hai' vì 'bất lợi kép' đã mang nghĩa hai bất lợi (二重苦).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 223,
+      "current_text": "\"Cưng chỗ nào chứ!? Ông ấy lúc nào cũng lèm bèm bới lông tìm vết nghiên cứu của anh đấy biết không? Toàn soi mấy chi tiết nhỏ nhặt như bới móc từng góc hộp rồi cằn nhằn mãi thôi.\"",
+      "proposed_text": "\"Cưng chỗ nào chứ!? Ông ấy lúc nào cũng lèm bèm bới lỗi nghiên cứu của anh đấy biết không? Toàn soi mấy chi tiết nhỏ nhặt rồi cằn nhằn mãi thôi.\"",
+      "reason": "Bỏ cụm dịch đen thành ngữ Nhật (重箱の隅をつつく -> 'như bới móc từng góc hộp') và thay thành ngữ 'bới lông tìm vết' bằng 'bới lỗi' sát nghĩa 粗探し.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 255,
+      "current_text": "\"Sao thầy lại nói chuyện đó với em chứ ạ! Giấu đi giúp em với! Bình thường em đã căng thẳng lắm rồi, đằng này lại còn Lam Phù Thủy dự thính? Thế thì, à không, vinh dự thì vinh dự thật đấy nhưng mà!? Giáo sư, thầy thấy sinh viên căng thẳng là thầy thấy vui à?\"",
+      "proposed_text": "\"Sao thầy lại nói chuyện đó với em chứ ạ! Giấu đi giúp em với! Bình thường em đã căng thẳng rồi, đằng này lại còn Lam Phù Thủy dự thính? Thế thì, à không, vinh dự thì vinh dự thật đấy nhưng mà!? Giáo sư, thầy thấy sinh viên căng thẳng là thầy thấy vui à?\"",
+      "reason": "Cắt từ đệm 'lắm' không có từ chỉ mức độ tương ứng trong nguyên tác (ただでさえ緊張してるのに).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 311,
+      "current_text": "Thấy Giáo sư Ishiya gật đầu hài lòng, ngay lập tức hàng loạt cánh tay lại giơ lên đồng loạt.",
+      "proposed_text": "Thấy Giáo sư Ishiya gật đầu hài lòng, ngay lập tức nhiều cánh tay lại giơ lên đồng loạt.",
+      "reason": "Tránh lặp chữ 'loạt' giữa 'hàng loạt' và 'đồng loạt' (JP chỉ có 一斉に).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

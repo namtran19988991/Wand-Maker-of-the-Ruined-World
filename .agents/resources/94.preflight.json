@@ -1,0 +1,43 @@
+{
+  "chapter": 94,
+  "locked_sentences": [
+    {
+      "jp_start_line": 24,
+      "jp_sentence": "酒の席では決まって警備隊時代の苦労話（警備隊は防衛省の前身組織である）が長々と語られるのが定番で、曾孫である翔真はよく曾祖父の膝に乗せられジュースを飲みながら話を聞いていた。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Trên bàn rượu, chuyện vất vả thời còn ở Đội cảnh vệ (tổ chức tiền thân của Bộ Quốc phòng) luôn là đề tài quen thuộc được kể dài dòng, còn đứa chắt là Shouma thì hay được cụ cố bế lên đùi, vừa uống nước trái cây vừa nghe kể.",
+      "note": "Giữ nguyên nhịp 2 vế và ngoặc giải thích của câu gốc, dùng từ đời thường (chuyện vất vả, kể dài dòng, bế lên đùi) đúng giọng kể khách quan."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "大学生活を通してずーーーーーっと翔真の実験に散々難癖をつけ、虐めのように理論不備をネチネチ指摘してきた教授は、しかし新学期最初の教授会議で特別に研究発表の時間を設けると約束してくれた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Dù suốt quãng đời đại học, vị giáo sư ấy luôn bắt bẻ thí nghiệm của Shouma đủ đường và săm soi chỉ ra từng lỗ hổng lý thuyết dai dẳng như bắt nạt, ông vẫn hứa sẽ dành riêng thời gian thuyết trình nghiên cứu cho cậu trong cuộc họp hội đồng giáo sư đầu học kỳ mới.",
+      "note": "Tách định ngữ nhánh trái dài trước danh từ 'giáo sư' thành vế nhượng bộ thuận mạch tiếng Việt, tránh kẹp dài giữa chủ ngữ và vị ngữ."
+    },
+    {
+      "jp_start_line": 230,
+      "jp_sentence": "例えば、十年前に実現した最新の幾何学集合グレムリン通信装置には、アメリカが所有していたフラクタルと具志堅記念競馬の優勝トロフィーとして使われていた魔法杖ワンドから得られたフラクタルが使われている。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Ví dụ, thiết bị liên lạc Gremlin tổ hợp hình học mới nhất ra đời mười năm trước sử dụng một fractal do Mỹ sở hữu cùng một fractal thu được từ cây trượng phép từng làm cúp vô địch Giải đua ngựa Tưởng niệm Gushiken.",
+      "note": "Chuyển cấu trúc bị động và định ngữ nhánh trái dài thành câu chủ động thuận mạch, bỏ ruby lặp và giữ tầng từ vựng kỹ thuật trung tính."
+    },
+    {
+      "jp_start_line": 354,
+      "jp_sentence": "せっかく麻椰に解してもらった緊張は一気に臨界点を突破し、一周回って高まり過ぎた緊張が破裂して壊れる。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Cơn căng thẳng mà Maya vừa mất công giúp cậu xoa dịu lập tức vượt qua điểm tới hạn, rồi vì dâng lên quá mức nên đi hết một vòng, nổ tung và vỡ tan.",
+      "note": "Giữ nguyên 2 vế và ẩn dụ căng thẳng vượt điểm tới hạn rồi vỡ tan của nguyên tác, tránh lặp từ 'căng thẳng' và không thêm thán từ."
+    },
+    {
+      "jp_start_line": 458,
+      "jp_sentence": "の枕言葉から繰り出される痛烈な論文不備指摘の嵐にすり潰され、磯部は冷や汗をだらだら流し、胸のあたりを苦しそうに押さえながらフラフラと降壇した。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Từ những câu rào đón ấy, cơn bão chỉ trích gay gắt nhắm vào các lỗ hổng luận văn tung ra khiến Isobe bị nghiền nát. Cậu toát mồ hôi lạnh đầm đìa, vừa ôm ngực vẻ khổ sở vừa loạng choạng bước xuống bục.",
+      "note": "Tách cụm định ngữ nhánh trái dài nối sau ba câu thoại rào đón thành 2 câu thuận chiều nhân quả, giữ nguyên hình ảnh và sắc thái gốc."
+    }
+  ]
+}

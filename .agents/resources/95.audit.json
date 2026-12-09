@@ -1,0 +1,32 @@
+{
+  "agent": "novel-editor",
+  "chapter": 95,
+  "aligned_sha256": "4ea85113619ce587cbd979f7c7b678c7e8e8883abd029fd49b9ee716a53f6626",
+  "summary": "Bản dịch Chương 95 nhìn chung bám sát nguyên tác, giữ tốt quy chuẩn niệm chú, kính ngữ và hội thoại nhiều đoạn. Tuy nhiên có 1 lỗi bỏ sót hẳn một câu ở Block 3, 1 chỗ dùng tiếng lóng mạng thiếu tự nhiên trong đánh giá chuyên môn ở Block 1 và 1 câu ngắn bị đệm thừa ở Block 20.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Luận văn của cậu Yamagami cho cảm giác \"rất gì và này nọ\".",
+      "proposed_text": "Luận văn của cậu Yamagami cho cảm giác \"rất ra trò\".",
+      "reason": "Trong ngữ cảnh đánh giá luận văn kỹ thuật, cụm 'rất gì và này nọ' là tiếng lóng mạng lệch tông so với sắc thái '「やる」' (có thực lực/ra trò) của nguyên tác; đổi về 'rất ra trò' để giữ đúng giọng văn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Nếu vậy, với con đường tiến hóa cụ thể đã hiện ra rõ ràng chính là lộ trình phát triển của thiết bị điện tử, các thiết bị ma lực chắc chắn sẽ phát triển nhanh chóng hơn nhiều.",
+      "proposed_text": "Ngay cả thiết bị điện tử phải mò mẫm tiến bước trong vùng chưa biết mà còn chỉ mất 90 năm. Nếu vậy, với con đường tiến hóa cụ thể đã hiện ra rõ ràng chính là lộ trình phát triển của thiết bị điện tử, các thiết bị ma lực chắc chắn sẽ phát triển nhanh chóng hơn nhiều.",
+      "reason": "Bản dịch bỏ sót hoàn toàn câu đầu tiên của đoạn trong nguyên tác ('未知の領域を暗中模索し進んでいた電子機器ですら90年。'), làm mất tiền đề so sánh với câu sau; cần dịch bổ sung đầy đủ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 195,
+      "current_text": "Nếu tôi mà được coi là chân thành thì chắc chín phần mười người trên đời đều chân thành hết. Một phần còn lại là rác rưởi.",
+      "proposed_text": "Nếu tôi mà chân thành thì chắc chín phần mười người trên đời đều chân thành. Một phần còn lại là rác rưởi.",
+      "reason": "Cắt bỏ cụm đệm 'được coi là' và từ thừa 'hết' vốn không có trong câu gốc ngắn gọn ('俺が誠実ならたぶん世の中の九割は誠実だ。'), giúp câu gọn và sát nguyên tác hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

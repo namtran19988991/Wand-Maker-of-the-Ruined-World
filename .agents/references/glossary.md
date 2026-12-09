@@ -154,6 +154,7 @@
 | ダウンバースト魔法 | **Ma pháp bùng nổ** | Ma pháp băng | Ma pháp đóng băng thổi bay trên diện rộng của Lam Phù Thủy (chương 88). |
 | 館主魔法 | **Ma pháp Chủ quán** | Ma pháp | Hệ thống ma pháp của Yên Thảo Phù Thủy (chương 88). |
 | 召使魔法 | **Ma pháp Người hầu** | Ma pháp Chủ quán | Ma pháp triệu hồi/sai khiến người hầu của Yên Thảo Phù Thủy (chương 88). |
+| 除霊魔法 | **Ma pháp trừ tà** | Hệ ma pháp | Ma pháp có hiệu quả đặc biệt với ma vật hệ hồn ma, dùng để thu được Gremlin hồn ma giữ nguyên trạng thái vô hình (Chương 95). |
 
 ---
 
@@ -215,6 +216,7 @@
 | 千年かけてようやく運命を躓かせた | **Mất cả nghìn năm cuối cùng cũng làm vận mệnh vấp ngã được một lần** | Thần chú trị liệu | Ma pháp trị liệu sơ cấp hệ trị liệu (chương 88). |
 | 言葉にできないものにこそ価値がある、と賢者は言った | **Thứ không thể diễn đạt bằng lời mới có giá trị, nhà hiền giả đã nói vậy** | Thần chú hiền giả | Ma pháp giải trừ ma pháp hệ hiền giả (chương 88). |
 | 太陽と×××・月に×××背いても・スティグ、貴方のユーディ・愛にはヤウェハ・背けないタルスティグ | **Dù có quay lưng (Sutigu) với mặt trời (×××) và mặt trăng (×××), cũng không thể quay lưng (Tarusutigu) với tình yêu (Yaweha) của người (Yu-di)** | Thần chú hồi sinh | Câu niệm chú của ma pháp hồi sinh mà Lam Phù Thủy đã mất 80 năm tìm kiếm và học được để hồi sinh Oori Kenshi (Chương 89). |
+| 裏を渡りィェーヴ・ササ、蔡を吐けばニムテットッタナ、小鼠も白獣ヨグ・ヤヨグ・エンィエンシュォア | **Vượt qua phía sau (Ie-vu Sasa), phun ra cỏ dại (Nimutettottana), chuột nhỏ cũng hóa thành bạch thú (Yogu Yayogu Enienshoa)** | Ma pháp biến hình | Câu niệm chú biến hình thành chồn tuyết (biến thể từ ma pháp hóa rồng) của Ohinata Kei (Chương 95). |
 
 ---
 
@@ -291,8 +293,9 @@
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
-| 深淵金 (アビスゴールド) | **Abyss Gold** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
+| 深淵金 (アビスゴールド) | **Abyss Gold** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
+| 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
 
 ---
 
@@ -484,6 +487,8 @@
 | 正十二面体フラクタル | **Fractal thập nhị diện đều** | Linh kiện ma pháp | Linh kiện lõi dạng hình học fractal thất truyền, đóng vai trò tụ ma lực giúp Gremlin tổ hợp hình học đạt công suất đầu ra ổn định. |
 | 幾何学集合グレムリン | **Gremlin tổ hợp hình học** | Kỹ thuật ma pháp | Ngành học và loại Gremlin tạo từ việc lắp ghép chính xác nhiều Gremlin có hình dạng, tính chất khác nhau; vận hành nhờ tụ ma lực là fractal thập nhị diện đều. |
 | 蓄魔器 (コンデンサ) | **Tụ ma lực** | Linh kiện ma pháp | Bộ phận tích trữ ma lực đóng vai trò như tụ điện trong cơ cấu Gremlin tổ hợp hình học. |
+| 魔力計算機 | **Máy tính ma lực** | Thiết bị ma pháp | Máy tính vận hành bằng ma lực do Yamagami Shouma chế tạo từ Gremlin tổ hợp hình học (Chương 94, 95). |
+| テンセグリティ構造 | **Cấu trúc cân bằng lực căng** | Cấu trúc kỹ thuật | Cấu trúc đóng vai trò bộ ổn định ma pháp trong Gremlin Ma Vương (Chương 81, 95). |
 
 ---
 

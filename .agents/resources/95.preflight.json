@@ -1,0 +1,44 @@
+{
+  "chapter": 95,
+  "locked_sentences": [
+    {
+      "jp_start_line": 30,
+      "jp_sentence": "それなら、電子機器の発展ロードマップという明確な進化経路がハッキリ見えている魔力機器は、もっと迅速な発展を遂げるに違いない。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Nếu vậy, với con đường tiến hóa cụ thể đã hiện ra rõ ràng chính là lộ trình phát triển của thiết bị điện tử, các thiết bị ma lực chắc chắn sẽ phát triển nhanh chóng hơn nhiều.",
+      "note": "Đưa tiền đề định ngữ dài lên trước chủ thể (Mục 1.2), tránh chêm từ \"vốn\" (Mục 2.3) và tránh danh từ hóa cứng."
+    },
+    {
+      "jp_start_line": 58,
+      "jp_sentence": "高強度グレムリンについてはちょっとした歴史があり、昔は蜘蛛の魔女の疑似餌の破片をギリギリ融解しない温度で長時間熱処理する事で質が悪くムラのある高強度グレムリンを少量限定生産していたらしい。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Về Gremlin độ bền cao thì cũng có một chút lịch sử. Nghe nói trước đây, người ta từng sản xuất giới hạn với số lượng ít loại Gremlin độ bền cao chất lượng kém và không đồng đều bằng cách xử lý nhiệt các mảnh vỡ mồi nhử của Tri Chu Phù Thủy trong thời gian dài ở mức nhiệt độ ngay dưới ngưỡng nóng chảy.",
+      "note": "Tách câu dài chứa định ngữ kỹ thuật nhánh trái, giữ giọng trần thuật khách quan theo tiền lệ thuật ngữ."
+    },
+    {
+      "jp_start_line": 162,
+      "jp_sentence": "元々変身魔法バグで肉体が異常を起こし、加齢が遅くなったっぽいという話は聞いていたが、80年の月日によってそれが顕著に見た目に現れている。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Vốn dĩ tôi từng nghe nói cơ thể giáo sư xảy ra bất thường do lỗi ma pháp biến hình nên có vẻ lão hóa chậm đi, nhưng sau 80 năm, điều đó đã hiện lên rõ rệt trên vẻ bề ngoài.",
+      "note": "Giữ nguyên cấu trúc hai vế gốc; \"Vốn dĩ\" bám sát 元々, tránh bẫy \"dị tượng\" và \"đúng chuẩn\"."
+    },
+    {
+      "jp_start_line": 276,
+      "jp_sentence": "もちろん片端から試した訳ではなく、無名叙事詩の語彙や物語の流れから「蘇生魔法の詠唱文はこういうモノなのではないか？」と予測を立て、発音を絞り込んで試していたようだが、それにしても遠大で根気強い話だ。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.1",
+      "locked_vietnamese": "Tất nhiên không phải giáo sư thử lần lượt từ đầu đến cuối, mà có vẻ đã dựa vào vốn từ và mạch truyện của Sử thi Vô danh để dự đoán \"phải chăng lời niệm của ma pháp hồi sinh là thứ như thế này?\", rồi thu hẹp phạm vi phát âm để thử nghiệm. Dù vậy, đó vẫn là một công việc lâu dài và đòi hỏi sự bền bỉ.",
+      "note": "Tách câu xâu chuỗi dài tại điểm chuyển sang lời nhận xét (Mục 1.1), giữ sắc thái phỏng đoán và không thêm từ phóng đại."
+    },
+    {
+      "jp_start_line": 328,
+      "jp_sentence": "可愛いオコジョちゃんを差し置いて他の雌にうつつを抜かしたカスの悪行は大日向教授を知るアメリカの魔法言語学者によって教授本人にリークされ、恋人関係は破綻して終了した。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Một nhà ngôn ngữ học ma pháp người Mỹ quen biết Giáo sư Ohinata đã tiết lộ cho chính giáo sư hành vi tệ hại của tên rác rưởi bỏ mặc Chồn Tuyết-chan đáng yêu để mê mẩn giống cái khác, khiến mối quan hệ yêu đương đó đổ vỡ rồi chấm dứt.",
+      "note": "Đảo định ngữ nhánh trái và chuyển bị động rập khuôn sang chủ động tự nhiên; dùng \"giống cái khác\" cho 他の雌 tránh hiểu nhầm \"con cái\"."
+    }
+  ]
+}

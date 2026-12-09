@@ -1,0 +1,478 @@
+{
+  "chapter": "95",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "95　手負いの獣",
+      "vi_text": "# Chương 95: Con thú bị thương"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "大日向教授に顔見せするために東京魔法大学に来た俺は、偶然良さげな研究発表をライブ視聴する幸運に恵まれた。\n\n講義準備室の椅子にどっかり座り込み、ヒヨリに取り寄せを頼んだ研究資料と論文を読み耽る。月例教授会議が終わるまでけっこう時間があり、熟読は捗った。\n\n山上氏の論文は相当「やる」感じだった。現代の技術水準がどれほどの物なのかまだハッキリ把握できていないが、それを考慮してもなお異質で革新的に思える。\n\n魔力計算機作ったってヤバくね？　正十二面体フラクタルも魔力定規も無しで？　魔力計算機の設計図を見る限りだと加工技術に関してはお粗末極まりない残念振りだけど、理論構築や設計思想が図抜けている。\n\n１＋１が計算できるようになったなら、四則計算もできるようになる。",
+      "vi_text": "Đến Đại Học Ma Pháp Tokyo để ra mặt chào hỏi Giáo sư Ohinata, tôi tình cờ gặp may khi được xem trực tiếp một buổi thuyết trình nghiên cứu có vẻ rất hay.\n\nTôi ngồi phịch xuống chiếc ghế trong phòng chuẩn bị bài giảng, mải mê đọc tài liệu nghiên cứu và luận văn mà tôi đã nhờ Hiyori lấy giúp. Cho đến khi cuộc họp giáo sư hàng tháng kết thúc vẫn còn khá nhiều thời gian, nên việc đọc kỹ tiến triển rất thuận lợi.\n\nLuận văn của cậu Yamagami cho cảm giác \"rất gì và này nọ\". Tôi vẫn chưa nắm rõ trình độ kỹ thuật thời nay đang ở mức nào, nhưng kể cả có tính đến chuyện đó thì nó vẫn có vẻ khác biệt và mang tính đột phá.\n\nChế tạo được máy tính ma lực thì quá ghê gớm còn gì? Mà lại không có cả Fractal thập nhị diện đều lẫn thước đo ma lực nữa chứ? Nhìn qua bản thiết kế máy tính ma lực thì trình độ gia công đúng là thô sơ đến mức đáng tiếc, nhưng phần xây dựng lý thuyết và tư tưởng thiết kế lại vượt trội hẳn.\n\nNếu đã tính được 1+1, thì cũng sẽ tính được bốn phép tính cơ bản."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "電卓が作れるようになる。\n\n電卓ができるなら、パソコンだってできる。\n\n魔力式の無線通信電話はもうあるから、携帯電話だってできるだろう。\n\nスマートフォンも夢じゃない。\n\nもちろん、いきなり来年スマホが復活するのは有り得ない。",
+      "vi_text": "Sẽ chế tạo được máy tính bỏ túi.\n\nNếu làm được máy tính bỏ túi, thì ngay cả máy tính cá nhân cũng làm được.\n\nĐiện thoại liên lạc không dây chạy bằng ma lực đã có rồi, nên chắc chắn cũng sẽ làm được điện thoại di động thôi.\n\nĐiện thoại thông minh cũng không còn là giấc mơ.\n\nTất nhiên, chuyện ngay sang năm smartphone bỗng dưng hồi sinh là không thể."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "だが、かつて人類は最も初歩的な電子計算機を発明して90年足らずでスマホを普及させ、量子コンピュータの足掛かりすら得ていた。\n\n未知の領域を暗中模索し進んでいた電子機器ですら90年。それなら、電子機器の発展ロードマップという明確な進化経路がハッキリ見えている魔力機器は、もっと迅速な発展を遂げるに違いない。\n\n山上氏の研究資料は「どれだけ重箱の隅をつつかれても大丈夫！」と言わんばかりの微に入り細を穿つ物で、俺がいない80年間の幾何学集合グレムリンの集大成であり、集大成を塗り替える革命でもあった。\n\n理論や設計も面白かったし、魔力計算機の素材も面白かった。\n\n使われている素材は俺も知っている物だ。が、80年前には製法不明だった素材が幾つか作れるようになっている。既存素材の品質向上もあった。",
+      "vi_text": "Nhưng trước đây, nhân loại từ lúc phát minh ra chiếc máy tính điện tử sơ khai nhất chỉ mất chưa đầy 90 năm để phổ biến smartphone, thậm chí còn chạm được bước đầu tới máy tính lượng tử.\n\nNếu vậy, với con đường tiến hóa cụ thể đã hiện ra rõ ràng chính là lộ trình phát triển của thiết bị điện tử, các thiết bị ma lực chắc chắn sẽ phát triển nhanh chóng hơn nhiều.\n\nTài liệu nghiên cứu của cậu Yamagami tỉ mỉ đến từng chi tiết, như thể muốn nói \"có bị soi mói từng kẽ chân kẽ tóc cũng không sao hết!\". Nó vừa là thành quả tổng hợp của ngành Gremlin tổ hợp hình học trong 80 năm tôi vắng mặt, vừa là cuộc cách mạng viết lại chính thành quả ấy.\n\nCả lý thuyết lẫn thiết kế đều thú vị, mà vật liệu của máy tính ma lực cũng thú vị không kém.\n\nNhững vật liệu được dùng toàn là thứ tôi biết cả. Nhưng có vài loại vật liệu 80 năm trước còn chưa rõ cách chế tạo nay đã làm được rồi. Chất lượng của các vật liệu cũ cũng được nâng cao hơn."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "例えば、幽霊グレムリン。\n\n魔王グレムリンの部品の一つであるこれは目に見えない不可視のグレムリンだ。乙類以上の魔物に見られる物理無効幽霊型魔物がこの目に見えないグレムリンを持っているのだが、死ぬと可視化してしまい、幽霊グレムリンとしての性質を失ってしまう。\n\nこれは除霊魔法によって解決した。\n\n幽霊に特効がある除霊魔法を使って幽霊系の魔物を殺すと、可視化せず、不可視のままグレムリンを残すと判明したのだ。\n\nゲーム的に考えると、特定の攻撃でトドメを刺すとレアドロップ品を落とす、みたいな。",
+      "vi_text": "Ví dụ như Gremlin hồn ma.\n\nLà một trong các linh kiện của Gremlin Ma Vương, đây là loại Gremlin vô hình không thể nhìn thấy bằng mắt thường. Những ma vật dạng hồn ma miễn nhiễm vật lý thường thấy ở cấp độ từ hạng Ất trở lên sở hữu loại Gremlin vô hình này, nhưng khi chúng chết đi thì nó lại hiện hình và mất đi tính chất của Gremlin hồn ma.\n\nVấn đề này đã được giải quyết bằng ma pháp trừ tà.\n\nNgười ta phát hiện ra rằng nếu dùng ma pháp trừ tà có hiệu quả đặc biệt với hồn ma để giết ma vật hệ hồn ma, viên Gremlin để lại sẽ không hiện hình mà vẫn giữ nguyên trạng thái vô hình.\n\nNghĩ theo kiểu game thì giống như dùng đòn tấn công đặc biệt để kết liễu thì sẽ rơi ra vật phẩm hiếm vậy."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "食肉で言えば家畜が寝てたりリラックスしていたりする間にストレスなく絞めた肉は、肉に血が回っていなくて美味しい物になる、みたいな感じか。いや実際どういう原理かは知らんけど。\n\n高強度グレムリンについてはちょっとした歴史があり、昔は蜘蛛の魔女の疑似餌の破片をギリギリ融解しない温度で長時間熱処理する事で質が悪くムラのある高強度グレムリンを少量限定生産していたらしい。\n\nが、現在の製法は違う。深淵金アビスゴールドと同じ手法でグレムリンを深海に沈め水圧で圧縮する事で、安定した品質の高強度グレムリンを量産できるようになっている。\n\nそんな製法知らねぇ～！　知ってても俺じゃできない。\n\nというか深淵金アビスゴールドってそんな製法で作られるのか。深淵って深海の事？　ただのオシャレ命名じゃなかった。",
+      "vi_text": "Nếu ví với thịt gia súc thì giống như thịt của con vật được giết mổ nhẹ nhàng không gây căng thẳng lúc đang ngủ hoặc thư giãn sẽ không bị dồn máu nên ngon hơn chăng. Mà thực tế nguyên lý thế nào thì tôi không biết đâu.\n\nVề Gremlin độ bền cao thì cũng có một chút lịch sử. Nghe nói trước đây, người ta từng sản xuất giới hạn với số lượng ít loại Gremlin độ bền cao chất lượng kém và không đồng đều bằng cách xử lý nhiệt các mảnh vỡ mồi nhử của Tri Chu Phù Thủy trong thời gian dài ở mức nhiệt độ ngay dưới ngưỡng nóng chảy.\n\nNhưng cách chế tạo hiện nay thì khác. Bằng phương pháp tương tự Abyss Gold là thả Gremlin xuống biển sâu để nén bằng áp suất nước, người ta đã có thể sản xuất hàng loạt Gremlin độ bền cao với chất lượng ổn định.\n\nTôi làm gì biết cách chế tạo đó chứ~! Mà có biết thì tôi cũng không làm được.\n\nMà khoan, Abyss Gold được chế tạo theo cách đó sao. \"Abyss\" là chỉ biển sâu à? Hóa ra không phải chỉ đặt tên cho ngầu."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "この論文はグレムリン工学の論文であって魔法金属の論文ではないから、そのあたりの掘り下げは書いてない。後で魔法金属系の論文も読みたいところだ。\n\n融解再凝固グレムリンも新製法が確立されていた。\n\n融解再凝固グレムリンは、単に融解させ冷やして固めるのではなく、蒸着による層形成を行う事で飛躍的に性能を向上させる事が一般に知られてる（俺は知らん）。\n\nグレムリンを高熱で熱し、蒸発させ、蒸発させたグレムリンを冷やした型に吸着させる。そうしてできる融解再凝固グレムリンの薄い薄い層を丹念に重ねていく事で、優れた品質の融解再凝固グレムリンができるのだ。\n\nなお、品川マテリアルがこの新式融解再凝固グレムリンの国内シェアを九割以上占めているらしい。つよい。",
+      "vi_text": "Luận văn này là luận văn về Công nghệ Gremlin chứ không phải luận văn về kim loại ma pháp, nên không viết sâu về phần đó. Lát nữa tôi cũng muốn đọc thêm luận văn về mảng kim loại ma pháp.\n\nGremlin nung chảy tái đông đặc cũng đã được thiết lập phương pháp chế tạo mới.\n\nNgười ta thường biết rằng thay vì chỉ nung chảy rồi làm nguội cho đông cứng, việc tạo lớp bằng phương pháp lắng đọng hơi sẽ giúp nâng cao vượt bậc hiệu năng của Gremlin nung chảy tái đông đặc (tôi thì không biết).\n\nNung nóng Gremlin ở nhiệt độ cao cho bay hơi, rồi cho phần Gremlin đã bay hơi đó bám vào khuôn được làm lạnh. Bằng cách tỉ mỉ xếp chồng từng lớp Gremlin nung chảy tái đông đặc thật mỏng tạo thành như vậy, người ta có thể làm ra Gremlin nung chảy tái đông đặc có chất lượng vượt trội.\n\nNgoài ra, nghe nói Shinagawa Material đang chiếm hơn chín mươi phần trăm thị phần trong nước đối với loại Gremlin nung chảy tái đông đặc kiểu mới này. Mạnh thật."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "一方で、意外だったのは弾力性グレムリンが「製法不明」とされていた事だ。\n\nそんな訳が無い、と思って研究資料を隅々まで読んだのだが、「現存するのは魔王グレムリンからの分解部品のみ。生産不能」とされていた。\n\nふむ。\n\n「なあヒヨリ。人類って文明崩壊してからまだ宇宙行けてない？」\n\n「急になんだ？　私の知る限り、行けていないが。そんな事ができる魔法は聞いた事が無いし、ロケット打ち上げも計画すら聞かない」",
+      "vi_text": "Mặt khác, điều khiến tôi bất ngờ là Gremlin đàn hồi vẫn bị ghi là \"chưa rõ cách chế tạo\".\n\nNghĩ rằng không thể nào có chuyện đó, tôi đọc kỹ tài liệu nghiên cứu từ đầu đến cuối, nhưng vẫn thấy ghi là \"Thứ còn tồn tại hiện nay chỉ là linh kiện tháo rời từ Gremlin Ma Vương. Không thể sản xuất\".\n\nHừm.\n\n\"Này Hiyori. Từ sau khi nền văn minh sụp đổ đến giờ, nhân loại vẫn chưa ra được ngoài vũ trụ à?\"\n\n\"Tự dưng hỏi gì thế? Theo tôi biết thì chưa. Tôi chưa từng nghe có ma pháp nào làm được chuyện đó, mà kế hoạch phóng tên lửa cũng chưa nghe thấy bao giờ.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「じゃ、それか。行けてたら分かってるだろうし……」\n\n「なんだ、なんの話だ？　宇宙旅行は流石にまだ遠い未来の話だろう」\n\n「いやな、入間と研究して分かったんだけど、理論上は弾力性グレムリンって作れるんだよ。無重力空間で育ったグレムリンは弾力性グレムリンになる。理論上はね？　やってみないと分からんけど」\n\n「…………」\n\nヒヨリは絶句して黙り込んだ。",
+      "vi_text": "\"Vậy chắc là do cái đó rồi. Chứ nếu ra được vũ trụ rồi thì hẳn đã biết...\"\n\n\"Gì thế, đang nói chuyện gì vậy? Du hành vũ trụ thì đúng là vẫn còn là chuyện của tương lai xa.\"\n\n\"À thì, lúc nghiên cứu cùng Iruma tôi mới biết, về mặt lý thuyết thì có thể tạo ra Gremlin đàn hồi đấy. Gremlin phát triển trong không gian không trọng lực sẽ trở thành Gremlin đàn hồi. Về mặt lý thuyết thôi nhé? Còn phải thử mới biết được.\"\n\n\"......\"\n\nHiyori cứng họng, im bặt luôn."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "いや、そんな難しい話してなくないか？　早く再起動して！\n\n「……もう魔王グレムリンの謎は全て解き明かしたんじゃないか？」\n\n「いやいやいやいや、ンなわけねーだろ！　テンセグリティ構造のパターン差とか何も分かってないぞ。取っ掛かりすら掴めてない。三葉結び目なんて存在意義すら分からん。むしろ無い方が良い余計な部品にしか思えないけど、入間が言うには絶対存在意義はあるんだよな」\n\nヒヨリはグレムリン工学素人だからナメた感想になるのも分かるが、馬鹿言っちゃいけませんよ。\n\n入間との研究は俺が知る魔法学を小学生の「さんすう」から中学生の「数学」にたった一晩で進化させたが、魔王グレムリンはフェルマーの最終定理並だ。桁が違う。中学生に数学界最大の難問が解けるわけないだろ！",
+      "vi_text": "Khoan, tôi đâu có nói chuyện gì cao siêu đến thế đâu? Mau khởi động lại đi chứ!\n\n\"...Không lẽ anh đã giải mã hết bí ẩn của Gremlin Ma Vương rồi sao?\"\n\n\"Không không không không, làm gì có chuyện đó! Mấy sự khác biệt về mẫu hình của cấu trúc cân bằng lực căng tôi còn chưa hiểu gì cả. Đến manh mối còn chưa nắm được. Còn cái nút ba lá thì đến ý nghĩa tồn tại tôi cũng không biết nữa. Thậm chí tôi chỉ thấy nó là linh kiện thừa thãi không có còn tốt hơn, nhưng theo lời Iruma thì chắc chắn nó phải có ý nghĩa tồn tại đấy.\"\n\nHiyori là tay mơ về Công nghệ Gremlin nên có suy nghĩ xem nhẹ như vậy cũng dễ hiểu, nhưng không được nói bừa thế đâu nhé.\n\nBuổi nghiên cứu cùng Iruma chỉ trong một đêm đã nâng cấp môn ma pháp học tôi biết từ môn \"làm toán\" tiểu học lên thành \"toán học\" trung học, nhưng Gremlin Ma Vương thì ở tầm Định lý lớn Fermat rồi. Khác hẳn đẳng cấp. Học sinh trung học làm sao giải được bài toán khó nhất giới toán học chứ!"
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「まあ、弾力性グレムリンの製法が知られてないならヒヨリの口からなんか適当な人に教えといてくれ。入間式製法とか言ってさ」\n\n「いや、その名前はダメだ。大利式か0933式にしておけ」\n\n「え。考えたの入間なのに……？」\n\n「入間由来というだけで私のような長生きしている人間は反感を覚える。大利の名義にしろ」\n\nたしなめられ、モヤモヤする。",
+      "vi_text": "\"Mà thôi, nếu cách chế tạo Gremlin đàn hồi chưa ai biết thì Hiyori tiện miệng chỉ cho ai đó thích hợp đi. Gọi là phương pháp chế tạo kiểu Iruma cũng được.\"\n\n\"Không, cái tên đó không được. Đặt là kiểu Oori hay kiểu 0933 đi.\"\n\n\"Ơ. Người nghĩ ra là Iruma mà...?\"\n\n\"Chỉ cần nghe mang danh Iruma thôi là những người sống lâu như tôi đã thấy phản cảm rồi. Cứ lấy danh nghĩa của Oori đi.\"\n\nBị nhắc nhở như vậy, tôi thấy trong lòng hơi lấn cấn."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "言われてみればその通りで、入間の字並びだけでアレルギー出す人もいるだろうというのは分かる。俺だって「入間考案の～」とか言われたら「ほんとにそれ大丈夫？」と不安になるし。\n\n「言いたい事は分かる。でも考えたの入間だしさ、俺の名前つけるのは手柄の横取りみたいでヤだな」\n\n「何を言っている？　あの晩、入間は大利を操って大利の力を掠め取ったんだ。全て大利の手柄だよ」\n\n「お、おお」\n\n強い語気で言われ軽く引く。すっごい入間へのヘイトを感じる……！",
+      "vi_text": "Nghe nói vậy thì cũng đúng thật, tôi hiểu chắc chắn sẽ có người chỉ nhìn mặt chữ Iruma thôi đã thấy dị ứng rồi. Ngay cả tôi nếu nghe câu \"Do Iruma nghĩ ra~\" thì cũng thấy bất an mà tự hỏi \"cái đó có thật sự ổn không đấy?\".\n\n\"Tôi hiểu ý cô. Nhưng người nghĩ ra là Iruma mà, gắn tên tôi vào thì giống như đi cướp công của người khác, tôi không thích.\"\n\n\"Anh nói gì vậy? Đêm hôm đó, Iruma đã điều khiển Oori để chiếm đoạt sức mạnh của anh đấy. Tất cả đều là công lao của Oori hết.\"\n\n\"Ồ, ồ.\"\n\nBị nói bằng giọng đanh thép làm tôi hơi chùn lại. Cảm nhận rõ sự căm ghét sâu sắc dành cho Iruma luôn...!"
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "俺の頭の中の天使が「いや、それでも入間はマジで超頭良かった。入間の手柄だ」と囁くが、その天使は囁きながら入間の胸倉を掴み顔面を執拗に殴っていた。\n\nほなええか、俺の手柄で。入間は頭良いけど性格悪いからな。どんまい入間。\n\nちょこちょこヒヨリと話しながら論文を読み、現代最新研究知識と技術を吸収していると、やがて隣の会議室からドヤドヤと人が出ていく足音が聞こえた。月例会議が終わったようだ。\n\n人がハケた頃を見計らい、ヒヨリを偵察に出し廊下に誰もいない事を確かめてもらってから、俺は準備室を出て会議室に入った。\n\n会議室には、大日向教授だけが残っていた。",
+      "vi_text": "Thiên thần trong đầu tôi thì thầm: \"Nhưng mà dù sao thì Iruma cũng thông minh cực kỳ thật. Đó là công lao của Iruma\", nhưng vừa thì thầm, thiên thần đó vừa túm cổ áo Iruma mà đấm liên tiếp vào mặt hắn.\n\nThế thì thôi kệ vậy, tính là công lao của tôi cũng được. Iruma tuy thông minh nhưng tính nết tệ quá mà. Ráng chịu nhé Iruma.\n\nTrong lúc thỉnh thoảng trò chuyện với Hiyori, đọc luận văn và tiếp thu kiến thức nghiên cứu cùng công nghệ mới nhất thời hiện đại, chỉ một lát sau tôi nghe thấy tiếng bước chân rầm rập của nhiều người đi ra từ phòng họp bên cạnh. Có vẻ cuộc họp hàng tháng đã kết thúc.\n\nCanh lúc mọi người đã tản đi hết, tôi nhờ Hiyori ra thám thính kiểm tra xem ngoài hành lang có ai không rồi mới rời phòng chuẩn bị để bước vào phòng họp.\n\nTrong phòng họp chỉ còn lại một mình Giáo sư Ohinata."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "窓際でぼんやり夕暮れの街並みを眺めていた教授は、80年の歳月で成長していた。\n\nただし、お婆ちゃんにはなっていない。元々変身魔法バグで肉体が異常を起こし、加齢が遅くなったっぽいという話は聞いていたが、80年の月日によってそれが顕著に見た目に現れている。\n\n大日向教授はもうオコジョ耳の中学生ではなかった。\n\n二十代前半ぐらいの、オコジョ耳の成人女性になっていた。\n\nむむむ。加齢速度は1/6～1/8ってとこか？　ヒヨリみたいな永遠の美少女というわけではなさそうだ。",
+      "vi_text": "Giáo sư đang đứng bên cửa sổ thẫn thờ ngắm nhìn dãy phố lúc hoàng hôn đã trưởng thành lên sau 80 năm.\n\nTuy nhiên, giáo sư vẫn chưa thành bà lão. Vốn dĩ tôi từng nghe nói cơ thể giáo sư xảy ra bất thường do lỗi ma pháp biến hình nên có vẻ lão hóa chậm đi, nhưng sau 80 năm, điều đó đã hiện lên rõ rệt trên vẻ bề ngoài.\n\nGiáo sư Ohinata không còn là cô bé cấp hai có đôi tai chồn tuyết nữa.\n\nGiáo sư đã trở thành một phụ nữ trưởng thành tầm đầu hai mươi tuổi với đôi tai chồn tuyết.\n\nHừm. Tốc độ lão hóa vào khoảng 1/6 - 1/8 sao? Có vẻ không phải kiểu thiếu nữ xinh đẹp vĩnh cửu như Hiyori rồi."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "教授は俺が入室すると、目を丸くし駆け寄ってきた。\n\n「大利さん……！　お帰りなさい！　私、私はっ……！」\n\n「あ、オコジョになってもらえる？」\n\n「お前こんな時ぐらいなぁ」\n\n目を潤ませ俺に飛びつこうとしてくる教授に待ったをかける。",
+      "vi_text": "Thấy tôi bước vào phòng, giáo sư tròn mắt rồi chạy vội tới.\n\n\"Oori-san...! Mừng anh trở về! Em, em...!\"\n\n\"À, giáo sư biến thành chồn tuyết giúp tôi được không?\"\n\n\"Anh thật là, ít nhất vào lúc thế này thì...\"\n\nTôi vội chặn giáo sư đang rưng rưng nước mắt định lao vào ôm chầm lấy mình lại."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "ヒヨリが苦言を呈したが、知らん。どんな時だろうと嫌なものは嫌だし、苦手なものは苦手だ。\n\nすまんね教授。俺のこういうとこ、死んでも変わらなかった。\n\n突っぱねられた教授だが、シュンとするどころかむしろ嬉しそうに笑った。\n\nえ、しばらく会わない内にMっ気に目覚めてらっしゃる？\n\n「わあっ、本物の大利さんだ！　大利さんの喋り方！　姿はごめんなさい、今変身しますね。裏を渡りィェーヴ・ササ、蔡を吐けばニムテットッタナ、小鼠も白獣ヨグ・ヤヨグ・エンィエンシュォア」\n\n変なところで本人確認をした教授は、風船の破裂するような音を立て白い煙と共にオコジョに変身した。床に落ちた服の中からモゾモゾ出てきたオコジョのつぶらな瞳で見上げられ、ニッコリしてしまう。",
+      "vi_text": "Hiyori có cằn nhằn nhưng mặc kệ. Dù là lúc nào đi nữa thì thứ tôi ghét vẫn là ghét, thứ tôi sợ vẫn là sợ.\n\nXin lỗi nhé giáo sư. Cái tính này của tôi thì có chết đi sống lại cũng không đổi được.\n\nBị từ chối thẳng thừng nhưng giáo sư không những không ỉu xìu mà trái lại còn cười vẻ vui mừng.\n\nỦa, trong lúc không gặp nhau, giáo sư lại thức tỉnh máu M rồi sao?\n\n\"Waa, đúng là Oori-san thật rồi! Cách nói chuyện đúng kiểu Oori-san luôn! Xin lỗi về hình dạng này, em biến thân ngay đây. Vượt qua phía sau (Ie-vu Sasa), phun ra cỏ dại (Nimutettottana), chuột nhỏ cũng hóa thành bạch thú (Yogu Yayogu Enienshoa).\"\n\nXác nhận danh tính ở một chỗ kỳ quặc xong, giáo sư phát ra tiếng nổ như bóng bay vỡ rồi biến thành chồn tuyết giữa làn khói trắng. Nhìn chú chồn tuyết lồm cồm chui ra từ đống quần áo rơi trên sàn rồi ngước đôi mắt tròn xoe lên nhìn mình, tôi bất giác mỉm cười."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "うおおおおおおおおッ！　やったぜ、オコジョだ！　ギャンかわ！　こっちはなんも変わってない！　一生そのままでいてくれ！\n\n「よーしよしよし、教授、膝乗る？　櫛とハサミ持って来たんだ、冬毛梳いて軽くしてブラッシングしてやるよ」\n\n「えっと……それじゃあ、お言葉に甘えてお願いしますね！」\n\nオコジョ教授はチラッとヒヨリの顔色を窺い、頷いたのを確認してからチョロチョロ駆けてきて椅子に腰かけた俺の膝に乗った。\n\nトリミングを始めた途端にフニャフニャになって気持ちよさそうに口を半開きにしたはしたない教授の姿に、ヒヨリは苦笑する。",
+      "vi_text": "Uoooooooo! Tuyệt vời, là chồn tuyết! Dễ thương hết nấc! Dạng này thì không khác gì ngày xưa cả! Xin hãy giữ nguyên thế này suốt đời đi!\n\n\"Nào nào nào, giáo sư có lên đùi ngồi không? Tôi mang theo lược với kéo đây, để tôi tỉa bớt lớp lông mùa đông cho nhẹ rồi chải lông cho.\"\n\n\"À thì... vậy em xin phép nhận lòng tốt của anh nhé!\"\n\nGiáo sư Chồn Tuyết liếc nhìn sắc mặt Hiyori một cái, thấy cô ấy gật đầu mới lon ton chạy tới nhảy lên đùi tôi khi tôi ngồi trên ghế.\n\nVừa mới bắt đầu tỉa lông thì giáo sư đã mềm nhũn ra, há nửa miệng trông đầy khoan khoái đến mất hết hình tượng, khiến Hiyori chỉ biết cười gượng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "「ふむにゃ……大利さん」\n\n「ん？」\n\n「大利さんがいないと寂しいです。もう、居なくならないで下さいね」\n\n「それは無茶。人は死ぬもんだ」\n\n「大利……！」",
+      "vi_text": "\"Phư mư nya... Oori-san.\"\n\n\"Hửm?\"\n\n\"Không có Oori-san em thấy buồn. Anh đừng biến mất nữa nhé.\"\n\n\"Chuyện đó vô lý. Con người rồi ai cũng phải chết mà.\"\n\n\"Oori...!\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "ヒヨリが非難がましく咎めてくるが、仕方ないだろ。「もう居なくならない」なんて言ったら嘘を吐く事になってしまう。\n\n蘇生魔法があるし、俺は寿命がふんわり延びてるから今生の別れは遠のいた。しかし、いつかその時は来るのだ。事実は否定しても消えないぞ。\n\n「変な言い方だけど、生きてる限りは居なくならん。ズッ友って事で手を打ってくれ」\n\n「大利……！」\n\nヒヨリは同じ言葉を感心した語調で繰り返した。",
+      "vi_text": "Hiyori trách móc nhìn tôi, nhưng biết làm sao được. Nếu bảo \"tôi sẽ không biến mất nữa\" thì thành ra nói dối rồi.\n\nTuy đã có ma pháp hồi sinh và tuổi thọ của tôi cũng được kéo dài thêm một chút nên ngày chia ly ở kiếp này đã lùi xa. Nhưng rồi một ngày nào đó, thời khắc ấy vẫn sẽ đến. Sự thật có phủ nhận cũng không biến mất được đâu.\n\n\"Nói thế nghe hơi kỳ, nhưng chừng nào còn sống thì tôi sẽ không biến mất đâu. Coi như chúng ta là bạn thân mãi mãi nhé.\"\n\n\"Oori...!\"\n\nHiyori lặp lại đúng câu gọi ấy bằng giọng cảm phục."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「お前はノンデリだが、その分本当に誠実だな」\n\n「そうか……？」\n\n俺、車が来てなければ平気で信号無視するが？\n\n拾った財布とか交番に届けずそのへんの塀の上の目立つとこにポンと置きっぱなしにしたりするし。\n\nアニメ公式未認可自作ファングッズをネットオークションに出したりしてたし。",
+      "vi_text": "\"Anh đúng là thiếu tinh tế thật, nhưng bù lại thì chân thành vô cùng.\"\n\n\"Thế à...?\"\n\nTôi mà không thấy xe chạy qua là vượt đèn đỏ tỉnh bơ đấy?\n\nNhặt được ví tiền cũng không mang nộp đồn cảnh sát mà đặt phịch lên chỗ nào dễ thấy trên bờ tường gần đó rồi bỏ đi.\n\nTrước đây còn từng mang đồ fan tự làm chưa được anime chính thức cấp phép lên sàn đấu giá mạng bán nữa."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "俺が誠実ならたぶん世の中の九割は誠実だ。残り一割はカス。\n\n丁寧にオコジョのトリミングをしながら俺が死んでる間の話を聞くと、教授も教授で仕事の傍ら俺の蘇生のために頑張ってくれていたらしい。\n\n具体的には、魔法言語学方面から蘇生魔法を探してくれていた。\n\n詠唱魔法は、発音さえ正確で近くに発動媒体があれば、例え効果を知らなくても発動する。俺が射撃魔法基幹呪文「撃てア゛ー」を自力で発見したように。\n\nだから、理屈の上ではありとあらゆる発音の組み合わせを試していけば、いつかは蘇生魔法を見つけられる。",
+      "vi_text": "Nếu tôi mà được coi là chân thành thì chắc chín phần mười người trên đời đều chân thành hết. Một phần còn lại là rác rưởi.\n\nTrong lúc cẩn thận tỉa lông cho chú chồn tuyết và nghe kể chuyện trong thời gian tôi đã chết, hóa ra giáo sư cũng tranh thủ ngoài giờ làm việc để cố gắng tìm cách hồi sinh cho tôi.\n\nCụ thể là giáo sư đã tìm kiếm ma pháp hồi sinh từ hướng ngôn ngữ học ma pháp.\n\nMa pháp niệm chú chỉ cần phát âm chính xác và có vật trung gian phát động ở gần thì dù không biết hiệu quả vẫn sẽ kích hoạt. Giống như cách tôi tự mình phát hiện ra thần chú then chốt của ma pháp xạ kích \"Bắn đi (A-a-a)\" vậy.\n\nVì thế, về mặt lý thuyết, chỉ cần thử hết mọi tổ hợp phát âm có thể thì sớm muộn gì cũng tìm ra được ma pháp hồi sinh."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "もちろん片端から試した訳ではなく、無名叙事詩の語彙や物語の流れから「蘇生魔法の詠唱文はこういうモノなのではないか？」と予測を立て、発音を絞り込んで試していたようだが、それにしても遠大で根気強い話だ。\n\n結果だけ見れば、ヒヨリの蘇生魔法発見の方が早かった。\n\nしかしヒヨリの蘇生魔法探求旅が長引けば、いつかは教授が発見していただろう。\n\n俺は隙の無い手厚い二段構えで生き返らせてもらったのだ。\n\nありがてぇ、ありがてぇ。",
+      "vi_text": "Tất nhiên không phải giáo sư thử lần lượt từ đầu đến cuối, mà có vẻ đã dựa vào vốn từ và mạch truyện của Sử thi Vô danh để dự đoán \"phải chăng lời niệm của ma pháp hồi sinh là thứ như thế này?\", rồi thu hẹp phạm vi phát âm để thử nghiệm. Dù vậy, đó vẫn là một công việc lâu dài và đòi hỏi sự bền bỉ.\n\nChỉ nhìn kết quả thì việc Hiyori tìm ra ma pháp hồi sinh nhanh hơn.\n\nNhưng nếu hành trình tìm kiếm ma pháp hồi sinh của Hiyori kéo dài thêm, hẳn đến một lúc nào đó giáo sư cũng sẽ tìm ra thôi.\n\nTôi đã được cứu sống nhờ một phương án hai lớp vừa kín kẽ vừa tận tâm như thế đấy.\n\nBiết ơn quá, biết ơn quá."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "話をしているうちに教授はうつらうつらしはじめ、トリミングが終わる頃にはスヤスヤ満ち足りた顔で眠ってしまった。\n\n起こすのも忍びないので、会議室の隅のひざ掛け毛布に寝かせ、布団代わりにハンカチをかけてそっとお暇する。\n\nオコジョは80年経ってもオコジョだった。生き返ってから三指に入るハッピーニュースだ。\n\n暗くなり、ちらほらと徹夜組研究室の灯りが見えるのみとなった大学の構内を二人で歩いていると、考え込んでいたヒヨリが言った。\n\n「大利。お前はノンデリだが、気遣いが無い訳でもない。昔よりできるようになった。だから話しておきたいんだが……慧ちゃんの前で結婚の話は避けてくれ」",
+      "vi_text": "Trong lúc nói chuyện, giáo sư bắt đầu lim dim, rồi đến lúc tỉa lông xong thì đã ngủ say sưa với vẻ mặt mãn nguyện.\n\nKhông nỡ đánh thức, tôi đặt giáo sư nằm lên tấm chăn đắp gối ở góc phòng họp, phủ chiếc khăn tay lên thay chăn rồi khẽ khàng ra về.\n\nChồn tuyết dù có qua 80 năm vẫn là chồn tuyết. Đây là một trong ba tin vui nhất kể từ khi tôi sống lại.\n\nTrời đã tối, trong khuôn viên trường đại học chỉ còn lác đác ánh đèn từ các phòng nghiên cứu của nhóm thức trắng đêm. Khi hai đứa đang bước đi cùng nhau, Hiyori nãy giờ vẫn trầm ngâm bỗng lên tiếng.\n\n\"Oori. Anh đúng là thiếu tinh tế, nhưng không phải là không biết quan tâm người khác. Giờ anh làm được tốt hơn ngày xưa rồi. Vì thế tôi muốn nói trước chuyện này... trước mặt Kei-chan, hãy tránh nhắc tới chuyện kết hôn đi.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "「え、なんで？　もしかして行き遅れてる？」\n\n「話すのやめる。忘れろ」\n\n「いやすまん悪かった悪かった、言葉選びだよな？　たぶん」\n\n真実は時として人を傷つけるらしい。\n\n俺だって「お前、入間に寝込み襲われて操られたんだって？　よわっ（笑）」とか言われたらイラッとするし。本当の事ならなんでも言って良いわけではない。",
+      "vi_text": "\"Ơ, sao thế? Không lẽ quá lứa lỡ thì à?\"\n\n\"Tôi không nói nữa. Quên đi.\"\n\n\"À không, xin lỗi, tôi sai rồi tôi sai rồi, do cách chọn từ đúng không? Chắc thế.\"\n\nCó vẻ sự thật đôi khi lại làm tổn thương người khác.\n\nNgay cả tôi mà bị nói kiểu \"Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)\" thì cũng bực mình chứ. Không phải chỉ vì là sự thật mà muốn nói gì cũng được."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "じゃあ何を言って良くて、何を言ってはいけないのか？　というあたりの判断はコミュニケーション経験値が足りなさ過ぎてイマイチ分からんが、分かる範囲では気をつけたい。\n\n俺が反省の意を示すと、ヒヨリはまだ疑わしそうにしながらも事情を話してくれた。\n\n大日向教授は実年齢で二十代の頃に、一度アメリカの研究者と結婚の話が持ち上がったようだ。アメリカから東京に留学してきた研究者と良い仲になり、恋人関係になった。\n\nところがその研究者は帰国した途端に浮気。\n\n可愛いオコジョちゃんを差し置いて他の雌にうつつを抜かしたカスの悪行は大日向教授を知るアメリカの魔法言語学者によって教授本人にリークされ、恋人関係は破綻して終了した。",
+      "vi_text": "Vậy rốt cuộc cái gì được nói và cái gì không nên nói? Kinh nghiệm giao tiếp của tôi còn thiếu quá nhiều nên chưa phân biệt rành được, nhưng trong phạm vi mình hiểu thì tôi vẫn muốn chú ý.\n\nThấy tôi tỏ ý hối lỗi, Hiyori tuy vẫn còn vẻ nghi ngại nhưng cũng kể lại đầu đuôi câu chuyện.\n\nHình như hồi Giáo sư Ohinata ở độ tuổi hai mươi theo tuổi thật, cô ấy từng có lần bàn chuyện kết hôn với một nhà nghiên cứu người Mỹ. Cô ấy nảy sinh tình cảm với một nhà nghiên cứu từ Mỹ sang Tokyo du học rồi trở thành người yêu.\n\nThế nhưng, nhà nghiên cứu đó vừa về nước đã ngoại tình.\n\nMột nhà ngôn ngữ học ma pháp người Mỹ quen biết Giáo sư Ohinata đã tiết lộ cho chính giáo sư hành vi tệ hại của tên rác rưởi bỏ mặc Chồn Tuyết-chan đáng yêu để mê mẩn giống cái khác, khiến mối quan hệ yêu đương đó đổ vỡ rồi chấm dứt."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "二度目の恋の季節は最初の破局から三十年が経ち、外見年齢が高校生ぐらいになった頃に訪れた。\n\n二人目の彼氏は仙台の名家出身の魔術師で、大日向教授と話が合い、誠実そうな男だった。\n\n周囲もこの男なら……という雰囲気になり、一時は婚約まで行った。\n\nところが、二人目の彼氏は悪女に騙されコロッといった。\n\n名家の財産目当てで近づいてきた悪女の熱烈アプローチに落とされ、大日向教授との婚約を破棄。教授は泣いた。",
+      "vi_text": "Mùa yêu thứ hai tìm đến vào khoảng ba mươi năm sau cuộc chia tay đầu tiên, khi tuổi ngoại hình của giáo sư vào tầm học sinh cấp ba.\n\nNgười bạn trai thứ hai là một ma thuật sư xuất thân từ danh gia ở Sendai, nói chuyện rất hợp với Giáo sư Ohinata và trông là người chân thành.\n\nMọi người xung quanh cũng có cảm giác \"nếu là người đàn ông này thì...\", thậm chí có lúc hai người đã tiến tới đính hôn.\n\nThế nhưng, người bạn trai thứ hai lại bị một ả đàn bà xấu xa lừa gạt và sa ngã ngay lập tức.\n\nHắn bị màn tấn công cuồng nhiệt của ả đàn bà nhắm vào gia sản danh gia kia hạ gục, rồi hủy bỏ hôn ước với Giáo sư Ohinata. Giáo sư đã khóc."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "一方的な婚約破棄により、仙台と東京の関係性は数年の間とんでもなく悪化した。名家だった魔術師の生家はたちまち没落し、実家から絶縁された魔術師の元から悪女は姿をくらまし、全てが瓦解。\n\nかくして大日向教授の二度目の恋人関係も終了した。\n\n二度の失恋で教授は深く傷つき、以来、恋人を作っていない。\n\n表向きは平気そうにしていて、その手の話題を出されても朗らかにしているが、自分から結婚の話題を出す事は一切無くなった。\n\nあまりにもドロドロした話に、俺はしばらく言葉を失った。",
+      "vi_text": "Vì vụ hủy hôn đơn phương đó, mối quan hệ giữa Sendai và Tokyo suốt mấy năm liền trở nên tồi tệ khủng khiếp. Gia tộc danh giá của gã ma thuật sư nhanh chóng suy sụp, ả đàn bà kia cũng cao chạy xa bay khỏi gã ma thuật sư bị gia đình từ mặt, tất cả đều sụp đổ.\n\nThế là mối quan hệ yêu đương thứ hai của Giáo sư Ohinata cũng kết thúc.\n\nHai lần thất tình đã khiến giáo sư tổn thương sâu sắc, và từ đó trở đi cô ấy không còn có người yêu nữa.\n\nBề ngoài thì trông như không sao, dù có bị nhắc tới chuyện đó vẫn tỏ ra vui vẻ, nhưng giáo sư không bao giờ tự mình mở lời về chuyện kết hôn nữa.\n\nTrước câu chuyện quá mức rối ren u tối này, tôi nhất thời cứng họng không nói nên lời."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "嘘だろ？　「浮気」って実在する概念だったのか？　アニメとかドラマ、漫画の中だけの架空概念だと思ってた。\n\n一番好きだから付き合ってるのに、別の女とコッソリ付き合うのがあまりに不可解だ。\n\n人間なんだから、心変わりして、一番好きな女の順位が変わる事もあるだろう。それは分かる。\n\nしかし、それなら「ごめん。一番好きな人が変わったから、君と別れたい」と言って、ちゃんと恋人関係を解消してから、改めて新しい恋人と付き合えばいい。\n\n恋人が二人いる状況なんて理論上有り得ないはずなのに、実際に起きているのが理解不能。世の中どうなってんの？",
+      "vi_text": "Đùa à? \"Ngoại tình\" là khái niệm có thật ngoài đời sao? Tôi tưởng đó chỉ là khái niệm hư cấu trong anime, phim truyền hình hay manga thôi chứ.\n\nĐã thích nhất nên mới hẹn hò với nhau, vậy mà lại lén lút qua lại với người phụ nữ khác thì thật sự quá khó hiểu.\n\nVì là con người nên cũng có lúc thay lòng đổi dạ, làm thứ hạng của người phụ nữ mình thích nhất thay đổi. Chuyện đó tôi hiểu.\n\nNhưng nếu vậy thì hãy nói \"Xin lỗi. Người tôi thích nhất đã thay đổi rồi, nên tôi muốn chia tay với em\", chấm dứt đàng hoàng mối quan hệ người yêu xong xuôi rồi hãy bắt đầu hẹn hò với người yêu mới chứ.\n\nTình huống có tận hai người yêu về mặt lý thuyết lẽ ra không thể tồn tại, vậy mà ngoài đời lại xảy ra thật nên tôi không tài nào hiểu được. Cái thế giới này bị làm sao thế?"
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "vi_paragraph_start_lines": [
+        275,
+        277,
+        279,
+        281,
+        283
+      ],
+      "jp_text": "あと婚約破棄も意味不明。\n\nこの人と結婚するしかない！　ってことまでいってそれを投げ捨てるのは行動に一貫性が無さ過ぎる。途中で別人とすり替わったとかではないんだよな？\n\n二重人格だったのかな？　それなら分かるが、婚約関係までいったのに二重人格だって事を知らないはずがないし……\n\n大日向教授の恋愛履歴は複雑怪奇過ぎて、俺の頭では理解できそうにない。\n\n怪奇現象が起きてる。普通に人智を超えてるぞ。こえ～！",
+      "vi_text": "Với lại chuyện hủy hôn ước cũng khó hiểu nốt.\n\nĐã đi tới mức nghĩ \"không thể cưới ai khác ngoài người này!\" rồi mà lại vứt bỏ nó đi thì hành động thiếu nhất quán quá mức. Không phải giữa chừng bị tráo thành người khác đấy chứ?\n\nHay là bị đa nhân cách nhỉ? Nếu thế thì còn hiểu được, nhưng đã tiến tới mức đính hôn rồi thì không thể nào không biết đối phương bị đa nhân cách được...\n\nLịch sử tình trường của Giáo sư Ohinata phức tạp kỳ quái quá mức, đầu óc tôi không tài nào hiểu được.\n\nHiện tượng kỳ bí đang xảy ra đấy. Vượt quá trí tuệ loài người rồi. Đáng sợ quá~!"
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "「な、なあヒヨリ。俺より好きな男ができたらちゃんと言ってくれよ？　怖すぎる」\n\n「安心しろ。有り得ん」\n\n「そ、そうか。良かった。あと、アレだ。この話俺にして良かったのか？　正直、話は聞いたけど理屈が何も理解できなかった」\n\n「……今の話が何一つ理解できないぐらい恋愛に真っ直ぐな男がお前の他にいればな。全く分からないのも問題な気はするが。\n\n話したのは私の独断だが、当時を知っている者は多い。それに、事情を何も知らないままノンデリ発言をして慧ちゃんの古傷を抉ってしまうよりマシだろう？」",
+      "vi_text": "\"Này, này Hiyori. Nếu sau này có người đàn ông nào cô thích hơn tôi thì nhớ nói đàng hoàng với tôi đấy? Đáng sợ quá đi mất.\"\n\n\"Yên tâm đi. Không có chuyện đó đâu.\"\n\n\"Thế, thế à. May quá. Mà này, chuyện này kể cho tôi nghe có ổn không đấy? Thật lòng là tôi nghe xong nhưng không hiểu được chút lý lẽ nào cả.\"\n\n\"...Giá mà ngoài anh ra còn có người đàn ông nào thẳng thắn trong chuyện tình cảm đến mức không hiểu được một chữ nào trong câu chuyện vừa rồi. Dù việc hoàn toàn không hiểu gì cũng có cảm giác hơi có vấn đề đấy.\n\nChuyện kể ra là do tôi tự quyết định, nhưng người biết chuyện hồi đó cũng nhiều. Hơn nữa, còn hơn là để anh không biết đầu đuôi gì rồi lại phát ngôn thiếu tinh tế, khơi lại vết thương cũ của Kei-chan đúng không?\""
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 305,
+      "vi_paragraph_start_lines": [
+        295,
+        297,
+        299,
+        301,
+        303,
+        305
+      ],
+      "jp_text": "俺は改めて「大日向慧の前で結婚の話をしない事」を念押しされ、重々しく頷いた。\n\n大日向教授は二度も怪奇現象に見舞われて大変だったらしい。\n\n良かった、俺の彼女がヒヨリで。俺より好きな男ができるのは有り得ないらしいから、何の不安もなく付き合える。\n\nそういえば、今日は「こいびとってなあに？」を教授に聞きそびれてしまった。\n\n結婚の話はNGらしいが、同じ恋愛学部の中でも恋人科と結婚科とは違うからOKだろう。字が違うし。\n\nまた今度会う時に聞いてみよう。",
+      "vi_text": "Tôi một lần nữa bị dặn đi dặn lại chuyện \"không được nhắc tới chuyện kết hôn trước mặt Ohinata Kei\", nên đành gật đầu đầy nghiêm trọng.\n\nCó vẻ Giáo sư Ohinata đã gặp phải hiện tượng kỳ bí tận hai lần nên đã rất vất vả.\n\nMay quá, bạn gái của tôi là Hiyori. Vì nghe bảo không thể có chuyện cô ấy thích người đàn ông nào hơn tôi được, nên tôi có thể hẹn hò mà không phải bất an chút nào.\n\nMà nhắc mới nhớ, hôm nay tôi quên khuấy mất chưa hỏi giáo sư câu \"người yêu là cái gì thế?\".\n\nNghe nói chuyện kết hôn là vùng cấm, nhưng dù cùng thuộc Khoa Tình yêu thì Ngành Người yêu với Ngành Kết hôn cũng khác nhau nên chắc không sao đâu. Chữ viết cũng khác nhau mà.\n\nĐể lần sau gặp lại hỏi thử vậy."
+    }
+  ]
+}

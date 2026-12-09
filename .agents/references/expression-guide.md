@@ -227,3 +227,12 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - *Kiểm tra xem tôi đã nuốt trọn chất lỏng màu vàng* ➔ **Kiểm tra xem tôi đã nuốt hết chất lỏng màu vàng**
   - *Chúng tôi dành trọn một ngày* ➔ **Chúng tôi dành cả ngày** *(tương tự Ch 37: `午前中をめいっぱい...遊んだ` ➔ `"dành cả buổi sáng..."`)*
   - *Ôm trọn niềm tự hào trong tim* ➔ **Ôm hết niềm tự hào trong tim** *(hoặc `"Mang niềm tự hào đó trong lòng"`, JP: `その誇りを胸に`)*
+
+### 3.5. Tránh Lối Dẫn Lời Thoại / Trích Dẫn Máy Móc `... Kiểu "..."` (`「...」とか言われたら`, `「...」みたいな`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu chứa lời thoại giả định, câu trích dẫn hoặc lời nói được nhắc lại đi kèm `「...」とか言われたら`, `「...」と言われる`, `「...」みたいなことを言う`.
+- **Vấn đề nếu dịch bám máy:** AI thường dịch rập khuôn sang dạng bị động hoặc chêm từ đệm khẩu ngữ `kiểu` ngay trước dấu ngoặc kép (*"bị nói kiểu \"...\""*, *"nói một câu kiểu \"...\""*, *"hỏi kiểu \"...\""*), khiến câu có cảm giác văn nói cẩu thả, thiếu chủ thể tự nhiên hoặc nặng vết dịch máy.
+- **Cách xử lý:** Bỏ từ `kiểu` trước lời thoại/trích dẫn và diễn đạt lại cho phù hợp ngữ cảnh — ví dụ bỏ hẳn `kiểu`, đổi sang `như` / `được`, hoặc chuyển thể bị động `〜と言われたら` sang cấu trúc chủ động với động từ/từ nối tự nhiên (*"Nếu có người nói với tôi rằng \"...\""*, *"nói những lời như \"...\""*, *"với hàm ý \"...\""*).
+- **Phạm vi áp dụng:** Chỉ áp dụng với cách diễn đạt `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` (có câu thoại hoặc cụm trích dẫn đặt trong ngoặc ngay sau `kiểu` / `kiểu như`). **Không áp dụng** cho các cách dùng `kiểu` thông thường khác không dẫn câu thoại trong ngoặc (như *"Mấy kiểu như Ma Vương thứ hai..."*, *"...Kiểu vậy đó."*, *"ăn nói kiểu gì đấy"*, *"kiểu Quant"*).
+- **Ví dụ JP–VI:**
+  - JP: `俺だって「お前、入間に寝込み襲われて操られたんだって？　よわっ（笑）」とか言われたらイラッとするし。`
+  - VI: *“Nếu có người nói với tôi rằng "Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)" thì cũng bực mình chứ.”* *(Tránh: “Ngay cả tôi mà bị nói kiểu "Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)" thì cũng bực mình chứ.”)*

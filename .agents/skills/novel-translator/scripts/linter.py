@@ -136,6 +136,8 @@ def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
                     rule_value = context_note
 
             for m in matches:
+                if "<" in m and ">" in m:
+                    continue
                 parts = re.split(r'[,/]', m)
                 for p in parts:
                     clean_p = clean_phrase(p)
@@ -344,6 +346,23 @@ def check_text_violations(
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
                 "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.4, vd: 'hứng chịu', 'nuốt hết', 'dành cả...').",
+            ))
+
+    # d5) Kiểm tra lối dẫn lời thoại/trích dẫn máy móc "... kiểu \"...\"" (expression-guide.md Mục 3.5)
+    kieu_quote_pattern = re.compile(
+        r'(?<!\w)((?:[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+\s+)?'
+        r'kiểu(?:\s+như)?(?:\s*[,:]\s+|\s+)["\'“])(?=\w)',
+        re.IGNORECASE
+    )
+    if warnings is not None:
+        for match in kieu_quote_pattern.finditer(text_clean):
+            phrase = match.group(1)
+            span = set(range(match.start(1), match.end(1)))
+            if span & covered_context_spans:
+                continue
+            warnings.append((
+                f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
+                "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.5).",
             ))
 
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)

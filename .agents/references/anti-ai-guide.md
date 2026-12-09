@@ -114,6 +114,8 @@
 | `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Hạn chế chêm "vốn" làm từ nối định ngữ hoặc lạm dụng "vốn dĩ" trong trần thuật/lời thoại; chỉ giữ khi nguyên tác thực sự có căn cứ nghĩa tương đương (`元々`, `そもそも`, `本来`, `元来`, `元が`). Khi bỏ, ngắt nhịp bằng dấu phẩy hoặc dùng từ quy chiếu phù hợp. |
 | `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế dùng từ nhấn mạnh khẩu ngữ "cứ" (nhất là trong câu trần thuật, mô tả cơ chế/điều kiện — ưu tiên "bất kỳ ai...", "nếu...", "mỗi khi..." hoặc lược bỏ). Có thể sử dụng trong lời thoại hoặc tự sự khẩu ngữ khi thật sự tự nhiên nhưng không khuyến khích lạm dụng. |
 | `〜という` / `〜そうだ` | *nghe kể rằng* | *nghe nói* | Cụm "nghe kể rằng" mang sắc thái sách vở/kể chuyện cũ; dùng "nghe nói" tự nhiên, gọn gàng hơn cho câu tường thuật gián tiếp. |
+| `平気で` / `涼しい顔で` | *tỉnh bơ* | *thản nhiên, bình thản, sẵn sàng (làm mà không ngần ngại)* | Tránh dùng khẩu ngữ bỗ bã "tỉnh bơ" để dịch `平気で` / `涼しい顔で`; tùy ngữ cảnh chọn "thản nhiên", "bình thản" hoặc đặt "sẵn sàng" trước động từ khi mang nghĩa không ngần ngại làm việc sai/nguy hiểm (vd: `平気で信号無視する` → "vẫn sẵn sàng vượt đèn đỏ"). |
+| `」とか言われ` / `」と言われ` / `」って感じ` / `」みたいな` | `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` | *nếu có người nói với tôi rằng "...", như "...", được "..." (diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Tránh lối dẫn lời thoại/trích dẫn máy móc `... kiểu "..."`; chỉ áp dụng khi có câu thoại/trích dẫn đặt trong ngoặc ngay sau "kiểu", bỏ "kiểu" và diễn đạt tự nhiên theo `expression-guide.md` Mục 3.5. |
 
 ---
 

@@ -164,6 +164,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `護衛` | *hộ vệ* | *bảo vệ, đi theo bảo vệ* | Trong hội thoại đời thường hiện đại, dùng "bảo vệ" mộc mạc thay vì từ Hán-Việt "hộ vệ" mang sắc thái cổ trang. |
 | `要人` | *nhân vật yếu nhân* | *nhân vật quan trọng* | Dùng từ phổ thông "nhân vật quan trọng" thay cho cách dịch Hán-Việt lặp chữ "nhân vật yếu nhân". |
 | `幼体` | *ấu thể* | *con non* | Dùng từ thuần Việt "con non" thay vì từ Hán-Việt không thông dụng "ấu thể". |
+| `大富豪` | *đại phú hào* | *tỷ phú* | Dùng từ phổ thông hiện đại "tỷ phú" thay cho từ Hán-Việt mang sắc thái cũ "đại phú hào". |
 
 ---
 

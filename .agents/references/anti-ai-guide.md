@@ -113,6 +113,7 @@
 | `ゴタゴタ` | *những bộn bề, bộn bề* | *hàng loạt vấn đề, những rắc rối* | Tránh dùng từ mang sắc thái cảm xúc/tâm trạng ("những bộn bề") trong đoạn tường thuật công việc hành chính, tái thiết; giữ giọng khách quan với "hàng loạt vấn đề". |
 | `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Hạn chế chêm "vốn" làm từ nối định ngữ hoặc lạm dụng "vốn dĩ" trong trần thuật/lời thoại; chỉ giữ khi nguyên tác thực sự có căn cứ nghĩa tương đương (`元々`, `そもそも`, `本来`, `元来`, `元が`). Khi bỏ, ngắt nhịp bằng dấu phẩy hoặc dùng từ quy chiếu phù hợp. |
 | `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế dùng từ nhấn mạnh khẩu ngữ "cứ" (nhất là trong câu trần thuật, mô tả cơ chế/điều kiện — ưu tiên "bất kỳ ai...", "nếu...", "mỗi khi..." hoặc lược bỏ). Có thể sử dụng trong lời thoại hoặc tự sự khẩu ngữ khi thật sự tự nhiên nhưng không khuyến khích lạm dụng. |
+| `〜という` / `〜そうだ` | *nghe kể rằng* | *nghe nói* | Cụm "nghe kể rằng" mang sắc thái sách vở/kể chuyện cũ; dùng "nghe nói" tự nhiên, gọn gàng hơn cho câu tường thuật gián tiếp. |
 
 ---
 
@@ -165,6 +166,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `要人` | *nhân vật yếu nhân* | *nhân vật quan trọng* | Dùng từ phổ thông "nhân vật quan trọng" thay cho cách dịch Hán-Việt lặp chữ "nhân vật yếu nhân". |
 | `幼体` | *ấu thể* | *con non* | Dùng từ thuần Việt "con non" thay vì từ Hán-Việt không thông dụng "ấu thể". |
 | `大富豪` | *đại phú hào* | *tỷ phú* | Dùng từ phổ thông hiện đại "tỷ phú" thay cho từ Hán-Việt mang sắc thái cũ "đại phú hào". |
+| `開祖` / `始祖` | *vị tổ khai lập, vị thủy tổ* | *người sáng lập* | Dùng từ phổ thông hiện đại "người sáng lập" thay cho cách dịch Hán-Việt mang sắc thái cổ trang "vị tổ khai lập", "vị thủy tổ". |
 
 ---
 

@@ -272,7 +272,7 @@ def check_text_violations(
     noi_pattern = re.compile(
         r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
         r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+nổi)'
-        r'(?!\s+(?:tiếng|bật|trội|lên|dậy|giận|cáu|điên|khùng|nóng|loạn|sóng|bão|gió|cơn|da|gà|mẩn|mụn|bọt|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh)\b)'
+        r'(?!\s+(?:tiếng|danh|bật|trội|cộm|rõ|lên|dậy|khởi|giận|cáu|điên|khùng|nóng|đóa|xung|sùng|loạn|sóng|bão|gió|giông|cơn|da|gà|gai|gân|mẩn|mụn|ban|phồng|bọt|váng|vân|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh|đình)\b)'
         r'(?=\s|[.,!?;:"”\'\)]|$)',
         re.IGNORECASE
     )

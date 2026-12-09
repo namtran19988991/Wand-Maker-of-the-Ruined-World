@@ -16,7 +16,7 @@
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại để đoạt ma thạch. |
-| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
+| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 / 大日向学長 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei / Hiệu trưởng Ohinata | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |
@@ -79,3 +79,7 @@
 | 九十九沢教授 (Tsukumozawa-kyouju) | **Giáo sư Tsukumozawa** | Nữ giáo sư trẻ mới vào trường phụ trách bộ môn giáo dục đại cương (chuyên ngành lịch sử và thiên văn), Đại Học Ma Pháp Tokyo; người nhận ra cơn hoảng loạn zombie là đòn nghi binh. |
 | 四代目火継の魔女 / 当代の火継の魔女 / 当代火継の魔女 | **Truyền Hỏa Phù Thủy đời thứ tư** | Hậu duệ nhà Truyền Hỏa khoảng ngoài 20 tuổi, tóc đen mắt đen có nét giống Kế Hỏa Phù Thủy; người kế thừa Hỏa Thủ Nãi Trượng quản lý quận Shinagawa sau 80 năm. |
 | 鉄井 悠真 (Tetsui Yuuma) / 鉄井さん | **Tetsui Yuuma / Tetsui-san** | Chủ sở hữu đời thứ tư của Shinagawa Material; ông cụ ngoài 90 tuổi từng được Kế Hỏa Phù Thủy tuyển dụng lúc còn trẻ và chịu ơn sâu sắc các khoản tiền hỗ trợ từ 0933. |
+| 山上翔真 (やまがみ しょうま) | **Yamagami Shouma** | Chắt của Yamagami Shou; sinh viên lưu ban Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; ma lực chỉ 0.8K nhưng phát triển thành công máy tính ma lực từ Gremlin tổ hợp hình học. |
+| 日森麻椰 (ひもり まや) | **Himori Maya** | Em gái Truyền Hỏa Phù Thủy đời thứ tư, bạn thuở nhỏ của Yamagami Shouma; thủ khoa đầu vào dưới Shouma một khóa, sinh viên Khoa Biến dị. |
+| 百々教授 (どどきょうじゅ) | **Giáo sư Dodo** | Giáo sư Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; người hướng dẫn nghiêm khắc hay soi mói nhưng đặc biệt kỳ vọng vào Yamagami Shouma. |
+| 磯部 (いそべ) | **Isobe** | Sinh viên năm nhất Khoa Ma vật xuất thân từ trường trung học liên cấp tư thục danh tiếng; thuyết trình cùng buổi với Shouma nhưng bị hội đồng giáo sư chỉ trích nặng nề. |

@@ -39,6 +39,7 @@ flowchart TD
    - Quy chuẩn văn phong đặc thù của chương (`style_nuances`).
    - Các Scene Block hoặc **từng đoạn cụ thể** kích hoạt cảnh báo Trần trên (`> 0.88`, nghi bôi chữ) hoặc Sàn dưới (`< 0.42`, nghi gọt quá đà), cùng cảnh báo lệch số đoạn nếu có.
    - Các Scene Block còn sót từ cấm (nếu có).
+   - Khi Radar (`linter.py --aligned`) báo cảnh báo có dấu hiệu **dương tính giả** (ví dụ cắt nhầm từ ghép hợp lệ thành cấu trúc `... nổi` / `... sạch` / `... trọn`), bỏ qua cảnh báo đó và **không tạo proposal chỉ để dọn sạch warning**; chỉ đề xuất sửa khi câu Việt thực sự vi phạm quy tắc.
 
 3. **Tra cứu bổ sung on-demand qua CLI (chỉ chạy khi gặp nghi vấn về văn phong):**
    - **Quy chuẩn văn phong (`style-guide.md`):**
@@ -90,5 +91,5 @@ flowchart TD
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
-   Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt. Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
+   Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt (nếu cảnh báo là dương tính giả từ `linter.py`, bỏ qua và giữ nguyên đề xuất). Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
 4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua công cụ trao đổi của môi trường theo đúng hợp đồng đầu ra tại `novel-editor.md`.

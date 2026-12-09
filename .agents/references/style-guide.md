@@ -34,6 +34,7 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
     - Ví dụ 2: khi nhắc đến tính xấu hoặc tự trào, lựa chọn cho phù hợp với ngữ cảnh:
         + Có thể dùng: "Vì tôi là một kẻ lười biếng"
         + Hoặc có thể dùng: "Vì tôi là một người lười biếng"
+        + có thể dùng: "Là một kẻ thất bại giữa một gia tộc tài năng"
  - **Đại từ chỉ người thứ ba khi nhân vật chính kể/dẫn chuyện:**
     - Khi nhân vật chính (ngôi thứ nhất "tôi") dẫn truyện hoặc độc thoại nhắc đến người khác, bắt buộc dùng các đại từ đầy đủ: **`cô ấy`**, **`anh ấy`**, **`cô ta`**, **`anh ta`** (hoặc `cô gái`, `chàng trai`, tên nhân vật).
     - **Hạn chế dùng trơ trọi `cô`, `anh`** trong câu văn dẫn chuyện/độc thoại (tránh gây cảm giác cụt ngủn hoặc nhầm lẫn sang lối gọi đối thoại trực tiếp).

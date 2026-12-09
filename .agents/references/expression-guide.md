@@ -170,13 +170,18 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - JP: `以前忙し過ぎて世話を忘れ観葉植物を枯らしてしまってから、手のかからないサボテンしか置いていない。`
   - VI: *“Kể từ lần vì quá bận nên quên chăm sóc làm cây cảnh chết khô, ông chỉ đặt mỗi xương rồng không tốn công chăm chút.”*
 
-### 2.6. Giữ Giọng Trung Tính Trong Lời Dẫn Truyện Khách Quan Không Gắn Góc Nhìn Nhân Vật (`といっても〜だ`)
-- **Dấu hiệu nhận diện trong câu JP:** Đoạn văn là lời dẫn truyện ngôi thứ ba toàn tri/khách quan mô tả bối cảnh, diễn biến hay tình hình chung — **không đứng dưới góc nhìn (POV) của một nhân vật cụ thể nào** (ví dụ: `といってもやっている事は単純だ。`).
-- **Vấn đề nếu dịch theo thói quen khẩu ngữ hóa:** AI dễ dùng lối nói chuyện đời thường của một chủ thể cụ thể như `"Nói vậy nhưng cách làm cũng đơn giản thôi."`. Cách diễn đạt này gợi cảm giác có một nhân vật đang trực tiếp cất lời bày tỏ cảm xúc chủ quan (xem việc đó nhẹ nhàng, dễ dàng), làm lệch điểm nhìn và phá vỡ tính khách quan của đoạn dẫn truyện.
-- **Cách xử lý chuẩn:** Luôn đọc ngữ cảnh toàn đoạn để xác định câu đang thuộc điểm nhìn nhân vật hay lời dẫn truyện khách quan. Với lời dẫn truyện không gắn góc nhìn nhân vật, dùng liên từ và cấu trúc trần thuật trung tính, bỏ đuôi khẩu ngữ bộc lộ thái độ chủ quan (ví dụ: `"Tuy vậy, cách làm cũng rất đơn giản."`).
+### 2.6. Giữ Giọng Trung Tính Trong Lời Dẫn Truyện Ngôi Thứ Ba & Phân Biệt "Nhắc Đến" Với "Bộc Lộ" Cảm Xúc (`といっても〜だ`, `〜てしまっていただろう`)
+- **Dấu hiệu nhận diện trong câu JP:** Câu thuộc lời dẫn truyện ngôi thứ ba (toàn tri hoặc bám góc nhìn nhân vật, nhưng **không phải** lời thoại hay độc thoại trực tiếp) được viết bằng thể văn trần thuật trung tính (`〜だ`, `〜だろう`, `〜てしまっていただろう`), bao gồm cả trường hợp nội dung câu có **nhắc đến tâm trạng, cảm xúc hoặc đánh giá của nhân vật** (ví dụ: `といってもやっている事は単純だ。`, `曾祖父の温かな応援が無ければ、きっといじけて腐ってしまっていただろう。`).
+- **Vấn đề nếu dịch theo thói quen khẩu ngữ hóa / cảm thán hóa:**
+  - Khi thấy câu có từ ngữ chỉ tâm trạng (`いじけて腐って`) hoặc sắc thái cảm xúc/kết cục (`〜てしまう`), AI dễ nhầm rằng người kể đang trực tiếp bộc lộ cảm xúc, từ đó gắn thêm cảm xúc vào góc nhìn nhân vật và đẩy câu dẫn truyện ngôi thứ ba sang giọng biểu cảm, cảm thán kiểu văn nói hoặc tự sự ngôi thứ nhất (dù là than thở, phấn khích, mỉa mai hay xem nhẹ — ví dụ: `"chắc hẳn cậu đã sinh ra mặc cảm rồi buông xuôi mất rồi"`, `"Nói vậy nhưng cách làm cũng đơn giản thôi"`).
+- **Cách xử lý chuẩn:**
+  1. **Xác định đúng ngôi trần thuật và nguồn cảm xúc:** Phân biệt rạch ròi giữa việc **người kể chỉ nhắc đến / mô tả trạng thái tâm lý** của nhân vật với việc **chủ thể đang trực tiếp cất lời bộc lộ cảm xúc** (lời thoại, độc thoại nội tâm hoặc tự sự ngôi thứ nhất có dấu hiệu khẩu ngữ/cảm thán rõ trong câu gốc).
+  2. **Giữ giọng kể trung tính, không gắn thêm sắc thái chủ quan:** Với lời dẫn truyện ngôi thứ ba viết ở thể trung tính (`〜だ`, `〜だろう`), không dùng cấu trúc nhấn mạnh cảm xúc hay đuôi khẩu ngữ bộc lộ thái độ chủ quan ở cuối câu (`thôi`, `mất rồi`, `đấy`, `chứ`, `cơ đấy`...). Diễn đạt trực tiếp nội dung cảm xúc/sự việc mà câu gốc nêu ra bằng câu trần thuật gọn gàng, khách quan.
 - **Ví dụ JP–VI:**
   - JP: `といってもやっている事は単純だ。`
-  - VI: *“Tuy vậy, cách làm cũng rất đơn giản.”*
+  - VI: *“Tuy vậy, cách làm cũng rất đơn giản.”* *(Tránh: “Nói vậy nhưng cách làm cũng đơn giản thôi.”)*
+  - JP: `曾祖父の温かな応援が無ければ、きっといじけて腐ってしまっていただろう。`
+  - VI: *“Nếu không có sự cổ vũ ấm áp của cụ cố, có lẽ cậu đã sinh ra mặc cảm rồi buông xuôi tất cả.”* *(Tránh: “...chắc hẳn cậu đã sinh ra mặc cảm rồi buông xuôi mất rồi.”)*
 
 ---
 

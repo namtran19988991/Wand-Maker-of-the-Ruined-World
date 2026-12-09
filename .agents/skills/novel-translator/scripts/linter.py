@@ -196,6 +196,16 @@ def check_text_violations(
         covered_context_spans = set()
         cu_pre_exempt = {"căn", "chứng", "chiếm"}
         cu_post_exempt = {"liệu", "điểm", "địa"}
+        von_pre_exempt = {
+            "nguồn", "góp", "động", "tư", "bỏ", "rót", "rút", "hoàn", "lỗ",
+            "hòa", "huề", "gỡ", "vòng", "tiền", "số", "khoản", "khối",
+            "tăng", "giảm", "cấp", "vay",
+        }
+        von_post_exempt = {
+            "từ", "sống", "liếng", "kiến", "kinh", "hiểu", "đầu", "lưu",
+            "điều", "chủ", "nhân", "tài", "huy", "vay", "góp", "gốc",
+            "lời", "lãi", "quỹ",
+        }
         for banned_word, context_note in sorted(context_rules.items(), key=lambda kv: len(kv[0]), reverse=True):
             if "..." in banned_word or "…" in banned_word:
                 escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
@@ -210,6 +220,11 @@ def check_text_violations(
                     prev_words = re.findall(r'\w+', text_lower[:m.start()])
                     next_words = re.findall(r'\w+', text_lower[m.end():])
                     if (prev_words and prev_words[-1] in cu_pre_exempt) or (next_words and next_words[0] in cu_post_exempt):
+                        continue
+                elif banned_word == "vốn":
+                    prev_words = re.findall(r'\w+', text_lower[:m.start()])
+                    next_words = re.findall(r'\w+', text_lower[m.end():])
+                    if (prev_words and prev_words[-1] in von_pre_exempt) or (next_words and next_words[0] in von_post_exempt):
                         continue
                 span = range(m.start(), m.end())
                 if not any(i in covered_context_spans for i in span):

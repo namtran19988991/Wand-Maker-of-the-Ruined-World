@@ -36,6 +36,7 @@ try:
         generate_hierarchical_variants,
         has_meaningful_chars,
         match_context,
+        term_matches_text,
     )
 except ImportError:
     sys.path.append(str(Path(__file__).parent))
@@ -46,6 +47,7 @@ except ImportError:
         generate_hierarchical_variants,
         has_meaningful_chars,
         match_context,
+        term_matches_text,
     )
 
 
@@ -621,7 +623,7 @@ def _collect_conflict_entries(jp_text: str, root: Path) -> list[dict]:
         desc = term.get("desc", "")
         variants = [
             v for v in generate_hierarchical_variants(raw_jp, split_no=False, is_chant=False)
-            if JP_CHAR_RE.search(v) and len(v) >= 2 and v.lower() not in GENERIC_STOPWORDS and v in jp_text
+            if JP_CHAR_RE.search(v) and len(v) >= 2 and v.lower() not in GENERIC_STOPWORDS and term_matches_text(v, jp_text)
         ]
         vi_tokens = _build_expected_vi_tokens(raw_vi, is_char=False)
         if not variants or not vi_tokens:
@@ -703,7 +705,7 @@ def check_conflicts(
         for c in paired_chapters:
             ch_num = c["chapter"]
             raw_jp_text = chapter_raw_jp[ch_num]
-            if not any(v in raw_jp_text for v in entry["variants"]):
+            if not any(term_matches_text(v, raw_jp_text) for v in entry["variants"]):
                 continue
 
             data = load_chapter_data(c, cache)
@@ -711,7 +713,7 @@ def check_conflicts(
             radius = 0 if data["is_exact"] else 1
 
             for idx, jp_p in enumerate(data["jp_paras"]):
-                hit_variant = next((v for v in entry["variants"] if v in jp_p["text"]), None)
+                hit_variant = next((v for v in entry["variants"] if term_matches_text(v, jp_p["text"])), None)
                 if not hit_variant:
                     continue
                 mapped = data["jp_to_vi"][idx] if idx < len(data["jp_to_vi"]) else []

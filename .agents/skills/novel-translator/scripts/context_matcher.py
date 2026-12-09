@@ -40,6 +40,21 @@ SUFFIX_CLEAN = r'(?:助教|教授|先生|組長|隊長|三曹|二曹|一曹|曹�
 HONORIFIC_SUFFIXES = ("ちゃん", "くん", "さん", "様", "さま", "先生", "教授", "どの", "殿", "先輩")
 TITLE_LIKE_KANJI = ("魔女", "魔法", "教授", "助教", "先生", "三曹", "大統領")
 
+AMBIGUOUS_TERM_PATTERNS = {
+    # Tránh bắt nhầm động từ/từ ghép (を〜渡り, に〜渡り, 渡り合う, 渡り鳥, 澄み渡り, 響き渡り, 渡りに船)
+    "渡り": re.compile(
+        r"(?<![をにみきびぎしちいりも])渡り(?!合|鳥|に船|歩|廊下|付け|初め)"
+        r"(?=[」』のがを先へはで、。も]|さえ)"
+    ),
+}
+
+
+def term_matches_text(term: str, text: str) -> bool:
+    pattern = AMBIGUOUS_TERM_PATTERNS.get(term)
+    if pattern is not None:
+        return bool(pattern.search(text))
+    return term in text
+
 
 def declared_names(name_cell: str) -> list[str]:
     return [
@@ -568,7 +583,7 @@ def match_context(jp_text: str, workspace_root: Path):
         is_chant = "3." in item["category"] or "Thần Chú" in item["category"]
         terms = generate_hierarchical_variants(jp_term_raw, split_no=False, is_chant=is_chant)
         for t in terms:
-            if len(t) >= 2 and t in jp_text:
+            if len(t) >= 2 and term_matches_text(t, jp_text):
                 found_terms.append({
                     "category": item["category"],
                     "jp": cols[0],

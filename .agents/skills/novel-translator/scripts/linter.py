@@ -196,7 +196,7 @@ def check_text_violations(
 
     if warnings is not None and context_rules:
         covered_context_spans = set()
-        cu_pre_exempt = {"căn", "chứng", "chiếm"}
+        cu_pre_exempt = {"căn", "chứng", "chiếm", "luận", "bằng", "dẫn", "y"}
         cu_post_exempt = {"liệu", "điểm", "địa"}
         von_pre_exempt = {
             "nguồn", "góp", "động", "tư", "bỏ", "rót", "rút", "hoàn", "lỗ",
@@ -219,14 +219,17 @@ def check_text_violations(
             has_uncovered = False
             for m in matches:
                 if banned_word == "cứ":
-                    prev_words = re.findall(r'\w+', text_lower[:m.start()])
-                    next_words = re.findall(r'\w+', text_lower[m.end():])
-                    if (prev_words and prev_words[-1] in cu_pre_exempt) or (next_words and next_words[0] in cu_post_exempt):
+                    prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
+                    next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
+                    if (prev_adj and prev_adj.group(1) in cu_pre_exempt) or (next_adj and next_adj.group(1) in cu_post_exempt):
+                        continue
+                elif banned_word == "chẳng":
+                    if re.match(r'^\s+hạn(?!(?:\s+chế|\s+định|\s+hẹp)\b)\b', text_lower[m.end():]):
                         continue
                 elif banned_word == "vốn":
-                    prev_words = re.findall(r'\w+', text_lower[:m.start()])
-                    next_words = re.findall(r'\w+', text_lower[m.end():])
-                    if (prev_words and prev_words[-1] in von_pre_exempt) or (next_words and next_words[0] in von_post_exempt):
+                    prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
+                    next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
+                    if (prev_adj and prev_adj.group(1) in von_pre_exempt) or (next_adj and next_adj.group(1) in von_post_exempt):
                         continue
                 span = range(m.start(), m.end())
                 if not any(i in covered_context_spans for i in span):
@@ -289,7 +292,7 @@ def check_text_violations(
     noi_pattern = re.compile(
         r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
         r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+nổi)'
-        r'(?!\s+(?:tiếng|danh|bật|trội|cộm|rõ|lên|dậy|khởi|giận|cáu|điên|khùng|nóng|đóa|xung|sùng|loạn|sóng|bão|gió|giông|cơn|da|gà|gai|gân|mẩn|mụn|ban|phồng|bọt|váng|vân|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh|đình)\b)'
+        r'(?!\s+(?:tiếng|danh|bật|trội|cộm|rõ|lên|dậy|khởi|giận|cáu|điên|khùng|nóng|đóa|đoá|xung|sùng|loạn|sóng|bão|gió|giông|cơn|da|gà|gai|gân|mẩn|mụn|ban|phồng|bọt|váng|vân|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh|đình|dục|ý|lòng|ghen|thú|tâm|bất|trống|chiêng|nhạc)\b)'
         r'(?=\s|[.,!?;:"”\'\)]|$)',
         re.IGNORECASE
     )

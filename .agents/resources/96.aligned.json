@@ -1,0 +1,353 @@
+{
+  "chapter": "96",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "96　魔法技術の頂と麓",
+      "vi_text": "# Chương 96: Đỉnh cao và vực thẳm của kỹ thuật ma pháp"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "病院は、嫌いだ。\n\n医者って問診とかするから。「どこがつらいですか？」という質問のせいでつらくなる。\n\nしかし生死に関わるとなると我は通せない。家に引きこもり魔法大学から取り寄せた80年分の論文の山を読み漁っていた俺は、ヒヨリに再三言われ、仕方なく東京魔法医院に脱影病だつえいびょうの予防接種を受けに行った。\n\n脱影病だつえいびょう、あるいはシェイドShade・シンドロームSyndromeと呼ばれる病は、30年前に世界的に猛威を振るった伝染病だ。",
+      "vi_text": "Tôi ghét bệnh viện.\n\nBởi vì bác sĩ hay hỏi thăm đủ thứ. Chính cái câu hỏi \"Anh thấy khó chịu ở đâu?\" lại khiến người ta thấy khó chịu hơn.\n\nThế nhưng khi đã liên quan đến sống chết thì không thể cố chấp được. Đang ru rú trong nhà miệt mài đọc núi luận văn suốt 80 năm đặt mang về từ Đại Học Ma Pháp, tôi bị Hiyori nhắc đi nhắc lại nhiều lần nên đành phải đến Bệnh viện Ma pháp Tokyo để tiêm phòng bệnh mất bóng.\n\nBệnh mất bóng, hay còn gọi là Shade Syndrome, là căn bệnh truyền nhiễm từng hoành hành trên toàn thế giới 30 năm trước."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "人影を介して接触感染するこの病はヨーロッパが発生源グラウンド・ゼロと言われているが、実際のところは定かではない。ヨーロッパ陣営はアジアからの旅行者によって持ち込まれたと主張しているし。\n\nとにかく脱影病は当時かなりの死者を出した。キノコパンデミックほどではないが、都市がロックダウンし、非常事態宣言が発令されるぐらいの危険な伝染病だった。\n\n脱影病は、感染後に十日ほどの潜伏期間を経て発症する。発症すると、発症者の影が意思を持って動き出し、影の持ち主から魔力を吸い上げ成長する。\n\nこれといった体調不良は起きないのだが、発症期間中を通して魔力最大値が削れていき、魔力回復速度の低下や詠唱魔法使用時の暴走、魔法過敏症などの症状を呈する。\n\n感染者の魔力保有量が3.0Kを下回っている場合、ほぼ確実に魔力最大値減少により魔法的死を迎え塵になって消滅する。",
+      "vi_text": "Căn bệnh lây truyền qua tiếp xúc giữa bóng của con người, được cho là bắt nguồn từ châu Âu, nhưng thực hư ra sao thì không rõ. Dù sao phía châu Âu cũng khẳng định là do khách du lịch từ châu Á mang tới.\n\nDù thế nào thì bệnh mất bóng hồi đó cũng đã gây ra khá nhiều ca tử vong. Tuy không đến mức như đại dịch nấm, nhưng đó là căn bệnh truyền nhiễm nguy hiểm tới mức thành phố phải phong tỏa và ban bố tình trạng khẩn cấp.\n\nBệnh mất bóng sau khi lây nhiễm sẽ trải qua khoảng mười ngày ủ bệnh rồi mới phát bệnh. Khi phát bệnh, cái bóng của người bệnh sẽ có ý chí riêng, tự cử động rồi hút ma lực từ chủ nhân của nó để phát triển.\n\nNgười bệnh sẽ không thấy mệt mỏi khó chịu gì rõ rệt, nhưng trong suốt thời gian phát bệnh, mức ma lực tối đa sẽ bị bào mòn dần, dẫn đến các triệu chứng như tốc độ hồi phục ma lực giảm xuống, bạo phát khi dùng ma pháp niệm chú, hay chứng mẫn cảm ma pháp.\n\nNếu lượng ma lực sở hữu của người nhiễm dưới 3.0K, gần như chắc chắn họ sẽ rơi vào cái chết ma pháp do suy giảm ma lực tối đa rồi hóa thành tro bụi và biến mất."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "魔力コントロールができれば簡単に影の中に潜り込んだ病原体を追い出し自力で治せるし、コントロールができなくても、魔力を5Kも持っていれば脱影病が末期に移行し影が分裂し逃げ出すまで耐えられる。\n\n耐えきってしまえば免疫がついて二度と感染しないし、減少した魔力は魔力鍛錬で戻せる。\n\nが、ほんの五年前のアメリカでの局地的再流行では、3.1Kの魔力保有者での魔法的死を迎えている。二度目の流行は、一度目の流行より病原体が凶悪化していた。\n\n俺は魔力保有量が6.6Kだから、脱影病に感染しても大丈夫だ。\n\nしかし、もし三度目の流行が起き、脱影病の凶悪性が更に増していた場合、大丈夫とは言い切れない。6.6Kを削り切るほど凶悪化していれば、俺は魔法的死によって蘇生魔法が通用しない絶対死を迎える。",
+      "vi_text": "Nếu có khả năng kiểm soát ma lực, người bệnh có thể dễ dàng trục xuất mầm bệnh đang đang ẩn nấp trong bóng ra ngoài để tự chữa khỏi, còn nếu không kiểm soát được, nếu như có khoảng 5K ma lực thì cũng có thể trụ được cho tới khi bệnh mất bóng chuyển sang giai đoạn cuối, lúc cái bóng tự tách ra rồi bỏ trốn. (Note: bệnh cặc gì đá vcl? Ông tác chơi đá để vẽ ra quả bệnh này à?)\n\nMột khi trụ qua được thì cơ thể sẽ có miễn dịch và không bao giờ nhiễm lại nữa, còn lượng ma lực bị giảm có thể rèn luyện ma lực để lấy lại.\n\nThế nhưng, trong đợt tái bùng phát cục bộ ở Mỹ chỉ mới năm năm trước, đã có người sở hữu 3.1K ma lực vẫn phải chịu cái chết ma pháp. Đợt dịch thứ hai có mầm bệnh nguy hiểm hơn đợt dịch đầu tiên.\n\nTôi có lượng ma lực sở hữu là 6.6K nên dù nhiễm bệnh mất bóng cũng không sao.\n\nTuy nhiên, nếu đợt dịch thứ ba xảy ra và mức độ nguy hiểm của bệnh mất bóng tiếp tục tăng lên, tôi không thể khẳng định mình vẫn sẽ an toàn. Nếu nó trở nên nguy hiểm đến mức bào mòn toàn bộ 6.6K, tôi sẽ rơi vào cái chết ma pháp và đón nhận cái chết tuyệt đối mà ma pháp hồi sinh cũng vô tác dụng."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "だからこそ予防接種が必要なのだ。\n\n脱影病の致死性が高かったのは昔の話。\n\n現在は脱影病の病原を弱体化させた「弱化影」が各国各地の病院に保管されていて、それを使い予防接種を行える。弱化影に感染すると0.5Kの魔力最大値減少を起こす代わりに、完治後に免疫がつき、二度と脱影病に罹らなくなる。\n\n病院で脱影病予防接種を受けた俺は、七日七晩の安静を言いつけられた。\n\nできれば魔法を使わず、出歩かないのが望ましいとの事なので、大人しく自宅に引き籠る。弱化された病の症状は大人しいもので、俺が形作る影が力無くゆらゆら揺れるだけで、元株のように元気に影がはしゃぎ回ったりはしない。",
+      "vi_text": "Chính vì vậy mà việc tiêm phòng mới cần thiết.\n\nChuyện bệnh mất bóng có tỷ lệ tử vong cao chỉ là quá khứ rồi.\n\nHiện nay, tại các bệnh viện ở nhiều nơi trên thế giới đều lưu trữ một loại mầm bệnh mất bóng đã được làm suy yếu, gọi là \"bóng suy yếu\", có thể sử dụng để tiêm phòng. Khi nhiễm bóng suy yếu, tuy mức ma lực tối đa bị giảm 0.5K, nhưng đổi lại sau khi khỏi hẳn sẽ có miễn dịch và không bao giờ mắc bệnh mất bóng nữa.\n\nSau khi tiêm phòng bệnh mất bóng ở bệnh viện, tôi được dặn phải nghỉ ngơi tĩnh dưỡng bảy ngày bảy đêm.\n\nBác sĩ bảo tốt nhất là không dùng ma pháp và không ra ngoài đi lại, nên tôi ngoan ngoãn ở lỳ trong nhà. Triệu chứng của căn bệnh suy yếu này rất nhẹ nhàng, cái bóng do tôi tạo ra chỉ đung đưa yếu ớt chứ không chạy nhảy hăng hái khắp nơi như chủng gốc."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "暇な安静期間を有効活用し、俺はキュアノスをアップグレードした。\n\n今回のアップグレードは、魔王式の無詠唱機構に山上式を取り入れた複合式になる。\n\n今まで全手動でやっていた魔力入力が、半自動でできるようになるはずだ。全自動化は今のところ理論段階すら思いつかない。\n\n山上式は魔王式の幾何学集合グレムリンとは原理が違った。\n\n素材こそ似通っているが、魔王グレムリンの構造に、山上式で使われている機構の大部分は存在しない。",
+      "vi_text": "Tận dụng khoảng thời gian tĩnh dưỡng rảnh rỗi, tôi đã nâng cấp cây Kyanos.\n\nLần nâng cấp này sẽ là dạng kết hợp, đưa phương pháp Yamagami vào cơ cấu vô niệm kiểu Ma Vương.\n\nViệc nạp ma lực trước đây phải thực hiện thủ công hoàn toàn, bây giờ có thể chuyển sang dạng bán tự động. Còn việc tự động hóa hoàn toàn thì hiện tại, ngay cả trên lý thuyết, tôi cũng chưa hình dung ra cách thực hiện.\n\nPhương pháp Yamagami có nguyên lý khác với Gremlin tổ hợp hình học kiểu Ma Vương.\n\nChất liệu tuy có nét tương đồng, nhưng trong cấu trúc của Gremlin Ma Vương lại không tồn tại phần lớn các cơ cấu được dùng trong phương pháp Yamagami."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "これは山上式が前時代の電化製品ロストテクノロジーに着想を得ているからだと推察される。\n\n思うに、魔法文明には電気技術が無かったか、あったとしても未熟だったのではないだろうか？\n\n地球人類はグレムリン災害によって電気を失った。しかし、魔法文明にはグレムリン使用を前提としたさざれ石魔法があるぐらいだし、グレムリンの存在を前提とした文明だったはず。\n\nすると、魔法文明は電気文明から魔法文明に変遷したのではなく、電気文明を経験していない、と考えた方が妥当ではなかろうか。\n\n論拠の一つとして、魔法文明には雷魔法が存在しない。",
+      "vi_text": "Có thể suy đoán điều này là do phương pháp Yamagami lấy cảm hứng từ thiết bị điện của thời đại trước.\n\nNghĩ thử mà xem, chẳng phải nền văn minh ma pháp không hề có kỹ thuật điện, hoặc có đi chăng nữa thì cũng chưa phát triển hay sao?\n\nNhân loại Trái Đất đã đánh mất điện năng do thảm họa Gremlin. Thế nhưng nền văn minh ma pháp lại có hẳn ma pháp tế thạch dựa trên tiền đề sử dụng Gremlin, nên đó có vẻ là một nền văn minh được định hình dựa trên sự tồn tại của Gremlin.\n\nNếu vậy, chẳng phải sẽ hợp lý hơn khi cho rằng, nền văn minh ma pháp không phải chuyển biến từ nền văn minh điện mà là chưa từng trải qua nền văn minh điện hay sao.\n\nMột minh chứng cho điều này là nền văn minh ma pháp hoàn toàn không tồn tại ma pháp sấm sét."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "近い魔法はあるのだが、「雷のようなものを出す魔法」であり、雷を出しているわけではない。魔法言語にも「雷」「電気」といった単語は登場しない。\n\nだから、電化製品ロストテクノロジーを雛型にした山上式幾何学集合グレムリンは魔王式幾何学集合グレムリンと毛色が違う。\n\n同じジャンルの、別部門だ。\n\n山上式の欠点は加工技術の未熟さからくる全体構造の大型化だが、俺の器用さがあれば超絶小型化を行う事ができる。\n\n預かったキュアノスの旧式無詠唱機構を分解して取り出し、代わりに七層構造の空隙にキッチリと魔王式＆山上式複合幾何学集合グレムリンを組み込む。",
+      "vi_text": "Cũng có ma pháp gần giống vậy, nhưng đó chỉ là \"ma pháp tạo ra thứ giống như sét\" chứ không phải phóng ra sét thật sự. Trong ma pháp ngữ cũng không hề xuất hiện các từ như \"sét\" hay \"điện\".\n\nBởi vậy, Gremlin tổ hợp hình học theo phương pháp Yamagami lấy thiết bị điện làm hình mẫu mang màu sắc khác với Gremlin tổ hợp hình học kiểu Ma Vương.\n\nCùng một thể loại, nhưng thuộc nhánh khác.\n\nNhược điểm của phương pháp Yamagami là toàn bộ cấu trúc bị phình to do kỹ thuật gia công còn non kém, nhưng với sự khéo tay của tôi thì có thể thu nhỏ lại đến mức cực hạn.\n\nTôi tháo rời và lấy cơ cấu vô niệm kiểu cũ ra khỏi cây Kyanos, rồi thay thế bằng hệ thống Gremlin tổ hợp hình học kết hợp theo kiểu Ma Vương và phương pháp Yamagami được lắp đặt chính xác vào khoảng trống của cấu trúc bảy tầng."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "高強度グレムリンと幽霊グレムリンが製造可能になっているおかげで、素材は足りた。\n\n融解再凝固グレムリンの高品質化で基礎効率が向上した。\n\nオーパーツと化していた正十二面体フラクタルも新しく製造し組み込んだ。\n\nなお、参考にさせてもらった山上氏には、技術料の手付として俺のロストテクノロジーの中でも需要が高いらしい正十二面体フラクタルを五つ送り付けておいた。彼とは今後仲良くやっていきたい。書面越しに。\n\nかくして、魔法文明と電気文明のマリアージュとも呼ぶべき2111年モデル最新型キュアノスは完成した。",
+      "vi_text": "Nhờ đã chế tạo được Gremlin độ bền cao và Gremlin hồn ma nên nguyên liệu hoàn toàn đủ dùng.\n\nHiệu suất cơ bản cũng được nâng lên nhờ cải thiện chất lượng của Gremlin nung chảy tái đông đặc.\n\nTôi cũng chế tạo mới và lắp thêm fractal thập nhị diện đều, thứ đã trở thành hiện vật vượt thời đại.\n\nNgoài ra, để trả trước một phần phí công nghệ cho Yamagami, người đã cho tôi tham khảo, tôi cũng đã gửi tặng cậu ấy năm cấu trúc fractal thập nhị diện đều, thứ có vẻ đang có nhu cầu rất cao trong số các công nghệ thất truyền của tôi. Từ nay về sau tôi rất muốn giữ quan hệ tốt với cậu ấy. Qua thư từ.\n\nThế là, mẫu Kyanos đời mới nhất phiên bản 2111, một sự kết hợp hoàn hảo giữa nền văn minh ma pháp và nền văn minh điện đã hoàn thành."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "山上式？　80年の進歩？　甘い、甘いぜ。\n\n80年経っても俺の器用さは唯一無二。80年ぶんの技術進歩をありがたく全て吸収し、俺はその先へ行く。\n\n善性と知性を等価交換したカス入間が俺を操り導き出した魔王式理論と山上式理論を融合させる事で、キュアノスの幾何学集合グレムリン性能は「二桁までの四則計算ができるよ！」から「簡単な微分と積分ができるよ！」レベルにまで進化した。\n\n小学３年生から高校２年生への超進化だ。\n\nオクタメテオライトが使っていた金と銀の魔法は、このキュアノスの機構では圧倒的性能不足で使えない。が、あの魔法の五～六段階下ぐらいの魔法なら使えるはず。",
+      "vi_text": "Phương pháp Yamagami à? Tiến bộ của 80 năm à? Non lắm, vẫn còn non lắm!\n\nDù 80 năm trôi qua, sự khéo tay của tôi vẫn là độc nhất vô nhị. Tôi xin trân trọng tiếp thu toàn bộ tiến bộ kỹ thuật của 80 năm đó, rồi tự mình tiến xa hơn nữa.\n\nNhờ kết hợp lý thuyết phương pháp Yamagami với lý thuyết Ma Vương mà tên rác rưởi Iruma, kẻ đã đem lòng tốt đổi lấy trí tuệ, từng thao túng tôi để tìm ra, hiệu năng Gremlin tổ hợp hình học của Kyanos đã tiến hóa từ mức \"Làm được phép cộng trừ nhân chia hai chữ số!\" lên tới mức \"Làm được vi phân và tích phân đơn giản!\".\n\nĐúng là bước nhảy vọt lớn từ học sinh tiểu học lớp 3 lên học sinh năm hai cấp ba.\n\nMa pháp vàng và bạc mà Oktameteorite từng sử dụng hoàn toàn không thể thi triển bằng cơ chế của Kyanos hiện tại, bởi hiệu năng vẫn còn quá thiếu hụt. Tuy nhiên, những ma pháp ở cấp độ thấp hơn khoảng năm đến sáu bậc thì hoàn toàn có khả năng thực thi."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "ワンチャン、入間がオクタメテオライト魔法を模倣しようとする過程で生まれた劣化副産物である銀の拳とか金の触手なら使えるかも知れない。\n\n人智を超えた魔王グレムリンの全貌、その頂の凄まじい高さが視認できるぐらいの技術水準に這い上がる事ができた。これはデカい。\n\nこの調子で順調にいけば、あと100～150年ぐらいで魔王グレムリンを完全解析できるかも知れない。\n\n俺は2111年モデルのキュアノスに気持ちをエンチャントしてヒヨリに返却し、祭壇に祀ったオクタメテオライトの破片に祈りを捧げた。\n\n神様仏様、オクタメテオライト様。御身を賭して邪知暴虐の魔法使いをボコって下さったのみならず、超高等魔法（入間、談）のお手本を見せて下さり感謝いたします。",
+      "vi_text": "Biết đâu còn có thể dùng được mấy thứ như nắm đấm bạc hay xúc tu vàng, những sản phẩm phụ kém chất lượng sinh ra trong quá trình Iruma cố gắng bắt chước ma pháp của Oktameteorite.\n\nTôi đã vươn lên được trình độ kỹ thuật đủ để nhìn thấy toàn cảnh Gremlin Ma Vương vượt ngoài trí tuệ nhân loại, cũng như chiều cao khủng khiếp của đỉnh núi đó. Đây là một bước tiến cực lớn.\n\nNếu thuận lợi theo đà này, có lẽ chỉ khoảng 100 đến 150 năm nữa, tôi có thể giải mã hoàn toàn Gremlin Ma Vương.\n\nTôi truyền cảm xúc của mình vào cây Kyanos phiên bản 2111 để trả lại cho Hiyori, rồi chắp tay cầu nguyện trước mảnh vỡ của Oktameteorite đang được đặt trên bàn thờ.\n\nLạy Thần linh, lạy Đức Phật, lạy Oktameteorite-sama. Không chỉ xả thân đánh bầm dập tên pháp sư gian ác tàn bạo, ngài còn cho con thấy hình mẫu của ma pháp siêu cao cấp (theo lời Iruma), con vô cùng cảm tạ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "不肖、大利賢師。これからも精進して参ります。どうか今後も見守り下さいますよう……\n\n「おい、大利。魔力吹き込み口の数が10倍に増えてるぞ。使い方が分からん」\n\n祈りを捧げていると、新型キュアノスを見つめるヒヨリが困惑しきって聞いてきたので、礼拝を中断して解説をしてやる。\n\nとはいっても、そんな具体的なアドバイスはできないんだけど。結局は使って覚えてもらうしかない。\n\n「実際使って覚えるのが早いと思う。けどレクチャーするなら……デフォルトの回路配置は、あの、アレ、一番単純な黒ビームあっただろ？　アレにしてある。一番手前の吹き込み口から魔力を注げば発動する」",
+      "vi_text": "Kẻ bất tài Oori Kenshi này xin hứa sẽ tiếp tục cố gắng tu dưỡng. Kính mong ngài từ nay về sau vẫn luôn dõi theo che chở...\n\n\"Này, Oori. Số lượng cổng nạp ma lực tăng lên gấp 10 lần rồi đấy. Tôi không biết cách dùng.\"\n\nĐang cầu nguyện thì Hiyori, người đang nhìn chằm chằm vào cây Kyanos mẫu mới hỏi lại với vẻ đầy bối rối, nên tôi đành tạm ngưng việc cầu nguyện để giải thích cho cô ấy.\n\nNói vậy thôi chứ tôi cũng không đưa ra được lời khuyên cụ thể nào cả. Suy cho cùng vẫn phải dùng thử rồi tự nhớ lấy thôi.\n\n\"Tôi nghĩ dùng thực tế để tự nhớ là nhanh nhất đấy. Nhưng nếu cần hướng dẫn qua... thì thiết lập mạch mặc định hiện tại đang là, ừm, cái kia kìa, cô nhớ tia sáng đen đơn giản nhất chứ? Tôi để sẵn ở chế độ đó rồi. Chỉ cần rót ma lực từ cổng nạp ở gần nhất là kích hoạt được.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "「それは分かる。他の九つの魔力吹き込みはどう使えばいい？　ワケが分からんぞ」\n\n「電卓ってさあ、0~9の数字とか、足し＋引き－掛け×割り÷の記号あるだろ？　一番表面にあるのが答えを出して魔法を出力する記号＝で、キュアノス多層構造の中層にある七つの吹き込み口が……なんだ？　なんて言うんだろう。魔法の要素を入力するアレ。電卓の0～9の数字に相当する。分かるか？」\n\n「…………………………………………………………。わか……る。魔力コントロールによる同時並列入力を受け付けて、それを保持する機構……？」\n\n「そう！　それ！　そういう事！」\n\nヒヨリはキュアノスのコア部分を睨みながら眉根を寄せ難しい顔で悩んだが、自信が無さそうに出した答えは100点満点だった。",
+      "vi_text": "\"Cái đó thì tôi biết. Còn chín cổng nạp ma lực kia phải dùng thế nào? Chẳng hiểu gì cả.\"\n\n\"Cô biết máy tính bỏ túi chứ, nó có các con số từ 0 đến 9, rồi các ký hiệu cộng +, trừ -, nhân ×, chia ÷ đúng không? Cái nằm ở ngoài cùng chính là ký hiệu = để ra kết quả, tức là giải phóng ma pháp, còn bảy cổng nạp nằm ở tầng giữa trong cấu trúc đa tầng của Kyanos thì... gọi là gì nhỉ? Nói sao cho đúng đây. Là cái để nhập các yếu tố cấu thành ma pháp ấy. Tương ứng với các con số từ 0 đến 9 trên máy tính bỏ túi. Cô hiểu không?\" (Note: Hiểu thế l nào được dcm :((()\n\n\"...... Hiểu... rồi. Là cơ chế tiếp nhận và lưu giữ các đầu vào song song thông qua việc kiểm soát ma lực...phải không?\" (Note. Clm thôi. 2 anh chị tha em. Con cặc gì khó hiểu vl :((()\n\n\"Đúng! Chính nó! Đúng là như vậy đấy!\"\n\nHiyori nhìn chằm chằm vào phần lõi của Kyanos và cau mày suy nghĩ với vẻ mặt căng thẳng, nhưng đáp án mà cô ấy đưa ra với vẻ thiếu tự tin lại đạt 100 điểm tuyệt đối."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "なんだ、やっぱり魔力コントロールができるとこういうの見て分かるんだな。入間の理論は正しかった。悔しいが。\n\n「前のバージョンのキュアノスを使いこんでいなかったら、こんなの何も分からなかったぞ。今までずっと四則計算しか使って来なかったのにいきなり高校数学をやらされる気分だ」\n\n「理解完璧か？　それで合ってる。それで話を続けると残り二つの吹き込み口がだな……」\n\n俺は設計思想と運用原理を懇切丁寧にヒヨリに説明したが、いかんせん感覚が違う。\n\n俺が魔力コントロールができれば、もっと使い手に寄り添った分かりやすい説明ができただろう。",
+      "vi_text": "Gì chứ, quả nhiên người biết kiểm soát ma lực chỉ cần nhìn là hiểu được mấy thứ này nhỉ. Lý thuyết của Iruma là đúng. Dù thấy tức thật.\n\n\"Nếu không sử dụng thành thạo phiên bản Kyanos trước đây, chắc tôi chẳng hiểu gì hết đâu. Trước giờ toàn chỉ dùng bốn phép tính cơ bản, tự dưng lại bị bắt làm toán cấp ba, cảm giác giống như vậy đấy.\"\n\n\"Cô hiểu được hết à? Đúng như thế đấy. Rồi, tiếp tục nhé, hai cổng nạp còn lại ấy là...\"\n\nTôi giải thích cặn kẽ và tận tình về tư tưởng thiết kế cũng như nguyên lý vận hành cho Hiyori, nhưng khổ nỗi cảm nhận của hai người khác nhau.\n\nNếu tôi có thể kiểm soát ma lực, thì tôi đã có thể giải thích dễ hiểu và sát với góc nhìn của người dùng hơn nhiều."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "しかし俺は技術畑で、ヒヨリは現場畑。一定の共通認識はあるものの、ビタリとハマる説明をするのは難しい。特にこのキュアノスのレベルの複雑な機構になれば。\n\n俺はヒヨリと額を突き合わせ認識をすり合わせながら、どうにかこうにか新型キュアノスの使い方を説明した。\n\n「……で、手動入力が済んだらイコール入力すれば後は自動で魔法が組み立てられて発動するから。簡単だろ？」\n\n「どこが！？　取り扱い説明だけで頭が痛くなってきた……！」\n\n「いやいや、ヒヨリは魔力コントロール上手いだろ。慣れれば使いこなせるって。",
+      "vi_text": "Tuy nhiên tôi là dân kỹ thuật, còn Hiyori là dân thực chiến. Dù có chung một mức độ nhận thức nhất định, việc giải thích sao cho thật ăn khớp vẫn rất khó. Đặc biệt là khi đã lên tới cơ cấu phức tạp tầm cỡ cây Kyanos này.\n\nTôi cùng Hiyori chụm đầu lại đối chiếu nhận thức với nhau, cuối cùng cũng xoay xở giải thích xong cách sử dụng cây Kyanos mẫu mới.\n\n\"...Rồi, sau khi nhập thủ công xong, chỉ cần nhập dấu bằng là ma pháp sẽ tự động được thiết lập và kích hoạt. Đơn giản đúng không?\"\n\n\"Đơn giản chỗ nào hả!? Mới nghe hướng dẫn sử dụng thôi mà đã nhức đầu rồi...!\"\n\n\"Không không, Hiyori kiểm soát ma lực giỏi mà. Quen rồi là dùng thành thạo ngay ấy mà."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "あ、それと魔力式通信機ってあるじゃん？　原理的にはアレの通信を妨害できる。通信に割り込むのもできるかも知れん」\n\n新型キュアノスの用法の一つを紹介すると、ヒヨリはドン引きした。\n\n「ハ、ハッキング機能をつけたのか！？　ダメだろ！」\n\n「いやいや、できるだけ！　そういう事ができる、たぶんできるってだけだから！　ヒヨリだって俺を軽く１万回は殺せるけど、殺さないだろ？　それと同じ。やらなきゃセーフ」\n\n「大利、言葉。あまり悪い例えを使うなよ。しかし……うーん……大利はやはり規格外だな。論文一つを参考にこうまで様変わりするものか？」",
+      "vi_text": "À, với lại chẳng phải có máy liên lạc dùng ma lực đó sao? Về mặt nguyên lý thì có thể gây nhiễu sóng liên lạc của thứ đó đấy. Có khi còn chen ngang vào cuộc hội thoại được nữa.\"\n\nTôi vừa giới thiệu một trong những công dụng của Kyanos mẫu mới, Hiyori đã sốc đến mức lùi lại.\n\n\"A-Anh gắn cả chức năng hack vào đấy à!? Không được đâu!\"\n\n\"Không không, chỉ là làm được thôi! Ý tôi là làm được chuyện đó, có lẽ làm được thôi mà! Ngay cả Hiyori cũng có thể giết tôi dễ dàng tới 10 nghìn lần nhưng cô đâu có giết đúng không? Giống vậy đấy. Không làm thì vẫn an toàn.\"\n\n\"Oori, chú ý lời nói. Đừng có lấy ví dụ tệ hại như vậy. Nhưng mà... ừm... Oori đúng là vượt ngoài quy chuẩn thật đấy. Chỉ tham khảo một bài luận văn mà có thể thay đổi hoàn toàn đến mức này sao?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「いやそこは、」\n\n俺は「入間との共同研究のおかげで」と言いかけ、ヒヨリの機嫌を損ねないために言葉を急転換させた。\n\n「あー、そこはオクタメテオライトのお陰だな」\n\n「魔石の……？　入間が何かガタガタやっていたという話は蜘蛛の魔女から聞いているが」\n\n「オクタメテオライトはなんか勝手にすっげぇ高等魔法使って入間ボコったんだよな。それがお手本になったのはある。でも、ユラウト・クナス？　だっけ？　そんな感じで叫んだ入間にぶっ壊された」",
+      "vi_text": "\"Không, chuyện đó thì...\"\n\nTôi suýt nữa nói \"Là nhờ cùng nghiên cứu với Iruma\", nhưng rồi vội bẻ lái câu nói để không làm hỏng tâm trạng của Hiyori.\n\n\"À, chuyện đó là nhờ Oktameteorite đấy.\"\n\n\"Nhờ ma thạch sao...? Tôi có nghe Tri Chu Phù Thủy kể là Iruma từng lén lút làm gì đó với nó.\"\n\n\"Oktameteorite tự dưng lại dùng ma pháp siêu cao cấp đánh bầm dập Iruma mà. Chuyện đó cũng góp phần làm hình mẫu. Nhưng mà nó đã bị Iruma phá nát sau khi hắn hét lên câu gì mà Yurauto Kunasu? Phải không nhỉ?\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「…………？　誰かがオクタメテオライトで高等な魔法を増幅して使い、入間に抵抗したという事か？」\n\n「いや、他に誰もいなかった……はず？」\n\n俺目線だと、工房に入ってきた入間が突然苦しみだしたように見えた。\n\nそれからオクタメテオライトがいきなり綺麗な黄金の波動を出して、工房を入間ごと滅茶苦茶にした。入間は詠唱を封印され、続く銀色の気絶波動？　みたいな魔法で入間は生まれたての小鹿みたいになった。\n\nで、最後はユラウト・クナス！　って叫んでオクタメテオライトを破壊していた。",
+      "vi_text": "\"......? Ý anh là có ai đó đã dùng Oktameteorite để khuếch đại và thi triển ma pháp cao cấp nhằm chống lại Iruma sao?\"\n\n\"Không, ngoài ra đâu có ai khác... chắc vậy?\"\n\nTheo góc nhìn của tôi, trông như thể Iruma vừa bước vào xưởng thì đột nhiên lên cơn đau đớn.\n\nSau đó Oktameteorite bất ngờ phát ra làn sóng vàng kim tuyệt đẹp, phá tan nát cả xưởng lẫn Iruma. Iruma bị phong ấn niệm chú, rồi tiếp theo là thứ ma pháp giống như làn sóng làm ngất màu bạc? khiến Iruma run lẩy bẩy như chú hươu con mới sinh.\n\nRồi cuối cùng hắn hét lên \"Yurauto Kunasu!\" và phá hủy Oktameteorite."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "改めて思い返すとちょっとワケ分からんな。\n\nでもオクタメテオライトが悪い魔法使いをボコってくれたのは分かる。やはり我が工房の守り神であった。ありがたや、ありがたや。\n\n俺は改めてオクタメテオライト様の無残な御姿をお労しく思い祈ったのだが、ヒヨリは考え深げに言った。\n\n「ユラウトは分からんが、クナスは魔法語で『偉大な女性』を指す言葉だ。クナスは王よりも高い地位にある女性に対する尊称として使われる」\n\n「ほう。それなら……どういう事だ？」",
+      "vi_text": "Ngẫm nghĩ lại một lần nữa thì đúng là hơi khó hiểu thật.\n\nNhưng tôi biết chắc Oktameteorite đã đánh bầm dập tên pháp sư xấu xa kia. Quả nhiên nó là thần hộ mệnh của xưởng tôi. Thật đáng cảm tạ, thật đáng cảm tạ.\n\nTôi lại một lần nữa thấy xót xa cho dáng vẻ thê thảm của Oktameteorite-sama rồi chắp tay cầu nguyện, nhưng Hiyori lại nói với vẻ trầm ngâm.\n\n\"Yurauto thì tôi không biết, nhưng Kunasu trong ma pháp ngữ là từ chỉ 'người phụ nữ vĩ đại'. Kunasu được dùng làm kính xưng dành cho người phụ nữ có địa vị cao hơn cả đức vua.\"\n\n\"Ồ. Nếu vậy thì... chuyện đó nghĩa là sao?\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「さあ……？」\n\n二人揃って首を傾げた。\n\n入間はオクタメテオライトについて何を思い、何を知っていたのだろう？　あいつ情報を抱え落ちして消滅しやがったな。ほんとカス。\n\n「入間はオクタメテオライトを偉大な女性？　魔女？　だと思ったって事か？」\n\n「入間にそんな性癖が！？　いや、有り得るな。あのゴミは魔女と見れば誰彼構わず、あー、手に入れて手を出そうとする奴だった」",
+      "vi_text": "\"Ai biết được...?\"\n\nCả hai người cùng nghiêng đầu thắc mắc.\n\nIruma đã nghĩ gì và biết gì về Oktameteorite chứ? Tên đó ôm bí mật theo xuống mồ rồi biến mất tiêu luôn. Đúng là thứ rác rưởi.\n\n\"Nghĩa là Iruma tưởng Oktameteorite là một người phụ nữ vĩ đại? Hay một phù thủy à?\"\n\n\"Iruma có sở thích quái đản thế sao!? Không, cũng có khả năng đấy. Thứ rác rưởi đó khi thấy phù thủy là bất kể ai cũng muốn, à ừm, chiếm đoạt rồi giở trò đồi bại.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "「魔石に欲情してたのか。こっわ。ド変態かよ。しかも好きな子をぶっ壊すドSって事？　終わってんなアイツ」\n\n俺達はぞ～っとして話を打ち切った。\n\n入間の変態性癖なんて知りたくなかった。怖い。\n\nオクタメテオライトが勝手に魔法を使ったように見えたが、ヒヨリの言う通り誰かがどこかに隠れていて、俺を助けるために魔法を使ってくれたのかも知れない。\n\nあるいは、魔王がアメリカにいながら共振？　によって世界中の甲類魔物を呼び寄せたように、どこかの誰かが超々遠隔魔法を使ったとか。",
+      "vi_text": "\"Hắn nổi dục vọng với cả ma thạch sao. Ghê rợn thật. Đồ siêu biến thái à. Hơn nữa lại còn là tên cuồng bạo thích phá nát người mình thích nữa chứ? Hết thuốc chữa rồi tên đó.\"\n\nChúng tôi rùng mình một cái rồi kết thúc câu chuyện.\n\nTôi không muốn biết cái sở thích biến thái của Iruma chút nào. Đáng sợ quá.\n\nTrông có vẻ như Oktameteorite đã tự ý dùng ma pháp, nhưng đúng như lời Hiyori nói, biết đâu có ai đó ẩn nấp ở đâu đó đã dùng ma pháp để cứu tôi cũng nên.\n\nHoặc giống như cách Ma Vương dù ở tận nước Mỹ vẫn dùng cộng hưởng? để triệu tập ma vật hạng Giáp trên khắp thế giới, biết đâu có ai đó ở đâu đó đã dùng ma pháp siêu siêu tầm xa chẳng hạn."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "ただの魔石に過ぎないオクタメテオライトが自力で勝手に魔法を使ったと考えるより、そちらの方が理にかなっている。\n\nふむ。謎だ。よく分からん！\n\n魔王グレムリンや無名叙事詩は謎めいているが、魔石もよく分からない存在だ。\n\nいつか「魔石とは何か？」が分かる時は来るのだろうか。\n\n魔王グレムリンの解析や無詠唱機構の研究が進んでいるように、いずれ魔石についても研究が進み、謎が明らかにされると信じたい。",
+      "vi_text": "Nghĩ như vậy hợp lý hơn nhiều so với việc cho rằng Oktameteorite, thứ chỉ là một viên ma thạch bình thường, lại tự lực dùng được ma pháp.\n\nHừm. Bí ẩn thật. Không hiểu gì cả!\n\nGremlin Ma Vương hay Sử thi Vô danh đều đầy bí ẩn, nhưng ma thạch cũng là thứ tồn tại khó hiểu không kém.\n\nLiệu có ngày nào chúng ta hiểu được \"Ma thạch là gì?\" không nhỉ.\n\nGiống như việc giải mã Gremlin Ma Vương và nghiên cứu cơ cấu vô niệm đang tiến triển, tôi muốn tin rằng rồi một ngày nghiên cứu về ma thạch cũng sẽ tiến bước và làm sáng tỏ bí ẩn này."
+    }
+  ]
+}

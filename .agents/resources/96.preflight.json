@@ -1,0 +1,43 @@
+{
+  "chapter": 96,
+  "locked_sentences": [
+    {
+      "jp_start_line": 6,
+      "jp_sentence": "家に引きこもり魔法大学から取り寄せた80年分の論文の山を読み漁っていた俺は、ヒヨリに再三言われ、仕方なく東京魔法医院に脱影病だつえいびょうの予防接種を受けに行った。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Đang ru rú trong nhà đọc ngấu nghiến núi luận văn suốt 80 năm đặt mang về từ Đại Học Ma Pháp, tôi bị Hiyori nhắc đi nhắc lại nhiều lần nên đành phải đến Bệnh viện Ma pháp Tokyo để tiêm phòng bệnh mất bóng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo mệnh đề định ngữ nhánh trái thành vế trạng thái đầu câu, bỏ ruby chú âm, giữ từ mộc mạc đời thường."
+    },
+    {
+      "jp_start_line": 52,
+      "jp_sentence": "弱化された病の症状は大人しいもので、俺が形作る影が力無くゆらゆら揺れるだけで、元株のように元気に影がはしゃぎ回ったりはしない。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Triệu chứng của căn bệnh đã suy yếu rất nhẹ nhàng, cái bóng do tôi tạo ra chỉ đung đưa yếu ớt chứ không chạy nhảy hăng hái khắp nơi như chủng gốc.",
+      "note": "Giữ nhịp 3 vế sát gốc, tránh bẫy 'chao đảo' và 'chẳng', dùng từ phổ thông đúng sắc thái."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "善性と知性を等価交換したカス入間が俺を操り導き出した魔王式理論と山上式理論を融合させる事で、キュアノスの幾何学集合グレムリン性能は「二桁までの四則計算ができるよ！」から「簡単な微分と積分ができるよ！」レベルにまで進化した。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Nhờ kết hợp lý thuyết phương pháp Yamagami với lý thuyết kiểu Ma Vương mà tên rác rưởi Iruma, kẻ đánh đổi ngang giá giữa thiện tính và trí tuệ, từng thao túng tôi để tìm ra, hiệu năng Gremlin tổ hợp hình học của Kyanos đã tiến hóa từ mức \"Làm được phép cộng trừ nhân chia hai chữ số đấy!\" lên tới mức \"Làm được vi phân và tích phân đơn giản đấy!\".",
+      "note": "Đảo vế đặt lý thuyết phương pháp Yamagami trước để tránh gắn nhầm định ngữ dài của Iruma, giữ dấu ngoặc và giọng hài hước."
+    },
+    {
+      "jp_start_line": 176,
+      "jp_sentence": "しかし俺は技術畑で、ヒヨリは現場畑。一定の共通認識はあるものの、ビタリとハマる説明をするのは難しい。特にこのキュアノスのレベルの複雑な機構になれば。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Tuy nhiên tôi là dân kỹ thuật, còn Hiyori là dân thực chiến. Dù có chung một mức độ nhận thức nhất định, việc giải thích sao cho thật ăn khớp vẫn rất khó. Đặc biệt là khi đã lên tới cơ cấu phức tạp tầm cỡ cây Kyanos này.",
+      "note": "Giữ nhịp 3 câu sát gốc, thoát nghĩa cụm 'dân kỹ thuật'/'dân thực chiến', tránh bẫy 'hơn bao giờ hết' cho '特に'."
+    },
+    {
+      "jp_start_line": 270,
+      "jp_sentence": "あるいは、魔王がアメリカにいながら共振？　によって世界中の甲類魔物を呼び寄せたように、どこかの誰かが超々遠隔魔法を使ったとか。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Hoặc giống như cách Ma Vương dù ở tận nước Mỹ vẫn dùng cộng hưởng? để triệu tập ma vật hạng Giáp trên khắp thế giới, biết đâu có ai đó ở đâu đó đã dùng ma pháp siêu siêu tầm xa chẳng hạn.",
+      "note": "Diễn đạt tự nhiên vế so sánh, giữ dấu hỏi nghi vấn của '共振？', tránh bẫy 'yêu thú' và 'cõi đời'."
+    }
+  ]
+}

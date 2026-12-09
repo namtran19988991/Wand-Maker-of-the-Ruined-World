@@ -79,7 +79,7 @@
 | 九十九沢教授 (Tsukumozawa-kyouju) | **Giáo sư Tsukumozawa** | Nữ giáo sư trẻ mới vào trường phụ trách bộ môn giáo dục đại cương (chuyên ngành lịch sử và thiên văn), Đại Học Ma Pháp Tokyo; người nhận ra cơn hoảng loạn zombie là đòn nghi binh. |
 | 四代目火継の魔女 / 当代の火継の魔女 / 当代火継の魔女 | **Truyền Hỏa Phù Thủy đời thứ tư** | Hậu duệ nhà Truyền Hỏa khoảng ngoài 20 tuổi, tóc đen mắt đen có nét giống Kế Hỏa Phù Thủy; người kế thừa Hỏa Thủ Nãi Trượng quản lý quận Shinagawa sau 80 năm. |
 | 鉄井 悠真 (Tetsui Yuuma) / 鉄井さん | **Tetsui Yuuma / Tetsui-san** | Chủ sở hữu đời thứ tư của Shinagawa Material; ông cụ ngoài 90 tuổi từng được Kế Hỏa Phù Thủy tuyển dụng lúc còn trẻ và chịu ơn sâu sắc các khoản tiền hỗ trợ từ 0933. |
-| 山上翔真 (やまがみ しょうま) | **Yamagami Shouma** | Chắt của Yamagami Shou; sinh viên lưu ban Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; ma lực chỉ 0.8K nhưng phát triển thành công máy tính ma lực từ Gremlin tổ hợp hình học. |
+| 山上翔真 (やまがみ しょうま) / 山上氏 | **Yamagami Shouma** | Chắt của Yamagami Shou; sinh viên lưu ban Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; ma lực chỉ 0.8K nhưng phát triển thành công máy tính ma lực từ Gremlin tổ hợp hình học. |
 | 日森麻椰 (ひもり まや) | **Himori Maya** | Em gái Truyền Hỏa Phù Thủy đời thứ tư, bạn thuở nhỏ của Yamagami Shouma; thủ khoa đầu vào dưới Shouma một khóa, sinh viên Khoa Biến dị. |
 | 百々教授 (どどきょうじゅ) | **Giáo sư Dodo** | Giáo sư Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; người hướng dẫn nghiêm khắc hay soi mói nhưng đặc biệt kỳ vọng vào Yamagami Shouma. |
 | 磯部 (いそべ) | **Isobe** | Sinh viên năm nhất Khoa Ma vật xuất thân từ trường trung học liên cấp tư thục danh tiếng; thuyết trình cùng buổi với Shouma nhưng bị hội đồng giáo sư chỉ trích nặng nề. |

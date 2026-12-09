@@ -155,6 +155,8 @@
 | 館主魔法 | **Ma pháp Chủ quán** | Ma pháp | Hệ thống ma pháp của Yên Thảo Phù Thủy (chương 88). |
 | 召使魔法 | **Ma pháp Người hầu** | Ma pháp Chủ quán | Ma pháp triệu hồi/sai khiến người hầu của Yên Thảo Phù Thủy (chương 88). |
 | 除霊魔法 | **Ma pháp trừ tà** | Hệ ma pháp | Ma pháp có hiệu quả đặc biệt với ma vật hệ hồn ma, dùng để thu được Gremlin hồn ma giữ nguyên trạng thái vô hình (Chương 95). |
+| 脱影病 (だつえいびょう) / シェイド・シンドローム | **Bệnh mất bóng / Shade Syndrome** | Bệnh truyền nhiễm ma pháp | Bệnh truyền nhiễm lây qua bóng người bùng phát 30 năm trước; khiến bóng có ý chí riêng hút ma lực chủ nhân, có thể gây cái chết ma pháp (Ch 96). |
+| 弱化影 | **Bóng suy yếu** | Chế phẩm phòng bệnh | Mầm bệnh mất bóng đã giảm độc lực, lưu trữ tại bệnh viện các nước để tiêm phòng tạo miễn dịch vĩnh viễn (Ch 96). |
 
 ---
 
@@ -200,7 +202,7 @@
 | 貴方がハトバト積み上げた×××屍の山×××・××××さえッロゥ連れてゴイレル行くシチヂ | **Ngay cả (Rrou) núi xác (××× ××××) mà ngươi (Hatobato) đã chất chồng (×××), Ta cũng sẽ mang (Goireru) tất cả theo cùng (Shichiji)** | Ma pháp biến thành zombie bậc cao | Ma pháp biến thành zombie mạnh nhất và tiêu hao nhiều ma lực nhất của Cương Thi Phù Thủy, giữ nguyên nhân cách và tư duy lúc còn sống nhưng vẫn lệ thuộc (Chương 84). |
 | ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
 | 慈悲深いウェウェンタだろうクワフケ？ 命尽きれば××××××××解放される××ラァ×のだからエスァケ | **Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) thì sẽ được giải thoát (××raa× Esuake)** | Câu thần chú | Câu niệm chú ma pháp khiển rối của Pháp sư vùng Iruma (Chương 86); đánh dấu cần người dùng duyệt phiên âm. |
-| 瓦礫のュラウト魔女クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
+| 瓦礫のュラウト魔女クナス / ユラウト・クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
 | 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!** | Thần chú băng | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển (Chương 5, 87, 88), đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
 | 月影も××・涼風も全て××フィフィ・氷になればいいイィヴァアラー | **Ánh trăng (××) lẫn gió mát (×× Fifi), tất cả hãy hóa thành băng (Iivaara)** | Thần chú băng | Ma pháp luyện băng thuật hệ đóng băng (chương 17, 88). |
 | 教えてくれ×××クナック、来月もスパスハス・満月かトシャーチァ？ | **Hãy chỉ cho ta (××× Kunak), liệu trăng tháng sau có tròn (Subasuhasu Toshaachia)?** | Thần chú tiên tri | Ma pháp tiên tri một tháng của Tiên Tri Pháp Sư (chương 7, 88). |
@@ -489,6 +491,7 @@
 | 蓄魔器 (コンデンサ) | **Tụ ma lực** | Linh kiện ma pháp | Bộ phận tích trữ ma lực đóng vai trò như tụ điện trong cơ cấu Gremlin tổ hợp hình học. |
 | 魔力計算機 | **Máy tính ma lực** | Thiết bị ma pháp | Máy tính vận hành bằng ma lực do Yamagami Shouma chế tạo từ Gremlin tổ hợp hình học (Chương 94, 95). |
 | テンセグリティ構造 | **Cấu trúc cân bằng lực căng** | Cấu trúc kỹ thuật | Cấu trúc đóng vai trò bộ ổn định ma pháp trong Gremlin Ma Vương (Chương 81, 95). |
+| 山上式 | **Phương pháp Yamagami** | Hệ thống kỹ thuật Gremlin | Hệ thống Gremlin tổ hợp hình học do Yamagami Shouma phát triển dựa trên thiết bị điện thời đại trước; được Kenshi kết hợp với kiểu Ma Vương để nâng cấp Kyanos mẫu 2111 (Ch 96). |
 
 ---
 

@@ -1,0 +1,48 @@
+{
+  "agent": "novel-editor",
+  "chapter": 96,
+  "aligned_sha256": "9726af1e3c47186a0fe2e49dc62f33dcbc45bc6eabc279be0e8d0d46ba8d7d17",
+  "summary": "Bản dịch Chương 96 sát nghĩa, giữ tốt giọng điệu tự sự kỹ thuật pha hài hước của nhân vật chính và tuân thủ các quy chuẩn dấu câu, hậu tố danh xưng. Phát hiện 5 điểm cần chỉnh ở Trụ cột 1 để sửa lỗi lặp giới từ, rõ nghĩa định ngữ/bổ ngữ và khắc phục thiếu chủ ngữ gây hiểu nhầm chủ thể.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Căn bệnh lây truyền qua tiếp xúc thông qua bóng người này được cho là có nơi khởi phát ở châu Âu, nhưng thực hư ra sao thì không rõ. Dù sao phe châu Âu cũng khẳng định là do khách du lịch từ châu Á mang tới.",
+      "proposed_text": "Căn bệnh lây truyền khi tiếp xúc qua bóng người này được cho là có nơi khởi phát ở châu Âu, nhưng thực hư ra sao thì không rõ. Dù sao phe châu Âu cũng khẳng định là do khách du lịch từ châu Á mang tới.",
+      "reason": "Cụm 'qua tiếp xúc thông qua bóng người' bị lặp từ 'qua' gây nặng nề; đổi thành 'khi tiếp xúc qua bóng người' để câu trôi chảy mà vẫn giữ đủ nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 2,
+      "line_approx": 39,
+      "current_text": "Bác sĩ bảo tốt nhất là không dùng ma pháp và không ra ngoài đi lại, nên tôi ngoan ngoãn ở lỳ trong nhà. Triệu chứng của căn bệnh đã suy yếu rất nhẹ nhàng, cái bóng do tôi tạo ra chỉ đung đưa yếu ớt chứ không chạy nhảy hăng hái khắp nơi như chủng gốc.",
+      "proposed_text": "Bác sĩ bảo tốt nhất là không dùng ma pháp và không ra ngoài đi lại, nên tôi ngoan ngoãn ở lỳ trong nhà. Triệu chứng của căn bệnh suy yếu này rất nhẹ nhàng, cái bóng do tôi tạo ra chỉ đung đưa yếu ớt chứ không chạy nhảy hăng hái khắp nơi như chủng gốc.",
+      "reason": "Cụm 'căn bệnh đã suy yếu rất nhẹ nhàng' dễ đọc nhầm thành 'suy yếu một cách nhẹ nhàng' thay vì bổ nghĩa cho 'căn bệnh đã được làm suy yếu' (弱化された病); thêm chỉ định 'này' và rút 'đã' để phân định rõ cụm danh từ và vị ngữ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 3,
+      "line_approx": 89,
+      "current_text": "Ma pháp vàng và bạc mà Oktameteorite từng sử dụng thì cơ cấu của cây Kyanos này không thể dùng được do thiếu hụt hiệu năng áp đảo. Nhưng ma pháp ở cấp độ thấp hơn ma pháp đó khoảng năm đến sáu bậc thì hẳn là dùng được.",
+      "proposed_text": "Ma pháp vàng và bạc mà Oktameteorite từng sử dụng thì cơ cấu của cây Kyanos này không thể dùng được do hiệu năng thiếu hụt quá mức. Nhưng ma pháp ở cấp độ thấp hơn ma pháp đó khoảng năm đến sáu bậc thì hẳn là dùng được.",
+      "reason": "Cụm 'thiếu hụt hiệu năng áp đảo' dịch sát chữ 圧倒的性能不足 làm sai quan hệ bổ nghĩa (nghe như thiếu 'hiệu năng áp đảo' thay vì mức độ thiếu hụt quá lớn); sửa thành 'hiệu năng thiếu hụt quá mức' để đúng nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 4,
+      "line_approx": 105,
+      "current_text": "Đang cầu nguyện thì Hiyori, người đang nhìn chằm chằm vào cây Kyanos mẫu mới, hỏi lại với vẻ đầy bối rối, nên tôi đành tạm ngưng việc lễ bái để giải thích cho cô ấy.",
+      "proposed_text": "Tôi đang cầu nguyện thì Hiyori vừa nhìn chằm chằm vào cây Kyanos mẫu mới vừa hỏi với vẻ đầy bối rối, nên tôi tạm ngưng lễ bái để giải thích cho cô ấy.",
+      "reason": "Bổ sung chủ ngữ 'Tôi' ở đầu câu, bỏ mệnh đề định ngữ chêm giữa 'người đang nhìn chằm chằm...', sửa 'hỏi lại' thành 'hỏi' (khớp 聞いてきた) và bỏ từ thừa 'đành', 'việc'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 5,
+      "line_approx": 143,
+      "current_text": "Vừa giới thiệu một trong những công dụng của Kyanos mẫu mới, Hiyori đã sốc đến mức lùi lại.",
+      "proposed_text": "Tôi vừa giới thiệu một trong những công dụng của Kyanos mẫu mới, Hiyori đã sốc đến mức lùi lại.",
+      "reason": "Vế đầu thiếu chủ ngữ 'Tôi' khiến câu đọc như Hiyori là người giới thiệu công dụng; bổ sung chủ ngữ 'Tôi' để làm rõ chủ thể hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter": 97,
+  "locked_sentences": [
+    {
+      "jp_start_line": 32,
+      "jp_sentence": "80年かけて旧型キュアノスの無詠唱機構に慣れ切ったヒヨリは超絶爆速でモールス信号を打てる。が、キーボード操作に関してはド素人で、ローマ字が理解できているからローマ字入力は可能なのだが、指一本でカタ……カタ……カ……タ……とタイピングするような激遅入力になっている。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Dành 80 năm để hoàn toàn thành thạo cơ cấu vô niệm của Kyanos mẫu cũ, Hiyori có thể đánh mã Morse với tốc độ cực kỳ nhanh. Nhưng với thao tác bàn phím thì cô ấy lại là tay mơ hoàn toàn; dù hiểu chữ Romaji nên có thể gõ theo kiểu Romaji, tốc độ nhập của cô ấy vẫn cực chậm như đang gõ phím bằng một ngón tay cạch... cạch... c... ạch... vậy.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Chuyển định ngữ nhánh trái đầu câu sang vế thuận, tránh bẫy \"tốc độ bàn thờ\", giữ nhịp 2 câu và âm gõ phím."
+    },
+    {
+      "jp_start_line": 54,
+      "jp_sentence": "俺は三時のオヤツの時間帯にあわせ濃厚なめらかチョコムースケーキをワンホール作り、物欲しそうなモクタンに後で丸コゲフルーツケーキを作ってやると約束し、配達に出た。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Canh đúng giờ ăn vặt lúc ba giờ chiều, tôi làm nguyên một ổ bánh mousse sô-cô-la đậm đà mềm mịn. Sau khi hứa với Mokutan đang nhìn đầy thèm thuồng rằng lát nữa sẽ làm cho con bé món bánh trái cây cháy khét, tôi ra ngoài đi giao hàng.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách chuỗi mệnh đề nối dài thành 2 câu rõ ý, giữ từ vựng đời thường mộc mạc."
+    },
+    {
+      "jp_start_line": 188,
+      "jp_sentence": "だいたい乙類最上位から甲類ぐらいの幽霊系魔物を除霊魔法で倒す事によって得られる、大粒の幽霊グレムリン。それを消費して初めて、蘇生魔法は効果を発揮する。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Một viên Gremlin hồn ma cỡ lớn thu được khi dùng ma pháp trừ tà tiêu diệt ma vật hệ hồn ma cỡ từ nhóm đầu hạng Ất đến hạng Giáp. Chỉ khi tiêu hao thứ đó, ma pháp hồi sinh mới phát huy hiệu quả.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo định ngữ nhánh trái dài sau danh từ chính theo cú pháp tiếng Việt, giữ nhịp 2 câu và chuẩn thuật ngữ phân hạng."
+    },
+    {
+      "jp_start_line": 264,
+      "jp_sentence": "そこで、私は蘇生魔法を習う代わりに魔王グレムリンを解析してのけた稀代の職人0933をルーシ王国に連れて行き、異変の原因を突き止めさせると約束した",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Thế nên, để đổi lấy việc học ma pháp hồi sinh, tôi đã hứa sẽ đưa 0933, người thợ thủ công hiếm có từng phân tích được Gremlin Ma Vương, đến Vương quốc Rus để tìm ra nguyên nhân của sự bất thường này.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài thành đồng vị ngữ sau 0933 cho thoáng mạch, dùng \"sự bất thường\" tránh bẫy \"dị tượng\"."
+    },
+    {
+      "jp_start_line": 330,
+      "jp_sentence": "幸い急ぐ必要は無いという話だし、東京でしばらくのんびりして、東京で得られる物を得られるだけ得てから改めてヒヨリに誰にも会わずルーシ王国まで遠征する方法を考えてもらえば良さそうだ。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "May là nghe nói không cần phải vội, nên tôi có thể thảnh thơi ở Tokyo một thời gian, thu thập hết những gì có thể lấy được ở Tokyo, rồi sau đó mới nhờ Hiyori nghĩ cách di chuyển sang Vương quốc Rus mà không phải gặp ai thì có vẻ ổn đấy.",
+      "reference": "expression-guide.md Mục 1",
+      "note": "Giữ nhịp câu gốc thuận mạch tiếng Việt, tránh \"cứ\" và \"diện kiến\", dùng \"nghe nói\" đúng giọng tự sự."
+    }
+  ]
+}

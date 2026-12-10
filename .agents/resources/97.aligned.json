@@ -1,0 +1,465 @@
+{
+  "chapter": "97",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "97　グランドクエスト開示",
+      "vi_text": "# Chương 97: Tiết lộ Grand Quest"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "80年が経つと思いもよらなかった物が変わっている。中でも国民の祝日が変わっていたのはちょっと面白い。\n\n例えば、２月６日は日本にアメリカ使節（黒船）がやってきた日だ。\n\n日米国交再開10周年を記念する式典が開かれた時、２月６日は「友好の日」として国民の祝日に設定された。\n\n一方で元々５月３日だった憲法記念日は、グレムリン災害後の新憲法施行の日付に合わせ、５月21日に変更されている。\n\nだから今日は祝日だ。",
+      "vi_text": "Qua 80 năm, có những thứ thay đổi không ngờ tới. Trong đó, việc các ngày lễ quốc gia thay đổi cũng khá thú vị.\n\nVí dụ, ngày 6 tháng 2 là ngày phái đoàn Mỹ (Tàu Đen) đến Nhật Bản.\n\nKhi lễ kỷ niệm 10 năm nối lại quan hệ ngoại giao Nhật - Mỹ được tổ chức, ngày 6 tháng 2 đã được ấn định làm ngày lễ quốc gia với tên gọi \"Ngày Hữu Nghị\".\n\nTrong khi đó, Ngày Kỷ niệm Hiến pháp vốn là ngày 3 tháng 5 lại được đổi sang ngày 21 tháng 5, trùng với ngày Hiến pháp mới có hiệu lực sau thảm họa Gremlin.\n\nVì thế hôm nay là ngày lễ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "なお、確定祝日三連休が崩れた事により、ゴールデンウィークは死語になってしまい、現代っ子は知らない。悲しい。\n\n俺は自営業者だから、好きな時に仕事をして、好きな時に休める。\n\n祝日は関係ないのだが、なんとなく休もうかな～という気分にはなる。\n\nそんな俺ののんびりムードとは裏腹に、ヒヨリはここ数日新型キュアノスに慣れるために毎日河原で頭から湯気を出しながら頑張っている。\n\n俺には魔力コントロールの感覚が分からんが、今までモールス信号で操作していたのに、急にキーボード操作を要求されたような難易度差があるらしい。",
+      "vi_text": "Ngoài ra, do kỳ nghỉ ba ngày liên tiếp cố định bị phá vỡ nên cụm từ Tuần lễ Vàng đã trở thành từ cổ, tụi trẻ thời nay không còn biết nữa. Buồn thật.\n\nTôi làm nghề tự do nên thích làm lúc nào thì làm, thích nghỉ lúc nào thì nghỉ.\n\nNgày lễ cũng không liên quan gì, nhưng tự nhiên lại có tâm trạng hay là hôm nay nghỉ ngơi một chút nhỉ~.\n\nTrái ngược với tâm trạng thư thả đó của tôi, mấy ngày nay Hiyori ngày nào cũng ra bờ sông tập luyện đến mức bốc hơi cả đầu để làm quen với cây Kyanos mẫu mới.\n\nTôi không hiểu cảm giác kiểm soát ma lực, nhưng nghe bảo độ khó chênh lệch giống như trước giờ toàn điều khiển bằng mã Morse mà đùng một cái bị bắt dùng bàn phím vậy."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "80年かけて旧型キュアノスの無詠唱機構に慣れ切ったヒヨリは超絶爆速でモールス信号を打てる。が、キーボード操作に関してはド素人で、ローマ字が理解できているからローマ字入力は可能なのだが、指一本でカタ……カタ……カ……タ……とタイピングするような激遅入力になっている。\n\nつまり、旧型キュアノスを使っていた時と比べ無詠唱魔法発動速度がガクンと落ちてしまった。\n\nヒヨリはこれを深刻な問題と考え、少しでも早く新型キュアノスに慣れ、無詠唱魔法発動速度を上げるために頑張り中というわけだ。\n\nいまは一時的に入力速度が下がってしまっているが、世界最速モールス入力より高速キーボード入力の方が入力が速い。慣れさえすれば革新的なパワーアップになるだろう。ヒヨリには頑張って欲しい。\n\n本人の慣れの問題なので、俺には何もアドバイスはできない。",
+      "vi_text": "Dành 80 năm để hoàn toàn thành thạo cơ cấu vô niệm của Kyanos mẫu cũ, Hiyori có thể đánh mã Morse với tốc độ cực kỳ nhanh. Nhưng với thao tác bàn phím thì cô ấy lại là tay mơ hoàn toàn; dù hiểu chữ Romaji nên có thể gõ theo kiểu Romaji, tốc độ nhập của cô ấy vẫn cực chậm như đang gõ phím bằng một ngón tay cạch... cạch... c... ạch... vậy.\n\nNói cách khác, tốc độ kích hoạt ma pháp vô niệm đã tụt giảm mạnh so với hồi dùng Kyanos mẫu cũ.\n\nHiyori coi đây là vấn đề nghiêm trọng, nên cô ấy đang cố gắng tập luyện để làm quen với cây Kyanos mẫu mới càng sớm càng tốt và nâng tốc độ kích hoạt ma pháp vô niệm lên lại.\n\nHiện tại tốc độ nhập tạm thời bị giảm xuống, nhưng gõ bàn phím tốc độ cao vẫn nhanh hơn đánh mã Morse nhanh nhất thế giới. Chỉ cần quen tay thôi là sẽ thành một bước nâng cấp mang tính đột phá. Mong Hiyori cố gắng lên.\n\nVì đây là chuyện quen tay của bản thân cô ấy nên tôi không góp ý được gì."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "しかし応援はできる。\n\n俺は賢いので、ヒヨリに「応援したい。ヒヨリが休憩する時に食べるオヤツ作りたいけど、好きな食い物あるか？」と聞き、チョコムースが好きだという情報を得る事に成功した。逆に今までヒヨリが好きな食べ物を何一つ知らなかったの、無知過ぎるな。まあこれから知っていけばいいんだけども。\n\n80年前は同じ量の魔法合金より貴重だったチョコレートも、現代では高価だが普通に買えるようになっている。\n\n俺は三時のオヤツの時間帯にあわせ濃厚なめらかチョコムースケーキをワンホール作り、物欲しそうなモクタンに後で丸コゲフルーツケーキを作ってやると約束し、配達に出た。どうも、ウーバー大利です。\n\n俺の家からヒヨリが練習している河原までは徒歩三分ぐらいなのだが、家を出た途端に茂みに半分身を隠したでっけぇ蜘蛛さんを見つけてニッコリしてしまった。",
+      "vi_text": "Nhưng cổ vũ thì được.\n\nVì tôi thông minh mà, nên đã hỏi Hiyori: \"Tôi muốn cổ vũ cô. Tôi định làm món ăn vặt cho cô ăn lúc nghỉ giải lao, cô có thích ăn món gì không?\" và thành công lấy được thông tin là cô ấy thích bánh mousse sô-cô-la. Nghĩ lại thì trước giờ tôi không hề biết Hiyori thích món gì cả, vô tâm quá thể. Mà thôi, từ giờ tìm hiểu dần cũng được.\n\nSô-cô-la 80 năm trước còn quý giá hơn cả hợp kim ma pháp cùng trọng lượng, nhưng thời nay tuy đắt đỏ vẫn có thể mua được bình thường.\n\nCanh đúng giờ ăn vặt lúc ba giờ chiều, tôi làm nguyên một ổ bánh mousse sô-cô-la đậm đà mềm mịn. Sau khi hứa với Mokutan đang nhìn đầy thèm thuồng rằng lát nữa sẽ làm cho con bé món bánh trái cây cháy khét, tôi ra ngoài đi giao hàng. Xin chào, tôi là Uber Oori đây.\n\nTừ nhà tôi ra bờ sông chỗ Hiyori đang tập chỉ mất khoảng ba phút đi bộ, nhưng vừa bước ra khỏi nhà, tôi đã bắt gặp một bé nhện to đùng đang nấp nửa thân mình trong bụi rậm và bất giác mỉm cười."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "お久しぶりですねぇ！　元気してました？\n\n「こんにちは、蜘蛛の魔女さん。しばらく見ない内に大きくなりましたね！　成長期ですか？」\n\n「ううっ……お、大利。久しぶり……」\n\n俺が声をかけると、蜘蛛の魔女はモジモジしながら全然隠れられていなかった茂みから出てその雄大な御姿の全容を見せてくれた。\n\n蜘蛛の魔女は前よりも二回りぐらいデカくなっていて、それだけでテンションが上がる。蜘蛛とビーバーはどんだけデカくたっていいですからね。昔ネットで見た全長100ｍのビーバーがジブラルタル海峡にダムを作る漫画は面白かったな。蜘蛛の魔女さんも是非全長100ｍぐらいを目指して欲しい。",
+      "vi_text": "Lâu rồi không gặp nhỉ! Cô vẫn khỏe chứ?\n\n\"Chào buổi chiều, Tri Chu Phù Thủy-san. Lâu không gặp mà cô lớn lên hẳn đấy nhỉ! Đang tuổi lớn à?\"\n\n\"Ưư... O-Oori. Lâu rồi không gặp...\"\n\nKhi tôi lên tiếng chào, Tri Chu Phù Thủy vừa ngượng ngùng vừa bước ra khỏi bụi cây hoàn toàn không che chắn được gì, để lộ toàn bộ dáng vẻ oai vệ của mình.\n\nTri Chu Phù Thủy to hơn trước hẳn hai vòng, chỉ nhìn thôi đã thấy phấn chấn rồi. Nhện với hải ly thì càng to càng tốt mà. Hồi xưa tôi đọc trên mạng bộ truyện tranh về con hải ly dài 100 mét xây đập ở eo biển Gibraltar thấy hay thật. Mong Tri Chu Phù Thủy-san cũng đặt mục tiêu dài khoảng 100 mét đi nhé."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「死んでる間色々してもらったみたいで、ありがとうございました。今からヒヨリにケーキ届けに行くところなんですよ。一緒に来ます？」\n\n「う……あ、あの……えっと……ご、ごめんね大利。私が……私が入間に操られたせいで大利は……しっ、しっ、死んで……！」\n\n「あ、大丈夫です生き返ったんで。で、ヒヨリは河原にいるんですけど、どうします？　蜘蛛の魔女さんってヒヨリに会うの苦手でしたっけ？」\n\n普通に尋ねたはずなのだが、蜘蛛の魔女さんは七つの複眼からポロポロと涙を流し始めた。\n\n予想外過ぎてビビる。なんで！？　ヒヨリに会うの泣くほど嫌！？",
+      "vi_text": "\"Trong lúc tôi chết hình như đã làm phiền cô nhiều thứ, cảm ơn cô nhé. Bây giờ tôi đang đi mang bánh cho Hiyori đây. Cô đi cùng không?\"\n\n\"Ư... à, ờm... xin, xin lỗi anh, Oori. Tại tôi... tại tôi bị Iruma điều khiển nên anh mới... ch-ch-chết...!\"\n\n\"À, không sao đâu, tôi sống lại rồi mà. Mà Hiyori đang ở ngoài bờ sông đấy, cô tính sao? Hình như Tri Chu Phù Thủy-san ngại gặp Hiyori phải không?\"\n\nTôi chỉ hỏi một cách bình thường thôi, thế mà Tri Chu Phù Thủy-san lại bắt đầu rơm rớm rồi rơi từng giọt nước mắt từ bảy con mắt kép.\n\nBất ngờ quá khiến tôi giật mình. Sao thế!? Ngại gặp Hiyori đến mức phát khóc luôn à!?"
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "そんな嫌いだったっけ！？　ヤバいヤバい！　失言したっぽい！\n\n「す、すみません。そんなにヒヨリが苦手だとは」\n\n「ごめん。ごめんね……ちがうの。大利があんまりいつも通りだから。いつも通りにしてくれるから……私のせいなのに……」\n\n「は、はあ……？」\n\nグズりながら泣いている理由を教えてくれるが、教わってもなお涙の理由を理解できなくて首を傾げる。",
+      "vi_text": "Trước giờ cô ấy ghét gặp đến thế sao!? Gay rồi, gay rồi! Hình như tôi lỡ lời mất rồi!\n\n\"X-Xin lỗi. Không ngờ cô lại ngại Hiyori đến mức đó.\"\n\n\"Xin lỗi. Xin lỗi anh... không phải đâu. Tại Oori vẫn bình thường quá. Tại anh vẫn đối xử như mọi khi... dù tất cả là tại tôi...\"\n\n\"Hả, hả...?\"\n\nCô ấy vừa sụt sùi vừa giải thích lý do mình khóc, nhưng nghe xong tôi vẫn không thể hiểu được lý do của những giọt nước mắt ấy nên đành nghiêng đầu."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "うーん、つまりアレか？　俺がいつも通りで良かったって話だろ。復活バグが怖かったって事？\n\nゾンビ魔法とかあるしな。俺も蜘蛛さんが死んで生き返ってアーウー呻く知性の無いゾンビになってしまったら泣くかも知れん。それが怖くて泣いたというなら理解可能だ。なるほどね。\n\n「この通り健康なんで大丈夫です。脱影病の予防接種もしましたし。ピンピンしてますよ。すみませんね御心配おかけしちゃって」\n\n「うん……うん……良かった。本当に良かったよ……」\n\n蜘蛛の魔女はしばらく泣いていたが、やがて泣くだけ泣いてスッキリした様子だった。改めて話を振ると、ヒヨリの応援についてくると言ったので、背中に乗せてもらって河原に下りる。デッカくなった蜘蛛さんは背中の大棘も巨大化し、背もたれとして安心感がある。",
+      "vi_text": "Ừm, tức là thế này à? Ý cô ấy là mừng vì tôi vẫn bình thường như trước chứ gì. Chắc sợ tôi hồi sinh bị lỗi à?\n\nCũng có ma pháp zombie các thứ mà. Nếu Nhện-san chết đi rồi sống lại thành con zombie vô tri chỉ biết rên ư ử thì chắc tôi cũng khóc đấy. Nếu cô ấy khóc vì sợ chuyện đó thì tôi hiểu được. Ra là vậy.\n\n\"Cô thấy đấy, tôi khỏe mạnh bình thường nên không sao đâu. Tôi còn tiêm phòng bệnh mất bóng rồi nữa. Vẫn sung sức lắm. Xin lỗi vì đã làm cô phải lo lắng nhé.\"\n\n\"Ừm... ừm... tốt quá. Thật sự tốt quá rồi...\"\n\nTri Chu Phù Thủy khóc một lúc rồi cuối cùng cũng thôi, trông nhẹ nhõm hẳn. Khi tôi hỏi lại, cô ấy nói sẽ đi cùng để cổ vũ Hiyori, thế là tôi được cô ấy cho ngồi lên lưng rồi đi xuống bờ sông. Bé nhện to lớn hơn nên mấy cái gai lớn trên lưng cũng to theo, làm chỗ tựa lưng rất vững tâm."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "騎乗用の鞍とか作ったらつけてくれるかな？　いやそんな露骨に乗り物扱いは侮辱になるか？　それとも服を着る感じで普通に装備してくれるだろうか。むむむ、分からん。\n\n河原に下りた蜘蛛ライダー大利を見たヒヨリはトレーニングを中断し、蜘蛛の魔女に微笑みかけた。\n\n「勇気を出せたか」\n\n「うん。やっぱりもう一度話せて嬉しい。背中を押してくれてありがとう……」\n\n「こちらこそ。ずっと大利を守ってくれてありがとう」",
+      "vi_text": "Nếu tôi làm một cái yên cưỡi thì cô ấy có chịu đeo không nhỉ? Khoan, đối xử lộ liễu như thú cưỡi thế thì có bị coi là sỉ nhục không? Hay là cô ấy sẽ mặc bình thường như mặc quần áo? Hmm, khó đoán quá.\n\nThấy kỵ sĩ nhện Oori xuống tới bờ sông, Hiyori liền ngừng tập luyện và mỉm cười nhìn Tri Chu Phù Thủy.\n\n\"Cô lấy hết can đảm rồi à.\"\n\n\"Ừ. Dù sao thì được nói chuyện lại với anh ấy, tôi vui lắm. Cảm ơn cô đã khích lệ tôi...\"\n\n\"Tôi mới phải cảm ơn. Cảm ơn cô đã luôn bảo vệ Oori.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "二人は言葉を交わし、和やかな空気を出す。\n\nむむ？　何やらほんわかフワフワした空気だ。さては蜘蛛の魔女とヒヨリは仲が良いな？\n\n俺にもこういう機微が分かるようになってきた。我ながら己の社交性の急成長が恐ろしいぜ。\n\n「そうだ。蜘蛛さんも一緒にケーキ食べます？　ヒヨリのために作ったんですけど、ワンホールはデカいし」\n\n「ん゛っ……私は遠慮するよ……二人だけで食べてね……」",
+      "vi_text": "Hai người trao đổi vài câu, tạo nên bầu không khí êm ấm.\n\nỒ? Sao tự dưng bầu không khí lại nhẹ nhàng êm dịu thế này. Hóa ra Tri Chu Phù Thủy và Hiyori thân nhau thật à?\n\nĐến tôi cũng bắt đầu nhận ra được những nét tinh tế thế này rồi. Tự thấy tốc độ phát triển kỹ năng giao tiếp của bản thân đáng sợ thật đấy.\n\n\"Đúng rồi. Nhện-san cũng ăn bánh chung nhé? Tôi làm cho Hiyori, nhưng nguyên một ổ thế này thì to quá.\"\n\n\"Khụ... tôi xin phép kiếu... hai người ăn riêng với nhau đi...\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「あー、そっか肉食か」\n\n蜘蛛さんは一瞬ヒヨリの方を見て、奥ゆかしく遠慮した。残念だ。今度は蜘蛛さんも一緒に食べられるケーキを作ろう。ミートケーキ？　いやミートパイかな。\n\nヒヨリと一緒にチョコムースケーキを食べていると、話題は蘇生魔法になった。\n\n俺はまさにこの河原のこの場所で死に、この場所で生き返ったのだ。なんとなーく復活の呪文は聞き覚えているのだが、結局どういう魔法だったのだろう？　入間みたいに魔法解除魔法喰らうと即死する疑似復活とかではないんだよな？\n\n今更過ぎる不安を覚えて聞くと、ヒヨリはホールケーキをフォークで切り崩しながら「大丈夫だ」と太鼓判を押してくれた。",
+      "vi_text": "\"À, đúng rồi, cô ăn thịt mà nhỉ.\"\n\nNhện-san liếc nhìn về phía Hiyori một thoáng rồi khéo léo từ chối. Tiếc thật. Lần tới tôi sẽ làm một chiếc bánh mà Nhện-san cũng ăn chung được. Bánh kem thịt à? Không, chắc là bánh nhân thịt nhỉ.\n\nTrong lúc tôi cùng Hiyori ăn bánh mousse sô-cô-la, câu chuyện chuyển sang chủ đề ma pháp hồi sinh.\n\nTôi đã chết ngay tại chính bờ sông này, và cũng sống lại ngay tại đây. Tuy tôi có nhớ mang máng câu thần chú hồi sinh, nhưng rốt cuộc đó là loại ma pháp gì vậy? Không phải kiểu hồi sinh giả tạo như Iruma, mà trúng ma pháp giải trừ ma pháp là chết ngay lập tức đấy chứ?\n\nChợt thấy bất an dù hơi muộn màng nên tôi hỏi thử, Hiyori vừa dùng nĩa cắt ổ bánh vừa khẳng định chắc nịch là \"Không sao đâu\"."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「大利は完全に蘇生している。治癒魔法が通るし、魔法解除魔法を受けても何も起きない。蘇生魔法の使い手は同じ相手を二度蘇生した事があると言っていたが、それも問題無かったそうだ」\n\n「ほう。じゃ、死にたい放題なのか」\n\n「…………。大利が自分の死をあまり重要視していないのは知っている。だが、私や蜘蛛の魔女もそうだとは思うな」\n\n「え。それは、ごめん？」\n\n「気を付けろ。あと、蘇生魔法にも制約はある」",
+      "vi_text": "\"Oori đã được hồi sinh hoàn toàn. Ma pháp trị liệu vẫn có tác dụng, và dù có trúng ma pháp giải trừ ma pháp cũng không có chuyện gì xảy ra. Người sử dụng ma pháp hồi sinh từng nói cô ấy đã hồi sinh cùng một người hai lần, và cũng không có vấn đề gì cả.\"\n\n\"Ồ. Vậy là muốn chết bao nhiêu lần cũng được à.\"\n\n\"...... Tôi biết Oori không mấy xem trọng cái chết của bản thân. Nhưng đừng nghĩ tôi hay Tri Chu Phù Thủy cũng vậy.\"\n\n\"Ủa. Chuyện đó thì, cho tôi xin lỗi?\"\n\n\"Cẩn thận đấy. Với lại, ma pháp hồi sinh cũng có hạn chế.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "話によれば、蘇生魔法はまず魔力消費がデカい。\n\nが、超越者であれば賄える。\n\n問題は追加コストにあった。\n\n吸血の自己強化魔法は、魔力の他に血を追加コストとして消費する。\n\nさざれ石のゴーレム魔法の追加コストはグレムリンだ。",
+      "vi_text": "Theo lời kể, trước hết ma pháp hồi sinh tiêu tốn lượng ma lực rất lớn.\n\nNhưng nếu là người siêu việt thì vẫn đáp ứng được.\n\nVấn đề nằm ở chi phí bổ sung.\n\nMa pháp tự cường hóa của Hấp Huyết ngoài ma lực ra còn tiêu hao máu làm chi phí bổ sung.\n\nChi phí bổ sung cho ma pháp Golem của Tế Thạch là Gremlin."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "そして蘇生魔法の追加コストは幽霊グレムリンだった。\n\nだいたい乙類最上位から甲類ぐらいの幽霊系魔物を除霊魔法で倒す事によって得られる、大粒の幽霊グレムリン。それを消費して初めて、蘇生魔法は効果を発揮する。\n\n木端幽霊の小粒幽霊グレムリンでは、魔力が十分に高まりきらず不発してしまうのだとか。\n\n通常のグレムリンは魔獣を利用した肥育・量産法が確立しているのだが、幽霊系の魔物は調教も養殖もできていない。入手は自然発生天然モノに限られ、しかも大粒でなければ意味がない。\n\n俺の蘇生には少なからぬコストがかかっていたのだ。",
+      "vi_text": "Và chi phí bổ sung cho ma pháp hồi sinh là Gremlin hồn ma.\n\nMột viên Gremlin hồn ma cỡ lớn thu được khi dùng ma pháp trừ tà tiêu diệt ma vật hệ hồn ma cỡ từ nhóm đầu hạng Ất đến hạng Giáp. Chỉ khi tiêu hao thứ đó, ma pháp hồi sinh mới phát huy hiệu quả.\n\nNghe nói nếu dùng Gremlin hồn ma cỡ nhỏ từ mấy con ma vặt thì ma lực sẽ không dâng lên đủ mức cần thiết và ma pháp không kích hoạt được.\n\nVới Gremlin thông thường, người ta đã thiết lập được phương pháp vỗ béo và sản xuất hàng loạt bằng ma thú, nhưng ma vật hệ hồn ma thì không thể thuần hóa hay nuôi trồng được. Chỉ có thể kiếm từ hàng tự nhiên phát sinh ngẫu nhiên, hơn nữa nếu không phải loại cỡ lớn thì cũng vô nghĩa.\n\nViệc hồi sinh tôi đã tốn một cái giá không hề nhỏ."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "す、すまん。気軽に死に放題じゃん！　とか言って。蘇生ってお高いんですね。\n\n「じゃあ、蘇生魔法を習う時に対価払うの約束したってのは幽霊グレムリンを納品しますって話なのか。なるほど」\n\n「あー……いや……」\n\n以前聞いた話が腑に落ち納得したのだが、ヒヨリは言葉を濁した。\n\nあれっ。違う？　そうじゃないんですか？",
+      "vi_text": "X-Xin lỗi. Vậy mà tôi lại nói kiểu chết thoải mái luôn chứ. Hóa ra hồi sinh đắt đỏ thật đấy.\n\n\"Vậy chuyện cô hứa trả công lúc học ma pháp hồi sinh chính là giao nộp Gremlin hồn ma à. Ra thế.\"\n\n\"À... không...\"\n\nDù câu chuyện từng nghe trước đây đã khớp lại rất hợp lý, Hiyori lại nói lảng đi.\n\nỦa. Không phải à? Không phải chuyện đó sao?"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "ヒヨリはしばらく視線を彷徨わせていたが、やがて観念したように言った。\n\n「蘇生魔法の使い手はルーシ王国の魔女だ。蘇生魔法を習う対価として、私はクォデネンツの調査を約束した」\n\n「何がなんて？」\n\n「ルーシ王国は旧ロシア領の国だね。かなり閉鎖的な内陸国。人口は60万人とかだったかな……クォデネンツは私も初耳……」\n\n物知り蜘蛛さんが補足してくれるが、その蜘蛛さんでも知らない言葉が混ざっているようだ。じゃ、分かんねぇよ。",
+      "vi_text": "Hiyori đảo mắt nhìn quanh một lúc rồi cuối cùng cũng buông xuôi mà nói ra.\n\n\"Người sử dụng ma pháp hồi sinh là một phù thủy của Vương quốc Rus. Để đổi lấy việc học ma pháp hồi sinh, tôi đã hứa sẽ điều tra Quodenents.\"\n\n\"Cái gì cơ?\"\n\n\"Vương quốc Rus là một quốc gia thuộc lãnh thổ Nga cũ đấy. Là nước nội lục khá khép kín. Dân số hình như khoảng 600.000 người thì phải... Còn Quodenents thì tôi cũng mới nghe lần đầu...\"\n\nNhện-san hiểu biết rộng bổ sung thông tin giúp, nhưng ngay cả cô ấy cũng thấy lẫn một từ mình chưa từng biết. Vậy thì chịu rồi."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "ヒヨリ！　説明！\n\n俺と蜘蛛の魔女が目で続きを促すと、ヒヨリは後ろめたそうに渋々話した。\n\n「今から話す内容はあまり言いふらすなよ？\n\nルーシ王国にはクォデネンツと呼ばれるアーティファクトがある。王国は、グレムリン災害以降クォデネンツを中心にして栄えた。\n\nクォデネンツは現地語で『魔剣』のような意味の言葉なんだが、私が見た限りではむしろ槍か杖のように感じたな。クォデネンツはシャンタク座流星群が降り注いだあの夜に空から降ってきて、ロシアの大地に突き刺さった。",
+      "vi_text": "Hiyori! Giải thích đi!\n\nKhi tôi và Tri Chu Phù Thủy cùng nhìn cô ấy thúc giục kể tiếp, Hiyori có vẻ chột dạ, miễn cưỡng lên tiếng.\n\n\"Chuyện tôi sắp nói đây đừng có đi rêu rao lung tung đấy?\n\nỞ Vương quốc Rus có một tạo tác được gọi là Quodenents. Vương quốc đó đã phát triển thịnh vượng xoay quanh Quodenents kể từ sau thảm họa Gremlin.\n\nQuodenents trong ngôn ngữ bản địa có nghĩa giống như 'ma kiếm', nhưng theo những gì tôi tận mắt thấy thì nó giống cây thương hoặc cây trượng hơn. Quodenents đã rơi từ trên trời xuống vào đêm Mưa sao băng chòm Shantak trút xuống, rồi cắm sâu xuống vùng đất Nga."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "クォデネンツは周囲半径約10kmに不可知の防衛圏を形成している。この防衛圏内に侵入した魔物や魔人は塵になる。魔法的死だ。例外は無い。対空迎撃もする。\n\n超越者は通れるから、防衛圏内には人間と超越者しかいない。魔物が侵入せず、内部で発生する事もない、安全地帯だ」\n\n「すっげ。ヤバくね？　オクタメテオライトの上位互換じゃん」\n\n推論に過ぎないが、オクタメテオライトも御健在であらせられた時は奥多摩に魔物防御結界みたいなやつを張ってくれていたらしい。丙類程度の雑魚魔物は素通しだったし、火蜥蜴やフヨウもスルーだったから、謎基準の割とユルい防衛圏だった。\n\nそれでも、そのおかげで俺はグレムリン災害初期に当然襲ってくるはずだった強力な魔物に襲われず生き残る事ができている。",
+      "vi_text": "Quodenents tạo ra một vùng phòng vệ không thể nhận biết trong bán kính khoảng 10 km xung quanh. Mọi ma vật hay ma nhân xâm nhập vào vùng phòng vệ này đều hóa thành tro bụi. Đó là cái chết ma pháp. Không có ngoại lệ. Nó còn bắn hạ cả mục tiêu trên không nữa.\n\nNgười siêu việt thì đi qua được, nên bên trong vùng phòng vệ chỉ có con người và người siêu việt. Đây là vùng an toàn mà ma vật không thể xâm nhập, cũng không thể tự sinh ra bên trong.\"\n\n\"Ghê thế. Đáng sợ thật đấy chứ? Không phải là bản nâng cấp toàn diện của Oktameteorite sao.\"\n\nDù chỉ là suy đoán, nhưng hồi Oktameteorite còn nguyên vẹn, hình như nó cũng dựng một thứ giống như kết giới phòng chống ma vật ở Okutama. Mấy con ma vật tép riu cỡ hạng Bính thì lọt qua cái một, kỳ giông lửa hay Fuyou cũng được cho qua tuốt, nên đó là một vùng phòng vệ khá lỏng lẻo theo tiêu chuẩn bí ẩn nào đó.\n\nDù vậy, nhờ có nó mà hồi đầu thảm họa Gremlin tôi đã không bị đám ma vật mạnh mẽ lẽ ra chắc chắn sẽ kéo tới tấn công và giữ được mạng sống."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "クォデネンツはオクタメテオライトより更に厳しく強力に魔物を弾き出している。強い。\n\n「そうだな。防衛範囲はオクタメテオライトと同程度のようだが、上位互換と考えて良い。クォデネンツの存在は国家機密だ。私もルーシ王国の危機を救ってようやく存在を明かされたぐらいだ。\n\nその国家機密であり、国家の根幹でもあるクォデネンツに数年前から異変が起きている。\n\nクォデネンツは極めて高度な魔法技術の結晶だ。尋常の手段では解析できない。そこで、私は蘇生魔法を習う代わりに魔王グレムリンを解析してのけた稀代の職人0933をルーシ王国に連れて行き、異変の原因を突き止めさせると約束した」\n\nヒヨリは言葉を結び。沈黙した。",
+      "vi_text": "Quodenents còn ngăn chặn ma vật một cách nghiêm ngặt và mạnh mẽ hơn Oktameteorite nữa. Mạnh thật.\n\n\"Đúng vậy. Phạm vi phòng vệ có vẻ tương đương Oktameteorite, nhưng có thể xem nó là bản nâng cấp toàn diện. Sự tồn tại của Quodenents là bí mật quốc gia. Ngay cả tôi cũng phải sau khi cứu Vương quốc Rus khỏi nguy nan mới được tiết lộ sự tồn tại của nó.\n\nTrên món bảo vật vừa là bí mật quốc gia vừa là nền tảng của đất nước ấy, từ vài năm trước đã bắt đầu xảy ra sự bất thường.\n\nQuodenents là kết tinh của công nghệ ma pháp cực kỳ cao cấp. Không thể phân tích bằng những phương pháp thông thường được. Thế nên, để đổi lấy việc học ma pháp hồi sinh, tôi đã hứa sẽ đưa 0933, người thợ thủ công hiếm có từng phân tích được Gremlin Ma Vương, đến Vương quốc Rus để tìm ra nguyên nhân của sự bất thường này.\"\n\nHiyori kết thúc lời nói. Rồi im lặng."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "俺と蜘蛛の魔女も黙り込む。\n\nえーと？\n\n話をまとめると、そのルーシ王国とやらに、オクタメテオライトと魔王グレムリンを合体させたような、ヤバいアーティファクトがあると。\n\nで、俺は生き返らせてもらったお礼にそれを解析しなければならん、と。\n\nこういう事で合ってますかね。",
+      "vi_text": "Tôi và Tri Chu Phù Thủy cũng nín thinh theo.\n\nỜm?\n\nTóm lại là ở cái nơi gọi là Vương quốc Rus đó có một tạo tác cực kỳ ghê gớm như thể kết hợp giữa Oktameteorite và Gremlin Ma Vương lại vậy.\n\nVà để trả ơn việc được cho sống lại, tôi phải đi phân tích thứ đó.\n\nHiểu thế này có đúng không nhỉ."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "俺は挙手して質問した。\n\n「クォデネンツを奥多摩に持ってきてもらう事はできんのか？　それが一番楽なんだけど」\n\n魔王グレムリンだってお取り寄せして解析したんだからさ。\n\nクォデネンツくんもお取り寄せしたい。かなり興味をそそられるし。\n\n俺の質問、というか頼みに、ヒヨリは首を横に振った。",
+      "vi_text": "Tôi giơ tay lên đặt câu hỏi.\n\n\"Không nhờ họ mang Quodenents tới Okutama được à? Thế là khỏe nhất đấy.\"\n\nNgay cả Gremlin Ma Vương còn đặt chuyển về để phân tích được mà.\n\nTôi cũng muốn đặt ship bé Quodenents về đây. Nghe kích thích trí tò mò lắm luôn.\n\nTrước câu hỏi, hay đúng hơn là lời đề nghị của tôi, Hiyori lắc đầu."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "「無理だ。国家機密だぞ？　そもそも動かそうとしても動かせないし、動かせたとしても、クォデネンツに護られている60万の民までは動かせない」\n\n「あー……」\n\n確かに。クォデネンツを奥多摩に郵送できてしまった場合、ルーシ王国の護りがガバガバになって死ぬのか。そりゃダメだな。\n\n俺が納得する横で、蜘蛛の魔女も前脚で挙手して質問した。\n\n「こんなにのんびりしてて大丈夫なの……？　異変起きてるんでしょ？　急いでルーシ王国に行かなきゃいけないんじゃ……」",
+      "vi_text": "\"Không thể đâu. Đó là bí mật quốc gia đấy? Vốn dĩ có muốn di chuyển cũng không nhúc nhích được, mà kể cả có dời đi được thì cũng không thể dời cả 60 vạn người dân đang được Quodenents bảo hộ đi theo.\"\n\n\"À...\"\n\nĐúng thật. Nếu gửi bưu kiện Quodenents sang Okutama được thì lớp phòng hộ của Vương quốc Rus hở toang hoác rồi dân chết hết mất. Thế thì không được rồi.\n\nBên cạnh tôi đang gật gù thông suốt, Tri Chu Phù Thủy cũng giơ chân trước lên hỏi.\n\n\"Thong thả thế này có ổn không vậy...? Đang có chuyện bất thường xảy ra mà? Không phải phải mau chóng tới Vương quốc Rus sao...\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "「80年間死んでいた人間の蘇生は前例が無い。蘇生後の静養と、0933の説得のため、という名目で三年間の猶予を取り付けている。\n\n異変は昨日今日始まったものではない。原因が分からないし、異変を放置すると何が起きるか不明だが、一ヵ月二ヵ月待たせてどうにかなるほど事態の進行は速くないんだ」\n\n「なるほど……」\n\n蜘蛛の魔女も頷き納得した。\n\nふむ。",
+      "vi_text": "\"Việc hồi sinh một người đã chết suốt 80 năm là chuyện chưa từng có tiền lệ. Với lý do để 0933 tĩnh dưỡng sau khi hồi sinh và để thuyết phục anh ấy, tôi đã xin gia hạn được ba năm.\n\nSự bất thường đó không phải mới bắt đầu ngày một ngày hai. Tuy chưa rõ nguyên nhân và cũng không biết nếu bỏ mặc thì chuyện gì sẽ xảy ra, nhưng tình hình không tiến triển nhanh đến mức chỉ chờ một hai tháng là có biến cố ngay đâu.\"\n\n\"Ra vậy...\"\n\nTri Chu Phù Thủy cũng gật đầu hiểu ra.\n\nHừm."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "クォデネンツは聞いた感じだいぶ面白そうだし、高度な魔法技術の結晶だというなら、魔王グレムリンのようにリバースエンジニアリングによって得られる技術もデカいだろう。是非、調べに行きたい。\n\n幸い急ぐ必要は無いという話だし、東京でしばらくのんびりして、東京で得られる物を得られるだけ得てから改めてヒヨリに誰にも会わずルーシ王国まで遠征する方法を考えてもらえば良さそうだ。\n\n「オッケー。まだしばらく東京にいるけど、やる事やりたい事済ませたらルーシ王国行こうぜ」\n\n「いいのか？　私はてっきり大利は奥多摩を離れたくないのかと……」\n\n「ただの旅行なんだろ？　永遠に帰って来れないわけじゃないんなら気にしない」",
+      "vi_text": "Nghe kể thì Quodenents có vẻ thú vị đấy, và nếu nó là kết tinh của công nghệ ma pháp cao cấp thì công nghệ thu được từ kỹ thuật đảo ngược giống như với Gremlin Ma Vương chắc chắn cũng rất lớn. Nhất định tôi phải sang xem thử.\n\nMay là nghe nói không cần phải vội, nên tôi có thể thảnh thơi ở Tokyo một thời gian, thu thập hết những gì có thể lấy được ở Tokyo, rồi sau đó mới nhờ Hiyori nghĩ cách di chuyển sang Vương quốc Rus mà không phải gặp ai thì có vẻ ổn đấy.\n\n\"OK. Tôi vẫn ở Tokyo thêm một thời gian nữa, nhưng giải quyết xong hết những việc cần làm và muốn làm rồi thì đi Vương quốc Rus thôi.\"\n\n\"Được thật chứ? Tôi cứ tưởng Oori không muốn rời khỏi Okutama...\"\n\n\"Chỉ là đi du lịch thôi mà? Không phải đi luôn không về được thì tôi không ngại đâu.\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "俺の答えにヒヨリは安心した様子だった。\n\n俺は引きこもり生活しがちだけど、外出だってできるからな？\n\n散歩するし、外で畑仕事するし、山に入ったり釣りをしたりもする。\n\nそもそも地元愛知から奥多摩に単身上京引っ越しするぐらいには土地移動に忌避感はない。国外旅行も全然ＯＫです。ヒヨリがなるべく人に会わないようにエスコートしてくれれば。\n\n「で、そのクォデネンツってどんなヤツ？　魔剣だの杖だの槍だの言ってたけど。高度な魔法技術の結晶なんだろ？」",
+      "vi_text": "Nghe câu trả lời của tôi, Hiyori trông có vẻ yên tâm hẳn.\n\nTôi hay sống kiểu ru rú trong nhà thật đấy, nhưng đi ra ngoài thì tôi vẫn đi được mà?\n\nTôi vẫn đi dạo, ra ngoài làm vườn, rồi còn vào núi hay đi câu cá nữa mà.\n\nVốn dĩ từ quê nhà Aichi tôi còn một thân một mình chuyển lên Okutama sống được cơ mà, nên không có cảm giác ngại chuyện đi lại giữa các vùng đất đâu. Du lịch nước ngoài cũng hoàn toàn OK. Miễn là Hiyori dẫn đường giúp tôi hạn chế gặp người lạ hết mức có thể.\n\n\"Thế rốt cuộc cái món Quodenents đó trông như thế nào? Cô lúc thì bảo ma kiếm, lúc lại bảo trượng hay thương. Nó là kết tinh của công nghệ ma pháp cao cấp mà nhỉ?\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "興味本位で聞くと、ヒヨリは思い出し思い出し答えた。\n\n「杖で例えると、コアと柄の上半分が地上に突き出して、下半分が地面に突き刺さり根を生やしているような感じだな。現地の学者曰く、コアの形状は……なんだったかな？　そうだ。正二十四胞体だそうだ」\n\n「ワッツ？　正二十四胞体？　マジで言ってんの！？」\n\nとんでもない単語を聞き、俺はぶったまげてのけぞった。\n\nそれ四次元幾何学構造じゃねーかァ！！！！！！",
+      "vi_text": "Hỏi vì tò mò, Hiyori vừa nhớ lại vừa trả lời.\n\n\"Nếu ví với cây trượng thì phần lõi và nửa trên của cán nhô lên trên mặt đất, còn nửa dưới thì cắm xuống đất như mọc rễ vậy. Theo lời các học giả bản địa, hình dạng của phần lõi là... gì nhỉ? Đúng rồi. Nghe bảo là khối 24-cell.\"\n\n\"Cái gì cơ? Khối 24-cell? Cô nói thật đấy à!?\"\n\nNghe thấy cái từ động trời ấy, tôi sững sờ đến mức ngả ngửa ra sau.\n\nĐÓ LÀ CẤU TRÚC HÌNH HỌC BỐN CHIỀU CƠ MÀ!!"
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "おいっ！　どうなってんだよ！\n\n四次元構造！？\n\n魔王グレムリンは三次元構造ですけど！？\n\nクォデネンツは魔王グレムリンより次元が上って事！？　文字通り！\n\n「ヤバ過ぎる。解析できるか自信無くなってきた」",
+      "vi_text": "Này! Chuyện quái gì thế này!\n\nCấu trúc bốn chiều á!?\n\nGremlin Ma Vương mới chỉ là cấu trúc ba chiều thôi đấy!?\n\nChẳng lẽ Quodenents ở đẳng cấp vượt trên cả Gremlin Ma Vương luôn sao!? Theo đúng nghĩa chiều không gian ấy!\n\n\"Đáng sợ quá. Tôi bắt đầu mất tự tin không biết có phân tích được không rồi đây.\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "「そ、そんなになのか？　しかし大利が解析できないなら他の誰にもできないだろう」\n\n「いやそんな事は……あるな？　じゃあ俺がやるしかないか」\n\n魔王グレムリンこそ魔法技術の極みだとばかり思っていたが、上には上がいるものだ。\n\nルーシ王国行きが俄然楽しみになってきた。\n\nしかしまずは足場固め。クォデネンツが魔王グレムリンの上位技術ならば、せめて魔王グレムリンの分解を完了させなければクォデネンツには手も足も出なさそうだ。",
+      "vi_text": "\"Đ-Đến mức đó cơ à? Nhưng nếu Oori mà không phân tích được thì trên đời này chắc không ai làm được đâu.\"\n\n\"Không, chuyện đó... cũng đúng nhỉ? Vậy thì chỉ còn cách tôi ra tay thôi.\"\n\nTôi từng nghĩ Gremlin Ma Vương chính là đỉnh cao của công nghệ ma pháp rồi, nhưng đúng là núi cao còn có núi cao hơn.\n\nTự dưng tôi lại thấy háo hức với chuyến đi Vương quốc Rus hẳn lên.\n\nNhưng trước tiên phải củng cố nền tảng đã. Nếu Quodenents là công nghệ cấp cao hơn Gremlin Ma Vương, thì ít nhất tôi phải hoàn tất việc tháo rời Gremlin Ma Vương đã, bằng không e là không làm ăn được gì với Quodenents mất."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291
+      ],
+      "jp_text": "いやはや、世界は広い。\n\nなんか0933の超技術にビビっているという世の職人や技術者、学者の気持ちが分かった気がする。こんな感覚なんだな。\n\nでもビビらされたのには腹立つから、山上氏をイジってスッキリしよう。\n\n新作の幾何学立体グレムリン、シェルピンスキー二十面体を山上氏に送りつけちゃうぜ。前回の正十二面体フラクタル５個ですら腰抜かして立てなくなったって話だから、今度は失神を狙いたい。\n\nクォデネンツが俺をビビらせ、俺は山上氏をビビらせる。完璧な流れだな。ヨシ！",
+      "vi_text": "Chà chà, thế giới này rộng lớn thật.\n\nTự nhiên tôi thấy mình phần nào hiểu được cảm giác của giới thợ thủ công, kỹ sư và học giả trên thế giới khi họ phát khiếp trước siêu công nghệ của 0933 rồi đấy. Hóa ra cảm giác là như thế này à.\n\nNhưng bị dọa cho phát khiếp thế này làm tôi thấy bực mình rồi, phải trêu cậu Yamagami một chút cho hả giận mới được.\n\nTôi sẽ gửi tặng cậu Yamagami mẫu Gremlin khối hình học mới, nhị thập diện Sierpinski. Nghe bảo lần trước chỉ mới 5 cái fractal thập nhị diện đều thôi mà cậu ta đã bủn rủn chân tay không đứng dậy được rồi, lần này tôi muốn nhắm tới mục tiêu làm cậu ta ngất xỉu luôn.\n\nQuodenents dọa tôi hết hồn, còn tôi thì dọa cậu Yamagami hết hồn. Một vòng tuần hoàn hoàn hảo. Tuyệt!"
+    }
+  ]
+}

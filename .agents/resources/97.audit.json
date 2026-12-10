@@ -1,0 +1,64 @@
+{
+  "agent": "novel-editor",
+  "chapter": 97,
+  "aligned_sha256": "0e158c23dcddacb56a8dc589252c90357fc3bf643df44b3539e3a7b42e1b70d6",
+  "summary": "Bản dịch Chương 97 bám sát nguyên tác, giọng tự sự hài hước của Oori và lời giải thích mạch lạc, sạch lỗi cơ học. Chỉ cần chỉnh vài chỗ nhỏ về cách gọi Nhện-san nhất quán, sửa một lỗi hiểu nhầm ý nhờ vả, bỏ chữ tự thêm và làm rõ chủ ngữ/quan hệ vế câu ở hai câu trần thuật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 41,
+      "current_text": "Từ nhà tôi ra bờ sông chỗ Hiyori đang tập chỉ mất khoảng ba phút đi bộ, nhưng vừa bước ra khỏi nhà, tôi đã bắt gặp một bé nhện to đùng đang nấp nửa thân mình trong bụi rậm và bất giác mỉm cười.",
+      "proposed_text": "Từ nhà tôi ra bờ sông chỗ Hiyori đang tập chỉ mất khoảng ba phút đi bộ, nhưng vừa bước ra khỏi nhà, tôi đã bắt gặp Nhện-san to đùng đang nấp nửa thân mình trong bụi rậm và bất giác mỉm cười.",
+      "reason": "Gốc JP là \"でっけぇ蜘蛛さん\" (cách Oori gọi thân mật kèm kính ngữ \"-san\" như các đoạn khác trong chương là \"Nhện-san\"); dịch thành \"một bé nhện to đùng\" làm lệch sắc thái và thiếu nhất quán với cách gọi \"Nhện-san\" xuyên suốt chương.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 2,
+      "line_approx": 53,
+      "current_text": "\"Trong lúc tôi chết hình như đã làm phiền cô nhiều thứ, cảm ơn cô nhé. Bây giờ tôi đang đi mang bánh cho Hiyori đây. Cô đi cùng không?\"",
+      "proposed_text": "\"Trong lúc tôi chết hình như cô đã giúp tôi nhiều thứ, cảm ơn cô nhé. Bây giờ tôi đang đi mang bánh cho Hiyori đây. Cô đi cùng không?\"",
+      "reason": "Gốc JP \"死んでる間色々してもらったみたいで\" mang nghĩa \"hình như cô đã làm giúp nhiều việc trong lúc tôi chết\", không phải \"làm phiền cô nhiều thứ\". Sửa lại để đúng nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 59,
+      "current_text": "Tôi chỉ hỏi một cách bình thường thôi, thế mà Tri Chu Phù Thủy-san lại bắt đầu rơm rớm rồi rơi từng giọt nước mắt từ bảy con mắt kép.",
+      "proposed_text": "Tôi chỉ hỏi một cách bình thường thôi, thế mà Tri Chu Phù Thủy-san lại bắt đầu rơi từng giọt nước mắt từ bảy con mắt kép.",
+      "reason": "Gốc JP là \"ポロポロと涙を流し始めた\" (bắt đầu rơi từng giọt nước mắt); lược bỏ cụm \"rơm rớm rồi\" tự thêm vào không có trong nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 81,
+      "current_text": "Tri Chu Phù Thủy khóc một lúc rồi cuối cùng cũng thôi, trông nhẹ nhõm hẳn. Khi tôi hỏi lại, cô ấy nói sẽ đi cùng để cổ vũ Hiyori, thế là tôi được cô ấy cho ngồi lên lưng rồi đi xuống bờ sông. Bé nhện to lớn hơn nên mấy cái gai lớn trên lưng cũng to theo, làm chỗ tựa lưng rất vững tâm.",
+      "proposed_text": "Tri Chu Phù Thủy khóc một lúc rồi cuối cùng cũng thôi, trông nhẹ nhõm hẳn. Khi tôi hỏi lại, cô ấy nói sẽ đi cùng để cổ vũ Hiyori, thế là tôi được cô ấy cho ngồi lên lưng rồi đi xuống bờ sông. Nhện-san to hơn nên mấy cái gai lớn trên lưng cũng to theo, làm chỗ tựa lưng rất vững tâm.",
+      "reason": "Gốc JP là \"デッカくなった蜘蛛さん\"; đổi \"Bé nhện to lớn hơn\" thành \"Nhện-san to hơn\" để đúng cách gọi kèm kính ngữ \"-san\" của nguyên tác và thống nhất với các đoạn khác trong chương.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 181,
+      "current_text": "Dù vậy, nhờ có nó mà hồi đầu thảm họa Gremlin tôi đã không bị đám ma vật mạnh mẽ lẽ ra chắc chắn sẽ kéo tới tấn công và giữ được mạng sống.",
+      "proposed_text": "Dù vậy, nhờ có nó mà hồi đầu thảm họa Gremlin, tôi đã không bị đám ma vật mạnh lẽ ra chắc chắn sẽ kéo tới tấn công, nên mới giữ được mạng sống.",
+      "reason": "Tách vế kết quả \"giữ được mạng sống\" khỏi phạm vi phủ định \"không bị ... và giữ được mạng sống\" bằng dấu phẩy và từ nối \"nên mới\" để làm rõ quan hệ nhân quả với vế trước, đồng thời gọn từ \"mạnh mẽ\" thành \"mạnh\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 6,
+      "line_approx": 187,
+      "current_text": "Trên món bảo vật vừa là bí mật quốc gia vừa là nền tảng của đất nước ấy, từ vài năm trước đã bắt đầu xảy ra sự bất thường.",
+      "proposed_text": "Ở Quodenents, thứ vừa là bí mật quốc gia vừa là nền tảng của đất nước ấy, từ vài năm trước đã bắt đầu xảy ra bất thường.",
+      "reason": "Gốc JP chỉ gọi trực tiếp tên \"クォデネンツ\" chứ không dùng từ \"món bảo vật\"; trả về đúng danh từ gốc và bỏ \"sự\" thừa để gọn câu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 253,
+      "current_text": "Hỏi vì tò mò, Hiyori vừa nhớ lại vừa trả lời.",
+      "proposed_text": "Khi tôi hỏi vì tò mò, Hiyori vừa nhớ lại vừa trả lời.",
+      "reason": "Nêu rõ chủ ngữ \"tôi\" cho vế đầu (\"興味本位で聞くと\") để tránh hiểu nhầm thành Hiyori là người hỏi vì tò mò.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    }
+  ]
+}

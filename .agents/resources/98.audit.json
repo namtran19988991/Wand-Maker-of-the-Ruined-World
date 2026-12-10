@@ -1,0 +1,197 @@
+{
+  "agent": "novel-editor",
+  "chapter": 98,
+  "aligned_sha256": "6fa3a0184cd6fe2a31329f8aa8fa9367a66831534e20d4911c6973ea7e0b2e37",
+  "summary": "Đã đối chiếu tiêu đề và toàn bộ 126 đoạn. Bản dịch giữ được nhịp đối thoại và phần giải thích ma pháp. Các đề xuất làm rõ vài quan hệ trong câu và khôi phục sắc thái hoặc nghĩa từ bị lệch.",
+  "proposals": [
+    {
+      "id": 1,
+      "block_id": 0,
+      "line_approx": 1,
+      "current_text": "# Chương 98: Oori bàn tay thần kỳ",
+      "proposed_text": "# Chương 98: Oori với bàn tay thần kỳ",
+      "reason": "Cụm tên riêng và biệt hiệu đứng liền nhau trong tiếng Nhật. Thêm từ nối tiếng Việt để làm rõ bàn tay thần kỳ là đặc điểm của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 2,
+      "block_id": 1,
+      "line_approx": 11,
+      "current_text": "Tri Chu Phù Thủy-san nắm rõ nguyên lý kinh tế đó, cô ấy đem tài sản của tôi đi đầu tư để giữ nguyên giá trị.",
+      "proposed_text": "Tri Chu Phù Thủy-san nắm rõ nguyên lý kinh tế đó và đã đầu tư tài sản của tôi để giữ nguyên giá trị.",
+      "reason": "Hai mệnh đề độc lập hiện nối bằng dấu phẩy rồi lặp lại chủ ngữ. Nối hai việc của cùng một người để câu rõ và giữ đúng mục đích đầu tư.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 3,
+      "block_id": 2,
+      "line_approx": 19,
+      "current_text": "ngọt, dẻo và chắc hạt",
+      "proposed_text": "ngọt, dẻo, ăn cũng chắc bụng",
+      "reason": "食べ応え chỉ cảm giác khi ăn thấy đủ đầy và thỏa mãn, còn 'chắc hạt' mô tả đặc tính của hạt gạo.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 4,
+      "block_id": 2,
+      "line_approx": 21,
+      "current_text": "Ở nhà trọ cao cấp tại Tokyo, hầu như đâu cũng phục vụ cơm nấu từ gạo Okutamai.",
+      "proposed_text": "Ở các nhà trọ cao cấp tại Tokyo, khách thường được phục vụ cơm nấu từ gạo Okutamai.",
+      "reason": "'Ở nhà trọ' và 'hầu như đâu cũng' khiến phạm vi câu vấp. Đại thể của 大抵 là phần lớn các lần khách ở trọ được dọn loại gạo này.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 5,
+      "block_id": 3,
+      "line_approx": 23,
+      "current_text": "Okutama vốn nhiều núi, ít ruộng, nên sản lượng khó mà sánh được với các loại gạo cao cấp trồng đại trà trên những đồng bằng rộng lớn. Bởi vậy Okutamai có thể được ưa chuộng trong số các loại gạo cao cấp, nhưng khó mà chiếm lĩnh thị trường.",
+      "proposed_text": "Okutama vốn nhiều núi, ít ruộng, nên khó sản xuất được nhiều như ở những đồng bằng rộng lớn trồng đại trà các loại gạo cao cấp khác. Bởi vậy Okutamai có thể được ưa chuộng trong số các loại gạo cao cấp, nhưng không thể chiếm lĩnh thị trường.",
+      "reason": "Đặt hai lượng sản xuất ở cùng một vế so sánh. 覇権は取れない nói không thể nắm vị trí thống lĩnh thị trường trong tình thế đó.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 6,
+      "block_id": 5,
+      "line_approx": 43,
+      "current_text": "để lãnh địa của chúng không chồng lên nhau.",
+      "proposed_text": "để lãnh địa của chúng không trùng với lãnh địa của Mokutan.",
+      "reason": "Cụm 'của chúng' đang dễ quy về hai đứa vừa lên đường. Vế モクタンが奥多摩に残るので cho thấy cả hai tránh chồng lấn với lãnh địa của Mokutan.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 7,
+      "block_id": 5,
+      "line_approx": 47,
+      "current_text": "đốt than củi",
+      "proposed_text": "làm than củi",
+      "reason": "炭焼き ở đây là công việc đốt gỗ lấy than. 'Đốt than củi' dễ được đọc thành dùng than đã làm xong để nhóm lửa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 8,
+      "block_id": 6,
+      "line_approx": 59,
+      "current_text": "bằng cách rèn luyện. Vậy nên tôi cần lấy Gremlin ra rồi rèn luyện để tăng lượng ma lực tối đa",
+      "proposed_text": "bằng cách rèn luyện ma lực. Vậy nên tôi cần lấy Gremlin ra rồi rèn luyện để tăng lượng ma lực tối đa",
+      "reason": "魔力鍛錬 chỉ đích danh luyện ma lực. Nêu đối tượng ở lần đầu để phân biệt với rèn luyện nói chung, lần sau tiếp nối cùng hoạt động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 9,
+      "block_id": 7,
+      "line_approx": 65,
+      "current_text": "nên công dụng cũng không đến mức vô lý.",
+      "proposed_text": "nên khả năng của ma pháp này cũng không đến mức phi lý.",
+      "reason": "性能 chỉ khả năng thực hiện của ma pháp trong các giới hạn vừa nêu. 'Công dụng' lại chỉ việc người ta có thể dùng ma pháp vào mục đích nào.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 10,
+      "block_id": 8,
+      "line_approx": 73,
+      "current_text": "Tôi khéo tay nên ngay cả khi không dùng ma pháp dịch chuyển, tôi vẫn gia công tốt hơn khi dùng nó.",
+      "proposed_text": "Tôi khéo tay nên có thể gia công chính xác hơn cả ma pháp dịch chuyển mà không cần dùng đến nó.",
+      "reason": "転移魔法以上 so sánh tay nghề Oori với khả năng của phép. Câu hiện tại dễ được hiểu là hiệu quả giữa hai lần Oori tự làm, một lần dùng phép và một lần bỏ phép.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 11,
+      "block_id": 10,
+      "line_approx": 95,
+      "current_text": "Tôi từ từ đưa tay về phía Mokutan. Con bé chần chừ một thoáng rồi lại dùng cái lưỡi nóng liếm đầu ngón tay tôi như ngày trước.",
+      "proposed_text": "Tôi dè dặt đưa tay về phía Mokutan. Con bé chần chừ một thoáng rồi lại dùng cái lưỡi nóng liếm mấy cái vào đầu ngón tay tôi như ngày trước.",
+      "reason": "そーっと diễn tả động tác thận trọng trong lúc Oori đang chờ phản ứng của Mokutan. ペロペロ cho thấy con bé liếm liên tiếp, dẫn sang chi tiết bàn tay dính nước dãi.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 12,
+      "block_id": 11,
+      "line_approx": 105,
+      "current_text": "vẫn y như hồi còn nhỏ",
+      "proposed_text": "vẫn y như hồi còn là kỳ giông lửa con",
+      "reason": "幼体時代 chỉ giai đoạn Mokutan còn ở dạng con non. Câu đối chiếu dáng người hiện tại với dạng kỳ giông lửa trước kia, nên cần rõ mốc hơn 'hồi còn nhỏ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 13,
+      "block_id": 12,
+      "line_approx": 117,
+      "current_text": "Trông cái hót rác cô ấy đang cầm thì có vẻ cô ấy đang quét dọn giúp tôi, nhưng đã đánh rơi chổi.",
+      "proposed_text": "Thấy Hiyori cầm cái hót rác, tôi đoán cô ấy đang quét dọn giúp tôi, nhưng cô ấy đã đánh rơi chổi.",
+      "reason": "塵取りを持っているところを見ると nêu dấu hiệu mà Oori nhìn thấy để đoán Hiyori đang dọn. Đổi cách mở vế để câu Việt rõ chủ thể nhìn và chủ thể đánh rơi chổi.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 14,
+      "block_id": 13,
+      "line_approx": 125,
+      "current_text": "Ồ, ta quên mất.",
+      "proposed_text": "Ồ, ta xin lỗi, xin lỗi.",
+      "reason": "すまんすまん là lời xin lỗi lặp lại khi Oori bị nhắc. Nguồn không nói anh quên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 15,
+      "block_id": 13,
+      "line_approx": 129,
+      "current_text": "Tôi chỉ đang tận hưởng liệu pháp thú cưng với Mokutan",
+      "proposed_text": "Tôi nghĩ mình chỉ đang tận hưởng liệu pháp thú cưng với Mokutan",
+      "reason": "はず làm rõ đây là cách Oori hiểu hành động của mình. Điểm nhìn chủ quan đó tạo độ vênh với vẻ mặt Hiyori ở vế sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 16,
+      "block_id": 14,
+      "line_approx": 133,
+      "current_text": "cỡ một nữ sinh cấp hai rồi",
+      "proposed_text": "cỡ tuổi nữ sinh cấp hai rồi",
+      "reason": "ぐらい đi với 女子中学生 và 外見的には để ước lượng tuổi qua vẻ ngoài. 'Cỡ một nữ sinh' có thể được hiểu là so kích thước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 17,
+      "block_id": 16,
+      "line_approx": 159,
+      "current_text": "\"Ra là vậy à? Không, có phải vậy đâu.\"",
+      "proposed_text": "\"À, ra vậy? Không, vẫn chưa hiểu.\"",
+      "reason": "なるほどではない là Oori rút lại phản ứng tưởng đã hiểu. Anh chưa bác bỏ việc Hiyori muốn được mát-xa và vẫn xét khả năng đó ở đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 18,
+      "block_id": 19,
+      "line_approx": 185,
+      "current_text": "làm tôi hơi chột dạ",
+      "proposed_text": "làm tôi hơi khựng lại",
+      "reason": "ちょっと引く là hơi khựng hoặc ngại khi bất ngờ thấy khẩu súng. 'Chột dạ' gợi cảm giác lo bị phát hiện việc mình làm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 19,
+      "block_id": 21,
+      "line_approx": 209,
+      "current_text": "Nghe nói cái ghế Hiyori tạo ra bằng Abyss Gold là một cách tái hiện ma pháp Yến Tiệc của Yên Thảo Phù Thủy mà không cần niệm chú, nhưng kém xa bản gốc",
+      "proposed_text": "Nghe nói Hiyori tạo ghế bằng Abyss Gold là tái hiện ma pháp Yến Tiệc của Yên Thảo Phù Thủy theo cách không cần niệm chú và kém xa bản gốc",
+      "reason": "Vế 椅子を出していたのは nói tới việc tạo chiếc ghế. Bản Việt hiện lấy chính cái ghế làm chủ thể của 'một cách tái hiện', khiến vật thể bị hiểu thành phương pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.11"
+    },
+    {
+      "id": 20,
+      "block_id": 24,
+      "line_approx": 241,
+      "current_text": "Hay chỉ riêng Gremlin Ma Vương mới như thế?",
+      "proposed_text": "Hay Gremlin Ma Vương chỉ tình cờ là trường hợp như vậy?",
+      "reason": "たまたま gợi rằng cấu tạo của Gremlin Ma Vương có thể chỉ là trùng hợp. Thêm lại sắc thái ấy để giữ đúng giả thuyết của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 21,
+      "block_id": 25,
+      "line_approx": 247,
+      "current_text": "Bên ngoài trời đã tối hẳn, chắc tôi đã ngồi nghĩ khá lâu. Tôi hỏi Mokutan đang gặm than bánh ở gian đất nện thì biết hình như Hiyori đã tiu nghỉu ra về.",
+      "proposed_text": "Trời bên ngoài đã tối hẳn, tôi nhận ra mình đã ngồi nghĩ khá lâu. Tôi hỏi Mokutan đang gặm than bánh ở gian đất nện. Nghe con bé kể thì Hiyori đã tiu nghỉu ra về.",
+      "reason": "分かる là lúc Oori nhận ra thời gian đã trôi lâu. らしい cho biết chuyện Hiyori ra về đến từ lời Mokutan kể. Nêu nguồn kể để tránh cách nói tự vướng 'biết hình như'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    }
+  ]
+}

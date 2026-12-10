@@ -129,6 +129,10 @@
 | 除霊魔法 | **Ma pháp trừ tà** | Hệ ma pháp | Ma pháp có hiệu quả đặc biệt với ma vật hệ hồn ma, dùng để thu được Gremlin hồn ma giữ nguyên trạng thái vô hình (Chương 95). |
 | 脱影病 (だつえいびょう) / シェイド・シンドローム | **Bệnh mất bóng / Shade Syndrome** | Bệnh truyền nhiễm ma pháp | Bệnh truyền nhiễm lây qua bóng người bùng phát 30 năm trước; khiến bóng có ý chí riêng hút ma lực chủ nhân, có thể gây cái chết ma pháp (Ch 96). |
 | 弱化影 | **Bóng suy yếu** | Chế phẩm phòng bệnh | Mầm bệnh mất bóng đã giảm độc lực, lưu trữ tại bệnh viện các nước để tiêm phòng tạo miễn dịch vĩnh viễn (Ch 96). |
+| 転移魔法 | **Ma pháp dịch chuyển** | Ma pháp | Dịch chuyển tức thời vật vô cơ chưa đến 1 km ngay cả ở cấp cao nhất. Loại cấp thấp dùng để gia công lõi Gremlin nhiều lớp, tiêu tốn 50K ma lực (chương 98). |
+| 魔法減衰力場 | **Trường lực suy giảm ma pháp** | Trường lực | Trường lực hồi phục ma lực của bùa hộ mệnh chuyển thành trường lực này khi tiếp xúc với Hollow Silver. Làm suy giảm uy lực ma pháp trong vùng tác dụng (chương 98). |
+| 魔法減衰空間 | **Vùng suy giảm ma pháp** | Không gian | Vùng tác dụng của trường lực suy giảm ma pháp, sinh ra khi dùng Hollow Silver cùng bùa hộ mệnh (chương 98). |
+| 詠唱魔法封印魔法 | **Ma pháp phong ấn phép niệm chú** | Ma pháp | Kenshi nhắc đến như một khả năng có thể phong ấn phép niệm chú. Cách gọi theo lời kể, chờ xác nhận nếu các chương sau công bố tên chính thức (chương 98). |
 
 ---
 
@@ -239,6 +243,7 @@
 | 治癒スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
 | クォデネンツ | **Quodenents** | Tạo tác (Artifact) | Tạo tác rơi xuống đất Nga trong đêm mưa sao băng chòm Shantak, là quốc cơ mật và nền tảng của Vương quốc Rus; tiếng bản địa mang nghĩa như 'ma kiếm' nhưng dáng giống thương hoặc trượng, lõi hình khối 24-cell (4 chiều), tạo vùng phòng vệ bán kính 10 km tiêu diệt ma vật/ma nhân bằng cái chết ma pháp; đang gặp sự bất thường (Ch 97). |
+| 超越者証明書 | **Thẻ chứng nhận người siêu việt** | Giấy tờ | Vừa là giấy tờ tùy thân, hộ chiếu và thẻ cảnh sát. Thẻ Hollow Silver của Lam Phù Thủy thuộc cấp cao nhất (chương 98). |
 
 ---
 
@@ -267,9 +272,10 @@
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
-| 深淵金 (アビスゴールド) | **Abyss Gold** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
+| 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / kim loại thuận ma lực** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
+| 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp thứ ba; ở chương 98 mới được phát hiện năm ngoái và chưa rõ tính chất. Dùng tên theo ruby, cùng quy ước với Abyss Gold và Hollow Silver. |
 
 ---
 
@@ -504,3 +510,6 @@
 | 甲類魔物異常 | **Sự bất thường của ma vật hạng Giáp** | Biến cố / Hiện tượng | Hiện tượng ma vật hạng Giáp gia tăng sức mạnh và di cư hàng loạt do ảnh hưởng của Gremlin đen trước khi Ma Vương bị tiêu diệt. |
 | グレムリン災害 | **Thảm họa Gremlin** | Sự kiện | Thảm họa toàn cầu do Gremlin gây ra, đánh dấu sự sụp đổ của thế giới cũ; chương 83 nhắc là đã bảy năm. |
 | 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |
+| おくた米 (おくたまい) | **Okutamai** | Đặc sản | Gạo cao cấp của Okutama, trồng trên ruộng bỏ hoang được Fuyou khôi phục. Tên ghép Okuta với mai, âm đọc của chữ gạo (chương 98). |
+| イナバヒメ | **Inabahime** | Đặc sản | Gạo cao cấp của Tohoku, nổi tiếng ngang Okutamai (chương 98). |
+| スパイダーシルク / 蜘蛛糸布 | **Spider Silk / vải tơ nhện** | Đặc sản | Spider Silk là tên gọi vải tơ nhện sản xuất ở Okutama. Cấp 1 do Tri Chu Phù Thủy làm, cấp 2 do nhện hạng Ất làm, cấp 3 dệt từ tơ của nhện hạng Bính (chương 98). |

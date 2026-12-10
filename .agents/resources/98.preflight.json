@@ -1,0 +1,43 @@
+{
+  "chapter": 98,
+  "locked_sentences": [
+    {
+      "jp_start_line": 26,
+      "jp_sentence": "蜘蛛の魔女の尽力により、外部の研究機関と提携し前時代の品種を掛け合わせ改良し奥多摩の風土に最適化されたおくた米は、新米の競り値を毎年更新しているとか。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nhờ Tri Chu Phù Thủy đứng ra hợp tác với các cơ sở nghiên cứu bên ngoài, những giống lúa từ thời trước được lai tạo để cho ra giống Okutamai hợp nhất với thổ nhưỡng và khí hậu Okutama. Nghe nói giá đấu gạo mới mỗi năm lại lập kỷ lục.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài, giữ sắc thái nghe kể ở thông tin về giá đấu."
+    },
+    {
+      "jp_start_line": 74,
+      "jp_sentence": "主に保有魔力最大値がゼロになる事によって起こる魔法的死は、世界からの完全消滅であり、蘇生魔法でも復活できない。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Cái chết ma pháp chủ yếu xảy ra khi lượng ma lực tối đa của một người về 0. Người đó sẽ biến mất hoàn toàn khỏi thế giới, đến ma pháp hồi sinh cũng không cứu được.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách nguyên nhân và hệ quả, giữ phạm vi của từ ‘chủ yếu’ ở nguyên nhân."
+    },
+    {
+      "jp_start_line": 142,
+      "jp_sentence": "遠慮なく顎や髪や脇腹をわしわし撫でまわし可愛がってやると、モクタンは床にゴロンと腹を見せ寝転がりフニャフニャになった。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Tôi tha hồ xoa cằm, vò tóc rồi vuốt hai bên sườn con bé. Mokutan lăn ra sàn, ngửa bụng lên rồi nằm mềm nhũn.",
+      "note": "Giữ thứ tự động tác và phản ứng, dùng từ thông thường cho cử chỉ của thú cưng."
+    },
+    {
+      "jp_start_line": 210,
+      "jp_sentence": "もしかして今まで俺がアニマルビデオだと思って観た数々の動画はアダルトビデオだったとでも言うのか？　どっちもアルファベットだとAVだし。いやいやそんな馬鹿な。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Chẳng lẽ bao nhiêu video tôi vẫn tưởng là video động vật (animal video) từ trước đến nay lại là video người lớn (adult video) à? Viết tắt thì cả hai đều là AV. Không, không, vô lý quá.",
+      "note": "Giữ hai cụm tiếng Anh để người đọc theo được trò đùa với chữ AV."
+    },
+    {
+      "jp_start_line": 314,
+      "jp_sentence": "啜命鉄ライフアイアンはグレムリンの紫電で処理した中間金属を生物に取り込ませ、その生物に魔法的死を与え消滅させる事で作られる。製法がエグい。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Để làm ra Life Iron, người ta cho một sinh vật hấp thụ kim loại trung gian đã qua xử lý bằng tia điện tím của Gremlin. Sau đó, họ khiến sinh vật ấy chết theo kiểu chết ma pháp và biến mất. Cách làm ghê thật.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách bước hấp thụ và hệ quả, giữ câu nhận xét ngắn cuối đoạn."
+    }
+  ]
+}

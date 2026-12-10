@@ -1,0 +1,390 @@
+{
+  "chapter": "98",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "98　ゴッドハンド大利",
+      "vi_text": "# Chương 98: Oori bàn tay thần kỳ"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "奥多摩経済担当大臣、蜘蛛の魔女さんの有能ぶりは全く大したものだった。\n\nなにしろ俺が死んでから、俺の資産は全く減っていない。これは80年の歳月による通貨価値インフレを加味した上での数字だ。\n\n前時代の一万円は、新通貨千円に相当する。しかしインフレが進み、現在は新通貨千円で買えた物が五千円出さないと買えないようになっている。物価は五倍だ。\n\n生前、俺は新通貨で一億円の現金を貯めていた。80年放置していた場合、インフレのせいで実質貯蓄は1/5になる。金というものは使ってこそ価値があり、ただ死蔵していると勝手に価値が下がるのだ。\n\n蜘蛛の魔女さんはその経済原理をキッチリ理解していて、資産運用によって俺の資産価値を維持してくれていた。つまり、現在の俺の資産は現金で五億円ある。物価が五倍になった一方で資産も五倍になったから、相対的に俺の資産価値は変動していない。",
+      "vi_text": "Bộ trưởng phụ trách kinh tế của Okutama, Tri Chu Phù Thủy-san, đúng là rất giỏi.\n\nThật vậy, từ lúc tôi chết đến giờ, tài sản của tôi không hề giảm. Con số đó đã tính cả mức lạm phát tích lũy trong 80 năm.\n\nMười nghìn yên thời trước tương đương với một nghìn yên mới. Nhưng lạm phát tăng dần, thứ từng mua được với một nghìn yên mới thì giờ phải bỏ ra năm nghìn mới mua được. Giá cả đã tăng gấp năm.\n\nLúc còn sống, tôi đã để dành được một trăm triệu yên mới bằng tiền mặt. Nếu để yên suốt 80 năm thì do lạm phát, khoản tiết kiệm thực tế chỉ còn một phần năm. Tiền phải đem ra dùng mới có giá trị, cất một chỗ thì tự nó mất giá.\n\nTri Chu Phù Thủy-san nắm rõ nguyên lý kinh tế đó, cô ấy đem tài sản của tôi đi đầu tư để giữ nguyên giá trị. Tức là hiện tôi có năm trăm triệu yên tiền mặt. Giá cả tăng gấp năm, tài sản cũng tăng gấp năm, nên giá trị tương đối của tài sản tôi vẫn như cũ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "どういう資産運用をしていたのかといえば、具体的には二種類の特産品だ。\n\n俺が死んでいる間、奥多摩には大きく分けて二種類の特産品ができていた。\n\nまず一つはブランド米。\n\n「おくた米まい」という安直なネーミングの高級米は、植物本人フヨウによって奥多摩の廃田を復活させ作られている。甘くモチモチして食べ応えのある「おくた米」は東北の「イナバヒメ」に並ぶ全国屈指の高級米として人気を博している。\n\n蜘蛛の魔女の尽力により、外部の研究機関と提携し前時代の品種を掛け合わせ改良し奥多摩の風土に最適化されたおくた米は、新米の競り値を毎年更新しているとか。東京で高級宿に泊まれば大抵このおくた米が出てくる。",
+      "vi_text": "Cụ thể cô ấy đầu tư vào đâu? Vào hai loại đặc sản.\n\nTrong thời gian tôi chết, Okutama có thêm hai loại đặc sản chính.\n\nTrước hết là gạo có thương hiệu riêng.\n\nLoại gạo cao cấp mang cái tên đặt đại là \"Okutamai\" được trồng trên những thửa ruộng bỏ hoang ở Okutama mà Fuyou, bản thân là một cái cây, đã khôi phục lại. Gạo Okutamai ngọt, dẻo và chắc hạt, được ưa chuộng như một trong những loại gạo cao cấp hàng đầu cả nước, ngang với Inabahime của vùng Tohoku.\n\nNhờ Tri Chu Phù Thủy đứng ra hợp tác với các cơ sở nghiên cứu bên ngoài, những giống lúa từ thời trước được lai tạo để cho ra giống Okutamai phù hợp nhất với thổ nhưỡng và khí hậu Okutama. Nghe nói giá gạo vụ mới tại các phiên đấu giá mỗi năm lại lập kỷ lục. Ở nhà trọ cao cấp tại Tokyo, hầu như đâu cũng phục vụ cơm nấu từ gạo Okutamai."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "唯一の欠点は生産量が少ない事。奥多摩はそもそも山がちで田んぼが少ないから、どうしても広大な平野で大量生産されている他の高級米と比べて生産量が限られる。だからおくた米は高級米として人気者にはなれるが、覇権は取れない。\n\nもう一つは蜘蛛糸布だ。\n\n現代でスパイダーシルクといえば、奥多摩産の蜘蛛糸布を指す。スパイダーシルクには１～３等級まであり、１級は蜘蛛の魔女が作る。２級は蜘蛛の魔女の配下の蜘蛛系魔物の中でも乙類の者が作る。３級は丙類蜘蛛の糸だ。\n\n奥多摩に出没した魔物はフヨウと蜘蛛の魔女、そして蜘蛛の魔女の手下蜘蛛によって駆逐される。魔物の死体を喰らって栄養に変え生産される蜘蛛糸は上質で、軽く汚れにくく頑丈で軽い魔法耐性まである。スパイダーシルクを使った衣類は東京名産の一つだ。\n\n蜘蛛の魔女の尽力により、外部の超一流デザイナーと提携し、高級ブランドを立ち上げ販売されている１級スパイダーシルクのコートシリーズは一着八十万新円は下らない。前時代でいうところのカシミアコートのようなものだろうか？　とにかく高いし、高いだけの価値があると広く認められている。",
+      "vi_text": "Điểm yếu duy nhất là sản lượng thấp. Okutama vốn nhiều núi, ít ruộng, nên sản lượng khó mà sánh được với các loại gạo cao cấp trồng đại trà trên những đồng bằng rộng lớn. Bởi vậy Okutamai có thể được ưa chuộng trong số các loại gạo cao cấp, nhưng khó mà chiếm lĩnh thị trường.\n\nLoại còn lại là vải tơ nhện.\n\nNgày nay, nhắc đến Spider Silk là nói đến vải tơ nhện sản xuất tại Okutama. Spider Silk có ba cấp, từ 1 đến 3. Tri Chu Phù Thủy làm loại cấp 1. Loại cấp 2 do những ma vật hệ nhện hạng Ất dưới quyền cô ấy làm. Loại cấp 3 làm từ tơ của nhện hạng Bính.\n\nFuyou, Tri Chu Phù Thủy và đàn nhện dưới quyền cô ấy quét sạch ma vật xuất hiện ở Okutama. Đàn nhện ăn xác ma vật để lấy chất dinh dưỡng rồi nhả ra tơ chất lượng cao, vừa nhẹ, bền, khó bám bẩn, lại có thể kháng ma pháp ở mức nhẹ. Quần áo may bằng Spider Silk là một trong những mặt hàng nổi tiếng của Tokyo.\n\nNhờ Tri Chu Phù Thủy đứng ra hợp tác với các nhà thiết kế hàng đầu bên ngoài, một thương hiệu cao cấp được lập ra để bán dòng áo khoác Spider Silk cấp 1. Mỗi chiếc có giá ít nhất tám trăm nghìn yên mới. Chắc cũng giống áo khoác cashmere thời trước nhỉ? Dù sao thì giá rất cao, và nhiều người công nhận nó đáng giá đến vậy."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "奥多摩交渉担当大臣、ヒヨリは外征して蘇生魔法を見つけてきてくれた。\n\n奥多摩死亡担当大臣、大利はもちろん死んでいた。\n\n奥多摩防衛担当大臣、フヨウは死んでいる俺を堅守してくれていた。\n\n奥多摩経済担当大臣、蜘蛛の魔女は俺の資産を保全してくれていた。\n\n残るは奥多摩可愛い担当大臣。二匹は転属してしまったので、俺の家にはモクタンだけが残っている。",
+      "vi_text": "Bộ trưởng phụ trách đàm phán của Okutama, Hiyori, đã đi viễn chinh và tìm được ma pháp hồi sinh cho tôi.\n\nBộ trưởng phụ trách việc chết của Okutama, Oori, thì tất nhiên là đã chết.\n\nBộ trưởng phụ trách phòng vệ của Okutama, Fuyou, đã bảo vệ tôi suốt thời gian tôi chết.\n\nBộ trưởng phụ trách kinh tế của Okutama, Tri Chu Phù Thủy, đã giữ gìn tài sản cho tôi.\n\nCòn lại là bộ trưởng phụ trách việc đáng yêu của Okutama. Hai đứa đã chuyển công tác, nên ở nhà tôi chỉ còn Mokutan."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "モクタンは他二匹と違って縄張り探しに出るつもりが無いようだった。というか、モクタンが奥多摩に残るので、他二匹が縄張りを被せないよう旅に出た節がある。\n\n人懐こいモクタンはフヨウや蜘蛛の魔女と仲が良い。フヨウのためにせっせと雑草を燃やし灰を作り土を肥したり、蜘蛛の魔女の古寺に遊びにいって寝物語をねだったり、いつも仲良く楽しそうにしている。\n\n俺も最近は魔王グレムリン分解の息抜きに、モクタンと一緒に炭焼きをしたり炎色反応で遊んだりしている。\n\nモクタンは本当に人懐こい。\n\nだからこそ、俺も埋め込んでいた火蜥蜴グレムリンを摘出する覚悟ができた。",
+      "vi_text": "Khác với hai đứa kia, Mokutan có vẻ không định đi tìm lãnh địa. Nói đúng hơn, hình như vì Mokutan ở lại Okutama nên hai đứa kia mới lên đường để lãnh địa của chúng không chồng lên nhau.\n\nMokutan quấn người, chơi thân với cả Fuyou lẫn Tri Chu Phù Thủy. Con bé chăm chỉ đốt cỏ dại lấy tro bón đất cho Fuyou, sang chùa cổ của Tri Chu Phù Thủy chơi rồi nài cô ấy kể chuyện trước giờ ngủ. Lúc nào trông cả bọn cũng vui vẻ, hòa thuận.\n\nGần đây, tôi cũng hay nghỉ tay lúc tháo rời Gremlin Ma Vương để đốt than củi hoặc nghịch phản ứng màu ngọn lửa cùng Mokutan.\n\nMokutan thật sự rất quấn người.\n\nChính vì thế, tôi mới đủ quyết tâm lấy viên Gremlin kỳ giông lửa đã cấy trong người ra."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "グレムリンを摘出しても、モクタンはきっと俺を嫌いになったりはしない。\n\nグレムリン摘出の理由は主に二つ。\n\n一つは魔法的死への対策だ。主に保有魔力最大値がゼロになる事によって起こる魔法的死は、世界からの完全消滅であり、蘇生魔法でも復活できない。今の俺の保有魔力は6.1Kだが、脱影病のような魔力最大値を削ってくる病気に罹れば危ないラインだし、魔力回復薬をガブ飲みしても危ない。\n\n体にグレムリンを埋め込んでいる限り、魔力鍛錬によって魔力最大値を伸ばせない。だからグレムリンを摘出し、魔力鍛錬によって魔力最大値を伸ばし、魔法的死を遠ざける事が必要だ。\n\nもう一つは転移魔法を覚えたいからだ。",
+      "vi_text": "Dù có lấy Gremlin ra thì chắc Mokutan cũng không ghét tôi.\n\nCó hai lý do chính để lấy Gremlin ra.\n\nMột là để đề phòng cái chết ma pháp. Cái chết ma pháp chủ yếu xảy ra khi lượng ma lực tối đa của một người về 0. Người đó sẽ biến mất hoàn toàn khỏi thế giới, đến ma pháp hồi sinh cũng không thể làm họ sống lại. Hiện giờ tôi có 6.1K ma lực, nhưng nếu mắc bệnh làm giảm lượng ma lực tối đa như bệnh mất bóng thì mức đó khá nguy hiểm. Uống ừng ực thuốc hồi phục ma lực cũng nguy hiểm.\n\nChừng nào còn cấy Gremlin trong người, tôi không thể tăng lượng ma lực tối đa bằng cách rèn luyện. Vậy nên tôi cần lấy Gremlin ra rồi rèn luyện để tăng lượng ma lực tối đa, giảm nguy cơ chết ma pháp.\n\nHai là vì tôi muốn học ma pháp dịch chuyển."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "現代では最高で三層構造の魔法杖が製造・販売されている。これは転移魔法を利用した製法によるものだ。\n\n現代には転移魔法というものが存在する。一番高等な転移魔法でも無機物限定対象、転移可能距離１ｋｍ未満、他にも色々制限が多いから、そんなに無法な性能ではないのだが、なんといっても転移魔法だ。テレポートである。グレムリンの内部をくりぬくように転移させてしまえば、俺の超絶技巧に頼らずとも多層構造コアを作る事ができる。\n\nもっとも、望むがまま自由自在のテレポートは不可能。\n\n1mmのグレムリンを1.2mm先に誤差0.1mmで転移！　みたいな器用なマネはできない。\n\n転移魔法の使い手もアレコレ工夫を凝らし精密な転移をしようとするのだが、それでも甲１類魔物の大型グレムリンを使ってさえ、三層構造にするのが精一杯なのだとか。それ以上は転移時の誤差のせいでうまくいかない。",
+      "vi_text": "Ngày nay, trượng phép được sản xuất và bán ra có cấu trúc nhiều nhất là ba lớp. Đó là nhờ cách chế tạo dùng ma pháp dịch chuyển.\n\nThời nay có thứ gọi là ma pháp dịch chuyển. Ngay cả loại cao cấp nhất cũng chỉ tác dụng lên vật vô cơ, khoảng cách dịch chuyển chưa đến 1 km và còn nhiều giới hạn khác, nên công dụng cũng không đến mức vô lý. Nhưng dù sao đó vẫn là ma pháp dịch chuyển. Dịch chuyển tức thời đấy. Nếu dịch chuyển phần bên trong viên Gremlin ra để khoét rỗng nó thì không cần đến kỹ thuật điêu luyện của tôi cũng làm được lõi nhiều lớp.\n\nCó điều, không thể dịch chuyển tùy ý.\n\nDịch chuyển một viên Gremlin cỡ 1 mm tới một điểm cách đó 1.2 mm với sai số 0.1 mm! Mấy trò đòi hỏi độ chính xác như thế thì không làm được.\n\nNgười dùng ma pháp dịch chuyển cũng thử đủ cách để dịch chuyển cho chính xác. Nghe nói ngay cả khi dùng viên Gremlin cỡ lớn của ma vật hạng Giáp 1, họ cũng chỉ làm được đến ba lớp. Làm nhiều hơn thì vướng sai số khi dịch chuyển."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "俺は器用だから、転移魔法無しで転移魔法以上の加工ができる。だが、転移魔法製法には非常に興味がある。やってみたい。\n\n聞けば、転移魔法加工に使用される下級転移魔法の消費魔力は50Kだという。一般人にとってはかなり消費が重いものの、グレムリンを摘出し、魔力鍛錬をすれば、俺なら届く。\n\nグレムリンを摘出する理由があり。\n\nそしてモクタンに嫌われないなら、摘出しない理由はない。\n\n決意を固めた俺は工房にモクタンを呼んで小型炉の辺りに座らせ、自作医療用メスを使って左手甲のグレムリンをペペペッと摘出した。",
+      "vi_text": "Tôi khéo tay nên ngay cả khi không dùng ma pháp dịch chuyển, tôi vẫn gia công tốt hơn khi dùng nó. Nhưng tôi rất hứng thú với cách chế tạo bằng ma pháp dịch chuyển. Tôi muốn thử.\n\nNghe nói ma pháp dịch chuyển cấp thấp dùng trong gia công tiêu tốn 50K ma lực. Mức tiêu hao này khá cao với người thường, nhưng nếu lấy Gremlin ra rồi rèn luyện ma lực, tôi có thể đạt tới mức đó.\n\nTôi có lý do để lấy Gremlin ra.\n\nVà nếu Mokutan không ghét tôi vì chuyện đó thì chẳng có lý do gì để giữ nó lại.\n\nQuyết định xong, tôi gọi Mokutan vào xưởng, bảo con bé ngồi cạnh lò nhỏ rồi dùng con dao mổ tự chế thoăn thoắt lấy viên Gremlin trên mu bàn tay trái ra."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "即座に治癒スクロールで摘出痕を癒して消し、左手をプラプラ振って調子を確かめながら両脚を投げ出し座るモクタンに恐る恐る聞く。\n\n「どうだ、モクタン。別人になっちゃった感じか……？」\n\nモクタンはヒヨリ似の顔にヒヨリが絶対しないような間の抜けた表情を浮かべ、首を傾げた。\n\n「うーん？　オーリ、なんだか変なっちゃった。フヨウの髪枯れちゃった時みたい……？」\n\n「どういう例えなんだそれは」",
+      "vi_text": "Tôi lập tức dùng cuộn phép trị liệu để chữa lành vết mổ, xóa hết dấu vết. Vừa vẩy nhẹ bàn tay trái xem có ổn không, tôi vừa dè dặt hỏi Mokutan đang ngồi duỗi cả hai chân ra.\n\n\"Thế nào, Mokutan? Có thấy ta như biến thành người khác không...?\"\n\nMokutan nghiêng đầu, gương mặt giống Hiyori lại mang vẻ ngơ ngác mà Hiyori tuyệt đối không bao giờ để lộ.\n\n\"Ừm? Oori lạ đi sao ấy. Giống lúc tóc Fuyou héo mất...?\"\n\n\"So sánh kiểu gì thế?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "分かるような分からないような、でもやっぱりちょっと分かる例えを出され俺も首を傾げる。とりあえず違和感的な物はやはり感じるらしい。\n\nそーっとモクタンに手を伸ばすと、モクタンは一瞬躊躇ったが、昔のように指先をペロペロ熱い舌で舐めてくれた。\n\n手をヨダレでベトベトにされ、安心する。良かった、いつものモクタンだ。火蜥蜴と仲良くなった切っ掛けはグレムリンでも、そこから積み上げた交流による好感度は消えはしない。\n\n「よーしよしよし。モクタン、可愛いなあ！」\n\n「うん。私可愛い。モクタン・カワイーナ」",
+      "vi_text": "Tôi cũng nghiêng đầu. Cách ví von ấy nghe nửa hiểu nửa không, nhưng ngẫm lại thì tôi cũng hiểu được đôi chút. Có vẻ con bé vẫn cảm thấy có gì đó khang khác.\n\nTôi từ từ đưa tay về phía Mokutan. Con bé chần chừ một thoáng rồi lại dùng cái lưỡi nóng liếm đầu ngón tay tôi như ngày trước.\n\nTôi yên tâm khi tay đã dính đầy nước dãi. May quá, vẫn là Mokutan mọi khi. Dù Gremlin là thứ giúp tôi làm thân với đám kỳ giông lửa, tình cảm vun đắp trong thời gian ở bên nhau đâu có biến mất.\n\n\"Ngoan nào, ngoan nào. Mokutan đáng yêu quá!\"\n\n\"Ừm. Em đáng yêu. Mokutan Đáng Yêu Quá.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "モクタンは継火に火力コントロールを習い、近づいても火傷するほどには熱くなくなっている。遠慮なく顎や髪や脇腹をわしわし撫でまわし可愛がってやると、モクタンは床にゴロンと腹を見せ寝転がりフニャフニャになった。\n\n人型になっても幼体時代と仕草が変わらなくて、ますますニッコリしてしまう。\n\n「よしよしよしよし……」\n\n「ミミミ……オーリ、背中。背中もやって」\n\n「よしきた。ここか、ここがいいのか」",
+      "vi_text": "Mokutan được Kế Hỏa dạy cách điều chỉnh lửa, giờ đến gần cũng không còn nóng đến mức bị bỏng. Tôi tha hồ xoa cằm, vò tóc rồi vuốt ve hai bên sườn con bé. Mokutan lăn ra sàn, ngửa bụng lên, người mềm nhũn.\n\nDù mang hình người, cử chỉ của con bé vẫn y như hồi còn nhỏ, làm tôi càng cười tươi hơn.\n\n\"Ngoan nào, ngoan nào...\"\n\n\"Mi mi mi... Oori, lưng. Xoa cả lưng nữa.\"\n\n\"Được ngay. Đây à, chỗ này thích à?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「ミー。最高」\n\nとろけるモクタンの注文に応え全身をわしゃわしゃしてやっていると、ガタッと音がした。\n\n振り返ると、工房の入口にヒヨリが愕然とした顔で立っていた。塵取りを持っているところを見ると掃除をしてくれていたようだが、箒を取り落としてしまっている。\n\n「お、大利？　何をやっている？」\n\n「見れば分かるだろ。モクタンを撫でてやってる」",
+      "vi_text": "\"Mi. Thích nhất.\"\n\nMokutan nằm mềm nhũn. Tôi đang xoa khắp người cho con bé như nó muốn thì nghe một tiếng cạch.\n\nQuay lại, tôi thấy Hiyori đứng ở cửa xưởng với vẻ mặt sững sờ. Trông cái hót rác cô ấy đang cầm thì có vẻ cô ấy đang quét dọn giúp tôi, nhưng đã đánh rơi chổi.\n\n\"O-Oori? Anh đang làm gì vậy?\"\n\n\"Nhìn là biết mà. Tôi đang vuốt ve Mokutan.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「オーリ、手が止まってる。もっとナデナデしてー」\n\n「お、すまんすまん。よーしよしよしよし」\n\n腰のあたりを丁寧にムニムニしてやると、モクタンはミーミー鳴いて喜んだ。モクタンは可愛いなあ！\n\n俺はモクタンとのアニマルセラピーを堪能しているだけのはずなのだが、それを見るヒヨリはなんとも言い難い複雑な顔をしていた。\n\n散々何かを言いかけては口を閉じ、を繰り返した後、慎重に言う。",
+      "vi_text": "\"Oori, sao lại dừng tay rồi? Xoa thêm đi mà.\"\n\n\"Ồ, ta quên mất. Ngoan nào, ngoan nào.\"\n\nTôi xoa bóp kỹ quanh thắt lưng Mokutan, con bé thích chí kêu mi mi. Mokutan đáng yêu quá!\n\nTôi chỉ đang tận hưởng liệu pháp thú cưng với Mokutan, vậy mà Hiyori nhìn cảnh ấy với vẻ mặt đầy những cảm xúc khó tả.\n\nHiyori mấy lần định nói rồi lại ngậm miệng. Cuối cùng, cô ấy thận trọng lên tiếng."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「大利。あのだな、モクタンは、そのー、女子中学生ぐらいだ。外見的には。もう火蜥蜴じゃないんだ。分かるか？」\n\n「お前俺の事ナメ過ぎ。そんなん見れば分かるだろ」\n\n俺はモクタンのお腹を撫でまわしながら憤慨する。\n\n確かに俺は色々ヌケてる所ありますがね。流石にモクタンが人型になってる事ぐらいわかるぞ。いくらなんでも見間違える方が難しいだろ。\n\n「そっ、そうだな？　見れば分かるな。だから、あー。いやっ、誤解はしてない。私は。しかしだな、大利がモクタンを撫でていると、そのー……いかがわしい、というか……」",
+      "vi_text": "\"Oori. Chuyện là, Mokutan, ờ... cỡ một nữ sinh cấp hai rồi. Nhìn bề ngoài ấy. Con bé đâu còn là kỳ giông lửa nữa. Anh hiểu không?\"\n\n\"Cô coi thường tôi quá đấy. Chuyện đó nhìn là biết mà.\"\n\nTôi bực mình, tay vẫn xoa bụng Mokutan.\n\nĐúng là tôi có nhiều lúc ngơ thật. Nhưng ít ra tôi cũng biết Mokutan đã mang hình người. Có muốn nhìn nhầm cũng khó ấy chứ.\n\n\"Đ-đúng nhỉ? Nhìn là biết nhỉ. Nên là, ờ... Không, tôi đâu có hiểu lầm. Nhưng khi Oori vuốt ve Mokutan thì, ờ... trông hơi không đứng đắn, hay phải nói là...\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「いかがわしい……？　どこが……？」\n\n意味不明な事を言われ、困惑する。\n\nペットを撫でるのっていかがわしいのか？\n\n今までモクタンを撫でていても一度もそんな事言わなかったのに。\n\nなぜ今更になってそんな事を？",
+      "vi_text": "\"Không đứng đắn...? Chỗ nào...?\"\n\nNghe cô ấy nói khó hiểu thế, tôi đâm bối rối.\n\nVuốt ve thú cưng mà cũng không đứng đắn à?\n\nTrước giờ tôi vuốt ve Mokutan, cô ấy có nói thế bao giờ đâu.\n\nSao đến giờ mới nói vậy?"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "もしかして今まで俺がアニマルビデオだと思って観た数々の動画はアダルトビデオだったとでも言うのか？　どっちもアルファベットだとAVだし。いやいやそんな馬鹿な。\n\nヒヨリの発言の意味が理解できず混乱していると、モクタンがハッと気付いて言った。\n\n「分かった。青の魔女、オーリのナデナデ欲しいんだ」\n\n「なるほど？　いやなるほどではないな」\n\nヒヨリがマッサージして欲しいなら喜んで、だ。",
+      "vi_text": "Chẳng lẽ bao nhiêu video tôi vẫn tưởng là video động vật (animal video) từ trước đến nay lại là video người lớn (adult video) à? Viết tắt thì cả hai đều là AV. Không, không, vô lý quá.\n\nTôi còn đang rối vì không hiểu Hiyori muốn nói gì thì Mokutan chợt hiểu ra và lên tiếng.\n\n\"Biết rồi. Lam Phù Thủy muốn được Oori xoa.\"\n\n\"Ra là vậy à? Không, có phải vậy đâu.\"\n\nNếu Hiyori muốn được mát-xa thì tôi sẵn lòng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "しかしモクタンの閃きでは「いかがわしい」という発言の意図の説明がつかない。つまりどういう事なんだ？\n\n「なあヒヨリ。俺バカだから自分で考えても分からん。モクタンを撫でてやるのがどういかがわしいのか教えてくれないか？」\n\n「オーリのナデナデ、すごく気持ちいい。青の魔女もやってもらったら？」\n\n「う゛……！」\n\n「んー、よく分からんがとりあえず寝るか？　ヒヨリの事気持ちよくしてやるよ」",
+      "vi_text": "Nhưng điều Mokutan vừa nghĩ ra vẫn không giải thích được vì sao Hiyori lại bảo là \"không đứng đắn\". Rốt cuộc là sao nhỉ?\n\n\"Này Hiyori. Tôi ngốc, tự nghĩ mãi cũng không hiểu. Cô giải thích xem tôi vuốt ve Mokutan thì có gì không đứng đắn được không?\"\n\n\"Oori xoa dễ chịu lắm. Lam Phù Thủy cũng thử nhờ Oori xoa đi?\"\n\n\"Ư...!\"\n\n\"Ừm, tôi không hiểu lắm, nhưng cô cứ nằm xuống trước nhé? Tôi sẽ làm cho Hiyori thấy dễ chịu.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "「あ゛あ゛ッ！　あ、頭がおかしくなりそうだ！」\n\nヒヨリは頭を抱え悲鳴を上げて悶え苦しんだが、脈絡の無い不可解な発作の後、「もってくれよ、私の正気！」と異常な気合の入れ方をして床にシートを敷き寝転がった。\n\nいや、マッサージってリラクゼーションだぞ。そんな気合入れる物ではなくないか。\n\n「あ、お客さん服はそのままで大丈夫ですよー。でも服の中の物は出して下さいねー」\n\n「はあ、はあ。これはマッサージ。大利に他意は無い。これはマッサージ。逸るな私……」",
+      "vi_text": "\"Á! Đ-đầu óc tôi sắp loạn mất rồi!\"\n\nHiyori ôm đầu, hét lên, quằn quại khổ sở. Sau cơn vật vã chẳng rõ từ đâu ra ấy, cô ấy lại hô \"Cố trụ nhé, đầu óc tỉnh táo của tôi!\" để lấy tinh thần theo một cách kỳ quặc. Rồi cô ấy trải tấm lót ra sàn và nằm xuống.\n\nKhoan, mát-xa là để thư giãn mà. Đâu cần phải lấy tinh thần đến thế nhỉ?\n\n\"À, quý khách cứ mặc nguyên quần áo nhé. Nhưng phiền quý khách lấy hết đồ trong áo ra.\"\n\n\"Hah, hah. Đây là mát-xa. Oori không có ý gì khác. Đây là mát-xa. Đừng nôn nóng, mình ơi...\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "ヒヨリはブツブツ言いながらローブの中身をぽいぽい出していった。\n\n如何にも女子らしいハンカチやハンドクリーム、手鏡、日焼け止めの後に拳銃ハンドガンが出てきてちょっと引く。ま、まあ世の中には詠唱魔法封印魔法なんてモノがあるっぽいからな。こういう魔法に頼らないサブウェポンが重要なのは分かるが。実際見るとビビる。\n\nそして拳銃の次に深淵金アビスゴールドのインゴットと真空銀ホロウシルバーのカードが出てきて、俺は魔法金属についてまだ聞いていなかった事を思い出した。\n\n幾何学集合グレムリン周りに夢中になり過ぎて聞きそびれてたな。それ系の論文にもまだ手をつけられていない。\n\n「なあヒヨリ。こういう魔法金属って結局なんなんだ？　魔法文字に使う魔法合金の亜種？」",
+      "vi_text": "Hiyori lầm bầm, lấy đồ trong áo choàng ra, hết món này đến món khác.\n\nHết khăn tay, kem dưỡng tay, gương cầm tay rồi kem chống nắng, toàn những thứ con gái hay mang, bỗng lòi ra một khẩu súng ngắn làm tôi hơi chột dạ. À thì, hình như trên đời còn có cả ma pháp phong ấn phép niệm chú. Tôi hiểu vì sao cần một vũ khí dự phòng không phụ thuộc vào ma pháp. Nhưng tận mắt thấy thì vẫn giật mình.\n\nSau khẩu súng, Hiyori lấy ra một thỏi Abyss Gold và một tấm thẻ Hollow Silver. Tôi chợt nhớ mình vẫn chưa hỏi về kim loại ma pháp.\n\nTôi mải mê với mấy thứ liên quan đến Gremlin tổ hợp hình học quá nên quên hỏi. Tôi cũng chưa đọc bài nghiên cứu nào về kim loại ma pháp.\n\n\"Này Hiyori. Rốt cuộc mấy kim loại ma pháp này là gì thế? Một biến thể của hợp kim ma pháp dùng để viết ký tự ma pháp à?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "「これはマッサージ、これはマッサー……あ？　なんだって？」\n\n「これ。このインゴットとカードって結局なんなんだ」\n\n「あ、ああ。そうか、まだ話してなかったか。えー、と、魔法金属は現状三種類見つかっていてだな」\n\nヒヨリ曰く、魔法金属には深淵金アビスゴールド、真空銀ホロウシルバー、啜命鉄ライフアイアンの三種類があるのだそうだ。どれもグレムリンを「燃やして」作られる。\n\n継火の魔法火でグレムリンを燃やすと紫電を散らして消滅するのだが、この時の紫電を十分に特定の金属に浴びせると、変質を起こす。",
+      "vi_text": "\"Đây là mát-xa, đây là mát... Hả? Anh nói gì cơ?\"\n\n\"Cái này này. Rốt cuộc thỏi kim loại với tấm thẻ này là gì?\"\n\n\"À, à. Phải rồi, tôi chưa kể nhỉ. Ờ, hiện người ta đã tìm ra ba loại kim loại ma pháp.\"\n\nTheo Hiyori, ba loại kim loại ma pháp là Abyss Gold, Hollow Silver và Life Iron. Cả ba đều được tạo ra bằng cách \"đốt\" Gremlin.\n\nKhi dùng lửa ma pháp của Kế Hỏa để đốt Gremlin, nó sẽ bắn ra tia điện tím rồi biến mất. Nếu cho một số kim loại nhất định tiếp xúc với đủ lượng tia điện tím đó, chúng sẽ biến đổi tính chất."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "金の場合、紫電によって変質した中間金属を深海の水圧で圧縮する事で深淵金アビスゴールドになる。\n\n深淵金アビスゴールドは随魔金属とも呼ばれ、魔力コントロールによって自在に変形させる事ができる。インゴットを一つ持っておけば、剣にも盾にも鍋にも包丁にも変形させられる。\n\n魔力コントロールによって簡単に変形する一方で、強度や硬度は非常に高い。極細の針にしたりしてもそう簡単には折れないので、深淵金アビスゴールド製の工具は職人御用達となっているそうだ。\n\nまた、深淵金アビスゴールドは煙草の魔女の魔法発動のために必要な触媒でもある。ヒヨリが深淵金アビスゴールドで椅子を出していたのは、煙草の魔女の饗宴魔法の超劣化無詠唱再現なのだとか（本物の饗宴魔法は深淵金アビスゴールドの皿からごちそうが湧いて出たりする）。\n\n真空銀ホロウシルバーは銀を真空中でグレムリンの紫電に晒す事によって精製できる。",
+      "vi_text": "Với vàng, người ta dùng áp suất nước dưới biển sâu để nén kim loại trung gian đã biến đổi do tia điện tím. Kết quả là Abyss Gold.\n\nAbyss Gold còn được gọi là kim loại thuận ma lực, vì có thể tùy ý đổi hình dạng của nó bằng cách kiểm soát ma lực. Chỉ cần mang theo một thỏi là có thể biến nó thành kiếm, khiên, nồi hay dao bếp.\n\nDù dễ đổi hình dạng bằng cách kiểm soát ma lực, Abyss Gold vẫn rất bền và cứng. Ngay cả khi làm thành cây kim cực mảnh, nó cũng không dễ gãy, nên nghe nói thợ thủ công rất chuộng dụng cụ làm từ Abyss Gold.\n\nAbyss Gold cũng là chất xúc tác cần thiết để Yên Thảo Phù Thủy thi triển ma pháp. Nghe nói cái ghế Hiyori tạo ra bằng Abyss Gold là một cách tái hiện ma pháp Yến Tiệc của Yên Thảo Phù Thủy mà không cần niệm chú, nhưng kém xa bản gốc (ma pháp Yến Tiệc thật có thể làm thức ăn ngon tự hiện ra từ đĩa Abyss Gold).\n\nHollow Silver có thể được tinh chế bằng cách cho bạc tiếp xúc với tia điện tím của Gremlin trong môi trường chân không."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "真空銀ホロウシルバーは発見からまだ十年程度しか経っておらず、単体ではどのような効果を持つのか分かっていない。判明しているのは、アミュレットと併用する事で魔法減衰空間を形成するという事だけだ。\n\n真空銀ホロウシルバーとアミュレットを接触させると、アミュレットの魔力回復力場が魔法減衰力場に変化する。この力場内では、魔法の威力が無差別に減衰される。\n\n「撃てア゛―」「凍れヴァアラー」「焔よジン・ガ」ぐらいの単純な基幹呪文なら完璧に無効化するし、超越者や魔人が魔力コントロールによって行う魔法への抵抗の代替にもなる。\n\nただ、自己強化魔法や治癒魔法も減衰してしまうし、帰還魔法などは魔力の流れが乱され不発してしまうから、魔法減衰空間も良し悪しだ。\n\nヒヨリの真空銀ホロウシルバーカードは一番ハイランクの超越者証明書だ。",
+      "vi_text": "Hollow Silver mới được phát hiện khoảng mười năm, nên chưa rõ bản thân nó có tác dụng gì. Người ta chỉ biết rằng khi dùng cùng bùa hộ mệnh, nó tạo ra một vùng suy giảm ma pháp.\n\nKhi Hollow Silver tiếp xúc với bùa hộ mệnh, trường lực hồi phục ma lực của bùa chuyển thành trường lực suy giảm ma pháp. Trong trường lực này, mọi loại ma pháp đều bị giảm uy lực.\n\nNó vô hiệu hóa hoàn toàn những thần chú then chốt đơn giản như \"Bắn đi (A-a-a)\", \"Đóng băng đi (Vaara)\" hay \"Hỡi ngọn lửa (Jin Ga)\". Nó cũng có thể thay cho cách người siêu việt và ma nhân dùng khả năng kiểm soát ma lực để chống lại ma pháp.\n\nCó điều, ma pháp tự cường hóa và ma pháp trị liệu cũng yếu đi. Những phép như ma pháp trở về thì không kích hoạt được vì dòng ma lực bị nhiễu. Vùng suy giảm ma pháp có cả mặt lợi lẫn mặt hại.\n\nTấm thẻ Hollow Silver của Hiyori là thẻ chứng nhận người siêu việt cấp cao nhất."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "近年、魔人が増えた事により、超越者と魔人の区別が難しくなった。そこでいちいち魔力の量を見せたり大魔法を使ったりしなくても身分を証明できるように作られたカードである。\n\n超越者証明書は身分証であり、パスポートであり、警察手帳でもある。甲類魔物が出現した場合、カードを見せれば討伐のためにスムーズな協力が得られる。\n\n特にヒヨリのカードは一番スゴイやつなので「このお方をどなたと心得る！　恐れ多くも世界最強、青の魔女にあらせられるぞ！　控えい！」みたいな使い方もできる。つよい。\n\n啜命鉄ライフアイアンはグレムリンの紫電で処理した中間金属を生物に取り込ませ、その生物に魔法的死を与え消滅させる事で作られる。製法がエグい。\n\n啜命鉄ライフアイアンは昨年発見されたばかりの魔法金属なので、性質は何も分かっていない。まだまだ研究段階だ。",
+      "vi_text": "Những năm gần đây, số ma nhân tăng lên, khiến việc phân biệt họ với người siêu việt trở nên khó khăn. Vì thế, người ta làm ra tấm thẻ này để người siêu việt chứng minh thân phận mà không phải lần nào cũng chứng tỏ mình có bao nhiêu ma lực hoặc thi triển đại ma pháp.\n\nThẻ chứng nhận người siêu việt vừa là giấy tờ tùy thân, vừa là hộ chiếu, vừa là thẻ cảnh sát. Khi ma vật hạng Giáp xuất hiện, chỉ cần đưa thẻ ra là có thể dễ dàng nhận được sự hợp tác để tiêu diệt nó.\n\nThẻ của Hiyori lại thuộc loại xịn nhất, nên còn có thể đem ra dùng trong mấy màn như \"Các người có biết vị này là ai không? Đây chính là Lam Phù Thủy, người mạnh nhất thế giới! Lui ra!\" Oai thật.\n\nĐể làm ra Life Iron, người ta cho một sinh vật hấp thụ kim loại trung gian đã qua xử lý bằng tia điện tím của Gremlin. Sau đó, họ gây ra cái chết ma pháp cho sinh vật ấy để nó biến mất. Cách làm ghê thật.\n\nLife Iron là kim loại ma pháp mới được phát hiện năm ngoái, nên chưa rõ nó có tính chất gì. Người ta vẫn đang nghiên cứu."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "「ふーん……真空銀ホロウシルバーが一番面白そうだな。グレムリンの性質を変えられるのか。でも魔王グレムリンはグレムリンだけで作られてるし、そう考えると先進魔法文明的にはグレムリンだけで十分なのか？」\n\n「あー、大利？　マ、マッサージは……？」\n\n「すまん今忙しい」\n\nルーシ王国のクォデネンツがどうなのかは知らないが、魔王グレムリンに関してはグレムリン素材オンリーで作られている。\n\n本当に高度な魔法文明にとって真空銀ホロウシルバーは高度な構造体の製造に必須ではない？　たまたま魔王グレムリンがそうだっただけか？　地球文明でも高度なコンピュータと高度な薬品では当然素材がまるで違うわけだし。",
+      "vi_text": "\"Hừm... Hollow Silver có vẻ thú vị nhất. Vậy là có thể thay đổi tính chất của Gremlin à. Nhưng Gremlin Ma Vương được làm hoàn toàn từ Gremlin. Nghĩ vậy thì với một nền văn minh ma pháp tiên tiến, chỉ Gremlin thôi cũng đủ sao?\"\n\n\"Ờ, Oori? C-còn mát-xa...?\"\n\n\"Xin lỗi, tôi đang bận.\"\n\nTôi không biết Quodenents của Vương quốc Rus ra sao, nhưng Gremlin Ma Vương được chế tạo hoàn toàn từ vật liệu Gremlin.\n\nVới một nền văn minh ma pháp thực sự tiên tiến, có khi Hollow Silver không phải là thứ bắt buộc để chế tạo những cấu trúc tiên tiến? Hay chỉ riêng Gremlin Ma Vương mới như thế? Ngay cả nền văn minh Trái Đất cũng dùng những vật liệu hoàn toàn khác nhau để chế tạo máy tính tiên tiến và bào chế dược phẩm tiên tiến."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "魔法文明は真空銀ホロウシルバーを発見できておらず、地球文明が独自に発見したというのは自惚れ過ぎか？　深淵金アビスゴールドはそれを前提とした詠唱魔法があるが真空銀ホロウシルバーは……むむむ。\n\n魔法金属の謎について考え込み、ふと気が付くと工房に誰もいなくなっていた。\n\n外はすっかり暗くなっていて、かなり長々と考え込んでしまっていたのが分かる。土間で練炭を齧っていたモクタンに聞くとヒヨリはションボリして帰っていったらしい。\n\n悪い事をしてしまった。マッサージして欲しかったみたいだし、また今度来た時までにマッサージ教本を読んでちゃんとしたマッサージ法を勉強しておこう。\n\nヒヨリの身体内部構造で人間用のマッサージが効くか知らんけど、俺の器用さがあればなんとかなるだろう。\n\n良かった、器用で。器用さ万歳！",
+      "vi_text": "Có quá tự phụ không nếu cho rằng nền văn minh ma pháp chưa tìm ra Hollow Silver, còn nền văn minh Trái Đất đã tự mình phát hiện ra nó? Đã có ma pháp niệm chú cần đến Abyss Gold, còn Hollow Silver thì... hừm.\n\nTôi mải nghĩ về bí ẩn của kim loại ma pháp, đến lúc sực tỉnh thì trong xưởng đã không còn ai.\n\nBên ngoài trời đã tối hẳn, chắc tôi đã ngồi nghĩ khá lâu. Tôi hỏi Mokutan đang gặm than bánh ở gian đất nện thì biết hình như Hiyori đã tiu nghỉu ra về.\n\nTôi có lỗi với cô ấy rồi. Có vẻ Hiyori muốn được mát-xa thật. Trước khi cô ấy ghé lần tới, tôi nên đọc sách hướng dẫn để học cách mát-xa cho đàng hoàng.\n\nTôi không biết với cấu tạo bên trong cơ thể Hiyori thì cách mát-xa cho người có tác dụng không, nhưng tôi khéo tay, chắc sẽ xoay xở được.\n\nMay mà tôi khéo tay. Khéo tay muôn năm!"
+    }
+  ]
+}

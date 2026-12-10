@@ -1158,6 +1158,140 @@ def lint_file_lines(file_path: Path, workspace_root: Path):
         return True
 
 
+def lint_system_self_check(workspace_root: Path) -> bool:
+    """Kiểm định tính nhất quán, hợp đồng parser và ranh giới Black-Box của toàn bộ hệ thống hướng dẫn."""
+    script_dir = str(Path(__file__).resolve().parent)
+    if script_dir not in sys.path:
+        sys.path.insert(0, script_dir)
+    import entity_recorder
+    import style_extractor
+    import trap_scanner
+
+    agents_dir = workspace_root / ".agents"
+    ref_dir = agents_dir / "references"
+    errors = []
+
+    # 1. Kiểm tra anti-ai-guide.md: nạp quy tắc, 0 trùng lặp từ cấm, 0 Cột 3 tự vi phạm
+    guide_path = ref_dir / "anti-ai-guide.md"
+    context_rules = {}
+    guide_rules = load_rules_from_guide(guide_path, context_rules)
+    traps = trap_scanner.load_traps_knowledge_base(guide_path)
+    if not guide_rules or not traps:
+        errors.append("Không nạp được quy tắc hoặc bẫy từ anti-ai-guide.md.")
+
+    phrase_locs: dict[str, list[int]] = {}
+    for ln, line in enumerate(guide_path.read_text(encoding="utf-8").splitlines(), start=1):
+        s = line.strip()
+        if not s.startswith("|") or s.startswith("|---") or any(h in s for h in ("Từ gốc", "Lối dịch AI")):
+            continue
+        cols = [c.strip() for c in s.split("|")[1:-1]]
+        if len(cols) >= 3:
+            for match in re.findall(r"\*([^*]+)\*", cols[1]):
+                for part in re.split(r"[,/]", match):
+                    cleaned = clean_phrase(part).lower()
+                    if len(cleaned) >= 2:
+                        phrase_locs.setdefault(cleaned, []).append(ln)
+    for phrase, line_nos in sorted(phrase_locs.items()):
+        if len(line_nos) > 1:
+            errors.append(f"anti-ai-guide.md trùng từ cấm '{phrase}' tại các dòng: {line_nos}")
+
+    for idx, trap in enumerate(traps, start=1):
+        viols = check_text_violations(trap["mandatory_vi"], guide_rules, [], context_rules)
+        if viols:
+            errors.append(f"anti-ai-guide.md dòng bẫy #{idx} ({trap['raw_jp']}): Cột 3 tự vi phạm {[v[0] for v in viols]}")
+
+    # 2. Kiểm tra expression-guide.md: mã X.Y và ví dụ VI sạch Linter
+    eg_path = ref_dir / "expression-guide.md"
+    eg_sections = style_extractor.load_expression_sections()
+    eg_items = style_extractor.expression_items(eg_sections)
+    tech_codes = [k for k in eg_items if "." in k]
+    if not tech_codes or not {1, 2, 3}.issubset(eg_sections):
+        errors.append("expression-guide.md thiếu nhóm 1..3 hoặc mã kỹ thuật X.Y.")
+    for ln, line in enumerate(eg_path.read_text(encoding="utf-8").splitlines(), start=1):
+        if "- VI:" in line or "> - VI:" in line:
+            rec = line.split("*(Tránh:")[0]
+            ctx_w = []
+            viols = check_text_violations(rec, guide_rules, ctx_w, context_rules)
+            if viols or ctx_w:
+                errors.append(f"expression-guide.md dòng {ln} ví dụ VI dính Linter: hard={viols}, warn={ctx_w}")
+
+    # 3. Kiểm tra style-guide.md: đủ 10 mục 1..10
+    sg_path = ref_dir / "style-guide.md"
+    sg_sections = style_extractor.parse_style_sections(sg_path.read_text(encoding="utf-8"), sg_path.name)
+    if sorted(sg_sections.keys()) != list(range(1, 11)):
+        errors.append(f"style-guide.md sai cấu trúc mục 1..10 (hiện có: {sorted(sg_sections.keys())})")
+
+    # 4. Kiểm tra relationships.md, characters.md và glossary.md
+    rels_path = ref_dir / "relationships.md"
+    for ln, line in enumerate(rels_path.read_text(encoding="utf-8").splitlines(), start=1):
+        if line.startswith("|") and not line.startswith("|---") and "Người nói" not in line:
+            cols = [c.strip() for c in line.split("|")[1:-1]]
+            if len(cols) >= 4:
+                if "/" in cols[2] or "/" in cols[3]:
+                    errors.append(f"relationships.md dòng {ln} chứa '/' ở cột đại từ: {cols[:4]}")
+                hard_hits = [v[0] for v in check_text_violations(f"{cols[2]} {cols[3]}", guide_rules, [], context_rules) if "Từ cấm" in v[0]]
+                if hard_hits:
+                    errors.append(f"relationships.md dòng {ln} đại từ vi phạm Linter: {hard_hits}")
+
+    char_vi = set()
+    for line in (ref_dir / "characters.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("|") and not line.startswith("|---") and "Tên gốc" not in line:
+            cols = [c.strip() for c in line.split("|")[1:-1]]
+            if len(cols) >= 2:
+                char_vi.add(cols[1].replace("*", "").strip().lower())
+
+    gloss_text = (ref_dir / "glossary.md").read_text(encoding="utf-8")
+    for cat_num, header in entity_recorder.GLOSSARY_CATEGORIES.items():
+        if header not in gloss_text:
+            errors.append(f"glossary.md thiếu phân mục {cat_num}: '{header}'")
+    for ln, line in enumerate(gloss_text.splitlines(), start=1):
+        if line.startswith("|") and not line.startswith("|---") and "Tên gốc" not in line:
+            cols = [c.strip() for c in line.split("|")[1:-1]]
+            if len(cols) >= 2 and cols[1].replace("*", "").strip().lower() in char_vi:
+                errors.append(f"glossary.md dòng {ln} trùng tên nhân vật với characters.md: {cols[:2]}")
+
+    # 5. Kiểm tra JSON schemas, Black-Box và tham chiếu cũ
+    for rel_schema in (
+        "skills/novel-translator/scripts/preflight-schema.json",
+        "skills/novel-translator/resources/aligned-schema.json",
+        "skills/novel-style-audit/scripts/report-schema.json",
+    ):
+        schema_path = agents_dir / rel_schema
+        try:
+            json.loads(schema_path.read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError) as exc:
+            errors.append(f"Schema JSON lỗi ({rel_schema}): {exc}")
+
+    rubric_path = agents_dir / "skills" / "novel-style-audit" / "references" / "style-audit-rubric.md"
+    rubric_text = rubric_path.read_text(encoding="utf-8")
+    if "anti-ai-guide" in rubric_text or "style-guide" in rubric_text:
+        errors.append("style-audit-rubric.md vi phạm Black-Box (nhắc tới anti-ai-guide hoặc style-guide).")
+
+    for doc_path in list((agents_dir / "rules").rglob("*.md")) + list((agents_dir / "agents").rglob("*.md")) + list((agents_dir / "skills").rglob("*.md")) + list(ref_dir.glob("*.md")):
+        txt = doc_path.read_text(encoding="utf-8")
+        rel_doc = doc_path.relative_to(workspace_root)
+        if "file:///c:/Users" in txt:
+            errors.append(f"{rel_doc} chứa đường dẫn máy cục bộ cứng (file:///c:/Users).")
+        if doc_path.name != "SKILL.md" or doc_path.parent.name != "guide-maintainer":
+            if "translation-learner" in txt:
+                errors.append(f"{rel_doc} còn tham chiếu cũ tới 'translation-learner'.")
+
+    print("=" * 80)
+    print("KIỂM ĐỊNH TÍNH NHẤT QUÁN HỆ THỐNG HƯỚNG DẪN (--self-check)")
+    print(f"anti-ai-guide: {len(guide_rules)} quy tắc cứng, {len(context_rules)} ngữ cảnh, {len(traps)} dòng | "
+          f"expression-guide: {len(tech_codes)} kỹ thuật | style-guide: {len(sg_sections)} mục")
+    print("=" * 80)
+    if errors:
+        print(f"❌ [FAILED] Phát hiện {len(errors)} lỗi hệ thống:")
+        for err in errors:
+            print(f"  • {err}")
+        print("=" * 80)
+        return False
+    print("✅ [SUCCESS] Toàn bộ hệ thống hướng dẫn, schema và ranh giới nhất quán.")
+    print("=" * 80)
+    return True
+
+
 def find_workspace_root() -> Path:
     current = Path.cwd()
     workspace = current
@@ -1177,6 +1311,7 @@ if __name__ == "__main__":
         print("  4. Kiểm định file preflight:   python linter.py --preflight <file.preflight.json>")
         print("  5. Kiểm định file danh sách:   python linter.py --file <file.txt>")
         print("  6. Kiểm định chuỗi câu:        python linter.py --text \"câu văn cần test\"")
+        print("  7. Kiểm định hệ thống guide:   python linter.py --self-check")
         sys.exit(1)
 
     workspace = find_workspace_root()
@@ -1220,6 +1355,10 @@ if __name__ == "__main__":
             sys.exit(1)
         test_text = " ".join(sys.argv[2:])
         success = lint_text_string(test_text, workspace)
+        sys.exit(0 if success else 1)
+
+    elif arg1 == "--self-check":
+        success = lint_system_self_check(workspace)
         sys.exit(0 if success else 1)
 
     else:

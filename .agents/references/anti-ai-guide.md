@@ -2,7 +2,7 @@
 
 > [!TIP]
 > **Cơ sở dữ liệu quy chuẩn từ vựng & bẫy dịch máy (Lexicon Database):**
-> Nguồn quy tắc cho `trap_scanner.py` và `linter.py`. Chỉ mở đọc trực tiếp khi CLI lỗi (Fallback) hoặc khi cập nhật tại kỹ năng `translation-learner`.
+> Nguồn quy tắc cho `trap_scanner.py` và `linter.py`. Chỉ mở đọc trực tiếp khi CLI lỗi (Fallback) hoặc khi bảo trì/cập nhật tại kỹ năng `guide-maintainer`.
 
 ---
 

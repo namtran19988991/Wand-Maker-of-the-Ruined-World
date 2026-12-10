@@ -175,7 +175,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Vấn đề nếu dịch theo thói quen khẩu ngữ hóa / cảm thán hóa:**
   - Khi thấy câu có từ ngữ chỉ tâm trạng (`いじけて腐って`) hoặc sắc thái cảm xúc/kết cục (`〜てしまう`), AI dễ nhầm rằng người kể đang trực tiếp bộc lộ cảm xúc, từ đó gắn thêm cảm xúc vào góc nhìn nhân vật và đẩy câu dẫn truyện ngôi thứ ba sang giọng biểu cảm, cảm thán kiểu văn nói hoặc tự sự ngôi thứ nhất (dù là than thở, phấn khích, mỉa mai hay xem nhẹ — ví dụ: `"chắc hẳn cậu đã sinh ra mặc cảm rồi buông xuôi mất rồi"`, `"Nói vậy nhưng cách làm cũng đơn giản thôi"`).
 - **Cách xử lý chuẩn:**
-  1. **Xác định đúng ngôi trần thuật và nguồn cảm xúc:** Phân biệt rạch ròi giữa việc **người kể chỉ nhắc đến / mô tả trạng thái tâm lý** của nhân vật với việc **chủ thể đang trực tiếp cất lời bộc lộ cảm xúc** (lời thoại, độc thoại nội tâm hoặc tự sự ngôi thứ nhất có dấu hiệu khẩu ngữ/cảm thán rõ trong câu gốc).
+  1. **Xác định đúng ngôi trần thuật và nguồn cảm xúc:** Phân biệt rạch ròi giữa việc **người kể chỉ nhắc đến / mô tả trạng thái tâm lý** của nhân vật với việc **chủ thể đang trực tiếp cất lời bộc lộ cảm xúc** (lời thoại, độc thoại nội tâm hoặc tự sự ngôi thứ nhất có dấu hiệu khẩu ngữ/cảm thán rõ trong câu gốc). Lưu ý: kể cả trong tự sự ngôi thứ nhất hay lời thoại có giọng thoải mái, vẫn giữ đúng tầng từ vựng cho từng từ/vế trung tính theo Mục 3.6, không lan truyền khẩu ngữ sang cả câu.
   2. **Giữ giọng kể trung tính, không gắn thêm sắc thái chủ quan:** Với lời dẫn truyện ngôi thứ ba viết ở thể trung tính (`〜だ`, `〜だろう`), không dùng cấu trúc nhấn mạnh cảm xúc hay đuôi khẩu ngữ bộc lộ thái độ chủ quan ở cuối câu (`thôi`, `mất rồi`, `đấy`, `chứ`, `cơ đấy`...). Diễn đạt trực tiếp nội dung cảm xúc/sự việc mà câu gốc nêu ra bằng câu trần thuật gọn gàng, khách quan.
 - **Ví dụ JP–VI:**
   - JP: `といってもやっている事は単純だ。`
@@ -236,3 +236,13 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Ví dụ JP–VI:**
   - JP: `俺だって「お前、入間に寝込み襲われて操られたんだって？　よわっ（笑）」とか言われたらイラッとするし。`
   - VI: *“Nếu có người nói với tôi rằng "Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)" thì cũng bực mình chứ.”* *(Tránh: “Ngay cả tôi mà bị nói kiểu "Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)" thì cũng bực mình chứ.”)*
+
+### 3.6. Khớp Tầng Sắc Thái Theo Từng Cụm Từ & Chống Lan Truyền Khẩu Ngữ (No Colloquial Spillover)
+- **Dấu hiệu nhận diện trong câu JP:** Câu tự sự ngôi thứ nhất có giọng thoải mái/thân mật (có dấu hiệu khẩu ngữ nhẹ như `俺`, `〜んが`, `〜かな`...) hoặc câu giải thích, so sánh, mô tả cơ chế chứa các từ/phó từ mang sắc thái trung tính (`急に`, `突然`, `不発`, `故障`, `非常に`...).
+- **Vấn đề nếu dịch theo thói quen AI:** AI dễ mắc lỗi *lan truyền sắc thái khẩu ngữ* — chỉ vì câu thuộc ngôi thứ nhất thoải mái hoặc muốn tránh cảm giác "dịch cứng" nên bẻ luôn các từ trung tính trong câu sang khẩu ngữ suồng sã, bỗ bã hoặc tiếng lóng không có tương đương trong bản gốc.
+- **Cách xử lý chuẩn:**
+  1. **Định vị tầng sắc thái ở cấp độ từng cụm từ/vế (không đánh đồng cả câu hay cả nhân vật):** Đối chiếu đồng thời 3 tín hiệu: *mục đích phát ngôn*, *bằng chứng mặt chữ tiếng Nhật tại đúng vị trí từ đó* và *chủ thể/quan hệ giao tiếp*.
+  2. **Phân định 3 tầng chọn từ:** Tránh cả hai thái cực *sách vở/bóng bẩy* và *khẩu ngữ suồng sã/tiếng lóng*; mặc định dùng **từ phổ thông trung tính** cho các từ trung tính trong nguyên tác, chỉ dùng khẩu ngữ mạnh hoặc tiếng lóng khi chính vị trí đó trong nguyên tác thực sự mang sắc thái bông đùa hoặc khẩu ngữ tương đương.
+- **Ví dụ JP–VI:**
+  - JP: `俺には魔力コントロールの感覚が分からんが、今までモールス信号で操作していたのに、急にキーボード操作を要求されたような難易度差があるらしい。`
+  - VI: *“Tôi không hiểu cảm giác kiểm soát ma lực, nhưng có vẻ độ khó chênh lệch giống như việc đang quen điều khiển bằng mã Morse thì bỗng nhiên lại bị bắt dùng bàn phím vậy.”* *(Tránh: “...mà đùng một cái bị bắt dùng bàn phím vậy.” — giữ sắc thái trung tính của `急に` thay vì lan truyền khẩu ngữ từ giọng tự sự `分からんが`.)*

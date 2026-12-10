@@ -266,6 +266,7 @@
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
 | 治癒スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
+| クォデネンツ | **Quodenents** | Tạo tác (Artifact) | Tạo tác rơi xuống đất Nga trong đêm mưa sao băng chòm Shantak, là quốc cơ mật và nền tảng của Vương quốc Rus; tiếng bản địa mang nghĩa như 'ma kiếm' nhưng dáng giống thương hoặc trượng, lõi hình khối 24-cell (4 chiều), tạo vùng phòng vệ bán kính 10 km tiêu diệt ma vật/ma nhân bằng cái chết ma pháp; đang gặp sự bất thường (Ch 97). |
 
 ---
 
@@ -434,6 +435,7 @@
 | 三鷹市 (Mitaka-shi) | **Thành phố Mitaka** | Địa danh | Thành phố thuộc Tokyo do Phù thủy xứ Mitaka cai quản. |
 | 国立市 (Kunitachi-shi) | **Thành phố Kunitachi** | Địa danh | Thành phố thuộc Tokyo nằm trong địa bàn quản lý của Cương Thi Phù Thủy. |
 | 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
+| ルーシ王国 | **Vương quốc Rus** | Quốc gia | Quốc gia nội lục khép kín thuộc lãnh thổ Nga cũ, dân số khoảng 600.000 người, hưng thịnh từ sau thảm họa Gremlin nhờ tạo tác Quodenents; quê hương của phù thủy sử dụng ma pháp hồi sinh (Ch 97). |
 
 ---
 
@@ -492,6 +494,8 @@
 | 魔力計算機 | **Máy tính ma lực** | Thiết bị ma pháp | Máy tính vận hành bằng ma lực do Yamagami Shouma chế tạo từ Gremlin tổ hợp hình học (Chương 94, 95). |
 | テンセグリティ構造 | **Cấu trúc cân bằng lực căng** | Cấu trúc kỹ thuật | Cấu trúc đóng vai trò bộ ổn định ma pháp trong Gremlin Ma Vương (Chương 81, 95). |
 | 山上式 | **Phương pháp Yamagami** | Hệ thống kỹ thuật Gremlin | Hệ thống Gremlin tổ hợp hình học do Yamagami Shouma phát triển dựa trên thiết bị điện thời đại trước; được Kenshi kết hợp với kiểu Ma Vương để nâng cấp Kyanos mẫu 2111 (Ch 96). |
+| 正二十四胞体 | **Khối 24-cell** | Hình học bốn chiều | Cấu trúc hình học bốn chiều của phần lõi tạo tác Quodenents tại Vương quốc Rus, vượt trên cấu trúc ba chiều của Gremlin Ma Vương (Ch 97). |
+| シェルピンスキー二十面体 | **Nhị thập diện Sierpinski** | Gremlin hình học | Mẫu Gremlin khối hình học mới do Kenshi chế tác để gửi trêu Yamagami Shouma sau 5 fractal thập nhị diện đều (Ch 97). |
 
 ---
 

@@ -65,7 +65,7 @@ flowchart TD
 ### Bước 2: Đọc Hiểu Đơn Ngữ & Phẫu Thuật Song Ngữ (2-Track Audit Drill)
 
 1. **Tra kỹ thuật diễn đạt khi có chỗ nghi vấn.**
-   - *Lỗi cú pháp/sắc thái theo `expression-guide.md` (`Mục 1.1–3.3`):* đối chiếu trực tiếp nguyên tắc và ví dụ `JP → VI` trong `expression-guide.md` (hoặc gọi `style_extractor.py --technique <mã>` nếu cần mở nhanh 1 mục) trước khi chốt `proposed_text`.
+   - *Lỗi cú pháp/sắc thái theo `expression-guide.md` (`Mục 1, 2, 3`):* đối chiếu trực tiếp nguyên tắc và ví dụ `JP → VI` trong `expression-guide.md` (hoặc gọi `style_extractor.py --technique <mã>` nếu cần mở nhanh 1 mục) trước khi chốt `proposed_text`.
    - *Các lỗi sai nghĩa thuần túy, từ cấm cơ học (Trụ cột 3, 5) hoặc dấu câu/kính ngữ (`style-guide.md`):* kiểm tra bằng chứng về nhịp và giọng ngay trong JP trước khi sửa.
    - *Chốt chặn cách ly biểu cảm:* Chỉ học nguyên lý nhận diện lỗi và cách gọt/đặt vế từ ví dụ trong `expression-guide.md`; tuyệt đối không sao chép từ lóng hay khẩu khí đặc thù sang bối cảnh khác.
 

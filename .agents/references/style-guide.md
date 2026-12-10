@@ -163,15 +163,8 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 - Địa danh hoặc tên tổ chức chưa có: Ưu tiên phiên âm Katakana dạng Romaji chuẩn.
 
 ### 4. Định Vị Tầng Từ Vựng Theo Ngữ Cảnh & Chống Hạ Cấp Suồng Sã Quá Đà
-- **Nguyên tắc chung:** Không cố định cứng vài loại ngữ cảnh; khi chuyển ngữ, xác định tầng từ vựng (register) tương xứng 1:1 với bản gốc qua 3 tín hiệu: *mục đích phát ngôn của câu/đoạn*, *bằng chứng mặt chữ tiếng Nhật* và *chủ thể/quan hệ giao tiếp hiện thời*.
-- **Chống phản xạ "sợ dịch cứng ➔ bẻ sang suồng sã":** Trong các đoạn giải thích cơ chế, tường thuật khách quan hoặc mô tả kỹ thuật, tuyệt đối không tự ý hạ cấp từ ngữ trung tính thành tiếng lóng hoặc khẩu ngữ bỗ bã quá mức. Chỉ dùng khẩu ngữ/từ suồng sã khi nguyên tác thực sự mang sắc thái bông đùa hoặc khẩu ngữ tương ứng.
-
-| Ngữ cảnh trung tính / giải thích (JP) | Hạ cấp suồng sã quá đà (TRÁNH ❌) | Từ phổ thông chuẩn sắc thái gốc (NÊN DÙNG ✅) | Ghi chú ranh giới ngữ cảnh |
-|---|---|---|---|
-| `不発` (mô tả cơ chế ma cụ/vũ khí) | *bị xịt, tịt ngóm* | **không kích hoạt được, không phát nổ** | Chỉ dùng *xịt* nếu lời thoại nhân vật thực sự nói đùa/suồng sã. |
-| `まともに機能しない` | *hoạt động không ra hồn, phế* | **hoạt động không bình thường, không vận hành ổn định** | Câu gốc mang sắc thái giải thích kỹ thuật, không châm biếm nặng. |
-| `故障` / `不具合` | *toang, hỏng bét, tịt* | **trục trặc, hỏng hóc, lỗi** | Giữ đúng sắc thái khách quan của mô tả thiết bị/cơ chế. |
-| `非常に` / `大変` (trong trần thuật/giải thích) | *cực gắt, vãi, hết nước chấm* | **rất, đáng kể** | Tuyệt đối tránh lạm dụng tiếng lóng mạng khi gốc chỉ là phó từ mức độ trung tính. |
+- **Nguyên tắc chung:** Xác định tầng từ vựng (register) tương xứng 1:1 với bản gốc qua 3 tín hiệu: *mục đích phát ngôn*, *bằng chứng mặt chữ tiếng Nhật* và *chủ thể/quan hệ giao tiếp hiện thời*.
+- **Áp dụng & Ranh giới chi tiết:** Không tự ý hạ cấp từ trung tính thành khẩu ngữ suồng sã hay tiếng lóng (áp dụng cho cả đoạn giải thích/trần thuật trung tính lẫn tự sự ngôi thứ nhất). Xem kỹ thuật nhận diện và ví dụ `JP → VI` tại `expression-guide.md` Mục `3.6`.
 
 ### 5. Xử Lý Furigana / Ruby Ghép Liền Trong Nguồn Web Novel
 Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) vào sau Kanji hoặc từ ngoại lai (ví dụ: `銃杖ガン・ワンド`, `賢者の杖ワイズ・ワンド`, `試作プロト魔王サタン杖ワンドレフィクル`, `魔法杖職人ワンドメーカー`, `ルシファーLucifer`, `巨神きょじん殺し`).

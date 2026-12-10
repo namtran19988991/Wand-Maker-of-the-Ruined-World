@@ -5,7 +5,7 @@ description: Kỹ năng kiểm toán văn phong Light Novel độc lập, soi ch
 
 # Kỹ Năng Kiểm Toán Đối Chiếu Song Ngữ & Tinh Gọn (Bilingual Fidelity Audit Skill)
 
-Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `novel-editor` thực thi việc đối chiếu song ngữ từ `.aligned.json`, bắt lỗi diễn đạt theo **Nguyên tắc Phép Trừ** và xuất báo cáo kiểm toán `.audit.json` đạt chuẩn Linter.
+Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `novel-editor` thực thi việc đối chiếu song ngữ từ `.aligned.json`, bắt lỗi diễn đạt theo **Quy tắc Độ dài 2 Nhánh** và xuất báo cáo kiểm toán `.audit.json` đạt chuẩn Linter.
 
 ---
 
@@ -47,7 +47,7 @@ flowchart TD
      python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
      ```
      *(Xem chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).*
-   - **Phạm vi tên riêng & thuật ngữ:** BTV mặc định giữ nguyên tên nhân vật và thuật ngữ mà Main Agent đã sử dụng nhất quán; không chạy tra cứu cơ sở dữ liệu thực thể (`entity_recorder.py`) hay tiền lệ chương trước (`Select-String`) để dồn toàn bộ tập trung vào đối chiếu nghĩa, cú pháp, nhịp câu và chống tô vẽ trên cặp JP–VI.
+   - **Phạm vi tên riêng & thuật ngữ:** Giữ nguyên theo `style-audit-rubric.md` Mục 2 và tuân thủ ranh giới CLI tại `novel-editor.md` Mục 2.
    *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua công cụ trao đổi của môi trường, không tự mở đọc tài liệu cấm).*
 
 4. **Đọc dữ liệu song ngữ:** Đọc `.agents/resources/<file_vi>.aligned.json` để đối chiếu toàn bộ 100% các block hiện có, gồm Block #0 khi có tiêu đề đối chiếu. Cần rà kỹ các Scene Block bị Radar đánh dấu nhưng bắt buộc kiểm tra đầy đủ tất cả các block còn lại và xuất **toàn bộ mọi vị trí phát hiện lỗi** (không giới hạn số lượng đề xuất).
@@ -58,7 +58,7 @@ flowchart TD
    python -B .agents/skills/novel-translator/scripts/aligner.py --peek <số_chương> --block <block_id> --radius 3
    ```
    - **Nếu là lỗi căn chỉnh (`aligner.py`):** Câu đối xứng nằm ngay ngoài ranh giới block trong cửa sổ `--peek` ➔ giữ nguyên văn bản (không xóa oan), ghi chú cảnh báo lệch block vào `summary`.
-   - **Nếu là lỗi dịch thừa / dịch thiếu thật sự:** Vùng lân cận `_jp.txt` không có câu tương ứng (dịch bịa thêm) hoặc có câu JP bị bỏ sót trong `[số].md` ➔ tạo proposal cắt bỏ hoặc dịch bổ sung theo đúng hợp đồng Phép Trừ.
+   - **Nếu là lỗi dịch thừa / dịch thiếu thật sự:** Vùng lân cận `_jp.txt` không có câu tương ứng (dịch bịa thêm) hoặc có câu JP bị bỏ sót trong `[số].md` ➔ tạo proposal cắt bỏ (`proposed_text: ""`) hoặc dịch bổ sung theo đúng Quy tắc Độ dài 2 Nhánh.
 
 ---
 
@@ -76,10 +76,8 @@ flowchart TD
    - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Với lỗi cú pháp thuộc Trụ cột 1, có thể tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Nêu chỗ vướng cụ thể và kiểm lại nghĩa, giọng và quan hệ giữa các vế.
 
 3. **Rà soát nhanh trước khi xuất JSON:**
-   - Kiểm độ dài theo rubric. Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng `current_text`. Đề xuất Trụ cột 1 có thể dài hơn để sửa nghĩa hoặc cú pháp. Rà lại theo nguyên tác khi linter cảnh báo dung lượng rồi giữ cách diễn đạt đủ nghĩa, tự nhiên.
-   - Đã loại sạch từ bồi, từ láy tu từ/tượng thanh tự bịa (vẫn giữ nguyên từ láy từ vựng phổ thông mang đúng nghĩa gốc) và từ ngữ nâng cấp/kiếm hiệp/AI-isms.
-   - Giữ nguyên tên nhân vật và thuật ngữ bản dịch đang dùng nhất quán; chỉ sửa xưng hô, hậu tố kính ngữ hoặc dấu câu đặc thù khi thấy lệch rõ rệt ngay trên ngữ cảnh JP–VI và `style_nuances` (như nhầm vai nói làm ngược đại từ, dịch `様` thành 'đại nhân'); riêng đề xuất cho tiêu đề (`block_id: 0`) bắt buộc giữ tiền tố `# Chương [số]: ` và quy chuẩn viết hoa chuẩn.
-   - Điền `reason` và `reference` theo rubric. Dẫn mã kỹ thuật trong `expression-guide.md` khi áp dụng hướng dẫn về cú pháp, nhịp hoặc sắc thái.
+   - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài 2 Nhánh, sạch từ bồi/từ láy tu từ/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
+   - Điền `reason` và `reference` theo `references/style-audit-rubric.md` Mục 3.
 
 ---
 
@@ -91,5 +89,5 @@ flowchart TD
    ```bash
    python -B .agents/skills/novel-translator/scripts/linter.py --audit .agents/resources/<file_vi>.audit.json
    ```
-   Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt (nếu cảnh báo là dương tính giả từ `linter.py`, bỏ qua và giữ nguyên đề xuất). Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
+   Nếu linter báo `[FAILED]`, sửa lỗi trong `.audit.json` và chạy lại. Với `[PASSED WITH WARNINGS]`, đối chiếu các cảnh báo theo rubric rồi giữ đề xuất đã đạt *(bỏ qua cảnh báo dương tính giả nếu có)*. Có thể bàn giao sau khi hết lỗi và đã rà các cảnh báo.
 4. **Bàn giao:** Gửi tín hiệu hoàn tất ngắn gọn qua công cụ trao đổi của môi trường theo đúng hợp đồng đầu ra tại `novel-editor.md`.

@@ -46,6 +46,14 @@
                 "type": "integer",
                 "description": "Số dòng kết thúc của phân đoạn trong file .md tiếng Việt"
               },
+              "vi_paragraph_start_lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "description": "Danh sách số dòng bắt đầu của từng đoạn tiếng Việt trong block (do aligner.py xuất ra)"
+              },
               "jp_text": {
                 "type": "string",
                 "description": "Toàn văn đoạn văn bản tiếng Nhật gốc"
@@ -61,6 +69,7 @@
     },
     {
       "type": "array",
+      "description": "Định dạng mảng legacy (tương thích ngược các chương cũ).",
       "minItems": 1,
       "items": {
         "type": "object",

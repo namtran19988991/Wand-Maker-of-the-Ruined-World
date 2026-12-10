@@ -6,7 +6,7 @@ Tài liệu tham khảo nghiệp vụ dành cho Subagent `novel-editor`: cung c�
 
 ## 1. Hệ Thống 5 Trụ Cột Đánh Giá & Dấu Hiệu Bắt Lỗi
 
-Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạo đề xuất sửa đổi khi chỉ ra được lỗi thuộc 1 trong 5 Trụ cột dưới đây (đồng thời là danh mục nhãn chuẩn cho trường `reference`):
+Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100% lỗi thật trên toàn bộ các block `0..N` (không giới hạn số đề xuất khi có bằng chứng cụ thể); chỉ tạo đề xuất khi chỉ ra được lỗi thuộc 1 trong 5 Trụ cột dưới đây (đồng thời là danh mục nhãn chuẩn cho trường `reference`):
 
 ### `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng`
 - **Chốt chặn phân biệt (Đạt chuẩn sát gốc vs. Lỗi dịch / Nén gãy nghĩa):**
@@ -16,7 +16,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
   - **Nén chữ quá đà / Tự chế từ ghép gãy nghĩa & Thiếu từ nối ngữ pháp:** Gộp hai thành phần nghĩa khác nhau thành một từ ghép lạ tai/vô nghĩa trong tiếng Việt, cắt mất sắc thái từ thực hoặc bỏ sót từ chức năng nối vế (`là`, `rằng`, `để`, `khi`, `nếu`) khiến câu tối nghĩa (ví dụ: `喜び勇んですぐアメリカに送る愚を犯さず済んだ` bị nén thành `"tránh được sai lầm vội mừng gửi ngay sang Mỹ"` — gộp `喜び勇んで + すぐ` thành từ vô nghĩa `"vội mừng"`, mất sắc thái `ngớ ngẩn/dại` của `愚` và thiếu từ nối `"là"`; chuẩn phải là `"tránh được sai lầm ngớ ngẩn là vội vàng gửi nó sang Mỹ"` hoặc `"tránh được chuyện dại dột là vội vàng gửi ngay sang Mỹ"`).
   - **Gọt quá đà / Thiếu thành phần ngữ pháp gốc gây tối nghĩa:** Lược bỏ mất từ nối điều kiện/giả định/khả năng hoặc từ quan hệ sở hữu có mặt chữ ở câu gốc (như bỏ `"Nếu"` của `～れば`) hoặc nén động từ quá cụt khiến câu bị đơn giản hóa quá mức và tối nghĩa.
   - **Sai hoặc lủng củng ngữ pháp tiếng Việt:** Bị động hóa vô lý (`được/bị`), bám bổ ngữ nhánh trái dài làm nhầm quan hệ bổ nghĩa, danh từ hóa nặng nề kiểu hành chính (`sự/việc + tính/động từ` như `"sự nhẹ chi phí"`, chuỗi chồng lớp `"lý do của độ khó trong việc..."`), lặp topic `は -> thì`, hoặc giữ nguyên cặp liên từ tiếng Nhật gây sai logic tiếng Việt (`Tuy... nên...` từ `...から...けど`).
-  - **Dính cấu trúc Translationese (Bảng 1 `anti-ai-guide.md`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
+  - **Dính cấu trúc Translationese (kết hợp rà cảnh báo Radar `linter.py --aligned`):** Lặp đại từ sở hữu thừa (`cha mẹ tôi, em gái tôi...`), thêm tiền tố `vị` trước chức danh, dùng `chúng mình` sai ngôi hoặc trạng từ hóa nhấn mạnh thừa thãi.
 - **Cách sửa cú pháp.** Chỉ ra chỗ câu Việt gượng, mơ hồ hoặc sai điểm ngắt. Chọn cách sửa vừa đủ theo `expression-guide.md` Mục 1, gồm tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Kiểm lại từng ý, chủ thể, quan hệ giữa các vế và điểm nhấn. Dùng `style_extractor.py --technique <mã>` khi cần tra kỹ thuật và ví dụ.
 
 ### `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`
@@ -29,7 +29,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ### `Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang`
 - **Dấu hiệu bắt lỗi:**
-  - Dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng, tu tiên, kiếm hiệp hoặc cổ trang phong kiến Trung Quốc trong bối cảnh Light Novel hiện đại (đối chiếu Bảng 2 của `anti-ai-guide.md`).
+  - Dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng, tu tiên, kiếm hiệp hoặc cổ trang phong kiến Trung Quốc trong bối cảnh Light Novel hiện đại (kết hợp rà cảnh báo từ Radar `linter.py --aligned`).
 - **Cách gọt (Phép Trừ):** Thay bằng từ vựng hiện đại, đời thường đúng sắc thái gốc.
 
 ### `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ`
@@ -42,7 +42,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 ### `Trụ cột 5: Cấm nâng cấp động từ & tính từ`
 - **Dấu hiệu bắt lỗi:**
-  - Tự ý biến động từ/tính từ mộc mạc đời thường trong `jp_text` thành từ Hán-Việt bóng bẩy, từ văn học cũ hoặc từ phóng đại mức độ (đối chiếu Bảng 3 của `anti-ai-guide.md`).
+  - Tự ý biến động từ/tính từ mộc mạc đời thường trong `jp_text` thành từ Hán-Việt bóng bẩy, từ văn học cũ hoặc từ phóng đại mức độ (kết hợp rà cảnh báo từ Radar `linter.py --aligned`).
 - **Cách gọt (Phép Trừ):** Hạ cấp về động từ/tính từ tiếng Việt phổ thông tương xứng với nguyên tác.
 
 ---
@@ -56,6 +56,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 2. **Không thay thế bằng từ bồi mới:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`.
 3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể và giữ nguyên tên nhân vật, thuật ngữ bản dịch đang dùng nhất quán; chỉ sửa xưng hô hoặc hậu tố kính ngữ khi thấy sai lệch rõ rệt ngay trên ngữ cảnh cặp JP–VI và `style_nuances` (như nhầm vai nói, dịch sai hậu tố kính ngữ).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.
+5. **Khớp nguyên văn & Xóa đoạn thừa:** `current_text` phải sao chép nguyên văn chuỗi có thực trong một đoạn của `vi_text` (không cắt nối vượt ranh giới đoạn). Chỉ dùng `proposed_text: ""` khi đề xuất xóa hoàn toàn phần/đoạn dịch bịa không có trong `jp_text`.
 
 ---
 
@@ -63,16 +64,16 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Chỉ tạ
 
 - Trong **`reason`**, nêu chỗ vướng cụ thể và cách sửa. Ví dụ *“Đưa nhận định ‘chưa rõ’ lên đầu để người đọc nhận ra ngay toàn bộ phần sau là điều chưa được xác định.”*
 - **`reference`:**
-  - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc từ cấm):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 hoặc chỉ rõ bảng quy tắc tại `anti-ai-guide.md` (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `anti-ai-guide.md: Bảng 3 - Chống nâng cấp động từ & tính từ`).
+  - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc lỗi từ/cấu trúc từ Radar):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `Trụ cột 5: Cấm nâng cấp động từ & tính từ`).
   - **Khi sửa sắc thái tường thuật theo Trụ cột 2 hoặc 4.** Sau nhãn trụ cột, dẫn mục đã dùng, chẳng hạn `expression-guide.md Mục 2.1`. Ghi rõ sắc thái JP trong `reason`.
   - **Khi sửa `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng` (hoặc chỉnh nhịp câu):**
-    - Ghi nhãn `Trụ cột 1`, rồi dẫn `expression-guide.md Mục 1` (hoặc các mục con tương ứng trong Mục 1 và Mục 3) khi sửa cú pháp/diễn đạt, hoặc `anti-ai-guide.md: Bảng 1` khi áp dụng một quy tắc từ bảng này. Khi áp dụng tiêu chí chung, dùng Mục 1 và ghi lý do cụ thể trong `reason`.
+    - Ghi nhãn `Trụ cột 1`, rồi dẫn `expression-guide.md Mục 1` (hoặc các mục con tương ứng trong Mục 1 và Mục 3) khi sửa cú pháp/diễn đạt. Khi áp dụng tiêu chí chung, dùng Mục 1 và ghi lý do cụ thể trong `reason`.
     - *Ví dụ áp dụng `expression-guide.md`:*
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Chuỗi thể て quá dài)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Độc thoại cụt)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.9 (Tách vế nhượng bộ kẹp giữa)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tránh danh từ hóa cứng trong văn kỹ thuật)`
-      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | anti-ai-guide.md: Bảng 1 (Không thêm tiền tố 'vị' trước chức danh)`
+      `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (Không thêm tiền tố 'vị' trước chức danh)`
     - *Ví dụ giữ nhịp gốc khi bản Việt đã thuận (Trụ cột 2):*
       `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 1 (Giữ nhịp gốc khi bản Việt đã thuận)`

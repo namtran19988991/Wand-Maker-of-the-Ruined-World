@@ -1049,9 +1049,8 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
     """
     Kiểm định tự động tất cả các câu tiếng Việt đã khóa trong file preflight JSON.
     Bao gồm:
-    - mandatory_plain_vietnamese trong anti_ai_traps_identified
-    - locked_vietnamese trong syntactic_rhythm_locks
-    - locked_vietnamese trong key_sentences_drill
+    - locked_vietnamese trong locked_sentences (Schema v2)
+    - mandatory_plain_vietnamese trong anti_ai_traps_identified (tùy chọn tương thích ngược)
     """
     if not preflight_path.exists():
         print(f"❌ [ERROR] File preflight không tồn tại: {preflight_path}")

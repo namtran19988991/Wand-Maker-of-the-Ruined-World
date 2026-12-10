@@ -83,3 +83,6 @@
 | 日森麻椰 (ひもり まや) | **Himori Maya** | Em gái Truyền Hỏa Phù Thủy đời thứ tư, bạn thuở nhỏ của Yamagami Shouma; thủ khoa đầu vào dưới Shouma một khóa, sinh viên Khoa Biến dị. |
 | 百々教授 (どどきょうじゅ) | **Giáo sư Dodo** | Giáo sư Khoa Công nghệ Gremlin, Đại Học Ma Pháp Tokyo; người hướng dẫn nghiêm khắc hay soi mói nhưng đặc biệt kỳ vọng vào Yamagami Shouma. |
 | 磯部 (いそべ) | **Isobe** | Sinh viên năm nhất Khoa Ma vật xuất thân từ trường trung học liên cấp tư thục danh tiếng; thuyết trình cùng buổi với Shouma nhưng bị hội đồng giáo sư chỉ trích nặng nề. |
+| 夜の魔女 (Yoru no Majo) | **Dạ Phù Thủy** | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
+| 瓦礫の魔女 | **Phù Thủy Đống Đổ Nát** | Danh hiệu xuất hiện ở tiêu đề Chương 86 và lời gào bằng ma pháp ngữ của Iruma trước Oktameteorite; đánh dấu cần người dùng duyệt. |
+| 調布の魔女 (Choufu no Majo) | **Phù thủy xứ Chofu** | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |

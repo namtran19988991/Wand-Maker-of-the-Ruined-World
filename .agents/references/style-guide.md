@@ -38,21 +38,14 @@ Trong nguyên tác tiếng Nhật, tác giả có thể viết lời thoại ho�
  - **Đại từ chỉ người thứ ba khi nhân vật chính kể/dẫn chuyện:**
     - Khi nhân vật chính (ngôi thứ nhất "tôi") dẫn truyện hoặc độc thoại nhắc đến người khác, bắt buộc dùng các đại từ đầy đủ: **`cô ấy`**, **`anh ấy`**, **`cô ta`**, **`anh ta`** (hoặc `cô gái`, `chàng trai`, tên nhân vật).
     - **Hạn chế dùng trơ trọi `cô`, `anh`** trong câu văn dẫn chuyện/độc thoại (tránh gây cảm giác cụt ngủn hoặc nhầm lẫn sang lối gọi đối thoại trực tiếp).
- - **Hạn chế dùng từ "lũ" khi chỉ một nhóm (người, sinh vật, đối tượng):**
-    - Tránh thói quen dịch máy hoặc lạm dụng từ "lũ" (dễ mang sắc thái hằn học quá mức hoặc gượng gạo). Ưu tiên sử dụng các từ chỉ tập hợp tự nhiên, chuẩn mực và đúng ngữ cảnh:
-        - *lũ đó* => **`bọn chúng`** / **`chúng`**
-        - *lũ người đó* => **`đám người đó`** / **`nhóm người đó`**
-        - *lũ trẻ* => **`đám trẻ`** / **`bọn trẻ`** / **`mấy đứa nhỏ`**
-        - *lũ quái vật / lũ thú rừng* => **`đám quái vật / đám thú rừng`** / **`bọn quái vật`**
+ - **Hạn chế dùng từ `"lũ"` khi chỉ một nhóm (người, sinh vật, đối tượng):** Ưu tiên từ chỉ tập hợp tự nhiên (`đám`, `bọn`, `những`, `mấy đứa nhỏ`; chi tiết quy tắc cấm xem `anti-ai-guide.md` Bảng 1).
 
 ---
 
-## 4. Miêu Tả Cảm Xúc & Ngoại Truyện (Side Stories)
+## 4. Ngoại Truyện & Góc Nhìn Nhân Vật (Side Stories)
 
-Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật:
-- Hành văn mộc mạc, tự nhiên, sâu sắc đúng mức độ của nguyên tác.
-- Bám sát sự kìm nén cảm xúc và sự mộc mạc của câu chữ; **tuyệt đối không tự ý diễn giải, phóng đại hoặc bồi thêm các trạng từ mô tả tâm lý** khi bản gốc không có.
-- **Ràng buộc bất biến:** Bám sát 100% dung lượng câu chữ và sự mộc mạc nguyên tác; tuyệt đối không tự ý thêm thắt tính từ hoa mỹ, đao to búa lớn hay tô vẽ sến súa làm sai lệch cảm xúc nhân vật.
+- Giữ đúng ngôi kể và điểm nhìn của đoạn ngoại truyện (đặc biệt khi chuyển từ ngôi thứ nhất của Kenshi sang ngôi thứ ba).
+- Tuân thủ giọng tường thuật trung tính tại `expression-guide.md` Mục `2.6` và nguyên tắc chống tô vẽ cảm xúc tại `02-anti-ai-style.md`.
 
 ---
 
@@ -60,11 +53,12 @@ Trong các đoạn ngoại truyện hoặc góc nhìn nhân vật:
 
 Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật có quy chuẩn riêng. Khi chuyển sang tiếng Việt, AI bắt buộc phải phân loại và giữ nguyên cấu trúc:
 
-1. **Khi nào dấu `『』` cần được THAY THẾ:**
-   - Chỉ giữ khi câu mang ý nghĩa **định danh / diễn giải chính thức danh hiệu, tên riêng đặc thù** của đối tượng đó dấu `『』` sẽ được thay thế thành `""` hoặc `''` nếu trong đoạn hội thoại:
+1. **Khi nào đổi `『』` thành `""` hoặc `''`:**
+   - Khi `『』` mang ý nghĩa **định danh / giới thiệu chính thức danh hiệu, tên tác phẩm, tiêu đề hoặc dòng chữ trên biển hiệu** trong lời dẫn truyện → đổi thành `""`:
      - *Ví dụ:* `cô gái ấy được gọi là "Phù Thủy Ome"`
+   - **Ngoặc lồng trong thoại (`「...『...』...」`):** Khi `『...』` lồng bên trong lời thoại `「...」` (dù là danh hiệu, câu trích dẫn hay suy nghĩ giả định) → đổi thành nháy đơn `'...'` bên trong ngoặc kép `"...'...'..."`:
      - *Ví dụ:* `"có thể anh chưa biết, người ta gọi tôi là 'Phù Thủy Ome'"`
-   - **Ngoặc lồng trong thoại (`「...『...』...」`):** Khi nguyên tác dùng `『...』` lồng bên trong lời thoại `「...」` (dù là trích dẫn câu nói, suy nghĩ giả định hay danh hiệu), đổi thành nháy đơn `'...'` bên trong ngoặc kép `"...'...'..."` (ví dụ: `"Nếu hỏi thẳng 'Đây có phải là tỏ tình không?' thì..."`).
+     - *Ví dụ:* `"Nếu hỏi thẳng 'Đây có phải là tỏ tình không?' thì..."`
 2. **Khi nào BẮT BUỘC BỎ dấu `『』`:**
    - Nếu câu chỉ nhắc đến đối tượng như một **bổ ngữ thông thường** trong câu trần thuật:
      - ❌ *Sai:* `Tôi và 『Phù Thủy Ome』cùng bước vào trong nhà.`
@@ -121,7 +115,7 @@ Trong thế giới của tác phẩm, các câu thần chú ma pháp thường �
   - **Phần phát âm không thông thường (Ma pháp ngữ cổ / Ký tự `×`):** Bắt buộc đặt **bên trong** dấu ngoặc đơn `(...)`.
   - **Dấu kéo dài âm `ー` trong Katakana ma pháp ngữ:** Chuyển thành dấu gạch nối `-`, kể cả khi `ー` đứng ngay đầu mảnh nối âm sau động từ hoặc danh từ gốc (áp dụng thống nhất theo tiền lệ đã có).
     - *Ví dụ:* `覚えたーッノ` → `đã nhớ lấy (-tno)`; `ケーヤァブ・ト` → `Keyaabu-to`; `クンヌム・ワーア` → `Kunnumu Wa-a`; `ダゥア゛ー` → `Dau-a-a`; `グーラッグ` → `gu-raggu`.
-  - **Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)`:** Thống nhất thay `・` giữa các từ/âm tiết bên trong cùng cụm ngoặc đơn `(...)` thành một **khoảng trắng** ` ` (áp dụng cho toàn bộ câu chú mới; không cần sửa hồi tố các chương hoặc mục cũ trước đó). Nếu `・` nằm **bên ngoài** ngoặc đơn để ngăn cách các vế nghĩa tiếng Việt (như `"Ánh trăng tà (××)・làn gió mát (×× Fifi)..."`), giữ nguyên theo mạch gốc.
+  - **Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)`:** Thống nhất thay `・` giữa các từ/âm tiết bên trong cùng cụm ngoặc đơn `(...)` thành một **khoảng trắng** ` ` (áp dụng cho toàn bộ câu chú mới; không cần sửa hồi tố các chương hoặc mục cũ trước đó). Nếu `・` nằm **bên ngoài** ngoặc đơn để ngăn cách các vế nghĩa tiếng Việt (như `"Ánh trăng (××)・làn gió mát (×× Fifi)..."`), giữ nguyên theo mạch gốc.
     - *Ví dụ:* `ェトロヴ・カ` → `(Etorovu Ka)`; `ジン・ガ` → `(Jin Ga)`; `ドゥ・ヴァアラー` → `(Du Vaara)`.
 - **Ví dụ chuẩn mực:**
   - `Đi săn (×××) hay bị săn (Pora ××××).`
@@ -131,7 +125,7 @@ Trong thế giới của tác phẩm, các câu thần chú ma pháp thường �
   - `"Đóng băng đi (Vaara)!"`
   - `"Hỡi ngọn lửa (Jin Ga)."`
   - `"Thương băng (Du Vaara)."`
-  - `"Ánh trăng tà (××)・làn gió mát (×× Fifi)・tất cả hãy hóa thành băng tuyết (Ii Vaara)."`
+  - `"Ánh trăng (××)・làn gió mát (×× Fifi)・tất cả hãy hóa thành băng tuyết (Ii Vaara)."`
   - `'Mùa kết tinh xoay vần (Grysta Hiazi). Hỡi người (Zei), thế giới phản chiếu (Optorae), trong đôi mắt ấy (Dadanida), thuộc về thế giới (O-o-optorae), của kẻ không phải (Kapaja), là con mồi bị ăn thịt (Hiti-hiti), nguyện ban ân huệ (Wewento)'!`
 
 ---
@@ -146,7 +140,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
   - *Nên dùng:* **"Thủy Ma Pháp"** thay vì *"Phép thuật nước"*.
   - *Nên dùng:* **"Lôi Tinh Linh"** thay vì *"Tinh Linh sét"*.
   - *Nên dùng:* **"Thiên Thạch"** thay vì *"Đá Trời"*.
-- **Phân định rạch ròi với văn trần thuật đời thường:** Trong các câu trần thuật hành động, trạng thái hoặc đối thoại đời thường, **tuyệt đối KHÔNG** dùng từ Hán-Việt sách vở, hành chính cũ (như: *liên danh, chấp bút, vang xa, diệt trừ, thị phạm...*). Bắt buộc dùng 100% từ thuần Việt bình dân, mộc mạc.
+- **Phân định rạch ròi với văn trần thuật đời thường:** Trong các câu trần thuật hành động, trạng thái hoặc đối thoại đời thường, **tuyệt đối KHÔNG** dùng từ Hán-Việt sách vở, hành chính cũ (danh sách từ cấm tra tại `anti-ai-guide.md`); bắt buộc dùng 100% từ thuần Việt bình dân, mộc mạc.
 
 ### 2. Tuyệt đối tránh Hán-Việt cổ, tối nghĩa hoặc ít dùng
 - Không lạm dụng âm Hán-Việt thô/cổ mà người Việt hiện đại không hiểu nghĩa nếu không tra từ điển.
@@ -163,8 +157,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 - Địa danh hoặc tên tổ chức chưa có: Ưu tiên phiên âm Katakana dạng Romaji chuẩn.
 
 ### 4. Định Vị Tầng Từ Vựng Theo Ngữ Cảnh & Chống Hạ Cấp Suồng Sã Quá Đà
-- **Nguyên tắc chung:** Xác định tầng từ vựng (register) tương xứng 1:1 với bản gốc qua 3 tín hiệu: *mục đích phát ngôn*, *bằng chứng mặt chữ tiếng Nhật* và *chủ thể/quan hệ giao tiếp hiện thời*.
-- **Áp dụng & Ranh giới chi tiết:** Không tự ý hạ cấp từ trung tính thành khẩu ngữ suồng sã hay tiếng lóng (áp dụng cho cả đoạn giải thích/trần thuật trung tính lẫn tự sự ngôi thứ nhất). Xem kỹ thuật nhận diện và ví dụ `JP → VI` tại `expression-guide.md` Mục `3.6`.
+- Áp dụng quy tắc định vị tầng từ vựng theo từng cụm/vế (đối chiếu mục đích phát ngôn, mặt chữ JP và quan hệ giao tiếp) và chống lan truyền khẩu ngữ tại `expression-guide.md` Mục `3.6`.
 
 ### 5. Xử Lý Furigana / Ruby Ghép Liền Trong Nguồn Web Novel
 Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) vào sau Kanji hoặc từ ngoại lai (ví dụ: `銃杖ガン・ワンド`, `賢者の杖ワイズ・ワンド`, `試作プロト魔王サタン杖ワンドレフィクル`, `魔法杖職人ワンドメーカー`, `ルシファーLucifer`, `巨神きょじん殺し`).
@@ -178,7 +171,7 @@ Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) v�
 ## 9. Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật (Pronouns & Honorifics Policy)
 
 1. **Xưng hô phải chuẩn quan hệ:** Trước khi dịch hội thoại, luôn xác định rõ ai đang nói với ai (tuổi tác, bối cảnh, thân sơ, thứ bậc).
-2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`). **Ngoại lệ thân mật theo `relationships.md`:** Nếu quan hệ nhân vật đã chốt cách gọi thân mật đặc biệt (ví dụ Ohinata Kei gọi Lam Phù Thủy là "chị Lam" cho cả `青さん` trong hội thoại trực tiếp lẫn viết thư để thể hiện sự gần gũi), ưu tiên giữ đúng cách gọi thân mật đó thay vì ép chuyển sang hậu tố `-san`.
+2. **Kính ngữ & Hậu tố tiếng Nhật:** Giữ nguyên các hậu tố danh xưng và cách gọi thân tộc tiếng Nhật: `-sensei`, `-sama`, `-san`, `-kun`, `-chan`, `-dono`, `Nii-san`, `Onee-chan`, `Jii-chan` (Ví dụ: `Oori-san`, `Kei-chan`, `Ao-chan`, `Handa-san`, `Phù Thủy-sama`). Với `殿`, giữ `-dono` khi làm hậu tố tên riêng theo nguyên tác; không dịch máy thành đại từ cổ trang `ngài` trong giao tiếp đời thường. **Lưu ý:** Hậu tố được áp dụng cho cả tên riêng lẫn **biệt danh / danh hiệu** khi nhân vật có dùng trong nguyên tác (Ví dụ: `青の魔女さん` => `Lam Phù Thủy-san`, `お弟子くん` => `cậu đệ tử`). **Ngoại lệ thân mật theo `relationships.md`:** Nếu quan hệ nhân vật đã chốt cách gọi thân mật đặc biệt (ví dụ Ohinata Kei gọi Lam Phù Thủy là "chị Lam" cho cả `青さん` trong hội thoại trực tiếp lẫn viết thư để thể hiện sự gần gũi), ưu tiên giữ đúng cách gọi thân mật đó thay vì ép chuyển sang hậu tố `-san`.
 3. **Gọi tên trực tiếp:** Khi nhân vật gọi nhau bằng tên, ưu tiên dùng tên trực tiếp thay vì chèn đại từ nhân xưng thừa (Ví dụ: `"Taro, mau nấp ra sau tôi!"` thay vì `"Anh Taro, mau nấp..."`).
 4. **QUY TẮC ĐƠN NGHĨA TUYỆT ĐỐI (CẤM DÙNG DẤU GẠCH CHÉO `/` Ở CỘT ĐỐI THOẠI):**
    - Khi thêm nhân vật hoặc cập nhật xưng hô mới vào cơ sở dữ liệu `relationships.md`, **tuyệt đối không sử dụng dấu `/` ở cột đại từ đối thoại (cột "A tự xưng" và "A gọi B")**.

@@ -937,7 +937,7 @@ def format_markdown_report(
         out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md` (đã tích hợp sẵn ví dụ JP–VI cho từng kỹ thuật).")
         if not compact:
             out.append("- Tra `style-guide.md` (chỉ truyền các số mục chưa có ở 4.1 khi chương có dấu hiệu tương ứng): `python -B .agents/skills/novel-translator/scripts/style_extractor.py <số mục>`")
-            out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Tả cảm xúc mộc mạc | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
+            out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện/góc nhìn | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
         out.append("")
 
     return "\n".join(out)

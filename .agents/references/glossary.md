@@ -1,7 +1,7 @@
 # Cơ Sở Dữ Liệu Thuật Ngữ & Địa Danh (Glossary Database)
 
 > [!TIP]
-> **Lưu ý kiến trúc:** File này thuần túy là Database tra cứu thuật ngữ, ma pháp và địa danh. Toàn bộ chính sách chuyển dịch Hán-Việt thông dụng và quy tắc chuyển dịch tương đương xem tại 👉 `.agents/references/style-guide.md` (Mục 8). Script `context_matcher.py` sẽ tự động quét file này để trích xuất thuật ngữ theo từng chương.
+> **Lưu ý kiến trúc:** File này thuần túy là Database tra cứu thuật ngữ, ma pháp và địa danh. Toàn bộ chính sách chuyển dịch Hán-Việt thông dụng và quy tắc chuyển dịch tương đương xem tại 👉 `.agents/references/style-guide.md` (Mục 8). Script `context_matcher.py` sẽ tự động quét file này để trích xuất thuật ngữ theo từng chương. Mục 1 chỉ lưu danh xưng/chức vị chung (`魔女`, `魔法使い`, `魔術師`, `魔獣使い`, `魔法医`...); mọi nhân vật cụ thể (kể cả phù thủy gọi theo danh hiệu) lưu tại `characters.md`.
 
 ---
 
@@ -13,32 +13,7 @@
 | 魔法使い | Pháp sư | Danh xưng / Thân phận | Nam giới sống sót sau khi nhiễm Gremlin và thức tỉnh ma pháp. |
 | 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
 | 魔獣使い | Ma Thú Sư | Danh xưng / Thân phận | Người cấy Gremlin của ma vật vào cơ thể để được bầy đàn công nhận là đồng loại và đứng ở vị trí đầu đàn thuần hóa ma thú. |
-| 青梅の魔女 / 青の魔女 | Phù Thủy Ome / Lam Phù Thủy | Danh xưng / Thân phận | Aoyama Hiyori, người cai quản Ome, dùng ma thạch lam thi triển ma pháp băng hệ Vaara. |
-| 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Danh xưng / Thân phận | Phù thủy vô tư lự điều phối Hội Đồng Phù Thủy Tokyo, sử dụng các sử ma hình con mắt. |
-| 未来視の魔法使い / 未来視 | Tiên Tri Pháp Sư / Tiên Tri | Danh xưng / Thân phận | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói. |
-| 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Danh xưng / Thân phận | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo, tính tùy hứng, mê báu vật. |
-| 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Arakawa và Taito, sở hữu ma pháp phì nhiêu gốc. |
-| 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Adachi, hộ pháp cao trên 1m9 có hai sừng, từng bị ma lực bạo phát suốt hai năm rưỡi. |
-| 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Danh xưng / Thân phận | Cố pháp sư Tokyo giỏi chính trị, sử dụng ma pháp máu hệ Daenikh; đã hy sinh. |
-| 継火の魔女 (Tsugibi no Majo) | Kế Hỏa Phù Thủy | Danh xưng / Thân phận | Phù thủy Tokyo sở hữu ma pháp lửa hùng mạnh (Jin Ga). |
-| 八王子の魔女 (Hachioji no Majo) | Phù thủy xứ Hachioji | Danh xưng / Thân phận | Phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc. |
-| 世田谷の魔女 (Setagaya no Majo) | Phù thủy xứ Setagaya | Danh xưng / Thân phận | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
-| 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Danh xưng / Thân phận | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại đoạt ma thạch. |
-| 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Danh xưng / Thân phận | Phù thủy hợp nhất lươn điện khôi phục thủy sản Vịnh Tokyo. |
-| ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển người chết não). |
-| 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản Hamura, từng đòi quyền sở hữu xác Đại Quái Thú. |
-| 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
-| 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Danh xưng / Thân phận | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính Iruma. |
-| 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Danh xưng / Thân phận | Cựu pháp sư từng cai quản quận Arakawa, sau nhường địa bàn cho Hoa Phù Thủy. |
-| 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Danh xưng / Thân phận | Pháp sư phản diện tại Saitama mưu đồ đảo chính, đã bị Lam Phù Thủy tiêu diệt. |
-| 板橋の魔女 (Itabashi no Majo) | Phù thủy xứ Itabashi | Danh xưng / Thân phận | Phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo, phụ trách tiêu diệt ma vật định kỳ tại các vùng bỏ trống. |
-| 小金井の魔女 (Koganei no Majo) | Phù thủy xứ Koganei | Danh xưng / Thân phận | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin, chủ nhân nguyên bản của ma pháp nguyền rủa. |
-| さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Danh xưng / Thân phận | Phù thủy cai quản quận Suginami; bản tính NEET ru rú trong phòng, tạo Golem người đá để thay mình diệt ma vật; thích đọc manga. |
-| 蜘蛛の魔女 (Kumo no Majo) | Tri Chu Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
-| 夜の魔女 (Yoru no Majo) | Dạ Phù Thủy | Danh xưng / Thân phận | Phù thủy sở hữu ma pháp chứa một loại âm không thể xướng niệm, được thử nghiệm thành công qua Bảy tế cụ nghi thức ma pháp nhạc khí tại Đại Học Ma Pháp. |
 | 魔法医 | Bác sĩ ma pháp | Chức vị / Y tế | Bác sĩ được đào tạo ứng dụng ma pháp và Niệm Chú Đường Vòng trong chẩn đoán và điều trị y tế tại các bệnh viện. |
-| 瓦礫の魔女 | **Phù Thủy Đống Đổ Nát** | Danh hiệu phù thủy | Danh hiệu xuất hiện ở tiêu đề Chương 86 và lời gào bằng ma pháp ngữ của Iruma trước Oktameteorite; đánh dấu cần người dùng duyệt. |
-| 三鷹の魔女 (Mitaka no Majo) | **Phù thủy xứ Mitaka** | Danh hiệu | Phù thủy cai quản thành phố Mitaka thuộc Hội đồng Phù thủy, từng một mình đánh bại Phù thủy xứ Setagaya. |
 
 ---
 
@@ -59,7 +34,7 @@
 | 傀儡魔法 | Ma pháp khiển rối | Ma pháp | Ma pháp điều khiển con rối của pháp sư vùng Iruma, mất tác dụng khi tim ngừng đập. |
 | 大氷河魔法 | Ma pháp Đại Băng Hà | Đại ma pháp | Đại ma pháp hệ băng diện rộng của Lam Phù Thủy, từng đóng băng toàn bộ thành phố Hamura. |
 | 使い魔召喚魔法 / 使い魔召喚 | Ma pháp triệu hồi sử ma / Triệu hồi sử ma | Ma pháp tiện ích | Ma pháp triệu hồi sử ma hình con mắt của Mục Ngọc Phù Thủy. |
-| 迷子の霧を出す魔法 / 迷子の霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích | Ma pháp tạo màn sương mù khiến đối phương mất phương hướng để tẩu thoát. |
+| 迷子の霧を出す魔法 / 迷子の霧 / 迷いの霧 | Ma pháp sương mù lạc lối / Sương mù lạc lối | Ma pháp tiện ích | Ma pháp tạo màn sương mù diện rộng làm đối phương mất phương hướng (giăng quanh Okutama hoặc dùng để tẩu thoát). |
 | 仮死状態になる魔法 | Ma pháp chết giả | Ma pháp tiện ích | Ma pháp đưa người dùng vào trạng thái chết giả, che giấu sự hiện diện khỏi ma vật, phù thủy và pháp sư. |
 | 暴走 (Bousou) | Ma lực bạo phát / Bạo phát | Hiện tượng ma pháp | Dòng ma lực vượt tầm kiểm soát bùng nổ dữ dội trong cơ thể phù thủy/pháp sư, gây tàn phá nghiêm trọng. |
 | 魔力逆流 / フィードバックダメージ | Ma lực chảy ngược / Sát thương phản ngược | Hiện tượng ma pháp | Dòng ma lực mất kiểm soát mang theo thuộc tính ma pháp chảy ngược vào cơ thể gây sát thương. |
@@ -77,16 +52,13 @@
 | 魔力欠乏失神 | Ngất do kiệt ma lực | Hiện tượng / Bệnh học ma pháp | Tình trạng ngất xỉu khi ma lực cạn kiệt; nghiên cứu của Khoa Y học Ma pháp cho thấy mỗi lần ngất làm hao hụt vĩnh viễn khoảng 0.05 đến 0.1K ma lực cực hạn do cơ thể tự bào mòn giới hạn tối đa để bù vào lượng ma lực còn thiếu khi cố thi triển phép. |
 | 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
-| 調布の魔女 (Choufu no Majo) | **Phù thủy xứ Chofu** | Phù thủy | Phù thủy cai quản thành phố Chofu, từng bị Shishidou của Băng Arataki đánh bại và áp giải trong cuộc tập kích Tokyo. |
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
 | 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
-| 北の魔女 (Kita no Majo) | **Phù Thủy Phương Bắc** | Phù Thủy | Phù thủy 12 tuổi cai quản quận Kita, thành viên nhỏ tuổi nhất Hội đồng Phù thủy Tokyo; sở trường câu chú cầu sáng trắng Bắn nát đi (Dau-a-a). |
 | 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích Trượng Liên Hoàn Mobius Hariti. |
 | 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
 | 帰還魔法 | **Ma pháp trở về** | Ma pháp không gian | Ma pháp học từ phái đoàn Mỹ; cho phép cá nhân tức thì quay về điểm đã đánh dấu một chiều từ bất kỳ đâu, tiêu hao 140K ma lực. |
 | 帰還地点設置魔法 | **Ma pháp đặt điểm trở về** | Ma pháp hỗ trợ | Ma pháp đánh dấu vị trí cố định làm điểm đến duy nhất cho Ma pháp trở về. |
 | 存在記号 | **Ký hiệu tồn tại** | Ngữ pháp ma pháp | Khái niệm ký hiệu không tồn tại trên Trái Đất thuộc hệ thống ngữ pháp của ký tự ma pháp. |
-| 迷いの霧 | **Sương mù lạc lối** | Ma pháp | Ma pháp tạo màn sương diện rộng làm kẻ xâm nhập mất phương hướng, được giăng bao phủ quanh vùng Okutama. |
 | 魔法杖職人 | **thợ rèn trượng phép** | Nghề nghiệp / Danh xưng | Nghề nghiệp chính của nhân vật chính Oori Kenshi, chuyên chế tác và gia công trượng phép. |
 | 魔法陣 (Mahoujin) | **Ma pháp trận** | Kỹ thuật ma pháp | Kỹ thuật phát triển từ ký tự ma pháp do Mỹ nghiên cứu và thực dụng hóa; viết ký tự trên đường tròn khiến ma lực xoay vòng kích hoạt lặp lại cùng một câu chú. |
 | 超越者 (Chouetsusha) | **Người siêu việt** | Chức vị / Nhóm đối tượng | Cách gọi chung các phù thủy và pháp sư sở hữu lượng ma lực và năng lực vượt trội người thường, nhất là tại Mỹ. |
@@ -285,8 +257,7 @@
 | マーブルグレムリン | Gremlin cẩm thạch | Chủng Gremlin biến dị | Hạt Gremlin mang hoa văn sọc hai màu loang lổ lấy từ nấm ký sinh hoặc tái đông đặc nhân tạo; gồm màu trắng sữa cố định từ nấm/điện và màu ngẫu nhiên bắt nguồn từ thành phần máu vật chủ. |
 | 殺生石 (Sesshouseki) | Sát Sinh Thạch | Ma thạch | Khối ma thạch màu xám dày dặn nặng trịch từ vùng Tohoku dùng làm vật liệu chế bẫy ma thú và đạn phong ấn. |
 | 星天石 (Seitenseki) | Tinh Thiên Thạch | Ma thạch | Khối ma thạch mang sắc đen như bầu trời đêm điểm xuyết những đốm khoáng vật như tinh tú từ vùng Tohoku. |
-| 黒色グレムリン | Gremlin màu đen | Chủng Gremlin bí ẩn | Viên Gremlin đường kính 15mm màu đen thu từ Daidarabotchi tương ứng với ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến trước khi gửi đi. |
-| 黒グレムリン | Gremlin đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen bí ẩn xuất hiện rải rác trên ma vật hạng Giáp và Ất, cho phép chúng dùng ma pháp gia tốc thời gian, tự hóa thành tro bụi tan biến sau một khoảng thời gian. |
+| 黒色グレムリン / 黒グレムリン | Gremlin đen / Gremlin màu đen | Chủng Gremlin bí ẩn | Loại Gremlin màu đen (vd viên 15mm từ Daidarabotchi) xuất hiện trên ma vật hạng Giáp và Ất, tương ứng ma pháp gia tốc thời gian và tự hóa tro bụi tan biến. |
 | 魔王グレムリン | **Gremlin Ma Vương** | Gremlin đặc biệt | Viên Gremlin của Ma Vương, nghi là nguồn phát tán Gremlin đen khiến ma vật hạng Giáp gia tốc thời gian. |
 | 魔法合金 | **Hợp kim ma pháp** | Kim loại / Hợp kim | Hợp kim đặc biệt gồm 61% bạc, 23% bạch kim, 10% vàng, 2,6% sắt, 1,4% đồng, 1,1% titan và 0,9% Gremlin dùng để viết ký tự ma pháp. |
 | 竜炉グレムリン | **Gremlin Lò Phản Ứng Rồng** | Loại Gremlin | Gremlin có cấu trúc đa tầng tự nhiên hình thành trong cơ thể một số loài ma vật như rồng (hoang); giúp tăng uy lực ma pháp. |

@@ -34,7 +34,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 - **Tiêu chí tiếp nhận:** Áp dụng cho các từ cấm đơn lẻ, cụm từ sáo rỗng (AI-isms), từ ngữ kiếm hiệp/cổ trang cần tránh, bẫy Translationese có tính quy luật, hoặc động từ/tính từ bị AI tự ý nâng cấp.
 - **Phân loại bảng tiếp nhận (1 trong 3 bảng chuẩn):**
   - **Bảng 1:** *Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist)*: Các lối dịch thụ động, phẩy vụn, thán từ làm điệu, liên từ cứng nhắc.
-  - **Bảng 2:** *Bảng Chuyển Đổi Từ Kiếm Hiệp / Cổ Trang Sang Khẩu Ngữ Đời Thường*: Từ ngữ phim chưởng, tu tiên, từ cổ phong kiến.
+  - **Bảng 2:** *Bảng Bài Trừ Phong Cách Tiên Hiệp, Kiếm Hiệp & Cổ Trang*: Từ ngữ phim chưởng, tu tiên, từ cổ phong kiến.
   - **Bảng 3:** *Bảng Chuẩn Hóa Chống Nâng Cấp Động Từ & Tính Từ (Plain Verb & Adjective Normalization Table)*: Động từ/tính từ mộc mạc bị biến thành từ Hán-Việt bóng bẩy.
 - **Quy chuẩn cấu trúc 4 CỘT BẮT BUỘC (Strict 4-Column Schema):**
   Cả 3 bảng bắt buộc tuân thủ cấu trúc 4 cột đồng nhất để script `trap_scanner.py` và `linter.py` parse chính xác:
@@ -43,7 +43,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
   ```
   - **Cột 1 (Từ gốc / Cấu trúc JP):** Bắt buộc phải có từ hoặc ngữ pháp tiếng Nhật nguyên tác (ví dụ: `修得する`, `あいつ`, `魔物`, `落ちる`). Đây là nguồn để script `trap_scanner.py` quét tự động bẫy thực tế từ file tiếng Nhật!
   - **Cột 2 (CẤM DÙNG ❌):** Chứa các từ cấm thuần túy bằng tiếng Việt đặt trong dấu `*...*`, phân cách bằng dấu phẩy `,`.
-    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông, từ đơn đa nghĩa thông dụng hoặc các từ khẩu ngữ thông thường (có thể hợp lệ trong thoại nói đùa) vào dạng từ cấm đơn lẻ đứng một mình trong `anti-ai-guide.md` chỉ vì AI dùng sai ở ngữ cảnh trần thuật trung tính — những trường hợp lệch tầng từ vựng phụ thuộc ngữ cảnh phải phân luồng sang Mục 8.4 của `style-guide.md` và `Trụ cột 4` của `style-audit-rubric.md`. Nếu cần máy chỉ điểm mẫu phụ thuộc ngữ cảnh, ghi **[Rà theo ngữ cảnh]** ở cột 4 để linter phát cảnh báo. Dùng lỗi cứng cho trường hợp luôn phải sửa.
+    * **Quy tắc trích xuất từ khóa gốc & chống bắt nhầm:** Nếu là lỗi bôi chữ/cải lương, bắt buộc bóc tách từ khóa gốc ngắn gọn: `| *từ cấm 1, từ cấm 2* |`. Tuy nhiên, **tuyệt đối không** đưa các từ láy từ vựng phổ thông, từ đơn đa nghĩa thông dụng hoặc các từ khẩu ngữ thông thường (có thể hợp lệ trong thoại nói đùa) vào dạng từ cấm đơn lẻ đứng một mình trong `anti-ai-guide.md` chỉ vì AI dùng sai ở ngữ cảnh trần thuật trung tính — những trường hợp lệch tầng từ vựng phụ thuộc ngữ cảnh phải phân luồng sang `Mục 3.6` của `expression-guide.md` và dấu hiệu khái quát ở `Trụ cột 4` của `style-audit-rubric.md`. Nếu cần máy chỉ điểm mẫu phụ thuộc ngữ cảnh, ghi **[Rà theo ngữ cảnh]** ở cột 4 để linter phát cảnh báo. Dùng lỗi cứng cho trường hợp luôn phải sửa.
   - **Cột 3 (BẮT BUỘC ✅):** Ghi từ ngữ thuần Việt, khẩu ngữ hiện đại gãy gọn thay thế (in đậm hoặc in nghiêng rõ ràng).
   - **Cột 4 (Lý do & Sắc thái cốt lõi):** Giải thích ngắn gọn tại sao cấm và sắc thái cần truyền tải, làm nguồn tri thức để Main Agent lập phương án dịch trong Cổng Tiền Kiểm (Preflight Gate).
 - ⛔ **ĐIỀU CẤM TUYỆT ĐỐI:** Không thêm/bớt cột của bảng, không để trống cột JP, không chèn các đoạn phân tích tình huống lê thê làm phình to bảng tra cứu nhanh.
@@ -57,7 +57,7 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 ### 2. Cập nhật vào `.agents/references/expression-guide.md` (Kỹ Thuật Diễn Đạt & Ví Dụ JP–VI)
 
 > [!IMPORTANT]
-> **Nguyên tắc tinh gọn:** `expression-guide.md` chỉ lưu các kỹ thuật cú pháp, nhịp câu, sắc thái trần thuật và cách dùng từ có tính tái sử dụng cao (kèm đúng 1–2 ví dụ `JP → VI` ngắn sạch Linter cho mỗi mục), không biến thành kho chứa câu dịch đặc thù của từng cảnh cũ.
+> **Nguyên tắc tinh gọn:** `expression-guide.md` chỉ lưu các kỹ thuật cú pháp, nhịp câu, sắc thái trần thuật và cách dùng từ có tính tái sử dụng cao (kèm đúng 1–2 ví dụ `JP → VI` ngắn sạch Linter cho mỗi mục), không biến thành kho chứa câu dịch đặc thù của từng cảnh cũ. Không mở tiểu mục `X.Y` mới chỉ cho lỗi từ đơn lẻ (phân luồng từ đơn sang `anti-ai-guide.md` `[Rà theo ngữ cảnh]` hoặc bổ sung ví dụ vào tiểu mục tổng quát đã có).
 
 - **Khi bổ sung hoặc cập nhật ví dụ cho kỹ thuật đã có:** Giữ nguyên mã tiêu đề cấp ba (`### X.Y. ...`), chỉ thêm hoặc thay thế cặp ví dụ trong mục `- **Ví dụ JP–VI:**` bằng câu sạch 100% từ cấm Linter, không chứa thành ngữ thay thế câu trần thuật mộc mạc hoặc từ láy tu từ tự bịa.
 - **Khi phát sinh kỹ thuật mới có tính tổng quát cao:** Thêm tiểu mục mới vào cuối nhóm tương ứng (Mục `1` Cú pháp & nhịp câu, Mục `2` Sắc thái trần thuật, Mục `3` Dùng từ & diễn đạt tự nhiên) với đủ 4 phần:
@@ -76,36 +76,20 @@ AI bắt buộc tuân thủ nghiêm ngặt nguyên tắc phân vai kiến trúc,
 
 ---
 
-### 3. Cập nhật vào hệ thống từ điển tự động qua Script CLI (`entity_recorder.py`)
+### 3. Cập nhật cơ sở dữ liệu thực thể qua `entity_recorder.py`
 
 > [!CAUTION]
-> **TUYỆT ĐỐI KHÔNG mở file markdown 600 dòng để đọc và chèn thủ công.**
-> Dễ gây lỗi vỡ bảng, trùng lặp thực thể hoặc vi phạm quy tắc cấm dấu gạch chéo `/` trong quan hệ xưng hô.
+> **TUYỆT ĐỐI KHÔNG mở đọc/chỉnh sửa thủ công `characters.md`, `relationships.md`, `glossary.md`.**
 
-AI bắt buộc sử dụng script tự động [`entity_recorder.py`](file:///c:/Users/ADMIN/Desktop/dich/Wand-Maker-of-the-Ruined-World/.agents/skills/novel-translator/scripts/entity_recorder.py) để ghi nhận thực thể mới:
-
-1. **Nếu phát sinh nhân vật mới:**
-   ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py character --jp "<tên JP>" --vi "<tên VI>" --role "<vai trò/đặc điểm>"
-   ```
-2. **Nếu phát sinh cặp quan hệ xưng hô mới:**
-   ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py relationship --a "<A>" --b "<B>" --self-a "<A xưng>" --call-b "<A gọi B>" --note "<ghi chú>"
-   ```
-   *(Script sẽ tự động chặn cứng nếu phát hiện dấu gạch chéo `/` ở cột đại từ đối thoại).*
-3. **Nếu phát sinh thuật ngữ mới hoặc câu thần chú mới (thuộc 1 trong 11 phân mục của `glossary.md`):**
-   - Tra cứu danh sách phân mục: `python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary -l`
-   - Thêm vào phân mục tương ứng (Mọi câu niệm chú, thần chú ma pháp cổ đại BẮT BUỘC lưu vào Mục 3):
-   ```bash
-   python -B .agents/skills/novel-translator/scripts/entity_recorder.py glossary --cat <1-11> --jp "<thuật ngữ/câu chú JP>" --vi "<dịch chuẩn VI>" --type "<phân loại>" --desc "<mô tả>"
-   ```
+- Luôn chạy `entity_recorder.py search` trước khi thêm mới để tránh ghi trùng.
+- Dùng `entity_recorder.py alias` khi bổ sung cách gọi/biến thể mới cho nhân vật hoặc thuật ngữ đã tồn tại; dùng `character`, `relationship` hoặc `glossary` (câu niệm chú luôn lưu vào `--cat 3`) khi thêm mới. Cú pháp đầy đủ xem tại [tooling-guide.md](../../references/tooling-guide.md).
 
 ---
 
 ### 4. Cập nhật quy chuẩn nhận diện lỗi hoặc văn phong (Khi không phải từ cấm đơn lẻ)
 
 - **Nếu là lỗi hệ thống lặp lại khi đối chiếu song ngữ** (nén chữ gãy nghĩa, thiếu thành phần ngữ pháp, dịch bám nghĩa đen cụm từ chức năng, sai kết hợp từ, hoặc hạ cấp suồng sã quá đà ở ngữ cảnh trung tính): bổ sung **dấu hiệu nhận diện khái quát** (hạn chế chèn ví dụ câu/từ cụ thể vào rubric để tránh tạo thiên kiến máy móc) vào `Trụ cột 1` hoặc `Trụ cột 4` của `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
-- **Nếu là quy chuẩn văn phong hoặc bảng đối chiếu tầng từ vựng phụ thuộc ngữ cảnh** (không thể đưa vào blacklist cứng `anti-ai-guide.md`): cập nhật vào mục tương ứng (như Mục 8.4) trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` cùng `style_extractor.py 8` để xác nhận trích xuất bình thường.
+- **Nếu là quy chuẩn đặc thù của bộ truyện** (thuộc Mục `1–10`, không phải kỹ thuật diễn đạt chung hay từ cấm): cập nhật vào mục tương ứng trong `.agents/references/style-guide.md` và chạy `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list` cùng `style_extractor.py <số mục>` để xác nhận trích xuất bình thường. Các vấn đề tầng từ vựng phụ thuộc ngữ cảnh phân luồng vào `expression-guide.md` Mục `3.6` (và dấu hiệu khái quát vào `style-audit-rubric.md` Trụ cột 1 / Trụ cột 4).
 
 ---
 

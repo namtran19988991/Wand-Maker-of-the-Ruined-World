@@ -373,22 +373,6 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
     return detected
 
 
-def trap_preflight_summary(jp_text: str, trap_count: int) -> str:
-    """Tính dung lượng nguồn và ngưỡng bẫy tiền kiểm khớp với preflight_validator.py."""
-    char_count = len(jp_text)
-    if char_count < 2500:
-        level, trap_cap = "Ngắn (<2.5k)", 3
-    elif char_count <= 5000:
-        level, trap_cap = "Tiêu chuẩn (2.5k-5k)", 5
-    else:
-        level, trap_cap = "Dài (>5k)", 7
-    min_traps = min(trap_count, trap_cap)
-    return (
-        f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
-        f"**Ngưỡng bẫy tiền kiểm:** `{min_traps}` bẫy (phát hiện `{trap_count}` bẫy; trần `{trap_cap}`)"
-    )
-
-
 def collect_variant_occurrences(
     lines: list[str],
     variants: list[str],

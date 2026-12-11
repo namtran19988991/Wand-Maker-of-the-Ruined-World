@@ -1,0 +1,80 @@
+{
+  "agent": "novel-editor",
+  "chapter": 98,
+  "aligned_sha256": "880b284ae5b5aefff59cc1df696003da5d9be24380ff5f420b4d39b34fc7aa07",
+  "summary": "Bản dịch Chương 98 bám sát nguyên tác, giữ đúng giọng điệu hài hước đời thường của Oori và tuân thủ chuẩn niệm chú, kính ngữ. Phát hiện 9 lỗi cần điều chỉnh rải rác ở lỗi dịch nhầm nghĩa từ đa nghĩa/bám cấu trúc nhánh trái, thiếu từ do gõ sót và lạm dụng từ khẩu ngữ ('chẳng', 'xịt') trong đoạn trần thuật/giải thích trung tính.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Trong thời gian tôi chết, ở Okutama đã hình thành hai loại đặc sản lớn.",
+      "proposed_text": "Trong thời gian tôi chết, ở Okutama về cơ bản đã hình thành hai loại đặc sản.",
+      "reason": "Sửa lỗi dịch nhầm '大きく分けて' (chia làm / về cơ bản) thành tính từ 'lớn' bổ nghĩa cho đặc sản.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Nghe nói nhờ công sức của Tri Chu Phù Thủy, gạo Okutamai đã được hợp tác với các cơ quan nghiên cứu bên ngoài để lai tạo, cải tiến từ giống lúa thời đại trước và tối ưu hóa cho thổ nhưỡng Okutama, nên giá đấu giá gạo mới năm nào cũng lập kỷ lục.",
+      "proposed_text": "Nghe nói Tri Chu Phù Thủy đã dốc sức hợp tác với các cơ quan nghiên cứu bên ngoài để lai tạo, cải tiến giống lúa thời đại trước và tối ưu hóa cho thổ nhưỡng Okutama, giúp gạo Okutamai năm nào cũng lập kỷ lục giá đấu giá gạo mới.",
+      "reason": "Tách rõ chủ thể hợp tác là Tri Chu Phù Thủy để tránh ghép chủ ngữ 'gạo Okutamai' với động từ bị động vô lý 'đã được hợp tác'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 3,
+      "line_approx": 79,
+      "current_text": "Và nếu Mokutan không ghét tôi, thì chẳng có lý do gì để không lấy ra cả.",
+      "proposed_text": "Và nếu Mokutan không ghét tôi, thì không có lý do gì để không lấy ra cả.",
+      "reason": "Đổi 'chẳng' thành 'không' để giữ giọng trần thuật tự sự trung tính, mộc mạc đúng với câu gốc '理由はない'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 4,
+      "line_approx": 103,
+      "current_text": "Tôi chẳng ngại ngần xoa nắn cằm, tóc rồi hai bên sườn cưng nựng con bé, khiến Mokutan lăn kềnh ra sàn ngửa bụng lên, người mềm nhũn ra.",
+      "proposed_text": "Tôi không ngại ngần xoa nắn cằm, tóc rồi hai bên sườn cưng nựng con bé, khiến Mokutan lăn kềnh ra sàn ngửa bụng lên, người mềm nhũn ra.",
+      "reason": "Đổi 'chẳng' thành 'không' cho '遠慮なく' trong lời kể trần thuật thông thường.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 5,
+      "line_approx": 105,
+      "current_text": "Dù đã biến thành hình người nhưng cử chỉ vẫn chẳng khác gì hồi còn là con non, làm tôi càng nhìn càng bất giác mỉm cười.",
+      "proposed_text": "Dù đã biến thành hình người nhưng cử chỉ vẫn không khác gì hồi còn là con non, làm tôi càng nhìn càng bất giác mỉm cười.",
+      "reason": "Đổi 'chẳng' thành 'không' cho '変わらなくて' để giữ giọng văn kể chuyện tự nhiên, không khẩu ngữ hóa thừa.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 117,
+      "current_text": "Nhìn cô ấy đang cầm chiếc hót rác thì có vẻ là đang dọn dẹp giúp tôi, nhưng cây chổi lại bị đánh rơi xuống sàn.",
+      "proposed_text": "Nhìn cô ấy đang cầm chiếc hót rác thì có vẻ là đang dọn dẹp giúp tôi, nhưng cây chổi lại rơi xuống sàn.",
+      "reason": "Bỏ bị động hóa vô lý ('bị đánh rơi') khi người làm rơi chổi là Hiyori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 185,
+      "current_text": "Sau chiếc khăn tay, kem dưỡng tay, gương cầm tay và kem chống nắng rất ra dáng con gái lại lòi ra một khẩu súng ngắn khiến tôi hơi chùn tay.",
+      "proposed_text": "Sau chiếc khăn tay, kem dưỡng tay, gương cầm tay và kem chống nắng rất ra dáng con gái lại lòi ra một khẩu súng ngắn khiến tôi hơi khựng lại.",
+      "reason": "Sửa lỗi dịch sai nghĩa từ đa nghĩa 'ちょっと引く' thành 'hơi chùn tay' không khớp ngữ cảnh vì Oori chỉ đang đứng nhìn Hiyori lấy đồ ra.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 8,
+      "line_approx": 219,
+      "current_text": "Chỉ có điều, ma pháp tự cường hóa hay ma pháp trị liệu cũng bị suy giảm theo, còn những phép như ma pháp trở về thì dòng chảy ma lực sẽ bị nhiễu loạn dẫn đến xịt, nên không gian suy giảm ma pháp cũng có mặt lợi mặt hại.",
+      "proposed_text": "Chỉ có điều, ma pháp tự cường hóa hay trị liệu cũng bị suy giảm, còn các phép như ma pháp trở về bị nhiễu loạn dòng chảy ma lực nên không kích hoạt được, vì thế không gian suy giảm ma pháp cũng có mặt lợi mặt hại.",
+      "reason": "Trả từ kỹ thuật trung tính '不発してしまう' trong câu giải thích cơ chế về đúng tầng từ vựng ('không kích hoạt được'), thay cho khẩu ngữ 'xịt'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.6"
+    },
+    {
+      "id": 9,
+      "line_approx": 249,
+      "current_text": "Hình như cô ấy muốn được mát-xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát-xa để học một bài bản tử tế mới được.",
+      "proposed_text": "Hình như cô ấy muốn được mát-xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát-xa để học cách mát-xa bài bản mới được.",
+      "reason": "Khắc phục lỗi thiếu danh từ sau 'một' ('học một bài bản tử tế'), khôi phục đúng nghĩa 'ちゃんとしたマッサージ法を勉強しておこう'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    }
+  ]
+}

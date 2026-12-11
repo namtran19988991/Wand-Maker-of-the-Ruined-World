@@ -1,0 +1,44 @@
+{
+  "chapter": 98,
+  "locked_sentences": [
+    {
+      "jp_start_line": 26,
+      "jp_sentence": "蜘蛛の魔女の尽力により、外部の研究機関と提携し前時代の品種を掛け合わせ改良し奥多摩の風土に最適化されたおくた米は、新米の競り値を毎年更新しているとか。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nghe nói nhờ công sức của Tri Chu Phù Thủy, gạo Okutamai đã được hợp tác với các cơ quan nghiên cứu bên ngoài để lai tạo, cải tiến từ giống lúa thời đại trước và tối ưu hóa cho thổ nhưỡng Okutama, nên giá đấu giá gạo mới năm nào cũng lập kỷ lục.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách cụm định ngữ nhánh trái dài thành vế thuận chiều, giữ sắc thái nghe kể và giọng tường thuật trung tính."
+    },
+    {
+      "jp_start_line": 74,
+      "jp_sentence": "主に保有魔力最大値がゼロになる事によって起こる魔法的死は、世界からの完全消滅であり、蘇生魔法でも復活できない。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Cái chết ma pháp, chủ yếu xảy ra khi mức ma lực sở hữu tối đa giảm về không, là sự biến mất hoàn toàn khỏi thế giới và ngay cả ma pháp hồi sinh cũng không thể hồi phục được.",
+      "note": "Giữ nhịp giải thích khách quan, dùng \"không thể\" thay \"chẳng thể\", tránh nâng cấp từ \"thế giới\"."
+    },
+    {
+      "jp_start_line": 160,
+      "jp_sentence": "塵取りを持っているところを見ると掃除をしてくれていたようだが、箒を取り落としてしまっている。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nhìn cô ấy đang cầm chiếc hót rác thì có vẻ là đang dọn dẹp giúp tôi, nhưng cây chổi lại bị đánh rơi xuống sàn.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Làm rõ vế suy đoán và vế kết quả hiện tại, giữ giọng tự sự trung tính không thêm từ cảm thán."
+    },
+    {
+      "jp_start_line": 242,
+      "jp_sentence": "ヒヨリは頭を抱え悲鳴を上げて悶え苦しんだが、脈絡の無い不可解な発作の後、「もってくれよ、私の正気！」と異常な気合の入れ方をして床にシートを敷き寝転がった。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Hiyori ôm đầu hét lên đầy đau khổ, nhưng sau cơn phát tác khó hiểu không chút mạch lạc đó, cô ấy lại lấy tinh thần một cách khác thường với câu \"Giữ vững nhé, lý trí của tôi!\", rồi trải tấm lót ra sàn và nằm xuống.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Giữ trình tự hành động, dùng \"khác thường\" cho 異常, tránh từ cấm và không bôi thêm tâm lý."
+    },
+    {
+      "jp_start_line": 310,
+      "jp_sentence": "特にヒヨリのカードは一番スゴイやつなので「このお方をどなたと心得る！　恐れ多くも世界最強、青の魔女にあらせられるぞ！　控えい！」みたいな使い方もできる。つよい。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Đặc biệt, thẻ của Hiyori là loại lợi hại nhất, nên còn có thể dùng để hô lên rằng \"Các ngươi biết vị này là ai không! Chính là Lam Phù Thủy mạnh nhất thế giới đấy! Mau lùi xuống!\". Quá mạnh.",
+      "reference": "expression-guide.md Mục 3.5",
+      "note": "Bỏ lối dẫn máy móc \"...kiểu\" trước ngoặc kép (Mục 3.5), tránh bẫy \"hơn bao giờ hết\", \"gia hỏa\" và từ cổ trang."
+    }
+  ]
+}

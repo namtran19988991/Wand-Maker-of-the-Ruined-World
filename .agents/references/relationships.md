@@ -129,3 +129,4 @@
 | Yamagami Shouma | Giáo sư Dodo | **em** | **Giáo sư** | Sinh viên với giáo sư hướng dẫn; kính trọng nhưng hay than phiền vì bị soi mói. |
 | Lam Phù Thủy | Yamagami Shouma | **tôi** | **cậu** | Điềm tĩnh, đánh giá cao bài thuyết trình và lịch sự xin bản sao luận văn cùng dữ liệu thí nghiệm. |
 | Yamagami Shouma | Lam Phù Thủy | **tôi** | **ngài** | Kính sợ trước huyền thoại sống, lúng túng lễ phép; dẫn chuyện gọi 'Lam Phù Thủy' hoặc 'cô ấy'. |
+| Mokutan | Oori Kenshi (Tôi) | **em** | **Oori** | Thân thiết, hồn nhiên kiểu trẻ nhỏ sau khi biến hình người; tự nhận tên là 'Mokutan Đáng Yêu Quá' và gọi Hiyori là 'Lam Phù Thủy' (Chương 98). |

@@ -129,6 +129,9 @@
 | 除霊魔法 | **Ma pháp trừ tà** | Hệ ma pháp | Ma pháp có hiệu quả đặc biệt với ma vật hệ hồn ma, dùng để thu được Gremlin hồn ma giữ nguyên trạng thái vô hình (Chương 95). |
 | 脱影病 (だつえいびょう) / シェイド・シンドローム | **Bệnh mất bóng / Shade Syndrome** | Bệnh truyền nhiễm ma pháp | Bệnh truyền nhiễm lây qua bóng người bùng phát 30 năm trước; khiến bóng có ý chí riêng hút ma lực chủ nhân, có thể gây cái chết ma pháp (Ch 96). |
 | 弱化影 | **Bóng suy yếu** | Chế phẩm phòng bệnh | Mầm bệnh mất bóng đã giảm độc lực, lưu trữ tại bệnh viện các nước để tiêm phòng tạo miễn dịch vĩnh viễn (Ch 96). |
+| 転移魔法 | **Ma pháp dịch chuyển** | Hệ thống ma pháp | Ma pháp dịch chuyển vật vô cơ cự ly dưới 1 km; hạ cấp tiêu hao 50K ma lực, dùng để khoét lõi Gremlin cấu trúc đa tầng (chương 98). |
+| 魔法減衰空間 / 魔法減衰力場 | **Không gian suy giảm ma pháp / Trường lực suy giảm ma pháp** | Hệ thống ma pháp | Trường lực tạo ra khi cho Hollow Silver tiếp xúc với bùa hộ mệnh, làm suy giảm uy lực ma pháp không phân biệt và vô hiệu hóa thần chú then chốt đơn giản (chương 98). |
+| 詠唱魔法封印魔法 | **Ma pháp phong ấn ma pháp niệm chú** | Hệ thống ma pháp | Loại ma pháp phong ấn việc thi triển ma pháp niệm chú được nhắc đến trong chương 98. |
 
 ---
 
@@ -267,9 +270,10 @@
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
-| 深淵金 (アビスゴールド) | **Abyss Gold** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
+| 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / Kim loại ma lực tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
+| 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98; chờ duyệt nếu muốn Việt hóa). |
 
 ---
 
@@ -467,6 +471,10 @@
 | 山上式 | **Phương pháp Yamagami** | Hệ thống kỹ thuật Gremlin | Hệ thống Gremlin tổ hợp hình học do Yamagami Shouma phát triển dựa trên thiết bị điện thời đại trước; được Kenshi kết hợp với kiểu Ma Vương để nâng cấp Kyanos mẫu 2111 (Ch 96). |
 | 正二十四胞体 | **Khối 24-cell** | Hình học bốn chiều | Cấu trúc hình học bốn chiều của phần lõi tạo tác Quodenents tại Vương quốc Rus, vượt trên cấu trúc ba chiều của Gremlin Ma Vương (Ch 97). |
 | シェルピンスキー二十面体 | **Nhị thập diện Sierpinski** | Gremlin hình học | Mẫu Gremlin khối hình học mới do Kenshi chế tác để gửi trêu Yamagami Shouma sau 5 fractal thập nhị diện đều (Ch 97). |
+| おくた米 | **Gạo Okutamai** | Đặc sản / Lương thực | Gạo thương hiệu cao cấp trồng tại Okutama nhờ Fuyou khôi phục ruộng bỏ hoang và Tri Chu Phù Thủy hợp tác lai tạo (chương 98). |
+| イナバヒメ | **Inabahime** | Đặc sản / Lương thực | Giống gạo cao cấp nổi tiếng của vùng Tohoku, sánh ngang với gạo Okutamai (chương 98). |
+| スパイダーシルク | **tơ nhện** | Vật liệu / Đặc sản | Vải tơ nhện đặc sản Okutama chia từ cấp 1 đến cấp 3, bền nhẹ, khó bám bẩn và có kháng ma pháp nhẹ (chương 98). |
+| 超越者証明書 | **Giấy chứng nhận người siêu việt** | Giấy tờ / Vật phẩm | Thẻ định danh làm bằng Hollow Silver dùng để chứng minh thân phận người siêu việt, kiêm hộ chiếu và phù hiệu hợp tác (chương 98). |
 
 ---
 

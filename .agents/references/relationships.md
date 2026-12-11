@@ -130,3 +130,6 @@
 | Lam Phù Thủy | Yamagami Shouma | **tôi** | **cậu** | Điềm tĩnh, đánh giá cao bài thuyết trình và lịch sự xin bản sao luận văn cùng dữ liệu thí nghiệm. |
 | Yamagami Shouma | Lam Phù Thủy | **tôi** | **ngài** | Kính sợ trước huyền thoại sống, lúng túng lễ phép; dẫn chuyện gọi 'Lam Phù Thủy' hoặc 'cô ấy'. |
 | Mokutan | Oori Kenshi (Tôi) | **em** | **Oori** | Thân thiết, hồn nhiên kiểu trẻ nhỏ sau khi biến hình người; tự nhận tên là 'Mokutan Đáng Yêu Quá' và gọi Hiyori là 'Lam Phù Thủy' (Chương 98). |
+| Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, trang trọng với người mới gặp; tự giới thiệu bằng Soul Name. |
+| Oori Kenshi (Tôi) | Mamono-kun | **tôi** | **anh** | Ban đầu tưởng kappa thật và hô thách thức hài hước, sau hỏi chuyện lịch sự; dẫn chuyện gọi gã kappa. |
+| Mamono-kun | Tri Chu Phù Thủy | **tôi** | **Tri Chu Phù Thủy-sama** | Rất cung kính (đại từ thay thế: ngài); muốn cô xem xét lại việc điều tra ma vật ở Okutama. |

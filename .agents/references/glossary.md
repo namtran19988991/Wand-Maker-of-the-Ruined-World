@@ -353,6 +353,7 @@
 | 品川マテリアル | **Shinagawa Material** | Tổ chức | Công ty công nghiệp kim loại cỡ siêu lớn tại quận Shinagawa phát triển từ nhà máy gia công kim loại do Kế Hỏa Phù Thủy sáng lập và 0933 từng sở hữu; đời thứ tư do Tetsui Yuuma làm chủ (Chương 92). |
 | 魔人支援協会 | **Hiệp hội Hỗ trợ Ma nhân** | Tổ chức | Tổ chức do gia tộc Truyền Hỏa thành lập mới để hỗ trợ cuộc sống cho Tsubaki, Sekitan và Mokutan thay cho việc từ bỏ quyền lợi gia tộc (Chương 93). |
 | 防衛省 | **Bộ Quốc phòng** | Tổ chức | Cơ quan kế nhiệm Đội cảnh vệ thời kỳ hậu thảm họa; nhiều vị trí quan trọng do người của gia tộc Yamagami nắm giữ. |
+| 日本魔物学会 | **Hội Ma vật học Nhật Bản** | Tổ chức | Hiệp hội học thuật nghiên cứu ma vật; Mamono-kun là Phó Chủ tịch. |
 
 ---
 
@@ -411,6 +412,7 @@
 | 国立市 (Kunitachi-shi) | **Thành phố Kunitachi** | Địa danh | Thành phố thuộc Tokyo nằm trong địa bàn quản lý của Cương Thi Phù Thủy. |
 | 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
 | ルーシ王国 | **Vương quốc Rus** | Quốc gia | Quốc gia nội lục khép kín thuộc lãnh thổ Nga cũ, dân số khoảng 600.000 người, hưng thịnh từ sau thảm họa Gremlin nhờ tạo tác Quodenents; quê hương của phù thủy sử dụng ma pháp hồi sinh (Ch 97). |
+| 魔物園 | **Vườn ma vật** | Địa điểm | Tương đương vườn thú của thời đại trước. |
 
 ---
 
@@ -475,6 +477,7 @@
 | イナバヒメ | **Inabahime** | Đặc sản / Lương thực | Giống gạo cao cấp nổi tiếng của vùng Tohoku, sánh ngang với gạo Okutamai (chương 98). |
 | スパイダーシルク | **tơ nhện** | Vật liệu / Đặc sản | Vải tơ nhện đặc sản Okutama chia từ cấp 1 đến cấp 3, bền nhẹ, khó bám bẩn và có kháng ma pháp nhẹ (chương 98). |
 | 超越者証明書 | **Giấy chứng nhận người siêu việt** | Giấy tờ / Vật phẩm | Thẻ định danh làm bằng Hollow Silver dùng để chứng minh thân phận người siêu việt, kiêm hộ chiếu và phù hiệu hợp tác (chương 98). |
+| 幻灯機 (げんとうき) | **Đèn chiếu hình** | Thiết bị | Tiền thân máy chiếu slide, dùng ở rạp chiếu phim tại Tokyo. |
 
 ---
 
@@ -498,6 +501,7 @@
 | フラワーコーラ | **Flower Cola** | Đặc sản / Đồ uống | Thức uống giả cola chế biến từ thành phần thực vật, đặc sản mới của quận Taito ra mắt sau khi phát hành tiền tệ mới. |
 | 賽の河原 (Sai no Kawara) | **Sai no Kawara** | Điển tích văn hóa | Bờ sông nơi vong linh trẻ nhỏ xếp tháp đá trong tín ngưỡng dân gian Nhật Bản; trò xếp đá bên sông (Sai no Kawara). |
 | 放火ックス | **Mây mưa phóng hỏa** | Tiếng lóng / Khái niệm | Cách gọi hài hước chỉ hành vi sinh sản bằng cách cùng phóng hỏa của Kế Hỏa Phù Thủy (chương 34, 90, 91). |
+| ソウルネーム | **Soul Name** | Văn hóa | Biệt danh đại diện bản thân, không phải tên thật. |
 
 ---
 

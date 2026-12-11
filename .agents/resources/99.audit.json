@@ -1,0 +1,40 @@
+﻿{
+    "agent":  "novel-editor",
+    "chapter":  99,
+    "aligned_sha256":  "830f8a8389f18ac914b13b03e0a9aed87b37231483612c9595699af49cf1633b",
+    "summary":  "Bản dịch khớp gốc tốt, đủ ý, ít bôi vẽ; các cờ dung lượng (block 6, 10, 16) là dương tính giả do thoại/âm thanh ngắn. Chỉ có vài chỗ gượng hoặc sai kết hợp từ cần sửa nhẹ.",
+    "proposals":  [
+                      {
+                          "id":  1,
+                          "line_approx":  105,
+                          "current_text":  "Ngược lại, bắt đầu quen nhau sắp hai tháng rồi mà số lần hẹn hò vẫn là không mới đúng là lạ.",
+                          "proposed_text":  "Ngược lại, quen nhau sắp hai tháng rồi mà số lần hẹn hò vẫn còn bằng không thì mới là lạ.",
+                          "reason":  "Cụm \"vẫn là không mới đúng là lạ\" ghép gượng, khó hiểu; \"ゼロなのがおかしい\" cần đọc là việc số lần bằng không mới là điều lạ.",
+                          "reference":  "Trụ cột 1: Cấm Translationese \u0026 Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+                      },
+                      {
+                          "id":  2,
+                          "line_approx":  173,
+                          "current_text":  "Vừa mới sa sút vì mát-xa thất bại, tưởng thế rồi thì lại bị rủ đi hẹn hò.",
+                          "proposed_text":  "Vừa mới chán nản vì mát-xa thất bại, thế rồi lại bị rủ đi hẹn hò.",
+                          "reason":  "\"Sa sút\" lệch trường nghĩa so với 落ち込んで (tinh thần chán nản); \"tưởng thế rồi\" mơ hồ, dịch sát かと思ったら là nối tiếp bất ngờ.",
+                          "reference":  "Trụ cột 1: Cấm Translationese \u0026 Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+                      },
+                      {
+                          "id":  3,
+                          "line_approx":  277,
+                          "current_text":  "Câu chuyện bắt đầu thống nhất theo hướng cho rằng lộ trình thế này có vẻ được.",
+                          "proposed_text":  "Cuộc bàn bạc bắt đầu ngã ngũ theo hướng lộ trình thế này là ổn.",
+                          "reason":  "Câu Việt lủng củng, \"thống nhất theo hướng cho rằng... có vẻ được\" chồng lớp; gọn lại giữ đúng ý 話がまとまり始める.",
+                          "reference":  "Trụ cột 1: Cấm Translationese \u0026 Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+                      },
+                      {
+                          "id":  4,
+                          "line_approx":  319,
+                          "current_text":  "Tạo hình tuyệt vời, lại còn vừa vặn hoàn hảo.",
+                          "proposed_text":  "Tạo hình tuyệt vời, lại còn vừa vặn.",
+                          "reason":  "\"Hoàn hảo\" là phó từ mức độ không có trong 素晴らしい造形、そしてフィット感 (chỉ nêu cảm giác vừa vặn).",
+                          "reference":  "Trụ cột 2: Cấm bôi vẽ \u0026 Diễn đạt lê thê"
+                      }
+                  ]
+}

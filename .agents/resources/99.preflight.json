@@ -1,0 +1,45 @@
+{
+  "chapter": 99,
+  "locked_sentences": [
+    {
+      "jp_start_line": 18,
+      "jp_sentence": "ヒヨリの特異な身体内部構造に最適化したマッサージ方法を探求するために聴診器を持ち出すところまでは黙ってされるがままでいてくれたのだが、鍼灸針を刺して人間との反応の違いを調べようとしたところでヒヨリが怒り、マッサージをやめさせられた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Để tìm phương pháp mát-xa tối ưu cho cấu tạo bên trong cơ thể đặc biệt của Hiyori, đến đoạn tôi lấy ống nghe ra thì cô ấy vẫn im lặng để mặc tôi làm. Nhưng đến lúc tôi định châm kim châm cứu vào để kiểm tra sự khác biệt về phản ứng so với con người, Hiyori nổi giận và bắt tôi dừng mát-xa.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Xử lý cụm định ngữ dài ở đầu câu và tách vế tại のだが để rõ trình tự nhân quả, tránh dịch bị động gượng."
+    },
+    {
+      "jp_start_line": 116,
+      "jp_sentence": "こう、あの、「お前は俺の彼女だ。泣かせたりしないぜ（キリッ）」みたいな。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Như là, ờm, câu \"Em là bạn gái của anh. Anh sẽ không làm em khóc đâu (mặt nghiêm túc)\" ấy.",
+      "reference": "expression-guide.md Mục 3.5",
+      "note": "Tránh lối dẫn máy móc kiểu trước ngoặc kép (Mục 3.5), giữ trọn ngập ngừng và sắc thái khuôn mẫu hài hước."
+    },
+    {
+      "jp_start_line": 182,
+      "jp_sentence": "どうやら恋愛弱者大利賢師にも分かるような説明を考えてくれたらしいヒヨリは、やがて考えをまとめ、頷いて言った。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Hiyori có vẻ đã nghĩ ra cách giải thích để ngay cả kẻ yếu kém chuyện yêu đương như Oori Kenshi cũng hiểu được; một lát sau, cô ấy tổng hợp xong suy nghĩ, gật đầu rồi nói.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa chủ ngữ Hiyori lên đầu câu thay vì kẹp sau định ngữ dài (Mục 1.2), giữ sắc thái suy đoán của どうやら...らしい."
+    },
+    {
+      "jp_start_line": 264,
+      "jp_sentence": "古寺を訪ね、何かの肉塊をコネてせっせと生肉団子を作っていた蜘蛛の魔女に事情を説明し、助けを乞うと、しばらくの沈黙の後にまず褒められた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tôi đến ngôi chùa cổ, giải thích sự tình và nhờ Tri Chu Phù Thủy giúp đỡ lúc cô ấy đang chăm chỉ nhào một khối thịt gì đó để làm thịt viên sống. Sau một lúc im lặng, trước hết cô ấy lại khen tôi.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gỡ định ngữ nhánh trái dài trước Tri Chu Phù Thủy (Mục 1.2) và chuyển vế bị động cuối câu sang chủ động tự nhiên."
+    },
+    {
+      "jp_start_line": 352,
+      "jp_sentence": "話によれば、「幻灯機げんとうき」というスライド映写機の原型にあたる機械を使った映画館が東京にあるらしい。ランプとレンズを使い、ガラスに描かれた絵を銀幕に拡大投影する方式で、音は声優や音響担当が拡声魔法を使いライブで流す。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Nghe cô ấy kể thì ở Tokyo có rạp chiếu phim sử dụng loại máy gọi là \"đèn chiếu hình\", tiền thân của máy chiếu slide. Máy hoạt động theo cách dùng đèn và thấu kính để phóng to tranh vẽ trên kính lên màn bạc, còn âm thanh thì do diễn viên lồng tiếng và nhân viên âm thanh dùng ma pháp khuếch đại âm thanh phát trực tiếp.",
+      "reference": "style-guide.md Mục 8",
+      "note": "Giữ nhịp giải thích trung tính, bỏ ruby げんとうき (style-guide.md Mục 8.5) và dùng chuẩn thuật ngữ ma pháp khuếch đại âm thanh."
+    }
+  ]
+}

@@ -7,6 +7,8 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 
 Áp dụng khi người dùng yêu cầu dịch một chương của dự án. Đọc [quy tắc dịch](../../rules/01-translation-core.md), [quy tắc văn phong](../../rules/02-anti-ai-style.md) và [sổ tay CLI](../../references/tooling-guide.md) (cách chọn Python trên Windows, danh mục cờ CLI đầy đủ). Các lệnh chạy từ gốc workspace với Python 3.9 trở lên.
 
+Áp dụng **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` xuyên suốt Pha 1–3, cho cả câu khóa và mọi đoạn trong bản dịch.
+
 ## Pha 1. Xác định nguồn và tiền kiểm
 
 1. **Xác định nguồn chương:**
@@ -33,7 +35,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
      | Từ 2.500 đến 5.000 ký tự | 4 |
      | Trên 5.000 ký tự | 5 |
 
-   - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên; dùng `special_structure_exception` khi cần điều chỉnh cú pháp (bắt buộc ghi `reference` dẫn chiếu `expression-guide.md`, ví dụ `expression-guide.md Mục 1.2`). Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
+   - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên. Khi cần điều chỉnh cú pháp, dùng `special_structure_exception` và ghi `reference` theo dạng `expression-guide.md Mục <mã mục đã áp dụng>`. Chọn mục theo dấu hiệu trong câu JP và cách xử lý thực tế. Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
    - Đối chiếu **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` trước khi chốt `locked_vietnamese` và ghi ngắn gọn điểm cần lưu ý vào `note` (1 dòng).
 5. **Kiểm định tiền kiểm:** Chạy `preflight_validator.py` trên file đã ghi; xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi sang Pha 2. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
 
@@ -48,7 +50,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 - Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm. Nếu khi đọc xuôi cả đoạn thấy câu đã khóa ở Pha 1 cần chỉnh lại cho mượt mạch, **được phép tinh chỉnh trực tiếp trong `[số].md`** (không bắt buộc sửa ngược lại `preflight.json`; nếu chỉnh đáng kể thì ghi chú ngắn khi bàn giao).
 - Xuất `[số].md` ở gốc workspace với tiêu đề `# Chương [số]: [Tên chương]`, cách đoạn một dòng trống và chuẩn dấu câu theo rules.
 - Chạy `linter.py [số].md` trên file đã ghi (sau mỗi lần sửa, chạy lại trên toàn file). Rà cảnh báo theo tiếng Nhật và giữ cách diễn đạt đã đúng nghĩa, đúng giọng; nếu nghi **dương tính giả** từ `linter.py`, xác minh theo quy trình tại `tooling-guide.md`, không sửa câu chữ chỉ để dọn sạch warning.
-- Dùng [checklist](checklist.md) để kiểm phần nghiệp vụ mà Linter không tự đo được.
+- Dùng [phần rà chất lượng bản dịch](checklist.md#rà-chất-lượng-bản-dịch) để đối chiếu thủ công với nguyên tác.
 
 ## Pha 4. Căn chỉnh và kiểm toán độc lập
 
@@ -63,8 +65,4 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    - Luôn chạy `entity_recorder.py search` trước khi ghi nhân vật, quan hệ hoặc thuật ngữ mới; đánh dấu mục còn nghi vấn để người dùng duyệt.
    - **Câu niệm chú:** Mọi câu niệm chú mới xuất hiện trong chương bắt buộc lưu vào Mục 3 của `glossary.md` (tra trước bằng cả từ khóa tiếng Việt lẫn ký tự/từ phiên âm chia lẻ trên các chương trước để đồng nhất và tránh ghi trùng).
    - **Biến thể / biệt danh mới:** Khi nhân vật hoặc thuật ngữ đã có xuất hiện dưới cách gọi, biệt danh hoặc biến thể JP mới, dùng `entity_recorder.py alias` để nối thêm vào mục tương ứng (không sửa đè mục cũ nếu có xung đột).
-2. **Báo cáo bàn giao ngắn gọn:**
-   - Dẫn liên kết `[số].md` và nêu trạng thái thực tế của: kiểm định cơ học, cảnh báo đã rà, audit độc lập, Studio (chỉ đưa URL khi đã xác nhận dịch vụ chạy đúng workspace và chương) và mục cập nhật thực thể.
-   - **Nếu có xung đột tiền lệ:** Bắt buộc nêu rõ: tên tệp tham chiếu bị xung đột, cụm gốc JP, bản ghi hiện tại trong tệp tham chiếu, bản đang dùng theo các chương gần nhất (nêu số chương), xác nhận đang áp dụng theo tiền lệ chương gần nhất và đề xuất cập nhật để người dùng quyết định.
-   - **Nếu nghi dương tính giả từ `linter.py`:** Thêm ghi chú ngắn ở cuối báo cáo (cụm bị khớp, vị trí dòng/block, từ ghép hợp lệ đã giữ nguyên) để người dùng kiểm tra và điều chỉnh script.
-   - Nêu rõ kiểm tra nào còn thiếu hoặc tệp tham chiếu nào phải mở trực tiếp (kèm lý do); giữ danh sách đề xuất chi tiết trong audit hoặc Studio.
+2. **Báo cáo bàn giao ngắn gọn.** Dùng [mẫu báo cáo bàn giao](checklist.md#báo-cáo-bàn-giao) sau khi đã cập nhật thực thể.

@@ -88,7 +88,7 @@
           },
           "reference": {
             "type": "string",
-            "description": "Bắt buộc với special_structure_exception và khi có tham khảo tài liệu (ví dụ: 'expression-guide.md Mục 1.2')."
+            "description": "Bắt buộc với special_structure_exception và khi có tham khảo tài liệu. Khi dẫn expression-guide.md, ghi theo dạng 'expression-guide.md Mục <mã mục đã áp dụng>', chọn mục theo dấu hiệu trong câu JP và cách xử lý thực tế."
           },
           "note": {
             "type": "string",

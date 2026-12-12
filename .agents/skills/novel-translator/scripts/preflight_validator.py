@@ -151,7 +151,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                 if not ref:
                     errors.append(
                         f"Câu khóa #{idx} (special_structure_exception): Bắt buộc phải có trường 'reference' "
-                        "dẫn chiếu 'expression-guide.md Mục 1' hoặc mục cụ thể đã dùng."
+                        "dẫn chiếu 'expression-guide.md Mục X.Y' hoặc 'expression-guide.md Mục X' tương ứng."
                     )
                     missing_ref_reported = True
             elif l_type != "clause_parity_lock":
@@ -165,7 +165,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             if STYLE_REFERENCE.search(ref) and not SECTION_REFERENCE.search(ref):
                 errors.append(
                     f"Câu khóa #{idx} (reference): Khi dẫn chiếu hướng dẫn cần ghi rõ số Mục cụ thể "
-                    "(ví dụ: 'expression-guide.md Mục 1.2')."
+                    "(dạng: 'expression-guide.md Mục X.Y' hoặc 'expression-guide.md Mục X')."
                 )
 
     # 5. Quét từ cấm trên phương án tiếng Việt

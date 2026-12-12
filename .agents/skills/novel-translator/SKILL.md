@@ -33,19 +33,20 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
      | Từ 2.500 đến 5.000 ký tự | 4 |
      | Trên 5.000 ký tự | 5 |
 
-   - Khi nguồn quá ngắn, chọn số câu thực sự có. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên; dùng `special_structure_exception` khi cần điều chỉnh cú pháp (bắt buộc ghi `reference` dẫn chiếu `expression-guide.md`, ví dụ `expression-guide.md Mục 1.2`). Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
+   - Khi nguồn quá ngắn, chọn số câu thực sự có; ưu tiên chọn các câu khóa phân bổ cho nhiều dạng rủi ro thực có trong chương (cú pháp, sắc thái trần thuật, tầng từ vựng) thay vì dồn vào một dạng duy nhất. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên; dùng `special_structure_exception` khi cần điều chỉnh cú pháp (bắt buộc ghi `reference` dẫn chiếu `expression-guide.md`, dạng `expression-guide.md Mục X.Y` hoặc `Mục X`). Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
    - Đối chiếu **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` trước khi chốt `locked_vietnamese` và ghi ngắn gọn điểm cần lưu ý vào `note` (1 dòng).
 5. **Kiểm định tiền kiểm:** Chạy `preflight_validator.py` trên file đã ghi; xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi sang Pha 2. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
 
 ## Pha 2. Dịch tuần tự
 
 - Giữ ngôi kể, ranh giới đoạn và lượt thoại. Đối chiếu từng đơn vị nghĩa, chủ thể, thời điểm, quan hệ giữa các vế và sắc thái.
+- Tuân thủ xuyên suốt **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` cho **mọi câu đang dịch** (không chỉ các câu đã khóa ở Pha 1): giữ biên độ đủ nghĩa–tự nhiên, tránh cả bồi từ/nâng cấp lẫn gọt quá đà hoặc hạ cấp khẩu ngữ ở trần thuật/giải thích.
 - Áp dụng trực tiếp các câu `locked_vietnamese` tại đúng vị trí đã khóa, đồng thời vận dụng các nguyên tắc và kỹ thuật trong `expression-guide.md` cho toàn bộ các đoạn đang dịch (chỉ học kỹ thuật cú pháp/gọt câu, không sao chép từ lóng hay khẩu khí sang bối cảnh không tương đương).
 - Xác định rõ câu nào là lời kể lại, suy đoán, giải thích cơ chế hoặc lời thoại để giữ nguồn thông tin và mức độ biểu cảm của câu JP.
 
 ## Pha 3. Rà bản Việt và kiểm định cơ học
 
-- Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm. Nếu khi đọc xuôi cả đoạn thấy câu đã khóa ở Pha 1 cần chỉnh lại cho mượt mạch, **được phép tinh chỉnh trực tiếp trong `[số].md`** (không bắt buộc sửa ngược lại `preflight.json`; nếu chỉnh đáng kể thì ghi chú ngắn khi bàn giao).
+- Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác theo **5 Trụ cột và Mỏ neo 3 mức** (`02-anti-ai-style.md`) để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm. Nếu khi đọc xuôi cả đoạn thấy câu đã khóa ở Pha 1 cần chỉnh lại cho mượt mạch, **được phép tinh chỉnh trực tiếp trong `[số].md`** (không bắt buộc sửa ngược lại `preflight.json`; nếu chỉnh đáng kể thì ghi chú ngắn khi bàn giao).
 - Xuất `[số].md` ở gốc workspace với tiêu đề `# Chương [số]: [Tên chương]`, cách đoạn một dòng trống và chuẩn dấu câu theo rules.
 - Chạy `linter.py [số].md` trên file đã ghi (sau mỗi lần sửa, chạy lại trên toàn file). Rà cảnh báo theo tiếng Nhật và giữ cách diễn đạt đã đúng nghĩa, đúng giọng; nếu nghi **dương tính giả** từ `linter.py`, xác minh theo quy trình tại `tooling-guide.md`, không sửa câu chữ chỉ để dọn sạch warning.
 - Dùng [checklist](checklist.md) để kiểm phần nghiệp vụ mà Linter không tự đo được.

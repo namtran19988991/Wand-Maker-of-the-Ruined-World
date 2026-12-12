@@ -32,10 +32,8 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Lỗi bám máy:** Dịch rập khuôn `"Danh từ [người/kẻ mà đã...] là..."` làm câu nặng nề và mất điểm rơi.
 - **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó; đưa hành động/tiền đề lên trước hoặc chuyển định ngữ thành vế riêng, giữ đúng điểm nhấn.
 - **Ví dụ JP–VI:**
-  - JP: `けど、二年半かけて解凍しなきゃならん大氷河をたった一発の魔法で創り出した青の魔女はどうなってんだよ。`
-  - VI: *“Cơ mà tạo ra được cả một khối băng khổng lồ bắt người ta phải rã đông ròng rã suốt hai năm rưỡi chỉ bằng một phát bắn ma pháp duy nhất, Lam Phù Thủy là cái quái gì thế.”*
-  - JP: `変異学科は魔法医学科との取り合いの末に獲得した死刑囚を献体にして磁場の逆再生実験を行ったが、半身の痺れ、視覚障害、失神、脳内出血などが見られ、献体は死亡した。`
-  - VI: *“Sau cuộc tranh chấp với Khoa Y học Ma pháp, Khoa Biến dị đã có được một tử tù làm vật thí nghiệm để thử nghiệm đảo ngược từ trường, và tử tù đã xuất hiện các triệu chứng như tê nửa người, rối loạn thị giác, ngất xỉu, xuất huyết não rồi tử vong.”*
+  - JP: `分かる、分かりますよこれ、もし本当に河童が嗅覚を持っているとしたら鼻の穴の形状はこうなのではないか、という理論に基づいていますね？`
+  - VI: *“Tôi hiểu, tôi hiểu rồi. Nếu kappa thật sự có khứu giác thì có lẽ lỗ mũi của nó sẽ có hình dạng thế này. Anh dựa vào giả thuyết đó để làm, đúng không?”*
 
 ### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
 - **Dấu hiệu nhận diện:** Câu kết thúc bằng danh từ trơ trọi hoặc tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `～のだ`, `～決まっている`).
@@ -61,31 +59,23 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - JP: `渡された荷物リストには魔王から採れた素材とその詳細、価値評価が長々と何ページにも渡り記されていた。`
   - VI: *“Trong danh sách hàng hóa được đưa gồm các nguyên liệu thu được từ Ma Vương cùng chi tiết và định giá của chúng, được ghi dài dòng qua nhiều trang.”*
 
-### 1.6. Tách Bạch Trạng Thái Nền Với Hành Động Chính & Tránh Gắn Nhầm Cụm Bổ Nghĩa (`〜のまま〜する`, danh từ ghép chủ đề)
-- **Dấu hiệu nhận diện:** Chủ thể ở trạng thái nền rồi làm hành động tiếp theo (`パジャマのまま眼鏡をかけ`), hoặc danh từ ghép dễ thành `Danh từ + Hành động` (`園芸書`).
-- **Lỗi bám máy:** Ghép liền không từ nối/giới từ (*"mặc nguyên đồ ngủ đeo kính lên"*, *"sách làm vườn"*) gây gắn nhầm chủ thể.
-- **Cách xử lý:** Chỉ thêm từ nối/giới từ tối thiểu ngay chỗ dễ gắn nhầm (*"mặc nguyên đồ ngủ rồi đeo kính lên"*, *"sách về làm vườn"*); không dịch máy liên từ đầu câu sau (như `そして`) khi câu sau đã có trạng ngữ mở mạch rõ.
-- **Ví dụ JP–VI:**
-  - JP: `歯磨きをしたらパジャマのまま眼鏡をかけ、タッパーに入れていた食事を耐熱皿に移し火魔法で温める。そして加熱している間、園芸書を黙々と読む。`
-  - VI: *“Đánh răng xong, ông vẫn mặc nguyên đồ ngủ rồi đeo kính lên, chuyển phần cơm để trong hộp nhựa sang đĩa chịu nhiệt và dùng hỏa ma pháp hâm nóng. Trong lúc đợi hâm nóng, ông lặng lẽ đọc sách về làm vườn.”*
-
-### 1.7. Chuyển Vế Đưa Hành Động Lên Sát Chủ Thể Để Tránh Ngắt Mạch (`Chủ thể + Hành động, Bổ trợ giải thích`)
+### 1.6. Chuyển Vế Đưa Hành Động Lên Sát Chủ Thể Để Tránh Ngắt Mạch (`Chủ thể + Hành động, Bổ trợ giải thích`)
 - **Dấu hiệu nhận diện:** Cụm bổ trợ/giải thích tĩnh cho đối tượng đi kèm nằm xen giữa chủ thể và động từ chính, phía sau còn chuỗi hành động tiếp nối.
 - **Lỗi bám máy:** Kẹp cụm giải thích vào giữa (`"Chủ thể, người đang..., ngồi xuống..."`) làm đứt mạch và mờ chủ thể ở chuỗi hành động sau.
-- **Cách xử lý:** Gắn trực tiếp `Chủ thể + hành động` rồi đẩy phần giải thích tĩnh ra sau dấu phẩy; nhắc lại chủ ngữ ở nửa sau nếu cần nối mạch. *(Lưu ý: chỉ kéo khi vế xen giữa là giải thích tĩnh; nếu là sự kiện nguyên nhân kích hoạt phản ứng cuối câu, dùng Mục 1.8.)*
+- **Cách xử lý:** Gắn trực tiếp `Chủ thể + hành động` rồi đẩy phần giải thích tĩnh ra sau dấu phẩy; nhắc lại chủ ngữ ở nửa sau nếu cần nối mạch. *(Lưu ý: chỉ kéo khi vế xen giữa là giải thích tĩnh; nếu là sự kiện nguyên nhân kích hoạt phản ứng cuối câu, dùng Mục 1.7.)*
 - **Ví dụ JP–VI:**
   - JP: `ヒヨリは質問したい事だらけで混乱する俺と一緒に椅子に座り、体をぴったりくっつけて俺の手を握りながら何が起きたのか説明してくれた。`
   - VI: *“Hiyori ngồi xuống ghế cùng tôi, người đang bối rối với hàng tá câu hỏi trong đầu, cô ấy áp sát người vào tôi rồi nắm lấy tay tôi và giải thích chuyện gì đã xảy ra.”*
 
-### 1.8. Giữ Chiều Nhân – Quả & Chốt Bằng "Khiến / Làm" Khi Vế Giữa Là Sự Kiện Kích Hoạt (`[A của X]は、[B của Y]が〜て[C của X]`)
+### 1.7. Giữ Chiều Nhân – Quả & Chốt Bằng "Khiến / Làm" Khi Vế Giữa Là Sự Kiện Kích Hoạt (`[A của X]は、[B của Y]が〜て[C của X]`)
 - **Dấu hiệu nhận diện:** Vế nền `A` của chủ đề `X` → sự kiện xen vào `B` có chủ ngữ mới `Y` → phản ứng `C` của `X` ở cuối câu.
-- **Lỗi bám máy:** Kéo phản ứng `C` lên sát `X` (áp dụng nhầm Mục 1.7) làm đảo ngược nhân–quả (`A → C vì B`) và mất điểm rơi bất ngờ.
+- **Lỗi bám máy:** Kéo phản ứng `C` lên sát `X` (áp dụng nhầm Mục 1.6) làm đảo ngược nhân–quả (`A → C vì B`) và mất điểm rơi bất ngờ.
 - **Cách xử lý:** Giữ thuận chiều `A → B → C`, khóa lại chủ thể `X` ở cuối bằng cấu trúc gây khiến (`khiến`/`làm [X] [C]`). Nếu A và B lặp cùng ẩn dụ (`棚上げ`), biến đổi nhẹ từ ngữ vế sau để tránh lặp chữ.
 - **Ví dụ JP–VI:**
   - JP: `謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。`
   - VI: *“Vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã được gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.”*
 
-### 1.9. Tách Vế Nhượng Bộ Kẹp Giữa Ra Cuối Câu (`〜だけで...`, `〜が...`)
+### 1.8. Tách Vế Nhượng Bộ Kẹp Giữa Ra Cuối Câu (`〜だけで...`, `〜が...`)
 - **Dấu hiệu nhận diện:** Vế nhượng bộ/rào đón kẹp giữa câu hoặc đặt đầu câu trong khi trọng tâm nằm ở kết quả chính.
 - **Lỗi bám máy:** Làm đứt mạch hành động hoặc mờ kết quả trọng tâm ở cuối câu.
 - **Cách xử lý:** Tách vế nhượng bộ thành câu riêng ở cuối (nếu đủ nặng) hoặc đẩy ra sau vế kết quả (`"...cũng đã có được, dù tác dụng phụ rất nặng"`).
@@ -93,7 +83,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - JP: `変異学科は特別目立つ成果を上げていなかったが、成果に繋がっていないだけで、ずーっと地道にデータ蓄積をしていた。`
   - VI: *“Khoa Biến dị không tạo ra thành tựu nào đặc biệt nổi bật, nhưng họ vẫn luôn kiên trì tích lũy dữ liệu. Mặc dù việc đó chưa dẫn đến bất kỳ kết quả quan trọng nào.”*
 
-### 1.10. Đưa Động Từ Nhận Định / Mệnh Đề Nhận Thức Lên Đầu Câu Dài (`〜かも、まだ分かっていない`, `〜というのは流石に分かるぞ`)
+### 1.9. Đưa Động Từ Nhận Định / Mệnh Đề Nhận Thức Lên Đầu Câu Dài (`〜かも、まだ分かっていない`, `〜というのは流石に分かるぞ`)
 - **Dấu hiệu nhận diện:** Câu giải thích dài đặt toàn bộ mệnh đề phía trước và chốt động từ nhận định (`まだ分かっていない`, `流石に分かるぞ`) ở cuối.
 - **Lỗi bám máy:** Người đọc phải đọc hết câu dài mới biết đó là điều chưa rõ hay nhận thức của chủ thể.
 - **Cách xử lý:** Đưa động từ nhận định/mệnh đề nhận thức lên đầu câu (`"Cũng chưa rõ liệu..."`, `"Ngay cả tôi cũng hiểu..."`) để khóa khung nghĩa ngay từ đầu.
@@ -102,14 +92,6 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Cũng chưa rõ liệu việc gia tăng ma lực có giới hạn tối đa hay không, tức là liệu có một ngưỡng trần mà tại đó sự phát triển sẽ dừng lại và không thể tăng thêm được nữa hay không.”*
   - JP: `人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ。`
   - VI: *“Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy con người biết cử động còn đáng sợ hơn.”*
-
-### 1.11. Tách Cụm Danh Từ Lồng Ghép Nhiều Tầng Thành Mệnh Đề Chủ–Vị
-- **Dấu hiệu nhận diện:** Cụm danh từ chồng nhiều lớp sở hữu và bổ ngữ hành động (`[A]を持った[B]の[C]と同じレベルの事`).
-- **Lỗi bám máy:** Tạo chuỗi *"màn [C] của [B] bằng [A]"* nặng nề, khó rõ ai làm gì.
-- **Cách xử lý:** Chuyển cụm danh từ lồng ghép thành mệnh đề chủ–vị (`"việc [B] dùng [A] để [C]"`).
-- **Ví dụ JP–VI:**
-  - JP: `俺の銃杖ガン・ワンドを持った東北狩猟組合のダイダラボッチ狩りと同じレベルの事を、魔法陣を使って実現できるのだ。`
-  - VI: *“Họ có thể dùng ma pháp trận để thực hiện những chiến tích tương đương với việc Hiệp hội Thợ săn Tohoku dùng Súng trượng của tôi để săn Daidarabotchi.”*
 
 ---
 

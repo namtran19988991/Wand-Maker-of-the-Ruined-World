@@ -21,34 +21,35 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    - Mặc định tin tưởng kết quả `context_matcher.py` đối với các mục không bị cảnh báo. Khi tài liệu tham chiếu (`glossary.md`, `relationships.md`, `characters.md`) xung đột với tiền lệ ở các chương gần nhất trong cùng bối cảnh/giai đoạn: **ưu tiên dùng từ/danh xưng theo tiền lệ của các chương gần nhất** (không tự sửa đè mục cũ) và ghi chú báo ở Pha 5.
    - Chỉ mở phần liên quan của tài liệu tham chiếu khi CLI lỗi hoặc thiếu thông tin; ghi rõ tệp và lý do tra trực tiếp khi bàn giao.
 3. **Nạp kỹ thuật diễn đạt & quy chuẩn đặc thù:**
-   - Đọc trực tiếp toàn bộ [hướng dẫn diễn đạt](../../references/expression-guide.md) sau khi đọc nguyên tác để áp dụng xuyên suốt Pha 1 → Pha 3.
+   - Đọc trực tiếp toàn bộ [hướng dẫn diễn đạt](../../references/expression-guide.md) sau khi đọc nguyên tác để áp dụng xuyên suốt Pha 1 → Pha 3 (có thể chạy kèm `style_extractor.py --phase preflight --compact` để rà nhanh danh mục dấu hiệu cả 3 nhóm khi lập `active_guidelines`).
    - Khi tra `style-guide.md` (`1–10`), dùng `style_extractor.py` và chỉ truyền các số mục còn thiếu ngoài Mục 4.1 mà chương có dấu hiệu liên quan (chỉ đọc trực tiếp `style-guide.md` khi CLI lỗi, và ghi rõ lý do khi bàn giao).
-4. **Lập hồ sơ tiền kiểm `.agents/resources/[số].preflight.json`:**
-   - *Ngoại lệ chương đã dịch/rà:* Khi rà hoặc tiếp tục chương `>= 84` đã có `.preflight.json` đạt `preflight_validator.py` và nguồn JP không đổi, giữ nguyên file tiền kiểm đó (không cần lập lại).
-   - Lập theo [schema tiền kiểm](scripts/preflight-schema.json) (Schema v2: `chapter`, `locked_sentences`), ghi `jp_start_line` và chọn tại các vị trí nguồn khác nhau:
+4. **Lập hồ sơ tiền kiểm 2 tầng `.agents/resources/[số].preflight.json`:**
+   - Lập theo [schema tiền kiểm](scripts/preflight-schema.json) (`chapter`, `active_guidelines`, `locked_sentences`), tách riêng 2 tầng:
+     - **Tầng 1 — `active_guidelines` (Nhận diện hướng dẫn động cấp chương):** Tự rà toàn bộ nguyên tác qua đủ 3 nhóm (`1.x` cú pháp/nhịp, `2.x` sắc thái trần thuật, `3.x` dùng từ/tầng sắc thái) của `expression-guide.md`, ghi nhận mọi mã mục `X.Y` thực sự có dấu hiệu và rủi ro trong chương. Số lượng linh hoạt theo nội dung chương; **cấm liệt kê mục không liên quan**. Mỗi mục chỉ ghi gọn `code`, `sample_lines` (`1–3` số dòng tiêu biểu trong `[số]_jp.txt`, không chép câu JP) và `guardrail` (1 dòng nêu lưu ý cho chương kèm ranh giới/ngoại lệ tránh áp dụng máy móc).
+     - **Tầng 2 — `locked_sentences` (Giải phẫu & khóa mẫu câu phức tạp):** Chọn tại các vị trí nguồn khác nhau, ghi `jp_start_line`:
 
-     | Dung lượng nguồn JP | Mục tiêu câu khóa (`locked_sentences`) |
-     |---|---:|
-     | Dưới 2.500 ký tự | 2 |
-     | Từ 2.500 đến 5.000 ký tự | 4 |
-     | Trên 5.000 ký tự | 5 |
+       | Dung lượng nguồn JP | Mục tiêu câu khóa tối thiểu (`locked_sentences`) |
+       |---|---:|
+       | Dưới 2.500 ký tự | 2 |
+       | Từ 2.500 đến 5.000 ký tự | 4 |
+       | Trên 5.000 ký tự | 5 |
 
-   - Khi nguồn quá ngắn, chọn số câu thực sự có; ưu tiên chọn các câu khóa phân bổ cho nhiều dạng rủi ro thực có trong chương (cú pháp, sắc thái trần thuật, tầng từ vựng) thay vì dồn vào một dạng duy nhất. Dùng `clause_parity_lock` khi giữ nhịp JP đã cho câu Việt rõ, tự nhiên; dùng `special_structure_exception` khi cần điều chỉnh cú pháp (bắt buộc ghi `reference` dẫn chiếu `expression-guide.md`, dạng `expression-guide.md Mục X.Y` hoặc `Mục X`). Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
-   - Đối chiếu **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` trước khi chốt `locked_vietnamese` và ghi ngắn gọn điểm cần lưu ý vào `note` (1 dòng).
+     - Khi nguồn quá ngắn, chọn số câu thực sự có. Ưu tiên chọn các câu dài, cấu trúc phức tạp hoặc chồng nhiều rủi ro thuộc nhiều nhóm khác nhau trong `active_guidelines` (*lưu ý:* độ dài và độ phức tạp chỉ là tiêu chí ưu tiên chọn câu khóa ở preflight, không phải điều kiện giới hạn phạm vi áp dụng hướng dẫn). Luôn thẩm định theo cổng *Zero-Modification*: chỉ dùng `special_structure_exception` khi bản giữ nhịp thực sự gượng, mờ chủ thể hoặc sai quan hệ bổ nghĩa (bắt buộc ghi `reference` dẫn chiếu `expression-guide.md`, dạng `expression-guide.md Mục X.Y` hoặc `Mục X`); nếu giữ nhịp JP đã rõ và tự nhiên thì dùng `clause_parity_lock`. Khi gộp câu, ghi đủ câu JP và dùng số dòng của câu đầu.
+     - Đối chiếu **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` trước khi chốt `locked_vietnamese` và ghi ngắn gọn điểm cần lưu ý vào `note` (1 dòng).
 5. **Kiểm định tiền kiểm:** Chạy `preflight_validator.py` trên file đã ghi; xử lý lỗi cơ học và đối chiếu các cảnh báo ngữ cảnh trước khi sang Pha 2. Nếu công cụ chưa chạy được sau khi thử Python khả dụng, ghi rõ bước chưa xác minh. Có thể bàn giao phần đã dịch và tự đối chiếu với trạng thái bản nháp nếu vẫn có đủ nguyên tác.
 
 ## Pha 2. Dịch tuần tự
 
 - Giữ ngôi kể, ranh giới đoạn và lượt thoại. Đối chiếu từng đơn vị nghĩa, chủ thể, thời điểm, quan hệ giữa các vế và sắc thái.
 - Tuân thủ xuyên suốt **5 Trụ cột và Mỏ neo 3 mức** trong `02-anti-ai-style.md` cho **mọi câu đang dịch** (không chỉ các câu đã khóa ở Pha 1): giữ biên độ đủ nghĩa–tự nhiên, tránh cả bồi từ/nâng cấp lẫn gọt quá đà hoặc hạ cấp khẩu ngữ ở trần thuật/giải thích.
-- Áp dụng trực tiếp các câu `locked_vietnamese` tại đúng vị trí đã khóa, đồng thời vận dụng các nguyên tắc và kỹ thuật trong `expression-guide.md` cho toàn bộ các đoạn đang dịch (chỉ học kỹ thuật cú pháp/gọt câu, không sao chép từ lóng hay khẩu khí sang bối cảnh không tương đương).
+- Áp dụng trực tiếp các câu `locked_vietnamese` tại đúng vị trí đã khóa, đồng thời vận dụng toàn bộ `active_guidelines` và các nguyên tắc trong `expression-guide.md` trên **mọi đoạn đang dịch** — kể cả câu ngắn/trung bình ngoài `sample_lines` và đặc biệt tại các điểm chuyển chế độ (giữa thoại/tự sự hài hước và tường thuật gián tiếp/giải thích khách quan). Luôn thẩm định ngữ cảnh thực tế trước khi can thiệp (nhóm `1.x` chỉ chỉnh khi có vướng; nhóm `2.x/3.x` kiểm tra ngoại lệ; chỉ học kỹ thuật cú pháp/gọt câu, không sao chép từ lóng hay khẩu khí sang bối cảnh không tương đương).
 - Xác định rõ câu nào là lời kể lại, suy đoán, giải thích cơ chế hoặc lời thoại để giữ nguồn thông tin và mức độ biểu cảm của câu JP.
 
 ## Pha 3. Rà bản Việt và kiểm định cơ học
 
 - Đọc xuôi từng đoạn tiếng Việt để tìm kết hợp từ gượng, chủ thể mơ hồ, sai ngắt câu hoặc thiếu từ chức năng. Đối chiếu lại nguyên tác theo **5 Trụ cột và Mỏ neo 3 mức** (`02-anti-ai-style.md`) để trả đủ nghĩa, bỏ phần thêm và giữ tầng từ vựng, nhịp, mức độ biểu cảm. Nếu khi đọc xuôi cả đoạn thấy câu đã khóa ở Pha 1 cần chỉnh lại cho mượt mạch, **được phép tinh chỉnh trực tiếp trong `[số].md`** (không bắt buộc sửa ngược lại `preflight.json`; nếu chỉnh đáng kể thì ghi chú ngắn khi bàn giao).
 - Xuất `[số].md` ở gốc workspace với tiêu đề `# Chương [số]: [Tên chương]`, cách đoạn một dòng trống và chuẩn dấu câu theo rules.
-- Chạy `linter.py [số].md` trên file đã ghi (sau mỗi lần sửa, chạy lại trên toàn file). Rà cảnh báo theo tiếng Nhật và giữ cách diễn đạt đã đúng nghĩa, đúng giọng; nếu nghi **dương tính giả** từ `linter.py`, xác minh theo quy trình tại `tooling-guide.md`, không sửa câu chữ chỉ để dọn sạch warning.
+- Chạy `linter.py [số].md` trên file đã ghi (sau mỗi lần sửa, chạy lại trên toàn file). Đối chiếu lại bản Việt (kể cả câu ngắn/trung bình) theo bảng nhắc `active_guidelines` mà `linter.py` tự in kèm. Rà cảnh báo theo tiếng Nhật và giữ cách diễn đạt đã đúng nghĩa, đúng giọng; nếu nghi **dương tính giả** từ `linter.py`, xác minh theo quy trình tại `tooling-guide.md`, không sửa câu chữ chỉ để dọn sạch warning.
 - Dùng [checklist](checklist.md) để kiểm phần nghiệp vụ mà Linter không tự đo được.
 
 ## Pha 4. Căn chỉnh và kiểm toán độc lập

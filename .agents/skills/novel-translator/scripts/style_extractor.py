@@ -32,7 +32,6 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
 REFERENCES = PROJECT_ROOT / ".agents" / "references"
 STYLE_GUIDE_PATH = REFERENCES / "style-guide.md"
 EXPRESSION_GUIDE_PATH = REFERENCES / "expression-guide.md"
-LEGACY_EXPRESSION_SECTIONS = {"11": 1, "12": 2}
 
 STYLE_SUMMARIES = {
     1: "Cấm dấu gạch nối chia cắt từ; dùng biến âm ngọt ngào tự nhiên khi bản gốc thực sự ngọng.",
@@ -103,11 +102,6 @@ def expression_items(sections):
     return items
 
 
-def resolve_technique_code(code):
-    section, dot, subcode = code.partition(".")
-    return f"{LEGACY_EXPRESSION_SECTIONS.get(section, section)}{dot}{subcode}"
-
-
 def _compact_technique_body(body: str) -> str:
     """Rút gọn phần phân tích dài của kỹ thuật, giữ tiêu đề, dấu hiệu và cách xử lý."""
     out = []
@@ -140,7 +134,7 @@ def print_expression_pack(sections, phase, selected, *, compact: bool = False):
                     print(f"\n{_compact_technique_body(body) if compact else body}")
         return
 
-    for code in dict.fromkeys(map(resolve_technique_code, selected)):
+    for code in dict.fromkeys(selected):
         if code not in items:
             sys.exit(f"Không tìm thấy mã kỹ thuật {code} trong {EXPRESSION_GUIDE_PATH.name}.")
         print(f"\n{_compact_technique_body(items[code]) if compact else items[code]}")
@@ -252,13 +246,6 @@ def main():
 
         # Loại bỏ trùng lặp giữ nguyên thứ tự
         target_nums = list(dict.fromkeys(target_nums))
-        legacy_sections = {
-            num: LEGACY_EXPRESSION_SECTIONS[str(num)]
-            for num in target_nums if str(num) in LEGACY_EXPRESSION_SECTIONS
-        }
-        if legacy_sections:
-            expression_sections = load_expression_sections()
-            sections.update({old: expression_sections[new] for old, new in legacy_sections.items()})
         extract_sections(sections, target_nums, compact=args.compact)
 
     if args.out:

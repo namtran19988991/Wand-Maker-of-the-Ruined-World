@@ -17,7 +17,7 @@ Mỗi nguyên tắc chỉ có **một vị trí định nghĩa chính thức**; 
 |---|---|
 | `rules/01-translation-core.md` | Trung thành 100%, ngôi kể, phân đoạn/`* * *`, dấu câu cơ bản, khoảng neo dung lượng, ưu tiên xung đột tiền lệ và bàn giao trung thực *(nạp `always_on`)*. |
 | `rules/02-anti-ai-style.md` | Định vị tầng từ vựng 2 chiều, Tiêu chuẩn cắt từ thừa, Mỏ neo 3 mức và **5 Trụ cột Văn phong** *(nạp `always_on`; không chứa quy trình CLI)*. |
-| `skills/novel-translator/` | Quy trình dịch 5 Pha (`SKILL.md`), ngưỡng `locked_sentences`, nghiệp vụ Pha 5 và tiêu chí rà soát thủ công (`checklist.md`). |
+| `skills/novel-translator/` | Quy trình dịch 5 Pha (`SKILL.md`), tiền kiểm 2 tầng (`active_guidelines` + `locked_sentences`), nghiệp vụ Pha 5 và tiêu chí rà soát thủ công (`checklist.md`). |
 | `agents/novel-editor.md` | Sứ mệnh ngắn, **tường lửa Black-Box + phân quyền CLI** và hợp đồng JSON đầu ra của BTV. |
 | `skills/novel-style-audit/` | Quy trình kiểm toán 3 bước (`SKILL.md`); tiêu chí 5 Trụ cột, Độ dài 2 Nhánh và chuẩn đề xuất (`references/style-audit-rubric.md`). |
 | `skills/novel-studio/SKILL.md` | Quy trình và lệnh dựng/chạy/dừng Studio (`generate_reader_editor.py`, `serve_editor.py`, `stop_editor.py`). |

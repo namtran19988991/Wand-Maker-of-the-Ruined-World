@@ -378,11 +378,30 @@ def check_text_violations(
     return violations
 
 
-def print_qa_summary_checklist(file_path: Path, preflight_ok: bool | None, title_ok: bool):
+def _load_active_guidelines(preflight_file: Path) -> list[dict]:
+    """Đọc an toàn danh sách active_guidelines từ .preflight.json để nhắc rà ở Pha 3."""
+    try:
+        data = json.loads(preflight_file.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return []
+    if not isinstance(data, dict):
+        return []
+    guidelines = data.get("active_guidelines")
+    if not isinstance(guidelines, list):
+        return []
+    return [g for g in guidelines if isinstance(g, dict) and str(g.get("code", "")).strip()]
+
+
+def print_qa_summary_checklist(
+    file_path: Path,
+    preflight_ok: bool | None,
+    title_ok: bool,
+    active_guidelines: list[dict] | None = None,
+):
     print("-" * 80)
     print("📋 BẢNG TỔNG KẾT KIỂM ĐỊNH FILE CHƯƠNG")
     if preflight_ok is None:
-        print("  Tiền kiểm: chốt cơ học Schema v2 áp dụng từ chương 84.")
+        print("  Tiền kiểm: không xác định được số chương từ tên file.")
     else:
         status = "đạt" if preflight_ok else "cần sửa"
         print(f"  Tiền kiểm: {status} theo validator.")
@@ -390,6 +409,14 @@ def print_qa_summary_checklist(file_path: Path, preflight_ok: bool | None, title
     print(f"  Tên file và tiêu đề: {status} ({file_path.name}).")
     print('  Đã quét: từ cấm, ký tự cấm, gạch đầu dòng thoại và dòng trống giữa các đoạn.')
     print('  Tự đối chiếu: độ đủ nghĩa, nhịp, ranh giới đoạn, nội tâm, xưng hô và cập nhật thực thể.')
+    if active_guidelines:
+        print(f"  📌 Rà mục tiêu theo active_guidelines của chương ({len(active_guidelines)} mục — áp dụng cả câu ngắn, không máy móc):")
+        for item in active_guidelines:
+            code = str(item.get("code", "")).strip()
+            lines_raw = item.get("sample_lines")
+            lines_str = ",".join(str(x) for x in lines_raw) if isinstance(lines_raw, list) else "?"
+            guardrail = str(item.get("guardrail", "")).strip()
+            print(f"    • Mục {code} [L{lines_str}]: {guardrail}")
     print('  Dùng --aligned để rà dấu ngoặc thoại theo cặp JP–VI. Audit có lượt kiểm riêng.')
     print("-" * 80)
 
@@ -411,36 +438,37 @@ def lint_file(file_path: Path, workspace_root: Path):
     errors = []
     warnings = []
     preflight_ok = None
+    active_guidelines: list[dict] = []
 
     # 0. Chốt chặn cơ học: Kiểm tra Cổng Tiền Kiểm Tư Duy (.preflight.json)
     chapter_match = re.search(r"(\d+)", file_path.stem)
     if chapter_match:
         ch_num = int(chapter_match.group(1))
-        if ch_num >= 84:
-            preflight_file = workspace_root / ".agents" / "resources" / f"{ch_num}.preflight.json"
-            preflight_ok = False
-            if not preflight_file.exists():
-                errors.append((
-                    1, lines[0] if lines else "",
-                    f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: Thiếu file tiền kiểm tư duy '{ch_num}.preflight.json'",
-                    f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 2 (Dịch tuần tự)!"
-                ))
-            else:
-                try:
-                    from preflight_validator import validate_preflight
-                    # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
-                    buf = io.StringIO()
-                    with contextlib.redirect_stdout(buf):
-                        preflight_ok = validate_preflight(preflight_file, workspace_root)
-                    if not preflight_ok:
-                        errors.append((
-                            1, lines[0] if lines else "",
-                            f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: File tiền kiểm '{ch_num}.preflight.json' chưa đạt chuẩn",
-                            "Vui lòng chạy lại preflight_validator.py và sửa hết lỗi trong file preflight trước khi linter file md!"
-                        ))
-                except (ImportError, OSError, ValueError) as error:
-                    preflight_ok = False
-                    errors.append((1, "", f"Không kiểm tra được tiền kiểm: {error}", "Chạy lại validator để xem chi tiết."))
+        preflight_file = workspace_root / ".agents" / "resources" / f"{ch_num}.preflight.json"
+        preflight_ok = False
+        if not preflight_file.exists():
+            errors.append((
+                1, lines[0] if lines else "",
+                f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: Thiếu file tiền kiểm tư duy '{ch_num}.preflight.json'",
+                f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 2 (Dịch tuần tự)!"
+            ))
+        else:
+            active_guidelines = _load_active_guidelines(preflight_file)
+            try:
+                from preflight_validator import validate_preflight
+                # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    preflight_ok = validate_preflight(preflight_file, workspace_root)
+                if not preflight_ok:
+                    errors.append((
+                        1, lines[0] if lines else "",
+                        f"CHỐT CHẶN CƠ HỌC BỊ KHÓA: File tiền kiểm '{ch_num}.preflight.json' chưa đạt chuẩn",
+                        "Vui lòng chạy lại preflight_validator.py và sửa hết lỗi trong file preflight trước khi linter file md!"
+                    ))
+            except (ImportError, OSError, ValueError) as error:
+                preflight_ok = False
+                errors.append((1, "", f"Không kiểm tra được tiền kiểm: {error}", "Chạy lại validator để xem chi tiết."))
 
     # 1. Kiểm tra tiêu đề chương đầu file
     first_line = lines[0].strip() if lines else ""
@@ -482,7 +510,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     if not errors:
         status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
         print(f"✅ [{status}] 0 lỗi cơ học trong {file_path.name}.")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok, active_guidelines=active_guidelines)
         print("=" * 80)
         return True
     else:
@@ -492,7 +520,7 @@ def lint_file(file_path: Path, workspace_root: Path):
             print(f"  • Dòng {line_no:4d}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok, active_guidelines=active_guidelines)
         print("=" * 80)
         return False
 
@@ -1047,10 +1075,8 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
 
 def lint_preflight_file(preflight_path: Path, workspace_root: Path):
     """
-    Kiểm định tự động tất cả các câu tiếng Việt đã khóa trong file preflight JSON.
-    Bao gồm:
-    - locked_vietnamese trong locked_sentences (Schema v2)
-    - mandatory_plain_vietnamese trong anti_ai_traps_identified (tùy chọn tương thích ngược)
+    Kiểm định tự động tất cả các câu tiếng Việt đã khóa trong file preflight JSON
+    (`locked_vietnamese` trong `locked_sentences`).
     """
     if not preflight_path.exists():
         print(f"❌ [ERROR] File preflight không tồn tại: {preflight_path}")
@@ -1078,11 +1104,8 @@ def lint_preflight_file(preflight_path: Path, workspace_root: Path):
     total_checked = 0
     for label, key, field in (
         ("Câu khóa", "locked_sentences", "locked_vietnamese"),
-        ("Bẫy", "anti_ai_traps_identified", "mandatory_plain_vietnamese"),
     ):
         entries = data.get(key)
-        if entries is None and key == "anti_ai_traps_identified":
-            continue
         if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):
             errors.append(f"{label}: cần danh sách đối tượng.")
             continue

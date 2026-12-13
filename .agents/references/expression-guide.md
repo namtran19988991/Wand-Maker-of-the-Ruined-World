@@ -32,15 +32,15 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
 
 ### 1.2. Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài (Left-branching Complex Clause)
-- **Dấu hiệu nhận diện:** Cụm động từ/tính từ dài bổ nghĩa cho danh từ đứng sau (`[Cụm hành động dài] + Danh từ`).
-- **Lỗi bám máy:** Dịch rập khuôn `"Danh từ [người/kẻ mà đã...] là..."` làm câu nặng nề và mất điểm rơi.
+- **Dấu hiệu nhận diện:** Cụm động từ/tính từ hoặc mệnh đề dài bổ nghĩa cho danh từ đứng sau (`[Cụm hành động dài] + Danh từ` hoặc `[Mệnh đề ...という dài] + Danh từ`).
+- **Lỗi bám máy:** Dịch rập khuôn `"Danh từ [người/kẻ mà đã...] là..."` hoặc nhồi cả giả thuyết vào sau danh từ (`"dựa trên giả thuyết rằng nếu..."`) làm câu nặng nề và mất điểm rơi.
 - **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó; đưa hành động/tiền đề lên trước hoặc chuyển định ngữ thành vế riêng, giữ đúng điểm nhấn.
 - **Ví dụ JP–VI:**
   - JP: `分かる、分かりますよこれ、もし本当に河童が嗅覚を持っているとしたら鼻の穴の形状はこうなのではないか、という理論に基づいていますね？`
-  - VI: *“Tôi hiểu, tôi hiểu rồi. Nếu kappa thật sự có khứu giác thì có lẽ lỗ mũi của nó sẽ có hình dạng thế này. Anh dựa vào giả thuyết đó để làm, đúng không?”*
+  - VI: *“Tôi hiểu, tôi hiểu cái này rồi. Nếu kappa thật sự có khứu giác thì có lẽ lỗ mũi của nó sẽ có hình dạng thế này. Anh dựa trên giả thuyết đó đúng không?”*
 
 ### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
-- **Dấu hiệu nhận diện:** Câu kết thúc bằng danh từ trơ trọi hoặc tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `～のだ`, `～決まっている`).
+- **Dấu hiệu nhận diện:** Câu kết thúc bằng danh từ trơ trọi hoặc tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `[Danh từ] + なのだ`, `～決まっている`).
 - **Lỗi bám máy:** Bôi thành câu đầy đủ chủ–vị sách vở làm mất nét lạnh lùng, dứt khoát của nhân vật.
 - **Cách xử lý:** Dùng câu cụt vừa đủ nghĩa để giữ điểm nhấn khẩu ngữ và phong thái nhân vật.
 - **Ví dụ JP–VI:**
@@ -188,7 +188,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Nhưng dùng mà không hiểu nguyên lý thì rất dễ xảy ra sự cố.”*
 
 ### 3.4. Tránh Cách Dùng Từ Thô "... Trọn" (Diễn Đạt Tự Nhiên Theo Ngữ Cảnh)
-- **Dấu hiệu nhận diện:** Ghép `... trọn` sau động từ (`nhận trọn`, `hứng trọn`, `nuốt trọn`, `dành trọn`, `ôm trọn`, `nắm trọn`...) cho `〜切る`, `丸ごと`, `網羅する`, `めいっぱい`, `かまされ`.
+- **Dấu hiệu nhận diện:** Ghép `... trọn` sau động từ (`nhận trọn`, `hứng trọn`, `nuốt trọn`, `dành trọn`, `ôm trọn`, `nắm trọn`...) cho `〜切る`, `丸ごと`, `網羅する`, `めいっぱい`, `かまされ`, hoặc tự bồi `... trọn` khi JP không mang nghĩa toàn bộ (như `胸に`).
 - **Lỗi bám máy:** Tạo cảm giác thô, cường điệu hoặc nặng vết dịch máy.
 - **Cách xử lý:** Chọn động từ hoặc từ chỉ mức độ/thời lượng tự nhiên theo ngữ cảnh (`hứng chịu`, `nuốt hết`, `dành cả...`, `ôm hết`, `mang ... trong lòng`); giữ nguyên từ ghép tự nhiên như `"trọn vẹn"`.
 - **Ví dụ JP–VI:**
@@ -212,3 +212,13 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Ví dụ JP–VI:**
   - JP: `俺には魔力コントロールの感覚が分からんが、今までモールス信号で操作していたのに、急にキーボード操作を要求されたような難易度差があるらしい。`
   - VI: *“Tôi không hiểu cảm giác kiểm soát ma lực, nhưng có vẻ độ khó chênh lệch giống như việc đang quen điều khiển bằng mã Morse thì bỗng nhiên lại bị bắt dùng bàn phím vậy.”* *(Tránh: “...mà đùng một cái bị bắt dùng bàn phím vậy.” — giữ sắc thái trung tính của `急に`.)*
+
+### 3.7. Quy Gọn Cách Diễn Đạt Vòng Vo / Chồng Lớp Đặc Thù Tiếng Nhật (Concise Natural Phrasing)
+- **Dấu hiệu nhận diện:** Bản gốc tiếng Nhật dùng cặp cụm đồng nghĩa tăng cường (`望むがまま自由自在`, `自然発生天然モノ`), lặp nhiều lớp cùng chức năng (`さぞや...とお見受けする`, `散々...を繰り返す`), khung phân tầng/quy chiếu gián tiếp (`Aの中でもBの者`, `それを前提としたB`), hoặc trạng từ Hán-Nhật giải thích dài (`無差別に減衰される`).
+- **Lỗi bám máy:** Dịch rải đủ từng mảnh khiến câu tiếng Việt dài dòng, nặng nhịp (*"Tôi nhìn qua thì đoán hẳn..."*, *"bị suy giảm một cách không phân biệt"*, *"tự do tùy ý muốn thế nào cũng được"*) dù không sai ngữ pháp.
+- **Cách xử lý:** Gộp các yếu tố trùng chức năng thành một cụm tiếng Việt trực diện, gắn thẳng thuộc tính hoặc lượng từ vào đối tượng chính (*"Tôi đoán chắc..."*, *"mọi loại ma pháp đều bị giảm uy lực"*, *"tự do tùy ý"*). *(Chốt chặn bắt buộc: chỉ rút gọn phần dư do cấu trúc JP–VI; tuyệt đối không dùng lý do "ngắn gọn" để lược bỏ thông tin sự kiện, điều kiện, trạng ngữ thời lượng/mức độ có thật trong gốc, hay làm phẳng sắc thái, lối chơi chữ và giọng đặc trưng của nhân vật.)*
+- **Ví dụ JP–VI:**
+  - JP: `さぞや名のある職人による作とお見受けしますが`
+  - VI: *“Tôi đoán chắc đây là tác phẩm của một người thợ có tiếng.”* *(Tránh: “Tôi nhìn qua thì đoán hẳn đây là tác phẩm của một người thợ có tiếng.”)*
+  - JP: `この力場内では、魔法の威力が無差別に減衰される。`
+  - VI: *“Bên trong trường lực này, mọi loại ma pháp đều bị giảm uy lực.”* *(Tránh: “Bên trong trường lực này, uy lực của ma pháp bị suy giảm một cách không phân biệt.”)*

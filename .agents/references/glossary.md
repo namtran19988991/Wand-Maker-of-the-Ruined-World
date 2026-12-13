@@ -132,6 +132,7 @@
 | 転移魔法 | **Ma pháp dịch chuyển** | Hệ thống ma pháp | Ma pháp dịch chuyển vật vô cơ cự ly dưới 1 km; hạ cấp tiêu hao 50K ma lực, dùng để khoét lõi Gremlin cấu trúc đa tầng (chương 98). |
 | 魔法減衰空間 / 魔法減衰力場 | **Không gian suy giảm ma pháp / Trường lực suy giảm ma pháp** | Hệ thống ma pháp | Trường lực tạo ra khi cho Hollow Silver tiếp xúc với bùa hộ mệnh, làm suy giảm uy lực ma pháp không phân biệt và vô hiệu hóa thần chú then chốt đơn giản (chương 98). |
 | 詠唱魔法封印魔法 | **Ma pháp phong ấn ma pháp niệm chú** | Hệ thống ma pháp | Loại ma pháp phong ấn việc thi triển ma pháp niệm chú được nhắc đến trong chương 98. |
+| 発情魔法 | **Ma pháp kích dục** | Ma pháp đặc thù | Ma pháp thúc đẩy sinh sản/kích thích ham muốn, được Đại Học Ma Thú Hokkaido dùng để lai tạo chim én túi từ chim sẻ túi. |
 
 ---
 
@@ -239,7 +240,7 @@
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
 | 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
-| 治癒スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
+| 治癒スクロール / 治癒魔法スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
 | クォデネンツ | **Quodenents** | Tạo tác (Artifact) | Tạo tác rơi xuống đất Nga trong đêm mưa sao băng chòm Shantak, là quốc cơ mật và nền tảng của Vương quốc Rus; tiếng bản địa mang nghĩa như 'ma kiếm' nhưng dáng giống thương hoặc trượng, lõi hình khối 24-cell (4 chiều), tạo vùng phòng vệ bán kính 10 km tiêu diệt ma vật/ma nhân bằng cái chết ma pháp; đang gặp sự bất thường (Ch 97). |
 
@@ -307,6 +308,11 @@
 | 変異者 (ミュータント) | **người biến dị** | Chủng tộc / Năng lực | Cách gọi của Mỹ dành cho những người thức tỉnh ma lực và biến đổi cơ thể sau thảm họa Gremlin (tương đương phù thủy, pháp sư). |
 | 魔人 (Majin) | **Ma nhân** | Chủng tộc | Theo định nghĩa, là những người có thể kiểm soát ma lực, bẩm sinh mang Gremlin và mang dòng máu con người; thường dùng để chỉ con của người siêu việt (Chương 92). |
 | ホモ・マギア | **Homo magia** | Học danh chủng tộc | Tên phân loại sinh học của chủng tộc ma nhân (đối trọng với Homo sapiens), chỉ thế hệ con người đã hợp nhất với Gremlin và có khả năng di truyền qua sinh sản (Chương 100). |
+| サンダーバード | **Thunderbird** | Ma vật hạng Bính 2 | Chim khổng lồ có hai cặp bốn cánh vàng cam, biến dị từ chim condor nguyên chủng Trái Đất. |
+| 交換種 | **Loài thay thế** | Thuật ngữ sinh thái | Ma vật biến dị cạnh tranh, đẩy nguyên chủng Trái Đất đến tuyệt chủng rồi chiếm hoàn toàn ổ sinh thái của chúng. |
+| フクロツバメ | **Chim én túi** | Ma thú nhân tạo | Loài nhân tạo do Đại Học Ma Thú Hokkaido lai tạo từ chim sẻ túi bằng ma pháp kích dục; bay rất nhanh, dùng chuyển phát nhanh bưu chính. |
+| モグラ鳥 | **Chim chuột chũi** | Ma vật hạng Ất 2 | Loài chim đào hang ngủ dưới lòng đất, dễ cáu kỉnh nếu có tiếng bước chân lớn hay rung động phía trên tổ. |
+| ケンタウロス・アマリ | **Nhân Mã Thừa** | Ma vật hạng Ất 1 | Ma vật có phần trên là cổ/đầu ngựa gắn trên thân dưới của đàn ông trung niên, có răng nanh thú ăn thịt và cắn đứt được song sắt. |
 
 ---
 
@@ -355,6 +361,7 @@
 | 魔人支援協会 | **Hiệp hội Hỗ trợ Ma nhân** | Tổ chức | Tổ chức do gia tộc Truyền Hỏa thành lập mới để hỗ trợ cuộc sống cho Tsubaki, Sekitan và Mokutan thay cho việc từ bỏ quyền lợi gia tộc (Chương 93). |
 | 防衛省 | **Bộ Quốc phòng** | Tổ chức | Cơ quan kế nhiệm Đội cảnh vệ thời kỳ hậu thảm họa; nhiều vị trí quan trọng do người của gia tộc Yamagami nắm giữ. |
 | 日本魔物学会 | **Hiệp hội Ma vật học Nhật Bản** | Tổ chức học thuật | Hội học thuật nghiên cứu về ma vật tại Nhật Bản; Mamono-kun giữ chức Phó Chủ tịch. |
+| 北海道魔獣大学 | **Đại Học Ma Thú Hokkaido** | Tổ chức học thuật | Trường đại học tại Hokkaido nơi Mamono-kun tốt nghiệp và từng lai tạo ra chim én túi. |
 
 ---
 
@@ -414,6 +421,8 @@
 | 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
 | ルーシ王国 | **Vương quốc Rus** | Quốc gia | Quốc gia nội lục khép kín thuộc lãnh thổ Nga cũ, dân số khoảng 600.000 người, hưng thịnh từ sau thảm họa Gremlin nhờ tạo tác Quodenents; quê hương của phù thủy sử dụng ma pháp hồi sinh (Ch 97). |
 | 魔物園 | **Vườn ma vật** | Địa điểm giải trí | Cơ sở trưng bày ma vật, tương đương với sở thú ở thời đại trước. |
+| わかば市 (旧瑞穂町) | **Thành phố Wakaba (trước đây là thị trấn Mizuho)** | Địa danh | Thành phố nằm cạnh thành phố Ome, nơi đặt Nhà Kappa của Mamono-kun. |
+| 河童ハウス | **Nhà Kappa** | Công trình | Ngôi nhà có kiến trúc lấy cảm hứng từ kappa của Mamono-kun tại thành phố Wakaba, nơi nuôi khoảng 80 loài, 300 con ma vật. |
 
 ---
 

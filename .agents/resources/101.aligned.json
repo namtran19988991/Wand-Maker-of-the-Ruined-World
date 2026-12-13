@@ -1,0 +1,417 @@
+{
+  "chapter": "101",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "101　河童ハウス",
+      "vi_text": "# Chương 101: Nhà Kappa"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "デートの前々日、魔法杖製作への集中力を全喪失し何も手につかなくなった俺はマモノくんさんの自宅へお邪魔した。何かして気を散らさないと、デート当日を一睡もできずに迎えそうだったからだ。\n\nマモノくんさんの家である河童ハウスはわかば市（旧瑞穂町）にある。青梅市の隣だから、奥多摩からの交通アクセスも良い。蜘蛛の魔女の送迎で人目を忍び夜更けに訪ねた俺を、マモノくんさんは快く歓迎してくれた。\n\n「こんばんは。すみませんね、こんな夜遅くにいきなり押しかけちゃって」\n\n「いえいえ、とんでもない。どうせ夜作業中でしたし。ささ、どうぞどうぞ。我が家の魔物たちを紹介しましょう」\n\nパジャマの上からエプロンを着て、河童マスクもしっかり被ったマモノくんさんは一目で河童モチーフと分かる造形の奇天烈建築、河童ハウスの中に俺を入れてくれた。",
+      "vi_text": "Hai ngày trước buổi hẹn hò, tôi hoàn toàn mất tập trung vào việc chế tạo trượng phép và không thể làm được gì nữa, nên đã ghé thăm nhà của Mamono-kun-san. Bởi vì nếu không làm gì đó để phân tán sự chú ý, có khi tôi sẽ thức trắng đến tận ngày hẹn hò mất.\n\nNhà Kappa, nhà của Mamono-kun-san, nằm ở thành phố Wakaba (trước đây là thị trấn Mizuho). Vì nằm ngay cạnh thành phố Ome nên việc đi lại từ Okutama cũng rất thuận tiện. Tôi lén lút tránh ánh mắt người đời nhờ Tri Chu Phù Thủy đưa đón đến thăm vào đêm khuya, vậy mà Mamono-kun-san vẫn vui vẻ chào đón.\n\n\"Chào buổi tối. Xin lỗi nhé, tự nhiên lại kéo đến vào giờ khuya thế này.\"\n\n\"Không đâu, không có gì. Dù sao tôi cũng đang làm việc đêm mà. Nào nào, mời vào, mời vào. Để tôi giới thiệu với anh các ma vật trong nhà tôi.\"\n\nMặc tạp dề bên ngoài bộ đồ ngủ và đội kín chiếc mặt nạ kappa, Mamono-kun-san mời tôi vào bên trong Nhà Kappa, một công trình kỳ quặc mà chỉ cần liếc qua cũng thấy rõ kiểu dáng lấy cảm hứng từ kappa."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "靴を履いたままでよいとの事なので土足でお邪魔すると、入ってすぐの玄関に二本の止まり木があり、スヤスヤ寝ているスズメとツバメがいる。もう一本の大きな止まり木には、二対四枚の黄と橙色の翼を持つ巨鳥がいた。\n\n「でっか！　これなんて鳥ですか？　不死鳥？」\n\n「この子はサンダーバードのサッちゃんですね。地球原種のコンドルから変異した魔物でして、原種と競合、絶滅させ、ニッチを占有しました。彼女のような地球原種のポジションと完全に入れ替わった魔物は、専門用語で『交換種』と呼ぶんですよ。丙２類です」\n\n「ほへぇ～……」\n\n「こちらは分かりますか？　フクロスズメとフクロツバメです」",
+      "vi_text": "Vì anh ta bảo cứ đi thẳng giày vào cũng được nên tôi mang cả giày bước vào nhà. Ngay khu vực lối vào vừa bước qua cửa có hai giá đậu, trên đó là một con chim sẻ và một con chim én đang ngủ say sưa. Trên một giá đậu lớn khác, có một con chim khổng lồ với hai cặp bốn chiếc cánh màu vàng và cam.\n\n\"To thật! Đây là chim gì vậy? Phượng hoàng bất tử à?\"\n\n\"Bé này là Sacchan, một con Thunderbird đấy. Là ma vật biến dị từ loài chim condor nguyên chủng Trái Đất; bé ấy đã cạnh tranh, đẩy nguyên chủng đến tuyệt chủng rồi chiếm lấy ổ sinh thái của chúng. Những ma vật thay thế hoàn toàn vị trí của nguyên chủng Trái Đất như bé ấy, trong thuật ngữ chuyên môn được gọi là 'loài thay thế'. Hạng Bính 2 đấy ạ.\"\n\n\"Ồ~...\"\n\n\"Còn bên này anh có nhận ra không? Là chim sẻ túi và chim én túi đấy.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "胸元の羽毛に顔を突っ込んで寝ているサンダーバードを眺める俺に、マモノくんさんはスズメとツバメも紹介してくれる。\n\n丸々太ったずんぐりスズメは俺も知っているフクロスズメだ。ヒヨリも一時期飼っていたし、昔ながらの魔獣だ。\n\nでもツバメは知らない。郵便配達に使われているという知識しかない。\n\n「フクロスズメは分かりますけど、ツバメの方は知らないですね。最近広まった魔獣ですか？」\n\n「最近……まあ、そうとも言えますね。フクロツバメはですね、フクロスズメを元に品種改良で作り出された人工種なんです。北海道魔獣大学が１５年前だったかな、それぐらい前に生み出しました。発情魔法を使ってですね、本来繁殖行為が不可能な組み合わせの掛け合わせを行ったんですね。",
+      "vi_text": "Trong lúc tôi đang ngắm con Thunderbird rúc mặt vào lớp lông vũ trước ngực ngủ ngon lành, Mamono-kun-san giới thiệu tiếp cả chim sẻ và chim én cho tôi.\n\nCon chim sẻ tròn trĩnh mập mạp kia là chim sẻ túi mà tôi cũng biết. Hiyori từng nuôi một thời gian, và nó cũng là loài ma thú có từ lâu đời rồi.\n\nNhưng chim én thì tôi không biết. Tôi chỉ biết mang máng là chúng được dùng để đưa thư thôi.\n\n\"Chim sẻ túi thì tôi biết, chứ chim én thì không rành lắm. Là ma thú mới phổ biến gần đây à?\"\n\n\"Gần đây... ừm, nói vậy cũng đúng đấy. Chim én túi là loài nhân tạo được tạo ra bằng cách lai tạo giống dựa trên chim sẻ túi. Đại Học Ma Thú Hokkaido đã tạo ra chúng khoảng 15 năm trước thì phải. Bằng cách sử dụng ma pháp kích dục, họ đã cho lai ghép những cặp vốn không thể nào sinh sản tự nhiên được."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "フクロスズメの従順さを受け継ぎつつ、飛行速度が飛躍的に向上していまして、速達便用の魔獣として主に郵便で活躍しています。ある程度の自衛もできますし、荷物の紛失率は低いです。ただフクロの容量がフクロスズメより少ないので、大型貨物の運搬には不向きですね」\n\n「はへぇ……あ、賞状めっちゃありますね。マモノくんさんってやっぱ色んな大会で優勝とかしてるんですか」\n\n玄関の壁に額縁に入れ飾ってある賞状を指して聞くと、マモノくんさんは苦笑した。\n\n「マモノくん、で大丈夫ですよ。アレは賞状ではなく免許状や許可証ですね。左から、丙類飼育許可証、乙類飼育許可証、丙４類繁殖免許、北海道魔獣大学卒業証書、市街地魔獣飼育資格証明書……色々ありますが、要するに全部魔物を飼ったり増やしたり馴致させたりするためのものです」\n\n「やっぱ色々飼ってるんですか？」",
+      "vi_text": "Vừa kế thừa tính ngoan ngoãn của chim sẻ túi, tốc độ bay của chúng lại được cải thiện vượt bậc, nên chủ yếu được dùng làm ma thú chuyển phát nhanh trong ngành bưu chính. Chúng cũng có khả năng tự vệ ở mức độ nhất định, tỷ lệ thất lạc bưu phẩm rất thấp. Chỉ có điều dung tích túi của chúng nhỏ hơn chim sẻ túi nên không thích hợp để vận chuyển hàng hóa cỡ lớn.\"\n\n\"Ồ... À, nhiều bằng khen quá nhỉ. Quả nhiên Mamono-kun-san cũng từng vô địch nhiều giải đấu rồi đúng không?\"\n\nKhi tôi chỉ vào những tấm bằng đóng khung treo trang trí trên tường lối vào và hỏi, Mamono-kun-san cười gượng.\n\n\"Anh cứ gọi tôi là Mamono-kun là được rồi. Mấy thứ kia không phải bằng khen, mà là chứng chỉ hành nghề với giấy phép đấy. Từ trái sang là giấy phép nuôi dưỡng hạng Bính, giấy phép nuôi dưỡng hạng Ất, chứng chỉ nhân giống hạng Bính 4, bằng tốt nghiệp Đại Học Ma Thú Hokkaido, giấy chứng nhận đủ điều kiện nuôi ma thú trong khu đô thị... Có đủ loại cả, nhưng nói tóm lại tất cả đều dùng để nuôi, nhân giống và thuần hóa ma vật.\"\n\n\"Quả nhiên là anh nuôi đủ thứ luôn nhỉ?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「今はだいたい80種類、300匹ぐらいですかね」\n\n「すっげ……！　そんなにいっぱいグレムリン埋め込んで魔力もちます？」\n\n最弱魔物のフクロスズメですら、グレムリン埋め込みには２K必要だ。80種類ならどんなに少なく見積もっても160Kは要る。魔人の魔力は一般人平均より多いとはいえ、決して軽いコストではない。\n\n「魔物と仲良くなる切っ掛けとして、グレムリン埋め込みは必要だというのが定説です。しかしですね、一度警戒心や敵対心をすり抜けて仲良くなれれば、ずっと埋め込む必要は無いんですよ。\n\n埋め込んで魔力を減らして、魔物と仲良くなったら摘出して魔力を戻して……を繰り返していればけっこうなんとかなります。実際、今は一つも埋め込みしてませんしね。",
+      "vi_text": "\"Hiện tại chắc khoảng 80 loài, tầm 300 con gì đó.\"\n\n\"Đỉnh thật...! Cấy nhiều Gremlin như vậy, ma lực của anh chịu được không?\"\n\nNgay cả với loài ma vật yếu nhất là chim sẻ túi, việc cấy Gremlin cũng cần tới 2K. Nếu là 80 loài thì tính ít nhất cũng phải tốn 160K. Dù ma lực của ma nhân nhiều hơn mức trung bình của người thường, đó tuyệt đối không phải một cái giá nhẹ nhàng.\n\n\"Theo định kiến chung thì cấy Gremlin là điều cần thiết để tạo cơ duyên làm thân với ma vật. Thế nhưng, một khi đã vượt qua được sự cảnh giác hay thù địch để thân thiết với chúng rồi, thì không cần phải cấy mãi đâu.\n\nCấy vào làm giảm ma lực, đến khi thân với ma vật rồi thì lấy ra để hồi lại ma lực... nếu lặp đi lặp lại quá trình đó thì kiểu gì cũng xoay xở được thôi. Thực tế là hiện giờ tôi không cấy viên nào cả."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "私ぐらい埋め込んだり摘出したりを繰り返す人は珍しいですけども」\n\nそう言うマモノくんはクチバシを上向けてピンと尖らせ、ちょっと誇らしげだった。\n\nなるほどね。俺が火蜥蜴シスターズと仲良くなってからグレムリンを摘出したのと同じ事をやりまくってるのか。\n\n人並みの知性があり、親が魔女のモクタンですら俺がグレムリンを摘出したらモヤモヤしていた。元が野生動物の魔獣とグレムリン無しで友好関係を維持するのは並大抵の事ではあるまい。\n\nそれを80種類、300匹とやっているというのだからマモノくんは桁が違う。大した男だ。",
+      "vi_text": "Dù những người lặp đi lặp lại việc cấy vào rồi lấy ra nhiều như tôi cũng thuộc hàng hiếm đấy.\"\n\nNói đến đó, Mamono-kun hếch chiếc mỏ hướng lên trên nhọn hoắt, trông có vẻ hơi tự hào.\n\nRa là vậy. Anh ta làm y hệt chuyện tôi lấy Gremlin ra sau khi đã thân thiết với chị em kỳ giông lửa, nhưng ở quy mô lớn hơn nhiều.\n\nNgay cả Mokutan, đứa có trí tuệ ngang con người và có mẹ là phù thủy, khi tôi lấy Gremlin ra cũng vẫn thấy lấn cấn. Việc duy trì quan hệ thân thiện không cần Gremlin với những ma thú vốn là động vật hoang dã chắc chắn không phải chuyện đơn giản.\n\nVậy mà Mamono-kun làm được điều đó với tận 80 loài, 300 con, đúng là ở một đẳng cấp khác. Đúng là một người đàn ông đáng nể."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "玄関がどうやら鳥コーナーのようで、三種類の鳥の他にもモグラ鳥という乙２類の鳥もいた。が、地面に潜って寝ているため残念だがお目にはかかれなかった。\n\nモグラ鳥は巣の直上の地上で大きな足音を立てたり地面を揺らしたりすると不機嫌になるというので、俺は足音を忍ばせた。魔物の生態は複雑怪奇。専門家の指示を忠実に守らないと命が危ない。\n\n廊下にズラリと飾ってある歴史上確認された甲１類魔物スケッチを豊富な解説付きで鑑賞した後（大怪獣とダイダラボッチを見つけてニッコリしてしまった）、温室に通される。\n\n夜なので温室は暗かったが、青白い人魂が浮いていてぼんやり照らされていた。\n\n人魂……幽霊系！？　最低でも乙３類だ。物理が効かず、物理的な障壁をすり抜けるから、温室の中にいるとはいえ実質放し飼い。いいのかコレ？",
+      "vi_text": "Khu vực lối vào có vẻ là góc dành cho các loài chim, ngoài ba loài chim kia ra còn có một loài chim hạng Ất 2 gọi là chim chuột chũi. Tiếc là nó đang chui xuống dưới đất ngủ nên tôi không được tận mắt nhìn thấy.\n\nNghe nói chim chuột chũi sẽ trở nên cáu kỉnh nếu có tiếng bước chân lớn hoặc rung động mặt đất ngay phía trên tổ của nó, nên tôi rón rén bước nhẹ. Hệ sinh thái của ma vật phức tạp kỳ quái thật. Nếu không tuân thủ trung thực chỉ dẫn của chuyên gia thì tính mạng sẽ gặp nguy hiểm.\n\nSau khi vừa nghe thuyết minh chi tiết vừa chiêm ngưỡng loạt tranh phác họa các ma vật hạng Giáp 1 từng được ghi nhận trong lịch sử treo kín dọc hành lang (tôi đã mỉm cười thích thú khi tìm thấy Đại Quái Thú và Daidarabotchi), tôi được dẫn vào nhà kính.\n\nVì là ban đêm nên nhà kính tối om, nhưng có một đốm ma trơi xanh nhợt đang lơ lửng, tỏa ra ánh sáng mờ ảo.\n\nMa trơi... hệ hồn ma sao!? Ít nhất cũng phải hạng Ất 3 đấy. Đòn vật lý không có tác dụng, lại xuyên qua được cả rào cản vật lý, nên dù ở trong nhà kính thì thực chất cũng như thả rông. Như thế này ổn không đây?"
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "疑問が顔に出たのか、マモノくんは懐から何かの骨を出して誘うように人魂に向けて振りながら朗らかに言った。\n\n「大丈夫ですよ。彼は分類上は乙３類ですが、脅威度でいえば丙３類相当です。普段は死骸から自然放出される魔力を吸う大人しい魔物ですね。瀕死の重傷を負っていれば寄って来て魔力と命を吸い上げようとするので危険ですが、健常者にとっては無害そのものです」\n\n「それなら……大丈夫なのか？」\n\n「病院から半径200ｍ以内での飼育は禁じられています。色々な規則を守った上での飼育ですから、安心して下さい」\n\nマモノくんは俺に新鮮な骨を渡し、人魂への餌やり体験をさせてくれた。人魂は俺に対し警戒し近づこうとしなかったが、マモノくんが火を灯したランタンを持って奇妙な踊りを踊ると安心したように警戒を解き、近づいてきて骨から何かを吸い上げ満足そうに夜闇に消えていった。",
+      "vi_text": "Chắc vẻ nghi ngại hiện rõ lên mặt tôi, Mamono-kun rút từ trong ngực áo ra một khúc xương gì đó, vừa vẫy vẫy về phía đốm ma trơi như mời gọi vừa nói bằng giọng sảng khoái.\n\n\"Không sao đâu. Về mặt phân loại thì cậu ấy là hạng Ất 3, nhưng xét theo mức độ nguy hiểm thì tương đương hạng Bính 3 thôi. Bình thường đây là một ma vật hiền lành, chỉ hút ma lực tự nhiên tỏa ra từ xác chết. Nếu ai đó bị thương nặng hấp hối thì cậu ấy sẽ lại gần để hút ma lực và sinh mạng nên khá nguy hiểm, nhưng với người khỏe mạnh thì hoàn toàn vô hại.\"\n\n\"Nếu vậy thì... chắc là ổn nhỉ?\"\n\n\"Pháp luật cấm nuôi loài này trong bán kính 200m quanh bệnh viện đấy. Tôi nuôi dựa trên việc tuân thủ đủ mọi quy định nên anh cứ yên tâm.\"\n\nMamono-kun đưa cho tôi một khúc xương tươi và cho tôi trải nghiệm việc cho ma trơi ăn. Đốm ma trơi tỏ ra cảnh giác với tôi và không chịu lại gần, nhưng khi Mamono-kun cầm chiếc đèn lồng đang thắp lửa rồi nhảy một điệu kỳ quặc, nó như yên tâm hơn mà hạ thấp cảnh giác. Nó tiến lại gần, hút thứ gì đó từ khúc xương rồi biến mất vào màn đêm với vẻ hài lòng."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「満腹になったようです。左右ではなく、上下にゆらゆら揺れながら姿を消したでしょう？　アレは上機嫌の印なんですよ。かわいいですねぇ～！」\n\n「へぇ～！　アレか、火蜥蜴がガスバーナー吹き付けてやるとヘドバンするようなもんか。ああいうクセあると可愛いですよねぇ」\n\n「ヒトカゲ？」\n\n「あっいやなんでも。ところでこの骨ってなんの骨なんですか？　牛？　人の骨のようにも見えますけど」\n\n「人の骨ですね」",
+      "vi_text": "\"Xem ra cậu ấy no bụng rồi. Anh thấy không, cậu ấy không lắc sang hai bên mà nhấp nhô lên xuống rồi mới biến mất đấy? Đó là dấu hiệu đang rất vui vẻ đấy. Dễ thương quá đi~!\"\n\n\"Ồ~! Kiểu như lúc kỳ giông lửa được xịt đèn khò gas vào người rồi lắc đầu kiểu headbang vậy ha. Có mấy thói quen kiểu đó trông dễ thương thật đấy~\"\n\n\"Kỳ giông lửa?\"\n\n\"À không, không có gì. Nhân tiện thì khúc xương này là xương gì vậy? Xương bò à? Trông cũng hơi giống xương người đấy.\"\n\n\"Là xương người đấy ạ.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「人の骨なんですか！？」\n\nアッサリ答えられ、俺は悲鳴を上げて骨を取り落としてしまった。\n\nマモノくんはオットットとか言いながら骨をキャッチしたが、なんでそんな平然としてるんです？　人骨だぞ、人骨！　なんて物を持たせるんだ！\n\n「大丈夫ですよ。私の骨なので」\n\n「どこが！？　一番ヤバいでしょ！」",
+      "vi_text": "\"XƯƠNG NGƯỜI SAO!?\"\n\nBị đáp lại thản nhiên như vậy, tôi hét lên một tiếng rồi đánh rơi luôn khúc xương.\n\nMamono-kun vừa kêu \"Ối chà chà\" vừa bắt lấy khúc xương, nhưng sao anh ta lại có thể thản nhiên đến thế chứ? Xương người đấy, xương người đấy! Sao lại đưa cho người ta cầm thứ đó chứ!\n\n\"Không sao đâu. Vì đó là xương của tôi mà.\"\n\n\"Không sao chỗ nào!? Thế mới là đáng sợ nhất đấy!\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「いやいや、そんなにヤバくはないですよ？　一般的な事ではないですが。\n\nやっぱりね、人肉とか人骨を好む魔物っているんですよねぇ。もうね、これは仕方ない。我々が焼肉とかラーメンが美味しく感じるようなものですから。食べなくて平気でも食べたくはなるじゃないですか？　だから時々治癒魔法で治る範囲で自分の体を削いで餌作りをしてるんですよ。他人様に迷惑なんて一つもかけていません。ね、大丈夫でしょう？」\n\n「そ……え？　なら大丈夫……なのか？」\n\n混乱してくる。\n\n最初はヤバい人に見えたマモノくんは、話してみると常識人っぽかった。",
+      "vi_text": "\"Không đâu, không đến mức đáng sợ vậy đâu? Tuy đúng là không phải chuyện bình thường thật.\n\nDù sao cũng có những ma vật thích ăn thịt người hay xương người mà. Chuyện này thì đành chịu thôi. Cũng giống như việc chúng ta thấy thịt nướng hay ramen ngon vậy đó. Dù không ăn cũng không sao, nhưng vẫn thấy thèm đúng không? Thế nên thỉnh thoảng tôi lại tự gọt bớt cơ thể mình trong phạm vi có thể chữa khỏi bằng ma pháp trị liệu để làm thức ăn cho chúng. Tôi hoàn toàn không làm phiền đến bất kỳ ai khác. Đấy, không sao đúng không?\"\n\n\"Vậ... hả? Nếu thế thì... ổn thật sao?\"\n\nĐầu óc tôi bắt đầu rối bời.\n\nMamono-kun lúc đầu trông như một kẻ nguy hiểm, nhưng nói chuyện rồi lại thấy giống người có lẽ phải."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "しかし話を掘り下げるとエキセントリックさがにじみ出てくる。やっぱりヤバい人じゃねーか！\n\n「すみませんね驚かしてしまって。てっきりお兄さんはこういうの大丈夫なタイプかと」\n\n「あ、俺も大利って呼んでくれていいっす。どうかな、俺もけっこう感性ズレてるって言われますけど、スプラッタホラー耐性は並……？　ああでも自分が死ぬのはあんま怖くないですね。一度彼女に殺された事ありますけど、どんまいって感じでしたし」\n\n「…………そうですか。あの、一応言っておきますけど、蘇生魔法の発見を匂わせる話はしない方がいいですよ。不要ないざこざの元になります。いずれ青の魔女様が正式発表するんでしょう？　たぶんですが」\n\n「あ。すみません今の話は内密に」",
+      "vi_text": "Thế nhưng càng đào sâu câu chuyện thì sự lập dị lại càng lộ rõ. Quả nhiên vẫn là một tên nguy hiểm mà!\n\n\"Xin lỗi nhé vì đã làm anh giật mình. Tôi cứ tưởng anh thuộc tuýp người chịu được mấy chuyện thế này chứ.\"\n\n\"À, anh cũng cứ gọi tôi là Oori là được rồi. Không biết nữa, tôi cũng hay bị bảo là cảm nhận hơi lệch lạc, nhưng sức chịu đựng kinh dị máu me của tôi chắc chỉ ở mức trung bình...? À, nhưng chuyện bản thân mình chết thì tôi cũng không sợ lắm đâu. Tôi từng bị bạn gái tôi giết một lần rồi, nhưng lúc đó cũng chỉ có cảm giác 'xui thật' thôi.\"\n\n\"......Ra là vậy. À, tôi nhắc trước cho chắc, nhưng anh không nên nói những chuyện gợi ý về việc phát hiện ra ma pháp hồi sinh đâu nhé. Dễ gây ra rắc rối không cần thiết đấy. Rồi kiểu gì Lam Phù Thủy-sama cũng sẽ chính thức công bố thôi mà? Chắc là vậy.\"\n\n\"À. Xin lỗi, chuyện vừa nãy anh giữ bí mật giúp tôi nhé.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「はあ。大利さん、よく危機感が無いと言われませんか」\n\n「よく分かりますね！？」\n\n鋭い指摘に心底驚いた。\n\nマモノくんは人を見る目もあるらしい。魔人ってスゲー。伊達に河童じゃないな。\n\nマモノくんは温室の後はため池、水槽、花壇、暗室、風洞など、様々な環境で飼育している様々な魔物を紹介してくれた。ほとんどは昼行性で寝ていたが、夜行性の魔物もいて、何匹かとは触れ合い体験もさせてくれた。カタツムリ魔物と仲良くなるためにグレムリンを舐めるとか、生理的に無理なのでお断りした体験もあったが、勉強になる事は多かった。",
+      "vi_text": "\"Haa... Oori-san, anh có hay bị người ta bảo là thiếu cảm giác nguy hiểm không?\"\n\n\"Sao anh biết hay vậy!?\"\n\nTôi thật sự kinh ngạc trước nhận xét sắc bén đó.\n\nXem ra Mamono-kun còn có con mắt nhìn người nữa. Ma nhân đúng là ghê thật. Không phải đội cái đầu kappa cho có lệ đâu nhỉ.\n\nSau nhà kính, Mamono-kun tiếp tục giới thiệu đủ loại ma vật được nuôi trong nhiều môi trường khác nhau như ao trữ nước, bể kính, luống hoa, phòng tối, hầm gió. Phần lớn chúng là loài hoạt động ban ngày nên đang ngủ, nhưng cũng có những ma vật hoạt động ban đêm, và anh ta còn cho tôi trải nghiệm tiếp xúc với vài con. Dù có vài trải nghiệm tôi xin phép từ chối vì không chấp nhận được về mặt sinh lý, chẳng hạn như liếm Gremlin để làm thân với ma vật ốc sên, nhưng tôi cũng học hỏi được rất nhiều điều."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "資料室も面白かった。魔物の標本がズラリと並ぶ博物室のようで、出来の悪い目玉の魔女の石像や、大怪獣の再現模型などもあった。\n\n最後に、マモノくんは大飼育室を見せてくれた。大広間が丸ごと檻になっていて、中では腰から上が馬、下半身がオッサンみたいなキモい魔物がウロウロ歩いていた。ケンタウロスの余りパーツをくっつけたみたいな奴だ。ダッッッセェ！\n\n「彼はケンタウロス・アマリ。大利さんにお見せできる中では最も危険な乙１類魔物です」\n\n「やっぱケンタウロスの余り物じゃねぇか」\n\n人間のオッサンの下半身に馬の首から上をくっつけたような奇怪な魔物は、ランタンを持つマモノくんにドタドタと近づいてきた。",
+      "vi_text": "Phòng tư liệu cũng rất thú vị. Trông nơi đó giống như một viện bảo tàng với hàng loạt tiêu bản ma vật xếp dài, còn có cả tượng đá Mục Ngọc Phù Thủy làm hơi ẩu và mô hình tái hiện Đại Quái Thú nữa.\n\nCuối cùng, Mamono-kun dẫn tôi đi xem phòng nuôi lớn. Cả đại sảnh đều được biến thành một cái lồng, bên trong có một con ma vật gớm ghiếc trông như phần trên từ thắt lưng trở lên là ngựa còn phần dưới là ông chú trung niên đang đi lại lững thững. Một sinh vật trông như ghép mấy bộ phận thừa của nhân mã lại với nhau. Xấu phát khiếp!\n\n\"Cậu ấy là Nhân Mã Thừa. Trong số những ma vật tôi có thể cho Oori-san xem, đây là con hạng Ất 1 nguy hiểm nhất đấy.\"\n\n\"Quả nhiên là đồ thừa của nhân mã thật mà.\"\n\nCon ma vật kỳ quái trông như gắn phần cổ trở lên của ngựa vào phần thân dưới của một ông chú loài người bước lộp cộp tiến lại gần Mamono-kun đang cầm đèn lồng."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "鼻息荒く鉄柵に顔を押しつけ、俺を睨んでフガフガし始める。おっさん臭い息がかかり、思わず一歩下がってしまった。なんだこの魔物は。\n\nマモノくんはケンタウロス・アマリの鼻先を優しく撫でてやりながら解説した。\n\n「知らない人間を見て興奮していますね。しかしケンタウロス・アマリは賢い魔物です。お客さんを襲ってはいけないと躾けていますから、大利さんを襲う事はありませんよ」\n\n「そ、そうなん――――」\n\n「フガッ！！」",
+      "vi_text": "Nó thở hổn hển đầy hung hãn, áp mặt vào hàng rào sắt, trừng mắt nhìn tôi rồi bắt đầu khịt mũi. Hơi thở nồng nặc mùi ông chú phả thẳng vào mặt khiến tôi bất giác lùi lại một bước. Cái giống ma vật quái quỷ gì thế này.\n\nMamono-kun vừa nhẹ nhàng vuốt ve chóp mũi của Nhân Mã Thừa vừa giải thích.\n\n\"Cậu ấy thấy người lạ nên đang phấn khích đấy. Nhưng Nhân Mã Thừa là ma vật thông minh. Tôi đã dạy dỗ cẩn thận là không được tấn công khách, nên cậu ấy sẽ không tấn công Oori-san đâu.\"\n\n\"V-Vậy sao...\"\n\n\"PHÌ!!\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "安心しかけた途端、ケンタウロス・アマリは牙を剥いた。\n\n馬なのに、肉食獣のような牙があった。\n\nケンタウロス・アマリは鉄柵をマモノくんの手ごと食い千切り、もっちゃもっちゃと咀嚼し始める。\n\n俺は悲鳴を上げたが、マモノくんは落ち着き払って千切れた手でケンタウロス・アマリの顎をくすぐった。\n\nやってる場合か！？　血が噴水みたいに出てるんだぞ！",
+      "vi_text": "Ngay khi tôi vừa định yên tâm, Nhân Mã Thừa liền nhe răng nanh ra.\n\nRõ ràng là ngựa mà nó lại có hàm răng nanh như thú ăn thịt.\n\nNhân Mã Thừa cắn đứt phăng cả song sắt lẫn bàn tay của Mamono-kun, rồi bắt đầu nhai tóp tép.\n\nTôi hét toáng lên, nhưng Mamono-kun vẫn giữ nguyên vẻ bình tĩnh, dùng bàn tay bị đứt rời đó gãi cằm cho Nhân Mã Thừa.\n\nĐây có phải lúc làm chuyện đó không hả!? Máu đang phun ra như suối kia kìa!"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "「あらら、かなり興奮してしまっていますね。大丈夫ですよ～、怖くないですからね。よーしよしよしよし」\n\n「ち、治癒魔法ーッ！」\n\n「あ、玄関に治癒魔法スクロールあるので持ってきてもらえます？　すみませんねぇ」\n\nケンタウロス・アマリをあやしているマモノくんに指示された俺は玄関にスッ飛んでいき、大急ぎで赤十字マークがついた箱の中から治癒魔法スクロールを引っ張り出し大飼育室に取って返した。\n\n治癒スクロールの暖かな光によってたちまちマモノくんの失われた手が生え、元通りになる。",
+      "vi_text": "\"Úi chà, cậu ấy phấn khích quá mức rồi. Không sao đâu~, không có gì đáng sợ cả nhé. Ngoan nào, ngoan nào, ngoan nào.\"\n\n\"M-MA PHÁP TRỊ LIỆU!\"\n\n\"À, ở lối vào có cuộn phép trị liệu đấy, anh lấy giúp tôi được không? Làm phiền anh quá.\"\n\nNghe theo chỉ dẫn của Mamono-kun đang dỗ dành Nhân Mã Thừa, tôi phóng vụt ra lối vào, vội vàng lôi cuộn phép trị liệu ra khỏi chiếc hộp có dấu chữ thập đỏ rồi quay trở lại phòng nuôi lớn.\n\nNhờ ánh sáng ấm áp từ cuộn phép trị liệu, bàn tay bị mất của Mamono-kun lập tức mọc lại nguyên vẹn như cũ."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "戦々恐々とする俺に礼を言ったマモノくんは、興奮が収まり部屋の隅でスクワットを始めたケンタウロス・アマリを子供にじゃれつかれた父親のような優しい目で見つめた。\n\n「彼は私になら噛みついても大丈夫だと分かっているんですね。甘えているんです。かわいいですねぇ～！」\n\n「かわいいか！？　鉄柵の意味！　鉄食い千切ってましたけど！？」\n\n鋭利な噛み跡が残る鉄柵を指して叫ぶ。\n\n安全性どうなってるんだよ。あんな間抜けな姿の魔物でもちゃんと乙１類だ。鉄柵では安心できない。",
+      "vi_text": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.\n\n\"Cậu ấy biết rõ rằng nếu cắn tôi thì cũng không sao cả. Cậu ấy đang làm nũng đấy. Dễ thương quá đi~!\"\n\n\"Dễ thương chỗ nào!? Hàng rào sắt để làm gì hả! Nó vừa cắn đứt cả sắt đấy!!\"\n\nTôi vừa chỉ vào hàng rào sắt còn hằn rõ dấu răng sắc nhọn vừa gào lên.\n\nĐộ an toàn kiểu gì thế không biết. Dù mang cái bộ dạng ngớ ngẩn đó thì nó vẫn là hàng thật hạng Ất 1 đấy. Trông cậy vào hàng rào sắt thì sao mà yên tâm được."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "もっともな指摘のはずだが、マモノくんは動じない。タオルであちこちに飛び散った血を拭き取りながら丁寧に説明してくれる。\n\n「人を襲った魔物はですね、本来殺処分しないといけないんです。例え人側が100％悪かったとしてもです。この檻は人を魔物から守るためではなく、人から魔物を守るためのものなんですよ。だからこれで良いんです」\n\n「ええ……？」\n\n「そもそも、興奮させるような事をした我々が悪いですからね。大利さんも自宅に急に知らない魔物が入ってきたら撃退しようとするでしょう？　ケンタウロス・アマリは当たり前の事をしただけです」\n\n「そ、そうかな？　そうかも……？」",
+      "vi_text": "Đó là một lời chỉ trích hoàn toàn xác đáng, nhưng Mamono-kun vẫn không hề nao núng. Anh ta vừa dùng khăn lau chỗ máu bắn tung tóe khắp nơi vừa giải thích cặn kẽ.\n\n\"Ma vật tấn công con người vốn dĩ bắt buộc phải bị tiêu hủy đấy. Dù lỗi có 100% thuộc về phía con người đi nữa. Cái lồng này không phải để bảo vệ con người khỏi ma vật, mà là để bảo vệ ma vật khỏi con người đấy. Nên như thế này là ổn rồi.\"\n\n\"Hả...?\"\n\n\"Ngay từ đầu, chính chúng ta đã làm chuyện khiến cậu ấy phấn khích nên lỗi là ở phía chúng ta mà. Nếu Oori-san đang ở nhà mà bỗng nhiên có một con ma vật lạ xông vào thì anh cũng sẽ tìm cách đánh đuổi đúng không? Nhân Mã Thừa chỉ làm điều hết sức bình thường thôi.\"\n\n\"V-Vậy sao? Cũng có thể...?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "ケンタウロス・アマリの生態を説明してくれてるのか、言いくるめられそうになっているのか。俺にはもう分かんねぇや。\n\nしかしここまで数多くの魔物を紹介してもらったが、事実、俺は一度も襲われなかった。マモノくんの言葉には一定の説得力を感じざるを得ない。\n\n俺の頭の中の天使も、全身ボコボコになった入間を焼却炉の中に押し込みながら「危ない魔物飼ってるけど、被害がマモノくんだけに収まってるからセーフ」と囁いている。\n\nほなセーフか。\n\nマモノくんはケンタウロス・アマリに餌の人参をあげてみないか、と言って来たが、流石にスプラッタを見た直後に手ずからの餌やりは怖い。遠巻きにマモノくんの餌やり風景を見させてもらうだけにした。",
+      "vi_text": "Không biết anh ta đang giải thích tập tính của Nhân Mã Thừa, hay là tôi sắp bị anh ta thuyết phục mất rồi nữa. Tôi không còn hiểu nổi nữa rồi.\n\nTuy nhiên, từ nãy đến giờ anh ta đã giới thiệu cho tôi biết bao nhiêu ma vật, và sự thật là tôi chưa từng bị tấn công lần nào. Quả thực lời nói của Mamono-kun cũng có sức thuyết phục nhất định.\n\nThiên thần trong đầu tôi cũng vừa nhét Iruma bị đánh bầm dập toàn thân vào trong lò đốt rác, vừa thì thầm: \"Tuy nuôi ma vật nguy hiểm, nhưng thiệt hại chỉ gói gọn ở mỗi Mamono-kun nên vẫn ổn.\"\n\nThế thì vẫn ổn vậy.\n\nMamono-kun hỏi tôi có muốn thử cho Nhân Mã Thừa ăn cà rốt không, nhưng ngay sau khi vừa chứng kiến cảnh máu me kia thì bảo tự tay đút cho nó ăn đúng là đáng sợ thật. Tôi chỉ xin đứng từ xa nhìn Mamono-kun cho ăn thôi."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "しかし、マモノくんは腰の引けた俺が高評価だったようだ。\n\n普通の人は錯乱して逃げ出したり、こんな危険な魔物は処分すべきだ、とツバを撒き散らしながら主張したりするのだとか。腰が引けるどころでは済まないのが普通の反応。\n\nいや、まあ、俺もそっちの方がマトモな感性だと思います。\n\nでも俺は火蜥蜴の小さい頃、尻に火をつけられたりした経験があるからな。魔物の飼育に危険はつきものだというのが心の根底に根付いているのかも知れない。\n\nケンタウロス・アマリ怖いな、とも思うけど、それ以上にマモノくんスゲー！　が先に出る。",
+      "vi_text": "Thế nhưng, có vẻ Mamono-kun lại đánh giá cao phản ứng nhát gan của tôi.\n\nNghe nói người bình thường hoặc là hoảng loạn bỏ chạy thục mạng, hoặc là vừa văng nước bọt vừa khăng khăng đòi tiêu hủy ngay con ma vật nguy hiểm thế này. Phản ứng bình thường không chỉ dừng lại ở mức chùn chân đâu.\n\nỪ thì, nói thật lòng tôi cũng thấy phản ứng kiểu đó mới là bình thường.\n\nNhưng hồi đám kỳ giông lửa còn nhỏ, tôi cũng từng bị chúng đốt lửa vào mông rồi. Có lẽ suy nghĩ rằng nuôi ma vật luôn đi kèm với nguy hiểm đã ăn sâu vào tận đáy lòng tôi rồi cũng nên.\n\nTuy cũng thấy Nhân Mã Thừa đáng sợ thật đấy, nhưng cảm giác \"Mamono-kun đỉnh thật!\" vẫn trỗi dậy trước tiên."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "ケンタウロス・アマリの餌やりが終わると、もう空が白んできてしまった。夜明け頃に蜘蛛の魔女が帰りの迎えに来てくれる手筈になっているので、俺はマモノくんにお暇する事を告げた。\n\n夜中にやってきた俺に、朝まで魔物見学ツアーをしてくれたマモノくんは良い奴だ。ヤバい面も垣間見えてしまったけど、良い奴なのは間違いない。\n\n俺は玄関まで見送りに来てくれたマモノくんに礼を言った。\n\n「今日はありがとうございました。めっちゃ楽しかったっす。色々……色々あったけど。今度俺んち来てくれたら工房案内しますよ」\n\n「おお。それは興味がありますねぇ。実は魔物学で食べていけなかったら魔法杖職人になろうかと思っていた頃もあるぐらいで」",
+      "vi_text": "Khi việc cho Nhân Mã Thừa ăn kết thúc thì bầu trời cũng đã bắt đầu hửng sáng. Theo sắp xếp từ trước, Tri Chu Phù Thủy sẽ đến đón tôi về vào khoảng rạng sáng, nên tôi báo với Mamono-kun rằng mình xin phép ra về.\n\nTôi đến từ nửa đêm mà Mamono-kun vẫn dẫn tôi đi tham quan ma vật suốt đến tận sáng, đúng là một người tốt. Tuy cũng thoáng thấy vài khía cạnh hơi đáng sợ của anh ta, nhưng chắc chắn anh ta là người tốt.\n\nTôi nói lời cảm ơn với Mamono-kun khi anh ta ra tận lối vào tiễn mình.\n\n\"Hôm nay cảm ơn anh nhiều nhé. Vui lắm luôn đấy. Dù có hơi... có hơi nhiều chuyện xảy ra thật. Lần tới nếu anh ghé chỗ tôi, tôi sẽ dẫn anh đi tham quan xưởng.\"\n\n\"Ồ. Chuyện đó hấp dẫn đấy nhỉ. Thực ra trước đây từng có lúc tôi nghĩ nếu không kiếm sống được bằng ma vật học thì sẽ đi làm thợ rèn trượng phép đấy.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "「ああ、被り物の出来が良いのはそれで？　ツメが甘いけど加工技術の基礎ができてると思ったんですよね。じゃあ明日にでも……いや、デートあるな。三日か四日ぐらい後ならいつでも来てくれていいんで。迷いの霧抜けられるようにしときますから」\n\n俺達は頭を下げあって解散しそうになったのだが、去り際、マモノくんは真面目な河童顔で俺を呼び止めた。\n\n「一つ、聞かせてもらえませんか。大利さんは全ての魔物と人類が共存できると思いますか？」\n\n「無理じゃないですか？」\n\n俺が即答すると、マモノくんは河童顔を悲しそうにした。",
+      "vi_text": "\"À, thảo nào món đồ đội đầu làm khéo thế? Tuy khâu hoàn thiện còn hơi non nhưng tôi thấy anh nắm được nền tảng kỹ thuật gia công rồi đấy. Vậy ngày mai nhé... à không, tôi có hẹn hò rồi. Khoảng ba bốn ngày nữa lúc nào anh rảnh cứ ghé qua chơi. Tôi sẽ dặn trước để anh đi xuyên qua sương mù lạc lối.\"\n\nChúng tôi cúi đầu chào nhau chuẩn bị giải tán, nhưng ngay lúc tôi sắp rời đi, Mamono-kun giữ tôi lại với gương mặt kappa nghiêm túc.\n\n\"Anh cho tôi hỏi một câu được không. Oori-san có nghĩ rằng toàn bộ ma vật và nhân loại có thể chung sống với nhau được không?\"\n\n\"Chắc là không đâu nhỉ?\"\n\nTôi đáp ngay lập tức, khiến gương mặt kappa của Mamono-kun lộ vẻ buồn bã."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "あれ？　なんか微妙に誤解を招いたっぽい気がするな。\n\n考えている事を詳しく語った方が良さそうだ。\n\n「えーっとですね。俺は人間ですけど、人間と人間で共存できてないんですよ。生物学的にいうと縄張りが被るともう無理。ストレスフル。人間と人間ですら共存が怪しいのに、魔物と人間なんてできるわけないと思うんですね。\n\nでも他人と距離とれば、手紙とか使って交流できますし、代理人越しに商品作って売って、社会活動もまあ出来るワケです。マモノくんもこうやって会ってて平気ですし、人類みんなダメってワケでもないんですね。\n\nこう、人類って括りだと仲良くできないけど、個人個人なら仲良くできる人はいる、みたいな。スケール感の問題なのかな。",
+      "vi_text": "Ơ? Hình như tôi vừa vô tình gây hiểu lầm chút gì đó rồi thì phải.\n\nXem ra nên nói rõ hơn về những gì mình đang nghĩ.\n\n\"À thì... Tôi cũng là con người thôi, nhưng ngay cả giữa người với người còn chưa chung sống được với nhau nữa là. Nói theo sinh học thì chỉ cần chồng lấn lãnh thổ là hết cứu. Căng thẳng lắm. Ngay cả giữa con người với nhau mà chuyện chung sống còn bấp bênh thế, thì làm sao ma vật với con người làm được chứ.\n\nNhưng nếu giữ khoảng cách với người khác thì vẫn có thể giao lưu qua thư từ, rồi thông qua người đại diện để chế tạo và bán sản phẩm, tức là vẫn tham gia hoạt động xã hội được. Khi gặp mặt thế này với Mamono-kun tôi cũng thấy bình thường, nên không phải toàn bộ nhân loại đều vô phương đâu.\n\nKiểu như, nếu gộp chung lại thành cái khung 'nhân loại' thì không thể hòa hợp được, nhưng xét từng cá nhân riêng lẻ thì vẫn có những người hòa hợp được với nhau ấy. Có lẽ là vấn đề về quy mô nhỉ."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "だから人類と魔物が共存するのは無理だけど、マモノくんとケンタウロス・アマリなら共存できる、というような……俺の言いたい事分かります？」\n\n上手く説明できたか分からない。\n\n顔色を窺うと、マモノくんはニッコリ笑った。\n\n「ええ。よく分かります。大利さん、あなたがそういうお考えの方で良かった。次にいらした時には地下室もお見せしますよ」\n\n「お。そりゃ楽しみだ」",
+      "vi_text": "Thế nên nhân loại và ma vật chung sống với nhau thì bất khả thi, nhưng nếu chỉ là Mamono-kun và Nhân Mã Thừa thì lại chung sống được, đại khái là vậy... anh có hiểu ý tôi không?\"\n\nTôi không biết mình có giải thích được rõ ràng không nữa.\n\nKhi tôi dò xét sắc mặt đối phương, Mamono-kun mỉm cười rạng rỡ.\n\n\"Ừ. Tôi hiểu rõ lắm. Oori-san, thật tốt vì anh là người có suy nghĩ như vậy. Lần tới khi anh ghé chơi, tôi sẽ cho anh xem cả tầng hầm nữa nhé.\"\n\n\"Ồ. Nghe đáng mong chờ đấy.\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "俺達は笑顔で握手を交わし、大満足で初めての自宅訪問を終えた。グッド・コミュニケーションだ。\n\n誰かの家に遊びに行ってこんなに楽しいと感じたのはヒヨリとオコジョ以来だ。\n\n全てが終わってみればスリリングな夜だった気すらする。\n\nスリリング過ぎて警察とか救急車が来そうだったけど。\n\nまあ、それはそれ、これはこれ、だ。\n\nマモノくんが魔物関係でうっかり逮捕されてしまったりしないよう、神オクタメテオライトに祈ろう。「いつかやると思ってました」なんてコメントはしたくないからな。",
+      "vi_text": "Chúng tôi mỉm cười bắt tay nhau, kết thúc chuyến thăm nhà lần đầu tiên trong tâm trạng vô cùng mãn nguyện. Đúng là giao tiếp tốt đẹp thật.\n\nKể từ sau Hiyori và Chồn Tuyết, đây là lần đầu tiên tôi thấy vui đến thế khi đến nhà ai đó chơi.\n\nNgẫm lại sau khi mọi chuyện kết thúc, tôi thậm chí còn thấy đây là một đêm đầy kịch tính nữa cơ.\n\nDù hơi kịch tính quá mức đến độ tưởng chừng cảnh sát hay xe cứu thương sắp kéo tới nơi rồi.\n\nThôi thì chuyện nào ra chuyện nấy vậy.\n\nTôi sẽ cầu nguyện thần Oktameteorite để Mamono-kun không vô tình bị bắt vì chuyện liên quan đến ma vật. Vì tôi không muốn phải đưa ra bình luận như \"Tôi biết thế nào anh ta cũng có ngày này mà\" đâu."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "agent": "novel-editor",
+  "chapter": 101,
+  "aligned_sha256": "4685617eb8484ec5221749631b5e34aeb7b88e5f3fe14252aa95e9e6413a271d",
+  "summary": "Bản dịch Chương 101 nhìn chung bám sát nguyên tác, giữ tốt giọng điệu hài hước pha kinh dị và các quy chuẩn danh xưng, dấu câu. Đề xuất 7 chỉnh sửa nhỏ để khắc phục lỗi kết hợp từ, cụm bổ ngữ dài, dịch bị động máy móc, từ bồi và tiếng lóng mạng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 65,
+      "current_text": "Nếu không tuân thủ trung thực chỉ dẫn của chuyên gia thì tính mạng sẽ gặp nguy hiểm.",
+      "proposed_text": "Nếu không tuân thủ đúng chỉ dẫn của chuyên gia thì tính mạng sẽ gặp nguy hiểm.",
+      "reason": "Cụm 'tuân thủ trung thực' do dịch đen '忠実に守る' gây sai kết hợp từ tiếng Việt; đổi sang 'tuân thủ đúng' để câu tự nhiên và chính xác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Kiểm tra kết hợp từ và ngữ cảnh)"
+    },
+    {
+      "id": 2,
+      "line_approx": 79,
+      "current_text": "Pháp luật cấm nuôi loài này trong bán kính 200m quanh bệnh viện đấy.",
+      "proposed_text": "Cấm nuôi loài này trong bán kính 200m quanh bệnh viện đấy.",
+      "reason": "Nguyên tác '病院から半径200ｍ以内での飼育は禁じられています' không có chữ 'Pháp luật'; lược bỏ từ bồi giải nghĩa ngầm để sát lời thoại gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 135,
+      "current_text": "Cả đại sảnh đều được biến thành một cái lồng, bên trong có một con ma vật gớm ghiếc trông như phần trên từ thắt lưng trở lên là ngựa còn phần dưới là ông chú trung niên đang đi lại lững thững.",
+      "proposed_text": "Cả đại sảnh đều được biến thành một cái lồng, bên trong có một con ma vật gớm ghiếc đang đi loanh quanh, trông như phần trên từ thắt lưng trở lên là ngựa còn phần dưới là ông chú trung niên.",
+      "reason": "Đưa động từ 'đang đi loanh quanh' (ウロウロ歩いていた) lên sát chủ thể 'con ma vật gớm ghiếc' để tránh cụm mô tả ngoại hình dài gây hiểu nhầm rằng ông chú trung niên đang đi lại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 4,
+      "line_approx": 173,
+      "current_text": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.",
+      "proposed_text": "Mamono-kun cảm ơn tôi, lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha được con nhỏ quấn quýt.",
+      "reason": "Thêm dấu phẩy tách cụm trạng thái của 'tôi' và bỏ lối dịch bị động gượng 'bị con nhỏ đùa nghịch' từ 'じゃれつかれた', thay bằng 'được con nhỏ quấn quýt' cho thuận nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 193,
+      "current_text": "Tôi không còn hiểu nổi nữa rồi.",
+      "proposed_text": "Tôi không hiểu được nữa rồi.",
+      "reason": "Thay cấu trúc cảm thán '... nổi' bằng 'không hiểu được' để khớp với sắc thái buông xuôi nhẹ nhàng của '俺にはもう分かんねぇや' trong nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 3.1 (Tránh cấu trúc '... nổi')"
+    },
+    {
+      "id": 6,
+      "line_approx": 205,
+      "current_text": "Nghe nói người bình thường hoặc là hoảng loạn bỏ chạy thục mạng, hoặc là vừa văng nước bọt vừa khăng khăng đòi tiêu hủy ngay con ma vật nguy hiểm thế này.",
+      "proposed_text": "Nghe nói người bình thường hoặc là hoảng loạn bỏ chạy, hoặc là vừa văng nước bọt vừa đòi tiêu hủy con ma vật nguy hiểm thế này.",
+      "reason": "Cắt bỏ các từ bồi 'thục mạng', 'khăng khăng', 'ngay' không có mặt chữ trong nguyên tác ('逃げ出したり... 主張したりする').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 237,
+      "current_text": "Nói theo sinh học thì chỉ cần chồng lấn lãnh thổ là hết cứu.",
+      "proposed_text": "Nói theo sinh học thì khi chồng lấn lãnh thổ là hết cách.",
+      "reason": "Thay tiếng lóng mạng 'hết cứu' bằng 'hết cách' để giữ đúng giọng giải thích bình tĩnh và tầng từ vựng phổ thông của 'もう無理' trong ngữ cảnh này.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.6 (Chống lan truyền khẩu ngữ)"
+    }
+  ]
+}

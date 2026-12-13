@@ -1,0 +1,160 @@
+{
+  "agent": "novel-editor",
+  "chapter": 100,
+  "aligned_sha256": "294f49273c835f1896999ed53f96172129894bfcc7f3a9a6d54786820e33e1b4",
+  "summary": "Bản dịch Chương 100 bám sát cốt truyện, giữ chuẩn cấu trúc đoạn, ngoặc hội thoại nhiều đoạn, kính ngữ và cách xử lý ruby khoa học (Homo sapiens / Homo magia). Tuy nhiên vẫn còn 19 vị trí vướng lỗi cú pháp bám chữ Nhật (lệch phạm trù chủ-vị, danh từ hóa kiểu 'là tồn tại' / 'đã diễn ra sự hợp nhất', gãy chủ ngữ giữa hai vế), sai kết hợp từ ('lau người đang ướt', 'am hiểu nhiều', 'xem xét hết sạch') và lệch tiểu từ ngữ khí cần gọt lại.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Sau đó, anh ta dùng khăn lau người đang ướt rồi thay sang quần dài và áo phông thoải mái.",
+      "proposed_text": "Sau đó, anh ta dùng khăn lau khô người rồi thay sang quần dài và áo phông thoải mái.",
+      "reason": "Trong tiếng Việt, danh từ trống 'người' trong tổ hợp cố định 'lau người' không trực tiếp nhận định ngữ 'đang ướt' ('lau người đang ướt' gây gượng và dễ hiểu nhầm thành lau cho một người khác); chuyển '濡れた体を拭き' sang cách diễn đạt tự nhiên tương đương là 'lau khô người'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Diễn đạt lại theo nghĩa cụm/vế)"
+    },
+    {
+      "id": 2,
+      "line_approx": 5,
+      "current_text": "Ngay cả trong lúc mặc quần áo ra ngoài đồ bơi, anh ta vẫn khăng khăng không cởi chiếc mũ trùm đầu kappa, nên bị trí tò mò thôi thúc, tôi bèn hỏi thử.",
+      "proposed_text": "Ngay cả trong lúc mặc quần áo ra ngoài đồ bơi, anh ta vẫn nhất quyết không cởi chiếc mũ trùm đầu kappa, nên tôi nổi tính tò mò, bèn hỏi thử.",
+      "reason": "Cụm bị động bám chữ 'nên bị trí tò mò thôi thúc' (từ '好奇心に駆られて') đặt ngay sau mệnh đề của 'anh ta' gây nhập nhằng chủ thể trước dấu phẩy; chuyển sang chủ động với chủ ngữ 'tôi' ngay sau 'nên' và đổi 'khăng khăng' (thiên về lời nói) thành 'nhất quyết' cho hành động im lặng không cởi mũ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Khử bị động gượng và đặt rõ chủ thể ngay sau từ nối)"
+    },
+    {
+      "id": 3,
+      "line_approx": 13,
+      "current_text": "Khuôn mặt thật của tôi là con người bình thường thôi.",
+      "proposed_text": "Khuôn mặt thật của tôi là mặt người bình thường thôi.",
+      "reason": "Bám thẳng cấu trúc chủ đề - thuyết minh tiếng Nhật ('素顔は普通の人間ですよ') thành 'Khuôn mặt thật của tôi là con người...' gây lệch phạm trù chủ - vị (khuôn mặt không thể là con người); thêm danh từ 'mặt' ở vị ngữ để khớp quan hệ đồng nhất.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Kiểm tra sự phù hợp giữa chủ thể và vị ngữ)"
+    },
+    {
+      "id": 4,
+      "line_approx": 27,
+      "current_text": "Nếu phần đầu đó cũng chỉ là mũ trùm và khuôn mặt thật hoàn toàn bình thường, vậy nghĩa là ngoại hình vốn có của anh ta là một con người bình thường từ đầu đến chân.",
+      "proposed_text": "Nếu phần đầu đó cũng là mũ trùm còn khuôn mặt thật thì bình thường, vậy nghĩa là về ngoại hình vốn có, anh ta là người bình thường từ đầu đến chân.",
+      "reason": "Sửa lỗi lệch phạm trù chủ - vị khi biến chủ đề '本来の見た目は' thành chủ ngữ của 'là một con người bình thường', đồng thời lược bỏ từ đệm 'chỉ', 'hoàn toàn' không có trong 'その頭部も被り物であって素顔は普通だというのなら' nhưng vẫn giữ cụm 'ngoại hình vốn có' để khớp câu kế tiếp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Tách chủ đề khỏi chủ ngữ để khớp vị ngữ)"
+    },
+    {
+      "id": 5,
+      "line_approx": 35,
+      "current_text": "\"Tôi chợt nghĩ có lẽ nào, anh không biết ma nhân là gì sao?\"",
+      "proposed_text": "\"Tôi đang nghĩ, có lẽ nào anh không biết ma nhân là gì sao?\"",
+      "reason": "Đặt dấu phẩy sau 'có lẽ nào,' theo ranh giới 'もしやと思いますが、' làm tách trạng ngữ nghi vấn 'có lẽ nào' khỏi mệnh đề câu hỏi phía sau và chêm thừa từ 'chợt'; chuyển dấu phẩy về sau 'Tôi đang nghĩ,' để câu hỏi đúng cú pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Chọn dấu ngắt theo chức năng)"
+    },
+    {
+      "id": 6,
+      "line_approx": 49,
+      "current_text": "Chúng có thể kiểm soát ma lực, còn cha mẹ là người siêu việt vốn dĩ cũng là con người.",
+      "proposed_text": "Chúng có thể kiểm soát ma lực, còn cha mẹ chúng, tức những người siêu việt, vốn dĩ là con người.",
+      "reason": "Chuỗi hai chữ 'là' dính liền 'cha mẹ là người siêu việt vốn dĩ cũng là con người' gây lủng củng, đồng thời từ 'cũng' tự thêm (gốc chỉ là '親の超越者は元々人間') làm lệch logic suy luận ở câu sau; tách cụm đồng vị 'tức những người siêu việt' bằng dấu phẩy và bỏ 'cũng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Tách cụm đồng vị và khôi phục đúng nghĩa gốc)"
+    },
+    {
+      "id": 7,
+      "line_approx": 65,
+      "current_text": "Chà, được anh quan tâm đến chủ đề thế này làm tôi vui thật đấy.",
+      "proposed_text": "Chà, được anh quan tâm đến chủ đề thế này, tôi vui thật đấy.",
+      "reason": "Cấu trúc 'được anh quan tâm... làm tôi vui' bị gãy ngữ pháp do cụm vị ngữ ẩn chủ ngữ 'tôi' lại làm chủ ngữ trực tiếp cho động từ gây khiến 'làm' (không có trong '興味を持ってもらえて嬉しいですよ'); bỏ 'làm' và ngắt phẩy để chủ ngữ 'tôi' nối mượt hai vế.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Khôi phục quan hệ chủ - vị tự nhiên)"
+    },
+    {
+      "id": 8,
+      "line_approx": 71,
+      "current_text": "Nhờ quá trình điều tra suốt nhiều năm của các quốc gia, quy luật ra đời của ma nhân đã được xác định.",
+      "proposed_text": "Nhờ nhiều năm điều tra của các quốc gia, quy luật sinh ra ma nhân đã được xác định.",
+      "reason": "'Quy luật ra đời của ma nhân' dễ hiểu nhầm thành nguồn gốc hình thành chủng loài trong lịch sử, trong khi '魔人出生の法則' chỉ quy luật sinh đẻ ra trẻ ma nhân (khớp với '魔人の出生率' - 'tỷ lệ sinh ra ma nhân' ngay đoạn kế tiếp); đổi thành 'quy luật sinh ra ma nhân' và lược từ đệm 'quá trình'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Chọn nghĩa từ khớp ngữ cảnh cả đoạn)"
+    },
+    {
+      "id": 9,
+      "line_approx": 91,
+      "current_text": "\"Mamono-kun-san, anh ấy là người nhà của Lam Phù Thủy đấy. Cũng có nhiều chuyện mà...\"",
+      "proposed_text": "\"Mamono-kun-san, anh ấy là người nhà của Lam Phù Thủy mà. Có đủ thứ chuyện đấy...\"",
+      "reason": "Bản dịch đảo ngược sắc thái hai tiểu từ cuối câu của nguyên tác ('身内だから。' và '色々あるんだよ……') đồng thời thêm 'Cũng' khiến 'Cũng có nhiều chuyện mà...' bị tối nghĩa và dễ hiểu nhầm thành tính hay nhiều chuyện; trả 'mà' về câu giải thích 'だから' và dịch '色々あるんだよ……' thành 'Có đủ thứ chuyện đấy...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Khớp đúng tiểu từ ngữ khí và nghĩa ngữ cảnh)"
+    },
+    {
+      "id": 10,
+      "line_approx": 105,
+      "current_text": "Thế nhưng, trong quá trình tiến hóa đã diễn ra sự hợp nhất với sinh vật nguyên thủy. Từ đó trở thành con người mạnh mẽ sở hữu tế bào cấu hình cao.",
+      "proposed_text": "Thế nhưng, trong quá trình tiến hóa, chúng đã hợp nhất với sinh vật nguyên thủy. Từ đó trở thành con người mạnh mẽ sở hữu tế bào cấu hình cao.",
+      "reason": "Cụm danh từ hóa 'đã diễn ra sự hợp nhất' vừa nặng tính hành chính vừa làm mất chủ thể nối từ câu trước ('con người vốn chỉ là loài tép riu...'), khiến câu sau 'Từ đó trở thành con người mạnh mẽ...' bị hẫng chủ ngữ; chuyển về động từ trực tiếp 'chúng đã hợp nhất'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tránh danh từ hóa cứng trong văn giải thích)"
+    },
+    {
+      "id": 11,
+      "line_approx": 107,
+      "current_text": "Một sự kiện tương tự có thể gọi là bước tiến hóa về mặt sinh học đang thực sự diễn ra vào đúng lúc này.",
+      "proposed_text": "Một sự kiện tương tự, có thể gọi là bước tiến hóa về mặt sinh học, đang diễn ra ngay lúc này.",
+      "reason": "Cụm chủ ngữ dài 16 chữ viết liền không dấu ngắt trước vị ngữ 'đang...' làm câu khó đọc, đồng thời '今まさに起きている' bị dịch lặp hai từ nhấn ('thực sự' và 'vào đúng'); tách cụm bổ nghĩa bằng dấu phẩy và gọn lại thành 'đang diễn ra ngay lúc này'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Tách mệnh đề bổ nghĩa dài bằng dấu phẩy)"
+    },
+    {
+      "id": 12,
+      "line_approx": 113,
+      "current_text": "Giống như việc xưa kia từng hợp nhất với ti thể để nâng cao năng lực sinh học, có thể nói ma nhân là tồn tại đã hợp nhất với Gremlin để nâng cao năng lực sinh học.",
+      "proposed_text": "Giống như xưa kia con người từng hợp nhất với ti thể để nâng cao năng lực sinh học, có thể nói ma nhân là dạng sống đã hợp nhất với Gremlin để nâng cao năng lực sinh học.",
+      "reason": "Dịch sát chữ '〜存在だ' thành 'ma nhân là tồn tại đã...' là lối dịch máy dùng khái niệm trừu tượng 'tồn tại' làm danh từ đếm được chỉ sinh thể, đồng thời vế đầu 'Giống như việc xưa kia từng hợp nhất...' khuyết chủ thể gây nhầm sang 'ma nhân'; bổ sung chủ ngữ 'con người' từ đoạn trước và đổi 'tồn tại' thành 'dạng sống'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Khử danh từ dịch máy 'là tồn tại' và bổ sung chủ thể ẩn)"
+    },
+    {
+      "id": 13,
+      "line_approx": 137,
+      "current_text": "À không, qua cảm giác khi ngồi nghe giảng thế này thì tôi cũng thấy anh ta thật sự là một người trí thức rất thông minh.",
+      "proposed_text": "À không, ngồi nghe giảng thế này thì tôi cũng cảm thấy anh ta thật sự là một người trí thức rất thông minh.",
+      "reason": "Cụm bám chữ 'qua cảm giác khi ngồi nghe giảng thế này thì tôi cũng thấy...' (từ 'こうして講義を聞いてる感じ、〜とは思うけど') vừa gượng vừa lặp hai lần từ chỉ cảm nhận ('qua cảm giác' và 'thấy'); gộp tự nhiên thành 'ngồi nghe giảng thế này thì tôi cũng cảm thấy...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Diễn đạt lại theo nghĩa cụm/vế)"
+    },
+    {
+      "id": 14,
+      "line_approx": 141,
+      "current_text": "\"Có chế độ ưu đãi hôn nhân cho ma nhân, vậy nghĩa là Mamono-kun cũng kết hôn rồi ạ?\"",
+      "proposed_text": "\"Có chế độ ưu đãi hôn nhân cho ma nhân, vậy nghĩa là Mamono-kun cũng kết hôn rồi à?\"",
+      "reason": "Nhân vật chính xưng 'tôi - anh' ngang hàng lịch sự với Mamono-kun xuyên suốt toàn chương (không hề dùng 'ạ' ở mọi câu thoại khác); dịch kính ngữ xã giao giữa người lớn '結婚していらっしゃる？' thành 'rồi ạ?' làm lệch vai giao tiếp.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 163,
+      "current_text": "Đây là một người đàn ông xứng đáng nhận được sự kính trọng. Thế này thì tôi buộc phải thêm \"-san\" khi gọi anh ta mới được.",
+      "proposed_text": "Đây là một người đàn ông đáng được kính trọng. Thế này thì tôi phải thêm \"-san\" khi gọi anh ta mới được.",
+      "reason": "Gọt cụm danh từ hóa nặng nề 'xứng đáng nhận được sự kính trọng' thành 'đáng được kính trọng', đồng thời bỏ chữ 'buộc' trong 'tôi buộc phải thêm' vì 'お呼びしなければなるまい' thể hiện sự nể phục tự nguyện đầy hào hứng chứ không phải bị ép buộc miễn cưỡng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Khử danh từ hóa và trả đúng sắc thái chủ động)"
+    },
+    {
+      "id": 16,
+      "line_approx": 167,
+      "current_text": "Tôi mải mê xem xét hàng loạt kiến thức, sự dụng công và kỹ nghệ thủ công được dồn vào chiếc mặt nạ kappa chất lượng siêu cao ấy, mãi đến khi xem xét hết sạch mới giật mình sực tỉnh.",
+      "proposed_text": "Tôi mải mê xem xét hàng loạt kiến thức, sự dụng công và kỹ nghệ thủ công được dồn vào chiếc mặt nạ kappa chất lượng siêu cao ấy, mãi đến khi xem xét xong hết mới giật mình sực tỉnh.",
+      "reason": "Trong lời dẫn tự sự trung tính ('調べ尽くした後になって'), kết hợp 'xem xét hết sạch' bị lệch trường kết hợp và sắc thái khẩu ngữ (bổ ngữ 'hết sạch' dùng cho vật tiêu hao, không đi với động từ 'xem xét' có tân ngữ là kiến thức và kỹ nghệ); đổi thành 'xem xét xong hết' để giữ đúng tầng từ vựng và nghĩa hoàn tất.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.6"
+    },
+    {
+      "id": 17,
+      "line_approx": 181,
+      "current_text": "Rõ ràng tôi vừa làm chuyện khá thất lễ, vậy mà Mamono-kun-san chỉ há mỏ kappa khép mở liên hồi mà cười rồi rộng lượng bỏ qua cho tôi. Mamono-kun-san! Đúng là người rộng lượng thật đấy.",
+      "proposed_text": "Rõ ràng tôi vừa làm chuyện khá thất lễ, vậy mà Mamono-kun-san vẫn khép mở chiếc mỏ kappa liên hồi mà cười, rồi rộng lượng bỏ qua cho tôi. Mamono-kun-san! Bụng dạ rộng rãi thật đấy.",
+      "reason": "Cụm 'há mỏ kappa khép mở liên hồi' ghép chồng hai động tác 'há' và 'khép mở' trong cùng một vế gây lủng củng, đồng thời lặp nguyên từ 'rộng lượng' ở hai câu sát nhau làm phẳng sự khác biệt sắc thái giữa lời kể '鷹揚に許してくれた' và câu cảm thán khẩu ngữ '懐がでけぇや'; chỉnh thành 'khép mở chiếc mỏ kappa liên hồi' và 'Bụng dạ rộng rãi thật đấy.'",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Gọt cụm động từ chồng chéo và tránh lặp từ giữa hai câu liền kề)"
+    },
+    {
+      "id": 18,
+      "line_approx": 193,
+      "current_text": "Anh thật sự am hiểu nhiều quá!",
+      "proposed_text": "Anh hiểu biết rộng thật đấy!",
+      "reason": "Cụm 'am hiểu nhiều' sai kết hợp từ tiếng Việt (động từ 'am hiểu' đi với đối tượng/lĩnh vực cụ thể chứ không kết hợp trực tiếp với bổ ngữ định lượng 'nhiều' trống tân ngữ); chuyển '本当にお詳しいですねぇ！' sang cách khen tự nhiên 'Anh hiểu biết rộng thật đấy!'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Chọn kết hợp từ tự nhiên theo ngữ cảnh)"
+    },
+    {
+      "id": 19,
+      "line_approx": 211,
+      "current_text": "Mamono-kun-san là người tốt, nhưng có đến chơi nhà Mamono-kun-san thì tôi cũng chỉ thấy hào hứng thôi, chứ không làm tim đập rộn ràng được.",
+      "proposed_text": "Mamono-kun-san là người tốt, nhưng có đến chơi nhà Mamono-kun-san thì tôi cũng chỉ thấy hào hứng thôi, chứ tim chẳng đập rộn ràng gì.",
+      "reason": "Vế trước lấy 'tôi' làm chủ ngữ cảm nhận ('tôi cũng chỉ thấy hào hứng thôi') nên nối tiếp bằng 'chứ không làm tim đập rộn ràng được' khiến 'tôi' biến thành chủ thể gây khiến vô lý (gốc 'ドキドキはしないしな' là nội động từ); đổi thành 'chứ tim chẳng đập rộn ràng gì' để rõ chủ ngữ và khớp ngữ khí độc thoại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Giữ nhất quán quan hệ chủ - vị giữa hai vế đối lập)"
+    }
+  ]
+}

@@ -306,6 +306,7 @@
 | 饕餮 (トウテツ) | **Thao Thiết** | Ma vật hạng Giáp 1 | Ma vật vô định hình cấp AA (hạng Giáp 1) từng tàn phá Trung Quốc; mang dạng đám mây đen che giấu bản thể hổ dị dạng mặt người, đi xuyên vật vô tri và chỉ ăn sinh vật sống. |
 | 変異者 (ミュータント) | **người biến dị** | Chủng tộc / Năng lực | Cách gọi của Mỹ dành cho những người thức tỉnh ma lực và biến đổi cơ thể sau thảm họa Gremlin (tương đương phù thủy, pháp sư). |
 | 魔人 (Majin) | **Ma nhân** | Chủng tộc | Theo định nghĩa, là những người có thể kiểm soát ma lực, bẩm sinh mang Gremlin và mang dòng máu con người; thường dùng để chỉ con của người siêu việt (Chương 92). |
+| ホモ・マギア | **Homo magia** | Học danh chủng tộc | Tên phân loại sinh học của chủng tộc ma nhân (đối trọng với Homo sapiens), chỉ thế hệ con người đã hợp nhất với Gremlin và có khả năng di truyền qua sinh sản (Chương 100). |
 
 ---
 
@@ -501,6 +502,7 @@
 | フラワーコーラ | **Flower Cola** | Đặc sản / Đồ uống | Thức uống giả cola chế biến từ thành phần thực vật, đặc sản mới của quận Taito ra mắt sau khi phát hành tiền tệ mới. |
 | 賽の河原 (Sai no Kawara) | **Sai no Kawara** | Điển tích văn hóa | Bờ sông nơi vong linh trẻ nhỏ xếp tháp đá trong tín ngưỡng dân gian Nhật Bản; trò xếp đá bên sông (Sai no Kawara). |
 | 放火ックス | **Mây mưa phóng hỏa** | Tiếng lóng / Khái niệm | Cách gọi hài hước chỉ hành vi sinh sản bằng cách cùng phóng hỏa của Kế Hỏa Phù Thủy (chương 34, 90, 91). |
+| 河童 (Kappa) | **Kappa** | Yêu quái dân gian | Yêu quái sông nước trong dân gian Nhật Bản hiếm người thời hậu thảm họa còn biết tới và chưa xác nhận tồn tại thực tế; hình mẫu chiếc mũ trùm đầu tự chế của Mamono-kun (Chương 99, 100). |
 
 ---
 

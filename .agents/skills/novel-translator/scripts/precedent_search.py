@@ -417,7 +417,7 @@ def search_query(
                 ch_hits += 1
 
             n_jp, n_vi = len(data["jp_paras"]), len(data["vi_paras"])
-            radius = forced_radius if forced_radius is not None else (0 if data["is_exact"] else 1)
+            radius = forced_radius if forced_radius is not None else 0
 
             for idx, jp_p in enumerate(data["jp_paras"]):
                 if len(hits) >= limit or ch_hits >= max_per_chapter:
@@ -456,7 +456,7 @@ def search_query(
                 ch_hits += 1
 
             n_jp, n_vi = len(data["jp_paras"]), len(data["vi_paras"])
-            radius = forced_radius if forced_radius is not None else (0 if data["is_exact"] else 1)
+            radius = forced_radius if forced_radius is not None else 0
             status = (
                 "chỉ có VI"
                 if not data["has_jp"]
@@ -489,8 +489,10 @@ def search_query(
     return hits, scanned
 
 
-def extract_tail(ch_info: dict, tail_count: int, cache: dict[int, dict]) -> dict:
-    """Trích xuất `tail_count` đoạn cuối song ngữ của chương chỉ định."""
+def extract_tail(
+    ch_info: dict, tail_count: int, cache: dict[int, dict], bilingual: bool = False
+) -> dict:
+    """Trích xuất `tail_count` đoạn cuối của chương chỉ định (mặc định chỉ bản VI)."""
     data = load_chapter_data(ch_info, cache)
     vi_paras = data["vi_paras"]
     jp_paras = data["jp_paras"]
@@ -502,6 +504,12 @@ def extract_tail(ch_info: dict, tail_count: int, cache: dict[int, dict]) -> dict
 
     start_vi = max(0, n_vi - tail_count)
     pairs: list[dict] = []
+
+    if not bilingual:
+        for idx in range(start_vi, n_vi):
+            pairs.append({"jp": [], "vi": [vi_paras[idx]]})
+        return {"chapter": data["chapter"], "status": "VI", "pairs": pairs}
+
     status = (
         "chỉ có VI"
         if not data["has_jp"]
@@ -533,27 +541,27 @@ def extract_tail(ch_info: dict, tail_count: int, cache: dict[int, dict]) -> dict
     return {"chapter": data["chapter"], "status": status, "pairs": pairs}
 
 
-def format_line_span(items: list[dict], prefix: str) -> str:
-    if not items:
-        return f"{prefix}:-"
-    lo = min(p["start_line"] for p in items)
-    hi = max(p["end_line"] for p in items)
-    return f"{prefix}:{lo}" if lo == hi else f"{prefix}:{lo}-{hi}"
+def _truncate_text(text: str, max_chars: int) -> str:
+    """Rút gọn chuỗi vượt quá `max_chars` ký tự kèm dấu `…`."""
+    if len(text) <= max_chars:
+        return text
+    return text[: max(1, max_chars - 1)].rstrip() + "…"
 
 
 def print_search_results(query: str, lang: str, hits: list[dict], scanned: int):
-    print("=" * 80)
-    print(f"🔍 TIỀN LỆ SONG NGỮ: '{query}' (chiều: {lang.upper()} | đã quét {scanned} chương)")
-    print("=" * 80)
+    print(f"[TIỀN LỆ '{query}' | {lang.upper()} | quét {scanned} ch]")
     if not hits:
-        print("❌ Không tìm thấy kết quả phù hợp trong phạm vi chương đã chọn.")
+        print("  (Không tìm thấy)")
         return
 
     for idx, h in enumerate(hits, start=1):
-        jp_span = format_line_span(h["jp_items"], "JP")
-        vi_span = format_line_span(h["vi_items"], "VI")
-        title_tag = " | Tiêu đề" if h["is_title"] else ""
-        print(f"\n[{idx}] Ch {h['chapter']} ({h['status']}{title_tag} | {jp_span} ↔ {vi_span})")
+        meta_parts: list[str] = []
+        if h["status"] != "khớp 1:1":
+            meta_parts.append(h["status"])
+        if h["is_title"]:
+            meta_parts.append("Tiêu đề")
+        meta = f" ({' | '.join(meta_parts)})" if meta_parts else ""
+        print(f"[{idx}] Ch {h['chapter']}{meta}")
         for jp in h["jp_items"]:
             print(f"  JP ({jp['start_line']}): {jp['text']}")
         for vi in h["vi_items"]:
@@ -737,13 +745,16 @@ def check_conflicts(
                             }
                         )
                 elif len(mismatched_samples) < 2:
+                    primary_vi_idxs = _expand_indices(mapped, n_vi, 0, est)
+                    primary_vi_items = [data["vi_paras"][j] for j in primary_vi_idxs]
+                    primary_vi_joined = " ".join(p["text"] for p in primary_vi_items)
                     mismatched_samples.append(
                         {
                             "chapter": ch_num,
                             "jp_line": jp_p["start_line"],
-                            "vi_line": vi_items[0]["start_line"] if vi_items else 0,
+                            "vi_line": primary_vi_items[0]["start_line"] if primary_vi_items else 0,
                             "jp_text": jp_p["text"],
-                            "vi_text": vi_joined,
+                            "vi_text": primary_vi_joined,
                             "hit_variant": hit_variant,
                         }
                     )
@@ -784,27 +795,27 @@ def check_conflicts(
 def print_conflict_report(report: dict, verbose: bool = False):
     chs = report["checked_chapters"]
     ch_label = f"Ch {min(chs)}–{max(chs)}" if chs else "không có chương nào"
-    print("=" * 80)
-    print(f"⚖️ RÀ XUNG ĐỘT TIỀN LỆ: {Path(report['jp_file']).name} ({ch_label} | {report['checked_entries']} mục)")
-    print("=" * 80)
+    print(f"[RÀ XUNG ĐỘT {Path(report['jp_file']).name} | {ch_label} | {report['checked_entries']} mục]")
 
     conflicts = [x for x in report["items"] if x["status"] in ("conflict", "mixed")]
     pending = [x for x in report["items"] if x["status"] == "pending_review"]
     consistent = [x for x in report["items"] if x["status"] == "consistent"]
 
     if not conflicts:
-        print(f"✅ Không phát hiện xung đột tiền lệ giữa tài liệu tham chiếu và {len(chs)} chương gần nhất.")
+        print(f"✅ Không phát hiện xung đột tiền lệ ({len(chs)} chương gần nhất).")
     else:
         for item in conflicts:
             tag = "⚠️ XUNG ĐỘT TIỀN LỆ" if item["status"] == "conflict" else "🔎 KHÔNG ĐỒNG NHẤT"
             print(
-                f"\n{tag} [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' "
+                f"{tag} [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' "
                 f"(khớp {item['matched_hits']}/{item['total_hits']} lần)"
             )
             for s in item["mismatched_samples"]:
+                jp_disp = s["jp_text"] if verbose else _truncate_text(s["jp_text"], 140)
+                vi_disp = s["vi_text"] if verbose else _truncate_text(s["vi_text"], 180)
                 print(f"  Ch {s['chapter']} (JP:{s['jp_line']} ↔ VI:{s['vi_line']}):")
-                print(f"    JP: {s['jp_text']}")
-                print(f"    VI: {s['vi_text']}")
+                print(f"    JP: {jp_disp}")
+                print(f"    VI: {vi_disp}")
 
     if pending:
         print("\n📌 Mục ghi chú 'chờ duyệt' có xuất hiện ở các chương gần nhất:")
@@ -819,16 +830,15 @@ def print_conflict_report(report: dict, verbose: bool = False):
             print(f"  • [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' ({item['matched_hits']}/{item['total_hits']})")
 
 
-def print_tail_result(tail_data: dict):
-    print("=" * 80)
-    print(f"🔗 NỐI MẠCH CUỐI CHƯƠNG {tail_data['chapter']} ({tail_data['status']})")
-    print("=" * 80)
+def print_tail_result(tail_data: dict, bilingual: bool = False):
+    if bilingual:
+        print(f"[NỐI MẠCH CH {tail_data['chapter']} | song ngữ | {tail_data['status']}]")
+    else:
+        print(f"[NỐI MẠCH CH {tail_data['chapter']} | VI]")
     if not tail_data["pairs"]:
         print("❌ Chương không có nội dung thân bài.")
         return
-    for idx, pair in enumerate(tail_data["pairs"], start=1):
-        if len(tail_data["pairs"]) > 1:
-            print(f"\n--- Đoạn -{len(tail_data['pairs']) - idx + 1} ---")
+    for pair in tail_data["pairs"]:
         for jp in pair["jp"]:
             print(f"  JP ({jp['start_line']}): {jp['text']}")
         for vi in pair["vi"]:
@@ -855,7 +865,7 @@ def main():
         help="Chiều tìm kiếm (mặc định: auto nhận diện theo ký tự).",
     )
     parser.add_argument("--regex", action="store_true", help="Xem từ khóa là biểu thức chính quy.")
-    parser.add_argument("--limit", type=int, default=5, help="Số kết quả tối đa cho mỗi từ khóa (mặc định: 5).")
+    parser.add_argument("--limit", type=int, default=3, help="Số kết quả tối đa cho mỗi từ khóa (mặc định: 3).")
     parser.add_argument(
         "--max-per-chapter",
         type=int,
@@ -866,13 +876,18 @@ def main():
         "--radius",
         type=int,
         default=None,
-        help="Mở rộng ±R đoạn ở phía đích (mặc định: 0 nếu khớp 1:1, 1 nếu lệch đoạn).",
+        help="Mở rộng ±R đoạn ở phía đích (mặc định: 0 nếu ánh xạ được, tự mở ±1 khi ánh xạ rỗng).",
     )
     parser.add_argument(
         "--tail",
         type=int,
         default=0,
-        help="Trích N đoạn cuối song ngữ của chương mới nhất trong phạm vi lọc.",
+        help="Trích N đoạn cuối của chương mới nhất trong phạm vi lọc (mặc định chỉ in VI).",
+    )
+    parser.add_argument(
+        "--bilingual",
+        action="store_true",
+        help="In kèm đoạn JP khi dùng --tail (mặc định --tail chỉ in bản VI).",
     )
     parser.add_argument(
         "--check-conflicts",
@@ -949,11 +964,11 @@ def main():
             print_search_results(q, lang, hits, scanned)
 
     if args.tail > 0:
-        tail_data = extract_tail(chapters[0], args.tail, cache)
+        tail_data = extract_tail(chapters[0], args.tail, cache, bilingual=args.bilingual)
         if args.json:
             json_payload["tail"] = tail_data
         else:
-            print_tail_result(tail_data)
+            print_tail_result(tail_data, bilingual=args.bilingual)
 
     if args.json:
         print(json.dumps(json_payload, ensure_ascii=False, indent=2))

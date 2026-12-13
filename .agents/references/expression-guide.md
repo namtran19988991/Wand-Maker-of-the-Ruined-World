@@ -13,11 +13,15 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Đảo vế hoặc cụm từ** để người đọc nắm chủ thể, nhận định chính hoặc quan hệ bổ nghĩa đúng lúc. Giữ trình tự sự kiện, phạm vi phủ định/điều kiện và điểm rơi câu thoại.
 - **Gộp các câu liền nhau** trong cùng đoạn (với thoại: cùng một lượt lời) khi chúng triển khai một ý và câu ghép đọc tự nhiên hơn. Tôn trọng chỗ nguyên tác ngắt riêng để tạo khoảng dừng hoặc nhấn mạnh.
 - **Chọn dấu ngắt theo chức năng:** Dùng dấu phẩy khi vế sau gắn với vế trước; dùng dấu chấm khi ý đã khép; dùng từ nối nếu cần làm rõ quan hệ có sẵn trong nguyên tác. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` giữ nhịp phẩy: *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
-- **Diễn đạt lại theo nghĩa cụm/vế:** Dùng động từ trực tiếp thay danh từ hóa, lược chủ đề lặp khi chủ thể rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương mà vẫn giữ độ hàm súc.
+- **Diễn đạt lại theo nghĩa cụm/vế:** Dùng động từ trực tiếp thay danh từ hóa rườm rà (`thực hiện việc...`), lược chủ đề lặp khi chủ thể rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương mà vẫn giữ độ hàm súc. Ngược lại, khi nguyên tác dùng cụm danh từ gọn mà tiếng Việt đã có cách nói danh từ tự nhiên, giữ thẳng dạng danh từ sát gốc thay vì tự tách thành mệnh đề dài dòng (`liệu ... có ... hay không`).
 
 > **Ví dụ giữ nhịp gốc — Giữ trình tự hành động và ngắt phẩy:** Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” nối hai hành động tiếp theo.
 > - JP: `木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。`
 > - VI: “Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.”
+
+> **Ví dụ giữ cấu trúc danh từ gọn, sát gốc:** Không tách cụm danh từ tự nhiên thành mệnh đề dài dòng.
+> - JP: `河童の事は好きですが、残念ながら河童の実在は確認できていないんですよ。`
+> - VI: “Tôi thích kappa, nhưng đáng tiếc là vẫn chưa xác nhận được sự tồn tại của kappa đâu.” *(Tránh: “...liệu kappa có tồn tại thật hay không đâu.”)*
 
 ### 1.1. Chuỗi Thể `て` Xâu Chuỗi Quá Dài (Chained Te-form Splitting)
 - **Dấu hiệu nhận diện:** Câu ghép chứa 3–4 hành động/trạng thái nối tiếp bằng thể `て` (`～て、～て、～て...`) hoặc `ず`, dài trên 40–50 ký tự.
@@ -173,10 +177,10 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - JP: `東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。`
   - VI: *“Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.”*
 
-### 3.3. Tránh Danh Từ Hóa Cứng Trong Văn Kỹ Thuật & Giải Thích (`〜が可能になる`, `事故が怖い`)
-- **Dấu hiệu nhận diện:** Văn giải thích cơ chế dùng danh từ hóa (`〜が可能になる` — *có thể thực hiện việc...*) hoặc tính từ tâm lý chỉ rủi ro khách quan (`事故が怖い`).
-- **Lỗi bám máy:** Tạo lối hành chính nặng nề (*"thực hiện việc kiểm soát..."*) hoặc dịch máy tâm lý (*"sợ xảy ra tai nạn"*).
-- **Cách xử lý:** Đưa về động từ trực tiếp hoặc cấu trúc chức năng tự nhiên (*"có thể mô phỏng việc..."*, *"rất dễ xảy ra sự cố"*).
+### 3.3. Tránh Động Từ Rỗng + Danh Từ Hóa Hành Chính & Dịch Tâm Lý Máy Móc (`〜が可能になる`, `事故が怖い`)
+- **Dấu hiệu nhận diện:** Văn giải thích cơ chế kẹp động từ rỗng hành chính trước cụm danh từ (`〜が可能になる` — *có thể thực hiện việc...*), hoặc dùng tính từ tâm lý chỉ rủi ro khách quan (`事故が怖い`).
+- **Lỗi bám máy:** Tạo lối hành chính nặng nề và đặt sai trọng tâm (*"có thể thực hiện việc kiểm soát ma lực giả lập"*), hoặc dịch máy tâm lý (*"sợ xảy ra sự cố"*).
+- **Cách xử lý:** Thay động từ rỗng bằng động từ thực trực diện (*"có thể mô phỏng việc kiểm soát ma lực"*) hoặc cấu trúc chức năng tự nhiên (*"rất dễ xảy ra sự cố"*). Giữ nguyên cụm danh từ ngắn gọn khi tiếng Việt đã tự nhiên và sát gốc (như *"việc kiểm soát ma lực"*, *"sự tồn tại của kappa"* — không bẻ thành mệnh đề dài *"liệu ... có ... hay không"*).
 - **Ví dụ JP–VI:**
   - JP: `資料によると、この金属で文字を書く事によって疑似的な魔力コントロールが可能になるのだそうだ。`
   - VI: *“Theo tài liệu, nhờ viết chữ bằng kim loại này, người ta có thể mô phỏng việc kiểm soát ma lực.”*

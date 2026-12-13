@@ -82,7 +82,7 @@
 | `ブチ込まれた` | *tống thẳng vào* | *ném thẳng vào tay họ, đưa thẳng vào* | Diễn đạt sinh động, đúng khẩu ngữ đời thường thay cho từ thô cứng. |
 | `困った / 窮地に陥る` | *lâm vào thế bí* | *gặp khó khăn, rơi vào thế khó* | Tránh ẩn dụ sáo rỗng, dùng trực tiếp nghĩa đen rõ ràng. |
 | `胸が熱くなる` | *phấn chấn trong lòng* | *thấy phấn khích rồi, thấy hào hứng* | Bỏ cụm "trong lòng" dư thừa ở câu cảm thán ngắn. |
-| `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn cấu trúc danh từ hóa ("thực hiện việc kiểm soát..."); dùng thẳng động từ ("có thể mô phỏng..."). |
+| `...ことが可能になる` / `...することができる` | *thực hiện việc* | *có thể [động từ trực tiếp]* | Dịch máy rập khuôn động từ rỗng hành chính ("thực hiện việc kiểm soát..."); thay bằng động từ thực ("có thể mô phỏng việc kiểm soát..."). |
 | `相手にしない` | *không coi là đối tượng* | *không có hứng thú với, không thèm chấp* | Dịch từng chữ cụm `相手にしない` rất đơ cứng; dùng khẩu ngữ đời thường tương ứng. |
 | `健やか` / `元気で健やか` | *vui khỏe, mạnh giỏi* | *khỏe mạnh, bình an* | Cụm "vui khỏe, mạnh giỏi" mang âm hưởng khẩu hiệu trẻ em, không hợp lời chúc tự nhiên. |
 | `...けど` / `...よ` / `...ね` | *đấy nhé* | *...đấy, ...nhỉ, ...thật* | Đuôi đệm nâng tầm cảm xúc không cần thiết của AI; giữ ngữ khí vừa đủ hoặc lược bỏ. |

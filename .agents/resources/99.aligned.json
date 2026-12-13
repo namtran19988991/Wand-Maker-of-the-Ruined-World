@@ -1,0 +1,536 @@
+{
+  "chapter": "99",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "99　プロジェクト：デート",
+      "vi_text": "# Chương 99: Dự án: Hẹn hò"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "俺はマッサージ教本を取り寄せ一生懸命勉強し、自分の体でツボを確かめたりもして、満を持してヒヨリにリラクゼーションマッサージをした。\n\nが、残念ながら不評だった。\n\nヒヨリは見た目こそ人間だが、中身が人じゃない。\n\n血行を良くするツボを押しても何も感じなかったり、気持ちよくなるツボを押すと痛がったりした。",
+      "vi_text": "Tôi đặt mua sách hướng dẫn mát xa về học hành chăm chỉ, còn tự kiểm tra các huyệt đạo trên chính cơ thể mình, rồi chuẩn bị sẵn sàng hết mức để làm mát xa thư giãn cho Hiyori.\n\nNhưng đáng tiếc là không được đánh giá cao.\n\nHiyori bề ngoài đúng là con người, nhưng bên trong lại không phải người.\n\nẤn vào huyệt giúp lưu thông máu thì cô ấy không có cảm giác gì, còn ấn vào huyệt tạo cảm giác dễ chịu thì cô ấy lại kêu đau."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "筋肉の揉み解しはけっこう人間と同じ感じで効いたので、最初はそれを中心にマッサージしたのだが、途中で好奇心を刺激されたのが良くなかった。\n\nヒヨリの特異な身体内部構造に最適化したマッサージ方法を探求するために聴診器を持ち出すところまでは黙ってされるがままでいてくれたのだが、鍼灸針を刺して人間との反応の違いを調べようとしたところでヒヨリが怒り、マッサージをやめさせられた。\n\n曰く「実験台になったみたいで不愉快」との事。\n\n俺の反論の試みは、続いた「入間の悪い影響を受けたんじゃないか」という言葉で完全に封殺された。\n\nスーパーショック！",
+      "vi_text": "Việc xoa bóp giãn cơ có tác dụng khá giống với con người nên ban đầu tôi tập trung vào đó, nhưng giữa chừng lại bị kích thích tính tò mò thì đúng là không hay chút nào.\n\nĐến lúc tôi mang ống nghe ra để tìm hiểu phương pháp mát xa tối ưu cho cấu trúc cơ thể bên trong đặc biệt của Hiyori, cô ấy vẫn im lặng để tôi làm tùy ý, nhưng khi tôi định châm kim châm cứu để kiểm tra sự khác biệt phản ứng so với con người thì Hiyori nổi giận và bắt tôi dừng tay.\n\nCô ấy bảo là \"Cảm giác như bị đem ra làm vật thí nghiệm vậy, rất khó chịu\".\n\nNỗ lực phản bác của tôi bị dập tắt hoàn toàn bởi câu nói tiếp theo: \"Chẳng phải anh bị ảnh hưởng xấu từ Iruma rồi sao\".\n\nSiêu sốc!"
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "俺は膝から崩れ落ち、両手を見つめてガタガタ震えた。\n\nそうかも知れない。\n\nヒヨリに快適なマッサージをするという名目で、自分の好奇心を満たしたいだけなんじゃあ無かったか？\n\n彼女の柔肌に躊躇いもなく針を打つなんて、どうかしてたんじゃあないか？\n\n倫理観ぶっ壊れ入間とのあの一晩の研究で、俺の倫理もおかしくなっていたんじゃあないか？",
+      "vi_text": "Tôi khuỵu gối ngã xuống, nhìn chằm chằm vào hai bàn tay mình mà run lẩy bẩy.\n\nCó lẽ đúng là vậy.\n\nChẳng phải dưới danh nghĩa mát xa thoải mái cho Hiyori, tôi chỉ muốn thỏa mãn tính tò mò của bản thân thôi sao?\n\nChẳng phải việc không chút do dự mà định châm kim lên làn da mềm mại của cô ấy là quá bất thường sao?\n\nChẳng phải qua một đêm nghiên cứu cùng tên Iruma mất hết đạo đức kia, đạo đức của tôi cũng bị hỏng theo rồi sao?"
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "ヒヨリは俺の彼女なのに、無自覚に研究対象として見てしまった。\n\n不躾に、無遠慮に扱ってしまった。\n\nまるで入間のように。\n\n「ごめん……」\n\n謝罪の言葉は自分でもビックリするぐらい、弱々しく小さかった。",
+      "vi_text": "Hiyori là bạn gái tôi, vậy mà tôi lại vô thức nhìn cô ấy như một đối tượng nghiên cứu.\n\nTôi đã đối xử với cô ấy một cách sỗ sàng, thiếu ý tứ.\n\nHệt như Iruma vậy.\n\n\"Xin lỗi...\"\n\nLời xin lỗi yếu ớt và nhỏ bé đến mức chính tôi cũng phải giật mình."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "ヒヨリが入間を引き合いに出してまで非難するなんて、俺は余程の事をしてしまったのだろう。思い返せば、自分でも気遣いが足りなかったと分かる。\n\nネットで期待の新作アニメ見てたら、良い展開になってきたところで突然長々と視聴者アンケートが始まったようなもんだろ？\n\nそりゃあ「は？」ってなるよ。\n\n冷めるし、失望する。\n\n俺はヒヨリのためのマッサージを完遂すべきだったのだ。",
+      "vi_text": "Đến mức Hiyori phải lôi cả Iruma ra để trách móc, hẳn là tôi đã làm chuyện quá đáng lắm rồi. Nghĩ lại thì chính tôi cũng thấy mình thiếu tinh tế thật.\n\nChẳng khác nào đang xem bộ anime mới đầy hứa hẹn trên mạng, đến đúng đoạn cao trào thì tự dưng bảng khảo sát khán giả dài dằng dặc hiện ra chắn ngang phải không?\n\nThì dĩ nhiên là người ta sẽ phải thốt lên \"Hả?\" rồi.\n\nSẽ tụt hết cả hứng và thất vọng.\n\nĐáng lẽ tôi phải hoàn thành trọn vẹn buổi mát xa dành cho Hiyori mới đúng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "それなのに俺ってやつは。\n\n入間の影響を受けた。\n\n入間みたい。\n\n入間並。\n\nうわああああああッ！",
+      "vi_text": "Thế mà một kẻ như tôi lại.\n\nBị ảnh hưởng bởi Iruma.\n\nGiống hệt Iruma.\n\nNgang ngửa Iruma.\n\nUwaaaaaa!"
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "ニ゛ャ゛ア゛ア゛ア゛ア゛ア゛！\n\n無理ッ！\n\n「ごめんヒヨリ。もう軒下に入って一生ダンゴムシと一緒に暮らすわ。俺にはそれがお似合いだ」\n\n「！？　い、いや私も言い過ぎた。悪かったよ」\n\n謝るべきなのは俺なのにヒヨリに謝られ、一層惨めになる。",
+      "vi_text": "Nyaaaaaa!\n\nKhông chịu nổi!\n\n\"Xin lỗi Hiyori. Chắc tôi chui xuống dưới mái hiên sống cả đời với lũ bọ cuộn luôn đây. Thứ đó hợp với tôi hơn.\"\n\n\"!? K-không, tôi cũng nói quá lời rồi. Xin lỗi anh nhé.\"\n\nNgười phải xin lỗi là tôi, vậy mà lại để Hiyori xin lỗi ngược lại khiến tôi càng thấy thảm hại hơn."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "ああ、奥多摩に引っ越す前の大学生時代を思い出す。研究室の教授は良い人だったから、俺が謝ると「気を遣ってやれなかった」と逆に謝ってくれ、それが申し訳なくて肩身狭くて研究室から足が遠のいたんだよな。\n\n人間は、苦手だ。\n\nでもヒヨリの事は苦手になりたくない。\n\n「ヒヨリ、ごめんな。対人カスでもせめてヒヨリにだけは気遣えたらなって思うんだけどさ。本当に分かんなくてさ」\n\n「大丈夫だ。大利がこうなのは分かっているさ。全部分かった上で、私はお前が好きなんだ」",
+      "vi_text": "À, tự dưng lại nhớ đến thời đại học trước khi chuyển về Okutama. Giáo sư ở phòng thí nghiệm là người tốt nên mỗi khi tôi xin lỗi, ông ấy lại xin lỗi ngược lại rằng \"Tôi đã không để ý quan tâm cậu\". Chính điều đó làm tôi thấy áy náy và ngại ngùng đến mức dần ít lui tới phòng thí nghiệm.\n\nTôi thật sự kém trong việc đối nhân xử thế.\n\nNhưng riêng với Hiyori, tôi không muốn trở nên né tránh như thế.\n\n\"Hiyori, xin lỗi nhé. Dù là một kẻ vô dụng trong giao tiếp, tôi vẫn luôn nghĩ ít nhất mình phải biết quan tâm đến Hiyori. Nhưng thật sự tôi không hiểu nổi.\"\n\n\"Không sao đâu. Tôi biết Oori vốn là người như thế mà. Biết rõ tất cả những điều đó rồi, tôi vẫn thích anh.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "ヒヨリは項垂れる俺の横に座り、背中をさすって慰めてくれる。\n\nな、情けねぇ～！\n\n普通の彼氏ってもっと頼れる感じじゃないのか？\n\nこう、あの、「お前は俺の彼女だ。泣かせたりしないぜ（キリッ）」みたいな。\n\n逆じゃね？　なんで俺がポカやって俺が慰められてるんだ？",
+      "vi_text": "Hiyori ngồi xuống bên cạnh tôi đang gục đầu, nhẹ nhàng xoa lưng an ủi.\n\nNày, thảm hại quá đi mất!\n\nBạn trai bình thường không phải trông phải đáng tin cậy hơn thế sao?\n\nKiểu như một câu đầy tự tin: \"Em là bạn gái anh. Anh sẽ không để em phải khóc đâu (ngầu).\" chẳng hạn.\n\nBị ngược đời rồi phải không? Sao tôi là người gây họa mà lại thành người được an ủi thế này?"
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "俺がショゲかえっていると、傍に寄り添ってくれるヒヨリがしばらく考えてから言った。\n\n「大利」\n\n「ああ……」\n\n「今度デートをしないか」\n\n「ああ……ああ？　する、けど」",
+      "vi_text": "Khi tôi đang ủ rũ rầu rĩ, Hiyori ngồi sát bên cạnh suy nghĩ một lát rồi lên tiếng.\n\n\"Oori.\"\n\n\"Ừ...\"\n\n\"Hôm nào chúng ta đi hẹn hò nhé.\"\n\n\"Ừ... ừm? Đi thì đi, nhưng mà...\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "一瞬奇襲をかけられた気がして変な声を出してしまったが、別に奇襲でもなんでもなかった。\n\nそうだよな。俺達、付き合ってるんだもんな？\n\n逆に交際はじめて二ヵ月近いってのにまーだデート回数ゼロなのがおかしい。\n\nと思う。たぶん。スローペース寄りのお付き合いをしている気がする。\n\nデートの概念は知っている。",
+      "vi_text": "Trong một thoáng tôi cứ ngỡ mình bị đánh úp bất ngờ nên buột miệng phát ra tiếng kỳ quặc, nhưng thực ra không phải đánh úp gì cả.\n\nĐúng rồi nhỉ. Chúng tôi đang hẹn hò với nhau mà?\n\nNgược lại, đã bắt đầu quen nhau gần hai tháng rồi mà số lần đi hẹn hò vẫn bằng không mới là chuyện lạ.\n\nTôi nghĩ vậy. Chắc thế. Có cảm giác hai đứa đang yêu đương theo nhịp độ khá chậm rãi.\n\nTôi biết khái niệm hẹn hò là gì."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "誘われたのは嬉しい。\n\nが、よく分からないので、俺は今度こそ失言しないよう気を付けながら慎重に質問した。\n\n「付き合ってすぐにさ、俺、交際関係について調べたんだよな。デートについても辞書引いて調べたんだけど」\n\n「あ、ああ。真面目だな」\n\n「デートの定義って『男女が日時を決めて会うこと。その約束』なんだよ。これってどういう事なんだ？」",
+      "vi_text": "Được rủ đi hẹn hò tôi cũng rất vui.\n\nNhưng vì không hiểu rõ lắm nên lần này tôi vừa cẩn thận để không lỡ lời, vừa dè dặt hỏi lại.\n\n\"Ngay sau khi tụi mình quen nhau, tôi có tra cứu về mối quan hệ yêu đương đấy. Tôi cũng tra từ điển về chuyện hẹn hò rồi.\"\n\n\"À, ừ. Anh nghiêm túc thật đấy.\"\n\n\"Định nghĩa của hẹn hò là 'nam nữ hẹn ngày giờ gặp nhau, và lời hứa đó'. Cái này rốt cuộc là sao thế?\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「というと？」\n\nヒヨリがピンと来ていない様子なので、俺はかねてからの漠然とした疑問を考え考え言葉にした。\n\n「つまり、友達と遊ぶのとデートは何が違う？　例えばヒヨリと遊園地行ったらそれはデートになる。でも、蜘蛛の魔女と遊園地に行っても友達と遊ぶだけだろ？　同じ『男女が日時を決めて会うこと』なのに。違いが分からん。\n\nデートが何をもってデートとされるのか知りたい。この質問の仕方で伝わるか？」\n\n「ああ、言いたい事は分かる。そうだな……」",
+      "vi_text": "\"Ý anh là sao?\"\n\nThấy Hiyori có vẻ chưa hiểu ý, tôi vừa cân nhắc vừa diễn đạt thành lời thắc mắc mơ hồ bấy lâu nay của mình.\n\n\"Tức là, đi chơi với bạn bè và đi hẹn hò khác nhau ở chỗ nào? Ví dụ nếu tôi đi công viên giải trí với Hiyori thì đó là hẹn hò. Nhưng nếu tôi đi công viên giải trí với Tri Chu Phù Thủy thì cũng chỉ là đi chơi với bạn thôi đúng không? Cùng là 'nam nữ hẹn ngày giờ gặp nhau' cả mà. Tôi không hiểu sự khác biệt ở đâu.\n\nTôi muốn biết điều gì khiến một buổi hẹn hò được gọi là hẹn hò. Hỏi như thế này cô có hiểu ý tôi không?\"\n\n\"À, tôi hiểu điều anh muốn nói rồi. Để xem nào...\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "ヒヨリは腕組みをして真面目に考え始めた。「そんな事も分からないのか？」という呆れ顔をされなくて安心する。その一点だけで、こうして俺のしょーもない疑問に真向から向き合ってくれるだけで、ヒヨリが彼女で良かったと思う。\n\nすまんね、恋愛要介護者で。俺が得意なのは器用さだけなんだ。\n\nどうやら恋愛弱者大利賢師にも分かるような説明を考えてくれたらしいヒヨリは、やがて考えをまとめ、頷いて言った。\n\n「友達と遊びに行くと、一緒に遊んで、ああ楽しかった、と解散するだろう？」\n\n「そうだな」",
+      "vi_text": "Hiyori khoanh tay lại và bắt đầu suy nghĩ nghiêm túc. Tôi thấy nhẹ nhõm vì cô ấy không lộ vẻ ngán ngẩm như muốn hỏi \"Chuyện như vậy mà anh cũng không biết à?\". Chỉ riêng điểm đó thôi, chỉ riêng việc cô ấy chịu nghiêm túc đối diện với thắc mắc vớ vẩn của tôi như thế này thôi, tôi đã thấy thật may mắn khi Hiyori là bạn gái mình.\n\nXin lỗi nhé, vì tôi là kẻ cần chăm sóc đặc biệt trong chuyện yêu đương. Thứ duy nhất tôi giỏi chỉ là sự khéo tay thôi.\n\nCó vẻ như Hiyori đã nghĩ ra được cách giải thích mà ngay cả kẻ yếu kém tình trường Oori Kenshi cũng có thể hiểu được; chẳng bao lâu sau, cô ấy tổng kết lại suy nghĩ, gật đầu rồi nói.\n\n\"Khi đi chơi với bạn bè, hai người chơi cùng nhau, bảo 'à vui quá' rồi giải tán đúng không?\"\n\n\"Đúng vậy.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「デートの場合は、一緒に過ごした後にキスをする」\n\n「！？」\n\n「頬や額にするキスじゃないぞ。口と口のキスだ」\n\n「！？！？」\n\n「舌も入れる」",
+      "vi_text": "\"Còn trong trường hợp hẹn hò, sau khi ở bên nhau xong thì sẽ hôn.\"\n\n\"!?\"\n\n\"Không phải hôn lên má hay lên trán đâu nhé. Là hôn môi chạm môi đấy.\"\n\n\"!?!?\"\n\n\"Còn đưa cả lưỡi vào nữa.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「！？！？！？！？！？！？！？」\n\nかつてない衝撃に、脳が揺れた。\n\nワ、ワ、ワワワ……！\n\nキスするんですか！？　しかも、し、し、し、舌を！？\n\nえっち！　えっちです！",
+      "vi_text": "\"!?!?!?!?!?!?!?!?\"\n\nCú sốc chưa từng có làm đầu óc tôi rung lắc.\n\nO-o-oái...!\n\nHôn luôn sao!? Hơn nữa, c-c-còn đưa cả lưỡi!?\n\nHư hỏng! Hư hỏng quá đi!"
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "デート、ヤバすぎる！\n\n俺の中で「友達と遊ぶ」が一瞬にしてオママゴトになってしまった。そりゃあデートとはレベルが違うわけだ。\n\n「どどどどどどどうしてキスをするんだ？　くっ、口と口で。舌、舌まで入れるなんてそんな。どうしてそんな事を？」\n\n「こうやって顔を赤くして動揺する大利が見れるだけでキスをする価値はある」\n\nヒヨリはニヤニヤ笑いながら嬉しそうに答えた。",
+      "vi_text": "Hẹn hò đáng sợ quá mức rồi!\n\nTrong đầu tôi, khái niệm \"đi chơi với bạn bè\" trong chớp mắt biến thành trò chơi đồ hàng. Thảo nào đẳng cấp khác hẳn so với hẹn hò.\n\n\"T-t-t-tại sao lại phải hôn chứ? M-môi chạm môi. Lưỡi, đến cả lưỡi cũng đưa vào nữa thì... Tại sao lại làm chuyện như thế?\"\n\n\"Chỉ cần được nhìn thấy bộ dạng đỏ mặt bối rối thế này của Oori thôi là đã đáng để hôn rồi.\"\n\nHiyori vừa cười tủm tỉm vừa trả lời đầy vẻ thích thú."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "何ニヤニヤしてんだ余裕かましやがって！　こっちは大変だよ！\n\nマッサージ失敗で落ち込んで、かと思ったらデートに誘われて。\n\n底まで下げられた後にドカンと引っ張り上げられて、もう俺の情緒はグチャグチャだ。\n\n「あ、頭がおかしくなりそうだ。もう俺にはデートが分からない……！」",
+      "vi_text": "Cười tủm tỉm cái gì mà ra vẻ bình tĩnh thế hả! Bên này đang khốn đốn lắm đây này!\n\nVừa mới tụt dốc vì thất bại vụ mát xa, quay đi quay lại đã bị rủ đi hẹn hò.\n\nBị dìm xuống tận đáy rồi lại bị kéo vọt lên một cú long trời lở đất, tâm trạng của tôi giờ rối tung cả lên rồi.\n\n\"Đ-đầu tôi sắp phát điên mất rồi. Tôi chẳng hiểu nổi hẹn hò là gì nữa...!\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "vi_paragraph_start_lines": [
+        179,
+        181,
+        183,
+        185,
+        187
+      ],
+      "jp_text": "「難しく考えるな。想像してみろ。デートの最後にキスが待っていると知りながら一日一緒に遊ぶのを」\n\n「！！！　デートってすごいな……！」\n\nヒヨリの分かりやすい総括に、さしものコミュ障大利も感服つかまつる。\n\nまだデートが始まってもいないのに、もうドキドキだ。\n\n言葉だけで人をこんなにドキドキさせるとは。",
+      "vi_text": "\"Đừng nghĩ phức tạp quá. Anh thử tưởng tượng xem. Vừa biết trước rằng cuối buổi hẹn hò có một nụ hôn đang chờ đợi, vừa cùng nhau vui chơi suốt cả một ngày.\"\n\n\"!!! Hẹn hò ghê gớm thật đấy...!\"\n\nTrước lời tổng kết dễ hiểu của Hiyori, ngay cả một kẻ sợ giao tiếp như Oori cũng phải bái phục sát đất.\n\nBuổi hẹn hò còn chưa bắt đầu mà tim tôi đã đập thình thịch rồi.\n\nChỉ dùng lời nói thôi mà khiến người ta hồi hộp đến mức này."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "vi_paragraph_start_lines": [
+        189,
+        191,
+        193,
+        195,
+        197
+      ],
+      "jp_text": "青山ヒヨリ、魔性の女ッ！\n\nヒヨリはデート日を一週間後に設定し（雨天決行・地震延期）、デートプランを俺に任せ、躍るような軽い足取りで帰っていった。\n\n俺にデート計画なんてできる訳がないからヒヨリに任せると言ったのだが、ヒヨリは大利に考えて欲しいと言った。「どんなに失敗してもいいからエスコートして欲しい」とまで言われたら折れるしかない。エスコートの定義を尋ねたらヒヨリの方が折れかかっていたが。\n\n正十二面体フラクタル製造より高難易度の問題を前に、俺は早々に単独解決を諦めた。\n\n古寺を訪ね、何かの肉塊をコネてせっせと生肉団子を作っていた蜘蛛の魔女に事情を説明し、助けを乞うと、しばらくの沈黙の後にまず褒められた。",
+      "vi_text": "Aoyama Hiyori, đúng là người phụ nữ ma mị!\n\nHiyori ấn định ngày hẹn hò là một tuần sau (trời mưa vẫn đi, có động đất thì hoãn), giao phần lên kế hoạch hẹn hò cho tôi, rồi tung tăng sải bước nhẹ nhàng ra về.\n\nTôi đã bảo mình chẳng thể nào lên kế hoạch hẹn hò được đâu nên giao cho Hiyori, nhưng cô ấy lại bảo muốn tôi tự nghĩ. Nghe cô ấy nói đến mức \"Dù thất bại thế nào cũng được, tôi muốn anh dẫn dắt buổi hẹn\" thì tôi đành chịu thua. Dù lúc tôi hỏi định nghĩa của \"dẫn dắt\", suýt chút nữa thì chính Hiyori lại là người bỏ cuộc.\n\nTrước bài toán có độ khó còn cao hơn cả việc chế tạo fractal thập nhị diện đều, tôi sớm từ bỏ ý định tự mình giải quyết.\n\nTôi ghé thăm ngôi chùa cổ, giải thích đầu đuôi câu chuyện và cầu cứu Tri Chu Phù Thủy lúc đó đang chăm chú nhào nặn một khối thịt gì đó để làm thịt viên sống; sau một hồi im lặng, việc đầu tiên cô ấy làm là khen tôi."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "vi_paragraph_start_lines": [
+        199,
+        201,
+        203,
+        205,
+        207
+      ],
+      "jp_text": "「相談してくれてありがとう。大日向教授に行かなくて良かったよ……まだ私で良かった……」\n\n「前に恋愛講義頼みに行こうとしたら止めたじゃないですか」\n\nおかげで未だに「こいびとってなあに？」がイマイチ理解できていない。しかし蜘蛛の魔女の要領を得ない説明によると、とにかくオコジョには恋愛全般の話題を避けた方が良いという事だったので、大人しく従っている。\n\n蜘蛛の魔女ほどのお方が言うならそうなのだろう。いずれ俺の恋愛スキルが伸びていけば、理由が理解できる時も来ると信じている。\n\n「うん。私は一番マシな選択肢だと思うよ。でも、デートプランはできれば大利が自分一人で考えた方がいいかな……」",
+      "vi_text": "\"Cảm ơn vì đã tìm tôi bàn bạc. May mà anh không đi hỏi Giáo sư Ohinata... Vẫn còn may là anh tìm đến tôi...\"\n\n\"Chẳng phải lần trước lúc tôi định đi nhờ con bé giảng cho một bài về tình yêu, cô đã ngăn lại còn gì.\"\n\nNhờ thế mà đến giờ tôi vẫn chưa hiểu thấu đáo câu \"người yêu là gì thế?\". Tuy nhiên, theo lời giải thích chẳng rõ đầu đuôi của Tri Chu Phù Thủy thì tóm lại là tuyệt đối nên tránh nói chuyện yêu đương với Chồn Tuyết, nên tôi ngoan ngoãn nghe theo.\n\nĐã là lời của người tầm cỡ như Tri Chu Phù Thủy thì chắc hẳn là đúng rồi. Tôi tin rằng rồi một ngày nào đó khi kỹ năng yêu đương của mình tiến bộ lên, tôi cũng sẽ hiểu được lý do thôi.\n\n\"Ừm. Tôi nghĩ chọn tôi là phương án đỡ tệ nhất rồi. Nhưng kế hoạch hẹn hò thì nếu được, Oori vẫn nên tự mình suy nghĩ sẽ tốt hơn...\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "vi_paragraph_start_lines": [
+        209,
+        211,
+        213,
+        215,
+        217
+      ],
+      "jp_text": "「いや、だから分かんないんですって」\n\n「青の魔女は『失敗してもいいからエスコートして欲しい』って言ってたんでしょ？　分からなくていいんだよ……大利が青の魔女のために自分で考えないとダメ。私が口出ししたら、私が考えたデートプランになっちゃうでしょ……？」\n\n「でも俺が一人で考えるとたぶんマジで悲惨ですよ」\n\n「そうかな？　一応、参考に聞かせて。大利は今、どんなデートプランが良いと思ってるの？……」\n\n優しく聞かれて、一瞬考える。",
+      "vi_text": "\"Không, đã bảo là tôi không biết mà.\"\n\n\"Lam Phù Thủy chẳng phải đã nói 'Dù thất bại thế nào cũng được, tôi muốn anh dẫn dắt' sao? Không biết cũng không sao đâu... Oori phải tự mình nghĩ vì Lam Phù Thủy mới được. Nếu tôi xen vào thì sẽ biến thành kế hoạch hẹn hò do tôi nghĩ mất rồi đúng không...?\"\n\n\"Nhưng nếu để tôi tự nghĩ một mình thì chắc chắn sẽ thành thảm họa thật sự đấy.\"\n\n\"Vậy sao? Thôi được, anh thử nói cho tôi tham khảo xem. Hiện tại Oori thấy kế hoạch hẹn hò như thế nào là tốt...?\"\n\nĐược hỏi nhẹ nhàng như thế, tôi suy nghĩ một thoáng."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "jp_text": "一人では手に負えない問題だと最初から決めつけ、素案すら持っていなかった。\n\nそれはマズいか。\n\nうーん、そうだな……\n\n「まずですね。二人で出かけるんで、二人とも楽しい時間にならないといけないと思うんですよ。どっちか一人だけが楽しむのは良くない」\n\n「うん……」",
+      "vi_text": "Ngay từ đầu tôi đã mặc định đây là vấn đề ngoài tầm tay nên thậm chí còn chẳng có nổi một bản phác thảo.\n\nThế thì không ổn thật.\n\nỪm, để xem nào...\n\n\"Trước hết nhé. Vì hai người cùng đi chơi nên tôi nghĩ cả hai phải có khoảng thời gian vui vẻ. Chỉ một người vui còn người kia chán thì không hay chút nào.\"\n\n\"Ừm...\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "vi_paragraph_start_lines": [
+        229,
+        231,
+        233,
+        235,
+        237
+      ],
+      "jp_text": "「俺は魔法杖作るの楽しいですけど、ヒヨリはそれ見てても面白くないだろうし。ベストなのは『二人だからこそ楽しい』事をするデートだと思います」\n\n「うん、うん。いいね……」\n\n「だからヒヨリの甲２類魔物退治とかに俺が同行するのはどうかなと。協力プレイで強い魔物を倒すってアツくないですか？」\n\n「なるほど。私が全面協力するからプラン練り直そう……」\n\n案の定、俺が全力を振り絞り考え抜いた至高のデートプランには何かしらの欠陥があったらしい。指南を頂けるようなので、有り難くお話を伺った。",
+      "vi_text": "\"Tôi thì thấy làm trượng phép rất vui, nhưng Hiyori ngồi xem chắc cũng chẳng thấy thú vị gì. Tôi nghĩ tốt nhất là một buổi hẹn hò làm những việc 'chỉ có hai người cùng làm mới vui'.\"\n\n\"Ừm, ừm. Nghe hay đấy...\"\n\n\"Vậy nên tôi đang nghĩ hay là tôi đi cùng Hiyori trong mấy vụ tiêu diệt ma vật hạng Giáp 2 chẳng hạn? Cùng phối hợp tác chiến đánh bại ma vật mạnh nghe có cháy không?\"\n\n\"Ra là vậy. Tôi sẽ hợp tác toàn diện nên chúng ta hãy lên lại kế hoạch từ đầu nhé...\"\n\nQuả nhiên, kế hoạch hẹn hò tối thượng mà tôi vắt kiệt sức lực để nghĩ ra hình như vẫn có khiếm khuyết nào đó. Vì có vẻ sẽ được chỉ giáo tận tình nên tôi đành trân trọng lắng nghe."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
+      "vi_paragraph_start_lines": [
+        239,
+        241,
+        243,
+        245,
+        247
+      ],
+      "jp_text": "とはいえこれは本来俺が一人で考えるべきモノには違いない。蜘蛛の魔女がアイデアを出し、どのアイデアを採用するかを俺が決める、という形に決まった。それなら俺自身が考えたプランでありつつ、悲惨なデートにはならない。たぶん。良い折衷案だ。\n\n曰く、デートには色々あるが、非日常感のアクセントはあった方が無難だという話だった。「おうちデート」なる家でゆっくり過ごすデートもあるが、それではいつもとやる事が変わらないので却下した。ヒヨリが楽しくても俺がつまらん。\n\nすると、どこかに出かける事になる。\n\n俺は目ぼしいデートスポットを下見するため、蜘蛛の魔女の背に乗せてもらい散策に出た。\n\n散策に出て早々、自宅周辺NGは決まった。フヨウやモクタンの目があるのはよろしくないし、おうちデートみたいなものだから。",
+      "vi_text": "Tuy nói vậy nhưng vốn dĩ đây đúng là thứ tôi phải tự mình nghĩ ra. Cuối cùng chúng tôi chốt phương án: Tri Chu Phù Thủy sẽ đưa ra các ý tưởng, còn việc chọn ý tưởng nào sẽ do tôi quyết định. Như vậy vừa là kế hoạch do chính tôi nghĩ ra, vừa tránh được một buổi hẹn hò thảm họa. Chắc thế. Một giải pháp dung hòa khá ổn.\n\nTheo lời cô ấy, hẹn hò có đủ kiểu, nhưng an toàn nhất vẫn là nên có chút điểm nhấn mang cảm giác khác biệt với ngày thường. Cũng có kiểu gọi là \"hẹn hò tại gia\" để ở nhà thư giãn bên nhau, nhưng làm thế thì chẳng khác gì mọi ngày nên tôi loại bỏ luôn. Dù Hiyori có vui thì tôi cũng thấy chán.\n\nVậy thì tất yếu phải đi ra ngoài đâu đó rồi.\n\nĐể đi tiền trạm các địa điểm hẹn hò tiềm năng, tôi nhờ Tri Chu Phù Thủy cho ngồi lên lưng rồi cùng dạo quanh tìm hiểu.\n\nVừa mới bắt đầu đi dạo, khu vực quanh nhà tôi lập tức bị loại khỏi danh sách. Có ánh mắt của Fuyou với đám Mokutan nhìn vào thì không hay chút nào, hơn nữa như thế cũng chẳng khác gì hẹn hò tại gia."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
+      "vi_paragraph_start_lines": [
+        249,
+        251,
+        253,
+        255,
+        257
+      ],
+      "jp_text": "朽ち果てた温泉旅館の温泉に入る温泉デートは、蜘蛛の魔女が難色を示した。デート終わりにキスをするレベルなら、温泉デートは早過ぎるだろうとの事。それはそう。\n\n俺を乗せ奥多摩の道を歩きながら、蜘蛛の魔女は思慮深げに言う。\n\n「初デートなら午前に出かけて、ランチ食べて、午後にどこかに寄って、夕方に解散ぐらいが基本だと思うよ。でも、デートプランは目安だから。何かしたい事があれば、プランは変更して大丈夫……」\n\n「ふむ。どこかに寄るって例えばどこですかね？　映画館……は無いのか」\n\n「あるよ……」",
+      "vi_text": "Còn hẹn hò suối nước nóng kiểu vào ngâm mình trong lữ quán suối nước nóng đổ nát thì Tri Chu Phù Thủy tỏ vẻ e ngại. Cô ấy bảo nếu mới chỉ ở mức kết thúc buổi hẹn bằng một nụ hôn thì hẹn hò suối nước nóng vẫn còn quá sớm. Cũng đúng thật.\n\nVừa cõng tôi đi dọc con đường ở Okutama, Tri Chu Phù Thủy vừa suy tư nói.\n\n\"Nếu là buổi hẹn hò đầu tiên thì cơ bản là ra ngoài vào buổi sáng, ăn trưa, buổi chiều ghé đâu đó chơi rồi tầm chiều tối giải tán là đẹp. Nhưng kế hoạch hẹn hò cũng chỉ là mốc tham khảo thôi. Nếu có việc gì muốn làm thì cứ thay đổi kế hoạch cũng không sao...\"\n\n\"Hừm. Ghé đâu đó chơi thì ví dụ là đi đâu được nhỉ? Rạp chiếu phim... chắc không có đâu nhỉ.\"\n\n\"Có đấy...\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
+      "vi_paragraph_start_lines": [
+        259,
+        261,
+        263,
+        265,
+        267
+      ],
+      "jp_text": "「あるんですか！？　電気使えないのに！？」\n\nぶったまげて確認するが、蜘蛛の魔女は頷いた。\n\n話によれば、「幻灯機げんとうき」というスライド映写機の原型にあたる機械を使った映画館が東京にあるらしい。ランプとレンズを使い、ガラスに描かれた絵を銀幕に拡大投影する方式で、音は声優や音響担当が拡声魔法を使いライブで流す。\n\nけっこう良いお値段がする娯楽だが、大抵の映画では投影魔法を使った立体シーンも織り込まれ、迫力があり人気なのだとか。\n\nめっちゃ面白そうだ。",
+      "vi_text": "\"Có thật sao!? Dù không dùng được điện à!?\"\n\nTôi giật mình kinh ngạc hỏi lại, nhưng Tri Chu Phù Thủy gật đầu xác nhận.\n\nTheo lời cô ấy kể, ở Tokyo hình như có một rạp chiếu phim dùng loại máy tiền thân của máy chiếu slide gọi là đèn chiếu hình. Thiết bị này dùng đèn và thấu kính để phóng đại hình vẽ trên kính lên màn bạc, còn phần âm thanh sẽ do diễn viên lồng tiếng và người phụ trách âm thanh dùng ma pháp khuếch đại âm thanh phát trực tiếp.\n\nNghe nói đây là thú vui có giá vé khá đắt đỏ, nhưng phần lớn các bộ phim đều lồng ghép cả cảnh lập thể dùng ma pháp chiếu ảnh nên rất hoành tráng và được ưa chuộng.\n\nNghe thú vị cực kỳ luôn."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 269,
+      "vi_end_line": 277,
+      "vi_paragraph_start_lines": [
+        269,
+        271,
+        273,
+        275,
+        277
+      ],
+      "jp_text": "「大利、周りに人いっぱいいるのダメでしょ？　私か青の魔女の名前出せば二人きりの上映会開いて貰えると思う。映画観るなら手配するから言ってね……」\n\n「助かります」\n\n俺が基本的に人混みがダメなので、遊園地や魔物園（前時代の動物園に相当する）は却下。\n\n奥多摩を出て、青梅を散歩し、小腹が空いたところでランチ。近場でイベントを二人で過ごし、夕方頃に解散。\n\nこういうルートが良かろう、という方向で話がまとまり始める。",
+      "vi_text": "\"Oori không chịu được chỗ có nhiều người xung quanh đúng không? Nếu lấy danh nghĩa của tôi hoặc Lam Phù Thủy thì chắc sẽ mở được suất chiếu riêng cho hai người đấy. Nếu muốn xem phim thì cứ báo để tôi thu xếp cho nhé...\"\n\n\"Giúp tôi nhiều quá.\"\n\nVì bản thân tôi cơ bản không chịu được đám đông nên công viên giải trí hay vườn ma vật (tương đương với sở thú thời trước) đều bị loại.\n\nRời khỏi Okutama, đi dạo ở Ome, hơi đói bụng thì ăn trưa. Hai người cùng tham gia một hoạt động nhẹ nhàng gần đó rồi giải tán vào khoảng chiều tối.\n\nCâu chuyện bắt đầu đi vào thống nhất theo hướng lộ trình như vậy là ổn."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 279,
+      "vi_end_line": 287,
+      "vi_paragraph_start_lines": [
+        279,
+        281,
+        283,
+        285,
+        287
+      ],
+      "jp_text": "流石蜘蛛さん、頼りになるぜ。俺一人だったら150%明後日の方向にすっ飛ぶデートプランになっていた。\n\n俺が散歩経路を厳選したいと言うと、蜘蛛の魔女は快く俺を背に乗せたまま青梅市に連れていってくれた。\n\n青梅市は典型的な前文明の残骸という感じで、鬱蒼とした深い森でありながら、木の根や倒木の間に塀や電柱の残骸が見える。このあたり丘になってるな、と思ったら、だいたいそこは崩れたマンションやデパートだ。\n\n基本は森に還った青梅市だが、旧青梅線沿いは街道とも獣道ともつかない道路が通っていて、多摩川沿いも開けている。散歩コースは二択だ。\n\n見晴らしのよい多摩川沿い河原コースをひとまず歩いてみる。",
+      "vi_text": "Đúng là Nhện-san, đáng tin cậy thật đấy. Nếu chỉ có một mình tôi thì 150% là cái kế hoạch hẹn hò sẽ bay lệch sang tận đẩu tận đâu rồi.\n\nKhi tôi bảo muốn tuyển chọn kỹ lộ trình đi dạo, Tri Chu Phù Thủy vui vẻ cõng luôn tôi trên lưng đưa thẳng tới thành phố Ome.\n\nThành phố Ome mang đậm dáng vẻ tàn tích của nền văn minh trước, tuy đã hóa thành khu rừng rậm u tối nhưng giữa những rễ cây và thân cây đổ vẫn thấy dấu tích của tường rào hay cột điện. Nếu thấy chỗ nào nhô lên thành ngọn đồi nhỏ thì đa phần bên dưới là chung cư hay trung tâm thương mại bị sập.\n\nVề cơ bản thành phố Ome đã trở về với rừng rậm, nhưng dọc theo tuyến Ome cũ vẫn có một lối đi không rõ là đường cái hay đường mòn thú chạy, và dọc theo sông Tama cũng khá thoáng đãng. Lộ trình đi dạo có hai lựa chọn.\n\nTrước tiên, chúng tôi thử đi dọc theo tuyến bờ sông Tama có tầm nhìn thoáng đãng."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 289,
+      "vi_end_line": 297,
+      "vi_paragraph_start_lines": [
+        289,
+        291,
+        293,
+        295,
+        297
+      ],
+      "jp_text": "奥多摩よりも河原の石が細かく砂利に近く、歩きやすい。見晴らしが良ければ風通しも良く、清々しい。土手にはノビルやムラサキノマイの小さな花も咲いていて季節感もある。青梅市以南の多摩川流域は迷いの霧が張られていないので日差しが燦々と照っていて、野草がどれも元気だ。\n\nふーむ、悪くないのではなかろうか。\n\nとりあえず河原ルートを第一候補にして、他のルートも下見しよう、という話になったところで、俺は妙な生き物を発見した。\n\n奥多摩の川の中に、変な生き物がいた。\n\n河童っぽい生き物が、両手両足で巨大な怪魚を抱きかかえ、ばっちゃんばっちゃんと川面を跳ねている。",
+      "vi_text": "Đá ở bờ sông khu vực này nhỏ mịn gần như sỏi hơn so với Okutama nên dễ đi bộ. Tầm nhìn thoáng thì gió thổi cũng mát mẻ, sảng khoái. Trên triền đê còn có cả hoa nhỏ của hành dại và hoa murasakinomai nở rộ, mang đậm không khí theo mùa. Lưu vực sông Tama từ thành phố Ome trở xuống phía nam không bị giăng sương mù lạc lối nên ánh nắng chiếu rọi rực rỡ, cây cỏ dại nào trông cũng tràn đầy sức sống.\n\nHừm, kể ra cũng không tệ chút nào đâu nhỉ.\n\nNgay khi chúng tôi vừa thống nhất lấy tuyến bờ sông làm phương án ưu tiên số một rồi tính đi khảo sát thêm các tuyến khác, tôi phát hiện ra một sinh vật kỳ lạ.\n\nDưới lòng sông ở Okutama có một sinh vật quái dị.\n\nMột sinh vật trông giống kappa đang dùng cả hai tay hai chân ôm chặt một con quái ngư khổng lồ, nhảy bì bõm trên mặt sông."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 299,
+      "vi_end_line": 307,
+      "vi_paragraph_start_lines": [
+        299,
+        301,
+        303,
+        305,
+        307
+      ],
+      "jp_text": "え？　河童？　マジで？\n\nいや、河童みたいな魔物であって河童ではないんだろうけど。\n\nいや河童か？　河童なのか？　河童は実在した……！？\n\n「蜘蛛さん。そこ見えます？　あそこ、その中州のあたり。なんか河童みたいなのいません？」\n\n「河童……？　あ、マモノくんさんだ……」",
+      "vi_text": "Hả? Kappa? Thật luôn à?\n\nKhông, chắc là ma vật trông giống kappa chứ không phải kappa thật đâu nhỉ.\n\nKhoan, hay là kappa thật? Kappa thật à? Kappa thực sự tồn tại sao...!?\n\n\"Nhện-san. Cô có nhìn thấy chỗ kia không? Đằng kia, chỗ bãi bồi giữa sông ấy. Hình như có con gì giống kappa đúng không?\"\n\n\"Kappa...? À, là Mamono-kun-san...\""
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 309,
+      "vi_end_line": 317,
+      "vi_paragraph_start_lines": [
+        309,
+        311,
+        313,
+        315,
+        317
+      ],
+      "jp_text": "「マモノくんさん！？」\n\n俺の驚愕の声に驚いたのか、マモノくんさんと呼ばれた河童はホールドしていた怪魚を逃してしまった。ガックリと項垂れるのも束の間、俺達の方へずんずん歩いてくる。\n\n近づいてきて分かったが、河童ではなかった。\n\n河童の被り物をしている、水着の人間だ。\n\nいや人間か？　首のあたりに普通に切れ目が見えるから被り物だとは思うが、被り物のクオリティが高すぎて河童にしか見えない。",
+      "vi_text": "\"Mamono-kun-san!?\"\n\nCó lẽ vì giật mình trước tiếng kêu kinh ngạc của tôi, con kappa được gọi là Mamono-kun-san kia đã để tuột mất con quái ngư đang ôm chặt. Nhưng nó chỉ kịp cúi gục xuống thất vọng trong chốc lát rồi lập tức bước thình thịch tiến thẳng về phía chúng tôi.\n\nLại gần mới nhận ra, đó không phải kappa.\n\nMà là một con người mặc đồ bơi, đội mặt nạ trùm đầu hình kappa.\n\nKhoan, là người thật à? Ở chỗ cổ thấy rõ đường cắt ghép nên tôi đoán là đồ hóa trang trùm đầu, nhưng độ hoàn thiện của cái đầu giả này cao đến mức nhìn thế nào cũng chỉ thấy giống kappa."
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 319,
+      "vi_end_line": 327,
+      "vi_paragraph_start_lines": [
+        319,
+        321,
+        323,
+        325,
+        327
+      ],
+      "jp_text": "素晴らしい造形、そしてフィット感の被り物。さぞや名のある職人による作とお見受けする……！\n\n「なにやつ！？　ただ者ではあるまい！　名を名乗れッ！」\n\n俺が身元を問うと、奇天烈な恰好の河童男は物凄く普通の成人男性の声で普通に答えた。\n\n「あ、こんにちは。私はマモノくんと申します」\n\n「マモノくん……マモノくんとは？　それ本名ですか？」",
+      "vi_text": "Tạo hình xuất sắc, lại còn ôm khít vừa vặn đến thế. Hẳn là tác phẩm của một nghệ nhân danh tiếng nào đó đây...!\n\n\"Kẻ nào!? Chắc chắn không phải tầm thường! Mau xưng tên đi!\"\n\nKhi tôi cất tiếng tra hỏi thân phận, gã đàn ông kappa ăn mặc kỳ quặc kia lại đáp lời bằng một giọng nam trưởng thành hết sức bình thường.\n\n\"À, xin chào. Tôi tên là Mamono-kun.\"\n\n\"Mamono-kun... Mamono-kun là sao? Đó là tên thật của anh à?\""
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 329,
+      "vi_end_line": 337,
+      "vi_paragraph_start_lines": [
+        329,
+        331,
+        333,
+        335,
+        337
+      ],
+      "jp_text": "「ソウルネームですね。あなたとは初めましてですよね？　私、日本魔物学会副会長を務めさせていただいております、マモノくんです。どうぞ、気軽に『マモノくん』とお呼び下さい。\n\nところで蜘蛛の魔女様、御無沙汰しております。ここで会ったのも何かの御縁。奥多摩に生息する魔物調査について是非再考頂きたく思うのですが？」\n\n怪しさ満点の河童男は怪しいのか真っ当なのか分からない名乗りを上げると、そのまま普通に蜘蛛の魔女と話し始めた。\n\nなんだこの河童！？　今の説明だけじゃ状況吞み込み切れないって。\n\nもう少し詳しい説明をくれないか！",
+      "vi_text": "\"Đó là Soul Name của tôi. Hình như tôi gặp anh lần đầu đúng không? Tôi đang giữ chức Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản, tên là Mamono-kun. Xin cứ thoải mái gọi tôi là 'Mamono-kun'.\n\nNhân tiện thì Tri Chu Phù Thủy-sama, lâu quá không gặp cô. Gặp nhau ở đây cũng là cái duyên. Về cuộc điều tra ma vật sinh sống tại Okutama, tôi rất mong cô cân nhắc lại một lần nữa có được không ạ?\"\n\nSau khi tự giới thiệu không rõ là đáng ngờ hay đứng đắn, gã đàn ông kappa đầy vẻ đáng ngờ kia liền bắt đầu nói chuyện bình thường với Tri Chu Phù Thủy.\n\nCái quái gì thế này hả con kappa này!? Chỉ nghe giải thích chừng đó thì tôi làm sao hiểu nổi tình hình chứ.\n\nGiải thích chi tiết hơn một chút cho tôi với được không!"
+    }
+  ]
+}

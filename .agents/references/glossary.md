@@ -353,6 +353,7 @@
 | 品川マテリアル | **Shinagawa Material** | Tổ chức | Công ty công nghiệp kim loại cỡ siêu lớn tại quận Shinagawa phát triển từ nhà máy gia công kim loại do Kế Hỏa Phù Thủy sáng lập và 0933 từng sở hữu; đời thứ tư do Tetsui Yuuma làm chủ (Chương 92). |
 | 魔人支援協会 | **Hiệp hội Hỗ trợ Ma nhân** | Tổ chức | Tổ chức do gia tộc Truyền Hỏa thành lập mới để hỗ trợ cuộc sống cho Tsubaki, Sekitan và Mokutan thay cho việc từ bỏ quyền lợi gia tộc (Chương 93). |
 | 防衛省 | **Bộ Quốc phòng** | Tổ chức | Cơ quan kế nhiệm Đội cảnh vệ thời kỳ hậu thảm họa; nhiều vị trí quan trọng do người của gia tộc Yamagami nắm giữ. |
+| 日本魔物学会 | **Hiệp hội Ma vật học Nhật Bản** | Tổ chức học thuật | Hội học thuật nghiên cứu về ma vật tại Nhật Bản; Mamono-kun giữ chức Phó Chủ tịch. |
 
 ---
 
@@ -411,6 +412,7 @@
 | 国立市 (Kunitachi-shi) | **Thành phố Kunitachi** | Địa danh | Thành phố thuộc Tokyo nằm trong địa bàn quản lý của Cương Thi Phù Thủy. |
 | 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
 | ルーシ王国 | **Vương quốc Rus** | Quốc gia | Quốc gia nội lục khép kín thuộc lãnh thổ Nga cũ, dân số khoảng 600.000 người, hưng thịnh từ sau thảm họa Gremlin nhờ tạo tác Quodenents; quê hương của phù thủy sử dụng ma pháp hồi sinh (Ch 97). |
+| 魔物園 | **Vườn ma vật** | Địa điểm giải trí | Cơ sở trưng bày ma vật, tương đương với sở thú ở thời đại trước. |
 
 ---
 
@@ -475,6 +477,7 @@
 | イナバヒメ | **Inabahime** | Đặc sản / Lương thực | Giống gạo cao cấp nổi tiếng của vùng Tohoku, sánh ngang với gạo Okutamai (chương 98). |
 | スパイダーシルク | **tơ nhện** | Vật liệu / Đặc sản | Vải tơ nhện đặc sản Okutama chia từ cấp 1 đến cấp 3, bền nhẹ, khó bám bẩn và có kháng ma pháp nhẹ (chương 98). |
 | 超越者証明書 | **Giấy chứng nhận người siêu việt** | Giấy tờ / Vật phẩm | Thẻ định danh làm bằng Hollow Silver dùng để chứng minh thân phận người siêu việt, kiêm hộ chiếu và phù hiệu hợp tác (chương 98). |
+| 幻灯機 (げんとうき) | **Đèn chiếu hình** | Thiết bị chiếu ảnh | Thiết bị tiền thân của máy chiếu slide tại rạp chiếu phim Tokyo, dùng đèn và thấu kính phóng đại hình vẽ trên kính lên màn bạc. |
 
 ---
 
@@ -512,3 +515,4 @@
 | 甲類魔物異常 | **Sự bất thường của ma vật hạng Giáp** | Biến cố / Hiện tượng | Hiện tượng ma vật hạng Giáp gia tăng sức mạnh và di cư hàng loạt do ảnh hưởng của Gremlin đen trước khi Ma Vương bị tiêu diệt. |
 | グレムリン災害 | **Thảm họa Gremlin** | Sự kiện | Thảm họa toàn cầu do Gremlin gây ra, đánh dấu sự sụp đổ của thế giới cũ; chương 83 nhắc là đã bảy năm. |
 | 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |
+| ソウルネーム | **Soul Name** | Khái niệm định danh | Tên gọi riêng mang tính biểu tượng thay cho tên thật, như 'Mamono-kun'. |

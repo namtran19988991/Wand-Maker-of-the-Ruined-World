@@ -1,0 +1,136 @@
+{
+  "chapter": 99,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [
+        2,
+        94,
+        352,
+        386
+      ],
+      "guardrail": "Chỉ tách câu khi chuỗi hành động hoặc nguyên nhân - kết quả quá dài gây gượng; giữ nhịp phẩy khi các vế ngắn rõ ràng."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [
+        18,
+        182,
+        264,
+        352
+      ],
+      "guardrail": "Đưa danh từ lại gần phần bổ nghĩa hoặc tách vế khi định ngữ dài; giữ nguyên nếu cụm định ngữ ngắn gọn."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [
+        6,
+        26,
+        82,
+        252,
+        332
+      ],
+      "guardrail": "Giữ nguyên các câu độc thoại ngắn cụt và câu cảm thán đúng nhịp tự sự của Kenshi; không bôi thành câu đầy đủ chủ-vị sách vở."
+    },
+    {
+      "code": "1.6",
+      "sample_lines": [
+        122,
+        182
+      ],
+      "guardrail": "Đưa hành động chính lên sát chủ thể khi cụm bổ trợ tĩnh xen giữa làm đứt mạch; tránh áp dụng nếu vế giữa là nguyên nhân kích hoạt."
+    },
+    {
+      "code": "2.1",
+      "sample_lines": [
+        20,
+        322,
+        352,
+        354
+      ],
+      "guardrail": "Giữ giọng tường thuật trung tính ở các đoạn nghe kể lại hoặc giải thích cơ chế; không tự cảm thán hóa bằng từ 'lắm'."
+    },
+    {
+      "code": "2.4",
+      "sample_lines": [
+        58,
+        168,
+        258,
+        270
+      ],
+      "guardrail": "Dùng 'nếu', 'khi', 'đến lúc' cho mệnh đề điều kiện và trần thuật thay vì 'cứ'; chỉ giữ 'cứ' khi khẩu ngữ thực sự cần."
+    },
+    {
+      "code": "3.2",
+      "sample_lines": [
+        14,
+        18,
+        118,
+        234,
+        372
+      ],
+      "guardrail": "Kiểm tra trường nghĩa và kết hợp từ tiếng Việt trong toàn câu; tránh dịch chết nghĩa từng từ đơn hay cụm ẩn dụ."
+    },
+    {
+      "code": "3.5",
+      "sample_lines": [
+        116,
+        176
+      ],
+      "guardrail": "Bỏ 'kiểu' trước ngoặc kép trích dẫn lời nói giả định; dùng 'như \"...\"' hoặc diễn đạt chủ động tự nhiên."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [
+        78,
+        204,
+        352,
+        378,
+        386
+      ],
+      "guardrail": "Khớp tầng sắc thái từng vế; giữ từ ngữ trung tính khi mô tả cơ chế rạp chiếu phim hoặc cảnh quan Ome, không để khẩu ngữ bỗ bã lan sang."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 18,
+      "jp_sentence": "ヒヨリの特異な身体内部構造に最適化したマッサージ方法を探求するために聴診器を持ち出すところまでは黙ってされるがままでいてくれたのだが、鍼灸針を刺して人間との反応の違いを調べようとしたところでヒヨリが怒り、マッサージをやめさせられた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Đến lúc tôi mang ống nghe ra để tìm hiểu phương pháp mát xa tối ưu cho cấu trúc cơ thể bên trong đặc biệt của Hiyori, cô ấy vẫn im lặng để tôi làm tùy ý, nhưng khi tôi định châm kim châm cứu để kiểm tra sự khác biệt phản ứng so với con người thì Hiyori nổi giận và bắt tôi dừng tay.",
+      "note": "Đặt rõ các vế đối lập và thời điểm trong câu dài; giữ từ phổ thông tự nhiên."
+    },
+    {
+      "jp_start_line": 94,
+      "jp_sentence": "研究室の教授は良い人だったから、俺が謝ると「気を遣ってやれなかった」と逆に謝ってくれ、それが申し訳なくて肩身狭くて研究室から足が遠のいたんだよな。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.1",
+      "locked_vietnamese": "Giáo sư ở phòng thí nghiệm là người tốt nên mỗi khi tôi xin lỗi, ông ấy lại xin lỗi ngược lại rằng \"Tôi đã không để ý quan tâm cậu\". Chính điều đó làm tôi thấy áy náy và ngại ngùng đến mức dần ít lui tới phòng thí nghiệm.",
+      "note": "Tách đôi câu ở ranh giới nguyên nhân - hệ quả để giữ nhịp hồi tưởng tự nhiên."
+    },
+    {
+      "jp_start_line": 176,
+      "jp_sentence": "「そんな事も分からないのか？」という呆れ顔をされなくて安心する。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 3.5",
+      "locked_vietnamese": "Tôi thấy nhẹ nhõm vì cô ấy không lộ vẻ ngán ngẩm như muốn hỏi \"Chuyện như vậy mà anh cũng không biết à?\".",
+      "note": "Giữ nhịp gốc và tránh lối dẫn trích dẫn máy móc."
+    },
+    {
+      "jp_start_line": 264,
+      "jp_sentence": "古寺を訪ね、何かの肉塊をコネてせっせと生肉団子を作っていた蜘蛛の魔女に事情を説明し、助けを乞うと、しばらくの沈黙の後にまず褒められた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Tôi ghé thăm ngôi chùa cổ, giải thích đầu đuôi câu chuyện và cầu cứu Tri Chu Phù Thủy lúc đó đang chăm chú nhào nặn một khối thịt gì đó để làm thịt viên sống; sau một hồi im lặng, việc đầu tiên cô ấy làm là khen tôi.",
+      "note": "Đưa hành động chính lên trước cụm định ngữ mô tả Tri Chu Phù Thủy, ngắt nhịp rõ bằng dấu chấm phẩy."
+    },
+    {
+      "jp_start_line": 352,
+      "jp_sentence": "話によれば、「幻灯機げんとうき」というスライド映写機の原型にあたる機械を使った映画館が東京にあるらしい。ランプとレンズを使い、ガラスに描かれた絵を銀幕に拡大投影する方式で、音は声優や音響担当が拡声魔法を使いライブで流す。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.1, 1.2, 2.1, 3.6",
+      "locked_vietnamese": "Theo lời cô ấy kể, ở Tokyo hình như có một rạp chiếu phim dùng loại máy tiền thân của máy chiếu slide gọi là đèn chiếu hình. Thiết bị này dùng đèn và thấu kính để phóng đại hình vẽ trên kính lên màn bạc, còn phần âm thanh sẽ do diễn viên lồng tiếng và người phụ trách âm thanh dùng ma pháp khuếch đại âm thanh phát trực tiếp.",
+      "note": "Bỏ ruby lặp, đưa danh từ chính lên trước định ngữ, giữ giọng giải thích trung tính và đúng thuật ngữ."
+    }
+  ]
+}

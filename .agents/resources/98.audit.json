@@ -71,8 +71,8 @@
     {
       "id": 9,
       "line_approx": 249,
-      "current_text": "Hình như cô ấy muốn được mát-xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát-xa để học một bài bản tử tế mới được.",
-      "proposed_text": "Hình như cô ấy muốn được mát-xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát-xa để học cách mát-xa bài bản mới được.",
+      "current_text": "Hình như cô ấy muốn được mát xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát xa để học một bài bản tử tế mới được.",
+      "proposed_text": "Hình như cô ấy muốn được mát xa thật, lần tới trước khi cô ấy sang, tôi phải đọc sách hướng dẫn mát xa để học cách mát xa bài bản mới được.",
       "reason": "Khắc phục lỗi thiếu danh từ sau 'một' ('học một bài bản tử tế'), khôi phục đúng nghĩa 'ちゃんとしたマッサージ法を勉強しておこう'.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
     }

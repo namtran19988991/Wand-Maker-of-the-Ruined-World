@@ -308,11 +308,11 @@
 | 変異者 (ミュータント) | **người biến dị** | Chủng tộc / Năng lực | Cách gọi của Mỹ dành cho những người thức tỉnh ma lực và biến đổi cơ thể sau thảm họa Gremlin (tương đương phù thủy, pháp sư). |
 | 魔人 (Majin) | **Ma nhân** | Chủng tộc | Theo định nghĩa, là những người có thể kiểm soát ma lực, bẩm sinh mang Gremlin và mang dòng máu con người; thường dùng để chỉ con của người siêu việt (Chương 92). |
 | ホモ・マギア | **Homo magia** | Học danh chủng tộc | Tên phân loại sinh học của chủng tộc ma nhân (đối trọng với Homo sapiens), chỉ thế hệ con người đã hợp nhất với Gremlin và có khả năng di truyền qua sinh sản (Chương 100). |
-| サンダーバード | **Thunderbird** | Ma vật hạng Bính 2 | Chim khổng lồ có hai cặp bốn cánh vàng cam, biến dị từ chim condor nguyên chủng Trái Đất. |
+| サンダーバード | **lôi điểu** | Ma vật hạng Bính 2 | Chim khổng lồ có hai cặp bốn cánh vàng cam, biến dị từ chim condor nguyên chủng Trái Đất. |
 | 交換種 | **Loài thay thế** | Thuật ngữ sinh thái | Ma vật biến dị cạnh tranh, đẩy nguyên chủng Trái Đất đến tuyệt chủng rồi chiếm hoàn toàn ổ sinh thái của chúng. |
 | フクロツバメ | **Chim én túi** | Ma thú nhân tạo | Loài nhân tạo do Đại Học Ma Thú Hokkaido lai tạo từ chim sẻ túi bằng ma pháp kích dục; bay rất nhanh, dùng chuyển phát nhanh bưu chính. |
 | モグラ鳥 | **Chim chuột chũi** | Ma vật hạng Ất 2 | Loài chim đào hang ngủ dưới lòng đất, dễ cáu kỉnh nếu có tiếng bước chân lớn hay rung động phía trên tổ. |
-| ケンタウロス・アマリ | **Nhân Mã Thừa** | Ma vật hạng Ất 1 | Ma vật có phần trên là cổ/đầu ngựa gắn trên thân dưới của đàn ông trung niên, có răng nanh thú ăn thịt và cắn đứt được song sắt. |
+| ケンタウロス・アマリ | **Centaur Amari** | Ma vật hạng Ất 1 | Ma vật có phần trên là cổ/đầu ngựa gắn trên thân dưới của đàn ông trung niên, có răng nanh thú ăn thịt và cắn đứt được song sắt. |
 
 ---
 

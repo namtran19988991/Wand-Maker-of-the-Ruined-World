@@ -31,8 +31,8 @@
     {
       "id": 4,
       "line_approx": 173,
-      "current_text": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.",
-      "proposed_text": "Mamono-kun cảm ơn tôi, lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha được con nhỏ quấn quýt.",
+      "current_text": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Centaur Amari đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.",
+      "proposed_text": "Mamono-kun cảm ơn tôi, lúc này đang nơm nớp lo sợ, rồi nhìn về phía Centaur Amari đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha được con nhỏ quấn quýt.",
       "reason": "Thêm dấu phẩy tách cụm trạng thái của 'tôi' và bỏ lối dịch bị động gượng 'bị con nhỏ đùa nghịch' từ 'じゃれつかれた', thay bằng 'được con nhỏ quấn quýt' cho thuận nghĩa.",
       "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
     },

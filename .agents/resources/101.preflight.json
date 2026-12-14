@@ -3,62 +3,110 @@
   "active_guidelines": [
     {
       "code": "1.1",
-      "sample_lines": [68, 112, 232],
+      "sample_lines": [
+        68,
+        112,
+        232
+      ],
       "guardrail": "Tách câu tại ranh giới chuyển ý lớn khi chuỗi thể て dài; giữ nhịp phẩy nếu câu ngắn đã rõ."
     },
     {
       "code": "1.2",
-      "sample_lines": [16, 24, 92, 238],
+      "sample_lines": [
+        16,
+        24,
+        92,
+        238
+      ],
       "guardrail": "Đưa cụm định ngữ nhánh trái dài ra sau danh từ hoặc tách vế để không mất điểm rơi; giữ nguyên nếu cụm định ngữ ngắn đã gọn."
     },
     {
       "code": "1.3",
-      "sample_lines": [88, 182, 244, 272],
+      "sample_lines": [
+        88,
+        182,
+        244,
+        272
+      ],
       "guardrail": "Giữ câu ngắn cụt dứt khoát ở độc thoại bình luận và phản xạ giật mình của Kenshi; không bôi thêm chủ-vị rườm rà."
     },
     {
       "code": "1.6",
-      "sample_lines": [16, 238],
+      "sample_lines": [
+        16,
+        238
+      ],
       "guardrail": "Đưa động từ chính lên sát chủ thể khi cụm bổ trợ tĩnh kẹp giữa gây đứt mạch; chỉ áp dụng khi không làm đảo chiều nhân-quả."
     },
     {
       "code": "2.1",
-      "sample_lines": [88, 282],
+      "sample_lines": [
+        88,
+        282
+      ],
       "guardrail": "Giữ giọng tường thuật gián tiếp trung tính cho lời nghe kể (〜という, 〜のだとか), không cảm thán hóa bằng đuôi 'lắm'."
     },
     {
       "code": "2.3",
-      "sample_lines": [24, 92, 176],
+      "sample_lines": [
+        24,
+        92,
+        176
+      ],
       "guardrail": "Không chêm 'vốn/vốn đã' vào mệnh đề định ngữ khi gốc không có 本来/元々; chỉ dùng đúng vị trí có 本来 (dòng 42, 256)."
     },
     {
       "code": "2.4",
-      "sample_lines": [68, 88, 104, 260],
+      "sample_lines": [
+        68,
+        88,
+        104,
+        260
+      ],
       "guardrail": "Tránh từ khẩu ngữ 'cứ' trong câu giải thích cơ chế, điều kiện (〜すると, 〜れば, 〜たら); chỉ dùng trong thoại tự nhiên nếu thật hợp cảnh."
     },
     {
       "code": "3.1",
-      "sample_lines": [2, 250, 340],
+      "sample_lines": [
+        2,
+        250,
+        340
+      ],
       "guardrail": "Dùng 'không thể' / 'không ... được' ở trần thuật và tự sự bình tĩnh; tránh 'không ... nổi'."
     },
     {
       "code": "3.4",
-      "sample_lines": [182],
+      "sample_lines": [
+        182
+      ],
       "guardrail": "Tránh cấu trúc thô '... trọn' cho 丸ごと ở dòng 182; diễn đạt tự nhiên là 'cả đại sảnh đều được biến thành một cái lồng'."
     },
     {
       "code": "3.5",
-      "sample_lines": [270, 282, 364],
+      "sample_lines": [
+        270,
+        282,
+        364
+      ],
       "guardrail": "Bỏ 'kiểu' ngay trước trích dẫn trong ngoặc kép; dùng động từ dẫn trực tiếp hoặc 'như'."
     },
     {
       "code": "3.6",
-      "sample_lines": [42, 104, 260, 330],
+      "sample_lines": [
+        42,
+        104,
+        260,
+        330
+      ],
       "guardrail": "Giữ tầng từ vựng lịch sự, chính xác cho đoạn Mamono-kun giảng giải và từ trung tính (急に dòng 260), tránh để khẩu khí suồng sã của Kenshi lan sang."
     },
     {
       "code": "3.7",
-      "sample_lines": [42, 142, 268],
+      "sample_lines": [
+        42,
+        142,
+        268
+      ],
       "guardrail": "Quy gọn cụm chồng lớp tiếng Nhật thành cách nói Việt trực diện; không lược bỏ điều kiện, sắc thái lịch sự hay chất hài gốc."
     }
   ],
@@ -91,7 +139,7 @@
       "jp_start_line": 238,
       "jp_sentence": "戦々恐々とする俺に礼を言ったマモノくんは、興奮が収まり部屋の隅でスクワットを始めたケンタウロス・アマリを子供にじゃれつかれた父親のような優しい目で見つめた。",
       "lock_type": "special_structure_exception",
-      "locked_vietnamese": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Nhân Mã Thừa đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.",
+      "locked_vietnamese": "Mamono-kun cảm ơn tôi lúc này đang nơm nớp lo sợ, rồi nhìn về phía Centaur Amari đã nguôi cơn phấn khích và bắt đầu tập squat ở góc phòng bằng ánh mắt dịu dàng như người cha bị con nhỏ đùa nghịch.",
       "reference": "expression-guide.md Mục 1.2, Mục 1.6",
       "note": "Đưa chủ thể và động từ chính lên đầu, tách các cụm định ngữ ra sau danh từ tương ứng."
     },

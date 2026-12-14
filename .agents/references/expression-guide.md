@@ -33,11 +33,13 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 
 ### 1.2. Mệnh Đề Bổ Ngữ / Định Ngữ Đứng Trước Quá Dài (Left-branching Complex Clause)
 - **Dấu hiệu nhận diện:** Cụm động từ/tính từ hoặc mệnh đề dài bổ nghĩa cho danh từ đứng sau (`[Cụm hành động dài] + Danh từ` hoặc `[Mệnh đề ...という dài] + Danh từ`).
-- **Lỗi bám máy:** Dịch rập khuôn `"Danh từ [người/kẻ mà đã...] là..."` hoặc nhồi cả giả thuyết vào sau danh từ (`"dựa trên giả thuyết rằng nếu..."`) làm câu nặng nề và mất điểm rơi.
-- **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó; đưa hành động/tiền đề lên trước hoặc chuyển định ngữ thành vế riêng, giữ đúng điểm nhấn.
+- **Lỗi bám máy:** Dịch rập khuôn `"Danh từ [người/kẻ mà đã...] là..."`, nhồi cả giả thuyết vào sau danh từ (`"dựa trên giả thuyết rằng nếu..."`), hoặc nối trơn một cụm định ngữ dài (đặc biệt khi bên trong có dấu phẩy) thẳng vào vị ngữ chính khiến vị ngữ bị đọc nhầm thành bổ nghĩa cho danh từ đứng cuối định ngữ.
+- **Cách xử lý:** Đặt danh từ gần phần bổ nghĩa của nó; đưa hành động/tiền đề lên trước hoặc tách định ngữ thành câu/vế riêng để tránh treo chủ ngữ quá xa (đồng bộ Mục 1.6). Nếu giữ trong 1 câu khi định ngữ nằm giữa chủ ngữ và vị ngữ chính, bắt buộc đóng rõ ranh giới định ngữ bằng cặp dấu phẩy (kèm khung `Trong...` hoặc nhắc lại chủ thể ngắn nếu cần; không dùng gạch ngang `—`), tuyệt đối không nối trơn định ngữ vào vị ngữ chính.
 - **Ví dụ JP–VI:**
   - JP: `分かる、分かりますよこれ、もし本当に河童が嗅覚を持っているとしたら鼻の穴の形状はこうなのではないか、という理論に基づいていますね？`
   - VI: *“Tôi hiểu, tôi hiểu cái này rồi. Nếu kappa thật sự có khứu giác thì có lẽ lỗ mũi của nó sẽ có hình dạng thế này. Anh dựa trên giả thuyết đó đúng không?”*
+  - JP: `森に沈み魔物のテリトリーとなった廃村廃都を切り拓く開拓隊に関しても色々派閥がある。`
+  - VI: *“Trong các đội khai phá, lực lượng mở đường vào những ngôi làng và thành phố bỏ hoang đã bị rừng rậm bao phủ và trở thành lãnh địa của ma vật, cũng có nhiều phe phái khác nhau.”* *(Tránh: “Các đội khai phá mở đường vào những ngôi làng và thành phố bỏ hoang đã chìm trong rừng, trở thành lãnh địa của ma vật cũng chia thành nhiều phe phái.” — thiếu dấu phẩy đóng dễ gây hiểu nhầm sang lãnh địa ma vật chia phe.)*
 
 ### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
 - **Dấu hiệu nhận diện:** Câu kết thúc bằng danh từ trơ trọi hoặc tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `[Danh từ] + なのだ`, `～決まっている`).

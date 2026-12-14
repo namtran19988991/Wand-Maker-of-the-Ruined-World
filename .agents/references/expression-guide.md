@@ -159,7 +159,15 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 ## 3. Cách dùng từ và diễn đạt tự nhiên
 
 > [!IMPORTANT]
-> **Nguyên tắc cốt lõi:** Chọn từ ngữ và cấu trúc tự nhiên theo ngữ cảnh câu, giữ trọn nghĩa và sắc thái gốc. Trước khi chốt từ, đặt nó vào ngữ cảnh cả câu tiếng Việt để kiểm tra sự phù hợp về trường nghĩa, chủ thể và kết hợp từ. Tránh cụm văn nói thô, gượng trong trần thuật, độc thoại bình tĩnh hay giải thích.
+> **Nguyên tắc cốt lõi:** Chọn từ ngữ và cấu trúc tự nhiên, đơn giản và trực diện theo cách người Việt diễn đạt ý đó trong đúng ngữ cảnh — không bám ánh xạ từng thành phần từ loại tiếng Nhật chỉ vì câu chưa sai ngữ pháp, đồng thời luôn giữ trọn 100% thông tin, quan hệ và sắc thái gốc. Trước khi chốt từ, đặt nó vào ngữ cảnh cả câu tiếng Việt để kiểm tra sự phù hợp về trường nghĩa, chủ thể và kết hợp từ. Tránh cụm văn nói thô, gượng trong trần thuật, độc thoại bình tĩnh hay giải thích.
+
+> **Ví dụ ưu tiên khung câu tiếng Việt tự nhiên thay vì ánh xạ từng mảnh từ loại:**
+> - JP: `デートの前にこれだけはハッキリさせておきたい。`
+> - VI: “Trước khi hẹn hò, có một điều tôi muốn làm rõ.” *(Tránh: “Trước khi hẹn hò, tôi muốn làm rõ ít nhất điều này.”)*
+
+> **Ví dụ đơn giản hóa vỏ danh từ trung gian, đi thẳng vào ý cốt lõi:**
+> - JP: `しかし、このぐらいの力なら持ち帰るメリットの方が大きい。`
+> - VI: “Nhưng với sức mạnh thế này, mang về sẽ có lợi hơn.” *(Tránh: “Nhưng với sức mạnh tầm này thì lợi ích của việc mang về lớn hơn.”)*
 
 ### 3.1. Tránh Cách Dùng Từ Thô "Không ... Nổi" Trong Ngữ Cảnh Trần Thuật / Tự Sự (`〜が及ばない`, `〜できない`)
 - **Dấu hiệu nhận diện:** Trần thuật, tự sự hoặc giải thích diễn đạt giới hạn nhận thức/khả năng ở giọng trung tính (`理解が及ばない`, `判別できない`).

@@ -222,3 +222,15 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Tôi đoán chắc đây là tác phẩm của một người thợ có tiếng.”* *(Tránh: “Tôi nhìn qua thì đoán hẳn đây là tác phẩm của một người thợ có tiếng.”)*
   - JP: `この力場内では、魔法の威力が無差別に減衰される。`
   - VI: *“Bên trong trường lực này, mọi loại ma pháp đều bị giảm uy lực.”* *(Tránh: “Bên trong trường lực này, uy lực của ma pháp bị suy giảm một cách không phân biệt.”)*
+
+### 3.8. Tái Cấu Trúc Câu Hỏi & Câu Bộc Lộ Cảm Xúc Thay Vì Bám Đuôi Tiểu Từ Cuối Câu Nhật (`〜と言ったな？`, `〜だろ？`, `〜場合か？`, `〜んだよな`)
+- **Dấu hiệu nhận diện:** Câu hỏi nhắc lời/chất vấn (`〜と言ったな？`, `〜って言ったじゃん`, `〜っていうか`), câu hỏi gợi đồng thuận hoặc tu từ bác bỏ (`〜だろ？`, `〜場合か？`, `なんで〜？`), và câu bộc lộ cảm xúc/đánh giá trực tiếp (`〜んだよな`, `〜な`, `〜ぜ`, `〜ですよ`, nhượng bộ `〜だが`) trong thoại hoặc độc thoại.
+- **Lỗi bám máy:** Mở đầu câu hỏi khuyết chủ ngữ bằng `"Bảo là..."`, bám khung tuyến tính rồi đắp đuôi kép `"...đấy chứ?"` / `"...đâu chứ?"` / `"...chứ?"` vào cuối câu hỏi khẳng định hoặc bác bỏ, hoặc dùng `"...thật đấy"` làm đuôi mặc định cho mọi câu cảm xúc và vế nhượng bộ (kể cả khi né từ `"lắm"`).
+- **Cách xử lý:** Đổi lại đúng khung câu tiếng Việt theo mục đích phát ngôn thay vì chỉ bỏ/thay 1–2 chữ cuối câu:
+  - *Câu hỏi & chất vấn:* Dùng khung đúng thì và lực hỏi trực diện (`Đã nói là... nhỉ?`, `...đúng không?`, `Đây có phải lúc... đâu?`, `Chẳng phải... sao?`). *(Ngoại lệ giữ nguyên: giữ `"Không phải ... đấy chứ?"` / `"Không ... đâu chứ?"` khi biểu đạt nghi vấn lo ngại phủ định `〜ではないんだよな？` / `〜ないな？`, và giữ `"bảo là"` trong câu kể/thoại có chủ ngữ rõ.)*
+  - *Câu bộc lộ cảm xúc & nhượng bộ:* Đặt sắc thái trực tiếp ở trọng tâm câu (`rất + [tính từ]`, `thật + [tính từ] khi...`, hoặc chốt gọn `...thật` / `...đấy`); với vế nhượng bộ dùng `"đúng là có..., nhưng..."` hoặc nêu thẳng sự việc. *(Ngoại lệ giữ nguyên: giữ `"thật đấy"` khi mang nghĩa thực `本当` / `マジで` hoặc câu cảm thán ngắn trầm trồ/ngao ngán thật sự tự nhiên như `"Tiếc thật đấy"`, `"Đỉnh thật đấy"`.)*
+- **Ví dụ JP–VI:**
+  - JP: `ゆっくり関係を進めようと言ったな？　アレは嘘だ`
+  - VI: *“Đã nói là sẽ từ từ phát triển mối quan hệ nhỉ? Nói dối đấy.”* *(Tránh: “Bảo là sẽ từ từ phát triển mối quan hệ đúng không? Nói dối đấy.”)*
+  - JP: `映画とかアニメでたまにあるだろ？　ああいうの見ているとイライラするんだよな。そんな事やってる場合か？`
+  - VI: *“Trong phim ảnh hay anime thỉnh thoảng vẫn có đúng không? Xem mấy cảnh như thế tôi thấy rất bực mình. Đây có phải lúc làm chuyện đó đâu?”* *(Tránh: “Trong phim ảnh hay anime thỉnh thoảng vẫn có đấy chứ? Xem mấy cảnh như thế tôi thấy bực mình thật đấy. Có phải lúc làm chuyện đó đâu chứ?”)*

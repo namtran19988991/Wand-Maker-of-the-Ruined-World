@@ -134,3 +134,5 @@
 | Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **cậu** | Thái độ lịch sự, nói năng điềm đạm như người trưởng thành bình thường khi tự giới thiệu (Chương 99, 100, 101). |
 | Mamono-kun | Tri Chu Phù Thủy | **tôi** | **cô** | Quen biết từ trước, gọi tôn trọng là Tri Chu Phù Thủy-sama; mong muốn cô cân nhắc lại cuộc điều tra ma vật tại Okutama (Chương 99). |
 | Tri Chu Phù Thủy | Mamono-kun | **tôi** | **anh** | Quen biết từ trước; lịch sự từ chối đề nghị điều tra sinh thái ở Okutama, gọi trực tiếp bằng tên kèm kính ngữ Mamono-kun-san và đứng ra đỡ lời giúp Kenshi (Chương 100). |
+| Oori Kenshi (Tôi) | Fuyou (khi trưởng thành) | **tôi** | **nhóc** | Giai đoạn trưởng thành (từ Chương 90): đối thoại tự xưng tôi, gọi nhóc hoặc gọi thẳng tên Fuyou; trong độc thoại và lời dẫn chuyện luôn gọi là con bé (đồng nhất từ Chương 90, tránh dùng em ấy hay cô ấy). |
+| Fuyou (khi trưởng thành) | Oori Kenshi (Tôi) | **con** | **chú** | Giai đoạn trưởng thành (từ Chương 90): vẫn giữ thái độ thân thiết, quấn quýt như trước; đối thoại tự xưng con và gọi Kenshi là chú. |

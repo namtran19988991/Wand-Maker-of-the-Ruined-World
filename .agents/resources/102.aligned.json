@@ -1,0 +1,360 @@
+{
+  "chapter": "102",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "102　ゆっくり関係を進めようと言ったな？　アレは嘘だ",
+      "vi_text": "# Chương 102: Bảo là sẽ từ từ tiến triển mối quan hệ đúng không? Nói dối đấy"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "とうとうこの日がやってきた。\n\nデート当日、気合の入ったSSRオシャレ初夏衣装で玄関先に現れたヒヨリに、俺は咳払いし所信表明演説をぶち上げた。\n\n「デートの前にこれだけはハッキリさせておきたい。\n\n恋愛にかまけて本分を疎かにする輩を、俺は軽蔑する。\n\n映画とかアニメでたまにあるだろ？　世界とか仲間が絶賛大ピンチなのに、恋人との語らいやらキスやらをしてぐだぐだする作品が。ああいうの見ているとイライラするんだよな。そんな事やってる場合か？　後にしろ、一秒でも早くまずは世界を救えと思う。救うべきモノを救ってから思う存分イチャつけばいい。それが道理ってもんだ。",
+      "vi_text": "Cuối cùng ngày này cũng đã đến.\n\nVào ngày hẹn hò, khi Hiyori xuất hiện trước cửa trong bộ trang phục đầu hè thời trang hạng SSR được đầu tư kỹ lưỡng, tôi hắng giọng rồi tung ra một bài diễn văn tuyên bố lập trường.\n\n\"Trước khi hẹn hò, tôi muốn làm rõ ít nhất điều này.\n\nTôi khinh thường những kẻ vì mải mê yêu đương mà sao nhãng bổn phận.\n\nTrong phim ảnh hay anime thỉnh thoảng vẫn có đấy chứ? Mấy tác phẩm mà rõ ràng thế giới hay đồng đội đang gặp nguy hiểm lớn, thế mà cứ lề mề tâm sự rồi hôn hít với người yêu. Xem mấy cảnh như thế tôi thấy bực mình thật đấy. Có phải lúc làm chuyện đó đâu chứ? Để sau đi, tôi chỉ nghĩ trước hết phải cứu lấy thế giới nhanh hơn dù chỉ một giây đã. Cứu xong những gì cần cứu rồi muốn tình tứ bao nhiêu cũng được. Thế mới là lẽ phải."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "マモノくんとか大日向教授を見ろ！　浮気されたり婚約破棄喰らったりしても魔法言語学と魔物学の道を邁進している。恋愛にかまけて足を止めたりしない。立派なもんだ。彼らには本業に懸ける確固たる意志が、信念がある！　色恋に惑わされ道を踏み外す変節漢とは違う。\n\n俺もそうでありたい。いいか？　今日はデートをする。楽しみにもしている。しかしッ！　今日が終わったらいつも通りだ。ヒヨリとのイチャイチャを優先して魔法杖職人業を疎かにするような事は決してない！　と宣言しよう！」\n\n俺の宣誓を聞くと、ヒヨリはニヤニヤしながら俺の耳元に口を近づけ囁いた。\n\n「何を言ったところで今日の結末は変わらんぞ。\n\nお前は、今日のデートの終わりに、私とキスをするんだ」",
+      "vi_text": "Hãy nhìn Mamono-kun với Giáo sư Ohinata mà xem! Dù có bị cắm sừng hay bị hủy hôn, họ vẫn kiên trì tiến bước trên con đường ngôn ngữ học ma pháp và ma vật học. Họ không hề vì mải mê yêu đương mà dừng bước. Thật đáng nể. Trong họ có ý chí kiên định, có niềm tin đặt vào nghề chính! Khác hẳn với mấy kẻ bị chuyện yêu đương làm mờ mắt rồi đi chệch đường.\n\nTôi cũng muốn trở thành người như vậy. Nghe rõ chưa? Hôm nay tôi sẽ đi hẹn hò. Tôi cũng rất mong chờ nó. Thế nhưng! Hết hôm nay rồi thì mọi thứ vẫn như thường lệ. Tôi sẽ không bao giờ ưu tiên chuyện tình tứ với Hiyori mà sao nhãng nghề thợ rèn trượng phép đâu! Tôi xin tuyên bố như vậy!\"\n\nNghe lời tuyên thệ của tôi xong, Hiyori cười tủm tỉm, ghé miệng sát tai tôi rồi thì thầm.\n\n\"Anh có nói gì đi nữa thì kết cục hôm nay cũng không thay đổi đâu.\n\nVào cuối buổi hẹn hò hôm nay, anh sẽ hôn tôi đấy.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "「ぐあっ……！」\n\n決死の牽制攻撃は通用しなかった。\n\nカウンター強攻撃を喰らい、俺は膝を折った。\n\n「舌も入れるからな」\n\n「うああっ……！」",
+      "vi_text": "\"Hự...!\"\n\nĐòn đánh kiềm chế liều chết đã không có tác dụng.\n\nDính đòn phản công mạnh, tôi khuỵu gối xuống.\n\n\"Tôi sẽ đưa cả lưỡi vào nữa đấy.\"\n\n\"Uaa...!\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "追撃の致死性攻撃を喰らい、恐れ戦く。\n\nガード不可必中攻撃だこれ！　無理！　無理です！　勝てない！　この魔女め！\n\n「卑怯だぞ。そんなん言われたらさあ、もうさあ、今日一日ヒヨリの事まともな目で見れないだろ？」\n\n「それでいいんだよ。で？　なんだそのサングラスは」\n\n「ヒ、ヒヨリと目が合うと照れるから」",
+      "vi_text": "Dính thêm đòn truy kích chí mạng, tôi run rẩy khiếp sợ.\n\nĐây là đòn tất trúng không thể đỡ mà! Không được! Tôi chịu thua rồi! Không thắng được! Đồ phù thủy này!\n\n\"Chơi xấu quá đấy. Cô mà nói thế thì, thì cả ngày hôm nay làm sao tôi nhìn Hiyori bằng ánh mắt bình thường được nữa?\"\n\n\"Thế là được rồi. Mà này? Cái kính râm kia là sao đấy?\"\n\n\"T-Tại chạm mắt với Hiyori thì tôi ngại mà.\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「許さん。外せ」\n\n「ああっ……！」\n\n頼みの綱のサングラスまでもぎ取られて、俺は無防備にヒヨリの眩しいデート衣装を直視してしまった。\n\nうわあああーッ！　胸元開き過ぎ！　背中開き過ぎ！　目のやり場が無いのに目を離せない！　怪奇現象！\n\n「おいッ！　魅了魔法使っただろ！　卑怯だぞ、正々堂々とデートしろッ！」",
+      "vi_text": "\"Không cho phép. Tháo ra.\"\n\n\"Aa...!\"\n\nBị giật mất cả chiếc kính râm là cứu cánh cuối cùng, tôi không chút phòng bị nhìn thẳng vào bộ trang phục hẹn hò chói mắt của Hiyori.\n\nUwaaaa! Cổ áo hở quá! Lưng cũng hở quá! Không biết đặt mắt vào đâu nhưng lại không rời mắt ra được! Hiện tượng kỳ bí!\n\n\"Này! Cô dùng ma pháp mê hoặc rồi đúng không! Chơi xấu quá đấy, hẹn hò quang minh chính đại đi!\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「使ってない、使ってない」\n\n「嘘だーッ！　ヒヨリの可愛さは既に世界が許す限界値のはず。今日の限界を超えた可愛さは何かカラクリが無いと説明がつかない！　データに無いぞこんなの！　ぎぃいいいい、耐えられん、キュートアグレッションが……！」\n\n「落ち着け。ぎゅってしてやろうか？」\n\n「あ゛あ゛ッ！？　トドメを刺そうとするなああああ！」\n\n天使のフリをしたヒヨリの悪魔的ハグをもらい、俺は異常な可愛さで全てを圧倒する彼女の体温を肌で感じてしまい半狂乱で暴れた。",
+      "vi_text": "\"Không có dùng, không có dùng.\"\n\n\"Nói dốiii! Vẻ dễ thương của Hiyori lẽ ra đã ở mức giới hạn thế giới cho phép rồi chứ. Vẻ dễ thương vượt giới hạn hôm nay mà không có mánh khóe gì thì không thể giải thích được! Cái này không có trong dữ liệu đâu nhé! Giiiiii, không chịu được nữa, cơn cute aggression...!\"\n\n\"Bình tĩnh nào. Hay để tôi ôm chặt anh một cái nhé?\"\n\n\"Aaaah!? Đừng có định tung đòn kết liễu chứứứứ!\"\n\nNhận cái ôm ác ma từ Hiyori đang giả làm thiên thần, tôi cảm nhận trực tiếp trên da hơi ấm của cô ấy, người đang áp đảo tất cả bằng vẻ dễ thương bất thường, rồi vùng vẫy như phát điên."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "心臓と脳がかつてないバグり方をしてもう何が何やら分からない。\n\nこれは暴力だぞ、ヒヨリ！　可愛さの暴力だ！　暴力反対！\n\nデートは初動から躓く事になった。\n\nSSRデート衣装ヒヨリに心身が慣れるまでかなりの時間がかかってしまい、ようやく正気に戻った時にはデートプランに大幅な遅れが出てしまっていた。\n\n仕方ないので、納屋に眠っていた自転車を引っ張り出し大急ぎでメンテして、ヒヨリを後ろに乗せ出発する。歩きでは時間の遅れを取り戻せない。走っていくのは風情がない。中間をとって、自転車だ。",
+      "vi_text": "Tim với não gặp lỗi theo cách chưa từng có khiến tôi không còn hiểu cái gì ra cái gì nữa.\n\nĐây là bạo lực đấy, Hiyori! Bạo lực của sự dễ thương! Phản đối bạo lực!\n\nBuổi hẹn hò đã gặp trục trặc ngay từ lúc khởi đầu.\n\nPhải mất khá nhiều thời gian để cả tinh thần lẫn cơ thể tôi quen được với Hiyori trong bộ trang phục hẹn hò hạng SSR, nên đến lúc tôi hoàn hồn trở lại thì kế hoạch hẹn hò đã bị trễ rất nhiều.\n\nHết cách, tôi lôi chiếc xe đạp nằm yên trong nhà kho ra bảo dưỡng vội, rồi chở Hiyori phía sau xuất phát. Đi bộ thì không thể bù lại thời gian đã trễ. Chạy bộ thì mất hết phong vị. Chọn phương án ở giữa, vậy là đi xe đạp."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "ヒヨリを後ろに乗せていれば、人智を超えた魅力を放つヒヨリを直視せずに済む。そういう意味でも名案だと思ったのだが、浅はかだった。\n\nなんと、ヒヨリは後ろから俺の腰に手を回し、密着してきやがったのだ。\n\n普通にハンドル操作を誤って木に突っ込みそうになった。\n\n「あっぶねぇ！　慎めヒヨリ。お前の可愛さは凶器だぞ。自覚しろバカ！」\n\n「お前の言葉も相当鋭利だからな？　自覚しろ」",
+      "vi_text": "Nếu chở Hiyori ở phía sau, tôi sẽ tránh được việc phải nhìn thẳng vào cô ấy lúc đang tỏa ra sức hút vượt ngoài hiểu biết của con người. Xét theo nghĩa đó thì tôi đã nghĩ đây là một sáng kiến hay, nhưng hóa ra tôi vẫn quá nông cạn.\n\nKhông ngờ, Hiyori lại vòng tay ôm eo tôi từ phía sau rồi áp sát vào người tôi luôn.\n\nTôi suýt nữa đã lạc tay lái đâm sầm vào cây thật rồi.\n\n\"Nguy hiểm quá đấy! Biết chừng mực chút đi Hiyori. Sự dễ thương của cô là hung khí đấy. Tự nhận thức đi đồ ngốc!\"\n\n\"Lời nói của anh cũng rất sắc bén đấy? Tự nhận thức đi.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "軽口を返すヒヨリが笑っているのが声音で分かる。\n\nふざけ可愛いやがって可愛い許せねぇ可愛い……！\n\n流石の可愛いの化身も運転中の事故は怖かったのか、奥多摩と青梅を抜けて市街地を出るまで恋愛が絡まないちょっとした豆知識を話して俺の精神に安寧をもたらしてくれた。\n\n奥多摩市と青梅市は青の魔女の名の下で対象外になっているが、８０年前から少しずつ生存圏の奪還が進んでいるらしい。\n\n各地の大規模コミュニティを中心に円状に、あるいは交易路に宿場町を置く形で市町村が増えていき、また、それらは魔術師や魔獣によって護られる。地形的に守りやすい場所や農林水産業に適した場所には飛び地が置かれる事もある。必然的に、かつての大都市の瓦礫の上に新都市が建設されていく形になる。",
+      "vi_text": "Qua giọng nói, tôi biết Hiyori đang cười khi đáp trả lời trêu chọc.\n\nĐùa vừa dễ thương thôi chứ dễ thương không tha được dễ thương...!\n\nCó lẽ ngay cả hóa thân của sự dễ thương cũng sợ xảy ra tai nạn khi đang lái xe, nên suốt dọc đường đi qua Okutama và Ome cho tới khi ra đến khu đô thị, cô ấy đã kể vài mẩu kiến thức nhỏ không liên quan đến chuyện yêu đương để giúp tinh thần tôi được bình yên.\n\nThành phố Okutama và thành phố Ome nằm ngoài diện này dưới danh nghĩa của Lam Phù Thủy, nhưng nghe nói từ 80 năm trước, việc giành lại vùng sinh tồn đã từng bước tiến triển.\n\nTừ trung tâm là các cộng đồng quy mô lớn ở khắp nơi, các đô thị và thị trấn dần mở rộng theo hình vòng tròn hoặc mọc lên dưới dạng các thị trấn trạm nghỉ dọc theo tuyến giao thương, đồng thời được bảo vệ bởi ma thuật sư và ma thú. Ở những nơi dễ phòng thủ về mặt địa hình hoặc thích hợp cho nông lâm ngư nghiệp, đôi khi cũng lập thêm các khu vực tách biệt. Tất yếu, các thành phố mới sẽ được xây dựng ngay trên đống đổ nát của những đại đô thị trước kia."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "ただし、ただ単に奪還し、人のいない空っぽの街を増産しても維持コストがかさむだけ。生存圏の拡大は人口増加に併せ計画的に行われている。\n\nこのあたりに関しては、\n\n「都市を用意してから余剰人口の移住を行うか？」\n\n「余剰人口を確認してから都市の開拓を行うか？」\n\n「都市開拓を行う開拓隊の減税は年数に応じるべきか？　それとも世代に応じるべきか？」",
+      "vi_text": "Tuy nhiên, nếu chỉ đơn thuần giành lại đất rồi tạo thêm hàng loạt thành phố trống không người ở thì chỉ làm tăng thêm chi phí duy trì. Việc mở rộng vùng sinh tồn được tiến hành có kế hoạch gắn liền với tốc độ tăng dân số.\n\nLiên quan đến vấn đề này,\n\n\"Nên chuẩn bị sẵn đô thị trước rồi mới di dời dân số dư thừa?\"\n\n\"Nên xác nhận dân số dư thừa trước rồi mới khai phá đô thị?\"\n\n\"Chính sách giảm thuế cho đội khai phá đô thị nên tính theo số năm? Hay nên tính theo số thế hệ?\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「新規開拓地と前時代からの旧都の間の経済・医療格差をどう解消するか？」\n\nなどなど政治的な争点になりがちだとか。\n\n森に沈み魔物のテリトリーとなった廃村廃都を切り拓く開拓隊に関しても色々派閥がある。魔力が多い家系は大抵開拓隊のメンバーとして一族を送るし、有名なところでは花の魔女一族、アルラウネ族は問題はあるものの概ね開拓の要の一つとして歓迎される。\n\n花の魔女の第二子、フヨウは奥多摩一帯を支配し、強固な護りを敷いている。単独で甲３類を狩れるし、蜘蛛の魔女と協力すれば甲２類も倒せる。超越者と比べ魔力・体力が少なく体が弱いため連戦はキツいのだが、状況次第では最弱クラスの超越者に比肩する。\n\nフヨウの妹たちも、フヨウと同じぐらい強い。アルラウネ族が根付いた土地は、彼女達がしっかり根付き育つまで護り切れば安泰だ。",
+      "vi_text": "\"Làm thế nào để giải quyết sự chênh lệch kinh tế và y tế giữa các vùng khai phá mới với những đô thị cũ từ thời đại trước?\"\n\nNghe nói những chuyện như vậy rất hay trở thành điểm tranh cãi chính trị.\n\nNgay cả trong các đội khai phá đảm nhiệm việc mở đất tại những ngôi làng và thành phố bỏ hoang đã chìm trong rừng, trở thành lãnh địa của ma vật, cũng có đủ mọi phe phái. Các gia tộc có nhiều ma lực thường cử người trong tộc gia nhập đội khai phá, còn một trường hợp nổi tiếng là tộc Hoa Phù Thủy, tức tộc Alraune, nhìn chung cũng được chào đón như một trong những trụ cột khai phá, dù vẫn có một số vấn đề.\n\nFuyou, người con thứ hai của Hoa Phù Thủy, đang kiểm soát cả vùng Okutama và thiết lập một tuyến phòng thủ kiên cố. Một mình cô ấy có thể săn được ma vật hạng Giáp 3, và nếu hợp tác với Tri Chu Phù Thủy thì còn đánh bại được cả hạng Giáp 2. So với người siêu việt thì ma lực và thể lực của cô ấy đều ít hơn, thể chất cũng yếu nên việc chiến đấu liên tục rất vất vả, nhưng tùy vào tình huống vẫn có thể sánh ngang với những người siêu việt yếu nhất.\n\nCác em gái của Fuyou cũng mạnh ngang ngửa cô ấy. Ở những vùng đất tộc Alraune bám rễ, chỉ cần bảo vệ được cho đến khi họ bén rễ vững chắc và trưởng thành thì sẽ yên ổn."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 123,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121,
+        123
+      ],
+      "jp_text": "実際、北海道は人口の多い平野部のほとんどにアルラウネ族が根付き、かなり強固な地盤ができている。これは未来視の魔法使いとの契約によるものだ。\n\n未来視の魔法使いが北海道に隠居する際、彼が花の魔女との間に交わした契約は更新された。北海道に移住するのは構わないから、送り込んだ娘たちに目をかけるよう、という新しい取り決めができたのだ。未来視の魔法使いは天寿をまっとうするまで契約を遵守した。\n\nだから北海道にはアルラウネが多い。アメリカやインドにも進出しているアルラウネ族だが、数だけでいえば北海道が最多だ。一族の聖地は大元の親株がいる東京だが。\n\nアルラウネ族は人類の生存圏拡大維持に大きく貢献をしている一方で、問題もある。\n\n例えば、彼女たちはどこにでも根付けるわけではない。\n\n土地の肥沃さや広大さ、水の潤沢さは生育に大きく影響する。痩せた狭い土地をテリトリーとしたアルラウネは、弱い。フヨウを甲３類上位クラスとするなら、一族の中で最も条件の悪い土地に根付いたアルラウネは乙２類程度にしかならない。",
+      "vi_text": "Thực tế, tại Hokkaido, tộc Alraune đã bén rễ ở hầu hết các vùng đồng bằng đông dân cư, tạo nên một nền tảng khá vững chắc. Điều này có được là nhờ khế ước với Tiên Tri Pháp Sư.\n\nKhi Tiên Tri Pháp Sư về ở ẩn tại Hokkaido, khế ước mà ông đã ký với Hoa Phù Thủy được cập nhật mới. Một thỏa thuận mới đã được lập ra, theo đó ông chuyển đến Hokkaido cũng không sao, nhưng hãy để mắt tới những cô con gái bà gửi tới. Tiên Tri Pháp Sư đã tuân thủ khế ước đó cho đến khi qua đời vì tuổi già.\n\nVì vậy Hokkaido có rất nhiều Alraune. Tộc Alraune cũng đã mở rộng sang cả Mỹ và Ấn Độ, nhưng nếu chỉ tính về số lượng thì Hokkaido là đông nhất. Dù thánh địa của cả tộc vẫn là Tokyo, nơi có gốc mẹ ban đầu.\n\nMột mặt tộc Alraune đóng góp rất lớn vào việc mở rộng và duy trì vùng sinh tồn của nhân loại, nhưng mặt khác cũng có vấn đề.\n\nVí dụ, không phải nơi nào họ cũng có thể bén rễ được.\n\nĐộ màu mỡ, diện tích rộng lớn của đất đai và nguồn nước dồi dào đều ảnh hưởng lớn đến sự sinh trưởng. Những Alraune lấy vùng đất cằn cỗi, chật hẹp làm lãnh địa sẽ rất yếu. Nếu xếp Fuyou ở tầm trên của hạng Giáp 3, thì Alraune bén rễ ở vùng đất có điều kiện tệ nhất trong tộc cũng chỉ đạt cỡ hạng Ất 2."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 125,
+      "vi_end_line": 133,
+      "vi_paragraph_start_lines": [
+        125,
+        127,
+        129,
+        131,
+        133
+      ],
+      "jp_text": "塩分に弱いので地下水に塩分が混ざる小島や沿岸部に根付く事もできない。\n\n虫による食害を嫌い、アルラウネ族の葉や根を食べる昆虫が多く生息する地域には進出しない。\n\nもう一つ物議を醸す問題は、孫株だ。\n\n花の魔女から生まれた子株は、母の教育により人類と程よい距離感で付き合う事ができる。大抵、テリトリー内の全ての死体の独占を主張し、魔物の死体も人間の死体も全て養分にする。\n\nが、それ以上の要求はまずない。",
+      "vi_text": "Vì chịu mặn kém nên họ cũng không thể bén rễ ở các hòn đảo nhỏ hay vùng ven biển nơi nước ngầm bị nhiễm mặn.\n\nHọ rất ghét bị sâu bọ ăn hại, nên sẽ không mở rộng đến những khu vực có nhiều loài côn trùng chuyên ăn lá và rễ của tộc Alraune sinh sống.\n\nMột vấn đề gây tranh cãi khác là các mầm cháu.\n\nCác mầm non sinh ra từ Hoa Phù Thủy, nhờ sự giáo dục của người mẹ, có thể chung sống với nhân loại ở một khoảng cách vừa phải. Thông thường, họ yêu cầu độc quyền toàn bộ xác chết trong lãnh địa của mình, biến cả xác ma vật lẫn xác con người thành chất dinh dưỡng.\n\nNhưng hầu như không bao giờ có yêu cầu nào vượt quá mức đó."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 135,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "街の守護者として尊敬されているアルラウネもいれば、アイドルとして歌って踊りチヤホヤされているアルラウネもいるし、植物園に引き籠り静かに暮らすアルラウネもいる。色々なアルラウネがいて、上手くやっている。\n\nところが、子株から生まれた孫株は、人類との倫理観の乖離が大きい。\n\nつまり、より魔物的で、本能的で、人間と軋轢を起こしやすい。\n\n独居老人を絞め殺して栄養を吸い上げてしまうとか、配達中のフクロスズメを捕まえて餌にしてしまうとか。美しい女性に嫉妬し攻撃的になったり、土壌の酸性度を調整するために民家に火をつけて灰を作る事もある。\n\n一度孫株が起こした事件をきっかけにアルラウネ族と人類の対立がおきかけた事もあったそうで、以降、孫株は人類の入植予定の無い土地に根付く取り決めになっている。",
+      "vi_text": "Có những Alraune được kính trọng như người bảo hộ của thành phố, có những Alraune ca hát nhảy múa như thần tượng và được săn đón, lại có những Alraune thu mình sống lặng lẽ trong vườn thực vật. Có đủ kiểu Alraune và họ đều chung sống rất ổn.\n\nThế nhưng, các mầm cháu sinh ra từ mầm non lại có sự khác biệt lớn về quan niệm đạo đức so với nhân loại.\n\nNói cách khác, họ mang tính ma vật nhiều hơn, hành động theo bản năng hơn và dễ phát sinh xung đột với con người.\n\nVí dụ như siết cổ người già sống một mình để hút dinh dưỡng, hay bắt chim sẻ túi đang đi giao hàng làm mồi ăn. Thậm chí đôi khi còn ghen tị với phụ nữ xinh đẹp mà trở nên hung hăng, hoặc châm lửa đốt nhà dân lấy tro để điều chỉnh độ axit của đất.\n\nNghe nói từng có lần suýt xảy ra xung đột giữa tộc Alraune và nhân loại bắt nguồn từ một vụ việc do mầm cháu gây ra, nên từ đó về sau đã có quy định rằng mầm cháu chỉ được bén rễ ở những vùng đất không có kế hoạch định cư của nhân loại."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "青梅市にも花の魔女からの打診でアルラウネ入植話が持ち上がったが、ヒヨリは断ったそうだ。\n\nヒヨリは時折青梅の実家の墓参りをするぐらいで、もう強い執着を持っていない。しかしアルラウネの住処として好き放題にさせるのも違うらしい。\n\nだから青梅市はゆっくりと自然のままに朽ちていっている。いつか街の名残すら消え去る頃、自然と私の記憶にも整理がつくだろう、とヒヨリは気の長い事を言った。\n\nなんかちょっと思考が長寿種族っぽくなってるな？　そりゃあこれだけ生きればそうなるか。俺も寿命グングンノビール（正式名称知らん）を飲まされているから、そのうちヒヨリと時間感覚が一致していくのだろう。\n\nしんみりしている内に青梅を出て、市街地に入る。予約していたランチやってる昼飯屋の駐虎場に自転車を留め、降りて振り返る。",
+      "vi_text": "Nghe nói Hoa Phù Thủy cũng từng ngỏ lời đề nghị đưa Alraune đến định cư tại thành phố Ome, nhưng Hiyori đã từ chối.\n\nHiyori chỉ thỉnh thoảng về viếng mộ nhà cũ ở Ome chứ không còn lưu luyến sâu nặng gì nữa. Tuy nhiên, có vẻ cô ấy cũng thấy không ổn nếu để nơi đó thành chỗ ở cho Alraune muốn làm gì thì làm.\n\nVì vậy, thành phố Ome đang chậm rãi mục nát đi theo tự nhiên. Hiyori nói một chuyện nghe thật xa xôi rằng đến một ngày nào đó, khi ngay cả dấu tích của thành phố cũng hoàn toàn biến mất, ký ức của cô ấy cũng sẽ tự nhiên được sắp xếp ổn thỏa.\n\nHình như suy nghĩ của cô ấy bắt đầu hơi giống chủng tộc trường thọ rồi nhỉ? Mà sống lâu đến từng ấy năm thì cũng phải thôi. Tôi cũng bị cho uống thuốc Kéo Dài Tuổi Thọ Vùn Vụt (tên chính thức là gì tôi không biết), nên chắc rồi một ngày nào đó cảm nhận thời gian của tôi cũng sẽ dần khớp với Hiyori.\n\nĐang lúc trầm lắng thì chúng tôi ra khỏi Ome, đi vào khu đô thị. Tôi dựng xe đạp vào bãi đỗ xe của quán ăn có phục vụ bữa trưa mà tôi đã đặt bàn trước, xuống xe rồi quay lại nhìn."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "すると目と鼻の先に露出多めの超絶美少女がいて驚愕しひっくり返りそうになった。\n\nしまった罠だーッ！\n\n脳みそが学術・政治力学の話でリセットされ真面目モードになったせいで、慣れたはずなのにまんまと新鮮な衝撃を受けてしまった。\n\nそうだった。今日のデートが終わる時、俺はこのおめかしヒヨリとキッスをするのだ。\n\n舌も入れられてしまうのだ。",
+      "vi_text": "Thế là ngay sát trước mặt tôi có một cô gái cực kỳ xinh đẹp diện đồ khá hở, khiến tôi kinh ngạc đến suýt ngã ngửa.\n\nChết rồi, là bẫy rồiii!\n\nChỉ tại não tôi bị câu chuyện học thuật và động lực chính trị reset về chế độ nghiêm túc, nên dù lẽ ra đã quen rồi mà tôi vẫn dễ dàng chịu một cú sốc mới mẻ.\n\nPhải rồi. Khi buổi hẹn hò hôm nay kết thúc, tôi sẽ hôn Hiyori trong dáng vẻ ăn diện đẹp đẽ này.\n\nCòn bị cô ấy đưa cả lưỡi vào nữa chứ."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "ぐわあーッ！　一度忘れた分、思い出すと二倍恥ずかしい。\n\n「どうした大利。顔が赤いぞ？」\n\n「くっ……！」\n\n「ほら、早く店に入ろう。カップル割引があるんだろう？　カップル、割引が」\n\nニヤニヤウキウキしているヒヨリに腕を絡められ、俺はガチガチになって店内に連行された。",
+      "vi_text": "Gwaaa! Vì lỡ quên đi một lần rồi, nên lúc nhớ ra lại càng thấy xấu hổ gấp đôi.\n\n\"Sao thế Oori? Mặt anh đỏ kìa?\"\n\n\"Khự...!\"\n\n\"Nào, mau vào quán đi. Có giảm giá cho cặp đôi đúng không? Giảm giá, cho cặp đôi ấy.\"\n\nHiyori cười tủm tỉm đầy háo hức khoác lấy tay tôi, và tôi cứng đơ người bị áp giải vào trong quán."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "おのれーッ！　俺にエスコートを任せるという話はどこへ？　ペースも心も鷲掴みにされて洗濯機のように激しく揺らされている。緩急つけるのやめろ！\n\nヒヨリは今日一日で俺の情緒をギッタンギタンに叩きのめす腹積もりらしく、デートを通し俺のハートは無事破壊された。今日の総心拍数、一日で十日分ぐらいあった気がする。よく血管破裂しなかったな？\n\n幸せそうなヒヨリの顔を眺めながら食べる昼食は味が分からなかった。\n\n午後に観た映画も、内容を何一つ覚えていない。覚えているのは泣いたり怒ったり笑ったりコロコロ表情を変えるヒヨリの横顔だけだ。\n\n映画の後に寄った魔道具屋ですら、記憶に残らなかった。ヒヨリの肩に止まろうとした蚊を指で摘まみ潰した事だけは鮮明に覚えているが、どんな品物が置いていたかすら記憶にない。",
+      "vi_text": "Đáng ghét! Chuyện giao cho tôi dẫn dắt buổi hẹn đi đâu mất rồi? Cả nhịp độ lẫn trái tim tôi đều bị nắm gọn rồi đảo lộn dữ dội như trong máy giặt. Đừng có thay đổi nhịp nhanh chậm như thế nữa!\n\nCó vẻ Hiyori định dùng cả ngày hôm nay để vùi dập cảm xúc của tôi đến tơi bời, nên xuyên suốt buổi hẹn hò, trái tim tôi đã bị phá hủy gọn gàng. Cảm giác tổng số nhịp tim hôm nay trong một ngày phải bằng cả mười ngày cộng lại. Không hiểu sao mạch máu vẫn chưa vỡ nữa?\n\nVừa ngắm gương mặt trông đầy hạnh phúc của Hiyori vừa ăn, tôi không hề biết bữa trưa có vị gì.\n\nBộ phim xem buổi chiều tôi cũng không nhớ được một chi tiết nào. Điều duy nhất tôi còn nhớ chỉ là góc mặt nghiêng của Hiyori với biểu cảm thay đổi liên tục, hết khóc lại giận rồi cười.\n\nNgay cả tiệm ma cụ ghé qua sau khi xem phim cũng không đọng lại trong ký ức. Tôi chỉ nhớ rõ mồn một đúng một chuyện là mình đã dùng ngón tay bắt rồi bóp chết con muỗi định đậu lên vai Hiyori, chứ còn trong tiệm bày bán món đồ gì tôi cũng không nhớ."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "デートが終わり、俺はフラフラのヨレヨレになり、息も絶え絶えに自転車の後ろにヒヨリを乗せ奥多摩に戻った。\n\n夕暮れの田んぼ道を、彼女を乗せた自転車で行く。\n\n初夏の風は涼やかに青々とした田を揺らし吹き抜けていき、まるで青春の一ページだった。\n\nでも青春の一ページにしてはイヤらしい。だってこの後、この自転車を漕ぎ終わって降りたら、ヒヨリとディープキスするんだぜ？　何が青春の一ページだよ。百ページでも足りないだろ。いい加減にしろ！\n\nやがて自転車は大利家の前で停止する。",
+      "vi_text": "Buổi hẹn hò kết thúc, tôi mệt lả rã rời, vừa thở không ra hơi vừa chở Hiyori phía sau xe đạp trở về Okutama.\n\nTôi đạp xe chở cô ấy đi trên con đường đồng ruộng lúc chiều tà.\n\nCơn gió đầu hè mát lành thổi qua làm lay động những thửa ruộng xanh mướt, hệt như một trang thanh xuân vậy.\n\nNhưng so với một trang thanh xuân thì lại hơi bậy bạ quá. Bởi vì lát nữa, sau khi đạp xong chiếc xe này và bước xuống, tôi sẽ hôn sâu với Hiyori đấy? Trang thanh xuân cái nỗi gì. Một trăm trang cũng không đủ đâu. Đủ rồi đấy!\n\nKhông lâu sau, chiếc xe đạp dừng lại trước cửa nhà Oori."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "ついでに俺の心臓も停止しそうになった。\n\n自転車を降り、俺をじっと見つめ、頬を染め「何か」を待つヒヨリに俺はド緊張した。\n\n口の中がカラカラに乾く。\n\n虫の音も蛙の鳴き声も木々のざわめきも聞こえているはずなのに、何も耳に入って来ない。\n\n俺は眩暈のするような緊張の中、ヒヨリに向けて足を踏み出そうとし、しかし進めず、止まってしまう。",
+      "vi_text": "Tiện thể, tim tôi cũng suýt ngừng đập theo.\n\nHiyori xuống xe đạp, nhìn tôi chằm chằm, má ửng đỏ chờ đợi \"điều gì đó\", khiến tôi cực kỳ căng thẳng.\n\nMiệng tôi khô khốc.\n\nĐáng lẽ phải nghe thấy cả tiếng côn trùng, tiếng ếch kêu lẫn tiếng cây cối xào xạc, vậy mà không có âm thanh nào lọt vào tai tôi.\n\nGiữa cơn căng thẳng đến choáng váng, tôi định bước chân về phía Hiyori, nhưng lại không thể tiến lên mà khựng lại."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "我ながら情けない事だが、途方に暮れた口からは弱音が漏れた。\n\n「ヒ、ヒヨリ。キスはやっぱりやめにしないか」\n\n「……まだ早いか？」\n\nヒヨリは落胆を隠せない様子だったが、優しく言ってくれる。\n\n俺は首を横に振った。",
+      "vi_text": "Chính tôi cũng thấy bản thân thật thảm hại, nhưng trong lúc bối rối, lời yếu đuối vẫn buột ra khỏi miệng.\n\n\"H-Hiyori. Chuyện hôn, hay là thôi đi nhé?\"\n\n\"...Vẫn còn sớm sao?\"\n\nHiyori trông không giấu được vẻ thất vọng, nhưng cô ấy vẫn nói rất dịu dàng.\n\nTôi lắc đầu."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "逆だ。逆なんだよ。\n\nあのな？　お前、誘惑が上手すぎるんだ。\n\n俺の壊滅した感性を貫く強すぎる攻勢で、俺の心はもう大変なのだ。\n\n「あのさ、舌入れてキスするって言っただろ」\n\n「ああ」",
+      "vi_text": "Ngược lại. Ngược lại mới đúng.\n\nNày biết không? Cô quyến rũ giỏi quá mức rồi đấy.\n\nTrước đợt tấn công quá mạnh mẽ xuyên thủng cả cảm nhận đã tan nát của tôi, trái tim tôi giờ đã rối tung lên rồi.\n\n\"Này, cô bảo sẽ đưa cả lưỡi vào khi hôn đúng không?\"\n\n\"Ừ.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 235,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233,
+        235
+      ],
+      "jp_text": "「今そんな事したら止まれなくなる。ヒヨリを押し倒しちまう。そこまでするのは約束と違うだろ？」\n\n己の自制心の薄弱さを嘆きながら言葉を絞り出すと、意識の間隙を突くようにするりとヒヨリが俺の懐に飛び込んできた。\n\n胸の中で、ヒヨリが情熱的に俺を見上げてくる。\n\n俺の中の言葉と理屈の全てが吹き飛ばされ、その空白の全てにヒヨリが入り込む。\n\n最後の理性が引きちぎられ、俺はヒヨリを強く抱きよせる。\n\nそして二人の距離はゼロになった。",
+      "vi_text": "\"Nếu bây giờ mà làm chuyện đó thì tôi sẽ không dừng lại được nữa. Tôi sẽ đè Hiyori ra mất. Làm đến mức đó là khác với lời hứa rồi đúng không?\"\n\nVừa thầm than cho khả năng tự chủ yếu ớt của bản thân vừa cố nặn ra lời, thì như chớp lấy kẽ hở trong ý thức của tôi, Hiyori nhẹ nhàng nhào vào lòng tôi.\n\nTrong vòng tay tôi, Hiyori ngước nhìn tôi đầy nồng nhiệt.\n\nToàn bộ ngôn từ và lý lẽ trong tôi đều bị thổi bay, và Hiyori tràn vào toàn bộ khoảng trống đó.\n\nChút lý trí cuối cùng bị xé đứt, tôi ôm chặt lấy Hiyori.\n\nVà rồi khoảng cách giữa hai chúng tôi trở về con số không."
+    }
+  ]
+}

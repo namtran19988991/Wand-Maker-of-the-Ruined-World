@@ -313,6 +313,9 @@
 | フクロツバメ | **Chim én túi** | Ma thú nhân tạo | Loài nhân tạo do Đại Học Ma Thú Hokkaido lai tạo từ chim sẻ túi bằng ma pháp kích dục; bay rất nhanh, dùng chuyển phát nhanh bưu chính. |
 | モグラ鳥 | **Chim chuột chũi** | Ma vật hạng Ất 2 | Loài chim đào hang ngủ dưới lòng đất, dễ cáu kỉnh nếu có tiếng bước chân lớn hay rung động phía trên tổ. |
 | ケンタウロス・アマリ | **Centaur Amari** | Ma vật hạng Ất 1 | Ma vật có phần trên là cổ/đầu ngựa gắn trên thân dưới của đàn ông trung niên, có răng nanh thú ăn thịt và cắn đứt được song sắt. |
+| アルラウネ / アルラウネ族 | **Alraune / tộc Alraune** | Chủng tộc | Chủng tộc thực vật thuộc gia tộc Hoa Phù Thủy; bám rễ tại vùng đất phì nhiêu, hỗ trợ mở rộng và phòng vệ vùng sinh tồn (đông nhất ở Hokkaido, thánh địa tại Tokyo; Chương 102). |
+| 孫株 (Magokabu) | **mầm cháu** | Chủng tộc | Thế hệ Alraune sinh ra từ mầm non (子株); mang tính ma vật và bản năng mạnh hơn, khác biệt lớn về đạo đức với nhân loại nên chỉ được quy định bén rễ ở nơi không có kế hoạch định cư (Chương 102). |
+| 親株 (Oyakabu) | **gốc mẹ** | Chủng tộc | Bản thể khởi nguồn của tộc Alraune (Hoa Phù Thủy) tọa lạc tại Tokyo (Chương 102). |
 
 ---
 
@@ -362,6 +365,8 @@
 | 防衛省 | **Bộ Quốc phòng** | Tổ chức | Cơ quan kế nhiệm Đội cảnh vệ thời kỳ hậu thảm họa; nhiều vị trí quan trọng do người của gia tộc Yamagami nắm giữ. |
 | 日本魔物学会 | **Hiệp hội Ma vật học Nhật Bản** | Tổ chức học thuật | Hội học thuật nghiên cứu về ma vật tại Nhật Bản; Mamono-kun giữ chức Phó Chủ tịch. |
 | 北海道魔獣大学 | **Đại Học Ma Thú Hokkaido** | Tổ chức học thuật | Trường đại học tại Hokkaido nơi Mamono-kun tốt nghiệp và từng lai tạo ra chim én túi. |
+| 開拓隊 | **đội khai phá** | Tổ chức | Lực lượng mở đường và khai phá lại các ngôi làng, đô thị bỏ hoang đã bị rừng bao phủ và trở thành lãnh địa ma vật (Chương 94, 102). |
+| 生存圏 | **vùng sinh tồn** | Địa chính trị | Khu vực cư trú an toàn của nhân loại được ma thuật sư, ma thú hoặc tộc Alraune bảo vệ và từng bước mở rộng theo kế hoạch (Chương 86, 88, 102). |
 
 ---
 
@@ -488,6 +493,7 @@
 | スパイダーシルク | **tơ nhện** | Vật liệu / Đặc sản | Vải tơ nhện đặc sản Okutama chia từ cấp 1 đến cấp 3, bền nhẹ, khó bám bẩn và có kháng ma pháp nhẹ (chương 98). |
 | 超越者証明書 | **Giấy chứng nhận người siêu việt** | Giấy tờ / Vật phẩm | Thẻ định danh làm bằng Hollow Silver dùng để chứng minh thân phận người siêu việt, kiêm hộ chiếu và phù hiệu hợp tác (chương 98). |
 | 幻灯機 (げんとうき) | **Đèn chiếu hình** | Thiết bị chiếu ảnh | Thiết bị tiền thân của máy chiếu slide tại rạp chiếu phim Tokyo, dùng đèn và thấu kính phóng đại hình vẽ trên kính lên màn bạc. |
+| 魔物学 | **ma vật học** | Học thuật | Bộ môn nghiên cứu về ma vật, lĩnh vực chuyên môn của Mamono-kun (Chương 99, 101, 102). |
 
 ---
 

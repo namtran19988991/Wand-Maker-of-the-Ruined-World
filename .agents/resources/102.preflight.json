@@ -1,0 +1,126 @@
+{
+  "chapter": 102,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [92, 252, 280],
+      "guardrail": "Rà chuỗi động tác/trạng thái nối tiếp bằng thể て để tránh dồn ứ 'và/rồi'; chỉ tách câu khi giữ 1 câu thực sự ngạt nhịp hoặc mờ quan hệ."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [4, 154, 270],
+      "guardrail": "Đưa danh từ/chủ thể chính lại gần phần bổ nghĩa hoặc đảo mệnh đề định ngữ dài lên thành vế độc lập; giữ nguyên nếu định ngữ ngắn đã rõ nghĩa."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [46, 64, 84],
+      "guardrail": "Giữ nguyên nhịp độc thoại ngắn cụt, dứt khoát trong các đoạn Kenshi hoảng loạn/hài hước; không bôi thêm chủ ngữ thừa làm loãng nhịp."
+    },
+    {
+      "code": "1.8",
+      "sample_lines": [142, 146],
+      "guardrail": "Tách hoặc đẩy vế nhượng bộ kẹp giữa chủ ngữ và vị ngữ (問題はあるものの) ra sau vế kết quả chính; không đảo nếu mạch cũ đã thông suốt."
+    },
+    {
+      "code": "2.1",
+      "sample_lines": [120, 190, 194],
+      "guardrail": "Giữ giọng tường thuật gián tiếp trung tính ở vùng giải thích địa chính trị – Alraune (らしい, だとか, そうだ); tuyệt đối không gắn đuôi cảm thán 'lắm'."
+    },
+    {
+      "code": "2.3",
+      "sample_lines": [142, 156, 176],
+      "guardrail": "Không tự chêm 'vốn' vào các mệnh đề định ngữ trần thuật khi JP không có 元々/本来; dùng dấu phẩy và từ quy chiếu tự nhiên."
+    },
+    {
+      "code": "2.6",
+      "sample_lines": [122, 160, 196],
+      "guardrail": "Khóa giọng khách quan trong cả đoạn giải thích kiến thức (dòng 120–198) và khi nhắc đến thái độ của Hiyori; tránh đuôi khẩu ngữ như 'thôi', 'mất rồi', 'đấy'."
+    },
+    {
+      "code": "3.1",
+      "sample_lines": [92, 168, 280],
+      "guardrail": "Tránh 'không ... nổi' trong câu trần thuật, giải thích và tự sự; ưu tiên 'không thể...' hoặc 'không ... được'."
+    },
+    {
+      "code": "3.2",
+      "sample_lines": [72, 204, 234],
+      "guardrail": "Đặt từ vay mượn, ẩn dụ game và typo ngữ cảnh (駐虎場 → bãi đỗ xe đạp, エスコート → dẫn dắt) vào mạch câu để chọn đúng trường nghĩa."
+    },
+    {
+      "code": "3.3",
+      "sample_lines": [130, 132, 134],
+      "guardrail": "Chuyển động từ rỗng を行う thành động từ thực trực diện (di dời, khai phá); giữ nguyên diễn đạt tâm lý khi JP thực sự tả cảm xúc nhân vật (dòng 116)."
+    },
+    {
+      "code": "3.4",
+      "sample_lines": [34, 44, 148],
+      "guardrail": "Tuyệt đối tránh ghép '... trọn' (hứng trọn, bảo vệ trọn) cho 喰らい hoặc 護り切れ; dùng động từ tự nhiên theo ngữ cảnh."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [14, 126, 314],
+      "guardrail": "Định vị tầng từ vựng riêng cho 3 chế độ chương: tự sự hài hước pha trang trọng giả, giải thích địa chính trị trung tính và cao trào tình cảm cuối chương; chống lan truyền khẩu ngữ."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [126, 134, 166],
+      "guardrail": "Gộp cụm chồng lớp/lặp chữ đặc thù JP (ただ単に, 都市開拓を行う開拓隊, 一族の中で最も...) thành cụm Việt trực diện mà không lược sót dữ kiện hay sắc thái."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 4,
+      "jp_sentence": "デート当日、気合の入ったSSRオシャレ初夏衣装で玄関先に現れたヒヨリに、俺は咳払いし所信表明演説をぶち上げた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Vào ngày hẹn hò, khi Hiyori xuất hiện trước cửa trong bộ trang phục đầu hè thời trang hạng SSR được đầu tư kỹ lưỡng, tôi hắng giọng rồi tung ra một bài diễn văn tuyên bố lập trường.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Chuyển cụm định ngữ dài trước Hiyori thành vế thời gian để mạch tự nhiên; tránh từ cấm 'huyền quan' và 'xiêm y', giữ nét hài trang trọng của bài diễn văn."
+    },
+    {
+      "jp_start_line": 80,
+      "jp_sentence": "天使のフリをしたヒヨリの悪魔的ハグをもらい、俺は異常な可愛さで全てを圧倒する彼女の体温を肌で感じてしまい半狂乱で暴れた。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nhận cái ôm ác ma từ Hiyori đang giả làm thiên thần, tôi cảm nhận trực tiếp trên da hơi ấm của cô ấy, người đang áp đảo tất cả bằng vẻ dễ thương bất thường, rồi vùng vẫy như phát điên.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài bổ nghĩa cho cô ấy ra sau dấu phẩy để rõ chủ thể; tránh 'nhận trọn' và 'dị tượng', giữ đúng sắc thái hài hước."
+    },
+    {
+      "jp_start_line": 142,
+      "jp_sentence": "魔力が多い家系は大抵開拓隊のメンバーとして一族を送るし、有名なところでは花の魔女一族、アルラウネ族は問題はあるものの概ね開拓の要の一つとして歓迎される。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Các gia tộc có nhiều ma lực thường cử người trong tộc gia nhập đội khai phá, còn một trường hợp nổi tiếng là tộc Hoa Phù Thủy, tức tộc Alraune, nhìn chung cũng được chào đón như một trong những trụ cột khai phá, dù vẫn có một số vấn đề.",
+      "reference": "expression-guide.md Mục 1.8, Mục 2.6",
+      "note": "Đẩy vế nhượng bộ kẹp giữa ra cuối câu cho liền mạch chủ-vị; giữ giọng tường thuật khách quan, đúng tiền lệ 'đội khai phá' và 'Alraune'."
+    },
+    {
+      "jp_start_line": 154,
+      "jp_sentence": "北海道に移住するのは構わないから、送り込んだ娘たちに目をかけるよう、という新しい取り決めができたのだ。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Một thỏa thuận mới đã được lập ra, theo đó ông chuyển đến Hokkaido cũng không sao, nhưng hãy để mắt tới những cô con gái bà gửi tới.",
+      "reference": "expression-guide.md Mục 1.2, Mục 2.6",
+      "note": "Đưa danh từ 'một thỏa thuận mới' lên đầu câu để gỡ mệnh đề định ngữ dài; giữ giọng kể trung tính và tránh từ cấm 'lũ'."
+    },
+    {
+      "jp_start_line": 252,
+      "jp_sentence": "デートが終わり、俺はフラフラのヨレヨレになり、息も絶え絶えに自転車の後ろにヒヨリを乗せ奥多摩に戻った。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Buổi hẹn hò kết thúc, tôi mệt lả rã rời, vừa thở không ra hơi vừa chở Hiyori phía sau xe đạp trở về Okutama.",
+      "note": "Giữ nguyên nhịp 1 câu 3 vế đã rõ và tự nhiên; diễn đạt mộc mạc, giữ đủ cảm giác kiệt sức hài hước không bồi chữ."
+    },
+    {
+      "jp_start_line": 270,
+      "jp_sentence": "自転車を降り、俺をじっと見つめ、頬を染め「何か」を待つヒヨリに俺はド緊張した。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Hiyori xuống xe đạp, nhìn tôi chằm chằm, má ửng đỏ chờ đợi \"điều gì đó\", khiến tôi cực kỳ căng thẳng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa chuỗi hành động định ngữ dài của Hiyori lên làm vế mở đầu rồi chốt phản ứng của tôi; giữ ngoặc kép nhấn mạnh và tiết chế tô vẽ."
+    },
+    {
+      "jp_start_line": 314,
+      "jp_sentence": "己の自制心の薄弱さを嘆きながら言葉を絞り出すと、意識の間隙を突くようにするりとヒヨリが俺の懐に飛び込んできた。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Vừa thầm than cho khả năng tự chủ yếu ớt của bản thân vừa cố nặn ra lời, thì như chớp lấy kẽ hở trong ý thức của tôi, Hiyori nhẹ nhàng nhào vào lòng tôi.",
+      "note": "Giữ thuận chiều câu gốc hai vế để giữ nhịp cao trào chân thành; dùng từ phổ thông tự nhiên, không cổ trang hóa hay tô vẽ sến."
+    }
+  ]
+}

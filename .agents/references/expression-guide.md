@@ -244,3 +244,11 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - VI: *“Đã nói là sẽ từ từ phát triển mối quan hệ nhỉ? Nói dối đấy.”* *(Tránh: “Bảo là sẽ từ từ phát triển mối quan hệ đúng không? Nói dối đấy.”)*
   - JP: `映画とかアニメでたまにあるだろ？　ああいうの見ているとイライラするんだよな。そんな事やってる場合か？`
   - VI: *“Trong phim ảnh hay anime thỉnh thoảng vẫn có đúng không? Xem mấy cảnh như thế tôi thấy rất bực mình. Đây có phải lúc làm chuyện đó đâu?”* *(Tránh: “Trong phim ảnh hay anime thỉnh thoảng vẫn có đấy chứ? Xem mấy cảnh như thế tôi thấy bực mình thật đấy. Có phải lúc làm chuyện đó đâu chứ?”)*
+
+### 3.9. Chuyển Đổi Tương Đương Quán Ngữ & Phép Ví Von Đời Thường Cố Định (Source-Triggered Idiomatic Equivalence)
+- **Dấu hiệu nhận diện:** Chính câu gốc tiếng Nhật sử dụng quán ngữ, kết hợp từ quen miệng hoặc phép ví von đời thường cố định (`気絶するように眠る`, `ひとっ風呂浴びる`, `泥のように眠る`...) trong bối cảnh sinh hoạt đời thường hoặc tự sự thoải mái.
+- **Lỗi bám máy:** Dịch sát từng mảnh mặt chữ (`"ngủ như ngất đi"`, `"đi tắm một lượt"`) khiến câu tiếng Việt gượng theo vết Nhật dù chưa sai ngữ pháp.
+- **Cách xử lý:** Chuyển sang cách ví von hoặc quán ngữ thuần Việt phổ thông tương đương về nghĩa, sắc thái và mức độ biểu đạt (`"ngủ say như chết"`, `"đi tắm qua một chút"`). *(3 khóa chặn bắt buộc: (1) chỉ kích hoạt khi bản gốc JP thực sự có quán ngữ hoặc phép ví von cố định — cấm áp dụng cho câu trần thuật mộc mạc không có hình ảnh gốc; (2) giữ đúng tầng từ vựng đời thường và sắc thái tích cực/tiêu cực của gốc — không nâng thành thành ngữ Hán-Việt 4 chữ hoa mỹ, không hạ sang tiếng lóng mạng, không đổi sắc thái thoải mái sang cẩu thả/đại khái; (3) không thêm mục đích, cảm xúc hay phóng đại mức độ ngoài bản gốc.)*
+- **Ví dụ JP–VI:**
+  - JP: `日が昇る頃、俺は気絶するように眠るヒヨリを起こさないようにベッドを離れ、ひとっ風呂浴びた。`
+  - VI: *“Khi mặt trời bắt đầu mọc, tôi rời khỏi giường để không đánh thức Hiyori đang ngủ say như chết, rồi đi tắm qua một chút.”* *(Tránh: “...đang ngủ như ngất đi, rồi đi tắm một lượt.”)*

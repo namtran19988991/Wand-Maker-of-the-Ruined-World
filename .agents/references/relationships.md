@@ -136,3 +136,7 @@
 | Tri Chu Phù Thủy | Mamono-kun | **tôi** | **anh** | Quen biết từ trước; lịch sự từ chối đề nghị điều tra sinh thái ở Okutama, gọi trực tiếp bằng tên kèm kính ngữ Mamono-kun-san và đứng ra đỡ lời giúp Kenshi (Chương 100). |
 | Oori Kenshi (Tôi) | Fuyou (khi trưởng thành) | **tôi** | **nhóc** | Giai đoạn trưởng thành (từ Chương 90): đối thoại tự xưng tôi, gọi nhóc hoặc gọi thẳng tên Fuyou; trong độc thoại và lời dẫn chuyện luôn gọi là con bé (đồng nhất từ Chương 90, tránh dùng em ấy hay cô ấy). |
 | Fuyou (khi trưởng thành) | Oori Kenshi (Tôi) | **con** | **chú** | Giai đoạn trưởng thành (từ Chương 90): vẫn giữ thái độ thân thiết, quấn quýt như trước; đối thoại tự xưng con và gọi Kenshi là chú. |
+| Tiến sĩ Ashizawa | Miyabe Kuniaki | **tôi** | **Miyabe-kun** | Cấp trên trực tiếp tại Viện nghiên cứu Oshima; gọi bằng họ kèm hậu tố -kun (Chương 104). |
+| Miyabe Kuniaki | Tiến sĩ Ashizawa | **tôi** | **Tiến sĩ Ashizawa** | Cấp dưới lễ phép, dùng kính ngữ (Chương 104). |
+| Miyabe Kuniaki | Mamono-kun | **em** | **anh** | Em trai ruột của Miyabe Masakuni; gọi trực tiếp trong hội thoại là Nii-san (theo nguyên tác 兄さん), khi thay đại từ hoặc trong dẫn truyện dùng anh / anh trai (Chương 104). |
+| Mamono-kun | Miyabe Kuniaki | **anh** | **em** | Anh trai ruột của Kuniaki; gọi tên Kuniaki hoặc em, ở nhà tháo mặt nạ để làm anh bình thường (Chương 104). |

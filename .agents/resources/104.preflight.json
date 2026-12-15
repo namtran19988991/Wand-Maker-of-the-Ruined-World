@@ -1,0 +1,145 @@
+{
+  "chapter": 104,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [
+        170,
+        214,
+        360
+      ],
+      "guardrail": "Tách chuỗi hành động dài bằng thể て khi nặng nhịp hoặc mờ chủ thể; giữ nhịp gấp ở cảnh cao trào."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [
+        102,
+        140,
+        354
+      ],
+      "guardrail": "Đặt danh từ sát định ngữ hoặc đóng ranh giới bằng dấu phẩy/tách vế cho mệnh đề nhánh trái dài."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [
+        8,
+        36,
+        392
+      ],
+      "guardrail": "Giữ câu ngắn cụt dứt khoát cho danh từ trơ và chuỗi câu hỏi sốc, không bôi chủ-vị."
+    },
+    {
+      "code": "1.6",
+      "sample_lines": [
+        180,
+        196,
+        254
+      ],
+      "guardrail": "Kéo hành động chính sát chủ thể khi cụm giải thích tĩnh xen giữa làm đứt mạch; không áp dụng cho vế sự kiện kích hoạt nhân-quả."
+    },
+    {
+      "code": "2.3",
+      "sample_lines": [
+        146,
+        170,
+        406
+      ],
+      "guardrail": "Không tự chêm 'vốn' vào định ngữ/trần thuật khi JP không có 元々/そもそも/本来."
+    },
+    {
+      "code": "2.6",
+      "sample_lines": [
+        28,
+        86,
+        402
+      ],
+      "guardrail": "Giữ giọng dẫn truyện ngôi thứ ba trung tính, phân định rạch ròi giữa nhắc đến cảm xúc và trực tiếp bộc lộ; không thêm đuôi khẩu ngữ 'thôi'/'mất rồi'/'đấy'."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [
+        26,
+        128,
+        282
+      ],
+      "guardrail": "Định vị tầng từ vựng từng cụm/vế theo JP, không để khẩu ngữ lan sang đoạn giải thích trung tính về Kranom và Tiamat."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [
+        28,
+        62,
+        122
+      ],
+      "guardrail": "Quy gọn cụm chồng lớp/trạng từ Hán-Nhật dài thành cách nói Việt trực diện, không lược chi tiết sự kiện hay hình ảnh chủ ý."
+    },
+    {
+      "code": "3.8",
+      "sample_lines": [
+        290,
+        342,
+        344
+      ],
+      "guardrail": "Tái cấu trúc câu hỏi tu từ/tự vấn sang khung hỏi tiếng Việt tự nhiên."
+    },
+    {
+      "code": "3.9",
+      "sample_lines": [
+        220,
+        282,
+        402
+      ],
+      "guardrail": "Chuyển quán ngữ gốc sang quán ngữ thuần Việt tự nhiên có đủ khung quy chiếu ngữ cảnh; cấm tự thêm thành ngữ ở câu mộc mạc."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 102,
+      "jp_sentence": "万が一何かが起きても問題が外に広がらないように、という配慮は、逆説的にそれほどの配慮が必要な問題を扱っている事を意味していた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.7",
+      "locked_vietnamese": "Sự cẩn trọng nhằm ngăn vấn đề lan ra bên ngoài nếu không may có chuyện xảy ra, nghịch lý thay, lại cho thấy họ đang xử lý một vấn đề đòi hỏi mức độ phòng bị đến thế.",
+      "note": "Đóng ranh giới cụm định ngữ dài bằng dấu phẩy, dùng từ ngữ khách quan."
+    },
+    {
+      "jp_start_line": 140,
+      "jp_sentence": "魔王を除けば最強種とされる甲１類魔物であるティアマトが深い眠りにつき、人間の調査を許しているのは、大昔に負った致命傷が原因だった。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2, Mục 1.6",
+      "locked_vietnamese": "Nguyên nhân khiến Tiamat, con ma vật hạng Giáp 1 được xem là loài mạnh nhất chỉ sau Ma Vương, chìm vào giấc ngủ sâu và để mặc con người điều tra là do vết thương chí mạng nó phải chịu từ xa xưa.",
+      "note": "Đảo nguyên nhân lên đầu câu để tránh treo định ngữ nhánh trái quá dài."
+    },
+    {
+      "jp_start_line": 170,
+      "jp_sentence": "一足早い夏日の中、ネクタイを緩め火口部に設けられた研究所に出勤した邦秋は、玄関ホールで飼われているフクロスズメがそわそわしている事に気付いた。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.1, Mục 1.2, Mục 2.3",
+      "locked_vietnamese": "Giữa ngày nắng nóng như mùa hè đến sớm, Kuniaki vừa nới lỏng cà vạt vừa đến làm việc tại viện nghiên cứu đặt trên miệng núi lửa, và nhận ra mấy con chim sẻ túi nuôi ở sảnh chính đang tỏ ra bồn chồn.",
+      "note": "Tách nhịp hợp lý cho chuỗi hành động kèm định ngữ, không chêm 'vốn'."
+    },
+    {
+      "jp_start_line": 220,
+      "jp_sentence": "「あ゛ぁん、焼け石に水ぅ！？　黙って凍結魔法かけてろ仕事だろ！」",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 3.9",
+      "locked_vietnamese": "\"Hảa, làm vậy chỉ như muối bỏ bể!? Cứ im lặng rồi niệm ma pháp đóng băng đi, đó là việc của cậu mà!\"",
+      "note": "Khớp quán ngữ đời thường trong khung quy chiếu tự nhiên, giữ nguyên sắc thái thoại."
+    },
+    {
+      "jp_start_line": 254,
+      "jp_sentence": "もうもうと噴煙を上げる三原山の火口から姿を現した黄金の四頭竜ティアマトは、身の毛もよだつ咆哮と共に黄金の奇怪な炎を吐き散らし、おぞましい復活の狼煙を上げていた。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 2.6, Mục 3.6",
+      "locked_vietnamese": "Từ miệng núi lửa Mihara đang phun trào từng cột khói mù mịt, con Tứ Đầu Long Tiamat màu vàng kim lộ diện, vừa gầm lên tiếng rống dựng tóc gáy vừa phun ra thứ lửa vàng kim quái dị, phát đi tín hiệu đáng sợ cho sự hồi sinh của nó.",
+      "note": "Giữ nguyên nhịp và sự kiện gốc, không bôi vẽ quá đà."
+    },
+    {
+      "jp_start_line": 354,
+      "jp_sentence": "一介の研究員の信じられないような警告を信じ、有効な対策を素早く打ち立て動いてくれる人を、邦秋は兄しか知らない。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2, Mục 1.9",
+      "locked_vietnamese": "Ngoài anh trai ra, Kuniaki không biết ai khác có thể tin vào lời cảnh báo khó tin của một nghiên cứu viên tầm thường, rồi nhanh chóng đề ra đối sách hữu hiệu và lập tức hành động.",
+      "note": "Đưa khẳng định chủ thể lên trước để tránh câu định ngữ nhánh trái quá nặng."
+    }
+  ]
+}

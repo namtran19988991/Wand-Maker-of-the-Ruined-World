@@ -196,6 +196,8 @@
 | 言葉にできないものにこそ価値がある、と賢者は言った | **Thứ không thể diễn đạt bằng lời mới có giá trị, nhà hiền giả đã nói vậy** | Thần chú hiền giả | Ma pháp giải trừ ma pháp hệ hiền giả (chương 88). |
 | 太陽と×××・月に×××背いても・スティグ、貴方のユーディ・愛にはヤウェハ・背けないタルスティグ | **Dù có quay lưng (Sutigu) với mặt trời (×××) và mặt trăng (×××), cũng không thể quay lưng (Tarusutigu) với tình yêu (Yaweha) của người (Yu-di)** | Thần chú hồi sinh | Câu niệm chú của ma pháp hồi sinh mà Lam Phù Thủy đã mất 80 năm tìm kiếm và học được để hồi sinh Oori Kenshi (Chương 89). |
 | 裏を渡りィェーヴ・ササ、蔡を吐けばニムテットッタナ、小鼠も白獣ヨグ・ヤヨグ・エンィエンシュォア | **Vượt qua phía sau (Ie-vu Sasa), phun ra cỏ dại (Nimutettottana), chuột nhỏ cũng hóa thành bạch thú (Yogu Yayogu Enienshoa)** | Ma pháp biến hình | Câu niệm chú biến hình thành chồn tuyết (biến thể từ ma pháp hóa rồng) của Ohinata Kei (Chương 95). |
+| 虹の上にギョドワソ・遊びイャルフ、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア | **Dạo chơi (Iyarufu) trên cầu vồng (Gyodowaso), nếu phun lửa (Ni-tettettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)** | Niệm chú đường vòng (Hóa rồng) | Thần chú đường vòng ma pháp hóa rồng giúp người thường biến thành tiểu long dài khoảng 1 m; do Tiến sĩ Ashizawa niệm tại đảo Oshima (Chương 104). |
+| 熱と情動をエリフア・ノイスプァ解き放てラァンルー、一族のジョョア血脈よデーニッ | **Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (De-nitt) của dòng tộc (Joyoa)** | Niệm chú đường vòng (Tự cường hóa) | Thần chú đường vòng ma pháp tự cường hóa hệ Daenikh do Tiến sĩ Ashizawa niệm khi trốn khỏi đảo Oshima (Chương 104). |
 
 ---
 
@@ -284,7 +286,7 @@
 | Tên gốc (JP) | Tên dịch chuẩn (VI) | Phân loại | Ghi chú & Đặc tính |
 |---|---|---|---|
 | 魔物 | Ma vật | Quái vật biến dị | Sinh vật biến dị do hấp thụ Gremlin và ma lực, hung hãn và nguy hiểm. |
-| 怪獣 | Quái thú (Kaiju) | Quái vật khổng lồ | Siêu sinh vật đột biến cao hơn 100m, hình dạng như T-Rex hai chân tàn phá Tokyo. |
+| 大怪獣 / 怪獣 | **Đại Quái Thú / đại quái thú / Quái thú (Kaiju)** | Ma vật hạng Giáp 1 / Quái vật khổng lồ | Viết hoa **Đại Quái Thú** khi là tên riêng cá thể đốt Tokyo; viết thường **đại quái thú** khi mang nghĩa chung. Cá thể hạng Giáp 1 không tên cao hơn 100m dạng T-Rex, ra đời ở đảo Oshima, từng giao chiến với Tứ Đầu Long Tiamat và bị đóng băng tại Hamura (không dùng lượng từ bất định như "một con" trước tên riêng Đại Quái Thú). |
 | 魔法生物 | Sinh vật ma pháp | Sinh vật huyền bí | Động vật hoang dã mang đá quý trên cơ thể, dùng tiếng kêu kích hoạt phép. |
 | 赤宝石ウサギ | Thỏ ngọc đỏ | Sinh vật ma pháp | Thỏ rừng mang ngọc đỏ trên trán, bắn được tia sáng. |
 | オコジョ (Mustela erminea) | Chồn tuyết (Ermine) | Động vật / Hình dạng biến dị | Dạng hình thể biến dị của Ohinata Kei sau tai nạn nổ ma pháp. |
@@ -317,6 +319,8 @@
 | アルラウネ / アルラウネ族 | **Alraune / tộc Alraune** | Chủng tộc | Chủng tộc thực vật thuộc gia tộc Hoa Phù Thủy; bám rễ tại vùng đất phì nhiêu, hỗ trợ mở rộng và phòng vệ vùng sinh tồn (đông nhất ở Hokkaido, thánh địa tại Tokyo; Chương 102). |
 | 孫株 (Magokabu) | **mầm cháu** | Chủng tộc | Thế hệ Alraune sinh ra từ mầm non (子株); mang tính ma vật và bản năng mạnh hơn, khác biệt lớn về đạo đức với nhân loại nên chỉ được quy định bén rễ ở nơi không có kế hoạch định cư (Chương 102). |
 | 親株 (Oyakabu) | **gốc mẹ** | Chủng tộc | Bản thể khởi nguồn của tộc Alraune (Hoa Phù Thủy) tọa lạc tại Tokyo (Chương 102). |
+| 四頭竜ティアマト | **Tứ Đầu Long Tiamat** | Ma vật hạng Giáp 1 | Con rồng bốn đầu màu vàng kim mang năng lực thao túng trọng lực, từng đánh bại Đại Quái Thú và bị đóng ba cọc kim loại ma pháp phong ấn ngủ sâu trong miệng núi lửa Mihara trên đảo Oshima; vừa thức tỉnh hướng về Tokyo (Chương 104). |
+| 睨み屋 (ゲイザー) | **Gazer-kun** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 được Mamono-kun nuôi dưới tầng hầm Kappa House và vừa sổng chuồng (Chương 104). |
 
 ---
 
@@ -368,6 +372,8 @@
 | 北海道魔獣大学 | **Đại Học Ma Thú Hokkaido** | Tổ chức học thuật | Trường đại học tại Hokkaido nơi Mamono-kun tốt nghiệp và từng lai tạo ra chim én túi. |
 | 開拓隊 | **đội khai phá** | Tổ chức | Lực lượng mở đường và khai phá lại các ngôi làng, đô thị bỏ hoang đã bị rừng bao phủ và trở thành lãnh địa ma vật (Chương 94, 102). |
 | 生存圏 | **vùng sinh tồn** | Địa chính trị | Khu vực cư trú an toàn của nhân loại được ma thuật sư, ma thú hoặc tộc Alraune bảo vệ và từng bước mở rộng theo kế hoạch (Chương 86, 88, 102). |
+| クラノム | **Kranom** | Doanh nghiệp / Tổ chức | Công ty có vốn nước ngoài mua lại toàn bộ đất đai đảo Oshima để tiến hành nghiên cứu bất hợp pháp Tứ Đầu Long Tiamat (Chương 104). |
+| 外務省 | **Bộ Ngoại giao** | Cơ quan chính phủ | Cơ quan chính phủ tại Tokyo (Chương 104). |
 
 ---
 
@@ -427,8 +433,10 @@
 | 火継邸 | **Dinh thự Truyền Hỏa** | Công trình kiến trúc | Căn biệt thự bề thế có khuôn viên rộng lớn của gia tộc Truyền Hỏa tại khu công nghiệp quận Shinagawa sau 80 năm (chương 91). |
 | ルーシ王国 | **Vương quốc Rus** | Quốc gia | Quốc gia nội lục khép kín thuộc lãnh thổ Nga cũ, dân số khoảng 600.000 người, hưng thịnh từ sau thảm họa Gremlin nhờ tạo tác Quodenents; quê hương của phù thủy sử dụng ma pháp hồi sinh (Ch 97). |
 | 魔物園 | **Vườn ma vật** | Địa điểm giải trí | Cơ sở trưng bày ma vật, tương đương với sở thú ở thời đại trước. |
-| わかば市 (旧瑞穂町) | **Thành phố Wakaba (trước đây là thị trấn Mizuho)** | Địa danh | Thành phố nằm cạnh thành phố Ome, nơi đặt Nhà Kappa của Mamono-kun. |
-| 河童ハウス | **Nhà Kappa** | Công trình | Ngôi nhà có kiến trúc lấy cảm hứng từ kappa của Mamono-kun tại thành phố Wakaba, nơi nuôi khoảng 80 loài, 300 con ma vật. |
+| わかば市 (旧瑞穂町) | **Thành phố Wakaba (trước đây là thị trấn Mizuho)** | Địa danh | Thành phố nằm cạnh thành phố Ome, nơi đặt Kappa House của Mamono-kun. |
+| 河童ハウス | **Kappa House** | Công trình | Ngôi nhà có kiến trúc lấy cảm hứng từ kappa của Mamono-kun tại thành phố Wakaba, nơi nuôi khoảng 80 loài, 300 con ma vật. |
+| 大島 / 大島研究所 | **đảo Oshima / Viện nghiên cứu Oshima** | Địa danh / Cơ sở | Hòn đảo biệt lập thuộc vùng hải đảo Tokyo cách bán đảo Izu hơn 20 km, nơi đặt cơ sở nghiên cứu bất hợp pháp của Kranom trên miệng núi lửa Mihara (Chương 104). |
+| 三原山 | **núi Mihara** | Địa danh | Ngọn núi lửa nằm ở trung tâm đảo Oshima, nơi Tứ Đầu Long Tiamat ngủ đông trước khi thức tỉnh (Chương 104). |
 
 ---
 
@@ -495,6 +503,7 @@
 | 超越者証明書 | **Giấy chứng nhận người siêu việt** | Giấy tờ / Vật phẩm | Thẻ định danh làm bằng Hollow Silver dùng để chứng minh thân phận người siêu việt, kiêm hộ chiếu và phù hiệu hợp tác (chương 98). |
 | 幻灯機 (げんとうき) | **Đèn chiếu hình** | Thiết bị chiếu ảnh | Thiết bị tiền thân của máy chiếu slide tại rạp chiếu phim Tokyo, dùng đèn và thấu kính phóng đại hình vẽ trên kính lên màn bạc. |
 | 魔物学 | **ma vật học** | Học thuật | Bộ môn nghiên cứu về ma vật, lĩnh vực chuyên môn của Mamono-kun (Chương 99, 101, 102). |
+| 虎便タクシー | **taxi hổ** | Phương tiện di chuyển | Dịch vụ taxi chở khách bằng ma thú hổ tại Tokyo (Chương 104). |
 
 ---
 

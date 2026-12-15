@@ -1,0 +1,515 @@
+{
+  "chapter": "104",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "104　キング・オブ・モンスターズ",
+      "vi_text": "# Chương 104: King of Monsters"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "宮部みやべ 邦秋くにあきはずっと兄と比較され生きてきた。\n\n物心ついた時、既に兄はクラスメイトに「マモノくん」と呼ばれ慕われていた。\n\n魔物に詳しいから、マモノくん。\n\nマモノくんは魔物の絵を描くのが上手い。クラスではいつも魔物係で、小学校では「まもの」のテストで常に満点。中学校では「魔物」で満点。高校では「魔獣学」で満点だ。",
+      "vi_text": "Miyabe Kuniaki luôn phải sống trong sự so sánh với anh trai mình.\n\nTừ lúc bắt đầu nhận thức được mọi thứ xung quanh, anh trai đã được bạn cùng lớp gọi là \"Mamono-kun\" và rất được yêu mến.\n\nVì am hiểu về ma vật, nên gọi là Mamono-kun.\n\nMamono-kun vẽ tranh ma vật rất đẹp. Ở lớp lúc nào anh cũng phụ trách việc chăm sóc ma vật, hồi tiểu học luôn đạt điểm tuyệt đối trong các bài kiểm tra môn \"ma vật\". Lên cấp hai cũng đạt điểm tuyệt đối môn \"ma vật\", và đến cấp ba là điểm tuyệt đối môn \"ma thú học\"."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "大学入試の解答欄余白に独自のフィールドワークに基づくコラムを書き込み、100点満点のところを110点とって歴代最高得点を記録したりもした。\n\n邦秋が小学生の頃まで、兄は自慢の兄だった。\n\nちょうど地元の新聞に「お手柄中学生！　フクロスズメの病気の原因を発見！」という記事が載った頃だったので、邦秋は素直に兄を自慢し、鼻高々でいられた。俺の兄ちゃん、スゲーだろ！　と自分の事のように誇り高かった。\n\nしかし中学生になると兄が重荷になり始める。\n\n邦秋は邦秋ではなく「マモノくんの弟さん」になった。",
+      "vi_text": "Trong kỳ thi tuyển sinh đại học, anh còn viết thêm một chuyên mục dựa trên công trình nghiên cứu thực địa của riêng mình vào phần lề giấy thi, giành được 110 trên tổng số 100 điểm tối đa và lập nên kỷ lục điểm cao nhất lịch sử.\n\nCho đến khi Kuniaki học hết tiểu học, anh trai vẫn luôn là niềm tự hào của cậu.\n\nĐúng vào khoảng thời gian đó, tờ báo địa phương có đăng một bài viết với tiêu đề \"Học sinh cấp hai lập công lớn! Phát hiện nguyên nhân gây bệnh ở chim sẻ túi!\", nên Kuniaki có thể thẳng thắn khoe về anh trai mình với vẻ mặt đầy tự hào. Cậu hãnh diện như thể đó là thành tích của chính bản thân vậy (Anh trai tớ đỉnh thật đấy!).\n\nThế nhưng khi bước vào cấp hai, cái bóng của anh trai bắt đầu trở thành gánh nặng.\n\nKuniaki không còn là Kuniaki nữa, mà bị gọi là \"em trai của Mamono-kun\"."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "溢れる魔物愛で精力的に活動する兄は、どんどん有名になっていった。別に有名になるためにメディア露出を頑張っていたわけではない。むしろ河童マスクを被り始めた事によって一時的に人気が落ち込んだぐらいだ。\n\nしかし奇天烈マスクによる悪印象を補って余りあるぐらい、兄は凄かった。\n\n兄はそもそも魔人だ。将来の成功は約束されている。その上、好きな事に向かって邁進し、学生ながら結果を出している。人気が出ない訳がない。\n\n一方で邦秋はといえば、パッとしなかった。\n\n魔人でも超越者でも無い、ただの人間。",
+      "vi_text": "Nhờ tình yêu mãnh liệt dành cho ma vật và sự năng nổ trong các hoạt động, anh trai cậu ngày càng trở nên nổi tiếng. Không phải anh cố tình xuất hiện nhiều trên truyền thông để tìm kiếm danh tiếng. Thậm chí hồi mới bắt đầu đeo mặt nạ kappa, mức độ nổi tiếng của anh còn sụt giảm đôi chút trong một thời gian.\n\nThế nhưng, anh trai cậu lại xuất sắc đến mức bù đắp dư sức cho ấn tượng xấu từ chiếc mặt nạ kỳ quặc đó.\n\nNgay từ đầu, anh trai đã là một ma nhân. Thành công trong tương lai của anh là điều chắc chắn. Hơn nữa, anh còn dốc hết tâm huyết vào thứ mình thích và gặt hái được kết quả ngay từ khi còn ngồi trên ghế nhà trường. Làm sao mà không nổi tiếng cho được.\n\nNgược lại, nói về Kuniaki thì cậu lại không có gì nổi bật.\n\nKhông phải ma nhân, cũng không phải người siêu việt, chỉ là một con người bình thường."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "魔力は鍛えて６K。多い方だけど、自慢できるほどでもない。\n\n運動は並、勉強はそれなり。\n\n小学生の夏休みに虫取り網を持って、兄と田舎の祖父の家に遊びに行っていた頃は、心から笑えていた。\n\n中学生の頃は頑張って笑えていた。\n\n高校に上がると、作り笑いさえ難しくなった。",
+      "vi_text": "Ma lực có rèn luyện cũng chỉ đạt mức 6K. Thuộc diện khá nhiều, nhưng không đến mức có thể đem ra khoe khoang.\n\nThể thao ở mức trung bình, học hành cũng tàm tạm.\n\nNhững kỳ nghỉ hè hồi tiểu học, khi cầm vợt bắt côn trùng cùng anh trai về quê thăm nhà ông nội, cậu vẫn có thể cười một cách thật lòng.\n\nLên cấp hai, cậu vẫn cố gắng để cười được.\n\nĐến khi vào cấp ba, ngay cả việc gượng cười cũng trở nên khó khăn."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "邦秋はまあまあデキる人間だ。だから、真っ当な努力を積み上げれば結果を出せる。\n\nしかし凄すぎる兄の前では全てが霞んだ。\n\n「流石マモノくんの弟だ」「お兄さんに教えてもらったの？」「マモノくんと話してみたいんだけどお願いできない？」「私もマモノくんみたいなお兄さん欲しかったな」「マモノくんの噂ってどれぐらいホントなんだ？」\n\n先生やクラスメイトの何の悪意も無い無邪気な言葉の数々は鋭いナイフになって、邦秋を滅多刺しにしていた。彼らは邦秋を傷付けるつもりなんて全く無かった。それが何よりも苦しかった。\n\nまるで自分自身など存在せず「マモノくんの弟」という価値しか見出されていないかのようだった。",
+      "vi_text": "Kuniaki là người có năng lực tương đối khá. Vì vậy, chỉ cần kiên trì nỗ lực đúng đắn, cậu vẫn có thể tạo ra thành quả.\n\nNhưng đứng trước một người anh trai quá xuất chúng, tất cả những điều đó đều bị lu mờ.\n\n\"Đúng là em trai của Mamono-kun có khác.\" \"Cậu được anh trai chỉ dạy cho à?\" \"Tớ muốn thử nói chuyện với Mamono-kun một lần, cậu giúp tớ được không?\" \"Tớ cũng ước gì có một người anh trai giống Mamono-kun.\" \"Tin đồn về Mamono-kun đúng được bao nhiêu phần vậy?\"\n\nNhững lời nói ngây thơ không chút ác ý của thầy cô và bạn cùng lớp lại hóa thành những con dao sắc nhọn, đâm tới tấp vào Kuniaki. Họ hoàn toàn không có ý định làm cậu tổn thương. Chính điều đó mới là thứ khiến cậu đau khổ nhất.\n\nCảm giác như bản thân cậu không hề tồn tại, và người ta chỉ nhìn thấy ở cậu duy nhất một giá trị là \"em trai của Mamono-kun\"."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "いっそ憎ませてくれれば良かった。\n\n魔人である事を、魔物学に卓越している事を、行動力に溢れる事を、有名な事を。全てを鼻にかけ自慢し見下してくれれば良かった。\n\nそうしてくれれば憎んで恨んで否定できたのに。\n\n兄はいつだって優しくて。邦秋が風邪を引けば、フィールドワークの予定をキャンセルして看病してくれた。テストで悪い点をとって小遣いを減らされた時には、親にナイショで映画館に連れていってくれた。\n\n気の使える兄は、邦秋が黙って一人で抱え込んでいた鬱屈に気付き、家の中ではマスクを脱ぎ、マモノくんではなくただの宮部みやべ 正邦まさくにになってくれた。",
+      "vi_text": "Giá như anh ấy để cậu ghét bỏ thì tốt biết mấy.\n\nMa nhân, sự xuất sắc trong ngành ma vật học, khả năng hành động tràn đầy nhiệt huyết, sự nổi tiếng. Giá như anh ấy tự phụ, khoe khoang rồi coi thường cậu vì tất cả những điều đó thì tốt biết bao.\n\nNếu anh ấy làm vậy, cậu đã có thể căm ghét, oán hận và phủ nhận anh ấy rồi.\n\nVậy mà anh trai cậu lúc nào cũng dịu dàng. Mỗi khi Kuniaki bị cảm, anh lại hủy cả lịch nghiên cứu thực địa để ở nhà chăm sóc cậu. Những lúc cậu bị điểm kém ở bài kiểm tra và bị bố mẹ cắt tiền tiêu vặt, anh lại lén giấu bố mẹ dẫn cậu đi xem phim.\n\nLà người tinh tế, anh trai nhận ra nỗi uất ức mà Kuniaki âm thầm giữ kín một mình, nên khi ở trong nhà anh luôn tháo mặt nạ ra, không làm Mamono-kun nữa mà trở về là một Miyabe Masakuni bình thường."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "両親も一度だって兄と比べる事をせず、常に邦秋を見て、邦秋が好きな事や得意な事を探そうとしてくれた。\n\nだが呪いは重かった。\n\n家族の暖かさだけでは、周囲全てが無自覚に突き刺してくる刃の全てを防げなかった。\n\n邦秋は苦悩しながら、畜産の道に進んだ。兄と全く別の道に進めれば良かったのだが、皮肉にも、邦秋もまた兄に似て魔物への適性があった。適性を無視して音楽や演劇の道に進む事もできたが、「兄に恥じない弟でありたい」という矜持も確かにあった。\n\n大学卒業後、邦秋は東京都の島嶼部の大島の企業「クラノム」に就職した。",
+      "vi_text": "Bố mẹ cũng chưa từng một lần đem cậu ra so sánh với anh trai, họ luôn dõi theo Kuniaki và cố gắng tìm kiếm những điều cậu thích cũng như sở trường của riêng cậu.\n\nThế nhưng lời nguyền ấy vẫn quá nặng nề.\n\nChỉ riêng sự ấm áp của gia đình thôi thì không thể chống đỡ hết được những lưỡi dao mà tất cả mọi người xung quanh vô tình đâm tới.\n\nTrong nỗi khổ tâm dằn vặt, Kuniaki vẫn chọn bước chân vào ngành chăn nuôi. Đáng lẽ cậu nên đi theo một con đường hoàn toàn khác với anh trai, nhưng trớ trêu thay, Kuniaki cũng giống anh mình ở chỗ có tư chất phù hợp với ma vật. Cậu hoàn toàn có thể phớt lờ tư chất đó để chuyển sang âm nhạc hay kịch nghệ, nhưng trong cậu vẫn có lòng tự tôn là \"muốn trở thành một người em không làm anh trai phải hổ thẹn\".\n\nSau khi tốt nghiệp đại học, Kuniaki vào làm tại công ty \"Kranom\" ở đảo Oshima thuộc vùng hải đảo của Tokyo."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "クラノムは外資系企業で、大島の研究施設は日本原産魔物を安全に研究するための場所だった。\n\n大島は絶海の孤島であり、最も近い本土の伊豆半島との間でさえ20km以上の距離がある。\n\n島内の土地は全てクラノムが買い上げ、社宅も売店も全て企業傘下だ。\n\n万が一何かが起きても問題が外に広がらないように、という配慮は、逆説的にそれほどの配慮が必要な問題を扱っている事を意味していた。\n\nクラノムは大島で甲１類魔物を研究していた。",
+      "vi_text": "Kranom là một công ty có vốn nước ngoài, còn cơ sở nghiên cứu trên đảo Oshima là nơi dùng để nghiên cứu các loài ma vật bản địa của Nhật Bản một cách an toàn.\n\nOshima là một hòn đảo biệt lập giữa biển khơi, ngay cả khoảng cách tới bán đảo Izu ở đất liền gần nhất cũng hơn 20 km.\n\nToàn bộ đất đai trên đảo đều do Kranom mua lại, từ ký túc xá nhân viên đến cửa hàng tiện lợi đều nằm dưới sự quản lý của công ty.\n\nSự cẩn trọng nhằm ngăn vấn đề lan ra bên ngoài nếu không may có chuyện xảy ra, nghịch lý thay, lại cho thấy họ đang xử lý một vấn đề đòi hỏi mức độ phòng bị đến thế.\n\nTại đảo Oshima, Kranom đang nghiên cứu một con ma vật hạng Giáp 1."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "違法研究である。\n\n単なる外資系企業だと思って就職した邦秋は、入社一年後に妙に厳重だった守秘義務の理由を知る事となった。\n\n四頭竜ティアマト。紛れもない甲１類魔物は、大島の中心に位置する三原山の火口で眠りについていた。\n\n大島で魔物の研究が行われているのではない。ティアマトがいる大島に、魔物の研究所が作られたのだ。\n\nティアマトは重力を操る能力を持つ。ティアマトが眠る火口付近では重力異常が観測され、剥がれ落ちた鱗もまた重力操作の力を帯びている。",
+      "vi_text": "Đó là một cuộc nghiên cứu bất hợp pháp.\n\nBan đầu Kuniaki chỉ nghĩ mình xin vào một công ty vốn nước ngoài bình thường, nhưng một năm sau khi nhập chức, cậu đã biết được lý do đằng sau quy định bảo mật nghiêm ngặt đến kỳ lạ của nơi này.\n\nTứ Đầu Long Tiamat. Con ma vật hạng Giáp 1 không thể chối cãi này đang say ngủ trong miệng núi lửa của núi Mihara nằm tại trung tâm đảo Oshima.\n\nKhông phải nghiên cứu ma vật được tiến hành trên đảo Oshima. Mà chính vì có Tiamat ở đảo Oshima nên viện nghiên cứu ma vật mới được xây dựng tại đây.\n\nTiamat sở hữu năng lực thao túng trọng lực. Xung quanh khu vực miệng núi lửa nơi Tiamat đang ngủ thường xuyên quan sát thấy hiện tượng dị thường về trọng lực, và những chiếc vảy bong ra từ cơ thể nó cũng mang theo sức mạnh thao túng trọng lực."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "眠りから目覚めれば大きな災いとなるが、眠り続けている限り、人類をおおいに潤す重大研究対象となる。実際、本国に送られたティアマトの鱗や血液はいくつかの技術革新を生み出していた。\n\n違法研究の片棒を担がされる形となった邦秋だったが、良心の呵責は努めて無視した。\n\n甲１類の研究など望んでもできる事ではない。甲１類研究は兄でさえ泣いて羨ましがるだろう一大事業だ。\n\nこの研究で兄を超えれば二度と「マモノくんの弟」と呼ばれはしない。\n\n兄の方が「宮部みやべ 邦秋くにあきの兄」と呼ばれるようになるだろう。",
+      "vi_text": "Nếu nó tỉnh giấc sẽ trở thành một thảm họa lớn, nhưng chừng nào vẫn còn tiếp tục ngủ, nó lại là đối tượng nghiên cứu trọng yếu mang lại lợi ích to lớn cho nhân loại. Trên thực tế, máu và vảy của Tiamat được gửi về mẫu quốc đã tạo ra không ít bước đột phá về công nghệ.\n\nDù rơi vào cảnh tiếp tay cho một cuộc nghiên cứu bất hợp pháp, Kuniaki vẫn cố gạt bỏ sự cắn rứt của lương tâm sang một bên.\n\nChuyện nghiên cứu ma vật hạng Giáp 1 đâu phải muốn là làm được. Đó là một đại sự nghiệp mà ngay cả anh trai cậu chắc hẳn cũng phải ghen tị đến phát khóc.\n\nNếu có thể vượt qua anh trai bằng công trình nghiên cứu này, cậu sẽ không bao giờ bị gọi là \"em trai của Mamono-kun\" nữa.\n\nNgược lại, anh trai cậu mới là người bị gọi là \"anh trai của Miyabe Kuniaki\"."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "クラノムの研究所員の中でみるみる頭角を現していった邦秋は、重要情報へのアクセスを許され、四頭竜ティアマトへの理解を深めていった。\n\n魔王を除けば最強種とされる甲１類魔物であるティアマトが深い眠りにつき、人間の調査を許しているのは、大昔に負った致命傷が原因だった。\n\n大島にはグレムリン災害直後の混乱期の言い伝えと、その証となるものが残っている。\n\nかつて、大島では大怪獣が生まれた。東京を火の海に変え、歴史上の偉人を葬り去ったあの大怪獣誕生の地こそが大島だ。\n\nある日海の彼方からやってきたティアマトは大怪獣に攻撃を仕掛け、地形を変えるほどの激闘の末に痛み分けとなって火口で休眠状態に入った。",
+      "vi_text": "Nhanh chóng khẳng định được năng lực trong số các nghiên cứu viên của Kranom, Kuniaki được cấp quyền truy cập vào những thông tin quan trọng và ngày càng hiểu sâu hơn về Tứ Đầu Long Tiamat.\n\nNguyên nhân khiến Tiamat, con ma vật hạng Giáp 1 được xem là loài mạnh nhất chỉ sau Ma Vương, chìm vào giấc ngủ sâu và để mặc con người điều tra là do vết thương chí mạng nó phải chịu từ xa xưa.\n\nTrên đảo Oshima vẫn còn lưu truyền câu chuyện về thời kỳ hỗn loạn ngay sau thảm họa Gremlin cùng với bằng chứng xác thực của nó.\n\nThuở xưa, một con Đại Quái Thú từng được sinh ra tại đảo Oshima. Chính hòn đảo Oshima này là nơi khai sinh của con Đại Quái Thú đã biến Tokyo thành biển lửa và chôn vùi biết bao vĩ nhân trong lịch sử.\n\nMột ngày nọ, Tiamat từ ngoài khơi xa tìm đến và phát động tấn công Đại Quái Thú. Sau một trận kịch chiến làm biến đổi cả địa hình, cả hai rơi vào thế lưỡng bại câu thương và Tiamat rút vào miệng núi lửa đi vào trạng thái ngủ đông."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "致命的な傷を負ったティアマトは長い眠りにつく事を強いられ、ティアマトより軽傷であった大怪獣も二度ティアマトと交戦する事を避け、故郷を離れ海に消えた。\n\nつまりティアマトの強さは大怪獣に伍する。\n\n重症を負ったのはティアマトだが、縄張り争いを制したのもまたティアマトなのだから。\n\nティアマトの古傷には魔法金属の杭が三本深く打ち込まれ、全快し覚醒するのを阻害している。\n\n研究は、順調だった。",
+      "vi_text": "Vì mang trên mình vết thương chí mạng, Tiamat buộc phải chìm vào giấc ngủ dài, còn Đại Quái Thú tuy bị thương nhẹ hơn nhưng cũng tránh tái chiến với Tiamat, rời bỏ quê hương rồi biến mất ngoài biển khơi.\n\nNói cách khác, sức mạnh của Tiamat ngang ngửa với Đại Quái Thú.\n\nBởi dù phải chịu trọng thương, nhưng kẻ giành chiến thắng trong cuộc tranh giành lãnh địa ấy lại chính là Tiamat.\n\nVào vết thương cũ của Tiamat, ba chiếc cọc bằng kim loại ma pháp đã được đóng sâu xuống để ngăn cản nó bình phục hoàn toàn và tỉnh giấc.\n\nCông việc nghiên cứu diễn ra vô cùng thuận lợi."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "邦秋は鋭い観察眼と深い見識で上層部のお気に入りとなり、重用され、出世街道を駆けていく。\n\n異変が起きたのは初夏のある日の事だった。\n\nその日は朝から気温が高かった。一足早い夏日の中、ネクタイを緩め火口部に設けられた研究所に出勤した邦秋は、玄関ホールで飼われているフクロスズメがそわそわしている事に気付いた。\n\n落ち着かない様子でケージの中を歩き回り、巣材を腹袋に入れたり出したりと忙しない。\n\n宮部は足を止め、眉根を寄せフクロスズメたちを観察した。",
+      "vi_text": "Nhờ con mắt quan sát sắc bén cùng kiến thức uyên thâm, Kuniaki trở thành người được cấp trên tin tưởng, trọng dụng và từng bước tiến nhanh trên con đường thăng tiến.\n\nBiến cố xảy ra vào một ngày đầu hạ.\n\nHôm đó, nhiệt độ đã tăng cao ngay từ sáng sớm. Giữa ngày nắng nóng như mùa hè đến sớm, Kuniaki vừa nới lỏng cà vạt vừa đến làm việc tại viện nghiên cứu đặt trên miệng núi lửa, và nhận ra mấy con chim sẻ túi nuôi ở sảnh chính đang tỏ ra bồn chồn.\n\nChúng đi đi lại lại không yên trong lồng, bận rộn nhét vật liệu làm tổ vào túi bụng rồi lại lôi ra.\n\nMiyabe dừng bước, nhíu mày quan sát đàn chim sẻ túi."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "地震が起きるなら、フクロスズメは巣を完全に撤収するはずだ。ただの引っ越しだろうか？　いや、今は移動期ではない。\n\nこれはどうした事だろう？　と考え込む宮部は、直属の上司に声をかけられ我に返った。\n\n「おはよう、宮部くん」\n\n「おはようございます、葦沢あしざわ博士」\n\n「どうかしたのかな？　餌やりかい？」",
+      "vi_text": "Nếu sắp có động đất, chim sẻ túi đáng lẽ phải thu dọn toàn bộ tổ của chúng. Chỉ là chuyển chỗ ở bình thường thôi sao? Không, hiện tại đâu phải mùa di cư.\n\nChuyện này là sao đây? Đang lúc suy nghĩ mông lung thì Miyabe giật mình hoàn hồn khi nghe thấy tiếng cấp trên trực tiếp gọi mình.\n\n\"Chào buổi sáng, Miyabe-kun.\"\n\n\"Chào buổi sáng ạ, Tiến sĩ Ashizawa.\"\n\n\"Có chuyện gì thế? Đang cho chim ăn à?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「いえ。フクロスズメが妙な行動を」\n\n言うと、葦沢博士は邦秋の隣に立ってフクロスズメを観察した。\n\nしばらく落ち着きの無いフクロスズメを見ていた葦沢博士はケージの隙間に指を差し出した。フクロスズメが義務的に一度だけ指を甘噛みして再び巣材の出し入れに戻ったのを見て、葦沢博士は深刻な面持ちになった。\n\n「これは何かが起きるな。地震ではない。しかし地震に近い……前兆のある震動を伴う大規模なものとして…………！」\n\n「！　火山活動ですか！？」",
+      "vi_text": "\"Không ạ. Mấy con chim sẻ túi đang có hành động khá lạ.\"\n\nNghe vậy, Tiến sĩ Ashizawa bước tới đứng cạnh Kuniaki và quan sát mấy con chim sẻ túi.\n\nSau khi nhìn đàn chim đang mất bình tĩnh một lúc, Tiến sĩ Ashizawa đưa ngón tay vào khe hở của lồng chim. Thấy con chim sẻ túi chỉ cắn nhẹ vào ngón tay mình một cái như làm cho có lệ rồi lại quay sang việc nhét ra nhét vào vật liệu làm tổ, sắc mặt Tiến sĩ Ashizawa lập tức trở nên nghiêm trọng.\n\n\"Sắp có chuyện gì đó xảy ra rồi. Không phải động đất. Nhưng lại gần giống động đất... một hiện tượng quy mô lớn có kèm theo rung chấn báo trước......\"\n\n\"! Hoạt động núi lửa sao ạ!?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「私もそう考える。保守部に警告をしなければ」\n\nほとんど同時にフクロスズメの異常の原因に思い当たった葦沢博士と邦秋は、急いで事態の対処に動き始めた。\n\n研究所に甲高い警報が鳴り響き、職員が慌ただしく走り回る。ほどなくして地鳴りが起き始め、混乱は狂乱に変わった。\n\n悲鳴と命令が飛び交い、焼け焦げた臭いと硫黄臭が漂う中、邦秋は書類フォルダーを引っ掴んで駆けだす葦沢博士に手を引かれ走った。\n\n「マモノバサミの出力を最大にしろーッ！」",
+      "vi_text": "\"Tôi cũng nghĩ vậy. Phải lập tức cảnh báo cho bộ phận bảo trì.\"\n\nGần như cùng lúc nhận ra nguyên nhân đằng sau sự bất thường của đàn chim sẻ túi, Tiến sĩ Ashizawa và Kuniaki liền vội vàng bắt tay vào xử lý tình hình.\n\nTiếng còi báo động chói tai vang lên khắp viện nghiên cứu, các nhân viên hối hả chạy qua chạy lại. Không lâu sau, mặt đất bắt đầu rung chuyển kèm theo tiếng gầm từ lòng đất, và sự hỗn loạn nhanh chóng biến thành điên cuồng.\n\nGiữa tiếng la hét cùng những mệnh lệnh vang lên hỗn độn, trong mùi khét lẹt và mùi lưu huỳnh nồng nặc, Kuniaki bị Tiến sĩ Ashizawa, người vừa vơ lấy tập hồ sơ tài liệu vừa chạy lao đi, nắm tay kéo chạy theo.\n\n\"Đẩy công suất bẫy ma thú lên tối đa điiiii!\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「あ゛ぁん、焼け石に水ぅ！？　黙って凍結魔法かけてろ仕事だろ！」\n\n「ティアマト活性化していきます！　第二、第三監視塔崩壊！」\n\n「おい、ティアマトが目を開けたぞ！？　もう無理だ！」\n\n「退避命令は出ていない！　抑え込め、持ち場を離れるな！　逃げるな、逃げるんじゃない！」\n\n刻一刻と絶望の色が濃くなり、火山活動の地鳴りに紛れ何か巨大なモノが動き出す震動が大地を揺らす。",
+      "vi_text": "\"Hảa, làm vậy chỉ như muối bỏ bể!? Cứ im lặng rồi niệm ma pháp đóng băng đi, đó là việc của cậu mà!\"\n\n\"Tiamat đang kích hoạt trở lại! Tháp canh số hai, số ba sụp đổ rồi!\"\n\n\"Này, Tiamat mở mắt rồi kia kìa!? Hết cứu thật rồi!\"\n\n\"Chưa có lệnh sơ tán! Mau khống chế nó lại, không được rời bỏ vị trí! Đừng có chạy, không được chạy!\"\n\nSắc màu tuyệt vọng ngày càng đậm đặc qua từng giây phút, và lẫn trong tiếng gầm của hoạt động núi lửa là những rung chấn từ một thứ khổng lồ nào đó đang bắt đầu chuyển mình làm rung chuyển cả mặt đất."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "その全てに背を向けエアポートに辿り着いた葦沢博士は、書類を邦秋に押しつけ服を脱ぎ捨て呪文を唱えた。\n\n「虹の上にギョドワソ・遊びイャルフ、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア！」\n\n「熱と情動をエリフア・ノイスプァ解き放てラァンルー、一族のジョョア血脈よデーニッ！」\n\n葦沢博士は竜変身と自己強化の迂回呪文を唱え、全長１ｍほどの小竜に変身する。\n\n最早一刻の猶予も無かった。火口から折れ曲がる黄金の炎のような眩い光線が撃ちあがり、金属質の咆哮で空気がビリビリと震える。",
+      "vi_text": "Bỏ lại tất cả những cảnh tượng đó sau lưng, khi chạy tới được sân bay, Tiến sĩ Ashizawa dúi tập tài liệu cho Kuniaki, trút bỏ quần áo rồi bắt đầu niệm chú.\n\n\"Trên cầu vồng (Gyodowaso) dạo chơi (Iyarufu), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)!\"\n\n\"Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (Denitt) của dòng tộc (Joyoa)!\"\n\nTiến sĩ Ashizawa đọc thần chú đường vòng của ma pháp hóa rồng và tự cường hóa, hóa thành một con tiểu long dài khoảng 1 m.\n\nKhông còn một khắc nào để chần chừ nữa. Từ miệng núi lửa, một luồng ánh sáng chói lòa như ngọn lửa vàng kim uốn cong bắn vút lên cao, cùng tiếng gầm mang âm sắc kim loại làm không khí rung lên bần bật."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "火口が崩れる。エアポートにも亀裂が走る。\n\n大島の全てが無に帰すその前に、葦沢博士は脚に邦秋を掴まらせ飛び立った。\n\n間一髪で小竜に掴まり空へ舞い上がった邦秋は恐怖と共に振り返る。\n\nもうもうと噴煙を上げる三原山の火口から姿を現した黄金の四頭竜ティアマトは、身の毛もよだつ咆哮と共に黄金の奇怪な炎を吐き散らし、おぞましい復活の狼煙を上げていた。\n\n「葦沢博士！　いったいどこへ！？　ティアマトを放っておく訳には……！」",
+      "vi_text": "Miệng núi lửa sụp đổ. Mặt đường sân bay cũng xuất hiện những vết nứt chạy dài.\n\nNgay trước khi toàn bộ đảo Oshima hóa thành tro bụi, Tiến sĩ Ashizawa để Kuniaki bám lấy chân mình rồi vỗ cánh bay lên.\n\nBám được vào con tiểu long trong gang tấc và bay vút lên bầu trời, Kuniaki vừa kinh hãi vừa ngoái đầu nhìn lại.\n\nTừ miệng núi lửa Mihara đang phun trào từng cột khói mù mịt, con Tứ Đầu Long Tiamat màu vàng kim lộ diện, vừa gầm lên tiếng rống dựng tóc gáy vừa phun ra thứ lửa vàng kim quái dị, phát đi tín hiệu đáng sợ cho sự hồi sinh của nó.\n\n\"Tiến sĩ Ashizawa! Chúng ta đang đi đâu vậy ạ!? Không thể bỏ mặc Tiamat được......\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "風鳴りに負けないよう大声で叫ぶと、葦沢博士もまた大声で答えた。\n\n「大島研究所は終わりだ！　我々は東京へ行く！」\n\n「東京ですか！？　なぜ、なんのために！」\n\n「長い休眠で飢えた四頭竜ティアマトは、大島の生き物をたちまち食いつくすだろう！\n\nだが、大島だけで奴の空腹は収まらない！",
+      "vi_text": "Khi Kuniaki gào lớn để át đi tiếng gió rít, Tiến sĩ Ashizawa cũng lớn tiếng đáp lại.\n\n\"Viện nghiên cứu Oshima xong đời rồi! Chúng ta sẽ tới Tokyo!\"\n\n\"Tokyo sao ạ!? Tại sao, để làm gì chứ!\"\n\n\"Tiamat Tứ Đầu Long bị bỏ đói suốt kỳ ngủ đông dài đằng đẵng sẽ nhanh chóng ăn sạch mọi sinh vật trên đảo Oshima mất!\n\nNhưng chỉ riêng đảo Oshima thì không đủ làm đầy cái bụng của nó đâu!"
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "人食いの魔物ティアマトは飢えを満たすため、必ず人口密集地を襲う！」\n\n葦沢博士の予測を聞き、邦秋は蒼褪めた。\n\nティアマトの覚醒を今まで全く考えなかった訳ではない。\n\nしかし無意識に「最悪の場合でも被害は大島で抑えられる」とタカをくくってしまっていた。\n\n博士の予測を邦秋は自分の知識と経験に基づいて検証したが、恐ろしい事に反論の材料が見当たらなかった。",
+      "vi_text": "Con ma vật ăn thịt người Tiamat chắc chắn sẽ tấn công khu vực đông dân cư để thỏa mãn cơn đói của mình!\"\n\nNghe dự đoán của Tiến sĩ Ashizawa, sắc mặt Kuniaki tái nhợt đi.\n\nKhông phải từ trước đến nay cậu chưa từng nghĩ đến khả năng Tiamat thức tỉnh.\n\nNhưng trong vô thức, cậu vẫn luôn chủ quan cho rằng \"kể cả trong trường hợp tồi tệ nhất thì thiệt hại cũng sẽ được kiểm soát trong phạm vi đảo Oshima\".\n\nKuniaki thử kiểm chứng lại dự đoán của tiến sĩ dựa trên kiến thức và kinh nghiệm của bản thân, nhưng đáng sợ thay, cậu lại không tìm thấy bất kỳ cơ sở nào để phản bác."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "確かに甲１類魔物は対処可能な存在ではある。\n\nだが、その対処が完了するまでに数万人の犠牲が出てしまった場合、それは対処可能と言えるのだろうか？\n\n大島からの脱出者たちは一時間弱で東京に到着した。\n\n波止場に邦秋を下ろした葦沢博士は、道中の打ち合わせをもう一度繰り返し念押しする。\n\n「私はこのまま防衛省へ行く！　宮部君は外務省へ。できるだけ騒ぎを小さく留めるようなんとか情報規制と根回しを頼む！　ティアマトの出所が大島研究所だと知られれば我々は破滅だ。頼んだぞ！」",
+      "vi_text": "Đúng là ma vật hạng Giáp 1 thuộc diện có thể đối phó được.\n\nNhưng nếu phải đánh đổi bằng sinh mạng của hàng vạn người trước khi việc đối phó hoàn tất, thì liệu chuyện đó có còn gọi là đối phó được hay không?\n\nNhững người thoát nạn từ đảo Oshima đã đặt chân đến Tokyo chỉ sau chưa đầy một tiếng đồng hồ.\n\nSau khi thả Kuniaki xuống bến cảng, Tiến sĩ Ashizawa dặn đi dặn lại một lần nữa kế hoạch hai người đã bàn bạc trên đường bay.\n\n\"Tôi sẽ tới thẳng Bộ Quốc phòng ngay đây! Còn Miyabe-kun hãy tới Bộ Ngoại giao. Cậu cố gắng kiểm soát thông tin và dàn xếp mọi chuyện để giữ cho vụ việc ở mức kín tiếng nhất có thể! Nếu để lộ ra nguồn gốc của Tiamat là từ Viện nghiên cứu Oshima thì chúng ta tiêu đời đấy. Trông cậy vào cậu nhé!\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "「はい！」\n\n邦秋が頷くと、葦沢博士は慌ただしく再び飛び立った。\n\n見送る時間も惜しい。邦秋はすぐに虎便タクシーを捕まえ、行先の外務省を告げる。\n\n魔獣の背に乗る邦秋は、東京の街並みを見た。\n\nこれから火の海に変わり、討伐までの間に夥しい死者を生むだろう、平和な街並みを見た。",
+      "vi_text": "\"Vâng ạ!\"\n\nThấy Kuniaki gật đầu, Tiến sĩ Ashizawa lại vội vã bay đi ngay lập tức.\n\nKhông còn thời gian để tiễn nữa. Kuniaki lập tức bắt một chiếc taxi hổ và báo điểm đến là Bộ Ngoại giao.\n\nNgồi trên lưng con ma thú, Kuniaki đưa mắt ngắm nhìn đường phố Tokyo.\n\nCậu nhìn những dãy phố yên bình sắp sửa bị biến thành biển lửa, sắp phải chứng kiến vô số người thiệt mạng trước khi con quái vật kia bị tiêu diệt."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "かつて東京に上陸した甲１類魔物、大怪獣による未曾有の大被害を邦秋は教科書でしか知らない。\n\nしかし今は鮮明に地獄絵図を思い描く事ができてしまった。\n\n蓋をしていた良心がジクジクと傷みだす。\n\n甲１類魔物になんて手を出すべきでは無かったのだ。もっと早くに研究の中止を進言すべきだった。通報すべきだった。しかしそうしなかった。\n\n己の浅はかさと愚かな功名心に吐き気がする。",
+      "vi_text": "Kuniaki chỉ từng biết đến thiệt hại chưa từng có trong lịch sử do con ma vật hạng Giáp 1, Đại Quái Thú, gây ra khi đặt chân lên Tokyo thông qua sách giáo khoa.\n\nThế nhưng lúc này, cậu đã có thể hình dung ra một cách rõ mồn một cảnh tượng địa ngục ấy.\n\nLương tâm bị đè nén bấy lâu nay bắt đầu nhói đau âm ỉ.\n\nĐáng lẽ không nên động vào ma vật hạng Giáp 1 mới phải. Đáng lẽ cậu phải kiến nghị ngừng cuộc nghiên cứu này từ sớm hơn. Đáng lẽ cậu phải tố cáo nó. Vậy mà cậu đã không làm thế.\n\nCậu thấy buồn nôn trước sự nông cạn và lòng háo danh ngu xuẩn của chính mình."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "「……すみません。行先の変更をお願いできますか？　わかば市へお願いします」\n\n自責の念に堪えかねて、邦秋は兄の住所を運転手に伝えた。\n\n方向転換する虎の背に掴まりながら、邦秋は内心で上司に謝った。だが、きっとこうするべきなのだ。\n\n葦沢博士には事件のもみ消しを命じられている。完全に情報を隠蔽する事は不可能だが、原因を誤魔化したり、根回しをして批判を抑えたりならできる。\n\nだがそんな事をしている場合だろうか？",
+      "vi_text": "\"...Xin lỗi bác. Bác cho cháu đổi điểm đến được không ạ? Làm ơn đưa cháu đến thành phố Wakaba.\"\n\nKhông thể chịu đựng được cảm giác tự trách đang dày vò, Kuniaki đọc địa chỉ nhà anh trai cho bác tài xế.\n\nVừa bám chặt lấy lưng con hổ đang chuyển hướng, Kuniaki vừa thầm xin lỗi cấp trên trong lòng. Nhưng có lẽ, đây mới là việc cậu nên làm.\n\nTiến sĩ Ashizawa đã ra lệnh cho cậu phải ém nhẹm vụ việc. Dù không thể che giấu hoàn toàn thông tin, cậu vẫn có thể đánh lạc hướng nguyên nhân hoặc vận động hành lang để kiềm chế làn sóng chỉ trích.\n\nNhưng đây có phải là lúc làm những chuyện đó đâu?"
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "保身より先にやるべき事があるのではないか？\n\nこの事態はクラノム社が、邦秋たちが招いたのだ。\n\n批判よりも先に被害を最小限に抑える責任がある。\n\n邦秋は兄の顔を見るのが辛かったが、他に頼れる者も無い。防衛省には博士が行っている。\n\n一介の研究員の信じられないような警告を信じ、有効な対策を素早く打ち立て動いてくれる人を、邦秋は兄しか知らない。",
+      "vi_text": "Chẳng phải trước khi lo giữ thân, vẫn còn việc cần phải làm sao?\n\nTình cảnh này là do công ty Kranom, do chính bọn cậu gây ra.\n\nTrước khi né tránh sự chỉ trích, bọn cậu có trách nhiệm phải giảm thiểu thiệt hại xuống mức thấp nhất.\n\nKuniaki thấy rất khó mở lời nhìn mặt anh trai, nhưng ngoài anh ấy ra cậu không còn ai để trông cậy. Bộ Quốc phòng thì tiến sĩ đã tới rồi.\n\nNgoài anh trai ra, Kuniaki không biết ai khác có thể tin vào lời cảnh báo khó tin của một nghiên cứu viên tầm thường, rồi nhanh chóng đề ra đối sách hữu hiệu và lập tức hành động."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "vi_paragraph_start_lines": [
+        261,
+        263,
+        265,
+        267,
+        269
+      ],
+      "jp_text": "特急料金を弾んで飛ばしてもらい、邦秋は兄の家の前まで比較的短時間で到着できた。\n\n虎から下り、深呼吸をして河童ハウスの門戸を叩こうとした邦秋は、逆に飛び出してきた兄と正面衝突した。\n\n「うっわあ！？　す、すみませ……邦秋！？」\n\n「に、兄さん」\n\n強打した鼻っ柱を押さえながら涙目で答える。",
+      "vi_text": "Trả thêm tiền cước hỏa tốc để đi thật nhanh, Kuniaki đã tới được trước cửa nhà anh trai trong một khoảng thời gian tương đối ngắn.\n\nXuống khỏi lưng hổ, Kuniaki hít một hơi thật sâu chuẩn bị gõ cổng Nhà Kappa thì đúng lúc đó, anh trai cậu từ trong lao ra, đâm sầm thẳng vào cậu.\n\n\"Ối daaaa!? X-Xin lỗ... Kuniaki!?\"\n\n\"A-Anh hai.\"\n\nCậu vừa lấy tay ôm sống mũi bị va mạnh vừa rơm rớm nước mắt đáp lại."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "vi_paragraph_start_lines": [
+        271,
+        273,
+        275,
+        277,
+        279
+      ],
+      "jp_text": "兄は相変わらずの河童マスクだったが、以前よりも更にクオリティが上がり生々しくなっていた。\n\n思う所はある。あり過ぎるほどにある。\n\nだが今は邦秋の個人的事情など関係無い。頭を下げ、土下座してでも兄に助けを乞うべき時だ。\n\n邦秋は頭を下げ兄に己の愚行の尻ぬぐいを頼もうとしたのだが、その前に兄の方が半泣きで頼み込んできた。\n\n「頼む邦秋、助けてくれ！　地下で飼ってた睨み屋ゲイザーくんが……甲１類魔物が逃げ出して……！」",
+      "vi_text": "Anh trai vẫn đeo chiếc mặt nạ kappa như ngày nào, nhưng chất lượng còn được nâng cấp hơn trước và trông sống động như thật.\n\nCó rất nhiều điều cậu muốn nói. Nhiều đến mức không kể xiết.\n\nNhưng lúc này mấy chuyện cá nhân của Kuniaki không còn quan trọng nữa. Đây là lúc cậu phải cúi đầu, thậm chí dập đầu tạ tội để cầu xin anh trai giúp đỡ.\n\nKuniaki đang định cúi đầu xuống nhờ anh trai đi dọn dẹp bãi chiến trường cho sự ngu xuẩn của mình, nhưng trước khi cậu kịp mở lời, người anh trai lại mếu máo cầu cứu cậu trước.\n\n\"Làm ơn đi Kuniaki, cứu anh với! Con Gazer-kun anh nuôi dưới tầng hầm... con ma vật hạng Giáp 1 nó sổng chuồng rồi......!\""
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "vi_paragraph_start_lines": [
+        281,
+        283,
+        285,
+        287,
+        289
+      ],
+      "jp_text": "「！！？」\n\n邦秋は有り得ない言葉を放った兄に仰天した。\n\n甲１類魔物を飼っていた？　あの兄が？\n\n甲１類魔物を逃がした？　あの兄が？\n\n不出来な弟と違う、優秀で人に好かれる、あの兄が？",
+      "vi_text": "\"!!?\"\n\nKuniaki kinh ngạc đến sững sờ trước những lời không tưởng vừa thốt ra từ miệng anh trai.\n\nNuôi ma vật hạng Giáp 1? Anh trai cậu ấy à?\n\nĐể ma vật hạng Giáp 1 sổng chuồng? Anh trai cậu ấy à?\n\nNgười anh trai ưu tú, được mọi người yêu quý, khác hẳn với đứa em kém cỏi là cậu ấy à?"
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "vi_paragraph_start_lines": [
+        291,
+        293,
+        295,
+        297,
+        299
+      ],
+      "jp_text": "あるいはティアマト覚醒よりも驚愕だった。\n\nが、今までにないほど取り乱し、自分に縋ってくる兄の姿に、今までのわだかまりの全てが氷解し消えていく感覚も覚えた。\n\n頭では兄は完璧超人ではないと理解していたはずだが、それがようやく心で理解できた。\n\n瞬間的な衝撃が過ぎれば納得すらあった。兄はいつかやると思っていた。\n\n兄が弟の心を察する事ができるように、弟も兄の気持ちが直感的に分かった。",
+      "vi_text": "Có lẽ điều này còn gây chấn động hơn cả việc Tiamat thức tỉnh.\n\nThế nhưng, nhìn bộ dạng hoảng loạn đến mức chưa từng thấy và đang bám víu lấy mình của anh trai, mọi khúc mắc tích tụ bấy lâu nay trong lòng cậu bỗng nhiên tan biến hết.\n\nVề mặt lý trí cậu hiểu anh trai không phải siêu nhân hoàn hảo, nhưng đến lúc này, trái tim cậu mới thực sự thấu hiểu điều đó.\n\nSau khi cơn chấn động thoáng qua lắng xuống, cậu thậm chí còn thấy có chút hiển nhiên. Cậu vẫn luôn nghĩ sớm muộn gì anh trai cũng sẽ gây ra chuyện thế này mà.\n\nGiống như việc anh trai có thể thấu hiểu lòng em trai, người em cũng cảm nhận được tâm trạng của anh mình một cách trực giác."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "vi_paragraph_start_lines": [
+        301,
+        303,
+        305,
+        307,
+        309
+      ],
+      "jp_text": "弟が心底助けを求めているように、兄も心底助けを求めていた。\n\n奇しくも、二人は同じ甲１類魔物問題を抱えていた。\n\n二人は兄弟だった。\n\n邦秋は兄の手を取り、大問題が倍化された異常事態の中、久しぶりに何の引っかかりもなく頷いた。\n\n「分かった。力になるよ、兄さん。代わりに一つお願いがあるんだけど」",
+      "vi_text": "Cũng như việc đứa em đang thực sự tha thiết cầu cứu, người anh lúc này cũng đang tha thiết cầu cứu từ tận đáy lòng.\n\nTrớ trêu thay, cả hai anh em lại đang cùng ôm một rắc rối liên quan đến ma vật hạng Giáp 1.\n\nDù sao họ cũng là hai anh em ruột.\n\nKuniaki nắm lấy tay anh trai, và giữa tình huống bất thường khi rắc rối lớn đã bị nhân đôi, lần đầu tiên sau bao năm, cậu gật đầu mà không hề có chút vướng bận nào trong lòng.\n\n\"Em hiểu rồi. Em sẽ giúp anh, anh hai. Đổi lại, em cũng có một chuyện muốn nhờ anh.\""
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "vi_paragraph_start_lines": [
+        311,
+        313,
+        315,
+        317,
+        319
+      ],
+      "jp_text": "「良いのか！？　はぁあっ、助かった！　なんでも言ってくれ！」\n\n「実は俺も甲１類魔物について相談したくて来たんだ。今、ウチの研究施設にいた甲１類魔物『四頭竜ティアマト』が東京に向かってる。助けて欲しい」\n\n「！！？」\n\n事態は混迷を極めつつある。\n\n宮部兄弟は、二倍になった問題を解決するため、二人で動き出した。",
+      "vi_text": "\"Thật sao!? Haa, cứu tinh đây rồi! Có chuyện gì em cứ nói đi!\"\n\n\"Thực ra em cũng tới đây để bàn với anh về ma vật hạng Giáp 1. Hiện giờ con ma vật hạng Giáp 1 'Tứ Đầu Long Tiamat' ở cơ sở nghiên cứu của bọn em đang hướng về phía Tokyo. Em muốn anh giúp em.\"\n\n\"!!?\"\n\nTình thế đang ngày càng trở nên vô cùng rối ren.\n\nAnh em nhà Miyabe cùng nhau hành động để giải quyết rắc rối vừa tăng lên gấp đôi."
+    }
+  ]
+}

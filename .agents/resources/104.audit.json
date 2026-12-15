@@ -1,0 +1,408 @@
+{
+  "agent": "novel-editor",
+  "chapter": 104,
+  "aligned_sha256": "5db7930baff4bdc2c835bccb3938a1fa2e4c17e29a5998dca3dd44a97f16efa8",
+  "summary": "Bản dịch Chương 104 bám sát cốt truyện, truyền tải tốt mạch chuyển biến tâm lý từ tự ti sang cấp bách và giữ nhất quán hệ thống tên riêng, thuật ngữ xuyên suốt 33 Scene Blocks. Kiểm toán chỉ ra các điểm cần sửa về cú pháp nhánh trái, kết hợp từ gượng, từ bồi, tiếng lóng/thành ngữ kiếm hiệp, sai lượng từ và sót dấu câu hoặc gạch nối ma pháp ngữ ở một số block; đồng thời xác nhận các cảnh báo \"vốn\" (chỉ tiền vốn ở Block 8–9) và \"chẳng\" (câu hỏi tu từ ở Block 26) từ Radar là dương tính giả nên giữ nguyên.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Cậu hãnh diện như thể đó là thành tích của chính bản thân vậy (Anh trai tớ đỉnh thật đấy!).",
+      "proposed_text": "(Anh trai tớ đỉnh đúng không!) Cậu hãnh diện như thể đó là chuyện của chính mình.",
+      "reason": "Câu gốc 「俺の兄ちゃん、スゲーだろ！ と自分の事のように誇り高かった」 là lời khoe hỏi gợi đồng thuận (~だろ!), không phải cảm thán '...thật đấy!', và không thêm chữ 'thành tích'. Đưa suy nghĩ lên trước và dùng khung hỏi trực diện để giữ đúng ngữ khí và mạch câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.8 (Tái cấu trúc câu hỏi và câu cảm xúc)"
+    },
+    {
+      "id": 2,
+      "line_approx": 21,
+      "current_text": "Không phải anh cố tình xuất hiện nhiều trên truyền thông để tìm kiếm danh tiếng.",
+      "proposed_text": "Không phải anh cố gắng xuất hiện nhiều trên truyền thông để tìm kiếm danh tiếng.",
+      "reason": "Trong gốc 「メディア露出を頑張っていたわけではない」, '頑張る' mang nghĩa cố gắng/nỗ lực, không mang sắc thái tính toán có chủ đích như 'cố tình'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 3,
+      "line_approx": 23,
+      "current_text": "Thế nhưng, anh trai cậu lại xuất sắc đến mức bù đắp dư sức cho ấn tượng xấu từ chiếc mặt nạ kỳ quặc đó.",
+      "proposed_text": "Thế nhưng, anh trai cậu lại xuất sắc đến mức dư sức bù đắp cho ấn tượng xấu từ chiếc mặt nạ kỳ quặc đó.",
+      "reason": "Đổi trật tự 'bù đắp dư sức cho' thành 'dư sức bù đắp cho' để đúng kết hợp phó từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 25,
+      "current_text": "Hơn nữa, anh còn dốc hết tâm huyết vào thứ mình thích và gặt hái được kết quả ngay từ khi còn ngồi trên ghế nhà trường.",
+      "proposed_text": "Hơn nữa, anh còn hết mình theo đuổi thứ mình thích và gặt hái được kết quả ngay từ khi còn đi học.",
+      "reason": "Gọt cụm sáo ngữ bôi dài 'ngay từ khi còn ngồi trên ghế nhà trường' về sát gốc 「学生ながら」 ('ngay từ khi còn đi học'), đồng thời hạ 'dốc hết tâm huyết' về 'hết mình theo đuổi' cho khớp 「邁進し」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 35,
+      "current_text": "Những kỳ nghỉ hè hồi tiểu học, khi cầm vợt bắt côn trùng cùng anh trai về quê thăm nhà ông nội, cậu vẫn có thể cười một cách thật lòng.",
+      "proposed_text": "Những kỳ nghỉ hè hồi tiểu học, khi cầm vợt bắt côn trùng cùng anh trai về nhà ông nội ở quê chơi, cậu vẫn có thể cười thật lòng.",
+      "reason": "Bỏ cấu trúc dịch máy 'một cách thật lòng' thành 'cười thật lòng' và sửa 'thăm nhà ông nội' cho khớp đúng nghĩa 「田舎の祖父の家に遊びに行っていた」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7 (Quy gọn cách diễn đạt vòng vo)"
+    },
+    {
+      "id": 6,
+      "line_approx": 53,
+      "current_text": "Ma nhân, sự xuất sắc trong ngành ma vật học, khả năng hành động tràn đầy nhiệt huyết, sự nổi tiếng.",
+      "proposed_text": "Việc anh là ma nhân, sự xuất sắc trong ma vật học, sự năng nổ xông xáo, sự nổi tiếng.",
+      "reason": "Bản gốc 「魔人である事を... 行動力に溢れる事を...」 liệt kê các mặt của người anh. Bổ sung 'Việc anh là ma nhân' cho song hành ngữ pháp và thay cụm sai trường nghĩa 'khả năng hành động tràn đầy nhiệt huyết' bằng 'sự năng nổ xông xáo' cho đúng nghĩa '行動力に溢れる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 73,
+      "current_text": "Oshima là một hòn đảo biệt lập giữa biển khơi, ngay cả khoảng cách tới bán đảo Izu ở đất liền gần nhất cũng hơn 20 km.",
+      "proposed_text": "Oshima là một hòn đảo biệt lập giữa biển khơi, ngay cả khoảng cách tới bán đảo Izu, phần đất liền gần nhất, cũng hơn 20 km.",
+      "reason": "Cụm gốc 「最も近い本土の伊豆半島」 dùng đồng vị 'phần đất liền gần nhất là bán đảo Izu'; cách viết 'ở đất liền gần nhất' làm lệch quan hệ bổ nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 75,
+      "current_text": "Toàn bộ đất đai trên đảo đều do Kranom mua lại, từ ký túc xá nhân viên đến cửa hàng tiện lợi đều nằm dưới sự quản lý của công ty.",
+      "proposed_text": "Toàn bộ đất đai trên đảo đều do Kranom mua lại, cả ký túc xá nhân viên lẫn cửa hàng đều trực thuộc công ty.",
+      "reason": "Bỏ cấu trúc danh từ hóa rườm rà 'nằm dưới sự quản lý của công ty' thành 'trực thuộc công ty' khớp 「企業傘下だ」, đồng thời sửa 'cửa hàng tiện lợi' về đúng nghĩa 'cửa hàng' (売店) và đưa tỷ lệ dung lượng về chuẩn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 83,
+      "current_text": "Ban đầu Kuniaki chỉ nghĩ mình xin vào một công ty vốn nước ngoài bình thường, nhưng một năm sau khi nhập chức, cậu đã biết được lý do đằng sau quy định bảo mật nghiêm ngặt đến kỳ lạ của nơi này.",
+      "proposed_text": "Ban đầu Kuniaki chỉ nghĩ mình xin vào một công ty vốn nước ngoài bình thường, nhưng một năm sau khi vào làm, cậu đã biết được lý do đằng sau quy định bảo mật nghiêm ngặt đến kỳ lạ của nơi này.",
+      "reason": "Thay từ Hán-Nhật tối nghĩa 'nhập chức' (入社) bằng từ phổ thông 'vào làm'; giữ nguyên 'công ty vốn nước ngoài' vì 'vốn' chỉ tiền vốn (dương tính giả của Radar).",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 10,
+      "line_approx": 85,
+      "current_text": "Con ma vật hạng Giáp 1 không thể chối cãi này đang say ngủ trong miệng núi lửa của núi Mihara nằm tại trung tâm đảo Oshima.",
+      "proposed_text": "Con ma vật hạng Giáp 1 đích thực này đang say ngủ trong miệng núi lửa của núi Mihara nằm tại trung tâm đảo Oshima.",
+      "reason": "Cụm gốc 「紛れもない甲１類魔物」 mang nghĩa ma vật hạng Giáp 1 đích thực/rõ ràng; dịch bám 'không thể chối cãi' bị lệch trường nghĩa khi ghép với danh từ chỉ sinh vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 87,
+      "current_text": "Không phải nghiên cứu ma vật được tiến hành trên đảo Oshima. Mà chính vì có Tiamat ở đảo Oshima nên viện nghiên cứu ma vật mới được xây dựng tại đây.",
+      "proposed_text": "Không phải người ta tiến hành nghiên cứu ma vật trên đảo Oshima, mà chính vì có Tiamat ở đảo Oshima nên viện nghiên cứu ma vật mới được xây dựng tại đây.",
+      "reason": "Khử lối bị động khuyết chủ ngữ nặng nề ('nghiên cứu ma vật được tiến hành') và nối hai vế đối lập thành một câu hoàn chỉnh để giữ rõ phạm vi phủ định.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 89,
+      "current_text": "Xung quanh khu vực miệng núi lửa nơi Tiamat đang ngủ thường xuyên quan sát thấy hiện tượng dị thường về trọng lực, và những chiếc vảy bong ra từ cơ thể nó cũng mang theo sức mạnh thao túng trọng lực.",
+      "proposed_text": "Xung quanh khu vực miệng núi lửa nơi Tiamat đang ngủ, người ta quan sát thấy hiện tượng dị thường về trọng lực, và những chiếc vảy bong ra của nó cũng mang theo sức mạnh thao túng trọng lực.",
+      "reason": "Bỏ từ bồi 'thường xuyên' không có trong gốc 「観測され」, thêm dấu phẩy ngắt và chủ ngữ 'người ta' cho rõ mạch câu, đồng thời rút gọn 'từ cơ thể nó' thành 'của nó'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 91,
+      "current_text": "Trên thực tế, máu và vảy của Tiamat được gửi về mẫu quốc đã tạo ra không ít bước đột phá về công nghệ.",
+      "proposed_text": "Trên thực tế, máu và vảy của Tiamat được gửi về mẫu quốc đã tạo ra một số bước đột phá về công nghệ.",
+      "reason": "Bản gốc dùng lượng từ 「いくつかの」 ('một vài/một số'), dịch thành 'không ít' làm phóng đại mức độ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 14,
+      "line_approx": 103,
+      "current_text": "Nguyên nhân khiến Tiamat, con ma vật hạng Giáp 1 được xem là loài mạnh nhất chỉ sau Ma Vương, chìm vào giấc ngủ sâu và để mặc con người điều tra là do vết thương chí mạng nó phải chịu từ xa xưa.",
+      "proposed_text": "Nguyên nhân khiến Tiamat, con ma vật hạng Giáp 1 được xem là loài mạnh nhất chỉ sau Ma Vương, chìm vào giấc ngủ sâu và để mặc con người điều tra chính là vết thương chí mạng nó phải chịu từ xa xưa.",
+      "reason": "Sửa lỗi lặp ngữ pháp 'Nguyên nhân ... là do ...' thành 'Nguyên nhân ... chính là ...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 107,
+      "current_text": "Thuở xưa, một con Đại Quái Thú từng được sinh ra tại đảo Oshima. Chính hòn đảo Oshima này là nơi khai sinh của con Đại Quái Thú đã biến Tokyo thành biển lửa và chôn vùi biết bao vĩ nhân trong lịch sử.",
+      "proposed_text": "Thuở xưa, một con Đại Quái Thú từng ra đời tại đảo Oshima. Chính hòn đảo Oshima này là nơi sinh ra con Đại Quái Thú đã biến Tokyo thành biển lửa và chôn vùi những vĩ nhân trong lịch sử.",
+      "reason": "Bỏ bị động hóa vô lý 'từng được sinh ra' (大怪獣が生まれた) và 'nơi khai sinh', đồng thời gọt từ bồi tu từ 'biết bao' không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 16,
+      "line_approx": 109,
+      "current_text": "Một ngày nọ, Tiamat từ ngoài khơi xa tìm đến và phát động tấn công Đại Quái Thú. Sau một trận kịch chiến làm biến đổi cả địa hình, cả hai rơi vào thế lưỡng bại câu thương và Tiamat rút vào miệng núi lửa đi vào trạng thái ngủ đông.",
+      "proposed_text": "Một ngày nọ, Tiamat từ ngoài khơi xa tìm đến và chủ động tấn công Đại Quái Thú. Sau một trận kịch chiến làm biến đổi cả địa hình, hai bên bất phân thắng bại, còn Tiamat đi vào trạng thái ngủ đông trong miệng núi lửa.",
+      "reason": "Loại bỏ thành ngữ 4 chữ kiếm hiệp 'lưỡng bại câu thương' vốn cũng lệch nghĩa với 「痛み分け」 (hòa nhau khi đôi bên đều chịu tổn thất), thay 'phát động tấn công' bằng 'chủ động tấn công' và bỏ lặp chữ 'vào'.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 17,
+      "line_approx": 117,
+      "current_text": "Vào vết thương cũ của Tiamat, ba chiếc cọc bằng kim loại ma pháp đã được đóng sâu xuống để ngăn cản nó bình phục hoàn toàn và tỉnh giấc.",
+      "proposed_text": "Ba chiếc cọc bằng kim loại ma pháp đã được đóng sâu vào vết thương cũ của Tiamat để ngăn cản nó bình phục hoàn toàn và tỉnh giấc.",
+      "reason": "Đảo cụm chỉ địa điểm 'Vào vết thương cũ của Tiamat' về đúng vị trí sau động từ để tránh lối đặt bổ ngữ nhánh trái đầu câu kiểu Nhật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 119,
+      "current_text": "Công việc nghiên cứu diễn ra vô cùng thuận lợi.",
+      "proposed_text": "Công việc nghiên cứu diễn ra thuận lợi.",
+      "reason": "Bỏ từ nhấn mạnh 'vô cùng' không có trong câu gốc 「研究は、順調だった」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 19,
+      "line_approx": 121,
+      "current_text": "Nhờ con mắt quan sát sắc bén cùng kiến thức uyên thâm, Kuniaki trở thành người được cấp trên tin tưởng, trọng dụng và từng bước tiến nhanh trên con đường thăng tiến.",
+      "proposed_text": "Nhờ con mắt quan sát sắc bén cùng hiểu biết sâu rộng, Kuniaki trở thành người được cấp trên ưu ái, trọng dụng và bước nhanh trên con đường thăng tiến.",
+      "reason": "Bỏ từ 'từng bước' mâu thuẫn với 'tiến nhanh' và tránh lặp 'tiến... thăng tiến', đồng thời hạ 'kiến thức uyên thâm' về 'hiểu biết sâu rộng' cho đúng tầng từ và sát nghĩa 「お気に入り」 ('ưu ái').",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 20,
+      "line_approx": 125,
+      "current_text": "Giữa ngày nắng nóng như mùa hè đến sớm, Kuniaki vừa nới lỏng cà vạt vừa đến làm việc tại viện nghiên cứu đặt trên miệng núi lửa, và nhận ra mấy con chim sẻ túi nuôi ở sảnh chính đang tỏ ra bồn chồn.",
+      "proposed_text": "Giữa ngày nắng nóng như mùa hè đến sớm, Kuniaki nới lỏng cà vạt rồi đến làm việc tại viện nghiên cứu đặt trên miệng núi lửa, và nhận ra mấy con chim sẻ túi nuôi ở sảnh chính đang bồn chồn không yên.",
+      "reason": "Cụm 'vừa nới lỏng cà vạt vừa đến làm việc' gây hiểu nhầm hai hành động diễn ra liên tục suốt đường đi làm; tách thành trình tự 'nới lỏng cà vạt rồi đến làm việc' và bỏ 'tỏ ra' khi nói về chim.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 133,
+      "current_text": "Chuyện này là sao đây? Đang lúc suy nghĩ mông lung thì Miyabe giật mình hoàn hồn khi nghe thấy tiếng cấp trên trực tiếp gọi mình.",
+      "proposed_text": "Chuyện này là sao đây? Đang lúc mải suy nghĩ, Miyabe sực tỉnh khi nghe cấp trên trực tiếp gọi mình.",
+      "reason": "Động từ 「考え込む」 nghĩa là mải suy nghĩ/trầm ngâm, không phải 'suy nghĩ mông lung'; đồng thời bỏ từ bồi 'giật mình' và thay 'hoàn hồn' bằng 'sực tỉnh' cho đúng 「我に返った」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 145,
+      "current_text": "Sau khi nhìn đàn chim đang mất bình tĩnh một lúc, Tiến sĩ Ashizawa đưa ngón tay vào khe hở của lồng chim. Thấy con chim sẻ túi chỉ cắn nhẹ vào ngón tay mình một cái như làm cho có lệ rồi lại quay sang việc nhét ra nhét vào vật liệu làm tổ, sắc mặt Tiến sĩ Ashizawa lập tức trở nên nghiêm trọng.",
+      "proposed_text": "Sau khi nhìn đàn chim đang bồn chồn không yên một lúc, Tiến sĩ Ashizawa đưa ngón tay vào khe hở của lồng chim. Thấy con chim sẻ túi chỉ cắn nhẹ vào ngón tay mình một cái như cho có lệ rồi lại quay sang lôi ra nhét vào vật liệu làm tổ, sắc mặt Tiến sĩ Ashizawa trở nên nghiêm trọng.",
+      "reason": "Sửa cụm ghép vô nghĩa 'nhét ra nhét vào' và danh từ hóa 'việc...' thành 'lôi ra nhét vào'; thay 'mất bình tĩnh' (dùng cho người) bằng 'bồn chồn không yên' cho đàn chim và bỏ từ bồi 'lập tức'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 23,
+      "line_approx": 147,
+      "current_text": "\"Sắp có chuyện gì đó xảy ra rồi. Không phải động đất. Nhưng lại gần giống động đất... một hiện tượng quy mô lớn có kèm theo rung chấn báo trước......\"",
+      "proposed_text": "\"Sắp có chuyện gì đó xảy ra rồi. Không phải động đất. Nhưng lại gần giống động đất... một hiện tượng quy mô lớn có kèm theo rung chấn báo trước......!\"",
+      "reason": "Khôi phục dấu chấm than '!' cuối thoại bị bỏ sót so với nguyên tác 「…………！」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 24,
+      "line_approx": 157,
+      "current_text": "Giữa tiếng la hét cùng những mệnh lệnh vang lên hỗn độn, trong mùi khét lẹt và mùi lưu huỳnh nồng nặc, Kuniaki bị Tiến sĩ Ashizawa, người vừa vơ lấy tập hồ sơ tài liệu vừa chạy lao đi, nắm tay kéo chạy theo.",
+      "proposed_text": "Giữa tiếng la hét cùng những mệnh lệnh vang lên hỗn độn, trong mùi khét lẹt và mùi lưu huỳnh nồng nặc, Tiến sĩ Ashizawa vơ lấy tập tài liệu lao đi, nắm tay kéo Kuniaki chạy theo.",
+      "reason": "Gỡ bỏ mệnh đề quan hệ chen giữa 'bị Tiến sĩ Ashizawa, người vừa..., nắm tay kéo chạy theo' làm đứt mạch câu bị động; bỏ lặp chữ 'chạy' và từ thừa 'hồ sơ tài liệu'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.6 (Đưa hành động lên sát chủ thể)"
+    },
+    {
+      "id": 25,
+      "line_approx": 163,
+      "current_text": "\"Tiamat đang kích hoạt trở lại! Tháp canh số hai, số ba sụp đổ rồi!\"",
+      "proposed_text": "\"Tiamat đang hoạt động mạnh dần lên! Tháp canh số hai, số ba sụp đổ rồi!\"",
+      "reason": "Từ '活性化していきます' chỉ sinh vật/núi lửa gia tăng hoạt tính; dùng 'kích hoạt trở lại' dễ hiểu nhầm sang ngoại động từ bật máy móc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 26,
+      "line_approx": 165,
+      "current_text": "\"Này, Tiamat mở mắt rồi kia kìa!? Hết cứu thật rồi!\"",
+      "proposed_text": "\"Này, Tiamat mở mắt rồi kia kìa!? Không xong rồi!\"",
+      "reason": "Bỏ tiếng lóng mạng 'hết cứu' và đuôi 'thật rồi' không phù hợp với nhân viên nghiên cứu đang hoảng loạn trong nguyên tác 「もう無理だ！」.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.6"
+    },
+    {
+      "id": 27,
+      "line_approx": 169,
+      "current_text": "Sắc màu tuyệt vọng ngày càng đậm đặc qua từng giây phút, và lẫn trong tiếng gầm của hoạt động núi lửa là những rung chấn từ một thứ khổng lồ nào đó đang bắt đầu chuyển mình làm rung chuyển cả mặt đất.",
+      "proposed_text": "Sắc màu tuyệt vọng ngày càng đậm đặc qua từng giây phút; lẫn trong tiếng gầm của hoạt động núi lửa, chấn động từ một thứ khổng lồ nào đó đang bắt đầu cử động làm rung chuyển cả mặt đất.",
+      "reason": "Gọt cấu trúc đảo rườm rà 'và lẫn trong ... là những...' (tỷ lệ 0.94), khử lặp 'rung chấn... làm rung chuyển' và thay 'chuyển mình' bằng 'cử động' sát nghĩa 「動き出す」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 28,
+      "line_approx": 171,
+      "current_text": "Bỏ lại tất cả những cảnh tượng đó sau lưng, khi chạy tới được sân bay, Tiến sĩ Ashizawa dúi tập tài liệu cho Kuniaki, trút bỏ quần áo rồi bắt đầu niệm chú.",
+      "proposed_text": "Bỏ lại tất cả những cảnh tượng đó sau lưng, khi chạy tới được sân bay, Tiến sĩ Ashizawa dúi tập tài liệu cho Kuniaki, cởi bỏ quần áo rồi bắt đầu niệm chú.",
+      "reason": "Hạ từ văn học 'trút bỏ' về từ đời thường 'cởi bỏ' cho khớp hành động vội vã trong 「服を脱ぎ捨て」.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 29,
+      "line_approx": 173,
+      "current_text": "\"Trên cầu vồng (Gyodowaso) dạo chơi (Iyarufu), phun ra lửa (Nitetettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)!\"",
+      "proposed_text": "\"Trên cầu vồng (Gyodowaso) dạo chơi (Iyarufu), nếu phun lửa (Ni-tettettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)!\"",
+      "reason": "Chuyển dấu kéo dài 'ー' trong 「ニーテッテッタテ」 thành gạch nối '-' và giữ đủ âm đôi 'tt' thành '(Ni-tettettate)' theo quy chuẩn niệm chú, đồng thời giữ ý điều kiện 'nếu' của 「火を吐けば」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 30,
+      "line_approx": 175,
+      "current_text": "\"Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (Denitt) của dòng tộc (Joyoa)!\"",
+      "proposed_text": "\"Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (De-nitt) của dòng tộc (Joyoa)!\"",
+      "reason": "Chuyển dấu kéo dài 'ー' trong 「デーニッ」 thành gạch nối '-' thành '(De-nitt)' theo quy chuẩn trình bày câu niệm chú ma pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 31,
+      "line_approx": 189,
+      "current_text": "\"Tiến sĩ Ashizawa! Chúng ta đang đi đâu vậy ạ!? Không thể bỏ mặc Tiamat được......\"",
+      "proposed_text": "\"Tiến sĩ Ashizawa! Chúng ta đang đi đâu vậy ạ!? Không thể bỏ mặc Tiamat được...!\"",
+      "reason": "Khôi phục dấu chấm than '!' ở cuối câu thoại và thu chuỗi 2 ký tự 「……」 về 3 dấu '...' theo quy chuẩn dấu câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 32,
+      "line_approx": 197,
+      "current_text": "\"Tiamat Tứ Đầu Long bị bỏ đói suốt kỳ ngủ đông dài đằng đẵng sẽ nhanh chóng ăn sạch mọi sinh vật trên đảo Oshima mất!",
+      "proposed_text": "\"Tứ Đầu Long Tiamat đang đói khát sau kỳ ngủ đông dài sẽ nhanh chóng ăn sạch mọi sinh vật trên đảo Oshima mất!",
+      "reason": "Sửa trật tự danh hiệu thành 'Tứ Đầu Long Tiamat' cho nhất quán toàn chương, bỏ sắc thái bị động sai nghĩa 'bị bỏ đói' và gọt từ bồi 'đằng đẵng' không có trong 「長い休眠で飢えた」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 33,
+      "line_approx": 219,
+      "current_text": "Cậu cố gắng kiểm soát thông tin và dàn xếp mọi chuyện để giữ cho vụ việc ở mức kín tiếng nhất có thể!",
+      "proposed_text": "Cậu cố gắng kiểm soát thông tin và dàn xếp mọi chuyện để giữ cho vụ việc ít ồn ào nhất có thể!",
+      "reason": "Tính từ 'kín tiếng' không đi với 'vụ việc' (lệch kết hợp từ); đổi thành 'ít ồn ào nhất có thể' cho khớp 「騒ぎを小さく留めるよう」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu)"
+    },
+    {
+      "id": 34,
+      "line_approx": 227,
+      "current_text": "Ngồi trên lưng con ma thú, Kuniaki đưa mắt ngắm nhìn đường phố Tokyo.",
+      "proposed_text": "Ngồi trên lưng con ma thú, Kuniaki nhìn đường phố Tokyo.",
+      "reason": "Bỏ từ bồi 'đưa mắt' và sắc thái nhàn nhã 'ngắm nhìn' không có trong 「見た」, giữ nguyên giọng trần thuật căng thẳng trước thảm họa.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 35,
+      "line_approx": 229,
+      "current_text": "Cậu nhìn những dãy phố yên bình sắp sửa bị biến thành biển lửa, sắp phải chứng kiến vô số người thiệt mạng trước khi con quái vật kia bị tiêu diệt.",
+      "proposed_text": "Cậu nhìn những dãy phố yên bình sắp sửa biến thành biển lửa, nơi sẽ có vô số người thiệt mạng trước khi con quái vật kia bị tiêu diệt.",
+      "reason": "Bỏ bị động thừa 'bị biến thành' và tránh nhân hóa 'những dãy phố ... sắp phải chứng kiến' để trả về đúng nghĩa 「夥しい死者を生むだろう」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 36,
+      "line_approx": 231,
+      "current_text": "Kuniaki chỉ từng biết đến thiệt hại chưa từng có trong lịch sử do con ma vật hạng Giáp 1, Đại Quái Thú, gây ra khi đặt chân lên Tokyo thông qua sách giáo khoa.",
+      "proposed_text": "Kuniaki chỉ từng biết qua sách giáo khoa về thiệt hại chưa từng có do Đại Quái Thú, con ma vật hạng Giáp 1 từng đổ bộ lên Tokyo, gây ra.",
+      "reason": "Đặt 'qua sách giáo khoa' về ngay sau động từ 'biết' để tránh hiểu nhầm thành 'đặt chân lên Tokyo thông qua sách giáo khoa', đồng thời dùng 'đổ bộ' sát nghĩa 「上陸した」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 37,
+      "line_approx": 233,
+      "current_text": "Thế nhưng lúc này, cậu đã có thể hình dung ra một cách rõ mồn một cảnh tượng địa ngục ấy.",
+      "proposed_text": "Thế nhưng lúc này, cậu đã có thể hình dung rõ mồn một cảnh tượng địa ngục ấy.",
+      "reason": "Loại bỏ cấu trúc dịch máy 'một cách + tính từ' chen giữa động từ và tân ngữ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7 (Quy gọn cách diễn đạt vòng vo)"
+    },
+    {
+      "id": 38,
+      "line_approx": 245,
+      "current_text": "Vừa bám chặt lấy lưng con hổ đang chuyển hướng, Kuniaki vừa thầm xin lỗi cấp trên trong lòng.",
+      "proposed_text": "Vừa bám chặt lấy lưng con hổ đang chuyển hướng, Kuniaki vừa thầm xin lỗi cấp trên.",
+      "reason": "Bỏ cụm lặp nghĩa 'trong lòng' vì đã dùng 'thầm' cho 「内心で」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 39,
+      "line_approx": 255,
+      "current_text": "Trước khi né tránh sự chỉ trích, bọn cậu có trách nhiệm phải giảm thiểu thiệt hại xuống mức thấp nhất.",
+      "proposed_text": "Trước khi né tránh chỉ trích, bọn cậu có trách nhiệm phải giảm thiệt hại xuống mức thấp nhất.",
+      "reason": "Sửa lỗi lặp nghĩa 'giảm thiểu ... xuống mức thấp nhất' (vì 'giảm thiểu' đã có nghĩa giảm tới mức tối thiểu) và gọn hóa câu theo cảnh báo dung lượng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 40,
+      "line_approx": 257,
+      "current_text": "Kuniaki thấy rất khó mở lời nhìn mặt anh trai, nhưng ngoài anh ấy ra cậu không còn ai để trông cậy.",
+      "proposed_text": "Kuniaki thấy khó lòng nhìn mặt anh trai, nhưng ngoài anh ấy ra cậu không còn ai để trông cậy.",
+      "reason": "Sửa cụm ghép gượng vô nghĩa 'khó mở lời nhìn mặt' về sát gốc 「顔を見るのが辛かった」 ('khó lòng nhìn mặt').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 41,
+      "line_approx": 277,
+      "current_text": "Kuniaki đang định cúi đầu xuống nhờ anh trai đi dọn dẹp bãi chiến trường cho sự ngu xuẩn của mình, nhưng trước khi cậu kịp mở lời, người anh trai lại mếu máo cầu cứu cậu trước.",
+      "proposed_text": "Kuniaki đang định cúi đầu nhờ anh trai giải quyết hậu quả cho hành động ngu xuẩn của mình, nhưng trước khi cậu kịp mở lời, anh trai lại mếu máo cầu xin cậu trước.",
+      "reason": "Thay cụm ẩn dụ đời thường lạc tông 'dọn dẹp bãi chiến trường' bằng 'giải quyết hậu quả' cho đúng mức nghiêm trọng của 「己の愚行の尻ぬぐい」.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 42,
+      "line_approx": 285,
+      "current_text": "Nuôi ma vật hạng Giáp 1? Anh trai cậu ấy à?",
+      "proposed_text": "Nuôi ma vật hạng Giáp 1? Chính anh trai cậu đó sao?",
+      "reason": "Tránh chuỗi 'cậu ấy à?' gây hiểu nhầm thành đại từ ngôi ba 'anh trai của cậu ấy' và bám sát sắc thái ngỡ ngàng của 「あの兄が？」.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 43,
+      "line_approx": 287,
+      "current_text": "Để ma vật hạng Giáp 1 sổng chuồng? Anh trai cậu ấy à?",
+      "proposed_text": "Để ma vật hạng Giáp 1 sổng chuồng? Chính anh trai cậu đó sao?",
+      "reason": "Tránh chuỗi 'cậu ấy à?' gây hiểu nhầm thành 'anh trai của cậu ấy' và giữ đồng bộ cấu trúc câu hỏi thảng thốt ở đoạn trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 44,
+      "line_approx": 289,
+      "current_text": "Người anh trai ưu tú, được mọi người yêu quý, khác hẳn với đứa em kém cỏi là cậu ấy à?",
+      "proposed_text": "Chính người anh trai ưu tú, được mọi người yêu quý, khác hẳn đứa em kém cỏi như cậu sao?",
+      "reason": "Sửa 'là cậu ấy à?' (vừa dính lỗi đại từ 'cậu ấy', vừa đẩy nhầm tiêu điểm câu hỏi sang 'cậu') để đưa trọng tâm câu hỏi về đúng đối tượng 「あの兄が？」 và giữ dung lượng gọn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 45,
+      "line_approx": 293,
+      "current_text": "Thế nhưng, nhìn bộ dạng hoảng loạn đến mức chưa từng thấy và đang bám víu lấy mình của anh trai, mọi khúc mắc tích tụ bấy lâu nay trong lòng cậu bỗng nhiên tan biến hết.",
+      "proposed_text": "Thế nhưng, khi thấy anh trai hoảng loạn chưa từng thấy mà bám víu lấy mình, cậu cũng cảm thấy mọi khúc mắc bấy lâu nay đều dần tan biến hết.",
+      "reason": "Sửa lỗi chủ ngữ lơ lửng ('nhìn bộ dạng..., mọi khúc mắc... tan biến'), lỗi phối ghép 'bộ dạng [hoảng loạn] và [đang bám víu]', đồng thời giữ lại động từ nhận thức 「感覚も覚えた」 ('cảm thấy') và bỏ từ bồi 'tích tụ', 'bỗng nhiên'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 46,
+      "line_approx": 297,
+      "current_text": "Sau khi cơn chấn động thoáng qua lắng xuống, cậu thậm chí còn thấy có chút hiển nhiên. Cậu vẫn luôn nghĩ sớm muộn gì anh trai cũng sẽ gây ra chuyện thế này mà.",
+      "proposed_text": "Qua cơn chấn động thoáng qua, cậu thậm chí còn thấy điều đó dễ hiểu. Cậu từng nghĩ sớm muộn gì anh trai cũng sẽ gây chuyện.",
+      "reason": "Gọt các từ bồi ('vẫn luôn', đuôi khẩu ngữ 'mà' trong tự sự ngôi ba) khiến tỷ lệ vượt trần 1.06, đồng thời sửa cụm gượng 'thấy có chút hiển nhiên' về đúng nghĩa 「納得すらあった」 ('thấy điều đó dễ hiểu').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 2.6"
+    },
+    {
+      "id": 47,
+      "line_approx": 299,
+      "current_text": "Giống như việc anh trai có thể thấu hiểu lòng em trai, người em cũng cảm nhận được tâm trạng của anh mình một cách trực giác.",
+      "proposed_text": "Cũng như anh trai có thể thấu hiểu lòng em trai, người em cũng hiểu được tâm trạng của anh mình bằng trực giác.",
+      "reason": "Sửa cụm dịch máy 'một cách trực giác' thành 'bằng trực giác' và bỏ chữ 'việc' thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7 (Quy gọn cách diễn đạt vòng vo)"
+    },
+    {
+      "id": 48,
+      "line_approx": 301,
+      "current_text": "Cũng như việc đứa em đang thực sự tha thiết cầu cứu, người anh lúc này cũng đang tha thiết cầu cứu từ tận đáy lòng.",
+      "proposed_text": "Cũng như đứa em đang cầu cứu từ tận đáy lòng, người anh cũng đang cầu cứu từ tận đáy lòng.",
+      "reason": "Gọt các từ bồi không có trong gốc ('việc', 'thực sự', 'lúc này', 'tha thiết') để khôi phục nhịp song hành gọn gàng của 「心底助けを求めているように、兄も心底助けを求めていた」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 49,
+      "line_approx": 303,
+      "current_text": "Trớ trêu thay, cả hai anh em lại đang cùng ôm một rắc rối liên quan đến ma vật hạng Giáp 1.",
+      "proposed_text": "Trớ trêu thay, cả hai anh em lại đang cùng vướng vào rắc rối về ma vật hạng Giáp 1.",
+      "reason": "Hạ cụm khẩu ngữ 'ôm một rắc rối liên quan đến' xuống 'vướng vào rắc rối về' cho gọn và giữ giọng trần thuật trung tính.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 50,
+      "line_approx": 305,
+      "current_text": "Dù sao họ cũng là hai anh em ruột.",
+      "proposed_text": "Hai người họ là anh em.",
+      "reason": "Gọt phần bồi 'Dù sao... cũng... ruột' không có trong câu gốc ngắn gọn 「二人は兄弟だった」.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

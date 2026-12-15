@@ -14,6 +14,7 @@
 | 魔術師 (Wizard) | Ma Thuật Sư (Wizard) | Danh xưng / Thân phận | Người bình thường hoàn thành khóa đào tạo tại Đại Học Ma Pháp Tokyo, nắm được ma pháp phì nhiêu. |
 | 魔獣使い | Ma Thú Sư | Danh xưng / Thân phận | Người cấy Gremlin của ma vật vào cơ thể để được bầy đàn công nhận là đồng loại và đứng ở vị trí đầu đàn thuần hóa ma thú. |
 | 魔法医 | Bác sĩ ma pháp | Chức vị / Y tế | Bác sĩ được đào tạo ứng dụng ma pháp và Niệm Chú Đường Vòng trong chẩn đoán và điều trị y tế tại các bệnh viện. |
+| 古魔女 | **Phù thủy cổ đại** | Danh xưng / Phân loại | Thế hệ phù thủy lâu đời sống từ ngay sau Thảm họa Gremlin như Lam Phù Thủy (Chương 105). |
 
 ---
 
@@ -321,6 +322,8 @@
 | 親株 (Oyakabu) | **gốc mẹ** | Chủng tộc | Bản thể khởi nguồn của tộc Alraune (Hoa Phù Thủy) tọa lạc tại Tokyo (Chương 102). |
 | 四頭竜ティアマト | **Tứ Đầu Long Tiamat** | Ma vật hạng Giáp 1 | Con rồng bốn đầu màu vàng kim mang năng lực thao túng trọng lực, từng đánh bại Đại Quái Thú và bị đóng ba cọc kim loại ma pháp phong ấn ngủ sâu trong miệng núi lửa Mihara trên đảo Oshima; vừa thức tỉnh hướng về Tokyo (Chương 104). |
 | 睨み屋 (ゲイザー) | **Gazer-kun** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 được Mamono-kun nuôi dưới tầng hầm Kappa House và vừa sổng chuồng (Chương 104). |
+| イビルアイ | **Ma Nhãn** | Chủng loài ma vật | Chủng loài ma vật dạng nhãn cầu; Gazer-kun được cho là một phân loài chưa được ghi nhận của chủng này (Chương 105). |
+| フェニックス | **phượng hoàng** | Chủng loài ma vật | Loài ma vật điển hình có hình dáng khác nhau giữa con đực và con cái; dịch là phượng hoàng thay vì giữ nguyên Phoenix (Chương 105). |
 
 ---
 
@@ -504,6 +507,7 @@
 | 幻灯機 (げんとうき) | **Đèn chiếu hình** | Thiết bị chiếu ảnh | Thiết bị tiền thân của máy chiếu slide tại rạp chiếu phim Tokyo, dùng đèn và thấu kính phóng đại hình vẽ trên kính lên màn bạc. |
 | 魔物学 | **ma vật học** | Học thuật | Bộ môn nghiên cứu về ma vật, lĩnh vực chuyên môn của Mamono-kun (Chương 99, 101, 102). |
 | 虎便タクシー | **taxi hổ** | Phương tiện di chuyển | Dịch vụ taxi chở khách bằng ma thú hổ tại Tokyo (Chương 104). |
+| 魔獣学 | **Ma thú học** | Học thuật | Ngành/bộ môn nghiên cứu ma thú, nhất quán từ Chương 104 và 105. |
 
 ---
 

@@ -1,0 +1,192 @@
+{
+  "agent": "novel-editor",
+  "chapter": 105,
+  "aligned_sha256": "bc2188d35b39739de9afbc2442fd35b3686d08042eb36fda179b2f3f45712c47",
+  "summary": "Đã rà soát toàn bộ 22 block (0..21) của Chương 105; bản dịch sạch từ cấm, giữ đúng kính ngữ (-kun, Nii-san) và giọng trần thuật ngôi thứ ba, các cảnh báo dung lượng/từ 'vốn' của linter đều là dương tính giả hoặc có từ gốc tương ứng. Đề xuất 23 chỉnh sửa tập trung vào sửa lỗi dịch nghĩa cụm '〜た上で', sửa câu cụt/lệch phạm vi bổ nghĩa, cặp liên từ sai ngữ pháp và cắt từ bồi thừa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Anh có cùng cảm quan như bao người bình thường, và trên hết, anh thích ma vật nhất.",
+      "proposed_text": "Anh vẫn có cùng cảm quan như bao người bình thường, và thích ma vật nhất.",
+      "reason": "Cụm 'và trên hết' dịch sai nghĩa '〜た上で' (vốn mang nghĩa 'trên cơ sở mang sẵn / đồng thời vẫn giữ'), làm lệch mạch nối sang đoạn sau và trùng với 'nhất'; bỏ 'trên hết' và dùng 'vẫn' để giữ đúng ý nền tảng từ nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 2,
+      "line_approx": 13,
+      "current_text": "Em trai của Mamono-kun cũng thích ma vật, nhưng anh vẫn luôn bận lòng về việc vì mình mà cuộc đời em trai bị méo mó.",
+      "proposed_text": "Em trai của Mamono-kun cũng thích ma vật, nhưng anh vẫn luôn bận lòng về việc mình đã làm méo mó cuộc đời em trai.",
+      "reason": "Sửa cụm danh từ hóa kết hợp bị động gượng 'về việc vì mình mà cuộc đời em trai bị méo mó' thành mệnh đề chủ động gọn hơn, khớp trực tiếp với động từ ngoại động '歪めてしまった' (đã làm méo mó) trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 3,
+      "line_approx": 15,
+      "current_text": "Dù cậu có nỗ lực đến đâu cũng bị gắn mác \"không chịu thua trước sự so sánh với anh trai mà vẫn cố gắng\", rồi bị tiêu thụ như một nội dung giải trí cảm động.",
+      "proposed_text": "Dù nỗ lực đến đâu, cậu cũng bị gắn mác \"không chịu thua khi bị so sánh với anh trai mà vẫn cố gắng\", rồi bị tiêu thụ như một nội dung giải trí cảm động.",
+      "reason": "Sửa lối dịch bám mặt chữ 'không chịu thua trước sự so sánh' từ '比較に負けずに' thành 'không chịu thua khi bị so sánh' cho tự nhiên, đồng thời đưa chủ ngữ 'cậu' về mệnh đề chính.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 4,
+      "line_approx": 19,
+      "current_text": "Họ so sánh cậu với người anh để làm cậu khổ sở, ép cậu phải nỗ lực trong đau khổ, vậy mà khi cậu vượt qua nỗi khổ đó lại tung hô thành giai thoại đẹp.",
+      "proposed_text": "Họ so sánh cậu với người anh khiến cậu khổ sở, ép cậu phải nỗ lực trong đau khổ, vậy mà khi cậu vượt qua nỗi khổ đó lại coi như giai thoại đẹp.",
+      "reason": "Nguyên tác '兄と比較し苦しめ' nêu kết quả làm khổ chứ không mang mục đích cố ý ('để'), vì câu sau chỉ rõ mọi người vô thức trước bạo lực của mình; đổi 'để làm' thành 'khiến' và hạ 'tung hô' (không có trong '美談扱い') xuống 'coi như'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 25,
+      "current_text": "Nghĩ rằng ít nhất trong phạm vi mình có thể với tới, Mamono-kun đã trao đổi với cha mẹ cùng họ hàng, tự nhìn lại bản thân và dốc lòng sao cho ngôi nhà có thể trở thành nơi bình yên cho em trai.",
+      "proposed_text": "Nghĩ rằng ít nhất cũng phải làm được gì đó trong phạm vi tầm tay mình, Mamono-kun đã trao đổi với cha mẹ cùng họ hàng, tự nhìn lại bản thân và dốc sức để ngôi nhà có thể trở thành nơi bình yên cho em trai.",
+      "reason": "Mệnh đề mở đầu 'Nghĩ rằng ít nhất trong phạm vi mình có thể với tới' bị cụt vị ngữ do bám phép tỉnh lược của 'だけでも', và cụm 'dốc lòng sao cho' thiếu liên kết; bổ sung vị ngữ tối thiểu theo ngữ cảnh câu trước và đổi thành 'dốc sức để'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 6,
+      "line_approx": 31,
+      "current_text": "Sau khi tốt nghiệp đại học, cậu không làm tự do như Mamono-kun mà vào làm ở một công ty lớn có vốn nước ngoài ổn định.",
+      "proposed_text": "Sau khi tốt nghiệp đại học, cậu không làm tự do như Mamono-kun mà vào làm ở một công ty vốn nước ngoài lớn và ổn định.",
+      "reason": "Đặt 'ổn định' ngay sau 'có vốn nước ngoài' khiến người đọc dễ hiểu nhầm là 'vốn nước ngoài ổn định' thay vì tính chất của doanh nghiệp ('安定した外資系大企業'); đảo lại trật tự bổ nghĩa cho rõ ý.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 7,
+      "line_approx": 37,
+      "current_text": "Từ sau khi hai lần tìm bạn đời thất bại gây ra rắc rối và đều phải nhờ em trai đứng ra hòa giải cho êm xuôi, với tư cách người anh, anh còn thấy mình thật kém cỏi.",
+      "proposed_text": "Từ sau khi những rắc rối do hai lần tìm bạn đời thất bại gây ra đều được em trai đứng ra hòa giải cho êm xuôi, làm anh trai mà anh thậm chí thấy mình thật kém cỏi.",
+      "reason": "Cụm 'hai lần... gây ra rắc rối và đều phải nhờ' bị đứt chủ thể, 'với tư cách người anh' nặng dấu dịch máy từ '〜として', và 'anh còn thấy' lạc mạch do thiếu vế đối xứng; chỉnh lại khung vế và đổi thành 'làm anh trai mà anh thậm chí thấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 8,
+      "line_approx": 43,
+      "current_text": "Đôi mắt quan sát sắc bén của Mamono-kun, người hoạt động chủ yếu bằng nghiên cứu thực địa, đã tìm thấy một quả trứng từ xác cá voi đang phân hủy trôi dạt vào bờ biển.",
+      "proposed_text": "Là người chủ yếu hoạt động nghiên cứu thực địa, Mamono-kun nhờ đôi mắt quan sát sắc bén đã tìm thấy một quả trứng từ xác cá voi đang phân hủy trôi dạt vào bờ biển.",
+      "reason": "Kẹp định ngữ 'người hoạt động chủ yếu bằng nghiên cứu thực địa' vào giữa chủ ngữ 'Đôi mắt...' và động từ 'đã tìm thấy' gây nặng nhịp và nhân hóa gượng chủ ngữ vô tri; tách định ngữ lên đầu câu và đặt 'Mamono-kun' làm chủ ngữ trực tiếp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 9,
+      "line_approx": 45,
+      "current_text": "Mamono-kun chịu đựng thứ mùi thối rữa đến mức dù chỉ thở bằng miệng vẫn cảm nhận được để cứu quả trứng, rồi dùng lớp màng lấy từ cái xác sơ cứu cho quả trứng bị thương.",
+      "proposed_text": "Chịu đựng thứ mùi thối rữa đến mức dù chỉ thở bằng miệng vẫn cảm nhận được, Mamono-kun cứu lấy quả trứng, rồi dùng lớp màng lấy từ cái xác để sơ cứu cho quả trứng bị thương.",
+      "reason": "Đặt 'để cứu quả trứng' ngay sau mệnh đề bổ nghĩa dài khiến câu dễ đọc nhầm thành 'cảm nhận được để cứu', đồng thời thiếu từ nối 'để' trước 'sơ cứu'; đưa cụm chịu đựng mùi lên đầu và thêm 'để' trước 'sơ cứu'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 10,
+      "line_approx": 49,
+      "current_text": "Liệu đây là trứng được đẻ vào xác cá voi?",
+      "proposed_text": "Liệu đây có phải trứng được đẻ vào xác cá voi?",
+      "reason": "Câu nghi vấn 'Liệu đây là...' bị lược mất khung 'có phải' khiến câu tiếng Việt hơi cụt; thêm 'có phải' để câu hỏi tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 11,
+      "line_approx": 53,
+      "current_text": "Mamono-kun vừa cảnh giác, vừa hết sức cẩn thận và nâng niu quả trứng.",
+      "proposed_text": "Mamono-kun vừa cảnh giác, vừa cẩn thận và nâng niu quả trứng.",
+      "reason": "Bỏ phó từ mức độ 'hết sức' tự thêm vào vì nguyên tác '慎重かつ大切に' không có từ tăng cấp tương ứng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 57,
+      "current_text": "Dù quả trứng mềm nhũn này thuộc loại đó đi nữa, Mamono-kun vẫn bố trí phòng bị chu toàn để giới hạn thiệt hại trong phạm vi một mình anh.",
+      "proposed_text": "Dù quả trứng mềm nhũn này thuộc loại đó đi nữa, Mamono-kun vẫn phòng bị chu toàn để giới hạn thiệt hại ở một mình anh.",
+      "reason": "Cụm 'bố trí phòng bị chu toàn' kết hợp gượng động từ 'phòng bị' làm tân ngữ của 'bố trí', và 'trong phạm vi một mình anh' còn vết dịch chữ từ '己一人に納める'; rút gọn thành 'phòng bị chu toàn' và 'ở một mình anh'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7"
+    },
+    {
+      "id": 13,
+      "line_approx": 73,
+      "current_text": "Món khoái khẩu của Gazer-kun là nhãn cầu của sinh vật khác, nên cậu ấy rất vui vẻ ăn mắt cá, côn trùng hay ma vật chuột được nuôi nhân giống làm thức ăn từ tay Mamono-kun.",
+      "proposed_text": "Món khoái khẩu của Gazer-kun là nhãn cầu của sinh vật khác, nên cậu ấy rất vui vẻ ăn từ tay Mamono-kun mắt của cá, côn trùng hay ma vật chuột được nuôi nhân giống làm thức ăn.",
+      "reason": "Cách viết 'mắt cá, côn trùng hay ma vật chuột' làm lệch phạm vi bổ nghĩa của nguyên tác ('...の目玉' áp dụng cho cả ba đối tượng), còn 'từ tay Mamono-kun' đặt cuối câu lại dính vào cụm 'làm thức ăn'; đưa 'từ tay Mamono-kun' lên sát động từ 'ăn' và thêm 'của' sau 'mắt'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 14,
+      "line_approx": 75,
+      "current_text": "Những lúc thức khuya làm mắt đỏ ngầu mà được nhỏ thuốc nhỏ mắt, cậu ấy mừng rỡ quấn xúc tu lấy anh hồi lâu không chịu rời, đôi khi còn chia phần nhãn cầu thức ăn của mình cho anh.",
+      "proposed_text": "Những lúc thức khuya làm mắt đỏ ngầu mà được nhỏ thuốc mắt, cậu ấy mừng rỡ dùng xúc tu quấn lấy anh hồi lâu không chịu rời, đôi khi còn chia phần nhãn cầu thức ăn của mình cho anh.",
+      "reason": "Sửa lỗi lặp từ 'nhỏ' trong 'nhỏ thuốc nhỏ mắt' thành 'nhỏ thuốc mắt' và chỉnh cụm 'quấn xúc tu lấy anh' thành 'dùng xúc tu quấn lấy anh' cho thuận trật tự tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 15,
+      "line_approx": 83,
+      "current_text": "Ngay từ lúc mới nở, Gazer-kun đã bộc lộ lượng ma lực hùng mạnh.",
+      "proposed_text": "Ngay từ lúc mới nở, Gazer-kun đã bộc lộ ma lực hùng mạnh.",
+      "reason": "Nguyên tác chỉ viết '強大な魔力' (ma lực hùng mạnh), việc thêm từ 'lượng' tạo kết hợp từ lệch trường nghĩa ('lượng ma lực hùng mạnh'); bỏ 'lượng' để đúng chữ gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2"
+    },
+    {
+      "id": 16,
+      "line_approx": 107,
+      "current_text": "Lại còn không hề cấy ghép Gremlin nữa, thì không quá lời khi gọi đó là một kỳ tích chấn động.",
+      "proposed_text": "Nếu thậm chí không hề cấy ghép Gremlin, thì gọi đó là một kỳ tích chấn động cũng không quá lời.",
+      "reason": "Cách mở đầu bằng 'Lại còn ... nữa, thì...' mang giọng khẩu ngữ và lược mất khung điều kiện của 'となれば'; chuyển sang 'Nếu thậm chí...' và đảo trật tự vế sau cho trọn nhịp trần thuật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 17,
+      "line_approx": 113,
+      "current_text": "Ấy vậy mà ngay cả với Mamono-kun, cậu ấy vẫn định ăn nhãn cầu, đã thế lúc bị đè đầu để móc mắt, anh còn tưởng hộp sọ mình sắp vỡ nát.",
+      "proposed_text": "Ấy vậy mà ngay cả với Mamono-kun, cậu ấy vẫn định ăn nhãn cầu; hơn nữa, lúc bị cậu ấy đè đầu để móc mắt, anh còn tưởng hộp sọ mình sắp vỡ nát.",
+      "reason": "Câu ghép chuyển đột ngột từ chủ thể 'cậu ấy' sang mệnh đề khuyết chủ thể 'lúc bị đè đầu' qua từ nối khẩu ngữ 'đã thế'; tách nhịp bằng dấu chấm phẩy, dùng 'hơn nữa' đúng sắc thái '〜上' và bổ sung 'cậu ấy' để rõ tác nhân.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 18,
+      "line_approx": 115,
+      "current_text": "Vì hiểu được lời nói và hình vẽ đơn giản nên cậu ấy đã gật đầu trước lời đề nghị không được tấn công con người, nhưng chỉ cần đói bụng thì lời dặn của Mamono-kun sẽ lập tức bay khỏi đầu.",
+      "proposed_text": "Vì hiểu được lời nói và hình vẽ đơn giản nên cậu ấy đã gật đầu trước lời đề nghị đừng tấn công con người, nhưng chỉ cần đói bụng thì lời dặn của Mamono-kun sẽ bay khỏi đầu.",
+      "reason": "Cụm 'lời đề nghị không được tấn công' chỏi ngữ nghĩa giữa 'đề nghị' và 'không được' (đổi thành 'lời đề nghị đừng tấn công'), đồng thời bỏ từ đệm 'lập tức' không có trong nguyên tác ('頭から消える').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 19,
+      "line_approx": 127,
+      "current_text": "Vì cậu ấy hay đùa nghịch mạnh tay rồi thường xuyên làm vỡ tượng, đến mức lúc nào cũng phải chuẩn bị sẵn tượng dự phòng.",
+      "proposed_text": "Cậu ấy đùa nghịch mạnh tay và thường xuyên làm vỡ tượng, đến mức lúc nào cũng phải chuẩn bị sẵn tượng dự phòng.",
+      "reason": "Lỗi ghép sai cặp liên từ 'Vì ..., đến mức ...' khiến câu thiếu mệnh đề hệ quả, đồng thời lặp phó từ tần suất ('hay ... rồi thường xuyên ...') cho một từ 'たびたび'; bỏ 'Vì' và 'hay' để câu đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 20,
+      "line_approx": 153,
+      "current_text": "Nếu công bố sự tồn tại của Gazer-kun, cậu ấy sẽ bị tiêu diệt, dù anh có khẳng định thế nào rằng tuy không vô hại nhưng cậu ấy vẫn kiểm soát được.",
+      "proposed_text": "Nếu công bố sự tồn tại của Gazer-kun, cậu ấy vẫn sẽ bị tiêu diệt, dù anh có khẳng định đến mấy rằng cậu ấy tuy không vô hại nhưng vẫn nằm trong tầm kiểm soát.",
+      "reason": "Cụm 'cậu ấy vẫn kiểm soát được' dễ hiểu nhầm là Gazer-kun tự kiểm soát chứ không phải đối tượng được kiểm soát ('制御可能だ'), và 'khẳng định thế nào rằng' gượng chữ; đổi sang 'cậu ấy tuy không vô hại nhưng vẫn nằm trong tầm kiểm soát' và 'khẳng định đến mấy rằng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 21,
+      "line_approx": 155,
+      "current_text": "Trong lúc giấu kín bí mật dưới tầng hầm và bề ngoài vẫn sống như Mamono-kun thường ngày, bước ngoặt đã đến.",
+      "proposed_text": "Trong lúc anh giấu kín bí mật dưới tầng hầm và bề ngoài vẫn sống như Mamono-kun thường ngày, bước ngoặt đã đến.",
+      "reason": "Mệnh đề mở đầu 'Trong lúc giấu kín...' bị khuyết chủ ngữ khi mệnh đề chính có chủ ngữ khác là 'bước ngoặt'; bổ sung đại từ 'anh' để rõ chủ thể hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    },
+    {
+      "id": 22,
+      "line_approx": 185,
+      "current_text": "Tiếp đó, cậu ấy dùng bảy chiếc xúc tu ôm lấy Mamono-kun đang nghi hoặc bằng một cái ôm dịu dàng đầy yêu thương, rồi phát ra tiếng gầm dựng tóc gáy, phá tan trần tầng hầm và trốn thoát trong chớp mắt.",
+      "proposed_text": "Tiếp đó, cậu ấy dùng bảy chiếc xúc tu trao cho Mamono-kun đang nghi hoặc một cái ôm dịu dàng đầy yêu thương, rồi phát ra tiếng gầm dựng tóc gáy, phá tan trần tầng hầm và trốn thoát trong chớp mắt.",
+      "reason": "Sửa lỗi lặp từ 'ôm lấy ... bằng một cái ôm ...' do dịch sát cụm '抱擁をする' thành 'trao cho ... một cái ôm ...' cho gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7"
+    },
+    {
+      "id": 23,
+      "line_approx": 213,
+      "current_text": "Hai anh em đánh thức con ma vật hổ đang nằm chảy dãi có vẻ như mơ đẹp ngoài sân Kappa House, vội vàng thắng yên, rồi cùng cưỡi lên lưng nó chạy gấp tới Okutama nơi 0933 đang ở.",
+      "proposed_text": "Hai anh em đánh thức con ma vật hổ đang nằm chảy dãi và có vẻ như đang mơ đẹp ngoài sân Kappa House, vội vàng thắng yên, rồi cùng cưỡi lên lưng nó tức tốc tới Okutama, nơi 0933 đang ở.",
+      "reason": "Cụm 'chảy dãi có vẻ như mơ đẹp' thiếu từ nối và thiếu động từ 'đang', 'cưỡi lên lưng nó chạy gấp' lệch trường nghĩa động tác cưỡi thú, và thiếu dấu phẩy tách mệnh đề quan hệ 'nơi 0933 đang ở'; bổ sung 'và ... đang', đổi 'chạy gấp' thành 'tức tốc' và thêm dấu phẩy.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1"
+    }
+  ]
+}

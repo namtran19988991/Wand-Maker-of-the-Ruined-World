@@ -1,0 +1,104 @@
+{
+  "chapter": 105,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [40, 58, 156],
+      "guardrail": "Tách hoặc phân nhịp rõ các câu ghép nhiều vế thể te dài trên 50 ký tự; giữ nguyên 1 câu khi các vế liệt kê song song đã rõ mạch (như dòng 156)."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [20, 170, 272],
+      "guardrail": "Đóng rõ cặp dấu phẩy hoặc đưa danh từ chính lên trước khi định ngữ dài kẹp trước danh từ; tránh nối trơn làm nhầm chủ thể hay vị ngữ."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [22, 110, 126],
+      "guardrail": "Giữ nhịp ngắn cụt dứt khoát cho các câu danh từ trơ và phán xét mạnh; không bôi thành câu chủ-vị dài dòng."
+    },
+    {
+      "code": "1.9",
+      "sample_lines": [52, 112, 182],
+      "guardrail": "Đưa khung nhận định/học thuyết/suy đoán lên đầu câu dài để khóa nghĩa sớm; giữ nguyên vị trí nếu câu ngắn đã rõ."
+    },
+    {
+      "code": "2.3",
+      "sample_lines": [56, 208, 272],
+      "guardrail": "Không tự chêm 'vốn' vào mệnh đề định ngữ trần thuật; chỉ giữ ngoại lệ ở dòng 78 nơi nguyên tác thực sự có 元々."
+    },
+    {
+      "code": "2.6",
+      "sample_lines": [10, 42, 190],
+      "guardrail": "Giữ giọng tường thuật ngôi thứ ba trung tính xuyên suốt chương kể cả khi nhắc đến tâm trạng nhân vật; bỏ các đuôi khẩu ngữ như 'lắm', 'thôi', 'đấy'."
+    },
+    {
+      "code": "3.2",
+      "sample_lines": [18, 88, 210],
+      "guardrail": "Đặt từ vay mượn và cụm ẩn dụ (エンターテイメント, ハートフル, パニック, パイプ) vào ngữ cảnh cả câu để chọn từ khớp trường nghĩa."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [8, 228, 252],
+      "guardrail": "Khớp tầng từ vựng từng cụm giữa đoạn giải thích học thuật và nét hài đời thường; không để khẩu ngữ lan sang câu trần thuật trung tính."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [138, 212, 228],
+      "guardrail": "Quy gọn các cụm chồng lớp đặc thù Nhật (そもそもハナから, 驚天動地...) cho trực diện nhưng không lược chi tiết hay lối chơi chữ có chủ ý (như dòng 20)."
+    },
+    {
+      "code": "3.9",
+      "sample_lines": [46, 218, 222],
+      "guardrail": "Chuyển quán ngữ Nhật cố định (丸く収める, 枚挙に暇がない, 大手を振って日の下に出す...) sang cách nói thuần Việt phổ thông, không nâng thành Hán-Việt 4 chữ hoa mỹ."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 20,
+      "jp_sentence": "「兄弟そろってすごいね！」という、兄の功績を前提とした誉め言葉になっていない誉め言葉がどれほど弟を傷付けたか！",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Câu \"Cả hai anh em đều giỏi quá!\", một lời khen không ra lời khen khi lấy thành tích của người anh làm tiền đề, đã làm em trai tổn thương đến mức nào!",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đóng cặp dấu phẩy rõ ràng cho định ngữ dài, giữ lối chơi chữ mỉa mai và tránh các bẫy 'công trạng', 'chẳng', 'dã man', 'thật... biết bao'."
+    },
+    {
+      "jp_start_line": 58,
+      "jp_sentence": "口だけで呼吸しても臭いが分かるような腐乱臭に耐え卵を救出し、死体から採取した被膜で傷ついた卵の応急処置をしたマモノくんは、海鳥に群がられながらなんとか海岸から離脱した。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Mamono-kun chịu đựng thứ mùi thối rữa đến mức dù chỉ thở bằng miệng vẫn cảm nhận được để cứu quả trứng, rồi dùng lớp màng lấy từ cái xác sơ cứu cho quả trứng bị thương. Sau đó, anh chật vật rời khỏi bờ biển trong lúc bị chim biển bu quanh.",
+      "reference": "expression-guide.md Mục 1.1, 1.2",
+      "note": "Đưa chủ ngữ lên đầu và tách đôi câu tại ranh giới sơ cứu → rời bờ biển để tránh định ngữ dài kẹp trước chủ ngữ."
+    },
+    {
+      "jp_start_line": 156,
+      "jp_sentence": "甲２～３類ですら、煩雑な手続きを踏み、国の許可を個別に取り、念入りに点検を繰り返した専用設備を用意し、複数人の専門家による万全な体制を構築しなければならないのだ。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Ngay cả với ma vật hạng Giáp 2 đến 3, người nuôi cũng phải trải qua các thủ tục rườm rà, xin giấy phép riêng từ nhà nước, chuẩn bị cơ sở chuyên dụng đã được kiểm tra kỹ lưỡng nhiều lần và xây dựng hệ thống quản lý chặt chẽ gồm nhiều chuyên gia.",
+      "note": "Giữ nhịp liệt kê 4 điều kiện trong 1 câu, đổi '～' thành 'đến' và giữ giọng tường thuật trung tính."
+    },
+    {
+      "jp_start_line": 198,
+      "jp_sentence": "存在を公表すれば、いくらゲイザーくんは無害ではないが制御可能だと主張したところで駆除されてしまうだろう。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nếu công bố sự tồn tại của Gazer-kun, cậu ấy sẽ bị tiêu diệt, dù anh có khẳng định thế nào rằng tuy không vô hại nhưng cậu ấy vẫn kiểm soát được.",
+      "reference": "expression-guide.md Mục 1.8, 2.4",
+      "note": "Đẩy vế nhượng bộ kẹp giữa ra sau kết quả chính để làm sáng mệnh đề phủ định kép và tránh khẩu ngữ hóa câu điều kiện."
+    },
+    {
+      "jp_start_line": 212,
+      "jp_sentence": "青の魔女が一時帰郷ではなく二ヵ月も東京に留まっていて、職人的感性を持つ大利が青の魔女の領地青梅市沿いの多摩川にいる……これで関係性を疑うなという方が無理がある。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Lam Phù Thủy không phải chỉ về quê tạm thời mà đã ở lại Tokyo suốt hai tháng, còn Oori, người mang cảm quan của một người thợ, lại xuất hiện bên sông Tama đoạn chảy dọc thành phố Ome thuộc lãnh địa của Lam Phù Thủy... Thế này mà bảo không nghi ngờ mối quan hệ giữa họ mới là vô lý.",
+      "reference": "expression-guide.md Mục 1.2, 3.7",
+      "note": "Giữ nhịp hai vế nền + '...' + câu chốt, đóng phẩy định ngữ, đổi '……' thành '...' và ưu tiên tiền lệ 'thành phố Ome'."
+    },
+    {
+      "jp_start_line": 272,
+      "jp_sentence": "頼れる弟、宮部邦秋はかつてマモノくんの婚約解消の際に起きた修羅場を颯爽と解決した時のような、頼もしい目でテキパキと言った。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Miyabe Kuniaki, cậu em trai đáng tin cậy, nói rành rọt với ánh mắt vững vàng giống hệt lúc cậu giải quyết gọn ghẽ vụ hỗn loạn khi Mamono-kun hủy hôn trước đây.",
+      "reference": "expression-guide.md Mục 1.2, 2.3",
+      "note": "Chuyển định ngữ dài ra sau cụm hành động chính, tránh 'vốn' và tránh bẫy cổ trang 'gió tanh mưa máu' cho 修羅場."
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "chapter": "105",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "105　マモノくんは僕が守る",
+      "vi_text": "# Chương 105: Tôi sẽ bảo vệ Mamono-kun"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "よく勘違いされる事だが、マモノくんは魔物至上主義者では無い。\n\nなにしろ自身が魔人であるし、親と弟は人間である。\n\nマモノくんにはたくさんの人間の友人がいる。学会で研究発表をするし、他の学者と意見交換をする。漏らしそうなのに公衆トイレに列ができていれば蒼褪めるし、流行の映画を観に行ったりもする。\n\nそういう一般人と同じ感性を持った上で、魔物が一番好きなのだ。\n\nだからこそマモノくんは「マモノ野郎」と蔑まれたりはせず、親しみを込めて「マモノくん」と呼ばれているのである。",
+      "vi_text": "Đây là chuyện thường bị hiểu nhầm, nhưng Mamono-kun không phải người theo chủ nghĩa ma vật tối thượng.\n\nDù sao thì bản thân anh cũng là ma nhân, còn cha mẹ và em trai đều là con người.\n\nMamono-kun có rất nhiều bạn là con người. Anh thuyết trình nghiên cứu tại các hội thảo học thuật, trao đổi ý kiến với các học giả khác. Khi sắp không nhịn được mà thấy nhà vệ sinh công cộng xếp hàng dài, anh cũng tái mặt, và thỉnh thoảng anh còn đi xem phim đang thịnh hành.\n\nAnh có cùng cảm quan như bao người bình thường, và trên hết, anh thích ma vật nhất.\n\nChính vì vậy, Mamono-kun không bị miệt thị là \"thằng Mamono\", mà được gọi bằng cái tên đầy thân mật là \"Mamono-kun\"."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "マモノくんの弟もまた魔物が好きだったが、自分のせいで弟の人生を歪めてしまった事は常々気にかかっていた。\n\n弟は常にマモノくんと比較され生きざるを得なかった。弟はどれほど努力しても「兄との比較に負けずに頑張った」というレッテルを貼られ、感動エンターテイメントとして消費された。\n\n「兄弟そろってすごいね！」という、兄の功績を前提とした誉め言葉になっていない誉め言葉がどれほど弟を傷付けたか！\n\n兄と比較し苦しめ、苦しい努力を強いておきながら、苦しみを乗り越えると美談扱い。最悪だった。多くの人々は自らの暴力に無自覚で、自らにとって心地よい物しか見ようとしない。\n\nしかし、世の中はそんな物である。",
+      "vi_text": "Em trai của Mamono-kun cũng thích ma vật, nhưng anh vẫn luôn bận lòng về việc vì mình mà cuộc đời em trai bị méo mó.\n\nEm trai anh luôn buộc phải sống trong sự so sánh với Mamono-kun. Dù cậu có nỗ lực đến đâu cũng bị gắn mác \"không chịu thua trước sự so sánh với anh trai mà vẫn cố gắng\", rồi bị tiêu thụ như một nội dung giải trí cảm động.\n\nCâu \"Cả hai anh em đều giỏi quá!\", một lời khen không ra lời khen khi lấy thành tích của người anh làm tiền đề, đã làm em trai tổn thương đến mức nào!\n\nHọ so sánh cậu với người anh để làm cậu khổ sở, ép cậu phải nỗ lực trong đau khổ, vậy mà khi cậu vượt qua nỗi khổ đó lại tung hô thành giai thoại đẹp. Thật tồi tệ. Phần đông mọi người đều không nhận ra sự bạo lực của chính mình, và chỉ chịu nhìn những gì khiến bản thân thấy dễ chịu.\n\nThế nhưng, xã hội này là như vậy."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "マモノくんに世の中を変える力は無い。\n\nせめて手の届く範囲だけでもと考え、マモノくんは親や親戚に声をかけ、己も顧みて、弟にとって家が安らげる場所であれるよう腐心した。\n\n安全な巣を持たず、ストレスを受ける魔物は早死にする。\n\nマモノくんは弟が心配だった。\n\nしかし弟は大変な努力家で、苦しみ悩み、時に立ち止まりながらも着実に歩みを進め、大学卒業後はマモノくんのようなフリーランスではなく安定した外資系大企業に就職を決めた。",
+      "vi_text": "Mamono-kun không có sức mạnh để thay đổi xã hội.\n\nNghĩ rằng ít nhất trong phạm vi mình có thể với tới, Mamono-kun đã trao đổi với cha mẹ cùng họ hàng, tự nhìn lại bản thân và dốc lòng sao cho ngôi nhà có thể trở thành nơi bình yên cho em trai.\n\nLoài ma vật không có tổ an toàn và phải chịu căng thẳng sẽ chết sớm.\n\nMamono-kun lo lắng cho em trai.\n\nThế nhưng em trai anh là một người rất nỗ lực. Dù đau khổ, trăn trở và đôi lúc dừng bước, cậu vẫn từng bước vững vàng tiến lên. Sau khi tốt nghiệp đại học, cậu không làm tự do như Mamono-kun mà vào làm ở một công ty lớn có vốn nước ngoài ổn định."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "弟は強い。マモノくんは安心した。\n\n自由奔放に生きる自分より、プレッシャーに晒されながら立派な道を歩んでいる弟の方がずっと素晴らしい。\n\n二度の婚活失敗で起きた問題を弟の仲裁で丸く収めてもらってからは、兄として情けなくなったぐらいだった。頼れる兄でいたつもりだったが、いつの間にか弟の方が頼れる存在になっていた。\n\nマモノくんがその卵を手に入れたのは、婚約解消による傷心旅行をしていた時の事だった。\n\n「魔物と私、どっちが大事なの？」という言葉に即答できなかったのは己の責である、とマモノくんは考える。恐らくそれが最後の一押しとなって婚約を解消されたというのに、傷心旅行でやる事は僻地の魔物調査だ。つくづく、マモノくんは魔物好きだった。",
+      "vi_text": "Em trai anh là người mạnh mẽ. Mamono-kun thấy yên tâm.\n\nSo với bản thân sống phóng khoáng tự do, người em trai chịu nhiều áp lực mà vẫn bước đi trên con đường đàng hoàng còn tuyệt vời hơn nhiều.\n\nTừ sau khi hai lần tìm bạn đời thất bại gây ra rắc rối và đều phải nhờ em trai đứng ra hòa giải cho êm xuôi, với tư cách người anh, anh còn thấy mình thật kém cỏi. Anh vẫn tưởng mình là người anh đáng tin cậy, nhưng không biết từ lúc nào, em trai lại trở thành người đáng tin cậy hơn.\n\nMamono-kun có được quả trứng đó trong chuyến du lịch giải sầu sau khi hủy hôn.\n\nMamono-kun tự nhận việc không thể trả lời ngay câu hỏi \"Ma vật với em, bên nào quan trọng hơn?\" là lỗi của mình. Vậy mà dù có lẽ đó chính là giọt nước tràn ly dẫn đến chuyện hủy hôn, việc anh làm trong chuyến du lịch giải sầu vẫn là khảo sát ma vật ở vùng hẻo lánh. Quả thật, Mamono-kun rất thích ma vật."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "フィールドワークを中心に活動するマモノくんの優れた観察眼は、海岸に流れ着いた鯨の腐乱死体から卵を見つけ出した。白いブヨブヨとした卵は海鳥につつかれ今にも破れて内容物がこぼれ出そうになっていた。\n\n口だけで呼吸しても臭いが分かるような腐乱臭に耐え卵を救出し、死体から採取した被膜で傷ついた卵の応急処置をしたマモノくんは、海鳥に群がられながらなんとか海岸から離脱した。\n\n自宅に持ち帰った卵は、謎に満ちていた。サイズはサッカーボール大。不快な悪臭を放ち、ブヨブヨしていて、表面はじっとり濡れ生暖かかった。\n\n鯨の死体に産み付けられた卵だろうか？　それとも鯨の胎児が魔物へ変異したものだろうか？　あるいは鯨に寄生していた生物の変異体だろうか？\n\n魔物の変異に関してはまだまだ分かっていない事が多い。初めて見る卵に、マモノくんは大いに興味をそそられた。新種の魔物か。卵未発見の既知の魔物か。",
+      "vi_text": "Đôi mắt quan sát sắc bén của Mamono-kun, người hoạt động chủ yếu bằng nghiên cứu thực địa, đã tìm thấy một quả trứng từ xác cá voi đang phân hủy trôi dạt vào bờ biển. Quả trứng màu trắng mềm nhũn ấy đang bị chim biển mổ, chỉ chực vỡ ra làm phần bên trong trào ra ngoài.\n\nMamono-kun chịu đựng thứ mùi thối rữa đến mức dù chỉ thở bằng miệng vẫn cảm nhận được để cứu quả trứng, rồi dùng lớp màng lấy từ cái xác sơ cứu cho quả trứng bị thương. Sau đó, anh chật vật rời khỏi bờ biển trong lúc bị chim biển bu quanh.\n\nQuả trứng anh mang về nhà chứa đầy bí ẩn. Kích cỡ to bằng quả bóng đá. Nó tỏa ra mùi hôi khó chịu, mềm nhũn, bề mặt ẩm ướt và âm ấm.\n\nLiệu đây là trứng được đẻ vào xác cá voi? Hay là bào thai cá voi đã biến dị thành ma vật? Hay là biến thể của một sinh vật ký sinh trên cá voi?\n\nVề quá trình biến dị của ma vật, vẫn còn rất nhiều điều chưa được biết rõ. Trước quả trứng lần đầu trông thấy, Mamono-kun vô cùng hứng thú. Là ma vật loài mới? Hay là ma vật đã biết nhưng chưa từng phát hiện trứng?"
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "マモノくんは警戒しつつ、慎重かつ大切に卵を扱った。\n\nまず行ったのは、卵を地下で厳重に管理する事だ。\n\n魔物の中には孵化直後に手近な大型生物の皮膚を食い破り体内に寄生するような者もいる。ブヨブヨの卵がその手の物であったとしても、被害を己一人に納めるよう、マモノくんは万全の警戒を敷いた。\n\nその上で、卵が無事孵化するよう環境を整えた。\n\n元々あった場所を再現するよう腐肉で覆ってやり、こまめに海水で表面を湿らせてやり、時々卵の位置を変えたりもした。地下室の採光窓の光が当たるようにして、温度や時間にも気を配った。",
+      "vi_text": "Mamono-kun vừa cảnh giác, vừa hết sức cẩn thận và nâng niu quả trứng.\n\nViệc đầu tiên anh làm là quản lý nghiêm ngặt quả trứng dưới tầng hầm.\n\nTrong số các loài ma vật có những loài vừa nở ra đã cắn xuyên da sinh vật lớn ở gần nhất để ký sinh vào bên trong cơ thể. Dù quả trứng mềm nhũn này thuộc loại đó đi nữa, Mamono-kun vẫn bố trí phòng bị chu toàn để giới hạn thiệt hại trong phạm vi một mình anh.\n\nCùng với đó, anh chuẩn bị môi trường để quả trứng nở ra an toàn.\n\nAnh phủ thịt thối lên để tái hiện lại môi trường vốn có của nó, thường xuyên làm ẩm bề mặt bằng nước biển, và thỉnh thoảng còn thay đổi vị trí quả trứng. Anh chỉnh sao cho ánh sáng từ cửa sổ lấy sáng của tầng hầm chiếu vào được, đồng thời chú ý đến cả nhiệt độ lẫn thời gian."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "卵は二ヵ月で孵化し、元気な魔物が生まれた。\n\n大きな眼球がそのまま体になった魔物はイビルアイ種の未確認種と思われる。\n\n眼球の体からは七本の触手が生え、その触手の先端に小さな目玉をくっつけている。\n\nマモノくんは魔物に「睨み屋ゲイザー」と名付け、新種の魔物とのハートフルな交流が始まった。\n\nゲイザーくんは卵から孵った鳥が初めて目にした動く物を親だと思うように、刷り込みによってマモノくんを親だと思ったようだった。ふよふよと宙に浮かぶゲイザーくんは、マモノくんに大変よく懐いた。",
+      "vi_text": "Sau hai tháng, quả trứng nở và một con ma vật khỏe mạnh chào đời.\n\nCon ma vật có cơ thể là nguyên một nhãn cầu lớn này có vẻ là một phân loài chưa được ghi nhận của giống Evil Eye.\n\nTừ cơ thể nhãn cầu mọc ra bảy chiếc xúc tu, và ở đầu mỗi xúc tu đều gắn một con mắt nhỏ.\n\nMamono-kun đặt tên cho con ma vật là \"Gazer\", và cuộc giao lưu ấm áp với loài ma vật mới bắt đầu.\n\nGiống như chim non vừa nở coi vật chuyển động đầu tiên nhìn thấy là cha mẹ, Gazer-kun dường như đã xem Mamono-kun là cha mẹ mình nhờ hiện tượng in dấu. Trôi lơ lửng giữa không trung, Gazer-kun vô cùng quấn quýt Mamono-kun."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "ゲイザーくんの好物は他の生物の目玉で、マモノくんの手から魚や昆虫、餌用に繁殖飼育している鼠魔物の目玉を喜んで食べた。\n\n夜更かしして目を充血させた時に目薬を差してやると、大喜びして触手を絡ませしばらく離れようとせず、時には餌の目玉のおすそ分けをしてくれた。不気味な空飛ぶ巨大な目玉怪物は、マモノくんにとっては人懐っこい可愛い魔物だった。\n\nマモノくんは、この愛らしい魔物の存在を誰にも伝えず、地下で秘密裡に育てた。\n\n理由は二つ。\n\n甲類魔物の特徴を持っていた事と、殺人の恐れがあった事だ。",
+      "vi_text": "Món khoái khẩu của Gazer-kun là nhãn cầu của sinh vật khác, nên cậu ấy rất vui vẻ ăn mắt cá, côn trùng hay ma vật chuột được nuôi nhân giống làm thức ăn từ tay Mamono-kun.\n\nNhững lúc thức khuya làm mắt đỏ ngầu mà được nhỏ thuốc nhỏ mắt, cậu ấy mừng rỡ quấn xúc tu lấy anh hồi lâu không chịu rời, đôi khi còn chia phần nhãn cầu thức ăn của mình cho anh. Với Mamono-kun, con quái vật nhãn cầu khổng lồ biết bay rợn người ấy lại là một ma vật dễ thương và quấn người.\n\nMamono-kun không nói cho ai biết về sự tồn tại của con ma vật đáng yêu này mà bí mật nuôi dưỡng cậu ấy dưới tầng hầm.\n\nCó hai lý do.\n\nCậu ấy mang đặc điểm của ma vật hạng Giáp, và có nguy cơ giết người."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "ゲイザーくんは孵化直後から強大な魔力を示した。魔力計測器が無いため正確には分からないが、目算で3000Kを超えているように思われた。\n\n生まれながらにして超越者に迫る魔力量。脅威度に換算すれば甲３類である。\n\nしかも日に日に魔力量は右肩上がりに増えていき、成長曲線からの予測として、遠からず30,000Kを超えるだろうと考えられた。\n\n加えて、ゲイザーくんは複数の魔法を操る。\n\nまず常に浮遊しているので、重力か斥力、浮遊系の魔法を常時発動しているのは間違いない。",
+      "vi_text": "Ngay từ lúc mới nở, Gazer-kun đã bộc lộ lượng ma lực hùng mạnh. Vì không có máy đo ma lực nên không biết chính xác, nhưng ước chừng có vẻ đã vượt quá 3000K.\n\nLượng ma lực bẩm sinh đã tiệm cận người siêu việt. Quy đổi theo mức độ uy hiếp thì tương đương hạng Giáp 3.\n\nHơn nữa, lượng ma lực còn tăng đều đặn qua từng ngày, và theo dự đoán từ đường cong tăng trưởng, không lâu nữa nó sẽ vượt quá 30,000K.\n\nThêm vào đó, Gazer-kun còn sử dụng được nhiều loại ma pháp.\n\nTrước hết, vì cậu ấy luôn lơ lửng nên chắc chắn đang kích hoạt thường trực một loại ma pháp hệ trọng lực, lực đẩy hoặc bay lượn."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "胴体であり頭部でもある体の巨大な眼球は、石化魔法を発動できた。ゲイザーくんの瞳孔はグレムリンになっており、鳴き声と共に発される強力な石化光線は生餌の鼠を容易く石像に変えた。\n\nまた、七本の触手の先端についている目玉はそれぞれ能力が違い、圧力光線、恐慌付与、透視、遠視の四種類の効果が確認できている。残り三本は不明である。\n\n莫大な魔力。\n\n複数の生得的魔法。\n\nマモノくんとオセロ遊びができるほどの高い知能。",
+      "vi_text": "Nhãn cầu khổng lồ vừa là thân vừa là đầu ấy có thể kích hoạt ma pháp hóa đá. Đồng tử của Gazer-kun là Gremlin, và tia sáng hóa đá mạnh mẽ phát ra cùng tiếng kêu dễ dàng biến những con chuột làm mồi sống thành tượng đá.\n\nNgoài ra, những con mắt ở đầu bảy chiếc xúc tu đều có năng lực khác nhau; hiện đã xác nhận được bốn hiệu ứng là tia áp lực, gây hoảng loạn, thấu thị và viễn thị. Ba chiếc còn lại vẫn chưa rõ.\n\nLượng ma lực khổng lồ.\n\nNhiều loại ma pháp bẩm sinh.\n\nTrí thông minh cao đến mức có thể chơi cờ Othello với Mamono-kun."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "マモノくんは己が甲１類魔物を育てているという事実にすぐ気づいた。\n\n地球に魔物と魔法がもたらされ90年近く。人類は、未だ甲１類魔物を手懐けた前例を持たない。\n\nグレムリン埋め込みすら無しで、となれば驚天動地の奇跡と言っても過言ではない。\n\nマモノくんのゲイザーは魔獣学の新境地となり得る貴重な存在だったが、同時に危険でもあった。\n\nゲイザーくんはたびたび地下室で居眠りするマモノくんの目玉を抉り取り、食べてしまった。何度も身振り手振りや泣き真似によって教え諭すとやらないようになったが、危険極まりない。",
+      "vi_text": "Mamono-kun lập tức nhận ra sự thật rằng mình đang nuôi dưỡng một con ma vật hạng Giáp 1.\n\nGần 90 năm kể từ khi ma vật và ma pháp xuất hiện trên Trái Đất. Nhân loại vẫn chưa có tiền lệ thuần hóa được ma vật hạng Giáp 1.\n\nLại còn không hề cấy ghép Gremlin nữa, thì không quá lời khi gọi đó là một kỳ tích chấn động.\n\nGazer của Mamono-kun là một tồn tại quý giá có thể mở ra chân trời mới cho ngành ma thú học, nhưng đồng thời cũng rất nguy hiểm.\n\nGazer-kun nhiều lần móc mắt của Mamono-kun lúc anh ngủ gật dưới tầng hầm rồi ăn mất. Sau nhiều lần anh ra hiệu bằng tay chân lẫn giả vờ khóc để dạy bảo thì cậu ấy đã không làm vậy nữa, nhưng chuyện đó cực kỳ nguy hiểm."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "ゲイザーくんはマモノくんに対し明らかに特別優しく丁寧に接している。そんなマモノくんが相手でさえ目玉を喰らおうとする上、目玉を抉るために頭を抑えつけられる時には頭蓋骨が砕けるかと思った。懐いていない相手であれば、頭部を砕いてから目玉を引きずり出すのだろう。\n\nゲイザーくんを空腹にしてはいけない。簡単な言葉や絵を理解するため、人を襲わないよう、というお願いに頷いてはくれたが、腹を空かせればマモノくんの頼みは頭から消える。\n\n彼は世に出せる魔物では無かった。\n\n甲１類魔物の飼育はいかなる状況においても禁止されている。\n\n甲２～３類ですら、煩雑な手続きを踏み、国の許可を個別に取り、念入りに点検を繰り返した専用設備を用意し、複数人の専門家による万全な体制を構築しなければならないのだ。人食い甲１類の個人飼育など到底許されない。",
+      "vi_text": "Rõ ràng Gazer-kun đối xử với Mamono-kun đặc biệt dịu dàng và cẩn thận. Ấy vậy mà ngay cả với Mamono-kun, cậu ấy vẫn định ăn nhãn cầu, đã thế lúc bị đè đầu để móc mắt, anh còn tưởng hộp sọ mình sắp vỡ nát. Nếu là người không thân thiết, có lẽ cậu ấy sẽ nghiền nát đầu trước rồi mới lôi nhãn cầu ra.\n\nKhông được để Gazer-kun bị đói. Vì hiểu được lời nói và hình vẽ đơn giản nên cậu ấy đã gật đầu trước lời đề nghị không được tấn công con người, nhưng chỉ cần đói bụng thì lời dặn của Mamono-kun sẽ lập tức bay khỏi đầu.\n\nCậu ấy không phải loài ma vật có thể đưa ra ngoài xã hội.\n\nViệc nuôi dưỡng ma vật hạng Giáp 1 bị cấm trong mọi trường hợp.\n\nNgay cả với ma vật hạng Giáp 2 đến 3, người nuôi cũng phải trải qua các thủ tục rườm rà, xin giấy phép riêng từ nhà nước, chuẩn bị cơ sở chuyên dụng đã được kiểm tra kỹ lưỡng nhiều lần và xây dựng hệ thống quản lý chặt chẽ gồm nhiều chuyên gia. Chuyện cá nhân tự nuôi một con ma vật hạng Giáp 1 ăn thịt người tuyệt đối không được phép."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "ゲイザーくんは幸い巨体になる種族ではなく、全長2m強で成長を止めた。\n\n外の空気を欲しがりもしなかったので、暗い地下室で大人しく育った。\n\n特に目玉の魔女の石像を与えてからは、熱心に石像に構うようになった。激しくじゃれつきたびたび壊してしまうため、予備の用意が欠かせないぐらいだ。\n\nゲイザーくんが目玉の魔女に興味を示したのは、偶然地下室に持ち込んだ新聞に、没後30年の目玉の魔女の肖像画が描かれていた事が切っ掛けだった。\n\n新聞を見たゲイザーくんは特異な反応を示し興奮した。１つの主眼と７つの副眼を全て使って肖像を凝視するゲイザーくんのために、マモノくんは目玉の魔女の1/1スケール石像を作ってプレゼントした。",
+      "vi_text": "May mắn là Gazer-kun không thuộc chủng loài có thân hình khổng lồ, nên đã ngừng lớn ở chiều dài hơn 2m một chút.\n\nCậu ấy cũng không đòi hít thở không khí bên ngoài, nên lớn lên ngoan ngoãn trong tầng hầm tối.\n\nĐặc biệt là từ khi được tặng tượng đá Mục Ngọc Phù Thủy, cậu ấy bắt đầu rất say mê quấn lấy bức tượng. Vì cậu ấy hay đùa nghịch mạnh tay rồi thường xuyên làm vỡ tượng, đến mức lúc nào cũng phải chuẩn bị sẵn tượng dự phòng.\n\nNguyên cớ khiến Gazer-kun tỏ ra hứng thú với Mục Ngọc Phù Thủy là do trong tờ báo anh tình cờ mang xuống tầng hầm có vẽ chân dung Mục Ngọc Phù Thủy, người đã qua đời được 30 năm.\n\nNhìn thấy tờ báo, Gazer-kun bộc lộ phản ứng khác thường rồi trở nên phấn khích. Thấy Gazer-kun dùng toàn bộ 1 mắt chính và 7 mắt phụ nhìn chằm chằm bức chân dung, Mamono-kun đã làm một bức tượng đá Mục Ngọc Phù Thủy tỷ lệ 1/1 để tặng cậu ấy."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "ゲイザーくんは大層感激したらしく、全ての目を使った熱烈な瞬きで好意と感謝を示してくれた。\n\nマモノくんの推測によると、ゲイザーくんは目玉の魔女の同族だ。\n\n食性が同じだし、能力が似通っているし、反応も特異的だ。\n\n恐らく、オスとメスの関係なのだろう。\n\nオスとメスで姿が違う生き物は魔物では珍しくない。フェニックスが代表例として有名であり、ケンタウロス・アマリとケンタウロスも同種の雌雄差なのではないかという学説がある。",
+      "vi_text": "Có vẻ Gazer-kun vô cùng cảm động, cậu ấy dùng tất cả các con mắt chớp liên hồi đầy nhiệt tình để bày tỏ thiện cảm và lòng biết ơn.\n\nTheo suy đoán của Mamono-kun, Gazer-kun là đồng tộc với Mục Ngọc Phù Thủy.\n\nTập tính ăn uống giống nhau, năng lực tương đồng, và phản ứng cũng mang tính đặc thù.\n\nCó lẽ đó là quan hệ giữa con đực và con cái.\n\nSinh vật có hình dáng khác nhau giữa con đực và con cái không hề hiếm gặp ở loài ma vật. Phoenix là ví dụ điển hình nổi tiếng, và cũng có học thuyết cho rằng Centaur Amari và Centaur chỉ là sự khác biệt giới tính trong cùng một loài."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "推測が正しいなら、いずれゲイザーくんの嫁探しをしてやらなければなるまい。\n\n目玉の魔女の空き枠として変異した魔女は未だ発見されていない。発見されているが秘匿されている可能性もある。\n\nだが、ゲイザーくんも世界に一匹だけでは寂しいだろう。一生地下に閉じ込め暮らさせるわけにはいかない。いつか同族に引き合わせてやりたかった。\n\n甲１類魔物は素晴らしい生き物であり、賢く、友好関係さえ築ければ友とすら呼べる。\n\nしかしマモノくんが友と思っていても、世論はそう思わない。",
+      "vi_text": "Nếu suy đoán này đúng, sớm muộn gì anh cũng phải tìm vợ cho Gazer-kun.\n\nPhù thủy biến dị để lấp vào vị trí trống của Mục Ngọc Phù Thủy đến nay vẫn chưa được phát hiện. Cũng có khả năng đã được phát hiện nhưng bị giấu kín.\n\nNhưng chỉ có một mình trên thế giới này, hẳn Gazer-kun cũng sẽ cô đơn. Anh không thể nhốt cậu ấy sống cả đời dưới tầng hầm được. Một ngày nào đó, anh muốn cho cậu ấy gặp gỡ đồng tộc.\n\nMa vật hạng Giáp 1 là những sinh vật tuyệt vời, thông minh, và chỉ cần xây dựng được quan hệ hữu hảo thì thậm chí có thể gọi là bạn.\n\nThế nhưng dù Mamono-kun xem cậu ấy là bạn, dư luận lại không nghĩ vậy."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "存在を公表すれば、いくらゲイザーくんは無害ではないが制御可能だと主張したところで駆除されてしまうだろう。嫁探しなど夢のまた夢である。\n\n地下室に秘密を隠しながら、表向きはいつものマモノくんとして過ごしているうちに、転機が訪れた。\n\n多摩川で遭遇した変人、大利は高確率で伝説の魔法杖職人0933その人だった。\n\n大利の護衛をしていた蜘蛛の魔女は、青の魔女と関係が深い。\n\nその青の魔女は、ゾンビパニックによる0933死亡直後から蘇生魔法探求の旅に出ている。",
+      "vi_text": "Nếu công bố sự tồn tại của Gazer-kun, cậu ấy sẽ bị tiêu diệt, dù anh có khẳng định thế nào rằng tuy không vô hại nhưng cậu ấy vẫn kiểm soát được. Chuyện tìm vợ chỉ là giấc mơ xa vời.\n\nTrong lúc giấu kín bí mật dưới tầng hầm và bề ngoài vẫn sống như Mamono-kun thường ngày, bước ngoặt đã đến.\n\nNgười lập dị mà anh tình cờ gặp bên sông Tama, Oori, rất có khả năng chính là thợ rèn trượng phép huyền thoại 0933.\n\nTri Chu Phù Thủy, người đi theo bảo vệ Oori, có mối quan hệ sâu sắc với Lam Phù Thủy.\n\nVà chính Lam Phù Thủy đó đã lên đường tìm kiếm ma pháp hồi sinh ngay sau khi 0933 qua đời trong cuộc khủng hoảng zombie."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "青の魔女が一時帰郷ではなく二ヵ月も東京に留まっていて、職人的感性を持つ大利が青の魔女の領地青梅市沿いの多摩川にいる……これで関係性を疑うなという方が無理がある。\n\n本人が口を滑らせた事もあり、マモノくんは大利が0933だとほとんど確信した。\n\n青の魔女はグレムリン災害直後から生きる古魔女であり、その強烈な伝説的逸話は枚挙に暇がない。各国要人に太いパイプも持っている。\n\n大利は好ましい性格をしていたし、満腹のゲイザーくんが相手であれば友好関係を築けるだろうという感触がある。\n\n大利を通じて青の魔女に繋ぎを取れれば、成長し一人前の甲１類となったゲイザーくんの即刻処分を回避し、大手を振って日の下に出してやれる。",
+      "vi_text": "Lam Phù Thủy không phải chỉ về quê tạm thời mà đã ở lại Tokyo suốt hai tháng, còn Oori, người mang cảm quan của một người thợ, lại xuất hiện bên sông Tama đoạn chảy dọc thành phố Ome thuộc lãnh địa của Lam Phù Thủy... Thế này mà bảo không nghi ngờ mối quan hệ giữa họ mới là vô lý.\n\nCộng thêm việc chính đối phương cũng từng lỡ miệng, Mamono-kun gần như chắc chắn Oori chính là 0933.\n\nLam Phù Thủy là một phù thủy cổ đại sống từ ngay sau Thảm họa Gremlin, và những câu chuyện huyền thoại gây ấn tượng mạnh về cô ấy nhiều không kể xiết. Cô ấy còn có mối quan hệ sâu rộng với các nhân vật quan trọng của nhiều quốc gia.\n\nOori có tính cách dễ mến, và anh có cảm giác rằng chỉ cần Gazer-kun đang no bụng thì hai bên sẽ xây dựng được mối quan hệ hữu hảo.\n\nGazer-kun đã phát triển thành một ma vật hạng Giáp 1 thực thụ; nếu thông qua Oori mà kết nối được với Lam Phù Thủy, anh có thể giúp cậu ấy tránh bị xử lý tức khắc và đường đường chính chính bước ra ánh sáng."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "大利から感じる親愛を利用するようで申し訳なく思ったが、真摯に話せばきっと理解してもらえるだろうという打算もあった。\n\n何しろ、大利は蜘蛛の魔女に微塵も恐怖心を抱いていないようだったから。マモノくんのように恐怖を受け入れ賛美するのではなく、そもそもハナから恐怖を持っていないとしか思えなかった。変人の呼び名高いマモノくんにとっても、大利は変人だ。\n\nところが、マモノくんの計画は立てた数日後に脆くも崩れ去った。\n\nある朝、地下室で嬉しそうにギィギィ鳴きながらバケツいっぱいの目玉スープを貪り食っていた可愛いゲイザーくんは、突然動きを止め壁の一点を睨み始めた。\n\n触手の先端の二つの副眼が見開かれ、透視と遠視が発動しているのが分かる。",
+      "vi_text": "Anh thấy có lỗi vì như đang lợi dụng thiện cảm từ Oori, nhưng cũng có tính toán rằng nếu nói chuyện chân thành thì hẳn đối phương sẽ hiểu.\n\nDù sao thì Oori trông cũng không hề mang chút sợ hãi nào trước Tri Chu Phù Thủy. Khác với kiểu chấp nhận rồi ca ngợi nỗi sợ như Mamono-kun, anh chỉ thấy đối phương ngay từ đầu đã hoàn toàn không có nỗi sợ đó. Ngay cả với Mamono-kun, người nổi tiếng là lập dị, Oori cũng là một người lập dị.\n\nThế nhưng, kế hoạch của Mamono-kun đã đổ vỡ dễ dàng chỉ vài ngày sau khi vạch ra.\n\nMột buổi sáng nọ, dưới tầng hầm, Gazer-kun đáng yêu đang vừa kêu \"Gii gii\" đầy vui vẻ vừa ngấu nghiến cả xô súp nhãn cầu, thì bỗng nhiên dừng lại và bắt đầu nhìn chằm chằm vào một điểm trên tường.\n\nHai con mắt phụ ở đầu xúc tu mở to, có thể thấy thấu thị và viễn thị đang được kích hoạt."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "しばらくどこか遠方を睨んでいたゲイザーくんは、やがて眼を閉じ身震いする。\n\nそれから七本の触手を使い、訝しむマモノくんに愛情の籠った優しい抱擁をすると、身の毛もよだつ咆哮と共に地下室の天井を破壊し、一瞬にして逃走した。\n\nマモノくんの全身から血の気が引き、卒倒しかける。\n\n何が起きたか分からない。ゲイザーくんは何を視たというのだろう？\n\nゲイザーくんは賢い魔物だ。何か考えがあって逃げ出したに違いない。",
+      "vi_text": "Nhìn chằm chằm về phương xa nào đó một lúc, Gazer-kun liền nhắm mắt lại và rùng mình.\n\nTiếp đó, cậu ấy dùng bảy chiếc xúc tu ôm lấy Mamono-kun đang nghi hoặc bằng một cái ôm dịu dàng đầy yêu thương, rồi phát ra tiếng gầm dựng tóc gáy, phá tan trần tầng hầm và trốn thoát trong chớp mắt.\n\nMáu trong người Mamono-kun như rút cạn, anh suýt ngất xỉu.\n\nAnh không hiểu chuyện gì đã xảy ra. Rốt cuộc Gazer-kun đã nhìn thấy thứ gì?\n\nGazer-kun là một con ma vật thông minh. Chắc chắn cậu ấy có suy tính gì đó nên mới bỏ chạy."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "しかしどんな理由があれど、市街地に甲１類が解き放たれたのはマズ過ぎる。\n\nマモノくんは大慌てでゲイザーくんを追いかけ家を飛び出し。\n\nそして、弟とばったり出会い、ゲイザーくんが逃げ出したのではなく、戦いに赴いたのだと知った。\n\n世論は甲１類同士の激突なのだと思うだろう。二体まとめて殺そうとするだろう。\n\nしかし違うのだ。",
+      "vi_text": "Thế nhưng dù vì lý do gì đi nữa, việc một ma vật hạng Giáp 1 xổng ra khu đô thị là quá tệ.\n\nMamono-kun hớt hải chạy ra khỏi nhà đuổi theo Gazer-kun.\n\nRồi anh tình cờ chạm mặt em trai, và biết được rằng Gazer-kun không phải bỏ chạy, mà là đi chiến đấu.\n\nDư luận chắc sẽ nghĩ đó là cuộc đụng độ giữa hai ma vật hạng Giáp 1. Họ sẽ tìm cách tiêu diệt cả hai con cùng lúc.\n\nNhưng không phải vậy."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "ゲイザーくんは人類の味方なのだ。少なくともマモノくんの味方だ。\n\n事情を話すと、弟は絶句を超えて放心した後、頬を叩いて自分で意識を引き戻した。\n\n頼れる弟、宮部邦秋はかつてマモノくんの婚約解消の際に起きた修羅場を颯爽と解決した時のような、頼もしい目でテキパキと言った。\n\n「兄さんのツテが頼りだ。今すぐ0933の家に行こう。甲１類二体のうち一体だけを選んで倒して、もう一体の討伐作戦を取り下げさせるなんて青の魔女にしかできない」\n\n混迷を極める事態だが、希望は見えた。\n\n二人は河童ハウスの庭で涎を垂らし良い夢を見ていたらしい虎魔物を叩き起こし、急いで鞍をつけ、二人乗りして0933がいる奥多摩へ急いだ。",
+      "vi_text": "Gazer-kun đứng về phía nhân loại. Ít nhất là đứng về phía Mamono-kun.\n\nNghe kể đầu đuôi sự tình, em trai anh không chỉ cứng họng mà còn thất thần một lúc, rồi tự tát vào má để kéo ý thức mình trở lại.\n\nMiyabe Kuniaki, cậu em trai đáng tin cậy, nói rành rọt với ánh mắt vững vàng giống hệt lúc cậu giải quyết gọn ghẽ vụ hỗn loạn khi Mamono-kun hủy hôn trước đây.\n\n\"Chỉ có thể trông cậy vào mối quan hệ của Nii-san thôi. Chúng ta đến nhà 0933 ngay bây giờ đi. Chuyện chọn hạ đúng một con trong hai ma vật hạng Giáp 1 rồi buộc họ rút lại chiến dịch thảo phạt con còn lại thì chỉ có Lam Phù Thủy mới làm được.\"\n\nTình hình đang vô cùng rối ren, nhưng hy vọng đã hiện ra.\n\nHai anh em đánh thức con ma vật hổ đang nằm chảy dãi có vẻ như mơ đẹp ngoài sân Kappa House, vội vàng thắng yên, rồi cùng cưỡi lên lưng nó chạy gấp tới Okutama nơi 0933 đang ở."
+    }
+  ]
+}

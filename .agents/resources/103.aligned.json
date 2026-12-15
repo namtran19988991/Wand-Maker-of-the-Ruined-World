@@ -1,0 +1,225 @@
+{
+  "chapter": "103",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "103　ゆうべはおたのしみでしたね",
+      "vi_text": "# Chương 103: Đêm qua thật vui vẻ nhỉ"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "日が昇る頃、俺は気絶するように眠るヒヨリを起こさないようにベッドを離れ、ひとっ風呂浴びた。ラフな格好に着替えて土間に行き朝飯を適当に作り始めると、裏庭に繋がる勝手口から大あくびするモクタンが入ってきた。\n\n「オーリ、おはよー」\n\n「おお。おはよう。どっか出かけてたのか」\n\n「フヨウのとこいた。きのーの夜、お家いちゃダメ言われてお泊りした」\n\n「そ……あ、ああ」",
+      "vi_text": "Khi mặt trời bắt đầu mọc, tôi rời khỏi giường để không đánh thức Hiyori đang ngủ như ngất đi, rồi đi tắm một lượt. Thay bộ đồ thoải mái xong, tôi xuống khu bếp và bắt đầu chuẩn bị bữa sáng đơn giản thì Mokutan vừa ngáp lớn vừa từ cửa sau nối ra sân sau bước vào.\n\n\"Oori, chào buổi sáng~\"\n\n\"Ừ. Chào buổi sáng. Nhóc mới đi đâu về à?\"\n\n\"Em ở chỗ Fuyou. Tối qua bị bảo là không được ở nhà nên em ngủ lại luôn.\"\n\n\"Thế... à, ừ.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "平静を取り繕おうとしたが失敗して変な声がでた。\n\nいや、一晩中変な声出してたのはヒヨリだけど。フヨウが気を利かせてくれて助かった。モクタンの存在が完全に頭からすっぽ抜けていた。危うく夜の大人のプロレスごっこを見せてしまうところだったぜ。\n\n捌いた魚を三尾渡すと、モクタンは火を吹いてあっという間に焼き上げる。二尾を俺に返したモクタンは、残り一尾を黒焦げに変えて美味そうにジャリジャリ食べた。\n\n朝食は焼き魚とご飯、漬物、お麩と小ネギの味噌汁、あとはヒヨリが好きだと言っていた甘めの味付けの出汁巻卵にした。\n\nが、しばらく待っても起きてこない。寝室に様子を見に行くとぐっすり寝ていたので、起こさないように一人で食べた。",
+      "vi_text": "Tôi cố giữ vẻ bình tĩnh nhưng thất bại, thành ra phát ra giọng kỳ cục.\n\nMà người phát ra tiếng kỳ cục suốt cả đêm là Hiyori mới đúng. May mà Fuyou biết ý giúp cho, đỡ quá. Tôi quên bẵng mất sự tồn tại của Mokutan luôn. Suýt chút nữa thì cho con bé xem màn đấu vật người lớn ban đêm rồi.\n\nKhi tôi đưa ba con cá đã làm sạch, Mokutan phun lửa nướng chín chỉ trong nháy mắt. Trả lại hai con cho tôi xong, Mokutan biến con còn lại thành than đen kịt rồi nhai lạo xạo ngon lành.\n\nBữa sáng có cá nướng, cơm, dưa muối, súp miso mì căn và hành lá, cùng món trứng cuộn dashi vị hơi ngọt mà Hiyori từng nói là thích.\n\nNhưng đợi một lúc lâu vẫn không thấy cô ấy dậy. Tôi vào phòng ngủ xem thử thì thấy cô ấy vẫn đang ngủ say, nên để không đánh thức Hiyori, tôi ăn một mình."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "結局、ヒヨリが起き出したのは昼過ぎだった。\n\nよろよろと寝室から出てきたヒヨリは風呂に直行し、長風呂の後、無詠唱魔法で器用に温風を出し髪を乾かしながら出てきた。\n\n居間で新聞を広げる俺と目が合うと、顔を真っ赤にして床を見つめ、もじもじしながら言う。\n\n「お、おはよう……」\n\n「もう昼だが。朝食弁当箱に詰めてそこに置いてあるから。食うなら食ってくれ」",
+      "vi_text": "Cuối cùng, phải đến quá trưa Hiyori mới tỉnh dậy.\n\nHiyori loạng choạng từ phòng ngủ đi thẳng vào phòng tắm, ngâm mình một hồi lâu rồi mới bước ra, vừa đi vừa khéo léo dùng ma pháp vô niệm tạo gió ấm sấy khô tóc.\n\nKhi chạm mắt với tôi đang giở báo đọc ở phòng khách, cô ấy đỏ bừng mặt, cúi nhìn xuống sàn rồi ấp úng nói.\n\n\"Chào, chào buổi sáng...\"\n\n\"Trưa rồi đấy. Bữa sáng anh cho vào hộp cơm để sẵn ở kia rồi. Em ăn thì cứ ăn đi.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「ん」\n\nヒヨリは腰をさすりながら食卓についた。\n\nちょっとぼんやりしているヒヨリが弁当箱の蓋を開け、醤油を探したので、醤油瓶をとって渡してやる。その時に手と手が触れ、ヒヨリはびくりとした。\n\n「なんだなんだ、どうした？」\n\n「いや、だってお前昨日散々……いやいい。喋るな。何も言うな。お前の器用さが攻撃力に変わる状況もあるという単純な事を忘れていた私が悪い」",
+      "vi_text": "\"Ừm.\"\n\nHiyori vừa xoa thắt lưng vừa ngồi vào bàn ăn.\n\nHiyori có vẻ hơi ngơ ngẩn mở nắp hộp cơm ra rồi tìm nước tương, nên tôi với lấy chai nước tương đưa cho cô ấy. Đúng lúc đó tay hai đứa chạm nhau, Hiyori liền giật mình thon thót.\n\n\"Sao thế, sao thế, có chuyện gì à?\"\n\n\"Không, tại hôm qua anh cứ liên tục... thôi bỏ đi. Đừng nói. Đừng nói gì hết. Là lỗi của em khi quên mất một chuyện đơn giản rằng có những lúc sự khéo léo của anh lại biến thành sức tấn công.\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「…………？」\n\n攻撃なんてした記憶は無い。保健体育の授業で習った事と、ネットで聞き齧った知識を総動員しながらヒヨリの反応を見つつ色々やっただけだ。本能を解き放ちもしたが、大切にしたはず。\n\nしかしヒヨリが攻撃されたと言うなら、我知らず乱暴にしてしまったのかも知れない。次からは気をつけよう。\n\n「ん、冷めていても美味いな。大利は良い嫁になる」\n\n「俺が嫁かよ。あ、俺とヒヨリの間に生まれるかも知れない子供の話なんだけどさあ」",
+      "vi_text": "\"......?\"\n\nTôi không hề có ký ức nào về việc tấn công cả. Tôi chỉ huy động toàn bộ những gì học được trong tiết giáo dục sức khỏe và thể chất cùng mớ kiến thức nghe lỏm trên mạng, vừa quan sát phản ứng của Hiyori vừa thử đủ thứ thôi mà. Tuy cũng có buông thả theo bản năng thật, nhưng hẳn là vẫn giữ gìn trân trọng cô ấy.\n\nNhưng nếu Hiyori bảo là bị tấn công, có lẽ tôi đã vô tình mạnh tay rồi. Lần sau phải chú ý mới được.\n\n\"Ừm, nguội rồi mà vẫn ngon. Oori sẽ làm vợ đảm được đấy.\"\n\n\"Anh mà làm vợ à. À, về chuyện đứa con có thể sinh ra giữa anh và Hiyori ấy mà.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "俺が新聞を畳みながら言うと、ヒヨリは口の中の物を吹き出しかけ、手で口元を押さえてむせ込んだ。湯呑にお茶を注いで渡してやると非難がましく睨みながら受け取り、一息ついてから文句をつけてくる。\n\n「いきなりなんて話をするんだお前は！」\n\n「は？　全然いきなりじゃねぇよ。むしろ遅いだろ。本当なら子供できるような事をする前に話すべきだぞ、これは」\n\n「ま、まあ。それはそうなのか……？」\n\nヒヨリはまたもや顔を赤らめ、言葉を出す代わりに箸で焼き魚をつついた。",
+      "vi_text": "Vừa gấp tờ báo lại tôi vừa nói, khiến Hiyori suýt phun cả thức ăn trong miệng ra, vội lấy tay che miệng rồi sặc sụa. Tôi rót trà vào chén đưa cho, cô ấy vừa lườm đầy trách móc vừa nhận lấy, thở một hơi xong liền cằn nhằn.\n\n\"Tự dưng anh nói cái chuyện gì thế hả!\"\n\n\"Hả? Có đột ngột chút nào đâu. Còn chậm rồi ấy. Đúng ra chuyện này phải nói trước khi làm mấy việc có thể dẫn đến có con mới phải.\"\n\n\"Thì, cũng phải. Chuyện đó đúng là vậy sao...?\"\n\nHiyori lại đỏ mặt, thay vì trả lời, cô ấy cầm đũa chọc chọc miếng cá nướng."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "何をモジモジしてるんだお前は。大事な話だろうが。\n\n「まず第一に。俺は死んでる時間を除けば30年ぐらい生きて来たわけだけど、今までの経験から言うとあと30年は間違いなくヒヨリを一番に愛し抜ける。世界全てを敵に回しても、魔法杖職人を辞める事になってもだ。これは揺るぎない事実だと思ってくれ」\n\n「は、はい」\n\n「30年以上の年月については経験した事が無いから保証できない。ごめんな。\n\nんでここからが問題なんだけど、これから長い時間を一緒に過ごす内に俺とヒヨリの間に子供が生まれたとしてだ。その子供を愛してやる自信が俺には無い。分からん。子供なんて想像もできない。ヒヨリを一番大切にするだけで精一杯なんだよ。それは理解して欲しい」",
+      "vi_text": "Ngượng nghịu cái gì thế không biết. Chuyện quan trọng đấy.\n\n\"Trước hết là điều thứ nhất. Trừ khoảng thời gian đã chết ra thì anh cũng sống được khoảng 30 năm rồi, và theo kinh nghiệm từ trước đến nay, 30 năm nữa anh chắc chắn vẫn sẽ yêu thương Hiyori nhất trên đời. Dù có biến cả thế giới thành kẻ thù, hay phải từ bỏ nghề thợ rèn trượng phép đi nữa. Em hãy coi đây là sự thật không gì lay chuyển được.\"\n\n\"Vâng, vâng.\"\n\n\"Còn quãng thời gian trên 30 năm thì vì anh chưa từng trải qua nên không dám đảm bảo. Xin lỗi em nhé.\n\nVà từ đây mới là vấn đề này: giả sử trong thời gian dài sống cùng nhau sau này, giữa anh và Hiyori có con đi nữa, thì anh không có tự tin rằng mình sẽ yêu thương được đứa trẻ đó. Anh không biết nữa. Anh thậm chí không thể tưởng tượng được chuyện có con. Chỉ riêng việc trân trọng Hiyori nhất đã khiến anh dốc hết sức rồi. Mong em hiểu cho điều đó.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「ああ」\n\n「確実に子供が欲しいなら、ヒヨリの同族の男を探すのが一番だ。一人いたんだから、もう一人二人いたっておかしくない。が、これは俺のワガママなんだけど、頼むからやめてくれ。ヒヨリが他の男を俺より好きになっても、俺はヒヨリが一番好きだけど、それはそれとして頭おかしくなる」\n\n「安心しろ。浮気はしない」\n\nヒヨリは力強く断言した。\n\nそっか。良かった。",
+      "vi_text": "\"Ừ.\"\n\n\"Nếu chắc chắn muốn có con thì tìm một người đàn ông cùng tộc với Hiyori là tốt nhất. Đã có một người rồi thì có thêm một hai người nữa cũng không có gì lạ. Nhưng đây là sự ích kỷ của anh, xin em đừng làm thế. Kể cả khi Hiyori thích người đàn ông khác hơn anh thì anh vẫn thích Hiyori nhất, nhưng chuyện nào ra chuyện nấy, anh sẽ phát điên mất.\"\n\n\"Yên tâm đi. Em sẽ không ngoại tình đâu.\"\n\nHiyori khẳng định chắc nịch.\n\nVậy à. Tốt quá."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "でも、今の俺とヒヨリぐらいの関係になったはずなのに婚約破棄とかいう超常現象に襲われた実例を二人も知ってる。油断は禁物だ。災害はいつだって突然やってくる。\n\n未来視の魔法使いの現役時代は突然のはずの災害が突然じゃなくなった場合もあったが、それはそれとして。\n\n「考えたんだけど、一番の理想論で言えば俺がヒヨリの同族になるのが一番良いんだよな。色々問題解決するし。そのへんどうなんだ？　後天的に……というか、グレムリン災害直後は何ともなかった人間が時間が経ってから超越者になる可能性とかあったりする？」\n\n俺が生きた時代はグレムリン災害からの七年間で、蒸気船で世界が結ばれ始めたばかりだった。当時はデータ不足で分からなかったアレコレも、現代では分かっているだろう。\n\n期待通り、俺の疑問にヒヨリはスラスラと答えてくれた。",
+      "vi_text": "Nhưng tôi biết đến hai trường hợp thực tế từng đạt tới mối quan hệ cỡ như tôi và Hiyori bây giờ, vậy mà vẫn bị cái hiện tượng siêu nhiên mang tên hủy hôn ập xuống đầu. Không thể chủ quan được. Thảm họa lúc nào cũng ập đến bất ngờ.\n\nHồi Tiên Tri Pháp Sư còn tại chức thì cũng có lúc những thảm họa lẽ ra bất ngờ lại trở thành không bất ngờ nữa, nhưng chuyện đó tính riêng.\n\n\"Anh có nghĩ rồi, xét theo lý tưởng nhất thì việc anh trở thành đồng tộc của Hiyori là ổn nhất. Giải quyết được bao nhiêu vấn đề luôn. Chuyện đó thế nào nhỉ? Về mặt hậu thiên... ý anh là có khả năng một người bình thường không bị sao ngay sau Thảm họa Gremlin, nhưng qua một thời gian mới trở thành người siêu việt không?\"\n\nThời đại tôi từng sống là bảy năm tính từ Thảm họa Gremlin, khi thế giới mới chỉ bắt đầu kết nối lại bằng tàu hơi nước. Những chuyện hồi đó chưa thể biết vì thiếu dữ liệu thì ở thời hiện đại chắc hẳn đã làm rõ rồi.\n\nĐúng như mong đợi, Hiyori trả lời trôi chảy mọi thắc mắc của tôi."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "結論としては、俺は超越者になれない。\n\n一つは超越者の素質である静電気体質が後天的に発現した前例が無いから。\n\nもう一つは超越者には規定枠があるからだ。\n\n超越者には定員がある。この定員は無名叙事詩の登場人物に対応しているとされ、人口分布などから超越者の定員は400～500名であるというのが通説だ。\n\n超越者である事を隠している者もいるし、僻地で隠遁生活をしている者もいるし、国家の切り札として秘匿されている者もいるので、定員の正確な数は分かっていない。",
+      "vi_text": "Kết luận là tôi không thể trở thành người siêu việt.\n\nThứ nhất là vì chưa từng có tiền lệ nào về việc thể chất tĩnh điện, tức tố chất của người siêu việt, bộc phát về mặt hậu thiên.\n\nThứ hai là vì người siêu việt có số suất quy định.\n\nNgười siêu việt có giới hạn số lượng. Định mức này được cho là tương ứng với các nhân vật trong Sử thi Vô danh, và dựa theo phân bố dân số cùng các yếu tố khác, giới hạn số lượng người siêu việt được nhìn nhận chung là khoảng 400 - 500 người.\n\nVì có những người che giấu thân phận người siêu việt, có người sống ẩn dật ở vùng hẻo lánh, lại có người được giữ bí mật như con bài tẩy của quốc gia, nên con số chính xác của định mức này vẫn chưa được xác định."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "前時代の最盛期に地球人口は80億人だった。超越者は変異に耐えられず死んだ者も含めれば50万人に１人だから、単純計算で超越者は16000人いないとおかしい。\n\nしかし、そうはならなかった。\n\nまずグレムリン災害直後、約450名の超越者が誕生。\n\n突然目覚めた力を使いこなせない超越者は魔法を暴走させたり魔物に殺されたりして比較的簡単に死んだ。無理もない。ヒヨリですら、覚醒直後はおぼつかなかったらしい。\n\n災害後、魔物がみるみる増え、人口密集地では特に食料不足や火災、疫病、暴動などにより一気に人口が減る。たちまちの内に世界人口は２億を切り（推計）、そこから生まれる超越者も限られたものになった。",
+      "vi_text": "Vào thời kỳ đỉnh cao của thời đại trước, dân số Trái Đất là 8 tỷ người. Nếu tính cả những người chết vì không chịu được quá trình biến dị thì tỷ lệ người siêu việt là 1 trên 500.000 người, nên tính đơn giản thì đáng lẽ phải có 16.000 người siêu việt mới đúng.\n\nThế nhưng, chuyện đó đã không xảy ra.\n\nĐầu tiên, ngay sau Thảm họa Gremlin, có khoảng 450 người siêu việt ra đời.\n\nNhững người siêu việt không thể kiểm soát sức mạnh đột ngột thức tỉnh đã để ma pháp bạo phát hoặc bị ma vật giết chết một cách tương đối dễ dàng. Cũng dễ hiểu thôi. Nghe nói ngay cả Hiyori lúc mới thức tỉnh cũng còn lóng ngóng.\n\nSau thảm họa, ma vật sinh sôi nhanh chóng, còn tại các khu vực đông dân cư, đặc biệt là do thiếu lương thực, hỏa hoạn, dịch bệnh và bạo loạn, dân số giảm mạnh đột ngột. Chỉ trong chốc lát, dân số thế giới tụt xuống dưới 200 triệu người (ước tính), và số người siêu việt sinh ra từ đó cũng trở nên hạn chế."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "超越者が死亡すると、死亡者の枠が空く。死体の魔力喪失が一定段階まで進んだり、損壊が激しくなり蘇生魔法をかけられなくなったりした時点で、その空き枠を埋めるように新たな超越者が誕生する。\n\nだから、実のところグレムリン災害直後の超越者誕生には数日～十数日程度のタイムラグがあった。年月が経ち世界各地のデータが集まる事によってはじめて判明した事だ。\n\n超越者の死亡→空き枠発生→同枠に超越者が変異、という流れは断続的に起きている。例えばかつて東京魔女集会に所属していた荒川の魔法使いは、20年ほど前に死亡し、それから間もなく種族と習得魔法が全く同じ魔法使いがアメリカに生まれている。\n\n近年空き枠に滑り込む形で生まれる超越者は、大抵静電気体質の赤ん坊だ。子供や成人の静電気体質の人は既に超越者に変異している。\n\nだから大利賢師が超越者になる事は無い、と断言して良い。そもそも空き枠が埋まっているし、新しく枠が空いても静電気体質の赤ん坊がその枠に収まる。俺の出る幕はないのだ。",
+      "vi_text": "Khi một người siêu việt tử vong, suất của người đó sẽ trống ra. Tại thời điểm lượng ma lực trong thi thể hao hụt đến một mức nhất định, hoặc thi thể hư hại quá nặng khiến không thể thi triển ma pháp hồi sinh được nữa, một người siêu việt mới sẽ ra đời để lấp vào suất trống đó.\n\nVì vậy, thực chất sự ra đời của các người siêu việt ngay sau Thảm họa Gremlin có độ trễ khoảng vài ngày đến hơn chục ngày. Điều này chỉ được làm sáng tỏ sau nhiều năm khi dữ liệu từ khắp nơi trên thế giới được thu thập đầy đủ.\n\nChu trình người siêu việt tử vong → phát sinh suất trống → một người siêu việt mới biến dị vào đúng suất đó vẫn diễn ra gián đoạn. Ví dụ như Pháp sư vùng Arakawa từng trực thuộc Hội Đồng Phù Thủy Tokyo đã qua đời khoảng 20 năm trước, và không lâu sau đó, một pháp sư có chủng tộc cùng ma pháp học được giống hệt đã ra đời ở Mỹ.\n\nNhững người siêu việt ra đời theo kiểu lấp vào suất trống trong những năm gần đây hầu hết đều là trẻ sơ sinh có thể chất tĩnh điện. Những trẻ em hay người trưởng thành mang thể chất tĩnh điện đều đã biến dị thành người siêu việt cả rồi.\n\nVậy nên có thể khẳng định chắc chắn rằng Oori Kenshi sẽ không bao giờ trở thành người siêu việt. Vốn dĩ suất trống đã kín rồi, mà dù có suất mới trống ra thì trẻ sơ sinh mang thể chất tĩnh điện cũng sẽ thế vào chỗ đó. Không đến lượt tôi đâu."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「変異によって死んだ死体は奇形化して蘇生を受け付けない。大利はそのままでいてくれ」\n\n「え、こわ」\n\n淡々と語り締めくくったヒヨリの話に背筋が冷える。\n\nじゃあヒヨリとお揃い種族になるのは無理か。残念だが流石に仕方ない。\n\n俺達は一日いっぱいを話し合いに費やし、しばらくは関係性を色々様子見していこうという事に決めた。俺も昨夜のアレでかなり気が急いてしまったが、まだ交際を始めて二ヵ月。将来の計画を全て決めてしまうには早すぎる。",
+      "vi_text": "\"Thi thể chết do biến dị sẽ bị dị dạng và không thể tiếp nhận hồi sinh. Oori cứ giữ nguyên như bây giờ đi.\"\n\n\"Hả, sợ thật.\"\n\nLời kết thúc câu chuyện bằng giọng thản nhiên của Hiyori khiến tôi lạnh cả sống lưng.\n\nVậy là chuyện trở thành cùng chủng tộc với Hiyori không thể rồi à. Tiếc thật, nhưng đành chịu thôi.\n\nChúng tôi dành cả một ngày để bàn bạc, rồi quyết định tạm thời sẽ tiếp tục quan sát mối quan hệ của hai đứa thêm một thời gian. Sau chuyện tối qua tôi cũng hơi bị vội vàng, nhưng chúng tôi mới bắt đầu hẹn hò được hai tháng thôi. Vẫn còn quá sớm để quyết định toàn bộ kế hoạch tương lai."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "俺に言わせればしばらく様子見。\n\nヒヨリに言わせればしばらく二人でゆっくり、という話だ。\n\n俺達の人生はまだまだ長い。急ぐ必要はどこにもない。昨日一日で進め過ぎたぐらいだ。\n\n目下の重要課題としてルーシ王国のクォデネンツの件は引っかかるが、それだって今すぐ解決しなければならない問題でも無い。\n\nゆっくり行こう。",
+      "vi_text": "Theo cách nói của tôi là tạm thời theo dõi tình hình.\n\nTheo cách nói của Hiyori là tạm thời hai đứa cứ từ từ bên nhau.\n\nCuộc đời chúng tôi vẫn còn dài lắm. Không việc gì phải vội cả. Chỉ riêng ngày hôm qua thôi cũng đã tiến triển quá nhanh rồi.\n\nLà nhiệm vụ quan trọng trước mắt nên vụ Quodenents của Vương quốc Rus vẫn khiến tôi bận tâm, nhưng chuyện đó cũng không phải vấn đề cần giải quyết ngay lúc này.\n\nCứ từ từ thôi."
+    }
+  ]
+}

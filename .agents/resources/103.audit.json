@@ -1,0 +1,40 @@
+{
+  "agent": "novel-editor",
+  "chapter": 103,
+  "aligned_sha256": "fd82bd2af876369684fe0fa185b1775cd9f527a3746d4bca7233fcebb2d6fe5a",
+  "summary": "Bản dịch Chương 103 bám sát nguyên tác, giữ đúng mạch truyện, quy chuẩn hội thoại nhiều đoạn và chuyển đổi xưng hô đối thoại mới giữa Kenshi và Hiyori; các cảnh báo từ Radar đều là trường hợp hợp lệ theo ngữ cảnh. Chỉ cần chỉnh 4 điểm nhỏ về chọn từ đúng trường nghĩa, quy gọn cụm 'một cách', tầng sắc thái tự sự và quan hệ vế câu.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 95,
+      "current_text": "Thứ nhất là vì chưa từng có tiền lệ nào về việc thể chất tĩnh điện, tức tố chất của người siêu việt, bộc phát về mặt hậu thiên.",
+      "proposed_text": "Thứ nhất là vì chưa từng có tiền lệ nào về việc thể chất tĩnh điện, tức tố chất của người siêu việt, xuất hiện về mặt hậu thiên.",
+      "reason": "Từ 'bộc phát' lệch trường nghĩa khi đi với tố chất cơ thể (発現した); đổi sang 'xuất hiện' để khớp ngữ cảnh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Đặt từ vào ngữ cảnh cả câu để kiểm tra tính phù hợp)"
+    },
+    {
+      "id": 2,
+      "line_approx": 109,
+      "current_text": "Những người siêu việt không thể kiểm soát sức mạnh đột ngột thức tỉnh đã để ma pháp bạo phát hoặc bị ma vật giết chết một cách tương đối dễ dàng.",
+      "proposed_text": "Những người siêu việt không thể kiểm soát sức mạnh đột ngột thức tỉnh đã để ma pháp bạo phát hoặc bị ma vật giết chết khá dễ dàng.",
+      "reason": "Quy gọn cụm Translationese 'một cách tương đối dễ dàng' (比較的簡単に) thành 'khá dễ dàng' cho câu văn tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.7 (Quy gọn cách diễn đạt vòng vo / chồng lớp đặc thù tiếng Nhật)"
+    },
+    {
+      "id": 3,
+      "line_approx": 131,
+      "current_text": "Sau chuyện tối qua tôi cũng hơi bị vội vàng, nhưng chúng tôi mới bắt đầu hẹn hò được hai tháng thôi.",
+      "proposed_text": "Sau chuyện tối qua tôi cũng khá nóng vội, nhưng chúng tôi mới bắt đầu hẹn hò được hai tháng thôi.",
+      "reason": "Thay cụm khẩu ngữ 'hơi bị vội vàng' bằng 'khá nóng vội' để khớp tầng sắc thái trung tính của かなり気が急いてしまった trong đoạn tự sự bình tĩnh.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.6 (Khớp tầng sắc thái theo từng cụm từ & Chống lan truyền khẩu ngữ)"
+    },
+    {
+      "id": 4,
+      "line_approx": 139,
+      "current_text": "Là nhiệm vụ quan trọng trước mắt nên vụ Quodenents của Vương quốc Rus vẫn khiến tôi bận tâm, nhưng chuyện đó cũng không phải vấn đề cần giải quyết ngay lúc này.",
+      "proposed_text": "Vụ Quodenents của Vương quốc Rus đúng là nhiệm vụ quan trọng trước mắt khiến tôi bận tâm, nhưng chuyện đó cũng không phải vấn đề cần giải quyết ngay lúc này.",
+      "reason": "Bỏ quan hệ nhân quả 'Là... nên...' không có trong gốc (目下の重要課題として), trả lại đúng mạch liệt kê và nhượng bộ của nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    }
+  ]
+}

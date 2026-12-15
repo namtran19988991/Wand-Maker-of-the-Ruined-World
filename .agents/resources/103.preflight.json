@@ -1,0 +1,106 @@
+{
+  "chapter": 103,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [2, 32, 72],
+      "guardrail": "Rà chuỗi hành động nối tiếp thể て để ngắt nhịp phẩy/rồi hợp lý; chỉ tách câu khi giữ 1 câu bị ngạt nhịp hoặc mờ quan hệ."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [54, 110, 116],
+      "guardrail": "Gỡ các mệnh đề định ngữ/bổ ngữ nhánh trái dài (という, bổ nghĩa cho 実例, 可能性) bằng cách đưa danh từ/chủ thể chính lên gần vị ngữ; giữ nguyên nếu định ngữ ngắn đã rõ."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [108, 184, 194],
+      "guardrail": "Giữ nguyên các câu độc thoại ngắn cụt, dứt khoát (そっか。良かった。, ゆっくり行こう。), không bôi thêm chủ ngữ hay từ đệm."
+    },
+    {
+      "code": "1.8",
+      "sample_lines": [112, 180, 192],
+      "guardrail": "Giữ rõ trọng tâm giữa vế nhượng bộ và kết luận cuối câu; chỉ đảo hoặc tách khi vế kẹp giữa làm đứt mạch."
+    },
+    {
+      "code": "2.1",
+      "sample_lines": [134, 148],
+      "guardrail": "Giữ giọng tường thuật gián tiếp/thông thuyết trung tính (〜とされ, 通説だ, らしい), tuyệt đối không gắn đuôi cảm thán 'lắm'."
+    },
+    {
+      "code": "2.3",
+      "sample_lines": [116, 158, 162],
+      "guardrail": "Không tự chêm 'vốn' vào mệnh đề định ngữ trần thuật khi JP không có 元々/本来 (như かつて → từng)."
+    },
+    {
+      "code": "2.6",
+      "sample_lines": [126, 134, 152],
+      "guardrail": "Khóa giọng giải thích khách quan xuyên suốt đoạn cơ chế Người siêu việt (dòng 126–164), không để lọt đuôi khẩu ngữ ('thôi', 'mất rồi', 'đấy')."
+    },
+    {
+      "code": "3.1",
+      "sample_lines": [96, 140, 148],
+      "guardrail": "Tránh 'không ... nổi' trong trần thuật và giải thích (想像もできない, 耐えられず, 使いこなせない); dùng 'không thể', 'không chịu được', 'không kiểm soát được'."
+    },
+    {
+      "code": "3.3",
+      "sample_lines": [134, 152, 168],
+      "guardrail": "Diễn đạt cơ chế trực diện, tránh động từ rỗng hành chính ('thực hiện việc...') nhưng giữ cụm danh từ tự nhiên sát gốc."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [18, 90, 150],
+      "guardrail": "Phân tách rõ 3 vùng tầng từ vựng của chương: hài hước đời thường đầu chương (dòng 2–86), tâm sự nghiêm túc (dòng 90–116), và giải thích thế giới quan trung tính (dòng 120–164); chống lan truyền khẩu ngữ."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [18, 60, 164],
+      "guardrail": "Quy gọn lối diễn đạt vòng vo/đặc thù JP (頭からすっぽ抜けていた, 俺の出る幕はない) thành câu Việt trực diện, không lược sót chi tiết hay sắc thái."
+    },
+    {
+      "code": "3.8",
+      "sample_lines": [68, 76, 78],
+      "guardrail": "Tái cấu trúc câu hỏi và câu cảm xúc theo khung tiếng Việt tự nhiên thay vì bám đuôi tiểu từ Nhật (〜かよ, 〜だろ, 〜んだよな); tránh '...đấy chứ?'/'...thật đấy' lạm dụng."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "日が昇る頃、俺は気絶するように眠るヒヨリを起こさないようにベッドを離れ、ひとっ風呂浴びた。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Khi mặt trời bắt đầu mọc, tôi rời khỏi giường để không đánh thức Hiyori đang ngủ như ngất đi, rồi đi tắm một lượt.",
+      "note": "Giữ nguyên nhịp 1 câu thuận chiều thời gian; diễn đạt mộc mạc, giữ đúng hình ảnh ngủ như ngất đi không tô vẽ."
+    },
+    {
+      "jp_start_line": 54,
+      "jp_sentence": "お前の器用さが攻撃力に変わる状況もあるという単純な事を忘れていた私が悪い",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2",
+      "locked_vietnamese": "Là lỗi của em khi quên mất một chuyện đơn giản rằng có những lúc sự khéo léo của anh lại biến thành sức tấn công.",
+      "note": "Đưa chủ thể lỗi của em lên đầu câu để gỡ định ngữ nhánh trái dài trước 私; áp dụng xưng hô mới em – anh từ Chương 103."
+    },
+    {
+      "jp_start_line": 110,
+      "jp_sentence": "でも、今の俺とヒヨリぐらいの関係になったはずなのに婚約破棄とかいう超常現象に襲われた実例を二人も知ってる。",
+      "lock_type": "special_structure_exception",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.6",
+      "locked_vietnamese": "Nhưng tôi biết đến hai trường hợp thực tế từng đạt tới mối quan hệ cỡ như tôi và Hiyori bây giờ, vậy mà vẫn bị cái hiện tượng siêu nhiên mang tên hủy hôn ập xuống đầu.",
+      "note": "Đưa động từ chính lên trước để gỡ định ngữ dài trước 実例; giữ giọng hài hước khô khan và dùng đúng tiền lệ hủy hôn."
+    },
+    {
+      "jp_start_line": 134,
+      "jp_sentence": "この定員は無名叙事詩の登場人物に対応しているとされ、人口分布などから超越者の定員は400～500名であるというのが通説だ。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 2.1, Mục 2.6",
+      "locked_vietnamese": "Định mức này được cho là tương ứng với các nhân vật trong Sử thi Vô danh, và dựa theo phân bố dân số cùng các yếu tố khác, giới hạn số lượng người siêu việt được nhìn nhận chung là khoảng 400 - 500 người.",
+      "note": "Giữ nhịp 2 vế tường thuật khách quan (Mục 2.1, 2.6); đổi '～' thành '-', giữ đúng thuật ngữ Sử thi Vô danh và người siêu việt."
+    },
+    {
+      "jp_start_line": 152,
+      "jp_sentence": "死体の魔力喪失が一定段階まで進んだり、損壊が激しくなり蘇生魔法をかけられなくなったりした時点で、その空き枠を埋めるように新たな超越者が誕生する。",
+      "lock_type": "clause_parity_lock",
+      "reference": "expression-guide.md Mục 2.6, Mục 3.1, Mục 3.3",
+      "locked_vietnamese": "Tại thời điểm lượng ma lực trong thi thể hao hụt đến một mức nhất định, hoặc thi thể hư hại quá nặng khiến không thể thi triển ma pháp hồi sinh được nữa, một người siêu việt mới sẽ ra đời để lấp vào suất trống đó.",
+      "note": "Giữ thuận chiều điều kiện → hệ quả với giọng giải thích trung tính (Mục 2.6, 3.1, 3.3); tránh 'không ... nổi' và giữ ma pháp hồi sinh."
+    }
+  ]
+}

@@ -140,3 +140,5 @@
 | Miyabe Kuniaki | Tiến sĩ Ashizawa | **tôi** | **Tiến sĩ Ashizawa** | Cấp dưới lễ phép, dùng kính ngữ (Chương 104). |
 | Miyabe Kuniaki | Mamono-kun | **em** | **anh** | Em trai ruột của Miyabe Masakuni; gọi trực tiếp trong hội thoại là Nii-san (theo nguyên tác 兄さん), khi thay đại từ hoặc trong dẫn truyện dùng anh / anh trai (Chương 104). |
 | Mamono-kun | Miyabe Kuniaki | **anh** | **em** | Anh trai ruột của Kuniaki; gọi tên Kuniaki hoặc em, ở nhà tháo mặt nạ để làm anh bình thường (Chương 104). |
+| Mamono-kun | Lam Phù Thủy | **tôi** | **ngài** | Kính trọng tuyệt đối, gọi trực tiếp là Lam Phù Thủy-sama; quỳ dập đầu cầu xin cứu Gazer-kun (Chương 106). |
+| Lam Phù Thủy | Mamono-kun | **tôi** | **anh** | Lạnh lùng, khó chịu vì anh nuôi giấu ma vật hạng Giáp 1; chấp nhận phương án của Oori nhưng cảnh cáo anh nhớ lời hứa (Chương 106). |

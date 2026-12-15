@@ -1,0 +1,184 @@
+{
+  "agent": "novel-editor",
+  "chapter": 106,
+  "aligned_sha256": "5814df73819187d544e1c8c0abb4a7168ce529197d62f81da17121fbfdc4d7da",
+  "summary": "Bản dịch Chương 106 nhìn chung sát nghĩa gốc, giữ tốt giọng tự sự bình dân pha hài hước của Oori, chuẩn kính ngữ/hậu tố và hội thoại nhiều đoạn. Tuy nhiên còn rải rác một số lỗi dịch bám cú pháp/tỉnh lược Nhật (quy chiếu ngược, thiếu chủ ngữ, bị động hóa, đặt sai vị trí 'chỉ' và cụm bổ nghĩa), vài chỗ dùng từ gượng hoặc thêm từ bồi nhỏ cần chỉnh sửa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Thế nhưng, khi Mokutan gối đầu lên đùi tôi đầy háo hức, tôi vừa đưa cây ngoáy tai bằng tre vào tai con bé thì cây tre đã bùng cháy rồi vỡ vụn.",
+      "proposed_text": "Thế nhưng, khi Mokutan gối đầu lên đùi tôi đầy háo hức, tôi vừa đưa cây ngoáy tai bằng tre vào tai con bé thì nó đã bùng cháy rồi vỡ vụn.",
+      "reason": "Thay 'cây tre' bằng 'nó' để quy chiếu đúng vật vừa nêu là 'cây ngoáy tai bằng tre' (竹製耳かき), tránh gọi nhầm dụng cụ ngoáy tai thành thân cây tre.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 13,
+      "current_text": "\"......Vậy nên xin ngài! Xin ngài giúp cho! Người có thể chỉ đánh bại mỗi Tiamat thì ngoài ngài, Lam Phù Thủy-sama, không còn ai khác!\"",
+      "proposed_text": "\"......Vậy nên xin ngài! Xin ngài giúp cho! Ngoài ngài, Lam Phù Thủy-sama, không còn ai khác có thể đánh bại chỉ riêng Tiamat!\"",
+      "reason": "Đảo khung câu để bỏ cấu trúc 'は -> thì' ('Người có thể... thì ngoài ngài...'), đồng thời chuyển 'chỉ' sang gắn trực tiếp vào 'Tiamat' ('đánh bại chỉ riêng Tiamat') thay vì đặt 'có thể chỉ đánh bại mỗi' gây lệch trọng tâm và lặp 'chỉ... mỗi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Đảo vế và bỏ 'thì' chủ đề)"
+    },
+    {
+      "id": 3,
+      "line_approx": 15,
+      "current_text": "Đúng là tôi có mời Mamono-kun đến nhà chơi thật, nhưng xem ra tình hình có vẻ không ổn.",
+      "proposed_text": "Đúng là tôi có mời Mamono-kun đến nhà thật, nhưng xem ra tình hình không ổn.",
+      "reason": "Lược bỏ 'có vẻ' chồng lặp với 'xem ra' (何やら) và tránh lặp 'có vẻ' ở câu ngay sau; đồng thời bỏ chữ 'chơi' không có trong bản gốc '家への招待'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 25,
+      "current_text": "Nghe chuyện thôi chứ chưa chắc tôi đã nhận lời nhờ vả, nhưng tôi với anh ấy cũng không đến mức từ chối lắng nghe.",
+      "proposed_text": "Nghe chuyện thôi chứ chưa chắc tôi đã nhận lời nhờ vả, nhưng giữa tôi với anh ấy cũng không đến mức tôi từ chối cả việc lắng nghe.",
+      "reason": "Bổ sung khung quan hệ 'giữa tôi với anh ấy' (仲) cùng chủ thể 'tôi' và từ 'cả' (すら) để tránh hiểu nhầm thành cả hai cùng từ chối lắng nghe khi nén quá sát mặt chữ JP.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Bù khung quy chiếu tối thiểu và giữ sắc thái gốc)"
+    },
+    {
+      "id": 5,
+      "line_approx": 29,
+      "current_text": "Theo lời anh ấy kể, hình như thú cưng của Mamono-kun là Gazer-kun, một con ma vật hạng Giáp 1, đã đi chặn đánh ma vật hạng Giáp 1 Tiamat đang từ đảo Izu Oshima tiến tới.",
+      "proposed_text": "Theo lời Mamono-kun kể, hình như thú cưng của anh ấy là Gazer-kun, một con ma vật hạng Giáp 1, đã đi chặn đánh ma vật hạng Giáp 1 Tiamat đang từ đảo Izu Oshima tiến tới.",
+      "reason": "Đưa tên riêng 'Mamono-kun' lên vế trước và thay vế sau thành 'của anh ấy' để sửa lỗi quy chiếu ngược ('anh ấy' đứng trước 'Mamono-kun' trong cùng một câu).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 31,
+      "current_text": "Vì Gazer-kun là đứa con nuôi giấu không phép nên trong mắt người đời không biết gì, nó hẳn chỉ bị xem là một con quái vật nhãn cầu đáng sợ.",
+      "proposed_text": "Vì Gazer-kun là đứa con giấu giếm không phép nên với người đời không hay biết gì, nó hẳn chỉ bị xem là một con quái vật nhãn cầu đáng sợ.",
+      "reason": "Sửa cụm ghép gượng 'đứa con nuôi giấu không phép' về đúng nghĩa 'đứa con giấu giếm không phép' (隠し子), đổi 'trong mắt' thành 'với' (世間には) để không lặp ý với 'bị xem là', và dùng 'không hay biết gì' (何も知らない) cho đúng sắc thái chưa biết chuyện.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 69,
+      "current_text": "Mamono-kun đang cố bình tĩnh liệt kê sự thật để thuyết phục, nhưng anh ấy đột nhiên đổi giọng rồi quỳ sụp dập đầu ngay dưới chân Hiyori.",
+      "proposed_text": "Mamono-kun đang cố bình tĩnh liệt kê sự thật để thuyết phục, nhưng anh ấy đổi giọng rồi quỳ sụp dập đầu dưới chân Hiyori.",
+      "reason": "Cắt hai từ bồi 'đột nhiên' và 'ngay' không có mặt chữ trong nguyên tác '語調を変え、ヒヨリの足元に土下座した'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 83,
+      "current_text": "\"Này, đến cả anh cũng nói gì thế? Đối phương là hạng Giáp 1 đấy. Chỉ dựa vào lời khai của tên này mà tin thì quá nguy hiểm.\"",
+      "proposed_text": "\"Này, sao đến cả anh cũng nói thế? Đối phương là hạng Giáp 1 đấy. Chỉ dựa vào lời khai của tên này mà tin thì quá nguy hiểm.\"",
+      "reason": "Sửa lối dịch bám mặt chữ 'đến cả anh cũng nói gì thế?' (từ 'お前まで何を言い出す？') sang khung câu hỏi Việt tự nhiên 'sao đến cả anh cũng nói thế?'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.8 (Tái cấu trúc câu hỏi)"
+    },
+    {
+      "id": 9,
+      "line_approx": 93,
+      "current_text": "\"Trước mắt cứ ưu tiên nhắm vào giết Tiamat đã.",
+      "proposed_text": "\"Trước mắt cứ ưu tiên nhắm giết Tiamat đã.",
+      "reason": "Bỏ 'vào' trong 'nhắm vào giết' (dịch bám '狙って殺す') vì 'nhắm vào' cần đi với danh từ chứ không đứng trực tiếp trước động từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 10,
+      "line_approx": 113,
+      "current_text": "Làm bạn với ma vật hạng Giáp 1 làm sao mà được chứ? Chuyện nuôi được đến tận bây giờ chắc chắn là lỗi hệ thống nào đó rồi. Cơ mà đánh cược vào cơ hội cái lỗi đó vẫn còn giữ nguyên thì tôi thấy cũng được thôi.",
+      "proposed_text": "Làm bạn với ma vật hạng Giáp 1 sao mà được chứ? Chuyện nuôi được đến tận bây giờ chắc chắn là lỗi hệ thống nào đó rồi. Cơ mà đánh cược vào cơ hội cái lỗi đó vẫn còn nguyên thì tôi thấy cũng được thôi.",
+      "reason": "Sửa kết hợp từ lệch nghĩa 'cái lỗi đó vẫn còn giữ nguyên' (từ 'バグが消えずに残る') thành 'vẫn còn nguyên', đồng thời bỏ chữ 'làm' lặp lại trong 'Làm bạn... làm sao...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 11,
+      "line_approx": 119,
+      "current_text": "Dọc đường, tôi có gọi với một tiếng tới em trai Mamono-kun và con ma vật hổ to đùng đang loanh quanh trước sương mù lạc lối ngay trước Ome, nhưng có cảm giác bị dính hiệu ứng Doppler khá nặng nên không chắc họ có nghe rõ không.",
+      "proposed_text": "Dọc đường, tôi có gọi với một tiếng về phía em trai Mamono-kun và con ma vật hổ to đùng đang loanh quanh trước sương mù lạc lối ở đoạn gần Ome, nhưng có cảm giác bị dính hiệu ứng Doppler khá nặng nên không chắc họ có nghe rõ không.",
+      "reason": "Sửa kết hợp từ gượng 'gọi với một tiếng tới' thành 'gọi với một tiếng về phía', đồng thời thay 'ngay trước Ome' (thêm từ 'ngay' và lặp 'trước... trước' ngay sau 'trước sương mù lạc lối') bằng 'ở đoạn gần Ome' cho đúng nghĩa '青梅手前'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 121,
+      "current_text": "Tôi chưa thật sự quen với tự cường hóa nên đi được nửa đường thì được Hiyori vác lên vai, rồi tăng tốc hơn nữa.",
+      "proposed_text": "Tôi chưa thật sự quen với tự cường hóa nên đi được nửa đường thì Hiyori vác tôi lên rồi tăng tốc hơn nữa.",
+      "reason": "Chuyển 'được Hiyori vác lên vai' sang câu chủ động 'Hiyori vác tôi lên' để chủ thể 'Hiyori' nối mạch trực tiếp với 'rồi tăng tốc hơn nữa', tránh cảm giác người kể tự tăng tốc, đồng thời bỏ 'lên vai' không có trong '担がれ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 127,
+      "current_text": "Nhưng khi Hiyori giơ chiếc thẻ Hollow Silver lên cùng cây Kyanos cho họ xem, tính chất tiếng xôn xao liền chuyển sang vẻ phấn chấn.",
+      "proposed_text": "Nhưng khi Hiyori giơ chiếc thẻ Hollow Silver lên cùng cây Kyanos cho họ xem, không khí xôn xao liền chuyển sang vẻ phấn chấn.",
+      "reason": "Thay cụm danh từ dịch máy 'tính chất tiếng xôn xao' (ざわめきの種類) bằng 'không khí xôn xao' để khớp kết hợp từ với 'chuyển sang vẻ phấn chấn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 14,
+      "line_approx": 141,
+      "current_text": "Chống tay lên lan can ở mép sân thượng công ty thương mại nhìn ra phía biển, ngoài khơi Vịnh Tokyo lúc này vừa đúng lúc bùng nổ trận chiến giữa Tứ Đầu Long Tiamat và Gazer-kun.",
+      "proposed_text": "Khi tôi chống tay lên lan can ở mép sân thượng công ty thương mại nhìn ra phía biển thì đúng lúc này ngoài khơi Vịnh Tokyo vừa bùng nổ trận chiến giữa Tứ Đầu Long Tiamat và Gazer-kun.",
+      "reason": "Bổ sung khung 'Khi tôi... thì' theo cấu trúc '〜と' để vế 'Chống tay lên lan can...' không bị treo lơ lửng lên chủ ngữ 'ngoài khơi Vịnh Tokyo', đồng thời bỏ lặp chữ 'lúc' trong 'lúc này vừa đúng lúc'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 15,
+      "line_approx": 145,
+      "current_text": "Hơn mười giây sau cú va chạm, luồng gió mang đầy áp lực thổi tới tận chỗ chúng tôi đứng, truyền cảm giác về uy lực của đòn tấn công lên da thịt.",
+      "proposed_text": "Hơn mười giây sau cú va chạm, luồng gió mang áp lực thổi tới tận chỗ chúng tôi đứng, khiến da thịt cảm nhận được uy lực của đòn tấn công.",
+      "reason": "Lược chữ 'đầy' thêm vào ở 'mang đầy áp lực' (圧のある) và chuyển 'truyền cảm giác về uy lực của đòn tấn công lên da thịt' thành 'khiến da thịt cảm nhận được uy lực của đòn tấn công' cho tự nhiên theo tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 151,
+      "current_text": "Tôi không rời mắt khỏi trận chiến đại quái thú mà lẩm bẩm, thì Mamono-kun đứng bên cạnh để lộ vẻ ngạc nhiên rồi nói.",
+      "proposed_text": "Khi tôi không rời mắt khỏi trận chiến đại quái thú mà lẩm bẩm thì Mamono-kun đứng bên cạnh để lộ vẻ ngạc nhiên rồi nói.",
+      "reason": "Thêm 'Khi' ở đầu câu và bỏ dấu phẩy trước 'thì' để câu ghép hai chủ thể khác nhau ('tôi' và 'Mamono-kun') đúng ngữ pháp tiếng Việt theo cấu trúc '〜と'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 17,
+      "line_approx": 167,
+      "current_text": "Ôi, Gazer-kun kìa!",
+      "proposed_text": "Ôi, Gazer-kun...!",
+      "reason": "Bỏ 'kìa' làm câu nghe như vừa phát hiện Gazer-kun xuất hiện; giữ lối bỏ lửng 'Ôi, Gazer-kun...!' để khớp tiếng kêu hoảng hốt bị ngắt giữa chừng 'ああ、ゲイザーくんがッ！' khi Gazer-kun vừa trúng đòn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 3.8 (Câu bộc lộ cảm xúc)"
+    },
+    {
+      "id": 18,
+      "line_approx": 205,
+      "current_text": "\"Hừm... Đã rõ. Trung sĩ nhì Tsukii! Gửi liên lạc cho Huyễn Ảnh Pháp Sư! Rút lui thôi! Lam Phù Thủy sắp ra tay!\"",
+      "proposed_text": "\"Hừm... Đã rõ. Trung sĩ nhì Tsukii! Gửi liên lạc cho Huyễn Ảnh Pháp Sư! Rút lui! Lam Phù Thủy sắp ra tay!\"",
+      "reason": "Bỏ trợ từ khẩu ngữ 'thôi' không có trong gốc để giữ đúng sắc thái khẩu lệnh dứt khoát '撤退だ！' ('Rút lui!').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 19,
+      "line_approx": 217,
+      "current_text": "Dù là do tin báo sai, nhưng pha hỗ trợ tai hại khi lỡ đứng về phía kẻ địch của Huyễn Ảnh Pháp Sư đã khiến Gazer-kun trúng trực diện chùm tia.",
+      "proposed_text": "Dù là do tin báo sai, nhưng pha hỗ trợ tai hại của Huyễn Ảnh Pháp Sư khi lỡ đứng về phía kẻ địch đã khiến Gazer-kun trúng trực diện chùm tia.",
+      "reason": "Đưa 'của Huyễn Ảnh Pháp Sư' lên đứng ngay sau 'pha hỗ trợ tai hại' để tránh cụm này gắn nhầm vào danh từ 'kẻ địch' thành 'kẻ địch của Huyễn Ảnh Pháp Sư'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 20,
+      "line_approx": 243,
+      "current_text": "\"Không thể nào. Đang tạo ra đường đi bằng ma lực...!?\"",
+      "proposed_text": "\"Không thể nào. Cô ấy đang tạo ra đường đi bằng ma lực...!?\"",
+      "reason": "Bù chủ ngữ tối thiểu 'Cô ấy' cho câu 'Đang tạo ra đường đi bằng ma lực...!?' để tránh dính phép tỉnh lược chủ ngữ tiếng Nhật làm câu tiếng Việt bị cụt lơ lửng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 259,
+      "current_text": "Chùm tia vàng kim của Tiamat đang nổi giận bị phản xạ lại bởi một tấm khiên tròn khổng lồ như gương, thiêu cháy chính cơ thể của nó.",
+      "proposed_text": "Chùm tia vàng kim của Tiamat đang nổi giận bị một tấm khiên tròn khổng lồ như gương phản xạ lại, thiêu cháy chính cơ thể của nó.",
+      "reason": "Bỏ cấu trúc bị động dịch máy 'bị phản xạ lại bởi...', đưa tác nhân 'một tấm khiên tròn khổng lồ như gương' lên trước động từ 'phản xạ lại' cho thuận cú pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 22,
+      "line_approx": 261,
+      "current_text": "Không thể chịu thêm được nữa, Tiamat vỗ cánh bay lên cao định chỉnh lại thế trận, thì mặt biển ngay bên dưới nó bắt đầu đóng băng trắng xóa.",
+      "proposed_text": "Tiamat không thể chịu được nữa, vừa vỗ cánh bay lên cao định lấy lại tư thế thì mặt biển ngay bên dưới nó bắt đầu đóng băng trắng xóa.",
+      "reason": "Sửa cụm dùng sai trường nghĩa 'chỉnh lại thế trận' thành 'lấy lại tư thế' (態勢を整えようとする) vì đây là động tác cơ thể của một con rồng; dùng khung 'vừa... thì...' để nối mạch đúng ngữ pháp thay cho dấu phẩy trước 'thì', và gọt chữ 'thêm' thừa trong 'Không thể chịu thêm được nữa' (たまらず).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

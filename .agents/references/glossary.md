@@ -135,6 +135,7 @@
 | 詠唱魔法封印魔法 | **Ma pháp phong ấn ma pháp niệm chú** | Hệ thống ma pháp | Loại ma pháp phong ấn việc thi triển ma pháp niệm chú được nhắc đến trong chương 98. |
 | 発情魔法 | **Ma pháp kích dục** | Ma pháp đặc thù | Ma pháp thúc đẩy sinh sản/kích thích ham muốn, được Đại Học Ma Thú Hokkaido dùng để lai tạo chim én túi từ chim sẻ túi. |
 | 静電気体質 | **thể chất tĩnh điện** | Thể chất / Tố chất | Tố chất bẩm sinh điều kiện để biến dị thành người siêu việt; không có tiền lệ bộc phát về sau thay vì có sẵn từ bẩm sinh. |
+| 追い風魔法 | **Ma pháp gió xuôi** | Ma pháp hỗ trợ | Ma pháp tạo luồng gió đẩy phía sau giúp tăng tốc độ di chuyển đường dài cùng ma pháp tự cường hóa (Chương 106). |
 
 ---
 
@@ -377,6 +378,8 @@
 | 生存圏 | **vùng sinh tồn** | Địa chính trị | Khu vực cư trú an toàn của nhân loại được ma thuật sư, ma thú hoặc tộc Alraune bảo vệ và từng bước mở rộng theo kế hoạch (Chương 86, 88, 102). |
 | クラノム | **Kranom** | Doanh nghiệp / Tổ chức | Công ty có vốn nước ngoài mua lại toàn bộ đất đai đảo Oshima để tiến hành nghiên cứu bất hợp pháp Tứ Đầu Long Tiamat (Chương 104). |
 | 外務省 | **Bộ Ngoại giao** | Cơ quan chính phủ | Cơ quan chính phủ tại Tokyo (Chương 104). |
+| ミッドランド事変 | **Sự kiện Midland** | Sự kiện lịch sử | Vụ ma vật hạng Giáp 1 xuất hiện 15 năm trước do Conrad Williams tiêu diệt không thiệt hại nhân mạng nhờ công nhân đình công, nhưng nổ ba bồn dầu và phá hủy khu dân cư cùng nhà máy lân cận (Chương 106). |
+| 魔術師作戦部隊 / 魔術師隊 | **Đội tác chiến ma thuật sư / Đội ma thuật sư** | Đơn vị tác chiến | Đơn vị ma thuật sư mặc đồ chiến đấu lai áo choàng và áo giáp, dựng sở chỉ huy trên sân thượng tòa nhà thương mại ở quận Shinagawa ứng phó ma vật hạng Giáp 1 (Chương 106). |
 
 ---
 
@@ -438,7 +441,7 @@
 | 魔物園 | **Vườn ma vật** | Địa điểm giải trí | Cơ sở trưng bày ma vật, tương đương với sở thú ở thời đại trước. |
 | わかば市 (旧瑞穂町) | **Thành phố Wakaba (trước đây là thị trấn Mizuho)** | Địa danh | Thành phố nằm cạnh thành phố Ome, nơi đặt Kappa House của Mamono-kun. |
 | 河童ハウス | **Kappa House** | Công trình | Ngôi nhà có kiến trúc lấy cảm hứng từ kappa của Mamono-kun tại thành phố Wakaba, nơi nuôi khoảng 80 loài, 300 con ma vật. |
-| 大島 / 大島研究所 | **đảo Oshima / Viện nghiên cứu Oshima** | Địa danh / Cơ sở | Hòn đảo biệt lập thuộc vùng hải đảo Tokyo cách bán đảo Izu hơn 20 km, nơi đặt cơ sở nghiên cứu bất hợp pháp của Kranom trên miệng núi lửa Mihara (Chương 104). |
+| 大島 / 大島研究所 / 伊豆大島 | **đảo Oshima / Viện nghiên cứu Oshima / đảo Izu Oshima** | Địa danh / Cơ sở | Hòn đảo biệt lập thuộc vùng hải đảo Tokyo cách bán đảo Izu hơn 20 km, nơi đặt cơ sở nghiên cứu bất hợp pháp của Kranom trên miệng núi lửa Mihara (Chương 104). |
 | 三原山 | **núi Mihara** | Địa danh | Ngọn núi lửa nằm ở trung tâm đảo Oshima, nơi Tứ Đầu Long Tiamat ngủ đông trước khi thức tỉnh (Chương 104). |
 
 ---

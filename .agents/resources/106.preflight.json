@@ -1,0 +1,115 @@
+{
+  "chapter": 106,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [6, 320, 376],
+      "guardrail": "Tách đôi câu dài có chuỗi thể て liên tiếp tại ranh giới nguyên nhân–kết quả; giữ nguyên nếu một câu đã thoáng."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [192, 306, 320],
+      "guardrail": "Đóng rõ ranh giới định ngữ dài bằng dấu phẩy hoặc tách câu để chủ ngữ không treo xa và vị ngữ không dính nhầm."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [66, 148, 348],
+      "guardrail": "Giữ câu ngắn cụt, dứt khoát ở độc thoại phán xét và cảm thán của Kenshi; không bôi thêm chủ–vị sách vở."
+    },
+    {
+      "code": "1.6",
+      "sample_lines": [156, 306],
+      "guardrail": "Kéo hành động chính lên sát chủ thể khi vế xen giữa là mô tả tĩnh; không áp dụng khi vế giữa là sự kiện kích hoạt."
+    },
+    {
+      "code": "2.1",
+      "sample_lines": [42, 90, 290],
+      "guardrail": "Giữ giọng tường thuật gián tiếp trung tính cho lời kể lại của Mamono-kun, Conrad và Ashizawa; không cảm thán hóa bằng 'lắm'."
+    },
+    {
+      "code": "2.3",
+      "sample_lines": [68, 314, 380],
+      "guardrail": "Không tự chêm 'vốn'/'vốn đã' vào định ngữ trần thuật khi gốc không có 元々/本来; dùng dấu phẩy hoặc cụm quy chiếu gọn."
+    },
+    {
+      "code": "3.2",
+      "sample_lines": [150, 160, 320],
+      "guardrail": "Kiểm tra trường nghĩa cả câu với từ đa nghĩa/ngoại lai (色目をつける, バグ, バッド・アシスト), tránh bám nghĩa đen lệch mạch."
+    },
+    {
+      "code": "3.4",
+      "sample_lines": [252, 320, 376],
+      "guardrail": "Không dùng 'hứng trọn'/'nhận trọn' cho 直撃を喰らった hay 撃ち込まれ; thay bằng 'trúng trực diện', 'bị bắn thẳng vào'."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [214, 244, 400],
+      "guardrail": "Giữ khẩu ngữ đúng chỗ JP có (クソデカ, ゴン太), không để lan sang đoạn tả giao chiến khách quan hay kết trận trang trọng."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [18, 68, 92],
+      "guardrail": "Quy gọn cách nói vòng vo đặc thù JP sang khung Việt trực diện nhưng giữ đủ dữ kiện (số bồn dầu, đình công, sắc thái van xin)."
+    },
+    {
+      "code": "3.8",
+      "sample_lines": [124, 168, 202],
+      "guardrail": "Tái cấu trúc câu hỏi nhắc lời (〜と言ったな？), câu gợi đồng thuận (〜だろ？) và cảm thán (〜んだよなぁ) theo khung Việt tự nhiên thay vì đắp đuôi máy móc."
+    },
+    {
+      "code": "3.9",
+      "sample_lines": [22, 74, 94],
+      "guardrail": "Chuyển tương đương quán ngữ đời thường cố định (雲行きが怪しい, 丸くなった, 足並みを揃える) nhưng giữ nguyên hình ảnh đùa chiếc đĩa nước kappa ở dòng 156."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 6,
+      "jp_sentence": "しかし、俺の膝に頭を預けワクワクのモクタンの耳に竹製耳かきを入れた途端に燃え上がりボロボロになってしまったため、燃えない金属製耳かきを作る事になったのだ。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Thế nhưng, khi Mokutan gối đầu lên đùi tôi đầy háo hức, tôi vừa đưa cây ngoáy tai bằng tre vào tai con bé thì cây tre đã bùng cháy rồi vỡ vụn. Vì vậy, tôi phải làm một cây ngoáy tai bằng kim loại không bị cháy.",
+      "reference": "expression-guide.md Mục 1.1, Mục 1.2",
+      "note": "Tách đôi câu và tách định ngữ dài của Mokutan để tránh mơ hồ đại từ giữa con bé và cây ngoáy tai."
+    },
+    {
+      "jp_start_line": 156,
+      "jp_sentence": "俺の提案にヒヨリが不承不承頷くと、マモノくんは頭の皿の水が枯れるのではないかという勢いで泣きながら俺の手をとり感謝した。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Khi Hiyori miễn cưỡng gật đầu trước đề xuất của tôi, Mamono-kun nắm lấy tay tôi cảm ơn, khóc lớn đến mức tưởng như nước trong cái đĩa trên đầu anh ấy sắp cạn khô.",
+      "reference": "expression-guide.md Mục 1.6",
+      "note": "Đưa hành động chính lên sát chủ thể Mamono-kun, giữ hình ảnh đùa chiếc đĩa nước và dùng đại từ ngôi 3 đầy đủ."
+    },
+    {
+      "jp_start_line": 168,
+      "jp_sentence": "「大利の方針で動いてやる。だが、ゲイザーの為ならなんでもすると言ったな？　どんな結末になるにせよ、その言葉を忘れるな」",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "\"Tôi sẽ hành động theo phương án của Oori. Nhưng anh đã nói vì Gazer thì chuyện gì cũng làm nhỉ? Dù kết cục có ra sao, đừng quên lời đó.\"",
+      "reference": "expression-guide.md Mục 3.8",
+      "note": "Đổi khung câu hỏi nhắc lời (〜と言ったな？) sang dạng tự nhiên đúng sắc thái cảnh cáo của Hiyori."
+    },
+    {
+      "jp_start_line": 192,
+      "jp_sentence": "屋上にはローブと鎧の中間のようなガチガチの戦闘服に身を包んだ魔術師作戦部隊が指揮テントを設営していて、俺達三人の乱入に振り返り不穏にざわめく。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Trên sân thượng, một đội tác chiến ma thuật sư trong bộ đồ chiến đấu kín mít như lai giữa áo choàng và áo giáp đang dựng lều chỉ huy. Thấy ba người chúng tôi bất ngờ xông vào, họ quay lại rồi xôn xao đầy căng thẳng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gọn hóa định ngữ trang phục không kẹp dấu phẩy và tách câu tại điểm chuyển sang phản ứng của đội ma thuật sư."
+    },
+    {
+      "jp_start_line": 320,
+      "jp_sentence": "誤報とはいえ敵に味方してしまった幻の魔法使いのバッド・アシストによってビームの直撃を喰らったゲイザーくんは吹き飛ばされ、海面をバウンドし、臨海部の大型倉庫に突っ込んだ。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Dù là do tin báo sai, nhưng pha hỗ trợ tai hại khi lỡ đứng về phía kẻ địch của Huyễn Ảnh Pháp Sư đã khiến Gazer-kun trúng trực diện chùm tia. Nó bị hất văng, nảy lên trên mặt biển rồi đâm sầm vào một nhà kho lớn ở khu ven biển.",
+      "reference": "expression-guide.md Mục 1.1, Mục 1.2, Mục 3.2, Mục 3.4",
+      "note": "Tách nguyên nhân và chuỗi kết quả làm 2 câu, dịch sát バッド・アシスト và tránh cụm thô 'hứng trọn'."
+    },
+    {
+      "jp_start_line": 400,
+      "jp_sentence": "空中で大氷河魔法に貫かれたティアマトは翼を大きく広げた姿で即死し、凍り付き、美しい黄金四頭竜の氷像と化した。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Bị ma pháp Đại Băng Hà xuyên thủng giữa không trung, Tiamat chết ngay lập tức trong tư thế dang rộng đôi cánh, đóng băng lại rồi hóa thành một bức tượng băng rồng bốn đầu màu vàng kim tuyệt đẹp.",
+      "reference": "expression-guide.md Mục 3.6",
+      "note": "Giữ nguyên mạch 3 nhịp dồn dập cuối trận và tầng từ vựng trang trọng, súc tích đúng giọng gốc."
+    }
+  ]
+}

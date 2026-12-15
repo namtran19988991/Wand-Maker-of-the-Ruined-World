@@ -1,0 +1,436 @@
+{
+  "chapter": "106",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "106　ティアマト・ゲイザー・ヒヨリ　～大怪獣総攻撃～",
+      "vi_text": "# Chương 106: Tiamat, Gazer, Hiyori ~Đại quái thú tổng tấn công~"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "モクタンが耳かきをして欲しがったので、俺は工房で金属製耳かきを作っていた。\n\nどうやら俺とヒヨリがお互いに膝枕耳かきをしあっているのを見て羨ましくなったらしい。\n\n最初は竹製耳かきにする予定だった。しかし、俺の膝に頭を預けワクワクのモクタンの耳に竹製耳かきを入れた途端に燃え上がりボロボロになってしまったため、燃えない金属製耳かきを作る事になったのだ。\n\n自分の耳穴に突っ込んで使い心地を確かめながら微調整していると、マモノくんが玄関のドアベルを鳴らしまくり慌ただしくやってきた。応対に出たヒヨリと何やら口論になっている声が聞こえてきたので耳かき制作を中断し俺も玄関に出る。",
+      "vi_text": "Vì Mokutan đòi được ngoáy tai nên tôi đang làm một cây ngoáy tai bằng kim loại trong xưởng.\n\nCó vẻ con bé ghen tị khi thấy tôi và Hiyori gối đầu lên đùi ngoáy tai cho nhau.\n\nBan đầu tôi định làm cây ngoáy tai bằng tre. Thế nhưng, khi Mokutan gối đầu lên đùi tôi đầy háo hức, tôi vừa đưa cây ngoáy tai bằng tre vào tai con bé thì cây tre đã bùng cháy rồi vỡ vụn. Vì vậy, tôi phải làm một cây ngoáy tai bằng kim loại không bị cháy.\n\nTrong lúc tôi đang đưa nó vào tai mình thử cảm giác và tinh chỉnh lại, Mamono-kun hớt hải tìm đến, bấm chuông cửa liên hồi. Nghe thấy tiếng anh ấy đang cãi nhau chuyện gì đó với Hiyori vừa ra mở cửa, tôi tạm dừng việc làm cây ngoáy tai rồi cũng bước ra lối vào."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "玄関のたたきでは、河童がクチバシを地につける勢いで頭を下げヒヨリに懇願していた。\n\n「――――だからどうか！　何卒、お願いします！　ティアマトだけを倒せるのは青の魔女様、貴女をおいて他にいないのです！」\n\nマモノくんには確かに家への招待を出していたが、何やら雲行きが怪しい。\n\n工房見学に来たわけでは無さそうだな？\n\n「マモノくんどしたん？　話聞こか？」",
+      "vi_text": "Ở nền lối vào, một con kappa đang cúi đầu mạnh đến mức mỏ như sắp chạm đất, tha thiết van xin Hiyori.\n\n\"......Vậy nên xin ngài! Xin ngài giúp cho! Người có thể chỉ đánh bại mỗi Tiamat thì ngoài ngài, Lam Phù Thủy-sama, không còn ai khác!\"\n\nĐúng là tôi có mời Mamono-kun đến nhà chơi thật, nhưng xem ra tình hình có vẻ không ổn.\n\nCó vẻ anh ấy không phải tới để tham quan xưởng đâu nhỉ?\n\n\"Mamono-kun sao thế? Kể tôi nghe xem nào?\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "「大利さん。事前連絡も無く突然訪問して、こんな事を言うのは非礼と重々承知の上ですが。あなたからもお願いして貰いたい……！」\n\n「だから話聞くって。何？　何がどうしたのか話して下さいよ」\n\n話を聞くだけでお願いを聞くとは限らんが、話すら拒否するほどの仲でも無い。\n\n俺が促すと、マモノくんは切々と訴えた。\n\n話によると、マモノくんのペットの甲１類魔物ゲイザーくんが、伊豆大島から襲来する甲１類魔物ティアマトの迎撃に出たらしい。",
+      "vi_text": "\"Oori-san. Tôi biết việc đột ngột đến thăm không báo trước lại còn mở lời như thế này là rất thất lễ. Nhưng tôi mong cậu cũng nói giúp tôi một tiếng...!\"\n\n\"Thì tôi bảo sẽ nghe đây rồi. Có chuyện gì? Anh kể xem rốt cuộc đã xảy ra chuyện gì đi.\"\n\nNghe chuyện thôi chứ chưa chắc tôi đã nhận lời nhờ vả, nhưng tôi với anh ấy cũng không đến mức từ chối lắng nghe.\n\nThấy tôi giục, Mamono-kun liền khẩn thiết trình bày.\n\nTheo lời anh ấy kể, hình như thú cưng của Mamono-kun là Gazer-kun, một con ma vật hạng Giáp 1, đã đi chặn đánh ma vật hạng Giáp 1 Tiamat đang từ đảo Izu Oshima tiến tới."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "ゲイザーくんは未許可の隠し子なので、何も知らない世間には恐ろしい目玉の怪物としか思われないだろう。\n\n都市圏で大怪獣バトルが起きた場合、正義の魔物ゲイザーくんまでまとめて殺されてしまう。それは避けたい。\n\n青の魔女の力で、なんとか事を丸く収めて欲しい……\n\n一通り話を聞き、俺はまず自分の理解力を疑った。\n\n「一応もう一回確認したいんですけど。マモノくん、甲１類こっそり飼ってたんですか？」",
+      "vi_text": "Vì Gazer-kun là đứa con nuôi giấu không phép nên trong mắt người đời không biết gì, nó hẳn chỉ bị xem là một con quái vật nhãn cầu đáng sợ.\n\nNếu trận chiến đại quái thú xảy ra ở khu vực đô thị, đến cả ma vật chính nghĩa Gazer-kun cũng sẽ bị giết chung luôn. Anh ấy muốn tránh chuyện đó.\n\nAnh ấy mong sức mạnh của Lam Phù Thủy sẽ giúp thu xếp yên ổn mọi chuyện bằng cách nào đó...\n\nNghe xong một lượt câu chuyện, trước hết tôi nghi ngờ chính khả năng tiếp thu của mình.\n\n\"Tôi muốn xác nhận lại thêm một lần cho chắc. Mamono-kun, anh lén nuôi ma vật hạng Giáp 1 đấy à?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "「はい……」\n\n「このマモノ野郎ッ！　なーにやってんだお前はッ！」\n\nそりゃあヒヨリと口論になるわけだよ。\n\n俺は甲１類を大怪獣とダイダラボッチしか知らない。古いデータだ。直接見た事もない。\n\nしかし、奴らがもたらした大被害は知っている。人類を超越した超越者たちすら蹴散らす正真正銘のバケモンだ。都市の二つや三つ、軽く壊滅させる災害なのだ。",
+      "vi_text": "\"Vâng...\"\n\n\"Cái tên cuồng ma vật này! Anh đang làm cái quái gì thế hả!\"\n\nThảo nào lại cãi nhau với Hiyori.\n\nVề hạng Giáp 1, tôi chỉ biết mỗi Đại Quái Thú và Daidarabotchi. Toàn là dữ liệu cũ. Tôi cũng chưa từng tận mắt thấy bao giờ.\n\nNhưng tôi biết rõ những thiệt hại khổng lồ mà chúng gây ra. Chúng là những con quái vật thứ thiệt có thể đánh bật cả những người siêu việt vượt trên nhân loại. Là những thảm họa dễ dàng xóa sổ hai, ba thành phố."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "そんなモンを地下室でこっそり飼うんじゃありません！　俺に見せてくれるって言ってた地下室にいた魔物ってそのゲイザーくんだろ？　バカッ！　このマモノ野郎！\n\nヒヨリもよく口論だけで済ませたものだ。昔のヒヨリだったらマモノくんを始末して、その足でゲイザーくんとティアマトを街ごとまとめて氷漬けにしていただろう。丸くなったもんだぜ。\n\n「私が言えた口ではありませんが、ゲイザーくんを攻撃するのは悪手です。彼は、人類のために戦ってくれています。ですが人類のために身を捧げているわけではない。攻撃されれば痛がりますし嫌がります。怒ります。怒れば、人類に味方するのをやめるでしょう」\n\n「私なら二体続けて即死させられる。問題は無い」\n\nヒヨリは素っ気なく淡泊に言うが、マモノくんは最強魔女様のお言葉に懐疑的だった。",
+      "vi_text": "Đừng có lén nuôi thứ như thế dưới tầng hầm chứ! Con ma vật dưới tầng hầm mà anh từng bảo sẽ cho tôi xem chính là Gazer-kun đó đúng không? Đồ ngốc! Cái tên cuồng ma vật này!\n\nHiyori chỉ dừng ở mức cãi nhau thôi đã là giỏi rồi. Nếu là Hiyori ngày xưa, có lẽ cô ấy đã xử lý Mamono-kun trước, rồi tiện chân đi đóng băng luôn Gazer-kun và Tiamat cùng cả thành phố. Đúng là mềm tính đi nhiều rồi.\n\n\"Tôi không có tư cách để nói chuyện này, nhưng tấn công Gazer-kun là một nước đi sai lầm. Cậu ấy đang chiến đấu vì nhân loại. Tuy nhiên, cậu ấy không phải đang dâng hiến bản thân vì nhân loại. Nếu bị tấn công, cậu ấy sẽ thấy đau và khó chịu. Cậu ấy sẽ nổi giận. Một khi nổi giận, cậu ấy sẽ không còn đứng về phía nhân loại nữa đâu.\"\n\n\"Nếu là tôi thì có thể giết chết ngay lập tức cả hai con liên tiếp. Không vấn đề gì.\"\n\nHiyori nói với giọng thờ ơ và lạnh nhạt, nhưng Mamono-kun vẫn tỏ ra hoài nghi trước lời nói của Phù Thủy-sama mạnh nhất."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "「青の魔女様が甲１類魔物を圧倒される事は疑っていませんが。都市部に現れた甲１類魔物を周辺被害なく討伐した前例はありません」\n\n「ダイダラボッチ……は、僻地だったか。いや何年か前にコンラッドが人的被害無しで殺したという話を聞いたぞ」\n\n「十五年前のミッドランド事変ですか？　アレは石油タンク三基が爆発し、周辺の住宅地と工場が壊滅したはずです。甲１類魔物は一体でしたし、ストライキで工場に人がいなかった偶然に助けられた面が大きい。今回は絶対に避難が間に合いません。\n\n先行しているゲイザーくんと足並みを揃えてこそ被害を最小限に抑えられ……いえ」\n\n冷静に事実を並べ説得しようとしていたマモノくんだったが、語調を変え、ヒヨリの足元に土下座した。",
+      "vi_text": "\"Tôi không nghi ngờ việc Lam Phù Thủy-sama có thể áp đảo ma vật hạng Giáp 1. Nhưng chưa từng có tiền lệ thảo phạt một con ma vật hạng Giáp 1 xuất hiện trong khu đô thị mà không gây thiệt hại cho xung quanh.\"\n\n\"Daidarabotchi... là ở vùng hẻo lánh nhỉ. Không, tôi nghe nói mấy năm trước Conrad từng giết một con mà không có thiệt hại về người đấy.\"\n\n\"Ngài đang nói đến Sự kiện Midland mười lăm năm trước sao? Vụ đó có ba bồn chứa dầu phát nổ, khu dân cư và nhà máy xung quanh đều bị phá hủy. Lúc đó chỉ có một con ma vật hạng Giáp 1, hơn nữa phần lớn là nhờ sự trùng hợp khi nhà máy không có người do đình công. Lần này chắc chắn không kịp sơ tán đâu.\n\nChỉ khi phối hợp nhịp nhàng với Gazer-kun đang đi trước mới có thể giảm thiểu thiệt hại xuống mức thấp nhất... Không.\"\n\nMamono-kun đang cố bình tĩnh liệt kê sự thật để thuyết phục, nhưng anh ấy đột nhiên đổi giọng rồi quỳ sụp dập đầu ngay dưới chân Hiyori."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "「ハッキリ言いましょう。私はただ、ゲイザーくんを助けたいだけなのです。彼は私の友達です！　ゲイザーくんは私を助けるために命懸けでティアマトに立ち向かってくれている。見捨てられません。私にできる事ならなんでもします。だからどうか、どうか……！」\n\n涙ながらに繰り返すマモノくんにもヒヨリは興味が無さそうで、明らかに面倒臭そうにマモノくんをまたいでキュアノス片手に出撃しようとする。\n\n「青の魔女様、お願いです。ゲイザーくんだけは……！」\n\n「知らん。お前がそいつの無害を信じていても、私が信じる理由にはならない」\n\n「んー。俺は50%ぐらい信じて良い気がする」",
+      "vi_text": "\"Tôi xin nói thẳng. Tôi chỉ đơn giản là muốn cứu Gazer-kun thôi. Cậu ấy là bạn của tôi! Gazer-kun đang liều mạng đứng ra đối đầu với Tiamat để cứu tôi. Tôi không thể bỏ mặc cậu ấy được. Chuyện gì tôi làm được tôi sẽ làm hết. Vậy nên xin ngài, xin ngài đấy...!\"\n\nHiyori có vẻ không quan tâm đến lời van xin trong nước mắt của Mamono-kun, cô ấy lộ rõ vẻ phiền phức, bước qua người anh ấy rồi một tay cầm Kyanos chuẩn bị xuất kích.\n\n\"Lam Phù Thủy-sama, xin ngài. Chỉ riêng Gazer-kun thôi...!\"\n\n\"Không biết. Dù anh có tin con đó vô hại thì cũng không phải lý do để tôi tin.\"\n\n\"Ừm... Anh thấy có thể tin khoảng 50% đấy.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "縋りつくマモノくんに鬱陶しそうにしていたヒヨリは、俺の言葉に顔を顰めた。\n\n「おい、お前まで何を言い出す？　相手は甲１類だ。こいつの証言だけで信じるのは危険過ぎる」\n\n「でもさあ。火蜥蜴たちもさ、危ないと思って始末しようとして、結局始末しなくて良かった～ってなったわけだろ」\n\n「…………」\n\n昔の話を引っ張り出すと、さしものヒヨリも気まずそうに黙り込んだ。",
+      "vi_text": "Hiyori đang tỏ vẻ khó chịu với Mamono-kun bám lấy mình thì nghe tôi nói vậy liền nhíu mày.\n\n\"Này, đến cả anh cũng nói gì thế? Đối phương là hạng Giáp 1 đấy. Chỉ dựa vào lời khai của tên này mà tin thì quá nguy hiểm.\"\n\n\"Nhưng mà này. Chuyện đám kỳ giông lửa cũng thế thôi. Em từng nghĩ chúng nguy hiểm nên định xử lý, rốt cuộc lại thấy may quá~ vì đã không làm vậy đúng không?\"\n\n\"......\"\n\nBị tôi lôi chuyện cũ ra nhắc, đến cả Hiyori cũng ngại ngùng im bặt."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "マモノくんは紛れもなくヤベー奴だが、同時に良識も持ち合わせている。頭から信じ切るのはちょっとアレだけど、半分ぐらいは信じていいと思うんだよな。河童ハウス見学の時、俺に絶対怪我させないよう気を遣ってくれてたし。\n\n「とりあえずティアマトを優先して狙って殺す。\n\nんで、その後にゲイザーくんの様子見をして、安全そうなら良し。危険な兆候があればゲイザーくんも殺す。\n\nもしゲイザーくんに肩入れしたせいで被害が拡大したら、全部マモノくんの責任。\n\n細かいとこはヒヨリの判断。",
+      "vi_text": "Mamono-kun đích thị là một gã bất bình thường, nhưng đồng thời anh ấy cũng có lương tri. Tin tưởng hoàn toàn ngay từ đầu thì hơi khó, nhưng tôi thấy có thể tin khoảng một nửa. Hồi tham quan Kappa House, anh ấy cũng rất để ý không để tôi bị thương mà.\n\n\"Trước mắt cứ ưu tiên nhắm vào giết Tiamat đã.\n\nRồi sau đó quan sát tình hình của Gazer-kun, nếu có vẻ an toàn thì tốt. Còn nếu có dấu hiệu nguy hiểm thì giết luôn cả Gazer-kun.\n\nNếu vì thiên vị Gazer-kun mà thiệt hại lan rộng thì tất cả đều là trách nhiệm của Mamono-kun.\n\nMấy chuyện chi tiết thì tùy Hiyori quyết định."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "このへんが落としどころじゃないか」\n\nマモノくんの違法飼育と管理不行き届き。\n\nマモノくんのこれまでの功績と行動から来る信頼に俺の色目をつけて。\n\n功罪両方あわせてこんなもんでどうだろうか。\n\n俺の提案にヒヨリが不承不承頷くと、マモノくんは頭の皿の水が枯れるのではないかという勢いで泣きながら俺の手をとり感謝した。",
+      "vi_text": "Chốt ở mức đó là hợp lý rồi đúng không?\"\n\nViệc Mamono-kun nuôi nhốt trái phép và quản lý lỏng lẻo.\n\nSự tin tưởng đến từ những đóng góp và hành động từ trước tới nay của Mamono-kun, cộng thêm chút ưu ái của tôi.\n\nCân nhắc cả công lẫn tội thì như vậy chắc cũng ổn nhỉ.\n\nKhi Hiyori miễn cưỡng gật đầu trước đề xuất của tôi, Mamono-kun nắm lấy tay tôi cảm ơn, khóc lớn đến mức tưởng như nước trong cái đĩa trên đầu anh ấy sắp cạn khô."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "いやあの、大袈裟っす。俺も折衷案出しはしたけど、十中八九ゲイザーくんは殺す事になると思ってるんでね。\n\n甲１類と仲良しは無理では？　今まで飼育できてたのは何かのバグだろ。バグが消えずに残る事にワンチャン懸けるぐらいはアリだと思うけどさ。\n\nヒヨリは礼を言って言われて忙しい俺達を促し、玄関から出ながら言った。\n\n「大利の方針で動いてやる。だが、ゲイザーの為ならなんでもすると言ったな？　どんな結末になるにせよ、その言葉を忘れるな」\n\n俺達は自己強化魔法とヒヨリの追い風魔法で一気に臨海部へ向かった。道中、青梅手前の迷いの霧の前でウロウロしていたマモノくんの弟とでっけぇ虎魔物に一声かけたが、だいぶドップラー効果かかっていた気がするからちゃんと伝わったかは怪しい。",
+      "vi_text": "Khoan đã, hơi làm quá rồi đấy. Tuy tôi có đưa ra phương án dung hòa thật, nhưng chín phần mười tôi vẫn nghĩ cuối cùng sẽ phải giết Gazer-kun thôi.\n\nLàm bạn với ma vật hạng Giáp 1 làm sao mà được chứ? Chuyện nuôi được đến tận bây giờ chắc chắn là lỗi hệ thống nào đó rồi. Cơ mà đánh cược vào cơ hội cái lỗi đó vẫn còn giữ nguyên thì tôi thấy cũng được thôi.\n\nHiyori giục chúng tôi đang bận rộn cảm ơn qua lại, rồi vừa bước ra khỏi cửa vừa nói.\n\n\"Tôi sẽ hành động theo phương án của Oori. Nhưng anh đã nói vì Gazer thì chuyện gì cũng làm nhỉ? Dù kết cục có ra sao, đừng quên lời đó.\"\n\nChúng tôi dùng ma pháp tự cường hóa cùng ma pháp gió xuôi của Hiyori lao thẳng về phía khu ven biển. Dọc đường, tôi có gọi với một tiếng tới em trai Mamono-kun và con ma vật hổ to đùng đang loanh quanh trước sương mù lạc lối ngay trước Ome, nhưng có cảm giác bị dính hiệu ứng Doppler khá nặng nên không chắc họ có nghe rõ không."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "自己強化にあんまり慣れていない俺は途中からヒヨリに担がれ、更に加速する。\n\nものの三十分で、俺達は海を望む品川区の総合商社屋上に到着した。\n\n屋上にはローブと鎧の中間のようなガチガチの戦闘服に身を包んだ魔術師作戦部隊が指揮テントを設営していて、俺達三人の乱入に振り返り不穏にざわめく。\n\nが、ヒヨリがキュアノスと一緒に真空銀ホロウシルバーのカードを掲げて見せるとざわめきの種類が浮ついたものに変わった。\n\nヒヨリはカードを懐にしまい、俺の服の埃を払い襟を整えながらクドクド言う。",
+      "vi_text": "Tôi chưa thật sự quen với tự cường hóa nên đi được nửa đường thì được Hiyori vác lên vai, rồi tăng tốc hơn nữa.\n\nChỉ trong ba mươi phút, chúng tôi đã tới sân thượng một công ty thương mại tổng hợp hướng ra biển ở quận Shinagawa.\n\nTrên sân thượng, một đội tác chiến ma thuật sư trong bộ đồ chiến đấu kín mít như lai giữa áo choàng và áo giáp đang dựng lều chỉ huy. Thấy ba người chúng tôi bất ngờ xông vào, họ quay lại rồi xôn xao đầy căng thẳng.\n\nNhưng khi Hiyori giơ chiếc thẻ Hollow Silver lên cùng cây Kyanos cho họ xem, tính chất tiếng xôn xao liền chuyển sang vẻ phấn chấn.\n\nHiyori cất thẻ vào trong áo, vừa phủi bụi trên quần áo và chỉnh lại cổ áo cho tôi vừa dặn đi dặn lại."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "「大利。これ以上絶対近づこうとするなよ？　この距離なら何が相手でも絶対に護ってやれるが、この先は保証できない」\n\n「オッケーオッケー。いやー、一度ナマで怪獣バトル見たかったんだよなぁ！」\n\n「緊張感無さ過ぎませんか」\n\nマモノくんが何か言ってるけど、俺にだって緊張感ぐらいはある。\n\nヒヨリが大丈夫だと言ったから、大丈夫だと信じているだけだ。ヒヨリが俺を危険地帯に連れて来る訳ないからな。マジでここは安全だと思って良い。",
+      "vi_text": "\"Oori. Tuyệt đối không được lại gần hơn nữa đâu đấy? Ở khoảng cách này thì dù đối thủ là gì em cũng nhất định bảo vệ được cho anh, nhưng đi xa hơn nữa thì em không đảm bảo đâu.\"\n\n\"Ok ok. Chà, anh cũng muốn xem tận mắt một trận chiến quái thú một lần cho biết mà!\"\n\n\"Không phải cậu thiếu cảm giác căng thẳng quá mức sao?\"\n\nMamono-kun có nói gì đó, nhưng ít ra tôi cũng có chút cảm giác căng thẳng chứ.\n\nChỉ là Hiyori đã bảo không sao nên tôi tin là không sao thôi. Đời nào Hiyori lại đưa tôi vào khu vực nguy hiểm được. Thật sự có thể yên tâm là chỗ này an toàn."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "商社屋上の縁の欄干に手をつき海を遠望すると、東京湾洋上では今まさに四頭竜ティアマトと睨み屋ゲイザーくんの戦いが勃発したところだった。翼長100ｍほどもあろうかというクソデカ黄金竜と、その半分ほどの大きさのクソデカ目玉がゴン太ビームを撃ちあう。\n\nティアマトの雷撃っぽい金色ビームとゲイザーくんの紫ビームは空中で衝突し、爆発して大規模な衝撃波を発生させ大波を起こした。\n\n衝突の十数秒後に俺達のいるところまで圧のある風が届き、攻撃の威力を肌に伝える。\n\n「すっげぇ迫力……！　それにしてもマモノくんの地下室デカくね？」",
+      "vi_text": "Chống tay lên lan can ở mép sân thượng công ty thương mại nhìn ra phía biển, ngoài khơi Vịnh Tokyo lúc này vừa đúng lúc bùng nổ trận chiến giữa Tứ Đầu Long Tiamat và Gazer-kun. Con rồng vàng to đùng có sải cánh chừng 100 m và quả nhãn cầu to đùng lớn bằng khoảng một nửa con rồng đang bắn qua bắn lại những chùm tia to tướng.\n\nChùm tia vàng kim giống tia sét của Tiamat và chùm tia màu tím của Gazer-kun va chạm giữa không trung, phát nổ tạo ra một đợt sóng xung kích quy mô lớn và dựng lên những cơn sóng lớn.\n\nHơn mười giây sau cú va chạm, luồng gió mang đầy áp lực thổi tới tận chỗ chúng tôi đứng, truyền cảm giác về uy lực của đòn tấn công lên da thịt.\n\n\"Hoành tráng quá...! Cơ mà tầng hầm nhà Mamono-kun to thế cơ à?\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "vi_paragraph_start_lines": [
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "jp_text": "全長50ｍの魔物を格納しておける地下室はもうシェルターだろ。\n\n大怪獣バトルから目を離さず呟くと、隣に立つマモノくんは驚きを滲ませ言った。\n\n「ゲイザーくんは怒ると空気を吸い込んで膨らむんですよ。しかし今までは３ｍ程にしか……あれほど巨大になっているのを見るのは私も初めてです」\n\nなるほどね。ゲイザーくんも戦闘態勢って事か。\n\n初撃の衝突の後、二体の甲類魔物は距離を詰め組み付き合った。ティアマトの四つの顎がゲイザーくんの巨体に喰らい付けば、ゲイザーくんはその長い七本の触手でティアマトの首を強力に絞め上げた。",
+      "vi_text": "Cái tầng hầm chứa được cả một con ma vật dài 50 m thì đúng là hầm trú ẩn rồi còn gì.\n\nTôi không rời mắt khỏi trận chiến đại quái thú mà lẩm bẩm, thì Mamono-kun đứng bên cạnh để lộ vẻ ngạc nhiên rồi nói.\n\n\"Gazer-kun khi tức giận sẽ hít không khí rồi phồng to lên đấy. Nhưng từ trước đến nay cậu ấy chỉ phồng lên khoảng 3 m thôi... Đến tôi cũng lần đầu thấy cậu ấy khổng lồ đến mức kia.\"\n\nRa vậy. Tức là Gazer-kun cũng đang vào thế chiến đấu rồi.\n\nSau cú đụng độ đầu tiên, hai con ma vật hạng Giáp áp sát rồi lao vào vật lộn với nhau. Bốn cái hàm của Tiamat cắn chặt vào thân hình khổng lồ của Gazer-kun, còn Gazer-kun dùng bảy chiếc xúc tu dài của mình siết chặt lấy cổ Tiamat với lực cực mạnh."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "vi_paragraph_start_lines": [
+        159,
+        161,
+        163,
+        165,
+        167
+      ],
+      "jp_text": "巨大怪獣の激突は海に幾度もの大波を起こし、沿岸部を襲う津波が船舶を次々と転覆させ、埠頭を洗っていくのが見える。\n\nおっと、今回の事件による物的被害ゼロは早速不可能になったようだな。\n\nと思った途端、突然ティアマトが三体に分身して奮戦するゲイザーくんを包囲した。\n\n驚いて目を見開いたゲイザーくんが絡みつきを解いた途端、太いビームを撃ち込まれ怒りの咆哮を上げる。\n\n俺は思わず身を乗り出した。ああ、ゲイザーくんがッ！",
+      "vi_text": "Cuộc đụng độ của hai con quái thú khổng lồ nhiều lần tạo ra sóng lớn trên biển, có thể thấy những đợt sóng thần ập vào vùng ven bờ làm lật úp hết tàu thuyền này đến tàu thuyền khác và tràn qua cả cầu cảng.\n\nỒ, xem ra mục tiêu không có thiệt hại vật chất trong vụ lần này đã sớm bất khả thi rồi.\n\nNgay lúc tôi vừa nghĩ vậy, Tiamat đột nhiên phân thân thành ba con rồi bao vây Gazer-kun đang gắng sức chiến đấu.\n\nGazer-kun kinh ngạc trợn tròn mắt, vừa buông thế khóa ra thì lập tức bị bắn thẳng một chùm tia lớn vào người, khiến nó gầm lên giận dữ.\n\nTôi bất giác nhoài người về phía trước. Ôi, Gazer-kun kìa!"
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        169,
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "「あのドラゴン分身魔法使えんの！？　ズルだろ！」\n\n「いえ、あれは幻の魔法使いの幻影でしょう」\n\n「幻の……誰だって？」\n\n「東京魔女集会の魔法使いですよ。ほら、透明人間の」\n\n「なるほど……？」",
+      "vi_text": "\"Con rồng kia biết dùng ma pháp phân thân à!? Ăn gian thế!\"\n\n\"Không, đó hẳn là ảo ảnh của Huyễn Ảnh Pháp Sư.\"\n\n\"Huyễn Ảnh... là ai cơ?\"\n\n\"Là pháp sư thuộc Hội Đồng Phù Thủy Tokyo đấy. Cái người tàng hình đó mà.\"\n\n\"Ra thế...?\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "vi_paragraph_start_lines": [
+        179,
+        181,
+        183,
+        185,
+        187
+      ],
+      "jp_text": "全く聞き覚えは無いが、現代にはそういう奴がいるらしい。\n\nそりゃそうか。寿命で去った超越者もいれば、新しく生まれた超越者もいる。東京魔女集会の顔ぶれも変わっているのだろう。\n\nというかティアマトの幻影を出したって事は、人類ティアマト側に味方してない？\n\nどーなってるんですかそこの所は。\n\nゲイザーくん応援隊としてティアマトの肩を持つ人類に文句をつけたいところだが、俺にピリピリした魔術師部隊の皆さんにクレームをつける度胸はない。なんか大砲やら魔法陣やら魔法金属のインゴットやらの点検に忙しそうだし。",
+      "vi_text": "Tôi hoàn toàn chưa từng nghe tới, nhưng xem ra thời hiện đại có một người như thế.\n\nCũng phải thôi. Có những người siêu việt đã ra đi vì hết tuổi thọ, cũng có những người siêu việt mới xuất hiện. Thành phần của Hội Đồng Phù Thủy Tokyo chắc cũng đã thay đổi rồi.\n\nCơ mà tạo ra ảo ảnh của Tiamat, chẳng phải nghĩa là nhân loại đang đứng về phía Tiamat sao?\n\nChỗ đó rốt cuộc là đang xảy ra chuyện gì vậy?\n\nVới tư cách thành viên hội cổ vũ Gazer-kun, tôi rất muốn phàn nàn về chuyện nhân loại lại bênh Tiamat, nhưng tôi không có gan đi khiếu nại với mấy vị trong đội ma thuật sư đang căng như dây đàn kia. Trông họ cũng đang bận kiểm tra đủ thứ từ đại bác, ma pháp trận cho tới thỏi kim loại ma pháp nữa."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "vi_paragraph_start_lines": [
+        189,
+        191,
+        193,
+        195,
+        197
+      ],
+      "jp_text": "仕方なく文句を言う代わりに難しい顔をしているヒヨリと偉いっぽい人の会話に耳を澄ませた。\n\n「――――試作生物兵器の緊急出動だと？　そんな事を誰が言った？」\n\n「魔物研究企業クラノムの葦沢博士です。都心で発生した恐るべき脅威に対処するため、研究中の甲１類魔物を出動させたと」\n\n「嘘だな。その博士とは別口のクラノム社員から私に情報提供があったが、話が食い違っている。その情報筋によれば、逆だ」\n\n「逆、と言いますと？」",
+      "vi_text": "Đành chịu, thay vì phàn nàn, tôi dỏng tai nghe cuộc trò chuyện giữa Hiyori đang mang vẻ mặt nghiêm trọng và người trông có vẻ là cấp trên.\n\n\"......Triển khai khẩn cấp vũ khí sinh học thử nghiệm sao? Ai nói chuyện đó?\"\n\n\"Là Tiến sĩ Ashizawa của công ty nghiên cứu ma vật Kranom. Ông ta nói đã điều động con ma vật hạng Giáp 1 đang nghiên cứu để đối phó với mối đe dọa đáng sợ xuất hiện ở trung tâm thành phố.\"\n\n\"Nói dối đấy. Tôi đã nhận được tin báo từ một nhân viên Kranom khác không liên quan đến gã tiến sĩ đó, nhưng lời kể lại trái ngược nhau. Theo nguồn tin đó, mọi chuyện hoàn toàn ngược lại.\"\n\n\"Ngược lại, ý ngài là sao?\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "vi_paragraph_start_lines": [
+        199,
+        201,
+        203,
+        205,
+        207
+      ],
+      "jp_text": "「襲撃者はティアマトだ。ゲイザーは東京を護るためティアマトを迎撃している。クラノムは自社の管理不行き届きによるティアマト暴走の責任から逃れようとしているようだな」\n\n「…………。確かですか？」\n\n「情報の裏取りはそちらでやれ。そういう事情だから、私はティアマトを優先的に始末する。ゲイザーには暴れない限り手を出さない。幻の魔法使いを引かせろ、巻き添えにはしたくない」\n\n「むぅ……了解しました。月居二曹！　幻の魔法使いに通信飛ばせ！　撤退だ！　青の魔女が動く！」\n\n偉い人の指示に目玉の使い魔に囲まれてんやわんやしている通信の人が頷き、指示を飛ばす。ヒヨリは屈伸と伸脚をして何やら足をほぐし始める。",
+      "vi_text": "\"Kẻ tập kích là Tiamat. Gazer đang chặn đánh Tiamat để bảo vệ Tokyo. Xem ra Kranom đang định trốn tránh trách nhiệm về việc Tiamat mất kiểm soát do lỗi quản lý của công ty mình.\"\n\n\"...... Chuyện đó có chắc chắn không?\"\n\n\"Việc kiểm chứng thông tin thì bên các anh tự làm đi. Tình hình là vậy nên tôi sẽ ưu tiên xử lý Tiamat. Chừng nào Gazer không nổi loạn thì tôi sẽ không động tới nó. Cho rút Huyễn Ảnh Pháp Sư về đi, tôi không muốn làm anh ta bị vạ lây.\"\n\n\"Hừm... Đã rõ. Trung sĩ nhì Tsukii! Gửi liên lạc cho Huyễn Ảnh Pháp Sư! Rút lui thôi! Lam Phù Thủy sắp ra tay!\"\n\nNghe lệnh của người chỉ huy, nhân viên liên lạc đang quay cuồng giữa đám mắt sử ma liền gật đầu rồi truyền lệnh đi. Còn Hiyori thì bắt đầu co duỗi gối và giãn chân để làm nóng đôi chân."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "vi_paragraph_start_lines": [
+        209,
+        211,
+        213,
+        215,
+        217
+      ],
+      "jp_text": "ヒヨリが出れば大怪獣バトルは終わる。\n\nまあ、これは娯楽ショーでは無いのだ。もうちょっと見ていたいと思っても口に出すのは流石にマズい。\n\n滅多に見られない大怪獣バトルを目に焼き付けようと戦況に目を戻すと、ちょうどティアマトの真上をとったゲイザーくんが一本減って六本になった触手を束ね、オーロラのような虹色ビームを四頭竜に叩き込むところだった。\n\nところがそのビームに貫かれたティアマトは幻のように消え去り、代わりに透明化していた本物のティアマトが現れゲイザーくんに強烈な黄金ビームを撃ち込む。\n\n誤報とはいえ敵に味方してしまった幻の魔法使いのバッド・アシストによってビームの直撃を喰らったゲイザーくんは吹き飛ばされ、海面をバウンドし、臨海部の大型倉庫に突っ込んだ。",
+      "vi_text": "Hiyori mà ra tay thì trận chiến đại quái thú sẽ kết thúc.\n\nChà, đây đâu phải chương trình giải trí. Dù muốn xem thêm một chút nữa nhưng nói ra thành lời thì đúng là không ổn.\n\nĐể ghi nhớ thật kỹ trận chiến đại quái thú hiếm khi được thấy này, tôi nhìn lại về phía chiến trường thì thấy Gazer-kun vừa chiếm được vị trí ngay phía trên Tiamat, đang chụm sáu chiếc xúc tu còn lại sau khi mất một chiếc để giáng một chùm tia bảy sắc như cực quang xuống con rồng bốn đầu.\n\nThế nhưng, con Tiamat bị chùm tia đó xuyên qua lại tan biến như ảo ảnh, thay vào đó con Tiamat thật đang tàng hình hiện ra rồi bắn một chùm tia vàng kim cực mạnh vào Gazer-kun.\n\nDù là do tin báo sai, nhưng pha hỗ trợ tai hại khi lỡ đứng về phía kẻ địch của Huyễn Ảnh Pháp Sư đã khiến Gazer-kun trúng trực diện chùm tia. Nó bị hất văng, nảy lên trên mặt biển rồi đâm sầm vào một nhà kho lớn ở khu ven biển."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "jp_text": "ゲイザーくんは全身から血を流し、弱々しくもがき、萎んでいく。\n\n「うああっ……！」\n\nマモノくんが身を乗り出し、まるで自分が攻撃されたかのような悲痛な声を上げる。\n\nやばい。ゲイザーくんがピンチだ！\n\n「ヒヨリ、早く早くッ！」",
+      "vi_text": "Gazer-kun chảy máu khắp người, vùng vẫy yếu ớt rồi dần xẹp xuống.\n\n\"Uaa...!\"\n\nMamono-kun nhoài người ra, thốt lên tiếng kêu đau đớn như thể chính mình vừa bị tấn công.\n\nNguy rồi. Gazer-kun đang gặp nguy hiểm!\n\n\"Hiyori, nhanh lên, nhanh lên!\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 229,
+      "vi_end_line": 237,
+      "vi_paragraph_start_lines": [
+        229,
+        231,
+        233,
+        235,
+        237
+      ],
+      "jp_text": "「任せろ」\n\n俺が腕を振って催促すると、ヒヨリは頷き、弾丸のように駆けだした。\n\nいや、弾丸よりも速いかも知れない。\n\n屋上を飛び出したヒヨリは宙を爆走し、ソニックブームを出しながらみるみるティアマトへ距離を詰めていく。\n\n速い！　速過ぎる。",
+      "vi_text": "\"Cứ để em.\"\n\nTôi vung tay giục, Hiyori liền gật đầu rồi lao đi như một viên đạn.\n\nKhông, có khi còn nhanh hơn cả viên đạn nữa.\n\nPhóng ra khỏi sân thượng, Hiyori lao vút trên không trung, tạo ra tiếng nổ siêu thanh khi nhanh chóng thu hẹp khoảng cách với Tiamat.\n\nNhanh quá! Quá nhanh."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 239,
+      "vi_end_line": 247,
+      "vi_paragraph_start_lines": [
+        239,
+        241,
+        243,
+        245,
+        247
+      ],
+      "jp_text": "魔術師隊の面々も思わず仕事の手を止め、口を半開きにして目を剝きポカンと見送る他ない。\n\nマモノくんが唖然として言った。\n\n「馬鹿な。魔力で道を作っている……！？」\n\n「それ凄いのか？」\n\n「か、神業です。詠唱魔法とは魔力の動きが違う。彼女は何をしているんだ？　人智を超えているという事しか分からない！」",
+      "vi_text": "Các thành viên đội ma thuật sư cũng bất giác dừng công việc, há hốc miệng trợn tròn mắt, chỉ biết ngơ ngác nhìn theo.\n\nMamono-kun sửng sốt thốt lên.\n\n\"Không thể nào. Đang tạo ra đường đi bằng ma lực...!?\"\n\n\"Chuyện đó lợi hại đến vậy à?\"\n\n\"Đ-đó là kỹ nghệ thần thánh đấy. Chuyển động của ma lực khác hẳn ma pháp niệm chú. Cô ấy đang làm gì thế này? Tôi chỉ hiểu mỗi một điều là nó vượt ngoài trí tuệ nhân loại!\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 249,
+      "vi_end_line": 257,
+      "vi_paragraph_start_lines": [
+        249,
+        251,
+        253,
+        255,
+        257
+      ],
+      "jp_text": "河童マスクから目が飛び出しそうなほど驚いているマモノくんと違い、俺には魔力の動きが視えない。しかし何をやっているのかは分かる。\n\nヒヨリは無詠唱魔法で宙に道を作り、超絶自己強化をかけて音速で疾走しているのだ。\n\n俺の彼女はすごいなー、すごいなー、とは思っていたが、魔力コントロールができる人の目からは凄いどころか神域に見えるらしい。\n\nヒヨリ、お前はもう魔神を名乗っていいらしいぞ。\n\n超越者すらも超越しつつあるヒヨリは十数秒で彼我の距離を詰め切った。米粒より小さく見えるヒヨリが、100ｍ級の黄金竜に突進し、何度も激烈な衝撃波を与え沿岸部から引き離していく。",
+      "vi_text": "Khác với Mamono-kun đang kinh ngạc đến mức mắt như muốn lồi ra khỏi chiếc mặt nạ kappa, tôi không nhìn thấy chuyển động của ma lực. Tuy nhiên, tôi vẫn biết cô ấy đang làm gì.\n\nHiyori đang dùng ma pháp vô niệm tạo ra con đường trên không, rồi kích hoạt tự cường hóa cực đại để chạy nước rút với tốc độ âm thanh.\n\nTôi vẫn luôn nghĩ bạn gái mình đúng là giỏi thật, giỏi thật, nhưng dưới con mắt của người biết kiểm soát ma lực thì xem ra không chỉ dừng ở mức giỏi mà còn đạt tới cảnh giới thần thánh nữa.\n\nHiyori, xem ra em có thể tự xưng là ma thần rồi đấy.\n\nHiyori, người đang dần vượt qua cả người siêu việt, chỉ mất hơn mười giây để rút ngắn hoàn toàn khoảng cách giữa hai bên. Trông còn nhỏ hơn cả hạt gạo, Hiyori lao thẳng vào con rồng vàng cỡ 100 m, liên tiếp tung ra những đợt sóng xung kích dữ dội để đẩy nó ra xa khỏi khu ven bờ."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 259,
+      "vi_end_line": 267,
+      "vi_paragraph_start_lines": [
+        259,
+        261,
+        263,
+        265,
+        267
+      ],
+      "jp_text": "激怒したティアマトの黄金ビームは鏡のような巨大な円形盾に反射され、ティアマトの体を焼き焦がす。\n\nたまらず翼をはためかせ高度を上げ、態勢を整えようとするティアマトの真下の海面が白く凍り付いていく。\n\n見覚えのある予兆に、俺は叫んだ。\n\n「いけ、ヒヨリ。やっちまえ！」\n\nまるで俺の声援に応えるかのように、海上から一条の白い光線が撃ち上がる。",
+      "vi_text": "Chùm tia vàng kim của Tiamat đang nổi giận bị phản xạ lại bởi một tấm khiên tròn khổng lồ như gương, thiêu cháy chính cơ thể của nó.\n\nKhông thể chịu thêm được nữa, Tiamat vỗ cánh bay lên cao định chỉnh lại thế trận, thì mặt biển ngay bên dưới nó bắt đầu đóng băng trắng xóa.\n\nTrước dấu hiệu quen thuộc đó, tôi hét lên.\n\n\"Lên đi, Hiyori. Xử nó đi!\"\n\nNhư thể đáp lại tiếng cổ vũ của tôi, một tia sáng trắng từ mặt biển bắn vút lên."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 269,
+      "vi_end_line": 277,
+      "vi_paragraph_start_lines": [
+        269,
+        271,
+        273,
+        275,
+        277
+      ],
+      "jp_text": "その白い光線は、ティアマトやゲイザーくんのビームとは比較にならないほど細い。\n\nだが、それは青の魔女が愛用する大魔法だ。\n\n空中で大氷河魔法に貫かれたティアマトは翼を大きく広げた姿で即死し、凍り付き、美しい黄金四頭竜の氷像と化した。\n\n巨大な氷像が宙に浮かぶ力を失い、落下していく。海面にできた流氷を割って海中に落ち、見た事もないほど大きな水柱が高々と上がる。\n\nその水柱が空に描いた虹と、作戦指揮所から上がった大歓声をもって、大怪獣バトルは決着した。",
+      "vi_text": "Tia sáng trắng đó mảnh hơn hẳn, không thể so sánh với những chùm tia của Tiamat hay Gazer-kun.\n\nNhưng đó lại là đại ma pháp mà Lam Phù Thủy ưa dùng.\n\nBị ma pháp Đại Băng Hà xuyên thủng giữa không trung, Tiamat chết ngay lập tức trong tư thế dang rộng đôi cánh, đóng băng lại rồi hóa thành một bức tượng băng rồng bốn đầu màu vàng kim tuyệt đẹp.\n\nBức tượng băng khổng lồ mất lực nâng giữa không trung rồi rơi xuống. Nó đập vỡ lớp băng trôi trên mặt biển, lao xuống lòng biển và tạo nên một cột nước lớn chưa từng thấy vọt lên cao vút.\n\nCùng với chiếc cầu vồng mà cột nước đó vẽ nên trên bầu trời và tiếng reo hò vang dội từ sở chỉ huy tác chiến, trận chiến đại quái thú đã ngã ngũ."
+    }
+  ]
+}

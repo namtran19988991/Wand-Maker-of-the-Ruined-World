@@ -13,7 +13,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 - **Ngôn ngữ đích**: Tiếng Việt (`vi`).
 - **Dịch đủ 100% & Khớp gốc tối đa**: Dịch trọn vẹn toàn bộ nội dung, giữ đúng ý tứ, ngữ khí và sắc thái nguyên tác; tuyệt đối **không tóm tắt, không lược bỏ, không tự ý phóng tác**.
-- **Không giải nghĩa ngầm & Bảo toàn ngữ pháp**: Không tự ý diễn giải dài dòng khi câu gốc ngắn gọn, hàm súc; đồng thời giữ đầy đủ quan hệ ngữ pháp và thành phần bắt buộc của câu tiếng Việt. Quy chuẩn về giọng văn, tầng từ vựng, cú pháp/nhịp câu và chống tô vẽ thực hiện theo [quy tắc văn phong](02-anti-ai-style.md).
+- **Không giải nghĩa ngầm & Bảo toàn ngữ pháp**: Không tự ý diễn giải dài dòng khi câu gốc ngắn gọn, hàm súc; đồng thời giữ đầy đủ quan hệ ngữ pháp và thành phần bắt buộc của câu tiếng Việt. Khi nguyên tác tiếng Nhật tỉnh lược thành phần mà thiếu nó câu tiếng Việt bị cụt ý hoặc lơ lửng, được phép bù khung quy chiếu tối thiểu cho đối tượng đã hiển minh trong câu hoặc ngữ cảnh liền kề — tuyệt đối không suy diễn thêm thông tin, nguyên nhân hay sắc thái ngoài bản gốc. Quy chuẩn về giọng văn, tầng từ vựng, cú pháp/nhịp câu và chống tô vẽ thực hiện theo [quy tắc văn phong](02-anti-ai-style.md).
 - **Khoảng neo dung lượng hai đầu (Upper & Lower Reference Band)**: Tỷ lệ **số từ tiếng Việt trên số ký tự tiếng Nhật** trong `linter.py --aligned` là **công cụ hậu kiểm đối chiếu**, tuyệt đối không dùng để ép cắt chữ trong lúc đang chuyển ngữ:
   - **Khoảng chuẩn tự nhiên:** `0.50 – 0.85`.
   - **Trần trên (`> 0.88`):** Mốc rà soát từ bồi và giải nghĩa ngầm. Sau khi đối chiếu, giữ cách diễn đạt đủ nghĩa và tự nhiên, kể cả khi vượt mốc vì thuật ngữ hoặc thành phần ngữ pháp cần thiết.

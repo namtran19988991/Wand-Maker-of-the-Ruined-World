@@ -156,8 +156,22 @@ def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
     return rules
 
 
+def _is_inside_ascii_quotes(text: str, pos: int, initial_open: bool = False) -> bool:
+    """Xác định vị trí pos có nằm bên trong cặp ngoặc kép hội thoại ASCII ("...") hay không."""
+    in_quote = initial_open
+    for ch in text[:pos]:
+        if ch == '"':
+            in_quote = not in_quote
+    return in_quote
+
+
 def check_text_violations(
-    text: str, guide_rules: dict, warnings: list | None = None, context_rules: dict | None = None
+    text: str,
+    guide_rules: dict,
+    warnings: list | None = None,
+    context_rules: dict | None = None,
+    *,
+    in_dialogue: bool = False,
 ):
     """
     Hàm lõi kiểm tra một đoạn văn bản xem có vi phạm dấu câu, regex đặc thù hay từ cấm không.
@@ -219,6 +233,8 @@ def check_text_violations(
             has_uncovered = False
             for m in matches:
                 if banned_word == "cứ":
+                    if _is_inside_ascii_quotes(text_lower, m.start(), initial_open=in_dialogue):
+                        continue
                     prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
                     next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
                     if (prev_adj and prev_adj.group(1) in cu_pre_exempt) or (next_adj and next_adj.group(1) in cu_post_exempt):
@@ -482,6 +498,7 @@ def lint_file(file_path: Path, workspace_root: Path):
 
     # 2. Duyệt từng dòng trong file
     last_content_line = 0
+    in_dialogue_para = False
     for idx, line in enumerate(lines, start=1):
         line_clean = line.strip()
         if not line_clean:
@@ -494,10 +511,14 @@ def lint_file(file_path: Path, workspace_root: Path):
         last_content_line = idx
 
         context_warnings = []
-        for reason, fix in check_text_violations(line_clean, guide_rules, context_warnings, context_rules):
+        for reason, fix in check_text_violations(
+            line_clean, guide_rules, context_warnings, context_rules, in_dialogue=in_dialogue_para
+        ):
             errors.append((idx, line_clean, reason, fix))
         for reason, note in context_warnings:
             warnings.append((idx, reason, note))
+        if line_clean.count('"') % 2 == 1:
+            in_dialogue_para = not in_dialogue_para
 
     # In kết quả kiểm định
     print("=" * 80)
@@ -934,6 +955,7 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
             f"Dùng `aligner.py --peek <số_chương> --block {first_block}` để soi vị trí lệch đầu tiên."
         ))
 
+    in_dialogue_para = False
     for scene, (jp_paras, vi_paras) in zip(scenes, paragraph_pairs):
         b_id = scene["block_id"]
         vi_text = scene["vi_text"].strip()
@@ -951,8 +973,16 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
                 label += f" (bắt đầu dòng VI {vi_line})"
             jp_p = jp_paras[index] if paired and index < len(jp_paras) else ""
             context_warnings = []
-            for reason, fix in check_text_violations(vi_p, guide_rules, context_warnings, context_rules):
+            for reason, fix in check_text_violations(
+                vi_p,
+                guide_rules,
+                context_warnings,
+                context_rules,
+                in_dialogue=(in_dialogue_para if b_id != 0 else False),
+            ):
                 errors.append((label, vi_p, reason, fix))
+            if b_id != 0 and vi_p.count('"') % 2 == 1:
+                in_dialogue_para = not in_dialogue_para
             for reason, note in context_warnings:
                 m_term = re.search(r"'([^']+)'$", reason)
                 matched_term = m_term.group(1) if m_term else reason

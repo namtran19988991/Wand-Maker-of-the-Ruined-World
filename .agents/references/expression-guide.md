@@ -14,6 +14,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 - **Gộp các câu liền nhau** trong cùng đoạn (với thoại: cùng một lượt lời) khi chúng triển khai một ý và câu ghép đọc tự nhiên hơn. Tôn trọng chỗ nguyên tác ngắt riêng để tạo khoảng dừng hoặc nhấn mạnh.
 - **Chọn dấu ngắt theo chức năng:** Dùng dấu phẩy khi vế sau gắn với vế trước; dùng dấu chấm khi ý đã khép; dùng từ nối nếu cần làm rõ quan hệ có sẵn trong nguyên tác. Không sao chép máy móc vị trí dấu phẩy tiếng Nhật (`、`); trong chuỗi hành động nối tiếp, nên đặt dấu phẩy ngay sau vế có cụm tân ngữ/bổ ngữ dài rồi dùng “rồi” nối các hành động ngắn kế tiếp cho đúng nhịp thở tiếng Việt. Ví dụ `呪文の書き文字改造ができたら、次は筆記する。` giữ nhịp phẩy: *“Cải tạo xong chữ viết của thần chú, bước tiếp theo là viết nó ra.”*
 - **Diễn đạt lại theo nghĩa cụm/vế:** Dùng động từ trực tiếp thay danh từ hóa rườm rà (`thực hiện việc...`), lược chủ đề lặp khi chủ thể rõ, hoặc chuyển lối nói Nhật sang cách nói Việt tương đương mà vẫn giữ độ hàm súc. Ngược lại, khi nguyên tác dùng cụm danh từ gọn mà tiếng Việt đã có cách nói danh từ tự nhiên, giữ thẳng dạng danh từ sát gốc thay vì tự tách thành mệnh đề dài dòng (`liệu ... có ... hay không`).
+- **Tránh lỗi cú pháp dịch máy phổ biến:** Không bị động hóa vô lý (`được/bị`) cho cấu trúc chủ động khái quát tiếng Nhật (như `俗にいう` → *"Người ta thường gọi đó là..."* thay vì *"Thường được gọi là..."*); không lặp `thì` theo chủ đề `は` hoặc giữ nguyên cặp liên từ/khung thời điểm gây sai logic tiếng Việt (như `"Tuy... nên..."` từ `...から...けど`, `"Trong lúc..., gần mười phút sau..."`); không kẹp loại từ `"vị"` vô lối trước chức danh hoặc trực tiếp trước mệnh đề khuyết danh từ trung tâm (như `"của vị đã tới..."` → `"của người đã tới..."`).
 
 > **Ví dụ giữ nhịp gốc — Giữ trình tự hành động và ngắt phẩy:** Tách động tác nhíu mày bằng dấu phẩy, dùng “rồi” nối hai hành động tiếp theo.
 > - JP: `木和田は眉根を寄せて一度納刀し、両手を竜の魔女へ向けた。`
@@ -44,7 +45,7 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
 ### 1.3. Độc Thoại Ngắn Cụt Lột Tả Tính Cách / Trọng Tâm Cảm Xúc (Staccato Thought Fragments)
 - **Dấu hiệu nhận diện:** Câu kết thúc bằng danh từ trơ trọi hoặc tính từ cụt mang tính phán xét dứt khoát (`～アホの極みである`, `[Danh từ] + なのだ`, `～決まっている`).
 - **Lỗi bám máy:** Bôi thành câu đầy đủ chủ–vị sách vở làm mất nét lạnh lùng, dứt khoát của nhân vật.
-- **Cách xử lý:** Dùng câu cụt vừa đủ nghĩa để giữ điểm nhấn khẩu ngữ và phong thái nhân vật.
+- **Cách xử lý:** Dùng câu cụt vừa đủ nghĩa để giữ điểm nhấn khẩu ngữ và phong thái nhân vật. *(Ranh giới với Mục 1: chỉ giữ câu cụt cho câu phán xét/cảm xúc dứt khoát; với câu định danh hoặc giải thích mở đoạn mới bị tỉnh lược chủ thể như `俗にいう〜である`, vẫn bổ sung đại từ quy chiếu tối thiểu và tránh bị động thừa để câu không cụt lơ lửng.)*
 - **Ví dụ JP–VI:**
   - JP: `白鴉からしてみれば至極当然、アホの極みである。…つついたら消し飛ぶに決まっている。`
   - VI: *“Với Shirokarasu, chuyện đó là lẽ đương nhiên. Ngu hết chỗ nói. ...Chọc vào thì chỉ có nước tan xác.”*
@@ -215,13 +216,15 @@ Mỗi kỹ thuật dùng tiêu đề cấp ba có mã ổn định như `1.2` ho
   - JP: `俺だって「お前、入間に寝込み襲われて操られたんだって？　よわっ（笑）」とか言われたらイラッとするし。`
   - VI: *“Nếu có người nói với tôi rằng "Nghe bảo cậu bị Iruma đánh úp lúc đang ngủ rồi điều khiển à? Yếu thế (cười)" thì cũng bực mình chứ.”* *(Tránh: “Ngay cả tôi mà bị nói kiểu "..." thì cũng bực mình chứ.”)*
 
-### 3.6. Khớp Tầng Sắc Thái Theo Từng Cụm Từ & Chống Lan Truyền Khẩu Ngữ (No Colloquial Spillover)
-- **Dấu hiệu nhận diện:** Tự sự ngôi thứ nhất có giọng thoải mái (`俺`, `〜んが`, `〜かな`...) hoặc câu giải thích/so sánh chứa các từ trung tính (`急に`, `突然`, `不発`, `故障`, `非常に`...).
-- **Lỗi bám máy:** Lan truyền sắc thái khẩu ngữ sang cả câu, bẻ từ trung tính thành tiếng lóng/khẩu ngữ bỗ bã để tránh cảm giác dịch cứng.
-- **Cách xử lý:** Định vị tầng sắc thái ở cấp từng cụm/vế qua 3 tín hiệu (*mục đích phát ngôn*, *mặt chữ JP tại vị trí đó*, *chủ thể/quan hệ*); mặc định dùng từ phổ thông trung tính cho từ trung tính, chỉ dùng khẩu ngữ mạnh khi chính vị trí đó trong JP mang sắc thái tương đương.
+### 3.6. Khớp Tầng Sắc Thái Theo Từng Cụm Từ — Chống Lan Truyền Khẩu Ngữ & Thuật Ngữ Khô Cứng (Register & Colloquial Frequency)
+- **Dấu hiệu nhận diện:** Tự sự ngôi thứ nhất có giọng thoải mái (`俺`, `〜んが`, `〜かな`...) hoặc câu giải thích/so sánh chứa các từ trung tính (`急に`, `突然`, `不発`, `故障`, `非常に`...); **hoặc** từ Hán-Nhật quen miệng trong tiếng Nhật (`鈍器`...) xuất hiện trong lời kể đời thường, hội thoại hay phép ví von nhưng từ dịch sát nghĩa tiếng Việt lại rơi vào thuật ngữ chuyên ngành hẹp (pháp y, y khoa, kỹ thuật, thuật ngữ game...).
+- **Lỗi bám máy:** Lan truyền sắc thái khẩu ngữ sang cả câu (bẻ từ trung tính thành tiếng lóng/khẩu ngữ bỗ bã để tránh cảm giác dịch cứng), **hoặc** bám mặt chữ dịch ra từ đúng nghĩa từ điển chuyên ngành nhưng khô cứng, hiếm gặp trong giao tiếp đời thường tiếng Việt (`"vật tày"`, `"vũ khí tày"`).
+- **Cách xử lý:** Định vị tầng sắc thái ở cấp từng cụm/vế qua 3 tín hiệu (*mục đích phát ngôn*, *mặt chữ JP tại vị trí đó*, *chủ thể/quan hệ*): *(1) Chiều chống lan truyền khẩu ngữ:* mặc định dùng từ phổ thông trung tính cho từ trung tính, chỉ dùng khẩu ngữ mạnh khi chính vị trí đó trong JP mang sắc thái tương đương; *(2) Chiều chống thuật ngữ khô cứng (chốt chặn 2 chiều):* trong lời kể đời thường, hội thoại hoặc phép ví von (nơi nét nghĩa chuyên môn hẹp như *"tày/không lưỡi"* không ảnh hưởng sự kiện hay cơ chế), ưu tiên từ phổ thông tiếng Việt tương đương về sắc thái và chức năng hình ảnh (`鈍器` → `"hung khí"`), không tự cụ thể hóa sang món đồ không có trong gốc — ngược lại, trong cảnh điều tra, y khoa, chiến đấu hoặc giải thích cơ chế mà chi tiết phân biệt chuyên môn có vai trò sự kiện thực sự, bắt buộc giữ đúng thuật ngữ chính xác (`"vật tày"`).
 - **Ví dụ JP–VI:**
   - JP: `俺には魔力コントロールの感覚が分からんが、今までモールス信号で操作していたのに、急にキーボード操作を要求されたような難易度差があるらしい。`
   - VI: *“Tôi không hiểu cảm giác kiểm soát ma lực, nhưng có vẻ độ khó chênh lệch giống như việc đang quen điều khiển bằng mã Morse thì bỗng nhiên lại bị bắt dùng bàn phím vậy.”* *(Tránh: “...mà đùng một cái bị bắt dùng bàn phím vậy.” — giữ sắc thái trung tính của `急に`.)*
+  - JP: `子供の喧嘩に鈍器を持った大人が殴り込んだが如き三つ巴はティアマト排除で終わっている。`
+  - VI: *“Cuộc hỗn chiến tay ba, không khác nào cảnh người lớn cầm hung khí xông vào trận đánh nhau của bọn trẻ, đã kết thúc sau khi Tiamat bị tiêu diệt.”* *(Tránh: “...cầm vật tày...” / “...cầm vũ khí tày...” — ưu tiên từ phổ thông quen miệng cho phép ví von đời thường thay vì thuật ngữ pháp y/game khi nét nghĩa "tày/không lưỡi" không có vai trò sự kiện.)*
 
 ### 3.7. Quy Gọn Cách Diễn Đạt Vòng Vo / Chồng Lớp Đặc Thù Tiếng Nhật (Concise Natural Phrasing)
 - **Dấu hiệu nhận diện:** Bản gốc tiếng Nhật dùng cặp cụm đồng nghĩa tăng cường (`望むがまま自由自在`, `自然発生天然モノ`), lặp nhiều lớp cùng chức năng (`さぞや...とお見受けする`, `散々...を繰り返す`), khung phân tầng/quy chiếu gián tiếp (`Aの中でもBの者`, `それを前提としたB`), trạng từ Hán-Nhật giải thích dài (`無差別に減衰される`), hoặc thành phần trùng nghĩa hiển nhiên với từ/vế ngay liền kề (`人間一人暮らし` — *sống một mình không có người khác*, `これまでの人生で...ない` — *suốt cuộc đời cho đến nay*, `一瞬で...` khi câu đã dùng *liền*).

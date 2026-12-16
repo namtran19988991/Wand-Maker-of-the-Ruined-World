@@ -1320,6 +1320,17 @@ def lint_system_self_check(workspace_root: Path) -> bool:
     if "anti-ai-guide" in rubric_text or "style-guide" in rubric_text:
         errors.append("style-audit-rubric.md vi phạm Black-Box (nhắc tới anti-ai-guide hoặc style-guide).")
 
+    stop_words = {"và", "của", "cho", "với", "trong", "khi", "các", "một", "theo", "hay", "hoặc", "từ", "để", "là", "về", "không"}
+
+    def _title_tokens(text: str) -> set[str]:
+        return {w for w in re.findall(r"[^\W\d_]+", text.lower()) if w not in stop_words}
+
+    eg_title_tokens = {
+        code: _title_tokens(re.sub(r"^###\s+\d+\.\d+\.\s*", "", eg_items[code].splitlines()[0]))
+        for code in tech_codes
+    }
+    eg_ref_re = re.compile(r"`?expression-guide\.md`?\s+Mục\s+(\d+\.\d+)(?:\s*\(([^()]+)\))?")
+
     for doc_path in list((agents_dir / "rules").rglob("*.md")) + list((agents_dir / "agents").rglob("*.md")) + list((agents_dir / "skills").rglob("*.md")) + list(ref_dir.glob("*.md")):
         txt = doc_path.read_text(encoding="utf-8")
         rel_doc = doc_path.relative_to(workspace_root)
@@ -1328,6 +1339,24 @@ def lint_system_self_check(workspace_root: Path) -> bool:
         if doc_path.name != "SKILL.md" or doc_path.parent.name != "guide-maintainer":
             if "translation-learner" in txt:
                 errors.append(f"{rel_doc} còn tham chiếu cũ tới 'translation-learner'.")
+        for m in eg_ref_re.finditer(txt):
+            ref_code, ref_label = m.group(1), m.group(2)
+            if ref_code not in tech_codes:
+                errors.append(f"{rel_doc} dẫn chiếu mã kỹ thuật không tồn tại: expression-guide.md Mục {ref_code}.")
+                continue
+            if ref_label:
+                label_tokens = _title_tokens(ref_label)
+                self_overlap = len(label_tokens & eg_title_tokens[ref_code])
+                best_other, best_overlap = max(
+                    ((c, len(label_tokens & toks)) for c, toks in eg_title_tokens.items() if c != ref_code),
+                    key=lambda kv: kv[1],
+                    default=("", 0),
+                )
+                if best_other and best_overlap >= 3 and (self_overlap == 0 or best_overlap >= self_overlap + 2):
+                    errors.append(
+                        f"{rel_doc} dẫn chiếu lệch mã mục: 'expression-guide.md Mục {ref_code} ({ref_label})' "
+                        f"khớp tiêu đề Mục {best_other} thay vì Mục {ref_code}."
+                    )
 
     print("=" * 80)
     print("KIỂM ĐỊNH TÍNH NHẤT QUÁN HỆ THỐNG HƯỚNG DẪN (--self-check)")

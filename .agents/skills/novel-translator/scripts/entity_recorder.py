@@ -111,7 +111,15 @@ def add_character(workspace: Path, jp: str, vi: str, role: str) -> bool:
     return True
 
 
-def add_relationship(workspace: Path, speaker_a: str, speaker_b: str, pronoun_a: str, pronoun_b: str, note: str) -> bool:
+def add_relationship(
+    workspace: Path,
+    speaker_a: str,
+    speaker_b: str,
+    pronoun_a: str,
+    pronoun_b: str,
+    note: str,
+    update: bool = False,
+) -> bool:
     rels_file = workspace / ".agents" / "references" / "relationships.md"
     if not rels_file.exists():
         print(f"❌ [ERROR] Không tìm thấy: {rels_file}")
@@ -125,12 +133,19 @@ def add_relationship(workspace: Path, speaker_a: str, speaker_b: str, pronoun_a:
 
     content = rels_file.read_text(encoding="utf-8")
     lines = content.splitlines()
+    new_row = f"| {speaker_a.strip()} | {speaker_b.strip()} | **{pronoun_a.strip()}** | **{pronoun_b.strip()}** | {note.strip()} |"
 
     # Kiểm tra trùng lặp
-    for line in lines:
+    for idx, line in enumerate(lines):
         if line.startswith("|") and not line.startswith("|---") and not "Người nói" in line:
             cols = [c.strip() for c in line.split("|")[1:-1]]
             if len(cols) >= 2 and speaker_a.strip().lower() == cols[0].lower() and speaker_b.strip().lower() == cols[1].lower():
+                if update:
+                    lines[idx] = new_row
+                    rels_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+                    print("✅ [SUCCESS] Đã cập nhật quan hệ xưng hô trong relationships.md:")
+                    print(f"   👉 {new_row}")
+                    return True
                 print(f"⚠️ [WARN] Quan hệ giữa '{speaker_a}' và '{speaker_b}' đã tồn tại trong bảng!")
                 print(f"   👉 Đã có: {line.strip()}")
                 return True
@@ -145,7 +160,6 @@ def add_relationship(workspace: Path, speaker_a: str, speaker_b: str, pronoun_a:
         print("❌ [ERROR] Không tìm thấy bảng quan hệ trong relationships.md")
         return False
 
-    new_row = f"| {speaker_a.strip()} | {speaker_b.strip()} | **{pronoun_a.strip()}** | **{pronoun_b.strip()}** | {note.strip()} |"
     lines.insert(last_table_idx + 1, new_row)
 
     rels_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -531,6 +545,7 @@ def main():
     rel_parser.add_argument("--self-a", required=True, help="A tự xưng (duy nhất 1 đại từ, cấm dùng '/')")
     rel_parser.add_argument("--call-b", required=True, help="A gọi B (duy nhất 1 đại từ, cấm dùng '/')")
     rel_parser.add_argument("--note", default="", help="Ghi chú, thái độ, biến thể dẫn chuyện")
+    rel_parser.add_argument("--update", action="store_true", help="Cập nhật lại đại từ/ghi chú nếu cặp quan hệ đã tồn tại")
 
     # 3. Glossary parser
     gloss_parser = subparsers.add_parser("glossary", help="Thêm thuật ngữ mới vào glossary.md")
@@ -569,7 +584,7 @@ def main():
     if args.command == "character":
         success = add_character(workspace, args.jp, args.vi, args.role)
     elif args.command == "relationship":
-        success = add_relationship(workspace, args.a, args.b, args.self_a, args.call_b, args.note)
+        success = add_relationship(workspace, args.a, args.b, args.self_a, args.call_b, args.note, update=args.update)
     elif args.command == "glossary":
         if args.list:
             success = list_glossary_categories()

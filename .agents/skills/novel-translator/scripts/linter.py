@@ -364,10 +364,10 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.4, vd: 'hứng chịu', 'nuốt hết', 'dành cả...').",
+                "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh (vd: 'hứng chịu', 'nuốt hết', 'dành cả...').",
             ))
 
-    # d5) Kiểm tra lối dẫn lời thoại/trích dẫn máy móc "... kiểu \"...\"" (expression-guide.md Mục 3.5)
+    # d5) Kiểm tra lối dẫn lời thoại/trích dẫn máy móc "... kiểu \"...\""
     kieu_quote_pattern = re.compile(
         r'(?<!\w)((?:[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+\s+)?'
         r'kiểu(?:\s+như)?(?:\s*[,:]\s+|\s+)["\'“])(?=\w)',
@@ -381,7 +381,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.5).",
+                "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh.",
             ))
 
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
@@ -394,24 +394,28 @@ def check_text_violations(
     return violations
 
 
-def _load_active_guidelines(preflight_file: Path) -> list[dict]:
-    """Đọc an toàn danh sách active_guidelines từ .preflight.json để nhắc rà ở Pha 3."""
+def _load_preflight_reminders(preflight_file: Path) -> tuple[dict | None, list[dict]]:
+    """Đọc chapter_profile (hoặc active_guidelines legacy) từ .preflight.json để nhắc rà ở Pha 3."""
     try:
         data = json.loads(preflight_file.read_text(encoding="utf-8-sig"))
     except (OSError, ValueError):
-        return []
+        return None, []
     if not isinstance(data, dict):
-        return []
+        return None, []
+    profile = data.get("chapter_profile")
+    if isinstance(profile, dict):
+        return profile, []
     guidelines = data.get("active_guidelines")
     if not isinstance(guidelines, list):
-        return []
-    return [g for g in guidelines if isinstance(g, dict) and str(g.get("code", "")).strip()]
+        return None, []
+    return None, [g for g in guidelines if isinstance(g, dict) and str(g.get("code", "")).strip()]
 
 
 def print_qa_summary_checklist(
     file_path: Path,
     preflight_ok: bool | None,
     title_ok: bool,
+    chapter_profile: dict | None = None,
     active_guidelines: list[dict] | None = None,
 ):
     print("-" * 80)
@@ -425,8 +429,29 @@ def print_qa_summary_checklist(
     print(f"  Tên file và tiêu đề: {status} ({file_path.name}).")
     print('  Đã quét: từ cấm, ký tự cấm, gạch đầu dòng thoại và dòng trống giữa các đoạn.')
     print('  Tự đối chiếu: độ đủ nghĩa, nhịp, ranh giới đoạn, nội tâm, xưng hô và cập nhật thực thể.')
-    if active_guidelines:
-        print(f"  📌 Rà mục tiêu theo active_guidelines của chương ({len(active_guidelines)} mục — áp dụng cả câu ngắn, không máy móc):")
+    if chapter_profile:
+        print("  📌 Rà mục tiêu theo chapter_profile của chương (áp dụng cả câu ngắn, không máy móc):")
+        pov = str(chapter_profile.get("pov_and_tone", "")).strip()
+        if pov:
+            print(f"    • Điểm nhìn & giọng: {pov}")
+        pronouns = chapter_profile.get("entity_pronouns")
+        if isinstance(pronouns, list):
+            clean_pronouns = [str(p).strip() for p in pronouns if str(p).strip()]
+            if clean_pronouns:
+                print(f"    • Đại từ thực thể mới: {'; '.join(clean_pronouns)}")
+        risks = chapter_profile.get("chapter_risks")
+        if isinstance(risks, list) and risks:
+            print(f"    • Rủi ro đặc thù ({len(risks)} mục):")
+            for item in risks:
+                if not isinstance(item, dict):
+                    continue
+                focus = str(item.get("focus", "")).strip()
+                lines_raw = item.get("sample_lines")
+                lines_str = ",".join(str(x) for x in lines_raw) if isinstance(lines_raw, list) else "?"
+                guardrail = str(item.get("guardrail", "")).strip()
+                print(f"      - {focus} [L{lines_str}]: {guardrail}")
+    elif active_guidelines:
+        print(f"  📌 Rà mục tiêu theo active_guidelines legacy ({len(active_guidelines)} mục — áp dụng cả câu ngắn, không máy móc):")
         for item in active_guidelines:
             code = str(item.get("code", "")).strip()
             lines_raw = item.get("sample_lines")
@@ -454,6 +479,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     errors = []
     warnings = []
     preflight_ok = None
+    chapter_profile: dict | None = None
     active_guidelines: list[dict] = []
 
     # 0. Chốt chặn cơ học: Kiểm tra Cổng Tiền Kiểm Tư Duy (.preflight.json)
@@ -469,7 +495,7 @@ def lint_file(file_path: Path, workspace_root: Path):
                 f"Main Agent bắt buộc phải tạo file .agents/resources/{ch_num}.preflight.json và chạy preflight_validator.py trước khi sang Pha 2 (Dịch tuần tự)!"
             ))
         else:
-            active_guidelines = _load_active_guidelines(preflight_file)
+            chapter_profile, active_guidelines = _load_preflight_reminders(preflight_file)
             try:
                 from preflight_validator import validate_preflight
                 # Tạm ngắt stdout khi validate ngầm để tránh in đúp báo cáo
@@ -531,7 +557,7 @@ def lint_file(file_path: Path, workspace_root: Path):
     if not errors:
         status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
         print(f"✅ [{status}] 0 lỗi cơ học trong {file_path.name}.")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok, active_guidelines=active_guidelines)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok, chapter_profile=chapter_profile, active_guidelines=active_guidelines)
         print("=" * 80)
         return True
     else:
@@ -541,7 +567,7 @@ def lint_file(file_path: Path, workspace_root: Path):
             print(f"  • Dòng {line_no:4d}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok, active_guidelines=active_guidelines)
+        print_qa_summary_checklist(file_path, preflight_ok, title_ok, chapter_profile=chapter_profile, active_guidelines=active_guidelines)
         print("=" * 80)
         return False
 
@@ -703,17 +729,28 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
             for reason, note in context_warnings:
                 warnings.append((prop_id, line_approx, reason, note))
 
-        # 2. Kiểm tra Độ dài 2 Nhánh (Phép Trừ cho Trụ cột 2-5; miễn cảnh báo tăng độ dài nếu sửa Trụ cột 1)
+        # 2. Kiểm tra Độ dài & Đủ Nghĩa (Phép Trừ cho Trụ cột 2, 3, 5; chênh nhẹ cho Trụ cột 4; miễn cho Trụ cột 1)
         curr_s = current_text.strip()
         prop_s = proposed_text.strip()
-        ref_text = str(prop.get("reference", ""))
-        is_pillar_1_fix = any(k in ref_text.lower() for k in ("trụ cột 1", "sai nghĩa", "gọt quá đà", "nén chữ"))
+        ref_lower = str(prop.get("reference", "")).lower()
+        is_pillar_1_fix = any(k in ref_lower for k in ("trụ cột 1", "sai nghĩa", "gọt quá đà", "nén chữ"))
+        is_pillar_4_fix = "trụ cột 4" in ref_lower
         if curr_s and len(prop_s) > len(curr_s) and not is_pillar_1_fix:
-            warnings.append((
-                prop_id, line_approx,
-                f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
-                "Đề xuất Trụ cột 2–5 phải ngắn hơn hoặc bằng bản Việt hiện tại. Đề xuất sửa nghĩa hoặc cú pháp thuộc Trụ cột 1 có thể dài hơn khi cần."
-            ))
+            delta = len(prop_s) - len(curr_s)
+            pct = delta / len(curr_s)
+            if is_pillar_4_fix:
+                if delta > 15 and pct > 0.15:
+                    warnings.append((
+                        prop_id, line_approx,
+                        f"Độ dài proposed_text ({len(prop_s)} ký tự, +{delta} / +{pct:.0%}) vượt biên chênh nhẹ của Trụ cột 4 (<= 15 ký tự hoặc <= 15%)",
+                        "Trụ cột 4 ưu tiên gọn; chỉ cho phép chênh nhẹ khi đổi thuật ngữ chuyên ngành khô cứng hoặc chỉnh khẩu khí thoại mà không thêm từ bồi."
+                    ))
+            else:
+                warnings.append((
+                    prop_id, line_approx,
+                    f"Độ dài proposed_text ({len(prop_s)} ký tự) > current_text ({len(curr_s)} ký tự)",
+                    "Đề xuất Trụ cột 2, 3, 5 phải ngắn hơn hoặc bằng bản Việt hiện tại. Trụ cột 1 được dài hơn khi sửa nghĩa/cú pháp; Trụ cột 4 được chênh nhẹ (<= 15 ký tự hoặc <= 15%)."
+                ))
 
         # 3. Kiểm tra Length Ceiling trên đoạn sau khi áp dụng proposed_text
         if aligned_scenes and curr_s:
@@ -876,7 +913,7 @@ def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
             return f"[{mode_tag} | JP có: {', '.join(hits[:3])} — cân nhắc thay 'không thể ...']"
         return f"[{mode_tag} | rà cấu trúc '... nổi' — cân nhắc thay 'không thể ...']"
     if matched_term.endswith(" trọn"):
-        return f"[{mode_tag} | rà cấu trúc '... trọn' — dịch thoát ý tự nhiên theo ngữ cảnh (expression-guide.md Mục 3.4)]"
+        return f"[{mode_tag} | rà cấu trúc '... trọn' — dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh]"
     return f"[{mode_tag}]"
 
 
@@ -1329,11 +1366,23 @@ def lint_system_self_check(workspace_root: Path) -> bool:
         code: _title_tokens(re.sub(r"^###\s+\d+\.\d+\.\s*", "", eg_items[code].splitlines()[0]))
         for code in tech_codes
     }
-    eg_ref_re = re.compile(r"`?expression-guide\.md`?\s+Mục\s+(\d+\.\d+)(?:\s*\(([^()]+)\))?")
+    eg_ref_re = re.compile(r"`?expression-guide\.md`?\s+Mục\s+`?(\d+\.\d+)`?(?:\s*\(([^()]+)\))?")
 
-    for doc_path in list((agents_dir / "rules").rglob("*.md")) + list((agents_dir / "agents").rglob("*.md")) + list((agents_dir / "skills").rglob("*.md")) + list(ref_dir.glob("*.md")):
+    doc_paths = (
+        list((agents_dir / "rules").rglob("*.md"))
+        + list((agents_dir / "agents").rglob("*.md"))
+        + list((agents_dir / "skills").rglob("*.md"))
+        + list(ref_dir.glob("*.md"))
+    )
+    criteria_doc = workspace_root / "tieu-chi-ban-dich.md"
+    if criteria_doc.exists():
+        doc_paths.append(criteria_doc)
+
+    for doc_path in doc_paths:
         txt = doc_path.read_text(encoding="utf-8")
         rel_doc = doc_path.relative_to(workspace_root)
+        if "zero-modification" in txt.lower():
+            errors.append(f"{rel_doc} còn chứa nhãn lỗi thời 'Zero-Modification'.")
         if "file:///c:/Users" in txt:
             errors.append(f"{rel_doc} chứa đường dẫn máy cục bộ cứng (file:///c:/Users).")
         if doc_path.name != "SKILL.md" or doc_path.parent.name != "guide-maintainer":

@@ -17,7 +17,7 @@ Mỗi nguyên tắc chỉ có **một vị trí định nghĩa chính thức**; 
 |---|---|
 | `rules/01-translation-core.md` | Trung thành 100%, ngôi kể, phân đoạn/`* * *`, dấu câu cơ bản, khoảng neo dung lượng, ưu tiên xung đột tiền lệ và bàn giao trung thực *(nạp `always_on`)*. |
 | `rules/02-anti-ai-style.md` | Định vị tầng từ vựng 2 chiều, Tiêu chuẩn cắt từ thừa, Mỏ neo 3 mức và **5 Trụ cột Văn phong** *(nạp `always_on`; không chứa quy trình CLI)*. |
-| `skills/novel-translator/` | Quy trình dịch 5 Pha (`SKILL.md`), tiền kiểm 2 tầng (`active_guidelines` + `locked_sentences`), nghiệp vụ Pha 5 và tiêu chí rà soát thủ công (`checklist.md`). |
+| `skills/novel-translator/` | Quy trình dịch 5 Pha (`SKILL.md`), tiền kiểm 2 tầng (`chapter_profile` + `locked_sentences`), nghiệp vụ Pha 5 và tiêu chí rà soát thủ công (`checklist.md`). |
 | `agents/novel-editor.md` | Sứ mệnh ngắn, **tường lửa Black-Box + phân quyền CLI** và hợp đồng JSON đầu ra của BTV. |
 | `skills/novel-style-audit/` | Quy trình kiểm toán 3 bước (`SKILL.md`); tiêu chí 5 Trụ cột, Độ dài 2 Nhánh và chuẩn đề xuất (`references/style-audit-rubric.md`). |
 | `skills/novel-studio/SKILL.md` | Quy trình và lệnh dựng/chạy/dừng Studio (`generate_reader_editor.py`, `serve_editor.py`, `stop_editor.py`). |
@@ -37,7 +37,7 @@ Mỗi nguyên tắc chỉ có **một vị trí định nghĩa chính thức**; 
 - **Tổng quát trước, liệt kê sau:** Ưu tiên diễn đạt thành nguyên tắc có điều kiện áp dụng/ngoại lệ rõ ràng; tránh biến tình huống đặc thù của 1 chương thành quy tắc cứng vĩnh viễn.
 - **Phân luồng kiến thức mới đúng đích:**
   - *Từ/cụm cấm cứng hoặc bẫy từ JP có tính quy luật:* đưa vào **đúng 1 bảng** của `anti-ai-guide.md` (Bảng 1: dịch máy/AI-ism; Bảng 2: tiên hiệp/kiếm hiệp/cổ trang; Bảng 3: chống nâng cấp động–tính từ). Bóc từ khóa lõi ngắn gọn; gắn tiền tố **`[Rà theo ngữ cảnh]`** ở Cột 4 cho từ phổ thông, từ đa nghĩa hoặc khẩu ngữ hợp lệ trong thoại để tránh cấm oan.
-  - *Kỹ thuật cú pháp, nhịp câu, giọng trần thuật, tầng từ vựng (Mục `3.6`):* cập nhật ví dụ hoặc bổ sung vào `expression-guide.md` (**không** mở tiểu mục `X.Y` mới cho lỗi từ đơn lẻ; tối đa 1–2 ví dụ `JP → VI` sạch Linter mỗi mục).
+  - *Kỹ thuật cú pháp, nhịp câu, giọng trần thuật, tầng từ vựng (Mục `2.2`):* cập nhật ví dụ hoặc bổ sung vào `expression-guide.md` (**không** mở tiểu mục `X.Y` mới cho lỗi từ đơn lẻ; tối đa 1–2 ví dụ `JP → VI` sạch Linter mỗi mục).
   - *Quy chuẩn đặc thù bộ truyện (Mục `1–10`):* cập nhật `style-guide.md`.
   - *Lỗi hệ thống lặp lại khi đối chiếu song ngữ:* thêm dấu hiệu nhận diện **khái quát** (hạn chế chèn từ/câu ví dụ cụ thể tạo thiên kiến) vào `style-audit-rubric.md` (`Trụ cột 1` hoặc `4`).
   - *Thực thể, xưng hô, biến thể (`alias`), câu niệm chú mới (Mục `3`):* chạy `entity_recorder.py search` trước rồi cập nhật qua `entity_recorder.py` (cú pháp tại `tooling-guide.md`).
@@ -51,7 +51,7 @@ Trước khi sửa các tệp dưới đây, bắt buộc bảo toàn nguyên v�
 - **`style-guide.md` (`style_extractor.py`, `context_matcher.py`):** Giữ cố định đánh số Mục `1–10`. Khi đổi nội dung cốt lõi của một mục, đồng bộ `STYLE_SUMMARIES` trong `style_extractor.py` và danh mục Mục 4.2 trong `context_matcher.py`.
 - **`expression-guide.md` (`style_extractor.py`, `linter.py`, `preflight_validator.py`):** Giữ nguyên mã tiêu đề `### X.Y.` và dùng đúng 4 nhãn chuẩn `- **Dấu hiệu nhận diện:**`, `- **Lỗi bám máy:**`, `- **Cách xử lý:**`, `- **Ví dụ JP–VI:**` (`- JP:` / `- VI:`).
 - **`glossary.md` (`entity_recorder.py`):** Giữ nguyên văn 11 tiêu đề `## 1.`–`## 11.`.
-- **`style-audit-rubric.md` & `report-schema.json` (`linter.py --audit`):** Giữ nhãn `"Trụ cột 1"` để nhận diện nhánh ngoại lệ độ dài sửa nghĩa/cú pháp.
+- **`style-audit-rubric.md` & `report-schema.json` (`linter.py --audit`):** Giữ nhãn `"Trụ cột 1"` (miễn cảnh báo độ dài khi sửa nghĩa/cú pháp) và `"Trụ cột 4"` (biên chênh nhẹ tầng từ vựng/khẩu khí).
 - **JSON Schemas (`preflight-schema.json`, `aligned-schema.json`, `report-schema.json`):** Mọi thay đổi trường đều phải đồng bộ với `preflight_validator.py`, `aligner.py` và `linter.py`.
 
 ---

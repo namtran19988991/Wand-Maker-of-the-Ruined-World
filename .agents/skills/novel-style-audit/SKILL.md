@@ -5,7 +5,7 @@ description: Kỹ năng kiểm toán văn phong Light Novel độc lập, soi ch
 
 # Kỹ Năng Kiểm Toán Đối Chiếu Song Ngữ & Tinh Gọn (Bilingual Fidelity Audit Skill)
 
-Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `novel-editor` thực thi việc đối chiếu song ngữ từ `.aligned.json`, bắt lỗi diễn đạt theo **Quy tắc Độ dài 2 Nhánh** và xuất báo cáo kiểm toán `.audit.json` đạt chuẩn Linter.
+Kỹ năng này cung cấp quy trình triển khai từng bước cho Subagent `novel-editor` thực thi việc đối chiếu song ngữ từ `.aligned.json`, bắt lỗi diễn đạt theo **Quy tắc Độ dài & Đủ Nghĩa** và xuất báo cáo kiểm toán `.audit.json` đạt chuẩn Linter.
 
 ---
 
@@ -70,13 +70,13 @@ flowchart TD
    - *Chốt chặn cách ly biểu cảm:* Chỉ học nguyên lý nhận diện lỗi và cách gọt/đặt vế từ ví dụ trong `expression-guide.md`; tuyệt đối không sao chép từ lóng hay khẩu khí đặc thù sang bối cảnh khác.
 
 2. **Thực hiện quy trình đối chiếu cho từng đoạn nghi vấn:**
-   - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, từ dịch đúng nghĩa từ điển/chuyên ngành nhưng khô cứng, hiếm gặp trong giao tiếp đời thường (Mục `3.6`), thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
+   - **Bước 2.0 — Đọc hiểu đơn ngữ tiếng Việt (`[Đọc xuôi VI]`):** Trước khi so từng chữ với bản Nhật, đọc riêng `vi_text` như một độc giả Việt bình thường để phát hiện mọi cụm từ ghép gượng/vô nghĩa, sai kết hợp từ, từ dịch đúng nghĩa từ điển/chuyên ngành nhưng khô cứng, hiếm gặp trong giao tiếp đời thường (Mục `2.2`), thiếu từ chức năng nối vế hoặc đứt mạch ngữ pháp (kể cả khi câu ngắn và sạch từ cấm của `linter.py`).
    - **Bước 2.1 — Soi gốc JP (`[Gốc JP]`)** xác định từng ý, chủ thể, quan hệ giữa các vế, điểm nhấn và sắc thái. Đối chiếu đủ các câu gốc liên quan nếu đề xuất gộp hoặc tách câu.
    - **Bước 2.2 — Chỉ điểm lỗi của `vi_text` (`[Lỗi của vi_text]`)** theo 5 Trụ cột tại `references/style-audit-rubric.md`. Xét cả câu và các câu liền kề trong đoạn. Giữ bản Việt đã đúng nghĩa và tự nhiên trong mạch. Nếu câu đứng riêng đã ổn nhưng làm đoạn lặp hoặc ngắt mạch, chỉ ra chỗ vướng trước khi đề xuất sửa.
-   - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Với lỗi cú pháp thuộc Trụ cột 1, có thể tách, đảo, gộp, đổi dấu ngắt hoặc diễn đạt lại. Nêu chỗ vướng cụ thể và kiểm lại nghĩa, giọng và quan hệ giữa các vế.
+   - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Khi câu thực sự mắc lỗi cú pháp hoặc dịch máy thuộc Trụ cột 1, chủ động đề xuất lại khung câu tiếng Việt trọn vẹn và tự nhiên nhất (tách, đảo, gộp, đổi dấu ngắt hoặc đổi khung câu mà không thêm ý ngoài gốc), tránh kiểu vá cục bộ 1–2 chữ trên khung câu còn nặng vết dịch máy. Kiểm lại nghĩa, giọng và quan hệ giữa các vế.
 
 3. **Rà soát nhanh trước khi xuất JSON:**
-   - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài 2 Nhánh, sạch từ bồi/từ láy tu từ/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
+   - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài & Đủ Nghĩa, sạch từ bồi/từ láy tu từ/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
    - Điền `reason` và `reference` theo `references/style-audit-rubric.md` Mục 3.
 
 ---

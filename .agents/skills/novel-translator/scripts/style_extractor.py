@@ -37,7 +37,7 @@ STYLE_SUMMARIES = {
     1: "Cấm dấu gạch nối chia cắt từ; dùng biến âm ngọt ngào tự nhiên khi bản gốc thực sự ngọng.",
     2: "Chỉ dùng chữ in hoa toàn bộ khi hét toáng, gầm rú (雄叫び) hoặc phấn khích tột độ bùng nổ âm lượng.",
     3: "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'.",
-    4: "Giữ đúng ngôi kể, điểm nhìn và giọng tường thuật trung tính trong ngoại truyện/góc nhìn nhân vật (dẫn chiếu expression-guide.md Mục 2.6).",
+    4: "Giữ đúng ngôi kể, điểm nhìn và giọng tường thuật trung tính trong ngoại truyện/góc nhìn nhân vật (dẫn chiếu expression-guide.md Mục 2.1).",
     5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
     6: "Giữ từ láy từ điển đúng nghĩa gốc; phiên âm tự nhiên tiếng thở/cười/biểu cảm (Hah, Haa, Haha, Kukuh, Fufun, Ara; ngoại lệ チッ → Chậc); đổi `〜`/`～` thành `~` ASCII (À~) và kéo dài nguyên âm (Uooooooo).",
     7: "Nghĩa tiếng Việt đặt BÊN NGOÀI; ma pháp ngữ cổ đặt BÊN TRONG `(...)`, đổi `ー` thành `-` và `・` trong ngoặc thành khoảng trắng ` `.",

@@ -8,7 +8,7 @@
 
 ## 1. Bảng Bài Trừ Văn Dịch Máy (Translationese & AI-isms Blacklist - Bảng 1)
 
-**Tuyệt đối** cấm cấu trúc rập khuôn ở các dòng cấm cứng. Dòng ghi **[Rà theo ngữ cảnh]** là cảnh báo để đối chiếu nguyên tác. Các cách dịch gợi ý phải phù hợp với nghĩa và giọng của câu.
+**Tuyệt đối** cấm cấu trúc rập khuôn ở các dòng cấm cứng. Dòng ghi **[Rà theo ngữ cảnh]** là cảnh báo để đối chiếu nguyên tác. Các cách dịch gợi ý phải phù hợp với nghĩa và giọng của câu. *(Phân biệt: bảng này bài trừ thành ngữ Hán-Việt 4 chữ và thành ngữ khoa trương sáo rỗng; không đánh đồng với phép ví von/quán ngữ thuần Việt đời thường chuyển đổi tương đương từ quán ngữ cố định có sẵn trong gốc theo `expression-guide.md` Mục `3.4`.)*
 
 | Từ gốc / Cấu trúc (JP) | Lối dịch AI sáo rỗng / Cấm dùng (❌) | Chuyển ngữ mộc mạc chuẩn (BẮT BUỘC ✅) | Lý do & Sắc thái cốt lõi |
 |---|---|---|---|
@@ -89,15 +89,17 @@
 | `快諾する` / `すぐ〜する` / `〜てすぐ分かる` | *đồng ý ngay, thực hiện ngay, thấy rõ ngay, hiểu ra ngay, nhìn thấy ngay, nhận ra ngay, biến mất ngay* | *vui vẻ nhận lời, lập tức thực hiện, nhận thấy ngay lập tức, nhận thấy dễ dàng, lập tức hiểu ra, lập tức biến mất* | [Rà theo ngữ cảnh] Đối chiếu thời điểm tức thì trong JP; giữ nếu tự nhiên, nếu gượng cân nhắc "lập tức ...", "ngay lập tức" hoặc "dễ dàng" (tùy gốc JP). |
 | `綺麗さっぱり` / `消え去る` / `〜切る` | *biến mất sạch, mất sạch, tan biến sạch* | *hoàn toàn biến mất, mất hoàn toàn, tan biến hoàn toàn* | [Rà theo ngữ cảnh] Hạn chế "... sạch" trong trần thuật khách quan; ưu tiên "hoàn toàn ..." (chỉ giữ khi dọn/rửa vật lý, thoại tự nhiên hoặc cụm thông dụng như "xóa sạch", "quên sạch", "hết sạch"). |
 | `文字通り` | *đúng nghĩa đen* | *(lược bỏ hoặc diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Cụm "đúng nghĩa đen" thường không cần thiết, làm câu văn bị nặng nề kiểu dịch máy; có thể lược bỏ hoặc diễn đạt lại nếu ngữ cảnh đã rõ. |
-| `〜できない` / `〜が及ばない` / `〜られない` | *không nhúc nhích nổi, không hiểu nổi, không chịu nổi, không làm nổi, không giữ nổi* | *không thể nhúc nhích, không thể hiểu được, không thể chịu được, không thể làm được, không thể giữ được* | [Rà theo ngữ cảnh] Cấu trúc "... nổi" dễ nặng cảm thán trong trần thuật trung tính; ưu tiên "không thể ..." hoặc diễn đạt thoát ý theo `expression-guide.md` Mục 3.1. |
-| `〜だったというが` / `〜という` | *lắm* | *là những sự kiện..., được cho là..., có vẻ... (lược bỏ từ cảm thán)* | [Rà theo ngữ cảnh] Tránh tự đệm "lắm" ở trần thuật khách quan/thoại trung tính; chỉ giữ khi JP có từ mức độ/cảm thán tương ứng (xem `expression-guide.md` Mục 2.1). Khi cần tránh "lắm" trong thoại/độc thoại có cảm xúc rõ, ưu tiên diễn đạt trực diện ("rất...", "thật..."), không thay máy móc sang đuôi "...thật đấy" (xem Mục 3.8). |
-| `網羅する` / `〜を網羅し` / `〜切る` / `丸ごと` / `かまされ` | *nhận trọn, hứng trọn, nuốt trọn, dành trọn, ôm trọn, nắm trọn, hiểu trọn, mất trọn, hút trọn* | *hứng chịu, nuốt hết, dành cả..., ôm hết, nắm vững, hiểu rõ, mất cả..., cướp đi (tùy ngữ cảnh)* | [Rà theo ngữ cảnh] Cấu trúc "... trọn" khá thô; dịch thoát ý tự nhiên theo `expression-guide.md` Mục 3.4 (phân biệt với "trọn vẹn"). |
+| `〜できない` / `〜が及ばない` / `〜られない` | *không nhúc nhích nổi, không hiểu nổi, không chịu nổi, không làm nổi, không giữ nổi* | *không thể nhúc nhích, không thể hiểu được, không thể chịu được, không thể làm được, không thể giữ được* | [Rà theo ngữ cảnh] Cấu trúc "... nổi" dễ nặng cảm thán trong trần thuật trung tính; ưu tiên "không thể ..." hoặc diễn đạt thoát ý đúng tầng từ vựng (xem `expression-guide.md` Mục 2.2). |
+| `〜だったというが` / `〜という` | *lắm* | *là những sự kiện..., được cho là..., có vẻ... (lược bỏ từ cảm thán)* | [Rà theo ngữ cảnh] Tránh tự đệm "lắm" ở trần thuật khách quan/thoại trung tính; chỉ giữ khi JP có từ mức độ/cảm thán tương ứng (xem `expression-guide.md` Mục 2.1). Khi cần tránh "lắm" trong thoại/độc thoại có cảm xúc rõ, ưu tiên diễn đạt trực diện ("rất...", "thật..."), không thay máy móc sang đuôi "...thật đấy" (xem `expression-guide.md` Mục 3.3). |
+| `網羅する` / `〜を網羅し` / `〜切る` / `丸ごと` / `かまされ` | *nhận trọn, hứng trọn, nuốt trọn, dành trọn, ôm trọn, nắm trọn, hiểu trọn, mất trọn, hút trọn* | *hứng chịu, nuốt hết, dành cả..., ôm hết, nắm vững, hiểu rõ, mất cả..., cướp đi (tùy ngữ cảnh)* | [Rà theo ngữ cảnh] Cấu trúc "... trọn" khá thô; dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh (phân biệt với "trọn vẹn"; xem `expression-guide.md` Mục 2.2). |
 | `ゴタゴタ` | *bộn bề* | *hàng loạt vấn đề, những rắc rối* | Tránh dùng từ mang sắc thái cảm xúc/tâm trạng trong đoạn tường thuật công việc hành chính, tái thiết. |
-| `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Chỉ giữ khi JP có nghĩa "vốn dĩ" (`元々`, `そもそも`, `本来`...); nếu chêm nối định ngữ, bỏ và ngắt nhịp theo `expression-guide.md` Mục 2.3. |
-| `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế trong trần thuật/mô tả điều kiện; ưu tiên "bất kỳ ai", "nếu", "mỗi khi" hoặc lược bỏ theo `expression-guide.md` Mục 2.4. |
+| `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Chỉ giữ khi JP có nghĩa "vốn dĩ" (`元々`, `そもそも`, `本来`...); nếu chêm nối định ngữ trần thuật, bỏ và ngắt nhịp theo `expression-guide.md` Mục 2.1. |
+| `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế trong trần thuật/mô tả điều kiện; ưu tiên "bất kỳ ai", "nếu", "mỗi khi" hoặc lược bỏ theo `expression-guide.md` Mục 2.1. |
 | `〜という` / `〜そうだ` | *nghe kể rằng* | *nghe nói* | Cụm "nghe kể rằng" mang sắc thái sách vở/kể chuyện cũ; dùng "nghe nói" tự nhiên, gọn gàng hơn cho câu tường thuật gián tiếp. |
 | `平気で` / `涼しい顔で` | *tỉnh bơ* | *thản nhiên, bình thản, sẵn sàng (làm mà không ngần ngại)* | Tránh dùng khẩu ngữ bỗ bã "tỉnh bơ" để dịch `平気で` / `涼しい顔で`; tùy ngữ cảnh chọn "thản nhiên", "bình thản" hoặc đặt "sẵn sàng" trước động từ khi mang nghĩa không ngần ngại làm việc sai/nguy hiểm (vd: `平気で信号無視する` → "vẫn sẵn sàng vượt đèn đỏ"). |
-| `」とか言われ` / `」と言われ` / `」って感じ` / `」みたいな` | `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` | *nếu có người nói với tôi rằng "...", như "...", được "..." (diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Tránh lối dẫn lời thoại/trích dẫn máy móc `... kiểu "..."`; chỉ áp dụng khi có câu thoại/trích dẫn đặt trong ngoặc ngay sau "kiểu", bỏ "kiểu" và diễn đạt tự nhiên theo `expression-guide.md` Mục 3.5. |
+| `」とか言われ` / `」と言われ` / `」って感じ` / `」みたいな` | `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` | *nếu có người nói với tôi rằng "...", như "...", được "..." (diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Tránh lối dẫn lời thoại/trích dẫn máy móc `... kiểu "..."`; chỉ áp dụng khi có câu thoại/trích dẫn đặt trong ngoặc ngay sau "kiểu", bỏ "kiểu" và chuyển sang câu chủ động hoặc dùng "như" / "với hàm ý". |
+| `〜と` / `〜たら` | *hễ* | *nếu, khi, đến lúc* | Hạn chế "hễ" mang sắc thái cũ/sách vở; chọn liên từ điều kiện hiện đại phù hợp quan hệ trong câu (vd: `雨が降ったら` → "nếu trời mưa", `時間になったら` → "đến giờ thì..."). |
+| `怪しい` / `不審` | *khả nghi* | *đáng ngờ* | "Đáng ngờ" thuần Việt, tự nhiên hơn "khả nghi" (vốn nặng tính hành chính/dịch cứng). |
 
 ---
 
@@ -121,8 +123,6 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `深い` / `耐寒` / `余り` | *thâm sâu, kháng hàn, dôi dư* | *sâu sắc, kháng lạnh, dư ra* | Dùng từ thuần Việt đời thường thay vì từ Hán-Việt nặng nề. |
 | `書斎` / `幼い頃` | *thư phòng, thuở ấu thơ* | *phòng làm việc, lúc còn nhỏ* | Bối cảnh hiện đại dùng phòng làm việc, lúc nhỏ. |
 | `狡猾` / `沈む月` | *giảo hoạt, trăng tà* | *gian xảo, trăng lặn* | Tránh từ văn học cổ trang cho hiện tượng tự nhiên và tính cách. |
-| `〜と` / `〜たら` | *hễ* | *nếu, khi, đến lúc* | Chọn theo quan hệ trong câu. Ví dụ `雨が降ったら` → “nếu trời mưa”, `時間になったら` → “đến giờ thì…”. Không khuyến khích dùng “cứ”. |
-| `怪しい` / `不審` | *khả nghi* | *đáng ngờ* | "Đáng ngờ" thuần Việt, tự nhiên hơn "khả nghi". |
 | `アジト` / `拠点` / `聖域` | *sào huyệt, thánh vực* | *căn cứ, thánh địa* | Căn cứ quân sự/ma pháp, không phải sào huyệt yêu ma. |
 | `一流` / `トップクラス` | *nhất đẳng* | *rất lớn, xuất sắc, thuộc hàng đầu* | Tránh dùng từ phân hạng phong kiến Trung Hoa. |
 | `田舎` / `農村` | *thôn dã* | *thôn quê, đồng quê* | Dùng từ thuần Việt mộc mạc chỉ nông thôn. |
@@ -174,5 +174,5 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `飽和` / `飽和する` | *chạm ngưỡng quá tải* | **quá tải, chạm tới giới hạn** | Dùng từ ngữ đơn giản, gãy gọn, không bồi thêm từ đệm "chạm ngưỡng". |
 | `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngây người, thẫn thờ** | Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
 | `部下` | *thuộc cấp* | **thuộc hạ, tay chân, cấp dưới** | Dùng từ đời thường tương ứng ngữ cảnh tổ chức/băng nhóm, tránh từ Hán-Việt hành chính khô cứng. |
-| `疑似的` | *giả lập* | **mô phỏng** | Trong ngữ cảnh nghiên cứu/ma pháp, dùng "mô phỏng" chuẩn xác và tự nhiên hơn "giả lập" (vốn thiên về phần mềm IT). |
+| `疑似的` | *giả lập* | **mô phỏng** | [Rà theo ngữ cảnh] Trong ngữ cảnh nghiên cứu/ma pháp, dùng "mô phỏng" chuẩn xác và tự nhiên hơn "giả lập"; chỉ giữ "giả lập" khi câu gốc thực sự nói về phần mềm hoặc hệ thống IT. |
 

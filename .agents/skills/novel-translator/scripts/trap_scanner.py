@@ -572,16 +572,22 @@ if __name__ == "__main__":
             print(f"  💡 Lý do: {r['note']}")
 
         if variant_mode:
-            variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
-            for entry in variant_entries:
-                v = entry["variant"]
-                hits = entry["hits"]
-                first_line_no, first_line_text, first_cnt = hits[0]
-                display_line = first_line_text if args.full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
-                hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
-                more_note = format_other_lines(hits[1:], max_listed=5 if not args.verbose else 8)
-                prefix_arrow = "  ↳ " if not args.verbose else "  "
-                print(f"{prefix_arrow}Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
+            if not args.verbose and is_context_trap and r["occurrences"] >= 15:
+                print(
+                    f"  ↳ Tần suất cao ({r['occurrences']} lần trên toàn chương — "
+                    f"áp dụng tiêu chí trên xuyên suốt chương; dùng --phrase {r['primary_jp']} nếu cần xem từng dòng)."
+                )
+            else:
+                variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
+                for entry in variant_entries:
+                    v = entry["variant"]
+                    hits = entry["hits"]
+                    first_line_no, first_line_text, first_cnt = hits[0]
+                    display_line = first_line_text if args.full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
+                    hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
+                    more_note = format_other_lines(hits[1:], max_listed=5 if not args.verbose else 8)
+                    prefix_arrow = "  ↳ " if not args.verbose else "  "
+                    print(f"{prefix_arrow}Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
         else:
             matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
             if summary_mode:

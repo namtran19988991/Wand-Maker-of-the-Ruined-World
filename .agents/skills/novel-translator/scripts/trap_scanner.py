@@ -561,10 +561,7 @@ if __name__ == "__main__":
             print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần, {r['section']}){ctx_tag}")
             print(f"  ❌ {r['ai_risk']} ➔ ✅ {r['mandatory_vi']}")
             if is_context_trap and r["note"]:
-                note_text = r["note"]
-                if len(note_text) > 165:
-                    note_text = note_text[:162].rstrip() + "..."
-                print(f"  💡 {note_text}")
+                print(f"  💡 {r['note']}")
         else:
             print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
             print(f"  ❌ AI Risk: {r['ai_risk']}")

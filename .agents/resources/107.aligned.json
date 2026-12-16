@@ -1,0 +1,262 @@
+{
+  "chapter": "107",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "107　一件落着",
+      "vi_text": "# Chương 107: Mọi chuyện ổn thỏa"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "俺は氷に封入され海にプカプカ浮かぶティアマトの綺麗な死体をぽけーっと眺めていたが、屋上の魔術師隊はまだ戦闘態勢を解かなかった。\n\n子供の喧嘩に鈍器を持った大人が殴り込んだが如き三つ巴はティアマト排除で終わっている。ゲイザーくんは倉庫街に突っ込んだまま起き上がってくる気配が無い。\n\nしかし、どれだけ痛めつけられ弱っても甲１類は甲１類。魔法一発で数百人は殺戮できる。\n\n奴らは賢いため、隙ができるまでじっと耐え忍び、油断した途端に牙を剥いたりする。死亡確認まで決して気を抜けない。\n\n現場とは数キロの距離があるため、派手な動きが無いと何が起きているのか分からない。",
+      "vi_text": "Tôi lơ đãng nhìn cái xác đẹp đẽ của Tiamat đóng kín trong băng và nổi bập bềnh trên mặt biển, nhưng đội ma thuật sư trên sân thượng vẫn chưa rời khỏi tư thế sẵn sàng chiến đấu.\n\nCuộc hỗn chiến tay ba, không khác nào cảnh người lớn cầm hung khí xông vào trận đánh nhau của bọn trẻ, đã kết thúc sau khi Tiamat bị tiêu diệt. Gazer-kun vẫn nằm nguyên trong khu nhà kho từ lúc lao vào, không có dấu hiệu đứng dậy.\n\nTuy nhiên, dù bị thương nặng và suy yếu đến đâu, hạng Giáp 1 vẫn là hạng Giáp 1. Chỉ một phát ma pháp cũng có thể tàn sát hàng trăm người.\n\nChúng rất thông minh, nên đôi khi sẽ im lặng chịu đựng cho đến lúc có sơ hở, rồi ngay khi đối phương chủ quan là nhe nanh tấn công. Trước khi xác nhận đã chết, tuyệt đối không thể lơ là.\n\nVì cách hiện trường vài cây số, nếu không có chuyển động gì lớn thì không thể biết chuyện gì đang xảy ra."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "マモノくんは魔術師隊と何やら交渉して望遠鏡を借り現場の状況を見ていたが、俺にはとても真似できない。\n\nというか、魔術師隊の皆さんの「こいつ誰？」というチラ見が全身にザクザク突き刺さって居たたまれない。\n\n青の魔女は戦略兵器だから到着を喜ばれた。\n\nマモノくんも甲１類魔物出現に際しての有識者として、ここにいても違和感が無い。\n\nでも俺は単なる一般通過伝説魔法杖職人レジェンド・ワンドメーカーだ。",
+      "vi_text": "Mamono-kun thương lượng gì đó với đội ma thuật sư rồi mượn một chiếc kính viễn vọng để xem tình hình hiện trường, nhưng tôi hoàn toàn không thể bắt chước được.\n\nNói đúng hơn là, những cái liếc nhìn như muốn hỏi \"tên này là ai thế?\" từ mọi người trong đội ma thuật sư đâm tới tấp vào khắp người, khiến tôi thấy vô cùng khó xử.\n\nLam Phù Thủy là vũ khí chiến lược nên ai cũng mừng khi cô ấy đến.\n\nMamono-kun cũng là chuyên gia trong trường hợp ma vật hạng Giáp 1 xuất hiện, nên anh ấy có mặt ở đây cũng không có gì lạ.\n\nNhưng tôi chỉ là một thợ rèn trượng phép huyền thoại tình cờ đi ngang qua thôi."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "魔術師隊は俺の顔も名前も知らないだろうし、たぶん「青の魔女が連れて来た人」としか認識されていない。\n\nヒヨリが言い含めてくれているようで、話しかけて来ないのが救いだが、深夜のコンビニでたった一人の客に店員が向けてくるようなさりげない無言の注目を感じて内臓がギュッとなる。\n\n大怪獣バトルも最強魔女の活躍も観たし、もう帰りたい。一人で帰ろうかな？　いや単独帰投なんてしたら絶対ヒヨリがキレるし……\n\n俺がモジモジ身を縮め、気配を消して待っていると、十分近く経ってからヒヨリが宙を爆走して戻ってきた。ホッとして手を振ると、微笑んで小さく手を振り応えてくれる。\n\nそれからスッと笑みを消し、厳格で冷たい表情になり淡々とマモノくんに言った。",
+      "vi_text": "Đội ma thuật sư chắc không biết mặt hay tên tôi, có lẽ họ chỉ coi tôi là \"người Lam Phù Thủy dẫn theo\".\n\nMay là có vẻ Hiyori đã dặn dò trước nên họ không bắt chuyện với tôi, nhưng sự chú ý lặng lẽ, kín đáo, giống như cách nhân viên cửa hàng tiện lợi lúc nửa đêm để mắt tới vị khách duy nhất, lại khiến ruột gan tôi thắt lại.\n\nTrận chiến đại quái thú lẫn màn thể hiện của phù thủy mạnh nhất đều đã xem xong, giờ tôi muốn về. Hay tự về một mình nhỉ? Không, nếu tự ý rút về một mình thì chắc chắn Hiyori sẽ nổi điên...\n\nTôi lúng túng co người, giấu kín sự hiện diện mà chờ đợi. Gần mười phút sau, Hiyori phóng vút trên không trung quay trở lại. Tôi thở phào vẫy tay, cô ấy liền mỉm cười rồi khẽ vẫy tay đáp lại.\n\nSau đó, cô ấy lập tức thu lại nụ cười, chuyển sang vẻ mặt nghiêm nghị lạnh lùng rồi bình thản nói với Mamono-kun."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「ゲイザーは大人しい。治癒魔法で回復させたが、暴れ出す様子は無い。今は疲れて休んでいるようだ」\n\n「よ、良かった。彼は無事なんですね」\n\n「ああ。ただ、一つ問題がある。耳を貸せ」\n\nそう言ってヒヨリとマモノくんはヒソヒソ話し始めた。\n\n途中、マモノくんが分かりやすく蒼褪め体を固くしたが、話が進むにつれて緊張は解けていく。",
+      "vi_text": "\"Gazer đang rất ngoan. Tôi đã dùng ma pháp trị liệu hồi phục cho nó, nhưng không thấy có dấu hiệu làm loạn. Hiện tại có vẻ nó đang mệt và nghỉ ngơi.\"\n\n\"M-May quá. Cậu ấy vẫn bình an đúng không ạ?\"\n\n\"Ừ. Nhưng có một vấn đề. Ghé tai lại đây.\"\n\nNói xong, Hiyori và Mamono-kun bắt đầu thì thầm nói chuyện với nhau.\n\nGiữa chừng, Mamono-kun tái mặt thấy rõ và cứng đờ người lại, nhưng khi cuộc nói chuyện tiếp diễn, sự căng thẳng dần tan đi."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "やがて話はまとまったようで、二人は頷き合って離れた。\n\nヒヨリは様子を窺う魔術師隊に、堂々と告げた。\n\n「ティアマトは殺した。ゲイザーは現在沈静化している。\n\nここにいるマモノくんは著名な魔物学者であり、知っている者も多いだろう。彼はゲイザーを手なづけており、あの甲１類魔物は人類の制御下に置かれていると私は判断する――――その一方で！」\n\n甲１類魔物が制御下に置かれていると聞きざわつく魔術師隊に、ヒヨリは声を大きくして続けた。",
+      "vi_text": "Không lâu sau, có vẻ cả hai đã thống nhất xong, hai người gật đầu với nhau rồi tách ra.\n\nHiyori đường hoàng tuyên bố trước đội ma thuật sư đang dò xét tình hình.\n\n\"Tôi đã giết Tiamat. Gazer hiện đã dịu xuống.\n\nMamono-kun đang đứng ở đây là một nhà ma vật học nổi tiếng, hẳn nhiều người cũng biết. Anh ấy đã thuần hóa được Gazer, và tôi nhận định con ma vật hạng Giáp 1 đó đang nằm dưới sự kiểm soát của nhân loại... Nhưng mặt khác!\"\n\nTrước đội ma thuật sư đang xôn xao vì nghe tin ma vật hạng Giáp 1 nằm dưới sự kiểm soát, Hiyori cất cao giọng nói tiếp."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「暴走の危険は否めない。今は大人しくとも、一度暴れ出せば大きな災いとなる。例えゲイザーに人を殺す意図は無くとも、殺してしまう事もある。\n\n先程、私は幻の魔法使いの死体を確認した。倉庫街から撤収しようとしたところを、吹き飛んできたゲイザーに圧し潰され圧死したようだ。透明人間ではあるが、超越者証明書は検めたし、死体も触って確かめた。間違いない」\n\nよく統率された魔術師隊は怒号こそ上げなかったが、明らかに反感が膨れ上がった。\n\nそりゃそうだ。幻の魔法使いがどんな奴か知らないが、魔術師隊と協調して動いていたようだし、面識はあったのだろう。その死を聞いて穏やかではいられない。\n\nヒヨリとマモノくんはゲイザーくんの処分を決めたのだろうか？",
+      "vi_text": "\"Không thể phủ nhận nguy cơ mất kiểm soát. Dù hiện tại nó đang ngoan ngoãn, một khi nổi loạn nó sẽ trở thành tai họa lớn. Ngay cả khi Gazer không có ý định giết người, nó vẫn có thể giết chết người.\n\nVừa nãy, tôi đã xác nhận thi thể của Huyễn Ảnh Pháp Sư. Có vẻ lúc định rút khỏi khu nhà kho, anh ta đã bị Gazer văng tới đè chết. Tuy là người tàng hình, nhưng tôi đã kiểm tra giấy chứng nhận người siêu việt và cũng chạm vào thi thể để xác nhận. Không nhầm lẫn được.\"\n\nĐội ma thuật sư kỷ luật chặt chẽ nên không hò hét giận dữ, nhưng sự bất bình rõ ràng đang dâng lên.\n\nCũng phải thôi. Tôi không biết Huyễn Ảnh Pháp Sư là người thế nào, nhưng có vẻ anh ta đã phối hợp hành động cùng đội ma thuật sư nên hẳn họ có quen biết. Nghe tin anh ta chết thì không thể giữ bình tĩnh được.\n\nLiệu Hiyori và Mamono-kun đã quyết định xử lý Gazer-kun rồi sao?"
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "俺としては別にそれでもいいのだが、真っ先に反発しそうなマモノくんは静かに事の成り行きを見守っている。\n\nヒヨリは、懐から空の小瓶を取り出し、掲げ、魔術師隊によく見えるようにした。\n\n「既に噂を聞いている者もいるだろう。私はこの80年間、蘇生魔法を探求していた。そして蘇生魔法を見つけた。人類は死を超えたんだ。圧死した幻の魔法使いは蘇生できる。ゲイザーが出した死者１名は、ゼロにできる……静かにしろ。話はまだ終わっていない。\n\n蘇生魔法には条件がある。魔法的死は覆せない、これはいいな？　大量の魔力消費、これも超越者ならば賄える。\n\n最後の条件は一定以上の大きさの幽霊グレムリンを消費しなければならないという事だ。この小瓶には二つの幽霊グレムリンが入っている。透明だから見えないだろうが、大型だ。概ね甲類魔物からしか採れないと考えていい。幽霊系の魔物はグレムリン埋め込みができないし、養殖もできない。必然的に幽霊グレムリンも量産できない。自然発生する甲類魔物の中でも幽霊系のものからしか手に入らない極めて貴重な大型幽霊グレムリンが、蘇生魔法には必須なんだ。分かるな？　蘇生魔法は発見したが、連発できるものではないんだ。",
+      "vi_text": "Về phần mình, tôi thấy thế nào cũng được, nhưng Mamono-kun, người đáng lẽ phải phản đối đầu tiên, lại đang lặng lẽ theo dõi diễn biến.\n\nHiyori lấy từ trong áo ra một chiếc lọ nhỏ rỗng, giơ cao lên để đội ma thuật sư nhìn rõ.\n\n\"Hẳn đã có người nghe đồn rồi. Suốt 80 năm qua, tôi đã tìm kiếm ma pháp hồi sinh. Và tôi đã tìm ra ma pháp hồi sinh. Nhân loại đã vượt qua cái chết. Huyễn Ảnh Pháp Sư bị đè chết có thể hồi sinh. Một người chết do Gazer gây ra có thể đưa về con số không... Trật tự. Tôi vẫn chưa nói xong.\n\nMa pháp hồi sinh có điều kiện. Không thể đảo ngược cái chết ma pháp, rõ điểm này rồi chứ? Tiêu hao lượng lớn ma lực, điểm này thì người siêu việt có thể đáp ứng được.\n\nĐiều kiện cuối cùng là phải tiêu hao một Gremlin hồn ma có kích thước từ mức nhất định trở lên. Trong chiếc lọ nhỏ này đang chứa hai Gremlin hồn ma. Chúng trong suốt nên các cậu chắc không thấy, nhưng đều là loại cỡ lớn. Cứ coi như về cơ bản chúng chỉ thu được từ ma vật hạng Giáp. Ma vật hệ hồn ma không thể cấy ghép Gremlin, cũng không thể nuôi nhân tạo. Tất yếu, Gremlin hồn ma cũng không thể sản xuất hàng loạt. Ma pháp hồi sinh bắt buộc phải có Gremlin hồn ma cỡ lớn, thứ cực kỳ quý hiếm chỉ thu được từ những con thuộc hệ hồn ma trong số các ma vật hạng Giáp sinh ra ngoài tự nhiên. Hiểu chứ? Tôi đã tìm ra ma pháp hồi sinh, nhưng đó không phải thứ có thể dùng liên tục được."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "そして。ゲイザーはこの制限を取り払うための鍵となり得る……マモノくん、詳しい説明を」\n\nヒヨリが一歩下がる代わりに、静観していたマモノくんが前に出た。\n\nなんか面白そうな話になってきたな？\n\nマモノくんは深呼吸して気持ちを落ち着かせ、話し出す。\n\n「ご紹介に与りました、日本魔物学会副会長を務めさせて頂いております、マモノくんです。",
+      "vi_text": "Và. Gazer có thể trở thành chìa khóa để gỡ bỏ giới hạn này... Mamono-kun, anh giải thích chi tiết đi.\"\n\nKhi Hiyori lùi lại một bước, Mamono-kun nãy giờ vẫn đứng im quan sát liền bước lên thay.\n\nCâu chuyện có vẻ bắt đầu thú vị rồi nhỉ?\n\nMamono-kun hít một hơi sâu để bình tĩnh lại rồi bắt đầu nói.\n\n\"Như vừa được giới thiệu, tôi là Mamono-kun, hiện giữ chức Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "私はゲイザーくんの飼育をしていました。彼との出会いは偶然によるものでしたが、グレムリン埋め込み無しで友好関係を築き、意思疎通を成立させ、人への攻撃を辞めさせる事に成功しています。\n\nつまり甲１類魔物の制御に成功したのです。今回も、彼は我々人類の味方になる事を決意し、同格の魔物と決死の戦いを行ってくれました。その戦いぶりは御覧になられたでしょう。ゲイザーくんは人類の味方です。\n\nゲイザーくんには雌雄が存在し、繁殖方法の見当もついています。多くの大きな問題がありますが、理論上は甲１類魔物の繁殖、制御が可能です。他の魔獣と同じように、人類の親愛なる隣人として、彼や彼の一族を友として迎え入れ共に歩む事が可能であると、私は確信しています。\n\n青の魔女様は、ゲイザーくん飼育制御の実績をもちまして、私が行う甲類幽霊魔物の飼育繁殖実験を支援すると約束して下さいました。彼の飼育によって得られた知見を、甲類幽霊魔物飼育に転用します。今はまだ計画段階ですが、計画と研究が進み、成果として結実すれば、大型幽霊グレムリンを量産できるでしょう。蘇生魔法を安定して行使できるようになるのです。\n\nゲイザーくんの助命は、甲１類魔物の知識に繋がります。その知識は、同じ甲類幽霊魔物の飼育繁殖に繋がり。甲類幽霊魔物の繁殖は蘇生魔法の安定化に繋がります」",
+      "vi_text": "Tôi đã nuôi dưỡng Gazer-kun. Cuộc gặp gỡ với cậu ấy chỉ là tình cờ, nhưng không cần cấy ghép Gremlin, tôi vẫn xây dựng được mối quan hệ hữu hảo, thiết lập giao tiếp và khiến cậu ấy thôi tấn công con người.\n\nNói cách khác, tôi đã kiểm soát thành công một ma vật hạng Giáp 1. Lần này cũng vậy, cậu ấy đã quyết tâm đứng về phía nhân loại chúng ta và liều mình chiến đấu với một ma vật ngang tầm. Quý vị hẳn cũng đã thấy cách cậu ấy chiến đấu rồi. Gazer-kun là đồng minh của nhân loại.\n\nGazer-kun có phân biệt đực cái, và tôi cũng đã nắm được đại khái cách sinh sản. Dù còn nhiều vấn đề lớn, nhưng trên lý thuyết chúng ta có thể nhân giống và kiểm soát ma vật hạng Giáp 1. Tôi tin chắc rằng, cũng giống như các loài ma thú khác, chúng ta có thể đón nhận cậu ấy và giống loài của cậu ấy như những người hàng xóm thân thiết của nhân loại, làm bạn và cùng chung bước.\n\nDựa trên thành quả nuôi dưỡng và kiểm soát Gazer-kun, Lam Phù Thủy-sama đã hứa sẽ hỗ trợ thí nghiệm nuôi dưỡng và nhân giống ma vật hồn ma hạng Giáp do tôi tiến hành. Tôi sẽ ứng dụng những kiến thức thu được từ việc nuôi dưỡng cậu ấy sang việc nuôi dưỡng ma vật hồn ma hạng Giáp. Hiện tại mới chỉ ở giai đoạn kế hoạch, nhưng nếu kế hoạch và nghiên cứu tiến triển rồi mang lại thành quả, chúng ta sẽ có thể sản xuất hàng loạt Gremlin hồn ma cỡ lớn. Khi đó, chúng ta sẽ có thể thi triển ma pháp hồi sinh ổn định.\n\nTha mạng cho Gazer-kun sẽ mang lại kiến thức về ma vật hạng Giáp 1. Kiến thức đó sẽ dẫn tới việc nuôi dưỡng và nhân giống ma vật hồn ma cùng thuộc hạng Giáp. Và việc nhân giống ma vật hồn ma hạng Giáp sẽ dẫn tới sự ổn định của ma pháp hồi sinh.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "友の命がかかった弁論を丁寧に語ったマモノくんは、最後に頭を深々と下げ、話を結んだ。\n\n「甲１類魔物の脅威は皆様が最も深く御存知でしょう。しかし彼の潜在的な危険性の大きさは、そのまま人類を救う希望の大きさであると、私は確信しています。どうか、彼を助命して頂きたい」\n\n魔術師隊はざわつくのが仕事のように再びざわついた。この人たち、さっきからざわついてばっかりだな？　音と気配を殺して息を潜めている俺を見習って欲しい。\n\nざわざわガヤガヤと話し合っていた魔術師隊だったが、年長の偉そうな人（ヒヨリと話していた人）が手を挙げ合図すると一瞬で静かになった。全員綺麗な姿勢で座りあるいは立ったまま微動だにしなくなる。\n\nうーん。この統制、並じゃない。甲１類魔物のために出撃してきた部隊はやはり精鋭か。彼らに活躍の機会は無かったけど、怪獣バトルに参戦する防衛部隊って基本吹っ飛ばされて盛り上げる係というイメージあるし、活躍の機会が無くて良かったのだろう。命を大事に！",
+      "vi_text": "Sau khi cẩn thận trình bày bài biện hộ gắn liền với mạng sống của người bạn, cuối cùng Mamono-kun cúi đầu thật sâu để kết lời.\n\n\"Mối đe dọa của ma vật hạng Giáp 1, hẳn quý vị là những người hiểu rõ nhất. Tuy nhiên, tôi tin chắc rằng mức độ nguy hiểm tiềm tàng của cậu ấy cũng chính là mức độ hy vọng cứu lấy nhân loại. Xin hãy tha mạng cho cậu ấy.\"\n\nĐội ma thuật sư lại xôn xao như thể xôn xao là công việc của họ vậy. Mấy người này nãy giờ toàn xôn xao thôi nhỉ? Mong họ học theo tôi đang nín thở, nén hết tiếng động lẫn sự hiện diện đây này.\n\nĐội ma thuật sư đang xì xào bàn tán ồn ào, nhưng khi một người lớn tuổi trông có vẻ vai vế (người từng nói chuyện với Hiyori) giơ tay ra hiệu, tất cả liền im bặt trong tích tắc. Mọi người đều giữ tư thế ngay ngắn, dù đang ngồi hay đứng cũng không hề nhúc nhích.\n\nỪm. Tính kỷ luật này không phải dạng vừa đâu. Quả nhiên đơn vị được điều động vì ma vật hạng Giáp 1 toàn là tinh nhuệ. Tuy họ không có cơ hội thể hiện, nhưng lực lượng phòng vệ tham gia trận chiến quái thú thường gắn với hình ảnh bị đánh bay để làm nền khuấy động bầu không khí, nên không có cơ hội thể hiện có khi lại hay. Hãy quý trọng mạng sống!"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「これは国家及び防衛省の総意ではなく、この現場を預かる部隊長としての言葉なのですが。\n\n充分な安全対策が成されるのであれば、今目の前の脅威を取り除くのではなく、将来の脅威に備えまた被害を抑えるための選択を行う事こそが、真の『防衛』であると考えます」\n\n部隊長の慎重かつ大胆な意見表明を受け、ヒヨリは頷いた。\n\n「上は大丈夫だろう。蘇生魔法の発見とその活用については水面下で関係各所に話を通しているところだ。蘇生魔法の発見を発表すればかなりの騒動が起きる事が予想される。その騒動に対処するのは、現場の君達だ。甲類魔物に対処するのも。その君達が良しとするなら問題あるまい」\n\n「先程申し上げたのは、あくまでもこの場この時、現時点で得られている情報を元にした意見に過ぎません。甲１類魔物と、蘇生魔法に関わる国家いや世界の重大事を、私個人の言葉で左右する訳にはいきません。事実に意見書を添える形で上層部に報告を上げる、という形でよろしいでしょうか？」",
+      "vi_text": "\"Đây không phải ý kiến chung của quốc gia hay Bộ Quốc phòng, mà chỉ là lời nói trên cương vị đội trưởng phụ trách hiện trường này.\n\nNếu các biện pháp an toàn được đảm bảo đầy đủ, tôi cho rằng thay vì loại bỏ mối đe dọa trước mắt, việc đưa ra lựa chọn nhằm chuẩn bị cho mối đe dọa tương lai và giảm thiểu thiệt hại mới chính là 'phòng vệ' thực sự.\"\n\nNghe lời bày tỏ quan điểm vừa thận trọng vừa táo bạo của đội trưởng, Hiyori gật đầu.\n\n\"Cấp trên chắc sẽ ổn thôi. Về việc phát hiện và ứng dụng ma pháp hồi sinh, tôi đang ngầm trao đổi trước với các bên liên quan rồi. Có thể dự đoán nếu công bố phát hiện ra ma pháp hồi sinh, một cơn náo động không nhỏ sẽ xảy ra. Người xử lý cơn náo động đó chính là các cậu ở hiện trường. Người đối phó với ma vật hạng Giáp cũng vậy. Nếu chính các cậu đã đồng ý thì chắc sẽ không có vấn đề gì.\"\n\n\"Điều tôi vừa nói chỉ là ý kiến dựa trên những thông tin có được tại nơi này, vào thời điểm hiện tại. Tôi không thể dùng lời nói cá nhân để định đoạt một vấn đề trọng đại tầm quốc gia, thậm chí cả thế giới, liên quan đến ma vật hạng Giáp 1 và ma pháp hồi sinh. Tôi sẽ báo cáo sự việc lên cấp trên kèm theo bản kiến nghị, như vậy có được không ạ?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「ああ、それで構わない。私からも話を通しておこう」\n\n大筋の話はまとまった。マモノくんがへなへなと崩れ、机に手をつきなんとか立ちながらほーっと長い息を吐く。\n\n「良かった。ああそうだ、今回青の魔女様に救援要請を行ったのは私なのですが、私もクラノム社に勤める弟からの急報で事態の真相を知りました。彼がいなければ、青の魔女様の出動は大きく遅れる事になったでしょう。\n\n防衛省に向かった方の言葉はその信頼性に非常に大きな問題があるように思えますので、弟に防衛省へ出頭するよう言っておきます。ティアマトを扱っていたクラノム社の内情について、より公正な情報が分かるかと」\n\n「弟さんが？　そうですか、助かります。防衛省に連絡しておきます。ところでお疲れのところ大変申し訳ないのですが、もう少しお話をよろしいですか？　倉庫街で沈黙しているゲイザーの差し当たっての扱いについてなのですが――――」",
+      "vi_text": "\"Ừ, như vậy được rồi. Phía tôi cũng sẽ nói trước với họ.\"\n\nĐại khái câu chuyện đã thống nhất xong. Mamono-kun nhũn người gần như khuỵu xuống, phải chống tay lên bàn mới gắng đứng vững rồi thở phào một hơi dài.\n\n\"May quá. À đúng rồi, lần này người gửi yêu cầu chi viện tới Lam Phù Thủy-sama là tôi, nhưng chính tôi cũng biết được chân tướng sự việc nhờ tin báo khẩn từ em trai đang làm việc tại công ty Kranom. Nếu không có em ấy, Lam Phù Thủy-sama hẳn đã đến ứng cứu chậm hơn rất nhiều.\n\nLời nói của người đã tới Bộ Quốc phòng có vẻ có vấn đề rất lớn về độ tin cậy, nên tôi sẽ bảo em trai đến trình diện tại Bộ Quốc phòng. Có lẽ nhờ vậy sẽ nắm được thông tin công bằng hơn về tình hình nội bộ của công ty Kranom, nơi từng xử lý Tiamat.\"\n\n\"Em trai anh sao? Ra vậy, được thế thì tốt quá. Tôi sẽ liên hệ trước với Bộ Quốc phòng. Nhân tiện, rất xin lỗi vì làm phiền lúc anh đang mệt, nhưng chúng ta có thể trao đổi thêm một chút được không? Về cách xử lý trước mắt đối với Gazer đang nằm im ở khu nhà kho...\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "マモノくんと部隊長が難しい話を始めたところで、ヒヨリは俺に手招きをする。\n\n「帰るぞ。そろそろ胃が限界だろ」\n\n「分かってる～！　帰ろうぜ」\n\n俺が頷くと、行きと同じようにヒヨリは俺をひょいと担いだ。\n\nが、俺は暴れてヒヨリから下りる。",
+      "vi_text": "Đúng lúc Mamono-kun và đội trưởng bắt đầu bàn chuyện phức tạp, Hiyori vẫy tay gọi tôi.\n\n\"Về thôi. Dạ dày anh chắc sắp tới giới hạn rồi đúng không?\"\n\n\"Em hiểu anh quá~! Về thôi!\"\n\nKhi tôi gật đầu, Hiyori lại vác gọn tôi lên vai hệt như lúc đi.\n\nNhưng tôi vùng vẫy rồi tụt xuống khỏi người Hiyori."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "ヒヨリは訝し気だが、そんな不思議がる事ではないだろ。\n\n行きは急いでいたから仕方なかった。ヒヨリに担いでもらうのが一番速かったからな。\n\nしかし帰りは別に急ぎではない。\n\n俺は自己強化魔法をかけ、ヒヨリを横抱きにした。\n\n俗にいう、お姫様抱っこである。",
+      "vi_text": "Hiyori tỏ vẻ khó hiểu, nhưng chuyện này đâu có gì đáng ngạc nhiên đến thế.\n\nLúc đi vì đang vội nên đành chịu. Để Hiyori vác đi là nhanh nhất mà.\n\nNhưng lúc về đâu cần vội.\n\nTôi thi triển ma pháp tự cường hóa rồi bế ngang Hiyori lên.\n\nNgười ta thường gọi đó là bế kiểu công chúa."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「！？　お、おまっ、これ！　わ、ワァ……！」\n\n「お。やっぱこういうの好きか」\n\n俺には何が良いのかサッパリ分からんが、湯気が上がりそうなぐらい顔を真っ赤にしてぎゅっとしがみついてくるのを見るに、大層お気に召した御様子。ありがとう少女漫画。勉強して良かった。\n\nではヒヨリ姫、帰路は任されよ。\n\n俺は顎が外れそうなぐらい驚愕している魔術師部隊の視線から逃げるように、ヒヨリをしっかり抱え総合商社の屋上から飛び降りた。",
+      "vi_text": "\"!? A-Anh, cái này! W-Waa...!\"\n\n\"Ồ. Quả nhiên em thích kiểu này à?\"\n\nTôi hoàn toàn không hiểu thế này có gì hay, nhưng nhìn cô ấy đỏ bừng mặt như sắp bốc khói rồi bám chặt lấy tôi, có vẻ cô ấy rất ưng ý. Cảm ơn truyện tranh thiếu nữ. Thật may vì đã học hỏi.\n\nVậy thì công chúa Hiyori, đường về cứ giao cho tôi.\n\nNhư để trốn khỏi ánh mắt kinh ngạc đến muốn rớt hàm của đội ma thuật sư, tôi ôm chặt Hiyori rồi nhảy xuống từ sân thượng tòa nhà công ty thương mại tổng hợp."
+    }
+  ]
+}

@@ -379,7 +379,7 @@
 | クラノム | **Kranom** | Doanh nghiệp / Tổ chức | Công ty có vốn nước ngoài mua lại toàn bộ đất đai đảo Oshima để tiến hành nghiên cứu bất hợp pháp Tứ Đầu Long Tiamat (Chương 104). |
 | 外務省 | **Bộ Ngoại giao** | Cơ quan chính phủ | Cơ quan chính phủ tại Tokyo (Chương 104). |
 | ミッドランド事変 | **Sự kiện Midland** | Sự kiện lịch sử | Vụ ma vật hạng Giáp 1 xuất hiện 15 năm trước do Conrad Williams tiêu diệt không thiệt hại nhân mạng nhờ công nhân đình công, nhưng nổ ba bồn dầu và phá hủy khu dân cư cùng nhà máy lân cận (Chương 106). |
-| 魔術師作戦部隊 / 魔術師隊 | **Đội tác chiến ma thuật sư / Đội ma thuật sư** | Đơn vị tác chiến | Đơn vị ma thuật sư mặc đồ chiến đấu lai áo choàng và áo giáp, dựng sở chỉ huy trên sân thượng tòa nhà thương mại ở quận Shinagawa ứng phó ma vật hạng Giáp 1 (Chương 106). |
+| 魔術師作戦部隊 / 魔術師隊 / 魔術師部隊 | **Đội tác chiến ma thuật sư / Đội ma thuật sư** | Đơn vị tác chiến | Đơn vị ma thuật sư mặc đồ chiến đấu lai áo choàng và áo giáp, dựng sở chỉ huy trên sân thượng tòa nhà thương mại ở quận Shinagawa ứng phó ma vật hạng Giáp 1 (Chương 106). |
 
 ---
 

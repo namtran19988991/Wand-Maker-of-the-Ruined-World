@@ -8,7 +8,7 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ / Tính cách |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
-| Oori Kenshi (Tôi) | Lam Phù Thủy | anh | em | Trước Chương 103: xưng "tôi" gọi "cô" (từ chương 37 gọi tên "Hiyori", khi đùa gọi "cô giáo"); từ Chương 103 trở đi: đối thoại trực tiếp xưng "anh", gọi "em" hoặc gọi tên "Hiyori"; trong độc thoại dẫn chuyện vẫn giữ ngôi kể "tôi" và gọi "cô ấy" hoặc "Hiyori", tránh lạm dụng "cô ta". |
+| Oori Kenshi (Tôi) | Lam Phù Thủy | **anh** | **em** | Trước Chương 103: xưng "tôi" gọi "cô" (từ chương 37 gọi tên "Hiyori", khi đùa gọi "cô giáo"); từ Chương 103 trở đi: đối thoại trực tiếp xưng "anh", gọi "em" hoặc gọi tên "Hiyori"; trong độc thoại dẫn chuyện vẫn giữ ngôi kể "tôi", dùng "em ấy" thay cho "cô ấy" (vẫn giữ nguyên khi gọi trực tiếp tên "Hiyori" hoặc biệt danh như "Lam Phù Thủy"), tránh lạm dụng "cô ta". |
 | Lam Phù Thủy | Oori Kenshi | em (私) | anh | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa. Trước Chương 103: đối thoại xưng "tôi", gọi "anh" hoặc "Oori"; từ Chương 103 trở đi: đối thoại trực tiếp xưng "em", gọi "anh" hoặc gọi theo họ "Oori"; trong độc thoại dẫn chuyện gọi là "cậu" hoặc "cậu ta". |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô | Vô tư lự, hòa nhã; lúc thân mật gọi là "Ao-chan"; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |

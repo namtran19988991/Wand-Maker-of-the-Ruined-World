@@ -1,0 +1,88 @@
+{
+  "agent": "novel-editor",
+  "chapter": 107,
+  "aligned_sha256": "d1d1aaa27071f7c60483d2f1e26b70312de8c5c510eff40b06aab5f5627d6fa8",
+  "summary": "Bản dịch Chương 107 bám sát nội dung và ngữ khí nguyên tác trên cả 16 block (Block 0..15), giữ đúng quy chuẩn ngoặc thoại nhiều đoạn, danh xưng/hậu tố và xóa ruby ghép liền. Hai cảnh báo của linter --aligned (tỷ lệ 0.41 ở Block 14 đoạn 2 và từ 'cứ' ở Block 15 đoạn 4) đều là dương tính giả hợp ngữ cảnh nên giữ nguyên; có 10 đề xuất chỉnh sửa tập trung vào lỗi kết hợp từ, khung quy chiếu, định ngữ nhánh trái và lặp chủ thể liền kề.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Tôi lơ đãng nhìn cái xác đẹp đẽ của Tiamat đóng kín trong băng và nổi bập bềnh trên mặt biển, nhưng đội ma thuật sư trên sân thượng vẫn chưa rời khỏi tư thế sẵn sàng chiến đấu.",
+      "proposed_text": "Tôi lơ đãng nhìn cái xác đẹp đẽ của Tiamat bị bọc kín trong băng và nổi bập bềnh trên mặt biển, nhưng đội ma thuật sư trên sân thượng vẫn chưa bỏ tư thế sẵn sàng chiến đấu.",
+      "reason": "Khôi phục khung bị động cho '氷に封入され' bằng 'bị bọc kín trong băng' thay cho 'đóng kín' thiếu bị động và lệch kết hợp từ; đồng thời thay 'rời khỏi tư thế' (sai kết hợp với danh từ 'tư thế') bằng 'bỏ tư thế' sát nghĩa '態勢を解かなかった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "Mamono-kun cũng là chuyên gia trong trường hợp ma vật hạng Giáp 1 xuất hiện, nên anh ấy có mặt ở đây cũng không có gì lạ.",
+      "proposed_text": "Trước sự xuất hiện của ma vật hạng Giáp 1, Mamono-kun cũng là chuyên gia nên anh ấy có mặt ở đây không có gì lạ.",
+      "reason": "Đưa cụm định ngữ nhánh trái '甲１類魔物出現に際して' lên đầu câu thành bối cảnh chung để bỏ cách ghép 'chuyên gia trong trường hợp ... xuất hiện' lệch kết hợp từ, đồng thời tránh lặp từ 'cũng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 3,
+      "line_approx": 43,
+      "current_text": "Không lâu sau, có vẻ cả hai đã thống nhất xong, hai người gật đầu với nhau rồi tách ra.",
+      "proposed_text": "Không lâu sau, có vẻ mọi chuyện đã bàn xong, hai người gật đầu với nhau rồi tách ra.",
+      "reason": "Khôi phục chủ thể vế đầu theo '話はまとまった' ('mọi chuyện đã bàn xong') để loại bỏ việc lặp liền kề hai cụm chỉ cùng đối tượng ('cả hai' và 'hai người').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 53,
+      "current_text": "Dù hiện tại nó đang ngoan ngoãn, một khi nổi loạn nó sẽ trở thành tai họa lớn. Ngay cả khi Gazer không có ý định giết người, nó vẫn có thể giết chết người.",
+      "proposed_text": "Dù hiện tại nó đang ngoan ngoãn, một khi làm loạn, nó sẽ trở thành tai họa lớn. Ngay cả khi Gazer không có ý định giết người, nó vẫn có thể làm chết người.",
+      "reason": "Thay 'nổi loạn' bằng 'làm loạn' cho đúng trường nghĩa ma vật mất kiểm soát ('暴れ出す', nhất quán với Block 4) và đổi 'giết chết người' thành 'làm chết người' để tránh lặp 'giết người ... giết chết người' và giữ đúng sắc thái vô tình gây chết người của '殺してしまう'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "Một người chết do Gazer gây ra có thể đưa về con số không...",
+      "proposed_text": "Số người chết do Gazer gây ra là một, có thể đưa về con số không...",
+      "reason": "Đổi khung quy chiếu thành 'Số người chết ... là một' để cụm 'đưa về con số không' tác động đúng vào con số thương vong thay vì đặt trực tiếp 'một người chết' làm đối tượng đưa về số không.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 71,
+      "current_text": "Tất yếu, Gremlin hồn ma cũng không thể sản xuất hàng loạt.",
+      "proposed_text": "Do đó tất nhiên Gremlin hồn ma cũng không thể sản xuất hàng loạt.",
+      "reason": "Bỏ trạng từ đầu câu kiểu dịch máy 'Tất yếu,' ('必然的に、') và chuyển sang 'Do đó tất nhiên' để khớp mạch suy luận tự nhiên trong lời giải thích.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 89,
+      "current_text": "Tôi sẽ ứng dụng những kiến thức thu được từ việc nuôi dưỡng cậu ấy sang việc nuôi dưỡng ma vật hồn ma hạng Giáp.",
+      "proposed_text": "Tôi sẽ ứng dụng những kiến thức thu được khi nuôi cậu ấy vào việc nuôi dưỡng ma vật hồn ma hạng Giáp.",
+      "reason": "Sửa sai kết hợp giới từ 'ứng dụng ... sang ...' thành 'ứng dụng ... vào ...', đồng thời rút gọn vế trước thành 'khi nuôi cậu ấy' để tránh lặp 'việc nuôi dưỡng ... việc nuôi dưỡng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 97,
+      "current_text": "Mong họ học theo tôi đang nín thở, nén hết tiếng động lẫn sự hiện diện đây này.",
+      "proposed_text": "Mong họ nhìn tôi đang nín thở, nén hết tiếng động lẫn sự hiện diện đây này mà học theo.",
+      "reason": "Tách cấu trúc định ngữ nhánh trái bám máy sau đại từ 'tôi' ('học theo tôi đang...') sang khung 'nhìn tôi đang ... mà học theo' đúng ngữ pháp tiếng Việt và sát nghĩa '見習って欲しい'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 9,
+      "line_approx": 109,
+      "current_text": "Có thể dự đoán nếu công bố phát hiện ra ma pháp hồi sinh, một cơn náo động không nhỏ sẽ xảy ra. Người xử lý cơn náo động đó chính là các cậu ở hiện trường.",
+      "proposed_text": "Có thể dự đoán nếu công bố phát hiện ra ma pháp hồi sinh, sẽ xảy ra náo động không nhỏ. Người xử lý sự náo động đó chính là các cậu ở hiện trường.",
+      "reason": "Loại bỏ kết hợp từ lệch trường nghĩa 'cơn náo động' (không dùng loại từ 'cơn' cho biến cố/xáo trộn xã hội) bằng 'xảy ra náo động không nhỏ' và 'sự náo động đó'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 115,
+      "current_text": "Đại khái câu chuyện đã thống nhất xong.",
+      "proposed_text": "Những vấn đề chính đã được thống nhất.",
+      "reason": "Diễn đạt lại '大筋の話はまとまった' cho đúng chủ thể và kết hợp từ tiếng Việt, tránh dùng 'Đại khái câu chuyện' và để 'câu chuyện' làm chủ ngữ của 'thống nhất xong'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ]
+}

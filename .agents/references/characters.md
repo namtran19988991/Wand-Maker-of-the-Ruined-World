@@ -89,5 +89,5 @@
 | マモノくん (Mamono-kun) / マモノくんさん / 宮部 正邦 (Miyabe Masakuni) | **Mamono-kun / Mamono-kun-san / Miyabe Masakuni** | Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản; mặc đồ bơi và đội mặt nạ trùm đầu hình kappa, dùng Soul Name là Mamono-kun (Chương 99). |
 | 宮部 邦秋 (Miyabe Kuniaki) | **Miyabe Kuniaki** | Em trai của Miyabe Masakuni (Mamono-kun); nghiên cứu viên tập đoàn Kranom tại đảo Oshima phụ trách nghiên cứu Tứ Đầu Long Tiamat (Chương 104). |
 | 葦沢博士 (Ashizawa-hakase) | **Tiến sĩ Ashizawa** | Cấp trên trực tiếp của Miyabe Kuniaki tại Viện nghiên cứu Oshima; sử dụng thần chú đường vòng ma pháp hóa rồng để thoát thân về Tokyo (Chương 104). |
-| 幻の魔法使い | **Huyễn Ảnh Pháp Sư** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106; chờ duyệt nếu muốn đổi sang Ảo Ảnh Pháp Sư). |
+| 幻の魔法使い | **Huyễn Ảnh Pháp Sư** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
 | 月居二曹 | **Trung sĩ nhì Tsukii** | Nhân viên liên lạc trong đội tác chiến ma thuật sư tại Shinagawa, dùng mắt sử ma chuyển lệnh cho Huyễn Ảnh Pháp Sư (Chương 106). |

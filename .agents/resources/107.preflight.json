@@ -1,0 +1,70 @@
+{
+  "chapter": 107,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất tự sự của Oori Kenshi (giọng thoải mái pha hài hước đời thường), xen kẽ các đoạn phát biểu/biện hộ trang trọng và giải thích cơ chế khách quan của Hiyori, Mamono-kun và đội trưởng đội ma thuật sư, khép lại bằng đối thoại thân mật với Hiyori.",
+    "entity_pronouns": [
+      "Mamono-kun gọi Gazer-kun bằng đại từ nhân hóa 'cậu ấy' (khớp 彼 và sắc thái 友); Hiyori và đội trưởng gọi là 'Gazer' / 'nó'.",
+      "Hiyori xưng 'tôi' gọi đội ma thuật sư là 'các cậu' (君達); Mamono-kun xưng 'tôi' gọi đội ma thuật sư là 'quý vị' (皆様), gọi em trai là 'em trai' / 'em ấy'; đội trưởng xưng 'tôi' gọi Mamono-kun là 'anh' và giữ kính ngữ lịch sự với Hiyori.",
+      "Oori Kenshi và Hiyori đối thoại trực tiếp xưng 'anh' - 'em' (theo tiền lệ từ Chương 103); trong dẫn chuyện Oori vẫn xưng 'tôi' và gọi 'Hiyori' hoặc 'cô ấy'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Tầng từ vựng ví von đời thường và định ngữ nhánh trái dài (expression-guide.md Mục 1.2, 2.2)",
+        "sample_lines": [4, 32, 96],
+        "guardrail": "Dùng từ phổ thông đúng hình ảnh ('hung khí' cho 鈍器) trong phép ví von đời thường, đóng cặp dấu phẩy hoặc đảo định ngữ dài cho rõ chủ thể; vẫn giữ đúng thuật ngữ chuẩn khi giải thích cơ chế ma pháp."
+      },
+      {
+        "focus": "Xung đột mốc thời gian, bị động hóa vô lý và kẹp loại từ 'vị' (expression-guide.md Mục 1, 1.3, 1.4)",
+        "sample_lines": [38, 164, 194],
+        "guardrail": "Tách mạch chờ đợi với mốc 'gần mười phút sau', giữ chủ động khái quát cho 俗にいう ('Người ta thường gọi đó là...'), dùng 'người đã tới' thay vì 'vị đã tới'; không lược chủ thể cần thiết."
+      },
+      {
+        "focus": "Chuyển chế độ văn bản giữa tự sự hài hước và phát biểu chính thức/hành chính (expression-guide.md Mục 2.1, 3.2)",
+        "sample_lines": [96, 116, 142, 152],
+        "guardrail": "Quy gọn vỏ danh từ hành chính nặng nề trong lời thuyết trình nhưng giữ sắc thái trang trọng, chặt chẽ của Mamono-kun và đội trưởng; không lan truyền khẩu ngữ suồng sã sang các lượt phát biểu chính thức."
+      },
+      {
+        "focus": "Thoại kéo dài nhiều đoạn, ngoặc 『』 lồng, ruby ghép liền và ký tự kéo dài (style-guide.md Mục 5, 6, 8.5)",
+        "sample_lines": [26, 62, 142, 166, 176],
+        "guardrail": "Mở/đóng ngoặc kép khớp 1:1 với 「」, đổi 『防衛』 trong thoại thành 'phòng vệ', bỏ ruby レジェンド・ワンドメーカー, đổi ―――― thành ... và ～ thành ~ ASCII."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 4,
+      "jp_sentence": "子供の喧嘩に鈍器を持った大人が殴り込んだが如き三つ巴はティアマト排除で終わっている。",
+      "locked_vietnamese": "Cuộc hỗn chiến tay ba, không khác nào cảnh người lớn cầm hung khí xông vào trận đánh nhau của bọn trẻ, đã kết thúc sau khi Tiamat bị tiêu diệt.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Chọn từ đời thường 'hung khí' thay thuật ngữ pháp y, đóng cặp dấu phẩy định ngữ; đã đọc xuôi VI rõ chủ thể và mạch câu."
+    },
+    {
+      "jp_start_line": 32,
+      "jp_sentence": "ヒヨリが言い含めてくれているようで、話しかけて来ないのが救いだが、深夜のコンビニでたった一人の客に店員が向けてくるようなさりげない無言の注目を感じて内臓がギュッとなる。",
+      "locked_vietnamese": "May là có vẻ Hiyori đã dặn dò trước nên họ không bắt chuyện với tôi, nhưng sự chú ý lặng lẽ, kín đáo, giống như cách nhân viên cửa hàng tiện lợi lúc nửa đêm để mắt tới vị khách duy nhất, lại khiến ruột gan tôi thắt lại.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đóng cặp dấu phẩy quanh cụm ví von dài và tránh 'một cách'; đã đọc xuôi VI rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 38,
+      "jp_sentence": "俺がモジモジ身を縮め、気配を消して待っていると、十分近く経ってからヒヨリが宙を爆走して戻ってきた。",
+      "locked_vietnamese": "Tôi lúng túng co người, giấu kín sự hiện diện mà chờ đợi. Gần mười phút sau, Hiyori phóng vút trên không trung quay trở lại.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Tách câu để tránh xung đột mốc thời gian với 'gần mười phút sau' và tránh 'xóa sạch'; đã đọc xuôi VI mạch lạc."
+    },
+    {
+      "jp_start_line": 96,
+      "jp_sentence": "自然発生する甲類魔物の中でも幽霊系のものからしか手に入らない極めて貴重な大型幽霊グレムリンが、蘇生魔法には必須なんだ。",
+      "locked_vietnamese": "Ma pháp hồi sinh bắt buộc phải có Gremlin hồn ma cỡ lớn, thứ cực kỳ quý hiếm chỉ thu được từ những con thuộc hệ hồn ma trong số các ma vật hạng Giáp sinh ra ngoài tự nhiên.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo mệnh đề điều kiện chính lên đầu và chuyển định ngữ nhánh trái thành vế đồng vị sau; đã đọc xuôi VI rõ quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 164,
+      "jp_sentence": "防衛省に向かった方の言葉はその信頼性に非常に大きな問題があるように思えますので、弟に防衛省へ出頭するよう言っておきます。",
+      "locked_vietnamese": "Lời nói của người đã tới Bộ Quốc phòng có vẻ có vấn đề rất lớn về độ tin cậy, nên tôi sẽ bảo em trai đến trình diện tại Bộ Quốc phòng.",
+      "reference": "expression-guide.md Mục 1",
+      "note": "Dùng 'người đã tới' thay vì kẹp 'vị' vô lối, giữ sắc thái trang trọng của 非常に; đã đọc xuôi VI rõ chủ thể."
+    }
+  ]
+}

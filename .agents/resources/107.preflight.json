@@ -1,0 +1,102 @@
+{
+  "chapter": 107,
+  "active_guidelines": [
+    {
+      "code": "1.1",
+      "sample_lines": [112, 158, 204],
+      "guardrail": "Ngắt nhịp mượt ở chuỗi động tác/vế nối tiếp trong diễn văn của Mamono-kun và mô tả hành động; giữ liền khi ngắn gọn."
+    },
+    {
+      "code": "1.2",
+      "sample_lines": [2, 32, 96],
+      "guardrail": "Đóng rõ ranh giới định ngữ dài trước danh từ (đặc biệt câu giải thích Gremlin hồn ma ở dòng 96 và ví von ở dòng 32); tránh nối trơn mờ chủ thể."
+    },
+    {
+      "code": "1.3",
+      "sample_lines": [8, 26, 204],
+      "guardrail": "Giữ độ ngắn cụt, dứt khoát ở câu tự sự hài hước/cảm thán của Kenshi; không bôi dài thành câu giải thích sách vở."
+    },
+    {
+      "code": "1.9",
+      "sample_lines": [64, 116, 128, 142],
+      "guardrail": "Đưa động từ nhận định (tôi nhận định rằng, tôi tin chắc rằng, tôi cho rằng) lên đầu hoặc đúng điểm khóa trong phát biểu dài của Hiyori, Mamono-kun và đội trưởng."
+    },
+    {
+      "code": "2.6",
+      "sample_lines": [54, 78, 146],
+      "guardrail": "Giữ giọng trần thuật trung tính tại các đoạn mô tả nghiêm túc về đội ma thuật sư và phản ứng của nhân vật; không để đuôi khẩu ngữ của Kenshi tràn sang."
+    },
+    {
+      "code": "3.3",
+      "sample_lines": [112, 116, 142, 162],
+      "guardrail": "Tránh động từ rỗng hành chính (thực hiện việc...) trong lời phát biểu trang trọng; dùng động từ trực diện mà vẫn giữ cụm danh từ ngắn tự nhiên."
+    },
+    {
+      "code": "3.5",
+      "sample_lines": [18, 30],
+      "guardrail": "Không dùng 'kiểu \"...\"' trước lời trích dẫn/nhãn gọi trong ngoặc kép ở dòng 18 và 30."
+    },
+    {
+      "code": "3.6",
+      "sample_lines": [32, 80, 136],
+      "guardrail": "Khóa tầng từ vựng theo từng cụm trong tự sự ngôi thứ nhất của Kenshi: giữ nét thoải mái đúng chỗ JP có, không lan tiếng lóng sang vế trung tính."
+    },
+    {
+      "code": "3.7",
+      "sample_lines": [96, 118, 152],
+      "guardrail": "Quy gọn cấu trúc phân tầng và lặp trang trọng đặc thù tiếng Nhật nhưng giữ đủ 100% điều kiện, mốc thời gian và trọng lượng phát ngôn."
+    },
+    {
+      "code": "3.8",
+      "sample_lines": [94, 132, 174, 184],
+      "guardrail": "Đổi khung câu hỏi/cảm xúc theo mục đích phát ngôn thay vì đắp đuôi '...đấy chứ?' hay '...thật đấy'; giữ lực hỏi tự nhiên của Hiyori và Kenshi."
+    },
+    {
+      "code": "3.9",
+      "sample_lines": [48, 212],
+      "guardrail": "Chuyển quán ngữ '耳を貸せ' (Lại đây tôi nói nhỏ) và '顎が外れそう' (muốn rớt cả hàm) sang cách nói Việt tự nhiên, không dịch chết mặt chữ."
+    }
+  ],
+  "locked_sentences": [
+    {
+      "jp_start_line": 32,
+      "jp_sentence": "ヒヨリが言い含めてくれているようで、話しかけて来ないのが救いだが、深夜のコンビニでたった一人の客に店員が向けてくるようなさりげない無言の注目を感じて内臓がギュッとなる。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Có vẻ Hiyori đã dặn trước nên họ không lại bắt chuyện cũng là điều may, nhưng cảm nhận được sự chú ý im lặng mà kín đáo như ánh nhìn nhân viên cửa hàng tiện lợi đêm khuya hướng về vị khách duy nhất khiến ruột gan tôi thắt lại.",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.6",
+      "note": "Gỡ định ngữ ví von dài nhánh trái cho mượt mạch Việt, giữ đúng giọng tự sự ngại ngùng mộc mạc của Kenshi."
+    },
+    {
+      "jp_start_line": 96,
+      "jp_sentence": "自然発生する甲類魔物の中でも幽霊系のものからしか手に入らない極めて貴重な大型幽霊グレムリンが、蘇生魔法には必須なんだ。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Ma pháp hồi sinh bắt buộc phải có loại Gremlin hồn ma cỡ lớn cực kỳ quý hiếm, thứ chỉ thu được từ ma vật hạng Giáp hệ hồn ma sinh ra ngoài tự nhiên.",
+      "reference": "expression-guide.md Mục 1.2, Mục 3.7",
+      "note": "Đảo khung vị ngữ chính lên đầu câu để tránh treo định ngữ dài, đồng thời quy gọn tầng phân loại 'Aの中でもBのもの' mà giữ trọn 100% điều kiện."
+    },
+    {
+      "jp_start_line": 116,
+      "jp_sentence": "他の魔獣と同じように、人類の親愛なる隣人として、彼や彼の一族を友として迎え入れ共に歩む事が可能であると、私は確信しています。",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Tôi tin chắc rằng, cũng giống như các loài ma thú khác, chúng ta có thể đón nhận cậu ấy cùng giống loài của cậu ấy làm bạn và cùng đồng hành như những người láng giềng thân thiết của nhân loại.",
+      "reference": "expression-guide.md Mục 1.9, Mục 3.3",
+      "note": "Đưa 'Tôi tin chắc rằng' lên đầu câu và dùng động từ trực tiếp thay danh từ hóa rườm rà, giữ đúng giọng thuyết trình trang trọng của Mamono-kun."
+    },
+    {
+      "jp_start_line": 142,
+      "jp_sentence": "充分な安全対策が成されるのであれば、今目の前の脅威を取り除くのではなく、将来の脅威に備えまた被害を抑えるための選択を行う事こそが、真の『防衛』であると考えます",
+      "lock_type": "special_structure_exception",
+      "locked_vietnamese": "Nếu các biện pháp an toàn được đảm bảo đầy đủ, tôi cho rằng thay vì loại bỏ mối đe dọa ngay trước mắt, việc đưa ra lựa chọn nhằm đề phòng các mối đe dọa trong tương lai và giảm thiểu thiệt hại mới chính là 'phòng vệ' đích thực.",
+      "reference": "expression-guide.md Mục 1.2, Mục 1.9, Mục 3.3",
+      "note": "Khóa mệnh đề nhận định 'tôi cho rằng' ngay sau điều kiện, tránh danh từ hóa hành chính và đổi 『防衛』 lồng trong thoại sang nháy đơn 'phòng vệ'."
+    },
+    {
+      "jp_start_line": 204,
+      "jp_sentence": "俺には何が良いのかサッパリ分からんが、湯気が上がりそうなぐらい顔を真っ赤にしてぎゅっとしがみついてくるのを見るに、大層お気に召した御様子。",
+      "lock_type": "clause_parity_lock",
+      "locked_vietnamese": "Tôi hoàn toàn không hiểu kiểu này có gì hay, nhưng nhìn cô ấy mặt đỏ bừng như sắp bốc khói rồi bám chặt lấy tôi thế kia thì xem ra cô ấy rất ưng ý.",
+      "reference": "expression-guide.md Mục 3.6",
+      "note": "Giữ nhịp hai vế đối lập của bản gốc, tránh từ 'chẳng' và giữ giọng hài hước mộc mạc đúng tầng từ vựng."
+    }
+  ]
+}

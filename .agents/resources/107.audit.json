@@ -1,0 +1,112 @@
+{
+  "agent": "novel-editor",
+  "chapter": 107,
+  "aligned_sha256": "6a0db1205a13e23ddf5e26f876ed28b9714526fe0d6d99ca14b34a29e0df5b6b",
+  "summary": "Bản dịch Chương 107 truyền tải đủ ý, giữ đúng giọng điệu cùng quy chuẩn xưng hô, kính ngữ và hội thoại nhiều đoạn của nguyên tác. Cần chỉnh một số lỗi bám cấu trúc định ngữ dài, từ nối xung đột thời điểm, bị động thừa, vài từ lệch trường nghĩa ('nổi loạn', 'sự phản đối', 'vị') và một từ bồi nhỏ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Cuộc hỗn chiến tay ba không khác nào cảnh người lớn cầm vũ khí tày xông vào trận đánh nhau của bọn trẻ đã kết thúc sau khi Tiamat bị tiêu diệt. Gazer-kun vẫn nằm im tại chỗ lao vào khu nhà kho, không có dấu hiệu đứng dậy.",
+      "proposed_text": "Cuộc hỗn chiến tay ba, không khác nào cảnh người lớn cầm vật tày xông vào trận đánh nhau của bọn trẻ, đã kết thúc sau khi Tiamat bị tiêu diệt. Sau khi lao vào khu nhà kho, Gazer-kun vẫn nằm nguyên tại đó, không có dấu hiệu đứng dậy.",
+      "reason": "Đóng cặp dấu phẩy cho cụm định ngữ dài 'không khác nào cảnh...' đứng giữa chủ ngữ và vị ngữ để tránh đọc nhầm 'đã kết thúc' vào 'trận đánh nhau của bọn trẻ', đổi 'vũ khí tày' thành 'vật tày' cho khớp '鈍器' và diễn đạt lại vế '突っ込んだまま' thay cho cụm gượng 'nằm im tại chỗ lao vào'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Có vẻ Hiyori đã dặn trước nên họ không lại bắt chuyện cũng là điều may, nhưng cảm nhận được sự chú ý im lặng mà kín đáo như ánh nhìn nhân viên cửa hàng tiện lợi đêm khuya hướng về vị khách duy nhất khiến ruột gan tôi thắt lại.",
+      "proposed_text": "Có vẻ Hiyori đã dặn trước nên họ không lại bắt chuyện cũng là điều may, nhưng khi cảm nhận được sự chú ý im lặng mà kín đáo như ánh nhìn nhân viên cửa hàng tiện lợi đêm khuya hướng về vị khách duy nhất, ruột gan tôi thắt lại.",
+      "reason": "Thêm từ nối 'khi' và ngắt dấu phẩy đóng cụm so sánh dài trước 'ruột gan tôi thắt lại' để tránh đọc nhầm thành bổ nghĩa cho 'vị khách duy nhất' và khớp cấu trúc '〜を感じて内臓がギュッとなる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Mệnh đề bổ ngữ đứng trước quá dài)"
+    },
+    {
+      "id": 3,
+      "line_approx": 29,
+      "current_text": "Trong lúc tôi co rúm người lại đầy lúng túng, cố xóa sự hiện diện của mình mà chờ đợi, gần mười phút sau Hiyori phóng như bay trên không trung trở về.",
+      "proposed_text": "Tôi co rúm người lại đầy lúng túng, cố xóa sự hiện diện của mình mà chờ đợi; gần mười phút sau, Hiyori phóng như bay trên không trung trở về.",
+      "reason": "Bỏ khung 'Trong lúc' xung đột thời điểm với 'gần mười phút sau', tách rõ hai vế chờ đợi và kết quả bằng dấu chấm phẩy cho khớp mạch '待っていると、十分近く経ってから'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 33,
+      "current_text": "Tôi đã dùng ma pháp trị liệu hồi phục cho nó, nhưng không thấy có dấu hiệu nổi loạn.",
+      "proposed_text": "Tôi đã dùng ma pháp trị liệu hồi phục cho nó, nhưng không thấy có dấu hiệu làm loạn.",
+      "reason": "Thay 'nổi loạn' (mang nghĩa phản kháng cấp trên) bằng 'làm loạn' để khớp nghĩa quậy phá, hung hăng của động từ '暴れ出す' đối với một ma vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 5,
+      "line_approx": 53,
+      "current_text": "Dù hiện tại có ngoan ngoãn, nhưng một khi nổi loạn thì sẽ trở thành tai họa lớn.",
+      "proposed_text": "Dù hiện tại có ngoan ngoãn, nhưng một khi làm loạn thì sẽ trở thành tai họa lớn.",
+      "reason": "Thay 'nổi loạn' bằng 'làm loạn' để khớp nghĩa điên cuồng, phá phách của '暴れ出せば' trong bối cảnh câu sau nêu rõ Gazer không có ý định giết người.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 6,
+      "line_approx": 57,
+      "current_text": "Nhờ kỷ luật tốt, đội ma thuật sư tuy không la hét giận dữ, nhưng sự phản đối rõ ràng đang dâng lên.",
+      "proposed_text": "Nhờ kỷ luật tốt, đội ma thuật sư tuy không la hét giận dữ, nhưng sự bất bình rõ ràng đang dâng lên.",
+      "reason": "Đổi 'sự phản đối' sang 'sự bất bình' để khớp đúng nghĩa ác cảm, bức xúc của '反感' khi đội ma thuật sư vừa nghe tin đồng đội tử nạn, trước khi có đề xuất tha mạng cho Gazer.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 71,
+      "current_text": "Tất yếu, Gremlin hồn ma cũng không thể sản xuất hàng loạt.",
+      "proposed_text": "Hệ quả là Gremlin hồn ma cũng không thể sản xuất hàng loạt.",
+      "reason": "Thay trạng từ dịch sát mặt chữ 'Tất yếu,' ở đầu câu nói bằng 'Hệ quả là' để câu giải thích của Hiyori tự nhiên hơn mà vẫn giữ đúng nghĩa '必然的に'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Cách dùng từ và diễn đạt tự nhiên)"
+    },
+    {
+      "id": 8,
+      "line_approx": 75,
+      "current_text": "Hiyori lùi lại một bước, thay vào đó là Mamono-kun nãy giờ vẫn đứng quan sát tiến lên phía trước.",
+      "proposed_text": "Hiyori lùi lại một bước, nhường chỗ cho Mamono-kun nãy giờ vẫn đứng quan sát tiến lên phía trước.",
+      "reason": "Sửa cấu trúc lủng củng 'thay vào đó là [chủ ngữ] + [động từ]' bằng 'nhường chỗ cho' để vế chuyển người phát biểu '一歩下がる代わりに' mạch lạc và đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 95,
+      "current_text": "Nhưng tôi tin chắc rằng, mức độ nguy hiểm tiềm ẩn to lớn của cậu ấy cũng chính là niềm hy vọng to lớn để cứu nhân loại.",
+      "proposed_text": "Nhưng tôi tin chắc rằng, mối nguy hiểm tiềm ẩn của cậu ấy lớn bao nhiêu thì niềm hy vọng cứu nhân loại cũng lớn bấy nhiêu.",
+      "reason": "Sửa phép gán lệch loại 'mức độ nguy hiểm ... là niềm hy vọng' và bỏ từ 'to lớn' lặp lại bằng cấu trúc tương xứng 'lớn bao nhiêu thì ... cũng lớn bấy nhiêu' sát với '危険性の大きさは、そのまま...希望の大きさである'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3 (Cách dùng từ và diễn đạt tự nhiên)"
+    },
+    {
+      "id": 10,
+      "line_approx": 97,
+      "current_text": "Tôi mong họ hãy học tập tôi, đang giấu kín tiếng động lẫn sự hiện diện mà nín thở đây này.",
+      "proposed_text": "Tôi mong họ học theo tôi, người đang giấu kín tiếng động lẫn sự hiện diện mà nín thở đây này.",
+      "reason": "Thay 'hãy học tập' cứng kiểu khẩu hiệu bằng 'học theo' đúng sắc thái '見習って欲しい', đồng thời bổ sung từ quy chiếu 'người' trước 'đang giấu kín...' để tránh treo cụm định ngữ sau đại từ 'tôi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 119,
+      "current_text": "Tôi thấy độ tin cậy trong lời nói của vị đã tới Bộ Quốc phòng kia có vấn đề rất lớn, nên tôi sẽ bảo em trai mình tới trình diện tại Bộ Quốc phòng.",
+      "proposed_text": "Tôi thấy độ tin cậy trong lời nói của người đã tới Bộ Quốc phòng kia có vấn đề rất lớn, nên tôi sẽ bảo em trai mình tới trình diện tại Bộ Quốc phòng.",
+      "reason": "Đổi 'vị' (kẹp trực tiếp trước mệnh đề 'đã tới...') sang 'người' để tránh lối dùng loại từ 'vị' gượng theo chữ '方' trong tiếng Nhật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 119,
+      "current_text": "Như vậy hẳn sẽ nắm được thông tin khách quan hơn về nội tình của công ty Kranom, nơi đã trực tiếp xử lý Tiamat.\"",
+      "proposed_text": "Như vậy hẳn sẽ nắm được thông tin khách quan hơn về nội tình của công ty Kranom, nơi đã xử lý Tiamat.\"",
+      "reason": "Cắt từ bồi 'trực tiếp' không có trong nguyên tác 'ティアマトを扱っていた'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 13,
+      "line_approx": 141,
+      "current_text": "Thường được gọi là bế kiểu công chúa.",
+      "proposed_text": "Người ta thường gọi đó là bế kiểu công chúa.",
+      "reason": "Chuyển bị động thừa 'Thường được gọi là' về câu chủ động sát với '俗にいう' và bổ sung khung quy chiếu tối thiểu 'đó' để tránh câu mở đầu đoạn bị cụt chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp và nhịp câu)"
+    }
+  ]
+}

@@ -8,8 +8,8 @@ description: Mở Studio cục bộ để đọc bản dịch, xem đề xuất 
 Dùng khi có file chương `[số].md` và audit hợp lệ khớp bản dịch. Studio hiển thị đề xuất cho người dùng tự quyết định và chạy linter khi họ lưu. Các lệnh chạy từ gốc workspace với Python như trong [sổ tay CLI](../../references/tooling-guide.md).
 
 1. Chọn đường dẫn HTML trong thư mục làm việc có quyền ghi. **Ưu tiên lưu vào thư mục Artifacts của phiên chat Antigravity** (`<artifactDir>/reader_chapter_[số].html`, ví dụ `<appDataDir>\brain\<conversation-id>\reader_chapter_[số].html`) để tránh làm bẩn thư mục tài nguyên và repository dự án. Nếu không có thư mục artifact thì dùng `.agents/resources/reader_chapter_[số].html`.
-2. Kiểm tra `http://127.0.0.1:3006/api/status`. Nếu là `novel-studio` của workspace này, dùng lại và mở chương với `/?chapter=[số]` hoặc bộ chọn chương. Nếu cổng rảnh, chạy lệnh dưới. Nếu cổng bận do dịch vụ khác, chọn cổng loopback còn trống và dùng cùng cổng trong cả hai lệnh.
-3. Sinh HTML và khởi chạy server ở chế độ nền hoặc trong phiên lệnh có thể theo dõi. Dùng cơ chế của môi trường. Ví dụ trên Windows, nếu dùng `Start-Process` thì khởi chạy ẩn. Chỉ báo URL sau khi `/api/status` xác nhận đúng dịch vụ, workspace và chương.
+2. Kiểm tra `http://127.0.0.1:3006/api/status`. Nếu là `novel-studio` của workspace này, dùng lại và xác minh chương đã nạp qua `http://127.0.0.1:3006/api/content?chapter=[số]` (không cần mở đọc mã nguồn `serve_editor.py`), rồi mở chương với `/?chapter=[số]` hoặc bộ chọn chương. Nếu cổng rảnh, chạy lệnh dưới. Nếu cổng bận do dịch vụ khác, chọn cổng loopback còn trống và dùng cùng cổng trong cả hai lệnh.
+3. Sinh HTML và khởi chạy server ở chế độ nền hoặc trong phiên lệnh có thể theo dõi. Dùng cơ chế của môi trường. Ví dụ trên Windows, nếu dùng `Start-Process` thì khởi chạy ẩn. Chỉ báo URL sau khi `/api/status` và `/api/content?chapter=[số]` xác nhận đúng dịch vụ, workspace và chương.
 
 ```powershell
 python -B .agents/skills/novel-studio/scripts/generate_reader_editor.py [số] [số].md .agents/resources/[số].audit.json <đường_dẫn_html> 3006

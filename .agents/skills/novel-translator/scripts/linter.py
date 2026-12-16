@@ -274,7 +274,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Kiểm tra nguyên tác có chỉ thời điểm tức thì hay không. Hạn chế '... ngay' nếu gượng, cân nhắc 'lập tức ...' (vd: 'lập tức biến mất').",
+                "Kiểm tra nguyên tác có chỉ thời điểm tức thì hay không. Hạn chế '... ngay' nếu gượng, cân nhắc 'lập tức ...' (vd: 'lập tức biến mất') — tra quy tắc: trap_scanner.py --search 'ngay'.",
             ))
 
     # d2) Kiểm tra cấu trúc AI "... sạch" tổng quát (loại trừ từ ghép/phó từ đứng trước tự nhiên)
@@ -301,7 +301,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Hạn chế cấu trúc '... sạch' (như 'biến mất sạch'); đối chiếu nguyên tác và cân nhắc thay bằng 'hoàn toàn ...' (vd: 'hoàn toàn biến mất').",
+                "Hạn chế cấu trúc '... sạch' (như 'biến mất sạch'); đối chiếu nguyên tác và cân nhắc thay bằng 'hoàn toàn ...' (vd: 'hoàn toàn biến mất') — tra quy tắc: trap_scanner.py --search 'sạch'.",
             ))
 
     # d3) Kiểm tra cấu trúc AI "... nổi" tổng quát (loại trừ từ ghép "nổi tiếng", "nổi bật", "nổi dậy", "trôi nổi"...)
@@ -335,7 +335,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Cấu trúc '... nổi' mang tính cảm thán/cảm xúc; đối chiếu nguyên tác và cân nhắc thay bằng 'không thể ...' (vd: 'không thể nhúc nhích').",
+                "Cấu trúc '... nổi' mang tính cảm thán/cảm xúc; đối chiếu nguyên tác và cân nhắc thay bằng 'không thể ...' (vd: 'không thể nhúc nhích') — tra quy tắc: trap_scanner.py --search 'nổi'.",
             ))
 
     # d4) Kiểm tra cấu trúc AI "... trọn" tổng quát (loại trừ từ ghép tự nhiên như "trọn vẹn", "trọn đời"...)
@@ -364,7 +364,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh (vd: 'hứng chịu', 'nuốt hết', 'dành cả...').",
+                "Cấu trúc '... trọn' khá thô; đối chiếu nguyên tác và dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh (vd: 'hứng chịu', 'nuốt hết', 'dành cả...') — tra quy tắc: trap_scanner.py --search 'trọn'.",
             ))
 
     # d5) Kiểm tra lối dẫn lời thoại/trích dẫn máy móc "... kiểu \"...\""
@@ -381,7 +381,7 @@ def check_text_violations(
                 continue
             warnings.append((
                 f"Cụm cần rà theo ngữ cảnh: '{phrase}'",
-                "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh.",
+                "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh — tra quy tắc: trap_scanner.py --search 'kiểu'.",
             ))
 
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)

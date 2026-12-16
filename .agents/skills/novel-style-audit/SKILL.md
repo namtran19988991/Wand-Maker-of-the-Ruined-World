@@ -46,7 +46,7 @@ flowchart TD
      ```bash
      python -B .agents/skills/novel-translator/scripts/style_extractor.py [danh sách số mục]
      ```
-     *(Xem chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`).*
+     *(Xem chỉ mục: `python -B .agents/skills/novel-translator/scripts/style_extractor.py --list`). Không gọi lại `style_extractor.py` cho các mục đã được in đầy đủ trong `style_nuances` của `linter.py --aligned`; chỉ truyền đúng 1–2 số mục thực sự còn thiếu để tránh bị cắt stdout.*
    - **Phạm vi tên riêng & thuật ngữ:** Giữ nguyên theo `style-audit-rubric.md` Mục 2 và tuân thủ ranh giới CLI tại `novel-editor.md` Mục 2.
    *(Nếu cần tra cứu cờ mở rộng, lưu ý dấu nháy PowerShell hoặc kiểm tra quyền thực thi lệnh trước khi chạy lệnh mới, đọc `.agents/references/tooling-guide.md`; nếu script lỗi, báo lại cho Main Agent qua công cụ trao đổi của môi trường, không tự mở đọc tài liệu cấm).*
 

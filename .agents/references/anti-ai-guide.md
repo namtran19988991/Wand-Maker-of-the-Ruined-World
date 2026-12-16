@@ -66,7 +66,7 @@
 | `血の気が引く` / `血の気が引いた` | *mặt cắt không còn một giọt máu, mặt mày cắt không còn giọt máu* | *máu trong người lạnh ngắt, mặt tái mét, tái mặt* | Tránh dùng thành ngữ phóng tác hoa mỹ khi mô tả phản ứng giật mình, sợ hãi. |
 | `確かな血の繋がりが見えた` | *không thể lẫn vào đâu được* | *rõ ràng là..., đích thực là...* | AI bôi chữ sáo rỗng đao to búa lớn khi dịch `確かな血の繋がりが見えた`. |
 | `脅威だ` | *khôn lường* | *mối đe dọa lớn, rất nguy hiểm, khó lường* | Tính từ sáo rỗng đao to búa lớn của AI khi gốc `脅威だ` chỉ là "là mối đe dọa". |
-| `極度の` / `非常に` | *tột độ, cực độ* | *rất, đau đớn, quẫn bách (hoặc lược bỏ phó từ phóng đại)* | Tật xấu bồi từ "tột độ, cực độ" làm câu văn bị cường điệu hóa cảm xúc. |
+| `極度の` / `非常に` | *tột độ, cực độ* | *rất, cực kỳ (hoặc lược bỏ phó từ phóng đại)* | dùng từ miêu tả mức độ phổ thông trong tiếng Việt hiện đại |
 | `脂汗を流し` | *túa ra ròng ròng* | *toát mồ hôi, chảy mồ hôi hột* | Tránh bôi vẽ phóng đại hành vi khi gốc chỉ là toát mồ hôi hột. |
 | `最悪` | *khôn cùng* | *vô cùng tồi tệ, rất tệ, tồi tệ* | AI lạm dụng từ "khôn cùng" làm câu văn bị sến sẩm, cải lương hóa. |
 | `誰も知らない` | *chẳng ai hay* | *không ai biết* | Từ ngữ văn học cũ, sến súa, làm điệu; cần dùng khẩu ngữ đời thường gãy gọn. |
@@ -94,7 +94,7 @@
 | `網羅する` / `〜を網羅し` / `〜切る` / `丸ごと` / `かまされ` | *nhận trọn, hứng trọn, nuốt trọn, dành trọn, ôm trọn, nắm trọn, hiểu trọn, mất trọn, hút trọn* | *hứng chịu, nuốt hết, dành cả..., ôm hết, nắm vững, hiểu rõ, mất cả..., cướp đi (tùy ngữ cảnh)* | [Rà theo ngữ cảnh] Cấu trúc "... trọn" khá thô; dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh (phân biệt với "trọn vẹn"; xem `expression-guide.md` Mục 2.2). |
 | `ゴタゴタ` | *bộn bề* | *hàng loạt vấn đề, những rắc rối* | Tránh dùng từ mang sắc thái cảm xúc/tâm trạng trong đoạn tường thuật công việc hành chính, tái thiết. |
 | `〜した（名詞）` / `〜ていた（名詞）` | *vốn đã, vốn* | *, nơi đã..., người đã..., thứ đã... (ngắt nhịp và dùng từ quy chiếu)* | [Rà theo ngữ cảnh] Chỉ giữ khi JP có nghĩa "vốn dĩ" (`元々`, `そもそも`, `本来`...); nếu chêm nối định ngữ trần thuật, bỏ và ngắt nhịp theo `expression-guide.md` Mục 2.1. |
-| `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế trong trần thuật/mô tả điều kiện; ưu tiên "bất kỳ ai", "nếu", "mỗi khi" hoặc lược bỏ theo `expression-guide.md` Mục 2.1. |
+| `〜以外が〜とすると` | *cứ ai, cứ* | *bất kỳ ai, bất kì ai, nếu, mỗi khi (hoặc lược bỏ)* | [Rà theo ngữ cảnh] Hạn chế trong trần thuật khách quan hoặc mô tả điều kiện; ưu tiên "bất kỳ ai", "nếu", "mỗi khi" hoặc lược bỏ theo `expression-guide.md` Mục 2.1 (giữ bình thường trong thoại, từ ghép như "bất cứ"/"căn cứ", và cụm đề nghị/trấn an như "cứ giao", "cứ yên tâm", "cứ từ từ", "cứ coi như"). |
 | `〜という` / `〜そうだ` | *nghe kể rằng* | *nghe nói* | Cụm "nghe kể rằng" mang sắc thái sách vở/kể chuyện cũ; dùng "nghe nói" tự nhiên, gọn gàng hơn cho câu tường thuật gián tiếp. |
 | `平気で` / `涼しい顔で` | *tỉnh bơ* | *thản nhiên, bình thản, sẵn sàng (làm mà không ngần ngại)* | Tránh dùng khẩu ngữ bỗ bã "tỉnh bơ" để dịch `平気で` / `涼しい顔で`; tùy ngữ cảnh chọn "thản nhiên", "bình thản" hoặc đặt "sẵn sàng" trước động từ khi mang nghĩa không ngần ngại làm việc sai/nguy hiểm (vd: `平気で信号無視する` → "vẫn sẵn sàng vượt đèn đỏ"). |
 | `」とか言われ` / `」と言われ` / `」って感じ` / `」みたいな` | `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` | *nếu có người nói với tôi rằng "...", như "...", được "..." (diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Tránh lối dẫn lời thoại/trích dẫn máy móc `... kiểu "..."`; chỉ áp dụng khi có câu thoại/trích dẫn đặt trong ngoặc ngay sau "kiểu", bỏ "kiểu" và chuyển sang câu chủ động hoặc dùng "như" / "với hàm ý". |
@@ -172,7 +172,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `音信不通` | *bặt vô âm tín, không tăm hơi* | **biến mất và cắt đứt liên lạc, mất liên lạc** | Nói thẳng sự việc mất liên lạc, cấm bôi thành ngữ 4 chữ kiếm hiệp/văn học. |
 | `十全には視ていられない` | *nhìn thấu tỏ tường* | **nhìn bao quát, nắm bắt toàn bộ** | Khả năng bao quát vấn đề, tránh dùng từ ghép hoa mỹ cổ trang. |
 | `飽和` / `飽和する` | *chạm ngưỡng quá tải* | **quá tải, chạm tới giới hạn** | Dùng từ ngữ đơn giản, gãy gọn, không bồi thêm từ đệm "chạm ngưỡng". |
-| `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngây người, thẫn thờ** | Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
+| `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngơ ngác, thẫn thờ** | Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
 | `部下` | *thuộc cấp* | **thuộc hạ, tay chân, cấp dưới** | Dùng từ đời thường tương ứng ngữ cảnh tổ chức/băng nhóm, tránh từ Hán-Việt hành chính khô cứng. |
 | `疑似的` | *giả lập* | **mô phỏng** | [Rà theo ngữ cảnh] Trong ngữ cảnh nghiên cứu/ma pháp, dùng "mô phỏng" chuẩn xác và tự nhiên hơn "giả lập"; chỉ giữ "giả lập" khi câu gốc thực sự nói về phần mềm hoặc hệ thống IT. |
 

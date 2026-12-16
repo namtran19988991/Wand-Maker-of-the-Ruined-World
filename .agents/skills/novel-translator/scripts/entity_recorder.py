@@ -234,18 +234,8 @@ def add_glossary(workspace: Path, category_arg: str, jp: str, vi: str, type_or_r
     return True
 
 
-def add_alias(
-    workspace: Path,
-    target: str,
-    match_query: str,
-    add_jp: str = "",
-    add_vi: str = "",
-) -> bool:
-    """Bổ sung cách gọi / bí danh mới (JP hoặc VI) vào dòng nhân vật hoặc thuật ngữ đã có."""
-    if not add_jp.strip() and not add_vi.strip():
-        print("❌ [ERROR] Cần truyền ít nhất --add-jp hoặc --add-vi.")
-        return False
-
+def _locate_single_row(workspace: Path, target: str, match_query: str):
+    """Định vị chính xác 1 dòng trong characters.md hoặc glossary.md theo tên gốc JP hoặc tên chuẩn VI."""
     ref_dir = workspace / ".agents" / "references"
     if target == "character":
         target_file = ref_dir / "characters.md"
@@ -257,11 +247,11 @@ def add_alias(
         split_parens = False
     else:
         print(f"❌ [ERROR] Target không hợp lệ: {target}")
-        return False
+        return None
 
     if not target_file.exists():
         print(f"❌ [ERROR] Không tìm thấy: {target_file}")
-        return False
+        return None
 
     lines = target_file.read_text(encoding="utf-8").splitlines()
     q_norm = re.sub(r'\s+', '', match_query.strip()).lower()
@@ -287,14 +277,33 @@ def add_alias(
     candidates = exact_hits if exact_hits else partial_hits
     if not candidates:
         print(f"❌ [ERROR] Không tìm thấy mục '{match_query}' trong {target_file.name}.")
-        return False
+        return None
     if len(candidates) > 1:
         print(f"❌ [ERROR] Có {len(candidates)} mục khớp '{match_query}' trong {target_file.name}; hãy chỉ định từ khóa chính xác hơn:")
         for _, cols in candidates[:5]:
             print(f"   • {cols[0]} ➔ {cols[1]}")
-        return False
+        return None
 
     row_idx, cols = candidates[0]
+    return target_file, lines, row_idx, cols, split_parens
+
+
+def add_alias(
+    workspace: Path,
+    target: str,
+    match_query: str,
+    add_jp: str = "",
+    add_vi: str = "",
+) -> bool:
+    """Bổ sung cách gọi / bí danh mới (JP hoặc VI) vào dòng nhân vật hoặc thuật ngữ đã có."""
+    if not add_jp.strip() and not add_vi.strip():
+        print("❌ [ERROR] Cần truyền ít nhất --add-jp hoặc --add-vi.")
+        return False
+
+    located = _locate_single_row(workspace, target, match_query)
+    if not located:
+        return False
+    target_file, lines, row_idx, cols, split_parens = located
     changed = False
 
     if add_jp.strip():
@@ -326,6 +335,52 @@ def add_alias(
     lines[row_idx] = "| " + " | ".join(cols) + " |"
     target_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"✅ [SUCCESS] Đã bổ sung cách gọi mới vào {target_file.name}:")
+    print(f"   👉 {lines[row_idx]}")
+    return True
+
+
+def approve_entity(
+    workspace: Path,
+    target: str,
+    match_query: str,
+    new_vi: str = "",
+    new_note: str = "",
+) -> bool:
+    """Chốt tên dịch VI và gỡ nhãn 'chờ duyệt' cho một mục nhân vật hoặc thuật ngữ đã có."""
+    located = _locate_single_row(workspace, target, match_query)
+    if not located:
+        return False
+    target_file, lines, row_idx, cols, _ = located
+    note_idx = 2 if target == "character" else 3
+    if len(cols) <= note_idx:
+        print(f"❌ [ERROR] Dòng mục tiêu thiếu cột ghi chú (cần ít nhất {note_idx + 1} cột): {cols}")
+        return False
+
+    orig_cols = list(cols)
+
+    if new_vi.strip():
+        raw_vi = cols[1].strip()
+        is_bold = len(raw_vi) >= 4 and raw_vi.startswith("**") and raw_vi.endswith("**")
+        clean_vi = new_vi.strip().strip("*")
+        cols[1] = f"**{clean_vi}**" if is_bold else clean_vi
+
+    if new_note.strip():
+        cols[note_idx] = new_note.strip()
+    else:
+        cleaned = re.sub(r'\s*[;,]\s*chờ duyệt[^)]*', '', cols[note_idx], flags=re.IGNORECASE)
+        cleaned = re.sub(r'\s*\(\s*chờ duyệt[^)]*\)', '', cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r'\s*chờ duyệt[^;.)]*[;.]?', '', cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r'\(\s*\)', '', cleaned)
+        cleaned = re.sub(r'\s{2,}', ' ', cleaned).strip()
+        cols[note_idx] = cleaned
+
+    if cols == orig_cols:
+        print(f"⚠️ [WARN] Mục '{match_query}' trong {target_file.name} không có thay đổi nào (không chứa 'chờ duyệt').")
+        return True
+
+    lines[row_idx] = "| " + " | ".join(cols) + " |"
+    target_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"✅ [SUCCESS] Đã duyệt và cập nhật mục trong {target_file.name}:")
     print(f"   👉 {lines[row_idx]}")
     return True
 
@@ -497,6 +552,13 @@ def main():
     alias_parser.add_argument("--add-jp", default="", help="Cách gọi tiếng Nhật mới cần nối thêm")
     alias_parser.add_argument("--add-vi", default="", help="Cách gọi tiếng Việt mới cần nối thêm (nếu có)")
 
+    # 6. Approve parser
+    approve_parser = subparsers.add_parser("approve", help="Chốt tên dịch và gỡ nhãn 'chờ duyệt' cho nhân vật hoặc thuật ngữ")
+    approve_parser.add_argument("--target", required=True, choices=("character", "glossary"), help="Bảng cần duyệt: character hoặc glossary")
+    approve_parser.add_argument("--match", required=True, help="Tên gốc JP hoặc tên chuẩn VI hiện có để định vị đúng 1 dòng")
+    approve_parser.add_argument("--vi", default="", help="Tên chuẩn tiếng Việt cần chốt (tùy chọn nếu giữ nguyên)")
+    approve_parser.add_argument("--note", default="", help="Mô tả/ghi chú mới thay thế toàn bộ cột ghi chú (tùy chọn)")
+
     args = parser.parse_args()
     if not args.command:
         parser.print_help()
@@ -522,6 +584,8 @@ def main():
         success = any(results)
     elif args.command == "alias":
         success = add_alias(workspace, args.target, args.match, args.add_jp, args.add_vi)
+    elif args.command == "approve":
+        success = approve_entity(workspace, args.target, args.match, args.vi, args.note)
     else:
         success = False
 

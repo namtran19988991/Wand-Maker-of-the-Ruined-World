@@ -210,8 +210,16 @@ def check_text_violations(
 
     if warnings is not None and context_rules:
         covered_context_spans = set()
-        cu_pre_exempt = {"căn", "chứng", "chiếm", "luận", "bằng", "dẫn", "y"}
+        cu_pre_exempt = {
+            "căn", "chứng", "chiếm", "luận", "bằng", "dẫn", "y",
+            "bất", "sở", "cát", "hùng", "trấn", "đồn",
+        }
         cu_post_exempt = {"liệu", "điểm", "địa"}
+        cu_cond_pre = {"nếu", "khi", "mỗi", "hễ", "càng"}
+        cu_imp_pre_exempt = {"xin", "hãy"}
+        cu_imp_post_re = re.compile(
+            r'^\s+(?:giao|yên\s+tâm|bình\s+tĩnh|thoải\s+mái|tự\s+nhiên|từ\s+từ|việc|coi\s+như|để\s+(?:tôi|anh|em))\b'
+        )
         von_pre_exempt = {
             "nguồn", "góp", "động", "tư", "bỏ", "rót", "rút", "hoàn", "lỗ",
             "hòa", "huề", "gỡ", "vòng", "tiền", "số", "khoản", "khối",
@@ -239,6 +247,9 @@ def check_text_violations(
                     next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
                     if (prev_adj and prev_adj.group(1) in cu_pre_exempt) or (next_adj and next_adj.group(1) in cu_post_exempt):
                         continue
+                    if not (prev_adj and prev_adj.group(1) in cu_cond_pre):
+                        if (prev_adj and prev_adj.group(1) in cu_imp_pre_exempt) or cu_imp_post_re.match(text_lower[m.end():]):
+                            continue
                 elif banned_word == "chẳng":
                     if re.match(r'^\s+hạn(?!(?:\s+chế|\s+định|\s+hẹp)\b)\b', text_lower[m.end():]):
                         continue

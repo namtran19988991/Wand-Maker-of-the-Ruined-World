@@ -14,7 +14,7 @@ Mỗi nguyên tắc dùng tiêu đề cấp ba có mã ổn định (`1.1`–`3.
 
 Các thao tác cốt lõi khi cần tái cấu trúc (chỉ sửa vừa đủ, không thêm ý ngoài gốc):
 - **Tách và gộp câu:** Tách tại ranh giới chuyển ý rõ (hành động → hệ quả, giải thích → kết luận) hoặc đặt vế phụ cạnh vế nó bổ nghĩa; gộp các câu liền nhau trong cùng đoạn/lượt lời khi cùng triển khai một ý và câu ghép tự nhiên hơn, đồng thời tôn trọng chỗ nguyên tác ngắt riêng để nhấn mạnh.
-- **Chọn dấu ngắt theo chức năng:** Không sao chép máy móc vị trí dấu phẩy `、` Nhật; dùng dấu phẩy khi vế sau gắn vế trước, dấu chấm khi ý đã khép, từ nối khi cần làm rõ quan hệ có sẵn. Trong chuỗi hành động nối tiếp, đặt dấu phẩy sau vế có cụm tân ngữ/bổ ngữ dài rồi dùng `"rồi"` nối các hành động ngắn kế tiếp.
+- **Chọn dấu ngắt theo chức năng:** Không sao chép máy móc vị trí dấu phẩy `、` Nhật; ưu tiên ngắt nhịp bằng dấu câu (dấu phẩy khi vế sau gắn vế trước, dấu chấm khi ý đã khép) thay vì chèn liên từ hoặc đóng đủ hai vế cặp liên từ khi quan hệ giữa các vế đã hiển minh; chỉ giữ liên từ khi cần bảo đảm sự liên kết, tính logic hoặc sắc thái gốc (ranh giới 2 chiều tại Mục `1.1`). Trong chuỗi hành động nối tiếp, đặt dấu phẩy sau vế có cụm tân ngữ/bổ ngữ dài rồi dùng `"rồi"` nối các hành động ngắn kế tiếp.
 - **Tránh lỗi cú pháp dịch máy phổ biến:** Không bị động hóa vô lý (`được`/`bị`) cho câu chủ động khái quát (`俗にいう` → *"Người ta thường gọi đó là..."*); không lặp `"thì"` theo chủ đề `は`; không giữ nguyên cặp liên từ/mốc thời điểm Nhật gây sai logic (`"Tuy... nên..."`, `"Trong lúc..., gần mười phút sau..."`); không kẹp loại từ `"vị"` vô lối trước chức danh hay mệnh đề khuyết danh từ trung tâm (`"của vị đã tới..."` → `"của người đã tới..."`).
 
 > **Ví dụ giữ nhịp gốc — Ngắt phẩy sau cụm tân ngữ và nối hành động ngắn bằng "rồi":**
@@ -22,14 +22,16 @@ Các thao tác cốt lõi khi cần tái cấu trúc (chỉ sửa vừa đủ, k
 > - VI: “Kiwada nhíu chặt mày, tra kiếm vào bao một nhịp rồi hướng cả hai tay về phía Long Phù Thủy.”
 
 ### 1.1. Tách/Gộp Câu Dài và Chọn Dấu Ngắt Theo Mạch Tiếng Việt
-- **Dấu hiệu nhận diện:** Câu ghép chứa chuỗi 3–4 hành động/trạng thái nối tiếp bằng thể `て` (`～て、～て、～て...`) hoặc `ず` dài trên 40–50 ký tự; hoặc câu 2 vế liệt kê nội dung rồi chốt vị ngữ mô tả cách ghi/trạng thái ở cuối.
-- **Lỗi bám máy:** Dồn ứ `"rồi"`, `"và"` làm câu ngạt thở, mờ quan hệ nguyên nhân–kết quả; hoặc kéo vị ngữ vế 2 lên đầu câu làm mất nhịp ngắt liệt kê tự nhiên.
-- **Cách xử lý:** Tách đôi câu tại ranh giới chuyển ý lớn nhất (thường giữa nguyên nhân lớn và chuỗi hành động hệ quả); với câu liệt kê + mô tả cách ghi/trạng thái, chuyển mục liệt kê liên quan về vế 1 rồi giữ dấu phẩy và vế 2 làm phần mô tả chung.
+- **Dấu hiệu nhận diện:** Câu ghép chứa chuỗi 3–4 hành động/trạng thái nối tiếp bằng thể `て` (`～て、～て、～て...`) hoặc `ず` dài trên 40–50 ký tự; câu 2 vế liệt kê nội dung rồi chốt vị ngữ mô tả cách ghi/trạng thái ở cuối; hoặc câu ghép nhiều vế có cặp liên từ đóng đủ hai đầu (`Nếu... thì...`, `[Chủ đề]... thì...`), các vế song hành/tăng tiến mà gốc JP chỉ ngắt bằng `、` (`～て、`, `～で、`, `～し、`, `～なのか、`), hay mệnh đề nhận thức lồng `rằng` kéo dài.
+- **Lỗi bám máy:** Dồn ứ `"rồi"`, `"và"` làm câu ngạt thở, mờ quan hệ nguyên nhân–kết quả; kéo vị ngữ vế 2 lên đầu câu làm mất nhịp liệt kê; đóng đủ mọi mắt xích nối (`Nếu... thì...`, `còn nếu... thì...`, `và thậm chí...`) hoặc tự chèn từ nối bắc cầu (`mà`, `đến mức`) khiến câu nặng nề; **hoặc ngược lại**, cắt liên từ/tách dấu chấm máy móc làm câu rời rạc, đứt logic hay để lại vế phụ mở bằng `vì...`/`dù...` khuyết vế chính.
+- **Cách xử lý:** Tách câu dài tại ranh giới chuyển ý lớn, ưu tiên ngắt nhịp bằng dấu câu thay cho liên từ khi quan hệ giữa các vế đã rõ và chỉ giữ liên từ khi cần cho logic, liên kết hoặc sắc thái:
+  - *Tách câu & câu liệt kê:* Tách đôi câu dài tại ranh giới chuyển ý lớn nhất (giữa nguyên nhân lớn và chuỗi hành động hệ quả, hoặc tách mệnh đề lồng `rằng` bằng dấu chấm kèm từ quy chiếu như `điều đó`), bảo đảm mọi câu sau tách đều trọn vẹn chủ–vị (không để vế `vì...`/`dù...` đứng lẻ khuyết vế chính); với câu liệt kê + mô tả cách ghi/trạng thái, chuyển mục liệt kê liên quan về vế 1 rồi giữ dấu phẩy và vế 2 làm phần mô tả chung.
+  - *Ưu tiên ngắt nhịp bằng dấu câu thay liên từ (ranh giới 2 chiều):* Trong câu ghép nhiều vế mà vế đầu đã mở khung rõ (`Nếu...`, `Đối với...`, `Khi...`), ưu tiên lược vế đóng `thì` và dùng dấu phẩy `,`; tại các vế song hành/tăng tiến mà gốc JP chỉ ngắt `、`, ưu tiên giữ dấu phẩy `,` thay vì chèn `và` (trước `thậm chí`), `còn` (trước vế liệt kê/điều kiện thứ 2) hay tự thêm `mà`, `đến mức`. **Bắt buộc giữ lại liên từ** khi cần xác định quan hệ tương phản/chuyển hướng (`nhưng`, `vậy mà`, `dù`), mở khung điều kiện/nhân–quả (`nếu`, `vì... nên...` khi bỏ đi sẽ mờ logic), giữ sắc thái gốc (`のに` → `, vậy mà`), hoặc giữ độ liền mạch để câu không bị cộc lốc, rời rạc.
 - **Ví dụ JP–VI:**
   - JP: `社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。`
   - VI: *“Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
-  - JP: `渡された荷物リストには魔王から採れた素材とその詳細、価値評価が長々と何ページにも渡り記されていた。`
-  - VI: *“Trong danh sách hàng hóa được đưa gồm các nguyên liệu thu được từ Ma Vương cùng chi tiết và định giá của chúng, được ghi dài dòng qua nhiều trang.”*
+  - JP: `しかし行動予定を押さえるレベルで付きまとうのは許されないし、有象無象が護衛を突破し近づけば排除される。`
+  - VI: *“Nhưng việc bám đuôi đến mức nắm lịch trình hoạt động là điều không thể chấp nhận, nếu đám người tầm thường vượt qua lực lượng bảo vệ để tiếp cận, chúng sẽ bị loại bỏ.”* *(Tránh: “...không thể chấp nhận, còn nếu đám người tầm thường vượt qua lực lượng bảo vệ để tiếp cận thì sẽ bị loại bỏ.” — chồng chéo liên từ khi dấu phẩy đã đủ rõ mạch.)*
 
 ### 1.2. Xử Lý Định Ngữ Nhánh Trái Dài và Vị Trí Cụm Bổ Nghĩa
 - **Dấu hiệu nhận diện:** Cụm động/tính từ hoặc mệnh đề dài đứng trước danh từ (`[Cụm hành động dài] + Danh từ` hoặc `[Mệnh đề ...という dài] + Danh từ`), cụm sở hữu/bổ ngữ (`của ...`) đứng xa danh từ trung tâm, hoặc đại từ (`anh ấy`, `cô ấy`) đứng trước tên riêng trong cùng một câu.
@@ -45,7 +47,7 @@ Các thao tác cốt lõi khi cần tái cấu trúc (chỉ sửa vừa đủ, k
 - **Dấu hiệu nhận diện:** Câu nhánh trái kiểu Nhật có trạng ngữ thời gian/bối cảnh đặt đầu câu nhưng bổ nghĩa cho vế 2; vế mở đầu khuyết chủ ngữ (`〜と`, `〜て`) nối sang mệnh đề có chủ ngữ khác; cụm giải thích tĩnh hoặc sự kiện kích hoạt xen giữa chủ thể và phản ứng; vế nhượng bộ kẹp giữa; hoặc động từ nhận định/nhận thức (`まだ分かっていない`, `流石に分かるぞ`) đặt ở cuối câu giải thích dài.
 - **Lỗi bám máy:** Treo lơ lửng vế mở đầu lên chủ ngữ khác; ghép trạng ngữ thời gian vào nhầm vế nền; kẹp giải thích tĩnh vào giữa làm đứt mạch chuỗi hành động (hoặc ngược lại kéo phản ứng lên trước sự kiện kích hoạt làm đảo nhân–quả); làm mờ kết quả chính vì vế nhượng bộ; hoặc bắt người đọc đi hết câu dài mới thấy nhận định chính.
 - **Cách xử lý:** Xếp lại trật tự cho người Việt nắm đúng chủ thể, thời điểm và logic ngay từ đầu:
-  - *Vế mở đầu khác chủ ngữ (`〜と` / `〜て`):* Nêu rõ chủ thể hoặc chuyển sang khung thời gian/hành động liền mạch (`Khi [A]... thì [B]...` hoặc tách nhịp).
+  - *Vế mở đầu khác chủ ngữ (`〜と` / `〜て`):* Nêu rõ chủ thể hoặc chuyển sang khung thời gian/hành động liền mạch (`Khi [A]..., [B]...` hoặc tách nhịp; chỉ dùng `thì` khi cần nhấn).
   - *Trạng ngữ thời gian & Vế giữa:* Gắn trạng ngữ vào đúng vế nó bổ nghĩa; đẩy giải thích tĩnh ra sau hành động chính, nhưng giữ thuận chiều `A → B → C` kèm `khiến`/`làm` khi vế giữa là sự kiện kích hoạt phản ứng.
   - *Vế nhượng bộ & Nhận định chính:* Đẩy vế nhượng bộ kẹp giữa ra sau kết quả trọng tâm; đưa động từ nhận định/nhận thức lên đầu câu dài để khóa khung nghĩa sớm.
 - **Ví dụ JP–VI:**

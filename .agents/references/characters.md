@@ -44,7 +44,7 @@
 | 博田先生 (Hakuta-sensei) | Thầy Hakuta | Giáo viên hướng dẫn ma pháp phì nhiêu do Hội Đồng Phù Thủy Tokyo cử đến hỗ trợ Tohoku, người có uy tín lớn giúp cứu cả cộng đồng Tohoku thoát nạn đói. |
 | 火継の魔女 (Hitsugi no Majo) / 日森 | Truyền Hỏa Phù Thủy / Himori | Em gái của Kế Hỏa Phù Thủy; người thừa kế vị trí của chị làm người bảo hộ quận Shinagawa; sở hữu lượng ma lực đỉnh cao của nhân loại và sử dụng Hỏa Thủ Nãi Trượng để bảo hộ địa bàn. |
 | 白鴉 (Shirokarasu) | Shirokarasu | Nữ thủ lĩnh của đường dây buôn bán chợ đen Watarikarasu tại quận Suginami; cựu tiếp viên phục vụ đêm tại Shinjuku; mưu mô, sắc sảo nhưng rất biết lượng sức mình trước các thực thể siêu việt; người bảo trợ trại trẻ mồ côi. |
-| さざれ石の魔女 (Sazareishi no Majo) | Tế Thạch Phù Thủy | Phù thủy cai quản quận Suginami; bản tính NEET chính hiệu từ trước thảm họa, suốt ngày cắm chốt trong quán net truyện tranh; dùng ma pháp tạo ra các Golem người đá để thay mình tiêu diệt ma vật; cực ghét bị ai lên lớp dạy đời. |
+| さざれ石の魔女 (Sazareishi no Majo) / サザレイ氏 | Tế Thạch Phù Thủy / Sazarei-shi | Phù thủy cai quản quận Suginami; bản tính NEET chính hiệu từ trước thảm họa, suốt ngày cắm chốt trong quán net truyện tranh; dùng ma pháp tạo ra các Golem người đá để thay mình tiêu diệt ma vật; cực ghét bị ai lên lớp dạy đời. |
 | 蜘蛛の魔女 (Kumo no Majo) / 蜘蛛さん | Tri Chu Phù Thủy / Nhện-san | Phù thủy sở hữu ma pháp tạo vải tơ nhện quý hiếm, từng được dùng làm vật phẩm giao dịch vô giá tại thế giới ngầm. |
 | 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
 | モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |
@@ -89,5 +89,5 @@
 | マモノくん (Mamono-kun) / マモノくんさん / 宮部 正邦 (Miyabe Masakuni) | **Mamono-kun / Mamono-kun-san / Miyabe Masakuni** | Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản; mặc đồ bơi và đội mặt nạ trùm đầu hình kappa, dùng Soul Name là Mamono-kun (Chương 99). |
 | 宮部 邦秋 (Miyabe Kuniaki) | **Miyabe Kuniaki** | Em trai của Miyabe Masakuni (Mamono-kun); nghiên cứu viên tập đoàn Kranom tại đảo Oshima phụ trách nghiên cứu Tứ Đầu Long Tiamat (Chương 104). |
 | 葦沢博士 (Ashizawa-hakase) | **Tiến sĩ Ashizawa** | Cấp trên trực tiếp của Miyabe Kuniaki tại Viện nghiên cứu Oshima; sử dụng thần chú đường vòng ma pháp hóa rồng để thoát thân về Tokyo (Chương 104). |
-| 幻の魔法使い | **Huyễn Ảnh Pháp Sư** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
+| 幻の魔法使い / 弦嶋ギュゲス / マボロ氏 | **Huyễn Ảnh Pháp Sư / Tsurushima Gyges / Maboro-shi** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
 | 月居二曹 | **Trung sĩ nhì Tsukii** | Nhân viên liên lạc trong đội tác chiến ma thuật sư tại Shinagawa, dùng mắt sử ma chuyển lệnh cho Huyễn Ảnh Pháp Sư (Chương 106). |

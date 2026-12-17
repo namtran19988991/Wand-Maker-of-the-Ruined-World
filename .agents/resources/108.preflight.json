@@ -1,0 +1,77 @@
+{
+  "chapter": 108,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ ba bám điểm nhìn Huyễn Ảnh Pháp Sư (Tsurushima Gyges), chuyển đổi giữa tường thuật trung tính/điểm báo khách quan, tự sự pha hài tự trào và hội thoại otaku thân mật giọng đều đều với Sazarei-shi.",
+    "entity_pronouns": [
+      "Huyễn Ảnh Pháp Sư (Tsurushima Gyges / Maboro-shi): dẫn truyện dùng 'Huyễn Ảnh Pháp Sư', 'anh', 'mình'; thoại với Sazarei-shi tự xưng 'tôi', gọi 'Sazarei-shi' (lúc đùa gọi 'bà già').",
+      "Tế Thạch Phù Thủy (Sazarei-shi): dẫn truyện dùng 'Sazarei-shi', 'cô ấy'; thoại với Maboro-shi tự xưng 'tôi', gọi 'Maboro-shi' (lúc bực đáp 'chị' - 'nhóc con').",
+      "Cấp trên Bộ Quốc phòng: không rõ giới tính trong nguyên tác, giữ nguyên 'cấp trên'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản giữa điểm báo/tường thuật trung tính, tự sự ngôi 3 và hội thoại otaku (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [68, 88, 178],
+        "guardrail": "Giữ trần thuật hành chính và điểm báo trung tính (không chêm 'chẳng', 'cứ', 'vốn', 'thôi', 'bộn bề'); chỉ dùng sắc thái khẩu ngữ trong lời thoại trực tiếp."
+      },
+      {
+        "focus": "Định ngữ nhánh trái dài, câu ghép tương phản và mệnh đề câu hỏi lồng thí nghiệm (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [14, 60, 114],
+        "guardrail": "Tách nhịp tại ranh giới chuyển ý rõ và đóng đủ cặp dấu phẩy định ngữ dài; giữ 100% quan hệ logic gốc, không thêm ý ngoài bản Nhật."
+      },
+      {
+        "focus": "Ký tự/cấu trúc Nhật đặc thù: ruby ghép liền, chữ giãn khoảng trắng toàn giác, chú thích ngoặc đơn, ngoặc kép lồng thoại và hậu tố -shi",
+        "sample_lines": [8, 14, 44, 224],
+        "guardrail": "Bỏ ruby 'つるしま', xóa khoảng trắng toàn giác '　' và '※', đổi '『...』' trong thoại thành nháy đơn '...', giữ nguyên hậu tố '-shi' cho bút danh Maboro-shi và Sazarei-shi."
+      },
+      {
+        "focus": "Từ tượng thái/otaku và cụm chơi chữ dễ lệch tầng từ vựng (expression-guide.md Mục 2.2, 3.4)",
+        "sample_lines": [62, 186, 234],
+        "guardrail": "Tránh Hán-Việt cổ ('quỷ tịch', 'thôn dã', 'yêu thú', 'hộ vệ') và tránh tiếng lóng mạng quá đà hoặc các cụm dễ dính cảnh báo ('... ngay', '... sạch', '... nổi', '... trọn')."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 14,
+      "jp_sentence": "ド田舎では未だに魔人や超越者に触ると魔物になってしまうという迷信が残る地域があるぐらいだから、透明の赤子として生まれた自分をウキウキで育ててくれた両親の　ち　ょ　っ　と　浮つきすぎな名付けぐらい受け入れるべきなのだろう。",
+      "locked_vietnamese": "Ở mấy vùng quê hẻo lánh, đến nay vẫn còn những nơi lưu truyền mê tín rằng chạm vào ma nhân hay người siêu việt sẽ biến thành ma vật. Thế nên, khi cha mẹ đã hào hứng nuôi nấng anh từ lúc sinh ra là một đứa bé sơ sinh trong suốt, có lẽ anh cũng nên chấp nhận cách đặt tên hơi... bồng bột quá đà của họ.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách hai vế nguyên nhân-hệ quả, xử lý chữ giãn 'ちょっと' bằng 'hơi...' không sót khoảng trắng toàn giác, tránh 'thôn dã'/'hễ', đọc xuôi VI rõ chủ thể."
+    },
+    {
+      "jp_start_line": 44,
+      "jp_sentence": "青の魔女を筆頭とした蘇生魔法探求の試みは知っていたが、蘇生魔法などというものは「人類はかつて月に立っていた」という昔話と同じぐらい信じられない絵空事だ。家族は花葬（※アルラウネ族による葬儀）を選択しない事を寂しがったが、防衛省に入るにあたり、献体登録をした方が何かと印象が良い事は確かだった。",
+      "locked_vietnamese": "Anh biết về những nỗ lực tìm kiếm ma pháp hồi sinh do Lam Phù Thủy dẫn đầu, nhưng thứ gọi là ma pháp hồi sinh cũng chỉ là chuyện viển vông khó tin hệt như câu chuyện xưa kể rằng \"nhân loại từng đặt chân lên Mặt Trăng\". Gia đình anh thấy buồn khi anh không chọn hoa táng (tang lễ do tộc Alraune thực hiện), nhưng khi vào Bộ Quốc phòng, việc đăng ký hiến xác chắc chắn sẽ tạo ấn tượng tốt hơn về nhiều mặt.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Tránh cấu trúc 'không tin nổi' trong trần thuật trung tính, bỏ dấu '※' Nhật mà giữ nguyên nội dung ngoặc đơn giải thích hoa táng, đọc xuôi VI mạch lạc."
+    },
+    {
+      "jp_start_line": 58,
+      "jp_sentence": "東京魔法大学の魔法医学科と変異学科が献体登録を盾にこれ幸いと死体を弄り回し、舐め回すように（本当に舐め回された可能性も否めない）散々調べ尽くした後、死後三日経ってようやく蘇生魔法がかけられた。",
+      "locked_vietnamese": "Lấy bản đăng ký hiến xác làm lá chắn, Khoa Y học Ma pháp và Khoa Biến dị của Đại Học Ma Pháp Tokyo đã nhân cơ hội tha hồ vần vò thi thể anh, săm soi khắp lượt như muốn liếm láp từng chỗ (cũng không loại trừ khả năng họ đã liếm thật), để rồi phải ba ngày sau khi chết, anh mới được thi triển ma pháp hồi sinh.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Sắp xếp rõ chiều nhân-quả và chủ thể, tránh 'làm bia đỡ đạn'/'sạch', giữ nguyên ngoặc đơn mỉa mai của bản gốc, đọc xuôi VI tự nhiên."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "青の魔女の熱愛にハートブレイクを起こした芸能人が心神耗弱で病院に担ぎ込まれたという真偽不明の噂が面白おかしく書き立てられる一方で、青の魔女のメス顔を引き出してのけた謎の男の正体については異常に情報が少なく、関係各所からの圧力が窺える。",
+      "locked_vietnamese": "Một mặt, những tin đồn chưa rõ thực hư về việc có nghệ sĩ thất tình vì chuyện hẹn hò của Lam Phù Thủy đến mức suy sụp tinh thần phải nhập viện được viết ầm ĩ đầy thích thú. Mặt khác, thông tin về danh tính người đàn ông bí ẩn đã khiến Lam Phù Thủy lộ vẻ mặt mềm yếu đầy nữ tính lại ít đến bất thường, cho thấy rõ sức ép từ các cơ quan liên quan.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách đôi vế tương phản dài thành 2 câu rõ mạch, bỏ 'một cách', tránh 'dị tượng', giữ đúng tầng từ vựng tường thuật điểm báo."
+    },
+    {
+      "jp_start_line": 200,
+      "jp_sentence": "前時代最盛期の電気と情報の時代を舞台にした恋愛モノで、幻の魔法使いにはここ数年で一番ブッ刺さったし、サザレイ氏も時代考証にブツクサ文句をつけはしたが、ストーリーとキャラは高く評価していた。",
+      "locked_vietnamese": "Đó là một tác phẩm tình cảm lấy bối cảnh thời kỳ đỉnh cao của kỷ nguyên điện và thông tin ở thời đại trước. Bộ phim đã đánh trúng sở thích của Huyễn Ảnh Pháp Sư nhất trong vài năm trở lại đây, còn Sazarei-shi, dù có cằn nhằn chê bai phần bối cảnh thời đại, vẫn đánh giá cao cốt truyện và nhân vật.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách câu giới thiệu với phần đánh giá của 2 nhân vật, đóng cặp dấu phẩy cho vế nhượng bộ của Sazarei-shi, khớp tiền lệ 'thời đại trước' và tránh 'vũ đài'."
+    },
+    {
+      "jp_start_line": 238,
+      "jp_sentence": "「はぁまったく。前時代系作品の質が下がるわけだよ。現場の人間の知識不足が目立つんだよね。キャラとストーリーはいいのにさ。新時代の良さを生み出したって昔の良さを疎かにしているようでは完璧とは言えないよ。マボロ氏もそう思うでしょ」",
+      "locked_vietnamese": "\"Haizz, thật tình. Thảo nào chất lượng các tác phẩm đề tài thời đại trước cứ đi xuống. Đội ngũ sản xuất thiếu kiến thức thấy rõ luôn. Nhân vật với cốt truyện hay thế cơ mà. Dù có tạo ra cái hay của thời đại mới, nhưng nếu xem nhẹ cái hay của ngày xưa thì không thể gọi là hoàn hảo được. Maboro-shi cũng nghĩ vậy đúng không?\"",
+      "reference": "expression-guide.md Mục 3.3",
+      "note": "Giữ ngữ khí cằn nhằn khẩu ngữ của Sazarei-shi, chuyển 'はぁ' thành 'Haizz' theo Mục 6.2, tránh 'mà lị/chứ lị', dùng câu hỏi đồng thuận trực diện."
+    }
+  ]
+}

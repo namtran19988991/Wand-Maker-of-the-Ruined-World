@@ -142,3 +142,5 @@
 | Mamono-kun | Miyabe Kuniaki | **anh** | **em** | Anh trai ruột của Kuniaki; gọi tên Kuniaki hoặc em, ở nhà tháo mặt nạ để làm anh bình thường (Chương 104). |
 | Mamono-kun | Lam Phù Thủy | **tôi** | **ngài** | Kính trọng tuyệt đối, gọi trực tiếp là Lam Phù Thủy-sama; quỳ dập đầu cầu xin cứu Gazer-kun (Chương 106). |
 | Lam Phù Thủy | Mamono-kun | **tôi** | **anh** | Lạnh lùng, khó chịu vì anh nuôi giấu ma vật hạng Giáp 1; chấp nhận phương án của Oori nhưng cảnh cáo anh nhớ lời hứa (Chương 106). |
+| Huyễn Ảnh Pháp Sư | Tế Thạch Phù Thủy | **tôi** | **Sazarei-shi** | Bạn chung hội doujinshi cách biệt tuổi tác; đối thoại ngang hàng thân mật, thường gọi bằng bút danh Sazarei-shi (khi đùa gọi bà già); trong dẫn truyện gọi cô ấy hoặc Sazarei-shi. |
+| Tế Thạch Phù Thủy | Huyễn Ảnh Pháp Sư | **tôi** | **Maboro-shi** | Giọng nói đều đều, bản tính NEET vẽ doujinshi; đối thoại ngang hàng, gọi bằng bút danh Maboro-shi (khi tức giận vì bị gọi bà già thì đòi gọi chị gái và gọi đối phương là nhóc con). |

@@ -1,0 +1,80 @@
+{
+  "agent": "novel-editor",
+  "chapter": 108,
+  "aligned_sha256": "12ec8570c5ffe56682e7769462611649b4759efa241741188ad35c6c3760138d",
+  "summary": "Bản dịch chương 108 bám sát nguyên tác, giữ giọng văn tự sự tự nhiên và tuân thủ tốt quy chuẩn dấu câu cũng như hậu tố kính ngữ. Một số chỗ còn vướng kết hợp từ gượng, lỗi cặp liên từ ('Dù... nên...'), dịch sai sắc thái thời lượng ('しばし') và thiếu khung quy chiếu tối thiểu cho cụm tỉnh lược ('七日ぶり') đã được đề xuất chỉnh sửa gọn gàng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Thế nên, khi cha mẹ đã hào hứng nuôi nấng cậu từ lúc sinh ra là một đứa bé sơ sinh trong suốt, có lẽ cậu cũng nên chấp nhận cách đặt tên hơi... bồng bột quá đà của họ.",
+      "proposed_text": "Thế nên, vì cha mẹ đã hào hứng nuôi nấng cậu dù cậu sinh ra là một đứa bé sơ sinh trong suốt, có lẽ cậu cũng nên chấp nhận cách đặt tên hơi... bồng bột quá đà của họ.",
+      "reason": "Thay 'khi' và cụm ghép gượng 'từ lúc sinh ra là...' bằng khung nhân-quả rõ chủ thể ('vì cha mẹ đã hào hứng nuôi nấng anh dù anh sinh ra là...'), khớp với định ngữ '透明の赤子として生まれた自分' trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 2,
+      "line_approx": 93,
+      "current_text": "Không thể tránh khỏi việc bị biết đến sự tồn tại, họ cũng vẫn đi lại ngoài đường phố.",
+      "proposed_text": "Chuyện người ta biết đến sự tồn tại của họ là điều không tránh khỏi, họ cũng vẫn đi lại ngoài đường phố.",
+      "reason": "Khử lối bị động hóa gượng ('bị biết đến sự tồn tại') và bổ sung rõ chủ thể sở hữu ('sự tồn tại của họ') ngay từ vế đầu theo khung câu chủ động tự nhiên của tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 109,
+      "current_text": "\"Không. Tôi đang làm bản thảo. Đã bảy ngày rồi. Có chuyện gì thế, công việc bận à?\"",
+      "proposed_text": "\"Không. Tôi làm bản thảo thôi. Bảy ngày rồi mới liên lạc lại. Có chuyện gì thế, công việc bận à?\"",
+      "reason": "Sửa thì '原稿やってた' và bù khung quy chiếu tối thiểu cho cụm tỉnh lược '七日ぶり' ('Bảy ngày rồi mới liên lạc lại') để tránh hiểu nhầm thành đã làm bản thảo suốt bảy ngày.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.4 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 113,
+      "current_text": "Dù vậy, trước câu hỏi giả vờ như không biết đầy chiếu lệ của Sazarei-shi, Huyễn Ảnh Pháp Sư khẽ cười đáp lại.",
+      "proposed_text": "Dù vậy, thấy Sazarei-shi vẫn hỏi kiểu chiếu lệ, giả vờ như không biết, Huyễn Ảnh Pháp Sư khẽ cười đáp lại.",
+      "reason": "Bỏ kết hợp từ lệch chuẩn 'đầy chiếu lệ' và gắn đúng hành động 'hỏi kiểu chiếu lệ, giả vờ như không biết' vào Sazarei-shi như nguyên tác ('形式的に白々しく聞いてくるサザレイ氏').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 145,
+      "current_text": "Cái sự xông xáo của một otaku, dù sắp lỡ bản thảo vẫn lao đầu rồi chìm sâu vào thể loại mình hứng thú, khiến cậu vừa không muốn học theo lại vừa muốn học theo.",
+      "proposed_text": "Sự xông xáo của một otaku, dù sắp lỡ bản thảo vẫn lao vào rồi chìm sâu trong thể loại mình hứng thú, là điều cậu vừa không muốn học theo lại vừa muốn học theo.",
+      "reason": "Bỏ vỏ danh từ 'Cái sự', chỉnh kết hợp 'lao vào rồi chìm sâu trong' và đổi 'khiến anh...' thành 'là điều anh...' để động từ 'học theo' có đúng đối tượng quy chiếu như nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 6,
+      "line_approx": 151,
+      "current_text": "Một lúc lâu, cả hai lặng lẽ làm tiếp bản thảo.",
+      "proposed_text": "Cả hai lặng lẽ làm tiếp bản thảo một lúc.",
+      "reason": "Bỏ chữ 'lâu' ngoài gốc để sửa đúng nghĩa từ 'しばし' (khoảng thời gian ngắn 'một lúc/một lát', không phải 'một lúc lâu').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 155,
+      "current_text": "Có một người bạn cách biệt tuổi tác dù ở nơi khác vẫn cùng chia sẻ chung quãng thời gian đó, khiến cậu lại càng yêu thích những giờ phút này hơn.",
+      "proposed_text": "Việc có người bạn cách biệt tuổi tác, dù ở nơi khác vẫn cùng chia sẻ quãng thời gian đó, khiến cậu càng yêu thích những giờ phút này hơn.",
+      "reason": "Gọt cụm lặp thừa 'cùng chia sẻ chung' cùng từ bồi 'lại', đồng thời bổ sung khung danh từ hóa 'Việc có...' và dấu phẩy ngắt vế để mạch câu tự nhiên.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 185,
+      "current_text": "Thực tế, bỏ qua tuổi thật đi, Sazarei-shi ngoài đời là một thiếu nữ xinh đẹp không thể chối cãi. Vẻ vô cơ mang nét đồ nhân tạo khiến cô ấy giống một con búp bê thiếu nữ xinh đẹp hơn là thiếu nữ thật, nhưng chuyện đó là điều khó tránh.",
+      "proposed_text": "Thực tế, khoan bàn tới tuổi thật, Sazarei-shi ngoài đời là một thiếu nữ xinh đẹp không thể chối cãi. Vẻ vô cơ mang nét nhân tạo khiến cô ấy giống một con búp bê thiếu nữ xinh đẹp hơn là thiếu nữ thật, nhưng chuyện đó là điều khó tránh.",
+      "reason": "Sửa giọng mệnh lệnh khẩu ngữ 'bỏ qua tuổi thật đi' về mức trần thuật trung tính ('khoan bàn tới tuổi thật') và bỏ chữ 'đồ' trong cụm ghép gượng 'nét đồ nhân tạo'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 187,
+      "current_text": "Dù vẫn có thể hỏng hóc nên không phải thực thể bất tử.",
+      "proposed_text": "Dù vậy, vì vẫn có thể hỏng hóc nên cô ấy không phải thực thể bất tử.",
+      "reason": "Sửa lỗi sai logic cặp liên từ 'Dù ... nên ...' do bám đuôi '〜が' cuối câu Nhật bằng khung 'Dù vậy, vì ... nên cô ấy ...' đúng ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Tránh lỗi cú pháp dịch máy phổ biến)"
+    }
+  ]
+}

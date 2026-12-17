@@ -1,0 +1,311 @@
+{
+  "chapter": "108",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "108　マボロ氏とサザレイ氏",
+      "vi_text": "# Chương 108: Maboro-shi và Sazarei-shi"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "なんとなく、自分は死なないと思っていた。\n\nその驕りが打ち砕かれたのは死んでからだった。\n\n弦嶋つるしまギュゲス（24）は「幻の魔法使い」の二つ名を持つ超越者である。\n\n本名がいわゆる妖怪ネームなので、学生時代を通して周囲から浮きっぱなしで親を恨んだが、今はもう諦めている。",
+      "vi_text": "Không hiểu sao, cậu từng nghĩ mình sẽ không chết.\n\nSự kiêu ngạo đó chỉ bị đập tan sau khi cậu chết đi.\n\nTsurushima Gyges (24 tuổi) là một người siêu việt mang biệt danh \"Huyễn Ảnh Pháp Sư\".\n\nVì tên thật của cậu là một cái tên kỳ quặc, suốt thời đi học cậu luôn lạc lõng với xung quanh và từng oán trách cha mẹ, nhưng giờ đã chấp nhận rồi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "名乗るだけで話のタネになるのは数少ない妖怪ネームの利点であったし、防衛省に就職してからはずっと二つ名で呼ばれているからだ。\n\nド田舎では未だに魔人や超越者に触ると魔物になってしまうという迷信が残る地域があるぐらいだから、透明の赤子として生まれた自分をウキウキで育ててくれた両親の　ち　ょ　っ　と　浮つきすぎな名付けぐらい受け入れるべきなのだろう。\n\nむしろ浮ついていたのは己自身だというのを、幻の魔法使いは初の甲１類戦で思い知った。\n\n超越者の例に漏れず、幻の魔法使いは頑健な肉体を持っていた。透明人間であろうが肉体強度は他の超越者と遜色無い。並の魔法を受けても小突かれた程度だし、常人なら即死する魔法でも切り傷や打撲程度で済んでしまう。\n\n大学の戦闘学科でダイナマイトの恐ろしさを習ったし、卒業試験で甲３類を狩ったりもした。だが、実感として身の危険を感じた事は生まれてから一度も無く、なんとなく、死は自分とは縁遠いところにあるものだと思っていたのだ。",
+      "vi_text": "Bởi việc chỉ cần xưng tên là đã có chuyện để nói cũng là một trong số ít lợi thế của cái tên kỳ quặc này, hơn nữa từ khi vào làm ở Bộ Quốc phòng, cậu vẫn luôn được gọi bằng biệt danh.\n\nỞ mấy vùng quê hẻo lánh, đến nay vẫn còn những nơi lưu truyền mê tín rằng chạm vào ma nhân hay người siêu việt sẽ biến thành ma vật. Thế nên, vì cha mẹ đã hào hứng nuôi nấng cậu dù lúc mới sinh cậu là một đứa bé trong suốt, có lẽ cậu cũng nên chấp nhận cách đặt tên hơi thiếu chín chắn của họ.\n\nTrái lại, người thiếu chín chắn thực ra lại chính là bản thân cậu. Huyễn Ảnh Pháp Sư đã nhận ra điều đó trong trận chiến đầu tiên với ma vật hạng Giáp 1.\n\nCũng như những người siêu việt khác, Huyễn Ảnh Pháp Sư có một cơ thể rắn chắc. Dù là người tàng hình, độ bền cơ thể cậu không hề thua kém những người siêu việt khác. Trúng ma pháp tầm thường chỉ như bị huých nhẹ, còn với ma pháp khiến người thường chết tại chỗ thì cậu cũng chỉ bị vết cắt hay bầm tím là cùng.\n\nỞ Khoa Chiến đấu của trường đại học, cậu đã được học về sự đáng sợ của thuốc nổ dynamite, cũng từng đi săn ma vật hạng Giáp 3 trong kỳ thi tốt nghiệp. Thế nhưng, từ khi sinh ra đến nay cậu chưa một lần thực sự cảm thấy tính mạng bị đe dọa, nên không hiểu sao cậu vẫn nghĩ cái chết là thứ ở rất xa mình."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "甲１類魔物である「四頭竜ティアマト」及び「睨み屋ゲイザー」出現による緊急出動で、幻の魔法使いは目を覆いたくなるような悲しい事故死をした。\n\n誤報によってティアマトを助けた挙句、そのティアマトに吹き飛ばされたゲイザーの巨体に圧し潰され圧死したのである。\n\n撤収指令に従い、戦場に背を向けて走ったのがいけなかった。\n\n轟音を聞いて振り返り、迫りくるゲイザーの巨体を前に慌てて防御魔法を唱えようとしたのも悪かった。緊急防御を使えば良かったのに、くぐった修羅場の数が少なすぎて頭が真っ白になってしまい、咄嗟に出なかったのだ。\n\n人類を超越しているからこその超越者。",
+      "vi_text": "Trong đợt điều động khẩn cấp vì sự xuất hiện của hai ma vật hạng Giáp 1 là \"Tứ Đầu Long Tiamat\" và \"Gazer\", Huyễn Ảnh Pháp Sư đã chết vì một tai nạn đáng buồn đến mức người ta không nỡ nhìn.\n\nVì tin báo sai, cậu đã lỡ cứu Tiamat, để rồi khi Tiamat đánh văng Gazer tới, cậu bị thân hình khổng lồ của nó đè bẹp đến chết.\n\nSai lầm của cậu là đã tuân theo lệnh rút lui, quay lưng lại với chiến trường mà chạy.\n\nNghe thấy tiếng động lớn liền quay đầu lại, thấy thân hình khổng lồ của Gazer lao tới trước mắt lại cuống cuồng định niệm ma pháp phòng ngự, đó cũng là sai lầm. Lẽ ra cậu nên dùng biện pháp phòng ngự khẩn cấp, nhưng vì trải qua quá ít tình huống sinh tử nên đầu óc cậu trống rỗng, và không kịp kích hoạt nó.\n\nVượt lên trên nhân loại nên mới gọi là người siêu việt."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "しかし、その超越者も死ぬ時は呆気なかった。\n\n幻の魔法使いは死後の献体登録をしていた。\n\n青の魔女を筆頭とした蘇生魔法探求の試みは知っていたが、蘇生魔法などというものは「人類はかつて月に立っていた」という昔話と同じぐらい信じられない絵空事だ。家族は花葬（※アルラウネ族による葬儀）を選択しない事を寂しがったが、防衛省に入るにあたり、献体登録をした方が何かと印象が良い事は確かだった。\n\n人類が魔法を得てから約90年。蘇生魔法は発見されていない。\n\nならばこの先も発見されないだろう、という見通しはとても常識的なものだ。",
+      "vi_text": "Thế nhưng, ngay cả người siêu việt cũng chết rất chóng vánh.\n\nHuyễn Ảnh Pháp Sư từng đăng ký hiến xác sau khi chết.\n\nCậu biết về những nỗ lực tìm kiếm ma pháp hồi sinh do Lam Phù Thủy dẫn đầu, nhưng thứ gọi là ma pháp hồi sinh cũng chỉ là chuyện viển vông hệt như câu chuyện xa xưa rằng: \"nhân loại từng đặt chân lên Mặt Trăng\". Gia đình cậu thấy buồn khi cậu không chọn hoa táng (tang lễ do tộc Alraune thực hiện), nhưng khi vào Bộ Quốc phòng, việc đăng ký hiến xác chắc chắn sẽ tạo ấn tượng tốt hơn về nhiều mặt.\n\nĐã khoảng 90 năm kể từ khi nhân loại có được ma pháp. Ma pháp hồi sinh vẫn chưa được phát hiện.\n\nBởi vậy, nhận định rằng về sau nó cũng sẽ không được phát hiện là điều hết sức hợp lẽ thường."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "しかし常識破りの青の魔女が蘇生魔法を発見していたため、常識は覆り、幻の魔法使いは復活した。\n\n復活では、献体登録が裏目に出た。\n\n東京魔法大学の魔法医学科と変異学科が献体登録を盾にこれ幸いと死体を弄り回し、舐め回すように（本当に舐め回された可能性も否めない）散々調べ尽くした後、死後三日経ってようやく蘇生魔法がかけられた。\n\n儀式魔法十一祭具を用いた儀式蘇生魔法の実行は可能か？　という実験によって蘇生した幻の魔法使いは、蘇生後にもイヤというほど体を調べ尽くされ、二日経ってようやく帰宅を許された。\n\nニチャついた笑顔を浮かべた変異学科の教授陣はまるで幻の魔法使い本人より幻の魔法使いのカラダを隅々まで知っているようで、悪寒がした。奇跡の復活を遂げたのに、汚されてしまったようだった。",
+      "vi_text": "Thế nhưng, vì Lam Phù Thủy, người chuyên phá vỡ lẽ thường, đã phát hiện ra ma pháp hồi sinh. Lẽ thường ấy bị đảo lộn, và Huyễn Ảnh Pháp Sư đã sống lại.\n\nTrong lần sống lại này, việc đăng ký hiến xác lại phản tác dụng.\n\nLấy bản đăng ký hiến xác làm lí do, Khoa Y học Ma pháp và Khoa Biến dị của Đại Học Ma Pháp Tokyo đã nhân cơ hội tha hồ vọc vạch thi thể cậu, săm soi khắp nơi như muốn liếm láp từng chỗ (cũng không loại trừ khả năng họ đã liếm thật), để rồi phải ba ngày sau khi chết, cậu mới được thi triển ma pháp hồi sinh.\n\nHuyễn Ảnh Pháp Sư được hồi sinh nhờ một thí nghiệm kiểm chứng xem liệu có thể thi triển nghi thức ma pháp hồi sinh bằng mười một pháp cụ nghi thức ma pháp hay không. Ngay cả sau khi sống lại, cơ thể cậu vẫn bị kiểm tra kỹ đến phát ngán, phải hai ngày sau mới được phép về nhà.\n\nĐội ngũ giáo sư Khoa Biến dị với nụ cười nhớp nháp, trông như hiểu rõ từng ngóc ngách cơ thể Huyễn Ảnh Pháp Sư hơn cả chính chủ, khiến cậu thấy ớn lạnh. Rõ ràng vừa hồi sinh kỳ diệu, thế mà cậu lại có cảm giác như mình đã bị vấy bẩn."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "マッドサイエンティスト達に辱められた幻の魔法使いに同情してか、防衛省からは二週間の休養を命じられた。\n\n現在、防衛省は伊豆大島でティアマトを違法飼育していたクラノム社の強制捜査に大忙しである。大きな外交問題に発展していて、武力衝突も有り得る中、上司はわざわざ菓子折りを持って見舞いに訪ねてきてくれた。\n\n自分の情報確認が甘かったせいで誤報を元に指示してしまった、と深々と頭を下げられては文句も言い難い。\n\n鳴り物入りで入省しておいて、間抜けに事故死した自分は省内の笑い者になっているのではないかと危惧していたぐらいであったから、むしろ肩の荷が下りた面もあった。\n\n上司が帰った後、幻の魔法使いはホッと息を吐き、せっかくの臨時休暇を楽しむ事にした。",
+      "vi_text": "Có lẽ vì cảm thông cho Huyễn Ảnh Pháp Sư vừa bị đám nhà khoa học điên kia làm nhục, Bộ Quốc phòng đã ra lệnh cho cậu nghỉ phép hai tuần.\n\nHiện tại, Bộ Quốc phòng đang rất bận rộn với cuộc điều tra cưỡng chế công ty Kranom vì hành vi nuôi nhốt trái phép Tiamat trên đảo Izu Oshima. Giữa lúc vụ việc leo thang thành một vấn đề ngoại giao, thậm chí có nguy cơ xảy ra xung đột vũ trang, cấp trên vẫn cất công mang hộp bánh đến thăm cậu.\n\nKhi thấy cấp trên cúi đầu nhận lỗi, rằng do bản thân kiểm tra thông tin sơ sài nên đã chỉ thị dựa trên thông tin sai lệch, cậu cũng khó mà phàn nàn được.\n\nGia nhập Bộ Quốc phòng trong sự chú ý rầm rộ nhưng lại chết ngớ ngẩn vì tai nạn, cậu từng lo mình sẽ thành trò cười cho cả cơ quan, nên ngược lại cũng thấy nhẹ lòng đi phần nào.\n\nSau khi cấp trên về, Huyễn Ảnh Pháp Sư thở phào một hơi rồi quyết định nhân dịp này tận hưởng kỳ nghỉ đột xuất."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "幻の魔法使いは、極めて珍しい蘇生魔法経験者である。省内官舎住みでなければマスコミが押し寄せ休暇どころでは無かっただろうが、幸いビッグニュースが多すぎて幻の魔法使いへの注目は相対的に小さかった。\n\nコーヒーを淹れて飲みながら、ソファに座り、購買で買ってきた情報誌をテーブルに広げる。事件から５日が経っても未だに甲１類事件は各紙面を賑わせていた。\n\n全国紙の一面は甲１類ゲイザーくんの受け入れ先問題について論じられている。\n\n今のところ、秩父山中か伊豆半島、銚子岬あたりが有力候補らしい。都心で飼育されるのは不安だが、甲１類襲来を素早く察知し迎撃ができるぐらいの距離に居て欲しい……という何とも都合の良い兼ね合いである。\n\n情報操作の一環なのか、ゲイザーくん、と親しみを込めて書かれているが、そのゲイザーくんに圧し潰されて死んだ身としてはなんとも苦々しい。",
+      "vi_text": "Huyễn Ảnh Pháp Sư là một trong số cực ít người từng trải qua ma pháp hồi sinh. Nếu không sống trong nhà công vụ của Bộ, có lẽ giới truyền thông đã ùn ùn kéo đến, khiến cậu không còn cơ hội nghỉ ngơi, nhưng may là đang có quá nhiều tin chấn động nên sự chú ý dành cho Huyễn Ảnh Pháp Sư tương đối ít.\n\nCậu pha cà phê, vừa uống vừa ngồi trên ghế sofa rồi trải các ấn phẩm tin tức mua từ quầy hàng nội bộ lên bàn. Dù đã 5 ngày trôi qua kể từ biến cố, vụ việc ma vật hạng Giáp 1 vẫn làm xôn xao các mặt báo.\n\nTrang nhất báo toàn quốc đang bàn luận về vấn đề nơi tiếp nhận ma vật hạng Giáp 1 Gazer-kun.\n\nHiện tại, vùng núi Chichibu, bán đảo Izu hoặc khu vực mũi Choshi có vẻ là những ứng viên sáng giá. Nuôi ở trung tâm thành phố thì đáng lo ngại, nhưng người ta vẫn muốn nó ở đủ gần để nhanh chóng phát hiện và đánh chặn mỗi khi ma vật hạng Giáp 1 tập kích... quả là một sự tính toán quá tiện cho bản thân.\n\nCó lẽ cũng là một phần trong chiến dịch định hướng dư luận,  báo chí  gọi nó bằng cái tên đầy thân mật là \"Gazer-kun\", nhưng đối với người đã bị chính Gazer-kun đó đè chết, cách gọi này thật cay đắng."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "経済紙の一面はクラノム社が不名誉に飾っている。\n\nクラノム社の株価は急落し、破産が確実視されている。それに引っ張られアイルランド連合国の他企業までとばっちりを受けている。\n\n反面、クラノム社を除く魔獣牧場系の企業は昇り調子だ。特に新魔獣調教を主軸に置いている企業は注目の的で、幽霊グレムリンの安定確保や養殖がいかに重要視されているのかよく分かる。\n\n魔法紙は案の定蘇生魔法で持ち切りだ。\n\n蘇生魔法の重要性や発展性、制限、特権的利用への危惧などについてズラズラと有識者たちがコメントしている。ただ、紙面のかなりの面積を割いて「蘇生魔法の民間利用研究が進行中」「軽挙妄動を慎むように」と繰り返し書かれていた。",
+      "vi_text": "Công ty Kranom xuất hiện đầy tai tiếng trên trang nhất báo kinh tế.\n\nGiá cổ phiếu của công ty Kranom giảm mạnh, khả năng phá sản gần như chắc chắn. Kéo theo đó, ngay cả các doanh nghiệp khác của Liên hiệp Ireland cũng bị vạ lây.\n\nNgược lại, các doanh nghiệp trong lĩnh vực trại ma thú, ngoại trừ công ty Kranom, lại đang trên đà đi lên. Đặc biệt, những doanh nghiệp lấy việc thuần hóa ma thú mới làm mũi nhọn đang trở thành tâm điểm chú ý, cho thấy rõ việc bảo đảm nguồn cung ổn định và nuôi cấy Gremlin hồn ma được coi trọng đến mức nào.\n\nCác trang báo về ma pháp thì đúng như dự đoán, tràn ngập tin tức về ma pháp hồi sinh.\n\nCác chuyên gia đưa ra đủ thứ nhận định về tầm quan trọng, tiềm năng phát triển, giới hạn cũng như nỗi lo ma pháp hồi sinh bị sử dụng như một đặc quyền. Tuy nhiên, tờ báo dành một phần diện tích rất lớn để lặp đi lặp lại thông điệp \"Nghiên cứu ứng dụng ma pháp hồi sinh vào dân sự đang được tiến hành\" và \"Xin hãy thận trọng, tránh hành động thiếu suy nghĩ\"."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "広報と警告でどれだけ混乱が抑えられるのか分からないが、やらないよりはずっと良い。\n\n週刊誌は一番牧歌的で、青の魔女の熱愛報道が雑誌の半分以上を占める有様だった。\n\n東京を不在にしている期間が多かったとはいえ、青の魔女人気は根強い。「青の魔女と赤の魔女」「魔物たちの挽歌」といったグレムリン災害直後の時代を題材にするいわゆる動乱劇マンガが現在進行形で連載されているため、現代っ子にも馴染みは深い。\n\n青の魔女の熱愛にハートブレイクを起こした芸能人が心神耗弱で病院に担ぎ込まれたという真偽不明の噂が面白おかしく書き立てられる一方で、青の魔女のメス顔を引き出してのけた謎の男の正体については異常に情報が少なく、関係各所からの圧力が窺える。\n\nかくいう幻の魔法使いも、上司にそのあたり釘を刺されている。",
+      "vi_text": "Không biết việc tuyên truyền và cảnh báo sẽ kìm chế được hỗn loạn đến đâu, nhưng làm vậy vẫn tốt hơn hẳn là không làm gì.\n\nCác tạp chí tuần san là nơi yên bình nhất, tin tức về chuyện tình cảm của Lam Phù Thủy chiếm hơn nửa cuốn tạp chí.\n\nDù vắng mặt ở Tokyo phần lớn thời gian, sức hút của Lam Phù Thủy vẫn rất lớn. Nhờ những bộ manga thuộc thể loại kịch tính, lấy bối cảnh ngay sau Thảm họa Gremlin như \"Lam Phù Thủy và Xích Phù Thủy\" hay \"Khúc Bi Ca Của Ma Vật\" vẫn đang được đăng dài kỳ, ngay cả giới trẻ ngày nay cũng rất quen thuộc với cô ấy.\n\nMột mặt, những tin đồn chưa rõ thực hư về việc có nghệ sĩ thất tình vì chuyện hẹn hò của Lam Phù Thủy đến mức suy sụp tinh thần phải nhập viện được viết ầm ĩ đầy thích thú. Mặt khác, thông tin về danh tính người đàn ông bí ẩn đã khiến Lam Phù Thủy lộ vẻ mặt mềm yếu đầy nữ tính lại ít đến bất thường, cho thấy rõ sức ép từ các cơ quan liên quan.\n\nChính bản thân Huyễn Ảnh Pháp Sư cũng đã bị cấp trên nhắc nhở nghiêm khắc về chuyện đó."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "状況を整理すれば、謎の男が何者なのか大体察しはつく。圧力の源だろう青の魔女もそれは承知に違いない。\n\n大統領や未来視一族のようなものだ。存在を知られるのは仕方ない、往来を出歩きもする。しかし行動予定を押さえるレベルで付きまとうのは許されないし、有象無象が護衛を突破し近づけば排除される。そんなところだろう。\n\n情報紙にざっと目を通し、自分が死んでいる間の出来事を確認した幻の魔法使いは、時計を見て既に夕食時になっている事を知る。それからコーヒーを飲み干し、購買で買った軽食を手に作業部屋へ移動した。\n\n作業部屋とはいうが、実質趣味部屋である。壁は漫画や小説、フィギュアを収納した棚で埋められ、天井にはポスターを貼っている。\n\n幻の魔法使いは椅子にどっかり座り込み、作業机に置きっぱなしの白紙の原稿に溜息を吐いた後、七日ぶりに目玉の使い魔を起動した。",
+      "vi_text": "Xâu chuỗi tình hình lại thì cũng đoán được đại khái người đàn ông bí ẩn kia là ai. Lam Phù Thủy, nhiều khả năng là nguồn gốc của sức ép này, chắc hẳn cũng biết rõ điều đó.\n\nCũng giống như tổng thống hay gia tộc Tiên Tri. Việc người khác biết đến sự tồn tại của họ là điều không tránh khỏi, họ cũng vẫn đi lại ngoài đường phố. Nhưng việc bám đuôi đến mức nắm lịch trình hoạt động là điều không thể chấp nhận, nếu những kẻ lạ mặt cố tình vượt qua lực lượng bảo vệ để tiếp cận, chúng sẽ bị loại bỏ ngay lập tức. Đại khái chắc là như vậy.\n\nLướt nhanh qua các tờ báo để nắm những chuyện xảy ra trong lúc mình chết, Huyễn Ảnh Pháp Sư nhìn đồng hồ mới biết đã đến giờ ăn tối. Sau đó, cậu uống cạn cà phê, cầm theo đồ ăn nhẹ mua ở quầy hàng rồi bước sang phòng làm việc.\n\nGọi là phòng làm việc, nhưng thực chất đó là phòng chứa đồ theo sở thích. Các bức tường phủ kín kệ đựng manga, tiểu thuyết và figure, còn trần nhà dán đầy poster.\n\nHuyễn Ảnh Pháp Sư ngồi phịch xuống ghế, thở dài trước xấp bản thảo trắng tinh vẫn bỏ ngỏ trên bàn làm việc, rồi kích hoạt mắt sử ma sau bảy ngày."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「もしもし。サザレイ氏？」\n\nしばらくの沈黙の後、感情の抜け落ちた平坦な女性の声が返った。\n\n「マボロ氏。おひさ」\n\n「おひさ。俺がいない間なんかあった？」\n\n「いや。原稿やってた。七日ぶり。どうしたの、仕事忙しかった」",
+      "vi_text": "\"Alo. Sazarei-shi đấy à?\"\n\nSau một thoáng im lặng, giọng nói đều đều, vô cảm của một người phụ nữ vang lên đáp lại.\n\n\"Maboro-shi. Lâu rồi không gặp.\"\n\n\"Lâu rồi không gặp. Lúc tôi vắng mặt có chuyện gì không?\"\n\n\"Không. Tôi đang làm bản thảo. Đã bảy ngày rồi đấy. Có chuyện gì thế, công việc bận à?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "「まあ」\n\nお互い、正体は知っているはずだ。それでも形式的に白々しく聞いてくるサザレイ氏に、幻の魔法使いはちょっと笑いながら答えた。\n\nサザレイ氏と初めて会ったのは、五年前の冬コミでの事だった。\n\nお互いに同人誌を出していて、ブースが隣だった。サザレイ氏は魔力を隠そうともしていなかったし、名前もペンネームを使う意味があるのか？　というぐらい直球だったので、誰なのかはすぐに分かった。\n\n一方で幻の魔法使いも魔力を隠していなかったし、サザレイ氏と同じ露骨なペンネームを使っていたから、人の事は言えない。",
+      "vi_text": "\"Cũng đại khái thế.\"\n\nCả hai hẳn đều biết rõ thân phận thật của nhau. Dù vậy, trước câu hỏi thủ tục đầy vẻ giả vờ của Sazarei-shi, Huyễn Ảnh Pháp Sư khẽ cười đáp lại.\n\nLần đầu cậu gặp Sazarei-shi là ở Comiket mùa đông năm năm trước.\n\nCả hai đều ra mắt doujinshi và có gian hàng nằm cạnh nhau. Sazarei-shi không hề che giấu ma lực, tên cũng lộ liễu đến mức không hiểu dùng bút danh làm gì, nên cậu dễ dàng nhận ra đối phương là ai.\n\nNgược lại, chính Huyễn Ảnh Pháp Sư cũng không giấu ma lực và dùng một cái bút danh lộ liễu y hệt Sazarei-shi, nên cũng không nói gì người ta được."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「やめたら。仕事。マボロ氏もニートになろうよ」\n\n「いやいや、そうもいかんでしょ」\n\n平坦な声で、しかし本気の誘惑をかけてくるサザレイ氏に苦笑する。\n\n一度死んで腰が引けたのは事実だが、仕事をやめようとまでは思えなかった。防衛省に就職しようと決めたのは自分自身だ。誰に強制されたわけでもない。\n\n超越者待遇で就職したのに、超越者らしい華々しい活躍を何もせず退職したのでは格好がつかない。あまりに情けない。",
+      "vi_text": "\"Nghỉ đi. Công việc ấy. Maboro-shi cũng làm NEET luôn đi.\"\n\n\"Không không, sao mà được.\"\n\nCậu cười khổ trước Sazarei-shi, người đang buông lời rủ rê nghiêm túc bằng giọng nói đều đều.\n\nĐúng là sau một lần chết cậu có phần chùn bước, nhưng vẫn chưa đến mức muốn nghỉ việc. Người quyết định xin vào Bộ Quốc phòng là chính bản thân cậu. Không ai ép buộc cậu cả.\n\nĐã vào làm theo diện đãi ngộ người siêu việt, vậy mà chưa lập được chiến tích rực rỡ nào xứng tầm người siêu việt đã vội xin nghỉ thì thật mất mặt. Quá thảm hại."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "「意地張ってないで国のスネ齧っちゃおうよ。一緒に可処分時間増やして推し活しよ。超越者証明書持ってれば最悪活動保護受けられるんだし。なんなら良い不動産紹介するし」\n\n「あれあれ？　サザレイ氏って超越者なんですかぁ！？」\n\n「……私は謎の美少女同人作家。さざれ石の魔女とは無関係」\n\n「ですよねー。バカ言ってないで原稿原稿。どうなんです、進捗は」\n\n「進捗ダメです。うっかり新しい推しカプ沼にハマって時間溶けた」",
+      "vi_text": "\"Đừng cố chấp nữa, cứ ăn bám nhà nước đi. Cùng nhau tăng thêm thời gian rảnh rồi ủng hộ nhân vật yêu thích thôi. Miễn có giấy chứng nhận người siêu việt thì tệ nhất vẫn nhận được chế độ bảo trợ hoạt động mà. Nếu muốn tôi giới thiệu cho chỗ bất động sản tốt nhé.\"\n\n\"Ủa ủa? Sazarei-shi là người siêu việt à!?\"\n\n\"...Tôi là mỹ thiếu nữ tác giả doujinshi bí ẩn. Không liên quan gì tới Tế Thạch Phù Thủy.\"\n\n\"Phải rồi nhỉ~. Đừng nói linh tinh nữa, lo bản thảo đi, bản thảo đi. Tiến độ thế nào rồi?\"\n\n\"Tiến độ không ổn rồi. Lỡ lọt hố một cặp đôi mới nên bay hết thời gian.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「ダメそう……！」\n\n幻の魔法使いは六日間のタイムロスをして焦っていたが、サザレイ氏もばっちりタイムロスしていた。流石は自他共に認める生粋のニートオタクである。沼に足をとられる事に躊躇が無い。\n\n原稿を落としそうになっても興味を持ったジャンルに突っ込んでいきズブズブ沈むオタクとしてのアグレッシブさは、見習いたくないが見習いたい。\n\n夏コミに出す予定のサザレイ氏との合同誌は、春の覇権映画の二次創作だ。\n\n前時代最盛期の電気と情報の時代を舞台にした恋愛モノで、幻の魔法使いにはここ数年で一番ブッ刺さったし、サザレイ氏も時代考証にブツクサ文句をつけはしたが、ストーリーとキャラは高く評価していた。",
+      "vi_text": "\"Nghe có vẻ không ổn thật...!\"\n\nHuyễn Ảnh Pháp Sư đang sốt ruột vì mất sáu ngày, nhưng Sazarei-shi cũng mất thời gian không kém. Quả là một otaku NEET chính hiệu được cả bản thân lẫn người ngoài công nhận. Cô ấy không hề do dự chuyện sa chân vào hố.\n\nSự xông xáo của một otaku, dù sắp lỡ bản thảo vẫn lao vào rồi chìm sâu trong thể loại mình hứng thú, là điều cậu vừa không muốn học theo lại vừa muốn học theo.\n\nCuốn doujinshi chung với Sazarei-shi dự kiến ra mắt ở Comiket mùa hè là tác phẩm phái sinh từ bộ phim ăn khách nhất mùa xuân.\n\nĐó là một tác phẩm tình cảm lấy bối cảnh thời kỳ đỉnh cao của kỷ nguyên điện và thông tin ở thời đại trước. Bộ phim đã đánh trúng sở thích của Huyễn Ảnh Pháp Sư nhất trong vài năm trở lại đây, còn Sazarei-shi, dù có cằn nhằn chê bai phần bối cảnh thời đại, vẫn đánh giá cao cốt truyện và nhân vật."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "しばし、二人で黙々と原稿を進める。\n\nただの白紙に情熱と解釈を詰め込み絵にするこの時間が、幻の魔法使いは好きだった。\n\n場所は違えど同じ時間を共有できる年の離れた友人の存在が、好きな時間をもっと好きにする。\n\n幻の魔法使いは集中して下書きを２ページ進めたが、３ページ目の途中で詰まった。少し考えたがよく分からないので、有識者に意見を伺う。\n\n「サザレイ氏、サザレイ氏。いま質問よろしいか」",
+      "vi_text": "Cả hai lặng lẽ làm tiếp bản thảo một lúc.\n\nHuyễn Ảnh Pháp Sư rất thích khoảng thời gian gửi gắm niềm đam mê cùng cách diễn giải của mình lên trang giấy trắng trơn để biến chúng thành tranh vẽ.\n\nViệc có người bạn cách biệt tuổi tác, dù ở nơi khác vẫn cùng chia sẻ quãng thời gian đó, khiến cậu càng yêu thích những giờ phút này hơn.\n\nHuyễn Ảnh Pháp Sư tập trung phác thảo thêm được 2 trang, nhưng đến giữa trang thứ 3 thì gặp khó khăn. Nghĩ một lát vẫn không rõ nên cậu hỏi ý kiến chuyên gia.\n\n\"Sazarei-shi, Sazarei-shi. Bây giờ hỏi một câu được không?\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「どうぞ」\n\n「冷蔵庫って乾電池で動く？」\n\n「無理。基本コンセント。ポータブルならバッテリー式も無くは無い、かな」\n\n「バッテリーなんて非オタは存在すら知らんでしょ。どーすっかなぁ。乾電池っぽく描いて注釈で『これはバッテリーです』って入れるとか？」\n\n「若者の乾電池信仰なんなの。無限万能エネルギー源だと思ってない」",
+      "vi_text": "\"Cứ tự nhiên.\"\n\n\"Tủ lạnh có chạy bằng pin tiểu không?\"\n\n\"Không được. Cơ bản phải cắm ổ điện. Nếu là loại di động thì chắc cũng có loại chạy bằng ắc quy, chắc thế.\"\n\n\"Người không phải otaku thậm chí còn không biết ắc quy có tồn tại đâu. Làm sao giờ nhỉ. Hay là vẽ trông giống cục pin tiểu rồi ghi chú thích 'Đây là ắc quy'?\"\n\n\"Cái niềm tin vào pin tiểu của giới trẻ là sao thế. Có phải đang tưởng nó là nguồn năng lượng vạn năng vô hạn không đấy?\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "「俺は思ってないけど、そう思ってるのが普通じゃないか」\n\nそもそも、電気に関しての知識は少ないのが普通なのだ。\n\n電気や雷をナマで見た事のある人は全員鬼籍か化石だ。よく知らなくて当然である。\n\n「はぁまったく。前時代系作品の質が下がるわけだよ。現場の人間の知識不足が目立つんだよね。キャラとストーリーはいいのにさ。新時代の良さを生み出したって昔の良さを疎かにしているようでは完璧とは言えないよ。マボロ氏もそう思うでしょ」\n\n「ババァ落ち着けって」",
+      "vi_text": "\"Tôi thì không nghĩ thế, nhưng người bình thường ai cũng nghĩ vậy đúng không?\"\n\nXét cho cùng, việc có ít kiến thức về điện mới là chuyện bình thường.\n\nNhững người từng tận mắt nhìn thấy điện hay sấm sét đều đã qua đời hoặc hoặc đã thành hóa thạch sống cả rồi. Không biết rõ cũng là chuyện đương nhiên.\n\n\"Haizz, thật tình. Thảo nào chất lượng các tác phẩm đề tài thời đại trước cứ đi xuống. Đội ngũ sản xuất thiếu kiến thức thấy rõ. Nhân vật với cốt truyện hay thế cơ mà. Dù có tạo ra cái hay của thời đại mới, nhưng nếu xem nhẹ cái hay của ngày xưa thì không thể gọi là hoàn hảo được. Maboro-shi cũng nghĩ vậy đúng không?\"\n\n\"Bình tĩnh lại đi, Babaa.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「お姉さんでしょ。ガキが舐めた口利くんじゃないよ」\n\n平坦な声の中に怒気を感じ、幻の魔法使いは笑った。\n\n実際、実年齢はとにかく、リアルで会ったサザレイ氏は紛れもない美少女だった。人工物めいた無機質感は美少女というより美少女人形だったが、それは仕方ない。\n\nサザレイ氏は動く等身大球体関節人形である。彼女は永遠に若く、寿命が無い。故障はあるから不滅の存在ではないが。\n\n前時代から生きる古魔女といえば、竜の魔女と青の魔女のイメージが強い。",
+      "vi_text": "\"Là 'Onee-san' nhé. Đừng có ăn nói xấc xược thế, nhóc con\"\n\nCảm nhận được chút giận dữ ẩn trong giọng nói đều đều ấy, Huyễn Ảnh Pháp Sư bật cười.\n\nThực tế, bỏ qua tuổi thật đi, Sazarei-shi ngoài đời là một thiếu nữ xinh đẹp không thể chối cãi. Vẻ vô cơ mang nét đồ nhân tạo khiến cô ấy giống một con búp bê thiếu nữ xinh đẹp hơn là thiếu nữ thật, nhưng chuyện đó là điều khó tránh.\n\nSazarei-shi là một con búp bê khớp cầu kích thước người thật có thể cử động. Cô ấy trẻ mãi không già và không có tuổi thọ. Dù vẫn có thể hỏng hóc nên không phải thực thể bất tử.\n\nNhắc tới những phù thủy cổ đại sống từ thời đại trước, hình ảnh đậm nét nhất vẫn là Long Phù Thủy và Lam Phù Thủy."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "強力で派手な逸話に事欠かないイメージがあるが、サザレイ氏のような静かに暮らす者もいる。\n\nまあ、サザレイ氏は謎の美少女同人作家であって、さざれ石の魔女とは無関係なのだが。\n\n彼女は幻の魔法使いの同人仲間だ。一緒に趣味に没頭できる友人。それだけで十分だった。\n\n二人の同人作家はぽつぽつと作業会話をしながら原稿を進めていく。\n\nそうして初夏の夜は静かに更けていった。",
+      "vi_text": "Người ta thường hình dung họ gắn liền với vô số giai thoại mạnh mẽ và rầm rộ, nhưng cũng có những người sống lặng lẽ như Sazarei-shi.\n\nDù sao thì, Sazarei-shi là mỹ thiếu nữ tác giả doujinshi bí ẩn, hoàn toàn không liên quan gì tới Tế Thạch Phù Thủy.\n\nCô ấy là bạn làm doujinshi của Huyễn Ảnh Pháp Sư. Một người bạn có thể cùng đắm mình vào sở thích chung. Chỉ bấy nhiêu là đủ.\n\nHai tác giả doujinshi vừa trò chuyện rải rác trong lúc làm việc, vừa tiếp tục vẽ bản thảo.\n\nThế rồi, đêm đầu hạ lặng lẽ trôi về khuya."
+    }
+  ]
+}

@@ -380,6 +380,7 @@
 | 外務省 | **Bộ Ngoại giao** | Cơ quan chính phủ | Cơ quan chính phủ tại Tokyo (Chương 104). |
 | ミッドランド事変 | **Sự kiện Midland** | Sự kiện lịch sử | Vụ ma vật hạng Giáp 1 xuất hiện 15 năm trước do Conrad Williams tiêu diệt không thiệt hại nhân mạng nhờ công nhân đình công, nhưng nổ ba bồn dầu và phá hủy khu dân cư cùng nhà máy lân cận (Chương 106). |
 | 魔術師作戦部隊 / 魔術師隊 / 魔術師部隊 | **Đội tác chiến ma thuật sư / Đội ma thuật sư** | Đơn vị tác chiến | Đơn vị ma thuật sư mặc đồ chiến đấu lai áo choàng và áo giáp, dựng sở chỉ huy trên sân thượng tòa nhà thương mại ở quận Shinagawa ứng phó ma vật hạng Giáp 1 (Chương 106). |
+| アイルランド連合 / アイルランド連合国 | **Liên hiệp Ireland** | Quốc gia / Liên minh | Liên minh giữa Bắc Ireland thuộc Anh và Ireland trên đảo Ireland sau khi lục địa nước Anh bị tàn phá. |
 
 ---
 
@@ -511,6 +512,7 @@
 | 魔物学 | **ma vật học** | Học thuật | Bộ môn nghiên cứu về ma vật, lĩnh vực chuyên môn của Mamono-kun (Chương 99, 101, 102). |
 | 虎便タクシー | **taxi hổ** | Phương tiện di chuyển | Dịch vụ taxi chở khách bằng ma thú hổ tại Tokyo (Chương 104). |
 | 魔獣学 | **Ma thú học** | Học thuật | Ngành/bộ môn nghiên cứu ma thú, nhất quán từ Chương 104 và 105. |
+| 活動保護 | **chế độ bảo trợ hoạt động** | Chế độ | Chế độ trợ cấp dành cho người có Giấy chứng nhận người siêu việt. |
 
 ---
 
@@ -550,3 +552,4 @@
 | グレムリン災害 | **Thảm họa Gremlin** | Sự kiện | Thảm họa toàn cầu do Gremlin gây ra, đánh dấu sự sụp đổ của thế giới cũ; chương 83 nhắc là đã bảy năm. |
 | 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |
 | ソウルネーム | **Soul Name** | Khái niệm định danh | Tên gọi riêng mang tính biểu tượng thay cho tên thật, như 'Mamono-kun'. |
+| 花葬 | **hoa táng** | Nghi thức | Hình thức tang lễ do tộc Alraune thực hiện. |

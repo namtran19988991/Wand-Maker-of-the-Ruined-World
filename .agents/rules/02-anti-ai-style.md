@@ -22,7 +22,7 @@ Vai trò của AI là **bộ chuyển ngữ trung thành theo ngữ cảnh, tự
 
 ## 2. Năm Trụ Cột Văn Phong Bất Biến
 
-1. **Cấm Translationese & Cấu trúc sáo rỗng:** Loại bỏ lối dịch thụ động gượng, vỏ danh từ hành chính chồng lớp (không tự bẻ cụm danh từ 1 lớp gọn tự nhiên thành mệnh đề dài dòng), lặp chủ đề/đại từ sở hữu thừa, bám nghĩa đen lệch trường nghĩa và toàn bộ mẫu trong Bảng 1 `anti-ai-guide.md` (tra qua `trap_scanner.py` / `linter.py`; chỉ mở đọc trực tiếp khi CLI lỗi; các dòng **[Rà theo ngữ cảnh]** đối chiếu câu JP để quyết định).
+1. **Cấm Translationese & Cấu trúc sáo rỗng:** Loại bỏ lối dịch bị động gượng kiểu dịch máy (vẫn giữ `được`/`bị` khi nguyên tác mang nghĩa bị động thật hoặc cách nói tiếng Việt tự nhiên), vỏ danh từ hành chính chồng lớp (không tự bẻ cụm danh từ 1 lớp gọn tự nhiên thành mệnh đề dài dòng), lặp chủ đề/đại từ sở hữu thừa, bám nghĩa đen lệch trường nghĩa và toàn bộ mẫu trong Bảng 1 `anti-ai-guide.md` (tra qua `trap_scanner.py` / `linter.py`; chỉ mở đọc trực tiếp khi CLI lỗi; các dòng **[Rà theo ngữ cảnh]** đối chiếu câu JP để quyết định).
 2. **Cấm bôi vẽ & Giải nghĩa ngầm:** Tuân thủ tương đương thành phần ngữ pháp và khoảng neo dung lượng tại `01-translation-core.md`; không tự chèn giải thích, nguyên nhân hay trạng thái tâm lý ngoài chữ gốc, và không tự đổi nhịp hay thêm từ nối làm lệch quan hệ giữa các vế khi bản giữ nhịp đã thuận.
 3. **Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang Trung Quốc:** Tuyệt đối cấm từ ngữ, đại từ, liên từ mang phong vị truyện mạng/tu tiên/cổ trang trong Light Novel hiện đại (Bảng 2 `anti-ai-guide.md`).
 4. **Cú pháp tự nhiên & Phân định Từ láy / Thành ngữ:**

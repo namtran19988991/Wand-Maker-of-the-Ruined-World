@@ -1,0 +1,112 @@
+{
+  "agent": "novel-editor",
+  "chapter": 109,
+  "aligned_sha256": "0108965324f22da0d04b83779e2c5d4f5d4e3ec084b31d64d462ad611bb2e438",
+  "summary": "Bản dịch Chương 109 bám sát nội dung, giữ tốt giọng văn tự sự tự nhiên và hệ thống xưng hô nhất quán. Tuy nhiên, một số chỗ vẫn còn lỗi dịch máy làm lệch chủ thể hoặc gộp sai đối tượng bổ nghĩa (nhất là câu so sánh ma lực chim sẻ túi và định nghĩa xoắn ốc vàng), cùng vài chi tiết kết hợp từ gượng và bồi từ nhỏ cần chỉnh lại cho chuẩn xác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Ngày hôm sau trận Tiamat tập kích, trang nhất cũng đăng tin trận chiến quái thú ở Vịnh Tokyo giống các báo khác, nhưng khác với những tờ báo đó, từ trang hai trở đi lại bình yên như thường lệ.",
+      "proposed_text": "Ngày hôm sau trận Tiamat tập kích, trang nhất cũng đăng tin trận chiến quái thú ở Vịnh Tokyo giống các báo khác, nhưng khác với những tờ báo đó, từ trang hai trở đi vẫn như thường lệ.",
+      "reason": "Gốc JP chỉ nói từ trang hai trở đi vẫn như thường lệ, không có từ mang nghĩa 'bình yên' (ý tin tức ấm áp nằm ở câu sau); bỏ tính từ tự bồi để bám đúng nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "Tờ báo này rất được lòng những người không muốn xem tin tức nặng nề nhưng vẫn muốn theo dõi tình hình mới nhất của xã hội, không giật gân thừa thãi và cũng không thiên lệch tư tưởng.",
+      "proposed_text": "Tờ báo này không giật gân thừa thãi cũng không thiên lệch tư tưởng, rất được lòng những người không muốn xem tin tức nặng nề nhưng vẫn muốn theo dõi tình hình mới nhất của xã hội.",
+      "reason": "Cụm vị ngữ ở cuối câu đứng ngay sau định ngữ dài dễ gây hiểu nhầm đối tượng bổ nghĩa; đưa hai đặc điểm của tờ báo lên trước để làm rõ chủ thể mà vẫn giữ quan hệ song hành.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 3,
+      "line_approx": 47,
+      "current_text": "Nguồn thu từ số nguyên liệu này được dùng để bồi thường thiệt hại do ma vật gây ra và phục hồi hậu quả.",
+      "proposed_text": "Nguồn thu từ số nguyên liệu này được dùng để bồi thường thiệt hại do ma vật gây ra và tái thiết.",
+      "reason": "Cụm 'phục hồi hậu quả' sai kết hợp từ tiếng Việt; thay bằng 'tái thiết' cho tự nhiên và sát nghĩa từ gốc chỉ công tác khôi phục sau thiệt hại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 71,
+      "current_text": "Với những nhà ma vật học có trình độ đại học trở lên thì đây là kiến thức phổ thông: ma vật đều có một mức độ chức năng chung nhất định.",
+      "proposed_text": "Với những nhà ma vật học có trình độ đại học trở lên thì đây là kiến thức phổ thông: các loài ma vật có một số chức năng chung nhất định.",
+      "reason": "Cụm 'một mức độ chức năng chung nhất định' bám máy từng chữ gây tối nghĩa; chuyển sang 'một số chức năng chung nhất định' cho đúng cách diễn đạt tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 81,
+      "current_text": "Dãy số Fibonacci và tỷ lệ vàng suy ra từ nó cũng bắt gặp rất nhiều trong tự nhiên trên Trái Đất.",
+      "proposed_text": "Dãy số Fibonacci và tỷ lệ vàng suy ra từ nó cũng xuất hiện rất nhiều trong tự nhiên trên Trái Đất.",
+      "reason": "'Dãy số Fibonacci và tỷ lệ vàng' không thể làm chủ thể chủ động cho động từ 'bắt gặp'; đổi sang 'xuất hiện' để hợp chủ thể và đúng sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 87,
+      "current_text": "Tỷ lệ 1 : 1,618 suy ra từ số Fibonacci, tức đường xoắn ốc vàng là hiện thân của tỷ lệ vàng, cũng xuất hiện như một đặc trưng của sinh vật tự nhiên, tiêu biểu là vỏ ốc anh vũ.",
+      "proposed_text": "Từ số Fibonacci suy ra tỷ lệ 1 : 1,618, tức tỷ lệ vàng, và hiện thân của nó là đường xoắn ốc vàng cũng xuất hiện như một đặc trưng của sinh vật tự nhiên, tiêu biểu là vỏ ốc anh vũ.",
+      "reason": "Câu hiện tại đặt sai vị trí giải thích khiến 'tỷ lệ 1 : 1,618' bị đánh đồng với 'đường xoắn ốc vàng'; tách rõ hai tầng khái niệm theo đúng mạch gốc JP.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 7,
+      "line_approx": 97,
+      "current_text": "Cấu trúc xoắn ốc vàng này càng dễ xuất hiện ở những ma vật hùng mạnh.",
+      "proposed_text": "Ma vật càng hùng mạnh thì cấu trúc xoắn ốc vàng này càng dễ xuất hiện.",
+      "reason": "Dùng phó từ 'càng' đứng đơn lẻ làm hụt vế so sánh lũy tiến của gốc JP; khôi phục đủ cặp 'càng... càng...' theo đúng logic câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 133,
+      "current_text": "Tại xưởng, Hiyori vừa nhận lấy cây Kyanos cải tiến mới ra lò, chạm tay vào chưa đầy một nhịp đã vội buông ra.",
+      "proposed_text": "Tại xưởng, Hiyori vừa nhận lấy cây Kyanos cải tiến mới ra lò, vừa cầm vào tay đã lập tức buông ra.",
+      "reason": "Gốc JP diễn tả hành động vừa cầm lên tay đã vội buông ra ngay; cụm 'chạm tay vào chưa đầy một nhịp' làm lệch động tác sang 'chạm' và tự bồi thêm chi tiết thời gian.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 161,
+      "current_text": "Nói gượng thì giống cái đó đấy.",
+      "proposed_text": "Nếu phải ví thì gần giống cái đó đấy.",
+      "reason": "Dịch sát mặt chữ thành 'Nói gượng thì' nghe gượng gạo; đổi sang khung câu ví von tự nhiên trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 191,
+      "current_text": "Em đã tiếp cận được vào dòng chảy sức mạnh lớn bên trong hành tinh.",
+      "proposed_text": "Em đã tiếp cận được dòng chảy sức mạnh lớn bên trong hành tinh.",
+      "reason": "Động từ 'tiếp cận' đi trực tiếp với đối tượng, bỏ giới từ 'vào' thừa gây sai kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 197,
+      "current_text": "Cả hai đứa đồng thanh thốt lên cảm nghĩ ngang tầm học sinh tiểu học, rồi lặp đi lặp lại hai chữ ghê gớm.",
+      "proposed_text": "Cả hai cùng thốt lên cảm nghĩ ngang tầm học sinh tiểu học, rồi lặp đi lặp lại từ ghê gớm.",
+      "reason": "Hai nhân vật vừa thoại nối tiếp nhau chứ không nói đồng thanh cùng lúc (gốc JP chỉ mang nghĩa cả hai cùng nhau), đồng thời gọt gọn để không vượt trần dung lượng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 199,
+      "current_text": "Nghe ghê gớm thật đấy chứ!!",
+      "proposed_text": "Sao nghe ghê gớm thế!!",
+      "reason": "Tránh đắp đuôi cảm xúc kép 'thật đấy chứ' rập khuôn; chuyển sang khung cảm thán trực diện khớp sắc thái ngạc nhiên của câu gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 13,
+      "line_approx": 217,
+      "current_text": "Yếu đến mức chim sẻ túi còn cảm nhận rõ hơn nhiều ấy.",
+      "proposed_text": "Yếu đến mức ma lực cảm nhận được từ chim sẻ túi còn mạnh hơn nhiều ấy.",
+      "reason": "Bản hiện tại đảo ngược chủ thể khiến câu bị hiểu nhầm là chim sẻ túi có khả năng cảm nhận rõ hơn; chỉnh lại đúng nghĩa gốc là Hiyori cảm nhận ma lực từ chim sẻ túi còn mạnh hơn nhiều so với địa mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "chapter": "109",
+  "style_nuances": [
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🗣️ QUY CHUẨN PHIÊN ÂM TƯỢNG THANH, TIẾNG THỞ & BIỂU CẢM (Mục 6.2 style-guide.md)",
+      "rules": [
+        "Ưu tiên chuyển tiếng thở, tiếng cười, từ tượng thanh hoặc biểu cảm sang dạng phiên âm tự nhiên thay vì dịch cứng sang tiếng Việt thô/nặng (như 'Hộc, hộc', 'Hà hà') hoặc câu giải thích khô khan.",
+        "Ví dụ chuẩn: `はぁっ、はぁっ` / `はぁ、はぁ` → `Hah, hah...`; `はぁ…` / `ハァ` → `Haa...`; `はは` / `あはは` → `Haha` / `Ahaha`; `くくッ` → `Kukuh...`; `ふふん` → `Fufun...`; `おや / あら` → `Ara`.",
+        "Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên: `チッ` → `Chậc` (không dịch 'chậc một tiếng')."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "109　黄金螺旋構造",
+      "vi_text": "# Chương 109: Cấu trúc xoắn ốc vàng"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "ヒヨリが「新聞を取るなら花梨かりん新聞にしろ」と言った意味は、蘇生魔法騒動を経てようやく分かった。\n\n花の魔女をCEOに置く花梨新聞社の花梨新聞は、他の新聞社と比べ情報が少なく、遅い。ティアマト襲撃の翌日には他の新聞社と同じように東京湾怪獣バトルを一面に挙げたのだが、他の新聞社と違い、二面からはいつも通り。魔物園で虎魔物ドゥンの赤ちゃんが生まれたとか、小学校の職業見学先に首相官邸が追加され首相との握手体験が行われたとか、ほのぼのニュースばかりだ。\n\n大ニュースの記事量が少なすぎるので物足りなくなって他の新聞も買ってみたのだが、これがまあ酷い。\n\n「マモノくん、東京侵略計画か！？」「蘇生魔法の独占禁止について独占インタビュー！」とかなんとか、あることないこと煽る煽る。",
+      "vi_text": "Sau vụ náo loạn ma pháp hồi sinh, cuối cùng tôi cũng hiểu ý Hiyori khi em ấy bảo \"Nếu đặt báo thì chọn báo Karin\".\n\nTờ báo Karin của tòa soạn báo Karin, nơi có Hoa Phù Thủy làm CEO, vừa ít tin vừa chậm hơn các tờ báo khác. Ngày hôm sau trận Tiamat tập kích, trang nhất cũng đăng tin trận chiến quái thú ở Vịnh Tokyo giống các báo khác, nhưng khác với những tờ báo đó, từ trang hai trở đi lại bình yên như thường lệ. Toàn những tin tức ấm áp, kiểu như trong Vườn ma vật mới có ma vật hổ Dun con chào đời, hay phủ Thủ tướng được đưa vào danh sách điểm tham quan nghề nghiệp của trường tiểu học và học sinh được bắt tay Thủ tướng.\n\nVì lượng bài về tin lớn ít quá nên thấy chưa đã, tôi thử mua thêm mấy tờ báo khác về đọc, và chúng đúng là tệ hết chỗ nói.\n\n\"Mamono-kun đang lên kế hoạch xâm lược Tokyo!?\", \"Phỏng vấn độc quyền về việc chống độc quyền ma pháp hồi sinh!\", toàn những tít giật gân thêu dệt đủ điều."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "マモノくんは東京侵略計画なんて立てていない。しかし「計画か！？」と疑問形にする事でギリギリ嘘にはなっていない。\n\n蘇生魔法の独占なんてされていないし、むしろ幽霊グレムリン養殖事業を開始し独占からほど遠い計画が進められている。だが、まるで独占しようとしていてそれに対する対抗勢力が動いているかのような書きぶりだ。混乱を避けるための施策を批判する事で混乱を生む泥沼。\n\nどの記事もギリギリ嘘は書いていない。しかし出所も真偽も怪しい情報が、購読者の不安と興味を煽るように膨らまされ書き散らかされていた。俺も一応は一連の事件の当事者だったから、いかに情報がねじ曲げられているのかよく分かった。\n\nその点、花梨新聞は情報の裏取りがしっかりしている。\n\n情報が少ないし遅い分、その情報には間違いが無い。簡潔明瞭に情報がまとめられている。辛いニュースを見たくない、でも世間の最新情勢は追いたい、という人々の間で根強い人気を持ち、余計な煽りも思想の偏りも無い。",
+      "vi_text": "Mamono-kun không hề lập kế hoạch xâm lược Tokyo nào cả. Nhưng bằng cách đặt thành câu hỏi \"lên kế hoạch!?\", họ vừa khéo lách được khỏi ranh giới nói dối.\n\nMa pháp hồi sinh cũng không hề bị độc quyền; trái lại, dự án nuôi dưỡng Gremlin hồn ma còn đang được khởi động, một kế hoạch hoàn toàn trái ngược với độc quyền. Ấy vậy mà cách viết lại như thể họ đang định độc quyền và có thế lực đối kháng đang hành động để ngăn chặn. Một mớ bòng bong tự tạo ra hỗn loạn bằng cách chỉ trích chính những biện pháp nhằm tránh hỗn loạn.\n\nBài nào cũng không hẳn viết sai sự thật. Nhưng những thông tin có nguồn gốc lẫn độ xác thực đều đáng ngờ lại bị thổi phồng, viết tràn lan để kích thích sự bất an và tò mò của độc giả. Vì bản thân tôi dù sao cũng là người trong cuộc của chuỗi sự kiện vừa qua, nên tôi hiểu rất rõ thông tin đã bị bóp méo đến mức nào.\n\nVề điểm đó, báo Karin kiểm chứng thông tin rất chặt chẽ.\n\nTuy ít tin và ra chậm, nhưng thông tin của họ không có sai sót. Mọi chuyện đều được tóm tắt ngắn gọn, rõ ràng. Tờ báo này rất được lòng những người không muốn xem tin tức nặng nề nhưng vẫn muốn theo dõi tình hình mới nhất của xã hội, không giật gân thừa thãi và cũng không thiên lệch tư tưởng."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "……いや思想の偏りはあるか。\n\n花梨新聞は絶対に花の魔女を筆頭とするアルラウネ族の悪口を書かないし、記事の中に花の魔女への賛美や好意を刷り込むような文言が紛れ込んでいる。私は清廉潔白な新聞ですよ～、みたいな顔しておいて、情報操作するつもり満々なのだ。\n\n電気文明全盛期、情報時代の手口を知っている魔女はこれだから。\n\nとは言え比較的信頼性の高い情報源には間違いないので、花梨新聞にはこれからもお世話になる。フヨウも推してるし。当たり前だけど。\n\n新聞から情報を得る一方で、俺は特権的に事件の渦中にある人から話を聞く事ができる。",
+      "vi_text": "...À không, chắc vẫn có thiên lệch tư tưởng đấy.\n\nBáo Karin tuyệt đối không bao giờ viết xấu tộc Alraune với Hoa Phù Thủy đứng đầu, và trong bài viết còn khéo léo cài cắm những câu chữ gieo ấn tượng ca ngợi, tạo thiện cảm với Hoa Phù Thủy. Làm ra vẻ \"Tôi là tờ báo trong sạch, chính trực đấy~\", nhưng thực chất lại đầy ý đồ thao túng dư luận.\n\nĐúng là phù thủy nắm rõ chiêu trò của thời đại thông tin từ thời kỳ hưng thịnh của nền văn minh điện có khác.\n\nDù vậy, đây chắc chắn vẫn là một nguồn tin có độ tin cậy tương đối cao, nên từ nay tôi vẫn sẽ nhờ cậy vào báo Karin thôi. Fuyou cũng ủng hộ mà. Đương nhiên rồi.\n\nTrong lúc cập nhật tin tức qua báo chí, tôi còn có đặc quyền được nghe chuyện trực tiếp từ những người đang ở giữa tâm điểm sự kiện."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "ヒヨリは蘇生魔法の性能詳細や普及計画についてオフレコだと念押しした上でペラペラ教えてくれるし、マモノくんは秩父山中に確保したゲイザーくん及び幽霊魔物飼育牧場建設予定地についてペラペラ教えてくれる。大日向教授から蘇生魔法迂回詠唱の研究進捗について詳細に書かれた手紙が届いたりもする。\n\n情報規制はぐだぐだだが、これでいいのだ。\n\nなにしろ、俺も国家機密級の魔法杖無詠唱機構や、魔王グレムリンの解析状況についてペラペラみんなに話してるから。\n\nもはや奥多摩は機密情報の無法地帯と化している。最高だな！\n\n新聞には書かれていないのだが、ヒヨリが倒したティアマトの素材はけっこうバラバラな組織に持って行かれたらしい。",
+      "vi_text": "Hiyori dặn kỹ là chuyện giữ kín xong vẫn kể tuốt cho tôi chi tiết tính năng cùng kế hoạch phổ cập ma pháp hồi sinh, Mamono-kun cũng kể tuốt về khu đất anh ấy đã thu xếp được trên vùng núi Chichibu để xây trang trại nuôi Gazer-kun và ma vật hồn ma. Thỉnh thoảng còn có thư của Giáo sư Ohinata gửi tới, viết chi tiết về tiến độ nghiên cứu niệm chú đường vòng cho ma pháp hồi sinh.\n\nViệc kiểm soát thông tin lỏng lẻo hết sức, nhưng thế này lại hay.\n\nNói gì thì nói, chính tôi cũng kể tuốt cho mọi người nghe về cơ cấu vô niệm cấp cơ mật quốc gia của trượng phép và tình hình phân tích Gremlin Ma Vương rồi còn gì.\n\nOkutama giờ đã biến thành vùng vô pháp của thông tin cơ mật. Tuyệt quá đi chứ!\n\nBáo chí không viết, nhưng nghe nói nguyên liệu từ con Tiamat mà Hiyori đánh bại đã bị chia về khá nhiều tổ chức khác nhau."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "まず二割は超越者連盟の取り分だ。\n\n超越者連盟はヒヨリが持っている真空銀ホロウシルバーの証明書を発行している国際組織で、超越者が倒した甲類魔物の素材の二割を徴収する。その代わりに超越者は国家の枠組みを超え様々な支援を受けられるのである。\n\n一割は行政が持って行く。\n\n今回の場合は日本政府だ。この徴収割合は討伐された甲類魔物がもたらした被害規模によって増減し、最小で一割。最大で七割まで膨れ上がる。この素材から得られる収入は魔物被害の補填や復興に充てられる。\n\n昔はこの行政の取り分は無かったようだが、過去に周辺被害を無視してわざと派手に甲類魔物を倒す厄介者がいたらしく、そのバカのせいで周辺被害がなくても最低でも一割の徴収が行われるようになったそうだ。",
+      "vi_text": "Trước tiên, 20% là phần của Liên minh Người siêu việt.\n\nLiên minh Người siêu việt là tổ chức quốc tế cấp chứng nhận Hollow Silver mà Hiyori đang giữ, chuyên thu 20% nguyên liệu của ma vật hạng Giáp do Người siêu việt hạ gục. Đổi lại, Người siêu việt sẽ nhận được nhiều sự hỗ trợ vượt ra ngoài khuôn khổ quốc gia.\n\n10% khác thuộc về phía chính quyền.\n\nTrong trường hợp lần này là chính phủ Nhật Bản. Tỷ lệ thu này tăng giảm tùy theo quy mô thiệt hại mà ma vật hạng Giáp bị tiêu diệt gây ra, tối thiểu 10% và có thể tăng lên tối đa 70%. Nguồn thu từ số nguyên liệu này được dùng để bồi thường thiệt hại do ma vật gây ra và phục hồi hậu quả.\n\nTrước đây có vẻ không có phần của chính quyền, nhưng hình như từng có một kẻ gây rối bất chấp thiệt hại xung quanh, cố tình hạ gục ma vật hạng Giáp thật phô trương. Nghe nói vì tên ngốc đó mà sau này, dù không gây thiệt hại xung quanh, chính quyền vẫn thu tối thiểu 10%."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "ヒヨリはティアマトとの戦闘で限りなく周辺被害を抑えたが、一割は徴収され、今後甚大な魔物被害が出た時のためにプールされる。\n\nさらに一割は、解体業者が取る。\n\n甲類魔物は巨大な奴が多く、ティアマトも例外ではない。放置すれば腐敗していくし、素材の解体・運搬・保管も一苦労。素材価値鑑定も専門知識を要する。一割は安い方だ。\n\nそして四割を関係各所に取られ残った六割が今回のヒヨリの取り分になる。\n\nヒヨリに何か欲しい素材はあるかと聞かれたので、俺は例によってグレムリンを要求。ついでに氷漬けの頭も。俺に極大サイズの綺麗な黄色グレムリンと生首一つを貢いだヒヨリは、残り全てを気前よく可愛いオコジョちゃんに貢いだ。手元に何も残さない貢ぎぶりにちょっと心配になる。",
+      "vi_text": "Trong trận chiến với Tiamat, Hiyori đã kiềm chế thiệt hại xung quanh xuống mức thấp nhất, nhưng 10% vẫn bị thu và đưa vào quỹ dự phòng cho những lúc xảy ra thiệt hại nghiêm trọng do ma vật trong tương lai.\n\nThêm 10% nữa thuộc về đơn vị xẻ thịt.\n\nMa vật hạng Giáp thường to lớn, và Tiamat cũng không ngoại lệ. Nếu để mặc thì xác sẽ phân hủy, còn việc xẻ thịt, vận chuyển và bảo quản nguyên liệu cũng rất vất vả. Giám định giá trị nguyên liệu cũng đòi hỏi kiến thức chuyên môn. Mức 10% xem ra còn là rẻ.\n\nRồi sau khi bị các bên liên quan lấy đi 40%, 60% còn lại trở thành phần của Hiyori lần này.\n\nKhi được Hiyori hỏi có muốn nguyên liệu gì không, tôi theo lệ cũ liền đòi Gremlin. Nhân tiện xin thêm cả cái đầu ướp băng. Sau khi tặng tôi một viên Gremlin màu vàng cực đại tuyệt đẹp và một cái đầu cắt rời, Hiyori hào phóng đem toàn bộ phần còn lại biếu hết cho Chồn Tuyết-chan đáng yêu. Thấy em ấy cho đi không chừa lại chút gì cho bản thân khiến tôi hơi lo."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "貢ぎすぎだろ、と苦言を呈せば、二人で百年暮らすだけの資産はもうある、と言われてしまい、それ以上何も言えなくなった。\n\n80年の旅の途上で甲類魔物倒しまくったみたいだしなぁ。俺も稼いでいる方だと思っていたが、青の魔女様は桁が違うぜ。\n\nティアマトのグレムリンは60mmが三つで、どう加工してやろうか創作意欲が刺激される。が、ひとまずはお預けだ。やりたい事が溜まり過ぎているから。\n\n魔王グレムリンの分解がまず30％までしか進んでいない。これは魔法杖職人として極めて学びが大きく面白い作業だし、ルーシ王国のクォデネンツ解析の前段階として早めに終わらせておきたい。\n\n加えて、マモノくんから学んだ知識から着想を得た魔物生体機構由来の魔法杖改良案も試したい。",
+      "vi_text": "Khi tôi cằn nhằn rằng cho nhiều quá rồi đấy, em ấy lại đáp rằng tài sản đủ cho hai người sống cả trăm năm thì đã có sẵn rồi, làm tôi không biết nói gì thêm.\n\nChắc trên hành trình suốt 80 năm qua em ấy đã hạ gục vô số ma vật hạng Giáp rồi nhỉ. Tôi cứ tưởng mình cũng thuộc dạng kiếm khá, nhưng Lam Phù Thủy-sama đúng là ở một đẳng cấp khác hẳn.\n\nGremlin của Tiamat có ba viên cỡ 60mm, kích thích cảm hứng sáng tạo muốn chế tác thử xem sao. Nhưng tạm thời phải gác lại đã. Vì việc tôi muốn làm đang chất đống quá nhiều.\n\nĐầu tiên, việc phân giải Gremlin Ma Vương mới tiến triển được 30%. Với tư cách một thợ rèn trượng phép, đây là công việc mang lại rất nhiều bài học thú vị, và tôi cũng muốn hoàn thành sớm để làm bước đệm cho việc phân tích Quodenents của Vương quốc Rus.\n\nThêm vào đó, tôi còn muốn thử nghiệm phương án cải tiến trượng phép lấy cảm hứng từ cơ chế sinh học ma vật, dựa trên những kiến thức học được từ Mamono-kun."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "大学レベルの知識を修めた魔物学者の中では常識なのだが、魔物にはある程度の共通した機能がある。魔物の分類は「甲乙丙」の脅威度分類が有名だが、所持している機能由来の分類法もあるぐらいだ。\n\n例えば、収納袋。これはフクロスズメの物が有名で、フクロツバメやドラゴンも持っている。\n\n彼らが持っているお腹のところにある腹袋は、体積や重量を無視して物を収容できる。腹袋は必ずだるだるの皮でできているため、腹袋を持つ魔物は共通の祖先を持つのではないか、と言われている。\n\nドラゴンとフクロスズメは同じ祖先を持っているにしては違い過ぎるが、現状、腹袋を持つ魔物は空を飛ぶ魔物か、空を飛ぶための痕跡器官をもつ魔物しか確認されていない。ドラゴンとフクロスズメの祖先が同じだという説はあながち荒唐無稽でもない。鳥の先祖は恐竜だっていうし。\n\n面白いのは一部の魔物に見られる螺旋構造だ。",
+      "vi_text": "Với những nhà ma vật học có trình độ đại học trở lên thì đây là kiến thức phổ thông: ma vật đều có một mức độ chức năng chung nhất định. Cách phân loại ma vật nổi tiếng nhất là theo mức độ đe dọa \"Giáp, Ất, Bính\", nhưng thậm chí còn có cả cách phân loại dựa trên chức năng mà chúng sở hữu.\n\nChẳng hạn như túi chứa đồ. Thứ này nổi tiếng nhất ở chim sẻ túi, và chim én túi hay rồng cũng có.\n\nChiếc túi bụng nằm ở phần bụng của chúng có thể chứa đồ mà bỏ qua thể tích lẫn trọng lượng. Vì túi bụng luôn được cấu tạo từ lớp da bùng nhùng, người ta cho rằng những loài ma vật sở hữu túi bụng có lẽ đều có chung một tổ tiên.\n\nRồng với chim sẻ túi quá khác biệt để có cùng tổ tiên, nhưng hiện tại người ta mới chỉ ghi nhận túi bụng ở những loài ma vật biết bay hoặc mang cơ quan thoái hóa dùng để bay. Giả thuyết rồng và chim sẻ túi có chung tổ tiên suy cho cùng cũng không hẳn viển vông. Người ta vẫn bảo tổ tiên của loài chim là khủng long đấy thôi.\n\nĐiều thú vị là cấu trúc xoắn ốc xuất hiện ở một số loài ma vật."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "フィボナッチ数とそこから導き出される黄金比は、地球の自然界でも多く見られる。\n\n例えば、百合やコスモスの花の花びらの数はフィボナッチ数に支配されている。ひまわりの種のつき方もフィボナッチ数によって定められる。\n\n大自然が、長い進化の過程で出した生存を有利にするための一つの解答としてフィボナッチ数という数学を採用しているのだ。\n\nフィボナッチ数から導き出される1 : 1.618の比率、即ち黄金比の具現である黄金螺旋もオウムガイの殻を代表とする自然界の生物の特徴として現れている。\n\n要するに、自然界には数学的な規則正しい螺旋形状が隠れているのである。",
+      "vi_text": "Dãy số Fibonacci và tỷ lệ vàng suy ra từ nó cũng bắt gặp rất nhiều trong tự nhiên trên Trái Đất.\n\nVí dụ, số cánh hoa của hoa ly hay hoa cánh bướm đều bị chi phối bởi dãy số Fibonacci. Cách xếp hạt của hoa hướng dương cũng được quy định theo dãy số Fibonacci.\n\nThiên nhiên đã chọn thứ toán học mang tên số Fibonacci như một đáp án giúp sinh tồn thuận lợi hơn trong suốt quá trình tiến hóa dài lâu.\n\nTỷ lệ 1 : 1,618 suy ra từ số Fibonacci, tức đường xoắn ốc vàng là hiện thân của tỷ lệ vàng, cũng xuất hiện như một đặc trưng của sinh vật tự nhiên, tiêu biểu là vỏ ốc anh vũ.\n\nNói ngắn gọn, trong giới tự nhiên ẩn giấu những hình khối xoắn ốc đều đặn mang tính toán học."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "これは魔物においても同じ事が言える。\n\nある種の魔物も黄金比に基づく黄金螺旋構造を体のどこかに持っている。\n\n体表の模様として持っている魔物もいるし、内臓や骨に黄金螺旋構造が刻まれている場合もある。\n\nこの黄金螺旋構造は強大な魔物ほど現れやすい。乙類上位から甲類魔物にかけては特に顕著で、ゲイザーくんも持っている。ティアマトにもあった。生首を確認したところ、瞳の中にこの模様が確認できたのだ。\n\nやはり、である。口からビーム吐いてたし、あるとしたら頭部だと思って取り寄せた甲斐があった。",
+      "vi_text": "Điều này cũng đúng với ma vật.\n\nMột số loài ma vật cũng mang cấu trúc xoắn ốc vàng dựa trên tỷ lệ vàng ở đâu đó trên cơ thể.\n\nCó loài mang cấu trúc đó như hoa văn trên bề mặt cơ thể, cũng có trường hợp cấu trúc xoắn ốc vàng được khắc trên nội tạng hoặc xương.\n\nCấu trúc xoắn ốc vàng này càng dễ xuất hiện ở những ma vật hùng mạnh. Đặc biệt rõ rệt từ nhóm trên hạng Ất đến ma vật hạng Giáp, và Gazer-kun cũng có. Tiamat cũng có luôn. Khi kiểm tra cái đầu cắt rời, tôi đã xác nhận được hoa văn này ngay bên trong đồng tử của nó.\n\nQuả nhiên là vậy. Thấy nó phun tia năng lượng từ miệng, tôi đoán nếu có thì chắc nằm ở phần đầu nên mới xin mang về, quả thật bõ công."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "マモノくんはこの黄金螺旋構造を、単なる生物学的特徴でも、強力な魔物に共通する特徴でもなく、強力になるために必要な特徴である、という説を提唱している。\n\n根拠の一つは強力な魔物の多くがこの特徴を持っている事。\n\n甲１類魔物の中にも黄金螺旋構造が確認できない個体はいるが、身体内部構造の確認が難しいような部位が黄金螺旋構造になっていた場合、見逃す事は十二分に有り得る。例えば血管の配置が黄金螺旋になっていたとしても、なかなか分からないに違いない。\n\nまた、一部の超越者も黄金螺旋構造を持っている。\n\n主に非人間タイプだ。",
+      "vi_text": "Mamono-kun đưa ra giả thuyết rằng cấu trúc xoắn ốc vàng này không đơn thuần là đặc điểm sinh học hay đặc điểm chung của ma vật mạnh, mà là một đặc điểm cần thiết để trở nên mạnh mẽ.\n\nMột trong những căn cứ là phần lớn các ma vật mạnh đều mang đặc điểm này.\n\nTrong số các ma vật hạng Giáp 1 cũng có những cá thể chưa xác nhận được cấu trúc xoắn ốc vàng, nhưng nếu cấu trúc đó nằm ở những bộ phận khó kiểm tra bên trong cơ thể, người ta hoàn toàn có thể bỏ sót. Chẳng hạn như dù mạch máu được sắp xếp theo hình xoắn ốc vàng đi nữa thì cũng rất khó nhận ra.\n\nNgoài ra, một số Người siêu việt cũng sở hữu cấu trúc xoắn ốc vàng.\n\nChủ yếu là nhóm không có hình dáng con người."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 117,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117
+      ],
+      "jp_text": "マモノくんが確認している限りでは、七人の非人間型超越者のうち、六人の身体構造に黄金螺旋があった。透明人間である幻の魔法使いには確認できなかったから、人間と見た目が違えば必ず黄金螺旋を持っているというわけでも無いようだが、確認率は大変高い。\n\n蜘蛛の魔女の黄金螺旋構造もマモノくんが確認している。お腹のところにある疑似餌収納用の窪みの中の疑似餌と本体を接続する部分が黄金螺旋構造になっていたそうだ。\n\nこれは蜘蛛の魔女を除く蜘蛛系の魔物には確認されていない。\n\nフヨウも黄金螺旋構造を持っている。",
+      "vi_text": "Theo những gì Mamono-kun đã xác nhận, trong bảy Người siêu việt không có hình dáng con người, sáu người có xoắn ốc vàng trong cấu trúc cơ thể. Không xác nhận được ở Huyễn Ảnh Pháp Sư, một người tàng hình, nên có vẻ không phải ai có ngoại hình khác con người cũng chắc chắn mang xoắn ốc vàng, nhưng tỷ lệ xác nhận được rất cao.\n\nMamono-kun cũng đã kiểm tra cấu trúc xoắn ốc vàng của Tri Chu Phù Thủy. Nghe nói phần kết nối giữa mồi nhử và bản thể bên trong chỗ hõm chứa mồi nhử ở phần bụng của cô ấy có cấu trúc xoắn ốc vàng.\n\nNgoài Tri Chu Phù Thủy ra, điều này chưa từng được ghi nhận ở các ma vật hệ nhện khác.\n\nFuyou cũng có cấu trúc xoắn ốc vàng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "vi_paragraph_start_lines": [
+        119,
+        121,
+        123,
+        125,
+        127
+      ],
+      "jp_text": "花弁スカートの中に潜って調べたのだが、主根が黄金螺旋を描きながら地中深くに伸びていた。フヨウがこうなら、母親である花の魔女も黄金螺旋構造を持っているに違いない。\n\nアルラウネ族以外の植物魔物で、黄金螺旋は確認されていない。\n\n以上のような事例から、俺は黄金螺旋は何かしら魔法的に有利な図形であると判断した。\n\n強い魔物だから、強い個体だから黄金螺旋が現れるのか？\n\n黄金螺旋を持つから強くなるのか？",
+      "vi_text": "Tôi đã chui vào trong chiếc váy cánh hoa để kiểm tra và thấy phần rễ chính của em ấy mọc sâu xuống lòng đất theo hình xoắn ốc vàng. Nếu Fuyou đã như vậy thì Hoa Phù Thủy, mẹ của em ấy, chắc chắn cũng có cấu trúc xoắn ốc vàng.\n\nNgoài tộc Alraune ra, chưa ghi nhận được xoắn ốc vàng ở bất kỳ ma vật thực vật nào khác.\n\nTừ những trường hợp trên, tôi phán đoán xoắn ốc vàng là một hình khối có lợi thế gì đó về mặt ma pháp.\n\nVì là ma vật mạnh, là cá thể mạnh nên mới xuất hiện xoắn ốc vàng?\n\nHay vì sở hữu xoắn ốc vàng nên mới trở nên mạnh hơn?"
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "vi_paragraph_start_lines": [
+        129,
+        131,
+        133,
+        135,
+        137
+      ],
+      "jp_text": "どちらなのか判然としない。だが、魔法的に有利な図形であるなら、取り入れない手は無い。\n\n俺は魔物や超越者、魔人に現れる魔法界の黄金螺旋構造について十二分に観察した後、キュアノスを預かり、柄にフヨウの主根をベースにした黄金螺旋構造を組み込んだ。柄の材質もフヨウに頼んで主根と同じものにしてもらった。\n\n工房でできたての改良キュアノスを受け取ったヒヨリは、手に持った途端にサッと放してしまった。キュアノスが硬質な音を立て工房の床に転がる。\n\nヒヨリは警戒を露わに一歩下がる。\n\nほう。",
+      "vi_text": "Vẫn chưa rõ là vế nào. Nhưng nếu đó là hình khối có lợi về mặt ma pháp thì không có lý gì lại không đưa vào sử dụng.\n\nSau khi quan sát thật kỹ cấu trúc xoắn ốc vàng của giới ma pháp xuất hiện ở ma vật, Người siêu việt và ma nhân, tôi nhận lại Kyanos rồi đưa cấu trúc xoắn ốc vàng dựa theo rễ chính của Fuyou vào phần cán. Chất liệu phần cán tôi cũng nhờ Fuyou làm thành thứ giống với rễ chính.\n\nTại xưởng, Hiyori vừa nhận lấy cây Kyanos cải tiến mới ra lò, chạm tay vào chưa đầy một nhịp đã vội buông ra. Kyanos rơi xuống nền xưởng, phát ra tiếng va chạm khô cứng.\n\nHiyori lộ rõ vẻ cảnh giác, lùi lại một bước.\n\nỒ."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        139,
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "何かあれば儲けもの、と思ったが、何かしらの効果があったらしい。\n\n「どんな感じだ？　何を感じた？」\n\n「魔力の流れが……変だ。今度は何をした？」\n\n自分でも自分が何を感じたのか分からない様子のヒヨリに、俺は今回の改造について説明した。\n\n柄に仕込んだ黄金螺旋構造と材質変更、その由来について聞いたヒヨリは、恐る恐る杖を拾い、目を閉じて集中する。",
+      "vi_text": "Tôi nghĩ nếu có thêm hiệu quả gì thì lời, ai ngờ có vẻ nó tạo ra tác dụng gì đó thật.\n\n\"Cảm giác thế nào? Em cảm nhận được gì?\"\n\n\"Dòng chảy ma lực... rất lạ. Lần này anh đã làm gì thế?\"\n\nThấy Hiyori có vẻ tự mình cũng không hiểu vừa cảm nhận thấy gì, tôi giải thích cho em ấy nghe về đợt cải tiến lần này.\n\nSau khi nghe về cấu trúc xoắn ốc vàng cài vào phần cán, việc đổi chất liệu cùng nguồn gốc của chúng, Hiyori rụt rè nhặt cây trượng lên, nhắm mắt lại tập trung."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "vi_paragraph_start_lines": [
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "jp_text": "「……魔力を注ごうとすると、柄の螺旋に沿って引っ張られる。それに抵抗すると……何かを吸い上げているようだ。これは、そうだな。混ざる、というのか」\n\n「意味が分からん。分かりやすく頼む」\n\n要領を得ない呟きに注文をつける。\n\n魔力コントロールができれば言葉の意味も分かるのかも知れませんがね。\n\n俺には分からんのだ。一般人にも分かるように説明してくれ。",
+      "vi_text": "\"...Khi em định truyền ma lực vào, nó bị kéo dọc theo đường xoắn ốc trên cán. Nếu chống lại lực đó... có vẻ như nó đang hút thứ gì đó lên. Cái này, đúng rồi nhỉ. Phải gọi là hòa lẫn vào nhau.\"\n\n\"Anh không hiểu. Giải thích sao cho dễ hiểu đi.\"\n\nTôi lên tiếng yêu cầu trước lời lẩm bẩm khó nắm bắt đó.\n\nCó lẽ nếu biết kiểm soát ma lực thì cũng hiểu được mấy lời đó nói gì đấy.\n\nNhưng tôi thì chịu thôi. Làm ơn giải thích sao cho người bình thường cũng hiểu được đi."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "vi_paragraph_start_lines": [
+        159,
+        161,
+        163,
+        165,
+        167
+      ],
+      "jp_text": "注文を聞いたヒヨリは、杖に意識を集中しながら考え考え言葉を選び説明する。\n\n「ストローで飲み物を飲むだろう？　強いて言えばアレに近い。飲み物を吸って、口を離すとストローの中の液体は勝手に容器に戻る。汚い話だが、その時にツバが混ざる。黄金螺旋の流れに従って魔力を流したり引き上げたりすると、何か妙な魔力が混ざるようだ」\n\n「……それ何かに感染してないか？　やめた方がいいんじゃないか」\n\nキノコパンデミックや脱影病の例もある。怪しげな魔力を混入させて変な病気になったら大変だ。\n\n心配して中止を提案したが、ヒヨリは首を横に振った。",
+      "vi_text": "Nghe yêu cầu, Hiyori vừa giữ sự tập trung vào cây trượng vừa cân nhắc chọn từ để giải thích.\n\n\"Anh uống nước bằng ống hút đúng không? Nói gượng thì giống cái đó đấy. Khi hút nước lên rồi bỏ miệng ra, chất lỏng trong ống hút sẽ tự chảy ngược về ly. Nói hơi mất vệ sinh chút, nhưng lúc đó nước bọt sẽ bị hòa lẫn vào. Khi em dẫn ma lực chảy theo hoặc hút ngược lên theo đường xoắn ốc vàng, hình như có một thứ ma lực kỳ lạ nào đó trộn lẫn vào.\"\n\n\"...Thứ đó có lây nhiễm gì không đấy? Hay là thôi đừng dùng nữa?\"\n\nCó tiền lệ đại dịch nấm với bệnh mất bóng rồi. Nếu lỡ để thứ ma lực đáng ngờ trộn vào rồi mắc bệnh lạ thì gay to.\n\nTôi lo lắng đề nghị dừng lại, nhưng Hiyori lắc đầu."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        169,
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "「いや。悪い物には感じない。むしろ……これは………………………………………………」\n\nヒヨリは言葉を止め、動きも止めて、長々と沈黙した。\n\n時折キュアノスの石突で床を叩いては、首を傾げ、沈思黙考する。\n\nあまりにも長く考え込んでいるので、俺は漫画を工房に持ってきて読み始めた。\n\nしかし、一冊読み終わってもまだ考え込んでいる。長い。どんだけ考え込むんだお前は。",
+      "vi_text": "\"Không. Em không thấy nó là thứ xấu. Ngược lại... cái này......\"\n\nHiyori ngừng nói, ngừng luôn cả cử động rồi im lặng hồi lâu.\n\nThi thoảng em ấy lại gõ đuôi trượng Kyanos xuống sàn, nghiêng đầu rồi trầm ngâm suy nghĩ.\n\nVì em ấy suy nghĩ quá lâu nên tôi đem truyện tranh vào xưởng ngồi đọc.\n\nThế nhưng đọc hết một cuốn rồi mà em ấy vẫn còn đang ngẫm nghĩ. Lâu thật đấy. Em định suy nghĩ tới bao giờ nữa vậy."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 179,
+      "vi_end_line": 187,
+      "vi_paragraph_start_lines": [
+        179,
+        181,
+        183,
+        185,
+        187
+      ],
+      "jp_text": "そして二冊目の中盤まで読んだところで、ようやくヒヨリは目を開け意識を現世に戻した。\n\n「掴めたと思う。これは……おい、何を読んでいる？　私がこんなに苦労して、」\n\n「いや暇だったから。一時間もボケーッと待っていられるかよ。で、どうなんだ」\n\n「はぁ……まあいい。結論からいえば、いわゆる地脈に接続できたと思う」\n\n「なんて？」",
+      "vi_text": "Và phải đến khi tôi đọc tới giữa cuốn thứ hai, Hiyori mới mở mắt, đưa ý thức quay trở lại thực tại.\n\n\"Em nghĩ mình nắm được rồi. Đây là... này, anh đang đọc gì thế? Em vất vả thế này mà...\"\n\n\"Tại rảnh quá chứ sao. Làm sao mà ngồi ngẩn ra chờ cả tiếng đồng hồ được chứ. Rồi sao, thế nào rồi?\"\n\n\"Haa... thôi được rồi. Nói thẳng kết luận luôn thì, em nghĩ mình đã kết nối được với cái gọi là địa mạch.\"\n\n\"Cái gì cơ?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 189,
+      "vi_end_line": 197,
+      "vi_paragraph_start_lines": [
+        189,
+        191,
+        193,
+        195,
+        197
+      ],
+      "jp_text": "予想外のスピリチュアルな単語が飛び出してきて聞き返すと、ヒヨリは自信が無さそうに繰り返した。\n\n「地脈だ。龍脈でも力線でもライフストリームでも、呼び方はなんでもいい。星の内部を流れる大きな力の流れにアクセスした。と思う」\n\n「な、なんか分からんがすごそう……！」\n\n「私にもこれが何を意味するのか分からない。が、すごそうだ」\n\n二人揃って小学生並の感想を漏らし、すごい、と繰り返す。",
+      "vi_text": "Một thuật ngữ đậm chất tâm linh bất ngờ bật ra khiến tôi phải hỏi lại, và Hiyori lặp lại với vẻ thiếu tự tin.\n\n\"Địa mạch đấy. Dù gọi là long mạch, đường lực hay Lifestream gì cũng được. Em đã tiếp cận được vào dòng chảy sức mạnh lớn bên trong hành tinh. Hình như thế.\"\n\n\"Kh, không hiểu lắm nhưng nghe ghê gớm thật...!\"\n\n\"Ngay cả em cũng không rõ chuyện này có ý nghĩa gì. Nhưng mà, nghe ghê gớm thật đấy.\"\n\nCả hai đứa đồng thanh thốt lên cảm nghĩ ngang tầm học sinh tiểu học, rồi lặp đi lặp lại hai chữ ghê gớm."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 199,
+      "vi_end_line": 207,
+      "vi_paragraph_start_lines": [
+        199,
+        201,
+        203,
+        205,
+        207
+      ],
+      "jp_text": "なんかすごそう！！\n\n「ヒヨリヒヨリ、地脈にアクセスするってどんな感じなんだ？」\n\n「なんというか……すごい。しかし薄くはある。薄口の出汁の大海原に舌の先をつけて舐めたような……？」\n\n「なんだそりゃ。えーと、つまり、地脈は大規模だけどパワーが低いし、蛇口も小さいって事か？」\n\n「た、たぶん？　私も感覚を研ぎ澄ませてようやく朧気に捉えただけなんだ。だからよく分からない。とりあえず、すごい物ではある。それは間違いない」",
+      "vi_text": "Nghe ghê gớm thật đấy chứ!!\n\n\"Hiyori, Hiyori, cảm giác khi tiếp cận địa mạch là như thế nào?\"\n\n\"Sao nhỉ... rất ghê gớm. Nhưng mà lại nhạt. Như kiểu chạm đầu lưỡi nếm thử một đại dương nước dùng dashi vị nhạt vậy...?\"\n\n\"Là sao nữa đây. Ừm, tức là địa mạch tuy quy mô lớn nhưng uy lực lại yếu, còn vòi dẫn cũng nhỏ à?\"\n\n\"Ch, chắc vậy? Em cũng phải căng hết giác quan mới bắt được một chút mơ hồ thôi. Nên em cũng không hiểu rõ. Trước mắt thì đúng là một thứ rất ghê gớm. Chuyện đó không sai đâu.\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 209,
+      "vi_end_line": 217,
+      "vi_paragraph_start_lines": [
+        209,
+        211,
+        213,
+        215,
+        217
+      ],
+      "jp_text": "なるほど。それはすごい！\n\nで、何がどうすごいんだ？\n\nさっきからすごいのは伝わってくるが、実態がいまいち分からんぞ。\n\n「地脈にアクセスするとどうなるんだ？　星のパワーを引き出して使えるとか？」\n\n「いや。そういう感じでは無さそうだ。いやそういう感じなのか？　星の力というと強力なようだが、感じられる魔力、力の流れは弱い。フクロスズメの方が遥かに強く感じられるぐらいだ。これは……弱っているのか？　いや未熟？　接続強度が低いだけか？」",
+      "vi_text": "Ra thế. Đúng là ghê gớm thật!\n\nThế rốt cuộc nó ghê gớm ở chỗ nào vậy?\n\nTừ nãy đến giờ đúng là thấy có vẻ ghê gớm thật đấy, nhưng thực chất ra sao thì tôi vẫn chưa hiểu gì mấy.\n\n\"Khi kết nối được với địa mạch thì sao nữa? Kiểu như rút sức mạnh của hành tinh ra dùng được à?\"\n\n\"Không. Hình như không phải kiểu đó. Hay đúng là kiểu đó nhỉ? Nghe nói sức mạnh của hành tinh thì có vẻ ghê gớm thật, nhưng ma lực hay dòng chảy sức mạnh cảm nhận được lại rất yếu. Yếu đến mức chim sẻ túi còn cảm nhận rõ hơn nhiều ấy. Cái này... là đang suy yếu sao? Hay còn non nớt? Hay chỉ đơn giản là cường độ kết nối còn thấp?\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 219,
+      "vi_end_line": 227,
+      "vi_paragraph_start_lines": [
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "jp_text": "ヒヨリは一生懸命感覚を言葉にしようとしてくれるが、どうもふにゃふにゃしてよく分からない。\n\n地脈を感じているヒヨリ本人ですら朧気でよく分かっていないのに、それをまた聞きする俺に分かるわけもない。\n\n再びブツブツ呟きながら杖を通して感じる感覚に集中し自分の世界に入ってしまったヒヨリのために、俺はお茶と菓子を準備しに台所へ向かった。\n\nいつもすまんな、ヒヨリ。俺が天才的な新機構を作りまくるせいで、それを使いこなそうとするヒヨリは大変だ。\n\nしかしヒヨリもまた天才。必ず地脈の正体と活用法を見つけてくれると信じてるぞ。",
+      "vi_text": "Hiyori cố gắng hết sức chuyển cảm giác thành lời, nhưng nghe vẫn mông lung, mơ hồ khó hiểu.\n\nNgay cả chính Hiyori đang cảm nhận địa mạch còn thấy mơ hồ không hiểu rõ, thì tôi là người nghe kể lại làm sao mà hiểu được.\n\nHiyori lại vừa lẩm bẩm vừa tập trung vào cảm giác truyền qua cây trượng rồi chìm vào thế giới riêng của mình. Tôi đi vào bếp chuẩn bị trà và bánh cho em ấy.\n\nXin lỗi nhé, Hiyori. Chỉ vì tôi liên tục tạo ra mấy cơ cấu mới thiên tài mà Hiyori phải vất vả tìm cách làm chủ chúng.\n\nNhưng Hiyori cũng là thiên tài mà. Tôi tin chắc em ấy nhất định sẽ tìm ra bản chất và cách sử dụng địa mạch thôi."
+    }
+  ]
+}

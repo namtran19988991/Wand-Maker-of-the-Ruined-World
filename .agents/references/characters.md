@@ -16,7 +16,7 @@
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại để đoạt ma thạch. |
-| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 / 大日向学長 | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei / Hiệu trưởng Ohinata | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
+| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 / 大日向学長 / オコジョちゃん | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei / Hiệu trưởng Ohinata / Chồn Tuyết-chan | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |

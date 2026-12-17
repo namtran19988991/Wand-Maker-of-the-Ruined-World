@@ -1,0 +1,74 @@
+{
+  "chapter": 109,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất ('tôi' - Oori Kenshi), tự sự thoải mái xen hài hước và mỉa mai nhẹ, chuyển sang giọng tường thuật giải thích trung tính ở đoạn phân chia chiến lợi phẩm Tiamat và thuyết cấu trúc xoắn ốc vàng, rồi chuyển về đối thoại thân mật với Hiyori (anh–em) ở nửa cuối chương.",
+    "entity_pronouns": [
+      "Oori Kenshi ↔ Hiyori (Lam Phù Thủy): đối thoại trực tiếp trong ngoặc kép xưng 'anh'–'em' (hoặc gọi tên 'Hiyori'); trong tự sự/độc thoại ngoài ngoặc kép luôn giữ ngôi kể 'tôi' và gọi Hiyori là 'em ấy' hoặc 'Hiyori' (tránh 'cô ta', không nhầm sang 'anh' ở các câu độc thoại như dòng 218, 248, 314).",
+      "Các thực thể/nhóm nhắc gián tiếp (các tòa báo khác, kẻ gây rối trong quá khứ, các ma vật có túi bụng/xoắn ốc vàng): dùng 'họ', 'chúng', 'những sinh vật đó', 'kẻ gây rối' tự nhiên, không dùng 'lũ' hay đại từ cổ trang."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản giữa tự sự mỉa mai/hài hước và giải thích cơ chế, phân chia chiến lợi phẩm, sinh học ma vật (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [18, 62, 116, 152, 232],
+        "guardrail": "Giữ giọng trần thuật trung tính, ưu tiên 'không' thay cho 'chẳng' và từ vựng phổ thông ở đoạn tường thuật/giải thích; chỉ dùng giọng khẩu ngữ hoặc nhấn cảm xúc tại câu bình luận trực tiếp của Kenshi và thoại."
+      },
+      {
+        "focus": "Tách/ngắt câu ghép nhiều vế, định ngữ nhánh trái dài và quy gọn vỏ danh từ hành chính trong đoạn báo chí và thuyết xoắn ốc vàng (expression-guide.md Mục 1.1, 1.2, 3.2)",
+        "sample_lines": [6, 16, 106, 144, 156],
+        "guardrail": "Tách câu tại ranh giới chuyển ý hoặc đóng dấu phẩy rõ ràng cho định ngữ dài, đổi vỏ danh từ chồng lớp sang động từ trực diện nhưng giữ cụm danh từ 1 lớp đã gọn và không lược thông tin hay quan hệ logic gốc."
+      },
+      {
+        "focus": "Xưng hô Kenshi–Hiyori sau Chương 103 và ranh giới thoại trực tiếp vs độc thoại nội tâm (expression-guide.md Mục 3.3)",
+        "sample_lines": [196, 218, 248, 254, 314],
+        "guardrail": "Trong thoại trực tiếp dùng 'anh'–'em' (hoặc tên 'Hiyori'), ngoài thoại giữ ngôi 'tôi' và gọi 'em ấy'/'Hiyori'; dùng khung câu hỏi và chất vấn trực diện thay vì bám đuôi dịch máy."
+      },
+      {
+        "focus": "Hiệu ứng lặp từ 'すごい' kiểu học sinh tiểu học, ẩn dụ đời thường và dấu ba chấm dài/tượng thanh khi thử Kyanos (expression-guide.md Mục 2.2, 3.1)",
+        "sample_lines": [226, 238, 276, 284, 306],
+        "guardrail": "Dùng thống nhất từ 'ghê gớm' cho chuỗi lặp 'すごい' (không dùng 'dã man' hay tiếng lóng mạng), chọn đúng trường nghĩa cho 'ふにゃふにゃ', đổi chuỗi '…' dài thành đúng 6 dấu '......' và 'はぁ……' thành 'Haa...'."
+      },
+      {
+        "focus": "Ruby ghép liền, hậu tố kính ngữ, số liệu tỷ lệ và thuật ngữ thế giới quan (style-guide.md Mục 8.5, 9.2)",
+        "sample_lines": [2, 28, 56, 80, 84],
+        "guardrail": "Bỏ ruby lặp ('花梨かりん新聞' -> 'báo Karin', '真空銀ホロウシルバー' -> 'Hollow Silver'), giữ hậu tố '-sama'/'-chan' ('Lam Phù Thủy-sama', 'Chồn Tuyết-chan đáng yêu'), đổi '～' thành '~' ASCII và tỷ lệ '割' sang '%' nhất quán."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 40,
+      "jp_sentence": "ヒヨリは蘇生魔法の性能詳細や普及計画についてオフレコだと念押しした上でペラペラ教えてくれるし、マモノくんは秩父山中に確保したゲイザーくん及び幽霊魔物飼育牧場建設予定地についてペラペラ教えてくれる。",
+      "locked_vietnamese": "Hiyori dặn kỹ là chuyện giữ kín xong vẫn kể tuốt cho tôi chi tiết tính năng cùng kế hoạch phổ cập ma pháp hồi sinh, Mamono-kun cũng kể tuốt về khu đất anh ấy đã thu xếp được trên vùng núi Chichibu để xây trang trại nuôi Gazer-kun và ma vật hồn ma.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gỡ định ngữ nhánh trái dài ở vế Mamono-kun, giữ nhịp lặp 'kể tuốt' cho 'ペラペラ' và tách vế song hành bằng dấu phẩy; đã đọc xuôi đơn ngữ rõ chủ thể."
+    },
+    {
+      "jp_start_line": 64,
+      "jp_sentence": "昔はこの行政の取り分は無かったようだが、過去に周辺被害を無視してわざと派手に甲類魔物を倒す厄介者がいたらしく、そのバカのせいで周辺被害がなくても最低でも一割の徴収が行われるようになったそうだ。",
+      "locked_vietnamese": "Trước đây có vẻ không có phần của chính quyền, nhưng hình như từng có một kẻ gây rối bất chấp thiệt hại xung quanh, cố tình hạ gục ma vật hạng Giáp thật phô trương. Nghe nói vì tên ngốc đó mà sau này, dù không gây thiệt hại xung quanh, chính quyền vẫn thu tối thiểu 10%.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách câu dài tại ranh giới nguyên nhân–hệ quả, giữ giọng nghe kể trung tính ('có vẻ', 'hình như', 'nghe nói') và tránh bị động thừa; đã đọc xuôi đơn ngữ rõ chủ thể."
+    },
+    {
+      "jp_start_line": 144,
+      "jp_sentence": "甲１類魔物の中にも黄金螺旋構造が確認できない個体はいるが、身体内部構造の確認が難しいような部位が黄金螺旋構造になっていた場合、見逃す事は十二分に有り得る。",
+      "locked_vietnamese": "Trong số các ma vật hạng Giáp 1 cũng có những cá thể chưa xác nhận được cấu trúc xoắn ốc vàng, nhưng nếu cấu trúc đó nằm ở những bộ phận khó kiểm tra bên trong cơ thể, người ta hoàn toàn có thể bỏ sót.",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Quy gọn cụm danh từ hóa tầng lớp và lược cặp 'nếu... thì...', giữ giọng giải thích trung tính; đã đọc xuôi đơn ngữ rõ chủ thể."
+    },
+    {
+      "jp_start_line": 180,
+      "jp_sentence": "俺は魔物や超越者、魔人に現れる魔法界の黄金螺旋構造について十二分に観察した後、キュアノスを預かり、柄にフヨウの主根をベースにした黄金螺旋構造を組み込んだ。",
+      "locked_vietnamese": "Sau khi quan sát thật kỹ cấu trúc xoắn ốc vàng của giới ma pháp xuất hiện ở ma vật, Người siêu việt và ma nhân, tôi nhận lại Kyanos rồi đưa cấu trúc xoắn ốc vàng dựa theo rễ chính của Fuyou vào phần cán.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Sắp xếp lại vị trí định ngữ và cụm bổ nghĩa cho mượt mạch tiếng Việt, giữ đúng danh xưng glossary và tránh dịch cứng '預かり'; đã đọc xuôi đơn ngữ rõ chủ thể."
+    },
+    {
+      "jp_start_line": 312,
+      "jp_sentence": "再びブツブツ呟きながら杖を通して感じる感覚に集中し自分の世界に入ってしまったヒヨリのために、俺はお茶と菓子を準備しに台所へ向かった。",
+      "locked_vietnamese": "Hiyori lại vừa lẩm bẩm vừa tập trung vào cảm giác truyền qua cây trượng rồi chìm vào thế giới riêng của mình. Tôi đi vào bếp chuẩn bị trà và bánh cho em ấy.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ nhánh trái dài trước tên Hiyori thành câu riêng, dùng đại từ dẫn chuyện 'em ấy' và tránh bẫy từ cấm cho '世界'; đã đọc xuôi đơn ngữ rõ chủ thể."
+    }
+  ]
+}

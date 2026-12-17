@@ -136,6 +136,8 @@
 | 発情魔法 | **Ma pháp kích dục** | Ma pháp đặc thù | Ma pháp thúc đẩy sinh sản/kích thích ham muốn, được Đại Học Ma Thú Hokkaido dùng để lai tạo chim én túi từ chim sẻ túi. |
 | 静電気体質 | **thể chất tĩnh điện** | Thể chất / Tố chất | Tố chất bẩm sinh điều kiện để biến dị thành người siêu việt; không có tiền lệ bộc phát về sau thay vì có sẵn từ bẩm sinh. |
 | 追い風魔法 | **Ma pháp gió xuôi** | Ma pháp hỗ trợ | Ma pháp tạo luồng gió đẩy phía sau giúp tăng tốc độ di chuyển đường dài cùng ma pháp tự cường hóa (Chương 106). |
+| 黄金螺旋構造 | **Cấu trúc xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
+| 地脈 | **Địa mạch** | Khái niệm ma pháp | Dòng chảy sức mạnh lớn bên trong hành tinh mà Hiyori lần đầu cảm nhận được qua Kyanos đã tích hợp cấu trúc xoắn ốc vàng (Chương 109). |
 
 ---
 
@@ -277,7 +279,7 @@
 | 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
 | 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / Kim loại ma lực tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
-| 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (chương 91; chờ duyệt nếu muốn Việt hóa). |
+| 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (Chương 91). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
 | 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98; chờ duyệt nếu muốn Việt hóa). |
 
@@ -321,7 +323,7 @@
 | アルラウネ / アルラウネ族 | **Alraune / tộc Alraune** | Chủng tộc | Chủng tộc thực vật thuộc gia tộc Hoa Phù Thủy; bám rễ tại vùng đất phì nhiêu, hỗ trợ mở rộng và phòng vệ vùng sinh tồn (đông nhất ở Hokkaido, thánh địa tại Tokyo; Chương 102). |
 | 孫株 (Magokabu) | **mầm cháu** | Chủng tộc | Thế hệ Alraune sinh ra từ mầm non (子株); mang tính ma vật và bản năng mạnh hơn, khác biệt lớn về đạo đức với nhân loại nên chỉ được quy định bén rễ ở nơi không có kế hoạch định cư (Chương 102). |
 | 親株 (Oyakabu) | **gốc mẹ** | Chủng tộc | Bản thể khởi nguồn của tộc Alraune (Hoa Phù Thủy) tọa lạc tại Tokyo (Chương 102). |
-| 四頭竜ティアマト | **Tứ Đầu Long Tiamat** | Ma vật hạng Giáp 1 | Con rồng bốn đầu màu vàng kim mang năng lực thao túng trọng lực, từng đánh bại Đại Quái Thú và bị đóng ba cọc kim loại ma pháp phong ấn ngủ sâu trong miệng núi lửa Mihara trên đảo Oshima; vừa thức tỉnh hướng về Tokyo (Chương 104). |
+| 四頭竜ティアマト / ティアマト | **Tứ Đầu Long Tiamat / Tiamat** | Ma vật hạng Giáp 1 | Con rồng bốn đầu màu vàng kim mang năng lực thao túng trọng lực, từng đánh bại Đại Quái Thú và bị đóng ba cọc kim loại ma pháp phong ấn ngủ sâu trong miệng núi lửa Mihara trên đảo Oshima; vừa thức tỉnh hướng về Tokyo (Chương 104). |
 | 睨み屋 (ゲイザー) | **Gazer-kun** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 được Mamono-kun nuôi dưới tầng hầm Kappa House và vừa sổng chuồng (Chương 104). |
 | イビルアイ | **Ma Nhãn** | Chủng loài ma vật | Chủng loài ma vật dạng nhãn cầu; Gazer-kun được cho là một phân loài chưa được ghi nhận của chủng này (Chương 105). |
 | フェニックス | **phượng hoàng** | Chủng loài ma vật | Loài ma vật điển hình có hình dáng khác nhau giữa con đực và con cái; dịch là phượng hoàng thay vì giữ nguyên Phoenix (Chương 105). |
@@ -381,6 +383,8 @@
 | ミッドランド事変 | **Sự kiện Midland** | Sự kiện lịch sử | Vụ ma vật hạng Giáp 1 xuất hiện 15 năm trước do Conrad Williams tiêu diệt không thiệt hại nhân mạng nhờ công nhân đình công, nhưng nổ ba bồn dầu và phá hủy khu dân cư cùng nhà máy lân cận (Chương 106). |
 | 魔術師作戦部隊 / 魔術師隊 / 魔術師部隊 | **Đội tác chiến ma thuật sư / Đội ma thuật sư** | Đơn vị tác chiến | Đơn vị ma thuật sư mặc đồ chiến đấu lai áo choàng và áo giáp, dựng sở chỉ huy trên sân thượng tòa nhà thương mại ở quận Shinagawa ứng phó ma vật hạng Giáp 1 (Chương 106). |
 | アイルランド連合 / アイルランド連合国 | **Liên hiệp Ireland** | Quốc gia / Liên minh | Liên minh giữa Bắc Ireland thuộc Anh và Ireland trên đảo Ireland sau khi lục địa nước Anh bị tàn phá. |
+| 花梨新聞 (花梨かりん新聞) | **Báo Karin** | Báo chí / Tổ chức | Tờ báo do Hoa Phù Thủy làm CEO; ít tin và chậm nhưng kiểm chứng kỹ, được ưa chuộng nhờ tránh tin giật gân (Chương 109). |
+| 超越者連盟 | **Liên minh Người siêu việt** | Tổ chức quốc tế | Tổ chức quốc tế cấp chứng nhận Hollow Silver, thu 20% nguyên liệu ma vật hạng Giáp do Người siêu việt hạ gục để đổi lấy hỗ trợ xuyên quốc gia (Chương 109). |
 
 ---
 

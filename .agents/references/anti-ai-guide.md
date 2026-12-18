@@ -32,7 +32,7 @@
 | `横取り` | *nẫng tay trên* | *cướp đi* | AI hay tự phóng tác thêm chuỗi động từ ghép làm dài dòng và lệch cảm xúc nguyên tác. |
 | `雲泥の差` / `大違い` | *một trời một vực* | *khác nhau giữa một bên là... còn bên kia...* | AI hay dùng thành ngữ sáo rỗng; cần diễn đạt giản dị, trung thực với dung lượng câu chữ. |
 | `玄関先` | *huyền quan* | *ở cửa, trước cửa, lối ra vào* | Tránh dùng từ Hán-Việt cổ kính gây lạc quẻ với bối cảnh nhà ở hiện đại. |
-| `こわぁ` | *rợn cả tóc gáy, rợn tóc gáy* | *sợ thế...* | AI hay cường điệu hóa cảm xúc nhân vật; người thật dùng thán từ tinh gọn. |
+| `こわぁ` / `こわっ` | *rợn cả tóc gáy, rợn tóc gáy, rợn cả người* | *sợ thế..., đáng sợ quá, đáng sợ thật* | AI hay cường điệu hóa cảm xúc sợ hãi đời thường; ưu tiên thán từ/cách nói tinh gọn (phân biệt với tính từ "rợn người" dịch cho `不気味な` / `生々しい` vẫn dùng bình thường). |
 | `ツバを飛ばし` | *phì phì* | *vừa phun nước bọt vừa diễn thuyết* | AI lạm dụng từ tượng thanh tô vẽ; dùng cách diễn đạt gãy gọn, tự nhiên. |
 | `すっかり` / `残らず` | *sạch sành sanh* | *lột sạch rồi, hết sạch* | Cắt bỏ từ láy bôi vẽ làm câu văn lê thê; ưu tiên dứt khoát. |
 | `これほど` | *đến nhường này, khôn tả* | *đến thế, rất khó tả* | Tránh các từ ngữ cải lương, ủy mị xa rời văn phong Light Novel đời thường hiện đại. |

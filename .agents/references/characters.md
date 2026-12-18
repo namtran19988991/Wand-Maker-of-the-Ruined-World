@@ -28,7 +28,7 @@
 | 地獄の魔女 (Jigoku no Majo) | Địa Ngục Phù Thủy | Phù thủy cai quản quận Adachi; thân hình hộ pháp cao trên 1m9, có hai sừng, mặc áo tokkoufuku kiểu nữ quái xế; bị ma lực bạo phát suốt hai năm rưỡi và được giải thoát nhờ trượng phép do Kenshi chế tác; bị đồn là phù thủy ăn thịt người. |
 | 鴉の魔法使い (Karasu no Mahoutsukai) | Quạ Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
 | 流星の魔法使い (Ryuusei no Mahoutsukai) | Lưu Tinh Pháp Sư | Cố pháp sư Tokyo, hy sinh trong cuộc đảo chính do tên pháp sư vùng Iruma phát động. |
-| 荒川の魔法使い (Arakawa no Mahoutsukai) | Pháp sư vùng Arakawa | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
+| 荒川の魔法使い (Arakawa no Mahoutsukai) / 魔剣の魔法使い | Pháp sư vùng Arakawa / Ma Kiếm Pháp Sư | Cựu pháp sư từng cai quản quận Arakawa, sau khi tham gia dẹp loạn cuộc đảo chính Iruma đã trở về quê nhà, nhường địa bàn cho Hoa Phù Thủy. |
 | 煙草の魔女 (Tabako no Majo) | Yên Thảo Phù Thủy | Phù thủy cai quản thành phố Hamura, người từng đòi quyền sở hữu xác Đại Quái Thú ngã xuống trên địa bàn của mình. |
 | 板橋の魔女 (Itabashi no Majo) | Phù thủy xứ Itabashi | Cố phù thủy cơ động tác chiến của Hội Đồng Phù Thủy Tokyo; qua đời vì bệnh nấm trong đại dịch. |
 | 小金井の魔女 (Koganei no Majo) | Phù thủy xứ Koganei | Cố phù thủy qua đời thời kỳ đầu thảm họa Gremlin; chủ nhân nguyên bản của ma pháp nguyền chết. |
@@ -49,7 +49,7 @@
 | 茂布 (Mobu) | Mobu | Tên côn đồ cơ bắp cao gần 2m ngu ngốc mặc âu phục chật ních; liều lĩnh lẻn vào nhà Truyền Hỏa Phù Thủy trộm trượng Witch of Flame của Kế Hỏa Phù Thủy rồi đem bán cho Shirokarasu; đã bị Moeka hạ sát trong phòng két sắt. |
 | モエカ (Moeka) | Moeka | Nữ cận vệ mặt búp bê đáng yêu của Shirokarasu; xuất thân từ vùng đất đẫm máu Saitama, tay đao búa thiện chiến hàng đầu của Watarikarasu. |
 | モクタン、セキタン、ツバキ (Mokutan, Sekitan, Tsubaki) | Mokutan, Sekitan, Tsubaki | Ba chú kỳ giông lửa do Kế Hỏa và Lam Phù Thủy sinh ra; được Kenshi cấy Gremlin thuần dưỡng và đặt tên theo món khoái khẩu (Than củi, Than đá, Dầu hoa trà); nuôi trong lò phản xạ làm thợ rèn. |
-| 村雲 雁弥 (Murakumo Kariya) | Murakumo Kariya | Pháp sư giấu nghề, cựu nhân viên quán ăn mê hái rau rừng; nhân viên trực đài quan sát núi Nishi-Azuma; sở hữu ma pháp xạ kích cung tên vàng vô hình cực mạnh (tầm xa 20km); thầm yêu Usagi Itsuwara và đã bắn hạ Daidarabotchi để cứu Okyaku rồi quyết định mang bí mật xuống mồ. |
+| 村雲 雁弥 (Murakumo Kariya) / 狩人ムラクモ | Murakumo Kariya / Thợ săn Murakumo | Pháp sư giấu nghề, cựu nhân viên quán ăn mê hái rau rừng; nhân viên trực đài quan sát núi Nishi-Azuma; sở hữu ma pháp xạ kích cung tên vàng vô hình cực mạnh (tầm xa 20km); thầm yêu Usagi Itsuwara và đã bắn hạ Daidarabotchi để cứu Okyaku rồi quyết định mang bí mật xuống mồ. |
 | 兎イツワラ (Usagi Itsuwara) | Usagi Itsuwara | Nữ phù thủy duy nhất và là người duy nhất không cùng huyết thống trong Hiệp hội Thợ săn Tohoku; tai thỏ, tóc hồng, tính tình hoạt bát, đáng yêu; sở hữu ma pháp cường hóa và ban phước; vị hôn thê của Okyaku. |
 | 氈鹿アオケラ (Kamoshika Aokera) | Kamoshika Aokera / Aokera | Pháp sư thuộc Hiệp hội Thợ săn Tohoku, sở hữu ma pháp bão tố/lốc xoáy khổng lồ thổi bạt độc khí của Daidarabotchi. |
 | 石矢 (Ishiya) | Ishiya | Bác sĩ ma pháp tại bệnh viện lớn ở quận Chiyoda; người sử dụng kỹ thuật Niệm Chú Đường Vòng từ thấu thị ma pháp của Mục Ngọc Phù Thủy để chẩn đoán bệnh cho Kenshi. |
@@ -92,3 +92,7 @@
 | 幻の魔法使い / 弦嶋ギュゲス / マボロ氏 | **Huyễn Ảnh Pháp Sư / Tsurushima Gyges / Maboro-shi** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
 | 月居二曹 | **Trung sĩ nhì Tsukii** | Nhân viên liên lạc trong đội tác chiến ma thuật sư tại Shinagawa, dùng mắt sử ma chuyển lệnh cho Huyễn Ảnh Pháp Sư (Chương 106). |
 | サターイシュ教授 | **Giáo sư Sataish** | Học giả Ấn Độ quá cố (70 năm trước), tác giả Thuyết Chân Địa Hạch Sataish về kết nối lõi hành tinh và địa mạch (Chương 110, chờ duyệt tên phiên âm) |
+| 小林剣斗 | **Kobayashi Kento** | Con trai 12 tuổi của võ sư trưởng đời thứ ba phái Kobayashi Ittou-ryuu; sống sót cùng Kousagi Miminaga trong thảm họa diệt đội khai phá lần hai trên đảo Sado (Chương 113). |
+| 小林一心斎 | **Kobayashi Isshinsai** | Võ sư trưởng đời thứ ba phái Kobayashi Ittou-ryuu (40 tuổi), người giữ thanh ma kiếm đương đại; tử trận trên đảo Sado khi che chở con trai (Chương 113). |
+| 小林寛太 | **Kobayashi Kanta** | Người sáng lập phái Kobayashi Ittou-ryuu, cựu đội trưởng tự vệ Yaizu mang thể chất khiếm khuyết định hình ma lực; anh rể và cộng sự của Ma Kiếm Pháp Sư (Chương 113). |
+| 子兎ミミナガ | **Kousagi Miminaga** | Ma nhân tai thỏ mang dáng vẻ phụ nữ trẻ (thực tế hơn 80 tuổi), con gái Đại Lang Okyaku và Usagi Itsuwara, học trò Thợ săn Murakumo (Chương 113). |

@@ -1,0 +1,71 @@
+{
+  "chapter": 113,
+  "chapter_profile": {
+    "pov_and_tone": "Ngoại truyện ngôi thứ ba: nửa đầu thuyết minh lịch sử phái Kobayashi Ittou-ryuu và cơ chế ma kiếm bằng giọng trung tính, khách quan; nửa sau bám sát điểm nhìn Kobayashi Kento (12 tuổi) và ma nhân Kousagi Miminaga trong tình cảnh sinh tử trên đảo Sado, đan xen đối thoại trấn an ấm áp với cảnh chiến đấu căng thẳng.",
+    "entity_pronouns": [
+      "Kobayashi Kento (12 tuổi): dẫn truyện gọi 'Kento', 'cậu', 'cậu bé', 'cậu thiếu niên'; đối thoại với Miminaga xưng 'em', gọi 'chị' (お姉さん), gọi cha là 'cha'.",
+      "Kousagi Miminaga: dẫn truyện gọi 'Kousagi Miminaga', 'cô'; đối thoại với Kento xưng 'chị', gọi 'nhóc' (少年) hoặc 'em' (君), nhắc cha Kento là 'cha em'.",
+      "Kobayashi Isshinsai / Kobayashi Kanta / Ma Kiếm Pháp Sư / Murakumo: dẫn truyện gọi theo tên hoặc 'ông'.",
+      "Bầy ma vật hạng Giáp dạng chuột chũi: dẫn truyện gọi 'bầy', 'đám', 'chúng' (hạn chế dùng 'lũ', cấm dùng 'yêu thú')."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ thuyết minh khách quan sang đối thoại thân mật và hồi tưởng (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [18, 108, 336],
+        "guardrail": "Giữ giọng văn phổ thông, trung tính cho đoạn giảng giải lịch sử và học thuật; tránh chêm khẩu ngữ hoặc từ phóng đại, đồng thời giữ tự nhiên ở phần đối thoại."
+      },
+      {
+        "focus": "Từ vựng kiếm thuật hiện đại, tránh sắc thái kiếm hiệp và dịch đúng quan hệ gia đình",
+        "sample_lines": [10, 126, 460],
+        "guardrail": "Dịch 義理の兄弟 ở dòng 10 và 94 là anh vợ em rể (không dịch thành anh em kết nghĩa); dùng võ sư trưởng, môn sinh, học trò, thầy thay cho chưởng môn, đệ tử, sư phụ."
+      },
+      {
+        "focus": "Xử lý định ngữ nhánh trái dài và câu nhiều tầng bổ nghĩa (expression-guide.md Mục 1.2, 1.3)",
+        "sample_lines": [44, 122, 366],
+        "guardrail": "Đóng rõ ranh giới định ngữ bằng dấu phẩy hoặc tách câu gọn khi nhiều mệnh đề lồng nhau; không cắt mất khớp nối ngữ pháp cần thiết."
+      },
+      {
+        "focus": "Định dạng 3 câu niệm chú xen âm ×, thoại kéo dài nhiều đoạn và đối xứng ngoặc kép",
+        "sample_lines": [320, 476, 484],
+        "guardrail": "Nghĩa VI đặt ngoài ngoặc đơn, ma pháp ngữ đặt trong (...) và đổi dấu kéo dài thành -; chỉ mở \" đầu đoạn 320 và đóng \" cuối đoạn 326; không tự thêm ngoặc kép ngoài bản gốc."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 44,
+      "jp_sentence": "魔剣は刃渡り100cmを超える肉厚の両刃大剣であり、長らく材質不明とされてきた魔法金属の常軌を逸した切れ味は、刃先に留まった蝿がひとりでに両断された逸話をもつほど。",
+      "locked_vietnamese": "Thanh ma kiếm là một cây đại kiếm hai lưỡi dày bản có phần lưỡi dài hơn 100cm. Thứ kim loại ma pháp suốt thời gian dài không rõ chất liệu ấy sở hữu độ sắc bén vượt xa lẽ thường, đến mức từng có giai thoại kể rằng một con ruồi đậu lên lưỡi kiếm đã tự đứt làm đôi.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách hai câu tại ranh giới chuyển ý giữa mô tả thanh kiếm và giai thoại độ sắc để mạch văn thoáng, rõ chủ thể khi đọc xuôi đơn ngữ."
+    },
+    {
+      "jp_start_line": 122,
+      "jp_sentence": "魔術師としての腕前が重視される風潮が強い東京に道場を出し、魔力が少なく魔術師として身を立てるのが難しい人々をターゲット層に門下生を増やした。",
+      "locked_vietnamese": "Ông mở võ đường tại Tokyo, nơi có xu hướng rất coi trọng thực lực của ma thuật sư, rồi nhắm vào nhóm người có ít ma lực, khó lập nghiệp bằng con đường ma thuật sư để thu hút thêm môn sinh.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đóng cặp dấu phẩy cho định ngữ dài bổ nghĩa cho Tokyo và làm rõ đối tượng người ít ma lực; đọc xuôi đơn ngữ tự nhiên, rõ chủ thể ông."
+    },
+    {
+      "jp_start_line": 366,
+      "jp_sentence": "話せば話すほど、考えれば考えるほど全てが詰んでいるように思えてきて不安に駆られる剣斗の頭を、子兎ミミナガはくしゃりと撫でて胸を叩いた。",
+      "locked_vietnamese": "Càng bàn bạc, càng suy tính, Kento lại càng thấy như mọi thứ đều đã đi vào bế tắc và ngập trong nỗi bất an. Kousagi Miminaga liền xoa rối mái đầu cậu rồi vỗ ngực.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài đứng trước đầu của Kento thành hai câu thuận chiều chủ thể để tránh câu nặng đầu và lộn chủ ngữ khi đọc xuôi."
+    },
+    {
+      "jp_start_line": 512,
+      "jp_sentence": "着弾寸前に獲物へ五指を広げるように分裂した必殺の矢は、驚き急ブレーキをかけようとした五体の巨大モグラを爆発四散せしめた。",
+      "locked_vietnamese": "Sát khoảnh khắc chạm mục tiêu, mũi tên tất sát tách ra như năm ngón tay xòe rộng về phía con mồi, khiến năm con chuột chũi khổng lồ đang giật mình định phanh gấp nổ tung tan xác.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Giữ trật tự thời gian khoảnh khắc chạm mục tiêu rồi đưa thẳng quan hệ nhân quả sang kết quả nổ tung, bảo đảm mạch câu trực diện và tự nhiên."
+    },
+    {
+      "jp_start_line": 554,
+      "jp_sentence": "老いた体に鞭打って山の中に消えていったあの日から十年以上経つというのに、ひょっこり帰ってくるのではないかとたびたび思ってしまう。",
+      "locked_vietnamese": "Dù đã hơn mười năm trôi qua kể từ ngày ông gắng gượng tấm thân già nua khuất bóng vào sâu trong núi, cô vẫn thường nghĩ biết đâu ông lại bất chợt quay về.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển quán ngữ gắng sức cơ thể sang cách nói tự nhiên và giữ rõ chủ thể hồi tưởng là cô, đọc xuôi đơn ngữ trôi chảy."
+    }
+  ]
+}

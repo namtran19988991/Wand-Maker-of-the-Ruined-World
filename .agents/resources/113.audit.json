@@ -1,0 +1,176 @@
+{
+  "agent": "novel-editor",
+  "chapter": 113,
+  "aligned_sha256": "f1b39478038b6505717c748fd521e78904c0ddc348db02544e209c418a81af26",
+  "summary": "Bản dịch Chương 113 nhìn chung sát nghĩa, giữ đúng quy chuẩn câu niệm chú ma pháp ngữ, hội thoại nhiều đoạn và xưng hô nhất quán; hai đoạn bị Radar cảnh báo dung lượng (Block 14 đoạn 4 và Block 37 đoạn 3) đều đủ nghĩa và không bồi chữ nên được giữ nguyên. Tuy nhiên vẫn còn 21 chỗ vướng lỗi dịch máy/quy chiếu, lệch trường nghĩa hoặc thêm từ bồi, từ láy và nâng cấp động từ cần chỉnh lại cho chuẩn xác và tự nhiên hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 49,
+      "current_text": "Đó là thanh kiếm ma quái ban cho chủ nhân sức mạnh to lớn, nhưng đổi lại sẽ khiến họ phát điên rồi cuối cùng xóa sổ khỏi thế giới.",
+      "proposed_text": "Đó là thanh kiếm ma quái ban cho chủ nhân sức mạnh to lớn, nhưng đổi lại sẽ khiến họ phát điên rồi cuối cùng xóa sổ họ khỏi thế giới.",
+      "reason": "Bổ sung tân ngữ 'họ' sau ngoại động từ 'xóa sổ' (gốc: 最後には世界から消し去る) vì 'họ' ở vế trước chỉ làm chủ ngữ cho 'phát điên', tránh khiến động từ 'xóa sổ' bị khuyết đối tượng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.4 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 91,
+      "current_text": "Người kế thừa đương đại của phái Kobayashi Ittou-ryuu giàu lịch sử và truyền thống ấy, tức người duy nhất nắm giữ thanh ma kiếm qua từng thế hệ, là Kobayashi Isshinsai.",
+      "proposed_text": "Người kế thừa đương đại của phái Kobayashi Ittou-ryuu giàu lịch sử và truyền thống ấy, tức người nắm giữ thanh ma kiếm chỉ truyền cho một người mỗi đời, là Kobayashi Isshinsai.",
+      "reason": "Cụm 'người duy nhất nắm giữ thanh ma kiếm qua từng thế hệ' dễ gây hiểu nhầm thành một người nắm giữ xuyên suốt mọi thế hệ; sửa theo đúng nghĩa '一子相伝の魔剣の担い手' là thanh ma kiếm chỉ truyền cho một người mỗi đời.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 161,
+      "current_text": "Kento đấm nắm tay xuống đất, nước mắt rơi lã chã trong nỗi ân hận.",
+      "proposed_text": "Kento nện nắm tay xuống đất, rơi nước mắt trong nỗi ân hận.",
+      "reason": "Gốc JP (拳で地面を叩き、涙を零して悔やむ) không có từ tượng thanh/tượng hình cho 'lã chã', đồng thời sửa 'đấm nắm tay' thành 'nện nắm tay' để tránh lặp nghĩa giữa động từ 'đấm' và 'nắm tay'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 4,
+      "line_approx": 215,
+      "current_text": "Hai người ghé tai thì thầm phân tích tình hình, chủ yếu do Kousagi Miminaga dẫn dắt, nhưng thế trận hiện tại rất bất lợi.",
+      "proposed_text": "Hai người thì thầm phân tích tình hình, chủ yếu do Kousagi Miminaga dẫn dắt, nhưng tình thế rất bất lợi.",
+      "reason": "Bỏ từ bồi 'ghé tai' và 'hiện tại' không có trong gốc JP (ヒソヒソと...旗色は悪かった), đồng thời đổi 'thế trận' thành 'tình thế' vì hai nhân vật đang ẩn nấp đánh giá cục diện chứ không ở trong giao chiến.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 217,
+      "current_text": "Dù đã giữ khoảng cách tới 200m tính từ khu trại, đám chuột chũi khổng lồ phủ đầy vảy to cỡ người đàn ông trưởng thành vẫn còn ở ngoài kia.",
+      "proposed_text": "Dù đã giữ khoảng cách tới 200m tính từ khu trại, đám chuột chũi khổng lồ to cỡ người đàn ông trưởng thành và phủ đầy vảy vẫn còn ở ngoài kia.",
+      "reason": "Đưa 'to cỡ người đàn ông trưởng thành' lên trước để bổ nghĩa đúng cho 'đám chuột chũi khổng lồ', tránh đọc nhầm thành lớp vảy to cỡ người đàn ông (gốc: 鱗に覆われた成人男性サイズの巨大モグラたち).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 6,
+      "line_approx": 227,
+      "current_text": "Vì số lượng quá đông nên đội mới bị áp đảo, chứ xét từng con một thì ma pháp của Kousagi Miminaga hay thanh ma kiếm của Isshinsai đều có thể hạ gục tương đối dễ dàng, nên có thể coi chúng là ma vật hạng Giáp 3.",
+      "proposed_text": "Vì số lượng quá đông nên đội mới bị áp đảo, chứ xét từng con một thì ma pháp của Kousagi Miminaga hay thanh ma kiếm của Isshinsai đều có thể hạ gục chúng tương đối dễ dàng. Vì thế có thể coi chúng là ma vật hạng Giáp 3.",
+      "reason": "Bổ sung tân ngữ 'chúng' sau ngoại động từ 'hạ gục' và tách dứt câu trước vế kết luận để tránh dồn bốn mệnh đề quan hệ liên tiếp trong một câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 7,
+      "line_approx": 269,
+      "current_text": "Hai người nương theo ánh sáng yếu ớt từ ngọn lửa ma pháp nhỏ đi thăm dò sâu vào trong đường hầm, nhưng chưa đi được năm mươi bước đã gặp ngõ cụt nên đành quay lại.",
+      "proposed_text": "Hai người nương theo ánh sáng từ ngọn lửa ma pháp nhỏ đi thăm dò sâu vào trong đường hầm, nhưng chưa đi được năm mươi bước đã tới đường cụt nên đành quay lại.",
+      "reason": "Lược tính từ bồi 'yếu ớt' không có trong gốc JP (小さな魔法火の灯りを頼りに) và dùng 'đường cụt' cho phù hợp bối cảnh đường hầm mỏ (行き止まり).",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 271,
+      "current_text": "Họ cũng từng nghĩ đến phương án ẩn mình tận cùng đường hầm chờ bầy chuột chũi bỏ đi chỗ khác",
+      "proposed_text": "Họ cũng nghĩ đến phương án ẩn mình tận cùng đường hầm chờ bầy chuột chũi bỏ đi chỗ khác",
+      "reason": "Bỏ chữ 'từng' vì cụm này dễ khiến người đọc hiểu nhầm là chuyện trong quá khứ xa, trong khi gốc JP (…という案も出たが) diễn tả phương án họ vừa bàn ngay lúc đó.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 9,
+      "line_approx": 291,
+      "current_text": "cậu đã bật thốt lên một tiếng hét kinh hãi.",
+      "proposed_text": "cậu đã không kìm được mà hét lên.",
+      "reason": "Cắt từ bồi 'kinh hãi' và sửa kết hợp từ gượng 'bật thốt lên một tiếng hét' thành cách diễn đạt gọn, tự nhiên và khớp đúng sắc thái 'không kìm được' của '悲鳴を上げてしまった'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 307,
+      "current_text": "Chỉ một nhát kiếm duy nhất đó xoáy tròn rồi phồng lớn lên, chém nát vụn cả năm viên đạn đá.",
+      "proposed_text": "Nhát kiếm duy nhất đó xoáy tròn rồi phồng lớn lên, chém nát vụn cả năm viên đạn đá.",
+      "reason": "Bỏ chữ 'Chỉ' dư thừa cạnh 'duy nhất' khiến chủ ngữ câu bám sát hành động tiếp theo thay vì lơ lửng cú pháp (gốc: そのたった一太刀は).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 325,
+      "current_text": "Cậu đã không phải dừng lại.",
+      "proposed_text": "Cậu vẫn trụ được mà không dừng tay.",
+      "reason": "Dịch máy '止めずに済んでいた' thành 'không phải dừng lại' dễ bị hiểu nhầm thành được miễn nhiệm vụ phải dừng; sửa lại để truyền đúng nghĩa 'vẫn gắng trụ được mà không dừng tay'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 337,
+      "current_text": "Hướng về phía đám ma vật đang nhỏ dãi và phát ra những tiếng kêu khó chịu lao tới, cô vào tư thế giương cung lắp tên giữa khoảng không.",
+      "proposed_text": "Hướng về phía đám ma vật đang lao tới, vừa nhỏ dãi vừa phát ra những tiếng kêu khó chịu, cô vào tư thế giương cung lắp tên giữa khoảng không.",
+      "reason": "Chuyển cụm 'đang lao tới' lên sát danh từ 'đám ma vật' để tránh đọc lệch thành 'những tiếng kêu khó chịu lao tới'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 13,
+      "line_approx": 339,
+      "current_text": "Dù từng được dặn rằng không được phép cho bất kỳ ai nhìn thấy ma pháp này.",
+      "proposed_text": "Đây là ma pháp cô từng được dặn không được phép cho bất kỳ ai nhìn thấy.",
+      "reason": "Câu gốc JP kết thúc bằng '…だけれど。', nhưng giữ chữ 'Dù' ở đầu một đoạn độc lập kết thúc bằng dấu chấm khiến câu bị cụt mệnh đề chính; viết lại thành câu hoàn chỉnh trước khi chuyển sang đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 355,
+      "current_text": "Đổi lại sự gia tăng uy lực mang tính bùng nổ, nếu bắn trượt mục tiêu, mũi tên sẽ quay lại xuyên thủng chính người bắn.",
+      "proposed_text": "Đổi lại việc uy lực tăng vọt, nếu bắn trượt mục tiêu, mũi tên sẽ quay lại xuyên thủng chính người bắn.",
+      "reason": "Quy gọn vỏ danh từ hành chính nặng nề 'sự gia tăng uy lực mang tính bùng nổ' (gốc: 威力の爆発的向上) sang lối diễn đạt trực diện, tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 15,
+      "line_approx": 375,
+      "current_text": "Bắn trúng toàn bộ mục tiêu an toàn, Kousagi Miminaga đút bàn tay bắt đầu run lên muộn màng vào túi áo để giấu đi, rồi giả vờ thản nhiên như thể không có chuyện gì xảy ra.",
+      "proposed_text": "Sau khi bắn trúng toàn bộ mục tiêu trót lọt, Kousagi Miminaga đút đôi tay lúc này mới run lên vào túi áo để giấu đi, rồi giả vờ thản nhiên như thể không có chuyện gì xảy ra.",
+      "reason": "Sửa cụm 'mục tiêu an toàn' (dễ đọc nhầm bổ nghĩa) sang 'trót lọt' theo '無事', đồng thời thay 'bắt đầu run lên muộn màng' (lệch sắc thái chữ 'muộn màng') bằng 'lúc này mới run lên' khớp đúng với '遅れてきた手の震え'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 387,
+      "current_text": "Mọi thứ đều kỳ quặc không hợp lý chút nào.",
+      "proposed_text": "Mọi thứ đều kỳ quặc.",
+      "reason": "Gốc JP chỉ có câu ngắn '何もかもがおかしい。'; bản dịch hiện tại tách đôi thành 'kỳ quặc' lẫn 'không hợp lý' và bồi thêm 'chút nào' làm mất nhịp dứt khoát.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 17,
+      "line_approx": 391,
+      "current_text": "Dù có giỏi đến đâu thì việc giấu kín ma lực đến mức đó cũng quá siêu phàm rồi.",
+      "proposed_text": "Dù sao đi nữa, việc giấu kín ma lực đến mức đó cũng giỏi quá mức rồi.",
+      "reason": "Sửa cách dịch sai nghĩa cụm 'いくらなんでも' (dù sao đi nữa, không phải 'dù có giỏi đến đâu') và hạ cấp từ nâng khống 'quá siêu phàm' về 'giỏi quá mức' tương ứng với '上手すぎる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 393,
+      "current_text": "kể từ ngày ông gắng gượng tấm thân già nua khuất bóng vào sâu trong núi",
+      "proposed_text": "kể từ ngày ông gắng gượng tấm thân già nua đi vào trong núi rồi khuất bóng",
+      "reason": "Khôi phục động từ chuyển động 'đi vào trong núi' giữa 'gắng gượng tấm thân già nua' và 'khuất bóng' cho đúng kết hợp từ (gốc: 山の中に消えていった), đồng thời bỏ chữ 'sâu' không có trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 399,
+      "current_text": "\"Dù sao đi nữa. Em vẫn bình an vô sự là tốt rồi, nhóc.\"",
+      "proposed_text": "\"Dù sao thì. Em bình an là tốt rồi, nhóc.\"",
+      "reason": "Đổi 'Dù sao đi nữa.' thành 'Dù sao thì.' (とにかく) để tránh lặp với đoạn 1 cùng block, đồng thời hạ cụm Hán-Việt sáo rỗng 'vẫn bình an vô sự' về giọng nói ấm áp, tự nhiên hợp bối cảnh thoại.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 20,
+      "line_approx": 401,
+      "current_text": "Dáng đứng dưới ánh trăng mờ dịu và giọng nói dịu dàng của Kousagi Miminaga khi khẽ rung đôi tai thỏ rồi mỉm cười nói câu đó đã khắc sâu mãnh liệt vào tâm trí Kento.",
+      "proposed_text": "Nói rồi, Kousagi Miminaga khẽ rung đôi tai thỏ và mỉm cười; dáng đứng dưới ánh trăng nhạt cùng giọng nói dịu dàng của cô đã khắc sâu đậm nét vào tâm trí Kento.",
+      "reason": "Tách vế hành động của Kousagi Miminaga lên trước để giảm chủ ngữ nặng đầu 28 chữ, thay 'mờ dịu' bằng 'nhạt' (淡い) nhằm bỏ chữ 'dịu' bồi thừa gây lặp với 'dịu dàng', và đổi 'khắc sâu mãnh liệt' sang 'khắc sâu đậm nét'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 21,
+      "line_approx": 405,
+      "current_text": "tiến bước về phía bến tàu nơi con thuyền liên lạc nối với đất liền đang neo đậu.",
+      "proposed_text": "đi về phía bến tàu nơi con thuyền liên lạc nối với đất liền đang neo đậu.",
+      "reason": "Hạ cấp động từ nâng tông 'tiến bước' về 'đi' tương ứng với chữ gốc trung tính '向かった' trong cảnh hai người thay phiên nhau cõng thi hài.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    }
+  ]
+}

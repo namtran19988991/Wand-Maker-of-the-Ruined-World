@@ -139,9 +139,11 @@
 | 黄金螺旋構造 / 黄金螺旋 | **Cấu trúc xoắn ốc vàng / Đường xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
 | 地脈 | **Địa mạch** | Khái niệm ma pháp | Dòng chảy sức mạnh lớn bên trong hành tinh mà Hiyori lần đầu cảm nhận được qua Kyanos đã tích hợp cấu trúc xoắn ốc vàng (Chương 109). |
 | サターイシュ真地核論 / サターイシュ真地核理論 | **Thuyết Chân Địa Hạch Sataish** | Học thuyết / Ma pháp học | Học thuyết do cố Giáo sư Sataish (Ấn Độ) công bố 70 năm trước, cho rằng Gremlin đã xuyên vào lõi Trái Đất và biến đổi kim loại lỏng thành kim loại ma pháp cùng trường lực địa mạch (Chương 110, chờ duyệt) |
-| 魔法螺旋 | **Xoắn ốc ma pháp / Cấu trúc xoắn ốc ma pháp** | Khái niệm / Cấu trúc ma pháp | Tên gọi chính thức của cấu trúc hình dạng tối ưu dựa trên đường xoắn ốc vàng dùng để kết nối với địa mạch và cường hóa cơ thể, được công bố toàn cầu (Chương 111, 112). |
+| 魔法螺旋 | **Cấu trúc xoắn ốc ma pháp** | Khái niệm / Cấu trúc ma pháp | Tên gọi chính thức của cấu trúc hình dạng tối ưu dựa trên đường xoắn ốc vàng dùng để kết nối với địa mạch và cường hóa cơ thể, được công bố toàn cầu (Chương 111, 112). |
 | 地脈鍛錬 | **Rèn luyện địa mạch** | Cơ chế cường hóa | Phương pháp hòa trộn ma lực địa mạch với ma lực bản thân để thẩm thấu vào cơ thể, giúp cường hóa thể chất thường trực nhưng làm giảm vĩnh viễn giới hạn rèn luyện ma lực tối đa (Chương 112). |
 | 部分変異 | **Biến dị bộ phận** | Lĩnh vực nghiên cứu ma pháp | Lĩnh vực nghiên cứu của Khoa Biến dị thuộc Đại Học Ma Pháp Tokyo, chỉ làm biến dị một bộ phận cơ thể (như tay, chân, cổ họng) thay vì toàn thân, được kỳ vọng ứng dụng vào rèn luyện địa mạch bộ phận (Chương 88, 112). |
+| 魔塵剣 | **Ma Phong Kiếm** | Kỹ thuật ma kiếm | Đòn kiếm ma pháp thế rút kiếm iai thấp của phái Kobayashi Ittou-ryuu tạo xoáy chém đen kịt, đủ sức chém nát năm viên đạn đá cùng lúc (Chương 113). |
+| 魔力成形不全体質 | **Thể chất khiếm khuyết định hình ma lực** | Thể chất đặc biệt | Thể chất bẩm sinh tuy có nhiều ma lực nhưng không thể định hình thành ma pháp; giúp miễn nhiễm hoàn toàn tác dụng phụ của ma kiếm nhưng vẫn nhận đủ phần cường hóa thể chất (Chương 113). |
 
 ---
 
@@ -156,7 +158,7 @@
 | その魔物が吐いたマムギ×××・×××純白はヴァアラー世界をプトラェ覆い尽くしケーヤァブ・ト、季節が一つ増えたマタ・ギッタガィダ | **Con ma vật ấy nhả ra (Mamugi ××× ×××), sắc trắng tinh khôi (Vaara) bao trùm khắp thế giới (Putorae Keyaabu-to), một mùa mới lại tăng thêm (Mata Gittagaida)** | Đại ma pháp băng tuyết | Ma pháp bùng nổ (Downburst) diện rộng cực mạnh của Lam Phù Thủy, tạo vòng xoáy tuyết khổng lồ đánh rơi và đóng băng cánh của Long Phù Thủy. |
 | 狩りには×××キキ三つレトェあれば良いウェス・ァィヤ | Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya) | Ma pháp cung tên linh hồn | Thần chú bước 1 của Murakumo tạo cung tên hoàng kim. |
 | 忍び寄るモンノソュ魔物のマムギ背後にスゥラッ狩人は×××忍び寄ったモンワソュ | Thợ săn (×××) lặng lẽ tiến đến (Monwasoyu) phía sau (Suura) con ma vật (Mamugi) đang rình rập (Monnosoyu) | Ma pháp bất vô hình | Thần chú bước 2 của Murakumo che giấu sự hiện diện và dẫn đường tên từ tầng đối lưu. |
-| 狩るか×××・狩られるかポラ・×××× | Đi săn (×××) hay bị săn (Pora ××××) | Thần chú cường hóa sát thương cực hạn | Thần chú bước 3 tăng uy lực kinh thiên động địa nhưng nếu trượt sẽ phản phệ giết chết người dùng. |
+| 狩るか×××・狩られるかポラ・×××× / 狩るか×××・狩られるかボラ・×××× | Đi săn (×××) hay bị săn (Pora ××××) / Đi săn (×××) hay bị săn (Bora ××××) | Thần chú cường hóa sát thương cực hạn | Thần chú bước 3 tăng uy lực kinh thiên động địa nhưng nếu trượt sẽ phản phệ giết chết người dùng. |
 | 沸き立て×××我が××血潮デーニッ | Sục sôi đi (×××) dòng máu (××) của ta (Denitt) | Thần chú cường hóa thể chất | Thần chú cường hóa tốc độ và thể lực hệ Daenikh của Hiyori (học lại từ Hấp Huyết Pháp Sư). |
 | 呪殺呪文 | Thần chú nguyền chết | Thần chú công kích | Câu niệm chú nguyền rủa đối phương đến chết (với nội dung 'Tôi yêu em...'). |
 | 両目を潰せば（yayakunnumu guraggu）偽りならざる（furahito yammizo）太陽のごとく照るもの（wonkapaja）視えなくなってしまわないか（risonnumu）（ka-ka） | "Nếu nghiền nát cả hai mắt (yayakunnumu guraggu), thì chẳng phải thứ rực sáng như mặt trời (wonkapaja) chứ không phải sự giả dối (furahito yammizo) sẽ không còn thấy được nữa (risonnumu) hay sao (ka-ka)?" | Thần chú thấu thị (Y tế / Chụp X-quang) | Câu thần chú thấu thị của Mục Ngọc Phù Thủy được bác sĩ ma pháp Ishiya dùng qua kỹ thuật Niệm Chú Đường Vòng với 3 cấp độ công suất để chụp X-quang chẩn đoán viêm ruột thừa cho Kenshi. |
@@ -206,6 +208,7 @@
 | 裏を渡りィェーヴ・ササ、蔡を吐けばニムテットッタナ、小鼠も白獣ヨグ・ヤヨグ・エンィエンシュォア | **Vượt qua phía sau (Ie-vu Sasa), phun ra cỏ dại (Nimutettottana), chuột nhỏ cũng hóa thành bạch thú (Yogu Yayogu Enienshoa)** | Ma pháp biến hình | Câu niệm chú biến hình thành chồn tuyết (biến thể từ ma pháp hóa rồng) của Ohinata Kei (Chương 95). |
 | 虹の上にギョドワソ・遊びイャルフ、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア | **Dạo chơi (Iyarufu) trên cầu vồng (Gyodowaso), nếu phun lửa (Ni-tettettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)** | Niệm chú đường vòng (Hóa rồng) | Thần chú đường vòng ma pháp hóa rồng giúp người thường biến thành tiểu long dài khoảng 1 m; do Tiến sĩ Ashizawa niệm tại đảo Oshima (Chương 104). |
 | 熱と情動をエリフア・ノイスプァ解き放てラァンルー、一族のジョョア血脈よデーニッ | **Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (De-nitt) của dòng tộc (Joyoa)** | Niệm chú đường vòng (Tự cường hóa) | Thần chú đường vòng ma pháp tự cường hóa hệ Daenikh do Tiến sĩ Ashizawa niệm khi trốn khỏi đảo Oshima (Chương 104). |
+| 少年もタルクェァいずれミマミ一矢でワォン事足りる××××ようにミグ・なるさネーオ | **Rồi sẽ có ngày (Mimami), cậu bé à (Tarukwea), cũng sẽ đến lúc (Migu) cậu chỉ cần một mũi tên (Waon) là đủ (××××) mà thôi (Ne-o).** | Ma pháp cung tên (Hệ thợ săn) | Câu niệm chú thứ hai Kousagi Miminaga được Murakumo truyền dạy, làm cung tên hoàng kim chớp sáng năm lần để mũi tên tách thành năm nhánh tiêu diệt năm mục tiêu cùng lúc (Chương 113). |
 
 ---
 
@@ -331,6 +334,7 @@
 | 睨み屋 (ゲイザー) | **Gazer-kun** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 được Mamono-kun nuôi dưới tầng hầm Kappa House và vừa sổng chuồng (Chương 104). |
 | イビルアイ | **Ma Nhãn** | Chủng loài ma vật | Chủng loài ma vật dạng nhãn cầu; Gazer-kun được cho là một phân loài chưa được ghi nhận của chủng này (Chương 105). |
 | フェニックス | **phượng hoàng** | Chủng loài ma vật | Loài ma vật điển hình có hình dáng khác nhau giữa con đực và con cái; dịch là phượng hoàng thay vì giữ nguyên Phoenix (Chương 105). |
+| 異形頭 | **Đầu Dị Hình** | Chủng tộc dị hình | Chủng loại người biến dị không có phần đầu từ cổ trở lên như Ma Kiếm Pháp Sư, thay vào đó là chuôi kiếm nhô ra từ mặt cắt cổ, vẫn hô hấp, nhìn, nghe và hút máu thịt qua ma kiếm (Chương 113). |
 
 ---
 
@@ -389,6 +393,7 @@
 | アイルランド連合 / アイルランド連合国 | **Liên hiệp Ireland** | Quốc gia / Liên minh | Liên minh giữa Bắc Ireland thuộc Anh và Ireland trên đảo Ireland sau khi lục địa nước Anh bị tàn phá. |
 | 花梨新聞 (花梨かりん新聞) | **Báo Karin** | Báo chí / Tổ chức | Tờ báo do Hoa Phù Thủy làm CEO; ít tin và chậm nhưng kiểm chứng kỹ, được ưa chuộng nhờ tránh tin giật gân (Chương 109). |
 | 超越者連盟 | **Liên minh Người siêu việt** | Tổ chức quốc tế | Tổ chức quốc tế cấp chứng nhận Hollow Silver, thu 20% nguyên liệu ma vật hạng Giáp do Người siêu việt hạ gục để đổi lấy hỗ trợ xuyên quốc gia (Chương 109). |
+| 小林一刀流 | **Phái Kobayashi Ittou-ryuu** | Trường phái kiếm thuật | Trường phái kiếm thuật lấy bộ pháp và phương pháp hít thở phát huy ma kiếm làm nền tảng, xuất phát từ Shizuoka và phổ biến khắp vùng Kanto; tập luyện với kiếm thường cũng giúp điều hòa ma lực (Chương 113). |
 
 ---
 

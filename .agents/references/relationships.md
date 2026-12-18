@@ -149,3 +149,5 @@
 | Mokutan | Gazer-kun | **mình** | **cậu** | Lần đầu gặp mặt tại nhà Kenshi; Mokutan trò chuyện thân thiện ngang hàng kiểu trẻ nhỏ, Gazer-kun chỉ đáp bằng tiếng kêu (Chương 110) |
 | Mamono-kun | Mokutan | **tôi** | **Mokutan-san** | Lịch sự, vui vẻ chiều theo chơi đấu kiếm giả cùng Mokutan trong buổi thí nghiệm tại Okutama (Chương 111). |
 | Mokutan | Mamono-kun | **em** | **Mamono-kun** | Hồn nhiên kiểu trẻ nhỏ, gọi thẳng tên và chơi đấu kiếm giả với Mamono-kun (Chương 111). |
+| Kobayashi Kento | Kousagi Miminaga | **em** | **chị** | Gọi chị (お姉さん) lễ phép, cảm kích và rung động sau khi được cứu trên đảo Sado (Chương 113). |
+| Kousagi Miminaga | Kobayashi Kento | **chị** | **nhóc** | Gọi là nhóc khi nguyên tác dùng 少年 và gọi em khi nguyên tác dùng 君; thái độ chín chắn, điềm tĩnh, ân cần che chở (Chương 113). |

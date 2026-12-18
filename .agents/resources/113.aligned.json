@@ -1,0 +1,614 @@
+{
+  "chapter": "113",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    },
+    {
+      "title": "🗣️ QUY CHUẨN PHIÊN ÂM TƯỢNG THANH, TIẾNG THỞ & BIỂU CẢM (Mục 6.2 style-guide.md)",
+      "rules": [
+        "Ưu tiên chuyển tiếng thở, tiếng cười, từ tượng thanh hoặc biểu cảm sang dạng phiên âm tự nhiên thay vì dịch cứng sang tiếng Việt thô/nặng (như 'Hộc, hộc', 'Hà hà') hoặc câu giải thích khô khan.",
+        "Ví dụ chuẩn: `はぁっ、はぁっ` / `はぁ、はぁ` → `Hah, hah...`; `はぁ…` / `ハァ` → `Haa...`; `はは` / `あはは` → `Haha` / `Ahaha`; `くくッ` → `Kukuh...`; `ふふん` → `Fufun...`; `おや / あら` → `Ara`.",
+        "Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên: `チッ` → `Chậc` (không dịch 'chậc một tiếng')."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "113　僕のことを「少年」と呼ぶウサ耳お姉さん",
+      "vi_text": "# Chương 113: Chị gái tai thỏ gọi tôi là \"nhóc\""
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "小林こばやし剣斗けんとは、小林一刀流三代目師範小林こばやし一心斎いっしんさいの愛息子である。\n\n二人は開拓隊として佐渡島に渡り、現在絶体絶命の危機にあった。\n\n小林一刀流はグレムリン災害黎明期に興った剣術流派の中でも特に洗練された流派である。一子相伝の秘技が多いが、道場のお膝元・静岡を中心に関東圏に広まっている。\n\n開祖である小林寛太かんたは北辰一刀流の流れを汲む剣術家であり、魔剣の魔法使いと義理の兄弟関係にあった。\n\n魔剣の魔法使いは「荒川の魔法使い」とも呼ばれている。",
+      "vi_text": "Kobayashi Kento là cậu con trai cưng của Kobayashi Isshinsai, võ sư trưởng đời thứ ba của phái Kobayashi Ittou-ryuu. (Note: Phái nhất kiếm Kobayashi)\n\nCả hai đã theo đội khai phá sang đảo Sado và hiện đang rơi vào tình thế hiểm nghèo.\n\nPhái Kobayashi Ittou-ryuu là một trường phái kiếm thuật đặc biệt hoàn thiện trong số các trường phái ra đời vào buổi đầu của Thảm họa Gremlin. Dù có nhiều bí kỹ chỉ truyền cho một người kế thừa, trường phái này vẫn lan rộng ra khắp vùng Kanto, lấy trung tâm là Shizuoka, nơi đặt võ đường gốc.\n\nNgười sáng lập Kobayashi Kanta là một kiếm sĩ kế thừa kiếm thuật từ phái Hokushin Ittou-ryuu, đồng thời có quan hệ anh vợ em rể với Ma Kiếm Pháp Sư.\n\nMa Kiếm Pháp Sư còn được gọi là \"Pháp sư vùng Arakawa\"."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "彼は地元静岡から東京へ出張した折にグレムリン災害に巻き込まれ、魔法使いとして覚醒した。交通機関が麻痺し、未曾有の大混乱に巻き込まれ、地元に戻るに戻れず。結局、帰還を果たしたのは悪名高い入間クーデターが終息した後になってからだった。\n\n魔剣の魔法使いは変異によって容姿が激変しており、故郷の家族に受け入れられるまでに紆余曲折があったが、最終的な家族仲は大変良いものであったと伝えられている。\n\n魔剣の魔法使いは変異によって魔剣を獲得していた。\n\n異形化した超越者が尻尾や触手、翼などを獲得するように、魔剣の魔法使いは魔剣を得たのだ。\n\n魔剣の魔法使いは基本的には普通の人間と同じ姿をしている。ただし、首から上が存在しない。首の断面から頭部の代わりに剣の柄がとび出していて、戦闘時は首から魔剣を抜刀する。「異形頭」とも呼ばれる、特異な種族である。",
+      "vi_text": "Khi từ quê nhà Shizuoka lên Tokyo công tác, ông bị cuốn vào Thảm họa Gremlin rồi thức tỉnh thành pháp sư. Hệ thống giao thông tê liệt cùng cơn đại hỗn loạn chưa từng có khiến ông muốn quay về quê cũng không về được. Cuối cùng, phải đến khi cuộc đảo chính Iruma khét tiếng chấm dứt, ông mới trở về được quê nhà.\n\nDo ngoại hình thay đổi hoàn toàn vì biến dị, Ma Kiếm Pháp Sư phải trải qua nhiều trắc trở mới được gia đình ở quê nhà đón nhận, nhưng nghe nói về sau tình cảm gia đình ông lại rất hòa thuận.\n\nMa Kiếm Pháp Sư có được thanh ma kiếm nhờ sự biến dị.\n\nGiống như những người siêu việt bị biến đổi hình dạng mọc thêm đuôi, xúc tu hay đôi cánh, Ma Kiếm Pháp Sư đã có được thanh ma kiếm.\n\nVề cơ bản, Ma Kiếm Pháp Sư có dáng vẻ giống người bình thường. Chỉ có điều, từ cổ trở lên không hề tồn tại. Từ mặt cắt phần cổ, thay cho cái đầu lại là chuôi kiếm nhô ra, và khi chiến đấu ông rút thanh ma kiếm từ cổ mình. Đây là một chủng tộc đặc biệt còn được gọi là \"Đầu Dị Hình\"."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "口が無いのに呼吸できるし、目が無いのに見える。耳が無いのに聞こえる。摩訶不思議な生態の魔剣の魔法使いは、もちろん食事を必要とした。その食事法は、魔剣を通して血肉を啜る事だった。\n\n「剣の魔法使い」ではなく「魔剣の魔法使い」と呼ばれる由縁がそこにある。\n\n魔剣は生きている。\n\n血に飢え、所有者を蝕む。\n\nそして呪いの如き枷の対価であるかのように、所有者に力を与える。",
+      "vi_text": "Không có miệng vẫn thở được, không có mắt vẫn nhìn thấy, và không có tai vẫn nghe được. Ma Kiếm Pháp Sư với đặc điểm sinh học vô cùng kỳ lạ này, tất nhiên, vẫn cần ăn uống. Cách ăn của ông là hút lấy máu thịt thông qua thanh ma kiếm.\n\nĐó là lý do ông được gọi là \"Ma Kiếm Pháp Sư\" chứ không phải \"Kiếm Pháp Sư\".\n\nThanh ma kiếm có sự sống.\n\nNó khát máu và ăn mòn người sở hữu.\n\nRồi như để bù lại cho xiềng xích tựa lời nguyền đó, nó ban cho chủ nhân sức mạnh."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "魔剣は刃渡り100cmを超える肉厚の両刃大剣であり、長らく材質不明とされてきた魔法金属の常軌を逸した切れ味は、刃先に留まった蝿がひとりでに両断された逸話をもつほど。\n\n適切な歩法と体捌きによって繰り出される斬撃は空を飛び、魔法を切断し、一太刀で敵を八つ裂きにする。\n\n魔剣を振るえば振るうほど、所有者は身体的に研ぎ澄まされていく。感覚が鋭敏になり、体は頑健になり、身体能力が増強される。\n\n敵にとっては巌いわおのように重く、使い手にとっては羽のように軽い、正真正銘の魔法剣だ。\n\n剣の適切な振り方さえ知っていれば、誰でも性能を引き出せるのも魅力的だろう。超越者でも、魔人でも、一般人でも、誰でも扱う事ができる。事実、吸血の魔法使いは入間クーデターの際にこの魔剣を使い獅子奮迅の働きをした記録がある。",
+      "vi_text": "Thanh ma kiếm là một cây đại kiếm hai lưỡi dày dặn có phần lưỡi dài hơn 100cm. Thứ kim loại ma pháp suốt thời gian dài không rõ chất liệu ấy sở hữu độ sắc bén vượt xa lẽ thường, đến mức từng có giai thoại kể rằng một con ruồi đậu lên lưỡi kiếm đã tự đứt làm đôi.\n\nNhững nhát chém tung ra bằng bộ pháp và thân pháp chuẩn xác có thể bay qua không trung, cắt đứt cả ma pháp và chỉ một nhát là chém nát kẻ địch.\n\nCàng vung ma kiếm nhiều, thể chất của người sở hữu lại càng được tôi luyện sắc bén hơn. Giác quan trở nên nhạy bén, cơ thể rắn rỏi hơn và năng lực thể chất cũng được tăng cường.\n\nVới kẻ địch thì nặng tựa đá tảng, còn với người sử dụng lại nhẹ tựa lông hồng, một thanh ma pháp kiếm đích thực.\n\nChỉ cần biết cách vung kiếm phù hợp thì ai cũng có thể phát huy uy lực của nó, đó cũng là điểm hấp dẫn lớn. Dù là người siêu việt, ma nhân hay người bình thường, bất kỳ ai cũng dùng được. Thực tế, có ghi chép cho thấy Hấp Huyết Pháp Sư đã sử dụng thanh ma kiếm này trong cuộc đảo chính Iruma và chiến đấu vô cùng dũng mãnh."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "一方で魔剣の反動は相応に重い。\n\n魔剣の餓えは徐々に所有者に馴染んでいき、血肉を求め獲物を斬りたくて仕方なくなる。\n\n魔剣は所有者の肉体を研ぎ澄ますが、代償として魔力を奪い、最後には塵へと変える。\n\n魔剣は所有者に絶大な力を与える代わりに、気を狂わせ最後には世界から消し去る魔性の剣なのである。\n\n魔剣の魔法使いは、己から抜刀した剣を自分で振るう限り、デメリット無しで扱える。だが、魔剣が真価を発揮するのは他者に振るわれる時である。",
+      "vi_text": "Mặt khác, cái giá phải trả từ ma kiếm cũng nặng nề tương xứng.\n\nCơn đói của thanh kiếm dần thấm vào người sở hữu, khiến họ thèm khát máu thịt và chỉ muốn chém giết con mồi đến không kìm lại được.\n\nMa kiếm tôi luyện cơ thể người sở hữu, nhưng đổi lại nó hút cạn ma lực và cuối cùng biến họ thành tro bụi.\n\nĐó là thanh kiếm ma quái ban cho chủ nhân sức mạnh to lớn, nhưng đổi lại sẽ khiến họ phát điên rồi cuối cùng xóa sổ họ khỏi thế giới.\n\nChỉ cần tự mình vung thanh kiếm rút ra từ bản thân, Ma Kiếm Pháp Sư có thể sử dụng mà không chịu tác dụng phụ nào. Thế nhưng, ma kiếm chỉ phát huy hết giá trị thực sự khi được người khác sử dụng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "ゆえに魔剣の魔法使いは静岡に帰省してから十数年の間相応しい使い手を探し、そして、当時焼津市自警団のリーダーであった小林寛太かんたに出会った。\n\n小林寛太は魔力成形不全体質だった。\n\n豊富な魔力を持ってはいるが、その魔力を魔法の形にする事ができない。\n\nつまり魔法が使えない。\n\nその魔法黎明期において致命的な欠陥体質こそが、魔剣の担い手となる資質だった。",
+      "vi_text": "Vì thế, sau khi trở về quê hương Shizuoka, Ma Kiếm Pháp Sư đã mất hơn mười năm tìm kiếm một người sử dụng xứng đáng, để rồi gặp được Kobayashi Kanta, khi đó đang là đội trưởng đội tự vệ thành phố Yaizu.\n\nKobayashi Kanta mang thể chất khiếm khuyết trong việc định hình ma lực.\n\nÔng sở hữu lượng ma lực dồi dào, nhưng lại không thể chuyển hóa lượng ma lực đó thành hình thái ma pháp.\n\nNói cách khác, ông không dùng được ma pháp.\n\nChính thể chất khiếm khuyết chí mạng trong buổi đầu kỷ nguyên ma pháp ấy lại là tố chất để trở thành người cầm ma kiếm."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "異常な性質の魔力は、魔剣による魔力の吸い上げや惨殺衝動を完全に無効化した。\n\n魔剣が使い手の心身を喰らおうとしても、体質ゆえに全く効かない。\n\nそれでいて、魔剣の恩恵は十全に受けられる。\n\n禍を転じて福と為す、とは小林寛太のためにあるような言葉だった。魔法が使えないという生来の疾患は、同時に魔剣のデメリットを無視し、メリットだけを享受できる特異体質として機能した。\n\n小林寛太は魔剣の魔法使いの相棒となり、友となった。",
+      "vi_text": "Lượng ma lực có tính chất bất thường đó đã vô hiệu hóa hoàn toàn việc ma kiếm hút ma lực cũng như cơn thôi thúc chém giết tàn bạo.\n\nDù ma kiếm có định ăn mòn tâm trí và thể xác người dùng, thể chất ấy cũng khiến nó hoàn toàn vô hiệu.\n\ntrong khi đó, ông vẫn tiếp nhận đầy đủ mọi lợi ích từ thanh ma kiếm.\n\nCâu nói trong họa có phúc dường như sinh ra để dành riêng cho Kobayashi Kanta. Khiếm khuyết bẩm sinh khiến ông không dùng được ma pháp đồng thời lại vận hành như một thể chất đặc biệt, giúp bỏ qua mặt hại của ma kiếm và chỉ hưởng mặt lợi từ nó.\n\nKobayashi Kanta trở thành cộng sự, rồi trở thành bạn của Ma Kiếm Pháp Sư."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "魔剣の魔法使いの妹と小林寛太が結婚すると、義理の兄弟となった。\n\n魔剣の魔法使いが死去した後は、小林寛太の体質を受け継ぐ一族が魔剣の担い手となった。\n\n小林一刀流の始まりである。\n\n小林一刀流は魔剣の真価を引き出す特別な歩法や呼吸法を根幹としているため、魔剣を持って初めて真の力が引き出される。\n\nしかし普通の剣にも応用が利く。魔剣特有の歩法や呼吸法を使いつつ通常の剣を振るっても、剣撃は空を飛ばないし、分裂しないし、魔法も裂けない。",
+      "vi_text": "Đến khi Kobayashi Kanta kết hôn với em gái của Ma Kiếm Pháp Sư, hai người trở thành anh vợ và em rể.\n\nSau khi Ma Kiếm Pháp Sư qua đời, dòng tộc kế thừa thể chất của Kobayashi Kanta tiếp tục trở thành những người sử dụng thanh ma kiếm.\n\nĐó là khởi đầu của phái Kobayashi Ittou-ryuu.\n\nVì phái Kobayashi Ittou-ryuu lấy những bộ pháp và phương pháp hít thở đặc biệt nhằm phát huy giá trị thực sự của ma kiếm làm nền tảng, sức mạnh thật sự của trường phái này chỉ được khơi dậy khi cầm trên tay thanh ma kiếm.\n\nTuy nhiên, môn kiếm thuật này vẫn ứng dụng được cho kiếm thường. Dù có áp dụng bộ pháp và phương pháp hít thở đặc trưng của ma kiếm để vung một thanh kiếm bình thường, đường kiếm cũng không thể bay trên không, không thể phân tách và cũng không chém đứt được ma pháp."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "だが一方で、その特異な歩法と呼吸法は魔法的な健康体操になった。小林一刀流を修めた剣士は、魔法を使う時に調子が良いのだ。魔力欠乏時の無重力感や眩暈が軽減される他、魔力コントロールができる者が視ると魔力が淀みなく流麗に流れるのが分かる。\n\n魔力の流れが綺麗になったからといって、何がどうなるわけでも無い。お箸の持ち方が綺麗、という程度のもので、綺麗だと感じる以外に何も無い。\n\nそれでも、小林一刀流は鍛錬によって一般人でも魔法的な洗練を得る事ができる稀有な流派として、静岡を中心に広く普及した。\n\n特に道場本会館がある静岡市では中学校の体育授業に組み込まれている事もあり、手習い程度の習得者を含めるならば人口の90％以上が小林一刀流の使い手であると言える。\n\nそんな歴史と伝統ある小林一刀流の当代継承者、つまり一子相伝の魔剣の担い手は小林こばやし一心斎いっしんさい。",
+      "vi_text": "Thế nhưng mặt khác, bộ pháp và phương pháp hít thở kỳ lạ đó lại trở thành một bài thể dục dưỡng sinh mang tính ma pháp. Kiếm sĩ theo học phái Kobayashi Ittou-ryuu khi dùng ma pháp sẽ đạt thể trạng rất tốt. Ngoài việc giảm nhẹ cảm giác lâng lâng và hoa mắt khi thiếu hụt ma lực, người có khả năng kiểm soát ma lực nhìn vào còn thấy dòng ma lực luân chuyển thông suốt và mượt mà.\n\nDù dòng chảy ma lực có trở nên đẹp mắt đi nữa thì cũng không tạo ra khác biệt cụ thể nào. Chuyện đó cũng chỉ giống như cách cầm đũa đẹp, ngoài cảm giác nhìn thấy đẹp ra thì không có tác dụng gì khác.\n\nDù vậy, phái Kobayashi Ittou-ryuu vẫn phổ biến rộng rãi, lấy Shizuoka làm trung tâm, như một trường phái hiếm hoi khiến ngay cả người thường cũng có thể rèn luyện để đạt được độ tinh thông về mặt ma pháp.\n\nĐặc biệt tại thành phố Shizuoka, nơi đặt hội quán võ đường chính, môn phái này còn được đưa vào tiết thể dục ở trường trung học cơ sở, nên nếu tính cả những người chỉ học sơ qua thì có thể nói hơn 90% dân số đều là người tập phái Kobayashi Ittou-ryuu.\n\nNgười kế thừa hiện tại của phái Kobayashi Ittou-ryuu giàu lịch sử và truyền thống ấy, tức người nắm giữ thanh ma kiếm chỉ truyền cho một người mỗi thế hệ, là Kobayashi Isshinsai."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "歳は四十で、先代が加齢を理由に引退を決めた事により魔剣を継承してから五年になる。\n\n一心斎いっしんさいは剣士としての腕前は初代や二代目と比べ一段劣るものの、経営手腕に優れていた。魔術師としての腕前が重視される風潮が強い東京に道場を出し、魔力が少なく魔術師として身を立てるのが難しい人々をターゲット層に門下生を増やした。\n\n一心斎は小林一刀流に誇りを持っている。己が剣客として超一流になれないからこそ、門下生を増やして裾野を広げ、超一流の剣士を生む下地を作ろうとしているのだ。\n\nもちろん、魔法的な健康体操として暇な老人やご婦人が齧る程度に嗜むのも歓迎である。何も剣聖だけが小林一刀流ではない。剣術を通して心技体魔の四本柱を鍛えれば、誰でも小林一刀流足りえる。\n\n東京は流行の発信地である。東京で流行したものは、全国に広がる。",
+      "vi_text": "Ông năm nay bốn mươi tuổi, đã kế thừa thanh ma kiếm được năm năm kể từ khi người tiền nhiệm quyết định nghỉ hưu vì tuổi cao.\n\nTuy tay kiếm của Isshinsai có phần thua kém so với đời đầu và đời thứ hai, nhưng ông lại có tài kinh doanh vượt trội. Ông mở võ đường tại Tokyo, nơi có xu hướng rất coi trọng thực lực của ma thuật sư, rồi nhắm vào nhóm người có ít ma lực, khó lập nghiệp bằng con đường ma thuật sư để thu hút thêm môn sinh.\n\nIsshinsai rất tự hào về phái Kobayashi Ittou-ryuu. Chính vì bản thân không thể vươn tới hàng kiếm sĩ siêu đẳng, ông càng muốn tăng số lượng môn sinh, mở rộng nền tảng nhằm tạo dựng cơ sở sản sinh ra những kiếm sĩ hàng đầu.\n\nTất nhiên, ông cũng hoan nghênh cả những người lớn tuổi hay các quýbà rảnh rỗi tập qua loa đôi chút như một bài thể dục dưỡng sinh mang tính ma pháp. Không phải chỉ bậc kiếm thánh mới đại diện cho phái Kobayashi Ittou-ryuu. Chỉ cần thông qua kiếm thuật để rèn luyện bốn trụ cột Tâm, Kỹ, Thể, Ma thì ai cũng đều xứng là người của phái Kobayashi Ittou-ryuu.\n\nTokyo là nơi khởi phát các xu hướng. Thứ gì thịnh hành ở Tokyo đều sẽ lan rộng ra cả nước."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "ゆえに一心斎は地元静岡をたびたび離れては、東京道場で熱心に指南を行った。\n\n開拓隊への参加の話が持ち上がったのは、そんな道場指南の途中での事だった。\n\n防衛省勤めの門下生の一人が、佐渡島開拓隊募集のチラシを持ってきたのである。\n\nグレムリン災害によって人類が生存圏を縮小して久しい。自然に還ったかつての生存圏の奪還は状況を見ながら順次進められている。\n\nこの生存圏奪還を行う開拓隊は、名誉と利権の塊だった。",
+      "vi_text": "Chính vì vậy, Isshinsai thường xuyên rời quê nhà Shizuoka để nhiệt tình giảng dạy tại võ đường Tokyo.\n\nChuyện tham gia đội khai phá được nhắc tới chính là trong một buổi hướng dẫn tại võ đường như thế.\n\nMột môn sinh đang làm việc tại Bộ Quốc phòng đã mang tới tờ rơi tuyển mộ thành viên cho đội khai phá đảo Sado.\n\nĐã từ lâu, loài người bị thu hẹp vùng sinh tồn do Thảm họa Gremlin. Việc giành lại những vùng sinh tồn cũ đã bị tự nhiên nuốt chửng vẫn đang được tiến hành từng bước tùy theo tình hình.\n\nĐội khai phá thực hiện nhiệm vụ giành lại vùng sinh tồn này là nơi hội tụ đầy danh vọng và quyền lợi."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "アルラウネ族と山上家などが開拓隊によく人を出し活躍する事で有名だ。彼ら彼女らは開拓を行ったその足でそのまま土地に根付き、全国の開拓地で名士として名を馳せている。\n\n佐渡島開拓隊募集のチラシを見た一心斎はこれだ！　と膝を打った。\n\n開拓作業では必ず魔物との戦いが起こる。そこで活躍し、小林一刀流ここにありと世に知らしめる事ができれば、門下生集めは捗り、一門の名誉も増す。佐渡島に道場を開く事だってできるだろう。\n\n一心斎は早速高弟を連れて防衛省の門を叩いた。\n\n一心斎の長年の売り込みの甲斐あってか、防衛省の中でも小林一刀流の魔剣使いの名はそれなりに知られていて、高弟達を含めて開拓隊に歓迎された。",
+      "vi_text": "Tộc Alraune và nhà Yamagami nổi tiếng là những thế lực thường cử người tham gia đội khai phá và hoạt động rất nổi bật. Ngay sau khi khai phá xong, họ lập tức bám rễ tại vùng đất đó và gây dựng tên tuổi như những nhân vật danh tiếng khắp các khu vực khai phá trên toàn quốc.\n\nNhìn thấy tờ rơi tuyển mộ đội khai phá đảo Sado, Isshinsai liền vỗ đùi reo lên: \"chính là nó\".\n\nTrong quá trình khai phá, chiến đấu với ma vật là điều chắc chắn xảy ra. Nếu lập được chiến công ở đó và giúp mọi người biết tới danh tiếng của phái Kobayashi Ittou-ryuu, việc chiêu mộ môn sinh sẽ thuận lợi hơn, thanh danh của cả phái cũng tăng lên. Thậm chí còn có thể mở luôn một võ đường trên đảo Sado nữa.\n\nIsshinsai lập tức dẫn theo các học trò nòng cốt tìm tới gõ cửa Bộ Quốc phòng.\n\nCó lẽ nhờ công sức quảng bá suốt nhiều năm của Isshinsai, cái tên kiếm sĩ dùng ma kiếm của phái Kobayashi Ittou-ryuu cũng khá có tiếng trong Bộ Quốc phòng, nên cả ông lẫn các học trò nòng cốt đều được đội khai phá chào đón."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "佐渡島への第一次遠征は、問題無く終わった。\n\n超越者は不参加だったが、魔人が一名参加し、大魔法スクロールや魔石杖、マモノバサミの貸与もあった。\n\n島のヌシだった甲２類魔物を魔人と魔術師隊が相手取っている間に、一心斎は単独で甲３類魔物を一体、乙１類魔物を十体以上撃破。乙２類や乙３類を含めれば切り伏せた魔物の数は百を超える。\n\n高弟達も丙類魔物を中心に島の隅々を丁寧に掃除し、派手な活躍は無いながらも防衛省の監査役をおおいに感心させた。\n\n佐渡島の魔物を一掃した遠征隊は仮設宿営地を建て、数名を残し一度本土に戻る。",
+      "vi_text": "Cuộc viễn chinh lần thứ nhất tới đảo Sado kết thúc suôn sẻ.\n\nTuy không có người siêu việt nào tham gia, nhưng có một ma nhân góp mặt, đồng thời đội còn được cho mượn cuộn phép đại ma pháp, trượng ma thạch và bẫy ma thú.\n\nTrong lúc ma nhân cùng đội ma thuật sư cầm chân con ma vật hạng Giáp 2 thống trị hòn đảo, Isshinsai một mình hạ gục một ma vật hạng Giáp 3 và hơn mười ma vật hạng Ất 1. Nếu tính cả hạng Ất 2 và hạng Ất 3 thì số ma vật bị ông chém hạ vượt quá một trăm.\n\nCác học trò nòng cốt cũng càn quét kỹ lưỡng từng ngóc ngách trên đảo với mục tiêu chính là ma vật hạng Bính; tuy không lập chiến công rầm rộ nhưng lại khiến thanh tra của Bộ Quốc phòng hết sức ấn tượng.\n\nSau khi quét hết ma vật trên đảo Sado, đội viễn chinh dựng trại đóng quân tạm thời, để lại vài người rồi trở về đất liền."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "そして、定住希望者を連れ、第二次遠征で再び島に渡った。\n\n一心斎も十二歳になる愛息子である小林剣斗を連れていった。未開地とはいえ魔物は一掃された事であるし、社会学習として見聞を広めるために必要な事だと考えたのだ。\n\nそして。\n\n第二次遠征隊は、十二歳の少年剣士と兎耳の魔人の二人を残し全滅した。\n\n全滅の原因は魔物の見逃しだった。",
+      "vi_text": "Sau đó, họ dẫn theo những người có nguyện vọng định cư quay lại đảo trong cuộc viễn chinh lần thứ hai.\n\nIsshinsai cũng dẫn theo cậu con trai cưng mười hai tuổi là Kobayashi Kento. Ông nghĩ tuy vẫn là vùng đất chưa khai phá, nhưng ma vật đều đã bị tiêu diệt, đưa con đi để mở mang tầm mắt như một buổi học xã hội thực tế cũng là điều cần thiết.\n\nVà rồi.\n\nĐội viễn chinh lần thứ hai bị tiêu diệt toàn bộ, chỉ còn lại hai người là cậu kiếm sĩ thiếu niên mười hai tuổi và ma nhân tai thỏ.\n\nNguyên nhân toàn đội bị tiêu diệt là do đã bỏ sót ma vật."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "佐渡島は金鉱山で有名だ。島は坑道だらけ。近代以降に掘られた坑道は比較的整備されているため、内部に魔物がいないかのチェックがしっかり行われたのだが、何しろ佐渡金山は歴史が古い。\n\n江戸時代に掘られた坑道は入口が崩落したり草木で隠れてしまったりしているし、地図も残っていない。佐渡島全ての坑道の内部を確認するのは到底不可能だった。\n\nそれでも主だった坑道の確認が行われたのだが、不十分だった。\n\n真夜中に古い坑道の中から溢れ出してきたモグラ型甲類魔物の群れによって、開拓隊は全滅の憂き目に遭った。歩哨が警鐘を鳴らし、一心斎を筆頭とした戦闘者が束になってかかっても、群れに圧し潰されてしまった。\n\n戦闘部隊だけなら撤退の判断ができた。しかし、第二次遠征には非戦闘員が多くいた。非戦闘員を見捨てて撤退できなかったせいで、もろとも死に果てたのだ。",
+      "vi_text": "Đảo Sado nổi tiếng với mỏ vàng. Khắp đảo chằng chịt đường hầm. Những đường hầm được đào từ thời hiện đại trở đi tương đối quy củ, nên việc kiểm tra xem bên trong có ma vật hay không đã được làm rất kỹ, nhưng dù sao mỏ vàng Sado cũng có lịch sử quá lâu đời.\n\nCác đường hầm đào từ thời Edo thì hoặc bị sập cửa hầm, hoặc bị cây cỏ che khuất, bản đồ cũng không còn lưu lại. Kiểm tra bên trong toàn bộ các đường hầm trên đảo Sado là việc hoàn toàn bất khả thi.\n\nDù vậy họ vẫn tiến hành rà soát những đường hầm chính, nhưng thế vẫn chưa đủ.\n\nGiữa nửa đêm, bầy ma vật hạng Giáp dạng chuột chũi từ trong các đường hầm cổ ùa ra, khiến đội khai phá rơi vào kết cục bị tiêu diệt toàn bộ. Dù lính gác đã kịp đánh chuông báo động và toàn bộ lực lượng chiến đấu đứng đầu là Isshinsai cùng xông lên hợp lực chống trả, tất cả vẫn bị bầy ma vật áp đảo đè bẹp.\n\nNếu chỉ có đội chiến đấu thì họ đã có thể quyết định rút lui. Thế nhưng, trong chuyến viễn chinh lần thứ hai lại có rất nhiều người không có khả năng chiến đấu. Chính vì không thể bỏ mặc họ để tháo chạy nên tất cả mới cùng bỏ mạng."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "宿営地から離れた山中の古い坑道の中で、小林剣斗は父の亡骸を前に呆然としていた。それを魔人子兎ミミナガが痛ましそうに見守っている。入口から差し込む月明かりに照らされた死体は青白く、見間違えようもない死を突きつけてくる。\n\n子兎ミミナガは若い長身痩躯の女性にフワフワした兎耳が生えた姿の魔人だ。三十歳前後に見えるが、実年齢は八十歳を超える。両親ともに超越者である子兎ミミナガは、父の遺伝子が強く出て長命だった。\n\n「……少年、そう気を落とすなよ。御父上の事は残念だったけど」\n\n「僕が足を引っ張らなければ。お父さんと一緒に戦えるぐらい強かったら……！」\n\n剣斗が拳で地面を叩き、涙を零して悔やむ。まだ声変わりすらしていない幼い少年の悔恨に、子兎ミミナガはあえて冷たく返した。",
+      "vi_text": "Bên trong một đường hầm cổ trên núi cách xa khu trại, Kobayashi Kento đang sững sờ trước thi thể cha mình. Ma nhân Kousagi Miminaga dõi theo cậu với vẻ xót xa. Ánh trăng rọi vào từ cửa hầm chiếu lên thi thể tái nhợt, phơi bày cái chết rõ ràng không thể nhầm lẫn.\n\nKousagi Miminaga là một ma nhân mang dáng vẻ của một phụ nữ trẻ cao gầy có đôi tai thỏ mềm mại mọc trên đầu. Trông cô chỉ khoảng ba mươi tuổi, nhưng tuổi thật đã hơn tám mươi. Có cả cha lẫn mẹ đều là người siêu việt, Kousagi Miminaga thừa hưởng mạnh mẽ gen di truyền của cha nên sống rất thọ.\n\n\"...Nhóc à, đừng quá đau buồn. Chuyện của cha em đúng là rất đáng tiếc, nhưng...\"\n\n\"Giá như em không vướng chân mọi người. Giá như em đủ mạnh để chiến đấu cùng cha...!\"\n\nKento nện nắm tay xuống đất, rơi nước mắt trong nỗi ân hận. Trước sự day dứt của cậu thiếu niên nhỏ tuổi thậm chí còn chưa vỡ giọng, Kousagi Miminaga cố tình đáp lại bằng giọng lạnh nhạt."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "「そしたら、少年も一緒に死体になっていただろうね。あの群れの数を見ただろう？　生き残っただけで幸運さ。君は子供だ。戦えていたら、なんて考えるな」\n\n「お姉さんには分からないよ。お父さんは僕を庇って死んだんだ！」\n\n「そうだね、少年の辛さは私には分からない。でも忘れないで欲しいんだけど、御父上の亡骸を背負ってここまで連れて来たのは私だからね」\n\n「…………。ありがとう」\n\n「どういたしまして」",
+      "vi_text": "\"Nếu thế thì nhóc cũng đã thành xác chết chung với họ rồi đấy. Em thấy số lượng của chúng rồi đúng không? Sống sót được đến giờ đã là may mắn rồi. Em vẫn còn là trẻ con. Đừng nghĩ đến chuyện giá như mình chiến đấu được làm gì.\"\n\n\"Chị thì biết gì chứ! Cha đã chết vì che chở cho em đấy!\"\n\n\"Đúng vậy, chị không hiểu được nỗi đau của em đâu. Nhưng chị mong em đừng quên, người cõng thi hài cha em tới tận đây là chị đấy.\"\n\n\"...... Cảm ơn chị.\"\n\n\"Không có gì.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "血が出るほど強く唇を噛み、しかし剣斗は礼を言った。子兎ミミナガは微笑んだ。ここで礼が言える子に躾けた一心斎は、さぞ良い父親だったに違いない。そんな親を失った子の衝撃と悲しみは想像に余る。\n\n「第一次遠征で幽霊グレムリンを手に入れられたのは僥倖だった。御遺体を本土に連れ帰れば蘇生できるさ」\n\n「……えっ？」\n\n「え？」\n\n子兎ミミナガの慰めに、剣斗はキョトンとした。",
+      "vi_text": "Cắn chặt môi đến mức bật máu, ấy vậy mà Kento vẫn nói lời cảm ơn. Kousagi Miminaga mỉm cười. Dạy dỗ được một đứa trẻ biết nói lời cảm ơn ngay cả trong hoàn cảnh này, Isshinsai chắc chắn là một người cha rất tuyệt vời. Cú sốc và nỗi đau của đứa con vừa mất đi người cha như thế thật khó mà tưởng tượng được.\n\n\"Thu được Gremlin hồn ma trong chuyến viễn chinh lần thứ nhất đúng là vận may lớn. Chỉ cần đưa thi hài về đất liền là có thể hồi sinh được mà.\"\n\n\"...Hả?\"\n\n\"Hả?\"\n\nTrước lời an ủi của Kousagi Miminaga, Kento ngẩn người. (Note: Ờ, quên, có ma pháp để spam hồi sinh mà, m khóc lóc cái đéo gì. :)))"
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "剣斗が驚いた事に子兎ミミナガは驚き、数拍置いて思い違いに気付く。\n\n少年は凄惨な死を目の当たりにして落ち込んでいるのだとばかり思っていたが、生き返らないと勘違いしていたようだ。\n\n「蘇生魔法を知らないのかい？　青の魔女が発見したというニュースをやっていただろう。本土に戻れば開拓隊所有の幽霊グレムリンがある。これぐらいの損壊度合いなら充分蘇生できるよ」\n\n「じゃあ……お父さんは、生き返る？」\n\n「ああ」",
+      "vi_text": "Thấy Kento ngạc nhiên như vậy, Kousagi Miminaga cũng bất ngờ theo, rồi vài nhịp sau mới nhận ra sự hiểu lầm.\n\nCô vẫn tưởng cậu bé suy sụp vì chứng kiến cái chết thảm khốc, hóa ra cậu lại hiểu nhầm rằng cha mình không thể sống lại được nữa.\n\n\"Em không biết đến ma pháp hồi sinh à? Trên tin tức có đưa chuyện Lam Phù Thủy phát hiện ra rồi mà. Trên đất liền có Gremlin hồn ma thuộc sở hữu của đội khai phá. Với mức độ tổn thương như thế này thì dư sức hồi sinh được.\"\n\n\"Vậy thì... cha em, sẽ sống lại sao?\"\n\n\"Ừ.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "剣斗はホーッと息を吐き、父の分厚い胸板に額を置いた。\n\n子兎ミミナガは苦笑した。十二歳の少年にしては年齢に不相応なぐらい落ち着いていると思ってはいたが、知識の方は年相応だったらしい。\n\n「少年。君はもう少し新聞を読んだ方がいいね」\n\n「新聞ぐらい読んでるよっ！」\n\n「どうせ一番最後のページの四コマ漫画だけだろう？」\n\n剣斗が図星を突かれギクリとすると、子兎ミミナガは快活に笑った。",
+      "vi_text": "Kento thở phào một hơi dài rồi tựa trán lên vòm ngực dày của cha.\n\nKousagi Miminaga cười gượng. Cô từng nghĩ so với một cậu bé mười hai tuổi thì cậu bình tĩnh đến mức không hợp với lứa tuổi, nhưng xem ra về mặt kiến thức thì vẫn đúng với tuổi thật.\n\n\"Nhóc này. Em nên đọc báo nhiều hơn một chút đấy.\"\n\n\"Báo thì em cũng có đọc mà!\"\n\n\"Chắc chỉ đọc mỗi truyện tranh bốn khung ở trang cuối cùng chứ gì?\"\n\nThấy Kento bị nói trúng tim đen nên giật mình, Kousagi Miminaga bật cười sảng khoái."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "開拓隊の全滅は全く笑い事では無い。だが、笑う余裕が出て来たのは間違いなく吉兆だった。\n\n「さあさあ少年。泣き止んだら、」\n\n「泣いてないっ！」\n\n「……心の整理がついたら、これからの話をしよう」\n\n剣斗は袖で乱暴に目元を拭い、真っ赤な目で頷いた。",
+      "vi_text": "Chuyện cả đội khai phá bị tiêu diệt hoàn toàn không phải chuyện đáng cười chút nào. Thế nhưng, việc có lại tâm trạng để cười chắc chắn là một tín hiệu tốt.\n\n\"Thôi nào, nhóc. Nín khóc rồi thì,\"\n\n\"Em không có khóc!\"\n\n\"...Khi nào bình tâm lại được, chúng ta bàn chuyện tiếp theo nhé.\"\n\nKento lấy tay áo quệt mạnh khóe mắt, rồi gật đầu với đôi mắt đỏ hoe."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "二人でヒソヒソと、主に子兎ミミナガが主導する形で状況を整理したが、旗色は悪かった。\n\n宿営地から200mは距離をとっているが、鱗に覆われた成人男性サイズの巨大モグラたちはまだそこにいた。火の手が上がったログハウスが灯りとなり、様子がよく見える。\n\n襲撃時は津波のように思えたモグラの群れだったが、決死の迎撃は無駄ではなかった。\n\n十数体の巨大モグラの死体が転がっていたし、生きているが血を流し痙攣している個体もいる。\n\n元気なのは五体。その五体が、せっせと死体を集め、宿営地の中心にバランス良く高々と積み上げていた。",
+      "vi_text": "Hai người thì thầm phân tích tình hình, chủ yếu do Kousagi Miminaga dẫn dắt, nhưng tình thế rất bất lợi.\n\nDù đã giữ khoảng cách tới 200m tính từ khu trại, đám chuột chũi khổng lồ to như người đàn ông trưởng thành và phủ đầy vảy vẫn còn ở ngoài kia. Nhờ ánh lửa từ căn nhà gỗ đang bốc cháy soi sáng, hai người có thể nhìn thấy rõ tình hình bên ngoài.\n\nLúc bị tập kích, bầy chuột chũi trông đông như sóng thần, nhưng cuộc phản công liều chết vừa rồi không hề vô ích.\n\nHơn chục xác chuột chũi khổng lồ đang nằm la liệt, ngoài ra còn có vài con tuy vẫn sống nhưng đang chảy máu và co giật.\n\nSố con còn sung sức là năm con. Năm con đó đang cần mẫn gom xác lại, xếp chồng cao ngất một cách cân đối ngay chính giữa khu trại."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "明らかに知的な行動を見せている。しかし、使う魔法は口から吐き出す岩の砲弾だけだった。\n\n数が数だったため押し負けたが、一体一体では子兎ミミナガの魔法や一心斎の魔剣で比較的簡単に倒せていたため、甲３類と考えて良いだろう。\n\n氷槍魔法ドゥ・ヴァアラーを鱗で弾いていたから、生半可な攻撃では通じない。それが無傷の個体だけでも五体。厄介だった。\n\n「咄嗟の事とはいえ、ここに逃げ込んだのは悪手だったね。この坑道の外は開け過ぎている。出れば絶対に見つかってしまう」\n\n「僕は小林一刀流二段だよ。お姉さんと協力すれば突破できるんじゃないかな」",
+      "vi_text": "Chúng rõ ràng đang thể hiện hành vi có trí tuệ. Tuy nhiên, thứ ma pháp chúng sử dụng chỉ là những viên đạn đá phun ra từ miệng.\n\nVì số lượng quá đông nên đội mới bị áp đảo, chứ xét từng con một thì ma pháp của Kousagi Miminaga hay thanh ma kiếm của Isshinsai đều có thể hạ gục chúng tương đối dễ dàng. Vì thế có thể coi chúng là ma vật hạng Giáp 3.\n\nLớp vảy của chúng có thể đánh bật được ma pháp Thương băng (Du Vaara), nên những đòn tấn công nửa vời sẽ không có tác dụng. Vậy mà chỉ riêng những con không bị thương đã có năm con. Đúng là rắc rối.\n\n\"Tuy lúc đó chỉ kịp phản ứng theo bản năng, nhưng chạy trốn vào đây đúng là nước đi dở rồi. Bên ngoài cửa hầm này quá trống trải. Chỉ cần bước ra là chắc chắn bị phát hiện.\"\n\n\"Em đạt nhị đẳng của phái Kobayashi Ittou-ryuu rồi đấy. Nếu hợp sức với chị, chẳng phải chúng ta có thể phá được vòng vây à?\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "剣斗が魔剣を握り、頼もしい事を言う。しかしその瞳が不安に揺れている事を見て取った子兎ミミナガはやんわりと窘めた。\n\n「御父上ですら勝ち切れなかった相手だ。油断しない方がいい。\n\n手札を確認しよう。私はそれなりに魔力を残している。1800Ｋぐらいはあるかな。あのモグラどもが一体ずつ棒立ちでいてくれれば、三体は殺せる。杖を壊されたのが痛すぎるな。\n\n一応、帰還魔法で本土に戻って応援を呼べる。でも応援を連れてくるまでの間、少年だけで耐える事になる。危険過ぎる。\n\n私はこんなところだけど……その魔剣に何か状況を打開する秘密パワーがあったりしないのかい？　それ、啜命鉄ライフアイアン製だろう」",
+      "vi_text": "Kento nắm chặt thanh ma kiếm, nói những lời đầy tự tin. Thế nhưng, Kousagi Miminaga nhận ra ánh mắt cậu đang dao động vì bất an nên nhẹ nhàng nhắc nhở.\n\n\"Ngay cả cha em còn không thắng được chúng đâu. Không nên chủ quan.\n\nHãy kiểm tra lại bài tẩy trong tay nào. Chị vẫn còn giữ được kha khá ma lực, chắc khoảng tầm 1800K. Nếu đám chuột chũi kia chịu đứng im thì chị giết được ba con. Tiếc là cây trượng của chị đã bị phá hủy mất rồi...\n\nThực ra chị vẫn có thể dùng ma pháp trở về để quay lại đất liền gọi chi viện. Nhưng trong lúc chờ chị đưa quân tiếp viện tới, một mình nhóc phải tự cầm cự ở đây. Chuyện đó quá nguy hiểm.\n\nTình hình của chị chỉ có thế thôi... còn thanh ma kiếm kia có sức mạnh bí mật nào giúp xoay chuyển cục diện không đấy? Nó làm bằng Life Iron phải không?\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "「え。分かるの？」\n\n「質感でね。実家のツテで啜命鉄ライフアイアンは見た事がある」\n\nかつては謎の塊であった神秘的魔剣だが、魔法学の発展と共に謎の輪郭が明らかになってきている。\n\n魔剣の素材である黒い金属は、近年発見された魔法金属、啜命鉄ライフアイアンであると目されている。啜命鉄ライフアイアンを剣の形に加工しても魔剣にはならないので、似通っている別素材か、特殊な加工が必要なのかどちらかであると考えられている。\n\n魔剣所有者に起こる身体強化も、先月の学術誌に掲載された論文によって説明できる。恐らくは魔剣の内部に魔法螺旋があるのだ。",
+      "vi_text": "\"Ơ. Chị nhận ra được à?\"\n\n\"Nhìn chất liệu là biết mà. Nhờ mối quen biết của gia đình nên chị từng thấy qua Life Iron rồi.\"\n\nThanh ma kiếm huyền bí trước kia từng là một khối bí ẩn, nhưng cùng với sự phát triển của ma pháp học, bức màn bí mật quanh nó đang dần sáng tỏ.\n\nThứ kim loại màu đen tạo nên ma kiếm được cho là Life Iron, một loại kim loại ma pháp mới được phát hiện trong những năm gần đây. Tuy nhiên, dù gia công Life Iron thành hình dạng thanh kiếm thì cũng không thể tạo ra ma kiếm, nên người ta cho rằng hoặc đây là một chất liệu khác có đặc tính gần giống, hoặc phải có phương pháp gia công đặc biệt nào đó.\n\nHiện tượng cường hóa thể chất xảy ra ở người sở hữu ma kiếm cũng có thể giải thích thông qua bài luận văn đăng trên tạp chí học thuật tháng trước. Rất có thể bên trong thanh ma kiếm có tồn tại cấu trúc xoắn ốc ma pháp."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "地脈に深く接続できるか、あるいは魔剣そのものが疑似的な小地脈となっているのか。\n\nどちらにせよ魔法螺旋と地脈に関係する機能によるものである事は間違いない。\n\n魔法金属製の魔剣の秘奥に期待した子兎ミミナガだったが、剣斗は首を横に振った。\n\n「あいつらを一気に倒せる技は無いと思う。お父さんなら知ってるかも知れないけど、僕はまだ三つしか技を使えないし……」\n\n「その歳で三つも使えるなら上出来だよ。二人で一緒になって走り抜けて……いや、御父上の死体を置いてはいけないな。あのモグラ、死体を集めるようだから。かといって担いで逃げ切るのは厳しい。んー」",
+      "vi_text": "Không biết nó có khả năng kết nối sâu với địa mạch, hay chính bản thân thanh ma kiếm là một tiểu địa mạch mô phỏng.\n\nDù là trường hợp nào thì cũng chắc chắn bắt nguồn từ cơ chế liên quan đến cấu trúc xoắn ốc ma pháp và địa mạch.\n\nKousagi Miminaga từng kỳ vọng vào bí mật ẩn giấu của thanh ma kiếm làm từ kim loại ma pháp, nhưng Kento lại lắc đầu.\n\n\"Em nghĩ không có chiêu nào hạ gục hết bọn chúng cùng lúc đâu. Có thể cha biết, nhưng em mới chỉ dùng được ba chiêu thôi...\"\n\n\"Ở tuổi này mà dùng được ba chiêu là rất giỏi rồi. Hay cả hai cùng chạy xuyên qua... không được, không thể bỏ lại thi thể cha em được. Đám chuột chũi kia hình như có thói quen thu gom xác chết. Nhưng nếu vác theo thi thể mà chạy thoát thân thì lại quá chật vật. Ừm...\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "「そうだ！　この坑道の奥ってさ、どこか別のところに通じてないかな」\n\n「確かに。調べる価値はあるね」\n\n二人は小さな魔法火の灯りを頼りに坑道の奥を探索したが、五十歩もいかないうちに行き止まりになり引き返した。\n\n坑道の一番奥で息を潜め、モグラがどこか他のところへ行くのを待つ、という案も出たが、モグラは廃坑から溢れ出してきた魔物だ。坑道の中は安全とは言えないし、行き止まりの奥にいるところを襲われたら逃げ道も無い。\n\n話せば話すほど、考えれば考えるほど全てが詰んでいるように思えてきて不安に駆られる剣斗の頭を、子兎ミミナガはくしゃりと撫でて胸を叩いた。",
+      "vi_text": "\"Phải rồi! Phía sâu bên trong đường hầm này liệu có thông đi đâu khác không nhỉ?\"\n\n\"Đúng là đáng để kiểm tra thử thật.\"\n\nHai người nương theo ánh sáng từ ngọn lửa ma pháp nhỏ đi thăm dò sâu vào trong đường hầm, nhưng chưa đi được năm mươi bước đã tới đường cụt nên đành quay lại.\n\nHọ cũng nghĩ đến phương án ẩn mình ở cuối đường hầm chờ bầy chuột chũi bỏ đi chỗ khác, nhưng chuột chũi lại là ma vật tràn ra từ chính những hầm mỏ bỏ hoang. Bên trong đường hầm không hề an toàn, và nếu bị tấn công khi đang kẹt ở đoạn cụt sâu bên trong thì cũng hết đường chạy.\n\nCàng bàn bạc, càng suy tính, Kento lại càng thấy như mọi thứ đều đã đi vào bế tắc và ngập trong nỗi bất an. Kousagi Miminaga liền xoa rối mái đầu cậu rồi vỗ ngực."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "vi_paragraph_start_lines": [
+        275,
+        277,
+        279,
+        281,
+        283
+      ],
+      "jp_text": "「お姉さんに任せなよ、少年。最悪でも君だけは無事にお家に返してあげるから。君はちょっと手伝ってくれるだけで大丈夫だ」\n\nそう言ってウインクする子兎ミミナガの横顔は頼もしかったが、それ以上になんだかとても綺麗で、剣斗はドキドキした。クラスで一番可愛い女の子と隣の席になった時より、もっと大きなドキドキだった。\n\n「……じゃあ、僕はお姉さんを家に帰してあげる」\n\n「ははっ！　私が少年を帰して、少年が私を帰す。完璧な計画だねえ？」\n\nなぜだかカッコつけたくなった剣斗が大口を叩くと、子兎ミミナガは愉快そうに笑った。",
+      "vi_text": "\"Nhóc, cứ giao cho chị. Trong tình huống xấu nhất thì chị vẫn sẽ đưa được mình em về nhà an toàn. Em chỉ cần giúp chị một tay chút xíu là ổn thôi.\"\n\nGương mặt nhìn nghiêng của Kousagi Miminaga khi nháy mắt nói câu ấy vừa đáng tin cậy, lại vừa đẹp đến lạ lùng khiến tim Kento đập thình thịch. Nhịp tim đập còn mạnh hơn cả hồi cậu được xếp ngồi cạnh cô bạn xinh nhất lớp.\n\n\"...Vậy thì, em sẽ đưa chị về nhà.\"\n\n\"Haha! Chị đưa nhóc về, rồi nhóc lại đưa chị về. Kế hoạch hoàn hảo đấy nhỉ?\"\n\nKhông hiểu sao Kento bỗng muốn làm ra vẻ oai phong một chút nên nói mạnh miệng như vậy, khiến Kousagi Miminaga bật cười thích thú."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "剣斗も釣られて笑ったが、足元に横たわる父の亡骸を見ると笑みも萎んで消えた。\n\n少年とお姉さんは打ち解けたが、だからといって状況が好転したわけでもない。\n\n二人が改めて外の様子を窺うと、モグラたちは積み上げた死体の塔を中心に、円を描くように奇怪な踊りを踊っていた。人の死体もモグラの死体も一緒くたに混ぜ建てられた死体の塔は、まるで悍ましいトーテムポールのようだ。\n\n吐き気を堪えながらそれを見ていた剣斗だが、しばらく踊ったモグラたちが死体の塔にとりついて牙を剥きだし喰らい始めたのを見て悲鳴を上げてしまった。\n\n遊びで人を殺す魔物は非常に少ない。大抵の殺しは縄張りの維持か食肉目的だ。",
+      "vi_text": "Kento cũng cười theo, nhưng vừa nhìn thấy thi hài cha đang nằm dưới chân, nụ cười trên môi cậu liền vụt tắt.\n\nCậu thiếu niên và người chị gái đã trở nên thân thiết hơn, nhưng điều đó không làm tình hình khá lên chút nào.\n\nKhi hai người nhìn ra bên ngoài thêm lần nữa, đám chuột chũi đang nhảy một điệu múa kỳ quái thành vòng tròn quanh ngọn tháp xác chết vừa chất đống. Ngọn tháp dựng lên từ cả xác người lẫn xác chuột chũi trộn lẫn vào nhau trông y như một cột vật tổ rùng rợn.\n\nKento vừa nén cơn buồn nôn vừa dõi theo cảnh tượng đó, nhưng khi thấy đám chuột chũi nhảy múa một lát rồi bu lấy ngọn tháp xác chết, nhe nanh ngấu nghiến, cậu đã không kìm được mà hét lên.\n\nSố ma vật giết người để mua vui cực kỳ ít. Phần lớn các vụ giết chóc đều nhằm bảo vệ lãnh thổ hoặc để kiếm ăn."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 303,
+      "vi_paragraph_start_lines": [
+        295,
+        297,
+        299,
+        301,
+        303
+      ],
+      "jp_text": "子兎ミミナガの失策だった。\n\n剣斗がとても落ち着いた様子だったから、たった十二歳の少年にショッキングで悍ましい光景を見続けさせてしまったのだ。\n\n悲鳴は離れたモグラたちに届いてしまった。巨大モグラたちの目の無い顔が一斉に二人が隠れる坑道へ向く。そして、間髪入れずに驚くべき正確さで一斉に岩砲弾を放ってきた。\n\n坑道は一直線。逃げ道は無い――――\n\n死が過ぎった子兎ミミナガの前に、ハッと我に返った剣斗が飛び出した。",
+      "vi_text": "Đó là sơ suất của Kousagi Miminaga.\n\nVì thấy Kento có vẻ quá điềm tĩnh nên cô đã lỡ để một cậu bé mới mười hai tuổi tiếp tục nhìn cảnh tượng gây sốc và ghê rợn kia.\n\nTiếng hét đã vang tới tai đám chuột chũi ở đằng xa. Những gương mặt không mắt của đám chuột chũi khổng lồ đồng loạt quay về phía đường hầm nơi hai người đang ẩn nấp. Và ngay lập tức, chúng đồng loạt phóng ra những viên đạn đá với độ chính xác đáng kinh ngạc.\n\nĐường hầm chạy thẳng một mạch. Không có lối thoát......\n\nNgay khi ý nghĩ cái chết thoáng qua đầu Kousagi Miminaga, Kento bừng tỉnh và lao vọt lên chắn trước mặt cô."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 305,
+      "vi_end_line": 313,
+      "vi_paragraph_start_lines": [
+        305,
+        307,
+        309,
+        311,
+        313
+      ],
+      "jp_text": "「魔塵剣ッ！」\n\n剣斗は異常に低い居合の姿勢を取り、黒い軌跡を残す強烈な斬撃を放った。そのたった一太刀は渦を巻いて膨れ上がり、五発の岩砲弾を粉微塵に斬り散らした。\n\n魔剣技は範囲攻撃もあるため、味方を巻き込むのを避けるために警告も兼ねて技名を叫ぶのが慣例となっている。子兎ミミナガは小林一刀流門下ではないから、技名を聞いても分からないだろう。だが、四歳の誕生日に初めて剣を握ってから体に染みつかせてきた技の癖は変えられない。\n\n生き残りに気付いたモグラたちは、口から岩砲弾を吐きながら坑道へ駆けて来る。\n\n小型戦車が突撃してきているかのようだ。",
+      "vi_text": "\"Ma Phong Kiếm!\"\n\nKento hạ người thấp đến bất thường, vào thế rút kiếm, rồi tung ra một đường chém mãnh liệt để lại vệt quỹ đạo đen kịt. Nhát kiếm duy nhất đó cuộn xoáy rồi phình to, chém nát vụn cả năm viên đạn đá.\n\nVì các kĩ thuật ma kiếm cũng bao gồm các đòn đánh diện rộng, nên việc hô to tên chiêu nhằm cảnh báo tránh đánh nhầm vào đồng đội đã trở thành thông lệ. Kousagi Miminaga không phải người của phái Kobayashi Ittou-ryuu nên dù có nghe tên chiêu cũng không hiểu được. Thế nhưng, thói quen tung chiêu đã ngấm vào cơ thể từ lần đầu cầm kiếm vào sinh nhật bốn tuổi thì cậu không thể bỏ được.\n\nPhát hiện vẫn còn người sống sót, đám chuột chũi vừa phun đạn đá từ miệng vừa lao thẳng về phía đường hầm.\n\nCảnh tượng như thể từng chiếc xe tăng cỡ nhỏ đang lao tới."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 315,
+      "vi_end_line": 323,
+      "vi_paragraph_start_lines": [
+        315,
+        317,
+        319,
+        321,
+        323
+      ],
+      "jp_text": "必死に魔剣技を繰り出し続ける剣斗だが、防戦するのが精一杯で、背後に庇った子兎ミミナガの無事を確かめる余裕も無い。迫りくる五体の巨大モグラに、剣斗は冷や汗を流した。\n\n魔塵剣ではモグラの鱗を裂けない。\n\n父がモグラを斬り殺した魔剣技を、まだ剣斗は覚えていなかった。\n\nそれでも、小林一刀流次期継承者として、剣斗は一歩も引かなかった。\n\n足が震える。心が竦む。",
+      "vi_text": "Kento liều mạng tung hết đòn ma kiếm này đến đòn ma kiếm khác, nhưng cũng chỉ đủ sức chống đỡ, không còn thời gian để ngoái lại xem Kousagi Miminaga đang được che chắn phía sau có an toàn hay không. Trước năm con chuột chũi khổng lồ đang áp sát tới, Kento toát mồ hôi lạnh.\n\nMa Phong Kiếm không chém qua được lớp vảy của đám chuột chũi.\n\nChiêu ma kiếm mà cha cậu dùng để chém chết chuột chũi thì Kento vẫn chưa học được.\n\nDù vậy, với tư cách người kế thừa đời tiếp theo của phái Kobayashi Ittou-ryuu, Kento không lùi lấy một bước.\n\nĐôi chân run rẩy. Tinh thần chùn bước."
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 325,
+      "vi_end_line": 333,
+      "vi_paragraph_start_lines": [
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "jp_text": "それでも、剣斗は技を繰り出すのを止めなかった。止めずに済んでいた。弛まぬ鍛錬と、背後に護っている人がいるお陰だった。\n\nその背後から、深い溜息と、落ち着いた声がした。\n\n「少年。今から見る魔法は全部秘密だ。約束できるかな？」\n\n「秘密！？　分かった、けど、魔法で殺せるのは三体までって、あいつら五体いる……！」\n\n「私は大狼オキャクと兎イツワラの子。でも、狩人ムラクモの弟子でもあるんだよ」",
+      "vi_text": "Thế nhưng, Kento vẫn không ngừng tung chiêu. Cậu vẫn có thể tiếp tục mà không dừng lại. Tất cả là nhờ sự khổ luyện không ngừng nghỉ, và nhờ phía sau lưng còn có người cậu đang che chở.\n\nTừ phía sau lưng cậu, một tiếng thở dài thật sâu cùng giọng nói điềm tĩnh vang lên.\n\n\"Nhóc này. Toàn bộ ma pháp em sắp thấy đều là bí mật đấy. Hứa giữ kín giúp chị được không?\"\n\n\"Bí mật á!? Em hiểu rồi, nhưng chị nói ma pháp chỉ giết được tối đa ba con mà, bọn chúng có tới năm con đấy...!\"\n\n\"Chị là con gái của Okyaku và Usagi Itsuwara. Nhưng chị cũng là học trò của Thợ săn Murakumo nữa đấy.\" (Note: Ơ dm anh lốp? Lâu rồi mới thấy tên anh)"
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 335,
+      "vi_end_line": 343,
+      "vi_paragraph_start_lines": [
+        335,
+        337,
+        339,
+        341,
+        343
+      ],
+      "jp_text": "子兎ミミナガは一歩前に出て、剣斗の隣に立った。\n\n涎を垂らし、不快な鳴き声を上げながら迫る魔物たちに向け、虚空に弓を構え矢をつがえる姿勢を取った。\n\n誰にも見せてはいけない、と言われた魔法だけれど。\n\n師匠もこの状況なら許してくれると願いたい。\n\n「狩り×××にはキキ三つレトェあれば良いウェス・ァィヤ。武器とガルガ、心構えと×ヲ×、妻の見送りだロロ・ラァ」",
+      "vi_text": "Kousagi Miminaga bước lên một bước, đứng ngang hàng bên cạnh Kento.\n\nHướng về phía đám ma vật đang nhỏ dãi và phát ra những tiếng kêu khó chịu lao tới, cô vào tư thế giương cung lắp tên giữa khoảng không.\n\nDù từng được dặn rằng không được phép cho bất kỳ ai nhìn thấy ma pháp này.\n\nCô chỉ mong rằng nếu ở vào tình cảnh này thì thầy cũng sẽ tha thứ cho mình.\n\n\"Để đi săn (××× Kiki), chỉ cần ba thứ (Retoe) là đủ (Uesu Aiya). Vũ khí (Garuga), quyết tâm (×o×), và lời tiễn đưa của người vợ (Roro Raa).\""
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 345,
+      "vi_end_line": 353,
+      "vi_paragraph_start_lines": [
+        345,
+        347,
+        349,
+        351,
+        353
+      ],
+      "jp_text": "魔力は十分とは言えない。発動に必要な最低量の魔力を注ぎ込み、虚空に柔らかな燐光を帯びる黄金の弓矢を形成する。\n\n「少年もタルクェァいずれミマミ一矢でワォン事足りる××××ようにミグ・なるさネーオ」\n\n続く詠唱で黄金の弓矢を五回明滅させる。\n\n三つ目の、今まで一度も使った事のない魔法の詠唱も、子兎ミミナガは躊躇わなかった。\n\n「狩るか×××・狩られるかボラ・××××」",
+      "vi_text": "Lượng ma lực không thể gọi là dư dả. Cô rót vào lượng ma lực tối thiểu cần thiết để phát động, tạo nên cây cung và mũi tên bằng vàng ròng ánh lên thứ lân quang dịu nhẹ giữa khoảng không.\n\n\"Rồi sẽ có ngày (Mimami), cậu bé à (Tarukwea), cũng sẽ đến lúc (Migu) cậu chỉ cần một mũi tên (Waon) là đủ (××××) mà thôi (Ne-o).\"\n\nBằng câu niệm tiếp theo, cô khiến cây cung và mũi tên vàng chớp sáng năm lần.\n\nNgay cả với câu niệm thứ ba, một ma pháp mà từ trước tới nay cô chưa từng dùng lần nào, Kousagi Miminaga cũng không hề do dự.\n\n\"Đi săn (×××) hay bị săn (Bora ××××).\""
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 355,
+      "vi_end_line": 363,
+      "vi_paragraph_start_lines": [
+        355,
+        357,
+        359,
+        361,
+        363
+      ],
+      "jp_text": "威力の爆発的向上と引き換えに、標的を外した場合、矢が自分を貫くようになった。\n\n子兎ミミナガは師ほど眼が良いわけでも、狙いが鋭いわけでもない。\n\nだが二射目を撃てない以上、ここで確実に決めるしかない。\n\n矢を限界まで引き絞った子兎ミミナガは、祈りを込め、心を鎮めそっと指を離した。\n\n放たれた黄金の矢は一瞬で彼我の距離をゼロにした。着弾寸前に獲物へ五指を広げるように分裂した必殺の矢は、驚き急ブレーキをかけようとした五体の巨大モグラを爆発四散せしめた。",
+      "vi_text": "Đổi lại sự gia tăng uy lực mang tính bùng nổ, nếu bắn trượt mục tiêu, mũi tên sẽ quay lại xuyên thủng chính người bắn.\n\nKousagi Miminaga không có đôi mắt tinh tường như thầy, cũng không sở hữu đường ngắm sắc bén bằng ông.\n\nNhưng một khi đã không thể bắn phát thứ hai, cô buộc phải dứt điểm chắc chắn ngay tại đây.\n\nKéo căng dây cung đến mức tối đa, Kousagi Miminaga gửi gắm lời cầu nguyện, lắng dịu tâm trí rồi khẽ buông ngón tay.\n\nMũi tên vàng vừa rời dây đã thu ngắn khoảng cách giữa hai bên về không chỉ trong chớp mắt. Sát khoảnh khắc chạm mục tiêu, mũi tên tất sát tách ra như năm ngón tay xòe rộng về phía con mồi, khiến năm con chuột chũi khổng lồ đang giật mình định phanh gấp nổ tung tan xác."
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 365,
+      "vi_end_line": 373,
+      "vi_paragraph_start_lines": [
+        365,
+        367,
+        369,
+        371,
+        373
+      ],
+      "jp_text": "満月の夜、雲一つない夜空に盛大な血の雨が降る。\n\nほんの十歩先で起きた殺戮に、剣斗は唖然とした。\n\n意識も目も奪われてもなお残身を怠らないのは一端の剣客と言えるが、完全に心ここにあらずだ。\n\n「お、お姉さん……？　これっ、これは？　何？　こんな魔法見た事ない……！」\n\n「近所のおじさんに習った魔法だよ。この魔法はなんなんだろうね？」",
+      "vi_text": "Dưới bầu trời đêm trăng tròn không một gợn mây, một cơn mưa máu dữ dội tuôn rơi.\n\nTrước cảnh tàn sát xảy ra cách mình chỉ mười bước chân, Kento chết lặng.\n\nDù ý thức lẫn ánh mắt đều bị cuốn đi mà cậu vẫn không lơ là thế phòng bị, có thể nói đã ra dáng một kiếm sĩ, nhưng tâm trí thì hoàn toàn không còn ở đây nữa.\n\n\"Ch-Chị ơi...? Cái... cái này là gì thế? Là gì vậy? Em chưa từng thấy ma pháp nào như thế này bao giờ...!\"\n\n\"Ma pháp chị học từ một ông chú hàng xóm đấy. Rốt cuộc đây là loại ma pháp gì nhỉ?\""
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 375,
+      "vi_end_line": 383,
+      "vi_paragraph_start_lines": [
+        375,
+        377,
+        379,
+        381,
+        383
+      ],
+      "jp_text": "子兎ミミナガは無事全弾命中させられ、遅れてきた手の震えをポケットに突っ込んで隠しながら何でもない事であるかのように嘯いた。\n\n子供の頃、村雲おじさんに習った時は疑問に思わなかった。町一番の魔術師の秘密の魔法の伝授にワクワクして、無邪気にナイショの指切りげんまんをしたものだ。\n\nだが成長し、歳を重ねるにつれて習った魔法の異質さを理解できるようになった。\n\n常軌を逸した超射程。\n\n異常な威力。",
+      "vi_text": "Bắn trúng toàn bộ mục tiêu an toàn, Kousagi Miminaga đút bàn tay bắt đầu run lên muộn màng vào túi áo để giấu đi, rồi giả vờ thản nhiên như thể không có chuyện gì xảy ra.\n\nHồi còn nhỏ lúc được chú Murakumo dạy cho, cô đã không hề thắc mắc gì. Cô chỉ háo hức trước việc được người ma thuật sư giỏi nhất thị trấn truyền lại ma pháp bí mật, rồi ngây thơ ngoắc tay thề giữ kín chuyện này.\n\nThế nhưng khi lớn lên và ngày càng thêm tuổi, cô mới dần hiểu ra sự khác thường của thứ ma pháp mình từng học.\n\nTầm bắn siêu xa vượt ngoài lẽ thường.\n\nUy lực bất thường."
+    },
+    {
+      "block_id": 39,
+      "vi_start_line": 385,
+      "vi_end_line": 393,
+      "vi_paragraph_start_lines": [
+        385,
+        387,
+        389,
+        391,
+        393
+      ],
+      "jp_text": "完全不可知化の魔法すら併用できる。\n\n何もかもがおかしい。\n\nそもそも発音不可音を含んでいる時点で、彼は超越者か魔人だった。\n\nしかし、魔力を視た限りではどう考えても一般人だった。超越者が魔力を抑えていたとは考えられない。いくらなんでも魔力を隠すのが上手すぎる。\n\n結局、彼が何者だったのかは最後まで分からなかった。老いた体に鞭打って山の中に消えていったあの日から十年以上経つというのに、ひょっこり帰ってくるのではないかとたびたび思ってしまう。",
+      "vi_text": "Thậm chí còn có thể kết hợp sử dụng cùng ma pháp xóa bỏ hoàn toàn sự nhận biết.\n\nMọi thứ đều kỳ quặc không hợp lý chút nào.\n\nNgay từ việc câu chú có lẫn âm không thể phát âm đã chứng tỏ ông phải là người siêu việt hoặc ma nhân rồi.\n\nThế nhưng, xét theo lượng ma lực mà cô nhìn thấy thì nghĩ thế nào ông cũng chỉ là người bình thường. Cô không thể nghĩ rằng có người siêu việt nào lại kìm nén ma lực được như thế. Dù có giỏi đến đâu thì việc giấu kín ma lực đến mức đó cũng quá siêu phàm rồi.\n\nCuối cùng, đến tận sau này cô vẫn không biết được ông rốt cuộc là ai. Dù đã hơn mười năm trôi qua kể từ ngày ông gắng gượng tấm thân già nua khuất bóng vào sâu trong núi, cô vẫn thường nghĩ biết đâu ông lại bất chợt quay về."
+    },
+    {
+      "block_id": 40,
+      "vi_start_line": 395,
+      "vi_end_line": 405,
+      "vi_paragraph_start_lines": [
+        395,
+        397,
+        399,
+        401,
+        403,
+        405
+      ],
+      "jp_text": "しかし何にせよ、そんな彼に授けられた秘密の魔法のおかげで二人は助かったのだ。\n\n子兎ミミナガは剣斗の肩を軽く叩き、警戒態勢を解かせた。\n\n「とにかく。君が無事で良かったよ、少年」\n\nそう言って兎耳を揺らし微笑む子兎ミミナガの淡い月光に照らされた立ち姿と優しい声は、剣斗の脳に強烈に焼き付いた。\n\n自分の言動が地殻変動級のディープインパクトを少年に与えた事に、月夜の兎は気付かない。\n\nそして、性癖を完全破壊された魔剣士の少年と兎耳の狩人は、亡骸を交代で背負いながら本土との連絡船を係留してある波止場へ向かった。",
+      "vi_text": "Nhưng dù sao đi nữa, chính nhờ thứ ma pháp bí mật do một người như ông truyền lại mà cả hai mới thoát chết.\n\nKousagi Miminaga vỗ nhẹ lên vai Kento, ra hiệu cho cậu buông lỏng thế cảnh giác.\n\n\"Dù sao đi nữa. Em vẫn bình an vô sự là tốt rồi, nhóc.\"\n\nDáng đứng dưới ánh trăng mờ dịu và giọng nói dịu dàng của Kousagi Miminaga khi khẽ rung đôi tai thỏ rồi mỉm cười nói câu đó đã khắc sâu mãnh liệt vào tâm trí Kento.\n\nCô thỏ dưới đêm trăng không hề hay biết lời nói và hành động của mình vừa tạo nên một tác động sâu sắc tựa cơn địa chấn trong lòng cậu thiếu niên.\n\nVà rồi, cậu thiếu niên ma kiếm sĩ vừa bị phá hủy hoàn toàn gu sở thích cùng người thợ săn tai thỏ thay phiên nhau cõng thi hài, tiến bước về phía bến tàu nơi con thuyền liên lạc nối với đất liền đang neo đậu."
+    }
+  ]
+}

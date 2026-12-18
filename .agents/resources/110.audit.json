@@ -1,0 +1,208 @@
+{
+  "agent": "novel-editor",
+  "chapter": 110,
+  "aligned_sha256": "488c3be154684e43e8b6d9491dd732197b4eca88dc3cc7d5f9af5f1d7ff512e5",
+  "summary": "Bản dịch Chương 110 nhìn chung mượt mà, giữ đúng nhịp thoại và xưng hô đặc trưng của nhân vật, nhưng vẫn còn một số lỗi sai nghĩa cục bộ (đảo chiều so sánh, nhầm chủ thể/thực thể, dùng lóng mạng trong thoại) và vài điểm dịch bám cấu trúc Nhật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Bởi vậy hai người họ không bị tách khỏi nhau, mà còn được hưởng đặc cách cho phép hoạt động tương đối tự do.",
+      "proposed_text": "Bởi vậy cả hai không bị tách khỏi nhau, lại còn được đặc cách cho phép hoạt động tương đối tự do.",
+      "reason": "Gazer-kun là ma vật chứ không phải con người, nên gọi cặp Mamono-kun và Gazer-kun là 'hai người họ' là sai bản chất thực thể đối với 'お互いに'; sửa thành 'cả hai' và gọn hóa 'được hưởng đặc cách cho phép'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 2,
+      "line_approx": 17,
+      "current_text": "Dù vậy, nhìn cái cách em ấy lúc nào cũng đứng xen giữa tôi và Gazer-kun, đầu trượng Kyanos chĩa thẳng về phía nó không rời, tôi có cảm giác lẽ ra em ấy nghĩ lại thì mọi chuyện đã êm đẹp hơn. Cho Gazer-kun ấy.",
+      "proposed_text": "Dù vậy, nhìn cái cách em ấy lúc nào cũng đứng giữa tôi và Gazer-kun, đầu trượng Kyanos luôn chĩa về phía nó, tôi có cảm giác lẽ ra mình nghĩ lại thì đã hạnh phúc hơn rồi. Cho Gazer-kun ấy.",
+      "reason": "Câu trước Hiyori bảo Oori 'Anh nghĩ lại đi', nên '考え直した方' là chỉ Oori nghĩ lại chứ không phải 'em ấy'; đồng thời trả '幸せだった' về đúng nghĩa 'hạnh phúc hơn' để ăn khớp câu chốt 'Cho Gazer-kun ấy.' và bỏ chữ bồi 'không rời'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 21,
+      "current_text": "Khéo tay khéo chân thật đấy.",
+      "proposed_text": "Khéo thật đấy.",
+      "reason": "Gazer-kun là ma vật nhãn cầu có xúc tu thu nhỏ thân hình, không có tay chân; dùng quán ngữ 'khéo tay khéo chân' cho '器用なやつだ' là lệch bản chất thực thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 31,
+      "current_text": "\"Cậu không nói được à? Tớ là ma vật biết nói đấy. Tớ cũng đỉnh ghê lắm.\"",
+      "proposed_text": "\"Cậu không nói được à? Tớ là ma vật biết nói đấy. Tớ cũng giỏi ghê.\"",
+      "reason": "Thoại gốc của Mokutan ('私もすごい') rất ngắn gọn, ngây thơ; 'đỉnh ghê lắm' vừa dùng tiếng lóng ('đỉnh') vừa chồng hai từ nhấn ('ghê lắm'). Đưa về 'giỏi ghê' đồng nhất với mạch thoại tự nhiên của Mokutan.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 5,
+      "line_approx": 45,
+      "current_text": "Thấy không khí đã ấm lên, tôi dẫn Mamono-kun đang tủm tỉm vui vẻ đi tham quan nhà mình. Coi như đáp lễ việc anh ấy cho tôi xem Kappa House hôm trước.",
+      "proposed_text": "Thấy không khí đã ấm lên, tôi dẫn Mamono-kun đang vui vẻ thư thái đi tham quan nhà mình. Coi như đáp lễ việc anh ấy cho tôi xem Kappa House hôm trước.",
+      "reason": "'ほのぼのしている' chỉ tâm trạng thư thái, ấm áp, không phải cười 'tủm tỉm' (hơn nữa Mamono-kun đang đeo mặt nạ kappa kín mặt); bỏ từ láy tự bịa 'tủm tỉm'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 6,
+      "line_approx": 51,
+      "current_text": "\"Ồ. Là đồ trang trí Gremlin mang hình dáng ma vật sao. Đáng nể thật đấy.\"",
+      "proposed_text": "\"Ồ. Là đồ trang trí làm từ Gremlin ma vật sao. Đáng nể thật đấy.\"",
+      "reason": "'魔物のグレムリン・インテリア' là đồ trang trí làm từ Gremlin của ma vật (ngay sau đó giải thích được gọt từ Gremlin của Daidarabotchi), không phải 'mang hình dáng ma vật'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 57,
+      "current_text": "Thấy anh ấy phản ứng nhiệt tình như vậy, tôi cũng thấy phổng mũi. Đương nhiên rồi, đương nhiên rồi. Dù là tác phẩm từ 80 năm trước, vẻ đẹp của nghệ thuật vẫn vượt qua mọi giới hạn thời gian mà.",
+      "proposed_text": "Thấy anh ấy phản ứng nhiệt tình như vậy, tôi cũng thấy phổng mũi. Đương nhiên rồi, đương nhiên rồi. Dù là tác phẩm từ 80 năm trước, vẻ đẹp của nghệ thuật vẫn vượt qua thời gian mà.",
+      "reason": "Gốc JP chỉ có '時を超える' (vượt qua thời gian); bỏ cụm bồi 'mọi giới hạn'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 8,
+      "line_approx": 91,
+      "current_text": "Thấy Hiyori đang cảnh giác sục sôi chiến ý, Mamono-kun vội vàng đứng ra giảng hòa.",
+      "proposed_text": "Thấy Hiyori đang ngờ vực dâng cao chiến ý, Mamono-kun vội vàng lên tiếng xoa dịu.",
+      "reason": "Hạ 'sục sôi' về đúng mức độ '戦意を高める' (dâng cao chiến ý) và đổi 'giảng hòa' thành 'xoa dịu' vì đây chỉ có mình Hiyori cảnh giác chứ không phải hai bên xung đột ('とりなす').",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 9,
+      "line_approx": 97,
+      "current_text": "\"Xem ra cậu đã được công nhận là thợ tạc thần thánh chuyên làm búp bê người lớn rồi đấy.\"",
+      "proposed_text": "\"Xem ra cậu đã được nhìn nhận là thợ tạc búp bê người lớn cấp thần rồi đấy.\"",
+      "reason": "Đoạn vượt trần tỷ lệ (0.91); bỏ phần giải nghĩa đệm 'chuyên làm' và đổi 'công nhận' sang 'nhìn nhận' cho sát '認識された', chuyển '神造型師' thành 'thợ tạc ... cấp thần' gọn gàng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 10,
+      "line_approx": 117,
+      "current_text": "Sẵn tiện nên tôi mời Giáo sư vào xưởng luôn. Nhìn thấy con chồn tuyết ngậm gói quà chạy lon ton vào, Mamono-kun trợn tròn mắt, nhưng có vẻ anh ấy cũng nhanh chóng nhận ra danh tính thật của con bé. Anh ấy đứng bật dậy khỏi ghế rồi cúi chào thật lễ phép.",
+      "proposed_text": "Sẵn tiện, tôi mời Giáo sư vào xưởng luôn. Nhìn thấy con chồn tuyết ngậm gói quà chạy lon ton vào, Mamono-kun trợn tròn mắt, nhưng có vẻ anh ấy cũng nhanh chóng nhận ra danh tính thật của con bé. Anh ấy đứng dậy khỏi ghế rồi lễ phép cúi chào.",
+      "reason": "Gốc JP chỉ có '立ち上がり' (đứng dậy), chữ 'bật' ('đứng bật dậy') và 'thật' ('thật lễ phép') là từ đệm phóng đại không có trong gốc; rút bớt 'nên' sau 'Sẵn tiện'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 11,
+      "line_approx": 123,
+      "current_text": "Về phía Giáo sư, có lẽ con bé cũng đã biết tiếng Mamono-kun rồi, nên lúc lọt vào tầm mắt hình ảnh chiếc mặt nạ kappa chân thực đến rợn người kia, con bé chỉ khẽ giật mình một thoáng rồi lập tức lấy lại bình tĩnh. Con bé trèo lên bàn vẽ, cúi gập người đáp lễ.",
+      "proposed_text": "Về phía Giáo sư, có lẽ con bé cũng đã biết tiếng Mamono-kun rồi, nên ngay khoảnh khắc nhìn thấy chiếc mặt nạ kappa chân thực đến rợn người kia, con bé chỉ khẽ giật mình một thoáng rồi lập tức lấy lại bình tĩnh. Con bé trèo lên bàn vẽ, cúi gập người đáp lễ.",
+      "reason": "Cụm 'lúc lọt vào tầm mắt hình ảnh chiếc mặt nạ...' bám cấu trúc nhánh trái '視界に入れた瞬間' làm đảo trật tự động-tân gượng gạo; đổi sang 'ngay khoảnh khắc nhìn thấy...' cho thuận chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 135,
+      "current_text": "Ừm ừm ừm, ngon tuyệt. Tay nghề lên rồi đấy, Giáo sư! Không, nói tay nghề lên thì đúng hơn là chất lượng nguyên liệu đã tốt lên à? Có lẽ nên bất ngờ vì giữa thời đại hậu tận thế mà con bé lại làm được món bánh chất lượng cỡ này.",
+      "proposed_text": "Ừm ừm ừm, ngon tuyệt. Tay nghề lên rồi đấy, Giáo sư! Không, thay vì nói tay nghề lên thì đúng hơn là chất lượng nguyên liệu đã tốt lên à? Có lẽ nên bất ngờ vì giữa thời đại hậu tận thế mà con bé lại làm được món bánh chất lượng cỡ này.",
+      "reason": "Cấu trúc 'AというよりBのか？' nghĩa là 'thay vì A thì đúng hơn là B?'; viết 'nói tay nghề lên thì đúng hơn là chất lượng nguyên liệu đã tốt lên' làm đảo ngược chiều so sánh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 13,
+      "line_approx": 137,
+      "current_text": "Tôi chừa lại cho hai người đang mải trò chuyện mỗi người một chiếc bánh rồi thở phào một hơi.",
+      "proposed_text": "Tôi chừa lại cho hai người đang mải trò chuyện mỗi người một chiếc bánh rồi ngồi nghỉ một lát.",
+      "reason": "'一息つく' ở đây chỉ việc tạm nghỉ sau khi ăn xong bánh quy, không phải 'thở phào' mang sắc thái trút bỏ lo âu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 147,
+      "current_text": "\"Về cấu trúc xoắn ốc vàng thì kết quả đã đi theo hướng chứng minh một giả thuyết có sẵn đấy ạ. Chuyện kết nối tới lõi hành tinh thông qua một cơ cấu hay ma pháp nào đó từng được Giáo sư Sataish người Ấn Độ đề cập lần đầu tiên trong một bài luận văn từ 70 năm trước. Chính là cái gọi là 'Thuyết Chân Địa Hạch Sataish' đó anh. Thứ mà từ trước đến nay người ta mới chỉ dự đoán về sự tồn tại, lần này Oori-san đã chứng minh được nó trên thực tế rồi.\"",
+      "proposed_text": "\"Về cấu trúc xoắn ốc vàng thì kết quả lần này coi như đã chứng minh được một giả thuyết đấy ạ. Chuyện kết nối tới lõi hành tinh thông qua một cơ cấu hay ma pháp nào đó từng được Giáo sư Sataish người Ấn Độ đề cập lần đầu tiên trong một bài luận văn từ 70 năm trước. Chính là 'Thuyết Chân Địa Hạch Sataish' đấy ạ. Thứ mà từ trước đến nay người ta mới chỉ dự đoán về sự tồn tại, lần này Oori-san đã chứng minh được nó trên thực tế rồi.\"",
+      "reason": "Cụm 'cái gọi là' cho 'いわゆる' mang sắc thái hoài nghi không hợp giọng kính trọng của Giáo sư Kei khi nhắc học thuyết khoa học (và 'đó anh' lệch với giọng 'ạ' xuyên suốt lượt thoại); chỉnh 'đã đi theo hướng' về sát 'という形になりました'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 15,
+      "line_approx": 155,
+      "current_text": "Đây không phải chuyện mơ hồ đại khái như \"Trái Đất đã thành thế giới fantasy rồi thì chắc phải có địa mạch chứ nhỉ?\". Mà là một lập luận có cơ sở logic đặt nền móng trên khoa học.",
+      "proposed_text": "Đây không phải chuyện mơ hồ đại khái như \"Trái Đất đã thành thế giới fantasy rồi thì chắc phải có địa mạch chứ nhỉ?\". Đó là một lập luận có tính logic đặt nền móng trên khoa học.",
+      "reason": "Mở đầu câu độc lập bằng 'Mà là...' làm câu sau bị cụt chủ ngữ; đổi thành 'Đó là...' và rút 'cơ sở' thừa để sát '論理性のある話だ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 16,
+      "line_approx": 167,
+      "current_text": "Gremlin ăn điện để sinh trưởng. Vì chúng có thể xuyên qua vật chất và lan rộng trên phạm vi cực lớn, lẽ ra chúng cũng phải can thiệp vào quá trình phát điện và tạo từ trường đang diễn ra tận sâu trong lõi Trái Đất.",
+      "proposed_text": "Gremlin ăn điện để sinh trưởng. Vì chúng có thể xuyên qua vật chất và lan rộng trên phạm vi cực lớn, hẳn chúng cũng phải tác động vào quá trình phát điện và tạo từ trường đang diễn ra tận sâu trong lõi Trái Đất.",
+      "reason": "'噛んでいるはずだ' ở đây là suy luận tất yếu ('hẳn phải tác động vào'), dùng 'lẽ ra' làm lộ sớm kết quả phản thực tế trước khi sang Block 18 ('Đáng lẽ phải là như vậy. Thế nhưng...'); đổi 'can thiệp' sang 'tác động' sát bản chất hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 17,
+      "line_approx": 219,
+      "current_text": "Tức là trong lõi Trái Đất đã hình thành một con Gremlin siêu to khổng lồ.",
+      "proposed_text": "Tức là trong lõi Trái Đất đã hình thành một con Gremlin to đùng.",
+      "reason": "'siêu to khổng lồ' là tiếng lóng/meme mạng Việt Nam; đổi về 'to đùng' đồng nhất với cách dịch 'クソデカ' ở đoạn trên và đúng tầng khẩu ngữ tự nhiên của Oori.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 18,
+      "line_approx": 221,
+      "current_text": "Con Gremlin đó đang tạo ra nhiều vãi chưởng một loại kim loại ma pháp đặc biệt.",
+      "proposed_text": "Con Gremlin đó đang tạo ra cực kỳ nhiều kim loại ma pháp đặc biệt.",
+      "reason": "Trật tự 'tạo ra nhiều vãi chưởng một loại...' gãy ngữ pháp tiếng Việt và dùng tiếng lóng mạng thô ('vãi chưởng'); sửa khung trực diện và dùng 'cực kỳ nhiều'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 19,
+      "line_approx": 223,
+      "current_text": "Rồi thứ sinh ra từ kim loại ma pháp đó là trường lực, hay bản thân kim loại ma pháp đó luôn. Tóm lại đại khái thứ kiểu vậy chính là bản chất của địa mạch.",
+      "proposed_text": "Là trường lực do kim loại ma pháp đó sinh ra, hay chính bản thân kim loại ma pháp đó luôn. Tóm lại đại khái thứ kiểu vậy chính là bản chất của địa mạch.",
+      "reason": "Cách gom chủ ngữ 'thứ sinh ra từ kim loại ma pháp đó là...' khiến vế hai bị đọc thành kim loại ma pháp tự sinh ra chính nó; tách rõ hai lựa chọn song song theo đúng gốc JP.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 20,
+      "line_approx": 227,
+      "current_text": "\"Tóm tắt tuyệt vời đấy ạ. Nói thêm một chút thì theo Thuyết Chân Địa Hạch Sataish, kim loại ma pháp được tạo ra ở lõi Trái Đất phải mất ít nhất khoảng 50.000 năm mới đẩy được lên hoặc trào được ra bề mặt. Điều này cũng giải thích được chuyện chị Lam từng nói là 'địa mạch rất mỏng'. Địa mạch của Trái Đất chắc chắn vẫn chỉ như một đứa trẻ sơ sinh mới chào đời thôi. Yếu là đương nhiên, mỏng cũng là đương nhiên mà anh.\"",
+      "proposed_text": "\"Tóm tắt tuyệt vời đấy ạ. Nói thêm một chút thì theo Thuyết Chân Địa Hạch Sataish, kim loại ma pháp được tạo ra ở lõi Trái Đất phải mất ít nhất khoảng 50.000 năm mới được đẩy lên hoặc trào ra tới bề mặt. Điều này cũng giải thích được chuyện chị Lam từng nói là 'địa mạch rất mỏng'. Địa mạch của Trái Đất chắc chắn vẫn chỉ như một đứa trẻ sơ sinh thôi. Yếu là đương nhiên, mỏng cũng là đương nhiên mà anh.\"",
+      "reason": "'押し出される' là bị động ('được đẩy lên'), viết 'mới đẩy được lên' bị lệch chủ thể thành kim loại tự đẩy; đồng thời bỏ cụm lặp nghĩa 'mới chào đời' sau 'trẻ sơ sinh'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 21,
+      "line_approx": 235,
+      "current_text": "Có những loại ma pháp lấy tiền đề sử dụng kim loại ma pháp cũng dễ hiểu thôi.",
+      "proposed_text": "Có những loại ma pháp lấy việc sử dụng kim loại ma pháp làm tiền đề cũng dễ hiểu thôi.",
+      "reason": "Cụm 'lấy tiền đề sử dụng' thiếu cấu trúc tiếng Việt chuẩn ('lấy ... làm tiền đề') do bám '使用を前提とした'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 22,
+      "line_approx": 239,
+      "current_text": "Hành tinh đó đã đi hết chặng đường kéo dài hơn 50.000 năm mà Trái Đất sắp phải trải qua, nên việc sử dụng đủ loại kim loại ma pháp đã trở thành chuyện hiển nhiên.",
+      "proposed_text": "Nền văn minh đó đã đi hết chặng đường kéo dài hơn 50.000 năm mà Trái Đất sắp phải trải qua, nên việc sử dụng đủ loại kim loại ma pháp đã trở thành chuyện hiển nhiên.",
+      "reason": "Gốc JP tỉnh lược chủ ngữ quy chiếu về 'nền văn minh ma pháp' ở đoạn liền trước; tự điền 'Hành tinh đó' là suy diễn thêm thông tin không có trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.4 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 23,
+      "line_approx": 253,
+      "current_text": "\"Chính là chỗ đó đấy ạ. Quả đúng là góc nhìn sắc bén, Mamono-kun-san. Nói thẳng từ kết luận luôn thì mối liên hệ giữa địa mạch và xoắn ốc vàng hiện vẫn chưa rõ.",
+      "proposed_text": "\"Chính là chỗ đó đấy ạ. Quả đúng là góc nhìn sắc bén, Mamono-kun-san. Đi thẳng vào kết luận luôn thì mối liên hệ giữa địa mạch và xoắn ốc vàng hiện vẫn chưa rõ.",
+      "reason": "'Nói thẳng từ kết luận luôn' là lối dịch bám mặt chữ của '結論から言えば'; đổi sang 'Đi thẳng vào kết luận luôn' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 279,
+      "current_text": "\"Giáo sư, Mamono-kun, nói chuyện chút được không? Mamono-kun thì coi như nửa ép buộc tính vào thù lao vụ tượng đá giúp tôi nhé, hay là chúng ta cùng nhau nghiên cứu một chút đi? Nếu đã tiếp cận được địa mạch thông qua cây trượng, tôi nghĩ rất có thể sẽ dùng trượng rút ra nguồn ma lực vô tận từ địa mạch được đấy. Tức là tôi có thể nâng cấp cây trượng của mình tiến hóa hơn nữa! ...Biết đâu đấy. Nhỉ? Hai người hợp tác với tôi nhé?\"",
+      "proposed_text": "\"Giáo sư, Mamono-kun, nói chuyện chút được không? Mamono-kun thì coi như nửa ép buộc tính vào thù lao vụ tượng đá giúp tôi nhé, hay là chúng ta cùng nhau nghiên cứu một chút đi? Nếu đã tiếp cận được địa mạch thông qua cây trượng, tôi nghĩ rất có thể sẽ dùng trượng rút ra nguồn ma lực vô tận từ địa mạch được đấy. Tức là tôi có thể giúp cây trượng của mình tiến hóa hơn nữa! ...Biết đâu đấy. Nhỉ? Hai người hợp tác với tôi nhé?\"",
+      "reason": "Cụm 'nâng cấp cây trượng của mình tiến hóa hơn nữa' chồng chéo hai động từ đồng nghĩa ('nâng cấp' + 'tiến hóa') cho '進化させられる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 25,
+      "line_approx": 281,
+      "current_text": "\"À, ừm. Tôi phải quay về vùng núi Chichibu trước khi trời tối. Nên thật sự chỉ hợp tác được một chút thôi, nếu thế mà vẫn ổn thì tôi rất sẵn lòng.\"",
+      "proposed_text": "\"À, ừm. Tôi phải quay về vùng núi Chichibu trước khi trời tối, nên thật sự chỉ hợp tác được một chút thôi, nếu thế mà vẫn ổn thì tôi rất sẵn lòng.\"",
+      "reason": "Tách dấu chấm trước 'Nên thật sự...' khiến câu thứ hai bắt đầu trơ trọi bằng liên từ kết quả 'Nên'; nối lại bằng dấu phẩy để mạch nguyên nhân–kết quả liền lạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    }
+  ]
+}

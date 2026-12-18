@@ -138,6 +138,7 @@
 | 追い風魔法 | **Ma pháp gió xuôi** | Ma pháp hỗ trợ | Ma pháp tạo luồng gió đẩy phía sau giúp tăng tốc độ di chuyển đường dài cùng ma pháp tự cường hóa (Chương 106). |
 | 黄金螺旋構造 | **Cấu trúc xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
 | 地脈 | **Địa mạch** | Khái niệm ma pháp | Dòng chảy sức mạnh lớn bên trong hành tinh mà Hiyori lần đầu cảm nhận được qua Kyanos đã tích hợp cấu trúc xoắn ốc vàng (Chương 109). |
+| サターイシュ真地核論 / サターイシュ真地核理論 | **Thuyết Chân Địa Hạch Sataish** | Học thuyết / Ma pháp học | Học thuyết do cố Giáo sư Sataish (Ấn Độ) công bố 70 năm trước, cho rằng Gremlin đã xuyên vào lõi Trái Đất và biến đổi kim loại lỏng thành kim loại ma pháp cùng trường lực địa mạch (Chương 110, chờ duyệt) |
 
 ---
 
@@ -448,6 +449,7 @@
 | 河童ハウス | **Kappa House** | Công trình | Ngôi nhà có kiến trúc lấy cảm hứng từ kappa của Mamono-kun tại thành phố Wakaba, nơi nuôi khoảng 80 loài, 300 con ma vật. |
 | 大島 / 大島研究所 / 伊豆大島 | **đảo Oshima / Viện nghiên cứu Oshima / đảo Izu Oshima** | Địa danh / Cơ sở | Hòn đảo biệt lập thuộc vùng hải đảo Tokyo cách bán đảo Izu hơn 20 km, nơi đặt cơ sở nghiên cứu bất hợp pháp của Kranom trên miệng núi lửa Mihara (Chương 104). |
 | 三原山 | **núi Mihara** | Địa danh | Ngọn núi lửa nằm ở trung tâm đảo Oshima, nơi Tứ Đầu Long Tiamat ngủ đông trước khi thức tỉnh (Chương 104). |
+| 秩父山中 | **Vùng núi Chichibu** | Địa danh | Khu vực núi Chichibu nơi đặt cơ sở cách ly và dự kiến xây trang trại nuôi Gazer-kun cùng ma vật hồn ma (Chương 108, 109, 110) |
 
 ---
 

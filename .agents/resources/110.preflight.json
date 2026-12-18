@@ -1,0 +1,76 @@
+{
+  "chapter": 110,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (tôi - Oori Kenshi), tự sự đời thường pha hài hước khi tiếp Mamono-kun, Gazer-kun và Giáo sư Ohinata, chuyển sang giọng tường thuật giải thích khoa học-giả tưởng trung tính khi tóm lược Thuyết Dynamo và Thuyết Chân Địa Hạch Sataish (chỉ giữ vài cụm khẩu ngữ đúng chỗ JP có tín hiệu), rồi trở về đối thoại sôi nổi cuối chương.",
+    "entity_pronouns": [
+      "Gazer-kun: dẫn truyện dùng 'nó' (ma vật hạng Giáp 1).",
+      "Mokutan ↔ Gazer-kun: Mokutan tự xưng 'tớ' kiểu trẻ nhỏ thân thiện; dẫn truyện gọi 'Mokutan' hoặc 'con bé'.",
+      "Mamono-kun ↔ Ohinata Kei: lần đầu gặp trực tiếp, cả hai tự xưng 'tôi', gọi nhau trang trọng 'Giáo sư Ohinata'/'Giáo sư' và 'Mamono-kun-san'.",
+      "Giáo sư Sataish (サターイシュ教授): học giả Ấn Độ quá cố (70 năm trước), dẫn truyện gọi 'Giáo sư Sataish' hoặc 'cố Giáo sư Sataish'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ giọng văn giữa tự sự đời thường và đoạn giải thích khoa học-giả tưởng trung tính (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [212, 222, 256, 296],
+        "guardrail": "Giữ giọng giải thích trung tính ở đoạn Thuyết Dynamo và Thuyết Chân Địa Hạch Sataish; chỉ giữ khẩu ngữ mạnh ở chỗ gốc có tín hiệu (クソデカ, ドチャクソ, フワフワ)."
+      },
+      {
+        "focus": "Tách câu dài nhiều vế, đóng dấu phẩy định ngữ nhánh trái và chỉnh đúng chủ thể (expression-guide.md Mục 1.1, 1.2, 1.3)",
+        "sample_lines": [14, 104, 186, 268],
+        "guardrail": "Tách câu tại ranh giới chuyển ý hoặc đóng rõ phẩy định ngữ, không làm rơi chủ thể hay đảo chiều nhân-quả."
+      },
+      {
+        "focus": "Kính ngữ, ngoại lệ xưng hô và thoại kéo dài nhiều đoạn (style-guide.md Mục 5 và 9)",
+        "sample_lines": [90, 294, 304, 342],
+        "guardrail": "Ohinata gọi 'chị Lam' cho 青さん, giữ -sama cho Mục Ngọc Phù Thủy-sama và Lam Phù Thủy-sama; thoại nhiều đoạn chỉ mở ở đầu đoạn 1 và đóng ở cuối đoạn kết."
+      },
+      {
+        "focus": "Bẫy ruby ghép liền, dấu kéo dài và từ cấm trong trap_scanner.py",
+        "sample_lines": [64, 186, 262, 282],
+        "guardrail": "Bỏ ruby lặp (Abyss Gold, bỏ くだん), đổi ………… thành ......, đổi ～ thành ~ ASCII; tránh 'chao đảo', 'ấu thể', 'khả nghi', 'vả lại', 'hai nàng', 'đại nhân'."
+      },
+      {
+        "focus": "Chơi chữ tượng thanh và quán ngữ đời thường (expression-guide.md Mục 3.4)",
+        "sample_lines": [40, 106, 138, 356, 370],
+        "guardrail": "Giữ trò chơi chữ tiếng cửa kẽo kẹt 'Gii'/'Mii'; chuyển quán ngữ (テコでも動かない, 果報は寝て待て, 三人寄れば文殊の知恵) sang cách nói Việt giản dị, không dùng thành ngữ Hán-Việt 4 chữ sáo rỗng."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 14,
+      "jp_sentence": "秩父山中の新居と言う名の隔離施設に住み始めた一人と一匹は、どこに行くにも監視がつき、毎日の行動予定の提出が義務付けられている。が、今日に限っては監視を青の魔女が担うという建前で押し、マモノくんはゲイザーくんを連れて奥多摩に遊びに来てくれた。",
+      "locked_vietnamese": "Một người và một ma vật, từ khi bắt đầu sống trong cơ sở cách ly mang danh nhà mới trên vùng núi Chichibu, đi đâu cũng có người giám sát và ngày nào cũng buộc phải nộp lịch trình hoạt động. Thế nhưng riêng hôm nay, Mamono-kun đã lấy danh nghĩa Lam Phù Thủy phụ trách giám sát để ép thông qua, rồi dẫn Gazer-kun đến Okutama chơi với tôi.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách hai câu giữ chủ thể rõ ràng; vế hai chỉ rõ Mamono-kun lấy danh nghĩa Lam Phù Thủy để không trượt chủ thể."
+    },
+    {
+      "jp_start_line": 104,
+      "jp_sentence": "裏庭に置いてある石材を使い一時間ぐらいでパパパッと目玉の魔女の石像を作ると、蛙を触手で捕まえ遊んでいたゲイザーくんがふらふらと寄ってきた。蛙を取り落とし、震える触手を石像に伸ばし、触れ、持ち上げて抱きしめる。",
+      "locked_vietnamese": "Khi tôi dùng đá để sẵn ở sân sau tạc nhanh bức tượng đá Mục Ngọc Phù Thủy trong khoảng một tiếng, Gazer-kun đang dùng xúc tu bắt ếch chơi liền lảo đảo trôi lại gần. Nó đánh rơi con ếch, vươn những chiếc xúc tu đang run rẩy về phía bức tượng đá, chạm vào rồi nhấc lên ôm chặt.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Tách rõ khung thời gian/chủ thể câu 1 và giữ chuỗi hành động ngắn gọn ở câu 2, tránh dồn từ nối."
+    },
+    {
+      "jp_start_line": 186,
+      "jp_sentence": "教授の揺れる魅惑の尻尾を目で追っているマモノくんと、マモノくんの精巧な河童マスクをしげしげと見つめている教授の褒め合い謙遜し合いは無限に続きそうだった。",
+      "locked_vietnamese": "Mamono-kun dõi mắt theo cái đuôi quyến rũ đang đung đưa của Giáo sư, còn Giáo sư thì chăm chú nhìn chiếc mặt nạ kappa tinh xảo của Mamono-kun. Màn khen ngợi rồi khiêm tốn qua lại giữa hai người họ có vẻ sẽ kéo dài vô tận.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ nhánh trái dài thành 2 câu xuôi tự nhiên; dùng 'đung đưa' cho 揺れる để tránh bẫy 'chao đảo'."
+    },
+    {
+      "jp_start_line": 268,
+      "jp_sentence": "グレムリンは2900kmの岩盤を貫き、地核にまで到達しているという考えに基づくこの理論によれば、地核で日夜莫大な量のグレムリンが育ち続けている。",
+      "locked_vietnamese": "Lý thuyết này dựa trên quan điểm cho rằng Gremlin đã xuyên qua lớp đá nền dày 2900 km để chạm tới tận lõi Trái Đất. Theo đó, tại lõi Trái Đất, một lượng Gremlin khổng lồ đang không ngừng sinh trưởng ngày đêm.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài đứng trước 'この理論' thành hai câu tường thuật trung tính, rõ chủ thể và mạch logic."
+    },
+    {
+      "jp_start_line": 348,
+      "jp_sentence": "その接続方法が黄金螺旋構造だったというのは新情報です。現状分かっている限りではフヨウさんの素材を使わないと接続が成立しませんし、地脈がまだ未熟なせいで接続が弱い。青さんレベルの魔力コントロール技術があって初めて存在を感じ取れる程度でしかありません。",
+      "locked_vietnamese": "Phương thức kết nối đó là cấu trúc xoắn ốc vàng, đây là một thông tin mới. Theo những gì hiện tại đã biết, nếu không dùng nguyên liệu của Fuyou-san thì không thể thiết lập kết nối, hơn nữa vì địa mạch còn non nớt nên kết nối rất yếu. Phải có kỹ thuật kiểm soát ma lực ở tầm chị Lam mới có thể cảm nhận được sự tồn tại của nó, và cũng chỉ dừng ở mức đó thôi.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Giữ nguyên ngoại lệ gọi 'chị Lam' cho 青さん và 'Fuyou-san'; câu cuối đóng trọn cặp 'Phải có... mới có thể...'."
+    }
+  ]
+}

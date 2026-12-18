@@ -16,7 +16,7 @@
 | 未来視の魔法使い / 未来視 (Miraishi no Mahoutsukai) | Tiên Tri Pháp Sư / Tiên Tri | Pháp sư cai quản quận Bunkyo, nhìn thấy tương lai; phụ trách chống nạn đói; khi dùng phép dễ bị thoái lui tính trẻ con. |
 | 花の魔女 (Hana no Majo) | Hoa Phù Thủy | Phù thủy cai quản quận Arakawa và Taito, người sở hữu ma pháp phì nhiêu gốc. |
 | 江戸川の魔女 (Edogawa no Majo) | Phù thủy xứ Edogawa | Cố phù thủy từng cai quản Edogawa, bị tên pháp sư vùng Iruma sát hại để đoạt ma thạch. |
-| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 / 大日向学長 / オコジョちゃん | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei / Hiệu trưởng Ohinata / Chồn Tuyết-chan | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
+| 大日向 慧 (Ohinata Kei) / 大日向教授 / オコジョ教授 / オコジョ先生 / 大日向学長 / オコジョちゃん / 大日向センセー | Ohinata Kei / Giáo sư Ohinata / Giáo sư Chồn Tuyết / Chồn Tuyết-sensei / Hiệu trưởng Ohinata / Chồn Tuyết-chan / Ohinata-sensei | Thần đồng ngôn ngữ học 12 tuổi; bị biến thành chồn tuyết (sau hồi phục dạng bé gái tai thú); Hiệu trưởng Đại Học Ma Pháp Tokyo. |
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |
@@ -91,3 +91,4 @@
 | 葦沢博士 (Ashizawa-hakase) | **Tiến sĩ Ashizawa** | Cấp trên trực tiếp của Miyabe Kuniaki tại Viện nghiên cứu Oshima; sử dụng thần chú đường vòng ma pháp hóa rồng để thoát thân về Tokyo (Chương 104). |
 | 幻の魔法使い / 弦嶋ギュゲス / マボロ氏 | **Huyễn Ảnh Pháp Sư / Tsurushima Gyges / Maboro-shi** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
 | 月居二曹 | **Trung sĩ nhì Tsukii** | Nhân viên liên lạc trong đội tác chiến ma thuật sư tại Shinagawa, dùng mắt sử ma chuyển lệnh cho Huyễn Ảnh Pháp Sư (Chương 106). |
+| サターイシュ教授 | **Giáo sư Sataish** | Học giả Ấn Độ quá cố (70 năm trước), tác giả Thuyết Chân Địa Hạch Sataish về kết nối lõi hành tinh và địa mạch (Chương 110, chờ duyệt tên phiên âm) |

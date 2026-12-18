@@ -1,0 +1,459 @@
+{
+  "chapter": "110",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "110　サターイシュ真地核論",
+      "vi_text": "# Chương 110: Thuyết Chân Địa Hạch Sataish"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "政治的にみると、ゲイザーくんとマモノくんの扱いは難しい。\n\n甲１類魔物の違法飼育はテロ行為に等しく、想定される被害規模を思えば死刑クラスだ。\n\nだからゲイザーくんとマモノくんは常識的に考えて死刑なのだが、両方常識外れなおかげで命が助かった。\n\n人に懐き、大人しく、制御可能な甲１類は他に例が無い。その飼育ノウハウを持ち、幽霊グレムリン量産計画の中核を担うだけの能力を持つマモノくんもまた替えの利かない人材。\n\nゲイザーくんはマモノくんが傍にいないと露骨に不機嫌になり、行動が荒っぽくなる。ゆえにお互いに引き離される事もなく、特例で比較的自由な行動が許されている。",
+      "vi_text": "Xét về mặt chính trị, cách đối xử với Gazer-kun và Mamono-kun khá là rắc rối.\n\nNuôi giữ bất hợp pháp ma vật hạng Giáp 1 không khác nào hành vi khủng bố, tính theo quy mô thiệt hại có thể xảy ra thì ngang ngửa mức án tử hình.\n\nThế nên theo lẽ thường, cả Gazer-kun lẫn Mamono-kun đều đáng bị tử hình, nhưng nhờ cả hai đều vượt ra ngoài lẽ thường nên mới giữ được mạng.\n\nMột ma vật hạng Giáp 1 biết quấn người, ngoan ngoãn và có thể kiểm soát được là trường hợp chưa từng có tiền lệ. Mamono-kun, người nắm giữ bí quyết nuôi dưỡng nó và đủ năng lực gánh vác vai trò nòng cốt trong kế hoạch sản xuất hàng loạt Gremlin hồn ma, cũng là nhân lực không thể thay thế.\n\nChỉ cần Mamono-kun không ở bên cạnh, Gazer-kun sẽ lộ rõ vẻ khó chịu và hành động thô bạo hẳn lên. Bởi vậy hai người họ không bị tách khỏi nhau, mà còn được hưởng đặc cách cho phép hoạt động tương đối tự do."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "秩父山中の新居と言う名の隔離施設に住み始めた一人と一匹は、どこに行くにも監視がつき、毎日の行動予定の提出が義務付けられている。が、今日に限っては監視を青の魔女が担うという建前で押し、マモノくんはゲイザーくんを連れて奥多摩に遊びに来てくれた。\n\nヒヨリは三回ぐらい俺に「考え直せ」と言ってきたが、結局最後は頷いた。\n\nそれでもゲイザーくんと俺の間に常に立ち、キュアノスの先端を常にゲイザーくんに向けているあたり、考え直した方が幸せだった気がしなくもない。ゲイザーくんにとって。\n\nゲイザーくんが何か不審な行動を取った瞬間、凍死しそうだもんな。\n\n家を訪ねて来たゲイザーくんは最初体長２ｍぐらいあって玄関を通れなかったが、風船から空気が抜けるような音を立てて１ｍぐらいに縮むと、マモノくんの後についてふよふよ浮いて入ってきた。器用なやつだ。",
+      "vi_text": "Một người và một ma vật, từ khi bắt đầu sống trong cơ sở cách ly mang danh nhà mới trên vùng núi Chichibu, đi đâu cũng có người giám sát và ngày nào cũng buộc phải nộp lịch trình hoạt động. Thế nhưng riêng hôm nay, Mamono-kun đã lấy danh nghĩa Lam Phù Thủy phụ trách giám sát để ép thông qua, rồi dẫn Gazer-kun đến Okutama chơi với tôi.\n\nHiyori đã nói với tôi tầm ba lần là \"Anh nghĩ lại đi\", nhưng cuối cùng em ấy vẫn gật đầu.\n\nDù vậy, nhìn cái cách em ấy lúc nào cũng đứng xen giữa tôi và Gazer-kun, đầu trượng Kyanos chĩa thẳng về phía nó không rời, tôi có cảm giác lẽ ra em ấy nghĩ lại thì mọi chuyện đã êm đẹp hơn. Cho Gazer-kun ấy.\n\nChỉ cần Gazer-kun có một hành động đáng ngờ nào đó, chắc nó sẽ chết cóng ngay lập tức mất.\n\nGazer-kun lúc mới tới thăm nhà dài khoảng 2 mét nên không chui lọt qua cửa chính, nhưng nó phát ra tiếng như quả bóng bay xì hơi rồi thu nhỏ lại còn tầm 1 mét, lơ lửng trôi theo sau Mamono-kun vào nhà. Khéo tay khéo chân thật đấy."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "ゲイザーくんはマモノくんの背中に隠れつつ、触手の先についた目玉をしきりに動かし周囲の様子を伺う。そして俺の背中に隠れ顔を覗かせるモクタンと目を合わせた。\n\n「ギィ？」\n\n「ミッ？　はじめまして。私モクタン。魔力すごいね」\n\n「ギィギィ」\n\n「喋れないの？　私喋れる魔物。私もすごい」",
+      "vi_text": "Vừa nấp sau lưng Mamono-kun, Gazer-kun vừa đảo lia lịa mấy con mắt ở đầu xúc tu để dò xét xung quanh. Rồi nó chạm mắt với Mokutan đang ló mặt ra từ sau lưng tôi.\n\n\"Gii?\"\n\n\"Mi? Xin chào. Tớ là Mokutan. Ma lực của cậu lớn ghê nhỉ.\"\n\n\"Gii gii.\"\n\n\"Cậu không nói được à? Tớ là ma vật biết nói đấy. Tớ cũng đỉnh ghê lắm.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「ギィ」\n\n「……ドアがきしむ音、なーんだ？」\n\n「ギィギィ？」\n\n「ミー、正解。かしこい」\n\nモクタンがニコッと笑うと、ゲイザーくんもつられてギゲゲゲゲッ！　と笑った。笑い声こわっ！",
+      "vi_text": "\"Gii.\"\n\n\"...Tiếng cửa kẽo kẹt kêu là gì nào?\"\n\n\"Gii gii?\"\n\n\"Mii, chính xác. Thông minh quá.\"\n\nKhi Mokutan nhoẻn miệng cười, Gazer-kun cũng bị cuốn theo mà cười \"Gigegegegeh!\". Tiếng cười nghe rợn cả người!"
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "でも雰囲気的にはすっごいほんわかハートフルだ。甲１類魔物の姿か、これが？\n\n空気が温まったところで、俺はほのぼのしているマモノくんを連れて自宅を案内した。マモノくんの河童ハウスを見せてもらったお返しだ。\n\nマモノくんは聞き上手で俺もついついアレやコレやの解説に熱が入ってしまったのだが、案の定というか、一番興味を引かれていたのは火蜥蜴インテリアランプだった。\n\n目を輝かせ河童マスクのクチバシの先がぶつからないギリギリの距離まで顔を近づけ、しげしげと観察する。\n\n「ほう。魔物のグレムリン・インテリアですか。大したものですね」",
+      "vi_text": "Nhưng bầu không khí lại ấm áp, nhẹ nhàng đến lạ. Đây là dáng vẻ của ma vật hạng Giáp 1 đấy à?\n\nThấy không khí đã ấm lên, tôi dẫn Mamono-kun đang tủm tỉm vui vẻ đi tham quan nhà mình. Coi như đáp lễ việc anh ấy cho tôi xem Kappa House hôm trước.\n\nMamono-kun rất biết lắng nghe, thành ra tôi cũng lỡ cao hứng giải thích hết thứ này đến thứ nọ, và đúng như dự đoán, thứ thu hút sự chú ý của anh ấy nhất chính là chiếc đèn trang trí kỳ giông lửa.\n\nAnh ấy sáng rực mắt, ghé sát mặt vào đến mức chóp mỏ của chiếc mặt nạ kappa suýt chạm vào chiếc đèn, chăm chú quan sát từng chút một.\n\n\"Ồ. Là đồ trang trí Gremlin mang hình dáng ma vật sao. Đáng nể thật đấy.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「お。目の付け所がいいねぇ！　それはダイダラボッチのグレムリンを削って作ったやつ。火蜥蜴の幼体に似せて作ってある。しかもだな、見てろよ…………じゃじゃん！　なんと尻尾に火がつくんだなーこれが！」\n\n「おぉ～！？　すっ、凄い！　本当に生きているみたいですよこれは！」\n\nいいリアクションをしてくれて鼻が高くなる。そうだろう、そうだろう。80年前の作品だろうが、芸術の素晴らしさは時を超えるのだ。\n\n「触ってみてもいいですか？」\n\n「どーぞ」",
+      "vi_text": "\"Ồ, anh tinh mắt ghê nhỉ! Cái này tôi gọt từ Gremlin của Daidarabotchi đấy. Nó được làm mô phỏng theo hình dáng kỳ giông lửa con. Hơn nữa nhé, nhìn kỹ đây...... tèn ten! Đuôi nó còn bốc lửa được nữa cơ đấy!\"\n\n\"Ồ~!? Tuyệt, tuyệt quá! Trông cứ như đang sống thật ấy!\"\n\nThấy anh ấy phản ứng nhiệt tình như vậy, tôi cũng thấy phổng mũi. Đương nhiên rồi, đương nhiên rồi. Dù là tác phẩm từ 80 năm trước, vẻ đẹp của nghệ thuật vẫn vượt qua mọi giới hạn thời gian mà.\n\n\"Tôi chạm thử một chút được không?\"\n\n\"Anh cứ tự nhiên.\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "「では失礼して……ふーむ。鱗の質感が……顎は開かない……瞳まで彫り込んである！？　とんだ変態技術だ……芸術の域を超え魔物学的価値すらある……甲１類魔物のグレムリンを使うだけの価値は十分か……」\n\nマモノくんはぶつぶつ呟きながらインテリアを手に取り鑑賞し自分の世界に入っていたが、しばらくすると我に返った。インテリアを置き、しばらく考え込んでから俺に目を向けてくる。\n\n「大利さん、石像の製造は請け負っていますか」\n\n「気分次第。あと仕事内容次第かな」\n\n「では、目玉の魔女様の精巧な石像の製造は可能ですか」",
+      "vi_text": "\"Vậy tôi xin phép... hừm. Kết cấu lớp vảy này... hàm không mở được... đến cả đồng tử mắt cũng được chạm khắc tỉ mỉ sao!? Đúng là kỹ thuật biến thái thật sự... vượt xa ranh giới nghệ thuật, mang cả giá trị ma vật học nữa... hoàn toàn xứng đáng dùng đến Gremlin của ma vật hạng Giáp 1...\"\n\nMamono-kun vừa lẩm bẩm vừa cầm chiếc đèn trang trí lên ngắm nghía, chìm vào thế giới riêng của mình, nhưng một lúc sau anh ấy cũng sực tỉnh. Anh ấy đặt chiếc đèn xuống, trầm ngâm suy nghĩ một lát rồi hướng mắt nhìn sang tôi.\n\n\"Oori-san, cậu có nhận chế tác tượng đá không?\"\n\n\"Tùy tâm trạng. Với lại còn tùy nội dung công việc nữa.\"\n\n\"Vậy cậu có thể chế tác một bức tượng đá tinh xảo của Mục Ngọc Phù Thủy-sama được không?\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「目玉の魔女の？」\n\n言われ、思い出す。マモノくんの家に目玉の魔女の石像やら肖像画やらがあったな。見た時は気にしなかったが、今思えばゲイザーくん関連の何かだったのだろう。\n\n詳しく話を聞くと、ゲイザーくんと目玉の魔女は推定同族で、目玉の魔女の石像で遊んでいる時のゲイザーくんが一番上機嫌らしい。河童ハウスにあった石像はマモノくんの自作なのだそうだ。\n\nそういう話なら任せて欲しい。俺は像を作るのも上手いのだ。蜘蛛の魔女の疑似餌をヒヨリそっくりに加工した事だってある。石像ぐらいちょちょいのちょいさ。マモノくんよりずっと上手く作って進ぜよう。\n\n裏庭に置いてある石材を使い一時間ぐらいでパパパッと目玉の魔女の石像を作ると、蛙を触手で捕まえ遊んでいたゲイザーくんがふらふらと寄ってきた。蛙を取り落とし、震える触手を石像に伸ばし、触れ、持ち上げて抱きしめる。",
+      "vi_text": "\"Của Mục Ngọc Phù Thủy?\"\n\nNghe anh ấy nói thế, tôi mới nhớ ra. Trong nhà của Mamono-kun đúng là có tượng đá rồi tranh chân dung của Mục Ngọc Phù Thủy thật. Lúc nhìn thấy tôi cũng không để tâm, nhưng giờ nghĩ lại chắc là có liên quan gì đó tới Gazer-kun rồi.\n\nHỏi kỹ hơn thì được biết, Gazer-kun và Mục Ngọc Phù Thủy có vẻ thuộc cùng một chủng loài, và lúc chơi với tượng đá của Mục Ngọc Phù Thủy là khi Gazer-kun vui vẻ nhất. Nghe nói bức tượng đá ở Kappa House là do chính tay Mamono-kun tự tạc.\n\nNếu là chuyện đó thì cứ giao cho tôi. Tôi cũng khéo tay trong khoản tạc tượng ra phết đấy. Tôi từng gia công con rối mồi nhử của Tri Chu Phù Thủy giống hệt Hiyori rồi cơ mà. Tượng đá thì dễ ợt. Tôi sẽ tạc cho anh ấy xem một bức đẹp hơn hẳn của Mamono-kun.\n\nKhi tôi dùng đá để sẵn ở sân sau tạc nhanh bức tượng đá Mục Ngọc Phù Thủy trong khoảng một tiếng, Gazer-kun đang dùng xúc tu bắt ếch chơi liền lảo đảo trôi lại gần. Nó đánh rơi con ếch, vươn những chiếc xúc tu đang run rẩy về phía bức tượng đá, chạm vào rồi nhấc lên ôm chặt."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "頬ずりならぬ目玉ずりをしてギィギィ鳴いたゲイザーくんは、キラキラと輝く目で熱烈に俺に瞬きをしてきた。\n\n「ギィ、ギギィ……！」\n\n「おい、怪しい事をするな。大利から離れろ」\n\n「あ、大丈夫です大丈夫です。喜んでいるだけです。石像を作って貰って感謝しているんですよ」\n\n不審そうに戦意を高めるヒヨリに、慌ててマモノくんがとりなす。",
+      "vi_text": "Không phải cọ má mà là cọ mắt vào tượng, Gazer-kun kêu lên \"gii gii\" rồi chớp mắt lia lịa nhìn tôi đầy nhiệt tình với đôi mắt lấp lánh.\n\n\"Gii, gigii...!\"\n\n\"Này, đừng có làm trò đáng ngờ thế. Tránh xa Oori ra.\"\n\n\"À, không sao đâu không sao đâu. Nó chỉ đang vui mừng thôi. Nó đang cảm ơn vì được tạc cho bức tượng đá đấy.\"\n\nThấy Hiyori đang cảnh giác sục sôi chiến ý, Mamono-kun vội vàng đứng ra giảng hòa."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "感謝か。なんか嬉しいな。\n\n甲１類魔物って簡単に懐くじゃん？　目玉畜生でも俺の芸術は理解できるのか。クックック、急に可愛く見えてきたぜ。\n\n「エロ人形の神造型師と認識されたようですね」\n\n「ええ？　それはなんかヤだな……」\n\nエロ要素は一切入れていないはずだが。不名誉だ！",
+      "vi_text": "Cảm ơn sao. Nghe cũng thấy vui vui nhỉ.\n\nMa vật hạng Giáp 1 dễ mến người ghê nhỉ? Đến cả con quái nhãn cầu mà cũng hiểu được nghệ thuật của tôi sao. Kukuh, tự dưng thấy nó đáng yêu hẳn ra rồi đấy.\n\n\"Xem ra cậu đã được công nhận là thợ tạc thần thánh chuyên làm búp bê người lớn rồi đấy.\"\n\n\"Hả? Nghe thế thì hơi ghê nha...\"\n\nTôi đâu có nhét chút yếu tố người lớn nào vào đâu cơ chứ. Ô danh quá đi mất!"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "種族としての価値観が違い過ぎるぜ。\n\nゲイザーくんが目玉の魔女のハイクオリティ石像に夢中になりその場からテコでも動かなくなってしまったので、ヒヨリとモクタンを見張りに残し、俺とマモノくんは報酬の話をするために工房に戻った。石像作りだって無料では無いのだ。技術の安売りはしないぞ、俺は。0933は高級路線だからな。\n\nところが石像の対価の話を始めた途端に玄関のベルが来客を知らせる。迎えに出ると、花柄の小包を口に咥えたオコジョがいた。\n\n「教授じゃん」\n\n「こんにちは、大利さん。ちょっと早く着いちゃいました」",
+      "vi_text": "Giá trị quan giữa các chủng tộc đúng là khác nhau quá xa mà.\n\nVì Gazer-kun đã mê mẩn bức tượng đá Mục Ngọc Phù Thủy chất lượng cao kia đến mức nhất quyết không chịu rời đi nửa bước, tôi đành để Hiyori và Mokutan ở lại canh chừng, rồi cùng Mamono-kun quay về xưởng bàn chuyện thù lao. Tạc tượng đá đâu phải miễn phí. Tôi không bán rẻ tay nghề của mình đâu nhé. 0933 đi theo phân khúc cao cấp mà.\n\nThế nhưng ngay khi vừa bắt đầu bàn chuyện thù lao cho bức tượng, chuông cửa ngoài sảnh liền vang lên báo có khách. Tôi ra đón thì thấy một con chồn tuyết đang ngậm một gói quà nhỏ hoa văn hoa lá đứng trước cửa.\n\n\"Giáo sư đấy à.\"\n\n\"Chào anh, Oori-san. Em tới hơi sớm một chút.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「入って入って。今マモノくんいるけど」\n\n「そうなんですか？　クッキー足りるかな……」\n\nせっかくなので教授も工房に通す。小包を咥えてチョロチョロ走ってきたオコジョにマモノくんは目を剥いたが、すぐに正体に気付いたようだった。椅子から立ち上がり、丁寧に一礼する。\n\n「こんにちは。大日向慧教授ですね？　御高名はかねがね。私は日本魔物学会副会長を務めさせていただいております、マモノくんと申します。どうぞ、気軽に『マモノくん』とお呼び下さい」\n\n変なマスクを被っているくせに挨拶は普通だ。",
+      "vi_text": "\"Vào đi, vào đi. Bây giờ đang có Mamono-kun ở đây đấy.\"\n\n\"Vậy à? Không biết bánh quy có đủ không nữa...\"\n\nSẵn tiện nên tôi mời Giáo sư vào xưởng luôn. Nhìn thấy con chồn tuyết ngậm gói quà chạy lon ton vào, Mamono-kun trợn tròn mắt, nhưng có vẻ anh ấy cũng nhanh chóng nhận ra danh tính thật của con bé. Anh ấy đứng bật dậy khỏi ghế rồi cúi chào thật lễ phép.\n\n\"Xin chào. Ngài là Giáo sư Ohinata Kei phải không ạ? Tôi đã nghe danh ngài từ lâu. Tôi là Mamono-kun, hiện đang giữ chức Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản. Xin cứ tự nhiên gọi tôi là 'Mamono-kun' ạ.\"\n\nĐội cái mặt nạ kỳ quặc thế mà chào hỏi lại đàng hoàng gớm."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "教授の方もマモノくんを知ってはいたようで、リアル過ぎる生々しい河童マスクを視界に入れた瞬間ちょっとビクッとしただけですぐ我に返った。製図台の上に上り、ペコリとお辞儀をして挨拶を返す。\n\n「ご丁寧にありがとうございます。東京魔法大学学長、大日向慧です。マモノくんさんのお話も伺っていますよ。北海道が生んだ天才魔物学者なのだそうですね」\n\n「いやお恥ずかしい。大日向教授と比べれば若輩も良いところですよ」\n\n「長生きをしていれば自然に積み上がっていきますから。世間で言われているほどの大人物では無いですよ？」\n\n「御謙遜を。大日向教授が偉人に数えられないなら、世の博士は全員失職してしまいますよ」",
+      "vi_text": "Về phía Giáo sư, có lẽ con bé cũng đã biết tiếng Mamono-kun rồi, nên lúc lọt vào tầm mắt hình ảnh chiếc mặt nạ kappa chân thực đến rợn người kia, con bé chỉ khẽ giật mình một thoáng rồi lập tức lấy lại bình tĩnh. Con bé trèo lên bàn vẽ, cúi gập người đáp lễ.\n\n\"Cảm ơn anh đã chào hỏi rất chu đáo. Tôi là Ohinata Kei, Hiệu trưởng Đại Học Ma Pháp Tokyo. Tôi cũng có nghe kể về Mamono-kun-san rồi. Nghe nói anh là nhà ma vật học thiên tài xuất thân từ Hokkaido phải không?\"\n\n\"Ôi không, tôi thật hổ thẹn. So với Giáo sư Ohinata thì tôi chỉ là kẻ hậu bối non nớt thôi ạ.\"\n\n\"Sống lâu thì tự nhiên kiến thức cũng tích lũy dần lên thôi mà. Tôi đâu phải nhân vật vĩ đại như người đời vẫn đồn thổi đâu?\"\n\n\"Ngài khiêm tốn quá rồi. Nếu Giáo sư Ohinata mà không được xếp vào hàng vĩ nhân, thì toàn bộ tiến sĩ trên thế giới này chắc thất nghiệp hết mất thôi ạ.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "二人が大人の退屈なやりとりをしている間、俺は教授が持ってきた小包を空けてクッキーを貪り食った。\n\nむむむ、美味い。腕を上げたな、教授！　いや腕が上がったというより素材の質が上がったのか？　ポストアポカリプス時代にアレだけの質のお菓子を作れていた事に驚くべきなのかもしれない。\n\n話し込んでいる二人のためにクッキーを一枚ずつ残して一息つく。\n\n教授の揺れる魅惑の尻尾を目で追っているマモノくんと、マモノくんの精巧な河童マスクをしげしげと見つめている教授の褒め合い謙遜し合いは無限に続きそうだった。\n\n別に無限に横で話を聞いていても良かったのだが、俺がぼーっと話を聞いているのに気付いた二人はハッとして蚊帳の外にしてしまった事を謝ってきた。",
+      "vi_text": "Trong lúc hai người họ trao đổi những câu xã giao người lớn chán ngắt ấy, tôi mở gói quà Giáo sư mang tới và ngồi ngấu nghiến bánh quy.\n\nỪm ừm ừm, ngon tuyệt. Tay nghề lên rồi đấy, Giáo sư! Không, nói tay nghề lên thì đúng hơn là chất lượng nguyên liệu đã tốt lên à? Có lẽ nên bất ngờ vì giữa thời đại hậu tận thế mà con bé lại làm được món bánh chất lượng cỡ này.\n\nTôi chừa lại cho hai người đang mải trò chuyện mỗi người một chiếc bánh rồi thở phào một hơi.\n\nMamono-kun dõi mắt theo cái đuôi quyến rũ đang đung đưa của Giáo sư, còn Giáo sư thì chăm chú nhìn chiếc mặt nạ kappa tinh xảo của Mamono-kun. Màn khen ngợi rồi khiêm tốn qua lại giữa hai người họ có vẻ sẽ kéo dài vô tận.\n\nThực ra tôi ngồi bên cạnh nghe mãi cũng không sao, nhưng hai người họ chợt nhận ra tôi đang ngồi ngẩn ra nghe chuyện nên giật mình xin lỗi vì đã để tôi ra rìa."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「いや、俺は蚊帳の外けっこう好きだから。でもまあ本題に入るならそれはそれで。教授、大学に黄金螺旋構造の話伝えてくれた？　どうだった？」\n\n水を向けると、教授はクッキーを両手で持って齧りながら結果を教えてくれる。\n\n「黄金螺旋構造ですが、仮説の証明という形になりましたね。何かしらの機構や魔法による星の核への接続については70年前にインドのサターイシュ教授が最初に論文として言及していました。いわゆる『サターイシュ真地核論』ですね。今までずっと存在予測だけがされていた物を今回大利さんが実証したんです」\n\n「ほう。先駆者いたのか」\n\n新分野の先駆けになれなくてちょっと残念だが、まあ仕方なし。黄金螺旋構造も地脈も、幾何学や風水齧ってる奴なら思いつく事だしな。俺が死んでる間ずっとノータッチだったと考える方がおかしい。",
+      "vi_text": "\"Không sao, tôi thích đứng ngoài cuộc mà. Nhưng nếu vào chuyện chính được rồi thì càng tốt. Giáo sư, em đã chuyển chuyện cấu trúc xoắn ốc vàng tới trường đại học giúp tôi chưa? Kết quả thế nào rồi?\"\n\nTôi vừa mở lời khơi chuyện, Giáo sư liền dùng hai tay cầm chiếc bánh quy lên gặm rồi kể lại kết quả.\n\n\"Về cấu trúc xoắn ốc vàng thì kết quả đã đi theo hướng chứng minh một giả thuyết có sẵn đấy ạ. Chuyện kết nối tới lõi hành tinh thông qua một cơ cấu hay ma pháp nào đó từng được Giáo sư Sataish người Ấn Độ đề cập lần đầu tiên trong một bài luận văn từ 70 năm trước. Chính là cái gọi là 'Thuyết Chân Địa Hạch Sataish' đó anh. Thứ mà từ trước đến nay người ta mới chỉ dự đoán về sự tồn tại, lần này Oori-san đã chứng minh được nó trên thực tế rồi.\"\n\n\"Ồ. Hóa ra đã có người đi trước rồi à.\"\n\nKhông được làm người tiên phong khai phá lĩnh vực mới cũng hơi tiếc thật, nhưng thôi đành chịu vậy. Dù là cấu trúc xoắn ốc vàng hay địa mạch, ai có tìm hiểu qua về hình học hay phong thủy cũng nghĩ tới được thôi. Nghĩ rằng suốt quãng thời gian tôi chết đi không có ai đụng vào mới là chuyện lạ."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "教授の話によると、地脈の存在や地脈との接続についてはたびたび研究されてきていたらしい。\n\nこれは「地球はファンタジー世界になったんだし、地脈とかあるんじゃね？」というフワフワした話ではない。科学を基礎とする論理性のある話だ。\n\n前時代には「ダイナモ理論」というものがあった。\n\n要は地球を巨大な磁石である、とする理論だ。\n\n地球の核にはドロドロに融けた高温の金属の核があり、自転と対流によって絶えず動いている。この流れが電流を作り、電流が磁場を作る。地球規模なだけで、原理としては小学生の理科の実験でやった電磁石と大差ない。",
+      "vi_text": "Theo lời Giáo sư kể, chuyện về sự tồn tại của địa mạch và việc kết nối với địa mạch dường như đã được nghiên cứu nhiều lần từ trước tới nay.\n\nĐây không phải chuyện mơ hồ đại khái như \"Trái Đất đã thành thế giới fantasy rồi thì chắc phải có địa mạch chứ nhỉ?\". Mà là một lập luận có cơ sở logic đặt nền móng trên khoa học.\n\nỞ thời đại trước từng có một lý thuyết gọi là \"Thuyết Dynamo\".\n\nNói ngắn gọn, đó là học thuyết coi Trái Đất như một cục nam châm khổng lồ.\n\nỞ trung tâm Trái Đất có một cái lõi kim loại nóng chảy sền sệt ở nhiệt độ cao, chuyển động không ngừng nhờ sự tự quay của Trái Đất và dòng đối lưu. Dòng chuyển động này tạo ra dòng điện, và dòng điện tạo ra từ trường. Chỉ là ở quy mô cả hành tinh thôi, chứ về nguyên lý thì không khác mấy so với cục nam châm điện từng làm trong giờ thí nghiệm khoa học hồi tiểu học."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "この地球規模のクソデカ磁気は、宇宙から降り注ぐ有害な太陽風や宇宙線から地上に住む生物を護ってくれている。磁気のバリアが攻撃を防いでくれていたのだ。方位磁石が北を向く原因でもある。\n\n問題は、このダイナモシステムがグレムリン災害によってどう影響を受けたか。\n\nグレムリンは電気を喰らって育つ。物質を透過して極めて広範囲に広がるから、地球の奥深くの核で起きている発電と磁場発生にも噛んでいるはずだ。\n\n本来、地核で作られた電気が磁場を作り、その磁場によって地球規模の磁気バリアが張られる。ところがその電気をグレムリンが奪ってしまうと、磁場は作られなくなり、磁気バリアは消える。\n\n磁気バリアが消えた地球は有害な太陽風や宇宙線といった宇宙から絶えず襲い掛かるモノからの防御手段を失い、全地球規模での相当な環境変化が起きる。",
+      "vi_text": "Cái từ trường to đùng cỡ hành tinh này bảo vệ các sinh vật sống trên mặt đất khỏi gió mặt trời và tia vũ trụ độc hại trút xuống từ không gian. Chính lớp lá chắn từ trường ấy đã ngăn chặn những đợt tấn công đó. Đó cũng là nguyên nhân khiến kim la bàn luôn chỉ về hướng bắc.\n\nVấn đề nằm ở chỗ hệ thống Dynamo này đã chịu ảnh hưởng ra sao từ Thảm họa Gremlin.\n\nGremlin ăn điện để sinh trưởng. Vì chúng có thể xuyên qua vật chất và lan rộng trên phạm vi cực lớn, lẽ ra chúng cũng phải can thiệp vào quá trình phát điện và tạo từ trường đang diễn ra tận sâu trong lõi Trái Đất.\n\nTheo lẽ thường, dòng điện được tạo ra ở lõi Trái Đất sẽ sinh ra từ trường, và từ trường đó tạo nên lớp lá chắn từ trường bao bọc toàn cầu. Thế nhưng nếu lượng điện đó bị Gremlin cướp mất, từ trường sẽ không còn được tạo ra nữa, và lớp lá chắn từ trường sẽ biến mất.\n\nMột Trái Đất mất đi lớp lá chắn từ trường sẽ đánh mất phương tiện phòng ngự trước những thứ liên tục ập xuống từ vũ trụ như gió mặt trời hay tia vũ trụ độc hại, dẫn đến biến đổi môi trường nghiêm trọng trên quy mô toàn cầu."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "はずである。\n\nところが、そうはならなかった。\n\n方位磁石は相変わらず機能しているし、オーロラも見える。太陽風や宇宙線の影響も観測できない。\n\n地球の磁気は、依然として機能し続けている。電気を失えば失われるはずのものが、失われていない。\n\nこの不可解な現象を説明する仮説は二つある。",
+      "vi_text": "Đáng lẽ phải là như vậy.\n\nThế nhưng, chuyện đó đã không xảy ra.\n\nLa bàn vẫn hoạt động bình thường, cực quang vẫn nhìn thấy được. Ảnh hưởng của gió mặt trời hay tia vũ trụ cũng không hề ghi nhận được.\n\nTừ trường của Trái Đất vẫn đang tiếp tục vận hành. Thứ lẽ ra phải mất đi khi mất điện lại không hề biến mất.\n\nCó hai giả thuyết giải thích cho hiện tượng khó hiểu này."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "一つはグレムリンの伝染能力限界説だ。\n\n地核の中心、ドロドロに融けた液体金属がある場所は地表から2900kmの深さにある。\n\nいくらグレムリンが物質をすりぬけ広がるとはいえ、2900kmものブ厚い岩盤を貫く事はできなかったのだろう、という説。\n\n地下2900kmの実情なんて確認できないから仮説にすぎないが、この仮説が正しければ、地球の核では電気が生きている事になる。\n\n電気が生きているなら磁力も生きている。地球の磁気が失われていないという事実をスマートに説明できる。",
+      "vi_text": "Một là giả thuyết giới hạn khả năng lây lan của Gremlin.\n\nNơi chứa kim loại lỏng nóng chảy ở trung tâm lõi Trái Đất nằm ở độ sâu 2900 km tính từ mặt đất.\n\nGiả thuyết này cho rằng dù Gremlin có khả năng xuyên qua vật chất để lan rộng đi chăng nữa, chúng vẫn không thể xuyên thủng tầng đá nền dày tới 2900 km để tới đó.\n\nVì không thể kiểm chứng thực trạng dưới độ sâu 2900 km nên đây vẫn chỉ là giả thuyết, nhưng nếu giả thuyết này đúng thì dòng điện ở lõi Trái Đất vẫn còn tồn tại.\n\nNếu dòng điện còn tồn tại thì từ lực cũng còn tồn tại. Điều đó giải thích gọn ghẽ sự thật là từ trường Trái Đất chưa hề biến mất."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "もう一つの仮説が件くだんの『サターイシュ真地核論』だ。\n\nこれは地核の電気はグレムリンによって失われ、磁気のようでいて磁気ではない新たな力が生まれている、とするものだ。\n\nグレムリンは2900kmの岩盤を貫き、地核にまで到達しているという考えに基づくこの理論によれば、地核で日夜莫大な量のグレムリンが育ち続けている。\n\n高温の液体金属の流動が電気を作り、その電気をグレムリンが吸い上げ成長する。成長したグレムリンは高温によってドロドロに融け、液体金属と混ざり合う。\n\n故・サターイシュ教授が注目したのはまさにここだ。",
+      "vi_text": "Giả thuyết còn lại chính là \"Thuyết Chân Địa Hạch Sataish\" vừa nhắc tới.\n\nHọc thuyết này cho rằng dòng điện ở lõi Trái Đất đã bị Gremlin làm cho biến mất, và một loại lực mới giống như từ trường nhưng không phải từ trường đã được sinh ra.\n\nLý thuyết này dựa trên quan điểm cho rằng Gremlin đã xuyên qua lớp đá nền dày 2900 km để chạm tới tận lõi Trái Đất. Theo đó, tại lõi Trái Đất, một lượng Gremlin khổng lồ đang không ngừng sinh trưởng ngày đêm.\n\nChuyển động của kim loại lỏng nhiệt độ cao tạo ra điện, rồi Gremlin hút lấy dòng điện đó để lớn lên. Những Gremlin đã trưởng thành lại bị nhiệt độ cao làm cho nóng chảy sền sệt, hòa lẫn vào kim loại lỏng.\n\nĐiểm mà cố Giáo sư Sataish chú ý nằm ở chính chỗ này."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "電気を吸って育つグレムリンは電気の塊であると考える事ができる。莫大な量のグレムリンが高温高圧下で金属と混ざり合った時の反応を、人類は知らない。\n\nグレムリンによって失われた磁気と似た働きをする力場を、グレムリンは作り出しているのではないか？\n\nこの理論は魔法金属の発見と研究によって補強され、学会で年々声を大きくしていった。\n\nグレムリンの干渉によって金属が影響を受け変質する。深海の水圧によって変質する深淵金アビスゴールドの例もある。\n\nならば、地核で生じたグレムリンが高温高圧下で液体金属と干渉し合い、未知の魔法金属に変化していたとしても何の不思議もない。",
+      "vi_text": "Gremlin ăn điện để sinh trưởng nên có thể xem chúng như những khối điện năng. Nhân loại chưa từng biết phản ứng gì sẽ xảy ra khi một lượng Gremlin khổng lồ hòa trộn với kim loại dưới điều kiện nhiệt độ và áp suất cực cao.\n\nLiệu Gremlin có đang tự tạo ra một trường lực có tác dụng tương tự như từ trường đã bị chính chúng làm biến mất hay không?\n\nLý thuyết này được củng cố thêm qua việc phát hiện và nghiên cứu kim loại ma pháp, ngày càng có nhiều tiếng nói ủng hộ trong giới học thuật qua từng năm.\n\nKim loại chịu ảnh hưởng từ sự can thiệp của Gremlin mà biến chất. Cũng đã có ví dụ về Abyss Gold bị biến chất dưới áp suất nước biển sâu.\n\nVậy thì dù Gremlin sinh ra trong lõi Trái Đất có tương tác qua lại với kim loại lỏng dưới nhiệt độ và áp suất cao để biến đổi thành một loại kim loại ma pháp chưa từng biết đến, cũng không có gì đáng ngạc nhiên."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "星の地核が、グレムリンによって変質し、何万年もかけて星の環境そのものを変貌させていく。\n\n実際には数式やら成分推定やらが絡んでくるからもっと複雑なのだが、ざっとこれが「サターイシュ真地核論」の概要だ。\n\n「OKだいたい分かった。\n\nつまり地球の核にクソデカグレムリンができている。\n\nそのグレムリンがドチャクソいっぱい特別な魔法金属を作っている。",
+      "vi_text": "Lõi của một hành tinh bị Gremlin làm cho biến chất, rồi trải qua hàng vạn năm dần biến đổi hoàn toàn môi trường của chính hành tinh đó.\n\nThực tế thì còn dính dáng tới công thức toán học và ước tính thành phần các kiểu nên phức tạp hơn nhiều, nhưng đại khái đó là nội dung tóm tắt của \"Thuyết Chân Địa Hạch Sataish\".\n\n\"OK, tôi hiểu sơ sơ rồi.\n\nTức là trong lõi Trái Đất đã hình thành một con Gremlin siêu to khổng lồ.\n\nCon Gremlin đó đang tạo ra nhiều vãi chưởng một loại kim loại ma pháp đặc biệt."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "その魔法金属が生み出す力場か、魔法金属そのものか。とにかくなんかそういうのが地脈の正体。\n\nこれで合ってる？」\n\n「素晴らしいまとめです。付け加えると、サターイシュ真地核論によれば地核で作られた魔法金属が地表に押し出されるか湧き出すかするまでに最短でも約５万年かかります。青さんが『地脈が薄い』と言っていた事にも説明がつきます。地球の地脈は、きっとまだ生まれたての赤ちゃんなんです。弱くて当然、薄くて当然なんですよ」\n\n教授が話を結び、俺とマモノくんはほへーっと感心の息を吐いた。\n\nなんとも壮大な話だった。５万年。想像もつかない途方もない年月だ。",
+      "vi_text": "Rồi thứ sinh ra từ kim loại ma pháp đó là trường lực, hay bản thân kim loại ma pháp đó luôn. Tóm lại đại khái thứ kiểu vậy chính là bản chất của địa mạch.\n\nHiểu thế có đúng không?\"\n\n\"Tóm tắt tuyệt vời đấy ạ. Nói thêm một chút thì theo Thuyết Chân Địa Hạch Sataish, kim loại ma pháp được tạo ra ở lõi Trái Đất phải mất ít nhất khoảng 50.000 năm mới đẩy được lên hoặc trào được ra bề mặt. Điều này cũng giải thích được chuyện chị Lam từng nói là 'địa mạch rất mỏng'. Địa mạch của Trái Đất chắc chắn vẫn chỉ như một đứa trẻ sơ sinh mới chào đời thôi. Yếu là đương nhiên, mỏng cũng là đương nhiên mà anh.\"\n\nGiáo sư vừa khép lại câu chuyện, tôi và Mamono-kun cùng thốt lên một tiếng \"Ồ~\" đầy thán phục.\n\nĐúng là một câu chuyện vĩ đại thật. 50.000 năm. Một quãng thời gian khổng lồ ngoài sức tưởng tượng."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "地球の電気が封じられ、魔物が現れ、魔法が広まり、環境は激変したと思っていた。しかし、まだまだ変化の途中だったらしい。\n\n魔法金属の使用を前提とした魔法があるのも納得だ。\n\n魔法文明では、きっと天然の魔法金属が採掘できるのだ。\n\n地球がこれから五万年以上かけて歩む道のりを歩み終えていて、色々な魔法金属が当たり前に使われていたのだ。\n\n人類が鉄や銅を当たり前に使うように。魔法文明にとっては魔法金属こそが普遍的で当たり前の金属だったに違いない。",
+      "vi_text": "Tôi từng nghĩ điện trên Trái Đất bị phong ấn, ma vật xuất hiện, ma pháp lan rộng, thế là môi trường đã biến đổi dữ dội rồi. Nhưng hóa ra mọi thứ vẫn còn đang ở giữa chừng quá trình biến đổi.\n\nCó những loại ma pháp lấy tiền đề sử dụng kim loại ma pháp cũng dễ hiểu thôi.\n\nỞ nền văn minh ma pháp, chắc chắn người ta có thể khai thác trực tiếp kim loại ma pháp tự nhiên.\n\nHành tinh đó đã đi hết chặng đường kéo dài hơn 50.000 năm mà Trái Đất sắp phải trải qua, nên việc sử dụng đủ loại kim loại ma pháp đã trở thành chuyện hiển nhiên.\n\nGiống như việc nhân loại dùng sắt hay đồng một cách bình thường vậy. Đối với nền văn minh ma pháp, kim loại ma pháp chắc chắn chính là thứ kim loại phổ thông và hiển nhiên nhất."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "色々と腑に落ちる話だった。\n\nしかし、まだ分からない事もある。\n\n俺が質問しようと挙手する前に、マモノくんが挙手して大日向センセーに尋ねた。\n\n「地脈の話は理解できました。しかし、黄金螺旋構造との関係は？　青の魔女様は黄金螺旋を通して自分の魔力が地脈と混ざり合ったと証言されたというお話でしたが」\n\n俺が聞きたい事を代わりに聞いてくれたマモノくんに、オコジョは満足そうに微笑んだ。",
+      "vi_text": "Đó là một câu chuyện giúp tôi thông suốt bao nhiêu điều.\n\nThế nhưng, vẫn còn chuyện chưa rõ.\n\nTrước khi tôi kịp giơ tay đặt câu hỏi, Mamono-kun đã giơ tay hỏi Ohinata-sensei trước.\n\n\"Về chuyện địa mạch thì tôi đã hiểu rồi ạ. Nhưng còn mối liên hệ với cấu trúc xoắn ốc vàng thì sao? Nghe nói Lam Phù Thủy-sama đã xác nhận rằng ma lực của ngài ấy hòa quyện với địa mạch thông qua xoắn ốc vàng mà?\"\n\nThấy Mamono-kun hỏi hộ đúng điều mình muốn hỏi, con chồn tuyết mỉm cười đầy hài lòng."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "「そこなんですよ。流石の着眼点です、マモノくんさん。結論から言えば、地脈と黄金螺旋の関係性は分かりません。\n\nサターイシュ真地核理論は紙上の理論であって、先日大利さんと青さんが地脈の存在を確認するまで理論が正しいのかどうかもハッキリしていませんでしたから。\n\n地脈との接続についてはサターイシュ真地核理論で触れられています。魔王グレムリンから分かるように、魔法文明は大変高度に発達していたはずです。その魔法文明が地脈のエネルギーや資源を全く利用していなかったとは考えにくい。人類だって地核由来の地磁気を技術に組み込んで利用していたわけですしね。方位磁石とか。\n\nその接続方法が黄金螺旋構造だったというのは新情報です。現状分かっている限りではフヨウさんの素材を使わないと接続が成立しませんし、地脈がまだ未熟なせいで接続が弱い。青さんレベルの魔力コントロール技術があって初めて存在を感じ取れる程度でしかありません。\n\n地脈と黄金螺旋の関係性についてはこれからの研究に期待ですね」",
+      "vi_text": "\"Chính là chỗ đó đấy ạ. Quả đúng là góc nhìn sắc bén, Mamono-kun-san. Nói thẳng từ kết luận luôn thì mối liên hệ giữa địa mạch và xoắn ốc vàng hiện vẫn chưa rõ.\n\nThuyết Chân Địa Hạch Sataish chỉ là lý thuyết trên giấy thôi, mãi tới hôm trước khi Oori-san và chị Lam xác nhận được sự tồn tại của địa mạch thì người ta mới rõ lý thuyết đó đúng hay sai.\n\nVề việc kết nối với địa mạch thì Thuyết Chân Địa Hạch Sataish cũng có nhắc tới. Cứ nhìn vào Gremlin Ma Vương là thấy, nền văn minh ma pháp hẳn đã phát triển ở trình độ cực kỳ cao. Rất khó tin nền văn minh ma pháp đó lại hoàn toàn không tận dụng nguồn năng lượng hay tài nguyên từ địa mạch. Ngay cả nhân loại cũng biết đưa địa từ bắt nguồn từ lõi Trái Đất vào công nghệ để sử dụng mà. Như la bàn chẳng hạn.\n\nPhương thức kết nối đó là cấu trúc xoắn ốc vàng, đây là một thông tin mới. Theo những gì hiện tại đã biết, nếu không dùng nguyên liệu của Fuyou-san thì không thể thiết lập kết nối, hơn nữa vì địa mạch còn non nớt nên kết nối rất yếu. Phải có kỹ thuật kiểm soát ma lực ở tầm chị Lam mới có thể cảm nhận được sự tồn tại của nó, và cũng chỉ dừng ở mức đó thôi.\n\nCòn về mối liên hệ giữa địa mạch và xoắn ốc vàng thì đành trông chờ vào các nghiên cứu sau này thôi ạ.\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "学者二人は質疑応答に満足したようで、アレコレと関連雑談を始める。\n\nいやいや、待ってくれよお二人さん。何を果報は寝て待てみたいな顔をしてるんだ？\n\n楽しいのはここからだろ？\n\n大日向教授はサターイシュ真地核論に詳しい。\n\nマモノくんは魔物や超越者が生まれつき持つ黄金螺旋構造に詳しい。",
+      "vi_text": "Hai vị học giả có vẻ đã thỏa mãn với màn hỏi đáp, bắt đầu chuyển sang tán gẫu đủ thứ chuyện liên quan.\n\nKhoan, khoan đã hai người kia ơi. Sao lại trưng ra cái vẻ mặt ngồi yên chờ vận may tự đến thế kia?\n\nChuyện hay mới chỉ bắt đầu từ đây thôi chứ?\n\nGiáo sư Ohinata thì rành về Thuyết Chân Địa Hạch Sataish.\n\nMamono-kun thì rành về cấu trúc xoắn ốc vàng mà ma vật và người siêu việt sở hữu từ bẩm sinh."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "そして俺はすごく器用。\n\n三人寄れば文殊の知恵って言うし。\n\n三人合わせれば謎を解き明かせると思わないか？\n\n「教授、マモノくん。話いいか？　マモノくんは石像依頼の報酬として半強制ぐらいで聞いて欲しいんだけど、ちょっと一緒に研究しないか？　杖を通して地脈にアクセスできてるなら、杖を使って地脈から無限の魔力を引き出したりできそうだと思うんだよ。つまり俺の杖をもっともっと進化させられる！　……かも知れない。な？　協力してくれないか」\n\n「あー、と。私は夜までには秩父山中に戻らないといけないので。本当にちょっとした協力しかできませんが、それで良ければ喜んで」",
+      "vi_text": "Còn tôi thì cực kỳ khéo tay.\n\nNgười ta vẫn nói ba cái đầu hơn một cái đầu mà.\n\nBa người chúng ta hợp sức lại lẽ nào không giải mã được bí ẩn này sao?\n\n\"Giáo sư, Mamono-kun, nói chuyện chút được không? Mamono-kun thì coi như nửa ép buộc tính vào thù lao vụ tượng đá giúp tôi nhé, hay là chúng ta cùng nhau nghiên cứu một chút đi? Nếu đã tiếp cận được địa mạch thông qua cây trượng, tôi nghĩ rất có thể sẽ dùng trượng rút ra nguồn ma lực vô tận từ địa mạch được đấy. Tức là tôi có thể nâng cấp cây trượng của mình tiến hóa hơn nữa! ...Biết đâu đấy. Nhỉ? Hai người hợp tác với tôi nhé?\"\n\n\"À, ừm. Tôi phải quay về vùng núi Chichibu trước khi trời tối. Nên thật sự chỉ hợp tác được một chút thôi, nếu thế mà vẫn ổn thì tôi rất sẵn lòng.\""
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 291,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291
+      ],
+      "jp_text": "「私も大丈夫ですよ。専門外なのでどこまでお役に立てるか分からないですけど、こんな面白そうな話見逃せません！」\n\n二人とも乗り気で安心する。\n\nノリの良い友達が増えて良かった。\n\nそうと決まれば善は急げだ。\n\nみんなで実験しようぜ！！",
+      "vi_text": "\"Em cũng không thành vấn đề ạ. Vì ngoài chuyên môn nên em không biết giúp được tới đâu, nhưng chuyện thú vị thế này thì không thể bỏ qua được!\"\n\nThấy cả hai đều hào hứng hưởng ứng, tôi thấy yên tâm hẳn.\n\nCó thêm những người bạn dễ bắt nhịp thế này thật tốt quá.\n\nĐã quyết định thế rồi thì bắt tay làm ngay thôi.\n\nCả đám cùng làm thí nghiệm nào!!"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "chapter": 111,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi - 'tôi'); đan xen giữa tự sự đời thường pha hài hước (đầu chương, cảnh chơi đùa của nhóm ma nhân, suy nghĩ về toán học), đối thoại phân tích khoa học trung tính (Ohinata Kei, Mamono-kun) và đoạn giải thích sinh học khách quan (tiến hóa hội tụ).",
+    "entity_pronouns": [
+      "Gazer-kun (dẫn truyện của Kenshi): gọi tên Gazer-kun hoặc dùng đại từ 'nó'.",
+      "Lam Phù Thủy nói với Tri Chu Phù Thủy và nhóm thí nghiệm: xưng 'tôi' (ngang hàng giữa hai phù thủy; giữ 'em' khi trích lời Hiyori nói riêng với Kenshi).",
+      "Mokutan ↔ Mamono-kun (lần đầu đối thoại trực tiếp): Mokutan tự xưng 'em' và gọi 'Mamono-kun'; Mamono-kun tự xưng 'tôi' và gọi 'Mokutan-san'.",
+      "Mamono-kun nhắc tới Fuyou (dạng trưởng thành): gọi 'Fuyou-san', đại từ thay thế 'cô ấy' (không dùng 'cô bé')."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Định ngữ nhánh trái dài và câu nhiều vế chồng chủ thể (expression-guide.md Mục 1.2, 1.3)",
+        "sample_lines": [4, 68, 70, 132, 186],
+        "guardrail": "Tách hoặc đặt định ngữ gọn kèm dấu phẩy đóng rõ ranh giới, đưa động từ nhận định chính lên sớm; không cắt bớt chi tiết hay làm lệch chủ thể."
+      },
+      {
+        "focus": "Chuyển chế độ giữa tự sự hài hước, giải thích sinh học/toán học trung tính và thoại phân tích (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [118, 122, 136, 186, 208],
+        "guardrail": "Giữ giọng trung tính gọn gàng ở đoạn tiến hóa hội tụ và mô tả biểu đồ (tránh từ đệm khẩu ngữ, 'chẳng', 'lắm'), chỉ giữ nét hóm hỉnh đúng vị trí có khẩu khí trong JP."
+      },
+      {
+        "focus": "Quy chuẩn hội thoại kéo dài nhiều đoạn, câu niệm chú, kính ngữ và ba chấm dài (style-guide.md Mục 5, 6, 7, 9)",
+        "sample_lines": [38, 42, 94, 194, 208],
+        "guardrail": "Thoại nhiều đoạn chỉ mở '\"' ở đoạn đầu và đóng '\"' ở đoạn cuối; giữ nguyên định dạng 'Bắn đi (A-a-a)!', hậu tố '-san'/'-sama', '......' cho chuỗi dài và '♡' ở thoại Fuyou."
+      },
+      {
+        "focus": "Tránh sáo ngữ dịch máy, đuôi cảm thán cấm và từ ngữ kiếm hiệp (expression-guide.md Mục 3.3, 3.4)",
+        "sample_lines": [58, 134, 162, 190, 220],
+        "guardrail": "Không dùng '...thật đấy', '...ghê', 'chết đi được', 'hễ', 'sụt giảm thê thảm', 'đại nhân', 'yêu thú'; chuyển quán ngữ JP ('机に齧りつく', 'モノを言う') sang diễn đạt Việt tự nhiên."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 4,
+      "jp_sentence": "大日向教授の提案で、俺は奥多摩の愉快な仲間達を招集し、黄金螺旋構造による地脈接続実験を行った。マモノくんの知見に基づき素材や螺旋の縮尺などを微妙に変えた黄金螺旋構造魔法杖を数十パターン制作し、片っ端から試していき、データを取るのである。",
+      "locked_vietnamese": "Theo đề xuất của Giáo sư Ohinata, tôi triệu tập những người bạn thú vị ở Okutama để tiến hành thí nghiệm kết nối địa mạch bằng cấu trúc xoắn ốc vàng. Dựa trên kiến thức của Mamono-kun, tôi chế tác hàng chục mẫu trượng phép cấu trúc xoắn ốc vàng với chất liệu hay tỷ lệ đường xoắn thay đổi đôi chút, rồi lần lượt thử hết từng cây để thu thập dữ liệu.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gọn hóa định ngữ nhánh trái dài cho hàng chục mẫu trượng phép; đã đọc xuôi VI rõ chủ thể 'tôi' và mạch hành động."
+    },
+    {
+      "jp_start_line": 68,
+      "jp_sentence": "火蜥蜴の時は四足歩行ゆえに持てなかった杖を持てるおかげか、すっかりハイテンションになってしまっているモクタンは理科の実験中に遊び始める小学生のようにハシャいでいる。",
+      "locked_vietnamese": "Có lẽ nhờ giờ đã cầm được cây trượng mà hồi còn là kỳ giông lửa đi bằng bốn chân không thể cầm, Mokutan hoàn toàn phấn khích, nô đùa hệt như học sinh tiểu học bắt đầu bày trò giữa giờ thí nghiệm môn khoa học.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa mệnh đề nguyên nhân lên trước và đóng dấu phẩy rõ ràng trước chủ ngữ Mokutan, tránh 'nổi'; đã đọc xuôi VI mạch lạc."
+    },
+    {
+      "jp_start_line": 70,
+      "jp_sentence": "まあモクタンが楽しんでるならいいか、と思っていると、地面にうつ伏せになり両手両足に杖を持って四杖流！　とか言い始めたモクタンをフヨウに任せたマモノくんがそっと俺の方に寄って来た。",
+      "locked_vietnamese": "Trong lúc tôi còn đang nghĩ thôi thì Mokutan vui là được, con bé đã nằm sấp xuống đất, cầm trượng bằng cả hai tay lẫn hai chân rồi bắt đầu hô \"Phái bốn trượng!\". Mamono-kun giao Mokutan lại cho Fuyou, rồi khẽ đi tới chỗ tôi.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách câu chồng ba tầng định ngữ và đổi chủ thể theo trình tự tự nhiên (tôi -> Mokutan -> Mamono-kun); đã đọc xuôi VI rõ từng chủ thể."
+    },
+    {
+      "jp_start_line": 132,
+      "jp_sentence": "結果だけで考えれば、フヨウと蜘蛛の魔女が持つ構造は、最適形状に辿り着くまでの進化の途上だったと言える。具体的には貴金属比にフィボナッチ数列を代入した数列に基づいて作図した螺旋構造こそが最適形状だと突き止めたのだ。",
+      "locked_vietnamese": "Xét riêng về kết quả, có thể nói cấu trúc của Fuyou và Tri Chu Phù Thủy vẫn đang trên đà tiến hóa để đạt tới hình dạng tối ưu. Cụ thể, tôi đã tìm ra rằng chính cấu trúc xoắn ốc dựng theo dãy số thu được khi thế dãy Fibonacci vào tỷ lệ kim loại quý mới là hình dạng tối ưu.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Đưa động từ nhận định 'tìm ra rằng' lên sớm để khóa khung nghĩa cho mệnh đề toán học dài; đã đọc xuôi VI chuẩn xác và mượt."
+    },
+    {
+      "jp_start_line": 186,
+      "jp_sentence": "グラフをざっと見た限りだと、五日おきに計測されたらしいマモノくんの身体能力データがじわじわ伸びている。特におかしな伸び方はしていない。体調による誤差というほど小さくは無いが、目を見張るほどにも大きくない。普通に筋トレすればこの程度は伸びるだろうな、という妥当な成長率に見える。",
+      "locked_vietnamese": "Nhìn lướt qua biểu đồ, dữ liệu năng lực thể chất của Mamono-kun, có vẻ được đo năm ngày một lần, đang tăng lên từng chút một. Cách tăng không có gì bất thường. Nó không nhỏ đến mức chỉ là sai số do thể trạng, nhưng cũng không lớn đến mức đáng kinh ngạc. Trông như một tốc độ tăng trưởng hợp lý mà nếu tập thể hình bình thường thì chắc cũng đạt được.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đóng cặp dấu phẩy cho phần bổ nghĩa chèn giữa chủ ngữ và vị ngữ, giữ giọng quan sát trung tính và tránh 'hễ'; đã đọc xuôi VI rõ nghĩa."
+    }
+  ]
+}

@@ -147,3 +147,5 @@
 | Mamono-kun | Ohinata Kei | **tôi** | **Giáo sư Ohinata** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, kính trọng, xưng tôi và gọi Giáo sư Ohinata hoặc Giáo sư (Chương 110) |
 | Ohinata Kei | Mamono-kun | **tôi** | **Mamono-kun-san** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, khiêm tốn, xưng tôi và gọi Mamono-kun-san (Chương 110) |
 | Mokutan | Gazer-kun | **mình** | **cậu** | Lần đầu gặp mặt tại nhà Kenshi; Mokutan trò chuyện thân thiện ngang hàng kiểu trẻ nhỏ, Gazer-kun chỉ đáp bằng tiếng kêu (Chương 110) |
+| Mamono-kun | Mokutan | **tôi** | **Mokutan-san** | Lịch sự, vui vẻ chiều theo chơi đấu kiếm giả cùng Mokutan trong buổi thí nghiệm tại Okutama (Chương 111). |
+| Mokutan | Mamono-kun | **em** | **Mamono-kun** | Hồn nhiên kiểu trẻ nhỏ, gọi thẳng tên và chơi đấu kiếm giả với Mamono-kun (Chương 111). |

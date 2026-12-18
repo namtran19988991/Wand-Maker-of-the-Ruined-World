@@ -246,7 +246,7 @@
 | スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 | 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
-| 試作魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
+| 試作魔王杖レフィクル / 魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul / Trượng Ma Vương Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
 | 治癒スクロール / 治癒魔法スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
@@ -450,6 +450,7 @@
 | 大島 / 大島研究所 / 伊豆大島 | **đảo Oshima / Viện nghiên cứu Oshima / đảo Izu Oshima** | Địa danh / Cơ sở | Hòn đảo biệt lập thuộc vùng hải đảo Tokyo cách bán đảo Izu hơn 20 km, nơi đặt cơ sở nghiên cứu bất hợp pháp của Kranom trên miệng núi lửa Mihara (Chương 104). |
 | 三原山 | **núi Mihara** | Địa danh | Ngọn núi lửa nằm ở trung tâm đảo Oshima, nơi Tứ Đầu Long Tiamat ngủ đông trước khi thức tỉnh (Chương 104). |
 | 秩父山中 | **Vùng núi Chichibu** | Địa danh | Khu vực núi Chichibu nơi đặt cơ sở cách ly và dự kiến xây trang trại nuôi Gazer-kun cùng ma vật hồn ma (Chương 108, 109, 110) |
+| 秩父牧場 | **Trang trại Chichibu** | Địa danh | Cơ sở chăn nuôi và nghiên cứu ma vật ở vùng núi Chichibu nơi Mamono-kun chuyển đến nhận công tác. |
 
 ---
 

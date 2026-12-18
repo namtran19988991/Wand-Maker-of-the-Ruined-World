@@ -1,0 +1,32 @@
+{
+  "agent": "novel-editor",
+  "chapter": 111,
+  "aligned_sha256": "6c06c331c7babdf5409f982bfc228f87202b6c48a5f21c8988ddbc7ab388a9d2",
+  "summary": "Bản dịch Chương 111 bám sát 100% nguyên tác, giữ đúng quy chuẩn niệm chú, thoại nhiều đoạn, hậu tố kính ngữ và giọng kể tự nhiên ở cả đoạn giải thích học thuật lẫn hội thoại. Chỉ phát hiện 3 lỗi nhỏ thuộc Trụ cột 1 về kết hợp từ sai chủ thể và vỏ danh từ dịch máy rải rác ở Block 1 và Block 8.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Có cả con của người siêu việt lẫn người xuất thân từ việc cấy Gremlin nên rất cân bằng.",
+      "proposed_text": "Có cả con của người siêu việt lẫn người có nguồn gốc từ cấy Gremlin nên rất cân bằng.",
+      "reason": "Cụm \"xuất thân từ việc cấy Gremlin\" sai kết hợp từ vì \"xuất thân\" không đi với thao tác cấy ghép, đồng thời kẹp vỏ danh từ \"việc\" thừa. Sửa thành \"có nguồn gốc từ cấy Gremlin\" để đúng nghĩa gốc 「由来」 và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 77,
+      "current_text": "Cả thí nghiệm, phân tích lẫn kiểm chứng đều rất bận rộn, còn dữ liệu về cấu trúc xoắn ốc vàng thì tích lũy nhanh thấy rõ đến mức thú vị.",
+      "proposed_text": "Chúng tôi bận rộn với cả thí nghiệm, phân tích lẫn kiểm chứng, còn dữ liệu về cấu trúc xoắn ốc vàng thì tích lũy nhanh thấy rõ đến mức thú vị.",
+      "reason": "Bám khung chủ đề của câu gốc khiến tính từ chỉ trạng thái con người \"bận rộn\" bị gắn nhầm vào các danh từ hành động \"thí nghiệm, phân tích, kiểm chứng\". Hiển minh hóa chủ thể \"Chúng tôi\" để đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 79,
+      "current_text": "Nhưng nội dung thí nghiệm có tính chất như thế.",
+      "proposed_text": "Nhưng nội dung thí nghiệm đã là như thế.",
+      "reason": "Cụm \"có tính chất như thế\" kẹp vỏ danh từ trừu tượng mơ hồ khi dịch cấu trúc 「内容が内容だ」. Đổi thành \"đã là như thế\" để câu gọn và rõ mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    }
+  ]
+}

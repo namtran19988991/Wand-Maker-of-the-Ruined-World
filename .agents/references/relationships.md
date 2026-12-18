@@ -8,22 +8,22 @@
 | Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ / Tính cách |
 |---|---|---|---|---|
 | Tôi (Nhân vật chính) | Độc giả / Tự thuật | tôi | — | Ngôi thứ nhất xuyên suốt, tự sự nội tâm. |
-| Oori Kenshi (Tôi) | Lam Phù Thủy | **anh** | **em** | Trước Chương 103: xưng "tôi" gọi "cô" (từ chương 37 gọi tên "Hiyori", khi đùa gọi "cô giáo"); từ Chương 103 trở đi: đối thoại trực tiếp xưng "anh", gọi "em" hoặc gọi tên "Hiyori"; trong độc thoại dẫn chuyện vẫn giữ ngôi kể "tôi", dùng "em ấy" thay cho "cô ấy" (vẫn giữ nguyên khi gọi trực tiếp tên "Hiyori" hoặc biệt danh như "Lam Phù Thủy"), tránh lạm dụng "cô ta". |
-| Lam Phù Thủy | Oori Kenshi | em (私) | anh | Lạnh lùng, sắc sảo nhưng trọng tình nghĩa. Trước Chương 103: đối thoại xưng "tôi", gọi "anh" hoặc "Oori"; từ Chương 103 trở đi: đối thoại trực tiếp xưng "em", gọi "anh" hoặc gọi theo họ "Oori"; trong độc thoại dẫn chuyện gọi là "cậu" hoặc "cậu ta". |
+| Oori Kenshi (Tôi) | Lam Phù Thủy | **anh** | **em** | [Nhắc đến: em ấy / Hiyori / Lam Phù Thủy (từ Ch 103, thay cho "cô ấy", tránh "cô ta")] Trước Chương 103: xưng "tôi" gọi "cô" (từ chương 37 gọi tên "Hiyori", khi đùa gọi "cô giáo"); từ Chương 103 trở đi: đối thoại trực tiếp xưng "anh", gọi "em" hoặc gọi tên "Hiyori"; trong độc thoại dẫn chuyện vẫn giữ ngôi kể "tôi". |
+| Lam Phù Thủy | Oori Kenshi | **em (私)** | **anh** | [Nhắc đến: cậu / cậu ta] Lạnh lùng, sắc sảo nhưng trọng tình nghĩa. Trước Chương 103: đối thoại xưng "tôi", gọi "anh" hoặc "Oori"; từ Chương 103 trở đi: đối thoại trực tiếp xưng "em", gọi "anh" hoặc gọi theo họ "Oori". |
 | Mục Ngọc Phù Thủy | Lam Phù Thủy | tôi | cô | Vô tư lự, hòa nhã; lúc thân mật gọi là "Ao-chan"; quan hệ bạn bè/đồng nghiệp thân thiết. |
 | Lam Phù Thủy | Mục Ngọc Phù Thủy | tôi | cô | Thẳng thắn, hơi lạnh lùng nhưng nể nang và quan tâm; xưng hô đồng cấp. |
 | Lam Phù Thủy | Tiên Tri Pháp Sư | tôi (私) | ông | Cứng rắn, dứt khoát; gọi "ông" hoặc "Tiên Tri"; không ưa trò hề chính trị nhưng tôn trọng đạo đức đối phương. |
 | Tiên Tri Pháp Sư | Lam Phù Thủy | tôi (俺) | cô | Uể oải, rệu rã, biết ơn và nể phục Lam Phù Thủy; lúc bị ma lực chảy ngược thì thoái lui nhận thức nói ngọng xưng "bé". |
 | Mục Ngọc Phù Thủy | Tiên Tri Pháp Sư | tôi | ông | Hòa nhã, đóng vai trò điều phối kết nối trong hội nghị; xưng hô đồng cấp. |
 | Tiên Tri Pháp Sư | Mục Ngọc Phù Thủy | tôi | cô | Lịch sự, xã giao đúng mực giữa những người cùng duy trì trật tự Tokyo. |
-| Oori Kenshi (Tôi) | Ohinata Kei | tôi (俺) | em | Gọi kính trọng xen lẫn trêu chọc; xưng "tôi - em" như người lớn với con nít; khi trang trọng gọi "Giáo sư Ohinata"; độc thoại gọi "con bé / Giáo sư Chồn Tuyết". |
+| Oori Kenshi (Tôi) | Ohinata Kei | **tôi (俺)** | **em** | [Nhắc đến: con bé / Giáo sư Chồn Tuyết; dạng chồn tuyết: chú chồn tuyết (không dùng "con chồn tuyết")] Gọi kính trọng xen lẫn trêu chọc; xưng "tôi - em" như người lớn với con nít; khi trang trọng gọi "Giáo sư Ohinata". |
 | Ohinata Kei | Oori Kenshi (Tôi) | em (私) | anh | Lễ phép, hồn nhiên, đam mê học thuật; luôn xưng "em - gọi anh" (khi trang trọng: xưng "em" - gọi "Oori-san") cả khi đối thoại lẫn viết thư. |
-| Lam Phù Thủy | Ohinata Kei | chị | Kei-chan | Cưng chiều, tin tưởng và bảo bọc Kei tuyệt đối như em gái nhỏ; xưng "chị - gọi Kei-chan"; trong lời kể dùng "cô bé" âu yếm thay vì "con bé". |
+| Lam Phù Thủy | Ohinata Kei | **chị** | **Kei-chan** | [Nhắc đến: cô bé (âu yếm, thay vì "con bé")] Cưng chiều, tin tưởng và bảo bọc Kei tuyệt đối như em gái nhỏ; xưng "chị - gọi Kei-chan". |
 | Ohinata Kei | Lam Phù Thủy | em (私) | chị Lam | Kính trọng, gần gũi và tin cậy; trường hợp ngoại lệ đặc biệt thể hiện sự thân mật, gọi là "chị Lam" cho cả hội thoại trực tiếp (青さん) lẫn viết thư thay vì ép thêm hậu tố -san (chỉ dùng "Lam Phù Thủy-san" khi trang trọng/mới quen). |
 | Ohinata Kei | Hấp Huyết Pháp Sư | cháu | bác Hấp Huyết | Lễ phép, kính trọng người quen cũ của cha và là ân nhân bảo trợ dự án nghiên cứu. |
 | Tiên Tri Pháp Sư | Ohinata Kei | chú | cháu | Hết lòng chiều chuộng và bảo vệ cô bé; khi trang trọng gọi là "Giáo sư Ohinata". |
 | Ohinata Kei | Tiên Tri Pháp Sư | cháu (私) | chú | Lễ phép, chững chạc; khi viết thư gọi thân mật là "bác Tiên Tri". |
-| Oori Kenshi (Tôi) | Long Phù Thủy | tôi (俺) | cô | Khi đối thoại xưng "tôi" gọi "cô"; trong độc thoại theo mối quan hệ hợp tác hiện tại dùng "cô ta" (thay cho "ả" / "ả ta" như thời điểm ban đầu bị bắt cóc). |
+| Oori Kenshi (Tôi) | Long Phù Thủy | **tôi (俺)** | **cô** | [Nhắc đến: cô ta (hợp tác hiện tại, thay cho "ả" / "ả ta" lúc đầu)] Khi đối thoại xưng "tôi" gọi "cô". |
 | Long Phù Thủy | Oori Kenshi (Tôi) | ta (私) | ngươi | Giọng thiếu nữ trong lốt rồng khổng lồ; tính tình tùy hứng, trẻ con nhưng ngang ngược; đuôi câu hay có "đấy / nè / đó" (なの); coi Kenshi là thợ làm đồ chơi riêng. |
 | Zaizen Kintarou | Long Phù Thủy | tôi (私) | Phù Thủy-sama | Cung kính, phụng sự chu toàn; khi dùng đại từ thay thế trong câu gọi là "ngài" (không dùng "cô"); ngầm thừa nhận tính cách Long Phù Thủy hơi khó đỡ. |
 | Long Phù Thủy | Zaizen Kintarou | ta (私) | Zaizen | Tin cậy giao việc quản lý nội chính, xưng hô cấp trên với cấp dưới, đuôi câu có "đấy / nè / đó" (なの). |
@@ -45,7 +45,7 @@
 | Dareda Kimi | Ohinata Kei | tôi | Giáo sư Ohinata | Kính trọng người sáng lập và phát triển trường đại học ma pháp, ngưỡng mộ thiên tài học thuật. |
 | Kyogoku Yamato | Đội viên tái chiếm Minato | tôi | các đồng chí | Dõng dạc, đĩnh đạc, mang phong thái người chỉ huy quân sự tiền tuyến. |
 | Đội viên tái chiếm Minato (Dareda...) | Kyogoku Yamato | tôi | Đội trưởng | Tuyệt đối tuân lệnh và tin cậy người chỉ huy mũi nhọn. |
-| Oori Kenshi (Tôi) | Hoa Phù Thủy | tôi (俺) | cô | Vụng giao tiếp, sợ bị giết, đối thoại lễ phép xen lẫn thực tế; trong độc thoại gọi là "cô ta". |
+| Oori Kenshi (Tôi) | Hoa Phù Thủy | **tôi (俺)** | **cô** | [Nhắc đến: cô ta] Vụng giao tiếp, sợ bị giết, đối thoại lễ phép xen lẫn thực tế. |
 | Hoa Phù Thủy | Oori Kenshi (Tôi) | ta (私) | cậu (貴方) | Điềm đạm, tao nhã, bí ẩn; cảm động vì Kenshi thấu hiểu và đắp mộ cho mầm non đầu lòng; ép Kenshi uống mật ngọt bí mật. |
 | Okyaku | Ohinata Kei | tôi (私) | cô | Tôn trọng vị thế học giả/Hiệu trưởng của Kei; khi trang trọng gọi "Giáo sư Ohinata"; trong suy nghĩ gọi "cô bé". |
 | Ohinata Kei | Okyaku | em (私) | anh | Lễ phép, hồn nhiên; gọi thân mật là "Ookami-san" vì cùng hội tai thú. |
@@ -53,7 +53,7 @@
 | Lam Phù Thủy | Okyaku | tôi (私) | anh | Lạnh lùng cảnh cáo không được chạm vào một đầu ngón tay của Kei. |
 | Okyaku | Mục Ngọc Phù Thủy | tôi (私) | cô | Lịch sự, hòa nhã trong cuộc họp trao đổi hỗ trợ phục hưng. |
 | Mục Ngọc Phù Thủy | Okyaku | tôi (私) | anh | Trưởng ban điều phối thân thiện, chu đáo đón tiếp sứ giả viện trợ. |
-| Oori Kenshi (Tôi) | Kế Hỏa Phù Thủy | tôi (俺) | cô | Ban đầu cảnh giác sợ bị lừa, sau nể sự hiểu biết hóa học và đồng cảm tính hướng nội; độc thoại gọi là "cô ấy", "cô bé", "Kế Hỏa". |
+| Oori Kenshi (Tôi) | Kế Hỏa Phù Thủy | **tôi (俺)** | **cô** | [Nhắc đến: cô ấy / cô bé / Kế Hỏa] Ban đầu cảnh giác sợ bị lừa, sau nể sự hiểu biết hóa học và đồng cảm tính hướng nội. |
 | Kế Hỏa Phù Thủy | Oori Kenshi (Tôi) | em (私) | anh thợ | Lễ phép, ngại ngùng; luôn xưng "em", gọi "anh thợ" (職人さん). |
 | Kế Hỏa Phù Thủy | Lam Phù Thủy | em (私) | chị Ao-chan-san | Fan cuồng từ thời Lam Phù Thủy làm người mẫu học sinh; cực kỳ sùng bái và gắn bó; gọi "chị Ao-chan-san" (青ちゃんさん). |
 | Lam Phù Thủy | Kế Hỏa Phù Thủy | tôi (私) | Kế Hỏa | Coi như em gái nhỏ ngoan ngoãn trong Hội Đồng Phù Thủy, quan tâm bảo bọc, gọi thẳng tên "Kế Hỏa". Khi thân thiết (trước đây/bình thường), xưng hô hoặc nhắc đến bằng "em", "em ấy", "cô bé", "con bé" (Chương 31, 79, 90). Khi đang giận dữ về hành vi sai trái của Kế Hỏa (như vụ "mây mưa phóng hỏa"), tự xưng "tôi", gọi trực tiếp là "cô" (hoặc "Kế Hỏa") và nhắc đến gián tiếp là "cô ta" (Chương 91–93). |
@@ -64,12 +64,12 @@
 | 石矢 (Ishiya) | Lam Phù Thủy | tôi (私) | Lam Phù Thủy-sama | Bác sĩ ma pháp khám bệnh, cung kính và giữ kẽ trước phù thủy cấp cao. |
 | 石矢 (Ishiya) | Oori Kenshi (Tôi) | tôi (私) | cậu | Bác sĩ đối với bệnh nhân trẻ tuổi, lịch sự, ân cần và chuyên nghiệp. |
 | Fuyou (Mầm non của Hoa Phù Thủy) | Oori Kenshi (Tôi) | con | chú | Tính tình ngây thơ, quấn quýt và quý mến Kenshi; gọi Kenshi là "chú" (おじさん), xưng "con" (hoặc tự xưng "người ta"); chuyển tới cắm rễ tại Okutama. |
-| Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | ta | nhóc | Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama; độc thoại gọi là "con bé", "con bé mầm non". |
+| Oori Kenshi (Tôi) | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **nhóc** | [Nhắc đến: con bé / con bé mầm non] Xem như đứa trẻ ngây thơ nhưng siêu mạnh mẽ; đồng ý cho định cư ở ngoài rìa sinh hoạt Okutama. |
 | Fuyou (Mầm non của Hoa Phù Thủy) | Lam Phù Thủy | **con** | **cô** | Giai đoạn nhỏ: lễ phép chào hỏi curtsy kiểu tiểu thư; tự xưng "con", gọi đối phương là "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy" (アオのまじょ). |
 | Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **con** | Giai đoạn nhỏ: ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Fuyou (khi trưởng thành) | Lam Phù Thủy | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy". |
 | Lam Phù Thủy | Fuyou (khi trưởng thành) | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng tên "Fuyou". |
-| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | anh | mấy đứa | Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp với cả đám xưng "anh" (hoặc "anh đây"), gọi "mấy đứa"; khi gọi riêng lẻ từng đứa, nếu không gọi trực tiếp tên thì dùng cách xưng hô "ta - nhóc"; khi độc thoại gọi "đám kỳ giông lửa", "mấy con kỳ giông lửa". |
+| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | **anh** | **mấy đứa** | [Nhắc đến: đám kỳ giông lửa / mấy con kỳ giông lửa] Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp với cả đám xưng "anh" (hoặc "anh đây"), gọi "mấy đứa"; khi gọi riêng lẻ từng đứa, nếu không gọi trực tiếp tên thì dùng cách xưng hô "ta - nhóc". |
 | Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |
 | Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
@@ -78,7 +78,7 @@
 | Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **anh** | Giọng bé gái dễ thương rụt rè, gọi anh hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |
 | Tri Chu Phù Thủy | Lam Phù Thủy | **tôi** | **cô** | Nói chuyện nhẹ nhàng, gọi đối phương là Lam Phù Thủy hoặc cô; đứng ra giảng hòa cho Kenshi. |
 | Lam Phù Thủy | Tri Chu Phù Thủy | **tôi** | **cô** | Ban đầu cáu kỉnh khi đang mắng Kenshi, sau đó cảm ơn vì đã hộ tống Kenshi; thái độ thẳng thắn. |
-| Oori Kenshi (Tôi) | Tiên Tri Pháp Sư | **tôi** | **ông** | Trong lời dẫn truyện hoặc độc thoại khi nhắc đến Tiên Tri Pháp Sư luôn dùng đại từ 'ông ấy' (hoặc 'ông ta', 'ông chú Tiên Tri'). |
+| Oori Kenshi (Tôi) | Tiên Tri Pháp Sư | **tôi** | **ông** | [Nhắc đến: ông ấy / ông ta / ông chú Tiên Tri] Trong lời dẫn truyện hoặc độc thoại luôn dùng nhóm đại từ trên khi nhắc đến Tiên Tri Pháp Sư. |
 | Ebina Akinori | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Tiếp đón trang trọng với tư cách chủ tiệm; trong suy nghĩ nội tâm gọi cô ấy hoặc Lam Phù Thủy. |
 | Lam Phù Thủy | Ebina Akinori | **tôi** | **anh** | Điềm tĩnh, ngắn gọn; tới mua Gremlin giúp 0933 và thanh toán bằng vụn ma thạch. |
 | Ebina Akinori | Ebina Shiori (Nhân Ngư Phù Thủy) | **em** | **chị** | Quan hệ chị em ruột; trong tự sự gọi là chị hoặc chị ấy. |
@@ -121,7 +121,7 @@
 | Tetsui Yuuma | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính cẩn, dùng kính ngữ trang trọng; đại từ thay thế trong câu gọi là 'ngài' (Chương 92). |
 | Lam Phù Thủy | Tetsui Yuuma | **tôi** | **ông** | Lịch sự, thẳng thắn với chủ sở hữu cao tuổi của Shinagawa Material (Chương 92). |
 | Tetsui Yuuma | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, nhã nhặn; lúc nghi ngờ là 0933 thì gọi là 'ngài', khi nghe tự nhận là người quen thì gọi là 'anh' (Chương 92). |
-| Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | Lễ phép nhưng lúng túng do ngại giao tiếp; trong độc thoại dẫn truyện gọi là 'Tetsui-san' hoặc 'ông cụ' (Chương 92). |
+| Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | [Nhắc đến: Tetsui-san / ông cụ] Lễ phép nhưng lúng túng do ngại giao tiếp (Chương 92). |
 | Sekitan | Oori Kenshi (Tôi) | **em** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |
 | Himori Maya | Yamagami Shouma | **em** | **anh** | Bạn thuở nhỏ, học dưới một khóa; gọi trực tiếp là 'Shouma-kun', thân mật và luôn động viên. |
 | Yamagami Shouma | Himori Maya | **anh** | **em** | Bạn thuở nhỏ, coi như em gái; gọi trực tiếp 'Maya' không kính ngữ, dẫn chuyện gọi 'Maya' hoặc 'cô ấy'. |
@@ -134,7 +134,7 @@
 | Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **cậu** | Thái độ lịch sự, nói năng điềm đạm như người trưởng thành bình thường khi tự giới thiệu (Chương 99, 100, 101). |
 | Mamono-kun | Tri Chu Phù Thủy | **tôi** | **cô** | Quen biết từ trước, gọi tôn trọng là Tri Chu Phù Thủy-sama; mong muốn cô cân nhắc lại cuộc điều tra ma vật tại Okutama (Chương 99). |
 | Tri Chu Phù Thủy | Mamono-kun | **tôi** | **anh** | Quen biết từ trước; lịch sự từ chối đề nghị điều tra sinh thái ở Okutama, gọi trực tiếp bằng tên kèm kính ngữ Mamono-kun-san và đứng ra đỡ lời giúp Kenshi (Chương 100). |
-| Oori Kenshi (Tôi) | Fuyou (khi trưởng thành) | **tôi** | **nhóc** | Giai đoạn trưởng thành (từ Chương 90): đối thoại tự xưng tôi, gọi nhóc hoặc gọi thẳng tên Fuyou; trong độc thoại và lời dẫn chuyện luôn gọi là con bé (đồng nhất từ Chương 90, tránh dùng em ấy hay cô ấy). |
+| Oori Kenshi (Tôi) | Fuyou (khi trưởng thành) | **tôi** | **nhóc** | [Nhắc đến: con bé (đồng nhất từ Ch 90, tránh "em ấy" / "cô ấy")] Giai đoạn trưởng thành (từ Chương 90): đối thoại tự xưng tôi, gọi nhóc hoặc gọi thẳng tên Fuyou. |
 | Fuyou (khi trưởng thành) | Oori Kenshi (Tôi) | **con** | **chú** | Giai đoạn trưởng thành (từ Chương 90): vẫn giữ thái độ thân thiết, quấn quýt như trước; đối thoại tự xưng con và gọi Kenshi là chú. |
 | Tiến sĩ Ashizawa | Miyabe Kuniaki | **tôi** | **Miyabe-kun** | Cấp trên trực tiếp tại Viện nghiên cứu Oshima; gọi bằng họ kèm hậu tố -kun (Chương 104). |
 | Miyabe Kuniaki | Tiến sĩ Ashizawa | **tôi** | **Tiến sĩ Ashizawa** | Cấp dưới lễ phép, dùng kính ngữ (Chương 104). |
@@ -144,3 +144,6 @@
 | Lam Phù Thủy | Mamono-kun | **tôi** | **anh** | Lạnh lùng, khó chịu vì anh nuôi giấu ma vật hạng Giáp 1; chấp nhận phương án của Oori nhưng cảnh cáo anh nhớ lời hứa (Chương 106). |
 | Huyễn Ảnh Pháp Sư | Tế Thạch Phù Thủy | **tôi** | **Sazarei-shi** | Bạn chung hội doujinshi cách biệt tuổi tác; đối thoại ngang hàng thân mật, thường gọi bằng bút danh Sazarei-shi (khi đùa gọi bà già); trong dẫn truyện gọi cô ấy hoặc Sazarei-shi. |
 | Tế Thạch Phù Thủy | Huyễn Ảnh Pháp Sư | **tôi** | **Maboro-shi** | Giọng nói đều đều, bản tính NEET vẽ doujinshi; đối thoại ngang hàng, gọi bằng bút danh Maboro-shi (khi tức giận vì bị gọi bà già thì đòi gọi chị gái và gọi đối phương là nhóc con). |
+| Mamono-kun | Ohinata Kei | **tôi** | **Giáo sư Ohinata** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, kính trọng, xưng tôi và gọi Giáo sư Ohinata hoặc Giáo sư (Chương 110) |
+| Ohinata Kei | Mamono-kun | **tôi** | **Mamono-kun-san** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, khiêm tốn, xưng tôi và gọi Mamono-kun-san (Chương 110) |
+| Mokutan | Gazer-kun | **mình** | **cậu** | Lần đầu gặp mặt tại nhà Kenshi; Mokutan trò chuyện thân thiện ngang hàng kiểu trẻ nhỏ, Gazer-kun chỉ đáp bằng tiếng kêu (Chương 110) |

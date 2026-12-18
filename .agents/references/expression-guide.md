@@ -130,16 +130,16 @@ Các thao tác cốt lõi khi cần tái cấu trúc (chỉ sửa vừa đủ, k
   - VI: *“Bên trong trường lực này, mọi loại ma pháp đều bị giảm uy lực.”* *(Tránh: “Bên trong trường lực này, uy lực của ma pháp bị suy giảm một cách không phân biệt.”)*
 
 ### 3.3. Tái Cấu Trúc Câu Hỏi và Câu Bộc Lộ Cảm Xúc Trực Diện
-- **Dấu hiệu nhận diện:** Câu hỏi nhắc lời/chất vấn (`〜と言ったな？`, `〜って言ったじゃん`), câu hỏi gợi đồng thuận hoặc tu từ bác bỏ (`〜だろ？`, `〜場合か？`, `なんで〜？`), và câu bộc lộ cảm xúc/đánh giá trực tiếp (`〜んだよな`, `〜な`, `〜ぜ`, nhượng bộ `〜だが`) trong thoại hoặc độc thoại.
-- **Lỗi bám máy:** Mở đầu câu hỏi khuyết chủ ngữ bằng `"Bảo là..."`, bám khung tuyến tính rồi đắp đuôi kép `"...đấy chứ?"` / `"...đâu chứ?"` vào câu khẳng định hoặc bác bỏ, hoặc dùng `"...thật đấy"` làm đuôi mặc định cho mọi câu cảm xúc và vế nhượng bộ (kể cả khi né `"lắm"`).
+- **Dấu hiệu nhận diện:** Câu hỏi nhắc lời/chất vấn (`〜と言ったな？`, `〜って言ったじゃん`), câu hỏi gợi đồng thuận hoặc tu từ bác bỏ (`〜だろ？`, `〜場合か？`, `なんで〜？`), và câu bộc lộ cảm xúc/đánh giá trực tiếp (`〜んだよな`, `〜な`, `〜ね`, `〜ねぇ`, `〜じゃん`, `〜ぜ`, `すごい`, nhượng bộ `〜だが`) trong thoại hoặc độc thoại.
+- **Lỗi bám máy:** Mở đầu câu hỏi khuyết chủ ngữ bằng `"Bảo là..."`, bám khung tuyến tính rồi đắp đuôi kép `"...đấy chứ?"` / `"...đâu chứ?"` vào câu khẳng định hoặc bác bỏ, hoặc dùng `"...thật đấy"`, cấu trúc cảm thán đệm đuôi `"...ghê"` (`"...ghê nhỉ"`, `"...ghê lắm"`, `"...ghê thật"`, `"...ghê cơ"`) làm đuôi mặc định cho mọi câu cảm xúc và vế nhượng bộ (kể cả khi né `"lắm"`).
 - **Cách xử lý:** Đổi lại đúng khung câu tiếng Việt theo mục đích phát ngôn thay vì chỉ bỏ/thay 1–2 chữ cuối câu:
   - *Câu hỏi & chất vấn:* Dùng khung đúng thì và lực hỏi trực diện (`Đã nói là... nhỉ?`, `...đúng không?`, `Đây có phải lúc... đâu?`, `Chẳng phải... sao?`). *(Ngoại lệ: giữ `"Không phải ... đấy chứ?"` / `"Không ... đâu chứ?"` khi biểu đạt nghi vấn lo ngại phủ định `〜ではないんだよな？` / `〜ないな？`, và giữ `"bảo là"` trong câu kể/thoại có chủ ngữ rõ.)*
-  - *Câu bộc lộ cảm xúc & nhượng bộ:* Đặt sắc thái trực tiếp ở trọng tâm câu (`rất + [tính từ]`, `thật + [tính từ] khi...`, hoặc chốt gọn `...thật` / `...đấy`); với vế nhượng bộ dùng `"đúng là có..., nhưng..."` hoặc nêu thẳng sự việc. *(Ngoại lệ: giữ `"thật đấy"` khi mang nghĩa thực `本当` / `マジで` hoặc câu cảm thán ngắn trầm trồ/ngao ngán thật sự tự nhiên.)*
+  - *Câu bộc lộ cảm xúc & nhượng bộ:* Đặt sắc thái trực tiếp ở trọng tâm câu (`rất + [tính từ]`, `thật + [tính từ] khi...`, hoặc chốt gọn `...thật` / `...đấy` / `...quá nhỉ`); không dùng cấu trúc cảm thán đệm đuôi `"...ghê"` (`"...ghê nhỉ"`, `"...ghê lắm"`, `"...ghê thật"` — vẫn dùng bình thường các tính từ nghĩa thực như `"ghê rợn"`, `"ghê tởm"`, `"ghê gớm"`, `"hơi ghê"`). Với vế nhượng bộ dùng `"đúng là có..., nhưng..."` hoặc nêu thẳng sự việc. *(Ngoại lệ: giữ `"thật đấy"` khi mang nghĩa thực `本当` / `マジで` hoặc câu cảm thán ngắn trầm trồ/ngao ngán thật sự tự nhiên.)*
 - **Ví dụ JP–VI:**
   - JP: `ゆっくり関係を進めようと言ったな？　アレは嘘だ`
   - VI: *“Đã nói là sẽ từ từ phát triển mối quan hệ nhỉ? Nói dối đấy.”* *(Tránh: “Bảo là sẽ từ từ phát triển mối quan hệ đúng không? Nói dối đấy.”)*
   - JP: `映画とかアニメでたまにあるだろ？　ああいうの見ているとイライラするんだよな。そんな事やってる場合か？`
-  - VI: *“Trong phim ảnh hay anime thỉnh thoảng vẫn có đúng không? Xem mấy cảnh như thế tôi thấy rất bực mình. Đây có phải lúc làm chuyện đó đâu?”* *(Tránh: “...vẫn có đấy chứ? ...bực mình thật đấy. Có phải lúc làm chuyện đó đâu chứ?”)*
+  - VI: *“Trong phim ảnh hay anime thỉnh thoảng vẫn có đúng không? Xem mấy cảnh như thế tôi thấy rất bực mình. Đây có phải lúc làm chuyện đó đâu?”* *(Tránh: “...vẫn có đấy chứ? ...bực mình thật đấy / bực mình ghê. Có phải lúc làm chuyện đó đâu chứ?”)*
 
 ### 3.4. Chuyển Đổi Tương Đương Quán Ngữ và Phép Ví Von Cố Định
 - **Dấu hiệu nhận diện:** Chính câu gốc tiếng Nhật sử dụng quán ngữ, kết hợp từ quen miệng hoặc phép ví von đời thường cố định (`気絶するように眠る`, `ひとっ風呂浴びる`, `焼け石に水`...) trong sinh hoạt đời thường, hội thoại hoặc tự sự.

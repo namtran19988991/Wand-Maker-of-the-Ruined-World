@@ -100,6 +100,8 @@
 | `」とか言われ` / `」と言われ` / `」って感じ` / `」みたいな` | `... kiểu "<câu thoại / trích dẫn được nhắc đến>"` | *nếu có người nói với tôi rằng "...", như "...", được "..." (diễn đạt tự nhiên theo ngữ cảnh)* | [Rà theo ngữ cảnh] Tránh lối dẫn lời thoại/trích dẫn máy móc `... kiểu "..."`; chỉ áp dụng khi có câu thoại/trích dẫn đặt trong ngoặc ngay sau "kiểu", bỏ "kiểu" và chuyển sang câu chủ động hoặc dùng "như" / "với hàm ý". |
 | `〜と` / `〜たら` | *hễ* | *nếu, khi, đến lúc* | Hạn chế "hễ" mang sắc thái cũ/sách vở; chọn liên từ điều kiện hiện đại phù hợp quan hệ trong câu (vd: `雨が降ったら` → "nếu trời mưa", `時間になったら` → "đến giờ thì..."). |
 | `怪しい` / `不審` | *khả nghi* | *đáng ngờ* | "Đáng ngờ" thuần Việt, tự nhiên hơn "khả nghi" (vốn nặng tính hành chính/dịch cứng). |
+| `〜ね` / `〜ねぇ` / `〜じゃん` / `すごい` | *ghê nhỉ, ghê lắm, ghê cơ, ghê ta* | *rất [tính từ], ...thật đấy, ...quá nhỉ, ...thật, ...đấy* | Không dùng cấu trúc cảm thán đệm đuôi "...ghê" trong lời thoại/độc thoại; đặt sắc thái trực tiếp ở trọng tâm câu theo `expression-guide.md` Mục 3.3 (vẫn dùng bình thường tính từ nghĩa thực như "ghê rợn", "ghê tởm", "ghê gớm", "hơi ghê"). |
+| `〜ね` / `〜な` / `すごい` (cảm thán đuôi) | *ghê thật, ghê quá, ghê vậy* | *rất [tính từ], ...thật đấy, ...quá, ...vậy* | [Rà theo ngữ cảnh] Không dùng khi "ghê" là đuôi cảm thán gắn sau tính từ/động từ khác (vd: "lớn ghê thật", "vui ghê quá") theo `expression-guide.md` Mục 3.3; chỉ giữ khi "ghê" là tính từ nghĩa thực (vd: "nhưng ghê quá", "ma nhân đúng là ghê thật"). |
 
 ---
 

@@ -136,9 +136,12 @@
 | 発情魔法 | **Ma pháp kích dục** | Ma pháp đặc thù | Ma pháp thúc đẩy sinh sản/kích thích ham muốn, được Đại Học Ma Thú Hokkaido dùng để lai tạo chim én túi từ chim sẻ túi. |
 | 静電気体質 | **thể chất tĩnh điện** | Thể chất / Tố chất | Tố chất bẩm sinh điều kiện để biến dị thành người siêu việt; không có tiền lệ bộc phát về sau thay vì có sẵn từ bẩm sinh. |
 | 追い風魔法 | **Ma pháp gió xuôi** | Ma pháp hỗ trợ | Ma pháp tạo luồng gió đẩy phía sau giúp tăng tốc độ di chuyển đường dài cùng ma pháp tự cường hóa (Chương 106). |
-| 黄金螺旋構造 | **Cấu trúc xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
+| 黄金螺旋構造 / 黄金螺旋 | **Cấu trúc xoắn ốc vàng / Đường xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
 | 地脈 | **Địa mạch** | Khái niệm ma pháp | Dòng chảy sức mạnh lớn bên trong hành tinh mà Hiyori lần đầu cảm nhận được qua Kyanos đã tích hợp cấu trúc xoắn ốc vàng (Chương 109). |
 | サターイシュ真地核論 / サターイシュ真地核理論 | **Thuyết Chân Địa Hạch Sataish** | Học thuyết / Ma pháp học | Học thuyết do cố Giáo sư Sataish (Ấn Độ) công bố 70 năm trước, cho rằng Gremlin đã xuyên vào lõi Trái Đất và biến đổi kim loại lỏng thành kim loại ma pháp cùng trường lực địa mạch (Chương 110, chờ duyệt) |
+| 魔法螺旋 | **Xoắn ốc ma pháp / Cấu trúc xoắn ốc ma pháp** | Khái niệm / Cấu trúc ma pháp | Tên gọi chính thức của cấu trúc hình dạng tối ưu dựa trên đường xoắn ốc vàng dùng để kết nối với địa mạch và cường hóa cơ thể, được công bố toàn cầu (Chương 111, 112). |
+| 地脈鍛錬 | **Rèn luyện địa mạch** | Cơ chế cường hóa | Phương pháp hòa trộn ma lực địa mạch với ma lực bản thân để thẩm thấu vào cơ thể, giúp cường hóa thể chất thường trực nhưng làm giảm vĩnh viễn giới hạn rèn luyện ma lực tối đa (Chương 112). |
+| 部分変異 | **Biến dị bộ phận** | Lĩnh vực nghiên cứu ma pháp | Lĩnh vực nghiên cứu của Khoa Biến dị thuộc Đại Học Ma Pháp Tokyo, chỉ làm biến dị một bộ phận cơ thể (như tay, chân, cổ họng) thay vì toàn thân, được kỳ vọng ứng dụng vào rèn luyện địa mạch bộ phận (Chương 88, 112). |
 
 ---
 

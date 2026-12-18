@@ -1,0 +1,77 @@
+{
+  "chapter": 112,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất 'tôi' (Oori Kenshi): đan xen tự sự đời thường hài hước/tự trào (chuyện Mamono-kun bận rộn, đối đáp tình cảm với Hiyori, suy diễn về Giáo sư Ohinata) với các đoạn thuyết minh cơ chế ma pháp trung tính, gãy gọn (rèn luyện địa mạch, giới hạn ma lực, biến dị bộ phận) và tường thuật lịch sử ma thạch.",
+    "entity_pronouns": [
+      "Hiyori (Lam Phù Thủy): đối thoại Kenshi xưng 'anh' - gọi 'em'/'Hiyori', Hiyori xưng 'em' - gọi 'anh'/'Oori'; trong dẫn truyện/độc thoại nhắc đến bằng 'Hiyori' hoặc 'em ấy' (tuyệt đối không dùng 'cô ấy'/'cô ta').",
+      "Ohinata Kei (Giáo sư Ohinata): đối thoại Kenshi xưng 'tôi' - gọi 'em'/'giáo sư', Kei xưng 'em' - gọi 'anh'/'Oori-san' (gọi Hoa Phù Thủy là 'Hoa Phù Thủy-san', gọi Mamono-kun là 'Mamono-kun-san'); dẫn truyện gọi 'Giáo sư Ohinata'/'giáo sư'.",
+      "Nhân vật nhắc gián tiếp: Mamono-kun -> 'anh ấy'; Hoa Phù Thủy -> 'cô ta'; Fuyou -> 'con bé'; Tri Chu Phù Thủy -> 'Tri Chu Phù Thủy'/'Nhện-san'; Gazer-kun -> 'nó'; Mokutan -> 'đứa nhóc'/'nó'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản giữa độc thoại hài hước và thuyết minh cơ chế ma pháp trung tính (expression-guide.md Mục 2.1, Mục 2.2)",
+        "sample_lines": [84, 168, 206],
+        "guardrail": "Giữ giọng khách quan, từ vựng phổ thông gãy gọn ở đoạn giải thích rèn luyện địa mạch/biến dị bộ phận (hạn chế 'chẳng', 'lắm', tiếng lóng); chỉ giữ khẩu khí hài hước hoặc phân tích nghiêm túc giả tạo ở đoạn độc thoại cảm xúc của Kenshi."
+      },
+      {
+        "focus": "Hội thoại kéo dài nhiều đoạn và dấu ngoặc trích dẫn/ba chấm dài (style-guide.md Mục 5, Mục 6)",
+        "sample_lines": [102, 156, 308],
+        "guardrail": "Mở ngoặc kép ở đầu đoạn 156 (đóng cuối 158) và mở đầu 308 (chỉ đóng cuối 314), không đóng/mở lại ở các đoạn giữa; đổi 『...』 trong thoại dòng 116 thành nháy đơn '...'; đổi …………。 ở dòng 102, 120 thành '...... ' và ～ dòng 46 thành '~'."
+      },
+      {
+        "focus": "Câu ghép nhiều tầng định ngữ nhánh trái và danh từ hóa trong văn giải thích (expression-guide.md Mục 1.2, Mục 3.2)",
+        "sample_lines": [20, 194, 384],
+        "guardrail": "Đóng cặp dấu phẩy cho mệnh đề bổ nghĩa dài kẹp giữa câu (như dòng 304, 384) và lược bỏ vỏ danh từ rỗng ('〜する事により', '〜する事になる'), nhưng giữ nguyên khớp nối tự nhiên ('việc...', 'được...') để câu kỹ thuật không bị nén khô."
+      },
+      {
+        "focus": "Bẫy dẫn trích dẫn 'みたいな', quán ngữ cố định và từ cấm dễ trượt (expression-guide.md Mục 3.3, Mục 3.4)",
+        "sample_lines": [56, 60, 106],
+        "guardrail": "Dòng 106 không dịch '... kiểu \"...\"' (dùng 'Đại loại là \"...\"'); chuyển quán ngữ 'くわばら、くわばら' (dòng 56) và '対岸の火事' (dòng 60) sang cách nói tiếng Việt tự nhiên không dùng thành ngữ Hán-Việt 4 chữ; tránh 'công trạng', 'huyền quan', 'yếu nhân', 'vả lại', 'hơn bao giờ hết'."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 20,
+      "jp_sentence": "魔法螺旋に関する規制を早急に確立しないとマジカル・ムキムキ・犯罪者グループが暴れ散らかすリスクがあるし、魔法螺旋杖の製造・研究に関する利権問題もややこしい。",
+      "locked_vietnamese": "Nếu không sớm thiết lập quy định quản lý xoắn ốc ma pháp, sẽ có nguy cơ xuất hiện các băng nhóm tội phạm cơ bắp phép thuật đi quậy phá khắp nơi, mà vấn đề quyền lợi xoay quanh việc chế tạo và nghiên cứu trượng xoắn ốc ma pháp cũng rất rắc rối.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Giữ quan hệ liệt kê song hành '〜し' và sắc thái hài hước của cụm 'マジカル・ムキムキ・犯罪者グループ', đọc xuôi rõ chủ thể."
+    },
+    {
+      "jp_start_line": 84,
+      "jp_sentence": "従って、1vs1の形を作る事により初めて、お互いにリソースの全てをお互いに割くいわゆる「二人だけの空間」を形成する事ができるのである。",
+      "locked_vietnamese": "Do đó, chỉ khi tạo ra cục diện 1 đấu 1, hai bên mới có thể dồn toàn bộ nguồn lực cho nhau để hình thành thứ gọi là \"không gian chỉ có hai người\".",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Lược vỏ danh từ hóa '〜する事により/〜する事ができる' nhưng giữ giọng lập luận nghiêm túc giả tạo đặc trưng của Kenshi."
+    },
+    {
+      "jp_start_line": 106,
+      "jp_sentence": "子供に優しく言い聞かせるように言われ、前に大日向教授に同じような事を言われたのを思い出す。「言葉の意図を直接相手に尋ねるのは、キャッチボール中にボールを手渡しするようなものだから良くない」みたいな。",
+      "locked_vietnamese": "Nghe em ấy nhẹ nhàng khuyên bảo như đang dỗ trẻ con, tôi chợt nhớ trước đây Giáo sư Ohinata cũng từng nói với mình điều tương tự. Đại loại là \"Hỏi thẳng đối phương dụng ý câu nói cũng giống như mang bóng đến trao tận tay lúc đang chơi ném bắt bóng vậy, không hay đâu\".",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Chuyển bị động kép sang chủ động tự nhiên, hiển minh hóa 'em ấy' (Hiyori) và tránh bẫy dẫn trích dẫn '... kiểu \"...\"'."
+    },
+    {
+      "jp_start_line": 194,
+      "jp_sentence": "また、超越者の平均肉体強度が強化限界値であると仮定し、一般人と魔人の地脈鍛錬による身体強化率と魔力減少率と照らし合わせると、約3000Kを地脈鍛錬に費やせば超越者並の身体性能に達すると算出できる。",
+      "locked_vietnamese": "Ngoài ra, nếu giả định cường độ thể chất trung bình của người siêu việt là giới hạn cường hóa, rồi đối chiếu với tỷ lệ cường hóa cơ thể và tỷ lệ giảm ma lực khi người thường cùng ma nhân rèn luyện địa mạch, có thể tính ra rằng cần tiêu tốn khoảng 3000K vào rèn luyện địa mạch để đạt tới năng lực cơ thể ngang ngửa người siêu việt.",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Tách lớp bổ nghĩa kỹ thuật rõ ràng, tránh từ cấm 'vả lại' cho 'また' và giữ giọng thuyết minh khách quan."
+    },
+    {
+      "jp_start_line": 304,
+      "jp_sentence": "その二つのうちの一つを持っている花の魔女は、極めて稀少な魔石の原石を様々な研究機関に貸し出す事で、強力なコネクションや財貨を獲得しているという。",
+      "locked_vietnamese": "Nghe nói Hoa Phù Thủy, người đang nắm giữ một trong hai viên đó, đã thu về nhiều mối quan hệ quyền lực lẫn tiền của nhờ cho các cơ quan nghiên cứu khác nhau mượn viên ma thạch thô cực kỳ quý hiếm này.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đóng cặp dấu phẩy quanh định ngữ bổ nghĩa cho Hoa Phù Thủy và giữ sắc thái tường thuật gián tiếp '〜という' bằng 'Nghe nói'."
+    },
+    {
+      "jp_start_line": 384,
+      "jp_sentence": "自分の妄想で恥ずかしくなってしまったので、玄関先で棒立ちして百面相をする俺を見つけて不思議そうな顔をするモクタンを肩車して散歩に出かけた。",
+      "locked_vietnamese": "Tự thấy xấu hổ vì màn tưởng tượng của chính mình, tôi bèn kiệu Mokutan, đứa nhóc đang nhìn với vẻ mặt khó hiểu khi bắt gặp tôi đứng đực trước cửa đổi đủ kiểu biểu cảm, lên vai rồi ra ngoài đi dạo.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gỡ chuỗi định ngữ chồng 2 tầng quanh Mokutan bằng cặp dấu phẩy, dịch '肩車して' thành 'kiệu ... lên vai' và tránh từ cấm 'huyền quan'."
+    }
+  ]
+}

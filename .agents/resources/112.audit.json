@@ -1,0 +1,224 @@
+{
+  "agent": "novel-editor",
+  "chapter": 112,
+  "aligned_sha256": "74740941e79fc4d9c2976b937f4ffcf08f46e23e093624e9a08f2d21b727cca5",
+  "summary": "Đã đối chiếu lại đủ 30 block (Block #0–#29) trên bản 112.aligned.json cập nhật thuật ngữ 'cấu trúc xoắn ốc ma pháp'; cảnh báo dung lượng 0.90 ở Block 1 Đoạn 2 bắt nguồn từ thuật ngữ chốt này nên giữ nguyên theo quy chuẩn đủ nghĩa. Giữ nguyên 27 đề xuất sửa lỗi khuyết chủ thể, đặt lệch cụm bổ nghĩa, xung đột đại từ, dịch bám chữ sai sắc thái và vài chỗ lặp/bồi từ hoặc lệch giọng cục bộ (đã cập nhật khớp text ở đề xuất #2 và #4).",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 15,
+      "current_text": "Không chỉ phát huy tác dụng lớn trong các công việc lao động chân tay đơn thuần, khả năng nâng cao sức mạnh quân đội từ tận gốc rễ cũng rất hấp dẫn.",
+      "proposed_text": "Điều đó không chỉ phát huy tác dụng lớn trong các công việc lao động chân tay đơn thuần, mà khả năng nâng cao sức mạnh quân đội từ nền tảng cũng rất hấp dẫn.",
+      "reason": "Vế mở đầu 'Không chỉ phát huy tác dụng lớn...' bị khuyết chủ ngữ nên dễ dính sang chủ ngữ 'khả năng nâng cao sức mạnh quân đội' ở vế sau, đồng thời cụm 'từ tận gốc rễ' thừa từ 'tận' và lệch hình ảnh của '根本的に底上げ' (nâng từ nền tảng). Bổ sung chủ thể quy chiếu tối thiểu 'Điều đó' và đổi sang 'từ nền tảng' cho chuẩn nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 2,
+      "line_approx": 23,
+      "current_text": "Sau khi bàn bạc với Hiyori, tôi đã nhờ thống nhất coi người phát hiện ra cấu trúc xoắn ốc ma pháp (kết nối địa mạch và cường hóa cơ thể nhờ kết nối đó) là Mamono-kun.",
+      "proposed_text": "Sau khi bàn bạc với Hiyori, tôi đã nhờ thu xếp để Mamono-kun được xem là người phát hiện ra cấu trúc xoắn ốc ma pháp (kết nối địa mạch và cường hóa cơ thể nhờ kết nối đó).",
+      "reason": "Cụm 'nhờ thống nhất coi' gượng kiểu dịch bám từng mảnh chữ của '〜という事にしてもらった'. Đổi sang 'nhờ thu xếp để Mamono-kun được xem là...' cho tự nhiên và đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 29,
+      "current_text": "Giống như đã nộp tiền bảo lãnh vậy, từ giờ Mamono-kun có thể tự do tới Okutama chơi mà không cần lúc nào cũng phải chịu sự giám sát đi kèm của Hiyori nữa.",
+      "proposed_text": "Giống như đã nộp tiền bảo lãnh vậy, từ giờ Mamono-kun có thể tự do tới Okutama chơi mà không cần lúc nào cũng phải có Hiyori đi cùng giám sát nữa.",
+      "reason": "Cụm danh từ hóa 'chịu sự giám sát đi kèm của Hiyori' gượng và dễ hiểu nhầm 'đi kèm' bổ nghĩa cho 'sự giám sát'. Đổi thành 'có Hiyori đi cùng giám sát' để trả đúng hành động Hiyori đi theo giám sát trong gốc '監視同行'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 4,
+      "line_approx": 37,
+      "current_text": "Nghe kể lại cảnh bận rộn đến phát khiếp đó, tôi không kìm được mà nghĩ thầm rằng ném hết thành tích phát hiện cấu trúc xoắn ốc ma pháp sang cho Mamono-kun đúng là may quá~.",
+      "proposed_text": "Nghe kể lại cảnh bận rộn đến phát khiếp đó, tôi không khỏi nghĩ: ném thành tích phát hiện cấu trúc xoắn ốc ma pháp sang cho Mamono-kun đúng là may quá~.",
+      "reason": "Cụm 'không kìm được mà nghĩ thầm rằng' nặng vết dịch máy từ '〜と思わずにはいられない', lại đặt 'rằng' trước ngữ khí kéo âm '~', đồng thời bồi thêm 'hết' không có trong gốc. Rút gọn thành 'tôi không khỏi nghĩ:' cho gọn và thuận giọng tự sự.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 41,
+      "current_text": "Tôi có Hiyori với Tri Chu Phù Thủy làm đầu mối đối ngoại, chặn hết đủ thứ chuyện phiền phức giúp rồi, nên mới có thể ung dung sống nhàn nhã trong căn nhà riêng ở Okutama thế này.",
+      "proposed_text": "Tôi có Hiyori với Tri Chu Phù Thủy làm đầu mối đối ngoại, chặn hết đủ thứ chuyện phiền phức giúp rồi, nên mới có thể sống thảnh thơi trong căn nhà riêng ở Okutama thế này.",
+      "reason": "Lặp hai cụm đồng nghĩa 'ung dung' và 'nhàn nhã' cho một trạng thái 'のほほんと' trong nguyên tác. Gọt gọn thành 'sống thảnh thơi'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 6,
+      "line_approx": 49,
+      "current_text": "Dù ký ức lúc còn nhỏ tháo chiếc đồng hồ đeo tay đắt tiền của cha ra rồi bị mắng cho một trận tơi bời vẫn ùa về, nhưng với viên Gremlin Ma Vương này thì dù tôi có tháo đến đâu cũng không bị mắng, trái lại còn được khen ngợi.",
+      "proposed_text": "Ký ức lúc còn nhỏ tháo chiếc đồng hồ đeo tay đắt tiền của cha ra rồi bị mắng cho một trận tơi bời ùa về, nhưng với viên Gremlin Ma Vương này thì dù tôi có tháo đến đâu cũng không bị mắng, trái lại còn được khen ngợi.",
+      "reason": "Cặp liên từ 'Dù... vẫn..., nhưng...' gán sai quan hệ nhượng bộ lên vế ký ức ùa về (gốc chỉ đối chiếu bằng 'が') và lặp chữ 'dù' hai lần trong cùng một câu. Bỏ 'Dù' và 'vẫn' để giữ đúng quan hệ đối lập của nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 7,
+      "line_approx": 57,
+      "current_text": "Hiyori muốn đi hẹn hò mặc đồ bơi chỉ có hai đứa với tôi...!",
+      "proposed_text": "Hiyori muốn cùng tôi đi hẹn hò đồ bơi chỉ có hai người...!",
+      "reason": "Cụm 'chỉ có hai đứa với tôi' bị chồng đại từ ('hai đứa' lại thêm 'với tôi') và 'hẹn hò mặc đồ bơi' đặt lệch bổ nghĩa của '水着デート'. Đổi thành 'cùng tôi đi hẹn hò đồ bơi chỉ có hai người...!' cho rõ chủ thể và tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 67,
+      "current_text": "Tôi đã tự tin mình phải được 100 điểm tuyệt đối chứ, thế mà Hiyori lại lộ vẻ mặt khó tả rồi chấm cho tôi một điểm số cực kỳ khắt khe.",
+      "proposed_text": "Tôi đã tự tin mình phải được 100 điểm tuyệt đối, thế mà Hiyori lại lộ vẻ mặt khó tả rồi chấm điểm khắt khe.",
+      "reason": "Tiểu từ cuối câu 'chứ' đặt trước ', thế mà' làm gượng nhịp câu; cụm 'chấm cho tôi một điểm số cực kỳ khắt khe' sai kết hợp từ ('điểm số' không thể 'khắt khe') và bồi thêm 'cực kỳ' không có trong '辛口採点'. Sửa gọn thành '...100 điểm tuyệt đối, thế mà... rồi chấm điểm khắt khe.'",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 75,
+      "current_text": "\"Ớ. Nhưng mà Hiyori muốn được ở riêng hai đứa tình tứ vui vẻ với anh đúng không? Vì em rất thích anh mà. Sai ở chỗ nào chứ?\"",
+      "proposed_text": "\"Ớ. Nhưng mà Hiyori muốn cùng anh ở riêng hai đứa, tình tứ vui vẻ đúng không? Vì em rất thích anh mà. Sai ở chỗ nào chứ?\"",
+      "reason": "Cụm 'ở riêng hai đứa tình tứ vui vẻ với anh' dồn chuỗi động từ không dấu ngắt và lặp chồng đại từ 'hai đứa ... với anh'. Sắp xếp lại thành 'cùng anh ở riêng hai đứa, tình tứ vui vẻ' cho đúng mạch thoại tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 77,
+      "current_text": "Ngay tại thời điểm cần phải đối chiếu đáp án trực tiếp như thế thì giao tiếp đã gặp lỗi rồi.\"",
+      "proposed_text": "Ngay từ lúc phải đối chiếu đáp án trực tiếp như thế thì đó đã là lỗi giao tiếp rồi.\"",
+      "reason": "Cụm 'Ngay tại thời điểm cần phải...' nặng chất dịch máy hành chính từ '〜ている時点で', lệch với giọng giải thích nhẹ nhàng của Hiyori. Gọt gọn thành 'Ngay từ lúc phải đối chiếu đáp án trực tiếp như thế thì đó đã là lỗi giao tiếp rồi.'",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 11,
+      "line_approx": 91,
+      "current_text": "\"...... Nếu miệng lưỡi của Oori mà dẻo hơn nữa thì có khi lại phiền đấy.\"",
+      "proposed_text": "\"...... Nếu Oori mà dẻo miệng hơn nữa thì có khi lại phiền đấy.\"",
+      "reason": "Cụm 'miệng lưỡi của Oori mà dẻo hơn nữa' mang sắc thái chê bai không hợp cảnh Hiyori ngượng ngùng trêu lại, đồng thời bất nhất với câu trích dẫn lại lời này ở đoạn ngay sau ('Oori mà dẻo miệng hơn nữa'). Đổi thành 'Nếu Oori mà dẻo miệng hơn nữa' để khớp sắc thái và nhất quán câu trích.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 107,
+      "current_text": "Đang ngồi cạnh nhau thủ thỉ bàn bạc, chọn qua chọn lại xem cái này hay cái kia tốt hơn thì chuông cửa reo lên.",
+      "proposed_text": "Trong lúc hai đứa đang ngồi cạnh nhau chậm rãi bàn bạc, chọn qua chọn lại xem cái này hay cái kia tốt hơn thì chuông cửa reo lên.",
+      "reason": "Vế mở đầu 'Đang ngồi cạnh nhau...' khuyết chủ ngữ khi câu chuyển sang chủ ngữ khác ('chuông cửa'), và 'thủ thỉ' dịch lệch nghĩa 'ぽつぽつ' (chậm rãi, từng câu một). Bổ sung chủ thể 'Trong lúc hai đứa đang...' và đổi 'thủ thỉ' thành 'chậm rãi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 111,
+      "current_text": "Hôm nay giáo sư ở chế độ hình người, mặc bộ trang phục mang nét người lớn, điềm đạm và mát mẻ.",
+      "proposed_text": "Hôm nay giáo sư ở chế độ hình người, mặc bộ trang phục mang nét người lớn, trang nhã và thanh mát.",
+      "reason": "Thuộc tính 'điềm đạm' dùng cho tính cách người chứ không đi với trang phục ('落ち着いた' của y phục là trang nhã/nhã nhặn), còn 'mặc bộ trang phục... mát mẻ' trong tiếng Việt dễ gây liên tưởng hở hang, trái ngược sắc thái thanh lịch của '涼しげな'. Đổi thành 'trang nhã và thanh mát'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 119,
+      "current_text": "Ngoài ra, phía tộc Alraune chỉ sau một lời từ 'dây leo' của Hoa Phù Thủy-san đã rút lại tuyên bố từ chối, đồng ý cung cấp đều đặn số lượng lớn nguyên liệu làm trượng xoắn ốc ma pháp rồi ạ.\"",
+      "proposed_text": "Ngoài ra, phía tộc Alraune chỉ sau một lời của Hoa Phù Thủy-san đã rút lại tuyên bố từ chối, đồng ý cung cấp đều đặn số lượng lớn nguyên liệu làm trượng xoắn ốc ma pháp rồi ạ.\"",
+      "reason": "Dịch bám mặt chữ lối chơi chữ đồng âm '蔓、の一声' (biến thể của thành ngữ '鶴の一声') thành 'một lời từ 'dây leo' của Hoa Phù Thủy-san' khiến người đọc Việt dễ hiểu nhầm có một thực thể 'dây leo' phát ngôn thay cô ấy. Lược phần chơi chữ bất khả dịch để trả về đúng nghĩa thành ngữ gốc: 'chỉ sau một lời của Hoa Phù Thủy-san'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 189,
+      "current_text": "Con người thiếu hụt ma lực một cách rõ rệt nên không thể trở thành người siêu việt.",
+      "proposed_text": "Con người thiếu hụt ma lực trầm trọng nên không thể trở thành người siêu việt.",
+      "reason": "Cụm 'một cách rõ rệt' vừa mắc lỗi dịch vỏ 'một cách...' cho '決定的に', vừa làm nhẹ lệch nghĩa so với mức độ thiếu hụt mang tính quyết định/ngặt nghèo của nguyên tác ('決定的に足りない'). Sửa gọn thành 'thiếu hụt ma lực trầm trọng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 16,
+      "line_approx": 197,
+      "current_text": "Tôi lật lật tập tài liệu nghiên cứu xem qua nội dung bên trong, nhưng không thấy chủ đề nào có vẻ thú vị hơn những gì giáo sư đã kể bằng miệng lúc nãy.",
+      "proposed_text": "Tôi lật lật tập tài liệu nghiên cứu xem qua nội dung bên trong, nhưng không thấy chủ đề nào có vẻ thú vị hơn những gì giáo sư đã nói trực tiếp lúc nãy.",
+      "reason": "Cụm 'đã kể bằng miệng' dịch bám từng chữ '口頭で話した', không tự nhiên trong kết hợp từ tiếng Việt. Đổi thành 'đã nói trực tiếp' để giữ đúng thế đối chiếu với tài liệu giấy.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 199,
+      "current_text": "Nhưng mà rốt cuộc đã có chuyện gì khiến tộc Alraune đổi ý vậy ta.",
+      "proposed_text": "Nhưng mà rốt cuộc đã có chuyện gì khiến tộc Alraune đổi ý thế nhỉ.",
+      "reason": "Đuôi 'vậy ta' mang tính khẩu ngữ địa phương lạc giọng với lời tự sự trung tính dùng xuyên suốt chương (như 'thế nhỉ' ở Block 28). Đổi sang 'thế nhỉ' cho đồng nhất giọng kể.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 18,
+      "line_approx": 211,
+      "current_text": "Bên ngoài tuy giữ vẻ ngoài cùng tồn tại cùng phát triển, nhưng thực chất là tộc Alraune lợi dụng con người, chứ không phải để con người lợi dụng ngược lại tộc Alraune.",
+      "proposed_text": "Tuy giữ vẻ ngoài cùng tồn tại cùng phát triển, nhưng thực chất là tộc Alraune lợi dụng con người, chứ không phải để con người lợi dụng ngược lại tộc Alraune.",
+      "reason": "Lặp chữ 'ngoài' sát nhau trong 'Bên ngoài tuy giữ vẻ ngoài...' (nguyên tác chỉ có '体裁をとってはいるが'). Lược 'Bên ngoài' thành 'Tuy giữ vẻ ngoài...' cho gọn mượt.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 19,
+      "line_approx": 227,
+      "current_text": "Nói cách khác, điều đó có nghĩa là gần như toàn bộ ma thạch đều đã bị mang đi gia công lần lượt hết viên này đến viên khác để vượt qua mối nguy trước mắt.",
+      "proposed_text": "Nói cách khác, gần như toàn bộ ma thạch đều đã bị mang đi gia công hết viên này đến viên khác để vượt qua mối nguy trước mắt.",
+      "reason": "Trùng chức năng giải thích giữa 'Nói cách khác,' và 'điều đó có nghĩa là', đồng thời lặp nghĩa giữa 'lần lượt' và 'hết viên này đến viên khác' cho một cụm '片端から'. Gọt bỏ 'điều đó có nghĩa là' và 'lần lượt' để câu gọn mạch hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 20,
+      "line_approx": 233,
+      "current_text": "\"Hiện nay dòng trượng chủ đạo là loại dựa trên đường xoắn ốc vàng của Fuyou-san do Oori-san tạo ra.",
+      "proposed_text": "\"Hiện nay dòng trượng chủ đạo là loại do Oori-san tạo ra dựa trên đường xoắn ốc vàng của Fuyou-san.",
+      "reason": "Cụm bổ nghĩa 'do Oori-san tạo ra' đặt ngay sau 'đường xoắn ốc vàng của Fuyou-san' gây hiểu nhầm Oori-san tạo ra đường xoắn ốc vàng thay vì tạo ra dòng trượng. Đưa 'do Oori-san tạo ra' lên trước cụm 'dựa trên...' để gắn đúng danh từ trung tâm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 21,
+      "line_approx": 237,
+      "current_text": "Vì thế, kịch bản tệ nhất là bây giờ không chịu bán để rồi chuốc lấy oán hận, xong đến tương lai lại đánh mất luôn giá trị nguồn cung nguyên liệu độc nhất vô nhị và chỉ còn giữ lại mỗi sự oán hận đó.",
+      "proposed_text": "Vì thế, kịch bản tệ nhất là bây giờ không chịu bán để rồi chuốc lấy oán hận, sau này lại đánh mất luôn giá trị nguồn cung nguyên liệu độc nhất vô nhị và chỉ còn giữ lại mỗi sự oán hận đó.",
+      "reason": "Từ nối 'xong đến tương lai' quá suồng sã, lệch giọng giảng giải lịch sự ('...ạ.') của Giáo sư Ohinata. Đổi thành 'sau này' (khớp '将来的に') để đúng tầng từ vựng.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 22,
+      "line_approx": 255,
+      "current_text": "Tiễn giáo sư xong, tôi cầm xấp tài liệu quạt phẩy phẩy thay quạt giấy rồi ngẫm nghĩ.",
+      "proposed_text": "Tiễn giáo sư xong, tôi cầm xấp tài liệu quạt thay quạt giấy rồi ngẫm nghĩ.",
+      "reason": "Tự thêm từ láy 'phẩy phẩy' khi nguyên tác '扇ぎながら' không có từ tượng hình/tượng thanh tương ứng, lại tạo kết hợp 'quạt phẩy phẩy' hơi gượng. Bỏ 'phẩy phẩy' thành 'quạt thay quạt giấy'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 23,
+      "line_approx": 257,
+      "current_text": "Hừ... m...?",
+      "proposed_text": "Hừ... ừm...?",
+      "reason": "Tách một âm tiết tiếng Việt 'Hừm' qua dấu ba chấm thành 'Hừ... m...?' để lại phụ âm đơn 'm' không đọc thành tiếng được. Đổi thành 'Hừ... ừm...?' để giữ nhịp ngắt gốc bằng âm tiết hợp lệ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 271,
+      "current_text": "À thì trước giờ giáo sư cũng chỉ cố tình biến thành chồn tuyết để tới gặp tôi thôi, nhưng... dù sao đi nữa... hừm...",
+      "proposed_text": "À thì trước giờ giáo sư cũng chỉ cất công biến thành chồn tuyết để tới gặp tôi thôi, nhưng... dù sao đi nữa... hừm...",
+      "reason": "Từ 'cố tình' mang sắc thái tiêu cực/chống đối, dịch lệch ý 'わざわざ〜てくれていた' (đích thân cất công làm vì người khác, tương ứng với 'cất công' ở ngay câu trước). Đổi thành 'cất công'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 25,
+      "line_approx": 277,
+      "current_text": "Hay là có khả năng giáo sư đã xếp anh ấy vào bậc \"bạn thân\", cao hơn một cấp so với \"bạn bè\" rồi sao!?",
+      "proposed_text": "Không, có khi nào giáo sư đã xếp anh ấy vào bậc \"bạn thân\", cao hơn một cấp so với \"bạn bè\" rồi không!?",
+      "reason": "Bỏ sót từ phủ định mở đầu 'いや', lặp lại 'Hay là' với đoạn liền trước và ghép 'có khả năng...' với đuôi '...rồi sao!?' bị chỏi cấu trúc. Chuyển sang 'Không, có khi nào... rồi không!?' cho tự nhiên và khớp mạch tự vấn 'いや、もしかしたら〜可能性も！？'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 26,
+      "line_approx": 285,
+      "current_text": "Nếu ngay cả giáo sư còn phải chịu thua trước bức tường hôn nhân, thì chắc phải mất tới một vạn năm tôi mới kết hôn được với Hiyori mất.",
+      "proposed_text": "Nếu ngay cả giáo sư còn phải chịu thua trước bức tường hôn nhân, thì chắc phải mất tới một vạn năm tôi mới kết hôn được với Hiyori.",
+      "reason": "Lặp chữ 'mất' hai lần trong cùng một vế ('mất tới một vạn năm... kết hôn được với Hiyori mất'), chữ 'mất' cuối câu thừa so với gốc 'かかりそうだな'. Lược bỏ 'mất' ở cuối câu.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 27,
+      "line_approx": 291,
+      "current_text": "Tự thấy xấu hổ vì màn tưởng tượng của chính mình, tôi bèn kiệu Mokutan, đứa nhóc đang nhìn với vẻ mặt khó hiểu khi bắt gặp tôi đứng đực trước cửa đổi đủ kiểu biểu cảm, lên vai rồi ra ngoài đi dạo.",
+      "proposed_text": "Mokutan bắt gặp tôi đứng đờ trước cửa thay đổi đủ kiểu biểu cảm và nhìn với vẻ mặt khó hiểu. Tự thấy xấu hổ vì màn tưởng tượng của chính mình, tôi bèn kiệu nhóc lên vai rồi ra ngoài đi dạo.",
+      "reason": "Chêm cụm đồng vị dài tới 20 chữ vào giữa cặp động từ–bổ ngữ 'kiệu Mokutan ... lên vai' làm câu nặng và đứt mạch, lại dùng từ khẩu ngữ hơi thô 'đứng đực' cho '棒立ち'. Tách vế Mokutan thành câu riêng đứng trước và đổi thành 'đứng đờ' cho thông thoáng, đúng tầng từ vựng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "chapter": "112",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "112　魔法螺旋研究",
+      "vi_text": "# Chương 112: Nghiên cứu cấu trúc xoắn ốc ma pháp"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "地脈と接続するための最適形状構造は「魔法螺旋」と呼ばれるようになり、あっという間に研究が俺の手を離れた。魔法螺旋は素材と構造が重要なのだが、入手も加工も難易度的には大したものではない。俺以外の職人でも十分再現可能だ。\n\n魔法螺旋の研究は、俺じゃなくてもできる。\n\nとなれば、魔法分野の一大革命に人が群がるのは必然だった。\n\n魔法螺旋は東京魔法大学で最低限の安全性チェックが行われた後、世界中に公表された。\n\nそしてたちまち全世界の研究機関で一斉に研究が始まった。",
+      "vi_text": "Cấu trúc hình dạng tối ưu để kết nối với địa mạch bắt đầu được gọi là \"xoắn ốc ma pháp\", và chỉ trong chớp mắt, việc nghiên cứu đã rời khỏi tay tôi. Với xoắn ốc ma pháp, chất liệu và cấu trúc tuy quan trọng, nhưng cả khâu tìm nguyên liệu lẫn gia công đều không có độ khó đáng kể. Những thợ thủ công khác ngoài tôi cũng đủ sức tái tạo.\n\nNghiên cứu cấu trúc xoắn ốc ma pháp thì không nhất thiết phải là tôi mới làm được.\n\nMột khi đã như vậy, chuyện người ta đổ xô vào cuộc cách mạng lớn của lĩnh vực ma pháp là điều tất yếu.\n\nSau khi trải qua khâu kiểm tra an toàn ở mức tối thiểu tại Đại Học Ma Pháp Tokyo, cấu trúc xoắn ốc ma pháp đã được công bố ra toàn thế giới.\n\nVà ngay lập tức, các cơ quan nghiên cứu trên khắp thế giới đồng loạt bắt tay vào nghiên cứu."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "魔法螺旋による地脈接続と身体強化は、世界のバランスを変え得る。\n\n単純な肉体労働で大活躍するのはもちろんの事、軍隊の力を根本的に底上げできるのも魅力的だ。\n\n魔法螺旋に関する規制を早急に確立しないとマジカル・ムキムキ・犯罪者グループが暴れ散らかすリスクがあるし、魔法螺旋杖の製造・研究に関する利権問題もややこしい。\n\n今は不可能だが地脈接続を通して地球の中で起きている事を探求できるだろうし、大地から魔力を吸い上げ無限に魔法を連発する技術だって生まれるかも知れない。\n\n良くも悪くも、魔法螺旋は世界を変えるだろう。",
+      "vi_text": "Việc kết nối địa mạch và cường hóa cơ thể nhờ cấu trúc xoắn ốc ma pháp có thể làm thay đổi cán cân của thế giới.\n\nKhông chỉ phát huy tác dụng lớn trong các công việc lao động chân tay đơn thuần, khả năng nâng cao sức mạnh quân đội từ tận gốc rễ cũng rất hấp dẫn.\n\nNếu không sớm thiết lập quy định quản lý cấu trúc xoắn ốc ma pháp, sẽ có nguy cơ xuất hiện các băng nhóm tội phạm cơ bắp phép thuật đi quậy phá khắp nơi, mà vấn đề quyền lợi xoay quanh việc chế tạo và nghiên cứu trượng xoắn ốc ma pháp cũng rất rắc rối.\n\nDù hiện tại chưa làm được, nhưng thông qua kết nối địa mạch, có lẽ con người sẽ khám phá được những gì đang diễn ra bên trong Trái Đất, và biết đâu còn ra đời cả kỹ thuật hút ma lực từ mặt đất để thi triển ma pháp liên tục vô hạn.\n\nDù theo hướng tốt hay xấu, cấu trúc xoắn ốc ma pháp rồi sẽ thay đổi thế giới."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "ヒヨリと相談した結果、魔法螺旋（地脈接続とそれによる身体強化）の発見者はマモノくんであるという事にしてもらった。\n\nあまり俺に功績を集め過ぎると、俺を狙う輩が増える。マモノくんの成果というのも嘘では無いし。\n\n本来なら巨大な利権の源泉となる革新的技術を無償で全世界に公表したという実績は、甲１類無許可飼育の罪を相殺するのに十分だ。\n\n保釈金を支払ったようなもので、マモノくんはいちいちヒヨリの監視同行を受けずとも、自由に奥多摩に遊びに来れるようになった。\n\n最初は恐縮して俺に何度も頭を下げていたマモノくんだったが、魔法螺旋の第一人者と目されたせいで、すぐに恐縮どころではなくなり、奥多摩に来るどころでもなくなった。",
+      "vi_text": "Sau khi bàn bạc với Hiyori, tôi đã nhờ thống nhất coi người phát hiện ra cấu trúc xoắn ốc ma pháp (kết nối địa mạch và cường hóa cơ thể nhờ kết nối đó) là Mamono-kun.\n\nNếu dồn quá nhiều thành tích về phía tôi, số kẻ nhắm vào tôi sẽ tăng lên. Mà bảo đó là thành quả của Mamono-kun thì cũng không phải nói dối.\n\nThành tích công bố miễn phí ra toàn thế giới một kỹ thuật mang tính cách mạng, lẽ ra có thể trở thành nguồn lợi ích khổng lồ, là quá đủ để bù trừ cho tội nuôi giữ trái phép ma vật hạng Giáp 1.\n\nGiống như đã nộp tiền bảo lãnh vậy, từ giờ Mamono-kun có thể tự do tới Okutama chơi mà không cần lúc nào cũng phải chịu sự giám sát đi kèm của Hiyori nữa.\n\nBan đầu Mamono-kun vẫn áy náy cúi đầu cảm ơn tôi hết lần này đến lần khác, nhưng vì bị xem là chuyên gia hàng đầu về cấu trúc xoắn ốc ma pháp, rất nhanh sau đó anh ấy đã không còn hơi đâu mà áy náy, càng không còn thời gian tới Okutama nữa."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "政府筋権力者の訪問を受けたり、特許関連の手続きに忙殺されたり、幽霊グレムリン牧場主と魔法螺旋研究チームリーダーを兼任する事になったり。\n\n仕事や接待の合間に報道陣の取材もニコニコ愛想よくこなさなければならず、ゲイザーくんの遊びにも付き合ってやらないといけない。日本魔物学会副会長としての仕事も引き続きある。\n\n殺人的忙しさを伝え聞いていると、マモノくんに魔法螺旋発見の功績をぶん投げて良かった～、と思わずにはいられない。\n\nそうなんだよなあ。\n\n俺はヒヨリや蜘蛛の魔女が外交窓口になって煩わしいアレコレをシャットアウトしてくれているから、奥多摩の一軒家でのほほんとしていられるのだ。",
+      "vi_text": "Nào là tiếp đón các nhân vật quyền lực phía chính phủ đến thăm, nào là ngập đầu trong các thủ tục liên quan đến bằng sáng chế, lại còn phải kiêm nhiệm cả chức chủ trang trại Gremlin hồn ma lẫn trưởng nhóm nghiên cứu cấu trúc xoắn ốc ma pháp.\n\nXen giữa công việc và tiếp khách, anh ấy còn phải niềm nở tươi cười trả lời phỏng vấn của giới báo chí, rồi lại phải chiều theo mấy trò chơi của Gazer-kun nữa. Công việc với tư cách Phó Chủ tịch Hiệp hội Ma vật học Nhật Bản cũng vẫn còn nguyên đó.\n\nNghe kể lại cảnh bận rộn đến phát khiếp đó, tôi không kìm được mà nghĩ thầm rằng ném hết thành tích phát hiện cấu trúc xoắn ốc ma pháp sang cho Mamono-kun đúng là may quá~.\n\nĐúng thế thật đấy.\n\nTôi có Hiyori với Tri Chu Phù Thủy làm đầu mối đối ngoại, chặn hết đủ thứ chuyện phiền phức giúp rồi, nên mới có thể ung dung sống nhàn nhã trong căn nhà riêng ở Okutama thế này."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "革命的大発見をすればマモノくんぐらいてんやわんやするのが当たり前。つくづく、俺は特殊事例なのだ。\n\n奥多摩ガーディアンズの護りが緩みでもしたらとんでもない事になるんだろうな。くわばら、くわばら。特に報道陣を名乗る死神部隊は俺に一生近づかないで欲しい。奴らの通常攻撃「取材」は間違いなく俺を三回ぐらいストレス死させる威力を秘めているからな。\n\nマモノくんの多忙ぶりを対岸の火事として眺めながら、俺は騒動続きで放置していた魔王グレムリン分解作業を再開した。\n\nやっている事はずーっと単なる分解なのだが、日々ちょっとした発見があって面白い。幼い頃に父の高級腕時計を分解してバカほど怒られた思い出がよみがえるが、この魔王グレムリンはいくらバラしても怒られるどころか褒められる。やる気は尽きない。\n\n作業に熱中すると月日が経つのは早いもので、窓から吹き込むそよ風が冷たさを失い熱を帯びた事で、俺は盛夏の到来を知った。",
+      "vi_text": "Đã tạo ra phát kiến lớn mang tính cách mạng thì chuyện bận rộn như Mamono-kun là lẽ đương nhiên. Ngẫm kỹ mới thấy, tôi đúng là trường hợp đặc biệt.\n\nNếu sự bảo vệ của Okutama Guardians mà lơi lỏng chút thôi, chắc chắn sẽ xảy ra chuyện kinh khủng mất. Phỉ phui, phỉ phui. Đặc biệt là đội tử thần mang danh giới báo chí kia, tôi mong cả đời đám đó đừng bao giờ bén mảng lại gần mình. Vì đòn đánh thường \"phỏng vấn\" của đám đó chắc chắn có uy lực đủ làm tôi chết vì stress tới ba lần ấy chứ.\n\nTrong lúc đứng nhìn cảnh bận rộn của Mamono-kun như nhìn đám cháy bên kia bờ sông, tôi bắt đầu làm lại công việc phân tách Gremlin Ma Vương từng bị bỏ dở vì chuỗi rắc rối vừa qua.\n\nViệc tôi làm suốt từ đầu tới giờ chỉ đơn thuần là phân tách, nhưng ngày nào cũng có thêm chút phát hiện nho nhỏ nên khá thú vị. Dù ký ức lúc còn nhỏ tháo chiếc đồng hồ đeo tay đắt tiền của cha ra rồi bị mắng cho một trận tơi bời vẫn ùa về, nhưng với viên Gremlin Ma Vương này thì dù tôi có tháo đến đâu cũng không bị mắng, trái lại còn được khen ngợi. Động lực không bao giờ cạn.\n\nMải mê làm việc thì ngày tháng trôi đi thật nhanh; đến khi làn gió nhẹ thổi qua cửa sổ không còn hơi lạnh mà đã mang theo hơi nóng, tôi mới biết giữa hè đã tới."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "今年も奥多摩水遊びが計画されている。\n\n最近対人関係スキルのレベルアップが著しい俺は、ついにヒヨリが俺以外を水遊びから排除したがる理由を理解した。\n\nヒヨリは、俺と二人きりで水着デートをしたかったのだ……！\n\n二人で遊ぶ場合、お互いがお互いに向ける気持ちは100％である。\n\nしかし、三人以上で遊ぶ場合、どうしても気持ちは分散し、ヒヨリ90％と蜘蛛さん10％みたいな感じになってしまう。ヒヨリだけを見て、ヒヨリだけを考えるのは不可能だ。",
+      "vi_text": "Năm nay, buổi chơi nước ở Okutama cũng đã được lên kế hoạch.\n\nGần đây kỹ năng giao tiếp xã hội của tôi lên cấp vượt bậc, nên cuối cùng tôi cũng đã hiểu được lý do Hiyori muốn loại trừ tất cả mọi người ngoài tôi ra khỏi buổi chơi nước.\n\nHiyori muốn đi hẹn hò mặc đồ bơi chỉ có hai đứa với tôi...!\n\nKhi đi chơi hai người, tình cảm mà hai bên hướng về nhau là 100%.\n\nThế nhưng, nếu đi chơi từ ba người trở lên, tình cảm kiểu gì cũng bị phân tán, trở thành đại loại như 90% cho Hiyori và 10% cho Nhện-san. Không thể nào chỉ nhìn mỗi Hiyori và chỉ nghĩ về mỗi Hiyori được."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "従って、1vs1の形を作る事により初めて、お互いにリソースの全てをお互いに割くいわゆる「二人だけの空間」を形成する事ができるのである。\n\nかねてからの謎を解き明かした俺は、居間で水着カタログを読んでいたヒヨリを捕まえて答え合わせをしてもらった。\n\n流石に100点満点の自信があったのだが、ヒヨリはなんとも複雑な顔をして辛口採点をしてきた。\n\n「70点だ」\n\n「な、なんで？　どこで30点減点？」",
+      "vi_text": "Do đó, chỉ khi tạo ra cục diện 1 đấu 1, hai bên mới có thể dồn toàn bộ nguồn lực cho nhau để hình thành thứ gọi là \"không gian chỉ có hai người\".\n\nSau khi giải đáp được bí ẩn bấy lâu nay, tôi liền túm lấy Hiyori đang đọc catalog đồ bơi ở phòng khách để nhờ em ấy chấm đáp án.\n\nTôi đã tự tin mình phải được 100 điểm tuyệt đối chứ, thế mà Hiyori lại lộ vẻ mặt khó tả rồi chấm cho tôi một điểm số cực kỳ khắt khe.\n\n\"70 điểm.\"\n\n\"Ơ, sao thế? Em trừ 30 điểm ở chỗ nào vậy?\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「内容はまあ合っていると言っていい。だが、答え合わせを私に頼んだのが間違いだ」\n\n「え゛。でもヒヨリは俺と二人っきりでイチャイチャして楽しみたいんだろ？　俺の事大好きだから。何が間違いなんだ？」\n\n「…………。それを真顔で言えるのがお前の強さだよ。大利でも分かるように説明するなら、そうだな。ギャグの解説をするようなものだから、かな。サムいだろう？　直接答え合わせが必要になっている時点でそれはもうコミュニケーションエラーなんだよ」\n\n子供に優しく言い聞かせるように言われ、前に大日向教授に同じような事を言われたのを思い出す。「言葉の意図を直接相手に尋ねるのは、キャッチボール中にボールを手渡しするようなものだから良くない」みたいな。\n\nし、しまった。前に習った事を実践できていない……！　いわゆる「空気読めていない」というヤツだ。",
+      "vi_text": "\"Nội dung thì coi như đúng đi. Nhưng việc anh đi nhờ em chấm đáp án mới là sai lầm.\"\n\n\"Ớ. Nhưng mà Hiyori muốn được ở riêng hai đứa tình tứ vui vẻ với anh đúng không? Vì em rất thích anh mà. Sai ở chỗ nào chứ?\"\n\n\"...... Việc anh có thể giữ nguyên mặt nghiêm túc mà nói ra câu đó đúng là điểm mạnh của anh đấy. Nếu giải thích sao cho Oori cũng hiểu thì, ừm xem nào. Có lẽ vì nó giống như việc đi giải thích một câu đùa vậy. Thấy nhạt nhẽo đúng không? Ngay tại thời điểm cần phải đối chiếu đáp án trực tiếp như thế thì giao tiếp đã gặp lỗi rồi.\"\n\nNghe em ấy nhẹ nhàng khuyên bảo như đang dỗ trẻ con, tôi chợt nhớ trước đây Giáo sư Ohinata cũng từng nói với mình điều tương tự. Đại loại là \"Hỏi thẳng đối phương dụng ý câu nói cũng giống như mang bóng đến trao tận tay lúc đang chơi ném bắt bóng vậy, không hay đâu\".\n\nChết, chết rồi. Tôi lại không thực hành được điều mình đã học trước đó...! Đây chính là cái gọi là \"không biết nhìn bầu không khí\" đấy."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "最近新しいコミュニケーション概念を一気に学び過ぎたせいで、昔学んだ事が押し出されてポロポロ抜け落ちている疑惑があるぞ。\n\n「すまん。会話って難しいな」\n\n「いや。私に『喋るな近づくな』なんて言ってた頃と比べれば大進歩だよ。どうせ寿命は長いんだ、100年かけてもいい。会話が上手くなるまでいくらでも付き合うさ」\n\n「あ、ほんとに？　サンキューヒヨリ、愛してる！」\n\n「…………。これ以上大利の口が上手くなると困るかも知れないな」",
+      "vi_text": "Dạo này tôi học dồn quá nhiều khái niệm giao tiếp mới một lúc, nên đang có nghi vấn mấy thứ học từ hồi trước bị đẩy ra rồi rơi rụng dần mất rồi.\n\n\"Anh xin lỗi. Trò chuyện đúng là khó thật.\"\n\n\"Không sao. So với hồi anh còn bảo với em là 'Đừng nói chuyện, đừng lại gần' thì bây giờ đã là tiến bộ lớn rồi. Đằng nào tuổi thọ cũng dài, có mất 100 năm cũng được. Bao lâu em cũng sẵn sàng đi cùng anh cho tới khi anh trò chuyện khéo hơn thì thôi.\"\n\n\"À, thật á? Cảm ơn Hiyori nhé, anh yêu em!\"\n\n\"...... Nếu miệng lưỡi của Oori mà dẻo hơn nữa thì có khi lại phiền đấy.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "ヒヨリはちょっと頬を赤くしてふにゃりと笑った。\n\nむむむ！　早速最新学習プログラムを実行！\n\n今、ヒヨリは「大利の口が上手くなると困る」と言っているが、今までの類似前例から考えるに、実は困らないッ！　ただの照れ隠しだ！\n\nそして、この推測の正誤確認を取ろうとすると俺のデータによれば99%の確率でヒヨリは真顔になって溜息を吐いてしまうッ！\n\n従ってここは黙っておくのが正解……！",
+      "vi_text": "Hiyori hơi đỏ má rồi mỉm cười dịu dàng.\n\nHừm hừm! Lập tức kích hoạt chương trình học tập mới nhất!\n\nVừa rồi Hiyori bảo \"Oori mà dẻo miệng hơn nữa thì phiền đấy\", nhưng xét từ các tiền lệ tương tự trước đây, thật ra em ấy không thấy phiền chút nào! Chỉ là đang che giấu sự ngượng ngùng thôi!\n\nVà theo dữ liệu của tôi, nếu thử xác nhận xem suy đoán này đúng hay sai, xác suất 99% là Hiyori sẽ nghiêm mặt lại rồi thở dài mất!\n\nVì vậy, lúc này im lặng chính là đáp án đúng...!"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "会話のたびにこんな頭使うのは俺が未熟だからだよな？　無意識かつスムーズに会話できるようになるまで本当にあと100年ぐらいかかりそうだぜ。ヒヨリとのパーフェクトコミュニケーションのためだからやるけど、気が遠くなる。\n\nしかし100年かけていいなら焦る必要もない。ゆっくり取り組める。\n\nとりあえず頭痛がしてくるような重頭脳労働を棚上げし、ヒヨリに川遊び用アウトドア用品カタログを貸してもらう。隣に座ってぽつぽつ話し合いながらコレがいいソレがいいと吟味していると、玄関のベルが鳴った。\n\n応対に出ると、分厚い書類封筒を持った大日向教授が立っていた。\n\n今日は人型モードだ。大人っぽい落ち着いた涼しげな装いをしている。",
+      "vi_text": "Mỗi lần trò chuyện đều phải vắt óc thế này chắc là do tôi vẫn còn non nớt nhỉ? Xem ra để có thể nói chuyện trôi chảy một cách vô thức thì chắc phải mất tầm 100 năm nữa thật đấy. Vì mục tiêu giao tiếp hoàn hảo với Hiyori nên tôi vẫn sẽ cố, nhưng nghĩ thôi đã thấy mù mịt rồi.\n\nNhưng nếu được phép mất tới 100 năm thì cũng không cần phải vội. Có thể từ từ rèn luyện.\n\nTạm gác chuyện lao động trí óc nặng nhọc muốn đau cả đầu đó sang một bên, tôi mượn Hiyori cuốn catalog đồ dã ngoại dùng để chơi ở sông. Đang ngồi cạnh nhau thủ thỉ bàn bạc, chọn qua chọn lại xem cái này hay cái kia tốt hơn thì chuông cửa reo lên.\n\nKhi tôi ra mở cửa tiếp đón, Giáo sư Ohinata đang đứng đó, tay cầm một phong bì tài liệu dày cộp.\n\nHôm nay giáo sư ở chế độ hình người, mặc bộ trang phục mang nét người lớn, điềm đạm và mát mẻ."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「こんにちは、大利さん。これ今週の魔法螺旋の研究成果資料です」\n\n「おー。毎回資料厚くなってくな。なんか目ぼしい発見あった？」\n\n「人種・性別・年齢・地域に応じた強化ペースのデータが揃いましたね。魔力コントロールの可否を除けば、強化ペースに一番大きく影響するのは地域です。微々たるものですが。\n\nそれとアルラウネ族の方々が花の魔女さんの蔓、の一声で拒否声明を撤回して、魔法螺旋杖の素材を継続的に大量供給してくれる事になりました」\n\n「ほう」",
+      "vi_text": "\"Chào anh, Oori-san. Đây là tài liệu tổng hợp kết quả nghiên cứu cấu trúc xoắn ốc ma pháp tuần này ạ.\"\n\n\"Ồ. Lần nào tài liệu cũng dày lên nhỉ. Có phát hiện gì đáng chú ý không?\"\n\n\"Đã thu thập đủ dữ liệu về tốc độ cường hóa tương ứng theo chủng tộc, giới tính, độ tuổi và khu vực rồi ạ. Nếu loại trừ yếu tố có kiểm soát được ma lực hay không, thì thứ ảnh hưởng lớn nhất tới tốc độ cường hóa là khu vực. Tuy mức chênh lệch cũng rất nhỏ thôi ạ.\n\nNgoài ra, phía tộc Alraune chỉ sau một lời từ 'dây leo' của Hoa Phù Thủy-san đã rút lại tuyên bố từ chối, đồng ý cung cấp đều đặn số lượng lớn nguyên liệu làm trượng xoắn ốc ma pháp rồi ạ.\"\n\n\"Ồ.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "大きな進歩は無いようだが、確実に研究は進展しているらしい。\n\n地脈接続による恒常的身体強化の詳細は真っ先に研究が進んでいる。\n\n例えば強化によって失われた魔力最大値。これは回復しない事が分かっている。\n\nデフォルトの魔力値が5Kの人がいたとする。\n\n魔力鍛錬で10Kまで成長し限界に達し。",
+      "vi_text": "Có vẻ chưa có bước tiến nào quá lớn, nhưng nghiên cứu xem ra đang tiến triển rất chắc chắn.\n\nChi tiết về việc cường hóa cơ thể thường trực thông qua kết nối địa mạch đang được nghiên cứu đầu tiên.\n\nVí dụ như lượng ma lực tối đa bị mất đi do cường hóa. Người ta đã xác định được rằng phần này không thể hồi phục lại.\n\nGiả sử có một người với lượng ma lực mặc định là 5K.\n\nNhờ rèn luyện ma lực, người đó tăng lên tới 10K rồi chạm giới hạn."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "そして地脈鍛錬で9Kに減少した場合。\n\n魔力鍛錬限界値は9Kになってしまい、10Kに戻すのは不可能だ。鍛錬限界値そのものが永久的に減るのだ。\n\nだから地脈鍛錬で身体能力アップ→減少した魔力を魔力鍛錬で戻す、という無限コンボは成立しない。\n\nこれは超越者の魔力量や吐き気の原因にも絡んでくる。\n\n超越者は、変異時に限界まで地脈鍛錬を終えた肉体を獲得する。最初からMAX強化状態なのだ。",
+      "vi_text": "Và sau đó, nếu lượng ma lực giảm xuống còn 9K do rèn luyện địa mạch.\n\nThì giới hạn rèn luyện ma lực sẽ chỉ còn 9K, không thể nào đưa trở lại 10K được nữa. Bản thân giới hạn rèn luyện sẽ bị giảm xuống vĩnh viễn.\n\nVì vậy, combo vô hạn \"tăng năng lực cơ thể bằng rèn luyện địa mạch → rèn luyện ma lực để lấy lại lượng ma lực bị giảm\" là không thể thực hiện được.\n\nĐiều này cũng liên quan tới lượng ma lực và nguyên nhân gây buồn nôn của người siêu việt.\n\nKhi biến dị, người siêu việt nhận được một cơ thể đã hoàn tất rèn luyện địa mạch tới mức giới hạn. Ngay từ đầu họ đã ở trạng thái cường hóa MAX rồi."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "地脈鍛錬は地脈の魔力と自分の魔力を混ぜ、肉体に馴染ませる事で行われる。\n\nMAX強化状態の超越者がコレをやろうとすると、もう限界なのに、もう満腹なのに、もっと肉体に地脈魔力を取り込もうとする事になる。だからオエッてなって、体が地脈魔力を拒絶する。\n\nまた、超越者の平均肉体強度が強化限界値であると仮定し、一般人と魔人の地脈鍛錬による身体強化率と魔力減少率と照らし合わせると、約3000Kを地脈鍛錬に費やせば超越者並の身体性能に達すると算出できる。\n\n魔人の平均魔力量が2000K程度だから、どうあがいても超越者並の身体能力は獲得できない事になる。\n\n超越者の平均魔力量は6000K。もし超越者が地脈鍛錬分を還元したとするなら、9000Kの魔力になる。一般人と魔人の差と同じぐらい、魔人と超越者の差は大きい。",
+      "vi_text": "Rèn luyện địa mạch được thực hiện bằng cách hòa trộn ma lực địa mạch với ma lực của bản thân, rồi để nó hòa nhập vào cơ thể.\n\nNếu một người siêu việt đang ở trạng thái cường hóa MAX mà cố làm việc này, dù đã chạm giới hạn và đã no căng rồi, họ vẫn cố nhồi thêm ma lực địa mạch vào cơ thể. Vì vậy mới sinh ra cảm giác buồn nôn muốn ọe, rồi cơ thể bài xích ma lực địa mạch.\n\nNgoài ra, nếu giả định cường độ thể chất trung bình của người siêu việt là giới hạn cường hóa, rồi đối chiếu với tỷ lệ cường hóa cơ thể và tỷ lệ giảm ma lực khi người thường cùng ma nhân rèn luyện địa mạch, có thể tính ra rằng cần tiêu tốn khoảng 3000K vào rèn luyện địa mạch để đạt tới năng lực cơ thể ngang ngửa người siêu việt.\n\nVì lượng ma lực trung bình của ma nhân chỉ vào khoảng 2000K, nên dù có cố gắng đến đâu, họ cũng không thể đạt được năng lực cơ thể ngang bằng người siêu việt.\n\nLượng ma lực trung bình của người siêu việt là 6000K. Nếu người siêu việt hoàn lại phần đã tiêu tốn cho rèn luyện địa mạch, ma lực của họ sẽ đạt 9000K. Khoảng cách giữa ma nhân và người siêu việt cũng lớn tương đương khoảng cách giữa người thường và ma nhân vậy."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "何をするにも魔力、魔力、魔力だ。\n\n魔力が少なくても地脈鍛錬はできるが、気休め程度にしかならないため、一般人の地脈鍛錬は非推奨だ。\n\n魔力コントロールができない一般人でも地脈鍛錬はできる。だが、魔力コントロールを使い行う意図的な鍛錬と比べると自然任せで、効率が凄まじく悪い。\n\n一般人の強化ペースは1K/1ヵ月。\n\n魔人の強化ペースは1K/１日。",
+      "vi_text": "Làm gì cũng là ma lực, ma lực, rồi lại ma lực.\n\nDù ít ma lực vẫn có thể rèn luyện địa mạch được, nhưng hiệu quả cũng chỉ mang tính an ủi tinh thần, nên việc người thường rèn luyện địa mạch không được khuyến khích.\n\nNgay cả người thường không biết kiểm soát ma lực vẫn có thể rèn luyện địa mạch. Nhưng so với việc chủ động rèn luyện bằng kỹ thuật kiểm soát ma lực, cách đó chỉ phó mặc cho tự nhiên nên hiệu suất kém kinh khủng.\n\nTốc độ cường hóa của người thường là 1K/1 tháng.\n\nTốc độ cường hóa của ma nhân là 1K/1 ngày."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "多少の個人差はあるものの、一般人の強化ペースが1K/10日を超える事は無いし、魔人の強化ペースが1K/３日を下回る事も無い。\n\n残酷な才能の壁だ。一般人は、こと魔法方面においては魔人に勝てないようにできている。\n\n先週大日向教授が持ってきた研究データは変異学科が着手した才能の壁の打破実験についてで、かなり面白かった。\n\n東京魔法大学変異学科はマッドサイエンティスト集団で、彼らは「部分変異」という研究分野を扱っている。\n\n変身魔法や超越者は全身を別の生物に変異させる。そうした全身変異ではなく、手だけ、足だけ、喉だけ、といった一部分だけを変異させる研究だ。",
+      "vi_text": "Tuy có chút chênh lệch tùy từng cá nhân, nhưng tốc độ cường hóa của người thường không bao giờ vượt quá 1K/10 ngày, còn tốc độ của ma nhân cũng không bao giờ thấp hơn 1K/3 ngày.\n\nMột bức tường tài năng quá tàn nhẫn. Xét riêng về phương diện ma pháp, người thường sinh ra đã không thể thắng được ma nhân rồi.\n\nDữ liệu nghiên cứu mà Giáo sư Ohinata mang tới tuần trước là về thí nghiệm phá vỡ bức tường tài năng do Khoa Biến dị bắt tay thực hiện, rất thú vị.\n\nKhoa Biến dị thuộc Đại Học Ma Pháp Tokyo là một tập thể toàn những nhà khoa học điên, và họ đang nghiên cứu một lĩnh vực gọi là \"biến dị bộ phận\".\n\nMa pháp biến hình hay người siêu việt đều làm biến dị toàn bộ cơ thể thành một sinh vật khác. Thay vì biến dị toàn thân như vậy, đó là nghiên cứu chỉ làm biến dị một phần cơ thể như chỉ riêng tay, chỉ riêng chân hay chỉ riêng cổ họng."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "この研究は昔から続いていて、変異学科には腕が四本あったり、人間耳と別にケモ耳が生えて四つ耳になっていたり、頭部が無いのになぜか生きている人がいたりする。\n\nこの部分変異を応用した部分地脈鍛錬は、魔力が少ない人々の希望の星だ。\n\n地脈鍛錬は全身の能力が向上する鍛錬だ。\n\n全身のパワーが上がり、全身のスピードが上がり、全身の頑丈さが上がる。\n\n減少した魔力が、全身の全ての基礎ステータス向上に振り分けられているのだ。",
+      "vi_text": "Nghiên cứu này đã kéo dài từ lâu, nên ở Khoa Biến dị có người mọc bốn cánh tay, có người ngoài đôi tai người còn mọc thêm tai thú thành bốn tai, và cũng có người không có đầu mà không hiểu sao vẫn còn sống.\n\nPhương pháp rèn luyện địa mạch bộ phận ứng dụng kỹ thuật biến dị bộ phận này chính là ngôi sao hy vọng của những người có ít ma lực.\n\nRèn luyện địa mạch là quá trình rèn luyện giúp nâng cao năng lực của toàn thân.\n\nSức mạnh toàn thân tăng lên, tốc độ toàn thân tăng lên, và độ cứng cáp của toàn thân cũng tăng lên.\n\nLượng ma lực bị tiêu hao được phân bổ để nâng cao toàn bộ các chỉ số cơ bản của cả cơ thể."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "これを部分変異の応用で自在に振り分けられるようになったのなら、話は様変わりする。\n\nスピードも頑丈さも捨て、右手限定でパワーだけを上げるなら、全身フル強化より遥かに効率よく超人的腕力を得られる。右手だけ必殺技クラスに強いロマンビルドだ。\n\nスピードもパワーも捨て、全身の頑丈さだけを上げるなら、防御力だけを効率良く上げられ身の安全に直結する。これが可能なら要人に必須の鍛錬になるだろう。\n\n人間は魔力が決定的に足りないから、超越者になれない。\n\nだが、右手一本だけなら。防御力だけなら。",
+      "vi_text": "Nếu có thể ứng dụng biến dị bộ phận để tự do điều chỉnh việc phân bổ đó, cục diện sẽ hoàn toàn đổi khác.\n\nNếu vứt bỏ cả tốc độ lẫn độ cứng cáp, chỉ dồn riêng sức mạnh vào mỗi tay phải, thì có thể đạt được sức tay siêu phàm hiệu quả hơn nhiều so với việc cường hóa đầy đủ toàn thân. Đúng là kiểu build đầy chất lãng mạn, chỉ mạnh mỗi tay phải ở tầm chiêu tất sát.\n\nCòn nếu bỏ qua tốc độ và sức mạnh, chỉ tăng riêng độ cứng cáp cho toàn thân, thì sẽ nâng cao được riêng sức phòng ngự một cách hiệu quả, liên quan trực tiếp tới an toàn tính mạng. Nếu điều này khả thi, chắc chắn nó sẽ trở thành bài rèn luyện bắt buộc đối với các nhân vật quan trọng.\n\nCon người thiếu hụt ma lực một cách rõ rệt nên không thể trở thành người siêu việt.\n\nNhưng nếu chỉ tính riêng một cánh tay phải. Nếu chỉ tính riêng sức phòng ngự."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "体のほんの一部だけなら、超越者並になり得る。\n\nまあ今のところ机上の空論なのだが、変異学科はこの部分地脈鍛錬研究に熱心に取り組んでいるらしい。今後の研究進捗に期待したい。\n\n研究資料をパラパラ捲って中身をざっと確認したが、教授が口頭で話した以上の面白そうなトピックスは見当たらなかった。\n\nまあこんなもんか。でもアルラウネ族の気変わりは何が起こったのだろうか。\n\n「アルラウネ族はどうしたんだ？　あんなに素材提供拒否ってたのに」",
+      "vi_text": "Nếu chỉ là một phần rất nhỏ trên cơ thể, vẫn có thể đạt ngang người siêu việt.\n\nDù hiện tại mới chỉ là lý thuyết trên giấy thôi, nhưng nghe nói Khoa Biến dị đang rất tâm huyết với hướng nghiên cứu rèn luyện địa mạch bộ phận này. Tôi cũng rất mong chờ tiến triển nghiên cứu trong thời gian tới.\n\nTôi lật lật tập tài liệu nghiên cứu xem qua nội dung bên trong, nhưng không thấy chủ đề nào có vẻ thú vị hơn những gì giáo sư đã kể bằng miệng lúc nãy.\n\nThôi chắc chỉ có bấy nhiêu đó thôi nhỉ. Nhưng mà rốt cuộc đã có chuyện gì khiến tộc Alraune đổi ý vậy ta.\n\n\"Tộc Alraune sao tự dưng lại vậy? Trước kia họ từ chối cung cấp nguyên liệu quyết liệt thế cơ mà.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "首を傾げて聞くと、教授は苦笑した。\n\nフヨウは俺にめっちゃ懐いているから、魔法螺旋杖用の素材をくれと言えばポンポンくれる。なんなら言わなくてもくれる。\n\nしかし、これは俺が例外だからだ。\n\n花の魔女を筆頭としたアルラウネ族は、基本的に人間を利用して勢力を拡大している。\n\n共存共栄の体裁をとってはいるが、アルラウネ族が人間を利用するのだ。人間がアルラウネ族を利用するのではない。",
+      "vi_text": "Thấy tôi nghiêng đầu hỏi vậy, giáo sư bật cười gượng.\n\nFuyou rất quấn tôi, nên chỉ cần bảo nhóc ấy đưa nguyên liệu làm trượng xoắn ốc ma pháp là con bé cho liền tay. Thậm chí không cần mở miệng hỏi thì con bé cũng tự mang cho.\n\nTuy nhiên, đó chỉ là vì tôi là trường hợp ngoại lệ.\n\nTộc Alraune, đứng đầu là Hoa Phù Thủy, về cơ bản vẫn luôn lợi dụng con người để mở rộng thế lực.\n\nBên ngoài tuy giữ vẻ ngoài cùng tồn tại cùng phát triển, nhưng thực chất là tộc Alraune lợi dụng con người, chứ không phải để con người lợi dụng ngược lại tộc Alraune."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "人間のために杖素材を製造してくれという頼みを、アルラウネ達は拒否するか、法外な対価をふっかけ事実上の拒否をするかした。\n\n「花の魔女さんは長期投資がお好きですから。人類の熱の入り様を見て大局を考えたようです」\n\n「ああ、まあ、気の長い事する印象はある」\n\n俺の寿命を延ばしたりフヨウを送り込んできたりした花の魔女のアレコレを思い出しながら頷く。\n\n荒瀧組事変の時に手に入れた魔石を、花の魔女はついぞ加工依頼してこなかった。",
+      "vi_text": "Trước đề nghị sản xuất nguyên liệu làm trượng cho con người, các Alraune hoặc là thẳng thừng từ chối, hoặc là hét cái giá trên trời để từ chối ngầm trên thực tế.\n\n\"Vì Hoa Phù Thủy-san rất thích đầu tư dài hạn mà. Có lẽ khi nhìn thấy sự sốt sắng của nhân loại, cô ấy đã tính đến đại cục rồi ạ.\"\n\n\"À, ừ, đúng là tôi có ấn tượng cô ta hay làm mấy chuyện dài hơi.\"\n\nTôi gật đầu trong lúc nhớ lại đủ thứ chuyện Hoa Phù Thủy từng làm, như kéo dài tuổi thọ cho tôi hay phái Fuyou tới đây.\n\nViên ma thạch kiếm được hồi sự biến Băng Arataki, Hoa Phù Thủy rốt cuộc chưa từng mang tới nhờ tôi gia công lần nào."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "せっかくの魔石を原石のまま手元に置いた理由は、80年後になってからよく分かった。\n\nグレムリン災害後の黎明期、魔石は貴重で、重要だった。魔石から作られるマモノバサミや魔石杖は人類の戦力強化、ひいては生存のために途轍もなく役立った。魔石が無かったら、今の人類は無い。\n\nそれは裏を返せばほぼ全ての魔石は目の前の危機を乗り越えるために片端から加工された事を意味する。\n\n現在、未加工の魔石は世界に二つしか現存していない。\n\nその二つのうちの一つを持っている花の魔女は、極めて稀少な魔石の原石を様々な研究機関に貸し出す事で、強力なコネクションや財貨を獲得しているという。手元に置いておくだけで勝手に値上がりしていくワインの如くだ。賢い。",
+      "vi_text": "Lý do cô ta giữ nguyên viên ma thạch quý giá đó dưới dạng đá thô suốt từng ấy thời gian, phải đến 80 năm sau tôi mới hiểu rõ.\n\nVào thời kỳ đầu sau Thảm họa Gremlin, ma thạch vô cùng quý giá và quan trọng. Bẫy ma thú và trượng ma thạch chế tác từ ma thạch đã đóng góp cực kỳ to lớn cho việc tăng cường chiến lực, và xa hơn là cho sự sinh tồn của nhân loại. Nếu không có ma thạch thì đã không có nhân loại ngày hôm nay.\n\nNói cách khác, điều đó có nghĩa là gần như toàn bộ ma thạch đều đã bị mang đi gia công lần lượt hết viên này đến viên khác để vượt qua mối nguy trước mắt.\n\nHiện tại, trên thế giới chỉ còn tồn tại đúng hai viên ma thạch chưa qua gia công.\n\nNghe nói Hoa Phù Thủy, người đang nắm giữ một trong hai viên đó, đã thu về nhiều mối quan hệ quyền lực lẫn tiền của nhờ cho các cơ quan nghiên cứu khác nhau mượn viên ma thạch thô cực kỳ quý hiếm này. Giống hệt như rượu vang chỉ cần giữ trong tay là tự động tăng giá vậy. Quá khôn ngoan."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 233,
+      "vi_end_line": 241,
+      "vi_paragraph_start_lines": [
+        233,
+        235,
+        237,
+        239,
+        241
+      ],
+      "jp_text": "「今は大利さんがフヨウさんの黄金螺旋をベースにした杖が主流です。だから、その素材もアルラウネ族にしか作れません。アルラウネ族の価値は高い。\n\nでも、黄金螺旋を持っているのはアルラウネ族だけではありません。甲類魔物の多くは同じ構造を持っています。遠からずアルラウネ族以外の素材でも杖を作れるようになるでしょう。\n\nだから今売らずに恨みを買った挙句、将来的に唯一無二の素材供給元という価値を失い恨みだけを残すのが最悪のパターン。まだアルラウネ族の価値が高い今のうちに恩と共に安値で売りつけるのがベターなパターン。\n\n花の魔女さんが直接そう仰った訳ではありませんが、話した印象ではそういうお考えのようでしたね」\n\n「なるほど……？」",
+      "vi_text": "\"Hiện nay dòng trượng chủ đạo là loại dựa trên đường xoắn ốc vàng của Fuyou-san do Oori-san tạo ra. Bởi vậy, nguyên liệu cho nó cũng chỉ có tộc Alraune mới làm được. Giá trị của tộc Alraune đang rất cao.\n\nThế nhưng, không phải chỉ có mỗi tộc Alraune mới sở hữu đường xoắn ốc vàng. Nhiều ma vật hạng Giáp cũng có cấu trúc giống như vậy. Không lâu nữa, người ta cũng sẽ chế tạo được trượng bằng nguyên liệu ngoài tộc Alraune thôi.\n\nVì thế, kịch bản tệ nhất là bây giờ không chịu bán để rồi chuốc lấy oán hận, xong đến tương lai lại đánh mất luôn giá trị nguồn cung nguyên liệu độc nhất vô nhị và chỉ còn giữ lại mỗi sự oán hận đó. Kịch bản tốt hơn là tranh thủ lúc tộc Alraune vẫn còn giá trị cao như hiện tại, bán ra với giá rẻ kèm theo ân tình cho nhân loại.\n\nTuy Hoa Phù Thủy-san không nói thẳng ra như vậy, nhưng qua ấn tượng lúc trò chuyện thì có vẻ cô ấy đang tính toán theo hướng đó đấy ạ.\"\n\n\"Ra vậy...?\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 243,
+      "vi_end_line": 251,
+      "vi_paragraph_start_lines": [
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "jp_text": "なんか色々難しく考えてるのな。要はタピオカティーが大流行してる今のうちにタピオカ売りまくろう！　みたいな話ね。古魔女はしたたかだ。\n\n「立ち話もなんだし、上がってく？　ヒヨリいるけど」\n\n「あ、すみません。お誘いは嬉しいですけど、この後はマモノくんさんの所へ行く予定があるので……」\n\n「そうなん？　じゃ、マモノくんによろしく」\n\n「はい。では失礼しますね」",
+      "vi_text": "Nghe có vẻ tính toán nhiều thứ phức tạp quá nhỉ. Tóm lại là chuyện nhân lúc trà sữa trân châu đang gây sốt thì tranh thủ bán thật nhiều trân châu đi chứ gì! Đúng là phù thủy cổ đại có khác, khôn ranh thật.\n\n\"Đứng nói chuyện ngoài này mãi cũng không tiện, em vào nhà ngồi chơi không? Có Hiyori ở đây đấy.\"\n\n\"À, em xin lỗi. Em rất vui khi được anh mời, nhưng lát nữa em có hẹn qua chỗ của Mamono-kun-san mất rồi...\"\n\n\"Thế à? Vậy cho tôi gửi lời hỏi thăm tới Mamono-kun nhé.\"\n\n\"Vâng. Vậy em xin phép về trước ạ.\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 253,
+      "vi_end_line": 261,
+      "vi_paragraph_start_lines": [
+        253,
+        255,
+        257,
+        259,
+        261
+      ],
+      "jp_text": "教授はペコリとお辞儀をして去って行った。\n\nそれを見送り、俺は書類の束を団扇代わりにして扇ぎながら考える。\n\nふ……む……？\n\n大日向教授は誰とでも仲良くなる生粋の陽の者だ。\n\nだから、マモノくんとすぐ仲良くなったのは別におかしな事ではない。",
+      "vi_text": "Giáo sư cúi đầu chào một cái rồi rời đi.\n\nTiễn giáo sư xong, tôi cầm xấp tài liệu quạt phẩy phẩy thay quạt giấy rồi ngẫm nghĩ.\n\nHừ... m...?\n\nGiáo sư Ohinata là kiểu người hướng ngoại bẩm sinh, kết thân được với tất cả mọi người.\n\nThế nên việc giáo sư nhanh chóng thân thiết với Mamono-kun cũng không có gì lạ cả."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 263,
+      "vi_end_line": 271,
+      "vi_paragraph_start_lines": [
+        263,
+        265,
+        267,
+        269,
+        271
+      ],
+      "jp_text": "しかし、多忙な学長業の休みを縫って会いにいくのは誰にでもやる行いではない。\n\n先週も俺に資料を配達した後にマモノくんの所に行っていた。\n\n先々週も、先々々週もだ。この調子だとたぶん来週も。\n\nマモノくんは今めっちゃ大変そうだから、その手伝いをしに行っているのかと思っていた。\n\nだがどうもキナ臭い。わざわざ人型になって会いに行っているぐらいだ。いや今までは俺に会うためにわざわざオコジョになってくれていただけだけど……それにしても……ふむ……",
+      "vi_text": "Thế nhưng, tranh thủ thời gian nghỉ giữa công việc hiệu trưởng bận rộn để đi gặp thì không phải với ai giáo sư cũng làm vậy.\n\nTuần trước sau khi giao tài liệu cho tôi xong, giáo sư cũng đi qua chỗ của Mamono-kun.\n\nTuần trước nữa, rồi cả tuần trước đó nữa cũng vậy. Theo đà này thì khéo tuần sau cũng thế mất.\n\nVì hiện tại trông Mamono-kun có vẻ cực kỳ vất vả, nên tôi đã nghĩ giáo sư tới đó để giúp đỡ anh ấy.\n\nNhưng xem ra vẫn có gì đó hơi đáng ngờ. Tới mức còn cất công chuyển sang hình người để đi gặp cơ mà. À thì trước giờ giáo sư cũng chỉ cố tình biến thành chồn tuyết để tới gặp tôi thôi, nhưng... dù sao đi nữa... hừm..."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 273,
+      "vi_end_line": 281,
+      "vi_paragraph_start_lines": [
+        273,
+        275,
+        277,
+        279,
+        281
+      ],
+      "jp_text": "なんか教授の行動がマモノくんを特別扱いしてる感じするんだよなぁ。\n\nそれだけマモノくんを買っているという事なのだろうか。\n\nいや、もしかしたら「友達」の上のランク「親友」認定をしている可能性も！？\n\n「ある」な。教授のコミュ力なら有り得る……！\n\n俺は心底感心した。",
+      "vi_text": "Sao tôi thấy hành động của giáo sư có vẻ đang đối xử đặc biệt với Mamono-kun thế nhỉ.\n\nHay là giáo sư đánh giá cao Mamono-kun đến thế thật sao.\n\nHay là có khả năng giáo sư đã xếp anh ấy vào bậc \"bạn thân\", cao hơn một cấp so với \"bạn bè\" rồi sao!?\n\nChuyện này \"có thể\" đấy. Với năng lực giao tiếp của giáo sư thì hoàn toàn có khả năng...!\n\nTôi thật lòng thán phục."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 283,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        283,
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "教授はすげぇや。俺が三年かけた事を三週間で駆け抜けていく。人間関係構築の速さが並じゃない。\n\nその教授でさえ結婚に失敗しているというのだから恐ろしい。教授でさえ結婚の壁の前に敗北を喫したというのなら、俺がヒヨリと結婚するまでに１万年はかかりそうだな。\n\n……いや！　結婚するかは分からんけど！\n\nまだお付き合いを始めて半年も経ってないし……！\n\n自分の妄想で恥ずかしくなってしまったので、玄関先で棒立ちして百面相をする俺を見つけて不思議そうな顔をするモクタンを肩車して散歩に出かけた。\n\nしばらく頬の熱を冷ましてからヒヨリのところに戻らないとな。想像の中でさえ俺をドキドキさせるんだから、ヒヨリは魔性の女だぜ。",
+      "vi_text": "Giáo sư đỉnh thật đấy. Quãng đường tôi phải mất ba năm, giáo sư chỉ lướt qua trong ba tuần. Tốc độ xây dựng quan hệ với người khác đúng là không phải dạng vừa.\n\nẤy thế mà ngay cả một người như giáo sư còn thất bại trong hôn nhân, nghĩ thôi đã thấy đáng sợ rồi. Nếu ngay cả giáo sư còn phải chịu thua trước bức tường hôn nhân, thì chắc phải mất tới một vạn năm tôi mới kết hôn được với Hiyori mất.\n\n...Không! Có kết hôn hay không còn chưa biết được đâu!\n\nChúng tôi mới bắt đầu hẹn hò chưa đầy nửa năm mà...!\n\nTự thấy xấu hổ vì màn tưởng tượng của chính mình, tôi bèn kiệu Mokutan, đứa nhóc đang nhìn với vẻ mặt khó hiểu khi bắt gặp tôi đứng đực trước cửa đổi đủ kiểu biểu cảm, lên vai rồi ra ngoài đi dạo.\n\nPhải đợi má hạ nhiệt bớt một lúc rồi mới quay lại chỗ Hiyori được. Ngay cả trong tưởng tượng mà em ấy cũng làm tim tôi đập rộn lên thế này, Hiyori đúng là người phụ nữ đầy sức mê hoặc thật đấy."
+    }
+  ]
+}

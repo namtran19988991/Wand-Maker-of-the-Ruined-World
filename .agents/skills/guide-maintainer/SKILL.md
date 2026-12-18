@@ -75,3 +75,21 @@ Trước khi sửa các tệp dưới đây, bắt buộc bảo toàn nguyên v�
      - Sửa `expression-guide.md` / `style-guide.md` / `style_extractor.py`: `style_extractor.py --list`, `style_extractor.py <mục>`, `--phase preflight --compact`, `--technique <X.Y>`.
      - Sửa `characters` / `glossary` / `context_matcher.py` / `preflight_validator.py`: chạy trên `_jp.txt` / `.preflight.json` gần nhất.
    - Báo cáo ngắn gọn các tệp đã cập nhật, lý do phân luồng và kết quả kiểm chứng thực tế.
+
+---
+
+## 5. Quy Chuẩn Commit Chỉnh Sửa Hướng Dẫn (Khi Người Dùng Yêu Cầu)
+
+Chỉ tạo commit khi người dùng yêu cầu rõ ràng; mặc định không tự commit sau khi chỉnh sửa tệp. Mục tiêu là lưu lịch sử rõ ràng để theo dõi tiến hóa phong cách dịch, đối chiếu nguyên nhân thay đổi và dễ dàng rà soát hoặc gỡ bỏ quy tắc lỗi thời khi cần.
+
+1. **Cô lập phạm vi commit (Atomic Staging):**
+   - Chỉ `git add` đúng các tệp thuộc đợt chỉnh sửa quy tắc/hướng dẫn tương ứng (`rules`, `references`, `skills`, `agents`, `schemas`, `scripts` liên quan).
+   - Tuyệt đối không gộp chung bản dịch chương (`[số].md`), tệp tài nguyên chương (`.agents/resources/[số]*`) hoặc cập nhật thực thể phát sinh lúc dịch (`characters.md`, `glossary.md`, `relationships.md`) vào commit hướng dẫn.
+   - Nếu cùng phiên có nhiều đợt chỉnh sửa độc lập (ví dụ: chỉnh quy tắc văn phong riêng và chỉnh quy trình skill riêng), tách thành commit riêng để có thể kiểm tra (`git show`) hoặc hoàn tác (`git revert`) độc lập.
+2. **Cấu trúc commit message tiếng Việt (4 phần chuẩn):**
+   - **Tiêu đề (1 dòng):** Tiếng Việt ngắn gọn, nêu rõ quy tắc hoặc định hướng vừa điều chỉnh (tránh tiêu đề chung chung như `update guide`).
+   - **`Mục đích:`** Ghi rõ nguồn gốc đúc rút (chương nào, lỗi lặp lại hay quy tắc cũ lỗi thời nào), vấn đề cần khắc phục và định hướng phong cách dịch mong muốn.
+   - **`Chi tiết thay đổi:`** Liệt kê theo từng đường dẫn tệp kèm vị trí cụ thể (`Mục X.Y`, `Trụ cột X`, `Bảng X`), nêu rõ phần thêm/sửa/gỡ và ranh giới ngoại lệ.
+   - **`Kiểm chứng:`** Liệt kê các lệnh kiểm định đã chạy (`linter.py --self-check`, `style_extractor.py`, `linter.py --text`...) và kết quả thực tế.
+   - Trên Windows PowerShell, ưu tiên ghi message UTF-8 không BOM ra tệp tạm rồi chạy `git commit -F <file>` để tránh lỗi mã hóa dấu tiếng Việt.
+3. **Xác minh sau commit:** Chạy `git show --stat HEAD` và `git status -s` để xác nhận commit chỉ chứa đúng tệp mục tiêu, nội dung tiếng Việt không lỗi dấu, rồi báo mã commit ngắn cho người dùng.

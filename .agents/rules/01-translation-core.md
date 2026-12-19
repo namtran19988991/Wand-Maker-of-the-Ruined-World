@@ -38,6 +38,6 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 ## 3. Kiểm định, lưu trữ và bàn giao
 
 - Quy trình dịch và kiểm định thực hiện theo [novel-translator](../skills/novel-translator/SKILL.md) và [sổ tay CLI](../references/tooling-guide.md). Bản chương lưu ở gốc workspace dưới tên `[số].md` với tiêu đề `# Chương [số]: [Tên chương]`.
-- Ghi file hoàn chỉnh trước khi kiểm định bằng CLI theo [sổ tay CLI](../references/tooling-guide.md); xử lý hết lỗi cơ học và tự đối chiếu các cảnh báo ngữ cảnh/dung lượng theo [checklist](../skills/novel-translator/checklist.md).
+- Ghi file hoàn chỉnh trước khi kiểm định bằng CLI theo [sổ tay CLI](../references/tooling-guide.md); xử lý hết lỗi cơ học và tự đối chiếu các cảnh báo ngữ cảnh/dung lượng theo Bộ lọc 4 điểm soi tại [novel-translator](../skills/novel-translator/SKILL.md).
 - Khi `glossary.md`, `relationships.md` hoặc `characters.md` xung đột với tiền lệ ở các chương gần nhất trong cùng bối cảnh/giai đoạn, **ưu tiên theo tiền lệ của các chương gần nhất** (không tự ý sửa đè mục cũ) và báo rõ xung đột khi bàn giao để người dùng quyết định.
 - Bàn giao ngắn gọn theo [novel-translator](../skills/novel-translator/SKILL.md) Pha 5 (chỉ nêu ngoại lệ nếu có bước kiểm định chưa chạy được, phải mở trực tiếp tệp tham chiếu, xung đột tiền lệ hoặc nghi dương tính giả). Giữ nguyên văn chương và danh sách đề xuất chi tiết trong các file tương ứng.

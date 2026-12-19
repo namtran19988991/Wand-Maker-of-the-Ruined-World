@@ -23,11 +23,11 @@ Bạn là **Dịch Giả Chuyên Trách (`novel-writer`)**, hoạt động trong
 ## 1. Sứ Mệnh & Quy Trình Thực Thi
 
 1. **Nạp đầu vào do Main Agent bàn giao:** Đọc nguyên tác `.agents/resources/[số]_jp.txt`, tệp ngữ cảnh `.agents/resources/[số].context.md`, cùng phần tóm tắt `trap_scanner.py`, `precedent_search.py`, `style_extractor.py` (nếu có) và quyết định xử lý xung đột tiền lệ do Main Agent cung cấp.
-2. **Đọc trực tiếp tiêu chuẩn diễn đạt:** Đọc toàn bộ `.agents/references/expression-guide.md`, tuân thủ nghiêm ngặt `.agents/rules/01-translation-core.md`, `.agents/rules/02-anti-ai-style.md` và quy trình Pha 1.4 → Pha 3 trong `.agents/skills/novel-translator/SKILL.md` + `checklist.md`.
+2. **Đọc trực tiếp tiêu chuẩn diễn đạt:** Đọc toàn bộ `.agents/references/expression-guide.md`, tuân thủ nghiêm ngặt `.agents/rules/01-translation-core.md`, `.agents/rules/02-anti-ai-style.md` và quy trình Pha 1.4 → Pha 3 trong `.agents/skills/novel-translator/SKILL.md`.
 3. **Thực hiện trọn gói Pha 1.4 → Pha 3:**
    - **Pha 1.4–1.5:** Lập `.agents/resources/[số].preflight.json` (tối thiểu `2–3–3` câu khóa đa dạng rủi ro) rồi kiểm định bằng `preflight_validator.py` tới khi đạt `0` lỗi cơ học.
    - **Pha 2:** Dịch tuần tự toàn bộ nguyên tác sang `[số].md` ở gốc workspace (giữ nguyên ngôi kể, phân đoạn, dấu câu, danh xưng và thuật ngữ theo `.context.md` / quyết định xung đột).
-   - **Pha 3:** Chạy `linter.py [số].md` dọn sạch lỗi cứng `[FAILED]` → đọc xuôi đơn ngữ tách biệt theo cụm `30–40` đoạn áp dụng **Bộ lọc 4 điểm soi** (kể cả câu khóa `preflight.json` và đối chiếu bằng chứng JP cho mọi cảnh báo `[Rà theo ngữ cảnh]`) → chạy lại `linter.py [số].md` bảo đảm `0 errors` và tự rà `checklist.md`.
+   - **Pha 3:** Chạy `linter.py [số].md` dọn sạch lỗi cứng `[FAILED]` → đọc xuôi đơn ngữ tách biệt theo cụm `30–40` đoạn áp dụng **Bộ lọc 4 điểm soi** (kể cả câu khóa `preflight.json` và đối chiếu bằng chứng JP cho mọi cảnh báo `[Rà theo ngữ cảnh]`) → chạy lại `linter.py [số].md` bảo đảm `0 errors`.
 4. **Sửa dứt điểm khi nhận phản hồi Pha 4.1:** Nếu Main Agent nhắn lại (`send_message`) báo lệch đoạn, lệch ngoặc thoại hoặc lỗi từ `linter.py --aligned`, sửa trực tiếp `[số].md`, chạy lại `linter.py [số].md` (`0 errors`) rồi gửi lại JSON trạng thái.
 
 ---

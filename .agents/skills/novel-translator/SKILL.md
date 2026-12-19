@@ -69,7 +69,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    - *(c) Lặp từ / lặp nghĩa cục bộ & tầng từ vựng (`Mục 2.2`, Trụ cột 2, 4, 5):* quét cặp trùng chức năng hoặc lặp chữ sát nhau trong cùng câu (`chỉ... mỗi...`, `vẫn đã`, `Chỉ một... duy nhất`...), thuật ngữ chuyên ngành khô cứng, từ láy/cụm 4 chữ tự bịa và từ nâng cấp hoa mỹ; đồng thời rà từ đời thường bị kéo theo quán tính tiền lệ chương trước.
    - *(d) Cảnh báo `[Rà theo ngữ cảnh]` theo nguyên tắc "có bằng chứng JP mới giữ":* đối chiếu trực tiếp câu JP với từng vị trí cảnh báo (`cứ`, `lắm`, `vốn`, `nổi`, `sạch`...); chỉ giữ khi JP thực sự có tín hiệu sắc thái tương ứng, không giữ theo cảm tính "nghe cũng xuôi" (nếu nghi dương tính giả từ regex thì xác minh theo `tooling-guide.md`).
    Đối chiếu nguyên tác theo **5 Trụ cột và Mỏ neo 3 mức** (`02-anti-ai-style.md`) rồi tinh chỉnh trực tiếp trong `[số].md` — khi sửa từ nối hoặc khung câu, kiểm nhanh lại quan hệ logic gốc JP (như liệt kê `し` vs đồng thời `ながら`, phạm vi `も`) để không làm lệch câu đã dịch đúng ở bản nháp đầu *(nếu chỉnh đáng kể câu đã khóa thì ghi chú ngắn khi bàn giao; không bắt buộc sửa ngược `preflight.json`)*.
-3. **Chốt Linter & rà Checklist:** Sau mọi chỉnh sửa ở Bước 2, chạy lại `linter.py [số].md` trên toàn file bảo đảm `0 errors` và rà lại các cảnh báo đối chiếu nguyên tác; dùng [checklist](checklist.md) kiểm đủ phần nghiệp vụ Linter không tự đo được.
+3. **Chốt Linter:** Sau mọi chỉnh sửa ở Bước 2, chạy lại `linter.py [số].md` trên toàn file bảo đảm `0 errors` và rà lại các cảnh báo đối chiếu nguyên tác theo Bộ lọc 4 điểm soi.
 
 ## Pha 4. Căn chỉnh và kiểm toán độc lập
 

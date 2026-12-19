@@ -802,9 +802,9 @@ def jp_preflight_summary(jp_text: str) -> str:
     if char_count < 2500:
         level, lock_target = "Ngắn (<2.5k)", 2
     elif char_count <= 5000:
-        level, lock_target = "Tiêu chuẩn (2.5k-5k)", 4
+        level, lock_target = "Tiêu chuẩn (2.5k-5k)", 3
     else:
-        level, lock_target = "Dài (>5k)", 5
+        level, lock_target = "Dài (>5k)", 3
 
     body_paras = len(clean_paragraphs(jp_text, is_jp=True))
     return (

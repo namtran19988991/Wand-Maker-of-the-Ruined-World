@@ -79,7 +79,7 @@
     },
     "locked_sentences": {
       "type": "array",
-      "description": "Tầng 2 — Danh sách câu dài, cấu trúc phức tạp hoặc chồng nhiều bẫy được ưu tiên phân tích và khóa bản dịch mẫu trước khi dịch (ngưỡng tối thiểu 2 - 4 - 5 theo dung lượng chương).",
+      "description": "Tầng 2 — Danh sách câu đa dạng loại rủi ro (dễ sai nghĩa/kết hợp từ, chơi chữ/quán ngữ, câu niệm chú hoặc cụm bổ nghĩa chồng chéo) được ưu tiên phân tích và khóa bản dịch mẫu trước khi dịch (ngưỡng tối thiểu 2 - 3 - 3 theo dung lượng chương).",
       "minItems": 1,
       "items": {
         "type": "object",

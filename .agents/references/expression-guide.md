@@ -26,8 +26,8 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
 
 ### 1.2. Xử Lý Định Ngữ Nhánh Trái Dài và Vị Trí Cụm Bổ Nghĩa
 - **Dấu hiệu nhận diện:** Mệnh đề hoặc chuỗi định ngữ dài đứng trước danh từ, cụm sở hữu `của...` đứng xa danh từ trung tâm, hoặc đại từ đứng trước tên riêng trong cùng câu.
-- **Lỗi bám máy:** Nối trơn định ngữ dài thẳng vào vị ngữ chính (không có dấu phẩy đóng) khiến vị ngữ bị đọc nhầm sang danh từ cuối định ngữ; nhầm chủ ngữ trung tâm; hoặc tách đôi câu cứng nhắc kiểu sách giáo khoa khi giữ 1 câu có cặp dấu phẩy đã mượt.
-- **Cách xử lý:** Xác định đúng danh từ trung tâm và đặt gần bổ nghĩa của nó; khi định ngữ dài kẹp giữa chủ ngữ và vị ngữ trong 1 câu, đóng rõ ranh giới bằng cặp dấu phẩy (không dùng gạch ngang `—`), chỉ tách thành 2 câu khi giữ 1 câu thật sự rối hoặc mơ hồ.
+- **Lỗi bám máy:** Nối trơn định ngữ dài thẳng vào vị ngữ chính (không có dấu phẩy đóng) khiến vị ngữ bị đọc nhầm sang danh từ cuối định ngữ; nhầm chủ ngữ trung tâm; kẹp cụm đồng vị/bổ nghĩa dài (trên 10–12 chữ) cắt ngang cặp động từ–bổ ngữ (vd `kiệu X, [...], lên vai`), hoặc đặt cụm bổ nghĩa đứng cuối dính nhầm sang danh từ liền kề; hoặc tách đôi câu cứng nhắc kiểu sách giáo khoa khi giữ 1 câu có cặp dấu phẩy đã mượt.
+- **Cách xử lý:** Xác định đúng danh từ trung tâm và đặt gần bổ nghĩa của nó; khi định ngữ dài kẹp giữa chủ ngữ và vị ngữ trong 1 câu, đóng rõ ranh giới bằng cặp dấu phẩy (không dùng gạch ngang `—`), chỉ tách thành 2 câu khi giữ 1 câu thật sự rối hoặc mơ hồ. Không kẹp cụm bổ nghĩa dài vào giữa cặp động từ–bổ ngữ (ưu tiên đóng gọn vị ngữ trước rồi nối bổ nghĩa phía sau hoặc tách câu), và kiểm tra cụm bổ nghĩa đứng cuối để tránh đọc nhầm đối tượng.
 - **Ví dụ JP–VI:**
   - JP: `森に沈み魔物のテリトリーとなった廃村廃都を切り拓く開拓隊に関しても色々派閥がある。`
   - VI: *“Trong các đội khai phá, lực lượng mở đường vào những ngôi làng và thành phố bỏ hoang đã bị rừng rậm bao phủ và trở thành lãnh địa của ma vật, cũng có nhiều phe phái khác nhau.”*
@@ -85,12 +85,14 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
 > **Nguyên tắc cốt lõi:** Đặt từ và khung câu vào ngữ cảnh tiếng Việt hoàn chỉnh để kiểm tra trường nghĩa, chủ thể và kết hợp từ — giữ đủ 100% nghĩa gốc mà không dịch đen từng mảnh từ loại.
 
 ### 3.1. Kiểm Tra Trường Nghĩa, Chủ Thể và Kết Hợp Từ Trong Cả Câu
-- **Dấu hiệu nhận diện:** Từ đa nghĩa, từ vay mượn (`パニック`, `トラブル`), cụm ẩn dụ hoặc kết hợp danh–động–tính đặc thù theo ngữ cảnh.
-- **Lỗi bám máy:** Bám nghĩa đen từ điển hẹp làm lệch loại thực thể, chủ thể hoặc sắc thái (`"phòng thủ trước cơn hoảng loạn zombie"`, `"bị đẩy lên"` cho hiện tượng địa chất trung tính, `"đến mức thú vị"` cho `面白いぐらい`).
-- **Cách xử lý:** Đặt từ vào cả câu tiếng Việt để kiểm tra chủ thể (người/vật/sự kiện), sắc thái (`được` vs `bị`) và độ tự nhiên của kết hợp danh–động–tính rồi chọn từ đúng bản chất.
+- **Dấu hiệu nhận diện:** Từ đa nghĩa, từ vay mượn (`パニック`, `トラブル`), cụm ẩn dụ, từ ghép/cụm cố định hoặc chơi chữ Hán-Nhật, và câu có kết hợp chủ–vị hay danh–động–tính dễ lệch nghĩa khi chuyển ngữ.
+- **Lỗi bám máy:** Bám nghĩa đen từ điển hẹp làm lệch loại thực thể, chủ thể hoặc sắc thái (`"phòng thủ trước cơn hoảng loạn zombie"`, `"bị đẩy lên"` cho hiện tượng địa chất trung tính, `"đến mức thú vị"` cho `面白いぐらい`); gây xung đột kết hợp chủ–vị/danh–tính (`"điểm số khắt khe"`, `"cơ thể thấy dễ chịu"`); hoặc dịch bám mảnh mặt chữ cụm cố định/chơi chữ Nhật (`"kể bằng miệng"`, `"không phải dừng lại"` cho `止めずに済んでいた`).
+- **Cách xử lý:** Đặt từ vào cả câu tiếng Việt để kiểm tra chủ thể (người/vật/sự kiện), khả năng chủ thể thực hiện vị ngữ, sắc thái (`được` vs `bị`) và độ tự nhiên của kết hợp danh–động–tính; chuyển thoát cụm cố định hoặc chơi chữ bất khả dịch sang cách diễn đạt tự nhiên tương đương.
 - **Ví dụ JP–VI:**
   - JP: `東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。`
   - VI: *“Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.”*
+  - JP: `研究資料をめくって中身に目を通したが、先程教授が口頭で話した事以上に面白そうなトピックは見当たらない。`
+  - VI: *“Tôi lật tập tài liệu nghiên cứu xem qua nội dung bên trong, nhưng không thấy chủ đề nào có vẻ thú vị hơn những gì giáo sư đã nói trực tiếp lúc nãy.”*
 
 ### 3.2. Quy Gọn Diễn Đạt Vòng Vo và Danh Từ Hóa Đúng Mực
 - **Dấu hiệu nhận diện:** Văn giải thích chứa động từ rỗng hành chính (`〜が可能になる` → *"thực hiện việc..."*), cụm lặp trùng chức năng (`無差別に...`), hoặc câu giải thích kỹ thuật có 3–4 tầng bổ nghĩa liên tiếp.

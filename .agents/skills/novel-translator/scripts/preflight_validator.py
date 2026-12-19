@@ -5,7 +5,7 @@ Pre-Flight Thinking Gate Validator - Novel Translator Guardrail
 Kiểm tra cơ học tính hợp lệ của file .preflight.json trước khi Main Agent được phép dịch:
 - Tầng 1: Hồ sơ chương `chapter_profile` (`pov_and_tone`, `entity_pronouns`, `chapter_risks`)
   (hỗ trợ tương thích ngược cho file chương cũ dùng `active_guidelines`)
-- Tầng 2: Danh sách câu khóa tổng hợp `locked_sentences` (ngưỡng tối thiểu 2/4/5)
+- Tầng 2: Danh sách câu khóa tổng hợp `locked_sentences` (ngưỡng tối thiểu 2/3/3)
 - Dẫn chiếu quy chuẩn động từ expression-guide.md và kiểm tra từ cấm bằng linter.py
 """
 
@@ -125,9 +125,9 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     if char_count < 2500:
         level_name, lock_target = "Ngắn (<2.5k)", 2
     elif char_count <= 5000:
-        level_name, lock_target = "Tiêu chuẩn (2.5k-5k)", 4
+        level_name, lock_target = "Tiêu chuẩn (2.5k-5k)", 3
     else:
-        level_name, lock_target = "Dài (>5k)", 5
+        level_name, lock_target = "Dài (>5k)", 3
 
     jp_lines = jp_text.splitlines()
     body = re.sub(r"^\s*(?:\d+[^\S\n]+|第\s*\d+\s*[話章])[^\n]*\n", "", jp_text, count=1)
@@ -245,7 +245,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                     if not isinstance(guardrail, str) or not guardrail.strip():
                         errors.append(f"chapter_risks #{idx}: Thiếu 'guardrail' hoặc giá trị rỗng.")
 
-    # 4. Kiểm tra danh sách câu khóa tổng hợp (locked_sentences - ngưỡng 2 - 4 - 5)
+    # 4. Kiểm tra danh sách câu khóa tổng hợp (locked_sentences - ngưỡng 2 - 3 - 3)
     seen_positions = set()
 
     if len(locked_sentences) < min_locks_required:

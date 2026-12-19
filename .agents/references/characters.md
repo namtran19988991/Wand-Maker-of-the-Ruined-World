@@ -20,7 +20,7 @@
 | 大日向 聡一 (Ohinata Souichi) | Ohinata Souichi | Cha quá cố của Kei, cựu giáo sư ngôn ngữ học, người sáng lập tổ nghiên cứu ma pháp ngữ. |
 | 吉田助教 (故・吉田助教) | Cố Trợ lý Giáo sư Yoshida | Thành viên quá cố của nhóm nghiên cứu ma pháp ngữ, tác giả 'Giả thuyết Yoshida'. |
 | アレイスター・クロウリー (Aleister Crowley) | Aleister Crowley | Ma thuật sư lịch sử thế kỷ 20, nguồn cảm hứng đặt tên cho trượng Aleister. |
-| 人魚の魔女 (Ningyo no Majo) | Nhân Ngư Phù Thủy | Phù thủy Tokyo bị suy giảm trí tuệ do hợp nhất với lươn điện, phụ trách khôi phục thủy sản Vịnh Tokyo. |
+| 人魚の魔女 (Ningyo no Majo) / 人魚さん | Nhân Ngư Phù Thủy / Nhân Ngư-san | Phù thủy Tokyo bị suy giảm trí tuệ do hợp nhất với lươn điện, phụ trách khôi phục thủy sản Vịnh Tokyo. |
 | 竜の魔女 (Ryuu no Majo) | Long Phù Thủy | Phù thủy dạng rồng đỏ khổng lồ 7m có túi bụng kangaroo; tính tùy hứng, mê báu vật; phụ trách không vận các Ma Thuật Sư; đã bắt cóc Kenshi về tổ. |
 | ゾンビの魔女 (Zombie no Majo) | Cương Thi Phù Thủy | Phù thủy sở hữu ma pháp nô dịch tử giả (điều khiển cơ thể người chết não). |
 | 財前 金太郎 (Zaizen Kintarou) / 財前 | Zaizen Kintarou | Người đàn ông hơi béo mặc âu phục phụ trách hành chính/nội chính tại địa bàn của Long Phù Thủy; cựu tù nhân từng bị bắt cóc vì tên nghe may mắn. |

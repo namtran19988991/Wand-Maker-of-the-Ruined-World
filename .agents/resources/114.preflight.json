@@ -1,0 +1,69 @@
+{
+  "chapter": 114,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi - 'tôi'); nửa đầu là tự sự đời thường pha hài hước (cơn hoảng loạn sợ giao tiếp khi đón Nhân Ngư Phù Thủy cùng Mokutan), nửa sau chuyển sang phân tích kỹ thuật trầm ổn, khách quan về giới hạn gia công và kim loại học của nền văn minh ma pháp khi tháo dỡ Gremlin Ma Vương.",
+    "entity_pronouns": [
+      "Nhân Ngư Phù Thủy <-> Oori Kenshi: Nhân Ngư Phù Thủy tự xưng 'tôi' (わたし), gọi Kenshi là 'anh' (あなた) và 'bác sĩ' (せんせい - người từng phẫu thuật cấp cứu cho cô, nói từng cụm ngắn rời rạc do suy giảm trí tuệ); Kenshi xưng 'tôi' - gọi 'cô' / 'Nhân Ngư Phù Thủy-san', dẫn truyện gọi là 'cô ấy' (hoặc 'nàng tiên cá' ở chỗ ví von 人魚姫).",
+      "Mokutan <-> Oori Kenshi & Nhân Ngư Phù Thủy: Mokutan tự xưng 'em' với Kenshi (gọi 'Oori', biệt danh 'Mokutan Được Việc' cho モクタン・デキルヤツ), gọi Nhân Ngư Phù Thủy là 'Nhân Ngư-san' (人魚さん); Kenshi xưng 'anh' - gọi 'em' / 'Mokutan', dẫn truyện gọi là 'con bé'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Lời thoại ngắt quãng của Nhân Ngư Phù Thủy, thoại trẻ con của Mokutan và đoạn thoại kéo dài 4 đoạn (style-guide.md Mục 1, 5, 6)",
+        "sample_lines": [66, 90, 128],
+        "guardrail": "Giữ nhịp câu ngắn rời rạc bằng từ chuẩn (không tự biến âm ngọng hay dùng gạch nối cắt từ); mở ngoặc kép ở dòng 66 và chỉ đóng ở cuối dòng 72, đổi chuỗi ……… thành tối đa 6 dấu chấm (......); dịch せんせいのせんせい là 'bác sĩ của bác sĩ' khớp mạch Kenshi nằm bẹp."
+      },
+      {
+        "focus": "Định dạng hai câu niệm chú mới ghép liền ruby ma pháp ngữ (style-guide.md Mục 7)",
+        "sample_lines": [136, 156],
+        "guardrail": "Đặt trọn nghĩa tiếng Việt ra ngoài ngoặc đơn và phần Katakana/ký hiệu × vào trong ngoặc đơn ngay sau cụm nghĩa tương ứng (bỏ dấu ・ cuối mảnh ruby チリ・ -> (Chiri)); đồng nhất tiền lệ (Tarukwea), (Wewento), ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu)."
+      },
+      {
+        "focus": "Chuyển chế độ văn bản từ tự sự hài hước sang phân tích kỹ thuật trung tính (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [6, 206, 226],
+        "guardrail": "Giữ giọng trung tính ở câu kể gián tiếp (〜という, 〜とか, 〜らしい) và toàn bộ nửa sau phân tích Gremlin Ma Vương / Thuyết Chân Địa Hạch Sataish; ưu tiên 'không' thay cho 'chẳng', không kéo khẩu ngữ hài hước sang đoạn suy luận kỹ thuật."
+      },
+      {
+        "focus": "Cấu trúc câu phân tích nhiều tầng bổ nghĩa và cụm đồng vị dài trước tên riêng (expression-guide.md Mục 1.2, 1.3, 3.2)",
+        "sample_lines": [226, 276, 300],
+        "guardrail": "Đưa danh từ trung tâm lên trước cụm đồng vị dài và đóng rõ bằng cặp dấu phẩy; giữ khớp nối tự nhiên ở câu suy luận nhiều tầng (không nén khô mất chủ thể/quan hệ so sánh), giữ nguyên câu ngắn đã thuận nhịp."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 20,
+      "jp_sentence": "川面に張り出した大樹の枝の影に小舟を停め、小岩に腰かけて休んでいた人魚の魔女は、俺達を見つけるとニコニコ笑って手を振った。",
+      "locked_vietnamese": "Nhân Ngư Phù Thủy đang đậu thuyền nhỏ dưới bóng cành cây lớn vươn ra mặt sông, ngồi nghỉ trên một tảng đá nhỏ; vừa thấy chúng tôi, cô ấy liền cười tươi vẫy tay.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa chủ ngữ Nhân Ngư Phù Thủy lên đầu và tách rõ cụm trạng thái dài trước hành động chính; đọc xuôi tự nhiên, rõ chủ thể."
+    },
+    {
+      "jp_start_line": 96,
+      "jp_sentence": "耳元で感謝の言葉を囁かれ、人魚の魔女の鼓動と体温を感じて朝飯が胃液と一緒に口元まで逆流してくる。恐怖で全身に力が入り硬直しているのに、力が入らず押しのけられない矛盾！",
+      "locked_vietnamese": "Phải nghe lời cảm ơn thì thầm sát bên tai và cảm nhận nhịp tim cùng thân nhiệt của Nhân Ngư Phù Thủy, tôi thấy bữa sáng trào ngược cùng dịch vị lên tận miệng. Vì sợ nên toàn thân tôi gồng cứng đờ, vậy mà lại không dồn được sức để đẩy cô ấy ra, đúng là mâu thuẫn!",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Giữ thống nhất chủ thể 'tôi' qua hai vế cảm giác và phản ứng trào ngược, giữ thế đối lập gồng cứng nhưng không dồn được sức; đọc xuôi rõ chủ thể."
+    },
+    {
+      "jp_start_line": 136,
+      "jp_sentence": "「うう……それなら、さよなら。せんせい、また。きょう、あった。うれしかった。さよなら。最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント」",
+      "locked_vietnamese": "\"Ưư... Vậy thì, tạm biệt. Bác sĩ, hẹn gặp lại. Hôm nay, gặp được. Rất vui. Tạm biệt. Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Cho đến tận (××) nơi tận cùng (×××) mà tiếng sóng biển (Nashiai) không vọng tới (Chiri), nguyện ban phước lành (Wewento) trên hành trình (Wann) của người ấy (Tarukwea).\"",
+      "reference": "style-guide.md Mục 7",
+      "note": "Giữ nhịp thoại đứt quãng của Nhân Ngư Phù Thủy và tách chuẩn nghĩa tiếng Việt ra ngoài ngoặc, ma pháp ngữ vào trong ngoặc khớp tiền lệ Tarukwea, Wewento."
+    },
+    {
+      "jp_start_line": 226,
+      "jp_sentence": "山上氏に質問状を送りつけ理論面から検証してもらっているが、魔王グレムリンは多種多様な幾何学グレムリンを組み合わせて効率化・小型化をするより、（非効率的になるとしても）少ない種類の幾何学グレムリンを組み合わせる事を選んでいる、と思われる。",
+      "locked_vietnamese": "Tôi đã gửi bản câu hỏi cho Yamagami để nhờ cậu ấy kiểm chứng về mặt lý thuyết, nhưng có vẻ thay vì kết hợp nhiều loại Gremlin hình học đa dạng để tăng hiệu suất và thu nhỏ kích thước, Gremlin Ma Vương lại chọn cách kết hợp một số ít loại Gremlin hình học (dù có trở nên kém hiệu quả đi nữa).",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Đưa vế so sánh 'thay vì...' lên trước để làm rõ hai hướng thiết kế của Gremlin Ma Vương, giữ giọng phân tích trung tính; đọc xuôi mạch lạc."
+    },
+    {
+      "jp_start_line": 300,
+      "jp_sentence": "魔王グレムリンを分解し尽くし、その知見でもってルーシ王国で待つ魔王グレムリンを上回る超技術の塊クォデネンツを調べ尽くせば、魔法文明とはなにか？　なぜシャンタク座流星群がグレムリン災害を起こしたのか？　といった謎も分かるのかも知れない。",
+      "locked_vietnamese": "Nếu tháo dỡ toàn bộ Gremlin Ma Vương, rồi dùng những hiểu biết đó để tìm hiểu triệt để Quodenents, khối siêu công nghệ vượt trên cả Gremlin Ma Vương đang chờ đợi ở Vương quốc Rus, có lẽ tôi cũng sẽ hiểu được những bí ẩn như nền văn minh ma pháp là gì, hay tại sao mưa sao băng chòm Shantak lại gây ra thảm họa Gremlin.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa danh từ trung tâm Quodenents lên trước cụm đồng vị dài và đóng rõ bằng cặp dấu phẩy, dùng 'tại sao' tự nhiên cho 'なぜ'; đọc xuôi rõ quan hệ bổ nghĩa."
+    }
+  ]
+}

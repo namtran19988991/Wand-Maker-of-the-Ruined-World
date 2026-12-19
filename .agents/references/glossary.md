@@ -209,6 +209,8 @@
 | 虹の上にギョドワソ・遊びイャルフ、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア | **Dạo chơi (Iyarufu) trên cầu vồng (Gyodowaso), nếu phun lửa (Ni-tettettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)** | Niệm chú đường vòng (Hóa rồng) | Thần chú đường vòng ma pháp hóa rồng giúp người thường biến thành tiểu long dài khoảng 1 m; do Tiến sĩ Ashizawa niệm tại đảo Oshima (Chương 104). |
 | 熱と情動をエリフア・ノイスプァ解き放てラァンルー、一族のジョョア血脈よデーニッ | **Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (De-nitt) của dòng tộc (Joyoa)** | Niệm chú đường vòng (Tự cường hóa) | Thần chú đường vòng ma pháp tự cường hóa hệ Daenikh do Tiến sĩ Ashizawa niệm khi trốn khỏi đảo Oshima (Chương 104). |
 | 少年もタルクェァいずれミマミ一矢でワォン事足りる××××ようにミグ・なるさネーオ | **Rồi sẽ có ngày (Mimami), cậu bé à (Tarukwea), cũng sẽ đến lúc (Migu) cậu chỉ cần một mũi tên (Waon) là đủ (××××) mà thôi (Ne-o).** | Ma pháp cung tên (Hệ thợ săn) | Câu niệm chú thứ hai Kousagi Miminaga được Murakumo truyền dạy, làm cung tên hoàng kim chớp sáng năm lần để mũi tên tách thành năm nhánh tiêu diệt năm mục tiêu cùng lúc (Chương 113). |
+| 最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント | **Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Xin ban chúc phúc (Wewento) cho hành trình (Wann) của người ấy (Tarukwea), đến tận (××) nơi (×××) tiếng sóng biển (Nashiai) không thể vọng tới (Chiri).** | Niệm chú (Chúc phúc) | Ma pháp chúc phúc lên đường do Nhân Ngư Phù Thủy niệm tặng Oori Kenshi trước khi rời Okutama (Chương 114, chờ duyệt) |
+| 千年ギギッタ××かけてピォスようやくケッネス運命をフェデス躓かせたデョウ | **Trải qua (Piosu) ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu) khiến vận mệnh (Fedesu) vấp ngã (Deyou).** | Niệm chú (Ma pháp trị liệu) | Câu niệm chú ma pháp trị liệu cao hơn bậc nhẹ nhất một bậc do Mokutan thi triển cho Oori Kenshi; bản đủ ma pháp ngữ của mục Ch 88 (Chương 114, chờ duyệt) |
 
 ---
 
@@ -289,6 +291,7 @@
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (Chương 91). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
 | 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98; chờ duyệt nếu muốn Việt hóa). |
+| 幾何学グレムリン | **Gremlin hình học** | Khái niệm / Cấu trúc Gremlin | Cấu trúc Gremlin lắp ghép theo hình học có thể tích tối ưu, kích thước càng nhỏ hiệu suất càng cao (Chương 114, chờ duyệt) |
 
 ---
 
@@ -552,6 +555,8 @@
 | 賽の河原 (Sai no Kawara) | **Sai no Kawara** | Điển tích văn hóa | Bờ sông nơi vong linh trẻ nhỏ xếp tháp đá trong tín ngưỡng dân gian Nhật Bản; trò xếp đá bên sông (Sai no Kawara). |
 | 放火ックス | **Mây mưa phóng hỏa** | Tiếng lóng / Khái niệm | Cách gọi hài hước chỉ hành vi sinh sản bằng cách cùng phóng hỏa của Kế Hỏa Phù Thủy (chương 34, 90, 91). |
 | 河童 (Kappa) | **Kappa** | Yêu quái dân gian | Yêu quái sông nước trong dân gian Nhật Bản hiếm người thời hậu thảm họa còn biết tới và chưa xác nhận tồn tại thực tế; hình mẫu chiếc mũ trùm đầu tự chế của Mamono-kun (Chương 99, 100). |
+| 奥多摩水遊び / 水遊び | **buổi đi chơi sông ở Okutama / buổi đi chơi sông** | Sự kiện / Cụm từ lặp lại | Sự kiện đi chơi sông hằng năm ngày 15/8 giữa Oori Kenshi và Hiyori tại Okutama; thống nhất dịch 'chơi sông' (không dịch 'chơi nước') (Ch 88, 112, 114) |
+| お中元 | **quà giữa năm** | Văn hóa Nhật | Quà tặng hằng năm ngày 16/8 Nhân Ngư Phù Thủy mang tới Okutama; thống nhất dịch 'quà giữa năm' (không dịch 'quà biếu giữa năm') (Chương 114) |
 
 ---
 

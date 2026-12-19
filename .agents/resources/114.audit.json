@@ -1,0 +1,224 @@
+{
+  "agent": "novel-editor",
+  "chapter": 114,
+  "aligned_sha256": "65f7f1147a5459231db08a2166c98e2e457c4297e156f347540e1fe99a43a636",
+  "summary": "Bản dịch chương 114 nhìn chung mạch lạc, giữ đúng hệ thống danh xưng, hậu tố kính ngữ, quy chuẩn niệm chú ma pháp (Mục 7), hội thoại kéo dài nhiều đoạn (Mục 5) và dấu ba chấm dài (Mục 6); các cảnh báo dung lượng thấp ở Block 5 và Block 7 đều là do lời thoại ngắt quãng/kéo dài âm của nguyên tác chứ không thiếu ý. Đã rà đủ 23 block (0..22) và đề xuất 27 chỉnh sửa tập trung vào lỗi sai nghĩa/trường nghĩa, kết hợp từ, cú pháp dịch máy, từ bồi (gồm 2 cảnh báo 'cứ' trong trần thuật), thuật ngữ y khoa khô cứng và từ nâng cấp hoa mỹ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "cả Tsubaki lẫn Sekitan đều đã rời tổ đi xa rồi,",
+      "proposed_text": "cả Tsubaki lẫn Sekitan đều đã rời tổ rồi,",
+      "reason": "Nguyên tác `巣立っていった` chỉ nêu việc hai con đã rời tổ tự lập, không có ý `đi xa`. Bỏ `đi xa` để tránh bồi thêm chi tiết khoảng cách ngoài gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 15,
+      "current_text": "nhưng nắng vẫn gắt như thường.",
+      "proposed_text": "dù vậy nắng vẫn gắt.",
+      "reason": "Nguyên tác `それはそれとして日差しがキツい` không có ý `như thường`. Bỏ từ bồi `như thường` và giữ đúng quan hệ chuyển ý `dù vậy`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 3,
+      "line_approx": 15,
+      "current_text": "không thua gì tiếng ve râm ran và tiếng nước sông chảy.",
+      "proposed_text": "không thua gì dàn đồng ca của lũ ve và tiếng nước sông chảy.",
+      "reason": "`râm ran` gợi âm thanh nhỏ, rì rầm, làm lệch và yếu sắc thái của `蝉の大合唱` (dàn đồng ca lớn của lũ ve) dùng để nhấn mạnh độ to của tiếng chào. Trả về `dàn đồng ca của lũ ve` cho sát nghĩa và hình ảnh gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 23,
+      "current_text": "Dính rít vào nhau nhìn nóng nực thật.",
+      "proposed_text": "Ôm ấp dính lấy nhau nhìn nóng nực thật.",
+      "reason": "`dính rít` tả cảm giác nhớp nháp bề mặt (mồ hôi, chất lỏng dính), không kết hợp tự nhiên với `vào nhau` khi tả người ôm ấp. Đổi sang `Ôm ấp dính lấy nhau` để đúng trường nghĩa quấn quýt của `べたべた` nối tiếp hành động ôm và hôn ngay trước đó.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 27,
+      "current_text": "Gương mặt cô ấy thì ký ức của tôi hơi mơ hồ, nhưng chắc cũng không thay đổi.",
+      "proposed_text": "Ký ức của tôi về gương mặt cô ấy hơi mơ hồ, nhưng chắc đường nét cũng không thay đổi.",
+      "reason": "Bám chủ đề `顔立ちも -> ...thì` kiểu Nhật khiến `Gương mặt cô ấy thì` nối gượng vào `ký ức của tôi` và làm vế sau thiếu chủ thể rõ ràng. Tái cấu trúc câu trực diện và nhắc lại `đường nét` (`顔立ち`) cho rõ đối tượng của `cũng không thay đổi`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 27,
+      "current_text": "nên dễ nhận ra hơn nhiều.",
+      "proposed_text": "nên dễ nhận ra, thật đỡ cho tôi.",
+      "reason": "`判別しやすくて助かる` biểu thị sự nhẹ nhõm vì đỡ vất vả phân biệt, không phải phép so sánh mức độ `hơn nhiều`. Trả đúng sắc thái của `助かる`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 31,
+      "current_text": "Hãy để tôi nói lời cảm ơn.",
+      "proposed_text": "Xin cho tôi nói lời cảm ơn.",
+      "reason": "`Hãy để tôi nói lời cảm ơn` dịch quá sát khung `〜させてください`, nghe gượng như lời lồng tiếng. Đổi sang `Xin cho tôi nói lời cảm ơn` tự nhiên hơn mà vẫn giữ đúng thái độ lịch sự của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 8,
+      "line_approx": 35,
+      "current_text": "mang đến khá nhiều thứ như than đá chất lượng tốt, dầu thô rồi hải sản nữa.",
+      "proposed_text": "mang đến những thứ chất lượng khá tốt như than đá, dầu thô rồi hải sản nữa.",
+      "reason": "Trong gốc `けっこう良い` bổ nghĩa cho chất lượng (khá tốt), không phải số lượng (`khá nhiều thứ`). Sửa lại để giữ đúng nghĩa của `けっこう` và phạm vi bổ nghĩa lên các món được liệt kê.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 9,
+      "line_approx": 39,
+      "current_text": "con bé lớn lên khỏe mạnh thế này.",
+      "proposed_text": "con bé lớn lên ra dáng thế này.",
+      "reason": "`立派に` mang nghĩa chững chạc, khôn lớn, ra dáng (đồng bộ với `立派になった` và `りっぱ` đã dịch `ra dáng` ở các đoạn trước), không phải `khỏe mạnh`. Sửa về `ra dáng` để sát nghĩa và nhất quán mạch chữ trong cảnh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 43,
+      "current_text": "Bị Mokutan liếm tay tới tấp để tỏ lòng biết ơn, Nhân Ngư Phù Thủy cười như thấy nhột.",
+      "proposed_text": "Mokutan liếm tay cô tới tấp để tỏ lòng biết ơn, khiến Nhân Ngư Phù Thủy cười như thấy nhột.",
+      "reason": "Dùng `Bị` cho bị động gián tiếp `舐められて` mang sắc thái tiêu cực, xung đột với ý `để tỏ lòng biết ơn` và `cười như thấy nhột`. Chuyển sang khung câu chủ động tự nhiên hơn và vẫn giữ đủ thông tin, chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 75,
+      "current_text": "khỏi cơn hoảng loạn và tình trạng suýt tăng thông khí",
+      "proposed_text": "khi hoảng loạn và suýt lên cơn thở gấp",
+      "reason": "`tình trạng suýt tăng thông khí` bám thuật ngữ y khoa khô cứng (`過呼吸`) kết hợp danh từ hóa nặng nề, lệch giọng tự sự hài hước đời thường khi chi tiết chuyên môn hẹp không có vai trò cơ chế. Đổi sang `khi hoảng loạn và suýt lên cơn thở gấp` cho tự nhiên và khớp đúng mốc trạng thái (`パニックを起こし` + `起こしかける`).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 12,
+      "line_approx": 91,
+      "current_text": "Khi tôi trong bộ dạng nửa sống nửa chết, nằm bẹp trên lớp sỏi lạnh ở bờ sông rồi gật đầu,",
+      "proposed_text": "Khi tôi nằm bẹp trên lớp sỏi lạnh ở bờ sông trong bộ dạng nửa sống nửa chết rồi gật đầu,",
+      "reason": "Đặt cụm `trong bộ dạng nửa sống nửa chết,` xen giữa chủ ngữ `tôi` và vị ngữ `nằm bẹp` khiến câu bị khựng. Đưa cụm vị ngữ lên liền sau chủ ngữ để mạch câu trôi chảy hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 103,
+      "current_text": "Cho đến tận (××) nơi tận cùng (×××)",
+      "proposed_text": "Cho đến (××) nơi tận cùng (×××)",
+      "reason": "Lặp chữ `tận` sát nhau (`Cho đến tận ... nơi tận cùng`) không cần thiết khi `までも` chỉ cần `Cho đến`. Bỏ chữ `tận` thừa để câu niệm chú gọn hơn, giữ nguyên toàn bộ ký tự ma pháp ngữ và `××`/`×××`.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 14,
+      "line_approx": 107,
+      "current_text": "chắc tôi nôn thốc nôn tháo rồi.",
+      "proposed_text": "chắc tôi nôn ra rồi.",
+      "reason": "Nguyên tác `ゲロ吐いてたな` chỉ nói nôn ra, dùng cụm 4 chữ `nôn thốc nôn tháo` làm phóng đại sang nghĩa nôn mửa dữ dội liên tục. Hạ về `nôn ra rồi` đúng mức độ gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 15,
+      "line_approx": 119,
+      "current_text": "Đắm mình trong ánh sáng ấm áp dịu nhẹ",
+      "proposed_text": "Tắm dưới ánh sáng ấm áp dịu nhẹ",
+      "reason": "`Đắm mình trong` mang sắc thái trữ tình hoa mỹ quá mức so với cụm bình thường `光を浴びて`. Hạ cấp về `Tắm dưới ánh sáng` cho sát nghĩa và đúng giọng trần thuật mộc mạc.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 16,
+      "line_approx": 119,
+      "current_text": "cơ thể tôi thấy dễ chịu hơn",
+      "proposed_text": "cơ thể tôi dễ chịu hơn",
+      "reason": "Sai kết hợp chủ–vị vì `cơ thể` không thể `thấy` (cảm nhận). Bỏ `thấy` để khớp trực diện với `体が楽になり`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 121,
+      "current_text": "dỡ số quà giữa năm nay.",
+      "proposed_text": "dỡ số quà giữa năm của năm nay.",
+      "reason": "Cụm `quà giữa năm nay` gộp chồng chữ `năm` của thuật ngữ `quà giữa năm` (`お中元`) với `năm nay` (`今年`), dễ gây đọc nhập nhằng. Bổ sung `của năm nay` để tách rõ tên gọi và mốc thời gian.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 18,
+      "line_approx": 123,
+      "current_text": "Trong những chiếc thùng gỗ đủ kích cỡ lớn nhỏ, người ta nhét đầy",
+      "proposed_text": "Những chiếc thùng gỗ đủ kích cỡ lớn nhỏ được nhét đầy",
+      "reason": "Thêm chủ thể phiếm chỉ `người ta` nghe gượng khi hàng rõ ràng do phía Nhân Ngư Phù Thủy đóng gói. Dùng bị động tự nhiên `được nhét đầy` gọn hơn và không gán chủ thể mơ hồ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 125,
+      "current_text": "mùi biển cũng nồng đượm.",
+      "proposed_text": "mùi biển cũng rất đậm.",
+      "reason": "`nồng đượm` mang sắc thái văn chương hoa mỹ (thường dùng cho hương rượu, tình cảm), quá bóng bẩy so với tính từ mộc mạc `強い` tả mùi hải sản tươi. Hạ cấp về `rất đậm`.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 20,
+      "line_approx": 131,
+      "current_text": "những hòn đá không rõ nguồn gốc.",
+      "proposed_text": "những hòn đá không rõ là thứ gì.",
+      "reason": "`得体の知れない` nhấn mạnh không nhận diện được bản chất vật thể chứ không chỉ thiếu xuất xứ (`không rõ nguồn gốc`). Sửa thành `không rõ là thứ gì` cho đúng sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 131,
+      "current_text": "cứ như thể muốn nói:",
+      "proposed_text": "như thể muốn nói:",
+      "reason": "Cảnh báo `cứ` trong trần thuật: nguyên tác `と言わんばかりの` không có sắc thái lặp lại hay tiếp diễn của `cứ`. Lược `cứ` để câu dẫn gọn và trung tính hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 2.1 (Điểm nhìn và giọng tường thuật trung tính)"
+    },
+    {
+      "id": 22,
+      "line_approx": 143,
+      "current_text": "Thực ra cô ấy cứ bán đi hết tôi cũng không bận tâm đâu,",
+      "proposed_text": "Thực ra cô ấy có bán hết đi tôi cũng không bận tâm đâu,",
+      "reason": "Cảnh báo `cứ` trong trần thuật: gốc `構わなかった` là giả định quá khứ với số quà cũ đã cất ngân hàng, nhưng `cứ bán đi hết` lại nghe như cho phép tiếp diễn ở hiện tại/tương lai, đồng thời `bán đi hết` kém tự nhiên hơn `bán hết đi`. Sửa thành `có bán hết đi` cho đúng mốc giả định và thuận miệng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 2.1 (Điểm nhìn và giọng tường thuật trung tính)"
+    },
+    {
+      "id": 23,
+      "line_approx": 147,
+      "current_text": "Khi cả vị giác lẫn tinh thần đều đã tỉnh táo lại,",
+      "proposed_text": "Khi cả trong miệng lẫn tinh thần đều đã thấy sảng khoái,",
+      "reason": "`vị giác ... tỉnh táo lại` sai kết hợp từ vì vị giác không thể `tỉnh táo`. Trả đúng trường nghĩa của `口の中も気分もサッパリさせたら` thành `trong miệng lẫn tinh thần đều đã thấy sảng khoái`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 149,
+      "current_text": "không thể chỉ tập trung mỗi vào việc tháo dỡ Gremlin Ma Vương. Tuy vậy, tiến độ tháo dỡ vẫn đã đạt tới 40% tổng thể.",
+      "proposed_text": "không thể chỉ tập trung vào việc tháo dỡ Gremlin Ma Vương. Tuy vậy, tiến độ tháo dỡ vẫn đạt tới 40% tổng thể.",
+      "reason": "Trùng lặp chức năng ở hai cụm `chỉ ... mỗi ...` và `vẫn đã`. Bỏ `mỗi` và `đã` thừa để câu súc tích, tự nhiên hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 25,
+      "line_approx": 159,
+      "current_text": "Khớp nối giữa những linh kiện khác loại thỉnh thoảng vẫn lệch ở đơn vị nano,",
+      "proposed_text": "Dù hiếm, khớp nối giữa những linh kiện khác loại vẫn có lúc lệch ở đơn vị nano,",
+      "reason": "`稀に...場合がある` chỉ tần suất rất hiếm (hiếm khi có trường hợp lệch), trong khi `thỉnh thoảng` gợi mức độ thường xuyên hơn. Đổi sang `Dù hiếm, ... vẫn có lúc lệch` để sát sắc thái gốc và nối mượt với vế tương phản sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 26,
+      "line_approx": 183,
+      "current_text": "Chỉ là trí tưởng tượng vô ích,",
+      "proposed_text": "Chỉ là tưởng tượng vô ích,",
+      "reason": "`trí tưởng tượng` là năng lực tưởng tượng của con người, dùng sai trường nghĩa cho `想像` (ý nghĩ/giả định tưởng tượng cụ thể). Bỏ chữ `trí` để đúng nghĩa và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 27,
+      "line_approx": 215,
+      "current_text": "khối siêu công nghệ vượt trên cả Gremlin Ma Vương đang chờ đợi ở Vương quốc Rus,",
+      "proposed_text": "khối siêu công nghệ đang chờ đợi ở Vương quốc Rus và vượt trên cả Gremlin Ma Vương,",
+      "reason": "Đặt `đang chờ đợi ở Vương quốc Rus` ngay sau `Gremlin Ma Vương` gây mơ hồ quy chiếu (dễ đọc nhầm rằng Gremlin Ma Vương đang ở Vương quốc Rus thay vì Quodenents). Đưa cụm này lên sát `khối siêu công nghệ` để làm rõ định ngữ bổ nghĩa cho Quodenents.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    }
+  ]
+}

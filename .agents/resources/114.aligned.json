@@ -1,0 +1,362 @@
+{
+  "chapter": "114",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Từ/tiếng hô kéo dài nguyên âm (`うおおおおおおお`): kéo dài chữ cái tương ứng (`Uooooooo`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "114　夏の日、お中元",
+      "vi_text": "# Chương 114: Ngày hè, quà giữa năm"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "ヒヨリと奥多摩水遊びをした翌日、人魚の魔女がお中元を携え多摩川を遡上してきた。\n\nむかしむかしのその昔、俺に助けられた人魚の魔女はたびたび多摩川を遡上して贈り物をしてくれるようになったという。\n\nその贈り物の習慣はいつしか形式が整っていき、毎年8月16日に小舟に満載した海の財宝を人魚の魔女が曳航して持ってくるようになったとか。\n\n奥多摩フレンズの間で、それは「お中元」と呼ばれている。",
+      "vi_text": "Ngày hôm sau buổi đi chơi sông ở Okutama cùng Hiyori, Nhân Ngư Phù Thủy mang theo quà giữa năm bơi ngược Sông Tama tìm đến.\n\nNghe nói từ rất lâu trước kia, sau khi được tôi cứu giúp, Nhân Ngư Phù Thủy bắt đầu thường xuyên bơi ngược Sông Tama để mang quà tới biếu.\n\nThói quen tặng quà ấy dần dần đi vào nề nếp, nghe đâu vào ngày 16 tháng 8 hằng năm, Nhân Ngư Phù Thủy lại kéo theo một chiếc thuyền nhỏ chất đầy kho báu của biển cả đến.\n\nTrong hội bạn bè Okutama, thứ đó được gọi là \"quà giữa năm\"."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "お中元を受け取るのはいつも火蜥蜴たちの仕事だったのだが、今はツバキもセキタンも巣立っていったので、モクタンの担当になった。\n\nモクタンたちはかなり人魚の魔女に可愛がってもらっていたらしいので、飼い主として礼を言うため、俺はブリキのバケツを持ってモクタンと一緒に河原へ降りた。\n\n河原風は適度な冷たい湿気を帯びて爽やかに吹き抜けていくが、それはそれとして日差しがキツい。川面に張り出した大樹の枝の影に小舟を停め、小岩に腰かけて休んでいた人魚の魔女は、俺達を見つけるとニコニコ笑って手を振った。蝉の大合唱や川の水音に負けない大きな声で挨拶をかましてくる。\n\n「こんにちはー！」\n\n「こんにちは、人魚さん。見て見て、羽化した。立派になった」",
+      "vi_text": "Việc nhận quà giữa năm trước nay luôn do đám kỳ giông lửa phụ trách, nhưng giờ cả Tsubaki lẫn Sekitan đều đã rời đi rồi, nên Mokutan đảm nhận việc này.\n\nNghe nói đám Mokutan được Nhân Ngư Phù Thủy cưng chiều khá nhiều, nên với tư cách chủ nuôi, tôi cầm theo một cái xô thiếc rồi cùng Mokutan xuống bờ sông để nói lời cảm ơn.\n\nGió bờ sông mang theo hơi ẩm mát lạnh vừa phải thổi qua rất sảng khoái, nhưng nắng vẫn gắt như thường. Nhân Ngư Phù Thủy đang đậu thuyền nhỏ dưới bóng cành cây lớn vươn ra mặt sông, ngồi nghỉ trên một tảng đá nhỏ, vừa thấy chúng tôi, cô ấy liền cười tươi vẫy tay. Cô ấy cất giọng chào to không thua gì tiếng ve râm ran và tiếng nước sông chảy.\n\n\"Xin chàooo!\"\n\n\"Xin chào, Nhân Ngư-san. Nhìn này nhìn này, em lột xác rồi. Trưởng thành rồi đấy.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "「モクタン？　りっぱ。えらい」\n\nモクタンが人魚の魔女に駆け寄りくるくる回って全身を見せびらかすと、人魚はモクタンを抱きしめぎゅーっとして、頭を撫で、額に何度もキスをした。べたべたと暑苦しい。いま真夏だぞ。\n\n人魚の魔女は最後に会った時と何も変わっていなかった。\n\n真夏の太陽を照り返し眩く輝く黄金の長髪に、魚の尾びれのような下半身。顔立ちも、記憶が曖昧だがたぶん変わっていない。ヒヨリ以外の美形の顔を見分けるのは難しいが、特徴的な金髪をしているから判別しやすくて助かる。\n\n俺はとりあえず人魚の魔女の頭にブリキのバケツを被せ、明るく優しげな顔面を直視せずに済むように処理してから、礼儀正しく挨拶した。",
+      "vi_text": "\"Mokutan? Trưởng thành. Giỏi.\"\n\nKhi Mokutan chạy lại gần Nhân Ngư Phù Thủy rồi xoay vòng khoe toàn thân, Nhân Ngư Phù Thủy ôm chặt lấy Mokutan, xoa đầu rồi hôn lên trán con bé mấy cái liền. Ôm ấp nhau nhìn nóng nực quá. Đang giữa mùa hè đấy.\n\nNhân Ngư Phù Thủy vẫn không thay đổi gì so với lần cuối tôi gặp.\n\nMái tóc dài màu vàng óng ánh chói mắt dưới nắng giữa hè, cùng nửa thân dưới giống đuôi cá. Gương mặt cô ấy thì ký ức của tôi hơi mơ hồ, nhưng chắc cũng không thay đổi. Với tôi, phân biệt gương mặt ưa nhìn của người khác ngoài Hiyori ra khá khó, nhưng nhờ mái tóc vàng đặc trưng nên dễ nhận ra, thật đỡ cho tôi.\n\nTôi tạm thời úp cái xô thiếc lên đầu Nhân Ngư Phù Thủy để khỏi phải nhìn thẳng vào gương mặt tươi sáng dịu dàng đó, rồi mới lễ phép chào hỏi."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "「こんにちは、人魚の魔女さん。お久しぶりです。ウチのペットが長い事世話になったみたいで。感謝を言わせてください。ありがとうございます」\n\n「？？？　バケツ、なに？」\n\n「あ、それは気にしないでもらって。なんかけっこう良い石炭とか原油とか、海の幸とか、毎年届けて下さったと聞きました」\n\n「あ。そう。ひとかげ、かわいい。えさ、あげた」\n\n「本当にありがとうございます。俺のペットなのに、皆さんがお世話をして下さったおかげでこんなに立派に育ったのを見る事ができました。モクタン、人魚の魔女さんにお礼は？」",
+      "vi_text": "\"Xin chào, Nhân Ngư Phù Thủy-san. Lâu rồi không gặp. Nghe nói thú cưng nhà tôi được cô chăm sóc suốt thời gian dài. Hãy để tôi nói lời cảm ơn. Cảm ơn cô rất nhiều.\"\n\n\"??? Cái xô, gì thế?\"\n\n\"À, cô đừng bận tâm chuyện đó. Tôi nghe bảo hằng năm cô đều mang đến những thứ chất lượng khá tốt như than đá, dầu thô rồi hải sản nữa.\"\n\n\"À. Đúng rồi. Kỳ giông lửa, đáng yêu. Thức ăn, cho.\"\n\n\"Thật sự cảm ơn cô rất nhiều. Dù là thú cưng của tôi nhưng nhờ mọi người chăm sóc mà tôi mới được thấy con bé lớn lên khỏe mạnh thế này. Mokutan, cảm ơn Nhân Ngư Phù Thủy-san chưa?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "「ありがとー！」\n\nモクタンに感謝を込めてベロベロ手を舐められて、人魚の魔女はくすぐったそうに笑った。うむ、うむ。お礼できて偉いぞ、モクタン。\n\nしばらくモクタンにジャレつかれていた人魚の魔女だったが、モクタンのお腹をわしゃわしゃしてやりながら考え考え言った。\n\n「あなた、こえ。きいた。むかし。おぼえてる。むかし……すごく、むかし…………\n\n…………。",
+      "vi_text": "\"Cảm ơnnn!\"\n\nBị Mokutan liếm tay tới tấp để tỏ lòng biết ơn, Nhân Ngư Phù Thủy bật cười vì nhột. Ừm, ừm. Biết cảm ơn là ngoan đấy, Mokutan.\n\nNhân Ngư Phù Thủy để Mokutan quấn quýt một lúc, vừa xoa xoa bụng con bé vừa ngẫm nghĩ rồi chậm rãi nói.\n\n\"Anh, giọng nói. Từng nghe. Từ trước. Nhớ rồi. Ngày xưa... xưa, rất xưa......\n\n......"
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "…………！！\n\nせんせい？」\n\n「あ、たぶん俺がその先生ですね。緊急手術した医者先生って意味で言ってるなら。というか記憶力良いですね」\n\n俺なんて盲腸の手術をしてくれた先生の顔も名前も朧げだというのに、人魚の魔女は俺を覚えていたらしい。\n\n頷くと、人魚の魔女はブリキのバケツを被ったままモクタンごと俺を抱きしめてきた。",
+      "vi_text": "......!!\n\nBác sĩ?\"\n\n\"À, chắc tôi là bác sĩ đó đấy. Nếu ý cô là bác sĩ từng làm phẫu thuật cấp cứu. Mà trí nhớ của cô tốt thật.\"\n\nNgay cả tôi còn không nhớ rõ mặt mũi lẫn tên của bác sĩ đã mổ ruột thừa cho mình, vậy mà hình như Nhân Ngư Phù Thủy vẫn nhớ được tôi.\n\nVừa thấy tôi gật đầu, Nhân Ngư Phù Thủy vẫn đội nguyên cái xô thiếc trên đầu, ôm chầm lấy cả tôi lẫn Mokutan."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "全身にぞわりと鳥肌が立ち、頭が真っ白になる。\n\nバカ、やめっ、あ゛ああああああああああ！！！\n\n「み゛っ……！」\n\n「せんせい、ありがとう。せんせい、うれしい。かぞく、あえた。しゃべる、できる。わたし、いきてる。うみ。よかった。ながい、しあわせ」\n\n「お゛っ……！」",
+      "vi_text": "Toàn thân tôi sởn hết da gà, đầu óc trắng xóa.\n\nĐồ ngốc, dừng lại, AAAAAAAAAA!!!\n\n\"Mư...!\"\n\n\"Bác sĩ, cảm ơn. Bác sĩ, vui lắm. Gia đình, gặp được. Nói chuyện, được rồi. Tôi, còn sống. Biển cả. Tốt quá.  Hạnh phúc, rất lâu.\"\n\n\"Ựa...!\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "耳元で感謝の言葉を囁かれ、人魚の魔女の鼓動と体温を感じて朝飯が胃液と一緒に口元まで逆流してくる。恐怖で全身に力が入り硬直しているのに、力が入らず押しのけられない矛盾！\n\nふざけるなカス！　なーにが「ありがとう」だ！　殺す気かボケッ！　どういたしまして！\n\nパニックを起こし過呼吸を起こしかける俺を救ってくれたのはモクタン・デキルヤツだった。俺の青白い顔を見た救急救命士モクタンは慌てて俺と人魚の魔女を引き剥がしてくれ、九死に一生を得た。\n\n体力と精神力の99％を一瞬にして削り取られ瀕死で河原に倒れる虫の息の俺の代わりに、モクタンが抗議してくれる。\n\n「ミミッ！　人魚さん、オーリ死んじゃう。オーリ、こういうのダメ」",
+      "vi_text": "Phải nghe lời cảm ơn thì thầm sát bên tai và cảm nhận nhịp tim cùng thân nhiệt của Nhân Ngư Phù Thủy, tôi thấy bữa sáng cùng dịch vị trào ngược lên tận miệng. Vì sợ nên toàn thân tôi gồng cứng đờ, vậy mà lại không dồn được sức để đẩy cô ấy ra, đúng là mâu thuẫn!\n\nĐừng có đùa, đồ khốn! \"Cảm ơn\" cái gì chứ! Định giết tôi à, đồ ngốc! Không có gì!\n\nNgười cứu tôi khi hoảng loạn và suýt lên cơn thở gấp chính là Mokutan Được Việc. Nhìn thấy mặt tôi tái mét, nhân viên cấp cứu Mokutan vội vàng tách tôi ra khỏi Nhân Ngư Phù Thủy, giúp tôi thoát chết trong gang tấc.\n\nTrong lúc tôi bị rút cạn 99% thể lực lẫn tinh thần chỉ trong chớp mắt, nằm thoi thóp gần chết trên bờ sông, Mokutan liền thay tôi lên tiếng phản đối.\n\n\"Mimi! Nhân Ngư-san, Oori chết mất đấy. Oori không chịu được kiểu này đâu.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「？　ごめんなさい？」\n\n「見て。オーリ、死にかけの魚なってる。もっと謝って」\n\n「ごめんなさい……」\n\n「よし。オーリ、人魚さん、すごくごめんなさいした。いいよ、できる？」\n\n日本語が相当怪しい会話だったが、言わんとする事は分かる。",
+      "vi_text": "\"? Xin lỗi nhé?\"\n\n\"Nhìn xem. Oori thành con cá sắp chết rồi kìa. Xin lỗi thêm đi.\"\n\n\"Xin lỗi...\"\n\n\"Được rồi. Oori, Nhân Ngư-san xin lỗi rất nhiều rồi. Nói không sao đâu, được không?\"\n\nDù là một cuộc trò chuyện có câu cú tiếng Nhật khá lủng củng, tôi vẫn hiểu điều hai người muốn nói."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "俺が半死半生で河原の冷たい砂利に横たわったまま頷くと、モクタンは満足気に口から火を吹いた。\n\n「仲直り。よかった」\n\n「よかった？　せんせい、ぐったり。まだ。せんせいのせんせい。よぶ」\n\n「ア、ほっといて下さい。今すぐお帰り頂くのが一番助かるというか。スマセン……」\n\n「そう……？　しんぱい」",
+      "vi_text": "Khi tôi trong bộ dạng nửa sống nửa chết, nằm bẹp trên lớp sỏi lạnh ở bờ sông rồi gật đầu, Mokutan hài lòng phun ra một ngụm lửa từ miệng.\n\n\"Làm hòa rồi. Tốt quá.\"\n\n\"Ổn rồi hả? Bác sĩ, nằm bẹp. Vẫn chưa ổn. Bác sĩ của bác sĩ. Gọi nhé.\"\n\n\"À, cô cứ kệ tôi đi. Nói sao nhỉ, cô về luôn bây giờ mới là giúp tôi nhiều nhất đấy. Xin lỗi nhé...\"\n\n\"Thế à...? Lo lắng.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「いや正直今すぐ失せやがって下さるのが一番の薬っていうか……」\n\n「うう……それなら、さよなら。せんせい、また。きょう、あった。うれしかった。さよなら。最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント」\n\n人魚の魔女は最後にブリキのバケツを被ったままそこはかとなく縁起の良さそうな魔法を唱え俺を尾でさし示した。それから、お中元を満載した小舟を河原にしっかり乗り上げさせてから川を下って去っていった。\n\n善意の脅威が視界から消え、ようやく息が楽になる。バケツ被せてなかったらゲロ吐いてたな。危ない危ない。\n\nモクタンは心配そうに俺のお腹のあたりに寄り添って丸くなり、温めてくれる。ありがとうモクタン。でも蒸し暑い。",
+      "vi_text": "\"Không, nói thật là cô làm ơn biến khuất mắt luôn bây giờ mới là liều thuốc tốt nhất cho tôi đấy...\"\n\n\"Ưư... Vậy thì, tạm biệt. Bác sĩ, hẹn gặp lại. Hôm nay, gặp được. Rất vui. Tạm biệt. Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Xin ban chúc phúc (Wewento) cho hành trình (Wann) của người ấy (Tarukwea), đến tận (××) nơi (×××) tiếng sóng biển (Nashiai) không thể vọng tới (Chiri).\"\n\nTrước khi đi, Nhân Ngư Phù Thủy vẫn đội nguyên cái xô thiếc, niệm một ma pháp nghe có vẻ mang lại điềm lành rồi dùng đuôi chỉ về phía tôi. Sau đó, cô ấy đẩy chiếc thuyền nhỏ chất đầy quà giữa năm lên hẳn bờ sông rồi bơi xuôi dòng rời đi.\n\nKhi mối đe dọa đầy thiện ý kia khuất khỏi tầm mắt, cuối cùng tôi cũng thở phào dễ chịu hơn. Lúc nãy nếu không úp xô lên đầu cô ấy chắc tôi nôn thốc nôn tháo rồi. Nguy hiểm thật, nguy hiểm thật.\n\nMokutan lo lắng áp sát vào vùng bụng tôi rồi cuộn tròn lại sưởi ấm. Cảm ơn em nhé, Mokutan. Nhưng trời đang oi bức đấy."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "「モクタン、治癒魔法かけてもらえるか？　一番軽いやつでいいから」\n\n「分かった。痛いの痛いの、とんでけ」\n\n「…………。ありがとう。もう一個上のヤツも頼めるか」\n\n「分かった。千年ギギッタ××かけてピォスようやくケッネス運命をフェデス躓かせたデョウ」\n\nほんわかした治癒魔法の光を浴びて、体が楽になり、立ち上がれるようになる。",
+      "vi_text": "\"Mokutan, em niệm ma pháp trị liệu giúp anh được không? Loại nhẹ nhất thôi cũng được.\"\n\n\"Được rồi. Đau ơi đau à, bay đi nào.\"\n\n\"...... Cảm ơn em. Anh nhờ thêm loại cao hơn một bậc nữa được không?\"\n\n\"Được rồi. Trải qua (Piosu) ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu) khiến vận mệnh (Fedesu) vấp ngã (Deyou).\"\n\nĐắm mình trong ánh sáng ấm áp dịu nhẹ của ma pháp trị liệu, cơ thể tôi thấy dễ chịu hơn và có thể đứng dậy được."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "俺は木陰で二時間ほど休んでから、モクタンと一緒に今年のお中元の荷解きにかかった。\n\n人魚姫の宝船には荷が満載されていた。大小さまざまな木箱に小さな浮袋がたくさんついた極彩色の海藻（変異した海洋植物か？）が梱包材代わりに詰められ、中の貴重な品々を保護している。\n\nまず、デカくて立派なワタリガニや毛蟹、クルマエビの海鮮ボックスには氷が入っていて、真夏日の中でも鮮度がしっかり保たれていた。クルマエビをつついたらビクリと動いたぐらいで、磯の香りも強い。採れたてだ。今日の晩飯は決まったな。立派なスズキも一尾入っている。数日は海鮮づくしになりそうだ。\n\n別の箱には知らんメーカーのラベルが貼られた藻塩の大瓶。「人魚印の！」という謳い文句がラベルに書かれているあたり、スポンサーについているか何からしい。蜘蛛さんもスパイダーシルクのアパレルやってるし、継火の実家はゴン太大企業だし、現代の魔女は何かしらの企業と繋がりを持っているのが普通なのかも知れない。\n\n食べ物ばかりではなく、海の財宝が詰め込まれた箱もある。",
+      "vi_text": "Tôi ngồi nghỉ dưới bóng cây khoảng hai tiếng, rồi cùng Mokutan bắt tay vào dỡ số quà giữa năm nay.\n\nChiếc thuyền báu của nàng tiên cá chất đầy ắp hàng hóa. Trong những chiếc thùng gỗ đủ kích cỡ lớn nhỏ, người ta nhét đầy loại rong biển sặc sỡ có rất nhiều phao nhỏ (thực vật biển biến dị chăng?) làm vật liệu đệm để bảo vệ những món đồ quý bên trong.\n\nTrước tiên, thùng hải sản đựng những con ghẹ, cua lông và tôm he to ngon đều có đá lạnh bên trong, nên vẫn giữ được độ tươi giữa ngày hè nắng gắt. Tôi chọc thử con tôm he mà nó còn giật nảy mình, mùi biển cũng nồng đượm. Hàng mới đánh bắt đây mà. Bữa tối nay coi như chốt rồi. Trong thùng còn có cả một con cá vược rất to. Xem ra mấy ngày tới sẽ được ăn toàn hải sản rồi.\n\nTrong một thùng khác là hũ muối tảo biển cỡ lớn dán nhãn của một hãng nào đó tôi không biết. Thấy trên nhãn ghi dòng quảng cáo \"Nhãn hiệu Nhân Ngư!\", có vẻ cô ấy có nhà tài trợ hay gì đó. Nhện-san cũng làm thời trang từ tơ nhện, còn nhà Kế Hỏa thì là tập đoàn cực lớn, nên có lẽ phù thủy thời nay có liên hệ với doanh nghiệp nào đó là chuyện bình thường.\n\nKhông chỉ có đồ ăn, mà còn có cả những thùng chất đầy kho báu của biển cả."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "鑑定書付の龍涎香の塊。色鮮やかな枝珊瑚。綺麗な貝殻の数々。錆びついた硬貨が一袋。クソデカ法螺貝の笛。何かの骨や、得体の知れない石コロもある。とりあえず海で採れた宝物っぽいものを全部詰め込みました！　と言わんばかりのよくばりセットだ。\n\n玉手箱が紛れ込んでいないのをチェックしてから、俺達は人魚姫がくれた財宝をせっせと運んだ。\n\n「モクタン。また両手空いてるぞ」\n\n「！　忘れてた」\n\nモクタンは幼体の頃の癖で、口に物を咥えがちだ。両手に餌の木炭を持ったまま餌の木炭を探していた事もあったぐらいで、まだまだ人型に慣れていない。",
+      "vi_text": "Một khối long diên hương kèm giấy giám định. Những nhánh san hô rực rỡ sắc màu. Đủ loại vỏ sò đẹp mắt. Một túi tiền xu rỉ sét. Một chiếc tù và vỏ ốc to đùng. Ngoài ra còn có xương của thứ gì đó và cả những hòn đá không rõ nguồn gốc. Đúng là một bộ tổng hợp tham lam, cứ như thể muốn nói: cái gì trông giống đồ quý vớt được dưới biển là nhét hết vào đây!\n\nSau khi kiểm tra xem có lẫn hộp Tamatebako nào vào không, chúng tôi chăm chỉ khuân số kho báu nàng tiên cá tặng về nhà.\n\n\"Mokutan. Hai tay em lại để trống kìa.\"\n\n\"! Em quên mất.\"\n\nVì thói quen từ hồi còn là con non, Mokutan rất hay ngậm đồ trong miệng. Có lần con bé cầm sẵn than củi trong cả hai tay rồi vẫn đi tìm than củi để ăn, đúng là vẫn chưa quen với hình dạng con người."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "途中で蜘蛛の魔女も荷運びに参戦してくれたので、お中元の回収は速やかに終わった。\n\n食材は土間に置いて、それ以外は蜘蛛の魔女が根城にしている古寺に置かせてもらう。去年までのお中元で長持ちするものは、都心の銀行の金庫に預けてあるらしい。別に売り払ってくれて構わなかったんだけど、俺の周りには律儀な魔女が多い。\n\nもしかして魔女ってみんな律儀な生き物なのか？　……いや竜の魔女とか継火の魔女がいるわ。ただの個人差か。\n\n治癒魔法をかけてもらってもしんどさが残っていたので、昼飯は蜘蛛の魔女（の疑似餌）に炙り海鮮ポン酢かけを作ってもらった。口の中も気分もサッパリさせたら、魔王グレムリンの分解に取り掛かる。\n\n山上氏に質問状を送りつけたり、マモノくんの被り物改良を手伝ったり、それこそ今日のようなイベントをこなしたり、魔王グレムリンの分解ばかりに集中はできていない。だが、それでも分解進捗は全体の40%まで進んでいる。",
+      "vi_text": "Giữa chừng, Tri Chu Phù Thủy cũng nhập hội phụ khuân vác nên việc thu dọn quà giữa năm hoàn tất nhanh chóng.\n\nThực phẩm được đặt ở gian nền đất, còn những thứ khác thì nhờ cất tạm ở ngôi chùa cổ mà Tri Chu Phù Thủy dùng làm nơi trú ngụ. Những món để được lâu trong số quà giữa năm tính đến năm ngoái nghe đâu đều được gửi trong két an toàn của ngân hàng ở trung tâm thành phố. Thực ra cô ấy cứ bán đi hết tôi cũng không bận tâm đâu, nhưng quanh tôi có nhiều phù thủy rất giữ phép tắc.\n\nCó khi nào phù thủy đều là những sinh vật giữ phép tắc cả không? ...Không, vẫn còn Long Phù Thủy với Kế Hỏa Phù Thủy đấy thôi. Chắc chỉ do tính cách từng người.\n\nDù đã được niệm ma pháp trị liệu nhưng người tôi vẫn còn thấy mệt, nên bữa trưa tôi nhờ Tri Chu Phù Thủy (thông qua mồi nhử của cô ấy) làm giúp món hải sản khò lửa rưới sốt ponzu. Khi cả vị giác lẫn tinh thần đều đã tỉnh táo lại, tôi bắt tay vào tháo dỡ Gremlin Ma Vương.\n\nDo phải gửi bản câu hỏi cho Yamagami, phụ Mamono-kun cải tiến chiếc mặt nạ trùm đầu, rồi cả xử lý những sự kiện như hôm nay nữa, nên tôi không thể chỉ tập trung mỗi vào việc tháo dỡ Gremlin Ma Vương. Tuy vậy, tiến độ tháo dỡ vẫn đã đạt tới 40% tổng thể."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "全体の四割を分解すると、全体像がなんとなく見え、全体像が分かるおかげで推測できる事もある。\n\n最近確信を得た事は、部品の複製から推察される魔法文明の限界だ。\n\n魔王グレムリンは部品を一つ一つ製造しているのではなく、恐らく、一つの部品をコピーしている。\n\n工業的にコピーしたのか魔法的にコピーしたのかは分からないが、魔王グレムリンの同一形状の部品は全てコピーによって増産されている。\n\n別種の部品同士のかみ合わせは稀にナノ単位でズレている場合があるのに、同種の部品は一つの例外もなく寸分違わず全く同じ。高度な技術によって精密に部品を一つ一つ製造しているならこうはならない。俺だったらこうはならない、ともいう。",
+      "vi_text": "Khi đã tháo được bốn phần mười tổng thể, bức tranh chung cũng phần nào lộ ra, và nhờ nắm được tổng thể nên tôi có thể suy đoán thêm một số điều.\n\nĐiều tôi mới tin chắc gần đây là giới hạn của nền văn minh ma pháp, suy ra từ cách nhân bản linh kiện.\n\nGremlin Ma Vương không chế tạo từng linh kiện một, mà có lẽ chỉ sao chép từ một linh kiện gốc.\n\nTôi không rõ chúng được sao chép bằng phương pháp công nghiệp hay ma pháp, nhưng toàn bộ các linh kiện cùng hình dáng của Gremlin Ma Vương đều được sản xuất hàng loạt bằng cách sao chép.\n\nKhớp nối giữa những linh kiện khác loại thỉnh thoảng vẫn lệch ở đơn vị nano, nhưng các linh kiện cùng loại thì không một ngoại lệ nào, đều giống hệt nhau không sai một ly. Nếu chế tạo chính xác từng linh kiện bằng công nghệ cao thì sẽ không ra như vậy. Hoặc có thể nói là nếu do tôi làm thì sẽ không ra như vậy."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "最初は一つ一つ製造していると勘違いして激ヤバ加工技術に恐れ戦いていたが、分解を続ける内にそうではないという確信に至った。\n\n山上氏に質問状を送りつけ理論面から検証してもらっているが、魔王グレムリンは多種多様な幾何学グレムリンを組み合わせて効率化・小型化をするより、（非効率的になるとしても）少ない種類の幾何学グレムリンを組み合わせる事を選んでいる、と思われる。\n\nザックリいえば、魔法文明の加工技術は、恐らく2024年の地球科学文明全盛期ほどではない。\n\n無論、魔王グレムリンの設計理論や機構そのものは人類の遥か先を行く。\n\nただ人類を上回る高度な理論を、人類を下回る加工技術で実現している……とでも言おうか。",
+      "vi_text": "Ban đầu tôi tưởng nhầm rằng từng linh kiện đều được chế tạo riêng lẻ nên còn khiếp sợ trước kỹ thuật gia công kinh khủng đó, nhưng càng tháo dỡ, tôi càng chắc chắn sự thật không phải như vậy.\n\nTôi đã gửi bản câu hỏi cho Yamagami để nhờ cậu ấy kiểm chứng về mặt lý thuyết, nhưng có vẻ thay vì kết hợp nhiều loại Gremlin hình học đa dạng để tăng hiệu suất và thu nhỏ kích thước, Gremlin Ma Vương lại chọn cách kết hợp một số ít loại Gremlin hình học (dù có trở nên kém hiệu quả đi nữa).\n\nNói ngắn gọn thì kỹ thuật gia công của nền văn minh ma pháp có lẽ chưa đạt tới trình độ đỉnh cao của nền văn minh khoa học Trái Đất năm 2024.\n\nTất nhiên, bản thân lý thuyết thiết kế và cơ cấu của Gremlin Ma Vương vẫn vượt xa nhân loại rất nhiều.\n\nChỉ là họ đang hiện thực hóa một lý thuyết cao cấp vượt trội hơn nhân loại bằng một kỹ thuật gia công kém hơn nhân loại... có thể nói như vậy."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "いや、もちろん、部品を完全コピーで増やしているのは凄い事ではある。しかし最小サイズの部品ですら0.4mmサイズを下回らない。俺ならもっと小さく作れる部品も多いというのに。\n\n幾何学グレムリンには最適体積というものがあり、大きすぎる幾何学グレムリンは原理的に非効率になる。だから、幾何学グレムリンは小さく作れば小さく作るほど良い。\n\n従ってわざと大きな部品で魔王グレムリンを作った、というのは有り得ない。\n\n限界まで小型化した結果がコレなのだ。\n\nまだまだ遥か遠いと思えていた魔法文明にも、弱点はあった。ありとあらゆる全てにおいて地球文明の先を行っていたわけではないのだ。",
+      "vi_text": "À, tất nhiên việc nhân bản hoàn chỉnh các linh kiện vẫn rất đáng nể. Thế nhưng ngay cả linh kiện nhỏ nhất cũng không dưới mức 0,4 mm. Trong khi có nhiều linh kiện tôi còn có thể chế tạo nhỏ hơn thế.\n\nGremlin hình học có cái gọi là thể tích tối ưu, và về nguyên lý, một Gremlin hình học quá lớn sẽ trở nên kém hiệu quả. Vì vậy, Gremlin hình học được làm càng nhỏ thì càng tốt.\n\nDo đó, không có chuyện Gremlin Ma Vương được cố tình chế tạo bằng các linh kiện cỡ lớn.\n\nĐây chính là kết quả sau khi đã thu nhỏ đến mức giới hạn.\n\nNền văn minh ma pháp mà tôi vẫn nghĩ là vượt xa ngoài tầm với cũng có điểm yếu. Nó không hề đi trước nền văn minh Trái Đất ở tất cả mọi mặt."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "俺の加工技術は、二十一世紀の電子加工技術で代替可能だ。もし人類の電気文明が生きていたら、原理が分からないままではあれど魔法文明を上回る加工技術で魔王グレムリンを小型化＝効率化できたかもしれない。\n\n無意味な想像だがちょっと誇らしい。\n\n地球をナメるなよ、魔法文明！　貴様らにはできない事が、ほんの一分野に限るとはいえ、俺達にはできるのだ。\n\n俺の専門外ではあるが、大日向教授も地球文明と魔法文明のミスマッチについて少し話していた。\n\n魔法文字に使う魔法合金も、恐らく地球では簡単に製造できるが、魔法文明においては極めて高度なものであったと。",
+      "vi_text": "Kỹ thuật gia công của tôi có thể được thay thế bằng kỹ thuật gia công điện tử của thế kỷ XXI. Nếu nền văn minh điện khí của nhân loại vẫn còn tồn tại, dù chưa hiểu rõ nguyên lý, người ta có lẽ vẫn có thể thu nhỏ = tăng hiệu suất cho Gremlin Ma Vương bằng kỹ thuật gia công vượt trội hơn nền văn minh ma pháp.\n\nChỉ là trí tưởng tượng vô ích, nhưng tôi thấy hơi tự hào.\n\nĐừng có xem thường Trái Đất, nền văn minh ma pháp! Dù chỉ giới hạn ở một lĩnh vực nhỏ thôi, nhưng chúng tôi làm được thứ mà các người không thể làm đấy.\n\nDù không phải chuyên môn của tôi, nhưng Giáo sư Ohinata cũng từng nói qua một chút về sự lệch pha giữa nền văn minh Trái Đất và nền văn minh ma pháp.\n\nGiáo sư nói rằng hợp kim ma pháp dùng cho ký tự ma pháp có lẽ rất dễ chế tạo trên Trái Đất, nhưng ở nền văn minh ma pháp thì lại là thứ vô cùng cao cấp."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "サターイシュ真地核論に基づけば、地球の金属は地核の働きでどんどん魔法金属に置き換わっていっている。あと何千万年か、何億年か経てば、地球上の金属はほとんど全て魔法金属に置き換わるだろう。\n\nそうすれば、通常の金属を手に入れるのは逆に難しくなる。\n\n現在の地球は魔法が芽生え間もないから、魔法金属の入手が難しく、通常金属の入手が簡単だ。\n\nしかし爛熟した魔法文明では、恐らく魔法金属の入手こそが簡単で、通常金属の入手が難しい。\n\n従って、魔法文字の記述に用いられる魔法合金は、魔法文明的には大変高度なものだと推察される。",
+      "vi_text": "Dựa theo Thuyết Chân Địa Hạch Sataish, kim loại trên Trái Đất đang dần được thay thế bằng kim loại ma pháp do tác động của lõi Trái Đất. Sau vài chục triệu hoặc vài trăm triệu năm nữa, gần như toàn bộ kim loại trên Trái Đất chắc sẽ chuyển thành kim loại ma pháp cả.\n\nĐến lúc đó, việc tìm được kim loại thông thường ngược lại sẽ trở nên khó khăn.\n\nTrái Đất hiện tại mới chỉ bước vào giai đoạn đầu có ma pháp, nên khó kiếm kim loại ma pháp nhưng lại dễ kiếm kim loại thông thường.\n\nThế nhưng ở một nền văn minh ma pháp đã phát triển chín muồi, có lẽ kim loại ma pháp mới là thứ dễ kiếm, còn kim loại thông thường lại khó tìm.\n\nVì thế, có thể suy đoán rằng hợp kim ma pháp dùng để viết ký tự ma pháp là một vật liệu rất cao cấp đối với nền văn minh ma pháp."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "これもまた、地球文明にとって簡単な事が魔法文明にとって難しい一例だ。\n\n地球文明にとって難しい事を魔法文明にやってもらい、魔法文明にとって難しい事を地球文明がやる。\n\nそういう形で穏便に交流できれば、世界は平和だったのに。\n\n侵略じみたグレムリン災害のせいで、地球文明は破壊され崩壊し、もはや平和な交流は叶わない。\n\nかつて魔王を打倒したアメリカは言った。",
+      "vi_text": "Đây cũng lại là một ví dụ cho thấy điều đơn giản với nền văn minh Trái Đất lại khó khăn với nền văn minh ma pháp.\n\nNền văn minh ma pháp đảm nhận những việc khó với nền văn minh Trái Đất, còn nền văn minh Trái Đất đảm nhận những việc khó với nền văn minh ma pháp.\n\nGiá mà hai bên có thể giao lưu ôn hòa theo cách đó thì thế giới đã hòa bình rồi.\n\nNhưng vì thảm họa Gremlin mang tính xâm lược, nền văn minh Trái Đất đã bị phá hủy và sụp đổ, khiến việc giao lưu hòa bình không thể thực hiện được nữa.\n\nNước Mỹ, nơi từng đánh bại Ma Vương, đã nói rằng:"
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "「魔王グレムリンは、魔法文明とは何なのかを突き止める手がかりに成り得る」と。\n\n俺は魔王グレムリンをリバースエンジニアリングのために分解しているが、確かに、魔法技術についてだけではなく、魔法文明についてもなんとなーく見えてくるモノがある。\n\n魔王グレムリンを分解し尽くし、その知見でもってルーシ王国で待つ魔王グレムリンを上回る超技術の塊クォデネンツを調べ尽くせば、魔法文明とはなにか？　なぜシャンタク座流星群がグレムリン災害を起こしたのか？　といった謎も分かるのかも知れない。\n\n俺はしばらく世界の謎について想像と妄想に耽ったが、気を取り直して魔王グレムリンの分解に戻った。\n\n千里の道も一歩から。壮大な謎を解き明かすためにも、まずは1mmサイズの部品をあと36万個ぐらい分解しないとな。",
+      "vi_text": "\"Gremlin Ma Vương có thể trở thành manh mối để làm sáng tỏ nền văn minh ma pháp thực chất là gì.\"\n\nTôi tháo dỡ Gremlin Ma Vương nhằm phục vụ kỹ thuật đảo ngược, nhưng quả thật, tôi không chỉ hiểu thêm về công nghệ ma pháp, mà còn phần nào nhìn ra được cả nền văn minh ma pháp nữa.\n\nNếu tháo dỡ toàn bộ Gremlin Ma Vương, rồi dùng những hiểu biết đó để tìm hiểu triệt để Quodenents, khối siêu công nghệ vượt trên cả Gremlin Ma Vương đang chờ đợi ở Vương quốc Rus, có lẽ tôi cũng sẽ hiểu được những bí ẩn như nền văn minh ma pháp là gì, hay tại sao mưa sao băng chòm Shantak lại gây ra thảm họa Gremlin.\n\nTôi mải mê tưởng tượng và suy diễn về những bí ẩn của thế giới một lúc, rồi xốc lại tinh thần quay về với việc tháo dỡ Gremlin Ma Vương.\n\nHành trình vạn dặm bắt đầu từ một bước chân. Để giải mã được những bí ẩn lớn lao đó, trước mắt tôi phải tháo dỡ nốt khoảng 360.000 linh kiện cỡ 1 mm nữa đã."
+    }
+  ]
+}

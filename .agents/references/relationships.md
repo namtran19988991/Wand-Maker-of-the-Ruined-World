@@ -69,7 +69,7 @@
 | Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **con** | Giai đoạn nhỏ: ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Fuyou (khi trưởng thành) | Lam Phù Thủy | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy". |
 | Lam Phù Thủy | Fuyou (khi trưởng thành) | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng tên "Fuyou". |
-| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | **anh** | **mấy đứa** | [Nhắc đến: đám kỳ giông lửa / mấy con kỳ giông lửa] Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại trực tiếp với cả đám xưng "anh" (hoặc "anh đây"), gọi "mấy đứa"; khi gọi riêng lẻ từng đứa, nếu không gọi trực tiếp tên thì dùng cách xưng hô "ta - nhóc". |
+| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | **anh** | **mấy đứa** | [Nhắc đến: đám kỳ giông lửa / mấy con kỳ giông lửa / con bé] Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại với cả đám xưng 'anh', gọi 'mấy đứa'. Sau khi thành người (sau Ch 88): nói chuyện riêng với từng đứa xưng 'anh' - gọi 'em' (hoặc gọi thẳng tên/biệt danh); chiều ngược lại 'em' - gọi 'anh' (hoặc gọi thẳng tên 'Oori'/biệt danh). |
 | Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |
 | Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
@@ -122,14 +122,14 @@
 | Lam Phù Thủy | Tetsui Yuuma | **tôi** | **ông** | Lịch sự, thẳng thắn với chủ sở hữu cao tuổi của Shinagawa Material (Chương 92). |
 | Tetsui Yuuma | Oori Kenshi (Tôi) | **tôi** | **anh** | Lịch sự, nhã nhặn; lúc nghi ngờ là 0933 thì gọi là 'ngài', khi nghe tự nhận là người quen thì gọi là 'anh' (Chương 92). |
 | Oori Kenshi (Tôi) | Tetsui Yuuma | **tôi** | **Tetsui-san** | [Nhắc đến: Tetsui-san / ông cụ] Lễ phép nhưng lúng túng do ngại giao tiếp (Chương 92). |
-| Sekitan | Oori Kenshi (Tôi) | **em** | **Oori** | Ngây thơ, thân thiết, gọi thẳng tên Oori không hậu tố; cách nói hồn nhiên kiểu trẻ nhỏ (Chương 92). |
+| Sekitan | Oori Kenshi (Tôi) | **em** | **anh** | Sau khi thành người (sau Ch 88): xưng 'em', gọi 'anh' hoặc gọi thẳng tên 'Oori' không hậu tố/biệt danh; ngây thơ, thân thiết, cách nói hồn nhiên kiểu trẻ nhỏ (Ch 92, 114). |
 | Himori Maya | Yamagami Shouma | **em** | **anh** | Bạn thuở nhỏ, học dưới một khóa; gọi trực tiếp là 'Shouma-kun', thân mật và luôn động viên. |
 | Yamagami Shouma | Himori Maya | **anh** | **em** | Bạn thuở nhỏ, coi như em gái; gọi trực tiếp 'Maya' không kính ngữ, dẫn chuyện gọi 'Maya' hoặc 'cô ấy'. |
 | Giáo sư Dodo | Yamagami Shouma | **tôi** | **cậu** | Giáo sư hướng dẫn (gọi 'お前'); hay bắt bẻ và trêu chọc nhưng kỳ vọng vào Shouma. |
 | Yamagami Shouma | Giáo sư Dodo | **em** | **Giáo sư** | Sinh viên với giáo sư hướng dẫn; kính trọng nhưng hay than phiền vì bị soi mói. |
 | Lam Phù Thủy | Yamagami Shouma | **tôi** | **cậu** | Điềm tĩnh, đánh giá cao bài thuyết trình và lịch sự xin bản sao luận văn cùng dữ liệu thí nghiệm. |
 | Yamagami Shouma | Lam Phù Thủy | **tôi** | **ngài** | Kính sợ trước huyền thoại sống, lúng túng lễ phép; dẫn chuyện gọi 'Lam Phù Thủy' hoặc 'cô ấy'. |
-| Mokutan | Oori Kenshi (Tôi) | **em** | **Oori** | Thân thiết, hồn nhiên kiểu trẻ nhỏ sau khi biến hình người; tự nhận tên là 'Mokutan Đáng Yêu Quá' và gọi Hiyori là 'Lam Phù Thủy' (Chương 98). |
+| Mokutan | Oori Kenshi (Tôi) | **em** | **anh** | Sau khi thành người (sau Ch 88): xưng 'em', gọi 'anh' hoặc gọi thẳng tên 'Oori' không hậu tố/biệt danh; thân thiết, hồn nhiên kiểu trẻ nhỏ; tự nhận tên 'Mokutan Đáng Yêu Quá' và gọi Hiyori là 'Lam Phù Thủy' (Ch 98, 114). |
 | Oori Kenshi (Tôi) | Mamono-kun | **tôi** | **anh** | Mới gặp lần đầu tại sông Tama; gọi thẳng theo Soul Name là Mamono-kun khi hỏi chuyện (Chương 99). |
 | Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **cậu** | Thái độ lịch sự, nói năng điềm đạm như người trưởng thành bình thường khi tự giới thiệu (Chương 99, 100, 101). |
 | Mamono-kun | Tri Chu Phù Thủy | **tôi** | **cô** | Quen biết từ trước, gọi tôn trọng là Tri Chu Phù Thủy-sama; mong muốn cô cân nhắc lại cuộc điều tra ma vật tại Okutama (Chương 99). |
@@ -151,3 +151,8 @@
 | Mokutan | Mamono-kun | **em** | **Mamono-kun** | Hồn nhiên kiểu trẻ nhỏ, gọi thẳng tên và chơi đấu kiếm giả với Mamono-kun (Chương 111). |
 | Kobayashi Kento | Kousagi Miminaga | **em** | **chị** | Gọi chị (お姉さん) lễ phép, cảm kích và rung động sau khi được cứu trên đảo Sado (Chương 113). |
 | Kousagi Miminaga | Kobayashi Kento | **chị** | **nhóc** | Gọi là nhóc khi nguyên tác dùng 少年 và gọi em khi nguyên tác dùng 君; thái độ chín chắn, điềm tĩnh, ân cần che chở (Chương 113). |
+| Nhân Ngư Phù Thủy | Oori Kenshi (Tôi) | **tôi** | **anh** | Sau 80 năm đã nói được từng cụm từ ngắn ngắt quãng; rất biết ơn Kenshi và thường gọi anh là bác sĩ (せんせい - người từng phẫu thuật cấp cứu cứu mạng cô) (Chương 114) |
+| Oori Kenshi (Tôi) | Mokutan | **anh** | **em** | [Nhắc đến: con bé / Mokutan] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 98, 114). |
+| Oori Kenshi (Tôi) | Sekitan | **anh** | **em** | [Nhắc đến: con bé / Sekitan] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 92, 114). |
+| Oori Kenshi (Tôi) | Tsubaki | **anh** | **em** | [Nhắc đến: con bé / Tsubaki] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 114). |
+| Tsubaki | Oori Kenshi (Tôi) | **em** | **anh** | Sau khi thành người (sau Ch 88): xưng 'em', gọi 'anh' hoặc gọi thẳng tên 'Oori'/biệt danh (Ch 114). |

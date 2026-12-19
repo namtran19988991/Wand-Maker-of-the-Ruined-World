@@ -7,6 +7,17 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 
 Áp dụng khi người dùng yêu cầu dịch một chương của dự án. Đọc [quy tắc dịch](../../rules/01-translation-core.md), [quy tắc văn phong](../../rules/02-anti-ai-style.md) và [sổ tay CLI](../../references/tooling-guide.md) (cách chọn Python trên Windows, danh mục cờ CLI đầy đủ). Các lệnh chạy từ gốc workspace với Python 3.9 trở lên.
 
+## Phân tầng mô hình & điều phối Subagent
+
+| Vai trò | Phạm vi | Cấu hình `Model` khi gọi `invoke_subagent` |
+|---|---|---|
+| **Main Agent (Điều phối)** | Pha 1.1–1.2, 4.1, 4.3–4.4, 5 & trao đổi với người dùng | Dùng model hiện tại của phiên chat *(khuyến nghị model nhẹ/nhanh, không cần bật Orchestrator)* |
+| **Subagent Dịch ([novel-writer](../../agents/novel-writer.md))** | Pha 1.4–3 (ngữ cảnh sạch) & sửa `[số].md` khi Pha 4.1 báo lệch/lỗi | **`Gemini Neon (XHigh)`** *(fallback sang `pro` nếu phiên/môi trường không dùng dòng Gemini hoặc tên model không khả dụng)* |
+| **Subagent Audit ([novel-editor](../../agents/novel-editor.md))** | Pha 4.2 (giữ nguyên tường lửa Black-Box) | **`Gemini Neon (XHigh)`** *(fallback sang `pro` nếu phiên/môi trường không dùng dòng Gemini hoặc tên model không khả dụng)* |
+
+- Mặc định truyền `Gemini Neon (XHigh)` cho cả hai subagent khi đang chạy trên hệ sinh thái Gemini; tự động fallback sang `pro` nếu model phiên hiện tại không thuộc dòng Gemini hoặc `invoke_subagent` không hỗ trợ lựa chọn đó.
+- **Fallback:** Nếu môi trường không hỗ trợ subagent hoặc người dùng yêu cầu dịch trực tiếp không qua subagent, Main Agent tự thực hiện trọn vẹn Pha 1.4 → Pha 3.
+
 ## Pha 1. Xác định nguồn và tiền kiểm
 
 1. **Xác định nguồn chương:**
@@ -15,7 +26,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    - Nếu người dùng chỉ rõ bản mới thay thế bản cũ: lưu bản mới và lập lại tiền kiểm, căn chỉnh, audit. Nếu có hai bản khác nhau chưa rõ chọn bản nào: giữ cả hai và hỏi người dùng.
    - Nếu đã có `[số].md`: tiếp tục từ bản đó khi được yêu cầu rà hoặc tiếp tục; chỉ thay thế toàn chương khi được yêu cầu dịch lại.
 2. **Nạp ngữ cảnh, bẫy từ cấm và tiền lệ:**
-   - Chạy **tách riêng từng lệnh song song** (`context_matcher.py .agents/resources/[số]_jp.txt`, `trap_scanner.py .agents/resources/[số]_jp.txt`, và `precedent_search.py --check-conflicts .agents/resources/[số]_jp.txt` — thêm `--tail 6` khi đầu chương nối tiếp trực tiếp cảnh cuối chương trước; **không** ghép nhiều lệnh bằng `;` vào cùng 1 lệnh để tránh bị cắt stdout phải đọc lại `output.txt`), kết hợp tự đọc nguyên tác để xác định người nói, người nghe và nghĩa trong đoạn.
+   - Chạy **tách riêng từng lệnh song song** (`context_matcher.py .agents/resources/[số]_jp.txt` — thêm `-o .agents/resources/[số].context.md` khi ủy thác `novel-writer` để tránh cắt stdout và không phải chạy lại; `trap_scanner.py .agents/resources/[số]_jp.txt`; và `precedent_search.py --check-conflicts .agents/resources/[số]_jp.txt` — thêm `--tail 6` khi đầu chương nối tiếp trực tiếp cảnh cuối chương trước; **không** ghép nhiều lệnh bằng `;` vào cùng 1 lệnh để tránh bị cắt stdout phải đọc lại `output.txt`), kết hợp tự đọc nguyên tác để xác định người nói, người nghe và nghĩa trong đoạn. Nếu thiếu nguyên tác hoặc phát hiện xung đột tiền lệ cần người dùng chốt, giải quyết trước khi gọi `novel-writer`.
    - Khi cần tra **tên riêng, danh hiệu, thuật ngữ thế giới quan hoặc hậu tố/cách gọi đặc biệt ở tiêu đề cần nhất quán xuyên chương** nhưng chưa có hoặc chỉ khớp một phần trong `glossary.md`/`characters.md`: gộp toàn bộ vào **tối đa 1 lệnh** `precedent_search.py --before [số] '<từ 1>' '<từ 2>' ...` — **không mở đọc toàn bộ file `.md` chương cũ** và **không gọi thừa `entity_recorder.py search` ở Pha 1** (`context_matcher.py` đã quét đủ `glossary.md`/`characters.md`; chỉ dùng `entity_recorder.py search` ở Pha 5.1 khi chuẩn bị ghi thực thể mới hoặc tra bằng từ khóa VI). **Tuyệt đối không** tra hay dùng tiền lệ để khóa cứng từ vựng đời thường (không gian sinh hoạt, đồ vật, hành động...); luôn dịch tự nhiên theo ngữ cảnh câu hiện tại.
    - **Phạm vi kiểm tra xung đột:** `--check-conflicts` chỉ rà tự động `glossary.md` và `characters.md` trong 5 chương gần nhất có `_jp.txt`; với `relationships.md`, luôn đối chiếu thêm cột *Ghi chú & Thái độ* để phân biệt xung đột thật với thay đổi xưng hô theo giai đoạn hoặc cảm xúc của cảnh.
    - Mặc định tin tưởng kết quả `context_matcher.py` đối với các mục không bị cảnh báo. Khi tài liệu tham chiếu (`glossary.md`, `relationships.md`, `characters.md`) xung đột với tiền lệ ở các chương gần nhất trong cùng bối cảnh/giai đoạn: **ưu tiên dùng từ/danh xưng theo tiền lệ của các chương gần nhất** (không tự sửa đè mục cũ) và ghi chú báo ở Pha 5.
@@ -23,6 +34,7 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 3. **Nạp kỹ thuật diễn đạt & quy chuẩn đặc thù:**
    - Đọc trực tiếp toàn bộ [hướng dẫn diễn đạt](../../references/expression-guide.md) sau khi đọc nguyên tác để áp dụng xuyên suốt Pha 1 → Pha 3 *(không cần gọi thêm `style_extractor.py --phase preflight --compact` sau khi đã đọc trực tiếp tệp)*.
    - Khi tra `style-guide.md` (`1–10`), dùng `style_extractor.py` và chỉ truyền các số mục còn thiếu ngoài Mục 4.1 mà chương có dấu hiệu liên quan; nếu cần từ `4` mục trở lên, chia làm 2 lệnh song song (tối đa `2–3` mục/lệnh) để tránh bị cắt stdout (chỉ đọc trực tiếp `style-guide.md` khi CLI lỗi, và ghi rõ lý do khi bàn giao).
+   - **Điểm bàn giao sang `novel-writer` (khi dùng subagent):** Khi đã đủ nguyên tác, `.context.md`, kết quả `trap_scanner.py`, `precedent_search.py`, các mục `style_extractor.py` bổ sung (nếu có) và quyết định xung đột, Main Agent gọi `invoke_subagent` với `TypeName: "novel-writer"`, `Role: "Dịch Giả Chương [số]"` và `Model` theo bảng phân tầng ở đầu file. Giao rõ đường dẫn `.agents/resources/[số]_jp.txt`, `.agents/resources/[số].context.md` và phần tóm tắt bẫy/tiền lệ/xung đột; chờ `novel-writer` hoàn tất trọn gói Pha 1.4 → Pha 3 và trả JSON trạng thái (gồm `new_entities_candidates`) rồi mới chuyển sang Pha 4.1.
 4. **Lập hồ sơ tiền kiểm 2 tầng `.agents/resources/[số].preflight.json`:**
    - Lập theo [schema tiền kiểm](scripts/preflight-schema.json) (`chapter`, `chapter_profile`, `locked_sentences`), tách riêng 2 tầng:
      - **Tầng 1 — `chapter_profile` (Hồ sơ điểm nhìn, đại từ & rủi ro đặc thù của chương):**
@@ -61,20 +73,24 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 
 ## Pha 4. Căn chỉnh và kiểm toán độc lập
 
-1. Chạy `aligner.py .agents/resources/[số]_jp.txt [số].md` rồi `linter.py --aligned .agents/resources/[số].aligned.json`. Đây là chốt tự rà song ngữ cuối của Main Agent trước khi giao BTV: kiểm tra lệch đoạn và các cảnh báo (gồm tỷ lệ `> 0.88`, `< 0.42` ở các đoạn đủ dài, cặp ngoặc thoại và các cụm ngữ cảnh); nếu cần sửa `[số].md`, sửa dứt điểm rồi chạy lại `linter.py [số].md`, tạo lại file căn chỉnh và xác minh sạch trước khi gọi `novel-editor`. Dùng `aligner.py --check .agents/resources/[số]_jp.txt [số].md` trước khi bàn giao hoặc dùng lại file căn chỉnh.
-2. Nếu môi trường hỗ trợ kiểm toán độc lập, kiểm tra agent đang chạy cho chương trước khi mở một lượt mới. Giao vai trò [novel-editor](../../agents/novel-editor.md), skill [novel-style-audit](../novel-style-audit/SKILL.md), đầu vào `[số].aligned.json` và đầu ra `[số].audit.json` trong `.agents/resources/`. BTV chỉ nhận dữ liệu chương từ file căn chỉnh và dùng `--peek` khi cần xác minh lệch đoạn.
+1. Chạy `aligner.py .agents/resources/[số]_jp.txt [số].md` rồi `linter.py --aligned .agents/resources/[số].aligned.json`. Đây là chốt tự rà song ngữ cuối của Main Agent trước khi giao BTV: kiểm tra lệch đoạn và các cảnh báo (gồm tỷ lệ `> 0.88`, `< 0.42` ở các đoạn đủ dài, cặp ngoặc thoại và các cụm ngữ cảnh); nếu cần sửa `[số].md` (khi đang ủy thác `novel-writer`, gửi tin qua `send_message` cho đúng `conversationId` của `novel-writer` vừa chạy để sửa dứt điểm rồi chạy lại `linter.py [số].md`), tạo lại file căn chỉnh và xác minh sạch trước khi gọi `novel-editor`. Dùng `aligner.py --check .agents/resources/[số]_jp.txt [số].md` trước khi bàn giao hoặc dùng lại file căn chỉnh.
+2. Nếu môi trường hỗ trợ kiểm toán độc lập, kiểm tra agent đang chạy cho chương trước khi mở một lượt mới. Gọi `novel-editor` với `Model` theo bảng phân tầng ở đầu file; giao vai trò [novel-editor](../../agents/novel-editor.md), skill [novel-style-audit](../novel-style-audit/SKILL.md), đầu vào `[số].aligned.json` và đầu ra `[số].audit.json` trong `.agents/resources/`. BTV chỉ nhận dữ liệu chương từ file căn chỉnh (không nhắc `_jp.txt`, `[số].md` hay `.context.md`) và dùng `--peek` khi cần xác minh lệch đoạn.
 3. Khi nhận audit, chạy lại `aligner.py --check` và `linter.py --audit`. Audit mới phải ghi `aligned_sha256` của đúng file đầu vào. Dùng lại audit khi mã băm khớp và nội dung căn chỉnh vẫn khớp hai file hiện tại. Giữ nguyên bản dịch đã giao kiểm toán; người dùng quyết định có áp dụng đề xuất hay không.
 4. Nếu BTV không khả dụng, bàn giao bản dịch đã tự đối chiếu và ghi rõ chưa có kiểm toán độc lập. Nếu audit sẵn sàng, dùng [novel-studio](../novel-studio/SKILL.md) để mở bản hiện tại. Nếu Studio không chạy được, bàn giao liên kết đến Markdown và audit hợp lệ (nếu có).
 
 ## Pha 5. Ghi nhận thực thể và bàn giao
 
 1. **Cập nhật thực thể (qua `entity_recorder.py`, cú pháp tại `tooling-guide.md`):**
-   - Chỉ tra `entity_recorder.py search` một lần cho thực thể chưa kiểm ở Pha 1 (không lặp lại từ khóa đã tra ở Pha 1 và không gọi `--help` khi cú pháp đã có trong `tooling-guide.md`); đánh dấu mục còn nghi vấn để người dùng duyệt.
+   - Chỉ tra `entity_recorder.py search` một lần cho thực thể chưa kiểm ở Pha 1 (dựa trên `new_entities_candidates` từ `novel-writer` nếu có; không lặp lại từ khóa đã tra ở Pha 1 và không gọi `--help` khi cú pháp đã có trong `tooling-guide.md`); đánh dấu mục còn nghi vấn để người dùng duyệt.
    - **Phạm vi ghi thuật ngữ mới:** Chỉ tạo mục mới trong `glossary.md` cho thuật ngữ gốc hoặc câu niệm chú thực sự mới; không lập mục riêng cho cụm mô tả thông thường ghép từ thuật ngữ đã có (như `大型幽霊グレムリン` khi `幽霊グレムリン` đã tồn tại).
    - **Câu niệm chú:** Mọi câu niệm chú mới xuất hiện trong chương bắt buộc lưu vào Mục 3 của `glossary.md` (tra trước bằng cả từ khóa tiếng Việt lẫn ký tự/từ phiên âm chia lẻ trên các chương trước để đồng nhất và tránh ghi trùng).
    - **Biến thể / biệt danh mới:** Khi nhân vật hoặc thuật ngữ đã có xuất hiện dưới cách gọi, biệt danh hoặc biến thể JP mới, dùng `entity_recorder.py alias` để nối thêm vào mục tương ứng (không sửa đè mục cũ nếu có xung đột).
 2. **Báo cáo bàn giao ngắn gọn:**
-   - Dẫn liên kết `[số].md` và nêu trạng thái thực tế của: kiểm định cơ học, cảnh báo đã rà, audit độc lập, Studio (chỉ đưa URL khi đã xác nhận dịch vụ chạy đúng workspace và chương) và mục cập nhật thực thể.
-   - **Nếu có xung đột tiền lệ:** Bắt buộc nêu rõ: tên tệp tham chiếu bị xung đột, cụm gốc JP, bản ghi hiện tại trong tệp tham chiếu, bản đang dùng theo các chương gần nhất (nêu số chương), xác nhận đang áp dụng theo tiền lệ chương gần nhất và đề xuất cập nhật để người dùng quyết định.
-   - **Nếu nghi dương tính giả từ `linter.py`:** Thêm ghi chú ngắn ở cuối báo cáo (cụm bị khớp, vị trí dòng/block, từ ghép hợp lệ đã giữ nguyên) để người dùng kiểm tra và điều chỉnh script.
-   - Nêu rõ kiểm tra nào còn thiếu hoặc tệp tham chiếu nào phải mở trực tiếp (kèm lý do); giữ danh sách đề xuất chi tiết trong audit hoặc Studio.
+   - Dẫn liên kết `[số].md`, file audit (nếu có) và URL Studio (chỉ đưa URL khi đã xác nhận dịch vụ chạy đúng workspace và chương).
+   - **Model subagent đã dùng:** Đọc bước `PLANNER_RESPONSE` đầu tiên trong `transcript.jsonl` (`logAbsoluteUri` do `invoke_subagent` trả về) của từng subagent để lấy trường `"model"` thực tế, sau đó báo theo dạng `<cấu hình gọi> → <Tên Model (Mức suy nghĩ)>` (vd: `Gemini Neon (XHigh) → Gemini Neon (XHigh)` hoặc `pro → Gemini Hydrogen (Medium)`). Nếu không đọc được log thì ghi rõ giá trị `Model` đã gọi và nêu lý do chưa xác minh được model thực tế.
+   - Liệt kê ngắn gọn các mục thực thể / biến thể / câu niệm chú đã cập nhật (nếu có).
+   - **Chỉ nêu ngoại lệ khi phát sinh** *(không in lại danh sách kết quả kiểm định khi mọi bước đều chạy bình thường và đạt chuẩn)*:
+     - **Xung đột tiền lệ:** Bắt buộc nêu rõ: tên tệp tham chiếu bị xung đột, cụm gốc JP, bản ghi hiện tại trong tệp tham chiếu, bản đang dùng theo các chương gần nhất (nêu số chương), xác nhận đang áp dụng theo tiền lệ chương gần nhất và đề xuất cập nhật để người dùng quyết định.
+     - **Nghi dương tính giả từ `linter.py`:** Thêm ghi chú ngắn ở cuối báo cáo (cụm bị khớp, vị trí dòng/block, từ ghép hợp lệ đã giữ nguyên) để người dùng kiểm tra và điều chỉnh script.
+     - **Bước bị thiếu / lỗi hoặc đọc trực tiếp tham chiếu:** Nêu rõ kiểm tra nào chưa chạy được, thiếu audit độc lập, hoặc tệp tham chiếu nào phải mở trực tiếp (kèm lý do).
+   - Giữ nguyên văn chương và danh sách đề xuất chi tiết trong audit hoặc Studio.

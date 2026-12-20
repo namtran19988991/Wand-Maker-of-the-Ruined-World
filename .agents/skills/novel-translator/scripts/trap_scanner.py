@@ -34,6 +34,10 @@ NON_TRAP_RASHII_WORDS = (
     "しおらしい", "新らしい", "あたらしい",
 )
 
+NON_TRAP_RASHII_PREFIXES = (
+    "大好き", "好き", "嫌い", "本当", "大丈夫", "無理", "何か", "なにか",
+)
+
 SENTENCE_END_CHARS = ("。", "！", "!", "？", "?", "」", "』", "…", "〜", "～", "\n", "\r")
 
 
@@ -207,6 +211,23 @@ def find_phrase_positions(text: str, phrase: str) -> list[int]:
             if valid and (
                 prev_2 in ("いる", "いた", "てる", "てた", "ある", "った", "ない", "れる", "れた", "せる", "せた", "する", "した", "くる", "きた", "なる", "だっ")
                 or prev_1 in ("る", "た", "い")
+                or any(text[max(0, idx - len(p)) : idx] == p for p in NON_TRAP_RASHII_PREFIXES)
+            ):
+                valid = False
+        elif phrase == "すぐ":
+            if idx >= 1 and text[idx - 1] == "く":
+                valid = False
+        elif phrase == "天下":
+            if text[idx + 2 : idx + 3] == "り":
+                valid = False
+        elif phrase == "そうだ":
+            prev_1 = text[idx - 1] if idx >= 1 else ""
+            prev_2 = text[idx - 2 : idx] if idx >= 2 else ""
+            prev_3 = text[idx - 3 : idx] if idx >= 3 else ""
+            if (
+                prev_1 in ("", "\n", "\r", "　", " ", "。", "、", "！", "？", "!", "?", "「", "『", "（", "(", "…", "が", "は", "も")
+                or prev_2 in ("ああ", "まあ", "いや", "でも")
+                or prev_3 == "そりゃ"
             ):
                 valid = False
         elif phrase == "と言って":
@@ -472,6 +493,80 @@ def search_traps_in_guide(guide_path: Path, queries: list[str]) -> int:
     return 0
 
 
+def format_traps_report(
+    results: list[dict],
+    lines: list[str],
+    jp_name: str = "",
+    char_count: int = 0,
+    *,
+    verbose: bool = False,
+    full: bool = False,
+    summary_mode: bool = False,
+    detailed_mode: bool = False,
+    limit: int = 0,
+    markdown_section: bool = False,
+) -> str:
+    """Định dạng báo cáo bẫy từ cấm (dùng chung cho CLI độc lập và Mục 5 trong .context.md)."""
+    variant_mode = not summary_mode and not detailed_mode
+    out: list[str] = []
+
+    if not markdown_section:
+        out.append(f"Phát hiện {len(results)} bẫy từ cấm trong {jp_name} ({char_count:,} ký tự):")
+        if variant_mode and not verbose:
+            out.append("> Chế độ gọn (dùng `--verbose` xem đủ lý do, `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc).")
+        elif summary_mode:
+            out.append("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc, hoặc `--all` in toàn chương.")
+    elif not results:
+        out.append("*Không phát hiện bẫy từ cấm khớp mẫu tự động trong chương này.*")
+        return "\n".join(out)
+
+    for r in results:
+        variants_note = f" | biến thể: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
+        is_context_trap = "[Rà theo ngữ cảnh]" in r["note"]
+        ctx_tag = " [Rà theo ngữ cảnh]" if is_context_trap and not verbose else ""
+        if variant_mode and not verbose:
+            out.append(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần, {r['section']}){ctx_tag}")
+            out.append(f"  ❌ {r['ai_risk']} ➔ ✅ {r['mandatory_vi']}")
+            if is_context_trap and r["note"]:
+                out.append(f"  💡 {r['note']}")
+        else:
+            out.append(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
+            out.append(f"  ❌ AI Risk: {r['ai_risk']}")
+            out.append(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
+            out.append(f"  💡 Lý do: {r['note']}")
+
+        if variant_mode:
+            if not verbose and is_context_trap and r["occurrences"] >= 15:
+                out.append(
+                    f"  ↳ Tần suất cao ({r['occurrences']} lần trên toàn chương — "
+                    f"áp dụng tiêu chí trên xuyên suốt chương; dùng --phrase {r['primary_jp']} nếu cần xem từng dòng)."
+                )
+            else:
+                variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
+                for entry in variant_entries:
+                    v = entry["variant"]
+                    hits = entry["hits"]
+                    first_line_no, first_line_text, first_cnt = hits[0]
+                    display_line = first_line_text if full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
+                    hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
+                    more_note = format_other_lines(hits[1:], max_listed=5 if not verbose else 8)
+                    prefix_arrow = "  ↳ " if not verbose else "  "
+                    out.append(f"{prefix_arrow}Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
+        else:
+            matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
+            if summary_mode:
+                matched_lines = matched_lines[:1]
+            elif limit > 0:
+                matched_lines = matched_lines[:limit]
+            for line_no, phrase, line in matched_lines:
+                display_line = line if full else snippet_around_phrase(line, phrase, use_trap_filter=True)
+                line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
+                hit_note = f" (x{line_hits})" if line_hits > 1 else ""
+                out.append(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")
+
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Quét bẫy từ vựng theo chương (mặc định 1 dòng đầu cho mỗi biến thể khớp + danh sách số dòng còn lại), lọc theo cụm (--phrase), hoặc tra quy tắc (--search)."
@@ -545,54 +640,16 @@ if __name__ == "__main__":
     lines = text.splitlines()
     detailed_mode = bool(args.phrase or args.all or args.limit > 0)
     summary_mode = bool(args.summary)
-    variant_mode = not summary_mode and not detailed_mode
-
-    print(f"Phát hiện {len(results)} bẫy từ cấm trong {jp_file.name} ({len(text):,} ký tự):")
-    if variant_mode and not args.verbose:
-        print("> Chế độ gọn (dùng `--verbose` xem đủ lý do, `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc).")
-    elif summary_mode:
-        print("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc, hoặc `--all` in toàn chương.")
-
-    for r in results:
-        variants_note = f" | biến thể: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
-        is_context_trap = "[Rà theo ngữ cảnh]" in r["note"]
-        ctx_tag = " [Rà theo ngữ cảnh]" if is_context_trap and not args.verbose else ""
-        if variant_mode and not args.verbose:
-            print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần, {r['section']}){ctx_tag}")
-            print(f"  ❌ {r['ai_risk']} ➔ ✅ {r['mandatory_vi']}")
-            if is_context_trap and r["note"]:
-                print(f"  💡 {r['note']}")
-        else:
-            print(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
-            print(f"  ❌ AI Risk: {r['ai_risk']}")
-            print(f"  Gợi ý tiếng Việt (chọn theo câu JP): {r['mandatory_vi']}")
-            print(f"  💡 Lý do: {r['note']}")
-
-        if variant_mode:
-            if not args.verbose and is_context_trap and r["occurrences"] >= 15:
-                print(
-                    f"  ↳ Tần suất cao ({r['occurrences']} lần trên toàn chương — "
-                    f"áp dụng tiêu chí trên xuyên suốt chương; dùng --phrase {r['primary_jp']} nếu cần xem từng dòng)."
-                )
-            else:
-                variant_entries = collect_variant_occurrences(lines, r["matched_variants"], use_trap_filter=True)
-                for entry in variant_entries:
-                    v = entry["variant"]
-                    hits = entry["hits"]
-                    first_line_no, first_line_text, first_cnt = hits[0]
-                    display_line = first_line_text if args.full else snippet_around_phrase(first_line_text, v, use_trap_filter=True)
-                    hit_note = f" (x{first_cnt})" if first_cnt > 1 else ""
-                    more_note = format_other_lines(hits[1:], max_listed=5 if not args.verbose else 8)
-                    prefix_arrow = "  ↳ " if not args.verbose else "  "
-                    print(f"{prefix_arrow}Dòng {first_line_no} [{v}]{hit_note}: {display_line}{more_note}")
-        else:
-            matched_lines = matching_source_lines(lines, r["matched_variants"], use_trap_filter=True)
-            if summary_mode:
-                matched_lines = matched_lines[:1]
-            elif args.limit > 0:
-                matched_lines = matched_lines[:args.limit]
-            for line_no, phrase, line in matched_lines:
-                display_line = line if args.full else snippet_around_phrase(line, phrase, use_trap_filter=True)
-                line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
-                hit_note = f" (x{line_hits})" if line_hits > 1 else ""
-                print(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")
+    print(
+        format_traps_report(
+            results,
+            lines,
+            jp_name=jp_file.name,
+            char_count=len(text),
+            verbose=args.verbose,
+            full=args.full,
+            summary_mode=summary_mode,
+            detailed_mode=detailed_mode,
+            limit=args.limit,
+        )
+    )

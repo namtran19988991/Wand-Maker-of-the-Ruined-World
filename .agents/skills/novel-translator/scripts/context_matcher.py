@@ -19,13 +19,33 @@ os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
 import re
 from pathlib import Path
 
+# Đảm bảo in UTF-8 trên Windows console
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+
 # Nạp module trap_scanner cùng thư mục
 try:
-    from trap_scanner import find_phrase_positions, matching_source_lines, snippet_around_phrase
+    from trap_scanner import (
+        find_phrase_positions,
+        format_traps_report,
+        matching_source_lines,
+        scan_chapter_traps,
+        snippet_around_phrase,
+    )
 except ImportError:
     script_dir = Path(__file__).resolve().parent
     sys.path.insert(0, str(script_dir))
-    from trap_scanner import find_phrase_positions, matching_source_lines, snippet_around_phrase
+    from trap_scanner import (
+        find_phrase_positions,
+        format_traps_report,
+        matching_source_lines,
+        scan_chapter_traps,
+        snippet_around_phrase,
+    )
 
 
 # Các từ chung chung, danh từ chung tránh bắt nhầm khi cắt ngắn
@@ -366,7 +386,14 @@ def detect_style_nuances(jp_text: str):
     has_numeric_range = bool(re.search(numeric_range_pat, jp_text))
     text_no_numeric_tilde = re.sub(numeric_range_pat, '', jp_text)
     has_non_numeric_tilde = bool(re.search(r'[〜～]', text_no_numeric_tilde))
-    has_vowel_stretch = bool(re.search(r'([あいうえおアイウエオ])\1{3,}', jp_text))
+    has_vowel_stretch = bool(
+        re.search(r'([あいうえおアイウエオ])\1{3,}', jp_text)
+        or re.search(
+            r'(?:^|[「『、。！？!?\s　])(?:うおお+|ウオオ+|あああ+|アアア+|おおお+|オオオ+|えええ+|エエエ+)'
+            r'(?=[、。！？!?\s　」』っッ〜～])',
+            jp_text,
+        )
+    )
     if has_long_ellipsis or has_dash_dialogue or has_numeric_range or has_non_numeric_tilde or has_vowel_stretch:
         rules = []
         if has_long_ellipsis:
@@ -788,7 +815,7 @@ def is_character_relevant(speaker_name: str, found_set: set) -> bool:
     return any(name.casefold() in found_set for name in declared_names(speaker_name))
 
 
-def jp_preflight_summary(jp_text: str) -> str:
+def jp_preflight_summary(jp_text: str, trap_count: int | None = None) -> str:
     """Tính dung lượng nguồn, mục tiêu câu khóa và số đoạn thân bài khớp với validator và aligner."""
     try:
         from aligner import clean_paragraphs
@@ -807,11 +834,16 @@ def jp_preflight_summary(jp_text: str) -> str:
         level, lock_target = "Dài (>5k)", 3
 
     body_paras = len(clean_paragraphs(jp_text, is_jp=True))
+    trap_info = (
+        f"`{trap_count}` bẫy (xem Mục 5)"
+        if trap_count is not None
+        else "chạy `trap_scanner.py`"
+    )
     return (
         f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
         f"**Mục tiêu câu khóa:** `{lock_target}` câu khóa | "
         f"**Thân bài:** `{body_paras}` đoạn | "
-        f"**Bẫy từ cấm:** chạy `trap_scanner.py`"
+        f"**Bẫy từ cấm:** {trap_info}"
     )
 
 
@@ -826,8 +858,20 @@ def format_markdown_report(
     compact: bool = False,
     all_relationships: bool = False,
     verbose: bool = False,
+    traps_section: tuple[int, str] | None = None,
+    conflicts_section: str | None = None,
+    tail_section: tuple[int, str] | None = None,
 ) -> str:
-    wanted = sections if sections else {1, 2, 3, 4}
+    if sections:
+        wanted = set(sections)
+    else:
+        wanted = {1, 2, 3, 4}
+        if traps_section is not None:
+            wanted.add(5)
+        if conflicts_section is not None:
+            wanted.add(6)
+        if tail_section is not None:
+            wanted.add(7)
     out = []
     out.append(f"# BẢNG NGỮ CẢNH TRÍCH XUẤT TỰ ĐỘNG CHO CHƯƠNG: {chapter_name}")
     out.append("> *Kết quả so khớp chuỗi để tra cứu. Kiểm tra danh xưng, người nói và nghĩa của cụm trong câu JP.*")
@@ -941,17 +985,45 @@ def format_markdown_report(
             out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện/góc nhìn | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
         out.append("")
 
+    # 5. Cảnh báo bẫy từ cấm (Trap Scanner — chế độ gọn)
+    if 5 in wanted and traps_section is not None:
+        trap_count, traps_body = traps_section
+        out.append(f"## 5. Cảnh Báo Bẫy Từ Cấm (Trap Scanner — {trap_count} bẫy)")
+        out.append("> *Chế độ gọn (dùng `trap_scanner.py --phrase <cụm...>` xem đủ mọi dòng, `--verbose` xem đủ lý do, `--search <từ>` tra quy tắc khi cần).*")
+        out.append("")
+        out.append(traps_body)
+        out.append("")
+
+    # 6. Rà xung đột tiền lệ (5 chương gần nhất)
+    if 6 in wanted and conflicts_section is not None:
+        out.append("## 6. Rà Xung Đột Tiền Lệ (5 chương gần nhất)")
+        out.append("")
+        out.append(conflicts_section)
+        out.append("")
+
+    # 7. Đoạn cuối chương liền trước (Nối mạch)
+    if 7 in wanted and tail_section is not None:
+        tail_ch, tail_body = tail_section
+        out.append(f"## 7. Đoạn Cuối Chương Liền Trước — Nối Mạch (Ch {tail_ch})")
+        out.append("")
+        out.append(tail_body)
+        out.append("")
+
     return "\n".join(out)
 
 
 def main():
     import argparse
-    parser = argparse.ArgumentParser(description="Trích xuất ngữ cảnh chương từ database nhân vật, xưng hô, thuật ngữ và quy chuẩn văn phong.")
+    parser = argparse.ArgumentParser(description="Trích xuất ngữ cảnh chương từ database nhân vật, xưng hô, thuật ngữ, quy chuẩn văn phong và tùy chọn gói Pha 1 (bẫy từ cấm, rà xung đột tiền lệ, nối mạch).")
     parser.add_argument("jp_file", help="Đường dẫn tới file nguyên tác *_jp.txt")
-    parser.add_argument("--section", nargs="+", type=int, choices=[1, 2, 3, 4], help="Chỉ xuất các mục chỉ định (1..4)")
+    parser.add_argument("--section", nargs="+", type=int, choices=[1, 2, 3, 4, 5, 6, 7], help="Chỉ xuất các mục chỉ định (1..7)")
     parser.add_argument("--compact", action="store_true", help="Rút gọn thêm cột ghi chú xưng hô và bỏ chỉ mục phụ")
-    parser.add_argument("--verbose", action="store_true", help="Hiển thị đầy đủ toàn bộ mô tả dài của nhân vật và thuật ngữ")
+    parser.add_argument("--verbose", action="store_true", help="Hiển thị đầy đủ toàn bộ mô tả dài của nhân vật, thuật ngữ và lý do bẫy")
     parser.add_argument("--all-relationships", action="store_true", help="Hiển thị toàn bộ các cặp quan hệ kể cả nhân vật chỉ nhắc thoáng qua")
+    parser.add_argument("--pack", action="store_true", help="Gói đầy đủ Pha 1: tự động bật --include-traps và --check-conflicts")
+    parser.add_argument("--include-traps", action="store_true", help="Nhúng Mục 5 (Cảnh báo bẫy từ cấm chế độ gọn từ trap_scanner.py)")
+    parser.add_argument("--check-conflicts", action="store_true", help="Nhúng Mục 6 (Rà xung đột tiền lệ 5 chương gần nhất từ precedent_search.py)")
+    parser.add_argument("--tail", type=int, default=0, help="Nhúng Mục 7 (N đoạn bản VI cuối chương liền trước để nối mạch trực tiếp)")
     parser.add_argument("-o", "--out", help="Ghi toàn bộ kết quả ra tệp Markdown để đọc bằng công cụ đọc file")
     args = parser.parse_args()
 
@@ -967,9 +1039,70 @@ def main():
             break
         workspace = workspace.parent
 
+    requested_sections = set(args.section) if args.section else None
+    include_traps = bool(args.pack or args.include_traps or (requested_sections and 5 in requested_sections))
+    include_conflicts = bool(args.pack or args.check_conflicts or (requested_sections and 6 in requested_sections))
+    tail_count = max(0, int(args.tail or 0))
+
     jp_text = jp_path.read_text(encoding="utf-8-sig")
     chars, rels, terms, nuances = match_context(jp_text, workspace)
-    jp_summary = jp_preflight_summary(jp_text)
+
+    traps_section = None
+    trap_count: int | None = None
+    if include_traps:
+        guide_path = workspace / ".agents" / "references" / "anti-ai-guide.md"
+        trap_results = scan_chapter_traps(jp_text, guide_path)
+        trap_count = len(trap_results)
+        traps_body = format_traps_report(
+            trap_results,
+            jp_text.splitlines(),
+            jp_name=jp_path.name,
+            char_count=len(jp_text),
+            verbose=args.verbose,
+            markdown_section=True,
+        )
+        traps_section = (trap_count, traps_body)
+
+    conflicts_section = None
+    conflict_report = None
+    tail_section = None
+    tail_data = None
+    if include_conflicts or tail_count > 0:
+        # Import lười để tránh circular import (precedent_search.py import từ context_matcher.py)
+        script_dir = str(Path(__file__).resolve().parent)
+        if script_dir not in sys.path:
+            sys.path.insert(0, script_dir)
+        import precedent_search
+
+        m_ch = re.search(r"(\d+)_jp\.txt$", jp_path.name)
+        inferred_before = int(m_ch.group(1)) if m_ch else None
+        chapters = precedent_search.discover_chapters(
+            workspace,
+            before=inferred_before,
+            recent=5,
+        )
+        cache: dict[int, dict] = {}
+        if include_conflicts:
+            if chapters:
+                conflict_report = precedent_search.check_conflicts(
+                    jp_path,
+                    chapters,
+                    cache,
+                    workspace,
+                    precomputed_context=(chars, terms),
+                    jp_text=jp_text,
+                )
+                conflicts_section = precedent_search.format_conflict_report(conflict_report, verbose=args.verbose)
+            else:
+                conflicts_section = "*Chưa có chương trước để rà xung đột tiền lệ.*"
+        if tail_count > 0:
+            if chapters:
+                tail_data = precedent_search.extract_tail(chapters[0], tail_count, cache, bilingual=False)
+                tail_section = (tail_data["chapter"], precedent_search.format_tail_result(tail_data, bilingual=False))
+            else:
+                tail_section = (0, "*Chưa có chương trước để trích đoạn nối mạch.*")
+
+    jp_summary = jp_preflight_summary(jp_text, trap_count=trap_count)
     report = format_markdown_report(
         jp_path.name,
         chars,
@@ -977,10 +1110,13 @@ def main():
         terms,
         nuances,
         jp_summary,
-        sections=set(args.section) if args.section else None,
+        sections=requested_sections,
         compact=args.compact,
         all_relationships=args.all_relationships,
         verbose=args.verbose,
+        traps_section=traps_section,
+        conflicts_section=conflicts_section,
+        tail_section=tail_section,
     )
 
     if args.out:
@@ -988,10 +1124,31 @@ def main():
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(report + "\n", encoding="utf-8")
         size_bytes = len((report + "\n").encode("utf-8"))
+        traps_note = f", {trap_count} bẫy" if trap_count is not None else ""
         print(
-            f"✅ Đã xuất bảng ngữ cảnh Chương {jp_path.name} ({size_bytes:,} bytes | "
-            f"{len(chars)} nhân vật, {len(rels)} xưng hô, {len(terms)} thuật ngữ) tới: {out_path}"
+            f"✅ Đã xuất bảng ngữ cảnh {jp_path.name} ({size_bytes:,} bytes | "
+            f"{len(chars)} nhân vật, {len(rels)} xưng hô, {len(terms)} thuật ngữ{traps_note}) tới: {out_path}"
         )
+        partial_chars = [c["vi_name"].replace("**", "").strip() for c in chars if c.get("needs_review")]
+        if partial_chars:
+            print(f"• Nhân vật khớp một phần (cần rà trong Mục 1): {', '.join(partial_chars)}")
+        if conflict_report is not None:
+            chs = conflict_report["checked_chapters"]
+            ch_label = f"Ch {min(chs)}–{max(chs)}" if chs else "0 chương"
+            conflicts = [x for x in conflict_report["items"] if x["status"] in ("conflict", "mixed")]
+            pending = [x for x in conflict_report["items"] if x["status"] == "pending_review"]
+            if not conflicts:
+                print(f"• Rà xung đột tiền lệ ({ch_label}, {conflict_report['checked_entries']} mục): ✅ 0 xung đột.")
+            else:
+                print(f"• Rà xung đột tiền lệ ({ch_label}, {conflict_report['checked_entries']} mục): ⚠️ PHÁT HIỆN {len(conflicts)} XUNG ĐỘT/KHÔNG ĐỒNG NHẤT (xem Mục 6):")
+                for item in conflicts:
+                    tag = "⚠️ XUNG ĐỘT" if item["status"] == "conflict" else "🔎 KHÔNG ĐỒNG NHẤT"
+                    print(f"  - {tag} [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' (khớp {item['matched_hits']}/{item['total_hits']})")
+            if pending:
+                pending_names = ", ".join(f"{x['jp_raw']} ➔ '{x['vi_raw']}'" for x in pending)
+                print(f"• Mục 'chờ duyệt' xuất hiện ở chương gần nhất ({len(pending)}): {pending_names}")
+        if tail_data is not None and tail_data.get("pairs"):
+            print(f"• Nối mạch: Đã nhúng {len(tail_data['pairs'])} đoạn cuối Ch {tail_data['chapter']} (Mục 7).")
     else:
         print(report)
 

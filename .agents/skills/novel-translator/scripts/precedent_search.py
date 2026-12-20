@@ -617,9 +617,16 @@ def _build_expected_vi_tokens(vi_raw: str, is_char: bool) -> list[str]:
     return tokens
 
 
-def _collect_conflict_entries(jp_text: str, root: Path) -> list[dict]:
+def _collect_conflict_entries(
+    jp_text: str,
+    root: Path,
+    precomputed_context: tuple[list[dict], list[dict]] | None = None,
+) -> list[dict]:
     """Thu thập danh sách thuật ngữ và nhân vật xuất hiện trong chương mới cần đối chiếu tiền lệ."""
-    found_chars, _, found_terms, _ = match_context(jp_text, root)
+    if precomputed_context is not None:
+        found_chars, found_terms = precomputed_context
+    else:
+        found_chars, _, found_terms, _ = match_context(jp_text, root)
     entries: list[dict] = []
 
     for term in found_terms:
@@ -688,13 +695,16 @@ def check_conflicts(
     chapters: list[dict],
     cache: dict[int, dict],
     root: Path,
+    precomputed_context: tuple[list[dict], list[dict]] | None = None,
+    jp_text: str | None = None,
 ) -> dict:
     """
     Đối chiếu các mục đã khớp trong `jp_file` với các chương `.md` gần nhất
     để phát hiện xung đột giữa tài liệu tham chiếu và tiền lệ thực tế.
     """
-    jp_text = jp_file.read_text(encoding="utf-8-sig")
-    entries = _collect_conflict_entries(jp_text, root)
+    if jp_text is None:
+        jp_text = jp_file.read_text(encoding="utf-8-sig")
+    entries = _collect_conflict_entries(jp_text, root, precomputed_context=precomputed_context)
     paired_chapters = [c for c in chapters if c["jp_path"] is not None]
 
     # Chỉ load dữ liệu các chương thực sự có khớp ít nhất 1 biến thể
@@ -792,57 +802,72 @@ def check_conflicts(
     }
 
 
-def print_conflict_report(report: dict, verbose: bool = False):
+def format_conflict_report(report: dict, verbose: bool = False) -> str:
+    lines: list[str] = []
     chs = report["checked_chapters"]
     ch_label = f"Ch {min(chs)}–{max(chs)}" if chs else "không có chương nào"
-    print(f"[RÀ XUNG ĐỘT {Path(report['jp_file']).name} | {ch_label} | {report['checked_entries']} mục]")
+    lines.append(f"[RÀ XUNG ĐỘT {Path(report['jp_file']).name} | {ch_label} | {report['checked_entries']} mục]")
 
     conflicts = [x for x in report["items"] if x["status"] in ("conflict", "mixed")]
     pending = [x for x in report["items"] if x["status"] == "pending_review"]
     consistent = [x for x in report["items"] if x["status"] == "consistent"]
 
     if not conflicts:
-        print(f"✅ Không phát hiện xung đột tiền lệ ({len(chs)} chương gần nhất).")
+        lines.append(f"✅ Không phát hiện xung đột tiền lệ ({len(chs)} chương gần nhất).")
     else:
         for item in conflicts:
             tag = "⚠️ XUNG ĐỘT TIỀN LỆ" if item["status"] == "conflict" else "🔎 KHÔNG ĐỒNG NHẤT"
-            print(
+            lines.append(
                 f"{tag} [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' "
                 f"(khớp {item['matched_hits']}/{item['total_hits']} lần)"
             )
             for s in item["mismatched_samples"]:
                 jp_disp = s["jp_text"] if verbose else _truncate_text(s["jp_text"], 140)
                 vi_disp = s["vi_text"] if verbose else _truncate_text(s["vi_text"], 180)
-                print(f"  Ch {s['chapter']} (JP:{s['jp_line']} ↔ VI:{s['vi_line']}):")
-                print(f"    JP: {jp_disp}")
-                print(f"    VI: {vi_disp}")
+                lines.append(f"  Ch {s['chapter']} (JP:{s['jp_line']} ↔ VI:{s['vi_line']}):")
+                lines.append(f"    JP: {jp_disp}")
+                lines.append(f"    VI: {vi_disp}")
 
     if pending:
-        print("\n📌 Mục ghi chú 'chờ duyệt' có xuất hiện ở các chương gần nhất:")
+        lines.append("")
+        lines.append("📌 Mục ghi chú 'chờ duyệt' có xuất hiện ở các chương gần nhất:")
         for item in pending:
             sample = item["matched_samples"][0] if item["matched_samples"] else None
             loc = f" | vd Ch {sample['chapter']} VI:{sample['vi_line']}" if sample else ""
-            print(f"  • [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' ({item['matched_hits']}/{item['total_hits']} lần{loc})")
+            lines.append(f"  • [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' ({item['matched_hits']}/{item['total_hits']} lần{loc})")
 
     if verbose and consistent:
-        print(f"\n✓ Đã đối chiếu khớp tiền lệ ({len(consistent)} mục):")
+        lines.append("")
+        lines.append(f"✓ Đã đối chiếu khớp tiền lệ ({len(consistent)} mục):")
         for item in consistent:
-            print(f"  • [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' ({item['matched_hits']}/{item['total_hits']})")
+            lines.append(f"  • [{item['source_file']}] {item['jp_raw']} ➔ '{item['vi_raw']}' ({item['matched_hits']}/{item['total_hits']})")
+
+    return "\n".join(lines)
+
+
+def print_conflict_report(report: dict, verbose: bool = False):
+    print(format_conflict_report(report, verbose=verbose))
+
+
+def format_tail_result(tail_data: dict, bilingual: bool = False) -> str:
+    lines: list[str] = []
+    if bilingual:
+        lines.append(f"[NỐI MẠCH CH {tail_data['chapter']} | song ngữ | {tail_data['status']}]")
+    else:
+        lines.append(f"[NỐI MẠCH CH {tail_data['chapter']} | VI]")
+    if not tail_data["pairs"]:
+        lines.append("❌ Chương không có nội dung thân bài.")
+        return "\n".join(lines)
+    for pair in tail_data["pairs"]:
+        for jp in pair["jp"]:
+            lines.append(f"  JP ({jp['start_line']}): {jp['text']}")
+        for vi in pair["vi"]:
+            lines.append(f"  VI ({vi['start_line']}): {vi['text']}")
+    return "\n".join(lines)
 
 
 def print_tail_result(tail_data: dict, bilingual: bool = False):
-    if bilingual:
-        print(f"[NỐI MẠCH CH {tail_data['chapter']} | song ngữ | {tail_data['status']}]")
-    else:
-        print(f"[NỐI MẠCH CH {tail_data['chapter']} | VI]")
-    if not tail_data["pairs"]:
-        print("❌ Chương không có nội dung thân bài.")
-        return
-    for pair in tail_data["pairs"]:
-        for jp in pair["jp"]:
-            print(f"  JP ({jp['start_line']}): {jp['text']}")
-        for vi in pair["vi"]:
-            print(f"  VI ({vi['start_line']}): {vi['text']}")
+    print(format_tail_result(tail_data, bilingual=bilingual))
 
 
 def main():

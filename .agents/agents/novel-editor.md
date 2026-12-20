@@ -1,7 +1,6 @@
 ---
 name: novel-editor
 description: Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Bilingual Fidelity Editor), chuyên rà soát độ khớp nghĩa, bắt lỗi diễn đạt lê thê, tô vẽ quá đà và vi phạm từ cấm so với bản gốc.
-model: inherit
 subagent: true
 mainAgent: false
 tools:

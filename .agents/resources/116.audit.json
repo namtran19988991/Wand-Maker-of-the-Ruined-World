@@ -1,0 +1,216 @@
+{
+  "agent": "novel-editor",
+  "chapter": 116,
+  "aligned_sha256": "db58b843370911f71144141e0b8439a254f25bf8f1d9195c8dad21477daf3b4e",
+  "summary": "Bản dịch chương 116 bám khá sát mạch gốc, giữ đúng khẩu khí thoại và quy chuẩn hậu tố/dấu câu (cảnh báo 'lắm' ở Block 22 là dương tính giả cho biệt danh đùa 'エライゾ'). Tuy nhiên vẫn còn một số lỗi ghép từ lệch trường nghĩa, bám sát mặt chữ Hán-Nhật, sai sắc thái chủ thể và một vài cụm cấu trúc gượng cần chỉnh để câu Việt chuẩn xác và tự nhiên hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Giống như tranh của Picasso hay Van Gogh vậy, từng có trường hợp một cây trượng làm nhái theo nét tay nghề đặc trưng của tôi bị nhầm là hàng thật rồi được đấu giá thành công với mức vài trăm triệu yên.",
+      "proposed_text": "Giống như tranh của Picasso hay Van Gogh vậy, từng có trường hợp một cây trượng làm nhái theo nét quen tay của tôi bị nhầm là hàng thật rồi lại chốt bán ở mức vài trăm triệu yên.",
+      "reason": "Gốc 'クセ' là thói quen/nét quen tay chứ không phải 'tay nghề', cụm 'nét tay nghề đặc trưng' ghép gượng; đồng thời '落札されてしまった' mang sắc thái bất đắc dĩ khi hàng giả bị mua với giá cao, dịch 'được đấu giá thành công' bị đảo ngược sang sắc thái tích cực.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 7,
+      "current_text": "Trượng của tôi có hiệu năng cao, mà kể cả những cây trượng làm từ thời kỳ đầu chưa có hiệu năng cao đi nữa thì vẫn mang giá trị đồ cổ mỹ thuật.",
+      "proposed_text": "Trượng của tôi có hiệu năng cao, mà kể cả những cây trượng làm từ thời kỳ đầu chưa có hiệu năng cao đi nữa thì vẫn mang giá trị mỹ thuật cổ.",
+      "reason": "Gốc '古美術的な価値' dịch ghép 'đồ cổ mỹ thuật' nghe gượng kiểu dịch từng chữ Hán; đổi thành 'giá trị mỹ thuật cổ' gọn và tự nhiên hơn trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 15,
+      "current_text": "Trước hết là tôi rất giỏi khi hoàn thiện được chất lượng dùng 80 năm không hỏng hóc, mà Hiyori, người đã luôn trân trọng giữ gìn suốt ngần ấy thời gian không làm gãy vỡ, cũng giỏi ngang như vậy.",
+      "proposed_text": "Trước hết là tôi rất giỏi khi chế tạo đạt chất lượng dùng 80 năm không hỏng hóc, còn Hiyori, người đã luôn trân trọng sử dụng suốt ngần ấy thời gian mà không làm hư hỏng, cũng giỏi không kém.",
+      "reason": "Cụm 'hoàn thiện được chất lượng' bị lệch kết hợp từ cho gốc 'クオリティに仕上げた', còn 'trân trọng giữ gìn' bỏ sót động từ '使って' (sử dụng liên tục suốt 80 năm) vốn là trọng tâm của đoạn; sửa lại kết hợp từ và khôi phục ý 'sử dụng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 31,
+      "current_text": "Ban tổ chức đã hứa rằng vạn nhất không bán được thì họ sẽ đứng ra mua lại, nên xét tới hoàn cảnh của phía bên kia, cuối cùng tôi cũng đành xuôi theo mức giá chốt tối thiểu 5 tỷ yên.",
+      "proposed_text": "Ban tổ chức đã hứa rằng lỡ như không bán được thì họ sẽ đứng ra mua lại, nên xét tới hoàn cảnh của phía bên kia, cuối cùng tôi cũng đành xuôi theo mức giá chốt tối thiểu 5 tỷ yên.",
+      "reason": "Từ 'vạn nhất' (bám chữ Hán '万が一') mang màu sắc cổ trang/truyện mạng Trung Quốc, lạc giọng với tự sự hiện đại của nhân vật chính; thay bằng 'lỡ như' tự nhiên hơn.",
+      "reference": "Trụ cột 3: Bài trừ Tiên hiệp / Kiếm hiệp / Cổ trang"
+    },
+    {
+      "id": 5,
+      "line_approx": 35,
+      "current_text": "Những người tham gia phiên đấu giá lần này là các tỷ phú tụ hội từ khắp nơi trên thế giới. Cảm quan tiền bạc của họ khác hẳn dân thường. Dù là 5 tỷ yên thì chắc cũng không có chuyện số người mua bằng không đâu. Tôi muốn tin là không.",
+      "proposed_text": "Những người tham gia phiên đấu giá lần này là các tỷ phú quy tụ từ khắp nơi trên thế giới. Quan niệm về tiền bạc của họ khác hẳn dân thường. Dù là 5 tỷ yên thì chắc cũng không có chuyện không ai mua đâu. Tôi muốn tin là không.",
+      "reason": "'Cảm quan' chỉ nhận biết bằng giác quan nên 'Cảm quan tiền bạc' sai trường nghĩa cho '金銭感覚' (quan niệm về tiền bạc); đồng thời chuyển 'tụ hội' thành 'quy tụ' và 'số người mua bằng không' ('落札者ゼロ') thành 'không ai mua' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 37,
+      "current_text": "Và rồi.",
+      "proposed_text": "Nào.",
+      "reason": "Gốc 'さて。' là từ chuyển mạch sang chuyện chính (không phải liên từ nối thời gian như 'そして'); dịch 'Và rồi.' bị lệch nghĩa, đổi thành 'Nào.' khớp đúng ngữ khí tự sự.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 7,
+      "line_approx": 41,
+      "current_text": "Cái tên Takamine của Nhà Văn Hóa Takamine được lấy từ tên thật của Hấp Huyết Pháp Sư, do những người có tâm huyết ở Quận Minato cùng các phù thủy quen biết ông lúc sinh thời xây dựng nên để tưởng nhớ ông.",
+      "proposed_text": "Cái tên Takamine của Nhà Văn Hóa Takamine được lấy từ tên thật của Hấp Huyết Pháp Sư. Công trình này do những người có tâm huyết ở Quận Minato cùng các phù thủy quen biết ông lúc sinh thời xây dựng để tưởng nhớ ông.",
+      "reason": "Vế đầu lấy chủ ngữ 'Cái tên Takamine', nối thẳng sang vế sau bằng dấu phẩy khiến người đọc hiểu nhầm là 'cái tên' được 'xây dựng nên'; tách câu và nêu rõ chủ ngữ 'Công trình này' để đúng với '建てたものだ' trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 45,
+      "current_text": "Sở dĩ chúng tôi được độc chiếm phòng VIP, vượt mặt cả mấy ông vua dầu mỏ hay vua trang trại, là vì giá trị của Kim Khoa Ngọc Trượng trong vai trò món hàng tâm điểm của phiên đấu giá được công nhận cao đến nhường ấy.",
+      "proposed_text": "Sở dĩ chúng tôi được độc chiếm phòng VIP, vượt mặt cả mấy ông vua dầu mỏ hay vua trang trại, là vì giá trị của Kim Khoa Ngọc Trượng, món hàng tâm điểm của phiên đấu giá, được công nhận cao đến mức ấy.",
+      "reason": "Cụm 'giá trị của ... trong vai trò món hàng tâm điểm của ...' chồng nhiều tầng bổ nghĩa gây nặng câu, còn 'đến nhường ấy' hơi văn hoa cổ lệch tông với 'mấy ông vua dầu mỏ' cùng câu; tách cụm đồng vị bằng dấu phẩy và hạ 'nhường ấy' xuống 'mức ấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 9,
+      "line_approx": 63,
+      "current_text": "Trong lúc tôi cùng Mokutan tận hưởng đống đồ dùng sặc mùi tiền bạc của căn phòng VIP, lác đác đã có người bước vào hội trường.",
+      "proposed_text": "Trong lúc tôi cùng Mokutan tận hưởng đống đồ dùng cực kỳ đắt đỏ của căn phòng VIP, lác đác đã có người bước vào hội trường.",
+      "reason": "Gốc '金がかかりまくっている' chỉ đồ đạc được đầu tư rất đắt tiền; dịch 'sặc mùi tiền bạc' vừa gượng kết hợp từ vừa gán sắc thái chê bai thực dụng không khớp cảnh nhân vật đang thích thú tận hưởng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 75,
+      "current_text": "Đứng trước tấm kính một chiều, tôi dõi mắt theo đầu ngón tay của Hiyori đang chỉ xuống hội trường thì thấy quả nhiên ở hàng ghế đầu có một người mang mái tóc rực rỡ đủ màu. Đó là một phụ nữ đã khá lớn tuổi, và ngồi ưỡn người ngạo nghễ ngay bên cạnh bà là một người phụ nữ tóc đỏ.",
+      "proposed_text": "Hiyori đang đứng trước tấm kính một chiều nhìn xuống hội trường. Tôi dõi mắt theo đầu ngón tay em ấy thì quả nhiên thấy ở hàng ghế đầu có một người mang mái tóc rực rỡ đủ màu. Đó là một phụ nữ đã khá lớn tuổi, và ngồi ưỡn người đầy trịch thượng ngay bên cạnh bà là một người phụ nữ tóc đỏ.",
+      "reason": "Trong gốc 'マジックミラーの前に立ち、会場を見下ろすヒヨリの指先', chủ thể đứng trước kính nhìn xuống là Hiyori chứ không phải 'tôi'; ngoài ra 'ngạo nghễ' mang sắc thái oai vệ tích cực, lệch với dáng ngồi hống hách 'ふんぞり返って' nên đổi thành 'đầy trịch thượng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 77,
+      "current_text": "Người phụ nữ tóc đỏ ấy trạc ngoài 30 tuổi với vóc dáng xuề xòa, quần áo trên người chỉ là bộ đồ nỉ mặc nhà, thế mà lại đeo trĩu trịt đủ thứ vòng cổ và nhẫn sáng choang khiến cả người lấp lánh rực rỡ.",
+      "proposed_text": "Người phụ nữ tóc đỏ ấy trạc ngoài 30 tuổi với vóc dáng sồ sề, quần áo trên người chỉ là bộ đồ nỉ mặc nhà, thế mà lại đeo trĩu trịt đủ thứ vòng cổ và nhẫn sáng choang khiến cả người lấp lánh rực rỡ.",
+      "reason": "Tính từ 'xuề xòa' dùng cho tính cách hoặc cách ăn mặc, không ghép với 'vóc dáng'; gốc 'だらしねぇスタイル' chỉ thân hình kém gọn gàng, đổi sang 'vóc dáng sồ sề' đúng kết hợp từ và sát nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 83,
+      "current_text": "\"Chắc tại thân xác rồng không chui lọt qua lối vào được. Anh không biết sao? Đó mới là dáng vẻ gốc của Long Phù Thủy. Về chủng tộc thì hình như là Shapeshifter. Lúc nào cô ta cũng biến thành rồng thế thôi, chứ nguyên bản kia mới là hình dạng thật đấy.\"",
+      "proposed_text": "\"Chắc tại thân hình rồng không chui lọt qua lối vào được. Anh không biết sao? Đó mới là dáng vẻ gốc của Long Phù Thủy. Về chủng tộc thì hình như là Shapeshifter. Lúc nào cô ta cũng biến thành rồng thế thôi, chứ vốn dĩ kia mới là hình dạng thật đấy.\"",
+      "reason": "'Thân xác' lệch trường nghĩa so với '図体' (vóc dáng/thân hình đồ sộ), còn 'nguyên bản kia' là lỗi dịch danh từ hóa cứng nhắc cho phó từ '本来は' khiến câu gượng nghĩa; sửa thành 'thân hình rồng' và 'vốn dĩ kia mới là hình dạng thật đấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 87,
+      "current_text": "Đúng là hồi xưa lúc bị người đàn bà đó bắt cóc, tôi có cảm giác cô ta từng lúc thì biến thành người, lúc lại biến thành rồng.",
+      "proposed_text": "Đúng là hồi xưa lúc bị người đàn bà đó bắt cóc, tôi có cảm giác cô ta lúc thì biến thành người, lúc lại biến thành rồng.",
+      "reason": "Đặt 'từng' ngay trước 'lúc thì' tạo cụm 'từng lúc' dễ gây khựng nhịp đọc khi mạch quá khứ đã rõ ở đầu câu ('hồi xưa lúc bị...'); bỏ 'từng' giúp câu đọc trôi chảy hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 105,
+      "current_text": "Dạo này cô ta toàn giở trò ăn vạ vặt vãnh để vòi vĩnh kho báu mà.",
+      "proposed_text": "Dạo này cô ta toàn giở trò ăn vạ rẻ tiền để moi kho báu mà.",
+      "reason": "'Vặt vãnh' không ghép tự nhiên với 'ăn vạ' và lặp âm 'v' nặng nề ('vạ vặt vãnh để vòi vĩnh'), còn 'vòi vĩnh' chưa đúng sắc thái moi móc của '巻き上げている'; đổi thành 'ăn vạ rẻ tiền để moi kho báu' gọn và khớp 'セコく...巻き上げている'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 109,
+      "current_text": "Giữa lúc những người tôi quen biết từ xưa đã qua đời và thế giới tôi từng biết đã đổi thay đủ điều, sự thiếu tiến bộ của Long Phù Thủy đi hết một vòng thậm chí còn mang lại cảm giác an tâm.",
+      "proposed_text": "Giữa lúc những người tôi quen biết từ xưa đã qua đời và thế giới tôi từng biết đã đổi thay đủ điều, việc Long Phù Thủy mãi không tiến bộ ngược lại còn mang đến cả cảm giác an tâm.",
+      "reason": "Cụm 'đi hết một vòng' là lỗi dịch sát mặt chữ quán ngữ '一周回って' khiến câu Việt gượng và lệch chủ–vị ('sự thiếu tiến bộ ... đi hết một vòng'); chuyển sang cách diễn đạt tự nhiên 'việc ... mãi không tiến bộ ngược lại còn mang đến cả cảm giác an tâm'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.4 (Chuyển đổi tương đương quán ngữ và phép ví von cố định)"
+    },
+    {
+      "id": 16,
+      "line_approx": 111,
+      "current_text": "Cái con thằn lằn rách này. Rõ ràng cô mạnh thế cơ mà, sao lại vụn vặt tầm thường vậy chứ.",
+      "proposed_text": "Cái con thằn lằn rách này. Rõ ràng cô mạnh thế cơ mà, sao lại tầm thường vậy chứ.",
+      "reason": "'Vụn vặt' thường dùng cho công việc/chi tiết chứ không ghép để đánh giá nhân vật, đồng thời dư chữ cho gốc chỉ có một từ '小物'; bỏ 'vụn vặt' cho gọn và đúng kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 117,
+      "current_text": "Đáng sợ ở chỗ, bọn họ vừa cầm đồ uống trên một tay vừa cười nói rôm rả không ngừng với những người tham gia ngồi gần đó.",
+      "proposed_text": "Đáng sợ ở chỗ, bọn họ một tay cầm đồ uống, cười nói rôm rả không ngừng với những người tham gia ngồi gần đó.",
+      "reason": "Cụm 'vừa cầm đồ uống trên một tay vừa...' bám sát cấu trúc '飲み物を片手に' gây gượng; đổi sang khung 'một tay cầm đồ uống, cười nói...' tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 129,
+      "current_text": "Ông đã dùng ma pháp ngữ và giọng văn giàu cảm xúc để ca ngợi những sự kiện lịch sử, các vĩ nhân cùng sự biến chuyển của văn hóa và phong tục kể từ sau Thảm họa Gremlin.",
+      "proposed_text": "Ông đã dùng ma pháp ngữ viết nên những vần thơ giàu cảm xúc về các sự kiện lịch sử, vĩ nhân cùng sự biến chuyển của văn hóa và phong tục kể từ sau Thảm họa Gremlin.",
+      "reason": "Gốc '謳い上げた' chỉ việc thi sĩ sáng tác thơ ca giàu cảm xúc chứ không phải 'dùng ... giọng văn' (vừa sai thể loại thơ vừa gượng kết hợp 'dùng giọng văn'), đồng thời động từ 'ca ngợi' ghép kém tự nhiên với 'sự biến chuyển của văn hóa và phong tục'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 157,
+      "current_text": "Cá thể cái bạch tạng của ma vật hổ Dun dưới góc nhìn của tôi dường như đã được chốt với mức giá cao bất thường, còn rượu ủ ma pháp Nectar thì ngay từ đầu tôi đã không biết là thứ gì, trong lúc nhờ Hiyori giải thích hộ thì phiên trả giá cho nó đã kết thúc mất rồi. Nghe nói khi đem thuốc hồi phục ma lực ủ chín cho tới lúc mất hẳn tính gây nghiện và khả năng hồi phục, nó sẽ trở thành một loại rượu cao cấp mang hương vị độc đáo tên là rượu ủ ma pháp Nectar. Lần đầu tiên tôi mới biết chuyện này.",
+      "proposed_text": "Theo con mắt của tôi, cá thể cái bạch tạng của ma vật hổ Dun có vẻ đã được chốt với mức giá cao bất thường. Còn rượu ủ ma pháp Nectar, ngay từ đầu tôi đã không biết là thứ gì, trong lúc nhờ Hiyori giải thích thì lượt đấu giá của nó đã kết thúc mất rồi. Nghe nói khi đem thuốc hồi phục ma lực ủ cho tới lúc mất hẳn tính gây nghiện và khả năng hồi phục, nó sẽ trở thành một loại rượu cao cấp mang hương vị độc đáo tên là rượu ủ ma pháp Nectar. Lần đầu tiên tôi mới biết chuyện này.",
+      "reason": "Cụm 'dưới góc nhìn của tôi' kẹp giữa chủ–vị thiếu dấu ngắt và hơi sách vở so với '俺目線だと', vế sau lặp 'thì... thì...', còn 'ủ chín' ('熟成させる') sai kết hợp từ khi nói về ủ rượu/thuốc lỏng; tách câu rõ mạch và đổi 'ủ chín' thành 'ủ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 163,
+      "current_text": "Thế là Hiyori cũng đứng dậy theo như được đồng bộ với tôi.",
+      "proposed_text": "Thế là Hiyori cũng lập tức đứng dậy theo.",
+      "reason": "Gốc '連動して' chỉ cử động ăn khớp nối liền ngay theo sau; dịch thành 'như được đồng bộ với tôi' vừa mang màu thuật ngữ kỹ thuật/tin học khô cứng vừa bôi thêm chữ không có trong gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 21,
+      "line_approx": 185,
+      "current_text": "Trong lúc tôi đang lựa lời thuyết phục Hiyori vẫn còn chần chừ, từ chiếc lò sưởi cổ điển ở góc phòng, Mokutan nãy giờ tự nhét chặt người cuộn tròn trong đó bỗng bò ra và hào hứng lên tiếng.",
+      "proposed_text": "Trong lúc tôi đang lựa lời thuyết phục Hiyori vẫn còn chần chừ, Mokutan, nãy giờ tự nhét chặt người cuộn tròn trong chiếc lò sưởi cổ điển ở góc phòng, bỗng bò ra và hào hứng lên tiếng.",
+      "reason": "Đưa 'từ chiếc lò sưởi...' lên trước bị cụm bổ nghĩa dài cắt ngang khỏi động từ 'bò ra' và buộc phải lặp lại quy chiếu 'trong đó'; đưa danh từ địa điểm vào gọn trong cụm đồng vị của Mokutan để câu thoáng và liền mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 22,
+      "line_approx": 223,
+      "current_text": "Tôi cất tiếng gọi và vẫy tay, nhưng không thấy tiếng đáp lại. Cũng không thấy quay đầu trở lại luôn.",
+      "proposed_text": "Tôi cất tiếng gọi và vẫy tay, nhưng không có tiếng đáp lại. Cũng không thấy quay lại.",
+      "reason": "Gốc '引き返してくる事もない。' là trần thuật trung tính nhưng bản dịch tự đệm tiểu từ khẩu ngữ 'luôn' cuối câu, lặp 'không thấy' hai câu liền và dư chữ 'đầu trở'; gọt gọn về giọng trần thuật tự nhiên.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 23,
+      "line_approx": 271,
+      "current_text": "\"Mình đang chọn lọc những món bảo vật có kích cỡ vừa sức để tụi mình trộm được. Với cơ thể này thì đâu thể trộm rồi tha theo mấy món bảo vật quá to được, đúng không?\"",
+      "proposed_text": "\"Mình đang chọn lọc những món bảo vật có kích cỡ mà tụi mình cũng trộm được. Với cơ thể này thì đâu thể trộm rồi tha mấy món bảo vật quá to đi được, đúng không?\"",
+      "reason": "Cụm 'kích cỡ vừa sức' lệch kết hợp từ ('vừa sức' đi với trọng lượng/công việc, không đi với kích cỡ) và bỏ sót sắc thái 'でも' ('cũng') trong gốc 'ボクたちでも盗めそうなサイズ'; đồng thời đổi 'tha theo' thành 'tha ... đi' khớp hơn với '持っていけない'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 273,
+      "current_text": "Ba giọng cậu bé vừa xôn xao bàn tán vừa lục lọi sột soạt bên trong nhà kho.",
+      "proposed_text": "Bên trong nhà kho, ba giọng cậu bé bàn tán xôn xao, kèm theo tiếng lục lọi sột soạt.",
+      "reason": "Chủ ngữ 'Ba giọng cậu bé' không thể trực tiếp thực hiện hành động 'lục lọi sột soạt'; tách hành động âm thanh thành 'kèm theo tiếng lục lọi sột soạt' để đúng logic chủ–vị tiếng Việt mà vẫn giữ nguyên thông tin gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 25,
+      "line_approx": 277,
+      "current_text": "Người ở bên trong xem chừng không phải Giáo sư Ohinata rồi đấy?",
+      "proposed_text": "Người ở bên trong xem chừng không phải Giáo sư Ohinata đâu nhỉ?",
+      "reason": "Đuôi câu hỏi 'rồi đấy?' ghép sau nhận định phỏng đoán 'xem chừng...' bị gượng kiểu bám tuyến tính 'そうだぞ？'; đổi thành 'đâu nhỉ?' hợp tự nhiên với giọng độc thoại nội tâm xuyên suốt chương.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 26,
+      "line_approx": 283,
+      "current_text": "Biến hình thành chồn tuyết đâu phải đặc quyền riêng của Giáo sư. Quả thật chuyện này hoàn toàn có thể xảy ra.",
+      "proposed_text": "Biến hình thành chồn tuyết đâu phải độc quyền của Giáo sư. Quả thật chuyện này có thể xảy ra.",
+      "reason": "Gốc '専売特許' nghĩa là 'độc quyền' chứ không phải 'đặc quyền' (và 'đặc quyền riêng' lặp nghĩa), đồng thời bỏ từ bồi 'hoàn toàn' không có mặt chữ trong '確かに有り得る話ではある。'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ]
+}

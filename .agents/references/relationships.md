@@ -69,13 +69,13 @@
 | Lam Phù Thủy | Fuyou (Mầm non của Hoa Phù Thủy) | **ta** | **con** | Giai đoạn nhỏ: ban đầu cảnh giác chĩa Kyanos, sau thấy ngoan ngoãn thì dịu giọng khen ngợi; trong độc thoại gọi là "con bé này". |
 | Fuyou (khi trưởng thành) | Lam Phù Thủy | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng danh hiệu "Lam Phù Thủy". |
 | Lam Phù Thủy | Fuyou (khi trưởng thành) | **tôi** | **cô** | Giai đoạn trưởng thành (từ Chương 90): xưng hô ngang hàng, tự xưng "tôi", gọi "cô" hoặc gọi thẳng tên "Fuyou". |
-| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | **anh** | **mấy đứa** | [Nhắc đến: đám kỳ giông lửa / mấy con kỳ giông lửa / con bé] Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại với cả đám xưng 'anh', gọi 'mấy đứa'. Sau khi thành người (sau Ch 88): nói chuyện riêng với từng đứa xưng 'anh' - gọi 'em' (hoặc gọi thẳng tên/biệt danh); chiều ngược lại 'em' - gọi 'anh' (hoặc gọi thẳng tên 'Oori'/biệt danh). |
+| Oori Kenshi (Tôi) | Đám kỳ giông lửa (Tsubaki, Mokutan, Sekitan) | **anh** | **mấy đứa** | [Nhắc đến: đám kỳ giông lửa / mấy con kỳ giông lửa / con bé (thay cho 'em ấy')] Coi như thú cưng và thợ rèn phụ việc đáng yêu; đối thoại với cả đám xưng 'anh', gọi 'mấy đứa'. Sau khi thành người (sau Ch 88): nói chuyện riêng với từng đứa xưng 'anh' - gọi 'em' (hoặc gọi thẳng tên/biệt danh); trong dẫn truyện/độc thoại nhắc từng đứa gọi 'con bé' thay cho 'em ấy'; chiều ngược lại 'em' - gọi 'anh' (hoặc gọi thẳng tên 'Oori'/biệt danh). |
 | Kiwada | Long Phù Thủy | **ta** | **ngươi** | Giọng ngạo mạn, tự tin cậy có ma thạch |
 | Long Phù Thủy | Kiwada | **ta** | **ngươi** | Ngang ngược, đuôi câu có 'đấy / nè / đó' (なの), hăm he cướp báu vật |
 | Nanase Nanami | Lam Phù Thủy | **tôi** | **ngài** | Tôn kính nhưng thẳng thắn, gay gắt thức tỉnh khi Lam Phù Thủy trốn tránh thực tại; gọi là Phù Thủy-sama |
 | Lam Phù Thủy | Nanase Nanami | **tôi** | **cô** | Lãnh đạo cấp cao với cấp dưới; biết ơn vì tin tức tình báo và tiếp thu lời cảnh tỉnh |
 | Oori Kenshi | Tri Chu Phù Thủy | **tôi** | **cô** | Nói chuyện lịch sự khách khí, ngưỡng mộ vẻ đẹp công năng của loài nhện, xưng hô Tri Chu Phù Thủy-san |
-| Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **anh** | Giọng bé gái dễ thương rụt rè, gọi anh hoặc 0933, xúc động vì Kenshi không hề sợ hãi vẻ ngoài nhện khổng lồ |
+| Tri Chu Phù Thủy | Oori Kenshi | **tôi** | **anh** | Giọng bé gái dễ thương rụt rè nhưng đã thân thiết hơn khi trò chuyện đời thường; gọi anh, 0933 hoặc gọi thẳng theo họ 'Oori' khi nguyên tác viết '大利' (Ch 111, 115). |
 | Tri Chu Phù Thủy | Lam Phù Thủy | **tôi** | **cô** | Nói chuyện nhẹ nhàng, gọi đối phương là Lam Phù Thủy hoặc cô; đứng ra giảng hòa cho Kenshi. |
 | Lam Phù Thủy | Tri Chu Phù Thủy | **tôi** | **cô** | Ban đầu cáu kỉnh khi đang mắng Kenshi, sau đó cảm ơn vì đã hộ tống Kenshi; thái độ thẳng thắn. |
 | Oori Kenshi (Tôi) | Tiên Tri Pháp Sư | **tôi** | **ông** | [Nhắc đến: ông ấy / ông ta / ông chú Tiên Tri] Trong lời dẫn truyện hoặc độc thoại luôn dùng nhóm đại từ trên khi nhắc đến Tiên Tri Pháp Sư. |
@@ -152,7 +152,11 @@
 | Kobayashi Kento | Kousagi Miminaga | **em** | **chị** | Gọi chị (お姉さん) lễ phép, cảm kích và rung động sau khi được cứu trên đảo Sado (Chương 113). |
 | Kousagi Miminaga | Kobayashi Kento | **chị** | **nhóc** | Gọi là nhóc khi nguyên tác dùng 少年 và gọi em khi nguyên tác dùng 君; thái độ chín chắn, điềm tĩnh, ân cần che chở (Chương 113). |
 | Nhân Ngư Phù Thủy | Oori Kenshi (Tôi) | **tôi** | **anh** | Sau 80 năm đã nói được từng cụm từ ngắn ngắt quãng; rất biết ơn Kenshi và thường gọi anh là bác sĩ (せんせい - người từng phẫu thuật cấp cứu cứu mạng cô) (Chương 114) |
-| Oori Kenshi (Tôi) | Mokutan | **anh** | **em** | [Nhắc đến: con bé / Mokutan] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 98, 114). |
-| Oori Kenshi (Tôi) | Sekitan | **anh** | **em** | [Nhắc đến: con bé / Sekitan] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 92, 114). |
-| Oori Kenshi (Tôi) | Tsubaki | **anh** | **em** | [Nhắc đến: con bé / Tsubaki] Sau khi thành người (sau Ch 88): xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh) (Ch 114). |
+| Oori Kenshi (Tôi) | Mokutan | **anh** | **em** | [Nhắc đến: con bé / Mokutan (thay cho 'em ấy')] Sau khi thành người (sau Ch 88): đối thoại trực tiếp xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh); trong dẫn truyện/độc thoại gọi 'con bé' hoặc 'Mokutan', không dùng 'em ấy' (Ch 98, 114, 115). |
+| Oori Kenshi (Tôi) | Sekitan | **anh** | **em** | [Nhắc đến: con bé / Sekitan (thay cho 'em ấy')] Sau khi thành người (sau Ch 88): đối thoại trực tiếp xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh); trong dẫn truyện/độc thoại gọi 'con bé' hoặc 'Sekitan', không dùng 'em ấy' (Ch 92, 114, 115). |
+| Oori Kenshi (Tôi) | Tsubaki | **anh** | **em** | [Nhắc đến: con bé / Tsubaki (thay cho 'em ấy')] Sau khi thành người (sau Ch 88): đối thoại trực tiếp xưng 'anh', gọi 'em' (hoặc gọi thẳng tên/biệt danh); trong dẫn truyện/độc thoại gọi 'con bé' hoặc 'Tsubaki', không dùng 'em ấy' (Ch 114, 115). |
 | Tsubaki | Oori Kenshi (Tôi) | **em** | **anh** | Sau khi thành người (sau Ch 88): xưng 'em', gọi 'anh' hoặc gọi thẳng tên 'Oori'/biệt danh (Ch 114). |
+| Acchan | Odecchi | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; giọng cậu bé lém lỉnh, gọi trực tiếp biệt danh 'Odecchi'. |
+| Odecchi | Acchan | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; giọng cậu bé nhút nhát, lắp bắp. |
+| Bokkun | Acchan | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; giọng cậu bé điềm tĩnh, gọi trực tiếp biệt danh 'Acchan' và gọi chung cả nhóm là 'tụi mình'. |
+| Acchan | Bokkun | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Bokkun'. |

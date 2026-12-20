@@ -1,0 +1,120 @@
+{
+  "agent": "novel-editor",
+  "chapter": 115,
+  "aligned_sha256": "20dfe1e1d1994125fda8954defdaa6997a8121a77a1fcc8630eb0f45d2454007",
+  "summary": "Bản dịch chương 115 bám sát nguyên tác, giữ tốt giọng tự sự hài hước của Oori, quy chuẩn kính ngữ và độ tinh gọn ở các đoạn giải thích kỹ thuật chế tạo trượng. Đã đề xuất 14 điểm điều chỉnh chủ yếu nhằm sửa lỗi kết hợp từ, lệch chủ thể/quy chiếu đại từ, định ngữ dài thiếu ngắt và một chỗ dịch lệch nghĩa từ gốc.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Món khoái khẩu của Mokutan sành ăn là than củi, nhưng có vẻ con bé cũng rất thích than từ vỏ quả óc chó. Con bé cẩn thận xếp những mảnh vỏ vừa đập vào một chiếc giỏ, còn phần nhân quan trọng thì ném bừa sang chiếc giỏ khác.",
+      "proposed_text": "Mokutan là đứa sành ăn, món khoái khẩu là than củi, nhưng có vẻ con bé cũng rất thích than từ vỏ quả óc chó. Con bé cẩn thận xếp những mảnh vỏ vừa đập vào một chiếc giỏ, còn phần nhân, thứ quan trọng nhất, thì ném bừa sang chiếc giỏ khác.",
+      "reason": "Cụm \"của Mokutan sành ăn\" dịch sát định ngữ tính từ ghép thẳng vào tên riêng (`グルメなモクタンの`) nghe gượng trong tiếng Việt, còn \"phần nhân quan trọng\" dễ hiểu nhầm quả óc chó chia nhiều loại nhân thay vì nghĩa `肝心の中身` (phần nhân mới là thứ chính yếu). Tách thành vế giới thiệu tự nhiên cho Mokutan và dùng đồng vị \"phần nhân, thứ quan trọng nhất,\" để rõ ý gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Vì em ấy ghé sang chơi với tần suất ba đến năm ngày một tuần nên đồ cá nhân của em ấy tăng lên cũng là chuyện đương nhiên, nhưng mỗi lần thấy trong nhà tôi có thêm đồ của Hiyori, Tri Chu Phù Thủy lại có vẻ như muốn nói điều gì đó.",
+      "proposed_text": "Vì em ấy ghé sang chơi với tần suất ba đến năm ngày một tuần nên đồ cá nhân của em ấy nhiều lên cũng là chuyện đương nhiên, nhưng mỗi lần thấy trong nhà tôi có thêm đồ của Hiyori, Tri Chu Phù Thủy lại có vẻ như muốn nói điều gì đó.",
+      "reason": "Cụm \"đồ cá nhân của em ấy tăng lên\" dịch sát mặt chữ `私物が増えていく`, lệch kết hợp từ tiếng Việt (đồ vật cụ thể dùng \"nhiều lên\", không dùng \"tăng lên\" vốn đi với số lượng hay mức độ). Đổi thành \"nhiều lên\" để tự nhiên và nhất quán với các câu lân cận.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 31,
+      "current_text": "Trong lúc hai chúng tôi ngồi sát bên nhau ngắm Mokutan miệt mài đập vỏ óc chó, Tri Chu Phù Thủy đang rảnh rỗi cõng con bé trên lưng lên tiếng bắt chuyện.",
+      "proposed_text": "Trong lúc hai chúng tôi ngồi sát bên nhau ngắm Mokutan miệt mài đập vỏ óc chó, Tri Chu Phù Thủy, đang cõng con bé trên lưng mà không có việc gì làm, lên tiếng bắt chuyện.",
+      "reason": "Cụm \"đang rảnh rỗi cõng con bé trên lưng\" đảo lệch quan hệ của gốc `モクタンを背に乗せて暇をしている` (dễ hiểu nhầm thành vì rảnh nên mới đi cõng) và nối thẳng định ngữ dài vào vị ngữ \"lên tiếng bắt chuyện\" thiếu dấu ngắt. Chỉnh lại đúng trình tự trạng thái và đóng cặp dấu phẩy tách rõ định ngữ khỏi vị ngữ chính.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Xử lý định ngữ nhánh trái dài và vị trí cụm bổ nghĩa)"
+    },
+    {
+      "id": 4,
+      "line_approx": 41,
+      "current_text": "\"Ừm... tôi hơi khó hiểu một chút. Cái kiểu cảm nhận đó ấy...\"",
+      "proposed_text": "\"Ừm... tôi không hiểu rõ lắm. Cái kiểu cảm nhận đó ấy...\"",
+      "reason": "\"Tôi hơi khó hiểu một chút\" lệch chủ thể của tính từ \"khó hiểu\" (dễ hiểu nhầm người nói là người khó hiểu thay vì không hiểu đối tượng `ちょっとよくわかんないかな`) và lặp mức độ \"hơi... một chút\". Đổi thành \"tôi không hiểu rõ lắm\" để đúng chủ thể nhận thức và tự nhiên trong lời thoại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 59,
+      "current_text": "Khi tôi gật đầu với Mokutan đang dừng tay đập óc chó để phản đối, con bé liền thở phì ra tia lửa với vẻ mãn nguyện.",
+      "proposed_text": "Khi tôi gật đầu với Mokutan vừa dừng tay đập óc chó để so kè, con bé liền thở phì ra tia lửa với vẻ mãn nguyện.",
+      "reason": "Dịch `対抗してきた` thành \"phản đối\" bị lệch nghĩa (Mokutan đang ganh đua hạng nhất về độ đáng yêu với Hiyori chứ không phản đối), đồng thời \"đang dừng tay\" không khớp thể hành động đã dừng của `手を止め`. Đổi thành \"vừa dừng tay đập óc chó để so kè\" cho đúng nghĩa và sắc thái.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 79,
+      "current_text": "Từ khi trở thành thợ rèn trượng phép, thế giới còn đang xoay xở gượng dậy sau sụp đổ nên rất hiếm người giàu đủ sức vung ra số tiền lớn trong các buổi đấu giá.",
+      "proposed_text": "Từ khi tôi trở thành thợ rèn trượng phép, thế giới còn đang xoay xở gượng dậy sau sụp đổ nên rất hiếm người giàu đủ sức vung ra số tiền lớn trong các buổi đấu giá.",
+      "reason": "Bám tỉnh lược chủ ngữ tiếng Nhật ở vế mở đầu (`魔法杖職人になってからは`) trước khi chuyển sang chủ ngữ \"thế giới\" khiến vế đầu bị treo chủ thể (dễ đọc nhầm \"thế giới\" trở thành thợ rèn trượng phép). Thêm chủ ngữ \"tôi\" ở vế đầu để rõ chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 7,
+      "line_approx": 83,
+      "current_text": "So với buổi đầu kỷ nguyên ma pháp, thế giới đã hòa bình hơn rất nhiều, khoảng cách giàu nghèo xuất hiện, và nay đã thành thời đại mà người giàu có tiền nhiều chất đống.",
+      "proposed_text": "So với buổi đầu kỷ nguyên ma pháp, thế giới đã hòa bình hơn rất nhiều, khoảng cách giàu nghèo xuất hiện, và nay đã thành thời đại mà người giàu có tiền chất đống.",
+      "reason": "Cụm \"có tiền nhiều chất đống\" ghép chồng hai cách diễn đạt (\"có nhiều tiền\" và \"tiền chất đống\") khiến kết hợp từ hơi sượng. Rút gọn thành \"có tiền chất đống\" để trôi chảy mà vẫn giữ nguyên mức độ của `唸るほど金を持つ`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 115,
+      "current_text": "Tuy nhiên, phương pháp chế tác mới nhất hiện nay... tức cách dùng ma pháp dịch chuyển để khoét rỗng phần bên trong Gremlin hoặc đưa vật liệu vào bên trong, vẫn còn tiềm năng phát triển. Trong tương lai không xa, vẫn có khả năng phương pháp gia công bốn tầng sẽ ra đời.",
+      "proposed_text": "Tuy nhiên, phương pháp chế tác mới nhất hiện nay... tức cách dùng ma pháp dịch chuyển để khoét rỗng bên trong Gremlin hoặc đưa vật liệu vào, vẫn còn tiềm năng phát triển. Trong tương lai không xa, có khả năng phương pháp gia công bốn tầng sẽ ra đời.",
+      "reason": "Lặp từ thừa trong cùng vế (\"phần bên trong... vào bên trong\") và bồi chữ \"vẫn\" không có đối ứng trong câu gốc `開発される可能性はある` ở câu sau, tạo cảm giác lặp \"vẫn\" với câu trước. Lược các từ thừa để câu giải thích gọn gàng và sát gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 141,
+      "current_text": "Tuy nhiên, nếu chỉ cầm trên tay mà ma lực tự ý chuyển sang cường hóa bản thân thì sẽ rất bất tiện, nên tôi sẽ thiết kế sao cho khi vặn cán trượng, cơ cấu bên trong biến đổi để bật tắt được.",
+      "proposed_text": "Tuy nhiên, nếu chỉ cầm trên tay mà ma lực tự động chuyển sang cường hóa bản thân thì sẽ rất bất tiện, nên tôi sẽ thiết kế sao cho khi vặn cán trượng, cơ cấu bên trong biến đổi để bật tắt được.",
+      "reason": "Dùng \"tự ý\" cho chủ thể vô tri \"ma lực\" khi chuyển ngữ `勝手に` bị lệch trường nghĩa chủ thể (gán ý chí cho ma lực trong mô tả cơ chế kỹ thuật). Đổi thành \"tự động\" để đúng bản chất vận hành của cơ cấu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 171,
+      "current_text": "Ngược lại, thậm chí có thể nói tôi còn tạo ra được một phương án khả dĩ, một tình thế tốt hơn.",
+      "proposed_text": "Ngược lại, thậm chí có thể nói tôi còn tạo ra được một tình thế khả dĩ, một tình huống tốt hơn.",
+      "reason": "Kết hợp động–danh \"tạo ra được một phương án khả dĩ\" hơi gượng và tách nghĩa khỏi danh từ gốc `状況` trong `次善、ベターな状況を作り出せる`. Đổi thành \"một tình thế khả dĩ, một tình huống tốt hơn\" để đúng kết hợp từ và khớp cả hai lớp nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 177,
+      "current_text": "Chừng nào họ còn nghiên cứu chạy theo sau tôi, dù có qua bao lâu cũng sẽ không bao giờ đuổi kịp nghiên cứu của tôi.",
+      "proposed_text": "Chừng nào người ta còn nghiên cứu chạy theo sau tôi, dù có qua bao lâu cũng sẽ không bao giờ đuổi kịp nghiên cứu của tôi.",
+      "reason": "Đại từ \"họ\" bị treo quy chiếu vì bốn đoạn liền trước không nhắc đến nhóm đối tượng số nhiều nào làm tiền ngữ (bản gốc `俺の後追い研究をしている限り` tỉnh lược chủ thể khái quát). Đổi thành đại từ phiếm chỉ \"người ta\" để mạch văn liền lạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.4 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 183,
+      "current_text": "Chắc chắn cân bằng sẽ được thiết lập tại đó. Từ trước đến nay vẫn vậy, và sau này có lẽ cũng sẽ như thế.",
+      "proposed_text": "Chắc chắn mọi thứ sẽ dần cân bằng ở điểm đó. Từ trước đến nay vẫn vậy, và sau này có lẽ cũng sẽ như thế.",
+      "reason": "Cụm \"cân bằng sẽ được thiết lập tại đó\" mang sắc thái bị động hành chính cứng và dịch sát \"tại đó\" cho tự động từ chỉ diễn tiến `そこでバランスが取れていく`. Đổi sang khung câu chủ động \"mọi thứ sẽ dần cân bằng ở điểm đó\" để tự nhiên và bảo toàn nét nghĩa \"dần\" của `〜ていく`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 13,
+      "line_approx": 201,
+      "current_text": "Bản thông số kỹ thuật đã quyết định xong, việc còn lại chỉ là bắt tay vào làm.",
+      "proposed_text": "Bản thông số kỹ thuật đã được quyết định, việc còn lại chỉ là bắt tay vào làm.",
+      "reason": "Để vật vô tri \"Bản thông số kỹ thuật\" làm chủ ngữ chủ động cho ngoại động từ \"quyết định xong\" (lược thiếu \"được\") gây lệch chủ thể hành động so với tự động từ `仕様書が決定したら`. Khôi phục dạng bị động tự nhiên \"đã được quyết định\" để đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 203,
+      "current_text": "Để gửi đi tham dự phiên đấu giá tầm cỡ thế giới tổ chức ở Tokyo vào hai tháng nữa, tôi bắt đầu chế tác cây trượng phép.",
+      "proposed_text": "Tôi bắt đầu chế tác cây trượng phép để đưa lên phiên đấu giá tầm cỡ thế giới tổ chức ở Tokyo vào hai tháng nữa.",
+      "reason": "Vế mở đầu \"Để gửi đi tham dự phiên đấu giá...\" vừa cụt tân ngữ của \"gửi đi\" vừa diễn đạt vòng vo cho `出品すべく`. Đưa hành động chính lên trước để \"cây trượng phép\" làm điểm tựa rõ ràng cho mục đích \"đưa lên phiên đấu giá\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ]
+}

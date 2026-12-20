@@ -1,0 +1,63 @@
+{
+  "chapter": 115,
+  "chapter_profile": {
+    "pov_and_tone": "Tự sự ngôi thứ nhất của Oori Kenshi ('tôi'), gồm hai chế độ rõ rệt: nửa đầu đời thường ấm áp, hài hước bên hiên nhà cùng Hiyori, Tri Chu Phù Thủy và Mokutan; nửa sau là độc thoại kỹ thuật và lập luận chiến lược về thông số cây trượng đấu giá, trung tính gãy gọn pha chút tự trào đặc trưng của nhân vật chính.",
+    "entity_pronouns": [
+      "入間 (dòng 212, 238): xác nhận là Pháp sư vùng Iruma; dẫn truyện gọi thẳng 'Iruma' theo tiền lệ Ch 65, 90, 101.",
+      "山上氏 (dòng 234): xác nhận là Yamagami Shouma (không phải cụ cố Yamagami Shou); dẫn truyện gọi 'Yamagami' theo tiền lệ Ch 97, 114.",
+      "蜘蛛の魔女 (dòng 38-108): nói với Kenshi xưng 'tôi' - gọi 'anh' (hoặc gọi thẳng 'Oori' theo chữ gốc '大利'); Kenshi đối đáp lịch sự xưng 'tôi' - gọi 'cô' / 'Tri Chu Phù Thủy-san', dẫn truyện gọi 'Tri Chu Phù Thủy' hoặc 'Nhện-san' (蜘蛛さん)."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ giọng văn giữa hội thoại đời thường vui vẻ nửa đầu và giải thích thông số kỹ thuật nửa sau (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [56, 106, 174],
+        "guardrail": "Giữ tiếng Việt phổ thông gọn gàng cho phần phân tích cơ chế trượng, tránh kéo khẩu ngữ bỗ bã vào thuyết minh kỹ thuật; đồng thời giữ đúng khẩu khí hài hước ở lời thoại và câu tự trào có tín hiệu JP rõ (như 'ドヤりつつ', 'ナメんなよ')."
+      },
+      {
+        "focus": "Định ngữ nhánh trái chồng tầng, chủ ngữ nặng đầu và câu giải thích nhiều lớp (expression-guide.md Mục 1.2, 1.3, 3.2)",
+        "sample_lines": [4, 222, 238],
+        "guardrail": "Đặt bổ nghĩa sát danh từ trung tâm, đưa nhận định ngắn lên sớm khi mệnh đề chủ ngữ quá dài và giữ khớp nối tự nhiên ('việc', 'được'); không tách câu hay đảo trật tự máy móc ở những câu ngắn đã thuận nhịp."
+      },
+      {
+        "focus": "Quán ngữ, chơi chữ, tiếng lóng và điển cố văn học đặc thù trong chương (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [66, 86, 244],
+        "guardrail": "Chuyển sang cách diễn đạt tiếng Việt tự nhiên đúng trường nghĩa và độ hóm hỉnh (giữ nhịp chuyển ý ở câu khen 'lớn... ma lực ấy' và sắc thái tự trào của câu dẫn Sơn Nguyệt Ký ở dòng 244), không dịch bám mặt chữ và không tự thêm thành ngữ 4 chữ."
+      },
+      {
+        "focus": "Tần suất cao các câu phủ định ('ない' x28) và từ cảm thán dễ lệch ngữ cảnh (02-anti-ai-style.md Trụ cột 1, 2)",
+        "sample_lines": [28, 96, 212],
+        "guardrail": "Mặc định dùng 'không' trong dẫn truyện và giải thích kỹ thuật; chỉ giữ tiểu từ biểu cảm hoặc sắc thái nhấn mạnh khi câu gốc JP có tín hiệu khẩu khí tương ứng."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 4,
+      "jp_sentence": "縁側に腰かけ、庭石のようにじっとしている蜘蛛の魔女の背中の鋭い大棘を使ってモクタンがせっせとクルミの殼を割るのを眺める。",
+      "locked_vietnamese": "Ngồi trên hiên nhà, tôi ngắm Mokutan chăm chỉ đập vỏ quả óc chó bằng chiếc gai lớn sắc nhọn trên lưng Tri Chu Phù Thủy đang nằm im như một tảng đá trong vườn.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa cụm phương tiện 'bằng chiếc gai lớn sắc nhọn...' ra sau hành động đập vỏ để tránh kẹp định ngữ dài; đã đọc xuôi VI rõ chủ thể Mokutan và bổ nghĩa cho Tri Chu Phù Thủy."
+    },
+    {
+      "jp_start_line": 96,
+      "jp_sentence": "それからしばらく俺たちは世界一デカい昆虫の話をしたのだが、話の流れで「世界一大きな蜘蛛の抜け殻」をギネス登録した蜘蛛の魔女が、自分の抜け殻をチャリティオークションにかけ、売上の800万円を発展途上国の医療団体に寄付していたと知った。",
+      "locked_vietnamese": "Sau đó, chúng tôi trò chuyện thêm một lúc về loài côn trùng lớn nhất thế giới. Theo mạch câu chuyện, tôi biết được Tri Chu Phù Thủy từng đăng ký kỷ lục Guinness cho \"xác lột nhện lớn nhất thế giới\", rồi mang xác lột của mình đi đấu giá từ thiện và quyên góp 8 triệu yên tiền bán được cho một tổ chức y tế ở các nước đang phát triển.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách đôi tại ranh giới chuyển ý giữa cuộc trò chuyện và tiết lộ chuyện quyên góp để câu thoáng, giữ nguyên chuỗi hành động; đã đọc xuôi VI rõ chủ thể và mốc quan hệ."
+    },
+    {
+      "jp_start_line": 222,
+      "jp_sentence": "俺が魔王グレムリンをリバースエンジニアリングして作った無詠唱機構を、世界中の技術者がよってたかって更にリバースエンジニアリングする、という事態が起きるのは想像に難くない。",
+      "locked_vietnamese": "Không khó để tưởng tượng ra tình huống các kỹ sư khắp thế giới xúm vào tiếp tục áp dụng kỹ thuật đảo ngược lên cơ cấu vô niệm mà tôi đã tạo ra từ việc đảo ngược Gremlin Ma Vương.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Đưa nhận định 'Không khó để tưởng tượng' lên đầu câu và giữ đúng thuật ngữ 'kỹ thuật đảo ngược', 'cơ cấu vô niệm'; đã đọc xuôi VI rõ tầng tác động lồng nhau."
+    },
+    {
+      "jp_start_line": 244,
+      "jp_sentence": "だから俺が己の臆病な自尊心と尊大な羞恥心を満足させるために無詠唱機構杖をオークションにかけ売り払ったところで、最悪の事態にはならない。むしろ次善、ベターな状況を作り出せるとすら言える。",
+      "locked_vietnamese": "Vì thế, kể cả tôi có mang cây trượng gắn cơ cấu vô niệm đi đấu giá rồi bán đi để thỏa mãn lòng tự tôn nhút nhát cùng nỗi hổ thẹn ngạo mạn của bản thân, chuyện đó cũng không dẫn đến tình huống tồi tệ nhất. Ngược lại, thậm chí có thể nói tôi còn tạo ra được một phương án khả dĩ, một tình thế tốt hơn.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Giữ nguyên cặp đối lập văn học đặc trưng của Sơn Nguyệt Ký và tránh cụm cấm 'khôn cùng'; đã đọc xuôi VI rõ chủ thể và quan hệ nhượng bộ - đối lập."
+    }
+  ]
+}

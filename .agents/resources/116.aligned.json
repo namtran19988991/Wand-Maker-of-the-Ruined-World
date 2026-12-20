@@ -1,0 +1,458 @@
+{
+  "chapter": "116",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "116　オークション",
+      "vi_text": "# Chương 116: Phiên đấu giá"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "オークション用に作った杖「金科玉杖きんかぎょくじょう」は、オークション開催一ヵ月前に納品した。ヒヨリが青の魔女名義でつけた保証書付きだ。\n\n0933の杖はけっこう頻繁に偽物が出回る。ピカソやゴッホの絵画のようなもので、俺のクセを真似て作られた杖が本物と間違われ、数億円で落札されてしまった事例もある。鑑定書や保証書は欠かせない。\n\n俺の杖は高性能だし、高性能じゃない最初期に作った杖であっても、古美術的な価値がある。飾って良し、使って良しの高級品なのだ。\n\nしかも俺の杖の代表格であるキュアノスは、80年間現役だった。80年前の高級車をずーっと現代まで乗り回しているようなもので、それもまた0933製品の名声を高めるのに一役買っている。",
+      "vi_text": "Cây trượng chế tác riêng cho phiên đấu giá, \"Kim Khoa Ngọc Trượng\", đã được bàn giao trước ngày khai mạc một tháng. Đi kèm với nó là giấy bảo đảm do Hiyori cấp dưới danh nghĩa Lam Phù Thủy.\n\nTrượng của 0933 bị làm giả trôi nổi trên thị trường khá thường xuyên. Giống như tranh của Picasso hay Van Gogh vậy, từng có trường hợp một cây trượng làm nhái theo phong cách đặc trưng của tôi bị nhầm là hàng thật rồi được đấu giá thành công với mức vài trăm triệu yên. Giấy giám định hay giấy bảo đảm là thứ không thể thiếu.\n\nTrượng của tôi có hiệu năng cao, mà kể cả những cây trượng làm từ thời kỳ đầu chưa có hiệu năng cao đi nữa thì vẫn mang giá trị đồ cổ mỹ thuật. Đúng là mặt hàng cao cấp trưng bày cũng đẹp mà đem dùng cũng tốt.\n\nHơn nữa, Kyanos, cây trượng tiêu biểu của tôi, đã phục vụ liên tục trong 80 năm. Chuyện đó giống hệt như lái một chiếc xe hạng sang từ 80 năm trước chạy suốt đến tận thời hiện đại, và điều ấy cũng góp một phần nâng cao danh tiếng cho các sản phẩm của 0933."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "80年間故障の一つも起こさない杖が他にあるか？　陳腐化せず現役でいる杖があるか？\n\nいや、無い。\n\n80年間故障しないクオリティに仕上げた俺がまずすごいし、ずっと壊さず大切に使ってきてくれたヒヨリも同じぐらいすごい。\n\n高性能、頑丈、歴史的価値アリ。\n\n0933ブランドの杖はただ高いだけではないのだ。",
+      "vi_text": "Có cây trượng nào khác suốt 80 năm không hỏng hóc dù chỉ một lần không? Có cây trượng nào không hề lỗi thời mà vẫn còn đang được sử dụng không?\n\nKhông, làm gì có.\n\nTrước hết, tôi rất giỏi khi chế tạo đạt chất lượng dùng 80 năm không hỏng hóc, còn Hiyori, người đã luôn trân trọng sử dụng suốt ngần ấy thời gian mà không làm hư hỏng, cũng giỏi không kém.\n\nHiệu năng cao, bền chắc, lại có giá trị lịch sử.\n\nTrượng mang thương hiệu 0933 không phải chỉ đắt giá suông đâu."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "特に金科玉杖きんかぎょくじょうは公式初お披露目の無詠唱機構までついている。オークション主催者は俺が提示した最低落札価格１億円を、50億円にまで引き上げると通達してきた。前時代の旧円に直すと100億円に相当する。\n\nいや、俺より遥かに金勘定に長けたオークショニアの判断なんだから信頼した方がいいんだけど。高すぎやしません？　落札者いなかったら泣くぞ。\n\n俺は売れ残りを案じて渋ったが、オークション側は時間調整のためだと押し切ってきた。\n\n俺の金科玉杖きんかぎょくじょうは、本来のオークションスケジュールに横入りして捻じ込む形で飛び入りした。\n\n１億からチマチマ競りをしていたのでは、時間が無駄にかかる。オークション主催者や参加者にも時間の都合というものがあるのだ。イベント終了時刻が後ろにズレ込み過ぎるのは良くない。",
+      "vi_text": "Đặc biệt, Kim Khoa Ngọc Trượng còn được tích hợp cả cơ cấu vô niệm, thứ lần đầu tiên được chính thức ra mắt công chúng. Ban tổ chức đấu giá đã thông báo sẽ nâng mức giá chốt tối thiểu 100 triệu yên mà tôi đưa ra lên tận 5 tỷ yên. Quy đổi sang đồng yên cũ của thời đại trước thì tương đương 10 tỷ yên.\n\nÀ thì, đó là phán đoán của nhà điều hành đấu giá sành sỏi chuyện tính toán tiền bạc hơn tôi gấp bội, nên tin tưởng họ vẫn hơn. Nhưng thế có cao quá không vậy? Nếu không có người mua là tôi khóc mất.\n\nTôi sợ rằng sẽ không bán được nên còn chần chừ, nhưng phía ban tổ chức đấu giá vẫn kiên quyết giữ nguyên với lý do để điều chỉnh thời gian.\n\nKim Khoa Ngọc Trượng của tôi được bổ sung đột xuất, chen ngang vào lịch trình đấu giá ban đầu.\n\nNếu bắt đầu trả giá từng chút một từ mức 100 triệu yên thì sẽ tốn thời gian vô ích. Cả ban tổ chức lẫn người tham gia đấu giá đều có quỹ thời gian riêng của mình. Để giờ kết thúc sự kiện bị lùi lại quá muộn là điều không nên."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "万が一にも売れ残ったら主催者が買い上げると約束してくれたので、あちらさんの事情も鑑みて、最終的には最低落札価格50億円で納得させられた。\n\n思い返せば、最低落札価格１円でやっていたネットオークション時代の感覚を引きずっていた俺が間違っているのかも知れない。\n\n今回のオークションに参加するのは世界中から集まってきた大富豪たちだ。庶民とは金銭感覚が違う。50億でも落札者ゼロという事はないのだろう。ないと信じたい。\n\nさて。\n\nオークション当日の早朝、俺はオークション会場である港区の高峯たかみね文化会館の裏口から会場入りした。同行者はヒヨリと、興味本位でついてきたモクタンだ。モクタンはヒヨリと顔が同じなので、混乱を招かないよう仮面を被っている。",
+      "vi_text": "Ban tổ chức đã hứa rằng lỡ như không bán được thì họ sẽ đứng ra mua lại, nên xét tới hoàn cảnh của phía bên kia, cuối cùng tôi cũng đành chấp nhận mức giá chốt tối thiểu 5 tỷ yên.\n\nNghĩ lại thì có lẽ người sai là tôi, khi vẫn còn giữ nguyên cảm giác từ thời bán đấu giá trên mạng với mức giá chốt tối thiểu 1 yên.\n\nNhững người tham gia phiên đấu giá lần này là các tỷ phú quy tụ từ khắp nơi trên thế giới. Quan niệm về tiền bạc của họ khác hẳn dân thường. Dù là 5 tỷ yên thì chắc cũng không có chuyện không ai mua đâu. Tôi muốn tin là không.\n\nVà rồi.\n\nSáng sớm ngày diễn ra phiên đấu giá, tôi đi vào từ cửa sau của Nhà Văn Hóa Takamine ở Quận Minato, nơi tổ chức sự kiện. Người đi cùng tôi là Hiyori, cộng thêm Mokutan bám theo vì tò mò. Do Mokutan có gương mặt giống hệt Hiyori nên con bé đang đeo mặt nạ để tránh gây hỗn loạn."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "高峯文化会館の高峯は吸血の魔法使いの本名から取られていて、港区の有志や生前を知る魔女たちが彼を偲んで建てたものだ。\n\n社会的位置づけは前時代の日本武道館に近い。コンサートや魔法演舞、大作映画の封切上映など、毎月色々な大イベントが開催されている。\n\n高峯文化会館の最上階には前面マジックミラーで会場を見下ろせる貴賓室があり、今回のオークションで俺はそこから高みの見物をする手筈になっている。石油王やら牧場王を差し置いて俺たちが貴賓室を独占する事になったのは、それだけ金科玉杖きんかぎょくじょうのオークションの目玉商品としての価値が認められているからだ。\n\n貴賓室に到着し、木箱の梱包を解いて俺を外に出したヒヨリは、オークションのカタログブックを投げ渡してきた。\n\n「ほら。これは大利が持っておけ」",
+      "vi_text": "Cái tên Takamine của Nhà Văn Hóa Takamine được lấy từ tên thật của Hấp Huyết Pháp Sư. Công trình này do những người có tâm huyết ở Quận Minato cùng các phù thủy quen biết ông lúc sinh thời xây dựng để tưởng nhớ ông.\n\nVị thế xã hội của nơi này gần giống với Nippon Budokan ở thời đại trước. Hàng tháng tại đây đều diễn ra đủ loại sự kiện lớn như hòa nhạc, biểu diễn múa ma pháp hay công chiếu các bộ phim bom tấn. (Note: https://vi.wikipedia.org/wiki/Nippon_Budokan)\n\nTrên tầng cao nhất của Nhà Văn Hóa Takamine có một phòng VIP lắp kính một chiều ở mặt trước để nhìn xuống hội trường, và theo sắp xếp cho phiên đấu giá lần này, tôi sẽ ngồi trên đó thong thả theo dõi buổi đấu giá. Sở dĩ chúng tôi được độc chiếm phòng VIP, vượt mặt cả mấy ông vua dầu mỏ hay vua trang trại, là vì giá trị của Kim Khoa Ngọc Trượng, món hàng tâm điểm của phiên đấu giá, rất được công nhận.\n\nKhi tới phòng VIP, Hiyori tháo lớp đóng gói của chiếc thùng gỗ để đưa tôi ra ngoài, rồi ném cuốn danh mục đấu giá sang cho tôi. (Note: chỗ này hơi khó hiểu, hình như Oori để che dấu danh tính nên ở trong thùng gỗ rồi Hiyori mang theo hay sao ấy)\n\n\"Đây. Cuốn này Oori giữ lấy đi.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "「おー。ヒヨリはもう読んだ？」\n\n「大体な」\n\n言いながら、ヒヨリは壁にかけられた絵画の裏を調べたり、ソファを持ち上げ下を見たり、カーペットを足裏で叩いて音を確かめたり、安全確認に余念がない。\n\nモクタンは部屋に備え付けの冷蔵庫に顔を突っ込み、楽しそうにワインボトルや高級そうなケーキ、新鮮な果物をポイポイ外に出している。旅館の部屋の備品をチェックする小学生みたいだ。かわいい。\n\n「ミッ！　これ知ってる、ローストビーフ。これ蜘蛛さん好き。お土産する」",
+      "vi_text": "\"Ồ. Hiyori đọc rồi à?\"\n\n\"Sơ qua rồi.\"\n\nVừa nói, Hiyori vừa kiểm tra mặt sau bức tranh treo trên tường, nhấc ghế sofa lên ngó xuống gầm, rồi dùng lòng bàn chân gõ lên thảm để nghe thử âm thanh, kiểm tra an toàn một cách cẩn thận.\n\nMokutan thì thò đầu vào chiếc tủ lạnh có sẵn trong phòng, thích thú lôi từng thứ từ chai rượu vang, bánh ngọt trông khá cao cấp cho đến trái cây tươi đặt ra bên ngoài. Trông giống hệt học sinh tiểu học đang kiểm tra đồ đạc có sẵn trong phòng lữ quán vậy. Đáng yêu thật.\n\n\"Mi! Cái này em biết nè, thịt bò nướng. Nhện-san thích món này. Đem về làm quà.\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "「マジで？　そんなのまで入ってんの？　食べるかどうかも分からんのに」\n\n俺がモクタンと一緒に金がかかりまくっている貴賓室の備品を堪能しているうちに、ちらほらと会場に人が入ってくる。ほとんど全員、スーツかドレス姿だ。\n\nふむ。人間ばっかりだな？　超越者はオークションに興味無いのか。いや人間と見分けがつかないタイプの超越者が来てるかも知れないけど。\n\n「竜の魔女とか来そうだと思ったんだけどなぁ」\n\n「ん？　いや、来てるだろう」",
+      "vi_text": "\"Thật á? Có để sẵn cả món đó luôn hả? Trong khi còn chưa biết khách có ăn hay không mà.\"\n\nTrong lúc tôi cùng Mokutan tận hưởng đống đồ dùng cực kỳ đắt đỏ của căn phòng VIP, lác đác đã có người bước vào hội trường. Hầu như tất cả đều mặc âu phục hoặc váy dạ hội.\n\nHừm. Toàn là con người thôi nhỉ? Người siêu việt không có hứng thú với đấu giá sao. Không, cũng có thể những người siêu việt có ngoại hình giống với con người đã tới rồi.\n\n\"Anh cứ tưởng Long Phù Thủy kiểu gì cũng sẽ tới.\"\n\n\"Hửm? Không, cô ta đến rồi mà.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "「え。どこに」\n\n「最前列。ジェミー……カラフルな髪の子の隣だ」\n\nマジックミラーの前に立ち、会場を見下ろすヒヨリの指先を目で追うと、確かに最前列に極彩色の髪の人がいた。結構なご年配の女性で、その隣に赤毛の女がふんぞり返って座っている。\n\nだらしねぇスタイルの30代ぐらいの女性で、服は上下スウェットなのに、ギンギラギンの首飾りや指輪をゴッテゴテにつけ煌びやかに全身を輝かせている。従業員を横柄に呼びつけ、何か言い、隣のカラフルな髪の老婆に口を塞がれていた。\n\n醸しだす雰囲気がすっげー竜の魔女っぽい。でも人間だ。はて？",
+      "vi_text": "\"Ủa. Ở đâu cơ?\"\n\n\"Hàng ghế đầu. Ngay cạnh Jemmy... con bé có mái tóc nhiều màu ấy.\"\n\nHiyori đang đứng trước tấm kính một chiều chỉ xuống hội trường. Tôi dõi mắt theo đầu ngón tay em ấy thì quả nhiên thấy ở hàng ghế đầu có một người mang mái tóc rực rỡ đủ màu. Đó là một phụ nữ đã khá lớn tuổi, và ngồi ưỡn người đầy trịch thượng ngay bên cạnh bà là một người phụ nữ tóc đỏ.\n\nNgười phụ nữ tóc đỏ khoảng ngoài 30 tuổi, dáng vẻ luộm thuộm, quần áo trên người chỉ là bộ đồ nỉ mặc ở nhà, vậy mà trên người lại đeo đầy vòng cổ và nhẫn lấp lánh khiến toàn thân phát sáng rực rỡ. Cô ta hống hách gọi nhân viên lại nói gì đó, rồi bị bà cụ tóc nhiều màu ngồi cạnh bịt miệng lại.\n\nBầu không khí toát ra từ người đó cực kỳ giống Long Phù Thủy. Nhưng đây là con người mà. Lạ nhỉ?"
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「アレか。なんで人間なんだアイツ」\n\n「ドラゴンの図体では入口を通れないからだろう。知らなかったのか？　竜の魔女はアレが素だ。種族的には変身者シェイプシフターだったかな。いつもドラゴンに変身しているだけで、本来はあの姿なんだよ」\n\n「あー……なんか記憶の片隅にあるような無いような」\n\n確かに昔あの女に誘拐された時、人間に変身したりドラゴンに変身したりしていた気がする。竜の魔女って名前のクセに竜じゃなかったのか。いや青の魔女も別に肌の色が青かったりとかしないけど。\n\n当時の副官の財前さんはお亡くなりになってるだろうし、あのカラフル婆ちゃんが今の副官なんすかね。手綱がとれているのかちょっと心配になる。",
+      "vi_text": "\"Người kia hả. Sao cô ta lại là con người thế?\"\n\n\"Chắc tại thân hình rồng không chui lọt qua lối vào được. Anh không biết à? Đó mới là dáng vẻ gốc của Long Phù Thủy. Về chủng tộc thì hình như là người biến hình. Bình thường cô ta luôn biến thành rồng, nhưng thực chất kia mới là hình dạng thật đấy.\"\n\n\"À... Hình như có chút ký ức, hoặc không.\"\n\nĐúng là hồi xưa lúc bị người đàn bà đó bắt cóc, tôi có cảm giác cô ta lúc thì biến thành người, lúc lại biến thành rồng. Mang danh Long Phù Thủy mà hóa ra không phải rồng sao. Mà nghĩ lại thì Lam Phù Thủy cũng đâu có làn da màu xanh lam hay gì đâu.\n\nZaizen-san, phụ tá thời đó, có lẽ đã qua đời rồi, không biết bà cụ tóc nhiều màu kia có phải là phụ tá hiện tại không nhỉ. Tôi hơi lo không biết bà ấy có quản được cô ta không."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「なあヒヨリ」\n\n「大利の不安は分かる。ジェミーがついているし、白昼堂々強奪はしないと思うが。圧をかけておくか？」\n\n「頼むわ」\n\nヒヨリがマジックミラー越しにキュアノスを竜の魔女に向けると、途端に竜の魔女は椅子からひっくり返った。\n\n泡を食って床を這い、老婆の足元に隠れ、こっちを見上げて何やらギャンギャン文句を言っている。ヒヨリは鼻で笑い、肩をすくめた。",
+      "vi_text": "\"Này Hiyori.\"\n\n\"Em hiểu nỗi lo của Oori. Có Jemmy đi kèm rồi, em nghĩ cô ta sẽ không ngang nhiên cướp đồ giữa ban ngày đâu. Hay để em gây áp lực trước một chút nhé?\"\n\n\"Nhờ em đấy.\"\n\nHiyori vừa chĩa Kyanos về phía Long Phù Thủy qua tấm kính một chiều, ngay lập tức Long Phù Thủy ngã bật ngửa khỏi ghế.\n\nCô ta hoảng hồn bò dưới sàn, nấp vào chân bà cụ rồi ngước lên phía này gào ầm ĩ phàn nàn điều gì đó. Hiyori khẽ hừ mũi cười rồi nhún vai."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「ビビらせんじゃねーの！　賠償なの！　だとさ」\n\n「この距離で声聞こえんの？　読唇術？」\n\n「いや。竜の魔女の言う事なんて大体分かる。最近は当たり屋でセコく財宝を巻き上げているからな。『賠償なの！』は奴の最近お気に入りの口癖だ」\n\n「最悪過ぎる。なんも進歩してねーなアイツ」\n\n昔から知ってる人がこの世を去り、色々俺が知っている世界が変わっている中で、竜の魔女の無進歩ぶりは一周回って安心感すらある。",
+      "vi_text": "\"Cô ta bảo 'Đừng có dọa người ta! Phải bồi thường đấy!' kìa.\"\n\n\"Ở khoảng cách này mà em vẫn nghe được à? Hay là đọc khẩu hình?\"\n\n\"Không. Mấy lời Long Phù Thủy nói thì em đoán được đại khái. Dạo này cô ta toàn giở trò ăn vạ rẻ tiền để moi kho báu mà. 'Phải bồi thường đấy!' là câu cửa miệng ưa thích gần đây của cô ta.\"\n\n\"Tệ thế. Cô ta không tiến bộ lên được chút nào cả.\"\n\nGiữa lúc những người tôi quen biết từ xưa đã qua đời và thế giới tôi từng biết đã thay đổi rất nhiều, việc Long Phù Thủy mãi không tiến bộ ngược lại còn mang đến cả cảm giác an tâm."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "カストカゲがよぉ。お前強いはずなのに、なんでそんな小物なんだ。\n\n会場を見下ろしているうちに、だんだん席が埋まってくる。\n\n広い文化会館の大ホールには椅子が整然と並べられ、そこに名だたる大富豪たちが腰を下ろしていく。\n\n恐ろしい事に、奴らは近くの参加者たちと飲み物を片手に談笑しまくっていた。\n\n誰とも話さず、一人で黙っている奴なんて一人もいない。まさか全員が友達同士なんて事もあるまいに、どいつもこいつも笑顔を張りつけしゃべくり合っている。いわゆる「社交」というヤツだ。",
+      "vi_text": "Cái con thằn lằn rách này. Rõ ràng cô mạnh lắm mà, sao lại tầm thường vậy.\n\nTrong lúc tôi đứng nhìn xuống hội trường, các hàng ghế dần được lấp kín.\n\nTrong đại sảnh rộng lớn của nhà văn hóa, những dãy ghế được xếp ngay ngắn, và các tỷ phú lừng danh lần lượt ngồi xuống đó.\n\nĐáng sợ ở chỗ, bọn họ một tay cầm đồ uống, cười nói rôm rả không ngừng với những người tham gia ngồi gần đó.\n\nKhông có người nào ngồi im lặng một mình mà không bắt chuyện với ai. Làm gì có chuyện tất cả đều là bạn bè của nhau, thế mà ai cũng cười rồi trò truyện với nhau. Đó chính là thứ người ta vẫn gọi là \"xã giao\"."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "こえ～。なんだあの地獄？　貴賓室にいてよかった。客席に下りたら命がいくつあっても足りないぞ。\n\n怖い物見たさで人間観察をしていると、やがて会場は埋まり切り、ほどなくしてオークションが始まった。壇上に立った主催者の軽い挨拶の後、すぐに最初の品物がカートに乗せられ運ばれてきて、落札競争が始まる。\n\n手元のカタログによれば、最初の品は21世紀を代表する詩人ウォルト・マイヤーズによる初の魔法語詩集「Shooting Star Stair」第一刷原本だ。\n\nウォルト・マイヤーズは魔法言語学者であり、歴史家であり、詩人でもあった。\n\n彼はグレムリン災害以降の歴史的事件や偉人、文化風俗の変化などについて、魔法語を使い情緒豊かに謳い上げた。",
+      "vi_text": "Sợ thật~. Cái địa ngục gì dưới kia thế? May mà mình được ở trên phòng VIP. Chứ xuống dưới hàng ghế khách mời kia thì có bao nhiêu mạng cũng không đủ mất.\n\nTrong lúc tôi vừa sợ vừa tò mò đứng quan sát mọi người, hội trường dần lấp kín hết chỗ, và không lâu sau phiên đấu giá chính thức bắt đầu. Sau đôi lời chào hỏi ngắn gọn của người đại diện ban tổ chức đứng trên bục, ngay lập tức món hàng đầu tiên được đặt trên xe đẩy đưa ra, mở màn cho cuộc đua trả giá.\n\nTheo cuốn danh mục trên tay tôi, món hàng đầu tiên là bản gốc in lần đầu của \"Shooting Star Stair\", tập thơ ma pháp ngữ đầu tay do Walt Myers, nhà thơ tiêu biểu của thế kỷ 21 sáng tác.\n\nWalt Myers vừa là một nhà ngôn ngữ học ma pháp, một nhà sử học, đồng thời cũng là một nhà thơ.\n\nÔng đã dùng ma pháp ngữ viết nên những vần thơ giàu cảm xúc về các sự kiện lịch sử, vĩ nhân cùng sự biến chuyển của văn hóa và phong tục kể từ sau Thảm họa Gremlin."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "演劇や映画への影響も大きく、万国共通語として魔法語が採用されたのにもウォルト・マイヤーズの功績が大きい。ヒヨリが持っている超越者証明書には日本語の他に魔法語でツラツラ書かれているが、それもこの詩人の影響があると言える。\n\n俺が死んでいる間に生まれ消えていった、多くの偉人のうちの一人だ。\n\n1000万円で始まった競り値は段々つり上がっていき、すぐに5000万円を超えた。\n\nむむむ。最低落札価格の五倍ぐらいはすぐ行くのか。\n\nもちろん、物にはよるんだろうけど、50億が最低落札価格の金科玉杖きんかぎょくじょうは単純に考えて250億まではいく計算になるな。小国の国家予算並だ。",
+      "vi_text": "Tầm ảnh hưởng của ông đối với sân khấu kịch và điện ảnh cũng rất lớn, và việc ma pháp ngữ được chọn làm ngôn ngữ chung của toàn thế giới cũng có đóng góp to lớn của Walt Myers. Trên tờ giấy chứng nhận người siêu việt mà Hiyori mang theo, ngoài tiếng Nhật còn ghi một đoạn dài bằng ma pháp ngữ, và có thể nói điều đó cũng chịu ảnh hưởng từ nhà thơ này.\n\nÔng là một trong rất nhiều vĩ nhân đã sinh ra rồi mất đi trong khoảng thời gian tôi chết.\n\nMức giá đấu khởi đầu từ 10 triệu yên dần được đẩy lên cao, và nhanh chóng vượt qua mốc 50 triệu yên.\n\nHừm hừm. Có thể dễ dàng tăng lên gấp năm lần giá khởi điểm à?\n\nDĩ nhiên còn tùy vào từng món hàng nữa, nhưng tính đơn giản thì Kim Khoa Ngọc Trượng có giá chốt tối thiểu 5 tỷ yên sẽ lên được tới 25 tỷ yên. Ngang ngửa ngân sách quốc gia của một nước nhỏ rồi."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "まさか、杖一本に国が買えるぐらいの価値がついたりしてしまうのか……！？　それも夢じゃないな。\n\n富豪たちは本一冊にえげつない金を提示していき、オークション一品目「ウォルト・マイヤーズによる初の魔法語詩集『Shooting Star Stair』第一刷原本」は8150万円での落札となった。\n\n本一冊につく値段じゃねぇよ。飯屋でいうところのお通しでこの値がつくなら、大トリを飾る金科玉杖きんかぎょくじょうの値付けにも期待が高まる。\n\n続く出品も本で、「'35年刊行、無名叙事詩断篇集第一刷」。\n\n三品目の「竜の魔女の足の骨」は竜の魔女本人が金に糸目をつけず落札していた。",
+      "vi_text": "Chẳng lẽ một cây trượng lại được định giá đủ để mua đứt cả một quốc gia...!? Chuyện đó xem ra cũng có thể đấy chứ.\n\nCác đại gia liên tục đưa ra những con số khổng lồ cho một cuốn sách, và món hàng đầu tiên của phiên đấu giá, \"Bản gốc in lần đầu tập thơ ma pháp ngữ đầu tay 'Shooting Star Stair' của Walt Myers\", đã được chốt bán ở mức 81 triệu 500 nghìn yên.\n\nĐây đâu phải cái giá dành cho một cuốn sách chứ. Nói theo cách của nhà hàng, nếu món khai vị đã có mức giá này, tôi sẽ có thể kỳ vọng vào mức định giá của Kim Khoa Ngọc Trượng, món hàng chốt màn cuối cùng.\n\nMón đấu giá tiếp theo cũng là sách: \"Tuyển tập đoạn trích Sử thi Vô danh bản in lần đầu, xuất bản năm '35\".\n\nMón hàng thứ ba, \"Xương chân của Long Phù Thủy\", thì chính Long Phù Thủy đã vung tiền không tiếc tay để mua lại."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "出品されるのは大雑把に珍品の括りでまとめられていて、カタログには「未開封iPhone15保証書付」とか、「新旧日米貨幣完全コレクション」なんてモノもあって眺めているだけでけっこうおもしろい。\n\n「'24年東京魔女集会全署名謄本」はヒヨリがちょっと腰を上げるぐらい熱が入った落札合戦になった。逆に南極基地から発掘された前時代アイスクリームは大した値がつかなかった。\n\n俺には価値がイマイチよく分からない物も多い。\n\n虎魔物ドゥンのアルビノメス個体は俺目線だと異常な高値で落札されたように思えたし、魔造酒ネクタルはそもそも何なのか分からず、ヒヨリに教えてもらっている間に落札が終わった。魔力回復薬を依存性と回復力が消えるまで熟成させると、魔造酒ネクタルという独特の味わいの高級酒になるらしい。初知りだ。\n\nあれやこれやとオークションは続いていき、出品商品が折り返しに来たあたりで、ちょっとトイレに行きたくなった。",
+      "vi_text": "Các vật phẩm đem ra đấu giá nhìn chung được gom vào nhóm đồ hiếm lạ, trong danh mục còn có cả những thứ như \"iPhone 15 chưa khui hộp kèm phiếu bảo hành\" hay \"Bộ sưu tập hoàn chỉnh tiền tệ Nhật - Mỹ cũ và mới\", chỉ ngồi xem qua thôi cũng thấy khá thú vị.\n\n\"Bản sao đầy đủ chữ ký của Hội Đồng Phù Thủy Tokyo năm '24\" đã tạo nên một cuộc chiến trả giá sôi nổi đến mức Hiyori cũng nhổm người khỏi ghế. Ngược lại, món kem từ thời đại trước được khai quật ở trạm nghiên cứu Nam Cực thì không bán được giá cao cho lắm.\n\nCũng có nhiều món mà tôi không thật sự hiểu rõ giá trị của chúng.\n\nTheo con mắt của tôi, cá thể cái bạch tạng của ma vật hổ Dun có vẻ đã được chốt với mức giá cao bất thường. Còn rượu ủ ma pháp Nectar, ngay từ đầu tôi đã không biết là thứ gì, trong lúc nhờ Hiyori giải thích thì lượt đấu giá của nó đã kết thúc mất rồi. Nghe nói khi đem thuốc hồi phục ma lực ủ cho tới lúc mất hẳn tính gây nghiện và khả năng hồi phục, nó sẽ trở thành một loại rượu cao cấp mang hương vị độc đáo tên là rượu ủ ma pháp Nectar. Lần đầu tiên tôi mới biết chuyện này.\n\nPhiên đấu giá tiếp diễn qua hết món này đến món khác, và tới khoảng nửa chặng đường của danh sách vật phẩm thì tôi hơi buồn đi vệ sinh."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "俺の杖が出るまでにまだまだかかりそうだったので、いったんトイレに行こうと席を立つ。\n\nすると連動してヒヨリも立った。\n\n「あ、座っててくれ。ちょっとトイレ行くだけだから」\n\n「護衛しよう」\n\n「トイレに……！？」",
+      "vi_text": "Xem chừng còn lâu mới tới lượt cây trượng của tôi được đưa ra, nên tôi đứng dậy khỏi ghế tính đi vệ sinh một lát.\n\nThế là Hiyori cũng lập tức đứng dậy theo.\n\n\"À, em ngồi đó đi. Anh chỉ đi vệ sinh một lát thôi.\"\n\n\"Để em đi theo bảo vệ.\"\n\n\"Đi tới nhà vệ sinh á...!?\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "連れション文化は女子同士だけではなかったのか。\n\n大利くん、トイレについて行ってあげるね！　って話？\n\n嫌です。何歳だと思ってるんだ。\n\n「トイレぐらい一人で行くって。この会場に誘拐犯が襲撃かけてくるとでも思ってんのか？」\n\n「そこまでは思っていない。しかし用心に越した事はないだろう」",
+      "vi_text": "Hóa ra văn hóa rủ nhau đi vệ sinh chung không chỉ có ở đám con gái thôi à.\n\nÝ em ấy là: Oori-kun, để em đi vào nhà vệ sinh với anh nhé! Thế hả?\n\nXin từ chối. Em nghĩ anh bao nhiêu tuổi rồi? (Note: Đồng ý đi, từ chối cmm à?)\n\n\"Chỉ đi vệ sinh thôi thì anh tự đi một mình được mà. Em nghĩ có kẻ bắt cóc nào sẽ tấn công hội trường này à?\"\n\n\"Em không nghĩ tới mức đó. Nhưng cẩn thận vẫn hơn mà.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「彼女にトイレについてきてもらうの嫌すぎるんだけど。ヒヨリだってトイレに俺がついてきたら嫌だろ」\n\n「それは……まあ」\n\n渋るヒヨリを説得しようと言葉を探していると、部屋の端のクラシックな暖炉に体をぎゅうぎゅうに詰め込み丸くなっていたモクタンが這い出し元気よく言った。\n\n「トイレ行くならついてく！」\n\n「ペット同伴でトイレに……！？」",
+      "vi_text": "\"Anh không muốn bạn gái đi theo mình vào nhà vệ sinh chút nào. Hiyori cũng không thích anh đi theo khi em đi vệ sinh, đúng không?\"\n\n\"Chuyện đó thì... ừm.\" (Note: Thích bỏ mẹ ra, mấy con gà biết gì)\n\nTrong lúc tôi đang lựa lời thuyết phục Hiyori vẫn còn chần chừ, từ chiếc lò sưởi cổ điển ở góc phòng, Mokutan nãy giờ tự nhét chặt người cuộn tròn trong đó bỗng bò ra và hào hứng lên tiếng.\n\n\"Nếu đi vệ sinh thì em đi theo với!\"\n\n\"Dắt thú cưng đi vệ sinh cùng á...!?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "「トイレットペーパーの芯、集めてる。あと１個で10個なる。フヨウに自慢したい」\n\n目をキラキラさせるモクタンが小学生すぎてほっこりする。\n\n絶対集めたいだけで、集めてどうこうしようって考えてないだろ。モクタンは可愛いなあ！\n\n「よしよし。それなら一緒に行こうか。モクタン、お前は女子トイレに潜入だ。男子トイレに芯あったらやるからな」\n\n「ミミミ！」",
+      "vi_text": "\"Em đang gom lõi giấy vệ sinh. Thêm 1 cái nữa là thành 10 cái. Em muốn đem khoe với Fuyou.\" (Note: Vô tri vl :)))\n\nNhìn Mokutan với đôi mắt sáng lấp lánh y hệt học sinh tiểu học khiến tôi thấy thật ấm lòng.\n\nChắc chắn con bé chỉ thích sưu tầm cho vui thôi chứ không hề nghĩ xem thu thập xong sẽ làm gì với chúng. Mokutan đáng yêu quá!\n\n\"Được rồi, được rồi. Thế thì cùng đi nào. Mokutan, em đột nhập vào nhà vệ sinh nữ nhé. Bên nhà vệ sinh nam mà có lõi giấy thì anh lấy cho.\"\n\n\"Mimimi!\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "「いいだろ、ヒヨリ？」\n\n「…………。モクタン、大利をちゃんと守ってくれよ。それと、すぐ戻って来い。10分で戻らなかったら迎えに行く」\n\n心配性なヒヨリ母さんに見送られ、俺達は部屋を出て廊下に出撃した。\n\n廊下からでも会場のオークションのどよめきや歓声は聞こえてきて、なかなか雰囲気がある。誰にも会わないよう足早にトイレに向かい、出てくると、モクタンは嬉しそうにトイレットペーパーの芯を２つ持って女子トイレから出てきた。\n\n「オーリ、２つも見つけた。大収穫。2＋9。11個になった！」",
+      "vi_text": "\"Vậy được chứ, Hiyori?\"\n\n\"......Mokutan, nhớ bảo vệ Oori cẩn thận đấy. Còn nữa, phải quay về ngay. Nếu sau 10 phút mà chưa về là em đi đón đấy.\"\n\nĐược mẹ Hiyori hay lo tiễn chân, chúng tôi rời phòng rồi xuất kích ra hành lang.\n\nNgay từ ngoài hành lang cũng có thể nghe thấy tiếng xôn xao và reo hò từ phiên đấu giá dưới hội trường vọng lại, rất có không khí. Tôi rảo bước thật nhanh tới nhà vệ sinh để không chạm mặt ai, lúc quay ra thì thấy Mokutan cũng hớn hở cầm hai cái lõi giấy vệ sinh bước ra từ nhà vệ sinh nữ.\n\n\"Oori, em tìm được tận 2 cái luôn. Thu hoạch lớn rồi. 2 + 9. Thành 11 cái rồi!\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "「モクタンは足し算できて偉いなぁ！」\n\n「ミミミ。カワイーナだけど、エライゾ。私、ひっ算もできる」\n\n「マジで？　やるなあ」\n\n思ったよりも賢いモクタンの頭を撫でてやっていると、不意に視界の端に動く影が見えた。\n\n目をそちらに向けると、廊下の先のＴ字路を１匹の白いオコジョがチョロチョロと駆けていくのが見えた。",
+      "vi_text": "\"Mokutan biết làm phép cộng rồi, giỏi quá!\"\n\n\"Mimimi. Dù là Đáng Yêu Quá, nhưng cũng Giỏi Lắm đấy. Em còn biết đặt tính dọc nữa.\"\n\n\"Thật á? Khá đấy chứ.\"\n\nĐang xoa đầu Mokutan, con bé thông minh hơn tôi tưởng, thì bất chợt có một cái bóng chuyển động ở rìa tầm mắt tôi.\n\nHướng mắt nhìn về phía đó, tôi thấy một chú chồn tuyết trắng đang chạy lon ton qua ngã ba ở cuối hành lang."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "「あれ、教授？　教授～！」\n\n声をかけて手を振るが、返事が返ってこない。引き返してくる事もない。\n\nふむ？\n\n教授はオークションに参加しないという話だったのだが、気が変わったのだろうか。\n\nまあ教授も本を出品していたし、俺と同じで落札価格が気になって顔を出しに来たのかも知れない。",
+      "vi_text": "\"Ơ, Giáo sư? Giáo sư ơi~!\"\n\nTôi cất tiếng gọi và vẫy tay, nhưng không có tiếng đáp lại. Cũng không thấy quay lại.\n\nHừm?\n\nNghe bảo Giáo sư không tham gia phiên đấu giá lần này cơ mà, đổi ý rồi à.\n\nMà Giáo sư cũng có gửi sách tham gia đấu giá, nên biết đâu cũng giống tôi, vì tò mò mức giá chốt bán mà ghé qua xem thử."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "ちょっと話して行こうとモクタンを連れて廊下の先にいき、曲がり角から顔を出しオコジョの行先を見ると、そこは行き止まりになっていた。\n\nいや、厳密には行き止まりではない。「倉庫」のプレートがかけられた金属製の重厚な大扉がドンと廊下の突き当りにあり、「関係者以外立ち入り禁止」の立て看板が立っている。\n\nしかしオコジョの姿は無い。\n\nちょっと妙だ。\n\nこんなクソデカくて重そうな扉、オコジョの姿で開けて入るのは不可能だと思うのだが……",
+      "vi_text": "Tính nán lại trò chuyện đôi câu, tôi dẫn Mokutan đi tới cuối hành lang rồi ló mặt qua góc rẽ nhìn về hướng chú chồn tuyết vừa chạy tới, nhưng chỗ đó lại là đường cụt.\n\nKhông, nói chính xác thì đó không phải đường cụt. Ở ngay cuối hành lang sừng sững một cánh cửa lớn bằng kim loại dày nặng treo tấm biển \"Nhà kho\", phía trước còn dựng biển báo \"Không phận sự miễn vào\".\n\nThế nhưng không thấy bóng dáng chú chồn tuyết đâu cả.\n\nKỳ lạ nhỉ.\n\nMột cánh cửa vừa to vừa nặng thế này, tôi nghĩ ở hình dạng chồn tuyết thì không thể tự mở ra để đi vào được..."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "一体どこに消えたというのか？\n\n「教授ー？　おーい」\n\n廊下に敷かれたカーペットを捲ってみるが、下に隠れているわけでもない。\n\nモクタンと一緒に首を傾げていると、倉庫室の扉の向こうから声がした。\n\n一人の声ではない。話し声だ。",
+      "vi_text": "Rốt cuộc là biến đi đâu mất rồi?\n\n\"Giáo sư ơi? Này!\"\n\nTôi thử lật tấm thảm trải dọc hành lang lên xem, nhưng bên dưới cũng không có ai trốn cả.\n\nĐang lúc cùng Mokutan nghiêng đầu khó hiểu, chợt có tiếng người vang lên từ phía bên kia cánh cửa phòng kho.\n\nKhông phải tiếng của một người. Đó là tiếng trò chuyện."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "ま、まさか。まさか河童とオコジョの密会とか……！？\n\nいや普通にオークションの事務員と話してるとかかも知れんけど。\n\n「モクタン。しーっ」\n\n「ミミミ。しーっ」\n\nモクタンに静かにするよう合図して、扉に耳をくっつけ、中の会話に耳を澄ませる。",
+      "vi_text": "C-Chẳng lẽ. Chẳng lẽ là cuộc gặp gỡ bí mật giữa Kappa và Chồn Tuyết...!?\n\nÀ mà cũng có thể chỉ là đang nói chuyện bình thường với nhân viên văn phòng của ban tổ chức đấu giá thôi.\n\n\"Mokutan. Suỵt.\"\n\n\"Mimimi. Suỵt.\"\n\nRa hiệu cho Mokutan giữ im lặng xong, tôi áp tai vào cánh cửa, chăm chú lắng nghe cuộc trò chuyện bên trong."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "vi_paragraph_start_lines": [
+        261,
+        263,
+        265,
+        267,
+        269
+      ],
+      "jp_text": "すると、幼い少年の声に思える三つの声が聞こえてきた。\n\n「おせーよオデっち。誰にも見つからなかっただろうな？」\n\n「ご、ごめん。オデ、オデ、こんな長い廊下走るのはじめてで」\n\n「まあまあ。アッちゃんも警備員に見つかりそうだったじゃんか」\n\n「アッシの足を舐めてもらっちゃ困るね。アッシの足は速いんでね、見つかってもぶっちぎるぜ。そういうボッくんは何をチンタラやってんだよ。オークション終わっちまうぜ？」",
+      "vi_text": "Thế rồi, ba giọng nói nghe như của những cậu bé còn nhỏ tuổi vang lên.\n\n\"Chậm quá đấy Odecchi. Không bị ai phát hiện chứ?\"\n\n\"Xin, xin lỗi. Mình, mình mới chạy qua cái hành lang dài thế này lần đầu nên...\"\n\n\"Thôi nào, thôi nào. Acchan cũng suýt bị nhân viên bảo vệ bắt gặp đấy thôi.\"\n\n\"Đừng có xem thường đôi chân của mình nhé. Chân mình chạy nhanh mà, có bị bắt gặp cũng bỏ xa tít tắp luôn. Còn Bokkun làm gì mà lề mề thế. Phiên đấu giá sắp kết thúc rồi đấy?\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "vi_paragraph_start_lines": [
+        271,
+        273,
+        275,
+        277,
+        279
+      ],
+      "jp_text": "「ボクたちでも盗めそうなサイズのお宝を選別してるの。この体じゃあんまりデカいお宝盗んで持っていけないでしょ？」\n\n三つの少年の声はわいわい話しながら、倉庫の中でガサゴソ物音を立てている。\n\n俺は耳を扉にくっつけたまま、驚愕に目を見開いた。\n\n中にいるの、大日向教授じゃなさそうだぞ？\n\n会話から察するに、恐らく三匹のオコジョが中にいる。",
+      "vi_text": "\"Mình đang chọn lọc những món bảo vật có kích cỡ vừa sức để tụi mình trộm được. Với cơ thể này thì đâu thể trộm rồi tha theo mấy món bảo vật quá to được, đúng không?\"\n\nBa giọng cậu bé vừa xôn xao bàn tán vừa lục lọi sột soạt bên trong nhà kho.\n\nTôi vẫn áp nguyên tai vào cánh cửa, hai mắt mở to kinh ngạc.\n\nNgười ở bên trong xem chừng không phải Giáo sư Ohinata rồi đấy?\n\nĐoán từ cuộc trò chuyện vừa rồi, có lẽ bên trong đang có ba con chồn tuyết."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "vi_paragraph_start_lines": [
+        281,
+        283,
+        285,
+        287,
+        289
+      ],
+      "jp_text": "しかも、その三匹は命知らずにもお宝の窃盗を試みているようだ。\n\nオコジョ変身は何も教授の専売特許ではない。確かに有り得る話ではある。\n\nあるが、まさかこんな事が起きようとは。\n\nなんてこった。\n\nオークション会場の倉庫室に、三匹のオコジョ泥棒が入り込んでいる！！",
+      "vi_text": "Hơn nữa, có vẻ cả ba con còn to gan không sợ chết mà định ăn trộm bảo vật.\n\nBiến hình thành chồn tuyết đâu phải đặc quyền riêng của Giáo sư. Quả thật chuyện này hoàn toàn có thể xảy ra.\n\nCó thể thì có thể thật, nhưng không ngờ lại xảy ra chuyện như thế này.\n\nTrời đất ơi.\n\nNgay trong phòng kho của hội trường đấu giá lại có tới ba tên trộm chồn tuyết lẻn vào!!"
+    }
+  ]
+}

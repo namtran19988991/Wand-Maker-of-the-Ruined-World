@@ -1,0 +1,62 @@
+{
+  "chapter": 116,
+  "chapter_profile": {
+    "pov_and_tone": "Tự sự ngôi thứ nhất (tôi - Oori Kenshi) giọng đời thường pha tự trào hài hước, đan xen các đoạn thuyết minh khách quan về thị trường đấu giá, tiểu sử lịch sử/vật phẩm và hội thoại đa sắc thái (điềm tĩnh của Hiyori, hồn nhiên của Mokutan, lém lỉnh của ba cậu bé chồn tuyết).",
+    "entity_pronouns": [
+      "Jemmy (nay đã là bà cụ ngoài 80 tuổi có mái tóc nhiều màu): Kenshi không nhận ra nên dẫn truyện gọi là 'người phụ nữ khá lớn tuổi' / 'bà cụ có mái tóc nhiều màu', còn Hiyori vẫn quen gọi là 'Jemmy... con bé có mái tóc nhiều màu ấy'.",
+      "Ba chú chồn tuyết ăn trộm trong kho (giọng ba cậu bé ngang hàng đặt biệt danh theo đại từ tự xưng): Acchan (アッシ/アッちゃん - lém lỉnh, xưng 'tui'), Odecchi (オデ/オデっち - nhút nhát lắp bắp, xưng 'tớ'), Bokkun (ボク/ボッくん - điềm tĩnh, xưng 'tớ', gọi cả nhóm là 'tụi mình')."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chơi chữ tên riêng, tên tự phong nối tiền lệ và biệt danh theo đại từ tự xưng (expression-guide.md Mục 3.1)",
+        "sample_lines": [2, 292, 370],
+        "guardrail": "Dịch chơi chữ Hán-Việt 'Kim Khoa Ngọc Trượng' (bỏ ruby lặp), viết hoa đúng tên tự phong 'Đáng Yêu Quá' và 'Giỏi Lắm' của Mokutan theo tiền lệ Ch 92-115, giữ biệt danh Romaji Odecchi/Acchan/Bokkun kèm khẩu khí phân biệt rõ 3 giọng nói."
+      },
+      {
+        "focus": "Chuyển đổi sắc thái giữa đoạn thuyết minh lịch sử/vật phẩm trung tính và lời bình khẩu ngữ của Kenshi (expression-guide.md Mục 2.1, Mục 2.2)",
+        "sample_lines": [52, 174, 214],
+        "guardrail": "Giữ từ vựng phổ thông trung tính ở các đoạn giới thiệu Nhà Văn Hóa Takamine, nhà thơ Walt Myers và cơ chế ủ rượu Nectar; chỉ dùng khẩu khí cảm thán ở đúng câu bình luận riêng của Kenshi mà không chêm từ đệm 'lắm/chẳng/cứ' vào câu giải thích."
+      },
+      {
+        "focus": "Câu ghép nhiều tầng định ngữ sở hữu và mô tả trang phục đối lập (expression-guide.md Mục 1.2, Mục 1.3)",
+        "sample_lines": [4, 58, 104],
+        "guardrail": "Tách tầng định ngữ hoặc đóng dấu phẩy rõ ranh giới để vị ngữ không dính nhầm danh từ liền kề, đồng thời giữ nguyên nhịp ngắt của các câu ngắn có chủ ý."
+      },
+      {
+        "focus": "Phân biệt đại từ dẫn truyện cho Hiyori, Mokutan, Long Phù Thủy và nghĩa từ '彼女' theo ngữ cảnh (expression-guide.md Mục 3.1)",
+        "sample_lines": [98, 246, 252],
+        "guardrail": "Trong dẫn truyện dùng 'em ấy' cho Hiyori, 'con bé' cho Mokutan, 'cô ta' cho Long Phù Thủy; dịch '彼女' ở dòng 246 là 'bạn gái' và giữ đúng độ lệch nhận thức khi Hiyori gọi bà lão Jemmy là 'con bé'."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 58,
+      "jp_sentence": "高峯文化会館の最上階には前面マジックミラーで会場を見下ろせる貴賓室があり、今回のオークションで俺はそこから高みの見物をする手筈になっている。石油王やら牧場王を差し置いて俺たちが貴賓室を独占する事になったのは、それだけ金科玉杖きんかぎょくじょうのオークションの目玉商品としての価値が認められているからだ。",
+      "locked_vietnamese": "Trên tầng cao nhất của Nhà Văn Hóa Takamine có một phòng VIP lắp kính một chiều ở mặt trước để nhìn xuống hội trường, và theo sắp xếp cho phiên đấu giá lần này, tôi sẽ ngồi trên đó ung dung quan sát. Sở dĩ chúng tôi được độc chiếm phòng VIP, vượt mặt cả mấy ông vua dầu mỏ hay vua trang trại, là vì giá trị của Kim Khoa Ngọc Trượng trong vai trò món hàng tâm điểm của phiên đấu giá được công nhận cao đến nhường ấy.",
+      "reference": "expression-guide.md Mục 1.3",
+      "note": "Tách lớp định ngữ sở hữu chồng nhau của Kim Khoa Ngọc Trượng và chuyển tự nhiên quán ngữ '高みの見物' gắn với bối cảnh tầng cao nhất; đọc xuôi rõ chủ thể và chiều nhân quả."
+    },
+    {
+      "jp_start_line": 196,
+      "jp_sentence": "本一冊につく値段じゃねぇよ。飯屋でいうところのお通しでこの値がつくなら、大トリを飾る金科玉杖きんかぎょくじょうの値付けにも期待が高まる。",
+      "locked_vietnamese": "Đây đâu phải cái giá dành cho một cuốn sách chứ. Ví với quán ăn thì mới chỉ là món khai vị mà đã có mức giá này, nên tôi càng thêm kỳ vọng vào mức định giá của Kim Khoa Ngọc Trượng, món hàng chốt màn cuối cùng.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển đổi tự nhiên cặp ẩn dụ văn hóa Nhật 'お通し' (món khai vị ở quán ăn) đối lập với '大トリを飾る' (món hàng chốt màn cuối cùng); đọc xuôi mượt và giữ đúng khẩu khí bình phẩm của Kenshi."
+    },
+    {
+      "jp_start_line": 292,
+      "jp_sentence": "「ミミミ。カワイーナだけど、エライゾ。私、ひっ算もできる」",
+      "locked_vietnamese": "\"Mimimi. Tuy là Đáng Yêu Quá, nhưng cũng Giỏi Lắm đấy. Em còn biết đặt tính dọc nữa.\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Bảo toàn phép chơi chữ nối tiền lệ tên tự phong viết hoa của Mokutan ('Đáng Yêu Quá') và Sekitan ('Giỏi Lắm') cùng thuật ngữ toán tiểu học 'ひっ算' (đặt tính dọc); đọc xuôi hồn nhiên đúng giọng trẻ nhỏ."
+    },
+    {
+      "jp_start_line": 370,
+      "jp_sentence": "「アッシの足を舐めてもらっちゃ困るね。アッシの足は速いんでね、見つかってもぶっちぎるぜ。そういうボッくんは何をチンタラやってんだよ。オークション終わっちまうぜ？」",
+      "locked_vietnamese": "\"Đừng có xem thường đôi chân của tui nhé. Chân tui chạy nhanh mà, có bị bắt gặp cũng bỏ xa tít tắp luôn. Còn Bokkun làm gì mà lề mề thế. Phiên đấu giá sắp kết thúc rồi đấy?\"",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Định vị khẩu khí lém lỉnh của Acchan qua đại từ tự xưng 'tui' và giữ nguyên biệt danh Romaji 'Bokkun' để phân biệt 3 giọng nói qua cánh cửa; đọc xuôi tự nhiên, đúng nhịp thoại."
+    }
+  ]
+}

@@ -9,7 +9,7 @@
 | 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
-| 吸血の魔法使い (Kyuuketsu no Mahoutsukai) | Hấp Huyết Pháp Sư / Hấp Huyết | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
+| 吸血の魔法使い (Kyuuketsu no Mahoutsukai) / 高峯 | Hấp Huyết Pháp Sư / Hấp Huyết / Takamine | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
 | 継火の魔女 (Tsugibi no Majo) / 継火 / 卑猥の魔女 | Kế Hỏa Phù Thủy / Kế Hỏa / Phù Thủy Đồi Bại | Phù thủy cai quản quận Shinagawa, biến dị thành tiểu tiên lửa nhỏ cỡ lòng bàn tay; sáng tạo câu chú then chốt Jin Ga; tính cách hiểu chuyện, am hiểu sâu sắc hóa học. |
 | 八王子の魔女 (Hachioji no Majo) | Phù thủy xứ Hachioji | Cố phù thủy cai quản Hachioji, sở hữu xích phong ấn trói buộc; qua đời vì bệnh nấm trong đại dịch. |
 | 世田谷の魔女 (Setagaya no Majo) | Phù thủy xứ Setagaya | Phù thủy cai quản quận Setagaya, đào tẩu khi quái thú tấn công. |
@@ -96,3 +96,7 @@
 | 小林一心斎 | **Kobayashi Isshinsai** | Võ sư trưởng đời thứ ba phái Kobayashi Ittou-ryuu (40 tuổi), người giữ thanh ma kiếm đương đại; tử trận trên đảo Sado khi che chở con trai (Chương 113). |
 | 小林寛太 | **Kobayashi Kanta** | Người sáng lập phái Kobayashi Ittou-ryuu, cựu đội trưởng tự vệ Yaizu mang thể chất khiếm khuyết định hình ma lực; anh rể và cộng sự của Ma Kiếm Pháp Sư (Chương 113). |
 | 子兎ミミナガ | **Kousagi Miminaga** | Ma nhân tai thỏ mang dáng vẻ phụ nữ trẻ (thực tế hơn 80 tuổi), con gái Đại Lang Okyaku và Usagi Itsuwara, học trò Thợ săn Murakumo (Chương 113). |
+| ウォルト・マイヤーズ | **Walt Myers** | Nhà ngôn ngữ học ma pháp, sử gia và nhà thơ tiêu biểu của thế kỷ 21; tác giả tập thơ ma pháp ngữ đầu tay 'Shooting Star Stair', có đóng góp lớn đưa ma pháp ngữ thành ngôn ngữ chung toàn thế giới. |
+| アッちゃん / アッシ | **Acchan** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé lém lỉnh, tự xưng 'mình' và tự hào chạy rất nhanh. |
+| オデっち / オデ | **Odecchi** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé nhút nhát, hay lắp bắp. |
+| ボッくん / ボク | **Bokkun** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé điềm tĩnh, phụ trách chọn lọc bảo vật vừa kích cỡ cơ thể để lấy trộm. |

@@ -144,6 +144,7 @@
 | 部分変異 | **Biến dị bộ phận** | Lĩnh vực nghiên cứu ma pháp | Lĩnh vực nghiên cứu của Khoa Biến dị thuộc Đại Học Ma Pháp Tokyo, chỉ làm biến dị một bộ phận cơ thể (như tay, chân, cổ họng) thay vì toàn thân, được kỳ vọng ứng dụng vào rèn luyện địa mạch bộ phận (Chương 88, 112). |
 | 魔塵剣 | **Ma Phong Kiếm** | Kỹ thuật ma kiếm | Đòn kiếm ma pháp thế rút kiếm iai thấp của phái Kobayashi Ittou-ryuu tạo xoáy chém đen kịt, đủ sức chém nát năm viên đạn đá cùng lúc (Chương 113). |
 | 魔力成形不全体質 | **Thể chất khiếm khuyết định hình ma lực** | Thể chất đặc biệt | Thể chất bẩm sinh tuy có nhiều ma lực nhưng không thể định hình thành ma pháp; giúp miễn nhiễm hoàn toàn tác dụng phụ của ma kiếm nhưng vẫn nhận đủ phần cường hóa thể chất (Chương 113). |
+| グレムリン幾何学 | **Hình học Gremlin** | Học thuật / Ma pháp | Lĩnh vực nghiên cứu ứng dụng hình học vào Gremlin, là nền tảng giúp Yamagami Shouma chế tạo máy tính ma lực và mở đường để nhân loại tự tiến tới cơ cấu vô niệm. |
 
 ---
 
@@ -259,6 +260,9 @@
 | 治癒スクロール / 治癒魔法スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
 | クォデネンツ | **Quodenents** | Tạo tác (Artifact) | Tạo tác rơi xuống đất Nga trong đêm mưa sao băng chòm Shantak, là quốc cơ mật và nền tảng của Vương quốc Rus; tiếng bản địa mang nghĩa như 'ma kiếm' nhưng dáng giống thương hoặc trượng, lõi hình khối 24-cell (4 chiều), tạo vùng phòng vệ bán kính 10 km tiêu diệt ma vật/ma nhân bằng cái chết ma pháp; đang gặp sự bất thường (Ch 97). |
+| 還元機構 | **Cơ chế hoàn trả** | Cơ chế trượng phép | Một nhánh công nghệ tách từ cơ chế chống ma lực chảy ngược; khả năng cắt dòng chảy ngược thấp hơn cơ chế ngăn chặn nhưng hoàn trả lại một phần ma lực bị chảy ngược cho người dùng. |
+| 盗難防止呪い機構 / 呪い機構 | **Cơ chế nguyền rủa chống trộm / Cơ chế nguyền rủa** | Cơ chế trượng phép | Cơ chế nguyền rủa gắn vào trượng phép để chống trộm (từng xuất hiện ở Ch 76, 88), thực chất là dạng tùy chỉnh trang bị chuyên dụng nên không phù hợp với trượng mang đi đấu giá. |
+| 金科玉杖 (きんかぎょくじょう) | **Kim Khoa Ngọc Trượng** | Trượng phép | Trượng phép cao cấp do Oori Kenshi (0933) chế tác riêng cho phiên đấu giá quốc tế tại Tokyo, tích hợp cơ cấu vô niệm chính thức ra mắt lần đầu, giá chốt tối thiểu 5 tỷ yên kèm giấy bảo đảm của Lam Phù Thủy. |
 
 ---
 
@@ -338,6 +342,8 @@
 | イビルアイ | **Ma Nhãn** | Chủng loài ma vật | Chủng loài ma vật dạng nhãn cầu; Gazer-kun được cho là một phân loài chưa được ghi nhận của chủng này (Chương 105). |
 | フェニックス | **phượng hoàng** | Chủng loài ma vật | Loài ma vật điển hình có hình dáng khác nhau giữa con đực và con cái; dịch là phượng hoàng thay vì giữ nguyên Phoenix (Chương 105). |
 | 異形頭 | **Đầu Dị Hình** | Chủng tộc dị hình | Chủng loại người biến dị không có phần đầu từ cổ trở lên như Ma Kiếm Pháp Sư, thay vào đó là chuôi kiếm nhô ra từ mặt cắt cổ, vẫn hô hấp, nhìn, nghe và hút máu thịt qua ma kiếm (Chương 113). |
+| 変身者 (シェイプシフター) | **Shapeshifter** | Chủng tộc | Chủng tộc có khả năng biến hình; chủng tộc thật của Long Phù Thủy (hình dạng gốc là phụ nữ ngoài 30 tuổi nhưng thường biến thành rồng). |
+| 虎魔物ドゥン | **Ma vật hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
 
 ---
 
@@ -462,6 +468,7 @@
 | 三原山 | **núi Mihara** | Địa danh | Ngọn núi lửa nằm ở trung tâm đảo Oshima, nơi Tứ Đầu Long Tiamat ngủ đông trước khi thức tỉnh (Chương 104). |
 | 秩父山中 | **Vùng núi Chichibu** | Địa danh | Khu vực núi Chichibu nơi đặt cơ sở cách ly và dự kiến xây trang trại nuôi Gazer-kun cùng ma vật hồn ma (Chương 108, 109, 110) |
 | 秩父牧場 | **Trang trại Chichibu** | Địa danh | Cơ sở chăn nuôi và nghiên cứu ma vật ở vùng núi Chichibu nơi Mamono-kun chuyển đến nhận công tác. |
+| 高峯文化会館 | **Nhà Văn Hóa Takamine** | Công trình kiến trúc | Nhà văn hóa lớn tại Quận Minato đặt theo tên thật Takamine của Hấp Huyết Pháp Sư để tưởng nhớ ông; có vị thế tương đương Nippon Budokan thời trước, nơi tổ chức sự kiện lớn và phiên đấu giá quốc tế. |
 
 ---
 
@@ -531,6 +538,7 @@
 | 虎便タクシー | **taxi hổ** | Phương tiện di chuyển | Dịch vụ taxi chở khách bằng ma thú hổ tại Tokyo (Chương 104). |
 | 魔獣学 | **Ma thú học** | Học thuật | Ngành/bộ môn nghiên cứu ma thú, nhất quán từ Chương 104 và 105. |
 | 活動保護 | **chế độ bảo trợ hoạt động** | Chế độ | Chế độ trợ cấp dành cho người có Giấy chứng nhận người siêu việt. |
+| 魔造酒ネクタル | **Rượu ủ ma pháp Nectar** | Đồ uống / Vật phẩm | Loại rượu cao cấp mang hương vị độc đáo được tạo ra bằng cách ủ chín thuốc hồi phục ma lực cho tới khi mất hẳn tính gây nghiện và khả năng hồi phục. |
 
 ---
 
@@ -557,6 +565,7 @@
 | 河童 (Kappa) | **Kappa** | Yêu quái dân gian | Yêu quái sông nước trong dân gian Nhật Bản hiếm người thời hậu thảm họa còn biết tới và chưa xác nhận tồn tại thực tế; hình mẫu chiếc mũ trùm đầu tự chế của Mamono-kun (Chương 99, 100). |
 | 奥多摩水遊び / 水遊び | **buổi đi chơi sông ở Okutama / buổi đi chơi sông** | Sự kiện / Cụm từ lặp lại | Sự kiện đi chơi sông hằng năm ngày 15/8 giữa Oori Kenshi và Hiyori tại Okutama; thống nhất dịch 'chơi sông' (không dịch 'chơi nước') (Ch 88, 112, 114) |
 | お中元 | **quà giữa năm** | Văn hóa Nhật | Quà tặng hằng năm ngày 16/8 Nhân Ngư Phù Thủy mang tới Okutama; thống nhất dịch 'quà giữa năm' (không dịch 'quà biếu giữa năm') (Chương 114) |
+| Shooting Star Stair | **Shooting Star Stair** | Tác phẩm văn học | Tập thơ ma pháp ngữ đầu tay của nhà thơ Walt Myers; bản gốc in lần đầu được đấu giá thành công với giá 81 triệu 500 nghìn yên. |
 
 ---
 

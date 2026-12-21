@@ -51,18 +51,18 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
 > [!IMPORTANT]
 > **Nguyên tắc cốt lõi:** Phân biệt rõ lời kể khách quan/gián tiếp với thoại hay độc thoại bộc lộ cảm xúc; khớp đúng tầng từ vựng của nguyên tác tại từng vế.
 
-### 2.1. Điểm Nhìn và Giọng Tường Thuật Trung Tính
-- **Dấu hiệu nhận diện:** Lời kể gián tiếp (`〜だったというが`, `〜らしい`, `〜そうだ`), giải thích khách quan hoặc dẫn truyện ngôi thứ ba trung tính, kể cả khi nội dung có nhắc tới cảm xúc nhân vật.
-- **Lỗi bám máy:** Đẩy câu tường thuật khách quan sang giọng khẩu ngữ/cảm thán (chêm `lắm`, `...mất rồi`, `...đấy`, `vốn`, `cứ`), hoặc ngược lại ép cắt hết sắc thái thân mật (`thôi`, `đấy`, `nhỉ`) ở lời thoại và độc thoại ngôi thứ nhất có khẩu khí rõ trong JP.
-- **Cách xử lý:** Giữ từ ngữ và cấu trúc trần thuật trung tính cho lời kể khách quan/gián tiếp; chỉ dùng sắc thái cảm thán/khẩu ngữ đúng ở vị trí là thoại hoặc độc thoại có tín hiệu tương ứng trong gốc.
+### 2.1. Điểm Nhìn, Giọng Tường Thuật và Sắc Thái Tự Sự Ngôi Thứ Nhất
+- **Dấu hiệu nhận diện:** Lời kể gián tiếp (`〜だったというが`, `〜らしい`, `〜そうだ`), giải thích khách quan, dẫn truyện ngôi thứ ba trung tính; và vùng giao thoa: **tự sự ngôi thứ nhất mang sắc thái cảm xúc/hài hước** (có tiểu từ cuối câu JP như `だもんな`, `じゃん`, `ぜ`, `てしまう`, `ぞ`, `し`, `ヤツだ`).
+- **Lỗi bám máy:** Đẩy câu tường thuật khách quan sang giọng khẩu ngữ/cảm thán (chêm `lắm`, `...mất rồi`, `...đấy`, `vốn`, `cứ`); trong tự sự ngôi thứ nhất có cảm xúc lại **ánh xạ cơ học 1–1 tiểu từ cuối câu tiếng Nhật thành đuôi đệm thừa** (`...mất`, `...đến lạ`, `...cơ chứ`, `...hẳn ra rồi`, `...đấy`, `...đâu`, `...thôi`, `...kia ơi`); hoặc ngược lại ép cắt hết sắc thái làm câu tự sự hài hước/ấm áp bị phẳng khô.
+- **Cách xử lý:** Giữ từ ngữ và cấu trúc trần thuật trung tính cho lời kể khách quan/gián tiếp. Với **tự sự ngôi thứ nhất mang sắc thái cảm xúc hoặc hài hước**, thể hiện sắc thái qua **động từ, tính từ lõi và nhịp ngắt tự nhiên**, không ánh xạ cơ học 1–1 tiểu từ cuối câu tiếng Nhật thành đuôi đệm thừa. Chỉ giữ tiểu từ cuối câu (`nhỉ`, `đấy à?`, `quá!`, hoặc `mà` khi thực sự giải thích hiển nhiên) nếu nó là trọng tâm tạo nhịp hài hước/cảm thán tự nhiên; tránh giữ `...mà` thừa ở câu phỏng đoán/nhận định ngắn (`だもんな`).
 - **Ví dụ JP–VI:**
   - JP: `世界一周の旅と魔王討伐はドラマチックでダイナミックなものだったというが、東京でもそこそこの事件は起きた。`
   - VI: *“Nghe nói chuyến đi vòng quanh thế giới và cuộc tiêu diệt Ma Vương là những sự kiện đầy kịch tính và sôi động, nhưng ở Tokyo cũng xảy ra kha khá chuyện.”*
 
 ### 2.2. Định Vị Tầng Từ Vựng Hai Chiều Theo Ngữ Cảnh
-- **Dấu hiệu nhận diện:** Trần thuật/tự sự ngôi thứ nhất có giọng thoải mái, mô tả trạng thái/biến đổi (`〜くなる`, `露骨に`, `ペラペラ`), hoặc từ Hán-Nhật đời thường (`鈍器`) dễ bị dịch sang thuật ngữ chuyên ngành hẹp.
-- **Lỗi bám máy:** Lan truyền tiếng lóng, khẩu ngữ bỗ bã hoặc bổ ngữ gắt vào lời kể/giải thích (`dã man`, `vãi chưởng`, `kể tuốt`, `phết`, `... hẳn lên`, `im bặt`, `lộ rõ vẻ...`), dùng từ hơi cứng/cũ (`hẳn`, `hẳn là`) hay lạm dụng `chẳng`/`lắm` trong tự sự trung tính; hoặc bám từ điển dịch ra thuật ngữ khô cứng hiếm gặp (`"vật tày"`) trong phép ví von đời thường.
-- **Cách xử lý:** Mặc định dùng tiếng Việt phổ thông gãy gọn cho lời dẫn truyện, giải thích và tự sự trung tính (ưu tiên *"cực kỳ..."*, *"bộc lộ rõ..."*, *"hơn"*, *"chắc"*, *"có lẽ"*, *"không"* thay cho tiếng lóng, bổ ngữ gắt, *"hẳn/hẳn là"* hay *"chẳng/lắm"*); ưu tiên từ phổ thông tương đương cho phép ví von đời thường (`鈍器` → *"hung khí"*), nhưng giữ đúng thuật ngữ chuyên môn khi chi tiết đó có vai trò sự kiện/cơ chế thực sự.
+- **Dấu hiệu nhận diện:** Trần thuật/tự sự ngôi thứ nhất có giọng thoải mái, mô tả trạng thái/biến đổi (`〜くなる`, `露骨に`, `ペラペラ`), cảm xúc đời thường, hoặc từ Hán-Nhật đời thường (`鈍器`) dễ bị dịch sang thuật ngữ chuyên ngành hẹp.
+- **Lỗi bám máy:** Lan truyền tiếng lóng, khẩu ngữ bỗ bã, từ cảm xúc cường điệu hoặc bổ ngữ gắt vào lời kể/giải thích (`dã man`, `vãi chưởng`, `kể tuốt`, `phết`, `... hẳn lên`, `im bặt`, `lộ rõ vẻ...`, `khó chịu ra mặt`), dùng từ hơi cứng/cũ (`hẳn`, `hẳn là`) hay lạm dụng `chẳng`/`lắm` trong tự sự trung tính; hoặc bám từ điển dịch ra thuật ngữ khô cứng hiếm gặp (`"vật tày"`) trong phép ví von đời thường.
+- **Cách xử lý:** Giữ chặt tầng từ tiếng Việt phổ thông gãy gọn cho lời dẫn truyện, giải thích và trần thuật trạng thái/cảm xúc (ưu tiên *"cực kỳ..."*, *"bộc lộ sự..."*, *"hơn"*, *"chắc"*, *"có lẽ"*, *"không"*, *"tự hào"*, *"đáng sợ quá!"* thay cho tiếng lóng, bổ ngữ gắt, khẩu ngữ bỗ bã hay từ cảm xúc cường điệu); ưu tiên từ phổ thông tương đương cho phép ví von đời thường (`鈍器` → *"hung khí"*), nhưng giữ đúng thuật ngữ chuyên môn khi chi tiết đó có vai trò sự kiện/cơ chế thực sự.
 - **Ví dụ JP–VI:**
   - JP: `ゲイザーくんはマモノくんが傍にいないと露骨に不機嫌になり、行動が荒っぽくなる。`
   - VI: *“Chỉ cần Mamono-kun không ở bên cạnh, Gazer-kun sẽ bộc lộ rõ sự khó chịu và hành động thô bạo hơn.”*

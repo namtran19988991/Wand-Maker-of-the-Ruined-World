@@ -24,15 +24,7 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
   - JP: `社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。`
   - VI: *“Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
 
-### 1.2. Xử Lý Định Ngữ Nhánh Trái Dài và Vị Trí Cụm Bổ Nghĩa
-- **Dấu hiệu nhận diện:** Mệnh đề hoặc chuỗi định ngữ dài đứng trước danh từ, cụm sở hữu `của...` đứng xa danh từ trung tâm, hoặc đại từ đứng trước tên riêng trong cùng câu.
-- **Lỗi bám máy:** Nối trơn định ngữ dài thẳng vào vị ngữ chính (không có dấu phẩy đóng) khiến vị ngữ bị đọc nhầm sang danh từ cuối định ngữ; nhầm chủ ngữ trung tâm; kẹp cụm đồng vị/bổ nghĩa dài (trên 10–12 chữ) cắt ngang cặp động từ–bổ ngữ (vd `kiệu X, [...], lên vai`), hoặc đặt cụm bổ nghĩa đứng cuối dính nhầm sang danh từ liền kề; hoặc tách đôi câu cứng nhắc kiểu sách giáo khoa khi giữ 1 câu có cặp dấu phẩy đã mượt.
-- **Cách xử lý:** Xác định đúng danh từ trung tâm và đặt gần bổ nghĩa của nó; khi định ngữ dài kẹp giữa chủ ngữ và vị ngữ trong 1 câu, đóng rõ ranh giới bằng cặp dấu phẩy (không dùng gạch ngang `—`), chỉ tách thành 2 câu khi giữ 1 câu thật sự rối hoặc mơ hồ. Không kẹp cụm bổ nghĩa dài vào giữa cặp động từ–bổ ngữ (ưu tiên đóng gọn vị ngữ trước rồi nối bổ nghĩa phía sau hoặc tách câu), và kiểm tra cụm bổ nghĩa đứng cuối để tránh đọc nhầm đối tượng.
-- **Ví dụ JP–VI:**
-  - JP: `森に沈み魔物のテリトリーとなった廃村廃都を切り拓く開拓隊に関しても色々派閥がある。`
-  - VI: *“Trong các đội khai phá, lực lượng mở đường vào những ngôi làng và thành phố bỏ hoang đã bị rừng rậm bao phủ và trở thành lãnh địa của ma vật, cũng có nhiều phe phái khác nhau.”*
-
-### 1.3. Sắp Xếp Trật Tự Thông Tin, Chủ Thể và Chiều Nhân–Quả
+### 1.2. Sắp Xếp Trật Tự Thông Tin, Chủ Thể và Chiều Nhân–Quả
 - **Dấu hiệu nhận diện:** Câu giải thích/tường thuật dài có động từ nhận định treo tận cuối câu; vế mở đầu khuyết chủ ngữ nối sang chủ ngữ khác; vế nhượng bộ kẹp giữa làm mờ kết quả; hoặc câu đồng nhất/định nghĩa/nhấn mạnh dạng nặng đầu (`[Cụm định ngữ dài nhiều tầng] + は/が/こそが + [Khái niệm ngắn/đã nhắc] + だ`).
 - **Lỗi bám máy:** Treo chủ thể hoặc đảo ngược nhân–quả; giữ chủ ngữ quá dài trước vị ngữ định nghĩa ngắn (`chính [20+ từ] mới là [khái niệm ngắn]`); **hoặc ngược lại**, đảo động từ nhận định lên đầu ở câu tự sự ngắn vốn đã thuận nhịp khiến câu mất tự nhiên.
 - **Cách xử lý:** Giữ đúng chiều nhân–quả và nêu rõ chủ thể ở vế mở đầu khi chuyển chủ ngữ; ở **câu dài**, đưa nhận định chính lên sớm và ưu tiên đảo cấu trúc nặng đầu theo mạch **Cũ → Mới / Nặng cuối câu** (`[Khái niệm ngắn/cũ] (chính) là [Cụm định ngữ dài]`); không đảo câu ngắn vốn đã thuận nhịp.
@@ -42,7 +34,7 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
   - JP: `人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ。`
   - VI: *“Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy con người biết cử động còn đáng sợ hơn.”*
 
-### 1.4. Câu Ngắn Cụt Có Chủ Ý và Bù Khung Quy Chiếu Tối Thiểu
+### 1.3. Câu Ngắn Cụt Có Chủ Ý và Bù Khung Quy Chiếu Tối Thiểu
 - **Dấu hiệu nhận diện:** Câu phán xét/cảm xúc kết thúc ngắn dứt khoát (`～アホの極みである`, `～決まっている`), đối lập với câu trần thuật, giải thích hoặc hội thoại bị tỉnh lược chủ thể/khung quy chiếu kiểu Nhật.
 - **Lỗi bám máy:** Bôi câu phán xét ngắn thành câu sách vở; bám tỉnh lược Nhật làm câu trần thuật/giải thích bị cụt lơ lửng (`Tự hòa lẫn vào nhau, điều đó nghĩa là...`); hoặc gọt cụt cả tiểu từ cảm xúc tự nhiên của lời thoại.
 - **Cách xử lý:** Giữ gọn câu phán xét/cảm xúc có chủ ý; còn khi tỉnh lược Nhật khiến câu Việt cụt chủ thể hoặc thiếu điểm tựa, chủ động bù tối thiểu chủ ngữ, khung quy chiếu (`Việc chúng...`, `Anh ấy...`) hoặc động từ nhận thức đã hiển minh trong ngữ cảnh (không suy diễn thêm ý mới).

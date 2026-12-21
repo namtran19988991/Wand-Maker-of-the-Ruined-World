@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Pre-Flight Thinking Gate Validator - Novel Translator Guardrail
-Kiểm tra cơ học tính hợp lệ của file .preflight.json trước khi người dịch (novel-writer / Main Agent) được phép dịch:
+Kiểm tra cơ học tính hợp lệ của file .preflight.json trước khi Main Agent được phép dịch:
 - Tầng 1: Hồ sơ chương `chapter_profile` (`pov_and_tone`, `entity_pronouns`, `chapter_risks`)
   (hỗ trợ tương thích ngược cho file chương cũ dùng `active_guidelines`)
 - Tầng 2: Danh sách câu khóa tổng hợp `locked_sentences` (ngưỡng tối thiểu 2/3/3)
@@ -75,7 +75,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     """Kiểm tra file tiền kiểm hai tầng (chuẩn mới chapter_profile + tương thích ngược legacy)."""
     if not preflight_path.exists():
         print(f"❌ [ERROR] Không tìm thấy file tiền kiểm tư duy: {preflight_path}")
-        print("💡 Người dịch (novel-writer hoặc Main Agent khi fallback) bắt buộc phải tạo file .agents/resources/[số].preflight.json ở cuối Pha 1!")
+        print("💡 Main Agent bắt buộc phải tạo file .agents/resources/[số].preflight.json ở cuối Pha 1!")
         return False
 
     try:
@@ -374,7 +374,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
         print(f"❌ [FAILED] File tiền kiểm tư duy CHƯA ĐẠT CHUẨN ({len(errors)} lỗi phát hiện):\n")
         for err in errors:
             print(f"  • {err}")
-        print("\n💡 Người dịch (novel-writer hoặc Main Agent khi fallback) bắt buộc phải bổ sung và sửa toàn bộ lỗi trên trước khi bắt đầu Pha 2!")
+        print("\n💡 Main Agent bắt buộc phải bổ sung và sửa toàn bộ lỗi trên trước khi bắt đầu Pha 2!")
         print("=" * 80)
         return False
     else:
@@ -382,7 +382,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             print(f"⚠️ [WARNING] {warning}")
         status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
         print(f"✅ [{status}] 0 lỗi cơ học trong tiền kiểm.")
-        print("👉 Người dịch (novel-writer hoặc Main Agent khi fallback) được phép tiến hành Pha 2 (Dịch tuần tự theo các câu đã khóa).")
+        print("👉 Main Agent được phép tiến hành Pha 2 (Dịch tuần tự theo các câu đã khóa).")
         print("=" * 80)
         return True
 

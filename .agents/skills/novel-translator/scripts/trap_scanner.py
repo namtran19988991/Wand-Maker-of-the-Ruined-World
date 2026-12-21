@@ -506,7 +506,7 @@ def format_traps_report(
     limit: int = 0,
     markdown_section: bool = False,
 ) -> str:
-    """Định dạng báo cáo bẫy từ cấm (dùng chung cho CLI độc lập và Mục 5 trong .context.md)."""
+    """Định dạng báo cáo bẫy từ cấm (dùng chung cho CLI độc lập và chế độ --pack của context_matcher.py)."""
     variant_mode = not summary_mode and not detailed_mode
     out: list[str] = []
 

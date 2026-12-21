@@ -493,6 +493,56 @@ def search_traps_in_guide(guide_path: Path, queries: list[str]) -> int:
     return 0
 
 
+ALWAYS_ON_VI_WATCHLIST = (
+    ("hễ", "`hễ` (→ nếu, khi, đến lúc)"),
+    ("tỉnh bơ", "`tỉnh bơ` (→ thản nhiên, bình thản)"),
+    ("ghê nhỉ", "`...ghê nhỉ/lắm/cơ/ta` (→ rất..., ...quá nhỉ)"),
+    ("chẳng", "`chẳng`"),
+    ("lắm", "`lắm`"),
+    ("cứ ai, cứ", "`cứ`"),
+    ("vốn đã, vốn", "`vốn / vốn đã`"),
+    ("không nhúc nhích nổi", "`... nổi`"),
+    ("nhận trọn", "`... trọn`"),
+    ("biến mất sạch", "`... sạch`"),
+    ("đồng ý ngay", "`... ngay`"),
+)
+
+
+def format_always_on_watchlist(results: list[dict], guide_path: Path | None) -> list[str]:
+    """Sinh khối nhắc gọn 2-3 dòng cho các bẫy đầu ra tiếng Việt dễ đụng dù chưa khớp chuỗi JP."""
+    if guide_path is None or not guide_path.exists():
+        return []
+    traps_db = load_traps_knowledge_base(guide_path)
+    matched_risks = {r.get("ai_risk", "").lower() for r in results}
+
+    hard_missing: list[str] = []
+    ctx_missing: list[str] = []
+    for needle, label in ALWAYS_ON_VI_WATCHLIST:
+        needle_l = needle.lower()
+        # Chỉ nhắc nếu quy tắc thực sự còn tồn tại trong anti-ai-guide.md (SSOT)
+        db_item = next((t for t in traps_db if t.get("ai_risk", "").lower().strip() == needle_l), None)
+        if db_item is None:
+            db_item = next((t for t in traps_db if needle_l in t.get("ai_risk", "").lower()), None)
+        if db_item is None:
+            continue
+        # Bỏ qua nếu chính quy tắc này đã được báo trong danh sách bẫy khớp chương ở trên
+        if db_item.get("ai_risk", "").lower() in matched_risks:
+            continue
+        if "[Rà theo ngữ cảnh]" in db_item.get("note", ""):
+            ctx_missing.append(label)
+        else:
+            hard_missing.append(label)
+
+    if not hard_missing and not ctx_missing:
+        return []
+    lines = ["", "> **Nhắc nhanh bẫy đầu ra tiếng Việt luôn bật (dù chưa khớp chuỗi JP ở trên):**"]
+    if hard_missing:
+        lines.append(f"> - **Cấm cứng:** {', '.join(hard_missing)}")
+    if ctx_missing:
+        lines.append(f"> - **Rà theo ngữ cảnh:** {', '.join(ctx_missing)} *(chỉ giữ khi có bằng chứng sắc thái tương ứng trong JP)*")
+    return lines
+
+
 def format_traps_report(
     results: list[dict],
     lines: list[str],
@@ -505,6 +555,7 @@ def format_traps_report(
     detailed_mode: bool = False,
     limit: int = 0,
     markdown_section: bool = False,
+    guide_path: Path | None = None,
 ) -> str:
     """Định dạng báo cáo bẫy từ cấm (dùng chung cho CLI độc lập và chế độ --pack của context_matcher.py)."""
     variant_mode = not summary_mode and not detailed_mode
@@ -518,7 +569,6 @@ def format_traps_report(
             out.append("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc, hoặc `--all` in toàn chương.")
     elif not results:
         out.append("*Không phát hiện bẫy từ cấm khớp mẫu tự động trong chương này.*")
-        return "\n".join(out)
 
     for r in results:
         variants_note = f" | biến thể: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
@@ -563,6 +613,9 @@ def format_traps_report(
                 line_hits = sum(len(find_phrase_positions(line, v)) for v in r["matched_variants"])
                 hit_note = f" (x{line_hits})" if line_hits > 1 else ""
                 out.append(f"  Dòng {line_no} [{phrase}]{hit_note}: {display_line}")
+
+    if not summary_mode and not detailed_mode and guide_path is not None:
+        out.extend(format_always_on_watchlist(results, guide_path))
 
     return "\n".join(out)
 
@@ -651,5 +704,6 @@ if __name__ == "__main__":
             summary_mode=summary_mode,
             detailed_mode=detailed_mode,
             limit=args.limit,
+            guide_path=guide if not args.phrase else None,
         )
     )

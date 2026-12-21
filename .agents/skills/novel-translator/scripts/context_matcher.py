@@ -1060,6 +1060,7 @@ def main():
             char_count=len(jp_text),
             verbose=args.verbose,
             markdown_section=True,
+            guide_path=guide_path,
         )
         traps_section = (trap_count, traps_body)
 

@@ -1,0 +1,208 @@
+{
+  "agent": "novel-editor",
+  "chapter": 117,
+  "aligned_sha256": "fdfbdba16eb50359c36c5894edaf453ccac1880f0f56a6a1c0ffd7cad4937b74",
+  "summary": "Bản dịch chương 117 bám sát nguyên tác, giữ tốt sắc thái hài hước, quy chuẩn hội thoại nhiều đoạn và sạch từ cấm cơ học. Các điểm cần chỉnh chủ yếu là lỗi thiếu dấu chấm cuối câu, đảo chủ thể/treo chủ ngữ, sai trường nghĩa và kết hợp từ cục bộ, một chỗ lệch xưng hô với Mokutan và vài cụm bồi chữ lặp ý.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Vừa phấn khích nói, Mokutan liền phun lửa từ đầu ngón tay như một chiếc đèn khò, đốt đứt phần xung quanh tay nắm cửa, sau đó mạnh mẽ đẩy tung cửa rồi lao vào trong",
+      "proposed_text": "Vừa dứt lời trong cơn phấn khích, Mokutan đã phun lửa từ đầu ngón tay như chiếc đèn khò, đốt cắt rời phần xung quanh tay nắm cửa rồi đẩy tung cánh cửa thật mạnh và lao vào trong.",
+      "reason": "Câu hiện tại bị thiếu dấu chấm kết câu; đồng thời \"Vừa phấn khích nói\" chưa rõ sắc thái dứt lời lập tức của \"言うが早いか\", \"đốt đứt phần xung quanh\" và \"mạnh mẽ đẩy tung cửa\" còn nặng vết dịch sát. Chỉnh lại khung câu tự nhiên và bổ sung dấu chấm cuối câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Xem ra nó vừa lao đầu xuống biển tiền vàng. Nửa thân trên của chú chồn tuyết bộ lông mùa đông béo tròn chìm nghỉm trong chiếc hộp đầy tiền vàng, còn nửa thân dưới chổng ngược lên trời giãy giụa liên hồi.",
+      "proposed_text": "Xem ra nó vừa lao đầu xuống biển tiền vàng. Nửa thân trên của chú chồn tuyết béo tròn mang bộ lông mùa đông chìm nghỉm trong chiếc hộp đầy tiền vàng, còn nửa thân dưới chổng ngược lên giãy giụa.",
+      "reason": "Cụm \"chú chồn tuyết bộ lông mùa đông béo tròn\" bị dính định ngữ dễ đọc nhầm thành bộ lông béo tròn (gốc \"でっぷり太った冬毛のオコジョ\"); đồng thời cắt từ bồi \"lên trời\" (bối cảnh trong phòng kho) và \"liên hồi\" không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 27,
+      "current_text": "Một chú chồn tuyết nhỏ nhắn đeo cặp kính bé xíu, đang ngồi chễm chệ trên nóc chồng hộp ở bàn, đánh rơi tờ giấy trông giống bản danh mục khỏi đôi tay nhỏ xíu rồi ngây người ra sững sờ.",
+      "proposed_text": "Một chú chồn tuyết nhỏ nhắn đeo cặp kính bé xíu, đang ngồi chễm chệ trên nóc chồng hộp trên bàn, đánh rơi tờ giấy trông giống bản danh mục khỏi đôi tay nhỏ rồi sững người lại.",
+      "reason": "Cụm \"ngây người ra sững sờ\" lặp ý thừa cho \"唖然としている\", đồng thời lặp từ \"xíu\" trong cùng một câu (\"bé xíu\" / \"nhỏ xíu\"). Gọt gọn để câu dứt khoát hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 4,
+      "line_approx": 29,
+      "current_text": "Đưa mắt dõi theo tờ giấy bay lả tả xuống sàn, tôi thấy dưới sàn còn một chú chồn tuyết mảnh khảnh gầy gò đang ngậm một viên đá quý cỡ lớn trong miệng, giật mình dựng ngược cả lông đuôi lên.",
+      "proposed_text": "Đưa mắt dõi theo tờ giấy chao lượn rơi xuống sàn, tôi thấy dưới đó còn một chú chồn tuyết mảnh khảnh gầy gò đang ngậm một viên đá quý cỡ lớn trong miệng, giật mình dựng ngược cả lông đuôi lên.",
+      "reason": "Từ \"lả tả\" dùng cho nhiều vật rơi cùng lúc, không hợp với một tờ giấy duy nhất (\"ひらひらと床に落ちていく紙\"); đồng thời tránh lặp cụm \"sàn\" ngay kế nhau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 53,
+      "current_text": "Chú chồn tuyết đeo kính vùng vẫy tuyệt vọng trong lòng bàn tay Mokutan, còn chú chồn tuyết béo thì run lập cập đến mức nói năng không ra hơi.",
+      "proposed_text": "Chú chồn tuyết đeo kính vùng vẫy hết sức trong lòng bàn tay Mokutan, còn chú chồn tuyết béo thì run lập cập đến mức nói năng líu cả lưỡi.",
+      "reason": "\"呂律が回っていない\" chỉ việc run rẩy nói lắp bắp không tròn chữ (khớp với thoại \"Odedededede...!\" ngay trước đó), không phải \"không ra hơi\"; \"必死にもがき\" cũng sát nghĩa \"vùng vẫy hết sức\" hơn \"tuyệt vọng\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 59,
+      "current_text": "Cái gì thế này? Là trộm mà sao lại đáng yêu thế. Có nét duyên khiến tôi bất giác muốn tha thứ cho chúng.",
+      "proposed_text": "Mấy đứa này là sao thế? Là trộm mà sao lại đáng yêu vậy. Chúng có nét dễ mến khiến tôi bất giác muốn tha thứ.",
+      "reason": "\"なんだこいつら？\" nhắm vào ba chú chồn tuyết nên cần giữ chủ thể \"Mấy đứa này\"; câu cuối khuyết chủ ngữ mở đầu và dùng \"nét duyên\" hơi lệch sắc thái \"愛嬌\" của động vật/trẻ nhỏ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 91,
+      "current_text": "Chú chồn tuyết được gọi là \"Acchan\" thì gầy nhẳng cao lêu nghêu, gương mặt giống tên trộm vặt lưu manh nhất trong cả bọn.",
+      "proposed_text": "Chú chồn tuyết được gọi là \"Acchan\" thì gầy nhẳng, thân dài ngoằng, gương mặt giống tên trộm vặt lưu manh nhất trong cả bọn.",
+      "reason": "\"痩せていてヒョロ長く\" tả dáng thân mảnh và dài của loài chồn tuyết; dùng \"cao lêu nghêu\" dễ gợi hình dáng người cao kều, lệch đặc điểm thực thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 97,
+      "current_text": "Tôi để vậy giao thẳng chúng cho bảo vệ phiên đấu giá cũng được, nhưng nhìn cả ba gọi tên động viên lẫn nhau, tôi lại thấy mềm lòng. Trông thế nào chúng cũng không giống hạng cặn bã thối nát bản chất.",
+      "proposed_text": "Tôi để vậy giao thẳng chúng cho bảo vệ phiên đấu giá cũng được, nhưng nhìn cả ba gọi tên động viên lẫn nhau, tôi lại thấy mềm lòng. Trông thế nào chúng cũng không giống hạng cặn bã có bản chất thối nát.",
+      "reason": "Cụm \"thối nát bản chất\" có trật tự từ gượng kiểu dịch sát \"性根の腐った\"; đảo thành \"có bản chất thối nát\" thuận cú pháp tiếng Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 131,
+      "current_text": "Cả ba thuộc về thế giới ngầm và nghe phong phanh tin đồn rằng cây trượng của 0933 sẽ được đem ra bán trong phiên đấu giá lần này. Trượng 0933 bán được giá cao ở thị trường chính thức, nhưng trên thị trường ngầm cũng có giá rất cao (kể cả hàng giả). Nếu có được nó thì sẽ thành một mối làm ăn lớn.",
+      "proposed_text": "Cả ba thuộc về thế giới ngầm và nghe phong phanh tin đồn rằng cây trượng của 0933 sẽ được đem ra bán trong phiên đấu giá lần này. Trượng 0933 bán được giá cao ở thị trường chính thức, mà trên thị trường ngầm cũng được giá rất cao (kể cả hàng giả). Nếu có được nó thì sẽ thành một mối làm ăn lớn.",
+      "reason": "Cặp \"nhưng ... cũng ...\" bị lệch logic đối lập khi hai vế cùng nói về giá bán cao (gốc \"だが、〜でも\" mang nghĩa bổ sung tăng tiến). Đổi sang \"mà ... cũng\" để khớp quan hệ logic.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 10,
+      "line_approx": 137,
+      "current_text": "Cả ba liền sinh tâm lý phản kháng cấp trên.",
+      "proposed_text": "Cả ba liền phản kháng cấp trên.",
+      "reason": "Gốc \"三匹は上司に反発した。\" ngắn gọn trực diện; cụm \"sinh tâm lý phản kháng\" thêm vỏ danh từ rỗng không cần thiết.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 11,
+      "line_approx": 187,
+      "current_text": "Chuyện chúng thích cây trượng đời mới nhất của 0933, Kim Khoa Ngọc Trượng, đến mức muốn đi ăn trộm thật sự khiến tôi rất vui.",
+      "proposed_text": "Đúng là tôi thật sự rất vui khi chúng thích cây trượng đời mới nhất của 0933, Kim Khoa Ngọc Trượng, đến mức muốn đi ăn trộm.",
+      "reason": "Chủ ngữ danh từ hóa quá dài đè lên vị ngữ ngắn khiến cụm \"ăn trộm thật sự\" dễ bị đọc dính, đồng thời làm mờ sắc thái nhượng bộ của \"嬉しいが。\" nối sang câu sau. Đưa nhận định \"Đúng là tôi thật sự rất vui\" lên đầu câu cho thoáng mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 207,
+      "current_text": "Đang lúc khó xử đứng suy nghĩ, Acchan vẫn bị Mokutan ngậm trong miệng liền chắp hai chân trước lại, khéo léo xoa xoa vào nhau rồi hạ giọng nài nỉ.",
+      "proposed_text": "Trong lúc tôi đang khó xử suy nghĩ, Acchan vẫn bị Mokutan ngậm trong miệng liền chắp hai chân trước lại, khéo léo xoa xoa vào nhau rồi hạ giọng nài nỉ.",
+      "reason": "Vế mở đầu khuyết chủ ngữ nối thẳng sang \"Acchan\" khiến câu bị treo chủ thể, dễ hiểu nhầm Acchan đang đứng suy nghĩ (gốc chủ thể của \"考え込んでいると\" là nhân vật \"tôi\"). Bổ sung chủ ngữ \"tôi\" ở vế đầu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 221,
+      "current_text": "Xét theo hiện trường lúc này, tay nắm cửa phòng kho bị đốt đứt để mở toang, bên trong phòng kho Mokutan đang bắt giữ ba chú chồn tuyết, còn tôi thì đứng ngay bên cạnh thẩm vấn chúng.",
+      "proposed_text": "Xét theo hiện trường lúc này, cánh cửa phòng kho bị đốt đứt tay nắm rồi mở toang, bên trong Mokutan đang bắt giữ ba chú chồn tuyết, còn tôi thì đứng ngay bên cạnh thẩm vấn chúng.",
+      "reason": "Cụm \"tay nắm cửa phòng kho bị đốt đứt để mở toang\" làm lệch chủ thể của \"mở toang\" (cánh cửa mở toang, không phải tay nắm cửa), đồng thời lặp từ \"phòng kho\" ở hai vế liền nhau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 241,
+      "current_text": "Nghe xong hoàn cảnh của ba chú chồn tuyết, Hiyori thở dài một hơi thật lớn.",
+      "proposed_text": "Nghe xong chuyện của ba chú chồn tuyết, Hiyori thở dài một hơi thật lớn.",
+      "reason": "\"事情\" ở đây là đầu đuôi sự việc vừa xảy ra mà Oori kể lại, chưa phải \"hoàn cảnh\" sống của ba đứa nhỏ (chi tiết hoàn cảnh chỉ được nhắc tới ở đoạn sau).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 243,
+      "current_text": "\"Anh chỉ cần rời mắt mấy phút là lại vướng vào rắc rối.",
+      "proposed_text": "\"Chỉ cần rời mắt khỏi anh mấy phút là anh lại vướng vào rắc rối.",
+      "reason": "Gốc \"お前は数分目を離しただけで面倒事に巻き込まれるな\" nghĩa là chỉ cần người khác/Hiyori rời mắt khỏi Oori mấy phút thì Oori đã gặp rắc rối; bản dịch hiện tại làm đảo chủ thể khiến câu thành Oori rời mắt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 16,
+      "line_approx": 247,
+      "current_text": "Nói cho đúng thì đã bắt gặp tại trận và tóm được rồi, giao cho bảo vệ mới là cách xử lý chuẩn xác, nhưng tùy tâm trạng của Oori thôi. Ngay từ đầu mấy đứa này mò tới để trộm trượng của anh đúng không? Dù nghe bảo giữa chừng đã bỏ cuộc.\"",
+      "proposed_text": "Nói cho đúng thì đã bắt gặp tại trận và tóm được rồi, giao cho bảo vệ mới là cách xử lý chuẩn xác, nhưng tùy vào ý của Oori thôi. Ngay từ đầu mấy đứa này mò tới để trộm trượng của anh đúng không? Dù nghe bảo giữa chừng đã bỏ cuộc.\"",
+      "reason": "\"大利の気持ち一つだろう\" chỉ việc xử lý hoàn toàn phụ thuộc vào ý muốn/quyết định của Oori, dịch là \"tâm trạng\" bị hẹp và lệch nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 253,
+      "current_text": "Tùy tâm trạng của tôi sao. Hiyori đã nói thế thì chắc đúng là vậy.",
+      "proposed_text": "Tùy vào ý của tôi sao. Hiyori đã nói thế thì chắc đúng là vậy.",
+      "reason": "Chỉnh đồng bộ với thoại của Hiyori ngay trước đó: \"俺の気持ち一つか\" mang nghĩa tùy vào ý muốn/quyết định của nhân vật \"tôi\", không phải \"tâm trạng\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 283,
+      "current_text": "Hiyori đầy đáng tin cậy nhanh chóng ra chỉ thị, rồi xé cuốn giới thiệu phiên đấu giá thành mấy mảnh giấy đưa cho ba chú chồn tuyết đang phấn khích chạy ùa tới dưới chân em ấy.",
+      "proposed_text": "Hiyori thật đáng tin cậy, nhanh nhẹn ra chỉ thị rồi xé cuốn giới thiệu phiên đấu giá thành mấy mảnh giấy đưa cho ba chú chồn tuyết đang phấn khích chạy ùa tới dưới chân.",
+      "reason": "Cụm \"đầy đáng tin cậy\" kết hợp từ gượng (không dùng \"đầy\" trước \"đáng tin cậy\"); tách nhẹ nhịp đầu câu và chỉnh \"nhanh nhẹn\" khớp hơn với \"テキパキと\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 293,
+      "current_text": "\"Được rồi. Tôi sẽ ký tên có ghi tên riêng cho mấy đứa. Nhưng có điều kiện. Hãy thề là từ nay sẽ không bao giờ làm chuyện xấu nữa.\"",
+      "proposed_text": "\"Được rồi. Tôi sẽ ký tặng kèm tên cho mấy đứa. Nhưng có điều kiện. Hãy thề là từ nay sẽ không bao giờ làm chuyện xấu nữa.\"",
+      "reason": "Cụm \"ký tên có ghi tên riêng\" lặp từ \"tên\" gây rườm rà; rút gọn thành \"ký tặng kèm tên\" vừa tự nhiên vừa khớp \"名前入りサインを書いてやる\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 20,
+      "line_approx": 301,
+      "current_text": "Trước lời nói của Hiyori, người lúc này rõ ràng đang nghĩ tới Long Phù Thủy trong đầu, cả ba đứa bắt đầu càu nhàu phản đối.",
+      "proposed_text": "Hiyori rõ ràng đang nghĩ tới Long Phù Thủy khi nói vậy, còn cả ba đứa nghe xong liền càu nhàu phản đối.",
+      "reason": "Cụm \"người lúc này rõ ràng đang nghĩ tới ... trong đầu\" vừa kẹp mệnh đề quan hệ nặng kiểu dịch máy vừa thừa chữ \"trong đầu\". Gọt gọn lại thành hai vế trực diện.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 21,
+      "line_approx": 309,
+      "current_text": "Thấy cả ba vừa nói mấy câu lộ rõ mặt tối xã hội vừa tỏ vẻ bất cần, Hiyori liền lặng lẽ định lấy lại mấy mảnh giấy khỏi tay chúng, khiến mấy nhóc chồn tuyết giới ngầm lập tức cuống cuồng lên.",
+      "proposed_text": "Thấy cả ba vừa nói mấy câu hé lộ mặt tối xã hội vừa tỏ vẻ bất cần, Hiyori liền lặng lẽ định lấy lại mấy mảnh giấy khỏi tay chúng, khiến mấy nhóc chồn tuyết giới ngầm lập tức cuống lên.",
+      "reason": "Gốc \"なんか社会の闇が窺える\" mang sắc thái hé lộ/thoáng thấy chứ không mạnh đến mức \"lộ rõ\", và \"慌てた\" gọn ở mức \"cuống lên\" thay vì tăng mức thành \"cuống cuồng lên\".",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 22,
+      "line_approx": 341,
+      "current_text": "\"Ối, một cú đánh thẳng bằng lý lẽ chuẩn xác. Đây là sự bẩn tính của người lớn đấy, Mokutan ạ. Nhưng nếu xét nét chuyện nhỏ nhặt thì Mokutan cũng phá hỏng tay nắm cửa rồi còn gì. Tính là phá hoại tài sản hay gì đó.\"",
+      "proposed_text": "\"Ối, một cú đấm lý lẽ. Đây là sự bẩn tính của người lớn đấy, Mokutan à. Nhưng nếu xét nét chuyện nhỏ nhặt thì Mokutan cũng phá hỏng tay nắm cửa rồi còn gì. Tính là phá hoại tài sản hay gì đó.\"",
+      "reason": "Nhân vật \"anh\" nói với Mokutan (vai nhỏ hơn) mà dùng \"Mokutan ạ\" bị lệch vai kính ngữ (đổi sang \"Mokutan à\"); đồng thời rút gọn cách nói hài hước \"正論パンチ\" thay cho cụm \"một cú đánh thẳng bằng lý lẽ chuẩn xác\" hơi cứng.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 23,
+      "line_approx": 359,
+      "current_text": "Tôi không tin vào mắt mình trước chuyện bất thường thản nhiên xảy ra trước mặt.",
+      "proposed_text": "Chuyện bất thường xảy ra tự nhiên trước mắt khiến tôi không tin vào mắt mình.",
+      "reason": "\"Thản nhiên\" chỉ thái độ của chủ thể có ý thức, không ghép tự nhiên với \"chuyện bất thường\" (gốc \"平然と起きた異常事態\"), đồng thời tránh lặp chữ \"trước\" hai lần trong một câu ngắn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 371,
+      "current_text": "Tôi quay sang nhìn Hiyori, thấy em ấy cũng đang ngơ ngác ngẩn người.",
+      "proposed_text": "Tôi quay sang nhìn Hiyori, thấy em ấy cũng đang ngơ ngác.",
+      "reason": "Cụm \"ngơ ngác ngẩn người\" lặp nghĩa thừa cho một từ tượng hình \"ポカンとしている\". Gọt gọn giữ lại \"ngơ ngác\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 25,
+      "line_approx": 381,
+      "current_text": "Chúng tôi đứng ngẩn người ra một lúc, nhưng đợi mãi thì cả ba con cũng không quay lại, nên cả nhóm vừa nghiêng đầu khó hiểu vừa cùng nhau quay về phòng VIP.",
+      "proposed_text": "Chúng tôi đứng ngẩn người ra một lúc, nhưng có đứng đợi thì cả ba con cũng không quay lại, nên cả nhóm vừa nghiêng đầu khó hiểu vừa cùng nhau trở về phòng VIP.",
+      "reason": "Gốc \"別に待っていて三匹が戻って来るわけでもないので\" là giả định (có đứng đợi chúng cũng không quay lại), không phải thực tế đã \"đợi mãi\"; đồng thời đổi \"quay về\" thành \"trở về\" để tránh lặp từ \"quay\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ]
+}

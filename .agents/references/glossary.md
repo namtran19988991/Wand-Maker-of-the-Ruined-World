@@ -403,6 +403,7 @@
 | 花梨新聞 (花梨かりん新聞) | **Báo Karin** | Báo chí / Tổ chức | Tờ báo do Hoa Phù Thủy làm CEO; ít tin và chậm nhưng kiểm chứng kỹ, được ưa chuộng nhờ tránh tin giật gân (Chương 109). |
 | 超越者連盟 | **Liên minh Người siêu việt** | Tổ chức quốc tế | Tổ chức quốc tế cấp chứng nhận Hollow Silver, thu 20% nguyên liệu ma vật hạng Giáp do Người siêu việt hạ gục để đổi lấy hỗ trợ xuyên quốc gia (Chương 109). |
 | 小林一刀流 | **Phái Kobayashi Ittou-ryuu** | Trường phái kiếm thuật | Trường phái kiếm thuật lấy bộ pháp và phương pháp hít thở phát huy ma kiếm làm nền tảng, xuất phát từ Shizuoka và phổ biến khắp vùng Kanto; tập luyện với kiếm thường cũng giúp điều hòa ma lực (Chương 113). |
+| 怪盗オコジョ団 | **Băng Siêu Trộm Chồn Tuyết** | Nhóm / Băng trộm | Nhóm ba cậu bé thuộc thế giới ngầm (Bokkun, Acchan, Odecchi) dùng ma pháp biến hình chồn tuyết lẻn vào phiên đấu giá Nhà Văn Hóa Takamine, hâm mộ cuồng nhiệt trượng 0933 và Lam Phù Thủy (Ch 117). |
 
 ---
 

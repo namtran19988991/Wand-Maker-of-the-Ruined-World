@@ -1,0 +1,62 @@
+{
+  "chapter": 117,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất ('tôi' — Oori Kenshi) xuyên suốt; tự sự pha hài hước đời thường khi tương tác với Mokutan và ba con chồn tuyết, đan xen đoạn kể gián tiếp/suy ngẫm trung tính về động cơ trộm cắp, đoạn nghiêm nghị ngắn khi Hiyori răn dạy ba đứa nhỏ và bất ngờ khi chúng biến mất.",
+    "entity_pronouns": [
+      "Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi): dẫn truyện gọi 'ba con chồn tuyết', 'mấy đứa nhóc', 'chúng' hoặc biệt danh; đối thoại Kenshi xưng 'tôi' – gọi 'mấy đứa', ba đứa xưng 'cháu/bọn cháu' – gọi 'chú/ông chú'; với Lam Phù Thủy ba đứa xưng 'em/bọn em' – gọi 'Lam Phù Thủy', Hiyori xưng 'tôi' – gọi 'mấy đứa/mấy đứa nhỏ'; giữa ba đứa xưng 'mình/tụi mình' – gọi 'cậu' hoặc biệt danh.",
+      "Mokutan: Kenshi đối thoại xưng 'anh' – gọi 'em/Mokutan', dẫn truyện gọi 'con bé/Mokutan' (không dùng 'em ấy'); Acchan gọi Mokutan là 'bà chị bốc lửa này'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chơi chữ, nói nhịu và biến âm hài hước (expression-guide.md Mục 3.1; style-guide.md Mục 1)",
+        "sample_lines": [42, 44, 110, 112],
+        "guardrail": "Giữ trọn độ hài ở cặp nói nhịu (珍妙/神妙, コデステドール/コレステロール) và chỉ biến âm nhẹ khi Odecchi run hoặc phát âm sai; cấm dấu gạch nối chia từ và không tự làm ngọng lời thoại bình thường của Odecchi."
+      },
+      {
+        "focus": "Chuyển chế độ giữa tự sự hài hước ngôi 1 và lời kể gián tiếp/suy ngẫm trung tính (expression-guide.md Mục 2.1)",
+        "sample_lines": [188, 214, 356],
+        "guardrail": "Giữ trần thuật trung tính cho lời khai gián tiếp của Bokkun và mạch suy ngẫm; ở tự sự hài hước ngôi 1 thể hiện sắc thái bằng từ lõi và nhịp ngắt, không dịch 1–1 tiểu từ cuối câu JP thành đuôi đệm thừa."
+      },
+      {
+        "focus": "Tầng từ vựng đời thường, bẫy kiếm hiệp/translationese và quán ngữ (expression-guide.md Mục 2.2, 3.4)",
+        "sample_lines": [22, 304, 492, 502, 528],
+        "guardrail": "Dùng từ Việt phổ thông (phòng làm việc, tỷ phú, bảo vật, thản nhiên, đáng ngờ); không chêm từ cổ trang và chỉ giữ 'chẳng', 'lắm', 'cứ', 'ngay', 'sạch' khi gốc JP có sắc thái tương ứng."
+      },
+      {
+        "focus": "Thoại nhiều đoạn, ruby ghép liền và phân biệt xưng hô 3 bên (style-guide.md Mục 5, 8.5)",
+        "sample_lines": [238, 264, 346, 390],
+        "guardrail": "Mở và đóng ngoặc kép khớp nguyên tác ở thoại nhiều đoạn (L238–242, L346–350), lược sạch furigana ghép liền sau Kim Khoa Ngọc Trượng, giữ nhất quán xưng hô anh–em (Hiyori, Mokutan) và tôi–mấy đứa (ba con chồn)."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 30,
+      "jp_sentence": "倉庫の中は倉庫というより金庫室に近く、壁にズラリと埋め込まれた引き出しにはナンバーが振られている。中央にある簡素なテーブルの上には金貨が詰まった箱が積み上げられ、そのうちの一つにまず一匹のオコジョが刺さっていた。",
+      "locked_vietnamese": "Bên trong kho trông giống phòng két sắt hơn là nhà kho, với hàng loạt ngăn kéo âm tường đều được đánh số. Trên chiếc bàn đơn giản ở giữa phòng, những chiếc hộp đầy tiền vàng xếp chồng lên nhau, và trước tiên có một con chồn tuyết đang cắm đầu vào một hộp trong số đó.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách rõ tầng định ngữ và giữ mạch tả không gian tự nhiên; đọc xuôi rõ chủ thể, không dính chùm định ngữ."
+    },
+    {
+      "jp_start_line": 42,
+      "jp_sentence": "「ミミミ、確保確保！　君たちには黙秘権がある！　珍妙にお縄につけーっ！」",
+      "locked_vietnamese": "\"Mimimi, bắt giữ, bắt giữ! Mấy người có quyền giữ im lặng! Mau ngớ ngẩn chịu trói đi!\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Chuyển đổi cặp nói nhịu 珍妙/神妙 thành ngớ ngẩn/ngoan ngoãn khớp lời chỉnh của Kenshi ở dòng 44; đọc xuôi tự nhiên."
+    },
+    {
+      "jp_start_line": 214,
+      "jp_sentence": "話していたのはボッくんなのに、杖の話題になるとアッちゃんやオデっちも捕まえられているのを忘れて口を挟み始める。",
+      "locked_vietnamese": "Dù người đang nói là Bokkun, nhưng vừa chuyển sang chủ đề về trượng phép, cả Acchan lẫn Odecchi cũng quên mất mình đang bị bắt mà bắt đầu chen ngang.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Giữ rõ quan hệ nhượng bộ và mốc chuyển đề tài mà không dùng từ cấm 'hễ'; đọc xuôi gọn mạch, rõ chủ thể."
+    },
+    {
+      "jp_start_line": 528,
+      "jp_sentence": "「二人に分からんなら俺にも分からん。狐に化かされた気分だ。いやオコジョだけど」",
+      "locked_vietnamese": "\"Nếu cả hai đều không biết thì anh cũng chịu. Có cảm giác như vừa bị cáo đánh lừa vậy. À không, là chồn tuyết chứ.\"",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Giữ hình ảnh cáo trong quán ngữ Nhật để khớp cú bẻ lái sang chồn tuyết, xưng hô 'anh – cả hai' hợp cho cả Hiyori và Mokutan."
+    }
+  ]
+}

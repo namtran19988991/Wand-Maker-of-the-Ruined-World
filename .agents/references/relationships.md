@@ -160,3 +160,9 @@
 | Odecchi | Acchan | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; giọng cậu bé nhút nhát, lắp bắp. |
 | Bokkun | Acchan | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; giọng cậu bé điềm tĩnh, gọi trực tiếp biệt danh 'Acchan' và gọi chung cả nhóm là 'tụi mình'. |
 | Acchan | Bokkun | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Bokkun'. |
+| Oori Kenshi (Tôi) | Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi) | **tôi** | **mấy đứa** | [Nhắc đến: ba con chồn tuyết / mấy đứa nhóc / chúng] Coi như đám nhóc láu cá nhưng đáng yêu vì là fan ruột trượng 0933; gọi trực tiếp biệt danh khi nói riêng (Ch 117). |
+| Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi) | Oori Kenshi (Tôi) | **cháu** | **chú** | Gọi 'chú' hoặc 'ông chú' (オジサン), xưng 'cháu' (số nhiều 'bọn cháu'); sợ tài cù léc của Kenshi và là fan cuồng trượng 0933 nhưng chưa biết Kenshi là 0933 (Ch 117). |
+| Lam Phù Thủy | Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi) | **tôi** | **mấy đứa** | Giọng nghiêm khắc, dứt khoát; gọi 'mấy đứa nhỏ' khi tập hợp và ra giao kèo ký tặng đổi lấy lời thề bỏ chuyện xấu (Ch 117). |
+| Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi) | Lam Phù Thủy | **em** | **Lam Phù Thủy** | Hâm mộ cuồng nhiệt như gặp thần tượng, gọi danh hiệu 'Lam Phù Thủy', xưng 'em' (số nhiều 'bọn em') (Ch 117). |
+| Bokkun | Odecchi | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Odecchi' (Ch 117). |
+| Odecchi | Bokkun | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Bokkun' (Ch 117). |

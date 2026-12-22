@@ -253,6 +253,9 @@ def check_text_violations(
                 elif banned_word == "chẳng":
                     if re.match(r'^\s+hạn(?!(?:\s+chế|\s+định|\s+hẹp)\b)\b', text_lower[m.end():]):
                         continue
+                elif banned_word == "lắm":
+                    if _is_inside_ascii_quotes(text_lower, m.start(), initial_open=in_dialogue):
+                        continue
                 elif banned_word == "vốn":
                     prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
                     next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])

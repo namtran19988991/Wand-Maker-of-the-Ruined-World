@@ -1,0 +1,354 @@
+{
+  "chapter": "118",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "118　渡鴉",
+      "vi_text": "# Chương 118: Watarikarasu"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "東京裏社会のブラックマーケットを牛耳る闇組織「渡鴉ワタリガラス」の首領は、代々「白鴉シロカラス」の名を襲名する決まりだ。\n\n初代白鴉はグレムリン災害後の動乱期を生き延び、現在の渡鴉の礎を築いた女傑である。\n\n彼女は髪にブリーチをかけ白く染めていたため、それが白鴉の呼び名の由来になった。\n\n初代の背中を見て育った二代目白鴉は、彼女に敬意を表し名を継ぐと共に、白髪の代わりに白スーツをトレードマークとした。\n\nそんな二代目の跡を継いだ三代目白鴉、西牧にしうら鬼助きすけもまた、糊の利いたハイブランド白スーツを常に身に着けている。",
+      "vi_text": "Thủ lĩnh tổ chức ngầm \"Watarikarasu\", thế lực chi phối chợ đen trong thế giới ngầm Tokyo, có quy định kế thừa danh hiệu \"Shirokarasu\" qua từng đời.\n\nShirokarasu đời đầu là một người phụ nữ kiệt xuất đã sống sót qua thời kỳ hỗn loạn sau thảm họa Gremlin và đặt nền móng cho Watarikarasu ngày nay.\n\nBà ấy từng tẩy trắng mái tóc của mình, và cái tên Shirokarasu cũng bắt nguồn từ đó. (Note Watarikarasu = Quạ đen, Shirokarasu = Quạ trắng)\n\nShirokarasu đời thứ hai, người lớn lên khi dõi theo bóng lưng của đời đầu, đã kế thừa danh hiệu để bày tỏ lòng kính trọng với bà ấy, đồng thời chọn bộ vest trắng làm dấu ấn riêng thay cho mái tóc trắng.\n\nNối bước đời thứ hai, Shirokarasu đời thứ ba, Nishiura Kisuke, cũng luôn khoác trên mình bộ vest trắng hàng hiệu được ủi phẳng phiu."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "初代から三代目まで、白鴉たちに血の繋がりは何もない。初代は実子を儲けなかった。\n\nしかし、酌み交わした盃は血よりも濃い酒精で渡鴉の一団を固く繋げている。\n\n初代から脈々と受け継がれる渡鴉の血の掟には、孤児の救済がある。\n\n動乱期には特に親を失った子供が溢れており、渡鴉は血生臭く汚い商売で稼いだ金の多くを孤児の救済に費やした。\n\n動乱期に渡鴉が闇に引きずり込み陥れた大人は数知れず。しかし、救った孤児の数はそれ以上に多い。",
+      "vi_text": "Từ đời đầu đến đời thứ ba, các Shirokarasu hoàn toàn không có quan hệ huyết thống nào với nhau. Đời đầu không có con ruột.\n\nThế nhưng, những chén rượu đã  kết nối các thành viên trong Watarikarasu lại với nhau, tạo nên mối liên kết còn đậm đặc hơn cả máu mủ.\n\nTrong luật máu của Watarikarasu được truyền lại từ đời đầu, có điều khoản cứu giúp trẻ mồ côi.\n\nĐặc biệt vào thời kỳ hỗn loạn, trẻ em mất cha mẹ tràn ngập khắp nơi, và Watarikarasu đã dồn phần lớn số tiền kiếm được từ những phi vụ bẩn thỉu, đẫm máu vào việc cứu giúp trẻ mồ côi.\n\nTrong thời kỳ hỗn loạn, số người lớn bị Watarikarasu kéo xuống bóng tối và hãm hại nhiều không đếm xuể. Thế nhưng, số trẻ mồ côi mà họ cứu giúp còn nhiều hơn thế nữa."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "現代では昔ほど孤児は生まれていない。\n\nしかしやはり親無し子はいるもので、三代目白鴉も渡鴉経営の孤児院の出である。\n\n三代目白鴉の両親は対馬に住んでおり、地獄の魔女によって塗炭の苦しみから救われ、無事に生まれ落ちた息子に「鬼」の名をつけた。鬼助は優しい両親に大切に育てられた。\n\nところがその両親は脱影病によって死んでしまい、身よりの無い孤児となった鬼助は貿易船に密航して本土へ渡った。\n\n社会は脱影病パンデミックにより大混乱状態で、鬼助は孤独に生き抜くしか道が無かった。",
+      "vi_text": "Thời nay không còn nhiều trẻ mồ côi như trước nữa.\n\nTuy vậy, vẫn luôn có những đứa trẻ không cha không mẹ, và Shirokarasu đời thứ ba cũng xuất thân từ trại trẻ mồ côi do Watarikarasu điều hành.\n\nCha mẹ của Shirokarasu đời thứ ba sống ở Tsushima. Sau khi được Địa Ngục Phù Thủy cứu thoát khỏi cảnh khốn khó, họ đã đặt một cái tên mang chữ \"Quỷ\" cho cậu con trai chào đời bình an. Kisuke được cha mẹ yêu thương nuôi lớn. (Note: Kisuke(鬼助): âm 鬼 nghĩa là Oni = Quỷ )\n\nThế nhưng, cha mẹ cậu lại qua đời vì bệnh mất bóng. Trở thành đứa trẻ mồ côi không người thân thích, Kisuke lén trốn lên một con tàu buôn để vượt biển vào đất liền.\n\nXã hội lúc bấy giờ rơi vào cảnh hỗn loạn nghiêm trọng vì đại dịch bệnh mất bóng, Kisuke không còn con đường nào khác ngoài việc đơn độc tìm cách sống sót."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "盗み、殺し、騙し、なんでもやった。\n\n冬は銭湯のボイラー室に忍び込んで眠り、夏は腐りかけの食べ物で腹を壊した。\n\n大人は誰も彼もパンデミックの真っただ中で自分や身内を救うのに精いっぱいで、見ず知らずの悪童に手を差し伸べる者はいなかった。\n\n足がつかないよう各地を転々としていた鬼助は、東京に流れ着いた。\n\nそして二代目白鴉に拾われ、教育を受け、抜き身のナイフのようなストリートチルドレンから、大組織を束ねるマフィアのボスにまでのし上がったのだ。",
+      "vi_text": "Trộm cắp, giết người, lừa đảo, chuyện gì cậu cũng từng làm.\n\nMùa đông thì lẻn vào phòng xông hơi của nhà tắm công cộng ngủ qua đêm, mùa hè thì phải ăn đồ sắp thiu đến đau bụng.\n\nGiữa tâm điểm của đại dịch, người lớn ai nấy đều lo cứu lấy bản thân và người nhà còn chưa xong, không một ai đưa tay ra giúp đỡ một đứa trẻ ngỗ ngược xa lạ.\n\nLang bạt hết nơi này đến nơi khác để tránh bị lần ra dấu vết, Kisuke cuối cùng trôi dạt đến Tokyo.\n\nRồi cậu được Shirokarasu đời thứ hai nhặt về nuôi dạy, từ một đứa trẻ đường phố sắc bén như lưỡi dao trần, từng bước leo lên vị trí ông trùm mafia thống lĩnh cả một tổ chức lớn."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "西牧にしうら鬼助きすけは、三代目白鴉として東京のブラックマーケットを仕切る。千羽を超える鴉たちを取りまとめるボス鴉だ。\n\n盗み、殺し、騙し、なんでもやる。\n\nしかし孤児は大切にする。\n\nそれは渡鴉の血の掟であるし、孤児を大切にする事は、幼少時に苦労した自分自身を大切にする事でもあった。\n\nゆえに、口を酸っぱくして関わるなと言い付けた高峯オークションからコソコソ戻ってきた三匹のオコジョの脳天に、白鴉は拳骨を喰らわせた。",
+      "vi_text": "Nishiura Kisuke điều hành chợ đen Tokyo với tư cách Shirokarasu đời thứ ba. Đó là con quạ đầu đàn thống lĩnh hơn một nghìn con quạ.\n\nTrộm cắp, giết người, lừa đảo, chuyện gì cũng làm.\n\nThế nhưng, với trẻ mồ côi thì luôn trân trọng.\n\nĐó là luật máu của Watarikarasu, đồng thời trân trọng trẻ mồ côi cũng chính là trân trọng bản thân thời thơ ấu đầy vất vả.\n\nVì thế, Shirokarasu liền giáng thẳng nắm đấm xuống đỉnh đầu ba chú chồn tuyết vừa lén lút quay về từ phiên đấu giá Takamine, dù đã dặn đi dặn lại đến rát họng là cấm dính dáng tới."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「こンの馬鹿どもがーッ！」\n\n「あでっ！」\n\n「おでっ！」\n\n「ぼでっ！」\n\n大人なら拳ではなく鉛玉を喰らわせるところだ。孤児だから拷問部屋ではなく説教部屋で済ませている。",
+      "vi_text": "\"Cái bọn ngu này!\"\n\n\"Á!\"\n\n\"Ối!\"\n\n\"Úi!\"\n\nNếu là người lớn thì thứ chúng phải ăn đã là đạn chì chứ không phải nắm đấm. Vì là trẻ mồ côi nên mới chỉ dừng ở phòng giáo huấn thay vì phòng tra tấn."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "涙目になり、小さな手で頭をさするオコジョたちは、もう一度白鴉が拳を振り上げるとびくりと身を縮めた。\n\n「ごっ、ごっ、ごめんなさい！　ボクが悪いんです。二人を誘ったのはボクです！」\n\n「馬鹿が！　あの会場には青の魔女に、竜の魔女もいたんだぞ？　超越者には関わるなと何度言えば分かる！？　三人揃って死ぬつもりか！」\n\n「ででででも、でもでも、青の魔女、サインくれましたよ？　噂より全然優しかった」\n\n墨太ぼくたはフワフワの白い毛皮に包まれた小さな体をめいっぱいに使い、サインが描かれた紙きれを全身で大切に抱きしめた。",
+      "vi_text": "Mấy chú chồn tuyết mắt ngấn lệ, đưa đôi tay nhỏ xíu lên xoa đầu, thấy Shirokarasu giơ nắm đấm lên lần nữa, chúng liền giật mình rụt người lại.\n\n\"X-xin, xin lỗi ạ! Là lỗi của em. Chính em đã rủ hai bạn ấy đi ạ!\"\n\n\"Đồ ngu! Ở hội trường đó có cả Lam Phù Thủy lẫn Long Phù Thủy đấy biết không? Phải nói bao nhiêu lần mới chịu hiểu là cấm dính dáng đến người siêu việt hả!? Cả ba đứa định rủ nhau chết chung à!\"\n\n\"Nh-nhưng, nhưng mà, Lam Phù Thủy cho bọn em chữ ký đấy ạ? Cô ấy hiền hơn lời đồn nhiều.\"\n\nBokuta dùng hết cơ thể nhỏ bé phủ lớp lông trắng bông xù, nâng niu ôm chặt mẩu giấy có chữ ký bằng cả người."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "能天気な物言いに、白鴉の頭の血管が千切れそうになる。\n\n青の魔女は睨んだだけで人を凍死させる事ができるという噂がある。そしてそれが眉唾だとは思えないぐらいにはぶっ飛んだ経歴を持つ一人国家戦力だ。\n\n動乱期のヤンチャな逸話と比べれば、最近はかなり温厚になったようだが、地雷を踏めば女子供だろうが家族だろうが容赦なく殺す恐ろしい魔女だ。\n\n青の魔女は優しいのではない。今回は偶然優しい時に当たっただけ。\n\n機嫌が悪ければ三匹まとめて氷像にされていた。",
+      "vi_text": "Bokuta ôm chặt lấy mảnh giấy có chữ ký bằng cả cơ thể nhỏ bé, được phủ lớp lông trắng bông xù mềm mại.\n\nNghe lời nói vô tư ấy, mạch máu trên đầu Shirokarasu như muốn nổ tung.\n\nCó lời đồn rằng Lam Phù Thủy chỉ cần trừng mắt nhìn thôi cũng đủ khiến người ta chết cóng. Và cô ta là một cá nhân mang năng lực chiến đầu tầm cỡ quốc gia với bảng thành tích điên rồ đến mức không ai dám coi lời đồn đó là chuyện bịa đặt.\n\nSo với những giai thoại ngông cuồng thời kỳ hỗn loạn thì gần đây cô ta có vẻ đã ôn hòa hơn nhiều, nhưng đó vẫn là một phù thủy đáng sợ sẵn sàng giết không nương tay bất kể phụ nữ, trẻ con hay cả gia đình nếu có ai đó chạm vào giới hạn của cô ta.\n\nLam Phù Thủy không phải người hiền lành. Lần này chỉ tình cờ gặp đúng lúc cô ta đang dễ tính."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「結果オーライなんだど。オデの裏渡り、たぶん青の魔女も知らなかったど。捕まらなかったど」\n\n「アホが！　目の前で裏渡り見せたんだろ？　三日もすりゃあ大学の偉い先生がやり方見つけるわな。せっかくの伏せ札をしょーもない事に使いやがって……！」\n\n墨太ぼくたと同じぐらい、尾出丸おでまるも能天気だった。\n\n白鴉はイライラと頭を掻きむしり呻く。\n\n尾出丸おでまるは七歳まで目が見えない子だった。ボロアパートの一室でクズな両親にずっと放置されていて、取り立てをしていた若い衆が哀れに思って両親を魔物の餌に変えてやり、孤児院に引き取った。",
+      "vi_text": "Nếu tâm trạng cô ta không tốt thì cả ba đứa đã bị biến thành tượng băng rồi.\n\n\"Kết quả vẫn ổn mà. Bước Qua Mặt Sau của em, Lam Phù Thủy cũng không biết được đâu. Có bị bắt đâu ạ.\"\n\n\"Đồ ngốc! Đã để lộ Bước Qua Mặt Sau ngay trước mặt cô ta rồi đấy? Chỉ cần ba ngày là mấy lão giáo sư trường đại học sẽ tìm ra cách làm thôi. Mất công giấu bài tẩy mà lại đem dùng vào mấy chuyện vớ vẩn...!\"\n\nOdemaru cũng vô tư không kém gì Bokuta.\n\nShirokarasu bực bội vò đầu rên rỉ."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "孤児院に入ってすぐ、尾出丸おでまるはちゃんとした医者にかかり高位の治癒魔法で目を治した。\n\n裕福な家庭であっても一桁減らして欲しいと弱音を言うほどの高額な治療費は、もちろん渡鴉の懐から全額出ている。\n\n尾出丸おでまるは賢かった。自分を助けた若い衆にべったり懐き、言葉を真似してしまったのでアホっぽい喋り方が癖になっているが、実際、悪ガキ三人組の中で一番勉強ができる。\n\nオコジョ変身魔法の隠し能力「裏渡り」を見つけたのも尾出丸おでまるだ。\n\nオコジョ変身魔法によって変身したオコジョは、オコジョそっくりだが、オコジョではなく白獣という魔法生物である。",
+      "vi_text": "Odemaru là một đứa trẻ bị mù cho đến năm bảy tuổi. Thằng bé bị cặp cha mẹ cặn bã bỏ mặc trong một căn phòng trọ tồi tàn, cho đến khi được một gã đàn em đi đòi nợ nhìn thấy, vì thương hại nên hắn đã biến hai vợ chồng đó thành mồi cho ma vật rồi đưa thằng bé về trại trẻ mồ côi.\n\nNgay sau khi vào trại trẻ mồ côi, Odemaru được đưa đi khám bác sĩ đàng hoàng và chữa khỏi mắt bằng ma pháp trị liệu cấp cao.\n\nTất nhiên, toàn bộ khoản viện phí đắt đỏ đến mức ngay cả gia đình giàu có cũng phải than thở xin bớt đi một chữ số đều do Watarikarasu bỏ tiền túi chi trả.\n\nOdemaru rất thông minh. Vì quá quấn quýt với gã đàn em đã cứu mình nên nó vô tình bắt chước cách nói chuyện của hắn, dần dần hình thành thói quen ăn nói nghe có vẻ ngốc nghếch. Nhưng thực tế, trong ba đứa nhóc quậy phá này, nó chính là đứa học giỏi nhất.\n\nNgười phát hiện ra năng lực ẩn \"Bước Qua Mặt Sau\" của ma pháp biến hình chồn tuyết cũng chính là Odemaru."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "ジャンプを繰り返す事で魔力を励起し、それから鋭角に飛び込めば裏世界に潜る事ができる。\n\n部屋の隅、三角定規の角、鉛筆の先端、半開きの本のページの間など、鋭角が存在すれば、そこから裏世界に潜り込み、また飛び出せる。\n\n白鴉は魔力が少ないのでオコジョに変身できず、「裏渡り」がどんなものなのか体感的には知らない。三人の話を聞くところによると「表世界から消える。なんでもすり抜けられる。でも浅いところまでしか潜れないし、長く潜ると溺れそうになる」らしい。\n\n分かるような分からないような能力だ。\n\nしかし、要するにぴょんこらジャンプして角っこにダイブするだけで消失したり出現したりできるわけで。",
+      "vi_text": "Chú chồn tuyết biến ra từ ma pháp biến hình chồn tuyết tuy trông giống hệt chồn tuyết, nhưng thực chất không phải chồn tuyết mà là một sinh vật ma pháp tên là Bạch Thú.\n\nBằng cách nhảy liên tục để kích thích ma lực, sau đó lao vào một góc nhọn, nó có thể lặn xuống mặt sau của thế giới.\n\nGóc phòng, góc chiếc thước ê-ke, đầu bút chì, khe giữa các trang của một cuốn sách mở hé... chỉ cần có góc nhọn, nó đều có thể lặn vào thế giới mặt sau, và lại chui ra từ đó.\n\nShirokarasu có ít ma lực nên không thể biến hình thành chồn tuyết, cũng không rõ cảm giác thật sự của \"Bước Qua Mặt Sau\" ra sao. Theo lời kể của ba đứa thì có vẻ là \"Biến mất khỏi thế giới bề mặt. Có thể đi xuyên qua mọi thứ. Nhưng chỉ lặn được đến tầng nông thôi, còn lặn lâu thì như sắp chết đuối.\" (Note: địt con mẹ cái tên 'Bước Qua Mặt Sau' nghe đần vãi cả cứt mà nghĩ mãi đéo biết dịch thế nào cho hay được, thôi thì dịch ra nghĩa đen cho dễ hiểu :)))\n\nMột năng lực nghe vừa dễ hiểu lại vừa khó hiểu."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 123,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121,
+        123
+      ],
+      "jp_text": "魔力コントロールができない人間でも、ドラゴンに変身すれば空を飛び火を吐けるように、オコジョに変身すれば魔力コントロールができなくても裏を渡れる。\n\n色々ある能力の制約も些細なもので、凄まじく使い勝手が良い。\n\n尾出丸おでまるは仲良し三人組の間ですぐに自分の発見を共有した。白鴉も若い衆伝いに話を知り、即座に秘密にするよう言いつけた。\n\nオコジョの裏渡りは、慎重に扱うべき重要な情報資源だ。\n\n裏渡りはやり方さえ分かれば簡単に真似できてしまうお手軽能力である。",
+      "vi_text": "Thế nhưng, nói tóm lại thì chỉ cần nhảy tưng tưng rồi lao vào góc nhọn là có thể biến mất rồi lại xuất hiện.\n\nCũng giống như người không biết kiểm soát ma lực vẫn có thể bay lên trời và phun lửa nếu biến thành rồng, chỉ cần biến thành chồn tuyết thì dù không biết kiểm soát ma lực vẫn có thể băng qua thế giới mặt sau.\n\nNhững hạn chế đi kèm thì không đáng kể, còn bản thân năng lực thì cực kỳ tiện dụng.\n\nOdemaru nhanh chóng chia sẻ phát hiện của mình trong nhóm bạn thân ba đứa. Shirokarasu nghe tin qua đám đàn em cũng lập tức ra lệnh phải giữ bí mật.\n\nNăng lực Bước Qua Mặt Sau của chồn tuyết là một nguồn thông tin quan trọng cần được xử lý thận trọng.\n\nBước Qua Mặt Sau là loại năng lực đơn giản, chỉ cần biết cách làm là có thể bắt chước dễ dàng."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 125,
+      "vi_end_line": 133,
+      "vi_paragraph_start_lines": [
+        125,
+        127,
+        129,
+        131,
+        133
+      ],
+      "jp_text": "渡鴉の外に情報が知られていない今は途轍もないアドバンテージになっているが、一度話が広まればアドバンテージなど途端に消え失せる。\n\n白鴉は、裏渡りは尾出丸おでまるの将来形成に役立つ重要な資産であると考えていた。\n\nもう少し勉強して高校レベルの知識を身に付けたなら、きっと尾出丸おでまるは飛び級で魔法大学に入学できる。そこで「裏渡り」を公表し研究者として名を上げれば一生安泰だ。子供の頃の後ろ暗い身の上も、やり方次第で美談に変えられる。\n\nそうして白鴉がせっかく尾出丸おでまるが闇から抜け出し明るい世界で歩いていけるよう気を配っていたというのに。\n\n尾出丸おでまるは友達とアホをやるのに夢中で、表世界への優待券を台無しにした。",
+      "vi_text": "Hiện tại khi thông tin chưa lọt ra ngoài Watarikarasu, nó là một lợi thế khổng lồ, nhưng một khi chuyện này lan rộng thì lợi thế đó sẽ lập tức biến mất.\n\nShirokarasu từng coi Bước Qua Mặt Sau là một tài sản quan trọng giúp ích cho tương lai của Odemaru.\n\nChỉ cần học thêm một chút để nắm vững kiến thức bậc trung học phổ thông, chắc chắn Odemaru sẽ được nhảy lớp vào đại học ma pháp. Sau đó công bố \"Bước Qua Mặt Sau\" và tạo dựng tên tuổi với tư cách nhà nghiên cứu thì sẽ yên ổn cả đời. Ngay cả xuất thân mờ ám thời thơ ấu, tùy cách xử lý cũng có thể biến thành một câu chuyện đẹp.\n\nShirokarasu đã cất công tính toán để Odemaru có thể thoát khỏi bóng tối, bước đi trong thế giới tươi sáng.\n\nVậy mà Odemaru lại chỉ mải bày trò ngớ ngẩn với bạn bè, phá hỏng luôn tấm vé ưu đãi bước ra thế giới bên ngoài."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 135,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "青の魔女はあの有名なオコジョ教授と親交が深い。青の魔女に裏渡りを見られたならば、遠からず教授によって裏渡りのやり方が解き明かされてしまう。\n\nもちろん、尾出丸おでまるがその劣悪な出生に反し性根が真っ直ぐで、自らの賢さを全く鼻にかけず、秘密を惜しみなく友人と共有し、何よりも恩や友情を貴んでいるのはとても誇らしい。\n\n尾出丸おでまるは良い子なのだ。\n\n墨太ぼくたも言葉を弄し賢しらに相手を煙に巻こうとする悪癖があるが、身内の危機には体が動く。仲間内の和を貴ぶ良い子だ。\n\nだからこそ軽率な振る舞いに怒りが湧く。",
+      "vi_text": "Lam Phù Thủy có mối quan hệ rất thân thiết với Giáo sư Chồn Tuyết đó. Một khi đã để Lam Phù Thủy trông thấy Bước Qua Mặt Sau, không bao lâu nữa giáo sư sẽ giải mã ra cách làm của nó.\n\nTất nhiên, việc Odemaru dù có xuất thân tồi tệ nhưng bản tính vẫn ngay thẳng, hoàn toàn không kiêu căng vì trí thông minh của mình, sẵn lòng chia sẻ bí mật với bạn bè và trên hết là biết trân trọng ân nghĩa cùng tình bạn quả thực rất đáng tự hào.\n\nOdemaru là một đứa trẻ tốt.\n\nBokuta tuy có tật xấu hay dẻo miệng, tỏ vẻ khôn ngoan để đánh lạc hướng người khác, nhưng khi người thân gặp nguy hiểm thì cơ thể lại tự khắc hành động. Thằng bé là một đứa trẻ tốt biết coi trọng sự hòa thuận giữa bạn bè.\n\nChính vì vậy mà hành động khinh suất đó càng khiến cơn giận dâng lên."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "充分に表の世界で栄達できる子供たちなのに、なぜ悪さを辞めないのか？\n\n「まあまあオヤジさん、落ち着いてくだせぇよ。青の魔女とも約束したんでね。アッシらみんな、もう悪さはしないって」\n\n「ボケが！　同じ約束を何度破れば気が済む！？　何度目だ？　ええ？　オークションだけの話じゃねぇぞ、増強剤チョロまかしもだ！」\n\n「アッ……いえね、魔力水増ししねぇと変身できないんで。つい」\n\nペロリと舌を出し愛嬌で誤魔化そうとする淳史あつしの額に、白鴉はデコピンを喰らわせた。",
+      "vi_text": "Chúng đều là những đứa trẻ đủ khả năng thành đạt tại thế giới bên ngoài, vậy tại sao vẫn không chịu bỏ việc làm chuyện xấu?\n\n\"Thôi nào ông chủ, bình tĩnh đi ạ. Bọn em cũng hứa với Lam Phù Thủy rồi mà. Hứa là cả đám sẽ không làm chuyện xấu nữa.\"\n\n\"Đồ đần! Còn định thất hứa bao nhiêu lần mới vừa lòng hả!? Lần thứ mấy rồi? Hả? Không chỉ có chuyện đấu giá đâu, cả chuyện trộm thuốc tăng cường nữa đấy!\"\n\n\"À...thì, tại không bơm thêm ma lực thì em không biến hình được. Nên mới lỡ tay.\"\n\nAtsushi thè lưỡi, cố dùng dáng vẻ đáng yêu để đánh trống lảng, nhưng ngay lập tức bị Shirokarasu búng thẳng một cái vào trán."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "再三に渡って悪さはするな、勉強をしろ、渡鴉以外で友達を作れ、と言っているのに、三人の心には中々響かない。\n\n特に淳史あつしは手癖が悪く、目端を利かせ色々な悪さに率先して飛び込んでいく。\n\n良く言えば気配りができ、細々とした労働を惜しまず、行動力がある、という事でもあるから、改心すれば素晴らしい美点になる。\n\nだが恵まれた才覚を魔力増強薬をくすねる事に使っているようでは将来が危ぶまれる。\n\n三人の魔力は50Kを超える。魔術師として身を立てるには充分な水準だ。",
+      "vi_text": "Dù đã nhắc đi nhắc lại nhiều lần rằng đừng làm chuyện xấu, hãy lo học hành và kết bạn bên ngoài Watarikarasu, nhưng những lời đó không hề lọt vào tai ba đứa.\n\nĐặc biệt là Atsushi, thằng bé có tật táy máy tay chân, lại tinh mắt nhanh nhạy nên luôn là người tiên phong cho những trò quậy phá.\n\nNói theo hướng tích cực thì đó là biết để ý xung quanh, không ngại những công việc lặt vặt và rất xông xáo, nên nếu chịu sửa đổi thì sẽ trở thành những ưu điểm tuyệt vời.\n\nNhưng nếu lại dùng tư chất trời cho đó vào chuyện đi chôm thuốc tăng cường ma lực thì tương lai thật đáng lo ngại.\n\nMa lực của cả ba đứa đều vượt quá 50K. Đó là mức quá đủ để lập nghiệp với tư cách ma thuật sư."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "魔力増強剤をキメればドラゴンにだって変身できる。勉学で身を立てるのに失敗しても、経歴ロンダリングして綺麗な履歴書を偽造すればドラゴン便をやれる。多忙な肉体労働だが実入りは良いし、人気職だ。\n\nしかし本人たちに真っ当な道を行く気が無いのでは、いくら表社会へ続くレールを敷いてやり、手を引いて連れて行こうとしてもどうしようもない。\n\n「勘弁して下さいよ、オヤジさん。ボクら今度こそ本当に改心しました。サイン貰っちゃったし」\n\n「オデ、もう書き取りの宿題サボんないど」\n\n「生キュアノスすげかったっスよ。アッシもこういうの作りてぇなあ、表社会で杖職人なろっかなーって思ったぐらいで。いやホントホント、真面目に」",
+      "vi_text": "Chỉ cần dùng một liều thuốc tăng cường ma lực là chúng có thể biến thành cả rồng. Dù có thất bại trên con đường học hành, chỉ cần tẩy trắng quá khứ rồi làm giả một bản sơ yếu lý lịch sạch đẹp là chúng cũng làm được nghề vận chuyển bằng rồng. Tuy là công việc lao động chân tay vất vả, nhưng thu nhập khá và rất được ưa chuộng.\n\nThế nhưng, nếu bản thân bọn trẻ không có ý định đi theo con đường lương thiện, thì dù có trải sẵn đường ray dẫn ra xã hội, hay nắm tay dắt đi chăng nữa thì cũng vô ích.\n\n\"Tha cho bọn em đi mà, ông chủ. Lần này bọn em thật sự biết lỗi rồi. Còn xin được cả chữ ký rồi mà.\"\n\n\"Em không trốn bài tập luyện viết nữa đâu mà.\"\n\n\"Kyanos ngoài đời đỉnh thật đấy ạ. Đến mức em còn nghĩ mình cũng muốn làm ra thứ như thế, hay là ra xã hội bên ngoài làm thợ làm trượng nhỉ. Không, thật đấy, em nói nghiêm túc mà.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "三匹のオコジョは口々に反省と改心をアピールしてくる。\n\n白鴉は罵声をグッと飲み込んだ。\n\n嘘つけどうせまたやるだろう、なんて言葉を子供に言ってはいけない。それは時に子供を深く深く傷つけ、大人への信頼を失わせる（と、育児本に書いてあった）。\n\n荒くれ者を300人躾けるより、子供を３人躾ける方がずっと難しい。\n\n白鴉は腕組みして渋面を作り、しばらく三人の反省アピールに耳を傾けてから、深く溜息を吐いて沙汰を下した。",
+      "vi_text": "Ba chú chồn tuyết tranh nhau bày tỏ sự hối lỗi.\n\nShirokarasu nén chặt tiếng chửi rủa lại.\n\nKhông được nói với trẻ con những câu như \"Nói dối, đằng nào cũng tái phạm thôi\". Những lời như thế đôi khi sẽ làm trẻ tổn thương vô cùng sâu sắc và đánh mất niềm tin vào người lớn (sách dạy nuôi con viết vậy).\n\nUốn nắn 3 đứa trẻ còn khó hơn nhiều so với uốn nắn 300 gã côn đồ.\n\nShirokarasu khoanh tay nhăn mặt, lắng nghe màn trình bày hối lỗi của ba đứa một lúc rồi thở dài một hơi sâu và đưa ra hình phạt."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「分かった分かった。まずは出納係のトコ行って魔力増強剤貰ってこい。今度はちゃんと許可出してある。それ飲んで人間に戻ったら今日から一週間毎日保母さんの飯作り手伝え。朝と晩だけでいいから」\n\nえ～？　という不満の声が上がったので、白鴉は生意気な三匹の頬をつついた。\n\n「ハイが言えないのか、この口は。二週間に延長だ。二週間真面目にやれば反省を認めて小遣い半額で済ませてやる。途中でサボったら小遣い無し。ほら行け」\n\n白鴉がシッシッと手を振ると、三匹のオコジョは物凄く文句を言いたそうな顔をしながらも、しかし口答えせずにチョロチョロと部屋を出ていった。\n\n三匹を見送り、椅子に背を預け天井を仰ぎぐったりしていると、入れ違いに舎弟頭が入ってきた。",
+      "vi_text": "\"Biết rồi, biết rồi. Trước tiên ra chỗ thủ quỹ lấy thuốc tăng cường ma lực đi. Lần này đã cho phép đàng hoàng rồi đấy. Uống xong trở lại thành người thì từ hôm nay, trong vòng một tuần, ngày nào cũng phải phụ cô bảo mẫu nấu cơm. Chỉ cần bữa sáng với bữa tối thôi.\"\n\nThấy cả ba cất tiếng \"Hả~?\" đầy bất mãn, Shirokarasu liền chọc vào má ba đứa nhóc láo toét.\n\n\"Cái miệng này không biết nói vâng à? Tăng lên hai tuần. Nếu làm tử tế đủ hai tuần thì sẽ công nhận là biết hối lỗi, chỉ cắt một nửa tiền tiêu vặt thôi. Nếu trốn việc giữa chừng thì khỏi có tiền tiêu vặt luôn. Mau đi đi.\"\n\nShirokarasu xua tay đuổi đi, ba chú chồn tuyết làm vẻ mặt như muốn cằn nhằn, nhưng không dám cãi lại lời nào mà lon ton chạy ra khỏi phòng.\n\nTiễn ba đứa đi xong, Shirokarasu đang ngả lưng ra ghế, ngửa cổ nhìn trần nhà với vẻ rũ rượi thì đúng lúc đó, gã đội trưởng đàn em bước vào."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "舎弟頭はヘラヘラ笑いながら言う。\n\n「聞いてましたよ。オヤジも子育て大変っすねぇ」\n\n「……うるせぇ」\n\n「なんすかアレ。全然罰になってないじゃないすか。ゲロ甘っすよ。俺だったらアイツら連れて青の魔女に頭下げに行」\n\n全てを言う前に、白鴉は舎弟頭の顔面に裏拳を叩き込んだ。",
+      "vi_text": "Gã đội trưởng đàn em vừa cười nhăn nhở vừa nói.\n\n\"Em nghe thấy hết rồi. Ông chủ nuôi trẻ cũng vất vả thật nhỉ.\"\n\n\"...Im mồm.\"\n\n\"Cái kiểu đó là sao vậy? Chẳng giống hình phạt tí nào. Quá nhẹ tay rồi đấy. Nếu là em, em đã lôi bọn chúng đến chỗ Lam Phù Thủy cúi đầu xin...\"\n\nTrước khi câu nói kịp dứt, Shirokarasu đã vung mu bàn tay đánh thẳng vào mặt gã đội trưởng đàn em."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "舎弟頭は吹っ飛んで壁に叩きつけられ、床に転がり、呆然として鼻血を手でおさえる。\n\n自分が何故殴られたかも分かってない馬鹿に、白鴉は冷たく言う。\n\n「いつから俺に意見できる身分になったんだ？　あ゛？」\n\n「す、すんません……」\n\n「カーペットに血を落とすなよ。で、何の報告だ？」",
+      "vi_text": "Gã đội trưởng đàn em bị đánh văng đi, đập mạnh vào tường rồi lăn xuống sàn, ngơ ngác đưa tay bịt mũi đang chảy máu.\n\nNhìn tên ngốc thậm chí còn chưa hiểu tại sao mình bị đánh, Shirokarasu lạnh lùng nói.\n\n\"Từ bao giờ mày có tư cách góp ý với tao thế? Hả?\"\n\n\"X-xin lỗi ạ...\"\n\n\"Đừng để máu nhỏ xuống thảm đấy. Rồi, có chuyện gì báo cáo?\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "「あの、身代金は払わないって連絡が来ました」\n\n「そうか。で？」\n\n「どう対応すればいいかと……」\n\n「いちいち聞くなそんなモン。いつも通りでいい。右手を切り落として送れ。それでも払わないなら左手もだ。分かったら失せろ」\n\n「うす……」",
+      "vi_text": "\"Dạ, bên kia vừa báo lại là sẽ không trả tiền chuộc.\"\n\n\"Vậy à. Rồi sao?\"\n\n\"Em muốn hỏi nên xử lý thế nào ạ...\"\n\n\"Mấy chuyện đó đừng có cái gì cũng hỏi. Làm như mọi khi là được. Chặt bàn tay phải gửi sang. Nếu vẫn không chịu trả thì chặt luôn tay trái. Hiểu rồi thì biến đi.\"\n\n\"Vâng ạ...\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 235,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233,
+        235
+      ],
+      "jp_text": "舎弟頭はよろよろと部屋を出て行った。\n\n子供に汚い部分を見せ過ぎないようにしているのが悪いのかも知れない、と白鴉は煙草に火をつけながら考える。\n\nあの三人は、渡鴉をダークヒーローか何かだと思っているフシがある。\n\n渡鴉はクズの集まりだといくら言っても聞こうとしない。学者でも杖職人でも何でもいい、渡鴉にだけはなるなと言っても話を聞かない。困ったものだ。\n\n世の中の善も悪も知った上で、悪の道に行きたいというのなら仕方ない。\n\nしかし三人の改心が今度こそ本当であって欲しいと願う、闇組織の三代目首領であった。",
+      "vi_text": "Gã đội trưởng đàn em loạng choạng bước ra khỏi phòng.\n\nCó lẽ việc không cho bọn trẻ thấy quá nhiều mặt bẩn thỉu lại là sai lầm, Shirokarasu vừa châm điếu thuốc vừa nghĩ.\n\nBa đứa nhóc đó có vẻ đang coi Watarikarasu là phản anh hùng hay thứ gì đó tương tự.\n\nDù nói bao nhiêu lần rằng Watarikarasu chỉ là một ổ cặn bã, chúng cũng không chịu nghe. Bảo rằng làm học giả, thợ làm trượng hay bất cứ nghề gì cũng được, riêng Watarikarasu thì đừng gia nhập, chúng cũng bỏ ngoài tai. Thật là hết cách.\n\nNếu đã biết rõ cả thiện lẫn ác trên đời mà vẫn muốn bước vào con đường xấu xa thì cũng đành chịu.\n\nThế nhưng, thủ lĩnh đời thứ ba của tổ chức ngầm vẫn thầm mong rằng, lần này, sự hối cải của cả ba đứa sẽ là thật lòng."
+    }
+  ]
+}

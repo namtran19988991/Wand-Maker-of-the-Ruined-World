@@ -97,6 +97,7 @@
 | 小林寛太 | **Kobayashi Kanta** | Người sáng lập phái Kobayashi Ittou-ryuu, cựu đội trưởng tự vệ Yaizu mang thể chất khiếm khuyết định hình ma lực; anh rể và cộng sự của Ma Kiếm Pháp Sư (Chương 113). |
 | 子兎ミミナガ | **Kousagi Miminaga** | Ma nhân tai thỏ mang dáng vẻ phụ nữ trẻ (thực tế hơn 80 tuổi), con gái Đại Lang Okyaku và Usagi Itsuwara, học trò Thợ săn Murakumo (Chương 113). |
 | ウォルト・マイヤーズ | **Walt Myers** | Nhà ngôn ngữ học ma pháp, sử gia và nhà thơ tiêu biểu của thế kỷ 21; tác giả tập thơ ma pháp ngữ đầu tay 'Shooting Star Stair', có đóng góp lớn đưa ma pháp ngữ thành ngôn ngữ chung toàn thế giới. |
-| アッちゃん / アッシ | **Acchan** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé lém lỉnh, tự xưng 'mình' và tự hào chạy rất nhanh. |
-| オデっち / オデ | **Odecchi** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé nhút nhát, hay lắp bắp. |
-| ボッくん / ボク | **Bokkun** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé điềm tĩnh, phụ trách chọn lọc bảo vật vừa kích cỡ cơ thể để lấy trộm. |
+| アッちゃん / アッシ / 淳史 (あつし) | **Acchan / Atsushi** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé lém lỉnh, tự xưng 'mình' và tự hào chạy rất nhanh. |
+| オデっち / オデ / 尾出丸 (おでまる) | **Odecchi / Odemaru** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé nhút nhát, hay lắp bắp. |
+| ボッくん / ボク / 墨太 (ぼくた) | **Bokkun / Bokuta** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé điềm tĩnh, phụ trách chọn lọc bảo vật vừa kích cỡ cơ thể để lấy trộm. |
+| 三代目白鴉 / 西牧鬼助 (にしうら きすけ) | **Shirokarasu đời thứ ba / Nishiura Kisuke** | Thủ lĩnh đời thứ ba của tổ chức ngầm Watarikarasu, điều hành chợ đen Tokyo; luôn mặc vest trắng hàng hiệu; xuất thân từ trại trẻ mồ côi của Watarikarasu sau khi cha mẹ mất vì bệnh mất bóng ở Tsushima; tàn nhẫn với người lớn nhưng rất bảo bọc trẻ mồ côi (Ch 118). |

@@ -166,3 +166,9 @@
 | Băng Siêu Trộm Chồn Tuyết (Bokkun, Acchan, Odecchi) | Lam Phù Thủy | **em** | **Lam Phù Thủy** | Hâm mộ cuồng nhiệt như gặp thần tượng, gọi danh hiệu 'Lam Phù Thủy', xưng 'em' (số nhiều 'bọn em') (Ch 117). |
 | Bokkun | Odecchi | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Odecchi' (Ch 117). |
 | Odecchi | Bokkun | **mình** | **cậu** | Nhóm ba kẻ trộm biến hình chồn tuyết; gọi trực tiếp biệt danh 'Bokkun' (Ch 117). |
+| Bokuta | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Trẻ mồ côi được Watarikarasu nuôi dạy; gọi là ông chủ (オヤジさん), xưng em (số nhiều bọn em), lễ phép nhưng hay khéo miệng bào chữa (Ch 118). |
+| Odemaru | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Trẻ mồ côi bị nhiễm khẩu khí ngô nghê từ gã đàn em cứu mình; gọi là ông chủ (オヤジさん), khi nói với ông chủ xưng em (chỉ dùng tui khi nói ngang hàng với bạn bè) và hay thêm đuôi đó (Ch 117–118). |
+| Atsushi | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Trẻ mồ côi láu cá, giọng điệu giang hồ đường phố (アッシ, っス); gọi là ông chủ (オヤジさん), xưng em (số nhiều bọn em) (Ch 117–118). |
+| Shirokarasu đời thứ ba (Nishiura Kisuke) | Băng Siêu Trộm Chồn Tuyết (Bokuta, Odemaru, Atsushi) | **—** | **mấy đứa** | [Nhắc đến: ba chú chồn tuyết / ba đứa / chúng] Trong thoại quát mắng hay gọi là đồ ngu/đồ ngốc/đồ đần và ẩn đại từ tự xưng theo nguyên tác; bên ngoài nghiêm khắc nhưng rất bảo bọc và lo cho tương lai ba đứa (Ch 118). |
+| Shirokarasu đời thứ ba (Nishiura Kisuke) | Gã đội trưởng đàn em (舎弟頭) | **tao** | **mày** | Lạnh lùng, áp đảo tuyệt đối; sẵn sàng đánh thẳng mặt khi đàn em vượt quyền góp ý chuyện nuôi dạy đám trẻ (Ch 118). |
+| Gã đội trưởng đàn em (舎弟頭) | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Đàn em cấp cao trong Watarikarasu; xưng em, gọi ông chủ; lúc đầu cười cợt trêu chọc nhưng lập tức cúi đầu phục tùng khi bị đánh cảnh cáo (Ch 118). |

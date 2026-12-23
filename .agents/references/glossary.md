@@ -145,6 +145,8 @@
 | 魔塵剣 | **Ma Phong Kiếm** | Kỹ thuật ma kiếm | Đòn kiếm ma pháp thế rút kiếm iai thấp của phái Kobayashi Ittou-ryuu tạo xoáy chém đen kịt, đủ sức chém nát năm viên đạn đá cùng lúc (Chương 113). |
 | 魔力成形不全体質 | **Thể chất khiếm khuyết định hình ma lực** | Thể chất đặc biệt | Thể chất bẩm sinh tuy có nhiều ma lực nhưng không thể định hình thành ma pháp; giúp miễn nhiễm hoàn toàn tác dụng phụ của ma kiếm nhưng vẫn nhận đủ phần cường hóa thể chất (Chương 113). |
 | グレムリン幾何学 | **Hình học Gremlin** | Học thuật / Ma pháp | Lĩnh vực nghiên cứu ứng dụng hình học vào Gremlin, là nền tảng giúp Yamagami Shouma chế tạo máy tính ma lực và mở đường để nhân loại tự tiến tới cơ cấu vô niệm. |
+| 裏渡り | **Bước Qua Mặt Sau** | Năng lực ẩn | Năng lực ẩn của ma pháp biến hình chồn tuyết (Bạch Thú) do Odemaru phát hiện; nhảy liên tục kích thích ma lực rồi lao vào góc nhọn để lặn vào thế giới mặt sau và đi xuyên vật thể (Ch 118). |
+| 裏世界 | **Thế giới mặt sau** | Khái niệm không gian | Lớp không gian ẩn mà sinh vật ma pháp Bạch Thú có thể lặn vào qua góc nhọn nhờ Bước Qua Mặt Sau, đối lập với thế giới bề mặt (表世界); chỉ lặn được ở tầng nông, ở lâu có cảm giác sắp chết đuối (Ch 118). |
 
 ---
 
@@ -344,6 +346,7 @@
 | 異形頭 | **Đầu Dị Hình** | Chủng tộc dị hình | Chủng loại người biến dị không có phần đầu từ cổ trở lên như Ma Kiếm Pháp Sư, thay vào đó là chuôi kiếm nhô ra từ mặt cắt cổ, vẫn hô hấp, nhìn, nghe và hút máu thịt qua ma kiếm (Chương 113). |
 | 変身者 (シェイプシフター) | **Shapeshifter** | Chủng tộc | Chủng tộc có khả năng biến hình; chủng tộc thật của Long Phù Thủy (hình dạng gốc là phụ nữ ngoài 30 tuổi nhưng thường biến thành rồng). |
 | 虎魔物ドゥン | **Ma vật hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
+| 白獣 | **Bạch Thú** | Sinh vật ma pháp | Sinh vật ma pháp thực sự đứng sau ma pháp biến hình chồn tuyết; ngoại hình giống hệt chồn tuyết nhưng sở hữu năng lực ẩn Bước Qua Mặt Sau (Ch 95, 118). |
 
 ---
 
@@ -510,7 +513,7 @@
 | 花の魔女の秘蜜 | Mật ngọt bí mật của Hoa Phù Thủy | Dược chất / Bí mật | Chất dịch màu vàng kim tiết ra từ cánh hoa của Hoa Phù Thủy, có vị ngọt thanh ngào ngạt, đem lại sinh lực dồi dào; thứ khiến nhiều kẻ sẵn sàng giết người để biết được. |
 | 秘伝のタレ | Nước sốt bí truyền | Dược phẩm / Thực phẩm | Hỗn hợp dịch dạ dày của nhiều loài ma vật do Hiệp hội Thợ săn Tohoku sáng chế; có tác dụng giải độc thịt ma vật sau khi ngâm từ 3-5 ngày để người thường ăn được. |
 | 構造色 (Kouzoushoku) | Màu cấu trúc | Khái niệm vật lý / Quang học | Màu sắc sinh ra từ cấu trúc vật lý vi mô làm tán xạ và khúc xạ ánh sáng chứ không nhờ sắc tố hóa học (như đĩa CD, cánh bướm Morpho, lông chim công). |
-| 魔力増強薬 / 魔力ドラッグ | **Thuốc tăng cường ma lực / Ma túy ma lực** | Dược phẩm ma pháp | Thuốc tinh luyện từ nhựa cây ma vật Treant do phe bồ câu Hiệp ước Hồ Biwa điều chế; giúp tăng ma lực tạm thời vượt giới hạn nhưng làm giảm ma lực tối đa và gây nghiện nặng ở người có ít ma lực. |
+| 魔力増強薬 / 魔力ドラッグ / 魔力増強剤 | **Thuốc tăng cường ma lực / Ma túy ma lực** | Dược phẩm ma pháp | Thuốc tinh luyện từ nhựa cây ma vật Treant do phe bồ câu Hiệp ước Hồ Biwa điều chế; giúp tăng ma lực tạm thời vượt giới hạn nhưng làm giảm ma lực tối đa và gây nghiện nặng ở người có ít ma lực. |
 | 磁覚 | **Từ giác** | Sinh học / Giác quan | Giác quan thứ sáu ở phần đầu con người và một số loài động vật giúp cảm nhận từ trường trong vô thức. |
 | 磁場逆再生機構 | **Cơ chế đảo ngược từ trường** | Thiết bị / Cơ chế | Thiết bị gồm quan tài dựng đứng dán đầy nam châm quay chậm để tác động biến đổi từ trường lên vùng đầu, dùng trong phương pháp rèn luyện ma lực. |
 | 魔力鍛錬棺 | **Quan tài rèn luyện ma lực** | Thiết bị ma pháp | Thiết bị dạng hộp đứng cỡ nhà vệ sinh di động gắn nam châm xung quanh và xoay bằng động cơ dây cót, sản xuất hàng loạt ở Tokyo để người dân rèn luyện ma lực. |
@@ -540,6 +543,7 @@
 | 魔獣学 | **Ma thú học** | Học thuật | Ngành/bộ môn nghiên cứu ma thú, nhất quán từ Chương 104 và 105. |
 | 活動保護 | **chế độ bảo trợ hoạt động** | Chế độ | Chế độ trợ cấp dành cho người có Giấy chứng nhận người siêu việt. |
 | 魔造酒ネクタル | **Rượu ủ ma pháp Nectar** | Đồ uống / Vật phẩm | Loại rượu cao cấp mang hương vị độc đáo được tạo ra bằng cách ủ chín thuốc hồi phục ma lực cho tới khi mất hẳn tính gây nghiện và khả năng hồi phục. |
+| ドラゴン便 | **Nghề vận chuyển bằng rồng** | Nghề nghiệp | Công việc vận chuyển hàng hóa bằng cách biến hình thành rồng; là nghề lao động chân tay bận rộn nhưng thu nhập khá và được ưa chuộng ngoài xã hội bề nổi (Ch 118). |
 
 ---
 

@@ -24,19 +24,21 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
    - Nếu người dùng chỉ rõ bản mới thay thế bản cũ: lưu bản mới và lập lại tiền kiểm, căn chỉnh, audit. Nếu có hai bản khác nhau chưa rõ chọn bản nào: giữ cả hai và hỏi người dùng.
    - Nếu đã có `[số].md`: tiếp tục từ bản đó khi được yêu cầu rà hoặc tiếp tục; chỉ thay thế toàn chương khi được yêu cầu dịch lại.
 2. **Nạp ngữ cảnh, bẫy từ cấm và rà xung đột tiền lệ:**
-   - Đọc lướt vài dòng đầu `.agents/resources/[số]_jp.txt` để kiểm tra xem đầu chương có nối tiếp trực tiếp cảnh cuối chương liền trước không, sau đó chạy **1 lệnh hợp nhất**:
+   - Đọc lướt vài dòng đầu `.agents/resources/[số]_jp.txt` để kiểm tra xem đầu chương có nối tiếp trực tiếp cảnh cuối chương liền trước không, sau đó chạy **tách riêng từng lệnh song song**:
      ```bash
-     python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt --pack
+     python -B .agents/skills/novel-translator/scripts/context_matcher.py .agents/resources/[số]_jp.txt
+     python -B .agents/skills/novel-translator/scripts/trap_scanner.py .agents/resources/[số]_jp.txt
+     python -B .agents/skills/novel-translator/scripts/precedent_search.py --check-conflicts .agents/resources/[số]_jp.txt
      ```
-     *(Thêm `--tail 6` khi đầu chương nối tiếp trực tiếp cảnh cuối chương trước; lệnh `--pack` tự động gom trọn Mục 1–4 ngữ cảnh/văn phong, Mục 5 bẫy từ cấm chế độ gọn từ `trap_scanner.py`, Mục 6 rà xung đột tiền lệ 5 chương gần nhất từ `precedent_search.py`, và Mục 7 đoạn nối mạch nếu có `--tail`. Nếu đầu ra lớn bị cắt `stdout`, thêm `-o .agents/resources/[số].context.md` rồi đọc trực tiếp tệp xuất ra.)*
+     *(Thêm `--tail 6` vào `precedent_search.py` khi đầu chương nối tiếp trực tiếp cảnh cuối chương trước; **không** ghép nhiều lệnh bằng `;` vào cùng 1 lệnh và **không** gộp bằng `--pack` để tránh đầu ra dài bị cắt `stdout` phải đọc lại qua file output. Nếu một lệnh riêng lẻ vẫn quá dài bị cắt `stdout`, mới thêm `-o <file>` cho riêng lệnh đó.)*
    - Kiểm tra kết quả: nếu thiếu nguyên tác hoặc phát hiện xung đột lớn ở `glossary.md`/`characters.md` cần người dùng chốt, giải quyết trước khi dịch.
 3. **Phân tích sâu nguyên tác, nạp kỹ thuật diễn đạt & tra cứu bổ sung:**
-   - Đọc toàn văn `[số]_jp.txt` kết hợp kết quả `--pack` để xác định người nói, người nghe và nghĩa trong từng đoạn; làm rõ các mục *Khớp một phần* ở Mục 1 và đối chiếu cột *Ghi chú & Thái độ* của `relationships.md` ở Mục 2 để phân biệt xung đột thật với thay đổi xưng hô theo giai đoạn hoặc cảm xúc của cảnh.
+   - Đọc toàn văn `[số]_jp.txt` kết hợp kết quả của 3 lệnh trên để xác định người nói, người nghe và nghĩa trong từng đoạn; làm rõ các mục *Khớp một phần* ở Mục 1 và đối chiếu cột *Ghi chú & Thái độ* của `relationships.md` ở Mục 2 để phân biệt xung đột thật với thay đổi xưng hô theo giai đoạn hoặc cảm xúc của cảnh.
    - Đọc trực tiếp toàn bộ [hướng dẫn diễn đạt](../../references/expression-guide.md) để áp dụng xuyên suốt Pha 1 → Pha 3 *(không cần gọi thêm `style_extractor.py --phase preflight --compact` sau khi đã đọc trực tiếp tệp)*.
    - **Tra cứu bổ sung phục vụ chất lượng bản dịch (chủ động chạy khi cần):**
      - *Quy chuẩn `style-guide.md` (`1–10`):* dùng `style_extractor.py` và chỉ truyền các số mục còn thiếu ngoài Mục 4.1 mà chương có dấu hiệu liên quan; nếu cần từ `4` mục trở lên, chia làm 2 lệnh song song (tối đa `2–3` mục/lệnh) để tránh bị cắt stdout.
      - *Tiền lệ tên riêng, danh hiệu, thuật ngữ thế giới quan, hậu tố tiêu đề hoặc xưng hô cần nhất quán:* dùng `precedent_search.py --before [số] '<từ 1>' '<từ 2>' ...` (ưu tiên gộp từ khóa cho gọn, được phép tra thêm khi phát hiện cụm cần kiểm chứng — **không mở đọc toàn bộ file `.md` chương cũ** và **không gọi thừa `entity_recorder.py search` ở Pha 1**). **Tuyệt đối không** tra hay dùng tiền lệ để khóa cứng từ vựng đời thường (không gian sinh hoạt, đồ vật, hành động...); luôn dịch tự nhiên theo ngữ cảnh câu hiện tại.
-     - *Đào sâu ngữ cảnh/bẫy khi chế độ gọn `--pack` chưa đủ chi tiết:* được phép gọi `context_matcher.py` với `--all-relationships` / `--verbose --section ...`, `trap_scanner.py` với `--phrase` / `--verbose` / `--full`, hoặc `precedent_search.py --tail N [--bilingual]`.
+     - *Đào sâu ngữ cảnh/bẫy khi chế độ mặc định chưa đủ chi tiết:* được phép gọi `context_matcher.py` với `--all-relationships` / `--verbose --section ...`, `trap_scanner.py` với `--phrase` / `--verbose` / `--full`, hoặc `precedent_search.py --tail N [--bilingual]`.
    - Mặc định tin tưởng kết quả `context_matcher.py` đối với các mục không bị cảnh báo. Khi tài liệu tham chiếu (`glossary.md`, `relationships.md`, `characters.md`) xung đột với tiền lệ ở các chương gần nhất trong cùng bối cảnh/giai đoạn: **ưu tiên dùng từ/danh xưng theo tiền lệ của các chương gần nhất** (không tự sửa đè mục cũ) và báo rõ khi bàn giao ở Pha 5.
    - Chỉ mở phần liên quan của tài liệu tham chiếu khi CLI lỗi hoặc thiếu thông tin; nêu rõ tệp và lý do khi bàn giao ở Pha 5.
 4. **Lập hồ sơ tiền kiểm 2 tầng `.agents/resources/[số].preflight.json`:**

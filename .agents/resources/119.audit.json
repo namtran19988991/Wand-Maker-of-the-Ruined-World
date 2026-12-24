@@ -1,0 +1,432 @@
+{
+  "agent": "novel-editor",
+  "chapter": 119,
+  "aligned_sha256": "9f3231d5d688f4669663280dda21ddbd7e9e16ae08f721f52d4e530170ab38ec",
+  "summary": "Bản dịch chương 119 bám sát nguyên tác, sạch lỗi cơ học, giữ chuẩn hội thoại nhiều đoạn và hậu tố kính ngữ; hai cảnh báo 'vốn' của linter đều là dương tính giả ở thuật ngữ 'vốn hóa thị trường' và 'vốn nước ngoài'. Tuy nhiên vẫn có 53 chỗ cần sửa do lệch nghĩa cục bộ ('chốt' thay cho '落札', 'vòng tuần hoàn', 'chỉ thấp hơn', 'bạo phát', 'ứng viên'), sai kết hợp từ ('trải thân thể ảo dạng khí', 'chiếm lớn', 'viết ra nguyên liệu', 'xử lý hòa bình'), cú pháp dịch máy/phân từ lủng củng và lặp từ hoặc lệch nhẹ sắc thái thoại.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Kim Khoa Ngọc Trượng đã được CEO (giám đốc điều hành cao nhất) của \"Tập đoàn Võ Tiên\", một công ty công nghiệp Gremlin của Trung Quốc, chốt với giá 81 tỷ yên.",
+      "proposed_text": "CEO (giám đốc điều hành cao nhất) của \"Tập đoàn Võ Tiên\", một công ty công nghiệp Gremlin của Trung Quốc, đã trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên.",
+      "reason": "Đổi 'chốt' sang 'trúng đấu giá' để khớp đúng nghĩa đấu giá của '落札した', đồng thời chuyển sang câu chủ động để tránh tách xa động từ khỏi chủ ngữ do cụm đồng vị dài.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 2,
+      "line_approx": 7,
+      "current_text": "Khởi đầu của Tập đoàn Võ Tiên, bên đã chốt giá, bắt nguồn từ",
+      "proposed_text": "Tập đoàn Võ Tiên, bên đã trúng đấu giá, bắt nguồn từ",
+      "reason": "Đổi 'chốt giá' thành 'trúng đấu giá' khớp nghĩa '落札した' và bỏ cụm lặp nghĩa 'Khởi đầu của ... bắt nguồn từ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 9,
+      "current_text": "Nó trải thân thể ảo dạng khí ra, tập trung ở các khu đô thị của Trung Quốc.",
+      "proposed_text": "Nó lan rộng thân thể ảo dạng khí, chủ yếu quanh các khu đô thị của Trung Quốc.",
+      "reason": "Động từ 'trải... ra' không hợp với thực thể dạng khí ('ガス状の仮想身体を広げた'); đổi sang 'lan rộng' và chỉnh 'chủ yếu quanh' để khớp ý lan tỏa lấy đô thị làm tâm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 11,
+      "current_text": "Không ai sống sót dưới thế lực của Thao Thiết.",
+      "proposed_text": "Không ai sống sót trong phạm vi thế lực của Thao Thiết.",
+      "reason": "'Dưới thế lực của' bám sát mặt chữ '勢力下で' và nghe gượng trong tiếng Việt; đổi sang 'trong phạm vi thế lực của' tự nhiên và đúng nghĩa hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 13,
+      "current_text": "Vào vùng trống sự sống rộng lớn hình thành như thế, những người thoát nạn sống quanh đó đã đến định cư.",
+      "proposed_text": "Những người thoát nạn sống quanh đó đã đến định cư tại vùng trống sự sống rộng lớn hình thành như thế.",
+      "reason": "Đảo cụm trạng ngữ chỉ đích bị đặt nặng ở đầu câu theo trật tự Nhật sang sau động từ 'định cư' cho đúng mạch tự nhiên tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 15,
+      "current_text": "lập ra những trang trại của ma vật đã được thuần hóa thành gia súc...",
+      "proposed_text": "lập ra những trang trại nuôi ma vật đã được thuần hóa thành gia súc...",
+      "reason": "'Trang trại của ma vật' bám trợ từ 'の' gây cảm giác ma vật sở hữu trang trại; đổi sang 'trang trại nuôi ma vật' đúng nghĩa hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 17,
+      "current_text": "Trong số các trang trại ma thú này, trang trại có tổ chức chặt chẽ và quy mô lớn nhất do một nhóm người đứng đầu bởi những người siêu việt (tại địa phương gọi là \"Tiên\") lập nên. Họ từng chạy trốn Thao Thiết và ẩn mình ở vùng núi.",
+      "proposed_text": "Trong số các trang trại ma thú này, trang trại có tổ chức chặt chẽ và quy mô lớn nhất do một nhóm người lập nên, đứng đầu là những người siêu việt (tại địa phương gọi là \"Tiên\") từng chạy trốn Thao Thiết và ẩn mình ở vùng núi.",
+      "reason": "Bỏ cấu trúc bị động dịch máy 'đứng đầu bởi' và gộp lại vế định ngữ để tránh đại từ 'Họ' gây mơ hồ quy chiếu giữa cả nhóm người hay chỉ những người siêu việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 25,
+      "current_text": "Ấn Độ thịnh hành việc tận dụng da, xương, nanh và thịt lấy từ ma thú. Đây cũng là nước xuất khẩu lớn nhất ma vật hổ Dun, loài thú cưỡi xuất sắc.",
+      "proposed_text": "Ở Ấn Độ, việc sử dụng da, xương, nanh và thịt lấy từ ma thú rất thịnh hành. Đây cũng là nước xuất khẩu lớn nhất về ma vật hổ Dun, loài thú cưỡi xuất sắc.",
+      "reason": "Chỉnh lại khung chủ–vị cho tự nhiên ('Ở Ấn Độ, việc sử dụng... rất thịnh hành', đổi 'tận dụng' sát '利用' hơn) và thêm 'về' trước 'ma vật hổ Dun' cho đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 9,
+      "line_approx": 35,
+      "current_text": "Gremlin cất trong tổ càng nhiều và càng chất lượng thì càng chứng tỏ được với con cái rằng mình là con đực dinh dưỡng tốt, khỏe mạnh, sống lâu và mạnh mẽ.",
+      "proposed_text": "Gremlin cất trong tổ càng nhiều và càng chất lượng, con đực càng chứng tỏ được với con cái rằng mình có dinh dưỡng tốt, khỏe mạnh, sống lâu và mạnh mẽ.",
+      "reason": "Khôi phục chủ thể 'con đực' ở vế chính để đại từ 'mình' không bị trỏ nhầm về Gremlin, đồng thời thêm 'có' cho cụm 'có dinh dưỡng tốt' tròn nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 10,
+      "line_approx": 39,
+      "current_text": "lẻn vào tổ và tiện tay lấy Gremlin.",
+      "proposed_text": "lẻn vào tổ rồi lấy trộm Gremlin.",
+      "reason": "'Tiện tay lấy' mâu thuẫn với hành động chủ đích cải trang và lẻn vào tổ trước đó; đổi sang 'lấy trộm' khớp đúng nghĩa '失敬する' mà vẫn giữ văn phong phổ thông.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 43,
+      "current_text": "Ngoài ra, Tập đoàn Võ Tiên còn nuôi quy mô lớn, chủ yếu là những ma thú có đặc tính hữu ích liên quan đến Gremlin, chẳng hạn loài ma thú dù bị moi Gremlin ra",
+      "proposed_text": "Ngoài ra, Tập đoàn Võ Tiên còn tập trung nuôi quy mô lớn những ma thú có đặc tính hữu ích liên quan đến Gremlin, chẳng hạn loài dù bị moi Gremlin ra",
+      "reason": "Bỏ dấu phẩy ngắt gãy giữa động từ 'nuôi quy mô lớn' và tân ngữ 'những ma thú...', đồng thời lược 'ma thú' lặp lại ngay sau 'loài' để cân đối với vế liệt kê sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 45,
+      "current_text": "Nhờ vòng tuần hoàn đó,",
+      "proposed_text": "Theo đà đó,",
+      "reason": "Chuỗi đất -> nông sản -> người và ma thú -> Gremlin là chuỗi tuyến tính một chiều, không phải 'vòng tuần hoàn' khép kín; 'Theo đà đó,' khớp đúng sắc thái 'そんな流れで'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 49,
+      "current_text": "Nhờ phát hiện ra ma pháp hồi sinh và nhu cầu Gremlin hồn ma, thứ không thể thiếu cho ma pháp hồi sinh, tăng vọt, ngành công nghiệp ma thú đang thu hút sự chú ý.",
+      "proposed_text": "Ngành công nghiệp ma thú đang thu hút sự chú ý nhờ phát hiện ra ma pháp hồi sinh và nhu cầu tăng vọt về Gremlin hồn ma, thứ không thể thiếu cho ma pháp này.",
+      "reason": "Đưa mệnh đề chính lên trước để gỡ cụm trạng ngữ chồng nhiều tầng dấu phẩy, bổ sung 'về' cho 'nhu cầu về Gremlin hồn ma' và tránh lặp 'ma pháp hồi sinh'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 14,
+      "line_approx": 57,
+      "current_text": "nhưng nào là lãi chưa thực hiện, đường kháng cự giá hay income gain thì nghe xong tôi không hiểu gì. Bỏ thời gian học thì chắc sẽ hiểu, nhưng nếu có thời gian dành sức cho lĩnh vực mình không quan tâm như thế thì",
+      "proposed_text": "nhưng dù người ta có nói nào là lãi chưa thực hiện, đường kháng cự giá hay income gain thì tôi cũng không hiểu. Bỏ thời gian học thì chắc sẽ hiểu, nhưng nếu rảnh rỗi mà tốn sức như thế cho lĩnh vực mình không quan tâm thì",
+      "reason": "Sửa 'nghe xong' thành 'dù người ta có nói... cũng không hiểu' khớp đúng '言われても理解できない', đồng thời thay 'có thời gian' bằng 'rảnh rỗi' ('暇があったら') và đưa 'như thế' về ngay sau 'tốn sức' để hết lặp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 15,
+      "line_approx": 61,
+      "current_text": "phần phí kỹ thuật có lẽ chiếm lớn.",
+      "proposed_text": "phí kỹ thuật có lẽ chiếm phần lớn.",
+      "reason": "'Chiếm lớn' là cách kết hợp từ cụt và sai ngữ pháp tiếng Việt; chuyển thành 'phí kỹ thuật có lẽ chiếm phần lớn' tự nhiên và chính xác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 63,
+      "current_text": "nên đã viết ra toàn bộ bản thiết kế, nguyên liệu và cả phương pháp chế tạo",
+      "proposed_text": "nên đã ghi lại toàn bộ bản thiết kế, nguyên liệu và cả phương pháp chế tạo",
+      "reason": "Động từ 'viết ra' không kết hợp tự nhiên với danh từ 'nguyên liệu'; đổi sang 'ghi lại' khớp với việc ghi chép thông tin nguyên liệu, thiết kế và cách làm ('書き起こして').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 69,
+      "current_text": "Hiệu năng chỉ thấp hơn Kyanos hai thế hệ.",
+      "proposed_text": "Hiệu năng chỉ ở mức kém Kyanos hai thế hệ.",
+      "reason": "'Chỉ thấp hơn hai thế hệ' mang sắc thái thu nhỏ khoảng cách (tưởng không tệ lắm), ngược với nghĩa khiêm tốn/hạn chế của 'しか〜ない' trong nguyên tác; 'chỉ ở mức kém Kyanos hai thế hệ' trả lại đúng chiều sắc thái.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 79,
+      "current_text": "bắt đầu đại sự nghiệp là ngành công nghiệp cơ cấu vô niệm",
+      "proposed_text": "bắt đầu mảng kinh doanh lớn là công nghiệp cơ cấu vô niệm",
+      "reason": "'Đại sự nghiệp' nặng sắc thái Hán-Việt anh hùng hóa so với '大事業' (quy mô kinh doanh lớn); đổi sang 'mảng kinh doanh lớn' vừa đúng nghĩa vừa tránh lặp từ 'ngành'/'nghiệp'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 81,
+      "current_text": "Việc Tập đoàn Võ Tiên chế tạo cơ cấu vô niệm dựa trên cơ cấu vô niệm tôi làm khi tham khảo Gremlin Ma Vương, rồi các nước khác lại tham khảo thứ đó... chắc chắn sẽ diễn ra như vậy.",
+      "proposed_text": "Tập đoàn Võ Tiên chế tạo cơ cấu vô niệm dựa trên cơ cấu vô niệm tôi làm từ việc tham khảo Gremlin Ma Vương, rồi các nước khác lại tham khảo thứ đó... diễn biến như vậy chắc chắn sẽ xảy ra.",
+      "reason": "Sửa 'khi tham khảo' (dễ hiểu thành mốc thời gian) sang 'từ việc tham khảo' và bỏ chữ 'Việc' đầu câu bị trùng chức năng với '...chắc chắn sẽ diễn ra như vậy' ở cuối câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 20,
+      "line_approx": 83,
+      "current_text": "Nghĩ đến đó thì nên xem",
+      "proposed_text": "Xét đến điều đó thì nên xem",
+      "reason": "'Nghĩ đến đó' dịch bám mặt chữ 'それを考えれば' nghe hơi cứng như mốc thời gian trong suy nghĩ; 'Xét đến điều đó' tự nhiên và đúng ý suy luận.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 85,
+      "current_text": "Nhưng nếu chốt được Kim Khoa Ngọc Trượng thì",
+      "proposed_text": "Nhưng nếu trúng đấu giá Kim Khoa Ngọc Trượng thì",
+      "reason": "Sửa 'chốt được' thành 'trúng đấu giá' cho sát nghĩa '落札すれば' và thống nhất với Block 1.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 89,
+      "current_text": "vượt ngoài khả năng hiểu.",
+      "proposed_text": "vượt ngoài tầm hiểu biết.",
+      "reason": "'Khả năng hiểu' là cách dịch máy bám từ '理解を超えている'; đổi sang 'tầm hiểu biết' tự nhiên trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 23,
+      "line_approx": 97,
+      "current_text": "gắn giá trị cao cho cây trượng của mình",
+      "proposed_text": "khiến cây trượng của mình có giá trị cao",
+      "reason": "'Gắn giá trị cao cho' là lối dịch bám mặt chữ '高価値をつけ' lệch kết hợp từ tiếng Việt; diễn đạt trực diện bằng 'khiến cây trượng của mình có giá trị cao' mượt mà hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 99,
+      "current_text": "tôi có thể ném tiền vào chỗ nào đó tùy tiện cũng được,",
+      "proposed_text": "tôi ném tiền vào chỗ nào đó tùy tiện cũng được,",
+      "reason": "Lược 'có thể' bị lặp ý cho phép với 'cũng được' ở cuối vế.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 25,
+      "line_approx": 103,
+      "current_text": "Không biết làm sao nên tôi nhờ Mamono-kun, người đang đến thăm Okutama, tư vấn cách dùng tiền.",
+      "proposed_text": "Không biết làm sao, nhân lúc Mamono-kun ghé thăm Okutama, tôi nhờ anh ấy tư vấn cách dùng tiền.",
+      "reason": "Gỡ cụm đồng vị dịch máy ', người đang đến thăm Okutama,' thành trạng ngữ chỉ thời điểm tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 26,
+      "line_approx": 107,
+      "current_text": "Hiyori, người đã gặp đủ loại ma vật hệ hồn ma trong chuyến hành trình dài, hiểu về ma vật hơn",
+      "proposed_text": "Đã gặp đủ loại ma vật hệ hồn ma trong chuyến hành trình dài, Hiyori hiểu về ma vật hơn",
+      "reason": "Tránh cụm đồng vị nặng đầu 'Hiyori, người đã...' kẹp giữa chủ ngữ và vị ngữ theo vết cấu trúc định ngữ Nhật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 27,
+      "line_approx": 109,
+      "current_text": "rồi bị Hiyori, người đã mệt vì nói chuyện, bảo là phải chuẩn bị bữa tối nên cuộc trò chuyện bị cắt ngang.",
+      "proposed_text": "rồi vì nói chuyện đến mệt, em ấy bảo phải chuẩn bị bữa tối và cắt ngang cuộc trò chuyện.",
+      "reason": "Bỏ cấu trúc bị động kép ('bị Hiyori... bị cắt ngang'), cụm đồng vị gượng ', người đã mệt vì nói chuyện,' và tránh lặp lại tên 'Hiyori' ngay sau vế trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 28,
+      "line_approx": 111,
+      "current_text": "Tôi giữ anh ấy lại đúng lúc định ra về,",
+      "proposed_text": "Tôi giữ lại đúng lúc anh ấy định ra về,",
+      "reason": "Chuyển vị trí 'anh ấy' sang vế 'định ra về' để xóa mơ hồ thoáng qua xem ai là người định về.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 29,
+      "line_approx": 121,
+      "current_text": "Mamono-kun liền nói ra một mạch nhận xét của mình.",
+      "proposed_text": "Mamono-kun liền trình bày một mạch nhận xét của mình.",
+      "reason": "'Nói ra một mạch nhận xét' nghe hơi sượng kết hợp từ; 'trình bày một mạch nhận xét' mượt và khớp sắc thái 'つらつらと所見を述べる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 30,
+      "line_approx": 127,
+      "current_text": "Đúng là ấn tượng của tôi về các đại gia thời đại trước là họ đầu tư thật nhiều hoặc làm từ thiện thật nhiều.",
+      "proposed_text": "Đúng là trong ấn tượng của tôi, các đại gia thời đại trước đầu tư thật nhiều hoặc làm từ thiện thật nhiều.",
+      "reason": "Gỡ lối danh từ hóa lồng hai chữ 'là' ('Đúng là ấn tượng... là họ...') thành khung câu trực diện, gọn gàng hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 31,
+      "line_approx": 129,
+      "current_text": "Còn việc để dành làm tiết kiệm,",
+      "proposed_text": "Còn việc để dành tiết kiệm,",
+      "reason": "Bỏ chữ 'làm' thừa trong cụm 'để dành làm tiết kiệm'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 32,
+      "line_approx": 155,
+      "current_text": "Tôi không có mấy ấn tượng tốt về quyên góp.",
+      "proposed_text": "Tôi không có ấn tượng tốt lắm về quyên góp.",
+      "reason": "Đặt lại từ phủ định mức độ cho đúng trật tự tự nhiên tiếng Việt ('không có ấn tượng tốt lắm' thay vì 'không có mấy ấn tượng tốt').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 33,
+      "line_approx": 157,
+      "current_text": "Tôi cũng không rành rẽ gì, nhưng đúng là thỉnh thoảng có tin tức về việc bị khám xét.",
+      "proposed_text": "Tôi cũng không rành lắm, nhưng đúng là thỉnh thoảng có tin tức về mấy vụ khám xét.",
+      "reason": "'Không rành rẽ gì' hơi cộc so với giọng lịch sự của Mamono-kun ('詳しいわけではない'); đổi thành 'không rành lắm' và 'mấy vụ khám xét' để rõ nghĩa hơn thay vì khuyết chủ thể 'về việc bị khám xét'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 34,
+      "line_approx": 169,
+      "current_text": "loại Gremlin mới kiểu tính đàn hồi?",
+      "proposed_text": "loại Gremlin mới có tính đàn hồi?",
+      "reason": "'Kiểu tính đàn hồi' gượng kết hợp từ; 'có tính đàn hồi' tự nhiên và đúng ý giải thích hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 35,
+      "line_approx": 171,
+      "current_text": "nhưng tôi nghĩ vẫn là một lựa chọn được.",
+      "proposed_text": "nhưng tôi nghĩ vẫn là một lựa chọn ổn.",
+      "reason": "'Một lựa chọn được' nghe cụt; đổi sang 'một lựa chọn ổn' tự nhiên trong hội thoại và sát nghĩa '選択肢としてはアリ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 36,
+      "line_approx": 173,
+      "current_text": "đứng ra dẫn đầu mở viện nghiên cứu.",
+      "proposed_text": "đứng ra chủ trì mở viện nghiên cứu.",
+      "reason": "'Đứng ra dẫn đầu mở' chồng động từ gượng; 'đứng ra chủ trì mở' gọn và khớp nghĩa '音頭を取って'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 37,
+      "line_approx": 175,
+      "current_text": "Từ đó nghiên cứu Life Iron có đơm hoa kết trái hay không thì chưa rõ,",
+      "proposed_text": "Từ đó nghiên cứu Life Iron có ra kết quả hay không thì chưa rõ,",
+      "reason": "Nguyên tác dùng '芽が出る' (nảy mầm / mới có kết quả bước đầu), không nên nâng thành thành ngữ 4 chữ 'đơm hoa kết trái'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ"
+    },
+    {
+      "id": 38,
+      "line_approx": 177,
+      "current_text": "Mamono-kun nêu ra nhiều ứng viên,",
+      "proposed_text": "Mamono-kun nêu ra nhiều gợi ý,",
+      "reason": "'Ứng viên' chỉ phù hợp với người/thí sinh, dịch máy từ '候補'; ở đây là các phương án đầu tư nên dùng 'gợi ý'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 39,
+      "line_approx": 179,
+      "current_text": "tôi nhận ra cái nào cũng nghe quen,",
+      "proposed_text": "tôi nhận ra cái nào cũng quen tai,",
+      "reason": "Tránh lặp động từ 'nghe' ngay sát 'Nghe anh ấy nói' ở đầu câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 40,
+      "line_approx": 191,
+      "current_text": "Nếu không thích quyên góp thì sở thích chẳng hạn?",
+      "proposed_text": "Nếu không thích quyên góp thì chi vào sở thích thì sao?",
+      "reason": "Tránh lặp 'chẳng hạn' ở hai câu hỏi liên tiếp ('sở thích chẳng hạn? ... sưu tầm trượng 0933 chẳng hạn,') và dùng khung hỏi tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 41,
+      "line_approx": 201,
+      "current_text": "\"Ma thú tốt đấy.\"",
+      "proposed_text": "\"Ma thú được lắm đấy.\"",
+      "reason": "'Ma thú tốt đấy' bám chữ '良い' nghe cứng và lệch sắc thái chào mời vui vẻ ('良いですよ？ 魔獣'); 'Ma thú được lắm đấy' tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 42,
+      "line_approx": 203,
+      "current_text": "\"Hả, đó không phải là Mamono-kun thiên vị à?\"",
+      "proposed_text": "\"Hả, không phải do Mamono-kun thiên vị à?\"",
+      "reason": "Bỏ đại từ 'đó' và đổi khung hỏi trực diện để hết kiểu dịch bám 'じゃないか/じゃなくて'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 43,
+      "line_approx": 209,
+      "current_text": "có cả sự nghiệp hòa bình loại trừ cạnh tranh mà.",
+      "proposed_text": "có cả dự án hòa bình loại trừ cạnh tranh mà.",
+      "reason": "'Sự nghiệp' quá trang trọng, lệch sắc thái '事業' (ở đây chỉ chương trình/mảng công việc xã hội như đã dịch 'dự án'/'ngành' ở các đoạn khác).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 44,
+      "line_approx": 217,
+      "current_text": "Loại trừ cạnh tranh chính là cái gọi là chiếm lĩnh địa bàn.",
+      "proposed_text": "Loại trừ cạnh tranh nôm na là chiếm lĩnh địa bàn.",
+      "reason": "Lược cụm dịch máy chồng hai chữ 'là' ('chính là cái gọi là') bằng 'nôm na là', vẫn giữ được sắc thái giải thích 'いわゆる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 45,
+      "line_approx": 227,
+      "current_text": "Về nguyên lý cơ bản, đó là tạo ra hệ sinh thái",
+      "proposed_text": "Nguyên lý cơ bản là tạo ra hệ sinh thái",
+      "reason": "Bỏ cụm 'Về..., đó' thừa không có đối tượng quy chiếu trước đó.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 46,
+      "line_approx": 229,
+      "current_text": "ở mức học đầu tiên trong sách giáo khoa,",
+      "proposed_text": "ở mức bài học đầu tiên trong sách giáo khoa,",
+      "reason": "Bổ sung 'bài' để hết cụt nghĩa trong cụm 'ở mức học đầu tiên' ('真っ先に習うレベル').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 47,
+      "line_approx": 233,
+      "current_text": "sát ngưỡng bạo phát",
+      "proposed_text": "sát ngưỡng mất kiểm soát",
+      "reason": "'Bạo phát' là nghĩa của '爆発/暴発' và nhuốm giọng truyện mạng, không đúng với '暴走' (ma pháp chạy loạn, mất kiểm soát).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 48,
+      "line_approx": 243,
+      "current_text": "Roper là ma vật trông như một khối xúc tu, giống Slime, sống ở vùng nước tối tăm ẩm ướt.",
+      "proposed_text": "Roper là ma vật trông như một khối xúc tu. Giống như Slime, nó sống ở vùng nước tối tăm ẩm ướt.",
+      "reason": "Tách thành hai câu để cụm 'giống Slime' không bị hiểu nhầm là bổ nghĩa cho 'một khối xúc tu', đồng thời thống nhất đại từ 'nó' với đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 49,
+      "line_approx": 245,
+      "current_text": "Mặt khác, khác với Slime,",
+      "proposed_text": "Mặt khác, không giống Slime,",
+      "reason": "Tránh lặp từ 'khác' liên tiếp ở hai vế sát nhau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 50,
+      "line_approx": 273,
+      "current_text": "chuyên xử lý hòa bình loại trừ cạnh tranh bằng ma vật. Công việc gồm chọn và nhân giống ma vật phù hợp với khu vực, thương lượng với cư dân địa phương, quản lý cho đến khi hệ sinh thái ổn định, tốn công mà cũng tốn tiền.",
+      "proposed_text": "chuyên phụ trách hòa bình loại trừ cạnh tranh bằng ma vật. Công việc gồm chọn và nhân giống ma vật phù hợp với khu vực, thương lượng với cư dân địa phương và quản lý cho đến khi hệ sinh thái ổn định; tốn công mà cũng tốn tiền.",
+      "reason": "Đổi 'xử lý' (không hợp kết hợp với 'hòa bình') sang 'phụ trách' khớp nghĩa '扱う', nối 'và' trước mục liệt kê cuối và thay dấu phẩy bằng dấu chấm phẩy trước nhận xét chung để tránh hiểu nhầm thành tính chất riêng của việc quản lý.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 51,
+      "line_approx": 279,
+      "current_text": "\"Vì vậy đó. Việc đầu tư cho nhà thiết kế đô thị ma vật lúc nào cũng được tiếp nhận. Hơn nữa hoàn toàn không có lãi...! Tiếc thật! Anh thấy làm nơi đầu tư thì sao, chỉ 10.000 yên thôi cũng được?\"",
+      "proposed_text": "\"Vì vậy đấy. Lúc nào cũng nhận đầu tư cho nhà thiết kế đô thị ma vật. Hơn nữa hoàn toàn không có lãi...! Tiếc thật! Anh thấy chọn làm nơi đầu tư thì sao, chỉ 10.000 yên thôi cũng được?\"",
+      "reason": "Chỉnh câu mở đầu ('Vì vậy đấy.'), bỏ kiểu bị động dịch máy 'Việc đầu tư... được tiếp nhận' sang lời nói tự nhiên và thêm 'chọn' vào 'Anh thấy chọn làm nơi đầu tư thì sao' cho mượt hội thoại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 52,
+      "line_approx": 297,
+      "current_text": "Nếu chỉ bằng đầu tư mà có thể tăng thêm những vùng đất thanh bình, mang vẻ đồng quê như Okutama,",
+      "proposed_text": "Nếu chỉ cần đầu tư mà có thể tăng thêm những vùng đất đồng quê thanh bình như Okutama,",
+      "reason": "Chỉnh 'chỉ bằng đầu tư' hơi cụt sang 'chỉ cần đầu tư' và bỏ cách nói gượng 'mang vẻ đồng quê' thành 'những vùng đất đồng quê thanh bình'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 53,
+      "line_approx": 299,
+      "current_text": "Tôi một mình gật đầu,",
+      "proposed_text": "Tôi tự mình gật đầu,",
+      "reason": "'Một mình gật đầu' bám sát chữ '一人頷き' nghe cứng; 'tự mình gật đầu' tự nhiên trong tiếng Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ]
+}

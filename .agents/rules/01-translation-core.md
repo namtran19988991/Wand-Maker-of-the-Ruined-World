@@ -13,10 +13,10 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 - **Ngôn ngữ đích**: Tiếng Việt (`vi`).
 - **Dịch đủ 100% & Khớp gốc tối đa**: Dịch trọn vẹn toàn bộ nội dung, giữ đúng ý tứ, ngữ khí và sắc thái nguyên tác; tuyệt đối **không tóm tắt, không lược bỏ, không tự ý phóng tác**.
-- **Không giải nghĩa ngầm & Bảo toàn ngữ pháp**: Giữ câu chữ mộc mạc, hàm súc tương xứng bản gốc (không thêm nguyên nhân, mục đích hay sắc thái ngoài chữ gốc), đồng thời giữ đủ thành phần ngữ pháp tiếng Việt. Khi nguyên tác tỉnh lược thành phần đã hiển minh trong câu hoặc ngữ cảnh liền kề mà thiếu nó câu Việt bị cụt lơ lửng, bù khung quy chiếu tối thiểu nhưng không suy diễn thêm thông tin mới. Quy chuẩn giọng văn, tầng từ vựng, nhịp câu và chống tô vẽ thực hiện theo [quy tắc văn phong](02-anti-ai-style.md).
+- **Không giải nghĩa ngầm & Bảo toàn ngữ pháp**: Bảo toàn trung thực ý nghĩa, quan hệ logic và sắc thái nguyên tác (không thêm nguyên nhân, mục đích hay sắc thái ngoài chữ gốc), đồng thời diễn đạt bằng văn viết tiếng Việt tròn câu, mạch lạc, đúng tầng văn bản (trần thuật – giải thích liền mạch chuẩn mực; hội thoại và phản ứng nhanh gọn sắc) và giữ đủ thành phần ngữ pháp tiếng Việt. Khi nguyên tác tỉnh lược thành phần đã hiển minh trong câu hoặc ngữ cảnh liền kề mà thiếu nó câu Việt bị cụt lơ lửng, bù khung quy chiếu tối thiểu nhưng không suy diễn thêm thông tin mới. Quy chuẩn giọng văn, tầng từ vựng, nhịp câu và chống tô vẽ thực hiện theo [quy tắc văn phong](02-anti-ai-style.md).
 - **Khoảng neo dung lượng hai đầu (Upper & Lower Reference Band)**: Tỷ lệ **số từ tiếng Việt trên số ký tự tiếng Nhật** trong `linter.py --aligned` là **công cụ hậu kiểm đối chiếu**, tuyệt đối không dùng để ép cắt chữ trong lúc đang chuyển ngữ:
   - **Khoảng chuẩn tự nhiên:** `0.50 – 0.85`.
-  - **Trần trên (`> 0.88`):** Mốc rà soát từ bồi và giải nghĩa ngầm. Sau khi đối chiếu, giữ cách diễn đạt đủ nghĩa và tự nhiên, kể cả khi vượt mốc vì thuật ngữ hoặc thành phần ngữ pháp cần thiết.
+  - **Trần trên (`> 0.88`):** Mốc rà soát từ bồi và giải nghĩa ngầm. Sau khi đối chiếu, giữ cách diễn đạt đủ nghĩa và tự nhiên, kể cả khi vượt mốc vì thuật ngữ, thành phần ngữ pháp cần thiết hoặc cần làm tròn khung câu giải thích tiếng Việt cho mạch lạc.
   - **Sàn dưới (`< 0.42` cho câu trần thuật đa thành phần):** Cờ rà soát lỗi tóm gọn thái quá, lược sót sắc thái gốc hoặc thiếu từ nối ngữ pháp.
 - **Giữ nguyên ngôi kể**: Giữ chính xác ngôi kể (ngôi thứ nhất, ngôi thứ ba, điểm nhìn trần thuật) như bản gốc.
 - **Giữ nguyên cấu trúc văn bản**:

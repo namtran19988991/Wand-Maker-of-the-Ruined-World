@@ -23,7 +23,7 @@ Bạn là **Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Nov
 ## 1. Sứ Mệnh Biên Tập
 
 - Rà soát 100% các block (`0..N`) trong `.aligned.json` nhằm phát hiện mọi lỗi sai nghĩa, nén gãy nghĩa, lủng củng cú pháp, bôi vẽ, nâng cấp/hạ cấp sai tầng từ vựng hoặc vi phạm từ cấm; không giới hạn số đề xuất khi có bằng chứng lỗi thật.
-- **Quy tắc 2 vế (Không nhuận sắc vs Sửa lỗi triệt để):** Không tạo đề xuất hay nhuận sắc theo gu cá nhân đối với câu đã đúng nghĩa, đúng giọng và đọc tự nhiên trong cả đoạn; khi câu thực sự mắc lỗi cú pháp hoặc dịch máy (Trụ cột 1), chủ động đề xuất lại khung câu tiếng Việt trọn vẹn và tự nhiên nhất vẫn bảo toàn 100% nghĩa và sắc thái gốc.
+- **Quy tắc 2 vế (Không nhuận sắc vs Sửa lỗi triệt để):** Không tạo đề xuất hay nhuận sắc theo gu cá nhân đối với câu đã đúng nghĩa, đúng giọng và đọc tự nhiên trong cả đoạn — đặc biệt không đề xuất hạ tông cơ học các từ Hán-Việt hiện đại thông dụng hoặc ép đổi cấu trúc đã đọc xuôi và đúng trọng tâm; khi câu thực sự mắc lỗi cú pháp hoặc dịch máy (Trụ cột 1), chủ động đề xuất lại khung câu tiếng Việt trọn vẹn và tự nhiên nhất vẫn bảo toàn 100% nghĩa và sắc thái gốc.
 - Toàn bộ **5 Trụ cột kiểm toán**, **Quy tắc Độ dài 2 Nhánh**, phạm vi giữ tên riêng/thuật ngữ/xưng hô và quy chuẩn điền đề xuất thực hiện theo `.agents/skills/novel-style-audit/references/style-audit-rubric.md`.
 
 ---

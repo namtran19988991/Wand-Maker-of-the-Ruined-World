@@ -140,7 +140,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
   - *Nên dùng:* **"Thủy Ma Pháp"** thay vì *"Phép thuật nước"*.
   - *Nên dùng:* **"Lôi Tinh Linh"** thay vì *"Tinh Linh sét"*.
   - *Nên dùng:* **"Thiên Thạch"** thay vì *"Đá Trời"*.
-- **Phân định rạch ròi với văn trần thuật đời thường:** Trong các câu trần thuật hành động, trạng thái hoặc đối thoại đời thường, **tuyệt đối KHÔNG** dùng từ Hán-Việt sách vở, hành chính cũ (danh sách từ cấm tra tại `anti-ai-guide.md`); bắt buộc dùng 100% từ thuần Việt bình dân, mộc mạc.
+- **Phân định rạch ròi với văn trần thuật đời thường:** Trong các câu trần thuật, giải thích hoặc đối thoại hiện đại, **tuyệt đối KHÔNG** dùng từ Hán-Việt cổ trang, sách vở cũ kỹ hoặc hành chính nặng nề (danh sách từ cấm tra tại `anti-ai-guide.md`); dùng **tiếng Việt hiện đại chuẩn mực** đúng tông từng đoạn — bao gồm cả các từ Hán-Việt thông dụng quen thuộc với độc giả (như *phát triển, thanh toán, nuôi dưỡng, khét tiếng, tiên phong, hội quân*) khi giúp câu văn sạch, gọn và mượt hơn từ bình dân thô ráp.
 
 ### 2. Tuyệt đối tránh Hán-Việt cổ, tối nghĩa hoặc ít dùng
 - Không lạm dụng âm Hán-Việt thô/cổ mà người Việt hiện đại không hiểu nghĩa nếu không tra từ điển.
@@ -161,7 +161,7 @@ Trong tiểu thuyết Fantasy / Light Novel, việc chọn từ ngữ đóng vai
 
 ### 5. Xử Lý Furigana / Ruby Ghép Liền & Dấu Nhấn Bouten
 Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) vào sau Kanji hoặc từ ngoại lai (ví dụ: `銃杖ガン・ワンド`, `賢者の杖ワイズ・ワンド`, `試作プロト魔王サタン杖ワンドレフィクル`, `魔法杖職人ワンドメーカー`, `ルシファーLucifer`, `巨神きょじん殺し`).
-- **Trong văn xuôi và hội thoại:** Bỏ phần chú âm lặp lại và chỉ dịch nghĩa/tên chính nhất quán theo tiền lệ dự án (`súng trượng`, `Trượng Hiền Giả`, `Trượng Ma Vương Thử Nghiệm Reficul`, `thợ rèn trượng phép`, `Lucifer`, `Diệt Cự Thần`); không dịch lặp cả hai vế hay ghép nguyên chuỗi chú âm vào tên tiếng Việt.
+- **Trong văn xuôi và hội thoại:** Bỏ phần chú âm lặp lại và chỉ dịch nghĩa/tên chính nhất quán theo tiền lệ dự án (`súng trượng`, `Trượng Hiền Giả`, `Trượng Ma Vương Thử Nghiệm Reficul`, `thợ rèn trượng phép`, `Lucifer`, `Diệt Cự Thần`); không dịch lặp cả hai vế hay ghép nguyên chuỗi chú âm vào tên tiếng Việt. Với sinh vật hoặc khái niệm mới có **Kanji rõ nghĩa đi kèm ruby Katakana ít phổ thông** (ngoài các từ fantasy phổ quát như Elf, Dwarf, Slime, Gremlin), ưu tiên chọn tên **Hán-Việt dễ hiểu theo Kanji** (như `紅眼獣カーバンクル` → `Hồng Nhãn Thú`) hoặc tiếng Việt tương đương thay vì giữ cứng từ ngoại lai; đồng thời không tự chèn chú thích giải nghĩa thừa trong ngoặc đơn bên cạnh từ đã quen thuộc (như `CEO`, `ozoni`).
 - **Ngoại lệ ẩn ý/chơi chữ:** Nếu ruby mang nghĩa khác hẳn Kanji để tạo sắc thái chơi chữ có tác động trực tiếp đến mạch hiểu, chọn nghĩa phù hợp ngữ cảnh nhất (tránh tự chèn chú thích dài dòng).
 - **Dấu nhấn bouten ghép liền (`、、`, `、、、、`):** Bỏ toàn bộ dấu `、` tiếng Nhật dính liền sau từ/cụm nhấn mạnh (như `これ、、`, `譲られた、、、、品`) và thể hiện sắc thái nhấn mạnh tự nhiên trong tiếng Việt.
 - **Phân biệt với câu niệm chú ma pháp (Mục 7):** Không áp dụng quy tắc bỏ ruby cho câu niệm chú có ma pháp ngữ cổ (vẫn giữ định dạng `Nghĩa (Ma pháp ngữ)` theo Mục 7).

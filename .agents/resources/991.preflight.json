@@ -1,0 +1,63 @@
+{
+  "chapter": 991,
+  "chapter_profile": {
+    "pov_and_tone": "Chương kiểm thử gồm 5 cảnh nối tiếp kết hợp 2 chế độ: thuyết minh bối cảnh khách quan, chuẩn văn viết ở cảnh 1 và cảnh 3; tự sự ngôi thứ nhất ('tôi' - Oori Kenshi) giọng tỉnh bơ, hài hước đời thường xen lời thoại sinh động ở cảnh 2, 4 và 5.",
+    "entity_pronouns": [
+      "Ba chồn tuyết (Bokkun, Acchan, Odecchi): dẫn truyện gọi 'cả ba', 'mấy đứa nhóc', 'mấy con chồn tuyết' hoặc 'chúng' (tránh 'lũ'); Oori đối thoại xưng 'tôi' - gọi 'mấy đứa'/'đám nhóc'.",
+      "Các loài ma vật/ma thú thuyết minh (Thao Thiết, Hồng Nhãn Thú, ma vật hổ Dun, Roper, Slime, chim sẻ túi): dẫn truyện khách quan dùng 'chúng'/'loài này'/'con đực - con cái'.",
+      "Cảnh 5: Oori với Tri Chu Phù Thủy xưng 'tôi' - gọi 'cô'/'Tri Chu Phù Thủy-san', chiều ngược lại 'tôi' - 'anh'/'Oori'; nhắc Hiyori dùng 'Hiyori'/'em ấy', nhắc Mokutan dùng 'Mokutan'/'con bé'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân tách chế độ thuyết minh khách quan (cảnh 1, 3) với tự sự hài hước/thoại đời thường (cảnh 2, 4, 5), tránh khẩu ngữ thô và đuôi đệm JP (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [3, 43, 87, 133],
+        "guardrail": "Giữ văn viết chuẩn, tránh từ thô sát nghĩa đen ('vỗ béo', 'moi ra', 'mất sạch', 'hễ') ở đoạn giải thích; ở tự sự ngôi 1 truyền sắc thái bằng động từ lõi thay vì ánh xạ cơ học tiểu từ JP, nhưng vẫn giữ tiểu từ hội thoại tự nhiên."
+      },
+      {
+        "focus": "Bỏ ruby ghép liền, bỏ chú giải thừa sau từ quen và viết thường thuật ngữ chung giữa câu (style-guide.md Mục 8.5, 8.6)",
+        "sample_lines": [3, 7, 17, 27, 99],
+        "guardrail": "Bỏ ruby lặp ('Thao Thiết', 'Hồng Nhãn Thú'), bỏ chú thích ngoặc đơn sau 'CEO', viết thường thuật ngữ chung giữa câu ('người siêu việt', 'chim sẻ túi', 'hòa bình loại trừ cạnh tranh') nhưng giữ viết hoa tên riêng và từ fantasy quốc tế ('Gremlin', 'Slime', 'Roper')."
+      },
+      {
+        "focus": "Sắp xếp cụm định ngữ dài và xử lý vế phụ ngắt dấu chấm trong đoạn giải thích (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [17, 27, 43, 105],
+        "guardrail": "Đưa mệnh đề chính lên sớm hoặc gộp vế điều kiện ngắt chấm khi bám cấu trúc Nhật gây nặng đầu/cụt mạch, nhưng không ép gộp câu ngắn nhấn mạnh có chủ ý ở cảnh 2 và 3."
+      },
+      {
+        "focus": "Trực diện hóa cảm xúc, khẩu khí tự sự và kiểm soát câu hỏi/từ cảnh báo ngữ cảnh (expression-guide.md Mục 2.3, 3.3)",
+        "sample_lines": [57, 67, 79, 155, 173],
+        "guardrail": "Dùng động từ/tính từ trực diện thay cho vỏ kể tên cảm xúc, tránh đuôi '...sao?' rập khuôn và đối chiếu bằng chứng JP trước khi giữ các từ cảnh báo ngữ cảnh ('cứ', 'lắm', 'vốn', 'nổi', 'ngay')."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 3,
+      "jp_sentence": "結局、金科玉杖は中国のグレムリン産業会社「武仙集団」のCEO（最高経営責任者）が810億円で落札した。これは前時代でいうところの1620億円に相当する。",
+      "locked_vietnamese": "Cuối cùng, Kim Khoa Ngọc Trượng đã được CEO của \"Tập đoàn Vũ Tiên\", một công ty công nghiệp Gremlin của Trung Quốc, đấu giá thành công với mức 81 tỷ yên. Con số này tương đương 162 tỷ yên ở thời đại trước.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Bỏ chú giải ngoặc đơn thừa sau CEO, giữ bị động tự nhiên đúng chủ đề Kim Khoa Ngọc Trượng ở đầu câu và dùng tiền lệ 'thời đại trước'; đã đọc xuôi VI rõ chủ thể."
+    },
+    {
+      "jp_start_line": 43,
+      "jp_sentence": "武仙集団は、他にもグレムリンを抉り出しても短期間で再生する魔獣や、グレムリンを喰らって自分のグレムリンをある程度の大きさまで肥育する魔獣など、グレムリン関連の有用な性質を持つ魔獣を中心に大規模飼育をしている。",
+      "locked_vietnamese": "Ngoài ra, Tập đoàn Vũ Tiên còn chăn nuôi quy mô lớn chủ yếu các loài ma thú có đặc tính hữu ích liên quan đến Gremlin, chẳng hạn như loài có thể tái tạo Gremlin trong thời gian ngắn dù bị khoét ra, hay loài ăn Gremlin để nuôi lớn viên Gremlin của chính mình đến một kích thước nhất định.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa mệnh đề chính lên sớm rồi liệt kê hai cụm định ngữ dài để tránh nặng đầu, dùng 'khoét ra' và 'nuôi lớn' thay cho từ thô 'moi ra', 'vỗ béo'; đã đọc xuôi VI rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 105,
+      "jp_sentence": "同じように、世界中の動物を一匹残らず全て魔物に変えてしまい、普通の動物を全て絶滅させたなら。街中で突発的に魔物が発生する、という事件は世界から消え去る事になる。",
+      "locked_vietnamese": "Tương tự như vậy, nếu biến toàn bộ động vật trên thế giới thành ma vật không sót một con nào và khiến động vật thông thường tuyệt chủng hoàn toàn, thì sự cố ma vật đột ngột xuất hiện giữa phố sẽ hoàn toàn biến mất khỏi thế giới.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Gộp vế điều kiện ngắt dấu chấm kiểu Nhật cho trọn mạch giải thích, tránh các cụm cấm 'sạch sành sanh' và 'biến mất sạch'; đã đọc xuôi VI rõ quan hệ điều kiện - kết quả."
+    },
+    {
+      "jp_start_line": 155,
+      "jp_sentence": "「男はデカくて強いのが好きなんです。蜘蛛の魔女さんとかデカくて強いし、しかも蜘蛛だし、俺の男心をくすぐり殺しそうですよ。もうね、大好き」",
+      "locked_vietnamese": "\"Đàn ông thích những thứ vừa to lớn vừa mạnh mẽ mà. Như Tri Chu Phù Thủy-san vừa to vừa mạnh, lại còn là nhện nữa, làm trái tim đàn ông của tôi xao xuyến không chịu được luôn. Thật sự cực kỳ thích đấy.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Giữ hậu tố '-san', tránh 'vả lại' và đuôi đệm thừa, giữ đúng nét khen chân thành pha hài hước trong khẩu khí của Oori; đã đọc xuôi VI tự nhiên."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "agent": "novel-editor",
+  "chapter": 991,
+  "aligned_sha256": "0ccc31751b3494d43f8c1aac930ac4d2645e78971a05242cae1851b3f64b7ab7",
+  "summary": "Bản dịch chương 991 bám sát nội dung gốc, giữ nhịp tự sự và khẩu khí hội thoại tự nhiên, sạch từ cấm cơ học và đúng quy chuẩn dấu câu, hậu tố kính ngữ. Cần xử lý 17 điểm lỗi chủ yếu thuộc nhóm kết hợp từ lệch trường nghĩa/đối tượng (như 'hưởng ứng tiếng gọi', 'Dưới phạm vi', 'loài bản địa', 'thú cưỡi ưu tú', 'Người đang kể') và một số cấu trúc bám cú pháp bị động hoặc định ngữ nặng kiểu Nhật.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Đó là quy mô tương đương ngân sách của một quốc gia vừa và nhỏ.",
+      "proposed_text": "Đó là quy mô ngân sách của một quốc gia vừa và nhỏ.",
+      "reason": "Bỏ từ bồi \"tương đương\" không có trong gốc (\"中小国家の国家予算規模だ\") để tránh lặp với \"tương đương\" ở câu liền trước và khắc phục cách ghép khập khiễng \"quy mô tương đương ngân sách\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 7,
+      "current_text": "Khởi nguồn của Tập đoàn Vũ Tiên, đơn vị trúng đấu giá, bắt đầu từ Thao Thiết, loài ma vật hạng Giáp 1 từng tàn phá Trung Quốc.",
+      "proposed_text": "Sự ra đời của Tập đoàn Vũ Tiên, đơn vị trúng đấu giá, bắt nguồn từ Thao Thiết, loài ma vật hạng Giáp 1 từng tàn phá Trung Quốc.",
+      "reason": "Tránh lặp nghĩa \"Khởi nguồn ... bắt đầu từ ...\" do dịch bám mặt chữ cặp \"始まりは ... に端を発する\"; đổi chủ ngữ sang \"Sự ra đời của...\" đi với \"bắt nguồn từ...\" cho gọn mạch và chính xác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 3,
+      "line_approx": 9,
+      "current_text": "Thao Thiết là loài ma vật nguy hiểm có thể ăn sinh vật sống để phát triển không giới hạn, và từng trải rộng cơ thể ảo dạng khí tập trung ở các khu vực đô thị của Trung Quốc. Trong suốt vài năm trước khi hưởng ứng tiếng gọi của Ma Vương mà rời sang Mỹ, nó đã mang cái chết đến cho vùng đất có bán kính vượt quá 500 km.",
+      "proposed_text": "Thao Thiết là loài ma vật nguy hiểm ăn sinh vật sống để phát triển không giới hạn, từng lan rộng cơ thể ảo dạng khí, chủ yếu tại các khu vực đô thị của Trung Quốc. Trong vài năm trước khi đáp lại tiếng gọi của Ma Vương mà rời sang Mỹ, nó đã mang cái chết đến cho vùng đất có bán kính vượt quá 500 km.",
+      "reason": "Sửa lỗi lệch trường nghĩa \"hưởng ứng tiếng gọi của Ma Vương\" (\"呼び声に応え\", từ \"hưởng ứng\" mang sắc thái phong trào/hành chính) thành \"đáp lại tiếng gọi\"; đồng thời đổi \"trải rộng ... tập trung ở\" vốn lệch kết hợp với dạng khí thành \"lan rộng ..., chủ yếu tại\" và bỏ \"có thể\", \"suốt\" thừa so với gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 11,
+      "current_text": "Dưới phạm vi hoành hành của Thao Thiết, không một ai sống sót.",
+      "proposed_text": "Trong phạm vi hoành hành của Thao Thiết, không một ai sống sót.",
+      "reason": "Sửa lỗi sai kết hợp giới từ \"Dưới phạm vi\" (bám mặt chữ \"下\" trong \"勢力下で\") sang \"Trong phạm vi\" đúng cách dùng tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 13,
+      "current_text": "Những người dân sống quanh khu vực từng thoát nạn đã đến khai hoang định cư trên vùng đất trống trải rộng lớn không còn sự sống vừa hình thành đó.",
+      "proposed_text": "Trên vùng đất rộng lớn không còn sự sống vừa hình thành đó, những người dân thoát nạn sống quanh khu vực đã đến khai hoang định cư.",
+      "reason": "Đưa bối cảnh vùng đất (thông tin cũ nối từ câu trước) lên đầu theo mạch gốc và xếp lại định ngữ để tránh hiểu nhầm \"khu vực từng thoát nạn\", đồng thời rút gọn chuỗi định ngữ chồng tầng \"trống trải rộng lớn không còn sự sống vừa hình thành đó\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 17,
+      "current_text": "Trong số các trang trại ma thú đó, cơ sở quy mô lớn và quy củ nhất được gây dựng bởi một nhóm dưới sự dẫn dắt của người siêu việt (ở địa phương gọi là \"Tiên\"), người từng ẩn mình nơi vùng núi để trốn chạy Thao Thiết.",
+      "proposed_text": "Trong số các trang trại ma thú đó, cơ sở quy mô lớn và quy củ nhất là do một nhóm người gây dựng, đứng đầu là một người siêu việt (ở địa phương gọi là \"Tiên\") từng ẩn mình ở vùng núi để trốn chạy Thao Thiết.",
+      "reason": "Bỏ cấu trúc bị động dịch máy \"được gây dựng bởi\", vỏ danh từ \"dưới sự dẫn dắt của\" và lỗi lặp gượng \"người siêu việt (...), người từng ẩn mình...\"; chuyển sang khung \"là do ... gây dựng, đứng đầu là ...\" gọn mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 7,
+      "line_approx": 25,
+      "current_text": "Họ cũng là nước xuất khẩu lớn nhất loài ma vật hổ Dun, một giống thú cưỡi ưu tú.",
+      "proposed_text": "Họ cũng là nước xuất khẩu lớn nhất về loài ma vật hổ Dun, một giống thú cưỡi xuất sắc.",
+      "reason": "Sửa lỗi lệch trường nghĩa \"thú cưỡi ưu tú\" (bám mặt chữ Hán-Nhật \"優秀\"; trong tiếng Việt \"ưu tú\" chủ yếu dùng cho người) thành \"thú cưỡi xuất sắc\", đồng thời thêm \"về\" để tách rành mạch \"xuất khẩu lớn nhất\" với đối tượng xuất khẩu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 33,
+      "current_text": "Con đực tích trữ những viên Gremlin đã rụng vào tổ. Để thu hút con cái.",
+      "proposed_text": "Con đực tích trữ những viên Gremlin đã rụng vào tổ để thu hút con cái.",
+      "reason": "Gộp vế chỉ mục đích \"Để thu hút con cái.\" vốn bị ngắt dấu chấm thành câu cụt rời rạc trong đoạn giải thích, giúp câu tròn ý và liền mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 9,
+      "line_approx": 35,
+      "current_text": "Số Gremlin tích trữ trong tổ càng nhiều và chất lượng càng cao, con đực càng chứng tỏ được với con cái rằng mình có thể trạng dinh dưỡng tốt, khỏe mạnh, sống lâu và cường tráng.",
+      "proposed_text": "Số Gremlin tích trữ trong tổ càng nhiều và chất lượng càng cao, con đực càng chứng tỏ được với con cái rằng mình có tình trạng dinh dưỡng tốt, khỏe mạnh, sống lâu và cường tráng.",
+      "reason": "Sửa cụm ghép gượng \"thể trạng dinh dưỡng tốt\" thành \"tình trạng dinh dưỡng tốt\" đúng kết hợp từ tiếng Việt và khớp gốc \"栄養状態が良く\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 43,
+      "current_text": "Ngoài ra, Tập đoàn Vũ Tiên còn chăn nuôi quy mô lớn chủ yếu các loài ma thú có đặc tính hữu ích liên quan đến Gremlin, chẳng hạn như loài có thể tái tạo Gremlin trong thời gian ngắn dù bị khoét ra, hay loài ăn Gremlin để nuôi lớn viên Gremlin của chính mình đến một kích thước nhất định.",
+      "proposed_text": "Ngoài ra, Tập đoàn Vũ Tiên còn tập trung chăn nuôi quy mô lớn các loài ma thú có đặc tính hữu ích liên quan đến Gremlin, chẳng hạn như loài dù bị khoét mất Gremlin vẫn có thể tái tạo trong thời gian ngắn, hay loài ăn Gremlin để nuôi lớn viên Gremlin của chính mình đến một kích thước nhất định.",
+      "reason": "Khắc phục chỗ kẹp từ gượng \"chăn nuôi quy mô lớn chủ yếu các loài ma thú\" bằng \"tập trung chăn nuôi quy mô lớn\"; đồng thời đảo vế \"dù bị khoét mất Gremlin vẫn có thể tái tạo trong thời gian ngắn\" đúng chiều thời gian và tránh hiểu nhầm chủ thể của \"bị khoét ra\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 45,
+      "current_text": "Một tập đoàn lớn tầm cỡ toàn cầu không gì có thể phủ nhận.",
+      "proposed_text": "Một tập đoàn lớn tầm cỡ toàn cầu không ai có thể phủ nhận.",
+      "reason": "Sửa chủ thể sai kết hợp \"không gì có thể phủ nhận\" (sự vật không thực hiện hành động phủ nhận) thành \"không ai có thể phủ nhận\" đúng nghĩa \"押しも押されぬ\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 71,
+      "current_text": "Người đang kể là Bokkun, thế nhưng vừa chuyển sang chủ đề trượng phép, Acchan và Odecchi cũng quên mất việc mình đang bị bắt mà bắt đầu xen vào.",
+      "proposed_text": "Đứa đang kể là Bokkun, thế nhưng vừa chuyển sang chủ đề trượng phép, Acchan và Odecchi cũng quên mất mình đang bị bắt mà bắt đầu xen vào.",
+      "reason": "Bokkun là chồn tuyết (ba con chồn tuyết \"三匹\", được nhân vật chính gọi là \"mấy đứa\" ở các câu sau), nguyên tác chỉ dùng danh từ hóa trung tính \"話していたのは\" chứ không gọi là \"Người\"; đổi sang \"Đứa đang kể\" và bỏ \"việc\" thừa cho đúng đối tượng và gọn câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 75,
+      "current_text": "Càng nghe, khóe miệng tôi lại càng nhếch lên.",
+      "proposed_text": "Càng nghe, khóe miệng tôi lại càng cong lên.",
+      "reason": "\"Khóe miệng nhếch lên\" trong tiếng Việt dễ mang sắc thái cười khẩy, mỉa mai hoặc đắc ý kiểu phản diện; đổi sang \"cong lên\" để khớp sắc thái vui vẻ, thích thú bất giác của \"口角が上がってしまう\" khi nghe đám nhỏ khen trượng của mình.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 87,
+      "current_text": "Nếu thả Roper vào hệ thống cống ngầm và để chúng sinh sôi đủ nhiều, thì dù Slime có phát sinh tự nhiên cũng sẽ thua trong cuộc cạnh tranh sinh tồn với loài bản địa là Roper rồi tự tiêu biến.",
+      "proposed_text": "Nếu thả Roper vào hệ thống cống ngầm và để chúng sinh sôi đủ nhiều, thì dù Slime có phát sinh tự nhiên cũng sẽ thua trong cuộc cạnh tranh sinh tồn với loài cư trú trước là Roper rồi tự tiêu biến.",
+      "reason": "Sửa lỗi dịch sai trường nghĩa \"先住種族\" thành \"loài bản địa\" vì chính câu này vừa nêu việc thả Roper vào cống ngầm (không phải loài gốc bản địa); đổi thành \"loài cư trú trước\" đúng nghĩa loài đến và chiếm cứ trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 119,
+      "current_text": "Tôi không tin vào mắt mình trước sự việc bất thường thản nhiên diễn ra trước mặt.",
+      "proposed_text": "Tôi không tin vào mắt mình khi chuyện bất thường diễn ra trước mặt như lẽ thường.",
+      "reason": "Sửa lỗi lệch chủ thể \"sự việc bất thường thản nhiên diễn ra\" (\"thản nhiên\" dùng cho thái độ chủ thể có ý thức, không ghép với \"sự việc\") và bỏ lặp \"trước ... trước mặt\", diễn đạt tự nhiên sắc thái \"目の前で平然と起きた\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 143,
+      "current_text": "Trong lúc hai đứa tôi đang ngồi nép sát bên nhau ngắm Mokutan cặm cụi tách hạt óc chó, Tri Chu Phù Thủy đang rảnh rỗi cõng con bé trên lưng bỗng bắt chuyện.",
+      "proposed_text": "Trong lúc hai đứa tôi đang ngồi nép sát bên nhau ngắm Mokutan cặm cụi tách hạt óc chó, Tri Chu Phù Thủy đang để con bé ngồi trên lưng, không có việc gì làm, lên tiếng bắt chuyện.",
+      "reason": "Tránh cách ghép \"đang rảnh rỗi cõng con bé trên lưng\" dễ hiểu nhầm thành hành động cõng vì rảnh, đồng thời đổi \"cõng\" sang \"để con bé ngồi trên lưng\" cho khớp cảnh Mokutan ngồi trên lưng nhện tách hạt (\"モクタンを背に乗せて\") và bỏ từ \"bỗng\" không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 171,
+      "current_text": "Khi tôi gật đầu chiều theo Mokutan vừa dừng tay tách hạt óc chó để lên tiếng tranh phần, con bé hài lòng phì mũi, phun ra một làn tia lửa.",
+      "proposed_text": "Thấy Mokutan vừa dừng tay tách hạt óc chó để lên tiếng tranh phần, tôi gật đầu chiều theo. Con bé hài lòng phì mũi, phun ra một làn tia lửa.",
+      "reason": "Tách khung định ngữ dài kiểu Nhật bám trực tiếp sau tên riêng (\"chiều theo Mokutan vừa dừng tay tách hạt óc chó để lên tiếng tranh phần\") sang mạch xuôi thời gian hai câu ngắn gọn, dễ đọc hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ]
+}

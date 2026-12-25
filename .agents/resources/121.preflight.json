@@ -1,0 +1,81 @@
+{
+  "chapter": 121,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ ba bám điểm nhìn Địa Ngục Phù Thủy (Yui): dẫn truyện trung tính, mạch lạc khi giải thích sinh thái đảo Fiji/Aikalevu và hồ sơ điều tra pháp sư khiển rối; hồi ức nghiêm trang, mộc mạc về Thánh nữ Rushe; đối thoại sôi nổi giàu năng lượng cùng cú bẻ lái hài hước ở đoạn kết.",
+    "entity_pronouns": [
+      "Địa Ngục Phù Thủy (Yui): dẫn truyện dùng 'Địa Ngục Phù Thủy' / 'cô' / 'cô ấy'; Hiyori gọi 'Yui-chan'; dân đảo Fiji gọi 'Người Có Sừng' (角の人).",
+      "Conrad ↔ Địa Ngục Phù Thủy: Conrad xưng 'tôi', gọi 'Địa Ngục Phù Thủy' / 'cô' (đùa gọi 'thuyền trưởng' / 'thưa sếp'); Địa Ngục Phù Thủy xưng 'tôi', gọi 'Conrad' / 'anh'.",
+      "Conrad ↔ Lam Phù Thủy: giữ tiền lệ Ch 72-73 và relationships.md — Conrad xưng 'tôi', gọi 'cô'; Hiyori xưng 'tôi', gọi 'Conrad' / 'anh'.",
+      "Cậu bé Eperi và dân đảo Fiji (Sisi, Lushana, Nalini): gọi Địa Ngục Phù Thủy là 'Người Có Sừng'; Eperi xưng 'cháu', Địa Ngục Phù Thủy gọi tên 'Eperi' (lúc giả làm ác quỷ dọa ăn thịt dùng 'ta'); dẫn truyện gọi 'người dân trên đảo' / 'bọn trẻ', tránh 'lũ'.",
+      "Aikalevu (アイカレヴ): ma vật hai mảnh vỏ khổng lồ sống lưỡng cư trên đảo Fiji, dẫn truyện gọi 'Aikalevu' / 'con đực' / 'con cái' / 'chúng'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển đổi chế độ văn bản giữa dẫn truyện giải thích khách quan, hồi ức bi tráng về Thánh nữ Rushe và hội thoại sôi nổi/hài hước (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          98,
+          254,
+          476
+        ],
+        "guardrail": "Giữ văn viết sạch, trung tính khi giải thích sinh thái và điều tra; giữ trang trọng mộc mạc không sến/cổ trang trong hồi ức Rushe; không dìm giọng oang oang của Yui hay làm khô cú đùa cuối chương."
+      },
+      {
+        "focus": "Xử lý ruby/furigana ghép liền, từ ngoại lai không cốt lõi và chơi chữ địa danh ở đoạn kết (expression-guide.md Mục 2.2, 3.1)",
+        "sample_lines": [
+          58,
+          220,
+          502
+        ],
+        "guardrail": "Bỏ ruby lặp (深淵金アビスゴールド → Abyss Gold, 世界的大流行パンデミック → đại dịch toàn cầu), Việt hóa khẩu lệnh ngoại lai (キャプテン, アイアイ、マム), nhưng giữ nguyên tên 'đảo Eromanga' để bảo toàn trọn vẹn trò chơi chữ tiếng Nhật."
+      },
+      {
+        "focus": "Cấu trúc định ngữ dài nặng đầu, câu hồi ức nhiều vế và quan hệ nhượng bộ đa tầng (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          66,
+          254,
+          350
+        ],
+        "guardrail": "Tách hoặc sắp lại trật tự chủ thể - vị ngữ khi định ngữ dài gây nặng đầu hoặc mờ chủ ngữ; giữ nguyên nhịp ngắt câu ngắn có chủ ý trong đoạn độc thoại quá khứ của Địa Ngục Phù Thủy."
+      },
+      {
+        "focus": "Quán ngữ, phép ví von cố định và kết hợp từ tự nhiên tránh bám mặt chữ (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          248,
+          332,
+          466
+        ],
+        "guardrail": "Chuyển thoát quán ngữ JP sang cách diễn đạt thuần Việt tương đương (生きながらにして死んだも同然, ミイラ取りがミイラになる, 折り合いをつける) mà không tự thay bằng thành ngữ 4 chữ khoa trương."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 66,
+      "jp_sentence": "地獄の魔女もあと90歳若ければ目を吸い寄せられ黄色い声を上げただろうアメリカが誇る勇者は、憂いを帯びた目で水平線に浮かぶフィジー諸島を見つめていた。",
+      "locked_vietnamese": "Nếu Địa Ngục Phù Thủy trẻ hơn 90 tuổi nữa, có lẽ cô cũng sẽ bị hút mắt mà reo lên phấn khích trước chàng dũng giả mà nước Mỹ tự hào. Anh đang nhìn về phía quần đảo Fiji hiện lên nơi đường chân trời với ánh mắt đượm buồn.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ siêu dài trước chủ ngữ thành 2 câu thuận mạch, tránh mờ chủ thể của 'trẻ hơn 90 tuổi nữa'; đã đọc xuôi VI tự nhiên, rõ chủ thể và giữ đúng sắc thái."
+    },
+    {
+      "jp_start_line": 254,
+      "jp_sentence": "生来の再生能力も魔法による回復も追いつかないほど懸命に、不眠不休で駆けずり回り、世界の暗がりで静かに消えて行こうとする命の僅かな光を大切に大切に救って回った。",
+      "locked_vietnamese": "Cô dốc sức chạy ngược chạy xuôi không ngủ không nghỉ, đến mức cả năng lực tái tạo bẩm sinh lẫn sự hồi phục bằng ma pháp đều không theo kịp, hết lòng nâng niu cứu lấy từng tia sáng mong manh của những sinh mạng đang lặng lẽ lụi tàn nơi góc tối của thế giới.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Đưa hành động chính lên trước vế chỉ mức độ để câu hồi ức nhiều tầng trôi chảy, giữ nguyên sức nặng xúc động mà không sến; đã đọc xuôi VI rõ mạch nhân-quả."
+    },
+    {
+      "jp_start_line": 332,
+      "jp_sentence": "地獄の魔女は速やかに情報収集を行い、ミイラ取りがミイラになる事を恐れ深入りせずアメリカへ飛んだ。",
+      "locked_vietnamese": "Địa Ngục Phù Thủy nhanh chóng thu thập thông tin, rồi vì lo ngại rơi vào cảnh đi săn lại hóa thành con mồi nên cô không dấn sâu thêm mà bay thẳng sang Mỹ.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Bỏ động từ rỗng hành chính (情報収集を行い → thu thập thông tin) và chuyển quán ngữ ミイラ取りがミイラになる sang hình ảnh tương đương; đã đọc xuôi VI tự nhiên, rõ chủ thể."
+    },
+    {
+      "jp_start_line": 498,
+      "jp_sentence": "コンラッドは真面目そのものの極めて真剣な顔で、日本語だと目を覆いたくなるようなひどい意味を持ってしまうその名前を口にした。",
+      "locked_vietnamese": "Với gương mặt hết sức đứng đắn và nghiêm túc, Conrad thốt ra cái tên mà trong tiếng Nhật lại mang một ý nghĩa tệ hại đến mức chỉ muốn che mắt lại.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Tránh từ phóng đại cấm và tránh lặp nghĩa gượng giữa 真面目そのもの và 極めて真剣, giữ sắc thái hài hước đối lập dẫn vào cú chốt tên đảo Eromanga; đã đọc xuôi VI mượt mà."
+    }
+  ]
+}

@@ -266,6 +266,7 @@
 | 還元機構 | **Cơ chế hoàn trả** | Cơ chế trượng phép | Một nhánh công nghệ tách từ cơ chế chống ma lực chảy ngược; khả năng cắt dòng chảy ngược thấp hơn cơ chế ngăn chặn nhưng hoàn trả lại một phần ma lực bị chảy ngược cho người dùng. |
 | 盗難防止呪い機構 / 呪い機構 | **Cơ chế nguyền rủa chống trộm / Cơ chế nguyền rủa** | Cơ chế trượng phép | Cơ chế nguyền rủa gắn vào trượng phép để chống trộm (từng xuất hiện ở Ch 76, 88), thực chất là dạng tùy chỉnh trang bị chuyên dụng nên không phù hợp với trượng mang đi đấu giá. |
 | 金科玉杖 (きんかぎょくじょう) | **Kim Khoa Ngọc Trượng** | Trượng phép | Trượng phép cao cấp do Oori Kenshi (0933) chế tác riêng cho phiên đấu giá quốc tế tại Tokyo, tích hợp cơ cấu vô niệm chính thức ra mắt lần đầu, giá chốt tối thiểu 5 tỷ yên kèm giấy bảo đảm của Lam Phù Thủy. |
+| 防魔服 | **Trang phục kháng ma pháp** | Trang bị | Trang phục kháng ma pháp kết tinh công nghệ Mỹ làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold, có độ co giãn cao chịu được biến hình qua lại giữa rồng và người. |
 
 ---
 
@@ -354,6 +355,7 @@
 | 白獣 | **Bạch Thú** | Sinh vật ma pháp | Sinh vật ma pháp thực sự đứng sau ma pháp biến hình chồn tuyết; ngoại hình giống hệt chồn tuyết nhưng sở hữu năng lực ẩn Bước Qua Mặt Sau (Ch 95, 118). |
 | 紅眼獣 (カーバンクル) | **Hồng Nhãn Thú** | Ma vật | Ma vật hạng Ất 2 to cỡ ô tô, giống thỏ, có Gremlin đỏ hai tầng trên trán, tự rụng và mọc lại; được Tập đoàn Vũ Tiên nuôi để lấy Gremlin (Ch 119). |
 | ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119, chờ duyệt). |
+| アイカレヴ (Aikalevu) | **Aikalevu** | Ma vật | Ma vật hai mảnh vỏ lưỡng cư khổng lồ sống thành đàn trên đảo Fiji; con đực hạng Giáp 3 cỡ ngôi nhà sống dưới biển, con cái hạng Ất 2 cỡ con bò sống trên cạn và quang hợp, chịu tác dụng ma pháp phì nhiêu nên cộng sinh với người dân Fiji. |
 
 ---
 
@@ -417,6 +419,7 @@
 | 武仙集団 | **Tập đoàn Vũ Tiên** | Tổ chức | Tập đoàn sản xuất Gremlin lớn nhất thế giới của Trung Quốc, khởi nguồn từ nhóm người siêu việt (Tiên) lánh nạn Thao Thiết; trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên (Ch 119, chờ duyệt). |
 | 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119, chờ duyệt). |
 | 山上研究所 | **Viện Nghiên Cứu Yamagami** | Viện nghiên cứu | Viện nghiên cứu do Yamagami Shouma thành lập, dự kiến vận hành từ mùa xuân năm 2112 (Ch 119, 120). |
+| バチカン不滅教団 | **Giáo đoàn Bất Diệt Vatican** | Tổ chức | Tổ chức từ thiện do một bộ phận người được Thánh nữ Rushe cứu khỏi bệnh mất bóng thành lập; Địa Ngục Phù Thủy là đoàn trưởng trên danh nghĩa. |
 
 ---
 
@@ -483,6 +486,8 @@
 | 秩父山中 | **Vùng núi Chichibu** | Địa danh | Khu vực núi Chichibu nơi đặt cơ sở cách ly và dự kiến xây trang trại nuôi Gazer-kun cùng ma vật hồn ma (Chương 108, 109, 110) |
 | 秩父牧場 | **Trang trại Chichibu** | Địa danh | Cơ sở chăn nuôi và nghiên cứu ma vật ở vùng núi Chichibu nơi Mamono-kun chuyển đến nhận công tác. |
 | 高峯文化会館 | **Nhà Văn Hóa Takamine** | Công trình kiến trúc | Nhà văn hóa lớn tại Quận Minato đặt theo tên thật Takamine của Hấp Huyết Pháp Sư để tưởng nhớ ông; có vị thế tương đương Nippon Budokan thời trước, nơi tổ chức sự kiện lớn và phiên đấu giá quốc tế. |
+| フィジー島 / フィジー諸島 | **Đảo Fiji / Quần đảo Fiji** | Địa danh | Nước lớn ở châu Đại Dương có 300.000 dân, đồng thời là khu quần cư cộng sinh với hơn 8.000 cá thể Aikalevu; điểm hội quân của Địa Ngục Phù Thủy, Conrad và Lam Phù Thủy. |
+| エロマンガ島 | **Đảo Eromanga** | Địa danh | Hòn đảo cách đảo chính Fiji khoảng 700 km về phía tây, nơi pháp sư khiển rối đương đại cai trị với tư cách 'nhà vua' từ khoảng 80 năm trước; giữ nguyên tên Eromanga để bảo toàn trò chơi chữ tiếng Nhật ở Ch 121. |
 
 ---
 

@@ -1,0 +1,264 @@
+{
+  "agent": "novel-editor",
+  "chapter": 121,
+  "aligned_sha256": "06f6c8ce1ea7232110d2e517585a84d5179263f17f26f0f6f7947fb806f7d701",
+  "summary": "Bản dịch Chương 121 bám sát nguyên tác, giữ tốt mạch cảm xúc ở hồi ức về Thánh nữ Rushe lẫn nhịp hài ở phần gặp mặt và kết chương, đồng thời căn chỉnh khớp đoạn hoàn toàn. Vẫn còn một số lỗi dịch sát/lệch trường nghĩa (như 'hòn đảo có vấn đề', 'thanh niên trai trẻ', 'không cần hỏi han', 'phần căn nguyên'), lỗi đảo logic liên từ ở Block 27, lỗi khuyết/treo chủ ngữ và vài điểm kết hợp từ hoặc khẩu khí thoại chưa tự nhiên cần hiệu đính.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Từ đó đến nay, Địa Ngục Phù Thủy vẫn luôn tiếp tục tìm kiếm lý do sống.",
+      "proposed_text": "Từ đó đến nay, Địa Ngục Phù Thủy vẫn tiếp tục tìm kiếm lý do sống.",
+      "reason": "Lược từ thừa 'luôn' vì 'vẫn luôn tiếp tục' chồng ba từ chỉ sự tiếp diễn không cần thiết so với gốc '探し続けている'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 2,
+      "line_approx": 27,
+      "current_text": "Gần mặt biển, con rồng đen đập cánh mạnh mẽ để hãm đà bay; áp lực gió làm bùng lên màn bụi nước, gặp ánh nắng miền nhiệt đới liền tạo thành một chiếc cầu vồng nhỏ.",
+      "proposed_text": "Gần mặt biển, con rồng đen đập cánh mạnh mẽ để hãm đà bay; áp lực gió làm cuộn lên màn bụi nước, gặp ánh nắng miền nhiệt đới liền tạo thành một chiếc cầu vồng nhỏ.",
+      "reason": "Sửa kết hợp từ 'bùng lên màn bụi nước' (thường dùng cho lửa/cảm xúc) sang 'cuộn lên màn bụi nước' để khớp sát nghĩa '水煙が巻き起こり' và tự nhiên hơn trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 29,
+      "current_text": "Đáp xuống mặt nước từ phần đuôi trong tư thế nằm ngửa như một con rái cá biển",
+      "proposed_text": "Đáp xuống mặt nước bằng phần đuôi trước trong tư thế nằm ngửa như một con rái cá biển",
+      "reason": "Đổi 'từ phần đuôi' (bám sát mặt chữ '尻尾から' dễ hiểu nhầm thành điểm xuất phát) sang 'bằng phần đuôi trước' để thể hiện rõ cách tiếp nước theo đúng nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 47,
+      "current_text": "Bởi vậy, dù có biến hình, Conrad cũng không cần phải mất công thay quần áo mỗi lần.",
+      "proposed_text": "Bởi vậy, Conrad không cần phải mất công thay quần áo mỗi lần biến hình.",
+      "reason": "Đặt lại trật tự vế để bỏ cụm 'mỗi lần.' bị treo cụt ở cuối câu do bám cấu trúc '変身してもいちいち着替える必要が無かった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 61,
+      "current_text": "\"Ừ. Với lại, phải kiềm chế ma lực xuống ngang mức người bình thường, đúng không?\"",
+      "proposed_text": "\"Ừ. Với lại, phải kìm ma lực xuống ngang mức người bình thường, đúng không?\"",
+      "reason": "Sửa kết hợp động từ 'kiềm chế ... xuống' (thường dùng cho cảm xúc/hành vi, không đi kèm bổ ngữ hướng 'xuống') sang 'kìm ma lực xuống' cho khớp với '魔力は一般人並に抑える' và nhất quán với mạch thoại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 67,
+      "current_text": "Conrad gật đầu, lấy chiếc ô che nắng từ đống hành lý trên thuyền bung ra đưa cho Địa Ngục Phù Thủy, rồi ngồi xuống mạn thuyền, niệm ma pháp gió để đổi ca cầm lái.",
+      "proposed_text": "Conrad gật đầu, lấy chiếc ô che nắng từ đống hành lý trên thuyền bung ra đưa cho Địa Ngục Phù Thủy, rồi ngồi xuống mạn thuyền, niệm ma pháp gió thay cô cầm lái.",
+      "reason": "Đổi 'để đổi ca cầm lái' (từ 'đổi ca' mang sắc thái ca trực công sở, lạc ngữ cảnh hai người đi thuyền) sang 'thay cô cầm lái' cho tự nhiên và sát nghĩa '風魔法を唱え操舵を交代した'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 117,
+      "current_text": "Nghe có người lạ cập đảo, mấy người dân đang rảnh rỗi tò mò kéo tới xem, và tất cả đều bừng sáng gương mặt khi nhìn thấy Địa Ngục Phù Thủy.",
+      "proposed_text": "Thấy có người lạ cập đảo, những người dân đảo đang rảnh rỗi tò mò kéo tới xem, và vừa nhìn thấy Địa Ngục Phù Thủy, gương mặt ai nấy đều bừng sáng.",
+      "reason": "Gốc '異邦人の来島に暇な島民が...' không có động từ 'nghe' và chỉ đám đông dân đảo chứ không phải chỉ 'mấy người dân'; đồng thời đảo lại chủ–vị cho 'bừng sáng gương mặt' thành 'gương mặt ai nấy đều bừng sáng' theo đúng chiều thời gian và kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 129,
+      "current_text": "\"Oa, quả nhiên vẫn cao lớn thật~! Tức thật, em cũng cao lên rồi mà vẫn thua xa!\"",
+      "proposed_text": "\"Oa, đúng là vẫn cao lớn thật~! Tức thật, em cũng cao lên rồi mà vẫn thua xa!\"",
+      "reason": "Đổi 'quả nhiên' (tông văn viết cứng, dịch sát 'やっぱ') sang 'đúng là' để khớp khẩu khí suồng sã tự nhiên của cậu bé trong thoại gốc 'うわやっぱでっけぇ～！'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 9,
+      "line_approx": 131,
+      "current_text": "\"E-Em cũng lớn thêm rồi mà hoàn toàn không sánh bằng... Ăn gì mới được như thế vậy ạ?\"",
+      "proposed_text": "\"E-Em cũng lớn thêm rồi mà vẫn kém xa... Ăn gì mới được như thế vậy ạ?\"",
+      "reason": "Thay cụm dịch sát 'hoàn toàn không sánh bằng' ('全然勝てない') có tông văn viết cứng bằng 'vẫn kém xa' để tự nhiên với khẩu khí nói chuyện lúng túng của cô bé.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 10,
+      "line_approx": 135,
+      "current_text": "Cách Địa Ngục Phù Thủy đang được săn đón ấy một quãng ngắn, Conrad bắt chuyện nhờ một quý bà đang ngẩn người nhìn mình làm người dẫn đường, rồi ra hiệu bằng tay báo \"tôi tới lãnh sự quán trước\" và rời đi.",
+      "proposed_text": "Cách chỗ Địa Ngục Phù Thủy đang rất được yêu mến một quãng ngắn, Conrad bắt chuyện nhờ một quý bà đang ngẩn người nhìn mình dẫn đường, rồi ra hiệu bằng tay báo \"tôi tới lãnh sự quán trước\" và rời đi.",
+      "reason": "Bổ sung điểm tựa không gian 'chỗ' ở đầu câu thay cho 'Cách [nhân vật] ấy', đổi 'được săn đón' sang 'rất được yêu mến' sát với '大人気', và gọn cụm lặp từ 'ngẩn người ... làm người dẫn đường' thành 'nhờ ... dẫn đường'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 159,
+      "current_text": "Dù quá khứ từng ngấu nghiến ăn thịt 892 con người sẽ phải gánh trên vai mãi mãi về sau.",
+      "proposed_text": "Dù quá khứ từng ngấu nghiến ăn thịt 892 con người là điều cô phải gánh trên vai mãi mãi về sau.",
+      "reason": "Bám tỉnh lược chủ ngữ tiếng Nhật ('892人を貪り喰らった過去は...背負って行かなければならない') làm thiếu chủ thể thực hiện hành động 'gánh trên vai'; bù khung quy chiếu 'là điều cô' giúp câu đúng ngữ pháp mà vẫn giữ nguyên phép điệp với câu liền trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 175,
+      "current_text": "Chịu gánh nặng kép từ thất bại kinh tế lẫn bệnh mất bóng, nước Ý không còn tâm trí đâu mà cứu trợ người nghèo.",
+      "proposed_text": "Chịu gánh nặng kép từ thất bại kinh tế lẫn bệnh mất bóng, nước Ý không còn đủ sức để cứu trợ người nghèo.",
+      "reason": "Chủ thể câu là quốc gia ('nước Ý') không hợp kết hợp với 'tâm trí' và lối nói khẩu ngữ 'đâu mà' giữa đoạn tường thuật bối cảnh lịch sử; đổi sang 'không còn đủ sức để cứu trợ người nghèo' đúng chủ thể và tầng văn viết của gốc '貧民救済どころではなかった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 177,
+      "current_text": "Các khu ổ chuột bị chính phủ đang trong cảnh hỗn loạn hạ thấp mức ưu tiên, sự nghèo đói bị bỏ mặc, và trở thành nơi sản sinh tội phạm.",
+      "proposed_text": "Các khu ổ chuột bị chính phủ đang trong cảnh hỗn loạn hạ mức ưu tiên xuống rất thấp; không chỉ cảnh nghèo đói bị bỏ mặc, nơi đây còn trở thành ổ tội phạm.",
+      "reason": "Vế giữa đổi chủ ngữ sang 'sự nghèo đói' khiến vế cuối 'và trở thành nơi sản sinh tội phạm' bị đứt mạch chủ thể; tách rõ vế bằng dấu chấm phẩy, bù quy chiếu 'nơi đây', khôi phục mức độ '大きく下げられ' ('xuống rất thấp') và dùng 'ổ tội phạm' tự nhiên cho '犯罪の温床'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 14,
+      "line_approx": 195,
+      "current_text": "Số sinh mạng được cứu nhờ sự cống hiến của Thánh nữ Rushe nghe nói lên tới hàng nghìn, thậm chí hàng chục nghìn người.",
+      "proposed_text": "Số sinh mạng được cứu nhờ sự cống hiến của Thánh nữ Rushe được cho là lên tới hàng nghìn, thậm chí hàng chục nghìn.",
+      "reason": "Đổi 'nghe nói' (tông truyền miệng hơi suồng sã) sang 'được cho là' để khớp giọng tường thuật trang trọng của gốc 'と言われる' và bỏ từ 'người' bị lệch đơn vị với chủ ngữ 'Số sinh mạng'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 15,
+      "line_approx": 197,
+      "current_text": "Nhưng cái giá phải trả là khi gặp lại Địa Ngục Phù Thủy, Rushe đã rơi vào một hình hài tàn tạ đến mức không nỡ nhìn.",
+      "proposed_text": "Nhưng cái giá phải trả là khi gặp lại Địa Ngục Phù Thủy, hình hài của Rushe đã tàn tạ đến mức không nỡ nhìn.",
+      "reason": "Sửa lỗi kết hợp động từ–danh từ 'rơi vào một hình hài' ('rơi vào' đi với tình trạng/cảnh ngộ chứ không đi với 'hình hài') thành 'hình hài của Rushe đã tàn tạ' cho gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 223,
+      "current_text": "rồi đến khi mọi chuyện nghiễm nhiên chuyển sang chiều hướng giữ cô ở lại ngủ qua đêm thì cô mới kiên quyết từ chối để xuất phát đến lãnh sự quán đảo Fiji.",
+      "proposed_text": "rồi đến khi mọi chuyện nghiễm nhiên dẫn tới việc cô ở lại qua đêm thì cô mới kiên quyết từ chối để xuất phát đến lãnh sự quán đảo Fiji.",
+      "reason": "Sửa kết hợp lủng củng 'chuyển sang chiều hướng giữ cô ở lại ngủ qua đêm' thành 'dẫn tới việc cô ở lại qua đêm' gọn gàng và sát nghĩa gốc '当たり前のように泊まっていく流れになったところで'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 239,
+      "current_text": "Do đó, hòn đảo có vấn đề kia không hề thu hút sự chú ý đặc biệt nào.",
+      "proposed_text": "Do đó, hòn đảo ấy không hề thu hút sự chú ý đặc biệt nào.",
+      "reason": "Sửa lỗi dịch sát nghĩa đen cụm cố định '問題の島' (nghĩa là 'hòn đảo đang nhắc đến / hòn đảo ấy', không phải 'hòn đảo có vấn đề' vì người dân Fiji hoàn toàn không biết đảo đó có bất thường gì).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 261,
+      "current_text": "Dù ít nhất đã có sự tiếp xúc từ 80 năm trước mà không một người dân nào trên đảo chính Fiji bị trúng ma pháp khiển rối, điều đó cũng phần nào có sức thuyết phục.",
+      "proposed_text": "Vì đã có tiếp xúc từ ít nhất 80 năm trước mà vẫn không một người dân nào trên đảo chính Fiji bị trúng ma pháp khiển rối, điều đó cũng phần nào có sức thuyết phục.",
+      "reason": "Khôi phục đúng quan hệ tiền đề–kết luận của '〜以上、一定の説得力はある' (đặt 'Dù' ở đầu câu làm đảo ngược thành quan hệ nhượng bộ) và đặt lại 'ít nhất' đứng trước '80 năm trước' đúng như gốc '少なくとも80年前から'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 19,
+      "line_approx": 279,
+      "current_text": "So với việc bảo vệ anh thợ, Lam Phù Thủy ưu tiên dùng ma pháp Đại Băng Hà phong ấn Iruma thế hệ mới để không bao giờ xảy ra chuyện thay thế thế hệ lần nữa.",
+      "proposed_text": "So với việc bảo vệ anh thợ, Lam Phù Thủy ưu tiên dùng ma pháp Đại Băng Hà phong ấn Iruma thế hệ mới để không bao giờ xảy ra chuyện chuyển giao thế hệ lần nữa.",
+      "reason": "Đổi cụm lặp âm gượng 'thay thế thế hệ' ('代替わり') sang 'chuyển giao thế hệ' để câu gọn sạch và chuẩn thuật ngữ tiếng Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 281,
+      "current_text": "Xét nguy cơ họ dễ bị dụ dỗ lừa gạt hoặc sập bẫy, cô đã gạt cả hai khỏi danh sách thành viên.",
+      "proposed_text": "Cân nhắc nguy cơ họ dễ bị dụ dỗ lừa gạt hoặc sập bẫy, cô đã loại cả hai khỏi danh sách thành viên.",
+      "reason": "Tránh lặp từ liền kề trong đoạn ('xét về chiến lực' / 'Xét nguy cơ' bị cụt giới từ 'đến', và 'lừa gạt' / 'gạt cả hai'), đồng thời dùng 'loại ... khỏi danh sách' tự nhiên hơn cho 'メンバーから外した'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 295,
+      "current_text": "Dù phản đối chuyện phong ấn không cần hỏi han, Địa Ngục Phù Thủy cũng cho rằng khả năng rất cao người sử dụng ma pháp khiển rối đương đại cũng có chung sở thích như Iruma.",
+      "proposed_text": "Dù phản đối chuyện phong ấn không cần xét hỏi, Địa Ngục Phù Thủy vẫn cho rằng khả năng rất cao người sử dụng ma pháp khiển rối đương đại cũng có chung thị hiếu với Iruma.",
+      "reason": "Sửa từ lệch nghĩa 'hỏi han' (nghĩa là thăm hỏi tình hình) sang 'xét hỏi' cho đúng sắc thái '問答無用', đổi 'cũng ... cũng' lặp từ thành 'vẫn ... cũng' khớp cặp 'Dù ... vẫn', và chỉnh 'chung ... như' thành 'chung thị hiếu với' sát '同類の嗜好'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 297,
+      "current_text": "Dù muốn hay không, phần căn nguyên làm người vẫn sẽ bị bóp méo.",
+      "proposed_text": "Dù muốn hay không, phần cốt lõi làm người vẫn sẽ bị bóp méo.",
+      "reason": "Sửa từ Hán-Nhật lệch nghĩa 'căn nguyên' (trong tiếng Việt nghĩa là nguyên nhân sâu xa của sự việc) sang 'cốt lõi' để chuyển đạt đúng nghĩa gốc '人としての根源'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 23,
+      "line_approx": 299,
+      "current_text": "Cô không sao tin được rằng thế hệ kế thừa của một kẻ tà ác đến mức như Iruma lại là một mỹ thiếu niên tai Elf tóc vàng mắt xanh ngây thơ trong sáng, sở hữu đôi mắt và trái tim thuần khiết.",
+      "proposed_text": "Cô không sao tin được rằng thế hệ kế thừa của Iruma, kẻ từng tà ác đến mức ấy, lại là một mỹ thiếu niên tai Elf tóc vàng mắt xanh ngây thơ trong sáng, sở hữu đôi mắt và trái tim thuần khiết.",
+      "reason": "Sửa cụm gượng 'một kẻ tà ác đến mức như Iruma' (cụt bổ ngữ sau 'đến mức' và lệch sắc thái thành 'một kẻ giống Iruma') về đúng đối tượng gốc 'あれほどまでに邪悪だった入間の次世代'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 24,
+      "line_approx": 313,
+      "current_text": "Vừa suy nghĩ miên man vừa mải miết chạy trên con đường gập ghềnh, không bao lâu sau, con đường đất bằng phẳng dần rồi chuyển thành đường rải sỏi.",
+      "proposed_text": "Cô vừa suy nghĩ miên man vừa mải miết chạy trên con đường gập ghềnh; không bao lâu sau, con đường đất bằng phẳng dần rồi chuyển thành đường rải sỏi.",
+      "reason": "Bù chủ ngữ 'Cô' ở vế đầu và tách nhịp bằng dấu chấm phẩy để tránh lỗi treo chủ thể khiến vế 'vừa suy nghĩ ... vừa chạy' bị gắn nhầm vào chủ ngữ 'con đường đất' phía sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 25,
+      "line_approx": 319,
+      "current_text": "Trông thì như một đôi mỹ nam mỹ nữ đang trò chuyện hòa nhã, nhưng về phía Conrad thì anh không giấu được vẻ phấn khích lâng lâng.",
+      "proposed_text": "Trông như một đôi mỹ nam mỹ nữ đang trò chuyện hòa nhã, nhưng riêng Conrad lại không giấu được vẻ phấn khích lâng lâng.",
+      "reason": "Bỏ lặp cấu trúc 'thì' theo trợ từ 'は' và cụm vòng vo 'về phía Conrad thì anh' để câu trần thuật gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 26,
+      "line_approx": 325,
+      "current_text": "\"Lâu rồi không gặp, Hiyo-chan!! Tôi nghe tin anh thợ sống lại rồi, chúc mừng nhé!! Dù qua điện thoại tôi đã nói rồi!! Nhưng để tôi chúc đi chúc lại bao nhiêu lần nữa đi!!\"",
+      "proposed_text": "\"Lâu rồi không gặp, Hiyo-chan!! Tôi nghe tin anh thợ sống lại rồi, chúc mừng nhé!! Qua điện thoại tôi đã nói rồi!! Nhưng cứ để tôi chúc bao nhiêu lần tùy thích đi!!\"",
+      "reason": "Sửa cặp 'Dù...!! Nhưng...' bị tách gượng và cụm khẩu ngữ lủng củng 'chúc đi chúc lại bao nhiêu lần nữa đi!!' thành 'cứ để tôi chúc bao nhiêu lần tùy thích đi!!' trôi chảy và khớp sát nghĩa gốc '何度でも言わせて！！'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 27,
+      "line_approx": 329,
+      "current_text": "\"...Không, trông rạng rỡ hơn nhiều rồi đấy!!!?\"",
+      "proposed_text": "\"...Khoan đã, thật sự trông rạng rỡ hơn nhiều rồi đấy!!!?\"",
+      "reason": "Thán từ 'いや、' ở đầu câu mang sắc thái ngỡ ngàng chuyển mạch chứ không phải phủ định ('Không,'), đồng thời khôi phục ý '本当に' ('thật sự') bị rơi rớt so với gốc '……いや、本当に明るくなったね！！！？'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 28,
+      "line_approx": 333,
+      "current_text": "Thế hệ kế tiếp của tên rác rưởi Iruma, kẻ đã đẩy người phụ nữ mang nụ cười tuyệt đẹp thế này vào con đường đau khổ dài thật dài, liệu có nên thẳng tay xóa sổ khỏi thế giới này không cần hỏi han hay không...?",
+      "proposed_text": "Thế hệ kế tiếp của tên rác rưởi Iruma, kẻ đã đẩy người phụ nữ mang nụ cười tuyệt đẹp thế này vào con đường đau khổ dài thật dài, liệu có nên thẳng tay xóa sổ hắn khỏi thế giới này mà không cần xét hỏi hay không...?",
+      "reason": "Sửa từ lệch nghĩa 'không cần hỏi han' sang 'mà không cần xét hỏi' cho đúng gốc '問答無用で', đồng thời bổ sung đại từ tân ngữ 'hắn' sau động từ 'xóa sổ' để neo lại đối tượng sau mệnh đề đồng vị dài.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 29,
+      "line_approx": 345,
+      "current_text": "Nhìn hai người đối đáp không khác nào thanh niên trai trẻ, Địa Ngục Phù Thủy có cảm giác lòng mình cũng như trẻ lại.",
+      "proposed_text": "Nhìn hai người đối đáp không khác nào những người trẻ tuổi, Địa Ngục Phù Thủy có cảm giác lòng mình cũng như trẻ lại.",
+      "reason": "Sửa lỗi lệch giới tính: 'thanh niên trai trẻ' chỉ nam giới, không khớp với cặp Conrad và Lam Phù Thủy; đổi sang 'những người trẻ tuổi' đúng với gốc trung tính giới '若者'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 30,
+      "line_approx": 355,
+      "current_text": "Trước hết là áp sát đảo rồi trinh sát từ xa chăng?",
+      "proposed_text": "Trước hết cứ tiến gần tới đảo rồi trinh sát từ xa nhỉ?",
+      "reason": "Sửa mâu thuẫn ngữ nghĩa 'áp sát đảo' (tiến sát vào sát bờ) với 'trinh sát từ xa' bằng 'tiến gần tới đảo' đúng gốc '島に近づいて', đồng thời thay đuôi 'chăng?' hơi sách vở trong lời bàn bạc bằng 'nhỉ?'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 31,
+      "line_approx": 359,
+      "current_text": "Vấn đề là vị trí của nhà vua chăng?",
+      "proposed_text": "Vấn đề là vị trí của nhà vua nhỉ?",
+      "reason": "Đổi đuôi nghi vấn mang sắc thái sách vở 'chăng?' lặp lại trong đối thoại bàn tác chiến sang 'nhỉ?' để khớp khẩu khí tự nhiên của Lam Phù Thủy (như ở các câu thoại trước).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 32,
+      "line_approx": 369,
+      "current_text": "Lam Phù Thủy và Địa Ngục Phù Thủy đã cố tình cẩn trọng né tránh cái tên cụ thể ấy, nhưng Conrad, một người Mỹ học tiếng Nhật qua những cuốn sách giáo khoa đứng đắn cứng nhắc, lại không hiểu lý do tại sao.",
+      "proposed_text": "Lam Phù Thủy và Địa Ngục Phù Thủy đã cố tình cẩn trọng né tránh cái tên cụ thể ấy, nhưng Conrad, một người Mỹ học tiếng Nhật qua những cuốn sách giáo khoa đứng đắn cứng nhắc, lại không hiểu tại sao.",
+      "reason": "Lược từ trùng nghĩa 'lý do' trong cụm 'lý do tại sao' để câu gọn sạch hơn so với gốc 'その理由が分からない'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    }
+  ]
+}

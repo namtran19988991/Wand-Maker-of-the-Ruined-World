@@ -40,7 +40,7 @@
 | Oori Kenshi (Tôi) | Địa Ngục Phù Thủy | tôi (俺) | cô | Tự nhận là "đệ tử của thợ làm trượng" để che giấu thân phận do ngại giao tiếp; khuyên cô ta bỏ ăn thịt người. |
 | Địa Ngục Phù Thủy | Oori Kenshi (Tôi) | **tôi (私)** | **cậu đệ tử** | Giọng nói oang oang to tướng, tính tình bộc trực; ban đầu gọi Kenshi là 'cậu đệ tử' (お弟子くん); từ Chương 120 gọi Kenshi là 'anh thợ' (職人さん) khi gửi lời hỏi thăm qua Hiyori. |
 | Địa Ngục Phù Thủy | Lam Phù Thủy | **tôi (私)** | **Phù Thủy Ome** | Ban đầu tha thiết dập đầu xin gặp thợ làm trượng, bất chấp bị Lam Phù Thủy bắn thương băng xua đuổi; từ Chương 120 trở nên thân thiện vui vẻ khi liên lạc qua Kyanos, gọi trực tiếp Hiyori là 'Hiyo-chan' (ヒヨちゃん). |
-| Lam Phù Thủy | Địa Ngục Phù Thủy | tôi (私) | cô | Lạnh lùng, ghét bị bám đuôi; trong độc thoại gọi là "cô ta" hoặc "Địa Ngục Phù Thủy". |
+| Lam Phù Thủy | Địa Ngục Phù Thủy | **tôi (私)** | **Yui-chan** | Trước Ch 121 lạnh lùng, gọi 'cô' (độc thoại gọi 'cô ta' hoặc 'Địa Ngục Phù Thủy'); từ Ch 121 cởi mở thân thiện như bạn cũ, gọi trực tiếp là 'Yui-chan' (ユイちゃん). |
 | Ohinata Kei | Đội viên tái chiếm Minato (Kyogoku, Dareda...) | em (私) | mọi người | Lịch thiệp, hòa nhã với tư cách Hiệu trưởng/giáo sư hướng dẫn nghi thức ma pháp. |
 | Dareda Kimi | Ohinata Kei | tôi | Giáo sư Ohinata | Kính trọng người sáng lập và phát triển trường đại học ma pháp, ngưỡng mộ thiên tài học thuật. |
 | Kyogoku Yamato | Đội viên tái chiếm Minato | tôi | các đồng chí | Dõng dạc, đĩnh đạc, mang phong thái người chỉ huy quân sự tiền tuyến. |
@@ -173,3 +173,5 @@
 | Shirokarasu đời thứ ba (Nishiura Kisuke) | Gã đội trưởng đàn em (舎弟頭) | **tao** | **mày** | Lạnh lùng, áp đảo tuyệt đối; sẵn sàng đánh thẳng mặt khi đàn em vượt quyền góp ý chuyện nuôi dạy đám trẻ (Ch 118). |
 | Gã đội trưởng đàn em (舎弟頭) | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Đàn em cấp cao trong Watarikarasu; xưng em, gọi ông chủ; lúc đầu cười cợt trêu chọc nhưng lập tức cúi đầu phục tùng khi bị đánh cảnh cáo (Ch 118). |
 | Oori Kenshi (Tôi) | Yamagami Shouma | **tôi** | **Yamagami** | [Nhắc đến: Yamagami / cậu ta] Trao đổi thư từ thường xuyên về linh kiện chính xác, Gremlin Ma Vương và thiết kế máy tính ma lực; tuyệt đối tránh gặp mặt hay nghe giọng vì sợ vận xui giống Giáo sư Handa (Ch 120). |
+| Conrad Williams | Địa Ngục Phù Thủy | **tôi** | **Địa Ngục Phù Thủy** | Đồng đội lâu năm lịch thiệp; khi cần đại từ gọi 'cô', lúc đùa kiểu hàng hải/quân đội gọi 'thuyền trưởng' (キャプテン) hoặc 'thưa sếp' (マム). |
+| Địa Ngục Phù Thủy | Conrad Williams | **tôi** | **Conrad** | Thân mật thoải mái kiểu đồng đội lâu năm; khi cần đại từ gọi 'anh'. |

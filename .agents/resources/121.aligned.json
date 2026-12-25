@@ -1,0 +1,593 @@
+{
+  "chapter": "121",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`).",
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🗣️ QUY CHUẨN PHIÊN ÂM TƯỢNG THANH, TIẾNG THỞ & BIỂU CẢM (Mục 6.2 style-guide.md)",
+      "rules": [
+        "Ưu tiên chuyển tiếng thở, tiếng cười, từ tượng thanh hoặc biểu cảm sang dạng phiên âm tự nhiên thay vì dịch cứng sang tiếng Việt thô/nặng (như 'Hộc, hộc', 'Hà hà') hoặc câu giải thích khô khan.",
+        "Ví dụ chuẩn: `はぁっ、はぁっ` / `はぁ、はぁ` → `Hah, hah...`; `はぁ…` / `ハァ` → `Haa...`; `はは` / `あはは` → `Haha` / `Ahaha`; `くくッ` → `Kukuh...`; `ふふん` → `Fufun...`; `おや / あら` → `Ara`.",
+        "Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên: `チッ` → `Chậc` (không dịch 'chậc một tiếng')."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "121　彼女の生き様",
+      "vi_text": "# Chương 121: Cách sống của cô ấy"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "地獄の魔女は、聖女ルーシェに「生きる理由を探すために生きる」と約束した。\n\n30年前の事である。\n\n以来、地獄の魔女は生きる理由を探し続けている。\n\n生きる理由はまだ分からないけれど、死に場所を探すのはもう許されない。",
+      "vi_text": "Địa Ngục Phù Thủy từng hứa với Thánh nữ Rushe rằng sẽ \"sống để tìm lý do sống\".\n\nChuyện đó xảy ra từ 30 năm trước.\n\nTừ đó đến nay, Địa Ngục Phù Thủy vẫn luôn tiếp tục tìm kiếm lý do sống.\n\nDù vẫn chưa biết lý do sống là gì, cô không còn được phép đi tìm nơi để chết nữa."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "それがルーシェとの約束だから。\n\n「コンラッド、下降準備！！！」\n\n「了解キャプテン。長旅だったね」\n\n「私が着水したら３分ぐらい旋回してから降りて！！」\n\n「アイアイ、マム」",
+      "vi_text": "Bởi đó là lời hứa với Rushe.\n\n\"Conrad, chuẩn bị hạ độ cao!!!\"\n\n\"Rõ, thuyền trưởng. Một chuyến đi dài thật nhỉ.\"\n\n\"Khi tôi đáp xuống mặt nước rồi thì bay lượn khoảng ba phút hãy xuống nhé!!\"\n\n\"Tuân lệnh, thưa sếp.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "地獄の魔女とコンラッドはドラゴンに変身し、太平洋上の蒼穹を飛行していた。\n\n旅慣れた地獄の魔女は方向感覚抜群で、コンラッドを連れアメリカからフィジー島まで殆ど最短経路で渡っている。\n\n言葉を交わし合った金と黒のドラゴンのうち、黒ドラゴンが先に減速しながら高度を落としていく。\n\n海面近くで黒ドラゴンが力強く羽ばたき速度を殺すと、風圧で水煙が巻き起こり、南国の陽光を浴び小さな虹を作った。\n\n尻尾から仰向けのラッコのように着水した地獄の魔女は、まず腹袋から小舟を出し海上に浮かべる。",
+      "vi_text": "Địa Ngục Phù Thủy và Conrad đã biến thành rồng, bay giữa bầu trời xanh ngắt trên Thái Bình Dương.\n\nQuen với những chuyến đi dài lại có khả năng định hướng cực tốt, Địa Ngục Phù Thủy dẫn Conrad bay từ Mỹ tới đảo Fiji gần như theo tuyến đường ngắn nhất.\n\nTrong hai con rồng vàng và đen vừa trao đổi với nhau, con rồng đen giảm tốc rồi hạ độ cao trước.\n\nGần mặt biển, con rồng đen đập cánh mạnh mẽ để hãm đà bay; áp lực gió làm bùng lên màn bụi nước, gặp ánh nắng miền nhiệt đới liền tạo thành một chiếc cầu vồng nhỏ.\n\nĐáp xuống mặt nước từ phần đuôi trong tư thế nằm ngửa như một con rái cá biển, Địa Ngục Phù Thủy trước tiên lấy một chiếc thuyền nhỏ từ túi bụng ra thả nổi trên mặt biển."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "それから小舟の上に荷物を出し、人間（鬼）に変身して乗船した。\n\nぶるりと身震いをして軽く水気を飛ばしたらすぐに手早く服を着て、上空に手を振る。\n\n「コンラッドーっ！！！　いいよーっ！！！」\n\n否応なく出てしまう大音声を更に張り上げたが返事は無く、数十秒の間、上空の金ドラゴンはゆったりと旋回をしていた。\n\n地獄の魔女は小さく微笑んだ。コンラッドは紳士だ。目を閉じていてくれただけではなく、耳まで塞いでいたらしい。",
+      "vi_text": "Tiếp đó, cô lấy hành lý đặt lên thuyền, biến thành hình dạng con người (quỷ) rồi leo lên thuyền.\n\nCô rùng mình lắc nhẹ cho văng bớt nước, lập tức mặc quần áo vào thật nhanh rồi vẫy tay lên bầu trời.\n\n\"Conraaad!!! Được rồi đấy!!!\"\n\nDù cô đã gào to hơn nữa bằng chất giọng oang oang không thể kìm lại được của mình, phía trên vẫn không có tiếng đáp lại; suốt mấy chục giây, con rồng vàng trên không trung vẫn thong thả bay lượn.\n\nĐịa Ngục Phù Thủy khẽ mỉm cười. Conrad đúng là một quý ông. Xem ra anh không chỉ nhắm mắt lại mà còn bịt cả tai nữa."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "そこまでしなくても、と思う一方で、そこまで気を遣うところが人気の秘訣なのだろうという納得もある。\n\n地獄の魔女の着水からキッカリ３分後、金ドラゴンは旋回をやめ高度を落としてきた。\n\nコンラッドは地獄の魔女と違い、甲１類魔物素材と深淵金アビスゴールドの合材防魔服を身に纏っている。米国技術の結晶である防魔服は貴重かつ強靭で、竜-人の変身にも耐えるほど伸縮性が高い。\n\nゆえに、コンラッドは変身してもいちいち着替える必要が無かった。\n\n十分に減速し中空で人変身魔法を使ったコンラッドは、元通りの金髪碧眼エルフ美男子になり軽やかに小舟に着地した。",
+      "vi_text": "Một mặt cô nghĩ anh không cần phải làm đến mức đó, nhưng mặt khác cũng hiểu ra rằng chính sự chu đáo đến vậy là bí quyết khiến anh được yêu thích.\n\nĐúng tròn ba phút sau khi Địa Ngục Phù Thủy đáp xuống mặt nước, con rồng vàng ngừng bay lượn và hạ độ cao.\n\nKhác với Địa Ngục Phù Thủy, Conrad mặc trên người bộ trang phục kháng ma làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold. Bộ trang phục kháng ma này là kết tinh công nghệ của nước Mỹ, vừa quý giá vừa bền chắc, lại có độ co giãn cao đến mức chịu được cả quá trình biến hình qua lại giữa rồng và người.\n\nBởi vậy, dù có biến hình, Conrad cũng không cần phải mất công thay quần áo mỗi lần.\n\nSau khi giảm tốc đủ mức và dùng ma pháp biến hình người ngay giữa không trung, Conrad trở lại thành chàng mỹ nam Elf tóc vàng mắt xanh như cũ rồi nhẹ nhàng đáp xuống chiếc thuyền nhỏ."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "実年齢で100歳を超えるというのに衰えの無い甘いマスクの優しげな美男子は、伸縮性の高いピッタリとした防魔服によって鍛え上げられた筋肉が浮いて見える。\n\n地獄の魔女もあと90歳若ければ目を吸い寄せられ黄色い声を上げただろうアメリカが誇る勇者は、憂いを帯びた目で水平線に浮かぶフィジー諸島を見つめていた。\n\n地獄の魔女が帆を立て風魔法を唱え、フィジー島へ進路を取ると、動き出した舟にハッとコンラッドは我に返る。\n\n「ああ地獄の魔女、僕が舵取りをするよ。島に着くまで休んでいてくれ。真西へ行けばいいんだろう？」\n\n「んー、じゃあお願いしようかな！！　海面に浮いてる大きい貝は全部避けてね！！　全部アイカレヴだから！！」",
+      "vi_text": "Dù tuổi thật đã vượt quá 100, chàng mỹ nam với gương mặt điển trai ngọt ngào và hiền hòa ấy vẫn không hề có dấu hiệu già đi; lớp trang phục kháng ma co giãn ôm sát còn làm nổi lên những đường cơ bắp săn chắc được rèn luyện kỹ lưỡng.\n\nNếu Địa Ngục Phù Thủy trẻ hơn 90 tuổi nữa, có lẽ cô cũng sẽ bị hút mắt mà reo lên phấn khích trước chàng dũng giả mà nước Mỹ tự hào. Anh đang nhìn về phía quần đảo Fiji hiện lên nơi đường chân trời với ánh mắt đượm buồn.\n\nKhi Địa Ngục Phù Thủy giương buồm, niệm ma pháp gió rồi hướng mũi thuyền về phía đảo Fiji, cảm giác con thuyền bắt đầu chuyển động khiến Conrad giật mình sực tỉnh.\n\n\"À, Địa Ngục Phù Thủy, để tôi cầm lái cho. Cô nghỉ ngơi cho đến khi tới đảo đi. Chỉ cần đi thẳng về hướng tây đúng không?\"\n\n\"Ừm, vậy nhờ anh nhé!! Mấy con sò lớn nổi trên mặt biển thì nhớ tránh hết ra!! Toàn là Aikalevu cả đấy!!\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "「うん。あと、魔力は一般人並に抑える。だろう？」\n\n「そうそう！！　一応魔法の威力も抑えて！！」\n\n「了解」\n\nコンラッドは頷き、小舟の荷物から日傘を出し広げて地獄の魔女に渡すと、舟の縁に腰かけ風魔法を唱え操舵を交代した。\n\n全ての気遣いに嫌味が無いコンラッドはそれはそれはモテる。100歳を超えている事など誰もが知っているのに、未だにアメリカで一番女性人気がある。",
+      "vi_text": "\"Ừ. Với lại, phải kiềm chế ma lực xuống ngang mức người bình thường, đúng không?\"\n\n\"Đúng rồi!! Nhớ kìm bớt cả uy lực ma pháp nữa nhé!!\"\n\n\"Rõ.\"\n\nConrad gật đầu, lấy chiếc ô che nắng từ đống hành lý trên thuyền bung ra đưa cho Địa Ngục Phù Thủy, rồi ngồi xuống mạn thuyền, niệm ma pháp gió để đổi ca cầm lái.\n\nMọi sự quan tâm của Conrad đều tự nhiên không chút kiểu cách nên anh cực kỳ đào hoa. Dù ai cũng biết anh đã hơn 100 tuổi, đến tận bây giờ anh vẫn là người đàn ông được phái nữ yêu thích nhất nước Mỹ."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "そしてそんなコンラッドは、未だに青の魔女へ恋心を寄せている。フィジー島での合流を誰よりも待ち望んでいるのはきっとコンラッドだった。\n\n地獄の魔女としても、彼女と直接会うのは約70年ぶりになる。もう少し和やかな再会であって欲しかったが、文句は言えない。\n\n本命は当代の傀儡魔法使いの痕跡を見つけた島への上陸調査及び脅威対応だが、その中継地点として上陸するフィジー島も決して気を抜ける場所ではない。\n\nフィジー島は「アイカレヴ」と呼ばれる巨大水陸両用二枚貝型甲３類魔物の巨大コロニーになっている。同時に、30万人が住むオセアニアの大国でもある。\n\n巨大二枚貝魔物アイカレヴは雌雄で生態が大きく違う。",
+      "vi_text": "Và một Conrad như thế đến giờ vẫn đem lòng yêu mến Lam Phù Thủy. Chắc chắn người mong chờ cuộc hội quân tại đảo Fiji hơn ai hết chính là Conrad.\n\nVề phần mình, cũng đã khoảng 70 năm rồi Địa Ngục Phù Thủy chưa gặp mặt trực tiếp Lam Phù Thủy. Cô đã mong đó là một cuộc tái ngộ êm đềm hơn một chút, nhưng cũng không thể phàn nàn được.\n\nMục tiêu chính là đổ bộ điều tra và xử lý mối đe dọa tại hòn đảo nơi phát hiện dấu vết của pháp sư khiển rối đương đại, nhưng đảo Fiji, nơi họ ghé qua làm điểm trung chuyển, cũng tuyệt đối không phải nơi có thể lơ là.\n\nĐảo Fiji là một khu quần cư khổng lồ của loài ma vật hạng Giáp 3 dạng hai mảnh vỏ lưỡng cư cỡ lớn mang tên \"Aikalevu\". Đồng thời, nơi đây cũng là một nước lớn của châu Đại Dương với 300.000 dân sinh sống.\n\nLoài ma vật hai mảnh vỏ khổng lồ Aikalevu có tập tính khác biệt rất lớn giữa con đực và con cái."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "一軒家サイズの雄は、海中に住む。基本的に魔物食で、魔力の少ない生き物は食べようとしない。\n\n一方で牛サイズの雌（こちらは乙２分類）は、陸上に住む。樹木や屋根上などによじ登り、緑色の貝殻で光合成を行う。チャンスがあれば魔物の腐肉を食べるが、攻撃性は無い。\n\n繁殖期になると雄が上陸してきて、交尾を行う。出産までの間は雄が雌に餌を運ぶ。\n\nフィジー島は雌雄合わせて8000体を超えるアイカレヴの楽園だが、上手く人間と共生している。\n\n共生できている理由は二つある。",
+      "vi_text": "Con đực to bằng cả một ngôi nhà, sống dưới biển. Về cơ bản chúng ăn thịt ma vật và không có ý định ăn những sinh vật ít ma lực.\n\nNgược lại, con cái cỡ bằng con bò (được xếp vào hạng Ất 2) lại sống trên cạn. Chúng trèo lên cây cối hay mái nhà để quang hợp bằng lớp vỏ màu xanh lục. Nếu có cơ hội, chúng cũng ăn xác thối của ma vật, nhưng không hề có tính công kích.\n\nĐến mùa sinh sản, con đực sẽ bò lên bờ để giao phối. Suốt thời gian cho đến khi sinh nở, con đực sẽ mang thức ăn về cho con cái.\n\nĐảo Fiji là thiên đường của hơn 8.000 cá thể Aikalevu cả đực lẫn cái, nhưng chúng lại cộng sinh rất tốt với con người.\n\nCó hai lý do giúp hai bên cộng sinh được với nhau."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "まず、雌が大人しく、人を襲わない。\n\n雄も魔力が少ない一般人は襲わない。保有魔力が10Kを下回っていれば見向きもされないし、10～30K程度でもよほど餓えていなければ襲われない。積極的に襲われるのは50K以上の魔力保有者だけだ。そんな人間は滅多にいない。\n\n雄は縄張り意識が強く、丙１類以上の魔物（50K以上の魔力を持つ魔物）を積極的に襲い、喰らう。\n\nフィジー島の人間は魔力的に貧弱がゆえ、アイカレヴの傘に護られ暮らしているのだ。\n\nもう一つの共生理由は、アイカレヴの雌に豊穣魔法が効く事にある。",
+      "vi_text": "Trước hết, con cái rất hiền lành và không tấn công con người.\n\nCon đực cũng không tấn công người bình thường ít ma lực. Nếu lượng ma lực sở hữu dưới 10K thì chúng không buồn ngó ngàng, mà kể cả mức 10 - 30K, trừ phi quá đói khát chúng cũng không tấn công. Đối tượng bị chúng chủ động săn đuổi chỉ có những người sở hữu ma lực từ 50K trở lên. Mà người như vậy thì cực kỳ hiếm.\n\nCon đực có ý thức lãnh thổ rất mạnh, chủ động tấn công và ăn thịt các ma vật từ hạng Bính 1 trở lên (những ma vật sở hữu ma lực từ 50K trở lên).\n\nChính vì yếu ớt về mặt ma lực nên người dân đảo Fiji lại được sống dưới sự che chở của Aikalevu.\n\nLý do cộng sinh thứ hai nằm ở việc ma pháp phì nhiêu có tác dụng lên Aikalevu cái."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "ある種の貝類に豊穣魔法が効く事は知られている話だが、アイカレヴはこの豊穣魔法が効く種族に該当する。\n\n甲類魔物は知能が高い。アイカレヴの雌は、人間を「自分達を肥えさせ、力をつけてくれる生き物」としてしっかり認識している。雄も自分達の種族を繁栄させる手助けをする生き物だと理解している。\n\n人間はアイカレヴに護られ。\n\nアイカレヴは人間によって栄える。\n\nこのようにして、フィジー島では魔物と人間の共生が成立している",
+      "vi_text": "Chuyện ma pháp phì nhiêu có hiệu quả với một số loài sò ốc là điều đã được biết đến, và Aikalevu thuộc nhóm loài chịu tác dụng của loại ma pháp này.\n\nMa vật hạng Giáp có trí tuệ cao. Aikalevu cái nhận thức rất rõ con người là \"sinh vật giúp mình béo tốt và mạnh khỏe hơn\". Con đực cũng hiểu rằng con người là sinh vật giúp giống loài của chúng phát triển phồn thịnh.\n\nCon người được Aikalevu bảo vệ.\n\nAikalevu nhờ con người mà sinh sôi phát triển.\n\nBằng cách đó, mối quan hệ cộng sinh giữa ma vật và con người đã được thiết lập trên đảo Fiji."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "もっとも、アイカレヴと共生できるのは魔力の少ない人間だけ。\n\n強大な魔力を持つ魔人や超越者は、アイカレヴの縄張りの中では一般人並まで魔力を抑え込まなければならない。さもなければ涎を垂らしたアイカレヴの群れに襲われ、大惨事が起きる。魔力コントロールができないのに大きな魔力を持つ一部の人間は、そもそも領海への接近が禁じられている。\n\n二時間ほど順風快速で舟を進めた二人の超越者は、色鮮やかなサンゴ礁と熱帯魚たちを透き通った海面下に鑑賞しながら小さな港の船着き場に接岸した。\n\n異邦人の来島に暇な島民が物珍しそうに集まってきて、全員地獄の魔女を見てパッと顔を輝かせた。\n\n「角の人！」",
+      "vi_text": "Tất nhiên, chỉ những người ít ma lực mới có thể cộng sinh với Aikalevu.\n\nMa nhân và người siêu việt sở hữu ma lực hùng mạnh bắt buộc phải kìm nén ma lực xuống ngang mức người bình thường khi ở trong lãnh địa của Aikalevu. Nếu không, họ sẽ bị cả đàn Aikalevu nhỏ dãi thèm thuồng lao vào tấn công, gây ra thảm họa lớn. Một số người có ma lực lớn nhưng không biết kiểm soát thậm chí còn bị cấm đến gần vùng lãnh hải ngay từ đầu.\n\nCho thuyền thuận gió lướt nhanh suốt khoảng hai tiếng đồng hồ, hai người siêu việt vừa ngắm những rặng san hô rực rỡ sắc màu cùng đàn cá nhiệt đới dưới làn nước biển trong vắt, vừa cập vào bến tàu của một hải cảng nhỏ.\n\nNghe có người lạ cập đảo, mấy người dân đang rảnh rỗi tò mò kéo tới xem, và tất cả đều bừng sáng gương mặt khi nhìn thấy Địa Ngục Phù Thủy.\n\n\"Người Có Sừng!\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「角の人だ！」\n\n「おーいみんなぁ！　角の人が戻ったぞ！」\n\n「頼んでたコミックはー！？」\n\n「角の人、魔力に余裕があればウチの婆様の腰を……」\n\n「うわやっぱでっけぇ～！　くっそー、俺も背ぇ伸びたのに勝てねぇーっ！」",
+      "vi_text": "\"Là Người Có Sừng kìa!\"\n\n\"Ê mọi người ơi! Người Có Sừng quay lại rồi này!\"\n\n\"Mấy cuốn truyện tranh nhờ mua đâu rồi!?\"\n\n\"Người Có Sừng ơi, nếu cô còn dư ma lực thì chữa hộ cái lưng cho bà cụ nhà tôi với...\"\n\n\"Oa, quả nhiên vẫn cao lớn thật~! Tức thật, em cũng cao lên rồi mà vẫn thua xa!\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "「わ、私もおっきくなったのに全然勝てない……何食べたらそうなるんですか？」\n\nたちまち老若男女の島民たちに囲まれた地獄の魔女は、頼まれていた英語の漫画を舟の荷から降ろして渡したり、男の子を肩車してあげたり、フィジーでは手に入らない調味料の瓶詰を配ったりする。\n\n大人気の地獄の魔女から少し離れたところでぽーっと自分を見つめるご婦人を道案内役として捕まえたコンラッドは、手で「先に領事館に行く」と合図して去って行った。\n\n長年世界中を流離っている地獄の魔女は、世界中に知り合いが多い。\n\nフィジー島を初めて訪れたのは一年前。本島を拠点にしながら周辺の島々を渡り歩き、便利な魔法を教え、アイカレヴの貝殻を使った工芸品を一緒に考え、子供たちと共に遊び、大人と酒を楽しんだ。",
+      "vi_text": "\"E-Em cũng lớn thêm rồi mà hoàn toàn không sánh bằng... Ăn gì mới được như thế vậy ạ?\"\n\nThoắt cái đã bị người dân đủ mọi lứa tuổi vây quanh, Địa Ngục Phù Thủy bèn lấy mấy cuốn truyện tranh tiếng Anh họ nhờ mua từ đống hành lý trên thuyền ra đưa, cõng một cậu bé lên vai, rồi chia cho mọi người những lọ gia vị không thể kiếm được ở Fiji.\n\nCách Địa Ngục Phù Thủy đang được săn đón ấy một quãng ngắn, Conrad bắt chuyện nhờ một quý bà đang ngẩn người nhìn mình làm người dẫn đường, rồi ra hiệu bằng tay báo \"tôi tới lãnh sự quán trước\" và rời đi.\n\nNhiều năm phiêu bạt đó đây, Địa Ngục Phù Thủy có rất nhiều người quen trên khắp thế giới.\n\nLần đầu cô đặt chân tới đảo Fiji là một năm trước. Lấy đảo chính làm căn cứ, cô đi khắp các hòn đảo xung quanh, dạy mọi người các ma pháp tiện ích, cùng nhau nghĩ ra đồ thủ công làm từ vỏ sò Aikalevu, chơi đùa cùng bọn trẻ và uống rượu trò chuyện với người lớn."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "声も身長も他の部分も、何もかもがデカい地獄の魔女は、一度会えば中々忘れられない。\n\n「お、来たねエペリ！！　エペリは良い子にしてた！！？」\n\n「してた！　だから俺にもチョコレートくれよ、角の人！」\n\n「ほんとかな～！！？　嘘だったら食べちゃうぞ！！　ゲゲゲゲ！！！」\n\n地獄の魔女が腹と後頭部の口を剥き出しにして、三つの口からおどろおどろしい声を出して脅かすと、エペリ少年はケタケタ笑った。",
+      "vi_text": "Địa Ngục Phù Thủy cái gì cũng lớn, từ giọng nói, chiều cao cho đến những chỗ khác, nên chỉ cần gặp một lần là rất khó quên.\n\n\"Ồ, đến rồi hả Eperi!! Eperi có ngoan không đấy!!?\"\n\n\"Có chứ! Thế nên cho cháu sô-cô-la nữa đi, Người Có Sừng!\"\n\n\"Thật không thế~!!? Nếu nói dối là ta ăn thịt luôn đấy!! Gegegege!!!\"\n\nKhi Địa Ngục Phù Thủy để lộ cái miệng ở bụng và sau gáy rồi phát ra thứ giọng rờn rợn từ cả ba cái miệng để dọa, cậu bé Eperi chỉ cười khanh khách."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "それを見ている大人たちも、誰一人として地獄の魔女の言葉を本気にしていない。\n\n地獄の魔女は笑いながら、誰にも食欲を覚えない自分に内心ホッとした。\n\nもう、地獄の魔女は人食い悪鬼ではない。\n\nそうであった過去は消せないけれど。\n\n892人を貪り喰らった過去は未来永劫背負って行かなければならないけど。",
+      "vi_text": "Những người lớn đứng xem quanh đó cũng không một ai tin lời Địa Ngục Phù Thủy là thật.\n\nVừa cười, Địa Ngục Phù Thủy vừa thở phào nhẹ nhõm trong lòng khi thấy mình không còn nảy sinh cảm giác thèm ăn trước bất kỳ ai nữa.\n\nĐịa Ngục Phù Thủy không còn là ác quỷ ăn thịt người nữa.\n\nDù quá khứ từng như vậy không thể xóa nhòa.\n\nDù quá khứ từng ngấu nghiến ăn thịt 892 con người sẽ phải gánh trên vai mãi mãi về sau."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "それでもこんな自分が生きる理由を探すために、笑って生きていられる。\n\n気の狂いそうな耐え難い食人衝動に負け、地獄の魔女はこれまでに891人の悪人を喰らった。\n\nしかし、最後の892人目だけは悪人ではなかった。\n\n地獄の魔女が最後に食べたのは、聖女ルーシェの心臓だった。\n\n30年前に脱影病が世界的大流行パンデミックを起こした時、地獄の魔女はイタリアにいた。",
+      "vi_text": "Thế nhưng một người như cô vẫn có thể mỉm cười sống tiếp để tìm kiếm lý do sống.\n\nKhuất phục trước cơn thôi thúc ăn thịt người khủng khiếp đến phát điên, từ trước đến nay Địa Ngục Phù Thủy đã ăn thịt 891 kẻ ác.\n\nThế nhưng, riêng người thứ 892 cuối cùng lại không phải kẻ ác.\n\nThứ cuối cùng Địa Ngục Phù Thủy ăn chính là trái tim của Thánh nữ Rushe.\n\nBa mươi năm trước, khi bệnh mất bóng bùng phát thành đại dịch toàn cầu, Địa Ngục Phù Thủy đang ở Ý."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "聖女ルーシェによりグレムリン災害最初期から治癒魔法が存在したイタリアは、日本やアメリカ、インドなどには劣るものの大国の一つに数えられる。\n\nしかし当時のイタリアは経済政策に失敗し、多くの貧困層を生み、大規模な貧民街を形成してしまっていた。\n\n経済政策の失敗と脱影病の二重苦により、イタリアは貧民救済どころではなかった。\n\n貧民街は混乱状態の政府から優先順位を大きく下げられ、貧困が捨て置かれた上、犯罪の温床となった。\n\n脱影病の偽治療薬をばら撒き大金を稼ぐと共に世を荒らしていた大犯罪者を追い、貧民街に入った地獄の魔女は、ボロボロの小教会で聖女ルーシェと再会した。魔王討伐以来、約五十年ぶりだった。",
+      "vi_text": "Nhờ có Thánh nữ Rushe, nước Ý sở hữu ma pháp trị liệu ngay từ buổi đầu của Thảm họa Gremlin; dù kém hơn Nhật Bản, Mỹ hay Ấn Độ, nơi đây vẫn được xếp vào hàng các nước lớn.\n\nThế nhưng nước Ý khi đó lại thất bại trong chính sách kinh tế, khiến tầng lớp nghèo đói gia tăng mạnh và hình thành nên những khu ổ chuột quy mô lớn.\n\nChịu gánh nặng kép từ thất bại kinh tế lẫn bệnh mất bóng, nước Ý không còn tâm trí đâu mà cứu trợ người nghèo.\n\nCác khu ổ chuột bị chính phủ đang trong cảnh hỗn loạn hạ thấp mức ưu tiên, sự nghèo đói bị bỏ mặc, và trở thành nơi sản sinh tội phạm.\n\nTruy lùng một tên tội phạm khét tiếng chuyên tung thuốc chữa bệnh mất bóng giả để kiếm bộn tiền và làm loạn xã hội, Địa Ngục Phù Thủy bước vào khu ổ chuột rồi tái ngộ Thánh nữ Rushe trong một nhà thờ nhỏ tồi tàn. Đó là lần gặp lại sau khoảng 50 năm kể từ cuộc tiêu diệt Ma Vương."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "命乞いをする悪人を十字架の下に追い詰め喰い殺した地獄の魔女は、懐かしい声で話しかけられ振り返り、絶句した。\n\n後から聞いた話によれば、自分の血肉に脱影病への抵抗力を与える効果があると分かった途端に、ルーシェは最も貧しく顧みられない人々の元に赴いたという。\n\nルーシェは脱影病に侵され、絶望し、希望も救いも無く涙すら枯れ果てた人々の手を力強く握った。\n\n家もなく、冷たい地面に横たわり生きながらにして死んだも同然の老人を優しく助け起こし、教会の屋根の下に運んだ。\n\n親を亡くし、己の影に潜む死神に怯える瘦せこけた少女を勇気づけ、体を拭いてやり、水とパンを与えた。",
+      "vi_text": "Dồn tên ác nhân đang van xin tha mạng tới dưới cây thánh giá rồi cắn xé ăn thịt hắn, Địa Ngục Phù Thủy quay người lại khi nghe một giọng nói thân quen cất lên, và cô chết lặng.\n\nTheo lời kể lại sau này, ngay khi biết máu thịt của mình có công dụng mang lại sức đề kháng với bệnh mất bóng, Rushe lập tức tìm đến với những con người nghèo khổ và bị bỏ rơi nhất.\n\nRushe nắm chặt lấy đôi tay của những con người bị bệnh mất bóng dày vò, chìm trong tuyệt vọng, không còn hy vọng hay lối thoát đến mức nước mắt cũng đã khô cạn.\n\nCô nhẹ nhàng đỡ dậy những cụ già không nhà cửa đang nằm trên nền đất lạnh lẽo, sống mà không khác nào đã chết, rồi đưa họ vào dưới mái nhà thờ.\n\nCô động viên những cô bé gầy gò mất cha mẹ đang run sợ trước tử thần ẩn nấp trong chính chiếc bóng của mình, lau người rồi chia nước và bánh mì cho các em."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "そして、聖女ルーシェは世界で最も大きな苦しみに沈む人々全てに、文字通り己の肉体を削り奉仕した。\n\n生来の再生能力も魔法による回復も追いつかないほど懸命に、不眠不休で駆けずり回り、世界の暗がりで静かに消えて行こうとする命の僅かな光を大切に大切に救って回った。\n\n聖女ルーシェの献身に救われた命の数は数千とも、数万とも言われる。\n\nだがその代償として、地獄の魔女と再会したルーシェは目も当てられない酷い姿になっていた。\n\nそれほどまでに尊い醜さを、地獄の魔女は見た事が無かった。",
+      "vi_text": "Và rồi, Thánh nữ Rushe đã tự cắt xẻ chính thân thể mình để phụng sự tất cả những con người đang chìm trong nỗi thống khổ lớn nhất thế giới.\n\nCô dốc sức chạy ngược chạy xuôi không ngủ không nghỉ, đến mức cả năng lực tái tạo bẩm sinh lẫn sự hồi phục bằng ma pháp đều không theo kịp, hết lòng nâng niu cứu lấy từng tia sáng mong manh của những sinh mạng đang lặng lẽ lụi tàn nơi góc tối của thế giới.\n\nSố sinh mạng được cứu nhờ sự cống hiến của Thánh nữ Rushe nghe nói lên tới hàng nghìn, thậm chí hàng chục nghìn người.\n\nNhưng cái giá phải trả là khi gặp lại Địa Ngục Phù Thủy, Rushe đã rơi vào một hình hài tàn tạ đến mức không nỡ nhìn.\n\nĐịa Ngục Phù Thủy chưa từng thấy sự xấu xí nào cao quý đến nhường ấy."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "なぜまだ生きていられるのか、どうやって声を出しているかも定かではないルーシェは、地獄の魔女との再会を喜び、最期に短く深い語らいを望んだ。\n\nそして地獄の魔女は、死に場所を探すためでなく「生きる理由を探すために生きる」事をルーシェと約束し、彼女の心臓を喰らい聖女の生き様に幕を下ろした。\n\n以来30年。\n\n地獄の魔女は、ただの一度も食人衝動に襲われていない。\n\n聖女ルーシェの聖餐によって救われた人々は僅かながら再生力と魔力を授かった。",
+      "vi_text": "Không rõ tại sao vẫn còn sống, cũng không rõ làm cách nào mà cất tiếng được, Rushe vẫn vui mừng khi tái ngộ Địa Ngục Phù Thủy và mong có một cuộc trò chuyện ngắn ngủi nhưng sâu sắc vào giây phút cuối đời.\n\nVà Địa Ngục Phù Thủy đã hứa với Rushe sẽ không đi tìm nơi để chết nữa mà \"sống để tìm lý do sống\", rồi ăn trái tim của cô ấy, khép lại cách sống của Thánh nữ.\n\nSuốt 30 năm kể từ đó.\n\nĐịa Ngục Phù Thủy chưa từng một lần bị cơn thôi thúc ăn thịt người hành hạ nữa.\n\nNhững người được cứu nhờ phép thánh thể của Thánh nữ Rushe đã được ban cho một phần nhỏ năng lực tái tạo và ma lực."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "そうした人々の一部は聖女の秘蹟に感謝し、またその足跡を追うため、「バチカン不滅教団」を設立。世界各地で貧しい人々を救うべく、慈善事業に精を出している。\n\n名目上、地獄の魔女はバチカン不滅教団の教団長になっている。\n\nバチカンや教団としては色々な思惑があっての指名らしいが、地獄の魔女は思惑を知ろうとも思わない。\n\nただ、ルーシェとの約束を果たすために。\n\n生きる理由を探すため、今日も生きている。",
+      "vi_text": "Một bộ phận trong số họ, vì biết ơn bí tích của Thánh nữ và muốn noi theo dấu chân cô, đã thành lập \"Giáo đoàn Bất Diệt Vatican\". Họ đang tích cực làm từ thiện để cứu giúp người nghèo ở khắp nơi trên thế giới.\n\nTrên danh nghĩa, Địa Ngục Phù Thủy hiện là đoàn trưởng của Giáo đoàn Bất Diệt Vatican.\n\nCó vẻ phía Vatican và giáo đoàn đều có nhiều tính toán đằng sau việc đề cử này, nhưng Địa Ngục Phù Thủy thậm chí không buồn tìm hiểu.\n\nChỉ để thực hiện lời hứa với Rushe.\n\nĐể tìm kiếm lý do sống, hôm nay cô vẫn tiếp tục sống."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "その途上で世界に愛と救いが増えるなら、ルーシェはきっとあの屈託のない笑みを見せてくれると信じたい。\n\n自分を友と思ってくれている島民たちに囲まれた地獄の魔女だったが、お土産を配り、シシーの腰を治し、給水塔に登ってしまった雌アイカレヴを剥がして別の場所に移動させるのを手伝い、ルシャーナのナイショの恋愛相談に乗って背中を押し、先月生まれたばかりのナーリニの長男を抱っこさせてもらい、皆で一緒に踊り、酒を飲み、当たり前のように泊まっていく流れになったところでようやく固辞してフィジー島領事館へ出発した。\n\nかなり遅れてしまったので、身体強化魔法をかけ走る。\n\n島の鬱蒼とした森林地帯を貫く道は難所を避け蛇行している。石畳だったのも束の間、道路はすぐに砂利道になり、山間部に差し掛かると土に変わった。それでも、道があるだけありがたい。\n\n地獄の魔女が傀儡魔法の痕跡を見つけたのは偶然だった。",
+      "vi_text": "Nếu trên chặng đường đó, thế giới này có thêm nhiều tình yêu thương và sự cứu rỗi, cô muốn tin rằng Rushe nhất định sẽ nở nụ cười vô tư ấy.\n\nGiữa vòng vây của những người dân đảo coi mình như bạn bè, Địa Ngục Phù Thủy lần lượt phát quà mang theo, chữa lưng cho Sisi, phụ gỡ con Aikalevu cái trèo lên tháp nước để chuyển sang chỗ khác, lắng nghe tâm sự chuyện tình cảm bí mật của Lushana rồi cổ vũ cô ấy, xin bế cậu con trai cả mới sinh tháng trước của Nalini, cùng mọi người nhảy múa, uống rượu, rồi đến khi mọi chuyện nghiễm nhiên chuyển sang chiều hướng giữ cô ở lại ngủ qua đêm thì cô mới kiên quyết từ chối để xuất phát đến lãnh sự quán đảo Fiji.\n\nVì đã trễ khá nhiều nên cô thi triển ma pháp cường hóa cơ thể rồi chạy đi.\n\nCon đường xuyên qua vùng rừng rậm rạp trên đảo uốn lượn tránh những đoạn hiểm trở. Đoạn lát đá chỉ kéo dài thoáng chốc rồi nhanh chóng biến thành đường rải sỏi, và khi đi vào vùng núi thì đổi sang đường đất. Dù vậy, chỉ cần có đường đi thôi cũng đã đáng mừng rồi.\n\nViệc Địa Ngục Phù Thủy phát hiện dấu vết của ma pháp khiển rối hoàn toàn là sự tình cờ."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "アイカレヴの生息域であるフィジー諸島には、魔人や超越者が定住していない。魔力が視えない者しか住んでいないので、傀儡魔法の印を持つ者が紛れ込んでいても誰も気付かなかったのだ。\n\n傀儡魔法にかけられていたのは、フィジー本島から西へ700kmも離れた島からやってきた商人だった。\n\n彼らは潮の流れや風を読むのが上手く、原始的な舟を使い数年に一度やってくる。\n\n来訪の目的は交易だ。人や物を交換し、去っていく。\n\nフィジー諸島は大小様々の群島から成るため、本島に時折やってきて同じような事をする離れ島の民は他にもいた。だから、問題の島は特に注目されていなかった。",
+      "vi_text": "Quần đảo Fiji là địa bàn sinh sống của Aikalevu nên không có ma nhân hay người siêu việt nào định cư ở đây. Vì cư dân ở đây chỉ toàn những người không nhìn thấy ma lực, nên dù có người mang dấu ấn ma pháp khiển rối trà trộn vào cũng không ai phát hiện ra.\n\nNgười bị trúng ma pháp khiển rối là một thương nhân đến từ hòn đảo nằm cách đảo chính Fiji tới 700 km về phía tây.\n\nHọ rất giỏi đọc dòng hải lưu và hướng gió, vài năm một lần lại dùng những con thuyền thô sơ sang đây.\n\nMục đích chuyến đi của họ là giao thương. Họ trao đổi người và hàng hóa rồi rời đi.\n\nVì quần đảo Fiji gồm nhiều hòn đảo lớn nhỏ, vẫn còn những cư dân từ các đảo xa khác thỉnh thoảng ghé đảo chính làm điều tương tự. Do đó, hòn đảo có vấn đề kia không hề thu hút sự chú ý đặc biệt nào."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "しかし地獄の魔女目線では大問題である。\n\n由々しき事態であった。\n\n最悪の魔法使い、傀儡使いが人知れず再び現れ活動していたのだから。\n\n地獄の魔女は速やかに情報収集を行い、ミイラ取りがミイラになる事を恐れ深入りせずアメリカへ飛んだ。\n\n本当ならば青の魔女に相談したかったが、その時点では居場所が掴めなかったのだ（アメリカに到着した後になって、青の魔女が蘇生魔法を発見し日本に戻っているという話を知った）。",
+      "vi_text": "Thế nhưng dưới góc nhìn của Địa Ngục Phù Thủy, đây lại là một vấn đề lớn.\n\nMột tình huống vô cùng nghiêm trọng.\n\nBởi tên pháp sư tồi tệ nhất, pháp sư khiển rối, đã âm thầm xuất hiện trở lại và bắt đầu hoạt động.\n\nĐịa Ngục Phù Thủy nhanh chóng thu thập thông tin, rồi vì lo ngại rơi vào cảnh đi săn lại hóa thành con mồi nên cô không dấn sâu thêm mà bay thẳng sang Mỹ.\n\nĐáng lẽ cô muốn bàn bạc với Lam Phù Thủy, nhưng vào thời điểm đó cô không lần ra được tung tích của cô ấy (sau khi tới Mỹ, cô mới biết chuyện Lam Phù Thủy đã phát hiện ra ma pháp hồi sinh và trở về Nhật Bản)."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "地獄の魔女の調査によれば、件の離れ島にはおよそ80年前から「王」が君臨しているという。金髪碧眼に長い耳を持つ少年王という噂で、これは入間の特徴と一致する。\n\n間違いなく、入間の枠が空いてすぐに空き枠を埋める形で変異した傀儡魔法使いだ。\n\nその「王」はどのような性格なのか？　どのような魔法を使うのか？　どのような治世を敷いているのか？　全て不明である。\n\n何しろ、数年に一度本島にやってくる商人の口伝にしか情報が無い。その情報も薄ぼんやりとしたものだ。唯一地獄の魔女が直に接触した傀儡魔法をかけられた商人も、会った翌日には折り合い悪く帰途に就き、いなくなってしまっていた。\n\n王が侵略や支配の手を広げているという話は無かったが、信用ならない。傀儡魔法があれば、人知れず支配を広げる事は容易だ。",
+      "vi_text": "Theo điều tra của Địa Ngục Phù Thủy, từ khoảng 80 năm trước, trên hòn đảo xa xôi ấy đã có một \"nhà vua\" trị vì. Lời đồn nói đó là một thiếu niên tóc vàng, mắt xanh, tai dài nắm ngôi vua, hoàn toàn trùng khớp với đặc điểm của Iruma.\n\nChắc chắn đó là pháp sư khiển rối đã biến dị để lấp vào vị trí trống ngay khi chỗ của Iruma vừa để khuyết.\n\n\"Nhà vua\" ấy có tính cách ra sao? Dùng loại ma pháp nào? Cai trị theo cách nào? Tất cả đều là ẩn số.\n\nDù sao thì nguồn thông tin duy nhất cũng chỉ đến từ lời truyền miệng của mấy thương nhân vài năm mới ghé đảo chính một lần. Bản thân thông tin ấy cũng rất mơ hồ. Người thương nhân trúng ma pháp khiển rối duy nhất mà Địa Ngục Phù Thủy trực tiếp tiếp xúc cũng thật không may lên đường trở về ngay ngày hôm sau rồi đi mất.\n\nKhông có tin tức nào nói nhà vua đang mở rộng xâm lược hay bành trướng quyền kiểm soát, nhưng không thể tin được. Có ma pháp khiển rối trong tay thì chuyện âm thầm mở rộng sự chi phối là quá dễ dàng."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "vi_paragraph_start_lines": [
+        261,
+        263,
+        265,
+        267,
+        269
+      ],
+      "jp_text": "少なくとも80年前から接触があるにも関わらず、フィジー本島の島民が誰も傀儡魔法にかけられていない以上、一定の説得力はある。それでも先代傀儡使いである入間の所業を思えば疑わしい。\n\n一つ不審なのは「王家の血は呪われている」という噂だった。不審なだけで、本当に魔法的な呪いなのか、民間伝承的な話なのかもあやふやだが、とりあえずそういう噂があるのは確かだった。何にせよあまり気持ちの良い話には聞こえない。\n\n推定二代目傀儡魔法使いの情報をアメリカに持ち帰った地獄の魔女は、すぐに対処のためにチームを組んだ。\n\n仮想敵は入間の魔法使いだ。\n\n生半可な超越者では操られて終わる。",
+      "vi_text": "Dù ít nhất đã có sự tiếp xúc từ 80 năm trước mà không một người dân nào trên đảo chính Fiji bị trúng ma pháp khiển rối, điều đó cũng phần nào có sức thuyết phục. Tuy vậy, nghĩ đến những việc pháp sư khiển rối đời trước là Iruma từng làm thì vẫn đáng nghi ngờ.\n\nMột điểm đáng ngờ là lời đồn rằng \"dòng máu hoàng gia bị nguyền rủa\". Mới chỉ dừng ở mức đáng ngờ, chưa rõ đó thực sự là lời nguyền ma pháp hay chỉ là truyền thuyết dân gian, nhưng trước mắt chắc chắn có lời đồn như vậy. Dù thế nào đi nữa, nghe cũng không lấy gì làm dễ chịu.\n\nMang thông tin về người bị nghi là pháp sư khiển rối đời thứ hai về Mỹ, Địa Ngục Phù Thủy lập tức thành lập một đội để ứng phó.\n\nĐối thủ giả định là Pháp sư vùng Iruma.\n\nNhững người siêu việt non tay sẽ bị điều khiển rồi chấm hết."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "vi_paragraph_start_lines": [
+        271,
+        273,
+        275,
+        277,
+        279
+      ],
+      "jp_text": "チームメンバーは実力、経験共に確かな超越者でなければならない。\n\nまず魔王討伐パーティーの四人が真っ先に候補にあがった。\n\n四人のうち、グレン・グレイリングとルーシェはこの世を去っている。同枠の次世代は見つかっていない（少なくとも公表はされていない）。\n\n残り二人のうち、コンラッドはすぐに捕まり、青の魔女もまず日米間の魔法通信で連絡をつけ、途中から事態を重く見て個人回線（？）に切り替える事になったが説得に成功。\n\n青の魔女は職人の護衛より、次世代の入間を大氷河魔法で封印し、二度と代替わりが起きないようにする事を優先した。",
+      "vi_text": "Thành viên trong đội bắt buộc phải là những người siêu việt vững vàng cả về thực lực lẫn kinh nghiệm.\n\nTrước tiên, bốn thành viên của nhóm tiêu diệt Ma Vương được đưa vào danh sách ứng viên đầu tiên.\n\nTrong bốn người đó, Glenn Grayling và Rushe đã qua đời. Thế hệ kế nhiệm ở cùng vị trí của họ vẫn chưa được tìm thấy (ít nhất là chưa được công bố).\n\nTrong hai người còn lại, cô nhanh chóng tìm gặp được Conrad; còn với Lam Phù Thủy, ban đầu cô liên lạc qua kênh thông tin ma pháp giữa Nhật và Mỹ, rồi giữa chừng vì thấy sự việc nghiêm trọng nên phải chuyển sang đường dây cá nhân (?), nhưng cuối cùng vẫn thuyết phục thành công.\n\nSo với việc bảo vệ anh thợ, Lam Phù Thủy ưu tiên dùng ma pháp Đại Băng Hà phong ấn Iruma thế hệ mới để không bao giờ xảy ra chuyện thay thế thế hệ lần nữa."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "vi_paragraph_start_lines": [
+        281,
+        283,
+        285,
+        287,
+        289
+      ],
+      "jp_text": "人魚の魔女と竜の魔女も戦力としては及第点だが、どちらも知能に問題がある。口車に乗せられ騙されてしまったり、罠にかけられる危険性を考慮し、メンバーから外した。\n\nルーシ王国の女王陛下の助力が得られれば心強かったが、王国を離れるはずもなく、そもそも閉鎖的な国柄ゆえ連絡を取る事も難しい。\n\n結局、傀儡魔法使い対処部隊は三名構成となった。\n\n方針としては、三名で同時に「王」のテリトリーに踏み込み、調査する形になる。\n\n途中で誰か一人でも傀儡魔法にかけられた場合、残り二人が即座に魔法解除魔法を使う手筈だ。",
+      "vi_text": "Nhân Ngư Phù Thủy và Long Phù Thủy xét về chiến lực cũng đạt yêu cầu, nhưng cả hai đều có vấn đề về trí tuệ. Xét nguy cơ họ dễ bị dụ dỗ lừa gạt hoặc sập bẫy, cô đã gạt cả hai khỏi danh sách thành viên.\n\nNếu nhận được sự trợ lực của Nữ hoàng Vương quốc Rus thì sẽ rất yên tâm, nhưng bà không đời nào rời khỏi vương quốc; hơn nữa, với tính chất khép kín của đất nước đó thì ngay từ đầu việc liên lạc cũng đã khó khăn.\n\nCuối cùng, đội xử lý pháp sư khiển rối được lập nên với đội hình ba người.\n\nPhương châm hành động là cả ba người sẽ đồng thời tiến vào lãnh địa của \"nhà vua\" để điều tra.\n\nKế hoạch là nếu giữa chừng có bất kỳ ai bị trúng ma pháp khiển rối, hai người còn lại sẽ lập tức thi triển ma pháp giải trừ ma pháp."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "vi_paragraph_start_lines": [
+        291,
+        293,
+        295,
+        297,
+        299
+      ],
+      "jp_text": "基本的に「王」は大氷河魔法で封印する。\n\nが、地獄の魔女とコンラッドが本当に悪性かどうか人格を確かめるべきと主張したため、三人全員の合意が得られた場合のみ封印を見送るという形で青の魔女が折れている。\n\n地獄の魔女は問答無用の封印に反対こそしたが、当代の傀儡魔法の使い手も入間と同類の嗜好を持つ可能性が非常に高いと踏んでいる。\n\n超越者の枠の影響は抗いがたい。否が応でも人としての根源を歪められる。\n\nあれほどまでに邪悪だった入間の次世代が、澄んだ瞳と心を持つ純真無垢な金髪碧眼エルフ耳美少年だとはとても思えない。",
+      "vi_text": "Về cơ bản, họ sẽ dùng ma pháp Đại Băng Hà để phong ấn \"nhà vua\".\n\nTuy nhiên, vì Địa Ngục Phù Thủy và Conrad đều chủ trương nên xác minh xem nhân cách của người này có thực sự độc ác hay không, Lam Phù Thủy đã nhượng bộ với điều kiện chỉ tạm hoãn việc phong ấn nếu có được sự đồng thuận của cả ba người.\n\nDù phản đối chuyện phong ấn không cần hỏi han, Địa Ngục Phù Thủy cũng cho rằng khả năng rất cao người sử dụng ma pháp khiển rối đương đại cũng có chung sở thích như Iruma.\n\nẢnh hưởng từ vị trí của người siêu việt là thứ khó lòng cưỡng lại. Dù muốn hay không, phần căn nguyên làm người vẫn sẽ bị bóp méo.\n\nCô không sao tin được rằng thế hệ kế thừa của một kẻ tà ác đến mức như Iruma lại là một mỹ thiếu niên tai Elf tóc vàng mắt xanh ngây thơ trong sáng, sở hữu đôi mắt và trái tim thuần khiết."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "vi_paragraph_start_lines": [
+        301,
+        303,
+        305,
+        307,
+        309
+      ],
+      "jp_text": "そう見えたとしたら、それはただの擬態だ。入間が善人に擬態していたように。\n\n地獄の魔女は無理だ幻想だと認めながらも、儚い期待を抱いていた。\n\n自分が食人衝動となんとか折り合いをつけて生き、友人の献身によって克服したように。\n\n次世代の入間も、己の悪性と折り合いをつけて克服している。\n\nそんな救いのある話を、心のどこかで期待していた。",
+      "vi_text": "Nếu trông có vẻ như vậy, đó cũng chỉ là lớp vỏ ngụy trang mà thôi. Giống như cách Iruma từng ngụy trang thành người tốt.\n\nDù tự thừa nhận điều đó là bất khả thi, là ảo tưởng, Địa Ngục Phù Thủy vẫn ôm giữ một hy vọng mong manh.\n\nGiống như bản thân cô từng xoay xở chung sống với cơn thôi thúc ăn thịt người, rồi vượt qua được nhờ sự hy sinh tận tụy của người bạn mình.\n\nRằng Iruma thế hệ mới cũng đã tìm cách chế ngự bản tính xấu xa của mình và vượt qua nó.\n\nỞ một góc nào đó trong lòng, cô vẫn kỳ vọng vào một câu chuyện có sự cứu rỗi như thế."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "vi_paragraph_start_lines": [
+        311,
+        313,
+        315,
+        317,
+        319
+      ],
+      "jp_text": "青の魔女が聞けば嫌な顔をするだろうから、決して三つの口のどの口でも言わないが。\n\n考え事をしながら凸凹道をひた走っていると、やがて土の道は平らになり、砂利道に変わった。\n\n砂利道は石畳に代わり、景色から森が消え家屋が増える。そうして人々の喧騒と生活臭が濃くなっていき、地獄の魔女は街中の領事館の門前に到着した。\n\nコンラッドと青の魔女は既に到着し、談笑していた。\n\n美男美女が和やかに話しているように見えるが、コンラッドの方は浮つきを隠せていない。",
+      "vi_text": "Nếu Lam Phù Thủy nghe thấy chắc sẽ tỏ vẻ khó chịu, nên cô tuyệt đối không để bất kỳ cái miệng nào trong số ba cái nói ra điều đó.\n\nVừa suy nghĩ miên man vừa mải miết chạy trên con đường gập ghềnh, không bao lâu sau, con đường đất bằng phẳng dần rồi chuyển thành đường rải sỏi.\n\nĐường sỏi nhường chỗ cho đường lát đá, rừng cây dần khuất khỏi tầm mắt và nhà cửa ngày một dày thêm. Giữa tiếng ồn ào và hơi thở đời sống ngày càng rõ nét, Địa Ngục Phù Thủy dừng chân trước cổng tòa lãnh sự quán nằm trong phố.\n\nConrad và Lam Phù Thủy đã đến nơi từ trước và đang trò chuyện vui vẻ.\n\nTrông thì như một đôi mỹ nam mỹ nữ đang trò chuyện hòa nhã, nhưng về phía Conrad thì anh không giấu được vẻ phấn khích lâng lâng."
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 321,
+      "vi_end_line": 329,
+      "vi_paragraph_start_lines": [
+        321,
+        323,
+        325,
+        327,
+        329
+      ],
+      "jp_text": "青の魔女が自分を見て小さく微笑み、手を振って来た事に地獄の魔女は驚いた。\n\n70年前、彼女としばらく旅を共にした時は永遠に笑う事なんて無いだろうというぐらい表情が暗く固まっていたのに。\n\n「久しぶり、ヒヨちゃん！！　職人さん生き返ったって聞いたよ、おめでとう！！　電話でも言ったけど！！　何度でも言わせて！！」\n\n「ありがとう。ユイちゃんの食欲の話も小耳に挟んでいる。おめでとう……と言える話でもないのかな。それでも、友人として良かったと思っている」\n\n「……いや、本当に明るくなったね！！！？」",
+      "vi_text": "Địa Ngục Phù Thủy ngạc nhiên khi thấy Lam Phù Thủy nhìn mình khẽ mỉm cười rồi giơ tay vẫy.\n\nBảy mươi năm trước, hồi cùng nhau đồng hành một thời gian, gương mặt cô ấy lúc nào cũng tối sầm và cứng đờ đến mức tưởng chừng cả đời này sẽ không bao giờ cười nữa.\n\n\"Lâu rồi không gặp, Hiyo-chan!! Tôi nghe tin anh thợ sống lại rồi, chúc mừng nhé!! Dù qua điện thoại tôi đã nói rồi!! Nhưng để tôi chúc đi chúc lại bao nhiêu lần nữa đi!!\"\n\n\"Cảm ơn. Tôi cũng có nghe thoáng qua chuyện cơn thèm ăn của Yui-chan rồi. Có lẽ cũng không phải chuyện để nói lời chúc mừng nhỉ. Dù vậy, với tư cách một người bạn, tôi thực sự thấy mừng.\"\n\n\"...Không, trông rạng rỡ hơn nhiều rồi đấy!!!?\""
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 331,
+      "vi_end_line": 339,
+      "vi_paragraph_start_lines": [
+        331,
+        333,
+        335,
+        337,
+        339
+      ],
+      "jp_text": "表情が柔らかければ言葉まで柔らかい。まだ彼女が「青梅の魔女」と呼ばれていた頃を思い出す温かみだった。\n\n地獄の魔女の心は揺れた。こんな素敵な微笑みを浮かべる女性に長い長い苦痛の道を強いたゴミクズ入間の次世代は、やはり問答無用でこの世から消し去るべきでは……？\n\n「コンラッドにも今明るくなったと言われたよ。ああ、そうだコンラッド。もう何十年経つと思っている？　いい加減に諦めろ。他を当たれ」\n\n「いくら君の頼みでもそれだけは聞けないな」\n\n「……はぁ。あの時もっと酷く振るべきだったかな」",
+      "vi_text": "Biểu cảm dịu dàng thì đến cả lời nói cũng mềm mại theo. Đó là sự ấm áp gợi nhớ về thuở cô ấy còn được gọi là \"Phù Thủy Ome\".\n\nLòng Địa Ngục Phù Thủy thoáng dao động. Thế hệ kế tiếp của tên rác rưởi Iruma, kẻ đã đẩy người phụ nữ mang nụ cười tuyệt đẹp thế này vào con đường đau khổ dài thật dài, liệu có nên thẳng tay xóa sổ khỏi thế giới này không cần hỏi han hay không...?\n\n\"Lúc nãy Conrad cũng vừa bảo tôi trông rạng rỡ hơn trước đấy. À đúng rồi, Conrad. Anh nghĩ đã mấy chục năm trôi qua rồi? Mau từ bỏ đi. Đi tìm người khác đi.\"\n\n\"Dù là yêu cầu của cô, riêng chuyện đó tôi không thể nghe theo được.\"\n\n\"...Haa. Có khi hồi đó tôi nên từ chối phũ phàng hơn chút nữa nhỉ.\""
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 341,
+      "vi_end_line": 349,
+      "vi_paragraph_start_lines": [
+        341,
+        343,
+        345,
+        347,
+        349
+      ],
+      "jp_text": "「どんな『もしも』があっても、今と同じ想いを持つ僕になったさ」\n\n二人が交わす言葉の端々から香る恋愛の匂いに地獄の魔女はソワッとした。\n\nまるで若者のようなやりとりをする二人を見ていると地獄の魔女の心まで若返る気がする。こういうの、もっと欲しい。\n\nしかしわざわざ超越者の上澄み三名が南の島に集合したのはメロドラマのためではない。\n\n大真面目で、危機的な問題が目の前に黒々と横たわっているのだ。",
+      "vi_text": "\"Dù có bất kỳ chữ 'giá như' nào, tôi vẫn sẽ là tôi với cùng tình cảm như bây giờ thôi.\"\n\nCảm nhận được hương vị tình yêu thoang thoảng trong từng câu chữ hai người trao đổi, Địa Ngục Phù Thủy thấy bồn chồn hào hứng.\n\nNhìn hai người đối đáp không khác nào thanh niên trai trẻ, Địa Ngục Phù Thủy có cảm giác lòng mình cũng như trẻ lại. Mấy cảnh thế này, cô muốn xem thêm nữa.\n\nThế nhưng ba người siêu việt thuộc hàng tinh hoa nhất cất công tụ họp tại hòn đảo phương Nam này không phải để diễn phim tình cảm.\n\nMột vấn đề hết sức nghiêm trọng và đầy nguy cơ đang phủ bóng đen chắn ngang ngay trước mắt họ."
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 351,
+      "vi_end_line": 359,
+      "vi_paragraph_start_lines": [
+        351,
+        353,
+        355,
+        357,
+        359
+      ],
+      "jp_text": "地獄の魔女は名残惜しく思いながらも会話を本筋に戻した。\n\n「えーっと！！　例の島の話だけど、前時代の資料を参考にすると人口は最大で3000人だね！！　最悪、3000人と戦う事になる！！　覚悟だけはしておいて！！」\n\n「ん、ああ。そこにプラス、魔物だな。入間は最初のクーデターで人間よりむしろ魔物を多く操っていた。件の島の土地面積と近海漁獲でどの程度の兵力を養えるかという話になってくる。島の外に支配域が広がっていないと仮定しての話だが……とにかく情報が少ない。まずは島に近づいて遠目に偵察か？」\n\n「電撃的強襲もアリだよね！！　隠密で奇襲とか！！」\n\n「ユイちゃんはどうあがいても大声出るだろ。隠密も奇襲も無理だ。問題は王の所在か？　そこだけでも分かれば話は早い」",
+      "vi_text": "Dù có chút luyến tiếc, Địa Ngục Phù Thủy vẫn kéo cuộc trò chuyện trở lại chủ đề chính.\n\n\"À ừm!! Về chuyện hòn đảo đó, tham khảo tài liệu thời đại trước thì dân số tối đa là 3.000 người!! Trong tình huống tệ nhất, chúng ta sẽ phải chiến đấu với 3.000 người đấy!! Ít nhất cũng phải chuẩn bị tinh thần trước đi nhé!!\"\n\n\"Ừ, đúng vậy. Cộng thêm ma vật nữa. Trong cuộc đảo chính đầu tiên, Iruma điều khiển ma vật còn nhiều hơn cả con người. Vấn đề đặt ra là với diện tích đất đai và sản lượng đánh bắt gần bờ của hòn đảo đó thì nuôi được quy mô binh lực cỡ nào. Đấy là tạm giả định phạm vi kiểm soát chưa lan ra ngoài đảo... Dù sao thì thông tin cũng quá ít. Trước hết là áp sát đảo rồi trinh sát từ xa chăng?\"\n\n\"Đánh úp chớp nhoáng cũng được mà!! Kiểu lẻn vào tập kích bất ngờ ấy!!\"\n\n\"Yui-chan có cố thế nào cũng nói to tướng còn gì. Lẻn vào hay tập kích bất ngờ đều không được đâu. Vấn đề là vị trí của nhà vua chăng? Chỉ cần biết được điểm đó là mọi chuyện sẽ nhanh gọn.\""
+    },
+    {
+      "block_id": 37,
+      "vi_start_line": 361,
+      "vi_end_line": 369,
+      "vi_paragraph_start_lines": [
+        361,
+        363,
+        365,
+        367,
+        369
+      ],
+      "jp_text": "地獄の魔女と青の魔女が意見を述べ合い作戦を詰めていると、話の切れ目でコンラッドが挙手して言った。\n\n「移動手段なんだが――――」\n\nその言葉の前半で、既に耳を塞ぎたくなった。\n\nなんとなく、どんな言葉が後ろに続くか分かってしまったから。\n\n青の魔女と地獄の魔女はあえて具体的な名前を慎重に避けていたのだが、日本語をお堅い教科書で学んだアメリカ人のコンラッドにはその理由が分からない。",
+      "vi_text": "Trong lúc Địa Ngục Phù Thủy và Lam Phù Thủy trao đổi ý kiến để hoàn thiện kế hoạch tác chiến, nhân khoảng lặng giữa câu chuyện, Conrad giơ tay lên nói.\n\n\"Về phương tiện di chuyển......\"\n\nMới nghe nửa đầu câu nói ấy, cô đã muốn bịt tai lại rồi.\n\nBởi cô mơ hồ đoán ra được những lời nào sắp nối tiếp phía sau.\n\nLam Phù Thủy và Địa Ngục Phù Thủy đã cố tình cẩn trọng né tránh cái tên cụ thể ấy, nhưng Conrad, một người Mỹ học tiếng Nhật qua những cuốn sách giáo khoa đứng đắn cứng nhắc, lại không hiểu lý do tại sao."
+    },
+    {
+      "block_id": 38,
+      "vi_start_line": 371,
+      "vi_end_line": 379,
+      "vi_paragraph_start_lines": [
+        371,
+        373,
+        375,
+        377,
+        379
+      ],
+      "jp_text": "コンラッドは真面目そのものの極めて真剣な顔で、日本語だと目を覆いたくなるようなひどい意味を持ってしまうその名前を口にした。\n\n「――――エロマンガ島にはどうやって行く？」\n\n青の魔女と地獄の魔女は、変な表情を表に出さないよう、かなりの精神力を必要とした。\n\nフィジー本島から西へ約700km。\n\n当代の傀儡魔法の使い手は、エロマンガ島の王だった。",
+      "vi_text": "Với gương mặt hết sức đứng đắn và nghiêm túc, Conrad thốt ra cái tên mà trong tiếng Nhật lại mang một ý nghĩa tệ hại đến mức chỉ muốn che mắt lại.\n\n\"......Chúng ta sẽ đi tới đảo Eromanga bằng cách nào?\"\n\nLam Phù Thủy và Địa Ngục Phù Thủy đã phải dồn không ít ý chí mới không lộ biểu cảm kỳ cục ra ngoài.\n\nCách đảo chính Fiji khoảng 700 km về phía tây.\n\nNgười sử dụng ma pháp khiển rối đương đại chính là vua của đảo Eromanga."
+    }
+  ]
+}

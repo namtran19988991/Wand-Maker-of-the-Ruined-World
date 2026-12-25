@@ -31,13 +31,13 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100%
   - Dùng từ ngữ, đại từ, liên từ mang phong vị truyện mạng, tu tiên, kiếm hiệp hoặc cổ trang phong kiến Trung Quốc trong bối cảnh Light Novel hiện đại (kết hợp rà cảnh báo từ Radar `linter.py --aligned`).
 - **Cách gọt (Phép Trừ):** Thay bằng từ vựng hiện đại, đời thường đúng sắc thái gốc.
 
-### `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ`
+### `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ`
 - **Dấu hiệu bắt lỗi:**
   - **Biến dạng tính cách & ngữ khí thoại:** Gán ghép tính cách tăng động, bỗ bã, nhí nhảnh, chửi thề, tiếng lóng mạng hoặc làm sến lời thoại lệch với lứa tuổi và quan hệ nhân vật trong `jp_text`.
   - **Lệch tầng từ vựng (Lan truyền khẩu ngữ/từ lóng mạng, từ thô sát nghĩa đen, từ ngoại lai thừa & Thuật ngữ chuyên ngành khô cứng):** (a) Tự ý đẩy các câu trần thuật, giải thích cơ chế, mô tả khách quan hoặc tự sự ngôi thứ nhất trung tính sang tiếng lóng mạng, khẩu ngữ bỗ bã, từ thô sát nghĩa đen, khẩu ngữ đệm/lướt, bổ ngữ mức độ/kết quả khẩu ngữ gắt, tiểu từ đệm cuối vế thừa hoặc khung tả biểu cảm thô chỉ để tránh cảm giác sách vở/dịch cứng — kể cả trong lời thoại nếu từ lóng mạng/thô ráp làm mất độ sạch văn bản (*chốt chặn: không sửa nếu chính vị trí đó trong `jp_text` thực sự dùng khẩu ngữ bông đùa/suồng sã tự nhiên và hợp cá tính nhân vật*); (b) dùng từ đúng nghĩa từ điển chuyên ngành (pháp y, y khoa, kỹ thuật, game...) nhưng hiếm gặp, khô cứng trong giao tiếp tiếng Việt cho lời kể đời thường, hội thoại hoặc phép ví von khi nét nghĩa chuyên môn hẹp không có vai trò sự kiện (*chốt chặn: bắt buộc giữ thuật ngữ chính xác khi chi tiết chuyên môn có vai trò sự kiện/cơ chế; đối chiếu `expression-guide.md` Mục `2.2`*); hoặc (c) giữ nguyên từ ngoại lai không cốt lõi lạc tông (khi tiếng Việt có từ phổ thông tương đương) hay chèn chú thích ngoặc đơn giải nghĩa thừa cho từ đã quen thuộc.
   - **Khẩu ngữ hóa / Chủ quan hóa lời dẫn truyện & Đuôi đệm thừa trong tự sự ngôi thứ nhất:** Ở đoạn dẫn truyện ngôi thứ ba khách quan (không đứng dưới góc nhìn của nhân vật nào), tự ý dùng lối mở đầu hoặc đuôi khẩu ngữ mang giọng người nói bộc lộ cảm xúc/thái độ chủ quan thay vì giọng tường thuật trung tính; hoặc trong tự sự ngôi thứ nhất có cảm xúc lại ánh xạ cơ học tiểu từ cuối câu JP thành đuôi đệm thừa (`...mất`, `...đến lạ`, `...cơ chứ`, `...đấy`, `...đâu`, `...thôi`, `...kia ơi`) thay vì thể hiện sắc thái ở từ lõi và nhịp câu (đối chiếu `expression-guide.md` Mục `2.1`).
-  - **Tự bịa từ láy / thành ngữ:** Dùng từ láy khi `jp_text` không hề có từ tượng thanh / tượng hình (`オノマトペ`) hay ngữ khí tương đương; thay câu trần thuật bình thường bằng thành ngữ 4 chữ *(ngoại lệ giữ nguyên: quán ngữ, cách diễn đạt hiện đại sắc gọn hoặc phép ví von thuần Việt đời thường chuyển đổi tương đương từ ý/quán ngữ cố định có sẵn trong `jp_text` theo `expression-guide.md` Mục `3.4`, miễn không lệch tầng sắc thái hay thêm ý ngoài gốc)*.
-- **Cách gọt & Trả đúng tầng sắc thái:** Xóa từ láy, thành ngữ hoặc tiếng lóng tự bịa; trả thoại, văn giải thích và lời dẫn về đúng tầng văn bản chuẩn mực (văn viết gọn sạch cho trần thuật – giải thích; khẩu khí tự nhiên cho thoại). Với lời kể gián tiếp và câu giải thích khách quan, kiểm tra nguồn thông tin và mức độ biểu cảm theo `expression-guide.md` Mục 2.
+  - **Thành ngữ 4 chữ khoa trương:** Thay câu trần thuật bình thường bằng thành ngữ 4 chữ khoa trương sáo rỗng *(ngoại lệ giữ nguyên: quán ngữ, cách diễn đạt hiện đại sắc gọn hoặc phép ví von thuần Việt đời thường chuyển đổi tương đương từ ý/quán ngữ cố định có sẵn trong `jp_text` theo `expression-guide.md` Mục `3.4`, miễn không lệch tầng sắc thái hay thêm ý ngoài gốc; không bắt lỗi các từ láy tiếng Việt tự nhiên khớp nghĩa và cường độ gốc — chỉ bắt ở Trụ cột 2/5 nếu từ đó thực sự phóng đại cường độ vượt quá nguyên tác hoặc sai nghĩa ở Trụ cột 1)*.
+- **Cách gọt & Trả đúng tầng sắc thái:** Xóa thành ngữ khoa trương hoặc tiếng lóng tự bịa; trả thoại, văn giải thích và lời dẫn về đúng tầng văn bản chuẩn mực (văn viết gọn sạch cho trần thuật – giải thích; khẩu khí tự nhiên cho thoại). Với lời kể gián tiếp và câu giải thích khách quan, kiểm tra nguồn thông tin và mức độ biểu cảm theo `expression-guide.md` Mục 2.
 
 ### `Trụ cột 5: Cấm nâng cấp động từ & tính từ`
 - **Dấu hiệu bắt lỗi:**
@@ -52,9 +52,9 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100%
 1. **Quy tắc Độ dài & Đủ Nghĩa:**
    - **Lỗi Trụ cột 2, 3, 5** (bôi chữ, giải nghĩa ngầm, cổ trang, nâng cấp từ): Chỉ cắt gọn từ thừa hoặc hạ cấp từ vựng; độ dài `proposed_text` bắt buộc ngắn hơn hoặc bằng `vi_text`.
    - **Lỗi Trụ cột 1** (sửa nghĩa, trường nghĩa, cú pháp, khung quy chiếu): `proposed_text` có thể dài hơn `vi_text` khi cần tái cấu trúc hoặc khôi phục đủ nghĩa và sắc thái gốc.
-   - **Lỗi Trụ cột 4** (tầng từ vựng, giọng trần thuật/thoại, điều tiết từ láy/thành ngữ): Ưu tiên cắt gọn; được phép chênh nhẹ (`<= 15` ký tự hoặc `<= 15%` so với `current_text`, không vượt trần `0.88` và không thêm ý mới hay từ bồi) khi đổi thuật ngữ chuyên ngành khô cứng sang từ phổ thông, nâng từ bình dân thô/lóng mạng trong đoạn trần thuật – giải thích lên từ văn viết chuẩn mực, hoặc chỉnh khẩu khí thoại tự nhiên.
+   - **Lỗi Trụ cột 4** (tầng từ vựng, giọng trần thuật/thoại, thành ngữ khoa trương): Ưu tiên cắt gọn; được phép chênh nhẹ (`<= 15` ký tự hoặc `<= 15%` so với `current_text`, không vượt trần `0.88` và không thêm ý mới hay từ bồi) khi đổi thuật ngữ chuyên ngành khô cứng sang từ phổ thông, nâng từ bình dân thô/lóng mạng trong đoạn trần thuật – giải thích lên từ văn viết chuẩn mực, hoặc chỉnh khẩu khí thoại tự nhiên.
    - Dùng các mốc `> 0.88` và `< 0.42` của tỷ lệ từ Việt trên ký tự Nhật để rà phần thừa hoặc thiếu ý. Sau khi đối chiếu, giữ đề xuất sửa cú pháp có đủ nghĩa và đúng giọng, kể cả khi vượt mốc vì cần nhắc lại chủ thể hoặc dùng từ chức năng.
-2. **Không thay thế bằng từ bồi mới hoặc từ thô/cứng hơn:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ láy hoặc tính từ khác cũng không có trong `jp_text`. `proposed_text` phải đọc tự nhiên tương đương hoặc mượt hơn `current_text` trong tiếng Việt; không hạ cấp cơ học sang cách nói thô/sượng chỉ để bám mặt chữ gốc và không đưa từ cấm hay sắc thái hằn học vào bản đề xuất.
+2. **Không thay thế bằng từ bồi mới hoặc từ thô/cứng hơn:** Nghiêm cấm thay một từ tô vẽ này bằng một từ khẩu ngữ, từ tăng cường hoặc tính từ khác cũng không có trong `jp_text`. `proposed_text` phải đọc tự nhiên tương đương hoặc mượt hơn `current_text` trong tiếng Việt; không hạ cấp cơ học sang cách nói thô/sượng chỉ để bám mặt chữ gốc và không đưa từ cấm hay sắc thái hằn học vào bản đề xuất.
 3. **Bảo toàn ngữ cảnh chương:** Tuân thủ đúng ngôi kể và giữ nguyên tên nhân vật, thuật ngữ bản dịch đang dùng nhất quán; chỉ sửa xưng hô hoặc hậu tố kính ngữ khi thấy sai lệch rõ rệt ngay trên ngữ cảnh cặp JP–VI và `style_nuances` (như nhầm vai nói, dịch sai hậu tố kính ngữ).
 4. **Quy chuẩn riêng cho tiêu đề (`block_id: 0`):** Khi đề xuất sửa tiêu đề chương, bắt buộc giữ nguyên tiền tố `# Chương [số]: ` và chỉ viết hoa chữ cái đầu tên chương cùng danh từ riêng.
 5. **Khớp nguyên văn & Xóa đoạn thừa:** `current_text` phải sao chép nguyên văn chuỗi có thực trong một đoạn của `vi_text` (không cắt nối vượt ranh giới đoạn). Chỉ dùng `proposed_text: ""` khi đề xuất xóa hoàn toàn phần/đoạn dịch bịa không có trong `jp_text`.
@@ -68,7 +68,7 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100%
   - Sửa nghĩa, trường nghĩa/kết hợp từ, cú pháp, câu cụt thiếu quy chiếu hoặc lỗi dịch máy ➔ **Trụ cột 1**.
   - Bồi từ thừa, giải nghĩa ngầm, lặp đối tượng ngữ cảnh hoặc đổi nhịp gây dài dòng/lệch quan hệ vế ➔ **Trụ cột 2**.
   - Từ ngữ/đại từ/thành ngữ tiên hiệp, kiếm hiệp, cổ trang ➔ **Trụ cột 3**.
-  - Giọng văn, tầng sắc thái (thuật ngữ khô cứng / khẩu ngữ bỗ bã), từ láy/thành ngữ tự bịa ➔ **Trụ cột 4**.
+  - Giọng văn, tầng sắc thái (thuật ngữ khô cứng / khẩu ngữ bỗ bã), thành ngữ khoa trương ➔ **Trụ cột 4**.
   - Nâng cấp động từ/tính từ mộc mạc sang Hán-Việt bóng bẩy/phóng đại ➔ **Trụ cột 5**.
 - **`reference`:**
   - **Mặc định (Trụ cột 2, 3, 4, 5 hoặc lỗi từ/cấu trúc từ Radar):** Điền chính xác **1 trong 5 nhãn Trụ cột** ở Mục 1 (ví dụ: `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê`, `Trụ cột 5: Cấm nâng cấp động từ & tính từ`).
@@ -80,8 +80,8 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100%
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)`
-      `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)`
-      `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)`
+      `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)`
+      `Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)`
       `Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (Không thêm tiền tố 'vị' trước chức danh)`
     - *Ví dụ đổi nhịp vô ích gây lệch quan hệ vế (Trụ cột 2):*
       `Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 1 (Giữ nhịp gốc khi bản Việt đã thuận)`

@@ -76,7 +76,7 @@ flowchart TD
    - **Bước 2.3 — Chốt `proposed_text` (`[Chốt proposed_text]`)** theo rubric. Khi câu thực sự mắc lỗi cú pháp hoặc dịch máy thuộc Trụ cột 1, chủ động đề xuất lại khung câu tiếng Việt trọn vẹn và tự nhiên nhất (tách, đảo, gộp, đổi dấu ngắt hoặc đổi khung câu mà không thêm ý ngoài gốc), tránh kiểu vá cục bộ 1–2 chữ trên khung câu còn nặng vết dịch máy. Kiểm lại nghĩa, giọng và quan hệ giữa các vế.
 
 3. **Rà soát nhanh trước khi xuất JSON:**
-   - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài & Đủ Nghĩa, sạch từ bồi/từ láy tu từ/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
+   - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài & Đủ Nghĩa, sạch từ bồi/thành ngữ khoa trương/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
    - Điền `reason` và `reference` theo `references/style-audit-rubric.md` Mục 3.
 
 ---

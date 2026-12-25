@@ -78,13 +78,10 @@ Dấu `『』` và cách ngắt đoạn trong dấu `「」` ở tiếng Nhật 
 
 ---
 
-## 6. Từ Tượng Thanh, Từ Láy & Phiên Âm Biểu Cảm (Onomatopoeia & Reduplicatives)
+## 6. Từ Tượng Thanh, Phiên Âm Biểu Cảm & Dấu Kéo Dài Âm (Onomatopoeia & Expression)
 
-> [!IMPORTANT]
-> **Quy tắc cốt lõi: Phân tách rạch ròi giữa Từ láy từ vựng phổ thông (được dùng) và Từ láy tu từ / tượng thanh tự bịa (cấm tuyệt đối).**
-
-1. **Từ láy từ vựng phổ thông (ĐƯỢC PHÉP dùng bình thường):**
-   - Là các từ láy/từ ghép mang trực tiếp nghĩa từ điển của từ gốc tiếng Nhật trong giao tiếp hiện đại tiếng Việt, không phải từ tô vẽ (Ví dụ: `vội vàng` cho `慌てて / 急いで`, `ngớ ngẩn` cho `愚か / 馬鹿げた`, `rõ ràng` cho `明確`, `nhẹ nhàng` cho `柔らかい / 優しく`, `yên tĩnh` cho `静か`, `thẳng thắn` cho `素直 / 率直`). Tuyệt đối không tự né hoặc nén ghép thành từ vô nghĩa chỉ vì sợ dính nhãn "từ láy".
+1. **Từ láy tiếng Việt tự nhiên (không kiểm soát theo hình thái):**
+   - Được phép sử dụng bình thường các từ láy tiếng Việt khi khớp nghĩa, ngữ cảnh và cường độ nguyên tác (kể cả khi câu JP không dùng từ tượng thanh/tượng hình `オノマトペ`, ví dụ `run rẩy`, `vội vã`, `bồn chồn`, `dài đằng đẵng` cho `長い長い`, `quạt phẩy phẩy`...); không tự né từ láy khiến câu văn khô cứng. Chỉ tránh thêm từ láy làm phóng đại mức độ vượt quá câu gốc (như tự bồi `rơi lã chã` cho `涙を零して` hay `dài đằng đẵng` cho `長い` trung tính).
 2. **Phiên âm tự nhiên cho từ tượng thanh, tiếng thở, tiếng cười & biểu cảm:**
    - Khi bản gốc có tiếng thở, tiếng cười, từ tượng thanh hoặc thán từ biểu cảm, ưu tiên chuyển sang dạng **phiên âm tự nhiên, quen thuộc** thay vì dịch cứng sang chữ tiếng Việt thô/nặng (như *"Hộc, hộc"*, *"Hà hà"*) hay câu giải thích khô khan (*"cười thầm"*, *"hừ một cái"*):
      - `はぁっ、はぁっ` / `はぁ、はぁ` / `ハァ、ハァ` → `Hah, hah...` (thay vì: *"Hộc, hộc"*).

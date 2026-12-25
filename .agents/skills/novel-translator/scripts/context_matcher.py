@@ -1095,7 +1095,7 @@ def format_markdown_report(
 
         if not compact:
             out.append("### 4.2. Tra nhanh `style-guide.md` (chỉ mục còn thiếu ngoài 4.1)")
-            out.append("`style_extractor.py <mục> --compact` — `1` Ngọng/Hiragana | `2` ALL CAPS | `3` Ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện | `5` 『』/thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/ruby/viết hoa | `9` Kính ngữ | `10` Tên nhân vật")
+            out.append("`style_extractor.py <mục> --compact` — `1` Ngọng/Hiragana | `2` ALL CAPS | `3` Ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện | `5` 『』/thoại nhiều đoạn | `6` Tượng thanh/Biểu cảm | `7` Niệm chú | `8` Hán-Việt/ruby/viết hoa | `9` Kính ngữ | `10` Tên nhân vật")
         out.append("")
 
     # 5. Cảnh báo bẫy từ cấm (Trap Scanner — chế độ gọn)

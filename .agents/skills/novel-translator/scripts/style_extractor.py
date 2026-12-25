@@ -39,7 +39,7 @@ STYLE_SUMMARIES = {
     3: "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'.",
     4: "Giữ đúng ngôi kể, điểm nhìn và giọng tường thuật trung tính trong ngoại truyện/góc nhìn nhân vật (dẫn chiếu expression-guide.md Mục 2.1).",
     5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
-    6: "Giữ từ láy từ điển đúng nghĩa gốc; phiên âm tự nhiên tiếng thở/cười/biểu cảm (Hah, Haa, Haha, Kukuh, Fufun, Ara; ngoại lệ チッ → Chậc); đổi `〜`/`～` thành `~` ASCII (À~) và kéo dài nguyên âm (Uooooooo).",
+    6: "Dùng tự nhiên từ láy tiếng Việt khi khớp nghĩa và cường độ gốc (chỉ tránh phóng đại vượt gốc); phiên âm tự nhiên tiếng thở/cười/biểu cảm (Hah, Haa, Haha, Kukuh, Fufun, Ara; ngoại lệ チッ → Chậc); đổi `〜`/`～` thành `~` ASCII (À~) và kéo dài nguyên âm (Uooooooo).",
     7: "Nghĩa tiếng Việt đặt BÊN NGOÀI; ma pháp ngữ cổ đặt BÊN TRONG `(...)`, đổi `ー` thành `-` và `・` trong ngoặc thành khoảng trắng ` `.",
     8: "Chọn từ đúng tầng sắc thái; dùng tiếng Việt hiện đại chuẩn mực (gồm Hán-Việt thông dụng); tránh Hán-Việt cổ/tối nghĩa; bỏ ruby lặp và chú giải thừa, ưu tiên tên Hán-Việt dễ hiểu theo Kanji hơn Katakana ít phổ thông; viết thường thuật ngữ chung giữa câu (giữ hoa tên riêng/từ ngoại lai).",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei, -dono cho tên/danh hiệu và cách gọi thân tộc Nhật (Nii-san, Onii-san/chan, Onee-san/chan...) khi gọi trực tiếp trong thoại; cấm dịch '様' thành 'đại nhân'.",

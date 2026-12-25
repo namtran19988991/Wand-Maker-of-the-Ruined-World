@@ -167,6 +167,14 @@ Nguồn web novel thường bị gộp liền phần chú âm (ruby/furigana) v�
 - **Phân biệt với câu niệm chú ma pháp (Mục 7):** Không áp dụng quy tắc bỏ ruby cho câu niệm chú có ma pháp ngữ cổ (vẫn giữ định dạng `Nghĩa (Ma pháp ngữ)` theo Mục 7).
 - **Trong `glossary.md`:** Có thể ghi kèm ruby trong ngoặc đơn ở cột tên gốc JP để hỗ trợ tra cứu (như `賢者の杖 (ワイズ・ワンド)`), còn cột dịch chuẩn VI vẫn ghi tên gọn dùng trong chương (`Trượng Hiền Giả`).
 
+### 6. Quy Chuẩn Viết Hoa & Viết Thường Thuật Ngữ Giữa Câu
+- **Thuật ngữ thường & khái niệm chung (viết thường giữa câu):** Không viết hoa chữ cái đầu khi đứng giữa câu (không đứng sau `.`, `!`, `?`), kể cả khi cột dịch chuẩn trong `glossary.md` viết hoa chữ đầu để trình bày bảng (vd: `vòng nén ma pháp kiểu Quant`, `cơ chế vô niệm`, `cơ cấu vô niệm`, `người siêu việt`, `thợ rèn trượng phép`, `phương pháp lắng đọng xếp lớp`, `vị trí trống`).
+- **Trường hợp giữ viết hoa:**
+  - Chữ cái đầu câu hoặc ngay sau dấu ngắt câu (`.`, `!`, `?`, dấu mở thoại đầu câu).
+  - Tên riêng nhân vật, địa danh, tổ chức, viện nghiên cứu, tạo tác/vũ khí riêng và danh hiệu/biệt danh cụ thể của cá nhân (`Oori Kenshi`, `Vương quốc Rus`, `Tập đoàn Vũ Tiên`, `Viện Nghiên Cứu Yamagami`, `Kim Khoa Ngọc Trượng`, `Lam Phù Thủy`, `Pháp sư vùng Iruma`).
+  - Tên ngoại lai, từ mượn Fantasy quốc tế hoặc tên riêng lồng trong cụm danh từ chung (`Gremlin`, `Slime`, `Elf`, `Dwarf`, `Quant`, `Tiamat`, `Quodenents`).
+- **Phân biệt với chữ in hoa toàn bộ:** Việc dùng ALL CAPS cho tiếng hét, gầm rú, niệm chú phấn khích tuân theo Mục 2.
+
 ---
 
 ## 9. Quy Chuẩn Xưng Hô & Kính Ngữ Tiếng Nhật (Pronouns & Honorifics Policy)

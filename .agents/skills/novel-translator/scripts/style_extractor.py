@@ -41,7 +41,7 @@ STYLE_SUMMARIES = {
     5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
     6: "Giữ từ láy từ điển đúng nghĩa gốc; phiên âm tự nhiên tiếng thở/cười/biểu cảm (Hah, Haa, Haha, Kukuh, Fufun, Ara; ngoại lệ チッ → Chậc); đổi `〜`/`～` thành `~` ASCII (À~) và kéo dài nguyên âm (Uooooooo).",
     7: "Nghĩa tiếng Việt đặt BÊN NGOÀI; ma pháp ngữ cổ đặt BÊN TRONG `(...)`, đổi `ー` thành `-` và `・` trong ngoặc thành khoảng trắng ` `.",
-    8: "Chọn từ đúng tầng sắc thái; chỉ dùng Hán-Việt thông dụng cho thuật ngữ Fantasy; bỏ ruby/furigana lặp trong văn xuôi; tránh Hán-Việt cổ/tối nghĩa.",
+    8: "Chọn từ đúng tầng sắc thái; chỉ dùng Hán-Việt thông dụng cho thuật ngữ Fantasy; bỏ ruby/furigana lặp trong văn xuôi; viết thường thuật ngữ chung giữa câu (giữ hoa tên riêng/từ ngoại lai); tránh Hán-Việt cổ/tối nghĩa.",
     9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei, -dono cho tên/danh hiệu và cách gọi thân tộc Nhật (Nii-san, Onii-san/chan, Onee-san/chan...) khi gọi trực tiếp trong thoại; cấm dịch '様' thành 'đại nhân'.",
     10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
 }

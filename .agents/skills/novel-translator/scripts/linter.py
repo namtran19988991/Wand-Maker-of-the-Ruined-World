@@ -398,6 +398,13 @@ def check_text_violations(
                 "Tránh lối dẫn lời thoại/trích dẫn máy móc '... kiểu \"...\"'; bỏ từ 'kiểu' và diễn đạt lại tự nhiên theo ngữ cảnh — tra quy tắc: trap_scanner.py --search 'kiểu'.",
             ))
 
+    # d6) Kiểm tra dấu chấm phẩy ';' (không dùng để ngắt câu/vế nội dung trừ khi bản gốc JP có ';')
+    if warnings is not None and ";" in re.sub(r"\(Note:[^)]*\)", "", text_clean, flags=re.IGNORECASE):
+        warnings.append((
+            "Cụm cần rà theo ngữ cảnh: ';'",
+            "Không dùng dấu chấm phẩy ';' để ngắt câu/vế nội dung (01-translation-core.md Mục 2); đổi sang ',' hoặc '.', chỉ giữ khi bản gốc JP thực sự dùng ';'.",
+        ))
+
     # e) Kiểm tra định dạng đầu câu thoại không chuẩn (- "...)
     if text_clean.startswith("- \"") or text_clean.startswith("— \""):
         violations.append((
@@ -911,6 +918,8 @@ def _context_group_key(matched_term: str) -> str:
         return "Cấu trúc '... nổi'"
     if matched_term.endswith(" trọn"):
         return "Cấu trúc '... trọn'"
+    if matched_term == ";":
+        return "Dấu chấm phẩy ';'"
     return f"'{matched_term}'"
 
 
@@ -941,6 +950,8 @@ def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
         return f"[{mode_tag} | rà cấu trúc '... nổi' — cân nhắc thay 'không thể ...']"
     if matched_term.endswith(" trọn"):
         return f"[{mode_tag} | rà cấu trúc '... trọn' — dịch thoát ý tự nhiên đúng tầng từ vựng theo ngữ cảnh]"
+    if matched_term == ";":
+        return f"[{mode_tag} | JP không có ';' — đổi sang ',' hoặc '.']"
     return f"[{mode_tag}]"
 
 
@@ -1050,6 +1061,8 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path, show_nuances: bo
             for reason, note in context_warnings:
                 m_term = re.search(r"'([^']+)'$", reason)
                 matched_term = m_term.group(1) if m_term else reason
+                if matched_term == ";" and (";" in jp_p or "；" in jp_p):
+                    continue
                 g_key = _context_group_key(matched_term)
                 hint = _context_jp_hint(matched_term, jp_p, vi_p)
                 group = context_groups.setdefault(g_key, {"criterion": note, "items": []})

@@ -30,6 +30,7 @@ File này quy định các tiêu chuẩn bắt buộc cho mọi tác vụ dịch
 
 - **Hội thoại & Nội tâm:** Hội thoại trực tiếp đặt trong dấu ngoặc kép chuẩn `""` (**tuyệt đối không** dùng `「」`). Suy nghĩ hoặc độc thoại nội tâm đặt trong dấu ngoặc đơn `()` (không lồng dấu ngoặc kép bên trong; ngoại lệ: phần ma pháp ngữ cổ trong câu niệm chú cũng đặt trong `()` theo `style-guide.md` Mục 7).
 - **Dấu ba chấm:** Dùng `...` chuẩn tiếng Việt; tuyệt đối không để sót ký tự `…` tiếng Nhật.
+- **Dấu chấm phẩy (`;`):** Không dùng dấu `;` để ngắt câu hay tách vế nội dung; ưu tiên dùng dấu phẩy `,` hoặc tách câu bằng dấu chấm `.` (chỉ giữ dấu `;` khi bản gốc JP thực sự có dấu `;`/`；`).
 - **Ký tự cấm:** Tuyệt đối không để sót các ký tự `—`, `―`, `–`, `「`, `」`, `『`, `』`, `〜`, `～` và khoảng trắng toàn giác `　` trong file chương.
 - **Trường hợp đặc thù:** Thoại nhiều đoạn, ngoặc `『』` / lồng, chuỗi `…` dài, `――` đầu thoại, dấu `〜`/`～`, từ tượng thanh và ruby ghép liền tra qua cảnh báo Mục 4.1 của `context_matcher.py` và `style_extractor.py` (chỉ đọc trực tiếp `style-guide.md` khi CLI lỗi).
 

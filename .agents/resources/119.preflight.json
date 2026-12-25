@@ -1,0 +1,62 @@
+{
+  "chapter": 119,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi), gồm ba chế độ rõ rệt: thuyết minh thế giới quan khách quan (Tập đoàn Vũ Tiên, Carbuncle, cơ chế hòa bình loại trừ cạnh tranh), hội thoại đời thường pha hài hước với Mamono-kun, và tự sự nội tâm thoải mái xen đoạn đùa cường điệu ở cuối chương.",
+    "entity_pronouns": [
+      "Tập đoàn Vũ Tiên (武仙集団), Carbuncle (紅眼獣カーバンクル), Slime (スライム), Roper (ローパー): dùng tên riêng hoặc tên loài nhất quán, không gán đại từ nhân xưng lệch ngữ cảnh.",
+      "Oori Kenshi và Mamono-kun: Kenshi xưng 'tôi', gọi 'anh' hoặc 'Mamono-kun'; Mamono-kun xưng 'tôi', gọi 'cậu' hoặc 'Oori-san'; Mamono-kun gọi Hiyori là 'Lam Phù Thủy-sama'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Tách giọng thuyết minh khách quan khỏi tự sự ngôi 1 có tiểu từ cảm xúc (expression-guide.md Mục 2.1)",
+        "sample_lines": [10, 56, 326],
+        "guardrail": "Giữ từ ngữ trung tính cho đoạn thuyết minh sinh thái và kinh tế; chỉ giữ nhịp đùa ở lời tự sự và thoại, không ánh xạ máy móc tiểu từ cuối câu JP thành đuôi đệm thừa."
+      },
+      {
+        "focus": "Quán ngữ, lời trích dẫn lồng ngoặc và câu đùa cường điệu (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [72, 134, 404],
+        "guardrail": "Dịch thoát ý 丸投げ, 」みたいな, 空前絶後, 金の生る木; dùng nháy đơn cho ngoặc lồng trong thoại; không gọt cụt sắc thái hài hước."
+      },
+      {
+        "focus": "Quy đổi chuẩn số tiền yên và thoại nhiều đoạn (style-guide.md Mục 5.4)",
+        "sample_lines": [2, 124, 228],
+        "guardrail": "810億円 = 81 tỷ yên, 1620億円 = 162 tỷ yên, 500億 = 50 tỷ; thoại dòng 228-236 chỉ mở dấu ngoặc kép ở đầu đoạn 1 và đóng ở cuối đoạn 5."
+      },
+      {
+        "focus": "Câu thuyết minh nhiều tầng bổ nghĩa, nặng đầu (expression-guide.md Mục 1.2, 3.2)",
+        "sample_lines": [20, 56, 368],
+        "guardrail": "Đảo cấu trúc nặng đầu khi bám nguyên trật tự JP gây khó đọc, giữ khớp nối tách tầng tự nhiên; không sửa máy móc các câu ngắn đã xuôi."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 20,
+      "jp_sentence": "この魔獣牧場の中で最も統率され大規模なモノを興したのが、饕餮から逃れ山岳地帯で息を潜めていた超越者（現地では「仙」という）が率いる一団である。",
+      "locked_vietnamese": "Trong số các trang trại ma thú này, trang trại có tổ chức chặt chẽ và quy mô lớn nhất do một nhóm người đứng đầu bởi những người siêu việt (tại địa phương gọi là \"Tiên\") lập nên. Họ từng chạy trốn Thao Thiết và ẩn mình ở vùng núi.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo câu nặng đầu thành chủ thể trang trại rồi tách ý chạy trốn Thao Thiết; đã đọc xuôi, rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 72,
+      "jp_sentence": "俺はよく分からんので、そのへんの交渉は蜘蛛の魔女に丸投げした。",
+      "locked_vietnamese": "Tôi không rành mấy chuyện đó nên giao hết khâu đàm phán cho Tri Chu Phù Thủy.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "丸投げ dịch thoát ý bằng giao hết, tránh dính cấu trúc trọn; đã đọc xuôi, rõ chủ thể."
+    },
+    {
+      "jp_start_line": 134,
+      "jp_sentence": "蜘蛛の魔女のスパイダーシルクブランドとかフヨウのお米ブランドに投資しようとしたら断られたし。なんならフヨウは「むしろお金を払うから「死んだらフヨウの養分になります」って誓約書に署名して♡」みたいな事言ってきたし。怖いよ。",
+      "locked_vietnamese": "Tôi định đầu tư vào thương hiệu tơ nhện của Tri Chu Phù Thủy hay thương hiệu gạo của Fuyou thì đều bị từ chối. Thậm chí Fuyou còn nói mấy câu như \"Ngược lại con sẽ trả tiền cho chú, nên chú ký vào bản cam kết 'sau khi chết sẽ làm chất dinh dưỡng cho Fuyou' đi♡\". Đáng sợ thật.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Ngoặc lồng đổi thành nháy đơn, bỏ lối dẫn kiểu dịch máy; đã đọc xuôi, rõ người nói và quan hệ nhân quả."
+    },
+    {
+      "jp_start_line": 404,
+      "jp_sentence": "じゃ、杖一本で810億円を稼ぎ世界平和に貢献する空前絶後の天才魔法杖職人は魔王グレムリン分解に戻るんで。あとよろしく。",
+      "locked_vietnamese": "Thế nhé, vị thiên tài thợ rèn trượng phép chưa từng có, người kiếm được 81 tỷ yên chỉ bằng một cây trượng và góp phần cho hòa bình thế giới, xin quay lại tháo dỡ Gremlin Ma Vương đây. Nhờ cả vào anh nhé.",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Giữ giọng đùa tự xưng bằng danh xưng dài, kết ngắn dứt khoát; đã đọc xuôi, rõ chủ thể."
+    }
+  ]
+}

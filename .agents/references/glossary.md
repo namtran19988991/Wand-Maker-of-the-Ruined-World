@@ -347,6 +347,8 @@
 | 変身者 (シェイプシフター) | **Shapeshifter** | Chủng tộc | Chủng tộc có khả năng biến hình; chủng tộc thật của Long Phù Thủy (hình dạng gốc là phụ nữ ngoài 30 tuổi nhưng thường biến thành rồng). |
 | 虎魔物ドゥン | **Ma vật hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
 | 白獣 | **Bạch Thú** | Sinh vật ma pháp | Sinh vật ma pháp thực sự đứng sau ma pháp biến hình chồn tuyết; ngoại hình giống hệt chồn tuyết nhưng sở hữu năng lực ẩn Bước Qua Mặt Sau (Ch 95, 118). |
+| 紅眼獣 (カーバンクル) | **Hồng Nhãn Thú** | Ma vật | Ma vật hạng Ất 2 to cỡ ô tô, giống thỏ, có Gremlin đỏ hai tầng trên trán, tự rụng và mọc lại; được Tập đoàn Vũ Tiên nuôi để lấy Gremlin (Ch 119). |
+| ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119, chờ duyệt). |
 
 ---
 
@@ -407,6 +409,8 @@
 | 超越者連盟 | **Liên minh Người siêu việt** | Tổ chức quốc tế | Tổ chức quốc tế cấp chứng nhận Hollow Silver, thu 20% nguyên liệu ma vật hạng Giáp do Người siêu việt hạ gục để đổi lấy hỗ trợ xuyên quốc gia (Chương 109). |
 | 小林一刀流 | **Phái Kobayashi Ittou-ryuu** | Trường phái kiếm thuật | Trường phái kiếm thuật lấy bộ pháp và phương pháp hít thở phát huy ma kiếm làm nền tảng, xuất phát từ Shizuoka và phổ biến khắp vùng Kanto; tập luyện với kiếm thường cũng giúp điều hòa ma lực (Chương 113). |
 | 怪盗オコジョ団 | **Băng Siêu Trộm Chồn Tuyết** | Nhóm / Băng trộm | Nhóm ba cậu bé thuộc thế giới ngầm (Bokkun, Acchan, Odecchi) dùng ma pháp biến hình chồn tuyết lẻn vào phiên đấu giá Nhà Văn Hóa Takamine, hâm mộ cuồng nhiệt trượng 0933 và Lam Phù Thủy (Ch 117). |
+| 武仙集団 | **Tập đoàn Vũ Tiên** | Tổ chức | Tập đoàn sản xuất Gremlin lớn nhất thế giới của Trung Quốc, khởi nguồn từ nhóm người siêu việt (Tiên) lánh nạn Thao Thiết; trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên (Ch 119, chờ duyệt). |
+| 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119, chờ duyệt). |
 
 ---
 
@@ -544,6 +548,7 @@
 | 活動保護 | **chế độ bảo trợ hoạt động** | Chế độ | Chế độ trợ cấp dành cho người có Giấy chứng nhận người siêu việt. |
 | 魔造酒ネクタル | **Rượu ủ ma pháp Nectar** | Đồ uống / Vật phẩm | Loại rượu cao cấp mang hương vị độc đáo được tạo ra bằng cách ủ chín thuốc hồi phục ma lực cho tới khi mất hẳn tính gây nghiện và khả năng hồi phục. |
 | ドラゴン便 | **Nghề vận chuyển bằng rồng** | Nghề nghiệp | Công việc vận chuyển hàng hóa bằng cách biến hình thành rồng; là nghề lao động chân tay bận rộn nhưng thu nhập khá và được ưa chuộng ngoài xã hội bề nổi (Ch 118). |
+| 魔物都市デザイナー | **nhà thiết kế đô thị ma vật** | Chứng chỉ quốc gia | Người chọn, nhân giống ma vật và quản lý hệ sinh thái đô thị để thực hiện hòa bình loại trừ cạnh tranh (Ch 119, chờ duyệt). |
 
 ---
 
@@ -587,3 +592,4 @@
 | 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |
 | ソウルネーム | **Soul Name** | Khái niệm định danh | Tên gọi riêng mang tính biểu tượng thay cho tên thật, như 'Mamono-kun'. |
 | 花葬 | **hoa táng** | Nghi thức | Hình thức tang lễ do tộc Alraune thực hiện. |
+| 競争排除平和 | **hòa bình loại trừ cạnh tranh** | Khái niệm | Dùng ma vật vô hại chiếm lãnh địa sinh thái để loại ma vật có hại, ngăn ma vật tự phát sinh (Ch 119, chờ duyệt). |

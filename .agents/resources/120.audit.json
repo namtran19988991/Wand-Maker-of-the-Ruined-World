@@ -1,0 +1,136 @@
+{
+  "agent": "novel-editor",
+  "chapter": 120,
+  "aligned_sha256": "11034aec0cc703d578820c2ead7aeab21d37579ab0dac0b370edf084353ac357",
+  "summary": "Bản dịch chương 120 nhìn chung giữ tốt mạch hài hước, nhịp thoại và phần giải thích kỹ thuật về 11 loại Gremlin; cảnh báo Radar ở Block 18 ('nhận ra ngay' khớp '一発で分かる') và Block 19 (tỷ lệ thấp do nhiều dấu câu JP) đều đạt nên giữ nguyên. Đề xuất 16 chỗ sửa chủ yếu ở lỗi lệch trường nghĩa/kết hợp từ ('nỗi phiền não', 'chuyện đó anh cũng đi', 'ánh mắt đang cười tủm tỉm', 'nổ chết', 'chất giọng'), đảo ngược logic nhượng bộ ('Vậy mà'), né bị động thiếu 'được', từ quân sự Hán-Việt ('hội quân') và trùng nghĩa ('ai ngờ... ngoài dự tính'); ngoài ra người dịch nên đối chiếu lại '職人さん' -> 'anh thợ' (dòng 191) với relationships.md để chắc chắn là ngoại lệ thân mật đã chốt thay vì sót hậu tố '-san'.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 41,
+      "current_text": "Dù mắc bẫy lời mật ngọt của cô phù thủy hèn hạ, thứ đã châm ngòi cho nỗi phiền não mà đến chuông giao thừa cũng không dập tắt được, tôi vẫn là người đàn ông cứng rắn.",
+      "proposed_text": "Dù mắc bẫy lời mật ngọt của cô phù thủy hèn hạ làm bùng lên dục vọng trần tục mà đến chuông giao thừa cũng không dập tắt được, tôi vẫn là người đàn ông cứng rắn.",
+      "reason": "Trong ngữ cảnh câu trước ('Tối nay em đợi anh trong phòng ngủ') đi cùng chuông giao thừa, '煩悩' mang nghĩa dục vọng/ham muốn trần tục chứ không phải 'nỗi phiền não' (buồn rầu, lo âu); đồng thời 'làm bùng lên dục vọng trần tục' giữ trọn ẩn dụ lửa/dập tắt ('火をつける' - '消せない') và bỏ cấu trúc đồng vị nặng ', thứ đã...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 45,
+      "current_text": "\"...Chuyện đó anh cũng đi. Nhưng ngắm bình minh đầu năm xong là anh nhốt mình trong xưởng đấy. Anh là người thợ cứng đầu không bao giờ lơ là nghề chính mà.\"",
+      "proposed_text": "\"...Vậy anh cũng đi. Nhưng ngắm bình minh đầu năm xong là anh nhốt mình trong xưởng đấy. Anh là người thợ cứng đầu không bao giờ lơ là nghề chính mà.\"",
+      "reason": "Cụm 'Chuyện đó anh cũng đi' sai kết hợp động-tân trong tiếng Việt do dịch sát 'それ' -> 'Chuyện đó' đi với động từ 'đi'; đổi thành 'Vậy anh cũng đi' tự nhiên, liền mạch với lời rủ ở câu trước và vẫn giữ sắc thái đồng ý tiếp theo của 'も'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 55,
+      "current_text": "Tự dưng thấy ngượng, tôi mở tờ báo ra, che mặt khỏi ánh mắt đang cười tủm tỉm của Hiyori.",
+      "proposed_text": "Tự dưng thấy ngượng, tôi mở tờ báo ra, che mặt khỏi ánh mắt của Hiyori đang cười tủm tỉm.",
+      "reason": "Cụm 'ánh mắt đang cười tủm tỉm của Hiyori' gắn nhầm hành động 'cười tủm tỉm' cho 'ánh mắt' do bám tuyến tính cụm định ngữ 'ニヤニヤしているヒヨリの視線'; chuyển định ngữ về sau 'Hiyori' để khớp đúng chủ thể đang cười tủm tỉm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 61,
+      "current_text": "Chỉ cách vài ngày sau là buổi công bố máy tính ma lực của Yamagami.",
+      "proposed_text": "Chưa đầy vài ngày sau là buổi công bố máy tính ma lực của Yamagami.",
+      "reason": "Cụm 'Chỉ cách vài ngày sau' bị lai ghép gượng giữa 'cách đó vài ngày' và 'vài ngày sau', đồng thời làm mờ sắc thái '数日と間を置かず' (chưa đầy vài ngày); đổi thành 'Chưa đầy vài ngày sau' chuẩn nghĩa và gọn mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 71,
+      "current_text": "Riêng kỹ thuật Bước Qua Mặt Sau của chồn tuyết mà Giáo sư Chồn Tuyết mới xác định được hôm nọ thì vẫn chưa công bố chính thức nên chưa đăng trên báo.",
+      "proposed_text": "Riêng kỹ thuật Bước Qua Mặt Sau của chồn tuyết mà Giáo sư Chồn Tuyết mới xác định được hôm nọ vẫn chưa được công bố chính thức nên chưa có trên báo.",
+      "reason": "Chủ ngữ là sự vật ('kỹ thuật Bước Qua Mặt Sau của chồn tuyết') nhưng bỏ 'được' khiến 'chưa công bố chính thức nên chưa đăng trên báo' bị lệch chủ thể (như thể kỹ thuật tự công bố và tự đăng); khôi phục 'được công bố chính thức' cùng 'chưa có trên báo' khớp '載っていない' và bỏ 'thì' thừa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 85,
+      "current_text": "Kể từ khi gặp Hiyori, tôi có cảm giác toàn xảy ra sự cố. Vậy mà tôi đang sống lặng lẽ và khiêm nhường đến thế này giữa núi sâu hẻo lánh.",
+      "proposed_text": "Kể từ khi gặp Hiyori, tôi có cảm giác toàn xảy ra sự cố. Rõ ràng tôi đang sống lặng lẽ và giản dị đến thế này giữa núi sâu hẻo lánh mà.",
+      "reason": "Đặt 'Vậy mà' đầu câu sau làm đảo ngược quan hệ nhượng bộ của đuôi '〜のにな' (đọc thành dù toàn sự cố nhưng vẫn sống lặng lẽ, trái với ý gốc là rõ ràng sống rất lặng lẽ mà sự cố vẫn cứ ập đến); đồng thời '慎ましく暮らしてる' là sống giản dị/chừng mực chứ không phải 'khiêm nhường'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 7,
+      "line_approx": 89,
+      "current_text": "Từ tối, tôi lần lượt làm hết các sự kiện ngày Tết đúng như đã hứa với Hiyori, cùng mọi người đi ngắm bình minh đầu năm (nói thế chứ thực ra chỉ tụ tập dưới gốc của Fuyou để xem), ăn súp bánh dày ozoni, rồi vì thức trắng đêm buồn ngủ nên ngủ tới tận trưa, sau đó mới có thể tập trung vào việc phân tách Gremlin Ma Vương.",
+      "proposed_text": "Từ tối, tôi hoàn thành đủ thứ sự kiện ngày Tết đúng như đã hứa với Hiyori, cùng mọi người đi ngắm bình minh đầu năm (nói thế chứ thực ra chỉ tụ tập dưới gốc Fuyou để xem), ăn súp bánh dày ozoni, rồi vì thức trắng đêm buồn ngủ nên ngủ tới tận trưa, cuối cùng mới có thể tập trung vào việc phân tách Gremlin Ma Vương.",
+      "reason": "Cụm 'làm hết các sự kiện' gượng kết hợp từ tiếng Việt, 'lần lượt' lệch sắc thái 'なんやかんや' (đủ thứ) và 'sau đó mới có thể' làm rơi sắc thái 'ようやく' (cuối cùng mới); chỉnh sang 'hoàn thành đủ thứ sự kiện' và 'cuối cùng mới có thể' giúp câu chuẩn kết hợp từ và sát nguyên tác hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 137,
+      "current_text": "Tôi hỏi xin bản thiết kế đó mà cậu ta không cho, nên tôi đã đổi bằng linh kiện sao chép hoàn chỉnh cấu trúc cân bằng lực căng của Gremlin Ma Vương cùng bản ghi chú suy đoán cách dùng để lấy về.",
+      "proposed_text": "Tôi hỏi xin bản thiết kế đó mà cậu ta không cho, nên tôi đã dùng linh kiện sao chép hoàn chỉnh cấu trúc cân bằng lực căng của Gremlin Ma Vương cùng bản ghi chú suy đoán cách dùng để đổi lấy nó.",
+      "reason": "Khung 'đổi bằng [cụm danh từ dài] để lấy về' bám sát tuyến tính '〜と引き換えに貰った', khiến vế cuối 'để lấy về' bị treo khuyết tân ngữ; chuyển sang khung trực diện 'dùng [X] để đổi lấy nó' rõ quy chiếu và thuận cú pháp tiếng Việt hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 139,
+      "current_text": "Chỉ mới nửa năm trước, từng câu chữ trong thư trao đổi của Yamagami còn toát lên vẻ vô cùng ngại ngùng, vậy mà vì giao lưu quá nhiều với các nhân vật quan trọng ở đủ mọi giới, giờ cậu ta đã hoàn toàn dạn dĩ và trở nên khá dày mặt.",
+      "proposed_text": "Chỉ mới nửa năm trước, từng câu chữ trong thư trao đổi của Yamagami còn toát lên vẻ vô cùng khép nép, vậy mà vì giao lưu quá nhiều với các nhân vật quan trọng ở đủ mọi giới, giờ cậu ta đã hoàn toàn dạn dĩ và trở nên khá dày mặt.",
+      "reason": "'恐縮しきっている' biểu thị sự khép nép, khách sáo, áy náy trước bậc tiền bối chứ không phải 'ngại ngùng' (e thẹn); đổi thành 'khép nép' khớp đúng sắc thái gốc, tạo tương phản rõ với 'dạn dĩ' và 'dày mặt' đồng thời tránh lặp 'ngại ngùng' ở đoạn sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 151,
+      "current_text": "Còn Yamagami thì tổng hợp dễ hiểu rồi cung cấp lại những dữ liệu lý thuyết, thiết kế mà chỉ cậu ta mới có, cùng thông tin mới nhất từ các cơ quan nghiên cứu trên khắp thế giới.",
+      "proposed_text": "Còn Yamagami thì tổng hợp cho dễ hiểu rồi cung cấp lại những dữ liệu lý thuyết, thiết kế mà chỉ cậu ta mới có, cùng thông tin mới nhất từ các cơ quan nghiên cứu trên khắp thế giới.",
+      "reason": "Cụm 'tổng hợp dễ hiểu' bị nén thiếu từ chức năng 'cho', tạo cảm giác ghép động-tính từ cứng và dính chùm trước tân ngữ dài; thêm 'cho' ('tổng hợp cho dễ hiểu') để câu trôi chảy và đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 11,
+      "line_approx": 157,
+      "current_text": "Nếu Yamagami mà nổ chết thì gay to.",
+      "proposed_text": "Nếu Yamagami mà nổ tan xác thì gay to.",
+      "reason": "'nổ chết' là cách ghép sát từng chữ Hán từ '爆死' ('nổ' + 'chết'), không tự nhiên trong tiếng Việt và thiếu nhất quán với 'nổ tan xác' cho cùng từ '爆死' ở ngay câu trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 159,
+      "current_text": "Tôi nhốt mình trong xưởng hai tuần liền, phân tách một mạch xong luôn phần cốt lõi có vẻ thú vị và quan trọng nhất của Gremlin Ma Vương.",
+      "proposed_text": "Tôi nhốt mình trong xưởng hai tuần liền, hoàn thành một mạch việc phân tách phần cốt lõi có vẻ thú vị và quan trọng nhất của Gremlin Ma Vương.",
+      "reason": "Câu gốc JP ('核心部の分解は、二週間工房に籠り一気に終わらせた') dùng giọng trần thuật trung tính, không có khẩu ngữ suồng sã; cụm 'phân tách một mạch xong luôn' vừa chêm bổ ngữ khẩu ngữ 'xong luôn' vừa nặng cụm động từ, nên chuyển về 'hoàn thành một mạch việc phân tách' đúng tầng giọng và gọn mạch.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Điều tiết từ láy/thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 13,
+      "line_approx": 175,
+      "current_text": "Hiyori chỉ lầm bầm nói với âm lượng bình thường, vậy mà từ Kyanos lại vọng ra một chất giọng quen thuộc to khủng khiếp đến chói tai.",
+      "proposed_text": "Hiyori chỉ lầm bầm nói với âm lượng bình thường, vậy mà từ Kyanos lại vọng ra một giọng nói quen thuộc to khủng khiếp đến chói tai.",
+      "reason": "'chất giọng' chỉ âm sắc chứ không kết hợp với độ lớn âm lượng ('to khủng khiếp đến chói tai'), và gốc JP chỉ dùng từ phổ thông '声'; đổi về 'giọng nói' khớp cả trường nghĩa lẫn mặt chữ gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 183,
+      "current_text": "Dù tôi không biết tại sao em ấy lại gọi điện cho Địa Ngục Phù Thủy.",
+      "proposed_text": "Dù tôi không biết tại sao em ấy lại liên lạc với Địa Ngục Phù Thủy.",
+      "reason": "Thiết bị đang dùng là trượng phép Kyanos chen ngang máy liên lạc ma lực chứ không phải điện thoại, và gốc JP dùng '地獄の魔女と通話している' ('với' chứ không phải 'gọi điện cho'); đổi thành 'liên lạc với' chính xác với bối cảnh ma pháp và khớp giới từ gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 213,
+      "current_text": "Tôi chỉ nói nửa đùa nửa thật, ai ngờ nhận lại câu trả lời ngoài dự tính khiến tôi phát hoảng.",
+      "proposed_text": "Tôi chỉ nói nửa đùa nửa thật, vậy mà nhận về câu trả lời ngoài dự tính khiến tôi phát hoảng.",
+      "reason": "Dùng cả 'ai ngờ' lẫn 'ngoài dự tính' gây trùng nghĩa (dịch đúp sắc thái của 'まさかの'), đồng thời 'vậy mà' bám đúng quan hệ tương phản 'のに' và 'nhận về' tự nhiên hơn 'nhận lại' khi nói về câu trả lời.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 225,
+      "current_text": "\"Địa Ngục Phù Thủy đã phát hiện ra Pháp sư khiển rối... pháp sư thế hệ mới ở vị trí của Iruma. Em sẽ đi hội quân với Địa Ngục Phù Thủy và Conrad để xử lý chuyện này.\"",
+      "proposed_text": "\"Địa Ngục Phù Thủy đã phát hiện ra Pháp sư khiển rối... pháp sư thế hệ mới ở vị trí của Iruma. Em sẽ đi gặp Địa Ngục Phù Thủy và Conrad để cùng xử lý chuyện này.\"",
+      "reason": "Từ gốc '合流して' là động từ đời thường chỉ việc gặp nhau/tập hợp giữa ba người (Hiyori, Địa Ngục Phù Thủy, Conrad), không nên nâng cấp sang từ quân sự Hán-Việt 'hội quân'; đổi về 'gặp ... để cùng xử lý' mộc mạc, đúng ngữ khí hội thoại của Hiyori.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "chapter": "120",
+  "style_nuances": [
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "120　正月イベント",
+      "vi_text": "# Chương 120: Sự kiện ngày Tết"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "今年の正月休みはヒヨリが俺の家にお泊りする事になった。\n\n外では朝からしんしんと白雪が降り積もっている。数日前に初雪が降ってからというもの、フヨウは何かと理由をつけてはモクタンを呼びつけ、抱っこしてぬくぬくしている。\n\n俺はというと、モクタン印の木炭を入れたこたつで温まりつつ、早朝にやってきたヒヨリと一緒に焼き鮭と味噌汁、ご飯の簡単な朝食をとっている。\n\nヒヨリには悪いが、やっぱり俺が自分で作ったほうが飯は旨い。\n\nでも、目の前にヒヨリの手料理と俺の料理が両方あったらヒヨリの手料理の方に手が伸びてしまう。不思議なものだ。",
+      "vi_text": "Kỳ nghỉ Tết năm nay, Hiyori sẽ ngủ lại nhà tôi.\n\nNgoài trời, tuyết trắng đang lặng lẽ rơi dày từ sáng. Kể từ khi trận tuyết đầu mùa rơi mấy ngày trước, Fuyou hay kiếm đủ loại lý do để gọi Mokutan tới, ôm vào lòng sưởi ấm.\n\nCòn tôi thì đang sưởi ấm trong bàn sưởi kotatsu dùng than củi của Mokutan, cùng Hiyori đã sang từ sáng sớm ăn bữa sáng đơn giản gồm cá hồi nướng, súp miso và cơm.\n\nXin lỗi Hiyori, nhưng đúng là cơm do tôi tự nấu vẫn ngon hơn.\n\nNhưng nếu trước mặt có cả món Hiyori tự nấu lẫn món của tôi, tay tôi lại đưa về phía món Hiyori nấu. Thật kỳ lạ."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "俺は焼き鮭の骨を箸で外しながら、味噌汁を啜ってのほほんとしているヒヨリに警告した。\n\n「昨日も言ったが、魔王グレムリン分解が佳境に差し掛かってる。正月返上で工房に籠るからな。お前が俺ん家にいるのはいいけど、一緒になんかしたりはできないぞ」\n\n「え……正月ぐらい休んだらどうなんだ？　別に急がなければいけない理由もないだろう」\n\n味噌汁の椀を置いたヒヨリは悲しそうに食い下がってきたが、俺にも言い分がある。\n\n俺は硬派な男なのである。魔法杖職人としてのプライドがあるのだ。例え世界一の美人にさぼっちゃえと誘惑されても、鋼の意思で跳ねのける事ができる。",
+      "vi_text": "Tôi vừa dùng đũa gỡ xương cá hồi nướng, vừa cảnh báo Hiyori đang thảnh thơi húp súp miso.\n\n\"Hôm qua anh cũng nói rồi, việc phân tách Gremlin Ma Vương đang vào giai đoạn then chốt. Anh sẽ bỏ nghỉ Tết để nhốt mình trong xưởng. Em ở nhà anh thì được, nhưng anh không thể làm gì cùng em đâu nhé.\"\n\n\"Ể... Ít ra dịp Tết anh cũng nên nghỉ ngơi chút chứ? Có lý do gì buộc phải gấp đâu.\"\n\nĐặt bát súp miso xuống, Hiyori buồn bã năn nỉ thêm, nhưng tôi cũng có lý do của mình.\n\nTôi là một người đàn ông cứng rắn. Tôi có lòng tự trọng của một thợ rèn trượng phép. Dù có bị mỹ nhân số một thế giới dụ dỗ trốn việc, tôi vẫn có thể dùng ý chí sắt đá để gạt đi."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "「いいかヒヨリ。初デートの日に宣言したが、俺はお前とのイチャイチャを優先して魔法杖職人業を疎かにする事は決してない！　魔王グレムリン分解予定は後ろにズレ込みっぱなしだ。理由つけて後回しにし続けたら百年経っても終わらん」\n\n「そうか。年越しそばを一緒に食べようと思っていたんだが」\n\n「……年越しそばは一緒に食べよう。でもそれが終わったら工房に籠るからな」\n\n魅力的過ぎる卑劣な誘いに頷かされたが、俺は硬派な男。断固として夕食後の予定は仕事で埋める。彼女との私生活にかまけて本業を疎かにする意志薄弱なカスとは違うぞ。\n\n「蜘蛛の魔女が寺に鐘楼を作ったのは知っているだろう？　除夜の鐘を撞かないかと誘われているんだが」",
+      "vi_text": "\"Nghe này Hiyori. Ngay từ buổi hẹn hò đầu tiên anh đã tuyên bố rồi, anh tuyệt đối không vì ưu tiên chuyện tình tứ với em mà xao nhãng nghề thợ rèn trượng phép! Lịch phân tách Gremlin Ma Vương đã bị lùi hết lần này đến lần khác rồi. Nếu cứ viện cớ trì hoãn mãi thì trăm năm nữa cũng không xong.\"\n\n\"Vậy à. Em đã định cùng anh ăn mì soba đón giao thừa cơ mà.\"\n\n\"...Vậy ăn mì soba đón giao thừa cùng nhau đi. Nhưng xong bữa là anh nhốt mình trong xưởng đấy.\"\n\nDù phải gật đầu trước lời mời hèn hạ nhưng quá sức hấp dẫn kia, tôi vẫn là người đàn ông cứng rắn. Tôi nhất định sẽ lấp kín lịch trình sau bữa tối bằng công việc. Tôi không phải loại rác rưởi ý chí yếu đuối, mải mê đời tư với bạn gái mà lơ là việc chính.\n\n\"Anh biết Tri Chu Phù Thủy đã dựng tháp chuông ở chùa đúng không? Cô ấy đang rủ đi đánh chuông giao thừa đấy.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「……一緒に撞きに行こう。でもそれが終わったら工房に籠るからな」\n\nあまりにも楽しそうで首を横に振れない卑劣な誘惑に屈服させられたが、俺は硬派な男。断固として年明け後の予定は仕事で埋める。彼女との正月休みに耽溺して本業を疎かにする軽薄なカスとは違うぞ。\n\n「今夜は寝室で待ってる」\n\n「……分かった。でも正月の朝からは工房に籠るからな」\n\n除夜の鐘でも消せない煩悩に火をつける卑劣な魔女の甘言に乗せられたが、俺は硬派な男。断固として明日の朝からは本気出す。",
+      "vi_text": "\"...Đi đánh chuông cùng nhau đi. Nhưng đánh xong là anh nhốt mình trong xưởng đấy.\"\n\nDù bị khuất phục trước cám dỗ hèn hạ nghe vui đến mức không thể lắc đầu kia, tôi vẫn là người đàn ông cứng rắn. Tôi kiên quyết lấp kín lịch trình sau thời khắc sang năm mới bằng công việc. Tôi không phải loại rác rưởi nông cạn, mải chìm đắm trong kỳ nghỉ Tết bên bạn gái mà bỏ bê nghề chính.\n\n\"Tối nay em đợi anh trong phòng ngủ.\"\n\n\"...Anh biết rồi. Nhưng từ sáng mùng Một là anh nhốt mình trong xưởng đấy.\"\n\nDù mắc bẫy lời đường mật của cô phù thủy hèn hạ, làm bùng lên dục vọng trần tục mà đến chuông giao thừa cũng không dập tắt được, tôi vẫn là người đàn ông cứng rắn. Tôi kiên quyết bắt đầu nghiêm túc từ sáng mai."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「あと、モクタンが初日の出を見ようと誘ってきた」\n\n「……それも行く。でも初日の出を見終わったら工房に籠るからな。俺は本業に手を抜かない頑固職人だから」\n\n「ああ。大利は真面目だよ」\n\n「なに笑ってんだお前」\n\nヒヨリは答えず、こたつの中で足を絡めてくる。",
+      "vi_text": "\"Với lại, Mokutan cũng rủ đi ngắm bình minh đầu năm.\"\n\n\"...Vậy anh cũng đi. Nhưng ngắm bình minh đầu năm xong là anh nhốt mình trong xưởng đấy. Anh là người thợ cứng đầu không bao giờ lơ là nghề chính mà.\"\n\n\"Ừ. Oori nghiêm túc mà.\"\n\n\"Em cười cái gì thế?\"\n\nHiyori không trả lời, chỉ quấn chân vào chân tôi dưới bàn sưởi kotatsu."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "な、なんか絡め方えっちだぞお前。こんな朝っぱらからお前。なんなんだお前。\n\nなんだか恥ずかしくなって、俺は新聞を広げ、ニヤニヤしているヒヨリの視線から自分の顔を隠した。\n\n新聞には2111年の振り返りが書き立てられていた。\n\n春には継火の魔女復活。\n\n数日と間を置かず山上氏による魔力計算機発表。",
+      "vi_text": "C-cách quấn chân khiêu gợi quá. Mới sáng sớm tinh mơ thế này. Em làm cái trò gì thế.\n\nTự dưng thấy ngượng, tôi mở tờ báo ra, che mặt khỏi ánh mắt của Hiyori đang cười tủm tỉm.\n\nTrên báo đăng đầy những bài tổng kết lại năm 2111.\n\nMùa xuân, Kế Hỏa Phù Thủy hồi sinh\n\nChỉ ngày sau đó,  Yamagami công bố máy tính ma lực."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "初夏にはティアマト・ゲイザー・ヒヨリの大怪獣バトルが起きた。\n\n蘇生魔法発見の報は日本のみならず世界中に激震を走らせた。\n\n夏には魔法螺旋の発見があり。\n\nもちろん、秋の終わりにはオークションで魔法杖取引価格の史上最高値が更新された。\n\n先日オコジョ教授が特定したオコジョ裏渡り技術については、まだ公式発表されていないため新聞には載っていない。",
+      "vi_text": "Đầu hạ xảy ra trận chiến đại quái thú giữa Tiamat, Gazer và Hiyori.\n\nTin tức phát hiện ra ma pháp hồi sinh làm chấn động không chỉ Nhật Bản mà cả thế giới.\n\nMùa hạ có phát hiện về cấu trúc xoắn ốc ma pháp.\n\nTất nhiên, vào cuối thu, kỷ lục giá giao dịch trượng phép cao nhất lịch sử đã được phá vỡ tại buổi đấu giá.\n\nRiêng kỹ thuật Bước Qua Mặt Sau của chồn tuyết mà Giáo sư Chồn Tuyết mới xác định được hôm nọ vẫn chưa được công bố chính thức nên chưa có trên báo."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "一年あると色々起きるものだと思っていたら「激動の年」と書かれていた。毎年こういう感じではないようだ。流石にか。\n\n俺という伝説的魔法杖職人の大復活が数々の引き金になったんだろうなあ、と思って事件を思い返したが、案外そうでもなかった。\n\n魔力計算機は俺の復活と関係ないし、ティアマトとゲイザーくんの衝突も関係ない。\n\n俺が切っ掛けになった事件もあれば、無関係に起きた事件だって多い。\n\nというか、国際欄を見ると今年の知ってる事件はクラノム社（ティアマトの違法研究をやっていた会社）の倒産ぐらいで、あとはインドでマハルシ首相が再選したとか、アイルランド-ブリテン紛争終結とか、海洋ウーズ問題の拡大とか、鄒スウ嫣然イェンランのワールドツアーとか、ニューサンフランシスコ地震とか、誰それ何それ案件ばかりだ。",
+      "vi_text": "Tôi nghĩ rằng một năm trôi qua thì đương nhiên sẽ có nhiều chuyện xảy ra, ai ngờ báo lại viết là \"một năm biến động dữ dội\". Xem ra không phải năm nào cũng như thế. Cũng phải thôi.\n\nTôi nghĩ màn tái xuất hoành tráng của thợ rèn trượng phép huyền thoại như mình đã châm ngòi cho hàng loạt sự kiện, nhưng khi điểm lại các vụ việc thì hóa ra cũng không hẳn vậy.\n\nMáy tính ma lực không liên quan đến màn tái xuất của tôi, cuộc đụng độ giữa Tiamat và Gazer-kun cũng không liên quan.\n\nCó những sự kiện bắt nguồn từ tôi, nhưng những sự kiện xảy ra hoàn toàn không liên quan cũng nhiều.\n\nNói đúng hơn, nhìn vào mục tin quốc tế, sự kiện trong năm nay mà tôi biết chỉ có vụ phá sản của công ty Kranom (công ty từng nghiên cứu trái phép về Tiamat), còn lại là Thủ tướng Maharshi của Ấn Độ tái đắc cử, xung đột Ireland - Britain kết thúc, vấn đề chất nhầy đại dương lan rộng, chuyến lưu diễn thế giới của Trâu Yên Nhiên, động đất ở New San Francisco, đều là những chuyện không biết là ai hay là cái gì."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "俺は自分の周りで起きている事しか知らない。身の回りの事件だけで手いっぱいとも言うが。\n\nヒヨリと出会ってからというもの、事件ばかり起きている気がする。人里離れた山奥でこんなに大人しく慎ましく暮らしてるのにな。\n\n新聞各社は正月休みをとるので、元日の新聞が無いぶん、大晦日はいつもより紙面がブ厚い。新聞を読み終わり、ヒヨリと一緒におせち料理を作って詰め、モクタン、セキタン、フヨウ宛のお年玉を用意し、年末掃除をしているうちに、魔王グレムリン分解を進める間もなく夜になってしまった。\n\n夜からはヒヨリとの約束通りになんやかんや正月イベントをこなし、初日の出をみんなで見に行って（といってもフヨウの根本に集合して見るだけだが）、お雑煮を食べ、徹夜して眠いので昼まで寝て、ようやく魔王グレムリン分解に集中できるようになる。\n\n工房の入口に「立ち入り禁止」の貼り紙を貼った俺は、腕まくりをして魔王グレムリン分解に取り掛かった。今一番アツい所だ。集中を乱されたくない。",
+      "vi_text": "Tôi chỉ biết những chuyện xảy ra xung quanh mình. Cũng có thể nói riêng mấy sự cố quanh tôi thôi đã đủ khiến tôi xoay sở không kịp rồi.\n\nKể từ khi gặp Hiyori, tôi có cảm giác sự cố xảy ra liên tục. Rõ ràng tôi sống hiền lành, giản dị giữa núi rừng hẻo lánh thế này cơ mà.\n\nVì các tòa soạn báo đều nghỉ Tết nên ngày mùng Một không có báo, bù lại tờ báo ngày cuối năm dày hơn nhiều so với mọi khi. Đọc báo xong, tôi cùng Hiyori làm và xếp osechi vào hộp, chuẩn bị tiền lì xì cho Mokutan, Sekitan cùng Fuyou, rồi dọn dẹp cuối năm, chưa kịp đụng tay vào việc phân tách Gremlin Ma Vương thì trời đã tối. (Note: osechi: các món ăn truyền thống của Nhật Bản dùng trong dịp năm mới)\n\nTừ tối, tôi lần lượt làm hết các sự kiện ngày Tết đúng như đã hứa với Hiyori, cùng mọi người đi ngắm bình minh đầu năm (nói vậy chứ thực ra chỉ tụ tập dưới gốc của Fuyou để xem), ăn súp ozoni, vì thức trắng đêm buồn ngủ nên ngủ tới tận trưa, sau đó mới có thể tập trung vào việc phân tách Gremlin Ma Vương.\n\nTôi dán tờ giấy \"Cấm vào\" lên cửa xưởng, xắn tay áo lên rồi bắt tay vào phân tách Gremlin Ma Vương. Đây là giai đoạn quan trọng nhất. Tôi không muốn bị quấy rầy làm mất tập trung."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "現在、魔王グレムリン分解は70％まで進んでいる。\n\n外殻の分解は終わり、内核の分解も佳境。魔王グレムリンは外部と内部で使用素材比率が違い、内核には外殻では使われていなかった素材も使われていた。\n\n恐らく魔王グレムリンに使用されている特殊なグレムリンの種類数は特定できたと思う。\n\n魔王グレムリンに使われているグレムリンは全部で11種類だ。\n\nまず製法が分かっているのが５種類。",
+      "vi_text": "Hiện tại, quá trình phân tách Gremlin Ma Vương đã tiến triển được 70%.\n\nLớp vỏ ngoài đã phân tách xong, phần lõi trong cũng đang ở giai đoạn cao trào. Tỷ lệ vật liệu sử dụng ở bên ngoài và bên trong Gremlin Ma Vương khác nhau, và ở lõi trong còn có cả những vật liệu không được dùng ở lớp vỏ ngoài.\n\nCó lẽ tôi đã xác định được số chủng loại Gremlin đặc biệt dùng trong Gremlin Ma Vương.\n\nTổng cộng có 11 loại Gremlin được dùng trong Gremlin Ma Vương.\n\nĐầu tiên là 5 loại đã rõ cách chế tạo."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 113,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111,
+        113
+      ],
+      "jp_text": "普通の通常グレムリン（αグレムリン）。\n\n一度熱で融かして固めた融解再凝固グレムリン。\n\n無重力下でグレムリンを成長させて得る弾力グレムリン。\n\n深海の水圧で圧縮して作る高強度グレムリン。\n\n幽霊魔物を除霊魔法で倒して得る幽霊（不可視）グレムリン。\n\nあとは製法が分からない６種類。",
+      "vi_text": "Loại Gremlin thông thường (Gremlin α).\n\nGremlin nung chảy tái đông đặc, tạo ra bằng cách nung chảy bằng nhiệt rồi làm đông cứng lại.\n\nGremlin đàn hồi, thu được bằng cách cho Gremlin phát triển trong môi trường không trọng lực.\n\nGremlin độ bền cao, được tạo ra bằng cách nén dưới áp suất nước biển sâu.\n\nGremlin hồn ma (vô hình), thu được khi tiêu diệt ma vật hồn ma bằng ma pháp trừ tà.\n\nCòn lại là 6 loại chưa rõ cách chế tạo."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 115,
+      "vi_end_line": 123,
+      "vi_paragraph_start_lines": [
+        115,
+        117,
+        119,
+        121,
+        123
+      ],
+      "jp_text": "磁力に反応して魔法発動媒体としての機能を失う磁性反応グレムリン。\n\n常温常圧で液体の液体グレムリン。\n\n普段は半透明だが接触しているグレムリンと同じ色に変色する擬態グレムリン。\n\n強度も硬度も普通なのに異常に重い重量グレムリン。\n\n目視できるのに鏡や写真には写らない不明グレムリン。",
+      "vi_text": "Gremlin phản ứng từ tính, loại sẽ mất chức năng làm vật dẫn kích hoạt ma pháp khi phản ứng với từ lực.\n\nGremlin lỏng, tồn tại ở thể lỏng trong điều kiện nhiệt độ và áp suất thường.\n\nGremlin ngụy trang, bình thường bán trong suốt nhưng sẽ đổi sang cùng màu với viên Gremlin đang tiếp xúc.\n\nGremlin trọng lượng, độ bền lẫn độ cứng đều bình thường nhưng lại nặng bất thường.\n\nGremlin không xác định, nhìn thấy được bằng mắt thường nhưng không hiện lên trong gương hay ảnh chụp."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 125,
+      "vi_end_line": 133,
+      "vi_paragraph_start_lines": [
+        125,
+        127,
+        129,
+        131,
+        133
+      ],
+      "jp_text": "魔力コントロールができる者だけが通常グレムリンとの違いを識別できるβグレムリン。\n\n半分以上が未だ素材の製法すら分からない。\n\nだが、ゆっくりと着実に謎は解明されていっている。\n\n例えば、80年前に魔法大学に預けた魔王グレムリン産の融解再凝固グレムリンは解析され、薄いグレムリン層を何層にも重ねて作られている事が分かっている。\n\nこれは蒸着積層法という新製法を生み出し、その新製法は魔法使用時の消費魔力の一部をキャッシュバックする還元機構に発展した。",
+      "vi_text": "Gremlin β, loại mà chỉ những người biết kiểm soát ma lực mới phân biệt được sự khác nhau so với Gremlin thông thường.\n\nHơn một nửa trong số đó đến giờ vẫn chưa rõ cách chế tạo nguyên liệu.\n\nNhưng các bí ẩn vẫn đang được giải mã chậm rãi và chắc chắn.\n\nChẳng hạn, viên Gremlin nung chảy tái đông đặc trích từ Gremlin Ma Vương mà tôi gửi cho đại học ma pháp 80 năm trước đã được phân tích, và người ta phát hiện nó được tạo thành bằng cách chồng nhiều lớp Gremlin mỏng lên nhau.\n\nPhát hiện này đã cho ra đời một kỹ thuật chế tạo mới gọi là phương pháp lắng đọng xếp lớp, rồi từ đó phát triển thành cơ chế hoàn trả giúp hoàn lại một phần ma lực tiêu hao khi sử dụng ma pháp."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 135,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "弾力グレムリンはティアマト系の無重力素材やクヴァント式のグレムリン鎖による斥力力場を絡めて製造可能になっていて、早速山上氏が魔力計算機に活用している。\n\n山上氏は春から稼働予定の山上研究所の活動に先駆け、弾力グレムリンを組み込んだ加減算計算機の設計図を作成。その設計図ちょーだい、と言ってもくれなかったので、魔王グレムリンのテンセグリティ構造完全複製部品およびその用法推測メモと引き換えに貰った。\n\nほんの半年前まで文通の全ての文章から恐縮しきっているのが伝わってきていた山上氏も、各界の要人との交流が増えすぎたせいですっかり場慣れし、かなり図太くなってしまった。\n\nもう俺が作った超高精度幾何学部品を送りつけても失神したりガン見しながら持ち歩いて壁にぶつかったりしてくれない（大日向教授、談）。\n\nそれどころかこういう部品が欲しいとか、ああいう部品を作れないかとか、遠慮なく注文を出してくる始末。",
+      "vi_text": "Gremlin đàn hồi nay đã có thể chế tạo được bằng cách kết hợp vật liệu không trọng lực thuộc hệ Tiamat cùng trường lực đẩy tạo ra từ vòng xích Gremlin kiểu Quant, và Yamagami đã nhanh chóng ứng dụng nó vào máy tính ma lực.\n\nĐể chuẩn bị cho Viện Nghiên Cứu Yamagami dự kiến vận hành từ mùa xuân, Yamagami đã lập bản thiết kế máy tính cộng trừ tích hợp Gremlin đàn hồi. Tôi hỏi xin bản thiết kế đó mà cậu ấy không cho, nên tôi đã dùng linh kiện sao chép hoàn chỉnh cấu trúc cân bằng lực căng của Gremlin Ma Vương cùng bản ghi chú suy đoán cách dùng để đổi lấy nó.\n\nChỉ mới nửa năm trước, từng câu chữ trong thư trao đổi của Yamagami còn thể hiện sự rụt rè, khách sáo, Thế nhưng, vì tần suất giao lưu với các nhân vật quan trọng trong nhiều lĩnh vực ngày càng dày đặc. Cậu ta đã hoàn toàn bạo dạn và trở nên khá mặt dày.\n\nHiện tại, dù tôi có gửi mấy linh kiện hình học độ chính xác siêu cao do mình chế tạo sang, cậu ta cũng không còn ngất xỉu, hay vừa nhìn chằm chằm vào nó vừa mang đi rồi đâm đầu vào tường như trước nữa (theo lời Giáo sư Ohinata).\n\nKhông những thế, cậu ta còn thản nhiên đưa ra đủ loại yêu cầu như muốn có linh kiện thế này, hay hỏi tôi có thể chế tạo linh kiện kiểu kia không."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "愉快な反応をしてくれなくなって俺は悲しいよ。あの頃のウブな山上氏を返して。\n\n一方で、山上氏もグレムリン加工に詳しいから、俺にオススメの加工工具店を紹介してくれたりもした。おかげで俺は特注の魔法金属製最新型精密加工器具を一式揃える事ができている。実際に使用感を確かめながらちょこちょこ自分で細かい改造を加え、魔王グレムリン分解速度の向上に役立てている。\n\n俺は山上氏に精密部品や魔王グレムリン分解データを提供し。\n\n山上氏は山上氏にしか出せない理論・設計データや、世界中の研究機関の最新情報を分かりやすくまとめて提供する。\n\nこれぞWin-Winだ。",
+      "vi_text": "Không còn được thấy mấy phản ứng thú vị đó nữa khiến tôi rất buồn. Trả lại Yamagami ngây thơ ngày xưa cho tôi đi.\n\nMặt khác, Yamagami cũng am hiểu về gia công Gremlin nên còn giới thiệu cho tôi một tiệm dụng cụ gia công chất lượng. Nhờ vậy, tôi đã sắm đủ một bộ dụng cụ gia công chính xác đời mới nhất làm từ kim loại ma pháp đặt riêng. Tôi vừa trực tiếp thử cảm giác khi sử dụng vừa tự tinh chỉnh thêm vài chi tiết nhỏ, tận dụng chúng để đẩy nhanh tốc độ phân tách Gremlin Ma Vương.\n\nTôi cung cấp cho Yamagami các linh kiện chính xác cùng dữ liệu phân tách Gremlin Ma Vương.\n\nCòn Yamagami thì tổng hợp cho dễ hiểu rồi cung cấp lại những dữ liệu lý thuyết, thiết kế mà chỉ cậu ta mới có, cùng thông tin mới nhất từ các cơ quan nghiên cứu trên khắp thế giới.\n\nĐây chính là Win-Win."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "山上氏とは是非これからも良い付き合いを続けたい。書面上で。\n\n彼とはこれからも絶対会わないし、声も聞きたくない。半田教授は声を聞いたと思ったら爆死しちゃったからな。山上氏が爆死したら困るぞ。生きろ、山上氏。\n\n魔王グレムリンの一番面白く一番重要と思われる核心部の分解は、二週間工房に籠り一気に終わらせた。\n\nメシ、フロ、ネル、トイレ以外はずーっと工房に缶詰めで、目はシパシパするし指も肩も疲れた。座りっぱなしで尻も痛い。\n\nだが、おかげで山場は過ぎた。",
+      "vi_text": "Từ nay về sau, tôi rất mong sẽ tiếp tục duy trì mối quan hệ tốt đẹp với Yamagami. Qua giấy tờ.\n\nTôi tuyệt đối sẽ không gặp cậu ta, giọng nói cũng không muốn nghe. Vì với Giáo sư Handa, tôi vừa mới nghe giọng ông ấy xong là ông ấy nổ tan xác rồi. Nếu Yamagami mà nổ tan xác thì phiền lắm. Phải sống đấy, Yamagami.\n\nTôi nhốt mình trong xưởng hai tuần liền, hoàn thành một mạch việc phân tách phần cốt lõi có vẻ thú vị và quan trọng nhất của Gremlin Ma Vương.\n\nNgoài ăn, tắm, ngủ và đi vệ sinh ra, tôi gần như giam mình trong xưởng. Mắt thì khô rát, ngón tay lẫn vai đều mỏi nhừ. Ngồi mãi một chỗ nên mông cũng đau.\n\nNhưng nhờ vậy mà giai đoạn khó khăn nhất đã qua."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "後は消化試合だ。このペースなら二月の終わりか三月の始め頃には分解を完了できるだろう。\n\nそしたらルーシ王国に行ってクォデネンツ調査だ。そろそろルーシ王国行の旅程を組み始めるべきかも知れない。\n\n俺が茶でも飲んで一息つこうと眉間の皺を揉み解しながら居間に入ると、俺に負けず劣らず眉間に深い皺を寄せたヒヨリがロッキングチェアに腰を預け、キュアノスにぶつぶつ話しかけていた。\n\n「――――そうだな、フィジー島集合にしよう」\n\n「東京集合でもいいよ！！？　コンラッドも文句言わないと思う！！」",
+      "vi_text": "Phần còn lại chỉ là thủ tục. Với tiến độ này, khoảng cuối tháng Hai hoặc đầu tháng Ba là tôi có thể hoàn thành việc phân tách.\n\nSau đó đó là đến Vương quốc Rus khảo sát Quodenents. Có lẽ đã đến lúc bắt đầu lên lịch trình cho chuyến đi Vương quốc Rus rồi.\n\nTôi bước vào phòng khách, vừa xoa nắn vết nhăn giữa hai lông mày đang nhăn lại vì mệt mỏi, vừa định bụng uống chút trà cho thư giãn thì thấy Hiyori cũng nhíu mày hằn nếp nhăn sâu không kém gì tôi, đang ngả người trên ghế bập bênh và lầm bầm nói chuyện với Kyanos.\n\n\"......Được rồi, quyết định tập trung ở đảo Fiji đi.\"\n\n\"Tập trung ở Tokyo cũng được mà!!? Conrad chắc cũng không phàn nàn gì đâu!!\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "ヒヨリは普通の声量でぶつぶつ話しているのに、キュアノスからは耳をつんざく懐かしいバカデカ声が返ってきた。\n\nうるせーッ！！　誰の声か一発で分かる！！　地獄の魔女だこれ！！　お久しぶりです！！　元気してました！！？\n\n理論上、キュアノスはアメリカ-日本を結んでいる魔力式通信機に割り込み通信をかける事ができる。\n\nけっこうややこしい事をしなけりゃならんはずだが、ヒヨリはとうとう通信ハッキングができるぐらいキュアノス操作に熟達したらしい。\n\nなぜ地獄の魔女と通話しているのかは知らんが。",
+      "vi_text": "Hiyori chỉ nói chuyện bằng giọng bình thường, nhưng từ Kyanos lại vọng ra một giọng nói quen thuộc to khủng khiếp đến chói tai.\n\nỒn quá đi!! Nghe phát biết ngay giọng của ai!! Địa Ngục Phù Thủy chứ ai nữa!! Lâu rồi không gặp!! Cô vẫn khỏe chứ!!?\n\nVề lý thuyết, Kyanos có thể chen ngang đường truyền của máy liên lạc dùng ma lực kết nối giữa Mỹ và Nhật Bản.\n\nĐúng ra phải thao tác khá phức tạp mới làm được, nhưng xem ra cuối cùng Hiyori đã thành thạo việc điều khiển Kyanos đến mức tự hack được cả đường truyền liên lạc.\n\nDù tôi không biết tại sao em ấy lại liên lạc với Địa Ngục Phù Thủy."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「フィジー島なら東京とアメリカ両方から同じぐらいの距離だろう。現地にも近い」\n\n「なるほどそういう！！？　分かった！！　ヒヨちゃんは船便！！？　ドラゴンで行く！！？」\n\n「ドラゴンに変身して行く。陸地伝いに飛ぶから……三日後にフィジーの領事館で」\n\n「オッケー、コンラッドにも伝えるね！！　じゃあ、三日後にまた！！　職人さんによろしく！！」\n\n「ああ。また」",
+      "vi_text": "\"Đảo Fiji cách cả Tokyo lẫn Mỹ một khoảng tương đương nhau. Cũng gần hiện trường nữa.\"\n\n\"À ra là vậy!!? Hiểu rồi!! Hiyo-chan đi tàu biển à!!? Hay đi bằng rồng!!?\"\n\n\"Biến thành rồng bay qua. Vì sẽ bay men theo đất liền nên... hẹn ba ngày nữa ở lãnh sự quán tại Fiji.\"\n\n\"OK, để tôi báo cho Conrad nữa!! Vậy ba ngày nữa gặp lại!! Gửi lời hỏi thăm anh thợ giúp tôi nhé!!\"\n\n\"Ừ. Gặp lại sau.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "ヒヨリはキュアノスを沈黙させ、しばらく深刻そのものといった顔で口元に手を当て考え込んだ。それから立ち上がろうとして、急須にお茶葉を入れている俺にようやく気付いた。\n\n「うわっ！？　いたのか、大利」\n\n「いたいた。話も聞いてた。どうした、なんか悪い話？　今の地獄の魔女だろ」\n\n「ああ。まあ……」\n\nヒヨリの返事は歯切れが悪かった。",
+      "vi_text": "Hiyori ngắt tiếng của Kyanos, đưa tay lên miệng trầm ngâm suy nghĩ một lúc với vẻ mặt hết sức nghiêm trọng. Sau đó, lúc định đứng dậy, em ấy mới nhận ra tôi đang bỏ lá trà vào ấm.\n\n\"Á!? Anh ở đây à, Oori?\"\n\n\"Ở đây nãy giờ. Anh cũng nghe cuộc nói chuyện rồi. Có chuyện gì thế, tin xấu à? Lúc nãy là Địa Ngục Phù Thủy đúng không?\"\n\n\"Ừ. Đại khái vậy...\"\n\nHiyori trả lời lấp lửng, không dứt khoát."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "ふむ？\n\n「フィジーだのアメリカだの聞こえてたけど。旅行にでもいくのか？　あ、まさか魔王が復活したとかじゃないだろうな」\n\n「あー……違うが、近いな」\n\n「え」\n\n冗談半分で言ったのに、まさかの答えが返ってビビる。",
+      "vi_text": "Hửm?\n\n\"Anh nghe loáng thoáng có Fiji rồi Mỹ gì đó. Em định đi du lịch à? À, chắc không phải Ma Vương hồi sinh hay gì đâu nhỉ.\"\n\n\"À... Không phải, nhưng cũng gần như thế.\"\n\n\"Hả?\"\n\nTôi chỉ nói đùa thôi, ai ngờ nhận lại câu trả lời ngoài dự tính khiến tôi phát hoảng."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 225,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223,
+        225
+      ],
+      "jp_text": "何？　何の通話だったんだ？　こえーよ！\n\n戦々恐々とする俺をしばらく悩ましげに見ていたヒヨリだったが、やがて躊躇いがちに説明してくれた。\n\n「超越者の空き枠概念は覚えているか？」\n\n「えー、確か超越者には枠があって、死ぬと枠が空いて、世界のどっかで同じ超越者が生まれるって話だろ」\n\n思い出しながら答えると、ヒヨリは頷き、とんでもない事を言い出した。\n\n「地獄の魔女が傀儡の魔法使い……代替わりした入間枠の魔法使いを発見した。地獄の魔女とコンラッドに合流して対処に行く事になった」",
+      "vi_text": "Cái gì? Cuộc gọi vừa rồi là chuyện gì thế? Đáng sợ quá!\n\nHiyori nhìn vẻ lo lắng bất an của tôi một lúc với ánh mắt đắn đo, rồi cuối cùng cũng ngập ngừng giải thích.\n\n\"Anh còn nhớ khái niệm vị trí trống của người siêu việt không?\"\n\n\"Ờ... Hình như người siêu việt có các vị trí nhất định, khi chết đi thì vị trí bị trống, rồi ở đâu đó trên thế giới sẽ sinh ra một người siêu việt giống hệt đúng không?\"\n\nNghe tôi vừa nhớ lại vừa trả lời, Hiyori gật đầu rồi nói ra một chuyện động trời.\n\n\"Địa Ngục Phù Thủy đã phát hiện ra Pháp sư khiển rối... pháp sư thế hệ mới ở vị trí của Iruma. Em sẽ đi hội quân với Địa Ngục Phù Thủy và Conrad để xử lý chuyện này.\""
+    }
+  ]
+}

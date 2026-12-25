@@ -1,0 +1,63 @@
+{
+  "chapter": 120,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (\"tôi\") xuyên suốt theo điểm nhìn Oori Kenshi, chuyển nhịp giữa tự sự hài hước đời thường dịp cuối năm cùng Hiyori, đoạn điểm tin tổng kết năm 2111 và liệt kê kỹ thuật 11 loại Gremlin khách quan, đoạn kể chuyện trao đổi thư từ với Yamagami và màn gọi điện căng thẳng bất ngờ cuối chương.",
+    "entity_pronouns": [
+      "Yamagami Shouma (山上氏): trong tự sự gọi họ \"Yamagami\" (nhất quán Ch 115, 119), khi dùng đại từ quy chiếu ở đoạn nói về tương lai dùng \"anh ấy\".",
+      "Địa Ngục Phù Thủy ↔ Lam Phù Thủy (Hiyori): Địa Ngục Phù Thủy nói giọng oang oang thân thiện, gọi Hiyori là \"Hiyo-chan\" và gọi Kenshi là \"anh thợ\" (職人さん); Hiyori đáp gọn ngang hàng.",
+      "Thực thể mới lướt qua trong tin tức/thông báo: Thủ tướng Maharshi (Ấn Độ), Trâu Yên Nhiên (bỏ ruby ghép liền 鄒スウ嫣然イェンラン), Pháp sư khiển rối (người kế nhiệm vị trí của Iruma)."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Tự sự hài hước lặp mô-típ \"đàn ông cứng rắn\" & tránh ánh xạ cơ học tiểu từ JP thành đuôi đệm thừa (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [28, 40, 50, 60, 74],
+        "guardrail": "Giữ nhịp hài hước của chuỗi câu tự nhận đàn ông cứng rắn và phản ứng ngượng ngùng trước Hiyori bằng động từ/tính từ lõi dứt khoát; không dịch máy ぞ/のだ thành đuôi thừa và không hạ sang khẩu ngữ bỗ bã."
+      },
+      {
+        "focus": "Chuyển chế độ sang điểm tin tổng kết năm 2111 & danh sách kỹ thuật 11 loại Gremlin (expression-guide.md Mục 2.1, 3.2)",
+        "sample_lines": [82, 112, 142, 168, 178],
+        "guardrail": "Dùng văn phong tường thuật trung tính, đồng nhất tên các loại Gremlin và kỹ thuật (Gremlin nung chảy tái đông đặc, Gremlin hồn ma (vô hình), cơ chế hoàn trả, cấu trúc cân bằng lực căng); giữ khớp nối tách tầng tự nhiên mà không thêm vỏ hành chính."
+      },
+      {
+        "focus": "Kiểm soát bẫy tần suất cao (ない/できない, たら) và chuyển ngữ tự nhiên các cụm cố định/quán ngữ (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [12, 118, 190, 218, 228],
+        "guardrail": "Ưu tiên \"không\" thay vì lạm dụng \"chẳng\" trong trần thuật trung tính, tránh \"hễ\" và từ kiếm hiệp như \"thâm sơn cùng cốc\"; dịch thoát tự nhiên 場慣れ, 缶詰め, 消化試合, 歯切れが悪い đúng sắc thái gốc."
+      },
+      {
+        "focus": "Giọng thoại bùng nổ của Địa Ngục Phù Thủy & đối đáp căng thẳng cuối chương (expression-guide.md Mục 1.3, 3.3)",
+        "sample_lines": [232, 234, 240, 254, 310],
+        "guardrail": "Chuyển ―――― đầu thoại thành ......, giữ sắc thái phấn khích âm lượng lớn (!!?) và hậu tố Hiyo-chan của Địa Ngục Phù Thủy; dùng khung hỏi trực diện, tránh lặp đuôi \"...sao?\" hay \"...ghê\" ở màn đối thoại tin dữ cuối chương."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 112,
+      "jp_sentence": "というか、国際欄を見ると今年の知ってる事件はクラノム社（ティアマトの違法研究をやっていた会社）の倒産ぐらいで、あとはインドでマハルシ首相が再選したとか、アイルランド-ブリテン紛争終結とか、海洋ウーズ問題の拡大とか、鄒スウ嫣然イェンランのワールドツアーとか、ニューサンフランシスコ地震とか、誰それ何それ案件ばかりだ。",
+      "locked_vietnamese": "Mà nói chứ, nhìn vào mục tin quốc tế, sự kiện trong năm nay mà tôi biết chỉ có vụ phá sản của công ty Kranom (công ty từng nghiên cứu trái phép về Tiamat), còn lại nào là Thủ tướng Maharshi của Ấn Độ tái đắc cử, xung đột Ireland - Britain kết thúc, vấn đề Ooze đại dương lan rộng, chuyến lưu diễn thế giới của Trâu Yên Nhiên, động đất ở New San Francisco, toàn những chuyện không biết là ai hay là cái gì.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Giữ trọn nhịp liệt kê dồn dập trong 1 câu, bỏ ruby ghép liền ở tên Trâu Yên Nhiên, tránh cặp lặp \"chỉ... mỗi...\"; đã đọc xuôi đơn ngữ VI rõ chủ thể và mạch ý."
+    },
+    {
+      "jp_start_line": 186,
+      "jp_sentence": "山上氏は春から稼働予定の山上研究所の活動に先駆け、弾力グレムリンを組み込んだ加減算計算機の設計図を作成。その設計図ちょーだい、と言ってもくれなかったので、魔王グレムリンのテンセグリティ構造完全複製部品およびその用法推測メモと引き換えに貰った。",
+      "locked_vietnamese": "Chuẩn bị trước cho Viện Nghiên Cứu Yamagami dự kiến vận hành từ mùa xuân, Yamagami đã lập bản thiết kế máy tính cộng trừ tích hợp Gremlin đàn hồi. Tôi hỏi xin bản thiết kế đó mà anh ấy không cho, nên tôi đã đổi bằng linh kiện sao chép hoàn chỉnh cấu trúc cân bằng lực căng của Gremlin Ma Vương cùng bản ghi chú suy đoán cách dùng để lấy về.",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Tách rõ tầng định ngữ kỹ thuật và giữ đủ sắc thái \"dự kiến\" lẫn trao đổi đổi chác hài hước; đã đọc xuôi đơn ngữ VI rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 190,
+      "jp_sentence": "ほんの半年前まで文通の全ての文章から恐縮しきっているのが伝わってきていた山上氏も、各界の要人との交流が増えすぎたせいですっかり場慣れし、かなり図太くなってしまった。",
+      "locked_vietnamese": "Chỉ mới nửa năm trước, từng câu chữ trong thư trao đổi của Yamagami còn toát lên vẻ vô cùng ngại ngùng, vậy mà vì giao lưu quá nhiều với các nhân vật quan trọng ở đủ mọi giới, giờ anh ấy đã hoàn toàn dạn dĩ và trở nên khá dày mặt.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Sắp lại trật tự thời gian cũ-mới để tránh chủ ngữ nặng đầu, tránh từ cấm \"nhân vật yếu nhân\", chuyển thoát 場慣れ và 図太い; đã đọc xuôi đơn ngữ VI mượt và rõ chủ thể."
+    },
+    {
+      "jp_start_line": 228,
+      "jp_sentence": "俺が茶でも飲んで一息つこうと眉間の皺を揉み解しながら居間に入ると、俺に負けず劣らず眉間に深い皺を寄せたヒヨリがロッキングチェアに腰を預け、キュアノスにぶつぶつ話しかけていた。",
+      "locked_vietnamese": "Định uống chút trà nghỉ xả hơi, tôi vừa xoa giãn vết nhăn giữa hai đầu mày vừa bước vào phòng khách thì thấy Hiyori cũng nhíu mày hằn nếp nhăn sâu không kém gì tôi, đang ngả người trên ghế bập bênh và lầm bầm nói chuyện với Kyanos.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Giữ độ đối xứng hài hước hai người cùng nhăn mày, tránh từ cấm \"thâm sâu\" và bảo toàn đúng kết hợp từ động-danh; đã đọc xuôi đơn ngữ VI tự nhiên."
+    }
+  ]
+}

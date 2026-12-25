@@ -38,8 +38,8 @@
 | Handa Sakunosuke | Hoa Phù Thủy | tôi (私) | Phù Thủy | Cư dân với kẻ thống trị; lấy lòng bằng hoa giả/hoa ép và lời khen có cánh để xin đi du học. |
 | Hoa Phù Thủy | Handa Sakunosuke | ta (私) | ngươi | Quyến rũ, bí ẩn, nhìn thấu tâm can đối phương nhưng phóng khoáng cho phép đi học. |
 | Oori Kenshi (Tôi) | Địa Ngục Phù Thủy | tôi (俺) | cô | Tự nhận là "đệ tử của thợ làm trượng" để che giấu thân phận do ngại giao tiếp; khuyên cô ta bỏ ăn thịt người. |
-| Địa Ngục Phù Thủy | Oori Kenshi (Tôi) | tôi (私) | cậu đệ tử | Giọng nói oang oang to tướng, tính tình bộc trực; gọi Kenshi là "cậu đệ tử" (お弟子くん). |
-| Địa Ngục Phù Thủy | Lam Phù Thủy | tôi (私) | Phù Thủy Ome | Tha thiết dập đầu (dogeza) xin gặp thợ làm trượng, bất chấp bị Lam Phù Thủy bắn thương băng xua đuổi. |
+| Địa Ngục Phù Thủy | Oori Kenshi (Tôi) | **tôi (私)** | **cậu đệ tử** | Giọng nói oang oang to tướng, tính tình bộc trực; ban đầu gọi Kenshi là 'cậu đệ tử' (お弟子くん); từ Chương 120 gọi Kenshi là 'anh thợ' (職人さん) khi gửi lời hỏi thăm qua Hiyori. |
+| Địa Ngục Phù Thủy | Lam Phù Thủy | **tôi (私)** | **Phù Thủy Ome** | Ban đầu tha thiết dập đầu xin gặp thợ làm trượng, bất chấp bị Lam Phù Thủy bắn thương băng xua đuổi; từ Chương 120 trở nên thân thiện vui vẻ khi liên lạc qua Kyanos, gọi trực tiếp Hiyori là 'Hiyo-chan' (ヒヨちゃん). |
 | Lam Phù Thủy | Địa Ngục Phù Thủy | tôi (私) | cô | Lạnh lùng, ghét bị bám đuôi; trong độc thoại gọi là "cô ta" hoặc "Địa Ngục Phù Thủy". |
 | Ohinata Kei | Đội viên tái chiếm Minato (Kyogoku, Dareda...) | em (私) | mọi người | Lịch thiệp, hòa nhã với tư cách Hiệu trưởng/giáo sư hướng dẫn nghi thức ma pháp. |
 | Dareda Kimi | Ohinata Kei | tôi | Giáo sư Ohinata | Kính trọng người sáng lập và phát triển trường đại học ma pháp, ngưỡng mộ thiên tài học thuật. |
@@ -172,3 +172,4 @@
 | Shirokarasu đời thứ ba (Nishiura Kisuke) | Băng Siêu Trộm Chồn Tuyết (Bokuta, Odemaru, Atsushi) | **—** | **mấy đứa** | [Nhắc đến: ba chú chồn tuyết / ba đứa / chúng] Trong thoại quát mắng hay gọi là đồ ngu/đồ ngốc/đồ đần và ẩn đại từ tự xưng theo nguyên tác; bên ngoài nghiêm khắc nhưng rất bảo bọc và lo cho tương lai ba đứa (Ch 118). |
 | Shirokarasu đời thứ ba (Nishiura Kisuke) | Gã đội trưởng đàn em (舎弟頭) | **tao** | **mày** | Lạnh lùng, áp đảo tuyệt đối; sẵn sàng đánh thẳng mặt khi đàn em vượt quyền góp ý chuyện nuôi dạy đám trẻ (Ch 118). |
 | Gã đội trưởng đàn em (舎弟頭) | Shirokarasu đời thứ ba (Nishiura Kisuke) | **em** | **ông chủ** | Đàn em cấp cao trong Watarikarasu; xưng em, gọi ông chủ; lúc đầu cười cợt trêu chọc nhưng lập tức cúi đầu phục tùng khi bị đánh cảnh cáo (Ch 118). |
+| Oori Kenshi (Tôi) | Yamagami Shouma | **tôi** | **Yamagami** | [Nhắc đến: Yamagami / cậu ta] Trao đổi thư từ thường xuyên về linh kiện chính xác, Gremlin Ma Vương và thiết kế máy tính ma lực; tuyệt đối tránh gặp mặt hay nghe giọng vì sợ vận xui giống Giáo sư Handa (Ch 120). |

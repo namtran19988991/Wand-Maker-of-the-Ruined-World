@@ -147,6 +147,7 @@
 | グレムリン幾何学 | **Hình học Gremlin** | Học thuật / Ma pháp | Lĩnh vực nghiên cứu ứng dụng hình học vào Gremlin, là nền tảng giúp Yamagami Shouma chế tạo máy tính ma lực và mở đường để nhân loại tự tiến tới cơ cấu vô niệm. |
 | 裏渡り | **Bước Qua Mặt Sau** | Năng lực ẩn | Năng lực ẩn của ma pháp biến hình chồn tuyết (Bạch Thú) do Odemaru phát hiện; nhảy liên tục kích thích ma lực rồi lao vào góc nhọn để lặn vào thế giới mặt sau và đi xuyên vật thể (Ch 118). |
 | 裏世界 | **Thế giới mặt sau** | Khái niệm không gian | Lớp không gian ẩn mà sinh vật ma pháp Bạch Thú có thể lặn vào qua góc nhọn nhờ Bước Qua Mặt Sau, đối lập với thế giới bề mặt (表世界); chỉ lặn được ở tầng nông, ở lâu có cảm giác sắp chết đuối (Ch 118). |
+| 空き枠 | **Vị trí trống** | Khái niệm | Khái niệm về các vị trí cố định của Người siêu việt: khi một Người siêu việt tử vong và không thể hồi sinh, vị trí đó bị trống và một Người siêu việt mới cùng năng lực sẽ ra đời ở đâu đó trên thế giới để lấp vào (Ch 103, 105, 120). |
 
 ---
 
@@ -291,13 +292,17 @@
 | 磁性反応グレムリン | **Gremlin phản ứng từ tính** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương, thoạt nhìn giống Gremlin thường nhưng mất chức năng làm vật kích hoạt ma pháp khi đưa nam châm lại gần. |
 | 高強度グレムリン | **Gremlin độ bền cao** | Biến thể Gremlin | Loại Gremlin cấu thành Gremlin Ma Vương có độ cứng giảm đi nhưng bù lại độ bền tăng lên; cảm giác điêu khắc khá gần với mồi nhử của Tri Chu Phù Thủy. |
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
-| 幽霊グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
+| 幽霊グレムリン / 幽霊（不可視）グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
 | 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / Kim loại ma lực tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (Chương 91). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
 | 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98; chờ duyệt nếu muốn Việt hóa). |
 | 幾何学グレムリン | **Gremlin hình học** | Khái niệm / Cấu trúc Gremlin | Cấu trúc Gremlin lắp ghép theo hình học có thể tích tối ưu, kích thước càng nhỏ hiệu suất càng cao (Chương 114, chờ duyệt) |
+| 液体グレムリン | **Gremlin lỏng** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; tồn tại ở thể lỏng trong điều kiện nhiệt độ và áp suất thường (Ch 120). |
+| 擬態グレムリン | **Gremlin ngụy trang** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; bình thường bán trong suốt nhưng đổi sang cùng màu với viên Gremlin đang tiếp xúc (Ch 120). |
+| 重量グレムリン | **Gremlin trọng lượng** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; độ bền và độ cứng đều bình thường nhưng nặng bất thường (Ch 120). |
+| 不明グレムリン | **Gremlin không xác định** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; nhìn thấy được bằng mắt thường nhưng không hiện lên trong gương hay ảnh chụp (Ch 120). |
 
 ---
 
@@ -411,6 +416,7 @@
 | 怪盗オコジョ団 | **Băng Siêu Trộm Chồn Tuyết** | Nhóm / Băng trộm | Nhóm ba cậu bé thuộc thế giới ngầm (Bokkun, Acchan, Odecchi) dùng ma pháp biến hình chồn tuyết lẻn vào phiên đấu giá Nhà Văn Hóa Takamine, hâm mộ cuồng nhiệt trượng 0933 và Lam Phù Thủy (Ch 117). |
 | 武仙集団 | **Tập đoàn Vũ Tiên** | Tổ chức | Tập đoàn sản xuất Gremlin lớn nhất thế giới của Trung Quốc, khởi nguồn từ nhóm người siêu việt (Tiên) lánh nạn Thao Thiết; trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên (Ch 119, chờ duyệt). |
 | 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119, chờ duyệt). |
+| 山上研究所 | **Viện Nghiên Cứu Yamagami** | Viện nghiên cứu | Viện nghiên cứu do Yamagami Shouma thành lập, dự kiến vận hành từ mùa xuân năm 2112 (Ch 119, 120). |
 
 ---
 
@@ -549,6 +555,7 @@
 | 魔造酒ネクタル | **Rượu ủ ma pháp Nectar** | Đồ uống / Vật phẩm | Loại rượu cao cấp mang hương vị độc đáo được tạo ra bằng cách ủ chín thuốc hồi phục ma lực cho tới khi mất hẳn tính gây nghiện và khả năng hồi phục. |
 | ドラゴン便 | **Nghề vận chuyển bằng rồng** | Nghề nghiệp | Công việc vận chuyển hàng hóa bằng cách biến hình thành rồng; là nghề lao động chân tay bận rộn nhưng thu nhập khá và được ưa chuộng ngoài xã hội bề nổi (Ch 118). |
 | 魔物都市デザイナー | **nhà thiết kế đô thị ma vật** | Chứng chỉ quốc gia | Người chọn, nhân giống ma vật và quản lý hệ sinh thái đô thị để thực hiện hòa bình loại trừ cạnh tranh (Ch 119, chờ duyệt). |
+| 蒸着積層法 | **Phương pháp lắng đọng xếp lớp** | Kỹ thuật chế tạo | Phương pháp chế tạo mới ra đời từ việc phân tích Gremlin nung chảy tái đông đặc của Gremlin Ma Vương, chồng nhiều lớp Gremlin mỏng lên nhau và phát triển thành cơ chế hoàn trả (Ch 120). |
 
 ---
 

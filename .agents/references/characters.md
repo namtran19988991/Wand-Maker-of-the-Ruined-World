@@ -6,7 +6,7 @@
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
 | 大利 賢師 (Oori Kenshi) / 0933 / 大利 / 俺 / オーリ | Oori Kenshi / Tôi (Nhân vật chính) / Oori | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
-| 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
+| 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ / ヒヨちゃん | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori / Hiyo-chan | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) / 高峯 | Hấp Huyết Pháp Sư / Hấp Huyết / Takamine | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
@@ -101,3 +101,4 @@
 | オデっち / オデ / 尾出丸 (おでまる) | **Odecchi / Odemaru** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé nhút nhát, hay lắp bắp. |
 | ボッくん / ボク / 墨太 (ぼくた) | **Bokkun / Bokuta** | Một trong ba kẻ trộm biến hình thành chồn tuyết lẻn vào phòng kho hội trường đấu giá; giọng cậu bé điềm tĩnh, phụ trách chọn lọc bảo vật vừa kích cỡ cơ thể để lấy trộm. |
 | 三代目白鴉 / 西牧鬼助 (にしうら きすけ) | **Shirokarasu đời thứ ba / Nishiura Kisuke** | Thủ lĩnh đời thứ ba của tổ chức ngầm Watarikarasu, điều hành chợ đen Tokyo; luôn mặc vest trắng hàng hiệu; xuất thân từ trại trẻ mồ côi của Watarikarasu sau khi cha mẹ mất vì bệnh mất bóng ở Tsushima; tàn nhẫn với người lớn nhưng rất bảo bọc trẻ mồ côi (Ch 118). |
+| 傀儡の魔法使い | **Pháp sư khiển rối** | Pháp sư thế hệ mới kế nhiệm vị trí của Pháp sư vùng Iruma, vừa bị Địa Ngục Phù Thủy phát hiện; mục tiêu đối phó của nhóm Hiyori, Địa Ngục Phù Thủy và Conrad (Ch 120). |

@@ -411,107 +411,119 @@ def _extract_character_aliases(cols: list[str]) -> set[str]:
     return aliases
 
 
-def search_entities(workspace: Path, query: str) -> bool:
-    """
-    Tra cứu nhanh một từ khóa (tiếng Nhật hoặc tiếng Việt) trên cả 3 cơ sở dữ liệu:
-    characters.md, relationships.md và glossary.md mà không cần AI mở đọc file thủ công.
-    """
-    query_str = query.strip()
-    if not query_str:
+def _search_single_query_in_loaded(
+    query_str: str,
+    char_rows: list[list[str]],
+    rel_rows: list[list[str]],
+    gloss_rows: list[tuple[str, list[str]]],
+) -> tuple[list[str], list[str], list[str], set[str]]:
+    q_lower = query_str.lower()
+    linked_aliases: set[str] = set()
+    char_matches: list[str] = []
+    for cols in char_rows:
+        if any(q_lower in c.lower() for c in cols):
+            jp = cols[0] if len(cols) > 0 else ""
+            vi = cols[1] if len(cols) > 1 else ""
+            role = cols[2] if len(cols) > 2 else ""
+            role_short = role if len(role) <= 90 else role[:87].rstrip() + "..."
+            char_matches.append(f"  • [characters] {jp} ➔ {vi} | {role_short}")
+            linked_aliases.update(_extract_character_aliases(cols))
+
+    rel_matches: list[str] = []
+    used_linked: set[str] = set()
+    for cols in rel_rows:
+        direct_hit = any(q_lower in c.lower() for c in cols)
+        speaker_pair = " ".join(cols[:2]).lower()
+        alias_hits = [al for al in linked_aliases if al in speaker_pair]
+        if direct_hit or alias_hits:
+            if not direct_hit:
+                used_linked.update(alias_hits)
+            spk_a = cols[0] if len(cols) > 0 else ""
+            spk_b = cols[1] if len(cols) > 1 else ""
+            p_a = cols[2] if len(cols) > 2 else ""
+            p_b = cols[3] if len(cols) > 3 else ""
+            note = cols[4] if len(cols) > 4 else ""
+            note_short = note if len(note) <= 100 else note[:97].rstrip() + "..."
+            rel_matches.append(f"  • [relationships] {spk_a} ➔ {spk_b}: xưng {p_a}, gọi {p_b} | {note_short}")
+
+    gloss_matches: list[str] = []
+    for cur_cat, cols in gloss_rows:
+        if any(q_lower in c.lower() for c in cols):
+            jp = cols[0] if len(cols) > 0 else ""
+            vi = cols[1] if len(cols) > 1 else ""
+            desc = cols[3] if len(cols) > 3 else (cols[2] if len(cols) > 2 else "")
+            desc_short = desc if len(desc) <= 95 else desc[:92].rstrip() + "..."
+            gloss_matches.append(f"  • [glossary:{cur_cat}] {jp} ➔ {vi} | {desc_short}")
+
+    return char_matches, rel_matches, gloss_matches, used_linked
+
+
+def _load_entity_tables(workspace: Path):
+    ref_dir = workspace / ".agents" / "references"
+    char_rows: list[list[str]] = []
+    chars_file = ref_dir / "characters.md"
+    if chars_file.exists():
+        for line in chars_file.read_text(encoding="utf-8").splitlines():
+            s = line.strip()
+            if s.startswith("|") and not s.startswith("|---") and "Tên gốc" not in line:
+                char_rows.append([c.strip() for c in line.split("|")[1:-1]])
+
+    rel_rows: list[list[str]] = []
+    rels_file = ref_dir / "relationships.md"
+    if rels_file.exists():
+        for line in rels_file.read_text(encoding="utf-8").splitlines():
+            s = line.strip()
+            if s.startswith("|") and not s.startswith("|---") and "Người nói" not in line:
+                rel_rows.append([c.strip() for c in line.split("|")[1:-1]])
+
+    gloss_rows: list[tuple[str, list[str]]] = []
+    gloss_file = ref_dir / "glossary.md"
+    if gloss_file.exists():
+        cur_cat = "Chung"
+        for line in gloss_file.read_text(encoding="utf-8").splitlines():
+            s = line.strip()
+            if s.startswith("## "):
+                cur_cat = s.replace("## ", "").strip()
+                continue
+            if s.startswith("|") and not s.startswith("|---") and "Tên gốc" not in line:
+                gloss_rows.append((cur_cat, [c.strip() for c in line.split("|")[1:-1]]))
+
+    return char_rows, rel_rows, gloss_rows
+
+
+def search_entities_batch(workspace: Path, queries: list[str]) -> bool:
+    """Tra cứu gọn nhiều từ khóa trên cả 3 bảng, gom các từ khóa chưa có vào 1 dòng duy nhất."""
+    clean_queries = [q.strip() for q in queries if q.strip()]
+    if not clean_queries:
         print("❌ [ERROR] Vui lòng nhập từ khóa cần tra cứu.")
         return False
 
-    q_lower = query_str.lower()
-    ref_dir = workspace / ".agents" / "references"
-    total_found = 0
-    linked_aliases = set()
+    char_rows, rel_rows, gloss_rows = _load_entity_tables(workspace)
+    found_any = False
+    not_found: list[str] = []
 
-    print("=" * 80)
-    print(f"🔍 KẾT QUẢ TRA CỨU CƠ SỞ DỮ LIỆU THỰC THỂ: '{query_str}'")
-    print("=" * 80)
+    for q in clean_queries:
+        c_hits, r_hits, g_hits, used_linked = _search_single_query_in_loaded(q, char_rows, rel_rows, gloss_rows)
+        total = len(c_hits) + len(r_hits) + len(g_hits)
+        if total == 0:
+            not_found.append(q)
+            continue
+        found_any = True
+        link_note = f" (liên kết: {', '.join(sorted(used_linked))})" if used_linked else ""
+        print(f"🔎 '{q}' ({total} kết quả){link_note}:")
+        for m in c_hits + r_hits + g_hits:
+            print(m)
 
-    # 1. Tìm trong characters.md
-    chars_file = ref_dir / "characters.md"
-    if chars_file.exists():
-        char_matches = []
-        for line in chars_file.read_text(encoding="utf-8").splitlines():
-            if line.strip().startswith("|") and not line.strip().startswith("|---") and not "Tên gốc" in line:
-                cols = [c.strip() for c in line.split("|")[1:-1]]
-                if any(q_lower in c.lower() for c in cols):
-                    jp = cols[0] if len(cols) > 0 else ""
-                    vi = cols[1] if len(cols) > 1 else ""
-                    role = cols[2] if len(cols) > 2 else ""
-                    char_matches.append(f"  • {jp:<20} ➔ {vi:<30} | {role}")
-                    linked_aliases.update(_extract_character_aliases(cols))
+    if not_found:
+        print(f"❌ Chưa có trong database ({len(not_found)}): {', '.join(not_found)}")
+    if not found_any:
+        print("💡 Thêm thực thể mới: `entity_recorder.py <character|relationship|glossary|alias> ...`")
+    return found_any
 
-        if char_matches:
-            print(f"\n👤 [NHÂN VẬT - characters.md] ({len(char_matches)} kết quả):")
-            for m in char_matches:
-                print(m)
-            total_found += len(char_matches)
 
-    # 2. Tìm trong relationships.md (trực tiếp hoặc qua liên kết tên chuẩn từ characters.md)
-    rels_file = ref_dir / "relationships.md"
-    if rels_file.exists():
-        rel_matches = []
-        used_linked = set()
-        for line in rels_file.read_text(encoding="utf-8").splitlines():
-            if line.strip().startswith("|") and not line.strip().startswith("|---") and not "Người nói" in line:
-                cols = [c.strip() for c in line.split("|")[1:-1]]
-                direct_hit = any(q_lower in c.lower() for c in cols)
-                speaker_pair = " ".join(cols[:2]).lower()
-                alias_hits = [al for al in linked_aliases if al in speaker_pair]
-                if direct_hit or alias_hits:
-                    if not direct_hit:
-                        used_linked.update(alias_hits)
-                    spk_a = cols[0] if len(cols) > 0 else ""
-                    spk_b = cols[1] if len(cols) > 1 else ""
-                    p_a = cols[2] if len(cols) > 2 else ""
-                    p_b = cols[3] if len(cols) > 3 else ""
-                    note = cols[4] if len(cols) > 4 else ""
-                    rel_matches.append(f"  • {spk_a} ➔ {spk_b}: xưng {p_a}, gọi {p_b} | {note}")
-
-        if rel_matches:
-            link_note = f" (kèm liên kết tên chuẩn từ characters.md: {', '.join(sorted(used_linked))})" if used_linked else ""
-            print(f"\n🤝 [XƯNG HÔ - relationships.md] ({len(rel_matches)} kết quả){link_note}:")
-            for m in rel_matches:
-                print(m)
-            total_found += len(rel_matches)
-
-    # 3. Tìm trong glossary.md
-    gloss_file = ref_dir / "glossary.md"
-    if gloss_file.exists():
-        gloss_matches = []
-        cur_cat = "Chung"
-        for line in gloss_file.read_text(encoding="utf-8").splitlines():
-            l_strip = line.strip()
-            if l_strip.startswith("## "):
-                cur_cat = l_strip.replace("## ", "").strip()
-                continue
-            if l_strip.startswith("|") and not l_strip.startswith("|---") and not "Tên gốc" in line:
-                cols = [c.strip() for c in line.split("|")[1:-1]]
-                if any(q_lower in c.lower() for c in cols):
-                    jp = cols[0] if len(cols) > 0 else ""
-                    vi = cols[1] if len(cols) > 1 else ""
-                    desc = cols[3] if len(cols) > 3 else (cols[2] if len(cols) > 2 else "")
-                    gloss_matches.append(f"  • [{cur_cat}] {jp} ➔ {vi} | {desc}")
-
-        if gloss_matches:
-            print(f"\n📖 [THUẬT NGỮ - glossary.md] ({len(gloss_matches)} kết quả):")
-            for m in gloss_matches:
-                print(m)
-            total_found += len(gloss_matches)
-
-    print("\n" + "=" * 80)
-    if total_found == 0:
-        print(f"❌ Không tìm thấy thực thể nào khớp với từ khóa '{query_str}'.")
-        print("💡 Gợi ý: Kiểm tra lại chính tả hoặc thêm thực thể mới qua: python entity_recorder.py <character|relationship|glossary>")
-        print("=" * 80)
-        return False
-    else:
-        print(f"✅ Đã tìm thấy tổng cộng {total_found} thực thể phù hợp.")
-        print("=" * 80)
-        return True
+def search_entities(workspace: Path, query: str) -> bool:
+    """Tra cứu nhanh một từ khóa (tiếng Nhật hoặc tiếng Việt) trên cả 3 cơ sở dữ liệu."""
+    return search_entities_batch(workspace, [query])
 
 
 def list_glossary_categories() -> bool:
@@ -595,8 +607,7 @@ def main():
                 sys.exit(1)
             success = add_glossary(workspace, args.cat, args.jp, args.vi, args.type, args.desc)
     elif args.command == "search":
-        results = [search_entities(workspace, q) for q in args.queries]
-        success = any(results)
+        success = search_entities_batch(workspace, args.queries)
     elif args.command == "alias":
         success = add_alias(workspace, args.target, args.match, args.add_jp, args.add_vi)
     elif args.command == "approve":

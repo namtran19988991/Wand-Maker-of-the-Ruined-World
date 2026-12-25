@@ -548,7 +548,36 @@ def _truncate_text(text: str, max_chars: int) -> str:
     return text[: max(1, max_chars - 1)].rstrip() + "…"
 
 
-def print_search_results(query: str, lang: str, hits: list[dict], scanned: int):
+def _snippet_matching_sentence(text: str, query: str, max_chars: int, use_regex: bool = False) -> str:
+    """Trích gọn câu/đoạn quanh vị trí khớp từ khóa để tránh làm phình stdout."""
+    if len(text) <= max_chars:
+        return text
+    if use_regex:
+        m = re.search(query, text, re.IGNORECASE)
+        pos = m.start() if m else -1
+    else:
+        pos = text.lower().find(query.lower())
+    if pos == -1:
+        return _truncate_text(text, max_chars)
+    half = max(20, (max_chars - len(query)) // 2)
+    start = max(0, pos - half)
+    end = min(len(text), start + max_chars)
+    if end - start < max_chars and start > 0:
+        start = max(0, end - max_chars)
+    prefix = "…" if start > 0 else ""
+    suffix = "…" if end < len(text) else ""
+    return f"{prefix}{text[start:end].strip()}{suffix}"
+
+
+def print_search_results(
+    query: str,
+    lang: str,
+    hits: list[dict],
+    scanned: int,
+    *,
+    full: bool = False,
+    use_regex: bool = False,
+):
     print(f"[TIỀN LỆ '{query}' | {lang.upper()} | quét {scanned} ch]")
     if not hits:
         print("  (Không tìm thấy)")
@@ -563,9 +592,17 @@ def print_search_results(query: str, lang: str, hits: list[dict], scanned: int):
         meta = f" ({' | '.join(meta_parts)})" if meta_parts else ""
         print(f"[{idx}] Ch {h['chapter']}{meta}")
         for jp in h["jp_items"]:
-            print(f"  JP ({jp['start_line']}): {jp['text']}")
+            txt = jp["text"] if full else (
+                _snippet_matching_sentence(jp["text"], query, 150, use_regex=use_regex)
+                if lang == "jp" else _truncate_text(jp["text"], 150)
+            )
+            print(f"  JP ({jp['start_line']}): {txt}")
         for vi in h["vi_items"]:
-            print(f"  VI ({vi['start_line']}): {vi['text']}")
+            txt = vi["text"] if full else (
+                _snippet_matching_sentence(vi["text"], query, 220, use_regex=use_regex)
+                if lang == "vi" else _truncate_text(vi["text"], 220)
+            )
+            print(f"  VI ({vi['start_line']}): {txt}")
 
 
 def _build_expected_vi_tokens(vi_raw: str, is_char: bool) -> list[str]:
@@ -921,6 +958,7 @@ def main():
         help="Tự động rà xung đột tiền lệ giữa tài liệu tham chiếu và các chương gần nhất cho file JP này.",
     )
     parser.add_argument("--verbose", action="store_true", help="Hiện thêm các mục khớp khi dùng `--check-conflicts`.")
+    parser.add_argument("--full", action="store_true", help="In nguyên văn cả đoạn JP/VI thay vì trích đoạn gọn quanh từ khóa.")
     parser.add_argument("--json", action="store_true", help="Xuất kết quả dạng JSON.")
 
     args = parser.parse_args()
@@ -986,7 +1024,7 @@ def main():
                 {"query": q, "lang": lang, "scanned_chapters": scanned, "hits": hits}
             )
         else:
-            print_search_results(q, lang, hits, scanned)
+            print_search_results(q, lang, hits, scanned, full=args.full, use_regex=args.regex)
 
     if args.tail > 0:
         tail_data = extract_tail(chapters[0], args.tail, cache, bilingual=args.bilingual)

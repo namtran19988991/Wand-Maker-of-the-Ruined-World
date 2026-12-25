@@ -25,6 +25,7 @@ NON_HONORIFIC_SAMA_WORDS = (
     "左様", "様相", "様式", "様態", "様変わり", "態様", "文様", "様付け",
     "生き様", "死に様", "見様", "貴様", "先祖様",
     "お陰様", "お疲れ様", "ご苦労様", "ご馳走様",
+    "婆様", "爺様", "お婆様", "お爺様", "神様", "王様", "皆様",
 )
 
 NON_TRAP_RASHII_WORDS = (
@@ -129,7 +130,8 @@ def load_traps_knowledge_base(guide_path: Path):
                 "ai_risk": ai_risk,
                 "mandatory_vi": mandatory_vi,
                 "note": note,
-                "section": current_section
+                "section": current_section,
+                "linter_only": "[Linter-only]" in note,
             })
 
     return traps
@@ -298,6 +300,13 @@ def find_phrase_positions(text: str, phrase: str) -> list[int]:
             after_ch = text[idx + 1] if idx + 1 < len(text) else ""
             if after_ch in ("元", "部", "囲", "板", "ポ"):
                 valid = False
+        elif phrase == "やだ":
+            prev_ch = text[idx - 1] if idx >= 1 else ""
+            # Tránh khớp chuỗi con trong tính từ/danh từ + だ như あやふやだ, 部屋だ, 親だ (giữ やだ đầu câu/thoại và いやだ)
+            if (idx >= 3 and text[idx - 3 : idx] == "あやふ") or (
+                prev_ch and prev_ch != "い" and re.match(r"[\u3040-\u309f\u4e00-\u9fff]", prev_ch)
+            ):
+                valid = False
 
         if valid:
             positions.append(idx)
@@ -337,17 +346,21 @@ def matching_source_lines(lines, phrases, limit=None, use_trap_filter: bool = Fa
     return matches
 
 
-def scan_chapter_traps(jp_text: str, guide_path: Path):
+def scan_chapter_traps(jp_text: str, guide_path: Path, *, include_passive: bool = False):
     """
-    Quét toàn bộ văn bản tiếng Nhật của chương và phát hiện tất cả các bẫy thực tế có trong chương.
+    Quét văn bản tiếng Nhật của chương và phát hiện các bẫy từ vựng.
+    Mặc định chỉ quét tầng bẫy sống (bỏ qua các dòng gắn nhãn [Linter-only] hậu kiểm);
+    truyền include_passive=True để quét đủ cả hai tầng.
     Ưu tiên số 1: Table 3 (Chống nâng cấp từ vựng).
     Ưu tiên số 2: Tần suất xuất hiện (occurrences).
     """
     traps_db = load_traps_knowledge_base(guide_path)
     detected = []
-    seen_primary = set()
+    seen_keys = set()
 
     for item in traps_db:
+        if not include_passive and item.get("linter_only"):
+            continue
         valid_positions_by_jp = {}
         for jp in item["jp_phrases"]:
             is_valid_len = len(jp) >= 2 or (len(jp) == 1 and 0x4e00 <= ord(jp) <= 0x9fff)
@@ -375,9 +388,10 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
                     matched_in_text.append(jp)
 
             primary = next(jp for jp in item["jp_phrases"] if jp in valid_positions_by_jp)
-            if primary in seen_primary:
+            dedup_key = (item["section"], item["ai_risk"])
+            if dedup_key in seen_keys:
                 continue
-            seen_primary.add(primary)
+            seen_keys.add(dedup_key)
 
             detected.append({
                 "primary_jp": primary,
@@ -386,7 +400,8 @@ def scan_chapter_traps(jp_text: str, guide_path: Path):
                 "ai_risk": item["ai_risk"],
                 "mandatory_vi": item["mandatory_vi"],
                 "note": item["note"],
-                "section": item["section"]
+                "section": item["section"],
+                "linter_only": item.get("linter_only", False),
             })
 
     # Sắp xếp ưu tiên: Table 3 lên trước, sau đó theo số lần xuất hiện giảm dần
@@ -496,6 +511,7 @@ def search_traps_in_guide(guide_path: Path, queries: list[str]) -> int:
 ALWAYS_ON_VI_WATCHLIST = (
     ("hễ", "`hễ` (→ nếu, khi, đến lúc)"),
     ("tỉnh bơ", "`tỉnh bơ` (→ thản nhiên, bình thản)"),
+    ("gớm nhỉ", "`gớm nhỉ` (→ lì lợm thật, cứng đầu quá...)"),
     ("ghê nhỉ", "`...ghê nhỉ/lắm/cơ/ta` (→ rất..., ...quá nhỉ)"),
     ("chẳng", "`chẳng`"),
     ("lắm", "`lắm`"),
@@ -505,6 +521,7 @@ ALWAYS_ON_VI_WATCHLIST = (
     ("nhận trọn", "`... trọn`"),
     ("biến mất sạch", "`... sạch`"),
     ("đồng ý ngay", "`... ngay`"),
+    ("ghê thật, ghê quá, ghê vậy", "`...ghê thật/quá/vậy` (đuôi cảm thán)"),
 )
 
 
@@ -562,13 +579,13 @@ def format_traps_report(
     out: list[str] = []
 
     if not markdown_section:
-        out.append(f"Phát hiện {len(results)} bẫy từ cấm trong {jp_name} ({char_count:,} ký tự):")
+        out.append(f"Phát hiện {len(results)} bẫy từ cấm (tầng Active) trong {jp_name} ({char_count:,} ký tự):")
         if variant_mode and not verbose:
-            out.append("> Chế độ gọn (dùng `--verbose` xem đủ lý do, `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc).")
+            out.append("> Chế độ gọn (ẩn bẫy `[Linter-only]` hậu kiểm; dùng `--include-passive` xem đủ 2 tầng, `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc).")
         elif summary_mode:
             out.append("> Chế độ tóm tắt (1 dòng/bẫy): dùng `--phrase <cụm...>` xem mọi dòng, `--search <từ>` tra quy tắc, hoặc `--all` in toàn chương.")
     elif not results:
-        out.append("*Không phát hiện bẫy từ cấm khớp mẫu tự động trong chương này.*")
+        out.append("*Không phát hiện bẫy từ cấm tầng Active khớp mẫu JP trong chương này.*")
 
     for r in results:
         variants_note = f" | biến thể: {', '.join(r['matched_variants'])}" if len(r["matched_variants"]) > 1 else ""
@@ -578,7 +595,8 @@ def format_traps_report(
             out.append(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần, {r['section']}){ctx_tag}")
             out.append(f"  ❌ {r['ai_risk']} ➔ ✅ {r['mandatory_vi']}")
             if is_context_trap and r["note"]:
-                out.append(f"  💡 {r['note']}")
+                note_short = r["note"] if len(r["note"]) <= 150 else r["note"][:147].rstrip() + "..."
+                out.append(f"  💡 {note_short}")
         else:
             out.append(f"• [{r['primary_jp']}{variants_note}] ({r['occurrences']} lần) | {r['section']}")
             out.append(f"  ❌ AI Risk: {r['ai_risk']}")
@@ -661,6 +679,11 @@ if __name__ == "__main__":
         action="store_true",
         help="In đầy đủ dòng giải thích 💡 Lý do cho toàn bộ mọi bẫy"
     )
+    parser.add_argument(
+        "--include-passive",
+        action="store_true",
+        help="Quét cả các bẫy tầng hậu kiểm [Linter-only] thay vì chỉ quét tầng bẫy sống (Active)"
+    )
     args = parser.parse_args()
 
     if args.search:
@@ -679,7 +702,7 @@ if __name__ == "__main__":
     workspace = find_workspace_from(jp_file)
     guide = workspace / ".agents" / "references" / "anti-ai-guide.md"
     text = jp_file.read_text(encoding="utf-8-sig")
-    results = scan_chapter_traps(text, guide)
+    results = scan_chapter_traps(text, guide, include_passive=args.include_passive)
     if args.phrase:
         filters = [p.strip() for p in args.phrase if p.strip()]
         results = [

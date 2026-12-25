@@ -131,7 +131,7 @@ def load_rules_from_guide(guide_path: Path, context_rules: dict | None = None):
                 if context_rules is None:
                     continue
                 target = context_rules
-                context_note = re.sub(r'^\[Rà theo ngữ cảnh\]\s*', '', cols[3]).strip()
+                context_note = re.sub(r'^(?:\[(?:Rà theo ngữ cảnh|Linter-only)\]\s*)+', '', cols[3]).strip()
                 if context_note:
                     rule_value = context_note
 
@@ -318,16 +318,16 @@ def check_text_violations(
                 "Hạn chế cấu trúc '... sạch' (như 'biến mất sạch'); đối chiếu nguyên tác và cân nhắc thay bằng 'hoàn toàn ...' (vd: 'hoàn toàn biến mất') — tra quy tắc: trap_scanner.py --search 'sạch'.",
             ))
 
-    # d3) Kiểm tra cấu trúc AI "... nổi" tổng quát (loại trừ từ ghép "nổi tiếng", "nổi bật", "nổi dậy", "trôi nổi"...)
+    # d3) Kiểm tra cấu trúc AI "... nổi" tổng quát (loại trừ từ ghép "nổi tiếng", "nổi bật", "nổi dậy", "trôi nổi", "thả nổi", "nổi trên"...)
     noi_pattern = re.compile(
         r'(?<!\w)([a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+'
         r'(?:\s+[a-zàáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]+)?\s+nổi)'
-        r'(?!\s+(?:tiếng|danh|bật|trội|cộm|rõ|lên|dậy|khởi|giận|cáu|điên|khùng|nóng|đóa|đoá|xung|sùng|loạn|sóng|bão|gió|giông|cơn|da|gà|gai|gân|mẩn|mụn|ban|phồng|bọt|váng|vân|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh|đình|dục|ý|lòng|ghen|thú|tâm|bất|trống|chiêng|nhạc)\b)'
+        r'(?!\s+(?:tiếng|danh|bật|trội|cộm|rõ|lên|dậy|khởi|giận|cáu|điên|khùng|nóng|đóa|đoá|xung|sùng|loạn|sóng|bão|gió|giông|cơn|da|gà|gai|gân|mẩn|mụn|ban|phồng|bọt|váng|vân|hứng|tham|lửa|cục|khối|mặt|trôi|bồng|bềnh|lềnh|phềnh|trên|dưới|giữa|đình|dục|ý|lòng|ghen|thú|tâm|bất|trống|chiêng|nhạc)\b)'
         r'(?=\s|[.,!?;:"”\'\)]|$)',
         re.IGNORECASE
     )
     noi_pre_exempt = {
-        "nổi", "trôi", "bồng", "bềnh", "phồng", "sôi", "cộm", "rõ", "lên", "bật",
+        "nổi", "trôi", "thả", "nhô", "lơ", "lững", "bồng", "bềnh", "phồng", "sôi", "cộm", "rõ", "lên", "bật",
         "vọt", "trồi", "chìm", "bơi", "đá", "tảng", "hòn", "bọt", "mụn", "ban",
         "mẩn", "da", "gân", "bệnh", "tiếng", "danh", "tên", "cơn", "gió", "sóng",
         "bão", "lửa", "mây", "khói", "bụi", "màu", "đường", "chữ", "hình", "ảnh",
@@ -431,18 +431,24 @@ def print_qa_summary_checklist(
     title_ok: bool,
     chapter_profile: dict | None = None,
     active_guidelines: list[dict] | None = None,
+    with_profile: bool = False,
 ):
+    pf_status = "không xác định" if preflight_ok is None else ("đạt" if preflight_ok else "cần sửa")
+    t_status = "đạt" if title_ok and re.fullmatch(r"\d+\.md", file_path.name) else "cần rà"
     print("-" * 80)
+    if not with_profile:
+        prof_note = ""
+        if chapter_profile:
+            risks = chapter_profile.get("chapter_risks") or []
+            prof_note = f" | Hồ sơ chapter_profile: {len(risks)} rủi ro (thêm `--with-profile` nếu cần in lại)"
+        elif active_guidelines:
+            prof_note = f" | active_guidelines: {len(active_guidelines)} mục (thêm `--with-profile` nếu cần in lại)"
+        print(f"📋 Tổng kết: Tiền kiểm {pf_status} | Tên file & tiêu đề {t_status} ({file_path.name}){prof_note}")
+        print("-" * 80)
+        return
+
     print("📋 BẢNG TỔNG KẾT KIỂM ĐỊNH FILE CHƯƠNG")
-    if preflight_ok is None:
-        print("  Tiền kiểm: không xác định được số chương từ tên file.")
-    else:
-        status = "đạt" if preflight_ok else "cần sửa"
-        print(f"  Tiền kiểm: {status} theo validator.")
-    status = "đạt" if title_ok and re.fullmatch(r"\d+\.md", file_path.name) else "cần rà"
-    print(f"  Tên file và tiêu đề: {status} ({file_path.name}).")
-    print('  Đã quét: từ cấm, ký tự cấm, gạch đầu dòng thoại và dòng trống giữa các đoạn.')
-    print('  Tự đối chiếu: độ đủ nghĩa, nhịp, ranh giới đoạn, nội tâm, xưng hô và cập nhật thực thể.')
+    print(f"  Tiền kiểm: {pf_status} theo validator | Tên file và tiêu đề: {t_status} ({file_path.name}).")
     if chapter_profile:
         print("  📌 Rà mục tiêu theo chapter_profile của chương (áp dụng cả câu ngắn, không máy móc):")
         pov = str(chapter_profile.get("pov_and_tone", "")).strip()
@@ -472,11 +478,10 @@ def print_qa_summary_checklist(
             lines_str = ",".join(str(x) for x in lines_raw) if isinstance(lines_raw, list) else "?"
             guardrail = str(item.get("guardrail", "")).strip()
             print(f"    • Mục {code} [L{lines_str}]: {guardrail}")
-    print('  Dùng --aligned để rà dấu ngoặc thoại theo cặp JP–VI. Audit có lượt kiểm riêng.')
     print("-" * 80)
 
 
-def lint_file(file_path: Path, workspace_root: Path):
+def lint_file(file_path: Path, workspace_root: Path, with_profile: bool = False):
     """Kiểm định toàn bộ một file chương dịch .md."""
     if not file_path.exists():
         print(f"[ERROR] File không tồn tại: {file_path}")
@@ -571,7 +576,11 @@ def lint_file(file_path: Path, workspace_root: Path):
     if not errors:
         status = "PASSED WITH WARNINGS" if warnings else "SUCCESS"
         print(f"✅ [{status}] 0 lỗi cơ học trong {file_path.name}.")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok, chapter_profile=chapter_profile, active_guidelines=active_guidelines)
+        print_qa_summary_checklist(
+            file_path, preflight_ok, title_ok,
+            chapter_profile=chapter_profile, active_guidelines=active_guidelines,
+            with_profile=with_profile,
+        )
         print("=" * 80)
         return True
     else:
@@ -581,7 +590,11 @@ def lint_file(file_path: Path, workspace_root: Path):
             print(f"  • Dòng {line_no:4d}: {reason}")
             print(f"    Trích đoạn : \"{snippet}\"")
             print(f"    💡 Gợi ý sửa: {suggestion}\n")
-        print_qa_summary_checklist(file_path, preflight_ok, title_ok, chapter_profile=chapter_profile, active_guidelines=active_guidelines)
+        print_qa_summary_checklist(
+            file_path, preflight_ok, title_ok,
+            chapter_profile=chapter_profile, active_guidelines=active_guidelines,
+            with_profile=with_profile,
+        )
         print("=" * 80)
         return False
 
@@ -931,7 +944,7 @@ def _context_jp_hint(matched_term: str, jp_p: str, vi_p: str) -> str:
     return f"[{mode_tag}]"
 
 
-def lint_aligned_file(aligned_path: Path, workspace_root: Path):
+def lint_aligned_file(aligned_path: Path, workspace_root: Path, show_nuances: bool = True):
     """
     Kiểm định tự động toàn diện file aligned Scene Blocks song ngữ:
     1. Quét sạch từ cấm trong toàn bộ các câu vi_text.
@@ -1091,9 +1104,10 @@ def lint_aligned_file(aligned_path: Path, workspace_root: Path):
     print("=" * 80)
 
     if nuances:
-        if ".literal." in aligned_path.name.lower():
+        if not show_nuances or ".literal." in aligned_path.name.lower():
+            reason_tag = "--no-nuances" if not show_nuances else "đã nạp ở Pha 1"
             titles = ", ".join(n_item.get("title", "") for n_item in nuances if n_item.get("title"))
-            print(f"⚡ QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (rút gọn vì đã nạp ở Pha 1): {titles}")
+            print(f"⚡ Quy chuẩn văn phong đặc thù ({len(nuances)} mục, rút gọn — {reason_tag}): {titles}")
             print("-" * 80)
         else:
             print("⚡ LƯU Ý QUY CHUẨN VĂN PHONG ĐẶC THÙ CỦA CHƯƠNG (Subagent & Main Agent bắt buộc tuân thủ):")
@@ -1421,9 +1435,12 @@ def lint_system_self_check(workspace_root: Path) -> bool:
                         f"khớp tiêu đề Mục {best_other} thay vì Mục {ref_code}."
                     )
 
+    active_traps = sum(1 for t in traps if not t.get("linter_only"))
+    passive_traps = len(traps) - active_traps
     print("=" * 80)
     print("KIỂM ĐỊNH TÍNH NHẤT QUÁN HỆ THỐNG HƯỚNG DẪN (--self-check)")
-    print(f"anti-ai-guide: {len(guide_rules)} quy tắc cứng, {len(context_rules)} ngữ cảnh, {len(traps)} dòng | "
+    print(f"anti-ai-guide: {len(guide_rules)} quy tắc cứng, {len(context_rules)} ngữ cảnh, {len(traps)} dòng "
+          f"({active_traps} active, {passive_traps} linter-only) | "
           f"expression-guide: {len(tech_codes)} kỹ thuật | style-guide: {len(sg_sections)} mục")
     print("=" * 80)
     if errors:
@@ -1448,11 +1465,23 @@ def find_workspace_root() -> Path:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
+    raw_args = list(sys.argv[1:])
+    show_nuances = True
+    with_profile = False
+    clean_args = []
+    for a in raw_args:
+        if a.lower() == "--no-nuances":
+            show_nuances = False
+        elif a.lower() == "--with-profile":
+            with_profile = True
+        else:
+            clean_args.append(a)
+
+    if not clean_args:
         print("Sử dụng:")
-        print("  1. Kiểm định file chương:     python linter.py <file.md>")
+        print("  1. Kiểm định file chương:     python linter.py <file.md> [--with-profile]")
         print("  2. Kiểm định file audit:       python linter.py --audit <file.audit.json>")
-        print("  3. Kiểm định song ngữ:         python linter.py --aligned <file.aligned.json>")
+        print("  3. Kiểm định song ngữ:         python linter.py --aligned <file.aligned.json> [--no-nuances]")
         print("  4. Kiểm định file preflight:   python linter.py --preflight <file.preflight.json>")
         print("  5. Kiểm định file danh sách:   python linter.py --file <file.txt>")
         print("  6. Kiểm định chuỗi câu:        python linter.py --text \"câu văn cần test\"")
@@ -1461,44 +1490,44 @@ if __name__ == "__main__":
 
     workspace = find_workspace_root()
 
-    arg1 = sys.argv[1].lower()
+    arg1 = clean_args[0].lower()
     if arg1 in ("--audit", "-a"):
-        if len(sys.argv) < 3:
+        if len(clean_args) < 2:
             print("❌ Lỗi: Thiếu đường dẫn file audit. Cú pháp: python linter.py --audit <file.audit.json>")
             sys.exit(1)
-        audit_file = Path(sys.argv[2]).resolve()
+        audit_file = Path(clean_args[1]).resolve()
         success = lint_audit_file(audit_file, workspace)
         sys.exit(0 if success else 1)
 
     elif arg1 in ("--aligned", "-al"):
-        if len(sys.argv) < 3:
-            print("❌ Lỗi: Thiếu đường dẫn file aligned. Cú pháp: python linter.py --aligned <file.aligned.json>")
+        if len(clean_args) < 2:
+            print("❌ Lỗi: Thiếu đường dẫn file aligned. Cú pháp: python linter.py --aligned <file.aligned.json> [--no-nuances]")
             sys.exit(1)
-        aligned_file = Path(sys.argv[2]).resolve()
-        success = lint_aligned_file(aligned_file, workspace)
+        aligned_file = Path(clean_args[1]).resolve()
+        success = lint_aligned_file(aligned_file, workspace, show_nuances=show_nuances)
         sys.exit(0 if success else 1)
 
     elif arg1 in ("--preflight", "-p"):
-        if len(sys.argv) < 3:
+        if len(clean_args) < 2:
             print("❌ Lỗi: Thiếu đường dẫn file preflight. Cú pháp: python linter.py --preflight <file.preflight.json>")
             sys.exit(1)
-        preflight_file = Path(sys.argv[2]).resolve()
+        preflight_file = Path(clean_args[1]).resolve()
         success = lint_preflight_file(preflight_file, workspace)
         sys.exit(0 if success else 1)
 
     elif arg1 in ("--file", "-f"):
-        if len(sys.argv) < 3:
+        if len(clean_args) < 2:
             print("❌ Lỗi: Thiếu đường dẫn file text. Cú pháp: python linter.py --file <file.txt>")
             sys.exit(1)
-        test_file = Path(sys.argv[2]).resolve()
+        test_file = Path(clean_args[1]).resolve()
         success = lint_file_lines(test_file, workspace)
         sys.exit(0 if success else 1)
 
     elif arg1 in ("--text", "-t"):
-        if len(sys.argv) < 3:
+        if len(clean_args) < 2:
             print("❌ Lỗi: Thiếu văn bản cần kiểm tra. Cú pháp: python linter.py --text \"...\"")
             sys.exit(1)
-        test_text = " ".join(sys.argv[2:])
+        test_text = " ".join(clean_args[1:])
         success = lint_text_string(test_text, workspace)
         sys.exit(0 if success else 1)
 
@@ -1507,15 +1536,15 @@ if __name__ == "__main__":
         sys.exit(0 if success else 1)
 
     else:
-        target_file = Path(sys.argv[1]).resolve()
+        target_file = Path(clean_args[0]).resolve()
         # Tự động nhận diện nếu người dùng truyền file .json thay vì .md
         if target_file.suffix.lower() == ".json":
             if "aligned" in target_file.name.lower():
-                success = lint_aligned_file(target_file, workspace)
+                success = lint_aligned_file(target_file, workspace, show_nuances=show_nuances)
             elif "preflight" in target_file.name.lower():
                 success = lint_preflight_file(target_file, workspace)
             else:
                 success = lint_audit_file(target_file, workspace)
         else:
-            success = lint_file(target_file, workspace)
+            success = lint_file(target_file, workspace, with_profile=with_profile)
         sys.exit(0 if success else 1)

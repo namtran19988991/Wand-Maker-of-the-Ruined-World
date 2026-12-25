@@ -158,6 +158,41 @@ def print_style_index(sections: dict):
     print("=" * 95)
 
 
+def _compact_style_body(body: str) -> str:
+    """Rút gọn nội dung một mục style-guide.md: giữ tiêu đề con và quy tắc lõi, lược khung ví dụ và ngoặc minh họa dài."""
+    out: list[str] = []
+    skip_example_block = False
+    for line in body.splitlines():
+        s = line.strip()
+        if not s:
+            skip_example_block = False
+            continue
+        if s.startswith(">"):
+            continue
+        if s.startswith("### "):
+            skip_example_block = False
+            out.append(line)
+            continue
+        if re.match(r"^(?:[-*+]\s*)?\*\*Ví dụ(?:\s+điển\s+hình)?\b", s, re.IGNORECASE):
+            skip_example_block = True
+            continue
+        if skip_example_block:
+            if not line.startswith(" ") and (re.match(r"^\d+\.\s", s) or s.startswith("- ")):
+                skip_example_block = False
+            else:
+                continue
+        if re.match(r"^[+-]\s*(?:Sai|Đúng|Cụm từ gốc|Dịch âm|Chuyển sang)\s*:", s):
+            continue
+        # Bỏ phần ngoặc minh họa ví dụ dài (>= 20 ký tự) trong chế độ gọn
+        cleaned = re.sub(
+            r"\s*\((?:[Vv]í dụ|[Vv]d|như|thay vì)[^)]{15,}\)",
+            "",
+            line,
+        )
+        out.append(cleaned)
+    return "\n".join(out)
+
+
 def extract_sections(sections: dict, target_nums: list, *, compact: bool = False):
     found = []
     not_found = []
@@ -174,15 +209,15 @@ def extract_sections(sections: dict, target_nums: list, *, compact: bool = False
         print("❌ Không có mục nào được trích xuất.", file=sys.stderr)
         return
 
-    print(f"# Trích xuất quy chuẩn văn phong ({len(found)} mục)")
+    mode_note = " — chế độ gọn (--compact)" if compact else ""
+    print(f"# Trích xuất quy chuẩn văn phong ({len(found)} mục{mode_note})")
 
     for sec in found:
         print(f"\n📌 {sec['title']} ({sec['source']})")
         if sec.get("summary"):
             print(f"💡 Tóm lược: {sec['summary']}")
         if compact:
-            body_lines = [l for l in sec["body"].splitlines() if l.strip()]
-            print("\n".join(body_lines))
+            print(_compact_style_body(sec["body"]))
         else:
             print(sec["body"])
 

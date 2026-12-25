@@ -9,6 +9,8 @@ Kiểm tra cơ học tính hợp lệ của file .preflight.json trước khi Ma
 - Dẫn chiếu quy chuẩn động từ expression-guide.md và kiểm tra từ cấm bằng linter.py
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os
@@ -48,30 +50,70 @@ def find_workspace_root() -> Path:
     return current
 
 
+def _locate_jp_sentence_lines(jp_lines: list[str], jp_sentence: str) -> list[int]:
+    """Tìm danh sách số dòng (1-indexed) nơi `jp_sentence` bắt đầu trong nguyên tác."""
+    phrase = re.sub(r"\s+", "", str(jp_sentence or ""))
+    if not phrase:
+        return []
+    hits: list[int] = []
+    for idx in range(len(jp_lines)):
+        first_line = re.sub(r"\s+", "", jp_lines[idx])
+        if not first_line:
+            continue
+        remaining = re.sub(r"\s+", "", "".join(jp_lines[idx : idx + 6]))
+        if remaining.find(phrase, 0, len(first_line) + len(phrase) - 1) != -1:
+            # Đảm bảo vị trí khớp thực sự bắt đầu trên dòng `idx`
+            pos = remaining.find(phrase)
+            if 0 <= pos < len(first_line):
+                hits.append(idx + 1)
+    return hits
+
+
+def _nearest_non_empty_line(jp_lines: list[str], ln: int, max_radius: int = 2) -> int | None:
+    """Tìm dòng không trống gần nhất trong bán kính ±max_radius khi sample_lines rơi vào dòng trống cạnh câu."""
+    for delta in range(1, max_radius + 1):
+        for cand in (ln + delta, ln - delta):
+            if 1 <= cand <= len(jp_lines) and jp_lines[cand - 1].strip():
+                return cand
+    return None
+
+
 def _validate_sample_lines(
     sample_lines,
     label: str,
     jp_lines: list[str],
     errors: list[str],
+    *,
+    sync_lines: bool = False,
+    synced_notes: list[str] | None = None,
 ):
     if not isinstance(sample_lines, list) or not (1 <= len(sample_lines) <= 5):
         errors.append(f"{label}: 'sample_lines' phải là danh sách gồm 1–5 số dòng.")
         return
     local_seen_lines: set[int] = set()
-    for ln in sample_lines:
+    for pos_i, ln in enumerate(sample_lines):
         if type(ln) is not int or not 1 <= ln <= len(jp_lines):
             errors.append(
                 f"{label}: Số dòng {ln!r} không hợp lệ trong nguyên tác (1..{len(jp_lines)})."
             )
-        elif not jp_lines[ln - 1].strip():
-            errors.append(f"{label}: Dòng {ln} trong nguyên tác là dòng trống.")
+            continue
+        if not jp_lines[ln - 1].strip():
+            nearest = _nearest_non_empty_line(jp_lines, ln, max_radius=2)
+            if sync_lines and nearest is not None and nearest not in local_seen_lines:
+                sample_lines[pos_i] = nearest
+                local_seen_lines.add(nearest)
+                if synced_notes is not None:
+                    synced_notes.append(f"{label}: sample_lines L{ln} (trống) → L{nearest}")
+                continue
+            hint = f" (dòng gần nhất có chữ: L{nearest}; dùng --sync-lines để tự đồng bộ)" if nearest else ""
+            errors.append(f"{label}: Dòng {ln} trong nguyên tác là dòng trống.{hint}")
         elif ln in local_seen_lines:
             errors.append(f"{label}: Trùng số dòng {ln} trong 'sample_lines'.")
         else:
             local_seen_lines.add(ln)
 
 
-def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
+def validate_preflight(preflight_path: Path, workspace_root: Path, *, sync_lines: bool = False) -> bool:
     """Kiểm tra file tiền kiểm hai tầng (chuẩn mới chapter_profile + tương thích ngược legacy)."""
     if not preflight_path.exists():
         print(f"❌ [ERROR] Không tìm thấy file tiền kiểm tư duy: {preflight_path}")
@@ -88,6 +130,7 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
 
     errors: list[str] = []
     warnings: list[str] = []
+    synced_notes: list[str] = []
     is_legacy = "active_guidelines" in data and "chapter_profile" not in data
 
     # 1. Kiểm tra các trường bắt buộc cấp 1
@@ -240,6 +283,8 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                         f"chapter_risks #{idx}",
                         jp_lines,
                         errors,
+                        sync_lines=sync_lines,
+                        synced_notes=synced_notes,
                     )
                     guardrail = item.get("guardrail")
                     if not isinstance(guardrail, str) or not guardrail.strip():
@@ -276,23 +321,43 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
                     errors.append(f"Câu khóa #{idx}: Trường không hợp lệ {sorted(extra_lock)}.")
 
             if "jp_start_line" not in item:
-                errors.append(f"Câu khóa #{idx}: Thiếu 'jp_start_line'.")
-            else:
-                line = item["jp_start_line"]
-                if type(line) is not int or not 1 <= line <= len(jp_lines):
-                    errors.append(f"Câu khóa #{idx}: 'jp_start_line' phải là dòng hợp lệ trong nguyên tác.")
+                found_lines = _locate_jp_sentence_lines(jp_lines, item.get("jp_sentence", ""))
+                if sync_lines and len(found_lines) == 1:
+                    item["jp_start_line"] = found_lines[0]
+                    synced_notes.append(f"Câu khóa #{idx}: tự điền jp_start_line = L{found_lines[0]}")
                 else:
-                    phrase = re.sub(r"\s+", "", str(item.get("jp_sentence", "")))
+                    hint = f" (tìm thấy tại dòng {found_lines[0]}; dùng --sync-lines để tự điền)" if len(found_lines) == 1 else ""
+                    errors.append(f"Câu khóa #{idx}: Thiếu 'jp_start_line'.{hint}")
+            if "jp_start_line" in item:
+                line = item["jp_start_line"]
+                phrase = re.sub(r"\s+", "", str(item.get("jp_sentence", "")))
+                valid_at_line = False
+                if type(line) is int and 1 <= line <= len(jp_lines):
                     first_line = re.sub(r"\s+", "", jp_lines[line - 1])
                     remaining = re.sub(r"\s+", "", "".join(jp_lines[line - 1:]))
-                    if not phrase or remaining.find(phrase, 0, len(first_line) + len(phrase) - 1) == -1:
-                        errors.append(f"Câu khóa #{idx}: 'jp_sentence' không bắt đầu tại dòng JP đã ghi.")
+                    valid_at_line = bool(phrase and remaining.find(phrase, 0, len(first_line) + len(phrase) - 1) != -1)
+
+                if not valid_at_line:
+                    found_lines = _locate_jp_sentence_lines(jp_lines, item.get("jp_sentence", ""))
+                    if sync_lines and len(found_lines) == 1:
+                        old_ln = line
+                        line = found_lines[0]
+                        item["jp_start_line"] = line
+                        valid_at_line = True
+                        synced_notes.append(f"Câu khóa #{idx}: jp_start_line L{old_ln} → L{line}")
+                    elif type(line) is not int or not 1 <= line <= len(jp_lines):
+                        hint = f" (tìm thấy tại dòng {found_lines[0]}; dùng --sync-lines)" if len(found_lines) == 1 else ""
+                        errors.append(f"Câu khóa #{idx}: 'jp_start_line' phải là dòng hợp lệ trong nguyên tác.{hint}")
                     else:
-                        position = (line, phrase)
-                        if position in seen_positions:
-                            errors.append(f"Câu khóa #{idx}: Trùng câu JP tại dòng {line}.")
-                        else:
-                            seen_positions.add(position)
+                        hint = f" (tìm thấy tại dòng {found_lines[0]}; dùng --sync-lines để tự đồng bộ)" if len(found_lines) == 1 else ""
+                        errors.append(f"Câu khóa #{idx}: 'jp_sentence' không bắt đầu tại dòng JP đã ghi.{hint}")
+
+                if valid_at_line:
+                    position = (line, phrase)
+                    if position in seen_positions:
+                        errors.append(f"Câu khóa #{idx}: Trùng câu JP tại dòng {line}.")
+                    else:
+                        seen_positions.add(position)
 
             note = str(item.get("note", ""))
             ref = str(item.get("reference", "")).strip()
@@ -357,6 +422,10 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
             for reason, note in context_warnings:
                 warnings.append(f"{label} #{idx} ({field}): {reason} ➔ {note}")
 
+    # Ghi lại file preflight nếu --sync-lines đã tự đồng bộ số dòng thực tế
+    if sync_lines and synced_notes:
+        preflight_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     # In báo cáo kết quả
     print("=" * 80)
     mode_tag = " [Tương thích ngược legacy]" if is_legacy else ""
@@ -368,6 +437,8 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
     else:
         print(f"Hồ sơ chương (chapter_profile): {risk_count} rủi ro đặc thù")
     print(f"Số câu khóa (locked_sentences): {len(locked_sentences)}/{min_locks_required} min")
+    if synced_notes:
+        print(f"🔄 Đã tự đồng bộ số dòng (--sync-lines): {'; '.join(synced_notes)}")
     print("=" * 80)
 
     if errors:
@@ -390,8 +461,13 @@ def validate_preflight(preflight_path: Path, workspace_root: Path) -> bool:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Kiểm định tiền kiểm hai tầng trước khi dịch.")
     parser.add_argument("preflight", type=Path, help="File .preflight.json")
+    parser.add_argument(
+        "--sync-lines",
+        action="store_true",
+        help="Tự động đồng bộ jp_start_line (khi jp_sentence khớp duy nhất) và sample_lines rơi vào dòng trống kế cận.",
+    )
     args = parser.parse_args()
 
     workspace = find_workspace_root()
-    success = validate_preflight(args.preflight.resolve(), workspace)
+    success = validate_preflight(args.preflight.resolve(), workspace, sync_lines=args.sync_lines)
     sys.exit(0 if success else 1)

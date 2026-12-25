@@ -52,6 +52,7 @@ except ImportError:
 GENERIC_STOPWORDS = {
     "魔女", "魔法使い", "魔術師", "魔法", "魔力", "魔物", "魔獣", "世界",
     "教授", "助教", "先生", "学長", "組長", "隊長", "人間", "少女", "少年",
+    "当代", "先代", "初代", "次世代", "二代目", "三代目", "四代目", "五代目",
     "majo", "no", "san", "sama", "kun", "chan", "kokabu"
 }
 
@@ -151,7 +152,23 @@ def generate_hierarchical_variants(raw_entry: str, *, split_no: bool = True, is_
         return variants
 
     source_text = raw_entry if split_no else strip_descriptive_parens(raw_entry)
-    tokens = [p.strip() for p in re.split(r'[/()（）【】\[\]「」『』,，、;；・]', source_text) if p.strip()]
+    if not split_no:
+        # Bảo toàn cụm ghép có ngoặc nằm giữa chuỗi (vd: '幽霊（不可視）グレムリン' -> '幽霊グレムリン' / '幽霊不可視グレムリン'),
+        # không tách mảnh đứng sau ngoặc thành từ đơn độc lập ('グレムリン') gây khớp nhầm vào các biến thể khác.
+        tokens = []
+        for seg in re.split(r'[/,，、;；・]', source_text):
+            seg = seg.strip()
+            if not seg:
+                continue
+            if re.search(r'\S[（(][^()（）]+[）)]\S', seg):
+                tokens.append(re.sub(r'[（(][^()（）]+[）)]', '', seg).strip())
+                tokens.append(re.sub(r'[（()）]', '', seg).strip())
+            else:
+                for p in re.split(r'[()（）【】\[\]「」『』]', seg):
+                    if p.strip():
+                        tokens.append(p.strip())
+    else:
+        tokens = [p.strip() for p in re.split(r'[/()（）【】\[\]「」『』,，、;；・]', source_text) if p.strip()]
 
     # Tầng 1: Full token & bỏ khoảng trắng
     for tok in tokens:
@@ -723,7 +740,7 @@ def match_context(jp_text: str, workspace_root: Path):
         else:
             partial_char_names.update(name.casefold() for name in c["names"] + declared_names(c["vi_name"]))
 
-    # Tự động nạp MC
+    # Tự động nạp MC: chỉ đánh dấu active khi chương thực sự có ngôi thứ nhất hoặc nhắc trực tiếp MC
     if char_rows:
         mc_item = None
         for item in char_rows:
@@ -736,11 +753,19 @@ def match_context(jp_text: str, workspace_root: Path):
 
         cols = mc_item.get("cols", [])
         if len(cols) >= 2:
+            mc_jp_names = [n for n in declared_names(cols[0]) if has_meaningful_chars(n, 2)]
+            # Kiểm tra MC có hiện diện thực tế: có tên MC hoặc đại từ '俺' ngoài ngoặc thoại (tự sự ngôi 1)
+            narration_text = "\n".join(p for p in non_empty_paras if not (p.startswith("「") and p.endswith("」")))
+            mc_present = any(n in jp_text for n in mc_jp_names) or ("俺" in narration_text)
             mc_keys = [name.casefold() for name in declared_names(cols[0]) + declared_names(cols[1])]
-            found_char_names.update(mc_keys)
-            found_char_names.update(("俺", "私", "tôi"))
-            active_char_names.update(mc_keys)
-            active_char_names.update(("俺", "私", "tôi"))
+            if mc_present:
+                found_char_names.update(mc_keys)
+                found_char_names.update(("俺", "私", "tôi"))
+                active_char_names.update(mc_keys)
+                active_char_names.update(("俺", "私", "tôi"))
+            else:
+                # Ngoại truyện ngôi 3 không có MC: chỉ giữ khóa để ẩn gọn vào hidden_rels nếu cần --all-relationships
+                found_char_names.update(mc_keys)
 
     # 2. Quét ma trận xưng hô (Relationships)
     rel_rows = parse_markdown_table(rels_file)
@@ -815,8 +840,90 @@ def is_character_relevant(speaker_name: str, found_set: set) -> bool:
     return any(name.casefold() in found_set for name in declared_names(speaker_name))
 
 
+def jp_scene_outline(jp_text: str) -> str:
+    """Sinh chỉ mục ranh giới cảnh và gợi ý chia chặng Pha 2 (kèm số dòng JP) cho chương dài."""
+    try:
+        from aligner import clean_paragraphs
+    except ImportError:
+        script_dir = Path(__file__).resolve().parent
+        if str(script_dir) not in sys.path:
+            sys.path.insert(0, str(script_dir))
+        from aligner import clean_paragraphs
+
+    paras = clean_paragraphs(jp_text, is_jp=True)
+    if not paras:
+        return ""
+
+    # Gom cảnh dựa trên khoảng cách dòng trống lớn (>= 3 dòng trống = khoảng cách start_line >= 4)
+    scenes: list[list[dict]] = [[paras[0]]]
+    for prev, cur in zip(paras, paras[1:]):
+        if cur["start_line"] - prev["end_line"] >= 4:
+            scenes.append([cur])
+        else:
+            scenes[-1].append(cur)
+
+    # Nếu chương ngắn (<= 5000 ký tự) chỉ cần dòng chỉ mục cảnh gọn khi có >= 2 cảnh
+    char_count = len(jp_text)
+    if char_count <= 5000:
+        if len(scenes) <= 1:
+            return ""
+        parts = [f"L{sc[0]['start_line']}–L{sc[-1]['end_line']} ({len(sc)}đ)" for sc in scenes[:8]]
+        more = f" (+{len(scenes) - 8} cảnh)" if len(scenes) > 8 else ""
+        return f"> **Chỉ mục cảnh JP:** {' | '.join(parts)}{more}"
+
+    # Chương dài (> 5000 ký tự): gợi ý 2 chặng (5k-8k) hoặc 3 chặng (>8k) cắt tại ranh giới cảnh gần nhất
+    target_chunks = 3 if char_count > 8000 else 2
+    total_paras = len(paras)
+    target_size = total_paras / target_chunks
+
+    chunks: list[list[dict]] = []
+    cur_chunk: list[dict] = []
+    for idx, sc in enumerate(scenes):
+        if (
+            cur_chunk
+            and len(chunks) < target_chunks - 1
+            and len(cur_chunk) + len(sc) > target_size * 1.15
+            and len(cur_chunk) >= target_size * 0.55
+        ):
+            chunks.append(cur_chunk)
+            cur_chunk = list(sc)
+        else:
+            cur_chunk.extend(sc)
+    if cur_chunk:
+        chunks.append(cur_chunk)
+
+    # Nếu không đủ cảnh để chia (chương dùng 1 dòng trống đều), chia đều theo số đoạn
+    if len(chunks) < target_chunks and total_paras >= target_chunks * 20:
+        chunks = []
+        step = total_paras // target_chunks
+        for k in range(target_chunks):
+            lo = k * step
+            hi = total_paras if k == target_chunks - 1 else (k + 1) * step
+            chunks.append(paras[lo:hi])
+
+    chunk_labels = []
+    for ci, ch in enumerate(chunks, start=1):
+        chunk_labels.append(f"Chặng {ci}: L{ch[0]['start_line']}–L{ch[-1]['end_line']} ({len(ch)}đ)")
+    return "> **Gợi ý chia chặng Pha 2:** " + " | ".join(chunk_labels)
+
+
+def _compact_nuance_line(nu: dict) -> str:
+    """Nén 1 mục style nuance thành 1 dòng gọn giữ nguyên quy tắc lõi (bỏ ví dụ dài)."""
+    title = nu.get("title", "")
+    rules = nu.get("rules", [])
+    core_parts = []
+    for r in rules:
+        s = r.strip()
+        if s.startswith("Ví dụ chuẩn:"):
+            continue
+        s = re.sub(r'\s*\((?:Ví dụ|ví dụ)[^)]*\)', '', s).strip()
+        core_parts.append(s.rstrip("."))
+    joined = "; ".join(core_parts)
+    return f"- **{title}:** {shorten_cell(joined, 160)}"
+
+
 def jp_preflight_summary(jp_text: str, trap_count: int | None = None) -> str:
-    """Tính dung lượng nguồn, mục tiêu câu khóa và số đoạn thân bài khớp với validator và aligner."""
+    """Tính dung lượng nguồn, mục tiêu câu khóa, số đoạn thân bài và gợi ý chia chặng."""
     try:
         from aligner import clean_paragraphs
     except ImportError:
@@ -839,12 +946,14 @@ def jp_preflight_summary(jp_text: str, trap_count: int | None = None) -> str:
         if trap_count is not None
         else "chạy `trap_scanner.py`"
     )
-    return (
+    summary_line = (
         f"> **Thông số nguồn JP:** `{char_count:,}` ký tự ({level}) | "
         f"**Mục tiêu câu khóa:** `{lock_target}` câu khóa | "
         f"**Thân bài:** `{body_paras}` đoạn | "
         f"**Bẫy từ cấm:** {trap_info}"
     )
+    outline = jp_scene_outline(jp_text)
+    return f"{summary_line}\n{outline}" if outline else summary_line
 
 
 def format_markdown_report(
@@ -873,8 +982,7 @@ def format_markdown_report(
         if tail_section is not None:
             wanted.add(7)
     out = []
-    out.append(f"# BẢNG NGỮ CẢNH TRÍCH XUẤT TỰ ĐỘNG CHO CHƯƠNG: {chapter_name}")
-    out.append("> *Kết quả so khớp chuỗi để tra cứu. Kiểm tra danh xưng, người nói và nghĩa của cụm trong câu JP.*")
+    out.append(f"# BẢNG NGỮ CẢNH CHƯƠNG: {chapter_name}")
     if jp_summary:
         out.append(jp_summary)
     out.append("")
@@ -886,8 +994,8 @@ def format_markdown_report(
             out.append("| Tên gốc (JP) | Tên chuẩn (VI) | Kiểu khớp | Vai trò / Đặc điểm |")
             out.append("|---|---|---|---|")
             for c in sorted(chars, key=lambda char: char["needs_review"]):
-                status = f"Khớp một phần, cần rà: {c['source']}" if c["needs_review"] else ("Tên hoặc bí danh đã ghi" if verbose else "Khớp chính xác")
-                role = c['role'] if verbose else shorten_cell(c['role'], 75)
+                status = f"Khớp một phần, cần rà: {c['source']}" if c["needs_review"] else ("Tên hoặc bí danh đã ghi" if verbose else "Chính xác")
+                role = c['role'] if verbose else shorten_cell(c['role'], 45)
                 out.append(f"| {c['jp_raw']} | {bold_cell(c['vi_name'])} | {status} | {role} |")
         else:
             out.append("*Không tìm thấy tên hoặc cụm khớp trong danh mục nhân vật.*")
@@ -903,13 +1011,14 @@ def format_markdown_report(
         else:
             visible_rels = [r for r in confirmed_rels if not r.get("mentioned_only")]
             hidden_rels = [r for r in confirmed_rels if r.get("mentioned_only")]
-        out.append(f"## 2. Ma Trận Xưng Hô Tương Tác ({len(visible_rels)} cặp quan hệ)")
-        out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn trước khi dùng bảng 2.1 bên dưới.")
+        out.append(f"## 2. Ma Trận Xưng Hô ({len(visible_rels)} cặp)")
+        if verbose:
+            out.append("> Tra cặp theo nhân vật chính và tên hoặc bí danh đã ghi. Với tên chỉ khớp một phần, xác nhận ở dòng nguồn trước khi dùng bảng 2.1 bên dưới.")
         if visible_rels:
             out.append("| Người nói (A) | Người nghe (B) | A tự xưng | A gọi B | Ghi chú & Thái độ |")
             out.append("|---|---|---|---|---|")
             for r in visible_rels:
-                note = shorten_cell(r['note'], 110) if compact else r['note']
+                note = r['note'] if verbose else shorten_cell(r['note'], 85 if compact else 100)
                 out.append(f"| {r['speaker_a']} | {r['speaker_b']} | {bold_cell(r['pronoun_a'])} | {bold_cell(r['pronoun_b'])} | {note} |")
         else:
             out.append("*Không có tương tác đối thoại đặc thù giữa các nhân vật khớp chính xác.*")
@@ -948,40 +1057,45 @@ def format_markdown_report(
                     m_pending = re.search(r'\([^)]*chờ duyệt[^)]*\)', raw_desc, re.IGNORECASE)
                     if m_pending:
                         pending_note = m_pending.group(0)
-                    short_limit = 110 if compact else 80
+                    short_limit = 40 if compact else 42
                     desc = shorten_cell(raw_desc, short_limit)
                     if pending_note and pending_note not in desc:
-                        desc = f"{shorten_cell(raw_desc, max(30, short_limit - len(pending_note) - 1))} {pending_note}"
-                out.append(f"| {cat_label} | {t['jp']} | {bold_cell(t['vi'])} | {desc} |")
+                        desc = f"{shorten_cell(raw_desc, max(20, short_limit - len(pending_note) - 1))} {pending_note}"
+                cat_short = cat_label if verbose else re.sub(r'^(\d+)\.\s*([^,&(]+).*$', r'\1. \2', cat_label).strip()
+                out.append(f"| {cat_short} | {t['jp']} | {bold_cell(t['vi'])} | {desc} |")
         else:
             out.append("*Không phát hiện thuật ngữ đặc thù.*")
         out.append("")
 
     # 4. Lưu ý văn phong đặc thù phát hiện trong chương (Style Nuance Alerts & Taxonomy)
     if 4 in wanted:
-        out.append("## 4. Quy Chuẩn Văn Phong Đặc Thù & Bảng Chỉ Mục Cẩm Nang (Style Nuances & Taxonomy)")
-        out.append("")
-        out.append(
-            "> Khi đọc nguyên tác, đối chiếu các dấu hiệu trong chương với danh mục tại 4.2. "
-            "Tra và áp dụng theo ngữ cảnh mọi mục có dấu hiệu tương ứng, kể cả khi mục đó vắng trong 4.1."
-        )
-        out.append("")
+        out.append("## 4. Quy Chuẩn Văn Phong Đặc Thù & Chỉ Mục `style-guide.md`")
+        if verbose:
+            out.append(
+                "> Khi đọc nguyên tác, đối chiếu các dấu hiệu trong chương với danh mục tại 4.2. "
+                "Tra và áp dụng theo ngữ cảnh mọi mục có dấu hiệu tương ứng, kể cả khi mục đó vắng trong 4.1."
+            )
+            out.append("")
         if nuances:
-            out.append(f"### 4.1. Các Cảnh Báo Văn Phong Tự Động Nhận Diện Trong Chương ({len(nuances)} cảnh báo)")
-            for idx, nu in enumerate(nuances, start=1):
-                out.append(f"#### 4.1.{idx}. {nu['title']}")
-                for r in nu['rules']:
-                    out.append(f"- {r}")
+            out.append(f"### 4.1. Cảnh Báo Tự Động ({len(nuances)} mục)")
+            if verbose:
+                for idx, nu in enumerate(nuances, start=1):
+                    out.append(f"#### 4.1.{idx}. {nu['title']}")
+                    for r in nu['rules']:
+                        out.append(f"- {r}")
+                    out.append("")
+            else:
+                for nu in nuances:
+                    out.append(_compact_nuance_line(nu))
+                out.append("> *(Cần ví dụ chi tiết: `--verbose --section 4` hoặc `style_extractor.py <mục> --compact`.)*")
                 out.append("")
         else:
             out.append("*Chưa có cảnh báo văn phong nào khớp mẫu quét tự động.*")
             out.append("")
 
-        out.append("### 4.2. Hướng dẫn diễn đạt & tra `style-guide.md`")
-        out.append("- Diễn đạt & cú pháp: Đọc trực tiếp `.agents/references/expression-guide.md` (đã tích hợp sẵn ví dụ JP–VI cho từng kỹ thuật).")
         if not compact:
-            out.append("- Tra `style-guide.md` (chỉ truyền các số mục chưa có ở 4.1 khi chương có dấu hiệu tương ứng): `python -B .agents/skills/novel-translator/scripts/style_extractor.py <số mục>`")
-            out.append("  `1` Giọng ngọng/Hiragana | `2` ALL CAPS | `3` Đại từ ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện/góc nhìn | `5` 『』 & thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/tầng từ vựng/ruby/viết hoa | `9` Xưng hô/kính ngữ | `10` Tên nhân vật")
+            out.append("### 4.2. Tra nhanh `style-guide.md` (chỉ mục còn thiếu ngoài 4.1)")
+            out.append("`style_extractor.py <mục> --compact` — `1` Ngọng/Hiragana | `2` ALL CAPS | `3` Ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện | `5` 『』/thoại nhiều đoạn | `6` Tượng thanh/Từ láy | `7` Niệm chú | `8` Hán-Việt/ruby/viết hoa | `9` Kính ngữ | `10` Tên nhân vật")
         out.append("")
 
     # 5. Cảnh báo bẫy từ cấm (Trap Scanner — chế độ gọn)

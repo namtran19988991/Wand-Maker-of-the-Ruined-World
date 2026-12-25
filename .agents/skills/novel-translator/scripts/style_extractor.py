@@ -36,14 +36,14 @@ EXPRESSION_GUIDE_PATH = REFERENCES / "expression-guide.md"
 STYLE_SUMMARIES = {
     1: "Cấm dấu gạch nối chia cắt từ; dùng biến âm ngọt ngào tự nhiên khi bản gốc thực sự ngọng.",
     2: "Chỉ dùng chữ in hoa toàn bộ khi hét toáng, gầm rú (雄叫び) hoặc phấn khích tột độ bùng nổ âm lượng.",
-    3: "Hạn chế dùng 'kẻ' cho người tốt; ngôi 3 dùng đầy đủ 'cô ấy, anh ấy, cô ta, anh ta'; bài trừ lạm dụng từ 'lũ'.",
-    4: "Giữ đúng ngôi kể, điểm nhìn và giọng tường thuật trung tính trong ngoại truyện/góc nhìn nhân vật (dẫn chiếu expression-guide.md Mục 2.1).",
-    5: "Đổi 『』 thành ngoặc kép khi định danh chính thức (bỏ hẳn nếu là bổ ngữ thường); thoại kéo dài nhiều đoạn chỉ mở \" ở đoạn đầu và đóng \" ở đoạn kết thúc.",
+    3: "Hạn chế dùng 'kẻ' cho người tốt; khi MC ngôi 1 dẫn chuyện dùng đầy đủ 'cô ấy, em ấy, anh ấy, cô ta, anh ta' (tránh 'cô/anh' trơ trọi).",
+    4: "Giữ đúng ngôi kể (01-translation-core.md) và giọng tường thuật trung tính (expression-guide.md Mục 2.1).",
+    5: "Đổi 『』 thành \"\" khi định danh chính thức, '...' khi lồng trong thoại, bỏ hẳn khi là bổ ngữ thường; thoại nhiều đoạn mở \" đoạn đầu và chỉ đóng \" đoạn kết.",
     6: "Dùng tự nhiên từ láy tiếng Việt khi khớp nghĩa và cường độ gốc (chỉ tránh phóng đại vượt gốc); phiên âm tự nhiên tiếng thở/cười/biểu cảm (Hah, Haa, Haha, Kukuh, Fufun, Ara; ngoại lệ チッ → Chậc); đổi `〜`/`～` thành `~` ASCII (À~) và kéo dài nguyên âm (Uooooooo).",
     7: "Nghĩa tiếng Việt đặt BÊN NGOÀI; ma pháp ngữ cổ đặt BÊN TRONG `(...)`, đổi `ー` thành `-` và `・` trong ngoặc thành khoảng trắng ` `.",
-    8: "Chọn từ đúng tầng sắc thái; dùng tiếng Việt hiện đại chuẩn mực (gồm Hán-Việt thông dụng); tránh Hán-Việt cổ/tối nghĩa; bỏ ruby lặp và chú giải thừa, ưu tiên tên Hán-Việt dễ hiểu theo Kanji hơn Katakana ít phổ thông; viết thường thuật ngữ chung giữa câu (giữ hoa tên riêng/từ ngoại lai).",
-    9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei, -dono cho tên/danh hiệu và cách gọi thân tộc Nhật (Nii-san, Onii-san/chan, Onee-san/chan...) khi gọi trực tiếp trong thoại; cấm dịch '様' thành 'đại nhân'.",
-    10: "Giữ nguyên và nhất quán tên nhân vật; tra cứu chương trước nếu là nhân vật mới; ưu tiên Katakana Romaji.",
+    8: "Dùng Hán-Việt thông dụng cho thuật ngữ Fantasy, đổi Hán-Việt tối nghĩa (鎧竜→Thiết Long); bỏ ruby lặp và bouten `、、`; viết thường thuật ngữ chung giữa câu (giữ hoa tên riêng/tổ chức/danh hiệu/từ ngoại lai Fantasy).",
+    9: "Giữ nguyên hậu tố -sama, -san, -kun, -chan, -sensei, -dono cho tên/danh hiệu và cách gọi thân tộc Nhật (Nii-san, Onii-san/chan, Onee-san/chan...) khi gọi trực tiếp trong thoại; cấm 'đại nhân'; ưu tiên ngoại lệ relationships.md (vd 'chị Lam'); gọi tên trực tiếp không chèn đại từ thừa.",
+    10: "Giữ nhất quán tên nhân vật theo characters.md / precedent_search.py; tên mới ưu tiên Katakana Romaji chuẩn.",
 }
 
 

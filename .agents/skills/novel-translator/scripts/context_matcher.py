@@ -908,18 +908,55 @@ def jp_scene_outline(jp_text: str) -> str:
 
 
 def _compact_nuance_line(nu: dict) -> str:
-    """Nén 1 mục style nuance thành 1 dòng gọn giữ nguyên quy tắc lõi (bỏ ví dụ dài)."""
+    """Nén 1 mục style nuance thành 1 dòng súc tích nhưng giữ đủ mọi chốt chặn cốt lõi (không cắt cụt giữa câu)."""
     title = nu.get("title", "")
     rules = nu.get("rules", [])
-    core_parts = []
-    for r in rules:
-        s = r.strip()
-        if s.startswith("Ví dụ chuẩn:"):
-            continue
-        s = re.sub(r'\s*\((?:Ví dụ|ví dụ)[^)]*\)', '', s).strip()
-        core_parts.append(s.rstrip("."))
-    joined = "; ".join(core_parts)
-    return f"- **{title}:** {shorten_cell(joined, 160)}"
+    joined_raw = " ".join(rules)
+
+    if "NÓI NGỌNG" in title:
+        summary = "Toàn Hiragana giữ chữ chuẩn hồn nhiên; chỉ biến âm nhẹ (\"H-hông... sao?\") khi gốc ngọng thật, cấm gạch nối (cẩ-n thậ-n)."
+    elif "ALL CAPS" in title:
+        summary = "Chỉ in hoa toàn bộ khi hét toáng, gầm rú hoặc phấn khích bùng nổ âm lượng (\"BẮN ĐI, A-A-A!!\", \"ĐỈNH QUÁÁÁ!\")."
+    elif "NGOẶC VUÔNG KÉP" in title:
+        has_nested = "lồng bên trong" in joined_raw
+        nested_part = "; lồng trong thoại (`「...『...』...」`) → `'...'`" if has_nested else ""
+        summary = f"Định danh/danh hiệu chính thức → `\"\"`{nested_part}; bổ ngữ trần thuật thường → bỏ hẳn ngoặc."
+    elif "NHIỀU ĐOẠN" in title:
+        summary = "Mở `\"` đầu đoạn 1 và chỉ đóng `\"` cuối đoạn kết thúc lượt thoại (khớp 1:1 với `「`/`」`); giữ dòng trống, không đóng/mở lặp giữa chừng."
+    elif "KÍNH NGỮ" in title:
+        summary = "Giữ hậu tố (`-sama/-san/-kun/-chan/-sensei/-dono` cho tên & danh hiệu) và thân tộc gọi trực tiếp (`Nii-san/Onii-chan/Onee-san/Jii-chan/Baa-chan`); không giữ khi nhắc gián tiếp/dẫn truyện; cấm 'đại nhân'; ưu tiên ngoại lệ `relationships.md` (vd `chị Lam`)."
+    elif "BA CHẤM DÀI" in title:
+        parts = []
+        if "3 ký tự" in joined_raw:
+            parts.append("`…`≥3 → tối đa `......` (bỏ `。`)")
+        if "đầu thoại" in joined_raw:
+            parts.append("`――` đầu thoại → `...`/`......`")
+        if "Khoảng số" in joined_raw:
+            parts.append("số`～`số → `1 - 3 mm` / `xấp xỉ`")
+        if "ngữ khí" in joined_raw:
+            parts.append("`〜`/`～` → `~` ASCII")
+        if "nguyên âm" in joined_raw:
+            parts.append("kéo dài nguyên âm → lặp chữ cái (`Uooooooo`)")
+        summary = "; ".join(parts) + "." if parts else shorten_cell(joined_raw, 220)
+    elif "PHIÊN ÂM TƯỢNG THANH" in title:
+        summary = "Phiên âm tự nhiên thay dịch cứng: `はぁ`→`Hah`/`Haa`, `はは`→`Haha`, `くくッ`→`Kukuh...`, `ふふん`→`Fufun...`, `あら/おや`→`Ara`; ngoại lệ `チッ`→`Chậc`."
+    elif "NIỆM CHÚ" in title:
+        summary = "Nghĩa Việt đặt ngoài, ma pháp ngữ/`×` đặt trong `(...)`; đổi `ー`→`-` và `・` trong ngoặc thành khoảng trắng (giữ `・` ngoài ngoặc)."
+    elif "FURIGANA" in title or "BOUTEN" in title:
+        parts = []
+        if "Lược bỏ phần chú âm" in joined_raw:
+            parts.append("Bỏ ruby lặp sau Kanji/ngoại lai, ưu tiên Hán-Việt dễ hiểu theo Kanji (không áp dụng cho Mục 7 niệm chú)")
+        if "bouten" in joined_raw.lower():
+            parts.append("bỏ dấu nhấn bouten `、、` ghép liền và nhấn tự nhiên bằng tiếng Việt")
+        summary = "; ".join(parts) + "." if parts else shorten_cell(joined_raw, 220)
+    else:
+        core_parts = [
+            re.sub(r'\s*\((?:Ví dụ|ví dụ)[^)]*\)', '', r.strip()).rstrip(".")
+            for r in rules
+            if not r.strip().startswith("Ví dụ chuẩn:")
+        ]
+        summary = "; ".join(core_parts)
+    return f"- **{title}:** {summary}"
 
 
 def jp_preflight_summary(jp_text: str, trap_count: int | None = None) -> str:
@@ -1087,15 +1124,15 @@ def format_markdown_report(
             else:
                 for nu in nuances:
                     out.append(_compact_nuance_line(nu))
-                out.append("> *(Cần ví dụ chi tiết: `--verbose --section 4` hoặc `style_extractor.py <mục> --compact`.)*")
+                out.append("- **📌 Quy chuẩn nền mọi chương (Mục 3 & 8.6):** Khi MC ngôi 1 dẫn chuyện dùng đủ `cô ấy/anh ấy/em ấy` (tránh `cô/anh` trơ trọi) và tránh gọi người tốt là `kẻ`; viết thường thuật ngữ chung giữa câu (chỉ hoa tên riêng, tổ chức, danh hiệu cá nhân, từ ngoại lai Fantasy).")
                 out.append("")
         else:
-            out.append("*Chưa có cảnh báo văn phong nào khớp mẫu quét tự động.*")
+            out.append("- **📌 Quy chuẩn nền mọi chương (Mục 3 & 8.6):** Khi MC ngôi 1 dẫn chuyện dùng đủ `cô ấy/anh ấy/em ấy` (tránh `cô/anh` trơ trọi) và tránh gọi người tốt là `kẻ`; viết thường thuật ngữ chung giữa câu (chỉ hoa tên riêng, tổ chức, danh hiệu cá nhân, từ ngoại lai Fantasy).")
             out.append("")
 
         if not compact:
-            out.append("### 4.2. Tra nhanh `style-guide.md` (chỉ mục còn thiếu ngoài 4.1)")
-            out.append("`style_extractor.py <mục> --compact` — `1` Ngọng/Hiragana | `2` ALL CAPS | `3` Ngôi 3 & 'kẻ'/'lũ' | `4` Ngoại truyện | `5` 『』/thoại nhiều đoạn | `6` Tượng thanh/Biểu cảm | `7` Niệm chú | `8` Hán-Việt/ruby/viết hoa | `9` Kính ngữ | `10` Tên nhân vật")
+            out.append("### 4.2. Chỉ tra thêm `style_extractor.py <mục> --compact` khi gặp dấu hiệu ngoài 4.1")
+            out.append("`1` thoại toàn Hiragana/ngọng | `5` ngoặc `「」` ẩn dụ hoặc cần mẫu thoại nhiều đoạn | `7` câu niệm chú cần ví dụ chi tiết | `8` thuật ngữ Fantasy Hán-Việt tối nghĩa (`鎧竜`→`Thiết Long`) hoặc ruby chơi chữ *(các mục 4.1 đã đủ chốt chặn lõi; cần ví dụ dài dùng `--verbose --section 4`)*.")
         out.append("")
 
     # 5. Cảnh báo bẫy từ cấm (Trap Scanner — chế độ gọn)

@@ -21,6 +21,7 @@ Mỗi nguyên tắc chỉ có **một vị trí định nghĩa chính thức**; 
 | `agents/novel-editor.md` | Sứ mệnh ngắn, **tường lửa Black-Box + phân quyền CLI** và hợp đồng JSON đầu ra của BTV. |
 | `skills/novel-style-audit/` | Quy trình kiểm toán 3 bước (`SKILL.md`); tiêu chí 5 Trụ cột, Độ dài 2 Nhánh và chuẩn đề xuất (`references/style-audit-rubric.md`). |
 | `skills/novel-studio/SKILL.md` | Quy trình và lệnh dựng/chạy/dừng Studio (`generate_reader_editor.py`, `serve_editor.py`, `stop_editor.py`). |
+| `skills/guide-verifier/SKILL.md` | Quy trình kiểm chứng A/B cô lập cho thay đổi lớn (bộ test lai 3 nhóm, kiểm thử phân tầng vòng 2–3 và lưu nhánh `verify-<hash6>-log`). |
 | `references/tooling-guide.md` | Sổ tay CLI duy nhất (cờ lệnh, Python/PowerShell, phân quyền chạy script, xử lý cảnh báo & dương tính giả). |
 | `references/anti-ai-guide.md` | Database 3 bảng 4 cột cho `trap_scanner.py` & `linter.py`. |
 | `references/expression-guide.md` | Kỹ thuật cú pháp, nhịp câu, sắc thái trần thuật, tầng từ vựng + ví dụ `JP → VI` sạch Linter. |
@@ -74,6 +75,7 @@ Trước khi sửa các tệp dưới đây, bắt buộc bảo toàn nguyên v�
      - Sửa `anti-ai-guide.md` / `linter.py`: `linter.py --text "<mẫu kiểm thử>"`, `linter.py [số].md`, `trap_scanner.py --search "<từ>"` (kiểm ưu tiên bảng), và `linter.py --aligned` / `--audit` trên 1 chương gần nhất.
      - Sửa `expression-guide.md` / `style-guide.md` / `style_extractor.py`: `style_extractor.py --list`, `style_extractor.py <mục>`, `--phase preflight --compact`, `--technique <X.Y>`.
      - Sửa `characters` / `glossary` / `context_matcher.py` / `preflight_validator.py`: chạy trên `_jp.txt` / `.preflight.json` gần nhất.
+   - Với **thay đổi lớn** ảnh hưởng văn phong, cú pháp, biểu đạt cảm xúc hoặc quy trình dịch/kiểm toán (`01`/`02` Core Rules, `expression-guide.md`, `style-audit-rubric.md`, `novel-translator`, `novel-style-audit`), kích hoạt thêm kỹ năng [guide-verifier](../guide-verifier/SKILL.md) để kiểm chứng A/B và chống hồi quy trước khi chốt.
    - Báo cáo ngắn gọn các tệp đã cập nhật, lý do phân luồng và kết quả kiểm chứng thực tế.
 
 ---

@@ -230,6 +230,25 @@ def check_text_violations(
             "điều", "chủ", "nhân", "tài", "huy", "vay", "góp", "gốc",
             "lời", "lãi", "quỹ",
         }
+        long_pre_exempt = {
+            "trong", "thật", "sẵn", "hài", "vào", "dưới", "khó", "tỏ", "mãn", "ấm",
+            "đáy", "bận", "nhẹ", "nóng", "mềm", "vừa", "hết", "đau", "vui", "yên",
+            "an", "bằng", "tấm", "nhủ", "mủi", "nản", "thành", "nặng", "mát", "mở",
+            "phải", "đẹp", "vững", "yếu", "cạn", "sâu", "rộng", "hẹp", "lạnh", "bão",
+            "xuống", "tận", "đem", "dốc", "trải", "giữ", "bỏ", "dặn", "tự", "ngoài",
+            "theo", "được", "mất", "phật", "trái", "thuận", "nghịch", "động", "xót",
+            "tủi", "thương", "chạnh", "nhói", "se", "thắt", "rối", "lo", "vỡ", "tan",
+            "nát", "rửa", "cõi", "hiểu", "dùng", "từ", "có",
+        }
+        long_post_exempt = {
+            "tự", "đất", "biết", "bàn", "sông", "biển", "hồ", "chảo", "đường", "vòng",
+            "thán", "kính", "tin", "tốt", "tham", "người", "dạ", "nhân", "thương",
+            "trung", "trắc", "khoan", "bao", "can", "dũng", "gan", "hiếu", "thành",
+            "thù", "ghen", "đố", "tị", "ngờ", "nghi", "đau", "buồn", "vui", "trắng",
+            "đỏ", "son", "bạc", "ác", "lành", "ngay", "thẳng", "sâu", "rộng", "hẹp",
+            "nhỏ", "lớn", "mương", "kênh", "suối", "rãnh", "ống", "nồi", "chén", "bát",
+            "thuyền", "tàu", "xe", "tay", "chân", "ngực", "mề", "heo", "lợn",
+        }
         for banned_word, context_note in sorted(context_rules.items(), key=lambda kv: len(kv[0]), reverse=True):
             if "..." in banned_word or "…" in banned_word:
                 escaped_parts = [re.escape(part.strip()) for part in re.split(r'\.{2,}|…', banned_word) if part.strip()]
@@ -260,6 +279,11 @@ def check_text_violations(
                     prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
                     next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
                     if (prev_adj and prev_adj.group(1) in von_pre_exempt) or (next_adj and next_adj.group(1) in von_post_exempt):
+                        continue
+                elif banned_word == "lòng":
+                    prev_adj = re.search(r'(\w+)\s+$', text_lower[:m.start()])
+                    next_adj = re.match(r'^\s+(\w+)', text_lower[m.end():])
+                    if (prev_adj and prev_adj.group(1) in long_pre_exempt) or (next_adj and next_adj.group(1) in long_post_exempt):
                         continue
                 span = range(m.start(), m.end())
                 if not any(i in covered_context_spans for i in span):

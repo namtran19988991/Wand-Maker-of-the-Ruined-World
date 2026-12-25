@@ -107,6 +107,8 @@
 | `〜ね` / `〜ねぇ` / `〜じゃん` / `すごい` | *ghê nhỉ, ghê lắm, ghê cơ, ghê ta* | *rất [tính từ], ...quá nhỉ, ...thật, ...đấy* | [Linter-only] Không dùng cấu trúc cảm thán đệm đuôi "...ghê" trong lời thoại/độc thoại; đặt sắc thái trực tiếp ở trọng tâm câu theo `expression-guide.md` Mục 3.3 (vẫn dùng bình thường tính từ nghĩa thực như "ghê rợn", "ghê tởm", "ghê gớm", "hơi ghê"). |
 | `〜ね` / `〜な` / `すごい` (cảm thán đuôi) | *ghê thật, ghê quá, ghê vậy* | *rất [tính từ], ...quá, ...vậy* | [Rà theo ngữ cảnh] [Linter-only] Không dùng khi "ghê" là đuôi cảm thán gắn sau tính từ/động từ khác (vd: "lớn ghê thật", "vui ghê quá") theo `expression-guide.md` Mục 3.3; chỉ giữ khi "ghê" là tính từ nghĩa thực (vd: "nhưng ghê quá", "ma nhân đúng là ghê thật"). |
 | `ミスマッチ` / `チグハグ` | *lệch pha* | *sự khác biệt, khác biệt, không ăn khớp, khập khiễng* | "Lệch pha" là thuật ngữ vật lý/điện học hoặc cách nói không phổ thông trong văn xuôi; dùng từ phổ thông rõ nghĩa hơn theo ngữ cảnh như "sự khác biệt", "không ăn khớp" hoặc "khập khiễng". |
+| `心の揺れ` / `心が揺れる` / `心` | *lòng* | *tâm trí* | [Rà theo ngữ cảnh] [Linter-only] Khi dùng "lòng" độc lập làm chủ thể suy nghĩ/nội tâm (vd: "Lòng Địa Ngục Phù Thủy thoáng dao động" → "Tâm trí Địa Ngục Phù Thủy thoáng dao động"), ưu tiên đổi sang "tâm trí"; giữ nguyên trong các từ ghép cảm xúc/cụm tự nhiên (vd: "đau lòng", "vừa lòng", "hài lòng", "trong lòng", "tấm lòng", "lòng tin", "lòng đất"). |
+| `浮つく` / `浮つき` | *lâng lâng* | *bồn chồn* | [Rà theo ngữ cảnh] Khi thể hiện cảm xúc/tâm trạng phấn khích, không yên (như `浮つく` / `浮つき`), đổi sang "bồn chồn"; chỉ giữ nếu nguyên tác thực sự mô tả cảm giác bay bổng, êm dịu cơ thể. |
 
 ---
 

@@ -1,0 +1,560 @@
+{
+  "chapter": "122",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi `――` / `――――` đầu thoại: chuyển thành ba chấm `...` tùy độ dài `――` (thông thường `――` → `...`, tối đa 6 dấu `......`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "122　長耳族の島",
+      "vi_text": "# Chương 122: Hòn đảo của tộc tai dài"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "マーキン（87歳、成人男性、長耳）は、エロマンガ島の大王である！\n\n元々、マーキンは島一番のアホだった。自分がものすごいアホだと自覚できていないぐらいのアホだった。\n\nところがある日突然病気になって三日三晩苦しんだと思ったら、頭の中がスッキリ爽やか。一躍島一番の大天才に躍り出た。\n\n賢くなったマーキンは、まず最初に苛烈な復讐をした。\n\n自分を馬鹿にしていつも髪を引っ張っていじめてきた幼馴染の女の子にスキスキ魔法をかけ、自分の事を好き好き大好きにした。",
+      "vi_text": "Makin (87 tuổi, nam giới trưởng thành, tai dài) là Đại vương của đảo Eromanga!\n\nTrước kia, Makin là đứa ngốc nhất đảo. Ngốc đến mức không tự nhận thức được mình ngốc đến cỡ nào.\n\nThế nhưng một ngày nọ, sau khi đột nhiên đổ bệnh và vật vã suốt ba ngày ba đêm, đầu óc hắn lại trở nên thông suốt, sảng khoái. Hắn lập tức vụt lên thành bậc đại thiên tài số một của hòn đảo.\n\nVừa trở nên thông minh, việc đầu tiên Makin làm là ra tay trả thù khốc liệt.\n\nHắn niệm ma pháp Thích Thích lên cô bạn thuở nhỏ hay chế giễu và giật tóc bắt nạt mình, khiến cô bé thích thích rồi cực kỳ thích hắn."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "授業が下手クソだった学校の美人な女教師にもスキスキ魔法をかけ、手下にした。\n\nマンゴーを売ってくれなかった意地悪お兄さんにもスキスキ魔法をかけ、自分にだけ無料でマンゴーを売るように指示した。\n\n親に叱られてばかりの悪いやつなのに顔を合わせると鼻くそをなすりつけてくるヤスーくんにもスキスキ魔法をかけ、鼻の穴に臭い木の根っこを突っ込ませた。\n\n快進撃は止まらない。\n\n天才的な頭脳とすごい魔法を使い傍若無人に振る舞うマーキンの行動はどんどんエスカレートしていき、すぐに復讐に関係無く相手が誰であれスキスキ魔法をかけるようになる。",
+      "vi_text": "Hắn cũng niệm ma pháp Thích Thích lên cô giáo xinh đẹp nhưng giảng bài dở tệ ở trường, biến cô ấy thành thuộc hạ.\n\nHắn còn niệm ma pháp Thích Thích lên anh chàng xấu tính từng không chịu bán xoài cho mình, ra lệnh chỉ được bán xoài miễn phí cho riêng hắn.\n\nHắn cũng niệm ma pháp Thích Thích lên Yasuu-kun, đứa trẻ hư hỏng suốt ngày bị bố mẹ mắng, thế mà mỗi khi chạm mặt lại trét gỉ mũi vào người mình, rồi bắt cậu ta nhét rễ cây hôi thối vào lỗ mũi.\n\nBước tiến thần tốc ấy không hề dừng lại.\n\nVới bộ óc thiên tài cùng thứ ma pháp lợi hại, những hành động ngông cuồng của Makin ngày càng leo thang. Không bao lâu sau, bất kể có liên quan đến trả thù hay không và đối phương là ai, hắn đều niệm ma pháp Thích Thích."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "そして、マーキンは僅か15日で人口2000人弱のエロマンガ島を完全支配し、エロマンガ島の王に君臨した！\n\nマーキンは王様なので、エロマンガ島の一夫一妻の決まり事も無視できる。\n\n恐るべき事に、マーキンは幼馴染、義妹、女教師、島一番の美少女、偶然島に滞在していて帰れなくなった女観光客を全員嫁にして、誰にも真似できない空前絶後の大ハーレムを築き上げた。神をも畏れぬ所業である。\n\nエロマンガ島の住人には全員スキスキ魔法をかけているし、賢いマーキンは赤ちゃんが生まれたらすぐに自分の元に持ってこさせ、油断なくスキスキ魔法をかける。支配体制に隙はない。\n\nマーキンは万能の天才だった。",
+      "vi_text": "Và thế là, chỉ trong 15 ngày ngắn ngủi, Makin đã hoàn toàn kiểm soát đảo Eromanga với dân số chưa đầy 2.000 người, lên ngôi vua của đảo Eromanga!\n\nVì là nhà vua, Makin có thể phớt lờ cả quy định một vợ một chồng của đảo Eromanga.\n\nThật đáng sợ, Makin cưới hết cô bạn thuở nhỏ, em gái kế, cô giáo, mỹ nữ đẹp nhất đảo cùng nữ du khách tình cờ lưu lại trên đảo rồi không thể về được, dựng nên một dàn harem vĩ đại chưa từng có mà không ai bắt chước được. Đúng là hành vi không biết sợ cả thần linh.\n\nToàn bộ cư dân đảo Eromanga đều đã bị niệm ma pháp Thích Thích, và Makin khôn ngoan còn ra lệnh mỗi khi có em bé chào đời phải lập tức đưa đến chỗ mình để niệm ma pháp Thích Thích mà không chút lơ là. Chế độ cai trị không hề có kẽ hở.\n\nMakin là một thiên tài toàn năng."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "エロマンガ島を支配するだけでなく、完璧に統治した。\n\nそれは即ち、全世界を手中にし、意のままに操るに等しい。\n\nそんな事ができるのは大海の大王マーキンをおいて他にない。\n\n賢王マーキンは賢い行いを好み、バカを嫌う。\n\nマーキンの政策は常に賢い。",
+      "vi_text": "Hắn không chỉ kiểm soát đảo Eromanga mà còn cai quản hoàn hảo hòn đảo này.\n\nĐiều đó cũng đồng nghĩa với việc nắm cả thế giới trong tay và thao túng theo ý muốn.\n\nNgoài Đại vương biển cả Makin ra, không còn ai khác làm được chuyện đó.\n\nHiền vương Makin ưa thích những hành động thông minh và ghét sự ngu ngốc.\n\nChính sách của Makin lúc nào cũng sáng suốt."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "島に湧いた魔物の中でも強いやつらにスキスキ魔法をかけ、島の守り神に仕立て上げたり。\n\n限りある医薬品を無駄遣いせずに済むよう、薬草栽培事業に力を入れたり。\n\n優秀な鶏同士を掛け合わせるように優秀な人間同士を掛け合わせ、優秀な人間を作らせたり。\n\n死体を土葬にする非効率な葬儀をやめさせ、死体は全て細かく潰して肥料や撒き餌にするようにしたり。\n\n灰や砂、魔物素材を使った複合濾過装置を発明し、安定・安全・大量・簡単の淡水供給を島内全域で実現したり。",
+      "vi_text": "Chẳng hạn như niệm ma pháp Thích Thích lên những con ma vật mạnh mẽ xuất hiện trên đảo, biến chúng thành thần hộ mệnh của hòn đảo.\n\nHay chú trọng phát triển việc trồng dược thảo để không lãng phí nguồn thuốc men có hạn.\n\nHay cho những người ưu tú kết đôi với nhau hệt như cách phối giống gà tốt, nhằm tạo ra những con người ưu tú.\n\nHay bãi bỏ kiểu chôn cất xác chết kém hiệu quả, thay vào đó nghiền nhỏ toàn bộ thi thể để làm phân bón hoặc mồi nhử cá.\n\nHay phát minh thiết bị lọc tổng hợp dùng tro, cát và nguyên liệu ma vật, giúp cung cấp nước ngọt ổn định, an toàn, dồi dào và đơn giản trên toàn đảo."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "風の力や川の力を使い、積極的に労働の効率化と自動化を推し進めたりもした。\n\nマーキンの子供たちが一人の例外もなく優秀な頭脳と身体能力、魔力を発揮し始めると、マーキンは島の全ての女を自分の嫁にし、せっせと優秀な子供を増やした。\n\n優秀なら別に誰の子でも良かったのだが、自分の子供が一番優秀なのだから仕方ない。マーキンは島民を全員ハイスペック長耳族に置き換えるべく、数十年に渡って大変頑張った。\n\n順風満帆完全無欠のマーキン王朝に陰りが見えたのは、マーキン歴40年を超えた頃からだった。\n\n王の子らは王の特徴を受け継いでいる。金髪碧眼で、美形で、身体能力も魔力も知能も高い。",
+      "vi_text": "Hắn còn tận dụng sức gió và sức nước, tích cực thúc đẩy việc nâng cao hiệu suất lao động và tự động hóa.\n\nKhi toàn bộ các con của Makin không ngoại lệ một ai đều bắt đầu thể hiện trí tuệ, thể chất và ma lực vượt trội, hắn liền cưới tất cả phụ nữ trên đảo làm vợ rồi chăm chỉ sinh thêm thật nhiều đứa con ưu tú.\n\nMiễn là ưu tú thì con của ai cũng được, nhưng đành chịu thôi vì con của hắn là ưu tú nhất. Để thay thế toàn bộ dân đảo thành tộc tai dài siêu hạng, Makin đã nỗ lực hết mình suốt mấy chục năm trời.\n\nVương triều Makin thuận buồm xuôi gió và hoàn hảo không tì vết ấy bắt đầu xuất hiện dấu hiệu bất ổn vào khoảng sau năm Makin thứ 40.\n\nCác con của nhà vua đều thừa hưởng đặc điểm của cha: tóc vàng mắt xanh, dung mạo đẹp đẽ, thể chất, ma lực lẫn trí thông minh đều cao."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "成長が遅く、八歳頃からガクンと歳をとるのが遅くなるのが難点だったが、それは裏を返せば寿命が長いという事でもある。\n\n早くに生まれた長女は35歳で子供を作れるようになったので、フィジー島から苦労して連れてこさせた優秀な若い男と結婚させた。遠からず孫世代が生まれていき、エロマンガ島はますます富み栄えていくものと思われた。\n\nところが、五年経っても全然子供が生まれない。\n\n妙だった。\n\n最初は個体の問題だと判断し、子供を産めない長女を離婚させペット枠に回し次女三女に期待をかけたのだが、それも上手く行かない。",
+      "vi_text": "Điểm bất tiện là chúng trưởng thành chậm, từ khoảng tám tuổi trở đi tốc độ lão hóa giảm mạnh xuống, nhưng nhìn theo chiều ngược lại thì điều đó cũng có nghĩa là tuổi thọ rất dài.\n\nCô con gái cả sinh sớm nhất đến năm 35 tuổi đã có thể sinh con, nên hắn gả cô cho một chàng trai trẻ ưu tú đã mất công sai người đưa từ đảo Fiji về. Ai cũng nghĩ không bao lâu nữa thế hệ cháu chắt sẽ lần lượt ra đời, và đảo Eromanga sẽ ngày càng giàu mạnh, phồn vinh.\n\nThế nhưng, năm năm trôi qua mà vẫn hoàn toàn không có đứa trẻ nào ra đời.\n\nThật kỳ lạ.\n\nBan đầu, hắn cho rằng đó là vấn đề cá nhân, liền bắt cô con gái cả không sinh được con phải ly hôn rồi đẩy sang suất thú cưng, đặt kỳ vọng vào con gái thứ hai và thứ ba, nhưng kết quả cũng không thành."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "男側の問題なのかと思い、娘たちに自分の子を産ませようともしてみたのだが、それもまた失敗。\n\nマーキンが知恵を絞り何をどうしようとも、孫が生まれない。\n\n時が経つにつれ、一つの噂が流れ始める。\n\n「王家の血は呪われている」と。\n\n噂はもっともだったので、マーキンは不安になった。",
+      "vi_text": "Nghĩ rằng có lẽ lỗi nằm ở phía đàn ông, hắn còn thử cho các con gái sinh con của chính mình, nhưng chuyện đó cũng lại thất bại.\n\nDù Makin vắt óc suy nghĩ và làm đủ mọi cách, vẫn không có đứa cháu nào chào đời.\n\nTheo thời gian, một lời đồn bắt đầu lan truyền.\n\nRằng \"Dòng máu hoàng gia đã bị nguyền rủa\".\n\nLời đồn ấy nghe quá có lý khiến Makin bắt đầu bất an."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "自分の血は本当に呪われているのでは？\n\n孫を作れない、呪われた血なのでは？\n\nもしかして、自分は愚かにも呪われた血筋を島に広げてしまったのでは……\n\n信じたくなかったが、どれだけ調査・実験しても、そうとしか思えない。\n\n王家の血は、孫が生まれない呪いに侵されていた。",
+      "vi_text": "Phải chăng dòng máu của mình thật sự bị nguyền rủa?\n\nPhải chăng đó là dòng máu bị nguyền rủa không thể sinh cháu?\n\nHay là mình đã ngu ngốc phát tán dòng máu bị nguyền rủa ra khắp hòn đảo rồi...\n\nHắn không muốn tin, nhưng dù điều tra hay thử nghiệm bao nhiêu lần, cũng chỉ có thể đi đến kết luận ấy.\n\nDòng máu hoàng gia đã bị lời nguyền không thể sinh cháu đeo bám."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "マーキン歴60年の時点で、島民の95％はマーキンの子供に置き換わっていた。\n\nもう、元の普通人社会には戻せないぐらい置き換えが進んでしまっている。\n\n今はそれで問題ない。\n\nしかし孫世代が生まれない以上、いくら子供たちが長生きとはいえ1000年後には世代交代に失敗し島民が死に絶えてしまう。\n\n永遠不滅であるべきマーキンの王国は、残酷な時の流れの中で崩れ去る宿命にあった。",
+      "vi_text": "Tính đến năm Makin thứ 60, 95% cư dân trên đảo đã được thay thế bằng con cái của Makin.\n\nQuá trình thay thế đã tiến triển sâu đến mức không thể quay lại xã hội người bình thường như trước nữa.\n\nHiện tại như vậy vẫn không có vấn đề gì.\n\nThế nhưng một khi thế hệ cháu không ra đời, thì dù các con hắn có sống lâu đến mấy, 1.000 năm sau quá trình chuyển giao thế hệ vẫn sẽ thất bại và toàn bộ dân đảo sẽ diệt vong.\n\nVương quốc Makin lẽ ra phải trường tồn bất diệt giờ lại mang định mệnh sụp đổ giữa dòng chảy nghiệt ngã của thời gian."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "王の子を全員処分して環境を一度リセットする政策も思い付きはしたが、気が進まなかった。\n\nマーキンは、元々アホで使えないカスだった。欠陥品だった。\n\n血の呪いに侵された子供たちは欠陥品であり、見ていてイラッとする事も多々ある。\n\nが、欠陥品の子供たちを処分するのは、まるで昔の自分を処分するようで気分が悪い。\n\n理性は未来の無い子供を処分してゼロからやり直せと囁くが、大昔の惨めな記憶がそれを拒否した。",
+      "vi_text": "Hắn cũng từng nảy ra chính sách xử lý toàn bộ con cái của nhà vua để thiết lập lại môi trường từ đầu, nhưng bản thân lại thấy ngần ngại.\n\nTrước kia, Makin từng là một kẻ ngốc vô dụng, đồ bỏ đi. Một sản phẩm lỗi.\n\nNhững đứa con bị lời nguyền huyết thống ăn mòn đều là sản phẩm lỗi, và cũng không ít lần nhìn chúng khiến hắn thấy bực mình.\n\nThế nhưng, việc xử lý đám con lỗi ấy lại giống như đang xử lý chính bản thân mình ngày xưa, khiến hắn thấy khó chịu.\n\nLý trí thì thầm bảo hắn hãy xử lý đám con không có tương lai ấy để làm lại từ con số không, nhưng những ký ức thảm hại từ xa xưa lại khước từ điều đó."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "良い案は出なかったが、定期的に島の外に舟を送り新しい女を連れてきて自分の嫁に加えれば、ひとまず将来的人口減による破滅は避けられる。\n\n島の外に島の維持繁栄の根幹を依存するのは不愉快だ。それでもそれ以外に方法が無いのだから仕方ない。\n\nマーキンは散々思い悩んだが、結局、気長に行く事にした。\n\n王とその子供たちの寿命は長い。\n\n長期的問題には、長期的に取り組めばいい。",
+      "vi_text": "Dù không nghĩ ra giải pháp nào hay, nhưng nếu định kỳ cho thuyền ra ngoài đảo đưa phụ nữ mới về nạp làm vợ mình, trước mắt vẫn có thể tránh được viễn cảnh diệt vong do sụt giảm dân số trong tương lai.\n\nPhải phụ thuộc vào bên ngoài cho nền tảng duy trì và phồn vinh của hòn đảo thật không dễ chịu chút nào. Dù vậy, ngoài cách đó ra không còn phương án nào khác nên cũng đành chịu.\n\nSau hồi lâu trăn trở, cuối cùng Makin quyết định sẽ kiên nhẫn tính chuyện dài hơi.\n\nTuổi thọ của nhà vua và các con hắn đều rất dài.\n\nVới vấn đề dài hạn, chỉ việc giải quyết theo hướng dài hạn là được."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "天才マーキンに解決できない問題はない。\n\nマーキンは誇り高きエロマンガ島の支配者である。\n\n血の呪いになんて絶対負けない！\n\nそうして血の呪いを解こうと試行錯誤を重ねるある日の事。\n\nエロマンガ島に三人の来訪者がやってきた。",
+      "vi_text": "Không có vấn đề nào mà thiên tài Makin không giải quyết được.\n\nMakin là kẻ cai trị đầy kiêu hãnh của đảo Eromanga.\n\nTuyệt đối không chịu thua thứ lời nguyền huyết thống đó!\n\nVà rồi một ngày nọ, trong lúc hắn vẫn đang mày mò tìm đủ cách hóa giải lời nguyền huyết thống.\n\nCó ba vị khách lạ đặt chân lên đảo Eromanga."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "上陸した三人はどうやらピリピリと気を張りながらアレコレと情報を集めているようだ、と諜報係が宮殿に報告を上げてくる。\n\n三人の似顔絵を見てみると、来訪者たちは顔がエロい女と、胸がエロい女と、尻がエロい男だった。\n\nしかも全員マーキン並の魔力の持ち主ときた。\n\n「へえ！　良いね。全員嫁にしようか」\n\n宮殿の玉座に腰かけるマーキンが喜んで言うと、諜報係は嬉しそうに頷いた。",
+      "vi_text": "Nhân viên tình báo gửi báo cáo về cung điện rằng ba vị khách vừa lên đảo dường như đang căng thẳng dè chừng trong lúc thu thập đủ loại thông tin.\n\nNhìn bức chân dung phác họa cả ba, những vị khách ấy gồm một phụ nữ có gương mặt gợi tình, một phụ nữ có bộ ngực gợi tình và một người đàn ông có cặp mông gợi tình.\n\nHơn nữa, cả ba đều sở hữu ma lực ngang tầm Makin.\n\n\"Chà! Hay đấy. Lấy tất cả làm vợ luôn nhỉ?\"\n\nMakin ngồi trên ngai vàng trong cung điện vui vẻ nói, còn nhân viên tình báo cũng hớn hở gật đầu."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "魔力格差問題は、かねてより考えていた事だ。\n\nマーキンは魔力が非常に大きい。不相応に魔力が貧弱な女との間に子供を作るから、呪いがかかるのではないか？　これは合理的な疑念である。\n\nまた、似顔絵と報告書によると、尻がエロい男は驚くべき事に島の外からやってきた自分と同じ純血長耳族。\n\nこの男にどうにか自分の子供を産ませられれば、魔力豊富な純血同士から生まれた長耳の子になる。呪いにかからない公算は高い。合理的な予測である。\n\n三人とも顔が好みだし、まるで舟に勝手に魚が飛び乗ってきたが如き幸運だった。",
+      "vi_text": "Vấn đề chênh lệch ma lực là điều hắn đã suy tính từ lâu.\n\nMa lực của Makin cực kỳ lớn. Phải chăng vì sinh con với những phụ nữ có ma lực quá yếu kém, không tương xứng nên mới dính lời nguyền? Đây là một nghi vấn hợp lý.\n\nHơn nữa, theo tranh phác họa và báo cáo, đáng kinh ngạc là người đàn ông có cặp mông gợi tình kia lại thuộc tộc tai dài thuần chủng giống hệt hắn, đến từ bên ngoài hòn đảo.\n\nNếu bằng cách nào đó có thể khiến gã đàn ông này sinh con cho mình, đó sẽ là một đứa trẻ tai dài ra đời từ hai người thuần chủng giàu ma lực. Khả năng không dính lời nguyền là rất cao. Một dự đoán hợp lý.\n\nGương mặt cả ba đều hợp gu hắn, vận may này hệt như cá tự nhảy lên thuyền."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "幸運の女神にスキスキ魔法をかけた覚えはないが、忘れているだけでかけていたのかも知れない。\n\nウキウキのマーキンは、三人の来訪者を宮殿に招くために遣いを出した。\n\n二時間ほど経つと、数人の野次馬を引き連れ来訪者たちがやってきた。\n\n美しく蒼い杖を持つ顔がエロい女。\n\n全てがデカく角が生えた胸がエロい女。",
+      "vi_text": "Hắn không nhớ mình từng niệm ma pháp Thích Thích lên nữ thần may mắn, nhưng biết đâu chỉ là quên mất chứ thực ra đã niệm rồi cũng nên.\n\nMakin phấn khởi cử sứ giả đi mời ba vị khách đến cung điện.\n\nChừng hai tiếng sau, các vị khách kéo theo vài người hiếu kỳ đi tới.\n\nNgười phụ nữ có gương mặt gợi tình cầm cây trượng màu xanh biếc tuyệt đẹp.\n\nNgười phụ nữ có bộ ngực gợi tình, mọc sừng và mọi thứ đều to lớn."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "自分を十歳ぶんぐらい成長させたような金髪碧眼の尻がエロい男。\n\nこの三人だ。\n\nマーキンは玉座から身を乗り出し、自分に匹敵する魔力を持つ三人を興味津々でジロジロ見たが、三人もまたマーキンをジロジロと見て言った。\n\n「お前は入間じゃないな。だが、やはり入間に似ている。見た目もやり方も」\n\n「色々入間似だけど、なんというか……アレだね！！　島の名前に相応しいっていうか！！」",
+      "vi_text": "Người đàn ông tóc vàng mắt xanh có cặp mông gợi tình, trông như chính hắn lớn thêm chừng mười tuổi.\n\nChính là ba người này.\n\nMakin nhoài người khỏi ngai vàng, đầy hứng thú nhìn chằm chằm ba người có ma lực ngang ngửa mình, nhưng cả ba cũng nhìn chằm chằm lại Makin rồi lên tiếng.\n\n\"Ngươi không phải Iruma nhỉ. Nhưng quả nhiên vẫn giống Iruma. Cả ngoại hình lẫn cách làm.\"\n\n\"Giống Iruma ở đủ thứ, nhưng nói thế nào nhỉ... đúng là kiểu kia đấy!! Kiểu rất xứng với tên hòn đảo ấy!!\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "「アー、初対面なのにすまないが、君の顔を見ていると何故か虫唾が走る。公平な裁定を下せそうもない。無論僕らはここでは外国人に過ぎないし、他国の慣習に口を出すのは誤りかも知れない。しかしこれは……」\n\n尻がエロい男は、王から玉座の隣に侍る長女に目を移し、すぐに視線を逸らした。\n\n昔ペット枠墜ちした長女には服を着る事を許しておらず、代わりに猫耳と首輪の着用を義務付けニャンちゃんとして王に奉仕させている。\n\nマーキンが始めた素敵な制度である。他国民にとっては珍しいのかも知れない。\n\n目を見張るような美女二人を侍らせている美男が三人の纏め役だとアタリをつけ、マーキンは尻男に厳粛に声をかけた。\n\n「エロマンガ島にようこそ、お客人。歓迎しよう」",
+      "vi_text": "\"À, xin lỗi dù mới gặp lần đầu, nhưng không hiểu sao nhìn mặt cậu tôi lại thấy phát tởm. E rằng tôi khó mà đưa ra phán quyết công bằng được. Dĩ nhiên ở đây chúng tôi chỉ là người nước ngoài, xen vào tập tục nước khác có lẽ là sai lầm. Thế nhưng chuyện này thì...\"\n\nNgười đàn ông có cặp mông gợi tình chuyển ánh nhìn từ nhà vua sang cô con gái cả đang hầu cận bên cạnh ngai vàng, rồi lập tức ngoảnh đi.\n\nCô con gái cả từng bị giáng xuống suất thú cưng không được phép mặc quần áo, thay vào đó phải đeo tai mèo cùng vòng cổ để phụng sự nhà vua với tư cách Nyan-chan.\n\nĐó là một chế độ tuyệt vời do Makin khởi xướng. Đối với người nước khác thì có lẽ trông hơi lạ mắt.\n\nĐoán rằng chàng mỹ nam có hai mỹ nữ xinh đẹp hút hồn đi theo hai bên là người đứng đầu cả nhóm, Makin cất giọng trang nghiêm nói với gã mông gợi tình.\n\n\"Chào mừng đến đảo Eromanga, các vị khách quý. Xin hoan nghênh.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「……歓迎、感謝する。僕はコンラッド・ウィリアムズ。君に会うためにこの島に来た。彼女たちは僕の友人だ。\n\nできればお互いに魔法無しで穏便に会話をしたい。最終的にどうなるにせよ、まず君の人柄を確かめたいんだ」\n\n「へえ」\n\nマーキンは尻男の言葉と尻、そして服に興味をそそられた。\n\n来訪者は本人のみならず、装いも特別だった。",
+      "vi_text": "\"...Cảm ơn đã tiếp đón. Tôi là Conrad Williams. Tôi đến hòn đảo này để gặp cậu. Hai người này là bạn của tôi.\n\nNếu được, tôi muốn đôi bên nói chuyện ôn hòa mà không dùng đến ma pháp. Dù kết cục cuối cùng ra sao, trước hết tôi muốn tìm hiểu con người cậu.\"\n\n\"Ồ.\"\n\nMakin thấy hứng thú với lời nói, cặp mông và cả bộ trang phục của gã mông gợi tình.\n\nKhông chỉ bản thân vị khách, mà ngay cả trang phục anh ta mặc cũng rất đặc biệt."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "「その服、魔物素材と未知の金属の合材か。製法は秘密なんだろうね？　でもお見通しだよ。ソレは魔法耐性が高いに違いない。前時代には存在しなかった、魔物時代に適した素材と構造と見た。低温処理をしたドラゴンの筋線を紡いだ糸を溶解させた金属に浸す手法だね？　魔物素材を織るならそれが一番だ」\n\n美しく澄み切っているのに、毒々しい底なし沼のような碧眼が来訪者に注がれる。\n\n目の前の情報を丹念に拾い上げ、己の知識と照合し、解析し、貪欲に真実を手繰り寄せる。\n\n「しかしその光沢、見た事がない。金属の剥がれも見えない。金銀よりも筋線と相性が良い新素材を、ふむ。魔法的処理を施した元々地球上に無かった新金属かな？　そうだね？　そのような新金属を製造獲得し得るとするなら、考えるに魔法成分を含ませた新合金というよりむしろ魔法でもって既存純金属を処理し……」\n\nマーキンが顎に手を当てぶつぶつ考えを纏めていると、角女が蒼褪めて尻男を肘でつついた。",
+      "vi_text": "\"Bộ đồ đó là vật liệu kết hợp giữa nguyên liệu ma vật với một loại kim loại lạ à. Chắc cách chế tạo là bí mật nhỉ? Nhưng tôi nhìn thấu cả rồi. Thứ đó chắc chắn có khả năng kháng ma pháp rất cao. Xem ra đây là chất liệu và cấu trúc thích hợp với thời đại ma vật, chưa từng tồn tại ở thời đại trước. Là kỹ thuật dùng sợi chỉ se từ thớ gân rồng đã qua xử lý nhiệt độ thấp rồi nhúng vào kim loại nóng chảy, đúng không? Nếu muốn dệt nguyên liệu ma vật thì cách đó là tốt nhất.\"\n\nĐôi mắt xanh tuy trong trẻo tuyệt đẹp nhưng lại mang vẻ độc dị như đầm lầy không đáy hướng thẳng về phía các vị khách.\n\nHắn tỉ mỉ nhặt nhạnh thông tin trước mắt, đối chiếu với tri thức bản thân, phân tích rồi tham lam lần mò ra sự thật.\n\n\"Thế nhưng ánh bóng đó thì tôi chưa thấy bao giờ. Cũng không thấy lớp kim loại bị bong tróc. Một loại vật liệu mới tương thích với thớ gân hơn cả vàng bạc, hừm. Là thứ kim loại mới chưa từng tồn tại trên Trái Đất đã qua xử lý bằng ma pháp chăng? Đúng rồi nhỉ? Nếu có thể chế tạo và thu được loại kim loại mới như vậy, suy đi tính lại thì không phải hợp kim mới có pha thành phần ma pháp, mà đúng hơn là dùng ma pháp xử lý kim loại nguyên chất sẵn có rồi...\"\n\nKhi Makin chống cằm lẩm bẩm xâu chuỗi suy nghĩ, cô gái có sừng tái mặt huých khuỷu tay vào gã mông gợi tình."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "「ちょっとコンラッド、ヤバいよこいつ！！！　ただのスケベ少年じゃない！！！　やっぱり入間枠だ！！！」\n\n「おい。もういいな？　封印するぞ。これ以上考える時間を与えたくない」\n\n「仕方ないか。やってくれ。すまないマーキン王、恨むなら僕を恨んでくれ」\n\n「……ん？　封印？　僕をか？　何を言っている、僕ほど優れた支配者はいないぞ。それを封印とは一体何を」\n\nマーキンは80年近く、歯向かわれるという経験が無かった。",
+      "vi_text": "\"Này Conrad, tên này nguy hiểm thật sự đấy!!! Không phải chỉ là thằng nhóc háo sắc đâu!!! Đúng là cùng hạng với Iruma rồi!!!\"\n\n\"Này. Được rồi chứ? Tôi phong ấn hắn đây. Không muốn cho hắn thêm thời gian suy nghĩ nữa.\"\n\n\"Đành chịu thôi à. Làm đi. Xin lỗi Vua Makin, nếu có oán hận thì hãy oán hận tôi.\"\n\n\"...Hửm? Phong ấn? Phong ấn tôi à? Các người đang nói gì thế, làm gì có kẻ cai trị nào ưu tú hơn tôi. Đòi phong ấn tôi là có ý gì...\"\n\nGần 80 năm qua, Makin chưa từng có trải nghiệm bị ai chống đối."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "超越者になってから、同格以上と戦った経験も無かった。\n\n生まれてから一度も島を出た事がなく、島の外の世界を知らなかった。\n\nそして変異によって大幅な知能の向上を受けたものの、元々がアホだった。\n\n最初から不穏な空気を纏っていた三人に二本の杖と一式の腕甲を構えられてようやく、来訪者が不遜にも王を害する可能性に思い当たる。\n\nマーキンは心底驚いたが、それはそれとして素早く玉座の後ろに飛び込みながら盾としてペットの頭を掴んで引き寄せた。",
+      "vi_text": "Từ khi trở thành người siêu việt, hắn cũng chưa từng chiến đấu với đối thủ ngang tầm trở lên.\n\nTừ lúc sinh ra đến giờ hắn chưa một lần rời khỏi đảo, hoàn toàn không biết đến thế giới bên ngoài.\n\nVà tuy trí thông minh đã tăng vọt nhờ biến dị, nhưng bản chất ban đầu hắn vẫn là một kẻ ngốc.\n\nMãi đến khi ba người mang bầu không khí bất ổn ngay từ đầu kia giơ hai cây trượng cùng một bộ giáp tay vào tư thế sẵn sàng, hắn mới chợt nghĩ đến khả năng các vị khách này dám bất kính làm hại nhà vua.\n\nMakin kinh ngạc tận đáy lòng, nhưng chuyện nào ra chuyện nấy, hắn vẫn nhanh nhẹn lao ra sau ngai vàng, đồng thời túm đầu thú cưng kéo lại làm tấm khiên."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "「慈悲深いウェウェンタだろうクワフケ？　命××――――」\n\n「撃ち砕けダゥア゛ー」\n\n「このゼゥ一瞬のビァ先をウォ識れ×××クナック」「××××賢いヲウゼ賢者はヲウ×いないィ」「真夜中をヴブラグ・抱きしめてスースゥーラ」\n\n「君よゼィ・、氷河にトリカ・沈めトールカ――――」\n\n王座も盾も迂回して意思を持つが如く飛来した光弾によって顎を撃ち抜かれ、王の詠唱が中断する。",
+      "vi_text": "\"Rất từ bi (Wewenta) phải không (Kuwafuke)? Sinh mạng (××)...\"\n\n\"Bắn nát đi (Dau-a-a).\"\n\n\"Hãy nhìn thấu (××× Kunak) phía trước (Wo) khoảnh khắc (Bia) này (Zeu).\" \"(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze).\" \"Hãy ôm lấy (Su-su-ra) nửa đêm (Vuburagu).\"\n\n\"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka)...\"\n\nViên đạn ánh sáng bay vòng qua cả ngai vàng lẫn tấm khiên như thể có ý chí riêng, bắn xuyên qua cằm khiến lời niệm chú của nhà vua bị ngắt quãng."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "来訪者の蛮行を止めようとした子供たちが一斉にフラフラとよろめく。\n\n両手両足に氷の枷が這いまわり、目の前が真っ暗になる。\n\nマーキンは自分の魔法しか知らなかった。\n\n長い詠唱を短い詠唱で妨害する定番戦法を知らなかった。\n\n三つの口で三つの魔法を同時に唱える化け物を知らなかった。",
+      "vi_text": "Những đứa con định ngăn cản hành động thô bạo của các vị khách đồng loạt loạng choạng.\n\nXiềng xích băng giá bò lan khắp hai tay hai chân hắn, và trước mắt tối sầm lại.\n\nMakin chỉ biết ma pháp của bản thân.\n\nHắn không biết chiến thuật kinh điển dùng câu niệm ngắn để cắt ngang câu niệm dài.\n\nHắn không biết trên đời có con quái vật dùng ba cái miệng niệm đồng thời ba ma pháp."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "防御が意味を成さない事実上の即死魔法を知らなかった。\n\n無詠唱魔法も知らなかった。\n\n何よりも、入間の魔法使いという最悪の前例ゆえに、自分が最強格の武装済み超越者三名によって万全の布陣で命を狙われるなどという理不尽な事態を想像すらしていなかった。\n\nとどのつまり、マーキンは世界を知らなかった。\n\nマーキンは一瞬の交戦によって己の致命的な無知を悟り、同時に瞬時に情報を分析し対策を脳内で検討する。",
+      "vi_text": "Hắn không biết thứ ma pháp trên thực tế là đòn tất sát khiến mọi phòng ngự trở nên vô nghĩa.\n\nHắn cũng không biết đến ma pháp vô niệm.\n\nTrên hết, hắn thậm chí chưa từng tưởng tượng ra tình huống vô lý đến thế: chỉ vì cái tiền lệ tồi tệ nhất mang tên Pháp sư vùng Iruma, ba người siêu việt thuộc hàng mạnh nhất với đầy đủ trang bị lại chuẩn bị sẵn thế trận hoàn hảo để lấy mạng mình.\n\nSuy cho cùng, Makin không hề biết gì về thế giới.\n\nChỉ qua một khoảnh khắc giao tranh, Makin nhận ra sự vô tri chí mạng của bản thân, đồng thời lập tức phân tích thông tin và tính toán đối sách trong đầu."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "知識武器防具経験技術護衛警戒策略、全てが必要だった。\n\nだが全ては遅かった。マーキンにとって手遅れになるよう来訪者たちが行動したからそうなった、というのもあるが。\n\nともあれ砂上の楼閣は崩れ去る。\n\n「――――永久凍土に眠れエ・ナシェカ・ヴァアラー」\n\n蒼の杖から放たれた魔法が王を捉える。",
+      "vi_text": "Kiến thức, vũ khí, giáp trụ, kinh nghiệm, kỹ thuật, người bảo vệ, cảnh giác, mưu lược, tất cả đều cần thiết.\n\nNhưng tất cả đã quá muộn. Dù một phần cũng vì các vị khách đã hành động sao cho Makin không kịp trở tay.\n\nDù sao đi nữa, tòa lâu đài xây trên cát đã sụp đổ.\n\n\"...Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara).\"\n\nMa pháp phóng ra từ cây trượng màu xanh biếc bao trùm lấy nhà vua."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "今際の際の捨て台詞すら凍りつき、エロマンガ王マーキンは玉座と共に冷たい死の眠りに閉ざされた。\n\n王朝は外の国からの使者により、あっけなく崩壊した。\n\n玉座の間にいた王の子供たちは眩暈から覚め、生まれた時からずっと自分に宿っていた魔法の支配印が消えた事に困惑する。\n\n子供たちはざわざわと不安と狼狽も露わに言葉を交わし合う。\n\n彼らは物心ついた時から、王の言葉通りに生きて来た。",
+      "vi_text": "Ngay cả lời trăn trối cay cú phút lâm chung cũng đông cứng lại, và Vua Eromanga Makin cùng chiếc ngai vàng bị giam chặt trong giấc ngủ chết chóc lạnh lẽo.\n\nVương triều ấy đã sụp đổ chóng vánh dưới tay những sứ giả đến từ quốc gia bên ngoài.\n\nNhững đứa con của nhà vua trong đại sảnh ngai vàng tỉnh lại sau cơn choáng váng, bối rối nhận ra dấu ấn khống chế ma pháp luôn hiện diện trong người mình từ lúc mới sinh đã biến mất.\n\nBọn trẻ xôn xao nói chuyện với nhau đầy bất an và hoảng loạn.\n\nTừ lúc bắt đầu có nhận thức, chúng vẫn luôn sống theo đúng từng lời của nhà vua."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "vi_paragraph_start_lines": [
+        275,
+        277,
+        279,
+        281,
+        283
+      ],
+      "jp_text": "そうでなかった瞬間は一度もない。\n\n王に従う生き方しか知らない子供たちは、傀儡魔法が解けてもそれまでの考え方と生き方をなぞった。\n\n「ど、どうしよう。王様死んじゃった！？」\n\n「ガラス割って助けないと！」\n\n王によく似た幼く見える美少年と美少女たちが、一斉に王を閉じ込める氷塊に群がっていく。",
+      "vi_text": "Chưa từng có lấy một khoảnh khắc nào khác đi.\n\nChỉ biết lối sống phục tùng nhà vua, nên dù ma pháp khiển rối đã được hóa giải, bọn trẻ vẫn hành xử theo nếp nghĩ và cách sống từ trước tới nay.\n\n\"L-Làm sao đây. Đức vua chết rồi à!?\"\n\n\"Phải đập vỡ lớp kính để cứu ngài ấy!\"\n\nNhững mỹ thiếu niên và mỹ thiếu nữ trông còn nhỏ tuổi, mang gương mặt rất giống nhà vua, đồng loạt ùa tới vây quanh khối băng giam giữ hắn."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "その姿を、来訪者たちは物悲しく見つめる。\n\n大氷河魔法の氷は並の強度ではない。\n\nそれに、特殊な魔法でなければ溶かす事もできない。\n\n王の支配下で生きてきた呪われた血の子供たちは、王を失ってどう生きていくというのか？\n\n諸悪の根源が王であったとしても、そのせいで苦しむのは子供たちだ。",
+      "vi_text": "Các vị khách buồn bã dõi theo cảnh tượng ấy.\n\nLớp băng của ma pháp Đại Băng Hà không có độ cứng tầm thường.\n\nHơn nữa, nếu không phải ma pháp đặc biệt thì cũng không thể làm tan chảy được.\n\nNhững đứa con mang dòng máu bị nguyền rủa từng sống dưới quyền cai quản của nhà vua, sau khi mất vua rồi sẽ sống tiếp ra sao đây?\n\nDù cội nguồn của mọi điều xấu xa là nhà vua, nhưng người phải chịu khổ vì chuyện đó lại là bọn trẻ."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 303,
+      "vi_paragraph_start_lines": [
+        295,
+        297,
+        299,
+        301,
+        303
+      ],
+      "jp_text": "世界にとっては封印しなければならない危険人物だったとしても、島民にとっては偉大な父であり王であったに違いない。そう思わされ続けていただけだとしても、そうなのだ。\n\n三人は歪んだ御旗を失った子供たちのこれからを想い、暗い気持ちに沈む。\n\n「でも、王様助けて島に利益あるかな？」\n\nしかし。\n\n子供の一人が呟いたその一言で、全員ピタリと動きを止めた。",
+      "vi_text": "Dù với thế giới hắn là một nhân vật nguy hiểm buộc phải phong ấn, nhưng với dân đảo hắn chắc chắn là người cha vĩ đại và là đức vua. Ngay cả khi họ chỉ bị ép phải nghĩ như thế suốt bấy lâu nay, sự thật vẫn là vậy.\n\nNghĩ tới tương lai của những đứa trẻ vừa mất đi ngọn cờ dẫn lối méo mó kia, cả ba người đều chìm vào tâm trạng nặng nề.\n\n\"Nhưng cứu đức vua thì có ích lợi gì cho hòn đảo không nhỉ?\"\n\nThế nhưng.\n\nChỉ bằng một câu lẩm bẩm ấy của một đứa trẻ, tất cả mọi người lập tức đứng khựng lại."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 305,
+      "vi_end_line": 313,
+      "vi_paragraph_start_lines": [
+        305,
+        307,
+        309,
+        311,
+        313
+      ],
+      "jp_text": "雲行きが変わった。\n\n「ねえヒヨちゃん！！　これってさ！！」\n\n「ああ。案外自業自得だったのかも知れない」\n\n王の洗脳教育は、間違いなく子供たちを根深く犯していた。\n\nゆえに、子供たちは王の教育通りに効率的に思考していく。",
+      "vi_text": "Bầu không khí đổi chiều.\n\n\"Này Hiyo-chan!! Chuyện này hình như...!!\"\n\n\"Ừ. Có khi lại đúng là tự làm tự chịu thật cũng nên.\"\n\nNền giáo dục tẩy não của nhà vua chắc chắn đã ăn sâu bám rễ vào bọn trẻ.\n\nChính vì vậy, bọn trẻ liền suy nghĩ theo lối đề cao hiệu quả đúng như những gì nhà vua đã dạy."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 315,
+      "vi_end_line": 323,
+      "vi_paragraph_start_lines": [
+        315,
+        317,
+        319,
+        321,
+        323
+      ],
+      "jp_text": "「うーん？　王様いなくても大丈夫そう……？」\n\n「正直、私たちだけで運営できるよね」\n\n「じゃあ問題ないか。王様助けてこの人たちに敵対する方が島にとって不利益になりそう」\n\n「じゃあ助けるのやめとこ」\n\n「それがいい、それがいい」",
+      "vi_text": "\"Ừm? Không có đức vua hình như vẫn ổn thì phải...?\"\n\n\"Thật lòng mà nói, chúng ta tự điều hành cũng được nhỉ.\"\n\n\"Vậy là không vấn đề gì rồi. Cứu đức vua rồi trở mặt với mấy người này xem ra còn gây bất lợi cho hòn đảo hơn.\"\n\n\"Thế thì thôi không cứu nữa.\"\n\n\"Thế là hay nhất, thế là hay nhất.\""
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 325,
+      "vi_end_line": 333,
+      "vi_paragraph_start_lines": [
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "jp_text": "「ミャオゥ」\n\n「姉さんはもう人間の言葉喋っていいと思うよ」\n\n「あ、そう？」\n\n「うん。マーキン法に則ると飼育者が死んだ時にペット枠から解放されるから」\n\n「そうだった、そうだった」",
+      "vi_text": "\"Myaoo.\"\n\n\"Em nghĩ giờ chị nói lại tiếng người được rồi đấy.\"\n\n\"À, thế à?\"\n\n\"Ừ. Theo Luật Makin thì khi người nuôi chết, chị sẽ được giải phóng khỏi suất thú cưng mà.\"\n\n\"Đúng rồi nhỉ, đúng rồi nhỉ.\""
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 335,
+      "vi_end_line": 343,
+      "vi_paragraph_start_lines": [
+        335,
+        337,
+        339,
+        341,
+        343
+      ],
+      "jp_text": "それは効率主義のマーキンの血であり、物心ついた時から教え込まれた教育の賜物でもある。\n\n子供たちはすぐに薄情な合理的判断を下し、あっさり王を見捨てた。\n\n王は非情で効率を求めたがゆえに、自らもそのように処理される事となった。\n\n自業自得である。\n\n王の子らの中で、最も年嵩の少女。ほんの１分前まで猫耳をつけ四つ足で猫の真似をしていた少女は、コスプレセットを投げ捨て二本足ですっくと立ち、大真面目な顔で三人の超越者にスラスラと言った。",
+      "vi_text": "Đó chính là dòng máu theo chủ nghĩa hiệu quả của Makin, đồng thời cũng là thành quả của nền giáo dục mà chúng được nhồi nhét từ lúc mới hiểu chuyện.\n\nBọn trẻ lập tức đưa ra phán quyết hợp lý đầy bạc bẽo rồi dễ dàng bỏ rơi nhà vua.\n\nVì nhà vua đã tàn nhẫn theo đuổi hiệu quả, nên chính bản thân hắn cũng bị xử lý theo đúng cách đó.\n\nĐúng là tự làm tự chịu.\n\nCô gái lớn tuổi nhất trong đám con của nhà vua. Người chỉ mới một phút trước còn đeo tai mèo và bò bằng bốn chân bắt chước loài mèo ấy liền ném bỏ bộ đồ hóa trang, đứng thẳng dậy bằng hai chân rồi giữ gương mặt cực kỳ nghiêm túc, nói lưu loát với ba người siêu việt."
+    },
+    {
+      "block_id": 35,
+      "vi_start_line": 345,
+      "vi_end_line": 353,
+      "vi_paragraph_start_lines": [
+        345,
+        347,
+        349,
+        351,
+        353
+      ],
+      "jp_text": "「皆様、ようこそエロマンガ島へ。歓迎したいところなのですが、本島で殺人が起きた場合、王権所有者が裁判を行う事になっています。先王が殺害されましたので、私に王権が移動しました。従って、私が貴女の裁判を行う運びとなります。\n\nしかし一方で、裁判を行ったところで、恥ずかしながら執行部が判決に基づく適切な刑罰を貴女に対し執行できるとは考えられません。ゆえに特例措置として無駄な裁判は省略させて頂きます。\n\nお三方の言動から察するに、来島目的は王の処断にあった御様子。それが終わった今、我々に何をお求めでしょうか？　こちらとしては双方に利のある話し合いができればと考えているのですが、如何に？」\n\n「……あー、とりあえず服を」\n\n紳士的なコンラッドは、堂々と全裸で仁王立ちする少女に、饗宴魔法で出したテーブルクロスを出して被せてやる。",
+      "vi_text": "\"Chào mừng các vị đến với đảo Eromanga. Tôi rất muốn tiếp đón chu đáo, nhưng khi có án mạng xảy ra trên đảo này, theo luật thì người nắm giữ vương quyền phải tiến hành xét xử. Vì tiên vương đã bị sát hại nên vương quyền đã chuyển sang cho tôi. Do đó, tôi sẽ là người đứng ra xét xử cô.\n\nTuy nhiên mặt khác, dù có mở phiên tòa đi nữa, thật hổ thẹn là tôi không cho rằng cơ quan chấp pháp có đủ khả năng thi hành hình phạt thích đáng theo phán quyết đối với cô. Vì vậy, với tư cách là biện pháp đặc lệ, tôi xin phép lược bỏ phiên tòa vô ích này.\n\nSuy từ lời nói và hành động của ba vị, xem ra mục đích các vị tới đảo là để xử lý nhà vua. Giờ việc đó đã xong, các vị còn yêu cầu gì ở chúng tôi không? Về phía chúng tôi, tôi hy vọng đôi bên có thể bàn bạc để đi đến kết quả cùng có lợi, ý các vị thế nào?\"\n\n\"...À, trước hết cô mặc quần áo vào đã.\"\n\nConrad lịch thiệp dùng ma pháp Yến Tiệc tạo ra một tấm khăn trải bàn rồi khoác lên người cô gái đang hiên ngang đứng thẳng tắp trong tình trạng khỏa thân hoàn toàn."
+    },
+    {
+      "block_id": 36,
+      "vi_start_line": 355,
+      "vi_end_line": 365,
+      "vi_paragraph_start_lines": [
+        355,
+        357,
+        359,
+        361,
+        363,
+        365
+      ],
+      "jp_text": "少女がテーブルクロスを身に纏って一息つくのを待ってから、礼儀正しく丁寧に答える。\n\n「こちらの要求は一つ。御父上の氷像をエロマンガ島から運びだし、こちらで管理させて欲しい。どうしても嫌なら無理にとは言わないけど、その場合は僕たちの国からエロマンガ島に監視役として駐在員を置かせて欲しい。どちらにせよ適正な対価を払うと約束しよう。\n\nなぜ僕たちがこういう事をするのかは長い話になる。腰を据えてこちらの事情を説明するから、御父上の御世が始まってからエロマンガ島で何が起きていたかもちゃんと聞かせて欲しいな」\n\n大真面目に卑猥な言葉を連呼する勇者の横で、青の魔女と地獄の魔女は再び変な表情を表に出さないよう、かなりの精神力を費やした。\n\nエロマンガの王は無事封印された。\n\nエロマンガ島は、どうやら平和になりそうだった。",
+      "vi_text": "Đợi cô gái quấn xong tấm khăn trải bàn và thở ra một hơi, anh mới lễ phép, lịch sự đáp lại.\n\n\"Yêu cầu của chúng tôi chỉ có một. Hãy để chúng tôi đưa bức tượng băng của cha cô rời khỏi đảo Eromanga và giao cho phía chúng tôi quản lý. Nếu cô nhất quyết không đồng ý thì tôi cũng không ép, nhưng trong trường hợp đó, hãy cho phép đất nước chúng tôi cử nhân viên thường trú đến đảo Eromanga làm người giám sát. Dù chọn phương án nào, tôi cũng xin hứa sẽ trả khoản đền bù thỏa đáng.\n\nTại sao chúng tôi lại làm như vậy thì là một câu chuyện dài. Tôi sẽ ngồi lại giải thích cặn kẽ tình hình phía chúng tôi, nên cũng mong cô kể lại rõ ràng những gì đã xảy ra trên đảo Eromanga từ lúc triều đại của cha cô bắt đầu.\"\n\nBên cạnh chàng dũng giả đang hết sức nghiêm túc lặp đi lặp lại cái từ đồi bại ấy, Lam Phù Thủy và Địa Ngục Phù Thủy một lần nữa phải dồn không ít ý chí mới không để lộ biểu cảm kỳ cục ra ngoài.\n\nVị vua của Eromanga đã được phong ấn êm xuôi.\n\nĐảo Eromanga xem ra sắp trở nên yên bình rồi."
+    }
+  ]
+}

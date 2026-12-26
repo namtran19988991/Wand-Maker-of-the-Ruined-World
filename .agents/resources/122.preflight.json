@@ -1,0 +1,88 @@
+{
+  "chapter": 122,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ ba toàn chương, chuyển ba chế độ rõ rệt: (1) tiểu sử châm biếm pha hài hước nương theo góc nhìn tự đại trẻ con của Makin; (2) đối đầu tốc độ cao và kết cục lạnh lùng khi bộ ba người siêu việt đến phong ấn; (3) lật kèo hài đen khi đàn con thực dụng bỏ rơi vua và thương lượng trang trọng.",
+    "entity_pronouns": [
+      "Makin (マーキン): dẫn truyện gọi 'Makin' hoặc 'hắn' (khi nguyên tác nhấn vai vua dùng 'nhà vua'/'vị vua'); trong thoại tự xưng 'tôi' (僕) đúng khẩu khí thiếu niên kiêu ngạo, Conrad gọi 'cậu' hoặc 'Vua Makin', Lam Phù Thủy gọi 'ngươi' (お前).",
+      "Con gái cả của Makin (長女 / Nyan-chan): dẫn truyện gọi 'cô con gái cả' hoặc 'cô gái'; khi làm thú cưng gọi 'Nyan-chan'; em gọi trực tiếp là 'chị'; khi đại diện đảo thương lượng tự xưng 'tôi', gọi nhóm Conrad là 'các vị'/'ba vị' và gọi Lam Phù Thủy là 'cô' (貴女); Conrad gọi Makin trước mặt cô là 'cha cô' (御父上).",
+      "Đàn con Makin (王の子ら): dẫn truyện gọi 'các con của nhà vua'/'lũ trẻ'; đối thoại giữa các con xưng 'chúng ta'/'tụi mình' tùy cảnh có gồm người nghe hay không (L434 '私たち' bao gồm nhóm anh chị em nên dùng 'chúng ta')."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ giọng kể & tầng từ vựng 2 chiều (expression-guide.md Mục 2.1, 2.2): giữ tương phản hài mỉa mai giữa giọng tự tôn phóng đại của Makin với chi tiết trẻ con/thô tục mà không sa vào cổ trang Trung Quốc hoặc tiếng lóng mạng.",
+        "sample_lines": [
+          36,
+          44,
+          180
+        ],
+        "guardrail": "Chỉ giữ sắc thái phóng đại có thật trong chữ JP của Makin, né các bẫy cổ trang (ách thống trị, thanh mai trúc mã, hộ vệ) và tránh bôi sến hoặc hạ quá bỗ bã."
+      },
+      {
+        "focus": "Chuỗi liệt kê chính sách '〜たり' và câu phân tích ma cụ đa tầng (expression-guide.md Mục 1.1, 1.2, 3.2).",
+        "sample_lines": [
+          64,
+          258,
+          268
+        ],
+        "guardrail": "Giữ nhịp liệt kê linh hoạt, sáng mạch kỹ thuật; không dịch rải vỏ hành chính nhưng cũng không nén khô làm dính chùm định ngữ."
+      },
+      {
+        "focus": "Chuỗi 6 câu niệm chú dày đặc gồm 3 câu niệm đồng thời trên cùng 1 dòng (style-guide.md Mục 7).",
+        "sample_lines": [
+          316,
+          320,
+          366
+        ],
+        "guardrail": "Đặt nghĩa Việt ngoài ngoặc và ma pháp ngữ trong (...), đổi 'ー' thành '-', giữ đúng tiền lệ Đại Băng Hà (E Nasheka Vaara) và Bắn nát đi (Dau-a-a)."
+      },
+      {
+        "focus": "Hội thoại kéo dài nhiều đoạn và phân biệt khẩu khí 4 phe (expression-guide.md Mục 2.3, style-guide.md Mục 5).",
+        "sample_lines": [
+          248,
+          466,
+          486
+        ],
+        "guardrail": "Mở dấu ngoặc kép ở đoạn đầu và chỉ đóng ở đoạn cuối lượt thoại nhiều đoạn khớp 1:1 với JP; giữ đúng giọng ngoại giao lịch thiệp của Conrad, lạnh lùng của Lam Phù Thủy, sôi nổi của Địa Ngục Phù Thủy và công vụ nghiêm túc của cô con gái cả."
+      },
+      {
+        "focus": "Quán ngữ và khái niệm đặc thù như '虫唾が走る', 'ペット枠'/'入間枠', '砂上の楼閣', '歪んだ御旗' (expression-guide.md Mục 3.1, 3.4).",
+        "sample_lines": [
+          198,
+          230,
+          412
+        ],
+        "guardrail": "Chuyển sang cách diễn đạt tiếng Việt tự nhiên khớp trường nghĩa và mức độ gốc, không dịch đen theo từng mảnh chữ và không thêm thành ngữ 4 chữ ngoài gốc."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 226,
+      "jp_sentence": "「アー、初対面なのにすまないが、君の顔を見ていると何故か虫唾が走る。公平な裁定を下せそうもない。無論僕らはここでは外国人に過ぎないし、他国の慣習に口を出すのは誤りかも知れない。しかしこれは……」",
+      "locked_vietnamese": "\"À, xin lỗi dù mới gặp lần đầu, nhưng không hiểu sao nhìn mặt cậu tôi lại thấy phát tởm. E rằng tôi khó mà đưa ra phán quyết công bằng được. Dĩ nhiên ở đây chúng tôi chỉ là người nước ngoài, xen vào tập tục nước khác có lẽ là sai lầm. Thế nhưng chuyện này thì...\"",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển quán ngữ '虫唾が走る' sang 'thấy phát tởm' đúng cường độ mà giữ nguyên giọng lịch sự bất đắc dĩ của Conrad; đã đọc xuôi đơn ngữ rõ chủ thể và mạch câu."
+    },
+    {
+      "jp_start_line": 258,
+      "jp_sentence": "「その服、魔物素材と未知の金属の合材か。製法は秘密なんだろうね？　でもお見通しだよ。ソレは魔法耐性が高いに違いない。前時代には存在しなかった、魔物時代に適した素材と構造と見た。低温処理をしたドラゴンの筋線を紡いだ糸を溶解させた金属に浸す手法だね？　魔物素材を織るならそれが一番だ」",
+      "locked_vietnamese": "\"Bộ đồ đó là vật liệu kết hợp giữa nguyên liệu ma vật với một loại kim loại lạ à. Chắc cách chế tạo là bí mật nhỉ? Nhưng tôi nhìn thấu cả rồi. Thứ đó chắc chắn có khả năng kháng ma pháp rất cao. Xem ra đây là chất liệu và cấu trúc thích hợp với thời đại ma vật, chưa từng tồn tại ở thời đại trước. Là kỹ thuật dùng sợi chỉ se từ thớ gân rồng đã qua xử lý nhiệt độ thấp rồi nhúng vào kim loại nóng chảy, đúng không? Nếu muốn dệt nguyên liệu ma vật thì cách đó là tốt nhất.\"",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Tách mạch bổ nghĩa kỹ thuật trong câu về kỹ thuật dệt gân rồng rõ ràng, tránh nén khô và giữ đúng khẩu khí tự tin của Makin; đã đọc xuôi đơn ngữ mượt."
+    },
+    {
+      "jp_start_line": 306,
+      "jp_sentence": "「このゼゥ一瞬のビァ先をウォ識れ×××クナック」「××××賢いヲウゼ賢者はヲウ×いないィ」「真夜中をヴブラグ・抱きしめてスースゥーラ」",
+      "locked_vietnamese": "\"Hãy nhìn thấu (××× Kunak) phía trước (Wo) khoảnh khắc (Bia) này (Zeu).\" \"(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze).\" \"Hãy ôm lấy (Su-su-ra) nửa đêm (Vuburagu).\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Tuân thủ quy chuẩn niệm chú Mục 7 cho cả 3 câu niệm đồng thời trên cùng dòng, đổi 'ー' thành '-' và khớp 1:1 số cặp ngoặc thoại; đã đọc xuôi đơn ngữ rõ ràng."
+    },
+    {
+      "jp_start_line": 332,
+      "jp_sentence": "何よりも、入間の魔法使いという最悪の前例ゆえに、自分が最強格の武装済み超越者三名によって万全の布陣で命を狙われるなどという理不尽な事態を想像すらしていなかった。",
+      "locked_vietnamese": "Trên hết, hắn thậm chí chưa từng tưởng tượng ra tình huống vô lý đến thế: chỉ vì cái tiền lệ tồi tệ nhất mang tên Pháp sư vùng Iruma, ba người siêu việt thuộc hàng mạnh nhất với đầy đủ trang bị lại chuẩn bị sẵn thế trận hoàn hảo để lấy mạng mình.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đổi cấu trúc bị động nặng đầu sang khung câu chủ động rành mạch với dấu hai chấm tách vế giải thích; đã đọc xuôi đơn ngữ rõ chủ thể và nhân quả."
+    }
+  ]
+}

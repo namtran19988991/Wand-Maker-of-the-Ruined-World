@@ -148,6 +148,7 @@
 | 裏渡り | **Bước Qua Mặt Sau** | Năng lực ẩn | Năng lực ẩn của ma pháp biến hình chồn tuyết (Bạch Thú) do Odemaru phát hiện; nhảy liên tục kích thích ma lực rồi lao vào góc nhọn để lặn vào thế giới mặt sau và đi xuyên vật thể (Ch 118). |
 | 裏世界 | **Thế giới mặt sau** | Khái niệm không gian | Lớp không gian ẩn mà sinh vật ma pháp Bạch Thú có thể lặn vào qua góc nhọn nhờ Bước Qua Mặt Sau, đối lập với thế giới bề mặt (表世界); chỉ lặn được ở tầng nông, ở lâu có cảm giác sắp chết đuối (Ch 118). |
 | 空き枠 | **Vị trí trống** | Khái niệm | Khái niệm về các vị trí cố định của Người siêu việt: khi một Người siêu việt tử vong và không thể hồi sinh, vị trí đó bị trống và một Người siêu việt mới cùng năng lực sẽ ra đời ở đâu đó trên thế giới để lấp vào (Ch 103, 105, 120). |
+| スキスキ魔法 | **Ma pháp mê hoặc** | Biệt danh ma pháp | Tên gọi trẻ con Makin đặt cho ma pháp khiển rối dùng để tẩy não cư dân đảo Eromanga (Chương 122). |
 
 ---
 
@@ -194,7 +195,7 @@
 | ××××禁止をナブゥ゛・禁ずるナブヴ | **(××××) Cấm (Nabuvu) sự ngăn cấm (Nabuu)** | Ma pháp giải trừ ma pháp | Ma pháp giải trừ (nghi của Phù thủy xứ Edogawa) do Pháp sư vùng Iruma thi triển để cắt đứt riêng quyền chi phối nô dịch mà vẫn giữ nguyên hiệu ứng zombie (Chương 84). |
 | 慈悲深いウェウェンタだろうクワフケ？ 命尽きれば××××××××解放される××ラァ×のだからエスァケ | **Thật nhân từ (Wewenta) phải không (Kuwafuke)? Khi mạng sống chấm dứt (××××××××) thì sẽ được giải thoát (××raa× Esuake)** | Câu thần chú | Câu niệm chú ma pháp khiển rối của Pháp sư vùng Iruma (Chương 86); đánh dấu cần người dùng duyệt phiên âm. |
 | 瓦礫のュラウト魔女クナス / ユラウト・クナス | **Phù Thủy Đống Đổ Nát (Yurauto Kunasu)** | Ma pháp ngữ / Danh hiệu | Danh hiệu bằng ma pháp ngữ mà Pháp sư vùng Iruma thốt ra dưới tác động cảm xúc của Oktameteorite (Chương 86); đánh dấu cần người dùng duyệt tên gọi. |
-| 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!** | Thần chú băng | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển (Chương 5, 87, 88), đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
+| 君よゼィ、氷河にトリカ・沈めトールカ――――永久凍土に眠れエ・ナシェカ・ヴァアラー | **Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất đóng băng vĩnh cửu (E Nasheka Vaara)!** | Thần chú băng | Câu niệm chú của ma pháp Đại Băng Hà do Lam Phù Thủy thi triển (Chương 5, 87, 88), đóng băng mọi thứ thành núi băng bảo toàn nguyên vẹn cơ thể và ma lực. |
 | 月影も××・涼風も全て××フィフィ・氷になればいいイィヴァアラー | **Ánh trăng (××) lẫn gió mát (×× Fifi), tất cả hãy hóa thành băng (Iivaara)** | Thần chú băng | Ma pháp luyện băng thuật hệ đóng băng (chương 17, 88). |
 | 教えてくれ×××クナック、来月もスパスハス・満月かトシャーチァ？ | **Hãy chỉ cho ta (××× Kunak), liệu trăng tháng sau có tròn (Subasuhasu Toshaachia)?** | Thần chú tiên tri | Ma pháp tiên tri một tháng của Tiên Tri Pháp Sư (chương 7, 88). |
 | 君を愛しているナトゥ・ヤウェ。でもデンニェ僕はクララ悪魔だからバァィエン、これがフクシッワ僕のクララ愛の形なんだよフィフィ・ヤウェ | **Ta yêu em (Natu Yawe). Nhưng (Dennye) ta (Kurara) là ác ma (Baa-ien), nên đây chính là (Fukushiiwa) cách yêu (Fifi Yawe) của ta (Kurara).** | Thần chú ác ma | Ma pháp nguyền rủa hệ ác ma (chương 23, 37, 88). |
@@ -215,6 +216,9 @@
 | 少年もタルクェァいずれミマミ一矢でワォン事足りる××××ようにミグ・なるさネーオ | **Rồi sẽ có ngày (Mimami), cậu bé à (Tarukwea), cũng sẽ đến lúc (Migu) cậu chỉ cần một mũi tên (Waon) là đủ (××××) mà thôi (Ne-o).** | Ma pháp cung tên (Hệ thợ săn) | Câu niệm chú thứ hai Kousagi Miminaga được Murakumo truyền dạy, làm cung tên hoàng kim chớp sáng năm lần để mũi tên tách thành năm nhánh tiêu diệt năm mục tiêu cùng lúc (Chương 113). |
 | 最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント | **Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Xin ban chúc phúc (Wewento) cho hành trình (Wann) của người ấy (Tarukwea), đến tận (××) nơi (×××) tiếng sóng biển (Nashiai) không thể vọng tới (Chiri).** | Niệm chú (Chúc phúc) | Ma pháp chúc phúc lên đường do Nhân Ngư Phù Thủy niệm tặng Oori Kenshi trước khi rời Okutama (Chương 114, chờ duyệt) |
 | 千年ギギッタ××かけてピォスようやくケッネス運命をフェデス躓かせたデョウ | **Trải qua (Piosu) ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu) khiến vận mệnh (Fedesu) vấp ngã (Deyou).** | Niệm chú (Ma pháp trị liệu) | Câu niệm chú ma pháp trị liệu cao hơn bậc nhẹ nhất một bậc do Mokutan thi triển cho Oori Kenshi; bản đủ ma pháp ngữ của mục Ch 88 (Chương 114, chờ duyệt) |
+| このゼゥ一瞬のビァ先をウォ識れ×××クナック | **Hãy nhìn thấu (××× Kunak) phía trước (Wo) khoảnh khắc (Bia) này (Zeu)** | Câu niệm chú | Ma pháp tiên tri ngắn hạn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng khi khống chế Makin (Chương 122). |
+| ××××賢いヲウゼ賢者はヲウ×いないィ | **(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze)** | Câu niệm chú | Ma pháp gây choáng diện rộng Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên các con của Makin (Chương 122). |
+| 真夜中をヴブラグ・抱きしめてスースゥーラ | **Hãy ôm lấy (Su-su-ra) màn đêm (Vuburagu)** | Câu niệm chú | Ma pháp bóng tối làm tối sầm tầm nhìn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên Makin (Chương 122). |
 
 ---
 
@@ -356,6 +360,7 @@
 | 紅眼獣 (カーバンクル) | **Hồng Nhãn Thú** | Ma vật | Ma vật hạng Ất 2 to cỡ ô tô, giống thỏ, có Gremlin đỏ hai tầng trên trán, tự rụng và mọc lại; được Tập đoàn Vũ Tiên nuôi để lấy Gremlin (Ch 119). |
 | ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119, chờ duyệt). |
 | アイカレヴ (Aikalevu) | **Aikalevu** | Ma vật | Ma vật hai mảnh vỏ lưỡng cư khổng lồ sống thành đàn trên đảo Fiji; con đực hạng Giáp 3 cỡ ngôi nhà sống dưới biển, con cái hạng Ất 2 cỡ con bò sống trên cạn và quang hợp, chịu tác dụng ma pháp phì nhiêu nên cộng sinh với người dân Fiji. |
+| 長耳族 | **Tộc tai dài** | Chủng tộc | Chủng tộc tai dài thuần chủng trên đảo Eromanga (tóc vàng mắt xanh, trưởng thành chậm, tuổi thọ dài; Chương 122). |
 
 ---
 
@@ -605,3 +610,4 @@
 | ソウルネーム | **Soul Name** | Khái niệm định danh | Tên gọi riêng mang tính biểu tượng thay cho tên thật, như 'Mamono-kun'. |
 | 花葬 | **hoa táng** | Nghi thức | Hình thức tang lễ do tộc Alraune thực hiện. |
 | 競争排除平和 | **hòa bình loại trừ cạnh tranh** | Khái niệm | Dùng ma vật vô hại chiếm lãnh địa sinh thái để loại ma vật có hại, ngăn ma vật tự phát sinh (Ch 119, chờ duyệt). |
+| マーキン法 | **Luật Makin** | Luật lệ | Bộ luật do Makin ban hành trên đảo Eromanga, quy định thú cưng được giải phóng khi người nuôi chết (Chương 122). |

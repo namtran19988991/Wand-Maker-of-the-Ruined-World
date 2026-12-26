@@ -1,0 +1,298 @@
+{
+  "agent": "novel-editor",
+  "chapter": 122,
+  "aligned_sha256": "8bf0b59227e7d5eab7c13c586cffb58a0b0b8d3cbfbe0465fd0a4a504eb0ecbb",
+  "summary": "Bản dịch Chương 122 giữ tốt nhịp châm biếm mỉa mai, mạch đối thoại và quy chuẩn trình bày (niệm chú, thoại nhiều đoạn, kính ngữ) với 0 lỗi cơ học. Tuy nhiên còn một số điểm dịch sót/lệch nghĩa quan trọng (như 'tầng đất vĩnh cửu' thiếu 'đóng băng', 'dấu ấn khống chế ma pháp' đảo quan hệ bổ nghĩa, 'giấc ngủ chết chóc', 'từ đồi bại', 'độc dị') cùng vài chỗ treo chủ thể, lệch kết hợp từ và vết dịch máy cần chỉnh sửa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Vừa trở nên thông minh, việc đầu tiên Makin làm là ra tay trả thù khốc liệt.",
+      "proposed_text": "Sau khi Makin trở nên thông minh, việc đầu tiên hắn làm là ra tay trả thù khốc liệt.",
+      "reason": "Sửa lỗi treo chủ thể ở vế mở đầu ('Vừa trở nên thông minh' không khớp chủ ngữ 'việc đầu tiên') và bỏ sắc thái tức thời 'Vừa' không có trong gốc '賢くなったマーキンは'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 2,
+      "line_approx": 17,
+      "current_text": "Hắn cũng niệm ma pháp Thích Thích lên Yasuu-kun, đứa trẻ hư hỏng suốt ngày bị bố mẹ mắng, thế mà mỗi khi chạm mặt lại trét gỉ mũi vào người mình, rồi bắt cậu ta nhét rễ cây hôi thối vào lỗ mũi.",
+      "proposed_text": "Hắn cũng niệm ma pháp Thích Thích lên Yasuu-kun, đứa trẻ hư hỏng suốt ngày bị bố mẹ mắng, thế mà mỗi khi chạm mặt lại trét gỉ mũi vào người Makin, rồi bắt cậu ta nhét rễ cây hôi thối vào lỗ mũi.",
+      "reason": "Thay 'người mình' bằng 'người Makin' để tránh hiểu nhầm phản thân là Yasuu-kun tự trét gỉ mũi vào chính mình (gốc 'なすりつけてくる' chỉ hành động hướng về Makin).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 27,
+      "current_text": "Thật đáng sợ, Makin cưới hết cô bạn thuở nhỏ, em gái kế, cô giáo, mỹ nữ đẹp nhất đảo cùng nữ du khách tình cờ lưu lại trên đảo rồi không thể về được, dựng nên một dàn harem vĩ đại chưa từng có mà không ai bắt chước được. Đúng là hành vi không biết sợ cả thần linh.",
+      "proposed_text": "Thật đáng sợ, Makin cưới hết cô bạn thuở nhỏ, em gái kế, cô giáo, thiếu nữ xinh đẹp nhất đảo cùng nữ du khách tình cờ lưu lại trên đảo rồi không thể về được, dựng nên một dàn harem vĩ đại chưa từng có mà không ai bắt chước được. Đúng là hành vi không biết sợ cả thần linh.",
+      "reason": "Sửa cụm lặp nghĩa 'mỹ nữ đẹp nhất' và khôi phục đúng nét nghĩa độ tuổi của gốc '島一番の美少女' thành 'thiếu nữ xinh đẹp nhất đảo'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 55,
+      "current_text": "Khi toàn bộ các con của Makin không ngoại lệ một ai đều bắt đầu thể hiện trí tuệ, thể chất và ma lực vượt trội, hắn liền cưới tất cả phụ nữ trên đảo làm vợ rồi chăm chỉ sinh thêm thật nhiều đứa con ưu tú.",
+      "proposed_text": "Khi các con của Makin, không một ai ngoại lệ, đều bắt đầu thể hiện trí tuệ, thể chất và ma lực vượt trội, hắn liền cưới tất cả phụ nữ trên đảo làm vợ rồi chăm chỉ sinh thêm nhiều đứa con ưu tú.",
+      "reason": "Sửa trật tự dịch sát gượng gạo 'không ngoại lệ một ai' (từ '一人の例外もなく') thành 'không một ai ngoại lệ', đồng thời bỏ từ lượng hóa chồng chéo 'toàn bộ' và từ bồi 'thật' trước 'nhiều'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 5,
+      "line_approx": 61,
+      "current_text": "Các con của nhà vua đều thừa hưởng đặc điểm của cha: tóc vàng mắt xanh, dung mạo đẹp đẽ, thể chất, ma lực lẫn trí thông minh đều cao.",
+      "proposed_text": "Các con của nhà vua đều thừa hưởng đặc điểm của cha: tóc vàng mắt xanh, dung mạo đẹp đẽ, năng lực thể chất, ma lực lẫn trí thông minh đều cao.",
+      "reason": "Sửa lỗi kết hợp danh–tính từ 'thể chất ... đều cao' (tiếng Việt không nói 'thể chất cao'); khôi phục đủ nghĩa '身体能力' thành 'năng lực thể chất' để khớp tự nhiên với vị ngữ 'đều cao'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 63,
+      "current_text": "Điểm bất tiện là chúng trưởng thành chậm, từ khoảng tám tuổi trở đi tốc độ lão hóa giảm mạnh xuống, nhưng nhìn theo chiều ngược lại thì điều đó cũng có nghĩa là tuổi thọ rất dài.",
+      "proposed_text": "Điểm bất tiện là chúng trưởng thành chậm, từ khoảng tám tuổi trở đi tốc độ già đi chậm lại rõ rệt, nhưng nhìn theo chiều ngược lại thì điều đó cũng có nghĩa là tuổi thọ rất dài.",
+      "reason": "Sửa lỗi lệch trường nghĩa khi dịch '歳をとる' của trẻ tám tuổi thành 'lão hóa' (chỉ sự suy thoái tuổi già) và bỏ từ thừa 'xuống' trong cụm 'giảm mạnh xuống'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 65,
+      "current_text": "Cô con gái cả sinh sớm nhất đến năm 35 tuổi đã có thể sinh con, nên hắn gả cô cho một chàng trai trẻ ưu tú đã mất công sai người đưa từ đảo Fiji về. Ai cũng nghĩ không bao lâu nữa thế hệ cháu chắt sẽ lần lượt ra đời, và đảo Eromanga sẽ ngày càng giàu mạnh, phồn vinh.",
+      "proposed_text": "Cô con gái cả sinh sớm nhất đến năm 35 tuổi đã có thể sinh con, nên hắn gả cô cho một chàng trai trẻ ưu tú mà hắn đã mất công sai người đưa từ đảo Fiji về. Ai cũng nghĩ không bao lâu nữa thế hệ cháu chắt sẽ lần lượt ra đời, và đảo Eromanga sẽ ngày càng giàu mạnh, phồn vinh.",
+      "reason": "Bù chủ thể quy chiếu 'mà hắn' để tránh câu bị hiểu nhầm thành chàng trai trẻ là người 'đã mất công sai người đưa từ đảo Fiji về' (trong gốc '苦労して連れてこさせた' do Makin sai người đưa anh ta về).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 71,
+      "current_text": "Ban đầu, hắn cho rằng đó là vấn đề cá nhân, liền bắt cô con gái cả không sinh được con phải ly hôn rồi đẩy sang suất thú cưng, đặt kỳ vọng vào con gái thứ hai và thứ ba, nhưng kết quả cũng không thành.",
+      "proposed_text": "Ban đầu, hắn cho rằng vấn đề nằm ở riêng cá thể đó, liền bắt cô con gái cả không sinh được con phải ly hôn rồi đẩy sang suất thú cưng, đặt kỳ vọng vào con gái thứ hai và thứ ba, nhưng kết quả cũng không thành.",
+      "reason": "Sửa lệch trường nghĩa của '個体の問題': 'vấn đề cá nhân' mang nghĩa chuyện riêng tư, còn trong mạch nhân giống của Makin đây là lỗi sinh học ở riêng cá thể cô con gái cả.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 87,
+      "current_text": "Hay là mình đã ngu ngốc phát tán dòng máu bị nguyền rủa ra khắp hòn đảo rồi...",
+      "proposed_text": "Hay là mình đã ngu ngốc truyền dòng máu bị nguyền rủa ra khắp hòn đảo rồi...",
+      "reason": "Sửa lỗi kết hợp động–danh từ 'phát tán dòng máu' (phát tán thường đi với tin đồn, mầm bệnh, chất độc); đổi sang 'truyền dòng máu ... ra khắp hòn đảo' đúng gốc '呪われた血筋を島に広げてしまった'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 107,
+      "current_text": "Những đứa con bị lời nguyền huyết thống ăn mòn đều là sản phẩm lỗi, và cũng không ít lần nhìn chúng khiến hắn thấy bực mình.",
+      "proposed_text": "Những đứa con bị lời nguyền huyết thống ăn mòn đều là sản phẩm lỗi, và cũng không ít lần hắn thấy bực mình khi nhìn chúng.",
+      "reason": "Sửa cú pháp gượng ở vế sau khi kẹp cụm động từ 'nhìn chúng' làm chủ ngữ của 'khiến' ngay sau 'không ít lần'; đổi sang cấu trúc chủ động trực diện với chủ thể 'hắn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 115,
+      "current_text": "Phải phụ thuộc vào bên ngoài cho nền tảng duy trì và phồn vinh của hòn đảo thật không dễ chịu chút nào. Dù vậy, ngoài cách đó ra không còn phương án nào khác nên cũng đành chịu.",
+      "proposed_text": "Thật không dễ chịu chút nào khi nền tảng duy trì và phồn vinh của hòn đảo lại phải phụ thuộc vào bên ngoài. Dù vậy, ngoài cách đó ra không còn phương án nào khác nên cũng đành chịu.",
+      "reason": "Xử lý lỗi dịch máy 'phụ thuộc vào bên ngoài cho nền tảng...' và đưa nhận định ngắn 'Thật không dễ chịu chút nào' lên trước để tránh câu nặng đầu và trả đúng chủ thể của 'phụ thuộc'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 135,
+      "current_text": "Nhìn bức chân dung phác họa cả ba, những vị khách ấy gồm một phụ nữ có gương mặt gợi tình, một phụ nữ có bộ ngực gợi tình và một người đàn ông có cặp mông gợi tình.",
+      "proposed_text": "Nhìn tranh phác họa cả ba, hắn thấy những vị khách ấy gồm một phụ nữ có gương mặt gợi tình, một phụ nữ có bộ ngực gợi tình và một người đàn ông có cặp mông gợi tình.",
+      "reason": "Sửa lỗi treo chủ thể vế mở đầu bằng cách bù chủ thể và động từ nhận thức tối thiểu 'hắn thấy', đồng thời rút gọn 'bức chân dung phác họa' thành 'tranh phác họa' (đồng nhất với '似顔絵' ở đoạn sau).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 173,
+      "current_text": "\"À, xin lỗi dù mới gặp lần đầu, nhưng không hiểu sao nhìn mặt cậu tôi lại thấy phát tởm. E rằng tôi khó mà đưa ra phán quyết công bằng được. Dĩ nhiên ở đây chúng tôi chỉ là người nước ngoài, xen vào tập tục nước khác có lẽ là sai lầm. Thế nhưng chuyện này thì...\"",
+      "proposed_text": "\"À, xin lỗi, dù mới gặp lần đầu nhưng không hiểu sao nhìn mặt cậu tôi lại thấy phát tởm. E rằng tôi khó mà đưa ra phán quyết công bằng được. Dĩ nhiên ở đây chúng tôi chỉ là người nước ngoài, xen vào tập tục nước khác có lẽ là sai lầm. Thế nhưng chuyện này thì...\"",
+      "reason": "Đặt lại dấu phẩy để tách lời xin lỗi khỏi cặp 'dù... nhưng', sửa lỗi phân nhóm sai mạch logic ('xin lỗi dù mới gặp lần đầu') cho đúng ý gốc '初対面なのにすまないが...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 195,
+      "current_text": "\"Bộ đồ đó là vật liệu kết hợp giữa nguyên liệu ma vật với một loại kim loại lạ à. Chắc cách chế tạo là bí mật nhỉ? Nhưng tôi nhìn thấu cả rồi. Thứ đó chắc chắn có khả năng kháng ma pháp rất cao. Xem ra đây là chất liệu và cấu trúc thích hợp với thời đại ma vật, chưa từng tồn tại ở thời đại trước. Là kỹ thuật dùng sợi chỉ se từ thớ gân rồng đã qua xử lý nhiệt độ thấp rồi nhúng vào kim loại nóng chảy, đúng không? Nếu muốn dệt nguyên liệu ma vật thì cách đó là tốt nhất.\"",
+      "proposed_text": "\"Bộ đồ đó làm từ vật liệu kết hợp giữa nguyên liệu ma vật với một loại kim loại lạ à. Chắc cách chế tạo là bí mật nhỉ? Nhưng tôi nhìn thấu cả rồi. Thứ đó chắc chắn có khả năng kháng ma pháp rất cao. Xem ra đây là chất liệu và cấu trúc thích hợp với thời đại ma vật, chưa từng tồn tại ở thời đại trước. Là kỹ thuật nhúng sợi chỉ se từ thớ gân rồng đã qua xử lý nhiệt độ thấp vào kim loại nóng chảy, đúng không? Nếu muốn dệt nguyên liệu ma vật thì cách đó là tốt nhất.\"",
+      "reason": "Thêm 'làm từ' để không đánh đồng 'Bộ đồ' với 'vật liệu', đồng thời bỏ cấu trúc rườm 'dùng ... rồi' để 'sợi chỉ...' làm tân ngữ trực tiếp của 'nhúng vào kim loại nóng chảy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 197,
+      "current_text": "Đôi mắt xanh tuy trong trẻo tuyệt đẹp nhưng lại mang vẻ độc dị như đầm lầy không đáy hướng thẳng về phía các vị khách.",
+      "proposed_text": "Đôi mắt xanh tuy trong trẻo tuyệt đẹp nhưng lại như một đầm lầy độc không đáy, hướng thẳng về phía các vị khách.",
+      "reason": "Thay từ ghép tự chế không thông dụng 'độc dị' (dịch từ '毒々しい') bằng hình ảnh tự nhiên 'một đầm lầy độc không đáy' và thêm dấu phẩy tách định ngữ dài trước vị ngữ 'hướng thẳng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 199,
+      "current_text": "Hắn tỉ mỉ nhặt nhạnh thông tin trước mắt, đối chiếu với tri thức bản thân, phân tích rồi tham lam lần mò ra sự thật.",
+      "proposed_text": "Hắn tỉ mỉ thu nhặt thông tin trước mắt, đối chiếu với tri thức bản thân, phân tích rồi tham lam lần ra sự thật.",
+      "reason": "Sửa sắc thái lệch của 'nhặt nhạnh' (gom đồ vụn vặt) và 'lần mò' (dò dẫm chậm chạp trong bóng tối), không khớp tốc độ suy luận sắc bén của '丹念に拾い上げ' và '貪欲に真実を手繰り寄せる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 201,
+      "current_text": "\"Thế nhưng ánh bóng đó thì tôi chưa thấy bao giờ. Cũng không thấy lớp kim loại bị bong tróc. Một loại vật liệu mới tương thích với thớ gân hơn cả vàng bạc, hừm. Là thứ kim loại mới chưa từng tồn tại trên Trái Đất đã qua xử lý bằng ma pháp chăng? Đúng rồi nhỉ? Nếu có thể chế tạo và thu được loại kim loại mới như vậy, suy đi tính lại thì không phải hợp kim mới có pha thành phần ma pháp, mà đúng hơn là dùng ma pháp xử lý kim loại nguyên chất sẵn có rồi...\"",
+      "proposed_text": "\"Thế nhưng độ bóng đó thì tôi chưa thấy bao giờ. Cũng không thấy lớp kim loại bị bong tróc. Một loại vật liệu mới tương thích với thớ gân hơn cả vàng bạc, hừm. Là thứ kim loại mới chưa từng tồn tại trên Trái Đất đã qua xử lý bằng ma pháp chăng? Đúng rồi nhỉ? Nếu có thể chế tạo và thu được loại kim loại mới như vậy, xét ra thì không phải hợp kim mới có pha thành phần ma pháp, mà đúng hơn là dùng ma pháp xử lý kim loại nguyên chất sẵn có rồi...\"",
+      "reason": "Đổi 'ánh bóng' chưa tự nhiên sang 'độ bóng' (cho '光沢') và sửa 'suy đi tính lại' (mang nghĩa đắn đo chọn lựa) thành 'xét ra thì' đúng sắc thái suy luận tức thì của gốc '考えるに'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 209,
+      "current_text": "\"Đành chịu thôi à. Làm đi. Xin lỗi Vua Makin, nếu có oán hận thì hãy oán hận tôi.\"",
+      "proposed_text": "\"Đành vậy thôi. Làm đi. Xin lỗi Vua Makin, nếu có oán hận thì hãy oán hận tôi.\"",
+      "reason": "Sửa tiểu từ 'à' cuối câu kể ('Đành chịu thôi à.') vốn mang giọng hỏi ngược bất ngờ, chuyển sang 'Đành vậy thôi.' đúng khẩu khí chấp nhận bất đắc dĩ của Conrad trong gốc '仕方ないか。'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 19,
+      "line_approx": 213,
+      "current_text": "Gần 80 năm qua, Makin chưa từng có trải nghiệm bị ai chống đối.",
+      "proposed_text": "Gần 80 năm qua, Makin chưa từng bị ai chống đối.",
+      "reason": "Lược bỏ vỏ danh từ dịch máy 'có trải nghiệm' (từ '〜という経験が無かった') để câu gọn và đồng bộ nhịp văn với câu tiếp theo ('chưa từng chiến đấu').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 20,
+      "line_approx": 221,
+      "current_text": "Mãi đến khi ba người mang bầu không khí bất ổn ngay từ đầu kia giơ hai cây trượng cùng một bộ giáp tay vào tư thế sẵn sàng, hắn mới chợt nghĩ đến khả năng các vị khách này dám bất kính làm hại nhà vua.",
+      "proposed_text": "Mãi đến khi ba người mang bầu không khí bất ổn ngay từ đầu kia thủ thế với hai cây trượng cùng một bộ giáp tay, hắn mới chợt nghĩ đến khả năng các vị khách này dám bất kính làm hại nhà vua.",
+      "reason": "Sửa kết hợp động từ gượng gạo 'giơ hai cây trượng cùng một bộ giáp tay vào tư thế sẵn sàng' bằng động từ trực diện 'thủ thế với...' khớp đúng nghĩa gốc '構えられて'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 233,
+      "current_text": "Viên đạn ánh sáng bay vòng qua cả ngai vàng lẫn tấm khiên như thể có ý chí riêng, bắn xuyên qua cằm khiến lời niệm chú của nhà vua bị ngắt quãng.",
+      "proposed_text": "Viên đạn ánh sáng bay vòng qua cả ngai vàng lẫn tấm khiên như thể có ý chí riêng, bắn xuyên qua cằm khiến lời niệm chú của nhà vua bị cắt ngang.",
+      "reason": "Sửa lỗi sai trường nghĩa: 'ngắt quãng' nghĩa là đứt đoạn, lúc có lúc không, còn gốc '詠唱が中断する' là lời niệm chú bị chặn đứng, cắt ngang giữa chừng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 245,
+      "current_text": "Hắn không biết thứ ma pháp trên thực tế là đòn tất sát khiến mọi phòng ngự trở nên vô nghĩa.",
+      "proposed_text": "Hắn không biết đến loại ma pháp khiến mọi phòng ngự trở nên vô nghĩa, thực chất là một đòn tất sát.",
+      "reason": "Sửa câu dễ gây hiểu nhầm thành mệnh đề tân ngữ ('không biết [rằng] thứ ma pháp thực tế là...') bằng cách thêm 'đến loại ma pháp' và tách vế bổ nghĩa gọn mạch, khớp nhịp liệt kê của đoạn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 23,
+      "line_approx": 261,
+      "current_text": "\"...Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara).\"",
+      "proposed_text": "\"...Hãy an giấc nơi tầng đất đóng băng vĩnh cửu (E Nasheka Vaara).\"",
+      "reason": "Khôi phục nghĩa bị dịch sót của từ '凍' trong '永久凍土' (tầng đất đóng băng vĩnh cửu / băng nguyên vĩnh cửu); để 'tầng đất vĩnh cửu' làm mất hoàn toàn thuộc tính ma pháp băng của câu niệm chú.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 265,
+      "current_text": "Ngay cả lời trăn trối cay cú phút lâm chung cũng đông cứng lại, và Vua Eromanga Makin cùng chiếc ngai vàng bị giam chặt trong giấc ngủ chết chóc lạnh lẽo.",
+      "proposed_text": "Ngay cả lời cay cú phút lâm chung cũng đông cứng lại, và Vua Eromanga Makin cùng chiếc ngai vàng bị giam chặt trong giấc ngủ lạnh lẽo của cái chết.",
+      "reason": "Sửa lỗi sai nghĩa 'giấc ngủ chết chóc' ('chết chóc' mang nghĩa gây chết người/tang thương, không khớp '死の眠り'), đồng thời bỏ từ thừa 'trăn trối' vốn lặp ý với 'phút lâm chung' và lệch sắc thái '捨て台詞'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 25,
+      "line_approx": 269,
+      "current_text": "Những đứa con của nhà vua trong đại sảnh ngai vàng tỉnh lại sau cơn choáng váng, bối rối nhận ra dấu ấn khống chế ma pháp luôn hiện diện trong người mình từ lúc mới sinh đã biến mất.",
+      "proposed_text": "Những đứa con của nhà vua trong đại sảnh ngai vàng tỉnh lại sau cơn choáng váng, bối rối nhận ra dấu ấn khống chế bằng ma pháp luôn hiện diện trong người mình từ lúc mới sinh đã biến mất.",
+      "reason": "Sửa lỗi đảo quan hệ bổ nghĩa gây hiểu sai: 'dấu ấn khống chế ma pháp' nghe như dấu ấn phong tỏa ma pháp, còn gốc '魔法の支配印' là dấu ấn chi phối/khống chế tâm trí bằng ma pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 26,
+      "line_approx": 303,
+      "current_text": "Chỉ bằng một câu lẩm bẩm ấy của một đứa trẻ, tất cả mọi người lập tức đứng khựng lại.",
+      "proposed_text": "Chỉ câu lẩm bẩm ấy của một đứa trẻ đã khiến tất cả mọi người lập tức đứng khựng lại.",
+      "reason": "Bỏ giới từ phương tiện 'Chỉ bằng' vốn lệch với phản ứng bất ngờ 'đứng khựng lại', đồng thời xóa lặp 'một ... một' để giữ đúng quan hệ nguyên nhân–kết quả của gốc 'その一言で'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 27,
+      "line_approx": 319,
+      "current_text": "\"Vậy là không vấn đề gì rồi. Cứu đức vua rồi trở mặt với mấy người này xem ra còn gây bất lợi cho hòn đảo hơn.\"",
+      "proposed_text": "\"Vậy là không vấn đề gì rồi. Cứu đức vua rồi đối đầu với mấy người này xem ra còn gây bất lợi cho hòn đảo hơn.\"",
+      "reason": "Sửa lỗi sai trường nghĩa: 'trở mặt' hàm ý phản bội người từng thân thiết/đồng minh, không đúng hoàn cảnh gặp người lạ mới đánh úp vua trong gốc '敵対する' (đối đầu/thù địch).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 28,
+      "line_approx": 335,
+      "current_text": "Đó chính là dòng máu theo chủ nghĩa hiệu quả của Makin, đồng thời cũng là thành quả của nền giáo dục mà chúng được nhồi nhét từ lúc mới hiểu chuyện.",
+      "proposed_text": "Đó chính là dòng máu theo chủ nghĩa hiệu quả của Makin, đồng thời cũng là thành quả của lối giáo dục nhồi nhét từ lúc chúng mới hiểu chuyện.",
+      "reason": "Sửa lỗi lệch sắc thái 'được nhồi nhét' ('nhồi nhét' mang nghĩa tiêu cực, không đi với 'được') và lỗi kết hợp 'nhồi nhét nền giáo dục', chuyển thành cụm tự nhiên 'lối giáo dục nhồi nhét'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 29,
+      "line_approx": 337,
+      "current_text": "Bọn trẻ lập tức đưa ra phán quyết hợp lý đầy bạc bẽo rồi dễ dàng bỏ rơi nhà vua.",
+      "proposed_text": "Bọn trẻ lập tức đưa ra quyết định hợp lý đầy bạc bẽo rồi dễ dàng bỏ rơi nhà vua.",
+      "reason": "Sửa từ lệch phạm vi ngữ nghĩa: 'phán quyết' dùng cho tòa án/xét xử, trong khi gốc '合理的判断' chỉ sự phán đoán, quyết định lạnh lùng của đám trẻ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 30,
+      "line_approx": 347,
+      "current_text": "Tuy nhiên mặt khác, dù có mở phiên tòa đi nữa, thật hổ thẹn là tôi không cho rằng cơ quan chấp pháp có đủ khả năng thi hành hình phạt thích đáng theo phán quyết đối với cô. Vì vậy, với tư cách là biện pháp đặc lệ, tôi xin phép lược bỏ phiên tòa vô ích này.",
+      "proposed_text": "Tuy nhiên mặt khác, dù có mở phiên tòa đi nữa, thật hổ thẹn là tôi không cho rằng cơ quan chấp pháp có đủ khả năng thi hành hình phạt thích đáng theo phán quyết đối với cô. Vì vậy, theo biện pháp đặc lệ, tôi xin phép lược bỏ phiên tòa vô ích này.",
+      "reason": "Sửa lỗi dịch máy '〜として -> với tư cách là': đặt 'với tư cách là biện pháp đặc lệ' trước chủ ngữ 'tôi' khiến câu sai chủ thể như thể nhân vật 'tôi' chính là biện pháp đặc lệ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 31,
+      "line_approx": 359,
+      "current_text": "Tại sao chúng tôi lại làm như vậy thì là một câu chuyện dài. Tôi sẽ ngồi lại giải thích cặn kẽ tình hình phía chúng tôi, nên cũng mong cô kể lại rõ ràng những gì đã xảy ra trên đảo Eromanga từ lúc triều đại của cha cô bắt đầu.\"",
+      "proposed_text": "Lý do chúng tôi làm như vậy là một câu chuyện dài. Tôi sẽ ngồi lại giải thích cặn kẽ tình hình phía chúng tôi, nên cũng mong cô kể lại rõ ràng những gì đã xảy ra trên đảo Eromanga từ lúc triều đại của cha cô bắt đầu.\"",
+      "reason": "Bỏ vết dịch máy 'は -> thì' tạo cụm gượng 'thì là' trong lời nói trang trọng của Conrad, chuyển thành chủ ngữ danh từ gọn 'Lý do chúng tôi làm như vậy là một câu chuyện dài.'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 32,
+      "line_approx": 361,
+      "current_text": "Bên cạnh chàng dũng giả đang hết sức nghiêm túc lặp đi lặp lại cái từ đồi bại ấy, Lam Phù Thủy và Địa Ngục Phù Thủy một lần nữa phải dồn không ít ý chí mới không để lộ biểu cảm kỳ cục ra ngoài.",
+      "proposed_text": "Bên cạnh chàng dũng giả đang hết sức nghiêm túc lặp đi lặp lại cái từ tục tĩu ấy, Lam Phù Thủy và Địa Ngục Phù Thủy một lần nữa phải dồn không ít ý chí mới không để lộ biểu cảm kỳ cục ra ngoài.",
+      "reason": "Sửa từ sai trường nghĩa: 'đồi bại' chỉ sự suy đồi đạo đức, không dùng để gọi một từ ngữ mang nghĩa khiêu dâm/tục tĩu như gốc '卑猥な言葉' (chơi chữ tên đảo Eromanga).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ]
+}

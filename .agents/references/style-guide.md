@@ -73,7 +73,7 @@ Tài liệu quy chuẩn các sắc thái và định dạng đặc thù riêng c
 - **Dấu chấm giữa `・`:** Trong cùng ngoặc `(...)` đổi thành khoảng trắng ` ` (`ジン・ガ` → `(Jin Ga)`, `ドゥ・ヴァアラー` → `(Du Vaara)`); **ngoài** ngoặc để ngăn vế nghĩa thì giữ nguyên `・`.
 - **Ví dụ chuẩn:**
   - `Đi săn (×××) hay bị săn (Pora ××××).`
-  - `"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất vĩnh cửu (E Nasheka Vaara)!"`
+  - `"Hỡi người (Zey), hãy chìm sâu vào dòng sông băng (Torika Toruka). Hãy an giấc nơi tầng đất đóng băng vĩnh cửu (E Nasheka Vaara)!"`
   - `"Ánh trăng (××)・làn gió mát (×× Fifi)・tất cả hãy hóa thành băng tuyết (Ii Vaara)."`
 
 ---

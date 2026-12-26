@@ -555,6 +555,13 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
     }}
 
     function syncInitialEditedUI() {{
+      // Đồng bộ đề xuất đã được áp dụng sẵn trong file .md (p.is_applied === true)
+      (PROPOSALS || []).forEach(p => {{
+        if (p.is_applied) {{
+          state.appliedProposals.add(p.id);
+        }}
+      }});
+
       state.blocks.forEach((b, idx) => {{
         const textarea = document.getElementById(`textarea-${{idx}}`);
         if (!textarea) return;
@@ -569,10 +576,15 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
         const orig = (state.originalTexts[idx] || '').trim();
         const curr = (textarea.value || '').trim();
-        const hasAppliedProp = (b.proposals || []).some(pr => state.appliedProposals.has(pr.id));
+        const appliedPropsInBlock = (b.proposals || []).filter(pr => state.appliedProposals.has(pr.id));
+        const hasAppliedProp = appliedPropsInBlock.length > 0;
+        const isDiskModified = curr !== orig && curr.length > 0;
 
-        if (state.editedIndices.has(idx) || (curr !== orig && curr.length > 0) || hasAppliedProp) {{
+        if (isDiskModified) {{
           state.editedIndices.add(idx);
+        }}
+
+        if (state.editedIndices.has(idx) || isDiskModified || hasAppliedProp) {{
           const blockEl = document.getElementById(`block-${{idx}}`);
           const badgeEl = document.getElementById(`edited-badge-${{idx}}`);
           const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
@@ -581,15 +593,15 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
             blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
           }}
           if (badgeEl) {{
-            const appliedP = (b.proposals || []).find(pr => state.appliedProposals.has(pr.id));
-            if (appliedP) {{
-              badgeEl.innerHTML = `✨ Đã áp dụng đề xuất #${{appliedP.id}}`;
+            if (hasAppliedProp) {{
+              const idsLabel = appliedPropsInBlock.map(pr => `#${{pr.id}}`).join(', ');
+              badgeEl.innerHTML = `✨ Đã áp dụng đề xuất ${{idsLabel}}`;
             }} else {{
               badgeEl.innerHTML = `✏️ Đã sửa`;
             }}
             badgeEl.classList.remove('hidden');
           }}
-          if (revertBtn) revertBtn.classList.remove('hidden');
+          if (revertBtn && isDiskModified) revertBtn.classList.remove('hidden');
         }}
       }});
 
@@ -1214,10 +1226,30 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
       const isHeading = state.blocks[blockIdx].type === 'heading';
       const textarea = document.getElementById(`textarea-${{blockIdx}}`);
-      const rawPrevText = state.preProposalTexts[proposalId] !== undefined
-        ? state.preProposalTexts[proposalId]
-        : (state.originalTexts[blockIdx] || p.original_text || p.current_text || '');
-      const prevText = isHeading ? (rawPrevText || '').replace(/^#+\s*/, '').trim() : rawPrevText;
+      const rawCurrent = textarea ? textarea.value : (state.blocks[blockIdx].text || '');
+      const currentBlockText = isHeading ? (rawCurrent || '').replace(/^#+\s*/, '').trim() : rawCurrent;
+
+      let origSnippet = (p.original_text || p.current_text || '').trim();
+      let propSnippet = (p.proposed_text || '').trim();
+      if (isHeading) {{
+        origSnippet = origSnippet.replace(/^#+\s*/, '').trim();
+        propSnippet = propSnippet.replace(/^#+\s*/, '').trim();
+      }}
+
+      let prevText;
+      if (state.preProposalTexts[proposalId] !== undefined) {{
+        prevText = state.preProposalTexts[proposalId];
+      }} else if (propSnippet && currentBlockText.includes(propSnippet)) {{
+        // Hoàn tác chính xác đề xuất đã được script áp dụng sẵn vào file .md
+        prevText = currentBlockText.replace(propSnippet, origSnippet);
+      }} else if (origSnippet) {{
+        prevText = origSnippet;
+      }} else {{
+        prevText = state.originalTexts[blockIdx] || currentBlockText;
+      }}
+      if (isHeading) {{
+        prevText = (prevText || '').replace(/^#+\s*/, '').trim();
+      }}
 
       if (textarea) {{
         textarea.value = prevText;
@@ -1227,23 +1259,49 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       delete state.preProposalTexts[proposalId];
       state.appliedProposals.delete(proposalId);
 
-      // Check if block has any remaining edits
+      // Check if block has any remaining edits vs disk or remaining applied proposals
       const orig = (state.originalTexts[blockIdx] || '').trim();
       const curr = (prevText || '').trim();
-      const hasOtherApplied = (state.blocks[blockIdx].proposals || []).some(pr => state.appliedProposals.has(pr.id));
-      const isStillEdited = (curr !== orig) || hasOtherApplied;
+      const remainingApplied = (state.blocks[blockIdx].proposals || []).filter(pr => state.appliedProposals.has(pr.id));
+      const isDiskModified = (curr !== orig);
+      const hasOtherApplied = remainingApplied.length > 0;
 
       const blockEl = document.getElementById(`block-${{blockIdx}}`);
       const badgeEl = document.getElementById(`edited-badge-${{blockIdx}}`);
       const revertBtn = document.getElementById(`btn-revert-${{blockIdx}}`);
 
-      if (isStillEdited) {{
+      if (isDiskModified) {{
         state.editedIndices.add(blockIdx);
-        if (badgeEl) badgeEl.innerHTML = `✏️ Đã sửa`;
       }} else {{
         state.editedIndices.delete(blockIdx);
+      }}
+
+      if (isDiskModified || hasOtherApplied) {{
         if (blockEl) {{
-          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          blockEl.classList.remove('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40', 'border-indigo-500/30', 'bg-indigo-950/10');
+          if (hasOtherApplied) {{
+            blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+          }} else {{
+            blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+            blockEl.classList.add('border-amber-500/60', 'bg-amber-950/15');
+          }}
+        }}
+        if (badgeEl) {{
+          if (hasOtherApplied) {{
+            const idsLabel = remainingApplied.map(pr => `#${{pr.id}}`).join(', ');
+            badgeEl.innerHTML = `✨ Đã áp dụng đề xuất ${{idsLabel}}`;
+          }} else {{
+            badgeEl.innerHTML = `↺ Đã hoàn tác #${{proposalId}} (chưa lưu)`;
+          }}
+          badgeEl.classList.remove('hidden');
+        }}
+        if (revertBtn) {{
+          if (isDiskModified) revertBtn.classList.remove('hidden');
+          else revertBtn.classList.add('hidden');
+        }}
+      }} else {{
+        if (blockEl) {{
+          blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400', 'border-amber-500/60', 'bg-amber-950/15');
           const hasProps = (state.blocks[blockIdx].proposals || []).some(pr => !state.appliedProposals.has(pr.id));
           if (hasProps) {{
             blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
@@ -1667,7 +1725,8 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         PROPOSALS = contentData.proposals || [];
         state.proposals = PROPOSALS;
         state.editedIndices.clear();
-        state.appliedProposals.clear();
+        state.appliedProposals = new Set(PROPOSALS.filter(p => p.is_applied).map(p => p.id));
+        state.severityFilter = 'all';
         state.preProposalTexts = {{}};
         state.originalTexts = state.blocks.map(b => (b.type === 'heading' ? (b.text || '').replace(/^#+\s*/, '').trim() : (b.text || '').trim()));
 
@@ -1679,8 +1738,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         const saveText = document.getElementById('save-text');
         if (saveText) saveText.innerText = `Lưu Vào File ${{CHAPTER}}.md`;
 
-        // Tái tạo lại toàn bộ blocks của chương mới trong DOM
+        // Tái tạo lại toàn bộ blocks của chương mới trong DOM và đồng bộ trạng thái đề xuất đã áp dụng
         rebuildArticleContainer();
+        syncInitialEditedUI();
 
         state.selectedProposalsForBatch.clear();
         state.expandedAccordionIds.clear();
@@ -1840,20 +1900,32 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         localStorage.removeItem(getCacheKey());
         updateFooterStats();
 
-        // Reset green borders from blocks
+        // Preserve green highlight for applied proposals, clear unsaved-edit borders
         state.blocks.forEach((b, idx) => {{
           const blockEl = document.getElementById(`block-${{idx}}`);
+          const appliedPropsInBlock = (b.proposals || []).filter(pr => state.appliedProposals.has(pr.id));
+          const hasApplied = appliedPropsInBlock.length > 0;
+          const hasProps = b.proposals && b.proposals.length > 0;
           if (blockEl) {{
-            blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
-            const hasProps = b.proposals && b.proposals.length > 0;
-            if (hasProps && !state.appliedProposals.has(idx)) {{
+            blockEl.classList.remove('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400', 'border-amber-500/60', 'bg-amber-950/15', 'border-indigo-500/30', 'bg-indigo-950/10', 'border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
+            if (hasApplied) {{
+              blockEl.classList.add('border-emerald-500/80', 'bg-emerald-950/25', 'hover:border-emerald-400');
+            }} else if (hasProps) {{
               blockEl.classList.add('border-indigo-500/30', 'bg-indigo-950/10');
             }} else {{
               blockEl.classList.add('border-transparent', 'hover:border-slate-700/80', 'hover:bg-slate-850/40');
             }}
           }}
           const badgeSpan = document.getElementById(`edited-badge-${{idx}}`);
-          if (badgeSpan) badgeSpan.classList.add('hidden');
+          if (badgeSpan) {{
+            if (hasApplied) {{
+              const idsLabel = appliedPropsInBlock.map(pr => `#${{pr.id}}`).join(', ');
+              badgeSpan.innerHTML = `✨ Đã áp dụng đề xuất ${{idsLabel}}`;
+              badgeSpan.classList.remove('hidden');
+            }} else {{
+              badgeSpan.classList.add('hidden');
+            }}
+          }}
           const revertBtn = document.getElementById(`btn-revert-${{idx}}`);
           if (revertBtn) revertBtn.classList.add('hidden');
         }});
@@ -1932,10 +2004,13 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         state.blocks = contentData.blocks;
         state.severityFilter = 'all';
         state.selectedProposalsForBatch.clear();
+        state.appliedProposals = new Set(PROPOSALS.filter(p => p.is_applied).map(p => p.id));
+        state.preProposalTexts = {{}};
         state.editedIndices.clear();
         localStorage.removeItem(getCacheKey());
 
         renderAllBlocksInDOM();
+        syncInitialEditedUI();
         updateDrawerTabsUI();
         updateFooterStats();
 
@@ -2485,14 +2560,129 @@ def match_proposals_to_blocks(blocks, proposals):
         p_copy["line_approx"] = line_approx
         p_copy["line"] = line_approx
 
+        is_applied = False
         if matched_idx is not None:
-            blocks[matched_idx]["proposals"].append(p_copy)
+            b = blocks[matched_idx]
+            b_text = b["text"].strip()
+            b_clean = re.sub(r'^#+\s*', '', b_text).strip() if b["type"] == "heading" else b_text
+            if prop and prop != curr:
+                if prop in b_text or (prop_clean and prop_clean in b_clean):
+                    is_applied = True
+            p_copy["is_applied"] = is_applied
+            b["proposals"].append(p_copy)
             p_copy["block_idx"] = matched_idx
             mapped_proposals.append(p_copy)
         else:
+            p_copy["is_applied"] = False
             mapped_proposals.append(p_copy)
 
     return mapped_proposals
+
+
+def apply_audit_proposals_to_markdown(md_path: Path, audit_json_path: Path, force: bool = False) -> dict:
+    """
+    Áp dụng trực tiếp toàn bộ đề xuất hợp lệ (Phương án A) từ audit.json vào file Markdown.
+    - Idempotent: nếu audit.json đã có dấu vết 'auto_applied_ids' và không bật force -> bỏ qua để không ghi đè công sửa/hoàn tác của người dùng.
+    - Bỏ qua các đề xuất xóa trắng đoạn (proposed_text == "") hoặc không khớp chuỗi an toàn.
+    - Nếu lỗi ghi file -> trả về error và không làm gián đoạn luồng fallback render HTML.
+    """
+    result = {
+        "applied": 0,
+        "skipped": 0,
+        "already_applied": False,
+        "applied_ids": [],
+        "skipped_ids": [],
+        "error": None,
+    }
+    if not md_path.exists() or not audit_json_path.exists():
+        result["error"] = "Thiếu file Markdown hoặc file audit JSON."
+        return result
+
+    try:
+        audit_data = json.loads(audit_json_path.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        result["error"] = f"Không đọc được file audit: {exc}"
+        return result
+
+    proposals = audit_data.get("proposals", [])
+    if not isinstance(proposals, list) or not proposals:
+        return result
+
+    if "auto_applied_ids" in audit_data and not force:
+        result["already_applied"] = True
+        result["applied_ids"] = list(audit_data.get("auto_applied_ids") or [])
+        return result
+
+    try:
+        md_content = md_path.read_text(encoding="utf-8")
+    except Exception as exc:
+        result["error"] = f"Không đọc được file Markdown: {exc}"
+        return result
+
+    blocks = parse_markdown_blocks(md_content)
+    mapped_proposals = match_proposals_to_blocks(blocks, proposals)
+
+    changed = False
+    for p in mapped_proposals:
+        p_id = p.get("id")
+        block_idx = p.get("block_idx")
+        curr = (p.get("current_text") or p.get("original_text") or "").strip()
+        prop = (p.get("proposed_text") or "").strip()
+
+        # Bỏ qua đề xuất xóa trắng đoạn hoặc thiếu dữ liệu khớp
+        if block_idx is None or not curr or not prop or curr == prop:
+            result["skipped"] += 1
+            if p_id is not None:
+                result["skipped_ids"].append(p_id)
+            continue
+
+        block = blocks[block_idx]
+        if block["type"] not in ("paragraph", "heading"):
+            result["skipped"] += 1
+            if p_id is not None:
+                result["skipped_ids"].append(p_id)
+            continue
+
+        is_heading = block["type"] == "heading"
+        raw_text = block["text"]
+        work_text = re.sub(r'^#+\s*', '', raw_text).strip() if is_heading else raw_text
+        curr_cmp = re.sub(r'^#+\s*', '', curr).strip() if is_heading else curr
+        prop_cmp = re.sub(r'^#+\s*', '', prop).strip() if is_heading else prop
+
+        if curr_cmp in work_text:
+            new_text = work_text.replace(curr_cmp, prop_cmp, 1)
+            block["text"] = f"# {new_text}" if is_heading else new_text
+            changed = True
+            result["applied"] += 1
+            if p_id is not None:
+                result["applied_ids"].append(p_id)
+        elif prop_cmp in work_text:
+            # Đã được áp dụng sẵn trong file .md
+            if p_id is not None:
+                result["applied_ids"].append(p_id)
+        else:
+            result["skipped"] += 1
+            if p_id is not None:
+                result["skipped_ids"].append(p_id)
+
+    if changed:
+        normalized_md = "\n\n".join(b["text"].strip() for b in blocks if b["text"].strip()) + "\n"
+        try:
+            md_path.write_text(normalized_md, encoding="utf-8")
+        except Exception as exc:
+            result["error"] = f"Không thể ghi vào {md_path.name} (fallback sang HTML): {exc}"
+            result["applied"] = 0
+            result["applied_ids"] = []
+            return result
+
+    # Lưu dấu vết đã tự động áp dụng vào audit.json để tránh ghi đè lại nếu người dùng hoàn tác sau này
+    try:
+        audit_data["auto_applied_ids"] = result["applied_ids"]
+        audit_json_path.write_text(json.dumps(audit_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    except Exception:
+        pass
+
+    return result
 
 
 SEVERITY_PILL_META = {
@@ -2583,15 +2773,19 @@ def render_html_page(chapter_num, md_path: Path, audit_json_path: Path, output_h
 
 
 def main():
-    if len(sys.argv) < 5:
-        print("Sử dụng: python generate_reader_editor.py <chapter> <markdown_file> <audit_json> <output_html> [server_port]")
+    args = [a for a in sys.argv[1:] if a not in ("--apply-audit", "--force-apply-audit")]
+    apply_audit = "--apply-audit" in sys.argv[1:] or "--force-apply-audit" in sys.argv[1:]
+    force_apply = "--force-apply-audit" in sys.argv[1:]
+
+    if len(args) < 4:
+        print("Sử dụng: python generate_reader_editor.py <chapter> <markdown_file> <audit_json> <output_html> [server_port] [--apply-audit]")
         sys.exit(1)
 
-    chapter = sys.argv[1]
-    md_file = Path(sys.argv[2]).resolve()
-    audit_file = Path(sys.argv[3]).resolve()
-    out_html = Path(sys.argv[4]).resolve()
-    server_port = int(sys.argv[5]) if len(sys.argv) >= 6 else 3006
+    chapter = args[0]
+    md_file = Path(args[1]).resolve()
+    audit_file = Path(args[2]).resolve()
+    out_html = Path(args[3]).resolve()
+    server_port = int(args[4]) if len(args) >= 5 else 3006
 
     if not audit_file.exists():
         fallback_audit = md_file.parent / ".agents" / "resources" / audit_file.name
@@ -2601,6 +2795,15 @@ def main():
     if not md_file.exists():
         print(f"[ERROR] Không tìm thấy file markdown: {md_file}")
         sys.exit(1)
+
+    if apply_audit and audit_file.exists():
+        res = apply_audit_proposals_to_markdown(md_file, audit_file, force=force_apply)
+        if res.get("error"):
+            print(f"⚠️ Tự động áp dụng audit thất bại ({res['error']}). Tiếp tục render HTML theo hành vi mặc định.")
+        elif res.get("already_applied"):
+            print(f"ℹ️ Audit Chương {chapter} đã được áp dụng tự động trước đó ({len(res['applied_ids'])} đề xuất), giữ nguyên file hiện tại.")
+        else:
+            print(f"✅ Đã áp dụng trực tiếp {res['applied']} đề xuất audit vào {md_file.name} (bỏ qua: {res['skipped']}).")
 
     render_html_page(chapter, md_file, audit_file, out_html, server_port=server_port)
 

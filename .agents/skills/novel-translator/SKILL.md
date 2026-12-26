@@ -85,8 +85,8 @@ description: Dịch chương tiếng Nhật của dự án sang tiếng Việt, 
 ## Pha 4. Kiểm toán độc lập và mở Studio
 
 1. Nếu môi trường hỗ trợ kiểm toán độc lập, kiểm tra agent đang chạy cho chương trước khi mở một lượt mới. Gọi `novel-editor` với `Model` theo bảng phân tầng ở đầu file; giao vai trò [novel-editor](../../agents/novel-editor.md), skill [novel-style-audit](../novel-style-audit/SKILL.md), đầu vào `[số].aligned.json` và đầu ra `[số].audit.json` trong `.agents/resources/`. BTV chỉ nhận dữ liệu chương từ file căn chỉnh (không nhắc `_jp.txt` hay `[số].md`) và dùng `--peek` khi cần xác minh lệch đoạn.
-2. Khi nhận audit, chạy lại `aligner.py --check` và `linter.py --audit`. Audit mới phải ghi `aligned_sha256` của đúng file đầu vào. Dùng lại audit khi mã băm khớp và nội dung căn chỉnh vẫn khớp hai file hiện tại. Giữ nguyên bản dịch đã giao kiểm toán; người dùng quyết định có áp dụng đề xuất hay không.
-3. Nếu BTV không khả dụng, bàn giao bản dịch đã tự đối chiếu và ghi rõ chưa có kiểm toán độc lập. Nếu audit sẵn sàng, dùng [novel-studio](../novel-studio/SKILL.md) để mở bản hiện tại. Nếu Studio không chạy được, bàn giao liên kết đến Markdown và audit hợp lệ (nếu có).
+2. Khi nhận audit, chạy lại `aligner.py --check` và `linter.py --audit` trên bản nháp gốc trước khi áp dụng đề xuất. Audit mới phải ghi `aligned_sha256` của đúng file đầu vào. Dùng lại audit khi mã băm khớp và nội dung căn chỉnh vẫn khớp hai file hiện tại. Main Agent không tự sửa tay từng câu theo audit (tránh tốn token và lệch quy trình).
+3. Nếu BTV không khả dụng, bàn giao bản dịch đã tự đối chiếu và ghi rõ chưa có kiểm toán độc lập. Nếu audit sẵn sàng, dùng [novel-studio](../novel-studio/SKILL.md) kèm `--apply-audit` (hoặc `POST /api/apply-audit`) để script áp dụng trực tiếp các đề xuất hợp lệ vào `[số].md` rồi mở Studio (người dùng xem sẵn trạng thái đã áp dụng và có thể bấm hoàn tác từng đề xuất nếu cần; nếu script không ghi được file thì fallback render HTML như mặc định). Nếu Studio không chạy được, bàn giao liên kết đến Markdown và audit hợp lệ (nếu có).
 
 ## Pha 5. Ghi nhận thực thể và bàn giao
 

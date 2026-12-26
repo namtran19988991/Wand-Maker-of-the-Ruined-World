@@ -433,6 +433,75 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
 
+        elif parsed_path == '/api/apply-audit':
+            content_length = int(self.headers.get('Content-Length', 0))
+            post_data = self.rfile.read(content_length) if content_length > 0 else b'{}'
+            try:
+                payload = json.loads(post_data.decode('utf-8')) if post_data.strip() else {}
+                target_ch = str(payload.get('chapter') or self.chapter_num)
+                force = bool(payload.get('force', False))
+                target_md = WORKSPACE_ROOT / f"{target_ch}.md"
+                if not target_md.exists():
+                    for ch_info in scan_project_chapters(WORKSPACE_ROOT):
+                        if str(ch_info["chapter"]) == target_ch:
+                            target_md = WORKSPACE_ROOT / ch_info["filename"]
+                            break
+
+                audit_file = get_audit_file(WORKSPACE_ROOT, target_ch)
+                SCRIPTS_DIR = Path(__file__).resolve().parent
+                if str(SCRIPTS_DIR) not in sys.path:
+                    sys.path.insert(0, str(SCRIPTS_DIR))
+                from generate_reader_editor import apply_audit_proposals_to_markdown, render_html_page
+
+                apply_res = apply_audit_proposals_to_markdown(target_md, audit_file, force=force)
+
+                if self.html_file_path and target_md.exists():
+                    try:
+                        render_html_page(target_ch, target_md, audit_file, self.html_file_path, server_port=self.server.server_address[1])
+                    except Exception as e:
+                        sys.stderr.write(f"Lỗi tái tạo HTML sau apply-audit: {e}\n")
+
+                linter_result = {"errors": 0, "output": ""}
+                linter_script = WORKSPACE_ROOT / ".agents" / "skills" / "novel-translator" / "scripts" / "linter.py"
+                if apply_res.get("applied", 0) > 0 and linter_script.exists() and target_md.exists():
+                    try:
+                        res = subprocess.run(
+                            [sys.executable, "-B", str(linter_script), str(target_md)],
+                            capture_output=True,
+                            text=True,
+                            encoding='utf-8',
+                            cwd=str(WORKSPACE_ROOT)
+                        )
+                        linter_result = {
+                            "errors": res.returncode,
+                            "output": (res.stdout + ("\n" + res.stderr if res.stderr else "")).strip()
+                        }
+                    except Exception as e:
+                        linter_result = {"errors": -1, "output": f"Lỗi chạy linter: {e}"}
+
+                response_data = {
+                    "success": apply_res.get("error") is None,
+                    "chapter": target_ch,
+                    "applied": apply_res.get("applied", 0),
+                    "skipped": apply_res.get("skipped", 0),
+                    "already_applied": apply_res.get("already_applied", False),
+                    "applied_ids": apply_res.get("applied_ids", []),
+                    "skipped_ids": apply_res.get("skipped_ids", []),
+                    "error": apply_res.get("error"),
+                    "linter": linter_result,
+                }
+                status_code = 200
+            except Exception as e:
+                response_data = {"success": False, "message": f"Lỗi apply-audit: {str(e)}"}
+                status_code = 500
+
+            body = json.dumps(response_data, ensure_ascii=False).encode('utf-8')
+            self.send_response(status_code)
+            self.send_header('Content-Type', 'application/json; charset=utf-8')
+            self.send_header('Content-Length', str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
         elif parsed_path == '/api/shutdown':
             body = json.dumps({"message": "Server shutting down cleanly..."}).encode('utf-8')
             self.send_response(200)
@@ -452,7 +521,7 @@ class EditorRequestHandler(BaseHTTPRequestHandler):
             self.end_headers()
 
 
-def run_server(chapter=None, port=None, html_path=None):
+def run_server(chapter=None, port=None, html_path=None, apply_audit=False, force_apply=False):
     if port is None:
         port = 3006
 
@@ -474,6 +543,36 @@ def run_server(chapter=None, port=None, html_path=None):
     EditorRequestHandler.chapter_num = chapter
     EditorRequestHandler.html_file_path = html_file
     EditorRequestHandler.md_file_path = md_file
+
+    # Áp dụng trực tiếp đề xuất audit vào file .md nếu được yêu cầu (idempotent; fallback sang HTML nếu không ghi được file)
+    if apply_audit:
+        try:
+            SCRIPTS_DIR = Path(__file__).resolve().parent
+            if str(SCRIPTS_DIR) not in sys.path:
+                sys.path.insert(0, str(SCRIPTS_DIR))
+            from generate_reader_editor import apply_audit_proposals_to_markdown
+            audit_file = get_audit_file(WORKSPACE_ROOT, str(chapter))
+            res = apply_audit_proposals_to_markdown(md_file, audit_file, force=force_apply)
+            if res.get("error"):
+                print(f"⚠️ Tự động áp dụng audit thất bại ({res['error']}). Fallback sang render HTML mặc định.", file=sys.stderr)
+            elif res.get("already_applied"):
+                print(f"ℹ️ Audit Chương {chapter} đã được áp dụng tự động trước đó ({len(res['applied_ids'])} đề xuất).")
+            else:
+                print(f"✅ Đã áp dụng trực tiếp {res['applied']} đề xuất audit vào {md_file.name} (bỏ qua: {res['skipped']}).")
+                if res.get("applied", 0) > 0:
+                    linter_script = WORKSPACE_ROOT / ".agents" / "skills" / "novel-translator" / "scripts" / "linter.py"
+                    if linter_script.exists():
+                        lres = subprocess.run(
+                            [sys.executable, "-B", str(linter_script), str(md_file)],
+                            capture_output=True,
+                            text=True,
+                            encoding='utf-8',
+                            cwd=str(WORKSPACE_ROOT),
+                        )
+                        status_txt = "0 lỗi" if lres.returncode == 0 else f"còn lỗi (exit={lres.returncode})"
+                        print(f"🔎 Hậu kiểm Linter trên {md_file.name}: {status_txt}.")
+        except Exception as exc:
+            print(f"⚠️ Lỗi khi áp dụng tự động audit ({exc}). Fallback sang render HTML mặc định.", file=sys.stderr)
 
     # Trên Windows tắt reuse_address để tránh tình trạng nhiều tiến trình cùng bind vào 1 cổng
     HTTPServer.allow_reuse_address = (sys.platform != 'win32')
@@ -528,11 +627,19 @@ def main():
     parser.add_argument("--html-path", default=None, help="Đường dẫn file HTML giao diện")
     parser.add_argument("--stop", action="store_true", help="Dừng server Studio ở cổng chỉ định (giải phóng cổng)")
     parser.add_argument("--force", action="store_true", help="Cưỡng chế dừng server và giải phóng cổng ngay lập tức")
+    parser.add_argument("--apply-audit", action="store_true", help="Áp dụng trực tiếp tất cả đề xuất audit hợp lệ vào file [số].md trước khi mở Studio (idempotent, 1 lần/chương)")
+    parser.add_argument("--force-apply-audit", action="store_true", help="Ép áp dụng lại đề xuất audit kể cả khi đã có dấu vết auto_applied_ids")
     args = parser.parse_args()
 
     if args.stop:
         return 0 if stop_server(args.port, force=args.force) else 1
-    return run_server(args.chapter, args.port, args.html_path)
+    return run_server(
+        args.chapter,
+        args.port,
+        args.html_path,
+        apply_audit=(args.apply_audit or args.force_apply_audit),
+        force_apply=args.force_apply_audit,
+    )
 
 
 if __name__ == '__main__':

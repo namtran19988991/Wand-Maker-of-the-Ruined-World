@@ -25,12 +25,12 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
   - VI: *“Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
 
 ### 1.2. Sắp Xếp Trật Tự Thông Tin, Chủ Thể và Chiều Nhân–Quả
-- **Dấu hiệu nhận diện:** Câu giải thích/tường thuật dài có động từ nhận định treo tận cuối câu; chuỗi định ngữ lồng ngược chiều thời gian; vế mở đầu khuyết chủ ngữ nối sang chủ ngữ khác; vế nhượng bộ kẹp giữa làm mờ kết quả; hoặc câu đồng nhất/định nghĩa/nhấn mạnh dạng nặng đầu (`[Cụm định ngữ dài nhiều tầng] + は/が/こそが + [Khái niệm ngắn/đã nhắc] + だ`).
-- **Lỗi bám máy:** Treo chủ thể, chồng định ngữ ngược chiều thời gian hoặc đảo ngược nhân–quả; giữ chủ ngữ quá dài trước vị ngữ định nghĩa ngắn (`chính [20+ từ] mới là [khái niệm ngắn]`); **hoặc ngược lại**, đảo động từ nhận định lên đầu ở câu tự sự ngắn, ép đảo chủ ngữ dài đang tạo đà cảm xúc dẫn tới vế chốt, hoặc ép đổi câu bị động đang giữ đúng chủ đề ở đầu câu.
-- **Cách xử lý:** Giữ đúng chiều thời gian, nhân–quả và nêu rõ chủ thể ở vế mở đầu khi chuyển chủ ngữ; ở **câu giải thích dài**, đưa nhận định chính lên sớm và ưu tiên đảo cấu trúc nặng đầu theo mạch **Cũ → Mới / Nặng cuối câu** (`[Khái niệm ngắn/cũ] (chính) là [Cụm định ngữ dài]`); không đảo câu ngắn, câu bị động giữ chủ đề đầu câu hoặc chủ ngữ dài tạo đà cảm xúc khi đọc đã thuận nhịp.
+- **Dấu hiệu nhận diện:** Câu giải thích/tường thuật dài có động từ nhận định treo tận cuối câu; chuỗi định ngữ lồng ngược chiều thời gian; vế mở đầu khuyết chủ ngữ nối sang chủ ngữ khác; câu có từ hai đối tượng trở lên dễ mờ quy chiếu đại từ (`mình`, `hắn`, `nó`) hoặc lược chủ thể ở mệnh đề quan hệ; vế nhượng bộ/tiền đề (`〜のにな`, `〜以上`) dễ đảo chiều logic; hoặc câu đồng nhất/định nghĩa/nhấn mạnh dạng nặng đầu (`[Cụm định ngữ dài nhiều tầng] + は/が/こそが + [Khái niệm ngắn/đã nhắc] + だ`).
+- **Lỗi bám máy:** Treo chủ thể, mơ hồ quy chiếu đại từ hoặc lược chủ ngữ làm đổi người thực hiện hành động, đảo chiều logic nhượng bộ/tiền đề, chồng định ngữ ngược chiều thời gian hoặc đảo ngược nhân–quả; giữ chủ ngữ quá dài trước vị ngữ định nghĩa ngắn (`chính [20+ từ] mới là [khái niệm ngắn]`); **hoặc ngược lại**, đảo động từ nhận định lên đầu ở câu tự sự ngắn, ép đảo chủ ngữ dài đang tạo đà cảm xúc dẫn tới vế chốt, hoặc ép đổi câu bị động đang giữ đúng chủ đề ở đầu câu.
+- **Cách xử lý:** Giữ đúng chiều thời gian, quan hệ nhân–quả/nhượng bộ và nêu rõ chủ thể ở vế mở đầu lẫn mệnh đề quan hệ khi chuyển chủ ngữ hoặc có nhiều đối tượng (tránh để `mình`/`nó` trỏ nhầm); ở **câu giải thích dài**, đưa nhận định chính lên sớm và ưu tiên đảo cấu trúc nặng đầu theo mạch **Cũ → Mới / Nặng cuối câu** (`[Khái niệm ngắn/cũ] (chính) là [Cụm định ngữ dài]`); không đảo câu ngắn, câu bị động giữ chủ đề đầu câu hoặc chủ ngữ dài tạo đà cảm xúc khi đọc đã thuận nhịp.
 - **Ví dụ JP–VI:**
   - JP: `謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。`
-  - VI: *“Vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã được gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.”*
+  - VI: *“Khi tôi vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.”*
   - JP: `人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ。`
   - VI: *“Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy con người biết cử động còn đáng sợ hơn.”*
 
@@ -89,14 +89,14 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
 > **Nguyên tắc cốt lõi:** Đặt từ và khung câu vào ngữ cảnh tiếng Việt hoàn chỉnh để kiểm tra trường nghĩa, chủ thể và kết hợp từ — giữ đủ 100% nghĩa gốc mà không dịch đen từng mảnh từ loại.
 
 ### 3.1. Kiểm Tra Trường Nghĩa, Chủ Thể và Kết Hợp Từ Trong Cả Câu
-- **Dấu hiệu nhận diện:** Từ đa nghĩa, từ vay mượn (`パニック`, `トラブル`), cụm ẩn dụ, từ ghép/cụm cố định hoặc chơi chữ Hán-Nhật, và câu có kết hợp chủ–vị hay danh–động–tính dễ lệch nghĩa khi chuyển ngữ.
-- **Lỗi bám máy:** Bám nghĩa đen từ điển hẹp làm lệch loại thực thể, chủ thể hoặc sắc thái (`"phòng thủ trước cơn hoảng loạn zombie"`, `"bị đẩy lên"` cho hiện tượng địa chất trung tính, `"đến mức thú vị"` cho `面白いぐらい`); gây xung đột kết hợp chủ–vị/danh–tính (`"điểm số khắt khe"`, `"cơ thể thấy dễ chịu"`); hoặc dịch bám mảnh mặt chữ cụm cố định/chơi chữ Nhật (`"kể bằng miệng"`, `"không phải dừng lại"` cho `止めずに済んでいた`).
-- **Cách xử lý:** Đặt từ vào cả câu tiếng Việt để kiểm tra chủ thể (người/vật/sự kiện), khả năng chủ thể thực hiện vị ngữ, sắc thái (`được` vs `bị`) và độ tự nhiên của kết hợp danh–động–tính; chuyển thoát cụm cố định hoặc chơi chữ bất khả dịch sang cách diễn đạt tự nhiên tương đương.
+- **Dấu hiệu nhận diện:** Từ đa nghĩa và từ Hán-Nhật "giả quen" dễ trượt trường nghĩa theo bối cảnh, từ vay mượn (`パニック`, `トラブル`), cụm danh từ ghép nhiều bổ ngữ dễ đảo quan hệ, cụm ẩn dụ/cố định hoặc chơi chữ Hán-Nhật, và câu có kết hợp chủ–vị hay danh–động–tính dễ lệch nghĩa khi chuyển ngữ.
+- **Lỗi bám máy:** Bám nghĩa đen từ điển hoặc từ Hán-Việt "giả quen" làm lệch loại thực thể, độ tuổi hay bối cảnh (`"phòng thủ trước cơn hoảng loạn zombie"`, `"bị đẩy lên"` cho hiện tượng địa chất trung tính, `"vấn đề cá nhân"` cho lỗi sinh học cá thể, `"lão hóa"` cho trẻ nhỏ); gây xung đột kết hợp chủ–vị/danh–tính (`"điểm số khắt khe"`, `"thể chất cao"`); đảo quan hệ bổ nghĩa trong cụm danh từ ghép (`"dấu ấn khống chế ma pháp"` cho dấu ấn khống chế bằng ma pháp); tự ghép từ không thông dụng khi dịch sát hoặc né lặp (`"độc dị"`, `"truyền nối"`); hoặc dịch bám mảnh cụm cố định/chơi chữ Nhật (`"kể bằng miệng"`, `"không phải dừng lại"` cho `止めずに済んでいた`).
+- **Cách xử lý:** Đặt từ vào cả câu tiếng Việt để kiểm tra trường nghĩa theo đúng bối cảnh, chủ thể (người/vật/sự kiện), chiều bổ nghĩa của cụm danh từ ghép, sắc thái (`được` vs `bị`) và độ tự nhiên của kết hợp danh–động–tính; không tự chế từ ghép lạ khi dịch sát hoặc né từ; chuyển thoát cụm cố định hoặc chơi chữ bất khả dịch sang cách diễn đạt tự nhiên tương đương.
 - **Ví dụ JP–VI:**
   - JP: `東京魔法大学は、ゾンビパニックに対し堅牢な守りを敷いていた。`
   - VI: *“Đại Học Ma Pháp Tokyo đã thiết lập một tuyến phòng thủ kiên cố trước cuộc khủng hoảng zombie.”*
-  - JP: `研究資料をめくって中身に目を通したが、先程教授が口頭で話した事以上に面白そうなトピックは見当たらない。`
-  - VI: *“Tôi lật tập tài liệu nghiên cứu xem qua nội dung bên trong, nhưng không thấy chủ đề nào có vẻ thú vị hơn những gì giáo sư đã nói trực tiếp lúc nãy.”*
+  - JP: `玉座の間にいた王の子供たちは眩暈から覚め、生まれた時からずっと自分に宿っていた魔法の支配印が消えた事に困惑する。`
+  - VI: *“Những đứa con của nhà vua trong đại sảnh ngai vàng tỉnh lại sau cơn choáng váng, bối rối nhận ra dấu ấn khống chế bằng ma pháp luôn hiện diện trong người mình từ lúc mới sinh đã biến mất.”*
 
 ### 3.2. Quy Gọn Diễn Đạt Vòng Vo và Danh Từ Hóa Đúng Mực
 - **Dấu hiệu nhận diện:** Văn giải thích chứa động từ rỗng hành chính (`〜が可能になる` → *"thực hiện việc..."*), cụm lặp trùng chức năng (`無差別に...`), hoặc câu giải thích kỹ thuật có 3–4 tầng bổ nghĩa liên tiếp.

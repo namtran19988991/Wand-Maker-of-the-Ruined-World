@@ -61,8 +61,12 @@ Rà soát từng cặp `jp_text` và `vi_text` trong `.aligned.json`. Phủ 100%
 
 ---
 
-## 3. Quy Chuẩn Điền Trường `reason` & `reference`
+## 3. Quy Chuẩn Điền Trường `severity`, `reason` & `reference`
 
+- **`severity` (Bắt buộc cho mọi đề xuất mới — 3 mức chuẩn):**
+  - **`high` (Lỗi nặng — Nghĩa, Quy chiếu & Lỗi cứng):** Dịch sai nghĩa, sót/thêm ý làm lệch nội dung, đảo quan hệ bổ nghĩa, mờ hoặc nhầm chủ thể quy chiếu (ai thực hiện hành động), sai hẳn trường nghĩa/từ ghép tự chế vô nghĩa, lỗi cổ trang/từ cấm cứng còn sót (Trụ cột 3) hoặc sai quy chuẩn niệm chú/thoại gây hiểu nhầm.
+  - **`medium` (Lỗi vừa — Cú pháp, Kết hợp từ & Tầng sắc thái):** Đại ý vẫn hiểu được nhưng có lỗi kết hợp danh–động–tính, cú pháp dịch máy gượng (nặng đầu, vỏ danh từ hành chính, lặp `は -> thì`, treo vế), bôi vẽ/giải nghĩa ngầm (Trụ cột 2), lệch tầng từ vựng/khẩu khí thoại rõ rệt (Trụ cột 4) hoặc nâng cấp Hán-Việt sến/phóng đại (Trụ cột 5).
+  - **`low` (Tinh chỉnh nhẹ — Tối ưu diễn đạt):** Câu đã đúng nghĩa và đọc xuôi, đề xuất chỉ gọt thêm 1–2 từ thừa nhẹ, chọn từ khớp sắc thái hơn hoặc chỉnh dấu ngắt/nhịp câu ở mức hoàn thiện. *(Chốt chặn: không dùng nhãn `low` để lách quy tắc "Không nhuận sắc theo gu cá nhân" — chỉ tạo đề xuất `low` khi vẫn chỉ ra được điểm vướng cụ thể theo 5 Trụ cột.)*
 - Trong **`reason`**, nêu chỗ vướng cụ thể và cách sửa. Ví dụ *“Đưa nhận định ‘chưa rõ’ lên đầu để người đọc nhận ra ngay toàn bộ phần sau là điều chưa được xác định.”*
 - **Quy ước phân loại Trụ cột:**
   - Sửa nghĩa, trường nghĩa/kết hợp từ, cú pháp, câu cụt thiếu quy chiếu hoặc lỗi dịch máy ➔ **Trụ cột 1**.

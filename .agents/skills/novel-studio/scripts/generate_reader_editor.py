@@ -263,6 +263,9 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
 
     <!-- Tab 1: All Proposals (List + Batch Actions) -->
     <div id="drawer-view-all" class="flex-1 flex flex-col overflow-hidden">
+      <!-- Severity Filter Bar (auto-hidden for legacy audits without severity) -->
+      <div id="severity-filter-bar" class="hidden px-3 py-2 bg-slate-900/95 border-b border-slate-800 flex flex-wrap items-center gap-1.5 text-[11px]"></div>
+
       <!-- Sticky Batch Action Bar -->
       <div class="p-3 bg-slate-850 border-b border-slate-800 flex items-center justify-between gap-2 text-xs">
         <label class="flex items-center gap-2 cursor-pointer select-none text-slate-300 hover:text-white font-medium">
@@ -375,6 +378,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       editedIndices: new Set(),
       appliedProposals: new Set(),
       drawerTab: 'all',
+      severityFilter: 'all',
       selectedProposalsForBatch: new Set(),
       expandedAccordionIds: new Set(),
       activeDrawerProposalId: null,
@@ -655,9 +659,82 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       updateLayoutForDrawer(true);
     }}
 
+    function getSeverityMeta(sev) {{
+      if (sev === 'high') {{
+        return {{
+          key: 'high',
+          dot: '🔴',
+          label: '🔴 Nặng',
+          badgeClass: 'bg-rose-500/20 text-rose-300 border-rose-500/40',
+          pillClass: 'bg-rose-500/20 text-rose-300 border-rose-500/40'
+        }};
+      }}
+      if (sev === 'medium') {{
+        return {{
+          key: 'medium',
+          dot: '🟠',
+          label: '🟠 Vừa',
+          badgeClass: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+          pillClass: 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+        }};
+      }}
+      if (sev === 'low') {{
+        return {{
+          key: 'low',
+          dot: '🔵',
+          label: '🔵 Nhẹ',
+          badgeClass: 'bg-sky-500/20 text-sky-300 border-sky-500/40',
+          pillClass: 'bg-sky-500/20 text-sky-300 border-sky-500/40'
+        }};
+      }}
+      return null;
+    }}
+
+    function hasAnySeverity() {{
+      return (PROPOSALS || []).some(p => getSeverityMeta(p.severity) !== null);
+    }}
+
+    function getFilteredProposals() {{
+      const list = PROPOSALS || [];
+      if (state.severityFilter === 'all' || !hasAnySeverity()) return list;
+      return list.filter(p => p.severity === state.severityFilter);
+    }}
+
+    function setSeverityFilter(sev) {{
+      state.severityFilter = sev;
+      renderAllProposalsList();
+    }}
+
+    function renderSeverityFilterBar() {{
+      const bar = document.getElementById('severity-filter-bar');
+      if (!bar) return;
+      if (!hasAnySeverity()) {{
+        bar.classList.add('hidden');
+        bar.innerHTML = '';
+        return;
+      }}
+      bar.classList.remove('hidden');
+      const counts = {{ high: 0, medium: 0, low: 0 }};
+      (PROPOSALS || []).forEach(p => {{
+        if (counts[p.severity] !== undefined) counts[p.severity]++;
+      }});
+      const buttons = [
+        {{ key: 'all', text: `Tất cả (${{(PROPOSALS || []).length}})`, active: 'bg-indigo-600 text-white border-indigo-500', idle: 'bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700' }},
+        {{ key: 'high', text: `🔴 Nặng (${{counts.high}})`, active: 'bg-rose-600 text-white border-rose-500', idle: 'bg-rose-950/30 text-rose-300 border-rose-500/30 hover:bg-rose-950/60' }},
+        {{ key: 'medium', text: `🟠 Vừa (${{counts.medium}})`, active: 'bg-amber-500 text-slate-950 border-amber-400', idle: 'bg-amber-950/30 text-amber-300 border-amber-500/30 hover:bg-amber-950/60' }},
+        {{ key: 'low', text: `🔵 Nhẹ (${{counts.low}})`, active: 'bg-sky-600 text-white border-sky-500', idle: 'bg-sky-950/30 text-sky-300 border-sky-500/30 hover:bg-sky-950/60' }}
+      ];
+      bar.innerHTML = buttons.map(b => {{
+        const cls = state.severityFilter === b.key ? b.active : b.idle;
+        return `<button onclick="setSeverityFilter('${{b.key}}')" class="px-2.5 py-1 rounded-full border font-semibold transition ${{cls}}">${{b.text}}</button>`;
+      }}).join('');
+    }}
+
     function renderAllProposalsList() {{
       const container = document.getElementById('all-proposals-container');
       if (!container) return;
+
+      renderSeverityFilterBar();
 
       if (!PROPOSALS || PROPOSALS.length === 0) {{
         container.innerHTML = `
@@ -671,8 +748,21 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         return;
       }}
 
+      const filtered = getFilteredProposals();
+      if (filtered.length === 0) {{
+        container.innerHTML = `
+          <div class="py-10 text-center text-slate-400 space-y-2">
+            <span class="text-2xl block">🔎</span>
+            <p class="text-sm font-semibold text-slate-300">Không có đề xuất nào ở mức độ nặng đang lọc.</p>
+            <button onclick="setSeverityFilter('all')" class="text-xs text-indigo-400 hover:text-indigo-300 underline">Xem lại tất cả đề xuất</button>
+          </div>
+        `;
+        updateBatchControlsState();
+        return;
+      }}
+
       let html = '';
-      PROPOSALS.forEach(p => {{
+      filtered.forEach(p => {{
         const isApplied = state.appliedProposals.has(p.id);
         const isSelected = state.selectedProposalsForBatch.has(p.id);
         const isExpanded = state.expandedAccordionIds.has(p.id);
@@ -680,6 +770,10 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         const refBadge = isExpr
           ? '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Diễn đạt</span>'
           : '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 Anti-AI</span>';
+        const sevMeta = getSeverityMeta(p.severity);
+        const sevBadge = sevMeta
+          ? `<span class="text-[10px] px-1.5 py-0.5 rounded-full border font-semibold ${{sevMeta.badgeClass}}">${{sevMeta.label}}</span>`
+          : '';
 
         const cardBorderClass = isApplied
           ? 'bg-emerald-950/15 border-emerald-500/40 shadow-sm'
@@ -689,13 +783,14 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
           <div class="p-3.5 rounded-xl border transition ${{cardBorderClass}}" id="prop-card-${{p.id}}">
             <!-- Card Header -->
             <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/80">
-              <label class="flex items-center gap-2 cursor-pointer select-none">
+              <label class="flex flex-wrap items-center gap-1.5 cursor-pointer select-none">
                 <input type="checkbox"
                   class="prop-batch-checkbox w-4 h-4 rounded border-slate-700 bg-slate-900 text-indigo-600 focus:ring-0 cursor-pointer"
                   data-proposal-id="${{p.id}}"
                   ${{isSelected ? 'checked' : ''}}
                   onchange="toggleProposalSelection(${{p.id}}, this.checked)">
                 <span class="font-bold text-xs text-white">Đề xuất #${{p.id}}</span>
+                ${{sevBadge}}
                 ${{refBadge}}
               </label>
               <div class="flex items-center gap-1.5">
@@ -780,10 +875,11 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
     }}
 
     function toggleSelectAllProposals(isChecked) {{
+      const visible = getFilteredProposals();
       if (isChecked) {{
-        PROPOSALS.forEach(p => state.selectedProposalsForBatch.add(p.id));
+        visible.forEach(p => state.selectedProposalsForBatch.add(p.id));
       }} else {{
-        state.selectedProposalsForBatch.clear();
+        visible.forEach(p => state.selectedProposalsForBatch.delete(p.id));
       }}
       document.querySelectorAll('.prop-batch-checkbox').forEach(cb => {{
         cb.checked = isChecked;
@@ -801,8 +897,10 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
     }}
 
     function updateBatchControlsState() {{
-      const total = PROPOSALS.length;
-      const selected = state.selectedProposalsForBatch.size;
+      const visible = getFilteredProposals();
+      const visibleIds = new Set(visible.map(p => p.id));
+      const total = visible.length;
+      const selected = Array.from(state.selectedProposalsForBatch).filter(id => visibleIds.has(id)).length;
 
       const selCountEl = document.getElementById('batch-selected-count');
       if (selCountEl) selCountEl.innerText = selected;
@@ -816,11 +914,12 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         chkAll.indeterminate = (selected > 0 && selected < total);
       }}
 
+      const anySelected = state.selectedProposalsForBatch.size > 0;
       const btnApply = document.getElementById('btn-batch-apply');
-      if (btnApply) btnApply.disabled = (selected === 0);
+      if (btnApply) btnApply.disabled = !anySelected;
 
       const btnRevert = document.getElementById('btn-batch-revert');
-      if (btnRevert) btnRevert.disabled = (selected === 0);
+      if (btnRevert) btnRevert.disabled = !anySelected;
     }}
 
     function batchApplySelected() {{
@@ -965,9 +1064,13 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       if (refEl) refEl.innerText = p.reference;
 
       const isExpr = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
-      let badgeHtml = isExpr
+      const sevMeta = getSeverityMeta(p.severity);
+      let badgeHtml = sevMeta
+        ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border ${{sevMeta.badgeClass}}">${{sevMeta.label}}</span> `
+        : '';
+      badgeHtml += isExpr
         ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✨ Hướng dẫn diễn đạt</span>'
-        : '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 4 Trụ Cột / Anti-AI</span>';
+        : '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30">📜 5 Trụ Cột / Anti-AI</span>';
 
       if (state.appliedProposals.has(proposalId)) {{
         badgeHtml += ' <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">✓ Đang áp dụng</span>';
@@ -1153,12 +1256,14 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       }}
 
       // Restore proposal button styling
+      const sevMeta = getSeverityMeta(p.severity);
       const isHuman = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
-      const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+      const badgeStyle = sevMeta ? sevMeta.pillClass : (isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30");
+      const iconText = sevMeta ? sevMeta.dot : "💡";
       const btnProposal = document.getElementById(`btn-proposal-${{proposalId}}`);
       if (btnProposal) {{
         btnProposal.className = `text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm`;
-        btnProposal.innerHTML = `<span>💡 Đề xuất #${{proposalId}}</span>`;
+        btnProposal.innerHTML = `<span>${{iconText}} Đề xuất #${{proposalId}}</span>`;
       }}
       const btnActionProp = document.getElementById(`btn-action-prop-${{proposalId}}`);
       if (btnActionProp) {{
@@ -1825,10 +1930,13 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         PROPOSALS = contentData.proposals || [];
         state.proposals = PROPOSALS;
         state.blocks = contentData.blocks;
+        state.severityFilter = 'all';
+        state.selectedProposalsForBatch.clear();
         state.editedIndices.clear();
         localStorage.removeItem(getCacheKey());
 
         renderAllBlocksInDOM();
+        updateDrawerTabsUI();
         updateFooterStats();
 
         if (!silent) {{
@@ -1906,15 +2014,17 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         let badgesHtml = '';
         let actionsHtml = '';
         (props || []).forEach(p => {{
-          const isHuman = (p.reference || '').toLowerCase().includes('human-samples');
-          const badgeStyle = isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30";
+          const sevMeta = getSeverityMeta(p.severity);
+          const isHuman = (p.reference || '').toLowerCase().includes('expression-guide') || (p.reference || '').toLowerCase().includes('human-samples');
+          const badgeStyle = sevMeta ? sevMeta.pillClass : (isHuman ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/30");
+          const iconText = sevMeta ? sevMeta.dot : "💡";
           badgesHtml += `
             <button id="btn-proposal-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-full ${{badgeStyle}} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
-              <span>💡 Đề xuất #${{p.id}}</span>
+              <span>${{iconText}} Đề xuất #${{p.id}}</span>
             </button>`;
           actionsHtml += `
             <button id="btn-action-prop-${{p.id}}" onclick="openDrawer(${{p.id}})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
-              💡 Gợi ý #${{p.id}}
+              ${{iconText}} Gợi ý #${{p.id}}
             </button>`;
         }});
         return {{ badgesHtml, actionsHtml }};
@@ -2385,22 +2495,34 @@ def match_proposals_to_blocks(blocks, proposals):
     return mapped_proposals
 
 
+SEVERITY_PILL_META = {
+    "high": ("🔴", "bg-rose-500/20 text-rose-300 border-rose-500/40"),
+    "medium": ("🟠", "bg-amber-500/20 text-amber-300 border-amber-500/40"),
+    "low": ("🔵", "bg-sky-500/20 text-sky-300 border-sky-500/40"),
+}
+
+
 def build_proposal_pills_html(proposals):
     """Tạo HTML cho badge và nút action của các đề xuất gắn vào block."""
     badges = []
     actions = []
     for p in proposals:
         p_id = p.get("id", 1)
+        sev_info = SEVERITY_PILL_META.get(p.get("severity"))
         is_human = any(k in p.get("reference", "").lower() for k in ("expression-guide", "human-samples"))
-        badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
+        if sev_info:
+            icon_text, badge_style = sev_info
+        else:
+            icon_text = "💡"
+            badge_style = "bg-emerald-500/20 text-emerald-300 border-emerald-500/30" if is_human else "bg-indigo-500/20 text-indigo-300 border-indigo-500/30"
         badges.append(f"""
           <button id="btn-proposal-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-full {badge_style} border font-semibold hover:opacity-80 transition flex items-center gap-1 shadow-sm">
-            <span>💡 Đề xuất #{p_id}</span>
+            <span>{icon_text} Đề xuất #{p_id}</span>
           </button>
         """)
         actions.append(f"""
           <button id="btn-action-prop-{p_id}" onclick="openDrawer({p_id})" class="text-xs px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-sm" title="Mở gợi ý của BTV">
-            💡 Gợi ý #{p_id}
+            {icon_text} Gợi ý #{p_id}
           </button>
         """)
     return "".join(badges), "".join(actions)

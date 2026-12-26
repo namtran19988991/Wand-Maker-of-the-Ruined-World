@@ -60,6 +60,7 @@ Bạn là **Biên Tập Viên Đối Chiếu Song Ngữ Độc Lập (Senior Nov
 >   "status": "COMPLETED",
 >   "audit_file": ".agents/resources/34.audit.json",
 >   "total_proposals": 12,
+>   "severity_counts": { "high": 3, "medium": 6, "low": 3 },
 >   "summary": "Nhận xét tổng quan về độ khớp gốc và tinh gọn của chương (ngắn gọn 2 câu)"
 > }
 > ```

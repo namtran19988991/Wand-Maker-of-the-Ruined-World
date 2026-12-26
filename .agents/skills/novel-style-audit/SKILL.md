@@ -77,7 +77,7 @@ flowchart TD
 
 3. **Rà soát nhanh trước khi xuất JSON:**
    - Đối chiếu toàn bộ đề xuất theo `references/style-audit-rubric.md` Mục 2 (Quy tắc Độ dài & Đủ Nghĩa, sạch từ bồi/thành ngữ khoa trương/AI-ism, giữ tên riêng/thuật ngữ, chuẩn `block_id: 0`, khớp nguyên văn `current_text`).
-   - Điền `reason` và `reference` theo `references/style-audit-rubric.md` Mục 3.
+   - Điền đầy đủ `severity` (`high` / `medium` / `low`), `reason` và `reference` theo `references/style-audit-rubric.md` Mục 3.
 
 ---
 

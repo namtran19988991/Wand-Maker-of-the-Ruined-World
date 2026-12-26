@@ -37,7 +37,7 @@ Khởi chạy một subagent `self` mới hoàn toàn (không có lịch sử h�
 |---|---|---|---|
 | **1** | **Giảm công sửa (Nhóm A & C)** | Tỷ lệ đoạn từng phải sửa ở `AI cũ` mà `AI mới` **dùng được ngay hoặc chỉ chỉnh rất nhẹ** *(bỏ qua đổi xưng hô theo ngữ cảnh riêng)*. | **≥ 55–65%** |
 | **2** | **Chống hồi quy (Nhóm B)** | Tỷ lệ đoạn vốn giữ nguyên ở `AI cũ` mà `AI mới` **vẫn gọn, đúng nhịp, không bôi vẽ/sến/lệch tông**. | **≥ 90%** |
-| **3** | **Độ sạch Audit BTV (`90001.audit.json`)** | Phân loại đề xuất của `novel-editor`: tỷ lệ bắt lỗi thật vs. **bắt bẻ máy móc** (hạ tông Hán-Việt thông dụng, ép đảo câu đã thuận). | Bắt bẻ máy móc **≤ 10%** |
+| **3** | **Độ sạch & Phân tầng Audit BTV (`90001.audit.json`)** | Phân loại đề xuất của `novel-editor` theo `severity` (`high` / `medium` / `low`) và đối chiếu tỷ lệ lỗi nặng thật sự vs. **bắt bẻ máy móc** (hạ tông Hán-Việt thông dụng, ép đảo câu đã thuận). | Bắt bẻ máy móc **≤ 10%**; theo dõi riêng xu hướng lỗi `high` |
 | **4** | **Log & độ ổn định Script** | Kiểm tra thứ tự gọi lệnh, xác minh 0 rò rỉ trong transcript, kiểm `preflight.json`, và xem `linter.py --aligned` / `--audit` có bùng cảnh báo giả mới không. | **0 lỗi cứng**, không vỡ ngưỡng Linter |
 
 ### Bước 4: Khoanh vùng nguyên nhân nếu chưa đạt

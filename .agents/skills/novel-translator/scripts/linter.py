@@ -728,6 +728,9 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
         print("❌ [FAILED] Audit cần agent, chapter, summary và danh sách proposals (có thể rỗng).")
         return False
 
+    valid_severities = ("high", "medium", "low")
+    severity_counts = {lvl: 0 for lvl in valid_severities}
+    has_severity_count = 0
     ids = set()
     line_key, current_key = ("line", "original_text") if legacy else ("line_approx", "current_text")
     for index, proposal in enumerate(proposals, start=1):
@@ -741,7 +744,23 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
         ):
             print(f"❌ [FAILED] Đề xuất #{index} thiếu hoặc sai trường theo schema audit.")
             return False
+        if "severity" in proposal:
+            sev = proposal["severity"]
+            if not isinstance(sev, str) or sev not in valid_severities:
+                print(
+                    f"❌ [FAILED] Đề xuất #{proposal['id']} có giá trị severity không hợp lệ: {sev!r} "
+                    f"(chỉ nhận: {', '.join(valid_severities)})."
+                )
+                return False
+            severity_counts[sev] += 1
+            has_severity_count += 1
         ids.add(proposal["id"])
+    if proposals and 0 < has_severity_count < len(proposals):
+        print(
+            f"❌ [FAILED] Trường 'severity' điền không đồng nhất giữa các đề xuất "
+            f"({has_severity_count}/{len(proposals)} đề xuất có severity). Cần điền đủ cho mọi đề xuất."
+        )
+        return False
     errors = []
     warnings = []
 
@@ -828,6 +847,14 @@ def lint_audit_file(audit_path: Path, workspace_root: Path):
     print(f"BÁO CÁO KIỂM ĐỊNH AUDIT LINTER TỰ ĐỘNG: {audit_path.name}")
     al_note = f" | Đối chiếu trần dung lượng: {aligned_path.name}" if aligned_scenes else ""
     print(f"Tổng số đề xuất kiểm tra: {len(proposals)} | Nguồn quy tắc: anti-ai-guide.md ({len(guide_rules)} quy tắc){al_note}")
+    if proposals:
+        if has_severity_count == len(proposals):
+            print(
+                f"Phân tầng độ nặng: high={severity_counts['high']} | "
+                f"medium={severity_counts['medium']} | low={severity_counts['low']}"
+            )
+        else:
+            print("Phân tầng độ nặng: chưa gắn (tương thích định dạng cũ)")
     print("=" * 80)
 
     if errors:
@@ -1413,7 +1440,18 @@ def lint_system_self_check(workspace_root: Path) -> bool:
     ):
         schema_path = agents_dir / rel_schema
         try:
-            json.loads(schema_path.read_text(encoding="utf-8-sig"))
+            schema_obj = json.loads(schema_path.read_text(encoding="utf-8-sig"))
+            if rel_schema.endswith("report-schema.json"):
+                sev_enum = (
+                    schema_obj.get("properties", {})
+                    .get("proposals", {})
+                    .get("items", {})
+                    .get("properties", {})
+                    .get("severity", {})
+                    .get("enum")
+                )
+                if sev_enum != ["high", "medium", "low"]:
+                    errors.append("report-schema.json thiếu hoặc sai enum severity ['high', 'medium', 'low'].")
         except (OSError, ValueError) as exc:
             errors.append(f"Schema JSON lỗi ({rel_schema}): {exc}")
 

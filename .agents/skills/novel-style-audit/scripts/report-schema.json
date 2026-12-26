@@ -53,6 +53,15 @@
             "type": "string",
             "description": "Đoạn thay thế đã kiểm với JP. Chuỗi rỗng khi đề xuất xóa toàn bộ phần thừa."
           },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ],
+            "description": "Mức độ nặng của đề xuất theo style-audit-rubric.md Mục 3: 'high' (lỗi nghĩa, chủ thể/quy chiếu, từ cấm cứng), 'medium' (kết hợp từ, cú pháp dịch máy, bôi vẽ, lệch tầng sắc thái), 'low' (tinh chỉnh gọn/nhịp nhẹ). Bắt buộc cho lượt audit mới, tương thích file cũ."
+          },
           "reason": {
             "type": "string",
             "description": "Lý do cải thiện cụ thể"

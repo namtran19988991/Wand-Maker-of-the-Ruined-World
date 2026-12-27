@@ -1,0 +1,79 @@
+{
+  "chapter": 124,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi, xưng \"tôi\") chuyển nhịp giữa ba chế độ: tự sự đời thường pha hài hước tỉnh táo, hội thoại thân mật pha học thuật với Mamono-kun, và đoạn tường thuật – giải thích mạch lạc về ma pháp ngữ và Địa Cầu ngữ.",
+    "entity_pronouns": [
+      "地球語 → Địa Cầu ngữ (viết hoa Địa Cầu như tên riêng hành tinh; tách bạch với 地球の言語 = các ngôn ngữ của Trái Đất).",
+      "魔法文明人 → người của nền văn minh ma pháp (tương phản trực tiếp với người Trái Đất).",
+      "Trong dẫn chuyện của Oori: nhắc thân mật Mamono-kun là Kappa / anh chàng Kappa (không dùng \"gã\") và Ohinata Kei là Chồn Tuyết / Chồn Tuyết-chan; đối thoại giữ Oori → Mamono-kun (tôi – anh), Mamono-kun → Oori (tôi – cậu / Oori-san)."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ giữa tự sự hài hước của Oori và đoạn giải thích ngôn ngữ học khách quan (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          182,
+          198,
+          292
+        ],
+        "guardrail": "Giữ văn viết chuẩn mực, liền mạch ở phần giải thích cơ chế ma pháp ngữ và Địa Cầu ngữ (L198–298); tiết chế từ lóng mạng và đuôi đệm thừa ở phần tự sự ngôi 1 của Oori mà vẫn giữ nét hài tỉnh táo."
+      },
+      {
+        "focus": "Phân biệt khái niệm ngôn ngữ, ký hiệu phiên âm IPA và ruby ghép liền (expression-guide.md Mục 3.1)",
+        "sample_lines": [
+          106,
+          216,
+          248
+        ],
+        "guardrail": "Bỏ ruby lặp cho Hollow Silver (L106), trình bày chuẩn \"Lam Phù Thủy (Blue Kunasu)\" theo Mục 7 (L216), và giữ đúng IPA \"ɑːr\" kèm âm kéo dài \"aa\"/\"raa\"/\"Vaaraa\" nối mạch giải thích âm học."
+      },
+      {
+        "focus": "Câu ghép dài, chuỗi liệt kê ①–③ tách đoạn và quy chuẩn dấu ngoặc thoại nhiều đoạn / thoại bị cắt ngang (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          18,
+          258,
+          330
+        ],
+        "guardrail": "Sắp xếp rõ chiều nhân–quả ở câu dài mà không xóa nhịp hài; giữ khớp 1:1 số đoạn ở khối ①–③ (L256–268); mở/đóng ngoặc kép chuẩn thoại nhiều đoạn (L48–50, L234–236, L322–328) và đổi ―――― (L330) sang ..."
+      },
+      {
+        "focus": "Quán ngữ đời thường, phép ví von và bẫy từ cấm đầu ra (expression-guide.md Mục 2.3, 3.4)",
+        "sample_lines": [
+          130,
+          140,
+          318
+        ],
+        "guardrail": "Dịch thoát tự nhiên cụm cố định như 素面で (\"khi hoàn toàn tỉnh táo\", tránh từ cấm \"tỉnh bơ\") và ẩn dụ dòng chảy lời nói đúng mức độ gốc; chỉ giữ từ rà theo ngữ cảnh khi câu JP có tín hiệu tương ứng."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 26,
+      "jp_sentence": "もっとも、俺は指輪のカタログを取り寄せるところまでは商売人の術中にハマったものの、カタログを見てからは「自分が作った方が上質だしイメージ通りだし早いし安い」と思い直して購入はやめたのだが。器用さワールドチャンピオンで良かった。",
+      "locked_vietnamese": "Dù vậy, tôi đúng là đã sa vào bẫy của giới kinh doanh tới tận bước đặt gửi danh mục nhẫn, nhưng sau khi xem danh mục, tôi lại đổi ý, nghĩ rằng \"tự mình làm vừa chất lượng hơn, đúng hình dung hơn, lại nhanh và rẻ hơn\", thế là bỏ ý định mua. May mà tôi là nhà vô địch thế giới về độ khéo tay.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách rõ mạch nhượng bộ – đổi ý – kết quả để tránh nặng vế; đọc xuôi đơn ngữ VI rõ chủ thể và giữ đúng nhịp hài cuối câu."
+    },
+    {
+      "jp_start_line": 138,
+      "jp_sentence": "「あ、卒業です。その言葉が素面で出てくる人に講釈できる事なんて何も無いです。むしろ私が教えて欲しいですね」",
+      "locked_vietnamese": "\"À, cậu tốt nghiệp rồi đấy. Với người có thể nói ra những lời đó khi hoàn toàn tỉnh táo thì tôi không còn gì để giảng giải nữa. Ngược lại, chính tôi mới muốn được cậu chỉ bảo thêm.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Chuyển 素面で sang \"khi hoàn toàn tỉnh táo\" giữ đúng nét hài mà tránh từ cấm \"tỉnh bơ\", khớp vai xưng hô tôi – cậu của Mamono-kun."
+    },
+    {
+      "jp_start_line": 230,
+      "jp_sentence": "だからヒヨリが持っている超越者証明書には、魔法語で「青のブルー・魔女クナス」と書かれている。未発見の語彙を無理やり英語の発音を当てはめる事で補っているのだ。",
+      "locked_vietnamese": "Vì vậy, trên giấy chứng nhận người siêu việt mà Hiyori đang giữ ghi bằng ma pháp ngữ là \"Lam Phù Thủy (Blue Kunasu)\". Họ bù đắp từ vựng chưa được phát hiện bằng cách gượng ép gán phát âm tiếng Anh vào.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Áp dụng Mục 7 tách nghĩa và âm đọc ma pháp ngữ \"Lam Phù Thủy (Blue Kunasu)\", viết thường thuật ngữ chung giữa câu và diễn đạt rõ quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 268,
+      "jp_sentence": "例えば「凍れヴァアラー」は発音記号で書くところの「ɑːrアー」の発音を含む。「ラー」の中の「アー」の部分だ。",
+      "locked_vietnamese": "Chẳng hạn, \"Đóng băng đi (Vaara)\" có chứa âm đọc \"ɑːr\" (aa) nếu viết theo ký hiệu phiên âm. Đó chính là phần \"aa\" trong âm \"raa\".",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Giữ nguyên thuật ngữ câu chú trong glossary, bảo toàn ký hiệu IPA \"ɑːr\" kèm phần đọc \"aa\" để nối liền mạch sang giải thích âm kéo dài ở bước ③."
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "chapter": "124",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "124　地球語",
+      "vi_text": "# Chương 124: Địa Cầu ngữ"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "日本の社会イベントは時代の移り変わりと共に変化したものもあれば、変化しなかったものもある。\n\n例えば、国民の祝日が変更された事でゴールデンウィークは消滅した。\n\nバレンタインデーは三色団子を贈るイベントになっている。\n\nそして正月は以前と同じように、依然変わりなく祝われている。",
+      "vi_text": "Cùng với sự đổi thay của thời đại, các sự kiện xã hội ở Nhật Bản có thứ đã biến đổi, cũng có thứ vẫn giữ nguyên.\n\nChẳng hạn, do các ngày lễ quốc gia thay đổi nên Tuần lễ Vàng đã biến mất.\n\nNgày lễ Tình nhân đã trở thành dịp tặng bánh dango ba màu.\n\nRiêng ngày Tết vẫn được đón mừng như trước đây, không hề thay đổi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "正月休みイベントが健在という事はお年玉文化も健在。\n\n正月商戦もまた健在だ。\n\nクリスマスから年始にかけては多くの商売において稼ぎ時で、正月の新聞にもその手の広告がいっぱい挟まっていた。\n\n俺がヒヨリに婚約指輪を贈ろうと思い立ったのは出張前に一晩中ヘラってるヒヨリのメソメソ話につき合わされたからだが、購買意欲を誘う数々の広告の影響が無かったとも言えない。\n\n家族向け、恋人向けと銘打たれた百貨店の広告を見ていると、こういうの贈った方がいいのかな？　という気にもなる。広告の使い手どもは欲しがらせるのが上手いのだ。",
+      "vi_text": "Kỳ nghỉ Tết vẫn còn, đồng nghĩa văn hóa tiền mừng tuổi cũng vẫn còn.\n\nMùa kinh doanh dịp Tết cũng vẫn còn nguyên.\n\nKhoảng thời gian từ Giáng sinh đến đầu năm mới là mùa bội thu của nhiều ngành kinh doanh, nên trong tờ báo dịp Tết cũng kẹp đầy quảng cáo kiểu đó.\n\nTôi nảy ra ý định tặng nhẫn đính hôn cho Hiyori là vì trước chuyến công tác, tôi phải ngồi nghe em ấy sụt sùi tâm sự suốt cả đêm trong trạng thái tinh thần bất ổn, nhưng cũng không thể nói là không chịu ảnh hưởng từ hàng loạt quảng cáo kích thích nhu cầu mua sắm.\n\nNhìn mấy tờ quảng cáo trung tâm thương mại đề rõ dành cho gia đình, dành cho người yêu, tôi cũng thoáng nghĩ hay là nên tặng thứ như thế này nhỉ? Đám cao thủ quảng cáo đúng là rất giỏi khiến người ta muốn sở hữu."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "もっとも、俺は指輪のカタログを取り寄せるところまでは商売人の術中にハマったものの、カタログを見てからは「自分が作った方が上質だしイメージ通りだし早いし安い」と思い直して購入はやめたのだが。器用さワールドチャンピオンで良かった。\n\n俺は婚約指輪の意義を「安心の物的証拠」と解釈している。\n\n恐ろしい事に、世の中には浮気というホラー現象が実在する。\n\nそれを前提として考えるに、婚約指輪をしながら浮気をしたりされたりというのは、ちょっとハードルが高い。いざとなれば指輪を一時的に外して浮気に勤しむ事もできるだろうが、いくらなんでもいざとなり過ぎだ。浮気のハードルは間違いなく上がる。\n\n加えて、婚約指輪を嵌めている人を浮気に誘ったりナンパしたり、というのもハードルが高い。",
+      "vi_text": "Dù vậy, tôi đúng là đã sa vào bẫy của giới kinh doanh tới tận bước đặt gửi danh mục nhẫn, nhưng sau khi xem danh mục, tôi lại đổi ý, nghĩ rằng \"tự mình làm vừa chất lượng hơn, đúng hình dung hơn, lại nhanh và rẻ hơn\", thế là bỏ ý định mua. May mà tôi là nhà vô địch thế giới về độ khéo tay.\n\nTôi hiểu ý nghĩa của nhẫn đính hôn là \"bằng chứng vật chất cho sự yên tâm\".\n\nMột chuyện đáng sợ là trên đời này quả thực tồn tại hiện tượng kinh dị mang tên ngoại tình.\n\nXét trên tiền đề đó, khi đang đeo nhẫn đính hôn, chuyện đi ngoại tình hay bị phản bội đều có rào cản khá cao. Nếu đến lúc cần thì cũng có thể tạm tháo nhẫn ra để miệt mài ngoại tình, nhưng dù sao đi nữa, làm tới mức đó cũng quá đà rồi. Rào cản với chuyện ngoại tình chắc chắn sẽ tăng lên.\n\nThêm vào đó, việc rủ rê ngoại tình hay tán tỉnh người đang đeo nhẫn đính hôn cũng có rào cản cao."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "つまり婚約指輪は浮気抑制効果を持つ。\n\nまた、シンプルに婚約指輪を見ていると安心できる。たぶん。\n\n指輪そのものには値段相応の価値しかないが、けっこうなお値段の指輪を自分のために用意し、贈ってくれた、という事実がまず安心材料になる。\n\n愛は金ではない、しかし、金が愛を測るバロメーターの一つである事は間違いない。\n\n教授との待ち合わせ場所としてウチに顔を出した河童に俺が考える婚約指輪理論をブチ上げると、なんだか微妙な顔で頷いた。",
+      "vi_text": "Tức là nhẫn đính hôn có tác dụng ức chế ngoại tình.\n\nNgoài ra, đơn giản là khi nhìn vào chiếc nhẫn đính hôn, người ta sẽ thấy yên tâm. Có lẽ vậy.\n\nBản thân chiếc nhẫn chỉ có giá trị tương xứng với số tiền bỏ ra, nhưng trước hết, chính việc có người chuẩn bị rồi tặng riêng cho mình một chiếc nhẫn khá đắt tiền đã trở thành cơ sở để yên tâm.\n\nTình yêu không phải là tiền bạc, tuy nhiên tiền bạc chắc chắn là một trong những thước đo của tình yêu.\n\nKhi tôi hào hứng trình bày lý thuyết nhẫn đính hôn của mình cho anh chàng Kappa ghé nhà tôi làm điểm hẹn với Giáo sư nghe, anh ấy gật đầu với vẻ mặt hơi khó tả."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "「大利さんの考えはいつもユニークですねぇ」\n\n「なんか変か？」\n\n「いえ。理詰めのケが強いとは思いますが、考え方そのものは変ではないと思いますよ。\n\nむしろ私に婚約指輪の相談をする方が問題なのでは」\n\n「…………？」",
+      "vi_text": "\"Suy nghĩ của Oori-san lúc nào cũng độc đáo thật nhỉ.\"\n\n\"Có gì lạ à?\"\n\n\"Không. Tôi thấy đúng là hơi nặng tính lý luận một chút, nhưng bản thân cách nghĩ đó không có gì lạ đâu.\n\nĐúng hơn là việc hỏi ý kiến tôi về nhẫn đính hôn mới có vấn đề chứ?\"\n\n\"......?\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "マモノくんが苦言を呈するが、ちょっとよく分からない。\n\n俺の友人の中で婚約を経験している有識者はオコジョと河童だけ。\n\nその中でオコジョへの恋愛や結婚系の質問は禁じられている。\n\nすると、必然的に相談を持ち掛けるのはマモノくんになる。\n\n完璧な理論だ。",
+      "vi_text": "Mamono-kun góp ý thẳng thắn, nhưng tôi vẫn chưa hiểu rõ.\n\nTrong số bạn bè của tôi, những người có kinh nghiệm từng đính hôn chỉ có Chồn Tuyết và Kappa.\n\nTrong hai người đó, mọi câu hỏi liên quan đến yêu đương hay hôn nhân dành cho Chồn Tuyết đều bị cấm.\n\nVì vậy, người để tôi nhờ tư vấn tất yếu sẽ là Mamono-kun.\n\nLý luận hoàn hảo."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "何が問題なのか分からず首を傾げていると、マモノくんは苦笑いした。\n\n「私は婚約を破棄された人間です。つまり、失敗した人間です。私に相談されても失敗談しか聞かせられませんよ」\n\n「失敗すらした事ない人よりは適任だろ。何かに挑んだ経験者の言葉には、成否に関係無くデッカい価値がある。俺はマモノくんの言葉を聞きたい」\n\n「……大利さんの言葉に慰められる魔女様たちの気持ちが少し分かりました。とはいえあまり愉快な話題では無いですし。いえ、大利さんが私と同じ目に遭わないためにも相談に乗るべきか？」\n\nマモノくんは半ば自問自答し、しばらく考えて頷いた。",
+      "vi_text": "Thấy tôi nghiêng đầu không hiểu có vấn đề gì, Mamono-kun cười khổ.\n\n\"Tôi là người từng bị hủy hôn. Tức là người đã thất bại. Cậu có hỏi ý kiến tôi thì tôi cũng chỉ kể được chuyện thất bại thôi.\"\n\n\"Vẫn thích hợp hơn người thậm chí chưa từng thất bại chứ. Lời của người có kinh nghiệm từng thử sức với một chuyện gì đó, bất kể thành bại, đều có giá trị rất lớn. Tôi muốn nghe lời của Mamono-kun.\"\n\n\"...Tôi đã hiểu ra phần nào tâm trạng của các Phù Thủy-sama khi thấy được an ủi trước lời nói của Oori-san rồi. Dù vậy, đây cũng không phải chủ đề vui vẻ gì. Không, vì để Oori-san không rơi vào cảnh giống tôi, có lẽ tôi vẫn nên giúp cậu tư vấn nhỉ?\"\n\nMamono-kun nửa như tự hỏi tự đáp, suy nghĩ một lúc rồi gật đầu."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "「私で良ければ力になりますよ。何を聞きたいんですか？」\n\n「逆に何を聞けばいいのか聞きたい。なんも分からんから」\n\n「あー、まずは多少なりとも自分で考えた方が良いと思いますが」\n\nおお。教授とか蜘蛛の魔女と同じような事言うんだな？\n\nこの件に関してのマモノくんの信用度がそれだけでグッと上がる。これはマモノくんさん。",
+      "vi_text": "\"Nếu cậu không chê thì tôi sẵn lòng giúp. Cậu muốn hỏi điều gì?\"\n\n\"Ngược lại, tôi muốn hỏi mình nên hỏi cái gì. Vì tôi không biết gì cả.\"\n\n\"À, trước hết tôi nghĩ cậu nên tự suy nghĩ ít nhiều đã chứ.\"\n\nỒ. Anh ấy nói điều tương tự Giáo sư với Tri Chu Phù Thủy nhỉ?\n\nChỉ riêng câu đó thôi đã khiến độ tin cậy của Mamono-kun trong chuyện này tăng vọt. Thế này đúng là Mamono-kun-san rồi."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「とりあえず指輪の材質はプラチナで考えてる。純プラチナだと柔らか過ぎるから15%はパラジウムとか混ぜて硬度を確保する」\n\n「オールドスタイルで行くんですね。主流は真空銀ホロウシルバーですけど、わざわざ古式にする理由でも？　値段……ではないですよね」\n\n「魔法的機能は持たせたくない。便利だからとか、魔法的に強いからとかじゃなくて、純粋に婚約指輪だからって理由で嵌めて欲しい。指輪装備させてヒヨリを強くしたいわけじゃなくて、いつでもヒヨリを愛してるって知って欲しいだけなんだからさ」\n\n今まで、ヒヨリへの贈り物は実用的な装備中心だった。デザインにも凝ったとはいえ、俺の商品の広告塔としてヒヨリを強く華麗な魔法装備の数々で飾り立てた。ヒヨリもそういう意図は承知の上だろう。そもそもの俺達の関係の始まりはそこだったし。\n\nだが婚約指輪は違う。余計な機能は全て取り払い、お互いの想いを確認し安心するための縁にして欲しい。",
+      "vi_text": "\"Trước mắt tôi đang tính chọn chất liệu nhẫn là bạch kim. Bạch kim nguyên chất thì mềm quá nên tôi sẽ pha thêm 15% paladi hay gì đó để đảm bảo độ cứng.\"\n\n\"Cậu định đi theo phong cách cổ điển à. Dòng chủ đạo bây giờ là Hollow Silver, nhưng cậu có lý do gì mà cất công chọn kiểu xưa cũ vậy? Giá cả... chắc không phải đâu nhỉ.\"\n\n\"Tôi không muốn gắn tính năng ma pháp vào nó. Không phải vì tiện lợi hay mạnh về mặt ma pháp, tôi muốn Hiyori đeo nó thuần túy chỉ vì đó là nhẫn đính hôn thôi. Tôi đâu định cho Hiyori trang bị nhẫn để mạnh lên, mà chỉ muốn em ấy biết rằng lúc nào tôi cũng yêu em ấy.\"\n\nTừ trước đến nay, những món quà tôi tặng Hiyori chủ yếu là trang bị mang tính thực dụng. Dù có chăm chút thiết kế, tôi vẫn khoác lên người Hiyori hàng loạt trang bị ma pháp mạnh mẽ và lộng lẫy để biến em ấy thành gương mặt quảng cáo cho sản phẩm của mình. Hiyori có lẽ cũng hiểu rõ ý định đó. Ngay từ ban đầu, mối quan hệ của chúng tôi cũng khởi nguồn từ đó mà.\n\nNhưng nhẫn đính hôn thì khác. Tôi muốn loại bỏ hết mọi tính năng thừa thãi, để nó trở thành sợi dây gắn kết giúp cả hai xác nhận tình cảm của nhau và cảm thấy yên tâm."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "指輪があればきっとヒヨリは安心する。\n\n単身赴任に出かける前夜に不安がってメソメソする事もきっと減るだろう。\n\n出張先に俺がいなくても、婚約指輪を見れば俺を、俺の気持ちを思い出せる。\n\nそこに魔法的機能は不純物になる。なんでもかんでも多機能にすれば良いってモンじゃないのである。\n\n俺が自論を述べると、マモノくんは悟ったような顔をした。",
+      "vi_text": "Có chiếc nhẫn này, chắc chắn Hiyori sẽ yên tâm.\n\nChuyện em ấy lo lắng rồi sụt sùi vào đêm trước khi đi công tác xa một mình chắc cũng sẽ giảm bớt.\n\nDù không có tôi ở nơi công tác, chỉ cần nhìn chiếc nhẫn đính hôn là em ấy có thể nhớ đến tôi, nhớ đến tình cảm của tôi.\n\nĐưa tính năng ma pháp vào đó sẽ chỉ trở thành tạp chất. Không phải thứ gì cũng nhồi nhét đa tính năng vào là tốt.\n\nNghe tôi trình bày quan điểm, vẻ mặt của Mamono-kun trông như vừa giác ngộ."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「あ、卒業です。その言葉が素面で出てくる人に講釈できる事なんて何も無いです。むしろ私が教えて欲しいですね」\n\n「早い早い。卒業が早い。もうちょっと留年させてくれよ」\n\nなぜか教師と生徒の立場が逆転しそうになったので、頼み込んで相談を続けさせてもらう。とりあえず俺の考えが変じゃないのは客観的に保証して貰えたが、まだまだ聞きたい事はある。\n\n「あと指輪デザインの相談もしたい。デザインセンスは自信あるんだけどさあ、今回は美術品じゃなくて恋愛関係の極致的な贈り物だから。俺の一番得意な分野と一番苦手な分野がガッチャンコして頭ン中こんがらがってるんだよ」\n\n「なるほど？」",
+      "vi_text": "\"À, cậu tốt nghiệp rồi đấy. Với người có thể nói ra những lời đó khi hoàn toàn tỉnh táo thì tôi không còn gì để giảng giải nữa. Ngược lại, chính tôi mới muốn được cậu chỉ bảo thêm.\"\n\n\"Nhanh quá, nhanh quá. Tốt nghiệp sớm quá rồi. Cho tôi lưu ban thêm chút nữa đi mà.\"\n\nKhông hiểu sao vị thế thầy trò lại suýt bị đảo ngược, nên tôi phải năn nỉ để được tiếp tục nhờ anh ấy tư vấn. Trước mắt tôi đã được đảm bảo khách quan rằng cách nghĩ của mình không có gì kỳ lạ, nhưng tôi vẫn còn nhiều điều muốn hỏi.\n\n\"Ngoài ra tôi cũng muốn bàn về thiết kế nhẫn nữa. Về gu thẩm mỹ thì tôi tự tin đấy, nhưng lần này không phải tác phẩm nghệ thuật mà là món quà đỉnh cao của chuyện tình cảm. Lĩnh vực tôi giỏi nhất với lĩnh vực tôi tệ nhất va sầm vào nhau nên trong đầu tôi rối tung cả lên rồi.\"\n\n\"Ra vậy à?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "マモノくんは魔物学者だが、独学でそれはそれは見事な河童マスクを自作してのけた職人でもある。美術センスは信用できるし、恋愛スキル熟練度も俺の遥か上をいく。良いアドバイスが貰えるだろう。\n\nマモノくんに指輪の図案を見せると、内側に刻む予定の二人の名前について指摘を受けた。\n\n「デザインは良いですね。文字が英語なのは？　お二人とも英語圏出身ではないですよね？」\n\n「英語っつーかローマ字な。漢字で刻むのも考えたけど細かい文字になって読みにくいし、平仮名とかカタカナだと子供っぽいし。ローマ字が定番かなって思っただけ」\n\n「えーと？　昔はローマ字？　が定番だったという話でしょうか？」",
+      "vi_text": "Mamono-kun tuy là nhà ma vật học, nhưng đồng thời cũng là một nghệ nhân đã tự mày mò chế tác ra được chiếc mặt nạ Kappa cực kỳ xuất sắc. Gu thẩm mỹ của anh ấy rất đáng tin cậy, mà độ thuần thục kỹ năng yêu đương cũng bỏ xa tôi. Chắc tôi sẽ nhận được lời khuyên hữu ích.\n\nKhi tôi cho Mamono-kun xem bản vẽ mẫu nhẫn, anh ấy liền góp ý về tên của hai chúng tôi dự định khắc ở mặt trong.\n\n\"Thiết kế đẹp đấy. Còn chuyện chữ khắc là tiếng Anh thì sao? Cả hai người đều không xuất thân từ nước nói tiếng Anh đúng không?\"\n\n\"Không phải tiếng Anh mà là chữ Romaji. Tôi cũng từng nghĩ đến việc khắc bằng chữ Kanji nhưng nét nhỏ quá sẽ khó đọc, còn dùng Hiragana hay Katakana thì trông trẻ con. Tôi chỉ nghĩ chữ Romaji là lựa chọn quen thuộc thôi.\"\n\n\"Ừm? Ý cậu là ngày xưa chữ Romaji... từng là kiểu phổ biến à?\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「そう」\n\n俺が頷くと、マモノくんは首を横に振った。\n\n「今風ではないですね。青の魔女様も今風の表記に慣れているでしょう。オススメしません」\n\n「ほう。名前刻むのがダメなんじゃなくて、どの言語で刻むかの問題？」\n\n「こういう時は魔法語が標準です」",
+      "vi_text": "\"Đúng vậy.\"\n\nThấy tôi gật đầu, Mamono-kun liền lắc đầu.\n\n\"Kiểu đó không hợp thời bây giờ đâu. Lam Phù Thủy-sama chắc cũng quen với cách ghi hiện đại hơn. Tôi không khuyên dùng.\"\n\n\"Ồ. Không phải chuyện khắc tên không ổn, mà là vấn đề khắc bằng ngôn ngữ nào à?\"\n\n\"Những dịp thế này thì ma pháp ngữ là tiêu chuẩn đấy.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "そういやヒヨリも魔法語が国際語になったとかそんな事言ってたような気がする。\n\n公的な場とか公文書とか、そういう場面では魔法語が使われがちとか。\n\nそうか、婚約も公的といえば公的か。\n\n「しかし地球語も最近は増えてきています。これは私が魔物畑だからというのもありますが、魔法語より地球語で刻むのがオススメですね」\n\n「地球……語……？」",
+      "vi_text": "Nhắc mới nhớ, hình như Hiyori cũng từng nói đại khái rằng ma pháp ngữ đã trở thành ngôn ngữ quốc tế.\n\nNghe nói ở những dịp chính thức hay trong công văn, người ta thường hay dùng ma pháp ngữ.\n\nRa thế, đính hôn mà nói là chuyện chính thức thì cũng đúng là chính thức thật.\n\n\"Tuy nhiên, gần đây Địa Cầu ngữ cũng ngày càng phổ biến hơn. Cũng có phần vì tôi hoạt động bên mảng ma vật, nhưng tôi khuyên cậu nên khắc bằng Địa Cầu ngữ hơn là ma pháp ngữ.\"\n\n\"Địa Cầu... ngữ...?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "なんかスゲー言葉がポロンと出てきたぞ。\n\nなに？　今の世の中にはそんな面白くて凄そうなワクワク言語があんの？\n\nお爺ちゃん昔の人だからそういうの分かんないよ。魔法語は分かるけど地球語は初耳。\n\nこういう言語系の話はオコジョ教授の専門だと思ったのだが、地球語に関してはマモノくんも詳しかった。\n\n地球語は、魔物の鳴き声を由来として作られた人工言語だから。マモノくんの推し言語だ。",
+      "vi_text": "Tự dưng lại bật ra một từ nghe hoành tráng thật.\n\nGì thế? Thời buổi này có hẳn thứ ngôn ngữ nghe vừa thú vị vừa lợi hại lại đầy hứng khởi thế à?\n\nÔng già này là người thời xưa nên không biết mấy thứ đó đâu. Ma pháp ngữ thì tôi biết, chứ Địa Cầu ngữ thì lần đầu nghe thấy.\n\nTôi tưởng mấy chuyện ngôn ngữ thế này là chuyên môn của Giáo sư Chồn Tuyết, nhưng riêng về Địa Cầu ngữ thì Mamono-kun cũng rất am hiểu.\n\nBởi Địa Cầu ngữ là ngôn ngữ nhân tạo được tạo nên từ tiếng kêu của ma vật. Đó là ngôn ngữ tâm đắc của Mamono-kun."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "話によると、そもそもの発端は国際公用語としての魔法語の欠陥にあったという。\n\n魔法語を国際公用語とする時の利点は、まず誰もが平等に学べる事。日本語をアメリカに押しつけたり英語を日本に押しつけられたりすれば反感も生まれるが、魔法語にはそれがない。誰もがフラットな立場で学習する事になるから、そういう軋轢はない。\n\n魔法語が魔法の言葉というのも大きい。歴史的・文化的な価値だけでなく、唱えると魔法が使えるという実利がある。覚えるだけで巨大なアドバンテージがある。\n\n一方で欠点も大きい。\n\n地球人は、魔法詠唱を教科書代わりに魔法語を学習している。魔法の詠唱から文法を逆算したり、語彙を抽出したりだ。",
+      "vi_text": "Theo lời anh ấy, khởi nguồn của chuyện này nằm ở những khiếm khuyết của ma pháp ngữ khi làm ngôn ngữ chính thức quốc tế.\n\nƯu điểm khi chọn ma pháp ngữ làm ngôn ngữ chính thức quốc tế trước hết là ai cũng có thể học một cách bình đẳng. Nếu áp đặt tiếng Nhật lên Mỹ hay bị áp đặt tiếng Anh lên Nhật Bản thì sẽ nảy sinh phản cảm, nhưng ma pháp ngữ không gặp chuyện đó. Vì mọi người đều học trên vị thế ngang hàng nên không có những xung đột như vậy.\n\nViệc ma pháp ngữ là ngôn ngữ của ma pháp cũng là một yếu tố lớn. Không chỉ mang giá trị lịch sử và văn hóa, nó còn có lợi ích thực tế là niệm lên sẽ dùng được ma pháp. Chỉ cần học thuộc thôi đã có lợi thế khổng lồ.\n\nMặt khác, nhược điểm của nó cũng rất lớn.\n\nNgười Trái Đất đang học ma pháp ngữ bằng cách lấy các câu niệm chú ma pháp làm sách giáo khoa. Họ suy ngược ngữ pháp và trích xuất từ vựng từ lời niệm chú."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "すると、必然的に語彙が足りない問題にブチ当たる。\n\n例えば魔法語では「青」という言葉が未発見。\n\nだからヒヨリが持っている超越者証明書には、魔法語で「青のブルー・魔女クナス」と書かれている。未発見の語彙を無理やり英語の発音を当てはめる事で補っているのだ。\n\n日本語で考えると、「青の魔女」と書きたいけど無理だから「ブルーの魔女」と書いてる、みたいな。めっちゃ歪だし、分かりにくい。\n\n加えて発音問題も致命的だ。魔法語は書き文字としては無理やり成立させられるが、発音不可音がある以上、会話ができない。会話できるのは超越者や超越者の血を引く一部の魔人だけ。",
+      "vi_text": "Vì thế, họ tất yếu sẽ vấp phải vấn đề thiếu hụt từ vựng.\n\nChẳng hạn, trong ma pháp ngữ, từ chỉ màu \"xanh lam\" vẫn chưa được phát hiện.\n\nVì vậy, trên giấy chứng nhận người siêu việt mà Hiyori đang giữ ghi bằng ma pháp ngữ là \"Lam Phù Thủy (Blue Kunasu)\". Họ bù đắp từ vựng chưa được phát hiện bằng cách gượng ép gán phát âm tiếng Anh vào.\n\nNếu xét theo tiếng Nhật, chuyện này giống như muốn viết \"Lam Phù Thủy\" nhưng không được nên đành viết thành \"Phù thủy Blue\" vậy. Rất khập khiễng mà lại khó hiểu.\n\nThêm vào đó, vấn đề phát âm cũng là điểm chí mạng. Ma pháp ngữ có thể gượng ép sử dụng làm chữ viết, nhưng một khi đã có âm không thể phát âm thì không thể giao tiếp bằng lời. Những người có thể trò chuyện bằng thứ tiếng này chỉ có người siêu việt và một bộ phận ma nhân mang dòng máu người siêu việt."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "不便すぎる。これでよく国際公用語を名乗れるな？\n\n魔法語の利点は大きいが、それ以上に欠点がデカ過ぎる。\n\nだから魔法語は国際公用語として設定されてからウン十年も経つのに、未だに公文書とか格式ある場でしか使われていない。日常生活で使う第一言語として魔法言語が設定されている国は皆無だ。\n\n「もちろん、魔法語は素晴らしい言語です。魔法語が無ければ現在の人類はありません。魔法語を通じて先進魔法文明を理解できますし、グレムリン災害の謎を解く重大な手がかりにもなります。人類史上これほど重要な言語は無かった。\n\nしかし国際言語として相応しいとは言えません。全世界の公用語として使うなら、断然、地球語の方が優れています」",
+      "vi_text": "Bất tiện quá mức. Thế này mà cũng tự xưng là ngôn ngữ chính thức quốc tế được à?\n\nƯu điểm của ma pháp ngữ rất lớn, nhưng nhược điểm của nó còn lớn hơn nhiều.\n\nBởi vậy, dù đã trôi qua mấy chục năm kể từ khi được quy định làm ngôn ngữ chính thức quốc tế, ma pháp ngữ đến nay vẫn chỉ được dùng trong văn bản công vụ hay những dịp trang trọng. Không hề có quốc gia nào chọn ma pháp ngữ làm ngôn ngữ thứ nhất dùng trong đời sống hằng ngày.\n\n\"Tất nhiên, ma pháp ngữ là một ngôn ngữ tuyệt vời. Không có ma pháp ngữ thì sẽ không có nhân loại ngày nay. Nhờ ma pháp ngữ, chúng ta có thể hiểu được nền văn minh ma pháp tiên tiến, đồng thời nó cũng là manh mối trọng đại giúp giải mã bí ẩn của Thảm họa Gremlin. Trong lịch sử nhân loại, chưa từng có ngôn ngữ nào quan trọng đến thế.\n\nThế nhưng không thể nói nó phù hợp làm ngôn ngữ quốc tế. Nếu dùng làm ngôn ngữ chính thức cho toàn thế giới, Địa Cầu ngữ chắc chắn vượt trội hơn hẳn.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "マモノくんは慎重に魔法語の存在意義を擁護しながらも、推しの地球語を熱心に激推しし始めた。\n\n地球語とは、魔物の鳴き声をベースに作られた人工言語である。\n\n魔物の魔法は詠唱魔法とは別物だ。奴らは詠唱をしない。鳴く。鳴き声こそが詠唱なのだ。\n\n詠唱しなくても魔法を使えるが（例えばモクタンやドラゴンは詠唱無しで火を吹ける）、鳴いた方が効果は高い。モクタンもセキタンもミーミー鳴きながら火を吹くし。\n\nこういった魔物の鳴き声は原始的な詠唱であり、魔法語の基礎にもなっている。",
+      "vi_text": "Mamono-kun vừa thận trọng bảo vệ ý nghĩa tồn tại của ma pháp ngữ, vừa bắt đầu nhiệt tình quảng bá cho Địa Cầu ngữ mà anh ấy tâm đắc.\n\nĐịa Cầu ngữ là một ngôn ngữ nhân tạo được xây dựng dựa trên nền tảng tiếng kêu của ma vật.\n\nMa pháp của ma vật khác hẳn với ma pháp niệm chú. Chúng không niệm chú. Chúng kêu. Chính tiếng kêu mới là lời niệm chú.\n\nDù không niệm chú chúng vẫn dùng được ma pháp (chẳng hạn như Mokutan hay rồng đều có thể phun lửa mà không cần niệm chú), nhưng kêu lên sẽ cho hiệu quả cao hơn. Cả Mokutan lẫn Sekitan cũng đều vừa kêu mii mii vừa phun lửa mà.\n\nNhững tiếng kêu như thế của ma vật là dạng niệm chú nguyên thủy, đồng thời cũng là nền tảng của ma pháp ngữ."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "例えば「凍れヴァアラー」は発音記号で書くところの「ɑːrアー」の発音を含む。「ラー」の中の「アー」の部分だ。\n\n凍結や冷気、温度低下に関係する魔物の鳴き声は、100％間違いなくこの「ɑːr」の発音を含む。\n\n「ɑːr」は、魔法的に氷属性の意味を持っているのだ。魔法と音を結び付ける核と言ってもいい。\n\n魔法言語におけるヴァアラーは、恐らく\n\n①ɑːrという音は氷魔法の要だ",
+      "vi_text": "Chẳng hạn, \"Đóng băng đi (Vaara)\" có chứa âm đọc \"ɑːr\" (aa) nếu viết theo ký hiệu phiên âm. Đó chính là phần \"aa\" trong âm \"raa\".\n\nTiếng kêu của các ma vật liên quan đến đóng băng, hàn khí hay hạ nhiệt độ chắc chắn 100% đều chứa âm đọc \"ɑːr\" này.\n\nVề mặt ma pháp, \"ɑːr\" mang ý nghĩa của thuộc tính băng. Có thể nói nó là hạt nhân gắn kết ma pháp với âm thanh.\n\nVới từ \"Vaara\" trong ma pháp ngữ, có lẽ quá trình diễn ra là:\n\n① Âm \"ɑːr\" là yếu tố then chốt của ma pháp băng."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "②ɑːrを凍結関係を意味する発音として言語に組み込もう（核にしよう）\n\n③ヴァアラとアーがくっついてヴァアラーになった\n\nという変遷を起こしている。\n\nこの理屈では説明できない言葉も数多いが、この理屈で説明できる言葉が多すぎる。\n\n決して偶然ではない。",
+      "vi_text": "② Đưa \"ɑːr\" vào ngôn ngữ làm âm biểu thị các khái niệm liên quan đến đóng băng (chọn làm hạt nhân).\n\n③ Ghép \"Vaara\" với \"aa\" để tạo thành \"Vaaraa\".\n\nNó đã trải qua một quá trình biến đổi như thế.\n\nTuy có nhiều từ không thể giải thích bằng quy luật này, nhưng số từ giải thích được bằng nó lại quá nhiều.\n\nTuyệt đối không phải ngẫu nhiên."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "ここで重要なのは、魔法語の核心はあくまでも魔物の鳴き声にあるという事だ。\n\n発音不可音が重要なのではない。\n\n魔法文明人は地球人と違って発音不可音を発音できるから、発音不可音を魔法言語に取り入れた。だから魔法語は地球人向きではない。\n\n一方で、地球人が発音できる摩擦音（安全音）は魔法語に存在せず、恐らく魔法文明人は安全音を発音できない。だから地球の言語は魔法文明人向きではない。\n\nそこで、国際共用語としての魔法語の欠陥にウンザリした有識者が集まって作った人工言語が「地球語」である。",
+      "vi_text": "Điều quan trọng ở đây là cốt lõi của ma pháp ngữ suy cho cùng vẫn nằm ở tiếng kêu của ma vật.\n\nThứ quan trọng không phải là âm không thể phát âm.\n\nKhác với người Trái Đất, người của nền văn minh ma pháp có thể phát ra âm không thể phát âm, nên họ đã đưa âm không thể phát âm vào ma pháp ngữ. Vì vậy ma pháp ngữ không phù hợp với người Trái Đất.\n\nNgược lại, âm xát (âm an toàn) mà người Trái Đất phát âm được lại không tồn tại trong ma pháp ngữ, và có lẽ người của nền văn minh ma pháp cũng không thể phát ra âm an toàn. Vì vậy các ngôn ngữ của Trái Đất không phù hợp với người của nền văn minh ma pháp.\n\nDo đó, những chuyên gia chán ngán với các khiếm khuyết của ma pháp ngữ khi làm ngôn ngữ chung quốc tế đã tập hợp lại và sáng tạo ra ngôn ngữ nhân tạo mang tên \"Địa Cầu ngữ\"."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "魔法言語と同じように魔物の鳴き声を核としつつ、発音不可音を排除。文字も書きやすく視認性が高い物を設定。文法も分かりやすく整理。\n\nつまるところ地球語とは、地球人に馴染むようにゼロから組み立てた、全く新しいオリジナル魔法語だ。\n\nまだまだ言語としては未熟もいいところだが、これからどんどん整備され、発展していく。\n\nマモノくんの熱弁は留まるところを知らず、俺は途中から頭が追いつかなくなり言葉が右耳から左耳へ素通りしていった。\n\nいや面白いよ。めちゃくちゃ面白い話なんだけど、一気に話されると脳が追いつかない。",
+      "vi_text": "Vẫn lấy tiếng kêu của ma vật làm hạt nhân giống ma pháp ngữ, nhưng họ loại bỏ hoàn toàn âm không thể phát âm. Chữ viết cũng được thiết kế sao cho dễ viết và dễ nhận diện. Ngữ pháp cũng được sắp xếp lại cho dễ hiểu.\n\nTóm lại, Địa Cầu ngữ là một thứ ma pháp ngữ nguyên bản hoàn toàn mới, được xây dựng lại từ con số không để phù hợp với người Trái Đất.\n\nXét về mặt ngôn ngữ, nó vẫn còn hết sức non nớt, nhưng từ giờ trở đi sẽ ngày càng được hoàn thiện và phát triển.\n\nBài thuyết giảng say sưa của Mamono-kun không có dấu hiệu dừng lại, khiến đầu óc tôi từ giữa chừng đã không bắt kịp nữa, lời anh ấy trôi tuột từ tai phải sang tai trái.\n\nKhông, thú vị thật đấy. Câu chuyện cực kỳ thú vị, nhưng nói liền một mạch thế này thì não tôi không tiếp thu kịp."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "俺は魔法杖職人だ。魔法言語学者じゃない。いくら噛み砕いて分かりやすく話されても、専門外の話をドバーっと洪水のようにまくし立てられると言葉に溺れる。\n\nたぶんマモノくんと教授は普段このテの話で盛り上がってるんだろうな。\n\nでも俺にも同じように話されると流石についていけない。\n\n俺は挙手してマモノくんの言葉の濁流を止め、強引にザックリ話をまとめた。\n\n「魔法語は過去を発掘する言語。",
+      "vi_text": "Tôi là thợ rèn trượng phép. Không phải nhà ngôn ngữ học ma pháp. Dù anh ấy có diễn giải cặn kẽ, dễ hiểu đến mấy, nhưng bị dội xối xả như nước lũ những chuyện ngoài chuyên môn thế này thì tôi cũng chết đuối giữa mớ câu chữ.\n\nChắc bình thường Mamono-kun với Giáo sư vẫn hay say sưa bàn luận mấy chủ đề kiểu này.\n\nNhưng nói với tôi theo cùng kiểu đó thì quả thật tôi không theo kịp.\n\nTôi giơ tay chặn dòng thác lời nói của Mamono-kun lại, rồi tự ý tóm gọn đại khái câu chuyện.\n\n\"Ma pháp ngữ là ngôn ngữ dùng để khai quật quá khứ."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "地球語は未来に発展していく言語。\n\nそもそも地球向けじゃない古い言語を指輪に使うより、未来ある新言語を刻んだ方が良い。\n\nこういう話？」\n\n「そうですね。ですから――――」\n\n「まあ待てマモノくん。もっと聞いててもいいんだけどさ。さっきから部屋の入口でオコジョがソワソワ待ってる。待ち合わせしてたんだろ？」",
+      "vi_text": "Địa Cầu ngữ là ngôn ngữ sẽ phát triển hướng tới tương lai.\n\nThay vì dùng lên nhẫn một thứ ngôn ngữ cũ vốn không dành cho Trái Đất, khắc một thứ ngôn ngữ mới có tương lai sẽ tốt hơn.\n\nÝ anh là như thế đúng không?\"\n\n\"Đúng vậy. Bởi thế nên...\"\n\n\"Khoan đã, Mamono-kun. Nghe thêm cũng được thôi, nhưng từ nãy đến giờ Chồn Tuyết đang đứng bồn chồn chờ ở cửa phòng rồi. Anh có hẹn với con bé mà, đúng không?\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "「あっ」\n\nマモノくんは柱の影から顔を覗かせているおめかしオコジョちゃんに気付いて「しまった」という顔をした。\n\n俺と教授に交互に謝りまくりながら去って行ったマモノくんを見送り、指輪の図案に書いていたローマ字に横線を引いて消し、「地球語！」と書く。\n\n魔法語も魅力的だが、地球の叡智を結集して現在進行形で作られている地球語も魅力的だ。これからヒヨリと長い長い付き合いをしていく事になるのだから、未来ある地球語を刻んだ方が良いだろう。\n\nやっぱりマモノくんに婚約指輪の相談をして正解だったな。",
+      "vi_text": "\"Á.\"\n\nMamono-kun nhận ra Chồn Tuyết-chan ăn diện xinh xắn đang ló mặt ra từ sau bóng cột, nét mặt như muốn thốt lên \"thôi chết\".\n\nTiễn Mamono-kun vừa đi vừa rối rít xin lỗi luân phiên cả tôi lẫn Giáo sư xong, tôi gạch một đường ngang xóa dòng chữ Romaji viết sẵn trên bản vẽ mẫu nhẫn, rồi ghi vào đó \"Địa Cầu ngữ!\".\n\nMa pháp ngữ cũng hấp dẫn, nhưng Địa Cầu ngữ, thứ ngôn ngữ đang được kiến tạo từng ngày nhờ kết tụ trí tuệ của Trái Đất, cũng hấp dẫn không kém. Từ nay về sau tôi sẽ gắn bó với Hiyori lâu thật là lâu, nên khắc Địa Cầu ngữ mang nhiều triển vọng tương lai có lẽ sẽ tốt hơn.\n\nQuả nhiên hỏi ý kiến Mamono-kun về chiếc nhẫn đính hôn là quyết định đúng đắn."
+    }
+  ]
+}

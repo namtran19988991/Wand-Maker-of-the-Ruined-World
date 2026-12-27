@@ -1,0 +1,210 @@
+{
+  "agent": "novel-editor",
+  "chapter": 124,
+  "aligned_sha256": "c72add16cfd6df9b0c2624a206002d069dfce56bafffb8735d3989cb838dc4a1",
+  "summary": "Bản dịch chương 124 nhìn chung mạch lạc, giữ tốt giọng tự sự điềm đạm pha hài hước của Oori, chuẩn quy ước thoại nhiều đoạn và hậu tố kính ngữ. Tuy nhiên vẫn còn vài lỗi khớp nghĩa quan trọng (mâu thuẫn phiên âm Vaara/Vaaraa trong phần giải thích ngữ âm, dịch sai nghĩa từ mượn 'nguyên bản' cho オリジナル và 'bóng cột' cho 柱の影, lệch vai chủ thể ở 'giúp cậu tư vấn') cùng một số lỗi kết hợp từ, cú pháp bị động/treo chủ thể và nâng cấp từ Hán-Việt cần chỉnh gọn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 21,
+      "current_text": "Dù vậy, tôi đúng là đã sa vào bẫy của giới kinh doanh tới tận bước đặt gửi danh mục nhẫn, nhưng sau khi xem danh mục, tôi lại đổi ý, nghĩ rằng \"tự mình làm vừa chất lượng hơn, đúng hình dung hơn, lại nhanh và rẻ hơn\", thế là bỏ ý định mua. May mà tôi là nhà vô địch thế giới về độ khéo tay.",
+      "proposed_text": "Dù vậy, tôi đúng là đã sa vào bẫy của giới kinh doanh tới tận bước yêu cầu gửi danh mục nhẫn, nhưng sau khi xem danh mục, tôi lại đổi ý, nghĩ rằng \"tự mình làm vừa chất lượng hơn, đúng hình dung hơn, lại nhanh và rẻ hơn\", thế là bỏ ý định mua. May mà tôi là nhà vô địch thế giới về độ khéo tay.",
+      "severity": "medium",
+      "reason": "Cụm \"đặt gửi danh mục nhẫn\" dịch sát động từ ghép `取り寄せる` (yêu cầu gửi về) nên không tự nhiên và dễ hiểu nhầm thành gửi đi; đổi sang \"yêu cầu gửi danh mục nhẫn\" để rõ chiều hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 39,
+      "current_text": "Khi tôi hào hứng trình bày lý thuyết nhẫn đính hôn của mình cho anh chàng Kappa ghé nhà tôi làm điểm hẹn với Giáo sư nghe, anh ấy gật đầu với vẻ mặt hơi khó tả.",
+      "proposed_text": "Anh chàng Kappa hẹn gặp Giáo sư ở nhà tôi nên ghé qua. Nghe tôi hào hứng trình bày lý thuyết nhẫn đính hôn của mình, anh ấy gật đầu với vẻ mặt hơi khó tả.",
+      "severity": "medium",
+      "reason": "Khung \"cho anh chàng Kappa ghé nhà tôi làm điểm hẹn với Giáo sư nghe\" nhồi định ngữ dài vào giữa \"cho... nghe\" và dễ gây hiểu nhầm đối tượng làm điểm hẹn; tách câu theo đúng trình tự sự kiện giúp mạch đọc gọn và rõ chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 53,
+      "current_text": "Trong số bạn bè của tôi, những người có kinh nghiệm từng đính hôn chỉ có Chồn Tuyết và Kappa.",
+      "proposed_text": "Trong số bạn bè của tôi, những người có kinh nghiệm đính hôn chỉ có Chồn Tuyết và Kappa.",
+      "severity": "medium",
+      "reason": "Cụm \"có kinh nghiệm từng đính hôn\" ghép chéo \"có kinh nghiệm\" với phó từ \"từng\" gây lủng củng và lặp nghĩa quá khứ; rút gọn thành \"có kinh nghiệm đính hôn\" vẫn giữ trọn ý `婚約を経験している有識者`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 65,
+      "current_text": "\"Vẫn thích hợp hơn người thậm chí chưa từng thất bại chứ. Lời của người có kinh nghiệm từng thử sức với một chuyện gì đó, bất kể thành bại, đều có giá trị rất lớn. Tôi muốn nghe lời của Mamono-kun.\"",
+      "proposed_text": "\"Vẫn thích hợp hơn người thậm chí chưa từng thất bại chứ. Lời của người từng thử sức với một chuyện gì đó, bất kể thành bại, đều có giá trị rất lớn. Tôi muốn nghe lời của Mamono-kun.\"",
+      "severity": "medium",
+      "reason": "Cụm \"người có kinh nghiệm từng thử sức\" dịch bám danh từ ghép `何かに挑んだ経験者` tạo kết hợp lủng củng \"có kinh nghiệm từng...\"; sửa thành \"người từng thử sức\" gọn tự nhiên, đúng khẩu khí thoại tiếng Việt và đủ nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 67,
+      "current_text": "\"...Tôi đã hiểu ra phần nào tâm trạng của các Phù Thủy-sama khi thấy được an ủi trước lời nói của Oori-san rồi. Dù vậy, đây cũng không phải chủ đề vui vẻ gì. Không, vì để Oori-san không rơi vào cảnh giống tôi, có lẽ tôi vẫn nên giúp cậu tư vấn nhỉ?\"",
+      "proposed_text": "\"...Tôi đã hiểu ra phần nào tâm trạng của các Phù Thủy-sama khi được lời nói của Oori-san an ủi rồi. Dù vậy, đây cũng không phải chủ đề vui vẻ gì. Không, để Oori-san không rơi vào cảnh giống tôi, có lẽ tôi vẫn nên tư vấn cho cậu nhỉ?\"",
+      "severity": "high",
+      "reason": "\"giúp cậu tư vấn\" làm lệch vai chủ thể của `相談に乗る` (nghe như Mamono-kun giúp Oori đi tư vấn cho người khác thay vì tư vấn cho Oori), đồng thời \"thấy được an ủi trước lời nói\" sai kết hợp giới từ và \"vì để\" thừa liên từ; chỉnh thành \"được lời nói của Oori-san an ủi\", \"để...\" và \"tư vấn cho cậu\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 97,
+      "current_text": "Đưa tính năng ma pháp vào đó sẽ chỉ trở thành tạp chất. Không phải thứ gì cũng nhồi nhét đa tính năng vào là tốt.",
+      "proposed_text": "Với chiếc nhẫn đó, tính năng ma pháp sẽ trở thành tạp chất. Không phải làm cho thứ gì cũng đa tính năng là tốt.",
+      "severity": "medium",
+      "reason": "Câu đầu dùng cụm hành động \"Đưa tính năng ma pháp vào đó\" làm chủ ngữ của \"trở thành tạp chất\" gây lệch kết hợp chủ–vị (trong gốc `魔法的機能` mới là chủ ngữ của `不純物になる`); câu sau ghép động từ \"nhồi nhét\" với tính từ \"đa tính năng\" bị sượng. Đưa \"tính năng ma pháp\" về đúng vị trí chủ ngữ và đổi sang \"làm cho thứ gì cũng đa tính năng\" khớp `多機能にすれば`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 99,
+      "current_text": "Nghe tôi trình bày quan điểm, vẻ mặt của Mamono-kun trông như vừa giác ngộ.",
+      "proposed_text": "Nghe tôi trình bày quan điểm, Mamono-kun có vẻ mặt như vừa giác ngộ.",
+      "severity": "medium",
+      "reason": "Vế mở đầu khuyết chủ ngữ \"Nghe tôi trình bày quan điểm\" nối sang chủ ngữ \"vẻ mặt của Mamono-kun\" gây lỗi treo chủ thể (và \"vẻ mặt... trông\" thừa chữ); đưa \"Mamono-kun\" làm chủ ngữ vế chính khớp `マモノくんは悟ったような顔をした`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 125,
+      "current_text": "\"Kiểu đó không hợp thời bây giờ đâu. Lam Phù Thủy-sama chắc cũng quen với cách ghi hiện đại hơn. Tôi không khuyên dùng.\"",
+      "proposed_text": "\"Kiểu đó không hợp thời đâu. Lam Phù Thủy-sama chắc cũng quen với cách ghi hiện đại hơn. Tôi khuyên cậu không nên dùng kiểu đó.\"",
+      "severity": "medium",
+      "reason": "Câu thoại \"Tôi không khuyên dùng.\" dịch sát `オススメしません` thiếu đối tượng nên nghe khô cứng như khuyến cáo sản phẩm, đồng thời \"hợp thời bây giờ\" thừa chữ; chỉnh về khẩu khí trò chuyện tự nhiên hơn nhưng vẫn giữ giọng lịch sự của Mamono-kun.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 9,
+      "line_approx": 143,
+      "current_text": "Gì thế? Thời buổi này có hẳn thứ ngôn ngữ nghe vừa thú vị vừa lợi hại lại đầy hứng khởi thế à?",
+      "proposed_text": "Gì thế? Thời buổi này có hẳn thứ ngôn ngữ nghe vừa thú vị, vừa lợi hại lại khiến người ta háo hức thế à?",
+      "severity": "medium",
+      "reason": "\"ngôn ngữ... đầy hứng khởi\" sai kết hợp chủ thể vì \"hứng khởi\" chỉ trạng thái cảm xúc của con người chứ không phải đặc tính của ngôn ngữ; diễn đạt `ワクワク言語` thành \"khiến người ta háo hức\" tự nhiên và đúng trường nghĩa hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 153,
+      "current_text": "Ưu điểm khi chọn ma pháp ngữ làm ngôn ngữ chính thức quốc tế trước hết là ai cũng có thể học một cách bình đẳng. Nếu áp đặt tiếng Nhật lên Mỹ hay bị áp đặt tiếng Anh lên Nhật Bản thì sẽ nảy sinh phản cảm, nhưng ma pháp ngữ không gặp chuyện đó. Vì mọi người đều học trên vị thế ngang hàng nên không có những xung đột như vậy.",
+      "proposed_text": "Ưu điểm khi chọn ma pháp ngữ làm ngôn ngữ chính thức quốc tế trước hết là ai cũng có thể học một cách bình đẳng. Nếu áp đặt tiếng Nhật lên Mỹ hay áp đặt tiếng Anh lên Nhật Bản thì sẽ nảy sinh phản cảm, nhưng ma pháp ngữ không gặp chuyện đó. Vì mọi người đều học trên vị thế ngang hàng nên không có những xung đột như vậy.",
+      "severity": "medium",
+      "reason": "Vế \"bị áp đặt tiếng Anh lên Nhật Bản\" thiếu chủ ngữ cho thể bị động \"bị\" nhưng lại giữ giới từ chủ động \"lên Nhật Bản\" do bám thể bị động `押しつけられたり` của gốc; chuyển về thể chủ động song hành \"áp đặt tiếng Anh lên Nhật Bản\" cho chuẩn ngữ pháp và mạch lạc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 191,
+      "current_text": "Chẳng hạn, \"Đóng băng đi (Vaara)\" có chứa âm đọc \"ɑːr\" (aa) nếu viết theo ký hiệu phiên âm. Đó chính là phần \"aa\" trong âm \"raa\".",
+      "proposed_text": "Chẳng hạn, \"Đóng băng đi (Vaaraa)\" có chứa âm đọc \"ɑːr\" (aa) nếu viết theo ký hiệu phiên âm. Đó chính là phần \"aa\" trong âm \"raa\".",
+      "severity": "high",
+      "reason": "Bản gốc ghi `「凍れヴァアラー」` có âm kéo dài cuối `ラー` (\"raa\") để phân tích phần \"aa\", và dòng 203 sau đó cũng ghi kết quả ghép là \"Vaaraa\". Để \"(Vaara)\" khiến câu giải thích ngay sau (\"phần 'aa' trong âm 'raa'\") tự mâu thuẫn vì trong \"Vaara\" không có \"raa\"; sửa thành \"(Vaaraa)\" cho khớp gốc và nhất quán ngữ âm.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 12,
+      "line_approx": 193,
+      "current_text": "Tiếng kêu của các ma vật liên quan đến đóng băng, hàn khí hay hạ nhiệt độ chắc chắn 100% đều chứa âm đọc \"ɑːr\" này.",
+      "proposed_text": "Tiếng kêu của các ma vật liên quan đến đóng băng, khí lạnh hay hạ nhiệt độ chắc chắn 100% đều chứa âm đọc \"ɑːr\" này.",
+      "severity": "low",
+      "reason": "Trong ngữ cảnh giải thích ngữ âm – vật lý hiện đại (đi cùng \"đóng băng\", \"hạ nhiệt độ\"), từ \"hàn khí\" cho `冷気` mang sắc thái kiếm hiệp/cổ trang hơi lạc tông; đổi sang \"khí lạnh\" cho đồng nhất tầng từ vựng văn viết hiện đại.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 13,
+      "line_approx": 197,
+      "current_text": "Với từ \"Vaara\" trong ma pháp ngữ, có lẽ quá trình diễn ra là:",
+      "proposed_text": "Với từ \"Vaaraa\" trong ma pháp ngữ, có lẽ quá trình diễn ra là:",
+      "severity": "high",
+      "reason": "Bản gốc ghi `ヴァアラー` (dạng sau khi ghép với `アー` ở mục ③: `ヴァアラとアーがくっついてヴァアラーになった`). Ghi \"Vaara\" ở câu dẫn mâu thuẫn trực tiếp với bước ③ (\"Ghép 'Vaara' với 'aa' để tạo thành 'Vaaraa'\"); sửa thành \"Vaaraa\" cho khớp gốc và thống nhất mạch giải thích.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng"
+    },
+    {
+      "id": 14,
+      "line_approx": 223,
+      "current_text": "Tóm lại, Địa Cầu ngữ là một thứ ma pháp ngữ nguyên bản hoàn toàn mới, được xây dựng lại từ con số không để phù hợp với người Trái Đất.",
+      "proposed_text": "Tóm lại, Địa Cầu ngữ là một thứ ma pháp ngữ tự sáng tạo hoàn toàn mới, được xây dựng từ con số không để phù hợp với người Trái Đất.",
+      "severity": "high",
+      "reason": "Dịch từ vay mượn `オリジナル` thành \"nguyên bản\" sai trường nghĩa tiếng Việt (nghe như bản gốc cổ đại, trái ngược nghĩa \"tự sáng tạo / mới riêng\" của `オリジナル魔法語` trong ngữ cảnh này), đồng thời \"xây dựng lại từ con số không\" thừa chữ \"lại\" so với `ゼロから組み立てた`; sửa thành \"tự sáng tạo\" và \"xây dựng từ con số không\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 231,
+      "current_text": "Tôi là thợ rèn trượng phép. Không phải nhà ngôn ngữ học ma pháp. Dù anh ấy có diễn giải cặn kẽ, dễ hiểu đến mấy, nhưng bị dội xối xả như nước lũ những chuyện ngoài chuyên môn thế này thì tôi cũng chết đuối giữa mớ câu chữ.",
+      "proposed_text": "Tôi là thợ rèn trượng phép. Không phải nhà ngôn ngữ học ma pháp. Dù anh ấy có diễn giải cặn kẽ, dễ hiểu đến mấy, mà tuôn một tràng chuyện ngoài chuyên môn xối xả như nước lũ thế này thì tôi cũng chết đuối giữa mớ câu chữ.",
+      "severity": "medium",
+      "reason": "Chồng cặp liên từ \"Dù..., nhưng...\" và tách rời động từ \"bị dội\" khỏi tân ngữ \"những chuyện ngoài chuyên môn\" bằng cụm trạng ngữ dài khiến câu gượng; bỏ \"nhưng\" và chuyển sang khung chủ động \"mà tuôn một tràng chuyện ngoài chuyên môn xối xả như nước lũ\" nối liền chủ ngữ \"anh ấy\", khớp sắc thái `まくし立てられる`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 16,
+      "line_approx": 235,
+      "current_text": "Nhưng nói với tôi theo cùng kiểu đó thì quả thật tôi không theo kịp.",
+      "proposed_text": "Nhưng cũng nói với tôi như thế thì quả thật tôi không theo kịp.",
+      "severity": "low",
+      "reason": "Cụm \"theo cùng kiểu đó\" dịch sát mặt chữ `同じように` nên hơi gượng trong tiếng Việt; đổi sang \"cũng nói với tôi như thế\" gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 243,
+      "current_text": "Thay vì dùng lên nhẫn một thứ ngôn ngữ cũ vốn không dành cho Trái Đất, khắc một thứ ngôn ngữ mới có tương lai sẽ tốt hơn.",
+      "proposed_text": "Thay vì dùng cho chiếc nhẫn một thứ ngôn ngữ cũ vốn không dành cho Trái Đất, khắc một thứ ngôn ngữ mới có tương lai sẽ tốt hơn.",
+      "severity": "medium",
+      "reason": "\"dùng lên nhẫn\" sai kết hợp động từ–giới từ tiếng Việt (chỉ nói \"khắc lên nhẫn\" hoặc \"dùng cho nhẫn\"); sửa thành \"dùng cho chiếc nhẫn\" khớp `指輪に使う`, đồng thời giữ \"vốn\" vì bản gốc có `そもそも`.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 253,
+      "current_text": "Mamono-kun nhận ra Chồn Tuyết-chan ăn diện xinh xắn đang ló mặt ra từ sau bóng cột, nét mặt như muốn thốt lên \"thôi chết\".",
+      "proposed_text": "Mamono-kun nhận ra Chồn Tuyết-chan ăn diện xinh xắn đang ló mặt ra từ sau cây cột, nét mặt như muốn thốt lên \"thôi chết\".",
+      "severity": "high",
+      "reason": "Dịch đen `柱の影から` thành \"từ sau bóng cột\" sai trường nghĩa vì `影` (dùng như `陰`) ở đây chỉ phần khuất sau cây cột chứ không phải bóng đổ; sửa thành \"từ sau cây cột\" cho đúng hình ảnh thực tế.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 255,
+      "current_text": "Tiễn Mamono-kun vừa đi vừa rối rít xin lỗi luân phiên cả tôi lẫn Giáo sư xong, tôi gạch một đường ngang xóa dòng chữ Romaji viết sẵn trên bản vẽ mẫu nhẫn, rồi ghi vào đó \"Địa Cầu ngữ!\".",
+      "proposed_text": "Mamono-kun vừa rời đi vừa rối rít xin lỗi hết tôi lại đến Giáo sư. Tiễn anh ấy xong, tôi gạch một đường ngang xóa dòng chữ Romaji viết sẵn trên bản vẽ mẫu nhẫn, rồi ghi vào đó \"Địa Cầu ngữ!\".",
+      "severity": "medium",
+      "reason": "Khung \"Tiễn ... xong\" bị kéo giãn bởi chuỗi hành động dài của Mamono-kun và cụm \"xin lỗi luân phiên\" dịch sát `交互に` mang sắc thái hành chính gượng gạo; tách câu theo đúng trình tự sự kiện và đổi thành \"xin lỗi hết tôi lại đến Giáo sư\" tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 20,
+      "line_approx": 257,
+      "current_text": "Ma pháp ngữ cũng hấp dẫn, nhưng Địa Cầu ngữ, thứ ngôn ngữ đang được kiến tạo từng ngày nhờ kết tụ trí tuệ của Trái Đất, cũng hấp dẫn không kém. Từ nay về sau tôi sẽ gắn bó với Hiyori lâu thật là lâu, nên khắc Địa Cầu ngữ mang nhiều triển vọng tương lai có lẽ sẽ tốt hơn.",
+      "proposed_text": "Ma pháp ngữ cũng hấp dẫn, nhưng Địa Cầu ngữ, thứ ngôn ngữ hiện vẫn đang được xây dựng nhờ tập hợp trí tuệ của Trái Đất, cũng hấp dẫn không kém. Từ nay về sau tôi sẽ gắn bó với Hiyori lâu thật là lâu, nên khắc Địa Cầu ngữ có tương lai chắc sẽ tốt hơn.",
+      "severity": "medium",
+      "reason": "Nâng cấp động từ đời thường `作られている` thành Hán-Việt bóng bẩy \"kiến tạo\", dùng \"kết tụ\" hơi cổ trang/lệch trường nghĩa cho `結集` và bồi thêm \"từng ngày\", \"mang nhiều triển vọng\" ngoài chữ gốc `現在進行形で`, `未来ある`; hạ về \"hiện vẫn đang được xây dựng nhờ tập hợp trí tuệ của Trái Đất\" và \"có tương lai\" cho gọn sạch, đúng mức gốc.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

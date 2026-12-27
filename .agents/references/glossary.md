@@ -149,6 +149,7 @@
 | 裏世界 | **Thế giới mặt sau** | Khái niệm không gian | Lớp không gian ẩn mà sinh vật ma pháp Bạch Thú có thể lặn vào qua góc nhọn nhờ Bước Qua Mặt Sau, đối lập với thế giới bề mặt (表世界); chỉ lặn được ở tầng nông, ở lâu có cảm giác sắp chết đuối (Ch 118). |
 | 空き枠 | **Vị trí trống** | Khái niệm | Khái niệm về các vị trí cố định của Người siêu việt: khi một Người siêu việt tử vong và không thể hồi sinh, vị trí đó bị trống và một Người siêu việt mới cùng năng lực sẽ ra đời ở đâu đó trên thế giới để lấp vào (Ch 103, 105, 120). |
 | スキスキ魔法 | **Ma pháp mê hoặc** | Biệt danh ma pháp | Tên gọi trẻ con Makin đặt cho ma pháp khiển rối dùng để tẩy não cư dân đảo Eromanga (Chương 122). |
+| 地球語 | **địa cầu ngữ** | Ngôn ngữ nhân tạo | Ngôn ngữ nhân tạo xây dựng từ tiếng kêu của ma vật, loại bỏ âm không thể phát âm để người Trái Đất dễ sử dụng làm ngôn ngữ chung quốc tế (viết thường giữa câu; Ch 124). |
 
 ---
 

@@ -99,9 +99,9 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt bị gượng hoặc s
   - VI: *“Những đứa con của nhà vua trong đại sảnh ngai vàng tỉnh lại sau cơn choáng váng, bối rối nhận ra dấu ấn khống chế bằng ma pháp luôn hiện diện trong người mình từ lúc mới sinh đã biến mất.”*
 
 ### 3.2. Quy Gọn Diễn Đạt Vòng Vo và Danh Từ Hóa Đúng Mực
-- **Dấu hiệu nhận diện:** Văn giải thích chứa động từ rỗng hành chính (`〜が可能になる` → *"thực hiện việc..."*), cụm lặp trùng chức năng (`無差別に...`), hoặc câu giải thích kỹ thuật có 3–4 tầng bổ nghĩa liên tiếp.
-- **Lỗi bám máy:** Dịch rải vỏ danh từ hành chính rỗng (*"thực hiện việc kiểm soát..."*, *"bị suy giảm một cách không phân biệt"*); **hoặc ngược lại**, né phòng thủ `được`, `một`, `việc` khiến câu giải thích đa tầng bị nén khô, dính chùm động–phân từ bí hơi.
-- **Cách xử lý:** Chỉ bỏ vỏ hành chính rỗng và phần trùng nghĩa dư thừa; giữ nguyên cụm danh từ 1 lớp gọn (*"việc sử dụng..."*, *"sự tồn tại của..."*) và các khớp nối tách tầng tự nhiên (*"được [động từ] dựa trên..."*, *"một [danh từ] hình thành từ việc..."*) khi câu có nhiều tầng bổ nghĩa.
+- **Dấu hiệu nhận diện:** Văn giải thích chứa động từ rỗng hành chính (`〜が可能になる` → *"thực hiện việc..."*), cụm lặp trùng chức năng (`無差別に...`), cấu trúc lặp rào đón kiểu Nhật (`AといえばA`, `Aと言われればA`...), hoặc câu giải thích kỹ thuật có 3–4 tầng bổ nghĩa liên tiếp.
+- **Lỗi bám máy:** Dịch rải vỏ danh từ hành chính rỗng (*"thực hiện việc kiểm soát..."*, *"bị suy giảm một cách không phân biệt"*); bám nguyên mẫu lặp rào đón (*"nói là A thì cũng đúng là A"*) gây lặp từ, vòng vo; **hoặc ngược lại**, né phòng thủ `được`, `một`, `việc` khiến câu giải thích đa tầng bị nén khô, dính chùm động–phân từ bí hơi.
+- **Cách xử lý:** Chỉ bỏ vỏ hành chính rỗng và phần trùng nghĩa dư thừa; chuyển thoát mẫu lặp rào đón kiểu Nhật sang khung thừa nhận trực diện tiếng Việt (*"cũng được coi là..."*, *"xét ra thì cũng..."*), trừ khi lời thoại cố tình lặp để tạo nhịp ngập ngừng hoặc tấu hài; giữ nguyên cụm danh từ 1 lớp gọn (*"việc sử dụng..."*, *"sự tồn tại của..."*) và các khớp nối tách tầng tự nhiên (*"được [động từ] dựa trên..."*, *"một [danh từ] hình thành từ việc..."*) khi câu có nhiều tầng bổ nghĩa.
 - **Ví dụ JP–VI:**
   - JP: `資料によると、この金属で文字を書く事によって疑似的な魔力コントロールが可能になるのだそうだ。`
   - VI: *“Theo tài liệu, nhờ viết chữ bằng kim loại này, người ta có thể mô phỏng việc kiểm soát ma lực.”*

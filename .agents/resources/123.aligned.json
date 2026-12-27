@@ -1,0 +1,352 @@
+{
+  "chapter": "123",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "123　まものフレンズ",
+      "vi_text": "# Chương 123: Mamono Friends"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "ヒヨリは世界最強の魔女だ。\n\n怪獣より強い。そりゃもう強い。\n\nしかし、心までは世界最強ではない。\n\n人並みに傷つくし、不安になるし、落ち込む。",
+      "vi_text": "Hiyori là phù thủy mạnh nhất thế giới.\n\nMạnh hơn cả quái thú. Phải nói là cực kỳ mạnh.\n\nTuy nhiên, trái tim em ấy thì không mạnh nhất thế giới.\n\nEm ấy cũng tổn thương, lo lắng và chán nản như bao người bình thường khác."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "激重トラウマを街ごと抱え込んで、全身ハリネズミの引きこもりになった時期もあった。\n\n俺は二代目入間封印に出かけていったヒヨリを気楽に待っていた。\n\nヒヨリは最強だ。今まで二度もあのエゲつない超速進化怪人・入間をぶっ殺している。事実上の三度目だって勝つに決まってる。\n\nどちらかというと同行する地獄の魔女が巻き添えで死なないかの方が心配だったぐらいだ。\n\nところが当のヒヨリは不安でいっぱいだった。",
+      "vi_text": "Từng có thời kỳ em ấy ôm chấn thương tâm lý nặng nề cùng cả thành phố, dựng gai khắp người như một con nhím mà sống khép kín.\n\nTôi vẫn ung dung chờ Hiyori sau khi em ấy lên đường đi phong ấn Iruma đời thứ hai.\n\nHiyori là người mạnh nhất. Từ trước tới nay em ấy đã hai lần giết chết Iruma, tên quái nhân tiến hóa siêu tốc ghê gớm ấy rồi. Sang lần thứ ba trên thực tế này, em ấy thắng là cái chắc.\n\nĐúng hơn là tôi còn thấy lo Địa Ngục Phù Thủy đi cùng bị vạ lây mà mất mạng.\n\nThế nhưng chính Hiyori lại tràn ngập lo âu."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "一度目の入間には青梅市の住人を皆殺しにされた。\n\n二度目の入間には俺を自らの手で殺さなければならない状況にされた。\n\n三度目は誰が死ぬ？　封印できても、また大切な人が死ぬのでは……\n\n出撃前日、ヒヨリはそんな不安をメソメソメソメソ一晩中俺に聞かせ続けた。\n\n俺は最初の十分だけ真面目に聞いたが、話がループしている事に気付いてからは半分眠りながら相槌を打ち続けた。",
+      "vi_text": "Lần đầu gặp Iruma, em ấy bị hắn tàn sát toàn bộ cư dân thành phố Ome.\n\nLần thứ hai gặp Iruma, em ấy bị hắn dồn vào tình thế phải tự tay giết tôi.\n\nLần thứ ba sẽ là ai chết? Dù có phong ấn được, biết đâu lại có người quan trọng nào đó phải chết...\n\nĐêm trước ngày xuất phát, Hiyori sụt sùi kể lể nỗi lo ấy cho tôi nghe suốt cả đêm.\n\nTôi chỉ nghiêm túc lắng nghe mười phút đầu, nhưng sau khi nhận ra câu chuyện chỉ lặp đi lặp lại, tôi vừa nửa ngủ nửa thức vừa à ừ đáp lời suốt."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "人間なんて死ぬ時は死ぬんだから、心配したって仕方ないと思うんですがね。ちゃんと作戦立てて全力尽くしても誰か死んだら、それはもうドンマイだ。\n\n結局、ヒヨリは出発する間際まで不安そうだったが、最終的にはドラゴンに変身して南へ飛び立っていった。\n\n俺はヒヨリドラゴンが飛び立った直後にさっさと家に引っ込んで、一晩中ヒヨリの不安吐露につき合わされたぶんぐっすり寝た。\n\n相手が入間の代替わり枠なんだから不安になるのも分からんでは無いが、俺は入間の厄介さよりヒヨリの強さの方が上だと知っている。\n\n俺の最強キュアノスを装備した最強魔女に勝てるわけないだろ！！　常識的に考えろよな。",
+      "vi_text": "Tôi thì nghĩ con người đến lúc chết cũng phải chết thôi, có lo lắng cũng không giải quyết được gì. Đã lên kế hoạch đàng hoàng, dốc toàn lực rồi mà vẫn có ai đó chết thì cũng đành chịu vậy.\n\nCuối cùng, dù mang vẻ lo âu cho tới sát lúc lên đường, Hiyori vẫn hóa rồng rồi bay về phương nam.\n\nNgay sau khi rồng Hiyori cất cánh, tôi lập tức quay vào nhà, ngủ một giấc thật sâu bù cho cả đêm phải nghe Hiyori trút nỗi bất an.\n\nĐối thủ là kẻ kế nhiệm vị trí của Iruma nên tôi cũng không phải không hiểu vì sao em ấy lo lắng, nhưng tôi biết rõ sức mạnh của Hiyori còn vượt xa độ phiền phức của Iruma.\n\nLàm sao có chuyện thắng được phù thủy mạnh nhất trang bị cây Kyanos mạnh nhất của tôi chứ!! Nghĩ theo lẽ thường cũng thấy mà."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "そして毎晩なんの不安も無いスヤスヤの快眠で彼女の帰りを待つこと五日。\n\nヒヨリはケロッと帰還魔法で戻って来た。\n\n真昼間の裏庭に空から黄金の光が降り注ぎ、舞い散る光の粒子がヒヨリの姿を形作る。\n\nちょうど新しい目玉の魔女の石像の受け取り中だったマモノくんは、いきなり現れたヒヨリにびっくりして石像に圧し潰されそうになった。\n\n光が収まり出張先から帰還を果たしたヒヨリは、俺に目を留めるとホッと安心した様子で抱きしめてきた。",
+      "vi_text": "Và thế là suốt năm ngày chờ em ấy trở về, đêm nào tôi cũng đánh một giấc ngon lành không chút âu lo.\n\nHiyori dùng ma pháp trở về, xuất hiện lại nhẹ tênh như chưa có chuyện gì.\n\nGiữa trưa, ánh sáng vàng rực từ bầu trời đổ xuống sân sau, những hạt sáng tung bay kết thành hình dáng của Hiyori.\n\nĐúng lúc đó Mamono-kun đang nhận bức tượng đá Mục Ngọc Phù Thủy mới, nên giật bắn mình trước sự xuất hiện đột ngột của Hiyori đến mức suýt bị bức tượng đè bẹp.\n\nKhi ánh sáng dịu xuống, Hiyori vừa hoàn tất chuyến công tác trở về liền nhìn thấy tôi, rồi ôm chầm lấy tôi với vẻ thở phào nhẹ nhõm."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "「ただいま、大利」\n\n「おー。今思ったけど帰還魔法あれば出入国審査無視できるよな。そこんとこどうなってんの？」\n\n「うるさい。おかえりぐらい言ってくれ」\n\n「おかえり」\n\nヒヨリはマモノくんを眼中に入れなかったし、マモノくんはマモノくんで自分に倒れ込んでくる目玉の魔女の石像を支え踏ん張ったまま頑張って気配を消していた。なんかごめんな、マモノくん。",
+      "vi_text": "\"Em về rồi đây, Oori.\"\n\n\"Ừ. Anh mới nghĩ ra, có ma pháp trở về thì bỏ qua được thủ tục xuất nhập cảnh nhỉ. Khoản đó xử lý thế nào vậy?\"\n\n\"Ồn quá đấy. Ít nhất cũng phải nói mừng em về chứ.\"\n\n\"Mừng em về.\"\n\nHiyori hoàn toàn không để Mamono-kun vào mắt, còn về phần Mamono-kun, anh ấy vừa gồng mình chống đỡ bức tượng đá Mục Ngọc Phù Thủy đang đổ ập về phía mình, vừa cố gắng xóa đi sự hiện diện. Tự dưng thấy có lỗi quá, Mamono-kun."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "俺の胸に顔をぐりぐり押しつけていたヒヨリの肩から力が抜けていき、全力で体重を預けてくる。俺がなんとなくヒヨリの腰に手を回しくるくるダンスをすると、ヒヨリは楽しそうに笑った。かわいい。\n\n「このままお前と踊るのも悪く無いが。慧ちゃんも吸ってくる」\n\n「え、今吸われてたのか」\n\n「気にするな」\n\nヒヨリは俺から身を離すとひらひら手を振り、超スピードで風のように走り去った。",
+      "vi_text": "Hiyori dụi mặt vào ngực tôi, rồi hai vai em ấy dần thả lỏng, dồn toàn bộ sức nặng cơ thể sang tôi. Tôi thuận tay vòng qua eo em ấy xoay vài vòng như khiêu vũ, thế là Hiyori bật cười vui vẻ. Đáng yêu thật.\n\n\"Tiếp tục khiêu vũ với anh thế này cũng không tệ. Nhưng em sang hít Kei-chan một chút đã.\"\n\n\"Hả, hóa ra nãy giờ anh đang bị hít đấy à?\"\n\n\"Đừng bận tâm.\"\n\nHiyori rời khỏi tôi, vẫy vẫy tay rồi lao vụt đi như một cơn gió với tốc độ cực nhanh."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "忙しい奴だ。出張帰りのアニマルセラピーというよりは、出張中に異変が起きていないのを早く自分の目で確かめたいのだろう。\n\n実際俺を護れば教授をやられ（荒瀧組事件）、教授を護れば俺をやられ（ゾンビパニック）、酷い目に遭ってるもんな。80年前の動乱期は今よりずっと人の死が身近だった。\n\n「……あっ！　すまんマモノくん今助ける」\n\n「思い出してくれて良かったですよ。いったん石像を起こしてもらえます？　フクロスズメ連れてきてるので、収納を手伝ってもらえると助かります」\n\nマモノくんは苦笑いして言い、俺は謝りながらフクロスズメの腹袋に石像を捻じ込むのを手伝った。すみませんね、検品中の不手際が起きてしまったようで。",
+      "vi_text": "Đúng là người bận rộn. Thay vì tìm liệu pháp thư giãn bằng thú cưng sau chuyến công tác, chắc em ấy chỉ muốn sớm tự mắt xác nhận xem trong lúc mình vắng nhà có chuyện gì bất thường xảy ra không.\n\nThực tế thì bảo vệ tôi lại để Giáo sư gặp nạn (vụ Băng Arataki), bảo vệ Giáo sư lại để tôi gặp nạn (cuộc khủng hoảng zombie), em ấy đã phải trải qua những chuyện tồi tệ như thế mà. Thời kỳ hỗn loạn 80 năm trước, cái chết ở gần con người hơn bây giờ nhiều.\n\n\"...Á! Xin lỗi Mamono-kun, tôi qua giúp đây.\"\n\n\"Nhớ ra tôi là tốt rồi đấy. Cậu dựng bức tượng đá lên trước giúp tôi được không? Tôi có mang theo chim sẻ túi, nếu cậu phụ tôi cất vào nữa thì tốt quá.\"\n\nMamono-kun cười khổ nói, còn tôi thì vừa xin lỗi vừa phụ anh ấy nhét bức tượng đá vào túi bụng của con chim sẻ túi. Thật xin lỗi nhé, có vẻ đã xảy ra sơ suất trong khâu kiểm hàng rồi."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "石像受け取りだけでマモノくんの用事は終わりなのだが、昼飯がまだという話だったので、居間で飯を食っていく事になった。\n\n朝炊いたご飯の余りをお茶漬けにして、たくわんと梅干、出汁巻卵を添えて簡単な昼食をパパッと作って出すと、マモノくんはありがたそうに箸をつけた。\n\n「ありがとうございます。いやぁ、温かいご飯を食べるのは久しぶりですよ。染みる……」\n\n「そんな忙しいのか」\n\n「それもありますが、自炊をあまりしないので。キュウリの浅漬けは常備しているんですけどね」",
+      "vi_text": "Nhận xong tượng đá là hết việc của Mamono-kun, nhưng nghe nói anh ấy chưa ăn trưa nên anh ấy quyết định ở lại ăn cơm trong phòng khách.\n\nTôi tận dụng phần cơm nấu còn thừa từ sáng làm món cơm chan trà, bày thêm củ cải muối vàng, mơ muối và trứng cuộn dashi, làm nhanh một bữa trưa đơn giản bưng ra. Mamono-kun cầm đũa lên ăn với vẻ rất cảm kích.\n\n\"Cảm ơn cậu nhiều. Chà, lâu rồi tôi mới được ăn cơm nóng đấy. Thấm thật...\"\n\n\"Anh bận đến thế à?\"\n\n\"Cũng có phần là vậy, nhưng do tôi ít khi tự nấu ăn nữa. Dù lúc nào tôi cũng trữ sẵn dưa chuột muối xổi đấy.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "マモノくんはクチバシの中に出汁巻卵を放り込みながら河童っぽい事を言った。\n\n流石寝る時も国会に呼ばれた時も頑なに河童マスクを外そうとしない変人は言う事が違うぜ。\n\nいや、マモノくんは河童だから、マスクを外すとか無いけどね？　マモノくんは河童であり、河童はマモノくんなのだ。そういう体裁になっている。\n\n飯を食いながら話を聞いていると、マモノくんは秩父山中に新設された魔獣牧場で既に乙１類幽霊魔物「スペクター」の群れの飼育に着手しているという。\n\nこの魔物は単体の飼育記録はあるが、群れでの飼育は史上初である。",
+      "vi_text": "Mamono-kun vừa thả miếng trứng cuộn dashi vào trong mỏ vừa nói một câu đậm chất Kappa.\n\nĐúng là người lập dị kiên quyết không chịu tháo mặt nạ Kappa ngay cả khi đi ngủ hay lúc bị triệu tập lên Quốc hội, lời nói ra cũng khác hẳn người thường.\n\nÀ không, Mamono-kun là Kappa nên làm gì có chuyện tháo mặt nạ nhỉ? Mamono-kun là Kappa, mà Kappa chính là Mamono-kun. Bề ngoài mọi người đều thống nhất với nhau như thế.\n\nVừa ăn cơm vừa nghe anh ấy kể, tôi mới biết tại trang trại ma thú mới lập trong vùng núi Chichibu, Mamono-kun đã bắt tay vào việc nuôi cả một đàn ma vật hồn ma hạng Ất 1 có tên \"Specter\".\n\nLoài ma vật này từng có ghi chép nuôi đơn lẻ, nhưng nuôi theo đàn thì đây là lần đầu tiên trong lịch sử."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "スペクターは普通に人間を襲って生気を吸い殺す魔物なのだが、ゲイザーくんと同じく、満腹時は大人しい。\n\n更に大日向教授から魔物の鳴き声言語についてのアドバイスを受け、餌と鳴き声によるコミュニケーションでなんとか制御しているとか。\n\n今のところ、飼育ノウハウ蓄積の過程で出た死者はマモノくん一人しかいない。俺が知らん間にシレッと一度死んで生き返ってやがる。こえーよ。\n\n「スペクターの飼育が安定したら、甲３類幽霊魔物の中からスペクターの生態に近い子を選んで単独飼育予定です。それが終わったら甲３類多頭飼育。繁殖試験。その後にやっと幽霊グレムリン量産という形になりますね。まあ、どこかの時点で幽霊魔物の野生下での繁殖あるいは発生を観察するためにフィールドワークに出る必要がありそうですが」\n\n「ほ～。ちゃんとゴールまでの道筋見えてるんだ」",
+      "vi_text": "Specter là loài ma vật bình thường sẽ tấn công con người rồi hút sinh khí đến chết, nhưng cũng giống Gazer-kun, khi no bụng thì chúng khá hiền lành.\n\nHơn nữa, nghe nói nhờ nhận được lời khuyên từ Giáo sư Ohinata về ngôn ngữ tiếng kêu của ma vật, anh ấy đang xoay xở kiểm soát được chúng bằng thức ăn và giao tiếp qua tiếng kêu.\n\nTính đến hiện tại, người duy nhất thiệt mạng trong quá trình tích lũy kinh nghiệm nuôi dưỡng chỉ có mình Mamono-kun. Trong lúc tôi không hay biết, anh ấy đã thản nhiên chết đi sống lại một lần rồi. Đáng sợ thật.\n\n\"Khi việc nuôi Specter đã ổn định, tôi dự định sẽ chọn ra một bé có đặc tính sinh thái gần với Specter trong số các ma vật hồn ma hạng Giáp 3 để nuôi đơn lẻ. Xong bước đó sẽ chuyển sang nuôi theo đàn hạng Giáp 3. Thử nghiệm sinh sản. Sau đó nữa mới đi tới giai đoạn sản xuất hàng loạt Gremlin hồn ma. À, có lẽ đến một thời điểm nào đó tôi cũng sẽ cần đi thực địa để quan sát quá trình sinh sản hay phát sinh ngoài tự nhiên của ma vật hồn ma.\"\n\n\"Ồ~. Xem ra anh đã nhìn rõ lộ trình tới tận đích rồi nhỉ.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "道筋が見えていてもその道を歩ききれるとは限らない。\n\nしかし、歩むべき道がハッキリ見えているだけでも大したものだ。偉い。食後にせんべいも食べていいぞ。\n\n「マモノくんも頑張ってんだな。死ぬほど」\n\n「いえいえ、多くの方に助けられての事ですから。特に慧さんにはお世話になってばかりです」\n\n「お？　おお」",
+      "vi_text": "Dù nhìn thấy lộ trình cũng không hẳn sẽ đi hết được con đường đó.\n\nTuy nhiên, chỉ riêng việc nhìn rõ con đường cần đi thôi cũng đã rất đáng nể rồi. Đáng khen. Ăn cơm xong tôi cho anh ăn thêm bánh gạo senbei cũng được.\n\n\"Mamono-kun cũng cố gắng thật đấy. Cố đến chết luôn mà.\"\n\n\"Đâu có, tất cả đều nhờ nhiều người giúp đỡ cả. Đặc biệt là tôi luôn nhận được sự hỗ trợ của Kei-san.\"\n\n\"Ồ? Ồ.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "慧さん。\n\n慧さん、ねぇ。\n\n俺がヒヨリを下の名前で呼び始めたのは親友になったのがキッカケ。\n\nマモノくんが教授を下の名前で呼んでいるという事は、二人は親友になっている？\n\nいや、でも。",
+      "vi_text": "Kei-san.\n\nKei-san cơ đấy.\n\nLý do tôi bắt đầu gọi Hiyori bằng tên riêng là vì hai đứa trở thành bạn thân.\n\nViệc Mamono-kun gọi Giáo sư bằng tên riêng có nghĩa là hai người họ đã thành bạn thân rồi à?\n\nKhoan, nhưng mà."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "ヒヨリや教授は「友達の定義は人によって違う」とも言っていたし。\n\n親友ではなく友達という説もあるな。いや、業務上の成り行きで助け合っているだけで、プライベートな面ではそれほど親しくない可能性だってある。\n\nむむむ。分からん。\n\n俺が箸で梅干しから種をほじくり出しながら考えていると、マモノくんは居住まいをただし、咳払いをして言った。\n\n「大利さんは慧さんと親しいんですよね？」",
+      "vi_text": "Hiyori với Giáo sư cũng từng nói \"định nghĩa về bạn bè ở mỗi người mỗi khác\" mà.\n\nCũng có giả thuyết hai người họ chỉ là bạn bè chứ không phải bạn thân. Không, thậm chí còn có khả năng hai người chỉ do hoàn cảnh công việc đưa đẩy mà giúp đỡ nhau, chứ về đời tư thì không thân thiết đến thế.\n\nHừm. Không hiểu được.\n\nTrong lúc tôi vừa dùng đũa khều hạt ra khỏi quả mơ muối vừa suy nghĩ, Mamono-kun chỉnh lại tư thế ngồi, hắng giọng rồi lên tiếng.\n\n\"Oori-san thân với Kei-san đúng không?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「友達だ」\n\n「慧さんの好みは御存知ですか？　アレをあげれば喜ぶとか、コレをすると喜ぶとか」\n\n「好みか。教授はお尻撫でまわすと喜ぶな」\n\n「！！！？？？」\n\nマモノくんは箸を取り落とし絶句したが、すぐに我に返った。",
+      "vi_text": "\"Là bạn bè.\"\n\n\"Cậu có biết sở thích của Kei-san không? Kiểu như tặng thứ này thì vui, hay làm chuyện kia thì thích chẳng hạn.\"\n\n\"Sở thích à. Vuốt ve mông là Giáo sư thích đấy.\"\n\n\"!!!???\"\n\nMamono-kun đánh rơi đôi đũa, cứng họng không nói nên lời, nhưng lập tức hoàn hồn."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「あっ！　オコジョ！　オコジョ形態の時の話ですよね！？」\n\n「それ以外無いだろ」\n\n人間形態の教授の尻を撫でまわしたらドセクハラだし、面白くもない。\n\nオコジョのもこもこ毛皮に包まれたふにふにのお尻を撫でるのが一番楽しい。今頃ヒヨリも教授のもこもこをキメてハッピーになっている事だろう。俺も行けば良かったかな。\n\n俺が教授が喜ぶ撫でまわし方をレクチャーしてやると、マモノくんはなんだか複雑な顔をしながらもちゃんとメモをとった。",
+      "vi_text": "\"À! Chồn tuyết! Ý cậu là lúc ở dạng chồn tuyết đúng không!?\"\n\n\"Ngoài lúc đó ra thì còn lúc nào nữa.\"\n\nVuốt ve mông Giáo sư ở dạng người thì là quấy rối tình dục nghiêm trọng, mà cũng không thú vị chút nào.\n\nVuốt ve cái mông mềm núng nính bọc trong lớp lông xù của chú chồn tuyết mới là thích nhất. Giờ này chắc Hiyori cũng đang nạp đủ liều lông xù từ Giáo sư mà vui vẻ mãn nguyện rồi. Biết thế tôi cũng đi cùng nhỉ.\n\nKhi tôi chỉ dẫn cách vuốt ve khiến Giáo sư thích, Mamono-kun lộ vẻ mặt hơi phức tạp nhưng vẫn ghi chép lại đàng hoàng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「……なるほど。ありがとうございます。参考にします」\n\n「おー。なに？　教授にお礼でもするのか」\n\n「そんなところです」\n\n「友達？　親友？」\n\n「私と慧さんがですか？　あー、友達ですね。今は」",
+      "vi_text": "\"...Ra là vậy. Cảm ơn cậu. Tôi sẽ tham khảo.\"\n\n\"Ừ. Gì thế? Anh định cảm ơn Giáo sư à?\"\n\n\"Đại khái là vậy.\"\n\n\"Bạn bè? Hay bạn thân?\"\n\n\"Tôi với Kei-san ấy à? À, là bạn bè. Hiện tại là thế.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "「ほう。言っとくが、俺は友達の友達は友達じゃない派閥だからな。マモノくんは友達じゃない。舐めるなよ。\n\n友達の友達が友達であるならば、教授の友達はみんな俺の友達になる。顔も知らん奴が友達になるわけだ。その顔も知らん友達の更にそのまた友達も俺の友達って事になる。おかしいだろ？　人類みんな友達って事になりかねん。従ってそういう奇怪な事態を引き起こさないためにも、俺は友達を自分自身で選ぶ」\n\n「聞きしに勝る理論派ですねぇ。こういう件に関しては特に」\n\n俺が隙の無い友達理論を展開すると、マモノくんは笑って食後のお茶をクチバシに流し込んだ。\n\n「では慧さんの友達のマモノくんではなく、ただのマモノくんとして見た時。私は大利さんの友達ですか？」",
+      "vi_text": "\"Ồ. Nói trước nhé, tôi thuộc phe cho rằng bạn của bạn không phải là bạn. Mamono-kun không phải bạn tôi đâu. Đừng có coi thường.\n\nNếu bạn của bạn cũng là bạn, thì toàn bộ bạn của Giáo sư đều trở thành bạn tôi. Tức là cả người tôi chưa từng biết mặt cũng thành bạn tôi. Rồi bạn của người bạn chưa từng biết mặt đó lại tiếp tục thành bạn tôi nữa. Vô lý đúng không? Như vậy thì cả nhân loại đều có nguy cơ trở thành bạn tôi hết. Do đó, để không gây ra tình huống kỳ quái như vậy, tôi sẽ tự mình lựa chọn bạn bè.\"\n\n\"Đúng là người trọng lý thuyết còn hơn cả lời đồn đấy nhỉ. Đặc biệt là trong mấy chuyện kiểu này.\"\n\nThấy tôi trình bày học thuyết bạn bè không chút sơ hở, Mamono-kun bật cười rồi dốc chén trà sau bữa ăn vào trong mỏ.\n\n\"Vậy nếu không nhìn tôi với tư cách Mamono-kun bạn của Kei-san, mà chỉ là một Mamono-kun đơn thuần thôi. Tôi có phải bạn của Oori-san không?\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "「え」\n\n「私はもう友達だと思っていたんですが」\n\n「うーーーーーーーーーーーーーーーーーーーーーん……………………………………………………………………………………………………………………………………………………………………………………………………………………友達だな」\n\n一緒にいてストレス無いし、一緒に河童マスク改良したり、ボードゲームしたり、相談に乗ったり乗ってもらったり、色々していて楽しい。\n\nマモノくんのためならちょっとぐらい自分が損しても親切にしてやろうという気分になれるし、裏切ったり見捨てたりしたら後味悪いなとも思う。",
+      "vi_text": "\"Ơ.\"\n\n\"Tôi vẫn nghĩ chúng ta đã là bạn rồi mà.\"\n\n\"Ừmmmmmmmmmmmmmmmmmm...... là bạn đấy.\"\n\nỞ cạnh anh ấy không bị căng thẳng, lại còn cùng nhau cải tiến mặt nạ Kappa, chơi cờ bàn, tư vấn qua lại cho nhau, làm đủ thứ chuyện rất vui.\n\nVì Mamono-kun thì tôi cũng thấy sẵn lòng giúp đỡ dù bản thân có chịu thiệt một chút, và tôi cũng nghĩ nếu phản bội hay bỏ mặc anh ấy thì trong lòng sẽ rất khó chịu."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "コイツ大丈夫か？　と思う事は数あれど、マモノくんが事故ではなく故意に人に危害を加えるところなんて想像がつかない。\n\n従ってマモノくんは良い奴であり、友達である。うむ。\n\n「生まれて初めて男友達できたわ。よろしくマモノくん」\n\n「あれ、私が初なんですか？　うーん、よければ私の男友達を紹介しますよ」\n\n「クチバシへし折るぞ馬鹿が。友達が多ければ多いほど良いと思っている馬鹿の台詞だそれは」",
+      "vi_text": "Dù có không ít lần tôi tự hỏi anh chàng này có ổn không thế, nhưng tôi không thể nào tưởng tượng được cảnh Mamono-kun cố tình làm hại ai đó chứ không phải do tai nạn.\n\nDo đó, Mamono-kun là người tốt, và là bạn của tôi. Ừm.\n\n\"Lần đầu tiên trong đời tôi có bạn là con trai đấy. Sau này giúp đỡ nhau nhé, Mamono-kun.\"\n\n\"Ủa, tôi là người đầu tiên à? Ừm, nếu cậu thích thì tôi giới thiệu mấy người bạn nam của tôi cho.\"\n\n\"Tôi bẻ gãy mỏ anh bây giờ, đồ ngốc này. Đó là câu nói của mấy tên ngốc tưởng càng nhiều bạn thì càng tốt đấy.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "「おっと。言葉が過激ですねぇ」\n\n苦笑いするマモノくんは席を立ち、空になった食器を台所の流しまで持って行く。\n\nそういうところだぞ、マモノくん。ド変人の見た目と言動の真面目さの不一致が酷い。なぜなのか。\n\nいや甲１類魔物を違法飼育したり、当たり前の顔して死んで生き返っていたり、変な見た目と変な行動は一致してるか？　やっぱりよく分からなくなってきた。\n\nマモノくんが忙しいのは事実らしく、昼食を食べたマモノくんは食後休憩を取る事もせずすぐに虎魔獣に騎乗し秩父に帰っていった。せわしない。",
+      "vi_text": "\"Ối chà. Lời lẽ gay gắt quá nhỉ.\"\n\nMamono-kun cười khổ đứng dậy, bưng bát đĩa đã ăn hết ra tận bồn rửa trong bếp.\n\nChính cái điểm đó đấy, Mamono-kun. Sự khập khiễng giữa ngoại hình cực kỳ quái dị với lời ăn tiếng nói nghiêm túc của anh ấy lớn quá mức rồi. Sao lại thế nhỉ.\n\nKhoan đã, nuôi trái phép ma vật hạng Giáp 1, rồi mang bộ mặt như chuyện đương nhiên mà chết đi sống lại, thế thì ngoại hình kỳ dị với hành động kỳ dị lại khớp nhau nhỉ? Rốt cuộc tôi lại không hiểu được nữa rồi.\n\nCó vẻ chuyện Mamono-kun bận rộn là thật. Ăn trưa xong, anh ấy không nghỉ ngơi chút nào mà lập tức cưỡi ma thú hổ quay về Chichibu. Vội vàng thật."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "死を覆す蘇生魔法には幽霊グレムリンが必要で、幽霊グレムリンの安定供給にはマモノくんが必要。人類の夢を担う仕事をしているマモノくんが暇なはずもない。\n\nそれでもちょいちょい奥多摩に遊びに来たり、教授と待ち合わせて二人でどこかに遊びに行っているあたり、事故死はしても過労死はしなさそう。その点は安心だ。\n\n……ああ、そうだ。\n\n今度マモノくんが遊びに来たらヒヨリに贈る予定の婚約指輪について相談しよう。\n\nマモノくんは婚約（破棄）経験あるし、良い知恵を貸してくれるに違いない。",
+      "vi_text": "Ma pháp hồi sinh đảo ngược cái chết cần tới Gremlin hồn ma, mà để cung cấp ổn định Gremlin hồn ma thì cần tới Mamono-kun. Đang gánh vác công việc mang theo giấc mơ của nhân loại như thế, Mamono-kun làm sao rảnh rỗi cho được.\n\nDù vậy, nhìn việc anh ấy vẫn thỉnh thoảng ghé Okutama chơi, hay hẹn gặp Giáo sư rồi hai người cùng đi chơi đâu đó, xem ra có chết vì tai nạn chứ chắc không chết vì làm việc quá sức đâu. Điểm đó thì có thể yên tâm.\n\n...À, đúng rồi.\n\nLần tới khi Mamono-kun ghé chơi, tôi sẽ nhờ anh ấy tư vấn về chiếc nhẫn đính hôn dự định tặng Hiyori.\n\nMamono-kun có kinh nghiệm đính hôn (rồi bị hủy hôn) mà, chắc chắn anh ấy sẽ cho tôi lời khuyên hữu ích."
+    }
+  ]
+}

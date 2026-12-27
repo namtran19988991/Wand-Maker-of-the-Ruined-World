@@ -1,0 +1,210 @@
+{
+  "agent": "novel-editor",
+  "chapter": 123,
+  "aligned_sha256": "f1410c518e33a3bfb0d69eb6aac56426bb324c5409e6416a6217db19245e8a9f",
+  "summary": "Bản dịch Chương 123 sạch từ cấm, giữ tốt giọng kể hài điềm đạm của Oori, chuẩn thoại nhiều đoạn và quy chuẩn kéo dài âm ở Block 19 (cảnh báo tỷ lệ thấp tại Block 19 do bản gốc kéo 160 dấu ba chấm đã rút gọn hợp lệ theo Mục 6). Tuy nhiên vẫn còn một số lỗi quan hệ nghĩa (như 'cùng cả thành phố', sót 'cả... nữa' ở Block 7 làm gãy câu đùa kế tiếp), bị động gián tiếp gượng, lệch quan hệ vế câu và một vài kết hợp từ mang vết dịch sát tiếng Nhật cần chỉnh lại.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Từng có thời kỳ em ấy ôm chấn thương tâm lý nặng nề cùng cả thành phố, dựng gai khắp người như một con nhím mà sống khép kín.",
+      "proposed_text": "Từng có thời kỳ em ấy ôm giữ chấn thương tâm lý nặng nề lẫn cả thành phố, dựng gai khắp người như một con nhím mà sống khép kín.",
+      "severity": "high",
+      "reason": "Trong gốc JP '激重トラウマを街ごと抱え込んで', '街ごと' là đối tượng cùng bị Hiyori ôm giữ chứ không phải chủ thể cùng chịu chấn thương; 'cùng cả thành phố' dễ gây hiểu nhầm rằng cả thành phố cùng ôm chấn thương với em ấy, nên đổi thành 'ôm giữ... lẫn cả thành phố'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 15,
+      "current_text": "Sang lần thứ ba trên thực tế này, em ấy thắng là cái chắc.",
+      "proposed_text": "Dù thực chất đây là lần thứ ba, em ấy cũng thắng là cái chắc.",
+      "severity": "medium",
+      "reason": "'Sang lần thứ ba trên thực tế này' dịch sát định ngữ '事実上の三度目' nên khá cứng trong tiếng Việt và làm rơi sắc thái 'だって' ('dù... cũng...'); đổi sang khung nhượng bộ trực diện giúp câu tự nhiên và đủ ý gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 21,
+      "current_text": "Lần đầu gặp Iruma, em ấy bị hắn tàn sát toàn bộ cư dân thành phố Ome.",
+      "proposed_text": "Lần đầu tiên, Iruma đã tàn sát toàn bộ cư dân thành phố Ome.",
+      "severity": "medium",
+      "reason": "'em ấy bị hắn tàn sát toàn bộ cư dân thành phố Ome' bám bị động gián tiếp tiếng Nhật ('〜には〜を皆殺しにされた') gây gượng cú pháp vì 'em ấy' không phải tân ngữ của 'tàn sát'; chuyển sang câu chủ động gọn và rõ mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 4,
+      "line_approx": 43,
+      "current_text": "Hiyori dùng ma pháp trở về, xuất hiện lại nhẹ tênh như chưa có chuyện gì.",
+      "proposed_text": "Hiyori dùng ma pháp trở về, thản nhiên quay lại như chưa có chuyện gì.",
+      "severity": "medium",
+      "reason": "'xuất hiện lại nhẹ tênh' gượng kết hợp từ và làm lệch sắc thái 'ケロッと' (bình thản như không có chuyện gì sau nỗi lo âu trước đó) sang nghĩa trọng lượng/dễ dàng; đổi thành 'thản nhiên quay lại' khớp nghĩa và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 47,
+      "current_text": "Đúng lúc đó Mamono-kun đang nhận bức tượng đá Mục Ngọc Phù Thủy mới, nên giật bắn mình trước sự xuất hiện đột ngột của Hiyori đến mức suýt bị bức tượng đè bẹp.",
+      "proposed_text": "Đúng lúc Mamono-kun đang nhận bức tượng đá Mục Ngọc Phù Thủy mới, Hiyori đột ngột xuất hiện khiến anh ấy giật bắn mình, suýt bị bức tượng đè bẹp.",
+      "severity": "medium",
+      "reason": "Từ nối 'nên' gắn sai quan hệ nhân quả (đang nhận tượng đá không phải nguyên nhân khiến Mamono-kun giật mình), đồng thời 'trước sự xuất hiện đột ngột của Hiyori' nặng vỏ danh từ; đổi khung trực diện giúp rõ bối cảnh và nguyên nhân.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 49,
+      "current_text": "Khi ánh sáng dịu xuống, Hiyori vừa hoàn tất chuyến công tác trở về liền nhìn thấy tôi, rồi ôm chầm lấy tôi với vẻ thở phào nhẹ nhõm.",
+      "proposed_text": "Ánh sáng dịu xuống, Hiyori hoàn tất chuyến trở về từ nơi công tác, vừa nhìn thấy tôi liền ôm chầm lấy với vẻ thở phào nhẹ nhõm.",
+      "severity": "medium",
+      "reason": "Bản hiện tại đẩy cặp 'vừa... liền...' sang vế 'trở về → nhìn thấy', lệch so với điểm kích hoạt '俺に目を留めると' ('vừa nhìn thấy tôi liền ôm lấy') trong gốc JP, đồng thời cụm 'hoàn tất chuyến công tác trở về' ghép hơi sượng và lặp sát 'tôi... tôi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 7,
+      "line_approx": 61,
+      "current_text": "Hiyori dụi mặt vào ngực tôi, rồi hai vai em ấy dần thả lỏng, dồn toàn bộ sức nặng cơ thể sang tôi. Tôi thuận tay vòng qua eo em ấy xoay vài vòng như khiêu vũ, thế là Hiyori bật cười vui vẻ.",
+      "proposed_text": "Hiyori đang dụi mặt vào ngực tôi dần thả lỏng hai vai, dồn toàn bộ sức nặng cơ thể sang tôi. Tôi ngẫu hứng vòng tay qua eo em ấy xoay vài vòng như khiêu vũ, thế là Hiyori bật cười vui vẻ.",
+      "severity": "medium",
+      "reason": "Câu đầu bị trượt chủ thể ('hai vai em ấy' sang 'dồn toàn bộ sức nặng'); câu sau viết 'thuận tay vòng qua eo' bị khuyết 'tay' ở cụm 'vòng tay qua eo' và lệch sắc thái 'なんとなく' ('ngẫu hứng'). Giữ chủ ngữ Hiyori xuyên suốt câu đầu và trả đủ cụm 'vòng tay qua eo'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 63,
+      "current_text": "\"Tiếp tục khiêu vũ với anh thế này cũng không tệ. Nhưng em sang hít Kei-chan một chút đã.\"",
+      "proposed_text": "\"Tiếp tục khiêu vũ với anh thế này cũng không tệ. Nhưng em sang hít cả Kei-chan nữa đã.\"",
+      "severity": "high",
+      "reason": "Lược sót trợ từ 'も' trong '慧ちゃんも吸ってくる' ('hít cả Kei-chan nữa') làm mất hoàn toàn điểm nối dẫn sang câu đùa ngay sau đó của Oori ('Hả, hóa ra nãy giờ anh đang bị hít đấy à?'), đồng thời bỏ từ bồi 'một chút' không có trong gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 71,
+      "current_text": "Thay vì tìm liệu pháp thư giãn bằng thú cưng sau chuyến công tác, chắc em ấy chỉ muốn sớm tự mắt xác nhận xem trong lúc mình vắng nhà có chuyện gì bất thường xảy ra không.",
+      "proposed_text": "Không hẳn là liệu pháp thư giãn bằng thú cưng sau chuyến công tác, mà chắc em ấy chỉ muốn sớm tận mắt xác nhận xem trong lúc mình vắng nhà có chuyện gì bất thường xảy ra không.",
+      "severity": "medium",
+      "reason": "'Thay vì tìm...' làm lệch cấu trúc đánh giá bản chất '〜というよりは' ('không hẳn là... mà chắc là...') thành sự lựa chọn giữa hai hành động và thêm động từ 'tìm'; đồng thời 'tự mắt' bám sát '自分の目で', đổi sang 'tận mắt' chuẩn kết hợp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 81,
+      "current_text": "Nhận xong tượng đá là hết việc của Mamono-kun, nhưng nghe nói anh ấy chưa ăn trưa nên anh ấy quyết định ở lại ăn cơm trong phòng khách.",
+      "proposed_text": "Nhận xong tượng đá là hết việc của Mamono-kun, nhưng anh ấy bảo chưa ăn trưa nên cuối cùng ở lại ăn cơm trong phòng khách.",
+      "severity": "medium",
+      "reason": "'anh ấy quyết định ở lại' làm lệch sắc thái '〜事になった' (thành ra/cuối cùng ở lại) khiến Mamono-kun trông như tự ý quyết định ăn chực, 'nghe nói' nghe như tin gián tiếp dù hai người đang nói chuyện trực tiếp, và lặp 'anh ấy... nên anh ấy'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 85,
+      "current_text": "\"Cảm ơn cậu nhiều. Chà, lâu rồi tôi mới được ăn cơm nóng đấy. Thấm thật...\"",
+      "proposed_text": "\"Cảm ơn cậu nhiều. Chà, lâu rồi tôi mới được ăn cơm nóng đấy. Ấm lòng thật...\"",
+      "severity": "medium",
+      "reason": "'Thấm thật...' dịch sát mặt chữ từ '染みる……', đứng một mình sau câu ăn cơm nóng nghe lơ lửng và không tự nhiên trong tiếng Việt; đổi sang 'Ấm lòng thật...' truyền đúng cảm giác ấm áp, cảm kích khi lâu ngày được ăn bữa cơm nóng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 107,
+      "current_text": "Xong bước đó sẽ chuyển sang nuôi theo đàn hạng Giáp 3.",
+      "proposed_text": "Xong bước đó sẽ chuyển sang nuôi theo đàn ma vật hạng Giáp 3.",
+      "severity": "low",
+      "reason": "Cụm nén 'nuôi theo đàn hạng Giáp 3' khiến 'hạng Giáp 3' dính vào bổ nghĩa cho 'đàn' thay vì ma vật ('甲３類多頭飼育'); bổ sung từ quy chiếu 'ma vật' giúp cụm danh từ rõ nghĩa và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 171,
+      "current_text": "Mamono-kun không phải bạn tôi đâu. Đừng có coi thường.",
+      "proposed_text": "Mamono-kun không phải bạn tôi đâu. Đừng có coi thường tôi.",
+      "severity": "medium",
+      "reason": "Bám tỉnh lược tiếng Nhật ('舐めるなよ') làm ngoại động từ 'coi thường' bị cụt tân ngữ ở cuối câu; bù tân ngữ tối thiểu 'tôi' để câu thoại trọn nghĩa và đúng khẩu khí.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 179,
+      "current_text": "\"Vậy nếu không nhìn tôi với tư cách Mamono-kun bạn của Kei-san, mà chỉ là một Mamono-kun đơn thuần thôi. Tôi có phải bạn của Oori-san không?\"",
+      "proposed_text": "\"Vậy nếu không xem tôi là Mamono-kun bạn của Kei-san, mà chỉ là một Mamono-kun đơn thuần thôi, tôi có phải bạn của Oori-san không?\"",
+      "severity": "medium",
+      "reason": "Khung 'không nhìn tôi với tư cách [A], mà chỉ là [B]' bị lệch song hành và hơi cứng cho thoại, đồng thời vế phụ 'Vậy nếu...' bị ngắt bằng dấu chấm làm cụt câu; đổi sang 'không xem tôi là... mà chỉ là...' và nối bằng dấu phẩy để tròn mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 15,
+      "line_approx": 189,
+      "current_text": "Vì Mamono-kun thì tôi cũng thấy sẵn lòng giúp đỡ dù bản thân có chịu thiệt một chút, và tôi cũng nghĩ nếu phản bội hay bỏ mặc anh ấy thì trong lòng sẽ rất khó chịu.",
+      "proposed_text": "Nếu là vì Mamono-kun, tôi cũng sẵn lòng giúp đỡ dù bản thân có chịu thiệt một chút, và tôi cũng nghĩ nếu phản bội hay bỏ mặc anh ấy thì trong lòng sẽ thấy khó chịu.",
+      "severity": "medium",
+      "reason": "'Vì Mamono-kun thì...' dùng cặp liên từ nguyên nhân lạc logic thay vì điều kiện của 'マモノくんのためなら' ('Nếu là vì Mamono-kun'), đồng thời gọt chữ 'thấy' thừa trước 'sẵn lòng' và phó từ 'rất' không có trong '後味悪いな'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 16,
+      "line_approx": 203,
+      "current_text": "Mamono-kun cười khổ đứng dậy, bưng bát đĩa đã ăn hết ra tận bồn rửa trong bếp.",
+      "proposed_text": "Mamono-kun cười khổ đứng dậy, bưng bát đĩa đã ăn xong ra tận bồn rửa trong bếp.",
+      "severity": "low",
+      "reason": "'bát đĩa đã ăn hết' gượng kết hợp từ (như thể ăn hết chính bát đĩa); đổi sang 'bát đĩa đã ăn xong' tự nhiên và đúng ý '空になった食器' trong ngữ cảnh vừa dùng bữa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 205,
+      "current_text": "Sự khập khiễng giữa ngoại hình cực kỳ quái dị với lời ăn tiếng nói nghiêm túc của anh ấy lớn quá mức rồi.",
+      "proposed_text": "Ngoại hình cực kỳ quái dị với lời nói và hành động nghiêm túc của anh ấy khập khiễng quá mức rồi.",
+      "severity": "medium",
+      "reason": "'言動' bao gồm cả lời nói lẫn hành động (ngay câu trước Mamono-kun vừa chủ động bưng bát đĩa ra bồn rửa), dịch thành 'lời ăn tiếng nói' bị sót phần hành động; đồng thời bỏ vỏ danh từ hóa 'Sự khập khiễng... lớn quá mức' cho câu gọn trực diện hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 18,
+      "line_approx": 207,
+      "current_text": "Khoan đã, nuôi trái phép ma vật hạng Giáp 1, rồi mang bộ mặt như chuyện đương nhiên mà chết đi sống lại, thế thì ngoại hình kỳ dị với hành động kỳ dị lại khớp nhau nhỉ?",
+      "proposed_text": "Khoan đã, nuôi trái phép ma vật hạng Giáp 1, rồi bình thản chết đi sống lại như chuyện đương nhiên, thế thì ngoại hình kỳ dị với hành động kỳ dị lại khớp nhau nhỉ?",
+      "severity": "medium",
+      "reason": "'mang bộ mặt như chuyện đương nhiên' bám sát nghĩa đen cụm '当たり前の顔して', tạo kết hợp từ gượng trong tiếng Việt; đổi sang 'bình thản chết đi sống lại như chuyện đương nhiên' gọn và đúng sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 211,
+      "current_text": "Đang gánh vác công việc mang theo giấc mơ của nhân loại như thế, Mamono-kun làm sao rảnh rỗi cho được.",
+      "proposed_text": "Làm công việc gánh vác giấc mơ của nhân loại như thế, Mamono-kun làm sao rảnh rỗi cho được.",
+      "severity": "low",
+      "reason": "Trong gốc '人類の夢を担う仕事をしている', '担う' (gánh vác) đi với 'giấc mơ của nhân loại'; tách ra thành 'gánh vác công việc mang theo giấc mơ' vừa lặp tầng động từ vừa gượng kết hợp 'mang theo giấc mơ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 213,
+      "current_text": "Dù vậy, nhìn việc anh ấy vẫn thỉnh thoảng ghé Okutama chơi, hay hẹn gặp Giáo sư rồi hai người cùng đi chơi đâu đó, xem ra có chết vì tai nạn chứ chắc không chết vì làm việc quá sức đâu. Điểm đó thì có thể yên tâm.",
+      "proposed_text": "Dù vậy, thấy anh ấy vẫn thỉnh thoảng ghé Okutama chơi, hay hẹn gặp Giáo sư rồi hai người cùng đi chơi đâu đó, xem ra có thể chết vì tai nạn chứ chắc không chết vì làm việc quá sức đâu. Điểm đó thì yên tâm được.",
+      "severity": "medium",
+      "reason": "'nhìn việc anh ấy...' dịch sát vỏ danh từ hóa cho '〜あたり' nghe cứng, còn 'xem ra có chết vì tai nạn chứ...' bị cụt thiếu 'thể' nên giảm rõ ràng sắc thái giả định '事故死はしても'; chỉnh lại thành 'thấy anh ấy...' và 'có thể chết vì tai nạn', đồng thời đổi câu sau thành 'yên tâm được' để tránh lặp 'có thể'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

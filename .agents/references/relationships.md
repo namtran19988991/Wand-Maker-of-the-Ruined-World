@@ -130,8 +130,8 @@
 | Lam Phù Thủy | Yamagami Shouma | **tôi** | **cậu** | Điềm tĩnh, đánh giá cao bài thuyết trình và lịch sự xin bản sao luận văn cùng dữ liệu thí nghiệm. |
 | Yamagami Shouma | Lam Phù Thủy | **tôi** | **ngài** | Kính sợ trước huyền thoại sống, lúng túng lễ phép; dẫn chuyện gọi 'Lam Phù Thủy' hoặc 'cô ấy'. |
 | Mokutan | Oori Kenshi (Tôi) | **em** | **anh** | Sau khi thành người (sau Ch 88): xưng 'em', gọi 'anh' hoặc gọi thẳng tên 'Oori' không hậu tố/biệt danh; thân thiết, hồn nhiên kiểu trẻ nhỏ; tự nhận tên 'Mokutan Đáng Yêu Quá' và gọi Hiyori là 'Lam Phù Thủy' (Ch 98, 114). |
-| Oori Kenshi (Tôi) | Mamono-kun | **tôi** | **anh** | Mới gặp lần đầu tại sông Tama; gọi thẳng theo Soul Name là Mamono-kun khi hỏi chuyện (Chương 99). |
-| Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **cậu** | Thái độ lịch sự, nói năng điềm đạm như người trưởng thành bình thường khi tự giới thiệu (Chương 99, 100, 101). |
+| Oori Kenshi (Tôi) | Mamono-kun | **tôi** | **anh** | [Nhắc đến: Mamono-kun / anh ấy] Ban đầu gặp ở sông Tama (Ch 99), gọi thẳng theo Soul Name là Mamono-kun; từ Ch 123 chính thức công nhận là người bạn nam đầu tiên trong đời. |
+| Mamono-kun | Oori Kenshi (Tôi) | **tôi** | **cậu** | Thái độ lịch sự, nói năng điềm đạm, thường gọi thẳng là Oori-san; từ Ch 123 khẳng định đã coi Oori là bạn. |
 | Mamono-kun | Tri Chu Phù Thủy | **tôi** | **cô** | Quen biết từ trước, gọi tôn trọng là Tri Chu Phù Thủy-sama; mong muốn cô cân nhắc lại cuộc điều tra ma vật tại Okutama (Chương 99). |
 | Tri Chu Phù Thủy | Mamono-kun | **tôi** | **anh** | Quen biết từ trước; lịch sự từ chối đề nghị điều tra sinh thái ở Okutama, gọi trực tiếp bằng tên kèm kính ngữ Mamono-kun-san và đứng ra đỡ lời giúp Kenshi (Chương 100). |
 | Oori Kenshi (Tôi) | Fuyou (khi trưởng thành) | **tôi** | **nhóc** | [Nhắc đến: con bé (đồng nhất từ Ch 90, tránh "em ấy" / "cô ấy")] Giai đoạn trưởng thành (từ Chương 90): đối thoại tự xưng tôi, gọi nhóc hoặc gọi thẳng tên Fuyou. |
@@ -144,7 +144,7 @@
 | Lam Phù Thủy | Mamono-kun | **tôi** | **anh** | Lạnh lùng, khó chịu vì anh nuôi giấu ma vật hạng Giáp 1; chấp nhận phương án của Oori nhưng cảnh cáo anh nhớ lời hứa (Chương 106). |
 | Huyễn Ảnh Pháp Sư | Tế Thạch Phù Thủy | **tôi** | **Sazarei-shi** | Bạn chung hội doujinshi cách biệt tuổi tác; đối thoại ngang hàng thân mật, thường gọi bằng bút danh Sazarei-shi (khi đùa gọi bà già); trong dẫn truyện gọi cô ấy hoặc Sazarei-shi. |
 | Tế Thạch Phù Thủy | Huyễn Ảnh Pháp Sư | **tôi** | **Maboro-shi** | Giọng nói đều đều, bản tính NEET vẽ doujinshi; đối thoại ngang hàng, gọi bằng bút danh Maboro-shi (khi tức giận vì bị gọi bà già thì đòi gọi chị gái và gọi đối phương là nhóc con). |
-| Mamono-kun | Ohinata Kei | **tôi** | **Giáo sư Ohinata** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, kính trọng, xưng tôi và gọi Giáo sư Ohinata hoặc Giáo sư (Chương 110) |
+| Mamono-kun | Ohinata Kei | **tôi** | **Kei-san** | Lịch sự, trân trọng; Ch 110 mới gặp gọi Giáo sư Ohinata, từ Ch 123 chuyển sang gọi thân mật bằng tên là Kei-san và nhận hai người hiện là bạn bè. |
 | Ohinata Kei | Mamono-kun | **tôi** | **Mamono-kun-san** | Lần đầu gặp trực tiếp tại xưởng của Kenshi; lịch sự, khiêm tốn, xưng tôi và gọi Mamono-kun-san (Chương 110) |
 | Mokutan | Gazer-kun | **mình** | **cậu** | Lần đầu gặp mặt tại nhà Kenshi; Mokutan trò chuyện thân thiện ngang hàng kiểu trẻ nhỏ, Gazer-kun chỉ đáp bằng tiếng kêu (Chương 110) |
 | Mamono-kun | Mokutan | **tôi** | **Mokutan-san** | Lịch sự, vui vẻ chiều theo chơi đấu kiếm giả cùng Mokutan trong buổi thí nghiệm tại Okutama (Chương 111). |

@@ -361,6 +361,8 @@
 | ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119, chờ duyệt). |
 | アイカレヴ (Aikalevu) | **Aikalevu** | Ma vật | Ma vật hai mảnh vỏ lưỡng cư khổng lồ sống thành đàn trên đảo Fiji; con đực hạng Giáp 3 cỡ ngôi nhà sống dưới biển, con cái hạng Ất 2 cỡ con bò sống trên cạn và quang hợp, chịu tác dụng ma pháp phì nhiêu nên cộng sinh với người dân Fiji. |
 | 長耳族 | **Tộc tai dài** | Chủng tộc | Chủng tộc tai dài thuần chủng trên đảo Eromanga (tóc vàng mắt xanh, trưởng thành chậm, tuổi thọ dài; Chương 122). |
+| スペクター | **Specter** | Ma vật hạng Ất 1 | Ma vật hồn ma hạng Ất 1; bình thường tấn công con người hút sinh khí đến chết nhưng hiền lành khi no bụng; đang được Mamono-kun thử nghiệm nuôi theo đàn đầu tiên trong lịch sử tại trang trại ma thú vùng núi Chichibu (Chương 123). |
+| 幽霊魔物 | **Ma vật hồn ma** | Nhóm ma vật | Nhóm ma vật hệ hồn ma (như Specter hạng Ất 1 hay các loài hạng Giáp 3), nguồn tạo ra Gremlin hồn ma khi tiêu diệt bằng ma pháp trừ tà (Chương 119, 120, 123). |
 
 ---
 

@@ -1,0 +1,83 @@
+{
+  "chapter": 123,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (tôi - Oori Kenshi) xuyên suốt, đan xen tự sự đời thường điềm đạm pha hài hước (dứt khoát, tiết chế đuôi đệm), tường thuật gián tiếp trung tính về kế hoạch nuôi ma vật hồn ma của Mamono-kun, cùng đối thoại thân mật với Hiyori (anh-em) và đối thoại dí dỏm với Mamono-kun (tôi-anh / tôi-cậu).",
+    "entity_pronouns": [
+      "スペクター (Specter — ma vật hồn ma hạng Ất 1 mới): dùng 'chúng' khi chỉ bầy đàn, 'nó' hoặc 'loài này' khi chỉ giống loài.",
+      "二代目入間 (Iruma đời thứ hai — nhắc gián tiếp): gọi 'Iruma đời thứ hai', đại từ 'hắn'.",
+      "慧さん (Ohinata Kei do Mamono-kun gọi lần đầu bằng tên): giữ hậu tố 'Kei-san'; trong dẫn truyện của Oori vẫn gọi 'Giáo sư Ohinata' hoặc 'Giáo sư', dạng chồn tuyết dùng 'chú chồn tuyết'.",
+      "ヒヨリ (Hiyori): trong dẫn truyện dùng 'em ấy' / 'Hiyori' (theo relationships.md từ Ch 103); đối thoại trực tiếp xưng 'anh' - gọi 'em' / 'Hiyori'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân tách tầng từ vựng tự sự hài vs tường thuật gián tiếp, xử lý từ vay mượn và bẫy từ cấm (expression-guide.md Mục 2.1, 2.2, 2.3)",
+        "sample_lines": [
+          16,
+          36,
+          92,
+          226
+        ],
+        "guardrail": "Chuyển thoát từ vay mượn đời thường (ドンマイ, アニマルセラピー, ドセクハラ, キメてハッピー) sang tiếng Việt sạch, giữ giọng hài điềm đạm và dịch 異変 là 'chuyện bất thường' (cấm 'dị tượng'); ngoại lệ giữ nhịp bộc phát ở câu cảm thán dòng 46 và câu đùa dòng 272."
+      },
+      {
+        "focus": "Hội thoại kéo dài nhiều đoạn, kéo dài nguyên âm và chuỗi ba chấm dài (style-guide.md Mục 5, 6)",
+        "sample_lines": [
+          220,
+          238,
+          252
+        ],
+        "guardrail": "Mở dấu ngoặc kép đầu dòng 238 và chỉ đóng ở cuối dòng 240 không lặp giữa chừng; đổi chuỗi kéo dài âm dòng 252 thành chữ cái Việt lặp kèm tối đa 6 chấm '......', tuyệt đối không để sót ký tự toàn giác hay gạch ngang dài."
+      },
+      {
+        "focus": "Ẩn dụ thân mật, chơi chữ nghĩa kép và trường nghĩa cụm cố định (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          10,
+          84,
+          156,
+          292
+        ],
+        "guardrail": "Giữ trọn nghĩa kép và mạch đùa xuyên suốt (Hiyori 'hít' Oori/Kei-chan, Mamono-kun cố gắng 'đến mức chết đi sống lại', kinh nghiệm 'đính hôn (rồi bị hủy hôn)') bằng cách nói thuần Việt gọn sắc, không thêm chú giải làm loãng câu."
+      },
+      {
+        "focus": "Chuỗi định ngữ dài, câu hai chủ thể đối lập và nhịp liệt kê giải thích (expression-guide.md Mục 1.1, 1.2, 3.2)",
+        "sample_lines": [
+          78,
+          130,
+          144,
+          256
+        ],
+        "guardrail": "Sắp lại trật tự bổ nghĩa và tách rõ chủ thể từng vế khi hai nhân vật hành động song song hoặc khi Mamono-kun trình bày lộ trình nhân giống, tránh nén khô dính chùm định ngữ nhưng vẫn giữ nhịp ngắt ngắn có chủ ý."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 10,
+      "jp_sentence": "激重トラウマを街ごと抱え込んで、全身ハリネズミの引きこもりになった時期もあった。",
+      "locked_vietnamese": "Từng có thời kỳ em ấy ôm chấn thương tâm lý nặng nề cùng cả thành phố, dựng gai khắp người như một con nhím mà sống khép kín.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển hình ảnh 全身ハリネズミ tự nhiên đúng trường nghĩa (nhím dựng gai), dùng 'em ấy' đúng relationships.md, tránh gọi Hiyori là 'kẻ'."
+    },
+    {
+      "jp_start_line": 76,
+      "jp_sentence": "ヒヨリはマモノくんを眼中に入れなかったし、マモノくんはマモノくんで自分に倒れ込んでくる目玉の魔女の石像を支え踏ん張ったまま頑張って気配を消していた。なんかごめんな、マモノくん。",
+      "locked_vietnamese": "Hiyori hoàn toàn không để Mamono-kun vào mắt, còn về phần Mamono-kun, anh ấy vừa gồng mình chống đỡ bức tượng đá Mục Ngọc Phù Thủy đang đổ ập về phía mình, vừa cố gắng xóa đi sự hiện diện. Tự dưng thấy có lỗi quá, Mamono-kun.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách rõ hai chủ thể đối lập và chuỗi hành động song song, giữ nguyên sự tương phản hài hước cùng câu tự sự gọn ở cuối."
+    },
+    {
+      "jp_start_line": 144,
+      "jp_sentence": "「スペクターの飼育が安定したら、甲３類幽霊魔物の中からスペクターの生態に近い子を選んで単独飼育予定です。それが終わったら甲３類多頭飼育。繁殖試験。その後にやっと幽霊グレムリン量産という形になりますね。まあ、どこかの時点で幽霊魔物の野生下での繁殖あるいは発生を観察するためにフィールドワークに出る必要がありそうですが」",
+      "locked_vietnamese": "\"Khi việc nuôi Specter đã ổn định, tôi dự định sẽ chọn ra một bé có đặc tính sinh thái gần với Specter trong số các ma vật hồn ma hạng Giáp 3 để nuôi đơn lẻ. Xong bước đó sẽ chuyển sang nuôi theo đàn hạng Giáp 3. Thử nghiệm sinh sản. Sau đó nữa mới đi tới giai đoạn sản xuất hàng loạt Gremlin hồn ma. À, có lẽ đến một thời điểm nào đó tôi cũng sẽ cần đi thực địa để quan sát quá trình sinh sản hay phát sinh ngoài tự nhiên của ma vật hồn ma.\"",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Giữ nhịp liệt kê ngắn từng bước theo bản gốc, giữ sắc thái trìu mến 'một bé' cho 子, Việt hóa フィールドワーク thành 'đi thực địa' rõ chủ thể và mạch bổ nghĩa."
+    },
+    {
+      "jp_start_line": 212,
+      "jp_sentence": "オコジョのもこもこ毛皮に包まれたふにふにのお尻を撫でるのが一番楽しい。今頃ヒヨリも教授のもこもこをキメてハッピーになっている事だろう。俺も行けば良かったかな。",
+      "locked_vietnamese": "Vuốt ve cái mông mềm núng nính bọc trong lớp lông xù của chú chồn tuyết mới là thích nhất. Giờ này chắc Hiyori cũng đang nạp đủ liều lông xù từ Giáo sư mà vui vẻ mãn nguyện rồi. Biết thế tôi cũng đi cùng nhỉ.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Dùng 'chú chồn tuyết' đúng relationships.md, chuyển thoát キメてハッピー giữ nét hài mà sạch tầng từ vựng, kết câu gọn theo giọng tự sự Oori."
+    }
+  ]
+}

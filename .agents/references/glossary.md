@@ -150,6 +150,8 @@
 | 空き枠 | **Vị trí trống** | Khái niệm | Khái niệm về các vị trí cố định của Người siêu việt: khi một Người siêu việt tử vong và không thể hồi sinh, vị trí đó bị trống và một Người siêu việt mới cùng năng lực sẽ ra đời ở đâu đó trên thế giới để lấp vào (Ch 103, 105, 120). |
 | スキスキ魔法 | **Ma pháp mê hoặc** | Biệt danh ma pháp | Tên gọi trẻ con Makin đặt cho ma pháp khiển rối dùng để tẩy não cư dân đảo Eromanga (Chương 122). |
 | 地球語 | **địa cầu ngữ** | Ngôn ngữ nhân tạo | Ngôn ngữ nhân tạo xây dựng từ tiếng kêu của ma vật, loại bỏ âm không thể phát âm để người Trái Đất dễ sử dụng làm ngôn ngữ chung quốc tế (viết thường giữa câu; Ch 124). |
+| 寄石(よせいし)加工法 / 寄石細工 | **Phương pháp gia công ghép đá / Chế tác ghép đá** | Kỹ thuật gia công | Kỹ thuật do Oori phát minh trong nhánh IF 59, cắt và lắp ghép các viên Gremlin hạt nhỏ thành khối hình học để hoạt động như một viên Gremlin cỡ lớn (chờ duyệt) |
+| 神聖幾何学64テトラヒドロン | **Khối hình học thần thánh 64 mặt tứ diện** | Cấu trúc ghép đá | Dạng đơn giản nhất và có hiệu năng thấp nhất trong phương pháp gia công ghép đá, được thử nghiệm sản xuất hàng loạt tại xưởng Gremlin ở nhánh IF 59 |
 
 ---
 
@@ -364,6 +366,7 @@
 | 長耳族 | **Tộc tai dài** | Chủng tộc | Chủng tộc tai dài thuần chủng trên đảo Eromanga (tóc vàng mắt xanh, trưởng thành chậm, tuổi thọ dài; Chương 122). |
 | スペクター | **Specter** | Ma vật hạng Ất 1 | Ma vật hồn ma hạng Ất 1; bình thường tấn công con người hút sinh khí đến chết nhưng hiền lành khi no bụng; đang được Mamono-kun thử nghiệm nuôi theo đàn đầu tiên trong lịch sử tại trang trại ma thú vùng núi Chichibu (Chương 123). |
 | 幽霊魔物 | **Ma vật hồn ma** | Nhóm ma vật | Nhóm ma vật hệ hồn ma (như Specter hạng Ất 1 hay các loài hạng Giáp 3), nguồn tạo ra Gremlin hồn ma khi tiêu diệt bằng ma pháp trừ tà (Chương 119, 120, 123). |
+| 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59, chờ duyệt) |
 
 ---
 
@@ -428,6 +431,7 @@
 | 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119, chờ duyệt). |
 | 山上研究所 | **Viện Nghiên Cứu Yamagami** | Viện nghiên cứu | Viện nghiên cứu do Yamagami Shouma thành lập, dự kiến vận hành từ mùa xuân năm 2112 (Ch 119, 120). |
 | バチカン不滅教団 | **Giáo đoàn Bất Diệt Vatican** | Tổ chức | Tổ chức từ thiện do một bộ phận người được Thánh nữ Rushe cứu khỏi bệnh mất bóng thành lập; Địa Ngục Phù Thủy là đoàn trưởng trên danh nghĩa. |
+| 魔女裁判 | **Phiên tòa phù thủy** | Thiết chế | Phiên tòa xét xử các phù thủy phạm trọng tội như âm mưu lật đổ nhà nước; từng xét xử và hành quyết Cương Thi Phù Thủy trong nhánh IF 59 (chờ duyệt) |
 
 ---
 

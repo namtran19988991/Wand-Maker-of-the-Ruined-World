@@ -158,6 +158,7 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `幼体` | *ấu thể* | *con non* | Dùng từ thuần Việt "con non" thay vì từ Hán-Việt không thông dụng "ấu thể". |
 | `大富豪` | *đại phú hào* | *tỷ phú* | Dùng từ phổ thông hiện đại "tỷ phú" thay cho từ Hán-Việt mang sắc thái cũ "đại phú hào". |
 | `開祖` / `始祖` | *vị tổ khai lập, vị thủy tổ* | *người sáng lập* | Dùng từ phổ thông hiện đại "người sáng lập" thay cho cách dịch Hán-Việt mang sắc thái cổ trang "vị tổ khai lập", "vị thủy tổ". |
+| `太古` | *thời thái cổ* | *thời tiền sử* | Dùng từ phổ thông hiện đại "thời tiền sử" thay cho từ Hán-Việt mang sắc thái cũ/cổ trang "thời thái cổ". |
 
 ---
 

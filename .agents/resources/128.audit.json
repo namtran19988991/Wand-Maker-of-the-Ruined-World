@@ -1,0 +1,170 @@
+{
+  "agent": "novel-editor",
+  "chapter": 128,
+  "aligned_sha256": "5e3172e202355f1bf5c7acb761cbaccec7eade08dc3db879e58c0b99c8a1bc2c",
+  "summary": "Bản dịch Chương 128 nhìn chung bám sát nguyên tác, giữ tốt giọng hài tỉnh bơ của Oori, khẩu khí đối thoại với Hiyori và các quy chuẩn ngoặc/kính ngữ/chơi chữ. Có 16 điểm cần tinh chỉnh chủ yếu thuộc Trụ cột 1 (lỗi kết hợp từ, lệch chủ thể/bị động, dịch sát làm lệch nghĩa '他人事じゃない' và 'じわじわ') cùng 1 lỗi bồi từ nhẹ làm giảm lực gây cười.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Vì Lam Phù Thủy được đối đãi như nhân vật quan trọng, nên vừa bước vào khu hải quan, chúng tôi đã lập tức được dẫn sang lối đi riêng khác với người thường.",
+      "proposed_text": "Vì Lam Phù Thủy được đối đãi như nhân vật quan trọng, nên vừa bước vào khu hải quan, chúng tôi đã lập tức được dẫn sang lối đi riêng tách biệt với người thường.",
+      "severity": "medium",
+      "reason": "Cụm \"lối đi riêng khác với người thường\" vừa lặp nghĩa \"別の\" (riêng/khác) vừa đặt \"khác với người thường\" trực tiếp sau danh từ \"lối đi\", gây lệch phạm trù so sánh; đổi thành \"tách biệt với người thường\" cho chuẩn kết hợp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 37,
+      "current_text": "Đôi tay của nhân viên kiểm tra an ninh hơi run lên khi xem xét loại trượng phép gắn cơ cấu vô niệm chỉ có đúng ba cây trên toàn thế giới.",
+      "proposed_text": "Nhân viên kiểm tra an ninh hơi run tay khi xem xét loại trượng phép gắn cơ cấu vô niệm chỉ có đúng ba cây trên toàn thế giới.",
+      "severity": "medium",
+      "reason": "Đặt chủ ngữ là \"Đôi tay của nhân viên kiểm tra an ninh\" rồi nối vế khuyết chủ ngữ \"khi xem xét...\" gây lệch chủ thể hành động; đưa \"Nhân viên kiểm tra an ninh\" lên làm chủ ngữ chính cùng vị ngữ \"hơi run tay\" giúp đúng chủ thể và gọn mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 43,
+      "current_text": "Thôi thì vẫn tốt hơn nhiều so với việc bị bắt làm đủ thứ quy trình rườm rà rồi giữ chân lại mấy ngày liền.",
+      "proposed_text": "Thôi thì vẫn tốt hơn nhiều so với việc bị bắt làm đủ thứ quy trình rườm rà rồi bị giữ chân lại mấy ngày liền.",
+      "severity": "medium",
+      "reason": "Thiếu \"bị\" trước \"giữ chân lại\" khiến vế sau dễ bị hiểu lệch sang nghĩa chủ động hoặc nối gượng vào \"bị bắt\", làm mờ sắc thái bị động của \"足止め喰らう\"; bổ sung \"bị\" để rõ vai chịu tác động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 4,
+      "line_approx": 45,
+      "current_text": "Nhân viên kiểm tra an ninh xem xét kỹ lưỡng các ma cụ chỉ định rồi trả lại cho chúng tôi, anh ta lau mồ hôi lạnh với vẻ mặt nhẹ nhõm như vừa buông được quả bom không biết lúc nào sẽ phát nổ.",
+      "proposed_text": "Nhân viên kiểm tra an ninh xem xét kỹ lưỡng các ma cụ chỉ định rồi trả lại cho chúng tôi. Anh ta lau mồ hôi lạnh với vẻ mặt nhẹ nhõm như vừa buông được quả bom không biết lúc nào sẽ phát nổ.",
+      "severity": "low",
+      "reason": "Hai mệnh đề độc lập cùng chủ thể (nhắc lại bằng \"anh ta\") nối trực tiếp bằng dấu phẩy khiến câu dài bị dính nhịp; tách thành hai câu tại ranh giới chuyển hành động cho thoáng mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 5,
+      "line_approx": 65,
+      "current_text": "Chiếc đèn gắn cố định trên bàn viết thắp sáng bằng ngọn lửa ma pháp.",
+      "proposed_text": "Chiếc đèn gắn cố định trên bàn viết được thắp sáng bằng ngọn lửa ma pháp.",
+      "severity": "medium",
+      "reason": "Cụm \"Chiếc đèn... thắp sáng bằng...\" lược mất \"được\" làm vị ngữ bị động hụt ngữ pháp tiếng Việt; bổ sung \"được\" để tròn khung câu và sát nghĩa \"魔法火が灯っている\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 91,
+      "current_text": "Lượng rác thải đại dương khổng lồ từ thời đại trước, lên tới 150 triệu tấn (tương đương 1,2 triệu lần sức chứa của Tokyo Dome) trôi nổi khắp các vùng biển trên thế giới, đã biến mất hoàn toàn nhờ loài Ooze đại dương sinh sôi âm thầm suốt nhiều thập kỷ.",
+      "proposed_text": "Lượng rác thải đại dương khổng lồ trôi nổi khắp các vùng biển trên thế giới từ thời đại trước, lên tới 150 triệu tấn (tương đương 1,2 triệu lần sức chứa của Tokyo Dome), đã biến mất hoàn toàn nhờ loài Ooze đại dương dần dần sinh sôi suốt nhiều thập kỷ.",
+      "severity": "medium",
+      "reason": "\"じわじわ\" mang nghĩa tăng dần, từ từ chứ không phải \"âm thầm\"; đồng thời cụm \"trôi nổi khắp các vùng biển trên thế giới\" đặt kẹp ngay sau chú thích ngoặc đơn gây vướng mạch, nên chuyển lên bổ nghĩa trực tiếp cho danh từ chính trước phần số liệu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 101,
+      "current_text": "Nghe nói nếu đi dọc bờ biển vào sáng hôm sau một trận biển động lớn, người ta sẽ phải chứng kiến cảnh tượng khó chịu như thể cả bãi cát bị một lớp nilon dày phủ kín.",
+      "proposed_text": "Nghe nói nếu đi dọc bờ biển vào buổi sáng sau một trận biển động lớn, người ta sẽ phải chứng kiến cảnh tượng khó chịu như thể cả bãi cát bị một lớp nilon dày phủ kín.",
+      "severity": "medium",
+      "reason": "Cụm \"vào sáng hôm sau một trận biển động lớn\" gãy ngữ pháp tiếng Việt vì \"hôm sau\" không nhận trực tiếp cụm danh từ theo sau; đổi sang \"vào buổi sáng sau một trận biển động lớn\" cho tự nhiên và sát nghĩa \"大シケの翌朝に\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 103,
+      "current_text": "Đơn thuần là chúng còn làm xấu cảnh quan nữa.",
+      "proposed_text": "Đơn giản là chúng cũng làm xấu cảnh quan.",
+      "severity": "medium",
+      "reason": "\"Đơn thuần là\" (chỉ thuần túy) là lối dịch cứng của \"単純に\" và mâu thuẫn logic với \"còn... nữa\"; đổi sang \"Đơn giản là chúng cũng làm xấu cảnh quan.\" để khớp đúng sắc thái bổ sung nhẹ của \"単純に景観も悪くする\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 105,
+      "current_text": "Mỗi khi phải bay qua biển, phần lớn chúng đều nhỏ từng giọt nước mắt chim sẻ bé xíu, cố nén nỗi khổ sở trông rất đáng thương để gắng sức hoàn thành nhiệm vụ chuyển phát.",
+      "proposed_text": "Mỗi khi phải bay qua biển, phần lớn chúng đều nhỏ từng giọt nước mắt chim sẻ bé xíu, vừa cố chịu đựng nỗi khổ sở vừa gắng sức hoàn thành nhiệm vụ chuyển phát, trông rất đáng thương.",
+      "severity": "medium",
+      "reason": "Khung \"cố nén... để gắng sức...\" đổi quan hệ đồng thời \"〜ながら\" thành mục đích và lặp ý cố gắng, đồng thời \"trông rất đáng thương\" bám ngay sau danh từ trừu tượng \"nỗi khổ sở\" gây vướng; chuyển sang \"vừa... vừa...\" và đưa \"trông rất đáng thương\" về cuối câu cho trọn ý.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 10,
+      "line_approx": 113,
+      "current_text": "Thế nhưng, chi phí để chiết xuất lượng thuốc hồi phục ma lực trị giá 10.000 yên lại tốn khoảng 300.000 yên.",
+      "proposed_text": "Thế nhưng, chi phí để chiết xuất lượng thuốc hồi phục ma lực trị giá 10.000 yên lại vào khoảng 300.000 yên.",
+      "severity": "medium",
+      "reason": "Kết hợp chủ–vị \"chi phí... lại tốn khoảng 300.000 yên\" bị trùng nghĩa (chi phí không tự \"tốn\" tiền); đổi thành \"lại vào khoảng 300.000 yên\" cho chuẩn tiếng Việt và sát \"コストは約30万円\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 117,
+      "current_text": "Ooze đại dương đã vô cùng phiền toái, vậy mà chi phí xử lý lại chỉ ngày càng tốn kém.",
+      "proposed_text": "Ooze đại dương đã vô cùng phiền toái, vậy mà chỉ có chi phí xử lý là ngày càng tăng cao.",
+      "severity": "medium",
+      "reason": "Từ \"chỉ\" dịch từ \"ばかり\" đặt sau chủ ngữ tạo ra cụm gượng nghĩa \"lại chỉ ngày càng tốn kém\"; đưa \"chỉ có\" lên trước \"chi phí xử lý\" và dùng \"tăng cao\" để khớp đúng phạm vi nhấn của \"処分費用ばかりがかさむ\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 149,
+      "current_text": "Anh đang làm vẻ mặt như đã giác ngộ đấy, nhưng chuyện này cũng không phải việc của người ngoài đâu nhé?",
+      "proposed_text": "Anh đang làm vẻ mặt như đã giác ngộ đấy, nhưng với anh thì đây cũng không phải chuyện của người khác đâu nhé?",
+      "severity": "high",
+      "reason": "Lược mất vế \"お前にとっても\" (với anh) và dịch sát \"他人事じゃない\" thành \"không phải việc của người ngoài\", dễ bị hiểu ngược trong tiếng Việt thành \"người ngoài không được xen vào\" thay vì \"chuyện này cũng liên quan tới anh\"; khôi phục \"với anh\" và đổi thành \"không phải chuyện của người khác\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 153,
+      "current_text": "Các nước trên thế giới phải đoàn kết lại, nhanh chóng bắt tay giải quyết vấn đề Ooze đại dương mới phải!",
+      "proposed_text": "Các nước trên thế giới phải đoàn kết lại, nhanh chóng bắt tay giải quyết vấn đề Ooze đại dương mới đúng!",
+      "severity": "low",
+      "reason": "Lặp từ \"phải\" trong cùng một câu (\"phải đoàn kết lại... mới phải!\"); đổi cuối câu thành \"mới đúng!\" để tránh lặp từ mà vẫn giữ nguyên sắc thái thúc bách của \"〜あたるべき！\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 157,
+      "current_text": "Tôi đang tức giận nghiêm túc vậy mà Hiyori lại bật cười đầy thích thú.",
+      "proposed_text": "Tôi đang thực sự tức giận, vậy mà Hiyori lại bật cười đầy thích thú.",
+      "severity": "medium",
+      "reason": "\"tức giận nghiêm túc\" là lối dịch sát nghĩa từ điển của \"真剣に怒っている\", không tự nhiên về kết hợp từ trong tiếng Việt; đổi thành \"thực sự tức giận\" kèm dấu phẩy ngắt vế cho xuôi tai.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 193,
+      "current_text": "Không phải là hơi quá nhiều sự cố rồi à?",
+      "proposed_text": "Không phải là quá nhiều sự cố rồi à?",
+      "severity": "medium",
+      "reason": "Tự chêm phó từ \"hơi\" không có trong gốc \"事件多すぎないか？\", vừa mâu thuẫn nhẹ với \"quá nhiều\" vừa làm dịu đi nhịp chốt gây cười sau khoảng lặng; cắt bỏ \"hơi\" để khớp đúng mức độ gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 209,
+      "current_text": "Quanh vụ điều tra Quodenents ở Vương quốc Rus thì chắc khó tránh khỏi một phen rắc rối, nhưng hoàn toàn không cần thiết phải gây chuyện trên đường đến đó.",
+      "proposed_text": "Xung quanh vụ điều tra Quodenents ở Vương quốc Rus thì chắc khó tránh khỏi một phen rắc rối, nhưng hoàn toàn không cần thiết phải gây chuyện trên đường đến đó.",
+      "severity": "low",
+      "reason": "Từ \"Quanh\" đứng đơn lẻ trước danh từ sự việc thiên về nghĩa không gian và mang vết dịch sát \"調査周りでは\"; đổi sang \"Xung quanh vụ điều tra...\" cho tự nhiên trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ]
+}

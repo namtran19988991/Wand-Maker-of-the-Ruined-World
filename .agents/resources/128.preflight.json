@@ -1,0 +1,81 @@
+{
+  "chapter": 128,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất từ góc nhìn Oori Kenshi (tự sự điềm đạm pha hài hước đời thường khi đối thoại và độc thoại), xen kẽ các đoạn tường thuật gián tiếp – giải thích khách quan về thủ tục xuất cảnh và loài Ooze đại dương.",
+    "entity_pronouns": [
+      "Nhân viên kiểm tra an ninh (保安検査員): dẫn truyện dùng 'nhân viên kiểm tra an ninh' / 'anh ta'; thoại xưng 'tôi', gọi Oori và Hiyori là 'hai vị' / 'quý vị', gọi tên kèm kính ngữ 'Aoyama Hiyori-sama' và 'Oori Kenshi-sama'.",
+      "Ooze đại dương (海洋ウーズ): loài Slime sống ở biển (Ch 120 từng thoáng dịch 'chất nhầy đại dương' trong tin vắn báo chí, sang chương này định danh rõ là loài Slime nên dùng 'Ooze đại dương', đại từ dẫn truyện là 'chúng').",
+      "Tsubaki (ツバキ): trong lời kể của Oori nhắc đến là 'con bé' / 'Tsubaki' (đồng bộ với Ch 127)."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản giữa giải thích gián tiếp trung tính về Ooze đại dương và tự sự ngôi thứ nhất giàu sắc thái hài hước của Oori (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          46,
+          112,
+          150,
+          196
+        ],
+        "guardrail": "Giữ văn viết trung tính cho lời kể gián tiếp và tiết chế đuôi đệm thừa trong độc thoại thường ngày của Oori, nhưng vẫn giữ đủ nhịp tấu hài khi Oori đột ngột nổi nóng ở L192–198."
+      },
+      {
+        "focus": "Cụm định ngữ dài, câu bị động によって và câu liệt kê 16 sự kiện cũ dễ nặng đầu hoặc lệch tiền lệ (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          34,
+          114,
+          244
+        ],
+        "guardrail": "Tách tầng bổ nghĩa gọn gàng và đổi bị động によって sang mạch trực diện ở câu giải thích dài, nhưng giữ nhịp liệt kê liền mạch tạo hiệu ứng hài ở L244 cùng đúng tên sự kiện theo tiền lệ."
+      },
+      {
+        "focus": "Chơi chữ, khẩu hiệu cải biên và bẫy trường nghĩa/từ cấm đặc thù (雀の涙, 百害あって一利ある, 『おはし』, 要人, 揺れる, tàu thủy chuyển động) (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          10,
+          132,
+          210,
+          260
+        ],
+        "guardrail": "Chuyển thoát chơi chữ và khẩu hiệu sang cách nói thuần Việt tự nhiên không chèn chú thích, tránh từ cấm (nhân vật yếu nhân, chao đảo) và lỗi trường nghĩa (không dùng 'chuyển bánh' cho tàu thủy)."
+      },
+      {
+        "focus": "Dấu câu và kính ngữ đặc thù: hậu tố -sama, chuỗi ba chấm dài …………。 và hội thoại nhiều đoạn chứa ngoặc lồng 『おはし』",
+        "sample_lines": [
+          16,
+          248,
+          258
+        ],
+        "guardrail": "Giữ hậu tố -sama khi gọi trực tiếp, rút …………。 thành ...... bỏ dấu chấm cuối, và chỉ mở/đóng ngoặc kép một lần ở đầu–cuối lượt thoại nhiều đoạn (ngoặc lồng dùng nháy đơn '...')."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 34,
+      "jp_sentence": "無詠唱機構内部の融解再凝固パーツを所有者の血液成分を混ぜた固有色グレムリンに変更する事で、所有者の魔力以外には反応しないようにしたのだ。",
+      "locked_vietnamese": "Bằng cách thay linh kiện nung chảy tái đông đặc bên trong cơ cấu vô niệm sang loại Gremlin màu đặc trưng có pha thành phần máu của chủ sở hữu, tôi đã thiết lập để trượng không phản ứng với bất kỳ ma lực nào ngoài ma lực của chủ nhân.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách rõ tầng bổ nghĩa kỹ thuật và hiển minh hóa chủ thể 'tôi' cùng đối tượng 'trượng'; đã đọc xuôi đơn ngữ VI rõ quan hệ nhân–quả."
+    },
+    {
+      "jp_start_line": 114,
+      "jp_sentence": "前時代、世界中の海に漂っていた1億5000万トン（東京ドーム120万杯ぶん）にも及ぶ膨大な海洋ゴミは何十年もかけてじわじわ繁殖した海洋ウーズによって綺麗に消えた。",
+      "locked_vietnamese": "Lượng rác thải đại dương khổng lồ từ thời đại trước, lên tới 150 triệu tấn (tương đương 1,2 triệu lần sức chứa của Tokyo Dome) trôi nổi khắp các vùng biển trên thế giới, đã biến mất hoàn toàn nhờ loài Ooze đại dương sinh sôi âm thầm suốt nhiều thập kỷ.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Chuyển bị động によって sang mạch 'biến mất hoàn toàn nhờ...', ngắt phẩy thoáng cho cụm định ngữ số liệu dài; đã đọc xuôi rõ chủ thể và thời gian."
+    },
+    {
+      "jp_start_line": 132,
+      "jp_sentence": "さらにフクロスズメは海洋ウーズが発する独特の臭いが大の苦手で、海上を飛ばせると大抵ポロポロ雀の涙を零し痛々しく苦痛に耐えながら懸命に配達任務を遂行しようとする。",
+      "locked_vietnamese": "Hơn nữa, chim sẻ túi cực kỳ sợ thứ mùi đặc trưng tỏa ra từ Ooze đại dương. Mỗi khi phải bay qua biển, phần lớn chúng đều nhỏ từng giọt nước mắt chim sẻ bé xíu, chịu đựng cơn khó chịu trông rất đáng thương để gắng sức hoàn thành nhiệm vụ chuyển phát.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Tách thành hai câu theo ranh giới nhân–quả và bảo toàn hình ảnh chơi chữ 雀の涙 gắn đúng chủ thể chim sẻ túi; đã đọc xuôi tự nhiên, đúng trường nghĩa."
+    },
+    {
+      "jp_start_line": 264,
+      "jp_sentence": "「よくそんな改造標語がスッと出るな？　まあいい、分かった。実力行使は可能な限り控えよう。私も普通のハネムー……旅行ができるならそれに越した事はない」",
+      "locked_vietnamese": "\"Anh bật ra được cái khẩu hiệu chế kiểu đó cũng nhanh quá nhỉ? Thôi được, em hiểu rồi. Em sẽ hạn chế dùng vũ lực hết mức có thể. Em cũng vậy, nếu có thể đi tuần trăng m... đi du lịch bình thường thì còn gì bằng.\"",
+      "reference": "expression-guide.md Mục 3.3",
+      "note": "Diễn đạt trực diện không lặp đuôi cảm thán rập khuôn, giữ xưng hô em–anh của Hiyori và chuyển mượt cú lỡ lời ハネムー……旅行; đã đọc xuôi đúng khẩu khí."
+    }
+  ]
+}

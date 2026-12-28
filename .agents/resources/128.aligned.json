@@ -1,0 +1,339 @@
+{
+  "chapter": "128",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "128　出航",
+      "vi_text": "# Chương 128: Ra khơi"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "生き返ってからちょうど一年が経った四月の、桜舞う頃。俺とヒヨリは蘇生魔法伝授の恩を返すため、二人でルーシ王国へ出発した。\n\nルーシ王国は旧ロシア領にある国だ。閉鎖的な内陸国でアクセスが悪い。船や蒸気機関車を乗り継ぎ、交通網が無い場所は歩いて、これから１万２千ｋｍもの長旅をする事になる。ヒヨリ曰く二ヵ月前後で到着するだろうという話だ。\n\n蒸気機関車で琵琶湖まで行き、そこからは二人乗りの虎魔獣をレンタルして福岡へ。\n\n福岡に着いたその日のうちに博多湾から出る朝鮮半島行客船の一等客室を取り、ヒヨリは俺にレクチャーしながら早速税関で出国手続きを始めた。青の魔女は要人扱いなので、税関に入るとすぐに一般人とは別のレーンに案内される。\n\nパリッとした服装の保安検査員に一礼され、俺はさり気なくヒヨリの背中に隠れた。",
+      "vi_text": "Tháng Tư, mùa hoa anh đào bay trong gió, tròn một năm kể từ ngày tôi sống lại. Tôi và Hiyori cùng nhau lên đường đến Vương quốc Rus để trả ơn truyền thụ ma pháp hồi sinh.\n\nVương quốc Rus nằm trên lãnh thổ Nga cũ. Đó là một quốc gia nội lục khép kín, đường sá đi lại rất bất tiện. Chúng tôi sẽ phải đổi liên tục giữa tàu thủy và tàu hỏa hơi nước, những nơi không có mạng lưới giao thông thì đi bộ, vượt qua hành trình dài tận 12.000 km phía trước. Theo lời Hiyori, khoảng hai tháng là sẽ tới nơi.\n\nChúng tôi đi tàu hỏa hơi nước đến hồ Biwa, từ đó thuê một con ma thú hổ chở hai người để tới Fukuoka.\n\nNgay trong ngày tới Fukuoka, chúng tôi đặt phòng hạng nhất trên chuyến tàu khách khởi hành từ vịnh Hakata đi bán đảo Triều Tiên, rồi Hiyori vừa hướng dẫn tôi vừa bắt tay làm ngay thủ tục xuất cảnh ở hải quan. Vì Lam Phù Thủy được đối đãi như nhân vật quan trọng, nên vừa bước vào khu hải quan, chúng tôi đã lập tức được dẫn sang lối đi riêng khác với người thường.\n\nKhi một nhân viên kiểm tra an ninh mặc đồng phục chỉnh tề cúi chào, tôi khẽ lách người nấp ra sau lưng Hiyori."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "「こんにちは。パスポートを拝見させて頂きます……青山ヒヨリ様と大利賢師様ですね？」\n\n「ああ」\n\n「ウス……」\n\n「指定魔道具をお持ちでしたらご提示ください」\n\n「ああ。超越者証明証と、こっちが竜炉彫七層型青魔杖キュアノスだ」",
+      "vi_text": "\"Xin chào. Cho phép tôi kiểm tra hộ chiếu... Là Aoyama Hiyori-sama và Oori Kenshi-sama phải không ạ?\"\n\n\"Ừ.\"\n\n\"Vâng...\"\n\n\"Nếu quý vị có mang theo ma cụ thuộc diện chỉ định, xin vui lòng xuất trình.\"\n\n\"Ừ. Đây là thẻ chứng nhận người siêu việt, còn đây là Lam Ma Trượng Bảy Tầng Khắc Lò Phản Ứng Rồng Kyanos.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "「し、試作魔王杖レフィクルとオクタメテオライトです……」\n\nヒヨリがカードと杖を出したのに合わせ、俺も自分の杖と御守りケースに入れたオクタメテオライトの欠片を提出する。\n\n今回の旅立ちに合わせ、キュアノスとレフィクルはセキュリティをアップグレードしている。\n\n無詠唱機構内部の融解再凝固パーツを所有者の血液成分を混ぜた固有色グレムリンに変更する事で、所有者の魔力以外には反応しないようにしたのだ。\n\nつまりキュアノスはヒヨリの魔力でしか魔法を使えないし、レフィクルは俺の魔力でしか魔法を使えない。強力なセキュリティロックだ。",
+      "vi_text": "\"Tr-Trượng Ma Vương Thử Nghiệm Reficul và Oktameteorite ạ...\"\n\nThấy Hiyori đưa ra tấm thẻ và cây trượng, tôi cũng xuất trình cây trượng của mình cùng mảnh Oktameteorite đựng trong hộp bùa hộ mệnh.\n\nNhân chuyến lên đường lần này, Kyanos và Reficul đều đã được nâng cấp hệ thống bảo mật.\n\nBằng cách thay linh kiện nung chảy tái đông đặc bên trong cơ cấu vô niệm sang loại Gremlin màu đặc trưng có pha thành phần máu của chủ sở hữu, tôi đã thiết lập để trượng không phản ứng với bất kỳ ma lực nào ngoài ma lực của chủ nhân.\n\nNói cách khác, Kyanos chỉ có thể dùng ma pháp bằng ma lực của Hiyori, còn Reficul chỉ có thể dùng ma pháp bằng ma lực của tôi. Một khóa bảo mật cực kỳ chắc chắn."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "これなら例え盗まれたり奪われたりしても単なる宝石がついた棒にしかならず、悪用される恐れはない。\n\n自分の杖を他人に持たせる事を嫌がるヒヨリも、嫌な顔をしつつ新たなセキュリティロックを信じキュアノスを渡している。\n\n世界に三本しか無い無詠唱機構魔法杖を調べる保安検査員の手はちょっと震えていた。\n\nフハハハハ、凄かろう凄かろう。核兵器が出国するようなもんだからな。\n\n一本1000億円はくだらない、空前絶後の伝説的名工が作り上げた戦略級魔法杖が二本も！",
+      "vi_text": "Như vậy thì kể cả có bị trộm hay bị cướp mất, chúng cũng chỉ là những cây gậy gắn đá quý bình thường, không lo bị lợi dụng cho mục đích xấu.\n\nNgay cả Hiyori, người rất ghét để người khác cầm trượng của mình, tuy nhăn mặt nhưng vẫn tin vào lớp khóa bảo mật mới mà đưa Kyanos ra.\n\nĐôi tay của nhân viên kiểm tra an ninh hơi run lên khi xem xét loại trượng phép gắn cơ cấu vô niệm chỉ có đúng ba cây trên toàn thế giới.\n\nFuhahaha, lợi hại chứ, lợi hại chứ? Cũng gần như mang vũ khí hạt nhân đi xuất cảnh rồi còn gì.\n\nCó tận hai cây trượng phép cấp chiến lược do bậc thầy chế tác huyền thoại có một không hai làm ra, mỗi cây giá trị không dưới 100 tỷ yên!"
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "……そう考えるとよくこんな簡単な手続きで出国できるな？　まあグダグダ七面倒な手続きを強いられ何日も足止め喰らうよりずっといいけど。\n\n保安検査員は慎重に指定魔道具を調べてから俺達に返却し、冷や汗を拭いていつ爆発するか分からない爆弾を手放したようなホッとした顔をした。\n\n「はい、結構です。ではあちらの透視魔法エリアへどうぞ。お手数ですが、透視を阻害する防御魔法の類はエリアを通過するまでお切りください。お気をつけて」\n\n「ありがとう」\n\n「アス……」",
+      "vi_text": "...Nghĩ vậy mới thấy, sao mình lại có thể xuất cảnh bằng thủ tục đơn giản đến thế được nhỉ? Thôi thì vẫn tốt hơn nhiều so với việc bị bắt làm đủ thứ quy trình rườm rà rồi giữ chân lại mấy ngày liền.\n\nNhân viên kiểm tra an ninh xem xét kỹ lưỡng các ma cụ chỉ định rồi trả lại cho chúng tôi, anh ta lau mồ hôi lạnh với vẻ mặt nhẹ nhõm như vừa buông được quả bom không biết lúc nào sẽ phát nổ.\n\n\"Vâng, ổn rồi ạ. Mời hai vị di chuyển sang khu vực ma pháp thấu thị đằng kia. Xin phiền hai vị tạm tắt các loại ma pháp phòng ngự cản trở khả năng nhìn thấu cho đến khi đi qua khu vực này. Chúc hai vị có chuyến đi an toàn ạ.\"\n\n\"Cảm ơn.\"\n\n\"Cảm ơn ạ...\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "生まれて初めての出国は耳慣れない手続きも多かったが、原理としては前時代と同じだった。\n\n要するに、重要な文化財とか核兵器を国外に持ち出すときはチェックが入る。\n\n危険物を持っていないかもチェックされる。\n\n当然、パスポートチェックと本人確認もある。\n\nX線検査の代わりに透視魔法が使われていたり、チェックリストが魔法時代に合うよう変えられているだけだ。別に身構えるほどの事は無かった。",
+      "vi_text": "Lần đầu tiên xuất cảnh trong đời có nhiều thủ tục lạ tai, nhưng về nguyên lý thì vẫn giống thời đại trước.\n\nNói ngắn gọn, khi mang di sản văn hóa quan trọng hay vũ khí hạt nhân ra nước ngoài thì sẽ bị kiểm tra.\n\nHọ cũng kiểm tra xem có mang theo vật phẩm nguy hiểm hay không.\n\nĐương nhiên cũng có kiểm tra hộ chiếu và xác minh danh tính.\n\nChỉ là ma pháp thấu thị được dùng thay cho kiểm tra bằng tia X, và danh mục kiểm tra được điều chỉnh cho phù hợp với thời đại ma pháp. Không có gì đáng để tôi phải căng thẳng cả."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "出国審査を済ませたら、さっさと乗船する。煙突を生やした黒塗りの蒸気船は時代を逆行したかのようだが、今はこれが最先端。タラップを踏んで船に乗り一等客室の扉を開ければ、そこにはホテルさながらのゆったりした空間が広がっていた。\n\nキングサイズのベッドが一つ、冷蔵庫とクローゼットも一つずつ。文机に固定されたランプには魔法火が灯っている。壁にはよく分からん前衛的な絵画が掛けられているオシャレぶり。\n\nとりあえず冷蔵庫とクローゼットと引き出しの中に何が入っているのか漁る俺を尻目に、ヒヨリは持ち込んだ手荷物を備え付けの金庫にしまった。\n\n「あんま何も入ってないな。窓でっけー。でも開かないな……？　いや潮風で内装傷んだら困るのか」\n\n「大利は客船に乗るの初めてか？」",
+      "vi_text": "Hoàn tất thủ tục xuất cảnh, chúng tôi nhanh chóng lên tàu. Con tàu hơi nước sơn đen với ống khói nhô lên trông như đi ngược thời đại, nhưng hiện giờ đây lại là công nghệ tiên tiến nhất. Khi tôi bước qua cầu thang lên tàu rồi mở cửa phòng hạng nhất, một không gian rộng rãi không khác gì khách sạn hiện ra trước mắt.\n\nMột chiếc giường cỡ lớn, một tủ lạnh và một tủ quần áo. Chiếc đèn gắn cố định trên bàn viết thắp sáng bằng ngọn lửa ma pháp. Trên tường còn treo một bức tranh theo trường phái tiên phong khó hiểu, trông khá thời thượng.\n\nMặc kệ tôi đang lục lọi xem trong tủ lạnh, tủ quần áo và ngăn kéo có gì, Hiyori cất hành lý xách tay mang theo vào chiếc két sắt lắp sẵn trong phòng.\n\n\"Không có gì mấy nhỉ. Cửa sổ to quá. Nhưng lại không mở được...? À, chắc sợ gió biển làm hỏng nội thất.\"\n\n\"Đây là lần đầu Oori đi tàu khách à?\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「漁船は乗った事ある。でかい船ってあんま揺れないんだな」\n\n「出航すればもう少し揺れるだろう」\n\n二人で窓の外から見える博多湾の風景を眺めながらアレコレ喋くっていると、妙な物を見つけた。\n\n海面にビニールゴミが漂っているのだ。\n\nグレムリン災害直後の動乱期ならいざ知らず、ビニールの生産が途絶えて80年も経っているのにまだこんなゴミが浮いているとは。",
+      "vi_text": "\"Anh từng đi tàu đánh cá rồi. Tàu lớn thì không bị rung lắc mấy nhỉ.\"\n\n\"Ra khơi rồi chắc sẽ rung lắc hơn một chút đấy.\"\n\nTrong lúc hai đứa vừa ngắm cảnh vịnh Hakata qua ô cửa sổ vừa trò chuyện đủ thứ, tôi bắt gặp một vật kỳ lạ.\n\nTrên mặt biển có rác thải nilon đang trôi nổi.\n\nNếu là thời kỳ hỗn loạn ngay sau thảm họa Gremlin thì còn dễ hiểu, đằng này việc sản xuất nilon đã chấm dứt suốt 80 năm rồi mà thứ rác này vẫn còn nổi trên biển."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「前時代の負の遺産だよな……」\n\n「何の話だ？　……ああ、アレは違う。ビニールじゃない。海洋ウーズの死骸だ」\n\n「なんだそれ？　いやなんかで聞いた覚えあるような無いような」\n\nヒヨリの話によると、海洋ウーズ問題は近年深刻化の一途をたどり、臨海地域を抱える国家間で何度も話し合いの場が持たれているという。\n\n海洋ウーズというのは海に住むスライムの事だ。クラゲのように海面を漂い、目に付いた無生物を何でも食べる。前時代、世界中の海に漂っていた1億5000万トン（東京ドーム120万杯ぶん）にも及ぶ膨大な海洋ゴミは何十年もかけてじわじわ繁殖した海洋ウーズによって綺麗に消えた。",
+      "vi_text": "\"Đúng là di sản tiêu cực của thời đại trước nhỉ...\"\n\n\"Anh nói chuyện gì thế? ...À, thứ đó không phải đâu. Không phải nilon. Là xác của Ooze đại dương đấy.\"\n\n\"Cái gì thế? Mà khoan, hình như anh từng nghe ở đâu đó rồi, nhưng cũng không rõ nữa.\"\n\nTheo lời Hiyori, vấn đề Ooze đại dương những năm gần đây ngày càng nghiêm trọng, các quốc gia có vùng ven biển đã nhiều lần tổ chức họp bàn về chuyện này.\n\nOoze đại dương là một loài Slime sống ở biển. Chúng trôi dạt trên mặt nước như sứa và ăn bất cứ vật vô sinh nào lọt vào tầm mắt. Lượng rác thải đại dương khổng lồ từ thời đại trước, lên tới 150 triệu tấn (tương đương 1,2 triệu lần sức chứa của Tokyo Dome) trôi nổi khắp các vùng biển trên thế giới, đã biến mất hoàn toàn nhờ loài Ooze đại dương sinh sôi âm thầm suốt nhiều thập kỷ."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "では地球に美しい海が戻ったのかといえば、そんな事はない。\n\n海洋ウーズは食物連鎖の下位に位置し、海に住む魔物たちの餌になるのだが、奴らはブヨブヨした厚い皮をもつ。\n\n海の捕食者たちは海洋ウーズの中身だけ食べ、不味くて消化しにくいブヨブヨの皮を吐き出す。\n\nすると大量の海洋ゴミの代わりに、大量の海洋ウーズの皮が海を漂う事になる。\n\n海はクラゲの死体のような半透明のぶよぶよの皮だらけ。大シケの翌朝に海岸線を歩くとまるで浜が分厚いビニールに覆われたような嫌な光景を拝むハメになるとか。",
+      "vi_text": "Vậy Trái Đất có lấy lại được vùng biển trong xanh hay không? Hoàn toàn không.\n\nOoze đại dương nằm ở tầng thấp trong chuỗi thức ăn và là mồi cho các loài ma vật sống dưới biển, nhưng chúng lại có một lớp da dày mềm nhũn.\n\nCác loài săn mồi dưới biển chỉ ăn phần ruột bên trong của Ooze đại dương, rồi nhả lại lớp da mềm nhũn vừa dở vừa khó tiêu.\n\nKết quả là thay vì một lượng lớn rác thải biển, giờ đây lại có vô số lớp da Ooze đại dương trôi nổi khắp mặt biển.\n\nMặt biển đầy rẫy những lớp da bán trong suốt mềm nhũn trông như xác sứa. Nghe nói nếu đi dọc bờ biển vào sáng hôm sau một trận biển động lớn, người ta sẽ phải chứng kiến cảnh tượng khó chịu như thể cả bãi cát bị một lớp nilon dày phủ kín."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "漂着した海洋ウーズの死骸は浜辺の生き物を窒息させてしまうし、蒸気船のスクリューに絡まり故障の原因になる。単純に景観も悪くする。\n\nさらにフクロスズメは海洋ウーズが発する独特の臭いが大の苦手で、海上を飛ばせると大抵ポロポロ雀の涙を零し痛々しく苦痛に耐えながら懸命に配達任務を遂行しようとする。\n\nフクロスズメ愛好家から海洋ウーズは目の敵にされ、岸に打ち上げられた海洋ウーズやその皮は専らその手の慈善団体によって撤去されている。\n\nそんな百害あって一利ある海洋ウーズ最大の利点は、皮が微量の魔力回復成分を含んでいる事だ。\n\n成分を抽出し集めれば立派な魔力回復薬になる。",
+      "vi_text": "Xác Ooze đại dương dạt vào bờ làm chết ngạt các sinh vật ven biển, đồng thời quấn vào chân vịt tàu hơi nước gây hỏng hóc. Đơn thuần là chúng còn làm xấu cảnh quan nữa.\n\nHơn nữa, chim sẻ túi cực kỳ sợ thứ mùi đặc trưng tỏa ra từ Ooze đại dương. Mỗi khi phải bay qua biển, phần lớn chúng đều nhỏ từng giọt nước mắt chim sẻ bé xíu, cố nén nỗi khổ sở trông rất đáng thương để gắng sức hoàn thành nhiệm vụ chuyển phát.\n\nNhững người yêu thích chim sẻ túi coi Ooze đại dương như cái gai trong mắt, nên phần lớn Ooze đại dương cùng lớp da dạt vào bờ đều do các tổ chức từ thiện kiểu đó đứng ra dọn dẹp.\n\nƯu điểm lớn nhất của loài Ooze đại dương có trăm cái hại mà chỉ được một cái lợi này là lớp da của chúng chứa một lượng nhỏ thành phần hồi phục ma lực.\n\nChiết xuất và gom thành phần đó lại sẽ tạo thành thuốc hồi phục ma lực thực thụ."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "が、１万円分の魔力回復薬の抽出にかかるコストは約30万円。\n\n三十年以上研究が続けられ、幾度となくコストダウンが繰り返された到達点がそれだ。\n\n海洋ウーズは邪魔で邪魔で仕方ないのに、処分費用ばかりがかさむ。\n\n魔物学者と魔法薬学者は「まとめて積み上げて数百年から千年ほど放置すれば、自然に分解され薬効成分の塊が残る」と気の長い結論を出し、海の厄介者問題に半ば匙を投げているとか。\n\n「じゃあ千年ぐらい経ったら魔力回復薬の原料が地層みたいに出来上がってるって事か。ロマンだなー。良いじゃん」",
+      "vi_text": "Thế nhưng, chi phí để chiết xuất lượng thuốc hồi phục ma lực trị giá 10.000 yên lại tốn khoảng 300.000 yên.\n\nĐó là kết quả sau hơn ba mươi năm nghiên cứu liên tục và vô số lần cắt giảm chi phí.\n\nOoze đại dương đã vô cùng phiền toái, vậy mà chi phí xử lý lại chỉ ngày càng tốn kém.\n\nNghe nói các nhà ma vật học và nhà dược học ma pháp đã đưa ra một kết luận dài hơi rằng \"chỉ cần gom chất thành đống rồi bỏ mặc khoảng vài trăm đến một nghìn năm, chúng sẽ tự phân hủy và để lại khối thành phần dược tính\", coi như đã nửa phần buông xuôi trước vấn đề rắc rối ngoài biển này.\n\n\"Vậy nghĩa là khoảng một nghìn năm nữa, nguyên liệu làm thuốc hồi phục ma lực sẽ tích tụ thành cả một tầng địa chất à. Nghe lãng mạn đấy chứ. Tốt mà.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「良くないだろ。普通の人間に千年先を見据えた計画は長すぎる。問題は今起きているんだ」\n\n長い歴史の流れを感じてしみじみしていると、ヒヨリは冷静にツッコミを入れてきた。\n\nまあね。十年スパンの政策でも気が長いと言われるのに、千年計画なんて夢のまた夢だろう。\n\nしかしちっぽけな人間の尺度にこだわるのは浅い。地質学的に考えればむしろ短期的に結果がでるとすら言える。\n\n「海洋ウーズの死骸はそのうちグアノみたいになるんじゃないか」",
+      "vi_text": "\"Tốt cái gì mà tốt. Với người bình thường thì kế hoạch tính tới nghìn năm sau quá dài rồi. Vấn đề đang xảy ra ngay lúc này đây.\"\n\nKhi tôi đang trầm ngâm cảm nhận dòng chảy dài lâu của lịch sử, Hiyori liền bình tĩnh bắt bẻ lại.\n\nCũng đúng thôi. Ngay cả chính sách tầm nhìn mười năm còn bị chê là quá dài hơi, nói gì đến kế hoạch nghìn năm, đúng là chuyện viển vông.\n\nThế nhưng nếu chỉ bám theo thước đo nhỏ bé của con người thì thật thiển cận. Xét theo góc độ địa chất học, thậm chí có thể nói như thế là thu được kết quả trong ngắn hạn rồi.\n\n\"Không chừng mai mốt xác Ooze đại dương sẽ biến thành thứ giống guano đấy.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「グアム？」\n\n「グアノ。カモメとかの海鳥の糞が積もって化石化した硝石塚みたいなやつ。窒素肥料とか火薬の原料として採掘されまくって近代工業を支えたとかなんとか。いや俺もそんな詳しくないけど」\n\n石炭も石油も、元々は太古の生物だった。\n\n積もり積もった生物の営みは時を越えて未来に豊富な資源をもたらしてくれる。\n\nサターイシュ真地核論然り、動物と魔物の置き換え然り、地球は長い年月を費やしゆっくりと魔法という新環境に順応していっている。",
+      "vi_text": "\"Guam?\"\n\n\"Guano. Là mấy gò khoáng chất giống diêm tiêu hình thành từ phân chim biển như mòng biển tích tụ lâu ngày rồi hóa thạch ấy. Nghe bảo từng được khai thác rầm rộ làm phân đạm với nguyên liệu thuốc súng, góp phần nâng đỡ nền công nghiệp hiện đại hay gì đó. Mà anh cũng không rành mấy đâu.\"\n\nCả than đá lẫn dầu mỏ vốn dĩ đều là sinh vật thời thái cổ.\n\nHoạt động sống của sinh vật tích tụ qua năm tháng sẽ vượt thời gian để mang lại nguồn tài nguyên dồi dào cho tương lai.\n\nThuyết Chân Địa Hạch Sataish cũng vậy, sự thay thế giữa động vật và ma vật cũng thế, Trái Đất đang dành nhiều năm tháng để từ từ thích nghi với môi trường mới mang tên ma pháp."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "海洋ウーズ問題も長大な地球史の中の流れの一つに過ぎない。\n\nせっかく寿命が凄まじく延びているんだ。目先の問題にカリカリしても仕方ない。\n\n千年後に形成されているであろう、魔力回復薬原料鉱床を見るのを楽しみに待とうじゃないか。\n\n「悟ったような顔をしているが、お前にとっても他人事じゃないからな？　海洋ウーズのせいで貿易船が事故を起こして積荷が沈む事もある。去年、注文した中国産の大粒グレムリンが届かなかったのもそうだ」\n\n「おのれ海洋ウーズ！」",
+      "vi_text": "Vấn đề Ooze đại dương cũng chỉ là một dòng chảy trong lịch sử lâu dài của Trái Đất.\n\nTuổi thọ của mình đã kéo dài ra khủng khiếp như thế này rồi. Cáu kỉnh vì mấy chuyện trước mắt cũng có giải quyết được gì đâu.\n\nHãy háo hức chờ đến ngày được tận mắt thấy mỏ nguyên liệu thuốc hồi phục ma lực hình thành sau một nghìn năm nữa nào.\n\n\"Anh đang làm vẻ mặt như đã giác ngộ đấy, nhưng chuyện này cũng không phải việc của người ngoài đâu nhé? Đã có trường hợp tàu buôn gặp tai nạn vì Ooze đại dương rồi chìm mất cả hàng hóa đấy. Năm ngoái, mấy viên Gremlin cỡ lớn của Trung Quốc anh đặt mua không về tới nơi cũng là vì thế.\"\n\n\"Khốn kiếp, lũ Ooze đại dương!\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "許せねぇ。世界各国は一致団結して速やかに海洋ウーズ問題の解決にあたるべき！\n\n対応遅いよ何やってんの！？　国民は今まさに！　困ってるんです！\n\n俺は真剣に怒っているのに、ヒヨリは面白そうに笑った。\n\n不思議なもので、険の取れたヒヨリの穏やかな笑顔を見ていると怒りも引いていく。\n\n旅はまだ始まったばかりなのに、既にちょっと楽しい。たまには二人で外国旅行も悪く無いな。",
+      "vi_text": "Không thể tha thứ. Các nước trên thế giới phải đoàn kết lại, nhanh chóng bắt tay giải quyết vấn đề Ooze đại dương mới phải!\n\nXử lý chậm chạp quá đấy, đang làm trò gì vậy hả!? Người dân ngay lúc này! Đang gặp khó khăn đây này!\n\nTôi đang tức giận nghiêm túc vậy mà Hiyori lại bật cười đầy thích thú.\n\nKỳ lạ là khi nhìn nụ cười dịu dàng, không còn chút nét sắc lạnh nào của Hiyori, cơn giận trong tôi cũng dần lắng xuống.\n\nChuyến đi mới chỉ bắt đầu mà tôi đã thấy hơi vui rồi. Thỉnh thoảng hai đứa đi du lịch nước ngoài cùng nhau cũng không tệ chút nào."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "やがて汽笛が長く鳴り響き、船が動き出す。\n\n出航、そして出国だ。\n\n樺太経由の北ルートではなく、釜山経由の南ルートでルーシ王国を目指すのは、ツバキの目撃情報がこっちにあったから。\n\n上手く居場所を掴めたら、セキタンから預かった植物油の詰め合わせを届けてやりたい。\n\n奥多摩で育った俺のペットの最後の一匹は元気でやっているだろうか？",
+      "vi_text": "Một lát sau, hồi còi tàu vang lên kéo dài và con tàu bắt đầu chuyển động.\n\nRa khơi, và xuất cảnh.\n\nLý do chúng tôi chọn tuyến đường phía nam qua Busan thay vì tuyến phía bắc qua Sakhalin để đến Vương quốc Rus là vì có thông tin nhìn thấy Tsubaki ở hướng này.\n\nNếu tìm ra được tung tích của con bé, tôi muốn trao tận tay bộ dầu thực vật mà Sekitan nhờ gửi.\n\nKhông biết bé thú cưng cuối cùng từng lớn lên ở Okutama của tôi giờ có đang sống khỏe không?"
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "これから二ヵ月は続くだろう旅路に思いを馳せていると、ヒヨリはポツリと呟いた。\n\n「旅の間、何も事件が起きなければいいんだが。私は大利とゆっくり旅を楽しみたいよ」\n\n「心配性だな。旅行するだけで事件に遭うわけないだろ」\n\n「そう思いたい。でも大利と過ごしていると何かと事件に巻き込まれる気がする」\n\n「濡れ衣！」",
+      "vi_text": "Đang mải nghĩ về chặng đường có lẽ sẽ kéo dài suốt hai tháng phía trước, tôi nghe Hiyori khẽ lẩm bẩm.\n\n\"Mong là trong suốt chuyến đi sẽ không xảy ra biến cố gì. Em muốn thong thả tận hưởng chuyến du lịch cùng Oori mà.\"\n\n\"Em hay lo xa quá đấy. Chỉ đi du lịch thôi thì làm gì có chuyện gặp sự cố được.\"\n\n\"Em cũng muốn nghĩ thế. Nhưng mỗi lần ở bên Oori, em lại có cảm giác kiểu gì cũng bị cuốn vào đủ thứ rắc rối.\"\n\n\"Oan uổng quá!\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "俺とヒヨリは死んでる期間を除くと七年ぐらいの付き合いだ。\n\n確かに色々あったが、そんなに事件だらけってほどでもないだろ。\n\n改めて指折り今までの事件を数えてみる。\n\n七年の間に起きた事件なんて大怪獣上陸、竜の魔女の誘拐、キノコパンデミック、継火放火ックス、盲腸手術、荒瀧組襲撃、魔王出現、黒船来航、人魚の魔女の手術、東京降誕祭クリスマス地震、ゾンビパニック、死亡、蘇生、継火封印解除騒動、ティアマト飛来、二代目入間封印ぐらいだ。\n\n…………。",
+      "vi_text": "Tôi và Hiyori, nếu trừ khoảng thời gian tôi đã chết ra, thì cũng quen biết nhau được khoảng bảy năm rồi.\n\nĐúng là từng có nhiều chuyện xảy ra, nhưng đâu đến mức ngập trong biến cố như thế chứ.\n\nTôi thử bấm đốt ngón tay đếm lại những sự cố đã xảy ra từ trước đến nay.\n\nNhững sự cố xảy ra trong suốt bảy năm cũng chỉ có Đại Quái Thú đổ bộ, vụ bắt cóc Long Phù Thủy, đại dịch nấm, vụ mây mưa phóng hỏa của Kế Hỏa, ca mổ ruột thừa, vụ tập kích của Băng Arataki, Ma Vương xuất hiện, Tàu Đen cập bến, ca phẫu thuật cho Nhân Ngư Phù Thủy, trận động đất Lễ Giáng sinh Tokyo, cuộc khủng hoảng zombie, cái chết, hồi sinh, vụ náo loạn giải phong ấn Kế Hỏa, Tiamat bay tới, với vụ phong ấn Iruma đời thứ hai thôi.\n\n......"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "事件多すぎないか？　七年間で人生七回分ぐらいの事件が起きてるぞ。一体どうなってるんだ俺の人生は。\n\n「分かった、確かに事件は起きるかも知れん。けど、できるだけ回避する方向でいこう」\n\n「回避できるのか？」\n\n「回避率は上げられるだろ。俺も変な事しないように心がけるからさ、ヒヨリもできるだけ暴力無しでいこう。\n\nおかしな事をしない。破壊しない。シバかない。",
+      "vi_text": "Không phải là hơi quá nhiều sự cố rồi à? Trong bảy năm mà số biến cố xảy ra nhiều ngang bảy kiếp người cộng lại rồi. Rốt cuộc cuộc đời tôi làm sao thế này.\n\n\"Anh hiểu rồi, đúng là có khả năng sẽ xảy ra sự cố. Nhưng hai đứa mình hãy cố gắng né tránh tối đa nhé.\"\n\n\"Liệu có tránh được không?\"\n\n\"Tỉ lệ né tránh thì tăng lên được chứ. Anh cũng sẽ chú ý không làm chuyện kỳ quặc, nên Hiyori cũng cố gắng hạn chế dùng bạo lực hết mức nhé.\n\nKhông làm chuyện kỳ quặc. Không phá hoại. Không đánh người."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "『おはし』を心がけていこうぜ」\n\n「よくそんな改造標語がスッと出るな？　まあいい、分かった。実力行使は可能な限り控えよう。私も普通のハネムー……旅行ができるならそれに越した事はない」\n\n「だろ」\n\n話はまとまった。ルーシ王国のクォデネンツ調査周りでは流石にひと悶着ありそうだけど、何もそこに辿り着くまでの間に揉め事を起こす必要はない。\n\nまずは真韓民国の釜山港まで十時間。他の乗客と揉めないよう、一等客室で大人しくしていよう。",
+      "vi_text": "Hãy cùng ghi nhớ khẩu hiệu 'Ba Không' nào.\"\n\n\"Anh bật ra được cái khẩu hiệu chế kiểu đó cũng nhanh quá nhỉ? Thôi được, em hiểu rồi. Em sẽ hạn chế dùng vũ lực hết mức có thể. Em cũng vậy, nếu có thể đi tuần trăng m... đi du lịch bình thường thì còn gì bằng.\"\n\n\"Đúng không nào.\"\n\nThế là thống nhất xong. Quanh vụ điều tra Quodenents ở Vương quốc Rus thì chắc khó tránh khỏi một phen rắc rối, nhưng hoàn toàn không cần thiết phải gây chuyện trên đường đến đó.\n\nTrước mắt là mười tiếng nữa mới tới cảng Busan của Chân Hàn Dân Quốc. Để không gây xích mích với những hành khách khác, tôi sẽ ngoan ngoãn ở yên trong phòng hạng nhất."
+    }
+  ]
+}

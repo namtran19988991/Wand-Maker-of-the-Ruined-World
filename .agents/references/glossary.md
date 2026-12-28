@@ -154,6 +154,8 @@
 | 神聖幾何学64テトラヒドロン | **Khối hình học thần thánh 64 mặt tứ diện** | Cấu trúc ghép đá | Dạng đơn giản nhất và có hiệu năng thấp nhất trong phương pháp gia công ghép đá, được thử nghiệm sản xuất hàng loạt tại xưởng Gremlin ở nhánh IF 59 |
 | 発音不可音 | **Âm không thể phát âm** | Khái niệm ma pháp | Âm thanh đặc thù trong ma pháp ngữ mà người thường không thể phát âm; chỉ người siêu việt, một số ma nhân mang dòng máu người siêu việt hoặc tế cụ nghi thức ma pháp nhạc khí mới tạo ra được. |
 | 保有魔力 | **lượng ma lực sở hữu** | Khái niệm ma pháp | Tổng lượng ma lực tối đa mà một cá thể sở hữu (tính theo đơn vị K), có thể tăng lên nhờ rèn luyện ma lực. |
+| 超越者証明証 | **Thẻ chứng nhận người siêu việt** | Chứng nhận hệ thống | Thẻ chứng nhận định danh chính thức dành cho Người siêu việt, được xuất trình cùng các ma cụ chỉ định khi làm thủ tục xuất nhập cảnh. |
+| 透視魔法 | **Ma pháp thấu thị** | Ma pháp | Ma pháp nhìn xuyên thấu bên trong vật thể hoặc cơ thể, dùng trong chẩn đoán y tế và thay thế kiểm tra tia X tại cổng an ninh hải quan (ghi bù tiền lệ Ch 43, 88, 128). |
 
 ---
 
@@ -371,6 +373,7 @@
 | 幽霊魔物 | **Ma vật hồn ma** | Nhóm ma vật | Nhóm ma vật hệ hồn ma (như Specter hạng Ất 1 hay các loài hạng Giáp 3), nguồn tạo ra Gremlin hồn ma khi tiêu diệt bằng ma pháp trừ tà (Chương 119, 120, 123). |
 | 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59) |
 | 羽化 | **lột xác** | Đặc tính sinh học | Quá trình kỳ giông lửa trưởng thành và chuyển hóa sang hình dạng con người. |
+| 海洋ウーズ | **Ooze đại dương** | Ma vật (Slime biển) | Loài Slime sống ngoài biển ăn rác thải vô sinh nhưng để lại lớp da mềm nhũn khó tiêu gây ô nhiễm bờ biển và tắc chân vịt tàu; da chứa lượng nhỏ thành phần hồi phục ma lực. |
 
 ---
 
@@ -439,6 +442,7 @@
 | 魔女党 | **Đảng Phù Thủy** | Chính đảng | Tổ chức chính trị mà Tri Chu Phù Thủy có thể liên hệ để đưa hồ sơ phân tích Gremlin Ma Vương vào chương trình nghị sự hội nghị thượng đỉnh (Chương 126). |
 | 新日本政府 | **Chính phủ Tân Nhật Bản** | Chính phủ | Chính phủ Nhật Bản mới được thành lập sau thảm họa; ban đầu Đảng Phù Thủy chuyển thẳng từ Hội đồng Phù thủy sang cầm quyền. |
 | アラクネグループ (Arachne Group) | **Tập đoàn Arachne** | Tập đoàn kinh tế | Tập đoàn do Tri Chu Phù Thủy làm CEO, trụ sở tại thành phố Wakaba, lấy thương hiệu thời trang tơ nhện làm nòng cốt; sở hữu xưởng làm sáo phép của Kanzaki và thường mua lại các doanh nghiệp gặp khó khăn. |
+| キノコパンデミック | **Đại dịch nấm** | Thảm họa / Biến cố | Đại dịch truyền nhiễm quy mô lớn do nấm gây ra khiến đô thị phải phong tỏa (ghi bù tiền lệ Ch 88, 96, 109, 128). |
 
 ---
 
@@ -507,6 +511,7 @@
 | 高峯文化会館 | **Nhà Văn Hóa Takamine** | Công trình kiến trúc | Nhà văn hóa lớn tại Quận Minato đặt theo tên thật Takamine của Hấp Huyết Pháp Sư để tưởng nhớ ông; có vị thế tương đương Nippon Budokan thời trước, nơi tổ chức sự kiện lớn và phiên đấu giá quốc tế. |
 | フィジー島 / フィジー諸島 | **Đảo Fiji / Quần đảo Fiji** | Địa danh | Nước lớn ở châu Đại Dương có 300.000 dân, đồng thời là khu quần cư cộng sinh với hơn 8.000 cá thể Aikalevu; điểm hội quân của Địa Ngục Phù Thủy, Conrad và Lam Phù Thủy. |
 | エロマンガ島 | **Đảo Eromanga** | Địa danh | Hòn đảo cách đảo chính Fiji khoảng 700 km về phía tây, nơi pháp sư khiển rối đương đại cai trị với tư cách 'nhà vua' từ khoảng 80 năm trước; giữ nguyên tên Eromanga để bảo toàn trò chơi chữ tiếng Nhật ở Ch 121. |
+| 真韓民国 | **Chân Hàn Dân Quốc** | Quốc gia | Quốc gia trên bán đảo Triều Tiên trong thế giới hậu Thảm họa Gremlin, có cảng Busan là điểm dừng tuyến tàu khách từ vịnh Hakata. |
 
 ---
 
@@ -630,3 +635,4 @@
 | 花葬 | **hoa táng** | Nghi thức | Hình thức tang lễ do tộc Alraune thực hiện. |
 | 競争排除平和 | **hòa bình loại trừ cạnh tranh** | Khái niệm | Dùng ma vật vô hại chiếm lãnh địa sinh thái để loại ma vật có hại, ngăn ma vật tự phát sinh (Ch 119). |
 | マーキン法 | **Luật Makin** | Luật lệ | Bộ luật do Makin ban hành trên đảo Eromanga, quy định thú cưng được giải phóng khi người nuôi chết (Chương 122). |
+| 前時代 | **Thời đại trước** | Niên đại | Thời kỳ văn minh điện năng trước khi Thảm họa Gremlin xảy ra (ghi bù tiền lệ Ch 122, 126, 128). |

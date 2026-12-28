@@ -54,7 +54,7 @@
 | 魔法暴走魔法 | **Ma pháp gây bạo phát ma lực** | Ma pháp đặc thù | Ma pháp của nữ phù thủy băng Arataki, làm rối loạn khả năng kiểm soát ma lực của đối phương khiến đại ma pháp bị bạo phát thành vũ khí hủy diệt chính người dùng. |
 | 魔法暴走 | **Bạo phát ma lực** | Hiện tượng ma pháp | Hiện tượng ma lực của mục tiêu mất kiểm soát hoặc bùng phát dữ dội; chuẩn hóa dịch là 'bạo phát ma lực' thay vì 'bạo phát ma pháp'. |
 | 疑似餌 (Gijie) | **Mồi nhử** | Ma pháp / Sử ma | Con rối mồi nhử do Tri Chu Phù Thủy điều khiển bằng tơ, hiện ra hình dáng người thân thiết hoặc yêu thương nhất trong mắt người nhìn. |
-| 魔力鍛錬法 | **Phương pháp rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
+| 魔力鍛錬法 / 魔力鍛錬 | **Phương pháp rèn luyện ma lực / rèn luyện ma lực** | Khái niệm ma pháp | Phương pháp rèn luyện giúp tăng lượng ma lực sở hữu, do nhóm nghiên cứu Khoa Biến dị của Đại Học Ma Pháp Tokyo phát hiện và công bố. |
 | 魔法文字 (Mahou Moji) | **Ký tự ma pháp** | Khái niệm ma pháp | Hệ thống chữ viết / ký tự của ma pháp ngữ được Mỹ phát hiện nhờ nghiên cứu Tích Trượng Liên Hoàn Mobius Hariti. |
 | 修辞記号 | **Ký hiệu tu từ** | Khái niệm ma pháp | Ký hiệu bổ nghĩa trong ký tự ma pháp dùng để tùy chỉnh uy lực, phạm vi, thời gian, mục tiêu mà không làm biến đổi ý nghĩa gốc của câu chú. |
 | 帰還魔法 | **Ma pháp trở về** | Ma pháp không gian | Ma pháp học từ phái đoàn Mỹ; cho phép cá nhân tức thì quay về điểm đã đánh dấu một chiều từ bất kỳ đâu, tiêu hao 140K ma lực. |
@@ -153,6 +153,7 @@
 | 寄石(よせいし)加工法 / 寄石細工 | **Phương pháp gia công ghép đá / Chế tác ghép đá** | Kỹ thuật gia công | Kỹ thuật do Oori phát minh trong nhánh IF 59, cắt và lắp ghép các viên Gremlin hạt nhỏ thành khối hình học để hoạt động như một viên Gremlin cỡ lớn |
 | 神聖幾何学64テトラヒドロン | **Khối hình học thần thánh 64 mặt tứ diện** | Cấu trúc ghép đá | Dạng đơn giản nhất và có hiệu năng thấp nhất trong phương pháp gia công ghép đá, được thử nghiệm sản xuất hàng loạt tại xưởng Gremlin ở nhánh IF 59 |
 | 発音不可音 | **Âm không thể phát âm** | Khái niệm ma pháp | Âm thanh đặc thù trong ma pháp ngữ mà người thường không thể phát âm; chỉ người siêu việt, một số ma nhân mang dòng máu người siêu việt hoặc tế cụ nghi thức ma pháp nhạc khí mới tạo ra được. |
+| 保有魔力 | **lượng ma lực sở hữu** | Khái niệm ma pháp | Tổng lượng ma lực tối đa mà một cá thể sở hữu (tính theo đơn vị K), có thể tăng lên nhờ rèn luyện ma lực. |
 
 ---
 
@@ -275,6 +276,7 @@
 | 盗難防止呪い機構 / 呪い機構 | **Cơ chế nguyền rủa chống trộm / Cơ chế nguyền rủa** | Cơ chế trượng phép | Cơ chế nguyền rủa gắn vào trượng phép để chống trộm (từng xuất hiện ở Ch 76, 88), thực chất là dạng tùy chỉnh trang bị chuyên dụng nên không phù hợp với trượng mang đi đấu giá. |
 | 金科玉杖 (きんかぎょくじょう) | **Kim Khoa Ngọc Trượng** | Trượng phép | Trượng phép cao cấp do Oori Kenshi (0933) chế tác riêng cho phiên đấu giá quốc tế tại Tokyo, tích hợp cơ cấu vô niệm chính thức ra mắt lần đầu, giá chốt tối thiểu 5 tỷ yên kèm giấy bảo đảm của Lam Phù Thủy. |
 | 防魔服 | **Trang phục kháng ma pháp** | Trang bị | Trang phục kháng ma pháp kết tinh công nghệ Mỹ làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold, có độ co giãn cao chịu được biến hình qua lại giữa rồng và người. |
+| アーティファクト | **tạo tác** | Khí cụ đặc biệt | Di vật/khí cụ siêu công nghệ hoặc ma pháp đặc thù có nguồn gốc bí ẩn (như Quodenents của Vương quốc Rus). |
 
 ---
 
@@ -368,6 +370,7 @@
 | スペクター | **Specter** | Ma vật hạng Ất 1 | Ma vật hồn ma hạng Ất 1; bình thường tấn công con người hút sinh khí đến chết nhưng hiền lành khi no bụng; đang được Mamono-kun thử nghiệm nuôi theo đàn đầu tiên trong lịch sử tại trang trại ma thú vùng núi Chichibu (Chương 123). |
 | 幽霊魔物 | **Ma vật hồn ma** | Nhóm ma vật | Nhóm ma vật hệ hồn ma (như Specter hạng Ất 1 hay các loài hạng Giáp 3), nguồn tạo ra Gremlin hồn ma khi tiêu diệt bằng ma pháp trừ tà (Chương 119, 120, 123). |
 | 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59) |
+| 羽化 | **lột xác** | Đặc tính sinh học | Quá trình kỳ giông lửa trưởng thành và chuyển hóa sang hình dạng con người. |
 
 ---
 
@@ -579,6 +582,7 @@
 | 蒸着積層法 | **Phương pháp lắng đọng xếp lớp** | Kỹ thuật chế tạo | Phương pháp chế tạo mới ra đời từ việc phân tích Gremlin nung chảy tái đông đặc của Gremlin Ma Vương, chồng nhiều lớp Gremlin mỏng lên nhau và phát triển thành cơ chế hoàn trả (Ch 120). |
 | 魔力通信機 | **Máy liên lạc ma lực** | Thiết bị công nghệ | Thiết bị liên lạc vận hành bằng ma lực; Oori dự đoán khi kết hợp với máy tính ma lực sẽ tạo ra được điện thoại thông minh (Chương 126). |
 | 魔力動力源 | **Nguồn năng lượng ma lực** | Công nghệ năng lượng | Nguồn năng lượng vận hành bằng ma lực chuyển đổi từ Gremlin để thay thế dầu mỏ chạy động cơ hơi nước, một trong ba trụ cột tái thiết nền văn minh (Chương 126). |
+| 四次元構造体 | **khối cấu trúc bốn chiều** | Cấu trúc không gian | Dạng kết cấu hình học vượt ngoài trí tuệ con người của tạo tác Quodenents (Ch 127). |
 
 ---
 
@@ -606,6 +610,8 @@
 | 奥多摩水遊び / 水遊び | **buổi đi chơi sông ở Okutama / buổi đi chơi sông** | Sự kiện / Cụm từ lặp lại | Sự kiện đi chơi sông hằng năm ngày 15/8 giữa Oori Kenshi và Hiyori tại Okutama; thống nhất dịch 'chơi sông' (không dịch 'chơi nước') (Ch 88, 112, 114) |
 | お中元 | **quà giữa năm** | Văn hóa Nhật | Quà tặng hằng năm ngày 16/8 Nhân Ngư Phù Thủy mang tới Okutama; thống nhất dịch 'quà giữa năm' (không dịch 'quà biếu giữa năm') (Chương 114) |
 | Shooting Star Stair | **Shooting Star Stair** | Tác phẩm văn học | Tập thơ ma pháp ngữ đầu tay của nhà thơ Walt Myers; bản gốc in lần đầu được đấu giá thành công với giá 81 triệu 500 nghìn yên. |
+| カワイーナ | **Đáng Yêu Quá** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Mokutan (Mokutan Đáng Yêu Quá). |
+| エライゾ | **Giỏi Lắm** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Sekitan (Sekitan Giỏi Lắm). |
 
 ---
 

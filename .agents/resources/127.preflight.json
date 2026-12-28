@@ -1,0 +1,86 @@
+{
+  "chapter": 127,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất tự sự của Oori Kenshi (xưng 'tôi' với độc giả): xen kẽ mạch giải thích bối cảnh chuyến đi Vương quốc Rus, tự sự hài hước tỉnh táo xen nỗi sợ Long Phù Thủy, lời kể trầm lắng của Hiyori về quá khứ đẫm máu và đoạn đời thường ấm áp bên Mokutan.",
+    "entity_pronouns": [
+      "Jemmy (bà cụ tóc màu cầu vồng tiếp quản vị trí phụ tá của Zaizen): đối thoại với Lam Phù Thủy xưng 'tôi', gọi 'Lam Phù Thủy-sama'; gọi Long Phù Thủy là 'Drago' bằng giọng lịch sự nhẹ nhàng (tránh đại từ ngôi hai gượng ép); Oori nhắc đến là 'bà cụ / bà lão / bà cụ tóc nhiều màu'.",
+      "Kế Hỏa Phù Thủy (nhắc gián tiếp trong tự sự của Oori): dùng 'cô ấy / Kế Hỏa' theo relationships.md (không dùng 'cô ta'); còn Long Phù Thủy và Hoa Phù Thủy dùng 'cô ta'.",
+      "Mokutan (thoại trực tiếp): xưng 'em', gọi Oori là 'anh' hoặc 'Oori', gọi ngang hàng 'Tsubaki' và 'Sekitan' (không thêm 'chị'); giữ lời nói hồn nhiên gọn gàng bằng tiếng Việt chuẩn, không biến âm ngọng."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Bẫy từ cấm đặc thù (`異常`, `副官`), cụm hài hước/tiền lệ (`寿命グングンノビール`, `算数崩壊女`, `カワイーナ`/`エライゾ`) và tầng từ vựng Mục 2.2",
+        "sample_lines": [
+          8,
+          80,
+          180
+        ],
+        "guardrail": "Dịch `異常` là 'sự bất thường', `副官` là 'phụ tá'; bám tiền lệ 'Đáng Yêu Quá'/'Giỏi Lắm'/'lột xác'/'Phỉ phui'; giữ văn viết sạch, không dùng khẩu ngữ mạng hay thành ngữ 4 chữ khoa trương."
+      },
+      {
+        "focus": "Cấu trúc định nghĩa nặng đầu và cụm bổ nghĩa nhiều tầng (expression-guide.md Mục 1.2)",
+        "sample_lines": [
+          8,
+          36,
+          110
+        ],
+        "guardrail": "Đảo câu định nghĩa nặng đầu sang mạch trực diện tiếng Việt và kiểm tra khớp chủ–vị, nhưng giữ nguyên câu ngắn ngắt dứt khoát có chủ ý như lời thú nhận sợ Long Phù Thủy hay chuỗi giải thích về Kế Hỏa."
+      },
+      {
+        "focus": "Phân tách giọng tự sự hài hước ngôi 1 với đoạn kể chuyện trầm lắng và thoại kéo dài nhiều đoạn (expression-guide.md Mục 2.1, 2.3 & style-guide.md Mục 5)",
+        "sample_lines": [
+          94,
+          188,
+          204
+        ],
+        "guardrail": "Thể hiện sắc thái qua từ lõi và nhịp ngắt gọn, tránh đuôi đệm thừa từ tiểu từ JP; với lượt thoại hai đoạn của Hiyori, chỉ mở `\"` ở đầu đoạn 1 và chỉ đóng `\"` ở cuối đoạn 2."
+      },
+      {
+        "focus": "Chuyển bị động Translationese và tiết chế ngữ khí đặc thù của Long Phù Thủy (`〜なの`) cùng khẩu khí Mokutan (expression-guide.md Mục 1, 3.3 & style-guide.md Mục 1)",
+        "sample_lines": [
+          50,
+          210,
+          236
+        ],
+        "guardrail": "Chuyển câu bị động kiểu 'bởi lịch sử' sang chủ động tự nhiên; tiết chế đuôi 'đấy/nhé' của Long Phù Thủy vừa đủ giữ nét trẻ con ngang ngược mà không lặp máy móc ở từng câu ngắn."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 8,
+      "jp_sentence": "ルーシ王国の領土防衛の根幹を担うクォデネンツに異常が起きていて、その解決のために調査が必要なのだ。四次元構造体という人智を超えた幾何学構造を調べる事ができるのは、伝説の魔法杖職人0933をおいて他にない。",
+      "locked_vietnamese": "Quodenents, trụ cột phòng vệ lãnh thổ của Vương quốc Rus, đang xuất hiện sự bất thường và cần được điều tra để giải quyết. Ngoài thợ rèn trượng phép huyền thoại 0933 ra, không ai khác có thể khảo sát khối cấu trúc bốn chiều, một kết cấu hình học vượt ngoài trí tuệ con người.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tránh bẫy 'dị tượng' (dùng 'sự bất thường'), đổi động từ 'xuất hiện' cho khớp chủ thể Quodenents và đảo câu định nghĩa nặng đầu '〜をおいて他にない' để đọc xuôi đơn ngữ mạch lạc, không lặp từ 'cấu trúc'."
+    },
+    {
+      "jp_start_line": 36,
+      "jp_sentence": "長年ガメつく財宝を貯め込み続けた竜の魔女のお宝は広い巣全体に厚く敷き詰められ、宝の絨毯どころか地層にまでなっている。その地層の上に黄金の山脈や銀の山脈、色とりどりのグレムリンの山脈がうずたかく積み上げられているのだから感嘆を禁じ得ない。ギラギラ光る欲望の集大成は、歴史と共に厚みを増して他に類を見ない圧巻の光景へと昇華されている。",
+      "locked_vietnamese": "Kho báu mà Long Phù Thủy tham lam tích cóp suốt nhiều năm được trải dày khắp toàn bộ cái tổ rộng lớn, không còn dừng ở mức thảm châu báu mà đã thành hẳn một tầng địa chất. Trên tầng địa chất ấy lại chất cao ngất ngưởng những dãy núi vàng, núi bạc cùng núi Gremlin đủ màu sắc, khiến tôi không khỏi trầm trồ. Khối kết tinh chói lòa của lòng tham đó đã bồi đắp thêm bề dày theo lịch sử, được nâng tầm thành một cảnh tượng choáng ngợp có một không hai.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tổ chức cụm định ngữ nhiều tầng theo nhịp phẩy thoáng, giữ ẩn dụ 'tầng địa chất' cùng đối xứng 'không khỏi trầm trồ' (khớp với đoạn kế) và đã đọc xuôi đơn ngữ rõ chủ thể, không hoa mỹ cổ trang."
+    },
+    {
+      "jp_start_line": 112,
+      "jp_sentence": "初対面で誘拐され、命綱無しの吹き曝しで地上数百メートルの大空を無造作に運ばれた恐怖は拭い難い。普通にトラウマだ。逆にトラウマにならない奴いる？",
+      "locked_vietnamese": "Nỗi kinh hoàng khi vừa gặp lần đầu đã bị bắt cóc, rồi bị tha đi tùy tiện giữa bầu trời lộng gió cách mặt đất hàng trăm mét mà không có dây an toàn vẫn khó lòng xóa nhòa. Đúng là sang chấn tâm lý rồi. Ngược lại, có ai mà không bị sang chấn không?",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Loại bỏ cụm 'một cách' và đuôi đệm thừa 'cơ chứ', giữ đủ chi tiết định ngữ bị bắt cóc trên không cùng nhịp tự sự tỉnh táo hài hước của Oori, đã đọc xuôi đơn ngữ tự nhiên."
+    },
+    {
+      "jp_start_line": 180,
+      "jp_sentence": "「大利は危機感が足りない。いいか？　昔、奴の副官の財前が年を取って寝たきりになった時、竜の魔女は若返りの霊薬を売り込まれた」",
+      "locked_vietnamese": "\"Oori thiếu ý thức cảnh giác quá. Nghe này. Ngày xưa, khi Zaizen, phụ tá của cô ta, già yếu đến mức nằm liệt giường, Long Phù Thủy từng bị gạ bán một loại thần dược giúp trẻ lại.\"",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Tránh bẫy 'viên phó' (dùng 'phụ tá'), tránh sắc thái cổ trang/tiên hiệp cho '若返りの霊薬' và giữ đúng xưng hô Oori - Hiyori cùng giọng nghiêm túc của Hiyori, đọc xuôi rõ chủ thể."
+    },
+    {
+      "jp_start_line": 210,
+      "jp_sentence": "寿命を伸ばす薬なんて存在すら伏せておいた方がいい。俺は飲んでいるし、継火も火蜥蜴たちも飲んでいて身の回りが長寿だらけだから感覚狂うが、本来なら一滴を巡って国が滅んでもおかしくないシロモノなのだ。くわばらくわばら。",
+      "locked_vietnamese": "Thuốc kéo dài tuổi thọ thì ngay cả sự tồn tại của nó cũng nên giấu kín. Tôi đã uống rồi, Kế Hỏa lẫn đám kỳ giông lửa cũng đều đã uống, xung quanh toàn người sống thọ khiến cảm nhận của tôi bị lệch lạc, chứ đáng lẽ ra đó là thứ mà chỉ vì một giọt thôi cũng đủ khiến cả một quốc gia diệt vong. Phỉ phui, phỉ phui.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Bám tiền lệ 'Phỉ phui, phỉ phui' cho 'くわばらくわばら', dùng 'đáng lẽ ra' thay 'vốn' để mạch câu gọn sáng và đã đọc xuôi đơn ngữ rõ quan hệ tương phản giữa các vế."
+    }
+  ]
+}

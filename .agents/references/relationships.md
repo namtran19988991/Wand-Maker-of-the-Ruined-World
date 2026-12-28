@@ -177,3 +177,6 @@
 | Địa Ngục Phù Thủy | Conrad Williams | **tôi** | **Conrad** | Thân mật thoải mái kiểu đồng đội lâu năm; khi cần đại từ gọi 'anh'. |
 | Kanzaki Houseki | Tri Chu Phù Thủy | **tôi** | **ngài** | [Nhắc đến: CEO / Tri Chu Phù Thủy / cô] Gọi trực tiếp là Tri Chu Phù Thủy-sama với kính ngữ lễ phép; mang ơn sâu nặng và hết mực nể trọng. |
 | Tri Chu Phù Thủy | Kanzaki Houseki | **tôi** | **anh** | [Nhắc đến: Kanzaki-san] Gọi trực tiếp là Kanzaki-san bằng giọng dịu nhẹ, ngập ngừng và gần gũi với cấp dưới. |
+| Jemmy | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính trọng, lịch thiệp như phụ tá kế nhiệm vị trí của Zaizen bên cạnh Long Phù Thủy (Ch 127). |
+| Lam Phù Thủy | Jemmy | **tôi** | **Jemmy** | [Nhắc đến: Jemmy / con bé có mái tóc nhiều màu (Ch 116)] Quen biết từ lúc Jemmy còn nhỏ (80 năm trước), đối thoại thân mật, gọi thẳng tên. |
+| Jemmy | Long Phù Thủy | **tôi** | **Drago** | Gọi thân mật bằng biệt danh Drago, dùng giọng lịch sự nhẹ nhàng để nhắc nhở và kìm hãm tính tham lam của Long Phù Thủy (Ch 127); thường lược đại từ ngôi hai trong câu. |

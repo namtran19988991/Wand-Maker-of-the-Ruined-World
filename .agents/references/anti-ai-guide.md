@@ -185,3 +185,4 @@ Vì đây là tiểu thuyết Light Novel bối cảnh Nhật Bản hiện đạ
 | `ぽけーっと` | *ngơ ngơ ngác ngác* | **lơ đãng, ngơ ngác, thẫn thờ** | [Linter-only] Trạng thái mất tập trung mộc mạc, không dùng từ láy khẩu ngữ cường điệu. |
 | `部下` | *thuộc cấp* | **thuộc hạ, tay chân, cấp dưới** | Dùng từ đời thường tương ứng ngữ cảnh tổ chức/băng nhóm, tránh từ Hán-Việt hành chính khô cứng. |
 | `疑似的` | *giả lập* | **mô phỏng** | [Rà theo ngữ cảnh] Trong ngữ cảnh nghiên cứu/ma pháp, dùng "mô phỏng" chuẩn xác và tự nhiên hơn "giả lập"; chỉ giữ "giả lập" khi câu gốc thực sự nói về phần mềm hoặc hệ thống IT. |
+| `しょんぼり` / `しゅんとする` | *ỉu xìu* | **ủ rũ** | [Rà theo ngữ cảnh] Khi diễn tả tâm trạng buồn bã, chán nản, thất vọng của nhân vật thì dùng "ủ rũ" thay cho "ỉu xìu" (chỉ giữ "ỉu xìu" nếu thực sự tả đồ ăn bị ỉu, mất độ giòn). |

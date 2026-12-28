@@ -1,0 +1,324 @@
+{
+  "chapter": "127",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "127　出発前",
+      "vi_text": "# Chương 127: Trước khi khởi hành"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "魔王グレムリン分解が完了し、かねてからの予定通りルーシ王国行の旅の計画が始まる。\n\nヒヨリは俺を復活させるために世界を旅し、旧ロシア領ルーシ王国の魔女から蘇生魔法を授かった。その伝授の対価として、ルーシ王国のアーティファクト「クォデネンツ」を0933に解析させる事を請け負っている。\n\nルーシ王国の領土防衛の根幹を担うクォデネンツに異常が起きていて、その解決のために調査が必要なのだ。四次元構造体という人智を超えた幾何学構造を調べる事ができるのは、伝説の魔法杖職人0933をおいて他にない。\n\nとはいえ急ぎの仕事でもない。あと二年経つまでに来てくれれば良い、という程度のゆるい約束だ。\n\nそれでもゆるいのは猶予期間についてだけで、約束をすっぽかすのはナシとの事。",
+      "vi_text": "Việc phân giải Gremlin Ma Vương đã hoàn tất, và kế hoạch cho chuyến đi tới Vương quốc Rus bắt đầu đúng như dự định từ trước.\n\nĐể hồi sinh tôi, Hiyori đã đi khắp thế giới và nhận được ma pháp hồi sinh từ một phù thủy ở Vương quốc Rus thuộc lãnh thổ Nga cũ. Đổi lại cho sự truyền thụ đó, em ấy đã nhận lời để 0933 phân tích tạo tác \"Quodenents\" của Vương quốc Rus.\n\nQuodenents, trụ cột phòng vệ lãnh thổ của Vương quốc Rus, đang xuất hiện sự bất thường và cần được điều tra để giải quyết. Ngoài thợ rèn trượng phép huyền thoại 0933 ra, không ai khác có thể khảo sát khối cấu trúc bốn chiều, một kết cấu hình học vượt ngoài trí tuệ con người.\n\nDù vậy, đây cũng không phải công việc gấp gáp. Đó là một lời hứa khá thoải mái, đại khái đến trước khi tròn hai năm nữa là được.\n\nThế nhưng, nghe nói sự thoải mái ấy chỉ nằm ở khoảng thời gian gia hạn, còn chuyện thất hứa thì tuyệt đối không được phép."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "世界を変革する超重要魔法を教えて貰ったのに対価を踏み倒すのは不義理すぎてヤバいし、蘇生魔法の使い手はヒヨリでさえ敵に回したくないと思うぐらいの強い魔女なのだそうだ。\n\n音に聞く勇者コンラッドとか聖女ルーシェとか、そのあたりと同格の枠なんですかね。世界最強ヒヨリのワンランク格下と考えればなかなかだ。\n\nヒヨリのルーシ王国行計画は「竜の魔女の背に乗ってサーッと行って、サーッと帰ってくる」というものだった。\n\n俺の保有魔力は魔力鍛錬で相当上がってきているが、未だ60Kに手がかかったところで、帰還魔法に必要な140Kにはだいぶ足りない。往復を竜の魔女に頼むのが一番速い。\n\n現代でも帰還魔法を除けば最速輸送手段は竜の魔女なのだ。余裕で音速出るし。",
+      "vi_text": "Đã được dạy cho một ma pháp tối quan trọng có thể làm thay đổi thế giới mà lại quỵt thù lao thì quá bất nghĩa và rất nguy hiểm, hơn nữa nghe nói người sử dụng ma pháp hồi sinh là một phù thủy mạnh đến mức ngay cả Hiyori cũng không muốn biến thành kẻ thù.\n\nChắc thuộc nhóm ngang hàng với những cái tên lừng danh như dũng giả Conrad hay Thánh nữ Rushe đây nhỉ. Nếu tính là chỉ kém Hiyori, người mạnh nhất thế giới, đúng một bậc thì cũng rất đáng gờm.\n\nKế hoạch đến Vương quốc Rus của Hiyori là \"leo lên lưng Long Phù Thủy, vèo một cái đi tới rồi lại vèo một cái quay về\".\n\nLượng ma lực sở hữu của tôi nhờ rèn luyện ma lực đã tăng lên đáng kể, nhưng mới chỉ chạm ngưỡng 60K, vẫn còn thiếu rất nhiều so với mức 140K cần thiết cho ma pháp trở về. Nhờ Long Phù Thủy chở cả đi lẫn về là cách nhanh nhất.\n\nNgay cả thời hiện đại, trừ ma pháp trở về ra thì phương tiện vận chuyển nhanh nhất vẫn là Long Phù Thủy. Cô ta dư sức đạt tốc độ âm thanh mà."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "面倒な海外渡航手続きを全部丸投げしてやって貰った後、俺とヒヨリは竜の魔女に話をつけるために久しぶりに竜の巣にやってきた。\n\n多摩湖畔、決壊したダムの横腹に掘られた巨大洞穴は記憶にあるよりかなり拡張されていて、崩落防止のためなのだろう、ところどころ太い深淵金アビスゴールドの柱で補強されている。\n\n長年ガメつく財宝を貯め込み続けた竜の魔女のお宝は広い巣全体に厚く敷き詰められ、宝の絨毯どころか地層にまでなっている。その地層の上に黄金の山脈や銀の山脈、色とりどりのグレムリンの山脈がうずたかく積み上げられているのだから感嘆を禁じ得ない。ギラギラ光る欲望の集大成は、歴史と共に厚みを増して他に類を見ない圧巻の光景へと昇華されている。\n\nそして磨き粉やスプレー缶を持ち、宝の山の麓で果てしない財宝手入れに精を出す職人集団を見ると同情を禁じ得ない。\n\nその仕事、つまんない上に絶対無限に終わらないじゃん……",
+      "vi_text": "Sau khi phó mặc toàn bộ thủ tục xuất cảnh phiền phức cho người khác lo giúp, tôi và Hiyori đã quay lại tổ rồng sau một thời gian dài để thương lượng với Long Phù Thủy.\n\nHang động khổng lồ đào bên sườn con đập vỡ ven hồ Tama nay đã được mở rộng hơn nhiều so với ký ức của tôi. Có lẽ để chống sập nên rải rác nhiều chỗ còn được gia cố bằng những cây cột Abyss Gold to lớn.\n\nKho báu mà Long Phù Thủy tham lam tích cóp suốt nhiều năm được trải dày khắp toàn bộ cái tổ rộng lớn, không còn dừng ở mức thảm châu báu mà đã thành hẳn một tầng địa chất. Trên tầng địa chất ấy lại chất cao ngất ngưởng những dãy núi vàng, núi bạc cùng núi Gremlin đủ màu sắc, khiến tôi không khỏi trầm trồ. Khối kết tinh chói lòa của lòng tham đó đã bồi đắp thêm bề dày theo lịch sử, được nâng tầm thành một cảnh tượng choáng ngợp có một không hai.\n\nVà khi nhìn thấy nhóm thợ cầm bột đánh bóng cùng bình xịt, miệt mài với công việc bảo dưỡng kho báu không có hồi kết dưới chân núi châu báu, tôi lại không khỏi thương cảm.\n\nCông việc đó vừa nhàm chán lại vừa chắc chắn kéo dài vô tận còn gì..."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "ヒヨリの背中に隠れながらしばらく待っていると、財宝山脈の向こうから炎のような鮮やかな真紅の鱗のドラゴンがのしのしやってきた。背中には虹色の髪を長く伸ばしたお婆ちゃんを乗せている。\n\nなんだかイヤな感じだ。\n\n「話は聞いたの。国際線は１億円から受け付けてるの。お前相手でもビタ一文まけないの」\n\n「ジェミー、久しぶりだな」\n\n「お久しぶりです、青の魔女様。国際線は300万円から受け付けていますよ」",
+      "vi_text": "Đang nấp sau lưng Hiyori chờ một lúc, tôi thấy một con rồng mang lớp vảy đỏ thẫm rực rỡ như lửa bước từng bước nặng nề tiến lại từ phía sau dãy núi châu báu. Trên lưng còn cõng một bà cụ để mái tóc dài màu cầu vồng.\n\nKhông hiểu sao tôi lại có cảm giác khó chịu.\n\n\"Ta nghe chuyện rồi. Tuyến quốc tế nhận từ 100 triệu yên đấy. Dù là ngươi thì ta cũng không bớt lấy một xu đâu.\"\n\n\"Jemmy, lâu rồi không gặp nhỉ.\"\n\n\"Đã lâu không gặp, Lam Phù Thủy-sama. Tuyến quốc tế bên tôi nhận từ 3 triệu yên đấy ạ.\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「こらっ、ジェミー！　しーっ！　絞れそうな奴から絞るのは鉄則なの！」\n\n「ダメですよ、ドラゴ。運輸局から警告をもらったばかりでしょう？」\n\n老婆に背中をぽんぽん叩かれ、竜の魔女はしょんぼり尻尾を垂れ下げた。\n\nどうやら財前さんのポジションがあの老婆にスライドしているらしい。相変わらず頭脳は外付けなんだな。\n\n「まあいいの。ルーシは女王の縄張りなの。近く飛ぶとキレるから、ちょっと離れたところで下ろすの」",
+      "vi_text": "\"Này, Jemmy! Suỵt! Vắt được của ai thì phải vắt cho bằng hết, đó là nguyên tắc bất di bất dịch đấy!\"\n\n\"Không được đâu, Drago. Vừa mới nhận cảnh cáo từ Cục Vận tải xong còn gì?\"\n\nBị bà lão vỗ nhẹ mấy cái lên lưng, Long Phù Thủy ỉu xìu cụp đuôi xuống.\n\nXem ra vị trí của Zaizen-san đã được chuyển sang cho bà lão kia rồi. Bộ não của cô ta vẫn là dạng gắn ngoài như ngày nào.\n\n\"Thôi được rồi. Rus là lãnh địa của Nữ hoàng đấy. Bay lại gần là bà ta nổi điên, nên ta sẽ thả hai người xuống ở chỗ hơi xa một chút.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「ああ、それでいい」\n\n「二人往復なら2000万なの。でも延命魔法とか、長寿のクスリとか出せばタダにしてやるの」\n\n「……ほう？」\n\nヒヨリは「タダ」という言葉そのものより、そんな言葉が竜の魔女の口から出た事に驚いたようだった。\n\n俺もちょっと驚いた。「2000万だけど割引で3000万にしてやるの！」とか言い出しかねない算数崩壊女なのに。一体なにを企んでいるのか？",
+      "vi_text": "\"Ừ, thế cũng được.\"\n\n\"Hai người khứ hồi là 20 triệu. Nhưng nếu đưa ra ma pháp kéo dài tuổi thọ hay thuốc trường thọ gì đó thì ta miễn phí cho đấy.\"\n\n\"...Ồ?\"\n\nHiyori có vẻ ngạc nhiên không phải vì bản thân chữ \"miễn phí\", mà vì câu đó lại thốt ra từ miệng Long Phù Thủy.\n\nTôi cũng hơi bất ngờ. Rõ ràng cô ta là kiểu phụ nữ hỏng hẳn môn toán, thừa sức nói ra câu \"20 triệu nhưng giảm giá thành 30 triệu cho đấy!\" cơ mà. Rốt cuộc đang toan tính chuyện gì đây?"
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "訝しんでヒヨリの背中から顔を出して様子を窺うと、竜の背に乗ったお婆ちゃんが眉をハの字にして困っていた。\n\n「……ドラゴ、それは」\n\n「ジェミー、お前は私のお宝なの。いつまでもいつまでも、ピカピカ綺麗でいるのが仕事なの。長生きするの」\n\nそう言ったドラゴンは首を大きく捻り、背に乗った老婆を優しく舌先でつついた。\n\nその仕草が俺の顔をベロベロ舐めてくるモクタンの姿と重なり、胸がギュッと締め付けられる。",
+      "vi_text": "Nghi hoặc ló mặt ra từ sau lưng Hiyori để dò xét tình hình, tôi thấy bà cụ ngồi trên lưng rồng đang cụp hàng mày thành hình chữ bát đầy khó xử.\n\n\"...Drago, chuyện đó...\"\n\n\"Jemmy, ngươi là báu vật của ta đấy. Việc của ngươi là phải mãi mãi lấp lánh xinh đẹp. Phải sống thật lâu đấy.\"\n\nVừa nói, con rồng vừa ngoái hẳn cổ lại, dịu dàng dùng đầu lưỡi chạm nhẹ vào bà lão trên lưng.\n\nCử chỉ đó chồng lên hình ảnh Mokutan hay liếm lấy liếm để mặt tôi, khiến lồng ngực tôi thắt lại."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "竜の魔女、カラフルお婆ちゃんのことめっちゃ好きじゃん。どうせピカピカしたビビッドカラーの髪が好きなだけなんだろうけど、それだけにも見えない。80年あれば竜の魔女もハートフルストーリーの一つや二つやるって事か……\n\nだがそれはそれとして、一連のやりとりを見ていてもやっぱりイヤな感じは消えなかった。\n\nこうして目の前で見るとハッキリ感じる。\n\n俺は竜の魔女が怖い。\n\n特に、この女に身を任せて空を飛ぶのを想像すると足がガクガク震える。",
+      "vi_text": "Hóa ra Long Phù Thủy cực kỳ quý bà cụ tóc nhiều màu kia đấy chứ. Kiểu gì cũng chỉ vì thích mái tóc màu sắc rực rỡ óng ánh thôi, nhưng nhìn thế này thì có vẻ không chỉ có vậy. Có đủ 80 năm thì đến Long Phù Thủy cũng có lấy một hai câu chuyện ấm lòng nhỉ...\n\nNhưng chuyện nào ra chuyện nấy, dù đã chứng kiến cả màn đối đáp vừa rồi, cảm giác khó chịu trong tôi vẫn không biến mất.\n\nNhìn tận mắt thế này tôi mới cảm nhận rõ rệt.\n\nTôi sợ Long Phù Thủy.\n\nĐặc biệt là mỗi khi tưởng tượng cảnh giao phó bản thân cho cô ta rồi bay lên trời, hai chân tôi lại run lẩy bẩy."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "初対面で誘拐され、命綱無しの吹き曝しで地上数百メートルの大空を無造作に運ばれた恐怖は拭い難い。普通にトラウマだ。逆にトラウマにならない奴いる？\n\n俺は輸送の条件交渉をしているヒヨリの袖を引き、耳打ちした。\n\n「すまんヒヨリ。やっぱドラゴン便は嫌だ」\n\n「心配するな。なんだかんだ、この女は荷物を途中で落とす真似はしない。着服はするが」\n\n「いやそうじゃなくて。怖い。普通に」",
+      "vi_text": "Nỗi kinh hoàng khi vừa gặp lần đầu đã bị bắt cóc, rồi bị tha đi tùy tiện giữa bầu trời lộng gió cách mặt đất hàng trăm mét mà không có dây an toàn vẫn khó lòng xóa nhòa. Đúng là sang chấn tâm lý rồi. Ngược lại, có ai mà không bị sang chấn không?\n\nTôi kéo tay áo Hiyori đang đàm phán điều kiện vận chuyển, rồi ghé tai em ấy nói nhỏ.\n\n\"Xin lỗi Hiyori. Nghĩ lại anh vẫn không muốn đi chuyến vận chuyển bằng rồng đâu.\"\n\n\"Đừng lo. Nói gì thì nói, cô ta không làm cái trò đánh rơi hàng hóa giữa đường đâu. Dù chuyện biển thủ thì vẫn có.\"\n\n\"Không, không phải chuyện đó. Anh sợ. Đơn thuần là sợ thôi.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「そうか……？　まあ大利がそう言うなら」\n\nドラゴンに恐怖心を抱いた事なんて一度も無さそうな最強生物は不思議そうに首を傾げたが、飛行機恐怖症カミングアウトに深く突っ込む事なく竜の魔女に断りを入れてくれた。\n\n突然の交渉決裂を突きつけられた竜の魔女は口から火の粉を飛ばしてブチ切れる。\n\n「はーっ！？　冷やかしなの？　ナメてるの？　許さないの。相談料100万円なの！」\n\n「悪かったよ。後でお前好みの物贈ってやるから」",
+      "vi_text": "\"Vậy à...? Thôi, nếu Oori đã nói thế.\"\n\nSinh vật mạnh nhất dường như chưa từng một lần biết sợ rồng là gì kia nghiêng đầu đầy thắc mắc, nhưng vẫn không gặng hỏi sâu vào lời thú nhận chứng sợ máy bay mà đứng ra từ chối Long Phù Thủy giúp tôi.\n\nĐột ngột bị đặt trước cảnh đàm phán đổ vỡ, Long Phù Thủy phun cả tia lửa từ miệng rồi nổi điên.\n\n\"Hảa!? Hỏi chơi thôi à? Giỡn mặt ta đấy à? Không tha thứ đâu. Phí tư vấn 1 triệu yên đấy!\"\n\n\"Xin lỗi. Sau này ta sẽ tặng thứ ngươi thích cho.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「じゃあ長生き魔法探してくるの。キュアノスでもいいの」\n\n「舐めるな」\n\nわあわあ騒がしい竜の魔女に適当に別れを告げ、俺はヒヨリに背を押されて帰路についた。\n\nスマン。問題ないと思ったんだけど、いざ竜の魔女を目の前にするとあのデケェ爪で鷲掴みにされて空を飛んだ時の記憶がフラッシュバックして無理だったわ。\n\n「竜の魔女さあ、なんも変わってないと思ったけどちょっと変わってたな」",
+      "vi_text": "\"Vậy đi tìm ma pháp sống lâu về đây. Kyanos cũng được đấy.\"\n\n\"Đừng có giỡn mặt.\"\n\nChào tạm biệt qua loa Long Phù Thủy đang làm ầm ĩ, tôi được Hiyori đẩy lưng bước trên đường về.\n\nXin lỗi nhé. Tôi tưởng sẽ không sao, nhưng đến lúc đứng trước mặt Long Phù Thủy, ký ức hồi bị bộ móng vuốt khổng lồ đó tóm chặt rồi bay lên trời lại ùa về khiến tôi không thể nào chịu được.\n\n\"Long Phù Thủy ấy, anh tưởng cô ta không thay đổi gì, nhưng hóa ra cũng có thay đổi một chút nhỉ.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「そう見えたか？」\n\n俺の隣を歩きながら、ヒヨリは鼻で笑った。\n\n「カラフルな人のために寿命グングンノビール欲しがってたじゃん。あいつ人のためになんかできたんだな」\n\n「ああ、まあ」\n\n「フヨウの蜜を一滴ぐらいコッソリ融通してやったり」",
+      "vi_text": "\"Anh thấy vậy à?\"\n\nVừa đi bên cạnh tôi, Hiyori vừa cười khẩy.\n\n\"Cô ta muốn có thuốc kéo dài tuổi thọ vùn vụt cho người tóc nhiều màu kia còn gì. Hóa ra cô ta cũng biết làm gì đó vì người khác nhỉ.\"\n\n\"Ừ, cũng đại khái thế.\"\n\n\"Hay là mình lén chia cho cô ta khoảng một giọt mật của Fuyou...\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「しない。ダメだ」\n\n仏心を出すと、ヒヨリはまだ言い終わらない内に俺の言葉に被せてキッパリ言った。\n\nそ、そんなに即答するほど？　確かに貴重品なのは分かるけど、俺にはスプーン一杯ぶんくれたし、フヨウに頼めば一滴ぐらいくれそうなもんだが。\n\n俺の「ケチだなあ」という感想は顔に出ていたらしく、ヒヨリは大きな溜息を吐いて理由を話してくれた。\n\n「大利は危機感が足りない。いいか？　昔、奴の副官の財前が年を取って寝たきりになった時、竜の魔女は若返りの霊薬を売り込まれた」",
+      "vi_text": "\"Không. Tuyệt đối không được.\"\n\nTôi vừa mới động lòng thương, Hiyori đã cắt ngang lời còn chưa kịp dứt mà đáp lại dứt khoát.\n\nC-cần phải từ chối thẳng thừng đến vậy à? Đúng là tôi biết thứ đó rất quý giá, nhưng tôi từng được cho hẳn một thìa, nếu nhờ Fuyou thì chắc con bé cũng sẵn lòng chia một giọt thôi mà.\n\nCó vẻ suy nghĩ \"sao mà keo kiệt thế\" của tôi đã hiện rõ lên mặt nên Hiyori buông một tiếng thở dài nặng nề rồi kể rõ lý do cho tôi nghe.\n\n\"Oori thiếu ý thức cảnh giác quá. Nghe này. Ngày xưa, khi Zaizen, phụ tá của cô ta, già yếu đến mức nằm liệt giường, Long Phù Thủy từng bị gạ bán một loại thần dược giúp trẻ lại.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「そ、そんな霊薬あんの！？」\n\n「無い。詐欺だった」\n\n驚いて素で聞いた俺の言葉をバッサリ切り捨てたヒヨリは物悲しげに続ける。\n\n「竜の魔女は霊薬の支払いをせず、霊薬の製造元を襲撃して薬を根こそぎ強奪した。もっとも詐欺だから、奪った霊薬を全部飲ませても何も起きなかった。キレた竜の魔女は詐欺グループを皆殺しにした。\n\nそういう前科がある女だ。花の魔女一族の秘蜜を竜の魔女が知れば、躊躇わず戦争を起こす。蜜を全て奪うために。自分の宝物たちをずっと傍に置いておくために、後先考えず略奪に走るだろうな」",
+      "vi_text": "\"C-có loại thần dược đó cơ à!?\"\n\n\"Không có. Là lừa đảo đấy.\"\n\nGạt phắt câu hỏi ngây ngô đầy kinh ngạc của tôi, Hiyori tiếp tục kể với giọng đượm buồn.\n\n\"Long Phù Thủy không trả tiền mua thần dược mà tập kích thẳng nơi sản xuất rồi cướp sạch số thuốc. Tất nhiên vì là đồ lừa đảo, nên dù có cho uống hết số thần dược cướp được cũng không có chuyện gì xảy ra. Nổi điên lên, Long Phù Thủy đã tàn sát toàn bộ băng lừa đảo đó.\n\nCô ta là kiểu phụ nữ có tiền án như vậy đấy. Nếu Long Phù Thủy biết đến mật bí truyền của gia tộc Hoa Phù Thủy, cô ta sẽ không ngần ngại khơi mào chiến tranh đâu. Để cướp toàn bộ số mật ấy. Để giữ những báu vật của mình mãi mãi ở bên cạnh, cô ta sẽ bất chấp hậu quả mà lao vào cướp bóc thôi.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「…………」\n\n実例を聞かされ、俺は改めて口にチャックした。\n\nそうだった。竜の魔女が１滴２滴で満足するわけがない。\n\nいったいなぜ花の魔女とその娘は俺に長寿の薬を飲ませておきながら、俺本人にすらその効果を秘密にしようとしたのか？　それは話が広まれば間違いなく血で血を洗う大騒動の元になるからだ。\n\n消えゆかんとしていた継火に１滴与えられたのは、ド変態放火魔でありながらそれ以外は常識的な魔女だったから。モクタンとセキタン、ツバキの母親だから。青の魔女への貸しになるから。諸々の要素があったお陰だ。例外処置を当然と思わない方がいい。",
+      "vi_text": "\"......\"\n\nNghe xong ví dụ thực tế đó, tôi một lần nữa tự kéo khóa miệng mình lại.\n\nPhải rồi. Long Phù Thủy làm sao chịu thỏa mãn chỉ với một hay hai giọt được.\n\nRốt cuộc tại sao Hoa Phù Thủy và con gái cô ta đã cho tôi uống thuốc trường thọ mà lại định giữ bí mật về công hiệu của nó với chính bản thân tôi? Đó là vì nếu chuyện này lan rộng, chắc chắn nó sẽ châm ngòi cho một cuộc hỗn loạn đẫm máu.\n\nViệc Kế Hỏa lúc sắp tan biến được ban cho một giọt là bởi dù là một tay cuồng phóng hỏa siêu biến thái, ngoài khoản đó ra cô ấy vẫn là một phù thủy biết điều. Vì cô ấy là mẹ của Mokutan, Sekitan và Tsubaki. Vì chuyện đó sẽ tạo ra một món nợ ân tình với Lam Phù Thủy. Tất cả là nhờ có đủ mọi yếu tố ấy. Tốt hơn hết là đừng coi trường hợp ngoại lệ như điều hiển nhiên."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "寿命を伸ばす薬なんて存在すら伏せておいた方がいい。俺は飲んでいるし、継火も火蜥蜴たちも飲んでいて身の回りが長寿だらけだから感覚狂うが、本来なら一滴を巡って国が滅んでもおかしくないシロモノなのだ。くわばらくわばら。\n\nグレムリン災害は人間全てに平等に訪れるはずの寿命という概念を崩した。\n\nそれが良い事なのか悪い事なのかは、この先の歴史によって語られるだろう。\n\nなんだかしんみりした空気になりながら帰宅すると、家の塀の上にいるカナヘビと睨めっこをしていたモクタンがパッと笑顔になって走り寄って来た。\n\n可愛い。お前はいつでも癒しだな。",
+      "vi_text": "Thuốc kéo dài tuổi thọ thì ngay cả sự tồn tại của nó cũng nên giấu kín. Tôi đã uống rồi, Kế Hỏa lẫn đám kỳ giông lửa cũng đều đã uống, xung quanh toàn người sống thọ khiến cảm nhận của tôi bị lệch lạc, chứ đáng lẽ ra đó là thứ mà chỉ vì một giọt thôi cũng đủ khiến cả một quốc gia diệt vong. Phỉ phui, phỉ phui.\n\nThảm họa Gremlin đã phá vỡ khái niệm tuổi thọ mà lẽ ra phải đến công bằng với mọi con người.\n\nĐiều đó là tốt hay xấu, có lẽ lịch sử sau này sẽ tự trả lời.\n\nVề đến nhà trong bầu không khí có phần trầm lắng, tôi thấy Mokutan đang nhìn chằm chằm thi gan với một con thằn lằn cỏ trên tường rào bỗng bừng sáng nụ cười rồi chạy ùa lại.\n\nĐáng yêu quá. Lúc nào em cũng là liều thuốc chữa lành nhỉ."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "「オーリ、お帰り！」\n\n「おー、ただいま。ルーシ王国な、ぴゃーっと行ってばーっと帰るって言ったけどそれは無しになりそうだ」\n\n「ミミミ？」\n\n「ドラゴン便はちょっと無理だった。船とか列車とか、陸路と海路で時間かけて行く事になるかな。モクタンはついてこないんだよな？」\n\n確認すると、モクタンは俺とヒヨリの顔を交互に見ながら少し迷ったが、躊躇いがちに答えた。",
+      "vi_text": "\"Oori, mừng anh về nhà!\"\n\n\"Ừ, anh về rồi đây. Chuyện đi Vương quốc Rus ấy, trước anh có bảo sẽ vèo một cái đi tới rồi vèo một cái quay về, nhưng xem ra không đi kiểu đó nữa rồi.\"\n\n\"Mimimi?\"\n\n\"Chuyến vận chuyển bằng rồng thì hơi quá sức với anh. Chắc bọn anh sẽ đi tàu thủy hay tàu hỏa, tốn thời gian đi đường bộ với đường biển vậy. Mokutan không đi cùng đúng không?\"\n\nNghe tôi xác nhận, Mokutan đưa mắt nhìn lần lượt tôi và Hiyori với chút do dự, rồi ngập ngừng đáp."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "「うん。私の縄張り、奥多摩。ツバキとセキタン、私一番ちっちゃいから、奥多摩でいーよってしてくれた。縄張りずっと留守にするのダメ」\n\n「ふーん……？」\n\nルーシ王国行きについてこないとは聞いていたが、具体的な理由は初めて聞いた。\n\n姉妹の末っ子に安定した実家暮らしを譲った感じだろうか？\n\n確かにモクタンは出会った頃から三匹の中で一番小さかった。人懐っこくて可愛いし、ツバキとセキタンにも可愛がられていたようだ。流石カワイーナなだけある。",
+      "vi_text": "\"Ừm. Lãnh địa của em là Okutama. Tsubaki với Sekitan bảo vì em bé nhất nên nhường Okutama cho em đấy. Không được bỏ trống lãnh địa lâu quá đâu.\"\n\n\"Hừm...?\"\n\nTôi đã nghe nói con bé không đi cùng trong chuyến tới Vương quốc Rus, nhưng đây là lần đầu tiên tôi nghe lý do cụ thể.\n\nNghe giống như mấy chị lớn nhường cuộc sống ổn định ở nhà bố mẹ cho cô em út vậy nhỉ?\n\nĐúng là từ hồi mới gặp, Mokutan đã nhỏ nhất trong ba đứa. Con bé lại thân thiện và đáng yêu, nên có vẻ cũng được cả Tsubaki lẫn Sekitan cưng chiều. Đúng là xứng danh Đáng Yêu Quá."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "「あ。こないだセキタンにオーリが旅に出るって話したら、お土産ある言った」\n\n「お土産？　何の話だ」\n\n「玄関の靴箱のとこの植物油の詰め合わせ、持ってって。もし旅の途中でツバキに会ったら渡してーってセキタン言ってた。初めてのお給金で買った言ってたよ」\n\n「ほう……！　偉いなセキタン」\n\n「ミミ。セキタンはエライゾ。私も美味しい備長炭貰った」",
+      "vi_text": "\"À. Hôm trước em kể với Sekitan chuyện Oori sắp đi xa, Sekitan bảo có quà đấy.\"\n\n\"Quà á? Chuyện gì thế?\"\n\n\"Bộ dầu thực vật để chỗ tủ giày ngoài cửa ra vào ấy, anh mang theo đi. Sekitan dặn là nếu dọc đường có gặp Tsubaki thì đưa cho Tsubaki nhé. Sekitan bảo mua bằng tiền lương đầu tiên đấy.\"\n\n\"Ồ...! Sekitan giỏi quá nhỉ.\"\n\n\"Mimi. Sekitan là Giỏi Lắm mà. Em cũng được cho than Binchotan ngon nữa.\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "モクタンは自分が褒められたかのように嬉しそうに胸を張った。\n\n初任給を家族のために使うなんて偉過ぎる。セキタン・エライゾ！\n\n一番最初に羽化して、一番良い縄張りを探すために旅立ったツバキの行方は知れない。\n\n国外に出たのだけは分かっているから、ルーシ王国への旅の途上でツバキの情報を探すのもいいかも知れない。\n\n思った以上に楽しみの多い旅になりそうだ。",
+      "vi_text": "Mokutan vui vẻ ưỡn ngực lên như thể chính con bé vừa được khen vậy.\n\nDùng tháng lương đầu tiên vì gia đình thì quá giỏi rồi. Sekitan Giỏi Lắm!\n\nVẫn chưa rõ tung tích của Tsubaki, đứa đã lột xác đầu tiên rồi lên đường đi tìm lãnh địa tốt nhất.\n\nChỉ biết chắc con bé đã ra nước ngoài, nên nhân tiện trên đường tới Vương quốc Rus tìm kiếm thông tin về Tsubaki cũng hay.\n\nXem ra chuyến đi này sẽ có nhiều điều đáng mong chờ hơn tôi tưởng."
+    }
+  ]
+}

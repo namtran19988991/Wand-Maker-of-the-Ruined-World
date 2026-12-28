@@ -1,0 +1,80 @@
+{
+  "chapter": 125,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (tôi - Oori Kenshi) tự sự hài hước pha ngao ngán mang sắc thái tỉnh táo, xen kẽ tóm lược bối cảnh tuyến IF và giải thích kỹ thuật bằng văn viết chuẩn mực liền mạch, cùng đối thoại suồng sã hài hước với Long Phù Thủy và lịch sự thoải mái với Zaizen.",
+    "entity_pronouns": [
+      "Lam Phù Thủy (青の魔女): trong nhánh IF 59, Oori chưa từng gặp Hiyori và chỉ nghe đồn nên tuyệt đối không gọi là 'Hiyori' hay 'em ấy'; chỉ dùng 'Lam Phù Thủy' (cô ấy khi cần), còn Zaizen gọi 'Lam Phù Thủy-sama'.",
+      "Oori ↔ Long Phù Thủy: giữ cặp 'tôi' - 'cô' (dẫn truyện dùng 'Long Phù Thủy' / 'cô ta', tránh 'ả') và 'ta' - 'ngươi' / 'Oori' kèm đuôi ngữ khí 'đấy / nhé / nè' (なの) tiết chế tự nhiên cho hợp tình bạn rắc rối trong nhánh IF.",
+      "Gashadokuro (餓者髑髏ガシャドクロ): bỏ ruby ghép liền, giữ tên yêu quái Nhật 'Gashadokuro' song hành với 'Daidarabotchi' thay vì dịch Hán-Việt tối nghĩa."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Ngữ cảnh nhánh IF 59 và chuyển chế độ giọng văn giữa tự sự hài hước, nội dung thư cảnh báo và giải thích cơ chế ghép đá (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          150,
+          174,
+          248
+        ],
+        "guardrail": "Không kéo đại từ tuyến chính của Hiyori vào nhánh IF; tách bạch văn viết trung tính của thư và đoạn giải thích kỹ thuật với giọng càu nhàu ở dẫn truyện, không chêm từ lóng mạng hay dịch '連名で'/'異常' thành 'liên danh'/'dị tượng'."
+      },
+      {
+        "focus": "Câu ghép dài liệt kê chiến tích, rắc rối và cụm bổ nghĩa nhiều tầng (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          70,
+          92,
+          100
+        ],
+        "guardrail": "Đưa nhận định chính lên vị trí thuận mạch và ngắt phẩy thoáng nhịp, tránh treo chủ thể hoặc nhồi liên từ; giữ nhịp liệt kê ngắn gọn có chủ ý ở các câu phán xét đầu đoạn."
+      },
+      {
+        "focus": "Ruby ghép liền, chơi chữ ruby, dấu ba chấm dài và thoại gầm hét ALL CAPS (style-guide.md Mục 2, 6, 8.5)",
+        "sample_lines": [
+          32,
+          116,
+          164,
+          310
+        ],
+        "guardrail": "Bỏ ruby lặp sau Kanji, chuyển thoát chơi chữ '勝かっ風呂ぷろ' tự nhiên, rút chuỗi '…' dài còn tối đa '......' và chỉ dùng ALL CAPS ở câu hét bùng nổ trong phòng tắm."
+      },
+      {
+        "focus": "Diễn đạt quán ngữ, từ vay mượn và khẩu khí cãi cọ đời thường không lệch tông (expression-guide.md Mục 2.3, 3.1, 3.4)",
+        "sample_lines": [
+          74,
+          150,
+          276
+        ],
+        "guardrail": "Việt hóa tự nhiên các khái niệm như 'ホワイトな仕事場', 'ジオラマ', 'アラサー', '金の生る木' theo ngữ cảnh thay vì dịch đen từng mảnh hoặc hạ tông sang tiếng lóng mạng."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 70,
+      "jp_sentence": "アホだが宝石系に対する本能的審美眼は大したもので、俺が作った宝石細工と、俺の作品の贋作をたった一瞥で見分けるぐらい俺の作品の熱心なファンでいてくれる。",
+      "locked_vietnamese": "Tuy ngốc nghếch, nhưng cô ta lại có con mắt thẩm mỹ bản năng rất đáng nể đối với đá quý, đồng thời là người hâm mộ nhiệt thành tác phẩm của tôi đến mức chỉ cần liếc qua một cái đã phân biệt được đồ đá quý tôi làm với hàng giả.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Chốt rõ chủ thể 'cô ta', xử lý mượt vế mức độ '〜ぐらい' và đã đọc xuôi đơn ngữ rõ quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 100,
+      "jp_sentence": "手に入れた魔石を独り占めして離さなかったり、銀行業を始めた挙句に預金引き出しを拒否し大騒動を起こしたり、キラキラ光る鏡面鱗を持つ凶暴な甲類魔物を捕まえてきて飼育しようとしたり、時々誘拐事件を起こしたり、解決したのと同じぐらい厄介事も起こしている気がするが。",
+      "locked_vietnamese": "Tuy nhiên, tôi có cảm giác cô ta cũng gây ra số rắc rối ngang ngửa với số chuyện đã giải quyết: hết ôm khư khư ma thạch kiếm được không chịu buông, mở ngân hàng rồi lại từ chối cho rút tiền gửi gây náo loạn lớn, bắt ma vật hạng Giáp hung dữ có lớp vảy sáng bóng như gương về định nuôi, lại còn thỉnh thoảng gây ra vụ bắt cóc nữa.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Đưa nhận định chính lên trước để tránh treo vế '気がするが' sau bốn mệnh đề liệt kê dài, đọc xuôi rõ chủ thể và nhịp hài."
+    },
+    {
+      "jp_start_line": 118,
+      "jp_sentence": "「細かいとこは任せるの。お前がやれば間違いないの。勝かっ風呂ぷろしてくるの」",
+      "locked_vietnamese": "\"Chi tiết thì giao cho ngươi đấy. Ngươi làm thì chắc chắn không sai đi đâu được. Ta đi tắm mừng thắng trận đây nhé.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Chuyển thoát chơi chữ ruby '勝かっ風呂ぷろ' và tiết chế đuôi ngữ khí 'なの' tự nhiên, đã đọc xuôi đơn ngữ đúng khẩu khí Long Phù Thủy."
+    },
+    {
+      "jp_start_line": 250,
+      "jp_sentence": "俺専用の竜工房は寄石加工法の最前線だし、領内のグレムリン工房では寄石加工法の中でも一番簡単な（そして一番性能が低い）神聖幾何学64テトラヒドロンの量産試験が行われている真っ最中だ。",
+      "locked_vietnamese": "Xưởng rồng dành riêng cho tôi đang đi đầu về phương pháp gia công ghép đá, còn xưởng Gremlin trong lãnh địa cũng đang giữa giai đoạn thử nghiệm sản xuất hàng loạt khối 64 tứ diện của hình học thiêng, dạng đơn giản nhất (và cũng có hiệu năng thấp nhất) trong phương pháp này.",
+      "reference": "expression-guide.md Mục 3.2",
+      "note": "Chuẩn hóa thuật ngữ ghép đá và khối 64 tứ diện, bỏ lặp cụm dài và tránh dấu gạch ngang cấm, đọc xuôi mạch lạc."
+    }
+  ]
+}

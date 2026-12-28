@@ -104,3 +104,4 @@
 | 傀儡の魔法使い | **Pháp sư khiển rối** | Pháp sư thế hệ mới kế nhiệm vị trí của Pháp sư vùng Iruma, vừa bị Địa Ngục Phù Thủy phát hiện; mục tiêu đối phó của nhóm Hiyori, Địa Ngục Phù Thủy và Conrad (Ch 120). |
 | マーキン | **Makin** | Đại vương đảo Eromanga (87 tuổi, nam, tộc tai dài thuần chủng), người dùng ma pháp khiển rối đương đại; bị Lam Phù Thủy phong ấn trong băng ở Chương 122. |
 | 長女 / ニャンちゃん | **Con gái cả của Makin / Nyan-chan** | Con gái lớn nhất của Makin trên đảo Eromanga (chưa rõ tên); từng bị giáng xuống suất thú cưng nhưng kế vị vương quyền và trực tiếp thương lượng với nhóm Conrad sau khi Makin bị phong ấn (Chương 122). |
+| 未来視の長男 | **Con trai cả của Tiên Tri Pháp Sư** | Con trai cả của Tiên Tri Pháp Sư, phát ra được âm không thể phát âm và sở hữu năng lực tiên tri; từng giữ chức Thủ tướng Nhật Bản nhưng từ chức sau một nhiệm kỳ do liên tục đổi chính sách, hiện là Thống đốc Hokkaido (Chương 126, chờ duyệt). |

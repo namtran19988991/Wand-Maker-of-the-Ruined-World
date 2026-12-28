@@ -1,0 +1,382 @@
+{
+  "chapter": "125",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "【IFルート59　オーリーとりゅう】 俺がいつもの如く竜工房でグレムリン細工をしていると、外から力強い羽ばたきの音が聞こえ、少し間を置き重々しい地響きで工房が軽く揺れた。ドラゴンのお帰りだ。\n\n工房の外に出ると、巨大洞穴の巣に戻った全長30ｍを超える規格外のクソデカドラゴンが腹袋から金銀財宝をじゃんじゃら出し、嬉しそうにキラキラの山を大きくしている。\n\n「お宝の山が一つ、二つ……これで三つ。ガーッハッハッハなの！　この世のお宝、全部私の物なの！」\n\n「まーたお前はしょうもない物ばっかり集めてきやがって。いやそうでもないか」",
+      "vi_text": "Khi tôi đang chế tác Gremlin trong xưởng rồng như thường lệ, bên ngoài vang lên tiếng vỗ cánh mạnh mẽ, rồi sau một nhịp ngắn, một đợt chấn động trầm nặng khiến căn xưởng rung nhẹ. Rồng về rồi.\n\nBước ra khỏi xưởng, tôi thấy con rồng khổng lồ vượt chuẩn dài hơn 30m vừa quay về cái tổ trong hang động lớn, đang trút vàng bạc châu báu từ túi bụng ra loảng xoảng và vui vẻ đắp cao thêm ngọn núi đồ lấp lánh.\n\n\"Núi kho báu thứ nhất, thứ hai... thế là ba núi rồi. Ga ha ha ha đấy! Toàn bộ kho báu trên đời này đều là của ta hết đấy!\"\n\n\"Cô lại tha toàn mấy thứ vớ vẩn về nữa rồi. Mà khoan, cũng không hẳn thế.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "竜の魔女がカササギのように集めてきたキラキラは、大半が廃車や廃屋から剥いできたと思しきガラス窓だ。\n\n他にも女児向けのラメ入りシールセットとか、錆びた金庫とか、カラフルなプラスチック製の食器とか、しょうもないお宝が大部分を占める。晶雨産と思しきシケた小粒グレムリンもたんまりだ。\n\nところが、今日は大物が混ざっていた。流石に魔石ではないが、軽トラサイズのデカい奇形頭蓋骨がゴロンと転がされていて、その額には直径80mmを優に超える暗灰色の大粒グレムリンが嵌っている。\n\nこれはまさか。\n\n「沖縄で甲１ぶっ殺してきたの。ほらほら、早くグレムリンかっ剥いで、なんか良い感じに加工するの」",
+      "vi_text": "Đống đồ lấp lánh mà Long Phù Thủy gom về như chim ác là, phần lớn là kính cửa sổ có vẻ cô ta cạy từ xe phế thải hay nhà hoang.\n\nNgoài ra còn có bộ nhãn dán kim tuyến cho bé gái, két sắt gỉ sét, bát đĩa nhựa sặc sỡ, đại đa số đều là mấy thứ kho báu vớ vẩn. Còn có cả một đống Gremlin hạt nhỏ kém chất lượng có vẻ sinh ra từ mưa tinh thể.\n\nThế nhưng, hôm nay lại có lẫn một món hàng lớn. Tất nhiên không đến mức là ma thạch, nhưng một chiếc hộp sọ dị dạng to cỡ xe tải nhẹ đang nằm lăn lóc ở đó, và trên trán nó khảm một viên Gremlin cỡ lớn màu xám đậm có đường kính vượt xa 80mm.\n\nKhông lẽ nào.\n\n\"Ta vừa đập chết một con hạng Giáp 1 ở Okinawa về đấy. Nào nào, mau tách viên Gremlin ra rồi gia công sao cho đẹp đẹp đi nhé.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "「ひゅーっ！　日本の魔物全滅させる勢いだな」\n\n大怪獣に、ダイダラボッチに、沖縄の餓者髑髏ガシャドクロ。\n\nこれで日本列島にいる甲１魔物は全部竜の魔女によって一掃されたんじゃあなかろうか。\n\n強すぎる。最近時間加速を習得し暴れている甲類魔物も、我らがドラゴンにかかれば形無しだ。\n\n竜の魔女は本当に強い。もうちょっと強さを落としていいから知性に割り振って欲しいというのが俺達の切なる願いだが、まあ、なんだかんだ悪い奴ではない。",
+      "vi_text": "\"Chà! Nhìn khí thế này cô định xóa sổ toàn bộ ma vật ở Nhật Bản à.\"\n\nĐại Quái Thú, Daidarabotchi, rồi giờ là Gashadokuro ở Okinawa.\n\nThế này có khi toàn bộ ma vật hạng Giáp 1 trên quần đảo Nhật Bản đều đã bị Long Phù Thủy tiêu diệt hết rồi cũng nên.\n\nMạnh quá mức. Ngay cả đám ma vật hạng Giáp gần đây học được gia tốc thời gian rồi hoành hành, gặp phải con rồng của chúng ta cũng không còn chút oai phong nào.\n\nLong Phù Thủy thực sự rất mạnh. Nguyện vọng tha thiết của bọn tôi là cô ta bớt đi một chút sức mạnh để chia sang cho trí tuệ cũng được, nhưng thôi, nói đi nói lại thì cô ta cũng không phải người xấu."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "思えば、最初に会った時から竜の魔女は知性が足りていなかった。\n\n物資の枯渇に苦しみ奥多摩の外に出る時、オクタメテオライトを持って行ったのが運の尽き。お宝の匂いを嗅ぎ付けた通りすがりの馬鹿ドラゴンに攫われて、俺はあれよあれよという間に竜の魔女のコレクションに加えられてしまった。\n\n誘拐。\n\n監禁。\n\n強制労働。",
+      "vi_text": "Nghĩ lại thì ngay từ lần đầu gặp mặt, Long Phù Thủy đã thiếu trí tuệ rồi.\n\nVận may của tôi chấm dứt đúng vào lúc tôi rời khỏi Okutama vì chật vật do cạn kiệt vật tư mà lại mang theo Oktameteorite. Một con rồng ngốc tình cờ đi ngang qua đánh hơi thấy mùi kho báu đã bắt cóc tôi, rồi chưa kịp định thần tôi đã bị đưa vào bộ sưu tập của Long Phù Thủy.\n\nBắt cóc.\n\nGiam cầm.\n\nCưỡng bức lao động."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "やる事がゴミ過ぎる。\n\nだが第一印象が最悪だった一方で、囚われの身としては全然悪くない暮らしに絆された。\n\n仕事のペースは完全に俺任せ。\n\n毎日旨い肉をたらふく食わせてくれる。\n\n熱い風呂も竜の魔女の残り湯で良ければ毎日入り放題。",
+      "vi_text": "Mấy việc cô ta làm rác rưởi hết chỗ nói.\n\nThế nhưng, trái ngược với ấn tượng đầu tiên tệ hại, tôi lại dần mềm lòng trước cuộc sống tù nhân không hề tệ chút nào này.\n\nNhịp độ công việc hoàn toàn giao cho tôi tự quyết.\n\nNgày nào cũng cho tôi ăn thịt ngon thỏa thuê.\n\nNước nóng cũng tha hồ tắm mỗi ngày, miễn là chịu dùng lại nước tắm thừa của Long Phù Thủy."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "宝石細工に必要な工具や専門書も、財前さんに頼めば崩壊世界としては信じられない速さで探してきて配達してくれる。\n\n竜の巣の一画に設けられた竜工房は安全そのもので、俺のコミュ障ぶりを知ると呆れながらも余計な人が近づかないようお触れを出してくれた。\n\nアホだが宝石系に対する本能的審美眼は大したもので、俺が作った宝石細工と、俺の作品の贋作をたった一瞥で見分けるぐらい俺の作品の熱心なファンでいてくれる。\n\nこれだけホワイトな仕事場をくれ、衣食住の面倒を見てくれるのに、初対面が誘拐なのがドラゴンが空飛ぶ問題児と呼ばれる所以だ。反省しろマジで。\n\nところが残念な事に、このドラゴンは操縦できても反省させられない。",
+      "vi_text": "Dụng cụ và sách chuyên môn cần cho việc chế tác đá quý chỉ cần nhờ Zaizen-san là ông sẽ tìm rồi giao tới với tốc độ khó tin trong thế giới sụp đổ này.\n\nXưởng rồng đặt ở một góc tổ rồng an toàn tuyệt đối, và khi biết chứng sợ giao tiếp của tôi, cô ta tuy ngao ngán nhưng vẫn ban lệnh cấm những người không phận sự lại gần.\n\nTuy ngốc nghếch, nhưng cô ta lại có con mắt thẩm mỹ bản năng rất đáng nể đối với đá quý, đồng thời là người hâm mộ nhiệt thành tác phẩm của tôi đến mức chỉ cần liếc qua một cái đã phân biệt được đồ đá quý tôi làm với hàng giả.\n\nDù cho tôi một chỗ làm đãi ngộ tốt thế này và lo liệu chu toàn cả chuyện ăn ở, nhưng lần gặp đầu tiên lại là bắt cóc, chính vì thế mà con rồng này mới bị gọi là đứa trẻ cá biệt biết bay. Nghiêm túc tự kiểm điểm lại đi.\n\nThế nhưng đáng tiếc là, tuy có thể điều khiển con rồng này nhưng lại không thể khiến cô ta biết hối lỗi."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "なぜなら強いから。\n\nまず、オクタメテオライトを使った竜変身魔法により、竜の魔女は最大80m級の巨躯に変身できる（普段は30m）。\n\nデカさは強さとはよく言ったもので、竜の魔女は大怪獣襲来の際に大怪獣決戦を繰り広げ、大怪獣を下し東京の救世主になった。\n\n以来、あの吸血の魔法使いや未来視の魔法使いでさえ竜の魔女には一目置いている。褒めて煽てて裏から手を回し良い感じに使っているとも言うが。それでも、間違いなく尊重はされている。\n\nダイダラボッチをブチ殺し東北との交易路を開通させたり、キノコ病の予防薬を日本全国に高速配達したり、魔女集会の遠征隊を背に乗せ荒瀧組を潰しに行ったり、そりゃもう暴れるわ活躍するわ。",
+      "vi_text": "Bởi vì cô ta mạnh.\n\nTrước hết, nhờ ma pháp hóa rồng sử dụng Oktameteorite, Long Phù Thủy có thể biến thành thân hình khổng lồ dài tối đa 80m (bình thường là 30m).\n\nNgười ta nói to lớn đồng nghĩa với sức mạnh quả không sai, trong đợt Đại Quái Thú tập kích, Long Phù Thủy đã bước vào trận quyết chiến đại quái thú, đánh bại nó và trở thành cứu tinh của Tokyo.\n\nKể từ đó, ngay cả Hấp Huyết Pháp Sư lẫn Tiên Tri Pháp Sư cũng phải nể trọng Long Phù Thủy một phần. Tuy cũng có thể nói là họ khen ngợi tâng bốc rồi ngầm sắp đặt phía sau để sai khiến cô ta cho khéo. Dù vậy, chắc chắn cô ta vẫn được tôn trọng.\n\nCô ta hết đập chết Daidarabotchi để khai thông tuyến giao thương với Tohoku, vận chuyển thần tốc thuốc phòng bệnh nấm đi khắp Nhật Bản, cho đến cõng đội viễn chinh của Hội đồng Phù thủy trên lưng đi dẹp Băng Arataki, vừa tung hoành vừa lập công không ngớt."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "昨今の甲類魔物異常でもバッタバッタと時間加速に目覚めた甲類魔物たちを薙ぎ倒し、こうして俺に大粒グレムリンを持ち帰ってきてくれている。\n\n竜の魔女さまさまだ。ありがたい。\n\n手に入れた魔石を独り占めして離さなかったり、銀行業を始めた挙句に預金引き出しを拒否し大騒動を起こしたり、キラキラ光る鏡面鱗を持つ凶暴な甲類魔物を捕まえてきて飼育しようとしたり、時々誘拐事件を起こしたり、解決したのと同じぐらい厄介事も起こしている気がするが。\n\nそれでも、差し引きで竜の魔女は世の中の役に立っている。\n\nしょーもなくて、強くて、問題児で、それでも根は悪い奴じゃない。",
+      "vi_text": "Trong sự bất thường của ma vật hạng Giáp gần đây, cô ta cũng liên tiếp hạ gục hàng loạt cá thể thức tỉnh gia tốc thời gian, rồi mang những viên Gremlin cỡ lớn về cho tôi như thế này.\n\nĐúng là nhờ phúc Long Phù Thủy cả. Đáng cảm kích.\n\nTuy nhiên, tôi có cảm giác cô ta cũng gây ra số rắc rối ngang ngửa với số chuyện đã giải quyết: hết ôm khư khư ma thạch kiếm được không chịu buông, mở ngân hàng rồi lại từ chối cho rút tiền gửi gây náo loạn lớn, bắt ma vật hạng Giáp hung dữ có lớp vảy sáng bóng như gương về định nuôi, lại còn thỉnh thoảng gây ra vụ bắt cóc nữa.\n\nDù vậy, tính bù trừ đi thì Long Phù Thủy vẫn có ích cho đời.\n\nVớ vẩn, mạnh mẽ, cá biệt, nhưng suy cho cùng bản chất không phải người xấu."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "そんな俺の悪友だ。\n\n俺が沖縄の甲１類魔物餓者髑髏ガシャドクロの頭蓋骨から大粒グレムリンを慎重に剥がしていると、竜の魔女は鼻息荒く注文をつけてきた。\n\n「大利、素材の味を活かすの。せっかく吸いつくようなマットな色してるんだから、そいつはピカピカ宝石カッティングよりどっしり模型向きなの。ずーっと見てても飽きない、生き物かなんかに彫り出すの」\n\n「OK。この色合いと大きさで生き物模型だと……狼とかかな。遠吠えしてる複数頭の狼を彫り出して、ジオラマとセットにする感じでガラスに閉じ込めるとか」\n\n「細かいとこは任せるの。お前がやれば間違いないの。勝かっ風呂ぷろしてくるの」",
+      "vi_text": "Đó chính là đứa bạn xấu của tôi.\n\nKhi tôi đang thận trọng tách viên Gremlin cỡ lớn ra khỏi hộp sọ của Gashadokuro, con ma vật hạng Giáp 1 ở Okinawa, Long Phù Thủy hăm hở đưa ra yêu cầu.\n\n\"Oori, phải phát huy được cái chất của nguyên liệu đấy. Khó khăn lắm mới có màu lì mịn hút mắt thế kia, viên đó hợp làm mô hình đầm chắc hơn là cắt mài đá quý lấp lánh đấy. Tạc thành sinh vật gì đó nhìn mãi không chán đi nhé.\"\n\n\"OK. Với tông màu và kích cỡ này mà làm mô hình sinh vật thì... chắc là sói nhỉ. Tạc một bầy sói đang tru, rồi kết hợp thành tiểu cảnh đúc kín trong thủy tinh chẳng hạn.\"\n\n\"Chi tiết thì giao cho ngươi đấy. Ngươi làm thì chắc chắn không sai đi đâu được. Ta đi tắm mừng thắng trận đây nhé.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "そういうが早いか、竜の魔女は俺の前でもお構いなしに人間に変身した。巣に積み上がった財宝山脈の間を鼻歌を歌いながら歩き、奥の風呂部屋の中に消えていく。\n\n最初は変身する時俺に後ろを向くように言うぐらいの恥じらいがあったのに、最近はもう面倒くさくなって裸を隠そうともしない。\n\nだらしねぇ体に、だらしねぇ性格。こんなのが日本の三本柱扱いされているんだから世も末だ。吸血紳士の半分……いや十分の一……いや１％でもいいから知性アップして欲しい。\n\n「あー、大利さん？　お仕事に戻る前にちょっといいですかね」\n\n「んあ？　え、なんか問題？」",
+      "vi_text": "Vừa dứt lời, Long Phù Thủy không hề bận tâm có tôi ở đó mà hóa thành hình dạng con người. Cô ta vừa ngân nga hát vừa bước qua giữa dãy núi kho báu chất đống trong tổ, rồi khuất bóng vào phòng tắm phía trong.\n\nBan đầu khi biến hình cô ta còn biết ngại mà bảo tôi quay lưng đi, vậy mà gần đây thấy phiền nên không thèm che đậy thân thể trần trụi nữa.\n\nThân hình lỏng lẻo, tính cách cũng bừa bãi. Một người như thế này mà được xem là một trong ba trụ cột của Nhật Bản, đúng là hết thuốc chữa. Chỉ cần trí tuệ tăng lên bằng một nửa quý ông Hấp Huyết... không, một phần mười... thậm chí 1% thôi cũng được.\n\n\"À, Oori-san? Trước khi quay lại làm việc, tôi xin cậu chút thời gian được không?\"\n\n\"Hửm? Ơ, có chuyện gì à?\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "俺が餓者髑髏ガシャドクロの頭蓋骨から大粒グレムリンの採取を慎重に済ませたタイミングで、いつの間にかやってきていた財前さんが声をかけてきた。大黒天のお面が煤で汚れているあたり、グレムリン工房に寄った帰りと見える。\n\n「魔女様が踏み倒そうとしている納品の件なんですが」\n\n「あーあー知らん知らん、そういうめんどくさい話は財前さんに任せるって。最悪裏帳簿からこっそり賠償金出して先方に謝ればいいだろ」\n\n「それがですね。相手が青の魔女様なんですよ」\n\n「魔女か……でも青は大人しいじゃん」",
+      "vi_text": "Đúng lúc tôi vừa cẩn thận tách xong viên Gremlin cỡ lớn khỏi hộp sọ Gashadokuro, Zaizen-san không biết đã đến từ lúc nào liền cất tiếng gọi. Nhìn chiếc mặt nạ Daikokuten dính muội than, có vẻ ông vừa ghé qua xưởng Gremlin trên đường về.\n\n\"Là chuyện đơn hàng mà Phù Thủy-sama đang định quỵt không giao đấy ạ.\"\n\n\"Thôi thôi tôi không biết đâu, mấy chuyện phiền phức thế giao cho Zaizen-san lo đi. Tệ nhất thì lén trích tiền bồi thường từ sổ sách ngầm rồi sang xin lỗi bên kia là được chứ gì.\"\n\n\"Khổ nỗi là đối phương lại là Lam Phù Thủy-sama đấy ạ.\"\n\n\"Phù thủy à... nhưng Lam lành tính cơ mà.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "青の魔女は半分隠居している魔女だ。青梅市を絶対防衛圏として引き籠り、小動物系の魔獣をたくさん飼っているアニマルセラピー患者と聞いている。\n\n昔はスゴかったらしいが、あんまり表に出てこないし、機嫌を損ねると面倒な魔女という印象はない。\n\n他の魔女をイラつかせたり、迷惑をかけたりするのはトカゲの習性のようなものだ。いつもの事のように聞こえる。\n\n何が問題か分からず首を傾げると、財前さんは俺に一通の手紙を渡しながら深刻そうに言った。\n\n「実は未来視の魔法使い様と吸血の魔法使い様から連名で手紙が来まして。話をまとめるとですね、この踏み倒しは絶対に回避して欲しいというかなり強い要望です」",
+      "vi_text": "Lam Phù Thủy là phù thủy đã nửa về ở ẩn. Tôi nghe nói cô ấy lấy thành phố Ome làm vùng phòng thủ tuyệt đối để sống khép kín, là một bệnh nhân liệu pháp thú cưng nuôi rất nhiều ma thú hệ động vật nhỏ.\n\nNghe bảo ngày xưa cô ấy rất lợi hại, nhưng ít khi lộ diện ra ngoài nên tôi không có ấn tượng đó là kiểu phù thủy chỉ cần làm phật ý là sinh phiền phức.\n\nChuyện chọc tức hay gây phiền toái cho các phù thủy khác giống như tập tính của con thằn lằn này vậy. Nghe như chuyện thường ngày thôi.\n\nThấy tôi nghiêng đầu không hiểu có vấn đề gì, Zaizen-san đưa cho tôi một bức thư rồi nói với vẻ nghiêm trọng.\n\n\"Thực ra là Tiên Tri Pháp Sư-sama và Hấp Huyết Pháp Sư-sama đã cùng ký tên gửi một bức thư tới đây. Tóm gọn lại thì đó là yêu cầu rất kiên quyết rằng bằng mọi giá phải tránh chuyện quỵt giao hàng lần này.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "「………………………………あー、確かに書いてあるな」\n\n上質な紙にしたためられた丁寧ながら簡潔な文章を読むに、この納品踏み倒しは本当にマズいらしい。\n\n今回の青の魔女への納品を踏み倒した場合、財前さんの謝罪が通じず、キレた青の魔女の襲撃がある。魔女同士の潰し合いが発生するのだ。\n\nこの抗争で死者が出ないようにはできるが、魔女二名は双方重症を負うまで譲らない。\n\n甲類魔物異常で戦力が求められている今、重傷者を増やすのは困る。",
+      "vi_text": "\"......À, đúng là có viết thế.\"\n\nĐọc những dòng chữ lịch sự mà ngắn gọn được viết trên tờ giấy thượng hạng, có vẻ vụ quỵt hàng lần này thực sự rất gay go.\n\nNếu lần này quỵt đơn hàng của Lam Phù Thủy, lời xin lỗi của Zaizen-san sẽ không có tác dụng, và Lam Phù Thủy sẽ nổi giận kéo tới tập kích. Cuộc giao chiến sống còn giữa các phù thủy sẽ nổ ra.\n\nTuy có thể ngăn không để có người chết trong cuộc xung đột này, nhưng cả hai phù thủy sẽ không chịu nhượng bộ cho đến khi đôi bên cùng bị trọng thương.\n\nHiện tại, khi đang cần chiến lực vì sự bất thường của ma vật hạng Giáp, việc có thêm người trọng thương sẽ rất nan giải."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "今後の様々な関係性に禍根を残す戦いを未然に防ぎたい。\n\nだから青の魔女から預けられた魔石は懐にしまい込まず、間違いなく杖に加工し、青の魔女につつがなく引き渡すようにして欲しい……\n\n最後まで手紙を読んだ俺は、目ん玉が飛び出るほど驚いた。\n\n「は！？　あのバカ、魔石受け取ったのに納品踏み倒そうとしてんの！！？？　バカッ！　聞いてない聞いてない！　バカかよ！」\n\n「やはり。グレムリン工房でも誰も知りませんでしたし、大利さんに話が通っていないのではと思ったんですよ」",
+      "vi_text": "Họ muốn ngăn chặn từ sớm một trận chiến có thể để lại mầm họa cho nhiều mối quan hệ sau này.\n\nVì vậy, mong rằng viên ma thạch mà Lam Phù Thủy gửi gắm sẽ không bị giấu làm của riêng, mà nhất định phải được gia công thành trượng rồi bàn giao đầy đủ, suôn sẻ cho Lam Phù Thủy...\n\nĐọc đến cuối bức thư, tôi kinh ngạc đến mức mắt muốn lồi cả ra ngoài.\n\n\"Hả!? Con ngốc đó nhận ma thạch rồi mà còn định quỵt giao hàng à!!?? Đồ ngốc! Tôi có nghe nói gì đâu, chưa nghe gì hết! Đúng là đồ ngốc mà!\"\n\n\"Quả nhiên. Bên xưởng Gremlin cũng không ai hay biết, nên tôi đã nghĩ có lẽ chuyện này chưa được báo cho Oori-san.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "「聞いてない！　俺に黙ってポッケナイナイしやがったのか？　バカあのカス、商売にはなぁ、最低限の信用ってもんがなぁ！　キレそう！」\n\n世の中には謝って済む問題と、謝って済まない問題がある。\n\n魔石取引はゴメンナサイで済まない問題の一つだ。\n\nしかも相手は魔女！\n\n吸血と未来視が連名で警告するような事態だ。",
+      "vi_text": "\"Chưa hề nghe! Cô ta giấu tôi rồi tự tiện bỏ túi riêng à? Con ngốc rác rưởi kia, làm ăn thì phải có cái chữ tín tối thiểu chứ! Tôi sắp nổi điên rồi đấy!\"\n\nTrên đời này có những chuyện xin lỗi là xong, và có những chuyện xin lỗi cũng không giải quyết được.\n\nGiao dịch ma thạch là một trong những chuyện không thể chỉ nói một tiếng xin lỗi là xong.\n\nHuống hồ đối phương lại là phù thủy!\n\nĐây là tình huống đến cả Hấp Huyết lẫn Tiên Tri cũng cùng ký tên cảnh báo."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "この警告を無視したら魔女裁判まで有り得るぞ。ゾンビの魔女が国家転覆未遂で裁判にかけられ、処刑されたのは記憶に新しい。\n\n手紙という形だが、これは実質イエローカードだ。ヤバすぎる。無視したらレッドカードでこの世から退場しかねない。\n\n「大利さん、いけます？」\n\n「任せろ。俺がストライキすれば流石に魔石出すだろ」\n\n「すみませんね。こういう面倒事で煩わせたく無かったのですが、私ではどうしようも」",
+      "vi_text": "Nếu phớt lờ lời cảnh báo này, chuyện bị đưa ra phiên tòa phù thủy hoàn toàn có thể xảy ra. Chuyện Cương Thi Phù Thủy bị đưa ra xét xử rồi hành quyết vì tội âm mưu lật đổ nhà nước vẫn còn mới đây thôi.\n\nTuy dưới hình thức một bức thư, nhưng thực chất đây là thẻ vàng cảnh cáo. Nguy hiểm quá mức. Nếu phớt lờ, rất có thể sẽ nhận thẻ đỏ rồi bị đuổi thẳng khỏi thế giới này.\n\n\"Oori-san, cậu lo được không?\"\n\n\"Để tôi lo. Tôi mà đình công thì kiểu gì cô ta cũng phải giao ma thạch ra thôi.\"\n\n\"Xin lỗi cậu nhé. Tôi không muốn làm phiền cậu bằng mấy chuyện rắc rối thế này, nhưng một mình tôi thì không có cách nào khác.\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「謝るなよ。むしろ竜の魔女に謝らせてやる」\n\n俺がドンと胸を叩いて保証すると、財前さんはホッとして、頭を下げながら去って行った。\n\n俺は竜の魔女の財宝管理官だ。奴の一番のお気に入りだし、竜勢力一番の稼ぎ頭でもある。俺がストライキをすれば竜の魔女も折れる。\n\n寄石よせいし加工法を開発してからというもの、俺は金の生る木と化し、魔女集会にすら一定の発言力を得るようになった。\n\n寄石よせいし加工法は竜の魔女が集めてくる大量のゴミみたいな小粒グレムリンをなんとか有効活用できないかと知恵を絞り色々試している内に発見した加工法だ。",
+      "vi_text": "\"Đừng xin lỗi chứ. Ngược lại, tôi sẽ bắt Long Phù Thủy phải xin lỗi mới đúng.\"\n\nKhi tôi vỗ mạnh vào ngực đảm bảo, Zaizen-san thở phào nhẹ nhõm, vừa cúi đầu vừa rời đi.\n\nTôi là người quản lý kho báu của Long Phù Thủy. Tôi được cô ta ưu ái nhất, đồng thời cũng là trụ cột kiếm tiền số một của phe rồng. Nếu tôi đình công, Long Phù Thủy kiểu gì cũng phải nhượng bộ.\n\nKể từ khi phát triển ra phương pháp gia công ghép đá, tôi đã trở thành cây hái ra tiền, thậm chí còn có được tiếng nói nhất định ngay cả trong Hội đồng Phù thủy.\n\nPhương pháp gia công ghép đá là kỹ thuật tôi tìm ra trong lúc vắt óc thử đủ mọi cách xem có thể tận dụng hiệu quả đống Gremlin hạt nhỏ như rác mà Long Phù Thủy gom về hay không."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "通常、グレムリンはくっつけても意味がない。割れたグレムリンの断面を綺麗に張り合わせたり、二つのグレムリンを接着剤で接合したりしても、一塊のグレムリンとは見なされない。\n\nしかし、寄石よせいし加工法を使えばこの問題を解決できる。\n\n実は小粒なグレムリンでも、幾何学立体に加工し適切に組み合わせる事で一塊の大きなグレムリンとしての機能を発揮させる事ができる。\n\nつまり、価値の低い大量の小粒グレムリンを、超高価値の大粒グレムリンに加工できるのだ。\n\nこの加工法の発明により、俺は莫大な富を生み出し続けている。",
+      "vi_text": "Thông thường, có ghép Gremlin lại với nhau cũng vô ích. Dù có dán khít mặt cắt của một viên Gremlin bị vỡ, hay dùng keo dán hai viên Gremlin lại, chúng vẫn không được tính là một khối Gremlin thống nhất.\n\nThế nhưng, nếu áp dụng phương pháp gia công ghép đá thì có thể giải quyết được vấn đề này.\n\nThực ra, ngay cả những viên Gremlin hạt nhỏ, khi được gia công thành khối hình học rồi lắp ghép hợp lý, cũng có thể phát huy chức năng như một viên Gremlin lớn nguyên khối.\n\nNói cách khác, có thể biến số lượng lớn Gremlin hạt nhỏ giá trị thấp thành Gremlin cỡ lớn có giá trị cực cao.\n\nNhờ phát minh ra phương pháp gia công này, tôi liên tục tạo ra nguồn tài sản khổng lồ."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "俺専用の竜工房は寄石加工法の最前線だし、領内のグレムリン工房では寄石加工法の中でも一番簡単な（そして一番性能が低い）神聖幾何学64テトラヒドロンの量産試験が行われている真っ最中だ。\n\n今や寄石細工は魔法技術の発展に欠かせない。\n\n俺が仕事を放棄すれば、竜の魔女は稼ぎ頭を失い、同時に自分好みに宝石加工をしてくれる職人をも失う事になる。到底耐えられないだろう。\n\n更に話しかけられても無視してやれば……いやそれは可哀そうだな。友達を無視する奴は最低だ。\n\nけしからん悪行をし腐った女を叱りつけるため、俺は風呂場のドアを蹴り開け殴り込んだ。",
+      "vi_text": "Xưởng rồng dành riêng cho tôi đang đi đầu về phương pháp gia công ghép đá, còn xưởng Gremlin trong lãnh địa cũng đang giữa giai đoạn thử nghiệm sản xuất hàng loạt khối 64 tứ diện của hình học thiêng, dạng đơn giản nhất (và cũng có hiệu năng thấp nhất) trong phương pháp này.\n\nNgày nay, chế tác ghép đá không thể thiếu cho sự phát triển của kỹ thuật ma pháp.\n\nNếu tôi bỏ việc, Long Phù Thủy sẽ mất đi trụ cột kiếm tiền, đồng thời mất luôn người thợ chế tác đá quý hợp ý cô ta. Cô ta hoàn toàn không thể chịu đựng được đâu.\n\nThêm nữa, nếu cô ta bắt chuyện mà tôi còn làm ngơ luôn thì... thôi, làm vậy thì tội nghiệp quá. Ai mà phớt lờ bạn bè mình thì đúng là loại tệ hại nhất.\n\nĐể mắng cho cô ta một trận vì cái trò xấu xa không thể chấp nhận này, tôi đạp tung cửa phòng tắm xông thẳng vào."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "人間の姿で浴槽に浸かってウットリと何かを手に持ち眺めていた竜の魔女はびっくりして飛び上がり、手に持っていた何かをサッと背中に隠した。\n\n「おい。いま背中に何を隠した？　ん？」\n\n「なっ、なんでもないの。乙女の風呂に入って来るなんてどうかしてるの。変態なの。早くでてくの」\n\n「黙れよアラサー、プニった腹しやがって。話は聞いたぞ、魔石だろ？　魔石を眺めてたんだろ？　青の魔女から加工用に渡された魔石を俺に渡さず着服したんだろ？」\n\n俺が詰め寄ると、竜の魔女はバツが悪そうに目を逸らした。",
+      "vi_text": "Đang ở hình dạng con người ngâm mình trong bồn tắm và cầm thứ gì đó ngắm nghía đầy say mê, Long Phù Thủy giật bắn mình nhảy dựng lên rồi vội giấu phắt thứ trên tay ra sau lưng.\n\n\"Này. Cô vừa giấu cái gì ra sau lưng đấy? Hả?\"\n\n\"Kh-không có gì đâu đấy. Xông vào phòng tắm của thiếu nữ là bị làm sao thế chứ. Đồ biến thái đấy. Mau ra ngoài đi.\"\n\n\"Im đi bà cô tuổi băm, cái bụng thì mềm ngấn mỡ ra đấy. Tôi nghe hết rồi, là ma thạch đúng không? Cô đang ngắm ma thạch đúng không? Cô không đưa viên ma thạch Lam Phù Thủy gửi gia công cho tôi mà biển thủ làm của riêng đúng không?\"\n\nThấy tôi gặng hỏi dồn dập, Long Phù Thủy bối rối đánh mắt sang chỗ khác."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "「…………私が受け取ったんだからコレは私の物なの。誰にも渡さないの。この世のお宝、全部私の物なの！」\n\n「何言ってんだカスがーっ！　そいつをこっちに渡せ！」\n\n「イヤなの！　この魔石ちゃんは私のなの！」\n\n「いいから大人しく渡せ。ストライキするぞ？　もう宝石加工してやんねぇぞ？」\n\n「う゛っ！　そ、その脅しは卑怯なの……！　酷いの。大利がそんな卑劣な男とは思わなかったの！」",
+      "vi_text": "\"......Ta là người nhận thì cái này là của ta đấy. Không đưa cho ai hết đâu. Toàn bộ kho báu trên đời này đều là của ta hết đấy!\"\n\n\"Nói nhảm cái gì thế đồ rác rưởi! Đưa thứ đó ra đây!\"\n\n\"Không chịu đâu! Bé ma thạch này là của ta đấy!\"\n\n\"Thôi ngoan ngoãn giao ra đây. Tôi đình công đấy? Không gia công đá quý cho cô nữa đâu?\"\n\n\"Ức! L-lời đe dọa đó hèn hạ quá đấy...! Thật quá đáng. Ta không ngờ Oori lại là gã đàn ông bỉ ổi như thế đấy!\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "自分を棚に上げて本気で傷ついた顔をする卑劣な魔女に掴みかかり魔石を取り上げようとするが、力では敵わない。\n\nしかし竜の魔女は俺が繊細で弱っちい人間だと知っているから全力を出してくる事もない。\n\n竜の魔女は青い魔石を必死に俺の手が届かない位置に遠ざけながら焦った。\n\n「ちょっ、やめるの。力加減間違えたら潰しちゃうの。離れるの！」\n\n「そう思うなら魔石渡せって。大人しくしろ、このっ、てめぇこのっ！」",
+      "vi_text": "Tôi lao vào định giật lại viên ma thạch từ tay cô phù thủy bỉ ổi đang gạt phăng lỗi của mình sang một bên mà bày ra vẻ mặt tổn thương thực sự kia, nhưng sức lực tôi không thể nào địch lại.\n\nThế nhưng Long Phù Thủy biết rõ tôi là một con người mỏng manh yếu ớt nên cũng không hề dùng toàn lực.\n\nLong Phù Thủy luống cuống, ra sức giơ viên ma thạch màu xanh ra xa khỏi tầm với của tôi.\n\n\"Khoan, dừng lại đi đấy. Ta mà lỡ tay căn sai lực là bóp nát ngươi mất đấy. Tránh ra đi!\"\n\n\"Biết thế thì mau đưa ma thạch đây. Ngoan ngoãn đứng yên đi, này thì, cái cô này!\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "「イヤなの、渡さないの。魔石は渡さないの、ストライキも嫌なの！　あっち行くの変態、ちょっ、やめっ、イ゛ヤ゛ァアアア！　ドラゴン姦ーッ！」\n\n「うるせぇ抵抗するな！　お前が悪いんだぞお前が！」\n\n俺は風呂場で竜の魔女と小一時間も揉みくちゃになった末、なんとか言い負かして魔石の回収に成功した。\n\n無駄に抵抗しやがって。疲れただろうが！\n\n回収した魔石を握りしめ、全身びしゃびしゃになったまま竜工房に戻りつつ、ゲンナリする。",
+      "vi_text": "\"Không chịu đâu, không đưa đâu đấy. Ma thạch không đưa, đình công cũng không chịu đâu đấy! Đi chỗ khác đi đồ biến thái, khoan, dừng... KHÔÔÔNG! CƯỠNG HIẾP RỒỒỒNG!\"\n\n\"Ồn quá, đừng có chống cự! Cô là người sai cơ mà, chính cô đấy!\"\n\nSau gần một tiếng đồng hồ giằng co tơi bời với Long Phù Thủy trong phòng tắm, cuối cùng tôi cũng cãi thắng được cô ta và thu hồi thành công viên ma thạch.\n\nChống cự vô ích làm gì không biết. Làm tôi mệt muốn đứt hơi rồi đây này!\n\nTôi nắm chặt viên ma thạch vừa thu hồi được, người ướt sũng bước về xưởng rồng mà thấy chán nản."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "これで青の魔女に納品遅れの謝罪をするのは俺や財前さんなんだから嫌になるぜ。カストカゲがよぉ……\n\n……でも、一時間も魔石の奪い合いをしたのに、竜の魔女が一度も本気を出さず、俺に怪我一つさせないよう細心の注意を払って力加減をしてくれたのも分かるから。\n\nやっぱり悪い奴ではないんだよなぁ。\n\n全く。\n\n竜の魔女は困った悪友だ。",
+      "vi_text": "Thế này thì người phải đi xin lỗi Lam Phù Thủy vì giao hàng trễ lại là tôi với Zaizen-san, nghĩ thôi đã thấy ngán ngẩm. Cái con thằn lằn rách này...\n\n...Nhưng mà, dù giằng co giành ma thạch suốt một tiếng đồng hồ, tôi cũng hiểu Long Phù Thủy chưa từng ra tay thật lần nào, mà còn hết sức cẩn trọng điều tiết sức lực để không làm tôi bị thương dù chỉ một vết nhỏ.\n\nQuả nhiên cô ta không phải người xấu.\n\nThật tình.\n\nLong Phù Thủy đúng là đứa bạn xấu khiến người ta đau đầu."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "agent": "novel-editor",
+  "chapter": 125,
+  "aligned_sha256": "2e72772257b8f11297fda84f91662bb125b6d45b27f738c1ec46d1d3b506be7c",
+  "summary": "Bản dịch bám sát nguyên tác, giữ tốt giọng văn hài hước ngôi thứ nhất của Oori và sạch lỗi từ cấm cơ học. Tuy nhiên còn một số điểm dịch sát từ Hán-Nhật và kết hợp từ chưa tự nhiên (như '悪友' -> 'đứa bạn xấu', '規格外' -> 'vượt chuẩn'), vài chỗ treo chủ thể hoặc lệch gắn kết bổ ngữ, cùng tình trạng ánh xạ cơ học đuôi thoại 'なの' của Long Phù Thủy thành 'đấy' gây gượng.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "một đợt chấn động trầm nặng khiến căn xưởng rung nhẹ.",
+      "proposed_text": "một đợt chấn động nặng nề từ mặt đất khiến căn xưởng rung nhẹ.",
+      "severity": "low",
+      "reason": "Tính từ \"trầm\" vốn chỉ âm thanh thấp, ghép với \"đợt chấn động\" (lực rung vật lý) gây lệch kết hợp từ, đồng thời bỏ sót yếu tố mặt đất trong \"地響き\". Đổi thành \"nặng nề từ mặt đất\" để chuẩn kết hợp từ và đủ nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 5,
+      "current_text": "con rồng khổng lồ vượt chuẩn dài hơn 30m",
+      "proposed_text": "con rồng khổng lồ ngoại cỡ dài hơn 30m",
+      "severity": "medium",
+      "reason": "Trong tiếng Việt, \"vượt chuẩn\" thiên về tiêu chuẩn đánh giá chất lượng nên lệch trường nghĩa kích thước của \"規格外\". Đổi thành \"ngoại cỡ\" khớp chính xác kích thước khổng lồ ngoài khuôn khổ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 7,
+      "current_text": "\"Núi kho báu thứ nhất, thứ hai... thế là ba núi rồi. Ga ha ha ha đấy! Toàn bộ kho báu trên đời này đều là của ta hết đấy!\"",
+      "proposed_text": "\"Núi kho báu thứ nhất, thứ hai... thế là ba núi rồi. Ga ha ha ha! Toàn bộ kho báu trên đời này đều là của ta hết đấy!\"",
+      "severity": "medium",
+      "reason": "Ánh xạ cơ học đuôi thoại \"なの\" trong \"ガーッハッハッハなの！\" thành \"đấy\" ngay sau tiếng cười làm lời thoại gượng và phi tự nhiên. Bỏ \"đấy\" sau tiếng cười, giữ lại ở câu sau vẫn bảo toàn khẩu khí nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 4,
+      "line_approx": 29,
+      "current_text": "Nguyện vọng tha thiết của bọn tôi là cô ta bớt đi một chút sức mạnh để chia sang cho trí tuệ cũng được, nhưng thôi, nói đi nói lại thì cô ta cũng không phải người xấu.",
+      "proposed_text": "Giảm bớt một chút sức mạnh cũng được, bọn tôi chỉ tha thiết mong cô ta chuyển phần đó sang cho trí tuệ, nhưng thôi, nói đi nói lại thì cô ta cũng không phải người xấu.",
+      "severity": "medium",
+      "reason": "Đẩy \"cũng được\" (\"強さを落としていいから\") ra cuối vế sau khiến cụm \"Nguyện vọng tha thiết ... là ... cũng được\" bị xung đột cú pháp và đặt nhầm chỗ nhượng bộ. Đưa vế nhượng bộ lên trước rồi nối sang mong muốn \"chuyển phần đó sang cho trí tuệ\" cho đúng logic gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 33,
+      "current_text": "Vận may của tôi chấm dứt đúng vào lúc tôi rời khỏi Okutama vì chật vật do cạn kiệt vật tư mà lại mang theo Oktameteorite.",
+      "proposed_text": "Lúc chật vật vì cạn kiệt vật tư nên phải rời khỏi Okutama, tôi lại mang theo Oktameteorite, thế là vận may của tôi chấm dứt.",
+      "severity": "medium",
+      "reason": "Câu gốc Việt chồng hai lớp từ nối nguyên nhân (\"vì chật vật do cạn kiệt vật tư\") và đảo ngược trình tự sự việc khiến vế định ngữ dài lùng bùng. Sắp xếp lại theo đúng chiều thời gian và nhân–quả của nguyên tác giúp câu thoáng, rành mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 51,
+      "current_text": "Dụng cụ và sách chuyên môn cần cho việc chế tác đá quý chỉ cần nhờ Zaizen-san là ông sẽ tìm rồi giao tới với tốc độ khó tin trong thế giới sụp đổ này.",
+      "proposed_text": "Dụng cụ và sách chuyên môn cần cho việc chế tác đá quý, chỉ cần nhờ Zaizen-san là ông sẽ tìm rồi giao tới với tốc độ khó tin trong thế giới sụp đổ này.",
+      "severity": "low",
+      "reason": "Câu dài 35 từ chạy liền không dấu ngắt dù nguyên tác có dấu phẩy tách cụm chủ đề mở đầu (\"専門書も、\"). Thêm dấu phẩy sau \"đá quý\" để tách rõ chủ đề với vế điều kiện và giữ nhịp thở thoáng hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 7,
+      "line_approx": 57,
+      "current_text": "Dù cho tôi một chỗ làm đãi ngộ tốt thế này và lo liệu chu toàn cả chuyện ăn ở, nhưng lần gặp đầu tiên lại là bắt cóc, chính vì thế mà con rồng này mới bị gọi là đứa trẻ cá biệt biết bay.",
+      "proposed_text": "Dù cô ta cho tôi một chỗ làm đãi ngộ tốt thế này và lo liệu chu toàn cả chuyện ăn ở, vậy mà lần gặp đầu tiên lại là bắt cóc, chính vì thế mà con rồng này mới bị gọi là đứa trẻ cá biệt biết bay.",
+      "severity": "medium",
+      "reason": "Tỉnh lược chủ ngữ \"cô ta\" giữa \"Dù\" và động từ \"cho\" khiến cụm \"Dù cho tôi...\" dễ bị đọc nhầm thành liên từ \"Dù cho\" + chủ ngữ \"tôi\". Bổ sung chủ thể \"cô ta\" và dùng \"vậy mà\" khớp sắc thái \"のに\" giúp câu rành mạch ngay từ đầu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 67,
+      "current_text": "Tuy cũng có thể nói là họ khen ngợi tâng bốc rồi ngầm sắp đặt phía sau để sai khiến cô ta cho khéo.",
+      "proposed_text": "Cũng có thể nói là họ khen ngợi tâng bốc rồi ngầm sắp đặt phía sau để sai khiến cô ta cho khéo.",
+      "severity": "medium",
+      "reason": "Mở đầu câu độc lập bằng liên từ phụ thuộc \"Tuy\" rồi ngắt dấu chấm (trong khi câu sau mở bằng \"Dù vậy,\") khiến câu này bị cụt vế chính. Bỏ \"Tuy\" để câu tròn ngữ pháp mà vẫn giữ nguyên nhịp tương phản với câu tiếp theo.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 9,
+      "line_approx": 69,
+      "current_text": "Cô ta hết đập chết Daidarabotchi để khai thông tuyến giao thương với Tohoku, vận chuyển thần tốc thuốc phòng bệnh nấm đi khắp Nhật Bản, cho đến cõng đội viễn chinh của Hội đồng Phù thủy trên lưng đi dẹp Băng Arataki, vừa tung hoành vừa lập công không ngớt.",
+      "proposed_text": "Cô ta hết đập chết Daidarabotchi để khai thông tuyến giao thương với Tohoku, vận chuyển thần tốc thuốc phòng bệnh nấm đi khắp Nhật Bản, lại còn cõng đội viễn chinh của Hội đồng Phù thủy trên lưng đi dẹp Băng Arataki, vừa tung hoành vừa lập công không ngớt.",
+      "severity": "medium",
+      "reason": "Cặp liên từ liệt kê \"hết ... cho đến ...\" bị lệch cặp tương quan tiếng Việt (trộn giữa \"hết ... lại ...\" và \"từ ... cho đến ...\"). Đổi \"cho đến\" thành \"lại còn\" để khớp mạch \"hết ... lại còn ...\" tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 10,
+      "line_approx": 81,
+      "current_text": "Đó chính là đứa bạn xấu của tôi.",
+      "proposed_text": "Đó chính là đứa bạn bất hảo của tôi.",
+      "severity": "high",
+      "reason": "Dịch đen từ Hán-Nhật \"悪友\" thành \"đứa bạn xấu\" gây mâu thuẫn trực tiếp với câu \"bản chất không phải người xấu\" ngay phía trên. Trong ngữ cảnh này, \"悪友\" mang sắc thái thân mật chỉ người bạn lắm trò, hay gây rắc rối (\"đứa bạn bất hảo\").",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 85,
+      "current_text": "Khó khăn lắm mới có màu lì mịn hút mắt thế kia, viên đó hợp làm mô hình đầm chắc hơn là cắt mài đá quý lấp lánh đấy.",
+      "proposed_text": "Hiếm lắm mới có màu lì mịn hút mắt thế kia, viên đó hợp làm mô hình đầm chắc hơn là cắt mài đá quý lấp lánh đấy.",
+      "severity": "medium",
+      "reason": "Dịch \"せっかく\" thành \"Khó khăn lắm mới\" khiến câu mang nghĩa vất vả tạo ra màu sắc, lệch sắc thái trân trọng chất màu hiếm có tự nhiên của viên Gremlin. Đổi thành \"Hiếm lắm mới\" tự nhiên và sát nghĩa gốc hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 93,
+      "current_text": "Ban đầu khi biến hình cô ta còn biết ngại mà bảo tôi quay lưng đi, vậy mà gần đây thấy phiền nên không thèm che đậy thân thể trần trụi nữa.",
+      "proposed_text": "Ban đầu khi biến hình cô ta còn biết ngại mà bảo tôi quay lưng đi, vậy mà gần đây thấy phiền nên không thèm che chắn thân thể trần trụi nữa.",
+      "severity": "medium",
+      "reason": "\"Che đậy\" thường dùng theo nghĩa ẩn giấu lỗi lầm hay bí mật, không tự nhiên khi đi với hành động che cơ thể (\"裸を隠そうともしない\"). Đổi thành \"che chắn\" để đúng kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 95,
+      "current_text": "Thân hình lỏng lẻo, tính cách cũng bừa bãi.",
+      "proposed_text": "Thân hình thiếu săn chắc, tính cách cũng bừa bãi.",
+      "severity": "low",
+      "reason": "\"Lỏng lẻo\" không tự nhiên khi miêu tả hình thể con người (dịch sát từ \"だらしない体\"). Đổi thành \"thiếu săn chắc\" để giữ đúng ý cơ thể mềm, kém thon gọn mà chuẩn kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 95,
+      "current_text": "Chỉ cần trí tuệ tăng lên bằng một nửa quý ông Hấp Huyết... không, một phần mười... thậm chí 1% thôi cũng được.",
+      "proposed_text": "Tôi chỉ mong trí tuệ cô ta tăng lên bằng một nửa quý ông Hấp Huyết... không, một phần mười... thậm chí 1% thôi cũng được.",
+      "severity": "medium",
+      "reason": "Cấu trúc \"Chỉ cần ... cũng được\" bị lệch cặp tương quan, đồng thời khuyết chủ thể \"cô ta\" và mất sắc thái mong ước của \"〜て欲しい\". Đổi mở đầu thành \"Tôi chỉ mong trí tuệ cô ta...\" để câu đủ nghĩa và tròn ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 15,
+      "line_approx": 119,
+      "current_text": "Tóm gọn lại thì đó là yêu cầu rất kiên quyết rằng bằng mọi giá phải tránh chuyện quỵt giao hàng lần này.",
+      "proposed_text": "Tóm gọn lại thì họ kiên quyết yêu cầu bằng mọi giá phải tránh chuyện quỵt giao hàng lần này.",
+      "severity": "low",
+      "reason": "Khung danh từ hóa \"đó là yêu cầu rất kiên quyết rằng...\" hơi cứng trong lời thoại và gượng kết hợp từ (\"kiên quyết\" tự nhiên hơn khi bổ nghĩa trực tiếp cho động từ). Chuyển sang \"họ kiên quyết yêu cầu...\" gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 16,
+      "line_approx": 123,
+      "current_text": "Đọc những dòng chữ lịch sự mà ngắn gọn được viết trên tờ giấy thượng hạng, có vẻ vụ quỵt hàng lần này thực sự rất gay go.",
+      "proposed_text": "Qua những dòng chữ lịch sự mà ngắn gọn được viết trên tờ giấy thượng hạng, có vẻ vụ quỵt hàng lần này thực sự rất gay go.",
+      "severity": "medium",
+      "reason": "Vế mở đầu \"Đọc những dòng chữ...\" ngầm hiểu chủ thể là \"tôi\", nhưng vế chính lại chuyển sang \"có vẻ vụ quỵt hàng...\", tạo lỗi treo chủ thể. Đổi \"Đọc\" thành \"Qua\" để vế trạng ngữ khớp mạch với nhận định phía sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 167,
+      "current_text": "Kể từ khi phát triển ra phương pháp gia công ghép đá, tôi đã trở thành cây hái ra tiền, thậm chí còn có được tiếng nói nhất định ngay cả trong Hội đồng Phù thủy.",
+      "proposed_text": "Kể từ khi phát triển ra phương pháp gia công ghép đá, tôi đã trở thành cây hái ra tiền, thậm chí còn có được tiếng nói nhất định trong Hội đồng Phù thủy.",
+      "severity": "low",
+      "reason": "Nguyên tác chỉ có một trợ từ nhấn \"すら\" nhưng bản Việt xếp chồng cả \"thậm chí\" lẫn \"ngay cả\" trong cùng một vế. Bỏ \"ngay cả\" giúp câu gọn gàng mà vẫn giữ đủ sắc thái nhấn mạnh.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 18,
+      "line_approx": 183,
+      "current_text": "Ngày nay, chế tác ghép đá không thể thiếu cho sự phát triển của kỹ thuật ma pháp.",
+      "proposed_text": "Giờ đây, chế tác ghép đá không thể thiếu cho sự phát triển của kỹ thuật ma pháp.",
+      "severity": "medium",
+      "reason": "\"Ngày nay\" mang sắc thái khung thời gian lịch sử – thời đại, không khớp với nghĩa \"今や\" ngay sau khi Oori mới phát minh ra kỹ thuật này chưa lâu. Đổi sang \"Giờ đây\" đúng ngữ cảnh hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 195,
+      "current_text": "\"Kh-không có gì đâu đấy. Xông vào phòng tắm của thiếu nữ là bị làm sao thế chứ. Đồ biến thái đấy. Mau ra ngoài đi.\"",
+      "proposed_text": "\"Kh-không có gì đâu. Xông vào phòng tắm của thiếu nữ là bị làm sao thế chứ. Đồ biến thái. Mau ra ngoài đi.\"",
+      "severity": "medium",
+      "reason": "Ánh xạ cơ học đuôi \"なの\" thành \"đấy\" tạo ra cụm tiểu từ kép \"đâu đấy\" bất tự nhiên và câu mắng \"Đồ biến thái đấy.\" bị cứng. Bỏ hai từ \"đấy\" thừa để giữ đúng khẩu khí lúng túng tự nhiên.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 20,
+      "line_approx": 197,
+      "current_text": "\"Im đi bà cô tuổi băm, cái bụng thì mềm ngấn mỡ ra đấy. Tôi nghe hết rồi, là ma thạch đúng không? Cô đang ngắm ma thạch đúng không? Cô không đưa viên ma thạch Lam Phù Thủy gửi gia công cho tôi mà biển thủ làm của riêng đúng không?\"",
+      "proposed_text": "\"Im đi bà cô tuổi băm, cái bụng thì núng nính ra đấy. Tôi nghe hết rồi, là ma thạch đúng không? Cô đang ngắm ma thạch đúng không? Viên ma thạch Lam Phù Thủy gửi gia công, cô không đưa cho tôi mà biển thủ làm của riêng đúng không?\"",
+      "severity": "high",
+      "reason": "Ở câu cuối, đặt \"cho tôi\" ngay sau \"Lam Phù Thủy gửi gia công\" khiến người đọc hiểu nhầm Lam Phù Thủy gửi cho Oori thay vì Long Phù Thủy nhận rồi không đưa cho Oori (\"俺に渡さず\"); đồng thời \"mềm ngấn mỡ\" (\"プニった腹\") kết hợp từ chưa tự nhiên. Đưa tân ngữ lên đầu để gắn trực tiếp \"không đưa cho tôi\" và đổi sang \"núng nính\" khớp sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 21,
+      "line_approx": 209,
+      "current_text": "\"Ức! L-lời đe dọa đó hèn hạ quá đấy...! Thật quá đáng. Ta không ngờ Oori lại là gã đàn ông bỉ ổi như thế đấy!\"",
+      "proposed_text": "\"Ức! L-lời đe dọa đó hèn hạ quá...! Thật quá đáng. Ta không ngờ Oori lại là gã đàn ông bỉ ổi như thế đâu!\"",
+      "severity": "medium",
+      "reason": "Bám đuôi \"なの\" thành \"đấy\" làm xếp chồng phụ gia \"quá đấy\" và khiến câu \"Ta không ngờ ... như thế đấy!\" gượng gạo. Bỏ \"đấy\" sau \"quá\" và đổi cuối câu sang \"như thế đâu!\" để giữ đúng giọng dỗi hờn tự nhiên.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 22,
+      "line_approx": 211,
+      "current_text": "Tôi lao vào định giật lại viên ma thạch từ tay cô phù thủy bỉ ổi đang gạt phăng lỗi của mình sang một bên mà bày ra vẻ mặt tổn thương thực sự kia, nhưng sức lực tôi không thể nào địch lại.",
+      "proposed_text": "Cô phù thủy bỉ ổi kia gạt lỗi của bản thân sang một bên mà bày ra vẻ mặt tổn thương thực sự. Tôi lao vào định giật lại viên ma thạch từ tay cô ta, nhưng về sức lực thì không thể địch lại.",
+      "severity": "medium",
+      "reason": "Mệnh đề định ngữ dài nhồi liền vào giữa câu khiến nhịp đọc nặng, đại từ \"mình\" dễ lấn cấn quy chiếu với \"tôi\", và vế cuối \"sức lực tôi không thể nào địch lại\" lệch chủ thể của động từ \"địch lại\". Tách thành hai câu gọn, làm rõ chủ thể và đổi vế cuối sang \"về sức lực thì không thể địch lại\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 23,
+      "line_approx": 217,
+      "current_text": "\"Khoan, dừng lại đi đấy. Ta mà lỡ tay căn sai lực là bóp nát ngươi mất đấy. Tránh ra đi!\"",
+      "proposed_text": "\"Khoan, dừng lại đi. Ta mà lỡ tay căn sai lực là bóp nát ngươi mất đấy. Tránh ra đi!\"",
+      "severity": "medium",
+      "reason": "Cụm cầu khiến \"dừng lại đi đấy\" ghép chồng hai tiểu từ do ánh xạ cơ học \"やめるの\", đọc gượng trong tiếng Việt. Bỏ \"đấy\" để lời ngăn cản tự nhiên và tránh lặp đuôi với câu liền sau.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 24,
+      "line_approx": 221,
+      "current_text": "\"Không chịu đâu, không đưa đâu đấy. Ma thạch không đưa, đình công cũng không chịu đâu đấy! Đi chỗ khác đi đồ biến thái, khoan, dừng... KHÔÔÔNG! CƯỠNG HIẾP RỒỒỒNG!\"",
+      "proposed_text": "\"Không chịu đâu, không đưa đâu. Ma thạch không đưa, đình công cũng không chịu đâu! Đi chỗ khác đi đồ biến thái, khoan, dừng... KHÔÔÔNG! CƯỠNG HIẾP RỒỒỒNG!\"",
+      "severity": "medium",
+      "reason": "Cụm tiểu từ kép \"đâu đấy\" lặp hai lần liên tiếp do ánh xạ cơ học \"なの\" làm lời thoại ăn vạ bị lợn cợn và lệch sang sắc thái cảnh cáo. Bỏ hai từ \"đấy\" để lời từ chối trẻ con đọc trôi chảy hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 25,
+      "line_approx": 231,
+      "current_text": "Cái con thằn lằn rách này...",
+      "proposed_text": "Cái con thằn lằn rác rưởi này...",
+      "severity": "low",
+      "reason": "Từ lóng \"rách\" trong \"thằn lằn rách\" vừa hơi thô vừa dễ gây hiểu nhầm theo nghĩa đen. Đổi thành \"rác rưởi\" khớp trực tiếp với \"カス\" trong \"カストカゲ\" và đồng bộ với cách gọi của Oori ở các đoạn trước.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 26,
+      "line_approx": 239,
+      "current_text": "Long Phù Thủy đúng là đứa bạn xấu khiến người ta đau đầu.",
+      "proposed_text": "Long Phù Thủy đúng là đứa bạn bất hảo khiến người ta đau đầu.",
+      "severity": "high",
+      "reason": "Dịch đen từ Hán-Nhật \"悪友\" thành \"đứa bạn xấu\" gây mâu thuẫn trực tiếp với nhận xét \"Quả nhiên cô ta không phải người xấu\" ngay phía trên. Đổi thành \"đứa bạn bất hảo\" để giữ sắc thái thân mật, lắm trò của \"悪友\" và đồng bộ với dòng 81.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ]
+}

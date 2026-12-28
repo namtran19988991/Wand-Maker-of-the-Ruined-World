@@ -138,7 +138,7 @@
 | 追い風魔法 | **Ma pháp gió xuôi** | Ma pháp hỗ trợ | Ma pháp tạo luồng gió đẩy phía sau giúp tăng tốc độ di chuyển đường dài cùng ma pháp tự cường hóa (Chương 106). |
 | 黄金螺旋構造 / 黄金螺旋 | **Cấu trúc xoắn ốc vàng / Đường xoắn ốc vàng** | Cấu trúc / Hiện tượng ma pháp | Cấu trúc xoắn theo tỷ lệ vàng 1 : 1.618 xuất hiện ở ma vật mạnh, nhiều Người siêu việt không có hình dáng con người, Tri Chu Phù Thủy và Fuyou; khi tích hợp vào cán Kyanos cho phép kết nối địa mạch (Chương 109). |
 | 地脈 | **Địa mạch** | Khái niệm ma pháp | Dòng chảy sức mạnh lớn bên trong hành tinh mà Hiyori lần đầu cảm nhận được qua Kyanos đã tích hợp cấu trúc xoắn ốc vàng (Chương 109). |
-| サターイシュ真地核論 / サターイシュ真地核理論 | **Thuyết Chân Địa Hạch Sataish** | Học thuyết / Ma pháp học | Học thuyết do cố Giáo sư Sataish (Ấn Độ) công bố 70 năm trước, cho rằng Gremlin đã xuyên vào lõi Trái Đất và biến đổi kim loại lỏng thành kim loại ma pháp cùng trường lực địa mạch (Chương 110, chờ duyệt) |
+| サターイシュ真地核論 / サターイシュ真地核理論 | **Thuyết Chân Địa Hạch Sataish** | Học thuyết / Ma pháp học | Học thuyết do cố Giáo sư Sataish (Ấn Độ) công bố 70 năm trước, cho rằng Gremlin đã xuyên vào lõi Trái Đất và biến đổi kim loại lỏng thành kim loại ma pháp cùng trường lực địa mạch (Chương 110) |
 | 魔法螺旋 | **Cấu trúc xoắn ốc ma pháp** | Khái niệm / Cấu trúc ma pháp | Tên gọi chính thức của cấu trúc hình dạng tối ưu dựa trên đường xoắn ốc vàng dùng để kết nối với địa mạch và cường hóa cơ thể, được công bố toàn cầu (Chương 111, 112). |
 | 地脈鍛錬 | **Rèn luyện địa mạch** | Cơ chế cường hóa | Phương pháp hòa trộn ma lực địa mạch với ma lực bản thân để thẩm thấu vào cơ thể, giúp cường hóa thể chất thường trực nhưng làm giảm vĩnh viễn giới hạn rèn luyện ma lực tối đa (Chương 112). |
 | 部分変異 | **Biến dị bộ phận** | Lĩnh vực nghiên cứu ma pháp | Lĩnh vực nghiên cứu của Khoa Biến dị thuộc Đại Học Ma Pháp Tokyo, chỉ làm biến dị một bộ phận cơ thể (như tay, chân, cổ họng) thay vì toàn thân, được kỳ vọng ứng dụng vào rèn luyện địa mạch bộ phận (Chương 88, 112). |
@@ -150,7 +150,7 @@
 | 空き枠 | **Vị trí trống** | Khái niệm | Khái niệm về các vị trí cố định của Người siêu việt: khi một Người siêu việt tử vong và không thể hồi sinh, vị trí đó bị trống và một Người siêu việt mới cùng năng lực sẽ ra đời ở đâu đó trên thế giới để lấp vào (Ch 103, 105, 120). |
 | スキスキ魔法 | **Ma pháp mê hoặc** | Biệt danh ma pháp | Tên gọi trẻ con Makin đặt cho ma pháp khiển rối dùng để tẩy não cư dân đảo Eromanga (Chương 122). |
 | 地球語 | **địa cầu ngữ** | Ngôn ngữ nhân tạo | Ngôn ngữ nhân tạo xây dựng từ tiếng kêu của ma vật, loại bỏ âm không thể phát âm để người Trái Đất dễ sử dụng làm ngôn ngữ chung quốc tế (viết thường giữa câu; Ch 124). |
-| 寄石(よせいし)加工法 / 寄石細工 | **Phương pháp gia công ghép đá / Chế tác ghép đá** | Kỹ thuật gia công | Kỹ thuật do Oori phát minh trong nhánh IF 59, cắt và lắp ghép các viên Gremlin hạt nhỏ thành khối hình học để hoạt động như một viên Gremlin cỡ lớn (chờ duyệt) |
+| 寄石(よせいし)加工法 / 寄石細工 | **Phương pháp gia công ghép đá / Chế tác ghép đá** | Kỹ thuật gia công | Kỹ thuật do Oori phát minh trong nhánh IF 59, cắt và lắp ghép các viên Gremlin hạt nhỏ thành khối hình học để hoạt động như một viên Gremlin cỡ lớn |
 | 神聖幾何学64テトラヒドロン | **Khối hình học thần thánh 64 mặt tứ diện** | Cấu trúc ghép đá | Dạng đơn giản nhất và có hiệu năng thấp nhất trong phương pháp gia công ghép đá, được thử nghiệm sản xuất hàng loạt tại xưởng Gremlin ở nhánh IF 59 |
 
 ---
@@ -217,8 +217,8 @@
 | 虹の上にギョドワソ・遊びイャルフ、火を吐けばニーテッテッタテ、蜥蜴も竜ナズ・ナズグ・エンィエンシュォア | **Dạo chơi (Iyarufu) trên cầu vồng (Gyodowaso), nếu phun lửa (Ni-tettettate), thằn lằn cũng thành rồng (Nazu Nazg Enienshoa)** | Niệm chú đường vòng (Hóa rồng) | Thần chú đường vòng ma pháp hóa rồng giúp người thường biến thành tiểu long dài khoảng 1 m; do Tiến sĩ Ashizawa niệm tại đảo Oshima (Chương 104). |
 | 熱と情動をエリフア・ノイスプァ解き放てラァンルー、一族のジョョア血脈よデーニッ | **Hãy giải phóng (Raanru-) sức nóng và cảm xúc (Erifua Noisupua), hỡi huyết mạch (De-nitt) của dòng tộc (Joyoa)** | Niệm chú đường vòng (Tự cường hóa) | Thần chú đường vòng ma pháp tự cường hóa hệ Daenikh do Tiến sĩ Ashizawa niệm khi trốn khỏi đảo Oshima (Chương 104). |
 | 少年もタルクェァいずれミマミ一矢でワォン事足りる××××ようにミグ・なるさネーオ | **Rồi sẽ có ngày (Mimami), cậu bé à (Tarukwea), cũng sẽ đến lúc (Migu) cậu chỉ cần một mũi tên (Waon) là đủ (××××) mà thôi (Ne-o).** | Ma pháp cung tên (Hệ thợ săn) | Câu niệm chú thứ hai Kousagi Miminaga được Murakumo truyền dạy, làm cung tên hoàng kim chớp sáng năm lần để mũi tên tách thành năm nhánh tiêu diệt năm mục tiêu cùng lúc (Chương 113). |
-| 最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント | **Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Xin ban chúc phúc (Wewento) cho hành trình (Wann) của người ấy (Tarukwea), đến tận (××) nơi (×××) tiếng sóng biển (Nashiai) không thể vọng tới (Chiri).** | Niệm chú (Chúc phúc) | Ma pháp chúc phúc lên đường do Nhân Ngư Phù Thủy niệm tặng Oori Kenshi trước khi rời Okutama (Chương 114, chờ duyệt) |
-| 千年ギギッタ××かけてピォスようやくケッネス運命をフェデス躓かせたデョウ | **Trải qua (Piosu) ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu) khiến vận mệnh (Fedesu) vấp ngã (Deyou).** | Niệm chú (Ma pháp trị liệu) | Câu niệm chú ma pháp trị liệu cao hơn bậc nhẹ nhất một bậc do Mokutan thi triển cho Oori Kenshi; bản đủ ma pháp ngữ của mục Ch 88 (Chương 114, chờ duyệt) |
+| 最も旧き我らが祖よミオ。潮騒ナシァイ届かぬチリ・果て×××までも××、彼のタルクェァ旅路にワンン祝福をウェウェント | **Hỡi tổ tiên cổ xưa nhất của chúng ta (Mio). Xin ban chúc phúc (Wewento) cho hành trình (Wann) của người ấy (Tarukwea), đến tận (××) nơi (×××) tiếng sóng biển (Nashiai) không thể vọng tới (Chiri).** | Niệm chú (Chúc phúc) | Ma pháp chúc phúc lên đường do Nhân Ngư Phù Thủy niệm tặng Oori Kenshi trước khi rời Okutama (Chương 114) |
+| 千年ギギッタ××かけてピォスようやくケッネス運命をフェデス躓かせたデョウ | **Trải qua (Piosu) ngàn năm (Gigitta ××), cuối cùng cũng (Kennesu) khiến vận mệnh (Fedesu) vấp ngã (Deyou).** | Niệm chú (Ma pháp trị liệu) | Câu niệm chú ma pháp trị liệu cao hơn bậc nhẹ nhất một bậc do Mokutan thi triển cho Oori Kenshi; bản đủ ma pháp ngữ của mục Ch 88 (Chương 114) |
 | このゼゥ一瞬のビァ先をウォ識れ×××クナック | **Hãy nhìn thấu (××× Kunak) phía trước (Wo) khoảnh khắc (Bia) này (Zeu)** | Câu niệm chú | Ma pháp tiên tri ngắn hạn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng khi khống chế Makin (Chương 122). |
 | ××××賢いヲウゼ賢者はヲウ×いないィ | **(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze)** | Câu niệm chú | Ma pháp gây choáng diện rộng Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên các con của Makin (Chương 122). |
 | 真夜中をヴブラグ・抱きしめてスースゥーラ | **Hãy ôm lấy (Su-su-ra) màn đêm (Vuburagu)** | Câu niệm chú | Ma pháp bóng tối làm tối sầm tầm nhìn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên Makin (Chương 122). |
@@ -305,8 +305,8 @@
 | 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / Kim loại ma lực tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (Chương 91). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
-| 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98; chờ duyệt nếu muốn Việt hóa). |
-| 幾何学グレムリン | **Gremlin hình học** | Khái niệm / Cấu trúc Gremlin | Cấu trúc Gremlin lắp ghép theo hình học có thể tích tối ưu, kích thước càng nhỏ hiệu suất càng cao (Chương 114, chờ duyệt) |
+| 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98). |
+| 幾何学グレムリン | **Gremlin hình học** | Khái niệm / Cấu trúc Gremlin | Cấu trúc Gremlin lắp ghép theo hình học có thể tích tối ưu, kích thước càng nhỏ hiệu suất càng cao (Chương 114) |
 | 液体グレムリン | **Gremlin lỏng** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; tồn tại ở thể lỏng trong điều kiện nhiệt độ và áp suất thường (Ch 120). |
 | 擬態グレムリン | **Gremlin ngụy trang** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; bình thường bán trong suốt nhưng đổi sang cùng màu với viên Gremlin đang tiếp xúc (Ch 120). |
 | 重量グレムリン | **Gremlin trọng lượng** | Gremlin | Một trong 6 loại Gremlin chưa rõ cách chế tạo trong Gremlin Ma Vương; độ bền và độ cứng đều bình thường nhưng nặng bất thường (Ch 120). |
@@ -361,12 +361,12 @@
 | 虎魔物ドゥン | **Ma vật hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
 | 白獣 | **Bạch Thú** | Sinh vật ma pháp | Sinh vật ma pháp thực sự đứng sau ma pháp biến hình chồn tuyết; ngoại hình giống hệt chồn tuyết nhưng sở hữu năng lực ẩn Bước Qua Mặt Sau (Ch 95, 118). |
 | 紅眼獣 (カーバンクル) | **Hồng Nhãn Thú** | Ma vật | Ma vật hạng Ất 2 to cỡ ô tô, giống thỏ, có Gremlin đỏ hai tầng trên trán, tự rụng và mọc lại; được Tập đoàn Vũ Tiên nuôi để lấy Gremlin (Ch 119). |
-| ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119, chờ duyệt). |
+| ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119). |
 | アイカレヴ (Aikalevu) | **Aikalevu** | Ma vật | Ma vật hai mảnh vỏ lưỡng cư khổng lồ sống thành đàn trên đảo Fiji; con đực hạng Giáp 3 cỡ ngôi nhà sống dưới biển, con cái hạng Ất 2 cỡ con bò sống trên cạn và quang hợp, chịu tác dụng ma pháp phì nhiêu nên cộng sinh với người dân Fiji. |
 | 長耳族 | **Tộc tai dài** | Chủng tộc | Chủng tộc tai dài thuần chủng trên đảo Eromanga (tóc vàng mắt xanh, trưởng thành chậm, tuổi thọ dài; Chương 122). |
 | スペクター | **Specter** | Ma vật hạng Ất 1 | Ma vật hồn ma hạng Ất 1; bình thường tấn công con người hút sinh khí đến chết nhưng hiền lành khi no bụng; đang được Mamono-kun thử nghiệm nuôi theo đàn đầu tiên trong lịch sử tại trang trại ma thú vùng núi Chichibu (Chương 123). |
 | 幽霊魔物 | **Ma vật hồn ma** | Nhóm ma vật | Nhóm ma vật hệ hồn ma (như Specter hạng Ất 1 hay các loài hạng Giáp 3), nguồn tạo ra Gremlin hồn ma khi tiêu diệt bằng ma pháp trừ tà (Chương 119, 120, 123). |
-| 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59, chờ duyệt) |
+| 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59) |
 
 ---
 
@@ -427,11 +427,12 @@
 | 超越者連盟 | **Liên minh Người siêu việt** | Tổ chức quốc tế | Tổ chức quốc tế cấp chứng nhận Hollow Silver, thu 20% nguyên liệu ma vật hạng Giáp do Người siêu việt hạ gục để đổi lấy hỗ trợ xuyên quốc gia (Chương 109). |
 | 小林一刀流 | **Phái Kobayashi Ittou-ryuu** | Trường phái kiếm thuật | Trường phái kiếm thuật lấy bộ pháp và phương pháp hít thở phát huy ma kiếm làm nền tảng, xuất phát từ Shizuoka và phổ biến khắp vùng Kanto; tập luyện với kiếm thường cũng giúp điều hòa ma lực (Chương 113). |
 | 怪盗オコジョ団 | **Băng Siêu Trộm Chồn Tuyết** | Nhóm / Băng trộm | Nhóm ba cậu bé thuộc thế giới ngầm (Bokkun, Acchan, Odecchi) dùng ma pháp biến hình chồn tuyết lẻn vào phiên đấu giá Nhà Văn Hóa Takamine, hâm mộ cuồng nhiệt trượng 0933 và Lam Phù Thủy (Ch 117). |
-| 武仙集団 | **Tập đoàn Vũ Tiên** | Tổ chức | Tập đoàn sản xuất Gremlin lớn nhất thế giới của Trung Quốc, khởi nguồn từ nhóm người siêu việt (Tiên) lánh nạn Thao Thiết; trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên (Ch 119, chờ duyệt). |
-| 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119, chờ duyệt). |
+| 武仙集団 | **Tập đoàn Vũ Tiên** | Tổ chức | Tập đoàn sản xuất Gremlin lớn nhất thế giới của Trung Quốc, khởi nguồn từ nhóm người siêu việt (Tiên) lánh nạn Thao Thiết; trúng đấu giá Kim Khoa Ngọc Trượng với giá 81 tỷ yên (Ch 119). |
+| 火継グループ | **Tập đoàn Truyền Hỏa** | Tổ chức | Tập đoàn của gia tộc Truyền Hỏa (nhà Himori), vừa mua lại nhà máy dầu mỏ ở hồ Biwa (Ch 119). |
 | 山上研究所 | **Viện Nghiên Cứu Yamagami** | Viện nghiên cứu | Viện nghiên cứu do Yamagami Shouma thành lập, dự kiến vận hành từ mùa xuân năm 2112 (Ch 119, 120). |
 | バチカン不滅教団 | **Giáo đoàn Bất Diệt Vatican** | Tổ chức | Tổ chức từ thiện do một bộ phận người được Thánh nữ Rushe cứu khỏi bệnh mất bóng thành lập; Địa Ngục Phù Thủy là đoàn trưởng trên danh nghĩa. |
-| 魔女裁判 | **Phiên tòa phù thủy** | Thiết chế | Phiên tòa xét xử các phù thủy phạm trọng tội như âm mưu lật đổ nhà nước; từng xét xử và hành quyết Cương Thi Phù Thủy trong nhánh IF 59 (chờ duyệt) |
+| 魔女裁判 | **Phiên tòa phù thủy** | Thiết chế | Phiên tòa xét xử các phù thủy phạm trọng tội như âm mưu lật đổ nhà nước; từng xét xử và hành quyết Cương Thi Phù Thủy trong nhánh IF 59 |
+| 魔女党 | **Đảng Phù Thủy** | Chính đảng | Tổ chức chính trị mà Tri Chu Phù Thủy có thể liên hệ để đưa hồ sơ phân tích Gremlin Ma Vương vào chương trình nghị sự hội nghị thượng đỉnh (Chương 126). |
 
 ---
 
@@ -571,8 +572,10 @@
 | 活動保護 | **chế độ bảo trợ hoạt động** | Chế độ | Chế độ trợ cấp dành cho người có Giấy chứng nhận người siêu việt. |
 | 魔造酒ネクタル | **Rượu ủ ma pháp Nectar** | Đồ uống / Vật phẩm | Loại rượu cao cấp mang hương vị độc đáo được tạo ra bằng cách ủ chín thuốc hồi phục ma lực cho tới khi mất hẳn tính gây nghiện và khả năng hồi phục. |
 | ドラゴン便 | **Nghề vận chuyển bằng rồng** | Nghề nghiệp | Công việc vận chuyển hàng hóa bằng cách biến hình thành rồng; là nghề lao động chân tay bận rộn nhưng thu nhập khá và được ưa chuộng ngoài xã hội bề nổi (Ch 118). |
-| 魔物都市デザイナー | **nhà thiết kế đô thị ma vật** | Chứng chỉ quốc gia | Người chọn, nhân giống ma vật và quản lý hệ sinh thái đô thị để thực hiện hòa bình loại trừ cạnh tranh (Ch 119, chờ duyệt). |
+| 魔物都市デザイナー | **nhà thiết kế đô thị ma vật** | Chứng chỉ quốc gia | Người chọn, nhân giống ma vật và quản lý hệ sinh thái đô thị để thực hiện hòa bình loại trừ cạnh tranh (Ch 119). |
 | 蒸着積層法 | **Phương pháp lắng đọng xếp lớp** | Kỹ thuật chế tạo | Phương pháp chế tạo mới ra đời từ việc phân tích Gremlin nung chảy tái đông đặc của Gremlin Ma Vương, chồng nhiều lớp Gremlin mỏng lên nhau và phát triển thành cơ chế hoàn trả (Ch 120). |
+| 魔力通信機 | **Máy liên lạc ma lực** | Thiết bị công nghệ | Thiết bị liên lạc vận hành bằng ma lực; Oori dự đoán khi kết hợp với máy tính ma lực sẽ tạo ra được điện thoại thông minh (Chương 126). |
+| 魔力動力源 | **Nguồn năng lượng ma lực** | Công nghệ năng lượng | Nguồn năng lượng vận hành bằng ma lực chuyển đổi từ Gremlin để thay thế dầu mỏ chạy động cơ hơi nước, một trong ba trụ cột tái thiết nền văn minh (Chương 126). |
 
 ---
 
@@ -616,5 +619,5 @@
 | 晶雨 | **Mưa tinh thể** | Hiện tượng thời tiết | Hiện tượng mưa rơi ra tinh thể Gremlin thay cho sét/mưa giông, làm mái ngói xuống cấp rất nhanh (gọi tên chính thức ở Chương 90). |
 | ソウルネーム | **Soul Name** | Khái niệm định danh | Tên gọi riêng mang tính biểu tượng thay cho tên thật, như 'Mamono-kun'. |
 | 花葬 | **hoa táng** | Nghi thức | Hình thức tang lễ do tộc Alraune thực hiện. |
-| 競争排除平和 | **hòa bình loại trừ cạnh tranh** | Khái niệm | Dùng ma vật vô hại chiếm lãnh địa sinh thái để loại ma vật có hại, ngăn ma vật tự phát sinh (Ch 119, chờ duyệt). |
+| 競争排除平和 | **hòa bình loại trừ cạnh tranh** | Khái niệm | Dùng ma vật vô hại chiếm lãnh địa sinh thái để loại ma vật có hại, ngăn ma vật tự phát sinh (Ch 119). |
 | マーキン法 | **Luật Makin** | Luật lệ | Bộ luật do Makin ban hành trên đảo Eromanga, quy định thú cưng được giải phóng khi người nuôi chết (Chương 122). |

@@ -152,6 +152,7 @@
 | 地球語 | **địa cầu ngữ** | Ngôn ngữ nhân tạo | Ngôn ngữ nhân tạo xây dựng từ tiếng kêu của ma vật, loại bỏ âm không thể phát âm để người Trái Đất dễ sử dụng làm ngôn ngữ chung quốc tế (viết thường giữa câu; Ch 124). |
 | 寄石(よせいし)加工法 / 寄石細工 | **Phương pháp gia công ghép đá / Chế tác ghép đá** | Kỹ thuật gia công | Kỹ thuật do Oori phát minh trong nhánh IF 59, cắt và lắp ghép các viên Gremlin hạt nhỏ thành khối hình học để hoạt động như một viên Gremlin cỡ lớn |
 | 神聖幾何学64テトラヒドロン | **Khối hình học thần thánh 64 mặt tứ diện** | Cấu trúc ghép đá | Dạng đơn giản nhất và có hiệu năng thấp nhất trong phương pháp gia công ghép đá, được thử nghiệm sản xuất hàng loạt tại xưởng Gremlin ở nhánh IF 59 |
+| 発音不可音 | **Âm không thể phát âm** | Khái niệm ma pháp | Âm thanh đặc thù trong ma pháp ngữ mà người thường không thể phát âm; chỉ người siêu việt, một số ma nhân mang dòng máu người siêu việt hoặc tế cụ nghi thức ma pháp nhạc khí mới tạo ra được. |
 
 ---
 
@@ -433,6 +434,8 @@
 | バチカン不滅教団 | **Giáo đoàn Bất Diệt Vatican** | Tổ chức | Tổ chức từ thiện do một bộ phận người được Thánh nữ Rushe cứu khỏi bệnh mất bóng thành lập; Địa Ngục Phù Thủy là đoàn trưởng trên danh nghĩa. |
 | 魔女裁判 | **Phiên tòa phù thủy** | Thiết chế | Phiên tòa xét xử các phù thủy phạm trọng tội như âm mưu lật đổ nhà nước; từng xét xử và hành quyết Cương Thi Phù Thủy trong nhánh IF 59 |
 | 魔女党 | **Đảng Phù Thủy** | Chính đảng | Tổ chức chính trị mà Tri Chu Phù Thủy có thể liên hệ để đưa hồ sơ phân tích Gremlin Ma Vương vào chương trình nghị sự hội nghị thượng đỉnh (Chương 126). |
+| 新日本政府 | **Chính phủ Tân Nhật Bản** | Chính phủ | Chính phủ Nhật Bản mới được thành lập sau thảm họa; ban đầu Đảng Phù Thủy chuyển thẳng từ Hội đồng Phù thủy sang cầm quyền. |
+| アラクネグループ (Arachne Group) | **Tập đoàn Arachne** | Tập đoàn kinh tế | Tập đoàn do Tri Chu Phù Thủy làm CEO, trụ sở tại thành phố Wakaba, lấy thương hiệu thời trang tơ nhện làm nòng cốt; sở hữu xưởng làm sáo phép của Kanzaki và thường mua lại các doanh nghiệp gặp khó khăn. |
 
 ---
 

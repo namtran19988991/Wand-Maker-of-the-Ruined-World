@@ -1,0 +1,78 @@
+{
+  "chapter": 126,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ ba theo điểm nhìn hạn định của Kanzaki Houseki; kết hợp văn viết giải thích bối cảnh - kinh doanh mạch lạc chuẩn mực, hội thoại cấp trên - cấp dưới lịch sự pha ấm áp (Kanzaki kính trọng, Tri Chu Phù Thủy dịu nhẹ ngập ngừng) và độc thoại chiêm nghiệm sâu lắng cuối chương.",
+    "entity_pronouns": [
+      "Kanzaki Houseki (nhân vật mới, ~45-50 tuổi, trưởng xưởng làm sáo phép): dẫn truyện dùng 'ông'; khi đối thoại với Tri Chu Phù Thủy tự xưng 'tôi', gọi 'ngài' và 'Tri Chu Phù Thủy-sama'.",
+      "Tri Chu Phù Thủy (CEO Tập đoàn Arachne): dẫn truyện dùng 'cô' / 'CEO' / 'Tri Chu Phù Thủy'; khi đối thoại với Kanzaki tự xưng 'tôi', gọi 'anh' và 'Kanzaki-san' bằng giọng dịu nhẹ, ngập ngừng."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Cụm định ngữ dài nhiều tầng và câu chẻ nặng đầu trong đoạn giải thích sáo phép và lịch sử xưởng (expression-guide.md Mục 1.2, 3.2)",
+        "sample_lines": [
+          14,
+          38,
+          122
+        ],
+        "guardrail": "Đảo về mạch Cũ -> Mới và đúng chiều thời gian khi bám cấu trúc Nhật gây nặng đầu; giữ nguyên nhịp giải thích liền mạch, không cắt cụt khớp nối tự nhiên."
+      },
+      {
+        "focus": "Quán ngữ kinh doanh, phép ví von cải biến theo thế giới quan và thành ngữ Nhật (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          40,
+          66,
+          222
+        ],
+        "guardrail": "Chuyển sang diễn đạt tiếng Việt tự nhiên đúng trường nghĩa kinh doanh hoặc thành ngữ tương đương, nhưng giữ trọn hình ảnh đặc trưng như 'sợi tơ nhện bằng thép' và 'rồng đang bay'."
+      },
+      {
+        "focus": "Phân tách tầng từ vựng, kính ngữ và dấu câu đặc thù trong đối thoại (style-guide.md Mục 5, 6, 9.2; expression-guide.md Mục 2.2)",
+        "sample_lines": [
+          92,
+          214,
+          232
+        ],
+        "guardrail": "Giữ 'Tri Chu Phù Thủy-sama', 'Kanzaki-san', thoại hai đoạn mở/đóng một cặp ngoặc kép và '......' cho chuỗi >=3 '…'; tránh dùng 'thuộc cấp', tiền tố 'vị' vô lối hay giọng cổ trang."
+      },
+      {
+        "focus": "Tiết chế sắc thái tâm lý và tránh giải nghĩa ngầm trong lời kể ngôi thứ ba (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          118,
+          220,
+          268
+        ],
+        "guardrail": "Không thêm cử chỉ ngoài chữ gốc (như 'gật đầu' cho 肯定した) và tránh đuôi đệm thừa hay từ phóng đại; giữ đúng sắc thái lấn cấn, quan tâm và ước mong lặng lẽ của Kanzaki."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 14,
+      "jp_sentence": "幾何学グレムリン技術と管楽儀式魔法祭具の技術を融合昇華して作られた全グレムリン製の笛は、一見して色ガラスの部品を組み立て金属で要所を補強した横笛に見えるが、ガラスの笛とは似て非なる物だ。",
+      "locked_vietnamese": "Được tạo nên bằng cách kết hợp và nâng tầm công nghệ Gremlin hình học với kỹ thuật tế cụ nghi thức ma pháp nhạc khí, cây sáo làm hoàn toàn bằng Gremlin thoạt nhìn trông như một cây sáo ngang lắp ghép từ các bộ phận thủy tinh màu và gia cố kim loại ở những chỗ trọng yếu, nhưng bản chất lại khác hẳn sáo thủy tinh.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Giảm nặng đầu bằng cụm mở đầu theo trình tự tạo tác, giữ đủ thuật ngữ chuẩn và thoát nghĩa '似て非なる物'; đã đọc xuôi rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 38,
+      "jp_sentence": "技術喪失により魔笛製造が困難になり、経営難に陥った工房を丸ごと買い上げ、職人たちが習熟し技術水準が元に戻るまで面倒を見てくれたのが、蜘蛛の魔女がCEOを務めるアラクネグループだ。",
+      "locked_vietnamese": "Khi việc mất kỹ thuật khiến chế tạo sáo phép gặp trở ngại và đẩy xưởng vào cảnh kinh doanh khốn đốn, chính Tập đoàn Arachne do Tri Chu Phù Thủy làm CEO đã mua lại toàn bộ xưởng, rồi chăm lo cho đến khi các người thợ lành nghề trở lại và khôi phục được trình độ kỹ thuật như trước.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo cấu trúc chẻ nặng đầu về đúng trình tự nhân quả và thời gian, tránh lặp 'việc'; đã đọc xuôi rõ chủ thể và quan hệ giữa các vế."
+    },
+    {
+      "jp_start_line": 66,
+      "jp_sentence": "飛ぶドラゴンを落とす勢いで成長し景気のよい企業であっても、内部に爆弾を抱えている事は多い。昨年ティアマト騒動で破産したクラノム社も、そうして散った大企業の一つだ。",
+      "locked_vietnamese": "Ngay cả những doanh nghiệp đang ăn nên làm ra, tăng trưởng với khí thế đủ đánh rơi cả rồng đang bay, bên trong cũng thường ôm sẵn quả bom. Công ty Kranom phá sản trong biến cố Tiamat năm ngoái cũng là một trong những doanh nghiệp lớn đã sụp đổ theo cách đó.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Giữ hình ảnh cải biến thế giới quan 'rồng đang bay' kết hợp trường nghĩa kinh doanh tự nhiên ('sụp đổ' cho 散った); đã đọc xuôi rõ chủ thể."
+    },
+    {
+      "jp_start_line": 220,
+      "jp_sentence": "気遣ったはずなのに、むしろ部下の気遣いを喜ぶ仕草を強いてしまったようで、神崎はモヤモヤした。",
+      "locked_vietnamese": "Rõ ràng là muốn quan tâm cô, thế mà ngược lại dường như ông lại buộc cô phải tỏ vẻ vui mừng trước sự quan tâm của cấp dưới, khiến Kanzaki thấy lấn cấn trong lòng.",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Bù chủ thể rõ ràng, đổi 部下 sang 'cấp dưới' (tránh 'thuộc cấp') và diễn đạt trực diện sắc thái của モヤモヤ; đã đọc xuôi mượt."
+    }
+  ]
+}

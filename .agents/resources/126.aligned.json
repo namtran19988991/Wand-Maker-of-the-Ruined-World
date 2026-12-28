@@ -1,0 +1,317 @@
+{
+  "chapter": "126",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "126　復興世界の魔笛職人",
+      "vi_text": "# Chương 126: Thợ Làm Sáo Phép Của Thế Giới Tái Thiết"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "神崎かんざき鵬関ほうせきは、アラクネグループ傘下の工房を取りまとめる当代一流の魔笛職人である。\n\n神崎は妻と娘の三人家族を支える大黒柱として、また東京指折りの魔笛職人として、日々工房で魔笛作りに精を出している。\n\n魔笛とは、80年以上昔に稀代の名工0933が製造した管楽儀式魔法祭具を源流とする横笛だ。\n\n管楽儀式魔法祭具が発音不可音を出すために作られた実験器具だったのに対し、魔笛は芸術目的で作られる。\n\n幾何学グレムリン技術と管楽儀式魔法祭具の技術を融合昇華して作られた全グレムリン製の笛は、一見して色ガラスの部品を組み立て金属で要所を補強した横笛に見えるが、ガラスの笛とは似て非なる物だ。",
+      "vi_text": "Kanzaki Houseki là thợ làm sáo phép hàng đầu đương thời, người quản lý xưởng chế tác trực thuộc Tập đoàn Arachne.\n\nVới tư cách trụ cột nuôi sống gia đình ba người gồm vợ và con gái, đồng thời là một trong những thợ làm sáo phép giỏi nhất Tokyo, ngày ngày Kanzaki đều miệt mài chế tác sáo phép tại xưởng.\n\nSáo phép là một loại sáo ngang bắt nguồn từ tế cụ nghi thức ma pháp nhạc khí do bậc thầy chế tác kiệt xuất 0933 làm ra hơn 80 năm trước.\n\nTrong khi tế cụ nghi thức ma pháp nhạc khí là dụng cụ thí nghiệm được chế tạo để phát ra âm không thể phát âm, thì sáo phép lại được làm ra vì mục đích nghệ thuật.\n\nĐược tạo nên từ sự kết hợp và nâng tầm công nghệ Gremlin hình học với kỹ thuật tế cụ nghi thức ma pháp nhạc khí, cây sáo làm hoàn toàn bằng Gremlin thoạt nhìn trông như một cây sáo ngang lắp ghép từ các bộ phận thủy tinh màu và gia cố kim loại ở những chỗ trọng yếu, nhưng bản chất lại khác hẳn sáo thủy tinh."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "普通の笛と違い、魔笛は吹けば音に応じて魔力が動く（魔法にはならない）。\n\nそしてその音は非常に特徴的で、前時代から生きている老人たち曰く「サイバーパンクな電子音」だ。\n\n前時代を知らない者にとっては高級感のある魔法的な音に感じられる一方で、前時代を知る者にとってはむしろ魔法が世界に存在しなかった時代を思い出させる懐かしい音色に感じられる。\n\nその二面性が魔笛がもつ唯一無二の魅力だ。\n\n魔笛は部品削り出しの材料として幾つもの大粒グレムリンが必要になるため、原材料の値段を製品価格に反映せざるを得ず、どうしても高価になる。",
+      "vi_text": "Khác với sáo thông thường, khi thổi sáo phép, ma lực sẽ chuyển động tương ứng với âm thanh (nhưng không trở thành ma pháp).\n\nVà âm thanh ấy rất đặc trưng, những cụ già sống từ thời đại trước gọi đó là \"âm thanh điện tử đậm chất cyberpunk\".\n\nVới những người không biết thời đại trước, nó mang lại cảm giác như một thứ âm thanh ma thuật đầy sang trọng, còn với những người biết thời đại trước, trái lại đó là âm sắc hoài niệm gợi nhớ về thời kỳ thế giới chưa hề tồn tại ma pháp.\n\nTính hai mặt ấy chính là sức hút có một không hai của sáo phép.\n\nVì cần dùng nhiều viên Gremlin cỡ lớn làm nguyên liệu đẽo gọt các bộ phận, nhà sản xuất buộc phải tính giá nguyên liệu vào giá thành sản phẩm, nên sáo phép khó tránh khỏi mức giá đắt đỏ."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "繊細な加工には長い時間が必要で、生産量も手が早い一流職人でさえ月産１本がいいところ。しかも魔笛職人は一人前になるまでに十年近い修行が必要で、簡単に生産ラインを増やせない。\n\n高価格と供給の少なさが相まって、魔笛は裕福な家庭向きの高級楽器の立ち位置に収まっている。前時代ではピアノがその立ち位置にあったらしく、富裕層の旧家の子女は大抵ピアノと魔笛を両方嗜んでいる。魔笛だけ嗜んでいたら新興の富裕層だと思って間違いない。\n\n神崎が所属する魔笛工房は元々富裕層の間で名の知れた大きな会社だったのだが、脱影病流行で一流の職人を根こそぎ失ってから一気に没落した。\n\n技術喪失により魔笛製造が困難になり、経営難に陥った工房を丸ごと買い上げ、職人たちが習熟し技術水準が元に戻るまで面倒を見てくれたのが、蜘蛛の魔女がCEOを務めるアラクネグループだ。\n\n買収当時からいる古株の職人たちはCEOに頭が上がらない。買収直後に入社した神崎も、当時の空気感はよく覚えている。まるで地獄に鋼鉄製の蜘蛛の糸が垂れてきたが如きだった。",
+      "vi_text": "Công đoạn gia công tinh xảo đòi hỏi nhiều thời gian, ngay cả những người thợ hàng đầu nhanh tay cũng chỉ làm được nhiều nhất mỗi tháng một cây. Hơn nữa, thợ làm sáo phép phải mất gần mười năm rèn luyện mới thành thạo nghề, nên không thể dễ dàng mở rộng dây chuyền sản xuất.\n\nGiá thành cao cùng nguồn cung khan hiếm kết hợp lại đã đưa sáo phép vào vị thế một loại nhạc cụ cao cấp dành cho các gia đình khá giả. Nghe nói ở thời đại trước, piano từng giữ vị trí đó, nên con cái các gia tộc lâu đời thuộc giới thượng lưu thường biết chơi cả piano lẫn sáo phép. Nếu chỉ biết chơi sáo phép thì chắc chắn là giới nhà giàu mới nổi.\n\nXưởng sáo phép nơi Kanzaki làm việc vốn là một công ty lớn có tiếng trong giới thượng lưu, nhưng kể từ sau khi mất toàn bộ đội ngũ thợ hàng đầu trong đợt bùng phát bệnh mất bóng, nơi đây đã sa sút nhanh chóng.\n\nKhi việc mất kỹ thuật khiến chế tạo sáo phép gặp trở ngại và đẩy xưởng vào cảnh kinh doanh khốn đốn, chính Tập đoàn Arachne do Tri Chu Phù Thủy làm CEO đã mua lại toàn bộ xưởng, rồi chăm lo cho đến khi các người thợ lành nghề trở lại và khôi phục được trình độ kỹ thuật như trước.\n\nNhững người thợ kỳ cựu gắn bó từ thời điểm bị mua lại đều mang ơn sâu nặng và hết mực nể trọng CEO. Kanzaki, người vào làm ngay sau vụ mua lại, cũng nhớ rất rõ bầu không khí khi ấy. Cảm giác hệt như có một sợi tơ nhện bằng thép rủ xuống địa ngục."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "アラクネグループはスパイダーシルクを売りにした超一流のアパレルブランドを中心にした企業グループで、高い資本力と安定性がある。大赤字を垂れ流す魔笛工房を数年養うだけの十分な体力があった。\n\nCEOの方針で、アラクネグループは窮地に喘ぐ企業をたまに買収する。半ば慈善事業のようなものだ。\n\n魔女の見る目は確かで、買収された企業の半分はじっくり時間をかけ持ち直していき、安定した利益を出すようになる。\n\n残りの半分は手厚い援助を受けても芽が出ず潰れるが、ちゃんと正規の破産手続きが踏まれるし、社員の再就職の面倒も見てくれる。\n\nアラクネグループに買収されても成功するとは限らない。",
+      "vi_text": "Tập đoàn Arachne là một nhóm doanh nghiệp lấy thương hiệu thời trang hàng đầu nổi tiếng với tơ nhện làm nòng cốt, sở hữu tiềm lực tài chính mạnh mẽ và sự ổn định cao. Họ có đủ nội lực để gánh vác xưởng sáo phép thua lỗ triền miên suốt vài năm.\n\nTheo chủ trương của CEO, thỉnh thoảng Tập đoàn Arachne vẫn mua lại những doanh nghiệp đang chật vật trong cảnh khốn cùng. Chuyện đó nửa như một hoạt động từ thiện.\n\nCon mắt đánh giá của Tri Chu Phù Thủy rất chuẩn xác, một nửa số doanh nghiệp được mua lại đều dần vực dậy qua thời gian và bắt đầu tạo ra lợi nhuận ổn định.\n\nNửa còn lại dù nhận được sự hỗ trợ chu đáo nhưng vẫn không thể khởi sắc mà phá sản, song đều được tiến hành thủ tục phá sản đúng quy chuẩn, đồng thời nhân viên cũng được lo liệu tìm việc làm mới.\n\nĐược Tập đoàn Arachne mua lại không đồng nghĩa với việc chắc chắn thành công."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "しかし、再起できる形での失敗は保証される。\n\nこれほどありがたい話は無い。\n\nアラクネグループより大きなグループ企業はいくらでもある。だが安定性と傘下社員からの信頼性でいえば右に出るものはないと神崎は信じている。\n\n飛ぶドラゴンを落とす勢いで成長し景気のよい企業であっても、内部に爆弾を抱えている事は多い。昨年ティアマト騒動で破産したクラノム社も、そうして散った大企業の一つだ。\n\n神崎はアラクネグループを、魔笛工房を常にどっしり支えてくれているCEOに感謝している。娘が生まれた時にお祝いの一時金をくれ、部下に気兼ねせず育児休暇を取れるよう上手く話を作ってくれたのを神崎はよく覚えている。感謝は尽きない。",
+      "vi_text": "Thế nhưng, thất bại theo cách vẫn có thể gượng dậy thì được đảm bảo.\n\nKhông có điều gì đáng quý hơn thế.\n\nNhững tập đoàn lớn hơn Tập đoàn Arachne có rất nhiều. Nhưng xét về độ ổn định và sự tin tưởng từ nhân viên các đơn vị trực thuộc, Kanzaki tin rằng không nơi nào sánh bằng.\n\nNgay cả những doanh nghiệp đang ăn nên làm ra, tăng trưởng với khí thế đủ đánh rơi cả rồng đang bay, bên trong cũng thường ôm sẵn quả bom. Công ty Kranom phá sản trong biến cố Tiamat năm ngoái cũng là một trong những doanh nghiệp lớn đã sụp đổ theo cách đó.\n\nKanzaki biết ơn CEO, người luôn vững vàng nâng đỡ Tập đoàn Arachne lẫn xưởng sáo phép. Ông nhớ rất rõ lúc con gái chào đời, CEO đã tặng một khoản tiền mừng và khéo léo thu xếp để ông có thể nghỉ chăm con mà không phải ngại với cấp dưới. Lòng biết ơn ấy không sao kể hết."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "だから、CEOからの珍しい本社呼び出しにも喜んで応えた。\n\nCEOは悪い話なら悪い話と断って呼び出すし、良い話で呼び出すならぬか喜びは無い。気遣いと気配りができる魔女なのだ。\n\n呼び出しを受けた神崎がわかば市にあるグループ本社を訪ねると、既にCEOが待っていた。\n\n大会議室には御簾が下がっていて、その奥に座すCEOの巨大な影を作っている。\n\n蜘蛛の魔女は、巨大蜘蛛だ。彼女は自分の姿を見られるのを極端に嫌う。",
+      "vi_text": "Bởi vậy, trước lời gọi hiếm hoi lên trụ sở chính từ CEO, ông đã vui vẻ nhận lời.\n\nNếu là chuyện xấu, CEO sẽ báo trước đó là chuyện xấu rồi mới gọi lên, còn nếu gọi lên vì chuyện tốt thì sẽ không bao giờ khiến người ta mừng hụt. Cô là một phù thủy rất biết quan tâm và chu đáo.\n\nNhận được lời gọi, Kanzaki tìm đến trụ sở chính của tập đoàn nằm ở thành phố Wakaba thì thấy CEO đã chờ sẵn.\n\nTrong phòng họp lớn có treo một bức mành trúc, tạo nên cái bóng khổng lồ của CEO đang ngồi phía bên trong.\n\nTri Chu Phù Thủy là một con nhện khổng lồ. Cô cực kỳ ghét bị người khác nhìn thấy dáng vẻ của mình."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "出社時も例外ではなく、社員との会談時にはいつも御簾の向こうにいる。\n\n秘書でさえ直接姿を見た事が無いため、関係者の間では御簾みす御前ごぜんと呼ばれる事もある。\n\n「おはようございます」\n\n「おはよう。今日は来てくれてありがとう、神崎さん。楽にして……元気そうだね……」\n\n「ありがとうございます。蜘蛛の魔女様もお元気そうで何よりです」",
+      "vi_text": "Lúc đến công ty cũng không ngoại lệ, mỗi khi trao đổi với nhân viên, cô luôn ngồi phía sau bức mành.\n\nNgay cả thư ký cũng chưa từng trực tiếp nhìn thấy dáng vẻ của cô, nên giữa những người liên quan, thỉnh thoảng cô còn được gọi là \"Quý bà sau bức mành\".\n\n\"Chào buổi sáng ạ.\"\n\n\"Chào buổi sáng. Cảm ơn anh hôm nay đã tới, Kanzaki-san. Cứ tự nhiên nhé... Trông anh vẫn khỏe nhỉ...\"\n\n\"Cảm ơn ngài. Thấy Tri Chu Phù Thủy-sama vẫn khỏe mạnh thì không gì bằng ạ.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「ありがとう……神崎さんは娘さんが今年で中学二年生だっけ？　色々大変だよね……」\n\n「覚えていて下さったんですか？　そうなんですよ。可愛い盛りですが、最近は生意気になってきて」\n\n二人はしばらく和やかに世間話をした後、蜘蛛の魔女が重々しく巨体を動かし身じろぎをしたのを切っ掛けに本題に入る。\n\n「これは会社としてというより、個人的な話なんだけど……」\n\n「なんでしょう？」",
+      "vi_text": "\"Cảm ơn anh... Năm nay con gái Kanzaki-san học lớp tám rồi đúng không? Chắc cũng nhiều chuyện vất vả nhỉ...\"\n\n\"Ngài vẫn còn nhớ ạ? Đúng vậy. Đang ở tuổi dễ thương nhất, nhưng dạo này con bé bắt đầu bướng bỉnh rồi.\"\n\nSau một hồi trò chuyện xã giao vui vẻ, khi Tri Chu Phù Thủy nặng nề khẽ dịch chuyển tấm thân khổng lồ, hai người mới bước vào chuyện chính.\n\n\"Chuyện này không hẳn là việc công ty, mà là chuyện cá nhân của tôi hơn...\"\n\n\"Chuyện gì vậy ạ?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「具志堅議員から話が来てたよね？　魔女党の……」\n\n「来てましたね。去年の暮の話ですよね？」\n\n確認すると、CEOは御簾の向こうで肯定した。\n\n魔女党は野党の最大派閥だ。\n\n新日本政府樹立に伴い魔女集会からスライドして与党になってから長らく政権を握っていたが、魔女たちの引退に伴い徐々に求心力が低下。未来視二世の政治的失敗をきっかけに野党に転落した。",
+      "vi_text": "\"Nghị sĩ Gushiken từng liên hệ với bên anh đúng không? Người của Đảng Phù Thủy ấy...\"\n\n\"Vâng, có ạ. Là chuyện hồi cuối năm ngoái phải không ạ?\"\n\nKhi ông hỏi lại, CEO xác nhận từ phía sau bức mành.\n\nĐảng Phù Thủy là phe phái lớn nhất trong khối đối lập.\n\nKhi Chính phủ Tân Nhật Bản thành lập, tổ chức này đã chuyển thẳng từ Hội đồng Phù thủy sang làm đảng cầm quyền và nắm giữ chính quyền trong thời gian dài, nhưng cùng với việc các phù thủy rút lui, sức quy tụ của đảng dần suy giảm. Sau thất bại chính trị của Tiên Tri Đệ Nhị, họ rơi xuống trở thành phe đối lập."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "具志堅議員は煙草の魔女の養女だ。\n\n去年の末、魔笛工房に文化振興政策のための魔笛生産について話を持ち込んできた議員である。\n\nその時は条件が折り合わず、話を断った。\n\n「あの話、今からでも請けられないかな……？　確か話を受けると通常業務に障りが出るから断ったんだよね……？」\n\n「あー、そうですね。大筋は」",
+      "vi_text": "Nghị sĩ Gushiken là con gái nuôi của Yên Thảo Phù Thủy.\n\nBà chính là nghị sĩ đã tìm đến xưởng sáo phép hồi cuối năm ngoái để đề xuất sản xuất sáo phép phục vụ chính sách chấn hưng văn hóa.\n\nKhi đó do điều kiện không thống nhất được nên phía xưởng đã từ chối.\n\n\"Chuyện đó, bây giờ nhận làm có được không anh...? Hình như hồi đó anh từ chối vì nếu nhận thì sẽ ảnh hưởng đến công việc thường ngày đúng không...?\"\n\n\"À, đúng vậy ạ. Đại khái là thế.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「赤水門工房と合同で人を半分ずつ出せればどう……？」\n\n問われ、神崎は素早く脳内で計算し、頷いた。\n\n「それなら大丈夫でしょう。先方が飲むかどうかが問題ですが、ウチとしてはなんとかなります」\n\n「実はね、赤水門工房にはもう話を持って行ってあるんだ……向こうもこっちが飲めば請けるって話だったから……」\n\n「え、根回し早いですね！？　そういう事なら問題ありませんが」",
+      "vi_text": "\"Nếu hợp tác với Xưởng Akasuimon, mỗi bên góp một nửa nhân lực thì sao...?\"\n\nNghe hỏi vậy, Kanzaki tính toán nhanh trong đầu rồi gật đầu.\n\n\"Nếu vậy thì chắc là ổn ạ. Vấn đề là phía bên kia có chịu chấp thuận hay không thôi, còn phía xưởng tôi thì xoay xở được.\"\n\n\"Thật ra thì tôi đã nói chuyện với Xưởng Akasuimon trước rồi... Bên đó cũng bảo nếu bên mình đồng ý thì họ sẽ nhận...\"\n\n\"Ơ, ngài thu xếp trước nhanh vậy à!? Nếu đã thế thì không có vấn đề gì đâu ạ.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「本当に大丈夫？　職人さんたちに負担がかかるなら言ってね……？」\n\n「いえいえ、とんでもない。蜘蛛の魔女様のお役に立てるなら職人一同喜んで！」\n\nリップサービスが無いわけではないが、九割は偽らざる神崎の本音だった。\n\n敏腕CEOには多かれ少なかれ社員全員が世話になっている。\n\n恩返しの機会は逃せない。",
+      "vi_text": "\"Có thật là ổn không? Nếu tạo gánh nặng cho các anh thợ thì nhớ nói tôi biết nhé...?\"\n\n\"Không, không đâu, có gì đâu ạ. Nếu có thể giúp ích cho Tri Chu Phù Thủy-sama thì toàn thể anh em thợ đều sẵn lòng!\"\n\nKhông hẳn là không có chút lời xã giao, nhưng chín phần trong đó là lời thật lòng của Kanzaki.\n\nToàn thể nhân viên ít nhiều đều từng chịu ơn người CEO tài giỏi này.\n\nKhông thể bỏ lỡ cơ hội trả ơn này."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「しかしどうしてまた？　去年から何か事情が変わりました？」\n\n「本当に個人的な話だよ……ちょっと魔女党に通したい話があって……話をスムーズに進めたくて……」\n\n「なるほど。そうでしたか」\n\nあまり深く突っ込まれたくなさそうだったので、神崎はそれ以上追求しなかった。\n\n要は「そっちの話を受けるから、こっちの話を受けてくれ」という政治的取引なのだろう。",
+      "vi_text": "\"Nhưng sao lại thế ạ? Từ năm ngoái đến nay có chuyện gì thay đổi không ạ?\"\n\n\"Thật sự là chuyện cá nhân thôi... Tôi có chút việc muốn thông qua Đảng Phù Thủy... nên muốn mọi chuyện diễn ra suôn sẻ hơn...\"\n\n\"Ra là vậy. Tôi hiểu rồi ạ.\"\n\nThấy đối phương có vẻ không muốn bị hỏi sâu thêm, Kanzaki không gặng hỏi nữa.\n\nNói tóm lại, chắc là một cuộc trao đổi chính trị với ý \"bên tôi nhận đề nghị của phía bên kia, đổi lại hãy chấp nhận đề nghị của bên tôi\"."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "神崎は魔笛職人である。政治屋ではない。CEOがやれというなら職人として力を尽くすまで。裏側の事情には深入りせずとも良い。\n\n話がひと段落し神崎は一息ついたが、自分以上に大きな長い息が御簾の向こうから聞こえた。\n\n「……お疲れですか？」\n\n「あ、ごめん。そう見えたかな……？　大丈夫だよ、気にしないで……」\n\n蜘蛛の魔女はなんでもないかのように普通に答えたが、神崎は心配になった。",
+      "vi_text": "Kanzaki là thợ làm sáo phép. Không phải người làm chính trị. Nếu CEO bảo làm thì với tư cách người thợ, ông chỉ việc dốc hết sức mình. Không cần phải đào sâu vào chuyện hậu trường.\n\nKhi câu chuyện tạm khép lại, Kanzaki thở phào một hơi, nhưng từ phía sau bức mành lại vang lên một tiếng thở còn lớn và dài hơn cả ông.\n\n\"...Ngài mệt ạ?\"\n\n\"À, xin lỗi. Trông tôi mệt vậy à...? Không sao đâu, anh đừng bận tâm...\"\n\nTri Chu Phù Thủy đáp lại bình thường như không có chuyện gì, nhưng Kanzaki lại cảm thấy lo lắng."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "昨年の春頃から、蜘蛛の魔女は心なしか雰囲気が明るくなった。\n\n代わりに時々酷く忙しく動くようになったと小耳に挟んでいる。\n\n人を越えた超越者といえど疲れはする。肉体的にも、精神的にも。\n\n特に蜘蛛の魔女は人目を気にして気苦労を背負う女性だ。魔女としての本能を思えば無理も無い。\n\n「僭越ながら」",
+      "vi_text": "Từ khoảng mùa xuân năm ngoái, phong thái của Tri Chu Phù Thủy dường như trở nên tươi sáng hơn.\n\nĐổi lại, ông nghe loáng thoáng rằng thỉnh thoảng cô lại bận rộn đi lại rất nhiều.\n\nDù là người siêu việt vượt trên loài người thì vẫn biết mệt mỏi. Cả về thể chất lẫn tinh thần.\n\nĐặc biệt, Tri Chu Phù Thủy là người phụ nữ hay để tâm đến ánh mắt người khác và gánh nhiều nỗi lo toan. Nghĩ đến bản năng phù thủy thì điều đó cũng dễ hiểu.\n\n\"Xin mạn phép.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "少しの躊躇の後、神崎は咳払いして言った。\n\n「蜘蛛の魔女様はご自身で思われているより、ずっと多くの人間に好かれていますよ。自信をお持ち下さい」\n\n「ん……そうだといいんだけど……気遣ってくれてありがとう……」\n\n気遣ったはずなのに、むしろ部下の気遣いを喜ぶ仕草を強いてしまったようで、神崎はモヤモヤした。\n\n自分の倍も生きている老練な魔女に何を言っても釈迦に説法だ。そう思っても、何かをしたくなる。",
+      "vi_text": "Sau một thoáng do dự, Kanzaki hắng giọng rồi nói.\n\n\"Tri Chu Phù Thủy-sama được rất nhiều người yêu quý, hơn xa những gì ngài tự nghĩ đấy ạ. Xin ngài hãy tự tin lên.\"\n\n\"Ừm... được vậy thì tốt quá... Cảm ơn anh đã quan tâm...\"\n\nRõ ràng là muốn quan tâm cô, thế mà ngược lại dường như ông đã buộc cô phải tỏ vẻ vui mừng trước sự quan tâm của cấp dưới, khiến Kanzaki thấy lấn cấn trong lòng.\n\nNói gì với một phù thủy lão luyện đã sống gấp đôi tuổi mình cũng chỉ như múa rìu qua mắt thợ. Nghĩ vậy, nhưng ông vẫn muốn làm điều gì đó."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "神崎はCEOのプライベートに踏み込み過ぎると思って伏せていた話を出す事にした。\n\n「あー、話は変わりますが。実は娘が最近生物学に興味を持ち始めていまして」\n\n「そうなんだ……？」\n\n「生物学といっても生き物を飼ったり探しにいったりが好きという話なんですが。\n\n蜘蛛の魔女様に会ってみたいというような事も言っていまして」",
+      "vi_text": "Kanzaki quyết định kể ra chuyện ông từng giấu kín vì nghĩ rằng sẽ xen quá sâu vào đời tư của CEO.\n\n\"À, xin phép đổi chủ đề một chút. Thật ra dạo gần đây con gái tôi bắt đầu có hứng thú với sinh vật học ạ.\"\n\n\"Thế à...?\"\n\n\"Nói là sinh vật học, nhưng thật ra cũng chỉ là thích nuôi rồi đi tìm các loài sinh vật thôi ạ.\n\nCon bé cũng có nói là muốn được gặp Tri Chu Phù Thủy-sama nữa.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "「…………」\n\n「娘は蜘蛛が好きです。蜘蛛の魔女様に会っても決して怖がる事はありません。父として断言します」\n\n「…………」\n\n「どうでしょう、一度会ってやってはくれませんか」\n\n「……考えておくね」",
+      "vi_text": "\"......\"\n\n\"Con gái tôi rất thích nhện. Dù có gặp Tri Chu Phù Thủy-sama, con bé chắc chắn sẽ không hề sợ hãi. Với tư cách một người cha, tôi xin khẳng định điều đó.\"\n\n\"......\"\n\n\"Ngài thấy thế nào ạ, liệu ngài có thể gặp con bé một lần được không?\"\n\n\"...Để tôi suy nghĩ nhé.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "魔女は穏やかに答えた。\n\nどういう心境から出た答えなのかは、神崎には窺い知れない。\n\n蜘蛛の魔女はいつも御簾の向こうで物静かに佇んでいる。\n\n独りで、静かに。\n\n友人がいるとは聞いている。",
+      "vi_text": "Tri Chu Phù Thủy điềm đạm đáp lời.\n\nCâu trả lời ấy xuất phát từ tâm trạng nào, Kanzaki không thể đoán biết được.\n\nTri Chu Phù Thủy luôn trầm lặng ở phía sau bức mành.\n\nMột mình, trong tĩnh lặng.\n\nÔng có nghe nói cô có bạn bè."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "しかし、魔女や魔人の古い友人の話しか聞かない。\n\n魔女と比べればまだまだ若造の浅知恵ではあるが、新しい出会いがあっても良いと神崎は思っている。こんなに良い魔女なのだから。\n\n親の贔屓目だが娘は良い子だ。蜘蛛の魔女にとってきっといい出会いになる。娘にとっても、良い出会いになる。\n\n自分には越えられない薄くも厚い御簾の向こう側で、蜘蛛の魔女と心から触れ合える人が少しでも増えればいい。\n\n神崎はそう願いながら、会議室を辞した。",
+      "vi_text": "Thế nhưng, ông chỉ toàn nghe nhắc đến những người bạn cũ là phù thủy hay ma nhân.\n\nSo với phù thủy thì đây vẫn chỉ là suy nghĩ nông cạn của lớp hậu bối, nhưng Kanzaki cho rằng cô có thêm những cuộc gặp gỡ mới cũng tốt. Bởi cô là một phù thủy tốt bụng đến thế.\n\nTuy có phần thiên vị của người cha, nhưng con gái ông là đứa trẻ ngoan. Đó chắc chắn sẽ là cuộc gặp gỡ tốt đẹp với Tri Chu Phù Thủy. Với con gái ông, đó cũng sẽ là cuộc gặp gỡ tốt đẹp.\n\nMong rằng ở phía bên kia bức mành vừa mỏng vừa dày mà bản thân ông không thể bước qua ấy, số người có thể thực lòng gần gũi với Tri Chu Phù Thủy sẽ tăng thêm, dù chỉ chút ít.\n\nVừa thầm cầu mong như thế, Kanzaki rời khỏi phòng họp."
+    }
+  ]
+}

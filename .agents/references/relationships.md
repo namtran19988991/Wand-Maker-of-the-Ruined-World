@@ -175,3 +175,5 @@
 | Oori Kenshi (Tôi) | Yamagami Shouma | **tôi** | **Yamagami** | [Nhắc đến: Yamagami / cậu ta] Trao đổi thư từ thường xuyên về linh kiện chính xác, Gremlin Ma Vương và thiết kế máy tính ma lực; tuyệt đối tránh gặp mặt hay nghe giọng vì sợ vận xui giống Giáo sư Handa (Ch 120). |
 | Conrad Williams | Địa Ngục Phù Thủy | **tôi** | **Địa Ngục Phù Thủy** | Đồng đội lâu năm lịch thiệp; khi cần đại từ gọi 'cô', lúc đùa kiểu hàng hải/quân đội gọi 'thuyền trưởng' (キャプテン) hoặc 'thưa sếp' (マム). |
 | Địa Ngục Phù Thủy | Conrad Williams | **tôi** | **Conrad** | Thân mật thoải mái kiểu đồng đội lâu năm; khi cần đại từ gọi 'anh'. |
+| Kanzaki Houseki | Tri Chu Phù Thủy | **tôi** | **ngài** | [Nhắc đến: CEO / Tri Chu Phù Thủy / cô] Gọi trực tiếp là Tri Chu Phù Thủy-sama với kính ngữ lễ phép; mang ơn sâu nặng và hết mực nể trọng. |
+| Tri Chu Phù Thủy | Kanzaki Houseki | **tôi** | **anh** | [Nhắc đến: Kanzaki-san] Gọi trực tiếp là Kanzaki-san bằng giọng dịu nhẹ, ngập ngừng và gần gũi với cấp dưới. |

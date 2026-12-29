@@ -1,0 +1,78 @@
+{
+  "chapter": 132,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất của Oori Kenshi (tự xưng 'tôi' trong dẫn chuyện, 'anh - em' khi đối thoại với Hiyori); xen kẽ ba chế độ: tự sự đời thường hài hước tỉnh bơ, tường thuật gián tiếp khách quan về kết quả điều tra Hatobato, và đoạn giải thích kỹ thuật bốn chiều pha khẩu khí hào hứng tự đắc cuối chương.",
+    "entity_pronouns": [
+      "Pháp sư vùng Iruma (入間, L94, L98): gọi ngắn là 'Iruma' hoặc 'tên Iruma' theo tiền lệ chương 131 để phân biệt với địa danh Iruma.",
+      "Chủ quán hàng rong (贔屓の屋台の店主, L60): gọi trung tính là 'chủ quán hàng rong quen', không suy diễn giới tính khi gốc không nêu."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân tách giọng tường thuật khách quan với tự sự hài hước ngôi 1 (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          12,
+          60,
+          80
+        ],
+        "guardrail": "Giữ câu văn viết sạch, trung tính cho báo cáo điều tra và bối cảnh chính trị (ưu tiên 'việc' cho hoạt động khách quan), giữ nét hài tỉnh bơ ở lời bình xen kẽ và giữ nguyên '(món ăn Hàn Quốc)' có sẵn trong bản gốc."
+      },
+      {
+        "focus": "Xử lý chuỗi thuật ngữ công nghệ bốn chiều và bổ nghĩa đa tầng (expression-guide.md Mục 1.2, 3.2)",
+        "sample_lines": [
+          122,
+          214,
+          232
+        ],
+        "guardrail": "Tách rõ chủ thể và tầng bổ nghĩa cho bản khai triển Gomboc, quỹ đạo Spirograph, cấu trúc cân bằng lực căng; không tự chèn chú giải ngoặc đơn ngoài gốc và không cắt bỏ khớp nối ngữ pháp cần thiết."
+      },
+      {
+        "focus": "Tiết chế đuôi đệm tiểu từ và kiểm soát câu tự đắc giả cổ (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          46,
+          98,
+          242
+        ],
+        "guardrail": "Không ánh xạ máy móc tiểu từ JP thành đuôi đệm thừa ('...mất', '...đấy', '...cơ chứ') và tránh Hán-Việt cổ trang Trung Quốc sến sẩm ở câu đùa tự xưng L242; chỉ bung cường độ ở đoạn cố tình tấu hài."
+      },
+      {
+        "focus": "Xử lý bẫy dịch sát, quán ngữ và ẩn dụ trường nghĩa (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          16,
+          66,
+          238
+        ],
+        "guardrail": "Thay bẫy active 'しれっと' bằng 'thản nhiên', chuyển thoát ẩn dụ '火力高め...' và '爪の先を引っかけた' sang tiếng Việt tự nhiên đúng mức độ gốc, tránh thành ngữ 4 chữ khoa trương."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 64,
+      "jp_sentence": "話を聞いているとなんだか気が抜ける。火力高めの大火傷しそうな思想に染まっている割に、物凄く普通に暮らしていたっぽい。",
+      "locked_vietnamese": "Nghe kể mà tôi thấy hơi chưng hửng. Dù mang thứ tư tưởng quá khích, đụng vào là dễ bỏng nặng, nhưng có vẻ ông ấy lại sống vô cùng bình thường.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Chuyển thoát ẩn dụ sức nóng/bỏng nặng giữ đúng trường nghĩa và sắc thái bình thản của Oori; đã đọc xuôi đơn ngữ rõ chủ thể và quan hệ nhượng bộ."
+    },
+    {
+      "jp_start_line": 98,
+      "jp_sentence": "清廉潔白な美少女ヒヨリは入間のような邪悪な知性を持っていないので、一晩経ちましたハイ習得！　という離れ業はできない。",
+      "locked_vietnamese": "Thiếu nữ xinh đẹp, trong sáng thuần khiết như Hiyori không sở hữu thứ trí tuệ tà ác như Iruma, nên em ấy không thể làm được kỳ tích \"qua một đêm, xong, học được rồi!\".",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Giữ nhịp hài tương phản của tự sự ngôi 1 mà không chèn đuôi đệm thừa hay từ cấm; đã đọc xuôi đơn ngữ rõ chủ thể Hiyori và mạch nhân quả."
+    },
+    {
+      "jp_start_line": 202,
+      "jp_sentence": "「四次元格納機能を搭載する。ゴムボック展開図で杖の全面を隙間なく覆える形状に整えて、スピログラフの軌道に沿って展開図を閉じて組み立てるようにする。そうすれば四次元に折りたたんで格納しても安定状態になってまた取り出せる。コアのテンセグリティ構造がスタビライザーになって空間が反転したりしないし、漂流もしないから呼び戻せる！」",
+      "locked_vietnamese": "\"Anh sẽ tích hợp chức năng lưu trữ bốn chiều. Anh chỉnh lại hình dáng để bản khai triển Gomboc phủ kín toàn bộ bề mặt cây trượng không kẽ hở, rồi thiết kế sao cho bản khai triển khép lại và lắp ghép dọc theo quỹ đạo Spirograph. Làm vậy thì dù có gấp gọn vào chiều thứ tư để cất đi, nó vẫn duy trì được trạng thái ổn định để lấy ra lại. Cấu trúc cân bằng lực căng ở lõi sẽ đóng vai trò bộ ổn định nên không gian không bị đảo ngược, cây trượng cũng không bị trôi dạt nên có thể gọi về!\"",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách rõ chủ thể giữa 'không gian' (không đảo ngược) và 'cây trượng' (không trôi dạt), giữ mạch giải thích hào hứng của Oori; đã đọc xuôi đơn ngữ mạch lạc."
+    },
+    {
+      "jp_start_line": 242,
+      "jp_sentence": "俺はバージョンアップしたキュアノスを四次元格納して消してしまい慌てるヒヨリに呼び戻し方をレクチャーし、無事四次元空間から手元に戻ってきたキュアノスを掲げて悦に入った。どやぁ。",
+      "locked_vietnamese": "Tôi dùng chức năng lưu trữ bốn chiều cất cây Kyanos vừa nâng cấp khiến nó biến mất, rồi hướng dẫn cách gọi về cho Hiyori đang hoảng hốt. Khi Kyanos bình an trở về tay từ không gian bốn chiều, tôi giơ cao cây trượng lên mà đắc ý. Oai chưa nào.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách câu ghép có chuỗi định ngữ chồng chéo theo đúng trình tự thời gian và tránh lặp cụm 'không gian bốn chiều'; đã đọc xuôi đơn ngữ tự nhiên, rõ chủ thể."
+    }
+  ]
+}

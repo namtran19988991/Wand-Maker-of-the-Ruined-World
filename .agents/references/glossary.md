@@ -160,6 +160,9 @@
 | 創造の連環 | **Vòng tuần hoàn sáng tạo** | Vũ trụ luận | Quy luật sáng tạo và lật đổ lặp lại vô tận (Thần linh -> Con người -> Golem -> Thần linh) được ông Hatobato tiết lộ (Ch 130). |
 | 魔法文明 | **Nền văn minh ma pháp** | Khái niệm thế giới | Nền văn minh ma pháp tiên tiến thời cổ đại/ngoài Trái Đất để lại nhiều di vật và ma pháp ngữ (xuất hiện từ Ch 124, 125, 130). |
 | 人形職人 | **Thợ làm búp bê** | Nghề nghiệp / Chức nghiệp | Nghề chế tác búp bê/hình nhân cơ học hoặc ma pháp; danh xưng nghề nghiệp của Hatobato. |
+| 複製魔法 | **ma pháp sao chép** | Ma pháp | Ma pháp cho phép sao chép hoàn hảo từng linh kiện vật thể; Hatobato dùng để nhân bản hàng loạt trượng phép cao cấp (Ch 132). |
+| 四次元格納 | **lưu trữ bốn chiều** | Khái niệm / Ma pháp | Công nghệ/chức năng gấp gọn và cất giữ vật thể (như trượng phép Kyanos) vào không gian bốn chiều rồi gọi trở lại, tương đồng với túi bụng của chim sẻ túi và rồng (Ch 132). |
+| 魔力封印 | **phong ấn ma lực** | Ma pháp | Ma pháp phong ấn ma lực do Hatobato thi triển và được Hiyori nghiên cứu tái hiện (Ch 131–132). |
 
 ---
 
@@ -451,6 +454,7 @@
 | 新日本政府 | **Chính phủ Tân Nhật Bản** | Chính phủ | Chính phủ Nhật Bản mới được thành lập sau thảm họa; ban đầu Đảng Phù Thủy chuyển thẳng từ Hội đồng Phù thủy sang cầm quyền. |
 | アラクネグループ (Arachne Group) | **Tập đoàn Arachne** | Tập đoàn kinh tế | Tập đoàn do Tri Chu Phù Thủy làm CEO, trụ sở tại thành phố Wakaba, lấy thương hiệu thời trang tơ nhện làm nòng cốt; sở hữu xưởng làm sáo phép của Kanzaki và thường mua lại các doanh nghiệp gặp khó khăn. |
 | キノコパンデミック | **Đại dịch nấm** | Thảm họa / Biến cố | Đại dịch truyền nhiễm quy mô lớn do nấm gây ra khiến đô thị phải phong tỏa (ghi bù tiền lệ Ch 88, 96, 109, 128). |
+| LG杖商 | **LG Thương Trượng** | Doanh nghiệp | Hãng sản xuất trượng phép cao cấp của Chân Hàn Dân Quốc, có sản phẩm bị Hatobato sao chép hàng loạt (Ch 132). |
 
 ---
 
@@ -596,11 +600,12 @@
 | 蒸着積層法 | **Phương pháp lắng đọng xếp lớp** | Kỹ thuật chế tạo | Phương pháp chế tạo mới ra đời từ việc phân tích Gremlin nung chảy tái đông đặc của Gremlin Ma Vương, chồng nhiều lớp Gremlin mỏng lên nhau và phát triển thành cơ chế hoàn trả (Ch 120). |
 | 魔力通信機 | **Máy liên lạc ma lực** | Thiết bị công nghệ | Thiết bị liên lạc vận hành bằng ma lực; Oori dự đoán khi kết hợp với máy tính ma lực sẽ tạo ra được điện thoại thông minh (Chương 126). |
 | 魔力動力源 | **Nguồn năng lượng ma lực** | Công nghệ năng lượng | Nguồn năng lượng vận hành bằng ma lực chuyển đổi từ Gremlin để thay thế dầu mỏ chạy động cơ hơi nước, một trong ba trụ cột tái thiết nền văn minh (Chương 126). |
-| 四次元構造体 | **khối cấu trúc bốn chiều** | Cấu trúc không gian | Dạng kết cấu hình học vượt ngoài trí tuệ con người của tạo tác Quodenents (Ch 127). |
+| 四次元構造体 / 四次元幾何学構造体 | **khối cấu trúc bốn chiều / khối cấu trúc hình học bốn chiều** | Cấu trúc không gian | Dạng kết cấu hình học vượt ngoài trí tuệ con người của tạo tác Quodenents (Ch 127). |
 | ドラキシル | **Draxir** | Thần dược / Hàng cấm | Từ ghép giữa Dragon Blood và Elixir; thần dược bào chế từ máu rồng giúp cường hóa cơ thể và kháng ma pháp ở mức cao, có nguy cơ phát bệnh ma pháp nên bị cấm ở Nhật nhưng hợp pháp ở Chân Hàn Dân Quốc. |
 | 天竹露茶 | **Trà Thiên Trúc Lộ** | Dược trà | Loại trà thảo dược bày bán tại hiệu thuốc Đông y và thuốc ma pháp ở Busan mà Hiyori định mua mang theo. |
 | 魔法薬 | **Thuốc ma pháp** | Dược phẩm | Các loại thuốc bào chế từ nguyên liệu hoặc mang dược tính ma pháp; quy định hợp pháp hay hàng cấm tùy theo luật dược phẩm từng quốc gia. |
 | 球体関節人形 | **Búp bê khớp cầu** | Kỹ thuật / Tạo tác | Loại búp bê kích thước người thật có khớp nối hình cầu (như Sazarei-shi và đám người hầu trong dinh thự của Hatobato). |
+| 混ぜ肉ホナコギ / ホナコギ | **thịt trộn honakogi / honakogi** | Ẩm thực | Món thịt phổ biến tại Chân Hàn Dân Quốc sau thảm họa Gremlin, làm từ nhiều loại thịt ma vật thái mỏng ướp sốt gia vị nồng; người thường ăn nhiều dễ đau bụng (Ch 132). |
 
 ---
 

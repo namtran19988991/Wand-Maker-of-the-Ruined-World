@@ -1,0 +1,190 @@
+{
+  "agent": "novel-editor",
+  "chapter": 132,
+  "aligned_sha256": "a5b15635039866d373aff5d00ec731d698d6d4962e5ba14437e21ecfbcf38707",
+  "summary": "Bản dịch Chương 132 nhìn chung sát nghĩa, giữ tốt giọng tự sự điềm đạm hài hước của nhân vật chính và sạch lỗi cơ học. Tuy nhiên, còn 2 lỗi nặng về chủ thể quy chiếu (dòng 173 và 185) cùng một số chỗ dịch bám mặt chữ, gượng kết hợp từ và câu lồng nhiều vế cần chỉnh lại cho trọn mạch tiếng Việt.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "severity": "medium",
+      "current_text": "Thông tin lớn nhất là phát hiện mới rằng \"nếu tôi vừa nằm lăn lộn trên giường vừa nghe thông tin Hiyori vất vả thu thập thì em ấy sẽ giận dỗi, không thèm nói chuyện nữa\", còn thứ hai là \"nhưng nếu thành tâm xin lỗi thì em ấy sẽ tha thứ\".",
+      "proposed_text": "Thông tin lớn nhất là sự thật mới phát hiện rằng \"nếu tôi vừa nằm ườn trên giường vừa nghe thông tin Hiyori vất vả thu thập thì em ấy sẽ giận dỗi, không thèm nói chuyện nữa\", còn thứ hai là \"nhưng nếu thành tâm xin lỗi thì em ấy sẽ tha thứ\".",
+      "reason": "Cụm 'phát hiện mới rằng' ghép danh ngữ 'phát hiện mới' trực tiếp trước 'rằng' khá gượng do bám '〜という新事実'; đồng thời 'nằm lăn lộn trên giường' dễ gợi cảm giác quằn quại/vùng vẫy hơn là nằm dài lười biếng ('ゴロゴロしながら'). Đổi thành 'sự thật mới phát hiện rằng' và 'nằm ườn trên giường' để tự nhiên và đúng sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 17,
+      "severity": "medium",
+      "current_text": "Ban đầu chỉ có một mình trong căn dinh thự rộng lớn, Hatobato-san gần như ngày nào cũng tăng thêm người hầu mới.",
+      "proposed_text": "Ban đầu chỉ có một mình trong căn dinh thự rộng lớn, Hatobato-san gần như ngày nào cũng có thêm người hầu mới.",
+      "reason": "Cụm 'tăng thêm người hầu mới' dịch bám cấu trúc '新しい使用人を増やしていった', bị gượng kết hợp từ vì tiếng Việt không ghép 'tăng thêm' trực tiếp với danh từ chỉ người đếm được. Đổi thành 'có thêm người hầu mới' giúp câu tự nhiên mà vẫn giữ đúng nghĩa không khẳng định việc thuê người.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 21,
+      "severity": "low",
+      "current_text": "Mánh khóe giúp ông ấy kiếm một khoản tiền lớn trong chốc lát với tư cách thợ rèn trượng phép đã lộ rõ khi tôi kiểm tra vài cây trượng do chính Hatobato-san chế tác mà Hiyori mang về.",
+      "proposed_text": "Mánh khóe giúp ông ấy kiếm được một khoản tiền lớn chỉ trong thời gian ngắn với tư cách thợ rèn trượng phép đã lộ rõ khi tôi kiểm tra vài cây trượng do chính Hatobato-san chế tác mà Hiyori mang về.",
+      "reason": "Cụm 'trong chốc lát' bám nghĩa hẹp của '一気に' mang cảm giác chỉ vài giây/vài phút, hơi lệch quy mô thời gian 3 tháng nêu ở đoạn sau. Đổi thành 'chỉ trong thời gian ngắn' giúp chuẩn trường nghĩa thời lượng mà không lặp từ 'nhanh chóng' ở hai đoạn trên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 41,
+      "severity": "medium",
+      "current_text": "Còn về việc ông ấy làm gì sau khi kiếm tiền, mua dinh thự và tăng thêm người hầu, thì có vẻ chỉ xoay quanh hai lựa chọn: làm búp bê trong dinh thự hoặc đi lùng các tiệm đồ cổ.",
+      "proposed_text": "Còn về việc ông ấy làm gì sau khi kiếm tiền, mua dinh thự và tăng thêm số người hầu, thì có vẻ chỉ xoay quanh hai lựa chọn: làm búp bê trong dinh thự hoặc đi lùng các tiệm đồ cổ.",
+      "reason": "Tương tự lỗi bám '使用人を増やして', cụm 'tăng thêm người hầu' thiếu danh từ chỉ lượng để khớp kết hợp từ với 'tăng thêm'. Bổ sung thành 'tăng thêm số người hầu' để vừa đúng ngữ pháp tiếng Việt vừa giữ song hành với hai hành động chủ động 'kiếm tiền, mua dinh thự'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 51,
+      "severity": "low",
+      "current_text": "Ngoài ra, ông ấy vẫn đi mua ăn vặt mấy món như gà chiên hay kimchi như bình thường.",
+      "proposed_text": "Ngoài ra, ông ấy vẫn mua mấy món như gà chiên hay kimchi để ăn vặt bình thường.",
+      "reason": "Trật tự 'đi mua ăn vặt mấy món' hơi vướng và lặp từ 'như' liên tiếp ('như gà chiên hay kimchi như bình thường'). Xếp lại thành 'mua mấy món như gà chiên hay kimchi để ăn vặt bình thường' để câu gọn và thuận miệng hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 55,
+      "severity": "medium",
+      "current_text": "Ngay cả Hiyori, người trước đó đinh ninh ông ấy chắc chắn có bộ mặt giấu kín và hăng hái đòi vạch trần những hành vi mờ ám, khi nghe kể câu chuyện ông ấy từng sửa lại thật đẹp con thú nhồi bông cho một đứa trẻ trong lúc chờ taxi hổ, cũng đành miễn cưỡng thừa nhận Hatobato-san không phải người xấu. Ở thời điểm hiện tại.",
+      "proposed_text": "Hiyori từng đinh ninh ông ấy chắc chắn có mặt tối và hăng hái đòi vạch trần những hành vi mờ ám. Thế nhưng, khi nghe kể câu chuyện ông ấy từng sửa lại thật đẹp con thú nhồi bông cho một đứa trẻ trong lúc chờ taxi hổ, ngay cả em ấy cũng miễn cưỡng thừa nhận Hatobato-san không phải người xấu. Ở thời điểm hiện tại.",
+      "reason": "Câu đầu kéo dài 64 từ, kẹp hai vế phụ dài (50 từ) giữa chủ ngữ 'Ngay cả Hiyori' và vị ngữ chính 'cũng đành miễn cưỡng thừa nhận' gây ngạt nhịp; ngoài ra 'bộ mặt giấu kín' dịch sát '裏の顔' hơi cứng. Tách câu tại điểm chuyển ý tương phản và đổi thành 'mặt tối' giúp mạch đọc thoáng, bật rõ đối lập và giữ nguyên câu chốt hài hước cuối đoạn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 7,
+      "line_approx": 65,
+      "severity": "medium",
+      "current_text": "Ông ấy không phải đối thủ có thể tùy tiện gây thù chuốc oán.",
+      "proposed_text": "Ông ấy không phải người có thể tùy tiện đối đầu.",
+      "reason": "Cụm 'đối thủ có thể tùy tiện gây thù chuốc oán' thiếu giới từ 'với' khi kết hợp cùng 'gây thù chuốc oán', đồng thời thành ngữ 4 chữ này nghiêng về tư thù cá nhân hơn là sắc thái đối địch/chiến lực quốc gia của '軽々に敵対していい相手ではなかった'. Rút gọn thành 'người có thể tùy tiện đối đầu' chuẩn ngữ pháp và sát nghĩa hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 93,
+      "severity": "low",
+      "current_text": "Chắc chắn sẽ có thể lấy cây trượng ra từ nơi trống không, hoặc cất cây trượng cồng kềnh vào hư không.",
+      "proposed_text": "Chắc là có thể lấy cây trượng ra từ nơi trống không, hoặc cất cây trượng cồng kềnh vào hư không.",
+      "reason": "Cụm 'Chắc chắn sẽ có thể' xếp chồng 3 yếu tố tình thái–thì và đẩy mức độ khẳng định cao hơn sắc thái suy đoán theo lý thuyết '〜できるはずだ' (nối tiếp 'Nếu suy đoán của tôi chính xác'). Hạ về 'Chắc là có thể' để khớp độ chắc chắn của gốc và gọn câu hơn.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 9,
+      "line_approx": 99,
+      "severity": "medium",
+      "current_text": "Thế nhưng, bảo có thể giải thích nó về mặt lý thuyết và tái hiện về mặt kỹ thuật hay không thì lại là chuyện khác.",
+      "proposed_text": "Thế nhưng, liệu có thể giải thích nó về mặt lý thuyết và tái hiện về mặt kỹ thuật hay không lại là chuyện khác.",
+      "reason": "Cấu trúc 'bảo có thể ... hay không' dịch bám máy '〜できるか？というと', trong tiếng Việt 'bảo' không dùng để mở câu hỏi gián tiếp dạng có/không trong văn phân tích. Đổi sang khung trực diện 'liệu có thể ... hay không lại là chuyện khác' tự nhiên và đúng chuẩn văn viết.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 10,
+      "line_approx": 119,
+      "severity": "medium",
+      "current_text": "Ma pháp ngữ trong số tài liệu Hatobato để lại có đặc trưng giống như phương ngữ rất đậm nét nên nghe nói sẽ tốn thời gian phân tích.",
+      "proposed_text": "Ma pháp ngữ trong số tài liệu Hatobato để lại mang đậm nét giống như phương ngữ nên nghe nói sẽ tốn thời gian phân tích.",
+      "reason": "Cụm 'có đặc trưng giống như phương ngữ rất đậm nét' bám tuyến tính '方言のような特徴が強くて', khiến tính từ 'rất đậm nét' bị treo lơ lửng cuối cụm và nghe khô cứng trong lời thoại của Hiyori. Sửa thành 'mang đậm nét giống như phương ngữ' gọn, rõ nghĩa và đúng khẩu khí nói hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 137,
+      "severity": "low",
+      "current_text": "Món thịt trộn honakogi là một món thịt phổ biến ở Hàn Quốc sau thảm họa Gremlin.",
+      "proposed_text": "Thịt trộn honakogi là một món ăn từ thịt phổ biến ở Hàn Quốc sau thảm họa Gremlin.",
+      "reason": "Câu lặp cụm 'món thịt' hai lần liền kề, đồng thời 'là một món thịt' dịch sát '肉料理' nghe hơi gượng khi đứng độc lập. Bỏ 'Món' đầu câu và đổi 'món thịt' sau thành 'món ăn từ thịt' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 137,
+      "severity": "medium",
+      "current_text": "Người thường ăn nhiều sẽ bị đau bụng, vậy mà Hiyori trông không hề hấn gì, còn Hatobato-san cũng có người chứng kiến ông ấy ăn một lượng lớn nên chắc cũng ổn.",
+      "proposed_text": "Người thường ăn nhiều sẽ bị đau bụng, vậy mà Hiyori trông không hề hấn gì, còn với Hatobato-san, có người từng chứng kiến ông ấy ăn một lượng lớn nên chắc cũng không sao.",
+      "reason": "Vế 'còn Hatobato-san cũng có người chứng kiến ông ấy' bị treo chủ đề theo cấu trúc 'ハトバト氏も...目撃談があるから', lặp từ 'cũng ... cũng' và từ 'ổn' hơi mơ hồ so với '平気だった' (không bị đau bụng). Tách khung chủ đề 'còn với Hatobato-san,' và đổi 'ổn' thành 'không sao' để rõ mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 155,
+      "severity": "low",
+      "current_text": "Dù tính năng có tăng lên mà lại khó dùng hơn thì phiền đấy.",
+      "proposed_text": "Tính năng có tăng lên mà lại khó dùng hơn thì phiền đấy.",
+      "reason": "Khung 'Dù ... mà lại ... thì' bị chỏi cặp liên từ ('Dù' vốn đòi 'nhưng/vẫn', va vào khung khẩu ngữ 'có ... mà lại ... thì'). Bỏ 'Dù' để câu thoại của Hiyori gọn và đúng ngữ pháp nói tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 157,
+      "severity": "low",
+      "current_text": "Cấu trúc cân bằng lực căng ở lõi sẽ đóng vai trò bộ ổn định nên không gian không bị đảo ngược, cây trượng cũng không bị trôi dạt nên có thể gọi về!",
+      "proposed_text": "Cấu trúc cân bằng lực căng ở lõi sẽ đóng vai trò bộ ổn định giúp không gian không bị đảo ngược, cây trượng cũng không bị trôi dạt nên có thể gọi về!",
+      "reason": "Câu lặp liên từ 'nên ... nên' trong cùng một câu, làm mờ hai tầng nhân–quả của gốc JP ('...スタビライザーになって[空間が反転したりしないし、漂流もしない]から[呼び戻せる]'). Đổi chữ 'nên' đầu thành 'giúp' để phân tầng rõ vai trò của bộ ổn định và kết quả cuối.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 15,
+      "line_approx": 171,
+      "severity": "medium",
+      "current_text": "Tôi chỉ gửi con búp bê đang làm dở của Hatobato-san kèm ghi chú nhận định của mình cho Yamagami, sau đó tự tiêu hóa theo cách riêng thứ lý thuyết phức tạp kinh khủng mà cậu ta gửi về rồi chuyển hóa nó thành hình dạng khả thi về mặt kỹ thuật.",
+      "proposed_text": "Tôi chỉ gửi con búp bê đang làm dở của Hatobato-san kèm ghi chú nhận định của mình cho Yamagami, nhận lại thứ lý thuyết phức tạp kinh khủng, tự nghiền ngẫm theo cách riêng rồi cụ thể hóa nó thành hình dạng khả thi về mặt kỹ thuật.",
+      "reason": "Cụm 'tự tiêu hóa theo cách riêng thứ lý thuyết...' chèn trạng ngữ xen giữa động từ và tân ngữ khá gượng; đồng thời 'chuyển hóa [lý thuyết] thành hình dạng' sai sắc thái kết hợp từ của '落とし込む' và lặp hậu tố '-hóa' với 'tiêu hóa'. Sắp lại theo trình tự thời gian và đổi sang 'tự nghiền ngẫm ... rồi cụ thể hóa' cho mượt và chuẩn trường nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 173,
+      "severity": "high",
+      "current_text": "Cuối cùng, trượng phép thế hệ mới nhất đã không thể tự chế tạo một mình nữa.",
+      "proposed_text": "Cuối cùng, đã đến lúc không thể một mình chế tạo trượng phép thế hệ mới nhất nữa.",
+      "reason": "Bám chủ đề '最新型の杖は' đặt đầu câu nhưng dùng cụm chủ động–phản thân 'tự chế tạo một mình' khuyết chủ thể người, khiến câu đọc thành cây trượng không thể tự làm ra chính nó. Tái cấu trúc thành 'Cuối cùng, đã đến lúc không thể một mình chế tạo trượng phép thế hệ mới nhất nữa' để gỡ lỗi ngược chủ thể và giữ đúng sắc thái tổng quát của 'いよいよ...作れなくなってきた'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 179,
+      "severity": "low",
+      "current_text": "Trượng phép của tôi, cũng như của nhân loại Trái Đất, đang dần đặt chân vào một lĩnh vực tối tân đến mức khó có thể tự chế tạo đơn lẻ.",
+      "proposed_text": "Trượng phép của tôi, cũng như của nhân loại Trái Đất, đang dần đặt chân vào một lĩnh vực tối tân đến mức khó có thể chế tạo đơn lẻ.",
+      "reason": "Chữ 'tự' trong 'tự chế tạo đơn lẻ' vừa thừa nghĩa với 'đơn lẻ' ('単独製作') vừa dễ vướng nghĩa phản thân với chủ ngữ vô tri 'Trượng phép'. Bỏ 'tự' giúp câu chuẩn và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 18,
+      "line_approx": 185,
+      "severity": "high",
+      "current_text": "Tôi dùng chức năng lưu trữ bốn chiều cất cây Kyanos vừa nâng cấp khiến nó biến mất, rồi hướng dẫn cách gọi về cho Hiyori đang hoảng hốt. Khi Kyanos bình an trở về tay từ không gian bốn chiều, tôi giơ cao cây trượng lên mà đắc ý. Oai chưa nào.",
+      "proposed_text": "Tôi hướng dẫn cách gọi về cho Hiyori khi em ấy hoảng hốt vì dùng chức năng lưu trữ bốn chiều cất cây Kyanos vừa nâng cấp rồi lỡ làm nó biến mất. Khi Kyanos an toàn trở về tay từ không gian bốn chiều, tôi giơ cao cây trượng lên mà đắc ý. Oai chưa nào.",
+      "reason": "Bản dịch xác định nhầm chủ thể của mệnh đề định ngữ '[バージョンアップしたキュアノスを四次元格納して消してしまい慌てる]ヒヨリ': trong gốc JP, chính Hiyori là người dùng chức năng lưu trữ bốn chiều cất Kyanos rồi lỡ làm nó biến mất ('消してしまい') nên hoảng hốt, còn Oori là người hướng dẫn cách gọi về; ngoài ra 'bình an trở về' thường dùng cho người hơn là đồ vật. Đảo lại đúng chủ thể Hiyori và đổi 'bình an' thành 'an toàn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}

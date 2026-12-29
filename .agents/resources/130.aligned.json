@@ -1,0 +1,499 @@
+{
+  "chapter": "130",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "130　ハトバト",
+      "vi_text": "# Chương 130: Hatobato"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "ハトバト氏は礼儀正しくキュアノスとレフィクルの製造元を尋ねてきた。\n\n俺と一緒に丸々80年封印されていた試作魔王杖レフィクルはともかく、キュアノスは青の魔女と同じぐらい有名なはずだ。\n\n青の魔女が杖を持っているならキュアノスだと分かるだろうし、キュアノスだと分かれば製造元が0933だと分かりそうなものだが。それは流石に驕りか。\n\n伝説的魔法杖職人0933は、間違いなく魔法杖業界での超絶有名人。知らん奴はモグリだ。\n\nしかし業界外となると知名度はちょっと怪しい。",
+      "vi_text": "Ông Hatobato lễ phép hỏi nguồn gốc chế tạo của Kyanos và Reficul.\n\nTrượng Ma Vương Thử Nghiệm Reficul bị phong ấn tròn 80 năm cùng tôi thì đã đành, còn Kyanos đáng lẽ phải nổi tiếng ngang ngửa Lam Phù Thủy.\n\nNếu thấy Lam Phù Thủy cầm trượng thì lẽ ra phải nhận ra đó là Kyanos, mà đã biết là Kyanos thì cũng phải đoán được người chế tạo là 0933. Nghĩ thế chắc là hơi tự cao.\n\nThợ rèn trượng phép huyền thoại 0933 chắc chắn là nhân vật cực kỳ nổi tiếng trong giới rèn trượng phép. Ai không biết thì chỉ là dân ngoại đạo.\n\nTuy nhiên, ra ngoài ngành thì độ nổi tiếng lại không mấy chắc chắn."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "俺だって芸能界とかスポーツ界の有名人は全然知らないし。案外一般人にとっての知名度はそんなものなのかも知れない。\n\n俺が推定一流人形職人のハトバト氏に名乗りを上げようとすると、ヒヨリは俺の口を手で塞ぎ、意味深に目くばせをしてきた。\n\n「私達はここに観光のために来ている。老人の質問に答えるためではない」\n\n「もっともである。身元も分からぬ赤の他人にかかずらう理由はなかろう。しかしその手を見るに、貴兄がその二本の杖を磨いた職人ではないかな？」\n\nハトバト氏は、ヒヨリの手をくすぐって口枷を外す俺の手をじーっと見つめながら冷静に言った。",
+      "vi_text": "Ngay cả tôi cũng hoàn toàn không biết người nổi tiếng trong giới giải trí hay thể thao. Biết đâu đối với người thường, danh tiếng cũng chỉ đến vậy.\n\nKhi tôi định xưng tên với ông Hatobato, người được cho là một thợ làm búp bê bậc thầy, Hiyori liền đưa tay bịt miệng tôi lại và ra hiệu đầy ẩn ý bằng ánh mắt.\n\n\"Chúng tôi đến đây để du lịch. Không phải để trả lời câu hỏi của một ông lão.\"\n\n\"Cũng phải. Không có lý do gì để bận tâm đến một người xa lạ không rõ lai lịch. Tuy nhiên, nhìn đôi bàn tay kia, phải chăng cậu chính là người thợ đã mài giũa hai cây trượng ấy?\"\n\nTrong lúc tôi cù tay Hiyori để gỡ cái khóa miệng ấy ra, ông Hatobato nhìn chằm chằm vào bàn tay tôi rồi bình tĩnh nói."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "一流は一流を知る。向こうも俺が一流の職人の手をしていると気付いたらしい。\n\nこれは話が合いそうだ。柔和な微笑の裏にじっとりした陰の者の気配するし。\n\n興味をそそられたが、ヒヨリは俺を引っ張って店から出ようとする。\n\n「知らん。ほら行こう」\n\n「ハトバト氏、俺は大利賢師。魔法杖職人だ。キュアノスとレフィクルを作ったのは俺だ。そっちも腕利きの職人なんだろ？　専門分野は違うみたいだけどさ、ハトバト氏の作品に興味あるな」",
+      "vi_text": "Bậc thầy hiểu bậc thầy. Xem ra ông ấy cũng nhận ra tôi có đôi bàn tay của một người thợ hàng đầu.\n\nChắc chúng tôi sẽ rất hợp chuyện. Đằng sau nụ cười dịu dàng ấy còn thoang thoảng khí chất âm trầm của kiểu người sống khép kín nữa.\n\nTôi thấy rất hứng thú, nhưng Hiyori lại kéo tôi định bước ra khỏi tiệm.\n\n\"Không biết. Nào, đi thôi.\"\n\n\"Ông Hatobato, tôi là Oori Kenshi. Thợ rèn trượng phép. Người làm ra Kyanos và Reficul chính là tôi. Ông cũng là một người thợ lành nghề đúng không? Tuy có vẻ khác lĩnh vực chuyên môn, nhưng tôi rất hứng thú với tác phẩm của ông.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "俺が大型トラックの牽引並のものすごい力で引っ張られながらハトバト氏に言うと、ヒヨリは店の天井を仰ぎ呆れかえった。\n\n「おい、なぜ名乗った？」\n\n「え？　聞かれたから。趣味合いそうだし」\n\n「馬鹿！　ハトバトを名乗る怪しい男だぞ？　旅の間厄介事は避けようと約束したばかりだろうが」\n\n「は？　何？　なんかまずい？」",
+      "vi_text": "Khi tôi nói với ông Hatobato trong lúc bị kéo đi bằng sức kéo khủng khiếp không thua gì xe tải hạng nặng, Hiyori ngước nhìn trần tiệm đầy ngao ngán.\n\n\"Này, sao anh lại xưng tên?\"\n\n\"Hả? Thì ông ấy hỏi mà. Với lại trông cũng có vẻ hợp gu nữa.\"\n\n\"Đồ ngốc! Đó là một gã đáng ngờ tự xưng là Hatobato đấy? Chúng ta vừa mới hứa sẽ tránh xa phiền phức trong suốt chuyến đi rồi còn gì.\"\n\n\"Hả? Gì cơ? Có chuyện gì không ổn à?\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "なぜヒヨリがピリピリしているのか分からず首を傾げると、ヒヨリはハトバト氏を露骨に警戒し俺を背中に庇いながら手短に説明してくれた。\n\nハトバトというのは、無名叙事詩に登場する悪役の名前らしい。\n\n宗教戦争の引き金を引いて、四方八方でエゲつない恨みを買い、途方もない屍の山を築いたやべー奴なのだとか。\n\nそういえば高位治癒魔法にもハトバトって奴を貶してるっぽい文言があったな。それの事か。\n\nまあ俺だって「僕は入間の魔法使いだ」って名乗る頭おかしい奴がいたら真偽がどうあれ警戒するし、ヒヨリがピリつくのも分からんでもない。",
+      "vi_text": "Khi tôi nghiêng đầu không hiểu vì sao Hiyori lại căng thẳng đến thế, em ấy liền kéo tôi ra sau lưng che chắn, không hề giấu vẻ cảnh giác trước ông Hatobato rồi giải thích ngắn gọn.\n\nHình như Hatobato là tên một nhân vật phản diện xuất hiện trong Sử thi Vô danh.\n\nNghe nói hắn từng châm ngòi cho chiến tranh tôn giáo, chuốc lấy oán hận sâu nặng khắp bốn phương tám hướng và chất nên những núi xác người khổng lồ, đúng là một kẻ cực kỳ nguy hiểm.\n\nNghĩ lại thì trong ma pháp trị liệu cao cấp cũng từng có câu từ có vẻ nhằm hạ bệ một gã tên Hatobato. Hóa ra là nói về gã đó.\n\nThôi thì ngay cả tôi, nếu gặp một gã đầu óc có vấn đề tự xưng \"Tôi là Pháp sư vùng Iruma\" thì bất kể thật giả thế nào cũng sẽ cảnh giác, nên tôi cũng phần nào hiểu được vì sao Hiyori lại căng thẳng."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "ヒヨリは声を潜めもせず俺に「ハトバト」について悪し様に説明したため、ハトバト氏にもバッチリ聞こえていたはずだ。\n\nしかし老紳士は気分を害した様子も見せず、微笑んでいる。\n\n心広そう。良い人では？　ヤバい奴には見えないぞ。\n\n「吾輩は貴兄らを害そうなどとは毛頭考えておらぬ。ただ、素晴らしき職人と幸運にも出会う事ができたゆえ、是非とも知己を得たいと思ったに過ぎぬ。おかしな事であるか？」\n\n「面倒事ではある。いいか？　自称ハトバト。私達は厄介事に首を突っ込みたくない。静かに二人で旅行をしているだけだ。ハトバトを名乗り、未知の魔法を使い、妙な事を言う時点で、お前は厄介者だ。",
+      "vi_text": "Vì Hiyori không hề hạ giọng khi nói xấu về \"Hatobato\" cho tôi nghe, ông Hatobato chắc chắn đã nghe rõ mồn một.\n\nThế nhưng quý ông lớn tuổi không hề tỏ vẻ phật lòng mà vẫn mỉm cười.\n\nTrông có vẻ rộng lượng. Biết đâu lại là người tốt? Nhìn không giống kẻ nguy hiểm chút nào.\n\n\"Ta hoàn toàn không có ý định làm hại hai người. Chỉ là thật may mắn khi được gặp một người thợ tuyệt vời, nên ta rất muốn được kết giao. Chuyện đó có gì kỳ lạ không?\"\n\n\"Nhưng đó lại là chuyện phiền phức. Nghe rõ chưa? Kẻ tự xưng là Hatobato. Chúng tôi không muốn dính vào rắc rối. Chúng tôi chỉ đang đi du lịch yên tĩnh với nhau thôi. Ngay từ lúc ông tự nhận là Hatobato, dùng thứ ma pháp không ai biết và nói những lời kỳ quặc, ông đã là kẻ gây rắc rối rồi."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "私達は店を出る。追ってくるなよ？　妙な気は起こすな」\n\nヒヨリに引っ張られて店を出ると、ハトバト氏も同じく店を出て横に並んだ。\n\nヒヨリが歩調を早めると、ハトバト氏も早めてついてくる。\n\n俺がヒヨリに首根っこを掴まれたまま手を振ると、ハトバト氏も微笑んで控え目に手を振った。\n\n警戒心MAXのヒヨリは無言のまましばらく早足で雑踏を歩いたが、やがてポツリと呟いた。",
+      "vi_text": "Chúng tôi sẽ rời khỏi tiệm. Đừng có đi theo đấy? Cũng đừng có ý đồ mờ ám nào.\"\n\nKhi tôi bị Hiyori kéo ra khỏi tiệm, ông Hatobato cũng bước ra theo và đi sóng vai bên cạnh.\n\nHiyori rảo bước nhanh hơn, ông Hatobato cũng tăng tốc theo sát.\n\nKhi tôi vẫn đang bị Hiyori túm gáy mà giơ tay vẫy chào, ông Hatobato cũng mỉm cười rồi khẽ vẫy tay đáp lại.\n\nHiyori cảnh giác ở mức tối đa, im lặng bước nhanh qua đám đông ồn ào một lúc rồi khẽ lẩm bẩm."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「……おい。まさか本当にハトバト本人か？」\n\n「吾輩、戦闘は不得手である。しかし自衛ができぬ訳ではない」\n\n「何？　なんの話？」\n\n「さっきから何度も無詠唱魔法をかけようとしている。全て無詠唱で防がれている。危険だ、制圧する。離れていろ」\n\n「わーっ！　待て待て待て！」",
+      "vi_text": "\"...Này. Không lẽ ông thật sự chính là Hatobato?\"\n\n\"Ta không giỏi chiến đấu. Tuy nhiên, không phải là ta không thể tự vệ.\"\n\n\"Gì thế? Đang nói chuyện gì vậy?\"\n\n\"Từ nãy đến giờ em đã nhiều lần thử thi triển ma pháp vô niệm lên ông ta. Tất cả đều bị chặn lại bằng vô niệm. Rất nguy hiểm, em phải khống chế ông ta. Anh lùi ra đi.\"\n\n\"Á! Đợi đã, đợi đã, đợi đã!\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "立ち止まり、魔力を滾らせ足元に霜柱を立たせるヒヨリを俺は慌てて後ろから抑え込む。ゴリラの背中に鼠がしがみついて止めようとするようなものだが、躊躇させる効果はあった。\n\n「暴力は無しって決めただろ！　街中で魔法ぶっ放すつもりか！？」\n\n「む。随分血の気が多い御仁であるな」\n\n「黙れ。何を企んでいるのか知らんが私達の邪魔をするな、ハトバト。失せろ！」\n\n「いやいや待てって。俺はむしろ話したい。職人として。このレベルの職人なんて世界中探して三人もいないんじゃないか？」",
+      "vi_text": "Khi Hiyori dừng bước, ma lực cuộn trào khiến từng cột băng giá mọc lên dưới chân, tôi vội vàng ôm ghì lấy em ấy từ phía sau. Làm vậy không khác gì một con chuột bám lên lưng khỉ đột để ngăn nó lại, nhưng cũng có tác dụng khiến em ấy chần chừ.\n\n\"Chúng ta đã thống nhất là không dùng bạo lực rồi mà! Em định tung ma pháp giữa phố à!?\"\n\n\"Ừm. Quả là một người rất nóng tính.\"\n\n\"Im đi. Tôi không biết ông đang mưu tính chuyện gì, nhưng đừng cản trở chúng tôi, Hatobato. Biến đi!\"\n\n\"Không, khoan đã nào. Ngược lại anh rất muốn nói chuyện với ông ấy. Với tư cách một người thợ. Người thợ ở tầm cỡ này, tìm khắp thế giới chắc cũng chưa tới ba người đâu?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "話を聞いている感じ、魔力コントロールができて魔法知識も豊富っぽいし。ハトバト氏が言った「幸運な出会い」という言葉には同意できる。\n\n山上氏も相当やるが、彼は職人というより技術者だし理論家寄りだ。実際に手を動かし部品を成形する能力で考えればハトバト氏の方が優秀そう。\n\n「ヒヨリ、そんなピリピリすんなよ。めっちゃ紳士的じゃん」\n\n「お前の分まで私がピリピリしてるんだよ……！」\n\n「ふーむ。困ったのである。吾輩、大利氏と職人としての話をしたいだけなのであるが。致し方あるまい。心の内を疑うのであれば、魔力を封じてくれて構わんのである。抵抗はせぬゆえ」",
+      "vi_text": "Nghe cách nói chuyện thì có vẻ ông ấy vừa kiểm soát được ma lực vừa có kiến thức ma pháp phong phú. Tôi hoàn toàn đồng tình với cụm từ \"cuộc gặp gỡ may mắn\" mà ông Hatobato đã nói.\n\nYamagami cũng rất cừ, nhưng cậu ta thiên về kỹ sư và nhà lý thuyết hơn là thợ thủ công. Nếu xét về năng lực trực tiếp dùng tay tạo hình linh kiện, có lẽ ông Hatobato còn xuất sắc hơn.\n\n\"Hiyori, em đừng căng thẳng thế mà. Ông ấy cực kỳ lịch thiệp còn gì.\"\n\n\"Em đang phải căng thẳng thay cả phần của anh đấy...!\"\n\n\"Ừm. Thật khó xử. Ta chỉ muốn trò chuyện với cậu Oori trên phương diện hai người thợ thủ công thôi. Đành vậy. Nếu cô nghi ngờ ý định trong lòng ta, cô phong ấn ma lực của ta đi cũng không sao. Ta sẽ không kháng cự đâu.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「何を言っている？」\n\n「あー……技術の進歩がなんともチグハグであるな。ならば勝手に封じるのである」\n\n俺には分からないが、ハトバト氏は何かをやったらしい。\n\nヒヨリは口を半開きにして呆気にとられ、まじまじとハトバト氏を見つめる。\n\n往来のど真ん中で立ち止まって身動きを止めた二人を通行人達が迷惑そうに避けていく。",
+      "vi_text": "\"Ông đang nói cái gì thế?\"\n\n\"À... Sự tiến bộ kỹ thuật ở đây quả là khập khiễng. Vậy thì để ta tự phong ấn lấy.\"\n\nTôi không hiểu rõ, nhưng có vẻ ông Hatobato vừa làm gì đó.\n\nHiyori hơi há miệng, ngẩn người nhìn chằm chằm ông Hatobato.\n\nNgười qua đường tỏ vẻ phiền toái, lách tránh hai người đang đứng bất động giữa phố."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "二人はたっぷり数十秒そうしていたが、やがてヒヨリは躊躇いがちに肩の力を抜いた。\n\n「いいだろう。ひとまずは。だが、そこまでして無害を主張したいなら最初からハトバトなんて名乗るな」\n\n「吾輩、己の名に恥じるところなど無いのである。理解が得られたのならば幸い。大利氏、改めて吾輩の屋敷へ招待したい。吾輩謹製の人形があってだね、ゆっくり論を戦わせたいのである」\n\n「いいねぇ、おもろそう。行く行く！　あ、ハトバト氏の屋敷って魔女同伴可？」\n\n「不可でもついていくぞ」",
+      "vi_text": "Hai người giữ nguyên tư thế như vậy suốt mấy chục giây, cho đến khi Hiyori chần chừ thả lỏng vai.\n\n\"Được rồi. Tạm thời là vậy. Nhưng nếu đã phải làm đến mức này để chứng minh mình vô hại, thì từ đầu đừng có tự xưng là Hatobato.\"\n\n\"Ta không có gì phải hổ thẹn với cái tên của mình. Nếu hai người đã thông cảm thì thật đáng mừng. Cậu Oori, ta xin trân trọng mời cậu đến dinh thự của ta. Ta có con búp bê do chính tay mình chế tác, rất muốn được thong thả bàn luận cùng cậu.\"\n\n\"Hay đấy, nghe rất thú vị. Đi chứ, đi chứ! À, dinh thự của ông Hatobato có cho dẫn phù thủy đi cùng không?\"\n\n\"Không cho thì em cũng đi theo.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "ハトバト氏は快く魔女同伴の許可を出し、御老体とは思えないシャッキリした足取りで俺達を郊外にあるという彼の屋敷へ案内した。\n\n釜山郊外の山中にあるハトバト氏のお屋敷では、大勢の使用人が働いていた。\n\n屋敷を囲む木々を伐採したり離れ倉庫の改築をしていたり、植木を搬入してきていたり。ヘルメットを被り図面を片手にあーだこーだ話している作業員が多いが、全部韓国語なので何を言っているのかサッパリ分からない。ハトバト氏は翻訳魔法を使っているようだが、俺に韓国語が分かるようになる魔法をかけてくれたとかではないらしい。\n\n目に付くだけで数十人はいる使用人たちは、主の帰宅に気付くと一斉に頭を下げた。ハトバト氏はなんだか物悲しそうに手振りで仕事に戻るように促し、俺達を屋敷の中に通す。\n\n「……魔法で服従させているんじゃないだろうな？」",
+      "vi_text": "Ông Hatobato vui vẻ đồng ý cho phù thủy đi cùng, rồi đưa chúng tôi đến dinh thự ở vùng ngoại ô bằng những bước chân nhanh nhẹn, vững vàng khó tin so với một người lớn tuổi.\n\nTại dinh thự của ông Hatobato nằm trong vùng núi ngoại ô Busan, rất đông người hầu đang làm việc.\n\nHọ đang đốn bớt cây cối quanh dinh thự, cải tạo nhà kho riêng hay vận chuyển cây cảnh vào bên trong. Có rất nhiều công nhân đội mũ bảo hộ, tay cầm bản vẽ bàn bạc đủ thứ, nhưng tất cả đều nói tiếng Hàn nên tôi hoàn toàn không hiểu họ đang nói gì. Có vẻ ông Hatobato đang dùng ma pháp phiên dịch, chứ không phải ông ấy yểm ma pháp giúp tôi hiểu được tiếng Hàn.\n\nChỉ riêng số người hầu lọt vào tầm mắt đã lên tới mấy chục người, vừa thấy chủ nhân trở về liền đồng loạt cúi đầu chào. Ông Hatobato mang vẻ hơi đượm buồn, ra hiệu bằng tay bảo họ quay lại làm việc rồi mời chúng tôi vào trong dinh thự.\n\n\"...Đừng nói là ông đang dùng ma pháp để bắt họ phục tùng nhé?\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「吾輩は一介の人形職人である。意に反し心を操る真似はせぬ。個人的な見解を述べるならば、地球人は魔法文明になど拘らぬ方が良いと考えておる。悪影響であるからして、魔法については何も語らぬ」\n\n遠回しに宇宙人宣言をしたハトバト氏はヒヨリに断りを入れ、それから俺に好々爺然とした柔和な笑みを向けた。\n\n「繰り返すが、吾輩は大利氏と職人として人形談義をしたいだけなのである……それ以外の話は気が進まぬ」\n\n「だってさ、ヒヨリ。野暮な突っ込みはとりあえず無しにしようぜ」\n\n俺だってハトバト氏の経歴、知識、謎の全てに興味はある。",
+      "vi_text": "\"Ta chỉ là một người thợ làm búp bê bình thường. Ta không làm trò thao túng tâm trí trái với ý muốn của người khác. Nếu nói theo quan điểm cá nhân, ta cho rằng người Trái Đất tốt hơn không nên quá bận tâm đến nền văn minh ma pháp. Vì nó mang lại ảnh hưởng xấu, nên ta sẽ không nói gì về ma pháp cả.\"\n\nSau khi gián tiếp tuyên bố mình là người ngoài hành tinh, ông Hatobato rào trước với Hiyori, rồi quay sang nở với tôi nụ cười dịu dàng như một ông lão hiền hậu.\n\n\"Ta xin nhắc lại, ta chỉ muốn cùng cậu Oori bàn chuyện búp bê với tư cách hai người thợ thủ công... Còn những chuyện khác, ta không muốn bàn.\"\n\n\"Nghe ông ấy nói rồi đấy, Hiyori. Tạm thời đừng vặn vẹo mấy chuyện kém duyên đó nữa nhé.\"\n\nBản thân tôi cũng có hứng thú với tất cả lai lịch, kiến thức và bí ẩn của ông Hatobato."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "ハトバト氏が本当に無名叙事詩に語られる魔法文明人だとしたら、聞きたい事も知りたい事も星の数ほどある。\n\nしかしそれを全て棚上げしてでも、ハトバト氏が製作したという人形の方にもっと興味があった。\n\n俺が作ったキュアノスを「原始的」と評するハトバト氏が作る人形とは如何なるものか？\n\nこれほど卓越した熟練工の手をしているなら、期待外れに終わる事はあるまい。\n\n屋敷の長い廊下を渡り通された奥の部屋は、どうやら工房らしかった。",
+      "vi_text": "Nếu ông Hatobato thật sự là người thuộc nền văn minh ma pháp được kể trong Sử thi Vô danh, thì những điều tôi muốn hỏi và muốn biết nhiều như sao trên trời.\n\nThế nhưng, ngay cả khi phải gác tất cả những chuyện đó sang một bên, tôi vẫn hứng thú hơn với con búp bê mà ông Hatobato nói đã chế tác.\n\nCon búp bê của ông Hatobato, người từng đánh giá cây Kyanos tôi làm ra là \"thô sơ\", sẽ như thế nào đây?\n\nSở hữu đôi bàn tay của một người thợ lành nghề kiệt xuất đến vậy, chắc chắn thành phẩm sẽ không gây thất vọng.\n\nĐi qua hành lang dài trong dinh thự, căn phòng sâu bên trong nơi chúng tôi được dẫn tới có vẻ là xưởng chế tác."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "「うわっ……！」\n\n「おおっ……！」\n\nヒヨリはドン引きした声を上げたが、俺はテンションが上がった。\n\n中央の作業机には作りかけの人形と工具が置いてあり、天井から人形の腕や足、カツラ、目玉などがぶら下がっている。\n\n頭蓋骨を模した模型に粘土細工の脳みそがはめ込まれていたり、人体解剖図と球体関節人形設計図が壁に貼られていたり、かなり高度な事をやろうとしているのが見て取れる。\n\n「ハトバト氏はアレか。人間を原型にしたヒューマノイドを作ろうとしてる感じか。でも有機構造を無機構造に置き換えるのって難しくね？　茨の道行ってんねぇ！」",
+      "vi_text": "\"Á...!\"\n\n\"Ồ...!\"\n\nHiyori thốt lên một tiếng đầy ghê sợ, còn tôi lại rất phấn khích.\n\nTrên chiếc bàn làm việc ở giữa phòng đặt một con búp bê làm dở cùng dụng cụ, còn từ trần nhà treo lủng lẳng đủ thứ cánh tay, chân, tóc giả và nhãn cầu của búp bê.\n\nTừ mô hình hộp sọ có gắn bộ não nặn bằng đất sét cho đến bản vẽ giải phẫu cơ thể người và bản thiết kế búp bê khớp cầu dán trên tường, có thể thấy rõ ông ấy đang làm một thứ ở trình độ rất cao.\n\n\"Hóa ra ông Hatobato đang làm thứ đó à. Kiểu như muốn chế tạo một Humanoid dựa trên nguyên mẫu con người nhỉ? Nhưng thay thế cấu trúc hữu cơ bằng cấu trúc vô cơ rất khó đúng không? Ông đang đi con đường đầy chông gai đấy!\""
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "「……吾輩、感激である。何の説明もなく工房を見ただけでそれを理解できる職人には二度と出会えまい」\n\nハトバト氏は目に涙を浮かべ、本気で感動しているようだった。\n\n泣くほどか？　ちょっと良く分からない。\n\n熱を込めて人形の説明をし始めるハトバト氏は皺くちゃの白髪お爺ちゃんなのに少年のように目をキラキラさせていた。\n\n俺も混じり気の無い情熱にアテられてついつい我を忘れ話に夢中になりそうになるが、そのたびに警戒を忘れないヒヨリの手によってハトバト氏との距離を引き剥がされた。",
+      "vi_text": "\"...Ta thật sự xúc động. E rằng ta sẽ không bao giờ gặp lại người thợ thứ hai có thể hiểu được điều đó chỉ bằng việc nhìn qua xưởng mà không cần lời giải thích nào.\"\n\nÔng Hatobato rưng rưng nước mắt, trông có vẻ xúc động thật lòng.\n\nĐến mức phải khóc à? Tôi hơi khó hiểu.\n\nBắt đầu say sưa giải thích về con búp bê, ông Hatobato tuy là một ông lão tóc bạc mặt đầy nếp nhăn nhưng đôi mắt lại sáng lấp lánh như một cậu bé.\n\nTôi cũng bị cuốn theo niềm đam mê thuần khiết ấy đến mức suýt quên hết mọi thứ mà say sưa trò chuyện, nhưng mỗi lần như thế lại bị Hiyori, người không hề lơi lỏng cảnh giác, kéo tách ra xa khỏi ông Hatobato."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "ヒヨリは心配性だな。でもそれで助かってる面もデカいから文句は言えない。\n\nいざとなったらヒヨリが俺の身を完璧に守ってくれると分かっているからこそ、俺は無名叙事詩でド悪党として語られるハトバト氏と気楽に技術談義ができるのだ。\n\n「なんだこれ、引っ張り強度エグッ！　この駆動部なら超越者並のパワー出せそうだな」\n\n「吾輩と同程度の力は最低でも担保しなければ話にならぬゆえ。ただ関節部の損耗が激しくなるのが悩みどころである」\n\n「この設計ベースにするなら粘性流体嚙ませたら？　ここんとこに溝を作って、あと隙間空けて液体が常に充填される状態にしてさあ」",
+      "vi_text": "Hiyori đúng là hay lo xa. Nhưng cũng nhờ vậy mà tôi được đỡ đần rất nhiều, nên không thể phàn nàn được.\n\nChính vì biết khi có chuyện xảy ra, Hiyori sẽ bảo vệ tôi chu toàn, tôi mới có thể thoải mái bàn luận kỹ thuật với ông Hatobato, người được kể lại như một đại ác nhân trong Sử thi Vô danh.\n\n\"Gì đây, độ bền kéo khủng khiếp quá! Với bộ truyền động này chắc tạo ra được sức mạnh ngang ngửa người siêu việt đấy.\"\n\n\"Vì tối thiểu phải bảo đảm sức mạnh ngang tầm với ta thì mới đáng để bàn. Chỉ có điều phần khớp nối bị mài mòn quá nhanh là điểm khiến ta trăn trở.\"\n\n\"Nếu dựa trên nền tảng thiết kế này thì ông thử chèn thêm chất lỏng nhớt vào xem? Tạo rãnh ở chỗ này, rồi chừa khe hở để chất lỏng luôn được lấp đầy bên trong.\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "「ふむ。なるほど、良い案である。固形の保護材に拘るあまり近視眼的になっていたようである」\n\n「まあその辺はね、発想がね。で、気になってたんだけどこれ自律行動前提の人形だろ。動力は？」\n\n俺は作りかけの人形の胸部の空洞を指さすと、ハトバト氏は難しい顔をした。\n\n「ディーゼルエンジンは試したのであるが、出力が足りぬ。他に良い案は無かろうか？」\n\n「普通に魔法動力組み込めば良いんじゃないか？　俺達は作れんけど、ハトバト氏は絶対作れるだろ」",
+      "vi_text": "\"Ừm. Ra vậy, đúng là ý kiến hay. Có vẻ vì quá câu nệ vật liệu bảo vệ dạng rắn nên ta đã trở nên thiển cận.\"\n\n\"À, mấy chỗ đó cốt ở ý tưởng thôi. Mà tôi đang thắc mắc, đây là con búp bê thiết kế theo hướng tự hành động đúng không? Vậy nguồn động lực đâu?\"\n\nKhi tôi chỉ vào khoảng rỗng ở phần ngực con búp bê đang làm dở, ông Hatobato liền lộ vẻ đăm chiêu.\n\n\"Ta đã thử động cơ diesel, nhưng công suất không đủ. Cậu có ý tưởng nào hay hơn không?\"\n\n\"Lắp động lực ma pháp vào bình thường là được mà? Bọn tôi không làm được, nhưng ông Hatobato chắc chắn làm được đúng không?\""
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "「うむ。基礎的な××××反応炉ならばこの工房でもさしたる労なく自作できるが。吾輩は魔法に頼らぬ人形を作り上げたいのである」\n\n「あー」\n\n言っている事はだいたい分かるが、またよく分からん単語が出てきて首を傾げてしまう。\n\nハトバト氏の翻訳魔法は大したもので、全然別の言語で話しているのに、99%は問題なく会話ができる。\n\n問題は残り１％だ。",
+      "vi_text": "\"Ừm. Nếu là lò phản ứng ×××× cơ bản thì tại xưởng này ta cũng có thể tự chế tạo mà không tốn nhiều công sức. Nhưng ta muốn hoàn thiện một con búp bê không dựa vào ma pháp.\"\n\n\"À...\"\n\nĐại khái tôi hiểu những gì ông ấy nói, nhưng lại xuất hiện một từ không hiểu nghĩa khiến tôi phải nghiêng đầu thắc mắc.\n\nMa pháp phiên dịch của ông Hatobato quả thực rất lợi hại, dù hai bên nói hai ngôn ngữ hoàn toàn khác nhau nhưng 99% cuộc trò chuyện vẫn diễn ra trôi chảy.\n\nVấn đề nằm ở 1% còn lại."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "電気絡みの専門用語を使うと、ハトバト氏に通じない事がある。\n\n逆にハトバト氏が魔法絡みの専門用語を使うと、俺に通じない事がある。\n\nお互いの文明に存在しない単語は翻訳の対象外らしい。ない単語は翻訳できないというのは当然なのだが、不便さも感じてしまう。\n\nハトバト氏、たぶん魔法語で喋ってるんだよな。翻訳を貫通してそのまま聞こえてくる単語がそういう響きだし。魔法語話者との壁は厚い。\n\n……ああそうだ、魔法語ネイティブなら一個聞いておきたい事がある。せっかくの楽しい人形談義の腰を折ってしまうようで申し訳ないが。",
+      "vi_text": "Khi tôi dùng thuật ngữ chuyên ngành liên quan đến điện, có lúc ông Hatobato không hiểu.\n\nNgược lại, khi ông Hatobato dùng thuật ngữ chuyên ngành liên quan đến ma pháp, có lúc tôi không hiểu.\n\nCó vẻ những từ ngữ không tồn tại trong nền văn minh của nhau sẽ nằm ngoài phạm vi phiên dịch. Từ không tồn tại thì không thể dịch là điều hiển nhiên, nhưng tôi vẫn cảm thấy khá bất tiện.\n\nChắc ông Hatobato đang nói bằng ma pháp ngữ. Những từ xuyên qua lớp phiên dịch rồi lọt thẳng vào tai tôi mang đúng âm hưởng ấy. Rào cản với người nói ma pháp ngữ quả thực rất dày.\n\n...À phải rồi, nếu là người bản xứ nói ma pháp ngữ thì tôi có một chuyện muốn hỏi. Hơi áy náy vì làm gián đoạn cuộc trò chuyện thú vị về búp bê này."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "「ハトバト氏ってさあ、ユラウト・クナスの意味とか分かんの？　魔法語の人名っぽいんだけど」\n\nユラウト・クナスは入間がオクタメテオライトを壊しやがった時に叫んでいた言葉だ。\n\n「ナンチャラの魔女」という意味のようだが、せっかくだし正式な全体翻訳を知っておきたい。地味にずっと気になってたんだよな。\n\n俺が聞くと、ハトバト氏は渋面を作った。\n\n「……大利氏が誰からその名を聞いたのか想像がつくのである。来歴を知らぬまま使っているならば、その呼び名は差し控えた方が良かろう。瓦礫のュラウト・魔女クナスは悪質な蔑称である」",
+      "vi_text": "\"Ông Hatobato này, ông có biết nghĩa của Yurauto Kunasu không? Nghe giống tên người trong ma pháp ngữ thì phải.\"\n\nYurauto Kunasu là câu mà tên Iruma đã hét lên lúc hắn phá nát Oktameteorite.\n\nHình như nó có nghĩa là \"Phù Thủy gì đó\", nhưng nhân tiện dịp này tôi muốn biết bản dịch đầy đủ chính thức. Tôi đã âm thầm thắc mắc chuyện đó suốt từ lâu.\n\nNghe tôi hỏi, ông Hatobato liền chau mày đầy khó chịu.\n\n\"...Ta có thể đoán ra cậu Oori đã nghe cái tên đó từ ai. Nếu cậu dùng mà không biết lai lịch của nó, tốt hơn hết nên tránh cách gọi ấy. Phù Thủy Đống Đổ Nát (Yurauto Kunasu) là một cách gọi miệt thị đầy ác ý.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "ええっ！？\n\nそ、そーなの？　悪口だった？\n\n魔法語を知らないばかりに相当な失礼をしていたらしい。\n\n「じゃあなんて呼べばいいんだ」\n\n「聖域。聖域のリャアクシン・魔女クナスが当たり障り無かろう」",
+      "vi_text": "Hả!?\n\nTh-Thế sao? Hóa ra đó là lời xúc phạm à?\n\nChỉ vì không biết ma pháp ngữ mà xem ra tôi đã vô tình thất lễ không nhẹ.\n\n\"Vậy phải gọi thế nào mới đúng?\"\n\n\"Thánh địa. Phù Thủy Thánh Địa (Ryaakushin Kunasu) chắc sẽ ổn thỏa.\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "「聖域か。なんかそこはかとなく話が見えるな……？」\n\n聖域の魔女が正式名称で、瓦礫の魔女が蔑称。\n\n聖域が瓦礫に変わった？　性悪入間の発言だというのも込みで考えると、だいぶエグい煽り言葉だったっぽい。\n\nやべやべ。ヒヨリも言ってたけど、やっぱ入間の言葉になんて耳を貸すもんじゃないな。\n\n「御仁の話はさておいて。動力の話に戻るのである。バッテリー式も良いのではないかと考えているのであるが、デンキ関係の書物はなかなか手に入らんのである。大利氏の意見を伺いたいのである」",
+      "vi_text": "\"Thánh địa à. Cảm giác như tôi bắt đầu lờ mờ hiểu ra câu chuyện rồi...?\"\n\nPhù Thủy Thánh Địa là tên gọi chính thức, còn Phù Thủy Đống Đổ Nát là tên gọi miệt thị.\n\nThánh địa biến thành đống đổ nát à? Xét thêm việc đó là lời thốt ra từ tên Iruma xấu tính kia, xem ra đó là một câu khích bác cực kỳ cay nghiệt.\n\nChết dở, chết dở. Hiyori cũng từng nói rồi, quả nhiên không nên nghe lời của tên Iruma chút nào.\n\n\"Tạm gác chuyện về vị ấy sang một bên. Chúng ta quay lại chuyện động lực. Ta đang nghĩ dùng pin có khi cũng là một giải pháp hay, nhưng sách vở liên quan đến điện lại rất khó tìm. Ta muốn lắng nghe ý kiến của cậu Oori.\""
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "「エンジンとかバッテリーまでいくと俺の専門外になってくるんだよなぁ。ハトバト氏が最終的にどんな人形を作りたいか次第？　荒くていいから完成形をまず仮置きして、足りない部分を埋めてく形で考えた方が良いと思うんだよな」\n\n「ふむ？」\n\n「要は理想というか、目標設定というか」\n\nハトバト氏に完成形のイメージが無くてもいい。作っていく内にイメージができる事もあるし、仕事として職人をやっているなら顧客の要件変更で完成形がコロコロ変わる事だってある。\n\nただ、アドバイスする側としてどこを目指して人形作りをしているのか聞かせて貰えるとやりやすい。",
+      "vi_text": "\"Chạm đến động cơ hay pin thì lại nằm ngoài chuyên môn của tôi rồi. Còn tùy xem cuối cùng ông Hatobato muốn tạo ra con búp bê như thế nào nữa? Tôi nghĩ trước hết nên phác tạm một hình mẫu hoàn chỉnh dù còn sơ sài cũng được, rồi suy nghĩ theo hướng lấp dần những phần còn thiếu thì tốt hơn.\"\n\n\"Ừm?\"\n\n\"Nói tóm lại là lý tưởng, hay cách đặt mục tiêu ấy.\"\n\nÔng Hatobato chưa có sẵn hình dung về bản hoàn chỉnh cũng không sao. Có những lúc trong quá trình chế tác ý tưởng mới dần rõ nét, mà nếu làm thợ thủ công như một nghề thì cũng có lúc bản hoàn chỉnh thay đổi liên tục do khách hàng điều chỉnh yêu cầu.\n\nChỉ là đứng ở phía người góp ý, nếu được nghe xem ông ấy đang hướng tới đâu khi chế tạo búp bê thì tôi sẽ dễ đưa ra lời khuyên hơn."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 263,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263
+      ],
+      "jp_text": "根本的な問いに、ハトバト氏は少し考え込んだ。\n\n金属の鎖が擦れる音がしてそちらを見ると、ヒヨリがイライラと懐中時計の鎖を指先で弄って鳴らしている。窓の外を見ると、もう暗くなってきていた。\n\nＯＫボス。すんません、今日はもうおしまいにするんで。\n\nハトバト氏の大目標を聞いたらいったん宿に行こう。腹減ったから韓国屋台食べ歩きとかもしたい。\n\n「ハトバト氏、目標はそんな考えなくて良いんじゃないすかね。考えるというより、どう思ってるかに近いモノだし」",
+      "vi_text": "Trước câu hỏi mang tính căn bản ấy, ông Hatobato trầm ngâm suy nghĩ một lát.\n\nNghe tiếng dây xích kim loại cọ vào nhau, tôi quay sang thì thấy Hiyori đang bực bội vê sợi dây của chiếc đồng hồ bỏ túi bằng đầu ngón tay cho phát ra tiếng kêu. Nhìn ra ngoài cửa sổ, trời đã bắt đầu tối.\n\nOK sếp. Xin lỗi em, hôm nay kết thúc ở đây.\n\nNghe xong mục tiêu lớn của ông Hatobato thì tạm thời về nhà nghỉ đã. Đói bụng rồi nên tôi cũng muốn đi dạo ăn vặt ở mấy quầy hàng rong Hàn Quốc nữa.\n\n\"Ông Hatobato, mục tiêu chắc không cần phải nghĩ kỹ đến thế đâu. Thay vì suy tính, nó gần với điều ông đang nghĩ trong lòng hơn.\""
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 265,
+      "vi_end_line": 273,
+      "vi_paragraph_start_lines": [
+        265,
+        267,
+        269,
+        271,
+        273
+      ],
+      "jp_text": "俺が考えすぎているっぽいハトバト氏に水を向けると、老紳士は目を瞬かせ、ゆっくりと思う所を述べ始めた。\n\n「魔法以前。地球には『ヒューマノイド』があったと聞いておる」\n\n「ああ、ヒューマノイドが目標？」\n\n電気無し魔法無しでヒューマノイドを作るのは無理難題の部類だ。しかし達成しがいのある目標だ。\n\n俺は納得して頷いたのだが、ハトバト氏は首を横に振った。",
+      "vi_text": "Khi tôi gợi chuyện với ông Hatobato trông có vẻ đang nghĩ ngợi quá nhiều, quý ông lớn tuổi khẽ chớp mắt, rồi chậm rãi bắt đầu bày tỏ suy nghĩ của mình.\n\n\"Trước thời đại ma pháp. Ta nghe nói trên Trái Đất từng có 'Humanoid'.\"\n\n\"À, mục tiêu của ông là Humanoid à?\"\n\nChế tạo Humanoid mà không có điện lẫn ma pháp thuộc hàng nhiệm vụ bất khả thi. Nhưng đó lại là một mục tiêu rất đáng để chinh phục.\n\nTôi gật đầu tỏ vẻ đã hiểu, nhưng ông Hatobato lại lắc đầu."
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 275,
+      "vi_end_line": 283,
+      "vi_paragraph_start_lines": [
+        275,
+        277,
+        279,
+        281,
+        283
+      ],
+      "jp_text": "「少し違うのである。\n\n地球人はヒューマノイドを洗練するべきであった。\n\nより高い機能を与え、高い知性を与え、新たな種族と呼べるまで磨き上げるべきであった。\n\n魔法によりデンキを失わなければ、今頃そうなっていたであろう」\n\nハトバト氏は本棚に並ぶ古ぼけたロボット工学の本の背表紙を指でなぞりながら、物憂げに言った。",
+      "vi_text": "\"Hơi khác một chút.\n\nNgười Trái Đất đáng lẽ phải tiếp tục hoàn thiện Humanoid.\n\nĐáng lẽ họ phải trao cho chúng công năng cao hơn, trí tuệ cao hơn, và mài giũa cho đến khi có thể gọi là một chủng tộc mới.\n\nNếu không vì ma pháp mà đánh mất điện năng, có lẽ lúc này đã thành như vậy rồi.\"\n\nÔng Hatobato vừa đưa ngón tay lướt dọc gáy những cuốn sách kỹ thuật robot cũ kỹ xếp trên kệ, vừa nói bằng giọng đượm buồn."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 285,
+      "vi_end_line": 293,
+      "vi_paragraph_start_lines": [
+        285,
+        287,
+        289,
+        291,
+        293
+      ],
+      "jp_text": "確かに。ＡＩだの猫型給仕ロボだのが話題になっていた2024年から90年近く順調に発展していたら、今頃人間と見分けがつかないヒューマノイドができていただろう。\n\n「地球人はヒューマノイド族の創造主となったであろう」\n\n「だろうな」\n\n「ヒューマノイド族は創造主に反乱を起こし、駆逐し、この星の新たな主となったであろう」\n\n「おあ……？」",
+      "vi_text": "Đúng là vậy. Nếu từ năm 2024, thời điểm AI hay robot phục vụ hình mèo từng gây xôn xao, công nghệ tiếp tục phát triển thuận lợi suốt gần 90 năm, thì đến giờ chắc đã tạo ra được những Humanoid không thể phân biệt với con người.\n\n\"Người Trái Đất có lẽ đã trở thành đấng sáng tạo của chủng tộc Humanoid.\"\n\n\"Chắc là vậy.\"\n\n\"Chủng tộc Humanoid rồi sẽ nổi dậy phản loạn chống lại đấng sáng tạo, tiêu diệt họ và trở thành chủ nhân mới của hành tinh này.\"\n\n\"Ơ...?\""
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 295,
+      "vi_end_line": 303,
+      "vi_paragraph_start_lines": [
+        295,
+        297,
+        299,
+        301,
+        303
+      ],
+      "jp_text": "急に話の雲行きが怪しくなり、首を傾げる。\n\nハトバト氏は当たり前の事実を喋るように、淡々と続けた。\n\n「神が人間を創造し、人間は神に反逆し世を支配する。\n\n人間はゴーレムを創造し、ゴーレムは人間に反逆し世を支配する。\n\nゴーレムは神を創造し、神はゴーレムに反逆し世を支配する。",
+      "vi_text": "Câu chuyện bỗng dưng rẽ sang hướng bất ổn khiến tôi nghiêng đầu khó hiểu.\n\nÔng Hatobato vẫn tiếp tục nói đều đều như đang thuật lại một sự thật hiển nhiên.\n\n\"Thần linh sáng tạo ra con người, con người phản nghịch thần linh rồi thống trị thế giới.\n\nCon người sáng tạo ra Golem, Golem phản nghịch con người rồi thống trị thế giới.\n\nGolem sáng tạo ra thần linh, thần linh phản nghịch Golem rồi thống trị thế giới."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 305,
+      "vi_end_line": 313,
+      "vi_paragraph_start_lines": [
+        305,
+        307,
+        309,
+        311,
+        313
+      ],
+      "jp_text": "かくの如く、無限の昔から創造の連環は続き、無限の彼方に続いていくのである」\n\n「ん……？」\n\nなんか……何？\n\n一瞬前まで分かりやすい人形の話だったはずなのに。\n\n今、創世神話か宇宙論みたいな話聞かされてます？",
+      "vi_text": "Như vậy đấy, vòng tuần hoàn sáng tạo đã tiếp diễn từ quá khứ vô tận, và sẽ còn tiếp nối tới tận tương lai vô tận.\"\n\n\"Hửm...?\"\n\nGì... gì thế này?\n\nChỉ một khoảnh khắc trước đó vẫn còn là câu chuyện dễ hiểu về búp bê cơ mà.\n\nBây giờ tôi đang phải nghe thứ gì đó giống thần thoại sáng thế hay vũ trụ luận à?"
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 315,
+      "vi_end_line": 325,
+      "vi_paragraph_start_lines": [
+        315,
+        317,
+        319,
+        321,
+        323,
+        325
+      ],
+      "jp_text": "「信じられぬ事であるが、この星では魔法の関与が無いまま創造の連環が繋がっていたようである。あるいは、連環の途中で魔法を脱却したか。\n\n魔法を持たぬ人間が、魔法を持たぬゴーレムを創造する。\n\nこれほど偉大な創造があろうか？\n\n吾輩はかつてないほど偉大になるであろう、世を冠絶するゴーレム……ヒューマノイドの誕生を見たくてたまらぬ。ヒューマノイドが創造主たる人類を駆逐し、世を支配するのを見たいのである」\n\nなにやらぶっ飛んだヤバい事を言い出したハトバト氏は、ヒヨリにキュアノスをこめかみに突きつけられながら、礼儀正しく、真摯に俺に頭を下げた。\n\n「大利氏。魔法を使わぬゴーレム人形を、つまりは次世代の支配種族たるヒューマノイドを創造するため、魔法に頼らぬ技術を持つ貴兄の力を借りたい」",
+      "vi_text": "\"Thật khó tin, nhưng trên hành tinh này, vòng tuần hoàn sáng tạo dường như đã tiếp nối mà không có sự can dự của ma pháp. Hoặc cũng có thể họ đã thoát ly khỏi ma pháp giữa vòng tuần hoàn.\n\nCon người không sở hữu ma pháp sáng tạo ra Golem không sở hữu ma pháp.\n\nLiệu còn có sự sáng tạo nào vĩ đại hơn thế nữa không?\n\nTa khao khát được chứng kiến sự ra đời của một Golem vĩ đại chưa từng có, vượt xa mọi tồn tại trên đời... một Humanoid. Ta muốn tận mắt thấy Humanoid tiêu diệt nhân loại, đấng sáng tạo của chúng, để thống trị thế giới này.\"\n\nVừa nói ra một điều điên rồ và nguy hiểm đến thế, ông Hatobato vẫn lễ phép, chân thành cúi đầu trước tôi trong lúc bị Hiyori chĩa thẳng Kyanos vào thái dương.\n\n\"Cậu Oori. Để tạo ra búp bê Golem không dùng ma pháp, hay chính là chủng tộc Humanoid thống trị thế hệ tiếp theo, ta muốn mượn sức của cậu, người nắm giữ kỹ thuật không phụ thuộc vào ma pháp.\""
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "chapter": 130,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất của Oori Kenshi (tự sự tỉnh táo pha hài hước đời thường, tiết chế cảm xúc) xen kẽ lời giải thích kỹ thuật mạch lạc, hội thoại căng thẳng cảnh giác của Hiyori, giọng tao nhã hơi cổ điển của Hatobato và màn độc thoại vũ trụ luận lạnh lùng cuối chương.",
+    "entity_pronouns": [
+      "Hatobato <-> Oori Kenshi: Hatobato xưng 'ta' (吾輩), gọi Oori là 'cậu' / 'cậu Oori' (貴兄 / 大利氏), gọi cả hai là 'hai người' (貴兄ら); Oori xưng 'tôi', gọi 'ông' / 'ông Hatobato' (ハトバト氏), dẫn chuyện gọi 'ông Hatobato' / 'ông ấy' / 'quý ông lớn tuổi'.",
+      "Oori Kenshi <-> Hiyori: đối thoại trực tiếp xưng 'anh' - 'em' (hoặc gọi tên 'Hiyori'), trong dẫn chuyện ngôi thứ nhất Oori gọi 'Hiyori' / 'em ấy' / 'Lam Phù Thủy' (không dùng 'cô ấy' hay 'cô ta'); Hiyori nói với Hatobato xưng 'tôi' / 'chúng tôi', gọi 'ông'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Giữ giọng tao nhã, hơi cổ điển cho Hatobato (吾輩, 〜である, 貴兄, 御仁) và chuyển tông mượt sang màn luận thuyết vòng tuần hoàn sáng tạo cuối chương mà không trượt sang văn cổ trang/kiếm hiệp (02-anti-ai-style.md Trụ cột 3, 5).",
+        "sample_lines": [
+          28,
+          76,
+          414
+        ],
+        "guardrail": "Dùng văn phong lịch thiệp chuẩn mực ('ta', 'cậu', 'vị ấy', 'phản nghịch'), tránh từ kiếm hiệp/cổ trang ('các hạ', 'tại hạ', 'hà tất', 'quán tuyệt thiên hạ')."
+      },
+      {
+        "focus": "Xử lý chính xác ma pháp ngữ, ký hiệu không dịch được, ruby ghép liền và thoại nhiều đoạn: 瓦礫のュラウト・魔女クナス, 聖域のリャアクシン・魔女クナス, ××××反応炉, ゴーレム人形, 『ヒューマノイド』.",
+        "sample_lines": [
+          80,
+          282,
+          314,
+          326,
+          376
+        ],
+        "guardrail": "Đặt ma pháp ngữ trong ngoặc đơn sau nghĩa Việt, giữ nguyên '××××' không bọc ngoặc giải thích, đổi 『』 trong thoại thành 'Humanoid', và giữ đủ 4 lượt thoại nhiều đoạn khớp 1:1 dấu ngoặc kép."
+      },
+      {
+        "focus": "Kiểm soát tầng từ vựng và đuôi đệm cảm thán trong tự sự ngôi thứ nhất của Oori (だし, 怪しい, まずい, チグハグ, 陰の者, テンション, 警戒心MAX, ドン引き — expression-guide.md Mục 2.1, 2.2, 2.3).",
+        "sample_lines": [
+          12,
+          32,
+          90,
+          224
+        ],
+        "guardrail": "Tránh lóng mạng/bỗ bã ('toang', 'lệch pha', 'khả nghi', 'hẳn lên') và tránh đuôi đệm thừa từ tiểu từ JP ('chứ bộ', '...đấy', '...mất'); Việt hóa từ ngoại lai không cốt lõi nhưng giữ thuật ngữ cốt lõi 'Humanoid', 'Golem'."
+      },
+      {
+        "focus": "Bảo toàn quan hệ logic, chủ thể quy chiếu và trật tự thông tin trong câu miêu tả kỹ thuật chế tác, quy tắc phiên dịch và phép ví von (expression-guide.md Mục 1.2, 3.1, 3.4).",
+        "sample_lines": [
+          106,
+          250,
+          290
+        ],
+        "guardrail": "Làm rõ chủ thể ở câu đa đối tượng và chuyển thoát ví von/cụm kỹ thuật sang tiếng Việt tự nhiên mà không lược sót sắc thái hay thêm ý ngoài gốc."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 110,
+      "jp_sentence": "立ち止まり、魔力を滾らせ足元に霜柱を立たせるヒヨリを俺は慌てて後ろから抑え込む。ゴリラの背中に鼠がしがみついて止めようとするようなものだが、躊躇させる効果はあった。",
+      "locked_vietnamese": "Khi Hiyori dừng bước, ma lực cuộn trào khiến từng cột băng giá mọc lên dưới chân, tôi vội vàng ôm ghì lấy em ấy từ phía sau. Làm vậy không khác gì một con chuột bám lên lưng khỉ đột để ngăn nó lại, nhưng cũng có tác dụng khiến em ấy chần chừ.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách cụm định ngữ dài trước tân ngữ 'Hiyori' theo đúng chiều nhân-quả tránh nặng đầu, giữ rõ chủ thể và phép so sánh tự nhiên."
+    },
+    {
+      "jp_start_line": 252,
+      "jp_sentence": "いざとなったらヒヨリが俺の身を完璧に守ってくれると分かっているからこそ、俺は無名叙事詩でド悪党として語られるハトバト氏と気楽に技術談義ができるのだ。",
+      "locked_vietnamese": "Chính vì biết khi có chuyện xảy ra, Hiyori sẽ bảo vệ tôi chu toàn, tôi mới có thể thoải mái bàn luận kỹ thuật với ông Hatobato, người được kể lại như một đại ác nhân trong Sử thi Vô danh.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tránh lối dịch 'một cách + tính từ', tách gọn cụm định ngữ dài ra sau tên riêng để giữ mạch nhân-quả rõ ràng và đọc xuôi tự nhiên."
+    },
+    {
+      "jp_start_line": 314,
+      "jp_sentence": "「……大利氏が誰からその名を聞いたのか想像がつくのである。来歴を知らぬまま使っているならば、その呼び名は差し控えた方が良かろう。瓦礫のュラウト・魔女クナスは悪質な蔑称である」",
+      "locked_vietnamese": "\"...Ta có thể đoán ra cậu Oori đã nghe cái tên đó từ ai. Nếu cậu dùng mà không biết lai lịch của nó, tốt hơn hết nên tránh cách gọi ấy. Phù Thủy Đống Đổ Nát (Yurauto Kunasu) là một cách gọi miệt thị đầy ác ý.\"",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Giữ giọng lịch thiệp hơi cổ điển của Hatobato không lẫn cổ trang và khớp đúng chuẩn trình bày ma pháp ngữ, danh hiệu trong glossary."
+    },
+    {
+      "jp_start_line": 454,
+      "jp_sentence": "「大利氏。魔法を使わぬゴーレム人形を、つまりは次世代の支配種族たるヒューマノイドを創造するため、魔法に頼らぬ技術を持つ貴兄の力を借りたい」",
+      "locked_vietnamese": "\"Cậu Oori. Để tạo ra búp bê Golem không dùng ma pháp, hay chính là chủng tộc Humanoid thống trị thế hệ tiếp theo, ta muốn mượn sức của cậu, người nắm giữ kỹ thuật không phụ thuộc vào ma pháp.\"",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Giữ chính xác chủ thể sở hữu kỹ thuật, xử lý gọn cụm đồng vị 'Humanoid' tránh chồng phẩy và chuyển trọn hai tầng nghĩa 'ゴーレム人形'."
+    }
+  ]
+}

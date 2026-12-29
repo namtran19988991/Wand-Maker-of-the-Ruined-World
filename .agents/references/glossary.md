@@ -157,6 +157,8 @@
 | 超越者証明証 | **Thẻ chứng nhận người siêu việt** | Chứng nhận hệ thống | Thẻ chứng nhận định danh chính thức dành cho Người siêu việt, được xuất trình cùng các ma cụ chỉ định khi làm thủ tục xuất nhập cảnh. |
 | 透視魔法 | **Ma pháp thấu thị** | Ma pháp | Ma pháp nhìn xuyên thấu bên trong vật thể hoặc cơ thể, dùng trong chẩn đoán y tế và thay thế kiểm tra tia X tại cổng an ninh hải quan (ghi bù tiền lệ Ch 43, 88, 128). |
 | 翻訳魔法 | **Ma pháp phiên dịch** | Ma pháp | Loại ma pháp chưa từng được nhân loại phát hiện, cho phép người nghe hiểu trọn vẹn ý nghĩa dù đối phương nói thứ ngôn ngữ hoàn toàn xa lạ. |
+| 創造の連環 | **Vòng tuần hoàn sáng tạo** | Vũ trụ luận | Quy luật sáng tạo và lật đổ lặp lại vô tận (Thần linh -> Con người -> Golem -> Thần linh) được ông Hatobato tiết lộ (Ch 130). |
+| 魔法文明 | **Nền văn minh ma pháp** | Khái niệm thế giới | Nền văn minh ma pháp tiên tiến thời cổ đại/ngoài Trái Đất để lại nhiều di vật và ma pháp ngữ (xuất hiện từ Ch 124, 125, 130). |
 
 ---
 
@@ -227,6 +229,7 @@
 | このゼゥ一瞬のビァ先をウォ識れ×××クナック | **Hãy nhìn thấu (××× Kunak) phía trước (Wo) khoảnh khắc (Bia) này (Zeu)** | Câu niệm chú | Ma pháp tiên tri ngắn hạn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng khi khống chế Makin (Chương 122). |
 | ××××賢いヲウゼ賢者はヲウ×いないィ | **(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze)** | Câu niệm chú | Ma pháp gây choáng diện rộng Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên các con của Makin (Chương 122). |
 | 真夜中をヴブラグ・抱きしめてスースゥーラ | **Hãy ôm lấy (Su-su-ra) màn đêm (Vuburagu)** | Câu niệm chú | Ma pháp bóng tối làm tối sầm tầm nhìn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên Makin (Chương 122). |
+| 聖域のリャアクシン・魔女クナス | **Phù Thủy Thánh Địa (Ryaakushin Kunasu)** | Danh hiệu / Ma pháp ngữ | Tên gọi chính thức bằng ma pháp ngữ của nhân vật bị Iruma gọi miệt thị là Phù Thủy Đống Đổ Nát (Yurauto Kunasu); được ông Hatobato tiết lộ tại Chương 130. |
 
 ---
 
@@ -376,6 +379,8 @@
 | 羽化 | **lột xác** | Đặc tính sinh học | Quá trình kỳ giông lửa trưởng thành và chuyển hóa sang hình dạng con người. |
 | 海洋ウーズ | **Ooze đại dương** | Ma vật (Slime biển) | Loài Slime sống ngoài biển ăn rác thải vô sinh nhưng để lại lớp da mềm nhũn khó tiêu gây ô nhiễm bờ biển và tắc chân vịt tàu; da chứa lượng nhỏ thành phần hồi phục ma lực. |
 | 火好虫 | **Hỏa Hảo Trùng** | Ký sinh trùng | Loài ký sinh trùng gốc Trung Quốc, ký sinh trong kẽ vảy và kẽ răng ma vật hệ lửa để hút nhiệt sinh trưởng; dùng làm dược liệu chữa bỏng và hạ sốt. |
+| ヒューマノイド | **Humanoid** | Chủng tộc / Tạo tác | Người máy hình người không dùng ma pháp mà ông Hatobato coi là chủng tộc thống trị thế hệ tiếp theo kế thừa loài người trong vòng tuần hoàn sáng tạo (Ch 130). |
+| ゴーレム | **Golem** | Chủng tộc / Tạo tác | Hình nhân chiến đấu hoặc tạo tác nhân tạo; trong vũ trụ luận của Hatobato là một mắt xích của vòng tuần hoàn sáng tạo (xuất hiện từ Ch 48, 91, 97, 130). |
 
 ---
 
@@ -514,6 +519,7 @@
 | フィジー島 / フィジー諸島 | **Đảo Fiji / Quần đảo Fiji** | Địa danh | Nước lớn ở châu Đại Dương có 300.000 dân, đồng thời là khu quần cư cộng sinh với hơn 8.000 cá thể Aikalevu; điểm hội quân của Địa Ngục Phù Thủy, Conrad và Lam Phù Thủy. |
 | エロマンガ島 | **Đảo Eromanga** | Địa danh | Hòn đảo cách đảo chính Fiji khoảng 700 km về phía tây, nơi pháp sư khiển rối đương đại cai trị với tư cách 'nhà vua' từ khoảng 80 năm trước; giữ nguyên tên Eromanga để bảo toàn trò chơi chữ tiếng Nhật ở Ch 121. |
 | 真韓民国 | **Chân Hàn Dân Quốc** | Quốc gia | Quốc gia trên bán đảo Triều Tiên trong thế giới hậu Thảm họa Gremlin, có cảng Busan là điểm dừng tuyến tàu khách từ vịnh Hakata. |
+| 釜山 | **Busan** | Địa danh | Thành phố cảng cửa ngõ bán đảo Triều Tiên thuộc Chân Hàn Dân Quốc, nơi Oori và Hiyori dừng chân và gặp ông Hatobato (Ch 128–130). |
 
 ---
 

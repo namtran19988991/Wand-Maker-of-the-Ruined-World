@@ -1,0 +1,83 @@
+{
+  "chapter": 129,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi): đan xen đoạn thuyết minh lịch sử - thương mại mạch lạc chuẩn mực đầu chương, tự sự du lịch pha hài hước điềm đạm và đối thoại thân mật với Hiyori ở giữa chương, rồi chuyển sang bầu không khí cảnh giác cao độ khi chạm trán lão nghệ nhân bí ẩn cuối chương.",
+    "entity_pronouns": [
+      "Hatobato (老紳士 / ハトバト): dẫn truyện gọi 'quý ông lớn tuổi' / 'ông ấy'; đối thoại tự xưng 'ta' (吾輩), ngữ khí tao nhã, hơi cổ điển nhưng không dùng từ cổ trang Trung Quốc.",
+      "Hiyori với Hatobato: chuyển sang thái độ cảnh giác cao độ, gọi đối phương là 'ngươi' (貴様).",
+      "Oori với Hiyori: nhắc đến trong dẫn truyện dùng 'Hiyori' / 'em ấy' / 'Lam Phù Thủy' (không dùng 'cô ấy' / 'cô ta'); đối thoại xưng 'anh' - 'em', Hiyori gọi Oori là 'anh' hoặc gọi tên 'Oori' khi nguyên tác viết 大利."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ giữa thuyết minh lịch sử - kinh tế trung tính, tự sự du lịch hài hước và lời thoại gọn sắc (expression-guide.md Mục 2.1, 2.2).",
+        "sample_lines": [
+          2,
+          20,
+          68,
+          152
+        ],
+        "guardrail": "Giữ văn viết sạch và liền mạch ở đoạn thuyết minh; tự sự giữ sắc thái bằng từ lõi và nhịp ngắt tự nhiên, không chêm đuôi đệm thừa hay từ cấm ('hễ', 'tỉnh bơ')."
+      },
+      {
+        "focus": "Xử lý ruby tiếng Hàn dính liền, từ nhại tiếng nước ngoài và ngữ cảnh giả khớp thuật ngữ '水晶' (expression-guide.md Mục 3.1).",
+        "sample_lines": [
+          24,
+          50,
+          98,
+          100
+        ],
+        "guardrail": "Bỏ ruby lặp ở '釜山プサン' và '魔法石占いマボプソウンセ'; riêng '水晶' ở dòng 100 là quả cầu pha lê bói toán thời đại trước, không dịch thành 'Tinh thể ăn điện'."
+      },
+      {
+        "focus": "Câu liệt kê song hành dài, định ngữ chồng lớp và hội thoại kéo dài nhiều đoạn (expression-guide.md Mục 1.1, 1.2).",
+        "sample_lines": [
+          16,
+          40,
+          68,
+          190
+        ],
+        "guardrail": "Bảo toàn chủ thể và quan hệ nhân-quả trong câu nhiều vế nhưng không ép đảo câu đã thuận; hội thoại nhiều đoạn (L190-194) mở ngoặc kép đầu đoạn 1 và chỉ đóng cuối đoạn 3."
+      },
+      {
+        "focus": "Sắc thái tao nhã cổ điển của Hatobato (吾輩, である, おる) và bẫy từ cấm Active ('怪しい', '非常に') (expression-guide.md Mục 2.2, 2.3).",
+        "sample_lines": [
+          110,
+          214,
+          230,
+          266
+        ],
+        "guardrail": "Dùng đại từ 'ta' cùng văn phong lịch thiệp hiện đại cho Hatobato, tuyệt đối tránh từ cổ trang/tiên hiệp; thay bẫy '怪しい' bằng 'đáng ngờ' và '非常に' bằng 'rất'/'cực kỳ'."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 52,
+      "jp_sentence": "ケンチャナ～とかナンチャラヨ～とかモチャモチャ知らない言葉が飛び交っていて、ああ、異国に来たんだなぁとしみじみ感じた。",
+      "locked_vietnamese": "Xung quanh râm ran đủ thứ tiếng lạ tai như \"Gwenchana~\" hay \"gì gì đó yo~\", khiến tôi thấm thía cảm giác mình thực sự đã đặt chân đến xứ người.",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Chuyển thoát lối nhại tiếng Hàn (ナンチャラヨ～), đổi dấu ～ sang ~ ASCII và giữ giọng cảm nhận lắng đọng; đã đọc xuôi đơn ngữ VI rõ chủ thể."
+    },
+    {
+      "jp_start_line": 70,
+      "jp_sentence": "俺は視線を向けられたり意識を割かれたり話しかけられたり、とにかく他人に注意を向けられると一気にストレスが跳ね上がる。どんなに大勢に囲まれていようが、誰にも気にされない居ても居なくても同じの有象無象でいる限りほんのり気疲れするだけで済む。",
+      "locked_vietnamese": "Bị người khác nhìn tới, để tâm hay bắt chuyện, nói chung chỉ cần bị hướng sự chú ý vào mình là mức căng thẳng của tôi lập tức tăng vọt. Dù có bị bao nhiêu người vây quanh đi nữa, miễn là tôi vẫn chỉ là một bóng người vô danh giữa đám đông, có mặt hay không cũng không ai bận tâm, thì tôi cũng chỉ hơi mệt đầu một chút thôi.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Giữ nhịp liệt kê song hành tạo đà và gỡ cụm định ngữ chồng chéo ở câu sau, tránh từ cấm 'hễ' và 'kẻ'; đã đọc xuôi đơn ngữ VI rõ chủ thể và quan hệ điều kiện."
+    },
+    {
+      "jp_start_line": 102,
+      "jp_sentence": "「いや、前時代の占いと変わらん。水晶の代わりにグレムリンを使ってそれらしい雰囲気を出しているだけの、実質人生相談だよ」",
+      "locked_vietnamese": "\"Không, cũng không khác gì bói toán thời đại trước đâu. Chỉ là dùng Gremlin thay cho quả cầu pha lê để tạo không khí cho ra vẻ thôi, thực chất là tư vấn chuyện đời đấy.\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Xử lý đúng trường nghĩa '水晶' là quả cầu pha lê bói toán thay vì thuật ngữ 'Tinh thể ăn điện', giữ khẩu khí gọn của Hiyori; đã đọc xuôi đơn ngữ VI rõ mạch."
+    },
+    {
+      "jp_start_line": 266,
+      "jp_sentence": "「失礼。吾輩はハトバト、人形職人である。この杖を磨いた魔法杖職人がどちらにおられるかお尋ねしたいのだが？」",
+      "locked_vietnamese": "\"Thất lễ rồi. Ta là Hatobato, một thợ làm búp bê. Xin phép được hỏi không biết người thợ rèn trượng phép đã mài giũa cây trượng này hiện đang ở đâu?\"",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Chốt đại từ 'ta' và giọng tao nhã hơi cổ điển cho Hatobato không lẫn cổ trang Trung Quốc, giữ nghĩa 'mài giũa' của 磨いた và tránh tiền tố 'vị'; đã đọc xuôi đơn ngữ VI rõ mạch hỏi."
+    }
+  ]
+}

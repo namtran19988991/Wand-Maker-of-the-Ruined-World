@@ -156,6 +156,7 @@
 | 保有魔力 | **lượng ma lực sở hữu** | Khái niệm ma pháp | Tổng lượng ma lực tối đa mà một cá thể sở hữu (tính theo đơn vị K), có thể tăng lên nhờ rèn luyện ma lực. |
 | 超越者証明証 | **Thẻ chứng nhận người siêu việt** | Chứng nhận hệ thống | Thẻ chứng nhận định danh chính thức dành cho Người siêu việt, được xuất trình cùng các ma cụ chỉ định khi làm thủ tục xuất nhập cảnh. |
 | 透視魔法 | **Ma pháp thấu thị** | Ma pháp | Ma pháp nhìn xuyên thấu bên trong vật thể hoặc cơ thể, dùng trong chẩn đoán y tế và thay thế kiểm tra tia X tại cổng an ninh hải quan (ghi bù tiền lệ Ch 43, 88, 128). |
+| 翻訳魔法 | **Ma pháp phiên dịch** | Ma pháp | Loại ma pháp chưa từng được nhân loại phát hiện, cho phép người nghe hiểu trọn vẹn ý nghĩa dù đối phương nói thứ ngôn ngữ hoàn toàn xa lạ. |
 
 ---
 
@@ -269,7 +270,7 @@
 | スクロール | **Cuộn phép** | Ma cụ | Ma cụ dùng một lần do Kenshi phát minh bằng cách kết hợp ma pháp trận từ ký tự ma pháp, bẫy ma thú và ma pháp Chữ Sống, giúp cài chờ kích hoạt ma pháp không bị giảm uy lực nhưng có hạn sử dụng. |
 | 防御魔法アタッチメント | **Phụ kiện ma pháp phòng ngự** | Phụ kiện trượng phép | Phụ kiện hình trụ gắn vào tay cầm trượng do Kenshi thu nhỏ từ cơ cấu cuộn phép kết hợp kỹ thuật kẹp bẫy ma thú, hạn dùng 30-35 ngày, bật công tắc kích hoạt tức thì ma pháp phòng ngự cao cấp. |
 | 人魚の首飾り | **Sợi dây chuyền của nhân ngư** | Trang sức / Vật phẩm Phù Thủy | Sợi dây chuyền kết từ tóc vàng và vảy xanh lam thẫm do Nhân Ngư Phù Thủy tự tay làm tặng Oori Kenshi trước khi rời đi để cảm ơn công cứu mạng. |
-| 試作魔王杖レフィクル / 魔王杖レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul / Trượng Ma Vương Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
+| 試作魔王杖レフィクル / 魔王杖レフィクル / レフィクル | **Trượng Ma Vương Thử Nghiệm Reficul / Trượng Ma Vương Reficul / Reficul** | Trượng phép | Cây trượng thử nghiệm đầu tiên Kenshi chế tác từ kỹ thuật đảo ngược Gremlin Ma Vương, tên đọc ngược từ Lucifer, dùng được cả ma pháp không cần niệm chú và ma pháp niệm chú hệ số 1.0 lần. |
 | 儀式魔法祭具 | **Tế cụ nghi thức ma pháp** | Khí cụ | Các lõi Gremlin cùng hình dạng đẽo từ một khối Gremlin lớn dùng cho nghi thức ma pháp (chương 61, 68, 85). |
 | 治癒スクロール / 治癒魔法スクロール | **Cuộn phép trị liệu** | Ma cụ tiêu hao | Cuộn phép nạp sẵn ma pháp trị liệu (tiền lệ Chương 75, dùng lại ở Chương 86). |
 | 緊急防御アタッチメント | **Phụ kiện phòng ngự khẩn cấp** | Ma cụ | Phụ kiện thu nhỏ cuộn phép nạp sẵn ma pháp phòng ngự mạnh nhất, tương thích với mọi cây trượng do Oori chế tạo (chương 88). |
@@ -374,6 +375,7 @@
 | 餓者髑髏(ガシャドクロ) | **Gashadokuro** | Ma vật hạng Giáp 1 | Ma vật hạng Giáp 1 ở Okinawa có hộp sọ dị dạng cỡ xe tải nhẹ, bị Long Phù Thủy tiêu diệt (Nhánh IF 59) |
 | 羽化 | **lột xác** | Đặc tính sinh học | Quá trình kỳ giông lửa trưởng thành và chuyển hóa sang hình dạng con người. |
 | 海洋ウーズ | **Ooze đại dương** | Ma vật (Slime biển) | Loài Slime sống ngoài biển ăn rác thải vô sinh nhưng để lại lớp da mềm nhũn khó tiêu gây ô nhiễm bờ biển và tắc chân vịt tàu; da chứa lượng nhỏ thành phần hồi phục ma lực. |
+| 火好虫 | **Hỏa Hảo Trùng** | Ký sinh trùng | Loài ký sinh trùng gốc Trung Quốc, ký sinh trong kẽ vảy và kẽ răng ma vật hệ lửa để hút nhiệt sinh trưởng; dùng làm dược liệu chữa bỏng và hạ sốt. |
 
 ---
 
@@ -588,6 +590,9 @@
 | 魔力通信機 | **Máy liên lạc ma lực** | Thiết bị công nghệ | Thiết bị liên lạc vận hành bằng ma lực; Oori dự đoán khi kết hợp với máy tính ma lực sẽ tạo ra được điện thoại thông minh (Chương 126). |
 | 魔力動力源 | **Nguồn năng lượng ma lực** | Công nghệ năng lượng | Nguồn năng lượng vận hành bằng ma lực chuyển đổi từ Gremlin để thay thế dầu mỏ chạy động cơ hơi nước, một trong ba trụ cột tái thiết nền văn minh (Chương 126). |
 | 四次元構造体 | **khối cấu trúc bốn chiều** | Cấu trúc không gian | Dạng kết cấu hình học vượt ngoài trí tuệ con người của tạo tác Quodenents (Ch 127). |
+| ドラキシル | **Draxir** | Thần dược / Hàng cấm | Từ ghép giữa Dragon Blood và Elixir; thần dược bào chế từ máu rồng giúp cường hóa cơ thể và kháng ma pháp ở mức cao, có nguy cơ phát bệnh ma pháp nên bị cấm ở Nhật nhưng hợp pháp ở Chân Hàn Dân Quốc. |
+| 天竹露茶 | **Trà Thiên Trúc Lộ** | Dược trà | Loại trà thảo dược bày bán tại hiệu thuốc Đông y và thuốc ma pháp ở Busan mà Hiyori định mua mang theo. |
+| 魔法薬 | **Thuốc ma pháp** | Dược phẩm | Các loại thuốc bào chế từ nguyên liệu hoặc mang dược tính ma pháp; quy định hợp pháp hay hàng cấm tùy theo luật dược phẩm từng quốc gia. |
 
 ---
 

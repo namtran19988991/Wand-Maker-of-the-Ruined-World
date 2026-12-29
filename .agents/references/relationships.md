@@ -180,3 +180,6 @@
 | Jemmy | Lam Phù Thủy | **tôi** | **Lam Phù Thủy-sama** | Kính trọng, lịch thiệp như phụ tá kế nhiệm vị trí của Zaizen bên cạnh Long Phù Thủy (Ch 127). |
 | Lam Phù Thủy | Jemmy | **tôi** | **Jemmy** | [Nhắc đến: Jemmy / con bé có mái tóc nhiều màu (Ch 116)] Quen biết từ lúc Jemmy còn nhỏ (80 năm trước), đối thoại thân mật, gọi thẳng tên. |
 | Jemmy | Long Phù Thủy | **tôi** | **Drago** | Gọi thân mật bằng biệt danh Drago, dùng giọng lịch sự nhẹ nhàng để nhắc nhở và kìm hãm tính tham lam của Long Phù Thủy (Ch 127); thường lược đại từ ngôi hai trong câu. |
+| Hatobato | Lam Phù Thủy | **ta (吾輩)** | **—** | Thái độ tao nhã, lịch thiệp, ngữ khí hơi cổ điển (tránh cổ trang Trung Quốc); chưa dùng đại từ gọi trực tiếp đối phương trong Ch 129. |
+| Lam Phù Thủy | Hatobato | **tôi** | **ông** | Cảnh giác cao độ khi nhận ra đối phương nói ngôn ngữ lạ tự truyền nghĩa vào đầu; lên giọng chất vấn danh tính (gốc JP dùng 貴様, đã chốt gọi ông). |
+| Oori Kenshi (Tôi) | Hatobato | **tôi** | **ông** | [Nhắc đến: quý ông lớn tuổi / ông ấy] Chưa đối thoại trực tiếp trong Ch 129; nhận ra đối phương có đôi bàn tay của thợ thủ công hàng đầu. |

@@ -1,0 +1,319 @@
+{
+  "chapter": "129",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "129　第三種接近遭遇",
+      "vi_text": "# Chương 129: Cuộc Chạm Trán Cấp Độ Ba"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "朝鮮半島全土を掌握する真韓民国は、グレムリン災害のどさくさに紛れて北朝鮮と韓国が合併してできた国だ。\n\nどさくさというか普通に戦争が起きたようだが、正確な記録は残っていない。一応最初に北朝鮮が攻めてきて、韓国が押し返して逆侵攻した、という形で公式記録が残っているが、真偽は不明だ。混沌の時代だったし。\n\n大多数の国がそうであったように真韓民国もグレムリン災害によってズタボロになっていて、産業が壊滅し長い間暗黒期にあった。\n\nそれが持ち直したのは、中国と日本の貿易中継地としての立場を確立してからだった。\n\n歴史的にはまず日本が魔法杖産業を中心に経済力をつけていき、次に中国がグレムリン産業を興した。",
+      "vi_text": "Chân Hàn Dân Quốc, quốc gia kiểm soát toàn bộ bán đảo Triều Tiên, ra đời khi Bắc Triều Tiên và Hàn Quốc sáp nhập giữa lúc hỗn loạn của thảm họa Gremlin.\n\nNói là hỗn loạn, nhưng đúng hơn có vẻ là đã nổ ra một cuộc chiến tranh hẳn hoi, chỉ là không còn ghi chép chính xác nào lưu lại. Theo hồ sơ chính thức còn giữ được thì đại khái ban đầu Bắc Triều Tiên tấn công trước, sau đó Hàn Quốc đẩy lùi rồi tiến công ngược lại, nhưng thực hư ra sao thì không rõ. Dù sao hồi đó cũng là thời kỳ rối ren mà.\n\nCũng giống như đa số các quốc gia khác, Chân Hàn Dân Quốc từng bị thảm họa Gremlin tàn phá tan hoang, nền công nghiệp sụp đổ hoàn toàn và phải chìm trong thời kỳ đen tối suốt một thời gian dài.\n\nĐất nước này chỉ bắt đầu vực dậy kể từ khi xác lập được vị thế là điểm trung chuyển thương mại giữa Trung Quốc và Nhật Bản.\n\nXét về mặt lịch sử, trước tiên Nhật Bản gây dựng tiềm lực kinh tế xoay quanh ngành công nghiệp trượng phép, tiếp đó Trung Quốc phát triển ngành công nghiệp Gremlin."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "すると、真韓民国はグレムリンを日本に輸出する中国と、魔法杖を中国に輸出する日本の間に挟まれる事になる。\n\n日中貿易船は基本的に凶暴な海生魔物の生息海域を迂回して運航するので、真韓民国を経由するルートが一番安く早く確実だ。\n\n古くはローマ街道沿いに街が栄え、シルクロード沿いに富が広がり、江戸時代にも宿場町には活気が満ちた。魔法時代でもその根本原理は変わらない。\n\n真韓民国は日中貿易の中継仲介を行う事で両国の経済成長の波にうまく乗り、近年メキメキと成長している。\n\n中でも半島の玄関口釜山プサンの港には人、物、金が集まり、好景気に湧いていた。",
+      "vi_text": "Thế là Chân Hàn Dân Quốc nằm kẹp giữa hai bên là Trung Quốc xuất khẩu Gremlin sang Nhật Bản và Nhật Bản xuất khẩu trượng phép sang Trung Quốc.\n\nCác tàu buôn giữa Nhật Bản và Trung Quốc về cơ bản đều chạy vòng tránh vùng sinh sống của các loài ma vật biển hung dữ, nên tuyến đường đi qua Chân Hàn Dân Quốc là rẻ, nhanh và chắc chắn nhất.\n\nThời xưa, các đô thị từng phồn thịnh dọc theo những con đường La Mã, sự giàu có lan tỏa dọc theo Con đường Tơ lụa, và đến thời Edo, các thị trấn trạm dịch cũng tràn đầy sức sống. Ngay cả trong thời đại ma pháp, nguyên lý cốt lõi ấy vẫn không thay đổi.\n\nNhờ làm khâu trung chuyển và môi giới cho thương mại Nhật - Trung, Chân Hàn Dân Quốc khéo léo bắt kịp làn sóng tăng trưởng kinh tế của hai nước và đang phát triển nhanh chóng trong những năm gần đây.\n\nTrong đó, cảng Busan, cửa ngõ của bán đảo, là nơi người, hàng hóa và tiền bạc đổ về, nhộn nhịp trong thời kỳ kinh tế hưng thịnh."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "俺達は船を降りて入国手続きを済ませ、人でごった返す港町に歓迎される。\n\nすごい熱気だ。\n\n「はぐれるなよ」\n\n「こんなガッチリ手ぇ繋がれてんのに？」\n\nヒヨリは肩をすくめ、慣れた足取りで人混みを縫って歩き出した。",
+      "vi_text": "Chúng tôi xuống tàu, hoàn tất thủ tục nhập cảnh và được thành phố cảng đông nghịt người chào đón.\n\nBầu không khí thật náo nhiệt.\n\n\"Em đừng đi lạc đấy.\"\n\n\"Anh nắm tay em chặt cứng thế này mà còn lạc được à?\"\n\nHiyori nhún vai, cất bước thuần thục len lỏi qua đám đông."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "道は太くまっすぐで、煉瓦作りの高い建物が林立している。街路樹も生えていたが、そーっと枝を道路に伸ばしては捨てられたゴミを自分の幹の隙間に突っ込んでモゴモゴしているから、そういう樹木魔物なのだろう。\n\n日本では主流だったフクロスズメは全然いない。代わりにフクロツバメが編隊を組んで忙しなく空を飛んでいる。\n\n香辛料の香りも強い。スパイシーな匂いが飯屋から道路まで漂ってきていて、俺は立ち食い屋台でキムチと唐揚げをガツガツ喰っているガタイの良い兄ちゃん達を見て懐かしくなった。色々変わっているが、昔懐かしいステレオタイプの韓国イメージも残っている。\n\n国が違えば風景も匂いも雰囲気も全てが違う。\n\nケンチャナ～とかナンチャラヨ～とかモチャモチャ知らない言葉が飛び交っていて、ああ、異国に来たんだなぁとしみじみ感じた。",
+      "vi_text": "Con đường rộng rãi và thẳng tắp, hai bên san sát những tòa nhà cao xây bằng gạch. Dọc phố cũng có trồng cây xanh, nhưng thi thoảng chúng lại khe khẽ vươn cành ra mặt đường, nhét mớ rác bị vứt vào khe hở trên thân rồi nhai nhồm nhoàm, nên có lẽ chúng là kiểu ma vật dạng cây như vậy.\n\nLoài chim sẻ túi phổ biến ở Nhật Bản lại hoàn toàn vắng bóng tại đây. Thay vào đó, chim én túi đang xếp thành đội hình bay lượn tất bật trên bầu trời.\n\nMùi gia vị cũng rất đậm. Hương thơm cay nồng từ các quán ăn tỏa ra tận ngoài đường, khiến tôi thấy hoài niệm khi nhìn mấy thanh niên vạm vỡ đang ăn ngấu nghiến kim chi và gà rán ở quầy ăn đứng. Dù nhiều thứ đã thay đổi, những hình ảnh khuôn mẫu thân quen về Hàn Quốc ngày trước vẫn còn đó.\n\nQuốc gia khác nhau thì phong cảnh, mùi hương lẫn bầu không khí đều khác biệt hoàn toàn.\n\nXung quanh râm ran đủ thứ tiếng lạ tai như \"Gwenchana~\" hay \"gì gì đó yo~\", khiến tôi thấm thía cảm giác mình thực sự đã đặt chân đến xứ người."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "お上りさん全開で周りを見ていると、俺の手を引くヒヨリが不思議そうに首を傾げた。\n\n「平気そうだな。対人恐怖症はどうした？」\n\n「だから俺は旅行は大丈夫なんだって。人に囲まれるのがダメなんじゃない、人に注目されるのがダメなんだ」\n\n「ふーん……？」\n\nイマイチ伝わらなかったようで、ヒヨリは曖昧に頷いた。",
+      "vi_text": "Khi tôi đang ngó nghiêng xung quanh với bộ dạng hệt như khách tỉnh lẻ lần đầu lên phố, Hiyori đang dắt tay tôi liền nghiêng đầu khó hiểu.\n\n\"Trông anh vẫn ổn nhỉ. Chứng sợ xã hội đâu rồi?\"\n\n\"Anh đã bảo đi du lịch thì anh không sao mà. Đâu phải anh sợ ở giữa đám đông, mà là sợ bị người ta chú ý cơ.\"\n\n\"Hừm...?\"\n\nCó vẻ vẫn chưa hiểu rõ mấy, Hiyori gật đầu mơ hồ."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "分かってないな。人に囲まれるだけで吐血するなら学校いけないだろ！　俺は仮にも大卒だぜ？\n\n俺は視線を向けられたり意識を割かれたり話しかけられたり、とにかく他人に注意を向けられると一気にストレスが跳ね上がる。どんなに大勢に囲まれていようが、誰にも気にされない居ても居なくても同じの有象無象でいる限りほんのり気疲れするだけで済む。\n\nこのへんのジメジメした機微は元々陽の者だったらしいヒヨリには分かるまい。\n\n釜山の港湾部は人だらけで喧騒に溢れ、日本からやってきた旅人二人はほとんど注目されなかった。\n\n日本では道を歩けば大注目の青の魔女も、国が変わればこんなもの。俺だって真韓民国の有名人を一人も知らないし、他国の有名人に無知なのはお互い様だ。",
+      "vi_text": "Em ấy không hiểu rồi. Nếu chỉ cần ở giữa đám đông mà đã nôn ra máu thì làm sao đi học được! Nói gì thì nói, tôi cũng tốt nghiệp đại học mà?\n\nBị người khác nhìn tới, để tâm hay bắt chuyện, nói chung chỉ cần bị hướng sự chú ý vào mình là mức căng thẳng của tôi lập tức tăng vọt. Dù có bị bao nhiêu người vây quanh đi nữa, miễn là tôi vẫn chỉ là một bóng người vô danh giữa đám đông, có mặt hay không cũng không ai bận tâm, thì tôi cũng chỉ hơi mệt đầu một chút thôi.\n\nNhững nỗi niềm âm u kiểu này thì Hiyori, người nghe đâu vốn thuộc tuýp hướng ngoại, chắc sẽ không thể nào hiểu được.\n\nKhu vực cảng Busan chật kín người và tràn ngập tiếng ồn ào, nên hai lữ khách đến từ Nhật Bản hầu như không bị ai chú ý.\n\nNgay cả Lam Phù Thủy, chỉ cần đi ngoài đường ở Nhật là tâm điểm chú ý, sang nước khác cũng chỉ đến thế. Tôi cũng không biết lấy một người nổi tiếng nào ở Chân Hàn Dân Quốc, nên chuyện mù tịt về người nổi tiếng nước khác thì hai bên như nhau."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "ヒヨリは顔が良いからちらほら好奇の目は向けられるものの、その隣にいる俺は花束の横に置かれたジャガイモ同然。\n\n添え物以下だ。全然俺に注意を向けられない。こいつぁ気が楽だぜ。\n\n「ヒヨリヒヨリ。あれは？」\n\n「ん、どれだ？」\n\n「黄色い看板出してる屋台。グレムリン並べてる人が座ってなんかやってるだろ」",
+      "vi_text": "Hiyori có ngoại hình đẹp nên thỉnh thoảng vẫn nhận vài ánh mắt tò mò, còn tôi đi bên cạnh em ấy thì không khác nào củ khoai tây đặt cạnh bó hoa.\n\nCòn kém hơn cả vật phụ họa. Không một ai để tâm đến tôi. Thế này đúng là nhẹ cả người.\n\n\"Hiyori, Hiyori. Kia là gì thế?\"\n\n\"Ừm, cái nào cơ?\"\n\n\"Cái sạp treo biển màu vàng ấy. Có người đang ngồi bày Gremlin ra làm gì đó kìa.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "俺がフードを深く被って客にモニャモニャ言っている人を指さして尋ねると、観光ガイドはスラスラ答えてくれる。\n\n「ああ、アレは占いだ。看板に韓国語で魔法石占いマボプソウンセと書いてある」\n\n「ほう。未来視魔法みたいな？」\n\n「いや、前時代の占いと変わらん。水晶の代わりにグレムリンを使ってそれらしい雰囲気を出しているだけの、実質人生相談だよ」\n\n「詐欺じゃん！」",
+      "vi_text": "Khi tôi chỉ tay về phía người trùm mũ áo kín mặt đang lẩm bẩm gì đó với khách rồi hỏi, cô hướng dẫn viên du lịch liền trả lời vanh vách.\n\n\"À, kia là quầy xem bói đấy. Trên biển hiệu viết bằng tiếng Hàn là 'Bói Ma Thạch'.\"\n\n\"Ồ. Kiểu giống ma pháp tiên tri à?\"\n\n\"Không, cũng không khác gì bói toán thời đại trước đâu. Chỉ là dùng Gremlin thay cho quả cầu pha lê để tạo không khí cho ra vẻ thôi, thực chất là tư vấn chuyện đời đấy.\"\n\n\"Thế là lừa đảo còn gì!\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「そう目くじらを立てるな。ああいうのは心の保養だ。魔法石占いを本当に信じる奴なんていない……ほとんどは」\n\nヒヨリが言うには、日本には未来視一族というマジモンが居る関係で流行っていないが、他国ではけっこう占いが流行っているらしい。前時代より遥かに占いという行為は真に迫っていて本物っぽい。\n\n化学は錬金術から始まったというぐらいだし、怪しい学問や技術が本物になる時も来るのかも知れない。\n\n「じゃあアレは？　アレはなんだ？　赤い横看板の」\n\n「薬局だな。漢方と魔法薬を扱っているようだ。…………。ほらほら、さっさと宿に行くぞ。日が暮れる」",
+      "vi_text": "\"Đừng khắt khe quá thế chứ. Mấy thứ như vậy cốt để khuây khỏa tinh thần thôi. Có ai thật sự tin vào bói ma thạch đâu... phần lớn là vậy.\"\n\nTheo lời Hiyori, ở Nhật Bản do có gia tộc Tiên Tri là hàng thật nên chuyện bói toán không phổ biến, nhưng ở các nước khác thì xem bói lại khá thịnh hành. So với thời đại trước, việc xem bói ngày nay mang vẻ chân thực và giống thật hơn nhiều.\n\nNgười ta vẫn bảo hóa học khởi nguồn từ giả kim thuật mà, biết đâu cũng sẽ có ngày những ngành học hay kỹ thuật đáng ngờ ấy trở thành thứ thật sự.\n\n\"Thế còn chỗ kia? Chỗ kia là gì thế? Cái tiệm treo biển ngang màu đỏ ấy.\"\n\n\"Hiệu thuốc đấy. Có vẻ bán thuốc Đông y và thuốc ma pháp. ...... Nào nào, mau đến nhà trọ đi thôi. Trời sắp tối rồi.\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「なんでちょっと黙った？　なんかあるのか」\n\n「……ショーウィンドウに禁制品が置いてある」\n\n「マジで？」\n\nそ、そんな堂々と禁制品扱ってんの！？　治安悪すぎだろ！\n\n俺が目を剥くと、ヒヨリは気が進まなさそうにしながらも解説してくれた。",
+      "vi_text": "\"Sao em lại im lặng một lúc thế? Có thứ gì à?\"\n\n\"...Trong tủ kính có bày hàng cấm.\"\n\n\"Thật á?\"\n\nH-họ bày bán hàng cấm công khai đến thế cơ à!? Trị an tệ quá rồi đấy!\n\nThấy tôi trợn tròn mắt, Hiyori dù có vẻ miễn cưỡng nhưng vẫn giải thích cho tôi nghe."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "日本と真韓民国では薬事法が違う。\n\n日本では禁制品のクスリが、真韓民国では合法だったりする。\n\nそういう日本基準での違法な品が堂々と飾ってあるようだ。\n\nふーむ、面白そうだ。日本じゃお目にかかれないレア魔法薬が置いてあるって事だろ？\n\n「ちょっと見てこうぜ！」",
+      "vi_text": "Luật dược phẩm của Nhật Bản và Chân Hàn Dân Quốc khác nhau.\n\nCó những loại thuốc bị liệt vào hàng cấm ở Nhật Bản, nhưng sang Chân Hàn Dân Quốc lại là hàng hợp pháp.\n\nXem ra những món đồ phi pháp theo tiêu chuẩn Nhật Bản như thế được trưng bày công khai ở đây.\n\nHừm, nghe thú vị đấy. Nghĩa là trong đó có những loại thuốc ma pháp quý hiếm không thể thấy ở Nhật đúng không?\n\n\"Vào xem một chút đi!\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「言うと思った。迂闊に商品に触るなよ？　汚したとか傷つけたとか難癖つけて押し売りしてくる店もある」\n\nヒヨリは溜息を吐いたが、それでも先導して店に入って行った。\n\nムッと鼻をつく濃い漢方の臭いに満ちた店内では、露骨にやる気が無さそうな店員が奥のカウンターに座って新聞を読んでいる。店員は入店した俺達をチラッと見て韓国語でまるで心の籠っていない言葉を機械的に投げてきたが（いらっしゃいませとかそういう言葉っぽい）、すぐに新聞に目を戻した。\n\n接客態度、花丸。良い店じゃないか。テンション上がってきた。\n\n俺達の他の客は老齢の紳士が一人だけで、その紳士も熱心に薬棚を見ていてこちらには目もくれない。良い感じだ。",
+      "vi_text": "\"Em biết thế nào anh cũng nói vậy mà. Đừng tùy tiện chạm vào hàng hóa nhé? Có những cửa tiệm chuyên kiếm cớ bảo mình làm bẩn hay làm trầy xước để ép mua đấy.\"\n\nHiyori thở dài, nhưng vẫn đi trước dẫn đường vào trong tiệm.\n\nBên trong cửa tiệm nồng nặc mùi thuốc Đông y xộc thẳng vào mũi, một nhân viên bộc lộ rõ sự thiếu nhiệt tình đang ngồi đọc báo ở quầy phía trong. Người này liếc nhìn chúng tôi vừa bước vào, buông một câu tiếng Hàn máy móc, vô cảm (nghe có vẻ là câu chào mừng quý khách hay đại loại thế), rồi lập tức quay mắt lại tờ báo.\n\nThái độ phục vụ, mười điểm tuyệt đối. Đúng là một cửa tiệm tốt mà. Tôi bắt đầu thấy hào hứng rồi đấy.\n\nNgoài chúng tôi ra thì khách trong tiệm chỉ có duy nhất một quý ông lớn tuổi, mà ông ấy cũng đang chăm chú xem kệ thuốc, không hề liếc sang phía này. Rất ổn."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "「ほう。天竹露茶もあるんだな。少し買っていくか……大利、そっちの棚には近づくな」\n\n「なんで？」\n\n「そっちは成人向けコーナーだ。大利にはまだ早い」\n\n「ナメんな。百歳超えてんだぞ」\n\nレフィクルの石突でヒヨリの脇腹をつついて抗議すると、ヒヨリはくすぐったそうに笑った。",
+      "vi_text": "\"Ồ. Có cả trà Thiên Trúc Lộ nữa à. Mua một ít mang theo vậy... Oori, đừng lại gần cái kệ đằng kia.\"\n\n\"Sao thế?\"\n\n\"Đằng đó là khu dành cho người lớn. Với Oori thì vẫn còn quá sớm.\"\n\n\"Đừng coi thường anh. Anh hơn trăm tuổi rồi đấy.\"\n\nTôi dùng đuôi trượng Reficul chọc vào hông Hiyori để phản đối, khiến em ấy bật cười vì nhột."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "狭い店内の壁を埋める薬棚には所狭しと薬瓶が並べられていて、中には乾燥させた根っこや葉っぱ、キノコ、鱗、木の実などが詰められている。\n\n見ているだけで面白いのだが、残念ながらラベルのほとんどがハングル文字なので読めない。\n\n「あ、これ漢字だ。火好虫……？」\n\n「火好虫は中国原産の寄生虫だな。炎系の魔物の鱗とか歯の隙間に寄生して熱を奪って育つ。火傷に効く。解熱剤にもなるんだったかな」\n\n「ほう」",
+      "vi_text": "Trên những kệ thuốc xếp kín dọc tường trong cửa tiệm chật hẹp, các lọ thuốc bày san sát nhau, bên trong đựng đầy rễ cây, lá, nấm, vảy và các loại quả rừng phơi khô.\n\nChỉ đứng ngắm thôi cũng đã thấy thú vị rồi, nhưng đáng tiếc là phần lớn nhãn mác đều viết bằng chữ Hangul nên tôi không đọc được.\n\n\"A, cái này là chữ Hán này. Hỏa Hảo Trùng...?\"\n\n\"Hỏa Hảo Trùng là loài ký sinh trùng có nguồn gốc từ Trung Quốc. Chúng ký sinh trong kẽ vảy hoặc kẽ răng của ma vật hệ lửa, hút nhiệt lượng để sinh trưởng. Có công dụng chữa bỏng. Hình như còn dùng làm thuốc hạ sốt được nữa.\"\n\n\"Ồ.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "赤いコガネムシみたいな虫が詰まった瓶に書かれた値札には、他の瓶より高値が書かれていた。ハングルが分からなくても数字は読める。アラビア数字万歳だ。\n\n「こっちも読めるな。D……Draxir？　ドラキシルか？　読めても分かんねぇ。ヒヨリこれは？」\n\n「禁制品だ。ドラキシルはドラゴンブラッドとエリキシルを組み合わせた造語だな。\n\nドラゴンの血液から作る霊薬で、飲むと高い身体強化効果と魔法耐性が得られる。\n\n液体の中に白い結晶が見えるだろう？　服用前に熱して結晶を溶かしてから使う。冷えると成分の一部がこうやって析出するんだ」",
+      "vi_text": "Trên chiếc lọ đựng đầy thứ bọ trông giống bọ cánh cứng màu đỏ, tấm nhãn giá ghi con số cao hơn các lọ khác. Dù không biết chữ Hangul nhưng số thì tôi vẫn đọc được. Chữ số Ả Rập muôn năm.\n\n\"Cái bên này anh cũng đọc được này. D... Draxir? Đọc là Draxir à? Đọc được rồi mà vẫn không hiểu gì cả. Hiyori, thứ này là gì thế?\"\n\n\"Là hàng cấm đấy. Draxir là từ ghép giữa Dragon Blood và Elixir.\n\nĐây là loại thần dược bào chế từ máu rồng, uống vào sẽ nhận được hiệu quả cường hóa cơ thể và kháng ma pháp ở mức cao.\n\nAnh thấy những tinh thể màu trắng trong chất lỏng không? Trước khi uống phải đun nóng cho tinh thể tan ra rồi mới dùng. Khi nguội đi, một số thành phần sẽ kết tủa như thế này đấy.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "「ほー。おもしれー霊薬」\n\n「飲むと魔法病を発症する事がある。日本では禁止だ」\n\n「反動付きの魔法薬ってカッコイイな……」\n\n「どこが？　買わないぞ」\n\nヒヨリと話しながら冷やかしを楽しんでいると、いつの間にか隣に紳士が立っていた。俺達の前に店にいた老齢の紳士だ。帽子を小粋に被り品の良いベージュのコートを肩にかけていて、韓国というよりイギリスという雰囲気がする。ステッキ型の魔法杖持ってるし。",
+      "vi_text": "\"Ồ. Thứ thần dược thú vị đấy.\"\n\n\"Uống vào có khả năng phát bệnh ma pháp. Ở Nhật bị cấm rồi.\"\n\n\"Thuốc ma pháp kèm tác dụng phụ nghe ngầu quá...\"\n\n\"Ngầu ở chỗ nào chứ? Không mua đâu đấy.\"\n\nKhi tôi đang vừa trò chuyện với Hiyori vừa thích thú ngắm nghía hàng hóa cho vui, không biết từ lúc nào đã có một quý ông đứng bên cạnh. Là quý ông lớn tuổi đã ở trong tiệm từ trước khi chúng tôi bước vào. Ông ấy đội mũ rất bảnh bao, khoác chiếc áo choàng màu be trang nhã trên vai, toát lên phong thái giống nước Anh hơn là Hàn Quốc. Lại còn cầm theo một cây trượng phép dạng ba toong nữa."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "乾燥させた薬草がはみ出した紙袋を小脇に抱えた老紳士は、興味深そうに俺の腰のレフィクルとヒヨリのキュアノスを交互に見ていた。\n\n「良い杖である。面白い」\n\n老紳士の目は杖に吸い寄せられていたが、俺の目は老紳士の手に吸い寄せられた。\n\nほう。面白い。\n\nこれは職人の手だ。しかも一流の。",
+      "vi_text": "Cắp bên nách chiếc túi giấy có thảo dược khô thò cả ra ngoài, quý ông lớn tuổi ấy đầy hứng thú nhìn luân phiên giữa cây Reficul bên hông tôi và cây Kyanos của Hiyori.\n\n\"Trượng rất tốt. Thật thú vị.\"\n\nÁnh mắt của quý ông lớn tuổi bị cuốn chặt vào những cây trượng, còn ánh mắt tôi lại bị cuốn chặt vào đôi tay của ông ấy.\n\nỒ. Thú vị đấy.\n\nĐây là bàn tay của một người thợ. Hơn nữa còn là thợ hàng đầu."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "節くれ立ち皺だらけシミだらけの指は細く繊細で、それでいてしっかりした強さを感じる。\n\n俺ほどじゃあ無いが、さぞや名のある職人に違いない。\n\n「ふぅむ……原始的だが非常に独創的。その上よく洗練されておる」\n\n「待て。貴様、さっきから何語を喋っている？」\n\n俺が老紳士の身元を問おうと身を乗り出すと、ヒヨリは俺を背中に庇って押し戻し険しい目で紳士を睨んだ。",
+      "vi_text": "Những ngón tay gân guốc, đầy nếp nhăn và vết đồi mồi ấy trông mảnh khảnh, tinh tế, nhưng vẫn toát lên sự rắn rỏi vững chắc.\n\nDù không bằng tôi, nhưng chắc chắn đây là một người thợ có tên tuổi.\n\n\"Hừm... Tuy còn sơ khai nhưng lại cực kỳ độc đáo. Hơn nữa còn được trau chuốt rất tinh xảo.\"\n\n\"Khoan đã. Từ nãy đến giờ ngươi đang nói thứ tiếng gì vậy?\"\n\nKhi tôi vừa nhoài người tới định hỏi danh tính quý ông lớn tuổi, Hiyori liền đẩy tôi lùi lại chắn sau lưng, ánh mắt sắc lạnh trừng nhìn ông ấy."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "ヒヨリの言葉に遅れ、俺も気付いた。\n\n店の外から聞こえるざわめきは韓国語。\n\n俺達が話しているのは日本語。\n\nこの老紳士が話しているのは何語だ？\n\n全く耳馴染みが無い言葉なのに、完璧に意味が頭に染み込んでくるせいで気付かなかった。",
+      "vi_text": "Chậm hơn câu nói của Hiyori một nhịp, tôi cũng nhận ra.\n\nTiếng ồn ào vọng vào từ bên ngoài cửa tiệm là tiếng Hàn.\n\nNgôn ngữ chúng tôi đang nói là tiếng Nhật.\n\nCòn quý ông lớn tuổi này đang nói thứ tiếng gì?\n\nĐó là một thứ ngôn ngữ hoàn toàn lạ tai, nhưng do ý nghĩa thấm thẳng vào đầu quá hoàn chỉnh nên tôi đã không hề nhận ra."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "知らない言語で喋っているのに、何を言っているのか分かる。\n\nまさか翻訳魔法か……！？\n\n人類がまだ発見していない、未知の魔法だ。\n\n「何者だ。魔法使いか？　魔人か？」\n\n強い警戒を滲ませるヒヨリが語気を強めて詰問すると、何やらただ者では無さそうな雰囲気の老紳士は帽子を取り、優雅に一礼して答えた。\n\n「失礼。吾輩はハトバト、人形職人である。この杖を磨いた魔法杖職人がどちらにおられるかお尋ねしたいのだが？」",
+      "vi_text": "Dù đối phương đang nói bằng thứ ngôn ngữ tôi hoàn toàn không biết, tôi vẫn hiểu được ông ấy đang nói gì.\n\nLẽ nào là ma pháp dịch thuật...!?\n\nĐó là thứ ma pháp chưa ai biết tới mà nhân loại vẫn chưa phát hiện ra.\n\n\"Ngươi là ai? Là pháp sư? Hay là ma nhân?\"\n\nKhi Hiyori thể hiện sự cảnh giác cao độ, lên giọng chất vấn, quý ông lớn tuổi mang khí chất không phải người tầm thường ấy liền ngả mũ, cúi chào tao nhã rồi đáp lời.\n\n\"Thất lễ rồi. Ta là Hatobato, một thợ làm búp bê. Xin phép được hỏi không biết người thợ rèn trượng phép đã mài giũa cây trượng này hiện đang ở đâu?\""
+    }
+  ]
+}

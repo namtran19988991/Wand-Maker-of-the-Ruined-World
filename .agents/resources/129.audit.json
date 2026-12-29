@@ -1,0 +1,180 @@
+{
+  "agent": "novel-editor",
+  "chapter": 129,
+  "aligned_sha256": "dd08eda19e38377a9aa0479aff11713d23845554b3a21928f9993de1fdaee6af",
+  "summary": "Bản dịch chương 129 bám sát nguyên tác, giữ tốt giọng văn hài hước tự nhiên của Oori cùng quy chuẩn hội thoại nhiều đoạn và xử lý ruby; hai cảnh báo của Radar (từ 'vốn' ở Block 6 có 元々 và tỷ lệ 0.34 ở Block 15 do tên Katakana dài) đều đạt chuẩn không cần sửa. Các đề xuất tập trung xử lý lỗi kết hợp từ và sắc thái do dịch sát mặt chữ Nhật ('nhai nhồm nhoàm', 'gật đầu mơ hồ', 'vật phụ họa', 'thứ thật sự', 'quay mắt lại', 'nhìn luân phiên', 'thấm thẳng vào đầu quá hoàn chỉnh', 'lên giọng'), một số cụm bị động hoặc nén khô gây mờ quan hệ chủ thể và lặp ý ngược chiều ở đoạn cuối.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 31,
+      "current_text": "Hiyori nhún vai, cất bước thuần thục len lỏi qua đám đông.",
+      "proposed_text": "Hiyori nhún vai, bắt đầu len lỏi qua đám đông với bước chân quen thuộc.",
+      "severity": "medium",
+      "reason": "Cụm 'cất bước thuần thục len lỏi' có kết hợp từ gượng ('cất bước' khó đi trực tiếp với 'thuần thục') và dính chùm ba động–tính từ. Tách rõ hành động 'bắt đầu len lỏi' và trạng ngữ 'với bước chân quen thuộc' để sát '慣れた足取りで...歩き出した' và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 33,
+      "current_text": "Dọc phố cũng có trồng cây xanh, nhưng thi thoảng chúng lại khe khẽ vươn cành ra mặt đường, nhét mớ rác bị vứt vào khe hở trên thân rồi nhai nhồm nhoàm, nên có lẽ chúng là kiểu ma vật dạng cây như vậy.",
+      "proposed_text": "Dọc phố cũng có trồng cây xanh, nhưng chúng lại khe khẽ vươn cành ra mặt đường, nhét rác bị vứt bỏ vào khe hở trên thân rồi nhai nhóp nhép, nên có lẽ chúng là kiểu ma vật dạng cây như vậy.",
+      "severity": "medium",
+      "reason": "'モゴモゴ' là cử động nhai khẽ trong miệng khép (đi cùng 'そーっと' khe khẽ), còn 'nhồm nhoàm' gợi cảnh nhai há to miệng nên lệch sắc thái; đồng thời 'mớ rác bị vứt' hơi cụt kiểu dịch sát bị động và 'thi thoảng' suy diễn tần suất ngoài chữ gốc. Đổi sang 'rác bị vứt bỏ', 'nhai nhóp nhép' và bỏ 'thi thoảng' cho khớp nghĩa và gọn câu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 37,
+      "current_text": "Hương thơm cay nồng từ các quán ăn tỏa ra tận ngoài đường, khiến tôi thấy hoài niệm khi nhìn mấy thanh niên vạm vỡ đang ăn ngấu nghiến kim chi và gà rán ở quầy ăn đứng.",
+      "proposed_text": "Hương thơm cay nồng từ các quán ăn tỏa ra tận ngoài đường. Nhìn mấy thanh niên vạm vỡ đang ăn ngấu nghiến kim chi và gà rán ở quầy ăn đứng, tôi thấy hoài niệm.",
+      "severity": "low",
+      "reason": "Trong gốc JP ('〜漂ってきていて、俺は〜を見て懐かしくなった'), mùi cay nồng tỏa ra là bối cảnh song hành, còn việc nhìn mấy thanh niên ăn uống mới là nguyên nhân trực tiếp gợi hoài niệm. Tách thành hai câu và bỏ từ nối 'khiến' để khôi phục đúng quan hệ giữa các vế và làm câu gọn thoáng hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê | expression-guide.md Mục 1 (Giữ nhịp gốc khi bản Việt đã thuận)"
+    },
+    {
+      "id": 4,
+      "line_approx": 51,
+      "current_text": "Có vẻ vẫn chưa hiểu rõ mấy, Hiyori gật đầu mơ hồ.",
+      "proposed_text": "Có vẻ vẫn chưa hiểu rõ mấy, Hiyori gật đầu nửa vời.",
+      "severity": "medium",
+      "reason": "'gật đầu mơ hồ' là kết hợp động–tính từ gượng do dịch sát mặt chữ '曖昧に頷いた' ('mơ hồ' thường đi với cảm giác/ý niệm hơn là cử chỉ gật đầu). Đổi sang 'gật đầu nửa vời' để truyền đạt đúng sắc thái gật không dứt khoát vì chưa hiểu rõ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 55,
+      "current_text": "Bị người khác nhìn tới, để tâm hay bắt chuyện, nói chung chỉ cần bị hướng sự chú ý vào mình là mức căng thẳng của tôi lập tức tăng vọt.",
+      "proposed_text": "Bị người khác nhìn sang, để tâm hay bắt chuyện, nói chung chỉ cần bị người ta chú ý đến là mức căng thẳng của tôi lập tức tăng vọt.",
+      "severity": "medium",
+      "reason": "Cụm 'bị hướng sự chú ý vào mình' mang nặng vết dịch bị động máy từ '注意を向けられると', và 'nhìn tới' hơi gượng kết hợp từ. Đổi sang 'nhìn sang' và 'bị người ta chú ý đến' cho tự nhiên, trực diện như cách diễn đạt ở đoạn trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 61,
+      "current_text": "Ngay cả Lam Phù Thủy, chỉ cần đi ngoài đường ở Nhật là tâm điểm chú ý, sang nước khác cũng chỉ đến thế.",
+      "proposed_text": "Ngay cả Lam Phù Thủy, người chỉ cần đi ngoài đường ở Nhật là thành tâm điểm chú ý, sang nước khác cũng chỉ đến thế.",
+      "severity": "low",
+      "reason": "Cụm chen bổ nghĩa 'chỉ cần đi ngoài đường ở Nhật là tâm điểm chú ý' bị cụt thiếu từ quy chiếu 'người' và động từ chuyển trạng thái 'thành' sau 'là'. Bù tối thiểu 'người' và 'thành' để câu tròn mạch ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 65,
+      "current_text": "Còn kém hơn cả vật phụ họa.",
+      "proposed_text": "Còn kém hơn cả đồ đi kèm.",
+      "severity": "medium",
+      "reason": "'vật phụ họa' là cụm ghép sai trường nghĩa do dịch sát '添え物' (trong tiếng Việt 'phụ họa' dùng cho lời nói hoặc ca hát, không kết hợp thành 'vật phụ họa' cho đồ vật đặt kèm bó hoa). Đổi sang 'đồ đi kèm' cho chuẩn nghĩa và tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 73,
+      "current_text": "Khi tôi chỉ tay về phía người trùm mũ áo kín mặt đang lẩm bẩm gì đó với khách rồi hỏi, cô hướng dẫn viên du lịch liền trả lời vanh vách.",
+      "proposed_text": "Khi tôi chỉ tay về phía người kéo sụp mũ áo đang lẩm bẩm gì đó với khách rồi hỏi, cô hướng dẫn viên du lịch liền trả lời vanh vách.",
+      "severity": "low",
+      "reason": "'フードを深く被って' nghĩa là kéo/đội mũ áo sụp xuống sâu chứ không phải 'kín mặt' (mũ áo khó che kín toàn bộ khuôn mặt khi đang nói chuyện với khách). Đổi thành 'kéo sụp mũ áo' cho sát hình ảnh gốc và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 87,
+      "current_text": "Người ta vẫn bảo hóa học khởi nguồn từ giả kim thuật mà, biết đâu cũng sẽ có ngày những ngành học hay kỹ thuật đáng ngờ ấy trở thành thứ thật sự.",
+      "proposed_text": "Người ta vẫn bảo hóa học khởi nguồn từ giả kim thuật mà, biết đâu cũng sẽ có ngày những ngành học hay kỹ thuật đáng ngờ ấy trở thành thứ có thật.",
+      "severity": "medium",
+      "reason": "'trở thành thứ thật sự' dịch sát mặt chữ '本物になる', khiến 'thật sự' đứng cuối cụm danh từ bị lơ lửng, sai kết hợp từ tiếng Việt. Đổi sang 'trở thành thứ có thật' để rõ nghĩa và thuận tai.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 117,
+      "current_text": "Bên trong cửa tiệm nồng nặc mùi thuốc Đông y xộc thẳng vào mũi, một nhân viên bộc lộ rõ sự thiếu nhiệt tình đang ngồi đọc báo ở quầy phía trong. Người này liếc nhìn chúng tôi vừa bước vào, buông một câu tiếng Hàn máy móc, vô cảm (nghe có vẻ là câu chào mừng quý khách hay đại loại thế), rồi lập tức quay mắt lại tờ báo.",
+      "proposed_text": "Bên trong cửa tiệm nồng nặc mùi thuốc Đông y xộc thẳng vào mũi, một nhân viên trông rõ là thiếu nhiệt tình đang ngồi đọc báo ở quầy phía trong. Khi chúng tôi bước vào, người này liếc nhìn một cái, buông một câu tiếng Hàn máy móc, vô cảm (nghe có vẻ là câu chào mừng quý khách hay đại loại thế), rồi lập tức đưa mắt trở lại tờ báo.",
+      "severity": "medium",
+      "reason": "Trong đoạn có ba vết dịch bám cấu trúc Nhật: 'bộc lộ rõ sự thiếu nhiệt tình' biến ngoại quan 'やる気が無さそうな' thành động từ chủ động kèm vỏ danh từ nặng; 'liếc nhìn chúng tôi vừa bước vào' bám cứng định ngữ '入店した俺達を'; và 'quay mắt lại tờ báo' sai kết hợp động–danh từ do dịch sát '新聞に目を戻した'. Viết lại khung mượt mà theo đúng kết hợp từ tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 145,
+      "current_text": "\"Cái bên này anh cũng đọc được này. D... Draxir? Đọc là Draxir à? Đọc được rồi mà vẫn không hiểu gì cả. Hiyori, thứ này là gì thế?\"",
+      "proposed_text": "\"Cái bên này anh cũng đọc được này. D... Draxir? Là Draxir à? Đọc được rồi mà vẫn không hiểu gì cả. Hiyori, thứ này là gì thế?\"",
+      "severity": "low",
+      "reason": "Gốc JP chuyển từ chữ Latin 'Draxir' sang Katakana 'ドラキシルか？' để thể hiện Oori đoán cách phát âm, nhưng sang tiếng Việt cùng dùng chữ Latin khiến câu 'D... Draxir? Đọc là Draxir à?' bị lặp mặt chữ vô lý. Đổi thành 'Là Draxir à?' để giữ nhịp ngập ngừng xác nhận tên gọi mà không gây khựng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 163,
+      "current_text": "Cắp bên nách chiếc túi giấy có thảo dược khô thò cả ra ngoài, quý ông lớn tuổi ấy đầy hứng thú nhìn luân phiên giữa cây Reficul bên hông tôi và cây Kyanos của Hiyori.",
+      "proposed_text": "Kẹp dưới nách chiếc túi giấy có thảo dược khô thò ra ngoài, quý ông lớn tuổi ấy nhìn qua nhìn lại đầy hứng thú giữa cây Reficul bên hông tôi và cây Kyanos của Hiyori.",
+      "severity": "medium",
+      "reason": "'nhìn luân phiên' sai trường nghĩa do dịch sát '交互に見ていた' ('luân phiên' chỉ việc đổi phiên/lượt, không dùng cho ánh mắt nhìn qua lại giữa hai vật); đồng thời 'Cắp bên nách' hơi gượng và 'đầy hứng thú nhìn' bám trật tự trạng ngữ Nhật. Chuyển sang 'Kẹp dưới nách' và 'nhìn qua nhìn lại đầy hứng thú' cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 181,
+      "current_text": "Khi tôi vừa nhoài người tới định hỏi danh tính quý ông lớn tuổi, Hiyori liền đẩy tôi lùi lại chắn sau lưng, ánh mắt sắc lạnh trừng nhìn ông ấy.",
+      "proposed_text": "Khi tôi vừa nhoài người tới định hỏi danh tính quý ông lớn tuổi, Hiyori liền đẩy tôi lùi ra sau lưng để che chắn rồi nhìn chằm chằm ông ấy bằng ánh mắt sắc bén.",
+      "severity": "medium",
+      "reason": "'đẩy tôi lùi lại chắn sau lưng' nén thiếu từ nối khiến dễ hiểu ngược thành lấy nhân vật 'tôi' làm vật chắn sau lưng, thay vì Hiyori đẩy ra sau lưng em ấy để che chắn ('俺を背中に庇って押し戻し'); ngoài ra 'ánh mắt sắc lạnh trừng nhìn' lỗi kết hợp chủ–vị ('ánh mắt' không thực hiện hành động 'trừng nhìn') và 'sắc lạnh' hơi lệch '険しい目'. Tái cấu trúc rõ chủ thể và hành động.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 14,
+      "line_approx": 191,
+      "current_text": "Đó là một thứ ngôn ngữ hoàn toàn lạ tai, nhưng do ý nghĩa thấm thẳng vào đầu quá hoàn chỉnh nên tôi đã không hề nhận ra.",
+      "proposed_text": "Đó là một thứ ngôn ngữ hoàn toàn lạ tai, nhưng vì ý nghĩa thấm trọn vẹn vào đầu nên tôi đã không hề nhận ra.",
+      "severity": "medium",
+      "reason": "'thấm thẳng vào đầu quá hoàn chỉnh' sai kết hợp động–tính từ do dịch sát '完璧に...染み込んでくる' ('hoàn chỉnh' không đi với 'thấm vào đầu') và thêm phó từ 'quá', 'thẳng' ngoài chữ gốc. Gọt gọn thành 'thấm trọn vẹn vào đầu' cho đúng nghĩa và tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 193,
+      "current_text": "Dù đối phương đang nói bằng thứ ngôn ngữ tôi hoàn toàn không biết, tôi vẫn hiểu được ông ấy đang nói gì.",
+      "proposed_text": "Dù đối phương đang nói bằng thứ ngôn ngữ tôi không biết, tôi vẫn hiểu được ông ấy đang nói gì.",
+      "severity": "low",
+      "reason": "Gốc JP chỉ có '知らない言語' (không có phó từ '全く'); chữ 'hoàn toàn' bị bồi thừa và lặp trực tiếp với 'hoàn toàn lạ tai' ở ngay đoạn liền trên. Bỏ 'hoàn toàn' để sát gốc và tránh lặp từ.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 197,
+      "current_text": "Đó là thứ ma pháp chưa ai biết tới mà nhân loại vẫn chưa phát hiện ra.",
+      "proposed_text": "Đó là thứ ma pháp mà nhân loại vẫn chưa phát hiện ra, chưa ai biết tới.",
+      "severity": "medium",
+      "reason": "Đảo ngược hai vế gốc ('人類がまだ発見していない、未知の魔法だ') thành mệnh đề hạn định 'chưa ai biết tới mà nhân loại vẫn chưa phát hiện ra' gây luẩn quẩn về logic bao hàm và lặp từ 'chưa' sượng. Khôi phục đúng trình tự đồng vị tăng tiến của nguyên tác để mạch câu chặt chẽ hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 201,
+      "current_text": "Khi Hiyori thể hiện sự cảnh giác cao độ, lên giọng chất vấn, quý ông lớn tuổi mang khí chất không phải người tầm thường ấy liền ngả mũ, cúi chào tao nhã rồi đáp lời.",
+      "proposed_text": "Khi Hiyori gằn giọng chất vấn với sự cảnh giác cao độ, quý ông lớn tuổi mang khí chất không phải người tầm thường ấy liền ngả mũ, cúi chào tao nhã rồi đáp lời.",
+      "severity": "medium",
+      "reason": "'lên giọng' trong tiếng Việt mang sắc thái trịch thượng, không khớp với '語気を強めて' (tăng lực ngữ khí, gằn giọng vì cảnh giác); đồng thời cụm 'thể hiện sự cảnh giác cao độ, lên giọng chất vấn' dùng động từ rỗng 'thể hiện' và ngắt phẩy vụn ở vế đầu. Gom lại thành 'gằn giọng chất vấn với sự cảnh giác cao độ' cho đúng sắc thái và thoáng nhịp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ]
+}

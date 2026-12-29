@@ -1,0 +1,78 @@
+{
+  "chapter": 131,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi): mở đầu dẫn nhập lịch sử trung tính, chuyển sang tự sự pha căng thẳng và hài hước trong dinh thự, xen kẽ triết lý lịch thiệp hơi cổ điển của Hatobato (tránh cổ trang Trung Quốc) và thoại sắc gọn, cảnh giác của Hiyori.",
+    "entity_pronouns": [
+      "Đám người hầu búp bê (使用人 / 人形): dẫn truyện gọi là 'đám người hầu' hoặc 'đám búp bê' / 'chúng'; Hatobato gọi lịch thiệp là 'các bạn' (諸君) và 'những đứa trẻ này' (この子ら); giữ nguyên 4 câu tiếng Hàn \"위험\" / \"제거\" theo dụng ý ngoại ngữ của nguyên tác.",
+      "Hatobato gọi Hiyori là 'Hiyori-san' (ヒヨリ氏), sau khi bị nhắc đổi thành 'Lam Phù Thủy-san' (青の魔女氏) theo quy chuẩn hậu tố Mục 9; đối thoại trực tiếp giữ cặp ta/cô (Hatobato→Hiyori) và tôi/ông (Hiyori→Hatobato)."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân tách ngữ khí lịch thiệp hơi cổ điển của Hatobato khỏi từ cổ trang Trung Quốc và tránh dịch '礼儀正しく' thành 'lễ phép' (expression-guide.md Mục 2.2)",
+        "sample_lines": [
+          134,
+          164,
+          312
+        ],
+        "guardrail": "Dùng tiếng Việt trang trọng, nhã nhặn ('lịch thiệp', 'chủng tộc thống trị', 'bản ngã thực sự'); tránh từ kiếm hiệp/tiên hiệp, nhưng giữ nguyên sắc thái trang nhã khi Hatobato nói chuyện hoặc khi Oori bắt chước ở câu kết."
+      },
+      {
+        "focus": "Xử lý thoại kéo dài nhiều đoạn, ruby ghép liền '殺やっちまっても', ba chấm dài '…………' và ngoặc dẫn truyện '「」'",
+        "sample_lines": [
+          4,
+          290,
+          374
+        ],
+        "guardrail": "Thoại nhiều đoạn chỉ mở \" đầu đoạn 1 và đóng \" cuối đoạn kết; bỏ chữ dư ở ruby ghép liền và dịch theo nghĩa 'xử'; chuẩn hóa chuỗi '…' từ 3 ký tự trở lên thành '......'."
+      },
+      {
+        "focus": "Giữ chặt cặp xưng hô anh/em (Oori↔Hiyori) trong thoại xen kẽ tôi/ông (Oori↔Hatobato) và 'tôi' trong dẫn truyện",
+        "sample_lines": [
+          124,
+          268,
+          448
+        ],
+        "guardrail": "Xác định rõ người nghe từng vế khi Oori quay từ Hiyori sang Hatobato trong cùng một lượt thoại; tuyệt đối không để Hiyori gọi Oori bằng 'cậu/ngươi' khi bản gốc dùng 'お前'."
+      },
+      {
+        "focus": "Tiết chế đuôi đệm tiểu từ JP ('だし', 'じゃん', 'ぞ', 'てしまう') và từ cảm xúc/slang trong tự sự ngôi thứ nhất (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          120,
+          298,
+          440
+        ],
+        "guardrail": "Không dịch 'だし' thành 'chứ bộ', không xếp chồng phó từ nhấn mạnh hay dùng tiếng lóng mạng; giữ tự nhiên giọng tỉnh táo, hài hước của Oori và nhịp câu ngắn ở các đoạn suy luận dồn dập."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 48,
+      "jp_sentence": "間一髪で俺は掴みかかってくる人形たちの魔手から逃れた。俺を後ろに下げるついでに無詠唱で放たれた氷の槍は数十体の人形のうちの一体の脳天に正確に突き刺さるが、額を欠けさせ陶器のような内部を露出させるだけで致命打になっていない。",
+      "locked_vietnamese": "Chỉ trong gang tấc, tôi thoát khỏi những bàn tay đang vồ tới của đám búp bê. Nhân tiện lúc đẩy tôi lùi lại, Hiyori còn phóng ra một cây thương băng vô niệm cắm chính xác vào đỉnh đầu một con trong số mấy chục con búp bê, nhưng nó chỉ làm sứt phần trán và để lộ lớp lõi như đồ gốm bên trong chứ không tạo thành đòn chí mạng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Chuyển cụm bị động nặng đầu sang chủ động theo hành động của Hiyori đúng trình tự thời gian; đã đọc xuôi đơn ngữ rõ chủ thể và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 290,
+      "jp_sentence": "「じゃ、ここでハトバト氏を殺やっちまってもあんま意味ないじゃん。10万年とか言ってるし。やめとこーぜ、ヒヨリ」",
+      "locked_vietnamese": "\"Vậy thì bây giờ có xử Hatobato-san ở đây cũng không có mấy ý nghĩa đâu. Ông ấy bảo tận 100.000 năm nữa cơ mà. Thôi bỏ qua đi, Hiyori.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Bỏ ruby ghép liền (殺やっちまっても → xử), dùng số hiện đại 100.000 năm tránh âm hưởng tiên hiệp và giữ khẩu khí thuyết phục gọn gàng của Oori."
+    },
+    {
+      "jp_start_line": 312,
+      "jp_sentence": "「人間の規格を外れれば、人形に滅ぼされぬ。人形が滅ぼすのは人間だけであるゆえに。その道を選ぶ者は少なくない。いわゆる超越者には人間の規格を外れた者が多く見られるであろう？　それが傍証である」",
+      "locked_vietnamese": "\"Nếu vượt ra ngoài quy chuẩn của con người thì sẽ không bị búp bê tiêu diệt. Bởi đối tượng mà búp bê tiêu diệt chỉ có con người mà thôi. Những người chọn con đường ấy không hề ít. Trong số những người được gọi là người siêu việt, có rất nhiều trường hợp đã vượt ra ngoài quy chuẩn con người đúng không? Đó chính là bằng chứng gián tiếp.\"",
+      "reference": "expression-guide.md Mục 3.3",
+      "note": "Giữ lập luận chặt chẽ và giọng trang nhã của Hatobato, tránh mẫu hỏi rập khuôn 'chẳng phải... sao?' và tránh từ 'kẻ' không cần thiết."
+    },
+    {
+      "jp_start_line": 456,
+      "jp_sentence": "悪いね、ハトバト氏。貴兄が置きっぱなしにしていった資料は、人形製作ではなく魔法杖製作のために活用させてもらうのである。失敬。",
+      "locked_vietnamese": "Xin lỗi nhé, Hatobato-san. Đống tài liệu mà quý ông bỏ lại đây, ta xin phép tận dụng cho việc chế tạo trượng phép chứ không phải chế tạo búp bê. Thất lễ rồi.",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Bảo toàn trọn vẹn nét nhại giọng lịch thiệp của Hatobato ('貴兄', 'のである', '失敬') ở câu kết; đã đọc xuôi đơn ngữ tự nhiên, rõ chủ thể."
+    }
+  ]
+}

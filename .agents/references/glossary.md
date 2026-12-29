@@ -159,6 +159,7 @@
 | 翻訳魔法 | **Ma pháp phiên dịch** | Ma pháp | Loại ma pháp chưa từng được nhân loại phát hiện, cho phép người nghe hiểu trọn vẹn ý nghĩa dù đối phương nói thứ ngôn ngữ hoàn toàn xa lạ. |
 | 創造の連環 | **Vòng tuần hoàn sáng tạo** | Vũ trụ luận | Quy luật sáng tạo và lật đổ lặp lại vô tận (Thần linh -> Con người -> Golem -> Thần linh) được ông Hatobato tiết lộ (Ch 130). |
 | 魔法文明 | **Nền văn minh ma pháp** | Khái niệm thế giới | Nền văn minh ma pháp tiên tiến thời cổ đại/ngoài Trái Đất để lại nhiều di vật và ma pháp ngữ (xuất hiện từ Ch 124, 125, 130). |
+| 人形職人 | **Thợ làm búp bê** | Nghề nghiệp / Chức nghiệp | Nghề chế tác búp bê/hình nhân cơ học hoặc ma pháp; danh xưng nghề nghiệp của Hatobato. |
 
 ---
 
@@ -599,6 +600,7 @@
 | ドラキシル | **Draxir** | Thần dược / Hàng cấm | Từ ghép giữa Dragon Blood và Elixir; thần dược bào chế từ máu rồng giúp cường hóa cơ thể và kháng ma pháp ở mức cao, có nguy cơ phát bệnh ma pháp nên bị cấm ở Nhật nhưng hợp pháp ở Chân Hàn Dân Quốc. |
 | 天竹露茶 | **Trà Thiên Trúc Lộ** | Dược trà | Loại trà thảo dược bày bán tại hiệu thuốc Đông y và thuốc ma pháp ở Busan mà Hiyori định mua mang theo. |
 | 魔法薬 | **Thuốc ma pháp** | Dược phẩm | Các loại thuốc bào chế từ nguyên liệu hoặc mang dược tính ma pháp; quy định hợp pháp hay hàng cấm tùy theo luật dược phẩm từng quốc gia. |
+| 球体関節人形 | **Búp bê khớp cầu** | Kỹ thuật / Tạo tác | Loại búp bê kích thước người thật có khớp nối hình cầu (như Sazarei-shi và đám người hầu trong dinh thự của Hatobato). |
 
 ---
 

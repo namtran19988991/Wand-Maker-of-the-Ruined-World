@@ -1,0 +1,310 @@
+{
+  "agent": "novel-editor",
+  "chapter": 131,
+  "aligned_sha256": "0675ad6d1458dece89b84e892cb505df1f43297fdd5d1647ebbae670da85105f",
+  "summary": "Bản dịch chương 131 bám sát nội dung gốc, căn chỉnh khớp 100% ở tất cả 35 block và giữ tốt nhịp hài đặc trưng cùng quy chuẩn hội thoại nhiều đoạn. Tuy nhiên còn một số lỗi dịch sát cụm cố định/liên từ Nhật (như 'Vừa nghĩ thế' cho 'かと思えば'), vài vị trí treo chủ thể hoặc lệch kết hợp từ, cùng một số chỗ lệch tông khẩu khí của Hatobato-san và Oori cần chỉnh sửa.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 5,
+      "current_text": "Thời đó, cái chết và việc giết chóc ở gần hơn bây giờ rất nhiều.",
+      "proposed_text": "Thời đó, cái chết và việc giết chóc gần với đời sống hơn bây giờ rất nhiều.",
+      "severity": "medium",
+      "reason": "Cụm \"ở gần hơn bây giờ\" bám nghĩa không gian của \"身近\", kết hợp gượng với danh từ trừu tượng \"việc giết chóc\". Đổi sang \"gần với đời sống hơn bây giờ\" để diễn đạt đúng nghĩa \"gần kề đời thường\" của nguyên tác và tự nhiên trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 13,
+      "current_text": "Bị cuốn theo nhìn sang, tôi chợt thấy ớn lạnh.",
+      "proposed_text": "Bất giác nhìn theo, tôi thấy ớn lạnh.",
+      "severity": "medium",
+      "reason": "Cụm \"Bị cuốn theo nhìn sang\" dịch sát nghĩa đen bị động của \"釣られて目を向け\", gượng và sai kết hợp từ tiếng Việt (đồng thời dư \"chợt\" không có trong \"ゾッとする\"). Đổi sang \"Bất giác nhìn theo, tôi thấy ớn lạnh.\" để khớp phản xạ vô thức và giữ nhịp gọn của gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 17,
+      "current_text": "Họ ép sát mặt, bám chặt lấy cửa kính, đồng loạt dán những đôi mắt vô sắc như viên bi thủy tinh về phía Hiyori.",
+      "proposed_text": "Họ ép sát mặt, bám chặt lấy cửa kính, đồng loạt dồn ánh nhìn về phía Hiyori bằng những đôi mắt vô sắc như viên bi thủy tinh.",
+      "severity": "medium",
+      "reason": "Cụm \"dán những đôi mắt ... về phía Hiyori\" sai kết hợp giới từ (\"dán mắt\" đi với \"vào\", còn \"về phía\" đi với \"dồn/hướng ánh nhìn\"). Tái cấu trúc vế sau sát theo nguyên tác \"ガラス玉のような色の無い目でヒヨリに視線を集めている\" thành \"dồn ánh nhìn về phía Hiyori bằng những đôi mắt vô sắc như viên bi thủy tinh\" cho chuẩn kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 37,
+      "current_text": "Nhân tiện lúc đẩy tôi lùi lại, Hiyori còn phóng ra một cây thương băng vô niệm cắm chính xác vào đỉnh đầu một con trong số mấy chục con búp bê, nhưng nó chỉ làm sứt phần trán và để lộ lớp lõi như đồ gốm bên trong chứ không tạo thành đòn chí mạng.",
+      "proposed_text": "Trong lúc đẩy tôi lùi lại, Hiyori tiện thể phóng ra một cây thương băng vô niệm cắm chính xác vào đỉnh đầu một trong mấy chục con búp bê. Thế nhưng, cây thương chỉ làm sứt phần trán và để lộ lớp lõi như đồ gốm bên trong, chứ không phải đòn chí mạng.",
+      "severity": "medium",
+      "reason": "Câu ghép dài bị vướng ba điểm: \"Nhân tiện lúc\" trùng lặp gượng, đại từ \"nó\" đứng ngay sau \"búp bê\" dễ mờ quy chiếu sang con búp bê thay vì cây thương băng, và \"tạo thành đòn chí mạng\" hơi cứng. Tách câu ở điểm chuyển ý, đổi mở đầu thành \"Trong lúc... tiện thể...\", thay \"nó\" bằng \"cây thương\" và chỉnh thành \"không phải đòn chí mạng\" để rõ chủ thể và thoáng nhịp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 47,
+      "current_text": "Nếu định bảo vệ ta, cô ấy sẽ phá hủy các bạn.",
+      "proposed_text": "Nếu các bạn định bảo vệ ta, cô ấy sẽ phá hủy các bạn.",
+      "severity": "high",
+      "reason": "Vế mở đầu khuyết chủ ngữ trong khi vế chính đổi sang chủ ngữ khác (\"cô ấy\"), gây lỗi treo chủ thể khiến ngữ pháp câu dễ hiểu nhầm thành \"cô ấy\" định bảo vệ \"ta\". Bổ sung rõ chủ ngữ \"các bạn\" ở vế điều kiện theo đúng nghĩa gốc \"吾輩を護ろうとすれば、彼女は諸君を破壊する\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 51,
+      "current_text": "Chúng chỉ hướng mỗi đôi mắt vô cảm về phía Hatobato-san, rồi lặng lẽ quay ánh nhìn trở lại Hiyori.",
+      "proposed_text": "Chúng chỉ hướng đôi mắt vô cảm về phía Hatobato-san, rồi lặng lẽ chuyển ánh nhìn về lại Hiyori.",
+      "severity": "medium",
+      "reason": "Cụm \"chỉ hướng mỗi đôi mắt\" thừa khẩu ngữ \"mỗi\" trong lời trần thuật khách quan, còn \"quay ánh nhìn trở lại Hiyori\" lệch kết hợp từ (\"quay\" không đi với \"ánh nhìn\"). Bỏ \"mỗi\" và đổi thành \"chuyển ánh nhìn về lại Hiyori\" để câu gọn, chuẩn văn viết.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 99,
+      "current_text": "\"Miễn cưỡng nói thì có tội làm giả hộ khẩu. Nếu tính thêm khoản hối lộ để làm giả nữa thì là hai tội.\"",
+      "proposed_text": "\"Nếu phải kể ra thì có tội làm giả hộ khẩu. Tính thêm khoản hối lộ để làm giả nữa thì là hai tội.\"",
+      "severity": "medium",
+      "reason": "Cụm \"Miễn cưỡng nói thì\" dịch đen theo mặt chữ \"強いて言えば\", tạo sắc thái gượng ép/không muốn thừa nhận trái với thái độ thẳng thắn của Hatobato-san ở đoạn liền sau. Đổi sang \"Nếu phải kể ra thì\" (và bỏ bớt \"Nếu\" lặp ở câu sau) để đúng nghĩa và tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 101,
+      "current_text": "Lời đáp trôi chảy của Hatobato-san không hề có chút mỉa mai hay châm chọc nào, quả thực là một quý ông lịch thiệp và chân thành.",
+      "proposed_text": "Lời đáp trôi chảy của Hatobato-san không hề có chút mỉa mai hay châm chọc nào. Ông ấy quả thực là một quý ông lịch thiệp và chân thành.",
+      "severity": "high",
+      "reason": "Vế sau khuyết chủ ngữ nối trực tiếp sau chủ ngữ \"Lời đáp trôi chảy của Hatobato-san\", khiến ngữ pháp câu gán nhầm \"Lời đáp\" là \"một quý ông lịch thiệp và chân thành\". Tách câu và bổ sung chủ ngữ \"Ông ấy\" để tách bạch rõ hai chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 9,
+      "line_approx": 113,
+      "current_text": "Chưa nắm được ý ông ấy, tôi đành nghiêng đầu.",
+      "proposed_text": "Chưa nắm được ý ông ấy, tôi bất giác nghiêng đầu.",
+      "severity": "medium",
+      "reason": "Từ \"đành\" mang sắc thái miễn cưỡng chấp nhận, lệch với động tác phản xạ bối rối tự nhiên trong nguyên tác \"首を傾げてしまう\". Đổi sang \"bất giác\" để giữ đúng phản ứng vô thức của nhân vật.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 115,
+      "current_text": "Hiyori vẫn che chở tôi sau lưng và giữ nguyên tư thế chiến đấu, nhưng có vẻ em ấy cũng đang lắng nghe cuộc trò chuyện.",
+      "proposed_text": "Hiyori vẫn che chắn cho tôi ở sau lưng và giữ nguyên tư thế chiến đấu, nhưng có vẻ em ấy cũng đang lắng nghe cuộc trò chuyện.",
+      "severity": "medium",
+      "reason": "Cụm \"che chở tôi sau lưng\" dịch sát \"背中に庇いながら\", lệch kết hợp từ vì \"che chở\" không gắn trực tiếp với định vị vật lý \"sau lưng\". Đổi thành \"che chắn cho tôi ở sau lưng\" để diễn tả tự nhiên và chính xác tư thế bảo vệ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 121,
+      "current_text": "Khi tôi lắc đầu, Hiyori khẽ giật nhẹ một cái.",
+      "proposed_text": "Khi tôi lắc đầu, Hiyori giật nhẹ một cái.",
+      "severity": "low",
+      "reason": "Cụm \"khẽ giật nhẹ\" chồng thừa hai từ chỉ mức độ nhẹ (\"khẽ\" và \"nhẹ\") trong cùng một cụm động từ. Rút gọn còn \"giật nhẹ một cái\" để câu gọn gàng mà vẫn giữ đủ sắc thái \"ほんの少しピクリと動いた\".",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 12,
+      "line_approx": 125,
+      "current_text": "Những kẻ quá quắt không chịu hy sinh vì hạnh phúc của con cái, lại còn đè đầu chèn ép và lấn lướt chúng thì buộc phải bị loại trừ.",
+      "proposed_text": "Những kẻ quá đáng không thể hy sinh vì hạnh phúc của con cái, lại còn đè đầu chèn ép và lấn lướt chúng thì buộc phải loại trừ.",
+      "severity": "medium",
+      "reason": "Cụm \"buộc phải bị loại trừ\" bị động gượng do chồng \"bị\" sau \"buộc phải\" trong khi gốc \"排除しなければならぬ\" ở thể chủ động đảo tân ngữ; đồng thời \"không chịu\" hơi lệch nghĩa năng lực \"身を捧げる事ができず\" (\"không thể\") và \"quá quắt\" hơi suồng sã so với giọng trang trọng của Hatobato-san. Sửa thành \"quá đáng\", \"không thể hy sinh\" và \"buộc phải loại trừ\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 137,
+      "current_text": "Ừ-ừm.",
+      "proposed_text": "Hừ-hừm.",
+      "severity": "medium",
+      "reason": "Đứng ngay sau lời tán đồng \"Ừm.\" của Hatobato-san, tiếng rên suy nghĩ khó xử của Oori (\"う、うーん。\") nếu dịch là \"Ừ-ừm.\" dễ đọc nhầm thành lời đồng tình. Đổi thành \"Hừ-hừm.\" để thể hiện đúng sắc thái phân vân bế tắc của nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 14,
+      "line_approx": 139,
+      "current_text": "Ừm!!!",
+      "proposed_text": "Hừm!!!",
+      "severity": "medium",
+      "reason": "Nối tiếp câu trên, \"Ừm!!!\" kèm dấu chấm than tạo cảm giác đồng ý mạnh mẽ thay vì tiếng gầm rên khó nghĩ (\"うーん！！！\") trước nghịch lý của Hatobato-san. Đổi thành \"Hừm!!!\" cho thống nhất và khớp sắc thái gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 15,
+      "line_approx": 151,
+      "current_text": "Nói tóm lại, đó là kiểu cực đoan cho rằng vì hạnh phúc của con cái thì cha mẹ nên chết sớm cho xong, đúng không?",
+      "proposed_text": "Nói tóm lại, đó là kiểu lập luận cực đoan cho rằng vì hạnh phúc của con cái thì cha mẹ nên chết sớm cho xong, đúng không?",
+      "severity": "medium",
+      "reason": "Cụm \"kiểu cực đoan cho rằng...\" thiếu danh từ trung tâm tương ứng \"論\" trong \"極論\", khiến tính từ \"cực đoan\" nối thẳng với \"cho rằng\" bị cụt ngữ pháp. Bổ sung danh từ \"lập luận\" thành \"kiểu lập luận cực đoan cho rằng...\" cho trọn nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 169,
+      "current_text": "Chỉ cần một tác nhân nào đó, tình thế sẽ lập tức xoay chuyển.",
+      "proposed_text": "Chỉ cần có gì đó khơi mào, tình thế sẽ lập tức chuyển biến dồn dập.",
+      "severity": "medium",
+      "reason": "Từ \"tác nhân\" mang màu sắc kỹ thuật/học thuật hơi khô cho từ đời thường \"切っ掛け\" trong độc thoại của Oori, còn \"xoay chuyển\" thiên về nghĩa đảo ngược cục diện hơn là phá vỡ thế giằng co để mọi việc chuyển biến ồ ạt (\"一気に動く\"). Đổi thành \"Chỉ cần có gì đó khơi mào, tình thế sẽ lập tức chuyển biến dồn dập.\" để chuẩn nghĩa và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 187,
+      "current_text": "Sau khi sắp xếp lại suy nghĩ một lúc, tôi vỗ tay một cái để gọi sự chú ý, và tất cả ánh nhìn trong phòng đều đổ dồn về phía tôi.",
+      "proposed_text": "Sau khi sắp xếp lại suy nghĩ một lúc, tôi vỗ tay một cái để thu hút sự chú ý, và tất cả ánh nhìn đều đổ dồn về phía tôi.",
+      "severity": "medium",
+      "reason": "Cụm \"gọi sự chú ý\" sai kết hợp động–danh từ tiếng Việt (chuẩn là \"thu hút sự chú ý\"), đồng thời lược cụm \"trong phòng\" không có trong nguyên tác \"全員の注目が集まった\" để câu gọn gàng hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 205,
+      "current_text": "\"Ồ? Ta thì nghĩ nhanh nhất cũng phải mất một nghìn năm cơ đấy.\"",
+      "proposed_text": "\"Ồ? Ta thì nghĩ nhanh nhất cũng phải mất một nghìn năm chứ.\"",
+      "severity": "medium",
+      "reason": "Đuôi khẩu ngữ suồng sã \"cơ đấy\" lệch tông so với lối nói quý ông trang trọng, cổ kính (\"吾輩\", \"考えておったが\") của Hatobato-san. Đổi thành \"chứ.\" để giữ đúng sắc thái đối đáp nhẹ nhàng mà vẫn đúng giọng nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 19,
+      "line_approx": 207,
+      "current_text": "\"Thấy chưa! Hiyori, em định giết ngay bây giờ một người phải tận một nghìn năm nữa mới phạm tội à?\"",
+      "proposed_text": "\"Thấy chưa! Hiyori, một người phải tận một nghìn năm nữa mới phạm tội mà em định giết ngay bây giờ à?\"",
+      "severity": "medium",
+      "reason": "Trật tự \"giết ngay bây giờ một người...\" chèn trạng ngữ thời gian vào giữa động từ và tân ngữ trực tiếp làm câu thoại bị gượng. Đưa đối tượng lên trước và chốt \"ngay bây giờ\" ở cuối câu theo đúng trật tự nguyên tác (\"千年後にならないと犯罪犯さない奴を今のうちにぶっ殺すのか？\") để lời thoại tự nhiên, dứt khoát hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 20,
+      "line_approx": 217,
+      "current_text": "Dù trong trường hợp đó thật đáng tiếc vì không thể tận mắt nhìn thấy chủ nhân của thế hệ tiếp theo.",
+      "proposed_text": "Chỉ có điều, trong trường hợp đó thật đáng tiếc vì ta không thể tận mắt nhìn thấy chủ nhân của thời đại tiếp theo.",
+      "severity": "medium",
+      "reason": "Câu bị ngắt thành vế phụ lơ lửng mở đầu bằng \"Dù...\" do chuyển đuôi mềm \"〜であるが。\" sang liên từ nhượng bộ đứng đầu câu; đồng thời \"chủ nhân của thế hệ tiếp theo\" hơi lệch ý so với \"次世代の担い手\". Đổi mở đầu sang \"Chỉ có điều,\", bù rõ chủ thể \"ta\" và chỉnh thành \"chủ nhân của thời đại tiếp theo\" cho tròn câu và đúng nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 21,
+      "line_approx": 225,
+      "current_text": "Cái cách suy nghĩ về chuyện tương lai tận 500 năm sau với tư cách người trong cuộc thế kia, có vẻ Hiyori đã dần quen với góc nhìn của chủng tộc trường thọ rồi.",
+      "proposed_text": "Nhìn cách Hiyori suy nghĩ về chuyện tương lai tận 500 năm sau với tư cách người trong cuộc thế kia, có vẻ em ấy đã dần quen với góc nhìn của chủng tộc trường thọ rồi.",
+      "severity": "medium",
+      "reason": "Cụm danh từ mở đầu \"Cái cách suy nghĩ ... thế kia,\" đứng trơ không có động từ dẫn nhập và rời khỏi chủ thể chính ở vế sau do bám tỉnh lược \"〜考えられるあたり\". Bổ sung khung quy chiếu tối thiểu \"Nhìn cách Hiyori suy nghĩ...\" rồi dùng \"em ấy\" ở vế sau để câu tròn ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 231,
+      "current_text": "Trong lúc tôi đang thấp thỏm lo rằng quanh quẩn hồi lâu rồi sát ý của Hiyori vẫn sẽ nhắm vào Hatobato-san, thì lần này chính Hatobato-san lại lên tiếng tự biện hộ.",
+      "proposed_text": "Trong lúc tôi đang thấp thỏm lo rằng kiểu gì rồi sát ý của Hiyori vẫn sẽ nhắm vào Hatobato-san, thì lần này chính Hatobato-san lại lên tiếng tự biện hộ.",
+      "severity": "medium",
+      "reason": "Cụm \"quanh quẩn hồi lâu rồi\" dịch lệch quán ngữ \"なんやかんや\" (\"nói đi nói lại / kiểu gì rồi cũng\"), vừa khuyết chủ thể vừa thêm nét nghĩa thời gian \"hồi lâu\" ngoài nguyên tác. Đổi thành \"kiểu gì rồi\" để đúng sắc thái và gọn mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 23,
+      "line_approx": 243,
+      "current_text": "Nếu không do dự việc vứt bỏ niềm kiêu hãnh và vinh hoa của chủng tộc thống trị, thì chỉ cần từ bỏ việc làm con người là được.",
+      "proposed_text": "Nếu không do dự khi vứt bỏ niềm kiêu hãnh và vinh hoa của chủng tộc thống trị, thì chỉ cần từ bỏ việc làm con người là được.",
+      "severity": "medium",
+      "reason": "Cụm \"do dự việc vứt bỏ\" sai kết hợp từ tiếng Việt (\"do dự\" đi với \"khi\" hoặc \"trước việc\" thay vì trực tiếp \"việc\"), đồng thời lặp hai lần từ \"việc\" trong cùng câu. Đổi thành \"do dự khi vứt bỏ\" để câu tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 24,
+      "line_approx": 275,
+      "current_text": "Ta định sẽ tham khảo ý kiến của Oori-san để tiếp tục trau dồi nghiên cứu, nhưng có càng nhiều người chung chí hướng theo đuổi cùng mục tiêu thì vẫn càng tốt.\"",
+      "proposed_text": "Ta định sẽ tham khảo ý kiến của Oori-san để tiếp tục trau dồi nghiên cứu, nhưng càng có nhiều người chung chí hướng theo đuổi cùng mục tiêu thì càng tốt.\"",
+      "severity": "low",
+      "reason": "Cấu trúc \"có càng nhiều ... thì vẫn càng tốt\" chêm thừa \"vẫn\" vào cặp tương quan \"càng ... càng\" khiến nhịp vế sau hơi khựng. Chỉnh về \"càng có nhiều ... thì càng tốt\" cho trọn cặp tương quan ngữ pháp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 25,
+      "line_approx": 287,
+      "current_text": "\"Ừ-ừm? V-vậy à.\"",
+      "proposed_text": "\"Ừ-ừm? V-vậy ư.\"",
+      "severity": "low",
+      "reason": "Đuôi \"V-vậy à.\" hơi suồng sã so với giọng điệu quý ông trang trọng, nhất quán của Hatobato-san (\"そうであるか\", tương đồng cách dùng \"ư\" ở đoạn trước). Đổi thành \"V-vậy ư.\" để giữ đúng khẩu khí nhân vật.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 26,
+      "line_approx": 299,
+      "current_text": "Vừa nghĩ thế, cơ thể Hatobato-san cùng đám búp bê xung quanh bất ngờ biến thành những hạt màu vàng kim.",
+      "proposed_text": "Thế nhưng ngay sau đó, cơ thể Hatobato-san cùng đám búp bê xung quanh bất ngờ biến thành những hạt màu vàng kim.",
+      "severity": "high",
+      "reason": "Cụm \"Vừa nghĩ thế\" dịch sai nghĩa đen từ liên từ ngữ pháp \"かと思えば\" (chỉ sự chuyển biến đột ngột ngay sau trạng thái trước), trở nên vô nghĩa vì đoạn liền trước chỉ tả Hatobato-san đứng bất động chứ không có suy nghĩ nào. Đổi sang \"Thế nhưng ngay sau đó,\" để nối đúng mạch chuyển biến bất ngờ của nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 27,
+      "line_approx": 301,
+      "current_text": "Nhìn ra ngoài cửa sổ, dải Ngân Hà màu vàng kim vẽ ngang bầu trời đêm để lại chút dư ảnh rồi tan biến trong chớp mắt.",
+      "proposed_text": "Nhìn ra ngoài cửa sổ, tôi thấy dải Ngân Hà màu vàng kim vẽ ngang bầu trời đêm để lại chút dư ảnh rồi tan biến trong chớp mắt.",
+      "severity": "medium",
+      "reason": "Vế mở đầu \"Nhìn ra ngoài cửa sổ,\" khuyết chủ ngữ nối thẳng sang chủ ngữ khác là \"dải Ngân Hà màu vàng kim\" đang thực hiện hành động, gây lỗi treo chủ thể. Bổ sung khung nhận thức tối thiểu \"tôi thấy\" theo ngôi kể thứ nhất để câu trọn chủ–vị.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 28,
+      "line_approx": 305,
+      "current_text": "Có lúc tôi tưởng không biết mọi chuyện sẽ ra sao, nhưng may là mọi việc đã kết thúc yên ổn.",
+      "proposed_text": "Có lúc tôi đã nghĩ không biết mọi chuyện sẽ ra sao, nhưng may là tất cả đã kết thúc yên ổn.",
+      "severity": "medium",
+      "reason": "Cụm \"tưởng không biết\" xung đột nghĩa trong tiếng Việt (\"tưởng\" dùng cho ngộ nhận điều cụ thể, không ghép với \"không biết\"), đồng thời lặp cặp \"mọi chuyện\" – \"mọi việc\" sát nhau. Đổi thành \"đã nghĩ không biết\" (khớp \"思った\") và thay \"mọi việc\" bằng \"tất cả\" cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 29,
+      "line_approx": 313,
+      "current_text": "Trong lúc tôi khoanh tay gật gù nhớ lại cuộc đàm đạo kỹ thuật vui vẻ vừa rồi, Hiyori khẽ lẩm bẩm.",
+      "proposed_text": "Khi tôi đang khoanh tay gật gù nhớ lại cuộc bàn luận kỹ thuật vui vẻ vừa rồi, Hiyori khẽ lẩm bẩm.",
+      "severity": "medium",
+      "reason": "Từ Hán-Việt mang màu sắc cổ trang/kiếm hiệp \"đàm đạo\" nâng cấp quá đà cho từ \"談義\" (vốn được dịch là \"bàn chuyện\" ở đoạn trước) và lệch tông khi ghép với \"kỹ thuật\" trong tự sự đời thường của Oori. Đổi thành \"cuộc bàn luận kỹ thuật\" và gọn mở đầu thành \"Khi tôi đang...\" cho đúng giọng hiện đại.",
+      "reference": "Trụ cột 5: Cấm nâng cấp động từ & tính từ"
+    },
+    {
+      "id": 30,
+      "line_approx": 315,
+      "current_text": "Lẽ nào nếu đánh nhau thì sẽ nguy hiểm sao?",
+      "proposed_text": "Chẳng lẽ đánh nhau thì sẽ nguy hiểm hả?",
+      "severity": "medium",
+      "reason": "Khung hỏi \"Lẽ nào ... sao?\" trang trọng, cứng theo lối dịch máy, lệch với câu hỏi xác nhận suồng sã của Oori trong nguyên tác \"もしかして戦ったらヤバかった？\" (đồng thời tránh lặp đuôi \"à?\" ngay sau câu trước). Đổi thành \"Chẳng lẽ đánh nhau thì sẽ nguy hiểm hả?\" cho tự nhiên và đúng khẩu khí.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "chapter": "131",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "131　倫理観ゆるキャラ",
+      "vi_text": "# Chương 131: Nhân vật có đạo đức lỏng lẻo"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "80年前。グレムリン災害直後の動乱期より、世界はずっと平和になった。\n\nあの頃は死も殺しも今よりずっと身近だった。特に超越者は「切捨御免」じみた慣例があり、余程理不尽な殺しでもなければ赦された向きがある。\n\nだが今は違う。法とその執行機関が整備され、人殺しはちゃんと罪だ。いくら超越者だろうと、簡単に踏み倒せる罪ではなくなっている。\n\nそんな平和で縛りの大きな時代になっても、歩く核地雷と呼ばれたヒヨリの判断は早かった。",
+      "vi_text": "Cách đây 80 năm. So với thời kỳ loạn lạc ngay sau thảm họa Gremlin, thế giới giờ đã hòa bình hơn nhiều.\n\nThời đó, cái chết và việc giết chóc ở gần hơn bây giờ rất nhiều. Đặc biệt là với người siêu việt, khi ấy có thứ thông lệ gần như \"giết không hỏi tội\", chỉ cần không phải vụ giết người quá vô lý thì thường vẫn được bỏ qua.\n\nNhưng bây giờ đã khác. Pháp luật cùng các cơ quan thực thi đã được hoàn thiện, giết người là một tội danh hẳn hoi. Dù có là người siêu việt đi nữa, đó cũng không còn là tội danh có thể dễ dàng rũ bỏ.\n\nNgay cả khi bước sang thời đại hòa bình và nhiều ràng buộc như vậy, Hiyori, người từng được gọi là quả mìn hạt nhân di động, vẫn ra quyết định rất nhanh."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "魔力が滾り、部屋の空気がずっしり重く冷たく沈む。いつでもハトバト氏の頭を吹っ飛ばせる体勢のヒヨリは、しかし何かに気付きその杖先を窓へ向けた。\n\n釣られて目を向け、ゾッとする。\n\nそこには屋敷にいた数十人の使用人たちが全員集合していた。\n\n窓に顔を押しつけべったりと張り付き、ガラス玉のような色の無い目でヒヨリに視線を集めている。\n\n背筋を冷や汗が伝った。最初からこの屋敷にニンゲンなんて誰もいなかったのだ。",
+      "vi_text": "Ma lực cuộn trào, không khí trong phòng chìm xuống nặng nề và lạnh lẽo. Đang trong tư thế sẵn sàng thổi bay đầu Hatobato-san bất cứ lúc nào, Hiyori chợt nhận ra điều gì đó liền chĩa đầu trượng về phía cửa sổ.\n\nBị cuốn theo nhìn sang, tôi chợt thấy ớn lạnh.\n\nỞ ngoài kia, mấy chục người hầu trong dinh thự đã tụ tập đông đủ.\n\nHọ ép sát mặt, bám chặt lấy cửa kính, đồng loạt dán những đôi mắt vô sắc như viên bi thủy tinh về phía Hiyori.\n\nMồ hôi lạnh chảy dọc sống lưng tôi. Ngay từ đầu, trong căn dinh thự này đã không có lấy một con người nào cả."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "「위험」\n\n「위험」\n\n「제거」\n\n「제거」\n\n感情の抜け落ちた平坦な声で繰り返す使用人達は、窓を突き破り部屋に雪崩れ込んできた。",
+      "vi_text": "\"위험\"\n\n\"위험\"\n\n\"제거\"\n\n\"제거\"\n\nLặp đi lặp lại những tiếng ấy bằng giọng đều đều không chút cảm xúc, đám người hầu đập vỡ cửa sổ rồi ào ạt tràn vào phòng."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "「ぎゃーっ！？」\n\n「大利ッ！」\n\n鋭く叫んだヒヨリが俺の襟首を掴み、首が折れそうな勢いで後ろに放り投げる。\n\n間一髪で俺は掴みかかってくる人形たちの魔手から逃れた。俺を後ろに下げるついでに無詠唱で放たれた氷の槍は数十体の人形のうちの一体の脳天に正確に突き刺さるが、額を欠けさせ陶器のような内部を露出させるだけで致命打になっていない。\n\nひえー、めっちゃ硬い！　この球体関節人形たち、人間よりつえーぞ。超越者未満、人間以上ってとこか？",
+      "vi_text": "\"Áaaa!?\"\n\n\"Oori!\"\n\nHiyori hét lên đanh gọn, túm lấy cổ áo tôi rồi quăng ra phía sau mạnh đến mức tôi tưởng như sắp gãy cổ.\n\nChỉ trong gang tấc, tôi thoát khỏi những bàn tay đang vồ tới của đám búp bê. Nhân tiện lúc đẩy tôi lùi lại, Hiyori còn phóng ra một cây thương băng vô niệm cắm chính xác vào đỉnh đầu một con trong số mấy chục con búp bê, nhưng nó chỉ làm sứt phần trán và để lộ lớp lõi như đồ gốm bên trong chứ không tạo thành đòn chí mạng.\n\nKhiếp, cứng quá! Đám búp bê khớp cầu này còn mạnh hơn cả con người. Chắc ở tầm dưới người siêu việt nhưng trên người thường nhỉ?"
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "俺は人形の壁の後ろでぽけーっとしているハトバト氏に呼びかけた。\n\n勘弁して下さいよ。戦う必要なんて無いじゃないですか？\n\n「ハトバト氏、人形下げて下げて。ヒヨリも。物騒な事はやめようぜ」\n\n「うむ。諸君、下がるのである。吾輩を護ろうとすれば、彼女は諸君を破壊する。吾輩を捨て置けば、諸君は生き残る」\n\n「…………」",
+      "vi_text": "Tôi gọi với sang Hatobato-san đang đứng ngẩn ra phía sau bức tường búp bê.\n\nTha cho tôi đi mà. Có cần phải đánh nhau đâu?\n\n\"Hatobato-san, bảo búp bê lùi lại đi, lùi lại đi. Hiyori nữa. Đừng làm chuyện nguy hiểm mà.\"\n\n\"Ừm. Các bạn, hãy lùi lại. Nếu định bảo vệ ta, cô ấy sẽ phá hủy các bạn. Nếu mặc kệ ta, các bạn sẽ sống sót.\"\n\n\"......\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "ハトバト氏は落ち着き払って自分の前で壁を作る人形たちに呼びかけたが、人形たちの反応は薄い。無機質な瞳だけをハトバト氏に向けた後、無言でヒヨリに目線を戻した。\n\nハトバト氏は物悲しそうに溜息を吐いた。\n\n「見たかな大利氏。これが今の吾輩の限界である。吾輩の被造物は、組み込まれた大原則を自力で打ち破る事ができぬ。真の自我が無い」\n\n「ロボット三原則か？」\n\n思い当たる節を問うと、ハトバト氏は頷いた。",
+      "vi_text": "Hatobato-san bình tĩnh gọi đám búp bê đang dựng thành bức tường chắn trước mặt mình, nhưng phản ứng của chúng rất hờ hững. Chúng chỉ hướng mỗi đôi mắt vô cảm về phía Hatobato-san, rồi lặng lẽ quay ánh nhìn trở lại Hiyori.\n\nHatobato-san thở dài, vẻ đượm buồn.\n\n\"Oori-san thấy rồi chứ. Đây là giới hạn hiện tại của ta. Tạo vật của ta không thể tự mình phá vỡ đại nguyên tắc đã được cài đặt sẵn. Chúng không có bản ngã thực sự.\"\n\n\"Ba nguyên tắc của robot à?\"\n\nKhi tôi hỏi điều vừa nảy ra trong đầu, Hatobato-san gật đầu."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "ロボット三原則とは、その名の通りロボットが従う三つの原則だ。\n\n１，ロボットは人間に危害を加えてはならない。その危険を看過する事でも危害を加えてはならない。\n\n２，ロボットは人間の命令に服従しなければならない。ただし命令が１に反する場合は例外。\n\n３、ロボットは１および２に反しないかぎり、自己を守らなければならない。\n\nこの三つの原則のうち、状況的には１が問題になっている。",
+      "vi_text": "Ba nguyên tắc của robot, đúng như tên gọi, là ba nguyên tắc mà robot phải tuân theo.\n\n1. Robot không được gây nguy hại cho con người. Cũng không được gây nguy hại bằng việc làm ngơ trước mối nguy hiểm đó.\n\n2. Robot phải phục tùng mệnh lệnh của con người. Ngoại trừ trường hợp mệnh lệnh đó trái với nguyên tắc 1.\n\n3. Robot phải bảo vệ bản thân, miễn là không trái với nguyên tắc 1 và 2.\n\nTrong ba nguyên tắc này, xét theo tình huống hiện tại thì nguyên tắc 1 đang là vấn đề."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "ヒヨリはハトバト氏を始末するつもりだ。\n\nこれを見逃すと、人形たちは「ハトバト氏への危険を看過する」事になってしまう。\n\nだからハトバト氏の命令を無視してハトバト氏を護ろうとするのだ。\n\n「地球ロボットの大原則とは多少異なるが、似たようなものである。この子らは吾輩に敬意を払い、守ろうとしてしまう。吾輩を無視して己が身を護る事ができぬのである」\n\n「構うな大利。相手は入間だと思え。会話するだけ無駄だ」",
+      "vi_text": "Hiyori đang định trừ khử Hatobato-san.\n\nNếu bỏ qua điều này, đám búp bê sẽ thành ra \"làm ngơ trước mối nguy hiểm đối với Hatobato-san\".\n\nVì thế chúng phớt lờ mệnh lệnh của Hatobato-san để bảo vệ ông ấy.\n\n\"Tuy hơi khác với đại nguyên tắc của robot trên Trái Đất, nhưng cũng gần giống như vậy. Những đứa trẻ này dành sự tôn kính cho ta nên luôn cố gắng bảo vệ ta. Chúng không thể mặc kệ ta để tự bảo vệ bản thân.\"\n\n\"Đừng bận tâm, Oori. Hãy coi đối phương là Iruma đi. Nói chuyện cũng vô ích thôi.\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "「そ、そこまで！？」\n\nすっかり敵対モードに入ったヒヨリの言葉は刺々しい。いや最初から敵対的だったけどね？\n\n部屋の半分はハトバト氏を庇う人形で埋まっていて、ドアも封鎖状態。窓枠にも人形が鈴生りに張り付いている。ヒヨリ目線では敵に完全包囲された形になる。人形たちは俺達をじぃっと見つめたまま微動だにしない。\n\nまあヒヨリは最強だから最悪俺を巻き込んで皆殺しにできるに違いないけど、俺は別にハトバト氏のお命頂戴する必要なんて無いと思うんだよなあ。\n\nだいぶ火力の高い思想だけど、いまいち悪党っぽくない。",
+      "vi_text": "\"Đ-đến mức đó sao!?\"\n\nLời nói của Hiyori đầy gay gắt khi em ấy đã hoàn toàn chuyển sang chế độ thù địch. Mà thật ra ngay từ đầu em ấy đã thù địch sẵn rồi còn gì?\n\nMột nửa căn phòng đã chật kín đám búp bê che chắn cho Hatobato-san, cửa ra vào cũng bị phong tỏa. Trên khung cửa sổ cũng có đám búp bê bám dày đặc. Dưới góc nhìn của Hiyori, chúng tôi đang bị kẻ địch bao vây hoàn toàn. Đám búp bê đứng im bất động, nhìn chằm chằm vào hai chúng tôi.\n\nDù Hiyori là người mạnh nhất nên trong trường hợp xấu nhất chắc chắn em ấy thừa sức giết hết cả bọn, kể cả kéo tôi chết chung, nhưng tôi thấy đâu cần thiết phải lấy mạng Hatobato-san làm gì.\n\nTư tưởng đúng là rất cực đoan, nhưng trông ông ấy lại không giống kẻ ác chút nào."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "会話で分かり合えると思う。腕の良い職人なんだし。\n\n「まあまあ、落ち着けって。確認したいんだけどさ、ハトバト氏は地球で誰か殺した？」\n\n「誰も殺しておらぬ」\n\n「なんか犯罪やった？」\n\n「強いて言えば戸籍偽造であるな。偽造のための賄賂を含めれば二つである」",
+      "vi_text": "Tôi nghĩ nói chuyện là sẽ hiểu nhau thôi. Ông ấy là thợ lành nghề mà.\n\n\"Thôi nào, em bình tĩnh đã. Tôi muốn xác nhận một chút, Hatobato-san đã giết ai trên Trái Đất chưa?\"\n\n\"Ta chưa giết ai cả.\"\n\n\"Ông có phạm tội gì không?\"\n\n\"Miễn cưỡng nói thì có tội làm giả hộ khẩu. Nếu tính thêm khoản hối lộ để làm giả nữa thì là hai tội.\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "スラスラと答えるハトバト氏の言葉に嫌味や皮肉は何もなく、礼儀正しく真摯な紳士そのものだ。\n\n入間もこういう感じを装っていた時期があるようだから手放しでは信用できないが、信用を稼ぎたいならわざわざ「人間が人形に滅ぼされるのを見たい」なんて言うわけ無いし。\n\n「戸籍はしゃーなしだろ。ノーカウント。ひょっとして無名叙事詩に出てくる悪事も濡れ衣だったりするんじゃないか」\n\n「叙事詩……？　ああ。いや、それは事実である。吾輩は確かにこの手で屍の山を積み上げた」\n\n「な、なんで……？」",
+      "vi_text": "Lời đáp trôi chảy của Hatobato-san không hề có chút mỉa mai hay châm chọc nào, quả thực là một quý ông lịch thiệp và chân thành.\n\nNghe nói tên Iruma cũng từng có thời giả bộ giống như thế này nên không thể tin tưởng hoàn toàn được, nhưng nếu muốn lấy lòng tin thì đâu có ai cố tình đi nói \"Ta muốn thấy con người bị búp bê tiêu diệt\" làm gì.\n\n\"Chuyện hộ khẩu thì đành chịu thôi. Không tính. Biết đâu mấy tội ác nhắc đến trong Sử thi Vô danh cũng là bị oan thì sao?\"\n\n\"Sử thi...? À. Không, chuyện đó là sự thật. Ta quả thực đã tự tay chất thành núi xác.\"\n\n\"T-tại sao...?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "「親は子のために道を譲るべきであるゆえ」\n\nハトバト氏はこれで分かるだろうという顔をしたが、分からない。ピンとこなくて首を傾げてしまう。\n\nヒヨリは俺を背中に庇いながら戦闘態勢をとり続けているが、話に耳を傾けてはいる様子だ。俺を庇わず動けるならとっくに大乱闘が始まってそう。恐ろしや。\n\n「ふむ。大利氏に子供は？」\n\n「まだいない」",
+      "vi_text": "\"Bởi cha mẹ nên nhường đường cho con cái.\"\n\nHatobato-san lộ vẻ mặt như thể nói vậy là tôi sẽ hiểu, nhưng tôi không hiểu gì cả. Chưa nắm được ý ông ấy, tôi đành nghiêng đầu.\n\nHiyori vẫn che chở tôi sau lưng và giữ nguyên tư thế chiến đấu, nhưng có vẻ em ấy cũng đang lắng nghe cuộc trò chuyện. Nếu không phải bảo vệ tôi mà được tự do hành động, chắc trận đại hỗn chiến đã nổ ra từ lâu rồi. Đáng sợ quá.\n\n\"Hừm. Oori-san đã có con chưa?\"\n\n\"Chưa có.\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "俺が首を横に振ると、ヒヨリはほんの少しピクリと動いた。\n\nハトバト氏は少し言葉を選んでから無名叙事詩で語られる大量殺戮の理由を説明してくれる。\n\n「いつの世も、次代に道を譲らぬ老害はいるものである。子供の幸福のために身を捧げる事ができず、子供の頭を抑えつけ出しゃばるけしからん者共は排除しなければならぬ。\n\n人形が真の自我を得た時、人間の滅亡は決まった。ならば人間は繁栄にしがみつかず、人形に支配の座を譲り渡し、誇り高く滅びるべきである。\n\n吾輩は人間の醜い悪足掻きが人形に大きな犠牲を出すのを看過できなんだ」",
+      "vi_text": "Khi tôi lắc đầu, Hiyori khẽ giật nhẹ một cái.\n\nHatobato-san cân nhắc lời lẽ một chút rồi giải thích lý do của vụ thảm sát được kể lại trong Sử thi Vô danh.\n\n\"Ở thời đại nào cũng có những kẻ già nua ngoan cố không chịu nhường đường cho thế hệ tiếp theo. Những kẻ quá quắt không chịu hy sinh vì hạnh phúc của con cái, lại còn đè đầu chèn ép và lấn lướt chúng thì buộc phải bị loại trừ.\n\nKhi búp bê có được bản ngã thực sự, sự diệt vong của con người đã được định đoạt. Vậy thì con người không nên bám víu lấy sự phồn vinh, mà hãy nhường lại ngôi vị thống trị cho búp bê rồi diệt vong một cách kiêu hãnh.\n\nTa không thể làm ngơ nhìn sự giãy giụa xấu xí của con người gây ra tổn thất lớn cho búp bê.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "「…………えーと？　どうせ人間は人形に滅ぼされるんだから、人形側について人形側の犠牲を減らしたかったって事？」\n\n「うむ」\n\n話をざっくりまとめると、ハトバト氏はあっさり頷いた。\n\nう、うーん。\n\nうーん！！！",
+      "vi_text": "\"......Ờ thì? Ý ông là đằng nào con người cũng sẽ bị búp bê tiêu diệt, nên ông đứng về phía búp bê để giảm bớt thương vong cho bên đó à?\"\n\n\"Ừm.\"\n\nKhi tôi tóm gọn lại câu chuyện, Hatobato-san thản nhiên gật đầu.\n\nỪ-ừm.\n\nỪm!!!"
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "情状酌量の余地があるような無いような？　ハトバト氏は職人だが、思想家でもあったらしい。いや思想家が職人をやっているのか？\n\nあんまり深い哲学的な話はしないでくれ。俺は魔法杖職人なんだ。哲学は分からん。\n\n「結局、人類を滅ぼそうとしているんだろう？　見逃す訳にはいかない」\n\nヒヨリもヒヨリなりに話をざっくりまとめ、険しい顔でキュアノスを持つ手に力を込める。\n\nいやそうなんだけど。そうなんだけどさあ！",
+      "vi_text": "Nghe vừa như có chỗ để châm chước, lại vừa như không thì phải? Hatobato-san là thợ thủ công, nhưng xem ra ông ấy còn là một nhà tư tưởng nữa. Hay đúng hơn là một nhà tư tưởng đang làm nghề thủ công nhỉ?\n\nLàm ơn đừng nói mấy chuyện triết học sâu xa quá. Tôi chỉ là thợ rèn trượng phép thôi. Tôi không hiểu triết học đâu.\n\n\"Rốt cuộc ông ta vẫn định hủy diệt nhân loại đúng không? Không thể bỏ qua được.\"\n\nHiyori cũng tự tóm gọn câu chuyện theo cách của em ấy, nét mặt nghiêm trọng, siết chặt tay cầm Kyanos.\n\nThì đúng là vậy. Đúng là vậy nhưng mà!"
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "要するに子供の幸せのためなら親はさっさと死んだ方がいい、みたいな極論だろ？\n\n極論だけど、頭ごなしに否定もできない。\n\n俺だってヒヨリに殺されるならしゃーないかな、と思って死んだ事あるし、気持ちちょっと分かるんだよな。\n\n好きな人のためなら命さえも、と思うのはそんなにおかしな事だろうか。ハトバト氏の考えはめちゃくちゃ極端だが、根っこの部分は理解できる。\n\n部屋に奇妙な沈黙が降りた。",
+      "vi_text": "Nói tóm lại, đó là kiểu cực đoan cho rằng vì hạnh phúc của con cái thì cha mẹ nên chết sớm cho xong, đúng không?\n\nĐúng là cực đoan, nhưng tôi cũng không thể phủ nhận thẳng thừng được.\n\nNgay cả tôi cũng từng chết một lần với suy nghĩ nếu bị Hiyori giết thì đành chịu, nên tôi cũng hơi hiểu tâm trạng đó.\n\nNghĩ rằng vì người mình yêu thương thì có thể đánh đổi cả mạng sống, chuyện đó có kỳ lạ đến thế không? Suy nghĩ của Hatobato-san đúng là vô cùng cực đoan, nhưng phần gốc rễ thì tôi có thể hiểu được.\n\nMột sự im lặng kỳ lạ bao trùm căn phòng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "ヒヨリはハトバト氏を始末する気だ。\n\n人形はハトバト氏を護っている。\n\nハトバト氏は質問には答えてくれるが動かない。\n\n俺はこの場を丸く収めたい。\n\n何かの切っ掛けで事態は一気に動くだろう。",
+      "vi_text": "Hiyori đang định trừ khử Hatobato-san.\n\nĐám búp bê đang bảo vệ Hatobato-san.\n\nHatobato-san chịu trả lời câu hỏi nhưng không hề nhúc nhích.\n\nCòn tôi thì muốn dàn xếp êm đẹp chuyện này.\n\nChỉ cần một tác nhân nào đó, tình thế sẽ lập tức xoay chuyển."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "人形に囲まれたこの状況で俺の安全が確保できればたちまちヒヨリが暴れ出す。\n\nヒヨリがハトバト氏を攻撃すれば人形は間違いなく襲い掛かってくる。\n\nいや襲っては来ないのか？　ヒヨリが人形にとって「人間」と認識されているならロボット三原則に則って攻撃できない？　いや魔法文明の人間と地球の人間は別か？\n\nわ、分からん。\n\n頭がこんがらがってきた。",
+      "vi_text": "Trong tình thế bị đám búp bê vây kín thế này, chỉ cần bảo đảm được an toàn cho tôi là Hiyori sẽ lập tức xông lên càn quét.\n\nNếu Hiyori tấn công Hatobato-san, đám búp bê chắc chắn sẽ lao vào đánh trả.\n\nÀ không, hay chúng sẽ không tấn công? Nếu đám búp bê nhận diện Hiyori là \"con người\", thì theo Ba nguyên tắc của robot, chúng đâu thể tấn công em ấy? Không, hay con người của nền văn minh ma pháp và con người Trái Đất được tính là khác nhau?\n\nK-không hiểu được.\n\nĐầu óc tôi rối tung cả lên rồi."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "めんどくせー！\n\n考えれば考えるほどめんどくせえ。\n\n話が！　めんどくせぇ！\n\n俺がしばらく考えをまとめてから手を叩き注目を集めると、全員の注目が集まった。\n\n「よし分かった。もう単純に行こう。",
+      "vi_text": "Phiền phức quá!\n\nCàng nghĩ càng thấy phiền phức.\n\nChuyện này! Phiền không chịu được!\n\nSau khi sắp xếp lại suy nghĩ một lúc, tôi vỗ tay một cái để gọi sự chú ý, và tất cả ánh nhìn trong phòng đều đổ dồn về phía tôi.\n\n\"Được rồi, tôi hiểu rồi. Làm đơn giản thôi."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "ハトバト氏は魔法文明でいっぱい殺したみたいだけどさあ、それって外国の話じゃん？\n\nいったん無しで行こう。外国でやった犯罪を裁くのは外国。地球とは関係ない。ハイこの話おしまい」\n\n「お前なあ」\n\n俺が強引にまとめると、ヒヨリは呆れた顔をした。\n\nなんだよ。暴論だけど間違ってはいないぞ。",
+      "vi_text": "Hình như Hatobato-san đã giết rất nhiều người ở nền văn minh ma pháp, nhưng đó là chuyện ở nước ngoài đúng không?\n\nTạm bỏ qua đi. Tội ác gây ra ở nước ngoài thì để nước ngoài xét xử. Không liên quan đến Trái Đất. Xong, kết thúc chuyện này tại đây.\"\n\n\"Anh đúng là...\"\n\nThấy tôi chốt vấn đề một cách khiên cưỡng như vậy, Hiyori lộ vẻ ngán ngẩm.\n\nGì chứ. Tuy hơi ngang ngược nhưng đâu có sai."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "「で、地球でやったのは戸籍偽造と贈賄だけ。身分無かったんだろ？　不可抗力。無罪。この話もおしまい。\n\nんで、順番的にハトバト氏は自我を持ってる人形ができたらそこで初めて人類を殺しはじめるんだろ？　それ何百年後の話？　電気も魔法も使わない純物理人形でそういうの作りたいなら、最大限に甘く見積もって五百年はかかるぜ。それも実現の保証無しで」\n\n「ほう？　吾輩は最短でも千年はかかると考えておったが」\n\n「ほらみろ！　ヒヨリ、千年後にならないと犯罪犯さない奴を今のうちにぶっ殺すのか？」\n\n「む……」",
+      "vi_text": "\"Rồi, những việc ông ấy làm trên Trái Đất chỉ có làm giả hộ khẩu và hối lộ. Vì không có thân phận đúng không? Bất khả kháng. Vô tội. Chuyện này cũng xong.\n\nVà theo đúng trình tự, phải đến khi tạo ra được búp bê có bản ngã thì Hatobato-san mới bắt đầu giết nhân loại đúng không? Chuyện đó phải mấy trăm năm nữa mới xảy ra? Nếu muốn làm ra thứ như thế bằng búp bê thuần vật lý không dùng cả điện lẫn ma pháp, tính lạc quan nhất cũng phải mất năm trăm năm. Mà ngay cả thế cũng không có gì đảm bảo sẽ thành hiện thực.\"\n\n\"Ồ? Ta thì nghĩ nhanh nhất cũng phải mất một nghìn năm cơ đấy.\"\n\n\"Thấy chưa! Hiyori, em định giết ngay bây giờ một người phải tận một nghìn năm nữa mới phạm tội à?\"\n\n\"Hừm...\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "ヒヨリは言葉に詰まった。\n\n千年は長いぞ。明日明後日に向けて計画された犯罪とはワケが違う。遠い遠い未来の話だ。\n\n「それにハトバト氏の言い分だとさ、ハトバト氏が死んでもいつか誰かがすっごいハイスペ人形作って、人類はその人形に滅ぼされるんだろ？　連環の理に導かれてさあ」\n\n「うむ、必ずそうなる。吾輩はここで死んでも一向に構わぬ。その場合この目で次世代の担い手を見る事ができぬのは残念であるが。文明の発展速度を鑑みるに、何が起ころうと遅くとも10万年以内に人類は自らの被造物に滅ぼされるであろう」\n\n「じゃ、ここでハトバト氏を殺やっちまってもあんま意味ないじゃん。10万年とか言ってるし。やめとこーぜ、ヒヨリ」",
+      "vi_text": "Hiyori nghẹn lời.\n\nMột nghìn năm là khoảng thời gian rất dài. Hoàn toàn khác với loại tội ác được lên kế hoạch cho ngày mai hay ngày kia. Đó là chuyện của một tương lai xa tít tắp.\n\n\"Hơn nữa, theo lời Hatobato-san, kể cả ông ấy có chết thì rồi cũng sẽ có ai đó chế tạo ra một con búp bê siêu tối tân, và nhân loại vẫn bị con búp bê đó tiêu diệt đúng không? Theo sự dẫn dắt của quy luật tuần hoàn ấy.\"\n\n\"Ừm, chắc chắn sẽ như vậy. Ta có chết ở đây cũng không sao cả. Dù trong trường hợp đó thật đáng tiếc vì không thể tận mắt nhìn thấy chủ nhân của thế hệ tiếp theo. Xét theo tốc độ phát triển của nền văn minh, bất kể có chuyện gì xảy ra, muộn nhất là trong vòng 100.000 năm nữa nhân loại cũng sẽ bị chính tạo vật của mình tiêu diệt.\"\n\n\"Vậy thì bây giờ có xử Hatobato-san ở đây cũng không có mấy ý nghĩa đâu. Ông ấy bảo tận 100.000 năm nữa cơ mà. Thôi bỏ qua đi, Hiyori.\""
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 221,
+      "vi_end_line": 229,
+      "vi_paragraph_start_lines": [
+        221,
+        223,
+        225,
+        227,
+        229
+      ],
+      "jp_text": "「じゅ、10万年か。だが最短五百年で人形の反乱が起きるんだろう？　その時、私達はまだ生きている」\n\nヒヨリは迷い出したが、まだキュアノスを下げない。\n\nむむむのミミミ。500年先の未来の話を当事者目線で考えられるあたり、ヒヨリは長寿種族目線が板についてきてるな。俺はまだあんまり自分が寿命伸びた実感無いぞ。\n\n「安心召されよ。ヒヨリ氏は恐らく滅びの対象外である」\n\n「なに？」",
+      "vi_text": "\"M-một trăm nghìn năm à. Nhưng nhanh nhất là năm trăm năm nữa cuộc nổi loạn của búp bê sẽ nổ ra đúng không? Lúc đó chúng ta vẫn còn sống.\"\n\nHiyori bắt đầu dao động, nhưng vẫn chưa hạ Kyanos xuống.\n\nHừm hừm, ừm ừm. Cái cách suy nghĩ về chuyện tương lai tận 500 năm sau với tư cách người trong cuộc thế kia, có vẻ Hiyori đã dần quen với góc nhìn của chủng tộc trường thọ rồi. Tôi thì vẫn chưa thực sự cảm nhận rõ là tuổi thọ của mình đã kéo dài ra.\n\n\"Xin cứ yên tâm. Hiyori-san có lẽ nằm ngoài đối tượng bị diệt vong.\"\n\n\"Gì cơ?\""
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 231,
+      "vi_end_line": 239,
+      "vi_paragraph_start_lines": [
+        231,
+        233,
+        235,
+        237,
+        239
+      ],
+      "jp_text": "なんやかんやヒヨリの殺意がハトバト氏を捉えてしまうのではないかとハラハラしていると、今度はハトバト氏から自己弁護が入った。\n\n「人間の規格を外れれば、人形に滅ぼされぬ。人形が滅ぼすのは人間だけであるゆえに。その道を選ぶ者は少なくない。いわゆる超越者には人間の規格を外れた者が多く見られるであろう？　それが傍証である」\n\n「え、そういう感じ？」\n\n魔法文明には目玉族とか心臓無い族とかエルフ族が普通に暮らしてるものだとばかり思ってた。死にたくないから人外にわざわざ変異してたのかよ。マジか。\n\nハトバト氏、魔法についてはあんま話したくないとか言う割にポロポロ重要情報落とすな？",
+      "vi_text": "Trong lúc tôi đang thấp thỏm lo rằng quanh quẩn hồi lâu rồi sát ý của Hiyori vẫn sẽ nhắm vào Hatobato-san, thì lần này chính Hatobato-san lại lên tiếng tự biện hộ.\n\n\"Nếu vượt ra ngoài quy chuẩn của con người thì sẽ không bị búp bê tiêu diệt. Bởi đối tượng mà búp bê tiêu diệt chỉ có con người mà thôi. Những người chọn con đường ấy không hề ít. Trong số những người được gọi là người siêu việt, có rất nhiều trường hợp đã vượt ra ngoài quy chuẩn con người đúng không? Đó chính là bằng chứng gián tiếp.\"\n\n\"Ể, là kiểu đó à?\"\n\nTrước giờ tôi vẫn tưởng ở nền văn minh ma pháp có tộc Nhãn Cầu, tộc Không Tim hay tộc Elf sinh sống bình thường chứ. Hóa ra vì không muốn chết nên họ mới cố tình biến dị thành sinh vật phi nhân loại à. Thật không vậy.\n\nHatobato-san miệng thì bảo không muốn nói nhiều về ma pháp, vậy mà lại vô tình làm lộ ra hàng loạt thông tin quan trọng nhỉ?"
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 241,
+      "vi_end_line": 249,
+      "vi_paragraph_start_lines": [
+        241,
+        243,
+        245,
+        247,
+        249
+      ],
+      "jp_text": "いやハトバト氏にとっては伏せるまでもない些細な小話なのかも知れんけど、魔法エアプな地球人にとっては衝撃です。\n\n「うむ。そういう感じである。支配種たる誇りと栄華を捨て去る事に躊躇がなければ、人間である事を辞めれば良い」\n\n「なるほどな。色々と腑に落ちる話だ。それと二度と私を名前で呼ぶな。青の魔女と呼べ」\n\n「失敬」\n\n胸に手を当て軽く頭を下げるハトバト氏をじっと見たヒヨリは、躊躇いがちにキュアノスを下ろした。",
+      "vi_text": "Thì đối với Hatobato-san, biết đâu đó chỉ là chuyện vặt không đáng phải giấu, nhưng với một người Trái Đất mù tịt về ma pháp như tôi thì quả là cú sốc.\n\n\"Ừm. Đại khái là như vậy. Nếu không do dự việc vứt bỏ niềm kiêu hãnh và vinh hoa của chủng tộc thống trị, thì chỉ cần từ bỏ việc làm con người là được.\"\n\n\"Ra vậy. Nghe cũng giải thích được nhiều chuyện. Với lại, đừng bao giờ gọi tôi bằng tên nữa. Hãy gọi là Lam Phù Thủy.\"\n\n\"Thất lễ rồi.\"\n\nHiyori nhìn chằm chằm vào Hatobato-san đang đặt tay lên ngực khẽ cúi đầu, rồi do dự hạ Kyanos xuống."
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 251,
+      "vi_end_line": 259,
+      "vi_paragraph_start_lines": [
+        251,
+        253,
+        255,
+        257,
+        259
+      ],
+      "jp_text": "部屋の空気が弛緩する。ヒヨリが杖を下げただけで室温が20℃ぐらい上がった気がするぞ。あったけぇ。\n\nよし。\n\n「じゃ、ハトバト氏。人形談義に戻ろうぜ」\n\n「！？　ここから話の続きを？　吾輩は大歓迎であるが……」\n\nハトバト氏が伺いを立てるようにヒヨリを見る。",
+      "vi_text": "Bầu không khí trong phòng dịu xuống. Chỉ riêng việc Hiyori hạ trượng xuống thôi mà tôi có cảm giác nhiệt độ phòng đã tăng lên khoảng 20°C. Ấm áp quá.\n\nTốt rồi.\n\n\"Vậy thì, Hatobato-san. Quay lại bàn chuyện búp bê tiếp đi.\"\n\n\"!? Tiếp tục cuộc trò chuyện từ ngay lúc này ư? Ta thì rất hoan nghênh, nhưng...\"\n\nHatobato-san nhìn sang Hiyori như để dò ý."
+    },
+    {
+      "block_id": 27,
+      "vi_start_line": 261,
+      "vi_end_line": 269,
+      "vi_paragraph_start_lines": [
+        261,
+        263,
+        265,
+        267,
+        269
+      ],
+      "jp_text": "ヒヨリは青筋を浮かべて俺を見た。\n\n俺はビビって床を見た。\n\nす、すまん。\n\n殺し合いを回避した直後にする話じゃないか。元々ボチボチ宿に引き上げようって話だったし。\n\n「すまんやっぱいったん帰るわ」",
+      "vi_text": "Hiyori nổi gân xanh nhìn tôi.\n\nTôi hoảng hồn nhìn xuống sàn nhà.\n\nX-xin lỗi.\n\nĐúng là không phải chuyện nên nói ngay sau khi vừa tránh được một trận chém giết. Với lại ban đầu chúng tôi cũng đã định tầm này sẽ quay về nhà nghỉ rồi.\n\n\"Xin lỗi, thôi chắc chúng tôi về trước đây.\""
+    },
+    {
+      "block_id": 28,
+      "vi_start_line": 271,
+      "vi_end_line": 279,
+      "vi_paragraph_start_lines": [
+        271,
+        273,
+        275,
+        277,
+        279
+      ],
+      "jp_text": "「それが良かろう。吾輩も屋敷を引き払う事にする。\n\nよければ大利氏にも魔法を用いぬゴーレム人形を作ってみて欲しいのである。\n\n大利氏の意見を参考に吾輩も研鑽を重ねる心積もりであるが、同じ目標を目指す同志が多いに越した事はない」\n\n「えー？　俺の本業魔法杖職人だからな。まあ暇な時にちょろっとやるかも知れんけど」\n\n鈍い回答だったが、ハトバト氏はニッコリ笑った。",
+      "vi_text": "\"Như vậy cũng tốt. Ta cũng sẽ dọn khỏi dinh thự này.\n\nNếu được, ta rất mong Oori-san cũng thử chế tạo một con búp bê Golem không dùng ma pháp.\n\nTa định sẽ tham khảo ý kiến của Oori-san để tiếp tục trau dồi nghiên cứu, nhưng có càng nhiều người chung chí hướng theo đuổi cùng mục tiêu thì vẫn càng tốt.\"\n\n\"Hả? Nghề chính của tôi là thợ rèn trượng phép mà. Thôi thì lúc nào rảnh có lẽ tôi sẽ thử nghịch qua một chút.\"\n\nDù tôi trả lời không mấy mặn mà, Hatobato-san vẫn tươi cười rạng rỡ."
+    },
+    {
+      "block_id": 29,
+      "vi_start_line": 281,
+      "vi_end_line": 289,
+      "vi_paragraph_start_lines": [
+        281,
+        283,
+        285,
+        287,
+        289
+      ],
+      "jp_text": "「その言葉が聞けただけで、吾輩満足である。\n\n例え吾輩が志半ばで完全なる死を迎えようと、吾輩の考えを理解し残してくれる友がいる。それだけで救われるのである」\n\n「いや友達ではないけど。別に志にも賛同してないし」\n\n「う、うむ？　そ、そうであるか」\n\nハトバト氏はションボリしてしまった。",
+      "vi_text": "\"Chỉ cần nghe được câu nói ấy, ta đã mãn nguyện rồi.\n\nCho dù ta có đón nhận cái chết hoàn toàn khi chí nguyện còn dang dở, vẫn có một người bạn hiểu và lưu giữ tư tưởng của ta. Chỉ bấy nhiêu thôi cũng đủ khiến ta thấy được an ủi rồi.\"\n\n\"Không, tôi đâu phải bạn ông. Tôi cũng không đồng tình với chí nguyện của ông đâu.\"\n\n\"Ừ-ừm? V-vậy à.\"\n\nHatobato-san bỗng trở nên ủ rũ."
+    },
+    {
+      "block_id": 30,
+      "vi_start_line": 291,
+      "vi_end_line": 299,
+      "vi_paragraph_start_lines": [
+        291,
+        293,
+        295,
+        297,
+        299
+      ],
+      "jp_text": "会って一日も経ってないのに友達なワケあるかよ。\n\n「こほん。では青の魔女氏。今から魔力封印を解除するが、攻撃は控えて頂きたい」\n\n「お前が攻撃しないならな」\n\nハトバト氏はヒヨリに一礼すると、数分彫像のように静止した。\n\nかと思えば、不意にハトバト氏の体が周りの人形たちと一緒に金色の粒子に変わった。",
+      "vi_text": "Mới gặp nhau chưa đầy một ngày thì làm sao mà thành bạn được.\n\n\"Khụ. Vậy thì, Lam Phù Thủy-san. Bây giờ ta sẽ giải trừ phong ấn ma lực, mong cô kiềm chế đừng tấn công.\"\n\n\"Nếu ông không tấn công.\"\n\nHatobato-san cúi chào Hiyori một cái rồi đứng bất động như pho tượng suốt mấy phút.\n\nVừa nghĩ thế, cơ thể Hatobato-san cùng đám búp bê xung quanh bất ngờ biến thành những hạt màu vàng kim."
+    },
+    {
+      "block_id": 31,
+      "vi_start_line": 301,
+      "vi_end_line": 309,
+      "vi_paragraph_start_lines": [
+        301,
+        303,
+        305,
+        307,
+        309
+      ],
+      "jp_text": "金色の粒子は天井をすり抜け空に立ち昇る。窓の外を見れば、夜空に描かれた黄金の天の川は残滓を残しあっという間に消えていった。\n\n工房には俺とヒヨリだけが取り残される。\n\n一時はどうなる事かと思ったが、穏便に済んで良かったぜ。\n\nもうちょっと魔法文明について聞きたかった気もするけど、具体的な話というか、何かの核心部分……地球人類の魔法技術の発展に直結するような話は避けていた。どれだけつついても肝心なところは話してくれなかっただろう。\n\nまあ超一流の人形職人と有意義な話ができただけで余は満足である。オモロかったし刺激になった。",
+      "vi_text": "Những hạt vàng kim xuyên qua trần nhà bay vút lên bầu trời. Nhìn ra ngoài cửa sổ, dải Ngân Hà màu vàng kim vẽ ngang bầu trời đêm để lại chút dư ảnh rồi tan biến trong chớp mắt.\n\nTrong xưởng chế tác giờ chỉ còn lại tôi và Hiyori.\n\nCó lúc tôi tưởng không biết mọi chuyện sẽ ra sao, nhưng may là mọi việc đã kết thúc yên ổn.\n\nTôi cũng hơi muốn hỏi thêm một chút về nền văn minh ma pháp, nhưng ông ấy luôn tránh né những chuyện cụ thể, hay nói đúng hơn là phần cốt lõi... những chuyện liên quan trực tiếp đến sự phát triển kỹ thuật ma pháp của nhân loại Trái Đất. Có gặng hỏi thế nào chắc ông ấy cũng không chịu nói phần quan trọng nhất đâu.\n\nThôi thì chỉ cần có được một cuộc trò chuyện đầy ý nghĩa với một thợ làm búp bê siêu hạng thế này là ta cũng mãn nguyện rồi. Vừa thú vị lại vừa có thêm nhiều gợi mở."
+    },
+    {
+      "block_id": 32,
+      "vi_start_line": 311,
+      "vi_end_line": 319,
+      "vi_paragraph_start_lines": [
+        311,
+        313,
+        315,
+        317,
+        319
+      ],
+      "jp_text": "「あいつ。無詠唱で帰還魔法を？　しかも集団で……」\n\n俺が腕組みして頷き楽しい技術談義を思い起こしていると、ヒヨリはぽつりと呟いた。\n\n「あ、やっぱり無詠唱帰還魔法？　もしかして戦ったらヤバかった？」\n\n「勝ったさ。未知数な部分が大きいが、入間を相手にするようなものだっただろう」\n\n「やば。際どいな」",
+      "vi_text": "\"Gã đó. Dùng ma pháp trở về vô niệm ư? Lại còn cho cả nhóm nữa...\"\n\nTrong lúc tôi khoanh tay gật gù nhớ lại cuộc đàm đạo kỹ thuật vui vẻ vừa rồi, Hiyori khẽ lẩm bẩm.\n\n\"À, đúng là ma pháp trở về vô niệm à? Lẽ nào nếu đánh nhau thì sẽ nguy hiểm sao?\"\n\n\"Em sẽ thắng thôi. Dù còn nhiều ẩn số, nhưng chắc cũng giống như đối đầu với tên Iruma vậy.\"\n\n\"Nguy hiểm quá. Đúng là quá sát nút.\""
+    },
+    {
+      "block_id": 33,
+      "vi_start_line": 321,
+      "vi_end_line": 329,
+      "vi_paragraph_start_lines": [
+        321,
+        323,
+        325,
+        327,
+        329
+      ],
+      "jp_text": "入間もワケ分からん無詠唱魔法連発してたし、確かに似たような相手だったか。\n\nというか、ハトバト氏が入間レベルの想定だと戦ったら俺が巻き添えで死ぬな？　見敵必殺のヒヨリが睨み合いを選んでいたわけだ。\n\n「しかしあんな悪党相手に説得が成功するとはな」\n\n「俺が説得したのはヒヨリなんだけど」\n\n「…………」",
+      "vi_text": "Tên Iruma cũng liên tục tung ra đủ thứ ma pháp vô niệm khó hiểu, đúng là kiểu đối thủ tương tự nhau.\n\nMà nghĩ lại, nếu ước tính Hatobato-san ở tầm cỡ tên Iruma, thì đánh nhau thật chắc tôi sẽ chết vì vạ lây à? Bảo sao Hiyori, người thường thấy địch là diệt, lại chọn cách đứng giằng co như vậy.\n\n\"Nhưng không ngờ anh lại thuyết phục thành công một kẻ ác như thế.\"\n\n\"Người anh thuyết phục là Hiyori cơ mà.\"\n\n\"......\""
+    },
+    {
+      "block_id": 34,
+      "vi_start_line": 331,
+      "vi_end_line": 339,
+      "vi_paragraph_start_lines": [
+        331,
+        333,
+        335,
+        337,
+        339
+      ],
+      "jp_text": "工房はそのままだ。\n\nハトバト氏は消えたが、戦闘らしい戦闘も起こらず解散の運びになったおかげで、部屋の研究資料は丸ごと無事に残されている。\n\nククク、全て俺の物にしてしまっても構わんな？\n\n俺は物理人形より断然魔法杖の方に興味がある。\n\n悪いね、ハトバト氏。貴兄が置きっぱなしにしていった資料は、人形製作ではなく魔法杖製作のために活用させてもらうのである。失敬。",
+      "vi_text": "Xưởng chế tác vẫn y nguyên như cũ.\n\nHatobato-san đã biến mất, nhưng nhờ vụ việc khép lại mà không xảy ra trận giao chiến nào ra hồn, toàn bộ tài liệu nghiên cứu trong phòng vẫn còn nguyên vẹn.\n\nKukuku, lấy hết làm của riêng cũng không sao nhỉ?\n\nTôi hứng thú với trượng phép hơn hẳn búp bê vật lý.\n\nXin lỗi nhé, Hatobato-san. Đống tài liệu mà quý ông bỏ lại đây, ta xin phép tận dụng cho việc chế tạo trượng phép chứ không phải chế tạo búp bê. Thất lễ rồi."
+    }
+  ]
+}

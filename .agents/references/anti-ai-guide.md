@@ -110,6 +110,7 @@
 | `心の揺れ` / `心が揺れる` / `心` | *lòng* | *tâm trí* | [Rà theo ngữ cảnh] [Linter-only] Khi dùng "lòng" độc lập làm chủ thể suy nghĩ/nội tâm (vd: "Lòng Địa Ngục Phù Thủy thoáng dao động" → "Tâm trí Địa Ngục Phù Thủy thoáng dao động"), ưu tiên đổi sang "tâm trí"; giữ nguyên trong các từ ghép cảm xúc/cụm tự nhiên (vd: "đau lòng", "vừa lòng", "hài lòng", "trong lòng", "tấm lòng", "lòng tin", "lòng đất"). |
 | `浮つく` / `浮つき` | *lâng lâng* | *bồn chồn* | [Rà theo ngữ cảnh] Khi thể hiện cảm xúc/tâm trạng phấn khích, không yên (như `浮つく` / `浮つき`), đổi sang "bồn chồn"; chỉ giữ nếu nguyên tác thực sự mô tả cảm giác bay bổng, êm dịu cơ thể. |
 | `心底` | *tận đáy lòng* | *rất, thực sự, vô cùng, hết sức* | [Rà theo ngữ cảnh] [Linter-only] Trong tiếng Việt, "tận đáy lòng" chỉ tự nhiên với nhóm động từ tình cảm chân thành (cảm ơn, biết ơn, mỉm cười, cầu cứu từ tận đáy lòng); khi dịch `心底` đi với cảm xúc đột ngột/phản xạ (`心底驚いた`, `心底呆れた`...) nên dùng "vô cùng", "thực sự" hoặc "hết sức". |
+| `そんなに〜のか` / `〜ほどか` / `そんな〜の` | *thế cơ à, vậy cơ à, đến mức đó cơ à, đến mức này cơ à* | *dám ... à, ...vậy à, ...thế à* | [Linter-only] Tránh kéo đuôi cảm thán rập khuôn "...đến thế cơ à / ...thế cơ à" kiểu dịch máy; ưu tiên diễn đạt trực tiếp ("dám bày bán hàng cấm công khai à?") hoặc gọn ("...vậy à", "...thế à") theo `expression-guide.md` Mục 3.3 (không cấm "cơ à" đứng lẻ ở câu thoại ngạc nhiên tự nhiên như "Cả Lam Phù Thủy nữa cơ à?"). |
 
 ---
 

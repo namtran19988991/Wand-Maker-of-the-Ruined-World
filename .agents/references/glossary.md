@@ -161,8 +161,9 @@
 | 魔法文明 | **Nền văn minh ma pháp** | Khái niệm thế giới | Nền văn minh ma pháp tiên tiến thời cổ đại/ngoài Trái Đất để lại nhiều di vật và ma pháp ngữ (xuất hiện từ Ch 124, 125, 130). |
 | 人形職人 | **Thợ làm búp bê** | Nghề nghiệp / Chức nghiệp | Nghề chế tác búp bê/hình nhân cơ học hoặc ma pháp; danh xưng nghề nghiệp của Hatobato. |
 | 複製魔法 | **ma pháp sao chép** | Ma pháp | Ma pháp cho phép sao chép hoàn hảo từng linh kiện vật thể; Hatobato dùng để nhân bản hàng loạt trượng phép cao cấp (Ch 132). |
-| 四次元格納 | **lưu trữ bốn chiều** | Khái niệm / Ma pháp | Công nghệ/chức năng gấp gọn và cất giữ vật thể (như trượng phép Kyanos) vào không gian bốn chiều rồi gọi trở lại, tương đồng với túi bụng của chim sẻ túi và rồng (Ch 132). |
+| 四次元格納 / 四次元収納 | **lưu trữ bốn chiều** | Khái niệm / Ma pháp | Công nghệ/chức năng gấp gọn và cất giữ vật thể (như trượng phép Kyanos) vào không gian bốn chiều rồi gọi trở lại, tương đồng với túi bụng của chim sẻ túi và rồng (Ch 132). |
 | 魔力封印 | **phong ấn ma lực** | Ma pháp | Ma pháp phong ấn ma lực do Hatobato thi triển và được Hiyori nghiên cứu tái hiện (Ch 131–132). |
+| 魔力固有色 / 固有色 | **Màu ma lực đặc trưng / Màu đặc trưng** | Thuộc tính ma lực | Màu sắc riêng biệt của ma lực từng cá thể (như vàng kim của Oori, xanh lam của Hiyori); trước đây kiểm tra qua mắt sử ma hoặc trộn máu vào Gremlin nóng chảy, nay có thể xem nhanh bằng Magia Glass (Ch 42, 90, 128, 133). |
 
 ---
 
@@ -287,6 +288,7 @@
 | 金科玉杖 (きんかぎょくじょう) | **Kim Khoa Ngọc Trượng** | Trượng phép | Trượng phép cao cấp do Oori Kenshi (0933) chế tác riêng cho phiên đấu giá quốc tế tại Tokyo, tích hợp cơ cấu vô niệm chính thức ra mắt lần đầu, giá chốt tối thiểu 5 tỷ yên kèm giấy bảo đảm của Lam Phù Thủy. |
 | 防魔服 | **Trang phục kháng ma pháp** | Trang bị | Trang phục kháng ma pháp kết tinh công nghệ Mỹ làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold, có độ co giãn cao chịu được biến hình qua lại giữa rồng và người. |
 | アーティファクト | **tạo tác** | Khí cụ đặc biệt | Di vật/khí cụ siêu công nghệ hoặc ma pháp đặc thù có nguồn gốc bí ẩn (như Quodenents của Vương quốc Rus). |
+| マギアグラス | **Magia Glass** | Đạo cụ ma pháp | Khối lăng trụ lục giác làm từ kim loại trung gian của sắt xử lý Gremlin, thủy tinh và Gremlin nung chảy rồi làm nguội chậm; đổi sang màu ma lực đặc trưng khi chạm vào, dùng trong phép bói ma thạch ở Hàn Quốc (Ch 133). |
 
 ---
 
@@ -371,7 +373,7 @@
 | フェニックス | **phượng hoàng** | Chủng loài ma vật | Loài ma vật điển hình có hình dáng khác nhau giữa con đực và con cái; dịch là phượng hoàng thay vì giữ nguyên Phoenix (Chương 105). |
 | 異形頭 | **Đầu Dị Hình** | Chủng tộc dị hình | Chủng loại người biến dị không có phần đầu từ cổ trở lên như Ma Kiếm Pháp Sư, thay vào đó là chuôi kiếm nhô ra từ mặt cắt cổ, vẫn hô hấp, nhìn, nghe và hút máu thịt qua ma kiếm (Chương 113). |
 | 変身者 (シェイプシフター) | **Shapeshifter** | Chủng tộc | Chủng tộc có khả năng biến hình; chủng tộc thật của Long Phù Thủy (hình dạng gốc là phụ nữ ngoài 30 tuổi nhưng thường biến thành rồng). |
-| 虎魔物ドゥン | **Ma vật hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
+| 虎魔物ドゥン / 虎魔獣ドゥン | **Ma vật hổ Dun / Ma thú hổ Dun** | Ma vật | Loài ma vật dạng hổ (nhắc từ Ch 109); cá thể cái bạch tạng được đấu giá với mức giá rất cao. |
 | 白獣 | **Bạch Thú** | Sinh vật ma pháp | Sinh vật ma pháp thực sự đứng sau ma pháp biến hình chồn tuyết; ngoại hình giống hệt chồn tuyết nhưng sở hữu năng lực ẩn Bước Qua Mặt Sau (Ch 95, 118). |
 | 紅眼獣 (カーバンクル) | **Hồng Nhãn Thú** | Ma vật | Ma vật hạng Ất 2 to cỡ ô tô, giống thỏ, có Gremlin đỏ hai tầng trên trán, tự rụng và mọc lại; được Tập đoàn Vũ Tiên nuôi để lấy Gremlin (Ch 119). |
 | ローパー | **Roper** | Ma vật | Ma vật xúc tu, cạnh tranh nơi ở và thức ăn với Slime nhưng không tấn công người; dùng trong hòa bình loại trừ cạnh tranh ở cống thoát nước ngầm (Ch 119). |
@@ -606,6 +608,7 @@
 | 魔法薬 | **Thuốc ma pháp** | Dược phẩm | Các loại thuốc bào chế từ nguyên liệu hoặc mang dược tính ma pháp; quy định hợp pháp hay hàng cấm tùy theo luật dược phẩm từng quốc gia. |
 | 球体関節人形 | **Búp bê khớp cầu** | Kỹ thuật / Tạo tác | Loại búp bê kích thước người thật có khớp nối hình cầu (như Sazarei-shi và đám người hầu trong dinh thự của Hatobato). |
 | 混ぜ肉ホナコギ / ホナコギ | **thịt trộn honakogi / honakogi** | Ẩm thực | Món thịt phổ biến tại Chân Hàn Dân Quốc sau thảm họa Gremlin, làm từ nhiều loại thịt ma vật thái mỏng ướp sốt gia vị nồng; người thường ăn nhiều dễ đau bụng (Ch 132). |
+| 魔獣牧場 | **Trang trại ma thú** | Cơ sở chăn nuôi | Trang trại chăn nuôi và khai thác ma thú (như ma vật hổ, Specter); xuất hiện tại Trung Quốc, Nhật Bản và Chân Hàn Dân Quốc (Ch 119, 123, 133). |
 
 ---
 
@@ -635,6 +638,7 @@
 | Shooting Star Stair | **Shooting Star Stair** | Tác phẩm văn học | Tập thơ ma pháp ngữ đầu tay của nhà thơ Walt Myers; bản gốc in lần đầu được đấu giá thành công với giá 81 triệu 500 nghìn yên. |
 | カワイーナ | **Đáng Yêu Quá** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Mokutan (Mokutan Đáng Yêu Quá). |
 | エライゾ | **Giỏi Lắm** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Sekitan (Sekitan Giỏi Lắm). |
+| スゴイゾ | **Tuyệt Lắm** | Biệt danh / Văn hóa | Biệt danh/họ tự xưng gắn liền với Tsubaki trong bộ ba chị em kỳ giông lửa (Oori Tsubaki Tuyệt Lắm), cùng bộ với Đáng Yêu Quá và Giỏi Lắm (Ch 93, 133). |
 
 ---
 

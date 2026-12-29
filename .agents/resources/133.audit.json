@@ -1,0 +1,180 @@
+{
+  "agent": "novel-editor",
+  "chapter": 133,
+  "aligned_sha256": "e7228b5f65ce8497dff03cc0d2648747b89fc38b30a885e57de115f201e799c2",
+  "summary": "Bản dịch Chương 133 nhìn chung bám sát nguyên tác, truyền tải tốt nhịp hài hước nhẹ nhàng giữa Oori và Hiyori cùng đúng quy chuẩn thoại nhiều đoạn và dấu ba chấm dài (cảnh báo 'lắm' của Radar ở Block 2 là dương tính giả do nằm trong biệt danh Tuyệt Lắm và Giỏi Lắm). Tuy nhiên, toàn chương vẫn còn 17 vị trí vướng lỗi kết hợp từ, cú pháp dịch máy, quy chiếu mơ hồ hoặc lệch nhẹ khẩu khí cần gọt giũa để câu văn tự nhiên và chặt chẽ hơn.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 13,
+      "current_text": "Sau khi vuốt ve đủ kiểu cho Hiyori đang thấm mệt vì hoàn thành một việc lớn, rồi cùng nhau trải qua một đêm chuyện nọ chuyện kia, chúng tôi kết thúc hơn một tháng lưu trú và rời khỏi Busan.",
+      "proposed_text": "Hiyori đã thấm mệt vì hoàn thành một việc lớn. Sau khi vuốt ve em ấy đủ kiểu rồi cùng nhau trải qua một đêm với chuyện nọ chuyện kia, chúng tôi kết thúc hơn một tháng lưu trú và rời khỏi Busan.",
+      "severity": "medium",
+      "reason": "Trong tiếng Việt, động từ 'vuốt ve' nhận tân ngữ trực tiếp chứ không kết hợp 'vuốt ve cho ai', đồng thời cụm 'một đêm chuyện nọ chuyện kia' bị cụt khớp nối; tách phần trạng thái của Hiyori ra trước giúp gỡ định ngữ dài và sửa sạch cả hai lỗi kết hợp từ mà vẫn bảo toàn đủ ý gốc (大仕事を成し遂げお疲れのヒヨリをあれこれ撫でまわし、なんやかんや一晩過ごした後).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 23,
+      "current_text": "Ma thú hổ Dun đã phổ biến, giữa các thành phố cũng được kết nối bằng tàu hỏa.",
+      "proposed_text": "Ma thú hổ Dun đã phổ biến, giữa các thành phố cũng đã có tàu hỏa nối liền.",
+      "severity": "medium",
+      "reason": "Dùng cụm giới từ 'giữa các thành phố' làm chủ ngữ cho vị ngữ bị động 'được kết nối' là lỗi cú pháp dịch bám từ '都市間なら機関車で繋がった'; đổi sang khung 'giữa các thành phố cũng đã có tàu hỏa nối liền' vừa đúng ngữ pháp vừa tự nhiên với giọng thoại của Hiyori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 37,
+      "current_text": "Ma pháp phiên dịch không hỗ trợ chữ viết nên tôi không đọc được tiếng Hàn trên quảng cáo, nhưng kết hợp nhìn hình minh họa thì cũng đoán được đại khái nội dung.",
+      "proposed_text": "Ma pháp phiên dịch không hỗ trợ chữ viết nên tôi không đọc được tiếng Hàn trên quảng cáo, nhưng nhìn hình minh họa đi kèm thì cũng đoán được đại khái nội dung.",
+      "severity": "low",
+      "reason": "Cụm 'kết hợp nhìn hình minh họa' (dịch bám 'イラストと併せて見れば') bị hẫng vì vế trước vừa nói không đọc được chữ tiếng Hàn nên không rõ kết hợp với cái gì; đổi thành 'nhìn hình minh họa đi kèm' tự nhiên và chính xác hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 39,
+      "current_text": "Và xen lẫn một cách kín đáo giữa chúng là tờ lệnh truy nã Hatobato-san.",
+      "proposed_text": "Và xen giữa các tấm quảng cáo là tờ lệnh truy nã Hatobato-san được dán khá kín đáo.",
+      "severity": "medium",
+      "reason": "Đại từ 'giữa chúng' bị mờ quy chiếu do câu liền trước đang nói về 'nhu cầu ở mảng này', cụm 'một cách kín đáo' nặng dấu dịch máy và bị rơi mất động từ 'dán' (貼られている); nêu rõ 'các tấm quảng cáo' và khôi phục 'được dán khá kín đáo' giúp câu rõ mạch và sát sắc thái '地味に貼られている'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 41,
+      "current_text": "Khoang Hiyori đặt là khoang hạng nhất, một phòng riêng có đặt chiếc ghế sofa rộng rãi êm ái để hai đứa tôi độc chiếm.",
+      "proposed_text": "Khoang Hiyori đặt là khoang hạng nhất, hai đứa tôi dùng riêng cả căn phòng có chiếc ghế sofa rộng rãi êm ái.",
+      "severity": "medium",
+      "reason": "Từ 'để' biến vế tường thuật trạng thái '個室を二人占めだ' thành mệnh đề mục đích gắn vào việc đặt ghế sofa, đồng thời lặp động từ 'đặt' và dùng 'độc chiếm' hơi cứng cho '二人占め'; đổi khung sang 'hai đứa tôi dùng riêng cả căn phòng có chiếc ghế sofa rộng rãi êm ái' đúng quan hệ logic và gọn tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 6,
+      "line_approx": 45,
+      "current_text": "Được em ấy vẫy tay gọi, tôi ngồi xuống bên cạnh, em ấy liền cho tôi xem cùng quyển danh mục.",
+      "proposed_text": "Thấy em ấy vẫy tay gọi, tôi ngồi xuống bên cạnh, em ấy liền cho tôi cùng xem quyển danh mục.",
+      "severity": "medium",
+      "reason": "'Được em ấy vẫy tay gọi' là bị động dịch máy từ '手招きされて', còn trật tự 'xem cùng quyển danh mục' dễ hiểu nhầm là 'xem chung một quyển' hơn là hành động cùng xem; đổi sang 'Thấy em ấy vẫy tay gọi' và 'cùng xem quyển danh mục' thuận tai hơn hẳn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 61,
+      "current_text": "Dụng cụ dùng trong phép bói ma thạch của Hàn Quốc này chính là thứ được gọi là \"Magia Glass\".",
+      "proposed_text": "Dụng cụ này được dùng trong phép bói ma thạch của Hàn Quốc, chính là thứ thường gọi là \"Magia Glass\".",
+      "severity": "medium",
+      "reason": "Định ngữ dài đẩy đại từ chỉ định 'này' đứng sát sau 'Hàn Quốc' tạo cụm gây vướng 'của Hàn Quốc này', đồng thời cụm 'chính là thứ được gọi là' lặp chữ 'là' hơi nặng; đưa 'này' sát 'Dụng cụ' và chuyển 'いわゆる' thành 'thường gọi là' giúp câu rõ chủ thể và gọn mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 69,
+      "current_text": "Ở điểm đổi màu khi phản ứng với ma lực thì nó khá giống thước đo ma lực, nhưng không đo được lượng ma lực.",
+      "proposed_text": "Nó khá giống thước đo ma lực ở chỗ đổi màu khi phản ứng với ma lực, nhưng không đo được lượng ma lực.",
+      "severity": "low",
+      "reason": "Cách mở đầu 'Ở điểm ... thì ...' bám trật tự tuyến tính của '〜という部分では...' khiến câu giải thích hơi gượng; đảo sang khung so sánh trực diện 'Nó khá giống thước đo ma lực ở chỗ...' đọc tự nhiên và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 9,
+      "line_approx": 77,
+      "current_text": "Chỉ đơn thuần là thấy thú vị và hơi phấn khởi lên một chút.",
+      "proposed_text": "Chỉ đơn thuần là thấy thú vị và hào hứng hơn một chút.",
+      "severity": "medium",
+      "reason": "'Phấn khởi' hơi mang sắc thái trang trọng và không kết hợp tự nhiên với 'lên', lại chồng lớp 'hơi ... lên một chút'; thay bằng 'hào hứng hơn một chút' gọn hơn và khớp đúng sắc thái đời thường của 'ちょっとテンションが上がる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 91,
+      "current_text": "Khi tôi lay vai em ấy mà nói vậy, Hiyori rời mắt khỏi quyển danh mục, nhìn sang cuốn sách bói toán rồi khẽ cười.",
+      "proposed_text": "Khi tôi vừa lay vai em ấy vừa nói, Hiyori rời mắt khỏi quyển danh mục, nhìn sang cuốn sách bói toán rồi khẽ cười.",
+      "severity": "low",
+      "reason": "Cụm 'lay vai em ấy mà nói vậy' bám cấu trúc nối '肩を揺すって言うと' nên đọc hơi cứng; đổi sang 'vừa lay vai em ấy vừa nói' tự nhiên hơn trong tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 101,
+      "current_text": "Nhưng khi đọc tiếp cuốn sách bói, tôi phát hiện ra màu vàng kim đơn giản chỉ được xếp vào vị trí hợp ở mức vừa phải với mọi màu khác, khiến tôi hơi mất hứng.",
+      "proposed_text": "Nhưng khi đọc tiếp cuốn sách bói, tôi phát hiện ra màu vàng kim đơn giản chỉ được xếp vào dạng màu hợp ở mức vừa phải với mọi màu khác, khiến tôi hơi mất hứng.",
+      "severity": "medium",
+      "reason": "Do bám '〜色というポジションにされている' nhưng bỏ danh từ '色' (màu), cụm 'xếp vào vị trí hợp ở mức vừa phải' bị khuyết danh từ lõi ngay sau 'vị trí'; đổi thành 'xếp vào dạng màu hợp ở mức vừa phải' khắc phục lỗi kết hợp từ trọn vẹn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 109,
+      "current_text": "Vì là màu vàng kim nên liên quan đến tiền tài à? Ôi trời, suy nghĩ đơn giản quá vậy.",
+      "proposed_text": "Vì là màu vàng kim nên liên quan đến tiền tài à? Này, nghĩ đơn giản quá đấy.",
+      "severity": "medium",
+      "reason": "Cụm 'Ôi trời, suy nghĩ đơn giản quá vậy' lệch giọng nói tưng tửng, phổ thông nhất quán của Oori (dùng 'Ôi trời' hơi kịch và 'quá vậy' mang sắc thái vùng miền); chuyển '安直だなおい。' thành 'Này, nghĩ đơn giản quá đấy.' đúng khẩu khí nhân vật và gọn hơn.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 13,
+      "line_approx": 115,
+      "current_text": "Kết quả cho thấy tuổi thọ dài đến mức phi lý thì tôi cũng thấy hợp lý, nhưng vì cách đổi màu bất thường quá lộ liễu nên tôi quay sang nhìn Hiyori.",
+      "proposed_text": "Kết quả cho thấy tuổi thọ dài đến mức khó tin thì tôi cũng thấy dễ hiểu, nhưng vì cách đổi màu bất thường quá lộ liễu nên tôi quay sang nhìn Hiyori.",
+      "severity": "medium",
+      "reason": "Hai từ đối nghĩa 'phi lý' và 'hợp lý' đặt sát nhau tạo va chạm chữ gượng gạo không có trong nguyên tác ('有り得ないほど長寿 ... 納得だが'); đổi thành 'khó tin' và 'dễ hiểu' giúp câu giữ trọn nghĩa mà tránh xung đột từ vựng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 121,
+      "current_text": "\"Đừng có dùng sức bẻ cong kết quả bói toán chứ...\"",
+      "proposed_text": "\"Đừng có dùng sức mạnh bẻ cong kết quả bói toán chứ...\"",
+      "severity": "low",
+      "reason": "'Dùng sức' trong tiếng Việt thiên về dùng sức lực cơ bắp thuần túy, trong khi ngữ cảnh gốc ('力づくで') là Hiyori dùng ma lực và quyền năng để ép kết quả; đổi thành 'dùng sức mạnh' khớp đúng trường nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 123,
+      "current_text": "\"Gì đây, anh mê bói toán rồi à? Rõ ràng lúc nãy còn tỏ vẻ không thích cơ mà.\"",
+      "proposed_text": "\"Gì đây, anh mê bói toán rồi à? Rõ ràng lúc nãy còn nói kiểu không thích cơ mà.\"",
+      "severity": "low",
+      "reason": "Nguyên tác dùng động từ nói '気に入らないみたいな事言ってたのに', dịch thành 'tỏ vẻ không thích' vừa hơi lệch nghĩa hành động vừa gây lặp chữ với 'tỏ ra hứng thú' ngay ở đoạn kế tiếp (dòng 125).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 131,
+      "current_text": "\"Anh không học từ sách tranh rằng phù thủy rất giỏi bói toán à?\"",
+      "proposed_text": "\"Anh không được học từ sách tranh là phù thủy rất giỏi bói toán à?\"",
+      "severity": "medium",
+      "reason": "Cụm 'học từ sách tranh rằng...' dịch bám cấu trúc '〜だと絵本で習わなかったのか', khiến động từ 'học' ghép gượng với 'rằng' và cứng giọng trong hội thoại; đổi thành 'không được học từ sách tranh là...' tự nhiên mà vẫn giữ nguyên cặp đối đáp 'học' với lời thoại sau của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 143,
+      "current_text": "Bởi họ đã bỏ tới 81 tỷ yên thắng đấu giá Kim Khoa Ngọc Trượng để có được cơ cấu vô niệm, thế mà hiện nay kế hoạch công khai toàn bộ thông tin về Gremlin Ma Vương lại đang âm thầm được tiến hành.",
+      "proposed_text": "Bởi họ đã bỏ tới 81 tỷ yên thắng đấu giá Kim Khoa Ngọc Trượng để có được cơ cấu vô niệm, thế mà hiện giờ kế hoạch công khai toàn bộ thông tin về Gremlin Ma Vương lại đang được âm thầm triển khai.",
+      "severity": "low",
+      "reason": "Từ 'hiện nay' mang màu văn bản hành chính hơi cứng trong tự sự ngôi thứ nhất ('今水面下で...'), còn trạng từ 'âm thầm' đặt trước bị động 'được tiến hành' bị ngược trật tự; đổi sang 'hiện giờ' và 'đang được âm thầm triển khai' tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ]
+}

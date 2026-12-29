@@ -1,0 +1,236 @@
+{
+  "chapter": "133",
+  "style_nuances": [
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "133　マギアグラス",
+      "vi_text": "# Chương 133: Magia Glass"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "ヒヨリが翻訳魔法の再現に成功したのは、俺がキュアノスに四次元収納機能を足した三日後の事だった。ヒヨリ曰く「少し歪な形になった」らしく、三種類の無詠唱魔法を重ねがけする事で翻訳魔法を再現している。\n\n本当なら一度の無詠唱魔法でできるはずだが、三度に小分けしなければならなかったのがもどかしいらしい。よく分からんが再現できたならいいんじゃないですかね？　十分、十分！\n\n「ヒヨリ、すごいぞ！」\n\n「……もっと撫でろ」",
+      "vi_text": "Hiyori tái hiện thành công ma pháp phiên dịch vào ba ngày sau khi tôi bổ sung chức năng lưu trữ bốn chiều cho Kyanos. Theo lời Hiyori, có vẻ nó \"thành ra hơi méo mó một chút\", và em ấy đang tái hiện ma pháp phiên dịch bằng cách thi triển chồng ba loại ma pháp vô niệm lên nhau.\n\nĐúng ra chỉ cần một lần ma pháp vô niệm là làm được, nên việc phải chia nhỏ thành ba lần có vẻ khiến em ấy thấy bứt rứt. Tôi không hiểu rõ, nhưng đã tái hiện được thì thế là ổn rồi chứ nhỉ? Quá đủ, quá đủ rồi!\n\n\"Hiyori, tuyệt lắm!\"\n\n\"...Xoa nữa đi.\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "頭をナデナデして褒めると、ヒヨリは胸元にぐりぐり顔を押しつけてきた。おっと、スゴイゾかと思ったらカワイーナだったようだな。エライゾでもある。三姉妹の二つ名は全て母親由来だったと見える。\n\n大仕事を成し遂げお疲れのヒヨリをあれこれ撫でまわし、なんやかんや一晩過ごした後、俺達は一ヵ月強の滞在を終え釜山を出立した。\n\n釜山プサン―ソウル―平壌ピョンヤンは蒸気機関鉄道で接続されているから、ここからは汽車の旅になる。真韓民国の港口から首都を経由して、北朝鮮旧都まで約12時間。\n\n速いような、遅いような。\n\n前時代の飛行機や新幹線の速さを思えば遅いが、自転車だの飛脚だので移動通信をしていたグレムリン災害直後のあの頃を思えば速過ぎるぐらいだ。ドラゴン便や帰還魔法の移動速度を思えば一部2024年の移動速度を超えてはいるけれど、それは一部の金持ちや有力者に限った話で、一般大衆が気軽に使える移動手段ではない。",
+      "vi_text": "Khi tôi vừa xoa đầu vừa khen, Hiyori áp mặt dụi dụi vào ngực tôi. Ồ, tưởng là Tuyệt Lắm, hóa ra lại là Đáng Yêu Quá. Mà cũng là Giỏi Lắm nữa. Xem ra biệt danh của ba chị em đều bắt nguồn từ người mẹ.\n\nSau khi vuốt ve đủ kiểu cho Hiyori đang thấm mệt vì hoàn thành một việc lớn, rồi cùng nhau trải qua một đêm chuyện nọ chuyện kia, chúng tôi kết thúc hơn một tháng lưu trú và rời khỏi Busan.\n\nBusan, Seoul và Bình Nhưỡng được kết nối bằng tuyến đường sắt hơi nước, nên từ đây sẽ là chuyến đi bằng tàu hỏa. Từ thành phố cảng của Chân Hàn Dân Quốc, đi qua thủ đô đến cố đô của Bắc Triều Tiên mất khoảng 12 tiếng.\n\nNghe vừa có vẻ nhanh, lại vừa có vẻ chậm.\n\nNếu so với tốc độ máy bay hay tàu cao tốc Shinkansen của thời đại trước thì đúng là chậm, nhưng so với hồi ngay sau thảm họa Gremlin, khi người ta còn phải đi lại và liên lạc bằng xe đạp hay người chạy tin, thì tốc độ này đã quá nhanh. Nếu tính đến tốc độ di chuyển của dịch vụ vận chuyển bằng rồng hay ma pháp trở về thì có phần đã vượt qua mức của năm 2024, nhưng điều đó chỉ giới hạn ở một bộ phận người giàu và nhân vật có thế lực, chứ không phải phương tiện đi lại mà người dân bình thường có thể thoải mái sử dụng."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "雑然とした駅のホームで列車を待つ間そのあたりについてヒヨリに話を振ると、肩をすくめた。\n\n「これでも一昔前よりマシになったんだぞ。虎魔獣ドゥンが普及したし、都市間なら機関車で繋がったし。便利だ」\n\n「でもヒヨリなら走った方が速いだろ」\n\n「お前なら平壌まで走るか？　魔力が足りるとして」\n\n「……いや、ダルいな。12時間も走りたくない」",
+      "vi_text": "Trong lúc đứng chờ tàu trên sân ga lộn xộn, tôi khơi chuyện đó với Hiyori thì em ấy nhún vai.\n\n\"Thế này vẫn khá hơn ngày trước rồi. Ma thú hổ Dun đã phổ biến, giữa các thành phố cũng được kết nối bằng tàu hỏa. Tiện lợi đấy.\"\n\n\"Nhưng nếu là Hiyori thì chạy bộ còn nhanh hơn đúng không?\"\n\n\"Anh có chạy bộ tới Bình Nhưỡng không? Giả sử là đủ ma lực.\"\n\n\"...Không, oải quá. Anh không muốn chạy suốt 12 tiếng đâu.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "「だろ」\n\n納得した。もっと速く移動できたとしても、汽車の旅には意味がある。何しろ楽だ。道に迷う事も無いし。\n\n平壌行の列車は予定から３分遅れでやってきた。日本の黒塗り汽車と違い、韓国の蒸気機関車は白い。全面が白く塗られ、そこに広告がドカドカ載っているのはちょっと面白かった。全身広告だらけの列車だ。\n\n翻訳魔法は文字には対応しておらず、広告の韓国語は読めないが、イラストと併せて見ればだいたいなんの広告なのか分かる。開拓団と魔獣牧場の人員募集が多いっぽい。化粧品の広告もちらほら。このあたりの需要は日本とあんまり変わらんな。\n\nそして地味に貼られているハトバト氏の手配書。どんまい、ハトバト氏。生きてまた会える事を祈る。四次元収納機能自慢したいし。",
+      "vi_text": "\"Thấy chưa.\"\n\nTôi thấy có lý. Dù có thể di chuyển nhanh hơn, chuyến đi bằng tàu hỏa vẫn có ý nghĩa riêng. Quan trọng nhất là nhàn. Lại không lo bị lạc đường.\n\nChuyến tàu đi Bình Nhưỡng đến trễ 3 phút so với lịch trình. Khác với những đoàn tàu sơn đen của Nhật Bản, tàu hỏa hơi nước của Hàn Quốc lại có màu trắng. Toàn bộ thân tàu được sơn trắng rồi dán chi chít quảng cáo lên trên trông khá thú vị. Đúng là một đoàn tàu phủ kín quảng cáo toàn thân.\n\nMa pháp phiên dịch không hỗ trợ chữ viết nên tôi không đọc được tiếng Hàn trên quảng cáo, nhưng kết hợp nhìn hình minh họa thì cũng đoán được đại khái nội dung. Có vẻ nhiều nhất là tin tuyển người cho các đoàn khai hoang và trang trại ma thú. Quảng cáo mỹ phẩm cũng lác đác vài tấm. Nhu cầu ở mảng này không khác Nhật Bản là mấy.\n\nVà xen lẫn một cách kín đáo giữa chúng là tờ lệnh truy nã Hatobato-san. Chia buồn nhé, Hatobato-san. Tôi cầu chúc ông sống sót để chúng ta còn gặp lại. Tôi còn muốn khoe chức năng lưu trữ bốn chiều nữa."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "ヒヨリがとったのは一等客室で、ゆったりとしたふかふかのソファが置いてある個室を二人占めだ。サイドテーブルの籠の中に詰め込まれていた飴玉を舐めながら一等客室の中を調べるが、特に面白みはない。ソファの下に埃が溜まっていて、目につかない場所の掃除サボってんなーと思ったぐらいだ。\n\nと、思ったらヒヨリが優雅にソファに座り、カタログを捲っていた。\n\n手招きされて隣に座ると、一緒にカタログを見せてくれる。列車がゆっくりと動き出す中、ヒヨリが説明してくれる。\n\n「車内販売のカタログだ。こういう一等客室にはだいたいある。そこの紐を引いてベルを鳴らせば係が来る」\n\n「あ、その紐飾りじゃなかったんだ。そういや客船にもあった気が。それならそうと言ってくれれば……言ってくれてもか」",
+      "vi_text": "Khoang Hiyori đặt là khoang hạng nhất, một phòng riêng có đặt chiếc ghế sofa rộng rãi êm ái để hai đứa tôi độc chiếm. Tôi vừa ngậm viên kẹo lấy từ chiếc giỏ chất đầy trên bàn phụ vừa đi xem quanh khoang hạng nhất, nhưng không có gì thú vị. Nhiều nhất cũng chỉ thấy bụi tích tụ dưới gầm sofa, khiến tôi thầm nghĩ hóa ra người ta cũng lười dọn những chỗ khuất tầm mắt.\n\nĐang nghĩ thế thì tôi thấy Hiyori đã ngồi thanh lịch trên sofa, tay lật xem một quyển danh mục.\n\nĐược em ấy vẫy tay gọi, tôi ngồi xuống bên cạnh, em ấy liền cho tôi xem cùng quyển danh mục. Giữa lúc đoàn tàu chầm chậm chuyển bánh, Hiyori giải thích cho tôi.\n\n\"Danh mục bán hàng trên tàu đấy. Mấy khoang hạng nhất thế này hầu như đều có. Kéo sợi dây đằng kia cho chuông reo là nhân viên sẽ đến.\"\n\n\"À, hóa ra sợi dây đó không phải đồ trang trí. Nghĩ lại thì hình như trên tàu khách cũng có. Nếu vậy em nói với anh sớm hơn thì... à, mà có nói cũng vậy.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "わざわざ知らん人を呼びつけるなんて冗談じゃない。どうせ使わない機能だ。知らなくても同じか。\n\nカタログは買わなくても見ているだけで面白い。しばらく一緒にカタログを眺めていたが、一ヵ月の韓国滞在で見た事あるものか、買った事あるものばかりだったのですぐ飽きた。韓国土産はほとんど全部日本へ郵送してある。今頃奥多摩でモクタンが嬉々として包装紙を破っている事だろう。\n\nカタログを見ているうちに列車は市街地を出て山間を抜け、また市街地に入った。虎魔物がくつろいでじゃれあっている魔獣牧場ののどかな光景もあれば、粗末なバラックが立ち並ぶ猥雑な地区も見える。\n\n日本も田舎と都会で発展の差があるが、韓国は日本よりもその差が大きいように見える。都市の活気が田舎にまで届くにはまだまだ時間がかかりそうだな。\n\nやがて景色も見飽きて、俺はポケットから日本に郵送しなかった韓国土産を出して弄り回した。パッと見ではただのガラスの六角柱なのだが、しばらく触っているとじんわり金色に変わって面白い。",
+      "vi_text": "Cất công gọi một người lạ đến thì thôi xin kiếu. Đằng nào đó cũng là chức năng tôi không bao giờ dùng. Không biết cũng như nhau cả.\n\nQuyển danh mục không mua mà chỉ xem thôi cũng thấy thú vị. Tôi cùng em ấy xem một lúc, nhưng toàn là những thứ tôi đã thấy hoặc đã mua trong suốt một tháng ở Hàn Quốc nên chóng chán. Quà lưu niệm Hàn Quốc thì hầu như tôi đã gửi bưu điện hết về Nhật Bản rồi. Giờ này chắc ở Okutama, Mokutan đang hớn hở xé giấy gói quà.\n\nTrong lúc chúng tôi xem danh mục, đoàn tàu rời khỏi khu đô thị, băng qua vùng núi rồi lại tiến vào một khu đô thị khác. Có lúc hiện ra khung cảnh thanh bình của trang trại ma thú nơi những con ma vật hổ đang thư thả đùa giỡn với nhau, có lúc lại thấy những khu vực nhếch nhác với hàng dãy nhà tạm xập xệ san sát.\n\nNhật Bản cũng có sự chênh lệch phát triển giữa nông thôn và thành thị, nhưng ở Hàn Quốc khoảng cách đó trông còn lớn hơn cả Nhật Bản. Để sức sống của đô thị lan tỏa tới tận vùng nông thôn có lẽ vẫn còn cần nhiều thời gian nữa.\n\nMột lúc sau, khi cũng đã chán ngắm cảnh, tôi lấy từ trong túi ra món quà lưu niệm Hàn Quốc mà mình không gửi về Nhật rồi mân mê trên tay. Thoạt nhìn nó chỉ là một khối lăng trụ lục giác bằng thủy tinh bình thường, nhưng cầm một lát thì nó từ từ chuyển sang màu vàng kim rất thú vị."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "韓国の魔法石占いで使われるこの占い道具は、いわゆる「マギアグラス」というやつだ。\n\nグレムリン処理をした鉄の中間金属（魔法金属になる一歩手前の物質）とガラス、グレムリンを適切な配分で混ぜ熱すると、本来の融点よりも低温で融けて混ざる。\n\nそれをゆっくり冷やして固め六角柱にしたものがマギアグラスだ。\n\nマギアグラスは、魔力固有色を調べる事ができる。俺が触れば俺の魔力固有色である金色に変わる。ヒヨリが触れば青色だ。\n\n魔力に反応して色が変わるという部分では魔力定規っぽいが、魔力量を測れたりはしない。単純に固有色が分かるだけ。",
+      "vi_text": "Dụng cụ dùng trong phép bói ma thạch của Hàn Quốc này chính là thứ được gọi là \"Magia Glass\".\n\nKhi trộn kim loại trung gian của sắt đã qua xử lý Gremlin (vật chất ở bước ngay trước khi trở thành kim loại ma pháp) cùng thủy tinh và Gremlin theo tỷ lệ thích hợp rồi nung nóng, hỗn hợp sẽ nóng chảy và hòa quyện ở nhiệt độ thấp hơn điểm nóng chảy thông thường.\n\nĐem hỗn hợp đó làm nguội từ từ cho đông cứng lại thành khối lăng trụ lục giác sẽ thu được Magia Glass.\n\nMagia Glass có thể kiểm tra màu ma lực đặc trưng. Nếu tôi chạm vào, nó sẽ chuyển sang màu vàng kim, tức màu ma lực đặc trưng của tôi. Còn nếu Hiyori chạm vào, nó sẽ đổi sang màu xanh lam.\n\nỞ điểm đổi màu khi phản ứng với ma lực thì nó khá giống thước đo ma lực, nhưng không đo được lượng ma lực. Nó chỉ đơn thuần cho biết màu đặc trưng."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 77,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77
+      ],
+      "jp_text": "80年前、自分が持っている魔力の固有色を調べたければ固有色が反映される魔法（目玉の使い魔）を使うか、血を融解グレムリンに混ぜるしかなかった。\n\nそれと比べて、このマギアグラスはずっと簡単に固有色が分かる。便利だ。\n\n便利なのだが、だからといって何がどうなるわけでもない。\n\n星座占いのようなもので、魔力の固有色が分かっても実用的な利用価値は無い。単純に面白いし、ちょっとテンションが上がるだけ。",
+      "vi_text": "80 năm trước, nếu muốn kiểm tra màu đặc trưng của ma lực bản thân, người ta chỉ có thể dùng loại ma pháp phản ánh màu đặc trưng (mắt sử ma), hoặc trộn máu vào Gremlin nóng chảy.\n\nSo với cách đó, chiếc Magia Glass này giúp xác định màu đặc trưng dễ dàng hơn nhiều. Rất tiện lợi.\n\nTiện thì có tiện, nhưng biết rồi cũng không giải quyết được việc gì.\n\nNó cũng giống như bói cung hoàng đạo, dù có biết màu ma lực đặc trưng thì cũng không có giá trị sử dụng thực tế. Chỉ đơn thuần là thấy thú vị và hơi phấn khởi lên một chút."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 79,
+      "vi_end_line": 87,
+      "vi_paragraph_start_lines": [
+        79,
+        81,
+        83,
+        85,
+        87
+      ],
+      "jp_text": "ヒヨリも「マギアグラスの占いは面白いが根拠はない」と断言していた。魔女が言うなら間違いない。\n\n試しに日本人観光客向けのガバガバ和訳占い本を片手にマギアグラスで占いをしてみる。\n\n「相性占い」のページには、色を調べて意中の人との相性を確かめよう！　と書かれている。\n\nえー、俺の固有色が金。ヒヨリが青。\n\n金と青の相性は……",
+      "vi_text": "Hiyori cũng từng khẳng định rằng \"bói bằng Magia Glass tuy thú vị nhưng không có căn cứ\". Đã là lời phù thủy nói thì không thể sai được.\n\nMột tay cầm cuốn sách bói toán dịch tiếng Nhật lủng củng dành cho du khách Nhật Bản, tôi thử dùng Magia Glass bói xem sao.\n\nỞ trang \"Bói độ hợp nhau\", sách viết: Hãy kiểm tra màu sắc để xem độ hợp nhau với người trong mộng!\n\nXem nào, màu đặc trưng của tôi là vàng kim. Hiyori là xanh lam.\n\nĐộ hợp nhau giữa vàng kim và xanh lam là..."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 89,
+      "vi_end_line": 97,
+      "vi_paragraph_start_lines": [
+        89,
+        91,
+        93,
+        95,
+        97
+      ],
+      "jp_text": "「！？　ヒヨリヒヨリ、金と青の魔力の持ち主は相性良いんだってさ！　やっぱりな！」\n\n俺が彼女の肩を揺すって言うと、ヒヨリはカタログから占い本に目を移し、フッと笑った。\n\n「当然だ。相性が悪いなんて許さない」\n\n「お、おお。許すとかの問題なんだ……？」\n\n信じる根拠なんて無い、テキトー書いてあるだけと知っていてもちょっとウキウキしてしまう。",
+      "vi_text": "\"!? Hiyori, Hiyori, sách bảo người mang ma lực màu vàng kim với xanh lam hợp nhau đấy! Biết ngay mà!\"\n\nKhi tôi lay vai em ấy mà nói vậy, Hiyori rời mắt khỏi quyển danh mục, nhìn sang cuốn sách bói toán rồi khẽ cười.\n\n\"Đương nhiên rồi. Em không cho phép chuyện không hợp nhau đâu.\"\n\n\"Ồ, ồ. Hóa ra đây là vấn đề có cho phép hay không à...?\"\n\nDù biết rõ không có căn cứ nào để tin, chỉ là người ta viết bừa cho có, tôi vẫn thấy hơi háo hức."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 99,
+      "vi_end_line": 107,
+      "vi_paragraph_start_lines": [
+        99,
+        101,
+        103,
+        105,
+        107
+      ],
+      "jp_text": "なるほどね。占いなんて詐欺だと思っていたが、これはきっと漫画やアニメのフィクションを楽しむようなものだ。作り物でも面白ければオールオッケー。\n\nだが占い本の先を読んでいくと、単に金色が全ての色とほどほどに相性が良い色というポジションにされていると分かってしまい、ちょっとテンションは下がった。なんだよ、器用貧乏タイプかよ。舐めんなよ俺は器用万能だぞ。\n\nで、青色は「あなたは多くの才能を秘めています。その内なる輝きに惹きつけられる人と親密になるでしょう」。\n\nう～ん、バーナム効果。誰にでも当てはまるフワッとした特徴を個性であるかのように言ってるだけだ。人類は本物の魔法を手に入れたのに、星座占いとか血液型占いから何一つ進歩してない。\n\nもっと未来視魔法を見習え。アレはガチだぞ。いやモノホンがあるせいでこういう嘘八百にも「本物かも」という心理が働くようになってる説あるか？",
+      "vi_text": "Ra là vậy. Tôi từng nghĩ bói toán toàn là trò lừa bịp, nhưng có lẽ nó cũng giống như việc thưởng thức tác phẩm hư cấu trong truyện tranh hay anime. Dù là đồ bịa đặt, miễn thú vị là ổn cả.\n\nNhưng khi đọc tiếp cuốn sách bói, tôi phát hiện ra màu vàng kim đơn giản chỉ được xếp vào vị trí hợp ở mức vừa phải với mọi màu khác, khiến tôi hơi mất hứng. Gì đây, kiểu đa năng nửa vời à? Đừng coi thường nhé, tôi là kiểu đa năng toàn diện đấy.\n\nCòn màu xanh lam thì ghi: \"Bạn ẩn chứa nhiều tài năng. Bạn sẽ trở nên thân thiết với người bị thu hút bởi ánh sáng bên trong bạn.\"\n\nHừm~, hiệu ứng Barnum. Chỉ toàn nêu ra mấy đặc điểm mơ hồ áp dụng cho ai cũng đúng như thể đó là cá tính riêng. Nhân loại đã có được ma pháp thật sự rồi mà vẫn không tiến bộ thêm chút nào so với kiểu bói cung hoàng đạo hay bói nhóm máu.\n\nNên học tập ma pháp tiên tri đi. Thứ đó mới thật sự chuẩn xác. Không, hay chính vì có hàng thật tồn tại nên người ta mới dễ nảy sinh tâm lý \"biết đâu là thật\" trước mấy lời bịa đặt thế này nhỉ?"
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 109,
+      "vi_end_line": 117,
+      "vi_paragraph_start_lines": [
+        109,
+        111,
+        113,
+        115,
+        117
+      ],
+      "jp_text": "「えー、金運占い。色で金運が分かる。金色は……大金持ち！　全ての色の中で一番。あなたは金運のすごいのです。ガバ翻訳。金色だから金運か。安直だなおい。\n\n推命占い。寿命が分かります。六角柱の上下に手のひらを当てて、上下から滲むように着色されていく色がどこで衝突するかを見る。真ん中で色が交わったら寿命普通で、上で衝突するほど長生き。ほうほう」\n\n「…………」\n\n俺が推命占いにチャレンジすると、占いを始めた瞬間に下から上へ向けて金色が一気に立ち昇った。有り得ないほど長寿という結果が出たのには納得だが、挙動が露骨におかしかったのでヒヨリの方を見る。ヒヨリはキュアノスを握って知らんぷりしていた。\n\n「おい。今、俺の占い結果弄っただろ」",
+      "vi_text": "\"Xem nào, bói tài vận. Nhìn màu là biết vận tiền tài. Màu vàng kim là... đại gia giàu sụ! Đứng nhất trong tất cả các màu. Bạn là vận tiền tài của rất lớn ạ. Dịch lủng củng quá. Vì là màu vàng kim nên liên quan đến tiền tài à? Ôi trời, suy nghĩ đơn giản quá vậy.\n\nBói đoán mệnh. Có thể biết được tuổi thọ. Đặt lòng bàn tay lên hai đầu trên dưới của khối lăng trụ lục giác, rồi xem màu sắc loang ra từ hai phía sẽ chạm nhau ở vị trí nào. Nếu màu giao nhau ở chính giữa là tuổi thọ bình thường, còn càng chạm nhau gần phía trên thì càng sống thọ. Ồ, ra thế.\"\n\n\"......\"\n\nKhi tôi thử bói đoán mệnh, ngay khoảnh khắc vừa bắt đầu, màu vàng kim đã vọt thẳng một mạch từ dưới lên trên. Kết quả cho thấy tuổi thọ dài đến mức phi lý thì tôi cũng thấy hợp lý, nhưng vì cách đổi màu bất thường quá lộ liễu nên tôi quay sang nhìn Hiyori. Em ấy đang nắm Kyanos và làm bộ như không biết gì.\n\n\"Này. Vừa rồi em động tay vào kết quả bói của anh đúng không?\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "vi_paragraph_start_lines": [
+        119,
+        121,
+        123,
+        125,
+        127
+      ],
+      "jp_text": "「私が長生きさせる。問題ない」\n\n「占いを力づくで捻じ曲げるなよ……」\n\n「なんだ、占いにハマったのか？　気に入らないみたいな事言ってたのに」\n\nヒヨリもカタログを閉じて興味を示したので、二人で占いに興じる。\n\n「えー、二人でできる占いは。これか。未来占い、二人の未来に待ち受けるものを垣間見る。",
+      "vi_text": "\"Em sẽ khiến anh sống thọ. Không vấn đề gì.\"\n\n\"Đừng có dùng sức bẻ cong kết quả bói toán chứ...\"\n\n\"Gì đây, anh mê bói toán rồi à? Rõ ràng lúc nãy còn tỏ vẻ không thích cơ mà.\"\n\nThấy Hiyori cũng gấp quyển danh mục lại và tỏ ra hứng thú, hai đứa tôi liền cùng nhau chơi bói toán.\n\n\"Xem nào, trò bói hai người cùng làm được là gì nhỉ. Cái này đây. Bói tương lai, hé nhìn điều đang chờ đón trong tương lai của cả hai."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "vi_paragraph_start_lines": [
+        129,
+        131,
+        133,
+        135,
+        137
+      ],
+      "jp_text": "二人でマギアグラスに手を当てる。二人の魔力の色が混ざった時、どんな形が見えるか観察する……おい、だからズルするなって。魔力コントロールしただろ。こんなハッキリとハートマーク出るわけねーだろ」\n\n「魔女は占いが得意だと絵本で習わなかったのか？」\n\n「習ったけどさあ」\n\nそれから何を占ってもヒヨリが強引に自分が望む結果に持って行くので、しまいには笑ってしまった。青の魔女にかかれば運命すらも屈服して捻じ曲げられそうだ。強い。\n\n釜山を出る時に買っておいた駅弁を食べながら二人でアレコレ占いをしているうちに、ソウルを過ぎて北へ北へ列車は進む。",
+      "vi_text": "Hai người cùng đặt tay lên Magia Glass. Quan sát xem khi màu ma lực của hai người hòa vào nhau sẽ hiện ra hình dạng gì... Này, anh đã bảo đừng ăn gian rồi mà. Em vừa điều khiển ma lực đúng không? Làm gì có chuyện hiện ra hình trái tim rõ mồn một thế này được.\"\n\n\"Anh không học từ sách tranh rằng phù thủy rất giỏi bói toán à?\"\n\n\"Thì cũng có học, nhưng mà.\"\n\nSau đó, bất kể bói cái gì, Hiyori cũng ép cho ra kết quả em ấy muốn, đến cuối cùng tôi chỉ biết bật cười. Dưới tay Lam Phù Thủy, có vẻ ngay cả vận mệnh cũng phải khuất phục mà bị bẻ cong. Quá mạnh.\n\nTrong lúc hai đứa vừa ăn phần cơm hộp nhà ga mua sẵn lúc rời Busan vừa bói đủ thứ, đoàn tàu đã đi qua Seoul và tiếp tục tiến mãi về phía bắc."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        139,
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "終点・平壌に着いたら別の路線に乗り換え国境線まで北上する事になっている。\n\n真韓民国の次に入国するのは、中国だ。\n\n中国経済を牽引する大企業、武仙集団が0933を恨んでいない事を祈りたい。無詠唱機構目当てに金科玉杖を810億円もかけて落札したのに、今水面下で魔王グレムリンの情報全開示の計画が進んでるからな。\n\n魔王グレムリンの情報が世界中に公開されれば、武仙集団が大枚はたいて手に入れた技術的優位がほんの１年ぐらいで揺らぐ事になる。契約違反はしてないけど、愉快ではあるまい。\n\n中国滞在中、武仙集団に詫びの品の一つでも送るべきかも知れない……",
+      "vi_text": "Theo kế hoạch, khi đến ga cuối Bình Nhưỡng, chúng tôi sẽ đổi sang tuyến khác để tiếp tục đi về phía bắc đến tận biên giới.\n\nQuốc gia chúng tôi sẽ nhập cảnh tiếp theo sau Chân Hàn Dân Quốc là Trung Quốc.\n\nTôi cầu mong Tập đoàn Vũ Tiên, doanh nghiệp lớn đang dẫn dắt nền kinh tế Trung Quốc, không ôm hận với 0933. Bởi họ đã bỏ tới 81 tỷ yên thắng đấu giá Kim Khoa Ngọc Trượng để có được cơ cấu vô niệm, thế mà hiện nay kế hoạch công khai toàn bộ thông tin về Gremlin Ma Vương lại đang âm thầm được tiến hành.\n\nNếu thông tin về Gremlin Ma Vương được công bố ra toàn thế giới, lợi thế công nghệ mà Tập đoàn Vũ Tiên bỏ ra khoản tiền khổng lồ để có được sẽ bị lung lay chỉ sau khoảng 1 năm. Dù tôi không vi phạm hợp đồng, chắc họ cũng không lấy gì làm vui vẻ.\n\nTrong thời gian lưu lại Trung Quốc, có lẽ tôi nên gửi cho Tập đoàn Vũ Tiên một món quà tạ lỗi nào đó..."
+    }
+  ]
+}

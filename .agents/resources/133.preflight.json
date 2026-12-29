@@ -1,0 +1,63 @@
+{
+  "chapter": 133,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất của Oori Kenshi xuyên suốt, đan xen tự sự hài hước đời thường trên chuyến tàu cùng Hiyori, hội thoại trêu đùa ngắn gọn và các đoạn giải thích cơ chế Magia Glass cùng bối cảnh giao thông - kinh tế trung tính, mạch lạc.",
+    "entity_pronouns": [
+      "Oori → Hiyori: thoại xưng 'anh' - gọi 'em'/'Hiyori'; dẫn chuyện gọi 'em ấy'/'Hiyori'/'Lam Phù Thủy' (tránh 'cô ấy'/'cô ta').",
+      "Hiyori → Oori: thoại xưng 'em' - gọi 'anh' (kể cả khi JP dùng '私'/'お前').",
+      "Oori → Hatobato: giữ tiền lệ 'Hatobato-san' và đại từ 'ông' theo Ch 131-132."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chơi chữ nối liền giữa lời khen, biệt danh ba chị em kỳ giông và cặp đối lập năng lực (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [8, 14, 144],
+        "guardrail": "Khớp lời thoại L8 ('tuyệt lắm') với chuỗi biệt danh L14 ('Tuyệt Lắm', 'Đáng Yêu Quá', 'Giỏi Lắm' theo Ch 93) và giữ thế đối xứng 'đa năng nửa vời' - 'đa năng toàn diện' ở L144; không tự chèn chú thích giải nghĩa."
+      },
+      {
+        "focus": "Hội thoại kéo dài nhiều đoạn, câu dịch lủng củng có chủ ý trong sách bói và dấu câu/ruby đặc thù (style-guide.md Mục 5, 6, 8.5)",
+        "sample_lines": [20, 154, 180],
+        "guardrail": "Bỏ ruby dính liền (Busan, Bình Nhưỡng, ma thú hổ Dun), không dùng gạch ngang cấm; thoại nhiều đoạn L154-156 và L180-182 mở ngoặc kép đoạn đầu và chỉ đóng đoạn cuối; giữ nét dịch ngô nghê có chủ ý ở câu sách bói L154."
+      },
+      {
+        "focus": "Chuyển chế độ giữa giải thích kỹ thuật - kinh tế chuẩn văn viết và tự sự ngôi 1 tiết chế đuôi đệm (expression-guide.md Mục 2.1, 2.2, 3.3)",
+        "sample_lines": [24, 88, 204],
+        "guardrail": "Giữ câu văn viết sạch, liền mạch ở đoạn mô tả giao thông, chế tạo Magia Glass và Tập đoàn Vũ Tiên; không đẩy lực đánh giá ra hậu tố '...thật'/'...quá mức' hay chêm đuôi '...đấy'/'...thôi' thừa trong tự sự Oori, vẫn giữ nhịp hài gọn."
+      },
+      {
+        "focus": "Khôi phục chủ thể tỉnh lược ở vế chuyển chủ ngữ và kiểm soát độ khớp cường độ trạng thái (expression-guide.md Mục 1.2, 2.2)",
+        "sample_lines": [28, 60, 162],
+        "guardrail": "Nêu rõ chủ thể 'em ấy'/'Hiyori' khi chuyển chủ ngữ giữa các vế và tránh phóng đại từ trạng thái như '露骨に' hay 'お疲れ' vượt mức gốc."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 14,
+      "jp_sentence": "頭をナデナデして褒めると、ヒヨリは胸元にぐりぐり顔を押しつけてきた。おっと、スゴイゾかと思ったらカワイーナだったようだな。エライゾでもある。三姉妹の二つ名は全て母親由来だったと見える。",
+      "locked_vietnamese": "Khi tôi vừa xoa đầu vừa khen, Hiyori áp mặt dụi dụi vào ngực tôi. Ồ, tưởng là Tuyệt Lắm, hóa ra lại là Đáng Yêu Quá. Mà cũng là Giỏi Lắm nữa. Xem ra biệt danh của cả ba chị em đều bắt nguồn từ người mẹ cả.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Khớp đồng bộ chuỗi biệt danh ba chị em kỳ giông theo tiền lệ Ch 93 và L8, diễn đạt tự nhiên hành động dụi mặt không dính đuôi đệm thừa; đã đọc xuôi đơn ngữ rõ chủ thể và mạch hài."
+    },
+    {
+      "jp_start_line": 88,
+      "jp_sentence": "グレムリン処理をした鉄の中間金属（魔法金属になる一歩手前の物質）とガラス、グレムリンを適切な配分で混ぜ熱すると、本来の融点よりも低温で融けて混ざる。",
+      "locked_vietnamese": "Khi trộn kim loại trung gian của sắt đã qua xử lý Gremlin (vật chất ở bước ngay trước khi trở thành kim loại ma pháp) cùng thủy tinh và Gremlin theo tỷ lệ thích hợp rồi nung nóng, hỗn hợp sẽ nóng chảy và hòa quyện ở nhiệt độ thấp hơn điểm nóng chảy thông thường.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Sắp xếp cụm định ngữ kỹ thuật xuôi chiều tiếng Việt, dùng đúng tiền lệ 'kim loại trung gian' (Ch 98) và tránh từ cảnh báo 'vốn có'; đã đọc xuôi đơn ngữ rõ quy trình và quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 144,
+      "jp_sentence": "だが占い本の先を読んでいくと、単に金色が全ての色とほどほどに相性が良い色というポジションにされていると分かってしまい、ちょっとテンションは下がった。なんだよ、器用貧乏タイプかよ。舐めんなよ俺は器用万能だぞ。",
+      "locked_vietnamese": "Nhưng khi đọc tiếp cuốn sách bói, tôi phát hiện ra màu vàng kim đơn giản chỉ được xếp vào vị trí hợp ở mức vừa phải với mọi màu khác, khiến tôi hơi mất hứng một chút. Gì đây, kiểu đa năng nửa vời à? Đừng coi thường nhé, tôi là kiểu đa năng toàn diện đấy.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển thoát cặp chơi chữ đối lập '器用貧乏' - '器用万能' sang cặp tương đương gọn sắc và giữ giọng tự trào của Oori; đã đọc xuôi đơn ngữ tự nhiên, rõ chủ thể."
+    },
+    {
+      "jp_start_line": 204,
+      "jp_sentence": "中国経済を牽引する大企業、武仙集団が0933を恨んでいない事を祈りたい。無詠唱機構目当てに金科玉杖を810億円もかけて落札したのに、今水面下で魔王グレムリンの情報全開示の計画が進んでるからな。",
+      "locked_vietnamese": "Tôi cầu mong Tập đoàn Vũ Tiên, doanh nghiệp lớn đang dẫn dắt nền kinh tế Trung Quốc, không ôm hận với 0933. Bởi họ đã bỏ tới 81 tỷ yên thắng đấu giá Kim Khoa Ngọc Trượng để có được cơ cấu vô niệm, thế mà hiện nay kế hoạch công khai toàn bộ thông tin về Gremlin Ma Vương lại đang âm thầm triển khai.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Giữ tầng văn viết chuẩn mực, thống nhất quy đổi '81 tỷ yên' theo Ch 119 và bảo toàn quan hệ nhượng bộ giữa hai vế; đã đọc xuôi đơn ngữ mạch lạc, rõ chủ thể."
+    }
+  ]
+}

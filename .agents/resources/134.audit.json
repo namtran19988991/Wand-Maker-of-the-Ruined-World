@@ -1,0 +1,210 @@
+{
+  "agent": "novel-editor",
+  "chapter": 134,
+  "aligned_sha256": "e5e09737a364060bf34775054cda0a2c57e71382f55c9e4acd986df72a78d548",
+  "summary": "Bản dịch chương 134 bám sát nguyên tác, sạch từ cấm, giữ tốt nhịp hài và khẩu khí nhân vật. Các điểm cần chỉnh tập trung vào 4 lỗi nặng về quan hệ bổ nghĩa/quy chiếu chủ thể (dòng 39, 137, 173, 201), cùng một số lỗi treo chủ ngữ, kết hợp từ và tầng từ vựng cục bộ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 9,
+      "current_text": "Vừa bước xuống tàu, bầu không khí nồng mùi khói đã khiến cổ họng tôi khó chịu.",
+      "proposed_text": "Tôi vừa bước xuống tàu thì bầu không khí nồng mùi khói đã khiến cổ họng khó chịu.",
+      "severity": "medium",
+      "reason": "Tránh lỗi treo chủ thể giữa vế mở đầu khuyết chủ ngữ ('Vừa bước xuống tàu') và chủ ngữ chính ('bầu không khí nồng mùi khói'); đưa chủ thể 'Tôi' lên đầu khớp với '俺は' trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 2,
+      "line_approx": 15,
+      "current_text": "Theo lời Hiyori, những đô thị từng suy giảm dân số mạnh vì thảm họa Gremlin rồi tăng trưởng nhanh nhờ tái phát triển để lấy lại vị thế đại đô thị hầu hết đều tồn tại một sự mất cân đối nào đó.",
+      "proposed_text": "Theo lời Hiyori, những đô thị từng suy giảm dân số mạnh vì thảm họa Gremlin rồi tăng trưởng nhanh nhờ tái phát triển để lấy lại vị thế đại đô thị, hầu hết đều có một sự mất cân đối nào đó.",
+      "severity": "medium",
+      "reason": "Sửa lỗi kết hợp chủ–vị vì 'tồn tại' là nội động từ, không nhận tân ngữ trực tiếp sau chủ ngữ 'những đô thị' (đổi sang 'có' khớp '抱えている'), đồng thời thêm dấu phẩy ngắt nhịp sau cụm chủ ngữ dài.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 19,
+      "current_text": "Ở Trung Quốc, thủ tục nhập cảnh chặt chẽ hơn lúc vào Hàn Quốc (có cả bước kiểm tra tiêm phòng bệnh mất bóng và bệnh nấm), nhưng bù lại nghe nói nơi đây đang gặp vấn đề ô nhiễm môi trường.",
+      "proposed_text": "Ở Trung Quốc, thủ tục nhập cảnh chặt chẽ hơn lúc vào Hàn Quốc (có cả bước kiểm tra tiêm phòng bệnh mất bóng và bệnh nấm), nhưng đổi lại nghe nói nơi đây đang gặp vấn đề ô nhiễm môi trường.",
+      "severity": "medium",
+      "reason": "Sửa lỗi logic liên từ: 'bù lại' dùng khi vế sau tích cực bù đắp cho điểm trừ ở vế trước, còn ở đây chuyển từ điểm cộng (thủ tục chặt chẽ) sang điểm trừ (ô nhiễm môi trường) nên cần dùng 'đổi lại' khớp '代わりに'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 35,
+      "current_text": "Trên vùng đất rộng lớn màu mỡ, họ trồng thật nhiều nông sản, dùng thật nhiều nông sản để nuôi thật nhiều ma thú, rồi thu hoạch thật nhiều Gremlin cỡ lớn từ số ma thú đó.",
+      "proposed_text": "Trên vùng đất rộng lớn màu mỡ, họ trồng rất nhiều nông sản, dùng số nông sản đó để nuôi rất nhiều ma thú, rồi thu hoạch rất nhiều Gremlin cỡ lớn từ số ma thú ấy.",
+      "severity": "medium",
+      "reason": "Cụm 'thật nhiều' lặp 4 lần mang sắc thái cảm thán/khẩu ngữ lệch tông văn giải thích quy mô sản xuất ('大量の'), đồng thời cụm 'dùng thật nhiều nông sản' chưa quy chiếu mạch lạc về phần nông sản vừa trồng; đổi sang 'rất nhiều' và 'số nông sản đó' cho chuẩn tầng từ vựng.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 5,
+      "line_approx": 39,
+      "current_text": "Xét theo tình hình đó, thứ kia có lẽ cũng là ma thú dùng để thu hoạch Gremlin.",
+      "proposed_text": "Xét theo tình hình đó, thứ kia có lẽ cũng là ma thú nuôi để thu hoạch Gremlin.",
+      "severity": "high",
+      "reason": "Cụm 'ma thú dùng để thu hoạch Gremlin' dễ bị hiểu nhầm ma thú là công cụ đi thu hoạch Gremlin, đảo vai nghĩa của 'グレムリン収穫用の魔獣' (ma thú được nuôi trong trang trại để thu hoạch Gremlin từ chúng).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 47,
+      "current_text": "\"Ừm, sao nhỉ. Mấy tảng đá kia cũng là ma thú nuôi trong trang trại đúng không? Chúng là loại gì thế?\"",
+      "proposed_text": "\"Ừm, tính sao nhỉ. Mấy tảng đá kia cũng là ma thú nuôi trong trang trại đúng không? Chúng là loại gì thế?\"",
+      "severity": "low",
+      "reason": "Bù động từ 'tính' cho câu đáp 'どうすっかな' trước lời rủ 'Ngày mai cùng đi không?', vì 'Ừm, sao nhỉ.' bị cụt động từ và dễ nghe như đang cố nhớ lại điều gì thay vì đắn đo quyết định.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 57,
+      "current_text": "Trong khi nhiều loài ma vật dễ đổ bệnh, suy yếu hoặc chết nếu bị tổn hại Gremlin, kiểu như Trân Châu Nham rất hiếm gặp.",
+      "proposed_text": "Trong khi nhiều loài ma vật dễ đổ bệnh, suy yếu hoặc chết nếu Gremlin bị tổn hại, kiểu như Trân Châu Nham lại rất hiếm gặp.",
+      "severity": "medium",
+      "reason": "Sửa lỗi kết hợp cú pháp 'bị tổn hại Gremlin' (đặt tân ngữ trực tiếp ngay sau 'bị tổn hại') thành 'Gremlin bị tổn hại' và thêm 'lại' để vế đối lập với 'Trong khi...' tròn mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 67,
+      "current_text": "Khi đặt viên Gremlin đã phủ màng trở lại vị trí cũ, Trân Châu Nham sẽ tạo thêm một lớp Gremlin mới bao bên ngoài viên Gremlin bị thu nhỏ của mình để tự khôi phục.",
+      "proposed_text": "Khi người ta đặt viên Gremlin đã phủ màng trở lại vị trí cũ, Trân Châu Nham sẽ tạo thêm một lớp Gremlin mới bao bên ngoài viên Gremlin bị thu nhỏ của mình để khôi phục lại.",
+      "severity": "medium",
+      "reason": "Bù chủ thể 'người ta' ở vế mở đầu (khớp '戻してやると' và đoạn trên) để tránh lỗi treo chủ thể khiến câu dễ đọc nhầm thành chính Trân Châu Nham tự đặt Gremlin lại; đổi 'tự khôi phục' thành 'khôi phục lại' cho rõ đối tượng được phục hồi là viên Gremlin.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 9,
+      "line_approx": 75,
+      "current_text": "Sau đó chỉ việc lặp lại đúng quy trình này, thì dù là bảy tầng, tám tầng hay một trăm tầng cũng có thể tăng lên tùy thích.",
+      "proposed_text": "Sau đó chỉ việc lặp lại đúng quy trình này là có thể tăng số tầng lên tùy thích, dù là bảy tầng, tám tầng hay một trăm tầng.",
+      "severity": "medium",
+      "reason": "Bản hiện tại lược mất tân ngữ của '増やせる' ('多層構造') khiến cụm 'cũng có thể tăng lên tùy thích' bị hụt đối tượng và vướng nối 'chỉ việc..., thì...'; tái cấu trúc để khôi phục rõ 'tăng số tầng lên tùy thích'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 10,
+      "line_approx": 81,
+      "current_text": "Mà nếu chỉ cần hai tầng thì Hồng Nhãn Thú vừa có chi phí chăn nuôi thấp hơn, kích cỡ viên cũng lớn hơn.",
+      "proposed_text": "Mà nếu chỉ cần hai tầng thì Hồng Nhãn Thú có chi phí chăn nuôi thấp hơn, kích cỡ viên cũng lớn hơn.",
+      "severity": "low",
+      "reason": "Bỏ chữ 'vừa' mở cặp tương quan dở dang vì vế sau không đi với 'vừa' song hành cùng chủ ngữ mà chuyển sang chủ ngữ 'kích cỡ viên cũng lớn hơn'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 11,
+      "line_approx": 85,
+      "current_text": "Tuy vậy, người ta vẫn không từ bỏ việc theo đuổi giấc mơ ấy, nên nghe nói việc nuôi thử nghiệm Trân Châu Nham vẫn đang tiếp diễn ở khắp nơi.",
+      "proposed_text": "Tuy vậy, người ta không thể ngừng theo đuổi giấc mơ ấy, nên nghe nói việc nuôi thử nghiệm Trân Châu Nham vẫn đang tiếp diễn ở khắp nơi.",
+      "severity": "low",
+      "reason": "Bỏ vỏ danh từ thừa 'từ bỏ việc theo đuổi' (vết bám '追いかけるのはやめられず') và tránh lặp 'vẫn'/'việc' hai lần trong cùng một câu, đồng thời giữ sát sắc thái 'không thể ngừng' của 'やめられず'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 12,
+      "line_approx": 91,
+      "current_text": "Họ đã đấu giá thắng Kim Khoa Ngọc Trượng nên chắc cũng có hứng thú với trượng phép, nhưng anh lại có cảm giác nhu cầu chính của khách hàng này nằm ở ma thú.",
+      "proposed_text": "Họ đã trúng đấu giá Kim Khoa Ngọc Trượng nên chắc cũng có hứng thú với trượng phép, nhưng anh lại có cảm giác nhu cầu chính của khách hàng này nằm ở ma thú.",
+      "severity": "low",
+      "reason": "Đổi cụm kết hợp ngược 'đấu giá thắng' sang cách nói tự nhiên và chuẩn nghĩa '落札' trong tiếng Việt là 'trúng đấu giá'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 127,
+      "current_text": "Hơn nữa, nếu hạ độ chính xác xuống thì các thợ thủ công khác ngoài tôi cũng có thể sản xuất hàng loạt, điểm này rất đạt.",
+      "proposed_text": "Hơn nữa, nếu hạ độ chính xác xuống thì các thợ thủ công khác ngoài tôi cũng có thể sản xuất hàng loạt, đây cũng là một điểm cộng.",
+      "severity": "low",
+      "reason": "Cụm 'điểm này rất đạt' chưa thuận kết hợp trong tiếng Việt và lược mất ý 'も' ('cũng') của '〜のもマル'; đổi sang 'đây cũng là một điểm cộng' tự nhiên và đủ sắc thái gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 137,
+      "current_text": "Nếu chuẩn bị khoảng mười nghìn hay hai mươi nghìn khối có tỷ lệ thể tích các hình cầu bên trong cấu trúc khác nhau rồi lần lượt chạm vào tất cả, trên lý thuyết có thể phơi bày toàn bộ thông tin về tính chất ma lực của người đó.",
+      "proposed_text": "Nếu chuẩn bị khoảng mười nghìn hay hai mươi nghìn khối khác nhau về tỷ lệ thể tích các hình cầu bên trong cấu trúc rồi lần lượt chạm vào tất cả, trên lý thuyết có thể phơi bày toàn bộ thông tin về tính chất ma lực của người chạm vào.",
+      "severity": "high",
+      "reason": "Sửa hai lỗi quy chiếu và bổ nghĩa: đại từ 'người đó' không có tiền đề được nhắc trước trong câu (nguyên tác ghi rõ '触った者が持つ' → 'của người chạm vào'), đồng thời đưa 'khác nhau' lên trước để tránh hiểu nhầm thành 'cấu trúc khác nhau' thay vì khác nhau về tỷ lệ thể tích hình cầu bên trong.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 15,
+      "line_approx": 165,
+      "current_text": "Tủ truyện tranh nhà tôi em ấy cũng toàn đọc mấy bộ tình cảm, ẩm thực hay đời thường thôi mà.",
+      "proposed_text": "Trong tủ truyện tranh nhà tôi, em ấy cũng toàn đọc mấy bộ tình cảm, ẩm thực hay đời thường thôi mà.",
+      "severity": "low",
+      "reason": "Bù giới từ 'Trong' và dấu phẩy để tránh hai danh ngữ 'Tủ truyện tranh nhà tôi' và 'em ấy' đứng sát va chạm nhau do bám chủ đề tỉnh lược '蔵書も' của nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 173,
+      "current_text": "Đang mải nghĩ về gu truyện tranh thì Hiyori bỗng thốt lên một tiếng kinh ngạc.",
+      "proposed_text": "Tôi đang mải nghĩ về gu truyện tranh thì Hiyori bỗng thốt lên một tiếng kinh ngạc.",
+      "severity": "high",
+      "reason": "Bù chủ ngữ 'Tôi' ở vế đầu để tránh nhầm chủ thể quy chiếu, vì bản hiện tại đọc như chính Hiyori đang mải nghĩ về gu truyện tranh chứ không phải Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 189,
+      "current_text": "Hiyori cuống cuồng đưa tay quờ quạng giữa không trung định lôi chiếc hộp lưu trữ đã biến mất vào chiều không gian thứ tư ra, nhưng vô ích rồi.",
+      "proposed_text": "Hiyori cuống cuồng đưa tay quờ quạng giữa không trung định lấy lại chiếc hộp lưu trữ đã biến mất vào chiều không gian thứ tư, nhưng vô ích rồi.",
+      "severity": "low",
+      "reason": "Tránh tách quá xa cặp động từ–bổ ngữ 'lôi ... ra' qua cụm định ngữ dài gây vướng ở cuối vế ('thứ tư ra'); dùng 'lấy lại' gọn mạch và khớp sắc thái '取り出そう' hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 18,
+      "line_approx": 193,
+      "current_text": "Không khác nào đánh chìm một chiếc điện thoại thông minh đã ngắt sóng xuống đâu đó giữa Thái Bình Dương.",
+      "proposed_text": "Không khác nào thả chìm một chiếc điện thoại thông minh đã ngắt sóng xuống đâu đó giữa Thái Bình Dương.",
+      "severity": "medium",
+      "reason": "Sửa lỗi trường nghĩa kết hợp động–danh: 'đánh chìm' chỉ dùng cho tàu thuyền, không hợp với điện thoại; đổi sang 'thả chìm' chuẩn tiếng Việt và sát nghĩa '沈めた'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 201,
+      "current_text": "Thậm chí còn chưa tới mức đó, tôi chỉ đang vận dụng phần lý thuyết cơ sở mà Yamagami xây dựng theo cảm tính.",
+      "proposed_text": "Thậm chí còn chưa tới mức đó, tôi chỉ đang dựa vào cảm tính để vận dụng phần lý thuyết cơ sở mà Yamagami xây dựng.",
+      "severity": "high",
+      "reason": "Sửa lỗi lệch quan hệ bổ nghĩa làm đảo nghĩa câu gốc: đặt 'theo cảm tính' ngay sau 'Yamagami xây dựng' khiến người đọc hiểu nhầm Yamagami xây dựng lý thuyết theo cảm tính, trong khi nguyên tác ('俺がフィーリングで運用している') nói Oori mới là người vận dụng nó theo cảm tính.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 20,
+      "line_approx": 207,
+      "current_text": "Nó biến mất được lại hay ấy.",
+      "proposed_text": "May mà nó biến mất.",
+      "severity": "medium",
+      "reason": "Cụm 'biến mất được' gây gượng sắc thái khả năng không có trong gốc; chuyển trực diện sang 'May mà nó biến mất.' khớp cấu trúc '消えて良かった' và tự nhiên hơn trong lời trấn an ngay trước câu 'Nói thật đấy.'",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

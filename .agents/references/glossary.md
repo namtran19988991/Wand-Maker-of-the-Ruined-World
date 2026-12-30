@@ -164,6 +164,7 @@
 | 四次元格納 / 四次元収納 | **lưu trữ bốn chiều** | Khái niệm / Ma pháp | Công nghệ/chức năng gấp gọn và cất giữ vật thể (như trượng phép Kyanos) vào không gian bốn chiều rồi gọi trở lại, tương đồng với túi bụng của chim sẻ túi và rồng (Ch 132). |
 | 魔力封印 | **phong ấn ma lực** | Ma pháp | Ma pháp phong ấn ma lực do Hatobato thi triển và được Hiyori nghiên cứu tái hiện (Ch 131–132). |
 | 魔力固有色 / 固有色 | **Màu ma lực đặc trưng / Màu đặc trưng** | Thuộc tính ma lực | Màu sắc riêng biệt của ma lực từng cá thể (như vàng kim của Oori, xanh lam của Hiyori); trước đây kiểm tra qua mắt sử ma hoặc trộn máu vào Gremlin nóng chảy, nay có thể xem nhanh bằng Magia Glass (Ch 42, 90, 128, 133). |
+| 魔力疾患 | **Bệnh lý ma lực** | Khái niệm y học ma pháp | Các chứng bệnh liên quan đến ma lực như không thể dùng ma pháp hay dị ứng ma pháp, trước đây chỉ phát hiện sau khi bộc phát triệu chứng (Ch 134, chờ duyệt) |
 
 ---
 
@@ -289,6 +290,7 @@
 | 防魔服 | **Trang phục kháng ma pháp** | Trang bị | Trang phục kháng ma pháp kết tinh công nghệ Mỹ làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold, có độ co giãn cao chịu được biến hình qua lại giữa rồng và người. |
 | アーティファクト | **tạo tác** | Khí cụ đặc biệt | Di vật/khí cụ siêu công nghệ hoặc ma pháp đặc thù có nguồn gốc bí ẩn (như Quodenents của Vương quốc Rus). |
 | マギアグラス | **Magia Glass** | Đạo cụ ma pháp | Khối lăng trụ lục giác làm từ kim loại trung gian của sắt xử lý Gremlin, thủy tinh và Gremlin nung chảy rồi làm nguội chậm; đổi sang màu ma lực đặc trưng khi chạm vào, dùng trong phép bói ma thạch ở Hàn Quốc (Ch 133). |
+| イアトロス・グラス (医者の結晶) | **Iatros Glass** | Khí cụ chẩn đoán ma lực | Phiên bản Magia Glass độ chế của Oori Kenshi kết hợp màu ma lực đặc trưng và bài toán Apollonius ba chiều để chẩn đoán một số bệnh lý ma lực; chọn làm quà tạ lỗi cho Tập đoàn Vũ Tiên (Ch 134, chờ duyệt) |
 
 ---
 
@@ -387,6 +389,7 @@
 | 火好虫 | **Hỏa Hảo Trùng** | Ký sinh trùng | Loài ký sinh trùng gốc Trung Quốc, ký sinh trong kẽ vảy và kẽ răng ma vật hệ lửa để hút nhiệt sinh trưởng; dùng làm dược liệu chữa bỏng và hạ sốt. |
 | ヒューマノイド | **Humanoid** | Chủng tộc / Tạo tác | Người máy hình người không dùng ma pháp mà ông Hatobato coi là chủng tộc thống trị thế hệ tiếp theo kế thừa loài người trong vòng tuần hoàn sáng tạo (Ch 130). |
 | ゴーレム | **Golem** | Chủng tộc / Tạo tác | Hình nhân chiến đấu hoặc tạo tác nhân tạo; trong vũ trụ luận của Hatobato là một mắt xích của vòng tuần hoàn sáng tạo (xuất hiện từ Ch 48, 91, 97, 130). |
+| 真珠岩 (しんじゅがん) | **Trân Châu Nham** | Ma thú (Hạng Bính 1) | Ma thú ngoại hình như tảng đá tròn màu xám tự lăn, có khả năng tự tái tạo Gremlin; được nuôi thử nghiệm tại Trung Quốc để nuôi cấy Gremlin đa tầng (Ch 134, chờ duyệt) |
 
 ---
 
@@ -527,6 +530,7 @@
 | エロマンガ島 | **Đảo Eromanga** | Địa danh | Hòn đảo cách đảo chính Fiji khoảng 700 km về phía tây, nơi pháp sư khiển rối đương đại cai trị với tư cách 'nhà vua' từ khoảng 80 năm trước; giữ nguyên tên Eromanga để bảo toàn trò chơi chữ tiếng Nhật ở Ch 121. |
 | 真韓民国 | **Chân Hàn Dân Quốc** | Quốc gia | Quốc gia trên bán đảo Triều Tiên trong thế giới hậu Thảm họa Gremlin, có cảng Busan là điểm dừng tuyến tàu khách từ vịnh Hakata. |
 | 釜山 | **Busan** | Địa danh | Thành phố cảng cửa ngõ bán đảo Triều Tiên thuộc Chân Hàn Dân Quốc, nơi Oori và Hiyori dừng chân và gặp ông Hatobato (Ch 128–130). |
+| 瀋陽 (しんよう) | **Thẩm Dương** | Đô thị (Trung Quốc) | Đại đô thị một triệu dân nằm ở lưu vực Liêu Hà, Trung Quốc; nơi Oori và Hiyori dừng chân bảy ngày (Ch 134) |
 
 ---
 

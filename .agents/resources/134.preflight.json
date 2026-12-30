@@ -1,0 +1,80 @@
+{
+  "chapter": 134,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất của Oori Kenshi; xen kẽ tự sự hài hước đời thường, hội thoại thân mật với Hiyori và các đoạn giải thích công nghệ, địa lý, kinh tế sạch sẽ theo văn viết chuẩn.",
+    "entity_pronouns": [
+      "Trân Châu Nham (真珠岩): ma thú mới, gọi là nó/chúng trong lời kể.",
+      "Yamagami Shouma (山上氏 ở dòng 268): gọi Yamagami (không kèm hậu tố, đại từ cậu ấy), tránh nhầm với Yamagami Shou.",
+      "Hatobato (ハトバト氏): gọi Hatobato-san, đại từ ông ấy theo tiền lệ Ch 132–133.",
+      "Hiyori: Oori dẫn chuyện gọi Hiyori/em ấy (tránh cô ấy/cô ta); đối thoại xưng anh – gọi em."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản giữa tự sự ngôi 1 hài hước và văn giải thích kỹ thuật, kinh tế (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          44,
+          84,
+          164
+        ],
+        "guardrail": "Giữ văn viết chuẩn mạch lạc cho đoạn giải thích Gremlin, Trân Châu Nham, Iatros Glass; giữ khẩu khí tự nhiên cho lời kể và thoại, tránh đuôi đệm thừa từ tiểu từ JP nhưng không làm phẳng mất nét hài."
+      },
+      {
+        "focus": "Xử lý chơi chữ âm thanh, từ ngoại lai không cốt lõi và ruby ghép liền (expression-guide.md Mục 2.2, 3.1)",
+        "sample_lines": [
+          6,
+          20,
+          162
+        ],
+        "guardrail": "Việt hóa tự nhiên フリーダム, フィーリング, デバッカー; bỏ ruby lặp ở 瀋陽, 遼河, 真珠岩, 医者の結晶イアトロス・グラス (dùng nhất quán Iatros Glass); chuyển thoát モクモクモクタン tự nhiên."
+      },
+      {
+        "focus": "Ký tự cấm trong nguyên tác và khẩu khí thoại, câu hỏi, trích dẫn mô-típ (expression-guide.md Mục 2.3, 3.3)",
+        "sample_lines": [
+          92,
+          196,
+          212
+        ],
+        "guardrail": "Đổi dấu ― trong 内核―金属層―外殻 thành gạch nối -; tránh đuôi rập khuôn như '...đến thế cơ à', '...quá mức', 'chỉ... mỗi...'; giữ nhịp hài khi trích dẫn câu mô-típ fantasy."
+      },
+      {
+        "focus": "Từ đa nghĩa, bẫy từ cấm ngữ cảnh và tránh từ cổ trang (expression-guide.md Mục 3.1)",
+        "sample_lines": [
+          152,
+          186,
+          210
+        ],
+        "guardrail": "水晶 ở ngữ cảnh đo ma lực dịch là pha lê (không dịch Tinh thể ăn điện); 恩恵 dùng lợi ích thay đặc ân; 1万/何万 dùng mười nghìn/hàng chục nghìn thay vạn."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 6,
+      "jp_sentence": "石畳の大通りは活気に満ち溢れ、市中を蛇行しながらゆったり流れる大河にはもうもうと煙を上げる蒸気船が盛んに行き来している。煙がモクモクモクタンだ。",
+      "locked_vietnamese": "Đại lộ lát đá tràn đầy sức sống, còn trên con sông lớn uốn lượn chảy êm đềm xuyên qua thành phố, những con tàu hơi nước nhả khói nghi ngút đang qua lại tấp nập. Khói bốc lên mù mịt, mịt mù như Mokutan vậy.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Tách vế rõ chủ thể cảnh phố–sông và chuyển thoát chơi chữ âm thanh モクモクモクタン sang nhịp láy tự nhiên; đã đọc xuôi đơn ngữ."
+    },
+    {
+      "jp_start_line": 86,
+      "jp_sentence": "コーティングしたグレムリンを元の場所に戻してやると、真珠岩は小さくなってしまった自分のグレムリンの外側に新しいグレムリン層を形成し、修復する。",
+      "locked_vietnamese": "Khi đặt viên Gremlin đã phủ màng trở lại vị trí cũ, Trân Châu Nham sẽ tạo thêm một lớp Gremlin mới bao bên ngoài viên Gremlin bị thu nhỏ của mình để tự khôi phục.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Giữ đúng chiều thời gian và chủ thể Trân Châu Nham trong câu giải thích quy trình nuôi cấy; đã đọc xuôi đơn ngữ."
+    },
+    {
+      "jp_start_line": 152,
+      "jp_sentence": "こいついっつも瞑想してるな？　いや、お陰で俺は翻訳魔法の恩恵に与ってるんだから文句ないけど。",
+      "locked_vietnamese": "Em ấy lúc nào cũng ngồi thiền nhỉ? À không, nhờ vậy mà tôi mới được hưởng lợi ích từ ma pháp phiên dịch nên không có gì để phàn nàn.",
+      "reference": "expression-guide.md Mục 2.1",
+      "note": "Tránh bẫy 恩恵 (không dùng đặc ân), dùng đại từ em ấy theo relationships.md và giữ giọng tự sự ngôi 1 gọn tự nhiên."
+    },
+    {
+      "jp_start_line": 268,
+      "jp_sentence": "四次元理論はまだまだ基礎段階だ。基礎段階どころか、山上氏が構築した基礎理論を俺がフィーリングで運用している段階だ。予期せぬ挙動はいくらでも起こり得る。",
+      "locked_vietnamese": "Lý thuyết bốn chiều vẫn mới ở giai đoạn nền tảng. Thậm chí còn chưa tới mức đó, tôi chỉ đang vận dụng phần lý thuyết cơ sở mà Yamagami xây dựng theo cảm tính. Những phản ứng ngoài dự kiến có thể xảy ra bất cứ lúc nào.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Xác định đúng Yamagami Shouma, Việt hóa フィーリング thành theo cảm tính và giữ văn giải thích mạch lạc, rõ chủ thể."
+    }
+  ]
+}

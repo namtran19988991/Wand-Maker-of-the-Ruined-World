@@ -1,0 +1,338 @@
+{
+  "chapter": "134",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN FURIGANA / RUBY GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Lược bỏ phần chú âm lặp lại dính liền sau Kanji/từ ngoại lai trong văn xuôi (ví dụ `銃杖ガン・ワンド` → `súng trượng`, `死体愛好ネクロフィリア` → `ái tử thi`, `ルシファーLucifer` → `Lucifer`, `謀たばかり事` → `chuyện mưu tính`).",
+        "Phân biệt với câu niệm chú ma pháp đặt trong ngoặc đơn (vẫn giữ định dạng Mục 7 `Nghĩa (Ma pháp ngữ)`)."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "134　デバッカーの魔女",
+      "vi_text": "# Chương 134: Phù thủy gỡ lỗi"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "国境の税関をパスし、中国へ入った俺達は数時間で瀋陽しんよう市に到着した。\n\n遼河りょうが流域にある瀋陽市は大河がもたらす肥沃で広大な大地を余すところなく活用し、100万の人口を養っている大都市だ。\n\n石畳の大通りは活気に満ち溢れ、市中を蛇行しながらゆったり流れる大河にはもうもうと煙を上げる蒸気船が盛んに行き来している。煙がモクモクモクタンだ。\n\n下車した途端、俺は煙っぽい空気に喉をやられた。めっちゃイガイガする。しかもなんか薄っすら臭い。ゴミの臭いがする。",
+      "vi_text": "Qua cửa hải quan biên giới và tiến vào Trung Quốc, vài giờ sau chúng tôi đã đến thành phố Thẩm Dương.\n\nNằm ở lưu vực Liêu Hà, thành phố Thẩm Dương tận dụng triệt để vùng đất phì nhiêu mênh mông mà con sông lớn mang lại, là một đại đô thị nuôi sống một triệu dân.\n\nĐại lộ lát đá tràn đầy sức sống, còn trên con sông lớn uốn lượn chảy êm đềm xuyên qua thành phố, những chiếc tàu hơi nước nhả khói nghi ngút đang qua lại tấp nập. Khói bốc lên mù mịt, mịt mù như Mokutan vậy.\n\nVừa bước xuống tàu, bầu không khí nồng mùi khói đã khiến cổ họng tôi khó chịu. Ngứa rát cực kỳ. Đã thế còn thoang thoảng mùi hôi nữa. Là mùi rác."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "目をショボショボさせる俺の手を引き、ヒヨリは虎タクシーを拾って郊外へ向かった。\n\n100万人の市というのは、今の時代では世界的な大都市だ。\n\n東京のように前時代からずーっと大きな人口を維持し続けている都市は珍しい。ヒヨリ曰く、グレムリン災害で人口を激減させ、再発展による急成長で大都市に復権した都市は大抵何かしらの歪みを抱えているそうだ。\n\n釜山は変な匂いがしなかったが（香辛料の匂いで分からなかっただけかも知れない）、行政手続きが雑でハトバト氏がフリーダムになっていた。\n\n中国では入国手続きが韓国入りの時よりしっかりしていた（脱影病とキノコ病の予防接種確認があった）代わりに、公害問題があるのだそうだ。",
+      "vi_text": "Trong lúc tôi đang nheo mắt cay xè, Hiyori nắm tay kéo tôi đi bắt một chiếc taxi hổ rồi hướng về phía ngoại ô.\n\nThành phố một triệu dân vào thời đại này đã là đại đô thị tầm cỡ thế giới.\n\nNhững thành phố duy trì được dân số đông đảo suốt từ thời đại trước như Tokyo là rất hiếm. Theo lời Hiyori, những đô thị từng suy giảm dân số mạnh vì thảm họa Gremlin rồi tăng trưởng nhanh nhờ tái phát triển để lấy lại vị thế đại đô thị hầu hết đều tồn tại một sự mất cân đối nào đó.\n\nBusan không có mùi lạ (hoặc cũng có thể do mùi gia vị át đi nên tôi không nhận ra), nhưng thủ tục hành chính lại sơ sài khiến Hatobato-san tha hồ tự do.\n\nỞ Trung Quốc, thủ tục nhập cảnh chặt chẽ hơn lúc vào Hàn Quốc (có cả bước kiểm tra tiêm phòng bệnh mất bóng và bệnh nấm), nhưng bù lại nghe nói nơi đây đang gặp vấn đề ô nhiễm môi trường."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "ゴミ処理が行き届いていない上、質の悪い石炭や石油など燃やせる物をガンガン燃やして街を回しているので、都心部は空気が悪い。産業革命期のロンドンみたいだ。日本もそういう時期あったし、発展途上の街はいつの世もどこも似たり寄ったりという事なのだろう。\n\nしかし都心を離れ、牧場と畑に面した郊外のホテルに到着すると、空気は格段にスッキリしてゴミの臭いもしなくなった。ホッと一息だ。\n\nチェックインの手続きをヒヨリに任せ窓の外を眺めれば、広大な平野の一面に広がる黄金色の小麦畑。\n\nそして小麦畑の間に設けられた牧場区画でゴロゴロ転がる灰色の岩。\n\nなにあれ……？",
+      "vi_text": "Khâu xử lý rác thải chưa đến nơi đến chốn, họ lại còn đốt liên tục đủ thứ cháy được như than đá hay dầu mỏ kém chất lượng để vận hành thành phố, nên không khí ở khu trung tâm rất tệ. Giống hệt London thời Cách mạng Công nghiệp vậy. Nhật Bản cũng từng có giai đoạn như thế, có lẽ thành phố đang phát triển thì thời nào, nơi nào cũng na ná nhau cả.\n\nThế nhưng, khi rời khỏi khu trung tâm và đến khách sạn vùng ngoại ô nhìn ra trang trại cùng cánh đồng, không khí trở nên trong lành hơn hẳn, mùi rác cũng biến mất. Thở phào nhẹ nhõm.\n\nGiao thủ tục nhận phòng cho Hiyori rồi nhìn ra ngoài cửa sổ, tôi thấy những cánh đồng lúa mì vàng óng trải dài khắp vùng đồng bằng rộng lớn.\n\nVà bên trong khu vực trang trại nằm xen giữa các cánh đồng lúa mì là những tảng đá màu xám đang lăn lông lốc.\n\nCái gì thế kia...?"
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "岩が生きてるみたいに勝手に動き回ってる。魔獣か？\n\n中国ではグレムリン産業が盛んだと聞いている。\n\n肥沃かつ広大な土地で大量の作物を育て、大量の作物で大量の魔獣を育て、大量の魔獣から大量の大粒グレムリンを収穫する。\n\n日本が魔法杖、アメリカが魔法金属といった魔法的な二次産業をメインにしているなら、中国は一次産業。魔法杖と魔法金属の生産に欠かせないグレムリンの生産を担う、魔法産業の出発点だ。実際、俺も中国産の大粒グレムリンをけっこう使っている。\n\nそういった事情を考えるなら、アレもたぶんグレムリン収穫用の魔獣なのだろう。",
+      "vi_text": "Mấy tảng đá tự di chuyển khắp nơi như thể còn sống vậy. Là ma thú à?\n\nTôi có nghe nói ngành công nghiệp Gremlin ở Trung Quốc rất phát triển.\n\nTrên vùng đất rộng lớn màu mỡ, họ trồng thật nhiều nông sản, dùng thật nhiều nông sản để nuôi thật nhiều ma thú, rồi thu hoạch thật nhiều Gremlin cỡ lớn từ số ma thú đó.\n\nNếu Nhật Bản chuyên về trượng phép còn Mỹ chuyên về kim loại ma pháp, tức các ngành công nghiệp ma pháp thứ cấp, thì Trung Quốc lại tập trung vào ngành sơ cấp. Đây là điểm khởi đầu của ngành công nghiệp ma pháp, nơi đảm nhận việc sản xuất Gremlin, nguyên liệu không thể thiếu để chế tạo trượng phép và kim loại ma pháp. Thực tế, tôi cũng dùng khá nhiều Gremlin cỡ lớn có xuất xứ từ Trung Quốc.\n\nXét theo tình hình đó, thứ kia có lẽ cũng là ma thú dùng để thu hoạch Gremlin."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "でも中国の特産魔獣は紅眼獣カーバンクルしか知らない。\n\nチェックインを済ませ部屋の鍵を受け取って来たヒヨリは俺の視線の先を目で追い、手に持つ紙をヒラヒラ振って見せた。\n\n「ちょうど牧場見学のパンフレット貰った。明日一緒に行くか？」\n\n「んー、どうすっかな。あの岩も牧場で飼われてる魔獣なんだよな？　どんなやつ？」\n\n「中国名はなんだったかな……日本では真珠しんじゅ岩がんと呼ばれているやつだ」",
+      "vi_text": "Nhưng về ma thú đặc sản của Trung Quốc thì tôi chỉ biết đến Hồng Nhãn Thú.\n\nHoàn tất thủ tục nhận phòng và cầm chìa khóa quay lại, Hiyori dõi theo hướng mắt tôi rồi vẫy vẫy tờ giấy trên tay cho tôi xem.\n\n\"Em vừa nhận được tờ giới thiệu tham quan trang trại đấy. Ngày mai cùng đi không?\"\n\n\"Ừm, sao nhỉ. Mấy tảng đá kia cũng là ma thú nuôi trong trang trại đúng không? Chúng là loại gì thế?\"\n\n\"Tên tiếng Trung là gì nhỉ... Ở Nhật người ta gọi chúng là Trân Châu Nham.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "「ほう」\n\nヒヨリによれば、勝手に転がる丸い岩は真珠岩と言い、理論上はキュアノスを超える八層構造のグレムリンすら生産できる魔獣なのだそうだ。\n\n真珠岩は丙１類の魔獣で、グレムリンの自己再生能力を持つ。ヒビが入ったり欠けたりしても自己修復するし、丸ごと失っても新しく生えてくる。\n\nグレムリンを欠損すると体調を崩したり衰弱したり死んでしまったりする魔物が多い中、真珠岩のようなタイプは珍しい。\n\n魔獣産業では真珠岩のグレムリン再生能力に目をつけ、加工ではなく養殖によって多層構造のグレムリンを生産する試みが行われている。",
+      "vi_text": "\"Ồ.\"\n\nTheo lời Hiyori, những tảng đá tròn tự lăn kia gọi là Trân Châu Nham, là loài ma thú trên lý thuyết có thể sản xuất ra cả Gremlin cấu trúc tám tầng vượt qua Kyanos.\n\nTrân Châu Nham là ma thú hạng Bính 1, sở hữu khả năng tự tái tạo Gremlin. Dù bị nứt hay sứt mẻ thì viên Gremlin cũng tự phục hồi, thậm chí mất toàn bộ thì viên mới vẫn mọc lại.\n\nTrong khi nhiều loài ma vật dễ đổ bệnh, suy yếu hoặc chết nếu bị tổn hại Gremlin, kiểu như Trân Châu Nham rất hiếm gặp.\n\nNgành công nghiệp ma thú đã chú ý đến khả năng tái tạo Gremlin của Trân Châu Nham và đang thử nghiệm sản xuất Gremlin đa tầng bằng phương pháp nuôi cấy thay vì gia công."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "理屈としては真珠の養殖と似たようなものだ。\n\nまず、真珠岩のグレムリンを摘出する。\n\n摘出したグレムリンを削って小さな球体にして、表面を金属の被膜で薄くコーティングする。\n\nコーティングしたグレムリンを元の場所に戻してやると、真珠岩は小さくなってしまった自分のグレムリンの外側に新しいグレムリン層を形成し、修復する。\n\n十分に外側のグレムリン層が厚くなったらもう一度摘出。",
+      "vi_text": "Về nguyên lý thì cũng tương tự như nuôi cấy ngọc trai.\n\nĐầu tiên, người ta tách lấy viên Gremlin của Trân Châu Nham.\n\nMài viên Gremlin vừa lấy ra thành một khối cầu nhỏ, rồi phủ một lớp màng kim loại mỏng lên bề mặt.\n\nKhi đặt viên Gremlin đã phủ màng trở lại vị trí cũ, Trân Châu Nham sẽ tạo thêm một lớp Gremlin mới bao bên ngoài viên Gremlin bị thu nhỏ của mình để tự khôi phục.\n\nĐợi lớp Gremlin bên ngoài dày lên đủ mức thì tách ra một lần nữa."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "この時点で、グレムリンは内側から順番に「内核―金属層―外殻」の三層構造になっている。\n\nそこで外殻に小さな穴を空け、酸性溶液を注ぎ込んで金属を溶かして除去すれば、二層構造のグレムリンの完成というわけだ。\n\nあとは同じ手順を繰り返せば七層でも八層でも百層でも、好きなだけ多層構造を増やせる。すごい！\n\n……が。これはあくまでも理論上の話であって、もちろん問題がある。\n\n真珠岩はグレムリンの再生能力を持つが、不純物を巻き込んで再生を行うと体調を崩してしまい、長生きしない。",
+      "vi_text": "Đến lúc này, tính từ trong ra ngoài, viên Gremlin đã có cấu trúc ba tầng gồm \"nhân trong - lớp kim loại - vỏ ngoài\".\n\nLúc đó, chỉ cần đục một lỗ nhỏ trên lớp vỏ ngoài rồi bơm dung dịch axit vào để hòa tan và loại bỏ lớp kim loại, thế là hoàn thành một viên Gremlin cấu trúc hai tầng.\n\nSau đó chỉ việc lặp lại đúng quy trình này, thì dù là bảy tầng, tám tầng hay một trăm tầng cũng có thể tăng lên tùy thích. Thật đáng kinh ngạc!\n\n...Thế nhưng, đó chỉ là trên lý thuyết thôi, đương nhiên vẫn còn vấn đề.\n\nTuy Trân Châu Nham có khả năng tái tạo Gremlin, nhưng nếu lẫn tạp chất trong quá trình ấy, chúng sẽ đổ bệnh và không sống được lâu."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "現状、二層が限界だ。そして二層で良いなら、紅眼獣カーバンクルの方が飼育コストが低く粒も大きい。\n\n真珠岩の体調管理方法すら確立できれば、キュアノスの七層を超える多層構造グレムリンを量産できるが、現状では夢のまた夢。\n\nしかし夢を追いかけるのはやめられず、真珠岩の実験的飼育はあちこちで続けられているのだそうだ。\n\nなるほどね。\n\nマモノくんも幽霊魔物の調教飼育研究頑張ってるし、魔獣分野の研究もなかなかアツいな。夢がある。",
+      "vi_text": "Hiện tại, hai tầng đã là giới hạn. Mà nếu chỉ cần hai tầng thì Hồng Nhãn Thú vừa có chi phí chăn nuôi thấp hơn, kích cỡ viên cũng lớn hơn.\n\nChỉ cần xây dựng được phương pháp quản lý sức khỏe cho Trân Châu Nham là có thể sản xuất hàng loạt Gremlin đa tầng vượt quá bảy tầng của Kyanos, nhưng hiện tại việc đó vẫn còn quá xa vời.\n\nTuy vậy, người ta vẫn không từ bỏ việc theo đuổi giấc mơ ấy, nên nghe nói việc nuôi thử nghiệm Trân Châu Nham vẫn đang tiếp diễn ở khắp nơi.\n\nRa vậy.\n\nMamono-kun cũng đang nỗ lực nghiên cứu huấn luyện và nuôi dưỡng ma vật hồn ma, còn mảng nghiên cứu ma thú này cũng sôi nổi không kém. Đầy ước mơ."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 99,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97,
+        99
+      ],
+      "jp_text": "「ヒヨリはさあ、武仙集団に送る詫びの品ってやっぱ魔獣関連の方がいいと思う？　金科玉杖落札したんだから杖にも興味あるんだろうけど、顧客のニーズのメインは魔獣なんじゃないかって気がしてきた」\n\n「私は売買契約を守っているなら詫びの必要は無いと思うが……正直、なんでもいいんじゃないか？　武仙集団は金科玉杖そのものではなく、金科玉杖に使われている技術目当てで買ったフシがある」\n\n「なるほど？　じゃあなんかオモロい技術送り付けるか」\n\n俺が腕組みして頷くと、ヒヨリは不安そうな顔をした。\n\n「送る前に私に言えよ……？」",
+      "vi_text": "\"Hiyori này, em có nghĩ quà tạ lỗi gửi cho Tập đoàn Vũ Tiên nên là thứ liên quan đến ma thú không? Họ đã đấu giá thắng Kim Khoa Ngọc Trượng nên chắc cũng có hứng thú với trượng phép, nhưng anh lại có cảm giác nhu cầu chính của khách hàng này nằm ở ma thú.\"\n\n\"Em thì nghĩ nếu đã tuân thủ hợp đồng mua bán thì không cần tạ lỗi đâu... nhưng nói thật, tặng gì cũng được mà? Có vẻ Tập đoàn Vũ Tiên mua Kim Khoa Ngọc Trượng không phải vì bản thân cây trượng, mà là nhắm vào công nghệ áp dụng trên đó.\"\n\n\"Ra vậy à? Thế thì gửi cho họ công nghệ nào thú vị chút xem sao.\"\n\nKhi tôi khoanh tay gật đầu, Hiyori liền lộ vẻ lo lắng.\n\n\"Trước khi gửi phải báo cho em biết đấy...?\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 101,
+      "vi_end_line": 109,
+      "vi_paragraph_start_lines": [
+        101,
+        103,
+        105,
+        107,
+        109
+      ],
+      "jp_text": "「なんで」\n\n「お前、私にキュアノス作る時に核兵器じゃなくて強くてカッコいいマジカルステッキぐらいの感覚だっただろ」\n\n「ん゛ッ！　反論できない」\n\n俺がハシャぎながら作った杖で世界が泡吹いて倒れる事もある。\n\n俺が単なる詫びの品のつもりで提示した技術で世界がひっくり返る事だってあるかも知れない。一応、後でヒヨリにチェックしてもらおう。",
+      "vi_text": "\"Sao thế?\"\n\n\"Hồi làm Kyanos cho em, anh đâu có nghĩ đó là vũ khí hạt nhân, mà chỉ thấy nó cỡ một cây gậy phép thuật vừa mạnh vừa ngầu thôi đúng không?\"\n\n\"Hự! Anh không cãi được.\"\n\nĐôi khi một cây trượng tôi hí hửng làm ra cũng đủ khiến cả thế giới sùi bọt mép ngã gục.\n\nCũng có khả năng một công nghệ tôi chỉ định đưa ra làm quà tạ lỗi đơn thuần lại làm đảo lộn cả thế giới. Để cho chắc, lát nữa nhờ Hiyori kiểm tra trước vậy."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 111,
+      "vi_end_line": 119,
+      "vi_paragraph_start_lines": [
+        111,
+        113,
+        115,
+        117,
+        119
+      ],
+      "jp_text": "詫びの品になるモノを腰を据えて作りたいので、ホテルには七日七泊する事にした。\n\nヒヨリは本場の中華の食べ歩きに興味を示していたが、ルームサービス中華が十分美味かったのでまた部屋の隅の椅子に座って一日中瞑想をするようになった。\n\nこいついっつも瞑想してるな？　いや、お陰で俺は翻訳魔法の恩恵に与ってるんだから文句ないけど。\n\n武仙集団への詫びの品は「イアトロス・グラス」と「四次元収納ボックス」に決めた。\n\nキュアノスに実装した虚空収納機能と同じ効果を持つ箱を作り、魔改造したマギアグラスを中に納めて送る。",
+      "vi_text": "Vì muốn chuyên tâm chế tạo món quà tạ lỗi cho tử tế, tôi quyết định ở lại khách sạn bảy ngày bảy đêm.\n\nBan đầu Hiyori có tỏ ra hứng thú với việc đi dạo ăn thử đặc sản Trung Hoa chính gốc, nhưng vì món Hoa phục vụ tận phòng đã đủ ngon nên em ấy lại ngồi vào chiếc ghế ở góc phòng thiền định suốt cả ngày.\n\nEm ấy lúc nào cũng ngồi thiền nhỉ? À không, nhờ vậy mà tôi mới được hưởng lợi ích từ ma pháp phiên dịch nên không có gì để phàn nàn.\n\nTôi quyết định chọn \"Iatros Glass\" và \"hộp lưu trữ bốn chiều\" làm quà tạ lỗi gửi cho Tập đoàn Vũ Tiên.\n\nTôi sẽ chế tạo một chiếc hộp có hiệu ứng tương tự chức năng lưu trữ hư không đã tích hợp vào Kyanos, đặt khối Magia Glass đã độ chế vào bên trong rồi gửi đi."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 121,
+      "vi_end_line": 129,
+      "vi_paragraph_start_lines": [
+        121,
+        123,
+        125,
+        127,
+        129
+      ],
+      "jp_text": "医者の結晶イアトロス・グラスは、列車の中で暇潰しがてらに改造した魔改造マギアグラスだ。\n\n魔力固有色に反応する性質と三次元アポロニウス問題の原理を組み合わせる事で、いくつかの魔力疾患の診察が可能になっている。\n\n本当はなんとかしてうまいこと量産可能な魔力定規を作れないかと弄り回していたのだが、できなかった。\n\n作りたいものは作れなかったが、代わりにできた物だって悪くない。医療業界大助かりの逸品に違いない。精度を落とせば俺以外の職人が量産可能なのもマル。\n\n現状、魔法が使えないとか魔法にアレルギーが出るとかそういう魔力疾患は、症状が出てから初めて分かる。",
+      "vi_text": "Iatros Glass là phiên bản Magia Glass độ chế mà tôi tranh thủ chỉnh sửa để giết thời gian khi ngồi trên tàu.\n\nNhờ kết hợp đặc tính phản ứng với màu ma lực đặc trưng cùng nguyên lý của bài toán Apollonius ba chiều, nó có thể chẩn đoán một số bệnh lý ma lực.\n\nThực ra ban đầu tôi định mày mò chế tạo một loại thước đo ma lực có thể sản xuất hàng loạt, nhưng cuối cùng lại không thành.\n\nDù không tạo ra được thứ mình muốn, thứ tạo ra thay thế cũng không tệ chút nào. Chắc chắn đây là món đồ quý giá giúp ích rất nhiều cho ngành y tế. Hơn nữa, nếu hạ độ chính xác xuống thì các thợ thủ công khác ngoài tôi cũng có thể sản xuất hàng loạt, điểm này rất đạt.\n\nHiện nay, những bệnh lý ma lực như không thể sử dụng ma pháp hay bị dị ứng với ma pháp chỉ có thể phát hiện sau khi triệu chứng đã bộc phát."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 131,
+      "vi_end_line": 139,
+      "vi_paragraph_start_lines": [
+        131,
+        133,
+        135,
+        137,
+        139
+      ],
+      "jp_text": "魔力コントロールができれば見るからに不安定な魔力を視認して疾患の有無ぐらいは分かるらしいが、具体的にどんな症状なのかは分からない。\n\nでも！\n\nイアトロス・グラスがあれば、触るだけで数種類の魔力疾患が一目で分かっちゃいます！　全種類は分からないけど、数種類は分かる！\n\n構造体内部の球体の体積比率を変えたモノを１万個とか２万個ぐらい用意して全部触れば、理論上は触った者が持つ魔力の性質情報を丸裸にできるはず。\n\n例えばヒヨリの魔力は賦活して垂れ流しにするだけで冷気を帯びるほど氷結魔法と親和性が高いが、そういうのも識別できる。なんなら二種類の魔力を反応させ、その魔力の持ち主の間に血縁関係があるかどうかも分かるかもしれない。",
+      "vi_text": "Nghe nói người biết kiểm soát ma lực có thể nhìn thấy luồng ma lực bất ổn rõ rệt để biết sơ qua là có bệnh hay không, nhưng vẫn không thể xác định cụ thể đó là triệu chứng gì.\n\nThế nhưng!\n\nChỉ cần có Iatros Glass, chạm vào thôi là đã nhìn ra vài loại bệnh lý ma lực trong nháy mắt! Tuy không nhận biết được toàn bộ các loại, nhưng vài loại thì biết được đấy!\n\nNếu chuẩn bị khoảng mười nghìn hay hai mươi nghìn khối có tỷ lệ thể tích các hình cầu bên trong cấu trúc khác nhau rồi lần lượt chạm vào tất cả, trên lý thuyết có thể phơi bày toàn bộ thông tin về tính chất ma lực của người đó.\n\nVí dụ như ma lực của Hiyori có độ tương thích cao với ma pháp đóng băng đến mức chỉ cần kích hoạt rồi để tỏa ra tự do thôi cũng đã mang hơi lạnh, những đặc tính như vậy đều nhận diện được. Thậm chí nếu cho hai loại ma lực phản ứng với nhau, biết đâu còn xác định được hai chủ nhân của chúng có quan hệ huyết thống hay không."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 141,
+      "vi_end_line": 149,
+      "vi_paragraph_start_lines": [
+        141,
+        143,
+        145,
+        147,
+        149
+      ],
+      "jp_text": "……理論上はね。何万個もチマチマ手作業で作ってられないから試してないけど。そういうのは魔王グレムリンだけでお腹いっぱいなんで。\n\n俺がニヤニヤしながらイアトロス・グラスの取り扱い説明書を書いていると、四次元収納箱を検分して性能検査をしているヒヨリが横目で見てきた。\n\n「そんなに楽しいか？」\n\n「いやぁ、ファンタジーだなって思ってさ。だって水晶触るだけで魔力の量とか性質が分かる時代になるんだぜ？」\n\n「ああ。魔力版の体温計だな」",
+      "vi_text": "...Chỉ trên lý thuyết thôi nhé. Tôi không rảnh ngồi làm thủ công lắt nhắt hàng chục nghìn cái như thế nên chưa thử. Mấy công việc kiểu đó, riêng Gremlin Ma Vương đã đủ làm tôi ngán tận cổ rồi.\n\nTrong lúc tôi cười tủm tỉm viết hướng dẫn sử dụng cho Iatros Glass, Hiyori đang xem xét và kiểm tra tính năng chiếc hộp lưu trữ bốn chiều liền liếc nhìn sang.\n\n\"Anh thấy vui đến vậy à?\"\n\n\"À không, anh chỉ thấy đúng chất fantasy thôi. Em nghĩ xem, sắp đến thời đại chỉ cần chạm vào pha lê là biết được lượng ma lực với tính chất của nó rồi đấy!\"\n\n\"Ừ. Kiểu nhiệt kế phiên bản ma lực nhỉ.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 151,
+      "vi_end_line": 159,
+      "vi_paragraph_start_lines": [
+        151,
+        153,
+        155,
+        157,
+        159
+      ],
+      "jp_text": "「……いや、まあ、それはそうだけど」\n\nものすごく身近な例えを出されてちょっと冷めてしまう。\n\nもっとさあ、こうさあ、あるじゃん？\n\n「全属性の魔法に適性のある七色の魔力の持ち主だと！？　百年ぶりだぞ！」\n\nとかさ。",
+      "vi_text": "\"...Ừ thì, nói vậy cũng đúng, nhưng mà...\"\n\nEm ấy đưa ra một phép ví von quá đời thường khiến tôi hơi tụt hứng.\n\nÍt ra cũng phải có cái kiểu thế này, thế kia nữa chứ?\n\n\"Sở hữu ma lực bảy màu tương thích với mọi thuộc tính ma pháp ư!? Cả trăm năm rồi mới thấy đấy!\"\n\nKiểu như vậy."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 161,
+      "vi_end_line": 169,
+      "vi_paragraph_start_lines": [
+        161,
+        163,
+        165,
+        167,
+        169
+      ],
+      "jp_text": "「魔力計を爆発させるだと！？　どれほどの魔力を持っているんだ……！」\n\nとかさ。\n\n魔力を測定するだけでヤンヤヤンヤの大騒ぎはファンタジーの定番だと思うんだが、ヒヨリはそういうのあんまり分からないから寂しい。ウチの漫画の蔵書も恋愛とかグルメとか日常系とか、そういうのばっか読んでたもんなぁ。\n\n逆に俺がヒヨリの好きな漫画を紹介してもらうべきなのか？\n\n「あ」",
+      "vi_text": "\"Làm nổ tung máy đo ma lực ư!? Sở hữu lượng ma lực lớn đến mức nào vậy...!\"\n\nHoặc kiểu như vậy.\n\nTôi vẫn nghĩ chuyện chỉ đo ma lực thôi mà cả đám đã xôn xao reo hò ầm ĩ là mô-típ kinh điển của thể loại fantasy, thế nhưng Hiyori lại không rành mấy kiểu đó nên cũng hơi buồn. Tủ truyện tranh nhà tôi em ấy cũng toàn đọc mấy bộ tình cảm, ẩm thực hay đời thường thôi mà.\n\nHay ngược lại, tôi nên nhờ Hiyori giới thiệu những bộ truyện tranh em ấy thích nhỉ?\n\n\"Á.\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 171,
+      "vi_end_line": 179,
+      "vi_paragraph_start_lines": [
+        171,
+        173,
+        175,
+        177,
+        179
+      ],
+      "jp_text": "「え？」\n\n漫画の好みについて考えていると、突然ヒヨリが驚いた声を上げた。\n\n見れば、ヒヨリが膝に乗せて弄っていた四次元収納ボックスが消えている。\n\nえっ。\n\nき、消えた？",
+      "vi_text": "\"Hả?\"\n\nĐang mải nghĩ về gu truyện tranh thì Hiyori bỗng thốt lên một tiếng kinh ngạc.\n\nNhìn sang thì thấy chiếc hộp lưu trữ bốn chiều mà Hiyori vừa đặt trên đùi mày mò đã biến mất.\n\nHả.\n\nB-biến mất rồi à?"
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 181,
+      "vi_end_line": 189,
+      "vi_paragraph_start_lines": [
+        181,
+        183,
+        185,
+        187,
+        189
+      ],
+      "jp_text": "なんで？\n\n「な、なんで消えた？　まだスピログラフギア着けてないぞ？　四次元には折りたためないはずだ」\n\n「す、すまん。線に沿って魔力を捻じりながらなぞったらなんか起動した……」\n\n「ええ……」\n\nヒヨリは焦って四次元に消えた収納ボックスを取り出そうと虚空を掴む動きをしているが、もうダメだ。まだテンセグリティ構造を仕込んでいないから、座標が分からない。",
+      "vi_text": "Sao lại thế?\n\n\"S-sao lại biến mất? Anh còn chưa lắp bánh răng Spirograph vào cơ mà? Đáng lý không thể gấp vào chiều không gian thứ tư được chứ.\"\n\n\"X-xin lỗi. Em vừa xoắn ma lực vừa lần theo đường kẻ thì tự dưng nó kích hoạt...\"\n\n\"Hảa...\"\n\nHiyori cuống cuồng đưa tay quờ quạng giữa không trung định lôi chiếc hộp lưu trữ đã biến mất vào chiều không gian thứ tư ra, nhưng vô ích rồi. Tôi vẫn chưa lắp cấu trúc cân bằng lực căng vào nên không thể xác định được tọa độ."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 191,
+      "vi_end_line": 199,
+      "vi_paragraph_start_lines": [
+        191,
+        193,
+        195,
+        197,
+        199
+      ],
+      "jp_text": "完全に四次元に漂流してしまった。\n\n電波を遮断したスマホを太平洋のどこかに沈めたに等しい。もう二度と見つからない。\n\n「わざとじゃない、わざと消したわけじゃないぞ！　どっ、どうすれば呼び戻せる？　歯車も一緒に消えたんだ。歯車は手元に残るはずじゃ……？」\n\n「えー、結論を言うともう手遅れです。事故ったな。どんまい。四次元技術って思ったよりあぶねーな」\n\n逆に今事故って良かったまである。",
+      "vi_text": "Nó đã hoàn toàn trôi dạt vào chiều không gian thứ tư rồi.\n\nKhông khác nào đánh chìm một chiếc điện thoại thông minh đã ngắt sóng xuống đâu đó giữa Thái Bình Dương. Không bao giờ tìm lại được nữa.\n\n\"Em không cố ý, không phải em cố tình làm nó biến mất đâu! L-làm sao để gọi nó quay lại bây giờ? Cả bánh răng cũng biến mất theo rồi. Đáng lẽ bánh răng phải còn lại trên tay chứ...?\"\n\n\"Ờm, nói thẳng kết luận là quá muộn rồi nhé. Tai nạn rồi. Không sao đâu. Công nghệ bốn chiều nguy hiểm hơn anh tưởng đấy.\"\n\nNgược lại, tai nạn xảy ra vào lúc này có khi lại là chuyện may."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 201,
+      "vi_end_line": 209,
+      "vi_paragraph_start_lines": [
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "jp_text": "四次元理論はまだまだ基礎段階だ。基礎段階どころか、山上氏が構築した基礎理論を俺がフィーリングで運用している段階だ。予期せぬ挙動はいくらでも起こり得る。\n\n虚空に消えた程度の事故でまだ良かった。こういう事が有り得るなら、周囲の空間をヒヨリごと巻き込んで消えてしまう可能性すらあった。\n\n危険過ぎる。\n\n「ヒヨリ落ち着け。大丈夫だから。むしろ超優秀デバッカー！　バグ発見の天才！　消えて良かった。いやマジで」\n\n「うぐぅ……大利が優しい……」",
+      "vi_text": "Lý thuyết bốn chiều vẫn mới ở giai đoạn nền tảng. Thậm chí còn chưa tới mức đó, tôi chỉ đang vận dụng phần lý thuyết cơ sở mà Yamagami xây dựng theo cảm tính. Những phản ứng ngoài dự kiến có thể xảy ra bất cứ lúc nào.\n\nTai nạn chỉ dừng ở mức chiếc hộp lạc vào hư không như thế này đã là may rồi. Nếu chuyện kiểu này có thể xảy ra, thậm chí còn có khả năng nó cuốn theo cả không gian xung quanh lẫn Hiyori biến mất.\n\nQuá nguy hiểm.\n\n\"Hiyori, bình tĩnh nào. Không sao đâu mà. Ngược lại, em còn là chuyên gia gỡ lỗi siêu xuất sắc! Thiên tài phát hiện lỗi! Nó biến mất được lại hay ấy. Nói thật đấy.\"\n\n\"Hức... Oori dịu dàng quá...\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 211,
+      "vi_end_line": 219,
+      "vi_paragraph_start_lines": [
+        211,
+        213,
+        215,
+        217,
+        219
+      ],
+      "jp_text": "動揺するヒヨリを落ち着かせ、俺は小さく溜息を吐いた。\n\n武仙集団に送る詫びの品はイアトロス・グラスだけにした方がいいな。\n\n四次元収納箱は危険過ぎる。詫びの品が誤作動起こして周囲の空間を飲み込んで消滅しでもしたら、詫びどころかテロだ。シャレにならん。\n\nヒヨリが製品テスターをやってくれて良かった。本当に良かった。\n\n持つべきものはデバッグできる彼女だな！",
+      "vi_text": "Trấn an Hiyori đang bối rối xong, tôi khẽ thở dài.\n\nQuà tạ lỗi gửi cho Tập đoàn Vũ Tiên tốt nhất chỉ nên là Iatros Glass thôi.\n\nHộp lưu trữ bốn chiều quá nguy hiểm. Nếu món quà tạ lỗi gặp trục trặc rồi nuốt chửng cả không gian xung quanh mà biến mất, thì không còn là tạ lỗi nữa mà thành khủng bố rồi. Không đùa được đâu.\n\nMay mà Hiyori đã làm người thử nghiệm sản phẩm giúp tôi. Thật sự quá may.\n\nĐúng là phải có một cô bạn gái biết gỡ lỗi mới được!"
+    }
+  ]
+}

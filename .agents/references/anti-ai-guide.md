@@ -55,7 +55,7 @@
 | `忙しい` | *tối mắt tối mũi* | *bận, bận rộn* | [Linter-only] AI thích dùng thành ngữ cũ hoặc từ phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `かっこいい` | *bá cháy* | *ngầu thật* | [Linter-only] AI thích dùng từ lóng phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
 | `感動` | *ấm lòng ghê* | *có chút rung động, cảm động* | [Linter-only] AI thích dùng từ cảm thán phóng đại; người dịch dùng cách diễn đạt đời thường gãy gọn, đúng mực. |
-| `クラス` | *thuộc phân lớp...* | *dài cỡ..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
+| `クラス` | *thuộc phân lớp...* | *dài khoảng..., tầm...* | Dịch máy rập khuôn từ "class" làm câu văn bị cứng nhắc như hồ sơ kỹ thuật. |
 | `かかるはずだった...` | *vốn ngỡ phải mất, rốt cuộc chỉ vỏn vẹn* | *tưởng sẽ mất, vậy mà chỉ mất* | [Linter-only] Tránh lối hành văn bôi chữ dài dòng; người dịch ngắt câu dứt khoát, mộc mạc. |
 | `心構え` | *sự chuẩn bị tâm lý* | *quyết tâm* | Tránh lối dịch từ điển khô cứng, danh từ hóa rườm rà. |
 | `私たち` | *bọn mình, chúng mình* | *chúng tôi, bọn tôi* | [Rà theo ngữ cảnh] Tránh dùng khi kể việc riêng không bao gồm người nghe để tránh hiểu nhầm. |
@@ -114,6 +114,8 @@
 | `礼儀正し` / `礼儀正しく` | *lễ phép* | *lịch sự, lịch thiệp, nhã nhặn* | [Rà theo ngữ cảnh] Trong tiếng Việt, "lễ phép" mang sắc thái tôn ti (bề dưới với bề trên), còn `礼儀正しく` trung tính về vai vế; chỉ giữ "lễ phép" khi trẻ nhỏ, học sinh hoặc cấp dưới đối với bề trên, còn người lớn tuổi hoặc ngang hàng dùng "lịch sự", "lịch thiệp" hoặc "nhã nhặn". |
 | `はともかく` / `は別として` | *thì đã đành* | *chưa nói đến..., khoan nói đến..., tạm gác... sang một bên* | [Rà theo ngữ cảnh] Trong tiếng Việt, "thì đã đành" mang sắc thái nhượng bộ miễn cưỡng hoặc châm chước chuyện bất lợi; với cấu trúc gác ý trung tính (`はともかく`, `は別として`), ưu tiên "chưa nói đến...", "khoan nói đến..." hoặc "tạm gác... sang một bên", chỉ giữ "đã đành" khi ngữ cảnh thực sự mang sắc thái miễn cưỡng hay tăng tiến phù hợp. |
 | `動力` / `魔法動力` / `動力源` | *động lực* | *năng lượng, nguồn năng lượng, động cơ* | [Rà theo ngữ cảnh] Trong tiếng Việt, "động lực" thường chỉ tinh thần/ý chí (`やる気`); khi dịch `動力` trong bối cảnh máy móc, cơ khí hoặc ma pháp, dùng "năng lượng", "nguồn năng lượng" hoặc "động cơ" (chỉ giữ "động lực" cho ý chí/tinh thần hoặc trong cụm từ khác như "huy động lực lượng", "tác động lực"). |
+| `〜ぐらい` / `〜サイズ` / `〜ほど` | *to cỡ, nhỏ cỡ, lớn cỡ, cao cỡ, dài cỡ, rộng cỡ, nặng cỡ, trông cỡ, cỡ một, cỡ chiếc, cỡ cái, cỡ con* | *to bằng, to ngang, nhỏ bằng, dài bằng, trông như, như...* | [Rà theo ngữ cảnh] [Linter-only] Không dùng cấu trúc `... cỡ ...` để so sánh đối chiếu (vd: *"to cỡ chiếc ô tô"*, *"trông cỡ một cây gậy phép"*); thay bằng `như`, `bằng`, `ngang`... (giữ nguyên các từ ghép/cụm định lượng hợp lệ như `cỡ lớn`, `cỡ nhỏ`, `kích cỡ`, `tầm cỡ`, `cỡ nào`). |
+| `魔改造` | *độ chế* | *cải tiến, nâng cấp, cải tạo* | Khẩu ngữ suồng sã, không phù hợp văn viết Light Novel chuẩn; dùng "cải tiến", "nâng cấp" hoặc "cải tạo" tùy mức độ. |
 
 ---
 

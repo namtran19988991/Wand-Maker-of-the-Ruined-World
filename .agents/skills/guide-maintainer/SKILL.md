@@ -88,9 +88,10 @@ Chỉ tạo commit khi người dùng yêu cầu rõ ràng; mặc định không
    - Chỉ `git add` đúng các tệp thuộc đợt chỉnh sửa quy tắc/hướng dẫn tương ứng (`rules`, `references`, `skills`, `agents`, `schemas`, `scripts` liên quan).
    - Tuyệt đối không gộp chung bản dịch chương (`[số].md`), tệp tài nguyên chương (`.agents/resources/[số]*`) hoặc cập nhật thực thể phát sinh lúc dịch (`characters.md`, `glossary.md`, `relationships.md`) vào commit hướng dẫn.
    - Nếu cùng phiên có nhiều đợt chỉnh sửa độc lập (ví dụ: chỉnh quy tắc văn phong riêng và chỉnh quy trình skill riêng), tách thành commit riêng để có thể kiểm tra (`git show`) hoặc hoàn tác (`git revert`) độc lập.
-2. **Cấu trúc commit message tiếng Việt (4 phần chuẩn):**
-   - **Tiêu đề (1 dòng):** Tiếng Việt ngắn gọn, nêu rõ quy tắc hoặc định hướng vừa điều chỉnh (tránh tiêu đề chung chung như `update guide`).
+2. **Cấu trúc commit message tiếng Việt (4 phần chuẩn, thêm phần baseline khi cần đánh giá):**
+   - **Tiêu đề (1 dòng):** Tiếng Việt ngắn gọn, nêu rõ quy tắc hoặc định hướng vừa điều chỉnh (tránh tiêu đề chung chung như `update guide`); gắn tiền tố `[Cần đánh giá]` nếu thay đổi cần theo dõi thực tế qua các chương tới.
    - **`Mục đích:`** Ghi rõ nguồn gốc đúc rút (chương nào, lỗi lặp lại hay quy tắc cũ lỗi thời nào), vấn đề cần khắc phục và định hướng phong cách dịch mong muốn.
+   - **`Số liệu baseline & tiêu chí đánh giá:` *(chỉ áp dụng cho thay đổi lớn hoặc commit gắn `[Cần đánh giá]`)*:** Ghi gọn số liệu định lượng trước thay đổi (vd: tỷ lệ sửa lớn ngoài Audit, tần suất thêm/bỏ từ), vài tọa độ chương/đoạn tiêu biểu và ngưỡng đạt/cảnh báo hồi quy để đối chiếu lại sau này mà không phải chạy lại thống kê cũ.
    - **`Chi tiết thay đổi:`** Liệt kê theo từng đường dẫn tệp kèm vị trí cụ thể (`Mục X.Y`, `Trụ cột X`, `Bảng X`), nêu rõ phần thêm/sửa/gỡ và ranh giới ngoại lệ.
    - **`Kiểm chứng:`** Liệt kê các lệnh kiểm định đã chạy (`linter.py --self-check`, `style_extractor.py`, `linter.py --text`...) và kết quả thực tế.
    - Trên Windows PowerShell, ưu tiên ghi message UTF-8 không BOM ra tệp tạm rồi chạy `git commit -F <file>` để tránh lỗi mã hóa dấu tiếng Việt.

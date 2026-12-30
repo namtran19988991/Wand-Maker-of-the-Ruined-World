@@ -103,13 +103,22 @@ def expression_items(sections):
 
 
 def _compact_technique_body(body: str) -> str:
-    """Rút gọn phần phân tích dài của kỹ thuật, giữ tiêu đề, dấu hiệu và cách xử lý."""
+    """Rút gọn phần kỹ thuật, giữ tiêu đề và các gạch đầu dòng quy tắc (lược khối ví dụ JP–VI)."""
     out = []
+    in_examples = False
     for line in body.splitlines():
         s = line.strip()
-        if s.startswith("### ") or any(
-            k in s for k in ("Dấu hiệu nhận diện", "Cách xử lý", "Kỹ thuật xử lý", "Cách giữ nhịp")
-        ):
+        if s.startswith("- **Ví dụ JP–VI:**"):
+            in_examples = True
+            continue
+        if in_examples:
+            if s.startswith("### "):
+                in_examples = False
+            else:
+                continue
+        if s.startswith("### ") or line.startswith("- **"):
+            if "Lỗi bám máy" in s:
+                continue
             out.append(line)
     return "\n".join(out)
 

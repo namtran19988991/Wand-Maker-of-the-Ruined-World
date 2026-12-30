@@ -50,7 +50,7 @@ Mỗi nguyên tắc chỉ có **một vị trí định nghĩa chính thức**; 
 Trước khi sửa các tệp dưới đây, bắt buộc bảo toàn nguyên vẹn cấu trúc mà script đang parse:
 - **`anti-ai-guide.md` (`linter.py`, `trap_scanner.py`):** Giữ nguyên tiêu đề `## 1. Bảng Bài Trừ...`, `## 2. Bảng Bài Trừ...`, `## 3. Bảng Chuẩn Hóa...` và đúng 4 cột (`Từ gốc JP | Cấm dùng ❌ | Chuẩn ✅ | Lý do`). Không để trống Cột JP, không trùng từ cấm giữa các dòng/bảng, và Cột 3 không được chứa từ cấm của Cột 2.
 - **`style-guide.md` (`style_extractor.py`, `context_matcher.py`):** Giữ cố định đánh số Mục `1–10`. Khi đổi nội dung cốt lõi của một mục, đồng bộ `STYLE_SUMMARIES` trong `style_extractor.py` và danh mục Mục 4.2 trong `context_matcher.py`.
-- **`expression-guide.md` (`style_extractor.py`, `linter.py`, `preflight_validator.py`):** Giữ nguyên mã tiêu đề `### X.Y.` và dùng đúng 4 nhãn chuẩn `- **Dấu hiệu nhận diện:**`, `- **Lỗi bám máy:**`, `- **Cách xử lý:**`, `- **Ví dụ JP–VI:**` (`- JP:` / `- VI:`).
+- **`expression-guide.md` (`style_extractor.py`, `linter.py`, `preflight_validator.py`):** Giữ nguyên mã tiêu đề `### X.Y.` (`1.1`–`3.4`), mỗi quy tắc con dùng gạch đầu dòng `- **[Tên tình huống]:**` (gom dấu hiệu → xử lý → tránh/ngoại lệ) và khối ví dụ `- **Ví dụ JP–VI:**` (`- JP:` / `- VI:` sạch Linter).
 - **`glossary.md` (`entity_recorder.py`):** Giữ nguyên văn 11 tiêu đề `## 1.`–`## 11.`.
 - **`style-audit-rubric.md` & `report-schema.json` (`linter.py --audit`):** Giữ nhãn `"Trụ cột 1"` (miễn cảnh báo độ dài khi sửa nghĩa/cú pháp) và `"Trụ cột 4"` (biên chênh nhẹ tầng từ vựng/khẩu khí).
 - **JSON Schemas (`preflight-schema.json`, `aligned-schema.json`, `report-schema.json`):** Mọi thay đổi trường đều phải đồng bộ với `preflight_validator.py`, `aligner.py` và `linter.py`.

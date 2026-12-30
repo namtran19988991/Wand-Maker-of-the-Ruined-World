@@ -22,7 +22,7 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt gượng hoặc sai m�
 - **Gộp câu giải thích ngắn & chuỗi lộ trình cụt (`体言止め`):** Khi các câu trần thuật – giải thích ngắn đứng liền kề cùng một mạch nhân–quả, hoặc chuỗi câu danh từ cụt liệt kê lộ trình thuần thông tin → gộp lại bằng dấu phẩy/từ nối trình tự (lược đối tượng lặp đã rõ ở câu liền trước) để văn viết mượt, không vụn như ghi chú. *Ngoại lệ:* không gộp cưỡng ép làm mất nhịp dừng có chủ ý của nguyên tác (câu `Vì...` nhấn mạnh, nhịp hài, hồi hộp, phán xét dứt khoát, ngập ngừng).
 - **Ví dụ JP–VI:**
   - JP: `社会人になってから色々な職を転々としたが、人と顔を合わせたり喋ったりする事に耐えられず、ストレスで体調を崩し、俺は奥多摩の借家に引きこもりネットオークションで生計を立てるようになった。`
-  - VI: *“Sau khi bước chân vào xã hội, tôi đã nhảy đủ thứ việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
+  - VI: *“Sau khi bước chân vào xã hội, tôi đã làm rất nhiều việc, nhưng cuối cùng vẫn không chịu được chuyện phải gặp mặt hay trò chuyện với người khác. Stress khiến sức khỏe tôi suy sụp, và rồi tôi lui về ở ẩn trong một căn nhà thuê ở Okutama, bắt đầu kiếm sống bằng trò đấu giá trên mạng.”*
 
 ### 1.2. Sắp Xếp Trật Tự Thông Tin, Chủ Thể và Chiều Nhân–Quả
 - **Chủ thể, quy chiếu & chiều nhân–quả:** Khi vế mở đầu khuyết chủ ngữ nối sang chủ ngữ khác, câu có từ hai đối tượng trở lên, chuỗi định ngữ lồng ngược chiều thời gian hoặc vế nhượng bộ/tiền đề (`〜のにな`, `〜以上`) → giữ đúng chiều thời gian–logic và nêu rõ chủ thể ở vế mở đầu lẫn mệnh đề quan hệ. *Tránh:* treo chủ thể làm đổi người thực hiện hành động, để `mình`/`hắn`/`nó` trỏ nhầm hoặc đảo chiều nhượng bộ.
@@ -32,7 +32,7 @@ Các lưu ý cú pháp nền (chỉ sửa khi câu Việt gượng hoặc sai m�
 - **Chuỗi liệt kê song hành tạo đà (`〜たり、〜たり、`):** Khi nhiều cụm hành động cùng một chủ thể đã rõ nối tiếp nhau dẫn tới vế tổng kết/cảm thán cuối câu → liệt kê thẳng các hành động rồi đặt chủ thể cùng nhận định ở vế chốt (`[Hành động 1], [hành động 2], lại còn [hành động 3], [chủ thể] đúng là...`). *Tránh:* ép kéo chủ thể lên đầu hoặc bọc khung liệt kê cứng (`[Chủ thể] hết A, B...`) làm mất đà. *Ngoại lệ:* đưa chủ thể/nhận định lên sớm nếu câu chuyển chủ ngữ giữa chừng, dễ nhầm đối tượng hoặc là câu giải thích dài.
 - **Ví dụ JP–VI:**
   - JP: `謎の液体の疑問を棚上げした俺は、入れ違いに棚上げしておいたはずの火蜥蜴問題が勝手に棚から下りてきて身構えた。`
-  - VI: *“Khi tôi vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.”*
+  - VI: *“Tôi vừa đặt thắc mắc về thứ chất lỏng bí ẩn lên kệ, vấn đề kỳ giông lửa mà tôi tưởng đã gác lại liền tự động tụt xuống, khiến tôi lập tức đề phòng.”*
   - JP: `人間が動いてる方が怖いと感じる俺の方が少数派だというのは流石に分かるぞ。`
   - VI: *“Ngay cả tôi cũng hiểu mình thuộc số ít khi thấy con người biết cử động còn đáng sợ hơn.”*
 

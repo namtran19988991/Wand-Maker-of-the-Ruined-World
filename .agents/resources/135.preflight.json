@@ -1,0 +1,79 @@
+{
+  "chapter": 135,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ ba theo điểm nhìn Tế Thạch Phù Thủy (Sazarei-shi), giọng kể tỉnh táo pha hài hước đậm màu văn hóa otaku/doujinshi; phân biệt rõ đoạn giải thích bối cảnh Người siêu việt – Sử thi Vô danh chuẩn văn viết, khẩu khí cộc lốc thẳng thắn của Sazarei-shi và lời nói lịch thiệp cổ điển (ta / cô gái trẻ / Sazarei-shi) của quý ông Shin-shi (Hatobato).",
+    "entity_pronouns": [
+      "Tế Thạch Phù Thủy (Sazarei-shi): dẫn truyện gọi 'Tế Thạch Phù Thủy' / 'Tế Thạch' / 'Sazarei-shi' / 'cô'; thoại tự xưng 'tôi', ban đầu gọi Shin-shi là 'ông' (アンタ), sau gọi 'Shin-shi'.",
+      "Shin-shi (Hatobato / quý ông lớn tuổi): dẫn truyện gọi 'quý ông lớn tuổi' / 'Shin-shi' / 'ông ta'; thoại tự xưng 'ta' (吾輩), lúc đầu gọi 'cô gái trẻ' (お嬢さん), sau gọi 'Tế Thạch Phù Thủy' / 'Sazarei-shi', giữ giọng lịch thiệp cổ điển và tránh từ cổ trang Trung Quốc.",
+      "Dâm Ma (nữ tiên Trung Quốc đời thứ hai ở vị trí Dâm Ma) và Đại Lực Pháp Sư: nhân vật mới chỉ nhắc gián tiếp trong dẫn truyện, dùng đại từ trung tính."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Cân bằng thuật ngữ văn hóa otaku/BL cốt lõi với văn viết sạch, Việt hóa từ ngoại lai không cốt lõi (expression-guide.md Mục 2.2, 3.1).",
+        "sample_lines": [
+          6,
+          22,
+          256
+        ],
+        "guardrail": "Giữ thuật ngữ cốt lõi có tiền lệ hoặc gắn trực tiếp mạch truyện (NEET, doujinshi, Comiket mùa hè, BL, công/thụ, otaku trong bối cảnh văn hóa otaku); Việt hóa tự nhiên các từ ngoại lai thông thường (mô hình, sự kiện hợp tác, nữ chính, văn hóa đại chúng) và tránh từ lóng mạng."
+      },
+      {
+        "focus": "Xử lý câu giải thích bối cảnh dài và cụm định ngữ hành động/miêu tả chồng lớp trước chủ ngữ (expression-guide.md Mục 1.1, 1.2).",
+        "sample_lines": [
+          50,
+          130,
+          314
+        ],
+        "guardrail": "Đưa bối cảnh hoặc chủ thể lên sớm, tách nhịp rõ theo trình tự thời gian và nhân quả; giữ khớp nối ngữ pháp tự nhiên để tránh nén khô."
+      },
+      {
+        "focus": "Chuyển thoát chơi chữ, quán ngữ và ẩn dụ Nhật – Việt sát nghĩa mà không dịch đen hay chèn chú thích ngoài truyện (expression-guide.md Mục 3.1, 3.4).",
+        "sample_lines": [
+          16,
+          38,
+          198
+        ],
+        "guardrail": "Dịch thoát các cụm cố định (防衛省に缶詰め, 薄い本が厚くなる, 殺し愛, 紳士のシン氏) sang tiếng Việt tự nhiên, bảo toàn sắc thái hài hước."
+      },
+      {
+        "focus": "Giữ tương phản khẩu khí đối thoại giữa giọng phẳng cụt của Sazarei-shi và lối nói lịch thiệp cổ điển của Shin-shi (expression-guide.md Mục 2.3).",
+        "sample_lines": [
+          154,
+          196,
+          278
+        ],
+        "guardrail": "Giữ lối nói trang nhã hiện đại cho Shin-shi (tránh cổ trang Trung Quốc như cáo lui, đại nhân) và giữ khẩu khí thẳng thắn, có phần cộc lốc cho Sazarei-shi."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 40,
+      "jp_sentence": "昨年などは継火の魔女の醜聞を風の噂で聞いて爆笑したが、きっとクソ真面目ちゃんにしか見えなかった継火も密かに薄い本が厚くなるエゲつない性癖に目覚めていたのだろう。",
+      "locked_vietnamese": "Như hồi năm ngoái, khi nghe phong phanh vụ bê bối của Kế Hỏa Phù Thủy, cô đã cười phá lên. Chắc hẳn Kế Hỏa, người chỉ trông như một cô nàng cực kỳ nghiêm túc kia, cũng đã âm thầm thức tỉnh một sở thích biến thái ghê gớm đủ khiến mấy cuốn doujinshi dày cộp lên.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Chuyển thoát quán ngữ otaku '薄い本が厚くなる' sang cách nói dễ hiểu bằng tiếng Việt, đọc xuôi rõ chủ thể Tế Thạch Phù Thủy và Kế Hỏa."
+    },
+    {
+      "jp_start_line": 134,
+      "jp_sentence": "玄関の引き戸を足先で引っかけ行儀悪く開けたさざれ石の魔女は、そこにいた老紳士を見た瞬間に奇妙な感情に襲われた。",
+      "locked_vietnamese": "Tế Thạch Phù Thủy móc mũi chân kéo cánh cửa trượt ở lối ra vào một cách thiếu ý tứ. Ngay khoảnh khắc nhìn thấy quý ông lớn tuổi đứng trước cửa, một cảm xúc kỳ lạ liền ập đến với cô.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa chủ thể lên đầu và tách hai nhịp theo trình tự thời gian để tránh cụm định ngữ nặng đầu; đọc xuôi rõ chủ thể và hành động."
+    },
+    {
+      "jp_start_line": 256,
+      "jp_sentence": "「ＢＬってのはボーイズラブの略。簡単に言うと前々からシン氏と吸血の関係性は殺し愛だって解釈しててさ。吸血を攻めにして、シン氏を受けにして同人描いた事あるわけ。シン氏が本当にいるなんて思ってなかった頃に書いたヤツなんだけど、悪い事したかなと思って。今は反省してる」",
+      "locked_vietnamese": "\"BL là viết tắt của Boys' Love. Nói đơn giản thì từ trước tới nay tôi luôn diễn giải mối quan hệ giữa Shin-shi và Hấp Huyết là kiểu vừa yêu vừa giết nhau. Thế nên tôi từng vẽ doujinshi để Hấp Huyết làm công, còn Shin-shi làm thụ. Đó là cuốn tôi vẽ từ hồi còn không nghĩ Shin-shi thực sự tồn tại, nhưng giờ thấy hình như mình đã làm điều không phải. Hiện tại tôi đang kiểm điểm rồi.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Giữ khẩu khí thẳng thắn của Sazarei-shi, chuyển '殺し愛' thành 'vừa yêu vừa giết nhau' và dùng đúng cặp thuật ngữ BL 'công'/'thụ'."
+    },
+    {
+      "jp_start_line": 314,
+      "jp_sentence": "そして誰であろうと好みの関係性を見いだせれば情け容赦なく同人誌にしてしまう恐怖の魔女は、薄暗く快適な作業部屋で、世界的に手配がかかっている危険人物の愛憎模様をある事ないこと漫画にするため意気揚々とペンを手に取った。",
+      "locked_vietnamese": "Và thế là, trong căn phòng làm việc mờ tối nhưng thoải mái, nữ phù thủy đáng sợ, người chỉ cần thấy mối quan hệ hợp gu là không chút nương tay biến bất kỳ ai thành doujinshi, đã phấn khởi cầm bút lên để vẽ truyện tranh, tha hồ thêu dệt đủ chuyện thật giả lẫn lộn về mối quan hệ yêu hận của nhân vật nguy hiểm đang bị truy nã toàn cầu.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đảo bối cảnh lên sớm và tách mệnh đề bổ nghĩa cho chủ thể để câu kết dài thoáng nhịp, đọc xuôi rõ chủ thể và giữ trọn chất hài hước."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "agent": "novel-editor",
+  "chapter": 135,
+  "aligned_sha256": "2ec2604a20372ad42bb467d65c30eaa89767f3d095d2e46b4dfbffb785051b0c",
+  "summary": "Bản dịch Chương 135 bám sát mạch truyện, giữ tốt chất hài hước và quy chuẩn kính ngữ, không có lỗi cơ học hay lệch đoạn. Các đề xuất tập trung sửa một lỗi dịch sai nghĩa ('tiền án' cho 経歴), cùng một số chỗ sai kết hợp từ, treo chủ thể, vỏ hành chính và lệch tầng từ vựng rải rác trong lời kể lẫn thoại.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 11,
+      "current_text": "Sau khi hào hứng với sự kiện Cá tháng Tư hồi đầu xuân và chu đáo đặt trước mẫu mô hình giới hạn mùa mưa của bộ truyện tranh nổi tiếng, dạo gần đây Tế Thạch Phù Thủy lại thấy rảnh rỗi.",
+      "proposed_text": "Sau khi hào hứng với sự kiện Cá tháng Tư hồi đầu xuân và không bỏ lỡ việc đặt trước mẫu mô hình giới hạn mùa mưa của bộ truyện tranh nổi tiếng, dạo gần đây Tế Thạch Phù Thủy lại thấy rảnh rỗi.",
+      "severity": "medium",
+      "reason": "Từ 'chu đáo' thường dùng cho sự chăm lo tận tình với người khác hoặc công việc chung, ghép với hành động tự đặt mua mô hình giới hạn cho bản thân bị lệch trường nghĩa của ぬかりなく (không chút sơ sót/không bỏ lỡ). Đổi sang 'không bỏ lỡ việc đặt trước' để chuẩn nghĩa và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 15,
+      "current_text": "Sắp tới không có sự kiện nào thực sự bắt mắt, cũng không có bộ truyện tranh mới đăng dài kỳ nào đủ cuốn hút.",
+      "proposed_text": "Sắp tới không có sự kiện nào thực sự gây hứng thú, cũng không có bộ truyện tranh mới đăng dài kỳ nào đủ cuốn hút.",
+      "severity": "medium",
+      "reason": "'Bắt mắt' chỉ sức hút về mặt thị giác nên sai kết hợp từ khi đi với 'sự kiện' và lệch nghĩa ビビっとくる (gây rung động/hứng thú ngay). Đổi sang 'gây hứng thú' để đúng trường nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 17,
+      "current_text": "Huyễn Ảnh Pháp Sư, người vẫn thường đồng hành giết thời gian cùng cô, cũng đang bận rộn với công việc liên quan đến sự xuất hiện của Hatobato và phải túc trực kín lịch ở Bộ Quốc phòng.",
+      "proposed_text": "Huyễn Ảnh Pháp Sư, người vẫn thường cùng cô giết thời gian, cũng đang bận rộn với công việc liên quan đến sự xuất hiện của Hatobato và bị giữ chân ở Bộ Quốc phòng.",
+      "severity": "medium",
+      "reason": "'Đồng hành giết thời gian' ghép từ trang trọng với cụm bình dân gây khập khiễng và thừa chữ so với 付き合ってくれる; 'túc trực kín lịch' sai kết hợp từ và làm nhạt nghĩa 缶詰めだ (bị kẹt cứng/giữ chân tại nơi làm việc). Gọt gọn thành 'cùng cô giết thời gian' và 'bị giữ chân ở Bộ Quốc phòng'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 21,
+      "current_text": "Việc dịch sang tiếng Nhật những cuốn truyện tranh đặt mua từ Ấn Độ, Mỹ và Trung Quốc để tự thưởng thức là một trong những thú vui otaku quen thuộc mỗi khi có thời gian trống của cô.",
+      "proposed_text": "Việc dịch những cuốn truyện tranh đặt mua từ Ấn Độ, Mỹ và Trung Quốc sang tiếng Nhật để tự thưởng thức là một trong những thú vui otaku quen thuộc của cô mỗi khi có thời gian trống.",
+      "severity": "low",
+      "reason": "Đặt 'của cô' ở cuối câu làm lệch tầng bổ nghĩa sang 'thời gian trống', đồng thời 'dịch sang tiếng Nhật [tân ngữ dài] để tự thưởng thức' hơi nặng mạch. Đảo lại vị trí bổ ngữ để câu xuôi và đúng trọng tâm sở hữu.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 41,
+      "current_text": "Gần gũi hơn, dường như mỗi khi nhìn thấy chân dung Mục Ngọc Phù Thủy, Huyễn Ảnh Pháp Sư lại toát mồ hôi lạnh, tim đập loạn và chóng mặt.",
+      "proposed_text": "Lấy ví dụ gần hơn, dường như mỗi khi nhìn thấy chân dung Mục Ngọc Phù Thủy, Huyễn Ảnh Pháp Sư lại toát mồ hôi lạnh, tim đập loạn và chóng mặt.",
+      "severity": "medium",
+      "reason": "'Gần gũi hơn' dịch đen từ 身近なところでは bị sai trường nghĩa vì 'gần gũi' chỉ sự thân mật về tình cảm, không hợp với ngữ cảnh chuyển từ ví dụ xa sang người quen gần mình. Đổi sang 'Lấy ví dụ gần hơn' để rõ mạch nối sau câu trước.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 45,
+      "current_text": "Cô hoàn toàn thấy thuyết phục qua cảm nhận thực tế của chính mình.",
+      "proposed_text": "Chính cảm nhận trực tiếp cũng khiến cô thấy thuyết phục.",
+      "severity": "low",
+      "reason": "Gốc chỉ gồm 9 ký tự 体感的に納得できる, bản dịch bồi thêm 'hoàn toàn' và cụm rườm rà 'thực tế của chính mình'. Rút gọn về đúng dung lượng và ý gốc.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 47,
+      "current_text": "Trong số những người siêu việt, Dâm Ma đặc biệt mang thứ tình cảm nặng nề thái quá dành cho dũng giả Tarukwea, nghe nói nỗi tương tư ấy mãnh liệt đến mức dũng giả Tarukwea còn hiện lên cả trong giấc mơ của cô ấy dù hình bóng rất mơ hồ.",
+      "proposed_text": "Trong số những người siêu việt, Dâm Ma đặc biệt mang thứ tình cảm sâu nặng thái quá dành cho dũng giả Tarukwea. Nghe nói nỗi tương tư ấy mãnh liệt đến mức dũng giả Tarukwea còn hiện lên cả trong giấc mơ của cô ấy dù hình bóng rất mơ hồ.",
+      "severity": "medium",
+      "reason": "'Tình cảm nặng nề thái quá' dịch đen 感情が激重 bị lệch trường nghĩa sang cảm giác u ám, áp lực thay vì tình yêu si tình sâu nặng đến mức quá đà; đồng thời tách câu dài 49 từ tại điểm chuyển vế 'Nghe nói' cho thoáng nhịp.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 57,
+      "current_text": "Bộ truyện tranh 18+ siêu dâm đãng về cặp Dâm Ma × Dũng giả, ra đời từ việc dồn toàn bộ thứ tình cảm khổng lồ không biết đặt vào đâu ấy, thực sự vô cùng xuất sắc.",
+      "proposed_text": "Bộ truyện tranh 18+ siêu dâm đãng về cặp Dâm Ma × Dũng giả, ra đời từ việc dồn toàn bộ thứ tình cảm khổng lồ không biết đặt vào đâu ấy, đúng là cực kỳ ghê gớm.",
+      "severity": "medium",
+      "reason": "'Thực sự vô cùng xuất sắc' vừa xếp chồng 2 lớp phó từ tăng cường ('thực sự' + 'vô cùng') vừa nâng tông sang từ đánh giá hàn lâm, lệch với sắc thái cảm thán hài hước của そりゃもうスゴい khi khen truyện tranh 18+. Đổi sang 'đúng là cực kỳ ghê gớm' để giữ 1 lớp phó từ mức độ và đúng chất gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 9,
+      "line_approx": 59,
+      "current_text": "Ngay từ các ma pháp sở hữu, Dâm Ma đã có sở thích biến thái rất mạnh rồi.",
+      "proposed_text": "Ngay từ các ma pháp sở hữu, Dâm Ma đã có sở thích rất biến thái rồi.",
+      "severity": "medium",
+      "reason": "'Sở thích biến thái rất mạnh' dịch đen từng từ của 性癖が強い, gây sai kết hợp danh–tính từ tiếng Việt ('sở thích' không đi với 'mạnh'). Đổi thành 'sở thích rất biến thái' cho tự nhiên và đúng nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 75,
+      "current_text": "Đang miệt mài dịch truyện tranh 18+ của Dâm Ma và nhân tiện viết thêm thư hâm mộ, Tế Thạch Phù Thủy chợt thấy một cảm giác kỳ lạ nên dừng bút lại.",
+      "proposed_text": "Đang miệt mài dịch truyện tranh 18+ của Dâm Ma và nhân tiện viết thêm thư hâm mộ, Tế Thạch Phù Thủy chợt có cảm giác kỳ lạ nên dừng bút lại.",
+      "severity": "low",
+      "reason": "Kết hợp động–danh 'thấy một cảm giác' hơi gượng do bám 感覚を覚える. Chuyển sang 'có cảm giác kỳ lạ' gọn và thuận tai hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 77,
+      "current_text": "Căn cứ của Tế Thạch Phù Thủy ban đầu là một quán cà phê manga, nhưng hiện nay cô đã mua gom đất xung quanh, chiếm hữu một khu đất khá rộng giữa trung tâm thủ đô. Hàng chục con Golem tuần tra với vai trò lính canh, vận hành theo cơ chế thay chủ nhân loại trừ những kẻ đáng ngờ.",
+      "proposed_text": "Căn cứ của Tế Thạch Phù Thủy ban đầu là một quán cà phê manga, nhưng hiện nay cô đã mua gom đất xung quanh, sở hữu một khu đất khá rộng giữa trung tâm thủ đô. Hàng chục con Golem được bố trí tuần tra với vai trò lính canh, thay chủ nhân loại trừ những kẻ đáng ngờ.",
+      "severity": "medium",
+      "reason": "'Chiếm hữu một khu đất' mang màu sắc pháp lý/tiêu cực nhẹ sau hành động mua gom đất (占有している = sở hữu riêng/độc chiếm sử dụng); cụm 'vận hành theo cơ chế' là vỏ hành chính nặng do bám sát 仕組みになっている. Quy gọn sang 'sở hữu' và 'được bố trí tuần tra'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 12,
+      "line_approx": 79,
+      "current_text": "Kết nối giữa cô với đám Golem tuần tra đó đang bắt đầu bị cắt đứt lần lượt.",
+      "proposed_text": "Kết nối giữa cô với đám Golem tuần tra đó bắt đầu lần lượt bị cắt đứt.",
+      "severity": "low",
+      "reason": "Dồn cụm 'đang bắt đầu bị' và đẩy 'lần lượt' ra cuối câu gây cảm giác dịch máy. Đưa 'lần lượt' lên trước 'bị cắt đứt' và rút gọn 'đang bắt đầu' để mạch câu tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 85,
+      "current_text": "Cô cũng từng bị ma pháp giải trừ ma pháp biến chúng lại thành đất cục.",
+      "proposed_text": "Cô cũng từng bị ma pháp giải trừ ma pháp biến chúng trở lại thành cục đất.",
+      "severity": "low",
+      "reason": "'Biến chúng lại thành' thiếu chữ 'trở' nên hơi sượng, đồng thời 'đất cục' gợi loại đất vón cục thay vì cục đất (土くれ). Chỉnh lại cho trọn ngữ pháp và chuẩn từ vựng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 119,
+      "current_text": "Đúng là cô có hơi sơ suất, nhưng cũng không phải chuyện đáng để bị phàn nàn như vậy.",
+      "proposed_text": "Đúng là cô có hơi sơ suất, nhưng cũng không phải chuyện đáng để người khác nói ra nói vào như vậy.",
+      "severity": "medium",
+      "reason": "'Chuyện đáng để bị phàn nàn' sai kết hợp bị động vì 'chuyện' không 'bị phàn nàn', đồng thời 'phàn nàn' chưa sát sắc thái とやかく言われる (bị người khác nói ra nói vào/chê trách). Đổi khung chủ động rõ chủ thể cho tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 121,
+      "current_text": "Do Huyễn Ảnh Pháp Sư ghé chơi bị sốc nặng rồi liên tục cằn nhằn bắt mặc đồ lót nên cô mới miễn cưỡng mặc vào, chứ ngoài những lúc cosplay ra, việc mặc quần áo thật sự rất phiền phức.",
+      "proposed_text": "Do Huyễn Ảnh Pháp Sư khi ghé chơi đã sửng sốt rồi liên tục cằn nhằn bắt mặc đồ lót nên cô mới miễn cưỡng mặc vào, chứ ngoài những lúc cosplay ra, việc mặc quần áo rất phiền phức.",
+      "severity": "low",
+      "reason": "Gốc 面倒だった không có phó từ tăng cường, bản dịch bồi 2 lớp 'thật sự rất'; đồng thời thay khẩu ngữ 'bị sốc nặng' bằng 'đã sửng sốt' (仰天して) cho sạch văn viết trần thuật.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 16,
+      "line_approx": 145,
+      "current_text": "Tế Thạch Phù Thủy nghiêng đầu khi nhìn thấy phía sau Shin-shi là cả đàn Golem đang xếp hàng ngay ngắn, quỳ gối chờ lệnh.",
+      "proposed_text": "Tế Thạch Phù Thủy nghiêng đầu khi nhìn thấy phía sau Shin-shi là cả đám Golem đang xếp hàng ngay ngắn, quỳ gối chờ lệnh.",
+      "severity": "medium",
+      "reason": "Dùng loại từ 'đàn' (vốn chỉ động vật) cho nhóm Golem lính canh đang xếp hàng quỳ gối bị lệch trường nghĩa của 群れ và bất nhất với cách gọi 'đám Golem' xuyên suốt chương.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 17,
+      "line_approx": 147,
+      "current_text": "Có vẻ không phải bị tiêu diệt hay giải trừ ma pháp, mà cô đã bị hack tước quyền điều khiển đám Golem.",
+      "proposed_text": "Có vẻ đám Golem không phải bị tiêu diệt hay giải trừ ma pháp, mà quyền điều khiển chúng đã bị tước mất bằng cách hack.",
+      "severity": "medium",
+      "reason": "Lỗi treo chủ thể giữa hai vế: vế đầu khuyết chủ ngữ ('đám Golem') nối sang chủ ngữ 'cô' ở vế sau khiến ngữ pháp dễ hiểu nhầm 'cô' bị tiêu diệt; cụm 'hack tước' dính động từ hơi sượng. Nêu rõ chủ thể từng vế và tách cụm 'tước mất bằng cách hack'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 18,
+      "line_approx": 151,
+      "current_text": "Người của nền văn minh ma pháp đột nhiên xuất hiện này là đối tượng tình nghi trọng yếu bị cho là có tiền án gây ra những vụ thảm sát quy mô chưa từng có. Đến cả Lam Phù Thủy còn nhận xét rằng ông ta \"sở hữu sức mạnh to lớn\", nên nếu muốn, ông ta có thể dễ dàng thổi bay cỡ Tế Thạch Phù Thủy.",
+      "proposed_text": "Người của nền văn minh ma pháp đột nhiên xuất hiện này là đối tượng tình nghi trọng yếu bị cho là có quá khứ gây ra những vụ thảm sát quy mô chưa từng có. Đến cả Lam Phù Thủy còn nhận xét rằng ông ta \"sở hữu sức mạnh to lớn\", nên nếu ông ta muốn, cỡ như Tế Thạch Phù Thủy cũng dễ dàng bị thổi bay.",
+      "severity": "high",
+      "reason": "Dịch 経歴 (quá khứ/lý lịch) thành 'tiền án' là sai nghĩa nghiêm trọng vì nhân vật này mới chỉ là đối tượng tình nghi chứ chưa từng bị tòa án kết tội. Ngoài ra vế cuối 'thổi bay cỡ Tế Thạch Phù Thủy' bị cụt ngữ pháp, đổi lại sát chủ thể gốc (さざれ石の魔女程度容易く消し飛ぶだろう).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 19,
+      "line_approx": 157,
+      "current_text": "Trong đầu cô hiểu rõ mình nên xác nhận xem tại sao ông ta lại tìm đến đây, nhưng ngay cả chuyện đó cũng trở nên vụn vặt.",
+      "proposed_text": "Trong đầu cô hiểu rõ mình nên xác nhận xem tại sao ông ta lại tìm đến đây, nhưng ngay cả điều đó cô cũng thấy chỉ là chuyện nhỏ nhặt.",
+      "severity": "medium",
+      "reason": "'Chuyện đó cũng trở nên vụn vặt' làm mất sắc thái cảm nhận chủ quan của 思える (cô thấy...) sang sự biến đổi khách quan, đồng thời kết hợp 'chuyện ... trở nên vụn vặt' gượng. Sửa lại để giữ đúng sắc thái chủ quan và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 161,
+      "current_text": "Ông ấy rất dịu dàng. Đối với cô... hay nói đúng hơn là đối với cả chủng tộc búp bê như cô.",
+      "proposed_text": "Ông ấy rất dịu dàng. Đối với cô... hoặc là đối với cả chủng tộc búp bê như cô.",
+      "severity": "low",
+      "reason": "Liên từ あるいは chỉ mang nghĩa mở rộng 'hoặc là/hay là', dịch thành 'hay nói đúng hơn là' tự thêm sắc thái tự đính chính ngoài gốc và gây dài dòng.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 21,
+      "line_approx": 171,
+      "current_text": "Sau một hồi do dự, Tế Thạch Phù Thủy vừa mân mê vạt áo khoác vừa ngập ngừng mở lời, và Shin-shi dịu dàng khích lệ cô nói tiếp.",
+      "proposed_text": "Sau một hồi do dự, Tế Thạch Phù Thủy vừa mân mê vạt áo khoác vừa ngập ngừng mở lời. Shin-shi liền dịu dàng giục cô nói tiếp.",
+      "severity": "low",
+      "reason": "Nối bằng ', và' làm lỏng mạch phản ứng tức thời của 〜と, còn 'khích lệ' hơi nặng sắc thái cổ vũ so với 促した (giục nhẹ/gợi mở cho nói tiếp). Tách câu và đổi sang 'giục cô nói tiếp' để sát ngữ cảnh.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 179,
+      "current_text": "Nghe Tế Thạch Phù Thủy nói vậy, Shin-shi nghiêng đầu với vẻ bối rối thực sự.",
+      "proposed_text": "Nghe Tế Thạch Phù Thủy nói vậy, Shin-shi nghiêng đầu với vẻ thực sự bối rối.",
+      "severity": "low",
+      "reason": "Đẩy phó từ 'thực sự' ra sau tính từ ('bối rối thực sự') làm câu mang dấu vết hậu tố cuối vế và dễ gây cảm giác đối lập 'thật/giả'. Đưa 'thực sự' lên trước từ lõi 'bối rối' theo đúng trật tự tiếng Việt tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 23,
+      "line_approx": 183,
+      "current_text": "Hiện tại tôi đang kiểm điểm rồi.",
+      "proposed_text": "Bây giờ tôi đang hối lỗi rồi.",
+      "severity": "medium",
+      "reason": "'Hiện tại' và 'kiểm điểm' (dịch sát mặt chữ Hán-Nhật 反省) đều mang sắc thái hành chính/cơ quan, lạc tông trong lời thoại suồng sã của Tế Thạch (今は反省してる). Đổi sang 'Bây giờ tôi đang hối lỗi rồi.' cho đúng khẩu khí.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 24,
+      "line_approx": 187,
+      "current_text": "Trước một Shin-shi đang ngơ ngác vì dường như hoàn toàn mù tịt kiến thức văn hóa otaku, Tế Thạch Phù Thủy đã giảng giải tận tình từng chút một.",
+      "proposed_text": "Trước một Shin-shi đang ngơ ngác vì dường như không có kiến thức về văn hóa otaku, Tế Thạch Phù Thủy đã giảng giải tận tình từng chút một.",
+      "severity": "medium",
+      "reason": "Gốc オタク文化知識が無いらしく chỉ viết trung tính 'dường như không có kiến thức văn hóa otaku', bản dịch tự đẩy xuống khẩu ngữ cường điệu 'hoàn toàn mù tịt' trong câu dẫn truyện khách quan. Trả về tầng văn viết chuẩn mực khớp gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    },
+    {
+      "id": 25,
+      "line_approx": 191,
+      "current_text": "Sau đó, trải qua gần một tiếng đồng hồ nghe xong khóa học BL nhập môn ngay trước cửa, Shin-shi trông rũ rượi và vô cùng mệt mỏi.",
+      "proposed_text": "Sau đó, kết thúc gần một tiếng đồng hồ dự khóa học BL nhập môn ngay trước cửa, Shin-shi trông rũ rượi và vô cùng mệt mỏi.",
+      "severity": "medium",
+      "reason": "Cụm 'trải qua gần một tiếng đồng hồ nghe xong' xung đột kết hợp giữa động từ kéo dài ('trải qua') và trạng thái kết thúc tức thời ('nghe xong'). Chỉnh sang 'kết thúc gần một tiếng đồng hồ dự khóa học' để sát 受講し終えた và trôi chảy hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 26,
+      "line_approx": 199,
+      "current_text": "Khi Shin-shi vội vàng luân chuyển ma lực vào cây trượng, bắt đầu thực hiện thao tác giống như ma pháp vô niệm, Tế Thạch Phù Thủy liền nắm chặt lấy vai ông ta.",
+      "proposed_text": "Khi Shin-shi vội vàng truyền ma lực chạy khắp cây trượng, bắt đầu điều khiển ma lực như đang dùng ma pháp vô niệm, Tế Thạch Phù Thủy liền nắm chặt lấy vai ông ta.",
+      "severity": "medium",
+      "reason": "'Luân chuyển ... vào' sai kết hợp giới từ và mang hơi hướng hành chính/tu tiên so với 巡らせ; 'thực hiện thao tác' nặng động từ rỗng và bỏ sót từ 'ma lực' (魔力操作) gây so sánh khập khiễng 'thao tác giống như ma pháp'. Sửa lại cho chuẩn kết hợp từ và đủ nghĩa.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 27,
+      "line_approx": 201,
+      "current_text": "Tôi ghét nhất cái kiểu mới biết bập bõm chút kiến thức otaku rồi đã tự cho là mình hiểu rõ. Tôi sẽ giảng đến tận cùng cho tới khi ông hiểu mới thôi.",
+      "proposed_text": "Tôi ghét cái kiểu mới biết bập bõm chút kiến thức otaku rồi đã tự cho là mình hiểu rõ. Tôi sẽ giảng đến nơi đến chốn cho tới khi ông hiểu mới thôi.",
+      "severity": "medium",
+      "reason": "'Giảng đến tận cùng' dịch bám nghĩa đen từ とことん nên sai kết hợp từ tiếng Việt (tự nhiên phải là 'giảng đến nơi đến chốn'); đồng thời bỏ từ bồi 'nhất' không có trong gốc 嫌いなんだよね.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 28,
+      "line_approx": 205,
+      "current_text": "Nói xong, Shin-shi như đang tháo chạy, hóa thành những hạt ánh sáng màu vàng kim, bay lên rồi bị hút vào bầu trời và biến mất.",
+      "proposed_text": "Nói xong, Shin-shi như đang tháo chạy, hóa thành những hạt ánh sáng màu vàng kim, bay lên, hòa vào bầu trời rồi biến mất.",
+      "severity": "medium",
+      "reason": "Dịch bám bị động 空に吸い込まれて thành 'bị hút vào bầu trời' tạo sắc thái thụ động/gặp nạn sai với ngữ cảnh Shin-shi chủ động dịch chuyển tháo chạy. Chuyển sang 'hòa vào bầu trời rồi biến mất' để đúng sắc thái hình ảnh gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 29,
+      "line_approx": 207,
+      "current_text": "Quyền điều khiển đám Golem cũng đã tự quay trở lại từ lúc nào.",
+      "proposed_text": "Quyền điều khiển đám Golem cũng đã trở lại từ lúc nào.",
+      "severity": "low",
+      "reason": "Bồi thêm chữ 'tự' không có trong gốc 戻っている (quyền điều khiển trở lại do Shin-shi đã rời đi chứ không tự quay về) và rút gọn 'quay trở lại' thành 'trở lại' cho gọn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 30,
+      "line_approx": 223,
+      "current_text": "Và thế là, trong căn phòng làm việc mờ tối nhưng thoải mái, nữ phù thủy đáng sợ, người chỉ cần thấy mối quan hệ hợp gu là không chút nương tay biến bất kỳ ai thành doujinshi, đã phấn khởi cầm bút lên để vẽ truyện tranh, tha hồ thêu dệt đủ chuyện thật giả lẫn lộn về mối quan hệ yêu hận của nhân vật nguy hiểm đang bị truy nã toàn cầu.",
+      "proposed_text": "Và thế là, trong căn phòng làm việc mờ tối nhưng thoải mái, nữ phù thủy đáng sợ, người chỉ cần thấy mối quan hệ ưa thích là không chút nương tay biến bất kỳ ai thành doujinshi, đã phấn khởi cầm bút lên để vẽ truyện tranh thêu dệt thật giả lẫn lộn về chuyện yêu hận của nhân vật nguy hiểm đang bị truy nã toàn cầu.",
+      "severity": "medium",
+      "reason": "Câu kết lặp từ 'mối quan hệ' hai lần (gốc tách 関係性 và 愛憎模様), ngắt phẩy cắt rời 'vẽ truyện tranh' khỏi nội dung mục đích, bồi thêm 'tha hồ ... đủ chuyện' ngoài ある事ないこと và dùng khẩu ngữ 'hợp gu' trong câu trần thuật kết chương. Gọt gọn và nối liền mạch mục đích cho sắc sảo hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ]
+}

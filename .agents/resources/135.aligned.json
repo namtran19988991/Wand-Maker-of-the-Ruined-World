@@ -1,0 +1,339 @@
+{
+  "chapter": "135",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "135　シン氏とサザレイ氏",
+      "vi_text": "# Chương 135: Shin-shi và Sazarei-shi"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "東京都杉並区に住むさざれ石の魔女は、生粋の引きこもりである。\n\n滅多に日の光を浴びないが、彼女なりの季節を感じる手段は持っている。\n\nそう。サブカルチャー・イベントである。\n\n漫画雑誌の表紙がヒロインたちの水着姿で埋まれば夏を感じるし、冬になればクリスマスや正月イベントを扱った同人誌が大量に出回る。食欲の秋にはカフェで飲食系コラボイベントが増えがちだ。\n\n春先のエイプリルフールイベントで盛り上がり、人気漫画の梅雨入り限定フィギュアをぬかりなく予約注文したさざれ石の魔女は、最近暇だった。",
+      "vi_text": "Tế Thạch Phù Thủy sống tại quận Suginami, Tokyo là một người ru rú trong nhà chính hiệu.\n\nTuy hiếm khi tiếp xúc với ánh nắng mặt trời, nhưng cô vẫn có cách cảm nhận sự chuyển mùa của riêng mình.\n\nĐúng vậy. Đó là các sự kiện văn hóa đại chúng.\n\nKhi trang bìa tạp chí truyện tranh phủ kín hình ảnh các nữ chính mặc đồ bơi, cô cảm nhận được mùa hè đang tới, còn sang đông, đủ loại doujinshi lấy chủ đề Giáng sinh và năm mới lại xuất hiện ồ ạt. Vào mùa thu, mùa của ẩm thực, các quán cà phê cũng hay tổ chức thêm nhiều sự kiện hợp tác đồ ăn thức uống.\n\nSau khi hào hứng với sự kiện Cá tháng Tư hồi đầu xuân và chu đáo đặt trước mẫu mô hình giới hạn mùa mưa của bộ truyện tranh nổi tiếng, dạo gần đây Tế Thạch Phù Thủy lại thấy rảnh rỗi."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "夏の同人誌即売会までまだまだ余裕があり、原稿に手をつける時期でもない。\n\n直近でビビっとくるイベントも、イキのいい新連載漫画もない。映画の上映ラインナップだってパッとしない。\n\nいつも暇つぶしに付き合ってくれる幻の魔法使いも、ハトバト出現関連で忙しく、防衛省に缶詰めだ。\n\nとはいえさざれ石はオタク一筋百年選手。暇であっても、やる事はいくらでも見つけられる。\n\nインドやアメリカ、中国から取り寄せた漫画を個人観賞用に和訳する作業は時間が空いた時にやる定番のオタ活の一つだった。",
+      "vi_text": "Đến hội chợ doujinshi mùa hè vẫn còn rất nhiều thời gian, cũng chưa phải lúc bắt tay vào làm bản thảo.\n\nSắp tới không có sự kiện nào thực sự bắt mắt, cũng không có bộ truyện tranh mới đăng dài kỳ nào đủ cuốn hút. Ngay cả danh sách phim chiếu rạp cũng không có gì nổi bật.\n\nHuyễn Ảnh Pháp Sư, người vẫn thường đồng hành giết thời gian cùng cô, cũng đang bận rộn với công việc liên quan đến sự xuất hiện của Hatobato và phải túc trực kín lịch ở Bộ Quốc phòng.\n\nTuy nhiên, Tế Thạch là một tay lão luyện đã chuyên tâm theo nghiệp otaku suốt trăm năm. Dù có rảnh rỗi, cô vẫn tìm ra vô khối việc để làm.\n\nViệc dịch sang tiếng Nhật những cuốn truyện tranh đặt mua từ Ấn Độ, Mỹ và Trung Quốc để tự thưởng thức là một trong những thú vui otaku quen thuộc mỗi khi có thời gian trống của cô."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "外国の漫画文化は日本と比べて弱く、数が少ない。しかし光る物は確実にある。他国の文化に根差した創作は日本では生み出せない輝きを持つ。\n\n特に最近注目しているのは中国の女仙……淫魔の枠で変異した魔女が描いているドスケベ漫画だ。\n\n超越者は多かれ少なかれ「枠」の影響を受けるのだが、淫魔は感情面で強く影響を受けていて、それがよく創作に表れていた。\n\n超越者は無名叙事詩に語られる人物に沿って変異する。\n\n竜の魔女は口調がおかしくなって知能が低下しているし、地獄の魔女はひと昔前まで食人衝動が酷かった。",
+      "vi_text": "Văn hóa truyện tranh ở nước ngoài yếu hơn so với Nhật Bản và số lượng cũng ít hơn. Thế nhưng, chắc chắn vẫn có những tác phẩm nổi bật. Những sáng tác bắt nguồn từ văn hóa nước khác mang một vẻ rực rỡ mà Nhật Bản không thể tạo ra.\n\nGần đây, thứ cô đặc biệt chú ý là bộ truyện tranh cực kỳ dâm đãng do một nữ tiên Trung Quốc... tức phù thủy biến dị ở vị trí Dâm Ma sáng tác.\n\nNgười siêu việt ít nhiều đều chịu ảnh hưởng từ \"vị trí\" của mình, nhưng Dâm Ma lại chịu tác động rất mạnh về mặt tình cảm, và điều đó thể hiện rõ trong sáng tác.\n\nNgười siêu việt biến dị theo hình mẫu những nhân vật được kể trong Sử thi Vô danh.\n\nLong Phù Thủy nói năng trở nên kỳ quặc và suy giảm trí tuệ, còn Địa Ngục Phù Thủy đến tận một thời gian trước vẫn có cơn thèm ăn thịt người dữ dội."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "昨年などは継火の魔女の醜聞を風の噂で聞いて爆笑したが、きっとクソ真面目ちゃんにしか見えなかった継火も密かに薄い本が厚くなるエゲつない性癖に目覚めていたのだろう。\n\n中国の淫魔は確認されている限り淫魔枠の二代目で、枠の影響によって先代と同じく勇者タルクェァの幻影を追っている。そして先代とは違い物心ついた時から既に淫魔だったせいで、枠の影響はより強い。\n\n超越者が特定の超越者に対し特定の感情を覚える事がある、というのは界隈では有名な話だ。\n\n勇者コンラッドは入間枠が嫌いだし、豪腕の魔法使いは聖女に会った途端にボロボロ泣きだしたという。\n\n身近なところでは幻の魔法使いは目玉の魔女の肖像を見ると脂汗が出て動悸と眩暈に襲われるらしく、さざれ石の魔女は目玉の魔女の透明看破と幻の魔法使いの透明体質の関連性を疑っている。",
+      "vi_text": "Như hồi năm ngoái, khi nghe phong phanh vụ bê bối của Kế Hỏa Phù Thủy, cô đã cười phá lên. Chắc hẳn Kế Hỏa, người chỉ trông như một cô nàng cực kỳ nghiêm túc kia, cũng đã âm thầm thức tỉnh một sở thích biến thái ghê gớm đủ khiến mấy cuốn doujinshi dày cộp lên.\n\nTheo những gì được xác nhận, Dâm Ma của Trung Quốc là đời thứ hai ở vị trí Dâm Ma. Do ảnh hưởng từ vị trí này, cô ấy cũng giống đời trước ở chỗ luôn đuổi theo ảo ảnh của dũng giả Tarukwea. Hơn nữa, khác với người tiền nhiệm, vì đã là Dâm Ma từ lúc mới biết nhận thức nên ảnh hưởng từ vị trí đối với cô ấy càng mạnh hơn.\n\nViệc một người siêu việt nảy sinh cảm xúc đặc thù đối với một người siêu việt nhất định là chuyện ai trong giới cũng biết.\n\nDũng giả Conrad ghét những ai thuộc vị trí Iruma, còn Đại Lực Pháp Sư thì nghe nói vừa gặp Thánh nữ đã òa khóc nức nở.\n\nGần gũi hơn, dường như mỗi khi nhìn thấy chân dung Mục Ngọc Phù Thủy, Huyễn Ảnh Pháp Sư lại toát mồ hôi lạnh, tim đập loạn và chóng mặt. Tế Thạch Phù Thủy nghi ngờ giữa khả năng nhìn thấu tàng hình của Mục Ngọc Phù Thủy và thể chất tàng hình của Huyễn Ảnh Pháp Sư có mối liên hệ với nhau."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "無名叙事詩の主人公と目される勇者タルクェァは二つ名が多く、田舎者、冒険者、王、蘇りし者、導きの剣など色々な呼ばれ方で様々な詠唱文の中に登場する。かなりの偉人だったらしい。\n\nさざれ石の魔女自身も「タルクェァ」という名前の響きだけでなんとなーくホッとする感覚を覚えるぐらいだから、勇者タルクェァが無名叙事詩ひいては超越者達の中心人物だという説に異存はない。体感的に納得できる。\n\n淫魔は超越者の中でも特に勇者タルクェァへの感情が激重で、不明瞭ながら夢にまで出るほど勇者タルクェァへの恋慕が強いという。\n\n淫魔は、会った事も無い相手に、生まれながらにしてベタ惚れしているのだ。\n\n現状、タルクェァ枠の超越者は発見されていない。",
+      "vi_text": "Dũng giả Tarukwea, người được cho là nhân vật chính của Sử thi Vô danh, có rất nhiều danh hiệu và xuất hiện trong đủ loại lời niệm chú dưới nhiều cách gọi khác nhau như người nhà quê, nhà mạo hiểm, đức vua, người hồi sinh hay thanh kiếm dẫn lối. Xem ra đó là một vĩ nhân tầm cỡ.\n\nNgay cả bản thân Tế Thạch Phù Thủy cũng chỉ cần nghe âm hưởng của cái tên \"Tarukwea\" thôi là đã mơ hồ thấy nhẹ nhõm, nên cô không hề phản đối giả thuyết cho rằng dũng giả Tarukwea là nhân vật trung tâm của Sử thi Vô danh, rộng hơn là của toàn thể người siêu việt. Cô hoàn toàn thấy thuyết phục qua cảm nhận thực tế của chính mình.\n\nTrong số những người siêu việt, Dâm Ma đặc biệt mang thứ tình cảm nặng nề thái quá dành cho dũng giả Tarukwea, nghe nói nỗi tương tư ấy mãnh liệt đến mức dũng giả Tarukwea còn hiện lên cả trong giấc mơ của cô ấy dù hình bóng rất mơ hồ.\n\nDâm Ma, ngay từ khi sinh ra, đã say mê điên đảo một người mà bản thân chưa từng một lần gặp mặt.\n\nHiện tại, vẫn chưa tìm thấy người siêu việt nào ở vị trí Tarukwea."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "主要文明国のネットワークから外れた僻地にいるパターン（エロマンガ島の王など）か、それとも国の切り札として厳重に秘匿されているパターンか（アイルランド連合の暗殺者など）。\n\nいずれにせよタルクェァ枠の所在はようとして知れず、淫魔は生まれついての恋慕を持て余している。\n\nそうして持て余したクソデカ感情を余すところなく注ぎ込んで描かれた淫魔×勇者のドスケベエッチ漫画はそりゃもうスゴい。エロ漫画大国日本で生まれ育ったさざれ石の魔女でさえ衝撃と感銘を受けたほどだ。\n\nそもそも覚えている魔法からして淫魔は性癖が強い。\n\n発情魔法「体に心を委ねて」",
+      "vi_text": "Hoặc là trường hợp sống ở vùng hẻo lánh nằm ngoài mạng lưới của các quốc gia văn minh chủ chốt (như vua đảo Eromanga), hoặc là trường hợp được giữ kín nghiêm ngặt như quân bài tẩy của quốc gia (như sát thủ của Liên hiệp Ireland).\n\nDù thế nào đi nữa, tung tích của người ở vị trí Tarukwea vẫn hoàn toàn mù mịt, khiến Dâm Ma không biết phải gửi gắm nỗi tương tư bẩm sinh ấy vào đâu.\n\nBộ truyện tranh 18+ siêu dâm đãng về cặp Dâm Ma × Dũng giả, ra đời từ việc dồn toàn bộ thứ tình cảm khổng lồ không biết đặt vào đâu ấy, thực sự vô cùng xuất sắc. Đến mức ngay cả Tế Thạch Phù Thủy, người sinh ra và lớn lên tại cường quốc truyện tranh 18+ Nhật Bản, cũng phải chấn động và khâm phục.\n\nNgay từ các ma pháp sở hữu, Dâm Ma đã có sở thích biến thái rất mạnh rồi.\n\nMa pháp kích dục \"Hãy phó thác trái tim cho thể xác\""
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "性転換魔法「男と男なら浮気じゃないから」\n\n年齢偽装魔法「妹になってあげる」\n\n噓泣き魔法「早く精気をくれないと死んじゃうわ」\n\n自爆魔法「私を忘れないで」\n\n一連の詠唱から勇者タルクェァへのクソデカ感情が透けて見える。世界中の娼館で標準装備のスケベ魔法なだけある（自爆魔法を除く）。",
+      "vi_text": "Ma pháp chuyển đổi giới tính \"Đàn ông với nhau thì đâu tính là ngoại tình\"\n\nMa pháp ngụy trang tuổi tác \"Em sẽ làm em gái của anh nhé\"\n\nMa pháp giả vờ khóc \"Nếu không mau cho em tinh khí là em sẽ chết đấy\"\n\nMa pháp tự hủy \"Xin đừng quên em\"\n\nQua cả chuỗi lời niệm chú ấy, thứ tình cảm khổng lồ dành cho dũng giả Tarukwea lộ rõ mồn một. Quả không hổ danh là những ma pháp sắc dục được trang bị tiêu chuẩn tại các nhà thổ khắp thế giới (trừ ma pháp tự hủy)."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "淫魔はその名に恥じず、エロの化身だった。\n\n淫魔のエロ漫画をせっせと翻訳し、ついでにファンレターもしたためていたさざれ石の魔女は、ふと奇妙な感覚を覚え筆を止めた。\n\nさざれ石の魔女の拠点は元々漫画喫茶だったが、今では周囲の土地を買い上げ、都心のかなり広い土地を占有している。衛兵としてゴーレムが何十体も巡回し、主の代わりに不審者を排除する仕組みになっている。\n\nその巡回ゴーレムとの接続が、次々と絶たれはじめていた。\n\n100年以上を生きるさざれ石の魔女をして、初めての経験だった。",
+      "vi_text": "Đúng như danh xưng của mình, Dâm Ma thực sự là hiện thân của sắc dục.\n\nĐang miệt mài dịch truyện tranh 18+ của Dâm Ma và nhân tiện viết thêm thư hâm mộ, Tế Thạch Phù Thủy chợt thấy một cảm giác kỳ lạ nên dừng bút lại.\n\nCăn cứ của Tế Thạch Phù Thủy ban đầu là một quán cà phê manga, nhưng hiện nay cô đã mua gom đất xung quanh, chiếm hữu một khu đất khá rộng giữa trung tâm thủ đô. Hàng chục con Golem tuần tra với vai trò lính canh, vận hành theo cơ chế thay chủ nhân loại trừ những kẻ đáng ngờ.\n\nKết nối giữa cô với đám Golem tuần tra đó đang bắt đầu bị cắt đứt lần lượt.\n\nNgay cả với Tế Thạch Phù Thủy đã sống hơn 100 năm, đây cũng là trải nghiệm đầu tiên."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "数十体のゴーレムを強力な範囲魔法で一掃された事はある。\n\n魔法解除魔法で土くれに戻された事もある。\n\nだが、今まで経験したどれとも違う妙な反応だった。\n\n「めんどくさい」\n\n心底めんどくさいと思っていても、口から出るのは感情の乗らない平坦な声だ。",
+      "vi_text": "Cô từng bị ma pháp phạm vi mạnh mẽ xóa sổ hàng chục con Golem.\n\nCô cũng từng bị ma pháp giải trừ ma pháp biến chúng lại thành đất cục.\n\nThế nhưng, đó lại là một phản ứng kỳ lạ, khác hẳn mọi lần cô từng trải qua.\n\n\"Phiền phức quá.\"\n\nDù trong thâm tâm thấy cực kỳ phiền phức, giọng nói thốt ra từ miệng cô vẫn đều đều, không chút cảm xúc."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "さざれ石の魔女は引きこもりだが、それは必ずしも脅威に対して縮こまる事を意味しない。\n\n奇怪な方法で警備ゴーレムたちを無力化しながら玄関に近づいてきているらしい何かの正体を確かめるため、ニートはのっそりと重い腰を上げた。\n\n玄関の引き戸を足先で引っかけ行儀悪く開けたさざれ石の魔女は、そこにいた老紳士を見た瞬間に奇妙な感情に襲われた。\n\n黒い中折れ帽子。\n\n品の良いベージュのコート。",
+      "vi_text": "Tế Thạch Phù Thủy đúng là chỉ quanh quẩn trong nhà, nhưng điều đó không nhất thiết đồng nghĩa với việc cô sẽ co rúm lại trước mối đe dọa.\n\nĐể kiểm tra xem thứ gì đang tiến lại gần cửa ra vào trong khi vô hiệu hóa đám Golem cảnh vệ bằng phương thức kỳ quái, cô nàng NEET nặng nề nhấc thân đứng dậy.\n\nTế Thạch Phù Thủy móc mũi chân kéo cánh cửa trượt ở lối ra vào một cách thiếu ý tứ. Ngay khoảnh khắc nhìn thấy quý ông lớn tuổi đứng trước cửa, một cảm xúc kỳ lạ liền ập đến với cô.\n\nChiếc mũ phớt màu đen.\n\nChiếc áo khoác dáng dài màu be thanh lịch."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "ステッキ型の魔法杖。\n\n背筋の伸びた老紳士の装いにも顔にも何一つとして見覚えは無いはずなのに、まるで久しぶりに実家の父親に会ったような馴染みある感覚を覚えた。\n\n「あー……お嬢さん、これを」\n\nさざれ石の魔女がジロジロ奇妙な訪問者を見ていると、老紳士は困り顔で目を逸らし、コートを脱いで差し出してきた。\n\n「なに」",
+      "vi_text": "Cây trượng phép hình ba toong.\n\nCả trang phục lẫn gương mặt của quý ông lớn tuổi với tấm lưng thẳng tắp kia đáng lẽ cô đều chưa từng nhìn thấy bao giờ, thế nhưng cô lại nảy sinh một cảm giác thân quen như thể sau bao lâu mới gặp lại người cha ở quê nhà.\n\n\"À... cô gái trẻ, xin hãy dùng cái này.\"\n\nKhi Tế Thạch Phù Thủy nhìn chằm chằm vào vị khách kỳ lạ, quý ông lớn tuổi liền lộ vẻ bối rối, ngoảnh mặt đi rồi cởi áo khoác đưa cho cô.\n\n\"Gì thế.\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "「日本にそのような文化は無いと聞き及んでおる。種族自認がどうあれ、下着で人前に出るものではない。はしたないのである」\n\n「ああ。忘れてた」\n\n言われて初めてさざれ石の魔女は自分の服装を思い出した。\n\n確かにウッカリしていたが、とやかく言われるほどの事はない。\n\n十年ほど前までは引きこもりが極まり、自宅では常に裸族だったぐらいだ。遊びに来た幻の魔法使いが仰天して下着を着るように口うるさく言ってきたので仕方なく着ているが、コスプレ以外で服を着るのは面倒だった。自宅でどんな格好をしようが家主の勝手だ。",
+      "vi_text": "\"Theo như ta được biết, Nhật Bản không có nền văn hóa như vậy. Dù cô tự nhận mình thuộc chủng tộc nào đi nữa, cũng không nên chỉ mặc đồ lót ra gặp người khác. Như vậy thật thiếu đứng đắn.\"\n\n\"À. Quên mất.\"\n\nNghe nhắc đến, lúc này Tế Thạch Phù Thủy mới nhớ ra trang phục của bản thân.\n\nĐúng là cô có hơi sơ suất, nhưng cũng không phải chuyện đáng để bị phàn nàn như vậy.\n\nĐến tận khoảng mười năm trước, lối sống quanh quẩn trong nhà của cô còn cực đoan đến mức lúc nào ở nhà cũng khỏa thân hoàn toàn. Do Huyễn Ảnh Pháp Sư ghé chơi bị sốc nặng rồi liên tục cằn nhằn bắt mặc đồ lót nên cô mới miễn cưỡng mặc vào, chứ ngoài những lúc cosplay ra, việc mặc quần áo thật sự rất phiền phức. Ở trong nhà mình muốn ăn mặc thế nào là quyền của chủ nhà."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "しかし紳士の親切をはねつけるほどスレてもいない。素直にコートを受け取り羽織ると、謎の老紳士は咳払いしてようやく目を合わせてきた。\n\n「ふーむ……なるほど。いや、壮健で何よりである」\n\n「そう。誰アンタ」\n\n口調や外見、印象、登場の仕方からなんとなく正体に察しはつくが、一応聞く。\n\n老紳士は帽子を取り、優雅に一礼した。",
+      "vi_text": "Tuy nhiên, cô cũng không chai sạn đến mức gạt phắt lòng tốt của một quý ông. Khi cô ngoan ngoãn nhận lấy chiếc áo khoác rồi choàng lên người, quý ông lớn tuổi bí ẩn mới hắng giọng và cuối cùng cũng chịu nhìn thẳng vào mắt cô.\n\n\"Hừm... ra vậy. Không, thấy cô vẫn khỏe mạnh là điều tốt nhất rồi.\"\n\n\"Vậy à. Ông là ai?\"\n\nDựa vào cách nói chuyện, ngoại hình, ấn tượng và cách xuất hiện, cô cũng lờ mờ đoán được thân phận của đối phương, nhưng vẫn hỏi cho chắc.\n\nQuý ông lớn tuổi ngả mũ, cúi chào đầy lịch lãm."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「突然の訪問失礼。吾輩、己の名に恥じるところなど無いのである。行動にも。しかし名をひけらかし問題を起こしたい訳でもないのである」\n\n「別に通報しないけどね。名乗らないなら紳士のシン氏って呼ぶけど」\n\n「うむ。さざれ石の魔女と呼んだ方が良いかな」\n\n「友達はサザレイ氏って呼ぶ」\n\n名前を交換すると、二人の間に沈黙が降りた。",
+      "vi_text": "\"Thất lễ vì đã đột ngột ghé thăm. Ta không có điều gì phải hổ thẹn với tên tuổi của bản thân. Kể cả hành động của mình cũng vậy. Tuy nhiên, ta cũng không muốn phô trương danh tính để rồi gây ra rắc rối.\"\n\n\"Tôi cũng không đi báo đâu mà. Nếu không xưng tên thì tôi gọi ông là Shin-shi, theo nghĩa quý ông nhé.\"\n\n\"Ừm. Có lẽ ta nên gọi cô là Tế Thạch Phù Thủy nhỉ.\"\n\n\"Bạn bè hay gọi tôi là Sazarei-shi.\"\n\nSau khi trao đổi tên gọi, sự im lặng bao trùm giữa hai người."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "シン氏は何やら感慨深そうにさざれ石の魔女を見ている。\n\nさざれ石の魔女はシン氏の背後で綺麗に整列して膝をつき控えているゴーレムの群れを見て首を傾げた。\n\n討伐でも魔法解除でもなく、ハッキングによってゴーレムの操作権を剥奪されたらしい。\n\n流石、魔法文明人はやる事が違う。\n\n忽然と現れた魔法文明人は、未曾有の大量殺人の経歴を持つと目される重要参考人である。青の魔女が「強大な力を持つ」と評したぐらいなのだから、その気になればさざれ石の魔女程度容易く消し飛ぶだろう。",
+      "vi_text": "Shin-shi nhìn Tế Thạch Phù Thủy với vẻ mặt đầy cảm khái.\n\nTế Thạch Phù Thủy nghiêng đầu khi nhìn thấy phía sau Shin-shi là cả đàn Golem đang xếp hàng ngay ngắn, quỳ gối chờ lệnh.\n\nCó vẻ không phải bị tiêu diệt hay giải trừ ma pháp, mà cô đã bị hack tước quyền điều khiển đám Golem.\n\nQuả không hổ là người của nền văn minh ma pháp, cách làm việc khác hẳn.\n\nNgười của nền văn minh ma pháp đột nhiên xuất hiện này là đối tượng tình nghi trọng yếu bị cho là có tiền án gây ra những vụ thảm sát quy mô chưa từng có. Đến cả Lam Phù Thủy còn nhận xét rằng ông ta \"sở hữu sức mạnh to lớn\", nên nếu muốn, ông ta có thể dễ dàng thổi bay cỡ Tế Thạch Phù Thủy."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "だが、不思議と危険人物だという気はしない。\n\nむしろ、何があろうと絶対に自分の味方だという安心感すらあった。\n\nなぜ自分の元を訪ねてきたのか確認するべきと頭では分かっているが、それすら些末な事に思える。\n\nきっとただ様子を見に来ただけなのだろう。\n\n彼は優しい。自分にとって……あるいは自分たちのような人形種族にとっては。",
+      "vi_text": "Thế nhưng, kỳ lạ là cô không hề có cảm giác ông ta là nhân vật nguy hiểm.\n\nThậm chí cô còn có cảm giác yên tâm rằng dù xảy ra chuyện gì đi nữa, ông ta chắc chắn vẫn đứng về phía mình.\n\nTrong đầu cô hiểu rõ mình nên xác nhận xem tại sao ông ta lại tìm đến đây, nhưng ngay cả chuyện đó cũng trở nên vụn vặt.\n\nChắc hẳn ông ta chỉ ghé qua xem tình hình thôi.\n\nÔng ấy rất dịu dàng. Đối với cô... hay nói đúng hơn là đối với cả chủng tộc búp bê như cô."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "そんな優しいシン氏に、さざれ石の魔女は一言謝らなければならない事がある事を思い出した。\n\n黙っていればたぶん分からない。しかし、どこかでウッカリ知られてしまったら居たたまれない。言うべきか、言わざるべきか……\n\n「えーと。あのさ」\n\n「何かな？」\n\n迷った末、さざれ石の魔女がコートの裾を指で弄りながらモジモジと切り出すと、シン氏は優しく促した。",
+      "vi_text": "Trước một Shin-shi dịu dàng như thế, Tế Thạch Phù Thủy chợt nhớ ra có một chuyện mình phải mở lời xin lỗi.\n\nNếu giữ im lặng thì có lẽ ông ta sẽ không biết. Thế nhưng, nếu lỡ bị phát hiện ở đâu đó thì cô sẽ thấy vô cùng khó xử. Nên nói hay không nên nói đây...\n\n\"À ừm. Này...\"\n\n\"Chuyện gì thế?\"\n\nSau một hồi do dự, Tế Thạch Phù Thủy vừa mân mê vạt áo khoác vừa ngập ngừng mở lời, và Shin-shi dịu dàng khích lệ cô nói tiếp."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "「一個謝る事があるんだけど」\n\n「…………。ふむ。内容は想像がつくが、謝らずとも良いのである。誰も責めはしないであろう」\n\n「何言ってんの。シン氏と吸血のBL同人描いた事伝えようと思っただけなんだけど」\n\nさざれ石の魔女が言うと、シン氏は心底困惑して首を傾げた。\n\n「む？　想像と全く違ったのである。びーえる……？」",
+      "vi_text": "\"Tôi có một chuyện cần xin lỗi.\"\n\n\"...... Hừm. Ta cũng đoán được nội dung rồi, nhưng cô không cần phải xin lỗi đâu. Sẽ không ai trách cứ cô cả.\"\n\n\"Ông nói gì thế. Tôi chỉ định nói ra chuyện từng vẽ doujinshi BL về Shin-shi và Hấp Huyết thôi mà.\"\n\nNghe Tế Thạch Phù Thủy nói vậy, Shin-shi nghiêng đầu với vẻ bối rối thực sự.\n\n\"Hửm? Hoàn toàn khác với những gì ta tưởng tượng. Bi-eo...?\""
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "「ＢＬってのはボーイズラブの略。簡単に言うと前々からシン氏と吸血の関係性は殺し愛だって解釈しててさ。吸血を攻めにして、シン氏を受けにして同人描いた事あるわけ。シン氏が本当にいるなんて思ってなかった頃に書いたヤツなんだけど、悪い事したかなと思って。今は反省してる」\n\n「？？？？？　妙である。翻訳魔法は正常に働いているはずであるが……」\n\nオタク文化知識が無いらしくポカンとしているシン氏に、さざれ石の魔女は懇切丁寧に説明をした。\n\nサブカルチャーは人生を豊かにする。BLという言葉すら分からないなんて、人生を５％は損してる。\n\nそれから小一時間かけて玄関先でのＢＬ初級講座を受講し終えたシン氏は、酷く疲れた様子で萎れていた。",
+      "vi_text": "\"BL là viết tắt của Boys' Love. Nói đơn giản thì từ trước tới nay tôi luôn diễn giải mối quan hệ giữa Shin-shi và Hấp Huyết là kiểu vừa yêu vừa giết nhau. Thế nên tôi từng vẽ doujinshi để Hấp Huyết làm công, còn Shin-shi làm thụ. Đó là cuốn tôi vẽ từ hồi còn không nghĩ Shin-shi thực sự tồn tại, nhưng giờ thấy hình như mình đã làm điều không phải. Hiện tại tôi đang kiểm điểm rồi.\"\n\n\"????? Kỳ lạ thật. Ma pháp phiên dịch lẽ ra vẫn đang hoạt động bình thường mà...\"\n\nTrước một Shin-shi đang ngơ ngác vì dường như hoàn toàn mù tịt kiến thức văn hóa otaku, Tế Thạch Phù Thủy đã giảng giải tận tình từng chút một.\n\nVăn hóa đại chúng làm cuộc sống thêm phong phú. Đến cả từ BL mà còn không biết thì đúng là thiệt mất 5% cuộc đời rồi.\n\nSau đó, trải qua gần một tiếng đồng hồ nghe xong khóa học BL nhập môn ngay trước cửa, Shin-shi trông rũ rượi và vô cùng mệt mỏi."
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "「理解した……いや、理解してしまったのである。まあ、その、なんと言うべきか。とにかく壮健で何よりである。うむ。いや、いささか不健全な気もするが」\n\n「話聞いてた。私の話をちゃんと聞いていれば不健全なんて言葉は出ない」\n\n「し、失言であった。あー、実は吾輩とても忙しいのである、今日はサザレイ氏の様子を確かめられて良かったのである。名残惜しいがそろそろお暇させて頂くのである」\n\n慌てて杖に魔力を巡らせ無詠唱魔法らしい魔力操作を始めたシン氏の肩を、さざれ石の魔女はがっしり掴む。シン氏は頬を引きつらせた。\n\n「お暇するな。私は中途半端にオタク知識を齧って分かった気になる奴嫌いなんだよね。分かるまでとことん話してあげる。聞け、私の話を。そこに座れ」",
+      "vi_text": "\"Ta đã hiểu... không, là ta đã trót hiểu ra rồi. Chà, ừm, nên nói thế nào đây nhỉ. Tóm lại thấy cô vẫn khỏe mạnh là điều tốt nhất rồi. Ừm. Không, nhưng ta vẫn có cảm giác hơi thiếu lành mạnh thì phải.\"\n\n\"Ông có nghe tôi nói không đấy. Nếu ông nghe tôi giảng đàng hoàng thì đã không thốt ra từ thiếu lành mạnh rồi.\"\n\n\"T-Ta lỡ lời rồi. À, thực ra ta đang rất bận, hôm nay xác nhận được tình hình của Sazarei-shi thế này là ta yên tâm rồi. Tuy rất lưu luyến nhưng có lẽ đã đến lúc ta xin phép ra về.\"\n\nKhi Shin-shi vội vàng luân chuyển ma lực vào cây trượng, bắt đầu thực hiện thao tác giống như ma pháp vô niệm, Tế Thạch Phù Thủy liền nắm chặt lấy vai ông ta. Má Shin-shi giật giật.\n\n\"Đừng có đòi về. Tôi ghét nhất cái kiểu mới biết bập bõm chút kiến thức otaku rồi đã tự cho là mình hiểu rõ. Tôi sẽ giảng đến tận cùng cho tới khi ông hiểu mới thôi. Nghe tôi nói đây. Ngồi xuống kia.\""
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "「遠慮するのである。失敬！」\n\nそう言ってシン氏は逃げるように黄金の粒子に変じ、空に立ち昇り吸い込まれて消えた。\n\n空を見上げ、さざれ石の魔女は大きく舌打ちをする。逃げられてしまった。ゴーレムの操作権もいつの間にか戻っている。\n\n「……あ。しまった。本当は受け攻めどっちがどっちだったのか聞けば良かった」\n\n遅れて重要な事を思い出し、さざれ石の魔女は愕然とした。",
+      "vi_text": "\"Ta xin phép từ chối. Thất lễ rồi!\"\n\nNói xong, Shin-shi như đang tháo chạy, hóa thành những hạt ánh sáng màu vàng kim, bay lên rồi bị hút vào bầu trời và biến mất.\n\nNgước nhìn bầu trời, Tế Thạch Phù Thủy tặc lưỡi thật to. Ông ta chạy thoát rồi. Quyền điều khiển đám Golem cũng đã tự quay trở lại từ lúc nào.\n\n\"...À. Chết rồi. Đáng lẽ phải hỏi xem thực sự ai là công ai là thụ mới đúng.\"\n\nMãi sau mới nhớ ra một việc quan trọng, Tế Thạch Phù Thủy sững sờ."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "本人の口から直接「吸血×人形師」だったのか「人形師×吸血」だったのか聞くまたとない機会だったのに、千載一遇の好機を逃してしまった。\n\n一生の不覚である。あの様子ではもう二度とやって来そうもない。\n\nさざれ石の魔女はひとしきり悔やんだ後、気を取り直しのっそりねぐらの奥へ戻っていく。\n\n奇妙な訪問者だったが、有意義な訪問者でもあった。\n\n暇潰しタイムは終わりだ。次の夏コミの題材は決まった。\n\nそして誰であろうと好みの関係性を見いだせれば情け容赦なく同人誌にしてしまう恐怖の魔女は、薄暗く快適な作業部屋で、世界的に手配がかかっている危険人物の愛憎模様をある事ないこと漫画にするため意気揚々とペンを手に取った。",
+      "vi_text": "Đó rõ ràng là dịp hiếm có để hỏi trực tiếp từ chính miệng đương sự xem là \"Hấp Huyết × Nghệ nhân búp bê\" hay \"Nghệ nhân búp bê × Hấp Huyết\", thế mà cô lại để vuột khỏi tay cơ hội nghìn năm có một.\n\nĐúng là sơ suất cả đời. Nhìn bộ dạng đó thì chắc ông ta sẽ không bao giờ quay lại nữa.\n\nSau một hồi tiếc nuối, Tế Thạch Phù Thủy lấy lại tinh thần rồi chậm rãi quay vào sâu bên trong ổ của mình.\n\nĐó là một vị khách kỳ lạ, nhưng cũng là một vị khách đầy ý nghĩa.\n\nThời gian giải khuây kết thúc rồi. Đề tài cho Comiket mùa hè tới đã được quyết định.\n\nVà thế là, trong căn phòng làm việc mờ tối nhưng thoải mái, nữ phù thủy đáng sợ, người chỉ cần thấy mối quan hệ hợp gu là không chút nương tay biến bất kỳ ai thành doujinshi, đã phấn khởi cầm bút lên để vẽ truyện tranh, tha hồ thêu dệt đủ chuyện thật giả lẫn lộn về mối quan hệ yêu hận của nhân vật nguy hiểm đang bị truy nã toàn cầu."
+    }
+  ]
+}

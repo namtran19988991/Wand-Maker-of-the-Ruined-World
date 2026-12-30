@@ -106,7 +106,7 @@
 | 指揮官系 | **Hệ chỉ huy** | Hệ ma pháp | Hệ ma pháp cường hóa toàn quân của Conrad Williams. |
 | 従者系 | **Hệ tùy tùng** | Hệ ma pháp | Hệ ma pháp thế thân và trở về. |
 | 演劇系 | **Hệ sân khấu** | Hệ ma pháp | Hệ ma pháp chiếu ảnh và khuếch đại âm thanh. |
-| 淫魔系 | **Hệ dâm ma** | Hệ ma pháp | Hệ ma pháp kích dục. |
+| 淫魔系 | **Hệ Succubus** | Hệ ma pháp | Hệ ma pháp kích dục. |
 | 炎系 | **Hệ lửa** | Hệ ma pháp | Hệ ma pháp lửa (khác với Hệ hỏa diễm). |
 | 医師系 | **Hệ trị liệu** | Hệ ma pháp | Hệ ma pháp trị liệu của Thánh nữ Rushe. |
 | 泉守系 | **Hệ hộ mệnh suối nguồn** | Hệ ma pháp | Hệ ma pháp hồi sinh liên quan đến người canh suối. |
@@ -236,6 +236,11 @@
 | ××××賢いヲウゼ賢者はヲウ×いないィ | **(××××) Không có (I) hiền giả (Wou ×) nào khôn ngoan (Wouze)** | Câu niệm chú | Ma pháp gây choáng diện rộng Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên các con của Makin (Chương 122). |
 | 真夜中をヴブラグ・抱きしめてスースゥーラ | **Hãy ôm lấy (Su-su-ra) màn đêm (Vuburagu)** | Câu niệm chú | Ma pháp bóng tối làm tối sầm tầm nhìn Địa Ngục Phù Thủy niệm đồng thời bằng một trong ba miệng lên Makin (Chương 122). |
 | 聖域のリャアクシン・魔女クナス | **Phù Thủy Thánh Địa (Ryaakushin Kunasu)** | Danh hiệu / Ma pháp ngữ | Tên gọi chính thức bằng ma pháp ngữ của nhân vật bị Iruma gọi miệt thị là Phù Thủy Đống Đổ Nát (Yurauto Kunasu); được ông Hatobato tiết lộ tại Chương 130. |
+| 体に心を委ねて | **Hãy phó thác trái tim cho thể xác** | Ma pháp kích dục (発情魔法) | Lời niệm ma pháp kích dục của Succubus (bản nghĩa tiếng Nhật trong Ch 135). |
+| 男と男なら浮気じゃないから | **Đàn ông với nhau thì đâu tính là ngoại tình** | Ma pháp chuyển đổi giới tính (性転換魔法) | Lời niệm ma pháp chuyển đổi giới tính của Succubus, bộc lộ tình cảm nặng nề dành cho dũng giả Tarukwea (Ch 135). |
+| 妹になってあげる | **Em sẽ làm em gái của anh nhé** | Ma pháp ngụy trang tuổi tác (年齢偽装魔法) | Lời niệm ma pháp ngụy trang tuổi tác của Succubus (Ch 135). |
+| 早く精気をくれないと死んじゃうわ | **Nếu không mau cho em tinh khí là em sẽ chết đấy** | Ma pháp giả vờ khóc (噓泣き魔法) | Lời niệm ma pháp giả vờ khóc của Succubus (Ch 135). |
+| 私を忘れないで | **Xin đừng quên em** | Ma pháp tự hủy (自爆魔法) | Lời niệm ma pháp tự hủy của Succubus, ngoại lệ duy nhất không phải ma pháp tiêu chuẩn tại các nhà thổ (Ch 135). |
 
 ---
 
@@ -390,6 +395,7 @@
 | ヒューマノイド | **Humanoid** | Chủng tộc / Tạo tác | Người máy hình người không dùng ma pháp mà ông Hatobato coi là chủng tộc thống trị thế hệ tiếp theo kế thừa loài người trong vòng tuần hoàn sáng tạo (Ch 130). |
 | ゴーレム | **Golem** | Chủng tộc / Tạo tác | Hình nhân chiến đấu hoặc tạo tác nhân tạo; trong vũ trụ luận của Hatobato là một mắt xích của vòng tuần hoàn sáng tạo (xuất hiện từ Ch 48, 91, 97, 130). |
 | 真珠岩 (しんじゅがん) | **Trân Châu Nham** | Ma thú (Hạng Bính 1) | Ma thú ngoại hình như tảng đá tròn màu xám tự lăn, có khả năng tự tái tạo Gremlin; được nuôi thử nghiệm tại Trung Quốc để nuôi cấy Gremlin đa tầng (Ch 134, chờ duyệt) |
+| 魔法文明人 | **Người của nền văn minh ma pháp** | Chủng tộc | Cư dân thuộc nền văn minh ma pháp cổ đại, có thể phát âm các âm không thể phát âm và sở hữu trình độ ma pháp vượt xa Trái Đất (ghi bù tiền lệ từ Ch 124, 130, 135). |
 
 ---
 
@@ -643,6 +649,7 @@
 | カワイーナ | **Đáng Yêu Quá** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Mokutan (Mokutan Đáng Yêu Quá). |
 | エライゾ | **Giỏi Lắm** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Sekitan (Sekitan Giỏi Lắm). |
 | スゴイゾ | **Tuyệt Lắm** | Biệt danh / Văn hóa | Biệt danh/họ tự xưng gắn liền với Tsubaki trong bộ ba chị em kỳ giông lửa (Oori Tsubaki Tuyệt Lắm), cùng bộ với Đáng Yêu Quá và Giỏi Lắm (Ch 93, 133). |
+| 漫画 | **Manga** | Văn hóa Nhật Bản | Ưu tiên giữ nguyên từ phổ thông manga (tạp chí manga, bộ manga, vẽ manga...) thay vì dịch thành truyện tranh khi nói về truyện tranh Nhật Bản (vẫn có thể dùng truyện tranh khi chỉ truyện của các nước khác). |
 
 ---
 

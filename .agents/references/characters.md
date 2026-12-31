@@ -91,7 +91,7 @@
 | 葦沢博士 (Ashizawa-hakase) | **Tiến sĩ Ashizawa** | Cấp trên trực tiếp của Miyabe Kuniaki tại Viện nghiên cứu Oshima; sử dụng thần chú đường vòng ma pháp hóa rồng để thoát thân về Tokyo (Chương 104). |
 | 幻の魔法使い / 弦嶋ギュゲス / マボロ氏 | **Huyễn Ảnh Pháp Sư / Tsurushima Gyges / Maboro-shi** | Pháp sư Hội Đồng Phù Thủy Tokyo có năng lực tàng hình và tạo ảo ảnh; lỡ hỗ trợ Tiamat do tin báo sai của Tiến sĩ Ashizawa (Chương 106). |
 | 月居二曹 | **Trung sĩ nhì Tsukii** | Nhân viên liên lạc trong đội tác chiến ma thuật sư tại Shinagawa, dùng mắt sử ma chuyển lệnh cho Huyễn Ảnh Pháp Sư (Chương 106). |
-| サターイシュ教授 | **Giáo sư Sataish** | Học giả Ấn Độ quá cố (70 năm trước), tác giả Thuyết Chân Địa Hạch Sataish về kết nối lõi hành tinh và địa mạch (Chương 110, chờ duyệt tên phiên âm) |
+| サターイシュ教授 | **Giáo sư Sataish** | Học giả Ấn Độ quá cố (70 năm trước), tác giả Thuyết Chân Địa Hạch Sataish về kết nối lõi hành tinh và địa mạch (Chương 110) |
 | 小林剣斗 | **Kobayashi Kento** | Con trai 12 tuổi của võ sư trưởng đời thứ ba phái Kobayashi Ittou-ryuu; sống sót cùng Kousagi Miminaga trong thảm họa diệt đội khai phá lần hai trên đảo Sado (Chương 113). |
 | 小林一心斎 | **Kobayashi Isshinsai** | Võ sư trưởng đời thứ ba phái Kobayashi Ittou-ryuu (40 tuổi), người giữ thanh ma kiếm đương đại; tử trận trên đảo Sado khi che chở con trai (Chương 113). |
 | 小林寛太 | **Kobayashi Kanta** | Người sáng lập phái Kobayashi Ittou-ryuu, cựu đội trưởng tự vệ Yaizu mang thể chất khiếm khuyết định hình ma lực; anh rể và cộng sự của Ma Kiếm Pháp Sư (Chương 113). |
@@ -104,9 +104,10 @@
 | 傀儡の魔法使い | **Pháp sư khiển rối** | Pháp sư thế hệ mới kế nhiệm vị trí của Pháp sư vùng Iruma, vừa bị Địa Ngục Phù Thủy phát hiện; mục tiêu đối phó của nhóm Hiyori, Địa Ngục Phù Thủy và Conrad (Ch 120). |
 | マーキン | **Makin** | Đại vương đảo Eromanga (87 tuổi, nam, tộc tai dài thuần chủng), người dùng ma pháp khiển rối đương đại; bị Lam Phù Thủy phong ấn trong băng ở Chương 122. |
 | 長女 / ニャンちゃん | **Con gái cả của Makin / Nyan-chan** | Con gái lớn nhất của Makin trên đảo Eromanga (chưa rõ tên); từng bị giáng xuống suất thú cưng nhưng kế vị vương quyền và trực tiếp thương lượng với nhóm Conrad sau khi Makin bị phong ấn (Chương 122). |
-| 未来視の長男 / 未来視二世 (Miraishi Nisei) | **Con trai cả của Tiên Tri Pháp Sư / Tiên Tri Đệ Nhị** | Con trai cả của Tiên Tri Pháp Sư, phát ra được âm không thể phát âm và sở hữu năng lực tiên tri; từng giữ chức Thủ tướng Nhật Bản nhưng từ chức sau một nhiệm kỳ do liên tục đổi chính sách, khiến Đảng Phù Thủy rơi xuống phe đối lập; hiện là Thống đốc Hokkaido (Chương 126, chờ duyệt). |
+| 未来視の長男 / 未来視二世 (Miraishi Nisei) | **Con trai cả của Tiên Tri Pháp Sư / Tiên Tri Đệ Nhị** | Con trai cả của Tiên Tri Pháp Sư, phát ra được âm không thể phát âm và sở hữu năng lực tiên tri; từng giữ chức Thủ tướng Nhật Bản nhưng từ chức sau một nhiệm kỳ do liên tục đổi chính sách, khiến Đảng Phù Thủy rơi xuống phe đối lập; hiện là Thống đốc Hokkaido (Chương 126). |
 | 具志堅議員 (Gushiken Giin) | **Nghị sĩ Gushiken** | Nghị sĩ thuộc Đảng Phù Thủy, con gái nuôi của Yên Thảo Phù Thủy; từng đề xuất dự án sản xuất sáo phép phục vụ chính sách chấn hưng văn hóa. |
 | 神崎 鵬関 (Kanzaki Houseki) / 神崎 | **Kanzaki Houseki / Kanzaki** | Thợ làm sáo phép hàng đầu đương thời, phụ trách xưởng làm sáo phép trực thuộc Tập đoàn Arachne; có vợ và con gái học lớp 8 yêu thích nhện và sinh vật học. |
 | ハトバト / シン氏 / 人形師 | **Hatobato / Shin-shi / Nghệ nhân búp bê** | Thợ làm búp bê (人形職人) bí ẩn xuất hiện dưới dạng quý ông lớn tuổi tại hiệu thuốc ở Busan, nói thứ ngôn ngữ xa lạ tự truyền nghĩa như ma pháp dịch thuật và đang tìm người mài giũa trượng phép |
 | 淫魔 / 中国の女仙 | **Succubus** | Nữ tiên Trung Quốc, phù thủy biến dị đời thứ hai ở vị trí Succubus; sáng tác truyện tranh 18+ cặp Succubus × Dũng giả do tương tư bẩm sinh với dũng giả Tarukwea (Ch 135). |
 | 豪腕の魔法使い | **Thiết Thủ Pháp Sư** | Người siêu việt được nhắc thoáng qua là vừa gặp Thánh nữ đã òa khóc nức nở do ảnh hưởng từ vị trí (Ch 135). |
+| 白霊仙 | **Bạch Linh Tiên** | Người siêu việt Trung Quốc mang cơ thể hồn ma, chết nổ khi làm bạo phát ma pháp Màn Đêm và tạo thành Bình nguyên Vĩnh Dạ (Ch 136). |

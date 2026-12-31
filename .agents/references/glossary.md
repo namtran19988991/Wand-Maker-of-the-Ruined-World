@@ -65,7 +65,7 @@
 | 超越者 (Chouetsusha) | **Người siêu việt** | Chức vị / Nhóm đối tượng | Cách gọi chung các phù thủy và pháp sư sở hữu lượng ma lực và năng lực vượt trội người thường, nhất là tại Mỹ. |
 | 生文字 (生文字魔法) | **Chữ Sống (Ma pháp Chữ Sống)** | Ma pháp sử ma | Ma pháp sử ma nguồn gốc Mỹ tương đương con mắt sử ma (tiêu hao 4K ma lực); tụ mực đen ở đầu ngón tay để viết/vẽ ở mọi nơi, dùng hết mực thì thứ viết ra có ý chí và cử động như sinh vật, thường dùng thay bồ câu đưa thư. |
 | 自己強化魔法 | **Ma pháp tự cường hóa** | Ma pháp cường hóa | Ma pháp do Hấp Huyết Pháp Sư sáng tạo, có nhược điểm gây thiếu máu nhưng chỉ tốn 1K ma lực, rất được Hội Đồng Phù Thủy Tokyo ưa dùng. |
-| 真夜中の魔法 | **Ma pháp Nửa Đêm** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Dạ Phù Thủy. |
+| 真夜中の魔法 | **Ma pháp Màn Đêm** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Dạ Phù Thủy. |
 | 饗宴魔法 | **Ma pháp Yến Tiệc** | Đại ma pháp | Đại ma pháp tiêu hao ma lực rất lớn của Yên Thảo Phù Thủy. |
 | 高位防御魔法 | **Ma pháp phòng ngự cao cấp** | Ma pháp phòng ngự | Ma pháp phòng ngự từng được pháp sư Băng Arataki sử dụng, chịu được tâm nổ đại ma pháp bạo phát; được Kenshi niêm phong vào phụ kiện gắn trượng. |
 | マモノバサミサンドイッチ技術 | **Kỹ thuật kẹp bẫy ma thú** | Kỹ thuật ma cụ | Kỹ thuật kẹp hai vòng bẫy ma thú từng dùng khi phong ấn Kế Hỏa, được Kenshi tái ứng dụng để tăng mạnh hiệu quả và kéo dài hạn dùng cho phụ kiện ma pháp phòng ngự. |
@@ -164,7 +164,12 @@
 | 四次元格納 / 四次元収納 | **lưu trữ bốn chiều** | Khái niệm / Ma pháp | Công nghệ/chức năng gấp gọn và cất giữ vật thể (như trượng phép Kyanos) vào không gian bốn chiều rồi gọi trở lại, tương đồng với túi bụng của chim sẻ túi và rồng (Ch 132). |
 | 魔力封印 | **phong ấn ma lực** | Ma pháp | Ma pháp phong ấn ma lực do Hatobato thi triển và được Hiyori nghiên cứu tái hiện (Ch 131–132). |
 | 魔力固有色 / 固有色 | **Màu ma lực đặc trưng / Màu đặc trưng** | Thuộc tính ma lực | Màu sắc riêng biệt của ma lực từng cá thể (như vàng kim của Oori, xanh lam của Hiyori); trước đây kiểm tra qua mắt sử ma hoặc trộn máu vào Gremlin nóng chảy, nay có thể xem nhanh bằng Magia Glass (Ch 42, 90, 128, 133). |
-| 魔力疾患 | **Bệnh lý ma lực** | Khái niệm y học ma pháp | Các chứng bệnh liên quan đến ma lực như không thể dùng ma pháp hay dị ứng ma pháp, trước đây chỉ phát hiện sau khi bộc phát triệu chứng (Ch 134, chờ duyệt) |
+| 魔力疾患 | **Bệnh lý ma lực** | Khái niệm y học ma pháp | Các chứng bệnh liên quan đến ma lực như không thể dùng ma pháp hay dị ứng ma pháp, trước đây chỉ phát hiện sau khi bộc phát triệu chứng (Ch 134) |
+| 魔法地形 | **Địa hình ma pháp** | Hệ thống | Địa hình đặc thù hình thành khi đại ma pháp bạo phát, như Bình nguyên Vĩnh Dạ hay Xoáy nước khổng lồ của Hải Thần (Ch 136). |
+| 詠唱魔法 | **Ma pháp niệm chú** | Hệ thống | Ma pháp kích hoạt bằng cách đọc đúng phát âm lời niệm; dễ dùng hơn nhưng cũng dễ mất kiểm soát hơn ma pháp vô niệm (bổ sung tiền lệ từ Ch 106, 111, 124, 136). |
+| 魔法学 | **Ma pháp học** | Học thuật | Ngành nghiên cứu lý thuyết và cơ chế vận hành của ma pháp (bổ sung tiền lệ từ Ch 95, 111, 113, 136). |
+| 大魔法 | **Đại ma pháp** | Hệ thống | Nhóm ma pháp quy mô lớn, tiêu hao nhiều ma lực và dễ tạo địa hình ma pháp nếu bạo phát (bổ sung tiền lệ từ Ch 106, 113, 119, 136). |
+| 焔魔法 | **Hỏa diễm ma pháp** | Hệ thống | Đại ma pháp hệ lửa thuộc dòng Kế Hỏa Phù Thủy (bổ sung tiền lệ từ Ch 88, 111, 136). |
 
 ---
 
@@ -295,7 +300,7 @@
 | 防魔服 | **Trang phục kháng ma pháp** | Trang bị | Trang phục kháng ma pháp kết tinh công nghệ Mỹ làm từ hỗn hợp nguyên liệu ma vật hạng Giáp 1 và Abyss Gold, có độ co giãn cao chịu được biến hình qua lại giữa rồng và người. |
 | アーティファクト | **tạo tác** | Khí cụ đặc biệt | Di vật/khí cụ siêu công nghệ hoặc ma pháp đặc thù có nguồn gốc bí ẩn (như Quodenents của Vương quốc Rus). |
 | マギアグラス | **Magia Glass** | Đạo cụ ma pháp | Khối lăng trụ lục giác làm từ kim loại trung gian của sắt xử lý Gremlin, thủy tinh và Gremlin nung chảy rồi làm nguội chậm; đổi sang màu ma lực đặc trưng khi chạm vào, dùng trong phép bói ma thạch ở Hàn Quốc (Ch 133). |
-| イアトロス・グラス (医者の結晶) | **Iatros Glass** | Khí cụ chẩn đoán ma lực | Phiên bản Magia Glass độ chế của Oori Kenshi kết hợp màu ma lực đặc trưng và bài toán Apollonius ba chiều để chẩn đoán một số bệnh lý ma lực; chọn làm quà tạ lỗi cho Tập đoàn Vũ Tiên (Ch 134, chờ duyệt) |
+| イアトロス・グラス (医者の結晶) | **Iatros Glass** | Khí cụ chẩn đoán ma lực | Phiên bản Magia Glass độ chế của Oori Kenshi kết hợp màu ma lực đặc trưng và bài toán Apollonius ba chiều để chẩn đoán một số bệnh lý ma lực; chọn làm quà tạ lỗi cho Tập đoàn Vũ Tiên (Ch 134) |
 
 ---
 
@@ -394,7 +399,7 @@
 | 火好虫 | **Hỏa Hảo Trùng** | Ký sinh trùng | Loài ký sinh trùng gốc Trung Quốc, ký sinh trong kẽ vảy và kẽ răng ma vật hệ lửa để hút nhiệt sinh trưởng; dùng làm dược liệu chữa bỏng và hạ sốt. |
 | ヒューマノイド | **Humanoid** | Chủng tộc / Tạo tác | Người máy hình người không dùng ma pháp mà ông Hatobato coi là chủng tộc thống trị thế hệ tiếp theo kế thừa loài người trong vòng tuần hoàn sáng tạo (Ch 130). |
 | ゴーレム | **Golem** | Chủng tộc / Tạo tác | Hình nhân chiến đấu hoặc tạo tác nhân tạo; trong vũ trụ luận của Hatobato là một mắt xích của vòng tuần hoàn sáng tạo (xuất hiện từ Ch 48, 91, 97, 130). |
-| 真珠岩 (しんじゅがん) | **Trân Châu Nham** | Ma thú (Hạng Bính 1) | Ma thú ngoại hình như tảng đá tròn màu xám tự lăn, có khả năng tự tái tạo Gremlin; được nuôi thử nghiệm tại Trung Quốc để nuôi cấy Gremlin đa tầng (Ch 134, chờ duyệt) |
+| 真珠岩 (しんじゅがん) | **Trân Châu Nham** | Ma thú (Hạng Bính 1) | Ma thú ngoại hình như tảng đá tròn màu xám tự lăn, có khả năng tự tái tạo Gremlin; được nuôi thử nghiệm tại Trung Quốc để nuôi cấy Gremlin đa tầng (Ch 134) |
 | 魔法文明人 | **Người của nền văn minh ma pháp** | Chủng tộc | Cư dân thuộc nền văn minh ma pháp cổ đại, có thể phát âm các âm không thể phát âm và sở hữu trình độ ma pháp vượt xa Trái Đất (ghi bù tiền lệ từ Ch 124, 130, 135). |
 
 ---
@@ -537,6 +542,8 @@
 | 真韓民国 | **Chân Hàn Dân Quốc** | Quốc gia | Quốc gia trên bán đảo Triều Tiên trong thế giới hậu Thảm họa Gremlin, có cảng Busan là điểm dừng tuyến tàu khách từ vịnh Hakata. |
 | 釜山 | **Busan** | Địa danh | Thành phố cảng cửa ngõ bán đảo Triều Tiên thuộc Chân Hàn Dân Quốc, nơi Oori và Hiyori dừng chân và gặp ông Hatobato (Ch 128–130). |
 | 瀋陽 (しんよう) | **Thẩm Dương** | Đô thị (Trung Quốc) | Đại đô thị một triệu dân nằm ở lưu vực Liêu Hà, Trung Quốc; nơi Oori và Hiyori dừng chân bảy ngày (Ch 134) |
+| 常闇平原 | **Bình nguyên Vĩnh Dạ** | Địa danh / Địa hình ma pháp | Khu vực mái vòm đen tuyền khổng lồ luôn chìm trong nửa đêm ở Trung Quốc, hình thành do Bạch Linh Tiên làm bạo phát ma pháp Màn Đêm (Ch 136). |
+| 海神の大渦 (海神わだつみの大渦) | **Xoáy nước khổng lồ của Hải Thần** | Địa danh / Địa hình ma pháp | Địa hình ma pháp trên biển mà tuyến phà từ Nhật sang Hàn phải đi vòng tránh (Ch 136). |
 
 ---
 

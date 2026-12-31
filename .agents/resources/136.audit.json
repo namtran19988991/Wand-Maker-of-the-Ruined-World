@@ -1,0 +1,170 @@
+{
+  "agent": "novel-editor",
+  "chapter": 136,
+  "aligned_sha256": "2665c35d9815584dc6079dd593f72e75246daafb56850df58e624818d58b280b",
+  "summary": "Bản dịch chương 136 nhìn chung khớp ý, giữ tốt giọng đối thoại tự nhiên và sạch lỗi cơ học cũng như từ bôi vẽ, các vị trí cảnh báo ngữ cảnh ('chẳng lẽ', 'vốn', 'vốn dĩ') đều có căn cứ rõ trong nguyên tác. Tập trung chỉnh 16 điểm về độ chính xác thuật ngữ gốc (魔法暴走), hậu tố kính ngữ bắt buộc (-sama), quan hệ chủ–vị/bổ nghĩa và một số kết hợp từ tiếng Việt chưa thật thuận tai.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Sau khi gửi bưu điện Iatros Glass mới phát triển đến trụ sở chính của Tập đoàn Vũ Tiên, chúng tôi rời khỏi thành phố Thẩm Dương.",
+      "proposed_text": "Sau khi gửi Iatros Glass mới phát triển qua bưu điện đến trụ sở chính của Tập đoàn Vũ Tiên, chúng tôi rời khỏi thành phố Thẩm Dương.",
+      "severity": "low",
+      "reason": "Đặt cụm \"gửi bưu điện\" ngay trước danh từ riêng \"Iatros Glass\" dễ gây hiểu nhầm nhịp đọc thành \"bưu điện Iatros Glass\" và hơi gượng kết hợp từ; đổi sang \"gửi [vật] qua bưu điện đến...\" để rõ nghĩa và thuận tai hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 5,
+      "current_text": "Đến nay, phía tây vẫn còn nhiều vùng vô pháp trên thực tế đang là thiên đường của ma vật.",
+      "proposed_text": "Ở phía tây vẫn còn nhiều nơi trên thực tế là vùng vô pháp, đến nay vẫn là thiên đường của ma vật.",
+      "severity": "medium",
+      "reason": "Ở bản hiện tại, cụm \"trên thực tế\" trượt sang bổ nghĩa cho \"đang là thiên đường của ma vật\" thay vì \"vùng vô pháp\" (事実上の無法地帯). Tách rõ \"trên thực tế là vùng vô pháp\" và đặt \"đến nay vẫn là...\" (未だに魔物の楽園になっている) ở vế sau để giữ đúng quan hệ bổ nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 11,
+      "current_text": "\"Sắp tiến vào Bình nguyên Vĩnh Ám. Từ bây giờ trong khoảng một tiếng đồng hồ, xin quý khách vui lòng giữ cửa sổ đóng kín. Trường hợp có hồn ma tiến lại gần cửa sổ trong tầm với tay, xin hãy gọi nhân viên phục vụ.\"",
+      "proposed_text": "\"Tàu sắp tiến vào Bình nguyên Vĩnh Ám. Trong khoảng một tiếng tới, xin quý khách vui lòng giữ cửa sổ đóng kín. Trường hợp có hồn ma tiến lại cách cửa sổ trong tầm với, xin hãy gọi nhân viên phục vụ.\"",
+      "severity": "medium",
+      "reason": "Câu đầu khuyết chủ thể thông báo (\"Tàu\"), cụm \"Từ bây giờ trong khoảng một tiếng đồng hồ\" chồng hai trạng ngữ thời gian bám tuyến tính gốc (ただいまより約一時間), và cụm \"trong tầm với tay\" kết hợp gượng (\"tầm với\" và \"tầm tay\"). Bù chủ thể tối thiểu, gọn hóa mốc thời gian và sửa sang \"cách cửa sổ trong tầm với\" khớp với 窓から手の届く距離まで.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 13,
+      "current_text": "Thông báo chỉ có vậy, không có thêm lời giải thích chi tiết nào rồi ống truyền âm lại im tiếng.",
+      "proposed_text": "Thông báo chỉ có vậy, ống truyền âm lại im tiếng mà không có thêm lời giải thích chi tiết nào.",
+      "severity": "medium",
+      "reason": "Dùng liên từ trình tự \"rồi\" nối vế phủ định \"không có thêm lời giải thích chi tiết nào\" với \"ống truyền âm lại im tiếng\" làm lệch quan hệ tình huống đồng thời trong gốc (特に詳しい説明もなく伝声管は静かになった). Đưa vế chính lên trước và nối bằng \"mà không có...\" cho đúng mạch tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 29,
+      "current_text": "\"Hửm? À phải rồi, anh không biết nhỉ. Bình nguyên Vĩnh Ám là... ừm, nói đơn giản là địa hình được tạo thành từ bạo phát ma lực.\"",
+      "proposed_text": "\"Hửm? À phải rồi, anh không biết nhỉ. Bình nguyên Vĩnh Ám là... ừm, nói đơn giản là địa hình được tạo thành từ bạo phát ma pháp.\"",
+      "severity": "high",
+      "reason": "Nguyên tác dùng 魔法暴走 (\"bạo phát ma pháp\"), không phải 魔力 (\"ma lực\"). Sửa lại để giữ chính xác khái niệm bản gốc và thống nhất với các chỗ liền kề trong chương (\"sự bạo phát của 'Ma pháp Màn Đêm'\", \"đại ma pháp bạo phát\", \"ma pháp Đại Băng Hà bạo phát\").",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 37,
+      "current_text": "Sở hữu cơ thể hồn ma, tuy không đến mức như Dạ Phù Thủy, nhưng vào ban đêm Bạch Linh Tiên vẫn ở trạng thái tốt hơn.",
+      "proposed_text": "Bạch Linh Tiên có cơ thể hồn ma, tuy không đến mức như Dạ Phù Thủy nhưng vào ban đêm vẫn ở trạng thái tốt hơn.",
+      "severity": "medium",
+      "reason": "Cụm phân từ mở đầu \"Sở hữu cơ thể hồn ma,\" bị tách quá xa khỏi chủ ngữ \"Bạch Linh Tiên\" bởi vế nhượng bộ chen giữa, tạo cấu trúc nặng đầu kiểu dịch tuyến tính từ 幽霊の体を持つ白霊仙は. Đưa chủ thể lên đầu câu và đổi \"Sở hữu\" thành \"có\" để toàn câu gọn, thuận mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 7,
+      "line_approx": 39,
+      "current_text": "Một phần vì đã dùng trượng khuếch đại và mở rộng phạm vi, ma pháp ấy đã thổi bay, nuốt chửng cả một thành phố rồi cố định lại.",
+      "proposed_text": "Một phần do việc dùng trượng khuếch đại và mở rộng phạm vi, ma pháp ấy đã thổi bay, nuốt chửng cả một thành phố rồi cố định lại.",
+      "severity": "medium",
+      "reason": "Vế mở đầu \"Một phần vì đã dùng trượng...\" khuyết chủ thể (Bạch Linh Tiên) nối thẳng sang chủ ngữ chính \"ma pháp ấy\" gây treo chủ thể và lặp từ \"đã\". Đổi thành cụm sự việc \"Một phần do việc dùng trượng...\" (khớp cấu trúc 〜ていた事もあり) để hết treo chủ thể.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 8,
+      "line_approx": 71,
+      "current_text": "Với tâm trạng như đang đi du lịch, tôi nhìn ra ngoài khung cửa sổ tối om ngắm đủ loại hồn ma đang lơ lửng trôi nổi ở đằng xa rồi hỏi.",
+      "proposed_text": "Với tâm trạng như đang đi du lịch, tôi nhìn qua khung cửa sổ tối om, ngắm đủ loại hồn ma đang trôi lơ lửng ở đằng xa rồi hỏi.",
+      "severity": "medium",
+      "reason": "\"lơ lửng trôi nổi\" ghép thừa và lệch trường nghĩa (\"trôi nổi\" thường dùng trên mặt nước hoặc đời sống phiêu bạt, không hợp hồn ma bay trong không trung như ふよふよ漂っている); đồng thời \"nhìn ra ngoài khung cửa sổ tối om ngắm\" thiếu nhịp ngắt và hơi gượng khi cửa sổ đang đóng kín. Đổi sang \"nhìn qua..., ngắm ... đang trôi lơ lửng\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 77,
+      "current_text": "\"Hả. Hiyori cũng từng làm ma lực bạo phát à?\"",
+      "proposed_text": "\"Hả. Hiyori cũng từng làm ma pháp bạo phát à?\"",
+      "severity": "high",
+      "reason": "Nguyên tác dùng 魔法暴走 (\"ma pháp bạo phát\"), không phải 魔力 (\"ma lực\"). Ngay câu trước Hiyori vừa nhắc \"ma pháp Đại Băng Hà bạo phát\" và câu sau tiếp tục nói \"làm ma pháp Đại Băng Hà bạo phát\", nên cần dịch đúng là \"ma pháp\" để khớp nghĩa và nhất quán mạch thoại.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 79,
+      "current_text": "Trong ấn tượng của tôi, Lam Phù Thủy có khả năng điều khiển ma lực xuất sắc, hóa ra cũng không hẳn vậy à?",
+      "proposed_text": "Trong ấn tượng của tôi, Lam Phù Thủy-sama có khả năng điều khiển ma lực xuất sắc, hóa ra cũng không hẳn vậy à?",
+      "severity": "medium",
+      "reason": "Nguyên tác viết 青の魔女様 (có hậu tố 様 thể hiện sắc thái nể trọng pha dí dỏm của Oori trong nội tâm). Bổ sung hậu tố \"-sama\" thành \"Lam Phù Thủy-sama\" đúng quy chuẩn kính ngữ bắt buộc của chương (Mục 9.2 style-guide.md).",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ (Giữ hậu tố kính ngữ -sama theo Mục 9.2 style-guide.md)"
+    },
+    {
+      "id": 11,
+      "line_approx": 91,
+      "current_text": "Chỉ cần niệm chú được và có đủ ma lực là dùng được mọi loại ma pháp niệm chú thì đúng là tiện lợi, nhưng \"dùng được\" và \"dùng thành thạo\" lại là hai chuyện hoàn toàn khác nhau.",
+      "proposed_text": "Đúng là tiện lợi khi chỉ cần niệm chú được và đủ ma lực là có thể dùng mọi loại ma pháp niệm chú, nhưng \"dùng được\" và \"dùng thành thạo\" lại là hai chuyện hoàn toàn khác nhau.",
+      "severity": "medium",
+      "reason": "Cấu trúc \"[Chỉ cần ... là ...] + thì đúng là tiện lợi\" ghép tuyến tính theo 〜というのは便利だが gây nặng đầu và lặp cụm \"dùng được\" ngay trước cặp đối chiếu trong ngoặc kép. Đưa nhận định \"Đúng là tiện lợi khi...\" lên đầu câu và đổi thành \"có thể dùng\" để câu thoáng và rõ điểm nhấn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 12,
+      "line_approx": 105,
+      "current_text": "\"...Nghĩa là bản thân lời niệm không có sức mạnh, mà lời niệm sẽ tạo ra chuyển động của ma lực, rồi kết quả của chuyển động ma lực đó mới kích hoạt ma pháp à?\"",
+      "proposed_text": "\"...Nghĩa là bản thân lời niệm không có sức mạnh, mà lời niệm tạo ra chuyển động của ma lực, còn việc ma pháp kích hoạt là kết quả của chuyển động ma lực đó à?\"",
+      "severity": "high",
+      "reason": "Vế cuối dịch lệch quan hệ chủ–vị của 魔力の動きの結果として魔法が発動してる: biến \"kết quả của chuyển động ma lực\" thành chủ thể đi kích hoạt ma pháp, thay vì bản thân việc ma pháp kích hoạt chính là kết quả của chuyển động đó; đồng thời bỏ \"sẽ\" thừa trong câu giải thích cơ chế chung.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 13,
+      "line_approx": 113,
+      "current_text": "Từ ma pháp mà Oktameteorite từng dùng, Iruma đã tái hiện thành một bản ma pháp vô niệm kém hơn, vậy mà tôi đã tận mắt thấy Hiyori còn tái hiện ngay tại chỗ được một bản kém hơn nữa từ chính ma pháp đó.",
+      "proposed_text": "Từ ma pháp mà Oktameteorite từng dùng, Iruma đã tái hiện thành một bản ma pháp vô niệm kém hơn, và tôi đã tận mắt thấy Hiyori còn tái hiện được ngay tại chỗ một bản kém hơn nữa từ chính ma pháp đó.",
+      "severity": "medium",
+      "reason": "Liên từ tương phản \"vậy mà\" không khớp quan hệ nối tiếp tăng tiến trong gốc (更に) và đặt lệch sự tương phản sang chủ ngữ \"tôi\"; ngoài ra \"tái hiện ngay tại chỗ được\" tách gượng tổ hợp \"tái hiện được\". Đổi \"vậy mà\" thành \"và\" và chỉnh trật tự thành \"tái hiện được ngay tại chỗ\".",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 117,
+      "current_text": "Mặt khác, vì không hiểu nguyên lý mà việc điều khiển ma lực cũng phó mặc cho lời niệm, nên dễ bạo phát.",
+      "proposed_text": "Mặt khác, vì không hiểu nguyên lý, việc điều khiển ma lực cũng phó mặc cho lời niệm nên dễ bạo phát.",
+      "severity": "low",
+      "reason": "Khung \"vì [A] mà [B], nên [C]\" dễ khiến người đọc hiểu A là nguyên nhân dẫn tới B, trong khi nguyên tác liệt kê song song hai nguyên nhân (原理が分からず và 魔力コントロールも詠唱任せ). Thay \"mà\" bằng dấu phẩy để giữ đúng quan hệ song song.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 15,
+      "line_approx": 143,
+      "current_text": "Tại sao cái ứng dụng niệm chú tiện lợi ấy lại bị ép nhồi vào não của những người có thể chất tĩnh điện chứ?\"",
+      "proposed_text": "Tại sao cái ứng dụng niệm chú tiện lợi ấy lại bị nhồi ép vào não của những người có thể chất tĩnh điện chứ?\"",
+      "severity": "low",
+      "reason": "Cụm \"bị ép nhồi\" đảo trật tự từ ghép nên dễ đọc thành \"ứng dụng bị ép phải nhồi\"; đổi thành \"bị nhồi ép\" đúng kết hợp từ tiếng Việt cho 強制的に叩き込まれる.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 145,
+      "current_text": "Rốt cuộc mọi vấn đề chắc đều quy tụ về thảm họa Gremlin. Tại sao thảm họa Gremlin lại xảy ra. Ma thạch, và mưa sao băng chòm Shantak đã mang ma thạch rơi xuống Trái Đất, chúng đến từ đâu.",
+      "proposed_text": "Rốt cuộc mọi vấn đề chắc đều quy về thảm họa Gremlin. Tại sao thảm họa Gremlin lại xảy ra. Ma thạch, và mưa sao băng chòm Shantak đã khiến ma thạch rơi xuống Trái Đất, chúng đến từ đâu.",
+      "severity": "medium",
+      "reason": "\"quy tụ về\" thường đi với người/lực lượng hơn là đối tượng trừu tượng \"vấn đề\" (đổi thành \"quy về\" khớp 収束する); cụm \"mang ma thạch rơi xuống\" kết hợp động từ gượng, sửa thành \"khiến ma thạch rơi xuống\" đúng nghĩa gây khiến của 降らせた.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ]
+}

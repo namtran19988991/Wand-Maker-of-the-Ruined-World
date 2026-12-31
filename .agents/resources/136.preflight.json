@@ -1,0 +1,67 @@
+{
+  "chapter": 136,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất tự sự của Oori Kenshi (giọng điềm tĩnh, hài nhẹ, ấm áp cuối chương), xen kẽ các đoạn giải thích địa lý - lịch sử ma pháp trung tính và đối thoại ma pháp học giữa Oori và Hiyori (xưng anh - em).",
+    "entity_pronouns": [
+      "Bạch Linh Tiên (白霊仙): người siêu việt Trung Quốc mới xuất hiện trong lời kể lịch sử, không nêu giới tính nên dùng trực tiếp tên 'Bạch Linh Tiên' (không tự gán đại từ giới tính).",
+      "Oori Kenshi <-> Hiyori (Lam Phù Thủy): hội thoại trực tiếp xưng 'anh' - 'em' (hoặc gọi tên 'Hiyori'), lời dẫn truyện ngôi 1 giữ 'tôi' và nhắc đến Hiyori là 'em ấy / Hiyori / Lam Phù Thủy' (bỏ hậu tố -sama khi dẫn truyện '青の魔女様')."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Chuyển chế độ văn bản và giữ giọng tường thuật gián tiếp trung tính (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [6, 48, 56],
+        "guardrail": "Giữ giọng văn viết trung tính cho phần giới thiệu địa lý Trung Quốc và lịch sử Bạch Linh Tiên, tránh chêm khẩu ngữ hay cảm thán thừa nhưng vẫn giữ nét hài nhẹ ở câu tổng kết của Oori."
+      },
+      {
+        "focus": "Giải nén cụm định ngữ lồng nhiều tầng theo chiều thời gian và trật tự Cũ -> Mới (expression-guide.md Mục 1.2)",
+        "sample_lines": [22, 64, 164],
+        "guardrail": "Đảo hoặc tách mệnh đề theo đúng trình tự sự việc để tránh chủ ngữ nặng đầu và chồng lớp quan hệ; giữ nguyên trật tự các câu trần thuật ngắn đã thuận mạch."
+      },
+      {
+        "focus": "Việt hóa phép ví von công nghệ, xử lý bẫy 疑似的 và giữ đúng tầng từ vựng (expression-guide.md Mục 2.2, 3.1, 3.2)",
+        "sample_lines": [86, 152, 170],
+        "guardrail": "Dùng 'mô phỏng' thay 'giả lập' cho 疑似的, Việt hóa đồng nhất cặp 'ứng dụng / chương trình / lỗi' và tránh khẩu ngữ mạng hay lặp rào đón AといえばA; giữ thuật ngữ theo tiền lệ chương trước."
+      },
+      {
+        "focus": "Quy chuẩn hội thoại kéo dài nhiều đoạn và ngoặc 『』 lồng trong thoại (style-guide.md Mục 5, 7)",
+        "sample_lines": [106, 152, 202],
+        "guardrail": "Mở ngoặc kép đầu đoạn 1 và chỉ đóng cuối đoạn kết thúc lượt thoại khớp 1:1 với 「/」; đổi 『』 lồng trong thoại sang '...' và giữ định dạng 'Thương băng (Du Vaara)'."
+      },
+      {
+        "focus": "Tiết chế tiểu từ cảm xúc và tránh đuôi đệm thừa trong tự sự ngôi 1 và thoại hài (expression-guide.md Mục 2.1, 2.3, 3.3)",
+        "sample_lines": [28, 136, 222],
+        "guardrail": "Đặt lực biểu cảm vào từ lõi thay vì đắp đuôi '...thật', '...đấy', '...mất', tránh nâng tông sến ở đoạn cuối chương nhưng giữ trọn sự ấm áp của Oori và nét bối rối nhẹ của Hiyori."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 22,
+      "jp_sentence": "東京サイズの都市なら丸ごと呑み込んでしまえそうなぐらいの漆黒の半球体は、真昼間だというのに一切の光を拒絶している。",
+      "locked_vietnamese": "Dù đang là giữa ban ngày, khối bán cầu đen tuyền lớn đến mức như có thể nuốt chửng cả một đô thị cỡ Tokyo ấy vẫn từ chối mọi ánh sáng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa vế nhượng bộ lên đầu để giảm tải chủ ngữ dài và giữ điểm nhấn cuối câu; đã đọc xuôi VI rõ chủ thể, quan hệ bổ nghĩa."
+    },
+    {
+      "jp_start_line": 64,
+      "jp_sentence": "かくして1年365日24時間年中無休で真夜中を提供するクソデカ漆黒ドーム領域「常闇平原」が出来上がったというわけだ。",
+      "locked_vietnamese": "Thế là \"Bình nguyên Vĩnh Dạ\", khu vực mái vòm đen tuyền khổng lồ phục vụ cảnh nửa đêm suốt 24 giờ mỗi ngày, 365 ngày một năm không nghỉ, đã ra đời như vậy.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Đưa tên riêng lên trước cụm bổ nghĩa dài, giữ trọn nét hài kiểu giờ mở cửa mà không dùng khẩu ngữ thô cho クソデカ; đã đọc xuôi VI mạch lạc."
+    },
+    {
+      "jp_start_line": 152,
+      "jp_sentence": "「例えば、そうだな。私は『凍る投げ槍ドゥ・ヴァアラー』を無詠唱で再現できるようになっている。同じ効果を疑似的に作り出したわけじゃないぞ。詠唱魔法の魔力の動きを無詠唱で完全再現したんだ」",
+      "locked_vietnamese": "\"Ví dụ nhé... Em đã có thể tái hiện 'Thương băng (Du Vaara)' bằng ma pháp vô niệm. Không phải là tạo ra hiệu ứng tương tự theo kiểu mô phỏng đâu. Em đã tái hiện hoàn toàn chuyển động ma lực của ma pháp niệm chú bằng ma pháp vô niệm.\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Áp dụng đúng 'mô phỏng' cho 疑似的, đổi 『』 lồng thoại sang nháy đơn và giữ chuẩn câu chú; đã đọc xuôi VI đúng khẩu khí Hiyori."
+    },
+    {
+      "jp_start_line": 164,
+      "jp_sentence": "俺はオクタメテオライトが使った魔法を入間が劣化再現した無詠唱魔法を、ヒヨリが更にその場で劣化再現してのけたの見てたぞ。",
+      "locked_vietnamese": "Từ ma pháp mà Oktameteorite từng dùng, Iruma đã tái hiện thành một bản ma pháp vô niệm kém hơn, vậy mà tôi đã tận mắt thấy Hiyori còn tái hiện ngay tại chỗ được một bản kém hơn nữa từ chính ma pháp đó.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Gỡ 3 tầng định ngữ lồng nhau thành trình tự thời gian Oktameteorite -> Iruma -> Hiyori, giữ sắc thái thán phục của てのけた; đã đọc xuôi VI rõ từng chủ thể."
+    }
+  ]
+}

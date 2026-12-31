@@ -6,7 +6,7 @@
 | Tên gốc (JP / Romaji) | Tên dịch chuẩn | Vai trò / Đặc điểm nhận dạng |
 |---|---|---|
 | 大利 賢師 (Oori Kenshi) / 0933 / 大利 / 俺 / オーリ | Oori Kenshi / Tôi (Nhân vật chính) / Oori | Thợ thủ công sống ẩn dật tại Okutama, chuyên chế tác trượng phép và phụ kiện từ ma thạch. |
-| 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ / ヒヨちゃん | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori / Hiyo-chan | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
+| 青梅の魔女 / 青の魔女 / 青山ヒヨリ / ヒヨリ / ヒヨちゃん / 蓝仙 / 藍仙 | Phù Thủy Ome / Lam Phù Thủy / Aoyama Hiyori / Hiyo-chan / Lam Tiên | Cựu người mẫu học sinh, người cai quản Ome; dùng ma thạch lam thi triển ma pháp băng; đối tác của Kenshi. |
 | 目玉の魔女 (Medama no Majo) | Mục Ngọc Phù Thủy | Phù thủy vô tư lự, người điều phối Hội Đồng Phù Thủy Tokyo; sử dụng các sử ma hình con mắt. |
 | 入間の魔法使い (Iruma no Mahoutsukai) | Pháp sư vùng Iruma | Pháp sư phản diện tại Saitama, từng mưu đồ đảo chính và đã bị Lam Phù Thủy tiêu diệt. |
 | 吸血の魔法使い (Kyuuketsu no Mahoutsukai) / 高峯 | Hấp Huyết Pháp Sư / Hấp Huyết / Takamine | Cố pháp sư Tokyo giỏi chính trị, người lập quy hoạch quản lý Tokyo và tổ chức nghiên cứu ma pháp ngữ; đã hy sinh. |
@@ -111,3 +111,5 @@
 | 淫魔 / 中国の女仙 | **Succubus** | Nữ tiên Trung Quốc, phù thủy biến dị đời thứ hai ở vị trí Succubus; sáng tác truyện tranh 18+ cặp Succubus × Dũng giả do tương tư bẩm sinh với dũng giả Tarukwea (Ch 135). |
 | 豪腕の魔法使い | **Thiết Thủ Pháp Sư** | Người siêu việt được nhắc thoáng qua là vừa gặp Thánh nữ đã òa khóc nức nở do ảnh hưởng từ vị trí (Ch 135). |
 | 白霊仙 | **Bạch Linh Tiên** | Người siêu việt Trung Quốc mang cơ thể hồn ma, chết nổ khi làm bạo phát ma pháp Màn Đêm và tạo thành Bình nguyên Vĩnh Dạ (Ch 136). |
+| キンレンカ | **Kinrenka** | Thành viên gia tộc Hoa Phù Thủy bám rễ tại lưu vực Trường Giang (Trung Quốc), con gái của Hoa Phù Thủy, em gái của Fuyou và là người bảo hộ lâu năm của đại đô thị Vũ Hán. |
+| 張 璃茉 / 璃茉 | **Trương Ly Mạt / Ly Mạt** | Họa sĩ tranh tinh thể tiêu biểu thế kỷ 21 của Trung Quốc (2001 - 2099), tác giả bức Thao Thiết Địa Ngục Đồ và Lam Tiên; tác phẩm từ năm 2028 mang sức hút kỳ lạ giống ma thạch. |

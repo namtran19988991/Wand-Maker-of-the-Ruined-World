@@ -1,0 +1,368 @@
+{
+  "chapter": "137",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "📢 QUY TẮC VIẾT HOA TOÀN BỘ ALL CAPS (Mục 2 style-guide.md)",
+      "rules": [
+        "Chỉ dùng chữ in hoa toàn bộ khi nhân vật gầm rú, thét niệm chú hoặc phấn khích tột độ bùng nổ âm lượng.",
+        "Ví dụ chuẩn: \"BẮN ĐI, A-A-A!!\", \"TRÁNH XA RA MAU!\", \"Đ... ĐỈNH QUÁÁÁ!\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Khoảng số dùng `～` (`１～３mm`): đổi thành `1 - 3 mm` hoặc `từ 1 đến 3mm` (trường hợp mang ý xấp xỉ thì dịch `xấp xỉ 3 mm`).",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "137　中国文化展覧会",
+      "vi_text": "# Chương 137: Triển lãm văn hóa Trung Quốc"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "常闇平原を抜けて到着した中国の首都北京では、折よく文化展覧会が開かれていた。\n\n新時代（グレムリン災害～）の中国文化を振り返る展覧会で、古い物ではグレムリン災害発生当日に発行された最後の新聞。新しい物では武仙集団が新開発した「魔力炮モーリーパオ」が展示されているという。\n\n武仙集団の魔力炮モーリーパオ……絶対に金科玉杖を解析して作ったヤツじゃん？　大変興味があります。\n\n金科玉杖売却から半年、中国きっての大企業がどこまでやれたのか？\n\n見せてもらおうじゃないか。",
+      "vi_text": "Khi chúng tôi băng qua Bình nguyên Vĩnh Dạ để tới thủ đô Bắc Kinh của Trung Quốc, nơi này vừa hay đang tổ chức một cuộc triển lãm văn hóa.\n\nNghe nói đây là triển lãm nhìn lại văn hóa Trung Quốc thời đại mới (từ Thảm họa Gremlin trở đi), trưng bày từ hiện vật cũ như tờ báo cuối cùng phát hành đúng ngày xảy ra Thảm họa Gremlin, cho đến hiện vật mới như \"Ma Lực Pháo\" do Tập đoàn Vũ Tiên vừa phát triển.\n\nMa Lực Pháo của Tập đoàn Vũ Tiên... chắc chắn là thứ họ phân tích Kim Khoa Ngọc Trượng rồi chế tạo ra còn gì? Tôi hết sức quan tâm.\n\nNửa năm kể từ ngày bán Kim Khoa Ngọc Trượng, doanh nghiệp lớn hàng đầu Trung Quốc này đã làm được đến đâu rồi?\n\nCho tôi xem thử nào."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "ところが文化展覧会が開催されている会場に二人でいくと、妙に人の気配が無い。それは嬉しいのだが、「罢工」と書かれた看板が入口に立てられ、封鎖されていた。\n\nヒヨリは溜息を吐いてガッカリする。\n\n「あー。よりにもよってか」\n\n「何がなんて？　読めん。職工？　竣工？」\n\n「ストライキだとさ」",
+      "vi_text": "Thế nhưng khi hai chúng tôi đến địa điểm tổ chức triển lãm văn hóa, nơi này lại vắng bóng người một cách lạ thường. Chuyện vắng người thì tôi rất mừng, nhưng lối vào đã bị phong tỏa, trước cửa dựng một tấm biển đề chữ \"罢工\".\n\nHiyori thở dài thất vọng.\n\n\"À... Lại nhằm đúng lúc này à.\"\n\n\"Ghi gì thế? Anh không đọc được. Công nhân à? Hoàn công à?\"\n\n\"Là đình công đấy.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "「ええ……」\n\n展覧会開催中って駅前パンフレットに書いてあったけど？　嘘じゃん！　報連相はどーなってるんだよ！\n\nストライキするのはいいけど、それならそうと分かるようにしてくれ。無駄足になっちまった。\n\n「しゃーない。こういう事もある。文化展覧会デートなんて流行んねーし、俺が楽しいだけの場所行くよりヒヨリと一緒に楽しめる場所行った方が良いよな」\n\n「…………。まあ待て。やりようはある」",
+      "vi_text": "\"Hả...\"\n\nTrong tờ rơi trước nhà ga có ghi triển lãm đang mở cửa mà? Lừa đảo à! Báo cáo, liên lạc với nhau kiểu gì thế không biết!\n\nĐình công thì cũng được, nhưng nếu vậy thì làm ơn thông báo cho rõ ràng đi chứ. Thế là đi công cốc rồi.\n\n\"Đành chịu thôi. Chuyện thế này cũng có lúc xảy ra mà. Hẹn hò ở triển lãm văn hóa cũng có thịnh hành gì đâu, thay vì đến chỗ chỉ mình anh thấy vui thì đi nơi nào anh với Hiyori cùng tận hưởng được vẫn tốt hơn nhỉ.\"\n\n\"...... Khoan đã. Vẫn có cách.\""
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "ヒヨリの肩を叩いて帰ろうとすると、何やら策がある風の事を言い出す。\n\nストライキ中なのに何をする気だろうとヒヨリの後ろについていけば、展示会場の建物の裏口に行き、貼り紙に書いてあった住所に目玉の使い魔を飛ばした。\n\nすると、ものの十数分でオッサンが大汗をかき全力ダッシュで駆けつけ、何やら交渉が始まる。\n\nそして最終的には握手が交わされ、オッサンは裏口の鍵を開けてニコニコしながら帰って行った。\n\nヒヨリは裏口を開け、俺の手を取って中へ誘う。",
+      "vi_text": "Khi tôi vỗ vai Hiyori định quay về, em ấy lại nói như thể có kế sách gì đó.\n\nTò mò không biết đang đình công thì em ấy định làm gì, tôi đi theo sau Hiyori. Em ấy vòng ra cửa sau tòa nhà triển lãm, rồi thả mắt sử ma bay đến địa chỉ ghi trên tờ giấy dán ở đó.\n\nThế rồi chỉ chừng hơn chục phút sau, một ông chú mồ hôi nhễ nhại chạy hết tốc lực tới nơi, hai người bắt đầu thương lượng chuyện gì đó.\n\nCuối cùng, hai người bắt tay nhau, rồi ông chú mở khóa cửa sau và cười tươi rói quay về.\n\nHiyori mở cửa sau, nắm lấy tay tôi dẫn vào trong."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "「よし。入ろう大利。貸し切りだ」\n\n「おいどうやったんだ？　なんか取引だの口添えだの聞こえたけど」\n\n「ストライキの代表を呼んで、展覧会運営に私から賃上げについて口添えするから、今日一日貸し切りにしてくれと言った」\n\n「つよい」\n\n流石奥多摩交渉担当大臣はやる事が違うぜ。自分の名声と立場を活かしたムーブ！　俺にはとても真似できない。というかそういう発想すらなかった。マジでリスペクトっす。",
+      "vi_text": "\"Được rồi. Vào thôi, Oori. Bao riêng cả nơi này rồi.\"\n\n\"Này, em làm cách nào thế? Anh loáng thoáng nghe thấy gì mà giao dịch với nói giúp.\"\n\n\"Em gọi đại diện đoàn đình công đến, bảo rằng đích thân em sẽ nói giúp với ban tổ chức triển lãm về chuyện tăng lương, đổi lại thì hôm nay hãy dành riêng nơi này cho chúng ta.\"\n\n\"Cao tay thật.\"\n\nĐúng là Bộ trưởng phụ trách đàm phán Okutama, cách làm khác hẳn. Một nước đi tận dụng danh tiếng và vị thế của bản thân! Tôi có muốn cũng không thể bắt chước được. Mà nói đúng hơn, tôi thậm chí còn không nghĩ ra được cách đó. Thật sự rất nể phục."
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「ヒヨリ、歩きにくい。くっつくな」\n\n「いいだろう？　デートなんだから」\n\n「えー？　そんなにくっつきたいならおんぶか肩車するか？」\n\n「……いいか？　モクタンが喜ぶ事と私が喜ぶ事は違う。覚えておけ」\n\nよく分からんが、ヒヨリは腕を絡めるのをやめて不機嫌そうに一歩離れた。",
+      "vi_text": "\"Hiyori, khó đi quá. Đừng bám sát thế.\"\n\n\"Có sao đâu? Đang hẹn hò mà.\"\n\n\"Hả? Nếu muốn dính sát đến thế thì để anh cõng trên lưng hay công kênh lên vai nhé?\"\n\n\"...... Nghe này. Chuyện khiến Mokutan vui với chuyện khiến em vui là hai chuyện khác nhau. Nhớ lấy đấy.\"\n\nTôi không hiểu lắm, nhưng Hiyori đã thôi khoác tay tôi, lùi ra một bước với vẻ không vui."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "くっつきたがってるのに、もっとくっつく提案をすると不機嫌になる……？　意味不明。女心は複雑怪奇過ぎるな。肌感的には魔王グレムリンの複雑さとどっこいどっこいだ。\n\nごちゃごちゃしたが結果的には文化展覧会デートは無事成立し、俺は心ゆくまで中国のグレムリン災害以後の文化史を堪能した。\n\n展示ルートは古い時代から現在へ時間が進む順番で物品が並べられていて、強化ガラスと鉄柵で保護されている品も多い。\n\nグレムリン産業（魔獣産業）が盛んな国なだけあり、それ系の展示の割合が高かった。\n\n嘘か真か世界最古の紅眼獣カーバンクルの剥製とか。",
+      "vi_text": "Rõ ràng muốn dính sát vào nhau, thế mà khi tôi đề xuất cách dính sát hơn thì lại khó chịu...? Thật khó hiểu. Tâm tư phụ nữ đúng là quá sức phức tạp và bí ẩn. Theo cảm nhận của tôi, độ phức tạp ấy cũng ngang ngửa với Gremlin Ma Vương.\n\nTuy hơi rắc rối một chút nhưng cuối cùng buổi hẹn hò ở triển lãm văn hóa vẫn diễn ra suôn sẻ, tôi được thỏa thích khám phá lịch sử văn hóa Trung Quốc kể từ sau Thảm họa Gremlin.\n\nDọc theo tuyến tham quan, các hiện vật được sắp xếp theo trình tự thời gian từ cũ đến hiện tại, trong đó có nhiều món được bảo vệ sau lớp kính cường lực và rào sắt.\n\nĐúng với một đất nước có ngành công nghiệp Gremlin (ngành công nghiệp ma thú) phát triển mạnh, tỷ lệ hiện vật thuộc mảng này rất cao.\n\nNào là tiêu bản Hồng Nhãn Thú cổ nhất thế giới, không rõ thật giả ra sao."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "全グレムリン製の魔造酒ネクタル専用酒器とか。\n\n現在の中国に併呑された小国の皇帝が着ていた魔獣革のコートとか。\n\nしかし一番目を惹いたのは、張 璃茉が描いた魔晶画だった。\n\n絵画の下の説明をヒヨリに読み上げてもらったところによると、張 璃茉（2001～2099）は21世紀を代表する魔晶画家なのだそうだ。\n\n魔晶画とは、粉末状に砕いた色付きグレムリンを絵具として使って描く絵画を指す。",
+      "vi_text": "Nào là bộ đồ uống rượu làm hoàn toàn từ Gremlin chuyên dùng cho rượu ủ ma pháp Nectar.\n\nRồi cả chiếc áo khoác da ma thú mà hoàng đế của một tiểu quốc bị Trung Quốc hiện tại sáp nhập từng mặc.\n\nThế nhưng, thứ thu hút ánh nhìn của tôi nhất lại là những bức tranh ma tinh do Trương Ly Mạt vẽ.\n\nTheo phần chú thích bên dưới bức tranh mà Hiyori đọc giúp tôi, Trương Ly Mạt (2001 - 2099) là họa sĩ tranh ma tinh tiêu biểu của thế kỷ 21.\n\nTranh ma tinh là dòng tranh được vẽ bằng cách nghiền các viên Gremlin có màu thành bột để làm màu vẽ."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "変わった絵具を使っている以外に特別何があるわけではない画法なのだが、張 璃茉の作は一味も二味も違う。\n\n初期の作は平凡なのだが、2028年～の絵画で突然才能が開花。絵そのものが妖しい魅力を帯びるようになり、鑑賞する者を惹きつけてやまない。\n\n特に展示中の『饕餮地獄絵図』は名作として名高く、張 璃茉の孫は国家主席たっての頼みで展覧会への貸し出しを了承したという。\n\n俺はかつて中国を破壊した甲１類魔物饕餮とうてつの悪逆を描いたおどろおどろしい絵に圧倒され、覚えのある惹きつけられる感覚に愕然とした。\n\n「……なあ。これ、魔石使ってね？」",
+      "vi_text": "Ngoài việc sử dụng loại màu vẽ khác lạ ra thì kỹ thuật này không có gì đặc biệt, nhưng tác phẩm của Trương Ly Mạt lại ở một tầm hoàn toàn khác.\n\nNhững tác phẩm thời kỳ đầu khá bình thường, nhưng từ các bức vẽ năm 2028 trở đi, tài năng của Trương Ly Mạt bỗng nở rộ. Bản thân bức tranh bắt đầu mang một sức hút đầy ma mị, khiến người thưởng lãm không thể rời mắt.\n\nĐặc biệt, bức \"Thao Thiết Địa Ngục Đồ\" đang trưng bày nổi tiếng là một kiệt tác. Nghe nói cháu của Trương Ly Mạt đã đồng ý cho triển lãm mượn bức tranh này nhờ lời đề nghị tha thiết của Chủ tịch nước.\n\nTôi bị choáng ngợp trước bức tranh rùng rợn khắc họa sự tàn ác của Thao Thiết, loài ma vật hạng Giáp 1 từng hủy diệt Trung Quốc, rồi sững sờ khi cảm nhận được sức hút rất quen thuộc.\n\n\"...... Này. Bức này có dùng ma thạch không thế?\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「私もそう思ったが、何か違うんだよ。魔石は使っていない。かといって普通のグレムリンを使って描いているとも思えない」\n\n絵から感じる不思議な光沢というかオーラというか、そういう魅惑的な雰囲気は魔石から感じるモノととてもよく似ていた。\n\n魔石を砕いて絵具にするとかいう超絶もったいない事をしているのかと思ったが、ヒヨリは首を横に振る。\n\n「そもそも璃茉は1000枚以上こういう絵を描いている。魔石を絵具にしているならそれだけで破産するし、そもそもそんなに大量の魔石は手に入らない」\n\n「ほー……？　じゃあどうやってこういう、雰囲気？　の絵を描いてるんだ」",
+      "vi_text": "\"Em cũng từng nghĩ vậy, nhưng có gì đó không giống. Bức tranh không dùng ma thạch. Tuy nhiên, cũng không có vẻ gì là vẽ bằng Gremlin thông thường.\"\n\nLớp ánh bóng kỳ lạ hay nói đúng hơn là hào quang tỏa ra từ bức tranh, cái bầu không khí mê hoặc ấy rất giống với thứ tôi cảm nhận được từ ma thạch.\n\nTôi tưởng người ta đã làm việc cực kỳ lãng phí là nghiền ma thạch ra làm màu vẽ, nhưng Hiyori lại lắc đầu.\n\n\"Ngay từ đầu Ly Mạt đã vẽ hơn 1000 bức tranh kiểu này rồi. Nếu dùng ma thạch làm màu vẽ thì riêng khoản đó thôi cũng đủ phá sản, với lại cũng không thể kiếm đâu ra lượng ma thạch lớn đến thế.\"\n\n\"Ồ...? Vậy rốt cuộc làm cách nào để vẽ ra bức tranh mang cái... khí chất này?\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「知らん。絵具なのか技術なのか。璃茉が死んで謎は謎のままになった」\n\n「げーっ。俺が死んでる間にオモロい事しないで欲しかったな。いや綺麗だけどさ。理屈はとにかく」\n\n「ああ。恐ろしいが、美しい絵だ」\n\n俺達はしばらく額縁に入れ飾られている張璃茉の絵を陶然と眺めた。\n\n魔石には何時間でも見ていられる不思議な輝きがある。それと同じ魅力を持つ魔晶画を描ける唯一無二の画家の逝去がつくづく惜しまれる。",
+      "vi_text": "\"Em không biết. Do màu vẽ hay do kỹ thuật. Từ khi Ly Mạt qua đời, bí ẩn ấy vẫn mãi là bí ẩn.\"\n\n\"Ặc. Giá như lúc anh đang chết người ta đừng làm mấy chuyện thú vị thế này chứ. Mà công nhận đẹp thật. Tạm gác chuyện nguyên lý sang một bên đi.\"\n\n\"Ừ. Đáng sợ, nhưng là một bức tranh đẹp.\"\n\nChúng tôi say sưa ngắm nhìn bức tranh đóng khung của Trương Ly Mạt một hồi lâu.\n\nMa thạch sở hữu thứ ánh sáng kỳ diệu khiến người ta có thể ngắm hàng giờ liền không chán. Thật đáng tiếc khi người họa sĩ độc nhất vô nhị có thể vẽ nên những bức tranh ma tinh mang sức hút tương tự đã qua đời."
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "張璃茉の絵は全部で七枚飾られていて、一枚一枚じっくり見ていく。\n\n最後の絵に目を移した時、ヒヨリは呻いた。\n\nその絵のタイトルは「蓝仙」。\n\n描かれているのは他でもない、青の魔女その人だ。\n\nおいおい！　この展覧会で一番面白いぞこれ。",
+      "vi_text": "Ở đây trưng bày tổng cộng bảy bức tranh của Trương Ly Mạt, chúng tôi ngắm kỹ từng bức một.\n\nKhi chuyển ánh mắt sang bức tranh cuối cùng, Hiyori rên lên một tiếng.\n\nTên của bức tranh đó là \"Lam Tiên\".\n\nNhân vật được vẽ trong tranh không ai khác chính là Lam Phù Thủy.\n\nNày này! Đây mới là thứ thú vị nhất ở triển lãm này đấy."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 131,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131
+      ],
+      "jp_text": "どうなんですか、青の魔女さん！　いや藍仙さん！\n\nこの絵を見てなにか一言！\n\n「お前の絵じゃん。有名人～」\n\n「さ、流石に照れる。あまり見るな」\n\n「あー、まああんま良い出来じゃないもんな。けっこう不細工」",
+      "vi_text": "Cảm nghĩ thế nào rồi, Lam Phù Thủy-san! À không, Lam Tiên-san!\n\nNhìn bức tranh này có muốn phát biểu đôi lời không!\n\n\"Tranh vẽ em kìa. Đúng là người nổi tiếng~\"\n\n\"Cũng, cũng hơi ngại đấy. Đừng nhìn nhiều thế.\"\n\n\"À, cơ mà vẽ cũng không được đẹp lắm nhỉ. Trông khá xấu.\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 133,
+      "vi_end_line": 141,
+      "vi_paragraph_start_lines": [
+        133,
+        135,
+        137,
+        139,
+        141
+      ],
+      "jp_text": "「…………」\n\n俺が素直に感想を言うと、ヒヨリは照れ顔を引っ込めて真顔になった。\n\nな、なんだよ。美人に描かれてるとでも言って欲しかったのか？　嘘言ってどうするんだよ。\n\n本当に不細工だろコレは。マトモな審美眼を持っている人間なら口を揃えて同意するはずだ。\n\n「本物の美しさとは比べ物にならん。へたくそだ」",
+      "vi_text": "\"......\"\n\nNghe tôi thẳng thắn nêu cảm nhận, Hiyori thu lại vẻ ngượng ngùng và chuyển sang mặt nghiêm túc.\n\nGì, gì thế. Em ấy muốn tôi khen trong tranh vẽ đẹp à? Nói dối thì được ích gì chứ.\n\nBức này vẽ xấu thật mà. Bất kỳ ai có con mắt thẩm mỹ bình thường chắc chắn đều sẽ đồng tình.\n\n\"Không thể nào sánh được với vẻ đẹp ngoài đời thật. Vẽ dở tệ.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 143,
+      "vi_end_line": 151,
+      "vi_paragraph_start_lines": [
+        143,
+        145,
+        147,
+        149,
+        151
+      ],
+      "jp_text": "「うぁあっ……！」\n\nヒヨリは心臓のあたりを手で押さえて呻き、その場に崩れ落ちた。\n\nまーたヒヨリ殿が挙動不審になっておられるぞ。情緒不安定過ぎる。そんな感受性豊かで文化展覧会に来て体がもつのか？\n\n「お前、お前は本当にそういうところだぞ。全部本心で喋るからお世辞の百倍効く」\n\n「は？　良い事だろ。嘘をつくのはダメだってヒヨリも子供の頃に習っただろ」",
+      "vi_text": "\"Ưaaa...!\"\n\nHiyori đưa tay ôm lấy ngực, rên lên rồi khuỵu xuống tại chỗ.\n\nHiyori-dono lại cư xử kỳ quặc nữa rồi. Cảm xúc thật sự quá thất thường. Nhạy cảm đến mức này mà đi xem triển lãm văn hóa thì cơ thể có chịu được không thế?\n\n\"Anh, anh thật sự có cái tính đó đấy. Lúc nào cũng nói hoàn toàn thật lòng nên còn mạnh hơn lời nịnh hót gấp trăm lần.\"\n\n\"Hả? Chuyện tốt mà. Hồi nhỏ Hiyori cũng được dạy là không được nói dối còn gì.\""
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 153,
+      "vi_end_line": 161,
+      "vi_paragraph_start_lines": [
+        153,
+        155,
+        157,
+        159,
+        161
+      ],
+      "jp_text": "ガキんちょでも知ってる当たり前の事を、当たり前に実践する。これこそが責任ある立派な大人の行いというものだ。\n\nあまり絵の件でアレコレ言うとまた精神異常を起こしそうだったので、ヒヨリの再起動を待って次の展示ブースに行く。\n\n順路に従って進んでいき、期待の魔力炮は最後の展示だった。\n\nやはり武仙集団の最新技術展示で、未来を作る！　みたいな感じのヨイショがズラズラ説明文に書かれていた。\n\n見た目的には大砲。ぶっとい銃身の後部に腕を突っ込んで魔力をチャージすると、黒いビームが出るらしい。金科玉杖のダウングレード兵器って感じに見える。",
+      "vi_text": "Thực hành một cách tự nhiên những điều hiển nhiên mà ngay cả trẻ con cũng biết. Đó mới chính là hành động của một người lớn trưởng thành và có trách nhiệm.\n\nSợ nói thêm về chuyện bức tranh thì em ấy lại lên cơn rối loạn tinh thần nữa, tôi đợi Hiyori khởi động lại rồi mới sang gian trưng bày tiếp theo.\n\nChúng tôi đi tiếp theo lộ trình tham quan, và món Ma Lực Pháo tôi mong chờ nằm ở gian trưng bày cuối cùng.\n\nĐúng như dự đoán, đây là gian trưng bày công nghệ mới nhất của Tập đoàn Vũ Tiên, với cả tràng lời tâng bốc như \"Kiến tạo tương lai!\" viết dài dằng dặc trên bảng thuyết minh.\n\nNhìn bề ngoài thì nó giống một khẩu đại bác. Nghe nói khi thọc cánh tay vào phần đuôi của nòng súng dày cộm rồi nạp ma lực, nó sẽ bắn ra tia sáng màu đen. Trông giống một thứ vũ khí hạ cấp từ Kim Khoa Ngọc Trượng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 163,
+      "vi_end_line": 171,
+      "vi_paragraph_start_lines": [
+        163,
+        165,
+        167,
+        169,
+        171
+      ],
+      "jp_text": "「やっぱり無駄に大型化したか。このサイズになると最適体積超えて魔力効率バカ下がりしてるはず。でも半年で劣化模倣できたのはまあまあか……？」\n\n「技術者0933の協力についても書かれているな。一行だけさらっと」\n\n「待て。技術者？」\n\n聞き捨てならんぞ。\n\nああん？　誤訳か？　俺は魔法杖職人だが？",
+      "vi_text": "\"Quả nhiên lại phóng to một cách thừa thãi rồi. Với kích thước này thì đã vượt quá thể tích tối ưu, hiệu suất ma lực chắc chắn giảm thê thảm. Nhưng chỉ trong nửa năm mà làm ra được bản sao chép hạ cấp thế này thì cũng tạm ổn nhỉ...?\"\n\n\"Ở đây cũng có ghi về sự hợp tác của kỹ sư 0933 nữa này. Chỉ lướt qua đúng một dòng.\"\n\n\"Khoan đã. Kỹ sư?\"\n\nChuyện này không thể bỏ qua được.\n\nHả? Dịch nhầm à? Tôi là thợ rèn trượng phép cơ mà?"
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 173,
+      "vi_end_line": 181,
+      "vi_paragraph_start_lines": [
+        173,
+        175,
+        177,
+        179,
+        181
+      ],
+      "jp_text": "俺が睨むと、ヒヨリは肩をすくめた。\n\n「仕方ない。お前、最近あんまり新しい杖作ってないだろ。こう思われもする」\n\n「そ、そんなはずは」\n\n言われてみればそこはかとなく心あたりがあったが、杖は作ってるぞ。そのはずだ。\n\n不安に駆られ、生き返ってから世に出した杖を指折り数えて確認する。",
+      "vi_text": "Tôi trừng mắt nhìn, Hiyori bèn nhún vai.\n\n\"Đành chịu thôi. Dạo gần đây anh có làm mấy cây trượng mới nào đâu. Bị người ta nghĩ vậy cũng phải.\"\n\n\"Không, không thể nào.\"\n\nNghe em ấy nói vậy tôi cũng hơi chột dạ, nhưng tôi vẫn làm trượng phép mà. Đáng lẽ phải thế chứ.\n\nChợt thấy bất an, tôi bấm từng đầu ngón tay đếm lại những cây trượng đã cho ra mắt từ lúc hồi sinh."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 183,
+      "vi_end_line": 191,
+      "vi_paragraph_start_lines": [
+        183,
+        185,
+        187,
+        189,
+        191
+      ],
+      "jp_text": "キュアノスのバージョンアップは除外するとして……\n\n魔力を身体強化に変換する魔法螺旋杖。\n\nそれとオークションに出した金科玉杖と……\n\n…………。\n\nえっ！？",
+      "vi_text": "Trừ những lần nâng cấp Kyanos ra thì...\n\nCây trượng xoắn ốc ma pháp chuyển hóa ma lực thành cường hóa cơ thể.\n\nRồi Kim Khoa Ngọc Trượng đem đi đấu giá...\n\n......\n\nHả!?"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 193,
+      "vi_end_line": 201,
+      "vi_paragraph_start_lines": [
+        193,
+        195,
+        197,
+        199,
+        201
+      ],
+      "jp_text": "に、二本だけ！？\n\n少ねぇーッ！\n\nキュアノス改造だのイアトロス・グラスだの四次元機能だの、興味の赴くままにアレコレやっていた結果、一年強でたった二本しか新しい杖を作ってない。\n\n由々しき事態だ。いくら高級志向少量生産とはいえ、年産二本は流石に少ない。\n\nそりゃあ技術者として誤認されもしますわ。ちくしょう。杖職人から技術者に鞍替えしたと思われてやがる。",
+      "vi_text": "Chỉ, chỉ có hai cây thôi à!?\n\nÍt quáaa!\n\nNào là cải tạo Kyanos, làm Iatros Glass rồi chức năng bốn chiều, tôi làm đủ thứ theo hứng thú nên kết quả là hơn một năm qua chỉ tạo ra vỏn vẹn hai cây trượng mới.\n\nĐây là vấn đề nghiêm trọng. Dù có theo hướng cao cấp sản xuất số lượng ít, sản lượng hai cây mỗi năm đúng là quá ít.\n\nThảo nào bị hiểu nhầm thành kỹ sư là phải. Chết tiệt. Người ta tưởng tôi bỏ nghề thợ rèn trượng chuyển sang làm kỹ sư rồi chứ gì."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 203,
+      "vi_end_line": 211,
+      "vi_paragraph_start_lines": [
+        203,
+        205,
+        207,
+        209,
+        211
+      ],
+      "jp_text": "「すまんヒヨリ。旅先でアレだけどちょっと仕事したい。俺の魔法杖職人としてのアイデンティティ崩壊の危機だ。杖を作って世に出さないと」\n\n「おい本気か？　別に急がないが、日本に戻ってまた出発して、なんてしてたら一生かかってもルーシ王国に着かないぞ」\n\n「出先でも仕事はできる。工具持ってきてるし」\n\n俺は工作機械を全く使わず、持ち運びできる工具で仕事をする。奥多摩の工房に戻る必要はないのだ。\n\nとはいえ材料確保の問題はある。中国はグレムリン生産が盛んだから、グレムリンには困らない。",
+      "vi_text": "\"Xin lỗi Hiyori. Đang đi du lịch mà nói thế này thì hơi kỳ, nhưng anh muốn làm việc một chút. Danh tính thợ rèn trượng phép của anh đang đứng trước nguy cơ sụp đổ rồi. Anh phải làm một cây trượng cho ra mắt mới được.\"\n\n\"Này, anh nói thật à? Em không vội, nhưng nếu quay về Nhật rồi lại xuất phát từ đầu thì có đi cả đời cũng không tới được Vương quốc Rus đâu.\"\n\n\"Đi xa anh vẫn làm việc được. Anh có mang theo dụng cụ mà.\"\n\nTôi hoàn toàn không dùng máy móc gia công, mà chỉ làm việc bằng bộ dụng cụ có thể mang theo bên mình. Không cần phải quay về xưởng ở Okutama.\n\nTuy vậy, vẫn còn vấn đề tìm nguồn nguyên liệu. Trung Quốc phát triển mạnh về sản xuất Gremlin nên khoản Gremlin không đáng lo."
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 213,
+      "vi_end_line": 221,
+      "vi_paragraph_start_lines": [
+        213,
+        215,
+        217,
+        219,
+        221
+      ],
+      "jp_text": "問題は木材だ。フヨウがいないと上質な木材を作ってもらえない。そこらへんの木材で間に合わせるのは嫌だ。最高品質・最高級品・オーバーテクノロジーの代名詞、0933の名が廃る。\n\n「そうだ。花の魔女一族って世界中にいるだろ？　このへんにもいるんじゃないか？　そいつに協力してもらえれば旅のついでに材料確保ができる！」\n\n「また女を引っかける気か？　ダメだ」\n\n「お前は一体何を言っているんだ」\n\nヒヨリは渋ったが、説得すると中国にいる花の魔女一族の場所を教えてくれた。",
+      "vi_text": "Vấn đề nằm ở gỗ. Không có Fuyou thì không ai tạo ra gỗ tốt cho tôi được. Tôi không muốn dùng tạm loại gỗ tầm thường ngoài kia. Làm vậy sẽ hổ danh 0933, cái tên gắn liền với chất lượng hàng đầu, sản phẩm cao cấp nhất và công nghệ vượt thời đại.\n\n\"Phải rồi. Gia tộc Hoa Phù Thủy có mặt ở khắp nơi trên thế giới đúng không? Quanh đây chắc cũng có một người chứ nhỉ? Nếu nhờ được người đó giúp thì nhân tiện chuyến đi mình có thể kiếm luôn nguyên liệu!\"\n\n\"Anh lại định đi tán tỉnh phụ nữ nữa à? Không được.\"\n\n\"Em rốt cuộc đang nói gì vậy?\"\n\nHiyori có phần miễn cưỡng, nhưng sau khi tôi thuyết phục, em ấy vẫn chỉ cho tôi nơi ở của thành viên gia tộc Hoa Phù Thủy tại Trung Quốc."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 223,
+      "vi_end_line": 231,
+      "vi_paragraph_start_lines": [
+        223,
+        225,
+        227,
+        229,
+        231
+      ],
+      "jp_text": "幸い、旅の経路と中国の花の魔女一族の居場所が被っていたので、ルート変更はない。\n\n中華が誇る大河、長江流域の肥沃な大地に根付いた花の魔女一族の名前はキンレンカ。\n\n花の魔女の娘で、フヨウの妹。\n\nそして大都市武漢を魔物の襲撃から長らく守り続けている守護者でもある。\n\nキンレンカーッ！　俺だ、お前のねーちゃんの友……仲間……割と仲がいいご近所さんだ！　杖作りに協力してくれ！！",
+      "vi_text": "May mắn là nơi ở của người thuộc gia tộc Hoa Phù Thủy ở Trung Quốc nằm trùng với lộ trình chuyến đi, nên chúng tôi không phải đổi tuyến đường.\n\nTrên vùng đất màu mỡ thuộc lưu vực Trường Giang, con sông lớn niềm tự hào của Trung Hoa, thành viên gia tộc Hoa Phù Thủy bám rễ nơi đây mang tên Kinrenka.\n\nCô ấy là con gái của Hoa Phù Thủy, em gái của Fuyou.\n\nVà đồng thời là người bảo hộ từ lâu đã che chở đại đô thị Vũ Hán khỏi các cuộc tập kích của ma vật.\n\nKinrenkaaa! Là tôi đây, bạn... đồng đội... hàng xóm khá thân với chị gái cô đây! Giúp tôi làm trượng phép với!!"
+    }
+  ]
+}

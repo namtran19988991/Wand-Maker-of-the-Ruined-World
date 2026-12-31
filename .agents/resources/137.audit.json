@@ -1,0 +1,160 @@
+{
+  "agent": "novel-editor",
+  "chapter": 137,
+  "aligned_sha256": "642f4142f4f2620c0e21385548fb944e92c802e1f3652c98bc543b4254ece31b",
+  "summary": "Bản dịch chương 137 bám sát nội dung, giữ tốt nhịp hài đời thường của Oori và đạt 0 lỗi cơ học (2 cảnh báo ngữ cảnh về 'lắm' và 'kiệt tác' đều hợp lệ theo nguyên tác). Cần hiệu đính 2 lỗi dịch lệch nghĩa ('Ngay từ đầu' cho 'そもそも' và 'Danh tính' cho 'アイデンティティ'), một số lỗi kết hợp từ/cú pháp tiếng Việt cùng 2 vị trí dấu chấm lửng chưa khớp Mục 6 style-guide.md.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 29,
+      "current_text": "Hẹn hò ở triển lãm văn hóa cũng có thịnh hành gì đâu, thay vì đến chỗ chỉ mình anh thấy vui thì đi nơi nào anh với Hiyori cùng tận hưởng được vẫn tốt hơn nhỉ.",
+      "proposed_text": "Hẹn hò ở triển lãm văn hóa cũng có thịnh hành gì đâu, thay vì đến chỗ chỉ mình anh thấy vui thì đi nơi nào anh với Hiyori cùng thấy vui vẫn tốt hơn nhỉ.",
+      "severity": "medium",
+      "reason": "Động từ ngoại động 'tận hưởng' bị thiếu tân ngữ trực tiếp ('cùng tận hưởng được') do bám cấu trúc '楽しめる'; đổi thành 'cùng thấy vui' để khớp song hành '楽しい / 楽しめる' trong gốc JP và đúng khẩu khí thoại của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 59,
+      "current_text": "\"...... Nghe này. Chuyện khiến Mokutan vui với chuyện khiến em vui là hai chuyện khác nhau. Nhớ lấy đấy.\"",
+      "proposed_text": "\"... Nghe này. Chuyện khiến Mokutan vui với chuyện khiến em vui là hai chuyện khác nhau. Nhớ lấy đấy.\"",
+      "severity": "low",
+      "reason": "Gốc JP chỉ có hai ký tự '……' ('……いいか？'), chưa đến chuỗi từ ba ký tự '…' trở lên nên cần dùng ba chấm '...' thay vì sáu chấm '......' theo quy chuẩn Mục 6 style-guide.md và thống nhất với các vị trí '……' khác trong chương.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ (style-guide.md Mục 6)"
+    },
+    {
+      "id": 3,
+      "line_approx": 67,
+      "current_text": "Dọc theo tuyến tham quan, các hiện vật được sắp xếp theo trình tự thời gian từ cũ đến hiện tại, trong đó có nhiều món được bảo vệ sau lớp kính cường lực và rào sắt.",
+      "proposed_text": "Dọc theo tuyến tham quan, các hiện vật được sắp xếp theo trình tự thời gian từ thời kỳ cũ đến hiện tại, trong đó có nhiều món được bảo vệ sau lớp kính cường lực và rào sắt.",
+      "severity": "medium",
+      "reason": "Lược mất '時代' trong '古い時代から現在へ' khiến cụm 'từ cũ đến hiện tại' bị lệch cặp kết hợp ('cũ' đi với 'mới', không đi trực tiếp với mốc thời gian 'hiện tại'); khôi phục 'từ thời kỳ cũ đến hiện tại' để đúng nghĩa và chuẩn kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 81,
+      "current_text": "Tranh ma tinh là dòng tranh được vẽ bằng cách nghiền các viên Gremlin có màu thành bột để làm màu vẽ.",
+      "proposed_text": "Tranh ma tinh là dòng tranh được vẽ bằng cách nghiền Gremlin có màu thành bột để làm màu vẽ.",
+      "severity": "low",
+      "reason": "Gốc JP chỉ ghi '色付きグレムリン' (Gremlin có màu), không có lượng từ chỉ hình dạng 'các viên'; bỏ 'các viên' để tránh bồi chữ ngoài gốc và thống nhất với cách gọi vật liệu 'Gremlin' ở Block 8 và Block 10.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 5,
+      "line_approx": 91,
+      "current_text": "\"...... Này. Bức này có dùng ma thạch không thế?\"",
+      "proposed_text": "\"... Này. Bức này có dùng ma thạch không thế?\"",
+      "severity": "low",
+      "reason": "Gốc JP chỉ có hai ký tự '……' ('……なあ。'), cần đổi từ sáu chấm '......' về ba chấm '...' theo đúng quy chuẩn Mục 6 style-guide.md.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ (style-guide.md Mục 6)"
+    },
+    {
+      "id": 6,
+      "line_approx": 95,
+      "current_text": "Lớp ánh bóng kỳ lạ hay nói đúng hơn là hào quang tỏa ra từ bức tranh, cái bầu không khí mê hoặc ấy rất giống với thứ tôi cảm nhận được từ ma thạch.",
+      "proposed_text": "Độ bóng kỳ lạ hay gọi là hào quang từ bức tranh, cái khí chất mê hoặc ấy rất giống với thứ tôi cảm nhận được từ ma thạch.",
+      "severity": "medium",
+      "reason": "Cụm 'Lớp ánh bóng' ghép gượng cho '光沢', còn 'bầu không khí mê hoặc' lệch trường nghĩa của '雰囲気' khi miêu tả bức tranh (trong khi đoạn 5 cùng block dịch là 'khí chất'); sửa thành 'Độ bóng kỳ lạ hay gọi là hào quang từ bức tranh, cái khí chất mê hoặc ấy...' để chuẩn kết hợp từ và giữ sắc thái tìm từ của '〜というか〜というか'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 7,
+      "line_approx": 99,
+      "current_text": "Ngay từ đầu Ly Mạt đã vẽ hơn 1000 bức tranh kiểu này rồi.",
+      "proposed_text": "Trước hết, Ly Mạt đã vẽ hơn 1000 bức tranh kiểu này rồi.",
+      "severity": "high",
+      "reason": "Dịch nhầm nghĩa lập luận của 'そもそも' (nêu tiền đề phản bác giả thuyết dùng ma thạch) thành mốc thời gian 'Ngay từ đầu', gây mâu thuẫn trực tiếp với thông tin ở Block 9 rằng tranh thời kỳ đầu của Trương Ly Mạt khá bình thường và chỉ nở rộ từ năm 2028 trở đi.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 101,
+      "current_text": "\"Ồ...? Vậy rốt cuộc làm cách nào để vẽ ra bức tranh mang cái... khí chất này?\"",
+      "proposed_text": "\"Ồ...? Vậy làm cách nào để vẽ ra bức tranh mang cái... khí chất này?\"",
+      "severity": "low",
+      "reason": "Chữ 'rốt cuộc' là từ bồi không có trong gốc 'じゃあどうやって', làm câu hỏi thuần tò mò ('ほー……？') mang sắc thái gặng hỏi, sốt ruột không cần thiết; lược bỏ để gọn và đúng ngữ khí.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 135,
+      "current_text": "Nghe tôi thẳng thắn nêu cảm nhận, Hiyori thu lại vẻ ngượng ngùng và chuyển sang mặt nghiêm túc.",
+      "proposed_text": "Nghe tôi thẳng thắn nêu cảm nhận, Hiyori thu lại vẻ ngượng ngùng rồi nghiêm mặt lại.",
+      "severity": "medium",
+      "reason": "Cụm 'chuyển sang mặt nghiêm túc' thiếu danh từ chỉ sắc thái ('vẻ mặt') và kết hợp gượng với 'chuyển sang'; đổi sang động từ hành động trực diện 'rồi nghiêm mặt lại' khớp gọn với '真顔になった' và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 149,
+      "current_text": "\"Anh, anh thật sự có cái tính đó đấy. Lúc nào cũng nói hoàn toàn thật lòng nên còn mạnh hơn lời nịnh hót gấp trăm lần.\"",
+      "proposed_text": "\"Anh, anh thật sự cứ hay thế đấy. Câu nào anh cũng nói thật lòng nên nghe còn thấm hơn lời nịnh hót gấp trăm lần.\"",
+      "severity": "medium",
+      "reason": "Cụm 'có cái tính đó đấy' dịch sát 'そういうところだぞ' khá gượng khi chưa nhắc tính cách nào trước đó, còn 'nên còn mạnh hơn lời nịnh hót gấp trăm lần' bị treo chủ thể và dịch mờ động từ '効く' (có tác động mạnh, đánh trúng tâm lý); tái cấu trúc câu thoại tự nhiên và sát nghĩa hơn với 'cứ hay thế đấy' và 'nghe còn thấm hơn lời nịnh hót gấp trăm lần'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 175,
+      "current_text": "Dạo gần đây anh có làm mấy cây trượng mới nào đâu.",
+      "proposed_text": "Dạo gần đây anh có làm mấy cây trượng mới đâu.",
+      "severity": "medium",
+      "reason": "Lỗi cú pháp tiếng Việt do trộn hai khung phủ định khẩu ngữ 'có làm mấy cây... đâu' và 'có làm cây... nào đâu' thành 'mấy cây trượng mới nào đâu'; bỏ 'nào' để đúng ngữ pháp và khớp sắc thái 'あんまり〜作ってない' của gốc JP.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp nền tiếng Việt)"
+    },
+    {
+      "id": 12,
+      "line_approx": 185,
+      "current_text": "Cây trượng xoắn ốc ma pháp chuyển hóa ma lực thành cường hóa cơ thể.",
+      "proposed_text": "Cây trượng xoắn ốc ma pháp chuyển đổi ma lực để cường hóa cơ thể.",
+      "severity": "medium",
+      "reason": "Kết hợp 'chuyển hóa [danh từ] thành [cụm động từ: cường hóa cơ thể]' gượng kiểu dịch bám danh từ ghép Hán-Nhật '身体強化に変換する' và lặp chữ 'hóa'; đổi thành 'chuyển đổi ma lực để cường hóa cơ thể' để tự nhiên và chuẩn kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 201,
+      "current_text": "Thảo nào bị hiểu nhầm thành kỹ sư là phải.",
+      "proposed_text": "Thế thì bị hiểu nhầm thành kỹ sư cũng phải.",
+      "severity": "medium",
+      "reason": "Trộn thừa hai khung câu đồng nghĩa 'Thảo nào...' và '...là phải'; chuyển về khung đơn 'Thế thì bị hiểu nhầm thành kỹ sư cũng phải.' để sạch cú pháp và sát sắc thái thừa nhận của 'そりゃあ〜もしますわ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp nền tiếng Việt)"
+    },
+    {
+      "id": 14,
+      "line_approx": 203,
+      "current_text": "Danh tính thợ rèn trượng phép của anh đang đứng trước nguy cơ sụp đổ rồi.",
+      "proposed_text": "Bản sắc thợ rèn trượng phép của anh đang đứng trước nguy cơ sụp đổ rồi.",
+      "severity": "high",
+      "reason": "Dịch nhầm từ vay mượn 'アイデンティティ' (identity = bản sắc, căn tính nghề nghiệp) sang 'Danh tính' (tên tuổi, lai lịch), vừa sai nghĩa vừa không kết hợp được với 'sụp đổ'; sửa thành 'Bản sắc' để đúng nghĩa gốc và chuẩn kết hợp từ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 225,
+      "current_text": "Trên vùng đất màu mỡ thuộc lưu vực Trường Giang, con sông lớn niềm tự hào của Trung Hoa, thành viên gia tộc Hoa Phù Thủy bám rễ nơi đây mang tên Kinrenka.",
+      "proposed_text": "Kinrenka là tên của thành viên gia tộc Hoa Phù Thủy bám rễ trên vùng đất màu mỡ thuộc lưu vực Trường Giang, con sông lớn là niềm tự hào của Trung Hoa.",
+      "severity": "medium",
+      "reason": "Cụm đồng vị 'con sông lớn niềm tự hào của Trung Hoa' thiếu từ nối 'là' gây khựng, đồng thời cách đưa cụm địa điểm lên đầu ('Trên vùng đất...') buộc phải chêm thêm 'nơi đây' làm nặng đầu và lặp định vị; đảo cấu trúc định nghĩa theo Mục 1.2 để đưa tên 'Kinrenka' lên trước và trải cụm định ngữ dài gọn mạch ở vế sau.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ]
+}

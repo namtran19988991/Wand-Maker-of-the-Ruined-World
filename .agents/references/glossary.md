@@ -170,6 +170,7 @@
 | 魔法学 | **Ma pháp học** | Học thuật | Ngành nghiên cứu lý thuyết và cơ chế vận hành của ma pháp (bổ sung tiền lệ từ Ch 95, 111, 113, 136). |
 | 大魔法 | **Đại ma pháp** | Hệ thống | Nhóm ma pháp quy mô lớn, tiêu hao nhiều ma lực và dễ tạo địa hình ma pháp nếu bạo phát (bổ sung tiền lệ từ Ch 106, 113, 119, 136). |
 | 焔魔法 | **Hỏa diễm ma pháp** | Hệ thống | Đại ma pháp hệ lửa thuộc dòng Kế Hỏa Phù Thủy (bổ sung tiền lệ từ Ch 88, 111, 136). |
+| 甲１類 / 甲1類 | **hạng Giáp 1** | Phân hạng ma vật | Phân hạng ma vật cấp AA có sức mạnh vượt quy chuẩn (như Thao Thiết, Đại Quái Thú, Daidarabotchi, Ma Vương). |
 
 ---
 
@@ -301,6 +302,7 @@
 | アーティファクト | **tạo tác** | Khí cụ đặc biệt | Di vật/khí cụ siêu công nghệ hoặc ma pháp đặc thù có nguồn gốc bí ẩn (như Quodenents của Vương quốc Rus). |
 | マギアグラス | **Magia Glass** | Đạo cụ ma pháp | Khối lăng trụ lục giác làm từ kim loại trung gian của sắt xử lý Gremlin, thủy tinh và Gremlin nung chảy rồi làm nguội chậm; đổi sang màu ma lực đặc trưng khi chạm vào, dùng trong phép bói ma thạch ở Hàn Quốc (Ch 133). |
 | イアトロス・グラス (医者の結晶) | **Iatros Glass** | Khí cụ chẩn đoán ma lực | Phiên bản Magia Glass độ chế của Oori Kenshi kết hợp màu ma lực đặc trưng và bài toán Apollonius ba chiều để chẩn đoán một số bệnh lý ma lực; chọn làm quà tạ lỗi cho Tập đoàn Vũ Tiên (Ch 134) |
+| 魔力炮 (モーリーパオ) | **Pháo Ma Lực** | Vũ khí ma pháp | Vũ khí dạng đại bác mới phát triển của Tập đoàn Vũ Tiên sau khi phân tích Kim Khoa Ngọc Trượng, nạp ma lực ở đuôi nòng để bắn tia sáng đen. |
 
 ---
 
@@ -471,6 +473,7 @@
 | アラクネグループ (Arachne Group) | **Tập đoàn Arachne** | Tập đoàn kinh tế | Tập đoàn do Tri Chu Phù Thủy làm CEO, trụ sở tại thành phố Wakaba, lấy thương hiệu thời trang tơ nhện làm nòng cốt; sở hữu xưởng làm sáo phép của Kanzaki và thường mua lại các doanh nghiệp gặp khó khăn. |
 | キノコパンデミック | **Đại dịch nấm** | Thảm họa / Biến cố | Đại dịch truyền nhiễm quy mô lớn do nấm gây ra khiến đô thị phải phong tỏa (ghi bù tiền lệ Ch 88, 96, 109, 128). |
 | LG杖商 | **LG Thương Trượng** | Doanh nghiệp | Hãng sản xuất trượng phép cao cấp của Chân Hàn Dân Quốc, có sản phẩm bị Hatobato sao chép hàng loạt (Ch 132). |
+| 花の魔女一族 | **Gia tộc Hoa Phù Thủy** | Gia tộc / Thế lực | Gia tộc các phù thủy có nguồn gốc từ Hoa Phù Thủy phân bố trên khắp thế giới (như Fuyou tại Nhật Bản, Kinrenka tại lưu vực Trường Giang, Trung Quốc). |
 
 ---
 
@@ -657,6 +660,7 @@
 | エライゾ | **Giỏi Lắm** | Biệt danh | Biệt danh/họ tự xưng gắn liền với Sekitan (Sekitan Giỏi Lắm). |
 | スゴイゾ | **Tuyệt Lắm** | Biệt danh / Văn hóa | Biệt danh/họ tự xưng gắn liền với Tsubaki trong bộ ba chị em kỳ giông lửa (Oori Tsubaki Tuyệt Lắm), cùng bộ với Đáng Yêu Quá và Giỏi Lắm (Ch 93, 133). |
 | 漫画 | **Manga** | Văn hóa Nhật Bản | Ưu tiên giữ nguyên từ phổ thông manga (tạp chí manga, bộ manga, vẽ manga...) thay vì dịch thành truyện tranh khi nói về truyện tranh Nhật Bản (vẫn có thể dùng truyện tranh khi chỉ truyện của các nước khác). |
+| 魔晶画 | **tranh tinh thể** | Nghệ thuật / Hội họa | Dòng tranh vẽ bằng bột nghiền từ Gremlin có màu làm màu vẽ; tiêu biểu là các tác phẩm của Trương Ly Mạt. |
 
 ---
 

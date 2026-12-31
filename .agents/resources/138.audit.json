@@ -1,0 +1,240 @@
+{
+  "agent": "novel-editor",
+  "chapter": 138,
+  "aligned_sha256": "066deed4660a8dca4be63db85640205cd37feea5e351e4cc2d4e2bea3caa746e",
+  "summary": "Bản dịch chương 138 nhìn chung nắm đúng mạch truyện, giữ tốt giọng văn hài tỉnh bơ của Oori, sạch lỗi cơ học và không lệch số đoạn (20/20 block khớp nguyên vẹn; cảnh báo 'lớn cỡ' là dương tính giả và 'lâng lâng' khớp ngoại lệ cảm giác vật lý). Tuy vậy, chương còn 3 lỗi sai nghĩa/ngữ cảnh nặng ('đừng nói thừa', 'ngồi yên', đảo quan hệ bổ nghĩa 'mắt sử ma') cùng một số lỗi kết hợp từ, cặp liên từ/mốc thời gian và diễn đạt bám sát cấu trúc Nhật cần chỉnh lại cho tự nhiên, chuẩn xác.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 23,
+      "current_text": "Người sống tại Vũ Hán được Kinrenka bảo vệ suốt khi còn sống, đổi lại sau khi chết, tất cả không ngoại lệ đều dâng thi thể cho cô ấy.",
+      "proposed_text": "Người sống tại Vũ Hán được Kinrenka bảo vệ suốt thời gian còn sống, đổi lại sau khi chết, tất cả không ngoại lệ đều dâng thi thể cho cô ấy.",
+      "severity": "low",
+      "reason": "Cụm 'suốt khi còn sống' kết hợp gượng trong tiếng Việt vì 'suốt' đi với danh từ chỉ khoảng thời gian; đổi thành 'suốt thời gian còn sống' để khớp tự nhiên với '生きている間ずっと'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 25,
+      "current_text": "Tuy nhiên, hoa táng ở Trung Quốc cũng nương theo văn hóa bản địa: họ thổi tung tưng bừng những cánh hoa rực rỡ sắc màu cho người đã khuất, hay làm nổ hàng loạt quả cây phát ra tiếng động để tiễn đưa thật náo nhiệt.",
+      "proposed_text": "Tuy nhiên, hoa táng ở Trung Quốc cũng nương theo văn hóa bản địa: thổi tung thật hoành tráng những cánh hoa rực rỡ sắc màu cho người đã khuất, hay làm nổ hàng loạt quả cây phát ra tiếng động để tiễn đưa thật náo nhiệt.",
+      "severity": "medium",
+      "reason": "Lược chủ ngữ 'họ' không có trong gốc (dễ hiểu nhầm sang 'Người sống tại Vũ Hán' ở đoạn trước) và sửa lỗi kết hợp từ 'thổi tung tưng bừng' (vừa gượng nghĩa vừa lặp âm) thành 'thổi tung thật hoành tráng' khớp sắc thái '盛大に吹き散らしたり'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 29,
+      "current_text": "Ngay cả Fuyou tuy thèm dưỡng chất từ xác tôi, nhưng con bé cũng không vì thế mà đối địch với Nhện-san hay Hiyori.",
+      "proposed_text": "Ngay cả Fuyou cũng thèm dưỡng chất từ xác tôi, nhưng con bé không vì thế mà đối địch với Nhện-san hay Hiyori.",
+      "severity": "medium",
+      "reason": "Cấu trúc 'Ngay cả Fuyou tuy..., nhưng con bé cũng không...' bị lệch cặp tương quan ('Ngay cả...' đòi hỏi 'cũng' đi ngay ở vế đầu); sửa thành 'Ngay cả Fuyou cũng..., nhưng con bé không...' để câu gọn và chuẩn cú pháp khớp 'フヨウだって...けど'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 4,
+      "line_approx": 39,
+      "current_text": "Giữa những tòa nhà cao tầng xây bằng gạch mọc san sát cùng dòng sông tấp nập thuyền bè qua lại, khắp nơi đều được trồng những bụi cây thấp nở hoa màu cam tuyệt đẹp, nhìn rất dịu mắt.",
+      "proposed_text": "Trong khi những tòa nhà cao tầng xây bằng gạch mọc san sát và thuyền bè tấp nập qua lại trên sông, khắp nơi lại được trồng những bụi cây thấp nở hoa màu cam tuyệt đẹp, nhìn rất dịu mắt.",
+      "severity": "medium",
+      "reason": "Cách mở đầu 'Giữa những tòa nhà... cùng dòng sông... khắp nơi đều được trồng' gây gượng về quan hệ không gian và làm mờ ý đối lập song song của '一方で'; chuyển sang cấu trúc 'Trong khi..., khắp nơi lại được trồng...' để khớp đúng quan hệ hai vế gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 43,
+      "current_text": "Vũ Hán là một thành phố hiếm có kết hợp hài hòa giữa dân số khổng lồ với thiên nhiên dễ sống.",
+      "proposed_text": "Vũ Hán là một thành phố hiếm có kết hợp hài hòa giữa dân số khổng lồ với không gian thiên nhiên dễ sống.",
+      "severity": "low",
+      "reason": "Cụm 'thiên nhiên dễ sống' dịch sát mặt chữ '住み心地の良い自然', kết hợp danh–tính từ hơi gượng trong tiếng Việt; thêm danh từ khung 'không gian thiên nhiên dễ sống' cho tự nhiên mà vẫn giữ nguyên nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 57,
+      "current_text": "Điểm đặc trưng của loại rượu này là cơn say lâng lâng bay bổng, như thể đảo ngược cảm giác bồng bềnh khó chịu lúc cạn kiệt ma lực theo hướng tích cực, cộng thêm hương gỗ dịu nhẹ cũng rất tuyệt.",
+      "proposed_text": "Điểm đặc trưng của loại rượu này là cơn say lâng lâng, như thể đảo ngược cảm giác bồng bềnh khó chịu lúc cạn kiệt ma lực theo hướng tích cực, cộng thêm hương gỗ dịu nhẹ cũng rất tuyệt.",
+      "severity": "low",
+      "reason": "Gốc chỉ có một từ 'フワフワした' mô tả cảm giác say nhẹ bay bổng về mặt thể chất; giữ 'lâng lâng' là đã đủ nghĩa (đúng ngoại lệ cho cảm giác êm dịu cơ thể) và bỏ 'bay bổng' thừa ý, đồng thời tránh trùng lặp sắc thái với 'bồng bềnh' ngay sau đó.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 59,
+      "current_text": "Chỉ có điều nồng độ cồn khá cao, hơn nữa các đầu ngón tay sẽ lóng ngóng thiếu chuẩn xác cho tới khi hết say, nên tôi quyết định chỉ uống trước lúc đi ngủ.",
+      "proposed_text": "Chỉ có điều nồng độ cồn khá cao, hơn nữa cử động bàn tay sẽ trở nên vụng về cho tới khi hết say, nên tôi quyết định chỉ uống trước lúc đi ngủ.",
+      "severity": "medium",
+      "reason": "'Các đầu ngón tay sẽ lóng ngóng thiếu chuẩn xác' bỏ sót danh từ '動き' (cử động), ghép chủ–vị gượng ('đầu ngón tay' + 'lóng ngóng') và bồi đôi 'おぼつかない'; chuyển thành 'cử động bàn tay sẽ trở nên vụng về' cho sát nghĩa '手先の動きがおぼつかなくなってしまう' và tự nhiên hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 8,
+      "line_approx": 63,
+      "current_text": "Sản lượng lẫn lượng lưu thông đáng lẽ đều nhiều, nhưng nhu cầu cũng cao nên hiếm khi xuất được ra nước ngoài.",
+      "proposed_text": "Sản lượng lẫn lượng lưu thông chắc đều nhiều, nhưng nhu cầu cũng cao nên hiếm khi xuất được ra nước ngoài.",
+      "severity": "medium",
+      "reason": "Dịch '多いはずなんだが' thành 'đáng lẽ đều nhiều' tạo hàm ý trái thực tế (như thể sản lượng thực ra không nhiều), gây lệch logic với vế sau 'nhưng nhu cầu cũng cao'; đổi sang 'chắc đều nhiều' để giữ đúng sắc thái phán đoán chắc chắn của 'はず'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 67,
+      "current_text": "Tuy em từng nói là thích. Nhưng ăn quá đà thì, ờm, vóc dáng...",
+      "proposed_text": "Đúng là em từng nói mình thích. Nhưng ăn quá nhiều thì, ờm, vóc dáng...",
+      "severity": "medium",
+      "reason": "Ngắt dấu chấm sau 'Tuy em từng nói là thích.' khiến vế phụ mở đầu bằng 'Tuy' bị cụt lơ lửng; chuyển thành 'Đúng là em từng nói mình thích.' để giữ nguyên nhịp ngập ngừng của '好きとは言ったが。', đồng thời thay 'quá đà' bằng 'quá nhiều' sát khẩu khí '食べすぎる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 10,
+      "line_approx": 87,
+      "current_text": "Mùi đất nồng đậm cùng hương thơm sảng khoái như đang tắm rừng vương nhẹ nơi đầu mũi, khiến tôi nhận ra rõ ràng chúng tôi đang đến gần chỗ Kinrenka.",
+      "proposed_text": "Mùi đất nồng đậm cùng hương thơm thanh mát như đang tắm rừng vương nhẹ nơi đầu mũi, khiến tôi biết rõ chúng tôi đang đến gần chỗ Kinrenka.",
+      "severity": "low",
+      "reason": "'Hương thơm sảng khoái' lệch kết hợp từ ('sảng khoái' tả cảm giác của người, không tả mùi hương; nên dùng 'thanh mát' khớp '爽やかな芳香' và đồng bộ với đoạn 39), còn 'nhận ra rõ ràng' hơi nặng vết dịch sát 'はっきり分かった' nên rút gọn thành 'biết rõ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 89,
+      "current_text": "Kinrenka, con gái của Hoa Phù Thủy kiêm em gái của Fuyou, ở ngay trung tâm trụ sở.",
+      "proposed_text": "Kinrenka, con gái của Hoa Phù Thủy và cũng là em gái của Fuyou, ở ngay trung tâm trụ sở.",
+      "severity": "medium",
+      "reason": "Từ 'kiêm' chỉ dùng cho chức vụ hoặc vai trò công việc, không dùng để nối hai mối quan hệ huyết thống ('con gái... kiêm em gái...'); đổi thành 'và cũng là' khớp chính xác sắc thái '〜であり、〜でもある'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 93,
+      "current_text": "Từng cánh hoa đều đong đầy sức sống, mang sắc cam tươi tắn đầy năng lượng khiến người nhìn liên tưởng đến ánh nắng giữa hè.",
+      "proposed_text": "Từng cánh hoa đều tràn đầy sức sống, mang sắc cam tươi tắn đầy năng lượng khiến người nhìn liên tưởng đến ánh nắng giữa hè.",
+      "severity": "low",
+      "reason": "Thay cụm hơi sến 'đong đầy sức sống' bằng kết hợp chuẩn mực 'tràn đầy sức sống', khớp trực diện nghĩa '満ち溢れ' (tràn ngập, đầy ắp).",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 95,
+      "current_text": "Và ở giữa đóa hoa ấy là một con người mọc lên.",
+      "proposed_text": "Và ở giữa đóa hoa ấy có một con người mọc lên.",
+      "severity": "medium",
+      "reason": "Khung câu 'ở giữa đóa hoa ấy là một con người mọc lên' gượng cú pháp vì 'là' nối với cả mệnh đề chủ–vị 'một con người mọc lên'; đổi sang động từ tồn tại 'có' để khớp '中心に人が生えている' và đọc tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1 (Cú pháp, trật tự thông tin và nhịp câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 107,
+      "current_text": "Người đi cùng bảo vệ chu đáo thế này thật nhẹ nhõm.",
+      "proposed_text": "Có người đi theo bảo vệ chu đáo thế này thật yên tâm.",
+      "severity": "medium",
+      "reason": "Kết câu '...thế này thật nhẹ nhõm' bị lệch chủ–vị ('nhẹ nhõm' tả trạng thái người nói, không dùng trực tiếp làm vị ngữ cho cả sự việc), đồng thời 'Người đi cùng' hơi nhạt vai trò '護衛'; sửa thành 'Có người đi theo bảo vệ chu đáo thế này thật yên tâm.' để vừa rõ vai trò bảo vệ vừa sát sắc thái '助かる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 115,
+      "current_text": "Oori cũng đừng nói thừa nữa, để em nói, giờ thì im lặng đi!",
+      "proposed_text": "Oori cũng đừng nói lung tung nữa, để em nói, giờ thì im lặng đi!",
+      "severity": "high",
+      "reason": "Dịch đen '余計な事を言うな' thành 'đừng nói thừa' bị sai nghĩa trong tiếng Việt ('nói thừa' nghĩa là nói điều hiển nhiên không cần nói, trong khi ngữ cảnh gốc là đừng nói năng thiếu suy nghĩ/lỡ lời làm đối phương nổi giận); sửa thành 'đừng nói lung tung nữa'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 119,
+      "current_text": "Trong lúc tôi cúi nhìn xuống chân rồi lấy gót giày khoét đất, Hiyori với vai trò phụ trách đàm phán đã xoa dịu Kinrenka đang nổi nóng và giải thích bản hướng dẫn sử dụng của tôi.",
+      "proposed_text": "Trong lúc tôi cúi nhìn xuống chân rồi lấy gót giày khoét đất, Hiyori với vai trò phụ trách đàm phán đã xoa dịu Kinrenka đang nổi nóng và hướng dẫn cách sử dụng tôi.",
+      "severity": "medium",
+      "reason": "'Giải thích bản hướng dẫn sử dụng của tôi' dính vỏ danh từ nặng và lặp nghĩa giữa 'giải thích' với 'hướng dẫn', khiến câu ví von '取り扱い説明をしてくれた' bị cứng như đọc một cuốn sách thật; rút gọn trực diện thành 'hướng dẫn cách sử dụng tôi'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 17,
+      "line_approx": 123,
+      "current_text": "Giá mà có ai ban hành nghĩa vụ bắt buộc đeo mặt nạ cho toàn bộ những ai có dáng vẻ giống người trên đời này. Tôi thấy đó là nghĩa vụ không ai bị thiệt cả, thế nào?",
+      "proposed_text": "Giá mà có ai đặt ra nghĩa vụ đeo mặt nạ cho tất cả những kẻ có dáng vẻ giống người trên đời này. Tôi thấy đó là nghĩa vụ không ai bị thiệt cả, ý kiến này thế nào?",
+      "severity": "medium",
+      "reason": "Sửa lỗi kết hợp từ và thừa chữ 'ban hành nghĩa vụ bắt buộc' ('義務を課す' là đặt ra nghĩa vụ, bỏ 'bắt buộc' trùng nghĩa), bỏ lặp từ 'ai... những ai' ('人っぽいヤツ全員') và bù khung tối thiểu cho đuôi câu cụt ', thế nào?' thành ', ý kiến này thế nào?' khớp sắc thái '如何か'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.3 (Câu ngắn cụt có chủ ý và bù khung quy chiếu tối thiểu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 127,
+      "current_text": "Thế nào? Đổi lại việc cung cấp gỗ, Lam Phù Thủy sẽ làm gì cho tôi đây?",
+      "proposed_text": "Thế rồi sao? Đổi lại việc cung cấp gỗ, Lam Phù Thủy sẽ làm gì cho tôi đây?",
+      "severity": "medium",
+      "reason": "'Thế nào?' mang nghĩa hỏi ý kiến/đánh giá (giống 'どう？'), lệch ngữ cảnh so với lời gợi mở sang điều kiện tiếp theo của 'それで？'; đổi thành 'Thế rồi sao?' cho đúng mạch thương lượng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 19,
+      "line_approx": 133,
+      "current_text": "Bị bảo phải im lặng nên tôi đành ngồi yên nghe hai người họ nói chuyện.",
+      "proposed_text": "Bị bảo phải im lặng nên tôi đành lặng lẽ nghe hai người họ nói chuyện.",
+      "severity": "high",
+      "reason": "Sai chi tiết bối cảnh: bản gốc chỉ viết '黙って二人の話を聞く' (im lặng nghe), không có chi tiết ngồi xuống, trong khi Oori đang đứng trong sân đất (vừa lấy gót giày khoét đất ở đoạn 119 và tới đoạn 183 mới ngồi); sửa 'ngồi yên' thành 'lặng lẽ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 159,
+      "current_text": "À khoan, khéo chưa kịp ăn uống gì thì mọi chuyện đã kết thúc rồi cũng nên?",
+      "proposed_text": "À khoan, hay là chưa kịp ăn uống gì thì mọi chuyện đã kết thúc rồi?",
+      "severity": "low",
+      "reason": "Cụm 'khéo... cũng nên' vừa xếp chồng hai lớp phỏng đoán ngoài chữ gốc ('いや飲み食いする前に全部終わるか？'), vừa xung đột dấu câu vì 'cũng nên' là câu trần thuật phỏng đoán chứ không khớp dấu hỏi '?'; chuyển thành khung tự vấn trực diện 'hay là... rồi?'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 21,
+      "line_approx": 167,
+      "current_text": "Trong lúc Kinrenka thả mắt sử ma bay đi gọi phía đối thủ, chúng tôi tiến ra quảng trường phía sau trụ sở.",
+      "proposed_text": "Trong lúc Kinrenka thả sử ma hình con mắt bay đi gọi phía đối thủ, chúng tôi tiến ra quảng trường phía sau trụ sở.",
+      "severity": "high",
+      "reason": "Đảo ngược quan hệ bổ nghĩa cụm danh từ: 'mắt sử ma' trong tiếng Việt nghĩa là con mắt của sử ma, làm sai lệch bản chất thực thể '目玉の使い魔' (con sử ma có hình dạng con mắt/nhãn cầu); sửa thành 'sử ma hình con mắt'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 22,
+      "line_approx": 183,
+      "current_text": "Trong lúc tôi thảnh thơi ngồi bó gối chờ ở một góc rìa, không lâu sau, đối thủ của trận quyết đấu đã xuất hiện từ cửa sau trụ sở hành chính.",
+      "proposed_text": "Tôi đang thảnh thơi ngồi bó gối chờ ở một góc rìa thì không lâu sau, đối thủ của trận quyết đấu xuất hiện từ cửa sau trụ sở hành chính.",
+      "severity": "medium",
+      "reason": "Lỗi xung đột cặp mốc thời điểm 'Trong lúc..., không lâu sau...' (vừa chỉ đồng thời vừa chỉ kế tiếp); viết lại bằng cấu trúc 'Tôi đang ... thì không lâu sau...' khớp đúng mạch trình tự '〜して待っていると、ほどなくして...'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 23,
+      "line_approx": 195,
+      "current_text": "Đúng là nhân vật \"Tuyệt Lắm\" thực sự xuất hiện rồi!",
+      "proposed_text": "Một kẻ thực sự \"Tuyệt Lắm\" xuất hiện rồi!",
+      "severity": "medium",
+      "reason": "Vừa lặp nhấn mạnh 'Đúng là... thực sự', vừa đặt 'thực sự' ngay trước 'xuất hiện' khiến người đọc hiểu là 'thực sự xuất hiện' thay vì bổ nghĩa cho 'Tuyệt Lắm' như cấu trúc chơi chữ gốc '[本当にスゴイ] 奴出て来ちゃった！'; đổi trật tự thành 'Một kẻ thực sự \"Tuyệt Lắm\" xuất hiện rồi!' để giữ trọn ý chơi chữ và nhịp hốt hoảng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ]
+}

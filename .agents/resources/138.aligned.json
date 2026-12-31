@@ -1,0 +1,304 @@
+{
+  "chapter": "138",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    },
+    {
+      "title": "🔤 QUY CHUẨN DẤU NHẤN BOUTEN GHÉP LIỀN (Mục 8.5 style-guide.md)",
+      "rules": [
+        "Dấu chấm nhấn mạnh bouten ghép liền (`、、`, `、、、、` như `これ、、`, `それ、、`, `譲られた、、、、品`): bỏ toàn bộ dấu `、` tiếng Nhật và diễn đạt sắc thái nhấn mạnh tự nhiên trong tiếng Việt."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "138　キンレンカの取引",
+      "vi_text": "# Chương 138: Giao dịch của Kinrenka"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "前時代と比べ、世界の国は変わった。\n\n例えばアメリカはアラスカを喪失し、アラスカには小国が点在する状態になっている。\n\n日本は南鳥島や沖ノ鳥島、小笠原諸島など太平洋の島々を放棄した。\n\n大韓民国は北朝鮮を併合し真韓民国に改名した。国境線も北に広がっている。\n\n中国は国名こそ変わっていないが国境線が変わった。山がちな北西部の国境線がグッと後退し、勢力圏が狭くなり平野部に集中している。",
+      "vi_text": "So với thời đại trước, các quốc gia trên thế giới đã thay đổi.\n\nChẳng hạn, nước Mỹ đã mất Alaska, và trên vùng đất ấy hiện có nhiều tiểu quốc nằm rải rác.\n\nNhật Bản đã từ bỏ các hòn đảo trên Thái Bình Dương như đảo Minamitorishima, đảo Okinotorishima hay quần đảo Ogasawara.\n\nĐại Hàn Dân Quốc đã sáp nhập Bắc Triều Tiên và đổi tên thành Chân Hàn Dân Quốc. Đường biên giới cũng mở rộng về phía bắc.\n\nTrung Quốc tuy không đổi quốc hiệu nhưng đường biên giới đã thay đổi. Tuyến biên giới ở vùng tây bắc nhiều đồi núi lùi sâu vào trong, khiến phạm vi ảnh hưởng thu hẹp và tập trung vào vùng đồng bằng."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "花の魔女の娘の一人、キンレンカはそんな現代中国領土の真ん中にある武漢市に根付いている。\n\n中国の東は平和だったが、西は未だに魔物への対策が不十分で、治安が悪い。\n\n東西の間にある武漢の守護者キンレンカは、西から流れて来る雑多な魔物に対する防波堤の役割も担っている。かれこれ60年以上武漢を護っている古株、、だ。\n\n生まれた時からキンレンカに護られ、大人になり、年老い。そのように生きてきた市民も多い。\n\n花の魔女族の全員がそうであるように、キンレンカもまた花葬制度を敷いている。",
+      "vi_text": "Kinrenka, một trong những người con gái của Hoa Phù Thủy, bám rễ tại thành phố Vũ Hán nằm ở trung tâm lãnh thổ Trung Quốc hiện đại ấy.\n\nPhía đông Trung Quốc tuy yên bình, nhưng phía tây vẫn chưa có biện pháp đối phó đầy đủ với ma vật nên trị an kém.\n\nLà người bảo hộ của Vũ Hán nằm giữa hai miền đông tây, Kinrenka còn gánh vác vai trò như đê chắn sóng ngăn chặn đủ loại ma vật tràn sang từ phía tây. Tính ra cô ấy đã là bậc kỳ cựu bảo vệ Vũ Hán suốt hơn 60 năm nay.\n\nTừ khi sinh ra đã được Kinrenka bảo vệ, trưởng thành rồi già đi, có không ít người dân đã sống cả cuộc đời như vậy.\n\nGiống như toàn bộ tộc Hoa Phù Thủy, Kinrenka cũng áp dụng chế độ hoa táng."
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "武漢に生きる者は、生きている間ずっとキンレンカに護られる代わりに、死後に例外なく死体をキンレンカに捧げる。\n\nただし中国の花葬は現地文化にも寄り添っていて、色鮮やかな花弁を死者のために盛大に吹き散らしたり、音の鳴る木の実をいっぱい破裂させたりして、にぎやかに葬送する。\n\n花の魔女族にとっては死体の栄養を得る事が目的なのであって、人間たちと衝突したい訳では無いのだ。実利を取りつつ、価値観を尊重した融和策もとる。ある程度は。\n\nフヨウだって俺の死体の栄養を欲しがってるけど、そのために蜘蛛さんやヒヨリと敵対したりはしないし。\n\nさて。",
+      "vi_text": "Người sống tại Vũ Hán được Kinrenka bảo vệ suốt khi còn sống, đổi lại sau khi chết, tất cả không ngoại lệ đều dâng thi thể cho cô ấy.\n\nTuy nhiên, hoa táng ở Trung Quốc cũng nương theo văn hóa bản địa: họ thổi tung tưng bừng những cánh hoa rực rỡ sắc màu cho người đã khuất, hay làm nổ hàng loạt quả cây phát ra tiếng động để tiễn đưa thật náo nhiệt.\n\nMục đích của tộc Hoa Phù Thủy là hấp thụ dưỡng chất từ thi thể, chứ không phải muốn xung đột với con người. Họ vừa thu lấy lợi ích thực tế, vừa áp dụng biện pháp dung hòa tôn trọng giá trị quan của đối phương. Trong một chừng mực nào đó.\n\nNgay cả Fuyou tuy thèm dưỡng chất từ xác tôi, nhưng con bé cũng không vì thế mà đối địch với Nhện-san hay Hiyori.\n\nNào."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "北京を出て二日後、俺達は武漢に到着した。\n\nクソデカ大河・長江流域にある大都市武漢はとにかく畑と果樹園が凄かった。瀋陽市もかなりの穀倉地帯だったが、こっちはもっと凄い。なにしろ列車の窓から田園風景が見えてきたと思ったら、丸々一時間同じ光景が続いたぐらいだ。どんだけ大規模なんだ？　流石大陸、日本とはスケールが違う。\n\n近郊部から都心部に入ると流石に様相も変わったが、それでも植生豊か。\n\n煉瓦造りの高層建築が林立し、河川を船が盛んに行き来している一方で、美しいオレンジの花を咲かせた低木があちこちに植えこまれていて、目に優しい。街中にほんのり漂うハーブに似たスッと爽やかな香りはきっと花のものだろう。\n\n深く澄んだ長大な川面には水しぶきを上げ虹色の鱗の魚が跳びはねていて、低木の影で猫が大あくびをし、中華風の宿の看板に留まった小鳥が楽しげに囀る。",
+      "vi_text": "Hai ngày sau khi rời Bắc Kinh, chúng tôi đã đến Vũ Hán.\n\nĐại đô thị Vũ Hán nằm ở lưu vực con sông khổng lồ Trường Giang có đồng ruộng và vườn cây ăn quả thực sự đáng kinh ngạc. Thành phố Thẩm Dương cũng đã là một vựa lúa cỡ lớn, nhưng nơi này còn ấn tượng hơn nhiều. Nói đâu xa, vừa thấy khung cảnh đồng quê hiện ra qua cửa sổ tàu hỏa, suốt cả một tiếng đồng hồ sau đó vẫn chỉ có cùng một cảnh tượng ấy. Quy mô lớn cỡ nào vậy? Đúng là đại lục, tầm vóc khác hẳn Nhật Bản.\n\nĐi từ ngoại ô vào trung tâm thành phố, khung cảnh quả nhiên đã thay đổi, nhưng thảm thực vật vẫn rất phong phú.\n\nGiữa những tòa nhà cao tầng xây bằng gạch mọc san sát cùng dòng sông tấp nập thuyền bè qua lại, khắp nơi đều được trồng những bụi cây thấp nở hoa màu cam tuyệt đẹp, nhìn rất dịu mắt. Mùi hương thanh mát tựa thảo mộc thoang thoảng khắp phố chắc hẳn tỏa ra từ loài hoa đó.\n\nTrên mặt con sông dài, sâu và trong vắt, những con cá mang vảy bảy sắc nhảy lên làm bắn bọt nước. Dưới bóng bụi cây thấp có chú mèo đang ngáp dài, còn một chú chim nhỏ đậu trên tấm biển quán trọ kiểu Trung Hoa đang hót líu lo vui vẻ."
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "雰囲気も良ければ環境にすら良し。武漢は膨大な人口と住み心地の良い自然を両立させた、稀有な街だった。\n\n俺も花の魔女の管理区に行った事があるし、フヨウとも過ごしているからよく分かる。スゲー花の魔女族の土地って感じだ。なんつーか、雰囲気がモロにそういう感じ。\n\n死体むしゃむしゃされる事を気にしないなら理想都市と崇める奴も多いんじゃなかろうか。\n\nヒヨリはサングラスと帽子で顔面防御力を上げ存在感を下げている俺の手を引いて武漢の雑踏を歩きながら、ウキウキと言った。\n\n「ここは地酒が美味いんだ。オススメあるから一緒に飲もう」",
+      "vi_text": "Không khí đã dễ chịu, môi trường lại còn tốt. Vũ Hán là một thành phố hiếm có kết hợp hài hòa giữa dân số khổng lồ với thiên nhiên dễ sống.\n\nTôi từng đến khu vực quản lý của Hoa Phù Thủy, lại có thời gian ở cùng Fuyou nên hiểu rất rõ. Nơi này đúng kiểu vùng đất của tộc Hoa Phù Thủy. Nói sao nhỉ, bầu không khí toát lên rõ rệt cái chất đó.\n\nNếu không bận tâm chuyện xác mình bị nhai ngấu nghiến, chắc cũng có nhiều người tôn sùng nơi này là đô thị lý tưởng.\n\nTôi đeo kính râm và đội mũ để tăng phòng thủ khuôn mặt lẫn giảm bớt sự hiện diện. Hiyori vừa nắm tay dẫn tôi bước qua dòng người đông đúc ở Vũ Hán, vừa hào hứng nói.\n\n\"Rượu địa phương ở đây rất ngon. Em có loại muốn giới thiệu, mình cùng uống nhé.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「ああ、魔造酒ネクタル？　郊外に樹老人トレントめっちゃ生えてたもんな」\n\n樹老人トレントは魔力増強剤の原料を作る樹木系の魔物だ。花の魔女族と競合する立場にある魔物なので、当然彼女たちの根が及ぶ支配圏には生えていない。が、支配権の外にはけっこう生えている。\n\n魔力増強剤を醸造して造られる魔造酒ネクタルは、実際旨い。魔力欠乏になった時の不愉快な浮遊感を良い方向に反転させたようなフワフワした酩酊感が特徴で、柔らかく香る木の匂いも良い。俺はいつも温めて香りを立たせて飲んでいる。\n\nただ、度数が高めだし、酔いが醒めるまで手先の動きがおぼつかなくなってしまうので飲むのは寝る前だけと決めている。\n\nなお俺には分からんが魔力操作精度も落ちるらしい。ヒヨリとかマモノくんが言ってた。",
+      "vi_text": "\"À, rượu ủ ma pháp Nectar à? Lúc đi qua ngoại ô đúng là thấy mọc đầy Treant.\"\n\nTreant là loài ma vật dạng cây tạo ra nguyên liệu chế thuốc tăng cường ma lực. Vì ở thế cạnh tranh với tộc Hoa Phù Thủy, đương nhiên chúng không mọc trong phạm vi thống trị có rễ của họ vươn tới. Thế nhưng ở bên ngoài vùng kiểm soát thì mọc khá nhiều.\n\nRượu ủ ma pháp Nectar được lên men từ thuốc tăng cường ma lực quả thực rất ngon. Điểm đặc trưng của loại rượu này là cơn say lâng lâng bay bổng, như thể đảo ngược cảm giác bồng bềnh khó chịu lúc cạn kiệt ma lực theo hướng tích cực, cộng thêm hương gỗ dịu nhẹ cũng rất tuyệt. Tôi luôn hâm nóng lên cho dậy mùi rồi mới uống.\n\nChỉ có điều nồng độ cồn khá cao, hơn nữa các đầu ngón tay sẽ lóng ngóng thiếu chuẩn xác cho tới khi hết say, nên tôi quyết định chỉ uống trước lúc đi ngủ.\n\nNgoài ra, tuy tôi không rõ nhưng nghe bảo độ chính xác khi điều khiển ma lực cũng giảm xuống. Hiyori với Mamono-kun đã nói vậy."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "「金蓮貴酒は武漢に来たなら絶対飲んだ方がいい。生産量も流通量も多いはずなんだが、需要も多いからなかなか国外まで流れてこなくてな」\n\n「そんなに。その酒でチョコレートカクテルでも作ろうか？」\n\n「あー……嬉しいが、あんまりチョコを食べさせようとしないでくれ。好きとは言ったが。食べすぎると、そのー、体型が」\n\n「え。別に太ってないじゃん」\n\n「簡単に言うな。維持してるんだよ！　頑張ってるんだ私は」",
+      "vi_text": "\"Đến Vũ Hán rồi thì nhất định phải thử Kim Liên Quý Tửu. Sản lượng lẫn lượng lưu thông đáng lẽ đều nhiều, nhưng nhu cầu cũng cao nên hiếm khi xuất được ra nước ngoài.\"\n\n\"Hiếm đến thế à? Hay anh dùng rượu đó pha cocktail sô-cô-la nhé?\"\n\n\"À... em vui đấy, nhưng đừng cố cho em ăn nhiều sô-cô-la quá. Tuy em từng nói là thích. Nhưng ăn quá đà thì, ờm, vóc dáng...\"\n\n\"Ơ. Em có béo tí nào đâu.\"\n\n\"Đừng nói nghe dễ thế. Là em phải giữ dáng đấy! Em đang rất cố gắng đó.\""
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "「あーね？　まあデブったら魅力100,000,000が99,999,999になっちまうしな」\n\n些細な差だとは思うが、俺が魔法杖の細部にまでこだわるようなものなのだろう。たぶん。女の自分の美しさへの執念は共感こそできないが、理解ならできる。\n\nあれこれ話しながらダラダラ歩いている内に、キンレンカがいる武漢の中心部に到着する。\n\n花の魔女族は傍らに白い葉の巨木を生やすから、場所が分かりやすい。\n\nフヨウによると、吸い上げた栄養のうち一番上質な上澄みだけを自分のモノにして、残りは巨木に蓄えておくのだそうだ。戦闘や病気で根や葉、枝が枯れたり切断されたり腐ったりしたら、巨木の栄養を消費して即座に再生させる。",
+      "vi_text": "\"À, ra thế? Cũng phải, béo lên thì điểm sức hút 100.000.000 sẽ tụt xuống còn 99.999.999 còn gì.\"\n\nTôi thấy đó chỉ là chênh lệch không đáng kể, nhưng chắc cũng giống việc tôi cầu toàn với từng chi tiết nhỏ của cây trượng phép. Có lẽ vậy. Tôi tuy không thể đồng cảm với sự cố chấp về nhan sắc của phụ nữ, nhưng vẫn hiểu được.\n\nTrong lúc vừa trò chuyện đủ thứ vừa thong thả đi bộ, chúng tôi đã tới khu trung tâm Vũ Hán nơi Kinrenka ở.\n\nTộc Hoa Phù Thủy luôn có một cây đại thụ lá trắng mọc bên cạnh nên rất dễ nhận ra vị trí.\n\nTheo lời Fuyou, trong lượng dưỡng chất hút lên, họ chỉ giữ phần tinh túy nhất cho bản thân, còn lại đều tích trữ vào cây đại thụ. Khi rễ, lá hay cành bị khô héo, đứt gãy hoặc thối rữa vì chiến đấu hay bệnh tật, họ sẽ tiêu hao dưỡng chất từ cây đại thụ để tái sinh lập tức."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "あと、繁殖にも使うらしい。植物学はよく分からんが、俺は雄花と雌花みたいな関係だと勝手に思っている。\n\nヒヨリの超越者証明カードはどこでもフリーパス同然で、植物園じみた門構えの武漢役所への立ち入りをアッサリ許可された。案内を固辞し、ヒヨリはしっかり床を見て歩く俺の手を引く。\n\n屋内の長い木造通路は歩くうちにやがて材質を変え、土とそこから張り出した太い根に変わる。濃い土の匂いと森林浴をしているような爽やかな芳香が鼻をくすぐり、キンレンカの元に近づいているのだとはっきり分かった。\n\n花の魔女の娘であり、フヨウの妹でもあるキンレンカは役所の中心にいた。円形の中庭には白い巨木が生え、その根元に大輪の女性が咲いている。\n\n柔らかに盛り上げられた黒土の上に花開くオレンジの花は色鮮やかで、太陽のようであり、よく熟れた果物のようであり、宝石のようでもあった。",
+      "vi_text": "Ngoài ra, nghe bảo họ còn dùng nó để sinh sản nữa. Tôi không rành thực vật học, nhưng tự cho rằng đó là mối quan hệ kiểu hoa đực với hoa cái.\n\nThẻ chứng nhận người siêu việt của Hiyori không khác nào vé thông hành ở mọi nơi, nhờ đó chúng tôi dễ dàng được phép bước vào trụ sở hành chính Vũ Hán có cổng vào giống hệt một vườn bách thảo. Hiyori kiên quyết từ chối người dẫn đường, rồi nắm tay dắt tôi đi trong lúc tôi chăm chú nhìn xuống sàn.\n\nDọc theo hành lang bằng gỗ dài bên trong tòa nhà, chất liệu dưới chân dần đổi khác, biến thành nền đất với những bộ rễ to lớn vươn ra. Mùi đất nồng đậm cùng hương thơm sảng khoái như đang tắm rừng vương nhẹ nơi đầu mũi, khiến tôi nhận ra rõ ràng chúng tôi đang đến gần chỗ Kinrenka.\n\nKinrenka, con gái của Hoa Phù Thủy kiêm em gái của Fuyou, ở ngay trung tâm trụ sở. Giữa khoảng sân trong hình tròn mọc lên một cây đại thụ màu trắng, và ngay dưới gốc cây ấy, một người phụ nữ nở rộ như đóa hoa lớn.\n\nĐóa hoa màu cam bung nở trên mô đất đen vun tơi mang sắc màu rực rỡ, vừa tựa mặt trời, vừa như trái chín mọng, lại vừa giống viên đá quý."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 103,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101,
+        103
+      ],
+      "jp_text": "花弁の一枚一枚に生命力が満ち溢れ、見ていて真夏の日差しを思い出させるような元気溌剌とした美しいオレンジ色だ。\n\nそしてその花の中心に人が生えている。花びらの色こそ花の魔女やフヨウの赤とは違うが、顔立ちはよく似て……似てる……のか……？\n\n顔の良い女は全部同じに見えるから分からん。まあ似てるんだろう。血族なんだし。知らんけど。\n\n「初めまして、青の魔女。私はキンレンカ。御高名はかねがね」\n\n「ああ、初めまして。そちらの話も聞いている。今日は一つ相談があって来たんだが」\n\n「まあまあ、そんなに急がないで。少しお話しましょう。貴女の隣にいるその男、大利でしょう？　知ってるわ。母様が話してくれたもの。へぇ、ふぅん……」",
+      "vi_text": "Từng cánh hoa đều đong đầy sức sống, mang sắc cam tươi tắn đầy năng lượng khiến người nhìn liên tưởng đến ánh nắng giữa hè.\n\nVà ở giữa đóa hoa ấy là một con người mọc lên. Dù sắc cánh hoa khác với màu đỏ của Hoa Phù Thủy hay Fuyou, nhưng đường nét khuôn mặt trông rất giống... có giống... không nhỉ...?\n\nPhụ nữ đẹp trong mắt tôi đều trông giống hệt nhau nên tôi không nhận ra được. Chắc là có giống. Dù sao cũng cùng huyết thống mà. Tôi cũng không rõ nữa.\n\n\"Rất hân hạnh được gặp, Lam Phù Thủy. Tôi là Kinrenka. Danh tiếng của cô tôi đã nghe từ lâu.\"\n\n\"Ừ, rất vui được gặp. Tôi cũng có nghe kể về cô rồi. Hôm nay tôi đến vì có một chuyện muốn bàn bạc.\"\n\n\"Nào nào, đừng vội thế chứ. Chúng ta trò chuyện một lát đã. Người đàn ông đứng cạnh cô đó là Oori phải không? Tôi biết đấy. Mẹ đã kể cho tôi nghe rồi mà. Ồ, hừm...\""
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 105,
+      "vi_end_line": 113,
+      "vi_paragraph_start_lines": [
+        105,
+        107,
+        109,
+        111,
+        113
+      ],
+      "jp_text": "俺の足元にスルスル伸びてきたキンレンカの根っこは、俺の足元に展開された霜柱の輪に怯んで引っ込んだ。\n\n護衛のガードが手厚くて助かる。こいつらの一族は俺にやたら好意的だけど、人間と価値観違うからちょっと怖さあるんだよな。\n\n「う～ん。母様が言っていたほどには見えないけど……ねえ。なぜ大利は目を合わせないの？　私が美し過ぎるから？」\n\n「いや、あの、顔見てると吐き気するんで」\n\n「　は　？　」",
+      "vi_text": "Những chiếc rễ của Kinrenka trườn thoăn thoắt tới dưới chân tôi bỗng chùn lại rồi rụt về trước vòng cột băng giá vừa bung ra quanh đó.\n\nNgười đi cùng bảo vệ chu đáo thế này thật nhẹ nhõm. Tộc của họ tuy tỏ ra cực kỳ thiện cảm với tôi, nhưng hệ giá trị khác hẳn con người nên tôi vẫn thấy hơi rờn rợn.\n\n\"Ừ~m. Trông không đến mức như lời mẹ nói nhỉ... Này, tại sao Oori lại không nhìn vào mắt tôi thế? Vì tôi đẹp quá à?\"\n\n\"Không, ờm, tại nhìn mặt là tôi thấy buồn nôn...\"\n\n\"Hả?\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 115,
+      "vi_end_line": 123,
+      "vi_paragraph_start_lines": [
+        115,
+        117,
+        119,
+        121,
+        123
+      ],
+      "jp_text": "「待てキンレンカ落ち着け。コイツに悪気は無い。ただのコミュ障だ。冷静に話しあおう。大利も余計な事を言うな、私が話すから黙ってろ今は！」\n\n「アッ、ウス……」\n\n俺が地面を見つめて靴の踵で地面を掘っている間に、交渉担当ヒヨリは荒ぶるキンレンカを宥めて落ち着け、俺の取り扱い説明をしてくれた。\n\nキンレンカは呆れかえっていたものの、素直に即席の木の仮面を作って被ってくれ、ようやくまともに顔を合わせられるようになる。\n\nもうこの世の人っぽいヤツ全員に仮面着用義務課してくんねーかな。誰も損しない義務だと思うんだけど如何か。",
+      "vi_text": "\"Khoan đã Kinrenka, bớt nóng đi. Cậu ta không có ác ý đâu. Chỉ mắc chứng ngại giao tiếp thôi. Chúng ta bình tĩnh nói chuyện nào. Oori cũng đừng nói thừa nữa, để em nói, giờ thì im lặng đi!\"\n\n\"Á, vâng...\"\n\nTrong lúc tôi cúi nhìn xuống chân rồi lấy gót giày khoét đất, Hiyori với vai trò phụ trách đàm phán đã xoa dịu Kinrenka đang nổi nóng và giải thích bản hướng dẫn sử dụng của tôi.\n\nDù tỏ ra hết sức ngán ngẩm, Kinrenka vẫn ngoan ngoãn làm một chiếc mặt nạ gỗ tạm thời rồi đeo lên, nhờ vậy cuối cùng tôi mới có thể đối mặt nói chuyện đàng hoàng với cô ấy.\n\nGiá mà có ai ban hành nghĩa vụ bắt buộc đeo mặt nạ cho toàn bộ những ai có dáng vẻ giống người trên đời này. Tôi thấy đó là nghĩa vụ không ai bị thiệt cả, thế nào?"
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 125,
+      "vi_end_line": 133,
+      "vi_paragraph_start_lines": [
+        125,
+        127,
+        129,
+        131,
+        133
+      ],
+      "jp_text": "「えー、では改めて。コイツが魔法杖を作りたいと言い出してな。魔法杖の素材になる質の良い木材を提供して欲しいんだ。できるか？」\n\n「もちろんできるわ。どんな素材が杖に適しているかも知ってる。それで？　提供の見返りに青の魔女は私に何をしてくれるのかしら？」\n\n「市場流通価格の倍額を支払う案が一つ。だがキンレンカは小金稼ぎをするほど困っていないだろう？　液体肥料払いはどうだ？　アメリカ産にツテがある」\n\n「養分は間に合ってるわ。武漢は肥えてるし人も多いから」\n\n黙ってろと言われたので黙って二人の話を聞く。ヒヨリは戦闘も交渉もできてすげーよ。",
+      "vi_text": "\"Ờm, vậy bắt đầu lại nhé. Cậu ta đòi làm trượng phép. Tôi muốn nhờ cô cung cấp gỗ chất lượng cao để làm nguyên liệu chế tác trượng phép. Có làm được không?\"\n\n\"Tất nhiên là được. Tôi cũng biết loại nguyên liệu nào thích hợp làm trượng phép. Thế nào? Đổi lại việc cung cấp gỗ, Lam Phù Thủy sẽ làm gì cho tôi đây?\"\n\n\"Phương án thứ nhất là trả gấp đôi giá lưu thông trên thị trường. Nhưng chắc Kinrenka cũng không túng thiếu đến mức cần kiếm mấy đồng tiền lẻ nhỉ? Vậy trả bằng phân bón lỏng thì sao? Tôi có mối lấy hàng từ Mỹ.\"\n\n\"Dưỡng chất thì tôi đủ dùng rồi. Đất Vũ Hán màu mỡ mà người cũng đông nữa.\"\n\nBị bảo phải im lặng nên tôi đành ngồi yên nghe hai người họ nói chuyện. Hiyori đúng là lợi hại, vừa giỏi chiến đấu vừa khéo đàm phán."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 135,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "いや俺だって交渉ぐらいできるけどね。パソコンの画面越しとか、書類上でのやり取りなら。\n\nやがて話は青の魔女の戦闘力を活かす方向に転がり出し、ヒヨリは首を傾げた。\n\n「魔人との決闘の代理？　なんでまた」\n\n「ふる～い法律があるのよ、まだ武漢が再興し始めた頃の。決闘して勝てば主張を押し通せる系ね。当時の超越者が一般人を黙らせるために作った法律で、もう廃れてるんだけど。そのカビの生えた古い法律を引っ張り出して盾にして、私に決闘を申し込んできたとんでもない奴がいるの。法整備の不備ね」\n\n「自分でやらないのか」",
+      "vi_text": "À không, chuyện đàm phán thì tôi cũng làm được mà. Miễn là trao đổi qua màn hình máy tính hay trên giấy tờ.\n\nKhông lâu sau, câu chuyện xoay sang hướng tận dụng sức chiến đấu của Lam Phù Thủy, khiến Hiyori nghiêng đầu.\n\n\"Đấu thay trong trận quyết đấu với ma nhân à? Sao lại thế?\"\n\n\"Có một đạo luật cũ~ từ hồi Vũ Hán mới bắt đầu tái thiết cơ. Kiểu chỉ cần thắng quyết đấu là có thể áp đặt yêu sách của mình ấy. Đó là luật do người siêu việt thời ấy đặt ra để bịt miệng dân thường, giờ đã lỗi thời rồi. Vậy mà lại có một kẻ quá quắt lôi thứ luật cũ mốc ấy ra làm lá chắn để thách đấu với tôi. Đúng là sơ sót trong việc hoàn thiện pháp luật mà.\"\n\n\"Cô không tự đánh à?\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "「やれない事もないけど、けっこう凄い魔人なの。私とも相性悪いし、青の魔女が私の代理に立って決闘してくれるなら安心できるわ」\n\n「なるほど。形式は？」\n\n「杖なし。生死問わず、降参有り。場所は役所裏の広場よ」\n\n「いいだろう。引き受けた」\n\nヒヨリは酷く物騒な決闘代理を至極アッサリ引き受けた。",
+      "vi_text": "\"Cũng không hẳn là không đánh được, nhưng đó là một ma nhân khá lợi hại. Hơn nữa lại tương khắc với tôi, nên nếu Lam Phù Thủy đứng ra thay tôi quyết đấu thì tôi có thể yên tâm.\"\n\n\"Ra vậy. Thể thức thế nào?\"\n\n\"Không dùng trượng. Không kể sống chết, được phép đầu hàng. Địa điểm là quảng trường phía sau trụ sở hành chính.\"\n\n\"Được thôi. Tôi nhận lời.\"\n\nHiyori dễ dàng nhận lời làm người đánh thay cho trận quyết đấu đầy nguy hiểm ấy."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "物騒だけど、それはそう。超越者でもヒヨリに勝てないのに魔人が勝てるかよ。\n\nキュアノス無しとはいえ、お互い杖無しなら条件はイーブン。負ける理由はない。相手が十秒でも生きていられたら大健闘だ。\n\nポップコーンとコーラ買っておかないと。いや飲み食いする前に全部終わるか？\n\nかくして話はまとまった。\n\nヒヨリが決闘代理で敵を一捻りしてやるだけで、俺の元には杖素材の上質な木がたっぷり転がり込んでくる。チョロいもんだぜ。",
+      "vi_text": "Tuy nghe nguy hiểm, nhưng điều đó cũng dễ hiểu. Ngay cả người siêu việt còn không thắng được Hiyori, một ma nhân làm sao đánh lại được.\n\nDù không có Kyanos, nhưng cả hai bên đều không dùng trượng thì điều kiện ngang bằng nhau. Không có lý do gì để thua cả. Đối thủ mà sống sót được đến mười giây đã là thành tích đáng nể rồi.\n\nPhải mua sẵn bỏng ngô với cola mới được. À khoan, khéo chưa kịp ăn uống gì thì mọi chuyện đã kết thúc rồi cũng nên?\n\nThế là thỏa thuận đã xong xuôi.\n\nChỉ cần Hiyori đánh thay rồi hạ gọn đối thủ, cả đống gỗ chất lượng cao làm nguyên liệu trượng phép sẽ tự động rơi vào tay tôi. Đúng là quá dễ dàng."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "決闘が終わったら肩を揉んでやろう。いつもお疲れ様です。\n\nキンレンカが目玉の使い魔を飛ばし相手方を呼び出している間に、俺達は役場裏の広場に向かった。既にロープで運動場のど真ん中に正方形の広々とした区画が作られていて、バッチリ人払いもされている。\n\n超越者と魔人のバトルなんて下手すれば戦いの余波だけで死人が出るもんな。そりゃそうだ。\n\n野次馬もいるにはいるが、道路と広場の境の低木の植え込みをまたいでまでは広場に侵入してこない。というか、侵入しようとした不届き者は低木から伸びた蔓で足を引っ張られ戻されている。\n\n街中の低木ってもしかして全部キンレンカなのか？　そうだとしたら本当に町全域に根を張ってる事になる。支配が盤石過ぎるぞ、キンレンカ。",
+      "vi_text": "Đấu xong tôi sẽ bóp vai cho em ấy. Cảm ơn vì lúc nào cũng vất vả nhé.\n\nTrong lúc Kinrenka thả mắt sử ma bay đi gọi phía đối thủ, chúng tôi tiến ra quảng trường phía sau trụ sở. Ngay giữa bãi đất rộng, một khu vực hình vuông lớn đã được giăng dây thừng sẵn, còn người xung quanh cũng đã được giải tán gọn gàng.\n\nTrận chiến giữa người siêu việt với ma nhân mà sơ sẩy thì chỉ riêng dư chấn thôi cũng đủ gây chết người. Đương nhiên phải thế rồi.\n\nNgười hiếu kỳ đến xem tuy vẫn có, nhưng không ai dám bước qua hàng bụi cây thấp ngăn cách giữa con đường và quảng trường để xâm nhập vào trong. Nói đúng hơn, mấy người liều lĩnh định xông vào đều bị dây leo mọc ra từ bụi cây quấn chân kéo ngược trở lại.\n\nCó khi nào toàn bộ bụi cây thấp khắp phố đều chính là Kinrenka không? Nếu đúng vậy thì cô ấy thực sự đã cắm rễ khắp cả thành phố rồi. Nền tảng kiểm soát quá vững chắc rồi, Kinrenka."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "ヒヨリは俺に流れ弾ならぬ流れ魔法防止の防御魔法を何重にもかけ、広場の中心の決闘エリアに入って行く。\n\nフヨウは強い。乙１～甲３ぐらいはある強さだ。\n\n妹であるキンレンカも同じぐらい強いはず。\n\nそのキンレンカが戦いを渋るのは一体どんな奴なのか？　そしてヒヨリ相手に３秒耐えられるのか？\n\n俺がのんびり構えて端の方で体育座りして待っていると、ほどなくして決闘相手が役所の裏口から姿を現した。",
+      "vi_text": "Hiyori giăng lên người tôi nhiều lớp ma pháp phòng ngự chống \"ma pháp lạc\" thay vì đạn lạc, rồi tiến vào khu vực quyết đấu giữa quảng trường.\n\nFuyou rất mạnh. Thực lực của con bé vào khoảng từ hạng Ất 1 đến Giáp 3.\n\nKinrenka là em gái nên chắc cũng mạnh ngang tầm đó.\n\nNgười khiến ngay cả Kinrenka cũng ngần ngại chiến đấu rốt cuộc là nhân vật nào? Và liệu có trụ được 3 giây trước Hiyori hay không?\n\nTrong lúc tôi thảnh thơi ngồi bó gối chờ ở một góc rìa, không lâu sau, đối thủ của trận quyết đấu đã xuất hiện từ cửa sau trụ sở hành chính."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 195,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193,
+        195
+      ],
+      "jp_text": "「ミミミーッ！　我が名はツバキ・スゴイゾ！　勝ったら菜種畑、ぜんぶ私の領地！　いざ尋常に勝負ーッ！」\n\n元気よく飛び出してきたのは、真っ赤に燃える焔の髪を持つ、継火の魔女似の中学生ぐらいの少女だった。\n\n気怠げに片足に体重をかけて待っていたヒヨリが、驚愕のあまり口をあんぐりあける。\n\n俺もぶったまげてのけぞった。\n\nや、やややややべぇーッ！\n\n本当にスゴイ奴出て来ちゃった！",
+      "vi_text": "\"Mimimiii! Tên ta là Tsubaki Tuyệt Lắm! Nếu thắng, tất cả ruộng hoa cải đều là lãnh địa của ta! Nào, hãy đường hoàng quyết đấu điii!\"\n\nNgười lao ra đầy khí thế là một thiếu nữ tầm tuổi học sinh cấp hai trông rất giống Kế Hỏa Phù Thủy, với mái tóc đỏ rực như ngọn lửa đang cháy.\n\nHiyori đang đứng chờ đầy uể oải với trọng tâm dồn lên một chân bỗng kinh ngạc đến mức há hốc miệng.\n\nTôi cũng giật nảy mình ngả bật người ra sau.\n\nT, t-t-t-tiêu rồiii!\n\nĐúng là nhân vật \"Tuyệt Lắm\" thực sự xuất hiện rồi!"
+    }
+  ]
+}

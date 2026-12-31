@@ -186,3 +186,7 @@
 | Hatobato | Oori Kenshi (Tôi) | **ta** | **cậu** | Thái độ tao nhã, lịch thiệp, tôn trọng tài nghệ thợ thủ công (gốc JP dùng 吾輩 / 貴兄 / 大利氏); ngoại lệ riêng: gọi theo họ là Oori-san (thay cho cậu Oori dù gốc dùng 大利氏), gọi chung Oori và Hiyori là hai người (貴兄ら) (Ch 130). |
 | Tế Thạch Phù Thủy | Hatobato | **tôi** | **Shin-shi** | Giọng phẳng, thẳng thắn; lúc đầu gọi ông (アンタ), sau đặt biệt danh Shin-shi khi đối phương không xưng tên và giảng bài BL ngay trước cửa (Ch 135). |
 | Hatobato | Tế Thạch Phù Thủy | **ta** | **Sazarei-shi** | Thái độ lịch thiệp, cổ điển kiểu quý ông (吾輩 / である); lúc mới gặp gọi 'cô gái trẻ' (お嬢さん), khi trao đổi tên gọi 'Tế Thạch Phù Thủy' rồi 'Sazarei-shi' (Ch 135). |
+| Kinrenka | Lam Phù Thủy | **tôi** | **cô** | Xưng hô ngang hàng người siêu việt, lịch thiệp, thường gọi là Lam Phù Thủy (Ch 138). |
+| Lam Phù Thủy | Kinrenka | **tôi** | **cô** | Xưng hô ngang hàng, thẳng thắn, thường gọi thẳng tên Kinrenka; thỏa thuận đấu thay lấy gỗ làm trượng (Ch 138). |
+| Kinrenka | Oori Kenshi (Tôi) | **tôi** | **Oori** | Lần đầu gặp ở Vũ Hán, gọi thẳng tên Oori; sau khi biết chứng sợ giao tiếp của anh đã đeo mặt nạ gỗ để nói chuyện (Ch 138). |
+| Oori Kenshi (Tôi) | Kinrenka | **tôi** | **cô** | [Nhắc đến: Kinrenka / cô ấy] Đối thoại lịch sự pha lúng túng, giữ cảnh giác nhẹ với hệ giá trị của tộc Hoa Phù Thủy (Ch 138). |

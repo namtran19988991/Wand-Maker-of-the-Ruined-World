@@ -171,6 +171,7 @@
 | 大魔法 | **Đại ma pháp** | Hệ thống | Nhóm ma pháp quy mô lớn, tiêu hao nhiều ma lực và dễ tạo địa hình ma pháp nếu bạo phát (bổ sung tiền lệ từ Ch 106, 113, 119, 136). |
 | 焔魔法 | **Hỏa diễm ma pháp** | Hệ thống | Đại ma pháp hệ lửa thuộc dòng Kế Hỏa Phù Thủy (bổ sung tiền lệ từ Ch 88, 111, 136). |
 | 甲１類 / 甲1類 | **hạng Giáp 1** | Phân hạng ma vật | Phân hạng ma vật cấp AA có sức mạnh vượt quy chuẩn (như Thao Thiết, Đại Quái Thú, Daidarabotchi, Ma Vương). |
+| 魔力欠乏 | **cạn kiệt ma lực** | Trạng thái ma pháp | Trạng thái cạn kiệt ma lực gây cảm giác bồng bềnh khó chịu, chóng mặt và có thể dẫn đến ngất xỉu (Ch 73, 111, 113, 138). |
 
 ---
 
@@ -403,6 +404,7 @@
 | ゴーレム | **Golem** | Chủng tộc / Tạo tác | Hình nhân chiến đấu hoặc tạo tác nhân tạo; trong vũ trụ luận của Hatobato là một mắt xích của vòng tuần hoàn sáng tạo (xuất hiện từ Ch 48, 91, 97, 130). |
 | 真珠岩 (しんじゅがん) | **Trân Châu Nham** | Ma thú (Hạng Bính 1) | Ma thú ngoại hình như tảng đá tròn màu xám tự lăn, có khả năng tự tái tạo Gremlin; được nuôi thử nghiệm tại Trung Quốc để nuôi cấy Gremlin đa tầng (Ch 134) |
 | 魔法文明人 | **Người của nền văn minh ma pháp** | Chủng tộc | Cư dân thuộc nền văn minh ma pháp cổ đại, có thể phát âm các âm không thể phát âm và sở hữu trình độ ma pháp vượt xa Trái Đất (ghi bù tiền lệ từ Ch 124, 130, 135). |
+| 樹老人トレント / トレント | **Treant** | Ma vật thực vật | Loài ma vật dạng cây ở thế cạnh tranh với tộc Hoa Phù Thủy, tạo nhựa cây làm nguyên liệu chế thuốc tăng cường ma lực (Ch 53, 88, 138). |
 
 ---
 
@@ -629,6 +631,7 @@
 | 球体関節人形 | **Búp bê khớp cầu** | Kỹ thuật / Tạo tác | Loại búp bê kích thước người thật có khớp nối hình cầu (như Sazarei-shi và đám người hầu trong dinh thự của Hatobato). |
 | 混ぜ肉ホナコギ / ホナコギ | **thịt trộn honakogi / honakogi** | Ẩm thực | Món thịt phổ biến tại Chân Hàn Dân Quốc sau thảm họa Gremlin, làm từ nhiều loại thịt ma vật thái mỏng ướp sốt gia vị nồng; người thường ăn nhiều dễ đau bụng (Ch 132). |
 | 魔獣牧場 | **Trang trại ma thú** | Cơ sở chăn nuôi | Trang trại chăn nuôi và khai thác ma thú (như ma vật hổ, Specter); xuất hiện tại Trung Quốc, Nhật Bản và Chân Hàn Dân Quốc (Ch 119, 123, 133). |
+| 金蓮貴酒 | **Kim Liên Quý Tửu** | Rượu đặc sản | Loại rượu địa phương nổi tiếng tại Vũ Hán được Hiyori giới thiệu; sản lượng và lưu thông đều lớn nhưng nhu cầu nội địa cao nên hiếm khi xuất ra nước ngoài (Ch 138). |
 
 ---
 

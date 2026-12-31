@@ -1,0 +1,81 @@
+{
+  "chapter": 138,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất của Oori Kenshi xuyên suốt: xen kẽ đoạn dẫn nhập địa chính trị và giải thích cơ chế trung tính (văn viết chuẩn mực, mạch lạc) với tự sự hài hước tiết chế, đối thoại đời thường cùng Hiyori và màn đàm phán tao nhã với Kinrenka.",
+    "entity_pronouns": [
+      "Kinrenka: dẫn truyện gọi 'Kinrenka' / 'cô ấy'; đối thoại với Hiyori (Lam Phù Thủy) xưng 'tôi' – gọi 'cô' / 'Lam Phù Thủy' (ngang hàng người siêu việt); đối thoại với Oori xưng 'tôi' – gọi thẳng 'Oori'; gọi Hoa Phù Thủy là 'mẹ'.",
+      "Hiyori (Lam Phù Thủy): đối thoại với Kinrenka xưng 'tôi' – gọi 'cô' / 'Kinrenka', nhắc đến Oori trước mặt Kinrenka là 'cậu ta' (theo relationships.md); nói trực tiếp với Oori giữ 'em' – 'anh' / 'Oori'.",
+      "Tsubaki (cuối chương): xưng 'ta' đầy kịch tính khi công khai thách đấu dưới tên 'Tsubaki Tuyệt Lắm'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân tách chế độ tường thuật địa chính trị/cơ chế với tự sự khẩu ngữ của Oori (expression-guide.md Mục 2.1, 2.2)",
+        "sample_lines": [
+          2,
+          34,
+          52
+        ],
+        "guardrail": "Giữ văn viết chuẩn mực, không chêm đuôi khẩu ngữ ở đoạn giới thiệu bối cảnh và giải thích cơ chế; vẫn giữ nét hài tỉnh táo ở lời kể bông đùa của Oori (L38, L40, L204)."
+      },
+      {
+        "focus": "Xử lý bẫy từ cấm (併合, 護衛, 盾に), ruby ghép liền (樹老人トレント, 魔造酒ネクタル) và bouten (古株、、)",
+        "sample_lines": [
+          10,
+          20,
+          48,
+          142,
+          188
+        ],
+        "guardrail": "Dùng 'sáp nhập', 'bảo vệ', 'làm lá chắn'; lược phần ruby lặp để dùng tên chuẩn 'Treant', 'rượu ủ ma pháp Nectar'; bỏ bouten '、、' và nhấn tự nhiên bằng tiếng Việt."
+      },
+      {
+        "focus": "Tiết chế đuôi đệm từ tiểu từ JP và giữ đúng cường độ cảm xúc của Oori (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          40,
+          128,
+          204
+        ],
+        "guardrail": "Thể hiện sắc thái hài qua từ lõi thay vì đắp đuôi đệm thừa ('chứ bộ', '...đấy', '...mất'); chỉ bung hết cường độ ở cú ngoặt hài cuối chương (L250–L262)."
+      },
+      {
+        "focus": "Tách nhịp cụm bổ nghĩa dài, câu nhiều chủ thể và câu miêu tả cảnh quan/đàm phán (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          36,
+          44,
+          152
+        ],
+        "guardrail": "Giữ rõ chủ thể và trình tự hành động, tránh treo cụm định ngữ nặng đầu; không ép tách hay đảo khi câu gốc giữ nhịp đã xuôi tai."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 64,
+      "jp_sentence": "ヒヨリはサングラスと帽子で顔面防御力を上げ存在感を下げている俺の手を引いて武漢の雑踏を歩きながら、ウキウキと言った。",
+      "locked_vietnamese": "Tôi đeo kính râm và đội mũ để tăng phòng thủ khuôn mặt lẫn giảm bớt sự hiện diện. Hiyori vừa nắm tay dẫn tôi bước qua dòng người đông đúc ở Vũ Hán, vừa hào hứng nói.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách cụm định ngữ dài trước tân ngữ 'tôi' thành vế chủ động mở đầu rồi nối sang hành động của Hiyori; đã đọc xuôi đơn ngữ VI rõ chủ thể và quan hệ."
+    },
+    {
+      "jp_start_line": 76,
+      "jp_sentence": "魔力増強剤を醸造して造られる魔造酒ネクタルは、実際旨い。魔力欠乏になった時の不愉快な浮遊感を良い方向に反転させたようなフワフワした酩酊感が特徴で、柔らかく香る木の匂いも良い。俺はいつも温めて香りを立たせて飲んでいる。",
+      "locked_vietnamese": "Rượu ủ ma pháp Nectar được lên men từ thuốc tăng cường ma lực quả thực rất ngon. Điểm đặc trưng của loại rượu này là cơn say lâng lâng nhẹ bẫng, như thể đảo ngược cảm giác bồng bềnh khó chịu lúc cạn kiệt ma lực theo hướng tích cực, cộng thêm hương gỗ dịu nhẹ cũng rất tuyệt. Tôi luôn hâm nóng lên cho dậy mùi rồi mới uống.",
+      "reference": "expression-guide.md Mục 2.2",
+      "note": "Giữ chuẩn thuật ngữ 'rượu ủ ma pháp Nectar' và 'cạn kiệt ma lực', tránh lặp từ 'cảm giác' và giữ văn viết giải thích mạch lạc; đã đọc xuôi đơn ngữ VI."
+    },
+    {
+      "jp_start_line": 188,
+      "jp_sentence": "「ふる～い法律があるのよ、まだ武漢が再興し始めた頃の。決闘して勝てば主張を押し通せる系ね。当時の超越者が一般人を黙らせるために作った法律で、もう廃れてるんだけど。そのカビの生えた古い法律を引っ張り出して盾にして、私に決闘を申し込んできたとんでもない奴がいるの。法整備の不備ね」",
+      "locked_vietnamese": "\"Có một đạo luật cũ~ từ hồi Vũ Hán mới bắt đầu tái thiết cơ. Kiểu chỉ cần thắng quyết đấu là có thể áp đặt yêu sách của mình ấy. Đó là luật do người siêu việt thời ấy đặt ra để bịt miệng dân thường, giờ đã lỗi thời rồi. Vậy mà lại có một kẻ quá quắt lôi thứ luật cũ mốc ấy ra làm lá chắn để thách đấu với tôi. Đúng là sơ sót trong việc hoàn thiện pháp luật mà.\"",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Xử lý bẫy '盾に' thành 'làm lá chắn', chuẩn hóa '～' thành '~' ASCII, tránh từ cấm 'hễ' và giữ khẩu khí thanh lịch pha chút bất lực của Kinrenka; đã đọc xuôi đơn ngữ VI."
+    },
+    {
+      "jp_start_line": 248,
+      "jp_sentence": "「ミミミーッ！　我が名はツバキ・スゴイゾ！　勝ったら菜種畑、ぜんぶ私の領地！　いざ尋常に勝負ーッ！」",
+      "locked_vietnamese": "\"Mimimiii! Tên ta là Tsubaki Tuyệt Lắm! Nếu thắng, tất cả ruộng hoa cải đều là lãnh địa của ta! Nào, hãy đường hoàng quyết đấu điii!\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Giữ nhất quán tiếng kêu 'Mimimiii!' và tên 'Tsubaki Tuyệt Lắm', bung đúng cường độ thách đấu hài hước kiểu trẻ con; đã đọc xuôi đơn ngữ VI."
+    }
+  ]
+}

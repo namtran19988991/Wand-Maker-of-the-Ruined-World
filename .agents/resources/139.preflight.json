@@ -1,0 +1,90 @@
+{
+  "chapter": 139,
+  "chapter_profile": {
+    "pov_and_tone": "Ngôi thứ nhất (Oori Kenshi) tự sự hài hước pha điềm đạm xen kẽ tường thuật giao chiến giàu nhịp độ và lời thoại hồn nhiên, gọn gàng của Tsubaki.",
+    "entity_pronouns": [
+      "Lam Phù Thủy ↔ Tsubaki: Hiyori tự xưng 'tôi', gọi 'Tsubaki' hoặc 'em' (cho お前); Tsubaki tự xưng 'em', gọi 'Lam Phù Thủy'.",
+      "Oori dẫn truyện & chỉ Hiyori khi nói với Tsubaki: dẫn truyện gọi Tsubaki là 'con bé' / 'Tsubaki' (tránh 'em ấy') và gọi Hiyori là 'em ấy' / 'Hiyori'; khi nói với Tsubaki về Hiyori (アイツ) tránh gọi 'em ấy' gây trùng với 'em' của Tsubaki, dùng 'người đằng kia' hoặc 'Hiyori'."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Câu niệm chú ma pháp bị ngắt dòng/tách đoạn và ký tự ngắt nhịp ――――",
+        "sample_lines": [
+          148,
+          316,
+          334
+        ],
+        "guardrail": "Đặt nghĩa tiếng Việt ngoài ngoặc và ma pháp ngữ cổ trong (...), đổi ー trong ma pháp ngữ thành - (riêng イィヴァアラー giữ nhất quán Iivaara theo tiền lệ Ch 88), đổi ―――― thành ... và không để sót ký tự cấm."
+      },
+      {
+        "focus": "Định ngữ hành động dài có hai chủ thể và chuỗi tả chiến đấu dồn lớp (expression-guide.md Mục 1.1, 1.2)",
+        "sample_lines": [
+          42,
+          196,
+          272,
+          304
+        ],
+        "guardrail": "Đưa chủ thể hành động lên trước và tách nhịp theo trình tự thời gian thay vì treo định ngữ dài đầu câu; giữ nguyên câu ngắn nếu đọc xuôi đã thoáng."
+      },
+      {
+        "focus": "Bẫy từ cổ trang/kiếm hiệp và nâng cấp sắc thái trong cảnh chiến đấu",
+        "sample_lines": [
+          50,
+          58,
+          188,
+          250
+        ],
+        "guardrail": "Tránh ấu thể (dùng con non), ỉu xìu (dùng ủ rũ), hồng liên (dùng đỏ rực), hàn khí (dùng khí lạnh), chỉ giáo (dùng rèn cho một trận); không hạ tông thô ráp ở đoạn trần thuật."
+      },
+      {
+        "focus": "Chơi chữ nghĩa đen–nghĩa bóng, quán ngữ và bị động dễ đảo chủ thể (expression-guide.md Mục 3.1, 3.4)",
+        "sample_lines": [
+          2,
+          114,
+          328,
+          350
+        ],
+        "guardrail": "Giữ đủ hai tầng nghĩa của 気炎を上げる, chuyển thoát 噛みついた và 腰が引けた, đồng thời dịch đúng bị động ツバキにかけられた魔力封印 là phong ấn do Tsubaki thi triển lên Hiyori."
+      },
+      {
+        "focus": "Khẩu khí hồn nhiên của Tsubaki và tiết chế đuôi đệm trong tự sự ngôi thứ nhất (expression-guide.md Mục 2.1, 2.3)",
+        "sample_lines": [
+          10,
+          74,
+          96,
+          222
+        ],
+        "guardrail": "Giữ lời thoại Tsubaki ngắn gọn, trong sáng, không biến âm ngọng; không chêm đuôi đệm thừa hoặc các từ cứ/vốn/chẳng khi nguyên tác không có sắc thái tương ứng."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 2,
+      "jp_sentence": "言葉でも物理でも気炎を上げるツバキは、身の丈以上の黄金のでっけぇハンマーを背負っていた。",
+      "locked_vietnamese": "Tsubaki đang hừng hực khí thế cả trong lời nói lẫn về mặt vật lý, trên lưng vác một cây búa vàng to đùng cao hơn cả thân người.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Giữ đồng thời tầng nghĩa tinh thần lẫn vật lý của 気炎を上げる và đưa chủ thể Tsubaki lên đầu câu; đã đọc xuôi đơn ngữ rõ nghĩa."
+    },
+    {
+      "jp_start_line": 168,
+      "jp_sentence": "「鎖でナェタク留め置かれた・ジーシォヲン勇士はタルクェァ――――」",
+      "locked_vietnamese": "\"Dũng sĩ (Tarukwea) bị xiềng xích (Naetaku) giam giữ (Ji-showon)...\"",
+      "note": "Đặt nghĩa Việt ngoài ngoặc và ma pháp ngữ cổ trong ngoặc đơn, đổi ー thành -, ―――― thành ... và khớp thứ tự Naetaku → Ji-showon; đã đọc xuôi tự nhiên."
+    },
+    {
+      "jp_start_line": 202,
+      "jp_sentence": "動揺している口ぶりなのに、喋りながら滑らかにサブウェポンの拳銃を抜き撃ちしたのは流石だったが、ツバキもさるもの。深淵金アビスゴールドを素早く射線に割り込ませて弾丸を弾いた。",
+      "locked_vietnamese": "Dù giọng điệu đầy bối rối, Hiyori vẫn vừa nói vừa rút khẩu súng ngắn dự phòng ra bắn mượt mà, đúng là rất đáng nể, nhưng Tsubaki cũng không phải dạng vừa. Con bé nhanh chóng đưa Abyss Gold chắn ngang đường bắn, đánh bật viên đạn đi.",
+      "reference": "expression-guide.md Mục 3.4",
+      "note": "Chuyển thoát quán ngữ さるもの, bỏ vỏ dịch máy và tránh lặp từ đạn; đã đọc xuôi đơn ngữ rõ hai chủ thể Hiyori và Tsubaki."
+    },
+    {
+      "jp_start_line": 304,
+      "jp_sentence": "それでも音を置き去りにする腰の入った真空銀ホロウシルバーパンチは黄金の巨体の炎をかき消して深々と腹部に突き刺さり、見ていてドン引きする威力でツバキを高々と空に打ち上げた。",
+      "locked_vietnamese": "Dù vậy, cú đấm Hollow Silver dồn lực từ hông bỏ lại cả âm thanh phía sau vẫn đánh tan lớp lửa trên thân hình vàng khổng lồ rồi găm sâu vào phần bụng. Với uy lực khiến tôi nhìn thôi cũng phải phát hoảng, cú đấm hất tung Tsubaki bay vút lên trời cao.",
+      "reference": "expression-guide.md Mục 1.1",
+      "note": "Tách 2 câu gọn nhịp để không dồn ứ bổ ngữ, bỏ ruby lặp và giữ đúng bối cảnh Oori đang ngồi xem; đã đọc xuôi đơn ngữ mượt."
+    }
+  ]
+}

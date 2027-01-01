@@ -172,6 +172,8 @@
 | 焔魔法 | **Hỏa diễm ma pháp** | Hệ thống | Đại ma pháp hệ lửa thuộc dòng Kế Hỏa Phù Thủy (bổ sung tiền lệ từ Ch 88, 111, 136). |
 | 甲１類 / 甲1類 | **hạng Giáp 1** | Phân hạng ma vật | Phân hạng ma vật cấp AA có sức mạnh vượt quy chuẩn (như Thao Thiết, Đại Quái Thú, Daidarabotchi, Ma Vương). |
 | 魔力欠乏 | **cạn kiệt ma lực** | Trạng thái ma pháp | Trạng thái cạn kiệt ma lực gây cảm giác bồng bềnh khó chịu, chóng mặt và có thể dẫn đến ngất xỉu (Ch 73, 111, 113, 138). |
+| 防御魔法 | **Ma pháp phòng ngự** | Ma pháp phòng thủ | Các loại ma pháp tạo lá chắn bảo vệ cơ thể hoặc ngăn đòn/ma pháp lạc hướng (xuất hiện từ Ch 108, 128, 138, 139). |
+| 身体強化魔法 | **Ma pháp cường hóa cơ thể** | Ma pháp hỗ trợ | Ma pháp dùng ma lực tăng cường sức mạnh và tốc độ thể chất (xuất hiện từ Ch 121, 129, 137, 139). |
 
 ---
 
@@ -248,6 +250,7 @@
 | 妹になってあげる | **Em sẽ làm em gái của anh nhé** | Ma pháp ngụy trang tuổi tác (年齢偽装魔法) | Lời niệm ma pháp ngụy trang tuổi tác của Succubus (Ch 135). |
 | 早く精気をくれないと死んじゃうわ | **Nếu không mau cho em tinh khí là em sẽ chết đấy** | Ma pháp giả vờ khóc (噓泣き魔法) | Lời niệm ma pháp giả vờ khóc của Succubus (Ch 135). |
 | 私を忘れないで | **Xin đừng quên em** | Ma pháp tự hủy (自爆魔法) | Lời niệm ma pháp tự hủy của Succubus, ngoại lệ duy nhất không phải ma pháp tiêu chuẩn tại các nhà thổ (Ch 135). |
+| 鎖でナェタク留め置かれた・ジーシォヲン勇士はタルクェァ―――― | **Dũng sĩ (Tarukwea) bị xiềng xích (Naetaku) giam giữ (Ji-showon)...** | Ma pháp chưa rõ hệ (ngắt quãng) | Câu niệm chú của Hiyori mở đầu trận quyết đấu với Tsubaki nhưng bị phong ấn ma lực cắt ngang (chương 139). |
 
 ---
 
@@ -332,7 +335,7 @@
 | 不可視グレムリン | **Gremlin vô hình** | Loại Gremlin | Loại Gremlin mắt thường không nhìn thấy; ở ma vật dạng hồn ma sẽ hiện hình sau khi chết, còn linh kiện trong Gremlin Ma Vương vẫn giữ trạng thái vô hình dù Ma Vương đã chết. |
 | 幽霊グレムリン / 幽霊（不可視）グレムリン | **Gremlin hồn ma** | Biến thể Gremlin | Cách gọi rút gọn của Kenshi cho loại Gremlin vô hình mang đặc tính ma vật dạng hồn ma trong Gremlin Ma Vương. |
 | 固有色グレムリン | **Gremlin màu đặc trưng** | Khoáng vật / Ma thạch | Viên Gremlin mang màu sắc riêng bắt nguồn từ máu của người tạo ra hoặc ma vật (Chương 28, 41, 90). |
-| 深淵金 (アビスゴールド) / 随魔金属 | **Abyss Gold / Kim loại ma lực tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
+| 深淵金 (アビスゴールド) / 随魔金属 / 魔法随意金属 | **Abyss Gold / Kim loại ma lực tùy biến / Kim loại ma pháp tùy biến** | Khoáng vật / Kim loại ma pháp | Kim loại màu vàng kim xuất hiện sau 80 năm, dùng làm vòng chân nhận diện chim én đưa thư và thỏi kim loại biến thành ghế của Hiyori (chương 91, 95). |
 | 真空銀 (ホロウシルバー) | **Hollow Silver** | Khoáng vật / Kim loại ma pháp | Kim loại màu bạc xuất hiện sau 80 năm, dùng làm thẻ căn cước của Hiyori (Chương 91). |
 | 魔法金属 | **Kim loại ma pháp** | Khoáng vật & Kim loại | Các kim loại đặc thù có tính chất ma pháp như Abyss Gold hay Hollow Silver (Chương 93, 95). |
 | 啜命鉄 (ライフアイアン) | **Life Iron** | Kim loại ma pháp | Kim loại ma pháp mới phát hiện năm ngoái, tạo bằng cách đưa kim loại trung gian xử lý qua tia sét tím của Gremlin vào sinh vật rồi gây cái chết ma pháp; đặc tính chưa rõ (chương 98). |

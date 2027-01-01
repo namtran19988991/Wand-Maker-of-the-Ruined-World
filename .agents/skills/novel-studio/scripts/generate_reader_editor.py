@@ -1847,7 +1847,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
       // 1. Try current detected port
       try {{
         const ctrl = new AbortController();
-        const tid = setTimeout(() => ctrl.abort(), 2000);
+        const tid = setTimeout(() => ctrl.abort(), 15000);
         const apiUrl = `${{getApiBaseUrl()}}/api/save`;
         const res = await fetch(apiUrl, {{
           method: 'POST',
@@ -1869,7 +1869,7 @@ HTML_PAGE_TEMPLATE = """<!DOCTYPE html>
         for (const p of uniquePorts) {{
           try {{
             const ctrl = new AbortController();
-            const tid = setTimeout(() => ctrl.abort(), 1000);
+            const tid = setTimeout(() => ctrl.abort(), 10000);
             const probeRes = await fetch(`http://127.0.0.1:${{p}}/api/save`, {{
               method: 'POST',
               headers: {{ 'Content-Type': 'application/json' }},

@@ -1,0 +1,290 @@
+{
+  "agent": "novel-editor",
+  "chapter": 139,
+  "aligned_sha256": "aaf76283a9c9aea2ebaabe85306ec78acda66e36a00a87a61b03fcb405879e6d",
+  "summary": "Bản dịch chương 139 giữ đúng nhịp hài, giọng thoại và diễn biến trận đấu giữa Hiyori và Tsubaki, sạch từ cấm cơ học và không lệch số đoạn. Các điểm cần chỉnh tập trung vào 1 lỗi sót dấu chấm giữa '・' trong câu niệm chú (Block 23), một số lỗi kết hợp từ/ngoại động từ (như 'biến hình Abyss Gold', 'bị ... bật văng ra', 'tình cảm nặng trĩu', 'dư chấn', 'lớp vũ trang', 'lăn kềnh'), cú pháp dịch sát kiểu Nhật và rải rác từ bồi 'đầy'. Ngoài ra, đề nghị người dịch đối chiếu lại tiền lệ/glossary cho câu chú 'イィヴァアラー' (Block 24) xem có cần giữ dấu '-' cuối thành '(Iivaara-)' theo Mục 7 hay giữ '(Iivaara)' theo tiền lệ.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 7,
+      "current_text": "Nhưng nếu được thì cuộc tái ngộ đừng diễn ra vào lúc này có lẽ tốt hơn.",
+      "proposed_text": "Nhưng nếu được, có lẽ tái ngộ vào lúc khác thì tốt hơn.",
+      "severity": "medium",
+      "reason": "Bám tuyến tính '再会は今じゃない方が良かったかな' khiến mệnh đề chủ ngữ dùng 'đừng' ('cuộc tái ngộ đừng diễn ra...') ghép gượng trước 'có lẽ tốt hơn'. Đưa 'có lẽ' lên đầu vế nhận định và diễn đạt trực diện để câu tự nhiên, gọn hơn mà giữ đủ nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 2,
+      "line_approx": 19,
+      "current_text": "Nghe bảo con bé mua bằng tháng lương đầu tiên.",
+      "proposed_text": "Con bé bảo là mua bằng tháng lương đầu tiên.",
+      "severity": "low",
+      "reason": "Gốc JP '初任給で買ったと言っていた' có chủ thể là Sekitan (người vừa gửi quà cho Hiyori cầm hộ ở câu trước), không phải tin đồn gián tiếp kiểu 'Nghe bảo'. Đổi sang 'Con bé bảo là...' để đúng nguồn tin và gọn hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 3,
+      "line_approx": 23,
+      "current_text": "Tsubaki cười tươi rói rồi vui vẻ phun lửa lên, nhưng lập tức thu lại nụ cười, ánh mắt nghi hoặc.",
+      "proposed_text": "Tsubaki vui vẻ cười tươi rói rồi phun lửa lên, nhưng lập tức thu lại nụ cười, ánh mắt nghi hoặc.",
+      "severity": "low",
+      "reason": "Trong gốc '嬉しそうにニッコリしたツバキは炎を噴き上げたが', trạng ngữ '嬉しそうに' bổ nghĩa cho 'ニッコリした' (cười tươi), không phải 'phun lửa lên'. Đưa 'vui vẻ' về đúng vị trí trước 'cười tươi rói' để câu thuận tự nhiên.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 4,
+      "line_approx": 31,
+      "current_text": "Sau đó, con bé nhìn quanh một lượt rồi ánh mắt chạm phải tôi, lúc này đang ngồi bó gối trong lớp ma pháp phòng ngự ở một góc quảng trường cách khu vực quyết đấu một đoạn.",
+      "proposed_text": "Sau đó, con bé nhìn quanh một lượt rồi chạm mắt với tôi, lúc này đang ngồi bó gối trong lớp ma pháp phòng ngự ở một góc quảng trường cách khu vực quyết đấu một đoạn.",
+      "severity": "medium",
+      "reason": "Cụm 'ánh mắt chạm phải tôi' sai kết hợp từ tự nhiên trong tiếng Việt (và lặp từ 'ánh mắt' ở câu liền trước) khi gốc '俺と目が合った' là hai người chạm mắt nhau. Đổi thành 'chạm mắt với tôi' cho đúng nghĩa và gọn mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 5,
+      "line_approx": 43,
+      "current_text": "Tsubaki vui vẻ chạy lại định nhào vào người tôi, nhưng bị lớp ma pháp phòng ngự bật văng ra khiến con bé ngã bệt xuống đất.",
+      "proposed_text": "Tsubaki vui vẻ chạy lại định nhào vào người tôi, nhưng bị lớp ma pháp phòng ngự đẩy bật ra khiến con bé ngã bệt xuống đất.",
+      "severity": "medium",
+      "reason": "Cấu trúc 'bị lớp ma pháp phòng ngự bật văng ra' dùng nội động từ 'bật' như ngoại động từ có tác nhân đứng trước. Đổi sang 'đẩy bật ra' khớp nghĩa bị bật ngược lại của '跳ね返されて' và đúng ngữ pháp tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 6,
+      "line_approx": 43,
+      "current_text": "Nhìn thú cưng đáng yêu đang xoa trán đầy ủ rũ, tôi thấy đau lòng.",
+      "proposed_text": "Nhìn thú cưng đáng yêu đang ủ rũ xoa trán, tôi thấy đau lòng.",
+      "severity": "low",
+      "reason": "Bỏ từ bồi 'đầy' không có trong gốc 'おでこをさすってしょんぼりする' và tránh cụm bổ ngữ gượng 'xoa trán đầy ủ rũ', chuyển thành 'đang ủ rũ xoa trán' gọn và tự nhiên hơn.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 7,
+      "line_approx": 97,
+      "current_text": "Thật quá thiếu chân thành.",
+      "proposed_text": "Quá thiếu chân thành.",
+      "severity": "low",
+      "reason": "Tránh xếp chồng hai phó từ tăng cường 'Thật quá' (đồng thời lặp cấu trúc với câu kết đoạn sau). Giữ một điểm nhấn gọn 'Quá thiếu chân thành.' đúng sắc thái '不誠実極まりない。'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.3 (Thể hiện cảm xúc, phản ứng và khẩu khí nhân vật)"
+    },
+    {
+      "id": 8,
+      "line_approx": 99,
+      "current_text": "Mới có chuyện nhỏ thế này mà tôi đã dao động, xem ra hoàn toàn không thể đáp lại tình cảm nặng trĩu suốt 80 năm của Hiyori. Thật quá kém cỏi.",
+      "proposed_text": "Mới có chuyện nhỏ thế này mà tôi đã dao động, xem ra hoàn toàn không thể đáp lại tình cảm mang sức nặng 80 năm của Hiyori. Thật kém cỏi.",
+      "severity": "medium",
+      "reason": "'tình cảm nặng trĩu' mang trường nghĩa u uất/gánh nặng, lệch sắc thái '80年の重みをもつ想い' (tình cảm mang sức nặng 80 năm); đồng thời bỏ 'quá' ở câu chốt 'Thật quá kém cỏi.' vì gốc '不甲斐なし。' chỉ là câu cảm thán ngắn không tăng cường kép.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 9,
+      "line_approx": 107,
+      "current_text": "Em sẽ giành cả ruộng hoa cải lẫn được xoa đầu.",
+      "proposed_text": "Em sẽ giành cả ruộng hoa cải lẫn quyền được xoa đầu.",
+      "severity": "medium",
+      "reason": "Động từ 'giành' không đi trực tiếp với cụm động từ bị động 'được xoa đầu' trong cấu trúc song hành 'cả [danh từ] lẫn [được + V]'. Bổ sung danh từ trung tâm 'quyền' để đúng ngữ pháp mà vẫn sát nghĩa '菜種畑もナデナデも手に入れる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 125,
+      "current_text": "Đáp lại, Tsubaki cũng giơ một tay về phía Hiyori, cất tiếng kêu đầy dũng mãnh, đồng thời làm cây búa vàng khổng lồ biến dạng mềm dẻo rồi bắt đầu bao phủ lấy toàn thân.",
+      "proposed_text": "Đáp lại, Tsubaki cũng giơ một tay về phía Hiyori, cất tiếng kêu dũng mãnh, đồng thời làm cây búa vàng khổng lồ mềm ra, biến dạng rồi bắt đầu bao phủ toàn thân con bé.",
+      "severity": "medium",
+      "reason": "Bỏ từ bồi 'đầy' (gốc chỉ là '勇ましく'), sửa cụm kết hợp gượng 'biến dạng mềm dẻo' (từ 'ぐにゃぐにゃ変形させ') thành 'mềm ra, biến dạng' và bổ sung quy chiếu 'con bé' sau 'toàn thân' để rõ đối tượng được bao phủ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 11,
+      "line_approx": 131,
+      "current_text": "Tôi từng vài lần nhìn thấy Hiyori biến hình Abyss Gold.",
+      "proposed_text": "Tôi từng vài lần nhìn thấy Hiyori biến đổi hình dạng Abyss Gold.",
+      "severity": "medium",
+      "reason": "'biến hình' trong tiếng Việt là nội động từ, không nhận trực tiếp tân ngữ 'Abyss Gold' (gốc dùng thể sai khiến '変形させている'). Đổi sang 'biến đổi hình dạng Abyss Gold' để đúng ngữ pháp và nghĩa gốc.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 133,
+      "current_text": "Tốc độ biến hình Abyss Gold của Tsubaki thậm chí còn nhanh hơn cả Hiyori.",
+      "proposed_text": "Tốc độ biến đổi hình dạng Abyss Gold của Tsubaki thậm chí còn nhanh hơn cả Hiyori.",
+      "severity": "medium",
+      "reason": "Tương tự câu liền trước, 'biến hình' không đi với tân ngữ trực tiếp 'Abyss Gold' ('深淵金変形速度'). Đổi thành 'biến đổi hình dạng Abyss Gold' để đúng kết hợp động–tân ngữ và thống nhất trong đoạn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 145,
+      "current_text": "Dù giọng điệu đầy bối rối, Hiyori vẫn vừa nói vừa rút khẩu súng ngắn dự phòng ra bắn mượt mà, đúng là rất đáng nể, nhưng Tsubaki cũng không phải dạng vừa.",
+      "proposed_text": "Dù giọng điệu bối rối, động tác vừa nói vừa rút khẩu súng ngắn dự phòng ra bắn của Hiyori vẫn mượt mà đáng nể, nhưng Tsubaki cũng không phải dạng vừa.",
+      "severity": "medium",
+      "reason": "Cụm 'bắn mượt mà' gượng kết hợp từ (trong gốc '滑らかに' bổ nghĩa cho động tác rút súng bắn nhanh '抜き撃ち'), đồng thời bỏ từ bồi 'đầy' và gom vế 'đúng là rất đáng nể' để câu gọn mạch hơn.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 14,
+      "line_approx": 147,
+      "current_text": "Tsubaki hoàn tất việc biến hình Abyss Gold, mang dáng vẻ một người khổng lồ bọc giáp vàng cao hơn 3 mét.",
+      "proposed_text": "Tsubaki hoàn tất việc biến đổi hình dạng Abyss Gold, mang dáng vẻ một người khổng lồ bọc giáp vàng cao hơn 3 mét.",
+      "severity": "medium",
+      "reason": "Sửa lỗi dùng nội động từ 'biến hình' kèm tân ngữ trực tiếp 'Abyss Gold' ('深淵金の変形を完了させ'), đồng bộ thành 'biến đổi hình dạng Abyss Gold' cho chuẩn tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 15,
+      "line_approx": 153,
+      "current_text": "Cú đấm hụt cắm phập xuống đất làm đất cát bắn tung tóe, tạo ra dư chấn như thể vừa ném một chiếc xe tải nhẹ từ tầng ba xuống.",
+      "proposed_text": "Cú đấm hụt cắm phập xuống đất làm đất cát bắn tung tóe, tạo ra cơn chấn động như thể vừa ném một chiếc xe tải nhẹ từ tầng ba xuống.",
+      "severity": "medium",
+      "reason": "Sai trường nghĩa: 'dư chấn' là rung chấn sót lại sau động đất, còn gốc '衝撃が走る' chỉ lực va đập/chấn động trực tiếp từ cú đấm. Đổi thành 'cơn chấn động' để chính xác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 16,
+      "line_approx": 157,
+      "current_text": "Con bé dùng được thứ kỹ thuật cao cấp mà ngay cả Hiyori đã xem Hatobato làm mẫu vẫn chưa tái hiện được à?",
+      "proposed_text": "Con bé dùng được thứ kỹ thuật cao cấp mà ngay cả Hiyori dù đã xem Hatobato làm mẫu vẫn chưa tái hiện được à?",
+      "severity": "low",
+      "reason": "Thiếu liên từ nhượng bộ 'dù' cho '見てもなお', khiến cụm 'Hiyori đã xem Hatobato làm mẫu' dễ bị đọc lướt thành định ngữ trước khi tới 'vẫn chưa'. Thêm 'dù' để sáng rõ quan hệ nhượng bộ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 17,
+      "line_approx": 165,
+      "current_text": "Con bé tung cú đá sắc bén xé gió, giáng cú đấm nặng nề rung chuyển mặt đất, rồi chớp thời cơ quật ngã đối thủ đầy điêu luyện.",
+      "proposed_text": "Con bé tung cú đá sắc bén xé gió, giáng cú đấm nặng nề rung chuyển mặt đất, rồi chớp thời cơ quật ngã đối thủ thật điêu luyện.",
+      "severity": "low",
+      "reason": "Kết hợp 'đầy điêu luyện' không tự nhiên trong tiếng Việt (từ 'điêu luyện' chỉ trình độ thành thạo, không ghép với 'đầy'). Đổi sang 'thật điêu luyện' khớp với '見事に投げる'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 18,
+      "line_approx": 167,
+      "current_text": "Những động tác rõ ràng là đã rèn luyện một môn võ thuật nào đó ấy khiến sức chiến đấu của bộ giáp khổng lồ bọc lửa tăng vọt lên gấp nhiều lần.",
+      "proposed_text": "Rõ ràng con bé đã rèn luyện một môn võ thuật nào đó, và những động tác ấy khiến sức chiến đấu của bộ giáp khổng lồ bọc lửa tăng vọt gấp nhiều lần.",
+      "severity": "medium",
+      "reason": "Dịch sát mệnh đề định ngữ Nhật '武術を修めた動き' khiến 'những động tác' trở thành chủ thể của 'đã rèn luyện một môn võ thuật', đồng thời chủ ngữ quá nặng đầu với chữ 'ấy' treo xa. Tách vế làm rõ chủ thể là Tsubaki và bỏ 'lên' thừa sau 'tăng vọt'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 19,
+      "line_approx": 177,
+      "current_text": "Tsubaki rất thành thục chiến thuật tận dụng Abyss Gold. Tưởng như đang đấm nhau tay đôi với người khổng lồ bọc lửa, nắm đấm ấy bỗng biến thành búa hoặc kiếm.",
+      "proposed_text": "Tsubaki rất thành thục kỹ thuật chiến đấu tận dụng Abyss Gold. Vừa tưởng như đang đấm nhau tay đôi với người khổng lồ bọc lửa thì nắm đấm của con bé bỗng biến thành búa hoặc kiếm.",
+      "severity": "medium",
+      "reason": "'戦闘術' chỉ kỹ thuật chiến đấu, không phải 'chiến thuật' (sách lược); ngoài ra vế trước không có danh từ 'nắm đấm' nên 'nắm đấm ấy' ('その拳') bị hẫng quy chiếu. Đổi thành 'kỹ thuật chiến đấu' và dùng khung 'Vừa tưởng như... thì nắm đấm của con bé...' cho rõ chủ thể và liền mạch.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 20,
+      "line_approx": 179,
+      "current_text": "Nếu tập trung chú ý vào nắm đấm, lần này nhiệt lượng lại tích tụ ở phần bụng bộ giáp, rồi một mũi Pile Bunker phóng vọt ra cùng luồng lửa bùng nổ.",
+      "proposed_text": "Nếu tập trung chú ý vào nắm đấm, nhiệt lượng lại tích tụ ở phần bụng bộ giáp, rồi một mũi Pile Bunker phóng vọt ra cùng luồng lửa bùng nổ.",
+      "severity": "medium",
+      "reason": "Dịch sát '今度は' thành 'lần này' đặt sau mệnh đề điều kiện khái quát 'Nếu...' gây lủng củng cú pháp. Lược 'lần này' vì từ 'lại' đã diễn đạt đủ ý chuyển hướng công kích.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 21,
+      "line_approx": 183,
+      "current_text": "Ngay cả ngọn lửa bao quanh cũng không phải để trang trí mà mang đầy tính tấn công.",
+      "proposed_text": "Ngay cả ngọn lửa bao quanh cũng không phải để trang trí mà có tính tấn công.",
+      "severity": "low",
+      "reason": "Bỏ cụm bồi 'mang đầy' không có trong gốc '攻撃性がある', viết gọn trực diện thành 'có tính tấn công'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 22,
+      "line_approx": 199,
+      "current_text": "Nhìn về phía con bé, Hiyori nở một nụ cười đầy dữ tợn.",
+      "proposed_text": "Nhìn về phía con bé, Hiyori nở nụ cười dữ tợn.",
+      "severity": "low",
+      "reason": "Bỏ từ bồi 'đầy' (và lược 'một') vốn không có trong gốc '凶暴に笑った', tránh kết hợp gượng 'nụ cười đầy dữ tợn'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 23,
+      "line_approx": 227,
+      "current_text": "Rồi em ấy dùng tay trái khẽ vẫy gọi đầy dịu dàng, còn tay phải cuộn xoáy khí lạnh và bắt đầu niệm chú.",
+      "proposed_text": "Rồi em ấy dùng tay trái vẫy gọi dịu dàng, còn tay phải cuộn xoáy khí lạnh và bắt đầu niệm chú.",
+      "severity": "low",
+      "reason": "Gốc '左手で優しく手招きし' không có 'khẽ' và 'đầy'; lược hai từ bồi để câu gọn, sát nguyên tác.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 24,
+      "line_approx": 229,
+      "current_text": "\"Ánh trăng (××)・làn gió mát, tất cả (×× Fifi)...\"",
+      "proposed_text": "\"Ánh trăng (××), làn gió mát, tất cả (×× Fifi)...\"",
+      "severity": "high",
+      "reason": "Còn sót ký tự dấu chấm giữa tiếng Nhật '・' nằm ngoài dấu ngoặc đơn trong câu niệm chú tiếng Việt ('(××)・làn gió mát'), vi phạm quy chuẩn trình bày câu niệm chú Mục 7 style-guide.md. Đổi sang dấu phẩy chuẩn tiếng Việt.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng (Quy chuẩn trình bày câu niệm chú ma pháp — Mục 7 style-guide.md)"
+    },
+    {
+      "id": 25,
+      "line_approx": 233,
+      "current_text": "Hiyori đã tận mắt chứng kiến phong ấn ma lực của Hatobato.",
+      "proposed_text": "Hiyori đã chứng kiến phong ấn ma lực của Hatobato.",
+      "severity": "low",
+      "reason": "Bỏ từ bồi 'tận mắt' không có trong gốc '見ている', giữ nhịp khẳng định gọn tương đồng với câu liền sau ('魔力封印解除も見ている。').",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 26,
+      "line_approx": 249,
+      "current_text": "Bị ma pháp luyện băng thuật phá hủy hoàn toàn lớp vũ trang, Tsubaki loạng choạng đứng dậy, phụt lửa lên rồi vào tư thế chiến đấu.",
+      "proposed_text": "Bị ma pháp luyện băng thuật phá hủy hoàn toàn trang bị, Tsubaki loạng choạng đứng dậy, phụt lửa lên rồi vào tư thế chiến đấu.",
+      "severity": "medium",
+      "reason": "Cụm 'lớp vũ trang' sai kết hợp loại từ – danh từ trong tiếng Việt ('vũ trang' không đi với loại từ 'lớp'). Đổi thành 'trang bị' đúng nghĩa '武装' và đồng bộ với cách dịch ở Block 16.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 27,
+      "line_approx": 251,
+      "current_text": "Thế nhưng, vừa thấy Hiyori bẻ khớp tay kêu răng rắc vào tư thế nghênh chiến, con bé liền chùn bước.",
+      "proposed_text": "Thế nhưng, vừa thấy Hiyori bẻ khớp tay kêu răng rắc rồi vào tư thế nghênh chiến, con bé liền chùn bước.",
+      "severity": "low",
+      "reason": "Hai cụm động từ nối tiếp ('bẻ khớp tay kêu răng rắc' và 'vào tư thế nghênh chiến', gốc nối bằng 'て') viết dính nhau dễ gây vướng nhịp đọc. Thêm 'rồi' để tách mạch hành động rõ ràng.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.1 (Tách/gộp câu dài và chọn dấu ngắt theo mạch tiếng Việt)"
+    },
+    {
+      "id": 28,
+      "line_approx": 257,
+      "current_text": "Tsubaki nghiến răng đầy ấm ức, nhưng rồi vẫn ngoan ngoãn lăn kềnh ra đất, ngửa bụng lên và nói với Hiyori.",
+      "proposed_text": "Tsubaki nghiến răng ấm ức, nhưng rồi vẫn ngoan ngoãn lăn tròn ra đất, ngửa bụng lên và nói với Hiyori.",
+      "severity": "medium",
+      "reason": "'lăn kềnh' mang sắc thái ngã sóng soài/nặng nề, làm lệch hình ảnh lăn mình gọn gàng, đáng yêu kiểu thú cưng của '地面にコロンと転がり' (đồng thời bỏ từ bồi 'đầy' trong 'đầy ấm ức'). Đổi sang 'lăn tròn ra đất' để khớp sắc thái gốc.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.2 (Định vị tầng từ vựng hai chiều theo ngữ cảnh)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ]
+}

@@ -190,3 +190,9 @@
 | Lam Phù Thủy | Kinrenka | **tôi** | **cô** | Xưng hô ngang hàng, thẳng thắn, thường gọi thẳng tên Kinrenka; thỏa thuận đấu thay lấy gỗ làm trượng (Ch 138). |
 | Kinrenka | Oori Kenshi (Tôi) | **tôi** | **Oori** | Lần đầu gặp ở Vũ Hán, gọi thẳng tên Oori; sau khi biết chứng sợ giao tiếp của anh đã đeo mặt nạ gỗ để nói chuyện (Ch 138). |
 | Oori Kenshi (Tôi) | Kinrenka | **tôi** | **cô** | [Nhắc đến: Kinrenka / cô ấy] Đối thoại lịch sự pha lúng túng, giữ cảnh giác nhẹ với hệ giá trị của tộc Hoa Phù Thủy (Ch 138). |
+| Lam Phù Thủy | Tsubaki | **chị** | **em** | Gọi thẳng tên 'Tsubaki' hoặc 'em' (cho お前); sau khi hóa người thống nhất xưng 'chị' - gọi 'em' với cả ba chị em kỳ giông lửa (Ch 139). |
+| Tsubaki | Lam Phù Thủy | **em** | **Lam Phù Thủy** | Gọi thẳng 'Lam Phù Thủy', tự xưng 'em'; coi là đồng loại trong đàn, ghen tị vì được Oori xoa đầu (Ch 139). |
+| Lam Phù Thủy | Mokutan | **chị** | **em** | Gọi thẳng tên 'Mokutan' hoặc 'em'; sau khi hóa người thống nhất xưng 'chị' - gọi 'em' với cả ba chị em kỳ giông lửa. |
+| Mokutan | Lam Phù Thủy | **em** | **Lam Phù Thủy** | Gọi thẳng 'Lam Phù Thủy', tự xưng 'em' (Ch 98). |
+| Lam Phù Thủy | Sekitan | **chị** | **em** | Gọi thẳng tên 'Sekitan' hoặc 'em'; sau khi hóa người thống nhất xưng 'chị' - gọi 'em' với cả ba chị em kỳ giông lửa. |
+| Sekitan | Lam Phù Thủy | **em** | **Lam Phù Thủy** | Gọi thẳng 'Lam Phù Thủy', tự xưng 'em'. |

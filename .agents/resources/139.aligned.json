@@ -1,0 +1,408 @@
+{
+  "chapter": "139",
+  "style_nuances": [
+    {
+      "title": "⚡ QUY CHUẨN NIỆM CHÚ MA PHÁP (Mục 7 style-guide.md)",
+      "rules": [
+        "Nghĩa tiếng Việt đặt ở BÊN NGOÀI dấu ngoặc đơn.",
+        "Phần ma pháp ngữ cổ đại / Katakana / ký tự niệm chú bắt buộc đặt BÊN TRONG ngoặc đơn `(...)`.",
+        "Dấu kéo dài `ー` trong Katakana ma pháp ngữ (kể cả đứng đầu mảnh như `ーッノ`) chuyển thành gạch nối `-` (ví dụ `(-tno)`, `Keyaabu-to`).",
+        "Dấu chấm giữa `・` trong ngoặc ma pháp ngữ `(...)` đổi thành khoảng trắng ` ` (ví dụ `ェトロヴ・カ` -> `(Etorovu Ka)`).",
+        "Ví dụ chuẩn: \"Hỡi ngọn lửa (Jin Ga).\", \"Đóng băng đi (Vaara)!\", \"Vũ khí (Garuga), quyết tâm (xox)\"."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🗣️ QUY CHUẨN PHIÊN ÂM TƯỢNG THANH, TIẾNG THỞ & BIỂU CẢM (Mục 6.2 style-guide.md)",
+      "rules": [
+        "Ưu tiên chuyển tiếng thở, tiếng cười, từ tượng thanh hoặc biểu cảm sang dạng phiên âm tự nhiên thay vì dịch cứng sang tiếng Việt thô/nặng (như 'Hộc, hộc', 'Hà hà') hoặc câu giải thích khô khan.",
+        "Ví dụ chuẩn: `はぁっ、はぁっ` / `はぁ、はぁ` → `Hah, hah...`; `はぁ…` / `ハァ` → `Haa...`; `はは` / `あはは` → `Haha` / `Ahaha`; `くくッ` → `Kukuh...`; `ふふん` → `Fufun...`; `おや / あら` → `Ara`.",
+        "Ngoại lệ dịch thẳng sang tiếng Việt tự nhiên: `チッ` → `Chậc` (không dịch 'chậc một tiếng')."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "139　ツバキ・スゴイゾ",
+      "vi_text": "# Chương 139: Tsubaki Tuyệt Lắm"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 11,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "jp_text": "言葉でも物理でも気炎を上げるツバキは、身の丈以上の黄金のでっけぇハンマーを背負っていた。服のように体にまとわりつき燃え盛る赤い炎は熱で空気を歪ませ陽炎を作り、足元に生える雑草を焦がす。\n\nあんなに小さかったツバキが立派になって……！　飼い主として鼻が高い。人型になってしまった以外は満点だ。スゴイゾ！\n\nでも、できれば再会は今じゃない方が良かったかな。\n\n「ミミミ？　青の魔女いる！？　なんで！？」\n\nまさかの再会に驚愕する俺とヒヨリに負けないぐらい、ツバキも驚いた。ヒヨリの姿に目を留めるや漫画のように（あるいは猫のように）跳び上がって驚き、目を丸くする。",
+      "vi_text": "Tsubaki đang hừng hực khí thế cả trong lời nói lẫn về mặt vật lý, trên lưng vác một cây búa vàng to đùng cao hơn cả thân người. Ngọn lửa đỏ bùng cháy quấn quanh cơ thể con bé như quần áo làm không khí xung quanh méo mó vì sức nóng, tạo nên làn hơi chập chờn và thiêu sém đám cỏ dại mọc dưới chân.\n\nTsubaki ngày nào còn bé xíu, giờ đã trưởng thành chững chạc thế này...! Là chủ nuôi, tôi thấy rất tự hào. Ngoại trừ việc biến thành hình người ra thì đều đạt điểm tuyệt đối. Tuyệt Lắm!\n\nNhưng nếu được thì cuộc tái ngộ đừng diễn ra vào lúc này có lẽ tốt hơn.\n\n\"Mimimi? Lam Phù Thủy ở đây à!? Sao lại thế!?\"\n\nTsubaki cũng kinh ngạc không thua gì tôi và Hiyori đang sửng sốt trước cuộc gặp lại bất ngờ này. Vừa trông thấy Hiyori, con bé liền nhảy dựng lên như trong manga (hoặc như một con mèo), tròn xoe mắt."
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 13,
+      "vi_end_line": 21,
+      "vi_paragraph_start_lines": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "jp_text": "ヒヨリはぎこちなく手を振り、目線を右往左往させた。\n\n「あ、ああ。久しぶりだな、ツバキ。元気そうで何よりだ」\n\n「ミ、元気！　モクタンとセキタン、フヨウ会った？　みんな元気？　蜘蛛さんも？」\n\n「元気だよ。そうだ、セキタンからお土産を預かっている。植物油の詰め合わせだ。初任給で買ったと言っていた。後で渡す」\n\n「セキタン、エライゾ！」",
+      "vi_text": "Hiyori gượng gạo giơ tay vẫy, ánh mắt đảo qua đảo lại.\n\n\"À, ừ. Lâu rồi không gặp nhỉ, Tsubaki. Em khỏe mạnh thế này là tốt rồi.\"\n\n\"Mi, em khỏe! Có gặp Mokutan, Sekitan với Fuyou không? Mọi người đều khỏe chứ? Cả Nhện-san nữa?\"\n\n\"Đều khỏe cả. À phải rồi, tôi đang giữ hộ quà của Sekitan gửi cho em đấy. Là một bộ dầu thực vật. Nghe bảo con bé mua bằng tháng lương đầu tiên. Lát nữa tôi đưa cho.\"\n\n\"Sekitan, Giỏi Lắm!\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 23,
+      "vi_end_line": 31,
+      "vi_paragraph_start_lines": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "jp_text": "嬉しそうにニッコリしたツバキは炎を噴き上げたが、すぐに笑顔を消し、訝しげにする。\n\n「それで、青の魔女なんでここに？　私の応援してくれる？」\n\n「いやそれが。そのだな、決闘の応援に来たわけじゃなくて……そうか、キンレンカめ。これだから私に？　姉の友達と戦いたくなかったのか？　だからといって私に、いや私とツバキの関係を知ってる訳では無いのか。クソッ、頭がおかしくなりそうだ。全部継火が悪い！」\n\n「？？？」\n\n頭を抱えて苦しむ情緒不安定な青の魔女を怪訝そうに見ていたツバキは、鼻をフンフンさせて首を傾げる。それから周囲を見回し、決闘スペースから少し離れた広場の隅で防御魔法に護られ体育座りしている俺と目が合った。",
+      "vi_text": "Tsubaki cười tươi rói rồi vui vẻ phun lửa lên, nhưng lập tức thu lại nụ cười, ánh mắt nghi hoặc.\n\n\"Thế tại sao Lam Phù Thủy lại ở đây? Cổ vũ cho em à?\"\n\n\"Không, chuyện đó... Ờ thì, tôi không phải đến để cổ vũ quyết đấu... Ra vậy, cái cô Kinrenka này. Vì chuyện này nên mới nhờ tôi à? Không muốn đánh với bạn của chị gái mình sao? Dù vậy sao lại đẩy cho tôi... à không, cô ấy đâu có biết quan hệ giữa tôi với Tsubaki. Khốn thật, đầu óc tôi sắp loạn hết lên rồi. Tất cả là tại Kế Hỏa!\"\n\n\"???\"\n\nTsubaki nhìn dáng vẻ ôm đầu khổ sở, tâm trạng bất ổn của Lam Phù Thủy với ánh mắt khó hiểu, khịt khịt mũi rồi nghiêng đầu. Sau đó, con bé nhìn quanh một lượt rồi ánh mắt chạm phải tôi, lúc này đang ngồi bó gối trong lớp ma pháp phòng ngự ở một góc quảng trường cách khu vực quyết đấu một đoạn."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 33,
+      "vi_end_line": 41,
+      "vi_paragraph_start_lines": [
+        33,
+        35,
+        37,
+        39,
+        41
+      ],
+      "jp_text": "「あれ？　オーリみたいなのいる」\n\n「ようツバキ」\n\n「！？　オーリの声。オーリ？　オーリなの？　雰囲気変わった？」\n\n「埋め込んでたグレムリン摘出したからな。お前も幼体の頃と雰囲気変わったしお互い様だろ」\n\n「ミミミ！　オーリ生き返った！　オーリ！」",
+      "vi_text": "\"Ủa? Có ai trông giống Oori kìa.\"\n\n\"Chào Tsubaki.\"\n\n\"!? Giọng của Oori. Oori? Là Oori thật à? Khí chất của anh thay đổi rồi à?\"\n\n\"Vì anh đã lấy con Gremlin cấy trong người ra rồi. Em cũng thay đổi khí chất so với hồi còn là con non nên hòa nhau cả thôi.\"\n\n\"Mimimi! Oori sống lại rồi! Oori!\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 43,
+      "vi_end_line": 51,
+      "vi_paragraph_start_lines": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "jp_text": "ツバキは嬉しそうに駆け寄ってきて俺に飛びつこうとしたが、防御魔法に跳ね返されて尻もちをついた。おでこをさすってしょんぼりする可愛いペットに心が痛む。\n\nスマン。決闘の決着がつくまで安全圏にいさせてくれ。\n\n「今から決闘だろ？　終わったら色々聞かせてくれよ。お前もここまで旅してきたんだろ」\n\n「いーよ。でも決闘相手、まだ来てない。遅刻」\n\n「キンレンカは青の魔女を決闘代理に立てた。お前はアイツと戦うんだ」",
+      "vi_text": "Tsubaki vui vẻ chạy lại định nhào vào người tôi, nhưng bị lớp ma pháp phòng ngự bật văng ra khiến con bé ngã bệt xuống đất. Nhìn thú cưng đáng yêu đang xoa trán đầy ủ rũ, tôi thấy đau lòng.\n\nXin lỗi nhé. Cho tôi ở yên trong vùng an toàn cho đến khi trận quyết đấu phân thắng bại đã.\n\n\"Sắp quyết đấu rồi đúng không? Đánh xong thì kể anh nghe đủ chuyện nhé. Em cũng đã đi một chặng đường dài để tới tận đây mà.\"\n\n\"Được thôi. Nhưng đối thủ quyết đấu vẫn chưa tới. Đến muộn rồi.\"\n\n\"Kinrenka đã cử Lam Phù Thủy làm người đánh thay. Em sẽ đấu với người đằng kia đấy.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 53,
+      "vi_end_line": 61,
+      "vi_paragraph_start_lines": [
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "jp_text": "「えっ」\n\n俺がヒヨリを指さすと、ツバキは目を瞬いた。\n\n頭が痛そうにこっちを見ている青の魔女を見て、俺を見る。\n\nまた青の魔女を見て、また俺を見る。\n\n五、六回見比べたツバキは、キリッとした顔で頷いた。",
+      "vi_text": "\"Hả?\"\n\nKhi tôi chỉ tay về phía Hiyori, Tsubaki chớp chớp mắt.\n\nCon bé quay sang Lam Phù Thủy đang nhìn về phía này với vẻ mặt đau đầu, rồi lại nhìn tôi.\n\nLại nhìn Lam Phù Thủy, rồi lại nhìn tôi.\n\nSau khi nhìn qua nhìn lại năm, sáu lượt, Tsubaki gật đầu với gương mặt nghiêm nghị."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 63,
+      "vi_end_line": 71,
+      "vi_paragraph_start_lines": [
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "jp_text": "「分かった。私スゴイゾ。オーリ、私のスゴイの見てて！」\n\n「マジで？　ヒヨリに勝つつもりなのか？」\n\n「私強くなった。負けない。一番なる！　だから勝てるよー言って？」\n\n「おー、根性あるな。勝っ……」\n\nおねだりされるがまま応援してやろうとした俺は、ヒヨリの視線に気付いて口を閉じた。",
+      "vi_text": "\"Em hiểu rồi. Em Tuyệt Lắm. Oori, anh nhìn xem em tuyệt cỡ nào nhé!\"\n\n\"Thật không đấy? Em định thắng Hiyori thật à?\"\n\n\"Em mạnh lên rồi. Sẽ không thua đâu. Em sẽ thành số một! Nên anh nói là em thắng được đi?\"\n\n\"Ồ, gan dạ đấy. Thắng...\"\n\nTôi vừa định chiều theo lời nài nỉ mà cổ vũ cho con bé thì nhận ra ánh mắt của Hiyori nên liền ngậm miệng lại."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 73,
+      "vi_end_line": 81,
+      "vi_paragraph_start_lines": [
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "jp_text": "そうだ。俺のために頑張ってくれる彼女を応援しなくてどうする？　ペットの応援はできない。\n\n「いや。すまんが俺はヒヨリの応援を……」\n\n「ミ……」\n\n前言撤回しようとすると、今度はツバキが酷く悲しそうに目を伏せてしまう。俺はまた口を閉じた。\n\n80年以上経ってもまだ声を覚えていてくれた健気なペットを応援してやらなくてどうする？　ここでヒヨリ側についたらツバキが可哀そうだ。",
+      "vi_text": "Đúng rồi. Không cổ vũ cho bạn gái đang cố gắng vì mình thì sao được? Không thể cổ vũ cho thú cưng được.\n\n\"Không. Xin lỗi nhé, anh phải cổ vũ cho Hiyori...\"\n\n\"Mi...\"\n\nVừa định rút lại lời nói thì lần này đến lượt Tsubaki cụp mắt xuống đầy buồn bã. Tôi lại ngậm miệng.\n\nKhông cổ vũ cho thú cưng tình nghĩa vẫn còn nhớ giọng mình dù đã qua hơn 80 năm thì sao được? Lúc này mà đứng về phía Hiyori thì tội nghiệp Tsubaki quá."
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 83,
+      "vi_end_line": 91,
+      "vi_paragraph_start_lines": [
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "jp_text": "「やっぱりツバキの応援を……いやヒヨリの……お゛あ゛あ゛っ、あ、頭痛くなってきた……！」\n\n彼女を応援すればペットが悲しみ。\n\nペットを応援すれば彼女が悲しむ。\n\n俺もかなり人間関係の機微が分かってきたと自負しているが、分かってきたせいで苦しい。人間関係めんどくせぇーッ！\n\n「あーもー分かった。ツバキ、稽古つけてもらってこい！　俺はヒヨリだけ応援する！　すまん！」",
+      "vi_text": "\"Hay là anh cổ vũ cho Tsubaki... không, Hiyori... Ưaaa, á, anh bắt đầu thấy đau đầu rồi...!\"\n\nCổ vũ cho bạn gái thì thú cưng buồn.\n\nCổ vũ cho thú cưng thì bạn gái buồn.\n\nTôi cũng tự nhận mình đã hiểu kha khá những điều tinh tế trong các mối quan hệ giữa người với người, nhưng chính vì hiểu nên mới khổ thế này. Quan hệ giữa người với người đúng là phiền phức quá!\n\n\"Thôi được rồi. Tsubaki, em lên để Hiyori rèn cho một trận đi! Anh chỉ cổ vũ cho Hiyori thôi! Xin lỗi nhé!\""
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 93,
+      "vi_end_line": 101,
+      "vi_paragraph_start_lines": [
+        93,
+        95,
+        97,
+        99,
+        101
+      ],
+      "jp_text": "「ミ゛ッ！？　オーリ意地悪。勝っても菜種油分けてあげない！」\n\nツバキは怒ってベーッと舌を出し、頬を膨らませながらロープで区切られた決闘区画へ歩いて行った。悲しい。\n\n俺は自分が情けないよ。あと30年はヒヨリを一番に愛し抜くと誓ったのに、ヒヨリの応援を即断できなかった。不誠実極まりない。\n\nこんな程度の事で気持ちが揺れていたのでは、やはりヒヨリの80年の重みをもつ想いに応える事なんて到底できない。不甲斐なし。\n\n俺が凹んでいる間にも事態は進み、決闘区画に入ったツバキは黄金のクソデカハンマーを振り回し物怖じせず青の魔女に嚙みついた。",
+      "vi_text": "\"Miii!? Oori xấu tính. Có thắng em cũng không chia dầu hạt cải cho đâu!\"\n\nTsubaki giận dỗi lè lưỡi ra, phồng má bước vào khu vực quyết đấu được ngăn bằng dây thừng. Buồn thật.\n\nTôi thấy bản thân mình thật tệ hại. Đã thề sẽ yêu Hiyori nhất trên đời thêm 30 năm nữa, vậy mà lại không thể lập tức quyết định cổ vũ cho em ấy. Thật quá thiếu chân thành.\n\nMới có chuyện nhỏ thế này mà tôi đã dao động, xem ra hoàn toàn không thể đáp lại tình cảm nặng trĩu suốt 80 năm của Hiyori. Thật quá kém cỏi.\n\nTrong lúc tôi đang chán nản, tình hình vẫn tiếp diễn. Bước vào khu vực quyết đấu, Tsubaki vung vẩy cây búa vàng khổng lồ, không chút e dè mà gắt lên với Lam Phù Thủy."
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 103,
+      "vi_end_line": 111,
+      "vi_paragraph_start_lines": [
+        103,
+        105,
+        107,
+        109,
+        111
+      ],
+      "jp_text": "「青の魔女ズルい。オーリの匂いべったり。毎日いーっぱいナデナデしてもらってるんだ！」\n\n「へぇっ！？　あ、うん。ナデナデ。まあうん。ハハハ……」\n\n「青の魔女にだって勝つ。菜種畑もナデナデも手に入れる。一番なる！」\n\n「あー……ツバキがやる気なら良いんだが。せめて殺しは無しにしないか」\n\n「？　当たり前。群れの仲間、死んだら悲しい。まいったした方の負け！」",
+      "vi_text": "\"Lam Phù Thủy chơi xấu. Dính đầy mùi của Oori. Ngày nào cũng được xoa đầu thật nhiều chứ gì!\"\n\n\"Hảa!? À, ừ. Xoa đầu. Ờ thì, ừ. Hahaha...\"\n\n\"Em sẽ thắng cả Lam Phù Thủy luôn. Em sẽ giành cả ruộng hoa cải lẫn được xoa đầu. Em sẽ thành số một!\"\n\n\"À... Nếu Tsubaki đã có tinh thần như vậy thì cũng tốt. Nhưng ít nhất chúng ta quy ước không giết nhau nhé?\"\n\n\"? Đương nhiên rồi. Đồng loại trong đàn mà chết thì buồn lắm. Ai đầu hàng trước là thua!\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 113,
+      "vi_end_line": 121,
+      "vi_paragraph_start_lines": [
+        113,
+        115,
+        117,
+        119,
+        121
+      ],
+      "jp_text": "キンレンカは生死問わずの決闘形式だと言っていたが、双方の合意がとれてそれは無しになる。\n\nかくして母と娘のガチンコバトルは幕を開けた。\n\nお互いに距離を取り、投げ上げた小石が地面に触れた途端に決闘が始まる。\n\n何も持っていない両手を前に突き出したヒヨリは、早口で詠唱を始めた。\n\n「鎖でナェタク留め置かれた・ジーシォヲン勇士はタルクェァ――――」",
+      "vi_text": "Kinrenka từng bảo đây là thể thức quyết đấu bất kể sống chết, nhưng hai bên đã thống nhất bỏ quy định đó.\n\nThế là trận quyết đấu thực thụ giữa hai mẹ con chính thức mở màn.\n\nCả hai giữ khoảng cách với nhau, và ngay khoảnh khắc viên sỏi tung lên chạm đất, trận quyết đấu bắt đầu.\n\nHiyori đưa hai bàn tay không ra phía trước rồi bắt đầu niệm chú thật nhanh.\n\n\"Dũng sĩ (Tarukwea) bị xiềng xích (Naetaku) giam giữ (Ji-showon)...\""
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 123,
+      "vi_end_line": 133,
+      "vi_paragraph_start_lines": [
+        123,
+        125,
+        127,
+        129,
+        131,
+        133
+      ],
+      "jp_text": "「ミミミーッ！」\n\n対してツバキも片手をヒヨリに突き出し勇ましく鳴きながら、クソデカ黄金ハンマーをぐにゃぐにゃ変形させ全身を覆い始める。\n\n魔力操作に応じて容易に変形する魔法随意金属、深淵金アビスゴールドだ。\n\n確かに杖の使用は禁じられているが、魔法金属の使用は禁じられていない。古い決闘法だから、比較的新しい技術の制限は考慮されていないらしい。\n\n俺は何度かヒヨリが深淵金アビスゴールドを変形させているのを見た事がある。\n\nツバキの深淵金アビスゴールド変形速度はヒヨリよりも更に早い。まるで生きているように素早く形状を変え、大きく広がっていく。",
+      "vi_text": "\"Mimimii!\"\n\nĐáp lại, Tsubaki cũng giơ một tay về phía Hiyori, cất tiếng kêu đầy dũng mãnh, đồng thời làm cây búa vàng khổng lồ biến dạng mềm dẻo rồi bắt đầu bao phủ lấy toàn thân.\n\nĐó là Abyss Gold, loại kim loại ma pháp tùy biến dễ dàng thay đổi hình dạng theo thao tác điều khiển ma lực.\n\nĐúng là luật cấm dùng trượng phép, nhưng lại không cấm dùng kim loại ma pháp. Vì là luật quyết đấu cổ nên có vẻ không tính đến việc hạn chế các công nghệ tương đối mới.\n\nTôi từng vài lần nhìn thấy Hiyori biến hình Abyss Gold.\n\nTốc độ biến hình Abyss Gold của Tsubaki thậm chí còn nhanh hơn cả Hiyori. Thứ kim loại ấy nhanh chóng thay đổi hình dáng như có sự sống rồi lan rộng ra."
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 135,
+      "vi_end_line": 143,
+      "vi_paragraph_start_lines": [
+        135,
+        137,
+        139,
+        141,
+        143
+      ],
+      "jp_text": "しかしそれでも変形完了よりヒヨリの詠唱完成の方が早い。\n\nそのはずだった。\n\n「！？　バカな、魔力封印？　どこでこれを覚えた！？」\n\n「ミーッミッミッ！　魔法無し！　殴り合い！　私はツバキ・スゴイゾ！」\n\nヒヨリは詠唱の途中で驚愕し、呪文を中断する。",
+      "vi_text": "Thế nhưng ngay cả vậy, Hiyori vẫn niệm xong câu chú trước khi quá trình biến hình hoàn tất.\n\nLẽ ra phải là như thế.\n\n\"!? Không thể nào, phong ấn ma lực? Em học chiêu này ở đâu thế!?\"\n\n\"Mii-mi-mi! Không ma pháp! Đấu tay đôi! Em là Tsubaki Tuyệt Lắm!\"\n\nHiyori sửng sốt giữa chừng rồi ngắt câu chú."
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 145,
+      "vi_end_line": 153,
+      "vi_paragraph_start_lines": [
+        145,
+        147,
+        149,
+        151,
+        153
+      ],
+      "jp_text": "動揺している口ぶりなのに、喋りながら滑らかにサブウェポンの拳銃を抜き撃ちしたのは流石だったが、ツバキもさるもの。深淵金アビスゴールドを素早く射線に割り込ませて弾丸を弾いた。\n\nツバキは深淵金アビスゴールドの変形を完了させ、全長３ｍを超える黄金の巨人全身鎧の姿になった。鎧の隙間からは紅蓮の炎が吐息のように溢れ、凄まじい威圧感がある。\n\n「へんしーん！　ミミッ、覚悟！」\n\n焔の金属巨人の中から、ツバキの猛る叫び声がくぐもって聞こえる。\n\n巨体に見合わない俊敏さで殴りかかって来るアーマード・ツバキの巨大な黄金の拳を、ヒヨリは大きく後ろに跳んで避けた。外れた拳が地面に突き刺さると土砂が飛び散り、三階から軽トラを叩きつけたような衝撃が走る。",
+      "vi_text": "Dù giọng điệu đầy bối rối, Hiyori vẫn vừa nói vừa rút khẩu súng ngắn dự phòng ra bắn mượt mà, đúng là rất đáng nể, nhưng Tsubaki cũng không phải dạng vừa. Con bé nhanh chóng đưa Abyss Gold chắn ngang đường bắn, đánh bật viên đạn đi.\n\nTsubaki hoàn tất việc biến hình Abyss Gold, mang dáng vẻ một người khổng lồ bọc giáp vàng cao hơn 3 mét. Từ các khe hở trên bộ giáp, ngọn lửa đỏ rực trào ra như hơi thở, tỏa ra áp lực kinh người.\n\n\"Biến hình! Mimi, chuẩn bị tinh thần đi!\"\n\nTừ bên trong người khổng lồ kim loại bốc lửa, tiếng hét đầy khí thế của Tsubaki vọng ra trầm đục.\n\nArmored Tsubaki vung nắm đấm vàng khổng lồ lao tới bằng sự nhanh nhẹn không hề tương xứng với thân hình đồ sộ, còn Hiyori bật nhảy mạnh ra sau né tránh. Cú đấm hụt cắm phập xuống đất làm đất cát bắn tung tóe, tạo ra dư chấn như thể vừa ném một chiếc xe tải nhẹ từ tầng ba xuống."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 155,
+      "vi_end_line": 163,
+      "vi_paragraph_start_lines": [
+        155,
+        157,
+        159,
+        161,
+        163
+      ],
+      "jp_text": "おいおいつえーぞ。マジでスゴイな、ツバキ！　スゴイぞカッコイイぞ！\n\nヒヨリですらハトバトの手本を見てもなお再現できていない高等技術を使えるのか？\n\nしかも魔法金属で武装し、体格差を帳消しにするどころか凌駕している。スピードもパワーもある。\n\n流石ヒヨリの娘、そして俺のペットだ。青の魔女に挑み、勝機を見出せるだけの手札はちゃんと持っていた。\n\nツバキは怒涛の勢いで魔力を封じられたヒヨリを攻め立てた。",
+      "vi_text": "Này này, mạnh quá vậy. Tsubaki lợi hại thật sự! Tuyệt quá, ngầu quá!\n\nCon bé dùng được thứ kỹ thuật cao cấp mà ngay cả Hiyori đã xem Hatobato làm mẫu vẫn chưa tái hiện được à?\n\nHơn nữa, nhờ trang bị bằng kim loại ma pháp, con bé không những xóa nhòa chênh lệch thể hình mà còn vượt trội hơn hẳn. Có cả tốc độ lẫn sức mạnh.\n\nĐúng là con gái của Hiyori, và cũng là thú cưng của tôi. Con bé thực sự nắm trong tay những quân bài đủ để thách đấu Lam Phù Thủy và tìm ra cơ hội chiến thắng.\n\nTsubaki lao vào tấn công Hiyori đang bị phong ấn ma lực với khí thế như vũ bão."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 165,
+      "vi_end_line": 173,
+      "vi_paragraph_start_lines": [
+        165,
+        167,
+        169,
+        171,
+        173
+      ],
+      "jp_text": "空気を切り裂き鋭く蹴り、大地を震わせ重く殴り、隙を見て見事に投げる。\n\n明らかに何かしらの武術を修めた動きは、炎を纏う巨体装甲の戦闘力を何倍にも跳ね上げていた。\n\n「ミミミミミ、ミミミのミミミ！　もひとつミミーッ！」\n\n「くっ……！」\n\nツバキの攻撃にヒヨリが防戦一方になっている理由は、もちろん娘だからというのもあるのだろう。ヒヨリが親だと知らず、思いっきりぶつかってくるツバキとは違う。",
+      "vi_text": "Con bé tung cú đá sắc bén xé gió, giáng cú đấm nặng nề rung chuyển mặt đất, rồi chớp thời cơ quật ngã đối thủ đầy điêu luyện.\n\nNhững động tác rõ ràng là đã rèn luyện một môn võ thuật nào đó ấy khiến sức chiến đấu của bộ giáp khổng lồ bọc lửa tăng vọt lên gấp nhiều lần.\n\n\"Mimimimimi, mimimi lại mimimi! Thêm một phát mimii nữa!\"\n\n\"Khự...!\"\n\nLý do Hiyori chỉ toàn phòng thủ trước các đòn tấn công của Tsubaki tất nhiên cũng có phần vì con bé là con gái em ấy. Khác hẳn với Tsubaki không biết Hiyori là mẹ mình nên lao vào đánh hết sức."
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 175,
+      "vi_end_line": 183,
+      "vi_paragraph_start_lines": [
+        175,
+        177,
+        179,
+        181,
+        183
+      ],
+      "jp_text": "それに加えてツバキがかなりトリッキーな戦い方をするのも厄介だった。\n\nツバキは深淵金アビスゴールドを活用した戦闘術に熟達していた。炎を纏う巨人と拳で殴り合いをしていたと思ったら、その拳が突然ハンマーや剣に変わる。\n\n拳に意識を集中すれば、今度は鎧の腹部に熱が蓄積され、爆炎と共に杭打機パイルバンカーが飛び出してくる。\n\n迂闊に組み合えば、金属を操り這わせ拘束しようとしてくる。\n\n纏う炎すら飾りではなく攻撃性がある。",
+      "vi_text": "Thêm vào đó, lối đánh biến hóa đầy bất ngờ của Tsubaki cũng rất khó đối phó.\n\nTsubaki rất thành thục chiến thuật tận dụng Abyss Gold. Tưởng như đang đấm nhau tay đôi với người khổng lồ bọc lửa, nắm đấm ấy bỗng biến thành búa hoặc kiếm.\n\nNếu tập trung chú ý vào nắm đấm, lần này nhiệt lượng lại tích tụ ở phần bụng bộ giáp, rồi một mũi Pile Bunker phóng vọt ra cùng luồng lửa bùng nổ.\n\nNếu sơ ý lao vào áp sát vật lộn, con bé sẽ điều khiển kim loại bò trườn tới để trói chặt đối thủ.\n\nNgay cả ngọn lửa bao quanh cũng không phải để trang trí mà mang đầy tính tấn công."
+    },
+    {
+      "block_id": 19,
+      "vi_start_line": 185,
+      "vi_end_line": 193,
+      "vi_paragraph_start_lines": [
+        185,
+        187,
+        189,
+        191,
+        193
+      ],
+      "jp_text": "当然ながら、炎は熱い。ツバキに近接戦を挑まれれば熱波が身を焼き焦がす。近くにいるだけで常人なら黒焦げだ。\n\nヒヨリは魔力を励起させ冷気に変えて熱を中和していたが、魔力封印のせいで魔法として形成されるほどの出力が出ていない。かなりキツそうだ。\n\n拳を受け流し、蹴りを払っているヒヨリの額からは滝のように汗が流れ落ちる。\n\n強い。\n\n強いぞツバキ！　魅せてくれるじゃないか！",
+      "vi_text": "Đương nhiên, lửa rất nóng. Nếu bị Tsubaki ép vào cận chiến, sóng nhiệt sẽ thiêu đốt cơ thể. Chỉ cần đứng gần thôi, người thường cũng đã cháy đen.\n\nHiyori kích thích ma lực chuyển hóa thành khí lạnh để trung hòa sức nóng, nhưng vì bị phong ấn ma lực nên không đủ công suất để định hình thành ma pháp. Trông em ấy khá chật vật.\n\nHiyori vừa hóa giải những cú đấm vừa gạt đi các cú đá, mồ hôi từ trán em ấy chảy xuống như thác.\n\nMạnh thật.\n\nMạnh quá, Tsubaki! Đúng là khiến người xem phải mãn nhãn!"
+    },
+    {
+      "block_id": 20,
+      "vi_start_line": 195,
+      "vi_end_line": 203,
+      "vi_paragraph_start_lines": [
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "jp_text": "「まいったは！？　青の魔女、まいったは！？」\n\n「私を侮るなよ、ツバキ……！」\n\n音速を突破する強烈な回し蹴りでヒヨリを大きく吹き飛ばしたツバキに、ヒヨリは凶暴に笑った。\n\nヒヨリは胸元に手を突っ込み、首飾りを引きちぎりアミュレットを取り出した。更にポケットから超越者証明証を出し、二つまとめて硬く握り込む。\n\nするとヒヨリの拳を中心に見えない力場が展開された。",
+      "vi_text": "\"Đầu hàng chưa!? Lam Phù Thủy, đầu hàng chưa!?\"\n\n\"Đừng có coi thường tôi đấy, Tsubaki...!\"\n\nTsubaki tung một cú đá vòng cầu cực mạnh vượt tốc độ âm thanh, đánh văng Hiyori ra xa. Nhìn về phía con bé, Hiyori nở một nụ cười đầy dữ tợn.\n\nHiyori thọc tay vào ngực áo, giật đứt sợi dây chuyền để lấy ra chiếc bùa hộ mệnh. Em ấy rút thêm thẻ chứng nhận người siêu việt từ trong túi, nắm chặt cả hai thứ trong lòng bàn tay.\n\nNgay sau đó, một trường lực vô hình tỏa ra với tâm điểm là nắm đấm của Hiyori."
+    },
+    {
+      "block_id": 21,
+      "vi_start_line": 205,
+      "vi_end_line": 213,
+      "vi_paragraph_start_lines": [
+        205,
+        207,
+        209,
+        211,
+        213
+      ],
+      "jp_text": "真空銀ホロウシルバーだ。\n\n真空銀ホロウシルバーはアミュレットと接触させる事で魔法減衰力場を発生させる。大魔法を無効化できるほどには強くないが、ツバキの炎を無効化するだけなら充分。\n\n姿勢を低くし矢のように駆けたヒヨリは、疾駆の勢いをそのままに炎巨人に拳を振りかぶった。\n\n「ぶちかませ、ヒヨリーッ！」\n\n「任せろ！　大利が信じる私は無敵だ！」",
+      "vi_text": "Là Hollow Silver.\n\nKhi tiếp xúc với bùa hộ mệnh, Hollow Silver sẽ tạo ra trường lực suy giảm ma pháp. Tuy không đủ mạnh để vô hiệu hóa đại ma pháp, nhưng chỉ để triệt tiêu ngọn lửa của Tsubaki thì dư sức.\n\nHiyori hạ thấp trọng tâm rồi lao đi như một mũi tên, giữ nguyên đà chạy vung nắm đấm về phía người khổng lồ lửa.\n\n\"Đấm cho một cú ra trò đi, Hiyori!\"\n\n\"Cứ để em lo! Đã được Oori tin tưởng thì em là vô địch!\""
+    },
+    {
+      "block_id": 22,
+      "vi_start_line": 215,
+      "vi_end_line": 223,
+      "vi_paragraph_start_lines": [
+        215,
+        217,
+        219,
+        221,
+        223
+      ],
+      "jp_text": "応援に応え、ヒヨリは笑った。\n\nヒヨリは身体強化魔法すら使っていない。素の身体能力で戦っている。\n\nそれでも音を置き去りにする腰の入った真空銀ホロウシルバーパンチは黄金の巨体の炎をかき消して深々と腹部に突き刺さり、見ていてドン引きする威力でツバキを高々と空に打ち上げた。\n\n「ミ゛ーッ！？」\n\n鋼鉄より頑丈なはずの深淵金アビスゴールド装甲がひしゃげ、ツバキが苦しげな悲鳴をあげる。",
+      "vi_text": "Đáp lại tiếng cổ vũ, Hiyori bật cười.\n\nHiyori thậm chí còn không dùng ma pháp cường hóa cơ thể. Em ấy đang chiến đấu bằng thể chất thuần túy.\n\nDù vậy, cú đấm Hollow Silver dồn lực từ hông bỏ lại cả âm thanh phía sau vẫn đánh tan lớp lửa trên thân hình vàng khổng lồ rồi găm sâu vào phần bụng. Với uy lực khiến tôi nhìn thôi cũng phải phát hoảng, cú đấm hất tung Tsubaki bay vút lên trời cao.\n\n\"Miii!?\"\n\nLớp giáp Abyss Gold lẽ ra phải cứng cáp hơn cả thép bị móp méo, còn Tsubaki bật ra tiếng kêu đau đớn."
+    },
+    {
+      "block_id": 23,
+      "vi_start_line": 225,
+      "vi_end_line": 233,
+      "vi_paragraph_start_lines": [
+        225,
+        227,
+        229,
+        231,
+        233
+      ],
+      "jp_text": "空中でジタバタもがくツバキを、ヒヨリは地上から見上げる。\n\nそして左手で優しく手招きし、右手に冷気を渦巻かせ呪文を唱え始めた。\n\n「月影も××・涼風も全て××フィフィ・――――」\n\n「ミ゛！？　な、なんで魔法使える！？」\n\nヒヨリはハトバトの魔力封印を見ている。",
+      "vi_text": "Hiyori từ mặt đất ngước nhìn Tsubaki đang vùng vẫy giữa không trung.\n\nRồi em ấy dùng tay trái khẽ vẫy gọi đầy dịu dàng, còn tay phải cuộn xoáy khí lạnh và bắt đầu niệm chú.\n\n\"Ánh trăng (××)・làn gió mát, tất cả (×× Fifi)...\"\n\n\"Mii!? T-tại sao lại dùng được ma pháp!?\"\n\nHiyori đã tận mắt chứng kiến phong ấn ma lực của Hatobato."
+    },
+    {
+      "block_id": 24,
+      "vi_start_line": 235,
+      "vi_end_line": 243,
+      "vi_paragraph_start_lines": [
+        235,
+        237,
+        239,
+        241,
+        243
+      ],
+      "jp_text": "魔力封印解除も見ている。\n\n時間をかければ、ツバキにかけられた魔力封印を解く事だってできるのだ。\n\n「氷になればいいイィヴァアラー！」\n\n「ミミーッ！」\n\nツバキが落下しながら繰り出した拳と、ヒヨリの魔法を帯びた拳が衝突する。",
+      "vi_text": "Em ấy cũng đã thấy cả cách giải trừ phong ấn ma lực.\n\nChỉ cần có thời gian, em ấy hoàn toàn có thể giải trừ cả phong ấn ma lực do Tsubaki thi triển.\n\n\"Hãy hóa thành băng (Iivaara)!\"\n\n\"Mimii!\"\n\nNắm đấm Tsubaki tung ra trong lúc rơi xuống va mạnh vào nắm đấm mang theo ma pháp của Hiyori."
+    },
+    {
+      "block_id": 25,
+      "vi_start_line": 245,
+      "vi_end_line": 253,
+      "vi_paragraph_start_lines": [
+        245,
+        247,
+        249,
+        251,
+        253
+      ],
+      "jp_text": "瞬間、ツバキが纏っていた黄金の鎧は全て透き通った氷に変成し、一瞬にして粉々に砕け散った。\n\nべしゃりと地面に落ちたツバキは両手を見て愕然とする。\n\n錬氷術魔法で武装を完全破壊されたツバキは、よろよろと立ち上がり焔を噴き上げてファイティングポーズを取る。\n\nしかし、拳を鳴らして迎え撃つ姿勢を見せたヒヨリを見ると腰が引けた。\n\n「ツバキ。私はお前を傷付けたいわけじゃない。だがあくまでも戦うというなら、殴り倒す」",
+      "vi_text": "Ngay khoảnh khắc đó, cả bộ giáp vàng Tsubaki khoác trên người đều chuyển hóa thành lớp băng trong suốt, rồi vỡ vụn tan tành trong tích tắc.\n\nTsubaki rơi cái bẹp xuống đất, sững sờ nhìn hai bàn tay mình.\n\nBị ma pháp luyện băng thuật phá hủy hoàn toàn lớp vũ trang, Tsubaki loạng choạng đứng dậy, phụt lửa lên rồi vào tư thế chiến đấu.\n\nThế nhưng, vừa thấy Hiyori bẻ khớp tay kêu răng rắc vào tư thế nghênh chiến, con bé liền chùn bước.\n\n\"Tsubaki. Tôi không muốn làm em bị thương đâu. Nhưng nếu em vẫn nhất quyết đánh tiếp, tôi sẽ đấm gục em đấy.\""
+    },
+    {
+      "block_id": 26,
+      "vi_start_line": 255,
+      "vi_end_line": 265,
+      "vi_paragraph_start_lines": [
+        255,
+        257,
+        259,
+        261,
+        263,
+        265
+      ],
+      "jp_text": "「ミミミ……！」\n\nツバキは悔しそうに歯噛みしたが、素直に地面にコロンと転がり、お腹を見せてヒヨリに言った。\n\n「まいったする。私の負け！」\n\nかくして母と娘の決闘は母の勝利で決着した。\n\nでも、ツバキもめっちゃ強かった。\n\n大健闘したツバキ・スゴイゾに拍手だ！",
+      "vi_text": "\"Mimimi...!\"\n\nTsubaki nghiến răng đầy ấm ức, nhưng rồi vẫn ngoan ngoãn lăn kềnh ra đất, ngửa bụng lên và nói với Hiyori.\n\n\"Em đầu hàng. Em thua rồi!\"\n\nThế là trận quyết đấu giữa hai mẹ con khép lại bằng chiến thắng của người mẹ.\n\nNhưng Tsubaki cũng thực sự rất mạnh.\n\nMột tràng pháo tay cho Tsubaki Tuyệt Lắm đã chiến đấu thật xuất sắc nào!"
+    }
+  ]
+}

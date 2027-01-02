@@ -1,0 +1,84 @@
+{
+  "chapter": 140,
+  "chapter_profile": {
+    "pov_and_tone": "Tự sự ngôi thứ nhất của Oori Kenshi với giọng tỉnh bơ, hài hước đời thường, đan xen đối thoại nhanh giữa Oori, Hiyori, Kinrenka và giọng trẻ con hồn nhiên của Tsubaki, cùng các đoạn tường thuật gián tiếp và phân tích cơ chế ma pháp khách quan.",
+    "entity_pronouns": [
+      "Kinrenka ↔ Hiyori: xưng 'tôi' - 'cô' ngang hàng lịch thiệp; 'お姉様' của Kinrenka chỉ chị gái Fuyou ('chị gái tôi').",
+      "Oori → Tsubaki: đối thoại xưng 'anh' - 'em', dẫn chuyện nhắc là 'con bé' / 'Tsubaki'; Tsubaki gọi 'Oori' hoặc 'anh', tự xưng 'em'.",
+      "Hatobato: Oori nhắc bằng 'Hatobato-san'; trong lời Tsubaki kể lại (nháy đơn '...'), Hatobato tự xưng 'ta' với giọng hơi cổ điển nhưng tránh cổ trang Trung Quốc."
+    ],
+    "chapter_risks": [
+      {
+        "focus": "Phân biệt giọng tường thuật gián tiếp (hành trình ở Hàn Quốc của Tsubaki) và giọng tự sự hài hước của Oori, tránh thêm đuôi đệm thừa từ tiểu từ JP (expression-guide.md Mục 2.1, 2.2).",
+        "sample_lines": [
+          74,
+          76,
+          98,
+          126
+        ],
+        "guardrail": "Giữ tông trần thuật sạch, trung tính ở đoạn tường thuật gián tiếp (~らしい, ~そうだ) và tự sự đời thường của Oori; không làm khô nhịp hài cố ý ở câu chốt hay câu kiểu RPG (dòng 136, 232, 238)."
+      },
+      {
+        "focus": "Xử lý chính xác khẩu khí trẻ con, tiếng kêu đặc trưng và ngoặc lồng trong lời kể của Tsubaki (style-guide.md Mục 5, 6; expression-guide.md Mục 2.3).",
+        "sample_lines": [
+          28,
+          70,
+          120,
+          132
+        ],
+        "guardrail": "Đổi 『』 lồng trong thoại sang nháy đơn '...' (dòng 130), giữ tiếng kêu 'Mi/Mimi/Mii' theo tiền lệ và đúng nghĩa 'cái đuôi của chính Tsubaki' ở dòng 120; không biến âm thành nói ngọng."
+      },
+      {
+        "focus": "Bảo toàn pha hiểu nhầm không chủ ngữ giữa Oori và Hiyori cùng thoại kéo dài hai đoạn (style-guide.md Mục 5; expression-guide.md Mục 1.3).",
+        "sample_lines": [
+          142,
+          144,
+          188,
+          192
+        ],
+        "guardrail": "Giữ nguyên câu thán phục 'つっっよ' ở dòng 188 không gắn chủ ngữ để trọn vẹn lý do Hiyori hiểu nhầm ở dòng 192; mở ngoặc kép đầu dòng 142 và chỉ đóng ở cuối dòng 144."
+      },
+      {
+        "focus": "Kiểm soát bẫy từ cấm, ruby thuật ngữ và phân biệt cặp hành động gần nghĩa (expression-guide.md Mục 3.1, 3.2).",
+        "sample_lines": [
+          12,
+          18,
+          26,
+          30,
+          92
+        ],
+        "guardrail": "Tránh 'tỉnh bơ' (平気), 'ấu thể' (幼体), 'khả nghi' (怪しい); viết gọn 'Abyss Gold' / 'Hollow Silver' không lặp nghĩa ruby; phân biệt rõ '背伸び' (rướn người) với 'つま先立ち' (nhón gót)."
+      }
+    ]
+  },
+  "locked_sentences": [
+    {
+      "jp_start_line": 74,
+      "jp_sentence": "灰の上に座り込んで身振り手振りをしながら一生懸命説明してくれたところによると、どうやら魔人優遇政策をとっている上に行政がガバい韓国で足場を固めたらしい。",
+      "locked_vietnamese": "Theo những gì Tsubaki ngồi bệt trên đống tro, vừa khoa tay múa chân vừa ra sức giải thích, có vẻ con bé đã tạo dựng chỗ đứng tại Hàn Quốc, nơi vừa áp dụng chính sách ưu đãi ma nhân vừa quản lý hành chính lỏng lẻo.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Tách định ngữ dài về Hàn Quốc ra sau để tránh nặng đầu, giữ tông tường thuật gián tiếp mạch lạc và chuyển '行政がガバい' sạch tông."
+    },
+    {
+      "jp_start_line": 126,
+      "jp_sentence": "「お爺ちゃん、私見てびっくりして『害虫！』言った。イヤそーな顔。それでバチンされた。魔力使えなくなっちゃった。私もびっくりして『やめてー』言ったら、お爺ちゃんもびっくり。『喋れるのか。すまぬ、誤解であった』言って封印解いてくれたよ。それで炭もらってバイバイした」",
+      "locked_vietnamese": "\"Ông lão nhìn thấy em thì giật mình kêu 'Sâu hại!'. Mặt ông ấy trông rất khó chịu. Rồi em bị đánh cái tách một phát. Thế là không dùng được ma lực nữa. Em cũng giật mình kêu 'Đừng màaa', thế là ông lão cũng giật mình. Ông ấy bảo 'Biết nói chuyện à? Xin lỗi, là ta hiểu lầm.' rồi giải phong ấn cho em. Xong em được cho than củi rồi chào tạm biệt.\"",
+      "reference": "expression-guide.md Mục 2.3",
+      "note": "Đổi toàn bộ 『』 lồng trong thoại sang nháy đơn '...', giữ khẩu khí trẻ con tự nhiên của Tsubaki xen giọng hơi cổ điển của Hatobato."
+    },
+    {
+      "jp_start_line": 158,
+      "jp_sentence": "入間枠が二代続けてエグかった事を思えば、枠の影響が強い超越者は本当に強く性格を捻じ曲げられる。",
+      "locked_vietnamese": "Nghĩ đến việc hai đời liên tiếp ở vị trí của Iruma đều quá quắt đến vậy, những người siêu việt chịu ảnh hưởng lớn từ vị trí đó thực sự bị bóp méo tính cách rất mạnh.",
+      "reference": "expression-guide.md Mục 3.1",
+      "note": "Dùng đúng tiền lệ 'vị trí của Iruma', tách cặp từ lặp '強い/強く' thành 'lớn' và 'rất mạnh' để câu tự nhiên, rõ quan hệ."
+    },
+    {
+      "jp_start_line": 192,
+      "jp_sentence": "俺は翼をもがれて包囲されても50%で勝てるヒヨリの強さに恐れ慄いたのだが、ヒヨリは魔力封印の強さにビビったのだと勘違いして重々しく頷いた。",
+      "locked_vietnamese": "Tôi kinh hãi trước sức mạnh của Hiyori khi ngay cả lúc bị bẻ cánh lẫn bao vây vẫn có thể thắng đến 50%, nhưng em ấy lại hiểu nhầm là tôi đang sợ uy lực của phong ấn ma lực nên gật đầu đầy nghiêm trọng.",
+      "reference": "expression-guide.md Mục 1.2",
+      "note": "Giữ ẩn dụ 'bị bẻ cánh', thay lặp tên Hiyori ở vế sau bằng 'em ấy' theo ma trận xưng hô và làm rõ mạch đối lập của pha hiểu nhầm."
+    }
+  ]
+}

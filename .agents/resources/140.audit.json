@@ -1,0 +1,150 @@
+{
+  "agent": "novel-editor",
+  "chapter": 140,
+  "aligned_sha256": "556f3708318db68e3ed3dc06808076c2e18fd69e71ec48a4ce587304937bf903",
+  "summary": "Bản dịch chương 140 nhìn chung trôi chảy, bắt tốt nhịp hài nhẹ và khẩu khí nhân vật, sạch lỗi cơ học (hai cảnh báo ngữ cảnh về 'Tuyệt Lắm' và 'vốn' đều có đối ứng gốc hợp lệ). Tuy nhiên vẫn còn 1 lỗi sai nghĩa động từ chính ('下ろした' bị dịch nhầm thành 'đánh bại' thay vì 'đặt xuống') và một số chỗ lệch trường nghĩa, sai kết hợp từ hoặc gượng cú pháp cần hiệu đính.",
+  "proposals": [
+    {
+      "id": 1,
+      "line_approx": 3,
+      "current_text": "Sau khi đánh bại Tsubaki, Hiyori liền đi báo cáo với Kinrenka đang chờ ở trụ sở hành chính.",
+      "proposed_text": "Sau khi đặt Tsubaki xuống, Hiyori đi báo cáo với Kinrenka đang chờ ở trụ sở hành chính.",
+      "severity": "high",
+      "reason": "Động từ gốc '下ろした' (おろした) có nghĩa là đặt xuống/cho xuống, không phải '下した' (くだした - đánh bại); bản dịch nhầm mặt chữ làm sai sự kiện mở cảnh (ngay sau đó Tsubaki liền trèo lên lưng Oori). Đồng thời bỏ từ bồi 'liền' không có trong nguyên tác.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 2,
+      "line_approx": 15,
+      "current_text": "Về phần Tsubaki, con bé trèo lên lưng tôi, định chiếm chỗ trên đỉnh đầu như hồi còn là con non nhưng thất bại, cuối cùng đành ngồi yên trên vai, trông rất hài lòng.",
+      "proposed_text": "Về phần Tsubaki, con bé trèo lên lưng tôi, định chiếm chỗ trên đỉnh đầu như hồi còn là con non nhưng thất bại, cuối cùng ngồi công kênh trên vai, trông rất hài lòng.",
+      "severity": "medium",
+      "reason": "Từ gốc '肩車' chỉ tư thế ngồi công kênh trên vai (hai chân kẹp hai bên cổ), dịch thành 'ngồi yên trên vai' làm mờ tư thế vật lý và dễ gây hiểu nhầm như con vật nhỏ đậu một bên vai; bỏ thêm chữ 'đành' vốn hơi miễn cưỡng so với '落ち着いて満足げだ'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 3,
+      "line_approx": 37,
+      "current_text": "Tsubaki bước vào phòng đầu tiên, hít hà khắp nơi rồi khéo léo đốt chiếc ghế bành cạnh cửa sổ thành tro, rải xuống sàn làm chỗ ngủ.",
+      "proposed_text": "Tsubaki bước vào phòng đầu tiên, đánh hơi khắp nơi rồi khéo léo đốt chiếc ghế bành cạnh cửa sổ thành tro, rải xuống sàn làm chỗ ngủ.",
+      "severity": "medium",
+      "reason": "Trong tiếng Việt, 'hít hà' mang nghĩa hít mùi thơm thích thú hoặc rít hơi vì cay/lạnh, lệch trường nghĩa với hành động '部屋中を嗅ぎ回り' (đánh hơi khắp phòng thăm dò lãnh thổ kiểu động vật) của Tsubaki.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 4,
+      "line_approx": 57,
+      "current_text": "Theo những gì Tsubaki ngồi bệt trên đống tro, vừa khoa tay múa chân vừa ra sức giải thích, có vẻ con bé đã tạo dựng chỗ đứng tại Hàn Quốc, nơi vừa áp dụng chính sách ưu đãi ma nhân vừa quản lý hành chính lỏng lẻo.",
+      "proposed_text": "Tsubaki ngồi bệt trên đống tro, vừa khoa tay múa chân vừa ra sức giải thích. Theo lời kể, có vẻ con bé đã tạo dựng chỗ đứng tại Hàn Quốc, nơi vừa áp dụng chính sách ưu đãi ma nhân vừa quản lý hành chính lỏng lẻo.",
+      "severity": "medium",
+      "reason": "Nhồi toàn bộ chuỗi hành động ('ngồi bệt trên đống tro, vừa khoa tay múa chân...') vào trong mệnh đề bổ ngữ của 'Theo những gì...' theo định ngữ tiếng Nhật làm câu bị nặng đầu và vướng cú pháp. Tách hành động tả cảnh thành câu độc lập trước rồi nối bằng 'Theo lời kể'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 5,
+      "line_approx": 59,
+      "current_text": "Nghe nói con bé đã kiếm được giấy tờ tùy thân, cũng lấy được chứng chỉ trị liệu sư dạo, rồi kiếm tiền, thu thập thông tin và nhắm tới một vùng sản xuất dầu hạt cải lớn.",
+      "proposed_text": "Con bé kể đã có được giấy tờ tùy thân, lấy cả chứng chỉ trị liệu sư dạo, rồi kiếm tiền, thu thập thông tin và nhắm tới một vùng sản xuất dầu hạt cải lớn.",
+      "severity": "low",
+      "reason": "Ở đoạn liền trước Tsubaki đang ngồi kể trực tiếp trước mặt, mở đầu bằng 'Nghe nói' mang sắc thái tin đồn từ bên ngoài làm lệch nguồn thông tin của lời kể gián tiếp ('〜のだそうだ'); đồng thời tránh lặp từ 'kiếm được' - 'kiếm tiền'.",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.1 (Điểm nhìn, giọng tường thuật và sắc thái tự sự ngôi thứ nhất)"
+    },
+    {
+      "id": 6,
+      "line_approx": 73,
+      "current_text": "Điểm này có khi là nhờ sự dạy dỗ của Nhện-san không nhỉ.",
+      "proposed_text": "Điểm này có phải nhờ sự dạy dỗ của Nhện-san không nhỉ.",
+      "severity": "medium",
+      "reason": "Cụm 'có khi là ... không nhỉ' ghép lệch cặp tương quan ngữ pháp tiếng Việt ('có khi' là phỏng đoán khẳng định, không đi cùng đuôi nghi vấn 'không nhỉ'). Chuyển sang khung nghi vấn tự nhủ 'có phải ... không nhỉ' khớp sắc thái '〜なのかな。'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.3 (Tái cấu trúc câu hỏi và câu bộc lộ cảm xúc trực diện)"
+    },
+    {
+      "id": 7,
+      "line_approx": 89,
+      "current_text": "Hatobato-san hình như đã ở lại Hàn Quốc khá lâu, nên việc khoảng thời gian đó trùng khớp với lúc Tsubaki sang đó trước chúng tôi cũng không có gì lạ.",
+      "proposed_text": "Hatobato-san hình như đã ở lại Hàn Quốc khá lâu, nên việc thời gian lưu trú của ông ấy trùng với lúc Tsubaki đang ở đó trước chúng tôi cũng không có gì lạ.",
+      "severity": "medium",
+      "reason": "Bản hiện tại lặp hai từ 'đó' sát nhau và dịch '韓国にいたツバキと滞在期間が被っていても' thành 'trùng khớp với lúc Tsubaki sang đó' dễ hiểu nhầm sang thời điểm nhập cảnh thay vì khoảng thời gian hai người cùng ở Hàn Quốc. Viết lại gọn và rõ đối chiếu thời gian lưu trú.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.2 (Quy gọn diễn đạt vòng vo và danh từ hóa đúng mực)"
+    },
+    {
+      "id": 8,
+      "line_approx": 91,
+      "current_text": "Rõ ràng là người của nền văn minh ma pháp được kể lại trong sử thi, vậy mà ông ấy vẫn thản nhiên đi dạo khắp Busan, nên nếu ở Busan thì việc tình cờ chạm mặt cũng hoàn toàn có thể xảy ra.",
+      "proposed_text": "Rõ ràng là người của nền văn minh ma pháp được kể lại trong sử thi, vậy mà ông ấy vẫn thản nhiên đi loanh quanh ở Busan, nên nếu ở Busan thì cũng có thể tình cờ chạm mặt.",
+      "severity": "low",
+      "reason": "Nguyên tác dùng '釜山をウロついていた' (đi loanh quanh ở Busan) và 'バッタリ会う事もあるだろう' (cũng có thể tình cờ chạm mặt); bản dịch tự bồi thêm 'khắp', 'hoàn toàn' và vỏ danh từ dài dòng 'việc ... xảy ra', đồng thời 'đi dạo' nhẹ lệch sắc thái 'ウロつく'.",
+      "reference": "Trụ cột 2: Cấm bôi vẽ & Diễn đạt lê thê"
+    },
+    {
+      "id": 9,
+      "line_approx": 93,
+      "current_text": "Rồi em bị đánh cái tách một phát.",
+      "proposed_text": "Rồi ông ấy làm cái tách một phát.",
+      "severity": "medium",
+      "reason": "Cụm 'đánh cái tách' sai kết hợp từ trong tiếng Việt vì động từ 'đánh' không đi với âm thanh 'cái tách'; bản gốc 'それでバチンされた' chỉ dùng từ tượng thanh để tả động tác phong ấn theo giọng trẻ con chứ không có động từ 'đánh'.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 10,
+      "line_approx": 117,
+      "current_text": "Nghĩ đến việc hai đời liên tiếp ở vị trí của Iruma đều quá quắt đến vậy, những người siêu việt chịu ảnh hưởng lớn từ vị trí đó thực sự bị bóp méo tính cách rất mạnh.",
+      "proposed_text": "Nghĩ đến việc hai đời liên tiếp ở vị trí của Iruma đều kinh khủng như vậy, mới thấy những người siêu việt chịu ảnh hưởng lớn từ vị trí đó thực sự bị bóp méo tính cách rất mạnh.",
+      "severity": "medium",
+      "reason": "'エグかった' trong mạch nói về sự biến chất đáng sợ của người siêu việt mang nghĩa kinh khủng/ghê rợn, còn 'quá quắt' lại chỉ thái độ ngang ngược vô lý nên lệch nghĩa và nhẹ tông. Đồng thời bù khớp nối nhận thức 'mới thấy' để tháo lỗi treo chủ thể giữa vế mở đầu và vế chính.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 1.2 (Sắp xếp trật tự thông tin, chủ thể và chiều nhân–quả)"
+    },
+    {
+      "id": 11,
+      "line_approx": 143,
+      "current_text": "Tôi kinh hãi trước sức mạnh của Hiyori khi ngay cả lúc bị bẻ cánh lẫn bao vây vẫn có thể thắng đến 50%, nhưng em ấy lại hiểu nhầm là tôi đang sợ uy lực của phong ấn ma lực nên gật đầu đầy nghiêm trọng.",
+      "proposed_text": "Tôi kinh hãi trước sức mạnh của Hiyori khi ngay cả lúc vừa bị bẻ cánh vừa bị bao vây vẫn có 50% cơ hội thắng, nhưng em ấy lại hiểu nhầm là tôi đang sợ uy lực của phong ấn ma lực nên gật đầu trịnh trọng.",
+      "severity": "medium",
+      "reason": "Cụm 'bị bẻ cánh lẫn bao vây' dùng liên từ 'lẫn' nối hai động từ bị động nên gượng, 'thắng đến 50%' hơi mờ nghĩa so với '50%で勝てる' (50% cơ hội thắng), và 'gật đầu đầy nghiêm trọng' ít tự nhiên hơn 'gật đầu trịnh trọng' ('重々しく頷いた').",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 12,
+      "line_approx": 157,
+      "current_text": "Xưa hơn thì có nấm dịch bệnh.",
+      "proposed_text": "Sớm nhất là nấm dịch bệnh.",
+      "severity": "medium",
+      "reason": "'Xưa hơn' dịch sát mặt chữ '古くは', vừa thiếu mốc so sánh trước đó cho từ 'hơn' vừa tạo cảm giác cổ xưa lệch với sự kiện nấm dịch bệnh chỉ xảy ra trước đây không lâu. Đổi sang 'Sớm nhất là' để khớp sắc thái mở đầu chuỗi tiền lệ.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    },
+    {
+      "id": 13,
+      "line_approx": 161,
+      "current_text": "tùy theo nguyên lý suy giảm ma pháp mà có lẽ cũng cần cả Hollow Silver chăng...?",
+      "proposed_text": "tùy theo nguyên lý suy giảm ma pháp nhưng liệu có cần cả Hollow Silver không...?",
+      "severity": "low",
+      "reason": "Chồng hai từ suy đoán 'có lẽ ... chăng' và từ 'chăng' mang sắc thái hơi cổ/văn vẻ lạc tông với độc thoại suy tính kỹ thuật đời thường của Oori ('魔法減衰の原理次第だけど真空銀も必要か……？').",
+      "reference": "Trụ cột 4: Giữ nguyên văn phong nguyên tác & Thành ngữ | expression-guide.md Mục 2.1 (Điểm nhìn, giọng tường thuật và sắc thái tự sự ngôi thứ nhất)"
+    },
+    {
+      "id": 14,
+      "line_approx": 171,
+      "current_text": "Được Hiyori cho phép, tôi bất giác nở nụ cười nhớp nháp.",
+      "proposed_text": "Được Hiyori cho phép, tôi bất giác nở nụ cười nham nhở.",
+      "severity": "medium",
+      "reason": "Dịch bám nghĩa đen từ tượng hình 'ニチャッ' thành 'nụ cười nhớp nháp' sai kết hợp danh–tính trong tiếng Việt ('nhớp nháp' chỉ cảm giác ẩm bẩn vật lý). Đổi sang 'nụ cười nham nhở' để giữ trọn sắc thái cười đắc ý hơi mất hình tượng của Oori.",
+      "reference": "Trụ cột 1: Cấm Translationese & Cấu trúc sáo rỗng | expression-guide.md Mục 3.1 (Kiểm tra trường nghĩa, chủ thể và kết hợp từ trong cả câu)"
+    }
+  ],
+  "auto_applied_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}

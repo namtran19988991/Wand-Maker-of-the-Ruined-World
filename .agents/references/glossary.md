@@ -131,7 +131,7 @@
 | 脱影病 (だつえいびょう) / シェイド・シンドローム | **Bệnh mất bóng / Shade Syndrome** | Bệnh truyền nhiễm ma pháp | Bệnh truyền nhiễm lây qua bóng người bùng phát 30 năm trước; khiến bóng có ý chí riêng hút ma lực chủ nhân, có thể gây cái chết ma pháp (Ch 96). |
 | 弱化影 | **Bóng suy yếu** | Chế phẩm phòng bệnh | Mầm bệnh mất bóng đã giảm độc lực, lưu trữ tại bệnh viện các nước để tiêm phòng tạo miễn dịch vĩnh viễn (Ch 96). |
 | 転移魔法 | **Ma pháp dịch chuyển** | Hệ thống ma pháp | Ma pháp dịch chuyển vật vô cơ cự ly dưới 1 km; hạ cấp tiêu hao 50K ma lực, dùng để khoét lõi Gremlin cấu trúc đa tầng (chương 98). |
-| 魔法減衰空間 / 魔法減衰力場 | **Không gian suy giảm ma pháp / Trường lực suy giảm ma pháp** | Hệ thống ma pháp | Trường lực tạo ra khi cho Hollow Silver tiếp xúc với bùa hộ mệnh, làm suy giảm uy lực ma pháp không phân biệt và vô hiệu hóa thần chú then chốt đơn giản (chương 98). |
+| 魔法減衰空間 / 魔法減衰力場 / 魔法減衰 | **Không gian suy giảm ma pháp / Trường lực suy giảm ma pháp / Suy giảm ma pháp** | Hệ thống ma pháp | Trường lực tạo ra khi cho Hollow Silver tiếp xúc với bùa hộ mệnh, làm suy giảm uy lực ma pháp không phân biệt và vô hiệu hóa thần chú then chốt đơn giản (chương 98). |
 | 詠唱魔法封印魔法 | **Ma pháp phong ấn ma pháp niệm chú** | Hệ thống ma pháp | Loại ma pháp phong ấn việc thi triển ma pháp niệm chú được nhắc đến trong chương 98. |
 | 発情魔法 | **Ma pháp kích dục** | Ma pháp đặc thù | Ma pháp thúc đẩy sinh sản/kích thích ham muốn, được Đại Học Ma Thú Hokkaido dùng để lai tạo chim én túi từ chim sẻ túi. |
 | 静電気体質 | **thể chất tĩnh điện** | Thể chất / Tố chất | Tố chất bẩm sinh điều kiện để biến dị thành người siêu việt; không có tiền lệ bộc phát về sau thay vì có sẵn từ bẩm sinh. |
@@ -174,6 +174,7 @@
 | 魔力欠乏 | **cạn kiệt ma lực** | Trạng thái ma pháp | Trạng thái cạn kiệt ma lực gây cảm giác bồng bềnh khó chịu, chóng mặt và có thể dẫn đến ngất xỉu (Ch 73, 111, 113, 138). |
 | 防御魔法 | **Ma pháp phòng ngự** | Ma pháp phòng thủ | Các loại ma pháp tạo lá chắn bảo vệ cơ thể hoặc ngăn đòn/ma pháp lạc hướng (xuất hiện từ Ch 108, 128, 138, 139). |
 | 身体強化魔法 | **Ma pháp cường hóa cơ thể** | Ma pháp hỗ trợ | Ma pháp dùng ma lực tăng cường sức mạnh và tốc độ thể chất (xuất hiện từ Ch 121, 129, 137, 139). |
+| 入間枠 | **Vị trí của Iruma / Vị trí Iruma** | Khái niệm hệ thống | Vị trí người siêu việt kế thừa năng lực và ảnh hưởng tính cách giống pháp sư vùng Iruma; qua hai đời liên tiếp đều bị bóp méo tính cách nặng (Ch 120, 122, 135, 140). |
 
 ---
 

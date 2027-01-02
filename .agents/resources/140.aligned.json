@@ -1,0 +1,296 @@
+{
+  "chapter": "140",
+  "style_nuances": [
+    {
+      "title": "🏷️ QUY CHUẨN XỬ LÝ NGOẶC VUÔNG KÉP 『』 (Mục 5 style-guide.md)",
+      "rules": [
+        "Chỉ đổi thành dấu nháy kép/đơn khi mang ý nghĩa ĐỊNH DANH / DANH HIỆU chính thức (Ví dụ: được gọi là \"Phù Thủy Ome\").",
+        "Nếu `『...』` lồng bên trong lời thoại `「...」` (`「...『...』...」`), đổi thành nháy đơn `'...'` bên trong ngoặc kép (`\"...'...'...\"`).",
+        "BẮT BUỘC BỎ HẲN dấu ngoặc kép khi đối tượng chỉ là bổ ngữ trần thuật thông thường (Ví dụ: Tôi và Phù Thủy Ome cùng bước vào...)."
+      ]
+    },
+    {
+      "title": "💬 QUY CHUẨN HỘI THOẠI KÉO DÀI NHIỀU ĐOẠN (Mục 5 style-guide.md)",
+      "rules": [
+        "Mở dấu `\"` từ đầu đoạn thoại đầu tiên và chỉ đóng `\"` ở cuối đoạn khi câu hội thoại thực sự kết thúc (tương ứng 1:1 với `「` và `」` trong nguyên tác).",
+        "Giữ nguyên ngắt đoạn bằng 1 dòng trống ở giữa; KHÔNG đóng `\"` sớm ở cuối đoạn trước hoặc mở `\"` lại ở đầu các đoạn nối tiếp."
+      ]
+    },
+    {
+      "title": "⚡ QUY CHUẨN KÍNH NGỮ & HẬU TỐ TIẾNG NHẬT (Mục 9.2 style-guide.md)",
+      "rules": [
+        "BẮT BUỘC giữ nguyên các hậu tố danh xưng tiếng Nhật: `-sama`, `-san`, `-kun`, `-chan`, `-sensei`, `-dono`...",
+        "Cách gọi thân tộc tiếng Nhật (`Nii-san`, `Nii-chan`, `Onii-san`/`Onii-chan`, `Nee-san`/`Nee-chan`, `Onee-san`/`Onee-chan`, `Jii-chan`, `Baa-chan`): giữ nguyên khớp mặt chữ gốc khi gọi trực tiếp trong thoại; không áp dụng khi nhắc gián tiếp, gọi người lạ lịch sự hoặc trong dẫn truyện.",
+        "Hậu tố được áp dụng cho cả tên riêng lẫn biệt danh / danh hiệu (Ví dụ: `魔女様` ➔ `Phù Thủy-sama`, `青の魔女さん` ➔ `Lam Phù Thủy-san`, `Oori-san`).",
+        "TUYỆT ĐỐI CẤM dịch `様` thành 'đại nhân' (phong cách phim cổ trang / kiếm hiệp Trung Quốc).",
+        "Ngoại lệ thân mật đã chốt trong relationships.md được ưu tiên hơn quy tắc giữ hậu tố (Ví dụ: Ohinata Kei gọi Lam Phù Thủy là 'chị Lam' cho cả 青さん trong hội thoại trực tiếp lẫn viết thư để thể hiện sự thân mật; không sửa ngược thành 'Lam-san' hay 'Lam Phù Thủy-san')."
+      ]
+    },
+    {
+      "title": "🎵 QUY CHUẨN BA CHẤM DÀI & KÉO DÀI ÂM (Mục 6 style-guide.md)",
+      "rules": [
+        "Chuỗi ba chấm dài từ 3 ký tự `…` trở lên (như `…………`): dùng tối đa 6 dấu chấm `......` và bỏ dấu `。` đi kèm ngay sau nếu có.",
+        "Dấu `〜`/`～` ở ngữ khí (`À~`), phụ đề (`~...~`) hoặc trường hợp chưa rõ: đổi sang dấu `~` ASCII."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "block_id": 0,
+      "vi_start_line": 1,
+      "vi_end_line": 1,
+      "jp_text": "140　魔力封印対策",
+      "vi_text": "# Chương 140: Biện pháp đối phó phong ấn ma lực"
+    },
+    {
+      "block_id": 1,
+      "vi_start_line": 3,
+      "vi_end_line": 9,
+      "vi_paragraph_start_lines": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "jp_text": "ツバキを下ろしたヒヨリは、役所で待つキンレンカに報告しに行った。\n\n「勝った。約束だ、これで木材を出すんだな？」\n\n「ええ、もちろん。助かったわ」\n\n「……フヨウから私とツバキの関係を聞いていなかったのか？」",
+      "vi_text": "Sau khi đánh bại Tsubaki, Hiyori liền đi báo cáo với Kinrenka đang chờ ở trụ sở hành chính.\n\n\"Thắng rồi. Đúng như giao kèo, giờ cô sẽ giao gỗ ra chứ?\"\n\n\"Vâng, tất nhiên rồi. May mà có cô giúp.\"\n\n\"...Cô chưa nghe Fuyou kể về mối quan hệ giữa tôi và Tsubaki à?\""
+    },
+    {
+      "block_id": 2,
+      "vi_start_line": 11,
+      "vi_end_line": 19,
+      "vi_paragraph_start_lines": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "jp_text": "「戦って大怪我でもさせたらお姉様に怒られるもの。青の魔女なら平気でしょう？」\n\n蔦で口元を隠し妖艶に微笑むキンレンカに、ヒヨリは不機嫌そうに唸った。\n\n当のツバキは俺の背中をよじ登り、幼体の時と同じように頭の上に陣取ろうとして失敗し、最終的に肩車に落ち着いて満足げだ。\n\nやる事がモクタンと同じなんだよなあ。やはり姉妹か。\n\n「オーリ、このまま走って」",
+      "vi_text": "\"Nếu đánh nhau mà lỡ làm con bé bị thương nặng thì tôi sẽ bị chị gái mắng đấy. Còn nếu là Lam Phù Thủy thì đâu có sao, phải không?\"\n\nNhìn Kinrenka lấy dây leo che miệng mỉm cười quyến rũ, Hiyori gầm gừ đầy khó chịu.\n\nVề phần Tsubaki, con bé trèo lên lưng tôi, định chiếm chỗ trên đỉnh đầu như hồi còn là con non nhưng thất bại, cuối cùng đành ngồi yên trên vai, trông rất hài lòng.\n\nMấy trò con bé bày ra y hệt Mokutan. Đúng là chị em có khác.\n\n\"Oori, chạy luôn thế này đi.\""
+    },
+    {
+      "block_id": 3,
+      "vi_start_line": 21,
+      "vi_end_line": 29,
+      "vi_paragraph_start_lines": [
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "jp_text": "「断る。ダルい。代わりに背伸びしてやろう」\n\n「ミッ、ちょっと高くなった！」\n\n「つま先立ちするともうちょっと高くなるぞ」\n\n「ミミ……あんまり変わんない。ぐらぐらする。ふらふら」\n\nペットをあやしている内にキンレンカとヒヨリの話が終わり、俺達は一度宿に引き上げる事になった。",
+      "vi_text": "\"Từ chối. Oải quá. Thay vào đó anh rướn thẳng người lên cho em nhé.\"\n\n\"Mi, cao hơn một chút rồi!\"\n\n\"Nhón gót lên thì sẽ cao thêm chút nữa đấy.\"\n\n\"Mimi... không khác mấy. Lắc lư quá. Chòng chành nữa.\"\n\nTrong lúc tôi dỗ dành thú cưng, cuộc nói chuyện giữa Kinrenka và Hiyori cũng kết thúc, nên chúng tôi quyết định tạm rút về chỗ nghỉ."
+    },
+    {
+      "block_id": 4,
+      "vi_start_line": 31,
+      "vi_end_line": 39,
+      "vi_paragraph_start_lines": [
+        31,
+        33,
+        35,
+        37,
+        39
+      ],
+      "jp_text": "キンレンカの紹介で木造中華建築の高級宿スイートルームに泊まれる事になったので、三人でチェックインする。\n\nルーシ王国行の旅を始めてから高級宿にしか泊まってないな？　フェリー含めて。\n\nまあここから西に行くと景気が悪い地域に入るからこうはいかないらしいけども。\n\n真っ先に部屋に入ったツバキは部屋中を嗅ぎ回り、窓際の肘掛け椅子を器用に燃やして灰に変え床に撒いて寝床を作った。ヒヨリはヒヨリで部屋のベッドの下を見たりクローゼットに顔を突っ込んだりして安全確認に余念がない。\n\n「こらっ！　備品備品。ダメだろ燃やしたら」",
+      "vi_text": "Nhờ Kinrenka giới thiệu, chúng tôi được ở phòng suite của một khách sạn cao cấp mang kiến trúc Trung Hoa bằng gỗ, nên cả ba cùng làm thủ tục nhận phòng.\n\nTừ lúc bắt đầu chuyến đi tới Vương quốc Rus đến giờ, chúng tôi chỉ toàn ở khách sạn cao cấp nhỉ? Tính cả chuyến phà nữa.\n\nDù sao nghe nói đi về phía tây từ đây sẽ vào những vùng kinh tế ảm đạm, nên chắc không được như thế này nữa.\n\nTsubaki bước vào phòng đầu tiên, hít hà khắp nơi rồi khéo léo đốt chiếc ghế bành cạnh cửa sổ thành tro, rải xuống sàn làm chỗ ngủ. Còn Hiyori thì hết ngó gầm giường lại thò đầu vào tủ quần áo, miệt mài kiểm tra an toàn.\n\n\"Này! Đồ đạc của phòng đấy. Đốt thế là không được đâu.\""
+    },
+    {
+      "block_id": 5,
+      "vi_start_line": 41,
+      "vi_end_line": 49,
+      "vi_paragraph_start_lines": [
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "jp_text": "「でもお金払えばいいよーしてくれるよ？」\n\n「じゃあいいのか……？」\n\n「良くないだろ。簡単に論破されるんじゃない」\n\nヒヨリがキュアノスの先で天井をつついて音を確かめながら呆れた声を出す。\n\n「ツバキ、深淵金アビスゴールドを壊して悪かった。後で一緒に買いに行こう」",
+      "vi_text": "\"Nhưng trả tiền là họ bảo được thôi mà?\"\n\n\"Vậy thì được à...?\"\n\n\"Không được đâu. Anh đừng dễ dàng bị bẻ lý như vậy chứ.\"\n\nHiyori vừa dùng đầu trượng Kyanos chọc lên trần nhà kiểm tra âm thanh vừa cất giọng ngao ngán.\n\n\"Tsubaki, chị xin lỗi vì đã làm hỏng Abyss Gold của em. Lát nữa chúng ta cùng đi mua lại nhé.\""
+    },
+    {
+      "block_id": 6,
+      "vi_start_line": 51,
+      "vi_end_line": 59,
+      "vi_paragraph_start_lines": [
+        51,
+        53,
+        55,
+        57,
+        59
+      ],
+      "jp_text": "「ミミ……深淵金アビスゴールド、高い。お小遣い無くなっちゃう」\n\n「心配するな、私が全額出す。日本からここまで遠かっただろう？　どうやってお金を工面していたんだ」\n\n「治癒魔法。韓国でね、お医者さん免許とかとってね、フクロスズメ買ってね、地図も買ってね」\n\n灰の上に座り込んで身振り手振りをしながら一生懸命説明してくれたところによると、どうやら魔人優遇政策をとっている上に行政がガバい韓国で足場を固めたらしい。\n\n身分証を手に入れ、辻ヒーラーとしての資格も手に入れ、金を稼ぎ、情報を集め、菜種油の一大生産地を目指したのだそうだ。",
+      "vi_text": "\"Mimi... Abyss Gold đắt quá. Em hết tiền tiêu vặt mất.\"\n\n\"Đừng lo, chị sẽ trả toàn bộ. Từ Nhật sang tận đây xa như vậy đúng không? Em đã xoay xở tiền bằng cách nào vậy?\"\n\n\"Bằng ma pháp trị liệu. Ở Hàn Quốc nhé, em lấy bằng bác sĩ các kiểu này, mua chim sẻ túi này, rồi mua cả bản đồ nữa.\"\n\nTheo những gì Tsubaki ngồi bệt trên đống tro, vừa khoa tay múa chân vừa ra sức giải thích, có vẻ con bé đã tạo dựng chỗ đứng tại Hàn Quốc, nơi vừa áp dụng chính sách ưu đãi ma nhân vừa quản lý hành chính lỏng lẻo.\n\nNghe nói con bé đã kiếm được giấy tờ tùy thân, cũng lấy được chứng chỉ trị liệu sư dạo, rồi kiếm tiền, thu thập thông tin và nhắm tới một vùng sản xuất dầu hạt cải lớn."
+    },
+    {
+      "block_id": 7,
+      "vi_start_line": 61,
+      "vi_end_line": 69,
+      "vi_paragraph_start_lines": [
+        61,
+        63,
+        65,
+        67,
+        69
+      ],
+      "jp_text": "すっげー計画的！　賢いぞ。\n\n「モクタンとセキタンよりだいぶ頭いいなお前」\n\n「私、一番スゴイゾ！　でも蜘蛛さんより馬鹿。だからコンサルタントにお金払って難しい事考えてもらう」\n\n「なるほど？　それはそれで賢いな」\n\n自分の知能の限界を把握し、人を上手く使える時点でだいぶ賢い。勉強ができる賢さとは別の、世渡り上手的な賢さだ。",
+      "vi_text": "Có kế hoạch cực kỳ bài bản! Rất thông minh.\n\n\"Em thông minh hơn Mokutan với Sekitan nhiều đấy.\"\n\n\"Em Tuyệt Lắm nhất mà! Nhưng em ngốc hơn Nhện-san. Nên em trả tiền cho chuyên gia tư vấn để họ nghĩ hộ mấy việc khó.\"\n\n\"Ra vậy? Nghĩ được như thế cũng thông minh đấy.\"\n\nChỉ cần tự nắm rõ giới hạn trí tuệ của bản thân và biết cách dùng người là đã rất thông minh rồi. Đó là kiểu khôn ngoan biết đối nhân xử thế, khác với kiểu thông minh học giỏi."
+    },
+    {
+      "block_id": 8,
+      "vi_start_line": 71,
+      "vi_end_line": 79,
+      "vi_paragraph_start_lines": [
+        71,
+        73,
+        75,
+        77,
+        79
+      ],
+      "jp_text": "武漢まで旅をして来れているという時点で怪しいコンサルタントにハメられたりもしていないんだろうし、人を見る目もある。スゴイゾ！　いやマジで。\n\n俺のペットとは思えない社交能力だ。このへんは蜘蛛さんの薫陶なのかな。\n\nツバキの言うコンサルタントとは主に探偵や法律事務所の事らしく、悩み事を相談してちゃんとお金を払えばだいたい良い感じに計画を立ててくれるそうだ。あるいはそういう計画を立てられる人を紹介してくれる。\n\n一度酒場で会った自称腕利き弁護士に騙されてからは、ちゃんとした所だけを利用しているとか。\n\n「魔力封印はどこで覚えた？」",
+      "vi_text": "Việc Tsubaki đi được đến tận Vũ Hán chứng tỏ con bé không bị mấy tay tư vấn đáng ngờ gài bẫy, tức là cũng có con mắt nhìn người. Tuyệt Lắm! Không, thật sự đấy.\n\nKỹ năng giao tiếp này không giống thú cưng của tôi chút nào. Điểm này có khi là nhờ sự dạy dỗ của Nhện-san không nhỉ.\n\nChuyên gia tư vấn mà Tsubaki nhắc tới có vẻ chủ yếu là các văn phòng thám tử hay luật sư. Nghe nói chỉ cần mang rắc rối đến nhờ tư vấn và trả tiền đàng hoàng là họ sẽ lập giúp một kế hoạch khá ổn. Hoặc họ sẽ giới thiệu người có thể lập kế hoạch như vậy.\n\nNghe kể sau lần bị một gã tự xưng luật sư lão luyện ở quán rượu lừa gạt, từ đó con bé chỉ tìm đến những chỗ đàng hoàng.\n\n\"Em học phong ấn ma lực ở đâu thế?\""
+    },
+    {
+      "block_id": 9,
+      "vi_start_line": 81,
+      "vi_end_line": 89,
+      "vi_paragraph_start_lines": [
+        81,
+        83,
+        85,
+        87,
+        89
+      ],
+      "jp_text": "部屋の安全点検を終えたヒヨリが大あくびするツバキの顎をくすぐりながら尋ねると、眠気が来ている火の化身はウトウトしながら答えた。\n\n「韓国でお爺ちゃんに会った。尻尾がミ゛～ッてなる強いやつ……尻尾もうなかった」\n\n「やっぱりハトバト氏か」\n\n案の定な特徴の人物が浮かび上がってきて、ヒヨリと目くばせをし合う。\n\nハトバト氏は韓国にそこそこ長く滞在していたみたいだし、俺達より先行して韓国にいたツバキと滞在期間が被っていてもおかしくない。",
+      "vi_text": "Kiểm tra an toàn căn phòng xong, Hiyori vừa cù cằm Tsubaki đang ngáp dài vừa hỏi. Hóa thân của ngọn lửa lúc này đã buồn ngủ, gà gật trả lời.\n\n\"Ở Hàn Quốc em gặp một ông lão. Một người rất mạnh, mạnh đến mức làm đuôi em dựng đứng lên 'mi~' ấy... à mà em không còn đuôi nữa.\"\n\n\"Quả nhiên là Hatobato-san à.\"\n\nMột nhân vật mang đặc điểm đúng như dự đoán hiện lên trong đầu, khiến tôi và Hiyori lập tức trao đổi ánh mắt.\n\nHatobato-san hình như đã ở lại Hàn Quốc khá lâu, nên việc khoảng thời gian đó trùng khớp với lúc Tsubaki sang đó trước chúng tôi cũng không có gì lạ."
+    },
+    {
+      "block_id": 10,
+      "vi_start_line": 91,
+      "vi_end_line": 97,
+      "vi_paragraph_start_lines": [
+        91,
+        93,
+        95,
+        97
+      ],
+      "jp_text": "叙事詩で語られる魔法文明人のクセに当たり前の顔して釜山をウロついていたから、釜山にいればバッタリ会う事もあるだろう。\n\n「お爺ちゃん、私見てびっくりして『害虫！』言った。イヤそーな顔。それでバチンされた。魔力使えなくなっちゃった。私もびっくりして『やめてー』言ったら、お爺ちゃんもびっくり。『喋れるのか。すまぬ、誤解であった』言って封印解いてくれたよ。それで炭もらってバイバイした」\n\n「ツバキが害虫に見えたのか？　ハトバト氏の目ん玉どーなってんだ」\n\n大利の　ハトバト氏への　好感度が　10　下がった！",
+      "vi_text": "Rõ ràng là người của nền văn minh ma pháp được kể lại trong sử thi, vậy mà ông ấy vẫn thản nhiên đi dạo khắp Busan, nên nếu ở Busan thì việc tình cờ chạm mặt cũng hoàn toàn có thể xảy ra.\n\n\"Ông lão nhìn thấy em thì giật mình kêu 'Sâu hại!'. Mặt ông ấy trông rất khó chịu. Rồi em bị đánh cái tách một phát. Thế là không dùng được ma lực nữa. Em cũng giật mình kêu 'Đừng màaa', thế là ông lão cũng giật mình. Ông ấy bảo 'Biết nói chuyện à? Xin lỗi, là ta hiểu lầm.' rồi giải phong ấn cho em. Xong em được cho than củi rồi chào tạm biệt.\"\n\n\"Nhìn Tsubaki mà tưởng là sâu hại à? Mắt mũi Hatobato-san bị làm sao thế?\"\n\nĐộ thiện cảm của Oori đối với Hatobato-san giảm 10 điểm!"
+    },
+    {
+      "block_id": 11,
+      "vi_start_line": 99,
+      "vi_end_line": 107,
+      "vi_paragraph_start_lines": [
+        99,
+        101,
+        103,
+        105,
+        107
+      ],
+      "jp_text": "人の感性は十人十色だが、いきなり害虫呼ばわりして魔力を封じにかかるのはだいぶ敵意高い。ひでぇや。\n\n俺が憤慨していると、ヒヨリは熟考してから俺に耳打ちした。\n\n「放火して増える種族だからじゃないか？　継火が特別性欲に頭を犯されたド変態なんだと思っていたが、違うのかも知れない。継火はアレで元々は生真面目な性格だ。本能に正直なら無差別放火魔になっていただろう。\n\nその上で、たった一軒の廃屋放火で三匹生まれたと考えると……種族全体としてそれぐらいの増え方をすると仮定すれば……」\n\n「確かに。何かが噛み合えば東京は火蜥蜴だらけの火の海になってた可能性あるな……」",
+      "vi_text": "Cảm nhận của mỗi người mỗi khác, nhưng vừa gặp đã gọi con bé là sâu hại rồi ra tay phong ấn ma lực thì mức độ thù địch rõ là rất cao. Thật quá đáng.\n\nTrong lúc tôi đang bức xúc, Hiyori suy nghĩ kỹ một lúc rồi ghé tai tôi thì thầm.\n\n\"Không phải vì đó là chủng tộc sinh sôi bằng cách phóng hỏa à? Em từng nghĩ Kế Hỏa đặc biệt biến thái, đầu óc bị dục vọng làm mụ mị, nhưng có lẽ không phải vậy. Kế Hỏa trông thế chứ vốn có tính cách rất nghiêm túc. Nếu thuận theo bản năng thì chắc cô ấy đã trở thành kẻ cuồng phóng hỏa bừa bãi rồi.\n\nHơn nữa, nếu nghĩ lại chuyện chỉ đốt một căn nhà hoang mà đã sinh ra tới ba con... giả sử cả chủng tộc đều có tốc độ sinh sôi cỡ đó thì...\"\n\n\"Đúng thật. Chỉ cần vài yếu tố tình cờ ăn khớp, Tokyo rất có thể đã biến thành biển lửa đầy rẫy kỳ giông lửa rồi...\""
+    },
+    {
+      "block_id": 12,
+      "vi_start_line": 109,
+      "vi_end_line": 117,
+      "vi_paragraph_start_lines": [
+        109,
+        111,
+        113,
+        115,
+        117
+      ],
+      "jp_text": "シャレにならん「もしも」にゾッとする。\n\n超越者の枠の影響と本人の性格のマッチング度は重要。継火も例に漏れなかったようだ。放火して増えまくる害虫という認識もあながち間違ってはいない。というか魔法文明だとそうだったのかな。\n\n蜘蛛さんも素の性格が陰険だったら人を恐怖に陥れて狩る恐ろしい怪物になっていただろうし。\n\n地獄の魔女だって自制心が人並み程度なら人食いのバケモノになっていた。\n\n入間枠が二代続けてエグかった事を思えば、枠の影響が強い超越者は本当に強く性格を捻じ曲げられる。",
+      "vi_text": "Tôi rùng mình trước giả thiết \"nếu như\" không thể đem ra đùa ấy.\n\nMức độ tương thích giữa ảnh hưởng từ vị trí người siêu việt và tính cách bản thân rất quan trọng. Xem ra Kế Hỏa cũng không phải ngoại lệ. Việc coi đó là loài sâu hại phóng hỏa rồi sinh sôi ồ ạt cũng không hẳn là sai. Mà đúng hơn, ở thời nền văn minh ma pháp có khi thực sự là như vậy cũng nên.\n\nNhện-san cũng vậy, nếu có bản tính nham hiểm thì chắc đã trở thành một con quái vật đáng sợ chuyên gieo rắc nỗi kinh hoàng rồi săn lùng con người.\n\nNgay cả Địa Ngục Phù Thủy, nếu khả năng tự kiềm chế chỉ ở mức người bình thường thì cũng đã biến thành quái vật ăn thịt người rồi.\n\nNghĩ đến việc hai đời liên tiếp ở vị trí của Iruma đều quá quắt đến vậy, những người siêu việt chịu ảnh hưởng lớn từ vị trí đó thực sự bị bóp méo tính cách rất mạnh."
+    },
+    {
+      "block_id": 13,
+      "vi_start_line": 119,
+      "vi_end_line": 127,
+      "vi_paragraph_start_lines": [
+        119,
+        121,
+        123,
+        125,
+        127
+      ],
+      "jp_text": "継火はよく本能に逆らっている方なのだろう。偉い。\n\n偉いけど、俺の彼女に手を出しやがったのは許さんからな。奴が放火ックスした時はまだヒヨリは俺の彼女じゃなかったけど、それはそれ、これはこれだ。\n\n「魔力封印強い。いっぱい練習して、真似っこした。青の魔女にも勝てるー思ったけど、負けちゃった。ミー……」\n\n「いや強かったよ。凄いぞツバキ。本当に。お世辞じゃない」\n\n「ミミミ……」",
+      "vi_text": "Kế Hỏa chắc thuộc nhóm chống lại bản năng khá tốt rồi. Thật đáng khen.\n\nĐáng khen thì đúng, nhưng chuyện cô ta dám động vào bạn gái tôi thì không thể tha thứ được. Lúc cô ta mây mưa phóng hỏa thì Hiyori vẫn chưa phải bạn gái tôi, nhưng chuyện nào ra chuyện nấy.\n\n\"Phong ấn ma lực rất mạnh. Em tập luyện thật nhiều để bắt chước theo. Em tưởng sẽ thắng được cả Lam Phù Thủy rồi, thế mà vẫn thua mất. Mii...\"\n\n\"Không, em rất mạnh mà. Tuyệt lắm, Tsubaki. Thật đấy. Anh không nói xã giao đâu.\"\n\n\"Mimimi...\""
+    },
+    {
+      "block_id": 14,
+      "vi_start_line": 129,
+      "vi_end_line": 137,
+      "vi_paragraph_start_lines": [
+        129,
+        131,
+        133,
+        135,
+        137
+      ],
+      "jp_text": "ツバキはヒヨリに優しく撫でられながらうつらうつらして、灰の中で丸くなり寝息を立てはじめた。\n\nしばらく聖母のような柔らかな微笑を浮かべツバキを撫でていたヒヨリだが、やがて俺に向き直り、笑みを消し深刻そうに言った。\n\n「やはり魔力封印は強すぎる。対策が要る」\n\n「そんなに……？　でも勝ってたじゃん」\n\n「杖無し殺し無し縛りの１対１だったからだ。魔力を封印されて数人の超越者に囲まれたら私でも勝てるか五分五分だ」",
+      "vi_text": "Tsubaki lim dim trong lúc được Hiyori nhẹ nhàng vuốt ve, rồi cuộn tròn trong đống tro và bắt đầu thở đều.\n\nHiyori mỉm cười dịu dàng như thánh mẫu, vuốt ve Tsubaki một lát rồi quay sang tôi, thu lại nụ cười và nghiêm giọng nói.\n\n\"Quả nhiên phong ấn ma lực quá mạnh. Cần phải có biện pháp đối phó.\"\n\n\"Đến mức đó à...? Nhưng em vẫn thắng còn gì.\"\n\n\"Đó là vì đấu một chọi một với điều kiện không dùng trượng và không giết người. Nếu bị phong ấn ma lực rồi bị vài người siêu việt bao vây, ngay cả em cũng chỉ có cơ hội thắng năm ăn năm thua thôi.\""
+    },
+    {
+      "block_id": 15,
+      "vi_start_line": 139,
+      "vi_end_line": 147,
+      "vi_paragraph_start_lines": [
+        139,
+        141,
+        143,
+        145,
+        147
+      ],
+      "jp_text": "「つっっよ」\n\n「ああ。だから対策を立てないと」\n\n俺は翼をもがれて包囲されても50%で勝てるヒヨリの強さに恐れ慄いたのだが、ヒヨリは魔力封印の強さにビビったのだと勘違いして重々しく頷いた。\n\nいや、まあ、魔力封印の強さも分かるけどね。\n\nハトバト氏の専売特許だと思ってたけど、ツバキが真似できるぐらいだし。他にも使い手はいるかも知れない。",
+      "vi_text": "\"Mạnh kinh khủng...\"\n\n\"Ừ. Nên mới phải tìm biện pháp đối phó.\"\n\nTôi kinh hãi trước sức mạnh của Hiyori khi ngay cả lúc bị bẻ cánh lẫn bao vây vẫn có thể thắng đến 50%, nhưng em ấy lại hiểu nhầm là tôi đang sợ uy lực của phong ấn ma lực nên gật đầu đầy nghiêm trọng.\n\nÀ thì, tôi cũng hiểu phong ấn ma lực mạnh cỡ nào chứ.\n\nTôi từng nghĩ đó là kỹ thuật độc quyền của Hatobato-san, nhưng đến cả Tsubaki cũng bắt chước được. Biết đâu vẫn còn những người khác sử dụng được nó."
+    },
+    {
+      "block_id": 16,
+      "vi_start_line": 149,
+      "vi_end_line": 157,
+      "vi_paragraph_start_lines": [
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "jp_text": "「魔力封印をかけられて分かったが、魔力封印は頭部の不可知魔法臓器に干渉している。やり方を掴めば魔力操作で抵抗できる」\n\n「じゃあいいだろ」\n\n「良くない。抵抗や解除をしている間は他の魔力操作が一切できなくなる。自動的に頭部の不可知魔法臓器を護ってくれる防具が必要だ」\n\n「ほほう。話が俺の分野になってきたな」\n\n古くはパンデミックキノコ。アミュレットや魔力鍛錬など、頭部にあるとされる魔法的に重要な器官への干渉法は幾つもある。",
+      "vi_text": "\"Sau khi trúng phong ấn ma lực thì em nhận ra nó can thiệp vào cơ quan ma pháp ẩn ở phần đầu. Chỉ cần nắm được cách thức, em có thể điều khiển ma lực để kháng cự.\"\n\n\"Vậy thì ổn rồi còn gì.\"\n\n\"Không ổn đâu. Trong lúc kháng cự hoặc hóa giải, em hoàn toàn không thể điều khiển ma lực làm việc gì khác nữa. Em cần một món trang bị phòng hộ tự động bảo vệ cơ quan ma pháp ẩn ở phần đầu.\"\n\n\"Ồ. Câu chuyện bắt đầu đi vào đúng chuyên môn của anh rồi đấy.\"\n\nXưa hơn thì có nấm dịch bệnh. Từ bùa hộ mệnh cho đến rèn luyện ma lực, có không ít cách can thiệp vào cơ quan ma pháp quan trọng được cho là nằm ở phần đầu."
+    },
+    {
+      "block_id": 17,
+      "vi_start_line": 159,
+      "vi_end_line": 167,
+      "vi_paragraph_start_lines": [
+        159,
+        161,
+        163,
+        165,
+        167
+      ],
+      "jp_text": "キノコ病が重症化すると魔法が使えなくなるから、アレも魔力封印の一種だったのかも知れない。\n\nむむむ。キノコ病の菌糸構造サンプルを当たって……アミュレットの力場と魔力鍛錬の磁力干渉を掛け合わせて……魔法減衰の原理次第だけど真空銀も必要か……？\n\n「…………。まあ理論組み立てるより試作品作りまくってデータ積んだ方が早そうだな。ヒヨリ、とりあえず実際に魔力封印防御防具を作れるかどうかは横に置いといて、一つ重要な事を聞きたい」\n\n「杖作りを優先して良い」\n\n「それも重要だけどそうじゃない。防具のデザインは俺に一任してもらっていいか？」",
+      "vi_text": "Khi bệnh nấm trở nặng, người bệnh sẽ không thể dùng ma pháp nữa, nên thứ đó có khi cũng là một dạng phong ấn ma lực.\n\nHừm. Kiểm tra mẫu cấu trúc sợi nấm của bệnh nấm... kết hợp trường lực của bùa hộ mệnh với sự can thiệp từ trường trong phương pháp rèn luyện ma lực... tùy theo nguyên lý suy giảm ma pháp mà có lẽ cũng cần cả Hollow Silver chăng...?\n\n\"......Thôi, thay vì ngồi xây dựng lý thuyết, làm thật nhiều mẫu thử để tích lũy dữ liệu có vẻ sẽ nhanh hơn. Hiyori này, tạm gác chuyện liệu thực tế có làm được trang bị chống phong ấn ma lực hay không sang một bên, anh muốn hỏi em một điều quan trọng.\"\n\n\"Anh ưu tiên việc chế tạo trượng trước cũng được.\"\n\n\"Chuyện đó cũng quan trọng nhưng không phải vậy. Thiết kế của món đồ phòng hộ này, em giao toàn quyền cho anh được không?\""
+    },
+    {
+      "block_id": 18,
+      "vi_start_line": 169,
+      "vi_end_line": 177,
+      "vi_paragraph_start_lines": [
+        169,
+        171,
+        173,
+        175,
+        177
+      ],
+      "jp_text": "「なんだそんな事か。任せる」\n\nヒヨリの許可が下り、俺はニチャッとした笑顔を浮かべてしまった。\n\nククク、テンション上がってきたぜ。\n\n魔女の頭部を護る魔法の防具？　じゃあもうデザインは一択だろ。\n\nヒヨリ！　お前はコテコテのとんがり魔女帽子を被る魔女になれッ！",
+      "vi_text": "\"Tưởng chuyện gì. Giao cho anh đấy.\"\n\nĐược Hiyori cho phép, tôi bất giác nở nụ cười nhớp nháp.\n\nKukuku, bắt đầu thấy hào hứng lên rồi đấy.\n\nTrang bị ma pháp bảo vệ đầu cho phù thủy à? Vậy thì thiết kế chỉ có một lựa chọn duy nhất.\n\nHiyori! Em hãy trở thành một phù thủy đội chiếc mũ phù thủy chóp nhọn chuẩn cổ điển đi!"
+    }
+  ]
+}
